@@ -1,0 +1,2061 @@
+state_abbr,county_fips,county_name,candidate_name,votes,is_final
+ME,2300102060,Auburn,David Costello,280,true
+ME,2300102060,Auburn,Janet Mills,564,true
+ME,2300102060,Auburn,Graham Platner,1894,true
+ME,2300102060,Auburn,Andrea LaFlamme,9,true
+ME,2300119105,Durham,David Costello,64,true
+ME,2300119105,Durham,Janet Mills,107,true
+ME,2300119105,Durham,Graham Platner,564,true
+ME,2300119105,Durham,Andrea LaFlamme,0,true
+ME,2300129255,Greene,David Costello,41,true
+ME,2300129255,Greene,Janet Mills,73,true
+ME,2300129255,Greene,Graham Platner,270,true
+ME,2300129255,Greene,Andrea LaFlamme,1,true
+ME,2300138565,Leeds,David Costello,15,true
+ME,2300138565,Leeds,Janet Mills,39,true
+ME,2300138565,Leeds,Graham Platner,183,true
+ME,2300138565,Leeds,Andrea LaFlamme,0,true
+ME,2300138740,Lewiston,David Costello,511,true
+ME,2300138740,Lewiston,Janet Mills,765,true
+ME,2300138740,Lewiston,Graham Platner,2484,true
+ME,2300138740,Lewiston,Andrea LaFlamme,14,true
+ME,2300140035,Lisbon,David Costello,124,true
+ME,2300140035,Lisbon,Janet Mills,170,true
+ME,2300140035,Lisbon,Graham Platner,709,true
+ME,2300140035,Lisbon,Andrea LaFlamme,5,true
+ME,2300140665,Livermore,David Costello,31,true
+ME,2300140665,Livermore,Janet Mills,44,true
+ME,2300140665,Livermore,Graham Platner,166,true
+ME,2300140665,Livermore,Andrea LaFlamme,0,true
+ME,2300140770,Livermore Falls,David Costello,23,true
+ME,2300140770,Livermore Falls,Janet Mills,35,true
+ME,2300140770,Livermore Falls,Graham Platner,152,true
+ME,2300140770,Livermore Falls,Andrea LaFlamme,0,true
+ME,2300144585,Mechanic Falls,David Costello,29,true
+ME,2300144585,Mechanic Falls,Janet Mills,48,true
+ME,2300144585,Mechanic Falls,Graham Platner,206,true
+ME,2300144585,Mechanic Falls,Andrea LaFlamme,0,true
+ME,2300146160,Minot,David Costello,35,true
+ME,2300146160,Minot,Janet Mills,55,true
+ME,2300146160,Minot,Graham Platner,234,true
+ME,2300146160,Minot,Andrea LaFlamme,1,true
+ME,2300160020,Poland,David Costello,79,true
+ME,2300160020,Poland,Janet Mills,129,true
+ME,2300160020,Poland,Graham Platner,473,true
+ME,2300160020,Poland,Andrea LaFlamme,1,true
+ME,2300164570,Sabattus,David Costello,50,true
+ME,2300164570,Sabattus,Janet Mills,68,true
+ME,2300164570,Sabattus,Graham Platner,303,true
+ME,2300164570,Sabattus,Andrea LaFlamme,3,true
+ME,2300177800,Turner,David Costello,43,true
+ME,2300177800,Turner,Janet Mills,128,true
+ME,2300177800,Turner,Graham Platner,337,true
+ME,2300177800,Turner,Andrea LaFlamme,0,true
+ME,2300179585,Wales,David Costello,20,true
+ME,2300179585,Wales,Janet Mills,23,true
+ME,2300179585,Wales,Graham Platner,78,true
+ME,2300179585,Wales,Andrea LaFlamme,0,true
+ME,2300300800,Allagash,David Costello,4,true
+ME,2300300800,Allagash,Janet Mills,2,true
+ME,2300300800,Allagash,Graham Platner,27,true
+ME,2300300800,Allagash,Andrea LaFlamme,0,true
+ME,2300301220,Amity,David Costello,2,true
+ME,2300301220,Amity,Janet Mills,3,true
+ME,2300301220,Amity,Graham Platner,8,true
+ME,2300301220,Amity,Andrea LaFlamme,0,true
+ME,,Ashland/T11 R4 WELS,David Costello,9,true
+ME,,Ashland/T11 R4 WELS,Janet Mills,12,true
+ME,,Ashland/T11 R4 WELS,Graham Platner,34,true
+ME,,Ashland/T11 R4 WELS,Andrea LaFlamme,0,true
+ME,,Benedicta/Silver Ridge Twp,David Costello,3,true
+ME,,Benedicta/Silver Ridge Twp,Janet Mills,5,true
+ME,,Benedicta/Silver Ridge Twp,Graham Platner,5,true
+ME,,Benedicta/Silver Ridge Twp,Andrea LaFlamme,0,true
+ME,2300305385,Blaine,David Costello,1,true
+ME,2300305385,Blaine,Janet Mills,5,true
+ME,2300305385,Blaine,Graham Platner,27,true
+ME,2300305385,Blaine,Andrea LaFlamme,0,true
+ME,2300307065,Bridgewater,David Costello,4,true
+ME,2300307065,Bridgewater,Janet Mills,3,true
+ME,2300307065,Bridgewater,Graham Platner,15,true
+ME,2300307065,Bridgewater,Andrea LaFlamme,0,true
+ME,,Caribou/Connor Twp,David Costello,67,true
+ME,,Caribou/Connor Twp,Janet Mills,129,true
+ME,,Caribou/Connor Twp,Graham Platner,333,true
+ME,,Caribou/Connor Twp,Andrea LaFlamme,1,true
+ME,2300311300,Castle Hill,David Costello,5,true
+ME,2300311300,Castle Hill,Janet Mills,6,true
+ME,2300311300,Castle Hill,Graham Platner,13,true
+ME,2300311300,Castle Hill,Andrea LaFlamme,2,true
+ME,2300311335,Caswell,David Costello,5,true
+ME,2300311335,Caswell,Janet Mills,6,true
+ME,2300311335,Caswell,Graham Platner,10,true
+ME,2300311335,Caswell,Andrea LaFlamme,0,true
+ME,2300312000,Chapman,David Costello,7,true
+ME,2300312000,Chapman,Janet Mills,11,true
+ME,2300312000,Chapman,Graham Platner,18,true
+ME,2300312000,Chapman,Andrea LaFlamme,0,true
+ME,,Cross Lake Twp (T17 R5),David Costello,2,true
+ME,,Cross Lake Twp (T17 R5),Janet Mills,6,true
+ME,,Cross Lake Twp (T17 R5),Graham Platner,13,true
+ME,,Cross Lake Twp (T17 R5),Andrea LaFlamme,0,true
+ME,2300315395,Crystal,David Costello,0,true
+ME,2300315395,Crystal,Janet Mills,4,true
+ME,2300315395,Crystal,Graham Platner,8,true
+ME,2300315395,Crystal,Andrea LaFlamme,0,true
+ME,2300315990,Cyr,David Costello,1,true
+ME,2300315990,Cyr,Janet Mills,3,true
+ME,2300315990,Cyr,Graham Platner,11,true
+ME,2300315990,Cyr,Andrea LaFlamme,0,true
+ME,2300319210,Dyer Brook,David Costello,3,true
+ME,2300319210,Dyer Brook,Janet Mills,0,true
+ME,2300319210,Dyer Brook,Graham Platner,11,true
+ME,2300319210,Dyer Brook,Andrea LaFlamme,0,true
+ME,,E Twp,David Costello,0,true
+ME,,E Twp,Janet Mills,0,true
+ME,,E Twp,Graham Platner,0,true
+ME,,E Twp,Andrea LaFlamme,0,true
+ME,,Eagle Lake/T15 R6 Twp,David Costello,32,true
+ME,,Eagle Lake/T15 R6 Twp,Janet Mills,35,true
+ME,,Eagle Lake/T15 R6 Twp,Graham Platner,61,true
+ME,,Eagle Lake/T15 R6 Twp,Andrea LaFlamme,0,true
+ME,2300321380,Easton,David Costello,8,true
+ME,2300321380,Easton,Janet Mills,10,true
+ME,2300321380,Easton,Graham Platner,55,true
+ME,2300321380,Easton,Andrea LaFlamme,1,true
+ME,2300325615,Fort Fairfield,David Costello,24,true
+ME,2300325615,Fort Fairfield,Janet Mills,55,true
+ME,2300325615,Fort Fairfield,Graham Platner,157,true
+ME,2300325615,Fort Fairfield,Andrea LaFlamme,1,true
+ME,2300325755,Fort Kent,David Costello,67,true
+ME,2300325755,Fort Kent,Janet Mills,101,true
+ME,2300325755,Fort Kent,Graham Platner,277,true
+ME,2300325755,Fort Kent,Andrea LaFlamme,4,true
+ME,2300326735,Frenchville,David Costello,16,true
+ME,2300326735,Frenchville,Janet Mills,16,true
+ME,2300326735,Frenchville,Graham Platner,63,true
+ME,2300326735,Frenchville,Andrea LaFlamme,0,true
+ME,2300327120,Garfield,David Costello,1,true
+ME,2300327120,Garfield,Janet Mills,1,true
+ME,2300327120,Garfield,Graham Platner,0,true
+ME,2300327120,Garfield,Andrea LaFlamme,0,true
+ME,2300327855,Glenwood,David Costello,0,true
+ME,2300327855,Glenwood,Janet Mills,0,true
+ME,2300327855,Glenwood,Graham Platner,0,true
+ME,2300327855,Glenwood,Andrea LaFlamme,0,true
+ME,2300328590,Grand Isle,David Costello,10,true
+ME,2300328590,Grand Isle,Janet Mills,6,true
+ME,2300328590,Grand Isle,Graham Platner,31,true
+ME,2300328590,Grand Isle,Andrea LaFlamme,1,true
+ME,2300330690,Hamlin,David Costello,4,true
+ME,2300330690,Hamlin,Janet Mills,3,true
+ME,2300330690,Hamlin,Graham Platner,15,true
+ME,2300330690,Hamlin,Andrea LaFlamme,0,true
+ME,2300330725,Hammond,David Costello,0,true
+ME,2300330725,Hammond,Janet Mills,1,true
+ME,2300330725,Hammond,Graham Platner,7,true
+ME,2300330725,Hammond,Andrea LaFlamme,0,true
+ME,2300332195,Haynesville,David Costello,0,true
+ME,2300332195,Haynesville,Janet Mills,2,true
+ME,2300332195,Haynesville,Graham Platner,8,true
+ME,2300332195,Haynesville,Andrea LaFlamme,0,true
+ME,2300332685,Hersey,David Costello,0,true
+ME,2300332685,Hersey,Janet Mills,1,true
+ME,2300332685,Hersey,Graham Platner,0,true
+ME,2300332685,Hersey,Andrea LaFlamme,0,true
+ME,,Hodgdon/Cary Twp,David Costello,4,true
+ME,,Hodgdon/Cary Twp,Janet Mills,14,true
+ME,,Hodgdon/Cary Twp,Graham Platner,39,true
+ME,,Hodgdon/Cary Twp,Andrea LaFlamme,0,true
+ME,2300333980,Houlton,David Costello,36,true
+ME,2300333980,Houlton,Janet Mills,65,true
+ME,2300333980,Houlton,Graham Platner,225,true
+ME,2300333980,Houlton,Andrea LaFlamme,0,true
+ME,2300335065,Island Falls,David Costello,8,true
+ME,2300335065,Island Falls,Janet Mills,8,true
+ME,2300335065,Island Falls,Graham Platner,36,true
+ME,2300335065,Island Falls,Andrea LaFlamme,0,true
+ME,2300339300,Limestone,David Costello,18,true
+ME,2300339300,Limestone,Janet Mills,38,true
+ME,2300339300,Limestone,Graham Platner,63,true
+ME,2300339300,Limestone,Andrea LaFlamme,1,true
+ME,,Linneus/Forkstown Twp,David Costello,5,true
+ME,,Linneus/Forkstown Twp,Janet Mills,6,true
+ME,,Linneus/Forkstown Twp,Graham Platner,26,true
+ME,,Linneus/Forkstown Twp,Andrea LaFlamme,0,true
+ME,2300340595,Littleton,David Costello,6,true
+ME,2300340595,Littleton,Janet Mills,18,true
+ME,2300340595,Littleton,Graham Platner,35,true
+ME,2300340595,Littleton,Andrea LaFlamme,0,true
+ME,2300341715,Ludlow,David Costello,1,true
+ME,2300341715,Ludlow,Janet Mills,2,true
+ME,2300341715,Ludlow,Graham Platner,23,true
+ME,2300341715,Ludlow,Andrea LaFlamme,0,true
+ME,2300342450,Macwahoc,David Costello,1,true
+ME,2300342450,Macwahoc,Janet Mills,0,true
+ME,2300342450,Macwahoc,Graham Platner,5,true
+ME,2300342450,Macwahoc,Andrea LaFlamme,0,true
+ME,2300342520,Madawaska,David Costello,50,true
+ME,2300342520,Madawaska,Janet Mills,110,true
+ME,2300342520,Madawaska,Graham Platner,338,true
+ME,2300342520,Madawaska,Andrea LaFlamme,0,true
+ME,,Madawaska Lake,David Costello,3,true
+ME,,Madawaska Lake,Janet Mills,6,true
+ME,,Madawaska Lake,Graham Platner,19,true
+ME,,Madawaska Lake,Andrea LaFlamme,0,true
+ME,2300343255,Mapleton,David Costello,13,true
+ME,2300343255,Mapleton,Janet Mills,20,true
+ME,2300343255,Mapleton,Graham Platner,77,true
+ME,2300343255,Mapleton,Andrea LaFlamme,0,true
+ME,2300343710,Mars Hill,David Costello,8,true
+ME,2300343710,Mars Hill,Janet Mills,13,true
+ME,2300343710,Mars Hill,Graham Platner,39,true
+ME,2300343710,Mars Hill,Andrea LaFlamme,0,true
+ME,2300343990,Masardis,David Costello,1,true
+ME,2300343990,Masardis,Janet Mills,3,true
+ME,2300343990,Masardis,Graham Platner,12,true
+ME,2300343990,Masardis,Andrea LaFlamme,0,true
+ME,2300345180,Merrill,David Costello,1,true
+ME,2300345180,Merrill,Janet Mills,3,true
+ME,2300345180,Merrill,Graham Platner,4,true
+ME,2300345180,Merrill,Andrea LaFlamme,0,true
+ME,2300346685,Monticello,David Costello,6,true
+ME,2300346685,Monticello,Janet Mills,8,true
+ME,2300346685,Monticello,Graham Platner,15,true
+ME,2300346685,Monticello,Andrea LaFlamme,0,true
+ME,2300347175,Moro,David Costello,1,true
+ME,2300347175,Moro,Janet Mills,1,true
+ME,2300347175,Moro,Graham Platner,1,true
+ME,2300347175,Moro,Andrea LaFlamme,0,true
+ME,2300348120,Nashville,David Costello,1,true
+ME,2300348120,Nashville,Janet Mills,0,true
+ME,2300348120,Nashville,Graham Platner,3,true
+ME,2300348120,Nashville,Andrea LaFlamme,0,true
+ME,2300348575,New Canada,David Costello,5,true
+ME,2300348575,New Canada,Janet Mills,5,true
+ME,2300348575,New Canada,Graham Platner,17,true
+ME,2300348575,New Canada,Andrea LaFlamme,0,true
+ME,2300348960,New Limerick,David Costello,1,true
+ME,2300348960,New Limerick,Janet Mills,1,true
+ME,2300348960,New Limerick,Graham Platner,19,true
+ME,2300348960,New Limerick,Andrea LaFlamme,0,true
+ME,2300349415,New Sweden,David Costello,10,true
+ME,2300349415,New Sweden,Janet Mills,16,true
+ME,2300349415,New Sweden,Graham Platner,46,true
+ME,2300349415,New Sweden,Andrea LaFlamme,0,true
+ME,2300354385,Oakfield,David Costello,5,true
+ME,2300354385,Oakfield,Janet Mills,9,true
+ME,2300354385,Oakfield,Graham Platner,21,true
+ME,2300354385,Oakfield,Andrea LaFlamme,0,true
+ME,2300355435,Orient,David Costello,0,true
+ME,2300355435,Orient,Janet Mills,0,true
+ME,2300355435,Orient,Graham Platner,12,true
+ME,2300355435,Orient,Andrea LaFlamme,0,true
+ME,,Oxbow North Twp,David Costello,0,true
+ME,,Oxbow North Twp,Janet Mills,0,true
+ME,,Oxbow North Twp,Graham Platner,4,true
+ME,,Oxbow North Twp,Andrea LaFlamme,0,true
+ME,2300358060,Perham,David Costello,1,true
+ME,2300358060,Perham,Janet Mills,5,true
+ME,2300358060,Perham,Graham Platner,17,true
+ME,2300358060,Perham,Andrea LaFlamme,0,true
+ME,2300360300,Portage Lake,David Costello,6,true
+ME,2300360300,Portage Lake,Janet Mills,9,true
+ME,2300360300,Portage Lake,Graham Platner,23,true
+ME,2300360300,Portage Lake,Andrea LaFlamme,0,true
+ME,2300360825,Presque Isle,David Costello,79,true
+ME,2300360825,Presque Isle,Janet Mills,144,true
+ME,2300360825,Presque Isle,Graham Platner,420,true
+ME,2300360825,Presque Isle,Andrea LaFlamme,3,true
+ME,2300362400,Reed,David Costello,0,true
+ME,2300362400,Reed,Janet Mills,2,true
+ME,2300362400,Reed,Graham Platner,6,true
+ME,2300362400,Reed,Andrea LaFlamme,0,true
+ME,,Saint Agatha/Sinclair,David Costello,13,true
+ME,,Saint Agatha/Sinclair,Janet Mills,21,true
+ME,,Saint Agatha/Sinclair,Graham Platner,71,true
+ME,,Saint Agatha/Sinclair,Andrea LaFlamme,0,true
+ME,,Saint Croix Twp (T8 R4 WELS),David Costello,0,true
+ME,,Saint Croix Twp (T8 R4 WELS),Janet Mills,0,true
+ME,,Saint Croix Twp (T8 R4 WELS),Graham Platner,0,true
+ME,,Saint Croix Twp (T8 R4 WELS),Andrea LaFlamme,0,true
+ME,2300365025,St. Francis,David Costello,8,true
+ME,2300365025,St. Francis,Janet Mills,9,true
+ME,2300365025,St. Francis,Graham Platner,40,true
+ME,2300365025,St. Francis,Andrea LaFlamme,0,true
+ME,2300365200,St. John,David Costello,5,true
+ME,2300365200,St. John,Janet Mills,8,true
+ME,2300365200,St. John,Graham Platner,18,true
+ME,2300365200,St. John,Andrea LaFlamme,0,true
+ME,2300367790,Sherman,David Costello,4,true
+ME,2300367790,Sherman,Janet Mills,14,true
+ME,2300367790,Sherman,Graham Platner,23,true
+ME,2300367790,Sherman,Andrea LaFlamme,0,true
+ME,2300369260,Smyrna,David Costello,1,true
+ME,2300369260,Smyrna,Janet Mills,4,true
+ME,2300369260,Smyrna,Graham Platner,9,true
+ME,2300369260,Smyrna,Andrea LaFlamme,0,true
+ME,2300374405,Stockholm,David Costello,3,true
+ME,2300374405,Stockholm,Janet Mills,9,true
+ME,2300374405,Stockholm,Graham Platner,26,true
+ME,2300374405,Stockholm,Andrea LaFlamme,0,true
+ME,,T11 R4 WELS,David Costello,0,true
+ME,,T11 R4 WELS,Janet Mills,1,true
+ME,,T11 R4 WELS,Graham Platner,1,true
+ME,,T11 R4 WELS,Andrea LaFlamme,3,true
+ME,,T15 R6 WELS,David Costello,0,true
+ME,,T15 R6 WELS,Janet Mills,0,true
+ME,,T15 R6 WELS,Graham Platner,0,true
+ME,,T15 R6 WELS,Andrea LaFlamme,0,true
+ME,,T7 R5 WELS Twp,David Costello,0,true
+ME,,T7 R5 WELS Twp,Janet Mills,0,true
+ME,,T7 R5 WELS Twp,Graham Platner,0,true
+ME,,T7 R5 WELS Twp,Andrea LaFlamme,0,true
+ME,,TD R2 WELS,David Costello,0,true
+ME,,TD R2 WELS,Janet Mills,0,true
+ME,,TD R2 WELS,Graham Platner,3,true
+ME,,TD R2 WELS,Andrea LaFlamme,0,true
+ME,2300378570,Van Buren,David Costello,28,true
+ME,2300378570,Van Buren,Janet Mills,48,true
+ME,2300378570,Van Buren,Graham Platner,114,true
+ME,2300378570,Van Buren,Andrea LaFlamme,0,true
+ME,2300379270,Wade,David Costello,3,true
+ME,2300379270,Wade,Janet Mills,6,true
+ME,2300379270,Wade,Graham Platner,8,true
+ME,2300379270,Wade,Andrea LaFlamme,0,true
+ME,2300379865,Wallagrass,David Costello,3,true
+ME,2300379865,Wallagrass,Janet Mills,12,true
+ME,2300379865,Wallagrass,Graham Platner,47,true
+ME,2300379865,Wallagrass,Andrea LaFlamme,0,true
+ME,2300380285,Washburn,David Costello,8,true
+ME,2300380285,Washburn,Janet Mills,14,true
+ME,2300380285,Washburn,Graham Platner,51,true
+ME,2300380285,Washburn,Andrea LaFlamme,0,true
+ME,2300382770,Westfield,David Costello,3,true
+ME,2300382770,Westfield,Janet Mills,6,true
+ME,2300382770,Westfield,Graham Platner,16,true
+ME,2300382770,Westfield,Andrea LaFlamme,0,true
+ME,2300383540,Westmanland,David Costello,0,true
+ME,2300383540,Westmanland,Janet Mills,0,true
+ME,2300383540,Westmanland,Graham Platner,2,true
+ME,2300383540,Westmanland,Andrea LaFlamme,0,true
+ME,,Weston/Bancroft Twp,David Costello,4,true
+ME,,Weston/Bancroft Twp,Janet Mills,11,true
+ME,,Weston/Bancroft Twp,Graham Platner,5,true
+ME,,Weston/Bancroft Twp,Andrea LaFlamme,0,true
+ME,2300386865,Winterville,David Costello,1,true
+ME,2300386865,Winterville,Janet Mills,7,true
+ME,2300386865,Winterville,Graham Platner,13,true
+ME,2300386865,Winterville,Andrea LaFlamme,0,true
+ME,2300387215,Woodland,David Costello,7,true
+ME,2300387215,Woodland,Janet Mills,8,true
+ME,2300387215,Woodland,Graham Platner,54,true
+ME,2300387215,Woodland,Andrea LaFlamme,0,true
+ME,2300502655,Baldwin,David Costello,8,true
+ME,2300502655,Baldwin,Janet Mills,21,true
+ME,2300502655,Baldwin,Graham Platner,103,true
+ME,2300502655,Baldwin,Andrea LaFlamme,1,true
+ME,2300507170,Bridgton,David Costello,53,true
+ME,2300507170,Bridgton,Janet Mills,166,true
+ME,2300507170,Bridgton,Graham Platner,638,true
+ME,2300507170,Bridgton,Andrea LaFlamme,1,true
+ME,2300508430,Brunswick,David Costello,610,true
+ME,2300508430,Brunswick,Janet Mills,1172,true
+ME,2300508430,Brunswick,Graham Platner,4268,true
+ME,2300508430,Brunswick,Andrea LaFlamme,36,true
+ME,2300510180,Cape Elizabeth,David Costello,197,true
+ME,2300510180,Cape Elizabeth,Janet Mills,943,true
+ME,2300510180,Cape Elizabeth,Graham Platner,2040,true
+ME,2300510180,Cape Elizabeth,Andrea LaFlamme,10,true
+ME,2300511125,Casco,David Costello,36,true
+ME,2300511125,Casco,Janet Mills,90,true
+ME,2300511125,Casco,Graham Platner,342,true
+ME,2300511125,Casco,Andrea LaFlamme,3,true
+ME,2300512300,Chebeague Island,David Costello,6,true
+ME,2300512300,Chebeague Island,Janet Mills,35,true
+ME,2300512300,Chebeague Island,Graham Platner,128,true
+ME,2300512300,Chebeague Island,Andrea LaFlamme,0,true
+ME,2300515430,Cumberland,David Costello,221,true
+ME,2300515430,Cumberland,Janet Mills,619,true
+ME,2300515430,Cumberland,Graham Platner,1782,true
+ME,2300515430,Cumberland,Andrea LaFlamme,5,true
+ME,2300524495,Falmouth,David Costello,278,true
+ME,2300524495,Falmouth,Janet Mills,996,true
+ME,2300524495,Falmouth,Graham Platner,2280,true
+ME,2300524495,Falmouth,Andrea LaFlamme,5,true
+ME,2300526525,Freeport,David Costello,157,true
+ME,2300526525,Freeport,Janet Mills,565,true
+ME,2300526525,Freeport,Graham Platner,1831,true
+ME,2300526525,Freeport,Andrea LaFlamme,8,true
+ME,2300527025,Frye Island,David Costello,1,true
+ME,2300527025,Frye Island,Janet Mills,3,true
+ME,2300527025,Frye Island,Graham Platner,4,true
+ME,2300527025,Frye Island,Andrea LaFlamme,0,true
+ME,2300528240,Gorham,David Costello,266,true
+ME,2300528240,Gorham,Janet Mills,680,true
+ME,2300528240,Gorham,Graham Platner,2429,true
+ME,2300528240,Gorham,Andrea LaFlamme,25,true
+ME,2300528870,Gray,David Costello,127,true
+ME,2300528870,Gray,Janet Mills,230,true
+ME,2300528870,Gray,Graham Platner,1019,true
+ME,2300528870,Gray,Andrea LaFlamme,0,true
+ME,2300531390,Harpswell,David Costello,141,true
+ME,2300531390,Harpswell,Janet Mills,286,true
+ME,2300531390,Harpswell,Graham Platner,978,true
+ME,2300531390,Harpswell,Andrea LaFlamme,4,true
+ME,2300531600,Harrison,David Costello,28,true
+ME,2300531600,Harrison,Janet Mills,80,true
+ME,2300531600,Harrison,Graham Platner,285,true
+ME,2300531600,Harrison,Andrea LaFlamme,0,true
+ME,2300541067,Long Island,David Costello,8,true
+ME,2300541067,Long Island,Janet Mills,23,true
+ME,2300541067,Long Island,Graham Platner,56,true
+ME,2300541067,Long Island,Andrea LaFlamme,0,true
+ME,2300548085,Naples,David Costello,33,true
+ME,2300548085,Naples,Janet Mills,102,true
+ME,2300548085,Naples,Graham Platner,320,true
+ME,2300548085,Naples,Andrea LaFlamme,0,true
+ME,2300548820,New Gloucester,David Costello,69,true
+ME,2300548820,New Gloucester,Janet Mills,136,true
+ME,2300548820,New Gloucester,Graham Platner,651,true
+ME,2300548820,New Gloucester,Andrea LaFlamme,2,true
+ME,2300553860,North Yarmouth,David Costello,68,true
+ME,2300553860,North Yarmouth,Janet Mills,253,true
+ME,2300553860,North Yarmouth,Graham Platner,795,true
+ME,2300553860,North Yarmouth,Andrea LaFlamme,3,true
+ME,2300560545,Portland,David Costello,948,true
+ME,2300560545,Portland,Janet Mills,3227,true
+ME,2300560545,Portland,Graham Platner,13907,true
+ME,2300560545,Portland,Andrea LaFlamme,142,true
+ME,2300560685,Pownal,David Costello,30,true
+ME,2300560685,Pownal,Janet Mills,78,true
+ME,2300560685,Pownal,Graham Platner,353,true
+ME,2300560685,Pownal,Andrea LaFlamme,1,true
+ME,2300561945,Raymond,David Costello,71,true
+ME,2300561945,Raymond,Janet Mills,173,true
+ME,2300561945,Raymond,Graham Platner,599,true
+ME,2300561945,Raymond,Andrea LaFlamme,4,true
+ME,2300566145,Scarborough,David Costello,400,true
+ME,2300566145,Scarborough,Janet Mills,1365,true
+ME,2300566145,Scarborough,Graham Platner,3274,true
+ME,2300566145,Scarborough,Andrea LaFlamme,27,true
+ME,2300566775,Sebago,David Costello,21,true
+ME,2300566775,Sebago,Janet Mills,49,true
+ME,2300566775,Sebago,Graham Platner,174,true
+ME,2300566775,Sebago,Andrea LaFlamme,0,true
+ME,2300571990,South Portland,David Costello,438,true
+ME,2300571990,South Portland,Janet Mills,1299,true
+ME,2300571990,South Portland,Graham Platner,4817,true
+ME,2300571990,South Portland,Andrea LaFlamme,28,true
+ME,2300573670,Standish,David Costello,118,true
+ME,2300573670,Standish,Janet Mills,207,true
+ME,2300573670,Standish,Graham Platner,891,true
+ME,2300573670,Standish,Andrea LaFlamme,5,true
+ME,2300582105,Westbrook,David Costello,314,true
+ME,2300582105,Westbrook,Janet Mills,623,true
+ME,2300582105,Westbrook,Graham Platner,2421,true
+ME,2300582105,Westbrook,Andrea LaFlamme,19,true
+ME,2300586025,Windham,David Costello,191,true
+ME,2300586025,Windham,Janet Mills,459,true
+ME,2300586025,Windham,Graham Platner,1917,true
+ME,2300586025,Windham,Andrea LaFlamme,6,true
+ME,2300587845,Yarmouth,David Costello,234,true
+ME,2300587845,Yarmouth,Janet Mills,787,true
+ME,2300587845,Yarmouth,Graham Platner,2038,true
+ME,2300587845,Yarmouth,Andrea LaFlamme,7,true
+ME,2300702235,Avon,David Costello,2,true
+ME,2300702235,Avon,Janet Mills,5,true
+ME,2300702235,Avon,Graham Platner,32,true
+ME,2300702235,Avon,Andrea LaFlamme,0,true
+ME,2300710740,Carrabassett Valley,David Costello,15,true
+ME,2300710740,Carrabassett Valley,Janet Mills,32,true
+ME,2300710740,Carrabassett Valley,Graham Platner,132,true
+ME,2300710740,Carrabassett Valley,Andrea LaFlamme,1,true
+ME,2300710915,Carthage,David Costello,4,true
+ME,2300710915,Carthage,Janet Mills,11,true
+ME,2300710915,Carthage,Graham Platner,14,true
+ME,2300710915,Carthage,Andrea LaFlamme,0,true
+ME,2300712595,Chesterville,David Costello,8,true
+ME,2300712595,Chesterville,Janet Mills,33,true
+ME,2300712595,Chesterville,Graham Platner,83,true
+ME,2300712595,Chesterville,Andrea LaFlamme,1,true
+ME,2300714205,Coplin,David Costello,3,true
+ME,2300714205,Coplin,Janet Mills,9,true
+ME,2300714205,Coplin,Graham Platner,14,true
+ME,2300714205,Coplin,Andrea LaFlamme,0,true
+ME,2300716165,Dallas,David Costello,5,true
+ME,2300716165,Dallas,Janet Mills,14,true
+ME,2300716165,Dallas,Graham Platner,41,true
+ME,2300716165,Dallas,Andrea LaFlamme,0,true
+ME,,Eustis/Twps,David Costello,3,true
+ME,,Eustis/Twps,Janet Mills,13,true
+ME,,Eustis/Twps,Graham Platner,60,true
+ME,,Eustis/Twps,Andrea LaFlamme,0,true
+ME,2300724775,Farmington,David Costello,46,true
+ME,2300724775,Farmington,Janet Mills,197,true
+ME,2300724775,Farmington,Graham Platner,584,true
+ME,2300724775,Farmington,Andrea LaFlamme,7,true
+ME,2300734820,Industry,David Costello,9,true
+ME,2300734820,Industry,Janet Mills,22,true
+ME,2300734820,Industry,Graham Platner,75,true
+ME,2300734820,Industry,Andrea LaFlamme,0,true
+ME,2300735625,Jay,David Costello,68,true
+ME,2300735625,Jay,Janet Mills,98,true
+ME,2300735625,Jay,Graham Platner,347,true
+ME,2300735625,Jay,Andrea LaFlamme,0,true
+ME,2300737025,Kingfield,David Costello,18,true
+ME,2300737025,Kingfield,Janet Mills,17,true
+ME,2300737025,Kingfield,Graham Platner,146,true
+ME,2300737025,Kingfield,Andrea LaFlamme,0,true
+ME,2300749345,New Sharon,David Costello,15,true
+ME,2300749345,New Sharon,Janet Mills,36,true
+ME,2300749345,New Sharon,Graham Platner,150,true
+ME,2300749345,New Sharon,Andrea LaFlamme,0,true
+ME,2300749520,New Vineyard,David Costello,5,true
+ME,2300749520,New Vineyard,Janet Mills,10,true
+ME,2300749520,New Vineyard,Graham Platner,52,true
+ME,2300749520,New Vineyard,Andrea LaFlamme,1,true
+ME,,Phillips/Madrid Twp,David Costello,23,true
+ME,,Phillips/Madrid Twp,Janet Mills,23,true
+ME,,Phillips/Madrid Twp,Graham Platner,84,true
+ME,,Phillips/Madrid Twp,Andrea LaFlamme,0,true
+ME,,Rangeley/Adamstown Twp,David Costello,8,true
+ME,,Rangeley/Adamstown Twp,Janet Mills,35,true
+ME,,Rangeley/Adamstown Twp,Graham Platner,123,true
+ME,,Rangeley/Adamstown Twp,Andrea LaFlamme,2,true
+ME,,Rangeley Plt,David Costello,4,true
+ME,,Rangeley Plt,Janet Mills,5,true
+ME,,Rangeley Plt,Graham Platner,20,true
+ME,,Rangeley Plt,Andrea LaFlamme,1,true
+ME,2300765655,Sandy River,David Costello,2,true
+ME,2300765655,Sandy River,Janet Mills,7,true
+ME,2300765655,Sandy River,Graham Platner,31,true
+ME,2300765655,Sandy River,Andrea LaFlamme,0,true
+ME,,Strong/Freeman Twp/Salem Twp,David Costello,19,true
+ME,,Strong/Freeman Twp/Salem Twp,Janet Mills,29,true
+ME,,Strong/Freeman Twp/Salem Twp,Graham Platner,89,true
+ME,,Strong/Freeman Twp/Salem Twp,Andrea LaFlamme,0,true
+ME,2300775980,Temple,David Costello,5,true
+ME,2300775980,Temple,Janet Mills,15,true
+ME,2300775980,Temple,Graham Platner,69,true
+ME,2300775980,Temple,Andrea LaFlamme,1,true
+ME,2300781300,Weld,David Costello,8,true
+ME,2300781300,Weld,Janet Mills,13,true
+ME,2300781300,Weld,Graham Platner,47,true
+ME,2300781300,Weld,Andrea LaFlamme,0,true
+ME,,Wilton/Perkins/Washington Twp,David Costello,34,true
+ME,,Wilton/Perkins/Washington Twp,Janet Mills,110,true
+ME,,Wilton/Perkins/Washington Twp,Graham Platner,307,true
+ME,,Wilton/Perkins/Washington Twp,Andrea LaFlamme,0,true
+ME,2300787680,Wyman,David Costello,1,true
+ME,2300787680,Wyman,Janet Mills,0,true
+ME,2300787680,Wyman,Graham Platner,0,true
+ME,2300787680,Wyman,Andrea LaFlamme,0,true
+ME,2300901185,Amherst,David Costello,0,true
+ME,2300901185,Amherst,Janet Mills,7,true
+ME,2300901185,Amherst,Graham Platner,34,true
+ME,2300901185,Amherst,Andrea LaFlamme,0,true
+ME,2300902165,Aurora,David Costello,1,true
+ME,2300902165,Aurora,Janet Mills,1,true
+ME,2300902165,Aurora,Graham Platner,8,true
+ME,2300902165,Aurora,Andrea LaFlamme,0,true
+ME,2300902865,Bar Harbor,David Costello,52,true
+ME,2300902865,Bar Harbor,Janet Mills,219,true
+ME,2300902865,Bar Harbor,Graham Platner,1359,true
+ME,2300902865,Bar Harbor,Andrea LaFlamme,13,true
+ME,2300905700,Blue Hill,David Costello,30,true
+ME,2300905700,Blue Hill,Janet Mills,121,true
+ME,2300905700,Blue Hill,Graham Platner,787,true
+ME,2300905700,Blue Hill,Andrea LaFlamme,6,true
+ME,2300907800,Brooklin,David Costello,10,true
+ME,2300907800,Brooklin,Janet Mills,38,true
+ME,2300907800,Brooklin,Graham Platner,228,true
+ME,2300907800,Brooklin,Andrea LaFlamme,0,true
+ME,2300907975,Brooksville,David Costello,15,true
+ME,2300907975,Brooksville,Janet Mills,43,true
+ME,2300907975,Brooksville,Graham Platner,243,true
+ME,2300907975,Brooksville,Andrea LaFlamme,3,true
+ME,2300908815,Bucksport,David Costello,40,true
+ME,2300908815,Bucksport,Janet Mills,68,true
+ME,2300908815,Bucksport,Graham Platner,479,true
+ME,2300908815,Bucksport,Andrea LaFlamme,10,true
+ME,2300911265,Castine,David Costello,6,true
+ME,2300911265,Castine,Janet Mills,32,true
+ME,2300911265,Castine,Graham Platner,190,true
+ME,2300911265,Castine,Andrea LaFlamme,2,true
+ME,2300914905,Cranberry Isles,David Costello,4,true
+ME,2300914905,Cranberry Isles,Janet Mills,8,true
+ME,2300914905,Cranberry Isles,Graham Platner,48,true
+ME,2300914905,Cranberry Isles,Andrea LaFlamme,0,true
+ME,2300916935,Dedham,David Costello,24,true
+ME,2300916935,Dedham,Janet Mills,65,true
+ME,2300916935,Dedham,Graham Platner,199,true
+ME,2300916935,Dedham,Andrea LaFlamme,3,true
+ME,2300917145,Deer Isle,David Costello,36,true
+ME,2300917145,Deer Isle,Janet Mills,107,true
+ME,2300917145,Deer Isle,Graham Platner,352,true
+ME,2300917145,Deer Isle,Andrea LaFlamme,2,true
+ME,2300919770,Eastbrook,David Costello,2,true
+ME,2300919770,Eastbrook,Janet Mills,4,true
+ME,2300919770,Eastbrook,Graham Platner,31,true
+ME,2300919770,Eastbrook,Andrea LaFlamme,0,true
+ME,2300923200,Ellsworth,David Costello,74,true
+ME,2300923200,Ellsworth,Janet Mills,153,true
+ME,2300923200,Ellsworth,Graham Platner,944,true
+ME,2300923200,Ellsworth,Andrea LaFlamme,3,true
+ME,,Franklin/t10 SD/T9 SD,David Costello,17,true
+ME,,Franklin/t10 SD/T9 SD,Janet Mills,27,true
+ME,,Franklin/t10 SD/T9 SD,Graham Platner,186,true
+ME,,Franklin/t10 SD/T9 SD,Andrea LaFlamme,0,true
+ME,2300926595,Frenchboro,David Costello,1,true
+ME,2300926595,Frenchboro,Janet Mills,0,true
+ME,2300926595,Frenchboro,Graham Platner,5,true
+ME,2300926595,Frenchboro,Andrea LaFlamme,0,true
+ME,2300928450,Gouldsboro,David Costello,12,true
+ME,2300928450,Gouldsboro,Janet Mills,56,true
+ME,2300928450,Gouldsboro,Graham Platner,267,true
+ME,2300928450,Gouldsboro,Andrea LaFlamme,0,true
+ME,2300928975,Great Pond,David Costello,4,true
+ME,2300928975,Great Pond,Janet Mills,1,true
+ME,2300928975,Great Pond,Graham Platner,7,true
+ME,2300928975,Great Pond,Andrea LaFlamme,0,true
+ME,2300930970,Hancock,David Costello,24,true
+ME,2300930970,Hancock,Janet Mills,30,true
+ME,2300930970,Hancock,Graham Platner,315,true
+ME,2300930970,Hancock,Andrea LaFlamme,2,true
+ME,2300938180,Lamoine,David Costello,16,true
+ME,2300938180,Lamoine,Janet Mills,58,true
+ME,2300938180,Lamoine,Graham Platner,322,true
+ME,2300938180,Lamoine,Andrea LaFlamme,2,true
+ME,2300943430,Mariaville,David Costello,7,true
+ME,2300943430,Mariaville,Janet Mills,10,true
+ME,2300943430,Mariaville,Graham Platner,55,true
+ME,2300943430,Mariaville,Andrea LaFlamme,1,true
+ME,2300947630,Mount Desert,David Costello,20,true
+ME,2300947630,Mount Desert,Janet Mills,48,true
+ME,2300947630,Mount Desert,Graham Platner,534,true
+ME,2300947630,Mount Desert,Andrea LaFlamme,5,true
+ME,2300955505,Orland,David Costello,22,true
+ME,2300955505,Orland,Janet Mills,47,true
+ME,2300955505,Orland,Graham Platner,297,true
+ME,2300955505,Orland,Andrea LaFlamme,1,true
+ME,2300955855,Osborn,David Costello,0,true
+ME,2300955855,Osborn,Janet Mills,0,true
+ME,2300955855,Osborn,Graham Platner,2,true
+ME,2300955855,Osborn,Andrea LaFlamme,0,true
+ME,2300955890,Otis,David Costello,9,true
+ME,2300955890,Otis,Janet Mills,22,true
+ME,2300955890,Otis,Graham Platner,37,true
+ME,2300955890,Otis,Andrea LaFlamme,0,true
+ME,2300957920,Penobscot,David Costello,18,true
+ME,2300957920,Penobscot,Janet Mills,31,true
+ME,2300957920,Penobscot,Graham Platner,221,true
+ME,2300957920,Penobscot,Andrea LaFlamme,3,true
+ME,2300967300,Sedgwick,David Costello,15,true
+ME,2300967300,Sedgwick,Janet Mills,38,true
+ME,2300967300,Sedgwick,Graham Platner,280,true
+ME,2300967300,Sedgwick,Andrea LaFlamme,5,true
+ME,2300969750,Sorrento,David Costello,1,true
+ME,2300969750,Sorrento,Janet Mills,9,true
+ME,2300969750,Sorrento,Graham Platner,63,true
+ME,2300969750,Sorrento,Andrea LaFlamme,0,true
+ME,2300972865,Southwest Harbor,David Costello,17,true
+ME,2300972865,Southwest Harbor,Janet Mills,63,true
+ME,2300972865,Southwest Harbor,Graham Platner,381,true
+ME,2300972865,Southwest Harbor,Andrea LaFlamme,4,true
+ME,2300974580,Stonington,David Costello,9,true
+ME,2300974580,Stonington,Janet Mills,57,true
+ME,2300974580,Stonington,Graham Platner,143,true
+ME,2300974580,Stonington,Andrea LaFlamme,2,true
+ME,2300974965,Sullivan,David Costello,11,true
+ME,2300974965,Sullivan,Janet Mills,18,true
+ME,2300974965,Sullivan,Graham Platner,189,true
+ME,2300974965,Sullivan,Andrea LaFlamme,0,true
+ME,2300975280,Surry,David Costello,22,true
+ME,2300975280,Surry,Janet Mills,56,true
+ME,2300975280,Surry,Graham Platner,316,true
+ME,2300975280,Surry,Andrea LaFlamme,1,true
+ME,2300975455,Swans Island,David Costello,4,true
+ME,2300975455,Swans Island,Janet Mills,17,true
+ME,2300975455,Swans Island,Graham Platner,44,true
+ME,2300975455,Swans Island,Andrea LaFlamme,0,true
+ME,,T22 MD,David Costello,0,true
+ME,,T22 MD,Janet Mills,0,true
+ME,,T22 MD,Graham Platner,0,true
+ME,,T22 MD,Andrea LaFlamme,0,true
+ME,,T3 ND,David Costello,0,true
+ME,,T3 ND,Janet Mills,0,true
+ME,,T3 ND,Graham Platner,2,true
+ME,,T3 ND,Andrea LaFlamme,0,true
+ME,2300977345,Tremont,David Costello,3,true
+ME,2300977345,Tremont,Janet Mills,50,true
+ME,2300977345,Tremont,Graham Platner,257,true
+ME,2300977345,Tremont,Andrea LaFlamme,0,true
+ME,2300977415,Trenton,David Costello,15,true
+ME,2300977415,Trenton,Janet Mills,27,true
+ME,2300977415,Trenton,Graham Platner,224,true
+ME,2300977415,Trenton,Andrea LaFlamme,1,true
+ME,2300978925,Verona Island,David Costello,7,true
+ME,2300978925,Verona Island,Janet Mills,6,true
+ME,2300978925,Verona Island,Graham Platner,55,true
+ME,2300978925,Verona Island,Andrea LaFlamme,2,true
+ME,2300980040,Waltham,David Costello,2,true
+ME,2300980040,Waltham,Janet Mills,4,true
+ME,2300980040,Waltham,Graham Platner,28,true
+ME,2300980040,Waltham,Andrea LaFlamme,0,true
+ME,2300986655,Winter Harbor,David Costello,5,true
+ME,2300986655,Winter Harbor,Janet Mills,12,true
+ME,2300986655,Winter Harbor,Graham Platner,68,true
+ME,2300986655,Winter Harbor,Andrea LaFlamme,1,true
+ME,,Albion/Unity Twp,David Costello,19,true
+ME,,Albion/Unity Twp,Janet Mills,36,true
+ME,,Albion/Unity Twp,Graham Platner,122,true
+ME,,Albion/Unity Twp,Andrea LaFlamme,0,true
+ME,2301102100,Augusta,David Costello,246,true
+ME,2301102100,Augusta,Janet Mills,505,true
+ME,2301102100,Augusta,Graham Platner,1708,true
+ME,2301102100,Augusta,Andrea LaFlamme,37,true
+ME,2301104020,Belgrade,David Costello,61,true
+ME,2301104020,Belgrade,Janet Mills,108,true
+ME,2301104020,Belgrade,Graham Platner,348,true
+ME,2301104020,Belgrade,Andrea LaFlamme,2,true
+ME,2301104475,Benton,David Costello,30,true
+ME,2301104475,Benton,Janet Mills,37,true
+ME,2301104475,Benton,Graham Platner,140,true
+ME,2301104475,Benton,Andrea LaFlamme,2,true
+ME,2301112350,Chelsea,David Costello,27,true
+ME,2301112350,Chelsea,Janet Mills,56,true
+ME,2301112350,Chelsea,Graham Platner,201,true
+ME,2301112350,Chelsea,Andrea LaFlamme,2,true
+ME,2301112735,China,David Costello,51,true
+ME,2301112735,China,Janet Mills,86,true
+ME,2301112735,China,Graham Platner,340,true
+ME,2301112735,China,Andrea LaFlamme,3,true
+ME,2301113470,Clinton,David Costello,32,true
+ME,2301113470,Clinton,Janet Mills,44,true
+ME,2301113470,Clinton,Graham Platner,163,true
+ME,2301113470,Clinton,Andrea LaFlamme,6,true
+ME,2301124670,Farmingdale,David Costello,47,true
+ME,2301124670,Farmingdale,Janet Mills,99,true
+ME,2301124670,Farmingdale,Graham Platner,348,true
+ME,2301124670,Farmingdale,Andrea LaFlamme,1,true
+ME,2301124950,Fayette,David Costello,11,true
+ME,2301124950,Fayette,Janet Mills,50,true
+ME,2301124950,Fayette,Graham Platner,171,true
+ME,2301124950,Fayette,Andrea LaFlamme,1,true
+ME,2301127085,Gardiner,David Costello,79,true
+ME,2301127085,Gardiner,Janet Mills,138,true
+ME,2301127085,Gardiner,Graham Platner,652,true
+ME,2301127085,Gardiner,Andrea LaFlamme,0,true
+ME,2301130550,Hallowell,David Costello,55,true
+ME,2301130550,Hallowell,Janet Mills,181,true
+ME,2301130550,Hallowell,Graham Platner,684,true
+ME,2301130550,Hallowell,Andrea LaFlamme,4,true
+ME,2301140175,Litchfield,David Costello,43,true
+ME,2301140175,Litchfield,Janet Mills,77,true
+ME,2301140175,Litchfield,Graham Platner,295,true
+ME,2301140175,Litchfield,Andrea LaFlamme,0,true
+ME,2301143080,Manchester,David Costello,49,true
+ME,2301143080,Manchester,Janet Mills,76,true
+ME,2301143080,Manchester,Graham Platner,270,true
+ME,2301143080,Manchester,Andrea LaFlamme,1,true
+ME,2301146405,Monmouth,David Costello,64,true
+ME,2301146405,Monmouth,Janet Mills,82,true
+ME,2301146405,Monmouth,Graham Platner,344,true
+ME,2301146405,Monmouth,Andrea LaFlamme,0,true
+ME,2301147770,Mount Vernon,David Costello,28,true
+ME,2301147770,Mount Vernon,Janet Mills,77,true
+ME,2301147770,Mount Vernon,Graham Platner,242,true
+ME,2301147770,Mount Vernon,Andrea LaFlamme,4,true
+ME,2301154560,Oakland,David Costello,75,true
+ME,2301154560,Oakland,Janet Mills,154,true
+ME,2301154560,Oakland,Graham Platner,452,true
+ME,2301154560,Oakland,Andrea LaFlamme,0,true
+ME,2301159110,Pittston,David Costello,41,true
+ME,2301159110,Pittston,Janet Mills,65,true
+ME,2301159110,Pittston,Graham Platner,241,true
+ME,2301159110,Pittston,Andrea LaFlamme,0,true
+ME,2301161700,Randolph,David Costello,35,true
+ME,2301161700,Randolph,Janet Mills,29,true
+ME,2301161700,Randolph,Graham Platner,147,true
+ME,2301161700,Randolph,Andrea LaFlamme,0,true
+ME,2301162190,Readfield,David Costello,51,true
+ME,2301162190,Readfield,Janet Mills,96,true
+ME,2301162190,Readfield,Graham Platner,314,true
+ME,2301162190,Readfield,Andrea LaFlamme,2,true
+ME,2301163835,Rome,David Costello,16,true
+ME,2301163835,Rome,Janet Mills,27,true
+ME,2301163835,Rome,Graham Platner,138,true
+ME,2301163835,Rome,Andrea LaFlamme,0,true
+ME,2301168385,Sidney,David Costello,45,true
+ME,2301168385,Sidney,Janet Mills,109,true
+ME,2301168385,Sidney,Graham Platner,345,true
+ME,2301168385,Sidney,Andrea LaFlamme,4,true
+ME,2301178745,Vassalboro,David Costello,42,true
+ME,2301178745,Vassalboro,Janet Mills,96,true
+ME,2301178745,Vassalboro,Graham Platner,327,true
+ME,2301178745,Vassalboro,Andrea LaFlamme,0,true
+ME,2301179025,Vienna,David Costello,5,true
+ME,2301179025,Vienna,Janet Mills,12,true
+ME,2301179025,Vienna,Graham Platner,93,true
+ME,2301179025,Vienna,Andrea LaFlamme,0,true
+ME,2301180740,Waterville,David Costello,156,true
+ME,2301180740,Waterville,Janet Mills,408,true
+ME,2301180740,Waterville,Graham Platner,1160,true
+ME,2301180740,Waterville,Andrea LaFlamme,13,true
+ME,2301180880,Wayne,David Costello,20,true
+ME,2301180880,Wayne,Janet Mills,59,true
+ME,2301180880,Wayne,Graham Platner,207,true
+ME,2301180880,Wayne,Andrea LaFlamme,1,true
+ME,2301182945,West Gardiner,David Costello,56,true
+ME,2301182945,West Gardiner,Janet Mills,89,true
+ME,2301182945,West Gardiner,Graham Platner,356,true
+ME,2301182945,West Gardiner,Andrea LaFlamme,7,true
+ME,2301186165,Windsor,David Costello,18,true
+ME,2301186165,Windsor,Janet Mills,23,true
+ME,2301186165,Windsor,Graham Platner,141,true
+ME,2301186165,Windsor,Andrea LaFlamme,1,true
+ME,2301186515,Winslow,David Costello,94,true
+ME,2301186515,Winslow,Janet Mills,195,true
+ME,2301186515,Winslow,Graham Platner,668,true
+ME,2301186515,Winslow,Andrea LaFlamme,3,true
+ME,2301186970,Winthrop,David Costello,82,true
+ME,2301186970,Winthrop,Janet Mills,192,true
+ME,2301186970,Winthrop,Graham Platner,679,true
+ME,2301186970,Winthrop,Andrea LaFlamme,5,true
+ME,2301301465,Appleton,David Costello,21,true
+ME,2301301465,Appleton,Janet Mills,34,true
+ME,2301301465,Appleton,Graham Platner,249,true
+ME,2301301465,Appleton,Andrea LaFlamme,3,true
+ME,2301309725,Camden,David Costello,93,true
+ME,2301309725,Camden,Janet Mills,312,true
+ME,2301309725,Camden,Graham Platner,1505,true
+ME,2301309725,Camden,Andrea LaFlamme,1,true
+ME,2301315780,Cushing,David Costello,16,true
+ME,2301315780,Cushing,Janet Mills,52,true
+ME,2301315780,Cushing,Graham Platner,200,true
+ME,2301315780,Cushing,Andrea LaFlamme,1,true
+ME,2301326805,Friendship,David Costello,18,true
+ME,2301326805,Friendship,Janet Mills,23,true
+ME,2301326805,Friendship,Graham Platner,156,true
+ME,2301326805,Friendship,Andrea LaFlamme,0,true
+ME,2301333840,Hope,David Costello,22,true
+ME,2301333840,Hope,Janet Mills,59,true
+ME,2301333840,Hope,Graham Platner,318,true
+ME,2301333840,Hope,Andrea LaFlamme,0,true
+ME,2301335135,Isle au Haut,David Costello,0,true
+ME,2301335135,Isle au Haut,Janet Mills,3,true
+ME,2301335135,Isle au Haut,Graham Platner,26,true
+ME,2301335135,Isle au Haut,Andrea LaFlamme,1,true
+ME,2301344165,Matinicus Isle,David Costello,2,true
+ME,2301344165,Matinicus Isle,Janet Mills,5,true
+ME,2301344165,Matinicus Isle,Graham Platner,16,true
+ME,2301344165,Matinicus Isle,Andrea LaFlamme,0,true
+ME,2301351620,North Haven,David Costello,8,true
+ME,2301351620,North Haven,Janet Mills,21,true
+ME,2301351620,North Haven,Graham Platner,139,true
+ME,2301351620,North Haven,Andrea LaFlamme,1,true
+ME,2301356135,Owls Head,David Costello,28,true
+ME,2301356135,Owls Head,Janet Mills,78,true
+ME,2301356135,Owls Head,Graham Platner,257,true
+ME,2301356135,Owls Head,Andrea LaFlamme,0,true
+ME,2301363590,Rockland,David Costello,74,true
+ME,2301363590,Rockland,Janet Mills,229,true
+ME,2301363590,Rockland,Graham Platner,1192,true
+ME,2301363590,Rockland,Andrea LaFlamme,6,true
+ME,2301363660,Rockport,David Costello,59,true
+ME,2301363660,Rockport,Janet Mills,170,true
+ME,2301363660,Rockport,Graham Platner,882,true
+ME,2301363660,Rockport,Andrea LaFlamme,5,true
+ME,2301365130,St. George,David Costello,47,true
+ME,2301365130,St. George,Janet Mills,129,true
+ME,2301365130,St. George,Graham Platner,506,true
+ME,2301365130,St. George,Andrea LaFlamme,1,true
+ME,2301372585,South Thomaston,David Costello,25,true
+ME,2301372585,South Thomaston,Janet Mills,60,true
+ME,2301372585,South Thomaston,Graham Platner,263,true
+ME,2301372585,South Thomaston,Andrea LaFlamme,1,true
+ME,2301376365,Thomaston,David Costello,27,true
+ME,2301376365,Thomaston,Janet Mills,88,true
+ME,2301376365,Thomaston,Graham Platner,399,true
+ME,2301376365,Thomaston,Andrea LaFlamme,8,true
+ME,2301378115,Union,David Costello,27,true
+ME,2301378115,Union,Janet Mills,66,true
+ME,2301378115,Union,Graham Platner,333,true
+ME,2301378115,Union,Andrea LaFlamme,2,true
+ME,2301379130,Vinalhaven,David Costello,22,true
+ME,2301379130,Vinalhaven,Janet Mills,44,true
+ME,2301379130,Vinalhaven,Graham Platner,269,true
+ME,2301379130,Vinalhaven,Andrea LaFlamme,1,true
+ME,2301380215,Warren,David Costello,33,true
+ME,2301380215,Warren,Janet Mills,76,true
+ME,2301380215,Warren,Graham Platner,410,true
+ME,2301380215,Warren,Andrea LaFlamme,2,true
+ME,2301380425,Washington,David Costello,25,true
+ME,2301380425,Washington,Janet Mills,26,true
+ME,2301380425,Washington,Graham Platner,188,true
+ME,2301380425,Washington,Andrea LaFlamme,0,true
+ME,2301501010,Alna,David Costello,9,true
+ME,2301501010,Alna,Janet Mills,34,true
+ME,2301501010,Alna,Graham Platner,173,true
+ME,2301501010,Alna,Andrea LaFlamme,1,true
+ME,2301506050,Boothbay,David Costello,33,true
+ME,2301506050,Boothbay,Janet Mills,131,true
+ME,2301506050,Boothbay,Graham Platner,500,true
+ME,2301506050,Boothbay,Andrea LaFlamme,5,true
+ME,2301506120,Boothbay Harbor,David Costello,35,true
+ME,2301506120,Boothbay Harbor,Janet Mills,101,true
+ME,2301506120,Boothbay Harbor,Graham Platner,341,true
+ME,2301506120,Boothbay Harbor,Andrea LaFlamme,0,true
+ME,2301506855,Bremen,David Costello,14,true
+ME,2301506855,Bremen,Janet Mills,66,true
+ME,2301506855,Bremen,Graham Platner,204,true
+ME,2301506855,Bremen,Andrea LaFlamme,2,true
+ME,,Bristol/Louds Island Twp,David Costello,47,true
+ME,,Bristol/Louds Island Twp,Janet Mills,168,true
+ME,,Bristol/Louds Island Twp,Graham Platner,589,true
+ME,,Bristol/Louds Island Twp,Andrea LaFlamme,1,true
+ME,2301516235,Damariscotta,David Costello,41,true
+ME,2301516235,Damariscotta,Janet Mills,102,true
+ME,2301516235,Damariscotta,Graham Platner,459,true
+ME,2301516235,Damariscotta,Andrea LaFlamme,2,true
+ME,2301518475,Dresden,David Costello,14,true
+ME,2301518475,Dresden,Janet Mills,60,true
+ME,2301518475,Dresden,Graham Platner,209,true
+ME,2301518475,Dresden,Andrea LaFlamme,0,true
+ME,2301522675,Edgecomb,David Costello,14,true
+ME,2301522675,Edgecomb,Janet Mills,67,true
+ME,2301522675,Edgecomb,Graham Platner,250,true
+ME,2301522675,Edgecomb,Andrea LaFlamme,0,true
+ME,2301535695,Jefferson,David Costello,35,true
+ME,2301535695,Jefferson,Janet Mills,67,true
+ME,2301535695,Jefferson,Graham Platner,293,true
+ME,2301535695,Jefferson,Andrea LaFlamme,1,true
+ME,2301546335,Monhegan,David Costello,2,true
+ME,2301546335,Monhegan,Janet Mills,8,true
+ME,2301546335,Monhegan,Graham Platner,35,true
+ME,2301546335,Monhegan,Andrea LaFlamme,0,true
+ME,2301548645,Newcastle,David Costello,25,true
+ME,2301548645,Newcastle,Janet Mills,104,true
+ME,2301548645,Newcastle,Graham Platner,485,true
+ME,2301548645,Newcastle,Andrea LaFlamme,6,true
+ME,2301549660,Nobleboro,David Costello,22,true
+ME,2301549660,Nobleboro,Janet Mills,67,true
+ME,2301549660,Nobleboro,Graham Platner,302,true
+ME,2301549660,Nobleboro,Andrea LaFlamme,1,true
+ME,2301569645,Somerville,David Costello,9,true
+ME,2301569645,Somerville,Janet Mills,21,true
+ME,2301569645,Somerville,Graham Platner,49,true
+ME,2301569645,Somerville,Andrea LaFlamme,0,true
+ME,2301570240,South Bristol,David Costello,14,true
+ME,2301570240,South Bristol,Janet Mills,63,true
+ME,2301570240,South Bristol,Graham Platner,195,true
+ME,2301570240,South Bristol,Andrea LaFlamme,1,true
+ME,2301571955,Southport,David Costello,5,true
+ME,2301571955,Southport,Janet Mills,28,true
+ME,2301571955,Southport,Graham Platner,120,true
+ME,2301571955,Southport,Andrea LaFlamme,0,true
+ME,2301579550,Waldoboro,David Costello,54,true
+ME,2301579550,Waldoboro,Janet Mills,129,true
+ME,2301579550,Waldoboro,Graham Platner,657,true
+ME,2301579550,Waldoboro,Andrea LaFlamme,5,true
+ME,2301584140,Westport Island,David Costello,16,true
+ME,2301584140,Westport Island,Janet Mills,34,true
+ME,2301584140,Westport Island,Graham Platner,150,true
+ME,2301584140,Westport Island,Andrea LaFlamme,0,true
+ME,2301585010,Whitefield,David Costello,21,true
+ME,2301585010,Whitefield,Janet Mills,72,true
+ME,2301585010,Whitefield,Graham Platner,286,true
+ME,2301585010,Whitefield,Andrea LaFlamme,1,true
+ME,2301587075,Wiscasset,David Costello,47,true
+ME,2301587075,Wiscasset,Janet Mills,100,true
+ME,2301587075,Wiscasset,Graham Platner,419,true
+ME,2301587075,Wiscasset,Andrea LaFlamme,0,true
+ME,,Albany Twp,David Costello,4,true
+ME,,Albany Twp,Janet Mills,16,true
+ME,,Albany Twp,Graham Platner,72,true
+ME,,Albany Twp,Andrea LaFlamme,0,true
+ME,2301701325,Andover,David Costello,14,true
+ME,2301701325,Andover,Janet Mills,14,true
+ME,2301701325,Andover,Graham Platner,71,true
+ME,2301701325,Andover,Andrea LaFlamme,0,true
+ME,,Bethel/Mason Twp,David Costello,38,true
+ME,,Bethel/Mason Twp,Janet Mills,87,true
+ME,,Bethel/Mason Twp,Graham Platner,377,true
+ME,,Bethel/Mason Twp,Andrea LaFlamme,2,true
+ME,2301708150,Brownfield,David Costello,24,true
+ME,2301708150,Brownfield,Janet Mills,43,true
+ME,2301708150,Brownfield,Graham Platner,180,true
+ME,2301708150,Brownfield,Andrea LaFlamme,2,true
+ME,2301708710,Buckfield,David Costello,22,true
+ME,2301708710,Buckfield,Janet Mills,34,true
+ME,2301708710,Buckfield,Graham Platner,132,true
+ME,2301708710,Buckfield,Andrea LaFlamme,3,true
+ME,2301709550,Byron,David Costello,1,true
+ME,2301709550,Byron,Janet Mills,3,true
+ME,2301709550,Byron,Graham Platner,15,true
+ME,2301709550,Byron,Andrea LaFlamme,0,true
+ME,2301710005,Canton,David Costello,11,true
+ME,2301710005,Canton,Janet Mills,6,true
+ME,2301710005,Canton,Graham Platner,49,true
+ME,2301710005,Canton,Andrea LaFlamme,0,true
+ME,2301717250,Denmark,David Costello,15,true
+ME,2301717250,Denmark,Janet Mills,43,true
+ME,2301717250,Denmark,Graham Platner,168,true
+ME,2301717250,Denmark,Andrea LaFlamme,1,true
+ME,2301717740,Dixfield,David Costello,23,true
+ME,2301717740,Dixfield,Janet Mills,42,true
+ME,2301717740,Dixfield,Graham Platner,101,true
+ME,2301717740,Dixfield,Andrea LaFlamme,0,true
+ME,2301726910,Fryeburg,David Costello,56,true
+ME,2301726910,Fryeburg,Janet Mills,105,true
+ME,2301726910,Fryeburg,Graham Platner,427,true
+ME,2301726910,Fryeburg,Andrea LaFlamme,4,true
+ME,2301727505,Gilead,David Costello,1,true
+ME,2301727505,Gilead,Janet Mills,2,true
+ME,2301727505,Gilead,Graham Platner,24,true
+ME,2301727505,Gilead,Andrea LaFlamme,0,true
+ME,2301729710,Greenwood,David Costello,11,true
+ME,2301729710,Greenwood,Janet Mills,23,true
+ME,2301729710,Greenwood,Graham Platner,112,true
+ME,2301729710,Greenwood,Andrea LaFlamme,0,true
+ME,2301731110,Hanover,David Costello,6,true
+ME,2301731110,Hanover,Janet Mills,9,true
+ME,2301731110,Hanover,Graham Platner,37,true
+ME,2301731110,Hanover,Andrea LaFlamme,1,true
+ME,2301731670,Hartford,David Costello,11,true
+ME,2301731670,Hartford,Janet Mills,20,true
+ME,2301731670,Hartford,Graham Platner,86,true
+ME,2301731670,Hartford,Andrea LaFlamme,0,true
+ME,2301732370,Hebron,David Costello,7,true
+ME,2301732370,Hebron,Janet Mills,20,true
+ME,2301732370,Hebron,Graham Platner,90,true
+ME,2301732370,Hebron,Andrea LaFlamme,0,true
+ME,2301733315,Hiram,David Costello,15,true
+ME,2301733315,Hiram,Janet Mills,40,true
+ME,2301733315,Hiram,Graham Platner,139,true
+ME,2301733315,Hiram,Andrea LaFlamme,0,true
+ME,,Lincoln Plt/Magalloway Twp,David Costello,1,true
+ME,,Lincoln Plt/Magalloway Twp,Janet Mills,3,true
+ME,,Lincoln Plt/Magalloway Twp,Graham Platner,7,true
+ME,,Lincoln Plt/Magalloway Twp,Andrea LaFlamme,1,true
+ME,2301741365,Lovell,David Costello,20,true
+ME,2301741365,Lovell,Janet Mills,44,true
+ME,2301741365,Lovell,Graham Platner,183,true
+ME,2301741365,Lovell,Andrea LaFlamme,0,true
+ME,2301745285,Mexico,David Costello,34,true
+ME,2301745285,Mexico,Janet Mills,46,true
+ME,2301745285,Mexico,Graham Platner,178,true
+ME,2301745285,Mexico,Andrea LaFlamme,7,true
+ME,2301749275,Newry,David Costello,8,true
+ME,2301749275,Newry,Janet Mills,13,true
+ME,2301749275,Newry,Graham Platner,53,true
+ME,2301749275,Newry,Andrea LaFlamme,0,true
+ME,2301754000,Norway,David Costello,68,true
+ME,2301754000,Norway,Janet Mills,137,true
+ME,2301754000,Norway,Graham Platner,504,true
+ME,2301754000,Norway,Andrea LaFlamme,4,true
+ME,2301755960,Otisfield,David Costello,24,true
+ME,2301755960,Otisfield,Janet Mills,58,true
+ME,2301755960,Otisfield,Graham Platner,182,true
+ME,2301755960,Otisfield,Andrea LaFlamme,0,true
+ME,2301756310,Oxford,David Costello,40,true
+ME,2301756310,Oxford,Janet Mills,46,true
+ME,2301756310,Oxford,Graham Platner,220,true
+ME,2301756310,Oxford,Andrea LaFlamme,4,true
+ME,2301756625,Paris,David Costello,59,true
+ME,2301756625,Paris,Janet Mills,93,true
+ME,2301756625,Paris,Graham Platner,393,true
+ME,2301756625,Paris,Andrea LaFlamme,1,true
+ME,2301758270,Peru,David Costello,19,true
+ME,2301758270,Peru,Janet Mills,31,true
+ME,2301758270,Peru,Graham Platner,106,true
+ME,2301758270,Peru,Andrea LaFlamme,3,true
+ME,2301760405,Porter,David Costello,16,true
+ME,2301760405,Porter,Janet Mills,25,true
+ME,2301760405,Porter,Graham Platner,98,true
+ME,2301760405,Porter,Andrea LaFlamme,2,true
+ME,2301764185,Roxbury,David Costello,6,true
+ME,2301764185,Roxbury,Janet Mills,7,true
+ME,2301764185,Roxbury,Graham Platner,27,true
+ME,2301764185,Roxbury,Andrea LaFlamme,0,true
+ME,2301764290,Rumford,David Costello,77,true
+ME,2301764290,Rumford,Janet Mills,93,true
+ME,2301764290,Rumford,Graham Platner,334,true
+ME,2301764290,Rumford,Andrea LaFlamme,0,true
+ME,2301774510,Stoneham,David Costello,7,true
+ME,2301774510,Stoneham,Janet Mills,10,true
+ME,2301774510,Stoneham,Graham Platner,37,true
+ME,2301774510,Stoneham,Andrea LaFlamme,2,true
+ME,2301774685,Stow,David Costello,4,true
+ME,2301774685,Stow,Janet Mills,7,true
+ME,2301774685,Stow,Graham Platner,53,true
+ME,2301774685,Stow,Andrea LaFlamme,0,true
+ME,2301775035,Sumner,David Costello,14,true
+ME,2301775035,Sumner,Janet Mills,15,true
+ME,2301775035,Sumner,Graham Platner,88,true
+ME,2301775035,Sumner,Andrea LaFlamme,0,true
+ME,2301775595,Sweden,David Costello,1,true
+ME,2301775595,Sweden,Janet Mills,10,true
+ME,2301775595,Sweden,Graham Platner,52,true
+ME,2301775595,Sweden,Andrea LaFlamme,0,true
+ME,2301778465,Upton,David Costello,0,true
+ME,2301778465,Upton,Janet Mills,1,true
+ME,2301778465,Upton,Graham Platner,9,true
+ME,2301778465,Upton,Andrea LaFlamme,0,true
+ME,2301780635,Waterford,David Costello,18,true
+ME,2301780635,Waterford,Janet Mills,32,true
+ME,2301780635,Waterford,Graham Platner,170,true
+ME,2301780635,Waterford,Andrea LaFlamme,2,true
+ME,2301783890,West Paris,David Costello,13,true
+ME,2301783890,West Paris,Janet Mills,31,true
+ME,2301783890,West Paris,Graham Platner,121,true
+ME,2301783890,West Paris,Andrea LaFlamme,0,true
+ME,,Woodstock/Milton Twp,David Costello,6,true
+ME,,Woodstock/Milton Twp,Janet Mills,32,true
+ME,,Woodstock/Milton Twp,Graham Platner,105,true
+ME,,Woodstock/Milton Twp,Andrea LaFlamme,0,true
+ME,2301901115,Alton,David Costello,13,true
+ME,2301901115,Alton,Janet Mills,15,true
+ME,2301901115,Alton,Graham Platner,38,true
+ME,2301901115,Alton,Andrea LaFlamme,0,true
+ME,2301901500,Argyle,David Costello,0,true
+ME,2301901500,Argyle,Janet Mills,0,true
+ME,2301901500,Argyle,Graham Platner,1,true
+ME,2301901500,Argyle,Andrea LaFlamme,0,true
+ME,2301902795,Bangor,David Costello,297,true
+ME,2301902795,Bangor,Janet Mills,734,true
+ME,2301902795,Bangor,Graham Platner,2836,true
+ME,2301902795,Bangor,Andrea LaFlamme,100,true
+ME,2301906575,Bradford,David Costello,13,true
+ME,2301906575,Bradford,Janet Mills,10,true
+ME,2301906575,Bradford,Graham Platner,44,true
+ME,2301906575,Bradford,Andrea LaFlamme,0,true
+ME,2301906680,Bradley,David Costello,25,true
+ME,2301906680,Bradley,Janet Mills,20,true
+ME,2301906680,Bradley,Graham Platner,125,true
+ME,2301906680,Bradley,Andrea LaFlamme,3,true
+ME,2301906925,Brewer,David Costello,93,true
+ME,2301906925,Brewer,Janet Mills,183,true
+ME,2301906925,Brewer,Graham Platner,747,true
+ME,2301906925,Brewer,Andrea LaFlamme,11,true
+ME,2301909200,Burlington,David Costello,1,true
+ME,2301909200,Burlington,Janet Mills,2,true
+ME,2301909200,Burlington,Graham Platner,19,true
+ME,2301909200,Burlington,Andrea LaFlamme,1,true
+ME,2301910670,Carmel,David Costello,28,true
+ME,2301910670,Carmel,Janet Mills,39,true
+ME,2301910670,Carmel,Graham Platner,146,true
+ME,2301910670,Carmel,Andrea LaFlamme,0,true
+ME,2301910810,Carroll,David Costello,1,true
+ME,2301910810,Carroll,Janet Mills,0,true
+ME,2301910810,Carroll,Graham Platner,7,true
+ME,2301910810,Carroll,Andrea LaFlamme,0,true
+ME,2301912105,Charleston,David Costello,4,true
+ME,2301912105,Charleston,Janet Mills,10,true
+ME,2301912105,Charleston,Graham Platner,38,true
+ME,2301912105,Charleston,Andrea LaFlamme,0,true
+ME,2301912525,Chester,David Costello,1,true
+ME,2301912525,Chester,Janet Mills,5,true
+ME,2301912525,Chester,Graham Platner,12,true
+ME,2301912525,Chester,Andrea LaFlamme,0,true
+ME,2301913365,Clifton,David Costello,5,true
+ME,2301913365,Clifton,Janet Mills,16,true
+ME,2301913365,Clifton,Graham Platner,67,true
+ME,2301913365,Clifton,Andrea LaFlamme,1,true
+ME,2301914310,Corinna,David Costello,24,true
+ME,2301914310,Corinna,Janet Mills,29,true
+ME,2301914310,Corinna,Graham Platner,97,true
+ME,2301914310,Corinna,Andrea LaFlamme,3,true
+ME,2301914380,Corinth,David Costello,26,true
+ME,2301914380,Corinth,Janet Mills,19,true
+ME,2301914380,Corinth,Graham Platner,80,true
+ME,2301914380,Corinth,Andrea LaFlamme,4,true
+ME,2301917530,Dexter,David Costello,30,true
+ME,2301917530,Dexter,Janet Mills,58,true
+ME,2301917530,Dexter,Graham Platner,178,true
+ME,2301917530,Dexter,Andrea LaFlamme,3,true
+ME,2301917950,Dixmont,David Costello,17,true
+ME,2301917950,Dixmont,Janet Mills,23,true
+ME,2301917950,Dixmont,Graham Platner,93,true
+ME,2301917950,Dixmont,Andrea LaFlamme,0,true
+ME,2301918582,Drew,David Costello,0,true
+ME,2301918582,Drew,Janet Mills,0,true
+ME,2301918582,Drew,Graham Platner,3,true
+ME,2301918582,Drew,Andrea LaFlamme,0,true
+ME,2301921030,East Millinocket,David Costello,11,true
+ME,2301921030,East Millinocket,Janet Mills,31,true
+ME,2301921030,East Millinocket,Graham Platner,113,true
+ME,2301921030,East Millinocket,Andrea LaFlamme,1,true
+ME,2301922535,Eddington,David Costello,30,true
+ME,2301922535,Eddington,Janet Mills,48,true
+ME,2301922535,Eddington,Graham Platner,121,true
+ME,2301922535,Eddington,Andrea LaFlamme,1,true
+ME,2301922710,Edinburg,David Costello,0,true
+ME,2301922710,Edinburg,Janet Mills,3,true
+ME,2301922710,Edinburg,Graham Platner,8,true
+ME,2301922710,Edinburg,Andrea LaFlamme,0,true
+ME,2301923620,Enfield,David Costello,11,true
+ME,2301923620,Enfield,Janet Mills,25,true
+ME,2301923620,Enfield,Graham Platner,78,true
+ME,2301923620,Enfield,Andrea LaFlamme,0,true
+ME,2301923865,Etna,David Costello,6,true
+ME,2301923865,Etna,Janet Mills,13,true
+ME,2301923865,Etna,Graham Platner,77,true
+ME,2301923865,Etna,Andrea LaFlamme,0,true
+ME,2301924110,Exeter,David Costello,7,true
+ME,2301924110,Exeter,Janet Mills,9,true
+ME,2301924110,Exeter,Graham Platner,44,true
+ME,2301924110,Exeter,Andrea LaFlamme,3,true
+ME,2301927190,Garland,David Costello,8,true
+ME,2301927190,Garland,Janet Mills,14,true
+ME,2301927190,Garland,Graham Platner,67,true
+ME,2301927190,Garland,Andrea LaFlamme,0,true
+ME,2301927645,Glenburn,David Costello,35,true
+ME,2301927645,Glenburn,Janet Mills,84,true
+ME,2301927645,Glenburn,Graham Platner,271,true
+ME,2301927645,Glenburn,Andrea LaFlamme,2,true
+ME,2301929185,Greenbush,David Costello,9,true
+ME,2301929185,Greenbush,Janet Mills,16,true
+ME,2301929185,Greenbush,Graham Platner,42,true
+ME,2301929185,Greenbush,Andrea LaFlamme,1,true
+ME,2301930795,Hampden,David Costello,103,true
+ME,2301930795,Hampden,Janet Mills,253,true
+ME,2301930795,Hampden,Graham Platner,761,true
+ME,2301930795,Hampden,Andrea LaFlamme,3,true
+ME,2301932510,Hermon,David Costello,72,true
+ME,2301932510,Hermon,Janet Mills,118,true
+ME,2301932510,Hermon,Graham Platner,377,true
+ME,2301932510,Hermon,Andrea LaFlamme,4,true
+ME,,Herseytown Twp,David Costello,0,true
+ME,,Herseytown Twp,Janet Mills,1,true
+ME,,Herseytown Twp,Graham Platner,14,true
+ME,,Herseytown Twp,Andrea LaFlamme,0,true
+ME,2301933490,Holden,David Costello,24,true
+ME,2301933490,Holden,Janet Mills,87,true
+ME,2301933490,Holden,Graham Platner,241,true
+ME,2301933490,Holden,Andrea LaFlamme,5,true
+ME,2301934190,Howland,David Costello,12,true
+ME,2301934190,Howland,Janet Mills,26,true
+ME,2301934190,Howland,Graham Platner,55,true
+ME,2301934190,Howland,Andrea LaFlamme,1,true
+ME,2301934365,Hudson,David Costello,13,true
+ME,2301934365,Hudson,Janet Mills,17,true
+ME,2301934365,Hudson,Graham Platner,66,true
+ME,2301934365,Hudson,Andrea LaFlamme,2,true
+ME,2301936325,Kenduskeag,David Costello,6,true
+ME,2301936325,Kenduskeag,Janet Mills,13,true
+ME,2301936325,Kenduskeag,Graham Platner,71,true
+ME,2301936325,Kenduskeag,Andrea LaFlamme,1,true
+ME,2301937075,Kingman,David Costello,0,true
+ME,2301937075,Kingman,Janet Mills,0,true
+ME,2301937075,Kingman,Graham Platner,1,true
+ME,2301937075,Kingman,Andrea LaFlamme,0,true
+ME,2301937760,Lagrange,David Costello,6,true
+ME,2301937760,Lagrange,Janet Mills,5,true
+ME,2301937760,Lagrange,Graham Platner,23,true
+ME,2301937760,Lagrange,Andrea LaFlamme,1,true
+ME,2301938005,Lakeville,David Costello,2,true
+ME,2301938005,Lakeville,Janet Mills,3,true
+ME,2301938005,Lakeville,Graham Platner,19,true
+ME,2301938005,Lakeville,Andrea LaFlamme,1,true
+ME,2301938530,Lee,David Costello,3,true
+ME,2301938530,Lee,Janet Mills,9,true
+ME,2301938530,Lee,Graham Platner,50,true
+ME,2301938530,Lee,Andrea LaFlamme,0,true
+ME,2301938705,Levant,David Costello,23,true
+ME,2301938705,Levant,Janet Mills,25,true
+ME,2301938705,Levant,Graham Platner,121,true
+ME,2301938705,Levant,Andrea LaFlamme,3,true
+ME,2301939475,Lincoln,David Costello,50,true
+ME,2301939475,Lincoln,Janet Mills,72,true
+ME,2301939475,Lincoln,Graham Platner,227,true
+ME,2301939475,Lincoln,Andrea LaFlamme,2,true
+ME,2301941435,Lowell,David Costello,5,true
+ME,2301941435,Lowell,Janet Mills,5,true
+ME,2301941435,Lowell,Graham Platner,17,true
+ME,2301941435,Lowell,Andrea LaFlamme,1,true
+ME,,Mattamiscontis Twp,David Costello,0,true
+ME,,Mattamiscontis Twp,Janet Mills,2,true
+ME,,Mattamiscontis Twp,Graham Platner,1,true
+ME,,Mattamiscontis Twp,Andrea LaFlamme,0,true
+ME,,Mattawamkeag/Twps,David Costello,4,true
+ME,,Mattawamkeag/Twps,Janet Mills,8,true
+ME,,Mattawamkeag/Twps,Graham Platner,31,true
+ME,,Mattawamkeag/Twps,Andrea LaFlamme,2,true
+ME,2301944340,Maxfield,David Costello,0,true
+ME,2301944340,Maxfield,Janet Mills,1,true
+ME,2301944340,Maxfield,Graham Platner,9,true
+ME,2301944340,Maxfield,Andrea LaFlamme,0,true
+ME,,Medway/Molunkus Twp,David Costello,13,true
+ME,,Medway/Molunkus Twp,Janet Mills,13,true
+ME,,Medway/Molunkus Twp,Graham Platner,72,true
+ME,,Medway/Molunkus Twp,Andrea LaFlamme,0,true
+ME,,Milford/Greenfield Twp,David Costello,49,true
+ME,,Milford/Greenfield Twp,Janet Mills,51,true
+ME,,Milford/Greenfield Twp,Graham Platner,234,true
+ME,,Milford/Greenfield Twp,Andrea LaFlamme,3,true
+ME,,Millinocket/Twps,David Costello,52,true
+ME,,Millinocket/Twps,Janet Mills,111,true
+ME,,Millinocket/Twps,Graham Platner,312,true
+ME,,Millinocket/Twps,Andrea LaFlamme,5,true
+ME,2301947560,Mount Chase,David Costello,7,true
+ME,2301947560,Mount Chase,Janet Mills,3,true
+ME,2301947560,Mount Chase,Graham Platner,12,true
+ME,2301947560,Mount Chase,Andrea LaFlamme,0,true
+ME,2301948505,Newburgh,David Costello,13,true
+ME,2301948505,Newburgh,Janet Mills,32,true
+ME,2301948505,Newburgh,Graham Platner,116,true
+ME,2301948505,Newburgh,Andrea LaFlamme,0,true
+ME,2301949065,Newport,David Costello,27,true
+ME,2301949065,Newport,Janet Mills,42,true
+ME,2301949065,Newport,Graham Platner,181,true
+ME,2301949065,Newport,Andrea LaFlamme,1,true
+ME,,Old Town/Argyle Twp,David Costello,131,true
+ME,,Old Town/Argyle Twp,Janet Mills,134,true
+ME,,Old Town/Argyle Twp,Graham Platner,744,true
+ME,,Old Town/Argyle Twp,Andrea LaFlamme,16,true
+ME,2301955565,Orono,David Costello,89,true
+ME,2301955565,Orono,Janet Mills,231,true
+ME,2301955565,Orono,Graham Platner,1061,true
+ME,2301955565,Orono,Andrea LaFlamme,23,true
+ME,2301955680,Orrington,David Costello,37,true
+ME,2301955680,Orrington,Janet Mills,93,true
+ME,2301955680,Orrington,Graham Platner,330,true
+ME,2301955680,Orrington,Andrea LaFlamme,0,true
+ME,2301957045,Passadumkeag,David Costello,5,true
+ME,2301957045,Passadumkeag,Janet Mills,3,true
+ME,2301957045,Passadumkeag,Graham Platner,13,true
+ME,2301957045,Passadumkeag,Andrea LaFlamme,0,true
+ME,2301957150,Patten,David Costello,8,true
+ME,2301957150,Patten,Janet Mills,11,true
+ME,2301957150,Patten,Graham Platner,37,true
+ME,2301957150,Patten,Andrea LaFlamme,1,true
+ME,,Penobscot Nation Voting District,David Costello,10,true
+ME,,Penobscot Nation Voting District,Janet Mills,3,true
+ME,,Penobscot Nation Voting District,Graham Platner,75,true
+ME,,Penobscot Nation Voting District,Andrea LaFlamme,0,true
+ME,2301959950,Plymouth,David Costello,5,true
+ME,2301959950,Plymouth,Janet Mills,9,true
+ME,2301959950,Plymouth,Graham Platner,68,true
+ME,2301959950,Plymouth,Andrea LaFlamme,0,true
+ME,,Prentiss Twp T7 R3 NBPP,David Costello,0,true
+ME,,Prentiss Twp T7 R3 NBPP,Janet Mills,6,true
+ME,,Prentiss Twp T7 R3 NBPP,Graham Platner,5,true
+ME,,Prentiss Twp T7 R3 NBPP,Andrea LaFlamme,0,true
+ME,2301967160,Seboeis,David Costello,0,true
+ME,2301967160,Seboeis,Janet Mills,1,true
+ME,2301967160,Seboeis,Graham Platner,3,true
+ME,2301967160,Seboeis,Andrea LaFlamme,0,true
+ME,2301973250,Springfield,David Costello,2,true
+ME,2301973250,Springfield,Janet Mills,3,true
+ME,2301973250,Springfield,Graham Platner,8,true
+ME,2301973250,Springfield,Andrea LaFlamme,0,true
+ME,2301973600,Stacyville,David Costello,0,true
+ME,2301973600,Stacyville,Janet Mills,1,true
+ME,2301973600,Stacyville,Graham Platner,14,true
+ME,2301973600,Stacyville,Andrea LaFlamme,0,true
+ME,2301974055,Stetson,David Costello,8,true
+ME,2301974055,Stetson,Janet Mills,16,true
+ME,2301974055,Stetson,Graham Platner,59,true
+ME,2301974055,Stetson,Andrea LaFlamme,0,true
+ME,,T6 R8 WELS,David Costello,0,true
+ME,,T6 R8 WELS,Janet Mills,0,true
+ME,,T6 R8 WELS,Graham Platner,0,true
+ME,,T6 R8 WELS,Andrea LaFlamme,0,true
+ME,2301978780,Veazie,David Costello,25,true
+ME,2301978780,Veazie,Janet Mills,53,true
+ME,2301978780,Veazie,Graham Platner,211,true
+ME,2301978780,Veazie,Andrea LaFlamme,5,true
+ME,2301981055,Webster,David Costello,2,true
+ME,2301981055,Webster,Janet Mills,0,true
+ME,2301981055,Webster,Graham Platner,1,true
+ME,2301981055,Webster,Andrea LaFlamme,0,true
+ME,2301986305,Winn,David Costello,1,true
+ME,2301986305,Winn,Janet Mills,4,true
+ME,2301986305,Winn,Graham Platner,10,true
+ME,2301986305,Winn,Andrea LaFlamme,0,true
+ME,2301987390,Woodville,David Costello,1,true
+ME,2301987390,Woodville,Janet Mills,2,true
+ME,2301987390,Woodville,Graham Platner,1,true
+ME,2301987390,Woodville,Andrea LaFlamme,0,true
+ME,2302100100,Abbot,David Costello,9,true
+ME,2302100100,Abbot,Janet Mills,11,true
+ME,2302100100,Abbot,Graham Platner,40,true
+ME,2302100100,Abbot,Andrea LaFlamme,0,true
+ME,,Atkinson Twp,David Costello,4,true
+ME,,Atkinson Twp,Janet Mills,1,true
+ME,,Atkinson Twp,Graham Platner,10,true
+ME,,Atkinson Twp,Andrea LaFlamme,0,true
+ME,2302103740,Beaver Cove,David Costello,2,true
+ME,2302103740,Beaver Cove,Janet Mills,6,true
+ME,2302103740,Beaver Cove,Graham Platner,21,true
+ME,2302103740,Beaver Cove,Andrea LaFlamme,0,true
+ME,2302106400,Bowerbank,David Costello,0,true
+ME,2302106400,Bowerbank,Janet Mills,3,true
+ME,2302106400,Bowerbank,Graham Platner,18,true
+ME,2302106400,Bowerbank,Andrea LaFlamme,0,true
+ME,,Brownville/Twps,David Costello,16,true
+ME,,Brownville/Twps,Janet Mills,19,true
+ME,,Brownville/Twps,Graham Platner,69,true
+ME,,Brownville/Twps,Andrea LaFlamme,1,true
+ME,2302118195,Dover-Foxcroft,David Costello,65,true
+ME,2302118195,Dover-Foxcroft,Janet Mills,88,true
+ME,2302118195,Dover-Foxcroft,Graham Platner,270,true
+ME,2302118195,Dover-Foxcroft,Andrea LaFlamme,3,true
+ME,2302129535,Greenville,David Costello,24,true
+ME,2302129535,Greenville,Janet Mills,53,true
+ME,2302129535,Greenville,Graham Platner,142,true
+ME,2302129535,Greenville,Andrea LaFlamme,0,true
+ME,,Guilford/Kingsbury Plt,David Costello,21,true
+ME,,Guilford/Kingsbury Plt,Janet Mills,15,true
+ME,,Guilford/Kingsbury Plt,Graham Platner,75,true
+ME,,Guilford/Kingsbury Plt,Andrea LaFlamme,0,true
+ME,2302137970,Lake View,David Costello,4,true
+ME,2302137970,Lake View,Janet Mills,8,true
+ME,2302137970,Lake View,Graham Platner,13,true
+ME,2302137970,Lake View,Andrea LaFlamme,0,true
+ME,2302144830,Medford,David Costello,1,true
+ME,2302144830,Medford,Janet Mills,6,true
+ME,2302144830,Medford,Graham Platner,15,true
+ME,2302144830,Medford,Andrea LaFlamme,0,true
+ME,,Milo/Ornville Twp,David Costello,18,true
+ME,,Milo/Ornville Twp,Janet Mills,41,true
+ME,,Milo/Ornville Twp,Graham Platner,122,true
+ME,,Milo/Ornville Twp,Andrea LaFlamme,0,true
+ME,,Monson/Elliotsville Twp,David Costello,10,true
+ME,,Monson/Elliotsville Twp,Janet Mills,15,true
+ME,,Monson/Elliotsville Twp,Graham Platner,65,true
+ME,,Monson/Elliotsville Twp,Andrea LaFlamme,1,true
+ME,2302156765,Parkman,David Costello,9,true
+ME,2302156765,Parkman,Janet Mills,11,true
+ME,2302156765,Parkman,Graham Platner,43,true
+ME,2302156765,Parkman,Andrea LaFlamme,0,true
+ME,2302165865,Sangerville,David Costello,6,true
+ME,2302165865,Sangerville,Janet Mills,20,true
+ME,2302165865,Sangerville,Graham Platner,57,true
+ME,2302165865,Sangerville,Andrea LaFlamme,1,true
+ME,2302166950,Sebec,David Costello,3,true
+ME,2302166950,Sebec,Janet Mills,6,true
+ME,2302166950,Sebec,Graham Platner,37,true
+ME,2302166950,Sebec,Andrea LaFlamme,0,true
+ME,2302168140,Shirley,David Costello,1,true
+ME,2302168140,Shirley,Janet Mills,3,true
+ME,2302168140,Shirley,Graham Platner,13,true
+ME,2302168140,Shirley,Andrea LaFlamme,0,true
+ME,2302181405,Wellington,David Costello,2,true
+ME,2302181405,Wellington,Janet Mills,6,true
+ME,2302181405,Wellington,Graham Platner,21,true
+ME,2302181405,Wellington,Andrea LaFlamme,0,true
+ME,2302185710,Willimantic,David Costello,2,true
+ME,2302185710,Willimantic,Janet Mills,3,true
+ME,2302185710,Willimantic,Graham Platner,7,true
+ME,2302185710,Willimantic,Andrea LaFlamme,0,true
+ME,2302301570,Arrowsic,David Costello,2,true
+ME,2302301570,Arrowsic,Janet Mills,31,true
+ME,2302301570,Arrowsic,Graham Platner,153,true
+ME,2302301570,Arrowsic,Andrea LaFlamme,0,true
+ME,2302303355,Bath,David Costello,145,true
+ME,2302303355,Bath,Janet Mills,314,true
+ME,2302303355,Bath,Graham Platner,1669,true
+ME,2302303355,Bath,Andrea LaFlamme,9,true
+ME,2302306260,Bowdoin,David Costello,24,true
+ME,2302306260,Bowdoin,Janet Mills,41,true
+ME,2302306260,Bowdoin,Graham Platner,255,true
+ME,2302306260,Bowdoin,Andrea LaFlamme,0,true
+ME,2302306365,Bowdoinham,David Costello,48,true
+ME,2302306365,Bowdoinham,Janet Mills,81,true
+ME,2302306365,Bowdoinham,Graham Platner,526,true
+ME,2302306365,Bowdoinham,Andrea LaFlamme,7,true
+ME,2302327295,Georgetown,David Costello,19,true
+ME,2302327295,Georgetown,Janet Mills,68,true
+ME,2302327295,Georgetown,Graham Platner,279,true
+ME,2302327295,Georgetown,Andrea LaFlamme,0,true
+ME,2302358515,Phippsburg,David Costello,65,true
+ME,2302358515,Phippsburg,Janet Mills,101,true
+ME,2302358515,Phippsburg,Graham Platner,432,true
+ME,2302358515,Phippsburg,Andrea LaFlamme,1,true
+ME,2302362645,Richmond,David Costello,37,true
+ME,2302362645,Richmond,Janet Mills,76,true
+ME,2302362645,Richmond,Graham Platner,345,true
+ME,2302362645,Richmond,Andrea LaFlamme,1,true
+ME,2302376960,Topsham,David Costello,250,true
+ME,2302376960,Topsham,Janet Mills,391,true
+ME,2302376960,Topsham,Graham Platner,1549,true
+ME,2302376960,Topsham,Andrea LaFlamme,17,true
+ME,2302381930,West Bath,David Costello,37,true
+ME,2302381930,West Bath,Janet Mills,72,true
+ME,2302381930,West Bath,Graham Platner,281,true
+ME,2302381930,West Bath,Andrea LaFlamme,2,true
+ME,2302387460,Woolwich,David Costello,44,true
+ME,2302387460,Woolwich,Janet Mills,114,true
+ME,2302387460,Woolwich,Graham Platner,440,true
+ME,2302387460,Woolwich,Andrea LaFlamme,0,true
+ME,2302501395,Anson,David Costello,23,true
+ME,2302501395,Anson,Janet Mills,25,true
+ME,2302501395,Anson,Graham Platner,104,true
+ME,2302501395,Anson,Andrea LaFlamme,0,true
+ME,2302501885,Athens,David Costello,11,true
+ME,2302501885,Athens,Janet Mills,15,true
+ME,2302501885,Athens,Graham Platner,45,true
+ME,2302501885,Athens,Andrea LaFlamme,0,true
+ME,,Bingham/Carrying Place Twp,David Costello,8,true
+ME,,Bingham/Carrying Place Twp,Janet Mills,25,true
+ME,,Bingham/Carrying Place Twp,Graham Platner,37,true
+ME,,Bingham/Carrying Place Twp,Andrea LaFlamme,0,true
+ME,2302507380,Brighton,David Costello,1,true
+ME,2302507380,Brighton,Janet Mills,2,true
+ME,2302507380,Brighton,Graham Platner,4,true
+ME,2302507380,Brighton,Andrea LaFlamme,0,true
+ME,2302509655,Cambridge,David Costello,2,true
+ME,2302509655,Cambridge,Janet Mills,5,true
+ME,2302509655,Cambridge,Graham Platner,11,true
+ME,2302509655,Cambridge,Andrea LaFlamme,0,true
+ME,2302509935,Canaan,David Costello,18,true
+ME,2302509935,Canaan,Janet Mills,33,true
+ME,2302509935,Canaan,Graham Platner,116,true
+ME,2302509935,Canaan,Andrea LaFlamme,0,true
+ME,2302510495,Caratunk,David Costello,1,true
+ME,2302510495,Caratunk,Janet Mills,3,true
+ME,2302510495,Caratunk,Graham Platner,13,true
+ME,2302510495,Caratunk,Andrea LaFlamme,0,true
+ME,2302514555,Cornville,David Costello,11,true
+ME,2302514555,Cornville,Janet Mills,14,true
+ME,2302514555,Cornville,Graham Platner,98,true
+ME,2302514555,Cornville,Andrea LaFlamme,0,true
+ME,2302517285,Dennistown,David Costello,0,true
+ME,2302517285,Dennistown,Janet Mills,0,true
+ME,2302517285,Dennistown,Graham Platner,3,true
+ME,2302517285,Dennistown,Andrea LaFlamme,0,true
+ME,2302517460,Detroit,David Costello,5,true
+ME,2302517460,Detroit,Janet Mills,10,true
+ME,2302517460,Detroit,Graham Platner,39,true
+ME,2302517460,Detroit,Andrea LaFlamme,0,true
+ME,2302523410,Embden,David Costello,8,true
+ME,2302523410,Embden,Janet Mills,25,true
+ME,2302523410,Embden,Graham Platner,38,true
+ME,2302523410,Embden,Andrea LaFlamme,1,true
+ME,2302524320,Fairfield,David Costello,84,true
+ME,2302524320,Fairfield,Janet Mills,112,true
+ME,2302524320,Fairfield,Graham Platner,404,true
+ME,2302524320,Fairfield,Andrea LaFlamme,0,true
+ME,2302531355,Harmony,David Costello,2,true
+ME,2302531355,Harmony,Janet Mills,10,true
+ME,2302531355,Harmony,Graham Platner,37,true
+ME,2302531355,Harmony,Andrea LaFlamme,0,true
+ME,2302531740,Hartland,David Costello,10,true
+ME,2302531740,Hartland,Janet Mills,22,true
+ME,2302531740,Hartland,Graham Platner,78,true
+ME,2302531740,Hartland,Andrea LaFlamme,1,true
+ME,2302532895,Highland,David Costello,1,true
+ME,2302532895,Highland,Janet Mills,2,true
+ME,2302532895,Highland,Graham Platner,1,true
+ME,2302532895,Highland,Andrea LaFlamme,0,true
+ME,,Jackman/Twps,David Costello,6,true
+ME,,Jackman/Twps,Janet Mills,11,true
+ME,,Jackman/Twps,Graham Platner,23,true
+ME,,Jackman/Twps,Andrea LaFlamme,0,true
+ME,,Lexington Twp,David Costello,2,true
+ME,,Lexington Twp,Janet Mills,2,true
+ME,,Lexington Twp,Graham Platner,9,true
+ME,,Lexington Twp,Andrea LaFlamme,0,true
+ME,2302542660,Madison,David Costello,54,true
+ME,2302542660,Madison,Janet Mills,90,true
+ME,2302542660,Madison,Graham Platner,241,true
+ME,2302542660,Madison,Andrea LaFlamme,1,true
+ME,2302545110,Mercer,David Costello,7,true
+ME,2302545110,Mercer,Janet Mills,17,true
+ME,2302545110,Mercer,Graham Platner,65,true
+ME,2302545110,Mercer,Andrea LaFlamme,0,true
+ME,2302547140,Moose River,David Costello,0,true
+ME,2302547140,Moose River,Janet Mills,2,true
+ME,2302547140,Moose River,Graham Platner,0,true
+ME,2302547140,Moose River,Andrea LaFlamme,0,true
+ME,,Moscow/Twps,David Costello,3,true
+ME,,Moscow/Twps,Janet Mills,10,true
+ME,,Moscow/Twps,Graham Platner,19,true
+ME,,Moscow/Twps,Andrea LaFlamme,1,true
+ME,,Moxie Gore,David Costello,0,true
+ME,,Moxie Gore,Janet Mills,0,true
+ME,,Moxie Gore,Graham Platner,0,true
+ME,,Moxie Gore,Andrea LaFlamme,0,true
+ME,2302549205,New Portland,David Costello,8,true
+ME,2302549205,New Portland,Janet Mills,17,true
+ME,2302549205,New Portland,Graham Platner,64,true
+ME,2302549205,New Portland,Andrea LaFlamme,0,true
+ME,2302549835,Norridgewock,David Costello,28,true
+ME,2302549835,Norridgewock,Janet Mills,46,true
+ME,2302549835,Norridgewock,Graham Platner,192,true
+ME,2302549835,Norridgewock,Andrea LaFlamme,0,true
+ME,2302556520,Palmyra,David Costello,18,true
+ME,2302556520,Palmyra,Janet Mills,17,true
+ME,2302556520,Palmyra,Graham Platner,76,true
+ME,2302556520,Palmyra,Andrea LaFlamme,0,true
+ME,2302559005,Pittsfield,David Costello,31,true
+ME,2302559005,Pittsfield,Janet Mills,60,true
+ME,2302559005,Pittsfield,Graham Platner,204,true
+ME,2302559005,Pittsfield,Andrea LaFlamme,4,true
+ME,2302559705,Pleasant Ridge,David Costello,0,true
+ME,2302559705,Pleasant Ridge,Janet Mills,2,true
+ME,2302559705,Pleasant Ridge,Graham Platner,7,true
+ME,2302559705,Pleasant Ridge,Andrea LaFlamme,0,true
+ME,2302562995,Ripley,David Costello,4,true
+ME,2302562995,Ripley,Janet Mills,11,true
+ME,2302562995,Ripley,Graham Platner,28,true
+ME,2302562995,Ripley,Andrea LaFlamme,0,true
+ME,,Rockwood Strip Twp,David Costello,7,true
+ME,,Rockwood Strip Twp,Janet Mills,10,true
+ME,,Rockwood Strip Twp,Graham Platner,23,true
+ME,,Rockwood Strip Twp,Andrea LaFlamme,0,true
+ME,2302564850,St. Albans,David Costello,14,true
+ME,2302564850,St. Albans,Janet Mills,19,true
+ME,2302564850,St. Albans,Graham Platner,86,true
+ME,2302564850,St. Albans,Andrea LaFlamme,1,true
+ME,2302568910,Skowhegan,David Costello,95,true
+ME,2302568910,Skowhegan,Janet Mills,176,true
+ME,2302568910,Skowhegan,Graham Platner,476,true
+ME,2302568910,Skowhegan,Andrea LaFlamme,1,true
+ME,2302569155,Smithfield,David Costello,17,true
+ME,2302569155,Smithfield,Janet Mills,26,true
+ME,2302569155,Smithfield,Graham Platner,112,true
+ME,2302569155,Smithfield,Andrea LaFlamme,1,true
+ME,2302569505,Solon,David Costello,6,true
+ME,2302569505,Solon,Janet Mills,12,true
+ME,2302569505,Solon,Graham Platner,62,true
+ME,2302569505,Solon,Andrea LaFlamme,0,true
+ME,,Spring Lake Twp,David Costello,0,true
+ME,,Spring Lake Twp,Janet Mills,0,true
+ME,,Spring Lake Twp,Graham Platner,0,true
+ME,,Spring Lake Twp,Andrea LaFlamme,0,true
+ME,2302573845,Starks,David Costello,8,true
+ME,2302573845,Starks,Janet Mills,13,true
+ME,2302573845,Starks,Graham Platner,52,true
+ME,2302573845,Starks,Andrea LaFlamme,1,true
+ME,2302576190,The Forks,David Costello,2,true
+ME,2302576190,The Forks,Janet Mills,0,true
+ME,2302576190,The Forks,Graham Platner,3,true
+ME,2302576190,The Forks,Andrea LaFlamme,0,true
+ME,2302582840,West Forks,David Costello,1,true
+ME,2302582840,West Forks,Janet Mills,1,true
+ME,2302582840,West Forks,Graham Platner,3,true
+ME,2302582840,West Forks,Andrea LaFlamme,0,true
+ME,2302703950,Belfast,David Costello,82,true
+ME,2302703950,Belfast,Janet Mills,248,true
+ME,2302703950,Belfast,Graham Platner,1566,true
+ME,2302703950,Belfast,Andrea LaFlamme,6,true
+ME,2302704125,Belmont,David Costello,1,true
+ME,2302704125,Belmont,Janet Mills,17,true
+ME,2302704125,Belmont,Graham Platner,86,true
+ME,2302704125,Belmont,Andrea LaFlamme,2,true
+ME,2302707870,Brooks,David Costello,3,true
+ME,2302707870,Brooks,Janet Mills,13,true
+ME,2302707870,Brooks,Graham Platner,110,true
+ME,2302707870,Brooks,Andrea LaFlamme,0,true
+ME,2302709270,Burnham,David Costello,14,true
+ME,2302709270,Burnham,Janet Mills,10,true
+ME,2302709270,Burnham,Graham Platner,48,true
+ME,2302709270,Burnham,Andrea LaFlamme,0,true
+ME,2302726280,Frankfort,David Costello,13,true
+ME,2302726280,Frankfort,Janet Mills,20,true
+ME,2302726280,Frankfort,Graham Platner,71,true
+ME,2302726280,Frankfort,Andrea LaFlamme,2,true
+ME,2302726420,Freedom,David Costello,10,true
+ME,2302726420,Freedom,Janet Mills,9,true
+ME,2302726420,Freedom,Graham Platner,128,true
+ME,2302726420,Freedom,Andrea LaFlamme,6,true
+ME,2302735240,Islesboro,David Costello,8,true
+ME,2302735240,Islesboro,Janet Mills,33,true
+ME,2302735240,Islesboro,Graham Platner,177,true
+ME,2302735240,Islesboro,Andrea LaFlamme,2,true
+ME,2302735450,Jackson,David Costello,8,true
+ME,2302735450,Jackson,Janet Mills,10,true
+ME,2302735450,Jackson,Graham Platner,58,true
+ME,2302735450,Jackson,Andrea LaFlamme,0,true
+ME,2302737585,Knox,David Costello,4,true
+ME,2302737585,Knox,Janet Mills,7,true
+ME,2302737585,Knox,Graham Platner,53,true
+ME,2302737585,Knox,Andrea LaFlamme,1,true
+ME,2302739055,Liberty,David Costello,4,true
+ME,2302739055,Liberty,Janet Mills,27,true
+ME,2302739055,Liberty,Graham Platner,163,true
+ME,2302739055,Liberty,Andrea LaFlamme,0,true
+ME,2302739755,Lincolnville,David Costello,27,true
+ME,2302739755,Lincolnville,Janet Mills,99,true
+ME,2302739755,Lincolnville,Graham Platner,623,true
+ME,2302739755,Lincolnville,Andrea LaFlamme,3,true
+ME,2302746475,Monroe,David Costello,14,true
+ME,2302746475,Monroe,Janet Mills,15,true
+ME,2302746475,Monroe,Graham Platner,134,true
+ME,2302746475,Monroe,Andrea LaFlamme,3,true
+ME,2302746790,Montville,David Costello,17,true
+ME,2302746790,Montville,Janet Mills,25,true
+ME,2302746790,Montville,Graham Platner,180,true
+ME,2302746790,Montville,Andrea LaFlamme,1,true
+ME,2302747245,Morrill,David Costello,7,true
+ME,2302747245,Morrill,Janet Mills,14,true
+ME,2302747245,Morrill,Graham Platner,106,true
+ME,2302747245,Morrill,Andrea LaFlamme,0,true
+ME,2302752845,Northport,David Costello,25,true
+ME,2302752845,Northport,Janet Mills,54,true
+ME,2302752845,Northport,Graham Platner,324,true
+ME,2302752845,Northport,Andrea LaFlamme,1,true
+ME,2302756450,Palermo,David Costello,19,true
+ME,2302756450,Palermo,Janet Mills,28,true
+ME,2302756450,Palermo,Graham Platner,144,true
+ME,2302756450,Palermo,Andrea LaFlamme,7,true
+ME,2302761210,Prospect,David Costello,10,true
+ME,2302761210,Prospect,Janet Mills,12,true
+ME,2302761210,Prospect,Graham Platner,67,true
+ME,2302761210,Prospect,Andrea LaFlamme,0,true
+ME,2302766565,Searsmont,David Costello,16,true
+ME,2302766565,Searsmont,Janet Mills,35,true
+ME,2302766565,Searsmont,Graham Platner,211,true
+ME,2302766565,Searsmont,Andrea LaFlamme,1,true
+ME,2302766635,Searsport,David Costello,34,true
+ME,2302766635,Searsport,Janet Mills,68,true
+ME,2302766635,Searsport,Graham Platner,359,true
+ME,2302766635,Searsport,Andrea LaFlamme,4,true
+ME,2302774475,Stockton Springs,David Costello,31,true
+ME,2302774475,Stockton Springs,Janet Mills,52,true
+ME,2302774475,Stockton Springs,Graham Platner,257,true
+ME,2302774475,Stockton Springs,Andrea LaFlamme,0,true
+ME,2302775525,Swanville,David Costello,5,true
+ME,2302775525,Swanville,Janet Mills,23,true
+ME,2302775525,Swanville,Graham Platner,160,true
+ME,2302775525,Swanville,Andrea LaFlamme,6,true
+ME,2302776610,Thorndike,David Costello,11,true
+ME,2302776610,Thorndike,Janet Mills,22,true
+ME,2302776610,Thorndike,Graham Platner,73,true
+ME,2302776610,Thorndike,Andrea LaFlamme,0,true
+ME,2302777625,Troy,David Costello,9,true
+ME,2302777625,Troy,Janet Mills,12,true
+ME,2302777625,Troy,Graham Platner,77,true
+ME,2302777625,Troy,Andrea LaFlamme,1,true
+ME,2302778255,Unity,David Costello,14,true
+ME,2302778255,Unity,Janet Mills,25,true
+ME,2302778255,Unity,Graham Platner,164,true
+ME,2302778255,Unity,Andrea LaFlamme,0,true
+ME,2302779480,Waldo,David Costello,5,true
+ME,2302779480,Waldo,Janet Mills,6,true
+ME,2302779480,Waldo,Graham Platner,102,true
+ME,2302779480,Waldo,Andrea LaFlamme,0,true
+ME,2302786760,Winterport,David Costello,24,true
+ME,2302786760,Winterport,Janet Mills,72,true
+ME,2302786760,Winterport,Graham Platner,333,true
+ME,2302786760,Winterport,Andrea LaFlamme,2,true
+ME,2302900380,Addison,David Costello,3,true
+ME,2302900380,Addison,Janet Mills,17,true
+ME,2302900380,Addison,Graham Platner,107,true
+ME,2302900380,Addison,Andrea LaFlamme,0,true
+ME,2302900660,Alexander,David Costello,3,true
+ME,2302900660,Alexander,Janet Mills,9,true
+ME,2302900660,Alexander,Graham Platner,21,true
+ME,2302900660,Alexander,Andrea LaFlamme,0,true
+ME,2302902480,Baileyville,David Costello,9,true
+ME,2302902480,Baileyville,Janet Mills,12,true
+ME,2302902480,Baileyville,Graham Platner,51,true
+ME,2302902480,Baileyville,Andrea LaFlamme,0,true
+ME,2302902970,Baring,David Costello,5,true
+ME,2302902970,Baring,Janet Mills,5,true
+ME,2302902970,Baring,Graham Platner,18,true
+ME,2302902970,Baring,Andrea LaFlamme,0,true
+ME,2302903670,Beals,David Costello,1,true
+ME,2302903670,Beals,Janet Mills,3,true
+ME,2302903670,Beals,Graham Platner,37,true
+ME,2302903670,Beals,Andrea LaFlamme,0,true
+ME,2302903810,Beddington,David Costello,0,true
+ME,2302903810,Beddington,Janet Mills,1,true
+ME,2302903810,Beddington,Graham Platner,4,true
+ME,2302903810,Beddington,Andrea LaFlamme,0,true
+ME,2302909585,Calais,David Costello,10,true
+ME,2302909585,Calais,Janet Mills,38,true
+ME,2302909585,Calais,Graham Platner,166,true
+ME,2302909585,Calais,Andrea LaFlamme,0,true
+ME,,Centerville Twp,David Costello,0,true
+ME,,Centerville Twp,Janet Mills,0,true
+ME,,Centerville Twp,Graham Platner,1,true
+ME,,Centerville Twp,Andrea LaFlamme,0,true
+ME,2302912175,Charlotte,David Costello,6,true
+ME,2302912175,Charlotte,Janet Mills,3,true
+ME,2302912175,Charlotte,Graham Platner,28,true
+ME,2302912175,Charlotte,Andrea LaFlamme,1,true
+ME,,Cherryfield/T10 SD,David Costello,6,true
+ME,,Cherryfield/T10 SD,Janet Mills,16,true
+ME,,Cherryfield/T10 SD,Graham Platner,100,true
+ME,,Cherryfield/T10 SD,Andrea LaFlamme,0,true
+ME,2302913750,Columbia,David Costello,5,true
+ME,2302913750,Columbia,Janet Mills,2,true
+ME,2302913750,Columbia,Graham Platner,16,true
+ME,2302913750,Columbia,Andrea LaFlamme,0,true
+ME,2302913820,Columbia Falls,David Costello,8,true
+ME,2302913820,Columbia Falls,Janet Mills,9,true
+ME,2302913820,Columbia Falls,Graham Platner,35,true
+ME,2302913820,Columbia Falls,Andrea LaFlamme,0,true
+ME,2302914100,Cooper,David Costello,1,true
+ME,2302914100,Cooper,Janet Mills,2,true
+ME,2302914100,Cooper,Graham Platner,14,true
+ME,2302914100,Cooper,Andrea LaFlamme,0,true
+ME,2302914940,Crawford,David Costello,3,true
+ME,2302914940,Crawford,Janet Mills,1,true
+ME,2302914940,Crawford,Graham Platner,4,true
+ME,2302914940,Crawford,Andrea LaFlamme,0,true
+ME,2302915920,Cutler,David Costello,8,true
+ME,2302915920,Cutler,Janet Mills,7,true
+ME,2302915920,Cutler,Graham Platner,36,true
+ME,2302915920,Cutler,Andrea LaFlamme,0,true
+ME,,Danforth/Brookton Twp,David Costello,6,true
+ME,,Danforth/Brookton Twp,Janet Mills,3,true
+ME,,Danforth/Brookton Twp,Graham Platner,24,true
+ME,,Danforth/Brookton Twp,Andrea LaFlamme,0,true
+ME,,Day Block Twp,David Costello,0,true
+ME,,Day Block Twp,Janet Mills,1,true
+ME,,Day Block Twp,Graham Platner,1,true
+ME,,Day Block Twp,Andrea LaFlamme,0,true
+ME,2302916865,Deblois,David Costello,0,true
+ME,2302916865,Deblois,Janet Mills,2,true
+ME,2302916865,Deblois,Graham Platner,2,true
+ME,2302916865,Deblois,Andrea LaFlamme,0,true
+ME,,Dennysville/Edmunds Twp,David Costello,5,true
+ME,,Dennysville/Edmunds Twp,Janet Mills,6,true
+ME,,Dennysville/Edmunds Twp,Graham Platner,43,true
+ME,,Dennysville/Edmunds Twp,Andrea LaFlamme,0,true
+ME,2302920960,East Machias,David Costello,9,true
+ME,2302920960,East Machias,Janet Mills,17,true
+ME,2302920960,East Machias,Graham Platner,106,true
+ME,2302920960,East Machias,Andrea LaFlamme,2,true
+ME,2302921730,Eastport,David Costello,18,true
+ME,2302921730,Eastport,Janet Mills,52,true
+ME,2302921730,Eastport,Graham Platner,222,true
+ME,2302921730,Eastport,Andrea LaFlamme,3,true
+ME,2302928660,Grand Lake Stream,David Costello,0,true
+ME,2302928660,Grand Lake Stream,Janet Mills,1,true
+ME,2302928660,Grand Lake Stream,Graham Platner,15,true
+ME,2302928660,Grand Lake Stream,Andrea LaFlamme,0,true
+ME,,Greenlaw Chopping Twp,David Costello,1,true
+ME,,Greenlaw Chopping Twp,Janet Mills,0,true
+ME,,Greenlaw Chopping Twp,Graham Platner,2,true
+ME,,Greenlaw Chopping Twp,Andrea LaFlamme,0,true
+ME,2302931530,Harrington,David Costello,4,true
+ME,2302931530,Harrington,Janet Mills,11,true
+ME,2302931530,Harrington,Graham Platner,64,true
+ME,2302931530,Harrington,Andrea LaFlamme,1,true
+ME,2302957082,Passamaquoddy Indian Township,David Costello,8,true
+ME,2302957082,Passamaquoddy Indian Township,Janet Mills,9,true
+ME,2302957082,Passamaquoddy Indian Township,Graham Platner,71,true
+ME,2302957082,Passamaquoddy Indian Township,Andrea LaFlamme,0,true
+ME,2302935905,Jonesboro,David Costello,6,true
+ME,2302935905,Jonesboro,Janet Mills,6,true
+ME,2302935905,Jonesboro,Graham Platner,29,true
+ME,2302935905,Jonesboro,Andrea LaFlamme,0,true
+ME,2302936010,Jonesport,David Costello,11,true
+ME,2302936010,Jonesport,Janet Mills,8,true
+ME,2302936010,Jonesport,Graham Platner,76,true
+ME,2302936010,Jonesport,Andrea LaFlamme,1,true
+ME,2302941610,Lubec,David Costello,27,true
+ME,2302941610,Lubec,Janet Mills,43,true
+ME,2302941610,Lubec,Graham Platner,190,true
+ME,2302941610,Lubec,Andrea LaFlamme,3,true
+ME,,Machias/Trescott Twp,David Costello,8,true
+ME,,Machias/Trescott Twp,Janet Mills,24,true
+ME,,Machias/Trescott Twp,Graham Platner,133,true
+ME,,Machias/Trescott Twp,Andrea LaFlamme,4,true
+ME,2302942100,Machiasport,David Costello,10,true
+ME,2302942100,Machiasport,Janet Mills,20,true
+ME,2302942100,Machiasport,Graham Platner,84,true
+ME,2302942100,Machiasport,Andrea LaFlamme,0,true
+ME,2302943640,Marshfield,David Costello,4,true
+ME,2302943640,Marshfield,Janet Mills,6,true
+ME,2302943640,Marshfield,Graham Platner,49,true
+ME,2302943640,Marshfield,Andrea LaFlamme,0,true
+ME,2302944760,Meddybemps,David Costello,2,true
+ME,2302944760,Meddybemps,Janet Mills,2,true
+ME,2302944760,Meddybemps,Graham Platner,11,true
+ME,2302944760,Meddybemps,Andrea LaFlamme,0,true
+ME,,Milbridge/T10 Twp,David Costello,7,true
+ME,,Milbridge/T10 Twp,Janet Mills,15,true
+ME,,Milbridge/T10 Twp,Graham Platner,114,true
+ME,,Milbridge/T10 Twp,Andrea LaFlamme,0,true
+ME,2302951375,Northfield,David Costello,1,true
+ME,2302951375,Northfield,Janet Mills,2,true
+ME,2302951375,Northfield,Graham Platner,15,true
+ME,2302951375,Northfield,Andrea LaFlamme,0,true
+ME,2302957780,Pembroke,David Costello,6,true
+ME,2302957780,Pembroke,Janet Mills,10,true
+ME,2302957780,Pembroke,Graham Platner,91,true
+ME,2302957780,Pembroke,Andrea LaFlamme,0,true
+ME,2302958165,Perry,David Costello,5,true
+ME,2302958165,Perry,Janet Mills,7,true
+ME,2302958165,Perry,Graham Platner,61,true
+ME,2302958165,Perry,Andrea LaFlamme,0,true
+ME,2302957090,Passamaquoddy Pleasant Point,David Costello,7,true
+ME,2302957090,Passamaquoddy Pleasant Point,Janet Mills,3,true
+ME,2302957090,Passamaquoddy Pleasant Point,Graham Platner,20,true
+ME,2302957090,Passamaquoddy Pleasant Point,Andrea LaFlamme,0,true
+ME,,Princeton/Big Lake Twp,David Costello,8,true
+ME,,Princeton/Big Lake Twp,Janet Mills,16,true
+ME,,Princeton/Big Lake Twp,Graham Platner,30,true
+ME,,Princeton/Big Lake Twp,Andrea LaFlamme,0,true
+ME,2302963275,Robbinston,David Costello,2,true
+ME,2302963275,Robbinston,Janet Mills,13,true
+ME,2302963275,Robbinston,Graham Platner,63,true
+ME,2302963275,Robbinston,Andrea LaFlamme,0,true
+ME,2302963940,Roque Bluffs,David Costello,6,true
+ME,2302963940,Roque Bluffs,Janet Mills,18,true
+ME,2302963940,Roque Bluffs,Graham Platner,35,true
+ME,2302963940,Roque Bluffs,Andrea LaFlamme,0,true
+ME,,Sakom Twp T5 ND BPP,David Costello,0,true
+ME,,Sakom Twp T5 ND BPP,Janet Mills,0,true
+ME,,Sakom Twp T5 ND BPP,Graham Platner,0,true
+ME,,Sakom Twp T5 ND BPP,Andrea LaFlamme,0,true
+ME,,Steuben/T10 SD/T7 SD,David Costello,4,true
+ME,,Steuben/T10 SD/T7 SD,Janet Mills,9,true
+ME,,Steuben/T10 SD/T7 SD,Graham Platner,137,true
+ME,,Steuben/T10 SD/T7 SD,Andrea LaFlamme,1,true
+ME,2302975770,Talmadge,David Costello,1,true
+ME,2302975770,Talmadge,Janet Mills,0,true
+ME,2302975770,Talmadge,Graham Platner,2,true
+ME,2302975770,Talmadge,Andrea LaFlamme,0,true
+ME,,Topsfield/Codyville Twp,David Costello,1,true
+ME,,Topsfield/Codyville Twp,Janet Mills,3,true
+ME,,Topsfield/Codyville Twp,Graham Platner,4,true
+ME,,Topsfield/Codyville Twp,Andrea LaFlamme,0,true
+ME,2302978675,Vanceboro,David Costello,2,true
+ME,2302978675,Vanceboro,Janet Mills,1,true
+ME,2302978675,Vanceboro,Graham Platner,11,true
+ME,2302978675,Vanceboro,Andrea LaFlamme,0,true
+ME,2302979375,Waite,David Costello,0,true
+ME,2302979375,Waite,Janet Mills,2,true
+ME,2302979375,Waite,Graham Platner,4,true
+ME,2302979375,Waite,Andrea LaFlamme,0,true
+ME,2302981685,Wesley,David Costello,1,true
+ME,2302981685,Wesley,Janet Mills,3,true
+ME,2302981685,Wesley,Graham Platner,12,true
+ME,2302981685,Wesley,Andrea LaFlamme,0,true
+ME,2302985185,Whiting,David Costello,11,true
+ME,2302985185,Whiting,Janet Mills,5,true
+ME,2302985185,Whiting,Graham Platner,59,true
+ME,2302985185,Whiting,Andrea LaFlamme,0,true
+ME,2302985290,Whitneyville,David Costello,5,true
+ME,2302985290,Whitneyville,Janet Mills,2,true
+ME,2302985290,Whitneyville,Graham Platner,15,true
+ME,2302985290,Whitneyville,Andrea LaFlamme,0,true
+ME,2303100275,Acton,David Costello,24,true
+ME,2303100275,Acton,Janet Mills,65,true
+ME,2303100275,Acton,Graham Platner,240,true
+ME,2303100275,Acton,Andrea LaFlamme,0,true
+ME,2303100730,Alfred,David Costello,40,true
+ME,2303100730,Alfred,Janet Mills,102,true
+ME,2303100730,Alfred,Graham Platner,301,true
+ME,2303100730,Alfred,Andrea LaFlamme,5,true
+ME,2303101605,Arundel,David Costello,58,true
+ME,2303101605,Arundel,Janet Mills,133,true
+ME,2303101605,Arundel,Graham Platner,534,true
+ME,2303101605,Arundel,Andrea LaFlamme,3,true
+ME,2303104720,Berwick,David Costello,79,true
+ME,2303104720,Berwick,Janet Mills,197,true
+ME,2303104720,Berwick,Graham Platner,672,true
+ME,2303104720,Berwick,Andrea LaFlamme,4,true
+ME,2303104860,Biddeford,David Costello,310,true
+ME,2303104860,Biddeford,Janet Mills,639,true
+ME,2303104860,Biddeford,Graham Platner,2287,true
+ME,2303104860,Biddeford,Andrea LaFlamme,15,true
+ME,2303109410,Buxton,David Costello,102,true
+ME,2303109410,Buxton,Janet Mills,203,true
+ME,2303109410,Buxton,Graham Platner,843,true
+ME,2303109410,Buxton,Andrea LaFlamme,1,true
+ME,2303114485,Cornish,David Costello,17,true
+ME,2303114485,Cornish,Janet Mills,41,true
+ME,2303114485,Cornish,Graham Platner,128,true
+ME,2303114485,Cornish,Andrea LaFlamme,1,true
+ME,2303116725,Dayton,David Costello,33,true
+ME,2303116725,Dayton,Janet Mills,45,true
+ME,2303116725,Dayton,Graham Platner,190,true
+ME,2303116725,Dayton,Andrea LaFlamme,0,true
+ME,2303122955,Eliot,David Costello,98,true
+ME,2303122955,Eliot,Janet Mills,310,true
+ME,2303122955,Eliot,Graham Platner,1033,true
+ME,2303122955,Eliot,Andrea LaFlamme,4,true
+ME,2303133665,Hollis,David Costello,65,true
+ME,2303133665,Hollis,Janet Mills,109,true
+ME,2303133665,Hollis,Graham Platner,455,true
+ME,2303133665,Hollis,Andrea LaFlamme,2,true
+ME,2303136535,Kennebunk,David Costello,267,true
+ME,2303136535,Kennebunk,Janet Mills,684,true
+ME,2303136535,Kennebunk,Graham Platner,2115,true
+ME,2303136535,Kennebunk,Andrea LaFlamme,0,true
+ME,2303136745,Kennebunkport,David Costello,89,true
+ME,2303136745,Kennebunkport,Janet Mills,285,true
+ME,2303136745,Kennebunkport,Graham Platner,782,true
+ME,2303136745,Kennebunkport,Andrea LaFlamme,4,true
+ME,2303137270,Kittery,David Costello,152,true
+ME,2303137270,Kittery,Janet Mills,392,true
+ME,2303137270,Kittery,Graham Platner,1776,true
+ME,2303137270,Kittery,Andrea LaFlamme,5,true
+ME,2303138425,Lebanon,David Costello,52,true
+ME,2303138425,Lebanon,Janet Mills,72,true
+ME,2303138425,Lebanon,Graham Platner,324,true
+ME,2303138425,Lebanon,Andrea LaFlamme,3,true
+ME,2303139195,Limerick,David Costello,30,true
+ME,2303139195,Limerick,Janet Mills,73,true
+ME,2303139195,Limerick,Graham Platner,278,true
+ME,2303139195,Limerick,Andrea LaFlamme,2,true
+ME,2303139405,Limington,David Costello,45,true
+ME,2303139405,Limington,Janet Mills,84,true
+ME,2303139405,Limington,Graham Platner,283,true
+ME,2303139405,Limington,Andrea LaFlamme,3,true
+ME,2303141750,Lyman,David Costello,43,true
+ME,2303141750,Lyman,Janet Mills,94,true
+ME,2303141750,Lyman,Graham Platner,386,true
+ME,2303141750,Lyman,Andrea LaFlamme,0,true
+ME,2303148750,Newfield,David Costello,15,true
+ME,2303148750,Newfield,Janet Mills,40,true
+ME,2303148750,Newfield,Graham Platner,109,true
+ME,2303148750,Newfield,Andrea LaFlamme,0,true
+ME,2303150325,North Berwick,David Costello,46,true
+ME,2303150325,North Berwick,Janet Mills,144,true
+ME,2303150325,North Berwick,Graham Platner,497,true
+ME,2303150325,North Berwick,Andrea LaFlamme,0,true
+ME,2303154980,Ogunquit,David Costello,32,true
+ME,2303154980,Ogunquit,Janet Mills,176,true
+ME,2303154980,Ogunquit,Graham Platner,302,true
+ME,2303154980,Ogunquit,Andrea LaFlamme,0,true
+ME,2303155085,Old Orchard Beach,David Costello,146,true
+ME,2303155085,Old Orchard Beach,Janet Mills,435,true
+ME,2303155085,Old Orchard Beach,Graham Platner,1203,true
+ME,2303155085,Old Orchard Beach,Andrea LaFlamme,8,true
+ME,2303156870,Parsonsfield,David Costello,16,true
+ME,2303156870,Parsonsfield,Janet Mills,38,true
+ME,2303156870,Parsonsfield,Graham Platner,142,true
+ME,2303156870,Parsonsfield,Andrea LaFlamme,1,true
+ME,2303164675,Saco,David Costello,262,true
+ME,2303164675,Saco,Janet Mills,785,true
+ME,2303164675,Saco,Graham Platner,2410,true
+ME,2303164675,Saco,Andrea LaFlamme,7,true
+ME,2303165725,Sanford,David Costello,218,true
+ME,2303165725,Sanford,Janet Mills,409,true
+ME,2303165725,Sanford,Graham Platner,1399,true
+ME,2303165725,Sanford,Andrea LaFlamme,9,true
+ME,2303167475,Shapleigh,David Costello,25,true
+ME,2303167475,Shapleigh,Janet Mills,65,true
+ME,2303167475,Shapleigh,Graham Platner,229,true
+ME,2303167475,Shapleigh,Andrea LaFlamme,0,true
+ME,2303170030,South Berwick,David Costello,64,true
+ME,2303170030,South Berwick,Janet Mills,188,true
+ME,2303170030,South Berwick,Graham Platner,835,true
+ME,2303170030,South Berwick,Andrea LaFlamme,6,true
+ME,2303180530,Waterboro,David Costello,64,true
+ME,2303180530,Waterboro,Janet Mills,104,true
+ME,2303180530,Waterboro,Graham Platner,532,true
+ME,2303180530,Waterboro,Andrea LaFlamme,0,true
+ME,2303181475,Wells,David Costello,186,true
+ME,2303181475,Wells,Janet Mills,581,true
+ME,2303181475,Wells,Graham Platner,1544,true
+ME,2303181475,Wells,Andrea LaFlamme,5,true
+ME,2303187985,York,David Costello,194,true
+ME,2303187985,York,Janet Mills,626,true
+ME,2303187985,York,Graham Platner,2043,true
+ME,2303187985,York,Andrea LaFlamme,9,true
+ME,,STATE UOCAVA (unassigned overseas/military ballots),David Costello,63,true
+ME,,STATE UOCAVA (unassigned overseas/military ballots),Janet Mills,146,true
+ME,,STATE UOCAVA (unassigned overseas/military ballots),Graham Platner,596,true
+ME,,STATE UOCAVA (unassigned overseas/military ballots),Andrea LaFlamme,8,true

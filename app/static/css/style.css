@@ -1,0 +1,535 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, sans-serif; color: #1a1a2e; }
+
+.topbar {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.75rem 1.25rem;
+  background: #1a1a2e;
+  color: #fff;
+}
+.topbar .brand { color: #fff; text-decoration: none; font-weight: 700; letter-spacing: 0.02em; }
+.topbar .state-name { opacity: 0.85; }
+.key-race-badge {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 0.15rem 0.5rem;
+  border-radius: 3px;
+  background: #ffd166;
+  color: #663c00;
+}
+
+/* Pushed to the far right of the topbar's flex row via margin-left: auto —
+   only shown while viewing a specific House district (see
+   showDistrictCounties in map_app.js), never on the national/state-overview
+   views where there's no single district's PVI to show. */
+.district-pvi-badge {
+  display: inline-block;
+  margin-left: auto;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  padding: 0.2rem 0.6rem;
+  border-radius: 4px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.national-office-toggle { display: flex; gap: 0.25rem; }
+.national-office-toggle button {
+  padding: 0.3rem 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: transparent;
+  color: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.8rem;
+}
+.national-office-toggle button.active { background: #fff; color: #1a1a2e; border-color: #fff; }
+/* Only meaningful on the national map — hidden once drilled into a state
+   (toggled via JS, since #app-layout's state-mode class can't target this
+   topbar element with a CSS combinator — it comes before app-layout in the DOM). */
+.national-office-toggle.hidden { display: none; }
+
+main { height: calc(100% - 3rem - 2.2rem); }
+
+.ticker-bar {
+  height: 2.2rem;
+  overflow: hidden;
+  white-space: nowrap;
+  background: #12121f;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+}
+.ticker-bar:hover .ticker-track { animation-play-state: paused; }
+.ticker-track {
+  display: inline-flex;
+  align-items: center;
+  will-change: transform;
+  animation: ticker-scroll 30s linear infinite;
+}
+.ticker-item {
+  display: inline-block;
+  padding: 0 1.5rem;
+  color: #dcdce6;
+  font-size: 0.8rem;
+  letter-spacing: 0.01em;
+}
+.ticker-item::after {
+  content: "•";
+  margin-left: 1.5rem;
+  opacity: 0.4;
+}
+.ticker-item.key { color: #ffd166; font-weight: 600; }
+.ticker-item.interrupt { animation: ticker-flash 1s ease-in-out 3; border-radius: 3px; }
+
+@keyframes ticker-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+@keyframes ticker-flash {
+  0%, 100% { background: transparent; }
+  50% { background: rgba(255, 209, 102, 0.35); }
+}
+
+.map { width: 100%; height: 100%; background: #eef1f5; position: relative; overflow: hidden; }
+.app-svg { display: block; cursor: grab; }
+.app-svg:active { cursor: grabbing; }
+
+.state-path, .county-path {
+  stroke: #ffffff;
+  stroke-width: 1px;
+  vector-effect: non-scaling-stroke;
+  cursor: pointer;
+  transition: opacity 0.1s ease;
+}
+/* County fills range from a near-white margin tint up to a fully saturated
+   party/candidate color — a white border all but disappears against the
+   light end of that range. A translucent dark stroke reads as a border
+   against both light and dark fills instead of only showing up on one end. */
+.county-path {
+  stroke: rgba(0, 0, 0, 0.45);
+  stroke-width: 0.75px;
+}
+.state-path:hover, .county-path:hover { opacity: 0.8; }
+/* No race for the currently-selected office this cycle — not drillable. */
+.state-path.no-data { cursor: default; }
+.state-path.no-data:hover { opacity: 1; }
+
+/* The district-list map (one state's House districts before drilling into
+   one) — colored by race status like the national map, via JS attr("fill").
+   Once a district is selected, its counties render with .county-path
+   instead (the same full results choropleth Senate/Governor use). */
+.district-path {
+  stroke: rgba(0, 0, 0, 0.45);
+  stroke-width: 0.75px;
+  vector-effect: non-scaling-stroke;
+  cursor: pointer;
+  transition: opacity 0.1s ease, fill 0.1s ease;
+}
+.district-path:hover { opacity: 0.75; }
+
+.zoom-control {
+  position: absolute;
+  right: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  background: rgba(255, 255, 255, 0.92);
+  padding: 0.6rem 0.45rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  z-index: 1500;
+}
+.zoom-control.hidden { display: none; }
+.zoom-btn {
+  width: 26px;
+  height: 26px;
+  border: 1px solid #ccc;
+  background: #fff;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 1rem;
+  line-height: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+.zoom-btn:hover { background: #eef1f5; }
+.zoom-slider {
+  writing-mode: vertical-lr;
+  direction: rtl;
+  width: 6px;
+  height: 110px;
+  cursor: pointer;
+  accent-color: #1a1a2e;
+}
+
+.map-tooltip {
+  display: none;
+  position: absolute;
+  z-index: 2000;
+  background: rgba(26, 26, 46, 0.95);
+  color: #fff;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  pointer-events: none;
+  white-space: nowrap;
+  line-height: 1.4;
+}
+.map-tooltip .tooltip-candidate {
+  margin-top: 0.4rem;
+}
+.map-tooltip .tooltip-candidate:first-of-type {
+  margin-top: 0.3rem;
+}
+.map-tooltip .tooltip-margin {
+  margin-top: 0.25rem;
+  padding-top: 0.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  opacity: 0.85;
+}
+.map-tooltip .tooltip-more {
+  margin-top: 0.15rem;
+  font-size: 0.72rem;
+  opacity: 0.7;
+  font-style: italic;
+}
+.map-tooltip .tooltip-key-race {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: #ffd166;
+}
+.map-tooltip .hint { opacity: 0.85; }
+
+.banner {
+  position: absolute;
+  top: 5.7rem; left: 50%;
+  transform: translateX(-50%);
+  background: #fff3cd; border: 1px solid #ffe08a;
+  padding: 0.5rem 1rem; border-radius: 6px;
+  font-size: 0.9rem;
+  z-index: 1000;
+}
+
+.app-layout {
+  display: grid;
+  grid-template-columns: 1fr;
+  height: 100%;
+}
+.app-layout.state-mode {
+  grid-template-columns: 240px 1fr 300px;
+}
+
+.race-selector, .county-panel { display: none; }
+.app-layout.state-mode .race-selector,
+.app-layout.state-mode .county-panel {
+  display: block;
+}
+
+/* Margin Maps: no office/race picker, no county-detail panel, no result
+   panel — just the Statewide/By Congressional District toggle and the map.
+   Reclaims the county-panel's grid column for the map instead of leaving it
+   blank. Placed after the .state-mode rules above so it wins the
+   (equal-specificity) cascade. */
+.app-layout.margin-map-mode {
+  grid-template-columns: 240px 1fr;
+}
+.app-layout.margin-map-mode .county-panel {
+  display: none;
+}
+.app-layout.margin-map-mode #state-office-toggle,
+.app-layout.margin-map-mode #county-detail-panel {
+  display: none;
+}
+#margin-map-sidebar { display: none; }
+.app-layout.margin-map-mode #margin-map-sidebar { display: block; }
+
+/* A Margin Map scenario (Hypothetical GOP/Dem Win) is a real selected race
+   under the hood, so its results deserve the normal results/county-detail
+   panels back — restores the 3-column layout and re-shows both panels only
+   while scenario-active, reverting to the plain 2-column look above the
+   instant no scenario is selected. Placed after .margin-map-mode's rules so
+   it wins the cascade when both classes are present. */
+.app-layout.margin-map-mode.scenario-active {
+  grid-template-columns: 240px 1fr 300px;
+}
+.app-layout.margin-map-mode.scenario-active .county-panel,
+.app-layout.margin-map-mode.scenario-active #county-detail-panel {
+  display: block;
+}
+#margin-scenario-toggle.hidden { display: none; }
+/* Deliberately amber/neutral, not red or blue — never stylable to look
+   like a real party-colored result. */
+.modeled-scenario-badge {
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  background: #f5b942;
+  color: #3a2a00;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+/* The map keeps its original full-height size (.app-layout height:100% of
+   main, unchanged) — the generic-ballot panel just sits below it in normal
+   flow and lets the whole page grow taller instead of shrinking the map to
+   make room. main no longer clips/scrolls on its own (no overflow here) so
+   there's exactly one scrollbar, the page's own, scrolling from the map
+   down to the polling panel and back — not a second nested scroll region. */
+.national-polling-panel {
+  max-width: 900px;
+  margin: 1.5rem auto 2rem;
+  padding: 0 1.25rem;
+}
+.national-polling-panel.hidden { display: none; }
+.national-polling-panel h2 {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #555;
+  margin-bottom: 0.75rem;
+}
+.national-polling-panel #national-polling-summary h3,
+.national-polling-panel #national-polling-summary .reporting,
+.national-polling-panel #national-polling-summary .hint {
+  /* Reuse the exact same look the state sidebar's polling panel uses
+     (.county-panel h3/.reporting/.hint in the rules above) — this panel
+     just isn't nested under .county-panel, so those selectors don't reach
+     it on their own. */
+  margin-top: 0;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #555;
+}
+.national-polling-panel #national-polling-summary .reporting,
+.national-polling-panel #national-polling-summary .hint {
+  text-transform: none;
+  letter-spacing: normal;
+  font-size: 0.75rem;
+  color: #888;
+}
+.national-polling-panel #national-polling-summary .hint { font-size: 0.85rem; }
+
+.race-selector, .county-panel {
+  padding: 1rem;
+  overflow-y: auto;
+  background: #fafafa;
+  border-right: 1px solid #e0e0e0;
+}
+.county-panel { border-right: none; border-left: 1px solid #e0e0e0; }
+
+/* County-level detail — nested inside the left sidebar below the
+   map-settings/race-list content, so clicking a county doesn't touch the
+   statewide results sitting in the right-hand .county-panel. Just a plain
+   wrapper: #county-detail below already supplies its own divider and (via
+   :empty) fully collapses — no margin/border/padding left behind — when no
+   county is selected, so this shouldn't add a static border of its own on
+   top of that or an empty divider line would linger on screen. */
+
+.back-button {
+  width: 100%;
+  margin-bottom: 1rem;
+  padding: 0.5rem;
+  border: 1px solid #1a1a2e;
+  background: #fff;
+  color: #1a1a2e;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+.back-button:hover { background: #1a1a2e; color: #fff; }
+
+.race-selector h2 { font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.05em; color: #555; }
+
+.office-type-toggle, .election-type-toggle { display: flex; flex-direction: column; gap: 0.25rem; margin-bottom: 0.75rem; }
+.election-type-toggle.hidden { display: none; }
+.office-type-toggle button, .election-type-toggle button {
+  flex: 1; padding: 0.4rem; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px;
+}
+.office-type-toggle button.active, .election-type-toggle button.active { background: #1a1a2e; color: #fff; border-color: #1a1a2e; }
+.office-type-toggle button.hidden { display: none; }
+
+/* The "Other" dropdown (Attorney General / Secretary of State) — state/
+   district sidebar only, no national-map equivalent. It sits inside
+   #state-office-toggle (a column flex container) and expands in the normal
+   document flow, so growing it pushes the sidebar's Senate/House/Governor
+   buttons' siblings (#election-sidebar / #house-sidebar) straight down the
+   same way any other taller sidebar content would. */
+.office-other-menu {
+  display: none;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: 0.25rem;
+  padding-left: 0.5rem;
+  border-left: 2px solid #ccc;
+}
+.office-other-menu.open { display: flex; }
+.office-other-menu button {
+  padding: 0.4rem 0.75rem;
+  border: 1px solid #ccc;
+  background: #fff;
+  color: #1a1a2e;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  text-align: left;
+  white-space: nowrap;
+}
+.office-other-menu button.active { background: #1a1a2e; color: #fff; border-color: #1a1a2e; }
+.office-other-menu button.hidden { display: none; }
+
+.color-mode-toggle { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.9rem; padding-bottom: 0.75rem; border-bottom: 1px solid #e0e0e0; }
+.color-mode-label { font-size: 0.75rem; color: #888; }
+.color-mode-toggle button {
+  padding: 0.3rem 0.6rem; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; font-size: 0.8rem;
+}
+.color-mode-toggle button.active { background: #1a1a2e; color: #fff; border-color: #1a1a2e; }
+
+#race-list, #district-list, #margin-scenario-toggle { list-style: none; margin: 0; padding: 0; }
+#race-list li, #district-list li, #margin-scenario-toggle li {
+  padding: 0.5rem; margin-bottom: 0.4rem; border: 1px solid #ddd; border-radius: 6px;
+  cursor: pointer; font-size: 0.85rem; background: #fff;
+}
+#race-list li.selected, #district-list li.selected, #margin-scenario-toggle li.selected { border-color: #1a1a2e; background: #f0f0f5; }
+#race-list li .status { display: inline-block; font-size: 0.7rem; padding: 0.1rem 0.4rem; border-radius: 3px; margin-left: 0.3rem; }
+#race-list li .race-date { display: block; margin-top: 0.25rem; font-size: 0.7rem; color: #888; }
+#race-list li.empty-hint, #district-list li.empty-hint { cursor: default; color: #888; background: transparent; border-style: dashed; }
+/* Just two colors: races that have already happened (poll closed — live
+   count or already called) vs. races still to come. */
+.status.UPCOMING { background: #a8b4c0; color: #1a2733; }
+.status.PAST { background: #06d6a0; color: #06402b; }
+.runoff-tag {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.1rem 0.35rem;
+  margin-left: 0.3rem;
+  border-radius: 3px;
+  background: #6b3fa0;
+  color: #fff;
+  vertical-align: middle;
+}
+.key-race-tag {
+  display: inline-block;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  padding: 0.1rem 0.35rem;
+  margin-left: 0.3rem;
+  border-radius: 3px;
+  background: #ffd166;
+  color: #663c00;
+  vertical-align: middle;
+}
+
+.county-panel .hint, .race-selector .hint { color: #888; font-size: 0.85rem; }
+.county-panel h3, .county-panel h4 { margin-top: 0; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: #555; }
+.county-panel h4.round-label { margin-top: 0.9rem; padding-top: 0.6rem; border-top: 1px dashed #ddd; color: #888; }
+.county-panel h4.round-label:first-child { margin-top: 0; padding-top: 0; border-top: none; }
+.county-panel .candidate-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.15rem 0.75rem;
+  padding: 0.55rem 0;
+  border-bottom: 1px solid #eee;
+  font-size: 0.85rem;
+}
+/* The vote-share/status value (e.g. "This race is uncontested") never
+   breaks mid-phrase — it either sits on the same line with a minimum gap
+   from the candidate name, or wraps down to its own full line. */
+.county-panel .candidate-row > span:last-child { white-space: nowrap; margin-left: auto; }
+.county-panel .candidate-row.winner { background: rgba(6, 214, 160, 0.12); border-bottom-color: rgba(6, 214, 160, 0.4); font-weight: 600; }
+.county-panel .candidate-row.advanced { background: rgba(255, 209, 102, 0.15); border-bottom-color: rgba(255, 209, 102, 0.5); }
+.rcv-round + .rcv-round { margin-top: 0.5rem; }
+.rcv-eliminated { font-size: 0.75rem; color: #b2182b; margin: 0.3rem 0 0.5rem; font-style: italic; }
+.badge {
+  display: inline-block;
+  font-size: 0.6rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 0.05rem 0.3rem;
+  margin-left: 0.3rem;
+  border-radius: 3px;
+  vertical-align: middle;
+}
+.badge-incumbent { background: #e0e0e0; color: #444; }
+.badge-winner { background: #06d6a0; color: #06402b; }
+.badge-advanced { background: #ffd166; color: #663c00; }
+.color-swatch {
+  display: inline-block;
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 50%;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+}
+/* Sourced candidate portrait (Wikipedia/Wikimedia Commons) — absent for
+   most candidates, since these are only ever added from a real found
+   photo, never a generic placeholder silhouette (see Candidate.photo_url). */
+.candidate-photo {
+  display: inline-block;
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 50%;
+  margin-right: 0.4rem;
+  vertical-align: middle;
+  object-fit: cover;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  background: #fff;
+}
+.county-panel .reporting { font-size: 0.75rem; color: #888; margin-top: 0.5rem; }
+#county-detail { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #e0e0e0; }
+#county-detail:empty { margin: 0; padding: 0; border: none; }
+
+#polling-summary { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid #e0e0e0; }
+#polling-summary:empty { margin: 0; padding: 0; border: none; }
+.poll-bar-row { margin-bottom: 0.6rem; font-size: 0.8rem; }
+.poll-bar-label { font-weight: 600; margin-bottom: 0.2rem; }
+.poll-bar-track { display: flex; align-items: center; gap: 0.5rem; }
+.poll-bar-track-bg {
+  flex: 1;
+  height: 0.9rem;
+  background: #eee;
+  border-radius: 3px;
+  overflow: hidden;
+}
+.poll-bar-fill {
+  height: 100%;
+  min-width: 2px;
+  transition: width 0.2s ease;
+}
+.poll-bar-fill.dem { background: #2166ac; }
+.poll-bar-fill.rep { background: #b2182b; }
+.poll-bar-fill.other { background: #888; }
+.poll-bar-pct { flex: 0 0 auto; font-size: 0.75rem; color: #555; white-space: nowrap; }
+
+#polling-trend-chart { margin-top: 0.5rem; }
+.trend-grid line { stroke: #eee; stroke-width: 1; }
+.trend-axis text { font-size: 0.65rem; fill: #888; }
+.trend-axis path, .trend-axis line { stroke: #ccc; }
+.trend-line { fill: none; stroke-width: 2px; }
+.trend-dot { stroke: #fff; stroke-width: 1px; }
+.trend-hover-line { stroke: #999; stroke-width: 1px; stroke-dasharray: 3,2; pointer-events: none; }
+.trend-hover-overlay { fill: transparent; pointer-events: all; cursor: ew-resize; }
+.trend-legend { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.3rem; }
+.trend-legend-item { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.7rem; color: #555; }
+.trend-legend-swatch { display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 2px; }

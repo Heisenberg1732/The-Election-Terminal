@@ -1,0 +1,52 @@
+state_abbr,county_fips,county_name,year,office_type,race_label,rep_votes,dem_votes,other_votes,source_url
+DE,10001,Kent,2000,GOVERNOR,,20073,27164,356,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2000/20001107__de__general__precinct.csv
+DE,10003,New Castle,2000,GOVERNOR,,81311,127112,2462,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2000/20001107__de__general__precinct.csv
+DE,10005,Sussex,2000,GOVERNOR,,27219,37419,453,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2000/20001107__de__general__precinct.csv
+DE,10001,Kent,2000,SENATE,,25387,21998,344,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2000/20001107__de__general__precinct.csv
+DE,10003,New Castle,2000,SENATE,,83554,128491,1786,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2000/20001107__de__general__precinct.csv
+DE,10005,Sussex,2000,SENATE,,33950,31077,406,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2000/20001107__de__general__precinct.csv
+DE,10001,Kent,2002,SENATE,,17383,16907,285,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2002/20021105__de__general__precinct.csv
+DE,10003,New Castle,2002,SENATE,,52133,91516,1598,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2002/20021105__de__general__precinct.csv
+DE,10005,Sussex,2002,SENATE,,25277,26830,385,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2002/20021105__de__general__precinct.csv
+DE,10001,Kent,2004,GOVERNOR,,28562,22324,4006,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2004/20041102__de__general__precinct.csv
+DE,10003,New Castle,2004,GOVERNOR,,99479,128953,4942,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2004/20041102__de__general__precinct.csv
+DE,10005,Sussex,2004,GOVERNOR,,38967,34271,3255,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2004/20041102__de__general__precinct.csv
+DE,10001,Kent,2006,SENATE,,13191,23492,396,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2006/20061107__de__general__precinct.csv
+DE,10003,New Castle,2006,SENATE,,39655,115769,1797,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2006/20061107__de__general__precinct.csv
+DE,10005,Sussex,2006,SENATE,,16888,31306,478,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2006/20061107__de__general__precinct.csv
+DE,10001,Kent,2008,GOVERNOR,,23646,41076,218,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2008/20081104__de__general__precinct.csv
+DE,10003,New Castle,2008,GOVERNOR,,62432,180240,1212,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2008/20081104__de__general__precinct.csv
+DE,10005,Sussex,2008,GOVERNOR,,40584,45545,251,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2008/20081104__de__general__precinct.csv
+DE,10001,Kent,2008,SENATE,,27981,37074,0,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2008/20081104__de__general__precinct.csv
+DE,10003,New Castle,2008,SENATE,,69491,177070,0,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2008/20081104__de__general__precinct.csv
+DE,10005,Sussex,2008,SENATE,,43123,43395,0,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2008/20081104__de__general__precinct.csv
+DE,10001,Kent,2010,SENATE,,25059,22315,2066,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2010/20101102__de__general__precinct.csv
+DE,10003,New Castle,2010,SENATE,,57649,123678,5716,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2010/20101102__de__general__precinct.csv
+DE,10005,Sussex,2010,SENATE,,40345,28019,2520,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2010/20101102__de__general__precinct.csv
+DE,10001,Kent,2012,GOVERNOR,,23846,40696,1625,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2012/20121106__de__general__precinct.csv
+DE,10003,New Castle,2012,GOVERNOR,,53510,183858,4771,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2012/20121106__de__general__precinct.csv
+DE,10005,Sussex,2012,GOVERNOR,,36437,51439,1847,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2012/20121106__de__general__precinct.csv
+DE,10001,Kent,2012,SENATE,,22561,40750,2979,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2012/20121106__de__general__precinct.csv
+DE,10003,New Castle,2012,SENATE,,56666,177244,8925,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2012/20121106__de__general__precinct.csv
+DE,10005,Sussex,2012,SENATE,,36473,47421,6587,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2012/20121106__de__general__precinct.csv
+DE,10001,Kent,2014,SENATE,,19527,19218,681,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2014/20141104__de__general__precinct.csv
+DE,10003,New Castle,2014,SENATE,,45229,84985,2948,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2014/20141104__de__general__precinct.csv
+DE,10005,Sussex,2014,SENATE,,34067,26452,931,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2014/20141104__de__general__precinct.csv
+DE,10001,Kent,2016,GOVERNOR,,34777,35955,1640,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2016/20161108__de__general__precinct.csv
+DE,10003,New Castle,2016,GOVERNOR,,77839,165973,6862,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2016/20161108__de__general__precinct.csv
+DE,10005,Sussex,2016,GOVERNOR,,54236,46476,2026,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2016/20161108__de__general__precinct.csv
+DE,10001,Kent,2018,SENATE,,27210,31282,1258,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2018/20181106__de__general__precinct.csv
+DE,10003,New Castle,2018,SENATE,,59526,145428,5358,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2018/20181106__de__general__precinct.csv
+DE,10005,Sussex,2018,SENATE,,50391,40675,1464,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2018/20181106__de__general__precinct.csv
+DE,10001,Kent,2020,GOVERNOR,,39332,44352,1731,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2020/20201103__de__general__county.csv
+DE,10003,New Castle,2020,GOVERNOR,,82545,191678,5816,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2020/20201103__de__general__county.csv
+DE,10005,Sussex,2020,GOVERNOR,,68435,56873,1873,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2020/20201103__de__general__county.csv
+DE,10001,Kent,2020,SENATE,,38571,43893,2511,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2020/20201103__de__general__county.csv
+DE,10003,New Castle,2020,SENATE,,80081,191774,7607,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2020/20201103__de__general__county.csv
+DE,10005,Sussex,2020,SENATE,,67402,56137,2959,https://raw.githubusercontent.com/openelections/openelections-data-de/master/2020/20201103__de__general__county.csv
+DE,10001,Kent,2024,GOVERNOR,,42750,43179,0,https://elections.delaware.gov/reports/GE2024.html
+DE,10003,New Castle,2024,GOVERNOR,,95746,172412,0,https://elections.delaware.gov/reports/GE2024.html
+DE,10005,Sussex,2024,GOVERNOR,,80554,63994,0,https://elections.delaware.gov/reports/GE2024.html
+DE,10001,Kent,2024,SENATE,,39158,44169,2941,https://elections.delaware.gov/reports/GE2024.html
+DE,10003,New Castle,2024,SENATE,,82475,176195,11335,https://elections.delaware.gov/reports/GE2024.html
+DE,10005,Sussex,2024,SENATE,,76120,62934,5279,https://elections.delaware.gov/reports/GE2024.html

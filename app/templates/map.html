@@ -1,0 +1,87 @@
+{% extends "base.html" %}
+{% block title %}{% if state_name %}{{ state_name }} — 2026 Midterms{% else %}2026 Midterms — National Map{% endif %}{% endblock %}
+{% block extra_head %}
+  <script src="https://unpkg.com/d3@7/dist/d3.js"></script>
+{% endblock %}
+{% block topbar_extra %}
+  <div class="national-office-toggle" id="national-office-toggle">
+    <button data-office="SENATE" class="active" type="button">Senate</button>
+    <button data-office="HOUSE" type="button">House</button>
+    <button data-office="GOVERNOR" type="button">Governor</button>
+    <button data-office="MARGIN_MAP" type="button">Margin Maps</button>
+  </div>
+  <span class="state-name" id="topbar-state-name">{% if state_name %}{{ state_name }}{% endif %}</span>
+  <span class="key-race-badge" id="topbar-key-race-badge" style="display:none;">★ KEY RACE</span>
+  <span class="district-pvi-badge" id="topbar-district-pvi" style="display:none;"></span>
+{% endblock %}
+{% block content %}
+  <div class="app-layout" id="app-layout">
+    <aside class="race-selector" id="race-selector">
+      <button id="back-button" class="back-button" type="button">&larr; Back to US Map</button>
+      <div class="office-type-toggle" id="state-office-toggle">
+        <button data-office="SENATE" class="active" type="button">Senate</button>
+        <button data-office="HOUSE" type="button">House</button>
+        <button data-office="GOVERNOR" type="button">Governor</button>
+        <button type="button" class="office-other-btn" id="state-office-other-btn">Other &#9662;</button>
+        <div class="office-other-menu" id="state-office-other-menu">
+          <button data-office="LIEUTENANT_GOVERNOR" type="button">Lieutenant Governor</button>
+          <button data-office="ATTORNEY_GENERAL" type="button">Attorney General</button>
+          <button data-office="SECRETARY_OF_STATE" type="button">Secretary of State</button>
+          <button data-office="BALLOT_MEASURE" type="button">Ballot Measures</button>
+        </div>
+      </div>
+      <div id="election-sidebar">
+        <h2>Races</h2>
+        <div class="election-type-toggle" id="election-type-toggle">
+          <button data-type="GENERAL" class="active" type="button">General</button>
+          <button data-type="PRIMARY" type="button">Primary</button>
+        </div>
+        <ul id="race-list"></ul>
+      </div>
+      <div id="house-sidebar" style="display:none;">
+        <h2>Districts</h2>
+        <p class="hint" id="house-sidebar-hint"></p>
+        <div class="election-type-toggle house-election-type-toggle" id="house-election-type-toggle" style="display:none;">
+          <button data-type="GENERAL" class="active" type="button">General</button>
+          <button data-type="PRIMARY" type="button">Primary</button>
+        </div>
+        <ul id="district-list"></ul>
+      </div>
+      <div id="margin-map-sidebar">
+        <h2>Margin Map</h2>
+        <ul id="margin-scenario-toggle" class="hidden">
+          <li data-scenario="GOP_51">Hypothetical GOP Win (51%)</li>
+          <li data-scenario="DEM_51">Hypothetical Dem Win (51%)</li>
+        </ul>
+      </div>
+      <div class="county-detail-panel" id="county-detail-panel">
+        <div id="county-detail"></div>
+      </div>
+    </aside>
+    <div id="map" class="map">
+      <div class="zoom-control hidden" id="zoom-control">
+        <button id="zoom-in-btn" class="zoom-btn" type="button" aria-label="Zoom in">+</button>
+        <input type="range" id="zoom-slider" class="zoom-slider" min="1" max="8" step="0.1" value="1" aria-label="Zoom level" />
+        <button id="zoom-out-btn" class="zoom-btn" type="button" aria-label="Zoom out">&minus;</button>
+      </div>
+    </div>
+    <aside class="county-panel" id="county-panel">
+      <div class="color-mode-toggle" id="color-mode-toggle">
+        <span class="color-mode-label">Shade by</span>
+        <button data-mode="MARGIN" class="active" type="button">% Margin</button>
+        <button data-mode="RAW" type="button">Raw</button>
+      </div>
+      <div id="race-summary"><p class="hint">Select a race to see results.</p></div>
+      <div id="polling-summary"></div>
+    </aside>
+  </div>
+  <section id="national-polling-panel" class="national-polling-panel">
+    <h2>Generic Congressional Ballot</h2>
+    <div id="national-polling-summary"></div>
+  </section>
+  <div id="banner" class="banner" style="display:none;"></div>
+{% endblock %}
+{% block scripts %}
+  <script>window.INITIAL_STATE_FIPS = {{ initial_state_fips_json | safe }};</script>
+  <script src="/static/js/map_app.js?v={{ static_version('js/map_app.js') }}"></script>
+{% endblock %}

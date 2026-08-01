@@ -1,0 +1,55 @@
+state_abbr,county_fips,county_name,candidate_name,votes,is_final
+CO,08003,Alamosa,Alex Kelloff,815,true
+CO,08003,Alamosa,Dwayne Romero,837,true
+CO,08007,Archuleta,Alex Kelloff,845,true
+CO,08007,Archuleta,Dwayne Romero,850,true
+CO,08021,Conejos,Alex Kelloff,381,true
+CO,08021,Conejos,Dwayne Romero,708,true
+CO,08023,Costilla,Alex Kelloff,253,true
+CO,08023,Costilla,Dwayne Romero,637,true
+CO,08029,Delta,Alex Kelloff,1632,true
+CO,08029,Delta,Dwayne Romero,1411,true
+CO,08033,Dolores,Alex Kelloff,75,true
+CO,08033,Dolores,Dwayne Romero,59,true
+CO,08037,Eagle,Alex Kelloff,548,true
+CO,08037,Eagle,Dwayne Romero,987,true
+CO,08045,Garfield,Alex Kelloff,2710,true
+CO,08045,Garfield,Dwayne Romero,3567,true
+CO,08051,Gunnison,Alex Kelloff,1500,true
+CO,08051,Gunnison,Dwayne Romero,1361,true
+CO,08053,Hinsdale,Alex Kelloff,31,true
+CO,08053,Hinsdale,Dwayne Romero,52,true
+CO,08055,Huerfano,Alex Kelloff,486,true
+CO,08055,Huerfano,Dwayne Romero,669,true
+CO,08067,La Plata,Alex Kelloff,4422,true
+CO,08067,La Plata,Dwayne Romero,5357,true
+CO,08071,Las Animas,Alex Kelloff,797,true
+CO,08071,Las Animas,Dwayne Romero,1202,true
+CO,08077,Mesa,Alex Kelloff,8394,true
+CO,08077,Mesa,Dwayne Romero,7361,true
+CO,08079,Mineral,Alex Kelloff,89,true
+CO,08079,Mineral,Dwayne Romero,85,true
+CO,08081,Moffat,Alex Kelloff,196,true
+CO,08081,Moffat,Dwayne Romero,258,true
+CO,08083,Montezuma,Alex Kelloff,1385,true
+CO,08083,Montezuma,Dwayne Romero,1291,true
+CO,08085,Montrose,Alex Kelloff,1977,true
+CO,08085,Montrose,Dwayne Romero,2134,true
+CO,08089,Otero,Alex Kelloff,530,true
+CO,08089,Otero,Dwayne Romero,989,true
+CO,08091,Ouray,Alex Kelloff,640,true
+CO,08091,Ouray,Dwayne Romero,533,true
+CO,08097,Pitkin,Alex Kelloff,1269,true
+CO,08097,Pitkin,Dwayne Romero,2516,true
+CO,08101,Pueblo,Alex Kelloff,8458,true
+CO,08101,Pueblo,Dwayne Romero,13279,true
+CO,08103,Rio Blanco,Alex Kelloff,77,true
+CO,08103,Rio Blanco,Dwayne Romero,60,true
+CO,08105,Rio Grande,Alex Kelloff,549,true
+CO,08105,Rio Grande,Dwayne Romero,606,true
+CO,08109,Saguache,Alex Kelloff,524,true
+CO,08109,Saguache,Dwayne Romero,397,true
+CO,08111,San Juan,Alex Kelloff,72,true
+CO,08111,San Juan,Dwayne Romero,53,true
+CO,08113,San Miguel,Alex Kelloff,739,true
+CO,08113,San Miguel,Dwayne Romero,589,true

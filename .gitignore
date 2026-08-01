@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+data/
+scripts/logs/
+*.log
+.claude/
+bash_commands_raw.txt
+mcp_calls_raw.txt
+ps_commands_raw.txt
+civicapi_*.json

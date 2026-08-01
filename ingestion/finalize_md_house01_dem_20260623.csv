@@ -1,0 +1,45 @@
+state_abbr,county_fips,county_name,candidate_name,votes,is_final
+MD,24005,Baltimore County,Victor Allen Guidice,434,true
+MD,24005,Baltimore County,Dan Schwartz,1774,true
+MD,24005,Baltimore County,George Walish,339,true
+MD,24005,Baltimore County,Randi White,1458,true
+MD,24011,Caroline,Victor Allen Guidice,112,true
+MD,24011,Caroline,Dan Schwartz,536,true
+MD,24011,Caroline,George Walish,92,true
+MD,24011,Caroline,Randi White,395,true
+MD,24015,Cecil,Victor Allen Guidice,344,true
+MD,24015,Cecil,Dan Schwartz,1470,true
+MD,24015,Cecil,George Walish,270,true
+MD,24015,Cecil,Randi White,1128,true
+MD,24019,Dorchester,Victor Allen Guidice,224,true
+MD,24019,Dorchester,Dan Schwartz,917,true
+MD,24019,Dorchester,George Walish,141,true
+MD,24019,Dorchester,Randi White,751,true
+MD,24025,Harford,Victor Allen Guidice,1834,true
+MD,24025,Harford,Dan Schwartz,6120,true
+MD,24025,Harford,George Walish,1075,true
+MD,24025,Harford,Randi White,5601,true
+MD,24029,Kent,Victor Allen Guidice,98,true
+MD,24029,Kent,Dan Schwartz,1174,true
+MD,24029,Kent,George Walish,117,true
+MD,24029,Kent,Randi White,535,true
+MD,24035,Queen Anne's,Victor Allen Guidice,195,true
+MD,24035,Queen Anne's,Dan Schwartz,1716,true
+MD,24035,Queen Anne's,George Walish,179,true
+MD,24035,Queen Anne's,Randi White,827,true
+MD,24039,Somerset,Victor Allen Guidice,95,true
+MD,24039,Somerset,Dan Schwartz,286,true
+MD,24039,Somerset,George Walish,67,true
+MD,24039,Somerset,Randi White,715,true
+MD,24041,Talbot,Victor Allen Guidice,159,true
+MD,24041,Talbot,Dan Schwartz,2297,true
+MD,24041,Talbot,George Walish,169,true
+MD,24041,Talbot,Randi White,691,true
+MD,24045,Wicomico,Victor Allen Guidice,472,true
+MD,24045,Wicomico,Dan Schwartz,2022,true
+MD,24045,Wicomico,George Walish,317,true
+MD,24045,Wicomico,Randi White,2448,true
+MD,24047,Worcester,Victor Allen Guidice,307,true
+MD,24047,Worcester,Dan Schwartz,1509,true
+MD,24047,Worcester,George Walish,240,true
+MD,24047,Worcester,Randi White,1174,true

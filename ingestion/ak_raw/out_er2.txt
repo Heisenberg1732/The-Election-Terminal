@@ -1,0 +1,104 @@
+﻿STATUS: 200
+https://www.alaska.gov/ | State of Alaska
+https://my.alaska.gov/ | myAlaska
+https://www.alaska.gov/akdir1.html | Departments
+https://www.alaska.gov/employeeHome.html | State Employees
+https://www.elections.alaska.gov/election-results/#SOAfooterlinks | Statewide Links
+https://www.elections.alaska.gov/election-results/#main_content | Skip to content
+https://www.elections.alaska.gov/election-results/#genesis-nav-primary | Skip to primary navigation
+https://www.elections.alaska.gov/election-results/#genesis-content | Skip to main content
+https://www.elections.alaska.gov/election-results/#genesis-footer-widgets | Skip to footer
+https://www.elections.alaska.gov/election-results/# | Back to Top
+https://www.elections.alaska.gov/ | 
+javascript:void(0) | ×
+https://www.elections.alaska.gov/voter-information/ | Voters
+https://www.elections.alaska.gov/voter-information/#Reg | Registration Requirements
+https://www.elections.alaska.gov/voter-information/#pfdavr | PFD Voter Registration
+https://voterregistration.alaska.gov/ | Register or Update Registration
+https://myvoterportal.alaska.gov/ | My Voter Information
+https://www.elections.alaska.gov/voter-information/absentee-and-early-voting/ | Absentee and Early Voting
+https://www.elections.alaska.gov/voter-information/voting-assistance/ | Voter Assistance and Accessibility Information
+https://www.elections.alaska.gov/voter-information/military-overseas-and-college-voters/ | Military and Overseas Voters
+https://www.elections.alaska.gov/voter-information/military-overseas-and-college-voters/ | College Voters
+https://www.elections.alaska.gov/election-information/ | Elections
+https://www.elections.alaska.gov/election-polls/ | Polling Place Locations
+https://akelections.maps.arcgis.com/apps/webappviewer/index.html?id=579890d66c7e40ae9f7cc227d76669b1 | Precinct Locator
+https://www.elections.alaska.gov/sample-ballots/ | Sample Ballots
+https://www.elections.alaska.gov/election-information/#GENR | General Election Information
+https://www.elections.alaska.gov/election-information/#RankedChoice | Ranked Choice Voting
+https://www.elections.alaska.gov/election-information/#PRIM | Primary Election Information
+https://www.elections.alaska.gov/reaa/ | REAA Election Information
+https://www.elections.alaska.gov/publications/ | Election Pamphlets
+https://www.elections.alaska.gov/petitions-and-ballot-measures/#ballotmeasures | Ballot Measures
+https://www.elections.alaska.gov/election-results/ | Election Results
+https://www.elections.alaska.gov/language-assistance/ | Language Assistance
+https://www.elections.alaska.gov/language-assistance/tag/ | Tulong sa Linguahe (Tagalog)
+https://www.elections.alaska.gov/language-assistance/bby/ | Yugtun Mumigcisteḿek Ikayungcalleq (Bristol Bay Yup’ik)
+https://www.elections.alaska.gov/language-assistance/cc/ | Cugtun Mumigcisteḿeng Ikayungcalleq (Chevak Cup’ik)
+https://www.elections.alaska.gov/language-assistance/gcy/ | Yugtun Mumigcisteḿek Ikayungcalleq (General Central Yup’ik)
+https://www.elections.alaska.gov/language-assistance/hby/ | Yugtun Mumigcisteḿeng Ikayungcalleq (Hooper Bay Yup’ik)
+https://www.elections.alaska.gov/language-assistance/nc/ | Cugtun Qantulimeg Ukisqangcall’er (Nunivak Cup’ig)
+https://www.elections.alaska.gov/language-assistance/nsky/ | Yugtun Mumigcisteḿek Ikasungcalleq (Norton Sound Kotlik Yup’ik)
+https://www.elections.alaska.gov/language-assistance/yy/ | Yugtun Mumigcisteḿek Ikayungcalleq (Yukon Yup’ik)
+https://www.elections.alaska.gov/candidates/?election=26prim | Candidates
+https://www.elections.alaska.gov/candidates/?election=26prim | State Candidates
+https://www.elections.alaska.gov/reaa/reaa-candidates/ | REAA Candidates
+https://www.elections.alaska.gov/electoral-process/#elected-officials | Elected Officials
+https://www.elections.alaska.gov/candidates/file-for-candidacy/ | File as a State or Federal Candidate
+https://www.elections.alaska.gov/reaa/file-for-an-reaa-election/ | File as a REAA Candidate
+https://www.elections.alaska.gov/publications/official-election-pamphlet/ | Official Election Pamphlet
+https://www.elections.alaska.gov/petitions-and-ballot-measures/#petitions | Petitions
+https://www.elections.alaska.gov/petitions-and-ballot-measures/#ballotmeasures | Ballot Measures
+https://www.elections.alaska.gov/political-parties/ | Political Parties
+https://www.elections.alaska.gov/election-workers/ | Contact Us
+https://www.elections.alaska.gov/contact-information/ | Division Contact Information
+https://www.elections.alaska.gov/invite-the-alaska-division-of-elections/ | Invite the Alaska Division of Elections
+https://www.elections.alaska.gov/election-workers/ | Election Workers
+https://www.elections.alaska.gov/careers-in-elections/ | Careers in Elections
+https://www.elections.alaska.gov/research/ | Research
+https://www.elections.alaska.gov/essentials/ | Election Essentials
+https://www.elections.alaska.gov/newsroom/ | Press Releases and Public Notices
+https://www.elections.alaska.gov/ballot-counting-process/ | Ballot Count System & Election Security
+https://www.elections.alaska.gov/research/statistics/ | Statistics
+https://www.elections.alaska.gov/research/district-maps/ | District and Precinct Maps
+https://www.akleg.gov/basis/statutes.asp#15.05.005 | Election Law
+https://www.akleg.gov/basis/aac.asp#6.25.010 | Regulations
+https://www.elections.alaska.gov/sample-ballots/ | Sample Ballots
+https://www.elections.alaska.gov/petitions-and-ballot-measures/#ballotmeasures | Ballot Measures
+https://www.elections.alaska.gov/research/#lists | Lists And Reports
+https://www.elections.alaska.gov/electoral-process/ | Electoral College
+https://www.elections.alaska.gov/electoral-process/#elected-officials | Elected Officials
+https://www.elections.alaska.gov/Core/electionresources.php#akcl | Alaska Community List
+ | 
+https://www.elections.alaska.gov/election-results/#officialresults | Search Official Election Results
+ | 
+https://www.elections.alaska.gov/election-results/e/?id=24genr | All Details
+https://www.elections.alaska.gov/election-results/e/?id=22genr | All Details
+https://www.elections.alaska.gov/election-results/e/?id=24prim | All Details
+https://www.elections.alaska.gov/election-results/e/?id=22prim | All Details
+https://www.elections.alaska.gov/election-results/e/?id=26reaa-16rc | All Details
+https://www.elections.alaska.gov/election-results/e/?id=25reaa | All Details
+https://www.elections.alaska.gov/election-results/e/?id=24reaa | All Details
+https://www.elections.alaska.gov/election-results/e/?id=23reaa-2ro | All Details
+https://www.elections.alaska.gov/election-results/e/?id=23reaa | All Details
+https://www.elections.alaska.gov/election-results/e/?id=23reaa-16recall | All Details
+https://www.elections.alaska.gov/election-results/e/?id=22reaa-15ro | All Details
+https://www.elections.alaska.gov/election-results/e/?id=22reaa | All Details
+https://www.elections.alaska.gov/election-results/e/?id=22sspg | All Details
+https://www.elections.alaska.gov/election-results/e/?id=22sspe | All Details
+https://www.elections.alaska.gov/election-results/# | Reset search form
+https://www.elections.alaska.gov/ | Homepage
+https://www.elections.alaska.gov/contact-information | Contact the Division
+https://www.elections.alaska.gov/accessibility/ | Website Accessibility
+https://www.elections.alaska.gov/website-disclaimer/ | Disclaimer
+https://twitter.com/ak_elections | svg{fill:#ffffff}
+https://www.facebook.com/State-of-Alaska-Division-of-Elections-181769025220502/ | 
+https://www.alaska.gov/ | State of Alaska
+https://my.alaska.gov/ | myAlaska
+https://www.alaska.gov/akdir1.html | Departments
+https://www.alaska.gov/employeeHome.html | State Employees
+https://www.elections.alaska.gov/election-results/#SOAfooterlinks | Statewide Links
+https://elections.alaska.gov/ | Alaska Division of Elections
+https://www.elections.alaska.gov/website-disclaimer | Website Disclaimer
+https://www.elections.alaska.gov/accessibility | Accessibility
+https://www.elections.alaska.gov/send-email | Report Website Errors

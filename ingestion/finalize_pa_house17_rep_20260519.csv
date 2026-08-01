@@ -1,0 +1,5 @@
+state_abbr,county_fips,county_name,candidate_name,votes,is_final
+PA,42007,Beaver,Tony Guy,8735,true
+PA,42007,Beaver,Jesse James Vodvarka,1125,true
+PA,42003,Allegheny,Tony Guy,10846,true
+PA,42003,Allegheny,Jesse James Vodvarka,16058,true

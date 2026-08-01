@@ -1,0 +1,241 @@
+state_abbr,county_fips,county_name,year,office_type,race_label,rep_votes,dem_votes,other_votes,source_url
+AZ,04001,Apache,2000,SENATE,,9857,0,6277,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04003,Cochise,2000,SENATE,,24766,0,6135,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04005,Coconino,2000,SENATE,,25512,0,12373,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04007,Gila,2000,SENATE,,13549,0,3144,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04009,Graham,2000,SENATE,,7520,0,1288,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04011,Greenlee,2000,SENATE,,2135,0,492,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04012,La Paz,2000,SENATE,,3484,0,760,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04013,Maricopa,2000,SENATE,,663756,0,154341,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04015,Mohave,2000,SENATE,,32686,0,8261,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04017,Navajo,2000,SENATE,,18671,0,5532,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04019,Pima,2000,SENATE,,198266,0,63048,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04021,Pinal,2000,SENATE,,30134,0,8044,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04023,Santa Cruz,2000,SENATE,,5753,0,2123,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04025,Yavapai,2000,SENATE,,50815,0,12522,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04027,Yuma,2000,SENATE,,21292,0,4540,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2000/20001107__az__general.csv
+AZ,04001,Apache,2002,GOVERNOR,,4041,10927,2882,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04003,Cochise,2002,GOVERNOR,,13210,11401,3143,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04005,Coconino,2002,GOVERNOR,,11585,18928,3972,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04007,Gila,2002,GOVERNOR,,6336,7331,1785,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04009,Graham,2002,GOVERNOR,,4491,2924,566,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04011,Greenlee,2002,GOVERNOR,,955,966,230,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04012,La Paz,2002,GOVERNOR,,1766,1488,372,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04013,Maricopa,2002,GOVERNOR,,337954,313107,53689,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04015,Mohave,2002,GOVERNOR,,18431,13227,3528,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04017,Navajo,2002,GOVERNOR,,9423,11669,2366,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04019,Pima,2002,GOVERNOR,,89002,118896,21905,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04021,Pinal,2002,GOVERNOR,,16380,18300,3343,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04023,Santa Cruz,2002,GOVERNOR,,2069,3675,600,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04025,Yavapai,2002,GOVERNOR,,28245,23238,5893,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04027,Yuma,2002,GOVERNOR,,10577,10207,1088,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2002/20021105__az__general.csv
+AZ,04001,Apache,2004,SENATE,,12923,9588,905,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04003,Cochise,2004,SENATE,,32879,9555,1394,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04005,Coconino,2004,SENATE,,35849,13520,1504,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04007,Gila,2004,SENATE,,15551,4291,632,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04009,Graham,2004,SENATE,,8171,2000,322,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04011,Greenlee,2004,SENATE,,2166,746,68,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04012,La Paz,2004,SENATE,,3826,965,156,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04013,Maricopa,2004,SENATE,,917527,216124,29769,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04015,Mohave,2004,SENATE,,44402,10423,1686,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04017,Navajo,2004,SENATE,,23091,7434,1222,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04019,Pima,2004,SENATE,,258010,89483,7980,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04021,Pinal,2004,SENATE,,48094,13595,1692,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04023,Santa Cruz,2004,SENATE,,7502,3583,252,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04025,Yavapai,2004,SENATE,,67312,14852,3160,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04027,Yuma,2004,SENATE,,28069,8348,1056,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2004/20041102__az__general.csv
+AZ,04001,Apache,2006,GOVERNOR,,3627,14475,693,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04003,Cochise,2006,GOVERNOR,,14038,21416,923,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04005,Coconino,2006,GOVERNOR,,8879,28551,874,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04007,Gila,2006,GOVERNOR,,5803,10586,358,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04009,Graham,2006,GOVERNOR,,3306,4348,161,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04011,Greenlee,2006,GOVERNOR,,588,1486,58,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04012,La Paz,2006,GOVERNOR,,1342,2353,138,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04013,Maricopa,2006,GOVERNOR,,332570,538383,16900,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04015,Mohave,2006,GOVERNOR,,19588,25400,1130,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04017,Navajo,2006,GOVERNOR,,8708,17368,658,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04019,Pima,2006,GOVERNOR,,82052,195305,4794,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04021,Pinal,2006,GOVERNOR,,20716,35428,1117,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04023,Santa Cruz,2006,GOVERNOR,,1634,6482,160,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04025,Yavapai,2006,GOVERNOR,,30203,40848,1588,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04027,Yuma,2006,GOVERNOR,,10474,17401,735,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04001,Apache,2006,SENATE,,6530,11402,831,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04003,Cochise,2006,SENATE,,20194,14849,1302,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04005,Coconino,2006,SENATE,,16003,20610,1449,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04007,Gila,2006,SENATE,,9512,6643,533,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04009,Graham,2006,SENATE,,5127,2194,516,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04011,Greenlee,2006,SENATE,,1068,942,119,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04012,La Paz,2006,SENATE,,2203,1457,173,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04013,Maricopa,2006,SENATE,,491721,364661,26737,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04015,Mohave,2006,SENATE,,26964,16998,1982,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04017,Navajo,2006,SENATE,,13927,11785,951,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04019,Pima,2006,SENATE,,128987,144275,7940,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04021,Pinal,2006,SENATE,,30379,24790,1836,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04023,Santa Cruz,2006,SENATE,,3067,4892,197,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04025,Yavapai,2006,SENATE,,43219,26340,2849,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04027,Yuma,2006,SENATE,,15497,12303,828,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2006/20061107__az__general.csv
+AZ,04001,Apache,2010,GOVERNOR,,7002,12839,818,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04003,Cochise,2010,GOVERNOR,,24974,13954,1142,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04005,Coconino,2010,GOVERNOR,,16754,20792,1398,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04007,Gila,2010,GOVERNOR,,11163,6155,611,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04009,Graham,2010,GOVERNOR,,5994,2865,294,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04011,Greenlee,2010,GOVERNOR,,1187,1177,84,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04012,La Paz,2010,GOVERNOR,,3048,1330,150,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04013,Maricopa,2010,GOVERNOR,,543045,415142,32957,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04015,Mohave,2010,GOVERNOR,,39026,12777,1912,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04017,Navajo,2010,GOVERNOR,,16157,12517,972,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04019,Pima,2010,GOVERNOR,,148916,158337,8336,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04021,Pinal,2010,GOVERNOR,,45807,30109,2675,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04023,Santa Cruz,2010,GOVERNOR,,3190,6608,243,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04025,Yavapai,2010,GOVERNOR,,53081,25569,2738,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04027,Yuma,2010,GOVERNOR,,19590,13764,882,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04001,Apache,2010,SENATE,,7371,11785,1400,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04003,Cochise,2010,SENATE,,23445,13119,3051,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04005,Coconino,2010,SENATE,,18995,17164,2465,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04007,Gila,2010,SENATE,,11500,4858,1342,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04009,Graham,2010,SENATE,,6223,2194,636,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04011,Greenlee,2010,SENATE,,1321,947,150,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04012,La Paz,2010,SENATE,,3003,1085,375,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04013,Maricopa,2010,SENATE,,599068,319012,61886,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04015,Mohave,2010,SENATE,,36367,12302,4660,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04017,Navajo,2010,SENATE,,16157,10737,2329,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04019,Pima,2010,SENATE,,158879,134296,18570,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04021,Pinal,2010,SENATE,,47850,24856,5092,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04023,Santa Cruz,2010,SENATE,,3693,5710,491,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04025,Yavapai,2010,SENATE,,52093,21636,6534,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04027,Yuma,2010,SENATE,,19650,12310,1877,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2010/20101102__az__general.csv
+AZ,04001,Apache,2012,SENATE,,7680,16455,1097,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04003,Cochise,2012,SENATE,,26208,19736,2277,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04005,Coconino,2012,SENATE,,19334,28723,2590,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04007,Gila,2012,SENATE,,11954,8099,1140,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04009,Graham,2012,SENATE,,7352,3771,574,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04011,Greenlee,2012,SENATE,,1365,1342,205,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04012,La Paz,2012,SENATE,,3120,1961,426,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04013,Maricopa,2012,SENATE,,675500,602809,62757,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04015,Mohave,2012,SENATE,,42410,20865,4832,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04017,Navajo,2012,SENATE,,18228,16881,1634,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04019,Pima,2012,SENATE,,153846,207578,12338,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04021,Pinal,2012,SENATE,,55008,45558,5893,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04023,Santa Cruz,2012,SENATE,,3617,9454,437,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04025,Yavapai,2012,SENATE,,57838,34902,5131,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04027,Yuma,2012,SENATE,,20997,18408,1092,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2012/20121106__az__general.csv
+AZ,04001,Apache,2014,GOVERNOR,,5872,13562,1150,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04003,Cochise,2014,GOVERNOR,,21670,12709,2082,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04005,Coconino,2014,GOVERNOR,,14530,20212,2197,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04007,Gila,2014,GOVERNOR,,9610,5253,976,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04009,Graham,2014,GOVERNOR,,4985,1919,362,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04011,Greenlee,2014,GOVERNOR,,995,792,134,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04012,La Paz,2014,GOVERNOR,,2388,846,250,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04013,Maricopa,2014,GOVERNOR,,469218,346879,41681,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04015,Mohave,2014,GOVERNOR,,33154,10662,2859,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04017,Navajo,2014,GOVERNOR,,13570,12128,1651,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04019,Pima,2014,GOVERNOR,,122974,136302,11394,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04021,Pinal,2014,GOVERNOR,,41313,26131,4029,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04023,Santa Cruz,2014,GOVERNOR,,3175,5819,330,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04025,Yavapai,2014,GOVERNOR,,46807,23210,4137,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04027,Yuma,2014,GOVERNOR,,14844,10497,1158,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2014/20141104__az__general.csv
+AZ,04001,Apache,2016,SENATE,,7944,18446,2102,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__apache__precinct.csv
+AZ,04003,Cochise,2016,SENATE,,27636,17642,5323,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__cochise__precinct.csv
+AZ,04005,Coconino,2016,SENATE,,24031,31695,3455,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__coconino__precinct.csv
+AZ,04007,Gila,2016,SENATE,,13157,6701,3095,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__gila__precinct.csv
+AZ,04009,Graham,2016,SENATE,,7728,3280,1527,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__graham__precinct.csv
+AZ,04011,Greenlee,2016,SENATE,,1784,1189,403,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__greenlee__precinct.csv
+AZ,04012,La Paz,2016,SENATE,,3662,1629,512,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__la_paz__precinct.csv
+AZ,04013,Maricopa,2016,SENATE,,842425,602635,89573,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__maricopa__precinct.csv
+AZ,04015,Mohave,2016,SENATE,,50486,19045,11583,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__mohave__precinct.csv
+AZ,04017,Navajo,2016,SENATE,,1871,1759,472,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__navajo__precinct.csv
+AZ,04019,Pima,2016,SENATE,,187910,202213,36979,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__pima__precinct.csv
+AZ,04021,Pinal,2016,SENATE,,7236,4496,1213,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__pinal__precinct.csv
+AZ,04023,Santa Cruz,2016,SENATE,,553,962,110,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__santa_cruz__precinct.csv
+AZ,04025,Yavapai,2016,SENATE,,68032,34527,124860,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__yavapai__precinct.csv
+AZ,04027,Yuma,2016,SENATE,,27290,19451,3141,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2016/counties/20161108__az__general__yuma__precinct.csv
+AZ,04001,Apache,2018,GOVERNOR,,9175,14955,919,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04003,Cochise,2018,GOVERNOR,,29638,14576,1210,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04005,Coconino,2018,GOVERNOR,,22778,30712,1456,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04007,Gila,2018,GOVERNOR,,14444,5623,468,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04009,Graham,2018,GOVERNOR,,7776,2569,279,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04011,Greenlee,2018,GOVERNOR,,1637,832,80,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04012,La Paz,2018,GOVERNOR,,3852,1122,129,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04013,Maricopa,2018,GOVERNOR,,800210,603055,29673,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04015,Mohave,2018,GOVERNOR,,56682,13580,1331,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04017,Navajo,2018,GOVERNOR,,21880,13646,1059,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04019,Pima,2018,GOVERNOR,,184621,195227,8706,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04021,Pinal,2018,GOVERNOR,,75272,38801,2780,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04023,Santa Cruz,2018,GOVERNOR,,4792,8407,261,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04025,Yavapai,2018,GOVERNOR,,74148,32159,2037,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04027,Yuma,2018,GOVERNOR,,23958,19077,849,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04001,Apache,2018,SENATE,,7813,16304,970,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04003,Cochise,2018,SENATE,,26936,17384,1229,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04005,Coconino,2018,SENATE,,19251,34246,1783,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04007,Gila,2018,SENATE,,12181,7643,675,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04009,Graham,2018,SENATE,,6870,3368,368,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04011,Greenlee,2018,SENATE,,1416,1043,108,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04012,La Paz,2018,SENATE,,3265,1609,199,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04013,Maricopa,2018,SENATE,,672516,732770,32666,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04015,Mohave,2018,SENATE,,50212,19215,2041,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04017,Navajo,2018,SENATE,,18768,16626,1246,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04019,Pima,2018,SENATE,,160554,221252,8762,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04021,Pinal,2018,SENATE,,63784,50398,3213,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04023,Santa Cruz,2018,SENATE,,3828,9241,419,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04025,Yavapai,2018,SENATE,,65311,40162,2895,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04027,Yuma,2018,SENATE,,22532,19881,1354,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2018/20181106__az__general__county.csv
+AZ,04001,Apache,2020,SENATE,,11052,24050,96,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__apache__precinct.csv
+AZ,04003,Cochise,2020,SENATE,,35214,24843,192,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__cochise__precinct.csv
+AZ,04005,Coconino,2020,SENATE,,27255,45561,0,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__coconino__precinct.csv
+AZ,04007,Gila,2020,SENATE,,17889,9648,71,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__gila__precinct.csv
+AZ,04009,Graham,2020,SENATE,,10303,4506,36,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__graham__precinct.csv
+AZ,04011,Greenlee,2020,SENATE,,2225,1403,0,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__greenlee__precinct.csv
+AZ,04012,La Paz,2020,SENATE,,4835,2492,21,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__la_paz__precinct.csv
+AZ,04013,Maricopa,2020,SENATE,,984203,1064396,9246,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__maricopa__precinct.csv
+AZ,04015,Mohave,2020,SENATE,,75359,27414,352,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__mohave__precinct.csv
+AZ,04017,Navajo,2020,SENATE,,26952,24396,185,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__navajo__precinct.csv
+AZ,04019,Pima,2020,SENATE,,207317,309142,1175,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__pima__precinct.csv
+AZ,04021,Pinal,2020,SENATE,,104048,79114,594,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__pinal__precinct.csv
+AZ,04023,Santa Cruz,2020,SENATE,,5685,13689,96,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__santa_cruz__precinct.csv
+AZ,04025,Yavapai,2020,SENATE,,90180,51852,313,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__yavapai__precinct.csv
+AZ,04027,Yuma,2020,SENATE,,35144,33961,0,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2020/counties/20201103__az__general__yuma__precinct.csv
+AZ,04001,Apache,2022,GOVERNOR,,8870,17739,393,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__apache__precinct.csv
+AZ,04003,Cochise,2022,GOVERNOR,,27481,19137,641,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__cochise__precinct.csv
+AZ,04005,Coconino,2022,GOVERNOR,,20298,34389,672,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__coconino__precinct.csv
+AZ,04007,Gila,2022,GOVERNOR,,14763,7674,62,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__gila__precinct.csv
+AZ,04009,Graham,2022,GOVERNOR,,7760,3087,25,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__graham__precinct.csv
+AZ,04011,Greenlee,2022,GOVERNOR,,1526,920,0,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__greenlee__precinct.csv
+AZ,04012,La Paz,2022,GOVERNOR,,3847,1646,25,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__la_paz__precinct.csv
+AZ,04013,Maricopa,2022,GOVERNOR,,752714,790352,9806,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__maricopa__precinct.csv
+AZ,04015,Mohave,2022,GOVERNOR,,61125,20369,251,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__mohave__precinct.csv
+AZ,04017,Navajo,2022,GOVERNOR,,22340,18058,571,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__navajo__precinct.csv
+AZ,04019,Pima,2022,GOVERNOR,,157034,241398,1093,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__pima__precinct.csv
+AZ,04021,Pinal,2022,GOVERNOR,,83773,60019,455,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__pinal__precinct.csv
+AZ,04023,Santa Cruz,2022,GOVERNOR,,4371,8724,38,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__santa_cruz__precinct.csv
+AZ,04025,Yavapai,2022,GOVERNOR,,78832,44316,30,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__yavapai__precinct.csv
+AZ,04027,Yuma,2022,GOVERNOR,,26040,20063,95,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__yuma__precinct.csv
+AZ,04001,Apache,2022,SENATE,,8163,18005,842,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__apache__precinct.csv
+AZ,04003,Cochise,2022,SENATE,,25539,20002,1743,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__cochise__precinct.csv
+AZ,04005,Coconino,2022,SENATE,,18697,35149,1629,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__coconino__precinct.csv
+AZ,04007,Gila,2022,SENATE,,13958,7984,631,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__gila__precinct.csv
+AZ,04009,Graham,2022,SENATE,,7388,3243,267,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__graham__precinct.csv
+AZ,04011,Greenlee,2022,SENATE,,1392,970,102,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__greenlee__precinct.csv
+AZ,04012,La Paz,2022,SENATE,,3656,1711,166,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__la_paz__precinct.csv
+AZ,04013,Maricopa,2022,SENATE,,710491,809573,34027,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__maricopa__precinct.csv
+AZ,04015,Mohave,2022,SENATE,,58737,21040,2222,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__mohave__precinct.csv
+AZ,04017,Navajo,2022,SENATE,,20970,18724,1280,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__navajo__precinct.csv
+AZ,04019,Pima,2022,SENATE,,144936,248230,7923,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__pima__precinct.csv
+AZ,04021,Pinal,2022,SENATE,,78820,62009,3798,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__pinal__precinct.csv
+AZ,04023,Santa Cruz,2022,SENATE,,3896,8993,318,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__santa_cruz__precinct.csv
+AZ,04025,Yavapai,2022,SENATE,,75752,45258,3853,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__yavapai__precinct.csv
+AZ,04027,Yuma,2022,SENATE,,23917,21141,1281,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2022/counties/20221108__az__general__yuma__precinct.csv
+AZ,04001,Apache,2024,SENATE,,11283,19901,1501,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__apache__precinct.csv
+AZ,04003,Cochise,2024,SENATE,,33184,23347,1664,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__cochise__precinct.csv
+AZ,04005,Coconino,2024,SENATE,,24825,42924,3244,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__coconino__precinct.csv
+AZ,04007,Gila,2024,SENATE,,17433,9330,1216,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__gila__precinct.csv
+AZ,04009,Graham,2024,SENATE,,10385,4235,387,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__graham__precinct.csv
+AZ,04011,Greenlee,2024,SENATE,,2078,1102,109,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__greenlee__precinct.csv
+AZ,04012,La Paz,2024,SENATE,,4998,2292,232,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__la%20paz__precinct.csv
+AZ,04013,Maricopa,2024,SENATE,,940438,1045758,92225,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__maricopa__precinct.csv
+AZ,04015,Mohave,2024,SENATE,,79494,26578,5283,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__mohave__precinct.csv
+AZ,04017,Navajo,2024,SENATE,,27218,22173,1138,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__navajo__precinct.csv
+AZ,04019,Pima,2024,SENATE,,193021,298751,15434,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__pima__precinct.csv
+AZ,04021,Pinal,2024,SENATE,,115595,86674,213039,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__pinal__precinct.csv
+AZ,04023,Santa Cruz,2024,SENATE,,6367,11974,1072,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__santa_cruz__precinct.csv
+AZ,04025,Yavapai,2024,SENATE,,93200,52077,5585,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__yavapai__precinct.csv
+AZ,04027,Yuma,2024,SENATE,,36212,29199,3499,https://raw.githubusercontent.com/openelections/openelections-data-az/master/2024/General/20241105__az__general__yuma__precinct.csv
