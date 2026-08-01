@@ -313,6 +313,17 @@ function statusColor(feature) {
 
 // A single yes/no verdict per state — is this office's race happening here,
 // and if so is it past or upcoming — not a breakdown of individual races.
+const ONE_DAY_MS = 24 * 60 * 60 * 1000;
+
+function formatCountdown(ms) {
+  const totalSeconds = Math.max(0, Math.floor(ms / 1000));
+  const pad = (n) => String(n).padStart(2, "0");
+  const h = Math.floor(totalSeconds / 3600);
+  const m = Math.floor((totalSeconds % 3600) / 60);
+  const s = totalSeconds % 60;
+  return `${pad(h)}:${pad(m)}:${pad(s)}`;
+}
+
 function nationalTooltipHtml(props) {
   if (currentNationalOfficeType === "MARGIN_MAP") {
     return `<strong>${props.name}</strong><br>Click to view Margin Map for ${props.name}`;
@@ -327,10 +338,44 @@ function nationalTooltipHtml(props) {
     if (props.next_poll_close_et) {
       const d = new Date(props.next_poll_close_et);
       line += `<br>Polls close: ${d.toLocaleString("en-US", { timeZone: "America/New_York", dateStyle: "medium", timeStyle: "short" })} ET`;
+      const msRemaining = d.getTime() - Date.now();
+      if (msRemaining > 0 && msRemaining <= ONE_DAY_MS) {
+        line += `<div class="tooltip-countdown">⏱ Polls close in ${formatCountdown(msRemaining)}</div>`;
+      }
     }
     return line;
   }
   return `<strong>${props.name}</strong>${keyRaceLine}<br>${officeLabel} race — results available`;
+}
+
+// Ticks the tooltip's countdown once a second while the cursor sits still
+// over a state whose polls close within 24h — mousemove alone only
+// refreshes the displayed remaining time when the cursor actually moves,
+// which would otherwise freeze the timer whenever the mouse holds still.
+let countdownTimerId = null;
+let countdownFips = null;
+
+function stopCountdownTimer() {
+  if (countdownTimerId !== null) {
+    clearInterval(countdownTimerId);
+    countdownTimerId = null;
+    countdownFips = null;
+  }
+}
+
+function updateCountdownTimer(props) {
+  const closeMs = props.next_poll_close_et ? new Date(props.next_poll_close_et).getTime() - Date.now() : null;
+  const withinWindow = props.status === "UPCOMING" && closeMs !== null && closeMs > 0 && closeMs <= ONE_DAY_MS;
+  if (!withinWindow) {
+    stopCountdownTimer();
+    return;
+  }
+  if (countdownFips === props.fips) return; // already ticking for this state
+  stopCountdownTimer();
+  countdownFips = props.fips;
+  countdownTimerId = setInterval(() => {
+    tooltip.innerHTML = nationalTooltipHtml(props);
+  }, 1000);
 }
 
 function fetchNationalGeojson(officeType = currentNationalOfficeType) {
@@ -391,9 +436,11 @@ function renderNational() {
       tooltip.style.left = `${event.pageX + 12}px`;
       tooltip.style.top = `${event.pageY + 12}px`;
       tooltip.innerHTML = nationalTooltipHtml(d.properties);
+      updateCountdownTimer(d.properties);
     })
     .on("mouseleave", () => {
       tooltip.style.display = "none";
+      stopCountdownTimer();
     })
     .on("click", (event, d) => {
       if (currentNationalOfficeType === "HOUSE" || currentNationalOfficeType === "MARGIN_MAP") {
@@ -1441,6 +1488,7 @@ document.querySelectorAll("#national-office-toggle button[data-office]").forEach
 
 function zoomIntoState(fips, name) {
   if (mode !== "national") return;
+  stopCountdownTimer(); // leaving the national state-hover view — don't keep ticking in the background
   resetZoom(); // clear any user pan/zoom before the built-in drill-in animation
   const node = nationalLayer.selectAll("path").filter((d) => d.properties.fips === fips).node();
   const { width, height } = dims();
