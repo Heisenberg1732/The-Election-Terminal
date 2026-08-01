@@ -411,3 +411,30 @@ class Headline(Base):
     # single state/office to point at.
     state_abbr: Mapped[str | None] = mapped_column(String(2), nullable=True)
     office_type: Mapped[OfficeType | None] = mapped_column(Enum(OfficeType), nullable=True)
+
+
+class ClarityElection(Base):
+    """Which Clarity Elections (results.enr.clarityelections.com) election ID
+    currently backs a state's live results, for app/services/clarity_client.py.
+
+    Config, not election data — same category as PollClose. A state simply
+    absent from this table means "not covered yet" (ClarityResultsProvider
+    returns no data for it, same as before this provider existed). The
+    election_id is per-cycle and not documented anywhere — it has to be
+    found and verified by hand (or a research pass) close to each election,
+    see ingestion/clarity_elections.csv.
+    """
+
+    __tablename__ = "clarity_elections"
+
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), primary_key=True)
+    election_id: Mapped[str] = mapped_column(String, nullable=False)
+    # Usually the state's own postal abbreviation (Clarity's URL path segment);
+    # a column rather than always deriving it from State.abbr in case a future
+    # county-run instance needs a different path segment.
+    site_code: Mapped[str] = mapped_column(String, nullable=False)
+    last_verified: Mapped[date] = mapped_column(Date, nullable=False)
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
+    notes: Mapped[str | None] = mapped_column(String, nullable=True)
+
+    state: Mapped["State"] = relationship()
