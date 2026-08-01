@@ -631,6 +631,25 @@ def _runoff_advanced_names(db: Session, race: Race | None) -> set[str] | None:
     return {c.name for c in runoff.candidates}
 
 
+def _expected_votes_left(snapshots: list[ResultSnapshot], is_final: bool, pct_reporting: float | None) -> int | None:
+    """Rough estimate of votes still outstanding, derived from real reported
+    data (votes counted so far and the fraction of precincts reporting) —
+    assumes turnout is roughly even across precincts, so this is a real,
+    disclosed *estimate*, not a certified number. None (not a fabricated 0)
+    whenever there isn't enough reported data yet to estimate from at all.
+    """
+    if is_final:
+        return 0
+    if not pct_reporting or pct_reporting <= 0:
+        return None
+    if pct_reporting >= 1.0:
+        return 0
+    total_votes = sum(s.votes for s in snapshots if s.votes is not None)
+    if total_votes <= 0:
+        return None
+    return round(total_votes * (1 - pct_reporting) / pct_reporting)
+
+
 def _round_summary(
     snapshots: list[ResultSnapshot], advanced_names: set[str] | None = None, suppress_winner: bool = False
 ) -> dict:
@@ -652,11 +671,13 @@ def _round_summary(
 
     latest = list(latest_by_candidate.values())
     most_recent = max(latest, key=lambda s: s.timestamp)
+    is_final = all(s.is_final for s in latest)
 
     return {
         "available": True,
         "pct_reporting": most_recent.pct_reporting,
-        "is_final": all(s.is_final for s in latest),
+        "is_final": is_final,
+        "expected_votes_left": _expected_votes_left(latest, is_final, most_recent.pct_reporting),
         "timestamp": most_recent.timestamp.isoformat(),
         "candidates": _sorted_candidates(latest, advanced_names, suppress_winner),
         "is_blanket_primary": suppress_winner,
@@ -694,11 +715,13 @@ def _rcv_summary(snapshots: list[ResultSnapshot]) -> dict:
 
     final_snaps = by_round[max_round]
     most_recent = max(final_snaps, key=lambda s: s.timestamp)
+    is_final = all(s.is_final for s in final_snaps)
     return {
         "available": True,
         "is_rcv": True,
         "pct_reporting": most_recent.pct_reporting,
-        "is_final": all(s.is_final for s in final_snaps),
+        "is_final": is_final,
+        "expected_votes_left": _expected_votes_left(final_snaps, is_final, most_recent.pct_reporting),
         "timestamp": most_recent.timestamp.isoformat(),
         "candidates": _sorted_candidates(final_snaps),
         "rounds": rounds,

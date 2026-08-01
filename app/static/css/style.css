@@ -505,6 +505,7 @@ main { height: calc(100% - 3rem - 2.2rem); }
   background: #fff;
 }
 .county-panel .reporting { font-size: 0.75rem; color: #888; margin-top: 0.5rem; }
+.county-panel .expected-votes-left { font-size: 0.75rem; color: #888; margin-top: 0.15rem; }
 #county-detail { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #e0e0e0; }
 #county-detail:empty { margin: 0; padding: 0; border: none; }
 

@@ -1129,6 +1129,7 @@ function renderRaceSummary(data) {
       <h3>Statewide Results — Ranked-Choice Tabulation</h3>
       ${data.rounds.map(rcvRoundHtml).join("")}
       <div class="reporting">${(data.pct_reporting * 100).toFixed(0)}% reporting as of ${when}${data.is_final ? " — FINAL" : ""}</div>
+      ${expectedVotesLeftHtml(data)}
     `;
     return;
   }
@@ -1139,7 +1140,18 @@ function renderRaceSummary(data) {
     ${measureHeaderHtml(data) || "<h3>Statewide Results</h3>"}
     ${candidateRowsHtml(data.candidates, rowOpts)}
     <div class="reporting">${(data.pct_reporting * 100).toFixed(0)}% reporting as of ${when}${data.is_final ? " — FINAL" : ""}</div>
+    ${expectedVotesLeftHtml(data)}
   `;
+}
+
+// Below the vote counts: a real, disclosed *estimate* of outstanding votes
+// (see routes_map.py's _expected_votes_left — derived from votes counted so
+// far and % precincts reporting, not a certified number). Omitted entirely
+// rather than showing a fabricated figure when there isn't enough reported
+// data yet to estimate from (expected_votes_left is null, not 0, in that case).
+function expectedVotesLeftHtml(data) {
+  if (data.expected_votes_left === null || data.expected_votes_left === undefined) return "";
+  return `<div class="expected-votes-left">${data.expected_votes_left.toLocaleString("en-US")} expected votes left.</div>`;
 }
 
 function fetchRaceResults(fips, raceId) {
