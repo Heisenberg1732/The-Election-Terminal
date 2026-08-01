@@ -1,0 +1,32 @@
+state_abbr,office_type,district,election_type,party,election_date,is_runoff,candidate_name,candidate_party,incumbent,withdrawn,source_url
+AL,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,John Wahl,REP,false,false,https://abc3340.com/news/local/alabama-john-wahl-wins-republican-runoff-for-alabama-lieutenant-governor-june-2026-wess-allen-phillip-ensler
+AL,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Phillip Ensler,DEM,false,false,https://www.wsfa.com/2026/05/20/ensler-wins-democratic-nod-lt-governor-wahl-allen-appear-headed-gop-runoff/
+AR,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Leslie Rutledge,REP,true,false,https://en.wikipedia.org/wiki/2026_Arkansas_lieutenant_gubernatorial_election
+AR,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Michael Kalagias,OTHER,false,false,https://ballotpedia.org/Michael_Kalagias
+CA,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Fiona Ma,DEM,false,false,https://www.nbclosangeles.com/news/local/fiona-ma-and-gloria-romero-advance-to-lieutenant-governor-general-election/3902677/
+CA,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Gloria Romero,REP,false,false,https://www.nbclosangeles.com/news/local/fiona-ma-and-gloria-romero-advance-to-lieutenant-governor-general-election/3902677/
+GA,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Greg Dolezal,REP,false,false,"https://ballotpedia.org/Georgia_lieutenant_gubernatorial_election,_2026"
+GA,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Josh McLaurin,DEM,false,false,https://www.atlantanewsfirst.com/2026/06/17/josh-mclaurin-wins-democratic-lieutenant-governors-runoff/
+ID,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Scott Bedke,REP,true,false,https://en.wikipedia.org/wiki/2026_Idaho_lieutenant_gubernatorial_election
+ID,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Eric Myricks,DEM,false,false,https://en.wikipedia.org/wiki/2026_Idaho_lieutenant_gubernatorial_election
+NV,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Stavros Anthony,REP,true,false,https://en.wikipedia.org/wiki/2026_Nevada_lieutenant_gubernatorial_election
+NV,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Sandra Jauregui,DEM,false,false,https://en.wikipedia.org/wiki/2026_Nevada_lieutenant_gubernatorial_election
+NV,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Janine Hansen,OTHER,false,false,https://en.wikipedia.org/wiki/2026_Nevada_lieutenant_gubernatorial_election
+NV,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Cornelius Jones,OTHER,false,false,https://en.wikipedia.org/wiki/2026_Nevada_lieutenant_gubernatorial_election
+OK,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,T.W. Shannon,REP,false,false,https://en.wikipedia.org/wiki/2026_Oklahoma_lieutenant_gubernatorial_election
+OK,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Kelly Forbes,DEM,false,false,https://en.wikipedia.org/wiki/2026_Oklahoma_lieutenant_gubernatorial_election
+RI,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2026-09-08,false,Sabina Matos,DEM,true,false,https://rhodeislandcurrent.com/2026/07/10/signature-collection-deadline-trims-governors-race-down-to-five-candidates-initial-data-shows/
+RI,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2026-09-08,false,Sue AnderBois,DEM,false,false,https://rhodeislandcurrent.com/2026/07/10/signature-collection-deadline-trims-governors-race-down-to-five-candidates-initial-data-shows/
+RI,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2026-09-08,false,Cynthia Armour Coyne,DEM,false,false,https://rhodeislandcurrent.com/2026/07/10/signature-collection-deadline-trims-governors-race-down-to-five-candidates-initial-data-shows/
+RI,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2026-09-08,false,Xay Khamsyvoravong,DEM,false,false,https://rhodeislandcurrent.com/2026/07/10/signature-collection-deadline-trims-governors-race-down-to-five-candidates-initial-data-shows/
+RI,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2026-09-08,false,Ross McCurdy,DEM,false,false,https://rhodeislandcurrent.com/2026/07/10/signature-collection-deadline-trims-governors-race-down-to-five-candidates-initial-data-shows/
+RI,LIEUTENANT_GOVERNOR,,PRIMARY,REP,2026-09-08,false,John Loughlin,REP,false,false,https://rhodeislandcurrent.com/2026/07/10/signature-collection-deadline-trims-governors-race-down-to-five-candidates-initial-data-shows/
+RI,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Mabel Martinez,OTHER,false,false,https://politics1.com/ri.htm
+TX,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Dan Patrick,REP,true,false,https://www.texastribune.org/2026/05/26/texas-lieutenant-governor-democratic-primary-runoff-vikki-goodwin-marcos-velez/
+TX,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Vikki Goodwin,DEM,false,false,https://www.texastribune.org/2026/05/26/texas-lieutenant-governor-democratic-primary-runoff-vikki-goodwin-marcos-velez/
+TX,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Anthony Cristo,OTHER,false,false,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election
+TX,LIEUTENANT_GOVERNOR,,GENERAL,,2026-11-03,false,Kevin McCormick,OTHER,false,false,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election
+VT,LIEUTENANT_GOVERNOR,,PRIMARY,REP,2026-08-11,false,John Rodgers,REP,true,false,https://en.wikipedia.org/wiki/2026_Vermont_lieutenant_gubernatorial_election
+VT,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2026-08-11,false,Esther Charlestin,DEM,false,false,https://en.wikipedia.org/wiki/2026_Vermont_lieutenant_gubernatorial_election
+VT,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2026-08-11,false,Molly Gray,DEM,false,false,https://en.wikipedia.org/wiki/2026_Vermont_lieutenant_gubernatorial_election
+VT,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2026-08-11,false,Ryan McLaren,DEM,false,false,https://en.wikipedia.org/wiki/2026_Vermont_lieutenant_gubernatorial_election

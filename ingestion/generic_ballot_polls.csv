@@ -1,0 +1,7 @@
+pollster,field_end_date,sample_size,population,source_url,party,pct,house_effect_party,house_effect_pts
+Quinnipiac University,2026-05-18,1106,RV,https://poll.qu.edu/poll-release?releaseid=3959,DEM,0.50,,
+Quinnipiac University,2026-05-18,1106,RV,https://poll.qu.edu/poll-release?releaseid=3959,REP,0.39,,
+Rasmussen Reports,2026-07-01,2224,LV,https://www.rasmussenreports.com/public_content/politics/mood_of_america/generic_congressional_ballot_july07,DEM,0.46,REP,0.03
+Rasmussen Reports,2026-07-01,2224,LV,https://www.rasmussenreports.com/public_content/politics/mood_of_america/generic_congressional_ballot_july07,REP,0.42,REP,0.03
+Emerson College,2026-07-20,1100,LV,https://emersoncollegepolling.com/july-2026-national-poll-democrats-with-11-point-generic-ballot-advantage/,DEM,0.53,,
+Emerson College,2026-07-20,1100,LV,https://emersoncollegepolling.com/july-2026-national-poll-democrats-with-11-point-generic-ballot-advantage/,REP,0.42,,

@@ -1,0 +1,77 @@
+state_abbr,office_type,election_type,party,is_runoff,pollster,field_end_date,sample_size,population,source_url,candidate_name,pct,house_effect_party,house_effect_pts,race_election_date,district
+GA,SENATE,GENERAL,,false,AARP (Fabrizio Ward/Impact Research),2026-07-16,1060,LV,https://www.aarp.org/press/releases/2026-07-22-new-aarp-georgia-poll-older-voters-poised-to-decide-tight-governor-senate-races/,Jon Ossoff,0.52
+GA,SENATE,GENERAL,,false,AARP (Fabrizio Ward/Impact Research),2026-07-16,1060,LV,https://www.aarp.org/press/releases/2026-07-22-new-aarp-georgia-poll-older-voters-poised-to-decide-tight-governor-senate-races/,Mike Collins,0.43
+GA,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-27,1002,RV,https://www.foxnews.com/politics/fox-news-poll-early-look-georgia-senate-race,Jon Ossoff,0.56
+GA,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-27,1002,RV,https://www.foxnews.com/politics/fox-news-poll-early-look-georgia-senate-race,Mike Collins,0.43
+GA,GOVERNOR,GENERAL,,false,AARP (Fabrizio Ward/Impact Research),2026-07-16,1060,LV,https://www.aarp.org/press/releases/2026-07-22-new-aarp-georgia-poll-older-voters-poised-to-decide-tight-governor-senate-races/,Keisha Lance Bottoms,0.48
+GA,GOVERNOR,GENERAL,,false,AARP (Fabrizio Ward/Impact Research),2026-07-16,1060,LV,https://www.aarp.org/press/releases/2026-07-22-new-aarp-georgia-poll-older-voters-poised-to-decide-tight-governor-senate-races/,Rick Jackson,0.46
+GA,GOVERNOR,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-27,1002,RV,https://www.foxnews.com/politics/fox-news-poll-early-look-georgia-senate-race,Keisha Lance Bottoms,0.52
+GA,GOVERNOR,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-27,1002,RV,https://www.foxnews.com/politics/fox-news-poll-early-look-georgia-senate-race,Rick Jackson,0.42
+NC,SENATE,GENERAL,,false,Emerson College Polling,2025-07-30,1000,,https://emersoncollegepolling.com/north-carolina-2026-poll-cooper-starts-us-senate-race-with-six-point-lead-and-clear-name-recognition-advantage-over-whatley/,Roy Cooper,0.47
+NC,SENATE,GENERAL,,false,Emerson College Polling,2025-07-30,1000,,https://emersoncollegepolling.com/north-carolina-2026-poll-cooper-starts-us-senate-race-with-six-point-lead-and-clear-name-recognition-advantage-over-whatley/,Michael Whatley,0.41
+ME,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-27,1003,RV,https://www.foxnews.com/politics/fox-news-poll-maine-senate-race-tight-concerns-about-both-candidates,Susan Collins,0.50
+ME,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-27,1003,RV,https://www.foxnews.com/politics/fox-news-poll-maine-senate-race-tight-concerns-about-both-candidates,Graham Platner,0.47
+ME,SENATE,GENERAL,,false,Siena College Research Institute/NYT/Portland Press Herald,2026-06-26,600,LV,https://sri.siena.edu/2026/06/29/new-york-times-press-herald-siena-poll-of-maine-voters/,Susan Collins,0.47
+ME,SENATE,GENERAL,,false,Siena College Research Institute/NYT/Portland Press Herald,2026-06-26,600,LV,https://sri.siena.edu/2026/06/29/new-york-times-press-herald-siena-poll-of-maine-voters/,Graham Platner,0.49
+ME,SENATE,GENERAL,,false,Z to A Research,2026-07-08,988,LV,https://static.notus.org/c6/b8/3b325ab74864925b21d2c25f8242/poll-memo-maine-senate-july-2026.pdf,Susan Collins,0.48,,,,
+ME,SENATE,GENERAL,,false,Z to A Research,2026-07-08,988,LV,https://static.notus.org/c6/b8/3b325ab74864925b21d2c25f8242/poll-memo-maine-senate-july-2026.pdf,Troy Jackson,0.47,,,,
+ME,SENATE,GENERAL,,false,University of New Hampshire Survey Center (Pine Tree State Poll),2026-07-20,1178,LV,https://scholars.unh.edu/survey_center_polls/981/,Susan Collins,0.46,,,,
+ME,SENATE,GENERAL,,false,University of New Hampshire Survey Center (Pine Tree State Poll),2026-07-20,1178,LV,https://scholars.unh.edu/survey_center_polls/981/,Troy Jackson,0.49,,,,
+OH,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-01,1015,RV,https://www.foxnews.com/politics/fox-news-poll-democratic-unity-republican-crossovers-shape-ohio-senate-race,Sherrod Brown,0.53
+OH,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-01,1015,RV,https://www.foxnews.com/politics/fox-news-poll-democratic-unity-republican-crossovers-shape-ohio-senate-race,Jon Husted,0.45
+OH,SENATE,GENERAL,,false,Emerson College Polling,2026-01-15,,,https://www.aol.com/husted-leads-brown-first-u-150100051.html,Sherrod Brown,0.44
+OH,SENATE,GENERAL,,false,Emerson College Polling,2026-01-15,,,https://www.aol.com/husted-leads-brown-first-u-150100051.html,Jon Husted,0.50
+MI,SENATE,PRIMARY,DEM,false,Detroit News/WDIV-TV (Channel 4),2026-07-11,500,LV,https://www.detroitnews.com/story/news/politics/2026/07/14/michigan-senate-race-poll-democrats-abdul-el-sayed-haley-stevens-edge/90907700007/,Haley Stevens,0.48
+MI,SENATE,PRIMARY,DEM,false,Detroit News/WDIV-TV (Channel 4),2026-07-11,500,LV,https://www.detroitnews.com/story/news/politics/2026/07/14/michigan-senate-race-poll-democrats-abdul-el-sayed-haley-stevens-edge/90907700007/,Abdul El-Sayed,0.41
+TX,SENATE,GENERAL,,false,Texas Politics Project (UT Austin),2026-06-12,1200,RV,https://texaspolitics.utexas.edu/blog/june-poll-finds-a-competitive-u-s-senate-race-in-texas-amid-continuing-economic-concerns-data-center-backlash,Ken Paxton,0.43
+TX,SENATE,GENERAL,,false,Texas Politics Project (UT Austin),2026-06-12,1200,RV,https://texaspolitics.utexas.edu/blog/june-poll-finds-a-competitive-u-s-senate-race-in-texas-amid-continuing-economic-concerns-data-center-backlash,James Talarico,0.42
+IA,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-27,1003,RV,https://www.foxnews.com/politics/fox-news-poll-close-senate-contest-brewing-iowa,Josh Turek,0.50
+IA,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-27,1003,RV,https://www.foxnews.com/politics/fox-news-poll-close-senate-contest-brewing-iowa,Ashley Hinson,0.46
+AK,SENATE,PRIMARY,,false,Siena College Research Institute/NYT,2026-06-29,593,LV,https://alaskawatchman.com/2026/07/01/sullivan-holds-slim-lead-over-peltola-in-nyt-alaska-senate-poll/,Dan Sullivan,0.47
+AK,SENATE,PRIMARY,,false,Siena College Research Institute/NYT,2026-06-29,593,LV,https://alaskawatchman.com/2026/07/01/sullivan-holds-slim-lead-over-peltola-in-nyt-alaska-senate-poll/,Mary Peltola,0.45
+AZ,GOVERNOR,GENERAL,,false,Emerson College Polling,2025-12-15,,,https://emersoncollegepolling.com/arizona-2026-governor/,Katie Hobbs,0.44
+AZ,GOVERNOR,GENERAL,,false,Emerson College Polling,2025-12-15,,,https://emersoncollegepolling.com/arizona-2026-governor/,Andy Biggs,0.43
+AZ,GOVERNOR,GENERAL,,false,Noble Predictive Insights,2026-05-15,,,https://www.abc15.com/news/state/arizona-poll-shows-hobbs-ahead-of-both-gop-governor-candidates,Katie Hobbs,0.41
+AZ,GOVERNOR,GENERAL,,false,Noble Predictive Insights,2026-05-15,,,https://www.abc15.com/news/state/arizona-poll-shows-hobbs-ahead-of-both-gop-governor-candidates,Andy Biggs,0.37
+PA,GOVERNOR,GENERAL,,false,Quinnipiac University,2026-07-13,,RV,https://www.aol.com/articles/shapiro-leads-garrity-latest-pennsylvania-205308574.html,Josh Shapiro,0.53
+PA,GOVERNOR,GENERAL,,false,Quinnipiac University,2026-07-13,,RV,https://www.aol.com/articles/shapiro-leads-garrity-latest-pennsylvania-205308574.html,Stacy Garrity,0.40
+PA,GOVERNOR,GENERAL,,false,Quinnipiac University,2026-02-15,,RV,https://poll.qu.edu/poll-release?releaseid=3933,Josh Shapiro,0.55
+PA,GOVERNOR,GENERAL,,false,Quinnipiac University,2026-02-15,,RV,https://poll.qu.edu/poll-release?releaseid=3933,Stacy Garrity,0.37
+NV,GOVERNOR,GENERAL,,false,Emerson College Polling,2025-11-18,800,RV,https://emersoncollegepolling.com/nevada-2026-poll/,Aaron Ford,0.41
+NV,GOVERNOR,GENERAL,,false,Emerson College Polling,2025-11-18,800,RV,https://emersoncollegepolling.com/nevada-2026-poll/,Joe Lombardo,0.41
+WI,GOVERNOR,PRIMARY,DEM,false,Marquette Law School Poll,2026-07-16,838,RV,https://www.wbay.com/2026/07/22/marquette-poll-hong-leads-wisconsin-democratic-governor-primary-45-remain-undecided/,Francesca Hong,0.26
+WI,GOVERNOR,PRIMARY,DEM,false,Marquette Law School Poll,2026-07-16,838,RV,https://www.wbay.com/2026/07/22/marquette-poll-hong-leads-wisconsin-democratic-governor-primary-45-remain-undecided/,Mandela Barnes,0.15
+OH,SENATE,GENERAL,,false,On Message Inc.,2026-03-08,,,https://irontontribune.com/2026/03/24/polls-show-mixed-results-in-senate-race/,Sherrod Brown,0.47,REP,0.02
+OH,SENATE,GENERAL,,false,On Message Inc.,2026-03-08,,,https://irontontribune.com/2026/03/24/polls-show-mixed-results-in-senate-race/,Jon Husted,0.45,REP,0.02
+OH,SENATE,GENERAL,,false,Quantus Insights,2026-03-14,784,LV,https://www.newsweek.com/sherrod-brown-jon-husted-ohio-senate-race-poll-12122669,Sherrod Brown,0.444,REP,0.02
+OH,SENATE,GENERAL,,false,Quantus Insights,2026-03-14,784,LV,https://www.newsweek.com/sherrod-brown-jon-husted-ohio-senate-race-poll-12122669,Jon Husted,0.455,REP,0.02
+NC,SENATE,GENERAL,,false,Carolina Journal/John Locke Foundation,2026-07-15,,,https://www.carolinajournal.com/cj-poll-cooper-leads-whatley-by-8-points-in-first-post-primary-survey/,Roy Cooper,0.473,REP,0.02
+NC,SENATE,GENERAL,,false,Carolina Journal/John Locke Foundation,2026-07-15,,,https://www.carolinajournal.com/cj-poll-cooper-leads-whatley-by-8-points-in-first-post-primary-survey/,Michael Whatley,0.386,REP,0.02
+NC,SENATE,GENERAL,,false,Public Policy Polling,2026-07-14,759,,https://www.publicpolicypolling.com/polls/cooper-leads-but-whatley-has-a-path/,Roy Cooper,0.48,DEM,0.014
+NC,SENATE,GENERAL,,false,Public Policy Polling,2026-07-14,759,,https://www.publicpolicypolling.com/polls/cooper-leads-but-whatley-has-a-path/,Michael Whatley,0.44,DEM,0.014
+NV,GOVERNOR,GENERAL,,false,Public Policy Polling (for Democratic Governors Association),2026-07-16,558,LV,https://thenevadaindependent.com/article/lombardo-ford-tied-in-nevada-governors-race-dem-poll-shows,Aaron Ford,0.44,DEM,0.014
+NV,GOVERNOR,GENERAL,,false,Public Policy Polling (for Democratic Governors Association),2026-07-16,558,LV,https://thenevadaindependent.com/article/lombardo-ford-tied-in-nevada-governors-race-dem-poll-shows,Joe Lombardo,0.44,DEM,0.014
+AR,SENATE,GENERAL,,false,GrayHouse,2026-02-09,,LV,https://www.grayhouse.com/post/ar-senate,Tom Cotton,0.58,,
+AR,SENATE,GENERAL,,false,GrayHouse,2026-02-09,,LV,https://www.grayhouse.com/post/ar-senate,Hallie Shoffner,0.36,,
+SC,SENATE,PRIMARY,REP,false,Emerson College Polling/Nexstar,2026-07-15,,,https://emersoncollegepolling.com/south-carolina-2026-poll-no-clear-leader-to-replace-late-sen-graham-on-ballot/,Ralph W Norman,0.16,,,2026-08-11
+SC,SENATE,PRIMARY,REP,false,Emerson College Polling/Nexstar,2026-07-15,,,https://emersoncollegepolling.com/south-carolina-2026-poll-no-clear-leader-to-replace-late-sen-graham-on-ballot/,Russell Fry,0.09,,,2026-08-11
+SC,SENATE,PRIMARY,REP,false,Innovative Communication Strategies,2026-07-21,,LV,https://www.fitsnews.com/2026/07/22/s-c-succession-second-u-s-senate-poll-shows-ralph-norman-leading/,Ralph W Norman,0.186,,,2026-08-11
+SC,SENATE,PRIMARY,REP,false,Innovative Communication Strategies,2026-07-21,,LV,https://www.fitsnews.com/2026/07/22/s-c-succession-second-u-s-senate-poll-shows-ralph-norman-leading/,Russell Fry,0.117,,,2026-08-11
+SD,GOVERNOR,PRIMARY,REP,true,Emerson College Polling/KELOLAND,2026-07-16,,,https://www.kotatv.com/2026/07/17/rhoden-leads-doeden-new-poll-ahead-south-dakota-gubernatorial-runoff/,Larry Rhoden,0.62,,
+SD,GOVERNOR,PRIMARY,REP,true,Emerson College Polling/KELOLAND,2026-07-16,,,https://www.kotatv.com/2026/07/17/rhoden-leads-doeden-new-poll-ahead-south-dakota-gubernatorial-runoff/,Toby Doeden,0.32,,
+NY,GOVERNOR,GENERAL,,false,Siena College Research Institute,2026-06-23,,LV,https://sri.siena.edu/2026/06/25/hochul-favorability-approval-ratings-edge-up-as-does-her-general-election-lead-over-blakeman-now-52-32-from-49-33/,Kathy Hochul,0.52,,
+NY,GOVERNOR,GENERAL,,false,Siena College Research Institute,2026-06-23,,LV,https://sri.siena.edu/2026/06/25/hochul-favorability-approval-ratings-edge-up-as-does-her-general-election-lead-over-blakeman-now-52-32-from-49-33/,Bruce Blakeman,0.32,,
+OH,GOVERNOR,GENERAL,,false,Siena College Research Institute/NYT,2026-06-28,,LV,https://emersoncollegepolling.com/ohio-2026-poll-democrats-make-gains-in-races-for-governor-and-us-senate/,Amy Acton,0.47,,
+OH,GOVERNOR,GENERAL,,false,Siena College Research Institute/NYT,2026-06-28,,LV,https://emersoncollegepolling.com/ohio-2026-poll-democrats-make-gains-in-races-for-governor-and-us-senate/,Vivek Ramaswamy,0.47,,
+OH,GOVERNOR,GENERAL,,false,Emerson College Polling,2026-06-15,,,https://emersoncollegepolling.com/ohio-2026-poll-democrats-make-gains-in-races-for-governor-and-us-senate/,Amy Acton,0.46,,
+OH,GOVERNOR,GENERAL,,false,Emerson College Polling,2026-06-15,,,https://emersoncollegepolling.com/ohio-2026-poll-democrats-make-gains-in-races-for-governor-and-us-senate/,Vivek Ramaswamy,0.45,,
+OH,GOVERNOR,GENERAL,,false,EMC Research,2026-06-01,,,https://www.yahoo.com/news/ohio-governor-race-poll-ramaswamy-204117188.html,Amy Acton,0.53,DEM,0.014
+OH,GOVERNOR,GENERAL,,false,EMC Research,2026-06-01,,,https://www.yahoo.com/news/ohio-governor-race-poll-ramaswamy-204117188.html,Vivek Ramaswamy,0.43,DEM,0.014
+OH,GOVERNOR,GENERAL,,false,Impact Research,2026-06-01,,,https://www.yahoo.com/news/articles/poll-ramaswamy-acton-dead-heat-221900719.html,Amy Acton,0.46,DEM,0.014
+OH,GOVERNOR,GENERAL,,false,Impact Research,2026-06-01,,,https://www.yahoo.com/news/articles/poll-ramaswamy-acton-dead-heat-221900719.html,Vivek Ramaswamy,0.47,DEM,0.014
+TX,GOVERNOR,GENERAL,,false,University of Houston Hobby School,2026-02-15,,LV,https://www.uh.edu/hobby/primary2026/state.pdf,Greg Abbott,0.49,,
+TX,GOVERNOR,GENERAL,,false,University of Houston Hobby School,2026-02-15,,LV,https://www.uh.edu/hobby/primary2026/state.pdf,Gina Hinojosa,0.42,,
+TX,GOVERNOR,GENERAL,,false,Texas Public Opinion Research,2026-04-20,,LV,https://www.khou.com/article/news/politics/elections/texas-2026-primary-poll-abbott-roy-patrick/285-eae50bce-fe6b-42ff-ac44-54f51609a0b6,Greg Abbott,0.48,,
+TX,GOVERNOR,GENERAL,,false,Texas Public Opinion Research,2026-04-20,,LV,https://www.khou.com/article/news/politics/elections/texas-2026-primary-poll-abbott-roy-patrick/285-eae50bce-fe6b-42ff-ac44-54f51609a0b6,Gina Hinojosa,0.43,,
+AZ,HOUSE,GENERAL,,false,Normington Petts,2026-06-11,,,https://integrityindex.us/race/arizona-6-2026,JoAnna Mendoza,0.47,DEM,0.014,,06
+AZ,HOUSE,GENERAL,,false,Normington Petts,2026-06-11,,,https://integrityindex.us/race/arizona-6-2026,Juan Ciscomani,0.45,DEM,0.014,,06

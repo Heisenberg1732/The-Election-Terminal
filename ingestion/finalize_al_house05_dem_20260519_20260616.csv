@@ -1,0 +1,31 @@
+state_abbr,election_date,candidate_name,county_fips,county_name,votes,is_final
+AL,2026-05-19,Jeremy Devito,01071,Jackson,222,true
+AL,2026-05-19,Jeremy Devito,01077,Lauderdale,91,true
+AL,2026-05-19,Jeremy Devito,01079,Lawrence,219,true
+AL,2026-05-19,Jeremy Devito,01083,Limestone,1625,true
+AL,2026-05-19,Jeremy Devito,01089,Madison,7301,true
+AL,2026-05-19,Jeremy Devito,01103,Morgan,807,true
+AL,2026-05-19,Candice Duvieilh,01071,Jackson,271,true
+AL,2026-05-19,Candice Duvieilh,01077,Lauderdale,140,true
+AL,2026-05-19,Candice Duvieilh,01079,Lawrence,363,true
+AL,2026-05-19,Candice Duvieilh,01083,Limestone,2127,true
+AL,2026-05-19,Candice Duvieilh,01089,Madison,11927,true
+AL,2026-05-19,Candice Duvieilh,01103,Morgan,1560,true
+AL,2026-05-19,Andrew Sneed,01071,Jackson,378,true
+AL,2026-05-19,Andrew Sneed,01077,Lauderdale,151,true
+AL,2026-05-19,Andrew Sneed,01079,Lawrence,647,true
+AL,2026-05-19,Andrew Sneed,01083,Limestone,1824,true
+AL,2026-05-19,Andrew Sneed,01089,Madison,14548,true
+AL,2026-05-19,Andrew Sneed,01103,Morgan,1753,true
+AL,2026-06-16,Candice Dollar Duvieilh,01071,Jackson,108,true
+AL,2026-06-16,Candice Dollar Duvieilh,01077,Lauderdale,34,true
+AL,2026-06-16,Candice Dollar Duvieilh,01079,Lawrence,53,true
+AL,2026-06-16,Candice Dollar Duvieilh,01083,Limestone,605,true
+AL,2026-06-16,Candice Dollar Duvieilh,01089,Madison,3574,true
+AL,2026-06-16,Candice Dollar Duvieilh,01103,Morgan,233,true
+AL,2026-06-16,Andrew Sneed,01071,Jackson,302,true
+AL,2026-06-16,Andrew Sneed,01077,Lauderdale,85,true
+AL,2026-06-16,Andrew Sneed,01079,Lawrence,450,true
+AL,2026-06-16,Andrew Sneed,01083,Limestone,1563,true
+AL,2026-06-16,Andrew Sneed,01089,Madison,12617,true
+AL,2026-06-16,Andrew Sneed,01103,Morgan,1671,true

@@ -1,0 +1,962 @@
+[
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc1.pdf",
+  "out": "02GENR_sovc1.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc2.pdf",
+  "out": "02GENR_sovc2.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc3.pdf",
+  "out": "02GENR_sovc3.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc4.pdf",
+  "out": "02GENR_sovc4.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc5.pdf",
+  "out": "02GENR_sovc5.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc6.pdf",
+  "out": "02GENR_sovc6.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc7.pdf",
+  "out": "02GENR_sovc7.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc8.pdf",
+  "out": "02GENR_sovc8.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc9.pdf",
+  "out": "02GENR_sovc9.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc10.pdf",
+  "out": "02GENR_sovc10.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc11.pdf",
+  "out": "02GENR_sovc11.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc12.pdf",
+  "out": "02GENR_sovc12.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc13.pdf",
+  "out": "02GENR_sovc13.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc14.pdf",
+  "out": "02GENR_sovc14.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc15.pdf",
+  "out": "02GENR_sovc15.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc16.pdf",
+  "out": "02GENR_sovc16.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc17.pdf",
+  "out": "02GENR_sovc17.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc18.pdf",
+  "out": "02GENR_sovc18.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc19.pdf",
+  "out": "02GENR_sovc19.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc20.pdf",
+  "out": "02GENR_sovc20.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc21.pdf",
+  "out": "02GENR_sovc21.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc22.pdf",
+  "out": "02GENR_sovc22.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc23.pdf",
+  "out": "02GENR_sovc23.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc24.pdf",
+  "out": "02GENR_sovc24.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc25.pdf",
+  "out": "02GENR_sovc25.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc26.pdf",
+  "out": "02GENR_sovc26.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc27.pdf",
+  "out": "02GENR_sovc27.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc28.pdf",
+  "out": "02GENR_sovc28.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc29.pdf",
+  "out": "02GENR_sovc29.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc30.pdf",
+  "out": "02GENR_sovc30.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc31.pdf",
+  "out": "02GENR_sovc31.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc32.pdf",
+  "out": "02GENR_sovc32.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc33.pdf",
+  "out": "02GENR_sovc33.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc34.pdf",
+  "out": "02GENR_sovc34.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc35.pdf",
+  "out": "02GENR_sovc35.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc36.pdf",
+  "out": "02GENR_sovc36.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc37.pdf",
+  "out": "02GENR_sovc37.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc38.pdf",
+  "out": "02GENR_sovc38.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc39.pdf",
+  "out": "02GENR_sovc39.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/Core/Archive/02GENR/data/sovc40.pdf",
+  "out": "02GENR_sovc40.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd1.pdf",
+  "out": "04GENR_hd1.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd2.pdf",
+  "out": "04GENR_hd2.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd3.pdf",
+  "out": "04GENR_hd3.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd4.pdf",
+  "out": "04GENR_hd4.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd5.pdf",
+  "out": "04GENR_hd5.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd6.pdf",
+  "out": "04GENR_hd6.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd7.pdf",
+  "out": "04GENR_hd7.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd8.pdf",
+  "out": "04GENR_hd8.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd9.pdf",
+  "out": "04GENR_hd9.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd10.pdf",
+  "out": "04GENR_hd10.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd11.pdf",
+  "out": "04GENR_hd11.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd12.pdf",
+  "out": "04GENR_hd12.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd13.pdf",
+  "out": "04GENR_hd13.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd14.pdf",
+  "out": "04GENR_hd14.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd15.pdf",
+  "out": "04GENR_hd15.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd16.pdf",
+  "out": "04GENR_hd16.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd17.pdf",
+  "out": "04GENR_hd17.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd18.pdf",
+  "out": "04GENR_hd18.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd19.pdf",
+  "out": "04GENR_hd19.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd20.pdf",
+  "out": "04GENR_hd20.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd21.pdf",
+  "out": "04GENR_hd21.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd22.pdf",
+  "out": "04GENR_hd22.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd23.pdf",
+  "out": "04GENR_hd23.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd24.pdf",
+  "out": "04GENR_hd24.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd25.pdf",
+  "out": "04GENR_hd25.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd26.pdf",
+  "out": "04GENR_hd26.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd27.pdf",
+  "out": "04GENR_hd27.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd28.pdf",
+  "out": "04GENR_hd28.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd29.pdf",
+  "out": "04GENR_hd29.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd30.pdf",
+  "out": "04GENR_hd30.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd31.pdf",
+  "out": "04GENR_hd31.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd32.pdf",
+  "out": "04GENR_hd32.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd33.pdf",
+  "out": "04GENR_hd33.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd34.pdf",
+  "out": "04GENR_hd34.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd35.pdf",
+  "out": "04GENR_hd35.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd36.pdf",
+  "out": "04GENR_hd36.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd37.pdf",
+  "out": "04GENR_hd37.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd38.pdf",
+  "out": "04GENR_hd38.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd39.pdf",
+  "out": "04GENR_hd39.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/04GENR/data/sovc/hd40.pdf",
+  "out": "04GENR_hd40.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd1.pdf",
+  "out": "06GENR_hd1.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd2.pdf",
+  "out": "06GENR_hd2.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd3.pdf",
+  "out": "06GENR_hd3.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd4.pdf",
+  "out": "06GENR_hd4.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd5.pdf",
+  "out": "06GENR_hd5.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd6.pdf",
+  "out": "06GENR_hd6.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd7.pdf",
+  "out": "06GENR_hd7.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd8.pdf",
+  "out": "06GENR_hd8.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd9.pdf",
+  "out": "06GENR_hd9.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd10.pdf",
+  "out": "06GENR_hd10.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd11.pdf",
+  "out": "06GENR_hd11.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd12.pdf",
+  "out": "06GENR_hd12.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd13.pdf",
+  "out": "06GENR_hd13.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd14.pdf",
+  "out": "06GENR_hd14.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd15.pdf",
+  "out": "06GENR_hd15.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd16.pdf",
+  "out": "06GENR_hd16.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd17.pdf",
+  "out": "06GENR_hd17.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd18.pdf",
+  "out": "06GENR_hd18.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd19.pdf",
+  "out": "06GENR_hd19.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd20.pdf",
+  "out": "06GENR_hd20.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd21.pdf",
+  "out": "06GENR_hd21.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd22.pdf",
+  "out": "06GENR_hd22.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd23.pdf",
+  "out": "06GENR_hd23.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd24.pdf",
+  "out": "06GENR_hd24.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd25.pdf",
+  "out": "06GENR_hd25.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd26.pdf",
+  "out": "06GENR_hd26.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd27.pdf",
+  "out": "06GENR_hd27.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd28.pdf",
+  "out": "06GENR_hd28.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd29.pdf",
+  "out": "06GENR_hd29.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd30.pdf",
+  "out": "06GENR_hd30.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd31.pdf",
+  "out": "06GENR_hd31.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd32.pdf",
+  "out": "06GENR_hd32.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd33.pdf",
+  "out": "06GENR_hd33.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd34.pdf",
+  "out": "06GENR_hd34.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd35.pdf",
+  "out": "06GENR_hd35.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd36.pdf",
+  "out": "06GENR_hd36.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd37.pdf",
+  "out": "06GENR_hd37.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd38.pdf",
+  "out": "06GENR_hd38.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd39.pdf",
+  "out": "06GENR_hd39.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/06GENR/data/sovc/hd40.pdf",
+  "out": "06GENR_hd40.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd1.pdf",
+  "out": "08GENR_hd1.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd2.pdf",
+  "out": "08GENR_hd2.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd3.pdf",
+  "out": "08GENR_hd3.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd4.pdf",
+  "out": "08GENR_hd4.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd5.pdf",
+  "out": "08GENR_hd5.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd6.pdf",
+  "out": "08GENR_hd6.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd7.pdf",
+  "out": "08GENR_hd7.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd8.pdf",
+  "out": "08GENR_hd8.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd9.pdf",
+  "out": "08GENR_hd9.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd10.pdf",
+  "out": "08GENR_hd10.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd11.pdf",
+  "out": "08GENR_hd11.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd12.pdf",
+  "out": "08GENR_hd12.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd13.pdf",
+  "out": "08GENR_hd13.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd14.pdf",
+  "out": "08GENR_hd14.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd15.pdf",
+  "out": "08GENR_hd15.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd16.pdf",
+  "out": "08GENR_hd16.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd17.pdf",
+  "out": "08GENR_hd17.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd18.pdf",
+  "out": "08GENR_hd18.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd19.pdf",
+  "out": "08GENR_hd19.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd20.pdf",
+  "out": "08GENR_hd20.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd21.pdf",
+  "out": "08GENR_hd21.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd22.pdf",
+  "out": "08GENR_hd22.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd23.pdf",
+  "out": "08GENR_hd23.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd24.pdf",
+  "out": "08GENR_hd24.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd25.pdf",
+  "out": "08GENR_hd25.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd26.pdf",
+  "out": "08GENR_hd26.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd27.pdf",
+  "out": "08GENR_hd27.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd28.pdf",
+  "out": "08GENR_hd28.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd29.pdf",
+  "out": "08GENR_hd29.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd30.pdf",
+  "out": "08GENR_hd30.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd31.pdf",
+  "out": "08GENR_hd31.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd32.pdf",
+  "out": "08GENR_hd32.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd33.pdf",
+  "out": "08GENR_hd33.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd34.pdf",
+  "out": "08GENR_hd34.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd35.pdf",
+  "out": "08GENR_hd35.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd36.pdf",
+  "out": "08GENR_hd36.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd37.pdf",
+  "out": "08GENR_hd37.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd38.pdf",
+  "out": "08GENR_hd38.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd39.pdf",
+  "out": "08GENR_hd39.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/08GENR/data/sovc/hd40.pdf",
+  "out": "08GENR_hd40.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd1.pdf",
+  "out": "10GENR_sovc_hd1.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd1.pdf",
+  "out": "10GENR_sovcOF_hd1.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd2.pdf",
+  "out": "10GENR_sovc_hd2.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd2.pdf",
+  "out": "10GENR_sovcOF_hd2.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd3.pdf",
+  "out": "10GENR_sovc_hd3.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd3.pdf",
+  "out": "10GENR_sovcOF_hd3.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd4.pdf",
+  "out": "10GENR_sovc_hd4.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd4.pdf",
+  "out": "10GENR_sovcOF_hd4.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd5.pdf",
+  "out": "10GENR_sovc_hd5.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd5.pdf",
+  "out": "10GENR_sovcOF_hd5.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd6.pdf",
+  "out": "10GENR_sovc_hd6.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd6.pdf",
+  "out": "10GENR_sovcOF_hd6.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd7.pdf",
+  "out": "10GENR_sovc_hd7.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd7.pdf",
+  "out": "10GENR_sovcOF_hd7.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd8.pdf",
+  "out": "10GENR_sovc_hd8.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd8.pdf",
+  "out": "10GENR_sovcOF_hd8.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd9.pdf",
+  "out": "10GENR_sovc_hd9.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd9.pdf",
+  "out": "10GENR_sovcOF_hd9.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd10.pdf",
+  "out": "10GENR_sovc_hd10.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd10.pdf",
+  "out": "10GENR_sovcOF_hd10.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd11.pdf",
+  "out": "10GENR_sovc_hd11.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd11.pdf",
+  "out": "10GENR_sovcOF_hd11.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd12.pdf",
+  "out": "10GENR_sovc_hd12.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd12.pdf",
+  "out": "10GENR_sovcOF_hd12.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd13.pdf",
+  "out": "10GENR_sovc_hd13.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd13.pdf",
+  "out": "10GENR_sovcOF_hd13.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd14.pdf",
+  "out": "10GENR_sovc_hd14.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd14.pdf",
+  "out": "10GENR_sovcOF_hd14.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd15.pdf",
+  "out": "10GENR_sovc_hd15.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd15.pdf",
+  "out": "10GENR_sovcOF_hd15.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd16.pdf",
+  "out": "10GENR_sovc_hd16.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd16.pdf",
+  "out": "10GENR_sovcOF_hd16.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd17.pdf",
+  "out": "10GENR_sovc_hd17.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd17.pdf",
+  "out": "10GENR_sovcOF_hd17.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd18.pdf",
+  "out": "10GENR_sovc_hd18.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd18.pdf",
+  "out": "10GENR_sovcOF_hd18.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd19.pdf",
+  "out": "10GENR_sovc_hd19.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd19.pdf",
+  "out": "10GENR_sovcOF_hd19.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd20.pdf",
+  "out": "10GENR_sovc_hd20.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd20.pdf",
+  "out": "10GENR_sovcOF_hd20.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd21.pdf",
+  "out": "10GENR_sovc_hd21.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd21.pdf",
+  "out": "10GENR_sovcOF_hd21.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd22.pdf",
+  "out": "10GENR_sovc_hd22.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd22.pdf",
+  "out": "10GENR_sovcOF_hd22.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd23.pdf",
+  "out": "10GENR_sovc_hd23.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd23.pdf",
+  "out": "10GENR_sovcOF_hd23.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd24.pdf",
+  "out": "10GENR_sovc_hd24.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd24.pdf",
+  "out": "10GENR_sovcOF_hd24.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd25.pdf",
+  "out": "10GENR_sovc_hd25.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd25.pdf",
+  "out": "10GENR_sovcOF_hd25.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd26.pdf",
+  "out": "10GENR_sovc_hd26.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd26.pdf",
+  "out": "10GENR_sovcOF_hd26.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd27.pdf",
+  "out": "10GENR_sovc_hd27.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd27.pdf",
+  "out": "10GENR_sovcOF_hd27.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd28.pdf",
+  "out": "10GENR_sovc_hd28.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd28.pdf",
+  "out": "10GENR_sovcOF_hd28.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd29.pdf",
+  "out": "10GENR_sovc_hd29.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd29.pdf",
+  "out": "10GENR_sovcOF_hd29.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd30.pdf",
+  "out": "10GENR_sovc_hd30.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd30.pdf",
+  "out": "10GENR_sovcOF_hd30.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd31.pdf",
+  "out": "10GENR_sovc_hd31.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd31.pdf",
+  "out": "10GENR_sovcOF_hd31.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd32.pdf",
+  "out": "10GENR_sovc_hd32.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd32.pdf",
+  "out": "10GENR_sovcOF_hd32.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd33.pdf",
+  "out": "10GENR_sovc_hd33.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd33.pdf",
+  "out": "10GENR_sovcOF_hd33.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd34.pdf",
+  "out": "10GENR_sovc_hd34.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd34.pdf",
+  "out": "10GENR_sovcOF_hd34.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd35.pdf",
+  "out": "10GENR_sovc_hd35.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd35.pdf",
+  "out": "10GENR_sovcOF_hd35.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd36.pdf",
+  "out": "10GENR_sovc_hd36.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd36.pdf",
+  "out": "10GENR_sovcOF_hd36.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd37.pdf",
+  "out": "10GENR_sovc_hd37.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd37.pdf",
+  "out": "10GENR_sovcOF_hd37.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd38.pdf",
+  "out": "10GENR_sovc_hd38.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd38.pdf",
+  "out": "10GENR_sovcOF_hd38.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd39.pdf",
+  "out": "10GENR_sovc_hd39.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd39.pdf",
+  "out": "10GENR_sovcOF_hd39.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovc/hd40.pdf",
+  "out": "10GENR_sovc_hd40.pdf"
+ },
+ {
+  "url": "https://www.elections.alaska.gov/results/10GENR/data/sovcOF/hd40.pdf",
+  "out": "10GENR_sovcOF_hd40.pdf"
+ }
+]

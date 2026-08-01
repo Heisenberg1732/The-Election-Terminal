@@ -1,0 +1,624 @@
+state_abbr,office_type,district,election_type,party,election_date,is_runoff,candidate_name,candidate_party,incumbent,withdrawn,source_url
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,Nick Begich III,REP,true,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,Eddie Goldfarb,REP,false,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,Clay Strickland,REP,false,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,Eric Hafner,DEM,false,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,Yaquelin Reynoso,DEM,false,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,John Williams,DEM,false,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,John E. Foddrill Sr.,OTHER,false,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,"James C. ""Jim"" McDermott",OTHER,false,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,David R. Ambrose II,OTHER,false,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,Lady Donna Dutchess,OTHER,false,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,Bill Hill,OTHER,false,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,David Richey,OTHER,false,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,Melanie A. Salazar,OTHER,false,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+AK,HOUSE,00,PRIMARY,,2026-08-18,false,Bronco Williams,OTHER,false,false,https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District
+CT,HOUSE,01,PRIMARY,DEM,2026-08-11,false,John B. Larson,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,01,PRIMARY,DEM,2026-08-11,false,Luke Bronin,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,01,PRIMARY,DEM,2026-08-11,false,Jillian Gilchrest,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,01,PRIMARY,DEM,2026-08-11,false,Ruth Fortune,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,01,PRIMARY,REP,2026-08-11,false,Amy Chai,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,01,PRIMARY,REP,2026-08-11,false,Gavin Solomon,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,02,PRIMARY,DEM,2026-08-11,false,Joe Courtney,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,02,PRIMARY,REP,2026-08-11,false,George Austin,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,03,PRIMARY,DEM,2026-08-11,false,Rosa DeLauro,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,03,PRIMARY,REP,2026-08-11,false,Christopher Lancia,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,03,PRIMARY,REP,2026-08-11,false,Rafael Irizarry,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,04,PRIMARY,DEM,2026-08-11,false,Jim Himes,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,04,PRIMARY,REP,2026-08-11,false,Michael Goldstein,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,04,PRIMARY,REP,2026-08-11,false,Daniel Miressi,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,04,PRIMARY,REP,2026-08-11,false,Luz Bueno,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,05,PRIMARY,DEM,2026-08-11,false,Jahana Hayes,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,05,PRIMARY,REP,2026-08-11,false,Chris Shea,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,05,PRIMARY,REP,2026-08-11,false,Jonathan De Barros,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+CT,HOUSE,05,PRIMARY,REP,2026-08-11,false,Michele Botelho,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Connecticut
+DE,HOUSE,00,PRIMARY,DEM,2026-09-15,false,Sarah McBride,DEM,true,false,"https://ballotpedia.org/United_States_House_of_Representatives_election_in_Delaware,_2026"
+DE,HOUSE,00,PRIMARY,REP,2026-09-15,false,Earl Cooper,REP,false,false,https://ballotpedia.org/Earl_Cooper_(Delaware)
+DE,HOUSE,00,PRIMARY,REP,2026-09-15,false,Donyale Hall,REP,false,false,https://ballotpedia.org/Donyale_Hall
+DE,HOUSE,00,PRIMARY,REP,2026-09-15,false,Lee Murphy,REP,false,false,https://ballotpedia.org/Lee_Murphy_(Delaware)
+FL,HOUSE,01,PRIMARY,REP,2026-08-18,false,Jimmy Patronis,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,01,PRIMARY,REP,2026-08-18,false,Douglas C. Chico,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,01,PRIMARY,REP,2026-08-18,false,John Frankman,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,01,PRIMARY,DEM,2026-08-18,false,Gay Valimont,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,02,PRIMARY,REP,2026-08-18,false,Keith Gross,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,02,PRIMARY,REP,2026-08-18,false,Lee Jones,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,02,PRIMARY,REP,2026-08-18,false,Nick Lewis,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,02,PRIMARY,REP,2026-08-18,false,Luke Murphy,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,02,PRIMARY,REP,2026-08-18,false,Jim Norton,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,02,PRIMARY,REP,2026-08-18,false,Evan Power,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,02,PRIMARY,REP,2026-08-18,false,Austin Rogers,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,02,PRIMARY,REP,2026-08-18,false,Audie Rowell,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,02,PRIMARY,DEM,2026-08-18,false,Yen Bailey,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,02,PRIMARY,DEM,2026-08-18,false,Brice Barnes,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,02,PRIMARY,DEM,2026-08-18,false,Amanda Green,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,02,PRIMARY,DEM,2026-08-18,false,Nic Zateslo,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,03,PRIMARY,REP,2026-08-18,false,Kat Cammack,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,03,PRIMARY,DEM,2026-08-18,false,Troy Albers,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,03,PRIMARY,DEM,2026-08-18,false,Seth Harp,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,03,PRIMARY,DEM,2026-08-18,false,George Hubac,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,03,PRIMARY,DEM,2026-08-18,false,Tom Wells,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,04,PRIMARY,REP,2026-08-18,false,Aaron Bean,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,04,PRIMARY,DEM,2026-08-18,false,"LaShonda ""L.J."" Holloway",DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,04,PRIMARY,DEM,2026-08-18,false,Michael Kirwan,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,04,PRIMARY,DEM,2026-08-18,false,Brit Robinson,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,05,PRIMARY,REP,2026-08-18,false,John Rutherford,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,05,PRIMARY,REP,2026-08-18,false,Mark Kaye,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,05,PRIMARY,REP,2026-08-18,false,William Upham,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,05,PRIMARY,DEM,2026-08-18,false,Rachel Grage,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,05,PRIMARY,DEM,2026-08-18,false,Alex Hazen,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,05,PRIMARY,DEM,2026-08-18,false,Mark Heggestad,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,06,PRIMARY,REP,2026-08-18,false,Randy Fine,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,06,PRIMARY,REP,2026-08-18,false,Aaron Baker,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,06,PRIMARY,REP,2026-08-18,false,Dan Bilzerian,REP,false,false,https://www.villages-news.com/2026/04/13/millionaire-influencer-dan-bilzerian-enters-race-to-unseat-u-s-rep-randy-fine/
+FL,HOUSE,06,PRIMARY,REP,2026-08-18,false,Charles Gambaro,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,06,PRIMARY,REP,2026-08-18,false,Manuel Asensio,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,06,PRIMARY,DEM,2026-08-18,false,Robert Cooper,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,06,PRIMARY,DEM,2026-08-18,false,Steve Morgan,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,06,PRIMARY,DEM,2026-08-18,false,Ronnie Murchinson-Rivera,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,06,PRIMARY,DEM,2026-08-18,false,Eric Yonce,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,07,PRIMARY,REP,2026-08-18,false,Cory Mills,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,07,PRIMARY,REP,2026-08-18,false,Ryan Elijah,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,07,PRIMARY,REP,2026-08-18,false,Mike Johnson,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,07,PRIMARY,REP,2026-08-18,false,Sarah Ulrich,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,07,PRIMARY,DEM,2026-08-18,false,Bale Dalton,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,07,PRIMARY,DEM,2026-08-18,false,Alan Grayson,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,07,PRIMARY,DEM,2026-08-18,false,Marialana Kinter,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,08,PRIMARY,REP,2026-08-18,false,Mike Haridopolos,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,08,PRIMARY,DEM,2026-08-18,false,Jennifer Jenkins,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,09,PRIMARY,DEM,2026-08-18,false,Darren Soto,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,09,PRIMARY,REP,2026-08-18,false,Ben Butler,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,09,PRIMARY,REP,2026-08-18,false,Thomas Chalifoux,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,09,PRIMARY,REP,2026-08-18,false,Dan Green,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,09,PRIMARY,REP,2026-08-18,false,Jorge Martinez,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,09,PRIMARY,REP,2026-08-18,false,Marcus Carter,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,09,PRIMARY,REP,2026-08-18,false,Steve Rance,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,09,PRIMARY,REP,2026-08-18,false,Justin Story,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,10,PRIMARY,DEM,2026-08-18,false,Maxwell Frost,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,11,PRIMARY,REP,2026-08-18,false,Joe Strada,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,11,PRIMARY,REP,2026-08-18,false,Nizam Razack,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,11,PRIMARY,REP,2026-08-18,false,Carey Baker,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,11,PRIMARY,REP,2026-08-18,false,Tim Wilkins,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,11,PRIMARY,REP,2026-08-18,false,Ivette Palomo,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,11,PRIMARY,DEM,2026-08-18,false,James Pericola,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,11,PRIMARY,DEM,2026-08-18,false,Royal Webster,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,11,PRIMARY,DEM,2026-08-18,false,Dan Williams,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,12,PRIMARY,REP,2026-08-18,false,Gus Bilirakis,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,12,PRIMARY,DEM,2026-08-18,false,Darren McAuley,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,12,PRIMARY,DEM,2026-08-18,false,Kimberly Overman,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,13,PRIMARY,REP,2026-08-18,false,Anna Paulina Luna,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,13,PRIMARY,DEM,2026-08-18,false,Leela Gray,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,13,PRIMARY,DEM,2026-08-18,false,John Liccione,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,13,PRIMARY,DEM,2026-08-18,false,Timothy Brandt Robinson,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,14,PRIMARY,DEM,2026-08-18,false,Kathy Castor,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,14,PRIMARY,REP,2026-08-18,false,Mike Beltran,REP,false,false,https://floridaphoenix.com/2026/05/18/republicans-mike-beltran-kevin-steele-enter-gop-primary-in-floridas-cd-14/
+FL,HOUSE,14,PRIMARY,REP,2026-08-18,false,Kevin Steele,REP,false,false,https://floridaphoenix.com/2026/05/18/republicans-mike-beltran-kevin-steele-enter-gop-primary-in-floridas-cd-14/
+FL,HOUSE,14,PRIMARY,REP,2026-08-18,false,Michael Marcel,REP,false,false,https://floridaphoenix.com/2026/05/18/republicans-mike-beltran-kevin-steele-enter-gop-primary-in-floridas-cd-14/
+FL,HOUSE,14,PRIMARY,REP,2026-08-18,false,John Peters,REP,false,false,https://floridaphoenix.com/2026/05/18/republicans-mike-beltran-kevin-steele-enter-gop-primary-in-floridas-cd-14/
+FL,HOUSE,14,PRIMARY,REP,2026-08-18,false,"Robert ""Rocky"" Rochford",REP,false,false,https://floridaphoenix.com/2026/05/18/republicans-mike-beltran-kevin-steele-enter-gop-primary-in-floridas-cd-14/
+FL,HOUSE,14,PRIMARY,REP,2026-08-18,false,Gavriel Soriano,REP,false,false,https://floridaphoenix.com/2026/05/18/republicans-mike-beltran-kevin-steele-enter-gop-primary-in-floridas-cd-14/
+FL,HOUSE,14,PRIMARY,REP,2026-08-18,false,Ergin Tek,REP,false,false,https://floridaphoenix.com/2026/05/18/republicans-mike-beltran-kevin-steele-enter-gop-primary-in-floridas-cd-14/
+FL,HOUSE,14,PRIMARY,REP,2026-08-18,false,Bea Valenti,REP,false,false,https://floridaphoenix.com/2026/05/18/republicans-mike-beltran-kevin-steele-enter-gop-primary-in-floridas-cd-14/
+FL,HOUSE,15,PRIMARY,REP,2026-08-18,false,Laurel Lee,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,15,PRIMARY,DEM,2026-08-18,false,Chris Irizarry,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,15,PRIMARY,DEM,2026-08-18,false,Robert People,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,16,PRIMARY,REP,2026-08-18,false,Sydney Gruters,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,16,PRIMARY,REP,2026-08-18,false,Edward Pope,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,16,PRIMARY,REP,2026-08-18,false,Eddie Speir,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,16,PRIMARY,DEM,2026-08-18,false,Jon Harris,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,16,PRIMARY,DEM,2026-08-18,false,Kelly Kirschner,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,16,PRIMARY,DEM,2026-08-18,false,Tamika Lyles,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,16,PRIMARY,DEM,2026-08-18,false,Glenn Pearson,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,16,PRIMARY,DEM,2026-08-18,false,Jan Schneider,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,17,PRIMARY,REP,2026-08-18,false,Greg Steube,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,17,PRIMARY,DEM,2026-08-18,false,Matthew Montavon,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,17,PRIMARY,DEM,2026-08-18,false,Allen Spence,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,18,PRIMARY,REP,2026-08-18,false,Scott Franklin,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,18,PRIMARY,DEM,2026-08-18,false,Curtis Gibson,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,19,PRIMARY,REP,2026-08-18,false,Madison Cawthorn,REP,false,false,https://www.notus.org/congress/chris-collins-congressional-bid-florida
+FL,HOUSE,19,PRIMARY,REP,2026-08-18,false,Chris Collins,REP,false,false,https://www.notus.org/congress/chris-collins-congressional-bid-florida
+FL,HOUSE,19,PRIMARY,REP,2026-08-18,false,Jim Oberweis,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,19,PRIMARY,REP,2026-08-18,false,Jim Schwartzel,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,19,PRIMARY,REP,2026-08-18,false,Catalina Lauf,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,19,PRIMARY,DEM,2026-08-18,false,Victor Arias,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,19,PRIMARY,DEM,2026-08-18,false,Robert Neeld,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,19,PRIMARY,DEM,2026-08-18,false,Howard Sapp,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,20,PRIMARY,DEM,2026-08-18,false,Luther Campbell,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,20,PRIMARY,DEM,2026-08-18,false,Sheila Cherfilus-McCormick,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,20,PRIMARY,DEM,2026-08-18,false,Dale Holness,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,20,PRIMARY,DEM,2026-08-18,false,Elijah Manley,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,20,PRIMARY,DEM,2026-08-18,false,Debbie Wasserman Schultz,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,20,PRIMARY,REP,2026-08-18,false,Sendra Dorce,REP,false,false,https://www.localcandidates.org/elections/2026-us-house-of-representatives-fl-20/republican-primary
+FL,HOUSE,20,PRIMARY,REP,2026-08-18,false,Lateresa Jones,REP,false,false,https://www.localcandidates.org/elections/2026-us-house-of-representatives-fl-20/republican-primary
+FL,HOUSE,20,PRIMARY,REP,2026-08-18,false,Rod Joseph,REP,false,false,https://www.localcandidates.org/elections/2026-us-house-of-representatives-fl-20/republican-primary
+FL,HOUSE,21,PRIMARY,REP,2026-08-18,false,Brian Mast,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,21,PRIMARY,DEM,2026-08-18,false,James Martin,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,21,PRIMARY,DEM,2026-08-18,false,Bernard Taylor,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,22,PRIMARY,DEM,2026-08-18,false,Pia Dandiya,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,22,PRIMARY,DEM,2026-08-18,false,Kaysia Earley,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,22,PRIMARY,REP,2026-08-18,false,Casey Askar,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,22,PRIMARY,REP,2026-08-18,false,David Burck,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,22,PRIMARY,REP,2026-08-18,false,Michael Carbonara,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,22,PRIMARY,REP,2026-08-18,false,Richard Evans,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,22,PRIMARY,REP,2026-08-18,false,Terri Hasdorff,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,22,PRIMARY,REP,2026-08-18,false,Belinda Keiser,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,22,PRIMARY,REP,2026-08-18,false,Michael Thompson,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,23,PRIMARY,DEM,2026-08-18,false,Victoria Doyle,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,23,PRIMARY,DEM,2026-08-18,false,Lois Frankel,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,23,PRIMARY,DEM,2026-08-18,false,Mark Piper,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,23,PRIMARY,REP,2026-08-18,false,Deborah Adeimy,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,23,PRIMARY,REP,2026-08-18,false,Paola Branda,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,24,PRIMARY,DEM,2026-08-18,false,Oliver Gilbert,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,24,PRIMARY,DEM,2026-08-18,false,Shevrin Jones,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,24,PRIMARY,DEM,2026-08-18,false,Kendrick Meek Jr.,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,24,PRIMARY,DEM,2026-08-18,false,Rudy Moise,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,24,PRIMARY,DEM,2026-08-18,false,Marshall Davis Sr.,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,24,PRIMARY,DEM,2026-08-18,false,Jean Monestime,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,24,PRIMARY,DEM,2026-08-18,false,Roderick Vereen,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,24,PRIMARY,REP,2026-08-18,false,Mayonna Te Brown,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,25,PRIMARY,DEM,2026-08-18,false,Jared Moskowitz,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,25,PRIMARY,DEM,2026-08-18,false,Oliver Larkin,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,25,PRIMARY,REP,2026-08-18,false,Dan Franzese,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,25,PRIMARY,REP,2026-08-18,false,Raven Harrison,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,25,PRIMARY,REP,2026-08-18,false,Joseph Kaufman,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,25,PRIMARY,REP,2026-08-18,false,George Moraitis,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,25,PRIMARY,REP,2026-08-18,false,Scott Singer,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,26,PRIMARY,REP,2026-08-18,false,Mario Diaz-Balart,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,26,PRIMARY,DEM,2026-08-18,false,Yurina Gil,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,26,PRIMARY,DEM,2026-08-18,false,Nicole Locklin,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,27,PRIMARY,REP,2026-08-18,false,Maria Elvira Salazar,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,27,PRIMARY,REP,2026-08-18,false,Vincent Michael Arias,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,27,PRIMARY,DEM,2026-08-18,false,Alex Fornino,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,27,PRIMARY,DEM,2026-08-18,false,Lev Parnas,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,27,PRIMARY,DEM,2026-08-18,false,Robin Peguero,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,27,PRIMARY,DEM,2026-08-18,false,Elliott Rodriguez,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,28,PRIMARY,REP,2026-08-18,false,Carlos Gimenez,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+FL,HOUSE,28,PRIMARY,DEM,2026-08-18,false,Phil Ehr,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Florida
+HI,HOUSE,01,PRIMARY,DEM,2026-08-08,false,Ed Case,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii
+HI,HOUSE,01,PRIMARY,DEM,2026-08-08,false,Jarrett Keohokalole,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii
+HI,HOUSE,01,PRIMARY,DEM,2026-08-08,false,Jennifer Booker,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii
+HI,HOUSE,01,PRIMARY,DEM,2026-08-08,false,Ben Fatula,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii
+HI,HOUSE,01,PRIMARY,DEM,2026-08-08,false,Nicholas Kiswanto,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii
+HI,HOUSE,01,PRIMARY,REP,2026-08-08,false,Adriel Lam,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii
+HI,HOUSE,02,PRIMARY,DEM,2026-08-08,false,Jill Tokuda,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii
+HI,HOUSE,02,PRIMARY,DEM,2026-08-08,false,Kirill Basin,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii
+HI,HOUSE,02,PRIMARY,DEM,2026-08-08,false,Greg Guithues,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii
+HI,HOUSE,02,PRIMARY,DEM,2026-08-08,false,Steven King,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii
+HI,HOUSE,02,PRIMARY,REP,2026-08-08,false,Brenton Awa,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Hawaii
+KS,HOUSE,01,PRIMARY,REP,2026-08-04,false,Tracey Mann,REP,true,false,https://ballotpedia.org/Tracey_Mann
+KS,HOUSE,01,PRIMARY,REP,2026-08-04,false,Craig Musser,REP,false,false,https://kansasreflector.com/2026/07/13/kansas-business-law-expert-strives-for-competitive-balance-in-u-s-house-race/
+KS,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Colin McRoberts,DEM,false,false,"https://ballotpedia.org/Kansas'_1st_Congressional_District_election,_2026_(August_4_Democratic_primary)"
+KS,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Lauren Reinhold,DEM,false,false,"https://ballotpedia.org/Kansas'_1st_Congressional_District_election,_2026_(August_4_Democratic_primary)"
+KS,HOUSE,02,PRIMARY,REP,2026-08-04,false,Derek Schmidt,REP,true,false,https://www.kmuw.org/2026-07-17/kansas-2nd-district-congress-primary-election-2026
+KS,HOUSE,02,PRIMARY,REP,2026-08-04,false,Chad Young,REP,false,false,https://www.kmuw.org/2026-07-17/kansas-2nd-district-congress-primary-election-2026
+KS,HOUSE,02,PRIMARY,DEM,2026-08-04,false,Don Coover,DEM,false,false,https://www.kmuw.org/2026-07-17/kansas-2nd-district-congress-primary-election-2026
+KS,HOUSE,03,PRIMARY,DEM,2026-08-04,false,Sharice Davids,DEM,true,false,https://johnsoncountypost.com/2026/07/14/whos-running-for-kansas-3rd-congressional-district-meet-the-candidates-291129/
+KS,HOUSE,03,PRIMARY,DEM,2026-08-04,false,Sarah Preu,DEM,false,false,https://johnsoncountypost.com/2026/07/14/whos-running-for-kansas-3rd-congressional-district-meet-the-candidates-291129/
+KS,HOUSE,03,PRIMARY,REP,2026-08-04,false,Eric Jenkins,REP,false,false,https://johnsoncountypost.com/2026/07/14/whos-running-for-kansas-3rd-congressional-district-meet-the-candidates-291129/
+KS,HOUSE,03,PRIMARY,REP,2026-08-04,false,Chase LaPorte,REP,false,false,https://johnsoncountypost.com/2026/07/14/whos-running-for-kansas-3rd-congressional-district-meet-the-candidates-291129/
+KS,HOUSE,03,PRIMARY,REP,2026-08-04,false,Blake Stanley,REP,false,false,https://ballotpedia.org/Blake_Stanley_(Kansas)
+KS,HOUSE,04,PRIMARY,REP,2026-08-04,false,Ron Estes,REP,true,false,https://www.kwch.com/2026/07/18/kansas-4th-district-democratic-primary-narrows-two-candidates/
+KS,HOUSE,04,PRIMARY,REP,2026-08-04,false,Frank McCollum,REP,false,false,https://www.kwch.com/2026/07/18/kansas-4th-district-democratic-primary-narrows-two-candidates/
+KS,HOUSE,04,PRIMARY,DEM,2026-08-04,false,Katy Tyndell,DEM,false,false,https://www.kwch.com/2026/07/18/kansas-4th-district-democratic-primary-narrows-two-candidates/
+KS,HOUSE,04,PRIMARY,DEM,2026-08-04,false,Chris Carmichael,DEM,false,false,https://www.kwch.com/2026/07/18/kansas-4th-district-democratic-primary-narrows-two-candidates/
+MA,HOUSE,01,PRIMARY,DEM,2026-09-01,false,Richard E. Neal,DEM,true,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,01,PRIMARY,DEM,2026-09-01,false,Jeromie Whalen,DEM,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,02,PRIMARY,DEM,2026-09-01,false,James P. McGovern,DEM,true,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,03,PRIMARY,DEM,2026-09-01,false,Lori Loureiro Trahan,DEM,true,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,03,PRIMARY,REP,2026-09-01,false,Gary J. Grossi,REP,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/rep-state-primary-candidates2026.htm
+MA,HOUSE,04,PRIMARY,DEM,2026-09-01,false,Jake Auchincloss,DEM,true,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,04,PRIMARY,DEM,2026-09-01,false,Jason Poulos,DEM,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,04,PRIMARY,REP,2026-09-01,false,Thomas Stalcup,REP,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/rep-state-primary-candidates2026.htm
+MA,HOUSE,05,PRIMARY,DEM,2026-09-01,false,Katherine M. Clark,DEM,true,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,05,PRIMARY,DEM,2026-09-01,false,Tarik Samman,DEM,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,05,PRIMARY,DEM,2026-09-01,false,Jonathan Paz,DEM,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,06,PRIMARY,DEM,2026-09-01,false,Bethany Andres-Beck,DEM,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,06,PRIMARY,DEM,2026-09-01,false,John A. Beccia III,DEM,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,06,PRIMARY,DEM,2026-09-01,false,Jamie Belsito,DEM,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,06,PRIMARY,DEM,2026-09-01,false,Dan Koh,DEM,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,06,PRIMARY,DEM,2026-09-01,false,Mariah L. Lancaster,DEM,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,06,PRIMARY,DEM,2026-09-01,false,Tram T. Nguyen,DEM,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,06,PRIMARY,REP,2026-09-01,false,Micah Quinney Jones,REP,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/rep-state-primary-candidates2026.htm
+MA,HOUSE,07,PRIMARY,DEM,2026-09-01,false,Ayanna S. Pressley,DEM,true,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,08,PRIMARY,DEM,2026-09-01,false,Stephen F. Lynch,DEM,true,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,08,PRIMARY,DEM,2026-09-01,false,Patrick Thomas Roath,DEM,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,08,PRIMARY,REP,2026-09-01,false,Robert Gerald Burke,REP,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/rep-state-primary-candidates2026.htm
+MA,HOUSE,09,PRIMARY,DEM,2026-09-01,false,Bill Keating,DEM,true,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,09,PRIMARY,DEM,2026-09-01,false,Craig Swallow,DEM,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm
+MA,HOUSE,09,PRIMARY,REP,2026-09-01,false,R. Tyler MacAllister,REP,false,false,https://www.sec.state.ma.us/divisions/elections/research-and-statistics/rep-state-primary-candidates2026.htm
+MI,HOUSE,01,PRIMARY,REP,2026-08-04,false,Jack Bergman,REP,true,false,https://politics1.com/mi.htm
+MI,HOUSE,01,PRIMARY,REP,2026-08-04,false,Matthew DenOtter,REP,false,false,https://politics1.com/mi.htm
+MI,HOUSE,01,PRIMARY,REP,2026-08-04,false,Justin Michal,REP,false,false,https://politics1.com/mi.htm
+MI,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Callie Barr,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Kyle Blomquist,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Wayne Stiles,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,02,PRIMARY,REP,2026-08-04,false,John Moolenaar,REP,true,false,https://politics1.com/mi.htm
+MI,HOUSE,02,PRIMARY,DEM,2026-08-04,false,Ben Ambrose,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,02,PRIMARY,DEM,2026-08-04,false,Jamie Hill,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,02,PRIMARY,DEM,2026-08-04,false,Clyde Welford,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,03,PRIMARY,DEM,2026-08-04,false,Hillary Scholten,DEM,true,false,https://michiganadvance.com/voter-guides/contests/3rd-district-representative-in-congress/
+MI,HOUSE,03,PRIMARY,REP,2026-08-04,false,Ryan Cushman,REP,false,false,https://michiganadvance.com/voter-guides/contests/3rd-district-representative-in-congress/
+MI,HOUSE,03,PRIMARY,REP,2026-08-04,false,Terri DeBoer,REP,false,false,https://michiganadvance.com/voter-guides/contests/3rd-district-representative-in-congress/
+MI,HOUSE,04,PRIMARY,REP,2026-08-04,false,Bill Huizenga,REP,true,false,https://politics1.com/mi.htm
+MI,HOUSE,04,PRIMARY,REP,2026-08-04,false,Phil Tanis,REP,false,false,https://politics1.com/mi.htm
+MI,HOUSE,04,PRIMARY,DEM,2026-08-04,false,Diop Harris,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,04,PRIMARY,DEM,2026-08-04,false,Sean McCann,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,05,PRIMARY,REP,2026-08-04,false,Tim Walberg,REP,true,false,https://politics1.com/mi.htm
+MI,HOUSE,05,PRIMARY,DEM,2026-08-04,false,Christian Vukasovich,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,06,PRIMARY,DEM,2026-08-04,false,Debbie Dingell,DEM,true,false,https://politics1.com/mi.htm
+MI,HOUSE,06,PRIMARY,REP,2026-08-04,false,Heather Smiley,REP,false,false,https://politics1.com/mi.htm
+MI,HOUSE,07,PRIMARY,REP,2026-08-04,false,Tom Barrett,REP,true,false,https://politics1.com/mi.htm
+MI,HOUSE,07,PRIMARY,DEM,2026-08-04,false,Bridget Brink,DEM,false,false,https://www.cbsnews.com/detroit/news/bridget-brink-declares-candidacy-for-michigans-7th-congressional-district/
+MI,HOUSE,07,PRIMARY,DEM,2026-08-04,false,William Lawrence,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,07,PRIMARY,DEM,2026-08-04,false,Matt Maasdam,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,08,PRIMARY,DEM,2026-08-04,false,Kristen McDonald Rivet,DEM,true,false,https://politics1.com/mi.htm
+MI,HOUSE,08,PRIMARY,REP,2026-08-04,false,Amir Hassan,REP,false,false,https://politics1.com/mi.htm
+MI,HOUSE,08,PRIMARY,REP,2026-08-04,false,Al Lemmo,REP,false,false,https://politics1.com/mi.htm
+MI,HOUSE,08,PRIMARY,REP,2026-08-04,false,Tom Smith,REP,false,false,https://politics1.com/mi.htm
+MI,HOUSE,09,PRIMARY,REP,2026-08-04,false,Lisa McClain,REP,true,false,https://politics1.com/mi.htm
+MI,HOUSE,09,PRIMARY,DEM,2026-08-04,false,Ray Pooley,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,10,PRIMARY,REP,2026-08-04,false,Michael Bouchard,REP,false,false,https://news.ballotpedia.org/2026/06/16/four-republicans-running-to-succeed-u-s-rep-john-james-r-in-michigans-10th-congressional-district/
+MI,HOUSE,10,PRIMARY,REP,2026-08-04,false,Steffan Demetropoulos,REP,false,false,https://news.ballotpedia.org/2026/06/16/four-republicans-running-to-succeed-u-s-rep-john-james-r-in-michigans-10th-congressional-district/
+MI,HOUSE,10,PRIMARY,REP,2026-08-04,false,Justin Kirk,REP,false,false,https://news.ballotpedia.org/2026/06/16/four-republicans-running-to-succeed-u-s-rep-john-james-r-in-michigans-10th-congressional-district/
+MI,HOUSE,10,PRIMARY,REP,2026-08-04,false,Robert Lulgjuraj,REP,false,false,https://news.ballotpedia.org/2026/06/16/four-republicans-running-to-succeed-u-s-rep-john-james-r-in-michigans-10th-congressional-district/
+MI,HOUSE,10,PRIMARY,DEM,2026-08-04,false,Eric Chung,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,10,PRIMARY,DEM,2026-08-04,false,Tim Greimel,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,10,PRIMARY,DEM,2026-08-04,false,Christina Hines,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,11,PRIMARY,DEM,2026-08-04,false,Aisha Farooqi,DEM,false,false,https://www.cbsnews.com/amp/detroit/news/jeremy-moss-democrat-2026-michigan-congressional-race
+MI,HOUSE,11,PRIMARY,DEM,2026-08-04,false,Jeremy Moss,DEM,false,false,https://www.cbsnews.com/amp/detroit/news/jeremy-moss-democrat-2026-michigan-congressional-race
+MI,HOUSE,11,PRIMARY,DEM,2026-08-04,false,John Paul Torres,DEM,false,false,https://www.cbsnews.com/amp/detroit/news/jeremy-moss-democrat-2026-michigan-congressional-race
+MI,HOUSE,11,PRIMARY,REP,2026-08-04,false,Ethan Baker,REP,false,false,https://www.cbsnews.com/amp/detroit/news/jeremy-moss-democrat-2026-michigan-congressional-race
+MI,HOUSE,12,PRIMARY,DEM,2026-08-04,false,Rashida Tlaib,DEM,true,false,https://politics1.com/mi.htm
+MI,HOUSE,12,PRIMARY,DEM,2026-08-04,false,Shanelle Jackson,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,12,PRIMARY,DEM,2026-08-04,false,Byron Nolen,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,12,PRIMARY,REP,2026-08-04,false,James Hooper,REP,false,false,https://politics1.com/mi.htm
+MI,HOUSE,13,PRIMARY,DEM,2026-08-04,false,Shri Thanedar,DEM,true,false,https://politics1.com/mi.htm
+MI,HOUSE,13,PRIMARY,DEM,2026-08-04,false,Donavan McKinney,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,13,PRIMARY,DEM,2026-08-04,false,Mary Waters,DEM,false,false,https://politics1.com/mi.htm
+MI,HOUSE,13,PRIMARY,REP,2026-08-04,false,Taras Nykoriak,REP,false,false,https://politics1.com/mi.htm
+MN,HOUSE,01,PRIMARY,REP,2026-08-11,false,Brad Finstad,REP,true,false,https://ballotpedia.org/Brad_Finstad
+MN,HOUSE,01,PRIMARY,DEM,2026-08-11,false,Jake Johnson,DEM,false,false,https://ballotpedia.org/Jake_Johnson_(Minnesota)
+MN,HOUSE,02,PRIMARY,DEM,2026-08-11,false,Kaela Berg,DEM,false,false,https://news.ballotpedia.org/2026/06/30/six-candidates-are-running-in-the-democratic-primary-to-succeed-rep-angie-craig-in-representing-minnesotas-2nd-congressional-district/
+MN,HOUSE,02,PRIMARY,DEM,2026-08-11,false,Matt Klein,DEM,false,false,https://news.ballotpedia.org/2026/06/30/six-candidates-are-running-in-the-democratic-primary-to-succeed-rep-angie-craig-in-representing-minnesotas-2nd-congressional-district/
+MN,HOUSE,02,PRIMARY,DEM,2026-08-11,false,Matt Little,DEM,false,false,https://news.ballotpedia.org/2026/06/30/six-candidates-are-running-in-the-democratic-primary-to-succeed-rep-angie-craig-in-representing-minnesotas-2nd-congressional-district/
+MN,HOUSE,02,PRIMARY,DEM,2026-08-11,false,Abdisallam Abdulle,DEM,false,false,https://news.ballotpedia.org/2026/06/30/six-candidates-are-running-in-the-democratic-primary-to-succeed-rep-angie-craig-in-representing-minnesotas-2nd-congressional-district/
+MN,HOUSE,02,PRIMARY,DEM,2026-08-11,false,Hugh McTavish,DEM,false,false,https://news.ballotpedia.org/2026/06/30/six-candidates-are-running-in-the-democratic-primary-to-succeed-rep-angie-craig-in-representing-minnesotas-2nd-congressional-district/
+MN,HOUSE,02,PRIMARY,DEM,2026-08-11,false,Christopher Mosel,DEM,false,false,https://news.ballotpedia.org/2026/06/30/six-candidates-are-running-in-the-democratic-primary-to-succeed-rep-angie-craig-in-representing-minnesotas-2nd-congressional-district/
+MN,HOUSE,02,PRIMARY,REP,2026-08-11,false,Tyler Kistner,REP,false,false,"https://ballotpedia.org/Minnesota's_2nd_Congressional_District_election,_2026"
+MN,HOUSE,02,PRIMARY,REP,2026-08-11,false,Eric Pratt,REP,false,false,"https://ballotpedia.org/Minnesota's_2nd_Congressional_District_election,_2026"
+MN,HOUSE,03,PRIMARY,DEM,2026-08-11,false,Kelly Morrison,DEM,true,false,"https://ballotpedia.org/Minnesota's_3rd_Congressional_District_election,_2026_(August_11_Democratic_primary)"
+MN,HOUSE,03,PRIMARY,REP,2026-08-11,false,Tyler Bass,REP,false,false,"https://ballotpedia.org/Minnesota's_3rd_Congressional_District_election,_2026"
+MN,HOUSE,03,PRIMARY,REP,2026-08-11,false,Jeremy Westby,REP,false,false,"https://ballotpedia.org/Minnesota's_3rd_Congressional_District_election,_2026"
+MN,HOUSE,04,PRIMARY,DEM,2026-08-11,false,Betty McCollum,DEM,true,false,"https://ballotpedia.org/Minnesota's_4th_Congressional_District_election,_2026_(August_11_Democratic_primary)"
+MN,HOUSE,04,PRIMARY,DEM,2026-08-11,false,Aswar Rahman,DEM,false,false,"https://ballotpedia.org/Minnesota's_4th_Congressional_District_election,_2026_(August_11_Democratic_primary)"
+MN,HOUSE,04,PRIMARY,REP,2026-08-11,false,Paul Wikstrom,REP,false,false,"https://ballotpedia.org/Minnesota's_4th_Congressional_District_election,_2026"
+MN,HOUSE,05,PRIMARY,DEM,2026-08-11,false,Ilhan Omar,DEM,true,false,https://news.ballotpedia.org/2026/06/30/five-candidates-running-in-democratic-primary-for-minnesotas-5th-congressional-district/
+MN,HOUSE,05,PRIMARY,DEM,2026-08-11,false,Julie Le,DEM,false,false,https://news.ballotpedia.org/2026/06/30/five-candidates-running-in-democratic-primary-for-minnesotas-5th-congressional-district/
+MN,HOUSE,05,PRIMARY,DEM,2026-08-11,false,Latonya Reeves,DEM,false,false,https://news.ballotpedia.org/2026/06/30/five-candidates-running-in-democratic-primary-for-minnesotas-5th-congressional-district/
+MN,HOUSE,05,PRIMARY,REP,2026-08-11,false,Dalia al-Aqidi,REP,false,false,"https://ballotpedia.org/Minnesota's_5th_Congressional_District_election,_2026"
+MN,HOUSE,05,PRIMARY,REP,2026-08-11,false,John Nagel,REP,false,false,"https://ballotpedia.org/Minnesota's_5th_Congressional_District_election,_2026"
+MN,HOUSE,06,PRIMARY,REP,2026-08-11,false,Tom Emmer,REP,true,false,https://www.hometownsource.com/monticello_times/emmer-draws-two-gop-challengers-as-congressional-district-6-field-takes-shape/article_aed1cbb5-18ce-4c37-a75d-b99199d691f4.html
+MN,HOUSE,06,PRIMARY,REP,2026-08-11,false,Chris Corey,REP,false,false,https://www.hometownsource.com/monticello_times/emmer-draws-two-gop-challengers-as-congressional-district-6-field-takes-shape/article_aed1cbb5-18ce-4c37-a75d-b99199d691f4.html
+MN,HOUSE,06,PRIMARY,REP,2026-08-11,false,Mike Foley,REP,false,false,https://www.hometownsource.com/monticello_times/emmer-draws-two-gop-challengers-as-congressional-district-6-field-takes-shape/article_aed1cbb5-18ce-4c37-a75d-b99199d691f4.html
+MN,HOUSE,06,PRIMARY,DEM,2026-08-11,false,Doug Chapin,DEM,false,false,"https://ballotpedia.org/Minnesota's_6th_Congressional_District_election,_2026"
+MN,HOUSE,07,PRIMARY,REP,2026-08-11,false,Michelle Fischbach,REP,true,false,https://www.wctrib.com/news/local/u-s-rep-fischbach-wins-gop-endorsement-for-re-election-from-7th-district
+MN,HOUSE,07,PRIMARY,DEM,2026-08-11,false,Jared Adams,DEM,false,false,"https://ballotpedia.org/Minnesota's_7th_Congressional_District_election,_2026"
+MN,HOUSE,07,PRIMARY,DEM,2026-08-11,false,Heather Keeler,DEM,false,false,"https://ballotpedia.org/Minnesota's_7th_Congressional_District_election,_2026"
+MN,HOUSE,07,PRIMARY,DEM,2026-08-11,false,Erik Osberg,DEM,false,false,"https://ballotpedia.org/Minnesota's_7th_Congressional_District_election,_2026"
+MN,HOUSE,08,PRIMARY,REP,2026-08-11,false,Pete Stauber,REP,true,false,https://www.kaxe.org/2026-07-14/gop-republican-cd8-mn-2026-primary-election-guide
+MN,HOUSE,08,PRIMARY,REP,2026-08-11,false,Anthony Hamilton,REP,false,false,https://www.kaxe.org/2026-07-14/gop-republican-cd8-mn-2026-primary-election-guide
+MN,HOUSE,08,PRIMARY,DEM,2026-08-11,false,Emanuel Anastos,DEM,false,false,"https://ballotpedia.org/Minnesota's_8th_Congressional_District_election,_2026"
+MN,HOUSE,08,PRIMARY,DEM,2026-08-11,false,Cyle Cramer,DEM,false,false,"https://ballotpedia.org/Minnesota's_8th_Congressional_District_election,_2026"
+MN,HOUSE,08,PRIMARY,DEM,2026-08-11,false,John-Paul McBride,DEM,false,false,"https://ballotpedia.org/Minnesota's_8th_Congressional_District_election,_2026"
+MN,HOUSE,08,PRIMARY,DEM,2026-08-11,false,Wendell Smith,DEM,false,false,"https://ballotpedia.org/Minnesota's_8th_Congressional_District_election,_2026"
+MN,HOUSE,08,PRIMARY,DEM,2026-08-11,false,Trina Swanson,DEM,false,false,"https://ballotpedia.org/Minnesota's_8th_Congressional_District_election,_2026"
+MO,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Wesley Bell,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_1
+MO,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Cori Bush,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_1
+MO,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Carl Harris,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_1
+MO,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Carl E. Henderson,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_1
+MO,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Alissa Murphy,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_1
+MO,HOUSE,01,PRIMARY,REP,2026-08-04,false,Paul Berry,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_1
+MO,HOUSE,01,PRIMARY,REP,2026-08-04,false,Andrew Jones,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_1
+MO,HOUSE,02,PRIMARY,REP,2026-08-04,false,Ann Wagner,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_2
+MO,HOUSE,02,PRIMARY,REP,2026-08-04,false,Elizabeth Sparks-Holmes,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_2
+MO,HOUSE,02,PRIMARY,REP,2026-08-04,false,Peter Pfeifer,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_2
+MO,HOUSE,02,PRIMARY,REP,2026-08-04,false,Ryan Sheridan,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_2
+MO,HOUSE,02,PRIMARY,REP,2026-08-04,false,Brandon Wilkinson,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_2
+MO,HOUSE,02,PRIMARY,DEM,2026-08-04,false,Tim Bilash,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_2
+MO,HOUSE,02,PRIMARY,DEM,2026-08-04,false,Nick Vivio,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_2
+MO,HOUSE,02,PRIMARY,DEM,2026-08-04,false,Joan VonDras,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_2
+MO,HOUSE,02,PRIMARY,DEM,2026-08-04,false,Fred Wellman,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_2
+MO,HOUSE,03,PRIMARY,REP,2026-08-04,false,Bob Onder,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_3
+MO,HOUSE,03,PRIMARY,REP,2026-08-04,false,John G. Fraser,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_3
+MO,HOUSE,03,PRIMARY,DEM,2026-08-04,false,Bethany Mann,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_3
+MO,HOUSE,03,PRIMARY,DEM,2026-08-04,false,Tommy Holstein,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_3
+MO,HOUSE,04,PRIMARY,REP,2026-08-04,false,Mark Alford,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_4
+MO,HOUSE,04,PRIMARY,REP,2026-08-04,false,Heather Shelton,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_4
+MO,HOUSE,04,PRIMARY,REP,2026-08-04,false,Scott Vera,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_4
+MO,HOUSE,04,PRIMARY,DEM,2026-08-04,false,Jeanette Cass,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_4
+MO,HOUSE,04,PRIMARY,DEM,2026-08-04,false,Hartzell Gray,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_4
+MO,HOUSE,04,PRIMARY,DEM,2026-08-04,false,Jordan Herrera,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_4
+MO,HOUSE,04,PRIMARY,DEM,2026-08-04,false,Randy Miller,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_4
+MO,HOUSE,04,PRIMARY,DEM,2026-08-04,false,Danny Province,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_4
+MO,HOUSE,04,PRIMARY,DEM,2026-08-04,false,G Rick,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_4
+MO,HOUSE,04,PRIMARY,DEM,2026-08-04,false,Ashleigh Rogers,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_4
+MO,HOUSE,04,PRIMARY,DEM,2026-08-04,false,Wayne Russell,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_4
+MO,HOUSE,05,PRIMARY,DEM,2026-08-04,false,Emanuel Cleaver,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_5
+MO,HOUSE,05,PRIMARY,REP,2026-08-04,false,Rick Brattin,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_5
+MO,HOUSE,05,PRIMARY,REP,2026-08-04,false,Taylor Burks,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_5
+MO,HOUSE,05,PRIMARY,REP,2026-08-04,false,Micah Beebe,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_5
+MO,HOUSE,05,PRIMARY,REP,2026-08-04,false,Brett Hueffmeier,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_5
+MO,HOUSE,05,PRIMARY,REP,2026-08-04,false,Brad Patty,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_5
+MO,HOUSE,05,PRIMARY,REP,2026-08-04,false,Berton A. Knox,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_5
+MO,HOUSE,06,PRIMARY,REP,2026-08-04,false,James Ingram,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_6
+MO,HOUSE,06,PRIMARY,REP,2026-08-04,false,Cody J. Oshel,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_6
+MO,HOUSE,06,PRIMARY,REP,2026-08-04,false,Nathanael Schultz,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_6
+MO,HOUSE,06,PRIMARY,REP,2026-08-04,false,Chris Stigall,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_6
+MO,HOUSE,06,PRIMARY,REP,2026-08-04,false,Nathan Willett,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_6
+MO,HOUSE,06,PRIMARY,DEM,2026-08-04,false,Matt Levine,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_6
+MO,HOUSE,06,PRIMARY,DEM,2026-08-04,false,Scot Pondelick,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_6
+MO,HOUSE,06,PRIMARY,DEM,2026-08-04,false,Josh Smead,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_6
+MO,HOUSE,07,PRIMARY,REP,2026-08-04,false,Eric Burlison,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_7
+MO,HOUSE,07,PRIMARY,REP,2026-08-04,false,John Casey,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_7
+MO,HOUSE,07,PRIMARY,REP,2026-08-04,false,Grayson Hunt,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_7
+MO,HOUSE,07,PRIMARY,DEM,2026-08-04,false,Missi Hesketh,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_7
+MO,HOUSE,08,PRIMARY,REP,2026-08-04,false,Jason Smith,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_8
+MO,HOUSE,08,PRIMARY,REP,2026-08-04,false,Gordon Heslop,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_8
+MO,HOUSE,08,PRIMARY,DEM,2026-08-04,false,Frank Barnitz,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_8
+MO,HOUSE,08,PRIMARY,DEM,2026-08-04,false,Clayton Harbison,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_8
+MO,HOUSE,08,PRIMARY,DEM,2026-08-04,false,Christopher Reichard,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Missouri#District_8
+NH,HOUSE,01,PRIMARY,DEM,2026-09-08,false,Carleigh Beriont,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1
+NH,HOUSE,01,PRIMARY,DEM,2026-09-08,false,Sarah Chadzynski,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1
+NH,HOUSE,01,PRIMARY,DEM,2026-09-08,false,Bill Conlin,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1
+NH,HOUSE,01,PRIMARY,DEM,2026-09-08,false,Matthew Emerson,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1
+NH,HOUSE,01,PRIMARY,DEM,2026-09-08,false,Heath Howard,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1
+NH,HOUSE,01,PRIMARY,DEM,2026-09-08,false,Stefany Shaheen,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1
+NH,HOUSE,01,PRIMARY,DEM,2026-09-08,false,Sarah Bella Spinosa,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1
+NH,HOUSE,01,PRIMARY,DEM,2026-09-08,false,Maura Sullivan,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1
+NH,HOUSE,01,PRIMARY,DEM,2026-09-08,false,Christian Urrutia,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1
+NH,HOUSE,01,PRIMARY,REP,2026-09-08,false,Lindsey Anderson,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1
+NH,HOUSE,01,PRIMARY,REP,2026-09-08,false,Brian Cole,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1
+NH,HOUSE,01,PRIMARY,REP,2026-09-08,false,Anthony DiLorenzo,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1
+NH,HOUSE,01,PRIMARY,REP,2026-09-08,false,Hollie Noveletsky,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_1
+NH,HOUSE,02,PRIMARY,DEM,2026-09-08,false,Maggie Goodlander,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_2
+NH,HOUSE,02,PRIMARY,DEM,2026-09-08,false,Paige Beauchemin,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_2
+NH,HOUSE,02,PRIMARY,REP,2026-09-08,false,Lily Tang Williams,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_2
+NH,HOUSE,02,PRIMARY,REP,2026-09-08,false,Michael A. Callis,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_2
+NH,HOUSE,02,PRIMARY,REP,2026-09-08,false,Dan Nicholson,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_2
+NH,HOUSE,02,PRIMARY,REP,2026-09-08,false,Victor Orlando,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_New_Hampshire#District_2
+RI,HOUSE,01,PRIMARY,DEM,2026-09-08,false,Gabe Amo,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Rhode_Island#District_1
+RI,HOUSE,01,PRIMARY,REP,2026-09-08,false,Kellie Keenan,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Rhode_Island#District_1
+RI,HOUSE,02,PRIMARY,DEM,2026-09-08,false,Seth Magaziner,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Rhode_Island#District_2
+RI,HOUSE,02,PRIMARY,REP,2026-09-08,false,Victor Mellor,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Rhode_Island#District_2
+RI,HOUSE,02,PRIMARY,REP,2026-09-08,false,Stephen Skoly,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Rhode_Island#District_2
+TN,HOUSE,01,PRIMARY,REP,2026-08-06,false,Diana Harshbarger,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_1
+TN,HOUSE,01,PRIMARY,DEM,2026-08-06,false,Kristi Burke,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_1
+TN,HOUSE,01,PRIMARY,DEM,2026-08-06,false,Herman Garcia,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_1
+TN,HOUSE,01,PRIMARY,DEM,2026-08-06,false,David Kerr,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_1
+TN,HOUSE,02,PRIMARY,REP,2026-08-06,false,Tim Burchett,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_2
+TN,HOUSE,02,PRIMARY,DEM,2026-08-06,false,Michaela Barnett,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_2
+TN,HOUSE,03,PRIMARY,REP,2026-08-06,false,Chuck Fleischmann,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_3
+TN,HOUSE,03,PRIMARY,DEM,2026-08-06,false,Anna Golladay,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_3
+TN,HOUSE,03,PRIMARY,DEM,2026-08-06,false,Bryan Martin,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_3
+TN,HOUSE,04,PRIMARY,REP,2026-08-06,false,Scott DesJarlais,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_4
+TN,HOUSE,04,PRIMARY,REP,2026-08-06,false,Tom Davis,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_4
+TN,HOUSE,04,PRIMARY,REP,2026-08-06,false,Joshua James,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_4
+TN,HOUSE,04,PRIMARY,REP,2026-08-06,false,"Harold ""Rocky"" Jones",REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_4
+TN,HOUSE,04,PRIMARY,DEM,2026-08-06,false,Victoria Broderick,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_4
+TN,HOUSE,04,PRIMARY,DEM,2026-08-06,false,Mike Cortese,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_4
+TN,HOUSE,04,PRIMARY,DEM,2026-08-06,false,Cliff Huffman,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_4
+TN,HOUSE,04,PRIMARY,DEM,2026-08-06,false,Tim Lanier,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_4
+TN,HOUSE,04,PRIMARY,DEM,2026-08-06,false,Joyce E. Neal,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_4
+TN,HOUSE,05,PRIMARY,REP,2026-08-06,false,Andy Ogles,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_5
+TN,HOUSE,05,PRIMARY,REP,2026-08-06,false,Charlie Hatcher,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_5
+TN,HOUSE,05,PRIMARY,DEM,2026-08-06,false,Chaz Molder,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_5
+TN,HOUSE,05,PRIMARY,DEM,2026-08-06,false,Yolanda Cooper-Sutton,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_5
+TN,HOUSE,05,PRIMARY,DEM,2026-08-06,false,DeVante R. Hill,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_5
+TN,HOUSE,05,PRIMARY,DEM,2026-08-06,false,Rachel Hurley,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_5
+TN,HOUSE,05,PRIMARY,DEM,2026-08-06,false,Carrie Ann Iacomini,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_5
+TN,HOUSE,06,PRIMARY,REP,2026-08-06,false,Johnny Garrett,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_6
+TN,HOUSE,06,PRIMARY,REP,2026-08-06,false,Jon Henry,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_6
+TN,HOUSE,06,PRIMARY,REP,2026-08-06,false,Van Hilleary,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_6
+TN,HOUSE,06,PRIMARY,DEM,2026-08-06,false,Lore Bergman,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_6
+TN,HOUSE,06,PRIMARY,DEM,2026-08-06,false,Mike Croley,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_6
+TN,HOUSE,06,PRIMARY,DEM,2026-08-06,false,Christopher Martin Finley,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_6
+TN,HOUSE,06,PRIMARY,DEM,2026-08-06,false,Miriam Leibowitz,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_6
+TN,HOUSE,06,PRIMARY,DEM,2026-08-06,false,Chaney Mosley,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_6
+TN,HOUSE,06,PRIMARY,DEM,2026-08-06,false,Megan Barry,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_6
+TN,HOUSE,07,PRIMARY,REP,2026-08-06,false,Matt Van Epps,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_7
+TN,HOUSE,07,PRIMARY,REP,2026-08-06,false,Brant Hall,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_7
+TN,HOUSE,07,PRIMARY,DEM,2026-08-06,false,Darden Copeland,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_7
+TN,HOUSE,07,PRIMARY,DEM,2026-08-06,false,Vincent B. Dixie,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_7
+TN,HOUSE,07,PRIMARY,DEM,2026-08-06,false,Saletta Holloway,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_7
+TN,HOUSE,07,PRIMARY,DEM,2026-08-06,false,Joshua Warren Sales,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_7
+TN,HOUSE,08,PRIMARY,REP,2026-08-06,false,David Kustoff,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_8
+TN,HOUSE,08,PRIMARY,DEM,2026-08-06,false,Dewey Gordon Bryan,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_8
+TN,HOUSE,08,PRIMARY,DEM,2026-08-06,false,Jordan D. Hinders,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_8
+TN,HOUSE,08,PRIMARY,DEM,2026-08-06,false,Heidi Kuhn,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_8
+TN,HOUSE,08,PRIMARY,DEM,2026-08-06,false,Leonard Perkins,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_8
+TN,HOUSE,09,PRIMARY,DEM,2026-08-06,false,M. LaTroy Alexandria-Williams,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_9
+TN,HOUSE,09,PRIMARY,DEM,2026-08-06,false,London Lamar,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_9
+TN,HOUSE,09,PRIMARY,DEM,2026-08-06,false,Justin J. Pearson,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_9
+TN,HOUSE,09,PRIMARY,DEM,2026-08-06,false,Jim Torino,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_9
+TN,HOUSE,09,PRIMARY,DEM,2026-08-06,false,Brenda Woods,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_9
+TN,HOUSE,09,PRIMARY,REP,2026-08-06,false,Charlotte Bergmann,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_9
+TN,HOUSE,09,PRIMARY,REP,2026-08-06,false,Brent Taylor,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_9
+TN,HOUSE,09,PRIMARY,REP,2026-08-06,false,Todd Warner,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_9
+TN,HOUSE,09,PRIMARY,REP,2026-08-06,false,Jeremy Thompson,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Tennessee#District_9
+VA,HOUSE,01,PRIMARY,REP,2026-08-04,false,Rob Wittman,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_1
+VA,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Salaam Bhatti,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_1
+VA,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Elizabeth Dempsey Beggs,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_1
+VA,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Tim Cywinski,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_1
+VA,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Jason Knapp,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_1
+VA,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Ericka Kopp,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_1
+VA,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Shannon Taylor,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_1
+VA,HOUSE,01,PRIMARY,DEM,2026-08-04,false,Mel Tull,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_1
+VA,HOUSE,02,PRIMARY,REP,2026-08-04,false,Jen Kiggans,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_2
+VA,HOUSE,02,PRIMARY,DEM,2026-08-04,false,Nila Devanath,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_2
+VA,HOUSE,02,PRIMARY,DEM,2026-08-04,false,Bill Fleming,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_2
+VA,HOUSE,02,PRIMARY,DEM,2026-08-04,false,Elaine Luria,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_2
+VA,HOUSE,02,PRIMARY,DEM,2026-08-04,false,Patrick Mosolf,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_2
+VA,HOUSE,03,PRIMARY,DEM,2026-08-04,false,Bobby Scott,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_3
+VA,HOUSE,03,PRIMARY,REP,2026-08-04,false,Edwin Rivera,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_3
+VA,HOUSE,04,PRIMARY,DEM,2026-08-04,false,Jennifer McClellan,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_4
+VA,HOUSE,05,PRIMARY,REP,2026-08-04,false,John McGuire,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_5
+VA,HOUSE,05,PRIMARY,REP,2026-08-04,false,Melanie Lucero,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_5
+VA,HOUSE,05,PRIMARY,DEM,2026-08-04,false,Tom Perriello,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_5
+VA,HOUSE,05,PRIMARY,DEM,2026-08-04,false,Suzanne Krzyzanowski,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_5
+VA,HOUSE,05,PRIMARY,DEM,2026-08-04,false,Robert Tracinski,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_5
+VA,HOUSE,06,PRIMARY,REP,2026-08-04,false,Ben Cline,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_6
+VA,HOUSE,06,PRIMARY,DEM,2026-08-04,false,Beth Macy,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_6
+VA,HOUSE,07,PRIMARY,DEM,2026-08-04,false,Eugene Vindman,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_7
+VA,HOUSE,07,PRIMARY,REP,2026-08-04,false,Philip Harding,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_7
+VA,HOUSE,07,PRIMARY,REP,2026-08-04,false,Doug Ollivant,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_7
+VA,HOUSE,07,PRIMARY,REP,2026-08-04,false,Ricky Smithers,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_7
+VA,HOUSE,08,PRIMARY,DEM,2026-08-04,false,Don Beyer,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_8
+VA,HOUSE,08,PRIMARY,DEM,2026-08-04,false,Lorena Thorne Bruner,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_8
+VA,HOUSE,08,PRIMARY,DEM,2026-08-04,false,Michael Duffin,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_8
+VA,HOUSE,08,PRIMARY,DEM,2026-08-04,false,Adam Dunigan,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_8
+VA,HOUSE,08,PRIMARY,DEM,2026-08-04,false,Mo Seifeldein,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_8
+VA,HOUSE,08,PRIMARY,REP,2026-08-04,false,Tony Sabio,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_8
+VA,HOUSE,09,PRIMARY,REP,2026-08-04,false,Morgan Griffith,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_9
+VA,HOUSE,09,PRIMARY,DEM,2026-08-04,false,Doug Crockett,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_9
+VA,HOUSE,09,PRIMARY,DEM,2026-08-04,false,Adam Murphy,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_9
+VA,HOUSE,09,PRIMARY,DEM,2026-08-04,false,Joy Powers,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_9
+VA,HOUSE,10,PRIMARY,DEM,2026-08-04,false,Suhas Subramanyam,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_10
+VA,HOUSE,10,PRIMARY,REP,2026-08-04,false,Dave Beckwith,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_10
+VA,HOUSE,10,PRIMARY,REP,2026-08-04,false,Julie Perry,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_10
+VA,HOUSE,10,PRIMARY,REP,2026-08-04,false,Anthony Suttles,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_10
+VA,HOUSE,11,PRIMARY,DEM,2026-08-04,false,James Walkinshaw,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_11
+VA,HOUSE,11,PRIMARY,REP,2026-08-04,false,Arthur Purves,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Virginia#District_11
+VT,HOUSE,00,PRIMARY,DEM,2026-08-11,false,Becca Balint,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Vermont
+VT,HOUSE,00,PRIMARY,REP,2026-08-11,false,Mark Coester,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Vermont
+VT,HOUSE,00,PRIMARY,REP,2026-08-11,false,Gerald Malloy,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Vermont
+WY,HOUSE,00,PRIMARY,REP,2026-08-18,false,Chuck Gray,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming
+WY,HOUSE,00,PRIMARY,REP,2026-08-18,false,Jillian Balow,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming
+WY,HOUSE,00,PRIMARY,REP,2026-08-18,false,Bo Biteman,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming
+WY,HOUSE,00,PRIMARY,REP,2026-08-18,false,Frank Chapman,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming
+WY,HOUSE,00,PRIMARY,REP,2026-08-18,false,Kevin Christensen,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming
+WY,HOUSE,00,PRIMARY,REP,2026-08-18,false,Richard Dodson,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming
+WY,HOUSE,00,PRIMARY,REP,2026-08-18,false,Steve Friess,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming
+WY,HOUSE,00,PRIMARY,REP,2026-08-18,false,David Giralt,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming
+WY,HOUSE,00,PRIMARY,REP,2026-08-18,false,Keith Goodenough,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming
+WY,HOUSE,00,PRIMARY,REP,2026-08-18,false,Reid Rasner,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming
+WY,HOUSE,00,PRIMARY,REP,2026-08-18,false,John Romero-Martinez,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming
+WY,HOUSE,00,PRIMARY,DEM,2026-08-18,false,Lisa F. Kinney,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming
+WY,HOUSE,00,PRIMARY,DEM,2026-08-18,false,Elena del Real,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_election_in_Wyoming
+WA,HOUSE,01,PRIMARY,,2026-08-04,false,Suzan DelBene,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,01,PRIMARY,,2026-08-04,false,James Etzkorn,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,01,PRIMARY,,2026-08-04,false,Hunter Gordon,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,01,PRIMARY,,2026-08-04,false,Catherine Hildebrand,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,01,PRIMARY,,2026-08-04,false,Benjamin Kincaid,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,01,PRIMARY,,2026-08-04,false,Bryce Nickel,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,01,PRIMARY,,2026-08-04,false,Mary Silva,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,02,PRIMARY,,2026-08-04,false,Rick Larsen,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,02,PRIMARY,,2026-08-04,false,Edwin H. Feller,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,02,PRIMARY,,2026-08-04,false,Devin Hermanson,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,02,PRIMARY,,2026-08-04,false,Tomas Scheel,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,03,PRIMARY,,2026-08-04,false,Marie Gluesenkamp Perez,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,03,PRIMARY,,2026-08-04,false,Antony Barran,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,03,PRIMARY,,2026-08-04,false,Austin Braswell,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,03,PRIMARY,,2026-08-04,false,John Braun,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,03,PRIMARY,,2026-08-04,false,Brent Hennrich,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,03,PRIMARY,,2026-08-04,false,Lawrence Kellogg,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,03,PRIMARY,,2026-08-04,false,John Saulie-Rohman,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,03,PRIMARY,,2026-08-04,false,Troy Rasband,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,03,PRIMARY,,2026-08-04,false,John P. Roco,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,04,PRIMARY,,2026-08-04,false,Matt Boehnke,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,04,PRIMARY,,2026-08-04,false,John Duresky,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,04,PRIMARY,,2026-08-04,false,John Hughs,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,04,PRIMARY,,2026-08-04,false,Jack Kobiesa,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,04,PRIMARY,,2026-08-04,false,Amanda McKinney,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,04,PRIMARY,,2026-08-04,false,Devin Pooré,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,04,PRIMARY,,2026-08-04,false,Zac Rossi,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,04,PRIMARY,,2026-08-04,false,Elpidia Saavedra,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,04,PRIMARY,,2026-08-04,false,Jerrod Sessler,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,04,PRIMARY,,2026-08-04,false,Favian Valencia,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,04,PRIMARY,,2026-08-04,false,Ken Vaz,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,05,PRIMARY,,2026-08-04,false,Michael Baumgartner,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,05,PRIMARY,,2026-08-04,false,Carmela Conroy,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,05,PRIMARY,,2026-08-04,false,Kevin Fagan,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,05,PRIMARY,,2026-08-04,false,Richard Freudenberg,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,05,PRIMARY,,2026-08-04,false,Matthew Hayes,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,05,PRIMARY,,2026-08-04,false,Bajun Mavalwalla,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,05,PRIMARY,,2026-08-04,false,Michael McGarr,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,05,PRIMARY,,2026-08-04,false,Nate Powell,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,05,PRIMARY,,2026-08-04,false,Kyle Usrey,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,05,PRIMARY,,2026-08-04,false,David Womack,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,05,PRIMARY,,2026-08-04,false,Andrew Bartleson,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,05,PRIMARY,,2026-08-04,false,Ann Marie Danimus,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,06,PRIMARY,,2026-08-04,false,Emily Randall,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,06,PRIMARY,,2026-08-04,false,Teresa Fox,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,06,PRIMARY,,2026-08-04,false,Leon Lawson,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,06,PRIMARY,,2026-08-04,false,Macy Jones,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,06,PRIMARY,,2026-08-04,false,Brian P. O'Gorman,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,07,PRIMARY,,2026-08-04,false,Pramila Jayapal,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,07,PRIMARY,,2026-08-04,false,David W. Blomstrom,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,07,PRIMARY,,2026-08-04,false,Gwen Kirkland,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,07,PRIMARY,,2026-08-04,false,Nirav Sheth,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,08,PRIMARY,,2026-08-04,false,Kim Schrier,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,08,PRIMARY,,2026-08-04,false,Keith Arnold,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,08,PRIMARY,,2026-08-04,false,Trinh Ha,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,08,PRIMARY,,2026-08-04,false,Bob Hagglund,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,08,PRIMARY,,2026-08-04,false,Spencer Meline,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,08,PRIMARY,,2026-08-04,false,Andres Valleza,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,09,PRIMARY,,2026-08-04,false,Adam Smith,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,09,PRIMARY,,2026-08-04,false,Doug Basler,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,09,PRIMARY,,2026-08-04,false,Melissa Chaudhry,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,09,PRIMARY,,2026-08-04,false,Kshama Sawant,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,09,PRIMARY,,2026-08-04,false,Jacob Perasso,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,10,PRIMARY,,2026-08-04,false,Marilyn Strickland,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,10,PRIMARY,,2026-08-04,false,Adam Arafat,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,10,PRIMARY,,2026-08-04,false,Chris D. Chung,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,10,PRIMARY,,2026-08-04,false,Kurtis Engle,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,10,PRIMARY,,2026-08-04,false,Derek Maynes,OTHER,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WA,HOUSE,10,PRIMARY,,2026-08-04,false,Alex Scheel,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Washington
+WI,HOUSE,01,PRIMARY,REP,2026-08-11,false,Bryan Steil,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,01,PRIMARY,DEM,2026-08-11,false,Miguel Aranda,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,01,PRIMARY,DEM,2026-08-11,false,Mitchell Berman,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,01,PRIMARY,DEM,2026-08-11,false,Lorenzo Santos,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,02,PRIMARY,DEM,2026-08-11,false,Mark Pocan,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,02,PRIMARY,DEM,2026-08-11,false,Douglas Alexander,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,03,PRIMARY,REP,2026-08-11,false,Derrick Van Orden,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,03,PRIMARY,DEM,2026-08-11,false,Emily Berge,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,03,PRIMARY,DEM,2026-08-11,false,Rebecca Cooke,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,04,PRIMARY,DEM,2026-08-11,false,Gwen Moore,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,04,PRIMARY,DEM,2026-08-11,false,Amy Donahue,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,04,PRIMARY,REP,2026-08-11,false,Purnima Nath,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,04,PRIMARY,REP,2026-08-11,false,Tim Rogers,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,05,PRIMARY,REP,2026-08-11,false,Scott Fitzgerald,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,05,PRIMARY,DEM,2026-08-11,false,Andrew Beck,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,06,PRIMARY,REP,2026-08-11,false,Glenn Grothman,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,06,PRIMARY,DEM,2026-08-11,false,Amanda Bell,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,06,PRIMARY,DEM,2026-08-11,false,Brad Smith,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,07,PRIMARY,REP,2026-08-11,false,Michael Alfonso,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,07,PRIMARY,REP,2026-08-11,false,Niina Baum,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,07,PRIMARY,REP,2026-08-11,false,Jessi Ebben,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,07,PRIMARY,REP,2026-08-11,false,Kevin Hermening,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,07,PRIMARY,REP,2026-08-11,false,Don Raihala,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,07,PRIMARY,DEM,2026-08-11,false,Chris Armstrong,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,07,PRIMARY,DEM,2026-08-11,false,Fred Clark,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,07,PRIMARY,DEM,2026-08-11,false,Ginger Murray,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,08,PRIMARY,REP,2026-08-11,false,Tony Wied,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,08,PRIMARY,DEM,2026-08-11,false,Rick Crosson,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,08,PRIMARY,DEM,2026-08-11,false,Katrina DeVille,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin
+WI,HOUSE,08,PRIMARY,DEM,2026-08-11,false,Mark Scheffler,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Wisconsin

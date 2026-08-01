@@ -1,0 +1,897 @@
+state_abbr,county_fips,county_name,year,office_type,race_label,rep_votes,dem_votes,other_votes,source_url
+CO,08001,Adams,2002,SENATE,,36911,43614,3833,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08003,Alamosa,2002,SENATE,,2373,2071,205,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08005,Arapahoe,2002,SENATE,,79176,68673,4713,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08007,Archuleta,2002,SENATE,,2401,1404,153,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08009,Baca,2002,SENATE,,1476,629,80,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08011,Bent,2002,SENATE,,1009,777,97,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08013,Boulder,2002,SENATE,,36911,66407,3115,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08014,Broomfield,2002,SENATE,,7376,6327,471,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08015,Chaffee,2002,SENATE,,3862,2797,258,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08017,Cheyenne,2002,SENATE,,787,242,41,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08019,Clear Creek,2002,SENATE,,1877,1962,192,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08021,Conejos,2002,SENATE,,1562,1478,131,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08023,Costilla,2002,SENATE,,499,957,101,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08025,Crowley,2002,SENATE,,830,411,63,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08027,Custer,2002,SENATE,,1318,566,86,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08029,Delta,2002,SENATE,,6776,3734,555,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08031,Denver,2002,SENATE,,46463,103677,4458,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08033,Dolores,2002,SENATE,,503,314,40,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08035,Douglas,2002,SENATE,,48617,23852,1770,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08037,Eagle,2002,SENATE,,5685,5629,396,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08039,Elbert,2002,SENATE,,5511,2295,223,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08041,El Paso,2002,SENATE,,100958,46617,5457,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08043,Fremont,2002,SENATE,,8341,4930,680,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08045,Garfield,2002,SENATE,,7057,6223,560,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08047,Gilpin,2002,SENATE,,892,1209,188,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08049,Grand,2002,SENATE,,2872,1963,208,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08051,Gunnison,2002,SENATE,,2322,2844,279,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08053,Hinsdale,2002,SENATE,,300,194,39,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08055,Huerfano,2002,SENATE,,1272,1384,120,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08057,Jackson,2002,SENATE,,611,200,44,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08059,Jefferson,2002,SENATE,,95680,86278,7444,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08061,Kiowa,2002,SENATE,,664,252,20,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08063,Kit Carson,2002,SENATE,,2125,860,113,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08065,Lake,2002,SENATE,,1018,1229,152,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08067,La Plata,2002,SENATE,,7609,8016,486,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08069,Larimer,2002,SENATE,,50837,40642,2827,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08071,Las Animas,2002,SENATE,,2199,2673,228,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08073,Lincoln,2002,SENATE,,1365,550,49,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08075,Logan,2002,SENATE,,4425,2139,206,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08077,Mesa,2002,SENATE,,24030,14710,2218,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08079,Mineral,2002,SENATE,,235,183,21,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08081,Moffat,2002,SENATE,,2916,1366,243,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08083,Montezuma,2002,SENATE,,4886,2924,242,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08085,Montrose,2002,SENATE,,7596,4097,677,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08087,Morgan,2002,SENATE,,4873,2562,241,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08089,Otero,2002,SENATE,,3470,2423,203,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08091,Ouray,2002,SENATE,,1010,796,58,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08093,Park,2002,SENATE,,3304,2230,350,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08095,Phillips,2002,SENATE,,1305,570,47,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08097,Pitkin,2002,SENATE,,1991,3935,192,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08099,Prowers,2002,SENATE,,2653,1256,102,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08101,Pueblo,2002,SENATE,,20254,26870,1764,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08103,Rio Blanco,2002,SENATE,,1730,616,95,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08105,Rio Grande,2002,SENATE,,2670,1655,190,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08107,Routt,2002,SENATE,,3364,3889,258,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08109,Saguache,2002,SENATE,,877,1016,92,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08111,San Juan,2002,SENATE,,194,186,37,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08113,San Miguel,2002,SENATE,,782,1644,103,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08115,Sedgwick,2002,SENATE,,716,360,42,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08117,Summit,2002,SENATE,,3408,4450,319,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08119,Teller,2002,SENATE,,5191,2456,348,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08121,Washington,2002,SENATE,,1637,468,55,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08123,Weld,2002,SENATE,,33582,20413,1989,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08125,Yuma,2002,SENATE,,2749,1036,91,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08001,Adams,2002,GOVERNOR,,50623,31551,2189,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08003,Alamosa,2002,GOVERNOR,,2611,1913,124,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08005,Arapahoe,2002,GOVERNOR,,101542,46260,3772,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08007,Archuleta,2002,GOVERNOR,,2885,994,102,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08009,Baca,2002,GOVERNOR,,1653,501,23,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08011,Bent,2002,GOVERNOR,,1266,630,31,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08013,Boulder,2002,GOVERNOR,,46964,50829,8643,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08014,Broomfield,2002,GOVERNOR,,9307,4414,479,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08015,Chaffee,2002,GOVERNOR,,4187,2394,299,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08017,Cheyenne,2002,GOVERNOR,,890,165,10,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08019,Clear Creek,2002,GOVERNOR,,2348,1466,231,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08021,Conejos,2002,GOVERNOR,,1841,1339,47,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08023,Costilla,2002,GOVERNOR,,780,762,56,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08025,Crowley,2002,GOVERNOR,,904,374,27,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08027,Custer,2002,GOVERNOR,,1499,409,66,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08029,Delta,2002,GOVERNOR,,7925,2738,575,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08031,Denver,2002,GOVERNOR,,67959,78838,6268,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08033,Dolores,2002,GOVERNOR,,518,298,40,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08035,Douglas,2002,GOVERNOR,,58519,14182,1295,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08037,Eagle,2002,GOVERNOR,,7030,4256,391,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08039,Elbert,2002,GOVERNOR,,6415,1448,159,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08041,El Paso,2002,GOVERNOR,,114263,32680,5950,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08043,Fremont,2002,GOVERNOR,,8968,4599,428,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08045,Garfield,2002,GOVERNOR,,8856,4438,589,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08047,Gilpin,2002,GOVERNOR,,1277,831,183,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08049,Grand,2002,GOVERNOR,,3502,1356,182,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08051,Gunnison,2002,GOVERNOR,,2634,2428,367,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08053,Hinsdale,2002,GOVERNOR,,334,161,41,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08055,Huerfano,2002,GOVERNOR,,1602,1131,77,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08057,Jackson,2002,GOVERNOR,,654,165,25,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08059,Jefferson,2002,GOVERNOR,,122356,60656,6087,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08061,Kiowa,2002,GOVERNOR,,721,188,7,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08063,Kit Carson,2002,GOVERNOR,,2520,520,40,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08065,Lake,2002,GOVERNOR,,1340,943,121,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08067,La Plata,2002,GOVERNOR,,9022,5952,980,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08069,Larimer,2002,GOVERNOR,,60727,27931,5015,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08071,Las Animas,2002,GOVERNOR,,2690,2363,108,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08073,Lincoln,2002,GOVERNOR,,1489,461,25,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08075,Logan,2002,GOVERNOR,,4977,1638,114,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08077,Mesa,2002,GOVERNOR,,27234,12255,1322,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08079,Mineral,2002,GOVERNOR,,276,154,16,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08081,Moffat,2002,GOVERNOR,,3318,1091,114,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08083,Montezuma,2002,GOVERNOR,,5311,2363,325,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08085,Montrose,2002,GOVERNOR,,8644,3217,459,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08087,Morgan,2002,GOVERNOR,,5657,1884,129,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08089,Otero,2002,GOVERNOR,,4112,1989,81,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08091,Ouray,2002,GOVERNOR,,1177,621,97,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08093,Park,2002,GOVERNOR,,4057,1505,350,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08095,Phillips,2002,GOVERNOR,,1516,376,27,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08097,Pitkin,2002,GOVERNOR,,3096,2613,345,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08099,Prowers,2002,GOVERNOR,,2898,1071,45,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08101,Pueblo,2002,GOVERNOR,,24059,24401,682,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08103,Rio Blanco,2002,GOVERNOR,,1922,482,50,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08105,Rio Grande,2002,GOVERNOR,,3107,1349,86,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08107,Routt,2002,GOVERNOR,,4525,2596,386,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08109,Saguache,2002,GOVERNOR,,1038,872,113,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08111,San Juan,2002,GOVERNOR,,206,154,48,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08113,San Miguel,2002,GOVERNOR,,1085,1129,279,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08115,Sedgwick,2002,GOVERNOR,,895,279,12,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08117,Summit,2002,GOVERNOR,,4395,3241,528,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08119,Teller,2002,GOVERNOR,,5885,1772,339,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08121,Washington,2002,GOVERNOR,,1800,338,31,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08123,Weld,2002,GOVERNOR,,39682,14670,1564,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08125,Yuma,2002,GOVERNOR,,3090,749,52,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2002/20021105__co__general.csv
+CO,08001,Adams,2004,SENATE,,55442,76101,3439,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08003,Alamosa,2004,SENATE,,2158,3937,100,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08005,Arapahoe,2004,SENATE,,105928,120225,4208,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08007,Archuleta,2004,SENATE,,3051,2531,195,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08009,Baca,2004,SENATE,,1248,848,52,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08011,Bent,2004,SENATE,,962,1124,59,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08013,Boulder,2004,SENATE,,47900,106481,3033,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08014,Broomfield,2004,SENATE,,10588,11940,457,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08015,Chaffee,2004,SENATE,,4286,4229,186,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08017,Cheyenne,2004,SENATE,,762,330,36,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08019,Clear Creek,2004,SENATE,,2246,3179,162,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08021,Conejos,2004,SENATE,,1177,2624,62,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08023,Costilla,2004,SENATE,,372,1363,61,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08025,Crowley,2004,SENATE,,823,608,47,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08027,Custer,2004,SENATE,,1449,902,53,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08029,Delta,2004,SENATE,,8598,5060,429,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08031,Denver,2004,SENATE,,60392,169580,3816,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08033,Dolores,2004,SENATE,,581,498,48,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08035,Douglas,2004,SENATE,,72914,45425,1656,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08037,Eagle,2004,SENATE,,7638,10110,437,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08039,Elbert,2004,SENATE,,7477,3497,254,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08041,El Paso,2004,SENATE,,151443,81403,5873,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08043,Fremont,2004,SENATE,,10956,7053,548,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08045,Garfield,2004,SENATE,,9840,9959,656,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08047,Gilpin,2004,SENATE,,1221,1815,137,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08049,Grand,2004,SENATE,,3789,3560,196,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08051,Gunnison,2004,SENATE,,2872,5280,196,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08053,Hinsdale,2004,SENATE,,296,279,26,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08055,Huerfano,2004,SENATE,,1364,1969,93,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08057,Jackson,2004,SENATE,,547,352,32,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08059,Jefferson,2004,SENATE,,127048,137544,5462,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08061,Kiowa,2004,SENATE,,574,295,21,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08063,Kit Carson,2004,SENATE,,2284,1106,80,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08065,Lake,2004,SENATE,,1062,1778,110,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08067,La Plata,2004,SENATE,,10561,13989,542,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08069,Larimer,2004,SENATE,,67597,73204,3738,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08071,Las Animas,2004,SENATE,,2650,3783,200,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08073,Lincoln,2004,SENATE,,1580,682,49,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08075,Logan,2004,SENATE,,5415,3114,181,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08077,Mesa,2004,SENATE,,38080,21718,1444,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08079,Mineral,2004,SENATE,,267,338,8,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08081,Moffat,2004,SENATE,,3494,1966,234,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08083,Montezuma,2004,SENATE,,5724,4773,354,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08085,Montrose,2004,SENATE,,10433,5603,444,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08087,Morgan,2004,SENATE,,5745,3938,234,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08089,Otero,2004,SENATE,,4037,3963,187,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08091,Ouray,2004,SENATE,,1332,1315,51,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08093,Park,2004,SENATE,,4331,3696,280,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08095,Phillips,2004,SENATE,,1443,804,38,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08097,Pitkin,2004,SENATE,,2783,6135,183,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08099,Prowers,2004,SENATE,,2628,1987,108,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08101,Pueblo,2004,SENATE,,26160,39687,1340,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08103,Rio Blanco,2004,SENATE,,2004,871,111,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08105,Rio Grande,2004,SENATE,,2571,2854,121,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08107,Routt,2004,SENATE,,4522,6771,311,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08109,Saguache,2004,SENATE,,889,1817,81,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08111,San Juan,2004,SENATE,,150,320,18,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08113,San Miguel,2004,SENATE,,1002,2858,111,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08115,Sedgwick,2004,SENATE,,800,512,31,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08117,Summit,2004,SENATE,,5022,8205,338,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08119,Teller,2004,SENATE,,7617,3740,368,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08121,Washington,2004,SENATE,,1717,742,60,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08123,Weld,2004,SENATE,,47986,37320,2140,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08125,Yuma,2004,SENATE,,2910,1488,102,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2004/20041106__co__general__precinct.csv
+CO,08001,Adams,2006,GOVERNOR,,34611,55930,2607,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08003,Alamosa,2006,GOVERNOR,,1591,3098,89,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08005,Arapahoe,2006,GOVERNOR,,66907,98203,4212,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08007,Archuleta,2006,GOVERNOR,,2231,2274,118,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08009,Baca,2006,GOVERNOR,,1034,783,52,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08011,Bent,2006,GOVERNOR,,662,910,35,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08013,Boulder,2006,GOVERNOR,,31003,84235,3093,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08014,Broomfield,2006,GOVERNOR,,7544,10517,470,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08015,Chaffee,2006,GOVERNOR,,2940,4298,202,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08017,Cheyenne,2006,GOVERNOR,,598,339,19,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08019,Clear Creek,2006,GOVERNOR,,1516,2708,192,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08021,Conejos,2006,GOVERNOR,,1055,2063,75,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08023,Costilla,2006,GOVERNOR,,293,1146,33,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08025,Crowley,2006,GOVERNOR,,629,594,39,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08027,Custer,2006,GOVERNOR,,1042,788,41,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08029,Delta,2006,GOVERNOR,,5750,5078,496,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08031,Denver,2006,GOVERNOR,,31851,121494,4109,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08033,Dolores,2006,GOVERNOR,,432,527,31,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08035,Douglas,2006,GOVERNOR,,42513,36364,1489,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08037,Eagle,2006,GOVERNOR,,4492,8158,365,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08039,Elbert,2006,GOVERNOR,,5463,3134,223,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08041,El Paso,2006,GOVERNOR,,99629,69237,5232,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08043,Fremont,2006,GOVERNOR,,6872,6768,423,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08045,Garfield,2006,GOVERNOR,,6043,8602,526,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08047,Gilpin,2006,GOVERNOR,,769,1551,135,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08049,Grand,2006,GOVERNOR,,2625,3149,165,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08051,Gunnison,2006,GOVERNOR,,1793,4154,358,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08053,Hinsdale,2006,GOVERNOR,,220,252,28,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08055,Huerfano,2006,GOVERNOR,,921,1910,75,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08057,Jackson,2006,GOVERNOR,,417,302,35,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08059,Jefferson,2006,GOVERNOR,,82364,119420,5775,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08061,Kiowa,2006,GOVERNOR,,479,313,13,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08063,Kit Carson,2006,GOVERNOR,,1592,1131,64,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08065,Lake,2006,GOVERNOR,,709,1517,111,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08067,La Plata,2006,GOVERNOR,,6666,11962,518,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08069,Larimer,2006,GOVERNOR,,45706,63297,3926,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08071,Las Animas,2006,GOVERNOR,,1506,3243,119,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08073,Lincoln,2006,GOVERNOR,,1036,737,58,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08075,Logan,2006,GOVERNOR,,3832,3559,176,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08077,Mesa,2006,GOVERNOR,,23471,21475,1753,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08079,Mineral,2006,GOVERNOR,,235,338,10,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08081,Moffat,2006,GOVERNOR,,2216,1750,194,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08083,Montezuma,2006,GOVERNOR,,4263,4146,197,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08085,Montrose,2006,GOVERNOR,,6067,5639,535,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08087,Morgan,2006,GOVERNOR,,4008,3419,185,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08089,Otero,2006,GOVERNOR,,2603,3432,146,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08091,Ouray,2006,GOVERNOR,,916,1289,74,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08093,Park,2006,GOVERNOR,,3301,3208,283,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08095,Phillips,2006,GOVERNOR,,998,773,30,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08097,Pitkin,2006,GOVERNOR,,1428,5095,169,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08099,Prowers,2006,GOVERNOR,,1688,1549,69,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08101,Pueblo,2006,GOVERNOR,,16103,34968,970,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08103,Rio Blanco,2006,GOVERNOR,,1305,773,74,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08105,Rio Grande,2006,GOVERNOR,,1885,2284,93,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08107,Routt,2006,GOVERNOR,,2452,5172,190,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08109,Saguache,2006,GOVERNOR,,632,1356,90,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08111,San Juan,2006,GOVERNOR,,114,255,19,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08113,San Miguel,2006,GOVERNOR,,594,1991,119,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08115,Sedgwick,2006,GOVERNOR,,568,575,24,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08117,Summit,2006,GOVERNOR,,2939,6683,300,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08119,Teller,2006,GOVERNOR,,4981,3383,291,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08121,Washington,2006,GOVERNOR,,1367,672,44,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08123,Weld,2006,GOVERNOR,,32499,32677,2381,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08125,Yuma,2006,GOVERNOR,,2287,1339,68,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2006/20061107__co__general__precinct.csv
+CO,08001,Adams,2008,SENATE,,56195,89542,9384,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08003,Alamosa,2008,SENATE,,2252,3410,465,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08005,Arapahoe,2008,SENATE,,106555,139115,11766,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08007,Archuleta,2008,SENATE,,3210,2787,453,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08009,Baca,2008,SENATE,,1360,635,127,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08011,Bent,2008,SENATE,,932,861,99,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08013,Boulder,2008,SENATE,,43375,117042,5679,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08014,Broomfield,2008,SENATE,,12034,15451,1184,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08015,Chaffee,2008,SENATE,,4369,4664,552,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08017,Cheyenne,2008,SENATE,,766,247,61,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08019,Clear Creek,2008,SENATE,,2113,3216,306,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08021,Conejos,2008,SENATE,,1469,2142,170,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08023,Costilla,2008,SENATE,,369,1185,92,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08025,Crowley,2008,SENATE,,850,582,101,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08027,Custer,2008,SENATE,,1528,900,122,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08029,Delta,2008,SENATE,,8856,5401,850,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08031,Denver,2008,SENATE,,60199,196252,10588,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08033,Dolores,2008,SENATE,,658,445,61,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08035,Douglas,2008,SENATE,,84552,57587,5020,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08037,Eagle,2008,SENATE,,7759,12433,811,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08039,Elbert,2008,SENATE,,8403,3694,729,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08041,El Paso,2008,SENATE,,148716,100876,13258,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08043,Fremont,2008,SENATE,,10896,7198,1241,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08045,Garfield,2008,SENATE,,10376,11192,1068,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08047,Gilpin,2008,SENATE,,1126,1891,255,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08049,Grand,2008,SENATE,,3820,3967,347,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08051,Gunnison,2008,SENATE,,2859,5182,439,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08053,Hinsdale,2008,SENATE,,294,229,34,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08055,Huerfano,2008,SENATE,,1376,2015,244,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08057,Jackson,2008,SENATE,,530,284,60,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08059,Jefferson,2008,SENATE,,121889,151616,14548,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08061,Kiowa,2008,SENATE,,585,201,42,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08063,Kit Carson,2008,SENATE,,2081,1004,203,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08065,Lake,2008,SENATE,,918,1792,206,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08067,La Plata,2008,SENATE,,10551,15550,771,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08069,Larimer,2008,SENATE,,70269,82728,7736,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08071,Las Animas,2008,SENATE,,2492,3642,415,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08073,Lincoln,2008,SENATE,,1534,554,133,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08075,Logan,2008,SENATE,,5190,3031,472,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08077,Mesa,2008,SENATE,,38582,25591,3029,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08079,Mineral,2008,SENATE,,269,297,48,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08081,Moffat,2008,SENATE,,3549,1773,412,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08083,Montezuma,2008,SENATE,,6165,4905,451,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08085,Montrose,2008,SENATE,,10852,6963,977,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08087,Morgan,2008,SENATE,,5420,3952,535,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08089,Otero,2008,SENATE,,3853,3626,432,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08091,Ouray,2008,SENATE,,1312,1581,98,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08093,Park,2008,SENATE,,4522,3991,605,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08095,Phillips,2008,SENATE,,1437,667,89,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08097,Pitkin,2008,SENATE,,2375,6899,331,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08099,Prowers,2008,SENATE,,2545,1731,241,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08101,Pueblo,2008,SENATE,,26566,41290,3361,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08103,Rio Blanco,2008,SENATE,,2217,709,156,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08105,Rio Grande,2008,SENATE,,2609,2381,337,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08107,Routt,2008,SENATE,,4536,7799,515,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08109,Saguache,2008,SENATE,,831,1630,200,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08111,San Juan,2008,SENATE,,183,274,29,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08113,San Miguel,2008,SENATE,,918,3035,204,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08115,Sedgwick,2008,SENATE,,741,486,91,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08117,Summit,2008,SENATE,,4575,9275,557,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08119,Teller,2008,SENATE,,7575,4275,682,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08121,Washington,2008,SENATE,,1727,604,112,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08123,Weld,2008,SENATE,,51253,45522,6104,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08125,Yuma,2008,SENATE,,2866,1250,191,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2008/20081104__co__general__precinct.csv
+CO,08001,Adams,2010,SENATE,,47455,55601,8025,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08003,Alamosa,2010,SENATE,,1977,2656,285,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08005,Arapahoe,2010,SENATE,,88959,97240,10175,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08007,Archuleta,2010,SENATE,,2875,1952,316,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08009,Baca,2010,SENATE,,1248,548,133,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08011,Bent,2010,SENATE,,811,652,122,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08013,Boulder,2010,SENATE,,35451,84264,5550,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08014,Broomfield,2010,SENATE,,10382,11034,1227,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08015,Chaffee,2010,SENATE,,3892,3936,548,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08017,Cheyenne,2010,SENATE,,696,187,60,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08019,Clear Creek,2010,SENATE,,1876,2385,300,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08021,Conejos,2010,SENATE,,1312,1625,131,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08023,Costilla,2010,SENATE,,348,1004,95,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08025,Crowley,2010,SENATE,,717,474,108,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08027,Custer,2010,SENATE,,1453,680,141,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08029,Delta,2010,SENATE,,8025,3932,1028,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08031,Denver,2010,SENATE,,46149,135793,8175,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08033,Dolores,2010,SENATE,,576,334,77,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08035,Douglas,2010,SENATE,,69986,41013,4835,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08037,Eagle,2010,SENATE,,6002,7707,817,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08039,Elbert,2010,SENATE,,7574,2647,640,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08041,El Paso,2010,SENATE,,116805,66162,10850,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08043,Fremont,2010,SENATE,,9335,5185,1352,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08045,Garfield,2010,SENATE,,8423,8062,1286,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08047,Gilpin,2010,SENATE,,1100,1358,201,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08049,Grand,2010,SENATE,,3257,2795,425,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08051,Gunnison,2010,SENATE,,2377,3435,448,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08053,Hinsdale,2010,SENATE,,314,225,34,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08055,Huerfano,2010,SENATE,,1205,1530,175,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08057,Jackson,2010,SENATE,,433,218,77,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08059,Jefferson,2010,SENATE,,103657,108954,12636,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08061,Kiowa,2010,SENATE,,532,181,43,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08063,Kit Carson,2010,SENATE,,2012,740,189,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08065,Lake,2010,SENATE,,790,1208,167,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08067,La Plata,2010,SENATE,,9301,10327,865,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08069,Larimer,2010,SENATE,,56954,59456,7266,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08071,Las Animas,2010,SENATE,,2286,2842,338,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08073,Lincoln,2010,SENATE,,1234,482,127,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08075,Logan,2010,SENATE,,4483,2390,549,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08077,Mesa,2010,SENATE,,32983,17522,4005,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08079,Mineral,2010,SENATE,,270,247,53,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08081,Moffat,2010,SENATE,,3080,1104,372,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08083,Montezuma,2010,SENATE,,5648,3349,564,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08085,Montrose,2010,SENATE,,9887,4627,1234,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08087,Morgan,2010,SENATE,,4732,2847,520,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08089,Otero,2010,SENATE,,3277,2633,427,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08091,Ouray,2010,SENATE,,1164,1295,143,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08093,Park,2010,SENATE,,4090,2848,561,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08095,Phillips,2010,SENATE,,1274,555,103,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08097,Pitkin,2010,SENATE,,1951,5091,282,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08099,Prowers,2010,SENATE,,2271,1182,243,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08101,Pueblo,2010,SENATE,,22031,28779,2585,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08103,Rio Blanco,2010,SENATE,,1883,480,168,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08105,Rio Grande,2010,SENATE,,2292,1871,251,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08107,Routt,2010,SENATE,,3696,5281,421,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08109,Saguache,2010,SENATE,,838,1382,156,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08111,San Juan,2010,SENATE,,177,234,35,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08113,San Miguel,2010,SENATE,,766,2064,185,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08115,Sedgwick,2010,SENATE,,592,397,95,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08117,Summit,2010,SENATE,,3713,5832,458,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08119,Teller,2010,SENATE,,6249,2982,539,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08121,Washington,2010,SENATE,,1619,470,147,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08123,Weld,2010,SENATE,,45482,29389,4574,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08125,Yuma,2010,SENATE,,2614,1010,205,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08001,Adams,2010,GOVERNOR,,9851,55805,46456,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08003,Alamosa,2010,GOVERNOR,,887,2910,1180,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08005,Arapahoe,2010,GOVERNOR,,15011,104147,79008,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08007,Archuleta,2010,GOVERNOR,,1554,2133,1451,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08009,Baca,2010,GOVERNOR,,512,667,781,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08011,Bent,2010,GOVERNOR,,314,743,554,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08013,Boulder,2010,GOVERNOR,,6772,87878,30836,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08014,Broomfield,2010,GOVERNOR,,1987,11996,8915,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08015,Chaffee,2010,GOVERNOR,,1339,4331,2804,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08017,Cheyenne,2010,GOVERNOR,,195,237,529,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08019,Clear Creek,2010,GOVERNOR,,278,2538,1778,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08021,Conejos,2010,GOVERNOR,,598,1747,780,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08023,Costilla,2010,GOVERNOR,,174,1032,266,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08025,Crowley,2010,GOVERNOR,,245,517,545,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08027,Custer,2010,GOVERNOR,,478,796,997,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08029,Delta,2010,GOVERNOR,,3158,4469,5494,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08031,Denver,2010,GOVERNOR,,8068,142645,41140,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08033,Dolores,2010,GOVERNOR,,366,337,310,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08035,Douglas,2010,GOVERNOR,,12918,46914,57120,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08037,Eagle,2010,GOVERNOR,,2168,8557,3869,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08039,Elbert,2010,GOVERNOR,,1156,2761,7100,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08041,El Paso,2010,GOVERNOR,,35160,72107,87187,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08043,Fremont,2010,GOVERNOR,,3436,5832,6783,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08045,Garfield,2010,GOVERNOR,,3242,8624,6085,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08047,Gilpin,2010,GOVERNOR,,176,1373,1128,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08049,Grand,2010,GOVERNOR,,831,3196,2550,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08051,Gunnison,2010,GOVERNOR,,1023,3859,1437,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08053,Hinsdale,2010,GOVERNOR,,139,291,151,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08055,Huerfano,2010,GOVERNOR,,476,1628,852,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08057,Jackson,2010,GOVERNOR,,175,302,292,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08059,Jefferson,2010,GOVERNOR,,15419,116120,97037,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08061,Kiowa,2010,GOVERNOR,,167,204,394,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08063,Kit Carson,2010,GOVERNOR,,589,941,1486,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08065,Lake,2010,GOVERNOR,,192,1243,772,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08067,La Plata,2010,GOVERNOR,,5186,10869,4337,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08069,Larimer,2010,GOVERNOR,,13813,64538,47250,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08071,Las Animas,2010,GOVERNOR,,902,3075,1549,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08073,Lincoln,2010,GOVERNOR,,296,502,1085,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08075,Logan,2010,GOVERNOR,,1210,2697,3669,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08077,Mesa,2010,GOVERNOR,,9870,19869,24810,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08079,Mineral,2010,GOVERNOR,,138,306,139,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08081,Moffat,2010,GOVERNOR,,1393,1021,2198,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08083,Montezuma,2010,GOVERNOR,,3644,3570,2391,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08085,Montrose,2010,GOVERNOR,,4079,5459,6284,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08087,Morgan,2010,GOVERNOR,,1025,2789,4435,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08089,Otero,2010,GOVERNOR,,1286,2894,2236,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08091,Ouray,2010,GOVERNOR,,483,1430,694,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08093,Park,2010,GOVERNOR,,809,3006,3769,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08095,Phillips,2010,GOVERNOR,,363,647,947,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08097,Pitkin,2010,GOVERNOR,,943,5258,1056,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08099,Prowers,2010,GOVERNOR,,712,1388,1667,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08101,Pueblo,2010,GOVERNOR,,6608,30862,16260,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08103,Rio Blanco,2010,GOVERNOR,,890,578,1121,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08105,Rio Grande,2010,GOVERNOR,,892,2107,1461,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08107,Routt,2010,GOVERNOR,,1413,5932,2117,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08109,Saguache,2010,GOVERNOR,,398,1482,527,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08111,San Juan,2010,GOVERNOR,,79,267,112,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08113,San Miguel,2010,GOVERNOR,,402,2160,442,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08115,Sedgwick,2010,GOVERNOR,,199,466,454,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08117,Summit,2010,GOVERNOR,,919,6455,2696,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08119,Teller,2010,GOVERNOR,,1995,3168,4664,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08121,Washington,2010,GOVERNOR,,375,533,1399,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08123,Weld,2010,GOVERNOR,,9652,32056,38110,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08125,Yuma,2010,GOVERNOR,,764,1172,1974,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2010/20101102__co__general__precinct.csv
+CO,08001,Adams,2014,SENATE,,58615,62296,9702,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08003,Alamosa,2014,SENATE,,2351,2440,355,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08005,Arapahoe,2014,SENATE,,103915,107347,12284,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08007,Archuleta,2014,SENATE,,3103,2030,320,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08009,Baca,2014,SENATE,,1374,353,132,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08011,Bent,2014,SENATE,,949,503,113,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08013,Boulder,2014,SENATE,,38932,97612,5777,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08014,Broomfield,2014,SENATE,,12833,13309,1469,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08015,Chaffee,2014,SENATE,,4394,4025,483,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08017,Cheyenne,2014,SENATE,,850,122,66,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08019,Clear Creek,2014,SENATE,,1987,2344,319,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08021,Conejos,2014,SENATE,,1659,1621,185,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08023,Costilla,2014,SENATE,,396,912,93,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08025,Crowley,2014,SENATE,,878,344,118,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08027,Custer,2014,SENATE,,1659,740,117,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08029,Delta,2014,SENATE,,9199,3504,737,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08031,Denver,2014,SENATE,,56793,163783,10977,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08033,Dolores,2014,SENATE,,653,246,67,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08035,Douglas,2014,SENATE,,86627,45163,6019,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08037,Eagle,2014,SENATE,,7102,9438,807,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08039,Elbert,2014,SENATE,,9137,2556,766,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08041,El Paso,2014,SENATE,,141476,73208,13470,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08043,Fremont,2014,SENATE,,11085,4773,1363,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08045,Garfield,2014,SENATE,,9894,8387,1028,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08047,Gilpin,2014,SENATE,,1169,1450,256,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08049,Grand,2014,SENATE,,3638,2795,366,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08051,Gunnison,2014,SENATE,,2671,3840,422,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08053,Hinsdale,2014,SENATE,,307,191,25,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08055,Huerfano,2014,SENATE,,1449,1504,244,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08057,Jackson,2014,SENATE,,531,163,41,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08059,Jefferson,2014,SENATE,,120241,121109,14794,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08061,Kiowa,2014,SENATE,,616,107,38,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08063,Kit Carson,2014,SENATE,,2448,487,165,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08065,Lake,2014,SENATE,,906,1311,225,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08067,La Plata,2014,SENATE,,10174,11852,853,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08069,Larimer,2014,SENATE,,69200,68659,7813,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08071,Las Animas,2014,SENATE,,2803,2380,381,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08073,Lincoln,2014,SENATE,,1557,321,120,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08075,Logan,2014,SENATE,,5662,1591,467,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08077,Mesa,2014,SENATE,,39313,15410,2768,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08079,Mineral,2014,SENATE,,304,254,43,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08081,Moffat,2014,SENATE,,3727,826,321,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08083,Montezuma,2014,SENATE,,5784,3353,560,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08085,Montrose,2014,SENATE,,11907,4071,671,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08087,Morgan,2014,SENATE,,6119,2164,529,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08089,Otero,2014,SENATE,,3814,2332,495,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08091,Ouray,2014,SENATE,,1234,1355,100,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08093,Park,2014,SENATE,,4673,2827,535,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08095,Phillips,2014,SENATE,,1516,357,104,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08097,Pitkin,2014,SENATE,,2106,5409,234,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08099,Prowers,2014,SENATE,,2874,887,220,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08101,Pueblo,2014,SENATE,,27572,27877,4208,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08103,Rio Blanco,2014,SENATE,,2214,361,146,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08105,Rio Grande,2014,SENATE,,2534,1566,342,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08107,Routt,2014,SENATE,,4278,5639,535,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08109,Saguache,2014,SENATE,,861,1307,209,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08111,San Juan,2014,SENATE,,182,255,25,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08113,San Miguel,2014,SENATE,,870,2226,161,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08115,Sedgwick,2014,SENATE,,853,262,91,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08117,Summit,2014,SENATE,,4046,6957,529,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08119,Teller,2014,SENATE,,7338,3158,771,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08121,Washington,2014,SENATE,,2055,237,66,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08123,Weld,2014,SENATE,,54823,29785,6203,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08125,Yuma,2014,SENATE,,3678,512,104,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08001,Adams,2014,GOVERNOR,,58011,65450,7145,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08003,Alamosa,2014,GOVERNOR,,2238,2632,297,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08005,Arapahoe,2014,GOVERNOR,,98374,116445,9080,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08007,Archuleta,2014,GOVERNOR,,3032,2153,276,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08009,Baca,2014,GOVERNOR,,1354,406,106,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08011,Bent,2014,GOVERNOR,,937,548,95,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08013,Boulder,2014,GOVERNOR,,36868,96565,8327,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08014,Broomfield,2014,GOVERNOR,,12240,14100,1270,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08015,Chaffee,2014,GOVERNOR,,4306,4211,416,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08017,Cheyenne,2014,GOVERNOR,,814,165,58,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08019,Clear Creek,2014,GOVERNOR,,1967,2455,260,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08021,Conejos,2014,GOVERNOR,,1642,1727,126,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08023,Costilla,2014,GOVERNOR,,401,941,77,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08025,Crowley,2014,GOVERNOR,,884,336,117,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08027,Custer,2014,GOVERNOR,,1656,765,101,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08029,Delta,2014,GOVERNOR,,8801,3944,716,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08031,Denver,2014,GOVERNOR,,50257,172290,9438,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08033,Dolores,2014,GOVERNOR,,635,280,56,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08035,Douglas,2014,GOVERNOR,,81706,52187,4293,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08037,Eagle,2014,GOVERNOR,,6449,10253,702,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08039,Elbert,2014,GOVERNOR,,9099,2797,599,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08041,El Paso,2014,GOVERNOR,,139140,76678,12060,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08043,Fremont,2014,GOVERNOR,,11121,4927,1166,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08045,Garfield,2014,GOVERNOR,,9583,8840,949,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08047,Gilpin,2014,GOVERNOR,,1198,1441,258,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08049,Grand,2014,GOVERNOR,,3525,3020,295,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08051,Gunnison,2014,GOVERNOR,,2562,3960,414,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08053,Hinsdale,2014,GOVERNOR,,295,203,20,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08055,Huerfano,2014,GOVERNOR,,1445,1548,200,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08057,Jackson,2014,GOVERNOR,,575,164,23,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08059,Jefferson,2014,GOVERNOR,,114398,130196,11843,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08061,Kiowa,2014,GOVERNOR,,604,113,40,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08063,Kit Carson,2014,GOVERNOR,,2327,647,123,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08065,Lake,2014,GOVERNOR,,903,1385,185,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08067,La Plata,2014,GOVERNOR,,9658,12017,1109,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08069,Larimer,2014,GOVERNOR,,65054,72550,7247,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08071,Las Animas,2014,GOVERNOR,,2721,2562,303,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08073,Lincoln,2014,GOVERNOR,,1525,406,90,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08075,Logan,2014,GOVERNOR,,5438,2027,308,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08077,Mesa,2014,GOVERNOR,,35236,19859,2803,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08079,Mineral,2014,GOVERNOR,,294,277,33,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08081,Moffat,2014,GOVERNOR,,3794,853,235,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08083,Montezuma,2014,GOVERNOR,,5672,3383,605,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08085,Montrose,2014,GOVERNOR,,10907,4971,732,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08087,Morgan,2014,GOVERNOR,,5861,2646,353,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08089,Otero,2014,GOVERNOR,,3714,2599,383,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08091,Ouray,2014,GOVERNOR,,1151,1434,93,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08093,Park,2014,GOVERNOR,,4624,2958,472,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08095,Phillips,2014,GOVERNOR,,1442,477,75,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08097,Pitkin,2014,GOVERNOR,,1877,5505,307,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08099,Prowers,2014,GOVERNOR,,2728,1052,201,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08101,Pueblo,2014,GOVERNOR,,26696,29591,3281,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08103,Rio Blanco,2014,GOVERNOR,,2166,434,115,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08105,Rio Grande,2014,GOVERNOR,,2437,1800,243,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08107,Routt,2014,GOVERNOR,,4005,6092,383,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08109,Saguache,2014,GOVERNOR,,860,1312,214,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08111,San Juan,2014,GOVERNOR,,177,243,29,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08113,San Miguel,2014,GOVERNOR,,821,2190,232,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08115,Sedgwick,2014,GOVERNOR,,806,342,61,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08117,Summit,2014,GOVERNOR,,3705,7306,503,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08119,Teller,2014,GOVERNOR,,7364,3241,698,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08121,Washington,2014,GOVERNOR,,1915,365,75,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08123,Weld,2014,GOVERNOR,,52844,33375,4555,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08125,Yuma,2014,GOVERNOR,,3356,794,108,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2014/20141104__co__general.csv
+CO,08001,Adams,2016,SENATE,,76285,97402,11309,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08003,Alamosa,2016,SENATE,,2894,3695,383,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08005,Arapahoe,2016,SENATE,,123509,162747,15105,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08007,Archuleta,2016,SENATE,,4072,2750,430,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08009,Baca,2016,SENATE,,1469,577,92,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08011,Bent,2016,SENATE,,1034,810,74,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08013,Boulder,2016,SENATE,,45755,126334,13731,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08014,Broomfield,2016,SENATE,,15077,19431,2109,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08015,Chaffee,2016,SENATE,,5384,5259,618,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08017,Cheyenne,2016,SENATE,,828,220,42,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08019,Clear Creek,2016,SENATE,,2541,2883,451,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08021,Conejos,2016,SENATE,,1878,2073,105,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08023,Costilla,2016,SENATE,,547,1186,90,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08025,Crowley,2016,SENATE,,936,504,78,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08027,Custer,2016,SENATE,,1984,944,132,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08029,Delta,2016,SENATE,,10970,4916,875,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08031,Denver,2016,SENATE,,71078,238774,17441,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08033,Dolores,2016,SENATE,,808,338,59,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08035,Douglas,2016,SENATE,,107920,70005,8459,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08037,Eagle,2016,SENATE,,8772,13707,2340,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08039,Elbert,2016,SENATE,,11558,3684,671,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08041,El Paso,2016,SENATE,,183709,113726,19284,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08043,Fremont,2016,SENATE,,14154,6671,1129,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08045,Garfield,2016,SENATE,,12596,12039,1566,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08047,Gilpin,2016,SENATE,,1503,1729,349,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08049,Grand,2016,SENATE,,4402,3623,541,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08051,Gunnison,2016,SENATE,,3216,5517,659,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08053,Hinsdale,2016,SENATE,,316,246,24,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08055,Huerfano,2016,SENATE,,1694,1942,153,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08057,Jackson,2016,SENATE,,583,235,36,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08059,Jefferson,2016,SENATE,,139237,163172,18962,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08061,Kiowa,2016,SENATE,,621,196,21,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08063,Kit Carson,2016,SENATE,,2607,894,130,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08065,Lake,2016,SENATE,,1174,1704,267,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08067,La Plata,2016,SENATE,,12678,15903,2057,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08069,Larimer,2016,SENATE,,86101,95789,11976,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08071,Las Animas,2016,SENATE,,3174,3305,295,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08073,Lincoln,2016,SENATE,,1742,588,83,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08075,Logan,2016,SENATE,,6534,2768,364,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08077,Mesa,2016,SENATE,,48559,24109,4600,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08079,Mineral,2016,SENATE,,326,301,31,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08081,Moffat,2016,SENATE,,4786,1338,271,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08083,Montezuma,2016,SENATE,,7484,4305,810,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08085,Montrose,2016,SENATE,,13946,6055,985,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08087,Morgan,2016,SENATE,,7516,3910,448,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08089,Otero,2016,SENATE,,4561,3651,321,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08091,Ouray,2016,SENATE,,1397,1735,177,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08093,Park,2016,SENATE,,5937,3722,718,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08095,Phillips,2016,SENATE,,1570,695,51,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08097,Pitkin,2016,SENATE,,2656,6847,517,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08099,Prowers,2016,SENATE,,3110,1648,187,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08101,Pueblo,2016,SENATE,,33051,40475,4293,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08103,Rio Blanco,2016,SENATE,,2641,600,134,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08105,Rio Grande,2016,SENATE,,2974,2372,227,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08107,Routt,2016,SENATE,,5265,7793,722,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08109,Saguache,2016,SENATE,,1042,1570,237,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08111,San Juan,2016,SENATE,,193,279,26,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08113,San Miguel,2016,SENATE,,1055,2951,302,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08115,Sedgwick,2016,SENATE,,863,426,51,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08117,Summit,2016,SENATE,,5178,9536,1200,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08119,Teller,2016,SENATE,,9547,4064,719,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08121,Washington,2016,SENATE,,2092,527,83,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08123,Weld,2016,SENATE,,74843,52263,7277,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08125,Yuma,2016,SENATE,,3386,1252,124,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2016/20161108__co__general__county.csv
+CO,08001,Adams,2018,GOVERNOR,,69465,93449,8321,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08003,Alamosa,2018,GOVERNOR,,2696,3039,305,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08005,Arapahoe,2018,GOVERNOR,,106833,155056,9251,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08007,Archuleta,2018,GOVERNOR,,3736,2800,240,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08009,Baca,2018,GOVERNOR,,1454,331,88,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08011,Bent,2018,GOVERNOR,,1094,638,139,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08013,Boulder,2018,GOVERNOR,,38423,133116,4723,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08014,Broomfield,2018,GOVERNOR,,13582,21405,1161,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08015,Chaffee,2018,GOVERNOR,,5018,5461,454,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08017,Cheyenne,2018,GOVERNOR,,809,138,33,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08019,Clear Creek,2018,GOVERNOR,,2215,2932,229,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08021,Conejos,2018,GOVERNOR,,1756,1652,133,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08023,Costilla,2018,GOVERNOR,,510,1012,87,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08025,Crowley,2018,GOVERNOR,,888,400,100,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08027,Custer,2018,GOVERNOR,,1869,895,99,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08029,Delta,2018,GOVERNOR,,9699,4817,610,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08031,Denver,2018,GOVERNOR,,60151,238762,9605,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08033,Dolores,2018,GOVERNOR,,868,270,46,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08035,Douglas,2018,GOVERNOR,,99123,71573,5945,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08037,Eagle,2018,GOVERNOR,,7804,13802,720,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08039,Elbert,2018,GOVERNOR,,10859,3242,517,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08041,El Paso,2018,GOVERNOR,,155006,109154,12132,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08043,Fremont,2018,GOVERNOR,,12574,6022,985,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08045,Garfield,2018,GOVERNOR,,11436,11791,831,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08047,Gilpin,2018,GOVERNOR,,1407,1809,152,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08049,Grand,2018,GOVERNOR,,3837,3596,312,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08051,Gunnison,2018,GOVERNOR,,2927,5526,332,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08053,Hinsdale,2018,GOVERNOR,,318,218,20,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08055,Huerfano,2018,GOVERNOR,,1647,1798,166,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08057,Jackson,2018,GOVERNOR,,564,176,38,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08059,Jefferson,2018,GOVERNOR,,127038,166455,12504,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08061,Kiowa,2018,GOVERNOR,,638,94,35,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08063,Kit Carson,2018,GOVERNOR,,2417,547,125,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08065,Lake,2018,GOVERNOR,,998,1678,194,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08067,La Plata,2018,GOVERNOR,,11727,15859,798,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08069,Larimer,2018,GOVERNOR,,75002,98361,6273,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08071,Las Animas,2018,GOVERNOR,,3008,2949,282,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08073,Lincoln,2018,GOVERNOR,,1619,358,97,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08075,Logan,2018,GOVERNOR,,6349,1867,372,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08077,Mesa,2018,GOVERNOR,,41193,23873,2500,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08079,Mineral,2018,GOVERNOR,,319,259,24,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08081,Moffat,2018,GOVERNOR,,4228,946,203,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08083,Montezuma,2018,GOVERNOR,,6933,4403,378,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08085,Montrose,2018,GOVERNOR,,12466,5855,616,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08087,Morgan,2018,GOVERNOR,,7329,2844,460,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08089,Otero,2018,GOVERNOR,,4076,2913,449,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08091,Ouray,2018,GOVERNOR,,1237,1868,87,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08093,Park,2018,GOVERNOR,,5452,3645,425,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08095,Phillips,2018,GOVERNOR,,1583,397,76,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08097,Pitkin,2018,GOVERNOR,,2354,7244,232,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08099,Prowers,2018,GOVERNOR,,2898,1090,162,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08101,Pueblo,2018,GOVERNOR,,29545,33674,3237,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08103,Rio Blanco,2018,GOVERNOR,,2473,488,92,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08105,Rio Grande,2018,GOVERNOR,,2795,1912,224,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08107,Routt,2018,GOVERNOR,,4787,8163,407,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08109,Saguache,2018,GOVERNOR,,1014,1529,127,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08111,San Juan,2018,GOVERNOR,,167,271,12,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08113,San Miguel,2018,GOVERNOR,,923,3047,115,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08115,Sedgwick,2018,GOVERNOR,,859,290,60,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08117,Summit,2018,GOVERNOR,,4243,9499,487,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08119,Teller,2018,GOVERNOR,,8409,3986,481,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08121,Washington,2018,GOVERNOR,,2004,294,91,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08123,Weld,2018,GOVERNOR,,72886,46653,5833,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08125,Yuma,2018,GOVERNOR,,3264,697,141,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2018/20181106__co__general__county.csv
+CO,08001,Adams,2020,SENATE,,98341,130409,6964,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08003,Alamosa,2020,SENATE,,3800,3734,173,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08005,Arapahoe,2020,SENATE,,136713,204054,7888,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08007,Archuleta,2020,SENATE,,5225,3591,204,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08009,Baca,2020,SENATE,,1816,329,51,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08011,Bent,2020,SENATE,,1488,702,66,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08013,Boulder,2020,SENATE,,47321,154552,3663,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08014,Broomfield,2020,SENATE,,17855,27447,894,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08015,Chaffee,2020,SENATE,,6344,6948,286,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08017,Cheyenne,2020,SENATE,,995,119,11,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08019,Clear Creek,2020,SENATE,,2835,3494,148,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08021,Conejos,2020,SENATE,,2243,1975,51,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08023,Costilla,2020,SENATE,,713,1313,61,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08025,Crowley,2020,SENATE,,1230,456,55,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08027,Custer,2020,SENATE,,2456,1059,79,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08029,Delta,2020,SENATE,,13118,5764,423,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08031,Denver,2020,SENATE,,80163,305602,7337,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08033,Dolores,2020,SENATE,,1064,338,26,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08035,Douglas,2020,SENATE,,130045,97553,3967,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08037,Eagle,2020,SENATE,,10350,17902,496,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08039,Elbert,2020,SENATE,,14340,4257,361,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08041,El Paso,2020,SENATE,,212057,152126,12718,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08043,Fremont,2020,SENATE,,17450,7201,713,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08045,Garfield,2020,SENATE,,15027,14999,761,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08047,Gilpin,2020,SENATE,,1867,2183,125,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08049,Grand,2020,SENATE,,5075,4579,224,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08051,Gunnison,2020,SENATE,,3978,6922,242,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08053,Hinsdale,2020,SENATE,,365,244,11,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08055,Huerfano,2020,SENATE,,2160,2077,134,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08057,Jackson,2020,SENATE,,684,164,19,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08059,Jefferson,2020,SENATE,,158276,210619,8080,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08061,Kiowa,2020,SENATE,,783,93,14,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08063,Kit Carson,2020,SENATE,,3138,628,49,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08065,Lake,2020,SENATE,,1511,2297,146,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08067,La Plata,2020,SENATE,,14776,19873,805,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08069,Larimer,2020,SENATE,,94585,116419,4929,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08071,Las Animas,2020,SENATE,,4217,3509,200,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08073,Lincoln,2020,SENATE,,2141,434,61,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08075,Logan,2020,SENATE,,8167,2117,197,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08077,Mesa,2020,SENATE,,57236,29478,2488,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08079,Mineral,2020,SENATE,,437,302,18,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08081,Moffat,2020,SENATE,,5544,1120,146,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08083,Montezuma,2020,SENATE,,9273,5538,386,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08085,Montrose,2020,SENATE,,16978,7321,557,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08087,Morgan,2020,SENATE,,9544,3787,240,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08089,Otero,2020,SENATE,,5731,3428,208,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08091,Ouray,2020,SENATE,,1622,2291,76,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08093,Park,2020,SENATE,,7100,4800,346,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08095,Phillips,2020,SENATE,,1980,463,28,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08097,Pitkin,2020,SENATE,,2935,8761,164,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08099,Prowers,2020,SENATE,,3966,1435,99,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08101,Pueblo,2020,SENATE,,42098,42791,2563,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08103,Rio Blanco,2020,SENATE,,3065,529,61,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08105,Rio Grande,2020,SENATE,,3635,2502,142,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08107,Routt,2020,SENATE,,6256,10284,286,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08109,Saguache,2020,SENATE,,1405,1887,87,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08111,San Juan,2020,SENATE,,207,328,15,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08113,San Miguel,2020,SENATE,,1227,3808,86,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08115,Sedgwick,2020,SENATE,,1103,320,24,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08117,Summit,2020,SENATE,,5817,12175,415,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08119,Teller,2020,SENATE,,11307,5039,419,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08121,Washington,2020,SENATE,,2617,346,33,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08123,Weld,2020,SENATE,,99424,63647,3613,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08125,Yuma,2020,SENATE,,4273,652,52,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2020/20201103__co__general__precinct.csv
+CO,08001,Adams,2022,SENATE,,63586,90483,5219,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08003,Alamosa,2022,SENATE,,2734,2999,197,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08005,Arapahoe,2022,SENATE,,96033,154678,6609,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08007,Archuleta,2022,SENATE,,4099,3428,296,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08009,Baca,2022,SENATE,,1303,371,71,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08011,Bent,2022,SENATE,,1104,640,66,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08013,Boulder,2022,SENATE,,33858,128227,3349,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08014,Broomfield,2022,SENATE,,12975,23617,951,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08015,Chaffee,2022,SENATE,,4854,6607,340,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08017,Cheyenne,2022,SENATE,,763,120,34,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08019,Clear Creek,2022,SENATE,,2040,2966,183,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08021,Conejos,2022,SENATE,,1704,1669,74,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08023,Costilla,2022,SENATE,,518,1108,60,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08025,Crowley,2022,SENATE,,849,432,94,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08027,Custer,2022,SENATE,,2112,1061,155,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08029,Delta,2022,SENATE,,9901,5400,617,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08031,Denver,2022,SENATE,,51582,228419,5130,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08033,Dolores,2022,SENATE,,873,353,59,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08035,Douglas,2022,SENATE,,100978,85173,4762,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08037,Eagle,2022,SENATE,,7776,13960,459,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08039,Elbert,2022,SENATE,,11897,3824,533,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08041,El Paso,2022,SENATE,,149995,124024,10300,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08043,Fremont,2022,SENATE,,12285,6802,901,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08045,Garfield,2022,SENATE,,10924,12777,814,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08047,Gilpin,2022,SENATE,,1385,1914,115,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08049,Grand,2022,SENATE,,3824,3912,249,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08051,Gunnison,2022,SENATE,,2905,5993,266,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08053,Hinsdale,2022,SENATE,,272,223,22,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08055,Huerfano,2022,SENATE,,1705,2011,134,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08057,Jackson,2022,SENATE,,496,151,38,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08059,Jefferson,2022,SENATE,,115978,176378,8009,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08061,Kiowa,2022,SENATE,,602,120,27,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08063,Kit Carson,2022,SENATE,,2408,531,89,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08065,Lake,2022,SENATE,,1067,1812,116,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08067,La Plata,2022,SENATE,,11231,17711,787,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08069,Larimer,2022,SENATE,,69573,100466,5244,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08071,Las Animas,2022,SENATE,,3166,3291,216,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08073,Lincoln,2022,SENATE,,1624,401,81,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08075,Logan,2022,SENATE,,5980,1954,329,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08077,Mesa,2022,SENATE,,41766,28732,2942,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08079,Mineral,2022,SENATE,,369,310,30,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08081,Moffat,2022,SENATE,,4150,1069,179,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08083,Montezuma,2022,SENATE,,6960,5072,477,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08085,Montrose,2022,SENATE,,12894,7255,683,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08087,Morgan,2022,SENATE,,7000,2786,383,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08089,Otero,2022,SENATE,,3958,3052,226,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08091,Ouray,2022,SENATE,,1327,2160,79,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08093,Park,2022,SENATE,,5390,4234,421,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08095,Phillips,2022,SENATE,,1503,400,78,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08097,Pitkin,2022,SENATE,,2281,7157,143,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08099,Prowers,2022,SENATE,,2956,1172,149,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08101,Pueblo,2022,SENATE,,29493,35581,2278,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08103,Rio Blanco,2022,SENATE,,2391,525,105,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08105,Rio Grande,2022,SENATE,,2625,2136,183,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08107,Routt,2022,SENATE,,4836,8737,294,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08109,Saguache,2022,SENATE,,1070,1577,124,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08111,San Juan,2022,SENATE,,164,350,24,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08113,San Miguel,2022,SENATE,,888,3110,85,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08115,Sedgwick,2022,SENATE,,807,308,47,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08117,Summit,2022,SENATE,,4211,9710,323,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08119,Teller,2022,SENATE,,8602,4515,440,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08121,Washington,2022,SENATE,,1964,347,91,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08123,Weld,2022,SENATE,,74043,50129,4418,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08125,Yuma,2022,SENATE,,3086,740,141,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08001,Adams,2022,GOVERNOR,,63960,99625,4039,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08003,Alamosa,2022,GOVERNOR,,2674,3022,225,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08005,Arapahoe,2022,GOVERNOR,,89656,162304,5166,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08007,Archuleta,2022,GOVERNOR,,3961,3641,208,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08009,Baca,2022,GOVERNOR,,1103,298,346,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08011,Bent,2022,GOVERNOR,,1091,627,112,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08013,Boulder,2022,GOVERNOR,,30454,132173,2450,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08014,Broomfield,2022,GOVERNOR,,11796,25006,678,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08015,Chaffee,2022,GOVERNOR,,4646,6807,296,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08017,Cheyenne,2022,GOVERNOR,,758,115,42,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08019,Clear Creek,2022,GOVERNOR,,1919,3118,143,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08021,Conejos,2022,GOVERNOR,,1702,1659,89,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08023,Costilla,2022,GOVERNOR,,507,1120,49,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08025,Crowley,2022,GOVERNOR,,861,405,112,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08027,Custer,2022,GOVERNOR,,2103,1140,98,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08029,Delta,2022,GOVERNOR,,9753,5651,513,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08031,Denver,2022,GOVERNOR,,46046,234250,4128,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08033,Dolores,2022,GOVERNOR,,806,348,145,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08035,Douglas,2022,GOVERNOR,,94312,93022,3356,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08037,Eagle,2022,GOVERNOR,,6661,15230,331,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08039,Elbert,2022,GOVERNOR,,11618,4118,541,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08041,El Paso,2022,GOVERNOR,,144384,133447,7196,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08043,Fremont,2022,GOVERNOR,,12087,7165,713,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08045,Garfield,2022,GOVERNOR,,10444,13443,651,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08047,Gilpin,2022,GOVERNOR,,1302,2023,92,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08049,Grand,2022,GOVERNOR,,3649,4162,195,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08051,Gunnison,2022,GOVERNOR,,2733,6184,218,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08053,Hinsdale,2022,GOVERNOR,,251,246,14,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08055,Huerfano,2022,GOVERNOR,,1656,2102,101,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08057,Jackson,2022,GOVERNOR,,526,140,16,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08059,Jefferson,2022,GOVERNOR,,108638,185398,6129,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08061,Kiowa,2022,GOVERNOR,,562,99,98,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08063,Kit Carson,2022,GOVERNOR,,2465,475,86,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08065,Lake,2022,GOVERNOR,,991,1899,85,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08067,La Plata,2022,GOVERNOR,,10689,18350,665,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08069,Larimer,2022,GOVERNOR,,66749,105588,3991,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08071,Las Animas,2022,GOVERNOR,,3071,3411,209,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08073,Lincoln,2022,GOVERNOR,,1608,390,102,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08075,Logan,2022,GOVERNOR,,5925,1860,471,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08077,Mesa,2022,GOVERNOR,,40376,30571,2604,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08079,Mineral,2022,GOVERNOR,,362,320,26,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08081,Moffat,2022,GOVERNOR,,4174,1058,186,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08083,Montezuma,2022,GOVERNOR,,6772,5187,561,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08085,Montrose,2022,GOVERNOR,,12835,7529,536,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08087,Morgan,2022,GOVERNOR,,7090,2679,385,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08089,Otero,2022,GOVERNOR,,4053,2951,242,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08091,Ouray,2022,GOVERNOR,,1255,2242,69,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08093,Park,2022,GOVERNOR,,5271,4463,316,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08095,Phillips,2022,GOVERNOR,,1519,384,66,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08097,Pitkin,2022,GOVERNOR,,1907,7565,104,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08099,Prowers,2022,GOVERNOR,,2847,1139,300,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08101,Pueblo,2022,GOVERNOR,,28645,36602,2265,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08103,Rio Blanco,2022,GOVERNOR,,2408,507,138,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08105,Rio Grande,2022,GOVERNOR,,2485,2140,330,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08107,Routt,2022,GOVERNOR,,4415,9238,220,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08109,Saguache,2022,GOVERNOR,,1061,1580,125,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08111,San Juan,2022,GOVERNOR,,154,372,14,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08113,San Miguel,2022,GOVERNOR,,815,3199,72,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08115,Sedgwick,2022,GOVERNOR,,807,312,43,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08117,Summit,2022,GOVERNOR,,3650,10383,243,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08119,Teller,2022,GOVERNOR,,8430,4843,277,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08121,Washington,2022,GOVERNOR,,1971,314,104,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08123,Weld,2022,GOVERNOR,,72542,52186,3755,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
+CO,08125,Yuma,2022,GOVERNOR,,3079,656,229,https://raw.githubusercontent.com/openelections/openelections-data-co/master/2022/20221108__co__general__precinct.csv
