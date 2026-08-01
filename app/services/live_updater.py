@@ -14,7 +14,7 @@ import logging
 from datetime import datetime, timedelta, timezone
 from typing import Awaitable, Callable
 
-from sqlalchemy.orm import Session
+from sqlalchemy.orm import Session, joinedload
 
 from app.models.election import Candidate, PollClose, Race, RaceStatus, ResultSnapshot
 from app.services import calendar_service
@@ -30,14 +30,25 @@ ALL_CALLED_INTERVAL = timedelta(hours=1)
 BroadcastFn = Callable[[dict], Awaitable[None]]
 
 
+def _poll_closes_by_state(db: Session) -> dict[str, list[PollClose]]:
+    by_state: dict[str, list[PollClose]] = {}
+    for pc in db.query(PollClose).all():
+        by_state.setdefault(pc.state_fips, []).append(pc)
+    return by_state
+
+
 async def poll_once(db: Session, provider: ResultsProvider, broadcast: BroadcastFn) -> None:
     now = datetime.now(timezone.utc)
-    races = db.query(Race).filter(Race.status != RaceStatus.CALLED).all()
+    races = (
+        db.query(Race)
+        .options(joinedload(Race.office))
+        .filter(Race.status != RaceStatus.CALLED)
+        .all()
+    )
+    poll_closes_by_state = _poll_closes_by_state(db)
 
     for race in races:
-        poll_closes = db.query(PollClose).filter(
-            PollClose.state_fips == race.office.state_fips
-        ).all()
+        poll_closes = poll_closes_by_state.get(race.office.state_fips, [])
 
         if not calendar_service.any_polls_closed(race.election_date, poll_closes, now):
             continue  # still UPCOMING, nothing to poll yet
@@ -98,14 +109,18 @@ async def poll_once(db: Session, provider: ResultsProvider, broadcast: Broadcast
 def next_poll_interval(db: Session) -> timedelta:
     """Adaptive interval: tighter near poll-close/while races are live, looser otherwise."""
     now = datetime.now(timezone.utc)
-    active_races = db.query(Race).filter(Race.status != RaceStatus.CALLED).all()
+    active_races = (
+        db.query(Race)
+        .options(joinedload(Race.office))
+        .filter(Race.status != RaceStatus.CALLED)
+        .all()
+    )
     if not active_races:
         return ALL_CALLED_INTERVAL
 
+    poll_closes_by_state = _poll_closes_by_state(db)
     for race in active_races:
-        poll_closes = db.query(PollClose).filter(
-            PollClose.state_fips == race.office.state_fips
-        ).all()
+        poll_closes = poll_closes_by_state.get(race.office.state_fips, [])
         closes = calendar_service.poll_close_datetimes(race.election_date, poll_closes)
         for close_dt in closes:
             if race.status == RaceStatus.LIVE:
