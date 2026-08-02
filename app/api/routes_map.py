@@ -32,7 +32,7 @@ from app.models.election import (
     ResultSnapshot,
     State,
 )
-from app.services import calendar_service, polling_service
+from app.services import calendar_service, polling_service, turnout_service
 
 router = APIRouter()
 templates = Jinja2Templates(directory=str(Path(__file__).resolve().parent.parent / "templates"))
@@ -772,7 +772,7 @@ def race_results(fips: str, race_id: int, db: Session = Depends(get_db)):
     poll_closes = db.query(PollClose).filter(PollClose.state_fips == fips).all()
     now = datetime.now(timezone.utc)
     if calendar_service.effective_status(race, poll_closes, now) == RaceStatus.UPCOMING:
-        result = _ballot_preview(race)
+        result = _ballot_preview(db, race)
         if result.get("available"):
             result["title"] = race.office.title
             result["description"] = race.office.description
@@ -783,7 +783,7 @@ def race_results(fips: str, race_id: int, db: Session = Depends(get_db)):
     return {"available": False, "reason": "data unavailable"}
 
 
-def _ballot_preview(race: Race) -> dict:
+def _ballot_preview(db: Session, race: Race) -> dict:
     """A "who's on the ballot" preview for a race with no votes yet — e.g. a
     future GENERAL election whose nominees are already known from primary
     winners (see ingestion/derive_general_candidates.py) plus any sourced
@@ -795,6 +795,14 @@ def _ballot_preview(race: Race) -> dict:
         return {"available": False, "reason": "data unavailable"}
 
     ordered = sorted(active, key=lambda c: (not c.incumbent, c.name))
+    # A real, sourced historical-turnout baseline — NOT a live estimate
+    # (there's no vote data at all yet) — see turnout_service.py's module
+    # docstring. None whenever no sourced data exists for this state/race
+    # yet; never a guessed fallback. The year is threaded through to the
+    # response so the frontend's disclosure copy always names the real
+    # source year rather than assuming it matches turnout_service's default.
+    projection_year = 2022  # most recent comparable midterm; keep in sync with turnout_service's default
+    projected_votes_left = turnout_service.project_expected_turnout_for_race(db, race, year=projection_year)
     return {
         "available": True,
         "pct_reporting": 0.0,
@@ -802,6 +810,8 @@ def _ballot_preview(race: Race) -> dict:
         "timestamp": None,
         "is_blanket_primary": False,
         "no_votes_yet": True,
+        "projected_votes_left": projected_votes_left,
+        "projected_votes_left_year": projection_year if projected_votes_left is not None else None,
         "candidates": [
             {
                 "name": c.name,

@@ -1,0 +1,23 @@
+state_abbr,primary_type,last_verified,source_url,notes
+AK,BLANKET,2026-08-02,https://ballotpedia.org/Top-four_primary,"Top-four nonpartisan blanket primary; all candidates on one ballot, top 4 advance"
+AZ,SEMI_CLOSED,2026-08-02,https://ballotpedia.org/Semi-closed_primary,Unaffiliated voters choose either party's ballot; registered party members must vote their own party
+CA,BLANKET,2026-08-02,https://www.ncsl.org/elections-and-campaigns/state-primary-election-types,"Top-two primary; all candidates on one nonpartisan ballot, top 2 advance"
+CO,SEMI_CLOSED,2026-08-02,https://ballotpedia.org/Primary_elections_in_Colorado,"Unaffiliated voters may vote either party's primary without affiliating (Prop 108, 2016)"
+FL,CLOSED,2026-08-02,https://www.ncsl.org/elections-and-campaigns/state-primary-election-types,Only registered party members may vote in that party's primary
+GA,OPEN,2026-08-02,https://www.ncsl.org/elections-and-campaigns/state-primary-election-types,Georgia has no party registration; any voter chooses either party's ballot
+IA,CLOSED,2026-08-02,https://ballotpedia.org/Primary_elections_in_Iowa,Closed by state law; voters may register/change party at the polls same-day to participate
+KS,SEMI_CLOSED,2026-08-02,https://documents.ncsl.org/wwwncsl/Elections/Primary-Types-Table-2024.pdf,"NCSL labels KS ""Partially Closed"" - unaffiliated voters may affiliate with a party at the polls on primary day"
+ME,SEMI_CLOSED,2026-08-02,https://documents.ncsl.org/wwwncsl/Elections/Primary-Types-Table-2024.pdf,"NCSL label ""Open to Unaffiliated"""
+MI,OPEN,2026-08-02,https://documents.ncsl.org/wwwncsl/Elections/Primary-Types-Table-2024.pdf,
+NC,SEMI_CLOSED,2026-08-02,https://documents.ncsl.org/wwwncsl/Elections/Primary-Types-Table-2024.pdf,"NCSL label ""Open to Unaffiliated"""
+NE,CLOSED,2026-08-02,https://documents.ncsl.org/wwwncsl/Elections/Primary-Types-Table-2024.pdf,NCSL labels NE overall Nonpartisan/Open (nonpartisan Unicameral primary); partisan federal/statewide primaries (Senate/Governor) require party registration
+NJ,CLOSED,2026-08-02,https://documents.ncsl.org/wwwncsl/Elections/Primary-Types-Table-2024.pdf,Unaffiliated voters may declare a party at the polls on primary day to get that ballot
+NM,SEMI_CLOSED,2026-08-02,https://documents.ncsl.org/wwwncsl/Elections/Primary-Types-Table-2024.pdf,NCSL current label reflects a 2023 law change; NM's 2022 cycle (turnout data here) was CLOSED per NM SOS
+NV,CLOSED,2026-08-01,https://independentvoterproject.org/voter-stats/nv,NRS 293.310 - only registered party members vote that party's primary
+NY,CLOSED,2026-08-01,https://www.ncsl.org/elections-and-campaigns/state-primary-election-types,
+OH,OPEN,2026-08-01,https://www.ncsl.org/elections-and-campaigns/state-primary-election-types,"NCSL labels Ohio partially open: no party registration required, but a voter must publicly request one party's ballot at the polls"
+PA,CLOSED,2026-08-01,https://www.ncsl.org/elections-and-campaigns/state-primary-election-types,
+TX,OPEN,2026-08-01,https://www.ncsl.org/elections-and-campaigns/state-primary-election-types,No party registration in Texas
+VA,OPEN,2026-08-01,https://www.ncsl.org/elections-and-campaigns/state-primary-election-types,No party registration in Virginia
+WA,BLANKET,2026-08-01,https://www.ncsl.org/elections-and-campaigns/state-primary-election-types,Top-two nonpartisan blanket primary
+WI,OPEN,2026-08-01,https://www.ncsl.org/elections-and-campaigns/state-primary-election-types,
