@@ -650,8 +650,28 @@ def _expected_votes_left(snapshots: list[ResultSnapshot], is_final: bool, pct_re
     return round(total_votes * (1 - pct_reporting) / pct_reporting)
 
 
+# Most recent comparable midterm — kept as one constant so _ballot_preview,
+# _round_summary, and _rcv_summary all cite the same source year.
+_TURNOUT_PROJECTION_YEAR = 2022
+
+
+def _projected_votes_left(db: Session, race: Race) -> tuple[int | None, int | None]:
+    """(projected_votes_left, projected_votes_left_year) — the historical-
+    turnout fallback used whenever there's no live signal to extrapolate
+    from yet (0%/no reporting), same real-data-or-nothing rule as
+    turnout_service itself. Callers pass this alongside expected_votes_left
+    (the live extrapolation); the frontend prefers whichever is present.
+    """
+    projected = turnout_service.project_expected_turnout_for_race(db, race, year=_TURNOUT_PROJECTION_YEAR)
+    return projected, (_TURNOUT_PROJECTION_YEAR if projected is not None else None)
+
+
 def _round_summary(
-    snapshots: list[ResultSnapshot], advanced_names: set[str] | None = None, suppress_winner: bool = False
+    db: Session,
+    race: Race,
+    snapshots: list[ResultSnapshot],
+    advanced_names: set[str] | None = None,
+    suppress_winner: bool = False,
 ) -> dict:
     """Latest-per-candidate statewide result summary.
 
@@ -672,19 +692,30 @@ def _round_summary(
     latest = list(latest_by_candidate.values())
     most_recent = max(latest, key=lambda s: s.timestamp)
     is_final = all(s.is_final for s in latest)
+    expected_votes_left = _expected_votes_left(latest, is_final, most_recent.pct_reporting)
+
+    # No live signal to extrapolate from yet (0%/no reporting) — fall back
+    # to the same real historical-turnout projection an upcoming race with
+    # zero snapshots gets, rather than showing nothing just because this
+    # race happens to already have (reporting-free) snapshot rows.
+    projected_votes_left = projected_votes_left_year = None
+    if expected_votes_left is None and not is_final:
+        projected_votes_left, projected_votes_left_year = _projected_votes_left(db, race)
 
     return {
         "available": True,
         "pct_reporting": most_recent.pct_reporting,
         "is_final": is_final,
-        "expected_votes_left": _expected_votes_left(latest, is_final, most_recent.pct_reporting),
+        "expected_votes_left": expected_votes_left,
+        "projected_votes_left": projected_votes_left,
+        "projected_votes_left_year": projected_votes_left_year,
         "timestamp": most_recent.timestamp.isoformat(),
         "candidates": _sorted_candidates(latest, advanced_names, suppress_winner),
         "is_blanket_primary": suppress_winner,
     }
 
 
-def _rcv_summary(snapshots: list[ResultSnapshot]) -> dict:
+def _rcv_summary(db: Session, race: Race, snapshots: list[ResultSnapshot]) -> dict:
     """Full round-by-round ranked-choice tabulation summary, built from
     ResultSnapshot.round_number-tagged rows (see ingestion/load_rcv_rounds.py)
     — every round's standings, who was eliminated after each round (derived
@@ -716,12 +747,20 @@ def _rcv_summary(snapshots: list[ResultSnapshot]) -> dict:
     final_snaps = by_round[max_round]
     most_recent = max(final_snaps, key=lambda s: s.timestamp)
     is_final = all(s.is_final for s in final_snaps)
+    expected_votes_left = _expected_votes_left(final_snaps, is_final, most_recent.pct_reporting)
+
+    projected_votes_left = projected_votes_left_year = None
+    if expected_votes_left is None and not is_final:
+        projected_votes_left, projected_votes_left_year = _projected_votes_left(db, race)
+
     return {
         "available": True,
         "is_rcv": True,
         "pct_reporting": most_recent.pct_reporting,
         "is_final": is_final,
-        "expected_votes_left": _expected_votes_left(final_snaps, is_final, most_recent.pct_reporting),
+        "expected_votes_left": expected_votes_left,
+        "projected_votes_left": projected_votes_left,
+        "projected_votes_left_year": projected_votes_left_year,
         "timestamp": most_recent.timestamp.isoformat(),
         "candidates": _sorted_candidates(final_snaps),
         "rounds": rounds,
@@ -751,9 +790,9 @@ def race_results(fips: str, race_id: int, db: Session = Depends(get_db)):
     )
     if snapshots:
         if race.is_rcv:
-            result = _rcv_summary(snapshots)
+            result = _rcv_summary(db, race, snapshots)
         else:
-            result = _round_summary(snapshots, _runoff_advanced_names(db, race), _is_blanket_primary(race))
+            result = _round_summary(db, race, snapshots, _runoff_advanced_names(db, race), _is_blanket_primary(race))
         result["title"] = race.office.title
         result["description"] = race.office.description
         result["official_text"] = race.office.official_text
@@ -798,11 +837,8 @@ def _ballot_preview(db: Session, race: Race) -> dict:
     # A real, sourced historical-turnout baseline — NOT a live estimate
     # (there's no vote data at all yet) — see turnout_service.py's module
     # docstring. None whenever no sourced data exists for this state/race
-    # yet; never a guessed fallback. The year is threaded through to the
-    # response so the frontend's disclosure copy always names the real
-    # source year rather than assuming it matches turnout_service's default.
-    projection_year = 2022  # most recent comparable midterm; keep in sync with turnout_service's default
-    projected_votes_left = turnout_service.project_expected_turnout_for_race(db, race, year=projection_year)
+    # yet; never a guessed fallback.
+    projected_votes_left, projected_votes_left_year = _projected_votes_left(db, race)
     return {
         "available": True,
         "pct_reporting": 0.0,
@@ -811,7 +847,7 @@ def _ballot_preview(db: Session, race: Race) -> dict:
         "is_blanket_primary": False,
         "no_votes_yet": True,
         "projected_votes_left": projected_votes_left,
-        "projected_votes_left_year": projection_year if projected_votes_left is not None else None,
+        "projected_votes_left_year": projected_votes_left_year,
         "candidates": [
             {
                 "name": c.name,

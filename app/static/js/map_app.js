@@ -1131,6 +1131,7 @@ function renderRaceSummary(data) {
       ${data.rounds.map(rcvRoundHtml).join("")}
       <div class="reporting">${(data.pct_reporting * 100).toFixed(0)}% reporting as of ${when}${data.is_final ? " — FINAL" : ""}</div>
       ${expectedVotesLeftHtml(data)}
+      ${projectedVotesLeftHtml(data)}
     `;
     return;
   }
@@ -1142,6 +1143,7 @@ function renderRaceSummary(data) {
     ${candidateRowsHtml(data.candidates, rowOpts)}
     <div class="reporting">${(data.pct_reporting * 100).toFixed(0)}% reporting as of ${when}${data.is_final ? " — FINAL" : ""}</div>
     ${expectedVotesLeftHtml(data)}
+    ${projectedVotesLeftHtml(data)}
   `;
 }
 
