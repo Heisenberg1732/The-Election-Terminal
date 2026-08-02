@@ -1116,6 +1116,7 @@ function renderRaceSummary(data) {
           ? "No votes cast yet — candidate list may change before Election Day."
           : "No votes cast yet — nominees based on primary results and may change before Election Day."
       }</div>
+      ${projectedVotesLeftHtml(data)}
     `;
     return;
   }
@@ -1152,6 +1153,16 @@ function renderRaceSummary(data) {
 function expectedVotesLeftHtml(data) {
   if (data.expected_votes_left === null || data.expected_votes_left === undefined) return "";
   return `<div class="expected-votes-left">${data.expected_votes_left.toLocaleString("en-US")} expected votes left.</div>`;
+}
+
+// Deliberately separate from expectedVotesLeftHtml/its styling: this is a
+// pre-election historical-turnout baseline, not derived from any vote cast
+// in this race, and must never read with the same confident phrasing as a
+// live in-progress estimate (see turnout_service.py's module docstring).
+function projectedVotesLeftHtml(data) {
+  if (data.projected_votes_left === null || data.projected_votes_left === undefined) return "";
+  const year = data.projected_votes_left_year;
+  return `<div class="projected-votes-left">~${data.projected_votes_left.toLocaleString("en-US")} votes projected${year ? ` (based on ${year} turnout)` : ""}.</div>`;
 }
 
 function fetchRaceResults(fips, raceId) {

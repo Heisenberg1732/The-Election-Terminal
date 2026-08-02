@@ -51,6 +51,19 @@ class RaceStatus(str, enum.Enum):
     CALLED = "CALLED"
 
 
+class PrimaryType(str, enum.Enum):
+    """How a state administers its primaries — see StatePrimaryType. Only
+    meaningful for turnout projection (app/services/turnout_service.py):
+    gates whether a projected primary turnout gets capped by registered-
+    party-member counts, since that cap only makes sense where voting in a
+    party's primary actually requires being registered with that party."""
+
+    OPEN = "OPEN"  # any registered voter may vote in either party's primary
+    CLOSED = "CLOSED"  # only voters registered with that party may vote in its primary
+    SEMI_CLOSED = "SEMI_CLOSED"  # unaffiliated voters may pick a party's primary; registered-party voters must vote their own
+    BLANKET = "BLANKET"  # all candidates on one nonpartisan ballot (CA/WA top-two, AK top-four, LA jungle primary)
+
+
 class State(Base):
     __tablename__ = "states"
 
@@ -436,5 +449,69 @@ class ClarityElection(Base):
     last_verified: Mapped[date] = mapped_column(Date, nullable=False)
     source_url: Mapped[str] = mapped_column(String, nullable=False)
     notes: Mapped[str | None] = mapped_column(String, nullable=True)
+
+    state: Mapped["State"] = relationship()
+
+
+class StatePrimaryType(Base):
+    """How a state administers its primaries — real, sourced, roughly-static
+    per state (see PrimaryType). Used by turnout_service.py to decide
+    whether a projected primary turnout should be capped by registered-
+    party-member counts; a state absent from this table just means that
+    cap never applies for it (not "assume open"), same disclosed-gap
+    convention as every other config table in this app.
+    """
+
+    __tablename__ = "state_primary_types"
+
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), primary_key=True)
+    primary_type: Mapped[PrimaryType] = mapped_column(Enum(PrimaryType), nullable=False)
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
+    notes: Mapped[str | None] = mapped_column(String, nullable=True)
+    last_verified: Mapped[date] = mapped_column(Date, nullable=False)
+
+    state: Mapped["State"] = relationship()
+
+
+class HistoricalTurnout(Base):
+    """Real, sourced total ballots cast in a past state election — input
+    data for turnout_service.py's pre-election "expected votes left"
+    projection on races with zero votes counted yet, never displayed
+    directly. `party` is nullable: a GENERAL total or a genuine blanket-
+    primary total isn't party-scoped, but an ordinary primary's real
+    turnout figure is (and must match `Race.party`'s own "DEM"/"REP"
+    convention to join cleanly against it).
+    """
+
+    __tablename__ = "historical_turnout"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False)
+    election_type: Mapped[ElectionType] = mapped_column(Enum(ElectionType), nullable=False)
+    year: Mapped[int] = mapped_column(Integer, nullable=False)
+    party: Mapped[str | None] = mapped_column(String, nullable=True)
+    turnout_votes: Mapped[int] = mapped_column(Integer, nullable=False)
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
+    notes: Mapped[str | None] = mapped_column(String, nullable=True)
+
+    state: Mapped["State"] = relationship()
+
+
+class RegisteredVotersByParty(Base):
+    """Real, sourced registered-voter counts by party — only meaningful (and
+    only ever populated) for CLOSED/SEMI_CLOSED states, the ones that
+    actually publish registration-by-party. Used as a sanity *cap* on a
+    projected closed-primary turnout (never as the projection's basis by
+    itself — most eligible voters don't vote in any given primary, so
+    eligible-pool size alone is a poor turnout predictor).
+    """
+
+    __tablename__ = "registered_voters_by_party"
+
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), primary_key=True)
+    party: Mapped[str] = mapped_column(String, primary_key=True)
+    registered_count: Mapped[int] = mapped_column(Integer, nullable=False)
+    as_of_date: Mapped[date] = mapped_column(Date, nullable=False)
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
 
     state: Mapped["State"] = relationship()

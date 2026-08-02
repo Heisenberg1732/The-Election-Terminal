@@ -1,0 +1,50 @@
+state_abbr,election_type,year,party,turnout_votes,source_url,notes
+AK,PRIMARY,2022,,188626,https://en.wikipedia.org/wiki/2022_Alaska_gubernatorial_election,Top-four blanket primary; combined-turnout proxy from gubernatorial contest
+CA,PRIMARY,2022,,7285230,https://elections.cdn.sos.ca.gov/sov/2024-primary/sov/05-historical-voter-reg-primary.pdf,"CA SOS official historical turnout report, June 7 2022"
+AZ,PRIMARY,2022,DEM,596027,https://en.wikipedia.org/wiki/2022_Arizona_gubernatorial_election,"AZ Dem gubernatorial primary total, used as party-turnout proxy"
+AZ,PRIMARY,2022,REP,831508,https://en.wikipedia.org/wiki/2022_Arizona_gubernatorial_election,"AZ Rep gubernatorial primary total, used as party-turnout proxy"
+CO,PRIMARY,2022,DEM,523489,https://www.coloradosos.gov/pubs/elections/Results/Abstract/2022/primary/democratic/governor.html,"Official CO SOS Dem gubernatorial primary total (Polis, unopposed)"
+CO,PRIMARY,2022,REP,633344,https://www.coloradosos.gov/pubs/elections/Results/Abstract/2022/primary/republican/governor.html,Official CO SOS Rep gubernatorial primary total
+IA,PRIMARY,2022,REP,187101,https://www.weareiowa.com/article/news/politics/elections/iowa-primary-election-2022-voter-turnout-secretary-of-state-polk-cunty-auditor/524-3deaab5c-de2d-4beb-9ab1-ef6ae4969074,IA Rep gubernatorial primary total
+IA,PRIMARY,2022,DEM,146356,https://www.weareiowa.com/article/news/politics/elections/iowa-primary-election-2022-voter-turnout-secretary-of-state-polk-cunty-auditor/524-3deaab5c-de2d-4beb-9ab1-ef6ae4969074,IA Dem gubernatorial primary total
+IA,GENERAL,2022,,1221864,https://en.wikipedia.org/wiki/2022_Iowa_gubernatorial_election,"2022 IA Governor general, full total"
+KS,PRIMARY,2022,DEM,288770,https://sos.ks.gov/elections/22elec/2022-Primary-Official-Vote-Totals.pdf,Sum of Governor primary candidates (KS SoS proxy)
+KS,PRIMARY,2022,REP,463422,https://sos.ks.gov/elections/22elec/2022-Primary-Official-Vote-Totals.pdf,Sum of Governor primary candidates (KS SoS proxy)
+KS,GENERAL,2022,,1008998,https://en.wikipedia.org/wiki/2022_Kansas_gubernatorial_election,"2022 Governor general, full total"
+ME,PRIMARY,2022,DEM,74311,https://en.wikipedia.org/wiki/2022_Maine_gubernatorial_election,
+ME,PRIMARY,2022,REP,65684,https://en.wikipedia.org/wiki/2022_Maine_gubernatorial_election,
+ME,GENERAL,2022,,676819,https://en.wikipedia.org/wiki/2022_Maine_gubernatorial_election,2022 Governor general
+MI,PRIMARY,2022,DEM,938382,https://en.wikipedia.org/wiki/2022_Michigan_gubernatorial_election,Whitmer ran unopposed
+MI,PRIMARY,2022,REP,1099273,"https://ballotpedia.org/Michigan_gubernatorial_election,_2022_(August_2_Republican_primary)","Certified total per Ballotpedia, citing official mielections.us results"
+MI,GENERAL,2022,,4391140,https://en.wikipedia.org/wiki/2022_Michigan_gubernatorial_election,"D+R nominee sum only (Whitmer 2,430,505 + Dixon 1,960,635), excludes minor candidates"
+NC,GENERAL,2022,,3689835,https://en.wikipedia.org/wiki/2022_United_States_Senate_election_in_North_Carolina,"D+R nominee sum only (Budd 1,905,786 + Beasley 1,784,049), excludes minor candidates"
+NE,PRIMARY,2022,DEM,101089,https://sos.nebraska.gov/sites/default/files/doc/elections/2022/2022%20Primary%20Canvass%20Book.pdf,NE SOS official Primary Canvass Book
+NE,PRIMARY,2022,REP,273763,https://sos.nebraska.gov/sites/default/files/doc/elections/2022/2022%20Primary%20Canvass%20Book.pdf,NE SOS official Primary Canvass Book
+NE,GENERAL,2022,,640340,https://en.wikipedia.org/wiki/2022_Nebraska_gubernatorial_election,"D+R nominee sum only (Pillen 398,334 + Blood 242,006), excludes minor candidates"
+NM,PRIMARY,2022,DEM,125238,https://en.wikipedia.org/wiki/2022_New_Mexico_gubernatorial_election,Lujan Grisham unopposed
+NM,PRIMARY,2022,REP,117551,https://en.wikipedia.org/wiki/2022_New_Mexico_gubernatorial_election,
+NM,GENERAL,2022,,712256,https://en.wikipedia.org/wiki/2022_New_Mexico_gubernatorial_election,"2022 Governor general, full total"
+NJ,PRIMARY,2022,DEM,433733,https://www.nj.gov/state/elections/assets/pdf/election-results/2022/2022-official-primary-voter-turnout.pdf,Official NJ Dept of State statewide primary turnout report
+NJ,PRIMARY,2022,REP,332279,https://www.nj.gov/state/elections/assets/pdf/election-results/2022/2022-official-primary-voter-turnout.pdf,NJ had no Senate/Governor race in 2022 (odd-year state); no GENERAL row
+NV,PRIMARY,2022,DEM,175674,https://en.wikipedia.org/wiki/2022_Nevada_gubernatorial_election,Dem gubernatorial primary total (proxy)
+NV,PRIMARY,2022,REP,228570,https://en.wikipedia.org/wiki/2022_Nevada_gubernatorial_election,Rep gubernatorial primary total (proxy)
+NV,GENERAL,2022,,979368,https://en.wikipedia.org/wiki/2022_Nevada_gubernatorial_election,"2022 Governor general, two-candidate sum (Lombardo + Sisolak)"
+NY,PRIMARY,2022,DEM,898772,https://en.wikipedia.org/wiki/2022_New_York_gubernatorial_election,Dem gubernatorial primary total
+NY,PRIMARY,2022,REP,441286,https://results.elections.ny.gov/contest/281,"Rep gubernatorial primary total, sum of listed candidates"
+NY,GENERAL,2022,,5902996,https://en.wikipedia.org/wiki/2022_New_York_gubernatorial_election,2022 Governor general (Hochul + Zeldin)
+OH,PRIMARY,2022,DEM,509146,https://en.wikipedia.org/wiki/2022_Ohio_gubernatorial_election,
+OH,PRIMARY,2022,REP,1080083,https://en.wikipedia.org/wiki/2022_Ohio_gubernatorial_election,DeWine unopposed
+OH,GENERAL,2022,,4134877,https://en.wikipedia.org/wiki/2022_Ohio_gubernatorial_election,"2022 Governor general, includes write-ins"
+PA,PRIMARY,2022,DEM,1227151,https://en.wikipedia.org/wiki/2022_Pennsylvania_gubernatorial_election,Shapiro ran unopposed
+PA,PRIMARY,2022,REP,1229528,https://en.wikipedia.org/wiki/2022_Pennsylvania_gubernatorial_election,
+PA,GENERAL,2022,,5269614,https://en.wikipedia.org/wiki/2022_Pennsylvania_gubernatorial_election,Two-candidate sum (Shapiro + Mastriano)
+TX,PRIMARY,2022,DEM,1075601,https://en.wikipedia.org/wiki/2022_Texas_gubernatorial_election,
+TX,PRIMARY,2022,REP,1954172,https://en.wikipedia.org/wiki/2022_Texas_gubernatorial_election,
+TX,GENERAL,2022,,7989214,https://en.wikipedia.org/wiki/2022_Texas_gubernatorial_election,Two-candidate sum (Abbott + O'Rourke)
+VA,PRIMARY,2022,DEM,56277,https://results.elections.virginia.gov/vaelections/2022%20June%20Democratic%20Primary/Site/Statistics/Turnout.html,Statewide total; most VA localities held no 2022 primary
+VA,PRIMARY,2022,REP,113980,https://results.elections.virginia.gov/vaelections/2022%20June%20Republican%20Primary/Site/Statistics/Turnout.html,"Statewide total; VA had no statewide Governor/Senate race in 2022, no GENERAL row"
+WA,PRIMARY,2022,,1941933,https://results.vote.wa.gov/results/20220802/turnout.html,"Combined blanket-primary turnout, all races"
+WA,GENERAL,2022,,3047900,https://en.wikipedia.org/wiki/2022_United_States_Senate_election_in_Washington,2022 US Senate general (Murray vs Smiley); no Governor race on WA's 2022 ballot
+WI,PRIMARY,2022,DEM,463065,https://en.wikipedia.org/wiki/2022_Wisconsin_gubernatorial_election,Evers ran unopposed
+WI,PRIMARY,2022,REP,693015,https://en.wikipedia.org/wiki/2022_Wisconsin_gubernatorial_election,
+WI,GENERAL,2022,,2627309,https://en.wikipedia.org/wiki/2022_Wisconsin_gubernatorial_election,Two-candidate sum (Evers + Michels)

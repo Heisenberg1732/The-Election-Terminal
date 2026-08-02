@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
 
-from app.api.routes_map import _expected_votes_left
-from app.models.election import ResultSnapshot
+from app.api.routes_map import _ballot_preview, _expected_votes_left
+from app.models.election import Candidate, ElectionType, Office, OfficeType, Race, ResultSnapshot
 
 
 def _snap(votes: int | None) -> ResultSnapshot:
@@ -39,3 +39,46 @@ def test_partial_reporting_computes_a_real_estimate():
     result = _expected_votes_left(snaps, is_final=False, pct_reporting=0.6)
     assert result == round(900 * (1 - 0.6) / 0.6)
     assert result == 600
+
+
+def _ballot_race() -> Race:
+    race = Race(id=1, office_id=1, election_type=ElectionType.PRIMARY, party="DEM", election_date=None)
+    race.office = Office(state_fips="13", type=OfficeType.GOVERNOR)
+    race.candidates = [Candidate(id=1, race_id=1, name="Jane Doe", party="DEM", incumbent=False, withdrawn=False)]
+    return race
+
+
+def test_ballot_preview_includes_projected_votes_left_when_data_exists(monkeypatch):
+    monkeypatch.setattr(
+        "app.api.routes_map.turnout_service.project_expected_turnout_for_race",
+        lambda db, race, year=2022: 123_456,
+    )
+    result = _ballot_preview(db=None, race=_ballot_race())
+    assert result["projected_votes_left"] == 123_456
+    assert result["projected_votes_left_year"] == 2022
+
+
+def test_ballot_preview_omits_projected_votes_left_when_no_data():
+    # No monkeypatch: turnout_service genuinely has no data for this
+    # unconfigured state/race, so it returns None (not a fabricated number).
+    result = _ballot_preview(db=_EmptyTurnoutSession(), race=_ballot_race())
+    assert result["projected_votes_left"] is None
+    assert result["projected_votes_left_year"] is None
+
+
+class _EmptyTurnoutSession:
+    """A fake Session that returns no rows from any query — exercises the
+    real (unmocked) turnout_service code path with genuinely absent data,
+    rather than mocking turnout_service itself."""
+
+    def query(self, model):
+        return self
+
+    def filter(self, *args, **kwargs):
+        return self
+
+    def first(self):
+        return None
+
+    def all(self):
+        return []
