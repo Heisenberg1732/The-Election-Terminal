@@ -204,9 +204,20 @@ main { height: calc(100% - 3rem - 2.2rem); }
   opacity: 0.7;
   font-style: italic;
 }
+.map-tooltip .tooltip-reporting-bar {
+  height: 4px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 2px;
+  overflow: hidden;
+  margin-top: 0.3rem;
+}
+.map-tooltip .tooltip-reporting-bar-fill {
+  height: 100%;
+  background: #06d6a0;
+}
 .map-tooltip .tooltip-reporting {
-  margin-top: 0.25rem;
-  padding-top: 0.25rem;
+  margin-top: 0.2rem;
+  padding-top: 0.15rem;
   border-top: 1px solid rgba(255, 255, 255, 0.25);
   font-size: 0.72rem;
   opacity: 0.75;
@@ -511,7 +522,19 @@ main { height: calc(100% - 3rem - 2.2rem); }
   border: 1px solid rgba(0, 0, 0, 0.15);
   background: #fff;
 }
-.county-panel .reporting { font-size: 0.75rem; color: #888; margin-top: 0.5rem; }
+.county-panel .reporting-bar {
+  height: 5px;
+  background: #e5e5e5;
+  border-radius: 3px;
+  overflow: hidden;
+  margin-top: 0.6rem;
+}
+.county-panel .reporting-bar-fill {
+  height: 100%;
+  background: #06d6a0;
+  transition: width 0.3s ease;
+}
+.county-panel .reporting { font-size: 0.75rem; color: #888; margin-top: 0.3rem; }
 .county-panel .expected-votes-left { font-size: 0.75rem; color: #888; margin-top: 0.15rem; }
 .county-panel .projected-votes-left { font-size: 0.75rem; color: #888; font-style: italic; margin-top: 0.15rem; }
 #county-detail { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #e0e0e0; }

@@ -503,6 +503,19 @@ function candidateBadges(c, { showResult = true, blanketPrimary = false } = {}) 
   return badges.join("");
 }
 
+// Small visual fill bar for "X% reporting" — same underlying pct_reporting
+// value already shown as text everywhere it's used; this is purely a visual
+// complement, never a separate data source. `tooltip: true` swaps in the
+// dark-background tooltip variant (see style.css) instead of the light
+// county-panel one.
+function reportingBarHtml(pctReporting, { tooltip = false } = {}) {
+  if (pctReporting == null) return "";
+  const pct = Math.min(100, Math.max(0, pctReporting * 100));
+  const barClass = tooltip ? "tooltip-reporting-bar" : "reporting-bar";
+  const fillClass = tooltip ? "tooltip-reporting-bar-fill" : "reporting-bar-fill";
+  return `<div class="${barClass}"><div class="${fillClass}" style="width:${pct}%"></div></div>`;
+}
+
 function countyTooltipHtml(props) {
   if (!props.has_results) {
     return `<strong>${props.name}</strong><br>No results reported for this county`;
@@ -528,7 +541,7 @@ function countyTooltipHtml(props) {
     ? `<div class="tooltip-margin">Margin: ${(props.margin * 100).toFixed(1)} pts</div>`
     : "";
   const reportingLine = props.pct_reporting != null
-    ? `<div class="tooltip-reporting">${(props.pct_reporting * 100).toFixed(0)}% reporting${props.is_final ? " — FINAL" : ""}</div>`
+    ? `${reportingBarHtml(props.pct_reporting, { tooltip: true })}<div class="tooltip-reporting">${(props.pct_reporting * 100).toFixed(0)}% reporting${props.is_final ? " — FINAL" : ""}</div>`
     : "";
   return `<strong>${props.name}</strong>${rows}${moreLine}${marginLine}${reportingLine}`;
 }
@@ -689,6 +702,7 @@ function showCountyDetail(countyFips, countyName) {
         <h4>${countyName}</h4>
         ${rcvCaveat}
         ${candidateRowsHtml(data.candidates, { showResult: false, countyLevel: true, blanketPrimary: !!data.is_blanket_primary })}
+        ${reportingBarHtml(data.pct_reporting)}
         <div class="reporting">${(data.pct_reporting * 100).toFixed(0)}% reporting${data.is_final ? " — FINAL" : ""}</div>
       `;
     });
@@ -1132,6 +1146,7 @@ function renderRaceSummary(data) {
     raceSummaryEl.innerHTML = `
       <h3>Statewide Results — Ranked-Choice Tabulation</h3>
       ${data.rounds.map(rcvRoundHtml).join("")}
+      ${reportingBarHtml(data.pct_reporting)}
       <div class="reporting">${(data.pct_reporting * 100).toFixed(0)}% reporting as of ${when}${data.is_final ? " — FINAL" : ""}</div>
       ${expectedVotesLeftHtml(data)}
       ${projectedVotesLeftHtml(data)}
@@ -1144,6 +1159,7 @@ function renderRaceSummary(data) {
     ${modeledScenarioBadgeHtml(data)}
     ${measureHeaderHtml(data) || "<h3>Statewide Results</h3>"}
     ${candidateRowsHtml(data.candidates, rowOpts)}
+    ${reportingBarHtml(data.pct_reporting)}
     <div class="reporting">${(data.pct_reporting * 100).toFixed(0)}% reporting as of ${when}${data.is_final ? " — FINAL" : ""}</div>
     ${expectedVotesLeftHtml(data)}
     ${projectedVotesLeftHtml(data)}
