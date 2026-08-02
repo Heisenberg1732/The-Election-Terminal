@@ -21,6 +21,16 @@ import pandas as pd
 import requests
 from shapely.geometry import MultiPolygon
 
+# Force the fiona I/O backend instead of geopandas' default (pyogrio):
+# pyogrio's bundled sqlite3 DLL gets blocked by Windows Smart App Control on
+# this machine (unsigned binary, "did not meet the Enterprise signing level
+# requirements" per Microsoft-Windows-CodeIntegrity/Operational) once Smart
+# App Control has moved from evaluation to fully-on enforcement, which per
+# Microsoft can only be reverted by reinstalling Windows -- not something to
+# ask of a dev machine over a single dependency. fiona reads the exact same
+# shapefiles/GeoJSON with no functional difference here.
+gpd.options.io_engine = "fiona"
+
 from app.db import SessionLocal, init_db
 from app.geo.state_timezones import STATE_TIMEZONES
 from app.models.election import County, District, State
