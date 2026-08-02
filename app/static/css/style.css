@@ -254,7 +254,7 @@ main { height: calc(100% - 3rem - 2.2rem); }
   height: 100%;
 }
 .app-layout.state-mode {
-  grid-template-columns: 240px 1fr 300px;
+  grid-template-columns: 264px 1fr 300px;
 }
 
 .race-selector, .county-panel { display: none; }
@@ -269,7 +269,7 @@ main { height: calc(100% - 3rem - 2.2rem); }
    blank. Placed after the .state-mode rules above so it wins the
    (equal-specificity) cascade. */
 .app-layout.margin-map-mode {
-  grid-template-columns: 240px 1fr;
+  grid-template-columns: 264px 1fr;
 }
 .app-layout.margin-map-mode .county-panel {
   display: none;
@@ -288,7 +288,7 @@ main { height: calc(100% - 3rem - 2.2rem); }
    instant no scenario is selected. Placed after .margin-map-mode's rules so
    it wins the cascade when both classes are present. */
 .app-layout.margin-map-mode.scenario-active {
-  grid-template-columns: 240px 1fr 300px;
+  grid-template-columns: 264px 1fr 300px;
 }
 .app-layout.margin-map-mode.scenario-active .county-panel,
 .app-layout.margin-map-mode.scenario-active #county-detail-panel {
@@ -465,10 +465,16 @@ main { height: calc(100% - 3rem - 2.2rem); }
 }
 
 .county-panel .hint, .race-selector .hint { color: #888; font-size: 0.85rem; }
-.county-panel h3, .county-panel h4 { margin-top: 0; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: #555; }
+/* #county-detail (the per-county click results) sits inside .race-selector,
+   not .county-panel — same cross-scope situation as
+   .national-polling-panel above, so its rules are duplicated here rather
+   than reached automatically. */
+.county-panel h3, .county-panel h4,
+#county-detail h3, #county-detail h4 { margin-top: 0; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: #555; }
 .county-panel h4.round-label { margin-top: 0.9rem; padding-top: 0.6rem; border-top: 1px dashed #ddd; color: #888; }
 .county-panel h4.round-label:first-child { margin-top: 0; padding-top: 0; border-top: none; }
-.county-panel .candidate-row {
+.county-panel .candidate-row,
+#county-detail .candidate-row {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
@@ -481,9 +487,12 @@ main { height: calc(100% - 3rem - 2.2rem); }
 /* The vote-share/status value (e.g. "This race is uncontested") never
    breaks mid-phrase — it either sits on the same line with a minimum gap
    from the candidate name, or wraps down to its own full line. */
-.county-panel .candidate-row > span:last-child { white-space: nowrap; margin-left: auto; }
-.county-panel .candidate-row.winner { background: rgba(6, 214, 160, 0.12); border-bottom-color: rgba(6, 214, 160, 0.4); font-weight: 600; }
-.county-panel .candidate-row.advanced { background: rgba(255, 209, 102, 0.15); border-bottom-color: rgba(255, 209, 102, 0.5); }
+.county-panel .candidate-row > span:last-child,
+#county-detail .candidate-row > span:last-child { white-space: nowrap; margin-left: auto; }
+.county-panel .candidate-row.winner,
+#county-detail .candidate-row.winner { background: rgba(6, 214, 160, 0.12); border-bottom-color: rgba(6, 214, 160, 0.4); font-weight: 600; }
+.county-panel .candidate-row.advanced,
+#county-detail .candidate-row.advanced { background: rgba(255, 209, 102, 0.15); border-bottom-color: rgba(255, 209, 102, 0.5); }
 .rcv-round + .rcv-round { margin-top: 0.5rem; }
 .rcv-eliminated { font-size: 0.75rem; color: #b2182b; margin: 0.3rem 0 0.5rem; font-style: italic; }
 .badge {
@@ -522,23 +531,37 @@ main { height: calc(100% - 3rem - 2.2rem); }
   border: 1px solid rgba(0, 0, 0, 0.15);
   background: #fff;
 }
-.county-panel .reporting-bar {
+.county-panel .reporting-bar,
+#county-detail .reporting-bar {
   height: 5px;
   background: #e5e5e5;
   border-radius: 3px;
   overflow: hidden;
   margin-top: 0.6rem;
 }
-.county-panel .reporting-bar-fill {
+.county-panel .reporting-bar-fill,
+#county-detail .reporting-bar-fill {
   height: 100%;
   background: #06d6a0;
   transition: width 0.3s ease;
 }
-.county-panel .reporting { font-size: 0.75rem; color: #888; margin-top: 0.3rem; }
+.county-panel .reporting,
+#county-detail .reporting { font-size: 0.75rem; color: #888; margin-top: 0.3rem; }
 .county-panel .expected-votes-left { font-size: 0.75rem; color: #888; margin-top: 0.15rem; }
 .county-panel .projected-votes-left { font-size: 0.75rem; color: #888; font-style: italic; margin-top: 0.15rem; }
-#county-detail { margin-top: 1rem; padding-top: 1rem; border-top: 1px solid #e0e0e0; }
+/* A distinct card, matching #race-list li's rounded-card treatment, so the
+   selected county's results read as one clearly separate block from the
+   race list above rather than just more items in the same list. */
+#county-detail {
+  margin-top: 1rem;
+  padding: 0.85rem;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
 #county-detail:empty { margin: 0; padding: 0; border: none; }
+#county-detail h4 { margin-bottom: 0.4rem; }
+#county-detail .candidate-row:last-of-type { border-bottom: none; }
 
 #polling-summary { margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid #e0e0e0; }
 #polling-summary:empty { margin: 0; padding: 0; border: none; }
