@@ -204,6 +204,13 @@ main { height: calc(100% - 3rem - 2.2rem); }
   opacity: 0.7;
   font-style: italic;
 }
+.map-tooltip .tooltip-reporting {
+  margin-top: 0.25rem;
+  padding-top: 0.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 0.72rem;
+  opacity: 0.75;
+}
 .map-tooltip .tooltip-key-race {
   font-size: 0.7rem;
   font-weight: 700;

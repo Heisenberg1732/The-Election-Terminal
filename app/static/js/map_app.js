@@ -527,7 +527,10 @@ function countyTooltipHtml(props) {
   const marginLine = props.margin != null
     ? `<div class="tooltip-margin">Margin: ${(props.margin * 100).toFixed(1)} pts</div>`
     : "";
-  return `<strong>${props.name}</strong>${rows}${moreLine}${marginLine}`;
+  const reportingLine = props.pct_reporting != null
+    ? `<div class="tooltip-reporting">${(props.pct_reporting * 100).toFixed(0)}% reporting${props.is_final ? " — FINAL" : ""}</div>`
+    : "";
+  return `<strong>${props.name}</strong>${rows}${moreLine}${marginLine}${reportingLine}`;
 }
 
 function renderCounties(geojson) {
