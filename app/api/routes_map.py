@@ -885,7 +885,7 @@ def county_detail(fips: str, race_id: int, county_fips: str, db: Session = Depen
     # uses the plain single-result summary — but the frontend still needs to
     # know the statewide race was RCV, to caveat that this isn't the final
     # county-level picture.
-    result = _round_summary(snapshots, _runoff_advanced_names(db, race), _is_blanket_primary(race))
+    result = _round_summary(db, race, snapshots, _runoff_advanced_names(db, race), _is_blanket_primary(race))
     result["is_rcv_statewide"] = race.is_rcv
     return result
 
