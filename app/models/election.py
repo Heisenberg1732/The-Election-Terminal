@@ -453,6 +453,58 @@ class ClarityElection(Base):
     state: Mapped["State"] = relationship()
 
 
+class ClarityCountyElection(Base):
+    """Per-county Clarity config for a state with no unified statewide feed
+    (e.g. Michigan, where each county runs its own independent Clarity
+    account) — app/services/results_provider.py's Michigan provider sums
+    across whatever counties have a row here, and only those counties;
+    every other county in the state is a disclosed, real gap (no fabricated
+    statewide total), not silently treated as zero.
+    """
+
+    __tablename__ = "clarity_county_elections"
+
+    county_fips: Mapped[str] = mapped_column(ForeignKey("counties.fips"), primary_key=True)
+    site_code: Mapped[str] = mapped_column(String, nullable=False)
+    election_id: Mapped[str] = mapped_column(String, nullable=False)
+    last_verified: Mapped[date] = mapped_column(Date, nullable=False)
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
+    notes: Mapped[str | None] = mapped_column(String, nullable=True)
+
+    county: Mapped["County"] = relationship()
+
+
+class EnhancedVotingElection(Base):
+    """Which Enhanced Voting (app.enhancedvoting.com-family) election backs
+    a state's live results, for app/services/enhanced_voting_client.py.
+    Same config-not-election-data category as ClarityElection.
+
+    Unlike Clarity (one election per state), a state can run multiple
+    concurrent partisan primaries on the same night, each a separate
+    Enhanced Voting "election" with its own identifier (e.g. Virginia's
+    2026 Republican and Democratic Senate primaries are two different
+    elections on the same site) — so this has an autoincrement id rather
+    than state_fips as the primary key, and `party` optionally scopes a row
+    to one party's primary so a Race can be matched to the right one.
+    """
+
+    __tablename__ = "enhanced_voting_elections"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False)
+    base_url: Mapped[str] = mapped_column(String, nullable=False)
+    # The site's own election identifier — a human-readable slug (Virginia:
+    # "2026-August-Republican-Primary") or a plain date (Washington:
+    # "20260804"); never guessed, always taken from a real, live-verified URL.
+    election_id: Mapped[str] = mapped_column(String, nullable=False)
+    party: Mapped[str | None] = mapped_column(String, nullable=True)
+    last_verified: Mapped[date] = mapped_column(Date, nullable=False)
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
+    notes: Mapped[str | None] = mapped_column(String, nullable=True)
+
+    state: Mapped["State"] = relationship()
+
+
 class StatePrimaryType(Base):
     """How a state administers its primaries — real, sourced, roughly-static
     per state (see PrimaryType). Used by turnout_service.py to decide

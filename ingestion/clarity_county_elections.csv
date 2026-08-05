@@ -1,0 +1,4 @@
+county_fips,site_code,election_id,last_verified,source_url,notes
+26049,126773,377694,2026-08-04,https://results.enr.clarityelections.com/MI/Genesee/126773/,"Genesee County, MI. Live-verified 2026-08-04: real 2026 primary contests (DEM/REP US Senate: El-Sayed/McMorrow/Stevens vs. Rogers)."
+26099,126774,377645,2026-08-04,https://results.enr.clarityelections.com/MI/Macomb/126774/,"Macomb County, MI. Live-verified 2026-08-04: same real contests as Genesee."
+26139,126772,377688,2026-08-04,https://results.enr.clarityelections.com/MI/Ottawa/126772/,"Ottawa County, MI. Live-verified 2026-08-04: same real contests as Genesee/Macomb. Only 3 of Michigan's 83 counties are covered -- a real, disclosed partial-coverage gap, not the statewide total. Wayne/Oakland (largest counties) unresolved or stale; do not add without live re-verification."
