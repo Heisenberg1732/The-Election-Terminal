@@ -36,7 +36,7 @@ HEADERS = {"User-Agent": USER_AGENT}
 # get polled in the same live_updater cycle — cache each state's summary.json
 # briefly so they share one HTTP round trip instead of one each.
 CACHE_TTL_SECONDS = 20
-_cache: dict[tuple[str, str], tuple[float, list[dict]]] = {}
+_cache: dict[tuple[str, ...], tuple[float, list[dict]]] = {}
 
 
 @dataclass(frozen=True)
@@ -73,6 +73,34 @@ async def fetch_summary(client: httpx.AsyncClient, site_code: str, election_id: 
     )
     summary_resp.raise_for_status()
     contests = summary_resp.json()
+
+    _cache[key] = (now, contests)
+    return contests
+
+
+async def fetch_county_summary(
+    client: httpx.AsyncClient, state_abbr: str, county_name: str, site_code: str, election_id: str
+) -> list[dict]:
+    """Direct summary.json fetch for a per-county Clarity instance (e.g. a
+    Michigan county, which runs its own independent account rather than
+    sharing one statewide site) -- skips the version-discovery step
+    fetch_summary() does above. Verified live (Aug 4, 2026) that these
+    per-county accounts serve the current summary.json directly at this
+    path with no intervening version subfolder; same CH/V/PCT/W/TP/PR
+    contest shape either way.
+    """
+    key = (state_abbr, county_name, site_code, election_id)
+    now = time.monotonic()
+    cached = _cache.get(key)
+    if cached is not None and now - cached[0] < CACHE_TTL_SECONDS:
+        return cached[1]
+
+    resp = await client.get(
+        f"{BASE_URL}/{state_abbr}/{county_name}/{site_code}/{election_id}/json/en/summary.json",
+        headers=HEADERS,
+    )
+    resp.raise_for_status()
+    contests = resp.json()
 
     _cache[key] = (now, contests)
     return contests
