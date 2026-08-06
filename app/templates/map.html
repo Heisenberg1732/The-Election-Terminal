@@ -9,6 +9,7 @@
     <button data-office="HOUSE" type="button">House</button>
     <button data-office="GOVERNOR" type="button">Governor</button>
     <button data-office="MARGIN_MAP" type="button">Margin Maps</button>
+    <button data-office="VOTER_POPULATION" type="button">Voter Population Map</button>
   </div>
   <span class="state-name" id="topbar-state-name">{% if state_name %}{{ state_name }}{% endif %}</span>
   <span class="key-race-badge" id="topbar-key-race-badge" style="display:none;">★ KEY RACE</span>
@@ -56,6 +57,10 @@
       </div>
       <div class="county-detail-panel" id="county-detail-panel">
         <div id="county-detail"></div>
+      </div>
+      <div id="voter-population-sidebar">
+        <h2>Voter Population Map</h2>
+        <p class="hint">County-level voter population data coming soon.</p>
       </div>
     </aside>
     <div id="map" class="map">

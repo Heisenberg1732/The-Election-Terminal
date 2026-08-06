@@ -281,6 +281,23 @@ main { height: calc(100% - 3rem - 2.2rem); }
 #margin-map-sidebar { display: none; }
 .app-layout.margin-map-mode #margin-map-sidebar { display: block; }
 
+/* Voter Population Map: same shell as Margin Maps — a shown map with no
+   office/race picker or result panel — but with no scenario-active
+   restoration, since there's no data (and so no selectable race) here at
+   all yet. */
+.app-layout.voter-population-mode {
+  grid-template-columns: 264px 1fr;
+}
+.app-layout.voter-population-mode .county-panel {
+  display: none;
+}
+.app-layout.voter-population-mode #state-office-toggle,
+.app-layout.voter-population-mode #county-detail-panel {
+  display: none;
+}
+#voter-population-sidebar { display: none; }
+.app-layout.voter-population-mode #voter-population-sidebar { display: block; }
+
 /* A Margin Map scenario (Hypothetical GOP/Dem Win) is a real selected race
    under the hood, so its results deserve the normal results/county-detail
    panels back — restores the 3-column layout and re-shows both panels only
