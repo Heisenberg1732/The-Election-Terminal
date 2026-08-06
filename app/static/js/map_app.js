@@ -142,6 +142,7 @@ const houseSidebarHintEl = document.getElementById("house-sidebar-hint");
 const districtListEl = document.getElementById("district-list");
 const marginMapSidebarEl = document.getElementById("margin-map-sidebar");
 const marginScenarioToggleEl = document.getElementById("margin-scenario-toggle");
+const voterPopulationSidebarEl = document.getElementById("voter-population-sidebar");
 const stateOfficeOtherBtn = document.getElementById("state-office-other-btn");
 const stateOfficeOtherMenu = document.getElementById("state-office-other-menu");
 
@@ -295,6 +296,7 @@ function officeTypeLabel(officeType = currentNationalOfficeType) {
   if (officeType === "SECRETARY_OF_STATE") return "Secretary of State";
   if (officeType === "BALLOT_MEASURE") return "Ballot Measure";
   if (officeType === "MARGIN_MAP") return "Margin Map";
+  if (officeType === "VOTER_POPULATION") return "Voter Population Map";
   return "House";
 }
 
@@ -303,7 +305,9 @@ function statusColor(feature) {
   // derive a status/key-race verdict from) — every state gets the same
   // neutral fill and stays fully clickable regardless. The actual margin
   // data lives one level down, per county, once that's wired up.
-  if (currentNationalOfficeType === "MARGIN_MAP") return NO_RESULT_COLOR;
+  // Voter Population Map is the same story for a different reason: no data
+  // has been wired in yet at all.
+  if (currentNationalOfficeType === "MARGIN_MAP" || currentNationalOfficeType === "VOTER_POPULATION") return NO_RESULT_COLOR;
   if (feature.properties.is_key_race) return KEY_RACE_COLOR;
   const status = feature.properties.status; // NO_DATA | UPCOMING | LIVE | CALLED
   if (status === "NO_DATA") return STATUS_COLORS.NO_DATA;
@@ -327,6 +331,9 @@ function formatCountdown(ms) {
 function nationalTooltipHtml(props) {
   if (currentNationalOfficeType === "MARGIN_MAP") {
     return `<strong>${props.name}</strong><br>Click to view Margin Map for ${props.name}`;
+  }
+  if (currentNationalOfficeType === "VOTER_POPULATION") {
+    return `<strong>${props.name}</strong><br>Click to view Voter Population Map for ${props.name}`;
   }
   const officeLabel = officeTypeLabel();
   const keyRaceLine = props.is_key_race ? `<div class="tooltip-key-race">★ KEY RACE</div>` : "";
@@ -383,11 +390,13 @@ function fetchNationalGeojson(officeType = currentNationalOfficeType) {
     nationalGeojson = nationalGeojsonCache[officeType];
     return Promise.resolve(nationalGeojson);
   }
-  // Margin Maps isn't backed by any one office (no Senate/House/Governor
-  // race to scope the request to) — just the plain state boundaries, since
-  // statusColor()/the click handler ignore every per-state race property
-  // for this mode anyway.
-  const url = officeType === "MARGIN_MAP" ? "/api/states.geojson" : `/api/states.geojson?office_type=${officeType}`;
+  // Margin Maps and Voter Population Map aren't backed by any one office
+  // (no Senate/House/Governor race to scope the request to) — just the
+  // plain state boundaries, since statusColor()/the click handler ignore
+  // every per-state race property for these modes anyway.
+  const url = (officeType === "MARGIN_MAP" || officeType === "VOTER_POPULATION")
+    ? "/api/states.geojson"
+    : `/api/states.geojson?office_type=${officeType}`;
   return fetch(url)
     .then((r) => {
       if (!r.ok) return r.json().then((body) => Promise.reject(body));
@@ -430,7 +439,8 @@ function renderNational() {
     // rollup came back NO_DATA (which shouldn't happen post-seeding, but
     // isn't the right signal to gate district navigation on either way).
     .classed("no-data", (d) =>
-      currentNationalOfficeType !== "HOUSE" && currentNationalOfficeType !== "MARGIN_MAP" && d.properties.status === "NO_DATA")
+      currentNationalOfficeType !== "HOUSE" && currentNationalOfficeType !== "MARGIN_MAP" &&
+      currentNationalOfficeType !== "VOTER_POPULATION" && d.properties.status === "NO_DATA")
     .on("mousemove", (event, d) => {
       tooltip.style.display = "block";
       tooltip.style.left = `${event.pageX + 12}px`;
@@ -443,7 +453,7 @@ function renderNational() {
       stopCountdownTimer();
     })
     .on("click", (event, d) => {
-      if (currentNationalOfficeType === "HOUSE" || currentNationalOfficeType === "MARGIN_MAP") {
+      if (currentNationalOfficeType === "HOUSE" || currentNationalOfficeType === "MARGIN_MAP" || currentNationalOfficeType === "VOTER_POPULATION") {
         zoomIntoState(d.properties.fips, d.properties.name);
         return;
       }
@@ -1249,7 +1259,7 @@ const STATEWIDE_OFFICE_FALLBACK_ORDER = ["SENATE", "GOVERNOR", "LIEUTENANT_GOVER
 // off if it's later shown something it *can* display) — zoomOutToNational
 // falls back to Senate rather than trying to render an office the national
 // toggle doesn't offer.
-const NATIONAL_OFFICE_TYPES = ["SENATE", "HOUSE", "GOVERNOR", "MARGIN_MAP"];
+const NATIONAL_OFFICE_TYPES = ["SENATE", "HOUSE", "GOVERNOR", "MARGIN_MAP", "VOTER_POPULATION"];
 
 function updateOfficeToggleAvailability(races) {
   const available = new Set(races.map((r) => r.office_type));
@@ -1551,7 +1561,7 @@ function zoomIntoState(fips, name) {
   if (currentNationalOfficeType === "HOUSE") {
     fetchAndCacheRaces(fips);
     fetchDistricts(fips);
-  } else if (currentNationalOfficeType === "MARGIN_MAP") {
+  } else if (currentNationalOfficeType === "MARGIN_MAP" || currentNationalOfficeType === "VOTER_POPULATION") {
     // No race to select in this mode — just the county boundaries.
     loadCounties(fips, null);
   } else {
@@ -1563,6 +1573,8 @@ function zoomIntoState(fips, name) {
     ? () => enterHouseView(fips, name)
     : currentNationalOfficeType === "MARGIN_MAP"
     ? () => enterMarginMapView(fips, name)
+    : currentNationalOfficeType === "VOTER_POPULATION"
+    ? () => enterVoterPopulationView(fips, name)
     : () => enterStateView(fips, name, currentNationalOfficeType);
 
   if (!node) {
@@ -1619,6 +1631,7 @@ function enterStateView(fips, name, initialOfficeType = "SENATE") {
   setBackButtonLabel("US Map");
   appLayout.classList.add("state-mode");
   appLayout.classList.remove("margin-map-mode"); // defensive — in case the previous view was a Margin Map
+  appLayout.classList.remove("voter-population-mode"); // defensive — in case the previous view was Voter Population Map
   if (nationalPollingPanelEl) nationalPollingPanelEl.classList.add("hidden");
   if (nationalOfficeToggleEl) nationalOfficeToggleEl.classList.add("hidden");
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
@@ -1685,6 +1698,53 @@ function enterMarginMapView(fips, name) {
 
   const url = `/state/${fips}`;
   if (window.location.pathname !== url) window.history.pushState({ fips, marginMap: true }, "", url);
+
+  countyLayer.style("display", null).attr("opacity", 0);
+
+  loadCounties(fips, null).then(() => {
+    nationalLayer.style("display", "none");
+    countyLayer.transition().duration(FADE_DURATION).attr("opacity", 1);
+  });
+}
+
+// Voter Population Map's state view: same shell as Margin Map's (plain
+// county boundaries, no office/race picker or result panel) since no data
+// has been wired in yet — just the map and access to every state's
+// counties. Extend this once population data actually lands.
+function enterVoterPopulationView(fips, name) {
+  resetZoom();
+  mode = "state";
+  currentStateFips = fips;
+  selectedRaceId = null;
+  selectedRaceElectionType = null;
+  selectedRaceIsBlanketPrimary = false;
+  resetCandidateColorMap();
+
+  appLayout.classList.add("state-mode");
+  appLayout.classList.add("voter-population-mode");
+  appLayout.classList.remove("margin-map-mode");
+  appLayout.classList.remove("scenario-active");
+  if (nationalPollingPanelEl) nationalPollingPanelEl.classList.add("hidden");
+  if (nationalOfficeToggleEl) nationalOfficeToggleEl.classList.add("hidden");
+  if (zoomControlEl) zoomControlEl.classList.remove("hidden");
+  // election-sidebar/house-sidebar/margin-map-sidebar carry inline display
+  // styles left over from whichever view was last shown that would
+  // otherwise outrank the CSS .voter-population-mode rule.
+  if (electionSidebarEl) electionSidebarEl.style.display = "none";
+  if (houseSidebarEl) houseSidebarEl.style.display = "none";
+  if (marginMapSidebarEl) marginMapSidebarEl.style.display = "none";
+  if (topbarKeyRaceBadge) topbarKeyRaceBadge.style.display = "none";
+  if (topbarDistrictPvi) topbarDistrictPvi.style.display = "none";
+  raceSummaryEl.innerHTML = "";
+  if (pollingSummaryEl) pollingSummaryEl.innerHTML = "";
+  countyDetailEl.innerHTML = "";
+
+  setBackButtonLabel("US Map");
+  if (topbarStateName) topbarStateName.textContent = name || "";
+  document.title = `${name || ""} — Voter Population Map — 2026 Midterms`.trim();
+
+  const url = `/state/${fips}`;
+  if (window.location.pathname !== url) window.history.pushState({ fips, voterPopulation: true }, "", url);
 
   countyLayer.style("display", null).attr("opacity", 0);
 
@@ -1803,6 +1863,7 @@ function zoomOutToNational() {
   setBackButtonLabel("US Map");
   appLayout.classList.remove("state-mode");
   appLayout.classList.remove("margin-map-mode");
+  appLayout.classList.remove("voter-population-mode");
   if (zoomControlEl) zoomControlEl.classList.add("hidden");
   if (nationalOfficeToggleEl) {
     nationalOfficeToggleEl.classList.remove("hidden");
@@ -2156,6 +2217,7 @@ function enterHouseView(fips, name) {
   setBackButtonLabel("US Map");
   appLayout.classList.add("state-mode");
   appLayout.classList.remove("margin-map-mode"); // defensive — in case the previous view was a Margin Map
+  appLayout.classList.remove("voter-population-mode"); // defensive — in case the previous view was Voter Population Map
   if (nationalPollingPanelEl) nationalPollingPanelEl.classList.add("hidden");
   if (nationalOfficeToggleEl) nationalOfficeToggleEl.classList.add("hidden");
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
@@ -2259,6 +2321,10 @@ function enterStateViaHistory(fips) {
   nationalLayer.style("display", "none");
   if (currentNationalOfficeType === "MARGIN_MAP") {
     enterMarginMapView(fips, feature ? feature.properties.name : "");
+    return;
+  }
+  if (currentNationalOfficeType === "VOTER_POPULATION") {
+    enterVoterPopulationView(fips, feature ? feature.properties.name : "");
     return;
   }
   enterStateView(fips, feature ? feature.properties.name : "", currentNationalOfficeType);
