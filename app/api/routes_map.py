@@ -22,6 +22,7 @@ from app.geo.load_boundaries import (
 from app.models.election import (
     Candidate,
     County,
+    CountyVoterRegistration,
     District,
     ElectionType,
     Office,
@@ -332,6 +333,56 @@ def state_counties_geojson(fips: str, race_id: int | None = None, db: Session = 
                     "is_final": leader.is_final,
                     "candidates": _sorted_candidates(latest, advanced_names, is_blanket),
                 })
+
+        features.append({"type": "Feature", "geometry": geom, "properties": props})
+
+    return JSONResponse({"type": "FeatureCollection", "features": features})
+
+
+@router.get("/api/state/{fips}/voter-registration.geojson")
+def state_voter_registration_geojson(fips: str, db: Session = Depends(get_db)):
+    """Total registered voters per county (regardless of party), for the
+    Voter Population Map. A county with no CountyVoterRegistration row is a
+    real, disclosed data gap (has_data: false) — never a fabricated 0.
+    pct_of_state is each county's share of the sum of every county that DOES
+    have data in this state, not of some estimated true total.
+    """
+    state = db.get(State, fips)
+    if state is None:
+        raise HTTPException(status_code=404, detail="Unknown state FIPS code")
+
+    counties = db.query(County).filter(County.state_fips == fips).all()
+    if not counties:
+        if state.abbr == "ME":
+            seed_townships_for_maine(db)
+        else:
+            seed_counties_for_state(db, fips)
+        counties = db.query(County).filter(County.state_fips == fips).all()
+
+    reg_by_county = {
+        r.county_fips: r
+        for r in db.query(CountyVoterRegistration)
+        .filter(CountyVoterRegistration.county_fips.in_([c.fips for c in counties]))
+        .all()
+    }
+    state_total = sum(r.registered_voters for r in reg_by_county.values())
+
+    features = []
+    for county in counties:
+        if not county.geometry_geojson:
+            continue
+        geom = json.loads(county.geometry_geojson)["features"][0]["geometry"]
+
+        reg = reg_by_county.get(county.fips)
+        props = {"fips": county.fips, "name": county.name, "has_data": False}
+        if reg is not None:
+            props.update({
+                "has_data": True,
+                "registered_voters": reg.registered_voters,
+                "pct_of_state": (reg.registered_voters / state_total) if state_total else None,
+                "as_of_date": reg.as_of_date.isoformat(),
+                "source_url": reg.source_url,
+            })
 
         features.append({"type": "Feature", "geometry": geom, "properties": props})
 

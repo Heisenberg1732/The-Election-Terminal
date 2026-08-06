@@ -209,6 +209,7 @@ let currentNationalOfficeType = "SENATE"; // "SENATE" | "GOVERNOR" | "HOUSE" | "
 let noDataBannerTimeout = null; // auto-hides the "no race here" banner from clicking a non-drillable state
 const countyGeojsonCache = {};
 const racesCache = {};
+const voterPopulationGeojsonCache = {}; // state fips -> voter-registration.geojson
 
 // House mode's drill-down goes one level deeper than Senate/Governor's
 // (national -> districts -> a district's counties, vs. national ->
@@ -616,6 +617,89 @@ function loadCounties(fips, raceId) {
         extendCandidateColorMapFromCounties(geojson);
       }
       renderCounties(geojson);
+      return geojson;
+    });
+}
+
+// White (least) -> black (most) by each county's registered-voter count,
+// scaled to the state's own min/max (not a fixed national scale) since the
+// point is relative standing within the state, not an absolute count.
+// Counties with no sourced data yet get the same neutral "no data" fill
+// used everywhere else in the app, never an invented shade.
+function voterPopulationScale(geojson) {
+  const values = (geojson.features || [])
+    .filter((f) => f.properties.has_data)
+    .map((f) => f.properties.registered_voters);
+  if (!values.length) return () => NO_RESULT_COLOR;
+  const min = Math.min(...values);
+  const max = Math.max(...values);
+  if (min === max) {
+    return (feature) => (feature.properties.has_data ? "rgb(128,128,128)" : NO_RESULT_COLOR);
+  }
+  const scale = d3.scaleLinear().domain([min, max]).range([255, 0]).clamp(true);
+  return (feature) => {
+    if (!feature.properties.has_data) return NO_RESULT_COLOR;
+    const v = Math.round(scale(feature.properties.registered_voters));
+    return `rgb(${v},${v},${v})`;
+  };
+}
+
+function voterPopulationTooltipHtml(props) {
+  if (!props.has_data) {
+    return `<strong>${props.name}</strong><br>No voter registration data yet`;
+  }
+  const pct = props.pct_of_state != null ? `${(props.pct_of_state * 100).toFixed(1)}%` : "—";
+  return `<strong>${props.name}</strong><br>${props.registered_voters.toLocaleString()} registered voters<br>${pct} of state total`;
+}
+
+function renderVoterPopulationCounties(geojson) {
+  const { width, height } = dims();
+  svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
+  updateZoomExtents(width, height);
+  const pad = Math.min(width, height) * MAP_PADDING_RATIO;
+  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const path = d3.geoPath(projection);
+  const colorFor = voterPopulationScale(geojson);
+
+  const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
+
+  const showTooltip = (event, d) => {
+    tooltip.style.display = "block";
+    tooltip.style.left = `${event.pageX + 12}px`;
+    tooltip.style.top = `${event.pageY + 12}px`;
+    tooltip.innerHTML = voterPopulationTooltipHtml(d.properties);
+  };
+
+  paths
+    .enter()
+    .append("path")
+    .attr("class", "county-path")
+    .merge(paths)
+    .attr("d", path)
+    .attr("fill", colorFor)
+    .on("mousemove", showTooltip)
+    .on("mouseleave", () => {
+      tooltip.style.display = "none";
+    })
+    // Click shows the same info as hover — needed on touch devices with no
+    // hover state, and matches hovering exactly rather than opening a
+    // separate panel (there's no county-detail panel in this mode).
+    .on("click", showTooltip);
+
+  paths.exit().remove();
+}
+
+function loadVoterPopulationCounties(fips) {
+  if (voterPopulationGeojsonCache[fips]) {
+    const geojson = voterPopulationGeojsonCache[fips];
+    renderVoterPopulationCounties(geojson);
+    return Promise.resolve(geojson);
+  }
+  return fetch(`/api/state/${fips}/voter-registration.geojson`)
+    .then((r) => r.json())
+    .then((geojson) => {
+      voterPopulationGeojsonCache[fips] = geojson;
+      renderVoterPopulationCounties(geojson);
       return geojson;
     });
 }
@@ -1561,9 +1645,11 @@ function zoomIntoState(fips, name) {
   if (currentNationalOfficeType === "HOUSE") {
     fetchAndCacheRaces(fips);
     fetchDistricts(fips);
-  } else if (currentNationalOfficeType === "MARGIN_MAP" || currentNationalOfficeType === "VOTER_POPULATION") {
+  } else if (currentNationalOfficeType === "MARGIN_MAP") {
     // No race to select in this mode — just the county boundaries.
     loadCounties(fips, null);
+  } else if (currentNationalOfficeType === "VOTER_POPULATION") {
+    loadVoterPopulationCounties(fips);
   } else {
     loadCounties(fips, null);
     fetchAndCacheRaces(fips);
@@ -1748,7 +1834,7 @@ function enterVoterPopulationView(fips, name) {
 
   countyLayer.style("display", null).attr("opacity", 0);
 
-  loadCounties(fips, null).then(() => {
+  loadVoterPopulationCounties(fips).then(() => {
     nationalLayer.style("display", "none");
     countyLayer.transition().duration(FADE_DURATION).attr("opacity", 1);
   });
@@ -2377,6 +2463,11 @@ window.addEventListener("resize", () => {
       const cached = districtGeojsonCache[currentStateFips];
       if (cached) renderDistricts(cached);
     }
+    return;
+  }
+  if (currentNationalOfficeType === "VOTER_POPULATION") {
+    const cached = voterPopulationGeojsonCache[currentStateFips];
+    if (cached) renderVoterPopulationCounties(cached);
     return;
   }
   const cached = countyGeojsonCache[`${currentStateFips}:${selectedRaceId || ""}`];
