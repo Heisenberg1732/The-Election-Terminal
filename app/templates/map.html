@@ -60,7 +60,11 @@
       </div>
       <div id="voter-population-sidebar">
         <h2>Voter Population Map</h2>
-        <p class="hint">County-level voter population data coming soon.</p>
+        <div class="office-type-toggle voter-population-mode-toggle" id="voter-population-mode-toggle">
+          <button data-vp-mode="general" class="active" type="button">General Election Voter Population Map</button>
+          <button data-vp-mode="republican" type="button">Republican Voter Population Map</button>
+          <button data-vp-mode="democratic" type="button">Democratic Voter Population Map</button>
+        </div>
       </div>
     </aside>
     <div id="map" class="map">

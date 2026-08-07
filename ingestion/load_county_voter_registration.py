@@ -5,7 +5,13 @@ Voter Population Map.
 
 CSV columns:
   state_abbr, county_fips, county_name, registered_voters, as_of_date
-  (YYYY-MM-DD), source_url, notes (optional)
+  (YYYY-MM-DD), source_url, notes (optional), dem_registered_voters
+  (optional), rep_registered_voters (optional)
+
+dem_registered_voters/rep_registered_voters back the Republican/
+Democratic Voter Population Map modes — left blank for any county whose
+source only published a party-agnostic total (the common case), never
+guessed as a split of registered_voters.
 
 Every row's county_fips is validated against the *live* County table
 (scoped by the resolved state) rather than trusted as-is — a mismatch is
@@ -63,10 +69,16 @@ def load_csv(db, csv_path: Path) -> tuple[int, list[str]]:
         as_of_date = date.fromisoformat(row["as_of_date"].strip())
         source_url = row["source_url"].strip()
         notes = row.get("notes") or None
+        dem_raw = (row.get("dem_registered_voters") or "").strip()
+        rep_raw = (row.get("rep_registered_voters") or "").strip()
+        dem_registered_voters = int(dem_raw) if dem_raw else None
+        rep_registered_voters = int(rep_raw) if rep_raw else None
 
         existing = db.get(CountyVoterRegistration, county.fips)
         if existing:
             existing.registered_voters = registered_voters
+            existing.dem_registered_voters = dem_registered_voters
+            existing.rep_registered_voters = rep_registered_voters
             existing.as_of_date = as_of_date
             existing.source_url = source_url
             existing.notes = notes
@@ -74,6 +86,8 @@ def load_csv(db, csv_path: Path) -> tuple[int, list[str]]:
             db.add(CountyVoterRegistration(
                 county_fips=county.fips,
                 registered_voters=registered_voters,
+                dem_registered_voters=dem_registered_voters,
+                rep_registered_voters=rep_registered_voters,
                 as_of_date=as_of_date,
                 source_url=source_url,
                 notes=notes,
