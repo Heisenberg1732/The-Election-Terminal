@@ -647,18 +647,30 @@ function loadCounties(fips, raceId) {
     });
 }
 
+// The value each mode's shading is driven by: General mode shades by each
+// county's raw registered-voter count. Republican/Democratic modes shade by
+// pct_of_state instead — each county's share of that PARTY's statewide
+// registered-voter total (county's party count ÷ sum of every county's
+// party count in this state), i.e. "how much of the state's Republican (or
+// Democratic) vote strength sits in this one county" rather than the raw
+// headcount. Both are real, sourced-data-only figures returned by the
+// endpoint — never estimated client-side.
+function voterPopulationValue(feature, mode) {
+  return mode === "general" ? feature.properties.registered_voters : feature.properties.pct_of_state;
+}
+
 // General mode: white (least) -> black (most). Republican/Democratic modes:
 // white -> that party's own color (same PARTY_RGB used everywhere else in
 // this app), so a party map never reads as a plain grayscale map with a
 // different label. Always scaled to the state's own min/max (not a fixed
 // national scale) since the point is relative standing within the state,
-// not an absolute count. Counties with no sourced data for this specific
-// mode get the same neutral "no data" fill used everywhere else in the
-// app, never an invented shade.
+// not an absolute count/share. Counties with no sourced data for this
+// specific mode get the same neutral "no data" fill used everywhere else
+// in the app, never an invented shade.
 function voterPopulationScale(geojson, mode) {
   const values = (geojson.features || [])
     .filter((f) => f.properties.has_data)
-    .map((f) => f.properties.registered_voters);
+    .map((f) => voterPopulationValue(f, mode));
   if (!values.length) return () => NO_RESULT_COLOR;
   const min = Math.min(...values);
   const max = Math.max(...values);
@@ -673,7 +685,7 @@ function voterPopulationScale(geojson, mode) {
   const scale = d3.scaleLinear().domain([min, max]).range([0, 1]).clamp(true);
   return (feature) => {
     if (!feature.properties.has_data) return NO_RESULT_COLOR;
-    return mix(scale(feature.properties.registered_voters));
+    return mix(scale(voterPopulationValue(feature, mode)));
   };
 }
 
@@ -688,7 +700,13 @@ function voterPopulationTooltipHtml(props, mode) {
     return `<strong>${props.name}</strong><br>No ${voterPopulationModeNoun(mode)} data for this county`;
   }
   const pct = props.pct_of_state != null ? `${(props.pct_of_state * 100).toFixed(1)}%` : "—";
-  return `<strong>${props.name}</strong><br>${props.registered_voters.toLocaleString()} ${voterPopulationModeNoun(mode)}<br>${pct} of state total`;
+  const count = props.registered_voters.toLocaleString();
+  if (mode === "general") {
+    return `<strong>${props.name}</strong><br>${count} ${voterPopulationModeNoun(mode)}<br>${pct} of state total`;
+  }
+  // Republican/Democratic modes shade by this percentage (this county's
+  // share of the state's total party voters), so it leads here too.
+  return `<strong>${props.name}</strong><br>${pct} of statewide ${voterPopulationModeNoun(mode)}<br>${count} ${voterPopulationModeNoun(mode)}`;
 }
 
 function renderVoterPopulationCounties(geojson, mode = voterPopulationMode) {
