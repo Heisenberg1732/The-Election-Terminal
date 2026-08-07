@@ -145,6 +145,20 @@ def states_geojson(office_type: OfficeType | None = Query(default=None), db: Ses
 
     summaries = _state_summaries(db, states, now, office_type)
 
+    # Computed unconditionally (not gated by office_type) — the Voter
+    # Population Map's national view is the only consumer today, but this is
+    # cheap and orthogonal to the race-based summary above, so every state
+    # just carries the flag regardless of which office is selected.
+    states_with_voter_data = {
+        row[0]
+        for row in db.query(County.state_fips)
+        .join(CountyVoterRegistration, CountyVoterRegistration.county_fips == County.fips)
+        .distinct()
+        .all()
+    }
+    for state in states:
+        summaries[state.fips]["has_voter_population_data"] = state.fips in states_with_voter_data
+
     features = []
     for state in states:
         row = by_fips.get(state.fips)

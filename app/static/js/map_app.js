@@ -45,6 +45,11 @@ const DEFAULT_PARTY_RGB = [120, 120, 120];
 const MARGIN_TINT_RGB = [245, 245, 245];
 const MARGIN_CAP = 0.4;
 const NO_RESULT_COLOR = "#d9d9d9";
+// Voter Population Map only: a state with zero sourced county voter-
+// registration data — visibly paler than NO_RESULT_COLOR so it reads as
+// "not available" rather than just "neutral," since this mode has no
+// other per-state signal (status/is_key_race) to distinguish the two.
+const NO_VOTER_DATA_COLOR = "#f2f2f2";
 // Primaries often pit several candidates from the same party against each
 // other, so party-only coloring can't show who actually won a county. For
 // PRIMARY races, counties are colored per-candidate instead of by margin;
@@ -306,11 +311,15 @@ function officeTypeLabel(officeType = currentNationalOfficeType) {
 function statusColor(feature) {
   // Margin Maps has no single office backing the national view (no race to
   // derive a status/key-race verdict from) — every state gets the same
-  // neutral fill and stays fully clickable regardless. The actual margin
-  // data lives one level down, per county, once that's wired up.
-  // Voter Population Map is the same story for a different reason: no data
-  // has been wired in yet at all.
-  if (currentNationalOfficeType === "MARGIN_MAP" || currentNationalOfficeType === "VOTER_POPULATION") return NO_RESULT_COLOR;
+  // neutral fill and stays fully clickable regardless.
+  if (currentNationalOfficeType === "MARGIN_MAP") return NO_RESULT_COLOR;
+  // Voter Population Map: a state with zero sourced county voter-
+  // registration data (has_voter_population_data false) gets a visibly
+  // paler fill and isn't drillable — see the click handler below — rather
+  // than looking identical to a state that actually has real data.
+  if (currentNationalOfficeType === "VOTER_POPULATION") {
+    return feature.properties.has_voter_population_data ? NO_RESULT_COLOR : NO_VOTER_DATA_COLOR;
+  }
   if (feature.properties.is_key_race) return KEY_RACE_COLOR;
   const status = feature.properties.status; // NO_DATA | UPCOMING | LIVE | CALLED
   if (status === "NO_DATA") return STATUS_COLORS.NO_DATA;
@@ -336,6 +345,9 @@ function nationalTooltipHtml(props) {
     return `<strong>${props.name}</strong><br>Click to view Margin Map for ${props.name}`;
   }
   if (currentNationalOfficeType === "VOTER_POPULATION") {
+    if (!props.has_voter_population_data) {
+      return `<strong>${props.name}</strong><br>No voter registration data sourced yet`;
+    }
     return `<strong>${props.name}</strong><br>Click to view Voter Population Map for ${props.name}`;
   }
   const officeLabel = officeTypeLabel();
@@ -441,9 +453,11 @@ function renderNational() {
     // districts are always there to explore even if one office-level status
     // rollup came back NO_DATA (which shouldn't happen post-seeding, but
     // isn't the right signal to gate district navigation on either way).
-    .classed("no-data", (d) =>
-      currentNationalOfficeType !== "HOUSE" && currentNationalOfficeType !== "MARGIN_MAP" &&
-      currentNationalOfficeType !== "VOTER_POPULATION" && d.properties.status === "NO_DATA")
+    .classed("no-data", (d) => {
+      if (currentNationalOfficeType === "VOTER_POPULATION") return !d.properties.has_voter_population_data;
+      if (currentNationalOfficeType === "HOUSE" || currentNationalOfficeType === "MARGIN_MAP") return false;
+      return d.properties.status === "NO_DATA";
+    })
     .on("mousemove", (event, d) => {
       tooltip.style.display = "block";
       tooltip.style.left = `${event.pageX + 12}px`;
@@ -456,7 +470,17 @@ function renderNational() {
       stopCountdownTimer();
     })
     .on("click", (event, d) => {
-      if (currentNationalOfficeType === "HOUSE" || currentNationalOfficeType === "MARGIN_MAP" || currentNationalOfficeType === "VOTER_POPULATION") {
+      if (currentNationalOfficeType === "VOTER_POPULATION") {
+        if (!d.properties.has_voter_population_data) {
+          showBanner(`No voter registration data sourced for ${d.properties.name} yet.`);
+          clearTimeout(noDataBannerTimeout);
+          noDataBannerTimeout = setTimeout(hideBanner, 2500);
+          return;
+        }
+        zoomIntoState(d.properties.fips, d.properties.name);
+        return;
+      }
+      if (currentNationalOfficeType === "HOUSE" || currentNationalOfficeType === "MARGIN_MAP") {
         zoomIntoState(d.properties.fips, d.properties.name);
         return;
       }
