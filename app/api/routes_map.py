@@ -339,14 +339,37 @@ def state_counties_geojson(fips: str, race_id: int | None = None, db: Session = 
     return JSONResponse({"type": "FeatureCollection", "features": features})
 
 
+_VOTER_REGISTRATION_MODE_FIELDS = {
+    "general": "registered_voters",
+    "republican": "rep_registered_voters",
+    "democratic": "dem_registered_voters",
+}
+
+
 @router.get("/api/state/{fips}/voter-registration.geojson")
-def state_voter_registration_geojson(fips: str, db: Session = Depends(get_db)):
-    """Total registered voters per county (regardless of party), for the
-    Voter Population Map. A county with no CountyVoterRegistration row is a
-    real, disclosed data gap (has_data: false) — never a fabricated 0.
-    pct_of_state is each county's share of the sum of every county that DOES
-    have data in this state, not of some estimated true total.
+def state_voter_registration_geojson(
+    fips: str,
+    mode: str = Query(default="general"),
+    db: Session = Depends(get_db),
+):
+    """Registered voters per county, for the Voter Population Map.
+
+    `mode` selects which real, sourced figure backs the choropleth:
+    - "general": total registered voters, regardless of party.
+    - "republican" / "democratic": that party's registered voters.
+
+    Party-level figures were only ever sourced for a handful of states so
+    far (see CountyVoterRegistration.dem_registered_voters/
+    rep_registered_voters) — a county lacking that specific field is a
+    real, disclosed gap (has_data: false for that mode), same convention
+    as a county missing the general total. pct_of_state and the returned
+    `summary` are always computed only from counties that DO have data for
+    the requested mode, never from an estimated true total.
     """
+    if mode not in _VOTER_REGISTRATION_MODE_FIELDS:
+        raise HTTPException(status_code=400, detail=f"Unknown mode {mode!r}; expected one of {sorted(_VOTER_REGISTRATION_MODE_FIELDS)}")
+    field = _VOTER_REGISTRATION_MODE_FIELDS[mode]
+
     state = db.get(State, fips)
     if state is None:
         raise HTTPException(status_code=404, detail="Unknown state FIPS code")
@@ -365,7 +388,12 @@ def state_voter_registration_geojson(fips: str, db: Session = Depends(get_db)):
         .filter(CountyVoterRegistration.county_fips.in_([c.fips for c in counties]))
         .all()
     }
-    state_total = sum(r.registered_voters for r in reg_by_county.values())
+    values_by_county = {
+        fips_: value
+        for fips_, r in reg_by_county.items()
+        if (value := getattr(r, field)) is not None
+    }
+    state_total = sum(values_by_county.values())
 
     features = []
     for county in counties:
@@ -374,19 +402,29 @@ def state_voter_registration_geojson(fips: str, db: Session = Depends(get_db)):
         geom = json.loads(county.geometry_geojson)["features"][0]["geometry"]
 
         reg = reg_by_county.get(county.fips)
+        value = values_by_county.get(county.fips)
         props = {"fips": county.fips, "name": county.name, "has_data": False}
-        if reg is not None:
+        if value is not None:
             props.update({
                 "has_data": True,
-                "registered_voters": reg.registered_voters,
-                "pct_of_state": (reg.registered_voters / state_total) if state_total else None,
+                "registered_voters": value,
+                "pct_of_state": (value / state_total) if state_total else None,
                 "as_of_date": reg.as_of_date.isoformat(),
                 "source_url": reg.source_url,
             })
 
         features.append({"type": "Feature", "geometry": geom, "properties": props})
 
-    return JSONResponse({"type": "FeatureCollection", "features": features})
+    return JSONResponse({
+        "type": "FeatureCollection",
+        "features": features,
+        "summary": {
+            "mode": mode,
+            "total": state_total,
+            "counties_with_data": len(values_by_county),
+            "counties_total": len(counties),
+        },
+    })
 
 
 @router.get("/api/state/{fips}/districts.geojson")

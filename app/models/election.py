@@ -110,12 +110,22 @@ class CountyVoterRegistration(Base):
     this table is a disclosed real gap (its source didn't publish a
     county-level breakdown, or hasn't been researched yet), rendered as
     "no data" rather than an invented number.
+
+    dem_registered_voters/rep_registered_voters back the Republican/
+    Democratic Voter Population Map modes — nullable independently of
+    registered_voters, since most sourced totals so far were pulled as a
+    party-agnostic figure only. A county with a real total but no party
+    breakdown (the common case outside NY/NV/NH/ID) simply has these two
+    columns null; that's a disclosed gap for those two modes specifically,
+    not an invented split of the known total.
     """
 
     __tablename__ = "county_voter_registration"
 
     county_fips: Mapped[str] = mapped_column(ForeignKey("counties.fips"), primary_key=True)
     registered_voters: Mapped[int] = mapped_column(Integer, nullable=False)
+    dem_registered_voters: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    rep_registered_voters: Mapped[int | None] = mapped_column(Integer, nullable=True)
     as_of_date: Mapped[date] = mapped_column(Date, nullable=False)
     source_url: Mapped[str] = mapped_column(String, nullable=False)
     notes: Mapped[str | None] = mapped_column(String, nullable=True)
