@@ -25,19 +25,25 @@ async def lifespan(app: FastAPI):
     init_db()
     if maybe_trigger_boot_check():
         print("Boot check triggered in the background — see scripts/logs/boot_check_*.log")
-    # Reads and simplifies the state boundary shapefile — a real ~2s cost
-    # the first time it happens. Paid here, once, during boot, so it never
-    # lands on whichever user's click happens to be the first /api/states.geojson
-    # request instead (routes_map.state_geometries() caches the result for
-    # the rest of the process's life either way; this just moves when the
-    # one-time cost is paid).
-    routes_map.state_geometries()
+    # routes_map.state_geometries() (shapefile read + simplify) measured at
+    # ~3.2s — real time, but not worth blocking startup on: it was the
+    # single biggest chunk of the ~8s the server used to take before
+    # accepting its first connection, which is the number that actually
+    # governs how long the boot shortcut's browser tab takes to open.
+    # Kicked off here as a background task instead of awaited — the server
+    # starts accepting connections immediately, and the cache (shared
+    # process-wide, see state_geometries' own docstring) is usually already
+    # warm by the time a user's first real click needs it a few seconds
+    # later anyway. Reference kept so it isn't garbage-collected mid-flight;
+    # nothing needs to await or cancel it.
+    geometry_warmup_task = asyncio.create_task(asyncio.to_thread(routes_map.state_geometries))
     provider = get_results_provider()
     task = asyncio.create_task(run_forever(SessionLocal, provider, routes_live.manager.broadcast))
     try:
         yield
     finally:
         task.cancel()
+        geometry_warmup_task.cancel()
 
 
 app = FastAPI(title="2026 Midterms Interactive Election Map", lifespan=lifespan)
