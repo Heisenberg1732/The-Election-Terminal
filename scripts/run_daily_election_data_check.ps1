@@ -1,7 +1,8 @@
-# Runs the daily candidate-roster/headline-freshness check headlessly via
-# the Claude Code CLI. Invoked by the "Election Map Daily Data Check"
-# Windows Scheduled Task (see scripts/daily_election_data_check.md for what
-# it actually does). Safe to also run manually any time.
+# Runs the candidate-roster/headline-freshness check headlessly via the
+# Claude Code CLI (see scripts/daily_election_data_check.md for what it
+# actually does). No longer scheduled — app/services/boot_check.py now
+# triggers this same check automatically when the local dev server boots
+# (see that module's docstring). Safe to still run manually any time.
 
 $env:Path = "C:\Program Files\nodejs;$env:APPDATA\npm;" + $env:Path
 Set-Location "C:\Users\Micha\OneDrive\Documents\Claude Projects"

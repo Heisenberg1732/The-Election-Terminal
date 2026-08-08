@@ -13,6 +13,7 @@ from fastapi.staticfiles import StaticFiles
 
 from app.api import routes_live, routes_map, routes_ticker
 from app.db import SessionLocal, init_db
+from app.services.boot_check import maybe_trigger_boot_check
 from app.services.live_updater import run_forever
 from app.services.results_provider import get_results_provider
 
@@ -22,6 +23,8 @@ BASE_DIR = Path(__file__).resolve().parent
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     init_db()
+    if maybe_trigger_boot_check():
+        print("Boot check triggered in the background — see scripts/logs/boot_check_*.log")
     provider = get_results_provider()
     task = asyncio.create_task(run_forever(SessionLocal, provider, routes_live.manager.broadcast))
     try:

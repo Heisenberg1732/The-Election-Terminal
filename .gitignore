@@ -4,6 +4,7 @@ __pycache__/
 .venv/
 data/
 scripts/logs/
+scripts/.last_boot_check
 *.log
 .claude/
 bash_commands_raw.txt
