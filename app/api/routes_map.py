@@ -156,8 +156,22 @@ def states_geojson(office_type: OfficeType | None = Query(default=None), db: Ses
         .distinct()
         .all()
     }
+    # A separate, stricter flag for the Republican/Democratic sub-modes —
+    # many states have a general voter-registration total sourced but no
+    # party breakdown at all (either genuinely not collected by that state,
+    # e.g. open-primary states, or just not yet researched), so this can't
+    # be inferred from has_voter_population_data above.
+    states_with_party_data = {
+        row[0]
+        for row in db.query(County.state_fips)
+        .join(CountyVoterRegistration, CountyVoterRegistration.county_fips == County.fips)
+        .filter(CountyVoterRegistration.dem_registered_voters.isnot(None))
+        .distinct()
+        .all()
+    }
     for state in states:
         summaries[state.fips]["has_voter_population_data"] = state.fips in states_with_voter_data
+        summaries[state.fips]["has_party_voter_data"] = state.fips in states_with_party_data
 
     features = []
     for state in states:

@@ -1925,9 +1925,21 @@ function enterVoterPopulationView(fips, name) {
   // Always start a freshly-entered state on General — a mode selected in a
   // previously-viewed state shouldn't silently carry over.
   voterPopulationMode = "general";
+  // Republican/Democratic are disabled outright for a state with zero
+  // sourced party-registration data — many states genuinely never publish
+  // one (open-primary states with no party field on the registration
+  // form at all), so this isn't "no data yet," it's "no data ever." A
+  // disabled <button> can't fire its click handler, so this alone is
+  // enough to keep those modes unreachable — no extra guard needed in
+  // selectVoterPopulationMode.
+  const stateFeature = nationalGeojson && nationalGeojson.features.find((f) => f.properties.fips === fips);
+  const hasPartyData = !!(stateFeature && stateFeature.properties.has_party_voter_data);
   if (voterPopulationModeToggleEl) {
     voterPopulationModeToggleEl.querySelectorAll("button[data-vp-mode]").forEach((b) => {
       b.classList.toggle("active", b.dataset.vpMode === "general");
+      const isPartyButton = b.dataset.vpMode === "republican" || b.dataset.vpMode === "democratic";
+      b.disabled = isPartyButton && !hasPartyData;
+      b.title = b.disabled ? "No party voter registration data sourced for this state" : "";
     });
   }
 
