@@ -589,6 +589,60 @@ function countyTooltipHtml(props) {
   return `<strong>${props.name}</strong>${rows}${moreLine}${marginLine}${reportingLine}`;
 }
 
+// Alaska's counties straddle the antimeridian — the Aleutian Islands run
+// from about -179° to +179° longitude, so under a plain Mercator projection
+// centered on the prime meridian that reads as spanning nearly the entire
+// 360° width of the globe, and fitExtent's auto-computed scale shrinks the
+// whole state down to a sliver in the corner (confirmed empirically: this
+// app's own Alaska county geometry spans -179.15 to 179.78). Rotating the
+// projection 180° first moves that seam to the middle of the Atlantic —
+// nowhere near Alaska — so fitExtent measures Alaska's true, narrow extent
+// instead.
+const ALASKA_ROTATE = [180, 0];
+
+// Hawaii's Honolulu County legitimately extends across the whole
+// Papahānaumokuākea/Northwestern Hawaiian Islands chain out to Kure Atoll,
+// over a thousand uninhabited miles from the main islands (confirmed
+// empirically: this app's own Hawaii county geometry spans -178.33 to
+// -154.81 longitude — no antimeridian crossing, just a genuinely huge real
+// extent). Fitting the projection to that full span would shrink the 8
+// populated islands — the only ones with any voters or results — down to a
+// speck. Fitting to this fixed bounding box of just the main archipelago
+// instead keeps the state's real geometry (still rendered in full; the
+// remote islands just draw off past the edges) while framing the zoom on
+// the part anyone actually looks at.
+// Winding order matters here in a way plain GeoJSON consumers don't usually
+// have to think about: d3-geo treats ring polygons as spherical, and a
+// counter-clockwise ring (the RFC 7946 convention most GeoJSON tools use)
+// is read as its OWN complement — "everywhere on Earth except this box,"
+// i.e. nearly the whole globe. This ring is deliberately wound clockwise
+// (SW -> NW -> NE -> SE -> close) so it means the small box it looks like.
+const HAWAII_MAIN_ISLANDS_BBOX = {
+  type: "Feature",
+  geometry: {
+    type: "Polygon",
+    coordinates: [[
+      [-160.4, 18.8], [-160.4, 22.3], [-154.6, 22.3], [-154.6, 18.8], [-160.4, 18.8],
+    ]],
+  },
+};
+
+// Shared by every state-scoped county/district map (renderCounties,
+// renderVoterRegistrationCounties, renderDistricts, renderDistrictCounties)
+// — a plain fitExtent on Alaska's or Hawaii's true county geometry badly
+// under-scales both, for the two different real geographic reasons
+// explained above. Every other state fits normally, unchanged.
+function fitStateProjection(geojson, extent) {
+  const projection = d3.geoMercator();
+  if (currentStateFips === "02") {
+    return projection.rotate(ALASKA_ROTATE).fitExtent(extent, geojson);
+  }
+  if (currentStateFips === "15") {
+    return projection.fitExtent(extent, HAWAII_MAIN_ISLANDS_BBOX);
+  }
+  return projection.fitExtent(extent, geojson);
+}
+
 function renderCounties(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
@@ -596,7 +650,7 @@ function renderCounties(geojson) {
   // fitExtent (instead of fitSize) with inset bounds leaves a margin around the
   // county shapes so the state appears slightly zoomed out rather than edge-to-edge.
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitStateProjection(geojson, [[pad, pad], [width - pad, height - pad]]);
   const path = d3.geoPath(projection);
 
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
@@ -724,7 +778,7 @@ function renderVoterRegistrationCounties(geojson, mode = voterRegistrationMode) 
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitStateProjection(geojson, [[pad, pad], [width - pad, height - pad]]);
   const path = d3.geoPath(projection);
   const colorFor = voterRegistrationScale(geojson, mode);
 
@@ -2175,7 +2229,7 @@ function renderDistricts(geojson) {
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitStateProjection(geojson, [[pad, pad], [width - pad, height - pad]]);
   const path = d3.geoPath(projection);
 
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
@@ -2208,7 +2262,7 @@ function renderDistrictCounties(geojson) {
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitStateProjection(geojson, [[pad, pad], [width - pad, height - pad]]);
   const path = d3.geoPath(projection);
 
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
