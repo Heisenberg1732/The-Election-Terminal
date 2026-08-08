@@ -281,21 +281,21 @@ main { height: calc(100% - 3rem - 2.2rem); }
 #margin-map-sidebar { display: none; }
 .app-layout.margin-map-mode #margin-map-sidebar { display: block; }
 
-/* Voter Population Map: no office/race picker or per-county result panel
+/* Voter Registration Map: no office/race picker or per-county result panel
    (no selectable race here), but — unlike Margin Maps — the right-hand
    county-panel IS used, repurposed to show the state total for whichever
    of the three modes (General/Republican/Democratic) is selected. Keeps
    .state-mode's default 3-column grid and visible county-panel rather
    than overriding them. */
-.app-layout.voter-population-mode #state-office-toggle,
-.app-layout.voter-population-mode #county-detail-panel,
-.app-layout.voter-population-mode .color-mode-toggle {
+.app-layout.voter-registration-mode #state-office-toggle,
+.app-layout.voter-registration-mode #county-detail-panel,
+.app-layout.voter-registration-mode .color-mode-toggle {
   display: none;
 }
-#voter-population-sidebar { display: none; }
-.app-layout.voter-population-mode #voter-population-sidebar { display: block; }
+#voter-registration-sidebar { display: none; }
+.app-layout.voter-registration-mode #voter-registration-sidebar { display: block; }
 
-.voter-population-mode-toggle button {
+.voter-registration-mode-toggle button {
   font-size: 0.78rem;
   line-height: 1.2;
   text-align: left;
@@ -304,19 +304,20 @@ main { height: calc(100% - 3rem - 2.2rem); }
 /* No party voter-registration data sourced for this state at all (either a
    genuine gap or a state that simply doesn't collect it) — not just
    visually muted, actually unclickable via the disabled attribute. */
-.voter-population-mode-toggle button:disabled {
+.voter-registration-mode-toggle button:disabled {
   opacity: 0.4;
   cursor: not-allowed;
 }
-.voter-population-summary .voter-population-total-number {
+.voter-registration-summary .voter-registration-total-number {
   font-size: 1.9rem;
   font-weight: 700;
   color: #1a1a2e;
   margin: 0.35rem 0 0.15rem;
 }
-.voter-population-summary .voter-population-total-number.rep { color: #b2182b; }
-.voter-population-summary .voter-population-total-number.dem { color: #2166ac; }
-.voter-population-summary .voter-population-coverage { font-size: 0.75rem; color: #888; }
+.voter-registration-summary .voter-registration-total-number.rep { color: #b2182b; }
+.voter-registration-summary .voter-registration-total-number.dem { color: #2166ac; }
+.voter-registration-summary .voter-registration-total-number.other { color: #762a83; }
+.voter-registration-summary .voter-registration-coverage { font-size: 0.75rem; color: #888; }
 
 /* A Margin Map scenario (Hypothetical GOP/Dem Win) is a real selected race
    under the hood, so its results deserve the normal results/county-detail

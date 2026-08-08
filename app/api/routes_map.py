@@ -146,7 +146,7 @@ def states_geojson(office_type: OfficeType | None = Query(default=None), db: Ses
     summaries = _state_summaries(db, states, now, office_type)
 
     # Computed unconditionally (not gated by office_type) — the Voter
-    # Population Map's national view is the only consumer today, but this is
+    # Registration Map's national view is the only consumer today, but this is
     # cheap and orthogonal to the race-based summary above, so every state
     # just carries the flag regardless of which office is selected.
     states_with_voter_data = {
@@ -160,7 +160,7 @@ def states_geojson(office_type: OfficeType | None = Query(default=None), db: Ses
     # many states have a general voter-registration total sourced but no
     # party breakdown at all (either genuinely not collected by that state,
     # e.g. open-primary states, or just not yet researched), so this can't
-    # be inferred from has_voter_population_data above.
+    # be inferred from has_voter_registration_data above.
     states_with_party_data = {
         row[0]
         for row in db.query(County.state_fips)
@@ -170,7 +170,7 @@ def states_geojson(office_type: OfficeType | None = Query(default=None), db: Ses
         .all()
     }
     for state in states:
-        summaries[state.fips]["has_voter_population_data"] = state.fips in states_with_voter_data
+        summaries[state.fips]["has_voter_registration_data"] = state.fips in states_with_voter_data
         summaries[state.fips]["has_party_voter_data"] = state.fips in states_with_party_data
 
     features = []
@@ -367,11 +367,32 @@ def state_counties_geojson(fips: str, race_id: int | None = None, db: Session = 
     return JSONResponse({"type": "FeatureCollection", "features": features})
 
 
-_VOTER_REGISTRATION_MODE_FIELDS = {
-    "general": "registered_voters",
-    "republican": "rep_registered_voters",
-    "democratic": "dem_registered_voters",
-}
+_VOTER_REGISTRATION_MODES = ("general", "republican", "democratic", "other")
+
+
+def _voter_registration_value(reg: CountyVoterRegistration, mode: str) -> int | None:
+    """The real, sourced figure backing one mode's choropleth.
+
+    "other" (third party + independent + unaffiliated/no-party, combined
+    into one number per the app's own request) is never stored as its own
+    column — every party-breakdown source this app has sourced reports
+    registered_voters as that county's TOTAL across all parties, so
+    "other" is simply the remainder once Republican and Democratic are
+    subtracted out. It's only computed when BOTH dem and rep are actually
+    sourced for that county (same gate as the republican/democratic
+    modes) — never derived from a partial split.
+    """
+    if mode == "general":
+        return reg.registered_voters
+    if mode == "republican":
+        return reg.rep_registered_voters
+    if mode == "democratic":
+        return reg.dem_registered_voters
+    if mode == "other":
+        if reg.dem_registered_voters is None or reg.rep_registered_voters is None:
+            return None
+        return reg.registered_voters - reg.dem_registered_voters - reg.rep_registered_voters
+    return None
 
 
 @router.get("/api/state/{fips}/voter-registration.geojson")
@@ -380,11 +401,14 @@ def state_voter_registration_geojson(
     mode: str = Query(default="general"),
     db: Session = Depends(get_db),
 ):
-    """Registered voters per county, for the Voter Population Map.
+    """Registered voters per county, for the Voter Registration Map.
 
     `mode` selects which real, sourced figure backs the choropleth:
     - "general": total registered voters, regardless of party.
     - "republican" / "democratic": that party's registered voters.
+    - "other": third party + independent + unaffiliated voters, combined
+      into a single figure (registered_voters minus the two major-party
+      columns — see _voter_registration_value).
 
     Party-level figures were only ever sourced for a handful of states so
     far (see CountyVoterRegistration.dem_registered_voters/
@@ -394,9 +418,8 @@ def state_voter_registration_geojson(
     `summary` are always computed only from counties that DO have data for
     the requested mode, never from an estimated true total.
     """
-    if mode not in _VOTER_REGISTRATION_MODE_FIELDS:
-        raise HTTPException(status_code=400, detail=f"Unknown mode {mode!r}; expected one of {sorted(_VOTER_REGISTRATION_MODE_FIELDS)}")
-    field = _VOTER_REGISTRATION_MODE_FIELDS[mode]
+    if mode not in _VOTER_REGISTRATION_MODES:
+        raise HTTPException(status_code=400, detail=f"Unknown mode {mode!r}; expected one of {sorted(_VOTER_REGISTRATION_MODES)}")
 
     state = db.get(State, fips)
     if state is None:
@@ -419,7 +442,7 @@ def state_voter_registration_geojson(
     values_by_county = {
         fips_: value
         for fips_, r in reg_by_county.items()
-        if (value := getattr(r, field)) is not None
+        if (value := _voter_registration_value(r, mode)) is not None
     }
     state_total = sum(values_by_county.values())
 

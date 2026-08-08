@@ -106,13 +106,13 @@ class CountyVoterRegistration(Base):
     """Total registered voters in a county, regardless of party — real,
     sourced from that state's own Secretary of State / elections division
     voter registration statistics (never derived, estimated, or
-    interpolated). Backs the Voter Population Map. A county absent from
+    interpolated). Backs the Voter Registration Map. A county absent from
     this table is a disclosed real gap (its source didn't publish a
     county-level breakdown, or hasn't been researched yet), rendered as
     "no data" rather than an invented number.
 
     dem_registered_voters/rep_registered_voters back the Republican/
-    Democratic Voter Population Map modes — nullable independently of
+    Democratic Voter Registration Map modes — nullable independently of
     registered_voters, since most sourced totals so far were pulled as a
     party-agnostic figure only. A county with a real total but no party
     breakdown (the common case outside NY/NV/NH/ID) simply has these two
