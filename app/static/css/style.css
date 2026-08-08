@@ -301,6 +301,13 @@ main { height: calc(100% - 3rem - 2.2rem); }
   text-align: left;
   padding: 0.5rem 0.6rem;
 }
+/* No party voter-registration data sourced for this state at all (either a
+   genuine gap or a state that simply doesn't collect it) — not just
+   visually muted, actually unclickable via the disabled attribute. */
+.voter-population-mode-toggle button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
 .voter-population-summary .voter-population-total-number {
   font-size: 1.9rem;
   font-weight: 700;
