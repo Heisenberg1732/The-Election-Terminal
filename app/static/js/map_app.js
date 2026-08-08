@@ -1784,10 +1784,22 @@ document.querySelectorAll("#color-mode-toggle button").forEach((btn) => {
 });
 
 const nationalOfficeToggleEl = document.getElementById("national-office-toggle");
+
+// Highlights whichever top-level dropdown ("Election Maps" / "Data
+// Visualization Maps") contains the currently-active office/mode button, so
+// that group reads as "on" even while its dropdown is closed — mirrors the
+// button's own .active state one level up.
+function syncNavDropdownActive() {
+  document.querySelectorAll(".nav-dropdown").forEach((group) => {
+    group.classList.toggle("active", !!group.querySelector("button[data-office].active"));
+  });
+}
+
 document.querySelectorAll("#national-office-toggle button[data-office]").forEach((btn) => {
   btn.addEventListener("click", () => {
     document.querySelectorAll("#national-office-toggle button[data-office]").forEach((b) => b.classList.remove("active"));
     btn.classList.add("active");
+    syncNavDropdownActive();
     currentNationalOfficeType = btn.dataset.office;
     fetchNationalGeojson(currentNationalOfficeType).then(() => {
       if (mode === "national") renderNational();
@@ -2175,6 +2187,7 @@ function zoomOutToNational() {
     document.querySelectorAll("#national-office-toggle button[data-office]").forEach((b) =>
       b.classList.toggle("active", b.dataset.office === currentNationalOfficeType)
     );
+    syncNavDropdownActive();
   }
   closeStateOtherMenu();
   if (topbarStateName) topbarStateName.textContent = "";

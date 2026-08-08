@@ -5,11 +5,21 @@
 {% endblock %}
 {% block topbar_extra %}
   <div class="national-office-toggle" id="national-office-toggle">
-    <button data-office="SENATE" class="active" type="button">Senate</button>
-    <button data-office="HOUSE" type="button">House</button>
-    <button data-office="GOVERNOR" type="button">Governor</button>
-    <button data-office="MARGIN_MAP" type="button">Margin Maps</button>
-    <button data-office="VOTER_REGISTRATION" type="button">Voter Registration Map</button>
+    <div class="nav-dropdown active" id="nav-dropdown-election">
+      <button type="button" class="nav-dropdown-trigger">Election Maps <span class="nav-dropdown-caret">&#9662;</span></button>
+      <div class="nav-dropdown-menu">
+        <button data-office="SENATE" class="active" type="button">Senate</button>
+        <button data-office="HOUSE" type="button">House</button>
+        <button data-office="GOVERNOR" type="button">Governor</button>
+      </div>
+    </div>
+    <div class="nav-dropdown" id="nav-dropdown-dataviz">
+      <button type="button" class="nav-dropdown-trigger">Data Visualization Maps <span class="nav-dropdown-caret">&#9662;</span></button>
+      <div class="nav-dropdown-menu">
+        <button data-office="MARGIN_MAP" type="button">Margin Maps</button>
+        <button data-office="VOTER_REGISTRATION" type="button">Voter Registration Map</button>
+      </div>
+    </div>
   </div>
   <span class="state-name" id="topbar-state-name">{% if state_name %}{{ state_name }}{% endif %}</span>
   <span class="key-race-badge" id="topbar-key-race-badge" style="display:none;">★ KEY RACE</span>
