@@ -701,7 +701,7 @@ function voterRegistrationScale(geojson, mode) {
 function voterRegistrationModeNoun(mode) {
   if (mode === "republican") return "registered Republicans";
   if (mode === "democratic") return "registered Democrats";
-  if (mode === "other") return "registered third party/independent voters";
+  if (mode === "other") return "registered Third Party/Independent Voters";
   return "registered voters";
 }
 
@@ -1790,7 +1790,18 @@ function zoomIntoState(fips, name) {
     ? () => enterVoterRegistrationView(fips, name)
     : () => enterStateView(fips, name, currentNationalOfficeType);
 
-  if (!node) {
+  // Alaska (02) and Hawaii (15) are drawn via d3.geoAlbersUsa's built-in
+  // insets — deliberately shrunk, repositioned thumbnails tucked into the
+  // bottom-left corner, not the state's true relative size or position.
+  // Computing a pan/zoom transform from that inset's own bounding box (as
+  // done below for every other state) zooms into the distorted thumbnail
+  // itself — a tiny, badly-cropped view — rather than anything resembling
+  // the real state. These two skip straight to the same no-animation path
+  // already used when a state's path can't be found at all (the `!node`
+  // case), and let the state view's own from-scratch projection (fit to
+  // that state's real county geometry, not the national inset) take over
+  // cleanly with a plain fade instead.
+  if (!node || fips === "02" || fips === "15") {
     finish();
     return;
   }
