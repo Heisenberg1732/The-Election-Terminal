@@ -39,7 +39,20 @@ html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, san
 }
 
 .national-office-toggle { display: flex; gap: 0.25rem; }
-.national-office-toggle button {
+/* Only meaningful on the national map — hidden once drilled into a state
+   (toggled via JS, since #app-layout's state-mode class can't target this
+   topbar element with a CSS combinator — it comes before app-layout in the DOM). */
+.national-office-toggle.hidden { display: none; }
+
+/* Two top-level groups ("Election Maps" / "Data Visualization Maps"), each
+   a hover-to-reveal dropdown of the office/mode buttons that used to sit
+   flat in the topbar. The dropdown buttons themselves keep their original
+   data-office attributes and click handling untouched (map_app.js's
+   `#national-office-toggle button[data-office]` selector doesn't care how
+   deeply they're nested) — this only restructures how they're grouped and
+   shown. */
+.nav-dropdown { position: relative; }
+.nav-dropdown-trigger {
   padding: 0.3rem 0.75rem;
   border: 1px solid rgba(255, 255, 255, 0.4);
   background: transparent;
@@ -47,12 +60,50 @@ html, body { margin: 0; height: 100%; font-family: system-ui, -apple-system, san
   border-radius: 4px;
   cursor: pointer;
   font-size: 0.8rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
 }
-.national-office-toggle button.active { background: #fff; color: #1a1a2e; border-color: #fff; }
-/* Only meaningful on the national map — hidden once drilled into a state
-   (toggled via JS, since #app-layout's state-mode class can't target this
-   topbar element with a CSS combinator — it comes before app-layout in the DOM). */
-.national-office-toggle.hidden { display: none; }
+.nav-dropdown-caret { font-size: 0.65rem; opacity: 0.85; }
+/* The group containing the currently-active office/mode reads as "on,"
+   even while its dropdown is closed — same idea as RealClearPolitics'
+   red-highlighted nav section for whichever category you're in. */
+.nav-dropdown.active .nav-dropdown-trigger { background: #fff; color: #1a1a2e; border-color: #fff; }
+
+.nav-dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  margin-top: 0.35rem;
+  min-width: 100%;
+  background: #fff;
+  border-radius: 6px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  padding: 0.35rem;
+  z-index: 2500;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu {
+  display: flex;
+}
+.nav-dropdown-menu button {
+  display: block;
+  width: 100%;
+  text-align: left;
+  padding: 0.45rem 0.7rem;
+  border: none;
+  background: transparent;
+  color: #1a1a2e;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  white-space: nowrap;
+}
+.nav-dropdown-menu button:hover { background: #eef1f5; }
+.nav-dropdown-menu button.active { background: #1a1a2e; color: #fff; }
 
 main { height: calc(100% - 3rem - 2.2rem); }
 
