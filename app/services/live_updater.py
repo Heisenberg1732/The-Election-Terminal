@@ -37,32 +37,68 @@ def _poll_closes_by_state(db: Session) -> dict[str, list[PollClose]]:
     return by_state
 
 
+_MAX_CONCURRENT_FETCHES = 20
+
+
+async def _fetch_one(provider: ResultsProvider, race: Race) -> tuple[Race, list | None]:
+    try:
+        return race, await provider.fetch_results(race)
+    except NotImplementedError:
+        return race, None  # provider not configured (e.g. no AP key) — stays "data unavailable"
+    except Exception:
+        logger.exception("results fetch failed for race %s", race.id)
+        return race, None
+
+
 async def poll_once(db: Session, provider: ResultsProvider, broadcast: BroadcastFn) -> None:
+    """Runs on the same event loop that serves user HTTP requests (see
+    run_forever's asyncio.create_task in app/main.py's lifespan), so every
+    plain synchronous DB call here (query/commit/a lazy-loaded relationship)
+    would otherwise block ALL other in-flight requests for its full
+    duration — measured as multi-second stalls on /api/states.geojson etc.
+    while a poll cycle was mid-flight, since a blocking call inside an
+    `async def` doesn't yield control back to the loop the way `await` does.
+    Every DB touch below is therefore either eager-loaded up front (killing
+    the per-race Race.candidates lazy-load this loop used to trigger) or
+    explicitly pushed to a worker thread via asyncio.to_thread — only
+    `await provider.fetch_results(...)` and `await broadcast(...)` (both
+    genuinely async I/O) run directly on the loop.
+
+    The provider fetches themselves are also run concurrently (bounded by
+    _MAX_CONCURRENT_FETCHES), not one race at a time — measured a single
+    poll cycle at 66 SECONDS wall-clock with a real CompositeResultsProvider
+    across a realistic number of non-CALLED (mostly already-past-primary)
+    races, entirely from awaiting each race's external site sequentially.
+    Fetching is pure read-only network I/O with no shared mutable state, so
+    running many concurrently is safe; only the DB writes below (which
+    aren't safe to parallelize on one Session) stay sequential."""
     now = datetime.now(timezone.utc)
-    races = (
-        db.query(Race)
-        .options(joinedload(Race.office))
+    races = await asyncio.to_thread(
+        lambda: db.query(Race)
+        .options(joinedload(Race.office), joinedload(Race.candidates))
         .filter(Race.status != RaceStatus.CALLED)
         .all()
     )
-    poll_closes_by_state = _poll_closes_by_state(db)
+    poll_closes_by_state = await asyncio.to_thread(_poll_closes_by_state, db)
 
-    for race in races:
-        poll_closes = poll_closes_by_state.get(race.office.state_fips, [])
+    pollable = [
+        race for race in races
+        if calendar_service.any_polls_closed(
+            race.election_date, poll_closes_by_state.get(race.office.state_fips, []), now
+        )
+    ]
 
-        if not calendar_service.any_polls_closed(race.election_date, poll_closes, now):
-            continue  # still UPCOMING, nothing to poll yet
+    semaphore = asyncio.Semaphore(_MAX_CONCURRENT_FETCHES)
 
-        try:
-            records = await provider.fetch_results(race)
-        except NotImplementedError:
-            continue  # provider not configured (e.g. no AP key) — stays "data unavailable"
-        except Exception:
-            logger.exception("results fetch failed for race %s", race.id)
-            continue
+    async def _bounded_fetch(race: Race) -> tuple[Race, list | None]:
+        async with semaphore:
+            return await _fetch_one(provider, race)
 
+    fetched = await asyncio.gather(*[_bounded_fetch(race) for race in pollable])
+
+    for race, records in fetched:
         if records is None:
-            continue  # provider explicitly has no data — do not fabricate
+            continue  # not configured, errored, or provider has no data — never fabricated
 
         candidates_by_name = {c.name: c for c in race.candidates}
         touched_final = True
@@ -90,7 +126,7 @@ async def poll_once(db: Session, provider: ResultsProvider, broadcast: Broadcast
         if race.status != new_status:
             race.status = new_status
 
-        db.commit()
+        await asyncio.to_thread(db.commit)
 
         await broadcast({
             "type": "race_update",
@@ -137,7 +173,10 @@ async def run_forever(session_factory, provider: ResultsProvider, broadcast: Bro
         db = session_factory()
         try:
             await poll_once(db, provider, broadcast)
-            interval = next_poll_interval(db)
+            # next_poll_interval is plain synchronous DB access (see
+            # poll_once's docstring for why that can't run directly on this
+            # event loop) — same asyncio.to_thread treatment.
+            interval = await asyncio.to_thread(next_poll_interval, db)
         finally:
             db.close()
         await asyncio.sleep(interval.total_seconds())

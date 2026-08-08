@@ -8,6 +8,7 @@ from pathlib import Path
 from fastapi import APIRouter, Depends, HTTPException, Query
 from fastapi.responses import JSONResponse
 from fastapi.templating import Jinja2Templates
+from sqlalchemy import case, func
 from sqlalchemy.orm import Session, joinedload
 from starlette.requests import Request
 
@@ -130,6 +131,29 @@ def index(request: Request):
     )
 
 
+_STATE_GEOMETRY_CACHE: dict[str, dict] | None = None
+
+
+def state_geometries() -> dict[str, dict]:
+    """Each state's geometry as a plain GeoJSON-geometry dict, keyed by
+    FIPS — built once per process (state boundaries don't change during a
+    server's lifetime) and reused on every request, rather than re-walking
+    load_states()'s GeoDataFrame and rebuilding every state's
+    __geo_interface__ dict from scratch each time. Measured this as the
+    single largest per-request cost on /api/states.geojson (roughly
+    300-500ms of a ~800-950ms warm request) before caching it — a state's
+    geometry is identical across office types and across every request, so
+    there's nothing to invalidate. Also called from app.main's startup
+    hook to pay load_states()'s one-time ~2s shapefile-read cost during
+    boot instead of on whichever user's click happens to be first.
+    """
+    global _STATE_GEOMETRY_CACHE
+    if _STATE_GEOMETRY_CACHE is None:
+        gdf = load_states()  # cached on disk after first call; not re-downloaded
+        _STATE_GEOMETRY_CACHE = {row["STATEFP"]: row["geometry"].__geo_interface__ for _, row in gdf.iterrows()}
+    return _STATE_GEOMETRY_CACHE
+
+
 @router.get("/api/states.geojson")
 def states_geojson(office_type: OfficeType | None = Query(default=None), db: Session = Depends(get_db)):
     states = db.query(State).all()
@@ -140,45 +164,37 @@ def states_geojson(office_type: OfficeType | None = Query(default=None), db: Ses
         )
 
     now = datetime.now(timezone.utc)
-    gdf = load_states()  # cached on disk after first call; not re-downloaded
-    by_fips = {row["STATEFP"]: row for _, row in gdf.iterrows()}
+    geometries = state_geometries()
 
     summaries = _state_summaries(db, states, now, office_type)
 
     # Computed unconditionally (not gated by office_type) — the Voter
     # Registration Map's national view is the only consumer today, but this is
     # cheap and orthogonal to the race-based summary above, so every state
-    # just carries the flag regardless of which office is selected.
-    states_with_voter_data = {
-        row[0]
-        for row in db.query(County.state_fips)
+    # just carries the flag regardless of which office is selected. One
+    # grouped query instead of two separate ones (has_party_voter_data is a
+    # strictly narrower condition than has_voter_registration_data, so both
+    # come out of the same per-state aggregate in a single round trip).
+    party_data_by_state = (
+        db.query(
+            County.state_fips,
+            func.max(case((CountyVoterRegistration.dem_registered_voters.isnot(None), 1), else_=0)),
+        )
         .join(CountyVoterRegistration, CountyVoterRegistration.county_fips == County.fips)
-        .distinct()
+        .group_by(County.state_fips)
         .all()
-    }
-    # A separate, stricter flag for the Republican/Democratic sub-modes —
-    # many states have a general voter-registration total sourced but no
-    # party breakdown at all (either genuinely not collected by that state,
-    # e.g. open-primary states, or just not yet researched), so this can't
-    # be inferred from has_voter_registration_data above.
-    states_with_party_data = {
-        row[0]
-        for row in db.query(County.state_fips)
-        .join(CountyVoterRegistration, CountyVoterRegistration.county_fips == County.fips)
-        .filter(CountyVoterRegistration.dem_registered_voters.isnot(None))
-        .distinct()
-        .all()
-    }
+    )
+    states_with_voter_data = {row[0] for row in party_data_by_state}
+    states_with_party_data = {row[0] for row in party_data_by_state if row[1]}
     for state in states:
         summaries[state.fips]["has_voter_registration_data"] = state.fips in states_with_voter_data
         summaries[state.fips]["has_party_voter_data"] = state.fips in states_with_party_data
 
     features = []
     for state in states:
-        row = by_fips.get(state.fips)
-        if row is None:
+        geom = geometries.get(state.fips)
+        if geom is None:
             continue
-        geom = json.loads(json.dumps(row["geometry"].__geo_interface__))
         features.append({
             "type": "Feature",
             "geometry": geom,
@@ -637,7 +653,7 @@ def district_counties_geojson(fips: str, district_fips: str, race_id: int | None
 
     features = []
     for _, row in clipped.iterrows():
-        geom = json.loads(json.dumps(row["geometry"].__geo_interface__))
+        geom = row["geometry"].__geo_interface__
         county_fips = row["GEOID"]
 
         props = {"fips": county_fips, "name": row["DISPLAY_NAME"], "has_results": False}
