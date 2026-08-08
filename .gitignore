@@ -7,6 +7,7 @@ scripts/logs/
 scripts/.last_boot_check
 *.log
 .claude/
+.env
 bash_commands_raw.txt
 mcp_calls_raw.txt
 ps_commands_raw.txt
