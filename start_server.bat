@@ -21,10 +21,24 @@ for /f "usebackq eol=# tokens=1,* delims==" %%A in (".env") do (
 echo Starting the 2026 Midterms Election Map server...
 start "2026 Midterms Election Map Server" cmd /k "python -m uvicorn app.main:app --host 127.0.0.1 --port 8000"
 
-echo Waiting for it to come up...
-timeout /t 4 /nobreak >nul
-
-start "" http://127.0.0.1:8000/
+REM Real startup time varies a lot — right after a fresh reboot, or when the
+REM database has gone idle and needs to wake back up, it can take 30+
+REM seconds, not the few seconds it takes on a warm re-run. A fixed wait
+REM here either opens the browser too early (looks like a dead page/failure
+REM when the server is still starting) or wastes time waiting once it's
+REM already up, so poll for the real ready signal instead of guessing.
+echo Waiting for the server to actually respond (up to 90 seconds)...
+powershell -NoProfile -Command ^
+    "$ready = $false;" ^
+    "for ($i = 0; $i -lt 90; $i++) {" ^
+    "    try {" ^
+    "        $r = Invoke-WebRequest -Uri 'http://127.0.0.1:8000/' -UseBasicParsing -TimeoutSec 2;" ^
+    "        if ($r.StatusCode -eq 200) { $ready = $true; break }" ^
+    "    } catch {}" ^
+    "    Start-Sleep -Seconds 1" ^
+    "}" ^
+    "if ($ready) { Write-Host 'Server is up.'; Start-Process 'http://127.0.0.1:8000/' }" ^
+    "else { Write-Host 'Server did not respond within 90 seconds -- check the \"2026 Midterms Election Map Server\" window for an error, then try opening http://127.0.0.1:8000/ manually.' }"
 
 echo.
 echo Server is running in the "2026 Midterms Election Map Server" window.
