@@ -1,7 +1,7 @@
 """Populate CountyVoterRegistration rows — real, sourced total registered
 voters per county (regardless of party), from each state's own Secretary
 of State / elections division voter registration statistics. Backs the
-Voter Population Map.
+Voter Registration Map.
 
 CSV columns:
   state_abbr, county_fips, county_name, registered_voters, as_of_date
@@ -9,7 +9,7 @@ CSV columns:
   (optional), rep_registered_voters (optional)
 
 dem_registered_voters/rep_registered_voters back the Republican/
-Democratic Voter Population Map modes — left blank for any county whose
+Democratic Voter Registration Map modes — left blank for any county whose
 source only published a party-agnostic total (the common case), never
 guessed as a split of registered_voters.
 

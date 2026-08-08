@@ -45,11 +45,17 @@ const DEFAULT_PARTY_RGB = [120, 120, 120];
 const MARGIN_TINT_RGB = [245, 245, 245];
 const MARGIN_CAP = 0.4;
 const NO_RESULT_COLOR = "#d9d9d9";
-// Voter Population Map only: a state with zero sourced county voter-
+// Voter Registration Map only: a state with zero sourced county voter-
 // registration data — visibly paler than NO_RESULT_COLOR so it reads as
 // "not available" rather than just "neutral," since this mode has no
 // other per-state signal (status/is_key_race) to distinguish the two.
 const NO_VOTER_DATA_COLOR = "#f2f2f2";
+// Third Party/Independent Voter Registration Map's target color — kept out
+// of the shared PARTY_RGB table (used for real candidates' party colors
+// elsewhere) since this is a combined third-party+independent+unaffiliated
+// bucket, not any one party. Purple reads as neither red nor blue and
+// stays visually distinct from NO_RESULT_COLOR/NO_VOTER_DATA_COLOR's grays.
+const THIRD_PARTY_RGB = [118, 42, 131];
 // Primaries often pit several candidates from the same party against each
 // other, so party-only coloring can't show who actually won a county. For
 // PRIMARY races, counties are colored per-candidate instead of by margin;
@@ -147,8 +153,8 @@ const houseSidebarHintEl = document.getElementById("house-sidebar-hint");
 const districtListEl = document.getElementById("district-list");
 const marginMapSidebarEl = document.getElementById("margin-map-sidebar");
 const marginScenarioToggleEl = document.getElementById("margin-scenario-toggle");
-const voterPopulationSidebarEl = document.getElementById("voter-population-sidebar");
-const voterPopulationModeToggleEl = document.getElementById("voter-population-mode-toggle");
+const voterRegistrationSidebarEl = document.getElementById("voter-registration-sidebar");
+const voterRegistrationModeToggleEl = document.getElementById("voter-registration-mode-toggle");
 const stateOfficeOtherBtn = document.getElementById("state-office-other-btn");
 const stateOfficeOtherMenu = document.getElementById("state-office-other-menu");
 
@@ -215,8 +221,8 @@ let currentNationalOfficeType = "SENATE"; // "SENATE" | "GOVERNOR" | "HOUSE" | "
 let noDataBannerTimeout = null; // auto-hides the "no race here" banner from clicking a non-drillable state
 const countyGeojsonCache = {};
 const racesCache = {};
-const voterPopulationGeojsonCache = {}; // `${fips}:${mode}` -> voter-registration.geojson
-let voterPopulationMode = "general"; // "general" | "republican" | "democratic" — which Voter Population Map mode is active
+const voterRegistrationGeojsonCache = {}; // `${fips}:${mode}` -> voter-registration.geojson
+let voterRegistrationMode = "general"; // "general" | "republican" | "democratic" — which Voter Registration Map mode is active
 
 // House mode's drill-down goes one level deeper than Senate/Governor's
 // (national -> districts -> a district's counties, vs. national ->
@@ -304,7 +310,7 @@ function officeTypeLabel(officeType = currentNationalOfficeType) {
   if (officeType === "SECRETARY_OF_STATE") return "Secretary of State";
   if (officeType === "BALLOT_MEASURE") return "Ballot Measure";
   if (officeType === "MARGIN_MAP") return "Margin Map";
-  if (officeType === "VOTER_POPULATION") return "Voter Population Map";
+  if (officeType === "VOTER_REGISTRATION") return "Voter Registration Map";
   return "House";
 }
 
@@ -313,12 +319,12 @@ function statusColor(feature) {
   // derive a status/key-race verdict from) — every state gets the same
   // neutral fill and stays fully clickable regardless.
   if (currentNationalOfficeType === "MARGIN_MAP") return NO_RESULT_COLOR;
-  // Voter Population Map: a state with zero sourced county voter-
-  // registration data (has_voter_population_data false) gets a visibly
+  // Voter Registration Map: a state with zero sourced county voter-
+  // registration data (has_voter_registration_data false) gets a visibly
   // paler fill and isn't drillable — see the click handler below — rather
   // than looking identical to a state that actually has real data.
-  if (currentNationalOfficeType === "VOTER_POPULATION") {
-    return feature.properties.has_voter_population_data ? NO_RESULT_COLOR : NO_VOTER_DATA_COLOR;
+  if (currentNationalOfficeType === "VOTER_REGISTRATION") {
+    return feature.properties.has_voter_registration_data ? NO_RESULT_COLOR : NO_VOTER_DATA_COLOR;
   }
   if (feature.properties.is_key_race) return KEY_RACE_COLOR;
   const status = feature.properties.status; // NO_DATA | UPCOMING | LIVE | CALLED
@@ -344,11 +350,11 @@ function nationalTooltipHtml(props) {
   if (currentNationalOfficeType === "MARGIN_MAP") {
     return `<strong>${props.name}</strong><br>Click to view Margin Map for ${props.name}`;
   }
-  if (currentNationalOfficeType === "VOTER_POPULATION") {
-    if (!props.has_voter_population_data) {
+  if (currentNationalOfficeType === "VOTER_REGISTRATION") {
+    if (!props.has_voter_registration_data) {
       return `<strong>${props.name}</strong><br>No voter registration data sourced yet`;
     }
-    return `<strong>${props.name}</strong><br>Click to view Voter Population Map for ${props.name}`;
+    return `<strong>${props.name}</strong><br>Click to view Voter Registration Map for ${props.name}`;
   }
   const officeLabel = officeTypeLabel();
   const keyRaceLine = props.is_key_race ? `<div class="tooltip-key-race">★ KEY RACE</div>` : "";
@@ -405,11 +411,11 @@ function fetchNationalGeojson(officeType = currentNationalOfficeType) {
     nationalGeojson = nationalGeojsonCache[officeType];
     return Promise.resolve(nationalGeojson);
   }
-  // Margin Maps and Voter Population Map aren't backed by any one office
+  // Margin Maps and Voter Registration Map aren't backed by any one office
   // (no Senate/House/Governor race to scope the request to) — just the
   // plain state boundaries, since statusColor()/the click handler ignore
   // every per-state race property for these modes anyway.
-  const url = (officeType === "MARGIN_MAP" || officeType === "VOTER_POPULATION")
+  const url = (officeType === "MARGIN_MAP" || officeType === "VOTER_REGISTRATION")
     ? "/api/states.geojson"
     : `/api/states.geojson?office_type=${officeType}`;
   return fetch(url)
@@ -454,7 +460,7 @@ function renderNational() {
     // rollup came back NO_DATA (which shouldn't happen post-seeding, but
     // isn't the right signal to gate district navigation on either way).
     .classed("no-data", (d) => {
-      if (currentNationalOfficeType === "VOTER_POPULATION") return !d.properties.has_voter_population_data;
+      if (currentNationalOfficeType === "VOTER_REGISTRATION") return !d.properties.has_voter_registration_data;
       if (currentNationalOfficeType === "HOUSE" || currentNationalOfficeType === "MARGIN_MAP") return false;
       return d.properties.status === "NO_DATA";
     })
@@ -470,8 +476,8 @@ function renderNational() {
       stopCountdownTimer();
     })
     .on("click", (event, d) => {
-      if (currentNationalOfficeType === "VOTER_POPULATION") {
-        if (!d.properties.has_voter_population_data) {
+      if (currentNationalOfficeType === "VOTER_REGISTRATION") {
+        if (!d.properties.has_voter_registration_data) {
           showBanner(`No voter registration data sourced for ${d.properties.name} yet.`);
           clearTimeout(noDataBannerTimeout);
           noDataBannerTimeout = setTimeout(hideBanner, 2500);
@@ -655,7 +661,7 @@ function loadCounties(fips, raceId) {
 // Democratic) vote strength sits in this one county" rather than the raw
 // headcount. Both are real, sourced-data-only figures returned by the
 // endpoint — never estimated client-side.
-function voterPopulationValue(feature, mode) {
+function voterRegistrationValue(feature, mode) {
   return mode === "general" ? feature.properties.registered_voters : feature.properties.pct_of_state;
 }
 
@@ -667,14 +673,17 @@ function voterPopulationValue(feature, mode) {
 // not an absolute count/share. Counties with no sourced data for this
 // specific mode get the same neutral "no data" fill used everywhere else
 // in the app, never an invented shade.
-function voterPopulationScale(geojson, mode) {
+function voterRegistrationScale(geojson, mode) {
   const values = (geojson.features || [])
     .filter((f) => f.properties.has_data)
-    .map((f) => voterPopulationValue(f, mode));
+    .map((f) => voterRegistrationValue(f, mode));
   if (!values.length) return () => NO_RESULT_COLOR;
   const min = Math.min(...values);
   const max = Math.max(...values);
-  const targetRgb = mode === "republican" ? PARTY_RGB.REP : mode === "democratic" ? PARTY_RGB.DEM : [0, 0, 0];
+  const targetRgb = mode === "republican" ? PARTY_RGB.REP
+    : mode === "democratic" ? PARTY_RGB.DEM
+    : mode === "other" ? THIRD_PARTY_RGB
+    : [0, 0, 0];
   const mix = (t) => {
     const v = (channel) => Math.round(255 + (channel - 255) * t);
     return `rgb(${v(targetRgb[0])},${v(targetRgb[1])},${v(targetRgb[2])})`;
@@ -685,38 +694,39 @@ function voterPopulationScale(geojson, mode) {
   const scale = d3.scaleLinear().domain([min, max]).range([0, 1]).clamp(true);
   return (feature) => {
     if (!feature.properties.has_data) return NO_RESULT_COLOR;
-    return mix(scale(voterPopulationValue(feature, mode)));
+    return mix(scale(voterRegistrationValue(feature, mode)));
   };
 }
 
-function voterPopulationModeNoun(mode) {
+function voterRegistrationModeNoun(mode) {
   if (mode === "republican") return "registered Republicans";
   if (mode === "democratic") return "registered Democrats";
+  if (mode === "other") return "registered third party/independent voters";
   return "registered voters";
 }
 
-function voterPopulationTooltipHtml(props, mode) {
+function voterRegistrationTooltipHtml(props, mode) {
   if (!props.has_data) {
-    return `<strong>${props.name}</strong><br>No ${voterPopulationModeNoun(mode)} data for this county`;
+    return `<strong>${props.name}</strong><br>No ${voterRegistrationModeNoun(mode)} data for this county`;
   }
   const pct = props.pct_of_state != null ? `${(props.pct_of_state * 100).toFixed(1)}%` : "—";
   const count = props.registered_voters.toLocaleString();
   if (mode === "general") {
-    return `<strong>${props.name}</strong><br>${count} ${voterPopulationModeNoun(mode)}<br>${pct} of state total`;
+    return `<strong>${props.name}</strong><br>${count} ${voterRegistrationModeNoun(mode)}<br>${pct} of state total`;
   }
   // Republican/Democratic modes shade by this percentage (this county's
   // share of the state's total party voters), so it leads here too.
-  return `<strong>${props.name}</strong><br>${pct} of statewide ${voterPopulationModeNoun(mode)}<br>${count} ${voterPopulationModeNoun(mode)}`;
+  return `<strong>${props.name}</strong><br>${pct} of statewide ${voterRegistrationModeNoun(mode)}<br>${count} ${voterRegistrationModeNoun(mode)}`;
 }
 
-function renderVoterPopulationCounties(geojson, mode = voterPopulationMode) {
+function renderVoterRegistrationCounties(geojson, mode = voterRegistrationMode) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
-  const colorFor = voterPopulationScale(geojson, mode);
+  const colorFor = voterRegistrationScale(geojson, mode);
 
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
 
@@ -724,7 +734,7 @@ function renderVoterPopulationCounties(geojson, mode = voterPopulationMode) {
     tooltip.style.display = "block";
     tooltip.style.left = `${event.pageX + 12}px`;
     tooltip.style.top = `${event.pageY + 12}px`;
-    tooltip.innerHTML = voterPopulationTooltipHtml(d.properties, mode);
+    tooltip.innerHTML = voterRegistrationTooltipHtml(d.properties, mode);
   };
 
   paths
@@ -753,63 +763,64 @@ function renderVoterPopulationCounties(geojson, mode = voterPopulationMode) {
 // county in this state has data for the selected mode (the common case
 // for Republican/Democratic outside the handful of states that publish
 // county-level party registration).
-function voterPopulationModeTitle(mode) {
+function voterRegistrationModeTitle(mode) {
   if (mode === "republican") return "Total Registered Republicans";
   if (mode === "democratic") return "Total Registered Democrats";
-  return "Total Voter Population";
+  if (mode === "other") return "Total Third Party/Independent Voters";
+  return "Total Voter Registration";
 }
 
-function renderVoterPopulationSummary(geojson, mode) {
+function renderVoterRegistrationSummary(geojson, mode) {
   const summary = geojson.summary || { total: 0, counties_with_data: 0, counties_total: 0 };
-  const colorClass = mode === "republican" ? "rep" : mode === "democratic" ? "dem" : "";
+  const colorClass = mode === "republican" ? "rep" : mode === "democratic" ? "dem" : mode === "other" ? "other" : "";
   if (!summary.counties_with_data) {
     raceSummaryEl.innerHTML = `
-      <div class="voter-population-summary">
-        <h3>${voterPopulationModeTitle(mode)}</h3>
-        <p class="hint">Data unavailable — no county-level ${voterPopulationModeNoun(mode)} data has been sourced for this state yet.</p>
+      <div class="voter-registration-summary">
+        <h3>${voterRegistrationModeTitle(mode)}</h3>
+        <p class="hint">Data unavailable — no county-level ${voterRegistrationModeNoun(mode)} data has been sourced for this state yet.</p>
       </div>`;
     return;
   }
   raceSummaryEl.innerHTML = `
-    <div class="voter-population-summary">
-      <h3>${voterPopulationModeTitle(mode)}</h3>
-      <div class="voter-population-total-number ${colorClass}">${summary.total.toLocaleString()}</div>
-      <p class="voter-population-coverage">Across ${summary.counties_with_data.toLocaleString()} of ${summary.counties_total.toLocaleString()} counties with data.</p>
+    <div class="voter-registration-summary">
+      <h3>${voterRegistrationModeTitle(mode)}</h3>
+      <div class="voter-registration-total-number ${colorClass}">${summary.total.toLocaleString()}</div>
+      <p class="voter-registration-coverage">Across ${summary.counties_with_data.toLocaleString()} of ${summary.counties_total.toLocaleString()} counties with data.</p>
     </div>`;
 }
 
-function loadVoterPopulationCounties(fips, mode = voterPopulationMode) {
+function loadVoterRegistrationCounties(fips, mode = voterRegistrationMode) {
   const key = `${fips}:${mode}`;
-  if (voterPopulationGeojsonCache[key]) {
-    const geojson = voterPopulationGeojsonCache[key];
-    renderVoterPopulationCounties(geojson, mode);
-    renderVoterPopulationSummary(geojson, mode);
+  if (voterRegistrationGeojsonCache[key]) {
+    const geojson = voterRegistrationGeojsonCache[key];
+    renderVoterRegistrationCounties(geojson, mode);
+    renderVoterRegistrationSummary(geojson, mode);
     return Promise.resolve(geojson);
   }
   return fetch(`/api/state/${fips}/voter-registration.geojson?mode=${mode}`)
     .then((r) => r.json())
     .then((geojson) => {
-      voterPopulationGeojsonCache[key] = geojson;
-      renderVoterPopulationCounties(geojson, mode);
-      renderVoterPopulationSummary(geojson, mode);
+      voterRegistrationGeojsonCache[key] = geojson;
+      renderVoterRegistrationCounties(geojson, mode);
+      renderVoterRegistrationSummary(geojson, mode);
       return geojson;
     });
 }
 
-// Switches modes without the full enterVoterPopulationView transition —
+// Switches modes without the full enterVoterRegistrationView transition —
 // used by the sidebar's three mode buttons while already viewing a state.
-function selectVoterPopulationMode(mode) {
-  if (mode === voterPopulationMode || !currentStateFips) {
-    voterPopulationMode = mode;
+function selectVoterRegistrationMode(mode) {
+  if (mode === voterRegistrationMode || !currentStateFips) {
+    voterRegistrationMode = mode;
     return;
   }
-  voterPopulationMode = mode;
-  if (voterPopulationModeToggleEl) {
-    voterPopulationModeToggleEl.querySelectorAll("button[data-vp-mode]").forEach((b) => {
+  voterRegistrationMode = mode;
+  if (voterRegistrationModeToggleEl) {
+    voterRegistrationModeToggleEl.querySelectorAll("button[data-vp-mode]").forEach((b) => {
       b.classList.toggle("active", b.dataset.vpMode === mode);
     });
   }
-  loadVoterPopulationCounties(currentStateFips, mode);
+  loadVoterRegistrationCounties(currentStateFips, mode);
 }
 
 // A single-candidate race always reads "This race is uncontested" — that
@@ -1451,7 +1462,7 @@ const STATEWIDE_OFFICE_FALLBACK_ORDER = ["SENATE", "GOVERNOR", "LIEUTENANT_GOVER
 // off if it's later shown something it *can* display) — zoomOutToNational
 // falls back to Senate rather than trying to render an office the national
 // toggle doesn't offer.
-const NATIONAL_OFFICE_TYPES = ["SENATE", "HOUSE", "GOVERNOR", "MARGIN_MAP", "VOTER_POPULATION"];
+const NATIONAL_OFFICE_TYPES = ["SENATE", "HOUSE", "GOVERNOR", "MARGIN_MAP", "VOTER_REGISTRATION"];
 
 function updateOfficeToggleAvailability(races) {
   const available = new Set(races.map((r) => r.office_type));
@@ -1730,9 +1741,9 @@ document.querySelectorAll("#national-office-toggle button[data-office]").forEach
   });
 });
 
-if (voterPopulationModeToggleEl) {
-  voterPopulationModeToggleEl.querySelectorAll("button[data-vp-mode]").forEach((btn) => {
-    btn.addEventListener("click", () => selectVoterPopulationMode(btn.dataset.vpMode));
+if (voterRegistrationModeToggleEl) {
+  voterRegistrationModeToggleEl.querySelectorAll("button[data-vp-mode]").forEach((btn) => {
+    btn.addEventListener("click", () => selectVoterRegistrationMode(btn.dataset.vpMode));
   });
 }
 
@@ -1762,10 +1773,10 @@ function zoomIntoState(fips, name) {
   } else if (currentNationalOfficeType === "MARGIN_MAP") {
     // No race to select in this mode — just the county boundaries.
     loadCounties(fips, null);
-  } else if (currentNationalOfficeType === "VOTER_POPULATION") {
+  } else if (currentNationalOfficeType === "VOTER_REGISTRATION") {
     // Always starts a freshly-clicked state on General — matches the reset
-    // enterVoterPopulationView performs a moment later.
-    loadVoterPopulationCounties(fips, "general");
+    // enterVoterRegistrationView performs a moment later.
+    loadVoterRegistrationCounties(fips, "general");
   } else {
     loadCounties(fips, null);
     fetchAndCacheRaces(fips);
@@ -1775,8 +1786,8 @@ function zoomIntoState(fips, name) {
     ? () => enterHouseView(fips, name)
     : currentNationalOfficeType === "MARGIN_MAP"
     ? () => enterMarginMapView(fips, name)
-    : currentNationalOfficeType === "VOTER_POPULATION"
-    ? () => enterVoterPopulationView(fips, name)
+    : currentNationalOfficeType === "VOTER_REGISTRATION"
+    ? () => enterVoterRegistrationView(fips, name)
     : () => enterStateView(fips, name, currentNationalOfficeType);
 
   if (!node) {
@@ -1833,7 +1844,7 @@ function enterStateView(fips, name, initialOfficeType = "SENATE") {
   setBackButtonLabel("US Map");
   appLayout.classList.add("state-mode");
   appLayout.classList.remove("margin-map-mode"); // defensive — in case the previous view was a Margin Map
-  appLayout.classList.remove("voter-population-mode"); // defensive — in case the previous view was Voter Population Map
+  appLayout.classList.remove("voter-registration-mode"); // defensive — in case the previous view was Voter Registration Map
   if (nationalPollingPanelEl) nationalPollingPanelEl.classList.add("hidden");
   if (nationalOfficeToggleEl) nationalOfficeToggleEl.classList.add("hidden");
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
@@ -1909,11 +1920,11 @@ function enterMarginMapView(fips, name) {
   });
 }
 
-// Voter Population Map's state view: no office/race picker or per-county
+// Voter Registration Map's state view: no office/race picker or per-county
 // result panel — just the map, the three General/Republican/Democratic
 // mode buttons in the left sidebar, and that mode's state total in the
-// right sidebar (see renderVoterPopulationSummary).
-function enterVoterPopulationView(fips, name) {
+// right sidebar (see renderVoterRegistrationSummary).
+function enterVoterRegistrationView(fips, name) {
   resetZoom();
   mode = "state";
   currentStateFips = fips;
@@ -1924,27 +1935,30 @@ function enterVoterPopulationView(fips, name) {
 
   // Always start a freshly-entered state on General — a mode selected in a
   // previously-viewed state shouldn't silently carry over.
-  voterPopulationMode = "general";
-  // Republican/Democratic are disabled outright for a state with zero
-  // sourced party-registration data — many states genuinely never publish
-  // one (open-primary states with no party field on the registration
-  // form at all), so this isn't "no data yet," it's "no data ever." A
+  voterRegistrationMode = "general";
+  // Republican/Democratic/Third Party-Independent are disabled outright for
+  // a state with zero sourced party-registration data — many states
+  // genuinely never publish one (open-primary states with no party field on
+  // the registration form at all), so this isn't "no data yet," it's "no
+  // data ever." Third Party/Independent is derived from the same dem+rep
+  // columns (registered_voters minus both), so it's gated by the exact same
+  // flag — there's no state with dem/rep sourced but "other" missing. A
   // disabled <button> can't fire its click handler, so this alone is
   // enough to keep those modes unreachable — no extra guard needed in
-  // selectVoterPopulationMode.
+  // selectVoterRegistrationMode.
   const stateFeature = nationalGeojson && nationalGeojson.features.find((f) => f.properties.fips === fips);
   const hasPartyData = !!(stateFeature && stateFeature.properties.has_party_voter_data);
-  if (voterPopulationModeToggleEl) {
-    voterPopulationModeToggleEl.querySelectorAll("button[data-vp-mode]").forEach((b) => {
+  if (voterRegistrationModeToggleEl) {
+    voterRegistrationModeToggleEl.querySelectorAll("button[data-vp-mode]").forEach((b) => {
       b.classList.toggle("active", b.dataset.vpMode === "general");
-      const isPartyButton = b.dataset.vpMode === "republican" || b.dataset.vpMode === "democratic";
+      const isPartyButton = b.dataset.vpMode !== "general";
       b.disabled = isPartyButton && !hasPartyData;
       b.title = b.disabled ? "No party voter registration data sourced for this state" : "";
     });
   }
 
   appLayout.classList.add("state-mode");
-  appLayout.classList.add("voter-population-mode");
+  appLayout.classList.add("voter-registration-mode");
   appLayout.classList.remove("margin-map-mode");
   appLayout.classList.remove("scenario-active");
   if (nationalPollingPanelEl) nationalPollingPanelEl.classList.add("hidden");
@@ -1952,26 +1966,26 @@ function enterVoterPopulationView(fips, name) {
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
   // election-sidebar/house-sidebar/margin-map-sidebar carry inline display
   // styles left over from whichever view was last shown that would
-  // otherwise outrank the CSS .voter-population-mode rule.
+  // otherwise outrank the CSS .voter-registration-mode rule.
   if (electionSidebarEl) electionSidebarEl.style.display = "none";
   if (houseSidebarEl) houseSidebarEl.style.display = "none";
   if (marginMapSidebarEl) marginMapSidebarEl.style.display = "none";
   if (topbarKeyRaceBadge) topbarKeyRaceBadge.style.display = "none";
   if (topbarDistrictPvi) topbarDistrictPvi.style.display = "none";
-  // raceSummaryEl is populated once county data loads (renderVoterPopulationSummary) — left as-is here rather than cleared, to avoid a visible flash to empty.
+  // raceSummaryEl is populated once county data loads (renderVoterRegistrationSummary) — left as-is here rather than cleared, to avoid a visible flash to empty.
   if (pollingSummaryEl) pollingSummaryEl.innerHTML = "";
   countyDetailEl.innerHTML = "";
 
   setBackButtonLabel("US Map");
   if (topbarStateName) topbarStateName.textContent = name || "";
-  document.title = `${name || ""} — Voter Population Map — 2026 Midterms`.trim();
+  document.title = `${name || ""} — Voter Registration Map — 2026 Midterms`.trim();
 
   const url = `/state/${fips}`;
-  if (window.location.pathname !== url) window.history.pushState({ fips, voterPopulation: true }, "", url);
+  if (window.location.pathname !== url) window.history.pushState({ fips, voterRegistration: true }, "", url);
 
   countyLayer.style("display", null).attr("opacity", 0);
 
-  loadVoterPopulationCounties(fips, "general").then(() => {
+  loadVoterRegistrationCounties(fips, "general").then(() => {
     nationalLayer.style("display", "none");
     countyLayer.transition().duration(FADE_DURATION).attr("opacity", 1);
   });
@@ -2086,7 +2100,7 @@ function zoomOutToNational() {
   setBackButtonLabel("US Map");
   appLayout.classList.remove("state-mode");
   appLayout.classList.remove("margin-map-mode");
-  appLayout.classList.remove("voter-population-mode");
+  appLayout.classList.remove("voter-registration-mode");
   if (zoomControlEl) zoomControlEl.classList.add("hidden");
   if (nationalOfficeToggleEl) {
     nationalOfficeToggleEl.classList.remove("hidden");
@@ -2440,7 +2454,7 @@ function enterHouseView(fips, name) {
   setBackButtonLabel("US Map");
   appLayout.classList.add("state-mode");
   appLayout.classList.remove("margin-map-mode"); // defensive — in case the previous view was a Margin Map
-  appLayout.classList.remove("voter-population-mode"); // defensive — in case the previous view was Voter Population Map
+  appLayout.classList.remove("voter-registration-mode"); // defensive — in case the previous view was Voter Registration Map
   if (nationalPollingPanelEl) nationalPollingPanelEl.classList.add("hidden");
   if (nationalOfficeToggleEl) nationalOfficeToggleEl.classList.add("hidden");
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
@@ -2546,8 +2560,8 @@ function enterStateViaHistory(fips) {
     enterMarginMapView(fips, feature ? feature.properties.name : "");
     return;
   }
-  if (currentNationalOfficeType === "VOTER_POPULATION") {
-    enterVoterPopulationView(fips, feature ? feature.properties.name : "");
+  if (currentNationalOfficeType === "VOTER_REGISTRATION") {
+    enterVoterRegistrationView(fips, feature ? feature.properties.name : "");
     return;
   }
   enterStateView(fips, feature ? feature.properties.name : "", currentNationalOfficeType);
@@ -2602,9 +2616,9 @@ window.addEventListener("resize", () => {
     }
     return;
   }
-  if (currentNationalOfficeType === "VOTER_POPULATION") {
-    const cached = voterPopulationGeojsonCache[`${currentStateFips}:${voterPopulationMode}`];
-    if (cached) renderVoterPopulationCounties(cached, voterPopulationMode);
+  if (currentNationalOfficeType === "VOTER_REGISTRATION") {
+    const cached = voterRegistrationGeojsonCache[`${currentStateFips}:${voterRegistrationMode}`];
+    if (cached) renderVoterRegistrationCounties(cached, voterRegistrationMode);
     return;
   }
   const cached = countyGeojsonCache[`${currentStateFips}:${selectedRaceId || ""}`];

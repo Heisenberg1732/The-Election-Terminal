@@ -9,7 +9,7 @@
     <button data-office="HOUSE" type="button">House</button>
     <button data-office="GOVERNOR" type="button">Governor</button>
     <button data-office="MARGIN_MAP" type="button">Margin Maps</button>
-    <button data-office="VOTER_POPULATION" type="button">Voter Population Map</button>
+    <button data-office="VOTER_REGISTRATION" type="button">Voter Registration Map</button>
   </div>
   <span class="state-name" id="topbar-state-name">{% if state_name %}{{ state_name }}{% endif %}</span>
   <span class="key-race-badge" id="topbar-key-race-badge" style="display:none;">★ KEY RACE</span>
@@ -58,12 +58,13 @@
       <div class="county-detail-panel" id="county-detail-panel">
         <div id="county-detail"></div>
       </div>
-      <div id="voter-population-sidebar">
-        <h2>Voter Population Map</h2>
-        <div class="office-type-toggle voter-population-mode-toggle" id="voter-population-mode-toggle">
-          <button data-vp-mode="general" class="active" type="button">General Voter Population Map</button>
-          <button data-vp-mode="republican" type="button">Republican Voter Population Map</button>
-          <button data-vp-mode="democratic" type="button">Democratic Voter Population Map</button>
+      <div id="voter-registration-sidebar">
+        <h2>Voter Registration Map</h2>
+        <div class="office-type-toggle voter-registration-mode-toggle" id="voter-registration-mode-toggle">
+          <button data-vp-mode="general" class="active" type="button">General Voter Registration Map</button>
+          <button data-vp-mode="republican" type="button">Republican Voter Registration Map</button>
+          <button data-vp-mode="democratic" type="button">Democratic Voter Registration Map</button>
+          <button data-vp-mode="other" type="button">Third Party/Independent Voter Registration Map</button>
         </div>
       </div>
     </aside>
