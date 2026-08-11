@@ -604,12 +604,34 @@ main { height: calc(100% - 3rem - 2.2rem); }
    any one office's own left-sidebar div. The data it drives (the running
    multiselect total) lives separately, in the left sidebar — see
    #multiselect-summary below. */
-.county-select-mode-toggle { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.9rem; padding-bottom: 0.75rem; border-bottom: 1px solid #e0e0e0; }
+.county-select-mode-toggle { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.4rem; }
 .county-select-mode-label { font-size: 0.75rem; color: #888; }
 .county-select-mode-toggle button {
   padding: 0.3rem 0.6rem; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; font-size: 0.8rem;
 }
 .county-select-mode-toggle button.active { background: #1a1a2e; color: #fff; border-color: #1a1a2e; }
+
+/* Small grey hotkey legend under the mode toggle — only meaningful in
+   Multiselect (F/R are no-ops in Single, see the keydown listener in
+   map_app.js), but shown regardless of which mode is active since it's
+   also how someone discovers the hotkeys exist in the first place. */
+.county-select-mode-hotkeys {
+  margin: 0 0 0.9rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #e0e0e0;
+  font-size: 0.72rem;
+  color: #999;
+}
+.county-select-mode-hotkeys kbd {
+  display: inline-block;
+  padding: 0.05rem 0.35rem;
+  border: 1px solid #ccc;
+  border-radius: 3px;
+  background: #f5f5f5;
+  font-family: inherit;
+  font-size: 0.68rem;
+  color: #555;
+}
 
 #race-list, #district-list, #margin-scenario-toggle { list-style: none; margin: 0; padding: 0; }
 #race-list li, #district-list li, #margin-scenario-toggle li {
