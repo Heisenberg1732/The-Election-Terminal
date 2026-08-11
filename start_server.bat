@@ -13,13 +13,29 @@ if not exist ".env" (
     exit /b 1
 )
 
+REM Plain "python" resolves through whatever the OS's own PATH finds first —
+REM for a double-clicked shortcut that's the bare system Python install, not
+REM this project's virtualenv, and that bare install doesn't have
+REM fastapi/uvicorn/sqlalchemy etc. installed. Using the venv's own
+REM python.exe directly sidesteps PATH order entirely, the same fix as
+REM boot_check.py's shutil.which(..., path=env["PATH"]) resolution.
+set "PYTHON_EXE=%~dp0.venv\Scripts\python.exe"
+if not exist "%PYTHON_EXE%" (
+    echo ERROR: Virtual environment not found at %PYTHON_EXE%
+    echo Create it with:
+    echo   python -m venv .venv
+    echo   .venv\Scripts\pip install -r requirements.txt
+    pause
+    exit /b 1
+)
+
 echo Loading .env...
 for /f "usebackq eol=# tokens=1,* delims==" %%A in (".env") do (
     set "%%A=%%B"
 )
 
 echo Starting the 2026 Midterms Election Map server...
-start "2026 Midterms Election Map Server" cmd /k "python -m uvicorn app.main:app --host 127.0.0.1 --port 8000"
+start "2026 Midterms Election Map Server" cmd /k ""%PYTHON_EXE%" -m uvicorn app.main:app --host 127.0.0.1 --port 8000"
 
 REM Real startup time varies a lot — right after a fresh reboot, or when the
 REM database has gone idle and needs to wake back up, it can take 30+
