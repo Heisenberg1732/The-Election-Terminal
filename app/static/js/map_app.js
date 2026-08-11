@@ -1986,10 +1986,15 @@ if (voterRegistrationModeToggleEl) {
   });
 }
 
-// Switching modes deliberately keeps whatever's already selected (toggling
-// back and forth between Single and Multiselect shouldn't discard a
-// selection someone's been building) — only navigating to a different
-// state/race/district clears it (see clearCountySelection's call sites).
+// Switching TO multiselect keeps whatever was already selected (there's
+// nothing to keep — single mode never adds to selectedCountyFips). Switching
+// back to single, though, drops whatever's been multiselected: single mode
+// has no UI showing those counties anymore, so leaving them highlighted on
+// the map with no visible list of what they are would be confusing —
+// clearing on the way out keeps "what's highlighted" always explained by
+// something currently on screen. Navigating to a different state/race/
+// district also still clears it independently (see clearCountySelection's
+// other call sites).
 if (countySelectModeToggleEl) {
   countySelectModeToggleEl.querySelectorAll("button[data-select-mode]").forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -1997,7 +2002,11 @@ if (countySelectModeToggleEl) {
       countySelectModeToggleEl.querySelectorAll("button[data-select-mode]").forEach((b) =>
         b.classList.toggle("active", b.dataset.selectMode === countySelectMode)
       );
-      renderMultiselectSummary();
+      if (countySelectMode === "single") {
+        clearCountySelection();
+      } else {
+        renderMultiselectSummary();
+      }
     });
   });
 }
