@@ -288,6 +288,20 @@ main { height: calc(100% - 3rem - 2.2rem); }
   color: #ff6b6b;
 }
 .map-tooltip .hint { opacity: 0.85; }
+/* General Voter Registration Map's per-county D/R/O split (see
+   partyBreakdownTooltipHtml) — lightened versions of the same DEM/REP/
+   other colors used elsewhere (party-stack-segment, candidate rows) since
+   the saturated originals read too dark against this tooltip's near-black
+   background. */
+.map-tooltip .tooltip-party-breakdown {
+  margin-top: 0.3rem;
+  padding-top: 0.25rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  font-size: 0.72rem;
+}
+.map-tooltip .tooltip-party-dem { color: #7fb1e0; }
+.map-tooltip .tooltip-party-rep { color: #e58f96; }
+.map-tooltip .tooltip-party-other { color: #c9a0da; }
 
 .banner {
   position: absolute;
@@ -369,6 +383,37 @@ main { height: calc(100% - 3rem - 2.2rem); }
 .voter-registration-summary .voter-registration-total-number.dem { color: #2166ac; }
 .voter-registration-summary .voter-registration-total-number.other { color: #762a83; }
 .voter-registration-summary .voter-registration-coverage { font-size: 0.75rem; color: #888; }
+
+/* General mode's statewide D/R/O split (see partyBreakdownSummaryHtml) —
+   a single stacked bar rather than three separate poll-bar-style rows,
+   since the three segments are parts of one whole (the state's total
+   registration) rather than independent quantities. */
+.voter-registration-party-breakdown {
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid #e0e0e0;
+}
+.voter-registration-party-breakdown h4 {
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #555;
+}
+.party-stack-bar {
+  display: flex;
+  height: 0.9rem;
+  border-radius: 4px;
+  overflow: hidden;
+  background: #eee;
+  margin-bottom: 0.6rem;
+}
+.party-stack-segment { height: 100%; min-width: 2px; }
+.party-stack-segment.dem { background: #2166ac; }
+.party-stack-segment.rep { background: #b2182b; }
+.party-stack-segment.other { background: #762a83; }
+.party-stack-legend { display: flex; flex-direction: column; gap: 0.3rem; font-size: 0.8rem; }
+.party-stack-legend-item { display: flex; align-items: center; }
 
 /* A Margin Map scenario (Hypothetical GOP/Dem Win) is a real selected race
    under the hood, so its results deserve the normal results/county-detail

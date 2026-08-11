@@ -433,6 +433,12 @@ def state_voter_registration_geojson(
     as a county missing the general total. pct_of_state and the returned
     `summary` are always computed only from counties that DO have data for
     the requested mode, never from an estimated true total.
+
+    "general" mode additionally carries a party breakdown, per county
+    (has_party_breakdown/dem_registered_voters/rep_registered_voters/
+    other_registered_voters) and statewide (summary.party_breakdown) —
+    wherever both major-party columns are actually sourced for that
+    county. Omitted (not zeroed) wherever they aren't.
     """
     if mode not in _VOTER_REGISTRATION_MODES:
         raise HTTPException(status_code=400, detail=f"Unknown mode {mode!r}; expected one of {sorted(_VOTER_REGISTRATION_MODES)}")
@@ -462,6 +468,13 @@ def state_voter_registration_geojson(
     }
     state_total = sum(values_by_county.values())
 
+    # General mode also breaks each county — and the statewide total — down
+    # by party, wherever that's actually sourced (same gate as the "other"
+    # mode above: both major-party columns present). A county's absence
+    # here is a real, disclosed gap, not a fabricated 0/0/0 split.
+    party_totals = {"dem": 0, "rep": 0, "other": 0}
+    counties_with_party = 0
+
     features = []
     for county in counties:
         if not county.geometry_geojson:
@@ -479,18 +492,37 @@ def state_voter_registration_geojson(
                 "as_of_date": reg.as_of_date.isoformat(),
                 "source_url": reg.source_url,
             })
+            if mode == "general" and reg.dem_registered_voters is not None and reg.rep_registered_voters is not None:
+                other = reg.registered_voters - reg.dem_registered_voters - reg.rep_registered_voters
+                props.update({
+                    "has_party_breakdown": True,
+                    "dem_registered_voters": reg.dem_registered_voters,
+                    "rep_registered_voters": reg.rep_registered_voters,
+                    "other_registered_voters": other,
+                })
+                counties_with_party += 1
+                party_totals["dem"] += reg.dem_registered_voters
+                party_totals["rep"] += reg.rep_registered_voters
+                party_totals["other"] += other
 
         features.append({"type": "Feature", "geometry": geom, "properties": props})
+
+    summary = {
+        "mode": mode,
+        "total": state_total,
+        "counties_with_data": len(values_by_county),
+        "counties_total": len(counties),
+    }
+    if mode == "general" and counties_with_party:
+        summary["party_breakdown"] = {
+            **party_totals,
+            "counties_with_data": counties_with_party,
+        }
 
     return JSONResponse({
         "type": "FeatureCollection",
         "features": features,
-        "summary": {
-            "mode": mode,
-            "total": state_total,
-            "counties_with_data": len(values_by_county),
-            "counties_total": len(counties),
-        },
+        "summary": summary,
     })
 
 
