@@ -827,19 +827,47 @@ function voterRegistrationModeNoun(mode) {
   return "registered voters";
 }
 
+// Shared by the statewide General-mode breakdown panel and the multiselect
+// card's own combined breakdown (see partyBreakdownSummaryHtml and
+// renderMultiselectSummary) — dem/rep/other counts in, a stacked bar plus
+// a legend sorted largest-share-first out. Percentages are of the three
+// parties' own combined total, matching how routes_map.py itself computes
+// "other" (registered_voters minus the two major-party columns) — never
+// re-derived from a different denominator.
+function partyBreakdownHtml({ dem, rep, other }) {
+  const total = dem + rep + other;
+  const pct = (n) => (total ? ((n / total) * 100).toFixed(1) : "0.0");
+  const parties = [
+    { cls: "dem", label: "Democratic", color: "#2166ac", n: dem },
+    { cls: "rep", label: "Republican", color: "#b2182b", n: rep },
+    { cls: "other", label: "Other/Independent", color: "#762a83", n: other },
+  ].sort((a, b) => b.n - a.n);
+  const bar = `<div class="party-stack-bar">${parties
+    .map((p) => (total ? `<div class="party-stack-segment ${p.cls}" style="width:${(p.n / total) * 100}%"></div>` : ""))
+    .join("")}</div>`;
+  const legend = `<div class="party-stack-legend">${parties
+    .map((p) => `<div class="party-stack-legend-item"><span class="color-swatch" style="background:${p.color}"></span>${p.label}: ${p.n.toLocaleString()} (${pct(p.n)}%)</div>`)
+    .join("")}</div>`;
+  return `${bar}${legend}`;
+}
+
 // General mode's own per-county D/R/O split (see routes_map.py's
 // has_party_breakdown/dem_registered_voters/rep_registered_voters/
 // other_registered_voters) — a compact line under the county's total,
 // shown only when this specific county actually has both major-party
 // columns sourced. Omitted, never a fabricated 0%/0%/0% row, otherwise.
+// Kept in a fixed D/R/O order (unlike the statewide/multiselect legends,
+// which sort largest-share-first) since it's one short inline line, not a
+// list, and reordering it per county would make it harder to scan while
+// hovering across many counties in a row.
 function partyBreakdownTooltipHtml(props) {
   if (!props.has_party_breakdown) return "";
   const total = props.registered_voters;
-  const pct = (n) => (total ? `${((n / total) * 100).toFixed(0)}%` : "—");
+  const fmt = (n) => `${n.toLocaleString()} (${total ? ((n / total) * 100).toFixed(0) : "0"}%)`;
   return `<div class="tooltip-party-breakdown">
-    <span class="tooltip-party-dem">D ${pct(props.dem_registered_voters)}</span> &middot;
-    <span class="tooltip-party-rep">R ${pct(props.rep_registered_voters)}</span> &middot;
-    <span class="tooltip-party-other">O ${pct(props.other_registered_voters)}</span>
+    <span class="tooltip-party-dem">D ${fmt(props.dem_registered_voters)}</span> &middot;
+    <span class="tooltip-party-rep">R ${fmt(props.rep_registered_voters)}</span> &middot;
+    <span class="tooltip-party-other">O ${fmt(props.other_registered_voters)}</span>
   </div>`;
 }
 
@@ -931,18 +959,10 @@ function voterRegistrationModeTitle(mode) {
 function partyBreakdownSummaryHtml(summary, nounPlural) {
   const pb = summary.party_breakdown;
   if (!pb) return "";
-  const total = pb.dem + pb.rep + pb.other;
-  const pct = (n) => (total ? ((n / total) * 100).toFixed(1) : "0.0");
-  const segment = (cls, n) => (total ? `<div class="party-stack-segment ${cls}" style="width:${(n / total) * 100}%"></div>` : "");
   return `
     <div class="voter-registration-party-breakdown">
       <h4>Party Breakdown</h4>
-      <div class="party-stack-bar">${segment("dem", pb.dem)}${segment("rep", pb.rep)}${segment("other", pb.other)}</div>
-      <div class="party-stack-legend">
-        <div class="party-stack-legend-item"><span class="color-swatch" style="background:#2166ac"></span>Democratic: ${pb.dem.toLocaleString()} (${pct(pb.dem)}%)</div>
-        <div class="party-stack-legend-item"><span class="color-swatch" style="background:#b2182b"></span>Republican: ${pb.rep.toLocaleString()} (${pct(pb.rep)}%)</div>
-        <div class="party-stack-legend-item"><span class="color-swatch" style="background:#762a83"></span>Other/Independent: ${pb.other.toLocaleString()} (${pct(pb.other)}%)</div>
-      </div>
+      ${partyBreakdownHtml(pb)}
       <p class="voter-registration-coverage">Party data from ${pb.counties_with_data.toLocaleString()} ${nounPlural} with data.</p>
     </div>`;
 }
@@ -1206,11 +1226,44 @@ function renderMultiselectSummary() {
     const pctLine = statewideTotal
       ? `<p class="multiselect-pct-of-state">${((total / statewideTotal) * 100).toFixed(1)}% of the statewide total.</p>`
       : "";
+
+    // General mode's own combined D/R/O split across the selected
+    // counties — same has_party_breakdown gate the tooltip/statewide panel
+    // use, summed only over counties that actually carry it. Omitted
+    // entirely (not a partial/estimated split) when none of the selected
+    // counties have party data sourced.
+    let partyBreakdownSection = "";
+    if (voterRegistrationMode === "general") {
+      const withParty = withData.filter((f) => f.properties.has_party_breakdown);
+      if (withParty.length) {
+        const sums = withParty.reduce(
+          (acc, f) => {
+            acc.dem += f.properties.dem_registered_voters;
+            acc.rep += f.properties.rep_registered_voters;
+            acc.other += f.properties.other_registered_voters;
+            return acc;
+          },
+          { dem: 0, rep: 0, other: 0 }
+        );
+        const partyMissing = withData.length - withParty.length;
+        const partyMissingLine = partyMissing
+          ? `<p class="hint">${partyMissing} selected ${partyMissing === 1 ? nounSingular : nounPlural} with no party data.</p>`
+          : "";
+        partyBreakdownSection = `
+          <div class="voter-registration-party-breakdown">
+            <h4>Party Breakdown</h4>
+            ${partyBreakdownHtml(sums)}
+            ${partyMissingLine}
+          </div>`;
+      }
+    }
+
     multiselectTotalsEl.innerHTML = `
       <div class="multiselect-results-card">
         <div class="multiselect-total-number">${total.toLocaleString()}</div>
         <p class="multiselect-total-label">${noun} — ${withData.length} of ${selected.length} selected ${selected.length === 1 ? nounSingular : nounPlural} with data</p>
         ${pctLine}
+        ${partyBreakdownSection}
       </div>
       ${missingLine}`;
     return;
