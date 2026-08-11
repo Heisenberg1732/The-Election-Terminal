@@ -14,11 +14,12 @@ from starlette.requests import Request
 
 from app.db import get_db
 from app.geo.load_boundaries import (
+    TOWN_LEVEL_STATE_FIPS,
     counties_clipped_to_district,
     load_states,
     seed_counties_for_state,
     seed_districts_for_state,
-    seed_townships_for_maine,
+    seed_town_subdivisions_for_state,
 )
 from app.models.election import (
     Candidate,
@@ -310,8 +311,8 @@ def state_counties_geojson(fips: str, race_id: int | None = None, db: Session = 
 
     counties = db.query(County).filter(County.state_fips == fips).all()
     if not counties:
-        if state.abbr == "ME":
-            seed_townships_for_maine(db)
+        if fips in TOWN_LEVEL_STATE_FIPS:
+            seed_town_subdivisions_for_state(db, fips)
         else:
             seed_counties_for_state(db, fips)
         counties = db.query(County).filter(County.state_fips == fips).all()
@@ -449,8 +450,8 @@ def state_voter_registration_geojson(
 
     counties = db.query(County).filter(County.state_fips == fips).all()
     if not counties:
-        if state.abbr == "ME":
-            seed_townships_for_maine(db)
+        if fips in TOWN_LEVEL_STATE_FIPS:
+            seed_town_subdivisions_for_state(db, fips)
         else:
             seed_counties_for_state(db, fips)
         counties = db.query(County).filter(County.state_fips == fips).all()
