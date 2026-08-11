@@ -469,37 +469,6 @@ main { height: calc(100% - 3rem - 2.2rem); }
 }
 .back-button:hover { background: #1a1a2e; color: #fff; }
 
-/* Single/Multiselect — present in every state-level view (election
-   results, Margin Maps, Voter Registration Map alike), so it lives
-   directly under the back button rather than inside any one office's own
-   sidebar div. */
-.county-select-mode-toggle { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.9rem; padding-bottom: 0.75rem; border-bottom: 1px solid #e0e0e0; }
-.county-select-mode-label { font-size: 0.75rem; color: #888; }
-.county-select-mode-toggle button {
-  padding: 0.3rem 0.6rem; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; font-size: 0.8rem;
-}
-.county-select-mode-toggle button.active { background: #1a1a2e; color: #fff; border-color: #1a1a2e; }
-
-/* Multiselect's running total — only shown while in multi mode (toggled
-   via JS, not tied to which office/mode's own sidebar div is visible,
-   since the selection itself is mode-agnostic). */
-#multiselect-summary { margin-bottom: 1rem; padding-bottom: 0.9rem; border-bottom: 1px solid #e0e0e0; }
-#multiselect-summary.hidden { display: none; }
-.multiselect-summary-header { display: flex; align-items: center; justify-content: space-between; }
-.multiselect-summary-header h3 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: #555; margin: 0; }
-#multiselect-clear-btn {
-  padding: 0.2rem 0.5rem; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; font-size: 0.72rem; color: #888;
-}
-#multiselect-clear-btn:hover { border-color: #b2182b; color: #b2182b; }
-#multiselect-county-list { list-style: none; margin: 0.5rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem; }
-#multiselect-county-list li {
-  font-size: 0.72rem; background: #f0f0f5; border: 1px solid #ddd; border-radius: 10px; padding: 0.15rem 0.55rem;
-}
-#multiselect-totals { font-size: 0.85rem; }
-#multiselect-totals .multiselect-total { font-size: 1.1rem; font-weight: 700; margin: 0.3rem 0; }
-#multiselect-totals .multiselect-candidate-row { padding: 0.2rem 0; border-bottom: 1px dashed #eee; }
-#multiselect-totals .multiselect-candidate-row:last-child { border-bottom: none; }
-
 /* A county included in the current multiselect set — a thicker, high-
    contrast stroke on top of whatever fill color the mode's own data-driven
    shading gives it, so selection reads clearly regardless of which
@@ -555,6 +524,37 @@ main { height: calc(100% - 3rem - 2.2rem); }
   padding: 0.3rem 0.6rem; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; font-size: 0.8rem;
 }
 .color-mode-toggle button.active { background: #1a1a2e; color: #fff; border-color: #1a1a2e; }
+
+/* Single/Multiselect — present in every state-level view (election
+   results, Margin Maps, Voter Registration Map alike), so it sits in the
+   right-hand panel right below the shade toggle rather than inside any
+   one office's own left-sidebar div. */
+.county-select-mode-toggle { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.9rem; padding-bottom: 0.75rem; border-bottom: 1px solid #e0e0e0; }
+.county-select-mode-label { font-size: 0.75rem; color: #888; }
+.county-select-mode-toggle button {
+  padding: 0.3rem 0.6rem; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; font-size: 0.8rem;
+}
+.county-select-mode-toggle button.active { background: #1a1a2e; color: #fff; border-color: #1a1a2e; }
+
+/* Multiselect's running total — only shown while in multi mode (toggled
+   via JS, not tied to which office/mode's own sidebar div is visible,
+   since the selection itself is mode-agnostic). */
+#multiselect-summary { margin-bottom: 1rem; padding-bottom: 0.9rem; border-bottom: 1px solid #e0e0e0; }
+#multiselect-summary.hidden { display: none; }
+.multiselect-summary-header { display: flex; align-items: center; justify-content: space-between; }
+.multiselect-summary-header h3 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.05em; color: #555; margin: 0; }
+#multiselect-clear-btn {
+  padding: 0.2rem 0.5rem; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; font-size: 0.72rem; color: #888;
+}
+#multiselect-clear-btn:hover { border-color: #b2182b; color: #b2182b; }
+#multiselect-county-list { list-style: none; margin: 0.5rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem; }
+#multiselect-county-list li {
+  font-size: 0.72rem; background: #f0f0f5; border: 1px solid #ddd; border-radius: 10px; padding: 0.15rem 0.55rem;
+}
+#multiselect-totals { font-size: 0.85rem; }
+#multiselect-totals .multiselect-total { font-size: 1.1rem; font-weight: 700; margin: 0.3rem 0; }
+#multiselect-totals .multiselect-candidate-row { padding: 0.2rem 0; border-bottom: 1px dashed #eee; }
+#multiselect-totals .multiselect-candidate-row:last-child { border-bottom: none; }
 
 #race-list, #district-list, #margin-scenario-toggle { list-style: none; margin: 0; padding: 0; }
 #race-list li, #district-list li, #margin-scenario-toggle li {
