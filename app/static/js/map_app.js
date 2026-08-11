@@ -1022,6 +1022,25 @@ function clearCountySelection() {
   renderMultiselectSummary();
 }
 
+// Called at every "load into a [county] map" transition (entering a state,
+// Margin Map, Voter Registration Map, House district list, or a specific
+// district's counties) so Single is always where someone lands, regardless
+// of whichever mode was active in whatever they were looking at before —
+// arriving already in Multiselect from an unrelated previous state/map
+// type would be a carried-over surprise, not a deliberate choice. Plain
+// clearCountySelection() alone only empties the selection, not the mode
+// itself; this does both, plus keeps the toggle buttons' active state in
+// sync since renderMultiselectSummary reads countySelectMode directly.
+function resetCountySelectMode() {
+  countySelectMode = "single";
+  if (countySelectModeToggleEl) {
+    countySelectModeToggleEl.querySelectorAll("button[data-select-mode]").forEach((b) =>
+      b.classList.toggle("active", b.dataset.selectMode === "single")
+    );
+  }
+  clearCountySelection();
+}
+
 function toggleCountySelection(fips) {
   if (selectedCountyFips.has(fips)) {
     selectedCountyFips.delete(fips);
@@ -2149,7 +2168,7 @@ function zoomIntoState(fips, name) {
 
 function enterStateView(fips, name, initialOfficeType = "SENATE") {
   resetZoom();
-  clearCountySelection();
+  resetCountySelectMode();
   mode = "state";
   currentStateFips = fips;
   selectedRaceId = null;
@@ -2209,7 +2228,7 @@ function enterStateView(fips, name, initialOfficeType = "SENATE") {
 // race is wired in here).
 function enterMarginMapView(fips, name) {
   resetZoom();
-  clearCountySelection();
+  resetCountySelectMode();
   mode = "state";
   currentStateFips = fips;
   selectedRaceId = null;
@@ -2259,7 +2278,7 @@ function enterMarginMapView(fips, name) {
 // right sidebar (see renderVoterRegistrationSummary).
 function enterVoterRegistrationView(fips, name) {
   resetZoom();
-  clearCountySelection();
+  resetCountySelectMode();
   mode = "state";
   currentStateFips = fips;
   selectedRaceId = null;
@@ -2708,7 +2727,7 @@ function currentStateName() {
 }
 
 function showDistrictCounties(fips, districtFips, districtName, viaAtLarge, cookPvi) {
-  clearCountySelection();
+  resetCountySelectMode();
   houseView = "district-counties";
   currentDistrictFips = districtFips;
   houseViaAtLarge = viaAtLarge;
@@ -2795,7 +2814,7 @@ function backToDistrictList() {
 
 function enterHouseView(fips, name) {
   resetZoom();
-  clearCountySelection();
+  resetCountySelectMode();
   mode = "state";
   currentStateFips = fips;
   houseView = null;
