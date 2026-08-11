@@ -827,6 +827,22 @@ function voterRegistrationModeNoun(mode) {
   return "registered voters";
 }
 
+// General mode's own per-county D/R/O split (see routes_map.py's
+// has_party_breakdown/dem_registered_voters/rep_registered_voters/
+// other_registered_voters) — a compact line under the county's total,
+// shown only when this specific county actually has both major-party
+// columns sourced. Omitted, never a fabricated 0%/0%/0% row, otherwise.
+function partyBreakdownTooltipHtml(props) {
+  if (!props.has_party_breakdown) return "";
+  const total = props.registered_voters;
+  const pct = (n) => (total ? `${((n / total) * 100).toFixed(0)}%` : "—");
+  return `<div class="tooltip-party-breakdown">
+    <span class="tooltip-party-dem">D ${pct(props.dem_registered_voters)}</span> &middot;
+    <span class="tooltip-party-rep">R ${pct(props.rep_registered_voters)}</span> &middot;
+    <span class="tooltip-party-other">O ${pct(props.other_registered_voters)}</span>
+  </div>`;
+}
+
 function voterRegistrationTooltipHtml(props, mode) {
   if (!props.has_data) {
     return `<strong>${props.name}</strong><br>No ${voterRegistrationModeNoun(mode)} data for this ${countyNoun(currentStateFips)}`;
@@ -834,7 +850,7 @@ function voterRegistrationTooltipHtml(props, mode) {
   const pct = props.pct_of_state != null ? `${(props.pct_of_state * 100).toFixed(1)}%` : "—";
   const count = props.registered_voters.toLocaleString();
   if (mode === "general") {
-    return `<strong>${props.name}</strong><br>${count} ${voterRegistrationModeNoun(mode)}<br>${pct} of state total`;
+    return `<strong>${props.name}</strong><br>${count} ${voterRegistrationModeNoun(mode)}<br>${pct} of state total${partyBreakdownTooltipHtml(props)}`;
   }
   // Republican/Democratic modes shade by this percentage (this county's
   // share of the state's total party voters), so it leads here too.
@@ -906,6 +922,31 @@ function voterRegistrationModeTitle(mode) {
   return "Total Voter Registration";
 }
 
+// Statewide D/R/O split for General mode (see routes_map.py's
+// summary.party_breakdown) — computed there only from counties that
+// actually have both major-party columns sourced, never estimated from
+// the state total shown above it. Omitted entirely (no bar, no section)
+// when no county in this state has that data yet — same
+// gap-disclosure convention as the rest of the Voter Registration Map.
+function partyBreakdownSummaryHtml(summary, nounPlural) {
+  const pb = summary.party_breakdown;
+  if (!pb) return "";
+  const total = pb.dem + pb.rep + pb.other;
+  const pct = (n) => (total ? ((n / total) * 100).toFixed(1) : "0.0");
+  const segment = (cls, n) => (total ? `<div class="party-stack-segment ${cls}" style="width:${(n / total) * 100}%"></div>` : "");
+  return `
+    <div class="voter-registration-party-breakdown">
+      <h4>Party Breakdown</h4>
+      <div class="party-stack-bar">${segment("dem", pb.dem)}${segment("rep", pb.rep)}${segment("other", pb.other)}</div>
+      <div class="party-stack-legend">
+        <div class="party-stack-legend-item"><span class="color-swatch" style="background:#2166ac"></span>Democratic: ${pb.dem.toLocaleString()} (${pct(pb.dem)}%)</div>
+        <div class="party-stack-legend-item"><span class="color-swatch" style="background:#b2182b"></span>Republican: ${pb.rep.toLocaleString()} (${pct(pb.rep)}%)</div>
+        <div class="party-stack-legend-item"><span class="color-swatch" style="background:#762a83"></span>Other/Independent: ${pb.other.toLocaleString()} (${pct(pb.other)}%)</div>
+      </div>
+      <p class="voter-registration-coverage">Party data from ${pb.counties_with_data.toLocaleString()} ${nounPlural} with data.</p>
+    </div>`;
+}
+
 function renderVoterRegistrationSummary(geojson, mode) {
   const summary = geojson.summary || { total: 0, counties_with_data: 0, counties_total: 0 };
   const colorClass = mode === "republican" ? "rep" : mode === "democratic" ? "dem" : mode === "other" ? "other" : "";
@@ -918,11 +959,13 @@ function renderVoterRegistrationSummary(geojson, mode) {
       </div>`;
     return;
   }
+  const breakdownHtml = mode === "general" ? partyBreakdownSummaryHtml(summary, nounPlural) : "";
   raceSummaryEl.innerHTML = `
     <div class="voter-registration-summary">
       <h3>${voterRegistrationModeTitle(mode)}</h3>
       <div class="voter-registration-total-number ${colorClass}">${summary.total.toLocaleString()}</div>
       <p class="voter-registration-coverage">Across ${summary.counties_with_data.toLocaleString()} of ${summary.counties_total.toLocaleString()} ${nounPlural} with data.</p>
+      ${breakdownHtml}
     </div>`;
 }
 
