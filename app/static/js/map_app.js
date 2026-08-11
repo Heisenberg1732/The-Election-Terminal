@@ -243,6 +243,12 @@ const selectedCountyFips = new Set();
 // straight from this rather than re-fetching, so it can never show a
 // number that doesn't match what's actually on screen.
 let lastCountyFeatures = [];
+// The statewide `summary` object from the most recent voter-registration
+// geojson response (see routes_map.py) — carries the real statewide total
+// for whichever mode is active, used only to show what % of that total
+// the multiselected counties make up. null outside Voter Registration Map,
+// where there's no equivalent single "statewide total" denominator.
+let lastCountyGeojsonSummary = null;
 
 // House mode's drill-down goes one level deeper than Senate/Governor's
 // (national -> districts -> a district's counties, vs. national ->
@@ -665,6 +671,7 @@ function fitStateProjection(geojson, extent) {
 
 function renderCounties(geojson) {
   lastCountyFeatures = geojson.features || [];
+  lastCountyGeojsonSummary = null;
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
@@ -804,6 +811,7 @@ function voterRegistrationTooltipHtml(props, mode) {
 
 function renderVoterRegistrationCounties(geojson, mode = voterRegistrationMode) {
   lastCountyFeatures = geojson.features || [];
+  lastCountyGeojsonSummary = geojson.summary || null;
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
@@ -1018,14 +1026,18 @@ function toggleCountySelection(fips) {
 // (the same data already driving the map's own fill colors and hover
 // tooltips) rather than a second fetch, so it can never disagree with what
 // the map itself shows. Two shapes, matching the two kinds of per-county
-// data this app has:
+// data this app has, both rendered as the same kind of clean, boxed card
+// the statewide results panel uses (see renderRaceSummary/candidateRowsHtml):
 //   - Voter Registration Map: each county carries one number
 //     (registered_voters, already scoped to whichever party mode is
-//     active by the endpoint itself) — plain sum.
+//     active by the endpoint itself) — plain sum, plus that sum's share of
+//     the real statewide total from the endpoint's own `summary` (see
+//     lastCountyGeojsonSummary) — never a client-side-estimated percentage.
 //   - Election results / Margin Maps: each county carries a list of
 //     candidates with their own vote counts — summed per candidate name
-//     across the selected counties, not just a single grand total, since
-//     "whatever the map is measuring" here is who's ahead, not just a count.
+//     across the selected counties (photo, party, and vote share rendered
+//     exactly like a statewide candidate-row), since "whatever the map is
+//     measuring" here is who's ahead, not just a count.
 function renderMultiselectSummary() {
   if (!multiselectSummaryEl) return;
   if (countySelectMode !== "multi") {
@@ -1050,7 +1062,17 @@ function renderMultiselectSummary() {
     const missingLine = missing
       ? `<p class="hint">${missing} selected count${missing === 1 ? "y has" : "ies have"} no data for this mode.</p>`
       : "";
-    multiselectTotalsEl.innerHTML = `<div class="multiselect-total">${total.toLocaleString()} ${noun}</div>${missingLine}`;
+    const statewideTotal = lastCountyGeojsonSummary && lastCountyGeojsonSummary.total;
+    const pctLine = statewideTotal
+      ? `<p class="multiselect-pct-of-state">${((total / statewideTotal) * 100).toFixed(1)}% of the statewide total.</p>`
+      : "";
+    multiselectTotalsEl.innerHTML = `
+      <div class="multiselect-results-card">
+        <div class="multiselect-total-number">${total.toLocaleString()}</div>
+        <p class="multiselect-total-label">${noun} — ${withData.length} of ${selected.length} selected count${selected.length === 1 ? "y" : "ies"} with data</p>
+        ${pctLine}
+      </div>
+      ${missingLine}`;
     return;
   }
 
@@ -1058,13 +1080,14 @@ function renderMultiselectSummary() {
   // through renderCounties/renderDistrictCounties and share this same
   // has_results/candidates shape.
   const withResults = selected.filter((f) => f.properties.has_results);
-  const totalsByCandidate = new Map(); // name -> { votes, party }
+  const totalsByCandidate = new Map(); // name -> { votes, party, photoUrl }
   let grandTotal = 0;
   for (const f of withResults) {
     for (const c of f.properties.candidates || []) {
       if (c.votes == null) continue;
-      const entry = totalsByCandidate.get(c.name) || { votes: 0, party: c.party };
+      const entry = totalsByCandidate.get(c.name) || { votes: 0, party: c.party, photoUrl: c.photo_url || null };
       entry.votes += c.votes;
+      if (!entry.photoUrl && c.photo_url) entry.photoUrl = c.photo_url;
       totalsByCandidate.set(c.name, entry);
       grandTotal += c.votes;
     }
@@ -1077,15 +1100,24 @@ function renderMultiselectSummary() {
     multiselectTotalsEl.innerHTML = `<p class="hint">No results reported yet for the selected counties.</p>${missingLine}`;
     return;
   }
+  const showParty = shouldShowPartyLabel(selectedRaceIsBlanketPrimary);
   const rows = [...totalsByCandidate.entries()]
     .sort((a, b) => b[1].votes - a[1].votes)
-    .map(([name, { votes, party }]) => {
-      const partyLabel = abbreviateParty(party);
+    .map(([name, { votes, party, photoUrl }]) => {
+      const color = selectedRaceElectionType === "PRIMARY" ? candidateColorMap[name] : null;
+      const swatch = color ? `<span class="color-swatch" style="background:${color}"></span>` : "";
+      const photo = photoUrl ? `<img class="candidate-photo" src="${photoUrl}" alt="" loading="lazy">` : "";
+      const partyLabel = showParty ? ` (${abbreviateParty(party)})` : "";
       const pct = grandTotal ? ((votes / grandTotal) * 100).toFixed(1) : "0.0";
-      return `<div class="multiselect-candidate-row">${name}${partyLabel ? ` (${partyLabel})` : ""}: ${votes.toLocaleString()} (${pct}%)</div>`;
+      return `<div class="candidate-row"><span>${photo}${swatch}${name}${partyLabel}</span><span>${votes.toLocaleString()} (${pct}%)</span></div>`;
     })
     .join("");
-  multiselectTotalsEl.innerHTML = `${rows}${missingLine}`;
+  multiselectTotalsEl.innerHTML = `
+    <div class="multiselect-results-card">
+      <h4>Combined Results — ${withResults.length} count${withResults.length === 1 ? "y" : "ies"}</h4>
+      ${rows}
+    </div>
+    ${missingLine}`;
 }
 
 function showCountyDetail(countyFips, countyName) {
@@ -2436,6 +2468,7 @@ function renderDistricts(geojson) {
 
 function renderDistrictCounties(geojson) {
   lastCountyFeatures = geojson.features || [];
+  lastCountyGeojsonSummary = null;
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
