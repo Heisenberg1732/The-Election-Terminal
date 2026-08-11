@@ -1032,6 +1032,25 @@ function toggleCountySelection(fips) {
   renderMultiselectSummary();
 }
 
+// Add-only/remove-only variants for the F/D hotkeys (see the keydown
+// listener below) — unlike a map click, which still toggles either way,
+// F should only ever add and D should only ever remove, so repeatedly
+// pressing the "wrong" one for an already-add/removed county is just a
+// no-op rather than flipping it back.
+function addCountySelection(fips) {
+  if (selectedCountyFips.has(fips)) return;
+  selectedCountyFips.add(fips);
+  applySelectedCountyHighlight();
+  renderMultiselectSummary();
+}
+
+function removeCountySelection(fips) {
+  if (!selectedCountyFips.has(fips)) return;
+  selectedCountyFips.delete(fips);
+  applySelectedCountyHighlight();
+  renderMultiselectSummary();
+}
+
 // The running total shown in the left sidebar while in multiselect mode —
 // "whatever the map is measuring," read straight from lastCountyFeatures
 // (the same data already driving the map's own fill colors and hover
@@ -2025,19 +2044,24 @@ if (multiselectClearBtn) {
   multiselectClearBtn.addEventListener("click", clearCountySelection);
 }
 
-// Multiselect hotkeys — F adds/removes whatever county the pointer is
-// currently over (see hoveredCountyFips, kept live by every county view's
-// own mousemove/mouseleave handlers), a keyboard-only alternative to
-// clicking each one; R clears the whole selection, same as the Clear
-// button. Both are no-ops outside multi mode/off any county so a stray F
-// or R keystroke elsewhere in the app never does anything surprising.
-// Advertised to the user via the small hint under the mode toggle (see
-// map.html's .county-select-mode-hotkeys).
+// Multiselect hotkeys — F adds whatever county the pointer is currently
+// over (see hoveredCountyFips, kept live by every county view's own
+// mousemove/mouseleave handlers), a keyboard-only alternative to clicking
+// each one; D removes it instead; R clears the whole selection, same as
+// the Clear button. F/D are deliberately add-only/remove-only, not a
+// toggle (see addCountySelection/removeCountySelection) — each key does
+// one thing regardless of the hovered county's current state. All three
+// are no-ops outside multi mode/off any county so a stray keystroke
+// elsewhere in the app never does anything surprising. Advertised to the
+// user via the small hint under the mode toggle (see map.html's
+// .county-select-mode-hotkeys).
 document.addEventListener("keydown", (event) => {
   if (countySelectMode !== "multi" || event.metaKey || event.ctrlKey || event.altKey) return;
   const key = event.key.toLowerCase();
   if (key === "f" && hoveredCountyFips) {
-    toggleCountySelection(hoveredCountyFips);
+    addCountySelection(hoveredCountyFips);
+  } else if (key === "d" && hoveredCountyFips) {
+    removeCountySelection(hoveredCountyFips);
   } else if (key === "r") {
     clearCountySelection();
   }
