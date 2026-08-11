@@ -157,6 +157,11 @@ const voterRegistrationSidebarEl = document.getElementById("voter-registration-s
 const voterRegistrationModeToggleEl = document.getElementById("voter-registration-mode-toggle");
 const stateOfficeOtherBtn = document.getElementById("state-office-other-btn");
 const stateOfficeOtherMenu = document.getElementById("state-office-other-menu");
+const countySelectModeToggleEl = document.getElementById("county-select-mode-toggle");
+const multiselectSummaryEl = document.getElementById("multiselect-summary");
+const multiselectCountyListEl = document.getElementById("multiselect-county-list");
+const multiselectTotalsEl = document.getElementById("multiselect-totals");
+const multiselectClearBtn = document.getElementById("multiselect-clear-btn");
 
 const tooltip = document.createElement("div");
 tooltip.className = "map-tooltip";
@@ -223,6 +228,21 @@ const countyGeojsonCache = {};
 const racesCache = {};
 const voterRegistrationGeojsonCache = {}; // `${fips}:${mode}` -> voter-registration.geojson
 let voterRegistrationMode = "general"; // "general" | "republican" | "democratic" — which Voter Registration Map mode is active
+
+// Single: clicking a county shows just that one's detail (existing
+// behavior, untouched). Multi: clicking toggles a county in/out of a
+// running set, highlighted on the map and summed in the left sidebar —
+// works the same way across election results, Margin Maps, and Voter
+// Registration Map, since it's keyed off whatever's already in each
+// mode's own rendered geojson rather than a second data source.
+let countySelectMode = "single"; // "single" | "multi"
+const selectedCountyFips = new Set();
+// Whatever geojson.features rendered most recently in ANY county-level
+// view (renderCounties, renderDistrictCounties, or
+// renderVoterRegistrationCounties) — the multiselect summary reads
+// straight from this rather than re-fetching, so it can never show a
+// number that doesn't match what's actually on screen.
+let lastCountyFeatures = [];
 
 // House mode's drill-down goes one level deeper than Senate/Governor's
 // (national -> districts -> a district's counties, vs. national ->
@@ -644,6 +664,7 @@ function fitStateProjection(geojson, extent) {
 }
 
 function renderCounties(geojson) {
+  lastCountyFeatures = geojson.features || [];
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
@@ -662,6 +683,7 @@ function renderCounties(geojson) {
     .merge(paths)
     .attr("d", path)
     .attr("fill", countyColor)
+    .classed("selected", (d) => selectedCountyFips.has(d.properties.fips))
     .on("mousemove", (event, d) => {
       tooltip.style.display = "block";
       tooltip.style.left = `${event.pageX + 12}px`;
@@ -671,7 +693,14 @@ function renderCounties(geojson) {
     .on("mouseleave", () => {
       tooltip.style.display = "none";
     })
-    .on("click", (event, d) => showCountyDetail(d.properties.fips, d.properties.name));
+    .on("click", (event, d) => {
+      if (countySelectMode === "multi") {
+        toggleCountySelection(d.properties.fips);
+        return;
+      }
+      showCountyDetail(d.properties.fips, d.properties.name);
+    });
+  renderMultiselectSummary();
 
   paths.exit().remove();
 }
@@ -774,6 +803,7 @@ function voterRegistrationTooltipHtml(props, mode) {
 }
 
 function renderVoterRegistrationCounties(geojson, mode = voterRegistrationMode) {
+  lastCountyFeatures = geojson.features || [];
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
@@ -798,16 +828,26 @@ function renderVoterRegistrationCounties(geojson, mode = voterRegistrationMode) 
     .merge(paths)
     .attr("d", path)
     .attr("fill", colorFor)
+    .classed("selected", (d) => selectedCountyFips.has(d.properties.fips))
     .on("mousemove", showTooltip)
     .on("mouseleave", () => {
       tooltip.style.display = "none";
     })
-    // Click shows the same info as hover — needed on touch devices with no
-    // hover state, and matches hovering exactly rather than opening a
-    // separate panel (there's no county-detail panel in this mode).
-    .on("click", showTooltip);
+    // Single mode: click shows the same info as hover — needed on touch
+    // devices with no hover state, matches hovering exactly rather than
+    // opening a separate panel (there's no county-detail panel in this
+    // mode). Multi mode: click toggles selection instead, same as every
+    // other county view.
+    .on("click", (event, d) => {
+      if (countySelectMode === "multi") {
+        toggleCountySelection(d.properties.fips);
+        return;
+      }
+      showTooltip(event, d);
+    });
 
   paths.exit().remove();
+  renderMultiselectSummary();
 }
 
 // Right-sidebar total for the currently-selected mode — sourced entirely
@@ -945,6 +985,107 @@ function extendCandidateColorMapFromCounties(geojson) {
     const name = f.properties.leading_candidate;
     if (name) assignCandidateColor(name, f.properties.leading_party);
   });
+}
+
+// Re-applied on every county-view render (not just when the selection
+// changes) so the highlight survives a re-render triggered by something
+// else entirely — switching races, switching Voter Registration Map mode,
+// a live-results WebSocket update — without needing every one of those
+// call sites to remember to reapply it themselves.
+function applySelectedCountyHighlight() {
+  countyLayer.selectAll("path.county-path")
+    .classed("selected", (d) => selectedCountyFips.has(d.properties.fips));
+}
+
+function clearCountySelection() {
+  selectedCountyFips.clear();
+  applySelectedCountyHighlight();
+  renderMultiselectSummary();
+}
+
+function toggleCountySelection(fips) {
+  if (selectedCountyFips.has(fips)) {
+    selectedCountyFips.delete(fips);
+  } else {
+    selectedCountyFips.add(fips);
+  }
+  applySelectedCountyHighlight();
+  renderMultiselectSummary();
+}
+
+// The running total shown in the left sidebar while in multiselect mode —
+// "whatever the map is measuring," read straight from lastCountyFeatures
+// (the same data already driving the map's own fill colors and hover
+// tooltips) rather than a second fetch, so it can never disagree with what
+// the map itself shows. Two shapes, matching the two kinds of per-county
+// data this app has:
+//   - Voter Registration Map: each county carries one number
+//     (registered_voters, already scoped to whichever party mode is
+//     active by the endpoint itself) — plain sum.
+//   - Election results / Margin Maps: each county carries a list of
+//     candidates with their own vote counts — summed per candidate name
+//     across the selected counties, not just a single grand total, since
+//     "whatever the map is measuring" here is who's ahead, not just a count.
+function renderMultiselectSummary() {
+  if (!multiselectSummaryEl) return;
+  if (countySelectMode !== "multi") {
+    multiselectSummaryEl.classList.add("hidden");
+    return;
+  }
+  multiselectSummaryEl.classList.remove("hidden");
+
+  const selected = lastCountyFeatures.filter((f) => selectedCountyFips.has(f.properties.fips));
+  multiselectCountyListEl.innerHTML = selected.map((f) => `<li>${f.properties.name}</li>`).join("");
+
+  if (!selected.length) {
+    multiselectTotalsEl.innerHTML = '<p class="hint">Click counties on the map to add them.</p>';
+    return;
+  }
+
+  if (currentNationalOfficeType === "VOTER_REGISTRATION") {
+    const withData = selected.filter((f) => f.properties.has_data);
+    const total = withData.reduce((sum, f) => sum + f.properties.registered_voters, 0);
+    const noun = voterRegistrationModeNoun(voterRegistrationMode);
+    const missing = selected.length - withData.length;
+    const missingLine = missing
+      ? `<p class="hint">${missing} selected count${missing === 1 ? "y has" : "ies have"} no data for this mode.</p>`
+      : "";
+    multiselectTotalsEl.innerHTML = `<div class="multiselect-total">${total.toLocaleString()} ${noun}</div>${missingLine}`;
+    return;
+  }
+
+  // Election results (Senate/House/Governor) and Margin Maps both render
+  // through renderCounties/renderDistrictCounties and share this same
+  // has_results/candidates shape.
+  const withResults = selected.filter((f) => f.properties.has_results);
+  const totalsByCandidate = new Map(); // name -> { votes, party }
+  let grandTotal = 0;
+  for (const f of withResults) {
+    for (const c of f.properties.candidates || []) {
+      if (c.votes == null) continue;
+      const entry = totalsByCandidate.get(c.name) || { votes: 0, party: c.party };
+      entry.votes += c.votes;
+      totalsByCandidate.set(c.name, entry);
+      grandTotal += c.votes;
+    }
+  }
+  const missing = selected.length - withResults.length;
+  const missingLine = missing
+    ? `<p class="hint">${missing} selected count${missing === 1 ? "y has" : "ies have"} no results yet.</p>`
+    : "";
+  if (!totalsByCandidate.size) {
+    multiselectTotalsEl.innerHTML = `<p class="hint">No results reported yet for the selected counties.</p>${missingLine}`;
+    return;
+  }
+  const rows = [...totalsByCandidate.entries()]
+    .sort((a, b) => b[1].votes - a[1].votes)
+    .map(([name, { votes, party }]) => {
+      const partyLabel = abbreviateParty(party);
+      const pct = grandTotal ? ((votes / grandTotal) * 100).toFixed(1) : "0.0";
+      return `<div class="multiselect-candidate-row">${name}${partyLabel ? ` (${partyLabel})` : ""}: ${votes.toLocaleString()} (${pct}%)</div>`;
+    })
+    .join("");
+  multiselectTotalsEl.innerHTML = `${rows}${missingLine}`;
 }
 
 function showCountyDetail(countyFips, countyName) {
@@ -1813,6 +1954,25 @@ if (voterRegistrationModeToggleEl) {
   });
 }
 
+// Switching modes deliberately keeps whatever's already selected (toggling
+// back and forth between Single and Multiselect shouldn't discard a
+// selection someone's been building) — only navigating to a different
+// state/race/district clears it (see clearCountySelection's call sites).
+if (countySelectModeToggleEl) {
+  countySelectModeToggleEl.querySelectorAll("button[data-select-mode]").forEach((btn) => {
+    btn.addEventListener("click", () => {
+      countySelectMode = btn.dataset.selectMode;
+      countySelectModeToggleEl.querySelectorAll("button[data-select-mode]").forEach((b) =>
+        b.classList.toggle("active", b.dataset.selectMode === countySelectMode)
+      );
+      renderMultiselectSummary();
+    });
+  });
+}
+if (multiselectClearBtn) {
+  multiselectClearBtn.addEventListener("click", clearCountySelection);
+}
+
 // ---------- zoom transition: national -> state ----------
 
 function zoomIntoState(fips, name) {
@@ -1895,6 +2055,7 @@ function zoomIntoState(fips, name) {
 
 function enterStateView(fips, name, initialOfficeType = "SENATE") {
   resetZoom();
+  clearCountySelection();
   mode = "state";
   currentStateFips = fips;
   selectedRaceId = null;
@@ -1954,6 +2115,7 @@ function enterStateView(fips, name, initialOfficeType = "SENATE") {
 // race is wired in here).
 function enterMarginMapView(fips, name) {
   resetZoom();
+  clearCountySelection();
   mode = "state";
   currentStateFips = fips;
   selectedRaceId = null;
@@ -2003,6 +2165,7 @@ function enterMarginMapView(fips, name) {
 // right sidebar (see renderVoterRegistrationSummary).
 function enterVoterRegistrationView(fips, name) {
   resetZoom();
+  clearCountySelection();
   mode = "state";
   currentStateFips = fips;
   selectedRaceId = null;
@@ -2157,6 +2320,7 @@ document.querySelectorAll("#margin-scenario-toggle li[data-scenario]").forEach((
 function zoomOutToNational() {
   if (mode !== "state") return;
   resetZoom();
+  clearCountySelection();
   mode = "national";
   currentStateFips = null;
   selectedRaceId = null;
@@ -2271,6 +2435,7 @@ function renderDistricts(geojson) {
 }
 
 function renderDistrictCounties(geojson) {
+  lastCountyFeatures = geojson.features || [];
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
@@ -2287,6 +2452,7 @@ function renderDistrictCounties(geojson) {
     .merge(paths)
     .attr("d", path)
     .attr("fill", countyColor)
+    .classed("selected", (d) => selectedCountyFips.has(d.properties.fips))
     .on("mousemove", (event, d) => {
       tooltip.style.display = "block";
       tooltip.style.left = `${event.pageX + 12}px`;
@@ -2296,9 +2462,16 @@ function renderDistrictCounties(geojson) {
     .on("mouseleave", () => {
       tooltip.style.display = "none";
     })
-    .on("click", (event, d) => showCountyDetail(d.properties.fips, d.properties.name));
+    .on("click", (event, d) => {
+      if (countySelectMode === "multi") {
+        toggleCountySelection(d.properties.fips);
+        return;
+      }
+      showCountyDetail(d.properties.fips, d.properties.name);
+    });
 
   paths.exit().remove();
+  renderMultiselectSummary();
 }
 
 function fetchDistricts(fips) {
@@ -2438,6 +2611,7 @@ function currentStateName() {
 }
 
 function showDistrictCounties(fips, districtFips, districtName, viaAtLarge, cookPvi) {
+  clearCountySelection();
   houseView = "district-counties";
   currentDistrictFips = districtFips;
   houseViaAtLarge = viaAtLarge;
@@ -2492,6 +2666,7 @@ function showDistrictCounties(fips, districtFips, districtName, viaAtLarge, cook
 }
 
 function backToDistrictList() {
+  clearCountySelection();
   houseView = "districts";
   currentDistrictFips = null;
   selectedRaceId = null;
@@ -2523,6 +2698,7 @@ function backToDistrictList() {
 
 function enterHouseView(fips, name) {
   resetZoom();
+  clearCountySelection();
   mode = "state";
   currentStateFips = fips;
   houseView = null;
