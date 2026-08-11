@@ -249,6 +249,12 @@ let lastCountyFeatures = [];
 // the multiselected counties make up. null outside Voter Registration Map,
 // where there's no equivalent single "statewide total" denominator.
 let lastCountyGeojsonSummary = null;
+// fips of whichever county the pointer is currently over, kept up to date
+// by every county view's own mousemove/mouseleave handlers — lets the F
+// hotkey (see the keydown listener below) select "whatever's under the
+// cursor" without a separate hit-test, the same county a real click there
+// would have hit.
+let hoveredCountyFips = null;
 
 // House mode's drill-down goes one level deeper than Senate/Governor's
 // (national -> districts -> a district's counties, vs. national ->
@@ -692,12 +698,14 @@ function renderCounties(geojson) {
     .attr("fill", countyColor)
     .classed("selected", (d) => selectedCountyFips.has(d.properties.fips))
     .on("mousemove", (event, d) => {
+      hoveredCountyFips = d.properties.fips;
       tooltip.style.display = "block";
       tooltip.style.left = `${event.pageX + 12}px`;
       tooltip.style.top = `${event.pageY + 12}px`;
       tooltip.innerHTML = countyTooltipHtml(d.properties);
     })
     .on("mouseleave", () => {
+      hoveredCountyFips = null;
       tooltip.style.display = "none";
     })
     .on("click", (event, d) => {
@@ -823,6 +831,7 @@ function renderVoterRegistrationCounties(geojson, mode = voterRegistrationMode) 
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
 
   const showTooltip = (event, d) => {
+    hoveredCountyFips = d.properties.fips;
     tooltip.style.display = "block";
     tooltip.style.left = `${event.pageX + 12}px`;
     tooltip.style.top = `${event.pageY + 12}px`;
@@ -839,6 +848,7 @@ function renderVoterRegistrationCounties(geojson, mode = voterRegistrationMode) 
     .classed("selected", (d) => selectedCountyFips.has(d.properties.fips))
     .on("mousemove", showTooltip)
     .on("mouseleave", () => {
+      hoveredCountyFips = null;
       tooltip.style.display = "none";
     })
     // Single mode: click shows the same info as hover — needed on touch
@@ -1007,6 +1017,7 @@ function applySelectedCountyHighlight() {
 
 function clearCountySelection() {
   selectedCountyFips.clear();
+  hoveredCountyFips = null;
   applySelectedCountyHighlight();
   renderMultiselectSummary();
 }
@@ -2014,6 +2025,24 @@ if (multiselectClearBtn) {
   multiselectClearBtn.addEventListener("click", clearCountySelection);
 }
 
+// Multiselect hotkeys — F adds/removes whatever county the pointer is
+// currently over (see hoveredCountyFips, kept live by every county view's
+// own mousemove/mouseleave handlers), a keyboard-only alternative to
+// clicking each one; R clears the whole selection, same as the Clear
+// button. Both are no-ops outside multi mode/off any county so a stray F
+// or R keystroke elsewhere in the app never does anything surprising.
+// Advertised to the user via the small hint under the mode toggle (see
+// map.html's .county-select-mode-hotkeys).
+document.addEventListener("keydown", (event) => {
+  if (countySelectMode !== "multi" || event.metaKey || event.ctrlKey || event.altKey) return;
+  const key = event.key.toLowerCase();
+  if (key === "f" && hoveredCountyFips) {
+    toggleCountySelection(hoveredCountyFips);
+  } else if (key === "r") {
+    clearCountySelection();
+  }
+});
+
 // ---------- zoom transition: national -> state ----------
 
 function zoomIntoState(fips, name) {
@@ -2496,12 +2525,14 @@ function renderDistrictCounties(geojson) {
     .attr("fill", countyColor)
     .classed("selected", (d) => selectedCountyFips.has(d.properties.fips))
     .on("mousemove", (event, d) => {
+      hoveredCountyFips = d.properties.fips;
       tooltip.style.display = "block";
       tooltip.style.left = `${event.pageX + 12}px`;
       tooltip.style.top = `${event.pageY + 12}px`;
       tooltip.innerHTML = countyTooltipHtml(d.properties);
     })
     .on("mouseleave", () => {
+      hoveredCountyFips = null;
       tooltip.style.display = "none";
     })
     .on("click", (event, d) => {
