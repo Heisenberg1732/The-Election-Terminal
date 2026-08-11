@@ -29,11 +29,6 @@
   <div class="app-layout" id="app-layout">
     <aside class="race-selector" id="race-selector">
       <button id="back-button" class="back-button" type="button">&larr; Back to US Map</button>
-      <div class="county-select-mode-toggle" id="county-select-mode-toggle">
-        <span class="county-select-mode-label">Map Selection Mode</span>
-        <button data-select-mode="single" class="active" type="button">Single</button>
-        <button data-select-mode="multi" type="button">Multiselect</button>
-      </div>
       <div id="multiselect-summary" class="hidden">
         <div class="multiselect-summary-header">
           <h3>Selected Counties</h3>
@@ -103,6 +98,11 @@
         <span class="color-mode-label">Shade by</span>
         <button data-mode="MARGIN" class="active" type="button">% Margin</button>
         <button data-mode="RAW" type="button">Raw</button>
+      </div>
+      <div class="county-select-mode-toggle" id="county-select-mode-toggle">
+        <span class="county-select-mode-label">Map Selection Mode</span>
+        <button data-select-mode="single" class="active" type="button">Single</button>
+        <button data-select-mode="multi" type="button">Multiselect</button>
       </div>
       <div id="race-summary"><p class="hint">Select a race to see results.</p></div>
       <div id="polling-summary"></div>

@@ -469,20 +469,13 @@ main { height: calc(100% - 3rem - 2.2rem); }
 }
 .back-button:hover { background: #1a1a2e; color: #fff; }
 
-/* Single/Multiselect — present in every state-level view (election
-   results, Margin Maps, Voter Registration Map alike), so it sits at the
-   top of the left sidebar, right under the back button, rather than
-   inside any one office's own mode-specific sidebar div below it. */
-.county-select-mode-toggle { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.9rem; padding-bottom: 0.75rem; border-bottom: 1px solid #e0e0e0; }
-.county-select-mode-label { font-size: 0.75rem; color: #888; }
-.county-select-mode-toggle button {
-  padding: 0.3rem 0.6rem; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; font-size: 0.8rem;
-}
-.county-select-mode-toggle button.active { background: #1a1a2e; color: #fff; border-color: #1a1a2e; }
-
-/* Multiselect's running total — only shown while in multi mode (toggled
-   via JS, not tied to which office/mode's own sidebar div is visible,
-   since the selection itself is mode-agnostic). */
+/* The Single/Multiselect toggle itself lives in the right-hand county-panel
+   (see .county-select-mode-toggle below, next to .color-mode-toggle) — this
+   card is just the data it drives: the running multiselect total, shown at
+   the top of the left sidebar right under the back button, only while in
+   multi mode (toggled via JS, not tied to which office/mode's own
+   mode-specific sidebar div is visible, since the selection itself is
+   mode-agnostic). */
 #multiselect-summary { margin-bottom: 1rem; padding-bottom: 0.9rem; border-bottom: 1px solid #e0e0e0; }
 #multiselect-summary.hidden { display: none; }
 .multiselect-summary-header { display: flex; align-items: center; justify-content: space-between; }
@@ -604,6 +597,19 @@ main { height: calc(100% - 3rem - 2.2rem); }
   padding: 0.3rem 0.6rem; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; font-size: 0.8rem;
 }
 .color-mode-toggle button.active { background: #1a1a2e; color: #fff; border-color: #1a1a2e; }
+
+/* Single/Multiselect — present in every state-level view (election
+   results, Margin Maps, Voter Registration Map alike), so it sits in the
+   right-hand county-panel right below the shade toggle rather than inside
+   any one office's own left-sidebar div. The data it drives (the running
+   multiselect total) lives separately, in the left sidebar — see
+   #multiselect-summary below. */
+.county-select-mode-toggle { display: flex; align-items: center; gap: 0.4rem; margin-bottom: 0.9rem; padding-bottom: 0.75rem; border-bottom: 1px solid #e0e0e0; }
+.county-select-mode-label { font-size: 0.75rem; color: #888; }
+.county-select-mode-toggle button {
+  padding: 0.3rem 0.6rem; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; font-size: 0.8rem;
+}
+.county-select-mode-toggle button.active { background: #1a1a2e; color: #fff; border-color: #1a1a2e; }
 
 #race-list, #district-list, #margin-scenario-toggle { list-style: none; margin: 0; padding: 0; }
 #race-list li, #district-list li, #margin-scenario-toggle li {
