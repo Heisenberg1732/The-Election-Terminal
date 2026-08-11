@@ -484,11 +484,7 @@ main { height: calc(100% - 3rem - 2.2rem); }
   padding: 0.2rem 0.5rem; border: 1px solid #ccc; background: #fff; cursor: pointer; border-radius: 4px; font-size: 0.72rem; color: #888;
 }
 #multiselect-clear-btn:hover { border-color: #b2182b; color: #b2182b; }
-#multiselect-county-list { list-style: none; margin: 0.5rem 0; padding: 0; display: flex; flex-wrap: wrap; gap: 0.3rem; }
-#multiselect-county-list li {
-  font-size: 0.72rem; background: #f0f0f5; border: 1px solid #ddd; border-radius: 10px; padding: 0.15rem 0.55rem;
-}
-#multiselect-totals { font-size: 0.85rem; }
+#multiselect-totals { font-size: 0.85rem; margin-top: 0.5rem; }
 /* A boxed card — same visual language as #county-detail's per-county
    result card — so the combined multiselect totals read as one clean,
    self-contained block rather than a loose run of text. */

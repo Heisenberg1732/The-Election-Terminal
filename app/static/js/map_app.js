@@ -115,6 +115,29 @@ function shouldShowPartyLabel(blanketPrimary) {
   return !!blanketPrimary || selectedRaceElectionType === "GENERAL";
 }
 
+// Three states use a different name for their county-equivalent unit —
+// Louisiana's are legally "parishes," Alaska's organized boroughs (this
+// app's own County rows for Alaska are boroughs/census areas, see
+// app/models/election.py), and Maine's are loaded at the municipality/
+// township level rather than its 16 real counties (see
+// ingestion/county_voter_registration.csv's Maine rows). Every place in
+// the UI that would otherwise say "county"/"counties" routes through this
+// instead of hardcoding the word, so it reads correctly regardless of
+// which state is on screen.
+const COUNTY_NOUN_OVERRIDES = {
+  "22": { singular: "parish", plural: "parishes" }, // Louisiana
+  "02": { singular: "borough", plural: "boroughs" }, // Alaska
+  "23": { singular: "township", plural: "townships" }, // Maine
+};
+
+function countyNoun(stateFips, { plural = false, capitalize = false } = {}) {
+  const override = COUNTY_NOUN_OVERRIDES[stateFips];
+  const base = override || { singular: "county", plural: "counties" };
+  let word = plural ? base.plural : base.singular;
+  if (capitalize) word = word.charAt(0).toUpperCase() + word.slice(1);
+  return word;
+}
+
 function paletteForFamily(family) {
   if (family === "REP") return REP_SHADES;
   if (family === "DEM") return DEM_SHADES;
@@ -158,8 +181,9 @@ const voterRegistrationModeToggleEl = document.getElementById("voter-registratio
 const stateOfficeOtherBtn = document.getElementById("state-office-other-btn");
 const stateOfficeOtherMenu = document.getElementById("state-office-other-menu");
 const countySelectModeToggleEl = document.getElementById("county-select-mode-toggle");
+const countySelectModeHotkeysEl = document.getElementById("county-select-mode-hotkeys");
 const multiselectSummaryEl = document.getElementById("multiselect-summary");
-const multiselectCountyListEl = document.getElementById("multiselect-county-list");
+const multiselectSummaryTitleEl = multiselectSummaryEl ? multiselectSummaryEl.querySelector(".multiselect-summary-header h3") : null;
 const multiselectTotalsEl = document.getElementById("multiselect-totals");
 const multiselectClearBtn = document.getElementById("multiselect-clear-btn");
 
@@ -593,7 +617,7 @@ function reportingBarHtml(pctReporting, { tooltip = false } = {}) {
 
 function countyTooltipHtml(props) {
   if (!props.has_results) {
-    return `<strong>${props.name}</strong><br>No results reported for this county`;
+    return `<strong>${props.name}</strong><br>No results reported for this ${countyNoun(currentStateFips)}`;
   }
   const all = props.candidates || [];
   // No "uncontested" label at county granularity — see formatVoteLine.
@@ -805,7 +829,7 @@ function voterRegistrationModeNoun(mode) {
 
 function voterRegistrationTooltipHtml(props, mode) {
   if (!props.has_data) {
-    return `<strong>${props.name}</strong><br>No ${voterRegistrationModeNoun(mode)} data for this county`;
+    return `<strong>${props.name}</strong><br>No ${voterRegistrationModeNoun(mode)} data for this ${countyNoun(currentStateFips)}`;
   }
   const pct = props.pct_of_state != null ? `${(props.pct_of_state * 100).toFixed(1)}%` : "—";
   const count = props.registered_voters.toLocaleString();
@@ -885,11 +909,12 @@ function voterRegistrationModeTitle(mode) {
 function renderVoterRegistrationSummary(geojson, mode) {
   const summary = geojson.summary || { total: 0, counties_with_data: 0, counties_total: 0 };
   const colorClass = mode === "republican" ? "rep" : mode === "democratic" ? "dem" : mode === "other" ? "other" : "";
+  const nounPlural = countyNoun(currentStateFips, { plural: true });
   if (!summary.counties_with_data) {
     raceSummaryEl.innerHTML = `
       <div class="voter-registration-summary">
         <h3>${voterRegistrationModeTitle(mode)}</h3>
-        <p class="hint">Data unavailable — no county-level ${voterRegistrationModeNoun(mode)} data has been sourced for this state yet.</p>
+        <p class="hint">Data unavailable — no ${countyNoun(currentStateFips)}-level ${voterRegistrationModeNoun(mode)} data has been sourced for this state yet.</p>
       </div>`;
     return;
   }
@@ -897,7 +922,7 @@ function renderVoterRegistrationSummary(geojson, mode) {
     <div class="voter-registration-summary">
       <h3>${voterRegistrationModeTitle(mode)}</h3>
       <div class="voter-registration-total-number ${colorClass}">${summary.total.toLocaleString()}</div>
-      <p class="voter-registration-coverage">Across ${summary.counties_with_data.toLocaleString()} of ${summary.counties_total.toLocaleString()} counties with data.</p>
+      <p class="voter-registration-coverage">Across ${summary.counties_with_data.toLocaleString()} of ${summary.counties_total.toLocaleString()} ${nounPlural} with data.</p>
     </div>`;
 }
 
@@ -1031,14 +1056,31 @@ function clearCountySelection() {
 // clearCountySelection() alone only empties the selection, not the mode
 // itself; this does both, plus keeps the toggle buttons' active state in
 // sync since renderMultiselectSummary reads countySelectMode directly.
-function resetCountySelectMode() {
+// Takes the fips of the state being entered explicitly (rather than
+// reading currentStateFips) because every call site invokes this before
+// updating currentStateFips itself — reading the global here would still
+// see the previous state and show the wrong hotkey-hint noun for one
+// render.
+function resetCountySelectMode(fips = currentStateFips) {
   countySelectMode = "single";
   if (countySelectModeToggleEl) {
     countySelectModeToggleEl.querySelectorAll("button[data-select-mode]").forEach((b) =>
       b.classList.toggle("active", b.dataset.selectMode === "single")
     );
   }
+  updateCountySelectHotkeyHint(fips);
   clearCountySelection();
+}
+
+// The F/D/R hotkey legend under the mode toggle (see map.html) is static
+// markup, not re-rendered on every county-view load the way tooltips/
+// summaries are — has to be kept in sync explicitly whenever the state
+// being viewed changes, so "hovered county" reads correctly for Louisiana/
+// Alaska/Maine instead of always saying "county".
+function updateCountySelectHotkeyHint(fips) {
+  if (!countySelectModeHotkeysEl) return;
+  const noun = countyNoun(fips);
+  countySelectModeHotkeysEl.innerHTML = `Multiselect hotkeys: <kbd>F</kbd> add hovered ${noun} &middot; <kbd>D</kbd> remove hovered ${noun} &middot; <kbd>R</kbd> clear selection`;
 }
 
 function toggleCountySelection(fips) {
@@ -1074,9 +1116,11 @@ function removeCountySelection(fips) {
 // "whatever the map is measuring," read straight from lastCountyFeatures
 // (the same data already driving the map's own fill colors and hover
 // tooltips) rather than a second fetch, so it can never disagree with what
-// the map itself shows. Two shapes, matching the two kinds of per-county
-// data this app has, both rendered as the same kind of clean, boxed card
-// the statewide results panel uses (see renderRaceSummary/candidateRowsHtml):
+// the map itself shows. Deliberately doesn't list which counties make up
+// the selection (see the removed #multiselect-county-list) — only the
+// combined totals. Two shapes, matching the two kinds of per-county data
+// this app has, both rendered as the same kind of clean, boxed card the
+// statewide results panel uses (see renderRaceSummary/candidateRowsHtml):
 //   - Voter Registration Map: each county carries one number
 //     (registered_voters, already scoped to whichever party mode is
 //     active by the endpoint itself) — plain sum, plus that sum's share of
@@ -1094,12 +1138,16 @@ function renderMultiselectSummary() {
     return;
   }
   multiselectSummaryEl.classList.remove("hidden");
+  if (multiselectSummaryTitleEl) {
+    multiselectSummaryTitleEl.textContent = `Selected ${countyNoun(currentStateFips, { plural: true, capitalize: true })}`;
+  }
 
   const selected = lastCountyFeatures.filter((f) => selectedCountyFips.has(f.properties.fips));
-  multiselectCountyListEl.innerHTML = selected.map((f) => `<li>${f.properties.name}</li>`).join("");
+  const nounSingular = countyNoun(currentStateFips);
+  const nounPlural = countyNoun(currentStateFips, { plural: true });
 
   if (!selected.length) {
-    multiselectTotalsEl.innerHTML = '<p class="hint">Click counties on the map to add them.</p>';
+    multiselectTotalsEl.innerHTML = `<p class="hint">Click ${nounPlural} on the map to add them.</p>`;
     return;
   }
 
@@ -1109,7 +1157,7 @@ function renderMultiselectSummary() {
     const noun = voterRegistrationModeNoun(voterRegistrationMode);
     const missing = selected.length - withData.length;
     const missingLine = missing
-      ? `<p class="hint">${missing} selected count${missing === 1 ? "y has" : "ies have"} no data for this mode.</p>`
+      ? `<p class="hint">${missing} selected ${missing === 1 ? `${nounSingular} has` : `${nounPlural} have`} no data for this mode.</p>`
       : "";
     const statewideTotal = lastCountyGeojsonSummary && lastCountyGeojsonSummary.total;
     const pctLine = statewideTotal
@@ -1118,7 +1166,7 @@ function renderMultiselectSummary() {
     multiselectTotalsEl.innerHTML = `
       <div class="multiselect-results-card">
         <div class="multiselect-total-number">${total.toLocaleString()}</div>
-        <p class="multiselect-total-label">${noun} — ${withData.length} of ${selected.length} selected count${selected.length === 1 ? "y" : "ies"} with data</p>
+        <p class="multiselect-total-label">${noun} — ${withData.length} of ${selected.length} selected ${selected.length === 1 ? nounSingular : nounPlural} with data</p>
         ${pctLine}
       </div>
       ${missingLine}`;
@@ -1143,10 +1191,10 @@ function renderMultiselectSummary() {
   }
   const missing = selected.length - withResults.length;
   const missingLine = missing
-    ? `<p class="hint">${missing} selected count${missing === 1 ? "y has" : "ies have"} no results yet.</p>`
+    ? `<p class="hint">${missing} selected ${missing === 1 ? `${nounSingular} has` : `${nounPlural} have`} no results yet.</p>`
     : "";
   if (!totalsByCandidate.size) {
-    multiselectTotalsEl.innerHTML = `<p class="hint">No results reported yet for the selected counties.</p>${missingLine}`;
+    multiselectTotalsEl.innerHTML = `<p class="hint">No results reported yet for the selected ${nounPlural}.</p>${missingLine}`;
     return;
   }
   const showParty = shouldShowPartyLabel(selectedRaceIsBlanketPrimary);
@@ -1163,7 +1211,7 @@ function renderMultiselectSummary() {
     .join("");
   multiselectTotalsEl.innerHTML = `
     <div class="multiselect-results-card">
-      <h4>Combined Results — ${withResults.length} count${withResults.length === 1 ? "y" : "ies"}</h4>
+      <h4>Combined Results — ${withResults.length} ${withResults.length === 1 ? nounSingular : nounPlural}</h4>
       ${rows}
     </div>
     ${missingLine}`;
@@ -1178,14 +1226,14 @@ function showCountyDetail(countyFips, countyName) {
     .then((r) => r.json())
     .then((data) => {
       if (!data.available) {
-        countyDetailEl.innerHTML = `<h4>${countyName}</h4><p class="hint">No county-level breakdown for this race.</p>`;
+        countyDetailEl.innerHTML = `<h4>${countyName}</h4><p class="hint">No ${countyNoun(currentStateFips)}-level breakdown for this race.</p>`;
         return;
       }
       // County-level data is always first-choice only — the state doesn't
       // publish per-county ranked-choice round tabulations, only a
       // statewide one (see the RCV rounds shown in the statewide panel).
       const rcvCaveat = data.is_rcv_statewide
-        ? '<p class="hint">First-choice results — this race went to ranked-choice tabulation; county-level round data isn’t published.</p>'
+        ? `<p class="hint">First-choice results — this race went to ranked-choice tabulation; ${countyNoun(currentStateFips)}-level round data isn’t published.</p>`
         : "";
       countyDetailEl.innerHTML = `
         <h4>${countyName}</h4>
@@ -2168,7 +2216,7 @@ function zoomIntoState(fips, name) {
 
 function enterStateView(fips, name, initialOfficeType = "SENATE") {
   resetZoom();
-  resetCountySelectMode();
+  resetCountySelectMode(fips);
   mode = "state";
   currentStateFips = fips;
   selectedRaceId = null;
@@ -2228,7 +2276,7 @@ function enterStateView(fips, name, initialOfficeType = "SENATE") {
 // race is wired in here).
 function enterMarginMapView(fips, name) {
   resetZoom();
-  resetCountySelectMode();
+  resetCountySelectMode(fips);
   mode = "state";
   currentStateFips = fips;
   selectedRaceId = null;
@@ -2278,7 +2326,7 @@ function enterMarginMapView(fips, name) {
 // right sidebar (see renderVoterRegistrationSummary).
 function enterVoterRegistrationView(fips, name) {
   resetZoom();
-  resetCountySelectMode();
+  resetCountySelectMode(fips);
   mode = "state";
   currentStateFips = fips;
   selectedRaceId = null;
@@ -2727,7 +2775,7 @@ function currentStateName() {
 }
 
 function showDistrictCounties(fips, districtFips, districtName, viaAtLarge, cookPvi) {
-  resetCountySelectMode();
+  resetCountySelectMode(fips);
   houseView = "district-counties";
   currentDistrictFips = districtFips;
   houseViaAtLarge = viaAtLarge;
@@ -2814,7 +2862,7 @@ function backToDistrictList() {
 
 function enterHouseView(fips, name) {
   resetZoom();
-  resetCountySelectMode();
+  resetCountySelectMode(fips);
   mode = "state";
   currentStateFips = fips;
   houseView = null;

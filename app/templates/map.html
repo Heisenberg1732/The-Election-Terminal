@@ -34,7 +34,6 @@
           <h3>Selected Counties</h3>
           <button id="multiselect-clear-btn" type="button">Clear</button>
         </div>
-        <ul id="multiselect-county-list"></ul>
         <div id="multiselect-totals"><p class="hint">Click counties on the map to add them.</p></div>
       </div>
       <div class="office-type-toggle" id="state-office-toggle">
@@ -104,7 +103,7 @@
         <button data-select-mode="single" class="active" type="button">Single</button>
         <button data-select-mode="multi" type="button">Multiselect</button>
       </div>
-      <p class="county-select-mode-hotkeys">Multiselect hotkeys: <kbd>F</kbd> add hovered county &middot; <kbd>D</kbd> remove hovered county &middot; <kbd>R</kbd> clear selection</p>
+      <p class="county-select-mode-hotkeys" id="county-select-mode-hotkeys">Multiselect hotkeys: <kbd>F</kbd> add hovered county &middot; <kbd>D</kbd> remove hovered county &middot; <kbd>R</kbd> clear selection</p>
       <div id="race-summary"><p class="hint">Select a race to see results.</p></div>
       <div id="polling-summary"></div>
     </aside>
