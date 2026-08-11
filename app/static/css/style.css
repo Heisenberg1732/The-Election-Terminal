@@ -583,14 +583,19 @@ main { height: calc(100% - 3rem - 2.2rem); }
   color: #1a1a2e;
 }
 
-/* A county included in the current multiselect set — a thicker, high-
-   contrast stroke on top of whatever fill color the mode's own data-driven
-   shading gives it, so selection reads clearly regardless of which
-   choropleth (election results, margin, voter registration) is showing
-   underneath. */
+/* A county included in the current multiselect set. A single stroke color
+   can't stay legible against every fill this app puts under it (a light
+   margin tint one moment, a saturated party color the next) — a plain
+   amber line all but disappeared against light-yellow/light-orange fills.
+   Pairing a dark stroke with a white halo (the same double-drop-shadow
+   trick used for high-contrast map labels) guarantees a light edge against
+   dark fills and a dark edge against light ones, so it reads clearly no
+   matter what choropleth (election results, margin, voter registration) is
+   showing underneath. */
 .county-path.selected {
-  stroke: #ffd166;
-  stroke-width: 3px;
+  stroke: #1a1a2e;
+  stroke-width: 3.5px;
+  filter: drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff);
 }
 
 .race-selector h2 { font-size: 0.95rem; text-transform: uppercase; letter-spacing: 0.05em; color: #555; }
