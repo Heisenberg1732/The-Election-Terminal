@@ -557,14 +557,25 @@ def seed_counties_for_state(db, state_fips: str) -> int:
 
 
 MAINE_FIPS = "23"
+RHODE_ISLAND_FIPS = "44"
+# States whose real election/registration reporting unit is the city/town
+# (Census county subdivision), not the county — Maine's 16 counties and
+# Rhode Island's 5 counties both exist only as historical/judicial
+# geography with no election-administration role; each state's Secretary of
+# State/Board of Elections reports by city/town instead.
+TOWN_LEVEL_STATE_FIPS = {MAINE_FIPS, RHODE_ISLAND_FIPS}
 
 
-def seed_townships_for_maine(db) -> int:
-    """Populate the County table with Maine's townships/towns (Census county
-    subdivisions) instead of its 16 counties — see load_civicapi.py docstring
-    for why: Maine reports primary results by township, not county.
+def seed_town_subdivisions_for_state(db, state_fips: str) -> int:
+    """Populate the County table with a TOWN_LEVEL_STATE_FIPS state's towns/
+    cities (Census county subdivisions) instead of its (real but
+    non-functional, for election purposes) counties — see
+    load_civicapi.py's docstring for Maine's case; Rhode Island's is
+    identical (5 counties with no governmental role; the Secretary of
+    State's own registration data and RI Board of Elections results are
+    both reported by city/town).
     """
-    gdf = load_county_subdivisions(MAINE_FIPS)
+    gdf = load_county_subdivisions(state_fips)
     count = 0
     for _, row in gdf.iterrows():
         fips = row["GEOID"]
@@ -574,7 +585,7 @@ def seed_townships_for_maine(db) -> int:
             existing.name = row["NAME"]
             existing.geometry_geojson = geom_geojson
         else:
-            db.add(County(fips=fips, state_fips=MAINE_FIPS, name=row["NAME"], geometry_geojson=geom_geojson))
+            db.add(County(fips=fips, state_fips=state_fips, name=row["NAME"], geometry_geojson=geom_geojson))
             count += 1
     db.commit()
     return count
@@ -632,7 +643,7 @@ def counties_clipped_to_district(state_fips: str, district_fips: str) -> gpd.Geo
         raise ValueError(f"No district {district_fips!r} found in state {state_fips!r}")
     district_geom = match.iloc[0]["geometry"]
 
-    counties_gdf = load_county_subdivisions(MAINE_FIPS) if state_fips == MAINE_FIPS else load_counties(state_fips=state_fips)
+    counties_gdf = load_county_subdivisions(state_fips) if state_fips in TOWN_LEVEL_STATE_FIPS else load_counties(state_fips=state_fips)
     # Collision detection (see _county_display_names) needs the whole state's
     # names, so this runs before clipping down to just the district's slice.
     counties_gdf = counties_gdf.copy()

@@ -115,19 +115,21 @@ function shouldShowPartyLabel(blanketPrimary) {
   return !!blanketPrimary || selectedRaceElectionType === "GENERAL";
 }
 
-// Three states use a different name for their county-equivalent unit —
+// Several states use a different name for their county-equivalent unit —
 // Louisiana's are legally "parishes," Alaska's organized boroughs (this
 // app's own County rows for Alaska are boroughs/census areas, see
-// app/models/election.py), and Maine's are loaded at the municipality/
-// township level rather than its 16 real counties (see
-// ingestion/county_voter_registration.csv's Maine rows). Every place in
-// the UI that would otherwise say "county"/"counties" routes through this
+// app/models/election.py), and Maine and Rhode Island are both loaded at
+// the city/town level (Census county subdivisions) rather than their real
+// but electorally-nonfunctional counties — see
+// app/geo/load_boundaries.py's TOWN_LEVEL_STATE_FIPS. Every place in the
+// UI that would otherwise say "county"/"counties" routes through this
 // instead of hardcoding the word, so it reads correctly regardless of
 // which state is on screen.
 const COUNTY_NOUN_OVERRIDES = {
   "22": { singular: "parish", plural: "parishes" }, // Louisiana
   "02": { singular: "borough", plural: "boroughs" }, // Alaska
   "23": { singular: "township", plural: "townships" }, // Maine
+  "44": { singular: "town", plural: "towns" }, // Rhode Island
 };
 
 function countyNoun(stateFips, { plural = false, capitalize = false } = {}) {
