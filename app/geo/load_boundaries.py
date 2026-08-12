@@ -102,39 +102,9 @@ def load_states() -> gpd.GeoDataFrame:
 
 
 CT_FIPS = "09"
-# Connecticut eliminated county government in 2022 and Census's current
-# cartographic vintages (see CENSUS_VINTAGES_TO_TRY) report its 9 post-2022
-# planning regions as the county-equivalent geography instead of the 8
-# traditional counties. Every real historical (and current) CT election
-# result — county-level presidential/Senate/Governor returns going back to
-# 2000, none of which were ever reported by planning region — is keyed to
-# those 8 traditional counties, so this app deliberately keeps using them
-# (matching the choice already made for real election data), sourced from
-# the last Census vintage that still published them.
-CT_LEGACY_COUNTY_VINTAGE = "2020"
-
-
-def _load_legacy_ct_counties() -> gpd.GeoDataFrame:
-    extract_dir = DATA_DIR / f"cb_{CT_LEGACY_COUNTY_VINTAGE}_us_county_500k_ct_legacy"
-    shp_candidates = list(extract_dir.glob("*.shp")) if extract_dir.exists() else []
-    if not shp_candidates:
-        url = f"https://www2.census.gov/geo/tiger/GENZ{CT_LEGACY_COUNTY_VINTAGE}/shp/cb_{CT_LEGACY_COUNTY_VINTAGE}_us_county_500k.zip"
-        resp = requests.get(url, timeout=60)
-        resp.raise_for_status()
-        extract_dir.mkdir(parents=True, exist_ok=True)
-        with zipfile.ZipFile(io.BytesIO(resp.content)) as zf:
-            zf.extractall(extract_dir)
-        shp_candidates = list(extract_dir.glob("*.shp"))
-        if not shp_candidates:
-            raise RuntimeError(f"No .shp found in {url}")
-    gdf = gpd.read_file(shp_candidates[0])
-    gdf = gdf[gdf["STATEFP"] == CT_FIPS].copy()
-    return gdf.to_crs(epsg=4326)
 
 
 def load_counties(state_fips: str | None = None) -> gpd.GeoDataFrame:
-    if state_fips == CT_FIPS:
-        return _load_legacy_ct_counties()
     shp_path = _download_and_cache("county")
     gdf = gpd.read_file(shp_path)
     if state_fips is not None:
@@ -558,22 +528,29 @@ def seed_counties_for_state(db, state_fips: str) -> int:
 
 MAINE_FIPS = "23"
 RHODE_ISLAND_FIPS = "44"
+VERMONT_FIPS = "50"
 # States whose real election/registration reporting unit is the city/town
 # (Census county subdivision), not the county — Maine's 16 counties and
 # Rhode Island's 5 counties both exist only as historical/judicial
-# geography with no election-administration role; each state's Secretary of
-# State/Board of Elections reports by city/town instead.
-TOWN_LEVEL_STATE_FIPS = {MAINE_FIPS, RHODE_ISLAND_FIPS}
+# geography with no election-administration role, and Connecticut
+# eliminated county government outright in 2022 (Census's current
+# cartographic vintages report 9 post-2022 planning regions as its
+# county-equivalent geography instead, which this app doesn't use either —
+# see load_civicapi.py, which confirmed civicAPI itself reports CT results
+# by town). Vermont's counties are likewise judicial/administrative
+# districts only, with no role in running elections. Each of these four
+# states' Secretary of State/Board of Elections reports real results and
+# registration by city/town instead.
+TOWN_LEVEL_STATE_FIPS = {MAINE_FIPS, RHODE_ISLAND_FIPS, CT_FIPS, VERMONT_FIPS}
 
 
 def seed_town_subdivisions_for_state(db, state_fips: str) -> int:
     """Populate the County table with a TOWN_LEVEL_STATE_FIPS state's towns/
     cities (Census county subdivisions) instead of its (real but
     non-functional, for election purposes) counties — see
-    load_civicapi.py's docstring for Maine's case; Rhode Island's is
-    identical (5 counties with no governmental role; the Secretary of
-    State's own registration data and RI Board of Elections results are
-    both reported by city/town).
+    load_civicapi.py's docstring for Maine's case; Rhode Island,
+    Connecticut, and Vermont are the same story (see TOWN_LEVEL_STATE_FIPS
+    above).
     """
     gdf = load_county_subdivisions(state_fips)
     count = 0
@@ -629,8 +606,9 @@ def seed_districts_for_state(db, state_fips: str) -> int:
 
 
 def counties_clipped_to_district(state_fips: str, district_fips: str) -> gpd.GeoDataFrame:
-    """County (or, for Maine, township) geometries clipped to a single
-    district's boundary — a district often only partially overlaps a county,
+    """County (or, for a TOWN_LEVEL_STATE_FIPS state, town) geometries
+    clipped to a single district's boundary — a district often only
+    partially overlaps a county,
     so this cuts each county polygon down to just the piece inside the
     district rather than showing whole counties that spill outside it.
     Computed fresh from the (locally cached, no re-download needed)

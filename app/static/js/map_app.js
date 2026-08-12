@@ -118,18 +118,23 @@ function shouldShowPartyLabel(blanketPrimary) {
 // Several states use a different name for their county-equivalent unit —
 // Louisiana's are legally "parishes," Alaska's organized boroughs (this
 // app's own County rows for Alaska are boroughs/census areas, see
-// app/models/election.py), and Maine and Rhode Island are both loaded at
-// the city/town level (Census county subdivisions) rather than their real
-// but electorally-nonfunctional counties — see
-// app/geo/load_boundaries.py's TOWN_LEVEL_STATE_FIPS. Every place in the
-// UI that would otherwise say "county"/"counties" routes through this
-// instead of hardcoding the word, so it reads correctly regardless of
-// which state is on screen.
+// app/models/election.py), and Maine, Rhode Island, Connecticut, and
+// Vermont are all loaded at the city/town level (Census county
+// subdivisions) rather than their real but electorally-nonfunctional
+// counties — see app/geo/load_boundaries.py's TOWN_LEVEL_STATE_FIPS. All
+// four of those are labeled "township"/"townships" here for a single
+// consistent term across every town-level map, rather than each state's
+// own colloquial name for the unit. Every place in the UI that would
+// otherwise say "county"/"counties" routes through this instead of
+// hardcoding the word, so it reads correctly regardless of which state is
+// on screen.
 const COUNTY_NOUN_OVERRIDES = {
   "22": { singular: "parish", plural: "parishes" }, // Louisiana
   "02": { singular: "borough", plural: "boroughs" }, // Alaska
   "23": { singular: "township", plural: "townships" }, // Maine
-  "44": { singular: "town", plural: "towns" }, // Rhode Island
+  "44": { singular: "township", plural: "townships" }, // Rhode Island
+  "09": { singular: "township", plural: "townships" }, // Connecticut
+  "50": { singular: "township", plural: "townships" }, // Vermont
 };
 
 function countyNoun(stateFips, { plural = false, capitalize = false } = {}) {

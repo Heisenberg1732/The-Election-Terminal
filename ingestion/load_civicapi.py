@@ -47,7 +47,12 @@ from typing import Optional
 import requests
 
 from app.db import SessionLocal, init_db
-from app.geo.load_boundaries import seed_counties_for_state, seed_districts_for_state, seed_townships_for_maine
+from app.geo.load_boundaries import (
+    TOWN_LEVEL_STATE_FIPS,
+    seed_counties_for_state,
+    seed_districts_for_state,
+    seed_town_subdivisions_for_state,
+)
 from app.models.election import (
     Candidate,
     County,
@@ -306,13 +311,19 @@ def load_race(db, state: State, office_type: OfficeType, summary: dict, stats: d
     election_date = datetime.fromisoformat(detail["election_date"].replace("Z", "+00:00")).date()
     timestamp = datetime.fromisoformat(detail["last_updated"].replace("Z", "+00:00"))
     is_final = (detail.get("percent_reporting") or 0) >= 99.5
-    # Maine reports by township, not county (see seed_townships_for_maine),
-    # and civicAPI labels Louisiana's county-equivalents "Parish" rather than
-    # "County" — its parishes already carry standard county FIPS codes
-    # (e.g. 22001 = Acadia Parish), so no separate seeding is needed there,
-    # just matching civicAPI's own label for the region type.
+    # Maine reports by township, not county (see seed_town_subdivisions_for_
+    # state) — confirmed directly against civicAPI's own region_results,
+    # which label Maine's regions "Township" but Connecticut/Vermont/Rhode
+    # Island's (also TOWN_LEVEL_STATE_FIPS states, see load_boundaries.py)
+    # "Town" instead; civicAPI labels Louisiana's county-equivalents
+    # "Parish" rather than "County" — its parishes already carry standard
+    # county FIPS codes (e.g. 22001 = Acadia Parish), so no separate seeding
+    # is needed there, just matching civicAPI's own label for the region
+    # type.
     if state.abbr == "ME":
         region_type = "Township"
+    elif state.abbr in ("CT", "VT", "RI"):
+        region_type = "Town"
     elif state.abbr == "LA":
         region_type = "Parish"
     else:
@@ -360,8 +371,8 @@ def load_race(db, state: State, office_type: OfficeType, summary: dict, stats: d
     if region_results:
         counties = db.query(County).filter(County.state_fips == state.fips).all()
         if not counties:
-            if state.abbr == "ME":
-                seed_townships_for_maine(db)
+            if state.fips in TOWN_LEVEL_STATE_FIPS:
+                seed_town_subdivisions_for_state(db, state.fips)
             else:
                 seed_counties_for_state(db, state.fips)
             counties = db.query(County).filter(County.state_fips == state.fips).all()
