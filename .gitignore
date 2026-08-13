@@ -12,3 +12,4 @@ bash_commands_raw.txt
 mcp_calls_raw.txt
 ps_commands_raw.txt
 civicapi_*.json
+*.db
