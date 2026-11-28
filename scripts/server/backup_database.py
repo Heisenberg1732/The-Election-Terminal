@@ -1,9 +1,10 @@
 """Daily database backup on the server (scheduled task "ElectionTerminalBackup", run as SYSTEM).
 
 Copies data/election.db with SQLite's own backup (consistent while the program runs), checks the copy, compresses it and keeps the newest KEEP files in backups/.
-The database uses a rollback journal, so the program's writes wait while the copy is read: the log records how long that took.
+The server's database uses write-ahead logging (enable_wal.ps1), so the program keeps writing while the copy is read; the log records how long that took.
 
-To restore: stop the program (task "ElectionTerminal"), unpack the chosen backups/election-*.db.gz over data/election.db, start the program again.
+To restore: stop the program (task "ElectionTerminal") and any python using the database, DELETE data/election.db-wal and data/election.db-shm if present
+(left in place they would be replayed onto the restored file), unpack the chosen backups/election-*.db.gz over data/election.db, start the program again.
 """
 import gzip
 import hashlib
