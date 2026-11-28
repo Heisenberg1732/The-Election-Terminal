@@ -82,6 +82,10 @@
     australia: () => {
       const cur = typeof australiaCurrent === "function" ? australiaCurrent() : null;
       if (!cur) return [{ label: "Results decided", color: PERU_ACCENT_GREEN }]; // plain state map: SA decided, VIC upcoming
+      if (australiaCode === "VIC" && countyColorMode === "VOTES_LEFT") return [{
+        label: "Estimated votes still to count in each district", cap: ausVotesLeftCap(),
+        color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count",
+      }];
       const active = new Set((cur.results.firstPrefs || []).filter(p => p.votes > 0).map(p => p.partyId));
       return fromList(Object.entries(cur.results.parties).filter(([id, p]) =>
         p.color !== "#9AA0A6" && (!active.size || active.has(id))).map(([, p]) => p), "name");

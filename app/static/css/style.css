@@ -3019,6 +3019,11 @@ body.us-2027-mode .polls-nav-link, body.us-2027-mode #nav-dropdown-polls { displ
 .app-layout.country-mode #color-mode-toggle [data-mode="VOTES_LEFT"] {
   display: none;
 }
+.app-layout.country-mode.australia-mode.australia-election-selected.australia-victoria-selected #color-mode-toggle [data-mode="VOTES_LEFT"] {
+  display: inline-block;
+}
+.australia-mode .aus-vote-progress .expected-votes-counted { font-size: 0.75rem; color: #888; margin-top: 0.15rem; }
+.australia-mode .aus-vote-progress .expected-votes-left { font-size: 0.75rem; font-style: italic; margin-top: 0.15rem; color: #1C4F9C; }
 /* Brazil's runoff is counted live by TSE section, so Votes Left (the estimate of votes still to come from sections not yet totalised) is meaningful there. */
 .app-layout.country-mode.brazil-mode.brazil-race-selected #color-mode-toggle [data-mode="VOTES_LEFT"] {
   display: inline-block;
