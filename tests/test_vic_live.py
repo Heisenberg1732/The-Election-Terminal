@@ -17,6 +17,17 @@ AFTER_CLOSE = datetime(2026,11,28,20,tzinfo=ZoneInfo('Australia/Melbourne'))
 @pytest.fixture(autouse=True)
 def isolated_health(tmp_path, monkeypatch):
     monkeypatch.setattr(live, 'HEALTH', tmp_path/'health.json')
+    monkeypatch.setattr(live.abc, 'fetch_calls', lambda *args: {})
+
+
+def empty_results():
+    data=json.loads(DATA.read_text(encoding='utf-8'))
+    data['districts']={}
+    for key in ['seats','firstPrefs','formal','council','projectedSeats']: data.pop(key,None)
+    data['election'].update(status='SCHEDULED',final=False,declaredSeats=0)
+    for key in ['resultsUrl','indexSourceUpdated','sourceUpdated','lastRetrieved']:
+        data['election'].pop(key,None)
+    return json.dumps(data)
 
 
 def page():
@@ -68,7 +79,7 @@ def test_district_url_matches_2022_layout():
 
 def test_refresh_does_nothing_before_results_are_published(tmp_path, monkeypatch):
     out = tmp_path / "vic.json"
-    out.write_text(DATA.read_text(encoding="utf-8"), encoding="utf-8")
+    out.write_text(empty_results(), encoding="utf-8")
     monkeypatch.setattr(live, "OUT", out)
     monkeypatch.setattr(vec, "fetch", lambda url: "<html></html>")
     assert live.refresh() is False
@@ -77,7 +88,7 @@ def test_refresh_does_nothing_before_results_are_published(tmp_path, monkeypatch
 
 def test_refresh_writes_counting_status_until_every_district_is_declared(tmp_path, monkeypatch):
     out = tmp_path / "vic.json"
-    out.write_text(DATA.read_text(encoding="utf-8"), encoding="utf-8")
+    out.write_text(empty_results(), encoding="utf-8")
     monkeypatch.setattr(live, "OUT", out)
 
     def fake_fetch(url):
@@ -122,7 +133,7 @@ def test_poll_close_is_november_28_at_two_am_eastern():
 
 def test_full_assembly_and_council_replay_uses_only_explicit_declarations(tmp_path,monkeypatch):
     out=tmp_path/'vic.json'
-    out.write_text(DATA.read_text(encoding='utf-8'),encoding='utf-8')
+    out.write_text(empty_results(),encoding='utf-8')
     monkeypatch.setattr(live,'OUT',out)
     root='https://www.vec.vic.gov.au/results/state-election-results/2026-state-election-results'
     regions=['eastern-victoria','north-eastern-metropolitan','northern-metropolitan','northern-victoria',
@@ -168,7 +179,7 @@ def test_council_links_cannot_reuse_past_election_pages():
 
 def test_pre_poll_close_rejects_rehearsal_and_empty_refresh_retains_last_good(tmp_path,monkeypatch):
     out=tmp_path/'vic.json'
-    out.write_text(DATA.read_text(encoding='utf-8'),encoding='utf-8')
+    out.write_text(empty_results(),encoding='utf-8')
     monkeypatch.setattr(live,'OUT',out)
     monkeypatch.setattr(vec,'fetch',lambda url: '<a href="/results/state-election-results/2026-state-election-results">' if url==vec.RESULTS_INDEX else page())
     assert live.refresh(now=datetime(2026,11,25,20,tzinfo=ZoneInfo('Australia/Melbourne'))) is False

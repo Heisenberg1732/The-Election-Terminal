@@ -82,7 +82,9 @@
     australia: () => {
       const cur = typeof australiaCurrent === "function" ? australiaCurrent() : null;
       if (!cur) return [{ label: "Results decided", color: PERU_ACCENT_GREEN }]; // plain state map: SA decided, VIC upcoming
-      return fromList(Object.values(cur.results.parties).filter((p) => p.color !== "#9AA0A6"), "name");
+      const active = new Set((cur.results.firstPrefs || []).filter(p => p.votes > 0).map(p => p.partyId));
+      return fromList(Object.entries(cur.results.parties).filter(([id, p]) =>
+        p.color !== "#9AA0A6" && (!active.size || active.has(id))).map(([, p]) => p), "name");
     },
     serbia: () => (countyColorMode === "VOTES_LEFT"
       // Votes Left: shades of yellow by the share of each municipality's polling stations not yet processed (see serbiaMunicipalityColor).

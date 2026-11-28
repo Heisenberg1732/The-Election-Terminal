@@ -32,13 +32,15 @@ def refresh_interval(now: datetime) -> timedelta:
 
 async def run_forever(on_change=None) -> None:
     from app.services.job_registry import jobs
+    def refresh_revision():
+        if not refresh(): return None
+        from ingestion.build_vic_live_results import OUT
+        return hashlib.sha256(Path(OUT).read_bytes()).hexdigest()[:20]
     while True:
         error=None
         try:
-            changed = await jobs.to_thread('vic',refresh)
-            if changed and on_change:
-                from ingestion.build_vic_live_results import OUT
-                revision = await asyncio.to_thread(lambda: hashlib.sha256(Path(OUT).read_bytes()).hexdigest()[:20])
+            revision = await jobs.to_thread('vic',refresh_revision)
+            if revision and on_change:
                 await on_change({'type':'australia_results_update','code':'VIC','revision':revision})
         except Exception as exc:
             error=exc

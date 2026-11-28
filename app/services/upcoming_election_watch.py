@@ -31,7 +31,7 @@ HOSTS = frozenset(
     {"www.vec.vic.gov.au", "nec.gov.ss", "www.nec.gov.ss", "infoelectoral.interior.gob.es", "www.interior.gob.es", "www.rtve.es", "resultados-elecciones.rtve.es", "voterportal.sos.la.gov"}
 )
 SOURCES = {
-    "victoria": {"date": "2026-11-28", "adapter": "Victoria Assembly HTML parser; 2026 format not yet verified", "urls": ["https://www.vec.vic.gov.au/results/state-election-results"]},
+    "victoria": {"date": "2026-11-28", "adapter": "Public VEC 2026 Assembly and Council HTML adapter; automatic updater", "urls": ["https://www.vec.vic.gov.au/results/state-election-results"]},
     "spain": {
         "date": "2026-11-29",
         "adapter": "Public RTVE 2026 Congress/Senate JSON adapter; automatic results updater",
@@ -106,7 +106,7 @@ def inspect_links(page_url, text, event):
         if not allowed(url):
             continue
         if event == "victoria":
-            match = re.fullmatch(r"/results/state-election-results/2026-state-election(?:-results)?/?", urlsplit(url).path)
+            match = re.fullmatch(r"/results/(?:state-election-results/2026-state-election(?:-results)?|2026-results(?:/district-election-page)?)/?", urlsplit(url).path)
         else:
             match = re.search(r"result|tally|escrutin|polling.*hour|voting.*hour", label + " " + url, re.I)
         if match and url != page_url:

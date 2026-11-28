@@ -87,6 +87,11 @@ def build() -> dict:
 
 
 if __name__ == "__main__":
+    if OUT.exists():
+        import json
+        existing = json.loads(OUT.read_text(encoding='utf-8'))
+        if existing.get('districts') or existing.get('election', {}).get('status') in {'COUNTING', 'FINAL'}:
+            raise SystemExit('Refusing to overwrite current Victoria results with an empty election shell')
     data = build()
     atomic_write_json(OUT, data)
     print("wrote", OUT.name, data["previous"]["seats"])
