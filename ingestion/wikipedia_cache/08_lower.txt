@@ -1,0 +1,842 @@
+<!-- title: 2026 Colorado House of Representatives election -->
+{{Short description|none}}
+{{Distinguish|2026 United States House of Representatives elections in Colorado}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Colorado House of Representatives election
+| country = Colorado
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Colorado House of Representatives election
+| previous_year = 2024
+| election_date = November 3, 2026
+| next_election = 2028 Colorado House of Representatives election
+| next_year = 2028
+| seats_for_election = All 65 seats in the [[Colorado House of Representatives]]
+| majority_seats = 33
+| image_size = x160px
+| image1 = 3x4.svg
+| leader1 = [[Julie McCluskie]]<br>(term-limited)
+| party1 = Colorado Democratic Party
+| leaders_seat1 = {{nowrap|[[Colorado's 13th House of Representatives district|13th]]–[[Dillon, Colorado|Dillon]]}}
+| leader_since1 = January 9, 2023
+| last_election1 = '''43 seats, 53.67%'''
+| seats_before1 = '''43'''
+| seats_after1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = {{increase}} 0.34 [[Percentage points|pp]]
+| image2 = Representative Jarvis Caldwell (3x4).jpg
+| leader2 = [[Jarvis Caldwell]]
+| party2 = Colorado Republican Party
+| leaders_seat2 = {{nowrap|20th–[[Monument, Colorado|Monument]]}}
+| leader_since2 = September 20, 2025
+| last_election2 = 22 seats, 45.09%
+| seats_before2 = 22
+| seats_after2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = [[File:2026 Colorado State House Retirements.svg|400px]]
+| map_caption = {{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Term-limited or retiring Democrat}}<br />{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Term-limited or retiring Republican}}
+| title = [[Speaker of the Colorado House of Representatives|Speaker]]
+| before_election = [[Julie McCluskie]]
+| before_party = [[Colorado Democratic Party|Democratic]]
+| after_election = 
+| after_party = 
+}}
+{{Elections in Colorado sidebar}}
+The '''2026 Colorado House of Representatives election''' will be held on November 3, 2026, alongside the [[2026 Colorado Senate election|Colorado Senate election]] and the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect members of the [[Colorado House of Representatives]] in all 65 of the [[U.S. state]] of [[Colorado]]'s legislative districts to serve a two-year term.<ref>{{Cite web |title=Colorado House of Representatives elections, 2026 |url=https://ballotpedia.org/Colorado_House_of_Representatives_elections,_2026 |access-date=2025-08-09 |website=Ballotpedia |language=en}}</ref>
+
+==Retirements==
+===Democratic===
+#District 2: [[Steven Woodrow]] is retiring.<ref>{{cite news |last=Goodland |first=Marianne |date=August 4, 2025 |title=Colorado Rep. Steven Woodrow announces he won't run for re-election |url=https://www.coloradopolitics.com/news/woodrow-announces-retirement-2026/article_9ea302f9-7e68-47f4-b9c8-927ac3039b02.html |work=Colorado Politics |location= |publisher=   |access-date=August 4, 2025}}</ref>
+#District 3: [[Meg Froelich]] is term-limited.<ref name="terms" />
+#District 5: [[Alex Valdez]] is term-limited.<ref name="terms">{{cite web |title=Term Limit Information for Members of the Colorado House of Representatives |url=https://leg.colorado.gov/sites/default/files/2025_house_term_limits-accessible.pdf |website=leg.colorado.gov |publisher=Colorado General Assembly |access-date=August 10, 2025}}</ref>
+#District 6: [[Sean Camacho]] lost his primary bid for re-election.
+#District 9: [[Emily Sirota]] is term-limited.<ref name="terms" />
+#District 13: [[Julie McCluskie]] is term-limited.<ref name="terms" />
+#District 23: [[Monica Duran]] is term-limited.<ref name="terms" />
+#District 27: [[Brianna Titone]] is term-limited.<ref name="terms" />
+#District 28: [[Sheila Lieder]] is retiring to run for the [[2026 Colorado Senate election|state senate]].
+#District 29: [[Shannon Bird]] is term-limited.<ref name="terms" />
+#District 31: [[Jacqueline Phillips]] lost her primary bid for re-election.
+#District 32: [[Manny Rutinel]] is retiring to [[2026 United States House of Representatives elections in Colorado#District 8|run for the U.S. House of Representatives]] in [[Colorado's 8th congressional district]].<ref>{{cite news |last1=Woodruff |first1=Chase |title=State Rep. Manny Rutinel running for Congress in Colorado's battleground 8th District |url=https://coloradonewsline.com/briefs/manny-rutinel-congress-8th-district/ |access-date=August 10, 2025 |work=Colorado Newsline |date=January 27, 2025}}</ref>
+#District 42: [[Mandy Lindsay]] lost her primary bid for re-election.
+
+===Republican===
+#District 15: [[Scott Bottoms]] is retiring to run for [[2026 Colorado gubernatorial election|Governor]].<ref name=bottoms>{{cite news |last1=Paul |first1=Jesse |title=Scott Bottoms, Republican state representative, will run for Colorado governor in 2026 |url=https://coloradosun.com/2025/01/20/scott-bottoms-colorado-governor-2026/ |access-date=January 20, 2025 |work=[[The Colorado Sun]] |date=January 20, 2025}}</ref>
+#District 16: [[Rebecca Keltie]] is retiring.<ref>https://www.coloradopolitics.com/2025/10/09/colorado-springs-state-rep-rebecca-keltie-wont-seek-re-election-in-2026/</ref>
+#District 21: [[Mary Bradfield]] is retiring.
+#District 51: [[Ron Weinberg]] is retiring.<ref>{{Cite web |last=Goodland |first=Marianne |date=2026-01-23 |title=Rep. Ron Weinberg won't seek reelection |url=https://www.coloradopolitics.com/2026/01/22/rep-ron-weinberg-wont-seek-reelection/ |access-date=2026-02-15 |website=Colorado Politics |language=en-US}}</ref>
+#District 54: [[Matt Soper]] is term-limited.<ref name="terms" />
+#District 60: [[Stephanie Luck]] is retiring.
+
+== Primary election ==
+Three incumbent Democrats lost renomination. [[Sean Camacho]] and [[Jacque Phillips]] lost to progressive challengers, while [[Mandy Lindsay]] lost amid ethics complaints. In other races, several progressives defeated more moderate candidates to advance to the general election.<ref>{{Cite web |last=Wilson |first=Sara |date=2026-07-01 |title=Four Colorado state legislators ousted in primary election |url=https://coloradonewsline.com/2026/07/01/colorado-state-legislators-ousted-primary/ |access-date=2026-07-02 |website=Colorado Newsline |language=en-US}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{Cite web |last=Jacobson |first=Louis |date=16 October 2026 |title=The Key State Legislative Races: GOP Plays Defense in Midwest and Elsewhere |url=https://centerforpolitics.org/crystalball/the-key-state-legislative-races-gop-plays-defense-in-midwest-and-elsewhere/ |access-date=16 October 2026 |website=Sabato's Crystal Ball}}</ref>
+|{{USRaceRating|Safe|D}}
+| October 16, 2026
+|-
+| align="left" |[[State Navigate]]<ref>{{Cite web |title=2025 Colorado Forecasts |url=https://projects.statenavigate.com/25-26/states/co/forecast.html#lower |access-date=2026-09-02 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Solid|D}}
+|August 27, 2026
+|}
+
+==Incumbents and candidates==
+† - Incumbent term-limited or not seeking re-election
+{| class="wikitable sortable"
+! rowspan="2" |District
+! rowspan="2" |{{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{Cite web |title=DRA 2020 |url=https://davesredistricting.org/maps |access-date=2026-02-16 |website=Daves Redistricting |language=en}}</ref>
+! colspan="4" |Incumbent
+! class="unsortable" |This race
+|-
+!Member
+!Party 
+!First Elected
+!Status
+!Candidates<ref>{{Cite web |title=2026 General Election Official Candidate List |url=https://www.coloradosos.gov/pubs/elections/vote/generalCandidates.html |access-date=2026-09-09 |website=www.sos.state.co.us}}</ref>
+|-
+| [[Colorado's 1st House of Representatives district|1st]] 
+| {{Shading PVI|D|29.4}}
+| [[Javier Mabrey]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Democratic Party (US)}}[[Javier Mabrey]]
+*   {{Party stripe|Republican Party (US)}}Joseph Montoya
+{{endplainlist}}
+|-
+| [[Colorado's 2nd House of Representatives district|2nd]] 
+| {{Shading PVI|D|57}}
+| [[Steven Woodrow]] †
+| {{Party shading/Democratic}} |Democratic
+|2020 (Appointed)
+|{{Party shading/Hold}} | Incumbent retiring
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Democratic Party (US)}}Scott Baldermann
+*  {{Party stripe|Republican Party (US)}}Carey Marin
+{{endplainlist}}
+|-
+| [[Colorado's 3rd House of Representatives district|3rd]] 
+| {{Shading PVI|D|33.6}}
+| [[Meg Froelich]] †
+| {{Party shading/Democratic}} |Democratic
+|2019 (Appointed)
+|{{Party shading/Hold}} | Incumbent term-limited
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Democratic Party (US)}}Gena Ozols
+*  {{Party stripe|Republican Party (US)}}Rebecca Winegar
+{{endplainlist}}
+|-
+| [[Colorado's 4th House of Representatives district|4th]] 
+| {{Shading PVI|D|58.1}}
+| [[Cecelia Espenoza]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Ellwood Ervin
+*  {{Party stripe|Democratic Party (US)}}[[Cecelia Espenoza]]
+*  {{Party stripe|Forward Party (US)}}Bill Hare
+
+{{endplainlist}}
+|-
+| [[Colorado's 5th House of Representatives district|5th]]
+| {{Shading PVI|D|58.6}}
+| [[Alex Valdez]] †
+| {{Party shading/Democratic}} |Democratic
+|2018
+|{{Party shading/Hold}} | Incumbent term-limited
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Johnnie W. Johnson
+*   {{Party stripe|Democratic Party (US)}}Justine Sandoval
+
+{{endplainlist}}
+|-
+| [[Colorado's 6th House of Representatives district|6th]]
+| {{Shading PVI|D|69.5}}
+| [[Sean Camacho]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|{{Party shading/Hold}} | Incumbent lost primary nomination
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Kathleen Angel
+*   {{Party stripe|Democratic Party (US)}}Iris Halpern
+{{endplainlist}}
+|-
+| [[Colorado's 7th House of Representatives district|7th]]
+| {{Shading PVI|D|44.9}}
+| [[Jennifer Bacon]]
+| {{Party shading/Democratic}} |Democratic
+|2020
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Jennifer Bacon]]
+*   {{Party stripe|Libertarian Party (US)}}Jeff Wilson
+{{endplainlist}}
+|-
+| [[Colorado's 8th House of Representatives district|8th]]
+| {{Shading PVI|D|74.2}}
+| [[Lindsay Gilchrist]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Carolyn Barnes
+*   {{Party stripe|Democratic Party (US)}}[[Lindsay Gilchrist]]
+*   {{Party stripe|Unity Party of America}}Jesse Lashawn Parris
+{{endplainlist}}
+|-
+| [[Colorado's 9th House of Representatives district|9th]]
+| {{Shading PVI|D|49.2}}
+| [[Emily Sirota]] †
+| {{Party shading/Democratic}} |Democratic
+|2018
+|{{Party shading/Hold}} | Incumbent term-limited
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Tom Cowhick
+*   {{Party stripe|Democratic Party (US)}}Monica VanBuskirk
+{{endplainlist}}
+|-
+| [[Colorado's 10th House of Representatives district|10th]]
+| {{Shading PVI|D|72.6}}
+| [[Junie Joseph]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Junie Joseph]]
+{{endplainlist}}
+|-
+| [[Colorado's 11th House of Representatives district|11th]]
+| {{Shading PVI|D|40.5}}
+| [[Karen McCormick]]
+| {{Party shading/Democratic}} |Democratic
+|2020
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Karen McCormick]]
+{{endplainlist}}
+|-
+| [[Colorado's 12th House of Representatives district|12th]]
+| {{Shading PVI|D|58.2}}
+| [[Kyle Brown (politician)|Kyle Brown]]
+| {{Party shading/Democratic}} |Democratic
+|2023 (Appointed)
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Kyle Brown (politician)|Kyle Brown]]
+*  {{Party stripe|Republican Party (US)}}Ryan Rhatigan
+{{endplainlist}}
+|-
+| [[Colorado's 13th House of Representatives district|13th]] 
+| {{Shading PVI|D|11.2}}
+| [[Julie McCluskie]] †
+| {{Party shading/Democratic}} |Democratic
+|2018
+|{{Party shading/Hold}} | Incumbent term-limited
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Miguel Martinez
+*   {{Party stripe|Democratic Party (US)}}Consuelo Redhorse
+{{endplainlist}}
+|-
+| [[Colorado's 14th House of Representatives district|14th]] 
+| {{Shading PVI|R|10.5}}
+| [[Ava Flanell]]
+| {{Party shading/Republican}} |Republican
+|2025 (Appointed)
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}Sarah Emery
+*  {{Party stripe|Republican Party (US)}}[[Ava Flanell]]
+{{endplainlist}}
+|-
+| [[Colorado's 15th House of Representatives district|15]]
+| {{Shading PVI|R|13.2}}
+| [[Scott Bottoms]] †
+| {{Party shading/Republican}} |Republican
+|2022
+|{{Party shading/Hold}} | Incumbent retiring to [[2026 Colorado gubernatorial election|run for governor]]
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Pricella Tiegen
+*   {{Party stripe|Democratic Party (US)}}Jeff K. Livingston
+*   {{Party stripe|Libertarian Party (US)}}Doug Jones
+{{endplainlist}}
+|-
+| [[Colorado's 16th House of Representatives district|16]]
+| {{Shading PVI|D|6.9}}
+| [[Rebecca Keltie]] †
+|  {{Party shading/Republican}} |Republican
+|2024
+|{{Party shading/Hold}} | Incumbent retiring
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Jill Haffley
+*   {{Party stripe|Democratic Party (US)}}[[Stephanie Vigil]]
+*   {{Party stripe|Libertarian Party (US)}}John Hjersman
+{{endplainlist}}
+|-
+| [[Colorado's 17th House of Representatives district|17]]
+| {{Shading PVI|D|11.1}}
+| [[Regina English]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Democratic Party (US)}}[[Regina English]]
+*  {{Party stripe|Republican Party (US)}}Laura Martin
+*   {{Party stripe|Libertarian Party (US)}}John Michael Angle
+{{endplainlist}}
+|-
+| [[Colorado's 18th House of Representatives district|18]]
+| {{Shading PVI|D|11.5}}
+| [[Amy Paschal]]
+|{{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Adriana Cuva
+*   {{Party stripe|Democratic Party (US)}}[[Amy Paschal]]
+{{endplainlist}}
+|-
+| [[Colorado's 19th House of Representatives district|19]]
+| {{Shading PVI|D|8.7}}
+| [[Dan Woog]]
+|  {{Party shading/Republican}} |Republican
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}Jillaire McMillan
+*  {{Party stripe|Republican Party (US)}}[[Dan Woog]]
+{{endplainlist}}
+|-
+| [[Colorado's 20th House of Representatives district|20]]
+| {{Shading PVI|R|32.8}}
+| [[Jarvis Caldwell]]
+|  {{Party shading/Republican}} |Republican
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}[[Jarvis Caldwell]]
+{{endplainlist}}
+|-
+| [[Colorado's 21st House of Representatives district|21]]
+| {{Shading PVI|R|15.1}}
+| [[Mary Bradfield]] †
+|  {{Party shading/Republican}} |Republican 
+|2020
+|{{Party shading/Hold}} | Incumbent retiring
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Brenda Miller
+*   {{Party stripe|Democratic Party (US)}}Michelle Tweed
+{{endplainlist}}
+|-
+| [[Colorado's 22nd House of Representatives district|22]]
+| {{Shading PVI|R|10.4}}
+| [[Ken DeGraaf]]
+|  {{Party shading/Republican}} |Republican
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}[[Ken DeGraaf]]
+*   {{Party stripe|Democratic Party (US)}}Michael Pierson
+{{endplainlist}}
+|-
+| [[Colorado's 23rd House of Representatives district|23]]
+| {{Shading PVI|D|30}}
+| [[Monica Duran]] †
+| {{Party shading/Democratic}} |Democratic
+|2018
+|{{Party shading/Hold}} | Incumbent term-limited
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}Alexis Hoffkling
+*   {{Party stripe|Libertarian Party (US)}}Ross Metler
+{{endplainlist}}
+|-
+| [[Colorado's 24th House of Representatives district|24]]
+| {{Shading PVI|D|18.2}}
+| [[Lisa Feret]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Lisa Feret]]
+*  {{Party stripe|Republican Party (US)}}Kristopher Johnson
+{{endplainlist}}
+|-
+| [[Colorado's 25th House of Representatives district|25]]
+| {{Shading PVI|D|10.7}}
+| [[Tammy Story]]
+| {{Party shading/Democratic}} |Democratic
+|2018
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Mark Herzfeld
+*   {{Party stripe|Democratic Party (US)}}[[Tammy Story]]
+{{endplainlist}}
+|-
+| [[Colorado's 26th House of Representatives district|26]]
+| {{Shading PVI|D|6.0}}
+| [[Meghan Lukens]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Meghan Lukens]]
+*  {{Party stripe|Republican Party (US)}}James Kellogg
+{{endplainlist}}
+|-
+| [[Colorado's 27th House of Representatives district|27]]
+| {{Shading PVI|D|22.4}}
+| [[Brianna Titone]] †
+| {{Party shading/Democratic}} |Democratic
+|2018
+|{{Party shading/Hold}}|Incumbent term-limited
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Eric Bodenstab
+*   {{Party stripe|Democratic Party (US)}}Danielle Varda
+{{endplainlist}}
+|-
+| [[Colorado's 28th House of Representatives district|28]]
+| {{Shading PVI|D|10.7}}
+| [[Sheila Lieder]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|{{Party shading/Hold}}|Incumbent retiring to run for state senate
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}David Rein
+{{endplainlist}}
+|-
+| [[Colorado's 29th House of Representatives district|29]]
+| {{Shading PVI|D|22.3}}
+| [[Lori Goldstein (politician)|Lori Goldstein]]
+| {{Party shading/Democratic}} |Democratic
+|2026 (Appointed)
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Lori Goldstein (politician)|Lori Goldstein]]
+*  {{Party stripe|Republican Party (US)}}Kristine Ireland
+{{endplainlist}}
+|-
+| [[Colorado's 30th House of Representatives district|30]]
+| {{Shading PVI|D|29.2}}
+| [[Rebekah Stewart]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Rebekah Stewart]]
+*  {{Party stripe|Republican Party (US)}}William Tyler Switzer
+{{endplainlist}}
+|-
+| [[Colorado's 31st House of Representatives district|31]]
+| {{Shading PVI|D|11.2}}
+| [[Jacqueline Phillips]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|{{Party shading/Hold}} | Incumbent lost primary nomination
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}Gabriel Cervantes
+*  {{Party stripe|Republican Party (US)}}Ray Roll
+{{endplainlist}}
+|-
+| [[Colorado's 32nd House of Representatives district|32]]
+| {{Shading PVI|D|7.0}}
+| [[Manny Rutinel]] †
+| {{Party shading/Democratic}} |Democratic
+|2023 (Appointed)
+|{{Party shading/Hold}} | Incumbent retiring to [[2026 United States House of Representatives elections in Colorado|run for U.S. House]]
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Michelle D. Lee
+*   {{Party stripe|Democratic Party (US)}}Chris VanDijk
+{{endplainlist}}
+|-
+| [[Colorado's 33rd House of Representatives district|33]]
+| {{Shading PVI|D|22.9}}
+| [[Kenny Nguyen (politician)|Kenny Nguyen]]
+| {{Party shading/Democratic}} |Democratic
+|2026 (Appointed)
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Nate Jorgensen
+*   {{Party stripe|Democratic Party (US)}}[[Kenny Nguyen (politician)|Kenny Nguyen]]
+{{endplainlist}}
+|-
+| [[Colorado's 34th House of Representatives district|34]]
+| {{Shading PVI|D|7.7}}
+| [[Jenny Willford]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Craig Sullivan
+*   {{Party stripe|Democratic Party (US)}}[[Jenny Willford]]
+{{endplainlist}}
+|-
+| [[Colorado's 35th House of Representatives district|35]]
+| {{Shading PVI|D|25}}
+| [[Lorena Garcia]]
+| {{Party shading/Democratic}} |Democratic
+|2023 (Appointed)
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Lorena Garcia (politician)|Lorena Garcia]]
+{{endplainlist}}
+|-
+| [[Colorado's 36th House of Representatives district|36]]
+| {{Shading PVI|D|24}}
+| [[Michael Carter (Colorado politician)|Michael Carter]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Michael Carter (Colorado politician)|Michael Carter]]
+*   {{Party stripe|Republican Party (US)}}Paul Nelson
+*   {{Party stripe|Libertarian Party (US)}}Andrew Gibson
+{{endplainlist}}
+|-
+| [[Colorado's 37th House of Representatives district|37]]
+| {{Shading PVI|D|19.3}}
+| [[Chad Clifford]]
+| {{Party shading/Democratic}} |Democratic
+|2024 (Appointed)
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Chad Clifford]]
+*  {{Party stripe|Republican Party (US)}}Jill Thompson
+{{endplainlist}}
+|-
+| [[Colorado's 38th House of Representatives district|38]]
+| {{Shading PVI|D|16}}
+| [[Gretchen Rydin]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Gretchen Rydin]]
+*   {{Party stripe|Colorado Center Party}}Tim Martin
+*   {{Party stripe|Libertarian Party (US)}}Norm Olsen
+*   {{Party stripe|Independent}}Allison Madrigal
+{{endplainlist}}
+|-
+| [[Colorado's 39th House of Representatives district|39]]
+| {{Shading PVI|R|8.6}}
+| [[Brandi Bradley]]
+|  {{Party shading/Republican}} |Republican
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}[[Brandi Bradley]]
+*   {{Party stripe|Democratic Party (US)}}Christian Schilder
+{{endplainlist}}
+|-
+| [[Colorado's 40th House of Representatives district|40]]
+| {{Shading PVI|D|18.9}}
+| [[Naquetta Ricks]]
+| {{Party shading/Democratic}} |Democratic
+|2020
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Clinton Porter
+*   {{Party stripe|Democratic Party (US)}}[[Naquetta Ricks]]
+{{endplainlist}}
+|-
+| [[Colorado's 41st House of Representatives district|41]]
+| {{Shading PVI|D|29.1}}
+| [[Jamie Jackson (politician)|Jamie Jackson]]
+| {{Party shading/Democratic}} |Democratic
+|2025 (Appointed)
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Jamie Jackson (politician)|Jamie Jackson]]
+{{endplainlist}}
+|-
+| [[Colorado's 42nd House of Representatives district|42]]
+| {{Shading PVI|D|34.9}}
+| [[Mandy Lindsay]]
+| {{Party shading/Democratic}} |Democratic
+|2022 (Appointed)
+|{{Party shading/Hold}} | Incumbent lost primary nomination
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}Sarah Woodson
+{{endplainlist}}
+|-
+| [[Colorado's 43rd House of Representatives district|43]]
+| {{Shading PVI|D|7.0}}
+| [[Bob Marshall (Colorado politician)|Bob Marshall]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Bob Marshall (Colorado politician)|Bob Marshall]]
+*  {{Party stripe|Republican Party (US)}}Nate Marsh
+{{endplainlist}}
+|-
+| [[Colorado's 44th House of Representatives district|44]]
+| {{Shading PVI|R|9.7}}
+| [[Anthony Hartsook]]
+|  {{Party shading/Republican}} |Republican
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}Richard Bowness
+*  {{Party stripe|Republican Party (US)}}[[Anthony Hartsook]]
+*  {{Party stripe|Libertarian Party (US)}}John Sutton
+{{endplainlist}}
+|-
+| [[Colorado's 45th House of Representatives district|45]]
+| {{Shading PVI|R|16.5}}
+| [[Max Brooks (politician)|Max Brooks]]
+|  {{Party shading/Republican}} |Republican
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}[[Max Brooks (politician)|Max Brooks]]
+*   {{Party stripe|Democratic Party (US)}}Michael Clarkson
+*  {{Party stripe|Libertarian Party (US)}}Caryn Ann Harlos
+{{endplainlist}}
+|-
+| [[Colorado's 46th House of Representatives district|46]]
+| {{Shading PVI|R|0.9}}
+| [[Tisha Mauro]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}[[Tisha Mauro]]
+*  {{Party stripe|Republican Party (US)}}Jonathan Post
+{{endplainlist}}
+|-
+| [[Colorado's 47th House of Representatives district|47]]
+| {{Shading PVI|R|30.4}}
+| [[Ty Winter]]
+|  {{Party shading/Republican}} |Republican
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}Victor Meyers
+*  {{Party stripe|Republican Party (US)}}[[Ty Winter]]
+{{endplainlist}}
+|-
+| [[Colorado's 48th House of Representatives district|48]]
+| {{Shading PVI|R|26.3}}
+| [[Carlos Barron (politician)|Carlos Barron]]
+|  {{Party shading/Republican}} |Republican
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}[[Carlos Barron (politician)|Carlos Barron]]
+*   {{Party stripe|Democratic Party (US)}}Dez Packard
+*  {{Party stripe|Libertarian Party (US)}}Eric Joss
+{{endplainlist}}
+|-
+| [[Colorado's 49th House of Representatives district|49]]
+| {{Shading PVI|D|33}}
+| [[Lesley Smith (politician)|Lesley Smith]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Michael Sheperek
+*   {{Party stripe|Democratic Party (US)}}[[Lesley Smith (politician)|Lesley Smith]]
+{{endplainlist}}
+|-
+| [[Colorado's 50th House of Representatives district|50]]
+| {{Shading PVI|R|3.3}}
+| [[Ryan Gonzalez]]
+|  {{Party shading/Republican}} |Republican
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Democratic Party (US)}}Tommy Butler
+*  {{Party stripe|Republican Party (US)}}[[Ryan Gonzalez]]
+{{endplainlist}}
+|-
+| [[Colorado's 51st House of Representatives district|51st]] 
+| {{Shading PVI|D|0.7}}
+| [[Ron Weinberg]]†
+|  {{Party shading/Republican}} |Republican
+|2023 (Appointed)
+|{{Party shading/Hold}} | Incumbent retiring
+| nowrap="" |{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Jacki Marsh
+*  {{Party stripe|Republican Party (US)}}Amy Parks
+{{endplainlist}}
+|-
+| [[Colorado's 52nd House of Representatives district|52]]
+| {{Shading PVI|D|33.3}}
+| [[Yara Zokaie]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}} 
+*  {{Party stripe|Democratic Party (US)}}[[Yara Zokaie]]
+*  {{Party stripe|Colorado Center Party}}Steve Yurash
+{{endplainlist}}
+|-
+| [[Colorado's 53rd House of Representatives district|53]]
+| {{Shading PVI|D|49.3}}
+| [[Andrew Boesenecker]]
+| {{Party shading/Democratic}} |Democratic
+|2021 (Appointed)
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Andrew Boesenecker]]
+*  {{Party stripe|Republican Party (US)}}Daniel Frick
+{{endplainlist}}
+|-
+| [[Colorado's 54th House of Representatives district|54]]
+| {{Shading PVI|R|39.1}}
+| [[Matt Soper]] †
+|  {{Party shading/Republican}} |Republican
+|2018
+|{{Party shading/Hold}} | Incumbent term-limited
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Jason Bias
+*  {{Party stripe|Democratic Party (US)}}Mallory Martin
+{{endplainlist}}
+|-
+| [[Colorado's 55th House of Representatives district|55]]
+| {{Shading PVI|R|14.4}}
+| [[Rick Taggart]]
+|  {{Party shading/Republican}} |Republican
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Brittni Packard
+*  {{Party stripe|Republican Party (US)}}[[Rick Taggart]]
+{{endplainlist}}
+|-
+| [[Colorado's 56th House of Representatives district|56]]
+| {{Shading PVI|R|49}}
+| [[Chris Richardson (politician)|Chris Richardson]]
+|  {{Party shading/Republican}} |Republican
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*   {{Party stripe|Republican Party (US)}}[[Chris Richardson (politician)|Chris Richardson]]
+*   {{Party stripe|Libertarian Party (US)}}Amy Lunde
+{{endplainlist}}
+|-
+| [[Colorado's 57th House of Representatives district|57]]
+| {{Shading PVI|D|16}}
+| [[Elizabeth Velasco]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Russ Andrews
+* {{Party stripe|Democratic Party (US)}}[[Elizabeth Velasco]]
+{{endplainlist}}
+|-
+| [[Colorado's 58th House of Representatives district|58]]
+| {{Shading PVI|R|9.2}}
+| [[Larry Don Suckla]]
+|  {{Party shading/Republican}} |Republican 
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}[[Larry Don Suckla]]
+{{endplainlist}}
+|-
+| [[Colorado's 59th House of Representatives district|59]]
+| {{Shading PVI|D|7.3}}
+| [[Katie Stewart (politician)|Katie Stewart]]
+| {{Party shading/Democratic}} |Democratic 
+|2024
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Naomi Riess
+* {{Party stripe|Democratic Party (US)}}[[Katie Stewart (politician)|Katie Stewart]]
+{{endplainlist}}
+|-
+| [[Colorado's 60th House of Representatives district|60]]
+| {{Shading PVI|R|35.6}}
+| [[Stephanie Luck]] †
+|  {{Party shading/Republican}} |Republican 
+|2020
+|{{Party shading/Hold}} | Incumbent retiring
+| nowrap="" |{{plainlist}}
+*  {{Party stripe|Republican Party (US)}}Matt Alexander
+*  {{Party stripe|Democratic Party (US)}}Kathryn Green
+{{endplainlist}}
+|-
+| [[Colorado's 61st House of Representatives district|61]]
+| {{Shading PVI|D|8.3}}
+| [[Eliza Hamrick]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Eliza Hamrick]]
+*  {{Party stripe|Republican Party (US)}}Scott Shamblin
+*  {{Party stripe|Libertarian Party (US)}}Kevin Gulbranson
+{{endplainlist}}
+|-
+| [[Colorado's 62nd House of Representatives district|62]]
+| {{Shading PVI|D|0.1}}
+| [[Matthew Martinez (Colorado politician)|Matthew Martinez]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Matthew Martinez (Colorado politician)|Matthew Martinez]]
+*  {{Party stripe|Republican Party (US)}}Steven Rodriguez
+*  {{Party stripe|Libertarian Party (US)}}Donald Luke Vermillion
+{{endplainlist}}
+|-
+| [[Colorado's 63rd House of Representatives district|63]]
+| {{Shading PVI|R|57.6}}
+| [[Dusty A. Johnson]]
+|  {{Party shading/Republican}} |Republican
+|2024
+|Incumbent Running
+|  {{Party stripe|Republican Party (US)}}[[Dusty A. Johnson]]
+|-
+| [[Colorado's 64th House of Representatives district|64]]
+| {{Shading PVI|R|20.5}}
+| [[Scott Slaugh]]
+|  {{Party shading/Republican}} |Republican
+|2025 (Appointed)
+|Incumbent Running
+| nowrap="" |{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Maureen Dower
+*  {{Party stripe|Republican Party (US)}}[[Scott Slaugh]]
+{{endplainlist}}
+|-
+| [[Colorado's 65th House of Representatives district|65]]
+| {{Shading PVI|R|17.1}}
+| [[Lori Garcia Sander]]
+|  {{Party shading/Republican}} |Republican
+|2024
+|Incumbent Running
+| {{Party stripe|Republican Party (US)}}[[Lori Garcia Sander]]
+|-
+|}
+
+== See also ==
+
+* [[2026 Colorado Senate election]] 
+* [[2026 Colorado elections]] 
+
+== References ==
+{{Reflist}}
+
+{{2026 United States elections}}
+
+[[Category:2026 Colorado elections|House of Representatives]]
+[[Category:2026 state legislature elections in the United States|Colorado House]]
+[[Category:Colorado House of Representatives elections]]
+[[Category:Long stubs with short prose]]
+
+{{Colorado-election-stub}}

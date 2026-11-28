@@ -1,0 +1,2219 @@
+<!-- title: 2026 North Carolina Senate election -->
+{{Short description|none}}
+{{Distinguish|2026 United States Senate election in North Carolina}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 North Carolina Senate election
+| country = North Carolina
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 North Carolina Senate election
+| previous_year = 2024
+| next_election = 2028 North Carolina Senate election
+| next_year = 2028
+| seats_for_election = All 50 seats in the [[North Carolina Senate]]
+| majority_seats = 26{{efn|The lieutenant governor casts a vote in the event of a tie}}
+| election_date = November 3, 2026
+| image1 = Sen. Michael V. Lee.jpg
+| leader1 = [[Michael V. Lee]]
+| party1 = North Carolina Republican Party
+| leaders_seat1 = [[North Carolina's 7th Senate district|7th]]–[[Wilmington, North Carolina|Wilmington]]
+| last_election1 = '''30'''
+| seats_before1 = '''30'''
+| seats1 = 
+| seat_change1 = 
+| seats_needed1 = {{steady}}
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = Senator Sydney Batch.jpg
+| leader2 = [[Sydney Batch]]
+| party2 = North Carolina Democratic Party
+| leaders_seat2 = [[North Carolina's 17th Senate district|17th]]–[[Holly Springs, North Carolina|Holly Springs]]
+| last_election2 = 20
+| seats_before2 = 20
+| seats2 = 
+| seat_change2 = 
+| seats_needed2 = {{increase}}5
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| title = [[President pro tempore of the North Carolina Senate|President pro tempore]]
+| before_election = [[Phil Berger (politician)|Phil Berger]]
+| before_party = [[Republican Party (United States)|Republican]]
+| after_election = 
+| after_party = 
+| map_image = File:2026 North Carolina Senate election.svg
+| map_size = 300px
+| map_caption = {{legend0|#F48882|Republican incumbent}}<br />{{legend0|#CA0120|Republican incumbent retiring or lost renomination}}<br />{{legend0|#92C5DE|Democratic incumbent}}
+| leader_since1 = April 1, 2025
+| leader_since2 = January 1, 2025
+}}
+{{Elections in North Carolina sidebar}}
+The '''2026 North Carolina Senate election''' will be held on November 3, 2026, to elect all 50 members to [[North Carolina]]'s [[North Carolina Senate|Senate]]. The election will coincide with elections for other offices, including for the [[2026 United States Senate election in North Carolina|U.S Senate]], [[2026 United States House of Representatives elections in North Carolina|U.S. House of Representatives]], and [[2026 North Carolina House of Representatives election|State House]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect members of the [[North Carolina Senate]] in all 50 of the [[U.S. state]] of [[North Carolina]]'s Senate districts to serve a two-year term.<ref>{{Cite web |title=North Carolina State Senate elections, 2026 |url=https://ballotpedia.org/North_Carolina_State_Senate_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref> Primary elections were held on March 3, 2026.
+
+{{Horizontal TOC|nonum=yes|noparens=yes|limit=4}}
+
+==Results summary==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! class="unsortable"|District
+!  {{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Dave's Redistricting |url=https://davesredistricting.org/maps#stats::9157bd00-cfbb-4d32-9b01-ce7f38e53d1f |access-date=June 26, 2026 |language=en}}</ref>
+! class="unsortable"|[[Incumbent]]
+! colspan="2"| Party
+! class="unsortable"|Elected
+! colspan="2"|Party
+|-
+| [[North Carolina's 1st Senate district|1st]]
+| {{Shading PVI|R|14.8}}
+| [[Bobby Hanig]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 2nd Senate district|2nd]]
+| {{Shading PVI|R|16.9}}
+| [[Norman W. Sanderson|Norman Sanderson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 3rd Senate district|3rd]]
+| {{Shading PVI|R|19.6}}
+| [[Bob Brinson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 4th Senate district|4th]]
+| {{Shading PVI|R|10.0}}
+| [[Buck Newton]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 5th Senate district|5th]]
+| {{Shading PVI|D|9.6}}
+| [[Kandie Smith]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 6th Senate district|6th]]
+| {{Shading PVI|R|35.9}}
+| [[Michael Lazzara]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 7th Senate district|7th]]
+| {{Shading PVI|R|5.6}}
+| [[Michael V. Lee|Michael Lee]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 8th Senate district|8th]]
+| {{Shading PVI|R|18.9}}
+| [[Bill Rabon]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 9th Senate district|9th]]
+| {{Shading PVI|R|29.3}}
+| [[W. Brent Jackson|Brent Jackson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 10th Senate district|10th]]
+| {{Shading PVI|R|21.5}}
+| [[Benton Sawrey]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 11th Senate district|11th]]
+| {{Shading PVI|R|3.5}}
+| [[Lisa Stone Barnes]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 12th Senate district|12th]]
+| {{Shading PVI|R|23.6}}
+| [[Jim Burgin]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 13th Senate district|13th]]
+| {{Shading PVI|D|4.6}}
+| [[Lisa Grafstein]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 14th Senate district|14th]]
+| {{Shading PVI|D|46.7}}
+| [[Dan Blue]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 15th Senate district|15th]]
+| {{Shading PVI|D|36.9}}
+| [[Jay Chaudhuri]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 16th Senate district|16th]]
+| {{Shading PVI|D|34.7}}
+| [[Gale Adcock]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 17th Senate district|17th]]
+| {{Shading PVI|D|29.2}}
+| [[Sydney Batch]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 18th Senate district|18th]]
+| {{Shading PVI|R|0.5}}
+| [[Terence Everitt]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 19th Senate district|19th]]
+| {{Shading PVI|D|28.3}}
+| [[Val Applewhite]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 20th Senate district|20th]]
+| {{Shading PVI|D|43.9}}
+| [[Natalie Murdock]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Natalie Murdock]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 21st Senate district|21st]]
+| {{Shading PVI|R|22.6}}
+| [[Tom McInnis (North Carolina politician)|Tom McInnis]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 22nd Senate district|22nd]]
+| {{Shading PVI|D|58.8}}
+| [[Sophia Chitlik]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 23rd Senate district|23rd]]
+| {{Shading PVI|D|29.9}}
+| [[Jonah Garson]]{{efn|Garson was appointed on April 10, 2026, to succeed incumbent Democrat [[Graig R. Meyer|Graig Meyer]], who resigned to become executive director of the North Carolina Justice Center.<ref name="Garson Appointed"/>}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 24th Senate district|24th]]
+| {{Shading PVI|R|15.0}}
+| [[Danny Britt]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+|
+|-
+| [[North Carolina's 25th Senate district|25th]]
+| {{Shading PVI|R|19.4}}
+| [[Amy Galey]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+|
+|-
+| [[North Carolina's 26th Senate district|26th]]
+| {{Shading PVI|R|21.9}}
+| [[Phil Berger (politician)|Phil Berger]]‡
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 27th Senate district|27th]]
+| {{Shading PVI|D|20.0}}
+| [[Michael Garrett (politician)|Michael Garrett]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Michael Garrett (politician)|Michael Garrett]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 28th Senate district|28th]]
+| {{Shading PVI|D|51.9}}
+| [[Gladys A. Robinson|Gladys Robinson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Gladys A. Robinson|Gladys Robinson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 29th Senate district|29th]]
+| {{Shading PVI|R|37.9}}
+| [[Dave Craven]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 30th Senate district|30th]]
+| {{Shading PVI|R|46.7}}
+| [[Steve Jarvis]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 31st Senate district|31st]]
+| {{Shading PVI|R|22.9}}
+| [[Dana Caudill Jones]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 32nd Senate district|32nd]]
+| {{Shading PVI|D|39.9}}
+| [[Paul A. Lowe Jr.|Paul Lowe Jr.]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 33rd Senate district|33rd]]
+| {{Shading PVI|R|40.8}}
+| [[Carl Ford (politician)|Carl Ford]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 34th Senate district|34th]]
+| {{Shading PVI|R|8.2}}
+| [[Chris Measmer]]‡
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 35th Senate district|35th]]
+| {{Shading PVI|R|24.2}}
+| [[Todd Johnson (politician)|Todd Johnson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 36th Senate district|36th]]
+| {{Shading PVI|R|58.0}}
+| [[Eddie Settle]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 37th Senate district|37th]]
+| {{Shading PVI|R|26.7}}
+| [[Vickie Sawyer]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 38th Senate district|38th]]
+| {{Shading PVI|D|36.3}}
+| [[Mujtaba A. Mohammed|Mujtaba Mohammed]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Mujtaba A. Mohammed|Mujtaba Mohammed]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 39th Senate district|39th]]
+| {{Shading PVI|D|33.2}}
+| [[DeAndrea Salvador]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[DeAndrea Salvador]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 40th Senate district|40th]]
+| {{Shading PVI|D|48.7}}
+| [[Joyce Waddell]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 41st Senate district|41st]]
+| {{Shading PVI|D|51.3}}
+| [[Caleb Theodros]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 42nd Senate district|42nd]]
+| {{Shading PVI|D|6.5}}
+| [[Woodson Bradley]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 43rd Senate district|43rd]]
+| {{Shading PVI|R|22.1}}
+| [[Brad Overcash]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 44th Senate district|44th]]
+| {{Shading PVI|R|42.0}}
+| [[W. Ted Alexander|Ted Alexander]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 45th Senate district|45th]]
+| {{Shading PVI|R|42.1}}
+| [[Mark Hollo]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 46th Senate district|46th]]
+| {{Shading PVI|R|31.8}}
+| [[Warren Daniel]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 47th Senate district|47th]]
+| {{Shading PVI|R|28.7}}
+| [[Ralph Hise]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 48th Senate district|48th]]
+| {{Shading PVI|R|25.5}}
+| [[Tim Moffitt]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[North Carolina's 49th Senate district|49th]]
+| {{Shading PVI|D|36.1}}
+| [[Julie Mayfield]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[North Carolina's 50th Senate district|50th]]
+| {{Shading PVI|R|29.2}}
+| [[Kevin Corbin]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|}
+† - Incumbent not seeking re-election<br>
+‡ - Incumbent defeated in primary
+
+==Retiring incumbents==
+===Republicans===
+
+* [[North Carolina's 1st Senate district|District 1]]: [[Bobby Hanig]] (R) is retiring to run for [[2026 United States House of Representatives elections in North Carolina#District 1|North Carolina's 1st congressional district]].<ref>{{Cite web |last=Battaglia |first=Danielle |date=September 3, 2025 |title=Eastern NC senator forgoes reelection, launches competitive congressional race |url=https://www.newsobserver.com/news/politics-government/article311948026.html |url-access=subscription |access-date=November 6, 2025 |website=The News & Observer |quote=Sen. Bobby Hanig announces he will forgo his reelection campaign and instead set his sights on Congress.}}</ref>
+
+==Incumbents defeated in the primary election==
+===Republicans===
+* District 26: [[Phil Berger (politician)|Phil Berger]] lost renomination to [[Sam Page (North Carolina politician)|Sam Page]].
+* District 34: [[Chris Measmer]] lost renomination to [[Kevin Crutchfield]].
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Likely|R}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2025 North Carolina Forecasts |url=https://projects.statenavigate.com/25-26/states/nc/forecast.html#upper |access-date=2026-09-03 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Likely|R}}
+| August 27, 2026
+|}
+
+
+==Polling==
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- valign="bottom"
+!Poll source
+!Date(s)<br>administered
+!Sample<br>size{{efn|Key:<br />A – all adults<br />RV – registered voters<br />LV – likely voters<br />V – unclear|name="Key"}}
+!Margin<br>of error
+! style="width:100px;" |Republican
+! style="width:100px;" |Democratic
+!Other
+!Undecided
+|-
+|style="text-align: left;" |[[Catawba College]]/[[YouGov]]<ref>{{cite web |title=New Catawba College-YouGov Survey Finds Trump Approval Slips Further as Cooper Maintains Double-Digit Senate Lead in North Carolina |url=https://www.catawba.edu/news/all-news/2026/yougov-39/ |publisher=[[Catawba College]] |access-date=October 1, 2026 |date=September 30, 2026}}</ref>
+|September 4–15, 2026
+|881 (LV)
+|–
+|38%
+| {{party shading/Democratic}} |'''47%'''
+|1%{{Efn|"I would not vote in this race" with 1%; "I would vote for another candidate" with 0%}}
+|14%
+|-
+|style="text-align:left;"|[[Harper Polling]] (R)<ref>{{Cite web|url=https://bloximages.newyork1.vip.townnews.com/thecentersquare.com/content/tncms/assets/v3/editorial/8/85/885dfc5a-352d-4949-8a33-aad807ecee4c/6a05ccdfa3461.pdf.pdf|title=Survey of Likely 2026 General Election Voters|date=May 14, 2026|access-date=May 14, 2026}}</ref>
+|May 10–11, 2026
+|600 (LV)
+|±&#x20;4.0%
+|41%
+| {{party shading/Democratic}} |'''48%'''
+|–
+|11%
+|-
+|style="text-align:left;" rowspan="2|[[High Point University]]/[[YouGov]]<ref>{{Cite web|url=https://www.highpoint.edu/src/files/2023/08/HPU-Poll-120-Memo-1.pdf|title=High Point University Poll 120: Memo Release|website=[[High Point University]]|date=April 16, 2026|access-date=April 16, 2026}}</ref>
+|rowspan="2|March 26 – April 6, 2026
+|703 (LV)
+|±&nbsp;4.3%
+|44%
+|{{party shading/Democratic}}|'''48%'''
+|2%
+|7%
+|-
+|800 (RV)
+|±&nbsp;4.1%
+|42%
+|{{party shading/Democratic}}|'''46%'''
+|2%
+|10%
+|-
+| style="text-align:left;"|[[Harper Polling]] (R)<ref>{{Cite web|url=https://www.carolinajournal.com/polls/march-2026-roy-cooper-leads-michael-whatley-in-senate-race-by-nearly-8-points/|title=March 2026 — Roy Cooper leads Michael Whatley in Senate Race by nearly 8 points |first=David N.|last=Bass|website=Carolina Journal|date=September 18, 2025|access-date=March 26, 2026}}</ref>{{efn-ua|name=CJ|Poll sponsored by ''The Carolina Journal''}}
+|March 22–23, 2026
+|600 (LV)
+|±&nbsp;4.0%
+|43%
+|{{party shading/Democratic}} |'''45%'''
+|–
+|12%
+|-
+| style="text-align: left;" |[[Change Research]] (D)<ref>{{Cite web |date=2026-02-20|title=North Carolina Voters – February 2026|url=https://changeresearch.com/north-carolina-voters-february-2026/|access-date=2026-02-20|language=en-US}}</ref>
+|January 31 – February 4, 2026
+|1,069 (V)
+|±&nbsp;3.1%
+|42%
+| {{party shading/Democratic}} |'''45%'''
+|–
+|14%
+|-
+|[[Change Research]] (D)<ref>{{Cite web |date=2026-01-20|title=The January Carolina Forward Poll - Carolina Forward|url=https://carolinaforward.org/blog/the-january-carolina-forward-poll/|access-date=2026-01-20|language=en-US}}</ref>{{efn-ua|Poll sponsored by Carolina Forward|name=CFWD}}
+|January 5–7, 2026
+|1,105 (LV)
+|±&nbsp;3.5%
+|'''43%'''
+|'''43%'''
+|–
+|14%
+|}
+
+==Detailed results==
+<ref>{{cite web|url=https://s3.amazonaws.com/dl.ncsbe.gov/Elections/2026/Candidate%20Filing/2026_primary_candidate_list_by_contest_federal_and_state.pdf|title=2026 Primary Candidate List By Contest - Federal and State Only|publisher=North Carolina State Board of Elections|date=December 19, 2025|accessdate=December 22, 2025}}</ref>
+===Districts 1–25===
+====District 1====
+Incumbent Republican [[Bobby Hanig]] has represented the 1st district and its predecessors since 2022. Hanig is retiring to run for [[2026 United States House of Representatives elections in North Carolina#District_1|Congress]].
+{{Election box begin no change|title=North Carolina Senate 1st district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1867] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Jerry Tillett
+ | votes = 7,543
+ | percentage = 37.83%
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Jay Lane
+ | votes = 6,295
+ | percentage = 31.57%
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = David Forsythe
+ | votes = 3,159
+ | percentage = 15.84%
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Cole Johnson
+ | votes = 2,943
+ | percentage = 14.76%
+}}
+{{Election box total no change
+ | votes = 19,940
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 1st district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Jerry Tillett
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Melissa Zehner
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 2====
+Incumbent Republican [[Norman W. Sanderson|Norman Sanderson]] has represented the 2nd district and its predecessors since 2013.
+{{Election box begin no change|title=North Carolina Senate 2nd district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Norman W. Sanderson|Norman Sanderson]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Roy Surrett
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 3====
+Incumbent Republican [[Bob Brinson]] has represented the 3rd district and its predecessors since 2024.
+{{Election box begin no change|title=North Carolina Senate 3rd district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Bob Brinson]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Charles Dudley
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 4====
+Incumbent Republican [[Buck Newton]] has represented the 4th district since 2023.
+{{Election box begin no change|title=North Carolina Senate 4th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Buck Newton]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Jessica (Jess) Rivera
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 5====
+Incumbent Democrat [[Kandie Smith]] has represented the 5th district since 2023.
+{{Election box begin no change|title=North Carolina Senate 5th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1879] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Henry Hostetler
+ | votes = 5,377
+ | percentage = 83.29%
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Angelene Mitchell
+ | votes = 1,079
+ | percentage = 16.71%
+}}
+{{Election box total no change
+ | votes = 6,456
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 5th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Kandie Smith]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Henry Hostetler
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 6====
+Incumbent Republican [[Michael Lazzara]] has represented the 6th district since 2021.
+{{Election box begin no change|title=North Carolina Senate 6th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Michael Lazzara]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Andi Morrow
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 7====
+Incumbent Republican [[Michael V. Lee|Michael Lee]] has represented the 7th district and its predecessors since 2021.
+{{Election box begin no change|title=North Carolina Senate 7th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Michael V. Lee|Michael Lee]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Jessica Bichler
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 8====
+Incumbent Republican [[Bill Rabon]] has represented the 8th district since 2011.
+{{Election box begin no change|title=North Carolina Senate 8th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Bill Rabon]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Richard Combes
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Libertarian Party (United States)
+ | candidate = Tim White
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 9====
+Incumbent Republican [[W. Brent Jackson|Brent Jackson]] has represented the 9th district and its predecessors since 2011.
+{{Election box begin no change|title=North Carolina Senate 9th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1891] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[W. Brent Jackson|Brent Jackson]] (incumbent)
+ | votes = 15,793
+ | percentage = 79.51%
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = William Barbour
+ | votes = 4,070
+ | percentage = 20.49%
+}}
+{{Election box total no change
+ | votes = 19,863
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 9th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[W. Brent Jackson|Brent Jackson]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Helen Bronson
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 10====
+Incumbent Republican [[Benton Sawrey]] has represented the 10th district since 2023.
+{{Election box begin no change|title=North Carolina Senate 10th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1894] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Benton Sawrey]] (incumbent)
+ | votes = 14,903
+ | percentage = 84.85%
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Caitlin Marsh
+ | votes = 2,661
+ | percentage = 15.15%
+}}
+{{Election box total no change
+ | votes = 17,564
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 10th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Benton Sawrey]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Pat LeGrand
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Libertarian Party (United States)
+ | candidate = Kevin Terrett
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 11====
+Incumbent Republican [[Lisa Stone Barnes]] has represented the 11th district since 2021.
+{{Election box begin no change|title=North Carolina Senate 11th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Lisa Stone Barnes]] (incumbent)
+ | votes = 
+ | percentage =  
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[James Gailliard]]
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Libertarian Party (United States)
+ | candidate = Gavin Bell
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 12====
+Incumbent Republican [[Jim Burgin]] has represented the 12th district since 2019.
+{{Election box begin no change|title=North Carolina Senate 12th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1898] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Tanya White Anderson
+ | votes = 6,498
+ | percentage = 67.59%
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Jheri Hardaway
+ | votes = 3,116
+ | percentage = 32.41%
+}}
+{{Election box total no change
+ | votes = 9,614
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 12th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1898] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Jim Burgin]] (incumbent)
+ | votes = 7,933
+ | percentage = 76.19%
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Tim McNeill
+ | votes = 2,479
+ | percentage = 23.81%
+}}
+{{Election box total no change
+ | votes = 10,412
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 12th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Jim Burgin]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Tanya White Anderson
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 13====
+Incumbent Democrat [[Lisa Grafstein]] has represented the 13th district since 2023.
+{{Election box begin no change|title=North Carolina Senate 13th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Lisa Grafstein]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Robert van Brederode
+ | votes = 
+ | percentage =  
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 14====
+Incumbent Democrat and Minority Leader [[Dan Blue]] has represented the 14th district since 2009.
+{{Election box begin no change|title=North Carolina Senate 14th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Dan Blue]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Angela McCarty
+ | votes =  
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 15====
+Incumbent Democrat [[Jay Chaudhuri]] has represented the 15th district and its predecessors since 2016.
+{{Election box begin no change|title=North Carolina Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Jay Chaudhuri]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = David Bankert
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 16====
+Incumbent Democrat [[Gale Adcock]] has represented the 16th district since 2023. 
+{{Election box begin no change|title=North Carolina Senate 16th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Gale Adcock]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Philip Hensley
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Libertarian Party (United States) 
+| candidate = Jonathan Miller
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 17====
+Incumbent Democrat [[Sydney Batch]] has represented the 17th district since 2021.
+{{Election box begin no change|title=North Carolina Senate 17th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1915] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Shirley Johnson
+ | votes = 4,331
+ | percentage = 90.10%
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Sarah Al-Baghdadi
+ | votes = 476
+ | percentage = 9.90%
+}}
+{{Election box total no change
+ | votes = 4,807
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 17th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Sydney Batch]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Shirley Johnson
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Libertarian Party (United States) 
+| candidate = Patrick Bowersox
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 18====
+Incumbent Democrat [[Terence Everitt]] has represented the 18th district since 2025.
+{{Election box begin no change|title=North Carolina Senate 18th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1918] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Chris Stock
+ | votes = 7,636
+ | percentage = 60.56%
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Cheryl Caulfield
+ | votes = 4,972
+ | percentage = 39.44%
+}}
+{{Election box total no change
+ | votes = 12,608
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 18th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Haseeb Fatmi]] (incumbent)
+ | votes =   
+ | percentage =  
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Chris Stock
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Libertarian Party (United States) 
+ | candidate = Brad Hessel
+ | votes = 
+ | percentage =   
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 19====
+Incumbent Democrat [[Val Applewhite]] has represented the 19th district since 2023.
+{{Election box begin no change|title=North Carolina Senate 19th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Val Applewhite]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Venus de la Cruz
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 20====
+Incumbent Democrat [[Natalie Murdock]] has represented the 20th district since 2020.
+{{Election box begin no change|title=North Carolina Senate 20th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Natalie Murdock]] (incumbent)
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+
+====District 21====
+Incumbent Republican [[Tom McInnis (North Carolina politician)|Tom McInnis]] has represented the 21st district and its predecessors since 2015.
+{{Election box begin no change|title=North Carolina Senate 21st district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1927] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Tom McInnis (North Carolina politician)|Tom McInnis]] (incumbent)
+ | votes = 11,564
+ | percentage = 73.29%
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Ray Daly
+ | votes = 4,214
+ | percentage = 26.71%
+}}
+{{Election box total no change
+ | votes = 15,778
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 21st district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Tom McInnis (North Carolina politician)|Tom McInnis]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Paul Taylor
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 22====
+Incumbent Democrat [[Sophia Chitlik]] has represented the 22nd district since 2025.
+{{Election box begin no change|title=North Carolina Senate 22nd district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1928] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Sophia Chitlik]] (incumbent)
+ | votes = 22,739
+ | percentage = 65.52%
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[DeDreana Freeman]]
+ | votes = 11,968
+ | percentage = 34.48%
+}}
+{{Election box total no change
+ | votes = 34,707
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 22nd district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Sophia Chitlik]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States) 
+| candidate = Lakeshia Alston
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 23====
+Incumbent Democrat [[Jonah Garson]] has represented the 23rd district since being appointed to the seat in April 2026 to succeed [[Graig R. Meyer|Graig Meyer]], who resigned to become executive director of the North Carolina Justice Center.<ref name="Garson Appointed">{{cite web|url=https://indyweek.com/news/jonah-garson-will-succeed-graig-meyer-in-the-n-c-senate/|title=Jonah Garson Will Succeed Graig Meyer in the N.C. Senate|date=April 6, 2026|access-date=April 6, 2026|website=[[INDY Week]]|first=Chase|last=Pellegrini de Paur}}</ref>
+{{Election box begin no change|title=North Carolina Senate 23rd district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Jonah Garson]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Laura Pichardo
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 24====
+Incumbent Republican [[Danny Britt]] has represented the 24th district and its predecessors since 2017.
+{{Election box begin no change|title=North Carolina Senate 24th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Danny Britt]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Catina Hamm
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 25====
+Incumbent Republican [[Amy Galey]] has represented the 25th district and its predecessors since 2021.
+{{Election box begin no change|title=North Carolina Senate 25th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Amy Galey]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Southey Blanton
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+===Districts 26–50===
+====District 26====
+{{Main|2026 North Carolina Senate District 26 Republican primary election}}
+
+Incumbent Republican President pro tempore [[Phil Berger (politician)|Phil Berger]] has represented the 26th district and its predecessors since 2001. Rockingham County Sheriff [[Sam Page (North Carolina politician)|Sam Page]] defeated Senator Berger.
+
+Berger conceded the election on March 24, 2026 after the race went into a recount.<ref>[https://www.wunc.org/elections/2026-03-24/berger-concedes-to-page-after-partial-recount-doesnt-net-any-votes] Wagner, Adam. (March 24, 2026) "Berger concedes to Page after partial recount doesn't net any votes." ''WUNC News.'' Retrieved March 25, 2025.  </ref>
+{{Election box begin no change|title=North Carolina Senate 26th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1942] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Sam Page (North Carolina politician)|Sam Page]]
+ | votes = 13,135
+ | percentage = 50.04%
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Phil Berger (politician)|Phil Berger]] (incumbent)
+ | votes = 13,112
+ | percentage = 49.96%
+}}
+{{Election box total no change
+ | votes = 26,247
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 26th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Sam Page (North Carolina politician)|Sam Page]]
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Steve Luking
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 27====
+Incumbent Democrat [[Michael Garrett (politician)|Michael Garrett]] has represented the 27th district since 2019.
+{{Election box begin no change|title=North Carolina Senate 27th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Michael Garrett (politician)|Michael Garrett]] (incumbent)
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+
+====District 28====
+Incumbent Democrat [[Gladys A. Robinson|Gladys Robinson]] has represented the 28th district since 2011.
+{{Election box begin no change|title=North Carolina Senate 28th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Gladys A. Robinson|Gladys Robinson]] (incumbent)
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+
+====District 29====
+Incumbent Republican [[Dave Craven]] has represented the 29th district and its predecessors since 2020. 
+{{Election box begin no change|title=North Carolina Senate 29th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Dave Craven]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Bob Morrison
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 30====
+Incumbent Republican [[Steve Jarvis]] has represented the 30th district and its predecessors since 2021.
+{{Election box begin no change|title=North Carolina Senate 30th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1954] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Steve Jarvis]] (incumbent)
+ | votes = 15,407
+ | percentage = 75.54%
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Eddie Gallimore]]
+ | votes = 4,989
+ | percentage = 24.46%
+}}
+{{Election box total no change
+ | votes = 20,396
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 30th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Steve Jarvis]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Pamela McAfee
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 31====
+Incumbent Republican [[Dana Caudill Jones]] has represented the 31st district since 2024.
+{{Election box begin no change|title=North Carolina Senate 31st district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Dana Caudill Jones]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Andy Bowline
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 32====
+Incumbent Democrat [[Paul A. Lowe Jr.|Paul Lowe Jr.]] has represented the 32nd district since 2015.
+{{Election box begin no change|title=North Carolina Senate 32nd district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1958] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Paul A. Lowe Jr.|Paul Lowe Jr.]] (incumbent)
+ | votes = 11,876
+ | percentage = 59.07%
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Gardenia Henley
+ | votes = 8,228
+ | percentage = 40.93%
+}}
+{{Election box total no change
+ | votes = 20,104
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 32nd district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Paul A. Lowe Jr.|Paul Lowe Jr.]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Peter Antinozzi
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 33====
+Incumbent Republican [[Carl Ford (politician)|Carl Ford]] has represented the 33rd district since 2019.
+{{Election box begin no change|title=North Carolina Senate 33rd district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Carl Ford (politician)|Carl Ford]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Gary Weart
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 34====
+Incumbent Republican [[Chris Measmer]] has represented the 34th district since his appointment in 2025.
+{{Election box begin no change|title=North Carolina Senate 34th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1966] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Kevin Crutchfield]]
+ | votes = 7,498
+ | percentage = 53.67%
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Chris Measmer]] (incumbent)
+ | votes = 6,473
+ | percentage = 46.33%
+}}
+{{Election box total no change
+ | votes = 13,971
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 34th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Kevin Crutchfield]]
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = April Cook
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 35====
+Incumbent Republican [[Todd Johnson (politician)|Todd Johnson]] has represented the 35th district since 2019.
+{{Election box begin no change|title=North Carolina Senate 35th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Todd Johnson (politician)|Todd Johnson]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Christine Winward
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 36====
+Incumbent Republican [[Eddie Settle]] has represented the 36th district since 2023.
+{{Election box begin no change|title=North Carolina Senate 36th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Eddie Settle]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Trevor Cole Hardwick
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 37====
+Incumbent Republican [[Vickie Sawyer]] has represented the 37th district and its predecessors since 2019.
+{{Election box begin no change|title=North Carolina Senate 37th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCS&contest=1973] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Raygan Angel
+ | votes = 5,632
+ | percentage = 62.47%
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Precinda Bjorgen
+ | votes = 3,384
+ | percentage = 37.53%
+}}
+{{Election box total no change
+ | votes = 9,016
+ | percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina Senate 37th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Vickie Sawyer]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Raygan Angel
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 38====
+Incumbent Democrat [[Mujtaba A. Mohammed|Mujtaba Mohammed]] has represented the 38th district since 2019.
+{{Election box begin no change|title=North Carolina Senate 38th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Mujtaba A. Mohammed|Mujtaba Mohammed]] (incumbent)
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+
+====District 39====
+Incumbent Democrat [[DeAndrea Salvador]] has represented the 39th district since 2021.
+{{Election box begin no change|title=North Carolina Senate 39th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[DeAndrea Salvador]] (incumbent)
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+
+====District 40====
+Incumbent Democrat [[Joyce Waddell]] has represented the 40th district since 2015.
+{{Election box begin no change|title=North Carolina Senate 40th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Joyce Waddell]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Bobbie Shields
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 41====
+Incumbent Democrat [[Caleb Theodros]] has represented the 41st district since 2025. 
+{{Election box begin no change|title=North Carolina Senate 41st district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Caleb Theodros]] (incumbent)
+ | votes =  
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Kevin Gray
+ | votes = 
+ | percentage =  
+}}
+{{Election box total no change
+ | votes =  
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 42====
+Incumbent Democrat [[Woodson Bradley]] has represented the 42nd district since 2025. 
+{{Election box begin no change|title=North Carolina Senate 42nd district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Woodson Bradley]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = Stacie McGinn
+ | votes = 
+ | percentage =  
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 43====
+Incumbent Republican [[Brad Overcash]] has represented the 43rd district since 2023.
+{{Election box begin no change|title=North Carolina Senate 43rd district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Brad Overcash]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Steve Rutherford
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 44====
+Incumbent Republican [[W. Ted Alexander|Ted Alexander]] has represented the 44th district since 2019.
+{{Election box begin no change|title=North Carolina Senate 44th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[W. Ted Alexander|Ted Alexander]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Rod Powell
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 45====
+Incumbent Republican [[Mark Hollo]] has represented the 45th district since 2025.
+{{Election box begin no change|title=North Carolina Senate 45th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Mark Hollo]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Greg Cranford
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 46====
+Incumbent Republican [[Warren Daniel]] has represented the 46th district and its predecessors since 2011.
+{{Election box begin no change|title=North Carolina Senate 46th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Warren Daniel]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Kyle Whisnant
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 47====
+Incumbent Republican [[Ralph Hise]] has represented the 47th district since 2011.
+{{Election box begin no change|title=North Carolina Senate 47th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Ralph Hise]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Frank Patton Hughes III
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 48====
+Incumbent Republican [[Tim Moffitt]] has represented the 48th district since 2023.
+{{Election box begin no change|title=North Carolina Senate 48th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Tim Moffitt]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Doyle Brown Jr.
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 49====
+Incumbent Democrat [[Julie Mayfield]] has represented the 49th district since 2021.
+{{Election box begin no change|title=North Carolina Senate 49th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = [[Julie Mayfield]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = CJ Domingo
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+====District 50====
+Incumbent Republican [[Kevin Corbin]] has represented the 50th district since 2021.
+{{Election box begin no change|title=North Carolina Senate 50th district general election, 2026
+}}
+{{Election box candidate with party link no change
+ | party = Republican Party (United States)
+ | candidate = [[Kevin Corbin]] (incumbent)
+ | votes = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party = Democratic Party (United States)
+ | candidate = Tom Downing
+ | votes = 
+ | percentage = 
+}}
+{{Election box total no change
+ | votes = 
+ | percentage = 100%
+}}
+{{Election box end}}
+
+==See also==
+* [[2026 North Carolina elections]]
+* [[2026 North Carolina House of Representatives election]]
+* [[List of North Carolina state legislatures]]
+
+==Notes==
+{{notelist}}
+{{notelist-ua}}
+
+==References==
+{{Reflist}}
+	
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 1st district candidates'''
+*[https://tillettforsenate.com/ Jerry R. Tillett (R)]
+*[https://www.melissazehnerforsenate.com/ Melissa Zehner (D)]
+'''Official campaign websites for 2nd district candidates'''
+*[https://normansanderson.com/ Norman Sanderson (R)]
+*[https://www.roysurrettforncsenate.com/ Roy Surrett (D)]
+'''Official campaign websites for 3rd district candidates'''
+*[https://www.votebobbrinson.com/ Bob Brinson (R)]
+*[https://www.charlesdudley4nc.com/ Charles Dudley (D)]
+'''Official campaign websites for 4th district candidates'''
+*[https://www.ibackbuck.com/ Buck Newton (R)]
+*[https://www.jessfornc.com/ Jess Rivera (D)]
+'''Official campaign websites for 5th district candidates'''
+*[https://henryhostetler.com/ Henry Hostetler (R)]
+*[https://kandiesmith.com/ Kandie Smith (D)]
+'''Official campaign websites for 6th district candidates'''
+*[https://www.lazzaranc.com/ Michael Lazzara (R)]
+'''Official campaign websites for 7th district candidates'''
+*[https://www.jessicabichler.com/ Jessica Bichler (D)]
+*[https://www.leefornc.com/ Michael Lee (R)]
+'''Official campaign websites for 8th district candidates'''
+*[https://www.rickcombesncsenate8.org/ Richard Combes (D)]
+'''Official campaign websites for 9th district candidates'''
+*[https://brentjacksonforsenate.com/ Brent Jackson (R)]
+'''Official campaign websites for 10th district candidates'''
+*[https://www.legrand4ncsenate.com/ Pat LeGrand (D)]
+*[https://bentonsawrey.com/ Benton Sawrey (R)]
+*[https://electkevinterrett.org/ Kevin Terrett (L)]
+'''Official campaign websites for 11th district candidates'''
+*[https://lisabarnesfornc.com/ Lisa Barnes (R)]
+*[https://jamesgailliard.com/ James Gailliard (D)]
+'''Official campaign websites for 12th district candidates'''
+*[https://www.jimburgin.org/ Jim Burgin (R)]
+*[https://ncdemocrats.wixsite.com/tanyawhiteanderson/ Tanya White Anderson (D)]
+'''Official campaign websites for 13th district candidates'''
+*[https://www.lisagrafstein.com/ Lisa Grafstein (D)]
+*[https://robert-for-nc.com/ Robert van Brederode (R)]
+'''Official campaign websites for 14th district candidates'''
+*[https://danblueforsenate.org/ Dan Blue (D)]
+'''Official campaign websites for 15th district candidates'''
+*[https://bank4ncsen.com/ David Bankert (R)]
+*[https://jayfornc.com/ Jay Chaudhuri (D)]
+'''Official campaign websites for 16th district candidates'''
+*[https://www.galeadcock.com/ Gale Adcock (D)]
+*[https://www.electhensley.com/ Philip Hensley (R)]
+*[https://miller4ncsenate.org/ Jonathan Miller (L)]
+'''Official campaign websites for 17th district candidates'''
+*[https://www.sydneybatch.com/ Sydney Batch (D)]
+*[https://bowersoxforfreedom.org/ Patrick Bowersox (L)]
+*[https://www.shirleyjohnson4nc.com/ Shirley Johnson (R)]
+'''Official campaign websites for 18th district candidates'''
+*[https://www.electhaseeb.com/ Haseeb Fatmi (D)]
+*[https://electbradhessel.org/ Brad Hessel (L)]
+*[https://www.stockfornc.com/ Chris Stock (R)]
+'''Official campaign websites for 19th district candidates'''
+*[https://www.valapplewhitencsenate.com/ Val Applewhite (D)]
+*[https://votevenus.com/ Venus de la Cruz (R)]
+'''Official campaign websites for 20th district candidates'''
+*[https://natalie-murdock.com/ Natalie Murdock (D)]
+'''Official campaign websites for 21st district candidates'''
+*[https://www.mcinnisfornc.com/ Tom McInnis (R)]
+*[https://www.paulforncsenate21.com/ Paul Taylor (D)]
+'''Official campaign websites for 22nd district candidates'''
+*[https://www.lakeshiamalstonsenate.net/ LaKeshia Alston (R)]
+*[https://sophiafornc.com/ Sophia Chitlik (D)]
+'''Official campaign websites for 23rd district candidates'''
+*[https://www.jonahgarson.com/ Jonah Garson (D)]
+*[https://pichardonc.com/ Laura Pichardo (R)]
+'''Official campaign websites for 24th district candidates'''
+*[https://voteforcatina.com/ Catina Hamm (D)]
+'''Official campaign websites for 25th district candidates'''
+*[https://southey4senate.com/ Southey Blanton (D)]
+*[https://amygaley.com/ Amy Galey (R)]
+'''Official campaign websites for 26th district candidates'''
+*[https://www.steveluking4nc.org/ Steve Luking (D)]
+*[https://www.sampagenc.com/ Sam Page (R)]
+'''Official campaign websites for 27th district candidates'''
+*[https://garrettfornc.com/ Michael Garrett (D)]
+'''Official campaign websites for 28th district candidates'''
+*[https://www.gladysarobinson.com/ Gladys Robinson (D)]
+'''Official campaign websites for 29th district candidates'''
+*[https://cravenfornc.com/ Dave Craven (R)]
+'''Official campaign websites for 30th district candidates'''
+*[https://www.electjarvis.com/ Steven Jarvis (R)]
+'''Official campaign websites for 31st district candidates'''
+*[https://andycantwin.com/ Andy Bowline (D)]
+*[https://www.danacaudilljones.com/ Dana Caudill Jones (R)]
+'''Official campaign websites for 32nd district candidates'''
+*[http://www.peterforsenate.com/ Peter Antinozzi (R)]
+*[https://www.paullowefornc.com/ Paul Lowe (D)]
+'''Official campaign websites for 33rd district candidates'''
+*[https://www.votecarlford.com/ Carl Ford (R)]
+*[https://garyweart4nc.com/ Gary Weart (D)]
+'''Official campaign websites for 34th district candidates'''
+*[https://www.aprilcook.com/ April Cook (D)]
+*[https://www.votekevincrutchfield.com/ Kevin Crutchfield (R)]
+'''Official campaign websites for 35th district candidates'''
+*[https://votetoddjohnson.com/ Todd Johnson (R)]
+'''Official campaign websites for 36th district candidates'''
+*[https://www.eddiesettle.com/ Eddie Settle (R)]
+'''Official campaign websites for 37th district candidates'''
+*[https://www.rayganfornc.com/ Raygan Angel (D)]
+*[https://www.sawyernc.com/ Vickie Sawyer (R)]
+'''Official campaign websites for 38th district candidates'''
+*[https://mohammednc.com/ Mujtaba Mohammed (D)]
+'''Official campaign websites for 39th district candidates'''
+*[https://salvadorfornc.com/ DeAndrea Salvador (D)]
+'''Official campaign websites for 40th district candidates'''
+*[https://votebobbieshields.com/ Bobbie Shields (R)]
+'''Official campaign websites for 41st district candidates'''
+*[https://kevingray.carrd.co/ Kevin Gray (R)]
+*[https://calebnc.com/ Caleb Theodros (D)]
+'''Official campaign websites for 42nd district candidates'''
+*[https://www.woodsonbradley.com/ Woodson Bradley (D)]
+*[https://www.staciemcginnfornc.com/ Stacie McGinn (R)]
+'''Official campaign websites for 43rd district candidates'''
+*[https://bradovercash.com/ Brad Overcash (R)]
+*[https://www.steve4ncsenate.com/ Steve Rutherford (D)]
+'''Official campaign websites for 44th district candidates'''
+*[https://tedforsenate.com/ Ted Alexander (R)]
+*[https://movingncforwardwithrodpowell.com/ Rod Powell (D)]
+'''Official campaign websites for 46th district candidates'''
+*[https://www.danielforsenate.com/ Warren Daniel (D)]
+'''Official campaign websites for 47th district candidates'''
+*[https://ralphhise.com/ Ralph Hise (R)]
+*[https://www.electhughes.com/ Frank Patton Hughes III (D)]
+'''Official campaign websites for 48th district candidates'''
+*[https://www.brownforncsenate.com/ Doyle Brown Jr. (D)]
+*[https://www.timmoffitt.com/ Timothy Moffitt (R)]
+'''Official campaign websites for 49th district candidates'''
+*[https://www.cj4avl.com/ CJ Domingo (R)]
+*[https://mayfieldforncsenate.com/ Julie Mayfield (D)]
+'''Official campaign websites for 50th district candidates'''
+*[https://kevincorbin.com/ Kevin Corbin (R)]
+*[https://tomdowning4nc.com/ Tom Downing (D)]
+
+{{div col end}}
+
+{{2026 United States elections}}
+
+[[Category:2026 North Carolina elections]]
+[[Category:2026 state legislature elections in the United States|North Carolina Senate]]
+[[Category:North Carolina Senate elections]]
+[[Category:Long stubs with short prose]]
+
+{{North Carolina-election-stub}}

@@ -1,0 +1,247 @@
+<!-- title: 2026 Nevada Senate election -->
+{{Short description|none}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Nevada Senate election
+| country = Nevada
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Nevada Senate election
+| previous_year = 2024
+| next_election = 2028 Nevada Senate election
+| next_year = 2028
+| seats_for_election = 11 of the 21 seats in the [[Nevada Senate]]
+| majority_seats = 11
+| election_date = November 3, 2026
+| 1blank = Seats up
+| 2blank = Races won
+| image1 = 
+| leader1 = [[Nicole Cannizzaro]]
+| party1 = [[Nevada Democratic Party|Democratic]]
+| colour1 = 3333ff
+| leaders_seat1 = 6th
+| leader_since1 = March 5, 2019
+| last_election1 = '''13'''
+| seats_needed1 = {{steady}}
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| 1data1 = '''13'''
+| 2data1 = 
+| image2 = 
+| leader2 = [[Robin Titus]]
+| party2 = [[Nevada Republican Party|Republican]]
+| colour2 = ff3333
+| leader_since2 = January 17, 2024
+| leaders_seat2 = 17th
+| last_election2 = 8
+| seats_needed2 = {{increase}} 3
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| 1data2 = 8
+| 2data2 = 
+| title = Senate Majority Leader
+| before_election = [[Nicole Cannizzaro]]
+| before_party = [[Nevada Democratic Party|Democratic]]
+| after_party = 
+| seats_before1 = '''13'''
+| seats_before2 = 8
+}}
+{{ElectionsNV}}
+The '''2026 Nevada Senate election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> It will be held with the [[2026 Nevada Assembly election]].<ref>{{Cite web |date=2025-06-27 |title=How different will Nevada's elections look in 2026? |url=https://thenevadaindependent.com/article/how-different-will-nevadas-elections-look-in-2026 |access-date=2025-08-10 |website=The Nevada Independent |language=en}}</ref> Voters will elect members of the [[Nevada Senate]] in 11 of the [[U.S. state]] of [[Nevada]]'s 21 legislative districts to serve a four-year term.<ref>{{Cite web |title=Nevada State Senate elections, 2026 |url=https://ballotpedia.org/Nevada_State_Senate_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Likely|D}}
+| January 22, 2026
+|}
+
+==District 2==
+=== Democratic Primary ===
+=== Candidates ===
+=== Declared ===
+*[[Edgar Flores (politician)|Edgar Flores]], incumbent senator (2022-Present)<ref name=":1">{{Cite web |url=https://www.nvsos.gov/SOSCandidateServices/AnonymousAccess/CEFDSearchUU/CertCandList.aspx |access-date=2026-09-29 |website=www.nvsos.gov}}</ref>
+*Isaac Barron<ref name=":1" />
+=== Results ===
+{{Election table|title=Democratic Primary Results- Nevada Senate District 2<ref name=":2">{{Cite web |url=https://silverstateelection.nv.gov/NVSenate/ |access-date=2026-09-29 |website=silverstateelection.nv.gov|title=Nevada State Senate}}</ref>}}
+|-
+! colspan="2" style="text-align:left;" | Party
+!Candidate 
+!Votes
+! %
+|-
+| style="background-color:#3333ff;" |
+| style="text-align:left;" | '''Democratic'''
+| style="text-align:left;" | '''Edgar Flores (incumbent)'''
+| '''2,985'''
+| '''54.46'''
+|-
+| style="background-color:#3333ff;" |
+| style="text-align:left;" | Democratic
+| style="text-align:left;" | Isaac Barron
+| 2,496
+| 45.54
+|-
+! colspan="2" style="text-align:left;" | Total
+! 
+! 5,481
+! style="text-align:center;" colspan="2"| 100
+|}
+
+=== General Election ===
+There are not any challengers to Senator Flores in the general election.<ref name=":3">{{Cite web |title=2026 General Election Statewide Certified List of Candidates |url=https://www.nvsos.gov/home/showpublisheddocument/20105/639232733439300000 |access-date=2026-09-30 |website=www.nvsos.gov}}</ref>
+ 
+
+
+==District 8==
+=== Republican Primary ===
+=== Candidates ===
+=== Declared ===
+*Laz Chavez<ref name=":1" />
+*George E. Harris<ref name=":1" />
+
+=== Results ===
+{{Election table|title=Republican Primary Results- Nevada Senate District 8<ref name=":2" />}}
+|-
+! colspan="2" style="text-align:left;" | Party
+!Candidate 
+!Votes
+! %
+|-
+| style="background-color:#ff3333;" |
+| style="text-align:left;" | '''Republican'''
+| style="text-align:left;" | '''George E. Harris'''
+| '''4,340'''
+| '''58.91'''
+|-
+| style="background-color:#ff3333;" |
+| style="text-align:left;" | Republican
+| style="text-align:left;" | Katrin "Mrs. Fix It" Ivanoff
+| 3,027
+| 41.099
+|-
+! colspan="2" style="text-align:left;" | Total
+! 
+! 7,367
+! style="text-align:center;" colspan="2"| 100
+|}
+
+=== General Election ===
+Incumbent [[Marilyn Dondero Loop]] is being challenged by Republican George E. Harris and Steven S. "Mr. Fix It" Cohen, who is not affiliated with any political party.<ref name=":3" />
+  
+==District 9==
+=== General Election ===
+Incumbent Democratic state senator [[Melanie Scheible]] is being challenged by Republican Maria Thompson.<ref name=":3" />
+
+==District 10==
+=== General Election ===
+Democratic state senator [[Fabian Doñate|Fabian Donate]] is running unopposed.<ref name=":3" /> 
+
+==District 12==
+=== General Election ===
+Incumbent Democratic state senator [[Julie Pazina]] is being challenged by Republican Rafael Arroyo-Montalvo.<ref name=":3" />
+
+==District 13==
+=== General Election ===
+Incumbent Democratic state senator [[Skip Daly]] is being challenged by both Republican Matthew Buehler and Charlene Young, a member of the [[American Independent Party]].<ref name=":3" />
+
+==District 14==
+=== General Election ===
+Incumbent Republican state senator [[Ira Hansen]] is running unopposed.<ref name=":3" /> 
+
+==District 16==
+=== Republican Primary ===
+=== Candidates ===
+=== Declared ===
+*[[Lisa Krasner]], incumbent senator (2022-Present)<ref name=":1" />
+*Monica Jaye Stabbert<ref name=":1" />
+
+=== Results ===
+{{Election table|title=Republican Primary Results- Nevada Senate District 8<ref name=":2" />}}
+|-
+! colspan="2" style="text-align:left;" | Party
+!Candidate 
+!Votes
+! %
+|-
+| style="background-color:#ff3333;" |
+| style="text-align:left;" | '''Republican'''
+| style="text-align:left;" | '''Lisa Krasner (incumbent)'''
+| '''13,388'''
+| '''69.76'''
+|-
+| style="background-color:#ff3333;" |
+| style="text-align:left;" | Republican
+| style="text-align:left;" | Monica Jaye Stabbert
+| 5,804
+| 30.24
+|-
+! colspan="2" style="text-align:left;" | Total
+! 
+! 19,192
+! style="text-align:center;" colspan="2"| 100
+|}
+
+=== General Election ===
+Lisa Krasner is being challenged by Democrat Chrystal Roll.<ref name=":3" />
+
+==District 17==
+Incumbent Republican state senator [[Robin L. Titus|Robin Titus]] is being challenged by Democrat Lynne Ballatore.<ref name=":3" />
+
+==District 20==
+Incumbent Republican state senator, [[Jeff Stone (California and Nevada politician)|Jeff Stone]], will not appear on the ballot. Republican [[Danielle Gallant]] and Democrat Calvin Sandoval are competing for the seat.<ref name=":3" /> 
+
+==District 21==
+=== Democratic Primary ===
+=== Candidates ===
+=== Declared ===
+*[[James Ohrenschall]], incumbent senator (2018-Present)<ref name=":1" />
+*Junior Romero<ref name=":1" />
+
+=== Results ===
+{{Election table|title=Democratic Primary Results- Nevada Senate District 21<ref name=":2" />}}
+|-
+! colspan="2" style="text-align:left;" | Party
+!Candidate 
+!Votes
+! %
+|-
+| style="background-color:#3333ff;" |
+| style="text-align:left;" | '''Democratic'''
+| style="text-align:left;" | '''James Ohrenschall (incumbent)'''
+| '''3,641'''
+| '''52.95'''
+|-
+| style="background-color:#3333ff;" |
+| style="text-align:left;" | Democratic
+| style="text-align:left;" | Junior Romero
+| 3,235
+| 47.05
+|-
+! colspan="2" style="text-align:left;" | Total
+! 
+! 6,876
+! style="text-align:center;" colspan="2"| 100
+|}
+
+=== General Election ===
+Incumbent Democratic state senator James Ohrenschall is being challenged by Republican Al Rojas.<ref name=":3" />
+
+== References ==
+{{Reflist}}
+{{2026 United States elections}}
+{{Nevada elections}}
+
+[[Category:2026 Nevada elections]]
+[[Category:2026 state legislature elections in the United States|Nevada Assembly]]
+[[Category:Nevada Senate elections]]
+
+{{Nevada-election-stub}}

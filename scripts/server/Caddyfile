@@ -1,0 +1,26 @@
+# The web server in front of The Election Terminal. Only Cloudflare can reach it (Windows firewall rule "Web-HTTPS-Cloudflare").
+{
+	admin off
+	auto_https off
+	storage file_system C:/Caddy/data
+	servers {
+		protocols h1 h2
+	}
+	log {
+		output file C:/Caddy/logs/caddy.log {
+			roll_size 10MiB
+			roll_keep 5
+		}
+	}
+}
+
+https://www.theelectionterminal.com {
+	tls C:/Caddy/certs/origin.pem C:/Caddy/certs/origin.key
+	redir https://theelectionterminal.com{uri} permanent
+}
+
+https://theelectionterminal.com {
+	tls C:/Caddy/certs/origin.pem C:/Caddy/certs/origin.key
+	encode zstd gzip
+	reverse_proxy 127.0.0.1:8000
+}

@@ -1,0 +1,103 @@
+{
+ "_comment": "Brazil 2026 presidential roster keyed by TSE sqcand (the stable candidate id). Display names/English party/running-mate strings were taken from the first-round file this app already published; ballot numbers and abbreviations from TSE's own unified file. Extend only from TSE data.",
+ "election": "ele2026",
+ "office": "1",
+ "candidates": {
+  "280002551544": {
+   "name": "Flávio Bolsonaro",
+   "party": "Liberal Party",
+   "runningMate": "Alfredo Gaspar",
+   "ballotNumber": "22",
+   "ballotName": "FLAVIO BOLSONARO",
+   "partyAbbrev": "PL"
+  },
+  "280002551932": {
+   "name": "Ronaldo Caiado",
+   "party": "Social Democratic Party",
+   "runningMate": "Gilberto Kassab",
+   "ballotNumber": "55",
+   "ballotName": "RONALDO CAIADO",
+   "partyAbbrev": "PSD"
+  },
+  "280002542548": {
+   "name": "Luiz Inácio Lula da Silva",
+   "party": "Workers' Party",
+   "runningMate": "Geraldo Alckmin (PSB)",
+   "ballotNumber": "13",
+   "ballotName": "LULA",
+   "partyAbbrev": "PT"
+  },
+  "280002552484": {
+   "name": "Clariana Barão",
+   "party": "Christian Democracy",
+   "runningMate": "Fabiana Torquato",
+   "ballotNumber": "27",
+   "ballotName": "CLARIANA BARAO",
+   "partyAbbrev": "DC"
+  },
+  "280002551975": {
+   "name": "Edmilson Costa",
+   "party": "Brazilian Communist Party",
+   "runningMate": "Cleusa Santos",
+   "ballotNumber": "21",
+   "ballotName": "EDMILSON COSTA",
+   "partyAbbrev": "PCB"
+  },
+  "280002541457": {
+   "name": "Hertz Dias",
+   "party": "United Socialist Workers' Party",
+   "runningMate": "Vanessa Portugal",
+   "ballotNumber": "16",
+   "ballotName": "HERTZ DIAS",
+   "partyAbbrev": "PSTU"
+  },
+  "280002551547": {
+   "name": "Augusto Cury",
+   "party": "Avante",
+   "runningMate": "Júlio Delgado",
+   "ballotNumber": "70",
+   "ballotName": "ESCRITOR AUGUSTO CURY",
+   "partyAbbrev": "AVANTE"
+  },
+  "280002539826": {
+   "name": "Romeu Zema",
+   "party": "New Party",
+   "runningMate": "Eduardo Girão",
+   "ballotNumber": "30",
+   "ballotName": "ZEMA",
+   "partyAbbrev": "NOVO"
+  },
+  "280002548139": {
+   "name": "Wilson Grassi",
+   "party": "Democrata",
+   "runningMate": "Suêd Haidar",
+   "ballotNumber": "35",
+   "ballotName": "VETERINÁRIO WILSON GRASSI",
+   "partyAbbrev": "DEMOCRATA"
+  },
+  "280002540694": {
+   "name": "Renan Santos",
+   "party": "Mission Party",
+   "runningMate": "Aroldo Medina",
+   "ballotNumber": "14",
+   "ballotName": "RENAN SANTOS",
+   "partyAbbrev": "MISSÃO"
+  },
+  "280002552487": {
+   "name": "Rui Costa Pimenta",
+   "party": "Workers' Cause Party",
+   "runningMate": "Antônio Carlos",
+   "ballotNumber": "29",
+   "ballotName": "RUI COSTA PIMENTA",
+   "partyAbbrev": "PCO"
+  },
+  "280002538811": {
+   "name": "Samara Martins",
+   "party": "Popular Unity",
+   "runningMate": "Raquel Brício",
+   "ballotNumber": "80",
+   "ballotName": "SAMARA",
+   "partyAbbrev": "UP"
+  }
+ }
+}

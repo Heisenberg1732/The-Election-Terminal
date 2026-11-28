@@ -2,7 +2,7 @@
 zero votes counted yet (see app/api/routes_map.py's _ballot_preview).
 
 A fundamentally different kind of number from the live-data extrapolation
-in routes_map.py's _expected_votes_left: this is a real, sourced historical
+in routes_map.py's _precinct_ratio_votes_left: this is a real, sourced historical
 *baseline*, not derived from any vote actually cast in the race being
 shown. Never fabricated — every input is a real, cited row (HistoricalTurnout,
 HistoricalCountyResult, RegisteredVotersByParty); a state/race with no
@@ -17,6 +17,8 @@ from __future__ import annotations
 from sqlalchemy.orm import Session
 
 from app.models.election import (
+    AlaskaHouseDistrict,
+    District,
     ElectionType,
     HistoricalCountyResult,
     HistoricalOfficeType,
@@ -26,6 +28,7 @@ from app.models.election import (
     Race,
     RegisteredVotersByParty,
     StatePrimaryType,
+    STATE_LEGISLATIVE_OFFICE_TYPES,
 )
 
 # The only two OfficeTypes HistoricalCountyResult's Senate/Governor rows can
@@ -118,31 +121,136 @@ def project_expected_turnout(
     return historical_votes
 
 
-def project_expected_turnout_for_race(db: Session, race: Race, year: int = 2022) -> int | None:
-    """Orchestrator: does the real DB fetches, then calls the pure function above."""
-    state_fips = race.office.state_fips
+def _house_district_count(db: Session, state_fips: str) -> int | None:
+    """Real congressional-district count for a state, from District (loaded
+    from the 119th Congress's own real Census cartographic boundaries --
+    see that model's docstring). None only if this state's districts
+    haven't been loaded yet, so the caller leaves a statewide figure
+    unscaled rather than guessing a divisor."""
+    n = db.query(District).filter(District.state_fips == state_fips).count()
+    return n if n > 0 else None
 
+
+def _state_house_district_count(db: Session) -> int | None:
+    """Real count of Alaska's own 40 State House Districts (see
+    AlaskaHouseDistrict's own docstring) -- the same real "divide the
+    state's historical total by its real district count" approximation
+    _house_district_count backs for HOUSE/HOUSE_SPECIAL, applied to
+    OfficeType.STATE_HOUSE races instead. Not state_fips-scoped (unlike
+    _house_district_count) since this app only has STATE_HOUSE races for
+    Alaska at all right now -- see is_district_race below."""
+    n = db.query(AlaskaHouseDistrict).count()
+    return n if n > 0 else None
+
+
+# Only real MIDTERM years are ever tried as a fallback when the preferred
+# year has no data for this state/office/party. A presidential year's
+# turnout is structurally, substantially higher than a midterm's -- real,
+# confirmed example (2026-08-22): Delaware's real 2024 Senate turnout was
+# 500,606, vs. its real 2018 midterm Senate turnout of 362,592, a ~38% gap
+# -- so falling back to the closest year WITH data, if that year happened
+# to be a presidential one, would be a real turnout-pattern mismatch, not
+# just a staler comparison. Capped at 2002 (not further) to match
+# HistoricalCountyResult's own real sourced range ("2000-present" -- 2000
+# itself was a presidential year, so 2002 is the earliest real midterm
+# in scope).
+_MIDTERM_YEARS = [2022, 2018, 2014, 2010, 2006, 2002]
+
+
+def _candidate_years(year: int) -> list[int]:
+    """`year` first, then every other real midterm year at or before it,
+    most-recent-first -- see _MIDTERM_YEARS's own comment for why a
+    presidential year is never among these."""
+    return [year] + [y for y in _MIDTERM_YEARS if y != year and y <= year]
+
+
+def _historical_votes_for_year(db: Session, race: Race, state_fips: str, year: int) -> int | None:
+    """The real historical baseline for this one specific year -- None if
+    this exact year has no sourced data for this state/office/party (a
+    real, common gap: e.g. Delaware's Senate/Governor seats simply weren't
+    up in 2022 at all -- see project_expected_turnout_for_race's own
+    caller, which retries this across _candidate_years rather than giving
+    up on a single missed year)."""
     if race.election_type == ElectionType.GENERAL:
         historical_votes = fetch_general_turnout_from_county_results(db, state_fips, race.office.type, year)
         if historical_votes is None:
             row = fetch_historical_turnout(db, state_fips, ElectionType.GENERAL, year, party=None)
             historical_votes = row.turnout_votes if row else None
-        return historical_votes  # no eligibility cap for general elections
-
+        return historical_votes
     # PRIMARY: always keyed by the race's own party (None only for a
     # genuine blanket primary) — see module docstring; open vs. closed
     # never changes which historical row is the right match.
     row = fetch_historical_turnout(db, state_fips, ElectionType.PRIMARY, year, party=race.party)
-    historical_votes = row.turnout_votes if row else None
+    return row.turnout_votes if row else None
+
+
+def project_expected_turnout_for_race(db: Session, race: Race, year: int = 2022) -> int | None:
+    """Orchestrator: does the real DB fetches, then calls the pure function above.
+
+    `year` is the FIRST (most preferred) real midterm year to try. If this
+    exact state/office/party has no sourced data for it, this walks
+    backward through every other real midterm year in _MIDTERM_YEARS
+    looking for one that does (see _candidate_years), rather than giving
+    up outright -- never a presidential year, see _MIDTERM_YEARS's own
+    comment for why that specific substitution would be a real mismatch,
+    not just a staler comparison.
+
+    Every real historical-data table this queries (HistoricalTurnout,
+    HistoricalCountyResult) is sourced/scoped at the STATE level, not per
+    congressional district -- so for a real per-district race (House or
+    House Special), the raw fetched figure is the whole state's historical
+    total, not this one district's own share (a real, confirmed bug this
+    guards, 2026-08-22: a House district's "expected votes" showed the
+    entire state's turnout). Congressional districts within a state are
+    constitutionally required to be nearly equal in population ("one
+    person, one vote"), so dividing the state total by the state's real
+    district count is a real, disclosed, population-grounded approximation
+    of this one district's own expected turnout -- not a guess -- and is
+    exact (divides by 1, a no-op) for an at-large state where the district
+    genuinely IS the whole state.
+    """
+    # These historical tables contain whole-state totals, not native
+    # legislative-district turnout. Do not give one district the state's
+    # entire electorate or allocate it from a statewide result.
+    if race.office.type in STATE_LEGISLATIVE_OFFICE_TYPES:
+        return None
+    state_fips = race.office.state_fips
+    # BALLOT_MEASURE/HYPOTHETICAL_MARGIN also populate Office.district, but
+    # with an unrelated identifier (a measure name / scenario key), not a
+    # real congressional/legislative district -- only HOUSE/HOUSE_SPECIAL
+    # (congressional) and STATE_HOUSE (Alaska's own real 40 State House
+    # Districts, same equal-population reasoning as a congressional
+    # district -- see AlaskaHouseDistrict's own docstring) are ever
+    # actually district-apportioned here.
+    is_district_race = race.office.type in (OfficeType.HOUSE, OfficeType.HOUSE_SPECIAL, OfficeType.STATE_HOUSE)
+
+    historical_votes = None
+    for y in _candidate_years(year):
+        historical_votes = _historical_votes_for_year(db, race, state_fips, y)
+        if historical_votes is not None:
+            break
     if historical_votes is None:
         return None
 
-    primary_type_row = fetch_primary_type(db, state_fips)
-    primary_type = primary_type_row.primary_type if primary_type_row else None
+    if race.election_type == ElectionType.GENERAL:
+        result = historical_votes  # no eligibility cap for general elections
+    else:
+        primary_type_row = fetch_primary_type(db, state_fips)
+        primary_type = primary_type_row.primary_type if primary_type_row else None
 
-    registered_voters = None
-    if primary_type in (PrimaryType.CLOSED, PrimaryType.SEMI_CLOSED) and race.party:
-        reg_row = fetch_registered_voters(db, state_fips, race.party)
-        registered_voters = reg_row.registered_count if reg_row else None
+        registered_voters = None
+        if primary_type in (PrimaryType.CLOSED, PrimaryType.SEMI_CLOSED) and race.party:
+            reg_row = fetch_registered_voters(db, state_fips, race.party)
+            registered_voters = reg_row.registered_count if reg_row else None
 
-    return project_expected_turnout(race.election_type, historical_votes, registered_voters, primary_type)
+        result = project_expected_turnout(race.election_type, historical_votes, registered_voters, primary_type)
+
+    if result is None or not is_district_race:
+        return result
+    if race.office.type == OfficeType.STATE_HOUSE:
+        district_count = _state_house_district_count(db)
+    else:
+        district_count = _house_district_count(db, state_fips)
+    if district_count is None or district_count <= 1:
+        return result
+    return round(result / district_count)

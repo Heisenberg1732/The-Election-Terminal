@@ -1,0 +1,90 @@
+{% extends "base.html" %}
+{% block title %}Polls — 2026 Midterms{% endblock %}
+{% block content %}
+  <div class="polls-page">
+    <h1>Races With Polling Data</h1>
+    <p class="hint">Every race this app currently has real, sourced polling data for. Shown here: the two candidates currently leading in that race's own polls. Click a race to see its actual results and full polling.</p>
+
+    {% if filter_states or filter_offices %}
+    <div class="polls-filter-bar" id="polls-filter-bar">
+      <div class="polls-filter-group">
+        <label for="polls-filter-state">State</label>
+        <select id="polls-filter-state">
+          <option value="">All States</option>
+          {% for fips, name in filter_states %}
+          <option value="{{ fips }}">{{ name }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <div class="polls-filter-group">
+        <label for="polls-filter-election-type">Election Type</label>
+        <select id="polls-filter-election-type">
+          <option value="">Primary &amp; General</option>
+          <option value="Primary">Primary</option>
+          <option value="General">General</option>
+        </select>
+      </div>
+      <div class="polls-filter-group">
+        <label for="polls-filter-office">Office</label>
+        <select id="polls-filter-office">
+          <option value="">All Offices</option>
+          {% for office_type, office_label in filter_offices %}
+          <option value="{{ office_type }}">{{ office_label }}</option>
+          {% endfor %}
+        </select>
+      </div>
+      <button type="button" id="polls-filter-reset" class="polls-filter-reset hidden">Clear Filters</button>
+    </div>
+    {% endif %}
+
+    <p class="hint polls-filter-empty-hint hidden" id="polls-filter-empty-hint">No races match the selected filters.</p>
+
+    {% for section in sections %}
+      <div class="polls-section" data-election-type="{{ section.election_type }}">
+        <h2 class="polls-section-heading">{{ section.election_type }}</h2>
+        {% for group in section.office_groups %}
+          <div class="polls-office-group">
+            <h3 class="polls-group-heading">{{ group.office_group }}</h3>
+            <div class="polls-card-grid">
+              {% if group.entries is none %}
+              <a class="polls-card" href="{{ group.single_card.href }}" data-misc="true">
+                <div class="polls-card-title">{{ group.single_card.title }}</div>
+                <div class="polls-card-candidates">
+                  {% for c in group.single_card.candidates %}
+                  <div class="polls-card-candidate">
+                    <span class="polls-card-name">{{ c.name }}: {{ (c.avg_pct * 100) | round(1) }}%</span>
+                  </div>
+                  {% endfor %}
+                </div>
+              </a>
+              {% else %}
+                {% for e in group.entries %}
+                <a class="polls-card" href="{{ e.href }}" data-state="{{ e.state_fips }}" data-election-type="{{ e.election_type }}" data-office="{{ e.office_type }}">
+                  <div class="polls-card-title">{{ e.state_name }} — {{ e.office_label }}{% if e.party %} ({{ e.party }}){% endif %}{% if e.is_runoff %} <span class="runoff-tag">RUNOFF</span>{% endif %}</div>
+                  {% if e.election_date %}<div class="polls-card-date">{{ e.election_date.strftime('%b %d, %Y') }}</div>{% endif %}
+                  <div class="polls-card-candidates">
+                    {% for c in e.top_candidates %}
+                    <div class="polls-card-candidate">
+                      {% if c.photo_url %}<img class="polls-card-photo" src="{{ c.photo_url }}" alt="" loading="lazy">{% endif %}
+                      <span class="polls-card-name">{{ c.name }}</span>
+                    </div>
+                    {% endfor %}
+                  </div>
+                  {% if e.other_candidates %}<div class="polls-card-more">+{{ e.other_candidates|length }} more</div>{% endif %}
+                </a>
+                {% endfor %}
+              {% endif %}
+            </div>
+          </div>
+        {% endfor %}
+      </div>
+    {% endfor %}
+
+    {% if not sections %}
+      <p class="hint">No races have polling data loaded yet.</p>
+    {% endif %}
+  </div>
+{% endblock %}
+{% block scripts %}
+  <script src="/static/js/polls.js?v={{ static_version('js/polls.js') }}"></script>
+{% endblock %}

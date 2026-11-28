@@ -13,8 +13,7 @@ not excluded — house_effect_party/house_effect_pts (blank for the common
 unaffiliated case) record that pollster's independently-measured partisan
 lean, sourced from pollster-rating research (e.g. Silver Bulletin's mean-
 reverted bias), not this app's own judgment. The aggregate endpoint uses
-these to correct each such poll toward zero lean before averaging it in —
-see _apply_house_effect in app/api/routes_map.py.
+these were once used to correct each such poll; since 2026-10-23 they are only stored (the pollster's Poll Grading score carries its lean) -- see polling_service.py.
 
 CSV columns (order doesn't matter, matched by header name): state_abbr,
 office_type (SENATE|GOVERNOR|HOUSE|...), election_type (PRIMARY|GENERAL),
@@ -25,6 +24,8 @@ population (LV|RV|A, blank if unreported), source_url, candidate_name, pct
 known lean), house_effect_pts (0-1 fraction, blank if house_effect_party is
 blank), plus two columns that are blank for almost every row and only
 needed to disambiguate an otherwise-ambiguous match:
+  - rcv_stage — blank for an ordinary poll; for a ranked-choice poll, FIRST_CHOICE for its first-choice shares and FINAL_ROUND for the after-reallocation shares (two sets of
+    rows from the same survey, one per stage; they are averaged separately).
   - district — blank unless office_type is HOUSE (zero-padded, e.g. "06");
     every other office type has exactly one Office row per state.
   - race_election_date (YYYY-MM-DD) — a state can rarely have two races
@@ -75,7 +76,7 @@ def main(csv_path: Path) -> None:
             key = (
                 row["state_abbr"], row["office_type"], row.get("district") or None, row["election_type"], row["party"] or None,
                 parse_bool(row.get("is_runoff", "")), row["pollster"], row["field_end_date"], row["source_url"],
-                row.get("race_election_date") or None,
+                row.get("race_election_date") or None, (row.get("rcv_stage") or "").strip().upper() or None,
             )
             polls[key].append(row)
 
@@ -85,7 +86,10 @@ def main(csv_path: Path) -> None:
         errors = []
 
         for key, poll_rows in polls.items():
-            abbr, office_type, district, election_type, party, is_runoff, pollster, field_end_date, source_url, race_election_date = key
+            abbr, office_type, district, election_type, party, is_runoff, pollster, field_end_date, source_url, race_election_date, rcv_stage = key
+            if rcv_stage not in (None, "FIRST_CHOICE", "ROUND_1", "ROUND_2", "ROUND_3", "FINAL_ROUND"):
+                errors.append(f"{abbr} {office_type} {pollster} {field_end_date}: rcv_stage must be FIRST_CHOICE, ROUND_1..ROUND_3 or FINAL_ROUND, got {rcv_stage!r}")
+                continue
             state_fips = state_fips_by_abbr.get(abbr)
             if state_fips is None:
                 errors.append(f"{abbr}: unknown state")
@@ -128,7 +132,7 @@ def main(csv_path: Path) -> None:
 
             existing = (
                 db.query(Poll)
-                .filter(Poll.race_id == race.id, Poll.pollster == pollster, Poll.field_end_date == date.fromisoformat(field_end_date))
+                .filter(Poll.race_id == race.id, Poll.pollster == pollster, Poll.field_end_date == date.fromisoformat(field_end_date), Poll.rcv_stage.is_(None) if rcv_stage is None else Poll.rcv_stage == rcv_stage)
                 .first()
             )
             if existing:
@@ -137,7 +141,7 @@ def main(csv_path: Path) -> None:
                 poll.source_url = source_url
                 n_updated += 1
             else:
-                poll = Poll(race_id=race.id, pollster=pollster, field_end_date=date.fromisoformat(field_end_date), source_url=source_url)
+                poll = Poll(race_id=race.id, pollster=pollster, field_end_date=date.fromisoformat(field_end_date), source_url=source_url, rcv_stage=rcv_stage)
                 db.add(poll)
                 db.flush()
                 n_created += 1

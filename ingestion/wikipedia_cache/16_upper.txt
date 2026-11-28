@@ -1,0 +1,442 @@
+<!-- title: 2026 Idaho Senate election -->
+{{Short description|none}}
+{{Distinguish|2026 United States Senate election in Idaho}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Idaho State Senate election
+| country = Idaho
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Idaho Senate election
+| previous_year = 2024
+| next_election = 2028 Idaho Senate election
+| next_year = 2028
+| seats_for_election = All 35 seats in the [[Idaho Senate]]
+| majority_seats = 18
+| election_date = {{Start date|2026|11|03}}
+| image1 = 3x4.svg
+| leader1 = [[Lori Den Hartog]]
+| party1 = [[Idaho Republican Party|Republican]]
+| colour1 = ff3333
+| leaders_seat1 = [[Idaho's 22nd legislative district|22nd]]
+| seats_before1 = '''29'''
+| seats_after1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = Melissa Wintrow (cropped).png
+| leader2 = [[Melissa Wintrow]] 
+| party2 = Idaho Democratic Party
+| leaders_seat2 = [[Idaho's 19th legislative district|19th]]
+| seats_before2 = 6
+| seats_after2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = 2026 Idaho State Senate Election Retirements.svg
+| map_size = 300px
+| map_caption = '''Legend:'''<br />{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#F48882|Republican incumbent}}
+| title = [[Majority Leader]]
+| posttitle = 
+| before_election = [[Lori Den Hartog]]
+| before_party = [[Idaho Republican Party|Republican]]
+| after_election = 
+| after_party = 
+}}
+{{Elections in Idaho sidebar}}
+The '''2026 Idaho Senate election''' will be held on November 3, 2026, alongside the [[2026 Idaho House of Representatives election|Idaho House of Representatives election]] and the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect members of the [[Idaho State Senate]] in all 35 of the [[U.S. state]] of [[Idaho]]'s legislative districts to serve a two-year term.<ref>{{Cite web |title=Idaho State Senate elections, 2026 |url=https://ballotpedia.org/Idaho_State_Senate_elections,_2026 |access-date=2025-08-09 |website=Ballotpedia |language=en}}</ref>
+
+==Retirements==
+===Democrats===
+#[[Idaho's 16th legislative district|District 16]]: [[Alison Rabe]] is retiring.<ref>{{cite news |last1=Dolan |first1=Sean |title=Sen. Ali Rabe not seeking re-election, Rep. Galaviz to run for her seat |url=https://www.idahoednews.org/ballot-beat/sen-ali-rabe-not-seeking-re-election-rep-galaviz-to-run-for-her-seat/ |access-date=May 20, 2026 |work=Idaho Education News |date=February 6, 2026}}</ref>
+
+==Incumbents defeated==
+===In primary elections===
+====Republicans====
+#[[Idaho's 1st legislative district|District 1]]: [[Jim Woodward (politician)|Jim Woodward]] lost renomination to [[Scott Herndon]].<ref name="Primary Losses">{{cite web|url=https://idahocapitalsun.com/2026/05/20/six-idaho-republican-lawmakers-lose-primary-election-two-more-are-trailing/|title=Nine Idaho Republican lawmakers lose primary election, including some who pushed for budget cuts|last=Pfannenstiel|first=Kyle |date=May 20, 2026|access-date=May 20, 2026|website=[[States Newsroom|Idaho Capital Sun]]}}</ref>
+#[[Idaho's 24th legislative district|District 24]]: [[Glenneda Zuiderveld]] lost renomination to Bret Reinke.<ref name="Primary Losses"/>
+#[[Idaho's 25th legislative district|District 25]]: [[Josh Kohl]] lost renomination to Casey Swensen.<ref name="Primary Losses"/>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|}
+
+==Results summary==
+{| class="wikitable"
+|+ Summary of the November 8, 2026 [[Idaho Senate]] election results
+|-
+|colspan=15 align=center|
+|-
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidates
+! colspan="2" | Votes
+! colspan="5" | Seats
+|-
+! {{Abbr|No.|Number}}
+! %
+! Before
+! Up
+! Won
+! After
+! +/–
+|-
+! style="background-color:{{party color|Republican Party (US)}}" |
+| [[Idaho Republican Party|Republican]]
+| align="right" | 34
+| align="right" | 
+| align="right" | %
+| align="right" | 29
+| align="right" | 29
+| align="right" | 
+| align="right" | 
+| align="right" | 
+|-
+! style="background-color:{{party color|Idaho Democratic Party}}" |
+| [[Idaho Democratic Party|Democratic]]
+| align="right" | 33
+| align="right" | 
+| align="right" | %
+| align="right" | 6
+| align="right" | 6
+| align="right" | 
+| align="right" | 
+| align="right" | 
+|-
+! style="background-color:{{party color|Independent}}" |
+| [[Independent Party (United States)|Independent]]
+| align="right" | 3
+| align="right" | 
+| align="right" | %
+| align="right" | 0
+| align="right" | 0
+| align="right" | 
+| align="right" | 
+| align="right" | {{steady}}
+|-
+! style="background-color:{{party color|Constitution Party (United States)}}" |
+| [[Constitution Party (United States)|Constitution]]
+| align="right" | 2
+| align="right" | 
+| align="right" | %
+| align="right" | 0
+| align="right" | 0
+| align="right" | 
+| align="right" | 
+| align="right" | {{steady}}
+|-
+| colspan="3" align="left" | '''Total'''
+| align="right" | 
+| align="right" | 100.00%
+| align="right" | 35
+| align="right" | 35
+| align="right" | 
+| align="right" | 
+| align="right" | {{steady}}
+|-
+| colspan="10"| Source: [ Idaho Elections Results]
+|}
+
+==Summary of results by district==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! Incumbent !! colspan="2" | Party !! Elected Senator !! colspan="2" | Outcome
+|-
+| [[Idaho's 1st legislative district|1st]]
+| {{sortname|Jim|Woodward|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 2nd legislative district|2nd]]
+| {{sortname|Phil|Hart|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 3rd legislative district|3rd]]
+| {{sortname|Doug|Okuniewicz}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 4th legislative district|4th]]
+| {{sortname|Ben|Toews}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 5th legislative district|5th]]
+| {{sortname|Carl|Bjerke}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 6th legislative district|6th]]
+| {{sortname|Dan|Foreman}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 7th legislative district|7th]]
+| {{sortname|Cindy|Carlson}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 8th legislative district|8th]]
+| {{sortname|Christy|Zito}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 9th legislative district|9th]]
+| {{sortname|Brandon|Shippy}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 10th legislative district|10th]]
+| {{sortname|Tammy|Nichols}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 11th legislative district|11th]]
+| {{sortname|Camille|Blaylock}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 12th legislative district|12th]]
+| {{sortname|Ben|Adams|dab=Idaho politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 13th legislative district|13th]]
+| {{sortname|Brian|Lenney}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 14th legislative district|14th]]
+| {{sortname|C. Scott|Grow}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 15th legislative district|15th]]
+| {{sortname|Codi|Galloway}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 16th legislative district|16th]]
+| {{sortname|Alison|Rabe}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Idaho Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 17th legislative district|17th]]
+| {{sortname|Carrie|Semmelroth}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Idaho Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 18th legislative district|18th]]
+| {{sortname|Janie|Ward-Engelking}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Idaho Democratic Party|Dem]]
+| {{sortname|Janie|Ward-Engelking}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Idaho Democratic Party|Dem]]
+|-
+| [[Idaho's 19th legislative district|19th]]
+| {{sortname|Melissa|Wintrow}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Idaho Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 20th legislative district|20th]]
+| {{sortname|Josh|Keyser}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 21st legislative district|21st]]
+| {{sortname|Treg|Bernt}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 22nd legislative district|22nd]]
+| {{sortname|Lori|Den Hartog}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 23rd legislative district|23rd]]
+| {{sortname|Todd|Lakey}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 24th legislative district|24th]]
+| {{sortname|Glenneda|Zuiderveld}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 25th legislative district|25th]]
+| {{sortname|Josh|Kohl}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 26th legislative district|26th]]
+| {{sortname|Ron|Taylor|dab=Idaho politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Idaho Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 27th legislative district|27th]]
+| {{sortname|Kelly|Anthon}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 28th legislative district|28th]]
+| {{sortname|Jim|Guthrie|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 29th legislative district|29th]]
+| {{sortname|James|Ruchti}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Idaho Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 30th legislative district|30th]]
+| {{sortname|Julie|VanOrden}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 31st legislative district|31st]]
+| {{sortname|Van|Burtenshaw}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 32nd legislative district|32nd]]
+| {{sortname|Kevin|Cook|dab=Idaho politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 33rd legislative district|33rd]]
+| {{sortname|Dave|Lent}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 34th legislative district|34th]]
+| {{sortname|Doug|Ricks}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Idaho's 35th legislative district|35th]]
+| {{sortname|Mark|Harris|dab=Idaho politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Idaho Republican Party|Rep]]
+| TBD
+| 
+| 
+|}
+
+== References ==
+{{Reflist}}
+
+{{2026 United States elections}}
+
+[[Category:2026 Idaho elections]]
+[[Category:2026 state legislature elections in the United States|Idaho Senate]]
+[[Category:Idaho Senate elections]]
+
+{{Idaho-election-stub}}

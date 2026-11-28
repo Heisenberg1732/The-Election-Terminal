@@ -1,26 +1,41 @@
 {% extends "base.html" %}
-{% block title %}{% if state_name %}{{ state_name }} — 2026 Midterms{% else %}2026 Midterms — National Map{% endif %}{% endblock %}
+{% block title %}{% if state_name %}{{ state_name }} — 2026 Midterms{% else %}The Election Terminal{% endif %}{% endblock %}
 {% block extra_head %}
-  <script src="https://unpkg.com/d3@7/dist/d3.js"></script>
+  <link rel="stylesheet" href="/static/css/local_results_card.css?v={{ static_version('css/local_results_card.css') }}">
+  <link rel="stylesheet" href="/static/css/result_presentation.css?v={{ static_version('css/result_presentation.css') }}">
+  <script nonce="{{ csp_nonce(request) }}">
+    // The prepared boundary bundles are ~10 MB: worth fetching ahead on a desktop browser (every state opens instantly), not on a tablet, a phone, a slow or data-saving connection, or a page
+    // opened from the broadcasting QR code, where they would hold up the first screen for many seconds. There each state's own (much smaller) boundary file is fetched when it is opened.
+    (function () {
+      var c = navigator.connection;
+      var affordable = !(c && (c.saveData || /(^|-)[23]g/.test(c.effectiveType || "")))
+        && !(window.matchMedia && matchMedia("(pointer: coarse)").matches)
+        && !/[?&]remote=/.test(location.search);
+      window.NAVIGATION_BUNDLES_AFFORDABLE = affordable;
+      if (!affordable) return;
+      {{ navigation_preloads() | tojson }}.forEach(function (href) {
+        var link = document.createElement("link");
+        link.rel = "preload"; link.href = href; link.as = "fetch"; link.type = "application/json"; link.crossOrigin = "anonymous";
+        link.setAttribute("fetchpriority", "high");
+        document.head.appendChild(link);
+      });
+    })();
+  </script>
+  <script nonce="{{ csp_nonce(request) }}">
+    // A browser refresh always starts over on the world map, even when the
+    // address bar still holds a country, state or office from earlier
+    // navigation. Links and bookmarks (not reloads) still open where they point.
+    (function () {
+      try {
+        var nav = performance.getEntriesByType("navigation")[0];
+        if (nav && nav.type === "reload" && (location.pathname !== "/" || location.search)) location.replace("/");
+      } catch (e) {}
+    })();
+  </script>
+  <script src="/static/vendor/d3/d3.v7.9.0.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i"></script>
 {% endblock %}
 {% block topbar_extra %}
-  <div class="national-office-toggle" id="national-office-toggle">
-    <div class="nav-dropdown active" id="nav-dropdown-election">
-      <button type="button" class="nav-dropdown-trigger">Election Maps <span class="nav-dropdown-caret">&#9662;</span></button>
-      <div class="nav-dropdown-menu">
-        <button data-office="SENATE" class="active" type="button">Senate</button>
-        <button data-office="HOUSE" type="button">House</button>
-        <button data-office="GOVERNOR" type="button">Governor</button>
-      </div>
-    </div>
-    <div class="nav-dropdown" id="nav-dropdown-dataviz">
-      <button type="button" class="nav-dropdown-trigger">Data Visualization Maps <span class="nav-dropdown-caret">&#9662;</span></button>
-      <div class="nav-dropdown-menu">
-        <button data-office="MARGIN_MAP" type="button">Margin Maps</button>
-        <button data-office="VOTER_REGISTRATION" type="button">Voter Registration Map</button>
-      </div>
-    </div>
-  </div>
+  <img class="state-flag-icon" id="topbar-state-flag" src="{% if state_abbr %}/static/images/flags/states/{{ state_abbr|lower }}.svg{% endif %}" alt="{% if state_name %}Flag of {{ state_name }}{% endif %}" {% if not state_abbr %}style="display:none;"{% endif %}>
   <span class="state-name" id="topbar-state-name">{% if state_name %}{{ state_name }}{% endif %}</span>
   <span class="key-race-badge" id="topbar-key-race-badge" style="display:none;">★ KEY RACE</span>
   <span class="district-pvi-badge" id="topbar-district-pvi" style="display:none;"></span>
@@ -29,6 +44,14 @@
   <div class="app-layout" id="app-layout">
     <aside class="race-selector" id="race-selector">
       <button id="back-button" class="back-button" type="button">&larr; Back to US Map</button>
+      <div class="office-type-toggle" id="peru-office-toggle">
+        <button data-office="PRESIDENT" type="button">President</button>
+      </div>
+      <div class="election-type-toggle" id="peru-round-toggle">
+        <span class="election-rounds-label">Election Rounds</span>
+        <button data-round="ROUND1" class="active" type="button">First Round</button>
+        <button data-round="ROUND2" type="button">Second Round</button>
+      </div>
       <div id="multiselect-summary" class="hidden">
         <div class="multiselect-summary-header">
           <h3>Selected Counties</h3>
@@ -36,8 +59,317 @@
         </div>
         <div id="multiselect-totals"><p class="hint">Click counties on the map to add them.</p></div>
       </div>
+      <div class="county-detail-panel" id="peru-department-detail-panel">
+        <div id="peru-department-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="colombia-office-toggle">
+        <button data-office="PRESIDENT" type="button">President</button>
+      </div>
+      <div class="election-type-toggle" id="colombia-round-toggle">
+        <span class="election-rounds-label">Election Rounds</span>
+        <button data-round="ROUND1" class="active" type="button">First Round</button>
+        <button data-round="ROUND2" type="button">Second Round</button>
+      </div>
+      <div class="county-detail-panel" id="colombia-department-detail-panel">
+        <div id="colombia-department-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="portugal-office-toggle">
+        <button data-office="PRESIDENT" type="button">President</button>
+      </div>
+      <div class="election-type-toggle" id="portugal-round-toggle">
+        <span class="election-rounds-label">Election Rounds</span>
+        <button data-round="ROUND1" class="active" type="button">First Round</button>
+        <button data-round="ROUND2" type="button">Second Round</button>
+      </div>
+      <div class="county-detail-panel" id="portugal-department-detail-panel">
+        <div id="portugal-department-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="costarica-office-toggle">
+        <button data-office="PRESIDENT" type="button">President</button>
+      </div>
+      <div class="county-detail-panel" id="costarica-department-detail-panel">
+        <div id="costarica-department-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="uk-office-toggle">
+        <button data-office="PARLIAMENTARY_BY_ELECTIONS" type="button">Parliamentary By-Elections</button>
+        <button data-office="SCOTTISH_PARLIAMENT" type="button">Scottish Parliament</button>
+        <button data-office="SENEDD" type="button">Senedd</button>
+      </div>
+      <div class="county-detail-panel" id="uk-constituency-detail-panel">
+        <div id="uk-constituency-detail"></div>
+      </div>
+      <div class="election-type-toggle" id="scotland-map-toggle">
+        <span class="election-rounds-label">Map View</span>
+        <button data-granularity="CONSTITUENCIES" class="active" type="button">Constituencies</button>
+        <button data-granularity="REGIONS" type="button">Regions</button>
+      </div>
+      <div class="county-detail-panel" id="scotland-constituency-detail-panel">
+        <div id="scotland-constituency-detail"></div>
+      </div>
+      <div class="county-detail-panel" id="senedd-constituency-detail-panel">
+        <div id="senedd-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="brazil-office-toggle">
+        <button data-office="PRESIDENT" type="button">President</button>
+      </div>
+      <div class="election-type-toggle" id="brazil-round-toggle">
+        <span class="election-rounds-label">Election Rounds</span>
+        <button data-round="ROUND1" class="active" type="button">First Round</button>
+        <button data-round="ROUND2" type="button">Second Round</button>
+      </div>
+      <div class="county-detail-panel" id="brazil-state-detail-panel">
+        <div id="brazil-state-detail"></div>
+      </div>
+      <div class="county-detail-panel" id="canada-riding-detail-panel">
+        <div id="canada-riding-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="hungary-office-toggle">
+        <button data-office="PARLIAMENT" type="button">National Assembly Election</button>
+      </div>
+      <div class="county-detail-panel" id="hungary-constituency-detail-panel">
+        <div id="hungary-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="thailand-office-toggle">
+        <button data-office="HOUSE" type="button">General Election</button>
+      </div>
+      <div class="county-detail-panel" id="thailand-constituency-detail-panel">
+        <div id="thailand-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="malta-office-toggle">
+        <button data-office="HOUSE" type="button">General Election</button>
+      </div>
+      <div class="county-detail-panel" id="malta-district-detail-panel">
+        <div id="malta-district-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="denmark-office-toggle">
+        <button data-office="HOUSE" type="button">General Election</button>
+      </div>
+      <div class="county-detail-panel" id="denmark-district-detail-panel">
+        <div id="denmark-district-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="faroe-office-toggle">
+        <button data-office="HOUSE" type="button">General Election</button>
+      </div>
+      <div class="county-detail-panel" id="faroe-region-detail-panel">
+        <div id="faroe-region-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="japan-office-toggle">
+        <button data-office="HOUSE" type="button">General Election</button>
+      </div>
+      <div class="election-type-toggle" id="japan-map-toggle">
+        <span class="election-rounds-label">Map View</span>
+        <button data-granularity="BLOCKS" class="active" type="button">Regional Blocks</button>
+        <button data-granularity="CONSTITUENCIES" type="button">Single Constituencies</button>
+      </div>
+      <div class="county-detail-panel" id="japan-constituency-detail-panel">
+        <div id="japan-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="iceland-office-toggle">
+        <button data-office="REFERENDUM" type="button">EU Referendum</button>
+      </div>
+      <div class="county-detail-panel" id="iceland-constituency-detail-panel">
+        <div id="iceland-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="barbados-office-toggle">
+        <button data-office="HOUSE" type="button">General Election</button>
+      </div>
+      <div class="county-detail-panel" id="barbados-constituency-detail-panel">
+        <div id="barbados-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="nepal-office-toggle">
+        <button data-office="HOUSE" type="button">General Election</button>
+      </div>
+      <div class="county-detail-panel" id="nepal-constituency-detail-panel">
+        <div id="nepal-constituency-detail"></div>
+      </div>
+      <div class="county-detail-panel" id="germany-constituency-detail-panel">
+        <div id="germany-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="sweden-office-toggle">
+        <button data-office="HOUSE" type="button">Riksdag General Election</button>
+      </div>
+      <div class="county-detail-panel" id="sweden-valkrets-detail-panel">
+        <div id="sweden-valkrets-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="russia-office-toggle">
+        <button data-office="HOUSE" type="button">State Duma Election</button>
+      </div>
+      <div class="county-detail-panel" id="russia-region-detail-panel">
+        <div id="russia-region-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="morocco-office-toggle">
+        <button data-office="HOUSE" type="button">House of Representatives Election</button>
+      </div>
+      <div class="county-detail-panel" id="morocco-region-detail-panel">
+        <div id="morocco-region-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="algeria-office-toggle">
+        <button data-office="ASSEMBLY" type="button">People's National Assembly Election</button>
+      </div>
+      <div class="county-detail-panel" id="algeria-wilaya-detail-panel">
+        <div id="algeria-wilaya-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="antigua-office-toggle">
+        <button data-office="HOUSE" type="button">House of Representatives Election</button>
+      </div>
+      <div class="county-detail-panel" id="antigua-constituency-detail-panel">
+        <div id="antigua-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="kazakhstan-office-toggle">
+        <button data-office="KURULTAI" type="button">Kurultai Election</button>
+      </div>
+      <div class="county-detail-panel" id="kazakhstan-region-detail-panel">
+        <div id="kazakhstan-region-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="latvia-office-toggle">
+        <button data-office="SAEIMA" type="button">Saeima Election</button>
+      </div>
+      <div class="county-detail-panel" id="latvia-constituency-detail-panel">
+        <div id="latvia-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="bulgaria-office-toggle">
+        <button data-office="PRESIDENT" type="button">President</button>
+        <button data-office="ASSEMBLY" type="button">National Assembly</button>
+      </div>
+      <div class="election-type-toggle" id="bulgaria-round-toggle">
+        <span class="election-rounds-label">Election Rounds</span>
+        <button data-round="ROUND1" class="active" type="button">First Round</button>
+        <button data-round="ROUND2" type="button">Second Round</button>
+      </div>
+      <div class="county-detail-panel" id="bulgaria-constituency-detail-panel">
+        <div id="bulgaria-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="elsalvador-office-toggle">
+        <button data-office="PRESIDENT" type="button">President</button>
+        <button data-office="LEGISLATIVE" type="button">Legislative Assembly</button>
+      </div>
+      <div class="county-detail-panel" id="elsalvador-department-detail-panel">
+        <div id="elsalvador-department-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="switzerland-office-toggle">
+        <button data-office="PARLIAMENT" type="button">Federal Election</button>
+      </div>
+      <div class="county-detail-panel" id="switzerland-constituency-detail-panel">
+        <div id="switzerland-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="andorra-office-toggle">
+        <button data-office="PARLIAMENT" type="button">General Council Election</button>
+      </div>
+      <div class="county-detail-panel" id="andorra-constituency-detail-panel">
+        <div id="andorra-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="uk27-office-toggle"></div>
+      <div class="office-type-toggle" id="combined-office-toggle">
+        <button data-office="PRESIDENT" class="active" type="button">Presidential Election</button>
+        <button data-office="LEGISLATIVE" type="button">Legislative Election</button>
+      </div>
+      <div class="office-type-toggle" id="combined-chamber-toggle"></div>
+      <div class="office-type-toggle" id="combined-round-toggle">
+        <button data-round="ROUND1" class="active" type="button">First Round</button>
+        <button data-round="RUNOFF" type="button" disabled>Runoff</button>
+      </div>
+      <div class="county-detail-panel" id="combined-detail-panel">
+        <div id="combined-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="presidential-office-toggle">
+        <button data-office="PRESIDENT" type="button">Presidential Election</button>
+      </div>
+      <div class="office-type-toggle" id="presidential-round-toggle">
+        <button data-round="ROUND1" class="active" type="button">First Round</button>
+        <button data-round="RUNOFF" type="button" disabled>Runoff</button>
+      </div>
+      <div class="county-detail-panel" id="presidential-detail-panel">
+        <div id="presidential-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="legislative-office-toggle">
+        <button data-office="PARLIAMENT" type="button">Parliamentary Election</button>
+      </div>
+      <div class="county-detail-panel" id="legislative-detail-panel">
+        <div id="legislative-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="mongolia-office-toggle">
+        <button data-office="PRESIDENT" type="button">Presidential Election</button>
+      </div>
+      <div class="county-detail-panel" id="mongolia-constituency-detail-panel">
+        <div id="mongolia-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="estonia-office-toggle">
+        <button data-office="PARLIAMENT" type="button">Parliamentary Election</button>
+      </div>
+      <div class="county-detail-panel" id="estonia-constituency-detail-panel">
+        <div id="estonia-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="slovenia-office-toggle">
+        <button data-office="PRESIDENT" type="button">Presidential Election</button>
+      </div>
+      <div class="county-detail-panel" id="slovenia-constituency-detail-panel">
+        <div id="slovenia-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="slovakia-office-toggle">
+        <button data-office="PARLIAMENT" type="button">Parliamentary Election</button>
+      </div>
+      <div class="county-detail-panel" id="slovakia-constituency-detail-panel">
+        <div id="slovakia-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="poland-office-toggle">
+        <button data-office="PARLIAMENT" type="button">Parliamentary Election</button>
+      </div>
+      <div class="county-detail-panel" id="poland-constituency-detail-panel">
+        <div id="poland-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="italy-office-toggle">
+        <button data-office="GENERAL" type="button">General Election</button>
+      </div>
+      <div class="county-detail-panel" id="italy-constituency-detail-panel">
+        <div id="italy-constituency-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="france-office-toggle">
+        <button data-office="PRESIDENT" type="button">President</button>
+      </div>
+      <div class="county-detail-panel" id="france-region-detail-panel">
+        <div id="france-region-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="serbia-office-toggle">
+        <button data-office="ASSEMBLY" type="button">National Assembly</button>
+        <button data-office="PRESIDENT" type="button">President</button>
+      </div>
+
+      <div class="county-detail-panel" id="serbia-region-detail-panel">
+        <div id="serbia-region-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="australia-office-toggle">
+        <button data-office="HOUSE" type="button">House of Representatives</button>
+        <button data-office="SENATE" type="button">Senate</button>
+      </div>
+      <div class="county-detail-panel" id="australia-region-detail-panel">
+        <div id="australia-region-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="israel-office-toggle">
+        <button data-office="KNESSET" type="button">Knesset Election</button>
+      </div>
+      <div class="county-detail-panel" id="israel-region-detail-panel">
+        <div id="israel-region-detail"></div>
+      </div>
+      <div class="office-type-toggle" id="spain-office-toggle">
+        <button data-office="CONGRESS" class="active" type="button">Congress</button>
+        <button data-office="SENATE" type="button">Senate</button>
+      </div>
+      <div class="county-detail-panel" id="spain-province-detail-panel">
+        <div id="spain-province-detail"></div>
+      </div>
+      <div class="election-type-toggle" id="nz-map-toggle">
+        <span class="election-rounds-label">Map View</span>
+        <button data-granularity="GENERAL" class="active" type="button">General Electorates</button>
+        <button data-granularity="MAORI" type="button">Māori Electorates</button>
+      </div>
+      <!-- A clicked electorate's results (general and Māori alike) open here on the left, not in a pop-up: its candidates, then its voting places -->
+      <div class="county-detail-panel" id="nz-electorate-detail-panel">
+        <div id="nz-electorate-detail"></div>
+      </div>
+      <div id="race-selector-content">
       <div class="office-type-toggle" id="state-office-toggle">
         <button data-office="SENATE" class="active" type="button">Senate</button>
+        <button data-office="SENATE_SPECIAL" type="button">Senate (Special)</button>
         <button data-office="HOUSE" type="button">House</button>
         <button data-office="GOVERNOR" type="button">Governor</button>
         <button type="button" class="office-other-btn" id="state-office-other-btn">Other &#9662;</button>
@@ -46,6 +378,7 @@
           <button data-office="ATTORNEY_GENERAL" type="button">Attorney General</button>
           <button data-office="SECRETARY_OF_STATE" type="button">Secretary of State</button>
           <button data-office="BALLOT_MEASURE" type="button">Ballot Measures</button>
+          <button data-office="STATE_HOUSE" type="button">State House</button>
         </div>
       </div>
       <div id="election-sidebar">
@@ -84,37 +417,632 @@
           <button data-vp-mode="other" type="button">Third Party/Independent Voter Registration Map</button>
         </div>
       </div>
+      <div id="early-vote-sidebar">
+        <h2>Early Voting Map</h2>
+        <div class="demographic-category-toggle" id="early-vote-view-toggle">
+          <button data-ev-view="party" class="active" type="button">Party</button>
+          <button data-ev-view="age" type="button">Age</button>
+          <button data-ev-view="gender" type="button">Gender</button>
+        </div>
+        <div id="early-vote-accounting"></div>
+      </div>
+      <div id="demographic-map-sidebar">
+        <h2>Demographic Maps</h2>
+        <div class="demographic-category-toggle" id="demographic-category-toggle">
+          <button data-category="ethnic" class="active" type="button">Ethnic Maps</button>
+          <button data-category="age" type="button">Age Maps</button>
+          <button data-category="education" type="button">Education Maps</button>
+          <button data-category="socioeconomic" type="button">Socioeconomic Maps</button>
+        </div>
+        <div class="office-type-toggle demographic-subcategory-toggle" id="demographic-subcategory-ethnic">
+          <button data-subcategory="white" class="active" type="button">White</button>
+          <button data-subcategory="black" type="button">Black or African American</button>
+          <button data-subcategory="hispanic" type="button">Hispanic or Latino</button>
+          <button data-subcategory="asian" type="button">Asian</button>
+          <button data-subcategory="native_american" type="button">American Indian and Alaska Native</button>
+          <button data-subcategory="pacific_islander" type="button">Native Hawaiian and Other Pacific Islander</button>
+          <button data-subcategory="two_or_more" type="button">Two or More Races / Other</button>
+        </div>
+        <div class="office-type-toggle demographic-subcategory-toggle hidden" id="demographic-subcategory-age">
+          <button data-subcategory="age_18_29" class="active" type="button">18 to 29</button>
+          <button data-subcategory="age_30_44" type="button">30 to 44</button>
+          <button data-subcategory="age_45_64" type="button">45 to 64</button>
+          <button data-subcategory="age_65_plus" type="button">65 and Older</button>
+        </div>
+        <div class="office-type-toggle demographic-subcategory-toggle hidden" id="demographic-subcategory-education">
+          <button data-subcategory="no_schooling" type="button">No Schooling Completed</button>
+          <button data-subcategory="grade_school" type="button">Some Grade School (Through 8th Grade)</button>
+          <button data-subcategory="some_high_school" type="button">Some High School (No Diploma)</button>
+          <button data-subcategory="high_school_diploma" class="active" type="button">High School Diploma or GED</button>
+          <button data-subcategory="some_college" type="button">Some College (No Degree)</button>
+          <button data-subcategory="associate" type="button">Associate Degree</button>
+          <button data-subcategory="bachelors" type="button">Bachelor's Degree</button>
+          <button data-subcategory="masters" type="button">Master's Degree</button>
+          <button data-subcategory="professional" type="button">Professional School Degree</button>
+          <button data-subcategory="doctorate" type="button">Doctorate</button>
+        </div>
+        <div class="office-type-toggle demographic-subcategory-toggle hidden" id="demographic-subcategory-socioeconomic">
+          <button data-subcategory="median_income" class="active" type="button">Median Household Income</button>
+          <button data-subcategory="poverty_rate" type="button">Poverty Rate</button>
+          <button data-subcategory="employment_rate" type="button">Employment Rate</button>
+        </div>
+      </div>
+      </div>
     </aside>
     <div id="map" class="map">
+      <button type="button" id="back-to-world-btn" class="back-to-world-btn" style="display:none;">&larr; Back to World Map</button>
+      <!-- US Senate national map only (see renderUsSenateBalanceBar in
+           map_app.js) -- the real, current pre-2026 balance of power:
+           how many of the 100 real seats each party already holds
+           outright (not up this cycle) vs. the 35 real seats actually
+           being contested in 2026 (shown as one neutral middle block),
+           and the real 51-seat majority line. Never shown for any other
+           office/state/country view. -->
+      <div id="us-chamber-balance-dock" class="us-chamber-balance-dock hidden" role="region" aria-label="Congressional seat balance">
+      <div id="us-senate-balance-bar" class="senate-balance-bar hidden">
+        <div class="senate-balance-track-row">
+          <div class="senate-balance-total senate-balance-total-dem" id="senate-balance-total-dem"></div>
+          <div class="senate-balance-track">
+            <div class="senate-balance-majority-tick senate-balance-majority-tick-top">&#9660;</div>
+            <div class="senate-balance-segments" id="senate-balance-segments"></div>
+            <div class="senate-balance-majority-tick senate-balance-majority-tick-bottom">&#9650;</div>
+          </div>
+          <div class="senate-balance-total senate-balance-total-rep" id="senate-balance-total-rep"></div>
+        </div>
+      </div>
+      <!-- US House national map only -- same real real chamber-balance
+           bar (see renderChamberBalanceBar in map_app.js), same CSS
+           (.senate-balance-* classes, reused as-is -- shared styling,
+           see that function's own comment), different real data (every
+           one of the real 435 House seats is up in 2026, so both
+           party's own "not up" side is always real 0 -- see
+           ingestion/build_us_house_balance.py's own module docstring). -->
+      <div id="us-house-balance-bar" class="senate-balance-bar hidden">
+        <div class="senate-balance-track-row">
+          <div class="senate-balance-total senate-balance-total-dem" id="house-balance-total-dem"></div>
+          <div class="senate-balance-track">
+            <div class="senate-balance-majority-tick senate-balance-majority-tick-top">&#9660;</div>
+            <div class="senate-balance-segments" id="house-balance-segments"></div>
+            <div class="senate-balance-majority-tick senate-balance-majority-tick-bottom">&#9650;</div>
+          </div>
+          <div class="senate-balance-total senate-balance-total-rep" id="house-balance-total-rep"></div>
+        </div>
+      </div>
+      </div>
+      <!-- State legislative chamber map only -- the same chamber-balance bar (renderChamberBalanceBar's look and election_night_display.js's segmentsFor/drawChamberBar, .senate-balance-*
+           classes reused as-is) for the state house or senate on screen; state_legislative.js draws it from state_legislature_balance.json plus the chamber's live call counts. -->
+      <div id="state-legislature-balance-bar" class="senate-balance-bar hidden">
+        <div class="senate-balance-track-row">
+          <div class="senate-balance-total senate-balance-total-dem" id="sleg-balance-total-dem"></div>
+          <div class="senate-balance-track">
+            <div class="senate-balance-majority-tick senate-balance-majority-tick-top">&#9660;</div>
+            <div class="senate-balance-segments" id="sleg-balance-segments"></div>
+            <div class="senate-balance-majority-tick senate-balance-majority-tick-bottom">&#9650;</div>
+          </div>
+          <div class="senate-balance-total senate-balance-total-rep" id="sleg-balance-total-rep"></div>
+        </div>
+      </div>
+      <button class="sidebar-toggle sidebar-toggle-left" id="sidebar-toggle-left" type="button" aria-label="Hide left sidebar">&#8249;</button>
+      <button class="sidebar-toggle sidebar-toggle-right" id="sidebar-toggle-right" type="button" aria-label="Hide right sidebar">&#8250;</button>
+      <div id="peru-legend" class="peru-legend" style="display:none;">
+        <div><span class="color-swatch" style="background:#FF6F00;"></span>Fujimori (Fuerza Popular)</div>
+        <div><span class="color-swatch" style="background:#60BC0F;"></span>Sánchez (Juntos por el Perú)</div>
+      </div>
+      <div class="map-legends-stack" id="map-legends-stack">
+        <div id="cities-legend" class="cities-legend">
+          <div class="cities-legend-header">
+            <span>Map Key</span>
+            <button type="button" id="cities-legend-toggle-btn" class="cities-legend-toggle-btn">Hide &#9652;</button>
+          </div>
+          <div id="cities-legend-body" class="cities-legend-body">
+            <div><span class="color-swatch" style="background:#1a1a2e;"></span>City</div>
+            <div><span class="color-swatch color-swatch-capital" style="background:#b2182b;"></span>State capital</div>
+          </div>
+        </div>
+        <div id="margin-legend-panel" class="margin-legend-panel hidden">
+          <div class="margin-legend-panel-header">
+            <span>Shade Key</span>
+            <button type="button" id="margin-legend-toggle-btn" class="margin-legend-toggle-btn">Hide &#9652;</button>
+          </div>
+          <div id="margin-legend-body" class="margin-legend-body"></div>
+        </div>
+      </div>
+      <div id="national-legend-panel" class="national-legend-panel hidden">
+        <div class="national-legend-panel-header">
+          <span>Map Key</span>
+          <button type="button" id="national-legend-toggle-btn" class="national-legend-toggle-btn">Hide &#9652;</button>
+        </div>
+        <div id="national-legend-body" class="national-legend-body"></div>
+      </div>
+      <div class="map-tools-panel" id="map-tools-panel">
+        <div class="map-tools-header">
+          <span>Tools</span>
+          <button type="button" id="map-tools-toggle-btn" class="map-tools-toggle-btn">Hide &#9652;</button>
+        </div>
+        <div class="map-tools-buttons" id="map-tools-buttons">
+          <button id="pen-tool-btn" class="map-tool-btn" type="button" aria-pressed="false" title="Draw on the map">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M3 21l1.6-5.6L15.4 4.6a2 2 0 0 1 2.8 0l1.2 1.2a2 2 0 0 1 0 2.8L8.6 19.4 3 21z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>
+            Pen
+          </button>
+          <button id="eraser-tool-btn" class="map-tool-btn" type="button" aria-pressed="false" title="Erase drawing">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M18.5 13.5 9.3 4.3a1.5 1.5 0 0 0-2.1 0L3.3 8.2a1.5 1.5 0 0 0 0 2.1l7.4 7.4h4.4zM7 21h14" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/></svg>
+            Eraser
+          </button>
+          <button id="laser-tool-btn" class="map-tool-btn" type="button" aria-pressed="false" title="Point at the map with a laser (leaves no marks)">
+            <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="3" fill="currentColor"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4M5 5l2.8 2.8M16.2 16.2 19 19M19 5l-2.8 2.8M7.8 16.2 5 19" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            Laser
+          </button>
+          <button id="pen-clear-btn" class="map-tool-btn map-tool-clear-btn hidden" type="button" title="Clear drawing">Clear</button>
+        </div>
+        <!-- Shown only while the Pen (not Eraser) is the active tool -- see
+             map_app.js's own setActiveTool/renderPenColorRow. Each swatch is
+             just its own color as a background, no icon/label -- clicking
+             one sets currentPenColor (what NEW strokes draw in from then on;
+             existing ink keeps whatever color it was actually drawn with,
+             same as any real multi-color whiteboard/annotation tool). -->
+        <div class="pen-color-row hidden" id="pen-color-row"></div>
+      </div>
+      <div id="swing-controls" class="swing-controls" hidden>
+        <button id="swing-back" type="button">&larr; U.S. map</button>
+        <span class="swing-trend-title">2026 general trend</span>
+        <div role="group" aria-label="Swing map layout">
+          <button type="button" data-swing-view="GEOGRAPHIC" class="active">Geographic</button>
+          <button type="button" data-swing-view="TREE">Treemap</button>
+        </div>
+        <div id="swing-status" role="status"></div>
+      </div>
+      <section id="swing-key" class="swing-key" aria-label="Swing map key" hidden></section>
+      <canvas id="pen-canvas" class="pen-canvas"></canvas>
+      <div id="pen-cursor-dot" class="pen-cursor-dot hidden"></div>
       <div class="zoom-control hidden" id="zoom-control">
-        <button id="zoom-in-btn" class="zoom-btn" type="button" aria-label="Zoom in">+</button>
-        <input type="range" id="zoom-slider" class="zoom-slider" min="1" max="8" step="0.1" value="1" aria-label="Zoom level" />
-        <button id="zoom-out-btn" class="zoom-btn" type="button" aria-label="Zoom out">&minus;</button>
+        <button id="recenter-btn" class="recenter-btn" type="button">Re-center map</button>
+        <div class="zoom-btn-stack">
+          <button id="zoom-in-btn" class="zoom-btn" type="button" aria-label="Zoom in">+</button>
+          <button id="zoom-out-btn" class="zoom-btn" type="button" aria-label="Zoom out">&minus;</button>
+        </div>
+      </div>
+      <!-- Parliamentary-election map components (overseas constituencies, national seat lists): they ride on the map, panning
+           and zooming with it (map_app.js syncs this layer's transform to the zoom transform). -->
+      <div class="map-widget-layer" id="map-widget-layer">
+      <div class="spain-overseas-panel" id="spain-overseas-panel">
+        <div class="spain-overseas-insets">
+          <div class="spain-inset-box" id="spain-ceuta-inset">
+            <svg id="spain-ceuta-svg"></svg>
+<div class="inset-box-label">Ceuta</div>
+          </div>
+          <div class="spain-inset-box" id="spain-melilla-inset">
+            <svg id="spain-melilla-svg"></svg>
+<div class="inset-box-label">Melilla</div>
+          </div>
+          <div class="spain-inset-box" id="spain-laspalmas-inset">
+            <svg id="spain-laspalmas-svg"></svg>
+<div class="inset-box-label">Las Palmas</div>
+          </div>
+          <div class="spain-inset-box" id="spain-santacruz-inset">
+            <svg id="spain-santacruz-svg"></svg>
+<div class="inset-box-label">Santa Cruz de Tenerife</div>
+          </div>
+        </div>
+      </div>
+      <div class="algeria-overseas-panel" id="algeria-overseas-panel">
+        <div class="algeria-zones-header">
+          <span>Diaspora Zones</span>
+        </div>
+        <div class="algeria-overseas-insets" id="algeria-overseas-insets"></div>
+      </div>
+      <div class="denmark-overseas-panel" id="denmark-overseas-panel">
+        <div class="denmark-overseas-insets" id="denmark-overseas-insets">
+          <div class="denmark-faroe-inset" id="denmark-faroe-inset">
+            <svg id="denmark-faroe-svg"></svg>
+<div class="inset-box-label">Faroe Islands</div>
+          </div>
+          <div class="denmark-greenland-inset" id="denmark-greenland-inset">
+            <svg id="denmark-greenland-svg"></svg>
+<div class="inset-box-label">Greenland</div>
+          </div>
+          <div class="denmark-bornholm-inset" id="denmark-bornholm-inset">
+            <svg id="denmark-bornholm-svg"></svg>
+<div class="inset-box-label">Bornholm</div>
+          </div>
+        </div>
+      </div>
+      <!-- Placed on its own (clear of Denmark, below the insets) so it can grow as large as the free space allows. -->
+      <div class="national-seat-panel" id="denmark-leveling-seats-panel">
+        <div class="national-seat-panel-title">Leveling Seats</div>
+        <div class="national-seat-grid" id="denmark-leveling-seats-grid"></div>
+        <div class="national-seat-legend" id="denmark-leveling-seats-legend"></div>
+      </div>
+      <div class="national-seat-panel corner-seat-panel" id="malta-gender-corrective-seats-panel">
+        <div class="national-seat-panel-title">Gender-Corrective Seats</div>
+        <div class="national-seat-grid" id="malta-gender-corrective-seats-grid"></div>
+        <div class="national-seat-legend" id="malta-gender-corrective-seats-legend"></div>
+      </div>
+      <div class="national-seat-panel corner-seat-panel" id="thailand-partylist-seats-panel">
+        <button type="button" class="national-seat-panel-toggle" id="thailand-partylist-seats-toggle" aria-expanded="true" aria-label="Toggle party-list seats visibility">
+          <span>Party-List Seats</span>
+          <span class="national-seat-panel-caret">&#9662;</span>
+        </button>
+        <div class="national-seat-grid" id="thailand-partylist-seats-grid"></div>
+        <div class="national-seat-legend" id="thailand-partylist-seats-legend"></div>
+      </div>
+      <div class="national-seat-panel corner-seat-panel" id="nepal-partylist-seats-panel">
+        <button type="button" class="national-seat-panel-toggle" id="nepal-partylist-seats-toggle" aria-expanded="true" aria-label="Toggle party-list seats visibility">
+          <span>Party-List Seats</span>
+          <span class="national-seat-panel-caret">&#9662;</span>
+        </button>
+        <div class="national-seat-grid" id="nepal-partylist-seats-grid"></div>
+        <div class="national-seat-legend" id="nepal-partylist-seats-legend"></div>
+      </div>
+      <div class="national-seat-panel corner-seat-panel" id="germany-partylist-seats-panel">
+        <button type="button" class="national-seat-panel-toggle" id="germany-partylist-seats-toggle" aria-expanded="true" aria-label="Toggle party-list seats visibility">
+          <span>Party-List Seats</span>
+          <span class="national-seat-panel-caret">&#9662;</span>
+        </button>
+        <div class="national-seat-grid" id="germany-partylist-seats-grid"></div>
+        <div class="national-seat-legend" id="germany-partylist-seats-legend"></div>
+      </div>
+      <div class="national-seat-panel corner-seat-panel" id="sweden-leveling-seats-panel">
+        <button type="button" class="national-seat-panel-toggle" id="sweden-leveling-seats-toggle" aria-expanded="true" aria-label="Toggle leveling seats visibility">
+          <span>Leveling Seats</span>
+          <span class="national-seat-panel-caret">&#9662;</span>
+        </button>
+        <div class="national-seat-grid" id="sweden-leveling-seats-grid"></div>
+        <div class="national-seat-legend" id="sweden-leveling-seats-legend"></div>
+      </div>
+      <div class="national-seat-panel corner-seat-panel" id="morocco-partylist-seats-panel">
+        <button type="button" class="national-seat-panel-toggle" id="morocco-partylist-seats-toggle" aria-expanded="true" aria-label="Toggle House of Representatives seats visibility">
+          <span>House of Representatives Seats</span>
+          <span class="national-seat-panel-caret">&#9662;</span>
+        </button>
+        <div class="national-seat-grid" id="morocco-partylist-seats-grid"></div>
+        <div class="national-seat-legend" id="morocco-partylist-seats-legend"></div>
+      </div>
+      <div class="national-seat-panel corner-seat-panel" id="russia-partylist-seats-panel">
+        <div class="national-seat-panel-title">State Duma Seats (List + District)</div>
+        <div class="national-seat-grid" id="russia-partylist-seats-grid"></div>
+        <div class="national-seat-legend" id="russia-partylist-seats-legend"></div>
+      </div>
+      <div class="national-seat-panel corner-seat-panel" id="nz-partylist-panel">
+        <div class="national-seat-panel-title">Party-List Seats</div>
+        <div class="national-seat-grid" id="nz-partylist-grid"></div>
+        <div class="national-seat-legend" id="nz-partylist-rows"></div>
+      </div>
+      <div class="japan-okinawa-inset" id="japan-okinawa-inset">
+        <svg id="japan-okinawa-svg"></svg>
+        <svg id="japan-okinawa-outlying-svg" class="japan-okinawa-outlying-svg"></svg>
+        <div class="inset-box-label">Okinawa</div>
+      </div>
       </div>
     </div>
     <aside class="county-panel" id="county-panel">
       <div class="color-mode-toggle" id="color-mode-toggle">
         <span class="color-mode-label">Shade by</span>
-        <button data-mode="MARGIN" class="active" type="button">% Margin</button>
-        <button data-mode="RAW" type="button">Raw</button>
+        <button data-mode="MARGIN" class="active" type="button">Candidate Strength</button>
+        <button data-mode="RAW" type="button">Flat</button>
+        <button data-mode="VOTES_LEFT" type="button">Votes Left</button>
       </div>
       <div class="county-select-mode-toggle" id="county-select-mode-toggle">
         <span class="county-select-mode-label">Map Selection Mode</span>
         <button data-select-mode="single" class="active" type="button">Single</button>
         <button data-select-mode="multi" type="button">Multiselect</button>
       </div>
+      <div class="county-select-mode-toggle" id="map-type-toggle">
+        <span class="county-select-mode-label">Map Type</span>
+        <button data-map-type="GEOGRAPHIC" class="active" type="button">Geographic Map</button>
+        <button data-map-type="TREE" type="button">Tree Map</button>
+      </div>
+      <div class="county-select-mode-toggle" id="subdivision-toggle">
+        <span class="county-select-mode-label">Subdivision by</span>
+        <button data-subdivision="COUNTY" class="active" type="button">County</button>
+        <button data-subdivision="MUNICIPALITY" type="button">Municipality</button>
+      </div>
       <p class="county-select-mode-hotkeys" id="county-select-mode-hotkeys">Multiselect hotkeys: <kbd>F</kbd> add hovered county &middot; <kbd>D</kbd> remove hovered county &middot; <kbd>R</kbd> clear selection</p>
+      <div id="peru-candidate-list" class="peru-candidate-list"></div>
+      <div id="colombia-candidate-list" class="peru-candidate-list"></div>
+      <div id="portugal-candidate-list" class="peru-candidate-list"></div>
+      <div id="costarica-candidate-list" class="peru-candidate-list"></div>
+      <div id="uk-candidate-list" class="peru-candidate-list"></div>
+      <div id="scotland-candidate-list" class="peru-candidate-list"></div>
+      <div id="senedd-candidate-list" class="peru-candidate-list"></div>
+      <div id="brazil-candidate-list" class="peru-candidate-list"></div>
+      <div id="hungary-candidate-list" class="peru-candidate-list"></div>
+      <div id="thailand-candidate-list" class="peru-candidate-list"></div>
+      <div id="malta-candidate-list" class="peru-candidate-list"></div>
+      <div id="denmark-candidate-list" class="peru-candidate-list"></div>
+      <div id="faroe-candidate-list" class="peru-candidate-list"></div>
+      <div id="japan-candidate-list" class="peru-candidate-list"></div>
+      <div id="iceland-candidate-list" class="peru-candidate-list"></div>
+      <div id="barbados-candidate-list" class="peru-candidate-list"></div>
+      <div id="nepal-candidate-list" class="peru-candidate-list"></div>
+      <div id="germany-candidate-list" class="peru-candidate-list"></div>
+      <div id="canada-province-summary" class="peru-candidate-list"></div>
+      <div id="sweden-candidate-list" class="peru-candidate-list"></div>
+      <div id="sweden-seats-panel" class="peru-candidate-list"></div>
+      <div id="russia-candidate-list" class="peru-candidate-list"></div>
+      <div id="morocco-candidate-list" class="peru-candidate-list"></div>
+      <div id="algeria-candidate-list" class="peru-candidate-list"></div>
+      <div id="antigua-candidate-list" class="peru-candidate-list"></div>
+      <div id="kazakhstan-candidate-list" class="peru-candidate-list"></div>
+      <div id="latvia-candidate-list" class="peru-candidate-list"></div>
+      <div id="bulgaria-candidate-list" class="peru-candidate-list"></div>
+      <div id="israel-candidate-list" class="peru-candidate-list"></div>
+      <div id="serbia-candidate-list" class="peru-candidate-list"></div>
+      <div id="france-candidate-list" class="peru-candidate-list"></div>
+      <div id="italy-candidate-list" class="peru-candidate-list"></div>
+      <div id="poland-candidate-list" class="peru-candidate-list"></div>
+      <div id="slovakia-candidate-list" class="peru-candidate-list"></div>
+      <div id="andorra-candidate-list" class="peru-candidate-list"></div>
+      <div id="slovenia-candidate-list" class="peru-candidate-list"></div>
+      <div id="estonia-candidate-list" class="peru-candidate-list"></div>
+      <div id="mongolia-candidate-list" class="peru-candidate-list"></div>
+      <div id="legislative-candidate-list" class="peru-candidate-list"></div>
+      <div id="presidential-candidate-list" class="peru-candidate-list"></div>
+      <div id="combined-candidate-list" class="peru-candidate-list"></div>
+      <div id="switzerland-candidate-list" class="peru-candidate-list"></div>
+      <div id="elsalvador-candidate-list" class="peru-candidate-list"></div>
+      <div id="australia-candidate-list" class="peru-candidate-list"></div>
+      <div id="nz-party-vote-summary" class="peru-candidate-list"></div>
+      <div id="spain-candidate-list" class="peru-candidate-list"></div>
+      <div id="county-panel-content">
       <div id="race-summary"><p class="hint">Select a race to see results.</p></div>
       <div id="polling-summary"></div>
+      <div id="fundraising-summary"></div>
+      </div>
     </aside>
   </div>
-  <section id="national-polling-panel" class="national-polling-panel">
-    <h2>Generic Congressional Ballot</h2>
-    <div id="national-polling-summary"></div>
-  </section>
   <div id="banner" class="banner" style="display:none;"></div>
+  <div id="country-results-panel" class="country-results-panel" style="display:none;">
+    <button type="button" id="country-results-close" class="country-results-close" aria-label="Close">&times;</button>
+    <div id="country-results-body"></div>
+  </div>
 {% endblock %}
 {% block scripts %}
-  <script>window.INITIAL_STATE_FIPS = {{ initial_state_fips_json | safe }};</script>
+  <script nonce="{{ csp_nonce(request) }}">window.INITIAL_STATE_FIPS = {{ initial_state_fips | tojson }};</script>
+  <script nonce="{{ csp_nonce(request) }}">window.LEGISLATIVE_MANIFEST = {{ legislative_manifest() | tojson }};</script>
+  <script nonce="{{ csp_nonce(request) }}">window.PRESIDENTIAL_MANIFEST = {{ presidential_manifest() | tojson }};</script>
+  <script nonce="{{ csp_nonce(request) }}">window.COMBINED_MANIFEST = {{ combined_manifest() | tojson }};</script>
+  <script nonce="{{ csp_nonce(request) }}">
+    // Cache-busting query values for the static GeoJSON data files map_app.js
+    // fetches at runtime (world_countries.geojson etc.) -- same mtime-based
+    // versioning as the ?v= on this page's own CSS/JS below, just plumbed
+    // through as data since a fetch() URL inside a .js file can't reach the
+    // static_version() Jinja helper directly. Without this, editing one of
+    // these files (as peru_regions.geojson's ring-winding fix did) doesn't
+    // change its URL, so a browser that already cached the old copy can go
+    // on serving it indefinitely regardless of the server-side fix.
+    window.STATIC_DATA_VERSIONS = {
+      "world_countries.geojson": "{{ static_version('data/world_countries.geojson') }}",
+      "world_lakes.geojson": "{{ static_version('data/world_lakes.geojson') }}",
+      "world_countries_detailed.geojson": "{{ static_version('data/world_countries_detailed.geojson') }}",
+      "peru_regions.geojson": "{{ static_version('data/peru_regions.geojson') }}",
+      "colombia_departments.geojson": "{{ static_version('data/colombia_departments.geojson') }}",
+      "portugal_regions.geojson": "{{ static_version('data/portugal_regions.geojson') }}",
+      "uk_constituencies.geojson": "{{ static_version('data/uk_constituencies.geojson') }}",
+      "barbados_constituencies.geojson": "{{ static_version('data/barbados_constituencies.geojson') }}",
+      "barbados_results.json": "{{ static_version('data/barbados_results.json') }}",
+      "costarica_provinces.geojson": "{{ static_version('data/costarica_provinces.geojson') }}",
+      "costarica_isladelcoco.geojson": "{{ static_version('data/costarica_isladelcoco.geojson') }}",
+      "sweden_districts.geojson": "{{ static_version('data/sweden_districts.geojson') }}",
+      "sweden_country.geojson": "{{ static_version('data/sweden_country.geojson') }}",
+      "sweden_results.json": "{{ static_version('data/sweden_results.json') }}",
+      "sweden_precincts.geojson": "{{ static_version('data/sweden_precincts.geojson') }}",
+      "sweden_precinct_results.json": "{{ static_version('data/sweden_precinct_results.json') }}",
+      "uk_holborn_stpancras.json": "{{ static_version('data/uk_holborn_stpancras.json') }}",
+      "russia_annexed_regions.geojson": "{{ static_version('data/russia_annexed_regions.geojson') }}",
+      "russia_regions.geojson": "{{ static_version('data/russia_regions.geojson') }}",
+      "russia_country.geojson": "{{ static_version('data/russia_country.geojson') }}",
+      "timezone_lines_russia.geojson": "{{ static_version('data/timezone_lines_russia.geojson') }}",
+      "timezone_lines_russia_districts.geojson": "{{ static_version('data/timezone_lines_russia_districts.geojson') }}",
+      "timezone_lines_canada_bc.geojson": "{{ static_version('data/timezone_lines_canada_bc.geojson') }}",
+      "timezone_lines_canada_quebec.geojson": "{{ static_version('data/timezone_lines_canada_quebec.geojson') }}",
+      "timezone_lines_brazil.geojson": "{{ static_version('data/timezone_lines_brazil.geojson') }}",
+      "russia_districts.geojson": "{{ static_version('data/russia_districts.geojson') }}",
+      "russia_duma_results.json": "{{ static_version('data/russia_duma_results.json') }}",
+      "morocco_regions.geojson": "{{ static_version('data/morocco_regions.geojson') }}",
+      "morocco_constituencies.geojson": "{{ static_version('data/morocco_constituencies.geojson') }}",
+      "morocco_country.geojson": "{{ static_version('data/morocco_country.geojson') }}",
+      "morocco_election_results.json": "{{ static_version('data/morocco_election_results.json') }}",
+      "algeria_wilayas.geojson": "{{ static_version('data/algeria_wilayas.geojson') }}",
+      "algeria_country.geojson": "{{ static_version('data/algeria_country.geojson') }}",
+      "france_regions.geojson": "{{ static_version('data/france_regions.geojson') }}",
+      "algeria_election_results.json": "{{ static_version('data/algeria_election_results.json') }}",
+      "antigua_constituencies.geojson": "{{ static_version('data/antigua_constituencies.geojson') }}",
+      "antigua_country.geojson": "{{ static_version('data/antigua_country.geojson') }}",
+      "antigua_election_results.json": "{{ static_version('data/antigua_election_results.json') }}",
+      "kazakhstan_regions.geojson": "{{ static_version('data/kazakhstan_regions.geojson') }}",
+      "kazakhstan_country.geojson": "{{ static_version('data/kazakhstan_country.geojson') }}",
+      "kazakhstan_election_results.json": "{{ static_version('data/kazakhstan_election_results.json') }}",
+      "latvia_constituencies.geojson": "{{ static_version('data/latvia_constituencies.geojson') }}",
+      "latvia_municipalities.geojson": "{{ static_version('data/latvia_municipalities.geojson') }}",
+      "latvia_country.geojson": "{{ static_version('data/latvia_country.geojson') }}",
+      "latvia_results.json": "{{ static_version('data/latvia_results.json') }}",
+      "bulgaria_mmcs.geojson": "{{ static_version('data/bulgaria_mmcs.geojson') }}",
+      "bulgaria_units.geojson": "{{ static_version('data/bulgaria_units.geojson') }}",
+      "bulgaria_country.geojson": "{{ static_version('data/bulgaria_country.geojson') }}",
+      "bulgaria_results.json": "{{ static_version('data/bulgaria_results.json') }}",
+      "bulgaria_candidates.json": "{{ static_version('data/bulgaria_candidates.json') }}",
+      "bulgaria_polls.json": "{{ static_version('data/bulgaria_polls.json') }}",
+      "spain_outgoing.json": "{{ static_version('data/spain_outgoing.json') }}",
+      "serbia_municipalities.geojson": "{{ static_version('data/serbia_municipalities.geojson') }}",
+      "france_departments.geojson": "{{ static_version('data/france_departments.geojson') }}",
+      "france_candidates.json": "{{ static_version('data/france_candidates.json') }}",
+      "france_cities.json": "{{ static_version('data/france_cities.json') }}",
+      "italy_constituencies.geojson": "{{ static_version('data/italy_constituencies.geojson') }}",
+      "elsalvador_departments.geojson": "{{ static_version('data/elsalvador_departments.geojson') }}",
+      "elsalvador_parties.json": "{{ static_version('data/elsalvador_parties.json') }}",
+      "elsalvador_candidates.json": "{{ static_version('data/elsalvador_candidates.json') }}",
+      "elsalvador_polls.json": "{{ static_version('data/elsalvador_polls.json') }}",
+      "elsalvador_cities.json": "{{ static_version('data/elsalvador_cities.json') }}",
+      "italy_parties.json": "{{ static_version('data/italy_parties.json') }}",
+      "italy_polls.json": "{{ static_version('data/italy_polls.json') }}",
+      "poland_constituencies.geojson": "{{ static_version('data/poland_constituencies.geojson') }}",
+      "poland_parties.json": "{{ static_version('data/poland_parties.json') }}",
+      "poland_polls.json": "{{ static_version('data/poland_polls.json') }}",
+      "slovakia_regions.geojson": "{{ static_version('data/slovakia_regions.geojson') }}",
+      "slovakia_parties.json": "{{ static_version('data/slovakia_parties.json') }}",
+      "slovakia_polls.json": "{{ static_version('data/slovakia_polls.json') }}",
+      {% for ev in combined_manifest().events %}
+      "com_{{ ev.key }}_units.geojson": "{{ static_version('data/com_' ~ ev.key ~ '_units.geojson') }}",
+      {% if ev.offices[0].candidates %}"com_{{ ev.key }}_president_candidates.json": "{{ static_version('data/com_' ~ ev.key ~ '_president_candidates.json') }}",{% endif %}
+            {% endfor %}
+      {% for ev in presidential_manifest().events %}
+      "pres_{{ ev.key }}_units.geojson": "{{ static_version('data/pres_' ~ ev.key ~ '_units.geojson') }}",
+      "pres_{{ ev.key }}_candidates.json": "{{ static_version('data/pres_' ~ ev.key ~ '_candidates.json') }}",
+      {% if ev.cities %}"pres_{{ ev.key }}_cities.json": "{{ static_version('data/pres_' ~ ev.key ~ '_cities.json') }}",{% endif %}
+      {% endfor %}
+      {% for ev in legislative_manifest().events %}
+      "leg_{{ ev.key }}_units.geojson": "{{ static_version('data/leg_' ~ ev.key ~ '_units.geojson') }}",
+      {% if not ev.noParties %}"leg_{{ ev.key }}_parties.json": "{{ static_version('data/leg_' ~ ev.key ~ '_parties.json') }}",{% endif %}
+      {% endfor %}
+      "mongolia_aimags.geojson": "{{ static_version('data/mongolia_aimags.geojson') }}",
+      "mongolia_candidates.json": "{{ static_version('data/mongolia_candidates.json') }}",
+      "mongolia_cities.json": "{{ static_version('data/mongolia_cities.json') }}",
+      "estonia_constituencies.geojson": "{{ static_version('data/estonia_constituencies.geojson') }}",
+      "estonia_parties.json": "{{ static_version('data/estonia_parties.json') }}",
+      "estonia_polls.json": "{{ static_version('data/estonia_polls.json') }}",
+      "slovenia_municipalities.geojson": "{{ static_version('data/slovenia_municipalities.geojson') }}",
+      "slovenia_cities.json": "{{ static_version('data/slovenia_cities.json') }}",
+      "slovenia_candidates.json": "{{ static_version('data/slovenia_candidates.json') }}",
+      "andorra_parishes.geojson": "{{ static_version('data/andorra_parishes.geojson') }}",
+      "andorra_parties.json": "{{ static_version('data/andorra_parties.json') }}",
+      "switzerland_cantons.geojson": "{{ static_version('data/switzerland_cantons.geojson') }}",
+      "switzerland_parties.json": "{{ static_version('data/switzerland_parties.json') }}",
+      "france_polls.json": "{{ static_version('data/france_polls.json') }}",
+      "australia_states.geojson": "{{ static_version('data/australia_states.geojson') }}",
+      "australia_sa_districts.geojson": "{{ static_version('data/australia_sa_districts.geojson') }}",
+      "australia_sa_election_results.json": "{{ static_version('data/australia_sa_election_results.json') }}",
+      "australia_vic_districts.geojson": "{{ static_version('data/australia_vic_districts.geojson') }}",
+      "australia_vic_election_results.json": "{{ static_version('data/australia_vic_election_results.json') }}",
+      "israel_regions.geojson": "{{ static_version('data/israel_regions.geojson') }}",
+      "israel_cities.json": "{{ static_version('data/israel_cities.json') }}",
+      "israel_country.geojson": "{{ static_version('data/israel_country.geojson') }}",
+      "israel_election_results.json": "{{ static_version('data/israel_election_results.json') }}",
+      "us_senate_balance.json": "{{ static_version('data/us_senate_balance.json') }}",
+      "us_house_balance.json": "{{ static_version('data/us_house_balance.json') }}",
+      "state_legislature_balance.json": "{{ static_version('data/state_legislature_balance.json') }}",
+      "brazil_polls.json": "{{ static_version('data/brazil_polls.json') }}",
+      "brazil_election_results.json": "{{ static_version('data/brazil_election_results.json') }}",
+      "brazil_states.geojson": "{{ static_version('data/brazil_states.geojson') }}",
+      /* Real, confirmed gap (2026-10-06): a user-reported "map still shows
+         the old, already-fixed-server-side Brazil results" bug traced back
+         to brazil_election_results.json/brazil_states.geojson (just added
+         above) never having been added here at all -- staticDataUrl's own
+         versioning only works for a file actually listed in this object, so
+         these two were silently falling back to an unversioned, cacheable
+         URL (confirmed live: `cache-control: public, max-age=3600` on that
+         endpoint) that a browser could keep serving for up to an hour after
+         any server-side rebuild, restart or not. The same scripted
+         comparison that caught those two (every staticDataUrl("...") call
+         in map_app.js vs. every key already listed here) found 41 more real
+         files across Denmark/Faroe/Greenland/Hungary/Iceland/Japan/Malta/
+         Nepal/Scotland/Senedd/Thailand with the exact same gap -- added
+         below rather than left for each of those to hit the same bug
+         independently later. */
+      "denmark_districts.geojson": "{{ static_version('data/denmark_districts.geojson') }}",
+      "denmark_faroe_folketing.json": "{{ static_version('data/denmark_faroe_folketing.json') }}",
+      "denmark_greenland_folketing.json": "{{ static_version('data/denmark_greenland_folketing.json') }}",
+      "denmark_national_results.json": "{{ static_version('data/denmark_national_results.json') }}",
+      "denmark_opstillingskreds_results.json": "{{ static_version('data/denmark_opstillingskreds_results.json') }}",
+      "denmark_opstillingskredse.geojson": "{{ static_version('data/denmark_opstillingskredse.geojson') }}",
+      "denmark_results.json": "{{ static_version('data/denmark_results.json') }}",
+      "faroe_national_results.json": "{{ static_version('data/faroe_national_results.json') }}",
+      "faroe_regions.geojson": "{{ static_version('data/faroe_regions.geojson') }}",
+      "faroe_results.json": "{{ static_version('data/faroe_results.json') }}",
+      "greenland_kommune_results.json": "{{ static_version('data/greenland_kommune_results.json') }}",
+      "greenland_kommuner.geojson": "{{ static_version('data/greenland_kommuner.geojson') }}",
+      "hungary_constituencies.geojson": "{{ static_version('data/hungary_constituencies.geojson') }}",
+      "hungary_municipalities.geojson": "{{ static_version('data/hungary_municipalities.geojson') }}",
+      "hungary_municipality_results.json": "{{ static_version('data/hungary_municipality_results.json') }}",
+      "hungary_results.json": "{{ static_version('data/hungary_results.json') }}",
+      "iceland_constituencies.geojson": "{{ static_version('data/iceland_constituencies.geojson') }}",
+      "iceland_national_results.json": "{{ static_version('data/iceland_national_results.json') }}",
+      "iceland_results.json": "{{ static_version('data/iceland_results.json') }}",
+      "japan_constituencies.geojson": "{{ static_version('data/japan_constituencies.geojson') }}",
+      "japan_constituency_results.json": "{{ static_version('data/japan_constituency_results.json') }}",
+      "japan_national_results.json": "{{ static_version('data/japan_national_results.json') }}",
+      "japan_okinawa_main_island.geojson": "{{ static_version('data/japan_okinawa_main_island.geojson') }}",
+      "japan_okinawa_outlying_islands.geojson": "{{ static_version('data/japan_okinawa_outlying_islands.geojson') }}",
+      "japan_pr_block_results.json": "{{ static_version('data/japan_pr_block_results.json') }}",
+      "japan_pr_blocks.geojson": "{{ static_version('data/japan_pr_blocks.geojson') }}",
+      "japan_pr_blocks_overview.geojson": "{{ static_version('data/japan_pr_blocks_overview.geojson') }}",
+      "malta_districts.geojson": "{{ static_version('data/malta_districts.geojson') }}",
+      "malta_national_results.json": "{{ static_version('data/malta_national_results.json') }}",
+      "malta_results.json": "{{ static_version('data/malta_results.json') }}",
+      "nepal_constituencies.geojson": "{{ static_version('data/nepal_constituencies.geojson') }}",
+      "nepal_national_results.json": "{{ static_version('data/nepal_national_results.json') }}",
+      "nepal_results.json": "{{ static_version('data/nepal_results.json') }}",
+      "scotland_parliament_constituencies.geojson": "{{ static_version('data/scotland_parliament_constituencies.geojson') }}",
+      "scotland_parliament_constituency_results.json": "{{ static_version('data/scotland_parliament_constituency_results.json') }}",
+      "scotland_parliament_region_results.json": "{{ static_version('data/scotland_parliament_region_results.json') }}",
+      "scotland_parliament_regions.geojson": "{{ static_version('data/scotland_parliament_regions.geojson') }}",
+      "senedd_constituencies.geojson": "{{ static_version('data/senedd_constituencies.geojson') }}",
+      "senedd_constituency_results.json": "{{ static_version('data/senedd_constituency_results.json') }}",
+      "thailand_constituencies.geojson": "{{ static_version('data/thailand_constituencies.geojson') }}",
+      "thailand_national_results.json": "{{ static_version('data/thailand_national_results.json') }}",
+      "thailand_parties.json": "{{ static_version('data/thailand_parties.json') }}",
+      "thailand_results.json": "{{ static_version('data/thailand_results.json') }}",
+      "israel_polls.json": "{{ static_version('data/israel_polls.json') }}",
+      "nz_election_results.json": "{{ static_version('data/nz_election_results.json') }}",
+      "nz_electorates.geojson": "{{ static_version('data/nz_electorates.geojson') }}",
+      "nz_country.geojson": "{{ static_version('data/nz_country.geojson') }}",
+      "spain_provinces.geojson": "{{ static_version('data/spain_provinces.geojson') }}",
+      "spain_senate_constituencies.geojson": "{{ static_version('data/spain_senate_constituencies.geojson') }}",
+      "spain_candidacies.json": "{{ static_version('data/spain_candidacies.json') }}",
+      "bulgaria_president_results.json": "{{ static_version('data/bulgaria_president_results.json') }}",
+      "bulgaria_cities.json": "{{ static_version('data/bulgaria_cities.json') }}",
+      "spain_country.geojson": "{{ static_version('data/spain_country.geojson') }}",
+      "spain_election_results.json": "{{ static_version('data/spain_election_results.json') }}",
+      "canada_provinces.geojson": "{{ static_version('data/canada_provinces.geojson') }}",
+      "bc_ridings.geojson": "{{ static_version('data/bc_ridings.geojson') }}",
+      "bc_election_results.json": "{{ static_version('data/bc_election_results.json') }}",
+      "quebec_ridings.geojson": "{{ static_version('data/quebec_ridings.geojson') }}",
+      "quebec_election_results.json": "{{ static_version('data/quebec_election_results.json') }}",
+      "alberta_ridings.geojson": "{{ static_version('data/alberta_ridings.geojson') }}",
+      "alberta_referendum.json": "{{ static_version('data/alberta_referendum.json') }}",
+      // Germany's own 16-state map plus its 5 real 2026-Landtagswahl
+      // states' own per-constituency files -- missing here was a real,
+      // confirmed bug: with no ?v= at all, a browser that had already
+      // fetched one of these once just kept serving that exact cached
+      // response (this server's own Cache-Control: max-age=3600 on every
+      // /static/ path, see app/main.py's own _cache_static_assets) for up
+      // to an hour after the file changed on disk, regardless of how
+      // many times the underlying ingestion script was re-run -- the
+      // real cause behind Berlin's own percentages still looking wrong
+      // in a browser that had loaded the page before that fix went in.
+      "germany_states.geojson": "{{ static_version('data/germany_states.geojson') }}",
+      "germany_baden_wurttemberg_constituencies.geojson": "{{ static_version('data/germany_baden_wurttemberg_constituencies.geojson') }}",
+      "germany_rheinland_pfalz_constituencies.geojson": "{{ static_version('data/germany_rheinland_pfalz_constituencies.geojson') }}",
+      "germany_sachsen_anhalt_constituencies.geojson": "{{ static_version('data/germany_sachsen_anhalt_constituencies.geojson') }}",
+      "germany_mecklenburg_vorpommern_constituencies.geojson": "{{ static_version('data/germany_mecklenburg_vorpommern_constituencies.geojson') }}",
+      "germany_berlin_constituencies.geojson": "{{ static_version('data/germany_berlin_constituencies.geojson') }}",
+      // Same real cache-busting gap as the constituency files just above,
+      // just for the flag images themselves (see map_app.js's own
+      // versionedStaticUrl, used by setGermanyTopbarState) -- keyed by
+      // their own full relative-to-/static/ path, not a bare filename,
+      // since these live under images/ rather than data/. Berlin's own
+      // flag file was genuinely broken (invalid XML) for a while; fixing
+      // it on disk alone wasn't enough for a browser that had already
+      // cached the old broken response at this exact unversioned URL.
+      "images/flags/german_states/baden_wurttemberg.svg": "{{ static_version('images/flags/german_states/baden_wurttemberg.svg') }}",
+      "images/flags/german_states/rheinland_pfalz.svg": "{{ static_version('images/flags/german_states/rheinland_pfalz.svg') }}",
+      "images/flags/german_states/sachsen_anhalt.svg": "{{ static_version('images/flags/german_states/sachsen_anhalt.svg') }}",
+      "images/flags/german_states/mecklenburg_vorpommern.svg": "{{ static_version('images/flags/german_states/mecklenburg_vorpommern.svg') }}",
+      "images/flags/german_states/berlin.svg": "{{ static_version('images/flags/german_states/berlin.svg') }}",
+      "images/flags/canada_provinces/british_columbia.svg": "{{ static_version('images/flags/canada_provinces/british_columbia.svg') }}",
+      "images/flags/canada_provinces/quebec.svg": "{{ static_version('images/flags/canada_provinces/quebec.svg') }}",
+      "images/flags/canada_provinces/alberta.svg": "{{ static_version('images/flags/canada_provinces/alberta.svg') }}"
+    };
+  </script>
+  <script src="/static/js/world_year.js?v={{ static_version('js/world_year.js') }}"></script>
+  <script src="/static/js/state_legislative.js?v={{ static_version('js/state_legislative.js') }}"></script>
+  <script src="/static/js/country_data.js?v={{ static_version('js/country_data.js') }}"></script>
+  <script src="/static/js/live_result_motion.js?v={{ static_version('js/live_result_motion.js') }}"></script>
+  <script src="/static/js/election_night_display.js?v={{ static_version('js/election_night_display.js') }}"></script>
   <script src="/static/js/map_app.js?v={{ static_version('js/map_app.js') }}"></script>
+  <script src="/static/js/local_results_card.js?v={{ static_version('js/local_results_card.js') }}"></script>
+  <script src="/static/js/result_presentation.js?v={{ static_version('js/result_presentation.js') }}"></script>
+  <script src="/static/js/swing_maps.js?v={{ static_version('js/swing_maps.js') }}"></script>
+  <script src="/static/js/country_key.js?v={{ static_version('js/country_key.js') }}"></script>
+  <script src="/static/js/map_transitions.js?v={{ static_version('js/map_transitions.js') }}"></script>
+  {% if metternich_enabled() %}<script src="/static/js/metternich_navigation.js?v={{ static_version('js/metternich_navigation.js') }}"></script>{% endif %}
 {% endblock %}

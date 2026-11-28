@@ -3,7 +3,6 @@
 challenge, which blocks plain requests/urllib GETs (returns HTTP 202 with
 an empty JS-challenge page for GET, though HEAD oddly passes).
 """
-import sys
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 

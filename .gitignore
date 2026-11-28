@@ -8,8 +8,14 @@ scripts/.last_boot_check
 *.log
 .claude/
 .env
+.env.*
+!.env.example
 bash_commands_raw.txt
 mcp_calls_raw.txt
 ps_commands_raw.txt
 civicapi_*.json
 *.db
+
+# Local working folders (research, audits, rehearsals): large, and not part of the program
+output/
+tmp/

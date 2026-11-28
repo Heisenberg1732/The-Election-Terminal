@@ -7,8 +7,8 @@
 4. "Election today, polls close at Y ET" announcements
 5. Called non-key-race results
 6. Live non-key-race results
-7. Latest polling in key races (Senate/House/Governor)
-8. Latest election-news headlines (see ingestion/headlines.csv)
+7. Latest election-news headlines (see ingestion/headlines.csv); polling stories are left out
+   of the US ticker -- it carries results, not polls
 
 "Has an election happened/is it live" is always derived from poll-close
 time vs. now (see calendar_service), never from stored Race.status alone,
@@ -17,19 +17,30 @@ completed election look upcoming, and "final" must come from the results
 themselves — see _round_summary's identical is_final derivation in
 app/api/routes_map.py — not a separately-stored status flag).
 
-Results/election-day items only appear during a race's "live window" — from
+Results/election-day items for ordinary races only appear during a race's "live window" — from
 midnight ET on its election_date through 6:00 AM ET the next morning (see
-_in_live_window) — matching the requested "cycles all night, then reverts
-to normal polls/headlines cycling" behavior.
+_in_live_window). A major battleground (key) race keeps its result on the ticker
+for KEY_RACE_RESULT_DAYS after election day, so the closest, most-watched
+contests stay on the ticker while they are being counted and after they are called.
+
+build_ticker_items above is the US-scoped ticker (shown once a real country
+is on screen — see app/static/js/map_app.js's setWorldNavVisible/
+window.tickerScope). build_world_ticker_items is the World Map's own ticker
+— real, cited international election headlines only (see Headline.country),
+not the results/polls-closed categories above, since this app
+has no real vote data for any country but the US.
 """
 from __future__ import annotations
 
+import re
 from datetime import date, datetime, timedelta
 from typing import Any
 
+from sqlalchemy import and_, or_
 from sqlalchemy.orm import Session, joinedload
 
 from app.models.election import (
+    STATE_LEGISLATIVE_OFFICE_TYPES,
     Candidate,
     ElectionType,
     Headline,
@@ -37,13 +48,20 @@ from app.models.election import (
     OfficeType,
     PollClose,
     Race,
+    RaceStatus,
     ResultSnapshot,
 )
-from app.services import calendar_service, polling_service
+from app.services import calendar_service, polling_service, race_calling_service
+from app.services.snapshot_selection import authoritative_snapshots
 
 HEADLINE_LOOKBACK_DAYS = 30
 HEADLINE_LIMIT = 8
+WORLD_HEADLINE_LIMIT = 36
+WORLD_HEADLINE_LOOKBACK_DAYS = 60
+WORLD_US_HEADLINE_CAP = 3
 KEY_RACE_OFFICE_TYPES = (OfficeType.SENATE, OfficeType.HOUSE, OfficeType.GOVERNOR)
+KEY_RACE_RESULT_DAYS = 14                # how long after election day a battleground race's result stays on the ticker
+_POLL_STORY = re.compile(r"poll(?:s|ing|ster|sters)?", re.IGNORECASE)
 
 
 def _in_live_window(election_date: date, now_et: datetime) -> bool:
@@ -85,7 +103,6 @@ def _order_items(
     results: list[dict],
     polls_closed: list[dict],
     election_today: list[dict],
-    key_polls: list[dict],
     headlines: list[dict],
 ) -> list[dict]:
     """Pure priority ordering over already-fetched plain item dicts."""
@@ -93,7 +110,7 @@ def _order_items(
     live_key = [i for i in results if i["kind"] == "result_live" and i["is_key"]]
     called_other = [i for i in results if i["kind"] == "result_called" and not i["is_key"]]
     live_other = [i for i in results if i["kind"] == "result_live" and not i["is_key"]]
-    return called_key + live_key + polls_closed + election_today + called_other + live_other + key_polls + headlines
+    return called_key + live_key + polls_closed + election_today + called_other + live_other + headlines
 
 
 def _result_items(db: Session, now_et: datetime) -> list[dict]:
@@ -102,38 +119,41 @@ def _result_items(db: Session, now_et: datetime) -> list[dict]:
     candidate reduction _round_summary uses in app/api/routes_map.py.
     """
     today = now_et.date()
+    not_legislative = ~Race.office.has(Office.type.in_(STATE_LEGISLATIVE_OFFICE_TYPES))
     races = (
         db.query(Race)
         .join(Office)
         .options(joinedload(Race.office).joinedload(Office.state))
-        .filter(Race.election_date.in_([today, today - timedelta(days=1)]))
+        .filter(not_legislative, or_(
+            Race.election_date.in_([today, today - timedelta(days=1)]),
+            # a battleground race stays on the ticker after the live window: its general election, up to KEY_RACE_RESULT_DAYS back
+            and_(Office.is_key_race.is_(True), Race.election_type == ElectionType.GENERAL, Race.election_date <= today,
+                 Race.election_date >= today - timedelta(days=KEY_RACE_RESULT_DAYS)),
+        ))
         .all()
     )
 
     items: list[dict] = []
     for race in races:
-        if not _in_live_window(race.election_date, now_et):
+        in_window = _in_live_window(race.election_date, now_et)
+        if not in_window and not race.office.is_key_race:
             continue
 
-        snapshots = (
-            db.query(ResultSnapshot)
-            .filter(ResultSnapshot.race_id == race.id, ResultSnapshot.county_fips.is_(None))
-            .all()
-        )
+        # The indexed pick of the current statewide snapshot per candidate: the ticker is polled by every open page, and loading each race's whole snapshot history here (~17,500 rows
+        # a poll, ~2 s of CPU) was a measured source of input lag. Same winners as best_snapshot_per_candidate over the full history (see snapshot_selection).
+        snapshots = authoritative_snapshots(db, ResultSnapshot, race.id, statewide=True)
         if not snapshots:
             continue
 
-        latest_by_candidate: dict[int, ResultSnapshot] = {}
-        for s in snapshots:
-            cur = latest_by_candidate.get(s.candidate_id)
-            if cur is None or s.timestamp > cur.timestamp:
-                latest_by_candidate[s.candidate_id] = s
-        latest = list(latest_by_candidate.values())
+        # Most authoritative snapshot per candidate, not simply latest by
+        # timestamp -- see race_calling_service.best_snapshot_per_
+        # candidate's own docstring.
+        latest = list(race_calling_service.best_snapshot_per_candidate(snapshots).values())
         if not latest:
             continue
 
         candidates_by_id = {
-            c.id: c for c in db.query(Candidate).filter(Candidate.id.in_(latest_by_candidate.keys())).all()
+            c.id: c for c in db.query(Candidate).filter(Candidate.id.in_([s.candidate_id for s in latest])).all()
         }
         ranked = sorted(latest, key=lambda s: s.vote_pct if s.vote_pct is not None else -1, reverse=True)
         leader = ranked[0]
@@ -144,13 +164,18 @@ def _result_items(db: Session, now_et: datetime) -> list[dict]:
         state = race.office.state
         office_label = _office_label(race.office)
         is_final = all(s.is_final for s in latest)
+        called = is_final or race.status == RaceStatus.CALLED
 
-        if is_final:
-            text = f"★ CALLED: {state.name} {office_label} — {leader_cand.name} ({_party_short(leader_cand.party)}) wins"
+        if called:
+            flagged = next((s for s in latest if s.winner and candidates_by_id.get(s.candidate_id) is not None), None)
+            winner_snap = flagged or leader
+            winner_cand = candidates_by_id[winner_snap.candidate_id]
+            share = f" ({winner_snap.vote_pct * 100:.2f}%)" if winner_snap.vote_pct is not None else ""
+            text = f"★ CALLED: {state.name} {office_label} — {winner_cand.name} ({_party_short(winner_cand.party)}) wins{share}"
             kind = "result_called"
         else:
-            pct = f"{leader.vote_pct * 100:.1f}%" if leader.vote_pct is not None else "—"
-            reporting = f"{leader.pct_reporting * 100:.0f}%" if leader.pct_reporting is not None else "—"
+            pct = f"{leader.vote_pct * 100:.2f}%" if leader.vote_pct is not None else "—"
+            reporting = f"{leader.pct_reporting * 100:.2f}%" if leader.pct_reporting is not None else "—"
             text = f"{state.name} {office_label}: {leader_cand.name} ({_party_short(leader_cand.party)}) leads {pct} — {reporting} reporting"
             kind = "result_live"
 
@@ -158,7 +183,7 @@ def _result_items(db: Session, now_et: datetime) -> list[dict]:
             "id": f"result-{race.id}",
             "kind": kind,
             "is_key": race.office.is_key_race,
-            "interrupt": kind == "result_called" and race.office.is_key_race,
+            "interrupt": kind == "result_called" and race.office.is_key_race and in_window,
             "text": text,
         })
     return items
@@ -176,7 +201,7 @@ def _election_day_and_polls_closed_items(db: Session, now_et: datetime) -> tuple
         db.query(Race)
         .join(Office)
         .options(joinedload(Race.office).joinedload(Office.state))
-        .filter(Race.election_date == today)
+        .filter(Race.election_date == today, ~Race.office.has(Office.type.in_(STATE_LEGISLATIVE_OFFICE_TYPES)))
         .all()
     )
     if not races:
@@ -201,88 +226,84 @@ def _election_day_and_polls_closed_items(db: Session, now_et: datetime) -> tuple
     for state_fips, state_races in races_by_state.items():
         state = state_races[0].office.state
         pcs = poll_closes_by_state.get(state_fips, [])
-        status, next_close = calendar_service.overall_status(state_races, pcs, now_et)
+        status, next_close, next_close_election_date = calendar_service.overall_status(state_races, pcs, now_et)
         is_key = any(r.office.is_key_race for r in state_races)
 
         if status == "UPCOMING":
             when = _format_et_time(next_close) if next_close else "an unannounced time"
-            election_today_items.append({
-                "id": f"election-today-{state_fips}",
-                "kind": "election_today",
-                "is_key": is_key,
-                "interrupt": False,
-                "text": f"ELECTION TODAY: Polls in {state.name} close at {when} ET",
-            })
+            is_split = next_close_election_date is not None and calendar_service.is_split(next_close_election_date, pcs)
+            if is_split:
+                # Disclose every region's own close time rather than the
+                # single effective moment alone -- see calendar_service's
+                # module docstring on why "one time" can misrepresent a
+                # split state either way (too early for a state that
+                # withholds until fully closed, or hiding that an earlier
+                # region already has real results for one that reports
+                # progressively).
+                region_text = ", ".join(
+                    f"{r['label'] or 'part of the state'} closes at {_format_et_time(r['close_et'])} ET"
+                    for r in calendar_service.region_closes_et(next_close_election_date, pcs)
+                )
+                election_today_items.append({
+                    "id": f"election-today-{state_fips}",
+                    "kind": "election_today",
+                    "is_key": is_key,
+                    "interrupt": False,
+                    "text": f"ELECTION TODAY: {state.name} has split poll-closing times — {region_text}",
+                })
+            else:
+                election_today_items.append({
+                    "id": f"election-today-{state_fips}",
+                    "kind": "election_today",
+                    "is_key": is_key,
+                    "interrupt": False,
+                    "text": f"ELECTION TODAY: Polls in {state.name} close at {when} ET",
+                })
         elif status == "LIVE":
+            # A progressive-reporting split state (see calendar_service's
+            # module docstring; confirmed real for Kentucky) can go LIVE the
+            # moment only its FIRST region closes -- "polls have closed in
+            # {state}" would be flatly wrong while a later region is still
+            # voting, so disclose the split instead of overstating it.
+            still_open = [
+                r for r in calendar_service.region_closes_et(today, pcs)
+                if r["close_et"] > now_et
+            ]
+            if still_open:
+                open_text = ", ".join(
+                    f"{r['label'] or 'part of the state'} until {_format_et_time(r['close_et'])} ET"
+                    for r in still_open
+                )
+                text = f"POLLS CLOSED: Results beginning in parts of {state.name} — voting continues in {open_text}"
+            else:
+                text = f"POLLS CLOSED: Polls have closed in {state.name}"
             polls_closed_items.append({
                 "id": f"polls-closed-{state_fips}",
                 "kind": "polls_closed",
                 "is_key": is_key,
                 "interrupt": False,
-                "text": f"POLLS CLOSED: Polls have closed in {state.name}",
+                "text": text,
             })
     return election_today_items, polls_closed_items
 
 
-def _key_race_poll_items(db: Session) -> list[dict]:
-    """Latest aggregate polling (top two candidates) for every key
-    Senate/House/Governor race, reusing polling_service.average_polling —
-    the same house-effect-corrected averaging the per-race polling panel
-    uses (app/api/routes_map.py's race_polling)."""
-    offices = (
-        db.query(Office)
-        .options(joinedload(Office.state))
-        .filter(Office.is_key_race.is_(True), Office.type.in_(KEY_RACE_OFFICE_TYPES))
-        .all()
-    )
-    if not offices:
-        return []
+def _headline_items(
+    db: Session, now_et: datetime, *, countries: list[str] | None = None, limit: int = HEADLINE_LIMIT,
+) -> list[dict]:
+    """Real, cited headlines (see Headline's own docstring — hand-curated,
+    never a live feed) within the lookback window, newest first.
 
-    office_ids = [o.id for o in offices]
-    races = db.query(Race).filter(Race.office_id.in_(office_ids)).all()
-    races_by_office: dict[int, list[Race]] = {}
-    for r in races:
-        races_by_office.setdefault(r.office_id, []).append(r)
-
-    items: list[dict] = []
-    for office in offices:
-        office_races = races_by_office.get(office.id, [])
-        if not office_races:
-            continue
-        # Prefer the GENERAL race; fall back to the most recently-dated race
-        # on file (e.g. a primary, if no GENERAL row exists yet).
-        race = next((r for r in office_races if r.election_type == ElectionType.GENERAL), None)
-        if race is None:
-            race = max(office_races, key=lambda r: r.election_date)
-
-        result = polling_service.average_polling(db, race)
-        if not result or len(result["averaged"]) < 2:
-            continue
-        leader, second = result["averaged"][0], result["averaged"][1]
-
-        items.append({
-            "id": f"poll-{office.id}",
-            "kind": "poll",
-            "is_key": True,
-            "interrupt": False,
-            "text": (
-                f"{office.state.name} {_office_label(office)} — "
-                f"{leader['name']} ({_party_short(leader['party'])}) {leader['avg_pct'] * 100:.0f}% vs. "
-                f"{second['name']} ({_party_short(second['party'])}) {second['avg_pct'] * 100:.0f}%"
-            ),
-        })
-    return items
-
-
-def _headline_items(db: Session, now_et: datetime) -> list[dict]:
+    countries=None (the world ticker's own call — see build_world_ticker_
+    items) means every real country on file, the US included; the US
+    ticker (build_ticker_items) always passes countries=["United States"]
+    so the international rows added for the world ticker never bleed into
+    it.
+    """
     cutoff = now_et.date() - timedelta(days=HEADLINE_LOOKBACK_DAYS)
-    headlines = (
-        db.query(Headline)
-        .filter(Headline.published_at >= cutoff)
-        .order_by(Headline.published_at.desc())
-        .limit(HEADLINE_LIMIT)
-        .all()
-    )
+    query = db.query(Headline).filter(Headline.published_at >= cutoff)
+    if countries is not None:
+        query = query.filter(Headline.country.in_(countries))
+    headlines = query.order_by(Headline.published_at.desc()).limit(limit).all()
     return [
         {
             "id": f"headline-{h.id}",
@@ -299,6 +320,96 @@ def build_ticker_items(db: Session, now_utc: datetime) -> list[dict[str, Any]]:
     now_et = now_utc.astimezone(calendar_service.EASTERN)
     results = _result_items(db, now_et)
     election_today, polls_closed = _election_day_and_polls_closed_items(db, now_et)
-    key_polls = _key_race_poll_items(db)
-    headlines = _headline_items(db, now_et)
-    return _order_items(results, polls_closed, election_today, key_polls, headlines)
+    headlines = [h for h in _headline_items(db, now_et, countries=["United States"], limit=HEADLINE_LIMIT * 3) if not _POLL_STORY.search(h["text"])][:HEADLINE_LIMIT]
+    return _order_items(results, polls_closed, election_today, headlines)
+
+
+def build_world_ticker_items(db: Session, now_utc: datetime) -> list[dict[str, Any]]:
+    """The World Map's own ticker: real, cited election-news headlines
+    scattered across every country on file rather than whichever are newest
+    (which, with this app's US-heavy headline file, would be almost all US).
+    Headlines are grouped by country and dealt out round-robin, each
+    country's own newest first, with at most WORLD_US_HEADLINE_CAP US items
+    so a little US news still appears. Deliberately headlines only, not this
+    app's own live results/polls-closed/key-race-poll machinery
+    (build_ticker_items' other item categories) -- those only exist for the
+    US, and a "results" item for a country this app has no vote data for
+    would be fabricated.
+    """
+    now_et = now_utc.astimezone(calendar_service.EASTERN)
+    cutoff = now_et.date() - timedelta(days=WORLD_HEADLINE_LOOKBACK_DAYS)
+    rows = (
+        db.query(Headline)
+        .filter(Headline.published_at >= cutoff)
+        .order_by(Headline.published_at.desc(), Headline.id.desc())
+        .all()
+    )
+    by_country: dict[str, list[Headline]] = {}
+    for h in rows:
+        by_country.setdefault(h.country, []).append(h)
+    us = by_country.get("United States")
+    if us is not None:
+        by_country["United States"] = us[:WORLD_US_HEADLINE_CAP]
+    # Countries with the most recent story first, so each "round" opens with
+    # the freshest news.
+    queues = sorted(by_country.values(), key=lambda q: q[0].published_at, reverse=True)
+    picked: list[Headline] = []
+    depth = 0
+    while len(picked) < WORLD_HEADLINE_LIMIT and any(len(q) > depth for q in queues):
+        for q in queues:
+            if len(q) > depth and len(picked) < WORLD_HEADLINE_LIMIT:
+                picked.append(q[depth])
+        depth += 1
+    return [
+        {"id": f"headline-{h.id}", "kind": "headline", "is_key": False, "interrupt": False, "text": _world_headline_text(h)}
+        for h in picked
+    ]
+
+
+def _world_headline_text(h: Headline) -> str:
+    """A foreign headline that doesn't already name its country gets a
+    "Country: " prefix, since on the world ticker a line like "Would anyone
+    like to be the prime minister?" would otherwise be unplaceable. US
+    headlines and headlines that mention the country are left untouched."""
+    if h.country == "United States" or h.country.lower() in h.headline.lower():
+        return h.headline
+    return f"{h.country}: {h.headline}"
+
+
+# Map keys (map_app.js's activeCountryMap) -> the Headline.country each uses.
+COUNTRY_SCOPE_NAMES = {
+    "uk": "United Kingdom", "hungary": "Hungary", "thailand": "Thailand", "nepal": "Nepal", "malta": "Malta",
+    "denmark": "Denmark", "faroe": "Faroe Islands", "japan": "Japan", "barbados": "Barbados", "sweden": "Sweden",
+    "russia": "Russia", "morocco": "Morocco", "algeria": "Algeria", "antigua": "Antigua and Barbuda",
+    "kazakhstan": "Kazakhstan", "israel": "Israel", "nz": "New Zealand", "germany": "Germany", "spain": "Spain",
+    "portugal": "Portugal", "iceland": "Iceland", "peru": "Peru", "colombia": "Colombia", "costarica": "Costa Rica",
+    "brazil": "Brazil", "canada": "Canada", "serbia": "Serbia", "australia": "Australia", "france": "France", "italy": "Italy", "elsalvador": "El Salvador",
+    "latvia": "Latvia", "bulgaria": "Bulgaria", "poland": "Poland", "slovakia": "Slovakia", "andorra": "Andorra", "slovenia": "Slovenia", "estonia": "Estonia", "mongolia": "Mongolia", "mexico": "Mexico", "uae": "United Arab Emirates", "greece": "Greece", "montenegro": "Montenegro", "fiji": "Fiji", "png": "Papua New Guinea", "angola": "Angola", "lesotho": "Lesotho", "finland": "Finland", "burundi": "Burundi", "libya": "Libya", "kenya": "Kenya", "argentina": "Argentina", "guatemala": "Guatemala", "palestine": "Palestine", "kyrgyzstan": "Kyrgyzstan", "timor": "Timor-Leste", "switzerland": "Switzerland",
+}
+COUNTRY_HEADLINE_LIMIT = 20
+COUNTRY_HEADLINE_LOOKBACK_DAYS = 365
+
+
+def build_country_ticker_items(db: Session, now_utc: datetime, country_key: str) -> list[dict[str, Any]]:
+    """The ticker for one non-US country's own map: only headlines about that
+    country (election news and the political news shaping its elections),
+    newest first, and never any other country's -- the US included. A
+    longer lookback than the world ticker's, since a single country has far
+    fewer stories than the whole map. An unknown key returns nothing rather
+    than falling back to another scope."""
+    country = COUNTRY_SCOPE_NAMES.get(country_key)
+    if country is None:
+        return []
+    now_et = now_utc.astimezone(calendar_service.EASTERN)
+    cutoff = now_et.date() - timedelta(days=COUNTRY_HEADLINE_LOOKBACK_DAYS)
+    rows = (
+        db.query(Headline)
+        .filter(Headline.country == country, Headline.published_at >= cutoff)
+        .order_by(Headline.published_at.desc(), Headline.id.desc())
+        .limit(COUNTRY_HEADLINE_LIMIT)
+        .all()
+    )
+    return [
+        {"id": f"headline-{h.id}", "kind": "headline", "is_key": False, "interrupt": False, "text": h.headline}
+        for h in rows
+    ]

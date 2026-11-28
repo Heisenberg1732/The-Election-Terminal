@@ -1,0 +1,1061 @@
+<!-- title: 2026 Utah House of Representatives election -->
+{{Short description|none}}
+{{Distinguish|2026 United States House of Representatives elections in Utah}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=September 2025}}
+{{Infobox election
+| election_name = 2026 Utah House of Representatives election
+| country = Utah
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Utah House of Representatives election
+| previous_year = 2024
+| next_election = 2028 Utah House of Representatives election
+| next_year = 2028
+| election_date = {{Start date|2026|11|03}}
+| seats_for_election = All 75 seats in the [[Utah House of Representatives]]
+| majority_seats = 38
+| turnout = 
+| image1 = Mike Schultz September 2024.jpeg
+| image1_size = 160x160px
+| leader1 = [[Mike Schultz (politician)|Mike Schultz]]
+| party1 = Utah Republican Party
+| leader_since1 = November 15, 2023
+| leaders_seat1 = HD 12–[[Hooper, Utah|Hooper]]
+| last_election1 = 61 seats, 69.9%
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = Angela Romero, 2017-03-08, IMG 0409 (33198515501, cropped).jpg
+| image2_size = 160x160px
+| leader2 = [[Angela Romero]]
+| party2 = Utah Democratic Party
+| leader_since2 = January 17, 2023
+| leaders_seat2 = HD 25–[[Salt Lake City]]
+| last_election2 = 14 seats, 27.5%
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = 
+| map_caption = 
+| title = [[Speaker of the Utah House of Representatives|Speaker]]
+| before_election = [[Mike Schultz (politician)|Mike Schultz]]
+| before_party = Utah Republican Party
+| after_election = 
+| after_party = 
+| seats_before2 = 14
+| seats_before1 = '''61'''
+}}
+{{Elections in Utah sidebar}}
+The '''2026 Utah House of Representatives election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect members of the [[Utah House of Representatives]] in all 75 of the [[U.S. state]] of [[Utah]]'s legislative districts to serve a two-year term.<ref>{{Cite web |title=Utah House of Representatives elections, 2026 |url=https://ballotpedia.org/Utah_House_of_Representatives_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref>
+
+== Retirements ==
+=== Republicans ===
+# District 13: [[Karen M. Peterson|Karen Peterson]] is retiring.<ref name="Retirements" />
+# District 14: [[Karianne Lisonbee]] is retiring to [[2026 United States House of Representatives elections in Utah#District 2|run for Congress]].<ref name="Retirements" />
+# District 29: [[Bridger Bolinder]] is retiring.<ref name="Retirements" />
+# District 59: [[Mike Kohler]] is retiring.<ref name="Retirements" />
+# District 67: [[Christine Watkins]] is retiring to run for the [[Carbon County, Utah|Carbon County]] Commission.<ref name="Retirements">{{cite news |last1=Anderson Stern |first1=Emily |last2=Baird |first2=Addy |last3=Gehrke |first3=Robert |title=13 Utah lawmakers won’t seek reelection in 2026 — but nearly every open seat is contested |url=https://www.sltrib.com/news/politics/2026/01/14/2026-elections-utah-legislature/ |access-date=January 14, 2026 |work=The Salt Lake Tribune |date=January 14, 2026}}</ref>
+
+=== Democrats ===
+# District 21: [[Sandra Hollins]] is retiring.<ref name="Retirements" />
+# District 34: [[Carol Spackman Moss]] is retiring.<ref name="Retirements" />
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2025 Utah Forecasts |url=https://projects.statenavigate.com/25-26/states/ut/forecast.html#lower |access-date=2026-09-03 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Safe|R}}
+| August 27, 2026
+|}
+
+
+== Results ==
+{| class="wikitable"
+|+ Results of the November 3, 2026 [[Utah House of Representatives]] election<ref name="results-official">{{cite web |title=State Election Results: 2024 General Election |url=https://electionresults.utah.gov/results/public/utah/elections/general11052024 |website=State of Utah |access-date=26 March 2025}}</ref>
+|-
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidates{{efn|One candidate per district}}
+! colspan="2" | Votes
+! colspan="5" | Seats
+|-
+! {{Abbr|No.|Number}}
+! %
+! Before
+! Up
+! Won
+! After
+! +/–
+|-
+! style="background-color:{{party color|Republican Party (United States)}}" |
+| [[Utah Republican Party|Republican]]
+| align="right" | 72
+| align="right" | 
+| align="right" | %
+| align="right" | 61
+| align="right" | 61
+| align="right" | 
+| align="right" | 
+| align="right" | {{steady}}
+|-
+! style="background-color:{{party color|Democratic Party (United States)}}" |
+| [[Utah Democratic Party|Democratic]]
+| align="right" | 64
+| align="right" | 
+| align="right" | %
+| align="right" | 14
+| align="right" | 14
+| align="right" | 
+| align="right" | 
+| align="right" | {{steady}}
+|-
+! style="background-color:{{party color|Forward Party (US)}}" |
+| [[Forward Party of Utah|Utah Forward]]
+| align="right" | 15
+| align="right" | 
+| align="right" | %
+| align="right" | 0
+| align="right" | 0
+| align="right" | 
+| align="right" | 
+| align="right" | {{steady}}
+|-
+! style="background-color:{{party color|Constitution Party (US)}}" |
+| [[Constitution Party (United States)|Constitution]]
+| align="right" | 6
+| align="right" | 
+| align="right" | %
+| align="right" | 0
+| align="right" | 0
+| align="right" | 
+| align="right" | 
+| align="right" | {{steady}}
+|-
+| colspan="3" align="left" | '''Total'''
+| align="right" |'''    '''
+| align="right" |'''100.0%'''
+| align="center"| '''75'''
+| align="center"| '''75'''
+| align="center"| '''75'''
+| align="center"| '''75'''
+| align="right" | {{steady}}
+|-
+|}
+
+== Summary by district ==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! |{{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Utah - State Navigate |url=https://statenavigate.org/utah/ |website=State Navigate |access-date=26 November 2025}}</ref>!! Incumbent !! colspan="2" | Party !! Elected Delegate !! colspan="2" | Outcome
+|-
+| 1
+| {{Shading PVI|R |63.4}}
+| {{sortname|Thomas|Peterson|link=Thomas Peterson (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 2
+| {{Shading PVI|R |37.0}}
+| {{sortname|Mike|Petersen|link=Mike Petersen (Utah politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 3
+| {{Shading PVI|R |10.3}}
+| {{sortname|Jason|Thompson|link=Jason Thompson (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 4
+| {{Shading PVI|R |15.5}}
+| {{sortname|Tiara|Auxier}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 5
+| {{Shading PVI|R |47.7}}
+| {{sortname|Casey|Snider}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 6
+| {{Shading PVI|R |51.3}}
+| {{sortname|Matthew|Gwynn}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 7
+| {{Shading PVI|R |24.5}}
+| {{sortname|Ryan|Wilcox}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 8
+| {{Shading PVI|R |12.7}}
+| {{sortname|Jason|Kyle|link=Jason Kyle (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 9
+| {{Shading PVI|R |20.8}}
+| {{sortname|Jake|Sawyer}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 10
+| {{Shading PVI|R |2.9}}
+| {{sortname|Jill|Koford}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 11
+| {{Shading PVI|R |20.0}}
+| {{sortname|Katy|Hall}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 12
+| {{Shading PVI|R |42.6}}
+| {{sortname|Mike|Schultz|link=Mike Schultz (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 13
+| {{Shading PVI|R |32.0}}
+| {{sortname|Karen M.|Peterson|link=Karen M. Peterson}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 14
+| {{Shading PVI|R |32.2}}
+| {{sortname|Karianne|Lisonbee}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 15
+| {{Shading PVI|R |36.7}}
+| {{sortname|Ariel|Defay}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 16
+| {{Shading PVI|R |22.6}}
+| {{sortname|Trevor|Lee|link=Trevor Lee (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 17
+| {{Shading PVI|R |25.4}}
+| {{sortname|Stewart|Barlow}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 18
+| {{Shading PVI|R |23.2}}
+| {{sortname|Paul A.|Cutler|link=Paul A. Cutler}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 19
+| {{Shading PVI|R |14.4}}
+| {{sortname|Raymond|Ward}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 20
+| {{Shading PVI|R |7.2}}
+| {{sortname|Melissa Garff|Ballard|link=Melissa Garff Ballard}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 21
+| {{Shading PVI|D |40.3}}
+| {{sortname|Sandra|Hollins}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 22
+| {{Shading PVI|D |58.4}}
+| {{sortname|Jennifer|Dailey-Provost|}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 23
+| {{Shading PVI|D |57.9}}
+| {{sortname|Hoang|Nguyen}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 24
+| {{Shading PVI|D |63.7}}
+| {{sortname|Grant Amjad|Miller|link=Grant Amjad Miller}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 25
+| {{Shading PVI|D |20.8}}
+| {{sortname|Angela|Romero}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 26
+| {{Shading PVI|R |1.3}}
+| {{sortname|Matt|MacPherson}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 27
+| {{Shading PVI|R |6.7}}
+| {{sortname|Anthony|Loubet}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 28
+| {{Shading PVI|R |33.0}}
+| {{sortname|Nicholeen P.|Peck|link=Nicholeen P. Peck}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 29
+| {{Shading PVI|R |57.8}}
+| {{sortname|Bridger|Bolinder}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 30
+| {{Shading PVI|D |3.0}}
+| {{sortname|Jake|Fitisemanu}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 31
+| {{Shading PVI|D |14.2}}
+| {{sortname|Verona|Mauga}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 32
+| {{Shading PVI|D |48.9}}
+| {{sortname|Sahara|Hayes}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 33
+| {{Shading PVI|D |34.4}}
+| {{sortname|Doug|Owens}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 34
+| {{Shading PVI|D |27.4}}
+| {{sortname|Carol|Spackman Moss|link=Carol Spackman Moss}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 35
+| {{Shading PVI|D |18.6}}
+| {{sortname|Rosalba|Dominguez}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 36
+| {{Shading PVI|R |3.8}}
+| {{sortname|James|Dunnigan|link=James Dunnigan (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 37
+| {{Shading PVI|D |2.5}}
+| {{sortname|Ashlee|Matthews}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 38
+| {{Shading PVI|R |10.8}}
+| {{sortname|Cheryl|Acton}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 39
+| {{Shading PVI|R |4.9}}
+| {{sortname|Ken|Ivory}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 40
+| {{Shading PVI|D |17.7}}
+| {{sortname|Andrew|Stoddard}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 41
+| {{Shading PVI|D |24.1}}
+| {{sortname|Gay Lynn|Bennion|link=Gay Lynn Bennion}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Utah Democratic Party|Dem]]
+|
+|
+|
+|-
+| 42
+| {{Shading PVI|D |2.6}}
+| {{sortname|Clinton|Okerlund}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 43
+| {{Shading PVI|D|5.6}}
+| {{sortname|Steve|Eliason}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 44
+| {{Shading PVI|R |12.2}}
+| {{sortname|Jordan|Teuscher}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 45
+| {{Shading PVI|R |16.5}}
+| {{sortname|Tracy|Miller|link=Tracy Miller (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 46
+| {{Shading PVI|R |20.1}}
+| {{sortname|Calvin|Roberts|link=Calvin Roberts (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 47
+| {{Shading PVI|R |31.0}}
+| {{sortname|Mark|Strong|link=Mark Strong (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 48
+| {{Shading PVI|R |19.8}}
+| {{sortname|Doug|Fiefia}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 49
+| {{Shading PVI|R |34.5
+}}
+| {{sortname|Candice|Pierucci}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 50
+| {{Shading PVI|R |49.6}}
+| {{sortname|Stephanie|Gricius}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 51
+| {{Shading PVI|R |40.2}}
+| {{sortname|Leah|Hansen}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 52
+| {{Shading PVI|R |37.3}}
+| {{sortname|Cory|Maloy}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 53
+| {{Shading PVI|R |39.4}}
+| {{sortname|Kay|Christofferson}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 54
+| {{Shading PVI|R |47.8}}
+| {{sortname|Kristen|Chevrier}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 55
+| {{Shading PVI|R |42.0}}
+| {{sortname|Jon|Hawkins|link=Jon Hawkins (Utah politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 56
+| {{Shading PVI|R |27.8}}
+| {{sortname|Val|Peterson|link=Val Peterson (Utah politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 57
+| {{Shading PVI|R |31.0}}
+| {{sortname|Nelson|Abbott}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 58
+| {{Shading PVI|R |31.3}}
+| {{sortname|David|Shallenberger}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 59
+| {{Shading PVI|R |18.5}}
+| {{sortname|Mike|Kohler}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 60
+| {{Shading PVI|R |13.1}}
+| {{sortname|Tyler|Clancy}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 61
+| {{Shading PVI|R |25.9}}
+| {{sortname|Lisa|Shepherd}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 62
+| {{Shading PVI|R |18.1}}
+| {{sortname|Norm|Thurston}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 63
+| {{Shading PVI|R |46.9}}
+| {{sortname|Stephen L.|Whyte|link=Stephen L. Whyte}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 64
+| {{Shading PVI|R |53.5}}
+| {{sortname|Jefferson S.|Burton|link=Jefferson S. Burton}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 65
+| {{Shading PVI|R |59.6}}
+| {{sortname|Doug|Welton}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 66
+| {{Shading PVI|R |70.6}}
+| {{sortname|Troy|Shelley}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 67
+| {{Shading PVI|R |59.4}}
+| {{sortname|Christine|Watkins}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 68
+| {{Shading PVI|R |74.5}}
+| {{sortname|Scott|Chew}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 69
+| {{Shading PVI|R |28.2}}
+| {{sortname|Logan|Monson}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 70
+| {{Shading PVI|R |74.0}}
+| {{sortname|Carl|Albrecht|link=Carl Albrecht (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 71
+| {{Shading PVI|R |52.4}}
+| {{sortname|Rex|Shipp}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 72
+| {{Shading PVI|R |58.9}}
+| {{sortname|Joseph|Elison}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 73
+| {{Shading PVI|R |56.2}}
+| {{sortname|Colin|W. Jack|link=Colin W. Jack}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 74
+| {{Shading PVI|R |42.7}}
+| {{sortname|R. Neil|Walter|link=R. Neil Walter}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+| 75
+| {{Shading PVI|R |51.0}}
+| {{sortname|Walt|Brooks}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Utah Republican Party|Rep]]
+|
+|
+|
+|-
+|}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+
+{{Reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 2nd district candidates'''
+*[https://www.haggertyforutah.com/ Barbara Haggerty (D)]
+*[https://www.votemikepetersen.com/ Mike Petersen (R)]
+'''Official campaign websites for 3rd district candidates'''
+*[https://www.belmont4utah.org/ Patrick Belmont (I)]
+*[https://www.electjasonthompson.com/ Jason Thompson (R)]
+'''Official campaign websites for 4th district candidates'''
+*[https://www.tiara4utah.com/ Tiara Auxier (R)]
+*[https://www.zane4district4.com/ Zane Woolstenhulme (D)]
+'''Official campaign websites for 5th district candidates'''
+*[https://www.kendraforutah.com/ Kendra Penry (D)]
+*[https://www.caseysnider.com/ Casey Snider (R)]
+'''Official campaign websites for 6th district candidates'''
+*[https://move.forwardwith.us/ James Rich (UFP)]
+'''Official campaign websites for 7th district candidates'''
+*[https://www.electbianca.com/ Bianca Mittendorf (D)]
+'''Official campaign websites for 8th district candidates'''
+*[https://www.kimjamesforutah.org/ Kim James (D)]
+*[https://www.jasonbkyle.com/ Jason Kyle (R)]
+*[https://www.libbyforutah.com/ Libby Shelton (UFP)]
+'''Official campaign websites for 9th district candidates'''
+*[https://www.angelachoberka.com/ Angela Choberka (D)]
+'''Official campaign websites for 10th district candidates'''
+*[https://www.votejimalvey.com/ Jim Alvey (R)]
+*[https://www.rosemarylesser.com/ Rosemary Lesser (D)]
+'''Official campaign websites for 11th district candidates'''
+*[https://www.votedavecalder.com/ Dave Calder (D)]
+*[https://www.katyhallutah.com/ Katy Hall (R)]
+'''Official campaign websites for 12th district candidates'''
+*[https://www.electannagraff.com/ Anna Graff (D)]
+*[https://voteforschultz.com/ Mike Schultz (R)]
+'''Official campaign websites for 13th district candidates'''
+*[https://jeffandersonforutahhouse.com/ Jeffrey Anderson (D)]
+*[https://erik4utah.com/ Erik Craythorne (R)]
+*[https://www.voteforbigtony.com/ Tony De Mille (UFP)]
+'''Official campaign websites for 14th district candidates'''
+*[https://www.johntaylor4utah.com/ John Taylor (R)]
+*[https://www.youngforhouse.com/ Brandon Young (D)]
+'''Official campaign websites for 15th district candidates'''
+*[https://www.voteanneberbert.com/ Anne Berbert (D)]
+*[https://www.arieldefay.com/ Ariel Defay (R)]
+'''Official campaign websites for 16th district candidates'''
+*[https://www.electbobstevenson.com/ Bob Stevenson (R)]
+*[https://www.atreasure4ut.com/ Abigail Treasure (D)]
+'''Official campaign websites for 17th district candidates'''
+*[https://www.votebitner.com/ Lili Bitner (R)]
+*[https://ericlast.com/ Eric Last (D)]
+'''Official campaign websites for 18th district candidates'''
+*[https://votepaulcutler.com/ Paul Cutler (R)]
+*[https://troxelforutah.com/ Scott Troxel (D)]
+'''Official campaign websites for 19th district candidates'''
+*[https://www.raywardutah.com/ Raymond Ward (R)]
+'''Official campaign websites for 20th district candidates'''
+*[https://melissagarffballard.com/ Melissa Ballard (R)]
+*[https://electphilgraves.com/ Phil Graves (D)]
+'''Official campaign websites for 21st district candidates'''
+*[https://www.stephenforslc.com/ Stephen Otterstrom (D)]
+'''Official campaign websites for 22nd district candidates'''
+*[https://jenforutah.com/ Jen Dailey-Provost (D)]
+'''Official campaign websites for 23rd district candidates'''
+*[https://votecabotnelson.com/ Cabot Nelson (UFP)]
+*[https://hoangforhouse.com/ Hoang Nguyen (D)]
+*[https://www.votefdrobinson.com/ Franklin Robinson (R)]
+'''Official campaign websites for 24th district candidates'''
+*[https://www.grantmillerforhouse24.com/ Grant Amjad Miller (D)]
+*[https://votebraedenoswald.com/ Braeden Oswald (R)]
+'''Official campaign websites for 25th district candidates'''
+*[https://www.angelaromero.com/ Angela Romero (D)]
+'''Official campaign websites for 26th district candidates'''
+*[https://www.votefinch.com/ Michael Finch (D)]
+*[https://www.electmattmacpherson.com/ Matt MacPherson (R)]
+'''Official campaign websites for 27th district candidates'''
+*[https://www.anthonyloubet.com/ Anthony Loubet (R)]
+*[https://www.lizforutah.com/ Liz Oates (D)]
+'''Official campaign websites for 28th district candidates'''
+*[https://anitadalrymple4utah.vote/ Anita Dalrymple (D)]
+*[https://peck4utah.com/ Nicholeen Peck (R)]
+'''Official campaign websites for 29th district candidates'''
+*[https://tynleybeanforutah.com/ Tynley Bean (UFP)]
+*[https://votesheldonbirch.com/ Sheldon Birch (R)]
+*[https://saraforutah.com/ Sara Snow (D)]
+'''Official campaign websites for 30th district candidates'''
+*[https://www.jakeforutah.com/ Jake Fitisemanu (D)]
+*[https://www.electdaveparke.org/ Dave Parke (R)]
+'''Official campaign websites for 31st district candidates'''
+*[https://www.voteverona.com/ Verona Mauga (D)]
+'''Official campaign websites for 32nd district candidates'''
+*[https://www.voteforaileen.org/ Aileen Hampton (R)]
+*[https://www.votesahara.com/ Sahara Hayes (D)]
+'''Official campaign websites for 33rd district candidates'''
+*[https://www.dougowens.com/ Doug Owens (D)]
+'''Official campaign websites for 34th district candidates'''
+*[https://www.juliejacksonforutah.com/ Julie Jackson (D)]
+'''Official campaign websites for 35th district candidates'''
+*[https://www.voterosalba.com/ Rosalba Dominguez (D)]
+*[https://monique4office.com/ Monique Ketcham (R)]
+'''Official campaign websites for 36th district candidates'''
+*[https://www.electdunnigan.com/ Jim Dunnigan (R)]
+*[https://www.blakeforhouse36.com/ Blake Townsend (D)]
+'''Official campaign websites for 37th district candidates'''
+*[https://www.ashleeforutah.com/ Ashlee Matthews (D)]
+*[https://www.caseysaxton.com/ Casey Saxton (R)]
+'''Official campaign websites for 38th district candidates'''
+*[https://www.wjchris.com/ Chris McConnehey (R)]
+*[https://www.electsergiosotelo.com/ Sergio Sotelo (I)]
+'''Official campaign websites for 39th district candidates'''
+*[https://www.howells4utah.com/ Drew Howells (D)]
+*[https://www.voteivory.com/ Ken Ivory (R)]
+'''Official campaign websites for 40th district candidates'''
+*[https://www.voteandrewstoddard.com/ Andrew Stoddard (D)]
+'''Official campaign websites for 41st district candidates'''
+*[https://www.votejohnarthur.com/ John Arthur (D)]
+*[https://darrencroft.org/ Darren Croft (R)]
+'''Official campaign websites for 42nd district candidates'''
+*[https://www.electclint.com/ Clint Okerlund (R)]
+*[https://www.electivawilliams.com/ Iva Williams (D)]
+'''Official campaign websites for 43rd district candidates'''
+*[https://steveeliasonforutah.com/ Steven Eliason (R)]
+'''Official campaign websites for 44th district candidates'''
+*[https://www.yes2jesshd44.com/ Jess Birtcher (D)]
+*[https://jordanteuscher.com/ Jordan Teuscher (R)]
+'''Official campaign websites for 45th district candidates'''
+*[https://www.tracyforutah.com/ Tracy Miller (R)]
+*[https://www.utahgrit.com/ Rod Moser (D)]
+'''Official campaign websites for 46th district candidates'''
+*[https://www.votecalroberts.com/ Cal Roberts (R)]
+'''Official campaign websites for 47th district candidates'''
+*[https://www.strong4utah.com/ Mark Strong (R)]
+'''Official campaign websites for 48th district candidates'''
+*[https://jakehunsakerforutah.com/ Jake Hunsaker (R)]
+*[https://www.benydewalker.com/ Benyde Walker (D)]
+'''Official campaign websites for 49th district candidates'''
+*[https://www.lillianbowles.com/ Lillian Bowles (D)]
+*[https://www.votecandicepierucci.com/ Candice Pierucci (R)]
+'''Official campaign websites for 50th district candidates'''
+*[https://votestephanie.org/ Stephanie Gricius (R)]
+*[https://meyerforhd50.com/ Kristin Meyer (D)]
+'''Official campaign websites for 51st district candidates'''
+*[https://www.leahforutah.com/ Leah Hansen (R)]
+*[https://www.brettforutah.com/ Brett Nielsen (D)]
+'''Official campaign websites for 52nd district candidates'''
+*[https://www.corymaloy.com/ Cory Maloy (R)]
+*[https://standup-utah.com/ Nicole Melling (D)]
+'''Official campaign websites for 53rd district candidates'''
+*[https://www.johnboydforutah.com/ John Boyd (UFP)]
+*[https://kaychristofferson.com/ Kay Christofferson (R)]
+*[https://www.kevinslaterutahhouse53.org/ Kevin Slater (D)]
+'''Official campaign websites for 54th district candidates'''
+*[https://www.kristenforutah.com/ Kristen Chevrier (R)]
+*[https://campaignkristina.com/ Kristina Robinson (D)]
+'''Official campaign websites for 55th district candidates'''
+*[https://www.votehysell.com/ Travis Hysell (D)]
+'''Official campaign websites for 56th district candidates'''
+*[https://natassjagrossman.com/ Natassja Grossman (D)]
+*[https://electvalpeterson.org/ Val Peterson (R)]
+'''Official campaign websites for 57th district candidates'''
+*[https://www.nelsonabbott.com/ Nelson Abbott (R)]
+'''Official campaign websites for 58th district candidates'''
+*[https://votekarliblack.com/ Karli Black (D)]
+*[https://www.david4utah.com/ David Shallenberger (R)]
+'''Official campaign websites for 59th district candidates'''
+*[https://www.celestejohnsonforutah.com/ Celeste Johnson (D)]
+*[https://www.lukeforutah.com/ Luke Searle (R)]
+'''Official campaign websites for 60th district candidates'''
+*[https://www.grantpaceforutah.com/ Grant Pace (R)]
+'''Official campaign websites for 61st district candidates'''
+*[https://jenniferdoudhouse61.com/ Jennifer Doud (C)]
+*[https://alanforutah.com/ Alan Jimenez (D)]
+*[https://lisa61.com/ Lisa Shepherd (R)]
+'''Official campaign websites for 62nd district candidates'''
+*[https://davidforutah.com/ David Chappell (D)]
+*[https://www.normthurston.com/ Norman Thurston (R)]
+'''Official campaign websites for 63rd district candidates'''
+*[https://www.juliesmith4utah.com/ Julie Smith (UFP)]
+*[https://votestephenwhyte.com/ Stephen Whyte (R)]
+'''Official campaign websites for 64th district candidates'''
+*[https://www.electjackielarson.com/ Jackie Larson (R)]
+*[https://electawessman.com/ Alan Wessman (I)]
+'''Official campaign websites for 65th district candidates'''
+*[https://dougweltonforutah.com/ Doug Welton (R)]
+'''Official campaign websites for 66th district candidates'''
+*[https://chooseruss.weebly.com/ Russell Hatch (C)]
+'''Official campaign websites for 67th district candidates'''
+*[https://jrbird.org/ JR Bird (R)]
+*[https://carlforhd67.com/ Carl Ingwell (D)]
+'''Official campaign websites for 69th district candidates'''
+*[https://www.votemonson.com/ Logan Monson (R)]
+*[https://www.tracieforutah.com/ Tracie Yellowman Tso (D)]
+'''Official campaign websites for 70th district candidates'''
+*[https://carl.vote/ Carl R. Albrecht (R)]
+*[https://www.votezenoparry.com/ Zero Parry (UFP)]
+'''Official campaign websites for 71st district candidates'''
+*[https://www.voteloveheart.com/ Thomas Loveheart (D)]
+'''Official campaign websites for 72nd district candidates'''
+*[https://www.elisonforutah.com/ Joseph Elison (R)]
+*[https://www.pinkstonforutah.com/ April Pinkston (C)]
+'''Official campaign websites for 73rd district candidates'''
+*[https://www.colinwjack.com/ Colin Jack (R)]
+'''Official campaign websites for 74th district candidates'''
+*[https://www.vote4jefflipe.com/ Jeffrey Lipe (D)]
+*[https://www.rneilwalter.com/ Neil Walter (R)]
+'''Official campaign websites for 75th district candidates'''
+*[https://www.waltbrooks.com/ Walt Brooks (R)]
+*[https://rebeccawinsorforhd75.com/ Rebecca Winsor (D)]
+
+{{div col end}}
+
+{{2026 United States elections}}
+
+[[Category:2026 Utah elections]]
+[[Category:2026 state legislature elections in the United States|Utah House]]
+[[Category:Utah House of Representatives elections]]
+[[Category:Long stubs with short prose]]
+
+{{Utah-election-stub}}

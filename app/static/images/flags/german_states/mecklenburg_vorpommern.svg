@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Mecklenburg-Vorpommern's real plain civil flag (Landesflagge ohne
+     Wappen), confirmed against the real official SVG (Wikimedia
+     Commons "Flag of Mecklenburg-Western Pomerania.svg"): five real
+     horizontal stripes, top to bottom ultramarine blue/white/yellow/
+     white/cinnabar red, in a real 4:3:1:3:4 width ratio (never equal
+     stripes; the earlier version of this file got both the color
+     order and the proportions wrong). Real hex values taken directly
+     from that same official file. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600">
+  <rect y="0" width="900" height="160" fill="#2b58a3"/>
+  <rect y="160" width="900" height="120" fill="#ffffff"/>
+  <rect y="280" width="900" height="40" fill="#f9f400"/>
+  <rect y="320" width="900" height="120" fill="#ffffff"/>
+  <rect y="440" width="900" height="160" fill="#de0029"/>
+</svg>

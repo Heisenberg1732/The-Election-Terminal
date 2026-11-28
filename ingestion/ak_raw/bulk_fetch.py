@@ -8,7 +8,6 @@ Output files are written next to this script.
 """
 import json
 import sys
-import time
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 

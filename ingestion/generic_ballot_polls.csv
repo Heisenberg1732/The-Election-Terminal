@@ -1,7 +1,15 @@
 pollster,field_end_date,sample_size,population,source_url,party,pct,house_effect_party,house_effect_pts
 Quinnipiac University,2026-05-18,1106,RV,https://poll.qu.edu/poll-release?releaseid=3959,DEM,0.50,,
 Quinnipiac University,2026-05-18,1106,RV,https://poll.qu.edu/poll-release?releaseid=3959,REP,0.39,,
+Quinnipiac University,2026-05-18,1106,RV,https://poll.qu.edu/poll-release?releaseid=3959,OTHER,0.11,,
 Rasmussen Reports,2026-07-01,2224,LV,https://www.rasmussenreports.com/public_content/politics/mood_of_america/generic_congressional_ballot_july07,DEM,0.46,REP,0.03
 Rasmussen Reports,2026-07-01,2224,LV,https://www.rasmussenreports.com/public_content/politics/mood_of_america/generic_congressional_ballot_july07,REP,0.42,REP,0.03
+Rasmussen Reports,2026-07-01,2224,LV,https://www.rasmussenreports.com/public_content/politics/mood_of_america/generic_congressional_ballot_july07,OTHER,0.12,REP,0.03
 Emerson College,2026-07-20,1100,LV,https://emersoncollegepolling.com/july-2026-national-poll-democrats-with-11-point-generic-ballot-advantage/,DEM,0.53,,
 Emerson College,2026-07-20,1100,LV,https://emersoncollegepolling.com/july-2026-national-poll-democrats-with-11-point-generic-ballot-advantage/,REP,0.42,,
+Marquette Law School Poll,2026-07-29,886,RV,https://law.marquette.edu/poll/2026/08/05/new-marquette-law-school-poll-national-survey-finds-inflation-and-cost-of-living-the-most-important-issue-economy-next-most-important/,DEM,0.46,,
+Marquette Law School Poll,2026-07-29,886,RV,https://law.marquette.edu/poll/2026/08/05/new-marquette-law-school-poll-national-survey-finds-inflation-and-cost-of-living-the-most-important-issue-economy-next-most-important/,REP,0.44,,
+Marquette Law School Poll,2026-07-29,886,RV,https://law.marquette.edu/poll/2026/08/05/new-marquette-law-school-poll-national-survey-finds-inflation-and-cost-of-living-the-most-important-issue-economy-next-most-important/,OTHER,0.10,,
+Emerson College,2026-08-17,1000,LV,https://emersoncollegepolling.com/august-2026-national-poll/,DEM,0.51,,
+Emerson College,2026-08-17,1000,LV,https://emersoncollegepolling.com/august-2026-national-poll/,REP,0.43,,
+Emerson College,2026-08-17,1000,LV,https://emersoncollegepolling.com/august-2026-national-poll/,OTHER,0.06,,

@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "Election Terminal: Israel CEC bridge",
+  "version": "1.0.0",
+  "description": "Once a minute, reads the Central Elections Committee's public locality results CSV with this browser and hands a changed file to Election Terminal on this computer.",
+  "permissions": ["alarms", "storage"],
+  "host_permissions": [
+    "https://media26.bechirot.gov.il/*",
+    "https://votes26.bechirot.gov.il/*",
+    "https://cdn-votes26.bechirot.gov.il/*",
+    "http://127.0.0.1:8000/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "action": { "default_title": "Israel CEC bridge" }
+}

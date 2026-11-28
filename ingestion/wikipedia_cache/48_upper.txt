@@ -1,0 +1,990 @@
+<!-- title: 2026 Texas Senate election -->
+{{short description|none}}
+{{Distinguish||text=the [[2026 United States Senate election in Texas]]}}
+{{Use American English|date=June 2026}}
+{{use mdy dates|date=June 2023}}
+{{Infobox election
+| election_name = 2026 Texas Senate election
+| country = Texas
+| ongoing = yes
+| type = legislative
+| previous_election = 2024 Texas Senate election
+| previous_year = 2024
+| next_election = 2028 Texas Senate election
+| next_year = 2028
+| seats_for_election = 16 of the 31 seats in the [[Texas Senate]]
+| majority_seats = 16
+| election_date = November 3, 2026
+| image1 = 3x4.svg
+| leader1 = [[Tan Parker]]
+| party1 = Republican Party of Texas
+| leaders_seat1 = [[Texas Senate, District 12|12th]]–[[Flower Mound, Texas|Flower Mound]]
+| last_election1 = 8 seats, 45.00%
+| seats_before1 = '''19'''
+| seats_needed1 = {{steady}}
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = File:Carol Alvarado (Texas Senate minority leader) speaking at the Massachusetts State House on Aug. 5, 2025 amid Texas Legislature Democrats' walkout over redistricting.jpg
+| leader2 = [[Carol Alvarado]]
+| party2 = Texas Democratic Party
+| leaders_seat2 = [[Texas Senate, District 6|6th]]–[[Houston]]
+| last_election2 = 7 seats, 54.88%
+| seats_before2 = 12
+| seats_needed2 = {{increase}} 4
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = 2026 Texas State Senate election.svg
+| map_size = 320px
+| map_caption = '''Map of the incumbents:'''<br/>{{Legend0|#F48882|Republican incumbent}} {{Legend0|#92c5de|Democratic incumbent}}<br/>{{Legend0|#d3d3d3|No election}}
+| title = Majority Leader
+| before_election = [[Tan Parker]]
+| before_party = [[Texas Republican Party|Republican]]
+| after_election = 
+| after_party = 
+| 1data1 = 11
+| 1data2 = 5
+| 1blank = Seats up
+| leader_since1 = January 14, 2025
+| leader_since2 = January 8, 2020
+}}
+{{Elections in Texas}}
+The '''2026 Texas Senate election''' will be held on November 3, 2026, alongside [[2026 Texas House of Representatives election|elections for the state house]].<ref>{{Cite web |title=Texas State Senate elections, 2026 |url=https://ballotpedia.org/Texas_State_Senate_elections,_2026 |access-date=2025-05-30 |website=Ballotpedia |language=en}}</ref> Elections will be held in 16 of the 31 [[Texas Senate|Senate]] districts for four-year terms. The winners of this election will serve in the 90th Texas Legislature. 18 Senate seats are currently held by Republicans, 12 seats are held by Democrats, and one seat, formerly held by a Republican, is vacant. Primary elections were held on March 3, 2026, with a runoff election scheduled for May 26, 2026 in district 19, where no Republican primary candidate secured a majority of the vote.<ref>{{Cite web |title=Important Election Dates |url=https://www.sos.state.tx.us/elections/voter/important-election-dates.shtml |access-date=2025-07-01 |website=www.sos.state.tx.us}}</ref>
+
+{{TOC limit|2}}
+
+== Background ==
+Republicans have controlled the Senate since the [[1996 Texas Senate election|1996 election]]. Republicans gained one seat in the heavily-[[Hispanic and Latino Americans|Hispanic]] [[Rio Grande Valley]] in the [[2024 Texas Senate election|2024 election]], increasing their majority to 20 out of 31 seats.<ref>{{Cite web |last=Downey |first=Renzo |date=2024-11-06 |title=Adam Hinojosa flips Texas Senate seat, becomes first Republican to represent Rio Grande Valley district since Reconstruction |url=https://www.texastribune.org/2024/11/06/adam-hinojosa-morgan-lamantia-texas-senate-rio-grande-valley/ |access-date=2026-01-02 |website=The Texas Tribune |language=en-US}}</ref>
+
+=== 2025 regular session ===
+During the [[89th Texas Legislature|regular session]], the legislature passed a number of bills to advance a conservative agenda. Chief among them a school voucher bill, long a priority of the Senate which had historically been stifled in the more moderate [[Texas House of Representatives|House of Representatives]].<ref>{{Cite web |last=Scherer |first=Jasper |last2=Downey |first2=Renzo |date=2025-01-14 |title=Rep. Dustin Burrows voted Texas House speaker in blow to insurgent GOP movement |url=https://www.texastribune.org/2025/01/14/dustin-burrows-david-cook-texas-house-speaker-vote/ |access-date=2026-01-02 |website=The Texas Tribune |language=en-US}}</ref> The bill allocates $1 billion of public funds for children to attend [[Private school|private schools]] or for their parents to [[Homeschooling|homeschool]] them, prioritized based on income and disability.<ref>{{Cite web |last=Gainey |first=Blaise |date=2025-05-02 |title=Amid cheers and protests, Gov. Abbott signs $1 billion Texas school voucher bill into law |url=https://www.kut.org/politics/2025-05-02/abbott-billion-dollar-school-voucher-esa-law |access-date=2026-01-02 |website=KUT Radio, Austin's NPR Station |language=en}}</ref> Other conservative hallmarks related to education included requiring public schools to display the [[Ten Commandments]] in classrooms, banning [[diversity, equity, and inclusion]] policies from public schools, and restricting [[Freedom of speech in schools in the United States|free speech on college]] campuses in the wake of [[Gaza war protests at universities]]. Other new laws included the tightening of [[bail]], restricting the rights of [[transgender]] people, easing access to [[vaccine exemption]], and cutting [[Property tax in the United States|property taxes]].<ref>{{Cite web |last= |first= |date=2025-06-02 |title=School vouchers, THC ban, property tax cuts: Here’s what Texas lawmakers did in the 2025 regular session |url=https://www.texastribune.org/2025/06/02/texas-legislature-ends-session-republican-agenda/ |access-date=2026-01-02 |website=The Texas Tribune |language=en-US}}</ref> On a more [[Bipartisanship|bipartisan]] basis, the legislature passed bills to alleviate water supply issues, clarify medical exceptions in the state's [[Abortion in Texas|abortion]] ban, and ease the construction of housing in amidst the state's growing [[Housing crisis in the United States|housing crisis]].<ref>{{Cite web |last=Martinez |first=Alejandra |last2=Carver |first2=Jayme Lozano |date=2025-04-02 |title=From desalination to water treatment: Bill that prioritizes creating new water supplies get Texas Senate OK |url=https://www.texastribune.org/2025/04/02/texas-water-senate-legislation-votes/ |access-date=2026-01-02 |website=The Texas Tribune |language=en-US}}</ref><ref>{{Cite web |last=Klibanoff |first=Eleanor |date=2025-05-21 |title=Bill clarifying exceptions to Texas’ abortion ban passes |url=https://www.texastribune.org/2025/05/21/texas-abortion-exception-save-mothers/ |access-date=2026-01-02 |website=The Texas Tribune |language=en-US}}</ref><ref>{{Cite web |last=Fechter |first=Joshua |date=2025-06-16 |title=Texas lawmakers laid the foundation for a housing boom. Here’s how. |url=https://www.texastribune.org/2025/06/16/texas-legislature-housing-bills/ |access-date=2026-01-02 |website=The Texas Tribune |language=en-US}}</ref>
+
+=== Special sessions and redistricting ===
+{{See also|2025 Texas redistricting}}
+
+Governor [[Greg Abbott]] had already planned to call a special session to address legislation that did not pass in time during the regular session or that Abbott vetoed, such as a ban on [[THC]] products, as well as to address new issues such as [[July 2025 Central Texas floods|deadly flooding in central Texas]]. At the request of president [[Donald Trump]], Abbott added congressional [[Redistricting in Texas|redistricting]] to the agenda with the goal of flipping five Democratic-held [[U.S. House]] seats to the Republicans in the [[2026 United States House of Representatives elections in Texas|2026 elections]].<ref>{{Cite web |last=Serrano |first=Alejandro |date=2025-07-21 |title=The Texas Legislature is back for a special session. Here’s what we’re watching. |url=https://www.texastribune.org/2025/07/21/texas-legislature-special-session-floods-redistricting-thc/ |access-date=2026-01-02 |website=The Texas Tribune |language=en-US}}</ref> Senate Democrats staged a walkout before the final vote on the bill, with all but two of them leaving the chamber, but unlike in the House, this was not enough to break quorum and block the bill's passage.<ref>{{Cite web |last=Gainey |first=Blaise |date=2025-08-12 |title=Majority of Democrats in the Texas Senate walk out ahead of chamber’s vote on redistricting bill |url=https://www.kut.org/politics/2025-08-12/texas-senate-democrats-walk-out-redistricting-special-session |access-date=2026-01-02 |website=KUT Radio, Austin's NPR Station |language=en}}</ref> The House walkout forced the chamber to pass the bill in a second special session after their walkout ended, which it did on a party-line vote.<ref>{{Cite web |last=Astudillo |first=Carla |last2=Klibanoff |first2=Eleanor |date=2025-08-29 |title=Gov. Greg Abbott signs new Texas GOP congressional map |url=https://www.texastribune.org/2025/08/29/greg-abbott-signs-texas-congressional-map-redistricting/ |access-date=2026-01-02 |website=The Texas Tribune |language=en-US}}</ref>
+
+=== District partisanship ===
+[[File:2024 TX Pres by State Senate district.svg|thumb|2024 Presidential data by Senate district:{{Collapsible list
+| title = {{legend|#e81b22|Trump}}|{{legend|#E27F90|50–60%}}|{{legend|#CC2F4A|60–70%}}|{{legend|#D40000|70–80%}}|{{legend|#AA0000|80–90%}}
+}}{{Collapsible list
+| title = {{legend|#3233fd|Harris}}|{{legend|#86B6F2|50–60%}}|{{legend|#4389E3|60–70%}}|{{legend|#1666CB|70–80%}}
+}}]]
+In the [[2024 United States presidential election in Texas|2024 presidential election]], Republican [[Donald Trump]] won 21 districts, while Democrat [[Kamala Harris]] won 10 districts. Democrats hold 2 districts in which Trump won, although only one is up for election in 2026. Republicans hold no districts won by Harris. Republicans made massive gains across the historically-Democratic [[Rio Grande Valley]] region in 2024.<ref>{{Cite web |last=Gainey |first=Blaise |last2= |first2= |date=2024-11-07 |title=How Republicans managed to flip Texas’ Rio Grande Valley |url=https://www.houstonpublicmedia.org/articles/news/politics/election-2024/2024/11/07/505334/texas-republicans-flip-rio-grande-valley-2024-election/ |access-date=2026-01-02 |website=Houston Public Media |language=en-US}}</ref>
+{| class="wikitable sortable"
+|- valign="bottom"
+!District
+!Trump margin of<br/>victory in 2024
+!Incumbent
+!Party
+!First<br/>elected
+!Incumbent's<br/>previous margin
+|-
+![[Texas's 9th Senate district|9th district]]
+| {{shading PVI|R|17.4}}
+|{{sortname|Taylor|Rehmet}}
+|{{party shading/Democratic}}|Democratic
+|[[2025–26 Texas's 9th Senate district special election|2025 (special)]]
+| {{shading PVI|D|14.5}}
+|-
+![[Texas's 20th Senate district|20th district]]
+| {{shading PVI|R|4.3}}
+|{{Party shading/Hold}}|{{sortname|Juan|Hinojosa}}
+|{{party shading/Democratic}}|Democratic
+|{{Party shading/Hold}}|[[2002 Texas Senate election|2002]]
+| {{shading PVI|D|100}}{{efn| name=unopposed|Incumbent was unopposed.}}
+|}
+
+== Retirements ==
+
+# [[Texas Senate, District 3|District 3]]: [[Robert Nichols (politician)|Robert Nichols]] is retiring<ref>{{Cite web |last=Awtrey |first=Jeff |date=2025-06-24 |title=Sen. Nichols announces he won't seek reelection; Ashby vying for position |url=https://www.kltv.com/2025/06/24/sen-nichols-announces-he-wont-seek-reelection-ashby-vying-position/ |access-date=2025-06-24 |website=KLTV |language=en}}</ref>
+# [[Texas Senate, District 4|District 4]]: [[Brandon Creighton]] resigned early to serve as Chancellor of the [[Texas Tech University System]]<ref name=":0">{{Cite web |date=2025-09-04 |title=Texas Tech University System Regents Name Senator Brandon Creighton as Sole Finalist for Chancellor
+ |url=https://www.texastech.edu/stories/25-09-brandon-creighton-named-sole-finalist-for-chancellor.php |access-date=2025-07-05 |website=Texas Tech University System |language=en}}</ref>
+# [[Texas Senate, District 11|District 11]]: [[Mayes Middleton]] is retiring to run for [[Texas Attorney General|Attorney General]]<ref name="Middleton retiring">{{Cite web |last=Scherer |first=Jasper |date=May 15, 2025 |title=Sen. Mayes Middleton announces bid for Texas attorney general |url=https://www.texastribune.org/2025/04/15/mayes-middleton-attorney-general-candidate-ken-paxton/ |access-date=May 30, 2025 |website=[[The Texas Tribune]] |language=en}}</ref>
+# [[Texas Senate, District 22|District 22]]: [[Brian Birdwell]] is retiring<ref name="birdwell">{{cite news |last1=Serrano |first1=Alejandro |title=GOP state Sen. Brian Birdwell says he won't seek reelection |url=https://www.texastribune.org/2025/06/30/texas-senate-brian-birdwell-retiring-david-cook/ |access-date=June 30, 2025 |work=The Texas Tribune |date=June 30, 2025 |language=en}}</ref>
+
+==Predictions==
+
+=== Statewide ===
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2026 Texas Forecasts |url=https://projects.statenavigate.com/25-26/states/tx/forecast.html#upper |access-date=2026-09-02 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Safe|R}}
+| August 27, 2026
+|}
+
+=== Competitive districts ===
+[[Texas's 9th Senate district|District 9]], located in the northern half of [[Tarrant County, Texas|Tarrant County]], is considered the only highly competitive Senate race in the state, due to having a Democratic incumbent in a district which voted heavily for [[Donald Trump]] in the [[2024 United States presidential election in Texas|2024 election]]. [[Texas's 19th Senate district|Districts 19]] and [[Texas's 21st Senate district|21]] along the [[Texas-Mexico border]] are considered by some to be competitive as well, due to having only narrowly voted for [[Kamala Harris]] in 2024.<ref name=":1">{{Cite web |last=Birenbaum |first=Gabby |last2=Downey |first2=Renzo |last3=Mahajan |first3=Apurva |date=2026-10-06 |title=Most competitive races in the Texas 2026 election |url=https://www.texastribune.org/2026/10/06/texas-2026-elections-competitive-races-us-congress-state-legislature/ |access-date=2026-10-07 |website=The Texas Tribune |language=en-US}}</ref>
+{| class="wikitable sortable"
+!District
+!Incumbent
+!Last result
+![[State Navigate]]{{Efn|1=Ratings simplified from percentages:
+*<60% = "Tilt"
+*60–75% = "Lean"
+*75–95% = "Likely"
+*>95% = "Safe"}}
+<small>Sept. 22, 2026</small><ref>{{Cite web |title=Texas |url=https://projects.statenavigate.com/25-26/states/tx/forecast-upper.html |access-date=2026-09-22 |website=[[State Navigate]] |language=en|url-access=subscription}}</ref>
+|-
+!9th 
+| {{Party shading/Democratic}} |[[Taylor Rehmet]]
+| {{Party shading/Democratic}} data-sort-value="-57.27" |57.27% D
+| {{USRaceRating|Likely|D}}
+|}
+
+== Special elections ==
+A special election took place to fill the unexpired term in [[Texas's 9th Senate district]]. A special election is scheduled for May 2, 2026, to fill the unexpired term in [[Texas's 4th Senate district]].
+===2025 District 9 special election===
+{{main article|2025–26 Texas's 9th Senate district special election}}
+
+Republican [[Kelly Hancock]] resigned to become chief clerk of the [[Texas Comptroller]]'s office in June 2025. A special election to serve the remainder of the term took place on November 4th, 2025.<ref name=Nov4>{{cite web|url=https://www.texastribune.org/2025/06/27/texas-senate-special-election-district-9-kelly-hancock/|title=Gov. Greg Abbott sets Nov. 4 special election for open state Senate seat|last=Kumar|first=Atirikta|date=June 27, 2025|access-date=June 27, 2025|website=[[The Texas Tribune]]}}</ref> Democratic candidate [[Taylor Rehmet]] received the most votes at 47.6%. He was followed by Republicans [[Leigh Wambsganss]], 36%, and John Huffman, 16%.<ref name=":2">{{Cite web |last=Guo |first=Kayla |date=2025-11-06 |title=Democrats see promise for 2026 in Texas Senate near upset |url=https://www.texastribune.org/2025/11/05/texas-senate-special-election-democrats-tarrant-county/ |access-date=2025-11-06 |website=The Texas Tribune |language=en-US}}</ref> Rehmet and Wembsganss advanced to a runoff held on January 31, 2026, which Rehmet unexpectedly won by a large margin.<ref name="Stun">[https://www.npr.org/2026/02/01/nx-s1-5695678/democrat-taylor-rehmet-wins-texas-state-senate-seat Democrat Taylor Rehmet wins a reliably Republican Texas state Senate seat, stunning GOP], at [[National_Public_Radio]]; published February 1, 2026; retrieved February 1, 2026</ref>{{Election box begin no change|title=Senate District 9 special election<ref name="apps.texastribune.org">{{Cite web|url=https://goelect.txelections.civixapps.com/ivis-enr-ui/races|title=Texas 2025 election results|date=November 7, 2025}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Taylor Rehmet]]|votes=56,565|percentage=47.57%}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Leigh Wambsganss]]|votes=42,739|percentage=35.94%}}
+{{Election box candidate with party link no change|candidate=John Huffman|party=Republican Party (United States)|votes=19,608|percentage=16.49%}}
+{{Election box total no change|votes=118,912|percentage=100.00}}
+{{Election box end}}{{Election box begin no change|title=Senate District 9 special election runoff<ref>{{cite web |title=Election Night Reporting |url=https://results.enr.clarityelections.com/TX/Tarrant/125768/web.345435/#/summary |website=results.enr.clarityelections.com |access-date=1 February 2026 |language=en}}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Taylor Rehmet]]|votes=54,473|percentage=57.27%}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Leigh Wambsganss]]|votes=40,648|percentage=42.73%}}
+{{Election box total no change|votes=95,121|percentage=100.00%}}
+{{Election box gain with party link no change|winner=Texas Democratic Party|loser=Republican Party of Texas}}
+{{Election box end}}
+
+=== District 4 special election ===
+Brandon Creighton resigned to serve as [[Chancellor (education)|Chancellor]] of the [[Texas Tech University System]].<ref name=":0" /> A special election was held on May 2, 2026, in which Montgomery County District Attorney [[Brett Ligon]], running as a Republican, won the seat.<ref>{{cite news|url=https://www.texastribune.org/2026/05/02/texas-senate-district-4-special-election/|title=Republican Brett Ligon, former Montgomery County DA, wins special election for open Texas Senate seat|work=[[The Texas Tribune]]|first1=Alejandro|last1=Serrano|first2=Colleen|last2=DeGuzman|date=May 2, 2026|access-date=May 2, 2026}}</ref>
+
+{{Election box begin no change
+|title=District 4 special election<ref>{{cite web |title=2026 Texas State Senate District 4 special election results |url=https://votes.decisiondeskhq.com/races/2026-05-02/texas-state-senate-4-special-election-general |website=Decision Desk HQ |publisher=Decision Desk HQ |access-date=May 2, 2026}}</ref>}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= '''[[Brett Ligon]]'''
+|votes='''26,068'''
+|percentage='''75.06%'''
+}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= Ron Angeletti
+|votes=8,662
+|percentage=24.94%
+}}
+{{Election box total no change
+|votes=34,730
+|percentage=100%
+}}
+{{Election box hold with party link no swing
+|winner= Republican Party (United States)}}
+{{Election box end}}
+
+== Summary of results ==
+{| class="wikitable"
+|+ Summary of the November 3, 2026 [[Texas Senate]] election results
+|-
+| colspan="15" style="text-align:center;"|
+|-
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidates
+! colspan="2" | Votes
+! colspan="5" | Seats
+|-
+! {{Abbr|No.|Number}}
+! %
+! Before
+! Up
+! Won
+! After
+! +/–
+|-
+! style="background-color:{{party color|Republican Party (United States)}}" |
+| [[Republican Party of Texas|Republican]]
+| style="text-align:right;"| 14
+| style="text-align:right;"| 
+| style="text-align:right;"| 
+| style="text-align:right;"| 18
+| style="text-align:right;"| 11
+| style="text-align:right;"| 
+| style="text-align:right;"| 
+| style="text-align:right;"| 
+|-
+! style="background-color:{{party color|Democratic Party (United States)}}" |
+| [[Texas Democratic Party|Democratic]]
+| style="text-align:right;"| 16
+| style="text-align:right;"| 
+| style="text-align:right;"| 
+| style="text-align:right;"| 13
+| style="text-align:right;"| 5
+| style="text-align:right;"| 
+| style="text-align:right;"| 
+| style="text-align:right;"| 
+|-
+! style="background-color:{{party color|Green Party (United States)}}" |
+| [[Green Party of Texas|Green]]
+| style="text-align:right;"| 1
+| style="text-align:right;"| 
+| style="text-align:right;"| 
+| style="text-align:right;"| 0
+| style="text-align:right;"| 0
+| style="text-align:right;"| 
+| style="text-align:right;"| 
+| style="text-align:right;"| 
+|-
+| colspan="3" style="text-align:left;"| '''Total'''
+| style="text-align:right;"| 
+| style="text-align:right;"| 
+| style="text-align:right;"| 31
+| style="text-align:right;"| 16
+| style="text-align:right;"| 16
+| style="text-align:right;"| 31
+| style="text-align:right;"| {{Steady}}
+|}
+
+===By district===
+† - Incumbent not seeking re-election<br>
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! class="unsortable"| District
+! {{Abbr|2024 Pres.|2024 Presidential election margin}}<ref name=":1" />
+! class="unsortable"|[[Incumbent]]
+! colspan="2"| Party
+! class="unsortable"|Elected Senator
+! colspan="2"| Party
+|-
+| [[Texas Senate, District 1|1st]]
+| {{Shading PVI|R|54.1}}
+| [[Bryan Hughes (politician)|Bryan Hughes]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+| 
+| 
+|-
+| [[Texas Senate, District 2|2nd]]
+| {{Shading PVI|R|20.3}}
+| [[Bob Hall (politician)|Bob Hall]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+| 
+| 
+|-
+| [[Texas Senate, District 3|3rd]]
+| {{Shading PVI|R|52.6}}
+| [[Robert Nichols (politician)|Robert Nichols]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+| 
+| 
+|-
+| [[Texas Senate, District 4|4th]]
+| {{Shading PVI|R|34.2}}
+| [[Brett Ligon]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+| 
+| 
+|-
+| [[Texas Senate, District 5|5th]]
+| {{Shading PVI|R|23.2}}
+| [[Charles Schwertner]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+| 
+| 
+|-
+| [[Texas Senate, District 9|9th]]
+| {{Shading PVI|R|17.1}}
+| [[Taylor Rehmet]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+| 
+| 
+|-
+| [[Texas Senate, District 11|11th]]
+| {{Shading PVI|R|20.4}}
+| [[Mayes Middleton]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+| 
+| 
+|-
+| [[Texas Senate, District 13|13th]]
+| {{Shading PVI|D|47.6}}
+| [[Borris Miles]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|[[Borris Miles]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Texas Senate, District 18|18th]]
+| {{Shading PVI|R|27.3}}
+| [[Lois Kolkhorst]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+| 
+| 
+|-
+| [[Texas Senate, District 19|19th]]
+| {{Shading PVI|D|1.4}}
+| [[Roland Gutierrez (politician)|Roland Gutierrez]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+| 
+| 
+|-
+| [[Texas Senate, District 21|21st]]
+| {{Shading PVI|D|3.2}}
+| [[Judith Zaffirini]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Texas Senate, District 22|22nd]]
+| {{Shading PVI|R|28.0}}
+| [[Brian Birdwell]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+| 
+| 
+|-
+| [[Texas Senate, District 24|24th]]
+| {{Shading PVI|R|25.1}}
+| [[Pete Flores]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+| 
+| 
+|-
+| [[Texas Senate, District 26|26th]]
+| {{Shading PVI|D|22.5}}
+| [[Jose Menendez]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+| 
+| 
+|-
+| [[Texas Senate, District 28|28th]]
+| {{Shading PVI|R|51.6}}
+| [[Charles Perry (Texas politician)|Charles Perry]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+| 
+| 
+|-
+| [[Texas Senate, District 31|31st]]
+| {{Shading PVI|R|61.5}}
+| [[Kevin Sparks]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+| 
+| 
+|}
+
+==Detailed results==
+{| id=toc class=toc summary=Contents
+|-
+| align=center |
+[[#District 1|District 1]] • [[#District 2|District 2]] • [[#District 3|District 3]] • [[#District 4|District 4]] • [[#District 5|District 5]] • [[#District 9|District 9]] • [[#District 11|District 11]] • [[#District 13|District 13]] • [[#District 18|District 18]] • [[#District 19|District 19]] • [[#District 21|District 21]] • [[#District 22|District 22]] • [[#District 24|District 24]] • [[#District 26|District 26]] • [[#District 28|District 28]] • [[#District 31|District 31]]__NOTOC__
+|}
+
+=== District 1 ===
+Incumbent Republican [[Bryan Hughes (politician)|Bryan Hughes]] is running for re-election despite speculation that he might [[2026 Texas Attorney General election|run for attorney general]].<ref name="Wellerman 6/23/25">{{cite web|url=https://www.cbs19.tv/article/news/local/bryan-hughes-says-hell-focus-on-texas-senate-attorney-general-race/501-77c6abea-510b-4062-89a4-a80d72cde512|title=Sen. Bryan Hughes says he'll focus on Texas Senate, won't enter attorney general race|date=June 23, 2025|access-date=December 9, 2025|first=Zak|last=Wellerman|website=[[KYTX]]}}</ref> He is expected to easily win re-election against Democrat Laticia Ambroz.<ref name=":3" />
+
+{{Election box begin no change
+|title=District 1 general election}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= [[Bryan Hughes (politician)|Bryan Hughes]] (incumbent)
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= Laticia Ambroz
+|votes=
+|percentage=}}
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+=== District 2 ===
+Incumbent Republican [[Bob Hall (politician)|Bob Hall]] is running for re-election.<ref name="wills point 7/1/25">{{Cite web |date=July 1, 2025 |title=Hall announces re-election bid for State Senator |url=https://www.willspointchronicle.com/news/hall-announces-re-election-bid-state-senator |access-date=July 5, 2025 |website=Wills Point Chronicle}}</ref> He defeated Jason Eddington in the primary, and will face Democrat Keenen Colbert in the general election.
+
+{{Election box begin no change
+|title = District 2 Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Bob Hall (politician)|Bob Hall]] (incumbent)
+| votes = 62,610
+| percentage = 78.71%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Jason Eddington
+| votes = 16,936
+| percentage = 21.29%
+}}
+{{Election box total no change
+| votes = 79,546
+| percentage = 100.0%
+}}
+{{Election box end}}
+
+{{Election box begin no change
+|title=District 2 general election}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= [[Bob Hall (politician)|Bob Hall]] (incumbent)
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= Keenen Colbert
+|votes=
+|percentage=}}
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+=== District 3 ===
+Incumbent Republican [[Robert Nichols (politician)|Robert Nichols]] is retiring.<ref>{{cite web |title=Senator Robert Nichols won't seek another term |url=https://www.palestineherald.com/news/senator-robert-nichols-won-t-seek-another-term/article_d0e88a6c-6e14-41d9-ac7d-59e9c4e99e3e.html |website=Palestineherald.com |access-date=25 June 2025 |language=en |date=24 June 2025}}</ref> Nichols was one of only two Republicans to vote to convict [[Texas Attorney General|attorney general]] [[Ken Paxton]] during his 2023 impeachment trial, and he was the only Senate Republican to vote against [[school voucher]] legislation. [[Trent Ashby]], state representative from the [[Texas's 9th House of Representatives district|9th district]], defeated Rhonda Ward in the Republican primary.
+
+Rhonda Ward, a first-time candidate, received nearly $2 million in campaign funds from businessman James Moyer, one of the largest donations to any legislative candidate this election cycle. The disproportionate size of Moyer's donation compare to the rest of Ward's campaign funds has raised concerns among residents about Moyer's influence over Ward, especially regarding the construction of [[AI data center|AI data centers]], although Moyer's company is not directly tied to any construction efforts in the district. Ward is considered a hardline conservative, having signed a pledge to call a referendum on [[Texas secession movements#Texas Republican Party platform and 2020s referendum proposals|Texas's secession from the United States]].<ref>{{Cite web |last=Keemahill |first=Dan |last2=Huff |first2=Jess |date=2026-02-20 |title=$2M donation to Texas Senate candidate raises eyebrows |url=https://www.texastribune.org/2026/02/20/rhonda-ward-trent-ashby-east-texas-senate-election/ |access-date=2026-02-21 |website=The Texas Tribune |language=en-US}}</ref> In contrast to this, Ashby was seen as the more moderate of the two. [[Lieutenant Governor of Texas|Lieutenant governor]] [[Dan Patrick (politician)|Dan Patrick]] did not endorse either candidate in the race.<ref name=":3">{{Cite web |last=Huff |first=Jess |last2= |first2= |date=2026-03-02 |title=Turnover in East Texas politics may jeopardize regional sway at the Legislature |url=https://www.houstonpublicmedia.org/articles/news/politics/election-2026/2026/03/02/544776/east-texas-election-2026-water-texas-legislature/ |access-date=2026-03-02 |website=Houston Public Media |language=en-US}}</ref>
+
+Ashby will face Democrat Bobby Tillman in the general election.
+
+{{Election box begin no change
+|title = District 3 Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Trent Ashby]]
+| votes = 72,075
+| percentage = 62.33%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Rhonda Ward
+| votes = 43,566
+| percentage = 37.67%
+}}
+{{Election box total no change
+| votes = 115,641
+| percentage = 100.0%
+}}
+{{Election box end}}
+
+{{Election box begin no change
+|title=District 3 general election}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= [[Trent Ashby]]
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= Bobby Tillman
+|votes=
+|percentage=}}
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+=== District 4 ===
+Brandon Creighton resigned to serve as [[Chancellor (education)|Chancellor]] of the [[Texas Tech University System]].<ref name=":0" /> Brett Ligon, who ran who ran for district 4's seat, defeated Charlie Miller in the Republican primary.<ref>{{cite web |title=Texas Senate District 4 live results: Ligon vs. Angeletti |url=https://www.beaumontenterprise.com/news/article/texas-senate-district-4-live-results-charlie-21953670.php |website=Beaumont Enterprise |publisher=Hearst Newspapers |access-date=May 2, 2026}}</ref> A special election was held on May 2, 2026, in which Ligon defeated Ron Angeletti for the seat.<ref>{{cite news|url=https://www.texastribune.org/2026/05/02/texas-senate-district-4-special-election/|title=Republican Brett Ligon, former Montgomery County DA, wins special election for open Texas Senate seat|work=[[The Texas Tribune]]|first1=Alejandro|last1=Serrano|first2=Colleen|last2=DeGuzman|date=May 2, 2026|access-date=May 2, 2026}}</ref>
+
+{{Election box begin no change
+|title = District 4 Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Brett Ligon
+| votes = 65,939
+| percentage = 74.48%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Charlie Miller
+| votes = 22,590
+| percentage = 25.52%
+}}
+{{Election box total no change
+| votes = 88,529
+| percentage = 100.0%
+}}
+{{Election box end}}
+
+{{Election box begin no change
+|title=District 4 special election<ref>{{cite web |title=2026 Texas State Senate District 4 special election results |url=https://votes.decisiondeskhq.com/races/2026-05-02/texas-state-senate-4-special-election-general |website=Decision Desk HQ |publisher=Decision Desk HQ |access-date=May 2, 2026}}</ref>}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= '''[[Brett Ligon]]'''
+|votes='''26,068'''
+|percentage='''75.06%'''
+}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= Ron Angeletti
+|votes=8,662
+|percentage=24.94%
+}}
+{{Election box total no change
+|votes=34,730
+|percentage=100%
+}}
+{{Election box end}}
+
+=== District 5 ===
+Incumbent Republican [[Charles Schwertner]] is running for re-election.<ref>{{Cite web |last=Item |first=Special to The |date=2025-06-10 |title=Dr. Charles Schwertner Announces for Re-Election to Texas Senate District 5 |url=https://www.itemonline.com/news/dr-charles-schwertner-announces-for-re-election-to-texas-senate-district-5/article_06faf8fd-92e0-4723-9f34-7244d6e73904.html |access-date=2025-07-05 |website=Itemonline.com |language=en}}</ref> Schwertner has faced multiple scandals during his time in office, including an arrest for [[driving while intoxicated]] and allegations of [[sexual harassment]], although no charges were brought against him for either.<ref>{{Cite web |last=Downey |first=Renzo |date=2024-07-12 |title=Texas Sens. Charles Schwertner, Borris Miles silent after new accusations of sexual harassment in report |url=https://www.texastribune.org/2024/07/12/charles-schwertner-borris-miles-texas-monthly-sexual-harassment/ |access-date=2026-02-22 |website=The Texas Tribune |language=en-US}}</ref><ref>{{Cite web |last=Schneid |first=Rebecca |date=2023-07-18 |title=Texas Sen. Charles Schwertner’s DWI charge dropped in Travis County |url=https://www.texastribune.org/2023/07/18/texas-charles-schwertner-senate-dwi/ |access-date=2026-02-22 |website=The Texas Tribune |language=en-US}}</ref> In light of these scandals, the ''[[Austin American-Statesman]]'' endorsed challenger Apollo Hernandez in the primary against Schwertner.<ref>{{Cite web |last=American-Statesman Editorial Board |first= |date=2026-02-08 |title=Hernandez offers a needed change in Senate District 5 {{!}} Endorsement |url=https://www.statesman.com/opinion/editorials/article/hernandez-offers-needed-change-senate-district-5-21332455.php |access-date=2026-02-22 |website=Austin American-Statesman |language=en}}</ref> Schwertner defeated Hernandez and Larry Nance in the Republican primary.
+
+Schwertner will face Democrat Paul Thomasson in the general election. 
+{{Election box begin no change
+|title = District 5 Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Charles Schwertner]] (incumbent)
+| votes = 66,931
+| percentage = 74.65%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Apollo Hernandez
+| votes = 13,357
+| percentage = 14.90%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Larry Nance
+| votes = 9,373
+| percentage = 10.45%
+}}
+{{Election box total no change
+| votes = 89,661
+| percentage = 100.0%
+}}
+{{Election box end}}
+
+{{Election box begin no change
+|title = District 5 Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Paul Thomasson
+| votes = 31,810
+| percentage = 51.27%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Kevin Nelson
+| votes = 30,230
+| percentage = 48.73%
+}}
+{{Election box total no change
+| votes = 62,040
+| percentage = 100.0%
+}}
+{{Election box end}}
+
+{{Election box begin no change
+|title = District 5 general election
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Charles Schwertner]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Paul Thomasson
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+
+=== District 9 ===
+Incumbent Democrat [[Taylor Rehmet]] was elected in a [[2025–26 Texas's 9th Senate district special election|January special election]] runoff. He faces a rematch against Republican [[Leigh Wambsganss]] in the general election.<ref>{{Cite web|title=Democrat Taylor Rehmet shocks in upset win for conservative Tarrant County Senate seat|url=https://www.dallasnews.com/news/elections/2026/01/31/early-returns-show-democrat-taylor-rehmet-with-lead-in-tarrant-county-senate-runoff/|website=Dallas News|date=2026-02-01|access-date=2026-02-01|language=en|first=Philip|last=Jankowski}}</ref> The legislature was not in session for any of Rehmet's unexpired term, and he was not appointed to any interim Senate committees.<ref>{{Cite web |last=Roberts |first=Kim |date=March 25, 2026 |title=Newly-Elected State Sen. Taylor Rehmet Complains of Lack of Interim Senate Committee Assignments |url=https://thetexan.news/state/legislature/texas-state-senate-news/newly-elected-state-sen-taylor-rehmet-complains-of-lack-of-interim-senate-committee-assignments/article_8e0ad408-12f9-4a99-95df-19bda4fc1204.html |access-date=September 21, 2026 |website=The Texan}}</ref> Both parties see the race as a rallying point in [[Tarrant County, Texas|Tarrant County]], one of the marquee battleground counties in the state, seeking to use the race to motivate voters in several other competitive races in the county. Both candidates have campaigned on regulating [[data center]] construction, as well as on regulating [[THC]] products, opposing a full ban on the substance. Wambsganss is considered a hardline "ultra-[[MAGA]]" Republican, while Rehmet is considered a blue-collar Democrat, focusing on labor protections and affordability. Spending has been much more muted in the general election, compared to the special election, with far more parity between the two candidates.<ref>{{Cite web |last=Lenzen |first=Cecilia |date=2026-09-23 |title=Tarrant County’s now-blue Texas Senate seat returns for rematch election in November |url=https://fortworthreport.org/2026/09/23/tarrant-countys-now-blue-texas-senate-seat-returns-for-rematch-election-in-november/ |access-date=2026-09-28 |website=Fort Worth Report |language=en-US}}</ref> 
+
+District 9 voted heavily for [[Donald Trump]] in the [[2024 United States presidential election in Texas|2024 election]], leading Republicans shortly after the runoff to project confidence in their ability to win the district back.<ref>{{Cite web |last=Fink |first=Jack |date=2026-02-02 |title=Republicans say they'll win back Tarrant County state Senate seat after surprising upset; Democrats predict a blue wave in November |url=https://www.cbsnews.com/texas/news/republicans-say-theyll-win-back-tarrant-county-state-senate-seat-after-surprising-upset-democrats-predict-a-blue-wave-in-november/ |access-date=2026-02-22 |website=www.cbsnews.com |language=en-US}}</ref> However, a private poll taken by a Republican internal pollster in September showed Rehmet leading Wambsganss 53–39 in the race alongside several statewide Democrats holding smaller, though still substantial leads in the district, casting doubt on the district's Republican fundamentals.<ref>{{Cite news |last=Kapustka |first=Stephan |title=The 40: GOP Spending Binge, Abbott's Border Billions, and a Lane in the Presidential Shadow Primary |url=https://thetexan.news/newsletters/the_40/the-40-gop-spending-binge-abbotts-border-billions-and-a-lane-in-the-presidential-shadow/article_cddc851d-a22c-49fd-9f52-9ca1f4ae5387.html |access-date=2026-09-28 |work=The Texan |language=en|quote=The poll, taken in Texas Senate District (SD) 9, found state Sen. Taylor Rehmet (D-Fort Worth) leading 53 percent to 39 percent against Republican Leigh Wambsganss. Republicans, who consoled themselves that their special election loss earlier this year in the solidly red district was a fluke, may be in for a rude awakening.}}</ref> Late in the campaign, Wambsganss downplayed her hardline conservatism and distanced herself from Trump to appeal to moderate voters in the district, particularly those skeptical of [[Ken Paxton]]'s [[2026 United States Senate election in Texas|candidacy for U.S. Senate]]. John Huffman, the more moderate Republican who was eliminated in the first round of the special election, declined to endorse either candidate.<ref>{{Cite web |last=Leggio |first=Zach |date=2026-10-14 |title=GOP candidate for Texas Senate downplays ties to Trump, MAGA |url=https://www.texastribune.org/2026/10/14/texas-wambsganss-rehmet-senate-tarrant-election-2026/ |access-date=2026-10-14 |website=The Texas Tribune |language=en-US}}</ref> Rehmet received the endorsement of ''[[The Dallas Morning News]]''.<ref>{{Cite web |last=Dallas Morning News Editorial |first= |date=2026-10-07 |title=We recommend in the race for Texas Senate District 9 |url=https://www.dallasnews.com/opinion/we-recommend/article/texas-senate-district-9-candidate-recommendation-22465388.php |access-date=2026-10-14 |website=Dallas News |language=en}}</ref>{{Election box begin no change
+|title=District 9 general election}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= [[Taylor Rehmet]] (incumbent)
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= [[Leigh Wambsganss]]
+|votes=
+|percentage=}}
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+=== District 11 ===
+Incumbent Republican [[Mayes Middleton]] is retiring to run for [[Texas Attorney General|Attorney General]].<ref name="Middleton retiring" /> Republican state representative [[Dennis Paul]] is running to succeed Middleton, Paul's campaign was endorsed by lieutenant governor [[Dan Patrick (politician)|Dan Patrick]].<ref name="Paul running">{{Cite web |last=Scherer |first=Jasper |date=May 8, 2025 |title=State Rep. Dennis Paul announces bid for Texas Senate with backing from Dan Patrick |url=https://www.texastribune.org/2025/05/08/dennis-paul-mayes-middleton-texas-senate/ |access-date=May 30, 2025 |website=[[The Texas Tribune]] |language=en}}</ref> Two Democrats, coordinator Shannon Dicely and systems specialist Cameron Rollwitz, ran for the Democratic nomination, which Dicely won.
+
+Dennis Paul and Dicely will face each other in the general election.{{Election box begin no change
+|title = District 11 Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Shannon Dicely
+| votes = 46,484
+| percentage = 74.75%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Cameron Rollwitz
+| votes = 15,705
+| percentage = 25.25%
+}}
+{{Election box total no change
+| votes = 62,189
+| percentage = 100.0%
+}}
+{{Election box end}}
+
+{{Election box begin no change
+|title=District 11 general election}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= [[Dennis Paul]]
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= Shannon Dicely
+|votes=
+|percentage=}}
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+=== District 13 ===
+Incumbent Democrat [[Borris Miles]] is running for re-election unopposed.
+
+{{Election box begin no change
+|title=District 13 general election}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= [[Borris Miles]] (incumbent)
+|votes=
+|percentage=}}
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+=== District 18 ===
+Incumbent Republican [[Lois Kolkhorst]] is running for re-election. She will face Democrat Erica Gillum in the general election.
+
+{{Election box begin no change
+|title=District 18 general election}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= [[Lois Kolkhorst]] (incumbent)
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= Erica Gillum
+|votes=
+|percentage=}}
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+=== District 19 ===
+Incumbent Democrat [[Roland Gutierrez (politician)|Roland Gutierrez]] is running for re-election. The Republican primary featured candidates Marcus Cardenas, Robert Marks Jr. and Adam Ernest Salyer. No candidate in the Republican primary received over 50% and a runoff election was held on May 26, 2026 between Cardenas and Marks, in which Cardenas won. District 19, located along the [[Texas-Mexico border]], voted narrowly for [[Kamala Harris]] in the [[2024 United States Senate election in Texas|2024 presidential election]] and is seen by some as potentially competitive in the general election.<ref name=":1" />
+{{Election box begin no change
+|title = District 19 Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Marcus Cardenas
+| votes = 14,646
+| percentage = 44.32%
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Robert Marks Jr.
+| votes = 10,616
+| percentage = 32.13%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Adam Ernest Salyer
+| votes = 7,783
+| percentage = 23.55%
+}}
+{{Election box total no change
+| votes = 33,045
+| percentage = 100.0%
+}}
+{{Election box end}}
+{{Election box begin no change
+|title = District 19 Republican primary runoff
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Marcus Cardenas
+| votes = 11,877
+| percentage = 52.57%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Robert Marks Jr.
+| votes = 10,735
+| percentage = 47.43%
+}}
+{{Election box total no change
+| votes = 22,612
+| percentage = 100.0%
+}}
+{{Election box end}}
+{{Election box begin no change
+|title=District 19 general election}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= [[Roland Gutierrez (politician)|Roland Gutierrez]] (incumbent)
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= Marcus Cardenas
+|votes=
+|percentage=}}
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+=== District 21 ===
+Incumbent Democrat [[Judith Zaffirini]] is running for re-election. She defeated social worker Cortney Jones in the Democratic primary and faces Republican Julie Dahlberg in the general election. District 21, located along the [[Texas-Mexico border]], voted narrowly for [[Kamala Harris]] in the [[2024 United States Senate election in Texas|2024 presidential election]] and is seen by some as potentially competitive in the general election.<ref name=":1" />{{Election box begin no change
+|title = District 21 Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Judith Zaffirini]] (incumbent)
+| votes = 67,324
+| percentage = 73.16%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Cortney Jones
+| votes = 24,704
+| percentage = 26.84%
+}}
+{{Election box total no change
+| votes = 92,028
+| percentage = 100.0%
+}}
+{{Election box end}}
+
+{{Election box begin no change
+|title=District 21 general election}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= [[Judith Zaffirini]] (incumbent)
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Julie Dahlberg|votes=|percentage=}}{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+=== District 22 ===
+Incumbent Republican [[Brian Birdwell]] did not run for re-election.<ref name="birdwell" /> Three Republicans filed for the nomination: State representative [[David Cook (Texas politician)|David Cook]], [[McLennan County, Texas|McLennan County]] District Clerk Jon Gimble, and Angel Wings Ranch director Rena Schroeder. Cook won the primary and will face Democrat Amy Martinez-Salas in the general election. Schroeder announced she would endorse Martinez-Salas in the general election, citing concerns over support for [[AI data center|AI data centers]].<ref>{{cite web |last1=Cordova |first1=Cris |title=Former Republican candidate endorses Democrat over AI data center concerns |url=https://www.kwtx.com/2026/05/16/former-republican-candidate-endorses-democrat-over-ai-data-center-concerns/ |website=KWTX |access-date=17 May 2026 |language=en |date=16 May 2026}}</ref> Birdwell resigned from his seat early to join the [[Second Trump Administration]], triggering a special election to be held concurrently with the general election for the remainder of the unexpired term.<ref>{{Cite web |last=Lenzen |first=Cecilia |date=2026-08-21 |title=2 Tarrant County legislative races will appear twice on Nov. 3 ballot |url=https://fortworthreport.org/2026/08/21/2-tarrant-county-legislative-races-will-appear-twice-on-nov-3-ballot/ |access-date=2026-08-22 |website=Fort Worth Report |language=en-US}}</ref>
+
+{{Election box begin no change
+|title = District 22 Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[David Cook (Texas politician)|David Cook]]
+| votes = 57,804
+| percentage = 67.34%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Jon Gimble
+| votes = 20,624
+| percentage = 24.03%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Rena Schroeder
+| votes = 7,409
+| percentage = 8.63%
+}}
+{{Election box total no change
+| votes = 85,837
+| percentage = 100.0%
+}}
+{{Election box end}}
+
+{{Election box begin no change
+|title=District 22 special election}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= [[David Cook (Texas politician)|David Cook]]
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= Amy Martinez-Salas
+|votes=
+|percentage=}}
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+{{Election box begin no change
+|title=District 22 general election}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= [[David Cook (Texas politician)|David Cook]]
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= Amy Martinez-Salas
+|votes=
+|percentage=}}
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+=== District 24 ===
+Incumbent Republican [[Pete Flores]] is running for re-election and will face Democrat Joe Herrera in the general election.
+
+{{Election box begin no change
+|title=District 24 general election}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= [[Pete Flores]] (incumbent)
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= Joe Herrera
+|votes=
+|percentage=}}
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+=== District 26 ===
+Incumbent Democrat [[Jose Menendez|José Menéndez]] is running for re-election. He will face Julián Villarreal, the [[Green Party of the United States|Green Party]] nominee who previously ran for this seat in [[2020_Texas_Senate_election#District_26|2020]].
+
+{{Election box begin no change
+|title=District 26 general election}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= [[Jose Menendez|José Menéndez]] (incumbent)
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change
+| party = Green Party (United States)
+| candidate = Julián Villarreal
+| votes =
+| percentage = 
+}}
+
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+=== District 28 ===
+Incumbent Republican [[Charles Perry (Texas politician)|Charles Perry]] is running for re-election. He will face Democrat Riley Rodriquez.
+
+{{Election box begin no change
+|title=District 28 general election}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= [[Charles Perry (Texas politician)|Charles Perry]] (incumbent)
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= Riley Rodriquez
+|votes=
+|percentage=}}
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+=== District 31 ===
+Incumbent Republican [[Kevin Sparks]] is running for re-election.<ref name="Cuviello 8/21/25">{{cite web|url=https://www.amarillo.com/story/news/2025/08/21/sen-kevin-sparks-seeks-reelection-to-texas-senate-with-trump-backing/85745327007/|title=Texas Senator Kevin Sparks launches reelection bid with Trump endorsement|first=Michael|last=Cuviello|date=August 21, 2025|access-date=December 9, 2025|website=[[Amarillo Globe News]]}}</ref> He will face Democrat and [[Amarillo College]] regent John Betancourt.<ref>{{cite web|url=https://www.amarillopioneer.com/blog/2025/11/13/ac-regent-betancourt-announces-texas-senate-bid|title=AC Regent Betancourt Announces Texas Senate Bid|date=November 13, 2025|access-date=December 9, 2025|website=The Amarillo Pioneer|first=Thomas|last=Warren}}</ref>
+
+{{Election box begin no change
+|title=District 31 general election}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate= [[Kevin Sparks]] (incumbent)
+|votes=
+|percentage=}}
+{{Election box candidate with party link no change
+|party=Democratic Party (United States)
+|candidate= John Betancourt
+|votes=
+|percentage=}}
+{{Election box total no change
+|votes=
+|percentage=}}
+{{Election box end}}
+
+== See also ==
+
+* [[2024 Texas elections]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+<references responsive="1"></references>
+{{Texas elections}}{{2026 United States elections}}
+
+[[Category:2026 Texas elections|Senate]]
+[[Category:2026 state legislature elections in the United States|Texas Senate]]
+[[Category:Texas Senate elections]]

@@ -1,0 +1,1850 @@
+<!-- title: 2026 Rhode Island House of Representatives election -->
+{{Short description|Rhode Island congressional election}}
+{{Distinguish|2026 United States House of Representatives elections in Rhode Island}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Rhode Island House of Representatives election
+| country = Rhode Island
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Rhode Island House of Representatives election
+| previous_year = 2024
+| next_election = 2028 Rhode Island House of Representatives election
+| next_year = 2028
+| seats_for_election = All 75 seats in the [[Rhode Island House of Representatives]]
+| majority_seats = 38
+| election_date = November 3, 2026
+| image1 = 3x4.svg
+| leader1 = [[Chris Blazejewski]]
+| party1 = Democratic Party (United States)
+| leader_since1 = May 7, 2026
+| leaders_seat1 = 2nd
+| seats_before1 = '''64'''
+| seats_after1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = 3x4.svg
+| leader2 = [[Michael Chippendale]]
+| party2 = Republican Party (United States)
+| leader_since2 = June 23, 2022
+| leaders_seat2 = 40th
+| seats_before2 = 10
+| seats_after2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| image3 = 3x4.svg
+| leader3 = [[Jon D. Brien]]
+| party3 = Independent (politician)
+| leader_since3 = January 3, 2023
+| leaders_seat3 = 49th
+| seats_before3 = 1
+| seats_after3 = 1
+| seat_change3 = {{steady}}
+| popular_vote3 = 
+| percentage3 = 
+| swing3 = 
+| map_image = 
+| map_caption = 
+| title = [[Speaker (politics)|Speaker]]
+| before_election = [[Chris Blazejewski]]
+| before_party = [[Rhode Island Democratic Party|Democratic]]
+| after_election = 
+| after_party = 
+}}
+{{Elections in Rhode Island sidebar}}
+The '''2026 Rhode Island House of Representatives election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect members of the [[Rhode Island House of Representatives]] in all 75 of the [[U.S. state]] of [[Rhode Island]]'s legislative districts to serve a two-year term.<ref>{{Cite web |title=Rhode Island House of Representatives elections, 2026 |url=https://ballotpedia.org/Rhode_Island_House_of_Representatives_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref>
+
+==Retirements==
+===Democrats===
+#District 7: [[David Morales (politician)|David Morales]] is retiring to [[Mayoral elections in Providence, Rhode Island#2026|run for mayor of Providence]].<ref name="Morales7">{{cite news |last1=Machado |first1=Steph |title=R.I. State Representative David Morales announces run for Providence mayor |url=https://www.bostonglobe.com/2025/09/15/metro/david-morales-challenge-providence-mayor-smiley/ |access-date=September 15, 2025 |work=[[The Boston Globe]] |date=September 15, 2025}}</ref>
+#District 32: [[Robert Craven]] is retiring.<ref name=Craven32>{{cite web |last1=Shea |first1=Christopher |title=Rep. Robert Craven steps down as House Judiciary chairman, will not seek re-election in 2026 |url=https://rhodeislandcurrent.com/briefs/rep-robert-craven-steps-down-as-house-judiciary-chairman-will-not-seek-re-election-in-2026/ |publisher=[[Rhode Island Current]] |access-date=August 15, 2026 |date=October 6, 2025}}</ref>
+#District 67: [[Jason Knight (politician)|Jason Knight]] is retiring to [[2026 Rhode Island Attorney General election|run for attorney general]].<ref name="Knight">{{cite news |last1=Gregg |first1=Katherine |title=He championed the 'assault weapons' ban in the Assembly. Now he's running for AG. |url=https://www.providencejournal.com/story/news/politics/elections/2025/10/06/rep-jason-knight-will-run-for-rhode-island-ag-in-2026-election/86545703007/ |access-date=October 7, 2025 |work=The Providence Journal |date=October 6, 2025}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|}
+
+==Summary of results by district==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! Incumbent !! colspan="2" | Party !! Elected Representative !! colspan="2" | Outcome
+|-
+| 1st
+| {{sortname|Edith|Ajello}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 2nd
+| {{sortname|Christopher|Blazejewski}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 3rd
+| {{sortname|Nathan|Biah}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 4th
+| {{sortname|Rebecca|Kislak}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 5th
+| {{sortname|Anthony|DeSimone}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 6th
+| {{sortname|Raymond|Hull|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 7th
+| style="background:#E9E9E9;"| {{sortname|David|Morales|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 8th
+| {{sortname|John J.|Lombardi}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 9th
+| {{sortname|Enrique|Sanchez|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 10th
+| {{sortname|Scott A.|Slater}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 11th
+| {{sortname|Grace|Diaz}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 12th
+| style="background:#E9E9E9;"| {{sortname|Jose|Batista|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 13th
+| {{sortname|Ramon|Perez|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 14th
+| {{sortname|Charlene|Lima}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 15th
+| {{sortname|Christopher|Paplauskas}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 16th
+| {{sortname|Brandon|Potter|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 17th
+| {{sortname|Jacquelyn|Baginski}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 18th
+| {{sortname|Arthur|Handy}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 19th
+| {{sortname|Joseph|McNamara|dab=Rhode Island politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 20th
+| {{sortname|David|Bennett|dab=Rhode Island politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 21st
+| {{sortname|Marie|Hopkins}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 22nd
+| {{sortname|Joseph J.|Solomon Jr.}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 23rd
+| {{sortname|Joe|Shekarchi}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 24th
+| {{sortname|Evan|Shanley}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 25th
+| {{sortname|Thomas|Noret}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 26th
+| {{sortname|Earl|Read III}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 27th
+| {{sortname|Patricia|Serpa}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 28th
+| {{sortname|George|Nardone}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 29th
+| {{sortname|Sherry|Roberts}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 30th
+| {{sortname|Justine|Caldwell}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 31st
+| {{sortname|Julie|Casimiro}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 32nd
+| style="background:#E9E9E9;"| {{sortname|Robert|Craven}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 33rd
+| {{sortname|Carol|McEntee}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 34th
+| {{sortname|Teresa|Tanzi}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 35th
+| {{sortname|Kathleen A.|Fogarty}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 36th
+| {{sortname|Tina|Spears}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 37th
+| {{sortname|Samuel|Azzinaro}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 38th
+| {{sortname|Brian|Patrick Kennedy}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 39th
+| {{sortname|Megan|Cotter}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 40th
+| {{sortname|Michael|Chippendale}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 41st
+| {{sortname|Robert|Quattrocchi}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 42nd
+| {{sortname|Richard|Fascia}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 43rd
+| {{sortname|Deborah|Fellela}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 44th
+| {{sortname|Gregory|Costantino}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 45th
+| {{sortname|Mia|Ackerman}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 46th
+| {{sortname|Mary|Ann Shallcross Smith}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 47th
+| {{sortname|David J.|Place}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 48th
+| {{sortname|Brian|Newberry|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 49th
+| {{sortname|Jon D.|Brien}}
+| style="background:{{party color|Independent}};"|
+| [[Independent politician|Ind]]
+| TBD
+| 
+| 
+|-
+| 50th
+| {{sortname|Stephen|Casey}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 51st
+| {{sortname|Robert|Phillips|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 52nd
+| {{sortname|Alex|Marszalkowski}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 53rd
+| {{sortname|Paul|Santucci}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 54th
+| {{sortname|William|O'Brien|dab=Rhode Island politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 55th
+| {{sortname|Arthur|Corvese}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 56th
+| {{sortname|Joshua|Giraldo}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 57th
+| {{sortname|Brandon|Voas}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 58th
+| {{sortname|Cherie|Cruz}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 59th
+| {{sortname|Jennifer|Stewart}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 60th
+| {{sortname|Karen|Alzate}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 61st
+| {{sortname|Leonela|Felix}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 62nd
+| {{sortname|Mary|Messier}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 63rd
+| {{sortname|Katherine|Kazarian}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 64th
+| {{sortname|Jenni|Furtado}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 65th
+| {{sortname|Matthew|Dawson|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 66th
+| {{sortname|Jennifer|Boylan|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 67th
+| style="background:#E9E9E9;"| {{sortname|Jason|Knight|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 68th
+| {{sortname|June|Speakman}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 69th
+| {{sortname|Susan R.|Donovan}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 70th
+| {{sortname|John|Edwards|dab=Rhode Island politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 71st
+| {{sortname|Michelle|McGaw}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 72nd
+| {{sortname|Terri-Denise|Cortvriend}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 73rd
+| {{sortname|Marvin|Abney}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 74th
+| {{sortname|Alex|Finkelman}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 75th
+| {{sortname|Lauren H.|Carson}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| TBD
+| 
+| 
+|}
+
+==List of districts==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 1|District 1]] • [[#District 2|District 2]] • [[#District 3|District 3]] • [[#District 4|District 4]] • [[#District 5|District 5]] • [[#District 6|District 6]] • [[#District 7|District 7]] • [[#District 8|District 8]] • [[#District 9|District 9]] • [[#District 10|District 10]] • [[#District 11|District 11]] • [[#District 12|District 12]] • [[#District 13|District 13]] • [[#District 14|District 14]] • [[#District 15|District 15]] • [[#District 16|District 16]] • [[#District 17|District 17]] • [[#District 18|District 18]] • [[#District 19|District 19]] • [[#District 20|District 20]] • [[#District 21|District 21]] • [[#District 22|District 22]] • [[#District 23|District 23]] • [[#District 24|District 24]] • [[#District 25|District 25]] • [[#District 26|District 26]] • [[#District 27|District 27]] • [[#District 28|District 28]] • [[#District 29|District 29]] • [[#District 30|District 30]] • [[#District 31|District 31]] • [[#District 32|District 32]] • [[#District 33|District 33]] • [[#District 34|District 34]] • [[#District 35|District 35]] • [[#District 36|District 36]] • [[#District 37|District 37]] • [[#District 38|District 38]] • [[#District 39|District 39]] • [[#District 40|District 40]] • [[#District 41|District 41]] • [[#District 42|District 42]] • [[#District 43|District 43]] • [[#District 44|District 44]] • [[#District 45|District 45]] • [[#District 46|District 46]] • [[#District 47|District 47]] • [[#District 48|District 48]] • [[#District 49|District 49]] • [[#District 50|District 50]] • [[#District 51|District 51]] • [[#District 52|District 52]] • [[#District 53|District 53]] • [[#District 54|District 54]] • [[#District 55|District 55]] • [[#District 56|District 56]] • [[#District 57|District 57]] • [[#District 58|District 58]] • [[#District 59|District 59]] • [[#District 60|District 60]] • [[#District 61|District 61]] • [[#District 62|District 62]] • [[#District 63|District 63]] • [[#District 64|District 64]] • [[#District 65|District 65]] • [[#District 66|District 66]] • [[#District 67|District 67]] • [[#District 68|District 68]] • [[#District 69|District 69]] • [[#District 70|District 70]] • [[#District 71|District 71]] • [[#District 72|District 72]] • [[#District 73|District 73]] • [[#District 74|District 74]] • [[#District 75|District 75]] • __NOTOC__
+|}
+
+== District 1 ==
+The 1st district is represented by Democrat [[Edith Ajello]], who is running for re-election.<ref name="primary-candidates">{{cite web |title=Candidates for REPRESENTATIVE IN GENERAL ASSEMBLY (Primary) |url=https://vote.sos.ri.gov/Candidates/CandidateSearchSummary?OfficeType=593&Election=18239 |website=Rhode Island Department of State |access-date=July 4, 2026 |date=July 4, 2026}}</ref><ref name="general-candidates">{{cite web |title=Candidates for REPRESENTATIVE IN GENERAL ASSEMBLY (General) |url=https://vote.sos.ri.gov/Candidates/CandidateSearchSummary?OfficeType=593&Election=18144 |website=Rhode Island Department of State |access-date=July 4, 2026 |date=July 4, 2026}}</ref>
+
+=== Candidates ===
+
+==== Declared ====
+
+'''Democratic'''
+
+* [[Edith Ajello]], incumbent representative (since 2013), representative for 3rd district (1993–2013)
+* Michael Garman, climate advocate
+
+==== Endorsements ====
+
+{{Endorsements box
+| title = Edith Ajello
+| list =
+;Organizations
+* [[Rhode Island Democratic Party]]<ref name="primary-candidates" />
+}}
+
+=== Results ===
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Edith Ajello|Edith H. Ajello]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = Michael J. Garman
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = TBD
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+
+== District 2 ==
+The 2nd district is represented by Democrat [[Christopher Blazejewski]], who is running for re-election uncontested.<ref name="primary-candidates" /><ref name="general-candidates" />
+
+=== Candidates ===
+
+==== Declared ====
+
+'''Democratic'''
+
+* [[Christopher Blazejewski]], incumbent representative (since 2011), [[Speaker of the Rhode Island House of Representatives|Speaker of the House]] (since 2026), Majority Leader (2021–2026)
+
+==== Endorsements ====
+
+{{Endorsements box
+| title = Christopher Blazejewski
+| list =
+;Organizations
+* [[Rhode Island Democratic Party]]<ref name="primary-candidates" />
+}}
+
+=== Results ===
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Christopher Blazejewski]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Christopher Blazejewski]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 3 ==
+The 3rd district is represented by Democrat [[Nathan Biah]], who is running for re-election uncontested.<ref name="primary-candidates" /><ref name="general-candidates" />
+
+=== Candidates ===
+
+==== Declared ====
+
+'''Democratic'''
+
+* [[Nathan Biah]], incumbent representative (since 2021)
+
+=== Results ===
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Nathan Biah]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Nathan Biah]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 4 ==
+The 4th district is represented by Democrat [[Rebecca Kislak]], who is running for re-election uncontested.<ref name="primary-candidates" /><ref name="general-candidates" />
+
+=== Candidates ===
+
+==== Declared ====
+
+'''Democratic'''
+
+* [[Rebecca Kislak]], incumbent representative (since 2019)
+
+==== Endorsements ====
+
+{{Endorsements box
+| title = Rebecca Kislak
+| list =
+;Organizations
+* [[Rhode Island Democratic Party]]<ref name="primary-candidates" />
+}}
+
+=== Results ===
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Rebecca Kislak]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Rebecca Kislak]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 5 ==
+The 5th district is represented by Democrat [[Anthony DeSimone]], who is running for re-election.<ref name="primary-candidates" />
+
+=== Candidates ===
+
+==== Declared ====
+
+'''Democratic'''
+
+* [[Anthony DeSimone]], incumbent representative (since 2023)
+
+'''Independent - Socialist'''
+
+* Brittany Kubicek, engineer, Rhode Island [[Democratic Socialists of America]] member
+
+==== Endorsements ====
+
+{{Endorsements box
+| title = Anthony DeSimone
+| list =
+;Organizations
+* [[Rhode Island Democratic Party]]<ref name="primary-candidates" />
+}}
+
+=== Results ===
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Anthony DeSimone]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Anthony DeSimone]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box candidate no change
+| party = Independent - Socialist
+| candidate = Brittany Kubicek
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 6 ==
+The 6th district is represented by Democrat [[Raymond Hull (politician)|Raymond Hull]], who is running for re-election uncontested.<ref name="primary-candidates" /><ref name="general-candidates" />
+
+=== Candidates ===
+
+==== Declared ====
+
+'''Democratic'''
+
+* [[Raymond Hull (politician)|Raymond Hull]], incumbent representative (since 2011)
+
+==== Endorsements ====
+
+{{Endorsements box
+| title = Raymond Hull
+| list =
+;Organizations
+* [[Rhode Island Democratic Party]]<ref name="primary-candidates" />
+}}
+
+=== Results ===
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Raymond Hull (politician)|Raymond A. Hull]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Raymond Hull (politician)|Raymond A. Hull]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 7 ==
+The 7th district is represented by Democrat [[David Morales (politician)|David Morales]], who is retiring to run for [[mayor of Providence]].<ref name="Morales7" />
+
+=== Candidates ===
+
+==== Declared ====
+
+'''Democratic'''
+
+* Jo-Ann Ryan, [[Providence City Council]] member for Ward 5 (since 2015)
+* Amy Santiago, social worker and chef
+
+'''Republican'''
+* Christopher Ireland, candidate for Providence School Board District 2 in 2024
+
+=== Endorsements ===
+
+{{Endorsements box
+| title = Amy Santiago
+| list =
+;State legislators
+* [[Enrique Sanchez (politician)|Enrique Sanchez]], representative for HD-9 (since 2023)<ref name="amy-santiago-campaign">{{cite web |title=Amy Santiago for RI District 7 |url=https://www.amysantiagori.com/ |access-date=July 4, 2026}}</ref>
+* [[David Morales (politician)|David Morales]], incumbent representative (since 2021)<ref name="amy-santiago-campaign" />
+;Local officials
+* Miguel Sanchez, [[Providence City Council]] member for Ward 6 (since 2023)<ref name="amy-santiago-campaign" />
+;Organizations
+* [[Rhode Island Democratic Party]]<ref name="primary-candidates" />
+}}
+
+{{Endorsements box
+| title = Christopher Ireland
+| list =
+;Organizations
+* [[Rhode Island Republican Party]]<ref name="primary-candidates" />
+}}
+
+=== Results ===
+
+==== Primary ====
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = Jo-Ann Ryan
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = Amy Santiago
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Republican Party
+| candidate = Christopher Ireland
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+==== General ====
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = TBD
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Republican Party
+| candidate = Christopher Ireland
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 8 ==
+The 8th district is represented by Democrat [[John J. Lombardi]], who is running for re-election uncontested.<ref name="primary-candidates" /><ref name="general-candidates" />
+
+=== Candidates ===
+
+==== Declared ====
+
+'''Democratic'''
+
+* [[John J. Lombardi]], incumbent representative (since 2013), Chief Judge of Providence Municipal Court (since 2023), Associate Judge of Providence Municipal Court (2014–2023), acting [[Mayor of Providence]] (2002–2003)
+
+=== Endorsements ===
+{{Endorsements box
+| title = John J. Lombardi
+| list =
+;Organizations
+* [[Rhode Island Democratic Party]]<ref name="primary-candidates" />
+}}
+
+=== Results ===
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[John J. Lombardi]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[John J. Lombardi]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 9 ==
+The 9th district is represented by Democrat [[Enrique Sanchez (politician)|Enrique Sanchez]], who is running for re-election uncontested.<ref name="primary-candidates" /><ref name="general-candidates" />
+
+=== Candidates ===
+
+==== Declared ====
+
+'''Democratic'''
+
+* [[Enrique Sanchez (politician)|Enrique Sanchez]], incumbent representative (since 2023)
+
+=== Results ===
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Enrique Sanchez (politician)|Enrique Sanchez]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Enrique Sanchez (politician)|Enrique Sanchez]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 10 ==
+The 10th district is represented by Democrat [[Scott A. Slater]], who is running for re-election uncontested.<ref name="primary-candidates" /><ref name="general-candidates" />
+
+=== Candidates ===
+
+==== Declared ====
+
+'''Democratic'''
+
+* [[Scott A. Slater]], incumbent representative (since 2009)
+
+==== Endorsements ====
+
+{{Endorsements box
+| title = Scott A. Slater
+| list =
+;Organizations
+* [[Rhode Island Democratic Party]]<ref name="primary-candidates" />
+}}
+
+=== Results ===
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Scott A. Slater]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Scott A. Slater]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 11 ==
+The 11th district is represented by Democrat [[Grace Diaz]], who is running for re-election uncontested.<ref name="primary-candidates" /><ref name="general-candidates" />
+
+=== Candidates ===
+
+==== Declared ====
+
+'''Democratic'''
+
+* [[Grace Diaz]], incumbent representative (since 2005), acting Chair of [[Rhode Island Democratic Party]] (2014)
+
+==== Endorsements ====
+
+{{Endorsements box
+| title = Grace Diaz
+| list =
+;Organizations
+* [[Rhode Island Democratic Party]]<ref name="primary-candidates" />
+}}
+
+=== Results ===
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Grace Diaz]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Grace Diaz]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 12 ==
+The 12th district is represented by Democrat [[Jose Batista (politician)|Jose Batista]], who is not running for re-election.<ref name="primary-candidates" />
+
+=== Candidates ===
+
+==== Declared ====
+
+'''Democratic'''
+
+* Carlos Cedeno, candidate for HD-12 in 2020
+* Arlette Hidalgo, teacher
+
+==== Endorsements ====
+
+{{Endorsements box
+| title = Carlos Cedeno
+| list =
+;State legislators
+* [[Ana Quezada]], senator for SD-02 (since 2017)<ref>{{cite web |last=Carlos M. Cedeno for District 12 State Rep. |title=Today, I am honored to receive the endorsement of Senator Quezada, one of the hardest-working leaders in our community. Thank you for your trust and support. Together, we will continue to be a strong voice for District 12 and fight for the families we serve. Let’s keep moving forward! |url=https://www.facebook.com/CarlosMCedenoDistric12/posts/pfbid0YqLa3wGGjRw1FXRYdbsVPNyDG5w8D7F6pSdFHtRSHqUUBuV4NEGQsP7oYZSSfx56l |via=Facebook |date=June 26, 2026 |access-date=July 4, 2026}}</ref>
+}}
+
+=== Results ===
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = Carlos Cedeno
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = Arlette Hidalgo
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = TBD
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 13 ==
+The 13th district is represented by Democrat [[Ramon Perez (politician)|Ramon Perez]], who is running for re-election.<ref name="primary-candidates" />
+
+=== Candidates === 
+
+==== Declared ====
+'''Democratic'''
+* [[Ramon Perez (politician)|Ramon Perez]], incumbent representative (2017–2018, 2021–present)
+
+'''Republican'''
+* Derick Reels
+
+=== Endorsements ===
+
+{{Endorsements box
+| title = Ramon Perez (D)
+| list =
+;Organizations
+* [[Rhode Island Democratic Party]]<ref name="primary-candidates" />
+}}
+
+{{Endorsements box
+| title = Derick Reels (R)
+| list =
+;Organizations
+* [[Rhode Island Republican Party]]<ref name="primary-candidates" />
+}}
+
+=== Results ===
+
+==== Primary elections ====
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Ramon Perez (politician)|Ramon Perez]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Republican Party
+| candidate = Derick Reels
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+==== General election ====
+
+{{Election box begin no change
+| title = Republican primary results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Ramon Perez (politician)|Ramon Perez]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Republican Party
+| candidate = Derick Reels
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 14 ==
+The 14th district is represented by Democrat [[Charlene Lima]], who is running for re-election.<ref name="primary-candidates" />
+
+=== Candidates === 
+
+==== Declared ====
+'''Democratic'''
+* Naiommi Baret
+* [[Charlene Lima]], incumbent representative (since 1993), Deputy Speaker (2010–2022)
+* Kaissielle Ramos
+
+=== Endorsements ===
+
+{{Endorsements box
+| title = Charlene Lima
+| list =
+;Organizations
+* [[Rhode Island Democratic Party]]<ref name="primary-candidates" />
+}}
+
+=== Results ===
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = Naiommi Baret
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = [[Charlene Lima]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = Kaissielle Ramos
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = TBD
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 15 ==
+The 15th district is represented by Republican [[Christopher Paplauskas]], who is running for re-election.<ref name="primary-candidates" />
+
+=== Candidates === 
+
+==== Declared ====
+'''Republican'''
+* [[Christopher Paplauskas]], incumbent representative (since 2025), deputy chief of staff of [[Cranston, Rhode Island|Cranston]] mayor [[Kenneth Hopkins]], former [[Cranston, Rhode Island|Cranson]] City Council member for Ward 5
+
+'''Democratic'''
+* Collene Crudele, family court lawyer, Cranston City Council member for Ward 4 (1996–1998)<ref>{{Cite news |last=Cineus |first=Rosegalie |title=Crudele files; House District 15 a three-way race |date=July 1, 2026 |url=https://www.cranstononline.com/news/crudele-files-house-district-15-a-three-way-race/article_c3a14724-2d41-4c99-8d8c-1e7fe99cccf6.html |work=The Cranston Herald |access-date=July 4, 2026}}</ref>
+
+'''Independent'''
+* [[Allan Fung]], mayor of Cranston (2009–2021), Republican gubernatorial nominee in [[2014 Rhode Island gubernatorial election|2014]] and [[2018 Rhode Island gubernatorial election|2018]], husband of former HD-15 representative [[Barbara Ann Fenton-Fung]]
+
+=== Endorsements ===
+
+{{Endorsements box
+| title = Christopher Paplauskas (R)
+| list =
+;Organizations
+* [[Rhode Island Republican Party]]<ref name="primary-candidates" />
+}}
+
+{{Endorsements box
+| title = Colleen Crudele (D)
+| list =
+;Organizations
+* [[Rhode Island Democratic Party]]<ref name="primary-candidates" />
+}}
+
+=== Results ===
+
+==== Primary elections ====
+
+{{Election box begin no change
+| title = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Republican Party
+| candidate = [[Christopher Paplauskas]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = Colleen Crudele
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+==== General election ====
+
+{{Election box begin no change
+| title = General election results
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Republican Party
+| candidate = [[Christopher Paplauskas]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = Rhode Island Democratic Party
+| candidate = Colleen Crudele
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = Independent
+| candidate = [[Allan Fung]]
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes      =
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage =
+}}
+{{Election box end}}
+
+== District 16 ==
+The 16th district is represented by Democrat [[Brandon Potter (politician)|Brandon Potter]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 17 ==
+The 17th district is represented by Democrat [[Jacquelyn Baginski]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 18 ==
+The 18th district is represented by Democrat [[Arthur Handy]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 19 ==
+The 19th district is represented by Democrat [[Joseph McNamara (Rhode Island politician)|Joseph McNamara]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 20 ==
+The 20th district is represented by Democrat [[David Bennett (Rhode Island politician)|David Bennett]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 21 ==
+The 21st district is represented by Republican [[Marie Hopkins]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 22 ==
+The 22nd district is represented by Democrat [[Joseph J. Solomon Jr.]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 23 ==
+The 23rd district is represented by Democrat [[Joe Shekarchi]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 24 ==
+The 24th district is represented by Democrat [[Evan Shanley]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 25 ==
+The 25th district is represented by Democrat [[Thomas Noret]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 26 ==
+The 26th district is represented by Democrat [[Earl Read III]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 27 ==
+The 27th district is represented by Democrat [[Patricia Serpa]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 28 ==
+The 28th district is represented by Republican [[George Nardone]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 29 ==
+The 29th district is represented by Republican [[Sherry Roberts]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 30 ==
+The 30th district is represented by Democrat [[Justine Caldwell]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 31 ==
+The 31st district is represented by Democrat [[Julie Casimiro]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 32 ==
+The 32nd district is represented by Democrat [[Robert Craven]], who is retiring.<ref name=Craven32/>
+
+== District 33 ==
+The 33rd district is represented by Democrat [[Carol McEntee]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 34 ==
+The 34th district is represented by Democrat [[Teresa Tanzi]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 35 ==
+The 35th district is represented by Democrat [[Kathleen A. Fogarty]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 36 ==
+The 36th district is represented by Democrat [[Tina Spears]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 37 ==
+The 37th district is represented by Democrat [[Samuel Azzinaro]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 38 ==
+The 38th district is represented by Democrat [[Brian Patrick Kennedy]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 39 ==
+The 39th district is represented by Democrat [[Megan Cotter]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 40 ==
+The 40th district is represented by Republican [[Michael Chippendale]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 41 ==
+The 41st district is represented by Republican [[Robert Quattrocchi]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 42 ==
+The 42nd district is represented by Republican [[Richard Fascia]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 43 ==
+The 43rd district is represented by Democrat [[Deborah Fellela]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 44 ==
+The 44th district is represented by Democrat [[Gregory Costantino]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 45 ==
+The 45th district is represented by Democrat [[Mia Ackerman]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 46 ==
+The 46th district is represented by Democrat [[Mary Ann Shallcross Smith]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 47 ==
+The 47th district is represented by Republican [[David J. Place]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 48 ==
+The 48th district is represented by Republican [[Brian Newberry (politician)|Brian Newberry]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 49 ==
+The 49th district is represented by Independent [[Jon D. Brien]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 50 ==
+The 50th district is represented by Democrat [[Stephen Casey]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 51 ==
+The 51st district is represented by Democrat [[Robert Phillips (politician)|Robert Phillips]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 52 ==
+The 52nd district is represented by Democrat [[Alex Marszalkowski]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 53 ==
+The 53rd district is represented by Republican [[Paul Santucci]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 54 ==
+The 54th district is represented by Democrat [[William O'Brien (Rhode Island politician)|William O'Brien]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 55 ==
+The 55th district is represented by Democrat [[Arthur Corvese]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 56 ==
+The 56th district is represented by Democrat [[Joshua Giraldo]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 57 ==
+The 57th district is represented by Democrat [[Brandon Voas]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 58 ==
+The 58th district is represented by Democrat [[Cherie Cruz]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 59 ==
+The 59th district is represented by Democrat [[Jennifer Stewart]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 60 ==
+The 60th district is represented by Democrat [[Karen Alzate]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 61 ==
+The 61st district is represented by Democrat [[Leonela Felix]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 62 ==
+The 62nd district is represented by Democrat [[Mary Messier]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 63 ==
+The 63rd district is represented by Democrat [[Katherine Kazarian]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 64 ==
+The 64th district is represented by Democrat [[Jenni Furtado]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 65 ==
+The 65th district is represented by Democrat [[Matthew Dawson (politician)|Matthew Dawson]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 66 ==
+The 66th district is represented by Democrat [[Jennifer Boylan (politician)|Jennifer Boylan]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 67 ==
+The 67th district is represented by Democrat [[Jason Knight (politician)|Jason Knight]], who is retiring to [[2026 Rhode Island Attorney General election|run for attorney general of Rhode Island]].<ref name="Knight" />
+
+== District 68 ==
+The 68th district is represented by Democrat [[June Speakman]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 69 ==
+The 69th district is represented by Democrat [[Susan R. Donovan]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 70 ==
+The 70th district is represented by Democrat [[John Edwards (Rhode Island politician)|John Edwards]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 71 ==
+The 71st district is represented by Democrat [[Michelle McGaw]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 72 ==
+The 72nd district is represented by Democrat [[Terri-Denise Cortvriend]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 73 ==
+The 73rd district is represented by Democrat [[Marvin Abney]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 74 ==
+The 74th district is represented by Democrat [[Alex Finkelman]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 75 ==
+The 75th district is represented by Democrat [[Lauren H. Carson]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== References ==
+{{Reflist}}
+{{2026 United States elections}}
+
+[[Category:2026 Rhode Island elections]]
+[[Category:2026 state legislature elections in the United States|Rhode Island House]]
+[[Category:Rhode Island House of Representatives elections]]

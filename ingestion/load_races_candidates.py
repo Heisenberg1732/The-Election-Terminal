@@ -10,7 +10,10 @@ CSV columns:
   (blank unless HOUSE), election_type (PRIMARY|GENERAL), party (blank unless
   a closed primary), election_date (YYYY-MM-DD), is_runoff (true/false,
   blank=false), candidate_name, candidate_party, incumbent (true/false),
-  withdrawn (true/false, blank=false), source_url
+  withdrawn (true/false, blank=false), source_url, is_special (true/false,
+  blank=false -- a genuine special-election nomination process filling a
+  mid-cycle vacancy, e.g. South Carolina's Aug 2026 Senate primary/runoff
+  after its regular nominee died; see Race.is_special's own docstring)
 
 A runoff is its own Race (matched/created by office+election_type+party+
 is_runoff, not by date) — a first-round primary and its runoff never share a
@@ -52,7 +55,8 @@ def _get_or_create_office(db, state: State, office_type: OfficeType, district: s
 
 
 def _get_or_create_race(
-    db, office: Office, election_type: ElectionType, party: str | None, election_date: date, is_runoff: bool
+    db, office: Office, election_type: ElectionType, party: str | None, election_date: date, is_runoff: bool,
+    is_special: bool = False,
 ) -> Race:
     # election_date is part of the match key (not just office+party+is_runoff)
     # so a wholly separate election for the same office+party — e.g. South
@@ -73,7 +77,7 @@ def _get_or_create_race(
     if race is None:
         race = Race(
             office_id=office.id, election_type=election_type, party=party,
-            election_date=election_date, is_runoff=is_runoff,
+            election_date=election_date, is_runoff=is_runoff, is_special=is_special,
         )
         db.add(race)
         db.flush()
@@ -95,7 +99,14 @@ def load_csv(db, csv_path: Path) -> tuple[int, int, int]:
         if missing:
             raise ValueError(f"CSV missing required columns: {missing}")
 
-        for row in reader:
+        rows = list(reader)
+        # app/db.py scopes every query to one election year (2026-and-earlier by default); a CSV of a later cycle's races (e.g. races_candidates_2027.csv)
+        # must look its own year up, or re-running it would not find the races it created before and would create them again.
+        years = {int(r["election_date"].strip()[:4]) for r in rows if (r.get("election_date") or "").strip()}
+        if len(years) == 1 and min(years) >= 2027:
+            db.info["election_year"] = min(years)
+
+        for row in rows:
             state = db.query(State).filter(State.abbr == row["state_abbr"].strip().upper()).first()
             if state is None:
                 raise ValueError(
@@ -114,8 +125,12 @@ def load_csv(db, csv_path: Path) -> tuple[int, int, int]:
                 row.get("party") or None,
                 date.fromisoformat(row["election_date"].strip()),
                 row.get("is_runoff", "").strip().lower() in {"true", "1", "yes"},
+                is_special=(row.get("is_special") or "").strip().lower() in {"true", "1", "yes"},
             )
             races_seen.add(race.id)
+
+            if not (row["candidate_name"] or "").strip():
+                continue        # a race row with no candidate yet (nobody has declared): the race exists, its candidate list is empty
 
             withdrawn = row.get("withdrawn", "").strip().lower() in {"true", "1", "yes"}
 

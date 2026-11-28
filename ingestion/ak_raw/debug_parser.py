@@ -1,6 +1,6 @@
 import sys
 import pdfplumber
-from sovc_parser import _find_office_blocks, _find_pages_with_marker, _NUMERIC_ROW_RE
+from sovc_parser import _find_office_blocks, _find_pages_with_marker
 
 fn = sys.argv[1]
 markers = set(sys.argv[2:])

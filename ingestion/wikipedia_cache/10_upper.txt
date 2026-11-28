@@ -1,0 +1,311 @@
+<!-- title: 2026 Delaware Senate election -->
+{{Short description|none}}
+{{Distinguish|2026 United States Senate election in Delaware}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Delaware Senate election
+| country = Delaware
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Delaware Senate election
+| previous_year = 2024
+| next_election = 2028 Delaware Senate election
+| next_year = 2028
+| seats_for_election = 11 of the 21 seats in the [[Delaware Senate]]
+| majority_seats = 11
+| election_date = November 3, 2026
+| image1 = File:3x4.svg
+| leader1 = [[David Sokola]] ''(retiring)''
+| party1 = [[Delaware Democratic Party|Democratic]]
+| colour1 = 3333ff
+| leaders_seat1 = [[Delaware's 8th Senate district|8th]] - [[Newark, Delaware|Newark]]
+| leader_since1 = November 4, 2020
+| last_election1 = '''15'''
+| seats_before1 = '''15'''
+| seats_needed1 = {{steady}}
+| image2 = File:Gerald Hocker.jpg
+| image_size = 150x150px
+| leader2 = [[Gerald Hocker]]
+| party2 = [[Republican State Committee of Delaware|Republican]]
+| colour2 = ff3333
+| leaders_seat2 = [[Delaware's 20th Senate district|20th]] - [[Ocean View, Delaware|Ocean View]]
+| leader_since2 = November 7, 2018
+| last_election2 = 6
+| seats_before2 = 6
+| seats_needed2 = {{increase}} 5
+| map_image = 2026 Delaware State Senate election.svg
+| map_caption = {{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring}}<br/>{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}}
+| map_size = 200px
+| title = President pro tempore
+| before_election = [[David Sokola]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+
+The '''2026 Delaware Senate election''' will be held on November 3, 2026, alongside the [[2026 United States elections]].<ref>{{Cite web |title=Delaware State Senate elections, 2026 |url=https://ballotpedia.org/Delaware_State_Senate_elections,_2026 |access-date=July 13, 2025 |website=Ballotpedia |language=en}}</ref>
+
+==Retirements==
+===Democrats===
+#District 8: [[David Sokola]] is retiring.<ref>{{cite news |last1=Carlin |first1=Tim |title=Delaware Senate leader Sokola announces retirement |url=https://spotlightdelaware.org/2026/01/15/delaware-senate-leader-sokola-announces-retirement/ |access-date=January 21, 2026 |work=Spotlight Delaware |date=January 15, 2026}}</ref>
+
+===Republicans===
+#District 15: [[David G. Lawson]] is retiring.<ref>{{cite news |last1=Curtis |first1=Sean |title=Delaware State Senator Dave Lawson announces retirement |url=https://www.wboc.com/news/delaware-state-senator-dave-lawson-announces-retirement/article_e2036296-03bd-4131-9038-e5f215617ba2.html |access-date=January 7, 2026 |work=[[WBOC-TV]] |date=January 7, 2026 |language=en}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Likely|D}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2026 Delaware State Legislative Forecast |url=https://projects.statenavigate.com/25-26/states/de/forecast-upper.html |access-date=2026-10-15 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Safe|D}}
+| October 14, 2026
+|}
+
+
+==Summary of results by district==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! |{{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Dave's Redistricting |url=https://davesredistricting.org/maps#stats::735ff37c-3bd7-4a57-8961-b3ebf6c079f0 |access-date=July 13, 2025 |language=en}}</ref> !! Incumbent !! colspan="2" | Party !! Elected Senator !! colspan="2" | Outcome
+|-
+| [[Delaware's 1st Senate district|1st]]
+| {{Shading PVI|D|46.6}}
+| {{sortname|Dan|Cruce}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Delaware's 5th Senate district|5th]]
+| {{Shading PVI|D|31.8}}
+| {{sortname|Ray|Seigfried}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Delaware's 7th Senate district|7th]]
+| {{Shading PVI|D|17.7}}
+| {{sortname|Spiros|Mantzavinos}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Delaware's 8th Senate district|8th]]
+| {{Shading PVI|D|27.5}}
+| style="background:#E9E9E9;"| {{sortname|David|Sokola}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Delaware's 9th Senate district|9th]]
+| {{Shading PVI|D|23.9}}
+| {{sortname|Jack|Walsh|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Delaware's 12th Senate district|12th]]
+| {{Shading PVI|D|25.6}}
+| {{sortname|Nicole|Poore}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Delaware's 13th Senate district|13th]]
+| {{Shading PVI|D|47.7}}
+| {{sortname|Marie|Pinkney}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Delaware's 14th Senate district|14th]]
+| {{Shading PVI|D|11.7}}
+| {{sortname|Kyra|Hoffner}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Delaware's 15th Senate district|15th]]
+| {{Shading PVI|R|27.7}}
+| style="background:#E9E9E9;"| {{sortname|David G.|Lawson}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Republican State Committee of Delaware|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Delaware's 19th Senate district|19th]]
+| {{Shading PVI|R|11.9}}
+| {{sortname|Brian G.|Pettyjohn}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Republican State Committee of Delaware|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Delaware's 20th Senate district|20th]]
+| {{Shading PVI|R|15.2}}
+| {{sortname|Gerald|Hocker}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Republican State Committee of Delaware|Rep]]
+| TBD
+| 
+| 
+|}
+
+==Results==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#1st District|1st District]] • [[#5th District|5th District]] • [[#7th District|7th District]] • [[#8th District|8th District]] • [[#9th District|9th District]] • [[#12th District|12th District]] • [[#13th District|13th District]] • [[#14th District|14th District]] • [[#15th District|15th District]] • [[#19th District|19th District]] • [[#20th District|20th District]] __NOTOC__
+|}
+===1st District===
+{{see also|Delaware's 1st Senate district}}
+====Democratic primary====
+=====Candidates=====
+*Adriana Leela Bohm, professor
+*[[Dan Cruce]], incumbent state senator
+
+=====Endorsements=====
+{{Endorsements box
+| title = Adriana Leela Bohm
+| list =
+'''U.S. senators'''
+*[[Bernie Sanders]], [[Vermont]] (2007–present)<ref name="Sanders">{{cite web|url=https://www.commondreams.org/news/bernie-sanders-endorsement|title=‘Building a Movement for the Future,’ Bernie Sanders Endorses 61 State and Local Progressives|first=Jessica|last=Corbett|date=May 15, 2026|access-date=June 20, 2026|website=[[Common Dreams]]}}</ref>
+'''Statewide officials'''
+*[[Matt Meyer]], [[governor of Delaware]] (2025–present)<ref name="Meyer endorses">{{cite web|url=https://spotlightdelaware.org/2026/08/19/meyer-endorsements-draw-swift-senate-criticism-create-election-deja-vu/|title=Meyer endorsements draw swift Senate criticism; create election deja vu|date=August 19, 2026|access-date=August 24, 2026|website=Spotlight Delaware|first=Tim|last=Carlin}}</ref>
+'''Organizations'''
+*Delaware [[Working Families Party]]<ref name="WFP">{{cite web|url=https://www.cnbc.com/2026/05/01/elon-musk-billionaire-bill-elections-progressive-challengers-delaware.html|title=Elon Musk billionaires bill supporters draw progressive challengers in Delaware|first=Garrett|last=Downs|date=May 1, 2026|access-date=June 20, 2026|website=[[CNBC]]}}</ref>
+}}
+=====Results=====
+{{Election box begin no change|title=2026 Delaware Senate 1st district Democratic primary election}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Dan Cruce]] (incumbent)|votes=|percentage=}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Adriana Leela Bohm|votes=|percentage=}}{{Election box total no change|votes=|percentage=}}{{Election box end}}
+
+===5th District===
+{{see also|Delaware's 5th Senate district}}
+====Democratic primary====
+=====Candidates=====
+*Shay Frisby, state social services supervisor
+*[[Raymond Seigfried]], incumbent state senator
+
+=====Endorsements=====
+{{Endorsements box
+| title = Shay Frisby
+| list =
+'''U.S. senators'''
+*[[Bernie Sanders]], [[Vermont]] (2007–present)<ref name="Sanders"/>
+'''Statewide officials'''
+*[[Matt Meyer]], [[governor of Delaware]] (2025–present)<ref name="Meyer endorses"/>
+'''Organizations'''
+*Delaware [[Working Families Party]]<ref name="WFP"/>
+}}
+=====Results=====
+{{Election box begin no change|title=2026 Delaware 5th district Democratic primary election}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Raymond Seigfried]] (incumbent)|votes=|percentage=}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Shay Frisby|votes=|percentage=}}{{Election box total no change|votes=|percentage=}}{{Election box end}}
+
+===7th District===
+{{see also|Delaware's 7th Senate district}}
+====Democratic primary====
+=====Candidates=====
+*Jose Lopez, small business owner<ref name="7th Ds">{{cite web|url=https://www.delawareonline.com/story/news/politics/elections/2026/08/31/spiros-mantzavinos-jose-lopez-battle-in-delaware-senate-district-7-primary-election/91493160007/?gnt-cfr=1|title=Jose Lopez challenges Spiros Mantzavinos in Senate District 7|date=August 31, 2026|access-date=September 15, 2026|website=[[Delaware Online]]}}</ref>
+*[[Spiros Mantzavinos]], incumbent state senator<ref name="7th Ds"/>
+
+=====Results=====
+{{Election box begin no change|title=2026 Delaware 7th district Democratic primary election}}{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Spiros Mantzavinos]] (incumbent)|votes=|percentage=}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Jose Lopez|votes=|percentage=}}{{Election box total no change|votes=|percentage=}}{{Election box end}}
+
+===8th District===
+{{see also|Delaware's 8th Senate district}}
+====Democratic primary====
+=====Candidates=====
+======Declared======
+*[[Mara Gorman]], [[Delaware House of Representatives|state representative]] from the 23rd district (2024-present)<ref name="Gorman">{{cite web|url=https://spotlightdelaware.org/2026/01/21/rep-gorman-to-run-for-sokolas-senate-seat/|title=Rep. Gorman to run for Sokola’s Senate seat|first=Tim|last=Carlin|date=January 21, 2026|access-date=June 20, 2026|website=Spotlight Delaware}}</ref>
+======Declined======
+*[[David Sokola]], incumbent senator<ref name="Gorman"/>
+
+===9th District===
+{{see also|Delaware's 9th Senate district}}
+====Democratic primary====
+=====Candidates=====
+*Dawn Briggs, certified public accountant<ref name="9th Ds">{{cite web|url=https://www.delawareonline.com/story/news/politics/elections/2026/09/01/delaware-senate-district-9-democratic-primary-may-see-walshs-return/91342130007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z116540p119250l004550c119250e1105xxv116540d--46--b--46--&gca-ft=175&gca-ds=sophi|title=Delaware Senate District 9 Democratic primary may see Walsh's return|first=Olivia|last=Montes|date=September 1, 2026|access-date=September 15, 2026|website=[[Delaware Online]]}}</ref>
+*[[Jack Walsh (politician)|Jack Walsh]], incumbent state senator<ref name="9th Ds"/>
+
+=====Results=====
+{{Election box begin no change|title=2026 Delaware 9th district Democratic primary election}}{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Jack Walsh (politician)|Jack Walsh]] (incumbent)|votes=|percentage=}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Dawn Briggs|votes=|percentage=}}{{Election box total no change|votes=|percentage=}}{{Election box end}}
+
+===12th District===
+{{see also|Delaware's 12th Senate district}}
+====Democratic primary====
+=====Candidates=====
+*[[Nicole Poore]], incumbent state senator
+*Keonna Watson, nonprofit leader
+
+=====Results=====
+{{Election box begin no change|title=2026 Delaware 12th district Democratic primary election}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Nicole Poore]] (incumbent)|votes=|percentage=}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Keonna Watson|votes=|percentage=}}{{Election box total no change|votes=|percentage=}}{{Election box end}}
+
+===13th District===
+{{see also|Delaware's 13th Senate district}}
+
+===14th District===
+{{see also|Delaware's 14th Senate district}}
+==== Candidates ====
+*[[Kyra Hoffner]], incumbent state senator<ref name="19th Ds">{{cite web|url=https://www.delawareonline.com/story/news/politics/elections/2026/08/29/senate-district-14-democratic-primary-christopher-beardsley-kyra-hoffner/91471145007/|title=Beardsley challenging Hoffner in Senate District 14 Democratic primary|date=August 29, 2026|access-date=September 15, 2026|website=[[Delaware Online]]|first=Ben|last=Mace}}</ref>
+*Christopher Beardsley, former [[United States Housing and Urban Development Department]] employee<ref name="19th Ds"/>
+
+==== Results ====
+{{Election box begin no change|title=2026 Delaware 14th district Democratic primary election}}{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Kyra Hoffner]] (incumbent)|votes=|percentage=}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Christopher Beardsley|votes=|percentage=}}{{Election box total no change|votes=|percentage=}}{{Election box end}}
+
+===15th District===
+{{see also|Delaware's 15th Senate district}}
+====Republican primary====
+=====Candidates=====
+======Declared======
+*Elizabeth Thompson, Delaware Division of Public Health program manager<ref name="D15">{{cite web|url=https://spotlightdelaware.org/2026/02/18/political-newcomers-vie-to-succeed-lawson-in-state-senate/|title=Political newcomers vie to succeed Lawson in State Senate|first=Tim|last=Carlin|date=February 18, 2026|access-date=June 20, 2026|website=Spotlight Delaware}}</ref>
+======Declined======
+*[[David G. Lawson]], incumbent senator<ref name="D15"/>
+=====Endorsements=====
+{{Endorsements box
+| title = Elizabeth Thompson
+| list =
+'''State legislators'''
+*[[David G. Lawson]], incumbent senator<ref name="D15"/> 
+}}
+====Democratic primary====
+=====Candidates=====
+======Declared======
+*Nisha Lodhavia, member of the [[University of Delaware]] board of trustees<ref name="D15"/>
+=====Endorsements=====
+{{Endorsements box
+| title = Nisha Lodhavia
+| list =
+'''Statewide officials'''
+*[[Matt Meyer]], [[governor of Delaware]] (2025–present)<ref name="Meyer endorses"/>
+}}
+
+===19th District===
+{{see also|Delaware's 19th Senate district}}
+
+===20th District===
+{{see also|Delaware's 20th Senate district}}
+
+== References ==
+{{Reflist}}{{2026 United States elections}}{{Elections in Delaware footer}}
+
+[[Category:2026 Delaware elections]]
+[[Category:2026 state legislature elections in the United States|Delaware Senate]]
+[[Category:Delaware Senate elections]]

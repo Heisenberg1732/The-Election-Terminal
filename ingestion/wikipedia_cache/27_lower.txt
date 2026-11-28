@@ -1,0 +1,6642 @@
+<!-- title: 2026 Minnesota House of Representatives election -->
+{{Short description|Legislative election in Minnesota}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=April 2024}}
+{{Infobox election
+| election_name = 2026 Minnesota House of Representatives election
+| type = legislative
+| election_date = November 3, 2026
+| country = Minnesota
+| flag_year = 
+| vote_type = popular
+| party_colour = yes
+| previous_election = 2024 Minnesota House of Representatives election
+| previous_year = 2024
+| next_election = 2028 Minnesota House of Representatives election
+| next_year = 2028
+| party1 = Republican Party of Minnesota
+| leaders_seat1 = 13A–[[Cold Spring, Minnesota|Cold Spring]]
+| leader_since1 = January 3, 2023
+| image1_size = x160px
+| image1 = Lisa Demuth, 2026 (3x4).jpg
+| leader1 = [[Lisa Demuth]]<br />(retiring)
+| leaders_seat2 = 35A–[[Coon Rapids, Minnesota|Coon Rapids]]
+| party2 = Minnesota Democratic–Farmer–Labor Party
+| leader_since2 = September 9, 2025
+| last_election1 = 67 seats, 49.48%
+| last_election2 = 67 seats, 49.95%
+| seats_before1 = 67
+| seats_before2 = 67
+| image2_size = x160px
+| image2 = Zack Stevenson (3x4).png
+| leader2 = [[Zack Stephenson]]
+| before_party = Republican Party of Minnesota
+| before_election = [[Lisa Demuth]]
+| title = [[List of speakers of the Minnesota House of Representatives|Speaker]]
+| seats_for_election = All 134 seats in the [[Minnesota House of Representatives]]
+| majority_seats = 68
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| seats_after2 = 
+| seats_after1 = 
+| after_party = 
+| after_election = 
+| map_image = MN House 2026 incumbency.svg
+| map_caption = '''Map of the incumbents:'''<br />{{Legend0|#93C5DD|DFL incumbent}} {{Legend0|#0971B0|DFL incumbent retiring}}<br />{{Legend0|#F48882|Republican incumbent}} {{Legend0|#CA0020|Republican incumbent retiring}}
+| ongoing = yes
+| seats_needed1 = {{increase}} 1
+| seats_needed2 = {{increase}} 1
+}}
+{{Elections in Minnesota sidebar}}
+The '''2026 Minnesota House of Representatives election''' will take place on November 3, 2026. All 134 districts in the Minnesota House of Representatives will be up for election to another two-year term. Primary elections will be held on August 11, 2026.<ref name="MNOSS">{{cite web |title=Elections Calendar |url=https://www.sos.state.mn.us/election-administration-campaigns/elections-calendar/ |access-date=12 April 2024 |website=Minnesota Secretary of State}}</ref> Currently, 67 seats are held by Republicans and 67 seats are held by DFLers.
+
+The election will coincide with the [[2026 Minnesota Senate election|election of the State Senate]] as well as various [[2026 Minnesota elections|state and local elections]].
+
+Elected members will take office on January 12, 2027.
+
+== Background ==
+The [[2024 Minnesota House of Representatives election|2024 election]] resulted in the [[Minnesota Democratic-Farmer-Labor Party]] losing a majority, as Republicans tied the chamber 67'''–'''67. The [[Minnesota Republican Party|Republicans]] achieved a temporary majority due to a successful legal challenge in district 40B.<ref name="Johnson resignation">{{cite news |last1=Moore |first1=Janet |title=DFLer resigns seat in Minnesota House after court finds he failed to meet residency requirement |url=https://www.startribune.com/dfler-resigns-seat-in-minnesota-house-after-court-ruling-found-he-failed-to-meet-residency-requirement/601199580 |access-date=22 February 2025 |work=The Minnesota Star Tribune |date=December 27, 2024}}</ref> DFL representatives held a [[94th Minnesota Legislature#House DFL boycott and power-sharing agreement|boycott]] of the first three weeks of the legislative sessions, in an attempt to deny the Republicans a [[quorum]], until the two parties made a power sharing agreement on February 5, and on February 6, Republican [[Lisa Demuth]] was elected as speaker.<ref name="Newsweek">{{cite news |date=14 January 2025 |title=Minnesota Leaders Seek Deal to Avert Democratic Boycott in State House |url=https://www.newsweek.com/minnesota-democrats-boycott-gop-speaker-session-standoff-2014952 |access-date=14 January 2025 |publisher=Newsweek |agency=Newsweek}}</ref><ref name="mpr-2625">{{cite news |last1=Ferguson |first1=Dana |last2=Masters |first2=Clay |last3=Cox |first3=Peter |date=February 6, 2025 |title='No-shenanigans handshake' helps usher in Minnesota House return after prolonged power standoff |url=https://www.mprnews.org/story/2025/02/06/minnesota-house-returns-to-action-after-prolonged-standoff |access-date=February 6, 2025 |work=Minnesota Public Radio}}</ref><ref>{{cite news |date=February 6, 2025 |title=House DFL, GOP members share details of organization agreement, Demuth named speaker |url=https://kstp.com/kstp-news/top-news/house-dfl-gop-members-share-details-of-organization-agreement-demuth-named-speaker/ |access-date=February 6, 2025 |work=KSTP}}</ref> Power in the chamber fluctuated wildly as vacancies broke the tie while special elections restored it.<ref>{{Cite web |last=Oot |first=Torey Van |date=2025-11-17 |title=Minnesota lawmakers fill Senate seats after near-record special election year |url=https://www.axios.com/local/twin-cities/2025/11/17/minnesota-legislature-special-elections-full-strength-majority |access-date=2026-02-06 |website=Axios |language=en}}</ref> On June 14, 2025, DFL leader and former [[Speaker of the Minnesota House|House Speaker]] [[Melissa Hortman]] was [[2025 shootings of Minnesota legislators|assassinated]] in her home by a gunman who also attempted to assassinate a member of the Senate.<ref>{{Cite news |last1=Haworth |first1=Jon |last2=Shapiro |first2=Emily |last3=Margolin |first3=Josh |date=June 14, 2025 |title=Minnesota lawmaker Melissa Hortman killed, State Sen. John Hoffman wounded in 'targeted political violence' |url=https://abcnews.go.com/US/2-minnesota-lawmakers-shot-targeted-incident-officials/story?id=122840751 |access-date=June 18, 2025 |publisher=[[ABC News (United States)|ABC News]] |language=en}}</ref>
+
+== Outgoing incumbents ==
+
+=== Retiring ===
+*[[Patricia Anderson|Patti Anderson]] (R–[[Dellwood, Minnesota|Dellwood]]), representing district 33A since [[2022 Minnesota House of Representatives election|2023]], is retiring.<ref>{{Cite news|date=March 17, 2026 |title=Anderson, Patricia  |url=https://www.lrl.mn.gov/legdb/fulldetail?id=15610|access-date=March 21, 2026}}</ref>
+*[[Peggy Bennett]] (R–[[Albert Lea, Minnesota|Albert Lea]]), representing district 23A  since 2023,{{Efn|Previously elected to District 27A in [[2014 Minnesota House of Representatives election|2014]], [[2016 Minnesota House of Representatives election|2016]], [[2018 Minnesota House of Representatives election|2018]], and [[2020 Minnesota House of Representatives election|2020]]}} is retiring after initially [[2026 Minnesota gubernatorial election|running for governor]].<ref>{{Cite news |last=McCabe |first=Addie |date=January 2, 2026 |title=Rep. Peggy Bennett announces run for Minnesota Governor|url=https://www.kttc.com/2026/01/02/rep-peggy-bennett-announces-run-minnesota-governor/ |access-date=January 5, 2026 |work=[[KTTC]]}}</ref> She withdrew from the gubernatorial election after her running mate decided against running shortly before the filing deadline.<ref name="executive-filings">{{cite web |title=Candidate Filings: State Executive Offices |url=https://candidates.sos.mn.gov/CandidateFilingResults.aspx?county=0&municipality=0&schooldistrict=0&hospitaldistrict=0&level=1&party=0&federal=False&judicial=False&executive=True&senate=False&representative=False&title=&office=0&candidateid=0 |access-date=3 June 2026 |website=Office of the Minnesota Secretary of State}}</ref><ref name="bennett-engen">{{cite news |last1=Paris |first1=Ryan |title=“This is not by my choice”: Rep. Peggy Bennett announces end to campaign for MN governor |url=https://www.kttc.com/2026/06/04/this-is-not-by-my-choice-rep-peggy-bennett-announces-end-campaign-mn-governor/ |access-date=June 9, 2026 |work=KTTC |date=June 4, 2026}}</ref>
+* [[Elliott Engen]] (R–[[White Bear Township, Ramsey County, Minnesota|White Bear Township]]), representing district 36A since 2023, announced his retirement to [[2026 Minnesota State Auditor election|run for State Auditor]]<ref>{{Cite news |last=Skluzacek |first=Josh |date=October 23, 2025 |title=Republican Rep. Engen announces bid for Minnesota Auditor |url=https://kstp.com/kstp-news/top-news/republican-representative-engen-announces-bid-for-minnesota-auditor/ |access-date=October 31, 2025 |work=[[KSTP-TV|KSTP]]}}</ref> He dropped from the Auditor election and agreed to be Peggy Bennett's gubernatorial running mate, changed his mind and filed to run for re-election instead, preventing Bennett from continuing her campaign for governor.<ref name="bennett-engen"/> He then withdrew from the House election.<ref>{{cite news |last1=Nick |first1=Longworth |title=GOP lawmaker charged with DWI last session no longer seeking reelection |url=https://www.fox9.com/news/gop-lawmaker-charged-dwi-last-session-no-longer-seeking-reelection-june-2026 |access-date=June 6, 2026 |work=KMSP |date=June 9, 2026}}</ref>
+* [[Sandra Feist]] (DFL–[[New Brighton, Minnesota|New Brighton]]), representing district 39B since 2023,{{Efn|Previously elected to District 41B in [[2020 Minnesota House of Representatives election|2020]]}} is retiring.<ref>{{Cite news |last=Schlegel |first=Marlee |date=November 17, 2025 |title=RELEASE: Rep. Sandra Feist announces retirement; will not seek re-election in 2026 |url=https://www.house.mn.gov/members/Profile/News/15547/40998|access-date=December 4, 2025}}</ref>
+* [[Heather Keeler]] (DFL–[[Moorhead, Minnesota|Moorhead]]), representing district 4A since [[2020 Minnesota House of Representatives election|2021]], is retiring after failing to file for her run for [[2026 United States House of Representatives elections in Minnesota|U.S. House of Representatives]].<ref name="executive-filings" />
+* [[Erin Koegel]] (DFL–[[Spring Lake Park, Minnesota|Spring Lake Park]]), representing district 39A since 2023,{{Efn|Previously elected to District 37A in [[2016 Minnesota House of Representatives election|2016]], [[2018 Minnesota House of Representatives election|2018]], and [[2020 Minnesota House of Representatives election|2020]]}} is retiring.<ref>{{Cite news |last=Blake |first=Matthew |date=November 10, 2025 |title=Erin Koegel, victim of pizza terrorism and critic of backroom dealmaking, will leave the Minnesota House next year|url=https://www.minnpost.com/state-government/2025/11/erin-koegel-victim-of-pizza-terrorism-and-critic-of-backroom-legislative-dealmaking-will-leave-the-minnesota-house-next-year/|access-date=December 4, 2025|work=MinnPost }}</ref>
+* [[Ron Kresha]] (R–[[Little Falls, Minnesota|Little Falls]]), representing district 10A since 2023,{{Efn|Previously elected to District 9B in [[2012 Minnesota House of Representatives election|2012]]}} is retiring.<ref>{{Cite news |last=Burns |first=Collin |date=October 30, 2025 |title=Kresha Will Not Seek Reelection to the Minnesota House of Representatives |url=https://lptv.org/kresha-will-not-seek-reelection-to-the-minnesota-house-of-representatives/ |access-date=October 31, 2025 |work=Lakeland [[PBS]]}}</ref>
+* [[Kelly Moller]] (DFL–[[Shoreview, Minnesota|Shoreview]]), representing district 40A since 2023,{{Efn|Previously elected to District 42A in [[2018 Minnesota House of Representatives election|2018]]}} is retiring.<ref>{{Cite web |date=October 15, 2025 |title=Rep. Kelly Moller Announces She Will Not Seek Re-election |url=https://www.house.mn.gov/members/Profile/News/15511/40939 |access-date=October 31, 2025 |website=[[Minnesota Legislature]]}}</ref>
+*[[Paul Novotny]] (R–[[Elk River, Minnesota|Elk River]]), representing district 30B since 2023,{{Efn|Previously elected to District 30A in [[2020 Minnesota House of Representatives district 30A special election|Feb. 2020]] and [[2020 Minnesota House of Representatives election| Nov. 2020]]}} is retiring.<ref>{{Cite news|date=March 17, 2026 |title=Novotny, Paul|url=https://www.lrl.mn.gov/legdb/fulldetail?id=15536|access-date=March 21, 2026}}</ref>
+*[[Tim O'Driscoll]] (R–[[Sartell, Minnesota|Sartell]]), representing district 13B since [[2012 Minnesota House of Representatives election|2013]],{{Efn|Previously elected to District 14A in [[2010 Minnesota House of Representatives election|2010]]}} is retiring.<ref>{{cite web |last1=Maurice |first1=Jim |title=Tim O'Driscoll Steps Away After Eight Terms In The Minnesota House |url=https://wjon.com/tim-odriscoll-sartell-retires/ |access-date=December 4, 2025 |work=[[WJON]] |date=December 4, 2025}}</ref>
+*[[Kristin Robbins]] (R–[[Maple Grove, Minnesota|Maple Grove]]), representing district 37A since 2023,{{Efn|Previously elected to District 34A in [[2018 Minnesota House of Representatives election|2018]]}} is retiring after initially [[2026 Minnesota gubernatorial election#Republican primary|running for governor]].<ref>{{Cite news |date=August 20, 2025 |title=Republican state Rep. Kristin Robbins announces run for Minnesota governor |url=https://www.mprnews.org/story/2025/08/20/kristin-robbins-announces-minnesota-governor-run |access-date=August 20, 2025 |work=[[MPR News]] |language=en}}</ref><ref>{{cite news |last1=Fitzgerald |first1=Kilat |title=Minnesota governor's race: GOP Rep. Kristin Robbins drops out |url=https://www.fox9.com/news/kristin-robbins-drops-out-mn-governor-race-may-1 |access-date=1 May 2026 |work=[[KMSP-TV]] |date=May 1, 2026}}</ref>
+*[[Joe Schomacker]] (R–[[Luverne, Minnesota|Luverne]]), representing district 21A since 2023,{{Efn|Previously elected to District 22A in [[2010 Minnesota House of Representatives election|2010]], [[2012 Minnesota House of Representatives election|2012]], [[2014 Minnesota House of Representatives election|2014]], [[2016 Minnesota House of Representatives election|2016]], [[2018 Minnesota House of Representatives election|2018]], and [[2020 Minnesota House of Representatives election|2020]]}} is retiring.<ref>{{Cite web |last=Martin |first=Samuel |date=February 11, 2026 |title=Rep. Joe Schomacker announces decision to not seek re-election |url=https://www.dglobe.com/news/local/rep-joe-schomacker-announces-decision-to-not-seek-re-election |access-date=February 11, 2026 |website=[[The Globe (Minnesota Newspaper)|The Globe]]}}</ref>
+*[[Chris Swedzinski]] (R–[[Ghent, Minnesota|Ghent]]), representing district 15A since 2023,{{Efn|Previously elected to District 21A in [[2010 Minnesota House of Representatives election|2010]] and elected to District 16A in [[2012 Minnesota House of Representatives election|2012]], [[2014 Minnesota House of Representatives election|2014]], [[2016 Minnesota House of Representatives election|2016]], [[2018 Minnesota House of Representatives election|2018]], and [[2020 Minnesota House of Representatives election|2020]]}} is retiring.<ref>{{Cite web |title=Swedzinski announces he will not seek reelection to Minnesota House |url=https://www.marshallindependent.com/news/local-news/2026/03/swedzinski-announces-he-will-not-seek-reelection-to-minnesota-house/ |access-date=March 23, 2026 |website=[[Marshall Independent]]}}</ref>
+*[[Paul Torkelson]] (R–[[Saint James, Minnesota|Saint James]]), representing district 15B since 2023,{{Efn|Previously elected to District 21B in [[2008 Minnesota House of Representatives election|2008]], and [[2010 Minnesota House of Representatives election|2010]] and elected to District 16B in [[2012 Minnesota House of Representatives election|2012]], [[2014 Minnesota House of Representatives election|2014]], [[2016 Minnesota House of Representatives election|2016]], [[2018 Minnesota House of Representatives election|2018]], and [[2020 Minnesota House of Representatives election|2020]]}} is retiring.<ref>{{Cite web |title=Rep. Torkelson Won’t Seek Reelection |url=https://www.myklgr.com/local-news/rep-torkelson-wont-seek-reelection/ |access-date=January 30, 2026 |website=[[KLGR (AM)|KLGR]]}}</ref>
+*[[Dan Wolgamott]] (DFL–[[St. Cloud, Minnesota|St. Cloud]]), representing district 14B since 2019, is retiring after initially [[2026 Minnesota State Auditor election|running for State Auditor]]<ref>{{cite news |last1=Van Oot |first1=Torey |title=Minnesota Auditor Julie Blaha won't run for re-election in 2026 |url=https://www.axios.com/local/twin-cities/2025/09/04/minnesota-auditor-race-julie-blaha-2026 |access-date=September 4, 2025 |work=Axios |date=September 4, 2025 |language=en}}</ref>
+
+=== Seeking other office ===
+*[[Ben Bakeberg]] (R–[[Jordan, Minnesota|Jordan]]), representing district 54B since [[2022 Minnesota House of Representatives election|2023]], is retiring to [[2026 Minnesota Senate election|run for Minnesota Senate]] in District 54.<ref>{{Cite news|date=September 3, 2025 |title=Representative Ben Bakeberg Announces Run for Minnesota Senate|url=https://benbakebergmn.com/articles/bakeberg-announces-run-for-senate-district-54/|access-date=February 6, 2026 |work=Press Release}}</ref>
+* [[Kaela Berg]] (DFL–[[Burnsville, Minnesota|Burnsville]]), representing district 55B since 2023,{{Efn|Previously elected to District 56B in [[2020 Minnesota House of Representatives election|2020]]}} is retiring to run for the [[2026 United States House of Representatives elections in Minnesota#District 2|U.S. House of Representatives]].<ref>{{Cite news |last=Chen |first=Alyssa |date=October 1, 2025 |title=DFL Rep. Kaela Berg announces campaign for 2nd Congressional District |url=https://minnesotareformer.com/briefs/dfl-rep-kaela-berg-announces-campaign-for-2nd-congressional-district/ |access-date=October 31, 2025 |work=[[Minnesota Reformer]]}}</ref>
+* [[Lisa Demuth]] (R–[[Cold Spring, Minnesota|Cold Spring]]), representing district 13A since [[2018 Minnesota House of Representatives election|2019]], is retiring to [[2026 Minnesota gubernatorial election#Republican primary|run for governor]].<ref>{{Cite news |last=Faircloth |first=Ryan |date=November 2, 2025 |title=Minnesota House Speaker Lisa Demuth announces run for governor |url=https://www.startribune.com/minnesota-house-speaker-lisa-demuth-announces-run-for-governor/601512664 |access-date=November 2, 2025 |work=[[Minnesota Star Tribune]]}}</ref>
+* [[Tom Dippel]] (R–[[Cottage Grove, Minnesota|Cottage Grove]]), representing district 41B since [[2024 Minnesota House of Representatives election|2025]], is retiring to [[2026 Minnesota Senate election|run for Minnesota Senate]] in District 41.<ref>{{Cite news |last=Baer |first=Samantha |date=August 27, 2025 |title=Rep. Tom Dippel Enters Race for Minnesota’s 41st Senate District |url=https://www.cottagegrovejournal.news/stories/rep-tom-dippel-enters-race-for-minnesotas-41st-senate-district,149552 |access-date=September 23, 2025 |work=Cottage Grove Journal}}</ref>
+* [[Cedrick Frazier]] (DFL–[[New Hope, Minnesota|New Hope]]), representing district 43A since 2023,{{Efn|Previously elected to District 45A in [[2020 Minnesota House of Representatives election|2020]]}} is retiring to run for Hennepin County Attorney.<ref>{{Cite news |last=Day |first=Jeff |date=August 18, 2025 |title=Rep. Cedrick Frazier announces run for Hennepin County Attorney, endorsed by Keith Ellison |url=https://www.startribune.com/rep-cedrick-frazier-announces-run-for-hennepin-county-attorney-endorsed-by-keith-ellison/601456785 |url-access=subscription |access-date=September 23, 2025 |work=[[Minnesota Star Tribune]]}}</ref>
+* [[Mike Freiberg]] (DFL–[[Golden Valley, Minnesota|Golden Valley]]), representing district 43B since 2023,{{Efn|Previously elected to District 45B in [[2012 Minnesota House of Representatives election|2012]]}} is retiring to [[2026 Minnesota Senate election|run for Minnesota Senate]] in District 43.<ref>{{Cite news |last=Akaolisa |first=Tom |date=September 18, 2025 |title=DFL State Rep. Mike Freiberg Announces Run for Minnesota Senate District 43 |url=https://minneapolimedia.town.news/g/coon-rapids-mn/n/335424/dfl-state-rep-mike-freiberg-announces-run-minnesota-senate-district-43 |access-date=September 23, 2025 |work=MinneapoliMedia}}</ref>
+*[[Steven Jacob|Steve Jacob]] (R–[[Altura, Minnesota|Altura]]), representing district 20B since 2023, is retiring to [[2026 Minnesota Senate election|run for Minnesota Senate]] in District 20.<ref>{{Cite news |last=Alexander |first=Caitlin |date=December 10, 2025 |title=MN Rep. Steve Jacob announces run for state senate seat|url=https://www.kttc.com/2025/12/10/mn-rep-steve-jacob-announces-run-state-senate-seat/|access-date=December 12, 2025 |work=KTTC}}</ref>
+*[[María Isa Pérez-Vega]] (DFL–[[Saint Paul, Minnesota|St. Paul]]), representing district 65B since 2023, is retiring to run for the [[Ramsey County, Minnesota|Ramsey County]] Commission.<ref>{{Cite news |last=Hendricks |first=Kevin |date=December 15, 2025 |title=West St. Paul State House Seat Open in 2026|url=https://weststpaulreader.com/2025/12/15/west-st-paul-state-house-seat-open-in-2026/?fbclid=IwY2xjawO0cO9leHRuA2FlbQIxMABicmlkETFsaHZZQnljd2RhVjRsRzJwc3J0YwZhcHBfaWQQMjIyMDM5MTc4ODIwMDg5MgABHuZ8Hc4h38AP5q6iLL4gxAQO2r2hB1OR3SJQows1MTFZzogVLHedgwMn8n7-_aem_g-HQ-pdFpdLerwPudzib-A|access-date=December 21, 2025 |work=West St, Paul Reader}}</ref>
+* [[Bernie Perryman]] (R–[[Saint Augusta, Minnesota|St. Augusta]]), representing district 14A since 2023, is retiring to [[2026 Minnesota Senate election|run for Minnesota Senate]] in District 14.<ref>{{Cite news |last=Schmidt |first=Corey |date=December 1, 2025 |title=Rep. Bernie Perryman launches campaign against Putnam for state Senate|url=https://www.sctimes.com/story/news/politics/elections/2025/12/01/rep-bernie-perryman-st-cloud-launches-bid-for-state-senate/87549260007/|access-date=December 1, 2025 |work=Saint Cloud Times}}</ref>
+* [[Liz Reyer]] (DFL–[[Eagan, Minnesota|Eagan]]), representing district 52A since 2023,{{Efn|Previously elected to District 51B in [[2020 Minnesota House of Representatives election|2020]]}} is retiring to [[2026 Minnesota Senate election|run for Minnesota Senate]] in District 52.<ref>{{Cite news |date=October 15, 2025 |title=Reyer seeking Carlson's Senate seat|url=https://www.hometownsource.com/sun_thisweek/free/reyer-seeking-carlsons-senate-seat/article_d1be828e-20ae-452c-8dba-aa7007fecf52.html|access-date=December 4, 2025 |work=Hometown Source |language=en}}</ref>
+*[[Mike Wiener]] (R–[[Long Prairie, Minnesota|Long Prairie]]), representing district 5B since 2023, is retiring to [[2026 Minnesota Senate election|run for Minnesota Senate]] in District 5.<ref>{{Cite news |date=February 27, 2026 |title=Wiener, Mike |url=https://www.lrl.mn.gov/legdb/fulldetail?id=15593 |access-date=February 28, 2026 |work=Minnesota Legislative Reference Library |language=en}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Tossup}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2025 Minnesota Forecasts |url=https://projects.statenavigate.com/25-26/states/mn/forecast.html#lower |access-date=2026-09-02 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Likely|D|Flip}}
+| August 27, 2026
+|}
+
+
+== Campaign ==
+
+=== Fundraising ===
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of December 31, 2025{{efn|per the January 1 – December 31 Year-End Report}}
+|- style="text-align:center;"
+!Committee
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}|House Republican Campaign Committee<ref>{{cite web |title=Campaign finance report, HRCC |url=https://cfb.mn.gov/reports-and-data/viewers/campaign-finance/party-unit/20010/2026/ |website=MN Campaign Finance Board |access-date=23 March 2026}}</ref>
+|$1,742,606
+|$754,134
+|$1,167,280
+|-
+|{{party shading/DFL}}|DFL House Caucus<ref>{{cite web |title=Campaign finance report, DFL House Caucus |url=https://cfb.mn.gov/reports-and-data/viewers/campaign-finance/party-unit/20006/2026/ |website=MN Campaign Finance Board |access-date=23 March 2026}}</ref>
+|$2,623,145
+|$1,570,816
+|$1,595,304
+|-
+! colspan="4" |<small>Source: Minnesota Campaign Finance Board<ref>{{cite web |url=https://cfb.mn.gov/reports-and-data/viewers/campaign-finance/party-unit/ |website= cfb.mn.gov |title= Campaign Finance Viewer, Party Unit |access-date=23 March 2026}}</ref></small>
+|}
+
+== District summary ==
+† - Incumbent not seeking re-election.
+{| class="wikitable sortable"
+! colspan="2" |District
+! {{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Dave's Redistricting |url=https://www.davesredistricting.org/maps#viewmap::e24abe92-7cbf-406a-aadc-8c8da64cded6|access-date=September 12, 2026 |language=en}}</ref>
+!Incumbent
+! colspan="2" |Party
+!First elected
+!Elected representative
+!Party
+|-
+| rowspan="2" |1
+|A
+| {{Shading PVI|R|41.5}}
+|[[John Burkel]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2020
+|
+|
+|-
+|B
+| {{Shading PVI|R|32.3}}
+|[[Steve Gander]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+| rowspan="2" |2
+|A
+| {{Shading PVI|R|6.9}}
+|[[Bidal Duran Jr.]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+|B
+| {{Shading PVI|R|25.4}}
+|[[Matt Bliss]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2016<br />2018 {{Small|(defeated)}}<br />2020
+|
+|
+|-
+| rowspan="2" |3
+|A
+| {{Shading PVI|R|7.1}}
+|[[Roger Skraba]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|D|4.1}}
+|[[Natalie Zeleznikar]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+| rowspan="2" |4
+|A
+| {{Shading PVI|D|15.1}}
+|[[Heather Keeler]]†
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2020
+|
+|
+|-
+|B
+| {{Shading PVI|R|24.7}}
+|[[Jim Joy]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+| rowspan="2" |5
+|A
+| {{Shading PVI|R|40.4}}
+|[[Krista Knudsen]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|R|52.2}}
+|[[Mike Wiener]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+| rowspan="2" |6
+|A
+| {{Shading PVI|R|26.1}}
+|[[Ben Davis (Minnesota politician)|Ben Davis]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|R|27.7}}
+|[[Josh Heintzeman]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2014
+|
+|
+|-
+| rowspan="2" |7
+|A
+| {{Shading PVI|R|17.7}}
+|[[Spencer Igo]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2020
+|
+|
+|-
+|B
+| {{Shading PVI|R|9.2}}
+|[[Cal Warwas]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+| rowspan="2" |8
+|A
+| {{Shading PVI|D|35.3}}
+|[[Peter Johnson (Minnesota politician)|Peter Johnson]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2024
+|
+|
+|-
+|B
+| {{Shading PVI|D|42.2}}
+|[[Alicia Kozlowski]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+| rowspan="2" |9
+|A
+| {{Shading PVI|R|28.8}}
+|[[Jeff Backer]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2014
+|
+|
+|-
+|B
+| {{Shading PVI|R|40.0}}
+|[[Tom Murphy (Minnesota politician)|Tom Murphy]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+| rowspan="2" |10
+|A
+| {{Shading PVI|R|40.5}}
+|[[Ron Kresha]]†
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2012
+|
+|
+|-
+|B
+| {{Shading PVI|R|58.2}}
+|[[Isaac Schultz]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+| rowspan="2" |11
+|A
+| {{Shading PVI|R|3.8}}
+|[[Jeff Dotseth]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|R|38.5}}
+|[[Nathan Nelson (politician)|Nathan Nelson]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2019 {{Small|(special)}}
+|
+|
+|-
+| rowspan="2" |12
+|A
+| {{Shading PVI|R|36.8}}
+|[[Paul Anderson (Minnesota state representative)|Paul Anderson]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2008
+|
+|
+|-
+|B
+| {{Shading PVI|R|37.8}}
+|[[Mary Franson]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2010
+|
+|
+|-
+| rowspan="2" |13
+|A
+| {{Shading PVI|R|42.0}}
+|[[Lisa Demuth]]†
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2018
+|
+|
+|-
+|B
+| {{Shading PVI|R|26.1}}
+|[[Tim O'Driscoll]]†
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2010
+|
+|
+|-
+| rowspan="2" |14
+|A
+| {{Shading PVI|R|6.4}}
+|[[Bernie Perryman]]†
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|R|1.7}}
+|[[Dan Wolgamott]]†
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+| rowspan="2" |15
+|A
+| {{Shading PVI|R|33.7}}
+|[[Chris Swedzinski]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2010
+|
+|
+|-
+|B
+| {{Shading PVI|R|37.4}}
+|[[Paul Torkelson]]†
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2008
+|
+|
+|-
+| rowspan="2" |16
+|A
+| {{Shading PVI|R|38.8}}
+|[[Scott Van Binsbergen]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+|B
+| {{Shading PVI|R|30.7}}
+|[[Dave Baker (Minnesota politician)|Dave Baker]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2014
+|
+|
+|-
+| rowspan="2" |17
+|A
+| {{Shading PVI|R|38.9}}
+|[[Dawn Gillman]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|R|36.0}}
+|[[Bobbie Harder]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+| rowspan="2" |18
+|A
+| {{Shading PVI|R|1.3}}
+|[[Erica Schwartz (politician)|Erica Schwartz]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+|B
+| {{Shading PVI|D|11.8}}
+|[[Luke Frederick]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2020
+|
+|
+|-
+| rowspan="2" |19
+|A
+| {{Shading PVI|R|28.2}}
+|[[Keith Allen (Minnesota politician)|Keith Allen]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+|B
+| {{Shading PVI|R|22.2}}
+|[[Thomas Sexton (Minnesota politician)|Thomas Sexton]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+| rowspan="2" |20
+|A
+| {{Shading PVI|R|12.3}}
+|[[Pam Altendorf]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|R|30.5}}
+|[[Steven Jacob]]†
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+| rowspan="2" |21
+|A
+| {{Shading PVI|R|44.5}}
+|[[Joe Schomacker]]†
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2010
+|
+|
+|-
+|B
+| {{Shading PVI|R|32.8}}
+|[[Marj Fogelman]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+| rowspan="2" |22
+|A
+| {{Shading PVI|R|33.9}}
+|[[Bjorn Olson]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2020
+|
+|
+|-
+|B
+| {{Shading PVI|R|33.5}}
+|[[Terry Stier]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+| rowspan="2" |23
+|A
+| {{Shading PVI|R|27.3}}
+|[[Peggy Bennett]]†
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2014
+|
+|
+|-
+|B
+| {{Shading PVI|R|11.1}}
+|[[Patricia Mueller]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2020
+|
+|
+|-
+| rowspan="2" |24
+|A
+| {{Shading PVI|R|22.5}}
+|[[Duane Quam]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2010
+|
+|
+|-
+|B
+| {{Shading PVI|D|16.8}}
+|[[Tina Liebling]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2004
+|
+|
+|-
+| rowspan="2" |25
+|A
+| {{Shading PVI|D|15.9}}
+|[[Kim Hicks]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|D|28.8}}
+|[[Andy Smith (Minnesota politician)|Andy Smith]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+| rowspan="2" |26
+|A
+| {{Shading PVI|R|0.3}}
+|[[Aaron Repinski]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+|B
+| {{Shading PVI|R|22.5}}
+|[[Greg Davids]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|1991 {{Small|(special)}}<br />2006 {{Small|(defeated)}}<br />2008
+|
+|
+|-
+| rowspan="2" |27
+|A
+| {{Shading PVI|R|41.0}}
+|[[Shane Mekeland]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2018
+|
+|
+|-
+|B
+| {{Shading PVI|R|45.9}}
+| data-sort-value="" |[[Bryan Lawrence (politician)|Bryan Lawrence]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024 {{Small|(special)}}
+|
+|
+|-
+| rowspan="2" |28
+|A
+| {{Shading PVI|R|38.3}}
+|[[Jimmy Gordon (politician)|Jimmy Gordon]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+|B
+| {{Shading PVI|R|29.5}}
+|[[Max Rymer]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+| rowspan="2" |29
+|A
+| {{Shading PVI|R|35.2}}
+|[[Joe McDonald (politician)|Joe McDonald]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2010
+|
+|
+|-
+|B
+| {{Shading PVI|R|28.0}}
+|[[Marion O'Neill]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2012
+|
+|
+|-
+| rowspan="2" |30
+|A
+| {{Shading PVI|R|24.5}}
+|[[Walter Hudson (Minnesota politician)|Walter Hudson]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|R|26.4}}
+|[[Paul Novotny]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2020 {{Small|(special)}}
+|
+|
+|-
+| rowspan="2" |31
+|A
+| {{Shading PVI|R|17.2}}
+|[[Harry Niska]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|R|33.3}}
+|[[Peggy Scott (politician)|Peggy Scott]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2008
+|
+|
+|-
+| rowspan="2" |32
+|A
+| {{Shading PVI|R|7.2}}
+|[[Nolan West]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2016
+|
+|
+|-
+|B
+| {{Shading PVI|D|1.0}}
+|[[Matt Norris (Minnesota politician)|Matt Norris]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+| rowspan="2" |33
+|A
+| {{Shading PVI|R|7.5}}
+|[[Patricia Anderson|Patti Anderson]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|D|8.6}}
+|[[Josiah Hill]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+| rowspan="2" |34
+|A
+| {{Shading PVI|D|0.9}}
+|[[Danny Nadeau]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|D|27.4}}
+|[[Xp Lee]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2025 {{Small|(special)}}
+|
+|
+|-
+| rowspan="2" |35
+|A
+| {{Shading PVI|D|3.5}}
+|[[Zack Stephenson]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+|B
+| {{Shading PVI|D|2.6}}
+|[[Kari Rehrauer]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2024
+|
+|
+|-
+| rowspan="2" |36
+|A
+| {{Shading PVI|D|2.0}}
+|[[Elliott Engen]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|D|16.6}}
+|[[Brion Curran]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+| rowspan="2" |37
+|A
+| {{Shading PVI|R|0.4}}
+|[[Kristin Robbins]]†
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2018
+|
+|
+|-
+|B
+| {{Shading PVI|D|17.1}}
+|[[Kristin Bahner]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+| rowspan="2" |38
+|A
+| {{Shading PVI|D|34.3}}
+|[[Huldah Hiltsley]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2024
+|
+|
+|-
+|B
+| {{Shading PVI|D|44.0}}
+|[[Samantha Vang]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+| rowspan="2" |39
+|A
+| {{Shading PVI|D|26.3}}
+|[[Erin Koegel]]†
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2016
+|
+|
+|-
+|B
+| {{Shading PVI|D|41.6}}
+|[[Sandra Feist]]†
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2020
+|
+|
+|-
+| rowspan="2" |40
+|A
+| {{Shading PVI|D|26.8}}
+|[[Kelly Moller]]†
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+|B
+| {{Shading PVI|D|38.6}}
+|[[David Gottfried (politician)|David Gottfried]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2025 {{Small|(special)}}
+|
+|
+|-
+| rowspan="2" |41
+|A
+| {{Shading PVI|D|4.2}}
+|[[Wayne Johnson (Minnesota politician)|Wayne Johnson]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+|B
+| {{Shading PVI|R|1.9}}
+|[[Tom Dippel]]†
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+| rowspan="2" |42
+|A
+| {{Shading PVI|D|24.2}}
+|[[Ned Carroll]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|D|29.4}}
+|[[Ginny Klevorn]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+| rowspan="2" |43
+|A
+| {{Shading PVI|D|37.0}}
+|[[Cedrick Frazier]]†
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2020
+|
+|
+|-
+|B
+| {{Shading PVI|D|52.0}}
+|[[Mike Freiberg]]†
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2012
+|
+|
+|-
+| rowspan="2" |44
+|A
+| {{Shading PVI|D|25.1}}
+|[[Peter Fischer (politician)|Peter Fischer]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2012
+|
+|
+|-
+|B
+| {{Shading PVI|D|16.3}}
+|[[Leon Lillie]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2004
+|
+|
+|-
+| rowspan="2" |45
+|A
+| {{Shading PVI|D|1.7}}
+|[[Andrew Myers (Minnesota politician)|Andrew Myers]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|D|31.2}}
+|[[Patty Acomb]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+| rowspan="2" |46
+|A
+| {{Shading PVI|D|53.2}}
+|[[Larry Kraft]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|D|43.9}}
+|[[Cheryl Youakim]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2014
+|
+|
+|-
+| rowspan="2" |47
+|A
+| {{Shading PVI|D|25.3}}
+|[[Shelley Buck]]
+|style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2026 {{Small|(special)}}
+|
+|
+|-
+|B
+| {{Shading PVI|D|18.6}}
+|[[Ethan Cha]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+| rowspan="2" |48
+|A
+| {{Shading PVI|R|9.1}}
+|[[Jim Nash (politician)|Jim Nash]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2014
+|
+|
+|-
+|B
+| {{Shading PVI|D|10.4}}
+|[[Lucy Rehm]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+| rowspan="2" |49
+|A
+| {{Shading PVI|D|31.3}}
+|[[Alex Falconer (American politician)|Alex Falconer]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2024
+|
+|
+|-
+|B
+| {{Shading PVI|D|26.4}}
+|[[Carlie Kotyza-Witthuhn]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+| rowspan="2" |50
+|A
+| {{Shading PVI|D|40.0}}
+|[[Julie Greene (politician)|Julie Greene]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2024
+|
+|
+|-
+|B
+| {{Shading PVI|D|31.1}}
+|[[Steve Elkins (politician)|Steve Elkins]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+| rowspan="2" |51
+|A
+| {{Shading PVI|D|48.9}}
+|[[Michael Howard (American politician)|Michael Howard]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+|B
+| {{Shading PVI|D|29.1}}
+|[[Nathan Coulter]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+| rowspan="2" |52
+|A
+| {{Shading PVI|D|26.6}}
+|[[Liz Reyer]]†
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2020
+|
+|
+|-
+|B
+| {{Shading PVI|D|30.1}}
+|[[Bianca Virnig]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2023 {{Small|(special)}}
+|
+|
+|-
+| rowspan="2" |53
+|A
+| {{Shading PVI|D|20.5}}
+|[[Mary Frances Clardy]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|D|13.0}}
+|[[Rick Hansen (politician)|Rick Hansen]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2004
+|
+|
+|-
+| rowspan="2" |54
+|A
+| {{Shading PVI|D|4.5}}
+|[[Brad Tabke]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+|B
+| {{Shading PVI|R|12.1}}
+|[[Ben Bakeberg]]†
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+| rowspan="2" |55
+|A
+| {{Shading PVI|D|10.6}}
+|[[Jessica Hanson]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2020
+|
+|
+|-
+|B
+| {{Shading PVI|D|20.9}}
+|[[Kaela Berg]]†
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2020
+|
+|
+|-
+| rowspan="2" |56
+|A
+| {{Shading PVI|D|22.7}}
+|[[Robert Bierman (politician)|Robert Bierman]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+|B
+| {{Shading PVI|D|14.3}}
+|[[John Huot]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+| rowspan="2" |57
+|A
+| {{Shading PVI|R|15.1}}
+|[[Jon Koznick]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2014
+|
+|
+|-
+|B
+| {{Shading PVI|D|2.1}}
+|[[Jeff Witte]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2022
+|
+|
+|-
+| rowspan="2" |58
+|A
+| {{Shading PVI|D|6.2}}
+|[[Kristi Pursell]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|R|19.1}}
+|[[Drew Roach]]
+| style="background:{{party color|Republican Party (United States)}}" |
+|[[Republican Party (United States)|Rep]]
+|2024
+|
+|
+|-
+| rowspan="2" |59
+|A
+| {{Shading PVI|D|63.5}}
+|[[Fue Lee]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2016
+|
+|
+|-
+|B
+| {{Shading PVI|D|68.5}}
+|[[Esther Agbaje]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2020
+|
+|
+|-
+| rowspan="2" |60
+|A
+| {{Shading PVI|D|69.7}}
+|[[Sydney Jordan (politician)|Sydney Jordan]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2020 {{Small|(special)}}
+|
+|
+|-
+|B
+| {{Shading PVI|D|65.8}}
+|[[Mohamud Noor]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+| rowspan="2" |61
+|A
+| {{Shading PVI|D|74.4}}
+|[[Katie Jones (politician)|Katie Jones]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2024
+|
+|
+|-
+|B
+| {{Shading PVI|D|79.5}}
+|[[Jamie Long]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+| rowspan="2" |62
+|A
+| {{Shading PVI|D|75.3}}
+|[[Anquam Mahamoud]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2024
+|
+|
+|-
+|B
+| {{Shading PVI|D|76.5}}
+|[[Aisha Gomez]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|-
+| rowspan="2" |63
+|A
+| {{Shading PVI|D|78.6}}
+|[[Samantha Sencer-Mura]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|D|75.2}}
+|[[Emma Greenman]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2020
+|
+|
+|-
+| rowspan="2" |64
+|A
+| {{Shading PVI|D|70.9}}
+|[[Meg Luger-Nikolai]]
+|style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2026 {{Small|(special)}}
+|
+|
+|-
+|B
+| {{Shading PVI|D|64.1}}
+|[[Dave Pinto]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2014
+|
+|
+|-
+| rowspan="2" |65
+|A
+| {{Shading PVI|D|55.7}}
+|[[Samakab Hussein]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|D|53.6}}
+|[[María Isa Pérez-Vega]]†
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+| rowspan="2" |66
+|A
+| {{Shading PVI|D|65.6}}
+|[[Leigh Finke]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|D|47.9}}
+|[[Athena Hollins]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2020
+|
+|
+|-
+| rowspan="2" |67
+|A
+| {{Shading PVI|D|34.6}}
+|[[Liz Lee (politician)|Liz Lee]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2022
+|
+|
+|-
+|B
+| {{Shading PVI|D|39.9}}
+|[[Jay Xiong]]
+| style="background:{{party color|Minnesota Democratic–Farmer–Labor Party}}" |
+|[[Minnesota Democratic–Farmer–Labor Party|DFL]]
+|2018
+|
+|
+|}
+
+== Districts ==
+===District 1A===
+Incumbent Republican [[John Burkel]] won re-election in 2024 with 76.07% of the vote.
+==== Candidates ====
+* John Burkel (Republican)
+* Leanna Sandahl (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 1A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 1B===
+Incumbent Republican [[Steve Gander]] won the open seat in 2024 with 67.20% of the vote.
+==== Candidates ====
+* Steve Gander (Republican)
+* Jennifer Compeau (DFL)<ref name="e696">{{cite web | title=Jennifer Compeau announces candidacy for Minnesota House of Representatives in District 1B | website=KROX | date=2026-05-11 | url=https://kroxam.com/jennifer-compeau-announces-candidacy-for-minnesota-house-of-representatives-in-district-1b/ | access-date=2026-05-19}}</ref>
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 1B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 2A===
+Incumbent Republican [[Bidal Duran Jr.]] won the open seat in 2024 with 51.86% of the vote.
+==== Candidates ====
+* Bidal Duran Jr. (Republican)<ref name="z440">{{cite web | title=MN House 2A Rep. Duran Seeking Re-Election This Fall | website=Lakeland PBS | date=2026-02-11 | url=https://lptv.org/mn-house-2a-rep-duran-seeking-re-election-this-fall/ | access-date=2026-05-19}}</ref>
+* Reed Olson (DFL)<ref name="g629">{{cite web | title=District 2A Candidate Reed Olson Hosts 2026 Campaign Kick-Off | website=Lakeland PBS | date=2026-04-10 | url=https://lptv.org/district-2a-candidate-reed-olson-hosts-2026-campaign-kick-off/ | access-date=2026-05-19}}</ref>
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 2A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 2B===
+Incumbent Republican [[Matt Bliss]] won re-election in 2024 with 63.73% of the vote.
+==== Candidates ====
+* Matt Bliss (Republican)
+* Emily Thabes (DFL)<ref name="t061">{{cite web | title=Emily Thabes to enter race for Minnesota House 2B | website=Bemidji Pioneer | date=2026-03-13 | url=https://www.bemidjipioneer.com/news/emily-thabes-to-enter-race-for-minnesota-house-2b | access-date=2026-05-19}}</ref>
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 2B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 3A===
+Incumbent Republican [[Roger Skraba]] won re-election in 2024 with 55.54% of the vote.
+==== Candidates ====
+* Roger Skraba (Republican)<ref name="p829">{{cite web | title=Skraba to seek reelection in District 3A | website=Duluth News Tribune | date=2026-01-29 | url=https://www.duluthnewstribune.com/news/local/skraba-to-seek-reelection-in-district-3a | access-date=2026-05-19}}</ref>
+* Aaron Kania (DFL)<ref name="c466">{{cite web | title=Aaron Kania announces bid for District 3A seat | website=Duluth News Tribune | date=2026-01-20 | url=https://www.duluthnewstribune.com/news/local/aaron-kania-announces-bid-for-district-3a-seat | access-date=2026-05-19}}</ref>
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 3A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 3B===
+Incumbent Republican [[Natalie Zeleznikar]] won re-election in 2024 with 50.25% of the vote.
+==== Candidates ====
+* Natalie Zeleznikar (Republican)
+* Aaron Schweiger (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 3B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 4A===
+Incumbent DFLer [[Heather Keeler]], who won re-election in 2024 with 58.50% of the vote, is retiring to run for the U.S. House of Representatives.
+==== Candidates ====
+* Andrew Rockhold (Republican)<ref name="f037">{{cite web | last=Harbo | first=Ingrid | title=Rockhold drops Minnesota Senate bid, runs for House seat instead | website=InForum | date=2026-04-22 | url=https://www.inforum.com/news/moorhead/rockhold-drops-minnesota-senate-bid-runs-for-house-seat-instead | access-date=2026-05-19}}</ref>
+* Shelly Carlson (DFL)<ref name="i514">{{cite web | last=Jurgens | first=Paul | title=Political newcomer receives Democratic endorsement in Minnesota house race | website=The Mighty 790 KFGO | date=2026-04-21 | url=https://kfgo.com/2026/04/21/political-newcomer-receives-democratic-endorsement-in-minnesota-house-race/ | access-date=2026-05-19}}</ref>
+* Erika Yoney (DFL)<ref name="t979">{{cite web | last=Bertsch | first=Alex | title=Psychiatric nurse from Moorhead running for Minnesota House | website=KVRR Local News | date=2025-12-29 | url=https://www.kvrr.com/2025/12/29/psychiatric-nurse-from-moorhead-running-for-minnesota-house/ | access-date=2026-05-19}}</ref>
+==== Primary ====
+{{Election box begin no change |title=District 4A DFL primary<ref name="2026-primary-results">{{cite web |title=Results for All State Representative Races |url=https://electionresults.sos.mn.gov/ |website=Office of the Minnesota Secretary of State |access-date=August 19, 2026}}</ref>}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Erika Yoney
+|votes=2,855
+|percentage=65.69%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Shelly Carlson
+|votes=1,491
+|percentage=34.31%
+}}
+{{Election box total no change
+|votes=4,346
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 4A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 4B===
+Incumbent Republican [[Jim Joy]] won re-election in 2024 with 66.41% of the vote.
+==== Candidates ====
+* Jim Joy (Republican)
+* Thaddeus Laugisch (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 4B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 5A===
+Incumbent Republican [[Krista Knudsen]] won re-election in 2024 with 71.34% of the vote.
+==== Candidates ====
+* Krista Knudsen (Republican)
+* Dan S. Mitchell (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 5A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 5B===
+Incumbent Republican [[Mike Wiener]], who won re-election in 2024 with 75.38% of the vote, retired to run for Minnesota Senate in District 5.
+==== Candidates ====
+* Jonathan Claussen (Republican)
+* Maggie Evers (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 5B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 6A===
+Incumbent Republican [[Ben Davis (Minnesota politician)|Ben Davis]] won re-election in 2024 with 66.04% of the vote.
+==== Candidates ====
+* Ben Davis (Republican)
+* Samuel Grigsby (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 6A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 6B===
+Incumbent Republican [[Josh Heintzeman]] won re-election in 2024 with 63.40% of the vote.
+==== Candidates ====
+* Josh Heintzeman (Republican)
+* Matthew Eric Zinda (Republican)
+* Nicky Hardy (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 6B Republican primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Josh Heintzeman
+|votes=3,796
+|percentage=88.82%
+}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Matthew Eric Zinda
+|votes=478
+|percentage=11.18%
+}}
+{{Election box total no change
+|votes=4,274
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 6B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 7A===
+Incumbent Republican [[Spencer Igo]] won re-election in 2024 with 60.31% of the vote.
+==== Candidates ====
+* Spencer Igo (Republican)
+* Erin McCabe Ningen (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 7A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 7B===
+Incumbent Republican [[Cal Warwas]] flipped the seat in 2024, winning with 56.34% of the vote.
+==== Candidates ====
+* Cal Warwas (Republican)
+* Dan Horoshak (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 7B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 8A===
+Incumbent DFLer [[Peter Johnson (Minnesota politician)|Peter Johnson]] won the open seat in 2024 with 68.22% of the vote.
+==== Candidates ====
+* Allan Kehr II (Republican)
+* Peter Johnson (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 8A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 8B===
+Incumbent DFLer [[Liish Kozlowski]] won re-election in 2024 with 68.53% of the vote.
+==== Candidates ====
+* Shawn Savela (Republican)
+* Liish Kozlowski (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 8B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 9A===
+Incumbent Republican [[Jeff Backer]] won re-election in 2024 with 68.76% of the vote.
+==== Candidates ====
+* Jeff Backer (Republican)
+* Nicholas Hanson (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 9A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 9B===
+Incumbent Republican [[Tom Murphy (Minnesota politician)|Tom Murphy]] won re-election in 2024 with 71.61% of the vote.
+==== Candidates ====
+* Craig Horlocker (Republican)
+* Tom Murphy (Republican)
+* Owen Werner (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 9B Republican primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Tom Murphy
+|votes=4,733
+|percentage=88.55%
+}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Craig Horlocker
+|votes=612
+|percentage=11.45%
+}}
+{{Election box total no change
+|votes=5,345
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 9B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 10A===
+Incumbent Republican [[Ron Kresha]], who won re-election in 2024 with 71.12% of the vote, retired.
+==== Candidates ====
+* Brian Lindquist (Republican)
+* Mark Striemer (Republican)
+* Melissa Maertens (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 10A Republican primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Mark Striemer
+|votes=3,619
+|percentage=57.19%
+}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Brian Lindquist
+|votes=2,709
+|percentage=42.81%
+}}
+{{Election box total no change
+|votes=6,328
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 10A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 10B===
+Incumbent Republican [[Isaac Schultz]] won re-election in 2024 with 79.64% of the vote.
+==== Candidates ====
+* Isaac Schultz (Republican)
+* Jeff Larson (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 10B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 11A===
+Incumbent Republican [[Jeff Dotseth]] won re-election in 2024 with 51.19% of the vote.
+==== Candidates ====
+* Jeff Dotseth (Republican)
+* Chris Swanson (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 11A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 11B===
+Incumbent Republican [[Nathan Nelson (politician)|Nathan Nelson]] won re-election in 2024 with 68.62% of the vote.
+==== Candidates ====
+* Nathan Nelson (Republican)
+* Jack L'Heureux (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 11B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 12A===
+Incumbent Republican [[Paul Anderson (Minnesota state representative)|Paul Anderson]] won re-election in 2024 with 73.80% of the vote.
+==== Candidates ====
+* Paul H. Anderson (Republican)
+* Talitha Anderson (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 12A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 12B===
+Incumbent Republican [[Mary Franson]] won re-election in 2024 with 76.73% of the vote.
+==== Candidates ====
+* Mary Franson (Republican)
+* Michael Gardner (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 12B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 13A===
+Incumbent Republican and incumbent [[Speaker of the Minnesota House of Representatives|Speaker of the House]] [[Lisa Demuth]], who won re-election in 2024 with 75.30% of the vote, retired to run for governor.
+==== Candidates ====
+* Tanja Goering (Republican)
+* Arlis Sayler (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 13A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 13B===
+Incumbent Republican [[Tim O'Driscoll]], who won re-election in 2024 with 68.63% of the vote, retired.
+==== Candidates ====
+* Dawn Loberg (Republican)
+* Justin Doyle (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 13B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 14A===
+Incumbent Republican [[Bernie Perryman]], who won re-election in 2024 with 56.31% of the vote, retired to run for Minnesota Senate in District 14.
+==== Candidates ====
+* Mike Conway (Republican)
+* John Jose (Republican)
+* Abdi Daisane (DFL)
+* Paul R. F. Schumacher (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 14A Republican primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Mike Conway
+|votes=1,822
+|percentage=62.25%
+}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate=John Jose
+|votes=1,105
+|percentage=37.75%
+}}
+{{Election box total no change
+|votes=2,927
+|percentage=100.00%
+}}
+{{Election box end}}
+{{Election box begin no change |title=District 14A DFL primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Abdi Daisane
+|votes=2,262
+|percentage=62.52%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Paul R. F. Schumacher
+|votes=1,356
+|percentage=37.48%
+}}
+{{Election box total no change
+|votes=3,618
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 14A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 14B===
+Incumbent DFLer [[Dan Wolgamott]], who won re-election in 2024 with 50.36% of the vote, retired to run for State Auditor.
+==== Candidates ====
+* Sue Ek (Republican)
+* Zachary "Zach" Dorholt (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 14B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 15A===
+Incumbent Republican [[Chris Swedzinski]], who won re-election in 2024 with 71.68% of the vote, retired.
+==== Candidates ====
+* Bradley L Hennen (Republican)
+* Nathan Schmig (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 15A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 15B===
+Incumbent Republican [[Paul Torkelson]], who won re-election in 2024 with 72.65% of the vote, retired.
+==== Candidates ====
+* Geri Theis (Republican)
+* Keith R. Klawitter (DFL)
+* Lydell Sik (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 15B DFL primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Keith R. Klawitter
+|votes=2,017
+|percentage=80.87%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Lydell Sik
+|votes=477
+|percentage=19.13%
+}}
+{{Election box total no change
+|votes=2,494
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 15B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 16A===
+Incumbent Republican [[Scott Van Binsbergen]] won the open seat in 2024 with 71.60% of the vote.
+==== Candidates ====
+* Scott Van Binsbergen (Republican)
+* David J Torgelson (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 16A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 16B===
+Incumbent Republican [[Dave Baker (Minnesota politician)|Dave Baker]] won re-election in 2024 with 76.10% of the vote.
+==== Candidates ====
+* Dave Baker (Republican)
+* Julie Henslin (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 16B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 17A===
+Incumbent Republican [[Dawn Gillman]] won re-election in 2024 with 71.03% of the vote.
+==== Candidates ====
+* Dawn Gillman (Republican)
+* Wayne Olson (Republican)
+* Mali Anderson (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 17A Republican primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Dawn Gillman
+|votes=3,089
+|percentage=77.48%
+}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Wayne Olson
+|votes=898
+|percentage=22.52%
+}}
+{{Election box total no change
+|votes=3,987
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 17A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 17B===
+Incumbent Republican [[Bobbie Harder]] won re-election in 2024 with 70.03% of the vote.
+==== Candidates ====
+* Bobbie Harder (Republican)
+* Ben Wieman (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 17B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 18A===
+Incumbent Republican [[Erica Schwartz (politician)|Erica Schwartz]] flipped the seat in 2024, winning with 51.60% of the vote.
+==== Candidates ====
+* Erica Schwartz (Republican)
+* Leah Hanson (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 18A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 18B===
+Incumbent DFLer [[Luke Frederick]] won re-election in 2024 with 55.64% of the vote.
+==== Candidates ====
+* Luke Frederick (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 18B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 19A===
+Incumbent Republican [[Keith Allen (Minnesota politician)|Keith Allen]] won the open seat in 2024 with 64.59% of the vote.
+==== Candidates ====
+* Keith Allen (Republican)
+* Martha Brown (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 19A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 19B===
+Incumbent Republican [[Thomas Sexton (Minnesota politician)|Thomas J. Sexton]] won the open seat in 2024 with 66.03% of the vote.
+==== Candidates ====
+* Thomas J. Sexton (Republican)
+* Zack Meyman (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 19B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 20A===
+Incumbent Republican [[Pam Altendorf]] won re-election in 2024 with 57.60% of the vote.
+==== Candidates ====
+* Pam Altendorf (Republican)
+* Heather Arndt (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 20A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 20B===
+Incumbent Republican [[Steven Jacob|Steven E. Jacob]], who won re-election in 2024 with 66.85% of the vote, retired to run for Minnesota Senate in District 20.
+==== Candidates ====
+* Sara Bertschinger (Republican)
+* Brady Rouhoff (Republican)
+* Steve Holm (DFL)
+* Mark Alvin Thoreson (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 20B Republican primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Sara Bertschinger
+|votes=2,672
+|percentage=64.15%
+}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Brady Rouhoff
+|votes=1,493
+|percentage=35.85%
+}}
+{{Election box total no change
+|votes=4,165
+|percentage=100.00%
+}}
+{{Election box end}}
+{{Election box begin no change |title=District 20B DFL primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Steve Holm
+|votes=1,877
+|percentage=73.90%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Mark Alvin Thoreson
+|votes=663
+|percentage=26.10%
+}}
+{{Election box total no change
+|votes=2,540
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 20B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 21A===
+Incumbent Republican [[Joe Schomacker]], who won re-election in 2024 with 83.89% of the vote, retired.
+==== Candidates ====
+* Krist Wollum (Republican)
+* LS Rusty Nelson (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 21A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 21B===
+Incumbent Republican [[Marj Fogelman]] won re-election in 2024 with 66.30% of the vote.
+==== Candidates ====
+* Marj J Fogelman (Republican)
+* Jon Wilson (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 21B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 22A===
+Incumbent Republican [[Bjorn Olson]] won re-election in 2024 with 69.42% of the vote.
+==== Candidates ====
+* Bjorn Olson (Republican)
+* Sonja L. Denn (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 22A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 22B===
+Incumbent Republican [[Terry Stier]] won the open seat in 2024 with 68.74% of the vote.
+==== Candidates ====
+* Terry Matthew Stier (Republican)
+* Mary Nesgoda (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 22B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 23A===
+Incumbent Republican [[Peggy Bennett]], who won re-election in 2024 with 67.75% of the vote, retired to run for governor.
+==== Candidates ====
+* Nick Ronnenberg (Republican)
+* Colin J. Minehart (DFL)
+* Joe Staloch (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 23A DFL primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Joe Staloch
+|votes=2,095
+|percentage=76.66%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Colin J. Minehart
+|votes=638
+|percentage=23.34%
+}}
+{{Election box total no change
+|votes=2,733
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 23A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 23B===
+Incumbent Republican [[Patricia Mueller]] won re-election in 2024 with 58.34% of the vote.
+==== Candidates ====
+* Patricia Mueller (Republican)
+* Christoph Dundas (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 23B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 24A===
+Incumbent Republican [[Duane Quam]] won re-election in 2024 with 63.40% of the vote.
+==== Candidates ====
+* Duane Quam (Republican)
+* Heather Holmes (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 24A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 24B===
+Incumbent DFLer [[Tina Liebling]] won re-election in 2024 with 57.80% of the vote.
+==== Candidates ====
+* John Michael Ajouri (Republican)
+* Tina Liebling (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 24B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 25A===
+Incumbent DFLer [[Kim Hicks]] won re-election in 2024 with 55.98% of the vote.
+==== Candidates ====
+* Brad Trahan (Republican)
+* Kim Hicks (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 25A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 25B===
+Incumbent DFLer [[Andy Smith (Minnesota politician)|Andy Smith]] won re-election in 2024 with 64.01% of the vote.
+==== Candidates ====
+* Wes Lund (Republican)
+* Andy Smith (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 25B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 26A===
+Incumbent Republican [[Aaron Repinski]] flipped the seat in 2024, winning with 52.74% of the vote.
+==== Candidates ====
+* Aaron Repinski (Republican)
+* Dan Wilson (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 26A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 26B===
+Incumbent Republican [[Greg Davids|Gregory M. Davids]] won re-election in 2024 with 63.32% of the vote.
+==== Candidates ====
+* Gregory M. Davids (Republican)
+* Allie Wolf (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 26B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 27A===
+Incumbent Republican [[Shane Mekeland]] won re-election in 2024 with 71.38% of the vote.
+==== Candidates ====
+* Shane Mekeland (Republican)
+* Vanessa Davenport (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 27A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 27B===
+Incumbent Republican [[Bryan Lawrence (politician)|Bryan Lawrence]] won re-election in 2024 with 74.09% of the vote.
+==== Candidates ====
+* Bryan Lawrence (Republican)
+* Charles A. McConaughay (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 27B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 28A===
+Incumbent Republican [[Jimmy Gordon (politician)|Jimmy Gordon]] won the open seat in 2024 with 68.11% of the vote.
+==== Candidates ====
+* James "Jimmy" Gordon (Republican)
+* Tim Dummer (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 28A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 28B===
+Incumbent Republican [[Max Rymer]] won the open seat in 2024 with 65.06% of the vote.
+==== Candidates ====
+* Max Rymer (Republican)
+* Daniel Colten Schmidt (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 28B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 29A===
+Incumbent Republican [[Joe McDonald (politician)|Joe McDonald]] won re-election in 2024 with 70.74% of the vote.
+==== Candidates ====
+* Joe McDonald (Republican)
+* Emily Dahlgren (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 29A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 29B===
+Incumbent Republican [[Marion O'Neill|Marion (O'Neill) Rarick]] won re-election in 2024 with 66.46% of the vote.
+==== Candidates ====
+* Marion (O'Neill) Rarick (Republican)
+* Marcus D. Claxton (DFL)
+* Colton Kratky (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 29B DFL primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Colton Kratky
+|votes=1,448
+|percentage=60.87%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Marcus D. Claxton
+|votes=931
+|percentage=39.13%
+}}
+{{Election box total no change
+|votes=2,379
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 29B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 30A===
+Incumbent Republican [[Walter Hudson (Minnesota politician)|Walter Hudson]] won re-election in 2024 with 62.74% of the vote.
+==== Candidates ====
+* Walter Hudson (Republican)
+* Joey Smyth (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 30A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 30B===
+Incumbent Republican [[Paul Novotny]], who won re-election in 2024 with 65.87% of the vote, retired.
+==== Candidates ====
+* Chad Westberg (Republican)
+* Keenan Gentry (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 30B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 31A===
+Incumbent Republican [[Harry Niska]] won re-election in 2024 with 61.11% of the vote.
+==== Candidates ====
+* Harry Niska (Republican)
+* Brian Walker (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 31A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 31B===
+Incumbent Republican [[Peggy Scott (politician)|Peggy Scott]] won re-election in 2024 with 70.49% of the vote.
+==== Candidates ====
+* Peggy Scott (Republican)
+* Jen Bloomquist (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 31B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 32A===
+Incumbent Republican [[Nolan West]] won re-election in 2024 with 58.15% of the vote.
+==== Candidates ====
+* Nolan West (Republican)
+* Amanda Matchett (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 32A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 32B===
+Incumbent DFLer [[Matt Norris (Minnesota politician)|Matt Norris]] won re-election in 2024 with 50.77% of the vote.
+==== Candidates ====
+* Leslie Larson (Republican)
+* Matt Norris (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 32B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 33A===
+Incumbent Republican [[Patricia Anderson|Patti Anderson]], who won re-election in 2024 with 58.01% of the vote, retired.
+==== Candidates ====
+* Stacey Stout (Republican)
+* Angela Thompson (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 33A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 33B===
+Incumbent DFLer [[Josiah Hill]] won re-election in 2024 with 51.30% of the vote.
+==== Candidates ====
+* Jessica L. Johnson (Republican)
+* Josiah Hill (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 33B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 34A===
+Incumbent Republican [[Danny Nadeau]] won re-election in 2024 with 53.48% of the vote.
+==== Candidates ====
+* Danny Nadeau (Republican)
+* Jason Heaser (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 34A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 34B===
+Incumbent DFLer [[Melissa Hortman]] won re-election in 2024 with 63.08% of the vote. Following her death in June 2025, a special election was held to fill the seat. <!-- add special election winner and date -->
+==== Candidates ====
+* Ruth Bittner (Republican)
+* Xp Lee (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 34B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 35A===
+Incumbent DFLer [[Zack Stephenson]] won re-election in 2024 with 51.83% of the vote.
+==== Candidates ====
+* Josh Jungling (Republican)
+* Zack Stephenson (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 35A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 35B===
+Incumbent DFLer [[Kari Rehrauer]] won the open seat in 2024 with 50.51% of the vote.
+==== Candidates ====
+* Steve Pape (Republican)
+* Kari Rehrauer (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 35B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 36A===
+Incumbent Republican [[Elliott Engen]], who won re-election in 2024 with 54.06% of the vote, retired to [[2026 Minnesota State Auditor election|run for State Auditor]].
+==== Candidates ====
+* Sebastian Stoss (Republican)
+* Jim DeMay (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 36A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 36B===
+Incumbent DFLer [[Brion Curran]] won re-election in 2024 with 51.57% of the vote.
+==== Candidates ====
+* Patty Bradway (Republican)
+* Brion Curran (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 36B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 37A===
+Incumbent Republican [[Kristin Robbins]], who won re-election in 2024 with 57.12% of the vote, retired. She [[2026 Minnesota gubernatorial election|ran for governor]], but withdrew before the primaries.
+==== Candidates ====
+* Tom McKee (Republican)
+* Darci Smith (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 37A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 37B===
+Incumbent DFLer [[Kristin Bahner]] won re-election in 2024 with 55.39% of the vote.
+==== Candidates ====
+* Luke Doerer (Republican)
+* Kristin Bahner (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 37B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 38A===
+Incumbent DFLer [[Huldah Hiltsley]] won the open seat in 2024 with 64.78% of the vote.
+==== Candidates ====
+* Charlie Kistler (Republican)
+* Yelena S. Kurdyumova (Republican)
+* Richard A. Klatte (DFL)
+* Huldah Momanyi-Hiltsley (DFL)
+* Wynfred Russell (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 38A Republican primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Charlie Kistler
+|votes=979
+|percentage=90.23%
+}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Yelena S. Kurdyumova
+|votes=106
+|percentage=9.77%
+}}
+{{Election box total no change
+|votes=1,085
+|percentage=100.00%
+}}
+{{Election box end}}
+{{Election box begin no change |title=District 38A DFL primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Huldah Momanyi-Hiltsley
+|votes=1,822
+|percentage=48.79%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Wynfred Russell
+|votes=1,561
+|percentage=41.81%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Richard A. Klatte
+|votes=351
+|percentage=9.40%
+}}
+{{Election box total no change
+|votes=3,734
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 38A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 38B===
+Incumbent DFLer [[Samantha Vang]] won re-election in 2024 with 74.25% of the vote.
+==== Candidates ====
+* Robert Marvin (Republican)
+* Samantha Vang (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 38B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 39A===
+Incumbent DFLer [[Erin Koegel]], who won re-election in 2024 with 63.33% of the vote, retired.
+==== Candidates ====
+* Andy Macko (Republican)
+* Aaron Klemz (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 39A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 39B===
+Incumbent DFLer [[Sandra Feist]], who won re-election in 2024 with 70.91% of the vote, retired.
+==== Candidates ====
+* KT Jacobs (Republican)
+* Amáda Márquez Simula (DFL)
+* Justice Spriggs (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 39B DFL primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Amáda Márquez Simula
+|votes=4,439
+|percentage=67.54%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Justice Spriggs
+|votes=2,133
+|percentage=32.46%
+}}
+{{Election box total no change
+|votes=6,572
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 39B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 40A===
+Incumbent DFLer [[Kelly Moller]], who ran unopposed in 2024, retired.
+==== Candidates ====
+* Luis Withrow (Republican)
+* Aisha Elmquist (DFL)
+* Murwo S Mohamed (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 40A DFL primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Aisha Elmquist
+|votes=5,601
+|percentage=92.73%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Murwo S Mohamed
+|votes=439
+|percentage=7.27%
+}}
+{{Election box total no change
+|votes=6,040
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 40A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 40B===
+DFL candidate Curtis Johnson won the 2024 election with 65.19% of the vote, but the result was invalidated on residency grounds before the legislative session began. [[David Gottfried (politician)|David Gottfried]] (DFL) subsequently won the [[2025 Minnesota House of Representatives district 40B special election|March 2025 special election]] and holds the seat heading into 2026.
+==== Candidates ====
+* Allen Shen (Republican)
+* David Gottfried (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 40B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 41A===
+Incumbent Republican [[Wayne Johnson (Minnesota politician)|Wayne Johnson]] won the open seat in 2024 with 50.49% of the vote.
+==== Candidates ====
+* Wayne A Johnson (Republican)
+* Cole Birkeland (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 41A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 41B===
+Incumbent Republican [[Tom Dippel]], who won the open seat in 2024 with 50.94% of the vote, retired to run for the Minnesota Senate in District 41.
+==== Candidates ====
+* William Beck (Republican)
+* Jen Fox (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 41B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 42A===
+Incumbent DFLer [[Ned Carroll]] won re-election in 2024 with 57.30% of the vote.
+==== Candidates ====
+* Kathy Burkett (Republican)
+* Ned Carroll (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 42A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 42B===
+Incumbent DFLer [[Ginny Klevorn]] won re-election in 2024 with 63.91% of the vote.
+==== Candidates ====
+* Ginny Klevorn (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 42B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 43A===
+Incumbent DFLer [[Cedrick Frazier|Cedrick B. Frazier]], who won re-election in 2024 with 66.33% of the vote, retired to run for Hennepin County Attorney.
+==== Candidates ====
+* Todd Hesemann (Republican)
+* Kyrstin Schuette (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 43A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 43B===
+Incumbent DFLer [[Mike Freiberg]], who won re-election in 2024 with 75.19% of the vote, retired to run for Minnesota Senate in District 43.
+==== Candidates ====
+* Jess Lewis (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 43B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 44A===
+Incumbent DFLer [[Peter Fischer (politician)|Peter M Fischer]] won re-election in 2024 with 62.37% of the vote.
+==== Candidates ====
+* Justin Middaugh (Republican)
+* Peter M Fischer (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 44A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 44B===
+Incumbent DFLer [[Leon Lillie|Leon M. Lillie]] won re-election in 2024 with 56.35% of the vote.
+==== Candidates ====
+* Leon M. Lillie (DFL)
+* TJ Hawthorne (Independent)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 44B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 45A===
+Incumbent Republican [[Andrew Myers (Minnesota politician)|Andrew Myers]] won re-election in 2024 with 55.02% of the vote.
+==== Candidates ====
+* Andrew Myers (Republican)
+* Tracey Breazeale (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 45A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 45B===
+Incumbent DFLer [[Patty Acomb]] ran unopposed in 2024, winning with 95.18% of the vote.
+==== Candidates ====
+* Thomas Bergerson (Republican)
+* Patty Acomb (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 45B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 46A===
+Incumbent DFLer [[Larry Kraft]] won re-election in 2024 with 75.02% of the vote.
+==== Candidates ====
+* Karl Olson (Republican)
+* Larry Kraft (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 46A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 46B===
+Incumbent DFLer [[Cheryl Youakim]] won re-election in 2024 with 67.62% of the vote.
+==== Candidates ====
+* Kim Rich (Republican)
+* Cheryl Youakim (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 46B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 47A===
+Incumbent DFLer [[Amanda Hemmingsen-Jaeger]] won re-election in 2024 with 60.62% of the vote.
+==== Candidates ====
+* Shelley Buck (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 47A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 47B===
+Incumbent DFLer [[Ethan Cha]] won re-election in 2024 with 54.41% of the vote.
+==== Candidates ====
+* Ethan Cha (DFL)
+* Kim Wilson (Independent)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 47B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 48A===
+Incumbent Republican [[Jim Nash (politician)|Jim Nash]] won re-election in 2024 with 60.41% of the vote.
+==== Candidates ====
+* Jim Nash (Republican)
+* Joe Brothers (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 48A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 48B===
+Incumbent DFLer [[Lucy Rehm]] won re-election in 2024 with 50.39% of the vote.
+==== Candidates ====
+* Caleb Steffenhagen (Republican)
+* Lucille "Lucy" Rehm (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 48B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 49A===
+Incumbent DFLer [[Alex Falconer (American politician)|Alex Falconer]] won the open seat in 2024 with 60.81% of the vote.
+==== Candidates ====
+* Jeff Houdek (Republican)
+* Alex Falconer (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 49A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 49B===
+Incumbent DFLer [[Carlie Kotyza-Witthuhn]] won re-election in 2024 with 57.11% of the vote.
+==== Candidates ====
+* Wendy Cregg (Republican)
+* Carlie Kotyza-Witthuhn (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 49B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 50A===
+Incumbent DFLer [[Julie Greene (politician)|Julie Greene]] won the open seat in 2024 with 64.57% of the vote.
+==== Candidates ====
+* Chris Wedum (Republican)
+* Julie Greene (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 50A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 50B===
+Incumbent DFLer [[Steve Elkins (politician)|Steve Elkins]] won re-election in 2024 with 63.18% of the vote.
+==== Candidates ====
+* Steve Elkins (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 50B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 51A===
+Incumbent DFLer [[Michael Howard (American politician)|Michael Howard]] won re-election in 2024 with 73.44% of the vote.
+==== Candidates ====
+* Frank Pafko (Republican)
+* Michael Howard (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 51A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 51B===
+Incumbent DFLer [[Nathan Coulter]] won re-election in 2024 with 64.08% of the vote.
+==== Candidates ====
+* Jim Lund (Republican)
+* Nathan Coulter (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 51B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 52A===
+Incumbent DFLer [[Liz Reyer]], who won re-election in 2024 with 60.88% of the vote, retired to run for Minnesota Senate in District 52.
+==== Candidates ====
+* George Gilmour (Republican)
+* Christos Roy Jensen (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 52A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 52B===
+Incumbent DFLer [[Bianca Virnig]] won re-election in 2024 with 60.57% of the vote.
+==== Candidates ====
+* Tom Lopac (Republican)
+* Bianca Virnig (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 52B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 53A===
+Incumbent DFLer [[Mary Frances Clardy]] won re-election in 2024 with 57.73% of the vote.
+==== Candidates ====
+* AJ Gubash (Republican)
+* Mary Frances Clardy (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 53A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 53B===
+Incumbent DFLer [[Rick Hansen (politician)|Rick Hansen]] won re-election in 2024 with 59.37% of the vote.
+==== Candidates ====
+* Patti Mikulski (Republican)
+* Rick Hansen (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 53B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 54A===
+Incumbent DFLer [[Brad Tabke]] won re-election in 2024 with 49.95% of the vote.
+==== Candidates ====
+* Aaron Paul (Republican)
+* Brad Tabke (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 54A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 54B===
+Incumbent Republican [[Ben Bakeberg]], who won re-election in 2024 with 61.94% of the vote, retired to run for Minnesota Senate in District 54.
+==== Candidates ====
+* Natalie Barnes (Republican)
+* Chris Steward (Republican)
+* Christopher Kartschoke (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 54B Republican primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Natalie Barnes
+|votes=2,486
+|percentage=66.65%
+}}
+{{Election box candidate with party link no change
+|party=Republican Party (United States)
+|candidate=Chris Steward
+|votes=1,244
+|percentage=33.35%
+}}
+{{Election box total no change
+|votes=3,730
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 54B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 55A===
+Incumbent DFLer [[Jessica Hanson]] won re-election in 2024 with 53.33% of the vote.
+==== Candidates ====
+* Pam Myhra (Republican)
+* Jessica Hanson (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 55A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 55B===
+Incumbent DFLer [[Kaela Berg]], who won re-election in 2024 with 59.24% of the vote, retired to run for the U.S. House of Representatives.
+==== Candidates ====
+* Todd Buchwald (Republican)
+* [[Hunter Cantrell]] (DFL)
+* Kriystauhl Fitchett (DFL)
+* Yusuf Haji (DFL)
+* Adam Silkey (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 55B DFL primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Hunter Cantrell
+|votes=3,051
+|percentage=61.14%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Adam Silkey
+|votes=674
+|percentage=13.51%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Yusuf Haji
+|votes=646
+|percentage=12.95%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Kriystauhl Fitchett
+|votes=619
+|percentage=12.40%
+}}
+{{Election box total no change
+|votes=4,990
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 55B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 56A===
+Incumbent DFLer [[Robert Bierman (politician)|Robert Bierman]] won re-election in 2024 with 61.22% of the vote.
+==== Candidates ====
+* A.J. Prospect (Republican)
+* Robert Bierman (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 56A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 56B===
+Incumbent DFLer [[John Huot]] won re-election in 2024 with 55.97% of the vote.
+==== Candidates ====
+* Andrew Hattaway (Republican)
+* John Huot (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 56B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 57A===
+Incumbent Republican [[Jon Koznick]] won re-election in 2024 with 62.55% of the vote.
+==== Candidates ====
+* Jon Koznick (Republican)
+* JD Delgado (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 57A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 57B===
+Incumbent Republican [[Jeff Witte]] won re-election in 2024 with 52.35% of the vote.
+==== Candidates ====
+* Jeff Witte (Republican)
+* Brian Cohn (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 57B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 58A===
+Incumbent DFLer [[Kristi Pursell]] won re-election in 2024 with 52.43% of the vote.
+==== Candidates ====
+* Steven E. Cherney (Republican)
+* Kristi Pursell (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 58A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 58B===
+Incumbent Republican [[Drew Roach]] won the open seat in 2024 with 59.84% of the vote.
+==== Candidates ====
+* Drew Roach (Republican)
+* Ed Fellows (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 58B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 59A===
+Incumbent DFLer [[Fue Lee]] ran unopposed in 2024, winning with 97.93% of the vote.
+==== Candidates ====
+* Fue Lee (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 59A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 59B===
+Incumbent DFLer [[Esther Agbaje]] won re-election in 2024 with 82.34% of the vote.
+==== Candidates ====
+* Kenneth Smoron (Republican)
+* Esther Agbaje (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 59B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 60A===
+Incumbent DFLer [[Sydney Jordan (politician)|Sydney Jordan]] won re-election in 2024 with 84.59% of the vote.
+==== Candidates ====
+* John Holmberg (Republican)
+* Sydney Jordan (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 60A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 60B===
+Incumbent DFLer [[Mohamud Noor]] won re-election in 2024 with 82.70% of the vote.
+==== Candidates ====
+* Abdurrahman Mahmud (DFL)
+* Mohamud Noor (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 60B DFL primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Mohamud Noor
+|votes=3,381
+|percentage=84.63%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Abdurrahman Mahmud
+|votes=614
+|percentage=15.37%
+}}
+{{Election box total no change
+|votes=3,995
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 60B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 61A===
+Incumbent DFLer [[Katie Jones (politician)|Katie Jones]] won the open seat in 2024 with 83.92% of the vote.
+==== Candidates ====
+* Katie Jones (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 61A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 61B===
+Incumbent DFLer [[Jamie Long]] won re-election in 2024 with 89.09% of the vote.
+==== Candidates ====
+* Jamie Long (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 61B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 62A===
+Incumbent DFLer [[Aisha Gomez]] won re-election in 2024 with 90.07% of the vote.
+==== Candidates ====
+* Aisha Gomez (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 62A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 62B===
+Incumbent DFLer [[Anquam Mahamoud]] won the open seat in 2024 with 87.23% of the vote.
+==== Candidates ====
+* Bob Sullentrop (Republican)
+* Anquam Mahamoud (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 62B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 63A===
+Incumbent DFLer [[Samantha Sencer-Mura]] ran unopposed in 2024, winning with 98.76% of the vote.
+==== Candidates ====
+* Kyle Bragg (Republican)
+* Samantha Sencer-Mura (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 63A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 63B===
+Incumbent DFLer [[Emma Greenman]] won re-election in 2024 with 85.27% of the vote.
+==== Candidates ====
+* Nicholas Peters (Republican)
+* Emma Greenman (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 63B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 64A===
+Incumbent DFLer [[Kaohly Her|Kaohly Vang Her]] won re-election in 2024 with 83.17% of the vote.
+==== Candidates ====
+* Meg Luger-Nikolai (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 64A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 64B===
+Incumbent DFLer [[Dave Pinto]] won re-election in 2024 with 80.10% of the vote.
+==== Candidates ====
+* Dave Pinto (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 64B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 65A===
+Incumbent DFLer [[Samakab Hussein]] ran unopposed in 2024, winning with 97.07% of the vote.
+==== Candidates ====
+* Samakab Hussein (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 65A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 65B===
+Incumbent DFLer [[María Isa Pérez-Vega]], who won re-election in 2024 with 76.51% of the vote, retired to run for the Ramsey County Commission.
+==== Candidates ====
+* Sebastian Ellefson (DFL)
+* Elena Mena (DFL)
+==== Primary ====
+{{Election box begin no change |title=District 65B DFL primary<ref name="2026-primary-results" />}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Sebastian Ellefson
+|votes=3,696
+|percentage=58.69%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Elena Mena
+|votes=2,602
+|percentage=41.31%
+}}
+{{Election box total no change
+|votes=6,298
+|percentage=100.00%
+}}
+{{Election box end}}
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 65B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 66A===
+Incumbent DFLer [[Leigh Finke]] won re-election in 2024 with 80.99% of the vote.
+==== Candidates ====
+* Mark Born (Republican)
+* Leigh Finke (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 66A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 66B===
+Incumbent DFLer [[Athena Hollins]] won re-election in 2024 with 76.12% of the vote.
+==== Candidates ====
+* Mary O'Neal (Republican)
+* Athena Hollins (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 66B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 67A===
+Incumbent DFLer [[Liz Lee (politician)|Liz Lee]] won re-election in 2024 with 73.96% of the vote.
+==== Candidates ====
+* Jennifer McPherson (Republican)
+* Liz Lee (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 67A general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+===District 67B===
+Incumbent DFLer [[Jay Xiong]] won re-election in 2024 with 74.70% of the vote.
+==== Candidates ====
+* Jay Xiong (DFL)
+<!-- ==== Results ==== -->
+<!--
+{{Election box begin no change
+|title = District 67B general election
+}}
+{{Election box winning candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party =
+| candidate =
+| votes =
+| percentage =
+}}
+{{Election box write-in with party link no change
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage = 100.00
+}}
+{{Election box hold with party link no change
+| winner =
+}}
+{{Election box end}}
+-->
+
+==Special elections==
+{{See also|2026 United States state legislative elections#Special elections}}
+
+===House district 47A special election===
+A special election was held on January 27, 2026, for House District 47A, in which [[Shelley Buck]] won the general election unopposed.
+
+District 47A is in the Saint Paul suburbs of [[Woodbury, Minnesota|Woodbury]] and [[Maplewood, Minnesota|Maplewood]].<ref name="specials-sos-page">{{cite web |title=House Districts 47A and 64A Special Elections |url=https://www.sos.mn.gov/election-administration-campaigns/elections-calendar/house-districts-47a-and-64a-special-elections/ |website=Office of the Minnesota Secretary of State |access-date=19 December 2025}}</ref> The seat was vacated on November 18, 2025 by the resignation of [[Amanda Hemmingsen-Jaeger]] after her election to the [[Minnesota Senate]]. In 2024, Hemmingsen-Jaeger carried the seat by 21 points.<ref name="47A-2024-results">{{cite web |title=2024 Results for State Representative District 47A |url=https://electionresults.sos.mn.gov/results/Index?ErsElectionId=170&scenario=StateRepresentative&DistrictId=447&show=Go |website=Office of the Minnesota Secretary of State |access-date= December 19, 2025}}</ref>
+
+Only Democratic-Farmer-Labor candidates filed for office. Shelley Buck, a longtime leader of the [[Prairie Island Indian Community]] tribal council, won the DFL nomination in the special primary election on December 16, 2025 with 87.54% of the vote.<ref name=Dec16primary>{{cite web |title=Democrats Shelley Buck, Meg Luger-Nikolai emerge from primaries in Woodbury, St. Paul |url=https://www.mprnews.org/story/2025/12/16/special-election-ballots-set-for-minnesota-house-seats-in-st-paul-woodbury |publisher=MPR News |access-date=17 December 2025}}</ref> She carried the general election unopposed, winning 97.55% of votes.
+
+{{Election box begin no change |title=House District 47A special DFL primary<ref name="47A-primary-result">{{cite web |title=Special Primary Results for State Representative District 47A |url=https://electionresults.sos.mn.gov/results/Index?ErsElectionId=193&scenario=StateRepresentative&DistrictId=447&show=Go |website=Office of the Minnesota Secretary of State |access-date=17 December 2025}}</ref>}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Shelley Buck
+|votes=815
+|percentage=87.54%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Juli Servatius
+|votes=41
+|percentage=4.40%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=David Azcona
+|votes=75
+|percentage=8.06%
+}}
+{{Election box end}}
+{{Election box begin no change |title=House District 47A special election<ref name="47A-special-election-result">{{cite web |title=Special Election Results for State Representative District 47A |url=https://electionresults.sos.mn.gov/results/Index?ErsElectionId=194&scenario=StateFedMNHouse&DistrictId=447&show=Go |website=Office of the Minnesota Secretary of State |access-date=27 January 2026}}</ref>}}
+{{Election box  candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate='''Shelley Buck'''
+|votes='''1,913'''
+|percentage='''97.55%'''
+}}
+{{Election box write-in with party link no change
+|votes=48
+|percentage=2.45%
+}}
+{{Election box end}}
+
+===House district 64A special election===
+A special election was also held on January 27, 2026, for House District 64A in [[Saint Paul, Minnesota|Saint Paul]].<ref name="specials-sos-page"/> [[Meg Luger-Nikolai]] won the seat against Republican Dan Walsh with 95.28% of the vote.
+
+The seat was vacated on November 18, 2025 by the resignation of [[Kaohly Her]] after her [[2025 Saint Paul mayoral election|election]] as [[Mayor of Saint Paul]].<ref>{{cite news |last1=Halbach |first1=Ashley |title=St. Paul Mayor-elect Her resigns from Minnesota House seat |url=https://kstp.com/kstp-news/local-news/st-paul-mayor-elect-her-resigns-from-her-minnesota-house-seat/ |access-date=19 November 2025 |work=[[KSTP-TV]] |date=November 14, 2025}}</ref> The district sits south of [[I-94]] and east of [[Interstate 35E (Minnesota)|I-35E]] in Saint Paul, spanning the neighborhoods of [[Union Park, Saint Paul|Union Park]], [[Summit-University, Saint Paul|Summit-University]], [[Macalester-Groveland, Saint Paul|Macalester-Groveland]], and [[Summit Hill, Saint Paul|Summit Hill]].
+
+Six DFL candidates and one Republican candidate filed for the seat. In the DFL primary on December 16, 2025, [[Meg Luger-Nikolai]], a labor lawyer for [[Education Minnesota]], won with 29.91% of the vote, 155 votes ahead of candidate Dan McGrath. She faced Republican Dan Walsh, a small business owner, in the general election. Luger-Nikolai was endorsed by the DFL prior to the primary election.<ref name="january-house-specials">{{cite news |author1=HPIS Staff |title=Two House special elections scheduled for Jan. 27 |url=https://www.house.mn.gov/sessiondaily/Story/18856 |access-date=19 November 2025 |work=Session Daily |agency=Minnesota House of Representatives |date=November 18, 2025}}</ref>
+
+In 2024, Her defeated Walsh with 83% of the vote.<ref name="64A-2024-results">{{cite web|title=2024 Results for State Representative District 64A |url=https://electionresults.sos.mn.gov/results/Index?ErsElectionId=170&scenario=StateRepresentative&DistrictId=481&show=Go |website=Office of the Minnesota Secretary of State |access-date=19 December 2025}}</ref> In the special election, Luger-Nikolai took 95.28% of the vote, a 12-point swing towards the DFL.
+
+{{Election box begin no change |title=House District 64A special DFL primary<ref name="64A-primary-result">{{cite web |title=Special Primary Results for State Representative District 64A |url=https://electionresults.sos.mn.gov/results/Index?ErsElectionId=193&scenario=StateRepresentative&DistrictId=481&show=Go |website=Office of the Minnesota Secretary of State |access-date=17 December 2025}}</ref>}}
+{{Election box winning candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=[[Meg Luger-Nikolai]]
+|votes=1,364
+|percentage=29.91%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Dan McGrath
+|votes=1,209
+|percentage=26.51%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Lois Quam
+|votes=986
+|percentage=21.62%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Beth Fraser
+|votes=686
+|percentage=15.04%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=Matt Hill
+|votes=255
+|percentage=5.59%
+}}
+{{Election box candidate with party link no change
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=John Zwier
+|votes=60
+|percentage=1.32%
+}}
+{{Election box end}}
+{{Election box begin |title=House District 64A special election<ref name="64A-special-election-result">{{cite web |title=Special Election Results for State Representative District 64A |url=https://electionresults.sos.mn.gov/results/Index?ErsElectionId=194&scenario=StateFedMNHouse&DistrictId=481&show=Go |website=Office of the Minnesota Secretary of State |access-date=27 January 2026}}</ref>}}
+{{Election box winning candidate with party link
+|party=Minnesota Democratic-Farmer-Labor Party
+|candidate=[[Meg Luger-Nikolai]]
+|votes=5,557
+|percentage=95.28%
+|change=+12.11
+}}
+{{Election box candidate with party link
+|party=Republican Party (United States)
+|candidate=Dan Walsh
+|votes=254
+|percentage=4.36%
+|change=-12.24
+}}
+{{Election box write-in with party link
+|votes=21
+|percentage=0.36%
+|change=+0.13
+}}
+{{Election box end}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+{{Minnesota elections}}
+{{2026 United States elections}}
+
+[[Category:Minnesota House of Representatives elections]]
+[[Category:2026 state legislature elections in the United States|Minnesota House of Representatives]]
+[[Category:2026 Minnesota elections]]

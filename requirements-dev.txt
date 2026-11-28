@@ -1,0 +1,6 @@
+# Test suite and developer tooling. Install with:
+#     pip install -r requirements-dev.txt -c constraints.txt
+-r requirements-ingestion.txt
+pytest>=8.2
+pytest-asyncio>=0.23
+ruff>=0.5

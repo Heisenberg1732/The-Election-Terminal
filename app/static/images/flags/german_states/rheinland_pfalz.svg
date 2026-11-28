@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Rheinland-Pfalz's real Landesdienstflagge (the state-service variant
+     of the plain black-red-gold civil flag) adds the real state coat of
+     arms (Landeswappen) in the canton: a round shield split into the
+     real silver field bearing Trier's own red cross, the real red field
+     bearing Mainz's own silver six-spoke wheel, and a real ascending
+     black point bearing the golden, red-crowned Palatine Lion: the
+     three former prince-bishoprics/Palatinate this state was formed
+     from. Simplified here (a plain circle stands in for the wheel's own
+     6 spokes, a diamond for the lion, no crown) since a fully detailed
+     rendering isn't legible at this icon's own small display size;
+     the real fields/colors/layout are kept accurate, only the fine
+     linework is simplified. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600">
+  <rect width="900" height="600" fill="#FFCC00"/>
+  <rect width="900" height="400" fill="#DD0000"/>
+  <rect width="900" height="200" fill="#000000"/>
+  <g transform="translate(80,90)">
+    <clipPath id="rp-shield-clip"><circle cx="140" cy="140" r="135"/></clipPath>
+    <circle cx="140" cy="140" r="139" fill="#1a1a1a"/>
+    <g clip-path="url(#rp-shield-clip)">
+      <rect x="0" y="0" width="140" height="280" fill="#ffffff"/>
+      <rect x="140" y="0" width="140" height="280" fill="#DD0000"/>
+      <!-- Trier's real red Saint George's cross on the silver field -->
+      <rect x="55" y="0" width="30" height="280" fill="#DD0000"/>
+      <!-- Mainz's real silver wheel on the red field, simplified to a
+           plain disc (the real charge has 6 spokes) -->
+      <circle cx="210" cy="90" r="38" fill="#ffffff"/>
+      <!-- The real ascending black point -->
+      <polygon points="90,280 190,280 140,110" fill="#000000"/>
+      <!-- The real golden Palatine Lion, simplified to a diamond -->
+      <polygon points="140,140 156,175 140,210 124,175" fill="#FFCC00"/>
+    </g>
+  </g>
+</svg>

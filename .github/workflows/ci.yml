@@ -1,0 +1,43 @@
+# Continuous integration. Correctness gates (lint, tests, advisories) block merges independently of any speed measurement.
+# NOTE: written 2026-10-22 and NOT yet run on GitHub. `lint` and `advisories` mirror commands verified locally. `tests` needs the runtime data under app/static/data and data/, which
+# are git-ignored (CODEBASE_AUDIT.md A25), so it is non-blocking until the owner decides how that data ships.
+name: ci
+on:
+  push:
+  pull_request:
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements-dev.txt -c constraints.txt
+      - run: ruff check app ingestion tests
+
+  advisories:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: python scripts/osv_scan.py constraints.txt
+
+  tests:
+    runs-on: ubuntu-latest
+    continue-on-error: true      # becomes blocking once the data artifact is defined (A25)
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -r requirements-dev.txt -c constraints.txt
+      - run: pytest -q --ignore=tests/browser --ignore=ingestion/ak_raw
+
+  image-smoke:
+    runs-on: ubuntu-latest
+    continue-on-error: true      # needs the data seed too; verifies that the pinned image builds and imports the app
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t election-terminal:ci .
+      - run: docker run --rm --entrypoint python election-terminal:ci -c "import app.main"

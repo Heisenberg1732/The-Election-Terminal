@@ -1,0 +1,665 @@
+<!-- title: 2026 North Dakota Senate election -->
+{{Short description|None}}
+{{see also|2026 United States state legislative elections|2026 North Dakota elections}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 North Dakota Senate election
+| country = North Dakota
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 North Dakota Senate election
+| previous_year = 2024
+| next_election = 2028 North Dakota Senate election
+| next_year = 2028
+| previous_seat_election = 2022 North Dakota Senate election
+| previous_seat_year     = 2022
+| next_seat_election     = 2030 North Dakota Senate election
+| next_seat_year         = ''2030''
+
+| seats_for_election = 24 of 47 Senate seats in the [[North Dakota Senate]] (odd-numbered districts).
+| election_date = {{Start date|2026|11|03}}
+| image1 =
+| leader1 = [[Kyle Davison]]
+| party1 = North Dakota Republican Party
+| leader_since1 = April 10, 2025
+| leaders_seat1 = 41st district
+| seats_before1 = '''42'''
+| seats_after1 = 
+| seat_change1 = {{decrease}} 1
+| popular_vote1 = 
+| percentage1 =
+| swing1 = 
+| image2 =
+| leader2 = [[Kathy Hogan]]<br>(retiring)
+| party2 = North Dakota Democratic–Nonpartisan League Party
+| leader_since2 = January 3, 2023
+| leaders_seat2 = 21st district
+| seats_before2 = 5
+| seats_after2 = 
+| seat_change2 = 
+| popular_vote2 =
+| percentage2 =
+| swing2 = 
+| map_image = 2026_North_Dakota_Senate_election_incumbents_map.svg
+| map_size = 450px
+| map_caption = Status of the incumbents:<br />{{legend0|#ca0120|Republican retiring}} {{legend0|#F48882|Republican running}}<br />{{legend0|#04507d|Democratic-NPL retiring}} {{legend0|#7098ab|Democratic-NPL running}}<br/>{{legend0|#D3D3D3|No election}}
+| title = President pro tempore
+| before_election = [[Brad Bekkedahl]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{Elections in North Dakota sidebar}}
+
+Elections to the [[North Dakota Senate]] are scheduled to be held on [[2026 United States elections|November 3, 2026]], to elect 24 candidates to serve a four-year term in the 70th and 71st [[North Dakota Legislative Assembly|North Dakota Legislative Assemblies]]. All senators in odd-numbered districts are up for re-election.
+
+This election will take place alongside races for [[2026 United States House of Representatives election in North Dakota|U.S. House]], [[2026 North Dakota House of Representatives election|state house]], and [[2026 North Dakota elections|numerous other state and local offices]].
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|}
+
+==Results==
+===By district===
+{| class=wikitable
+
+|- valign=bottom
+! District
+! Incumbent
+! colspan=2 | Party
+! First<br/>elected
+! Result
+! Primary election candidates
+
+|-
+| 1st
+| {{sortname|Brad|Bekkedahl}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Republican]]
+| 2014
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Brad Bekkedahl]]''' (i)
+}}
+
+|-
+| 3rd
+| {{sortname|Bob|Paulson|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Republican]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Bob Paulson (politician)|Bob Paulson]]''' (i)
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''Michael Thiesen'''
+}}
+
+|-
+| 5th
+| {{sortname|Randy|Burckhard}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Republican]]
+| 
+| {{Party shading/Hold}} | Incumbent retiring.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Jay Fisher]]'''
+}}
+
+|-
+| 7th
+| {{sortname|Michelle|Axtman}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Republican]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Michelle Axtman]]''' (i)
+* {{Party stripe|Republican Party (US)}}Jerri Hopfauf
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''Kevin Horneman'''
+}}
+
+|-
+| 9th
+| {{sortname|Richard|Marcellais}}
+| style="background:{{party color|North Dakota Democratic–Nonpartisan League Party}};"|
+| [[North Dakota Democratic–Nonpartisan League Party|Dem-NPL]]
+| 
+| {{Party shading/Hold}} | Incumbent lost renomination.
+| nowrap | {{Plainlist|
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''[[Jayme Davis]]'''
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}[[Richard Marcellais]] (i)
+}}
+
+|-
+| 11th
+| {{sortname|Tim|Mathern}}
+| style="background:{{party color|North Dakota Democratic–Nonpartisan League Party}};"|
+| [[North Dakota Democratic–Nonpartisan League Party|Dem-NPL]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''[[Tim Mathern]]''' (i)
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''Christine O'Riley'''
+}}
+
+|-
+| 13th
+| {{sortname|Judy|Lee}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''Landis Larson'''
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Judy Lee]]''' (i)
+* {{Party stripe|Republican Party (US)}}Philip Sallberg
+}}
+|-
+| 15th
+| {{sortname|Kent|Weston}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| {{Party shading/Hold}} | Incumbent lost renomination.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}[[Judy Estenson]]
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''Kristin Kenner'''
+* {{Party stripe|Republican Party (US)}}[[Kent Weston]] (i)
+}}
+|-
+| 17th
+| {{sortname|Jonathan|Sickler}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''Katie Benton'''
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Jonathan Sickler]]''' (i)
+}}
+|-
+| 19th
+| {{sortname|Janne|Myrdal}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''Jefferey E. Hermanson'''
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Janne Myrdal]]''' (i)
+}}
+|-
+| 21st
+| {{sortname|Kathy|Hogan}}
+| style="background:{{party color|North Dakota Democratic–Nonpartisan League Party}};"|
+| [[North Dakota Democratic–Nonpartisan League Party|Dem-NPL]]
+| 
+| {{Party shading/Hold}} | Incumbent retiring.
+| nowrap | {{Plainlist|
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''[[Mary Schneider (politician)|Mary Schneider]]'''
+}}
+|-
+| 23rd
+| {{sortname|Todd|Beard}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Todd Beard]]''' (i)
+}}
+|-
+| 25th
+| {{sortname|Larry|Luick}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''Bob Heitkamp'''
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Larry Luick]]''' (i)
+}}
+|-
+| 27th
+| {{sortname|Kristin|Roers}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Kristin Roers]]''' (i)
+}}
+|-
+| 29th
+| {{sortname|Terry|Wanzek}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''John Kelly'''
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Terry Wanzek]]''' (i)
+}}
+|-
+| 31st
+| {{sortname|Donald|Schaible}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}Mary Graner
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Donald Schaible]]''' (i)
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''Kelly Spilman'''
+}}
+|-
+| 33rd
+| {{sortname|Keith|Boehm}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Keith Boehm]]''' (i)
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''Signe Snortland'''
+}}
+|-
+| 35th
+| {{sortname|Sean D.|Cleary}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Sean D. Cleary]]''' (i)
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''Dale Pittman'''
+}}
+|-
+| 37th
+| {{sortname|Dean|Rummel}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Dean Rummel]]''' (i)
+}}
+|-
+| 39th
+| {{sortname|Greg|Kessel}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Greg Kessel]]''' (i)
+}}
+|-
+| 41st
+| {{sortname|Kyle|Davison}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Kyle Davison]]''' (i)
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''Nyamal Dei'''
+}}
+|-
+| 43rd
+| {{sortname|Jeff|Barta}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''Mary K. Adams'''
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Jeff Barta]]''' (i)
+}}
+|-
+| 45th
+| {{sortname|Ronald|Sorvaag}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''Dan Mitchell'''
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Ronald Sorvaag]]''' (i)
+}}
+|-
+| 47th
+| {{sortname|Michael|Dwyer|dab=North Dakota politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[North Dakota Republican Party|Rep]]
+| 
+| Incumbent running for re-election.
+| nowrap | {{Plainlist|
+* {{Party stripe|Republican Party (US)}}{{yellow tick|13}} '''[[Michael Dwyer (North Dakota politician)|Michael Dwyer]]''' (i)
+* {{Party stripe|North Dakota Democratic–Nonpartisan League Party}}{{yellow tick|13}} '''Bill Patrie'''
+}}
+|}
+
+==Partisan background==
+In the [[2024 United States presidential election in North Dakota|2024 U.S. presidential election]], Republican [[Donald Trump]] won the most votes in 42 of North Dakota's state senate districts and Democratic—NPL nominee [[Kamala Harris]] won 5.<ref>{{cite web |title=All Contests in a Legislative District |url=https://results.sos.nd.gov/ResultsList.aspx?text=Race&type=LEGALL&map=dist |website=[[North Dakota Secretary of State]] |access-date=11 April 2026}}</ref> Out of the 24 odd-numbered districts up for election in 2026, Trump won the most votes in twenty-one, and Harris won the most votes in three. There are no crossover districts, meaning no district is represented by a legislator of a different party than the presidential candidate who won the most votes there.
+[[File:ND_LD_President_2024.svg|350px|thumb|center|{{col-begin}} {{col-2}} '''Harris (D-NPL)''' {{legend|#c4d4dc|40–50%}} {{legend|#a5beca|50–60%}}{{col-2}} '''Trump (R)''' {{legend|#ed8783|50–60%}} {{legend|#e55651|60–70%}} {{legend|#d02923|70–80%}} {{legend|#b00600|80–90%}} {{col-end}}]]
+
+==List of districts==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 1|District 1]] • [[#District 3|District 3]] • [[#District 5|District 5]] • [[#District 7|District 7]] • [[#District 9|District 9]] • [[#District 11|District 11]] • [[#District 13|District 13]] • [[#District 15|District 15]] • [[#District 17|District 17]] • [[#District 19|District 19]] • [[#District 21|District 21]] • [[#District 23|District 23]] • [[#District 25|District 25]] • [[#District 27|District 27]] • [[#District 29|District 29]] • [[#District 31|District 31]] • [[#District 33|District 33]] • [[#District 35|District 35]] • [[#District 37|District 37]] • [[#District 39|District 39]] • [[#District 41|District 41]] • [[#District 43|District 43]] • [[#District 45|District 45]] • [[#District 47|District 47]] __NOTOC__
+|}
+
+== District 1 ==
+The 1st district is represented by Republican [[Brad Bekkedahl]], who is running for re-election.<ref>{{cite web |last1=Reuter |first1=Michael |title=Bekkedahl Aims For Reelection In North Dakota Senate |url=https://hot975fm.com/ixp/1140/p/brad-bekkedahl-re-election/ |publisher=[[KKCT]] |access-date=1 March 2026 |date=4 February 2026}}</ref>
+
+===Republican primary===
+====Nominee====
+*[[Brad Bekkedahl]], incumbent senator<ref name="CandidateList">{{cite web |title=2026 Primary Election Contest/Candidate List |url=https://vip.sos.nd.gov/candidatelist.aspx?eid=346 |website=[[North Dakota Secretary of State]] |access-date=7 April 2026}}</ref>
+
+== District 3 ==
+The 3rd district is represented by Republican [[Bob Paulson (politician)|Bob Paulson]], who is running for re-election.
+
+===Republican primary===
+====Nominee====
+*[[Bob Paulson (politician)|Bob Paulson]], incumbent senator<ref name="CandidateList"/>
+
+===Democratic–NPL primary===
+====Nominee====
+*Michael Thiesen<ref name="CandidateList"/>
+
+== District 5 ==
+The 5th district is represented by Republican [[Randy Burckhard]], who declined to run for re-election.<ref>{{cite web |last1=Rivera |first1=Kyona |title=State Senator Randy Burckhard to retire |url=https://www.kfyrtv.com/2026/02/03/state-senator-randy-burckhard-retire/ |publisher=[[KFYR-TV]] |access-date=1 March 2026 |date=3 February 2026}}</ref>
+
+===Republican primary===
+====Nominee====
+*[[Jay Fisher]], state representative from this district (2018–present)<ref name="CandidateList"/>
+====Declined====
+*[[Randy Burckhard]], incumbent senator
+
+== District 7 ==
+The 7th district is represented by Republican [[Michelle Axtman]], who is running for re-election.<ref>https://www.kxnet.com/news/local-news/trio-of-candidates-announces-run-for-state-legislature/</ref>
+
+===Republican primary===
+====Nominee====
+*[[Michelle Axtman]], incumbent senator<ref name="CandidateList"/>
+====Eliminated in primary====
+*Jerri Hopfauf, district Republican committee chairwoman<ref name="CandidateList"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Jerri Hopfauf
+| width = 37em
+| list =
+'''Political parties'''
+*[[North Dakota Republican Party|District 7 Republican committee]]<ref name="MoreContested">{{cite news |last1=Achterling |first1=Michael |title=North Dakota sees more contested races for 2026 legislative elections |url=https://northdakotamonitor.com/2026/04/06/north-dakota-sees-more-contested-races-for-2026-legislative-elections/ |access-date=11 April 2026 |work=[[North Dakota Monitor]] |date=7 April 2026}}</ref>
+}}
+
+===Democratic–NPL primary===
+====Nominee====
+*Kevin Horneman<ref name="CandidateList"/>
+
+== District 9 ==
+The 9th district is represented by Democrat [[Richard Marcellais]], who is running for re-election.
+
+===Democratic–NPL primary===
+====Nominee====
+*[[Jayme Davis]], state representative from this district (2022–present)<ref name="CandidateList"/>
+====Eliminated in primary====
+*[[Richard Marcellais]], incumbent senator<ref name="CandidateList"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Richard Marcellais
+| width = 37em
+| list =
+'''Political parties'''
+*[[North Dakota Democratic–Nonpartisan League Party|District 9 Democratic–NPL committee]]<ref name="MoreContested"/>
+}}
+
+== District 11 ==
+The 11th district is represented by Democrat [[Tim Mathern]], who is running for re-election.<ref>https://www.inforum.com/news/north-dakota/tim-mathern-longest-serving-senator-in-north-dakota-legislature-announces-reelection-bid</ref>
+
+===Democratic–NPL primary===
+====Nominee====
+*[[Tim Mathern]], incumbent senator<ref name="CandidateList"/>
+
+===Republican primary===
+====Nominee====
+*Christine O'Riley, psychologist<ref name="CandidateList"/>
+
+== District 13 ==
+The 13th district is represented by Republican [[Judy Lee]], who is running for re-election.<ref>{{cite web |last1=Larson |first1=Chris |title=Three West Fargo legislators announce reelection bids |url=https://www.wdayradionow.com/news/local-news/three-west-fargo-legislators-announce-reelection-bids/ |publisher=[[WDAY (AM)]] |access-date=2 March 2026 |date=14 December 2025}}</ref> She defeated [[Right-wing populism|right-wing populist]] Phillip Sallberg in the Republican primary.<ref>{{Cite web |last=Carvell|first=Tasha|date=2026-06-10|title=Incumbents prevail in District 13 Republican legislative primary race|url=https://www.inforum.com/news/north-dakota/incumbents-appear-to-prevail-in-district-13-republican-legislative-primary-race|access-date=2026-07-23|website=InForum|language=en}}</ref>
+
+===Republican primary===
+====Nominee====
+*[[Judy Lee]], incumbent senator<ref name="CandidateList"/>
+====Eliminated in primary====
+*Philip Sallberg<ref name="CandidateList"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Philip Sallberg
+| width = 37em
+| list =
+'''Political parties'''
+*[[North Dakota Republican Party|District 13 Republican committee]]<ref name="MoreContested"/>
+}}
+
+===Democratic–NPL primary===
+====Nominee====
+*Landis Larson<ref name="CandidateList"/>
+
+== District 15 ==
+The 15th district is represented by Republican [[Kent Weston]], who is running for re-election.<ref>https://www.grandforksherald.com/news/incumbent-lawmakers-from-northeast-north-dakota-announce-re-election-plans</ref>
+
+===Republican primary===
+====Nominee====
+*Kristin Kenner<ref name="CandidateList"/>
+
+====Eliminated in primary====
+*[[Kent Weston]], incumbent senator<ref name="CandidateList"/>
+*[[Judy Estenson]], former senator from this district (2022–2025)<ref name="CandidateList"/>
+
+== District 17 ==
+The 17th district is represented by Republican [[Jonathan Sickler]], who is running for re-election.<ref>https://www.grandforksherald.com/news/local/jonathan-sickler-of-grand-forks-announces-his-candidacy-for-re-election-to-the-state-senate</ref>
+
+===Republican primary===
+====Nominee====
+*[[Jonathan Sickler]], incumbent senator<ref name="CandidateList"/>
+
+===Democratic–NPL primary===
+====Nominee====
+*Katie Benton<ref name="CandidateList"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Katie Benton
+| width = 37em
+| list =
+'''Political parties'''
+*[[North Dakota Democratic–Nonpartisan League Party]]<ref name="ForksEndorse">{{cite news |last1=Steurer |first1=Mary |title=North Dakota Democrats endorse several statewide candidates |url=https://northdakotamonitor.com/2026/03/07/north-dakota-democrats-endorse-several-statewide-candidates/ |access-date=11 April 2026 |work=[[North Dakota Monitor]] |date=7 March 2026}}</ref>
+}}
+
+== District 19 ==
+The 19th district is represented by Republican [[Janne Myrdal]], who is running for re-election.
+
+===Republican primary===
+====Nominee====
+*[[Janne Myrdal]], incumbent senator<ref name="CandidateList"/>
+
+===Democratic–NPL primary===
+====Nominee====
+*Jeff Hermanson<ref name="CandidateList"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Jeff Hermanson
+| width = 37em
+| list =
+'''Political parties'''
+*[[North Dakota Democratic–Nonpartisan League Party]]<ref name="ForksEndorse"/>
+}}
+
+== District 21 ==
+The 21st district is represented by Democrat [[Kathy Hogan]], who is not running for re-election.<ref>{{cite web |last1=Achterling |first1=Michael |title=North Dakota Democratic legislative leader Kathy Hogan will not seek reelection in 2026 |url=https://northdakotamonitor.com/2026/01/15/north-dakota-democratic-legislative-leader-kathy-hogan-will-not-seek-reelection-in-2026/ |publisher=[[North Dakota Monitor]] |access-date=2 March 2026 |date=15 January 2026}}</ref>
+
+===Democratic–NPL primary===
+====Nominee====
+*[[Mary Schneider (politician)|Mary Schneider]], state representative from this district (2014–present)<ref name="CandidateList"/>
+====Declined====
+*[[Kathy Hogan]], incumbent senator
+
+== District 23 ==
+The 23rd district is represented by Republican [[Todd Beard]], who is running for re-election.
+
+===Republican primary===
+====Nominee====
+*[[Todd Beard]], incumbent senator<ref name="CandidateList"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Todd Beard
+| width = 37em
+| list =
+'''Political parties'''
+*[[North Dakota Republican Party|District 23 Republican committee]]<ref name="MoreContested"/>
+}}
+
+== District 25 ==
+The 25th district is represented by Republican [[Larry Luick]], who is running for re-election.
+
+===Republican primary===
+====Nominee====
+*[[Larry Luick]], incumbent senator<ref name="CandidateList"/>
+
+===Democratic–NPL primary===
+====Nominee====
+*Bob Heitkamp<ref name="CandidateList"/>
+
+== District 27 ==
+The 27th district is represented by Republican [[Kristin Roers]], who is running for re-election.
+
+===Republican primary===
+====Nominee====
+*[[Kristin Roers]], incumbent senator<ref name="CandidateList"/>
+
+== District 29 ==
+The 29th district is represented by Republican [[Terry Wanzek]], who is running for re-election.
+
+===Republican primary===
+====Nominee====
+*[[Terry Wanzek]], incumbent senator<ref name="CandidateList"/>
+
+===Democratic–NPL primary===
+====Nominee====
+*John Kelly<ref name="CandidateList"/>
+
+== District 31 ==
+The 31st district is represented by Republican [[Donald Schaible]], who is running for re-election.
+
+===Republican primary===
+====Nominee====
+*[[Donald Schaible]], incumbent senator<ref name="CandidateList"/>
+====Eliminated in primary====
+*Mary Graner<ref name="CandidateList"/>
+
+===Democratic–NPL primary===
+====Nominee====
+*Kelly Spilman<ref name="CandidateList"/>
+
+== District 33 ==
+The 33rd district is represented by Republican [[Keith Boehm]], who is running for re-election.
+
+===Republican primary===
+====Nominee====
+*[[Keith Boehm]], incumbent senator<ref name="CandidateList"/>
+
+===Democratic–NPL primary===
+====Nominee====
+*Signe Snortland<ref name="CandidateList"/>
+
+== District 35 ==
+The 35th district is represented by Republican [[Sean D. Cleary]], who is running for re-election.<ref>https://www.kfyrtv.com/2025/11/04/nd-state-senator-sean-cleary-run-reelection/</ref>
+
+===Republican primary===
+====Nominee====
+*[[Sean D. Cleary]], incumbent senator<ref name="CandidateList"/>
+
+===Democratic–NPL primary===
+====Nominee====
+*Dale Pittman<ref name="CandidateList"/>
+
+== District 37 ==
+The 37th district is represented by Republican [[Dean Rummel]], who is running for re-election.
+
+===Republican primary===
+====Nominee====
+*[[Dean Rummel]], incumbent senator<ref name="CandidateList"/>
+
+== District 39 ==
+The 39th district is represented by Republican [[Greg Kessel]], who is running for re-election.
+
+===Republican primary===
+====Nominee====
+*[[Greg Kessel]], incumbent senator<ref name="CandidateList"/>
+
+== District 41 ==
+The 41st district is represented by Republican [[Kyle Davison]], who is running for re-election.<ref>https://www.inforum.com/news/fargo/davison-to-seek-reelection-in-district-41</ref>
+
+===Republican primary===
+====Nominee====
+*[[Kyle Davison]], incumbent senator<ref name="CandidateList"/>
+
+===Democratic–NPL primary===
+====Nominee====
+*Nyamal Dei<ref name="CandidateList"/>
+
+== District 43 ==
+The 43rd district is represented by Republican [[Jeff Barta]], who is running for re-election.
+
+===Republican primary===
+====Nominee====
+*[[Jeff Barta]], incumbent senator<ref name="CandidateList"/>
+
+===Democratic–NPL primary===
+====Nominee====
+*Mary K. Adams<ref name="CandidateList"/>
+
+== District 45 ==
+The 45th district is represented by Republican [[Ronald Sorvaag]], who is running for re-election.<ref>https://www.inforum.com/news/north-dakota/north-dakota-sen-ron-sorvaag-announces-bid-for-reelection</ref>
+
+===Republican primary===
+====Nominee====
+*[[Ronald Sorvaag]], incumbent senator<ref name="CandidateList"/>
+
+===Democratic–NPL primary===
+====Nominee====
+*Dan Mitchell<ref name="CandidateList"/>
+
+== District 47 ==
+The 47th district is represented by Republican [[Michael Dwyer (North Dakota politician)|Michael Dwyer]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+===Republican primary===
+====Nominee====
+*[[Michael Dwyer (North Dakota politician)|Michael Dwyer]], incumbent senator<ref name="CandidateList"/>
+
+===Democratic–NPL primary===
+====Nominee====
+*Bill Patrie<ref name="CandidateList"/>
+
+== References ==
+{{Reflist}}
+
+{{2026 United States elections}}
+
+[[Category:2026 North Dakota elections]]
+[[Category:2026 state legislature elections in the United States|North Dakota House]]
+[[Category:North Dakota Senate elections]]

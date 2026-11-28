@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Datasheet — 2026 Midterms{% endblock %}
+{% block extra_head %}
+  <!-- The navigation buttons (Year, Election Maps, Data Maps & Tools, Polls) are not offered on this page. -->
+  <style>.topbar .nav-dropdown, .topbar .national-office-toggle, .topbar .polls-nav-link, .topbar #nav-dropdown-polls { display: none !important; }</style>
+{% endblock %}
+{% block content %}
+  <div class="faq-page datasheet-page">
+    <div class="faq-page-nav">
+      <!-- Back to the FAQ page (this page is opened from it). -->
+      <a class="faq-back-btn" href="/faq" aria-label="Back to the FAQ" title="Back to the FAQ">&larr;</a>
+    </div>
+    <h1>Datasheet</h1>
+    {% if available %}
+    <p class="hint">All the election, polling, voter registration and demographic data in the system, as tables, with sources. Compiled {{ built_at }}.</p>
+    <p><a class="datasheet-download" href="/datasheet.pdf?download=1" download>Download the PDF ({{ size_mb }} MB)</a></p>
+    <object class="datasheet-viewer" data="/datasheet.pdf" type="application/pdf">
+      <p class="hint">Your browser can't show the PDF here. <a href="/datasheet.pdf?download=1" download>Download it</a> instead.</p>
+    </object>
+    {% else %}
+    <p class="hint">The datasheet is being compiled and will be available in a few minutes. Please check back shortly.</p>
+    {% endif %}
+  </div>
+{% endblock %}

@@ -1,0 +1,1258 @@
+<!-- title: 2026 Illinois Senate election -->
+{{Short description|none}}
+{{Distinguish|2026 United States Senate election in Illinois}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=March 2026}}
+{{Infobox election
+| election_name = {{nowrap|2026 Illinois Senate elections}}
+| country = Illinois
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Illinois Senate election
+| previous_year = 2024
+| next_election = 2028 Illinois Senate election
+| next_year = 2028
+| seats_for_election = 39 of 59 seats in the [[Illinois Senate]]
+| majority_seats = 30
+| election_date = {{Start date|2026|11|03}}
+| image1 = File:Don Harmon (cropped more).jpeg
+| image_size = x160px 
+| leader1 = {{nowrap|[[Don Harmon]]}}
+| party1 = Democratic Party (United States)
+| leaders_seat1 = 39th district
+| last_election1 = '''40'''
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = 3x4.svg
+| leader2 = [[John Curran (Illinois politician)|John Curran]]
+| party2 = Republican Party (United States)
+| leaders_seat2 = 41st district
+| last_election2 = 19
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = 2026 Illinois State Senate election.svg
+| map_caption = {{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring}}<br />{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}}<br />{{legend0|#D3D3D3|No election}}
+| title = [[President of the Illinois Senate|Senate President]]
+| posttitle = 
+| before_election = [[Don Harmon]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{ElectionsIL}}
+The '''2026 Illinois Senate election''' will be held on November 3, 2026, to elect members of the [[Illinois Senate]] from two-thirds of districts.<ref>{{Cite web |title=Illinois State Senate elections, 2026 |url=https://ballotpedia.org/Illinois_State_Senate_elections,_2026 |access-date=July 14, 2025 |website=Ballotpedia |language=en}}</ref>
+
+==Retirements==
+===Democratic===
+#District 9: [[Laura Fine]] is retiring to [[2026 United States House of Representatives elections in Illinois#District 9|run for the U.S. House of Representatives]] in [[Illinois's 9th congressional district]].<ref name="LauraFine" />
+#District 27: [[Mark L. Walker]] is retiring.<ref name="Walker27">{{cite news |last1=Keeshan |first1=Charles |title=State Sen. Mark Walker won’t seek reelection in 2026 |url=https://www.dailyherald.com/20250729/illinois-state-politics/state-sen-mark-walker-wont-seek-reelection-in-2026/ |access-date=August 1, 2025 |work=Daily Herald |date=July 29, 2025}}</ref>
+
+===Republican===
+#District 33: [[Don DeWitte]] is retiring.<ref name="DeWitte" />
+#District 59: [[Dale Fowler]] is retiring.<ref name="Fowler">{{cite news |last1=Heller |first1=Marsha |title=Ill. State Sen. Fowler will not seek reelection |url=https://www.kfvs12.com/2025/07/25/ill-state-sen-fowler-will-not-seek-reelection/ |access-date=July 25, 2025 |work=[[KFVS-TV]] |date=July 25, 2025 |language=en}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|}
+
+==Summary of results by district==
+Only districts holding an election in 2026 are listed below.
+*{{dagger}} denotes a retiring incumbent.
+<!--*''Italics'' denotes an open seat held by the incumbent party
+*'''Bold''' denotes a gain for a party.-->
+{| class="wikitable sortable"
+! District
+! Incumbent
+! colspan="2"| Party
+! Elected Senator
+! colspan="2"| Outcome
+|-
+| 2
+| {{sortname|Omar|Aquino}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 3
+| {{sortname|Mattie|Hunter}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 5
+| {{sortname|Lakesia|Collins}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 6
+| {{sortname|Sara|Feigenholtz}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 8
+| {{sortname|Ram|Villivalam}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 9
+| {{sortname|Laura|Fine}}{{dagger}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 11
+| {{sortname|Mike|Porfirio}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 12
+| {{sortname|Celina|Villanueva}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 14
+| {{sortname|Emil|Jones III}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 15
+| {{sort name|Napoleon|Harris}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 17
+| {{sortname|Elgie|Sims}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 18
+| {{sortname|Bill|Cunningham|William Cunningham (Illinois politician)}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 20
+| {{sortname|Graciela|Guzmán}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 21
+| {{sortname|Laura|Ellman}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 23
+| {{sortname|Suzy|Glowiak}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 24
+| {{sortname|Seth|Lewis}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 26
+| {{sortname|Darby|Hills}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 27
+| {{sortname|Mark L.|Walker}}{{dagger}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 29
+| {{sortname|Julie|Morrison}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 30
+| {{sortname|Adriane|Johnson}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 32
+| {{sortname|Craig|Wilcox}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 33
+| {{sortname|Don|DeWitte}}{{dagger}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 35
+| {{sortname|Dave|Syverson}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 36
+| {{sortname|Michael|Halpin}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 38
+| {{sortname|Sue|Rezin}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 39
+| {{sortname|Don|Harmon}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 41
+| {{sortname|John|Curran|John Curran (Illinois politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 42
+| {{sortname|Linda|Holmes}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 44
+| {{sortname|Sally|Turner}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 45
+| {{sortname|Andrew|Chesney}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 47
+| {{sortname|Neil|Anderson|Neil Anderson (Illinois politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 48
+| {{sortname|Doris|Turner|Doris Turner (politician)}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Dem]]
+| 
+| |
+| 
+|-
+| 50
+| {{sortname|Jil|Tracy}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 51
+| {{sortname|Chapin|Rose}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 53
+| {{sortname|Chris|Balkema}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 54
+| {{sortname|Steve|McClure|Steve McClure (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 56
+| {{sortname|Erica|Harriss}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+| 57
+| {{sortname|Christopher|Belt}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Illinois Democratic Party|Rep]]
+| 
+| |
+| 
+|-
+| 59
+| {{sortname|Dale|Fowler}}{{dagger}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Illinois Republican Party|Rep]]
+| 
+| |
+| 
+|-
+|}
+
+===Detailed results by district===
+List of general election candidates are sourced from the [[Illinois State Board of Elections]].<ref>{{cite web |title=Candidate List  GENERAL ELECTION - 11/3/2026 |url=https://elections.il.gov/ElectionOperations/CandidateList.aspx?ElectionID=sejIrI%2bQmww%3d&Status=P2wRQXkiFoo%3d&BallotGroup=kfqozmMO1fA%3d&QueryType=xF443FTCAJbIL3atac%2fUjEg7Y4yklgT1 |website=Illinois State Board of Elections |access-date=14 May 2026}}</ref>
+{{Table alignment}}
+{| class="wikitable sortable defaultcenter"
+! rowspan="3" | District
+! colspan=3 | [[Democratic Party of Illinois|Democrats]]
+! colspan=3 | [[Republican Party of Illinois|Republicans]]
+! colspan=3 | Third parties and independents <!-- Remove this column and the associated cells below if no third-party, write-in, or independent candidates file by the deadline. -->
+! colspan=3 | Total
+|-
+! colspan=3 style="background-color:{{party color|Democratic Party (US)}}" |
+! colspan=3 style="background-color:{{party color|Republican Party (US)}}" |
+! colspan=3 style="background-color:#ffffff" |
+! colspan=3 style="background-color:#000000" |
+|-
+! Candidate
+! Votes
+! %
+! Candidate
+! Votes
+! %
+! Candidate
+! Votes
+! %
+! Votes
+! {{abbr|Plr.|Plurality}}
+! {{abbr|Mrg.|Margin}}
+|-
+| [[#District 2|2nd]] || [[Omar Aquino]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 3|3rd]] || [[Mattie Hunter]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 5|5th]] || [[Lakesia Collins]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 6|6th]] || [[Sara Feigenholtz]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 8|8th]] || [[Ram Villivalam]] (incumbent) || colspan=2 | ''TBD'' || Vince Romano || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 9|9th]] || Patrick Hanley || colspan=2 | ''TBD'' || Tom Lally || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 11|11th]] || [[Mike Porfirio]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 12|12th]] || [[Celina Villanueva]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 14|14th]] || [[Emil Jones III]] (incumbent) || colspan=2 | ''TBD'' || Brian Skala || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 15|15th]] || [[Napoleon Harris]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 17|17th]] || [[Elgie Sims]] (incumbent) || colspan=2 | ''TBD'' || Frederick L. Walls || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 18|18th]] || Frances Ann Hurley || colspan=2 | ''TBD'' || Christine McGovern || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 20|20th]] || [[Graciela Guzmán]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 21|21st]] || [[Laura Ellman]] (incumbent) || colspan=2 | ''TBD'' || Julie Berkowicz || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 23|23rd]] || [[Suzy Glowiak Hilton]] (incumbent) || colspan=2 | ''TBD'' || Linda Z. Polacek || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 24|24th]] || Benjamin "Ben" McAdams || colspan=2 | ''TBD'' || [[Seth Lewis]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 26|26th]] || [[Nabeela Syed]] || colspan=2 | ''TBD'' || [[Darby Hills]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 27|27th]] || Carina Santa Maria || colspan=2 | ''TBD'' || David Mathis || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 29|29th]] || [[Julie A. Morrison]] (incumbent) || colspan=2 | ''TBD'' || Kate McGrath || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 30|30th]] || [[Adriane Johnson]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 32|32nd]] || Karen Battaglia || colspan=2 | ''TBD'' || [[Craig Wilcox]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 33|33rd]] || Michele Clark || colspan=2 | ''TBD'' || Danielle Penman || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 35|35th]] || Sarah B. Mertens || colspan=2 | ''TBD'' || [[Dave Syverson]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 36|36th]] || [[Michael Halpin]] (incumbent) || colspan=2 | ''TBD'' || Brad Beekman || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 38|38th]] || Ernie R. Marcelain || colspan=2 | ''TBD'' || Sue Rezin || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 39|39th]] || [[Don Harmon]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 41|41st]] || — || colspan=2 | ''TBD'' || [[John Curran (Illinois politician)|John Curran]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 42|42nd]] || [[Linda Holmes]] (incumbent) || colspan=2 | ''TBD'' || Edgardo "Eddie" Perez || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 44|44th]] || — || colspan=2 | ''TBD'' || [[Sally Turner]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 45|45th]] || Joseph H. "Joe" Berning || colspan=2 | ''TBD'' || [[Andrew Chesney]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 47|47th]] || — || colspan=2 | ''TBD'' || [[Neil Anderson (Illinois politician)|Neil Anderson]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 48|48th]] || [[Doris Turner (politician)|Doris Turner]] (incumbent) || colspan=2 | ''TBD'' || Frank Lesko || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 50|50th]] || — || colspan=2 | ''TBD'' || [[Jil Tracy]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 51|51st]] || — || colspan=2 | ''TBD'' || [[Chapin Rose]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 53|53rd]] || — || colspan=2 | ''TBD'' || [[Chris Balkema]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 54|54th]] || — || colspan=2 | ''TBD'' || [[Steve McClure (politician)|Steve McClure]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 56|56th]] || Marsia Geldert-Murphey || colspan=2 | ''TBD'' || [[Erica Harriss]] (incumbent) || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 57|57th]] || [[Christopher Belt]] (incumbent) || colspan=2 | ''TBD'' || Daniel Rhyne || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+| [[#District 59|59th]] || Tamiko "T.C." Mueller || colspan=2 | ''TBD'' || Paul Jacobs || colspan=2 | ''TBD'' || — || colspan=2 | ''TBD'' || colspan=3 | ''TBD''
+|-
+|}
+
+==Primary election results==
+Primary election results were sourced from the [[Illinois State Board of Elections]].<ref>https://elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=XmLrbPr2rU0jTLF%2f7%2fJHNA%3d%3d</ref>
+
+===Democratic primaries===
+====Contested primaries====
+{{Table alignment}}
+{| class="wikitable sortable defaultcenter"
+! rowspan="3" | District
+! colspan=3 | Nominees
+! colspan=6 | Runners-up
+! colspan=3 | Total
+|-
+! colspan=3 style="background-color:{{party color|Democratic Party (US)}}" |
+! colspan=6 style="background-color:#51C2C2" |
+! colspan=3 style="background-color:#000000" |
+|-
+! Candidate
+! Votes
+! %
+! Candidate
+! Votes
+! %
+! Candidate
+! Votes
+! %
+! Votes
+! {{abbr|Maj.|Majority}}
+! {{abbr|Mrg.|Margin}}
+|-
+| [[#District 6|6th]] || '''[[Sara Feigenholtz]] (incumbent)''' || '''23,197''' || '''55.11%''' || Nick Uniejewski || 18,898 || 44.89% || — || — || — ||  42,095 || +4,299 || +10.21%
+|-
+| [[#District 9|9th]] || '''Patrick Hanley''' || '''22,498''' || '''51.69%''' || Rachel Ruttenberg || 21,029 || 48.31% || — || — || — || 43,527 || +1,469 || +3.37%
+|-
+| [[#District 14|14th]] || '''[[Emil Jones III]] (incumbent)''' || '''16,667''' || '''60.62%''' || Ahmed Karrar || 6,248 || 22.73% || Kenny Williams || 4,578 || 16.65% || 27,493 || +10,419 || +37.90%
+|-
+| [[#District 56|56th]] || '''Marsia Geldert-Murphey''' || '''8,002''' || '''53.47%''' || Kevin Hall || 6,964 || 46.53% || — || — || — || 14,966 || +1,038 || +6.94%
+|-
+|}
+
+====Nominated without opposition====
+The following candidates did not see any competition in the Democratic primary election:
+{{div col|colwidth=20em}}
+*District 2: incumbent [[Omar Aquino]] received 20,103 votes.
+*District 3: incumbent [[Mattie Hunter]] received 21,505 votes.
+*District 5: incumbent [[Lakesia Collins]] received 22,253 votes.
+*District 8: incumbent [[Ram Villivalam]] received 24,904 votes.
+*District 11: incumbent [[Mike Porfirio]] received 17,370 votes.
+*District 12: incumbent [[Celina Villanueva]] received 12,509 votes.
+*District 15: incumbent [[Napoleon Harris]] received 26,414 votes.
+*District 17: incumbent [[Elgie Sims]] received 28,992 votes.
+*District 18: Frances Ann Hurley received 27,235 votes.
+*District 20: incumbent [[Graciela Guzmán]] received 27,381 votes.
+*District 21: incumbent [[Laura Ellman]] received 27,476 votes.
+*District 23: incumbent [[Suzy Glowiak Hilton]] received 20,349 votes.
+*District 24: Benjamin "Ben" McAdams received 21,988 votes.
+*District 26: Nabeela Syed received 22,732 votes.
+*District 27: Carina Santa Maria received 21,284 votes.
+*District 29: incumbent [[Julie A. Morrison]] received 26,135 votes.
+*District 30: incumbent [[Adriane Johnson]] received 14,777 votes.
+*District 32: Karen Battaglia received 15,602 votes.
+*District 33: Michele Clark received 20,399 votes.
+*District 35: Sarah B. Mertens received 15,457 votes.
+*District 36: incumbent [[Michael W. Halpin]] received 14,532 votes.
+*District 38: Ernie R. Marcelain received 13,574 votes.
+*District 39: incumbent [[Don Harmon]] received 27,053 votes.
+*District 42: incumbent [[Linda Holmes]] received 20,756 votes.
+*District 45: Joseph H. "Joe" Berning received 11,170 votes.
+*District 48: incumbent [[Doris Turner (politician)|Doris Turner]] received 15,137 votes.
+*District 57: incumbent [[Christopher Belt]] received 15,375 votes.
+*District 59: Tamiko "T.C." Mueller received 8,988 votes.
+{{div col end}}
+
+===Republican primaries===
+====Contested primaries====
+{{Table alignment}}
+{| class="wikitable sortable defaultcenter"
+! rowspan="3" | District
+! colspan=3 | Nominees
+! colspan=3 | Runners-up
+! colspan=3 | Total
+|-
+! colspan=3 style="background-color:{{party color|Republican Party (US)}}" |
+! colspan=3 style="background-color:#FF9955" |
+! colspan=3 style="background-color:#000000" |
+|-
+! Candidate
+! Votes
+! %
+! Candidate
+! Votes
+! %
+! Votes
+! {{abbr|Maj.|Majority}}
+! {{abbr|Mrg.|Margin}}
+|-
+| [[#District 33|33rd]] || '''Danielle Penman''' || '''7,160''' || '''59.12%''' || Jessica Breugelmans || 4,950 || 40.88% || 12,110 || +2,210 || +18.25%
+|-
+| [[#District 36|36th]] || '''Brad Beekman''' || '''5,421''' || '''53.25%''' || Patrick Harlan || 4,759 || 46.75% || 10,180 || +662 || +6.50%
+|-
+| [[#District 45|45th]] || '''[[Andrew Chesney]] (incumbent)''' || '''17,869''' || '''98.98%''' || Joshua T. Atkinson ([[write-in]]) || 185 || 1.02% || 18,054 || +17,684 || +97.95%
+|-
+| [[#District 48|48th]] || '''Frank Lesko''' || '''13259''' || '''99.52%''' || Shane Bouvet (write-in) || 64 || 0.48% || 13,323 || +13,195 || +99.04%
+|-
+| [[#District 59|59th]] || '''[[Paul Jacobs (politician)|Paul Jacobs]]''' || '''18008''' || '''72.95%''' || Stephen Vercellino || 6,679 || 27.05% || 24,687 || +11,329 || +45.89%
+|-
+|}
+
+====Nominated without opposition====
+The following candidates did not see any competition in the Republican primary election:
+{{div col|colwidth=20em}}
+*District 6: Frank Rowder received 3 [[write-in]] votes.
+*District 8: Vince Romano received 3,233 votes.
+*District 9: Tom Lally received 3,766 votes.
+*District 14: Brian Skala received 4,022 votes.
+*District 15: Kenneth (Ken) Henderson received [[write-in]] 145 votes.
+*District 17: Frederick L. Walls received 2,468 votes.
+*District 18: Christine Mcgovern received 6,604 votes.
+*District 21: Julie Berkowicz received 10,628 votes.
+*District 23: Linda Z. Polacek received 8,589 votes.
+*District 24: incumbent [[Seth Lewis]] received 12,797 votes.
+*District 26: incumbent [[Darby Hills]] received 10,055 votes.
+*District 27: David Mathis received 6,726 votes.
+*District 29: Kate Mcgrath received 5,468 votes.
+*District 32: incumbent [[Craig Wilcox]] received 9,831 votes.
+*District 35: incumbent [[Dave Syverson]] received 12,338 votes.
+*District 38: incumbent [[Sue Rezin]] received 12,113 votes.
+*District 41: incumbent [[John Curran (Illinois politician)|John Curran]] received 11,449 votes.
+*District 42: Edgardo "Eddie" Perez received 7,027 votes.
+*District 44: incumbent [[Sally Turner]] received 20,133 votes.
+*District 47: incumbent [[Neil Anderson (Illinois politician)|Neil Anderson]] received 18,632 votes.
+*District 50: incumbent [[Jil Tracy]] received 22,842 votes.
+*District 51: incumbent [[Chapin Rose]] received 24,679 votes.
+*District 53: incumbent [[Chris Balkema]] received 17,694 votes.
+*District 54: incumbent [[Steve McClure (politician)|Steve Mcclure]] received 24935 votes.
+*District 56: incumbent [[Erica Harriss]] received 9,237 votes.
+*District 57: Daniel Rhyne received 6,926 votes.
+{{div col end}}
+
+== List of districts ==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 2|District 2]] • [[#District 3|District 3]] • [[#District 5|District 5]] • [[#District 6|District 6]] • [[#District 8|District 8]] • [[#District 9|District 9]] • [[#District 11|District 11]] • [[#District 12|District 12]] • [[#District 14|District 14]] • [[#District 15|District 15]] • [[#District 17|District 17]] • [[#District 18|District 18]] • [[#District 20|District 20]] • [[#District 21|District 21]] • [[#District 23|District 23]] • [[#District 24|District 24]] • [[#District 26|District 26]] • [[#District 27|District 27]] • [[#District 29|District 29]] • [[#District 30|District 30]] • [[#District 32|District 32]] • [[#District 33|District 33]] • [[#District 35|District 35]] • [[#District 36|District 36]] • [[#District 38|District 38]] • [[#District 39|District 39]] • [[#District 41|District 41]] • [[#District 42|District 42]] • [[#District 44|District 44]] • [[#District 45|District 45]] • [[#District 47|District 47]] • [[#District 48|District 48]] • [[#District 50|District 50]] • [[#District 51|District 51]] • [[#District 53|District 53]] • [[#District 54|District 54]] • [[#District 56|District 56]] • [[#District 57|District 57]] • [[#District 59|District 59]] __NOTOC__
+|}
+
+==District 2==
+The 2nd district encompasses the [[Chicago]] neighborhoods of [[Ukrainian Village, Chicago|Ukrainian Village]], [[Humboldt Park, Chicago|Humboldt Park]], and [[Belmont Cragin, Chicago|Belmont Cragin]].<ref name="DRA">{{cite web |title=IL 2022 State Senate |url=https://davesredistricting.org/maps#viewmap::8cd5c7ba-6e69-42a7-89e1-3806a2a05e64 |publisher=Daves Redistricting |access-date=July 14, 2025 |language=en}}</ref> The incumbent is Democrat [[Omar Aquino]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022">{{cite web |title=2022 Election Results |url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=MVJQPFIDZQo%3d&OfficeType=XmLrbPr2rU0jTLF%2f7%2fJHNA%3d%3d |website=www.elections.il.gov |publisher=Illinois State Board of Elections |access-date=July 14, 2025}}</ref> He is running unopposed in the primary and general election.
+
+===Primary results===
+{{Election box begin no change|title=Democratic primary results<ref name=ILSBEPrimary>{{Cite web |url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=XmLrbPr2rU0jTLF%2f7%2fJHNA%3d%3d |title=Election Results 2026 GENERAL PRIMARY |access-date=May 1, 2026 |website=[[Illinois State Board of Elections]]}}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Illinois|candidate=[[Omar Aquino]] ([[incumbent]])|votes=20,103|percentage=100.0}}
+{{Election box total no change|votes=20,103|percentage=100.0}}
+{{Election box end}}
+
+===General election results===
+{{Election box begin no change| title=2026 Illinois Senate election, 2nd District
+}}
+{{Election box candidate with party link no change
+ | party      = Democratic Party (US)
+ | candidate  =  [[Omar Aquino]] (Incumbent)
+ | votes      = 
+ | percentage = 
+}}<!--
+{{Election box hold with party link without swing
+ | winner     = Democratic Party (US)
+}}-->
+{{Election box end}}
+
+==District 3==
+The 3rd district encompasses the [[Chicago]] neighborhoods of [[Woodlawn, Chicago|Woodlawn]], [[West Englewood, Chicago|West Englewood]], and [[Printer's Row, Chicago|Printer's Row]].<ref name="DRA"/> The incumbent is Democrat [[Mattie Hunter]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022" /> She is running unopposed in the primary and general elections.
+
+===Primary results===
+{{Election box begin no change|title=Democratic primary results<ref name=ILSBEPrimary/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Illinois|candidate=[[Mattie Hunter]] ([[incumbent]])|votes=21,505|percentage=100.0}}
+{{Election box total no change|votes=21,505|percentage=100.0}}
+{{Election box end}}
+
+===General election results===
+{{Election box begin no change| title=2026 Illinois Senate election, 3rd District
+}}
+{{Election box candidate with party link no change
+ | party      = Democratic Party (US)
+ | candidate  =  [[Mattie Hunter]] (Incumbent)
+ | votes      = 
+ | percentage = 
+}}<!--
+{{Election box hold with party link without swing
+ | winner     = Democratic Party (US)
+}}-->
+{{Election box end}}
+
+==District 5==
+The 5th district encompasses the [[Chicago]] neighborhoods of [[West Garfield Park, Chicago|West Garfield Park]], [[Little Italy, Chicago|Little Italy]], and [[Pulaski Park, Chicago|Pulaski Park]].<ref name="DRA"/> The incumbent is Democrat [[Lakesia Collins]], who was re-elected in 2024 with 100% of the vote.<ref name="IL2022" /> She is running unopposed in the primary and general elections.
+
+===Primary results===
+{{Election box begin no change|title=Democratic primary results<ref name=ILSBEPrimary/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Illinois|candidate=[[Lakesia Collins]] ([[incumbent]])|votes=22,253|percentage=100.0}}
+{{Election box total no change|votes=22,253|percentage=100.0}}
+{{Election box end}}
+
+===General election results===
+{{Election box begin no change| title=2026 Illinois Senate election, 3rd District
+}}
+{{Election box candidate with party link no change
+ | party      = Democratic Party (US)
+ | candidate  =  [[Lakesia Collins]] (Incumbent)
+ | votes      = 
+ | percentage = 
+}}<!--
+{{Election box hold with party link without swing
+ | winner     = Democratic Party (US)
+}}-->
+{{Election box end}}
+
+==District 6==
+The 6th district includes the lakefront neighborhoods of [[Lake View, Chicago|Lake View]], [[Lincoln Park (community area), Chicago|Lincoln Park]], [[Buena Park, Chicago|Buena Park]] and the [[Near North Side, Chicago|Near North Side]] in the city of [[Chicago]].<ref name="DRA"/> The incumbent is Democrat [[Sara Feigenholtz]], who was re-elected in 2022 unopposed.<ref name="IL2022" /> She defeated policy analyst and community organizer Nick Uniejewski in the primary and will face Republican Frank Rowder in the general election.
+
+===Primary results===
+{{Election box begin no change|title=Democratic primary results<ref name=ILSBEPrimary/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Illinois|candidate=[[Sara Feigenholtz]] ([[incumbent]])|votes=23,197|percentage=55.11}}
+{{Election box candidate with party link no change|party=Democratic Party of Illinois|candidate=Nick Uniejewski|votes=18,898|percentage=44.89}}
+{{Election box total no change|votes={{sum|23197|18898}}|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=Republican primary results<ref name=ILSBEPrimary/>}}
+{{Election box winning candidate with party link no change|party=Illinois Republican Party|candidate=Frank Rowder|votes=3|percentage=100.0}}
+{{Election box total no change|votes=3|percentage=100.0}}
+{{Election box end}}
+
+===General election results===
+{{Election box begin no change| title=2026 Illinois Senate election, 6th District
+}}
+{{Election box candidate with party link no change
+ | party      = Democratic Party (US)
+ | candidate  =  [[Sara Feigenholtz]] (Incumbent)
+ | votes      = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party      = Republican Party (US)
+ | candidate  =  Frank Rowder
+ | votes      = 
+ | percentage = 
+}}<!--
+{{Election box hold with party link without swing
+ | winner     = Democratic Party (US)
+}}-->
+{{Election box end}}
+
+==District 8==
+The 8th district includes the suburban towns of [[Niles, Illinois|Niles]] and [[Lincolnwood, Illinois|Lincolnwood]].<ref name="DRA"/> The incumbent is Democrat [[Ram Villivalam]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022" /> He was unopposed in the primary and will face Republican Vince Romano in the general election.
+
+===Primary results===
+{{Election box begin no change|title=Democratic primary results<ref name=ILSBEPrimary/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Illinois|candidate=[[Ram Villivalam]] ([[incumbent]])|votes=24,904|percentage=100.0}}
+{{Election box total no change|votes=24,904|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=Republican primary results<ref name=ILSBEPrimary/>}}
+{{Election box winning candidate with party link no change|party=Illinois Republican Party|candidate=Vince Romano|votes=3,233|percentage=100.0}}
+{{Election box total no change|votes=3,233|percentage=100.0}}
+{{Election box end}}
+
+===General election results===
+{{Election box begin no change| title=2026 Illinois Senate election, 8th District
+}}
+{{Election box candidate with party link no change
+ | party      = Democratic Party (US)
+ | candidate  =  [[Ram Villivalam]] (Incumbent)
+ | votes      = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party      = Republican Party (US)
+ | candidate  =  Vince Romano
+ | votes      = 
+ | percentage = 
+}}<!--
+{{Election box hold with party link without swing
+ | winner     = Democratic Party (US)
+}}-->
+{{Election box end}}
+
+==District 9==
+The 9th district includes the suburban towns of [[Glenview, Illinois|Glenview]], [[Evanston, Illinois|Evanston]], and [[Winnetka, Illinois|Winnetka]].<ref name="DRA" /> The incumbent is Democrat [[Laura Fine]], who was re-elected in 2022 with 71.8% of the vote.<ref name="IL2022" /> In May 2025, Fine announced that she would run for the [[U.S. House of Representatives]] in [[Illinois's 9th congressional district]].<ref name="LauraFine">{{cite news |last1=Eadie |first1=Matthew |title=Laura Fine launches bid for Congress |url=https://evanstonnow.com/laura-fine-launches-bid-for-congress/ |access-date=May 6, 2025 |work=Evanston Now |date=May 6, 2025}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*Patrick Hanley, president of the [[New Trier Township, Illinois|New Trier]] Democrats<ref name="Hanley">{{cite news |last1=Coughlin |first1=Joe |title=New Trier Dems' Hanley announces bid for state senate — with Schakowsky endorsement in tow |url=https://www.therecordnorthshore.org/2025/05/09/schakowsky-endorsement-in-tow-new-trier-dems-hanley-announces-bid-for-state-senate/ |access-date=July 14, 2025 |work=The Record |date=May 9, 2025}}</ref>
+*Rachel Ruttenberg, deputy committeeperson of the [[Evanston, Illinois|Evanston]] Democratic Party<ref name="Ruttenberg">{{cite news |last1=Harrison |first1=Alex |title=Local Dem leaders running for state senator open midterm downballot contests |url=https://evanstonroundtable.com/2025/05/08/local-dem-leaders-running-for-state-senator-open-midterm-downballot-contests/ |access-date=July 14, 2025 |work=Evanston RoundTable |date=May 9, 2025}}</ref>
+
+=====Declined=====
+*[[Laura Fine]], incumbent state senator ''([[2026 United States House of Representatives elections in Illinois#District 9|running for IL-09]])''<ref name="LauraFine" />
+
+====Endorsements====
+{{endorsements box
+|title=Patrick Hanley
+|width=50em
+|list=
+;U.S. representatives
+*[[Jan Schakowsky]], U.S. representative from {{ushr|IL|9}} (1999–present)<ref name="Hanley" />
+;Organizations
+*Abundant Housing Illinois<ref name="Abundant Housing">{{cite web |title=Endorsements|url=https://abundanthousingillinois.org/endorsements/|website=Abundant Housing Illinois|access-date=February 14, 2026}}</ref>
+*Better Streets Chicago Action Fund<ref name="Better Streets">{{cite web |title=2026 Midterms Endorsements |url=https://www.bscactionfund.org/2026-midterms/endorsements |website=Better Streets Chicago Action Fund |access-date=13 February 2026}}</ref>
+*[[Run for Something]]<ref>https://directory.runforsomething.net/candidate/758432c7926a98709dc5288c247e81c9/hanley-patrick/</ref>
+}}
+{{endorsements box
+|title=Rachel Ruttenberg
+|width=50em
+|list=
+;State legislators
+*[[Robyn Gabel]], majority leader of the [[Illinois House of Representatives]] (2023–present) from the 18th district (2010–present)<ref name="Ruttenberg" />
+*[[Jennifer Gong-Gershowitz]], state representative from the 17th district (2019–present)<ref name="Ruttenberg" />
+*[[Tracy Katz Muhl]], state representative from the 57th district (2024–present)<ref name="Hanley" />
+}}
+
+==District 11==
+The 11th district includes all or parts of [[Bedford Park, Illinois|Bedford Park]], [[Berwyn, Illinois|Berwyn]], [[Bridgeview, Illinois|Bridgeview]], [[Brookfield, Illinois|Brookfield]], [[Burbank, Illinois|Burbank]], [[Cicero, Illinois|Cicero]], [[Countryside, Illinois|Countryside]], [[Hodgkins, Illinois|Hodgkins]], [[Justice, Illinois|Justice]], [[La Grange, Illinois|La Grange]], [[La Grange Park, Illinois|La Grange Park]], [[North Riverside, Illinois|North Riverside]], [[Riverside, Illinois|Riverside]], [[Summit, Illinois|Summit]] and the Chicago neighborhoods of [[Ashburn, Chicago|Ashburn]], [[Clearing, Chicago|Clearing]], [[Garfield Ridge, Chicago|Garfield Ridge]], [[West Elsdon, Chicago|West Elsdon]], and [[West Lawn, Chicago|West Lawn]].<ref name="DRA" /> The incumbent is Democrat [[Mike Porfirio]], who was elected in 2022 with 66.2% of the vote.<ref name="IL2022"/> He is running unopposed in the primary and general election.
+
+===Primary results===
+{{Election box begin no change|title=Democratic primary results<ref name=ILSBEPrimary>{{Cite web |url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=XmLrbPr2rU0jTLF%2f7%2fJHNA%3d%3d |title=Election Results 2026 GENERAL PRIMARY |access-date=May 1, 2026 |website=[[Illinois State Board of Elections]]}}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Illinois|candidate=[[Mike Porfirio]] ([[incumbent]])|votes=17,370|percentage=100.0}}
+{{Election box total no change|votes=17,370|percentage=100.0}}
+{{Election box end}}
+
+===General election results===
+{{Election box begin no change| title=2026 Illinois Senate election, 2nd District
+}}
+{{Election box candidate with party link no change
+ | party      = Democratic Party (US)
+ | candidate  =  [[Mike Porfirio]] (Incumbent)
+ | votes      = 
+ | percentage = 
+}}<!--
+{{Election box hold with party link without swing
+ | winner     = Democratic Party (US)
+}}-->
+{{Election box end}}
+
+==District 12==
+The 12th district includes the neighborhoods of [[South Lawndale, Chicago|South Lawndale]], [[Brighton Park, Chicago|Brighton Park]], and [[Chinatown, Chicago|Chinatown]].<ref name="DRA" /> The incumbent is Democrat [[Celina Villanueva]], who was elected in 2022 with 100% of the vote.<ref name="IL2022"/>
+
+===Democratic primary===
+====Candidates====
+=====Potential=====
+*[[Celina Villanueva]], incumbent state senator
+
+==District 14==
+The 14th district stretches from the neighborhood of [[Princeton Park]] in [[Chicago]] to the suburban communities of [[Blue Island, Illinois|Blue Island]], [[Tinley Park, Illinois|Tinley Park]], and [[Orland Park, Illinois|Orland Park]].<ref name="DRA" /> The incumbent is Democrat [[Emil Jones III]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022" />
+
+===Democratic primary===
+====Candidates====
+=====Potential=====
+*[[Emil Jones III]], incumbent state senator
+
+==District 15==
+The 15th district stretches from the town of [[Kankakee, Illinois|Kankakee]] to the suburban communities of [[Dolton, Illinois|Dolton]], [[Harvey, Illinois|Harvey]], [[Oak Forest, Illinois|Oak Forest]], and [[Flossmoor, Illinois|Flossmoor]].<ref name="DRA" /> The incumbent is Democrat [[Napoleon Harris]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022" />
+
+===Democratic primary===
+====Candidates====
+=====Potential=====
+*[[Napoleon Harris]], incumbent state senator
+
+==District 17==
+The 17th district stretches from the town of [[Aroma Park, Illinois]] to the suburban communities of [[South Chicago, Chicago|South Chicago]], [[Hammond, Illinois|Hammond]], and [[Lansing, Illinois|Lansing]].<ref name="DRA" /> The incumbent is Democrat [[Elgie Sims]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022" />
+
+===Democratic primary===
+====Candidates====
+=====Potential=====
+*[[Elgie Sims]], incumbent state senator
+
+==District 18==
+The 18th district includes the suburban communities of [[Orland Park, Illinois|Orland Park]], [[Oak Lawn, Illinois|Oak Lawn]], and [[Evergreen Park, Illinois|Evergreen Park]].<ref name="DRA" /> The incumbent is Democrat [[William Cunningham (Illinois politician)|Bill Cunningham]], who was re-elected in 2022 with 59.4% of the vote.<ref name="IL2022" />
+
+===Democratic primary===
+====Candidates====
+=====Potential=====
+*[[William Cunningham (Illinois politician)|Bill Cunningham]], incumbent state senator
+
+==District 20==
+The 20th district includes the neighborhoods of [[Logan Square, Chicago|Logan Square]], [[Hermosa, Chicago|Hermosa]], and [[Albany Park, Chicago|Albany Park]] in the city of Chicago.<ref name="DRA" /> The incumbent is Democrat [[Graciela Guzmán]], who was elected in 2024 with 81.2% of the vote.<ref name="IL2024" />
+
+===Democratic primary===
+====Candidates====
+=====Potential=====
+*[[Graciela Guzmán]], incumbent state senator
+
+==District 21==
+The 21st district includes the cities of [[Lombard, Illinois|Lombard]], [[Glen Ellyn, Illinois|Glen Ellyn]], and [[Naperville, Illinois|Naperville]].<ref name="DRA" /> The incumbent is Democrat [[Laura Ellman]], who was re-elected in 2022 with 58.8% of the vote.<ref name="IL2022" />
+
+===Democratic primary===
+====Candidates====
+=====Potential=====
+*[[Laura Ellman]], incumbent state senator
+
+==District 23==
+The 23rd district includes the communities of [[Glendale Heights, Illinois|Glendale Heights]], [[Glen Ellyn, Illinois|Glen Ellyn]], [[Villa Park, Illinois|Villa Park]], and [[Westmont, Illinois|Westmont]].<ref name="DRA" /> The incumbent is Democrat [[Suzy Glowiak]], who was re-elected in 2022 with 54.6% of the vote.<ref name="IL2022" />
+
+===Democratic primary===
+====Candidates====
+=====Potential=====
+*[[Suzy Glowiak]], incumbent state senator
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*Linda Polacek, York Center Park District commissioner<ref name="WhosRunningLine">{{cite news |title=Who’s running (so far) for Illinois’ open Congressional seats in 2026 |url=https://www.thedailyline.com/whos-running-illinois-open-congressional-seats-2026 |access-date=July 31, 2025 |work=The Daily Line |date=July 31, 2025}}</ref>
+
+==District 24==
+The 24th district includes the communities of [[Warrenville, Illinois|Warrenville]], [[Wheaton, Illinois|Wheaton]], [[Carol Stream, Illinois|Carol Stream]], and [[Wood Dale, Illinois|Wood Dale]].<ref name="DRA" /> The incumbent is Republican [[Seth Lewis]], who was elected in 2022 with 51.9% of the vote.<ref name="IL2022" />
+
+===Republican primary===
+====Candidates====
+*[[Seth Lewis]], incumbent state senator<ref>{{Cite web |title=Your guide to the March 2026 primary in DuPage County |url=https://www.shawlocal.com/my-suburban-life/2026/02/03/your-guide-to-the-march-2026-primary-in-dupage-county/ |access-date=March 20, 2026 |website=Shaw Local |language=en}}</ref>
+
+===Democratic primary===
+====Candidates====
+*Benjamin McAdams, community organizer<ref>{{Cite web |title=Your guide to the March 2026 primary in DuPage County |url=https://www.shawlocal.com/my-suburban-life/2026/02/03/your-guide-to-the-march-2026-primary-in-dupage-county/
+ |access-date=March 20, 2026 |website=Shaw Local |language=en}}</ref>
+
+==District 26==
+The 26th district includes the communities of [[Wauconda, Illinois|Wauconda]], [[Palatine, Illinois|Palatine]], and [[Algonquin, Illinois|Algonquin]].<ref name="DRA" /> The incumbent is Republican [[Darby Hills]], who was appointed to the seat in February 2025, following the resignation of then-state senator [[Dan McConchie]].<ref>{{cite news |last1=Sadin |first1=Steve |title=New state Sen. Darby Hills introduces first bill; 'I'm going to … focus on what matters' |url=https://www.chicagotribune.com/2025/04/18/state-senator-darby-hills/ |access-date=July 14, 2025 |work=[[Chicago Tribune]] |date=April 18, 2025}}</ref> McConchie was re-elected with 50.2% of the vote in 2022.<ref name="IL2022" />
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*[[Darby Hills]], incumbent state senator<ref>{{cite news |last1=Kapos |first1=Shia |title=Texas hold'em in Illinois |url=https://www.politico.com/newsletters/illinois-playbook/2025/08/05/texas-holdem-in-illinois-00493561 |access-date=August 5, 2025 |work=[[Politico]] |date=August 5, 2025 |language=en}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*[[Nabeela Syed]], state representative from the 51st district (2023–present)<ref>{{cite news |last1=Kapos |first1=Shia |title=Danny Davis is making news |url=https://www.politico.com/newsletters/illinois-playbook/2025/07/31/danny-davis-is-making-news-00486394 |access-date=July 31, 2025 |work=Politico |date=July 31, 2025 |language=en}}</ref>
+
+====Endorsements====
+{{endorsements box
+|title=Nabeela Syed
+|width=50em
+|list=
+;Organizations
+*[[Leaders We Deserve]]<ref>https://leaderswedeserve.com/candidate/nabeela-syed/</ref>
+*[[Run for Something]]<ref>https://directory.runforsomething.net/candidate/5061885f0620d230a3413fbd7e98df5f/syed-nabeela/</ref>
+}}
+
+==District 27==
+The 27th district encompasses the communities of [[Arlington Heights, Illinois]] and [[Mount Prospect, Illinois|Mount Prospect]].<ref name="DRA" /> The incumbent is Democrat [[Mark L. Walker]], who was elected in 2024 with 57.6% of the vote.<ref name="IL2024" />
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*Carina Santa Maria, [[Arlington Heights, Illinois|Arlington Heights]] trustee<ref>{{cite news |last1=Placek |first1=Christopher |title=Arlington Heights trustee launches bid for state Senate seat |url=https://www.dailyherald.com/20250804/illinois-state-politics/arlington-heights-trustee-launches-bid-for-state-senate-seat/ |access-date=August 4, 2025 |work=Daily Herald |date=August 4, 2025}}</ref>
+
+=====Declined=====
+*[[Mark L. Walker]], incumbent state senator<ref name="Walker27"/>
+
+==District 29==
+The 29th district includes the communities of [[Lake Forest, Illinois|Lake Forest]], [[Highland Park, Illinois|Highland Park]], [[Northbrook, Illinois|Northbrook]], and [[Deerfield, Illinois|Deerfield]].<ref name="DRA" /> The incumbent is Democrat [[Julie Morrison]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022" />
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*[[Julie Morrison]], incumbent state senator<ref>{{cite news |title=State Sen. Julie Morrison announces her bid for re-election in the 29th District |url=https://www.chicagotribune.com/2025/07/14/state-sen-julie-morrison-announces-her-bid-re-election-in-the-29th-district/ |access-date=July 14, 2025 |work=[[Chicago Tribune]] |date=July 14, 2025}}</ref>
+
+==District 30==
+The 30th district stretches from the city of [[Waukegan, Illinois|Waukegan]] to the communities of [[Mundelein, Illinois|Mundelein]], [[Vernon Hills, Illinois|Vernon Hills]], and [[Wheeling, Illinois|Wheeling]].<ref name="DRA" /> The incumbent is Democrat [[Adriane Johnson]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022" />
+
+===Democratic primary===
+====Candidates====
+=====Potential=====
+*[[Adriane Johnson]], incumbent state senator
+
+==District 32==
+The 32nd district contains parts of [[Lake County, Illinois|Lake]] and [[McHenry County, Illinois|McHenry]] counties, including the communities of [[Woodstock, Illinois|Woodstock]], [[McHenry, Illinois|McHenry]], [[Spring Grove, Illinois|Spring Grove]], and [[Antioch, Illinois|Antioch]].<ref name="DRA" /> The incumbent is Republican [[Craig Wilcox]], who was re-elected in 2022 with 55.9% of the vote.<ref name="IL2022" />
+
+===Republican primary===
+====Candidates====
+=====Potential=====
+*[[Craig Wilcox]], incumbent state senator
+
+==District 33==
+The 33rd district includes the northeast corner of [[Kane County, Illinois|Kane County]] as well as the communities of [[Lake in the Hills, Illinois|Lake in the Hills]] and [[Crystal Lake, Illinois|Crystal Lake]] in [[McHenry County, IL|McHenry County]].<ref name="DRA"/> The incumbent is Republican [[Don DeWitte]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022"/>
+
+===Republican primary===
+====Candidates====
+=====Declined=====
+*[[Don DeWitte]], incumbent state senator<ref name="DeWitte">{{cite news |last1=Sarkauskas |first1=Susan |title=State Sen. DeWitte won't seek reelection |url=https://www.dailyherald.com/20250719/news/state-sen-dewitte-wont-seek-reelection/ |access-date=July 19, 2025 |work=Daily Herald |date=July 19, 2025}}</ref>
+
+==District 35==
+The 35th district includes portions of [[Boone County, Illinois|Boone]], [[DeKalb County, Illinois|DeKalb]], [[Kane County, Illinois|Kane]], [[McHenry County, Illinois|McHenry]], and [[Winnebago County, Illinois|Winnebago]] counties.<ref name="DRA"/> The incumbent is Republican [[Dave Syverson]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022"/>
+
+===Republican primary===
+====Candidates====
+=====Potential=====
+*[[Dave Syverson]], incumbent state senator
+
+==District 36==
+The 36th district contains portions of [[Rock Island County, Illinois|Rock Island County]], [[Henry County, Illinois|Henry County]], [[Mercer County, Illinois|Mercer County]], [[Knox County, Illinois|Knox County]], [[McDonough County, Illinois|McDonough County]], and [[Warren County, Illinois|Warren County]].<ref name="DRA"/> The incumbent is Democrat [[Michael Halpin]], who was elected in 2022 with 54.6% of the vote.<ref name="IL2022"/>
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*[[Michael Halpin]], incumbent state senator<ref>{{cite news |last1=Watt |first1=Anthony |title=State Sen. Mike Halpin announces he will run for reelection |url=https://qconline.com/news/local/government-politics/article_c10caf12-f4a4-4302-849e-25f6dd7c212b.html |access-date=July 14, 2025 |work=[[The Dispatch / The Rock Island Argus]] |date=July 3, 2025 |language=en}}</ref>
+
+==District 38==
+The 38th district includes portions of [[DeKalb County, Illinois|DeKalb]], [[Grundy County, Illinois|Grundy]], [[Kendall County, Illinois|Kendall]], and [[LaSalle County, Illinois|LaSalle]] counties.<ref name="DRA"/> The incumbent is Republican [[Sue Rezin]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022"/>
+
+===Republican primary===
+====Candidates====
+=====Potential=====
+*[[Sue Rezin]], incumbent state senator
+
+==District 39==
+The 39th district includes the communities of [[Oak Park, Illinois|Oak Park]], [[Elmwood Park, Illinois|Elmwood Park]], [[Franklin Park, Illinois|Franklin Park]], and [[Addison, Illinois|Addison]] in the suburbs of [[Chicago]], as well as the [[O'Hare International Airport]].<ref name="DRA"/> The incumbent is Democrat [[Don Harmon]], the president of the Illinois Senate, who was re-elected in 2022 with 100% of the vote.<ref name="IL2022"/>
+
+===Democratic primary===
+====Candidates====
+=====Potential=====
+*[[Don Harmon]], incumbent state senator
+
+==District 41==
+The 41st district includes the communities of [[Downers Grove, Illinois|Downers Grove]], [[Woodridge, Illinois|Woodridge]], [[Darien, Illinois|Darien]], and [[Lemont, Illinois|Lemont]].<ref name="DRA"/> The incumbent is Republican [[John Curran (Illinois politician)|John Curran]], the minority leader of the Illinois Senate, who was re-elected in 2022 with 100% of the vote.<ref name="IL2022"/>
+
+===Republican primary===
+====Candidates====
+=====Potential=====
+*[[John Curran (Illinois politician)|John Curran]], incumbent state senator
+
+==District 42==
+The 42nd district includes all or parts of [[Aurora, Illinois|Aurora]], [[Boulder Hill, Illinois|Boulder Hill]], [[Montgomery, Illinois|Montgomery]], [[Naperville, Illinois|Naperville]], [[North Aurora, Illinois|North Aurora]] and [[Oswego, Illinois|Oswego]].<ref name="DRA" /> The incumbent is Democrat [[Linda Holmes]], who was re-elected in 2022 with 60.3% of the vote.<ref name="IL2022"/>
+
+===Democratic primary===
+====Candidates====
+=====Potential=====
+*[[Linda Holmes]], incumbent state senator
+
+===Republican primary===
+====Candidates====
+=====Potential=====
+*Eddie Perez, [[U.S. Air Force]] veteran<ref>{{cite news |last1=Smith |first1=R. Christian |title=Eddie Perez announces run for Illinois State Senate 42nd District seat |url=https://www.chicagotribune.com/2025/06/30/eddie-perez-announces-run-for-illinois-state-senate-42nd-district-seat/ |access-date=July 14, 2025 |work=[[Chicago Tribune]] |date=June 30, 2025}}</ref>
+
+==District 44==
+The 44th district includes all or portions of [[DeWitt County, Illinois|DeWitt]], [[Logan County, Illinois|Logan]], [[Macon County, Illinois|Macon]], [[McLean County, Illinois|McLean]], [[Piatt County, Illinois|Piatt]], and [[Tazewell County, Illinois|Tazewell]] counties in central Illinois.<ref name="DRA"/> The incumbent is Republican [[Sally Turner (politician)|Sally Turner]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022" />
+
+===Republican primary===
+====Candidates====
+=====Potential=====
+*[[Sally Turner (politician)|Sally Turner]], incumbent state senator
+
+==District 45==
+The 45th district includes all or portions of [[Boone County, Illinois|Boone]], [[Carroll County, Illinois|Carroll]], [[DeKalb County, Illinois|DeKalb]], [[Jo Daviess County, Illinois|Jo Daviess]], [[Ogle County, Illinois|Ogle]], [[Stephenson County, Illinois|Stephenson]], and [[Winnebago County, Illinois|Winnebago]] counties in northwestern Illinois.<ref name="DRA"/> The incumbent is Republican [[Andrew Chesney]], who was elected in 2022 with 66.4% of the vote.<ref name="IL2022" />
+
+===Republican primary===
+====Candidates====
+=====Potential=====
+*[[Andrew Chesney]], incumbent state senator
+
+==District 47==
+The 47th district includes all of [[Fulton County, Illinois|Fulton]], [[Hancock County, Illinois|Hancock]], [[Henderson County, Illinois|Henderson]], and [[Mason County, Illinois|Mason]] counties, as well as parts of [[Adams County, Illinois|Adams]], [[Henry County, Illinois|Henry]], [[Knox County, Illinois|Knox]], [[McDonough County, Illinois|McDonough]], [[Mercer County, Illinois|Mercer]], [[Peoria County, Illinois|Peoria]], [[Schuyler County, Illinois|Schuyler]], [[Stark County, Illinois|Stark]], [[Tazewell County, Illinois|Tazewell]], and [[Warren County, Illinois|Warren]] counties.<ref name="DRA"/> The incumbent is Republican [[Neil Anderson (Illinois politician)|Neil Anderson]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022" />
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*[[Neil Anderson (Illinois politician)|Neil Anderson]], incumbent state senator<ref>{{cite news |last1=Geyer |first1=Thomas |title=Illinois State Senator Neil Anderson announces reelection bid |url=https://qctimes.com/article_c63f5b2a-024c-4ab6-93c1-bbbcaa5c1553.html |access-date=July 14, 2025 |work=[[Quad-City Times]] |date=July 13, 2025 |language=en}}</ref>
+
+==District 48==
+The 48th district stretches between the cities of [[Springfield, Illinois|Springfield]] and [[Decatur, Illinois|Decatur]], including the communities of [[Rochester, Illinois|Rochester]], [[Edinburg, Illinois|Edinburg]], and [[Mount Auburn, Illinois|Mount Auburn]].<ref name="DRA" /> The incumbent is Democrat [[Doris Turner (politician)|Doris Turner]], who was elected in 2022 with 50.9% of the vote.<ref name="IL2022" />
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*[[Doris Turner (politician)|Doris Turner]], incumbent state senator<ref>{{cite news |last1=Moore |first1=Brenden |title=Doris Turner pledges 'all gas, no brakes' in Illinois Senate reelection bid |url=https://herald-review.com/news/state-regional/government-politics/article_92b30ec2-5dfd-4878-8533-141f265a38a9.html |access-date=August 9, 2025 |work=[[Herald & Review]] |date=August 9, 2025 |language=en}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*Frank Lesko, [[Sangamon County, Illinois|Sangamon County]] Recorder (2024–present)<ref>{{cite news |last1=Spearie |first1=Steven |title=Sangamon County Recorder jumps into state senate race against Doris Turner |url=https://www.sj-r.com/story/news/politics/elections/2025/08/28/frank-lesko-jumps-into-the-illinois-state-senate-race/85811593007/ |access-date=August 28, 2025 |work=The State Journal-Register |date=August 28, 2025}}</ref>
+
+==District 50==
+The 50th district covers a large swath of west-central Illinois, including all of [[Adams County, Illinois|Adams]], [[Brown County, Illinois|Brown]], [[Cass County, Illinois|Cass]], [[Hancock County, Illinois|Hancock]], [[Henderson County, Illinois|Henderson]], [[Mason County, Illinois|Mason]], [[McDonough County, Illinois|McDonough]], [[Schuyler County, Illinois|Schuyler]], [[Warren County, Illinois|Warren]] counties and portions of [[Fulton County, Illinois|Fulton]] and [[Knox County, Illinois|Knox]] counties.<ref name="DRA" /> The incumbent is Republican [[Jil Tracy]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022" />
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*[[Jil Tracy]], incumbent state senator<ref>{{cite news |title=Tracy to run for re-election to the Illinois Senate in the 50th District |url=https://www.wgem.com/2025/06/24/tracy-run-re-election-illinois-senate-50th-district/ |access-date=July 14, 2025 |work=[[WGEM-TV]] |date=June 24, 2025 |language=en}}</ref>
+
+==District 51==
+The 51st district includes all or portions of [[Champaign County, Illinois|Champaign]], [[Clark County, Illinois|Clark]], [[Coles County, Illinois|Coles]], [[Cumberland County, Illinois|Cumberland]], [[Douglas County, Illinois|Douglas]], [[Edgar County, Illinois|Edgar]], [[Jasper County, Illinois|Jasper]], [[Lawrence County, Illinois|Lawrence]], and [[Vermilion County, Illinois|Vermilion]] counties.<ref name="DRA"/> The incumbent is Republican [[Chapin Rose]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022"/>
+
+===Republican primary===
+====Candidates====
+=====Potential=====
+*[[Chapin Rose]], incumbent state senator
+
+==District 53==
+The 53rd district includes all or portions of [[Bureau County, Illinois|Bureau]], [[Ford County, Illinois|Ford]], [[Grundy County, Illinois|Grundy]], [[Iroquois County, Illinois|Iroquois]], [[LaSalle County, Illinois|LaSalle]], [[Marshall County, Illinois|Marshall]], [[McLean County, Illinois|McLean]], [[Peoria County, Illinois|Peoria]], [[Putnam County, Illinois|Putnam]], [[Tazewell County, Illinois|Tazewell]], [[Will County, Illinois|Will]], and [[Woodford County, Illinois|Woodford]] counties in central Illinois.<ref name="DRA" /> The incumbent is Republican [[Chris Balkema]], who was elected in 2024 with 100% of the vote.<ref name="IL2024">{{cite web |title=2024 General Primary Results |url=https://www.elections.il.gov/electionoperations/ElectionVoteTotals.aspx?ID=rfZ%2buidMSDY%3d&OfficeType=XmLrbPr2rU0jTLF%2f7%2fJHNA%3d%3d |website=www.elections.il.gov |publisher=Illinois State Board of Elections |access-date=July 14, 2025}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*[[Chris Balkema]], incumbent state senator<ref>{{cite news |last1=Seabaugh |first1=Josh |title=Senator Chris Balkema announces re-election campaign for Illinois' 53rd District |url=https://www.centralillinoisproud.com/news/your-local-election-hq/senator-chris-balkema-announces-re-election-campaign-for-illinois-53rd-district/ |access-date=July 14, 2025 |work=[[WMBD-TV]] |date=July 10, 2025}}</ref>
+
+==District 54==
+The 54th district includes all or portions of [[Christian County, Illinois|Christian]], [[Effingham County, Illinois|Effingham]], [[Macoupin County, Illinois|Macoupin]], [[Macon County, Illinois|Macon]], [[Menard County, Illinois|Menard]], [[Montgomery County, Illinois|Montgomery]], [[Moultrie County, Illinois|Moultrie]], [[Sangamon County, Illinois|Sangamon]], and [[Shelby County, Illinois|Shelby]] counties.<ref name="DRA" /> The incumbent is Republican [[Steve McClure (politician)|Steve McClure]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022"/>
+
+===Republican primary===
+====Candidates====
+=====Potential=====
+*[[Steve McClure (politician)|Steve McClure]], incumbent state senator
+
+==District 56==
+The 56th district includes the cities of [[East Alton, Illinois|East Alton]], [[Edwardsville, Illinois|Edwardsville]], [[Granite City, Illinois|Granite City]], and [[Collinsville, Illinois|Collinsville]]. The incumbent is Republican [[Erica Harriss]], who was elected in 2022 with 51.4% of the vote.<ref name="IL2022"/> She was unopposed in the primary election and will face Democrat Marsia Geldert-Murphey in the general election.
+
+===Primary results===
+{{Election box begin no change|title=Republican primary results<ref name=ILSBEPrimary/>}}
+{{Election box winning candidate with party link no change|party=Illinois Republican Party|candidate=[[Erica Harriss]] (incumbent)|votes=9,237|percentage=100.0}}
+{{Election box total no change|votes=9,237|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=Democratic primary results<ref name=ILSBEPrimary/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Illinois|candidate=Marsia Geldert-Murphey|votes=8,002|percentage=53.47}}
+{{Election box candidate with party link no change|party=Democratic Party of Illinois|candidate=Kevin Hall|votes=6,964|percentage=46.53}}
+{{Election box total no change|votes={{sum|8002|6964}}|percentage=100.0}}
+{{Election box end}}
+
+===General election results===
+{{Election box begin no change| title=2026 Illinois Senate election, 56th District
+}}
+{{Election box candidate with party link no change
+ | party      = Republican Party (US)
+ | candidate  = [[Erica Harriss]] (incumbent)
+ | votes      = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party      = Democratic Party (US)
+ | candidate  = Marsia Geldert-Murphey
+ | votes      = 
+ | percentage = 
+}}<!--
+{{Election box hold with party link without swing
+ | winner     = Democratic Party (US)
+}}-->
+{{Election box end}}
+
+==District 57==
+The 57th district encompasses most of [[St. Clair County, Illinois|St. Clair County]], including the communities of [[Belleville, Illinois|Belleville]], [[Mascoutah, Illinois|Mascoutah]], and [[Cahokia Heights, Illinois|Cahokia Heights]].<ref name="DRA" /> The incumbent is Democrat [[Christopher Belt]], who was re-elected in 2022 with 57.7% of the vote.<ref name="IL2022"/> He was unopposed in the primary and faces Republican Daniel Rhyne in the general election.
+
+===Primary results===
+{{Election box begin no change|title=Democratic primary results<ref name=ILSBEPrimary>{{Cite web |url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=XmLrbPr2rU0jTLF%2f7%2fJHNA%3d%3d |title=Election Results 2026 GENERAL PRIMARY |access-date=May 1, 2026 |website=[[Illinois State Board of Elections]]}}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Illinois|candidate=[[Christopher Belt]] (incumbent)|votes=15,375|percentage=100.0}}
+{{Election box total no change|votes=15,375|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=Republican primary results<ref name=ILSBEPrimary>{{Cite web |url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=XmLrbPr2rU0jTLF%2f7%2fJHNA%3d%3d |title=Election Results 2026 GENERAL PRIMARY |access-date=May 1, 2026 |website=[[Illinois State Board of Elections]]}}</ref>}}
+{{Election box winning candidate with party link no change|party=Illinois Republican Party|candidate=Daniel Rhyne|votes=6,926|percentage=100.0}}
+{{Election box total no change|votes=6,926|percentage=100.0}}
+{{Election box end}}
+
+===General election results===
+{{Election box begin no change| title=2026 Illinois Senate election, 2nd District
+}}
+{{Election box candidate with party link no change
+ | party      = Democratic Party (US)
+ | candidate  = [[Christopher Belt]] (incumbent)
+ | votes      = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party      = Republican Party (US)
+ | candidate  =  Daniel Rhyne
+ | votes      = 
+ | percentage = 
+}}<!--
+{{Election box hold with party link without swing
+ | winner     = Democratic Party (US)
+}}-->
+{{Election box end}}
+
+==District 59==
+The 59th district encompasses the southern tip of Illinois, including all or portions of [[Alexander County, Illinois|Alexander]], [[Franklin County, Illinois|Franklin]], [[Gallatin County, Illinois|Gallatin]], [[Hamilton County, Illinois|Hamilton]], [[Hardin County, Illinois|Hardin]], [[Jackson County, Illinois|Jackson]], [[Johnson County, Illinois|Johnson]], [[Massac County, Illinois|Massac]], [[Pope County, Illinois|Pope]], [[Pulaski County, Illinois|Pulaski]], [[Saline County, Illinois|Saline]], [[Union County, Illinois|Union]], [[White County, Illinois|White]], and [[Williamson County, Illinois|Williamson]] counties.<ref name="DRA" /> The incumbent is Republican [[Dale Fowler]], who was re-elected in 2022 with 100% of the vote.<ref name="IL2022"/> He is retiring; state representative [[Paul Jacobs (politician)|Paul Jacobs]] defeated Franklin County Treasurer Stephen Vercellino in the Republican primary and will face Democrat Tamiko Mueller in the general election.
+
+===Primary results===
+{{Election box begin no change|title=Republican primary results<ref name=ILSBEPrimary/>}}
+{{Election box winning candidate with party link no change|party=Illinois Republican Party|candidate=[[Paul Jacobs (politician)|Paul Jacobs]]|votes=18,008|percentage=72.95}}
+{{Election box candidate with party link no change|party=Illinois Republican Party|candidate=Stephen Vercellino|votes=6,679|percentage=27.05}}
+{{Election box total no change|votes={{sum|8988|6679}}|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=Democratic primary results<ref name=ILSBEPrimary/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Illinois|candidate=Tamiko "T.C." Mueller|votes=8,988|percentage=100.0}}
+{{Election box total no change|votes=8,988|percentage=100.0}}
+{{Election box end}}
+
+===General election results===
+{{Election box begin no change| title=2026 Illinois Senate election, 2nd District
+}}
+{{Election box candidate with party link no change
+ | party      = Republican Party (US)
+ | candidate  = [[Paul Jacobs (politician)|Paul Jacobs]]
+ | votes      = 
+ | percentage = 
+}}
+{{Election box candidate with party link no change
+ | party      = Democratic Party (US)
+ | candidate  =  Tamiko "T.C." Mueller
+ | votes      = 
+ | percentage = 
+}}<!--
+{{Election box hold with party link without swing
+ | winner     = Republican Party (US)
+}}-->
+{{Election box end}}
+
+== References ==
+{{Reflist}}
+
+==External links==
+'''Official campaign websites for 6th district candidates'''
+*[https://nickforillinois.squarespace.com/ Nick Uniejewski (D) for State Senate]
+
+'''Official campaign websites for 9th district candidates'''
+*[https://www.hanleyforillinois.com/ Patrick Hanley (D) for State Senate]
+*[https://rachelforillinois.com/ Rachel Ruttenberg (D) for State Senate]
+
+'''Official campaign websites for 26th district candidates'''
+*[https://citizensfordarbyhills.com/ Darby Hills (R) for State Senate]
+*[https://www.nabeelasyed.com/ Nabeela Syed (D) for State Senate]
+
+'''Official campaign websites for 27th district candidates'''
+*[https://www.carinaforsenate.com/ Carina Santa Maria (D) for State Senate]
+
+'''Official campaign websites for 29th district candidates'''
+*[https://www.juliemorrisonforstatesenate.com/ Julie Morrison (D) for State Senate]
+
+'''Official campaign websites for 36th district candidates'''
+*[https://www.halpinforillinois.com/ Mike Halpin (D) for State Senate]
+
+'''Official campaign websites for 47th district candidates'''
+*[https://www.neilandersonforsenate.com/ Neil Anderson (R) for State Senate]
+
+'''Official campaign websites for 48th district candidates'''
+*[https://dorisforillinois.com/ Doris Turner (D) for State Senate]
+
+'''Official campaign websites for 53rd district candidates'''
+*[https://chrisbalkema.com/ Chris Balkema (R) for State Senate]
+
+'''Official campaign websites for 56th district candidates'''
+*[https://www.ericaforillinois.com/ Erica Harriss (R) for State Senate]
+*[https://votekhall.com/ Kevin Hall (D) for State Senate]
+*[http://marsieforillinois.info Marsie Geldert-Murphey (D) for State Senate]
+
+'''Official campaign websites for 59th district candidates'''
+*[https://www.jacobsforil.com/ Paul Jacobs (R) for State Senate]
+*[https://tc4si.com/ Tamiko Mueller (D) for State Senate]
+
+{{Elections in Illinois footer}}
+
+[[Category:2026 Illinois elections|Senate]]
+[[Category:2026 state legislature elections in the United States|Illinois Senate]]
+[[Category:Illinois Senate elections]]

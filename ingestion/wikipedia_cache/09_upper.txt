@@ -1,0 +1,693 @@
+<!-- title: 2026 Connecticut Senate election -->
+{{Short description|None}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Connecticut State Senate election
+| country = Connecticut
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Connecticut State Senate election
+| previous_year = 2024
+| next_election = 2028 Connecticut State Senate election
+| next_year = 2028
+| seats_for_election = All 36 seats in the [[Connecticut Senate]]
+| majority_seats = 19
+| election_date = November 3, 2026
+| turnout = 
+| image1 = File:Connecticut State Senator Bob Duff Cropped.jpg
+| image_size = 150x150px
+| leader1 = [[Bob Duff]]
+| party1 = Democratic Party (United States)
+| leaders_seat1 = [[Connecticut's 25th State Senate district|District 25]]
+| leader_since1 = January 7, 2015
+| last_election1 = '''25'''
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 =  
+| image2 = File:Sen Harding official photo (cropped 2).jpg
+| leader2 = [[Stephen Harding (politician)|Stephen Harding]]
+| party2 = Republican Party (United States)
+| leaders_seat2 = [[Connecticut's 30th State Senate district|District 30]]
+| leader_since2 = February 16, 2024
+| last_election2 = 11
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = File:2026 Connecticut State Senate election.svg
+| map_size = 250px
+| map_caption = {{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring or lost renomination}}<br />{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}}
+| title = [[Presidents pro tempore of the Connecticut Senate|President Pro Tempore]]
+| before_election = [[Martin Looney]]
+| before_party = Democratic Party (US)
+| after_election = 
+| after_party = 
+}}
+{{Elections in Connecticut sidebar}}
+The '''2026 Connecticut State Senate election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect members of the [[Connecticut State Senate]] in all 36 of the [[U.S. state]] of [[Connecticut]]'s legislative districts to serve a two-year term.<ref>{{Cite web |title=Connecticut State Senate elections, 2026 |url=https://ballotpedia.org/Connecticut_State_Senate_elections,_2026 |access-date=2025-08-09 |website=Ballotpedia |language=en}}</ref>
+
+==Retirements==
+===Republicans===
+#[[Connecticut's 28th State Senate district|District 28]]: [[Tony Hwang]] is retiring
+#[[Connecticut's 36th State Senate district|District 36]]: [[Ryan Fazio]] is retiring to [[2026 Connecticut gubernatorial election|run for governor]].<ref>{{cite news |title=Sen. Ryan Fazio announces run for governor in 2026 |url=https://www.nbcconnecticut.com/news/politics/sen-ryan-fazio-announces-run-for-governor-in-2026/3624953/ |access-date=August 13, 2025 |work=[[WVIT]] |date=August 13, 2025}}</ref>
+
+===Democrats===
+#[[Connecticut's 11th State Senate district|District 11]]: [[Martin Looney]] is retiring.
+#[[Connecticut's 13th State Senate district|District 13]]: [[Jan Hochadel]] is retiring.
+#[[Connecticut's 26th State Senate district|District 26]]: [[Ceci Maher]] is retiring.
+
+==Incumbents defeated==
+===In primary election===
+====Democrats====
+#[[Connecticut's 2nd State Senate district|District 2]]: [[Douglas McCrory|Doug McCrory]] lost re-nomination to [[Maryam Khan]].
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2026 Connecticut State Legislative Forecast |url=https://projects.statenavigate.com/25-26/states/ct/forecast-upper.html |access-date=2026-10-15 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Safe|D}}
+| October 14, 2026
+|}
+
+
+==Summary of results by district==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! {{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Dave's Redistricting |url=https://davesredistricting.org/maps#viewmap::fc9e83c0-59e2-4dea-b0cf-d2fff1c0b8a3 |access-date=September 6, 2026 |language=en}}</ref> !! Incumbent !! colspan="2" | Party !! Elected Senator !! colspan="2" | Outcome
+|-
+| [[Connecticut's 1st State Senate district|1st]]
+| {{Shading PVI|D|37.5}}
+| {{sortname|John|Fonfara}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 2nd State Senate district|2nd]]
+| {{Shading PVI|D|65.4}}
+| {{sortname|Douglas|McCrory}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 3rd State Senate district|3rd]]
+| {{Shading PVI|D|22.7}}
+| {{sortname|Saud|Anwar}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 4th State Senate district|4th]]
+| {{Shading PVI|D|26.2}}
+| {{sortname|MD|Rahman}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 5th State Senate district|5th]]
+| {{Shading PVI|D|37.6}}
+| {{sortname|Derek|Slap}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 6th State Senate district|6th]]
+| {{Shading PVI|D|12.0}}
+| {{sortname|Rick|Lopes}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 7th State Senate district|7th]]
+| {{Shading PVI|D|2.2}}
+| {{sortname|John|Kissel|dab=Connecticut politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 8th State Senate district|8th]]
+| {{Shading PVI|D|9.8}}
+| {{sortname|Paul|Honig}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 9th State Senate district|9th]]
+| {{Shading PVI|D|14.7}}
+| {{sortname|Matthew|Lesser}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 10th State Senate district|10th]]
+| {{Shading PVI|D|61.2}}
+| {{sortname|Gary|Winfield}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 11th State Senate district|11th]]
+| {{Shading PVI|D|53.0}}
+| {{sortname|Martin|Looney}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 12th State Senate district|12th]]
+| {{Shading PVI|D|14.2}}
+| {{sortname|Christine|Cohen}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 13th State Senate district|13th]]
+| {{Shading PVI|D|15.4}}
+| {{sortname|Jan|Hochadel}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 14th State Senate district|14th]]
+| {{Shading PVI|D|3.3}}
+| {{sortname|James|Maroney}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 15th State Senate district|15th]]
+| {{Shading PVI|D|6.9}}
+| {{sortname|Joan|Hartley}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 16th State Senate district|16th]]
+| {{Shading PVI|R|9.7}}
+| {{sortname|Robert|Sampson|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 17th State Senate district|17th]]
+| {{Shading PVI|D|12.7}}
+| {{sortname|Jorge|Cabrera|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 18th State Senate district|18th]]
+| {{Shading PVI|D|5.3}}
+| {{sortname|Heather|Somers}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 19th State Senate district|19th]]
+| {{Shading PVI|D|6.4}}
+| {{sortname|Catherine|Osten}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 20th State Senate district|20th]]
+| {{Shading PVI|D|17.9}}
+| {{sortname|Martha|Marx|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 21st State Senate district|21st]]
+| {{Shading PVI|R|0.5}}
+| {{sortname|Jason|Perillo}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 22nd State Senate district|22nd]]
+| {{Shading PVI|D|18.8}}
+| {{sortname|Sujata|Gadkar-Wilcox}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 23rd State Senate district|23rd]]
+| {{Shading PVI|D|50.9}}
+| {{sortname|Herron|Gaston}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 24th State Senate district|24th]]
+| {{Shading PVI|D|7.4}}
+| {{sortname|Julie|Kushner}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 25th State Senate district|25th]]
+| {{Shading PVI|D|28.0}}
+| {{sortname|Bob|Duff}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 26th State Senate district|26th]]
+| {{Shading PVI|D|32.9}}
+| {{sortname|Ceci|Maher}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 27th State Senate district|27th]]
+| {{Shading PVI|D|28.1}}
+| {{sortname|Patricia|Billie Miller}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 28th State Senate district|28th]]
+| {{Shading PVI|D|18.3}}
+| {{sortname|Tony|Hwang}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 29th State Senate district|29th]]
+| {{Shading PVI|D|3.5}}
+| {{sortname|Mae|Flexer}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 30th State Senate district|30th]]
+| {{Shading PVI|D|0.9}}
+| {{sortname|Stephen|Harding|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 31st State Senate district|31st]]
+| {{Shading PVI|R|8.0}}
+| {{sortname|Henri|Martin|dab=American politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 32nd State Senate district|32nd]]
+| {{Shading PVI|R|9.2}}
+| {{sortname|Eric|Berthel}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 33rd State Senate district|33rd]]
+| {{Shading PVI|D|9.4}}
+| {{sortname|Norman|Needleman}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 34th State Senate district|34th]]
+| {{Shading PVI|R|4.6}}
+| {{sortname|Paul|Cicarella}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 35th State Senate district|35th]]
+| {{Shading PVI|D|3.0}}
+| {{sortname|Jeff|Gordon|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| [[Connecticut's 36th State Senate district|36th]]
+| {{Shading PVI|D|16.8}}
+| {{sortname|Ryan|Fazio}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|}
+<!--
+== List of districts ==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 1|District 1]] • [[#District 2|District 2]] • [[#District 3|District 3]] • [[#District 4|District 4]] • [[#District 5|District 5]] • [[#District 6|District 6]] • [[#District 7|District 7]] • [[#District 8|District 8]] • [[#District 9|District 9]] • [[#District 10|District 10]] • [[#District 11|District 11]] • [[#District 12|District 12]] • [[#District 13|District 13]] • [[#District 14|District 14]] • [[#District 15|District 15]] • [[#District 16|District 16]] • [[#District 17|District 17]] • [[#District 18|District 18]] • [[#District 19|District 19]] • [[#District 20|District 20]] • [[#District 21|District 21]] • [[#District 22|District 22]] • [[#District 23|District 23]] • [[#District 24|District 24]] • [[#District 25|District 25]] • [[#District 26|District 26]] • [[#District 27|District 27]] • [[#District 28|District 28]] • [[#District 29|District 29]] • [[#District 30|District 30]] • [[#District 31|District 31]] • [[#District 32|District 32]] • [[#District 33|District 33]] • [[#District 34|District 34]] • [[#District 35|District 35]] • [[#District 36|District 36]] __NOTOC__
+|}
+-->
+
+==Detailed results==
+Source: [https://seec.ct.gov/Portal/TreasurerCorner/CommitteeLists Connecticut State Elections Enforcement Commission].
+
+=== District 1 ===
+{{Election box begin no change|title=Connecticut's 1st State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[John Fonfara]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 2 ===
+{{Election box begin no change|title=Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=[[Maryam Khan]]|votes=3,889|percentage=40.6%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Ayana Taylor|votes=3,080|percentage=32.2%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Douglas McCrory|Doug McCrory]] (incumbent)|votes=2,605|percentage=27.2%}}
+{{Election box total no change|votes=|percentage=98%}}
+{{Election box end}}
+{{Election box begin no change|title=Connecticut's 2nd State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Maryam Khan]] |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Tim Knotts |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 3 ===
+{{Election box begin no change|title=Connecticut's 3rd State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Saud Anwar]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Elliot Hughes|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 4 ===
+{{Election box begin no change|title=Connecticut's 4th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[MD Rahman]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Jenn Jennings|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 5 ===
+{{Election box begin no change|title=Connecticut's 5th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Derek Slap]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 6 ===
+{{Election box begin no change|title=Connecticut's 6th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Rick Lopes]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Tremell Collins|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 7 ===
+{{Election box begin no change|title=Connecticut's 7th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[John Kissel (Connecticut politician)|John Kissel]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[David Kiner]] |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 8 ===
+{{Election box begin no change|title=Connecticut's 8th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Paul Honig]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Mike Criss|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 9 ===
+{{Election box begin no change|title=Connecticut's 9th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Matt Lesser]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Grant Polomsky|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 10 ===
+{{Election box begin no change|title=Connecticut's 10th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Gary Winfield]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 11 ===
+{{Election box begin no change|title=Connecticut's 11th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Alphonse Paolillo|Al Paolillo]]|votes=|percentage=%}}
+{{Election box candidate no change|party=Workers' Voice Party|candidate=Rosa Pepper-Macias|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 12 ===
+{{Election box begin no change|title=Connecticut's 12th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Christine Cohen]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Lisa Deane|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 13 ===
+{{Election box begin no change|title=Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=[[Jack Fazzino]]|votes=3,157|percentage=63.2%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Jim Jinks|votes=1,841|percentage=36.8%}}
+{{Election box total no change|votes=4,998|percentage=100%}}
+{{Election box end}}
+{{Election box begin no change|title=Connecticut's 13th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Jack Fazzino]]|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 14 ===
+{{Election box begin no change|title=Connecticut's 14th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[James Maroney]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Owen Weaver|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 15 ===
+{{Election box begin no change|title=Connecticut's 15th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Joan Hartley]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Ruben Rodriguez|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 16 ===
+{{Election box begin no change|title=Connecticut's 16th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Robert Sampson]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Jack Perry|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 17 ===
+{{Election box begin no change|title=Connecticut's 17th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Jorge Cabrera (politician)|Jorge Cabrera]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=John-Paul Dorais|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 18 ===
+{{Election box begin no change|title=Connecticut's 18th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Heather Somers]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Joe de la Cruz]]|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 19 ===
+{{Election box begin no change|title=Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=Jason Guidone|votes=1,162|percentage=56.22%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Mike France (politician)|Mike France]]|votes=905|percentage=43.78%}}
+{{Election box total no change|votes=2,067|percentage=100.00%}}
+{{Election box end}}
+
+{{Election box begin no change|title=Connecticut's 19th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Catherine Osten]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Jason Guidone|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 20 ===
+{{Election box begin no change|title=Connecticut's 20th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Martha Marx]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Lee Elci|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 21 ===
+{{Election box begin no change|title=Connecticut's 21th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Jason Perillo]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Carolann Reid|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 22 ===
+{{Election box begin no change|title=Connecticut's 22nd State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Sujata Gadkar-Wilcox]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Scott Modlin|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 23 ===
+{{Election box begin no change|title=Connecticut's 23rd State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Herron Gaston]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 24 ===
+{{Election box begin no change|title=Connecticut's 24th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Julie Kushner]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Melissa Lindsey |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 25 ===
+{{Election box begin no change|title=Connecticut's 25th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Bob Duff]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Justin Perry|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 26 ===
+{{Election box begin no change|title=Connecticut's 26th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Samantha Nestor |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Alma Sarelli |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 27 ===
+{{Election box begin no change|title=Connecticut's 27th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Patricia Billie Miller]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 28 ===
+{{Election box begin no change|title=Connecticut's 28th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Amybeth Laroche |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Rob Blanchard|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 29 ===
+{{Election box begin no change|title=Connecticut's 29th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Mae Flexer]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Christopher Reddy |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 30 ===
+{{Election box begin no change|title=Connecticut's 30th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Stephen Harding (politician)|Stephen Harding]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Aaron Zimmer |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 31 ===
+{{Election box begin no change|title=Connecticut's 31st State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Henri Martin (American politician)|Henri Martin]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Laurel LaPorte-Grimes |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 32 ===
+{{Election box begin no change|title=Connecticut's 32th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Eric Berthel]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Matt Knickerbocker |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 33 ===
+{{Election box begin no change|title=Connecticut's 33rd State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Norman Needleman]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Charles Ferraro |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 34 ===
+{{Election box begin no change|title=Connecticut's 34th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Paul Cicarella]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Brandi Mandato |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 35 ===
+{{Election box begin no change|title=Connecticut's 35th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Jeff Gordon (politician)|Jeff Gordon]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Ethan Werstler |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 36 ===
+{{Election box begin no change|title=Connecticut's 36th State Senate district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Joseph Kelly |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Jill Oberlander |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+== References ==
+{{Reflist}}{{Elections in Connecticut footer}}{{2026 United States elections}}
+
+[[Category:2026 Connecticut elections]]
+[[Category:2026 state legislature elections in the United States|Connecticut State Senate]]
+[[Category:Connecticut Senate elections]]
+[[Category:Long stubs with short prose]]
+
+{{Connecticut-election-stub}}

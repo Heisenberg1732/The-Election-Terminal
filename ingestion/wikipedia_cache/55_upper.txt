@@ -1,0 +1,675 @@
+<!-- title: 2026 Wisconsin Senate election -->
+{{Short description|None}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=January 2025}}
+{{Infobox election
+| election_name = 2026 Wisconsin Senate election
+| country = Wisconsin
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Wisconsin Senate election
+| previous_year = 2024
+| next_election = 2028 Wisconsin Senate election
+| next_year = ''2028''
+| seats_for_election = 17 of 33 seats in the [[Wisconsin Senate]]
+| majority_seats = 17
+| election_date = November 3, 2026
+| image1 = Devin LeMahieu shaking hands.jpg
+| image1_size = x150px
+| leader1 = [[Devin LeMahieu]]<br/>(retiring)
+| party1 = Republican Party of Wisconsin
+| leaders_seat1 = {{nowrap|[[Wisconsin's 9th State Senate district|9th]]–[[Oostburg, Wisconsin|Oostburg]]}}
+| last_election1 = 6 seats, 42.74%
+| seats_before1 = 18
+| seats_needed1 = {{steady}}
+| seats1 = 
+| seats_after1 = 
+| seat_change1 = 
+| swing1 = 
+| popular_vote1 = 
+| percentage1 = 
+| image2 = File:Dianne Hesselbein inauguration (cropped).jpeg
+| image2_size = x150px
+| leader2 = [[Dianne Hesselbein]]
+| party2 = Democratic Party of Wisconsin
+| leaders_seat2 = {{nowrap|[[Wisconsin's 27th State Senate district|27th]]–[[Middleton, Wisconsin|Middleton]]}}
+| last_election2 = 10 seats, 56.60%
+| seats_before2 = 15
+| seats_needed2 = {{increase}} 2
+| seats2 = 
+| seats_after2 = 
+| seat_change2 = 
+| swing2 = 
+| popular_vote2 = 
+| percentage2 = <!-- |map_caption        = '''Results of the elections:'''<br/>{{Legend0|#CA0120|Republican gain}} {{Legend0|#92C5DE|Democratic hold}}<br/>{{Legend0|#F48882|Republican hold}}
+{{legend0|#CCCCCC|No election}} -->
+| map_image = Wisconsin State Senate 2026.svg
+| map_size = 250px
+| 1blank = Seats up
+| 1data1 = 12
+| 1data2 = 5
+| map_caption = '''Map of the incumbents:'''<br/>{{Legend0|#F48882|Republican incumbent}} {{Legend0|#CA0120|Republican incumbent retiring}}<br/>{{Legend0|#92C5DE|Democratic incumbent}}<br/>{{legend0|#6D6D6D|No incumbent}}<br/>{{Legend0|#D0D0D0|No election}}
+| image_size = x150px
+| title = President
+| before_election = [[Mary Felzkowski]]
+| before_party = Republican Party of Wisconsin
+| leader_since1 = January 4, 2021
+| leader_since2 = December 1, 2023
+| next_seat_year = ''2030''
+| next_seat_election = 2030 Wisconsin Senate election
+| previous_seat_year = 2022
+| previous_seat_election = 2022 Wisconsin Senate election
+}}
+{{Elections in Wisconsin sidebar}}
+The '''2026 Wisconsin Senate election''' will be held on November&nbsp;3, 2026. Seventeen of the 33 seats in the [[Wisconsin Senate]] are up for election—those in the odd-numbered districts. Republicans currently hold 12 of these 17 seats and have an 18–15 majority in the Senate overall.
+
+This election will be significantly influenced by the [[Redistricting in Wisconsin#2023 Supreme Court election and new redistricting effort|legislative maps]] drawn as a result of the [[Wisconsin Supreme Court]] decision in ''[[Clarke v. Wisconsin Elections Commission]]'', which declared the previous legislative district map to be unconstitutional on December 22, 2023. The court was in the process of selecting a remedial plan, when the legislature chose to embrace the remedial map proposal from Governor [[Tony Evers]]. Evers signed the plan into law on February 19, 2024.<ref>{{Cite web |date=2024-02-02 |title=Wisconsin Supreme Court consultants say Republican-drawn legislative maps are gerrymanders, don't deserve consideration |url=https://www.wpr.org/news/wisconsin-supreme-court-consultants-say-republican-drawn-legislative-maps-are-gerrymanders-dont-deserve-consideration |access-date=2024-03-13 |website=WPR |language=en-US}}</ref>
+
+As only half of the state Senate seats are up for election every cycle, this will be the first time the other half of the new map is used. Under the new lines, control of the Senate could go to either party due to Democratic gains in the [[2024 Wisconsin Senate election|2024 election]].<ref>{{Cite news |date=November 6, 2024 |title=Dem wins in state Senate keep open shot at majority in '26 |url=https://www.wispolitics.com/2024/dem-wins-in-state-senate-keep-open-shot-at-majority-in-26/ |access-date=November 7, 2024 |work=[[WisPolitics]]}}</ref>
+
+== Background ==
+=== Partisan background ===
+In the [[2024 U.S. presidential election]], Republican nominee [[Donald Trump]] won 9 districts, while Democratic nominee [[Kamala Harris]] won 8 districts. Republicans currently hold three districts where Harris won in 2024: District 5 (Harris +5.81%), represented by Rob Hutton; District 17 (Harris +1.03%), represented by Howard Marklein; and District 21 (Harris +1.23%), represented by Van Wanggaard.
+[[File:WI-24-pres-sd.svg |236x236px|thumb|center| {{col-begin}} {{col-2}} '''Harris''' {{legend|#B9D7FF|40–50%}} {{legend|#86B6F2|50–60%}} {{legend|#4389E3|60–70%}} {{legend|#1666CB|70–80%}}
+{{col-2}} '''Trump''' {{legend|#E27F90|50–60%}} {{legend|#CC2F4A|60–70%}} {{col-end}}]]
+
+=== Redistricting ===
+This election will be significantly affected by the [[Redistricting in Wisconsin|legislative maps]] drawn as a result of the [[Wisconsin Supreme Court]] decision in ''[[Clarke v. Wisconsin Elections Commission]]'', which declared the previous legislative district map to be unconstitutional on December 22, 2023.<ref>{{cite news |last=Kremer |first=Rich |date=February 1, 2024 |title=Wisconsin Supreme Court consultants say Republican-drawn legislative maps are gerrymanders, don't deserve consideration |url=https://www.wpr.org/news/wisconsin-supreme-court-consultants-say-republican-drawn-legislative-maps-are-gerrymanders-dont-deserve-consideration |access-date=February 6, 2024 |work=[[Wisconsin Public Radio]]}}</ref> The court was in the process of selecting a remedial plan, when the legislature chose to embrace the remedial map proposal from Governor [[Tony Evers]]. Evers signed the plan into law on February 19, 2024.<ref>{{Cite web |last=Kremer |first=Rich |date=2024-02-19 |title=Evers signs new maps into law, effectively ending Wisconsin redistricting lawsuit |url=https://www.wpr.org/news/evers-signs-new-maps-into-law-ending-wisconsin-redistricting-lawsuit |access-date=2024-06-16 |website=WPR |language=en-US}}</ref>
+
+=== 2024 elections ===
+In 2024, Democrats gained four seats in the Senate under the new maps, with the expectation they would not be able to win a majority then because only even-numbered seats were up for election that year.<ref>{{Cite web |last=Kremer |first=Rich |date=2024-02-22 |title=What do Wisconsin's new maps mean for the Legislature's balance of power? |url=https://live-wpr-main.pantheonsite.io/news/wisconsins-new-maps-legislature-balance-power |access-date=2024-02-23 |website=WPR |language=en-US}}</ref><ref>{{Cite web |last=Karnopp |first=Hope |date=February 21, 2024 |title=You have questions about Wisconsin's new election maps and how they affect you? We have answers. |url=https://www.jsonline.com/story/news/politics/elections/2024/02/21/wisconsins-new-legislative-maps-questions-answers-on-redistricting/72663233007/ |access-date=2024-02-23 |website=Journal Sentinel |language=en-US}}</ref> During the 2024 campaign, both parties spent heavily on the competitive races in that cycle.<ref>{{Cite web |date=2024-05-08 |title=Democrats commit $7 million to TV ads in 5 key state Senate races |url=https://apnews.com/article/wisconsin-legislature-senate-ad-buy-7-million-6aa56e31801e7b199720e99427230c0d |access-date=2024-05-17 |website=AP News |language=en}}</ref> The Democrats' gains put them on a path towards winning a majority in 2026, where three senate districts could determine control of the chamber.<ref>{{Cite news |last=Richmond |first=Todd |date=November 6, 2024 |title=New maps help Wisconsin Democrats make legislative gains and set up a push for majorities in 2026 |url=https://apnews.com/article/wisconsin-legislature-election-redistricting-democrat-gains-9dbedf910ab5a057f459033c2d36608b |access-date=November 14, 2024 |work=[[Associated Press]]}}</ref><ref>{{Cite news |last1=Kelly |first1=Jack |last2=Claflin |first2=Hallie |last3=DeFour |first3=Matthew |date=November 7, 2024 |title=Democrats flip 14 legislative seats, affirming GOP gerrymander is dead |url=https://wisconsinwatch.org/2024/11/wisconsin-election-assembly-senate-democrat-republican-gerrymander/ |work=[[Wisconsin Watch]]}}</ref>
+
+Democrats last won a majority of seats in the state senate in the [[2012 Wisconsin Senate recall elections|2012 recall elections]], but they last seated a majority of seats in a session after the [[2008 Wisconsin Senate election|2008 elections.]]
+
+== Campaign ==
+
+=== Primary elections ===
+As part of their effort to gain control of the Senate, the Senate Democratic caucus has endorsed several candidates in competitive districts in an attempt to clear the field for their preferred candidates.<ref name=":0">{{Cite news |last=Walters |first=Steven |date=September 30, 2025 |title=Parties target new Wisconsin Senate battleground districts |url=https://isthmus.com/news/news/parties-target-new-wisconsin-senate-battleground-districts/ |access-date=January 26, 2026 |work=[[Isthmus (newspaper)|Isthmus]]}}</ref> In the 5th district the State Senate Democratic Campaign Committee supported representative [[Robyn Vining]] over businesswoman Sarah Harrison, who withdrew from the race in early January citing a lack of funding.<ref name=":1">{{Cite news |last=Spears |first=Baylor |date=September 11, 2025 |title=As Democrats seek to flip the Wisconsin State Senate, primaries shape up in two target districts |url=https://wisconsinexaminer.com/2025/09/11/as-democrats-seek-to-flip-the-wisconsin-state-senate-primaries-shape-up-in-two-target-districts/ |access-date=January 26, 2026 |work=[[Wisconsin Examiner]]}}</ref><ref>{{Cite news |last=Spears |first=Baylor |date=February 3, 2026 |title=Wisconsin's 2026 state legislative races take shape |url=https://wisconsinexaminer.com/2026/02/03/wisconsins-2026-state-legislative-races-take-shape/ |access-date=February 4, 2026 |work=[[Wisconsin Examiner]]}}</ref> In the 17th district, one candidate, business owner Matt Roboin, declined to run, citing the Committee's endorsement of representative [[Jenna Jacobson]] for the nomination.<ref name=":2">{{Cite news |last=Raboin |first=Matt |date=July 31, 2025 |title=Opinion {{!}} Insiders shutting the door on fresh Democratic candidates |url=https://captimes.com/opinion/guest-columns/opinion-insiders-shutting-the-door-on-fresh-democratic-candidates/article_cbbfd0a3-1879-4d24-b732-b3685e7617c3.html |access-date=January 26, 2026 |work=[[The Cap Times]]}}</ref> In the 21st district, city official Trevor Jung is running unopposed for the nomination after being endorsed by the Committee.<ref name=":0"/> This strategy received criticism from candidates running in the various districts, who argued that it was undemocratic for the party campaign arm to intervene in primary elections and give support to certain candidates over others.<ref name=":1"/><ref name=":2"/>
+
+==Predictions==
+Senators are running for the first time under new districts implemented as a result of ''[[Clarke v. Wisconsin Elections Commission]]'' giving Democrats an opportunity to win control of the chamber for the first time in over a decade.<ref name=":3"/> Some Wisconsin Democrats consider the Senate to be "the most flippable chamber in the country" due to the new districts as well as key Republican retirements from competitive seats.<ref>{{Cite web |last=Bauer |first=Scott |date=March 19, 2026 |title=Republican Wisconsin Senate Majority Leader Devin LeMahieu to retire from office |url=https://pbswisconsin.org/news-item/republican-wisconsin-senate-majority-leader-devin-lemahieu-to-retire-from-office/ |access-date=2026-03-29 |website=PBS Wisconsin |language=en-US}}</ref>
+=== Statewide ===
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align="left" |[[Marquette University Law School|Marquette University Law]]<ref name=":7">{{Cite web |last=Johnson |first=John |date=July 20, 2026 |title=Rating the Battleground Districts in the Wisconsin Legislature |url=https://law.marquette.edu/facultyblog/2026/07/rating-the-battleground-districts-in-the-wisconsin-legislature/ |access-date=2026-09-22 |website=Marquette University Law School |language=en-US}}</ref>
+|{{USRaceRating|Lean|D|flip}}
+|July 20, 2026
+|-
+| align="left" | [[Sabato's Crystal Ball]]<ref name=":3">{{cite web |last=Jacobson |first=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Tossup}}
+| January 22, 2026
+|-
+| align="left" |[[State Navigate]]<ref name="SN">{{Cite web |title=Wisconsin |url=https://projects.statenavigate.com/25-26/states/wi/forecast-upper.html |access-date=2026-09-22 |website=[[State Navigate]] |language=en|url-access=subscription}}</ref>
+|{{US political race rating|Likely|D|flip}}
+|September 22, 2026
+|}
+
+=== Competitive districts ===
+{| class="wikitable sortable"
+!District
+!Incumbent
+!Last result{{efn|Held under different district lines}}
+![[Marquette University Law School|Marquette]]<br><small>July 20, 2026</small><ref name=":7" />
+![[State Navigate]]{{Efn|1=Ratings simplified from percentages:
+*<60% = "Tilt"
+*60–75% = "Lean"
+*75–95% = "Likely"
+*>95% = "Safe"}}<br><small>Sept. 22, 2026</small><ref name="SN"/>
+|-
+!5th
+| {{Party shading/Republican}} |[[Rob Hutton]]<br />{{Small|(retiring)}}
+| data-sort-value="53.24" {{Party shading/Republican}} |53.24% R
+| {{USRaceRating|Lean|D|flip}}
+| {{USRaceRating|Likely|D|flip}}
+|-
+!17th
+| {{Party shading/Republican}} |[[Howard Marklein]]
+| data-sort-value="60.15" {{Party shading/Republican}} |60.15% D
+| {{USRaceRating|Tossup}}
+| {{USRaceRating|Likely|D|flip}}
+|-
+!21st
+| {{Party shading/Republican}} |[[Van H. Wanggaard]]<br />{{Small|(retiring)}}
+| data-sort-value="94.14" {{Party shading/Republican}} |94.14% R
+| {{USRaceRating|Lean|D|flip}}
+| {{USRaceRating|Likely|D|flip}}
+|-
+!25th
+| {{Party shading/Republican}} |[[Romaine Quinn]]<br />{{Small|(switched districts)}}
+| data-sort-value="56.99" {{Party shading/Republican}} |56.99% R
+| {{USRaceRating|Lean|R}}
+| {{USRaceRating|Likely|R}}
+|-
+!31st
+| {{Party shading/Democratic}} |[[Jeff Smith (Wisconsin politician)|Jeff Smith]]
+| data-sort-value="-50.42" {{Party shading/Democratic}} |50.42% D
+| {{USRaceRating|Lean|D}}
+| {{USRaceRating|Likely|D}}
+|}
+== Summary ==
+{| class="wikitable" style="text-align:center"
+! colspan="2" rowspan="3" |
+! colspan="2" |Party<div style="font-size:80%">(majority caucus shading)</div>
+! rowspan="3" |Total
+|- style="height:5px"
+| style="background-color:{{party color|Democratic Party (United States)}}" |
+| style="background-color:{{party color|Republican Party (United States)}}" |
+|-
+![[Wisconsin Republican Party|Democratic]]
+![[Wisconsin Democratic Party|Republican]]
+|-
+! colspan="2" nowrap="" |Last election (2024)
+|10
+|6
+|16
+|-
+! colspan="2" nowrap="" style="font-size:80%" |Total after last election (2024)
+|15
+| {{party shading/Republican}} |18
+|33
+|-
+| colspan="5" |
+|-
+! colspan="2" nowrap="" style="font-size:80%" |Total before this election
+|15
+|18
+|33
+|-
+! colspan="2" |Up for election
+!5
+!12
+!17
+|-
+! rowspan="4" style="font-size:80%" |of which:
+| nowrap="" style="font-size:80%" |Incumbent retiring
+|0
+|6
+|6
+|-
+| nowrap="" style="font-size:80%" |Vacated
+|0
+|0
+|0
+|-
+| nowrap="" style="font-size:80%" |Open
+|0
+|7
+|7
+|-
+| nowrap="" style="font-size:80%" |Unopposed
+|2
+|0
+|2<!--|-
+! nowrap style="background:#ccc" colspan=2 | This election
+!  
+!  
+!
+
+|-
+! nowrap style="font-size:80%"  colspan=2 | Change from last election
+|  
+|  
+|
+|-
+| colspan=5 |
+
+|-
+! nowrap style="font-size:80%" colspan=2 | Total after this election
+!  
+! 
+!
+
+|-
+! nowrap style="font-size:80%"  colspan=2 | Change in total
+|  
+|  
+|-->
+|}
+
+== Outgoing incumbents ==
+
+=== Retiring ===
+
+* [[Rob Hutton]] (R–[[Brookfield, Wisconsin|Brookfield]]), representing district 5 since [[2022 Wisconsin Senate election|2023]], is retiring.<ref name="hutton-retire">{{Cite news |date=January 22, 2026 |title=Hutton won't seek reelection |url=https://www.wispolitics.com/2026/alert-hutton-wont-seek-reelection/ |access-date=January 22, 2026 |work=[[WisPolitics]]}}</ref>
+* [[André Jacque]] (R–[[New Franken, Wisconsin|New Franken]]), representing district 1 since [[2018 Wisconsin Senate election|2019]], is retiring.<ref name="Jacque-retire">{{Cite news |date=April 30, 2026 |title=Jacque won't seek reelection |url=https://www.wispolitics.com/2026/jacque-wont-seek-reelection/ |access-date=April 30, 2026 |work=[[WisPolitics]]}}</ref>
+* [[Jesse James (Wisconsin politician)|Jesse James]] (R–[[Thorp, Wisconsin|Thorp]]), representing district 23 since 2023, is retiring.<ref name="james-retire">{{cite news|url= https://www.wpr.org/news/republican-sen-jesse-james-to-retire-from-wisconsin-legislature |title= Republican Sen. Jesse James to retire from Wisconsin Legislature |first= Rich |last= Kremer |date= April 14, 2026 |work= [[Wisconsin Public Radio]] |access-date= April 14, 2026 }}</ref>
+* [[Stephen Nass]] (R–[[Whitewater, Wisconsin|Whitewater]]), representing district 11 since [[2014 Wisconsin Senate election|2015]], is retiring.<ref name="nass-retire">{{Cite news |date=February 2, 2026 |title=Nass won't seek reelection |url=https://www.wispolitics.com/2026/alert-nass-wont-seek-reelection/ |access-date=February 2, 2026 |work=[[WisPolitics]]}}</ref>
+* [[Van Wanggaard]] (R–[[Racine, Wisconsin|Racine]]), representing district 21 since 2015, is retiring.<ref name="wanggaard retiring"/>
+* [[Devin LeMahieu]] (R–[[Oostburg, Wisconsin|Oostburg]]), representing district 9 since 2015, is retiring.<ref name="tmj4">{{Cite web |last=Rosen |first=Noa |date=2026-03-19 |title=Senate Majority Leader Devin LeMahieu says he will not seek re-election |url=https://www.tmj4.com/news/state-capitol/senator-devin-lemahieu-will-not-be-seeking-re-election-the-senator-announced |access-date=2026-04-21 |website=TMJ4 News |language=en}}</ref>
+
+== Incumbents and candidates ==
+{| class="wikitable sortable"
+|- valign="bottom"
+! colspan="1" rowspan="2" | Dist.
+! rowspan="2" | {{Abbr|2024<br/>Pres.|2024 Presidential election margin}}<ref name="statenav">{{cite web |title=Wisconsin - State Navigate |url=https://statenavigate.org/wisconsin/ |website=State Navigate |date=October 3, 2025 |access-date=26 November 2025}}</ref>
+! colspan="4" | Incumbent
+!This election<ref name="Tracker">{{Cite web |title=Wisconsin Elections Commission Candidates on Ballot By Election 2026 General Election Final |url=https://elections.wi.gov/media/39596/download |access-date=June 16, 2026 |website=[[Wisconsin Elections Commission]]}}</ref>
+|- valign="bottom"
+! Member
+! Party
+! First elected
+!Status <!--! Primary
+! General
+! Result-->
+!Declared candidate(s)
+|-
+![[Wisconsin's 1st Senate district|01]]
+| {{Shading PVI|R|20.3}}
+|{{sortname|André|Jacque}}
+| {{Party shading/Republican}} |Rep.
+|2018
+| {{Party shading/Hold}} |Incumbent retiring<ref name="Jacque-retire"/>
+|{{Plainlist|*{{Party stripe|Independent politician}}Mark Becker (Ind.)<ref name="Becker" >{{Cite web |date=April 17, 2026 |title=Kitchens faces challenge for Assembly, independent to run for Senate |url=https://www.greenbaypressgazette.com/story/news/local/door-co/news/2026/04/17/kitchens-faces-challenge-for-assembly-independent-to-run-for-senate/89650250007/ |access-date=April 22, 2026 |website=[[Green Bay Press-Gazette]]}}</ref>
+*{{Party stripe|Republican Party (US)}}Nic Cravillion (Rep.)<ref name="Cravillion">{{cite press release |url= https://www.wispolitics.com/2026/cravillion-campaign-new-frankens-nic-cravillion-enters-to-win-1st-senate-district-gop-primary/ |title=Cravillion campaign: New Franken's Nic Cravillion enters to win 1st Senate District GOP primary |date= May 4, 2026 |work= Kell Bales for State Senate |access-date= May 4, 2026 |via= [[Wispolitics]] }}</ref>
+}}
+|-
+![[Wisconsin's 3rd Senate district|03]]
+| {{Shading PVI|D|27.7}}
+|{{sortname|Tim|Carpenter}}
+| {{Party shading/Democratic}} |Dem.
+|2002
+|Incumbent running
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}[[Tim Carpenter]] (Dem.)<ref name="Tracker" />
+}}
+|-
+![[Wisconsin's 5th Senate district|05]]
+| {{Shading PVI|D|5.9}}
+|{{sortname|Rob|Hutton}}
+| {{Party shading/Republican}} |Rep.
+|2022
+| {{Party shading/Hold}} |Incumbent retiring<ref name="hutton-retire"/>
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}Mike Roberts (Rep.)<ref name="sd5roberts">{{cite press release |url= https://www.wispolitics.com/wp-content/uploads/2026/01/2601223Roberts.pdf |title= Seventh-Generation Wisconsinite and Small Business Owner Mike Roberts Announces Candidacy for Wisconsin State Senate to Replace Senator Rob Hutton. |date= January 23, 2026 |work= Mike Roberts for State Senate |access-date= January 25, 2026 |via= [[Wispolitics.com]] }}</ref>
+*{{Party stripe|Democratic Party (US)}}[[Robyn Vining]] (Dem.)<ref>{{cite web|url= https://www.robynforwi.com/ |title= Robyn Vining for State Senate |access-date= July 17, 2025 }}</ref><ref name="sd5vining">{{cite tweet|number= 1945956012315300002 |user= AJBayatpour |title= NOW: Democratic State Rep. Robyn Vining announces she's running for state Senate. She will challenge GOP Sen. Rob Hutton in a swing district that straddles Wauwatosa and Brookfield. Dems take the majority if the pick up two seats in 2026 |access-date= July 17, 2025 }}</ref>
+}}
+|-
+![[Wisconsin's 7th Senate district|07]]
+| {{Shading PVI|D|28.5}}
+|{{sortname|Chris|Larson}}
+| {{Party shading/Democratic}} |Dem.
+|2010
+|Incumbent running
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}[[Chris Larson]] (Dem.)<ref name="Tracker" />
+*{{Party stripe|Republican Party (US)}}Mike Moeller (Rep.)<ref name="Tracker" />
+}}
+|-
+![[Wisconsin's 9th Senate district|09]]
+| {{Shading PVI|R|15.7}}
+|{{sortname|Devin|LeMahieu}}
+| {{Party shading/Republican}} |Rep.
+|2014
+| {{Party shading/Hold}} |Incumbent retiring<ref name=tmj4/>
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}[[Amy Binsfeld]] (Rep.)<ref name="Binsfeld">{{Cite news |date=March 20, 2026 |title=Binsfeld enters race one day after LeMahieu says he won't seek reelection
+ |url=https://www.wbay.com/2026/03/20/binsfeld-enters-race-one-day-after-lemahieu-says-he-wont-seek-reelection/ |access-date=April 18, 2026 |work=[[WBAY]]}}</ref>
+*{{Party stripe|Independent politician}}Christian Ellis (Ind.)<ref name="Tracker" />
+}}
+|-
+![[Wisconsin's 11th Senate district|11]]
+| {{Shading PVI|R|28.0}}
+|{{sortname|Stephen|Nass}}
+| {{Party shading/Republican}} |Rep.
+|2014
+| {{Party shading/Hold}} |Incumbent retiring<ref name="nass-retire"/>
+|{{Plainlist|*{{Party stripe|Democratic Party (US)}}Adam Duda (Dem.)<ref name="Tracker" />
+*{{Party stripe|Republican Party (US)}}[[Ellen Schutt]] (Rep.)<ref name="schutt">{{Cite news |date=February 6, 2026 |title=Schutt campaign: Conservative fighter Ellen Schutt announces run for state Senate following Sen. Steve Nass's retirement |url=https://www.wispolitics.com/2026/schutt-campaign-conservative-fighter-ellen-schutt-announces-run-for-state-senate-following-sen-steve-nasss-retirement/ |access-date=February 9, 2026 |work=[[WisPolitics]]}}</ref>
+}}
+|-
+![[Wisconsin's 13th Senate district|13]]
+| {{Shading PVI|R|30.9}}
+|{{sortname|John|Jagler}}
+| {{Party shading/Republican}} |Rep.
+|2021 {{Small|(special)}}
+|Incumbent running
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}[[John Jagler]] (Rep.)<ref name="Tracker" />
+*{{Party stripe|Democratic Party (US)}}Sasha Ripley (Dem.)<ref name="sd13ripley">{{Cite web |date=October 13, 2025 |title=State Senate Democratic Committee: Marquette County educator, Sasha Ripley, announces campaign for Wisconsin's 13th State Senate District |url=https://www.wispolitics.com/2025/state-senate-democratic-committee-marquette-county-educator-sasha-ripley-announces-campaign-for-wisconsins-13th-state-senate-district/ |access-date=October 21, 2025 |website=[[WisPolitics]]}}</ref>
+}}
+|-
+![[Wisconsin's 15th Senate district|15]]
+| {{Shading PVI|D|7.7}}
+|{{sortname|Mark|Spreitzer}}
+| {{Party shading/Democratic}} |Dem.
+|2022
+|Incumbent running
+|{{Plainlist|
+*{{Party stripe|Independent politician}}Christopher Dean (Ind.)<ref name="Dean">{{Cite news |date=March 3, 2026 |title=Dean campaign: Christopher Dean announces run for 15th State Senate District seat |url=https://www.wispolitics.com/2026/dean-campaign-christopher-dean-announces-run-for-15th-state-senate-district-seat/ |access-date=March 6, 2026 |work=[[WisPolitics]]}}</ref>
+*{{Party stripe|Republican Party (US)}}Scott Fleming (Rep.)<ref name="Fleming">{{Cite news |date=April 28, 2026 |title=Fleming campaign: Scott Fleming to run for State Senate |url=https://www.wispolitics.com/2026/fleming-campaign-scott-fleming-to-run-for-state-senate/ |access-date=April 28, 2026 |work=[[WisPolitics]]}}</ref>
+*{{Party stripe|Democratic Party (US)}}[[Mark Spreitzer]] (Dem.)<ref name="Tracker" />
+}}
+|-
+![[Wisconsin's 17th Senate district|17]]
+| {{Shading PVI|D|1.0}}
+| {{sortname|Howard|Marklein}}
+| {{Party shading/Republican}} | Rep.
+|2014
+| Incumbent running 
+|{{Plainlist|*{{Party stripe|Democratic Party (US)}}[[Jenna Jacobson]] (Dem.)<ref name="sd17jacobson">{{cite news |last=Kaska |first=Jimmie |title=Jacobson announces state Senate run in southwestern Wisconsin |url=https://wmdxradio.com/news/2025/07/07/jacobson-announces-state-senate-run-in-southwestern-wisconsin |access-date=July 7, 2025 |work=Civic Media |date=July 7, 2025 |language=en}}</ref>
+*{{Party stripe|Republican Party (US)}}[[Howard Marklein]] (Rep.)<ref name="Marklein">{{Cite news |date=April 13, 2026 |title=Marklein campaign: Senator Howard Marklein announces bid for re-election to State Senate |url=https://www.wispolitics.com/2026/marklein-campaign-senator-howard-marklein-announces-bid-for-re-election-to-state-senate-3/ |access-date=April 13, 2026 |work=[[WisPolitics]]}}</ref>}}
+|-
+![[Wisconsin's 19th Senate district|19]]
+| {{Shading PVI|R|25.8}}
+|{{sortname|Rachael|Cabral-Guevara}}
+| {{Party shading/Republican}} |Rep.
+|2022
+|Incumbent running
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}[[Rachael Cabral-Guevara]] (Rep.)<ref name="Tracker" />
+*{{Party stripe|Democratic Party (US)}}Emily Tseffos (Dem.)<ref name="sd19tseffos">{{Cite web |date=November 9, 2025 |title=Emily Tseffos announced run for Senate District 19 |url=https://civicmedia.us/news/2025/11/09/emily-tseffos-announced-run-for-senate-district-19 |access-date=December 4, 2025 |website=CivicMediaUS}}</ref>
+}}
+|-
+![[Wisconsin's 21st Senate district|21]]
+| {{Shading PVI|D|1.2}}
+|{{sortname|Van H.|Wanggaard}}
+| {{Party shading/Republican}} |Rep.
+|2010{{efn|Removed from office by recall in 2012}}<br/ >2014
+| {{Party shading/Hold}} |Incumbent retiring<ref name="wanggaard retiring">{{cite news | title=Sen. Wanggaard: Announces Retirement | url= https://www.wispolitics.com/2026/sen-wanggaard-announces-retirement/ | website=WisPolitics | date=March 17, 2026 | access-date=March 17, 2026}}</ref>
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}Jim Croft (Rep.)<ref name="Croft">{{cite press release |url=https://www.wispolitics.com/2026/croft-campaign-announces-run-for-state-senate/ |title= Croft campaign: Announces run for State Senate |date= April 22, 2026 |work= Jim Croft for State Senate |access-date= April 22, 2026 |via= [[Wispolitics.com]] }}</ref>
+*{{Party stripe|Democratic Party (US)}}Trevor Jung (Dem.)<ref name="sd21jung">{{cite news |title=Trevor Jung, fiancé of 'Farmer Wants a Wife' star, is running to flip a state Senate seat |url=https://www.jsonline.com/story/news/politics/elections/2025/09/16/trevor-jung-launches-campaign-to-flip-racine-state-senate-seat-blue/86179150007/ |access-date=September 16, 2025 |work=[[Milwaukee Journal Sentinel]] |date=September 16, 2025}}</ref>
+}}
+|-
+![[Wisconsin's 23rd Senate district|23]]
+| {{Shading PVI|R|35.9}}
+| colspan="3" |None {{Small|(open seat)}}
+|No incumbent
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}Jeff Foster (Dem.)<ref name="Foster">{{Cite news |date=April 30, 2026 |title=Jeff Foster announces candidacy for State Senate District 23 |url=https://www.wsaw.com/2026/04/30/jeff-foster-announces-candidacy-state-senate-district-23/ |access-date=May 6, 2026 |work=[[WSAW-TV]]}}</ref>
+*{{Party stripe|Republican Party (US)}}[[Romaine Quinn]] (Rep.)<ref name="james-quinn">{{Cite news |date=October 17, 2025 |title=Senate shuffle: James moves to take on Smith in redrawn 31st; Quinn to run in 23rd |url=https://www.wispolitics.com/2025/senate-shuffle-james-moves-to-take-on-smith-in-redrawn-31st-quinn-to-run-in-23rd/ |access-date=October 20, 2025 |work=[[WisPolitics]]}}</ref>
+}}
+|-
+![[Wisconsin's 25th Senate district|25]]
+| {{Shading PVI|R|13.6}}
+| {{sortname|Romaine|Quinn}}
+| {{Party shading/Republican}} |Rep.
+|2022
+| {{Party shading/Hold}} |Running for 23rd district
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}Charly Ray (Dem.)<ref name="sd25ray">{{Cite web |date=November 26, 2025 |title=Bayfield County supervisor enters race for newly drawn 25th Senate District |url=https://www.apg-wi.com/spooner_advocate/news/local/bayfield-county-supervisor-enters-race-for-newly-drawn-25th-senate-district/article_dfd9471f-5b89-4c31-87c4-372fef90ff11.html |access-date=December 4, 2025 |website=[[Spooner Advocate]]}}</ref>
+*{{Party stripe|Republican Party (US)}}[[Erik Severson]] (Rep.)<ref name="sd25severson">{{cite news |last=Gendron |first=Michael |title=Former state representative announces Wisconsin 25th Senate District campaign |url=https://www.wdio.com/front-page/top-stories/former-state-representative-announces-wisconsin-25th-senate-district-campaign/ |access-date=October 27, 2025 |work=[[WDIO-DT]] |date=October 17, 2025}}</ref>
+}}
+|-
+![[Wisconsin's 27th State Senate district|27]]
+| {{Shading PVI|D|52.7}}
+|{{sortname|Dianne|Hesselbein}}
+| {{Party shading/Democratic}} |Dem.
+|2022
+|Incumbent running
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}[[Dianne Hesselbein]] (Dem.)<ref name="Tracker" />
+}}
+|-
+![[Wisconsin's 29th State Senate district|29]]
+| {{Shading PVI|R|19.3}}
+|{{sortname|Cory|Tomczyk}}
+| {{Party shading/Republican}} |Rep.
+|2022
+|Incumbent running
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}Gillian Battino (Dem.)<ref name="sd29battino">{{Cite web |date=November 11, 2025 |title=State Senate Democratic Committee: Gillian Battino announces candidacy for the 29th state senate district |url=https://www.wispolitics.com/2025/state-senate-democratic-committee-gillian-battino-announces-candidacy-for-the-29th-state-senate-district/ |access-date=December 4, 2025 |website=[[WisPolitics]]}}</ref>
+*{{Party stripe|Republican Party (US)}}[[Cory Tomczyk]] (Rep.)<ref name="Tomczyk">{{Cite news |date=April 16, 2026 |title=Sen. Tomczyk: Announces run for reelection to state Senate |url=https://www.wispolitics.com/2026/sen-tomczyk-announces-run-for-reelection-to-state-senate/ |access-date=April 16, 2026 |work=[[WisPolitics]]}}</ref>
+}}
+|-
+! rowspan="2" | [[Wisconsin's 31st State Senate district|31]]
+| rowspan="2" {{Shading PVI|D|2.2}}
+|{{sortname|Jeff|Smith|Jeff Smith (Wisconsin politician)}}
+| {{Party shading/Democratic}} |Dem.
+|2018
+|Incumbent running
+| rowspan="2" |{{Plainlist|
+*{{Party stripe|Republican Party (US)}}Michele Magadance Skinner (Rep.)<ref name="Skinner">{{Cite news |date=April 14, 2026 |title=Skinner campaign: To run for Wisconsin state Senate |url=https://www.wispolitics.com/2026/skinner-campaign-to-run-for-wisconsin-state-senate/ |access-date=April 14, 2026 |work=[[WisPolitics]]}}</ref>
+*{{Party stripe|Democratic Party (US)}}[[Jeff Smith (Wisconsin politician)|Jeff Smith]] (Dem.)<ref name="sd31smith">{{Cite news |date=July 15, 2025 |title=TUE AM Update: Smith 'absolutely running' for reelection to Senate as fundraising picks up |url=https://www.wispolitics.com/2025/tue-am-update-smith-absolutely-running-for-reelection-to-senate-as-fundraising-picks-up/ |url-access=subscription |access-date=July 15, 2025 |work=[[WisPolitics]]}}</ref>
+}}
+|-
+|{{sortname|Jesse|James|Jesse James (Wisconsin politician)}}{{efn|Redistricted from the 23rd district.}}
+| {{Party shading/Republican}} |Rep.
+|2022
+| {{Party shading/Hold}} |Incumbent retiring<ref name="james-retire"/>
+|-
+![[Wisconsin's 33rd State Senate district|33]]
+| {{Shading PVI|R|33.7}}
+|{{sortname|Chris|Kapenga}}
+| {{Party shading/Republican}} |Rep.
+|2015 {{Small|(special)}}
+|Incumbent running
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}[[Chris Kapenga]] (Rep.)<ref name="Tracker" />
+*{{Party stripe|Democratic Party (US)}}Mike Van Someren (Dem.)<ref name="sd33vansomeren">{{Cite web |date=August 13, 2025 |title=State Senate Democratic Committee: Mike Van Someren announces campaign for Wisconsin's 33rd Senate District |url=https://www.wispolitics.com/2025/state-senate-democratic-committee-mike-van-someren-announces-campaign-for-wisconsins-33rd-senate-district/ |access-date=August 13, 2025 |website=[[WisPolitics]]}}</ref>
+}}
+|}
+
+==Detailed results==
+===District 1===
+Incumbent Republican [[André Jacque]] has declined to seek re-election. Four Republicans filed to succeed him, Jacque's district director Nic Cravillion, political director Katie Baney, chair of the Republican Party of Calumet County Barbara Bittner, and farmer Jacob VandenPlas. Throughout the campaign the four campaigns ran on similar conservative issues, differentiating each other on certain themes and backgrounds.<ref name="WisWatch">{{Cite news |last1=Elwood |first1=Zoey |last2=Lopz-Stane |first2=Audrey |date=July 20, 2026 |title=As Democrats aim to retake the Wisconsin Legislature, here are the races we're watching in the Aug. 11 primary |url=https://wisconsinwatch.org/2026/07/wisconsin-election-primary-democrat-republican-legislature-assembly-senate-races-to-watch-2026/ |access-date=August 4, 2026 |work=[[Wisconsin Watch]]}}</ref> Cravillion's campaign had a focus on lowering taxes and lowering spending, and has received the support of several elected officials in the district, including former senator [[Alan Lasee]], state representative [[Garey Bies]], and outgoing senator Jacque.<ref>{{Cite web |date=July 27, 2026 |title=Cravillion campaign: Senator Lasee and Representative Bies endorse Nic Cravillion for Senate |url=https://www.wispolitics.com/2026/cravillion-campaign-senator-lasee-and-representative-bies-endorse-nic-cravillion-for-senate/ |access-date=August 4, 2026 |website=[[WisPolitics]]}}</ref><ref>{{Cite web |date=August 4, 2026 |title=Sen. Jacque: Sen. André Jacque endorses Nic Cravillion for Wisconsin's 1st Senate District |url=https://www.wispolitics.com/2026/sen-jacque-sen-andre-jacque-endorses-nic-cravillion-for-wisconsins-1st-senate-district/ |access-date=August 4, 2026 |website=[[WisPolitics]]}}</ref> Baney's campaign has expressed her support for the [[Make America Healthy Again]] movement, school choice,<ref name="WisWatch" /> and the [[Second Amendment to the United States Constitution|2nd amendment]]<ref name="WisExaminer">{{Cite news |last=Spears |first=Baylor |date=August 4, 2026 |title=Legislative primaries to watch in upcoming August elections |url=https://wisconsinexaminer.com/2026/08/04/legislative-primaries-to-watch-in-upcoming-august-elections/ |access-date=August 4, 2026 |work=[[Wisconsin Examiner]]}}</ref> while garnering support from various conservative activist organizations in the state, including the [[NRA Political Victory Fund]],<ref>{{Cite web |date=July 14, 2026 |title=Baney campaign: Katie Baney becomes only NRA-endorsed candidate in Wisconsin's First Senate District race |url=https://www.wispolitics.com/2026/baney-campaign-katie-baney-becomes-only-nra-endorsed-candidate-in-wisconsins-first-senate-district-race/ |access-date=August 4, 2026 |website=[[WisPolitics]]}}</ref> Wisconsin Family Action PAC,<ref>{{Cite web |date=June 29, 2026 |title=Wisconsin Family Action PAC: Wisconsin Family Action PAC endorsements |url=https://www.wispolitics.com/2026/wisconsin-family-action-pac-wisconsin-family-action-pac-endorsements/ |access-date=August 4, 2026 |website=[[WisPolitics]]}}</ref> and [[Turning Point Action]].<ref>{{Cite web |date=July 21, 2026 |title=Baney campaign: Turning Point Action endorses Katie Baney for State Senate District 1 |url=https://www.wispolitics.com/2026/baney-campaign-turning-point-action-endorses-katie-baney-for-state-senate-district-1/ |access-date=August 4, 2026 |website=[[WisPolitics]]}}</ref> Bittner, notably, made one focus of her campaign support for the lapsed Knowles-Nelson Stewardship Program, considered a Democratic issue in the legislature. VandenPlas has made veterans issues a central theme of his campaign.<ref name="WisWatch" /> Cravillion won the nomination, defeating Bittner by a 16-point margin.
+
+Cravillion will face Independent, [[Luxemburg, Wisconsin|Luxemburg]] small business owner Mark Becker is running in the general election.<ref name="Becker" /> Previously, Democrat Sean Grorich ran for the district, but withdrew and endorsed Becker.<ref name="grorich-announce">{{Cite web |date=September 29, 2025 |title=State Senate Democratic Committee: Sturgeon Bay business owner Sean Grorich announces campaign for Wisconsin State Senate in the 1st District |url=https://www.wispolitics.com/2025/state-senate-democratic-committee-sturgeon-bay-business-owner-sean-grorich-announces-campaign-for-wisconsin-state-senate-in-the-1st-district/ |access-date=September 30, 2025 |website=[[WisPolitics]]}}</ref><ref name="Becker" />
+[[File:2026 Wisconsin's 1st Senate district Republican primary election results by county.svg|thumb|County results:{{legend|#FFC8CD|Cravillion—30–40%}}{{legend|#FFB2B2|Cravillion—40–50%}}
+
+{{legend|#D75D5D|Cravillion—60–70%}}{{legend|#FEE5D5|Bittner—30–40%}}{{legend|#FFB380|Bittner—50–60%}}]]
+{{Election box begin no change|title=District 1 Republican primary<ref name="primaryresults">{{cite web |title=Canvass Results for 2026 Partisan Primary - 8/11/2026 |url=https://elections.wi.gov/sites/default/files/documents/August%202026%20Partisan%20Primary_Summary%20Results.pdf |website=[[Wisconsin Elections Commission]]|date=August 27, 2026}}</ref>}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Nic Cravillion|votes=9,264|percentage=40.69}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Barbara Bittner|votes=5,727|percentage=25.15}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Katie Baney|votes=4,915|percentage=21.59}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Jacob VandenPlas|votes=2,848|percentage=12.51}}
+{{Election box write-in with party link no change|votes=14|percentage=0.06}}
+{{Election box total no change|votes=22,768|percentage=100.0}}
+{{Election box end}}
+
+{{Election box begin no change|title=District 1 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Nic Cravillion|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Independent politician|candidate=Mark Becker|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}{{Clear}}
+
+===District 3===
+Incumbent Democrat [[Tim Carpenter]] is running for re-election unopposed.
+{{Election box begin no change|title=District 3 general election results}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Tim Carpenter]] (incumbent)|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+===District 5===
+Incumbent Republican [[Rob Hutton]] has declined to seek re-election. State representative [[Robyn Vining]] (D–Wauwatosa) and Republican—Pewaukee small business owner Mike Roberts—have announced to run for the seat.<ref name="hutton-retire"/><ref name="sd5roberts"/><ref name="sd5vining"/>
+
+Under Wisconsin's 2024 maps, the 5th Senate district comprises parts of western Milwaukee County, and eastern Waukesha County. It includes the cities of Brookfield and Pewaukee, and the villages of Elm&nbsp;Grove and Pewaukee, as well as most of the cities of Wauwatosa and West Allis, and parts of the cities of Milwaukee and Waukesha.<ref>{{cite web|url= https://maps.legis.wisconsin.gov/?sen=5&single=y |title= Wisconsin Legislative Districts - Senate District 5 Boundaries |website= [[Wisconsin Legislature]] |access-date= January 25, 2026 }}</ref> These western Milwaukee suburbs and Waukesha-area exurbs were a Republican stronghold as recently as 2014, but have moved steadily away from the Republicans since the election of Donald Trump. The 5th Senate district is a top pickup target for Wisconsin Democrats in 2026.<ref name="hutton-retire"/>
+{{Election box begin no change|title=District 5 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Mike Roberts|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Robyn Vining]]|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=105,459|percentage=100.0}}
+{{Election box end}}
+
+===District 7===
+Incumbent Democrat [[Chris Larson]] is running for re-election. He will face Republican Mike Moeller.
+{{Election box begin no change|title=District 7 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Chris Larson]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Mike Moeller|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+===District 9===
+Incumbent Republican and majority leader [[Devin LeMahieu]] has declined to seek re-election.<ref name="tmj4" /> Republican former state representative [[Amy Binsfeld]] has announced she will run to succeed LeMahieu. She will face Independent Christian Ellis in the general election.
+{{Election box begin no change|title=District 9 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Amy Binsfeld]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Independent politician|candidate=Christian Ellis |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+===District 11===
+Incumbent Republican [[Stephen Nass]] has announced he will not seek re-election.<ref name="nass-retire"/> Three Republican candidates have announced a campaign to succeed Nass&mdash;former state representative [[Ellen Schutt]],<ref name="schutt"/> Army veteran Nick Polce,<ref name="Polce">{{Cite news |date=April 25, 2026 |title=Polce campaign: US Army Green Beret veteran suspends lieutenant governor campaign, announces candidacy for Wisconsin State Senate District 11 to serve his home community |url=https://www.wispolitics.com/2026/polce-campaign-us-army-green-beret-veteran-suspends-lieutenant-governor-campaign-announces-candidacy-for-wisconsin-state-senate-district-11-to-serve-his-home-community/ |access-date=April 25, 2026 |work=[[WisPolitics]]}}</ref> and former Kenosha County Republican chair Sandy Weidmeyer;<ref name="weidmeyer">{{Cite news |date=February 28, 2026 |title=Wiedmeyer campaign: Action-oriented leader announces bid for state Senate
+ |url=https://www.wispolitics.com/2026/wiedmeyer-campaign-action-oriented-leader-announces-bid-for-state-senate/ |access-date=March 6, 2026 |work=[[WisPolitics]]}}</ref> Two Democratic candidates, Steven Doelder and Adam Duda, have announced campaigns for this seat.
+{{Election box begin no change|title=District 11 Republican primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Ellen Schutt]]|votes=8,961|percentage=44.29}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Sandy Wiedmeyer|votes=7,270|percentage=35.93}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Nick Polce|votes=3,984|percentage=19.69}}
+{{Election box write-in with party link no change|votes=17|percentage=0.08}}
+{{Election box total no change|votes=20,232|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 11 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Adam Duda|votes=7,807|percentage=58.39}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Steven J. Doelder|votes=5,536|percentage=41.40}}
+{{Election box write-in with party link no change|votes=28|percentage=0.21}}
+{{Election box total no change|votes=13,371|percentage=100.0}}
+{{Election box end}}
+
+{{Election box begin no change|title=District 11 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Ellen Schutt]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Adam Duda |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+===District 13===
+Incumbent Republican [[John Jagler]] is running for re-election. He will face Democrat Sasha Ripley.<ref name="sd13ripley" /> Initially, one independent candidate, Beaver Dam city council member Jeff Bierman,<ref name="sd13bierman">{{cite news|url= https://dailydodge.com/bierman-launches-district-13-senate-bid/ |title= Bierman Launches District 13 Senate Bid |date= January 25, 2026 |work= Daily Dodge |access-date= January 25, 2026 }}</ref> announced a campaign but did not submit paperwork to get on the ballot.
+{{Election box begin no change|title=District 13 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[John Jagler]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Sasha Ripley|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+===District 15===
+Incumbent Democrat [[Mark Spreitzer]] is running for re-election. He will face Republican Scott Fleming and independent Christopher Dean.{{Election box begin no change|title=District 15 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Mark Spreitzer]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Independent politician|candidate=Christopher Dean|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Scott Fleming|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+===District 17===
+[[File:2026 Wisconsin's 17th Senate district Democratic primary election results by county.svg|thumb|County results:{{legend|#7996E2|Jacobson—50–60%}}{{legend|#6674DE|Jacobson—60–70%}}]]
+Incumbent Republican [[Howard Marklein]] is running for re-election. Three Democratic candidates announced to run for the seat: state representative [[Jenna Jacobson]] (D–[[Oregon, Wisconsin|Oregon]]), [[New Glarus, Wisconsin|New&nbsp;Glarus]] child care advocate Corrine Hendrickson, and [[Potosi, Wisconsin|Potosi]] small business owner Lisa White.<ref name="sd17hendrickson">{{cite news |last=Gunn |first=Erik |title=Child care advocate Corrine Hendrickson officially enters Senate 17th District contest |url=https://wisconsinexaminer.com/2025/09/18/child-care-advocate-corrine-hendrickson-officially-enters-senate-17th-district-contest/ |access-date=December 4, 2025 |work=[[Wisconsin Examiner]] |date=September 18, 2025}}</ref><ref name="sd17jacobson" /><ref name="sd17white">{{cite news |last=Spears |first=Baylor |title=Democratic Rep. Jenna Jacobson launches challenge to one of GOP's top senators |url=https://wisconsinexaminer.com/2025/07/08/democratic-rep-jenna-jacobson-launches-challenge-to-one-of-gops-top-senators/ |access-date=July 8, 2025 |work=Wisconsin Examiner |date=July 8, 2025}}</ref> Jacobson won the primary by a 31-point margin and will face Marklein in the general election.
+{{Election box begin no change|title=District 17 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Jenna Jacobson]]|votes=13,816|percentage=57.25}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Corrine Hendrickson|votes=6,454|percentage=26.75}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Lisa Rose White|votes=3,847|percentage=15.94}}
+{{Election box write-in with party link no change|votes=14|percentage=0.06}}
+{{Election box total no change|votes=24,131|percentage=100.0}}
+{{Election box end}}
+
+{{Election box begin no change|title=District 17 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Howard Marklein]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Jenna Jacobson]]|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+===District 19===
+Incumbent Republican [[Rachael Cabral-Guevara]] is running for re-election. She will face Democrat and rural organizer Emily Tseffos.<ref name="sd19tseffos"/>{{Election box begin no change|title=District 19 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Rachael Cabral-Guevara]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Emily Tseffos|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+===District 21===
+Incumbent Republican [[Van H. Wanggaard]] has announced he will not seek reelection.<ref name="wanggaard retiring"/> One Democratic candidate&mdash;Racine transit director Trevor Jung<ref name="sd21jung"/>&mdash;and one Republican candidate&mdash;Franklin businessman Jim Croft<ref name="Croft"/>&mdash;have announced to run for this seat.{{Election box begin no change|title=District 21 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Jim Croft|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Trevor Jung|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+===District 23===
+Incumbent Republican [[Jesse James (Wisconsin politician)|Jesse James]] has declined to seek re-election after being drawn out of this district due to redistricting.<ref name="james-retire"/> Twenty-fifth district incumbent, Republican [[Romaine Quinn]], was drawn into this district and is running for re-election.<ref name="james-quinn"/> Two Democratic candidates, former social worker Jeff Foster and Richard Pulcher, have announced to run for the seat.
+{{Election box begin no change|title=District 23 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Jeff Foster|votes=8,122|percentage=67.32}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Richard Pulcher|votes=3,925|percentage=32.53}}
+{{Election box write-in with party link no change|votes=17|percentage=0.14}}
+{{Election box total no change|votes=12,064|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 23 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Romaine Quinn]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Jeff Foster|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+===District 25===
+{{Switcher|[[File:2026 Wisconsin's 25th Senate district Republican primary election results by county.svg|thumb|Results by county: {{legend|#E27F7F|Severson—50–60%}} {{legend|#D72F30|Severson—70–80%}}{{legend|#FFB380|Sapik—50–60%}}{{legend|#FF9955|Sapik—60–70%}}]]|Results by county|[[File:2026 Wisconsin's 25th Senate district Republican primary election results by precinct.svg|thumb|Results by precinct: {{legend|#E27F7F|Severson—50–60%}} {{legend|#D75D5D|Severson—60–70%}} {{legend|#D72F30|Severson—70–80%}} {{legend|#C21B18|Severson—80–90%}}{{legend|#FFB380|Sapik—50–60%}} {{legend|#FF9955|Sapik—60–70%}} {{legend|#FF7F2A|Sapik—70–80%}} {{legend|#FF6600|Sapik—80–90%}}]]|Results by precinct|}}
+Incumbent Republican [[Romaine Quinn]] was drawn out of this district due to redistricting and is running for re-election in the 23rd district instead.<ref name="james-quinn" /> Two Republican candidates—former state representatives [[Angie Sapik]] (R–[[Lake Nebagamon, Wisconsin|Lake&nbsp;Nebagamon]]) and [[Erik Severson]] (R–[[Alden, Wisconsin|Alden]]) ran for the nomination.<ref name="sd25sapik">{{cite news |last=Ornat |first=Marisa |title=Angie Sapik announced run for State Senate district 25 seat |url=https://www.northernnewsnow.com/2025/10/23/angie-sapik-announced-run-state-senate-district-25-seat/ |access-date=October 27, 2025 |work=[[Northern News Now]] |date=October 22, 2025}}</ref><ref name="sd25ray" /> During the campaign, the two candidates ran on similar conservative platforms, vowing to end the 400-year property tax increases that arose from governor Tony Evers’ 2023 partial budget veto,<ref name=":4">{{Cite news |last=Washington |first=Robin |date=August 4, 2026 |title=GOP primary candidate for 25th Senate District Angie Sapik calls for tighter data center controls, rejects regional tax proposals |url=https://www.wpr.org/news/gop-primary-candidate-for-25th-senate-district-angie-sapik-calls-for-tighter-data-center-controls-rejects-regional-tax-proposals |access-date=August 20, 2026 |work=[[Wisconsin Public Radio]]}}
+
+{{Cite news |last=Washington |first=Robin |date=August 4, 2026 |title=Former lawmaker, ER doctor Erik Severson says property taxes, not legal marijuana, should top Senate agenda |url=https://www.wpr.org/news/former-lawmaker-er-doctor-erik-severson-says-property-taxes-not-legal-marijuana-should-top-senate-agenda |access-date=August 20, 2026 |work=[[Wisconsin Public Radio]]}}</ref> supporting returning the state surplus to taxpayers, as well as supporting local communities cooperating with ICE.<ref name=":5">{{Cite news |last=Carlson |first=Grace |date=August 3, 2026 |title=Primary interview series: Former lawmakers Sapik, Severson vie for GOP nomination in 25th SD primary |url=https://pro.stateaffairs.com/wi/interviews/primary-interview-series-former-lawmakers-sapik-severson-vie-for-gop-nomination-in-25th-sd-primary |access-date=August 20, 2026 |work=State Affairs Pro-Wisconsin / [[WisPolitics]]}}</ref> The two candidates also supported legislation to hold AI companies liable for harm they cause and increasing funding for rural defense lawyers.<ref name=":4" /> Both candidates also rejected a moratorium on new AI data centers in favor of further regulations, while Sapik criticized Severson, who she claimed was financially backed by data center interests from former state representative [[Adam Jarchow]].<ref name=":6">{{Cite news |last=Kremer |first=Rich |date=August 19, 2026 |title=Insurgent Republicans lose northern Wisconsin primaries for Legislature |url=https://www.wpr.org/news/insurgent-republicans-lose-northern-wisconsin-primaries-legislature |access-date=August 20, 2026 |work=[[Wisconsin Public Radio]]}}</ref> One area the two candidates differed was on the status of the Knowles-Nelson Stewardship fund, with Sapik supporting its renewal while Severson opposed it.<ref name=":5" /> Severson also received support from several established Republican figures, including Senate president [[Mary Felzkowski]] and former representative [[Michelle Litjens]], the wife of Speaker [[Robin Vos]].<ref name=":6" /> Severson defeated Sapik by a seven-point margin.
+
+Severson will face Democratic candidate and Bayfield County supervisor Charly Ray in the general election.<ref name="sd25severson" /> While the district leans Republican, the race has potential to be competitive for Democrats.<ref name="WisWatch" />
+{{Election box begin no change|title=District 25 Republican primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Erik Severson]]|votes=13,220|percentage=53.88}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Angie Sapik]]|votes=11,302|percentage=46.06}}
+{{Election box write-in with party link no change|votes=14|percentage=0.06}}
+{{Election box total no change|votes=24,536|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 25 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Erik Severson]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Charly Ray|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+===District 27===
+Incumbent Democrat and minority leader [[Dianne Hesselbein]] is running for re-election. She will face progressive activist and scholar Nathan Kalmoe, who is running a write-in campaign.<ref>{{Cite web |date=September 6, 2026 |title= Ballotpedia - Nathan Kalmoe|url=https://ballotpedia.org/Nathan_Kalmoe |access-date=September 6, 2026 |website=Ballotpedia}}</ref><ref>{{Cite web |date=September 6, 2026 |title=Nathan Kalmoe for WI State Senate |url=https://www.nathan-kalmoe.com/ |access-date=Sep 6, 2026 |website=Nathan Kalmoe for WI State Senate}}</ref>{{Election box begin no change|title=District 27 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Dianne Hesselbein]] (incumbent)|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=68,276|percentage=100.0}}
+{{Election box end}}
+
+===District 29===
+Incumbent Republican [[Cory Tomczyk]] is running for re-election. He will face Democrat and retired Wausau radiologist Gillian Battino.<ref name="sd29battino"/>
+{{Election box begin no change|title=District 29 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Cory Tomczyk]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Gillian Battino|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+===District 31===
+Incumbent Democrat [[Jeff Smith (Wisconsin politician)|Jeff Smith]] has announced he will seek re-election.<ref name="sd31smith"/> Twenty-third district incumbent, Republican [[Jesse James (Wisconsin politician)|Jesse James]], was drawn into this district but opted to retire rather than run in an incumbent-vs-incumbent matchup.<ref name="james-retire"/> One Republican candidate&mdash;Eau&nbsp;Claire county supervisor Michele Magadance Skinner&mdash;has announced to run for this seat.<ref name="Skinner" />
+{{Election box begin no change|title=District 31 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Jeff Smith (Wisconsin politician)|Jeff Smith]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Michele Magadance Skinner|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+===District 33===
+Incumbent Republican, and former Senate president, [[Chris Kapenga]] is running for re-election. He will face Democrat and [[Delafield, Wisconsin|Delafield]] attorney Mike Van Someren.<ref name="sd33vansomeren"/> As part of his re-election bid, Kapenga is also running in the special election for Waukesha county executive, and has said if elected, he would resign his Senate seat in January 2027.<ref>{{Cite news |last=Kremer |first=Rich |date=July 16, 2026 |title=State Sen. Chris Kapenga running for Waukesha County executive |url=https://www.wpr.org/news/chris-kapenga-running-waukesha-county-executive |access-date=August 4, 2026 |work=[[Wisconsin Public Radio]]}}</ref>
+{{Election box begin no change|title=District 33 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Chris Kapenga]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Mike Van Someran|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+== See also ==
+
+* [[Redistricting in Wisconsin]]
+** ''[[Clarke v. Wisconsin Elections Commission]]''
+* [[2026 Wisconsin elections]]
+** [[2026 Wisconsin State Assembly election]]
+* [[2026 United States elections]]
+* [[Elections in Wisconsin]]
+* [[Wisconsin State Senate]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+* [https://elections.wi.gov Wisconsin Elections Commission]
+* {{Ballotpedia|Wisconsin|Wisconsin}}
+
+{{2026 United States elections}}
+{{Wisconsin}}
+
+[[Category:2026 Wisconsin elections|Senate]]
+[[Category:Wisconsin Senate elections|2026]]
+[[Category:2026 state legislature elections in the United States|Wisconsin Senate election]]

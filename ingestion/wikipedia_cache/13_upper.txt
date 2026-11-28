@@ -1,0 +1,776 @@
+<!-- title: 2026 Georgia State Senate election -->
+{{Short description|none}}
+<!-- "none" is preferred when the title is already sufficiently detailed; see [[WP:SDNONE]] -->
+{{distinguish|text=the [[2026 United States Senate election in Georgia]]}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=June 2025}}
+{{Infobox election
+| election_name = {{nowrap|2026 Georgia State Senate election}}
+| country = Georgia (U.S. state)
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Georgia State Senate election
+| previous_year = 2024
+| next_election = 2028 Georgia State Senate election
+| next_year = 2028
+| seats_for_election = All 56 seats in the [[Georgia Senate]]
+| majority_seats = 29
+| election_date = {{Start date|2026|11|03}}
+| image1 = Member of the Georgia State Senate Jason Raul Anavitarte (cropped).jpg
+| leader1 = [[Jason Anavitarte]]
+| party1 = Georgia Republican Party
+| leaders_seat1 = 31st
+| leader_since1 = June 17, 2025
+| last_election1 = 33 seats, 55.67%
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = Member of the Georgia State Senate Harold Vernon Jones II (cropped).jpg
+| leader2 = [[Harold V. Jones II]]
+| party2 = Democratic Party of Georgia
+| leaders_seat2 = 22nd
+| leader_since2 = January 13, 2025
+| last_election2 = 23 seats, 44.33%
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = 2026 Georgia State Senate election.svg
+| map_size = 400px
+| map_caption = '''Results:'''<br/>{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring}}<br/>{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}}<br />{{legend0|#808080|Vacant}}
+| title = Majority Leader
+| posttitle = 
+| before_election = [[Steve Gooch]] (retiring)
+| before_party = Republican Party of Florida
+| after_election = 
+| after_party = 
+| turnout = 
+| seats_before1 = '''33'''
+| seats_before2 = 23
+| 1data1 = 14
+| 1data2 = 6
+| 1data4 = 0
+| 1blank = 
+| party4 = 
+| last_election4 = 
+| seats_before4 = 
+| seats_needed1 = {{steady}}
+| seats_needed2 = {{increase}} 6
+| seats_needed4 = 
+}}
+{{ElectionsGA}}
+The '''2026 elections for the Georgia Senate''' will take place on Tuesday, November 3, 2026, to elect state [[Georgia Senate|senators]] from all 56 districts.
+{{toclimit|2}}
+
+==Retirements==
+===Democratic===
+* [[Georgia's 10th Senate district|District 10]]: [[Emanuel Jones]] is running for the U.S. House of Representatives.<ref>{{cite web | url=https://www.ajc.com/politics/politically-georgia/emanuel-jones-to-challenge-david-scott-for-atlanta-area-congressional-seat/M2L2IPHXT5DRDBPEWR2VJPVXJM/ | title=Emanuel Jones to challenge David Scott for Atlanta-area congressional seat | work=The Atlanta Journal-Constitution | last1=Bluestein | first1=Greg | last2=Mitchell | first2=Tia | last3=Murphy | first3=Patricia | last4=Beam | first4=Adam }}</ref>
+* [[Georgia's 14th Senate district|District 14]]: [[Josh McLaurin]] is running for [[2026 Georgia lieutenant gubernatorial election|Lieutenant Governor]].<ref>{{cite web | url=https://apnews.com/article/georgia-democrat-josh-mclaurin-lieutenant-governor-election-5c3fda87c6f6c295db5b2547d906b79e | title=Democrat Josh McLaurin announces run for Georgia lieutenant governor in 2026 | website=[[Associated Press News]] | date=May 5, 2025 }}</ref>
+
+===Republican===
+* [[Georgia's 19th Senate district|District 19]]: [[Blake Tillery]] is running for Lieutenant Governor.<ref>{{cite news |last1=Lasseter |first1=Evan |title=Republican Blake Tillery announces bid for Lt. Gov.; pledges to cut state income tax |url=https://www.savannahnow.com/story/news/state/2025/08/11/georgia-republican-state-sen-blake-tillery-launches-lt-gov-campaign/85607804007/ |access-date=August 11, 2025 |work=Savannah Morning News |date=August 11, 2025}}</ref>
+* [[Georgia's 27th Senate district|District 27]]: [[Greg Dolezal]] is running for Lieutenant Governor.<ref>{{cite news |last1=Kramon |first1=Charlotte |title=Republican state Sen. Greg Dolezal enters Georgia's lieutenant governor race |url=https://apnews.com/article/georgia-lieutenant-governor-dolezal-trump-55cefb7d889f49a61b3856b133ab0f3e |access-date=September 30, 2025 |work=[[Associated Press]] |date=September 30, 2025 |language=en}}</ref>
+* [[Georgia's 42nd Senate district|District 42]]: [[Brian Strickland]] is running for Attorney General.<ref>{{cite web | url=https://www.ajc.com/politics/2025/06/gops-brian-strickland-begins-campaign-for-georgia-attorney-general/ | title=GOP's Brian Strickland begins campaign for Georgia attorney general | work=The Atlanta Journal-Constitution | last1=Baruchman | first1=Michelle }}</ref>
+* [[Georgia's 46th Senate district|District 46]]: [[Bill Cowsert]] is running for [[2026 Georgia Attorney General election|Attorney General]].<ref>{{cite web | url=https://georgiarecorder.com/briefs/republican-state-sen-bill-cowsert-enters-race-to-become-georgias-next-attorney-general/ | title=Republican state Sen. Bill Cowsert enters race to become Georgia's next attorney general • Georgia Recorder }}</ref>
+*[[Georgia's 51st Senate district|District 51]]: [[Steve Gooch]] is running for Lieutenant Governor.<ref>{{cite web | url=https://www.ajc.com/politics/georgia-senate-gop-leader-launches-campaign-for-lieutenant-governor/XKDNXF7BZBAM5HXSLG3OQQO464/ | title=Georgia Senate Republican leader launches campaign for lieutenant governor | work=The Atlanta Journal-Constitution | last1=Prabhu | first1=Maya }}</ref>
+
+== Special elections ==
+Five special elections were held during the [[158th Georgia General Assembly]].
+
+===2025===
+====Senate district 21====
+A special election was held on August 21, 2025, in [[Georgia's 21st Senate district|Senate District 21]] to fill the vacancy left by Republican [[Brandon Beach]]'s resignation on May 4, 2025, to become [[Treasurer of the United States|treasurer of the United States]]. As no candidate received more than 50% of the vote, a runoff election between Democrat Debra Shigley and Republican [[Jason Dickerson]] was held on September 23, 2025, with Dickerson winning to serve the remainder of the 158th Georgia State Senate.<ref>{{cite web|url=https://georgiarecorder.com/2025/08/26/live-results-for-georgias-special-state-senate-election/|title=Georgia state Senate election to replace former Sen. Brandon Beach goes to a September runoff|date=August 26, 2025|last=Homan|first=Maya|website=[[Georgia Recorder]]}}</ref>
+
+{{main|2025 Georgia state elections#State legislative special elections}}
+{{Election box begin no change|title=Senate district 21 special election<ref>{{cite web |title=Results for State Senate District 21 |website=Office of the Secretary of State |date=2025-09-04 |url=https://results.sos.ga.gov/results/public/Georgia/elections/SpecialElection82625Recount |access-date=2026-05-19}}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Georgia|candidate=Debra Shigley|votes=8,444|percentage=39.52}}
+{{Election box winning candidate with party link no change|party=Georgia Republican Party|candidate=[[Jason Dickerson|Jason T. Dickerson]]|votes=3,709|percentage=17.36}}
+{{Election box candidate with party link no change|party=Georgia Republican Party|candidate=Steve West|votes=3,642|percentage=17.04}}
+{{Election box candidate with party link no change|party=Georgia Republican Party|candidate=Brian Will|votes=2,192|percentage=10.26}}
+{{Election box candidate with party link no change|party=Georgia Republican Party|candidate=Brice Futch|votes=1,749|percentage=8.19}}
+{{Election box candidate with party link no change|party=Georgia Republican Party|candidate=Lance Calvert|votes=1,424|percentage=6.66}}
+{{Election box candidate with party link no change|party=Georgia Republican Party|candidate=Stephanie Donegan|votes=207|percentage=0.97}}
+{{Election box total no change|votes=21,367|percentage=100.00}}
+{{Election box end}}
+
+{{Election box begin no change|title=Senate district 21 special election runoff<ref>{{Cite web |title=September 23rd, 2025 - Runoffs |website=Office of the Secretary of State |date=2025-09-23 |url=https://results.sos.ga.gov/results/public/Georgia/elections/SpecialElectionDistrict21Runoff92325 |access-date=2026-05-19}}</ref>}}
+{{Election box winning candidate with party link no change|party=Georgia Republican Party|candidate=[[Jason Dickerson|Jason T. Dickerson]]|votes=19,065|percentage=61.46}}
+{{Election box candidate with party link no change|party=Democratic Party of Georgia|candidate=Debra Shigley|votes=11,955|percentage=38.54}}
+{{Election box total no change|votes=31,020|percentage=100.00}}
+{{Election box hold with party link no change|winner=Georgia Republican Party}}
+{{Election box end}}
+
+====Senate district 35====
+A special election was held on November 18, 2025, in [[Georgia's 35th Senate district|Senate District 35]] to fill the vacancy left by Democratic [[Jason Esteves]]'s resignation on September 10, 2025, to focus on his campaign for governor. As no candidate received more than 50% of the vote, a runoff election between Democrats [[Jaha Howard]] and Roger Bruce was held on December 16, 2025, with Howard winning to serve the remainder of the 158th Georgia State Senate.<ref>{{cite web|url=https://sos.ga.gov/news/call-special-election-senate-district-35|title=Call for Special Election, Senate District 35|date=September 24, 2025|access-date=May 19, 2026|website=[[Georgia Secretary of State]]}}</ref>
+
+{{main|2025 Georgia state elections#State legislative special elections}}
+{{Election box begin no change|title=Senate district 35 special election<ref>{{cite web |title=Results for State Senate District 35 |website=Office of the Secretary of State |date=2025-11-18 |url=https://results.sos.ga.gov/results/public/Georgia/elections/November18-2025-SD35SpecialElection |access-date=2026-05-19}}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Georgia|candidate=[[Jaha Howard|Jaha V. Howard]]|votes=5,135|percentage=32.63}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Georgia|candidate=Roger Bruce|votes=3,992|percentage=25.37}}
+{{Election box candidate with party link no change|party=Georgia Republican Party|candidate=Josh Tolbert|votes=2,765|percentage=17.57}}
+{{Election box candidate with party link no change|party=Democratic Party of Georgia|candidate=Erica-Denise Solomon|votes=2,721|percentage=17.29}}
+{{Election box candidate with party link no change|party=Democratic Party of Georgia|candidate=John D. Williams|votes=832|percentage=5.29}}
+{{Election box candidate with party link no change|party=Independent politician|candidate=Corenza Morris|votes=290|percentage=1.84}}
+{{Election box total no change|votes=15,735|percentage=100.00}}
+{{Election box end}}
+
+{{Election box begin no change|title=Senate district 35 special election runoff<ref>{{cite web |title=Results for State Senate District 35 |website=Office of the Secretary of State |date=2025-12-16 |url=https://results.sos.ga.gov/results/public/Georgia/elections/12162025SD35SpecialElectionRunoff |access-date=2026-05-19}}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Georgia|candidate=[[Jaha Howard|Jaha V. Howard]]|votes=3,232|percentage=51.92}}
+{{Election box candidate with party link no change|party=Democratic Party of Georgia|candidate=Roger Bruce|votes=2,993|percentage=48.08}}
+{{Election box total no change|votes=6,225|percentage=100.00}}
+{{Election box hold with party link no change|winner=Democratic Party of Georgia}}
+{{Election box end}}
+
+===2026===
+====Senate district 18====
+A special election was held on January 20, 2026, in [[Georgia's 18th Senate district|Senate District 18]] to fill the vacancy left by Republican [[John F. Kennedy (Georgia politician)|John F. Kennedy]]'s resignation on December 8, 2025, to focus on his campaign for lieutenant governor. As no candidate received more than 50% of the vote, a runoff election between Democrat LeMario Nicholas Brown and Republican [[Steven McNeel]] was held on February 17, 2026, with McNeel winning to serve the remainder of the 158th Georgia State Senate.<ref>{{cite web|url=https://sos.ga.gov/news/call-special-election-state-senate-district-18|title=Call for Special Election, State Senate District 18|date=December 10, 2025|access-date=May 19, 2026|website=[[Georgia Secretary of State]]}}</ref>{{Election box begin no change|title=Senate district 18 special election<ref>{{cite web |title=Results for State Senate District 18 |website=Office of the Secretary of State |date=2026-01-20 |url=https://results.sos.ga.gov/results/public/Georgia/elections/January20SpecialElection |access-date=2026-05-19}}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Georgia|candidate=LeMario Nicholas Brown|votes=7,947|percentage=36.93}}
+{{Election box winning candidate with party link no change|party=Georgia Republican Party|candidate=[[Steven McNeel]]|votes=4,581|percentage=21.29}}
+{{Election box candidate with party link no change|party=Georgia Republican Party|candidate=Eric S. Wilson|votes=4,357|percentage=20.25}}
+{{Election box candidate with party link no change|party=Georgia Republican Party|candidate=Lauren Daniel|votes=4,052|percentage=18.83}}
+{{Election box candidate with party link no change|party=Georgia Republican Party|candidate=Nathan Warnock|votes=310|percentage=1.44}}
+{{Election box candidate with party link no change|party=Georgia Republican Party|candidate=Eugene Allison|votes=271|percentage=1.26}}
+{{Election box total no change|votes=21,518|percentage=100.00}}
+{{Election box end}}
+
+{{Election box begin no change|title=Senate district 18 special election runoff<ref>{{cite web |title=Results for State Senate District 18 |website=Office of the Secretary of State |date=2026-02-17 |url=https://results.sos.ga.gov/results/public/Georgia/elections/Feb1726StateSenateDistrict18 |access-date=2026-05-19}}</ref>}}
+{{Election box winning candidate with party link no change|party=Georgia Republican Party|candidate=[[Steven McNeel]]|votes=14,998|percentage=59.41}}
+{{Election box candidate with party link no change|party=Democratic Party of Georgia|candidate=LeMario Nicholas Brown|votes=10,247|percentage=40.59}}
+{{Election box total no change|votes=25,245|percentage=100.00}}
+{{Election box hold with party link no change|winner=Georgia Republican Party}}
+{{Election box end}}
+
+====Senate district 53====
+A special election was held on March 10, 2026, in [[Georgia's 53rd Senate district|Senate District 53]] to fill the vacancy left by Republican [[Colton Moore]]'s resignation on January 13, 2026, to focus on his campaign for Georgia's 14th congressional district. As no candidate received more than 50% of the vote, a runoff election between Republican [[Lanny Thomas]] and Democrat John Bentley "Jack" Zibluk was held on April 7, 2026, with Thomas winning to serve the remainder of the 158th Georgia State Senate.<ref>{{cite web|url=https://sos.ga.gov/news/call-special-election-state-senate-district-53|title=Call for Special Election, State Senate District 53|date=January 23, 2026|access-date=May 19, 2026|website=[[Georgia Secretary of State]]}}</ref>{{Election box begin no change|title=Senate district 53 special election<ref>{{cite web |title=Results for State Senate District 53 |website=Office of the Secretary of State |date=2026-03-10 |url=https://results.sos.ga.gov/results/public/Georgia/elections/March102026SpecialElection/ballot-items/01000000-0336-0299-af48-08de72ff6cf8 |access-date=2026-05-19}}</ref>}}
+{{Election box winning candidate with party link no change|party=Georgia Republican Party|candidate=[[Lanny Thomas]]|votes=11,799|percentage=38.70}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Georgia|candidate=John Bentley "Jack" Zibluk|votes=8,228|percentage=26.99}}
+{{Election box candidate with party link no change|party=Georgia Republican Party|candidate=Denise Pierce Burns|votes=6,372|percentage=20.90}}
+{{Election box candidate with party link no change|party=Georgia Republican Party|candidate=Blake Elsberry|votes=4,087|percentage=13.41}}
+{{Election box total no change|votes=30,486|percentage=100.00}}
+{{Election box end}}
+
+{{Election box begin no change|title=Senate district 53 special election runoff<ref>{{cite web |title=Results for State Senate District 53 |website=Office of the Secretary of State |date=2026-04-07 |url=https://results.sos.ga.gov/results/public/Georgia/elections/40726SpecialElection/ballot-items/01000000-2962-62c6-c8ef-08de8e7cc5ed |access-date=2026-05-19}}</ref>}}
+{{Election box winning candidate with party link no change|party=Georgia Republican Party|candidate=[[Lanny Thomas]]|votes=22,133|percentage=68.66}}
+{{Election box candidate with party link no change|party=Democratic Party of Georgia|candidate=John Bentley "Jack" Zibluk|votes=10,102|percentage=31.34}}
+{{Election box total no change|votes=32,235|percentage=100.00}}
+{{Election box hold with party link no change|winner=Georgia Republican Party}}
+{{Election box end}}
+
+====Senate district 7====
+A special election was held on May 19, 2026, in [[Georgia's 7th Senate district|Senate District 7]] to fill the vacancy left by Democrat [[Nabilah Parkes]]'s resignation on March 13, 2026, to focus on her campaign for lieutenant governor. As no candidate received more than 50% of the vote, a runoff election between Republican Aizaz Shahbaz Shaikh and Democrat [[Adrienne White]] was held on June 16, 2026, with White winning to serve the remainder of the 158th Georgia State Senate.<ref>{{cite web|url=https://sos.ga.gov/news/call-special-election-state-senate-district-7|title=Call for Special Election, State Senate District 7|date=March 24, 2026|access-date=May 19, 2026|website=[[Georgia Secretary of State]]}}</ref> The election and runoff took place concurrently with the regularly-scheduled state primary and primary runoff elections. During the runoff, there were more high-profile races in the Republican primary than the Democratic primary, significantly boosting Republican turnout relative to the first round, leading to fears among Democrats that this turnout could carry Shaikh to victory, flipping the seat.<ref>{{Cite web |last=Rocha |first=Alander |date=2026-06-11 |title=High-profile races boost GOP turnout, spelling trouble for Democrats in one Georgia Senate seat • Georgia Recorder |url=https://georgiarecorder.com/2026/06/11/high-profile-races-boost-gop-turnout-spelling-trouble-for-democrats-in-one-georgia-senate-seat/ |access-date=2026-06-22 |website=Georgia Recorder |language=en-US}}</ref> White heavily campaigned during the final days of the race, including with Democratic gubernatorial nominee [[Keisha Lance Bottoms]], to prevent the seat from flipping, winning a narrow victory.<ref>{{Cite web |last=Nolin |first=Jill |date=June 17, 2026 |title=Democrat wins Gwinnett County-based state Senate special election after close call • Georgia Recorder |url=https://georgiarecorder.com/briefs/democrat-wins-gwinnett-county-based-state-senate-special-election-after-close-call/ |access-date=2026-06-22 |website=Georgia Recorder |language=en-US}}</ref>{{Election box begin no change|title=Senate district 7 special election<ref>{{cite web |title=Results for State Senate District 7 |website=Office of the Secretary of State |date=2026-05-19 |url=https://results.sos.ga.gov/results/public/Georgia/elections/GeneralPrimary51926/ballot-items/01000000-f33c-bc21-fd20-08dead359c3c |access-date=2026-05-20}}</ref>}}
+{{Election box winning candidate with party link no change|party=Georgia Republican Party|candidate=Aizaz Shahbaz Shaikh|votes=9,896|percentage=33.70}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Georgia|candidate=[[Adrienne White]]|votes=9,798|percentage=33.37}}
+{{Election box candidate with party link no change|party=Democratic Party of Georgia|candidate=Astrid S. Ross|votes=9,671|percentage=32.93}}
+{{Election box total no change|votes=29,365|percentage=100.00}}
+{{Election box end}}
+
+{{Election box begin no change|title=Senate district 7 special election runoff<ref>{{cite web |title=Results for State Senate District 7 |website=Office of the Secretary of State |date=2026-06-16 |url=https://results.sos.ga.gov/results/public/Georgia/elections/06162026GeneralPrimaryRunoff/ballot-items/01000000-76e9-acd3-0a4d-08dec580c2d4 |access-date=2026-06-19}}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Georgia|candidate=[[Adrienne White]]|votes=8,504|percentage=51.12}}
+{{Election box candidate with party link no change|party=Georgia Republican Party|candidate=Aizaz Shahbaz Shaikh|votes=8,130|percentage=48.88}}
+{{Election box total no change|votes=16,634|percentage=100.00}}
+{{Election box end}}
+
+==Predictions==
+''[[The Atlanta Journal-Constitution]]'' identified Senate District 48 among five districts most likely to flip from Republican to Democratic control in 2026.<ref>{{cite web|url=https://www.ajc.com/politics/2025/10/5-georgia-legislature-seats-republicans-could-lose-in-2026/|title=5 Georgia Legislature seats Republicans could lose in 2026|last=Baruchman|first=Michelle|date=October 3, 2025|access-date=October 3, 2025|website=[[The Atlanta Journal Constitution]]}}</ref>
+
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Likely|R}}
+| January 22, 2026
+|-
+| align="left" |[[State Navigate]]<ref>{{Cite web |title=2025 Georgia Forecasts |url=https://projects.statenavigate.com/25-26/states/ga/forecast.html#upper |access-date=2026-09-02 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Likely|R}}
+|August 27, 2026
+|}
+
+==Results summary==
+*{{dagger}} denotes a retiring incumbent.
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! class="unsortable"|District
+! {{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Dave's Redistricting |url=https://davesredistricting.org/maps#stats::2bab4178-725d-4c55-961a-de0a6f5ffcce |access-date=June 28, 2026 |language=en}}</ref>
+! class="unsortable"|[[Incumbent]]
+! colspan="2"| Party
+! class="unsortable"|Elected
+! colspan="2"|Party
+|-
+| [[Georgia's 1st Senate district|1st]]
+| {{Shading PVI|R|14.1}}
+| [[Ben Watson (politician)|Ben Watson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[Georgia's 2nd Senate district|2nd]]
+| {{Shading PVI|D|42.9}}
+| [[Derek Mallow]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Derek Mallow]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Georgia's 3rd Senate district|3rd]]
+| {{Shading PVI|R|35.4}}
+| [[Mike Hodges (politician)|Mike Hodges]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Mike Hodges (politician)|Mike Hodges]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Georgia's 4th Senate district|4th]]
+| {{Shading PVI|R|35.2}}
+| [[Billy Hickman]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Billy Hickman]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Georgia's 5th Senate district|5th]]
+| {{Shading PVI|D|33.2}}
+| [[Sheikh Rahman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Sheikh Rahman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Georgia's 6th Senate district|6th]]
+| {{Shading PVI|R|40.3}}
+| [[Matt Brass]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[Georgia's 7th Senate district|7th]]
+| {{Shading PVI|D|14.2}}
+| [[Adrienne White]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[Georgia's 8th Senate district|8th]]
+| {{Shading PVI|R|34.7}}
+| [[Russ Goodman]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Russ Goodman]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Georgia's 9th Senate district|9th]]
+| {{Shading PVI|D|20.6}}
+| [[Nikki Merritt]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Georgia's 10th Senate district|10th]]
+| {{Shading PVI|D|69.7}}
+| [[Emanuel Jones]]{{dagger}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[Georgia's 11th Senate district|11th]]
+| {{Shading PVI|R|34.6}}
+| [[Sam Watson (politician)|Sam Watson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Sam Watson (politician)|Sam Watson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Georgia's 12th Senate district|12th]]
+| {{Shading PVI|D|14.1}}
+| [[Freddie Sims]]{{dagger}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Edward Brown (Georgia politician)|Edward Brown]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Georgia's 13th Senate district|13th]]
+| {{Shading PVI|R|42.7}}
+| [[Carden Summers]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Carden Summers]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Georgia's 14th Senate district|14th]]
+| {{Shading PVI|D|18.1}}
+| [[Josh McLaurin]]{{dagger}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[Georgia's 15th Senate district|15th]]
+| {{Shading PVI|D|29.6}}
+| [[Ed Harbison]]{{dagger}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[Georgia's 16th Senate district|16th]]
+| {{Shading PVI|R|26.0}}
+| [[Marty Harbin]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 17th Senate district|17th]]
+| {{Shading PVI|D|52.8}}
+| [[Gail Davenport]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Gail Davenport]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Georgia's 18th Senate district|18th]]
+| {{Shading PVI|R|22.5}}
+| [[Steven McNeel]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Steven McNeel]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Georgia's 19th Senate district|19th]]
+| {{Shading PVI|R|53.4}}
+| [[Blake Tillery]]{{dagger}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 20th Senate district|20th]]
+| {{Shading PVI|R|32.4}}
+| [[Larry Walker III]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Larry Walker III]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Georgia's 21st Senate district|21st]]
+| {{Shading PVI|R|34.0}}
+| [[Jason Dickerson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 22nd Senate district|22nd]]
+| {{Shading PVI|D|40.9}}
+| [[Harold V. Jones II]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Harold V. Jones II]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Georgia's 23rd Senate district|23rd]]
+| {{Shading PVI|R|18.1}}
+| [[Max Burns]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 24th Senate district|24th]]
+| {{Shading PVI|R|36.8}}
+| [[Lee Anderson (American politician)|Lee Anderson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+|
+|
+|
+|-
+| [[Georgia's 25th Senate district|25th]]
+| {{Shading PVI|R|23.7}}
+| [[Rick Williams (Georgia politician)|Rick Williams]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| [[Rick Williams (Georgia politician)|Rick Williams]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+|-
+| [[Georgia's 26th Senate district|26th]]
+| {{Shading PVI|D|25.0}}
+| [[David Lucas (American politician)|David Lucas]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Georgia's 27th Senate district|27th]]
+| {{Shading PVI|R|38.0}}
+| [[Greg Dolezal]]{{dagger}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 28th Senate district|28th]]
+| {{Shading PVI|D|51.4}}
+| [[Donzella James]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Donzella James]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Georgia's 29th Senate district|29th]]
+| {{Shading PVI|R|25.5}}
+| {{sortname|Randy|Robertson|Randy Robertson (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 30th Senate district|30th]]
+| {{Shading PVI|R|27.8}}
+| [[Tim Bearden]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 31st Senate district|31st]]
+| {{Shading PVI|R|29.5}}
+| [[Jason Anavitarte]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 32nd Senate district|32nd]]
+| {{Shading PVI|R|12.6}}
+| [[Kay Kirkpatrick]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 33rd Senate district|33rd]]
+| {{Shading PVI|D|29.7}}
+| [[Michael Rhett]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Michael Rhett]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Georgia's 34th Senate district|34th]]
+| {{Shading PVI|D|63.4}}
+| [[Kenya Wicks]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Kenya Wicks]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Georgia's 35th Senate district|35th]]
+| {{Shading PVI|D|56.1}}
+| [[Jaha Howard]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Jaha Howard]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Georgia's 36th Senate district|36th]]
+| {{Shading PVI|D|76.9}}
+| [[Nan Orrock]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Georgia's 37th Senate district|37th]]
+| {{Shading PVI|R|8.6}}
+| [[Ed Setzler]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 38th Senate district|38th]]
+| {{Shading PVI|D|55.3}}
+| [[RaShaun Kemp]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Georgia's 39th Senate district|39th]]
+| {{Shading PVI|D|69.9}}
+| [[Sonya Halpern]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Georgia's 40th Senate district|40th]]
+| {{Shading PVI|D|27.9}}
+| [[Sally Harrell]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Georgia's 41st Senate district|41st]]
+| {{Shading PVI|D|62.9}}
+| [[Kim Jackson (politician)|Kim Jackson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Georgia's 42nd Senate district|42nd]]
+| {{Shading PVI|R|11.9}}
+| [[Brian Strickland]]{{dagger}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 43rd Senate district|43rd]]
+| {{Shading PVI|D|53.3}}
+| [[Tonya Anderson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Tonya Anderson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Georgia's 44th Senate district|44th]]
+| {{Shading PVI|D|77.5}}
+| [[Elena Parent]]{{dagger}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Georgia's 45th Senate district|45th]]
+| {{Shading PVI|R|14.2}}
+| [[Clint Dixon]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 46th Senate district|46th]]
+| {{Shading PVI|R|19.7}}
+| [[Bill Cowsert]]{{dagger}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 47th Senate district|47th]]
+| {{Shading PVI|R|21.9}}
+| [[Frank Ginn]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 48th Senate district|48th]]
+| {{Shading PVI|R|4.5}}
+| [[Shawn Still]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|
+|-
+| [[Georgia's 49th Senate district|49th]]
+| {{Shading PVI|R|44.3}}
+| [[Drew Echols]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 50th Senate district|50th]]
+| {{Shading PVI|R|64.2}}
+| [[Bo Hatchett]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 51st Senate district|51st]]
+| {{Shading PVI|R|64.2}}
+| [[Steve Gooch]]{{dagger}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 52nd Senate district|52nd]]
+| {{Shading PVI|R|48.0}}
+| [[Chuck Hufstetler]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Chuck Hufstetler]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Georgia's 53rd Senate district|53rd]]
+| {{Shading PVI|R|58.2}}
+| [[Lanny Thomas]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Georgia's 54th Senate district|54th]]
+| {{Shading PVI|R|55.4}}
+| [[Chuck Payne]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Chuck Payne]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Georgia's 55th Senate district|55th]]
+| {{Shading PVI|D|54.4}}
+| [[Randal Mangham]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Georgia's 56th Senate district|56th]]
+| {{Shading PVI|R|12.4}}
+| [[John Albers]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+|}
+
+== District 1 ==
+{{Infobox election
+| election_name = District 1 election
+| country = Georgia (U.S. state)
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Georgia State Senate election#District 1
+| previous_year = 2024
+| next_election = 2028 Georgia State Senate election#District 1
+| next_year = 2028
+| image1 = 
+| nominee1 = [[Ben Watson (politician)|Ben Watson]]
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 = 
+| image2 = 
+| nominee2 = Corey Foreman
+| party2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 = 
+| title = Senator
+| posttitle =
+| before_election = [[Ben Watson (politician)|Ben Watson]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The [[Georgia's 1st Senate district|first Senate district]] is in Southeast Georgia encompassing most of [[Savannah, Georgia|Savannah]]'s southern and eastern suburbs, as well as a sliver of Savannah itself. The district includes all of [[Bryan County, Georgia|Bryan]] and [[Liberty County, Georgia|Liberty]] counties. The district also includes coastal and southwestern [[Chatham County, Georgia|Chatham County]].<ref name="DRAboundaries">{{cite web |title=GA 2024 State Senate |url=https://davesredistricting.org/maps#viewmap::2bab4178-725d-4c55-961a-de0a6f5ffcce |website=[[Dave's Redistricting]] |access-date=23 March 2026}}</ref>
+
+The incumbent for this seat is [[Ben Watson (politician)|Ben Watson]], a Republican, first elected in [[2014 Georgia State Senate election#District 1|2014]], winning the general election unopposed. He is running for re-election. Republican [[Donald Trump]] won this district with 56.8 percent of the vote at the [[2024 United States presidential election in Georgia|2024 presidential election]].<ref name="DRAboundaries"/>{{Election box begin no change|title=1st district Democratic primary}}
+{{Election box winning candidate with party link no change
+|party=Democratic Party (US)
+|candidate=Corey Foreman
+|votes=9,200
+|percentage=58.6
+}}
+{{Election box candidate with party link no change
+|party=Democratic Party (US)
+|candidate=Barbara Gooby
+|votes=6,504
+|percentage=41.4
+}}
+{{Election box total no change
+|votes= 15,704
+|percentage= 100.0
+}}
+{{Election box end}}{{Election box begin no change|title=District 1 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Ben Watson (politician)|Ben Watson]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Corey Foreman|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+==See also==
+*[[2026 Georgia state elections|2026 Georgia elections]]
+**[[2026 United States Senate election in Georgia|U.S. Senate]]
+**[[2026 United States House of Representatives elections in Georgia|U.S. House]]
+**[[2026 Georgia gubernatorial election|Governor]]
+**[[2026 Georgia lieutenant gubernatorial election|Lieutenant Governor]]
+
+==References==
+{{reflist}}
+
+{{GeorgiaLegislatureDist}}
+{{2026 United States elections}}
+
+[[Category:2026 Georgia (U.S. state) elections|Senate]]
+[[Category:2026 state legislature elections in the United States|Georgia Senate]]
+[[Category:Georgia State Senate elections]]

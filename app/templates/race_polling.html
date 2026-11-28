@@ -1,0 +1,48 @@
+{% extends "base.html" %}
+{% block title %}{{ page_title }} — Polling — 2026 Midterms{% endblock %}
+{% block extra_head %}
+  <script src="/static/vendor/d3/d3.v7.9.0.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i"></script>
+{% endblock %}
+{% block content %}
+  <div class="race-polling-page">
+    <div class="race-polling-page-nav">
+      <a class="back-link" href="{{ back_href or '/polls' }}">&larr; Back to Polls</a>
+      {% if not is_generic_ballot and not topic and not country_api_url %}
+      <a class="view-on-map-link" href="/state/{{ state_fips }}?race={{ race_id }}">View on Map &rsaquo;</a>
+      {% endif %}
+    </div>
+    <h1>{{ page_title }}</h1>
+    <div id="race-polling-status" class="hint">Loading polling data…</div>
+
+    <div id="race-polling-bars" class="race-polling-bars"></div>
+
+    <h2 class="race-polling-section-heading">Individual Polls</h2>
+    <div id="race-polling-table-wrap" class="race-polling-table-wrap"></div>
+
+    <h2 class="race-polling-section-heading">Polling Over Time</h2>
+    <div id="race-polling-trend" class="race-polling-trend"></div>
+
+    {% if (not is_generic_ballot and not topic and not country_api_url) or polymarket_api_url %}
+    <div id="race-polling-polymarket-section">
+      <h2 class="race-polling-section-heading">Polymarket Odds</h2>
+      <div id="race-polling-polymarket" class="race-polling-polymarket hint">Loading Polymarket odds…</div>
+      <div id="race-polling-polymarket-trend" class="race-polling-trend"></div>
+    </div>
+    {% endif %}
+  </div>
+{% endblock %}
+{% block scripts %}
+  <script nonce="{{ csp_nonce(request) }}">
+    window.RACE_POLLING_CONFIG = {
+      isGenericBallot: {{ is_generic_ballot | tojson }},
+      stateFips: {{ state_fips | tojson }},
+      raceId: {{ race_id | tojson }},
+      topic: {{ topic | tojson }},
+      countryApiUrl: {{ country_api_url | default(none) | tojson }},
+      polymarketUrl: {{ polymarket_api_url | default(none) | tojson }},
+      polymarketHistoryUrl: {{ polymarket_history_url | default(none) | tojson }},
+      pageTitle: {{ page_title | tojson }},
+    };
+  </script>
+  <script src="/static/js/race_polling.js?v={{ static_version('js/race_polling.js') }}"></script>
+{% endblock %}

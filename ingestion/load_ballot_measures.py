@@ -18,12 +18,18 @@ the state itself calls it), title, description, election_date (YYYY-MM-DD),
 decided (true/false), yes_pct, no_pct (0-100 fractions, blank unless
 decided), source_url, official_text (true/false — whether `description` is
 the verbatim official ballot question/title, vs. an AI-paraphrased summary
-used when no official text could be sourced).
+used when no official text could be sourced), yes_votes, no_votes (real
+certified/reported vote counts, blank when only a percentage was sourced —
+never back-computed from a percentage, since that would just be a rounded
+guess dressed up as a precise count).
 
-Only statewide (county_fips NULL) results are loaded for decided measures —
-no county-level breakdown was sourced, so the county map for an already-
-decided measure will honestly show "data unavailable" at the county level
-rather than a fabricated breakdown.
+Only statewide (county_fips NULL) results are loaded by this script — no
+county-level breakdown was sourced for most measures, so the county map
+honestly shows "data unavailable" at the county level rather than a
+fabricated breakdown. A measure that DOES have real sourced county-level
+results for some subset of counties gets those inserted by a separate
+one-off script instead, rather than growing this CSV to a per-county grain
+it wasn't designed for.
 
 Re-running after adding/editing rows is idempotent: matched by
 state+district, so a re-run updates title/description/results in place
@@ -117,6 +123,12 @@ def main(csv_path: Path) -> None:
                     errors.append(f"{abbr} {row['ballot_id']}: marked decided but missing yes_pct/no_pct")
                 else:
                     timestamp = datetime.combine(election_date + timedelta(days=1), datetime.min.time(), tzinfo=timezone.utc)
+                    yes_votes = row.get("yes_votes")
+                    no_votes = row.get("no_votes")
+                    votes_by_party = {
+                        "YES": int(yes_votes) if yes_votes else None,
+                        "NO": int(no_votes) if no_votes else None,
+                    }
                     for party, pct in (("YES", float(yes_pct) / 100.0), ("NO", float(no_pct) / 100.0)):
                         existing = (
                             db.query(ResultSnapshot)
@@ -127,7 +139,7 @@ def main(csv_path: Path) -> None:
                         if existing is None:
                             db.add(ResultSnapshot(
                                 race_id=race.id, county_fips=None, candidate_id=candidates[party].id,
-                                votes=None, vote_pct=pct, pct_reporting=1.0, timestamp=timestamp,
+                                votes=votes_by_party[party], vote_pct=pct, pct_reporting=1.0, timestamp=timestamp,
                                 is_final=True, winner=(pct > 0.5),
                             ))
                             n_results += 1

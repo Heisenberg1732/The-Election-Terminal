@@ -1,0 +1,314 @@
+<!-- title: 2026 Alaska Senate election -->
+{{Short description|none}} <!-- "none" is preferred when the title is already sufficiently detailed; see [[WP:SDNONE]] -->
+{{distinguish|2026 United States Senate election in Alaska}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Alaska Senate elections
+| country = Alaska
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Alaska Senate election
+| previous_year = 2024
+| next_election = 2028 Alaska Senate election
+| next_year = ''2028''
+| seats_for_election = 10 of 20 seats in the [[Alaska Senate]]
+| majority_seats = 11
+| election_date = November 3, 2026
+| image1 = 3x4.svg
+| leader1 = [[Mike Cronk]]
+| party1 = Republican Party (United States)
+| leader_since1 = December 16, 2025
+| leaders_seat1 = [[Alaska Senate district R|R]]–[[Tok, Alaska|Tok]]
+| seats_before1 = 11
+| seats_after1 = 
+| seat_change1 = 
+| image2 = File:Alaska Mining Day Bill Signing Ceremony (Cathy Giessel).jpg
+| leader2 = [[Cathy Giessel]]{{efn|Giessel, a Republican, was selected as majority leader under a Democratic-led coalition}}
+| party2 = Democratic Party (United States)
+| leader_since2 = January 17, 2023
+| leaders_seat2 = [[Alaska Senate district E|E]]–[[Anchorage, Alaska|Anchorage]]
+| seats_before2 = 9{{efn|name=DemCoalition|All Democrats and five Republicans form a governing coalition}}
+| seats_after2 = 
+| seat_change2 = 
+| map_image = 2026 Alaska Senate Election Results.svg
+| map_size = 350px
+| map_caption = {{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring}}<br />{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}} 
+| title = Senate President
+| before_election = [[Gary Stevens (politician)|Gary Stevens]]
+| before_party = [[Republican Party (United States)|Republican]] [[Coalition Government|(coalition)]]
+| after_election = 
+| after_party = 
+| last_election1 = 5 seats, 55.79%
+| last_election2 = 5 seats, 35.53%
+| 1data1 = 6
+| 1data2 = 4
+| 1blank = Seats up
+| seats_needed1 = {{increase}} 5{{efn|Five Republicans and all Democrats form a governing coalition}}
+| seats_needed2 = {{steady}}
+| previous_seat_election = 2022 Alaska Senate election
+| previous_seat_year = 2022
+| next_seat_year = ''2030''
+| next_seat_election = 2030 Alaska Senate election
+}}
+
+{{Elections in Alaska sidebar}}
+
+The '''2026 Alaska Senate elections''' will take place on November 3, 2026, with the primary elections being held on August 18, 2026.<ref name=":0">{{Cite news |date=2021-12-07 |title=Candidates - Division of Elections |url=https://www.elections.alaska.gov/candidates/?election=26prim |archive-url=https://web.archive.org/web/20251002223343/https://www.elections.alaska.gov/candidates/?election=26prim |archive-date=2025-10-02 |access-date=2025-12-05 |work=Division of Elections - State of Alaska |language=en-US}}</ref><ref>{{Cite web |title=2026 State Primary Election Dates |url=https://www.ncsl.org/elections-and-campaigns/2026-state-primary-election-dates |access-date=2025-12-17 |website=www.ncsl.org}}</ref> State senators serve four-year terms in the [[Alaska State Senate]], with half of the seats up for election every two years. The A, C, E, G, I, K, M, O, Q, and S districts are up for election.
+
+==Background==
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+| {{party shading/Coalition}} | Lean Coalition
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2026 Alaska State Legislative Forecast |url=https://projects.statenavigate.com/25-26/states/ak/forecast-upper.html |access-date=2026-10-15 |website=projects.statenavigate.com |language=en}}</ref>
+| {{party shading/Coalition}} | Safe Coalition
+| October 14, 2026
+|}
+
+
+== Overview ==
+
+=== Primary election ===
+{| class="wikitable"
+! colspan="7" |Primary election – August 18, 2026<ref>{{Cite web |date=August 31, 2026 |title=State of Alaska 2026 PRIMARY ELECTION Election Summary Report August 18, 2026 OFFICIAL RESULTS |url=https://www.elections.alaska.gov/enr26/results/ElectionSummaryReportRPT.pdf |access-date=August 31, 2026}}</ref>
+|- align="center" bgcolor="#EEEEEE"
+! colspan="2" style="width: 11em" |Party
+! style="width: 5em" |Votes
+! style="width: 3em" |%
+! style="width: 5em" |Candidates
+! style="width: 5em" |Advancing to general
+! style="width: 5em" |Seats contesting
+|-
+| style="background:{{party color|Republican Party (United States)}};" |
+| style="width: 130px" |[[Republican Party (United States)|Republican]]
+| align="right" |42,380
+| align="right" |61.06%
+| align="right" |15
+| align="right" |14
+| align="right" |7
+|-
+| style="background:{{party color|Democratic Party (United States)}};" |
+| style="width: 130px" |[[Democratic Party (United States)|Democratic]]
+| align="right" |22,761
+| align="right" |32.79%
+| align="right" |7
+| align="right" |7
+| align="right" |7
+|-
+| style="background:{{party color|Independent}};" |
+| style="width: 130px" |[[Independent (politician)|Independent]]
+| align="right" |4,269
+| align="right" |6.15%
+| align="right" |4
+| align="right" |3
+| align="right" |2
+|- bgcolor="#EEEEEE"
+| colspan="2" align="right" |'''Totals'''
+| align="right" |'''69,410'''
+| align="right" |'''100.0%'''
+| align="right" |'''26'''
+| align="right" |'''24'''
+| align="right" |'''—'''
+|}
+
+== Summary of results ==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! class="unsortable"| District
+! |{{Abbr|2024 pres.|2024 presidential election margin}}<ref>{{cite web |title=Alaska - State Navigate |url=https://statenavigate.org/alaska/ |website=StateNavigate |access-date=7 December 2025}}</ref>
+! class="unsortable"|[[Incumbent]]
+! colspan="2"| Party
+! class="unsortable"|Elected senator
+! colspan="2"| Party
+|-
+| [[Alaska Senate district A|A]]
+| {{Shading PVI|R |8.0}}
+| [[Bert Stedman]]
+| style="background:#ff95b3ff;"|
+| Rep
+|[[Bert Stedman]]
+| style="background:{{party color|Republican Party (United States)}};"|
+|Rep
+|-
+| [[Alaska Senate district C|C]]
+| {{Shading PVI|R |14.8}}
+| [[Gary Stevens (politician)|Gary Stevens]]†
+| style="background:#ff95b3ff;"|
+| Rep
+|
+| style="background:{{party color|Republican Party (United States)}};"|
+|Rep
+|-
+| [[Alaska Senate district E|E]]
+| {{Shading PVI|R |0.1}}
+| [[Cathy Giessel]]
+| style="background:#ff95b3ff;"|
+| Rep
+|
+| style="background:{{party color|Republican Party (United States)}};"|
+|Rep
+|-
+| [[Alaska Senate district G|G]]
+| {{Shading PVI|D |11.1}}
+| [[Elvi Gray-Jackson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Alaska Senate district I|I]]
+| {{Shading PVI|D |14.6}}
+| [[Löki Tobin]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|[[Löki Tobin]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+|Dem
+|-
+| [[Alaska Senate district K|K]]
+| {{Shading PVI|D |5.5}}
+| [[Bill Wielechowski]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|[[Bill Wielechowski]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+|Dem
+|-
+| [[Alaska Senate district M|M]]
+| {{Shading PVI|R |44.4}}
+| [[Cathy Tilton]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Alaska Senate district O|O]]
+| {{Shading PVI|R |44.8}}
+| [[George Rauscher]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Alaska Senate district Q|Q]]
+| {{Shading PVI|R |35.0}}
+| [[Robert Myers Jr.]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Alaska Senate district S|S]]
+| {{Shading PVI|D |2.2}}
+| [[Lyman Hoffman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+|}
+
+==Outgoing incumbents==
+===Retirements===
+#[[Alaska Senate district C|District C]]: [[Gary Stevens (politician)|Gary Stevens]] (R-C.) is retiring.<ref name="Stevens retiring">{{cite web|url=https://alaskabeacon.com/2025/05/21/senate-president-gary-stevens-to-retire-house-rep-louise-stutes-announces-run-for-seat/|title=Senate President Gary Stevens to retire; House Rep. Louise Stutes announces run for seat|last=Brooks|first=James|date=May 21, 2025|access-date=May 27, 2025|website=[[Alaska Beacon]]}}</ref>
+#[[Alaska Senate district Q|District Q]]: [[Robert Myers Jr.]] (R-M.) is retiring.<ref>{{cite web|url=https://www.alaskasnewssource.com/2026/06/01/north-pole-senator-announces-retirement-fairbanks-representative-files-his-seat/|title=North Pole senator announces retirement, Fairbanks representative files for his seat|last=Lee|first=Hannah|date=June 1, 2026|access-date=August 25, 2026|website=[[KTUU-TV]]}}</ref>
+#[[Alaska Senate district S|District S]]: [[Lyman Hoffman]] (D-C.) is retiring.<ref name="Hoffman retiring">{{cite web|url=https://alaskabeacon.com/2025/06/25/alaskas-longest-serving-state-legislator-lyman-hoffman-will-not-run-for-reelection-in-2026/|title=Alaska’s longest-serving state legislator, Lyman Hoffman, will not run for reelection in 2026|last=Brooks|first=James|date=June 25, 2025|access-date=July 19, 2025|website=[[Alaska Beacon]]}}</ref>
+
+===Resigned before end of term===
+#[[Alaska Senate district M|District M]]: [[Shelley Hughes]] (R-M.) resigned on November 14, 2025, to focus on [[2026 Alaska gubernatorial election|running for governor]].<ref name="Hughes retiring">{{cite web|url=https://alaskabeacon.com/2025/07/25/palmer-sen-shelley-hughes-joins-crowded-republican-field-for-2026-alaska-governors-race/|title=Palmer Sen. Shelley Hughes joins crowded Republican field for 2026 Alaska governor’s race|last=Brooks|first=James|date=July 25, 2025|access-date=July 31, 2025|website=[[Alaska Beacon]]}}</ref> [[Governor of Alaska|Governor]] [[Mike Dunleavy (politician)|Mike Dunleavy]] appointed [[Cathy Tilton]] to replace her.<ref name="11/26/2025 appoints">{{cite web|url=https://gov.alaska.gov/governor-dunleavy-appoints-george-rauscher-and-cathy-tilton-to-alaska-state-senate/|title=Governor Dunleavy Appoints George Rauscher and Cathy Tilton to Alaska State Senate|date=November 26, 2025|access-date=November 27, 2025|website=[[Alaska.gov]]}}</ref>
+#[[Alaska Senate district O|District O]]: [[Mike Shower]] (R-M.) resigned on November 3, 2025, to focus on [[2026 Alaska gubernatorial election|running for lieutenant governor]].<ref name="Shower running mate">{{Cite web|url=https://alaskabeacon.com/2025/09/10/republican-bernadette-wilson-announces-sen-mike-shower-as-lieutenant-governor-running-mate|title=Republican Bernadette Wilson announces Sen. Mike Shower as lieutenant governor running mate|last=Brooks|first=James|date=September 10, 2025|access-date=September 29, 2025|website=[[Alaska Beacon]]}}</ref> Governor Mike Dunleavy appointed [[George Rauscher]] to replace him.<ref name="11/26/2025 appoints"/>
+
+==Detailed Results==
+===District A===
+Incumbent coalition Republican [[Bert Stedman]] is seeking re-election unopposed.<ref name=":1">{{Cite web |last=Brooks |first=James |date=2025-05-22 |title=Senate President Gary Stevens to retire; House Rep. Louise Stutes announces run for seat |url=https://alaskabeacon.com/2025/05/21/senate-president-gary-stevens-to-retire-house-rep-louise-stutes-announces-run-for-seat/ |access-date=2025-12-05 |website=Alaska Beacon |language=en-US}}</ref>{{Election box begin no change|title=general election}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Bert Stedman]] (incumbent)|votes=5,851|percentage=100.0}}
+{{Election box total no change|votes=5,851|percentage=100.0}}
+{{Election box end}}
+
+===District C===
+Incumbent coalition Republican and senate president [[Gary Stevens (politician)|Gary Stevens]] has declined to seek re-election. Fellow coalition Republican [[Louise Stutes]] is running to succeed Stevens, with Stevens endorsing Stutes' campaign.<ref name="Stevens retiring" />{{Election box begin no change|title=Primary election}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Louise Stutes]]|votes=4,321|percentage=49.37}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Heath Smith|votes=3,304|percentage=37.75}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Carrie Harris|votes=1,128|percentage=12.89}}
+{{Election box total no change|votes=8,753|percentage=100.0}}
+{{Election box end}}
+
+===District E===
+Incumbent coalition Republican [[Cathy Giessel]] is running for re-election.{{Election box begin no change|title=Primary election}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Cathy Giessel]] (incumbent)|votes=5,945|percentage=62.02}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Gretchen Stoddard|votes=1,890|percentage=19.72}}
+{{election box candidate with party link no change|party=Republican Party (United States)|candidate=Leo Schafer ''(withdrew)''|votes=952|percentage=9.93}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Jace White|votes=798|percentage=8.33}}
+{{Election box total no change|votes=9,585|percentage=100.0}}
+{{Election box end}}
+
+===District G===
+Incumbent Democrat [[Elvi Gray-Jackson]] is seeking re-election. Nonpartisan candidate Nicholas Danger has filed to run against Gray-Jackson.<ref name=":0" />{{Election box begin no change|title=Primary election}}
+{{election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Elvi Gray-Jackson]] (incumbent)|votes=4,558|percentage=69.09}}
+{{election box winning candidate with party link no change|party=Independent politician|candidate=Nicholas Danger|votes=2,039|percentage=30.91}}
+{{Election box total no change|votes=6,597|percentage=100.0}}
+{{Election box end}}
+
+===District I===
+Incumbent Democrat [[Löki Tobin]] is seeking re-election unopposed.{{Election box begin no change|title=Primary election}}
+{{election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Löki Tobin]] (incumbent)|votes=3,871|percentage=100.0}}
+{{Election box total no change|votes=3,871|percentage=100.0}}
+{{Election box end}}
+===District K===
+Incumbent Democrat [[Bill Wielechowski]] is seeking re-election unopposed.{{Election box begin no change|title=Primary election}}
+{{election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Bill Wielechowski]] (incumbent)|votes=4,890|percentage=100.0}}
+{{Election box total no change|votes=4,890|percentage=100.0}}
+{{Election box end}}
+===District M===
+Incumbent Republican [[Cathy Tilton]] is running for re-election.<ref>{{Cite web |last=Brooks |first=James |date=2025-10-31 |title=Alaska Senate Minority Leader Mike Shower to resign Monday amid lieutenant governor campaign |url=https://alaskabeacon.com/2025/10/31/alaska-senate-minority-leader-mike-shower-to-resign-monday-amid-lieutenant-governor-campaign/ |access-date=2025-12-05 |website=Alaska Beacon |language=en-US}}</ref> She was first appointed on November 26, 2025, after [[Shelley Hughes]] resigned to focus on her [[2026 Alaska gubernatorial election|gubernatorial campaign]].<ref name="Hughes retiring"/><ref name="11/26/2025 appoints"/>{{Election box begin no change|title=Primary election}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Cathy Tilton]] (incumbent)|votes=3,610|percentage=42.05}}
+{{election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Pat Chesbro|votes=2,683|percentage=31.25}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Ryan Berry|votes=2,038|percentage=23.74}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Zane Vrvilo|votes=255|percentage=2.97}}
+{{Election box total no change|votes=8,586|percentage=100.0}}
+{{Election box end}}
+
+===District O===
+Incumbent Republican [[George Rauscher]] has filed paperwork to run for re-election.<ref name=":0" /> He was first appointed on November 26, 2025, after [[Mike Shower]] resigned to focus on his [[2026 Alaska gubernatorial election|gubernatorial campaign]].<ref name="11/26/2025 appoints"/>{{Election box begin no change|title=Primary election}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[George Rauscher]] (incumbent)|votes=3,524|percentage=38.81}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Ryan Sheldon|votes=2,779|percentage=30.61}}
+{{election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Peter Bauer|votes=2,777|percentage=30.58}}
+{{Election box total no change|votes=9,080|percentage=100.0}}
+{{Election box end}}
+
+===District Q===
+Incumbent Republican [[Robert Myers Jr.]] is not seeking re-election.{{Election box begin no change|title=Primary election}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Frank Tomaszewski]]|votes=5,055|percentage=60.90}}
+{{election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=William Hunt|votes=3,246|percentage=39.10}}
+{{Election box total no change|votes=8,301|percentage=100.0}}
+{{Election box end}}
+===District S===
+Incumbent coalition Democrat [[Lyman Hoffman]] has declined to seek re-election.<ref name="Hoffman retiring" /> Independent and Speaker of the Alaska House of Representatives [[Bryce Edgmon]] is running to succeed Hoffman.<ref>{{Cite news |last=Brooks |first=James |date=May 28, 2026 |title=Alaska Speaker of the House Bryce Edgmon will run for open state Senate seat |url=https://alaskabeacon.com/briefs/alaska-speaker-of-the-house-bryce-edgmon-will-run-for-open-state-senate-seat/ |access-date=May 29, 2026 |work=[[Alaska Beacon]]}}</ref>{{Election box begin no change|title=Primary election}}
+{{election box winning candidate with party link no change|party=Independent politician|candidate=[[Bryce Edgmon]]|votes=1,475|percentage=37.86}}
+{{election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Darren Morgan Deacon|votes=930|percentage=23.87}}
+{{election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=WG Guy|votes=736|percentage=18.89}}
+{{election box winning candidate with party link no change|party=Independent politician|candidate=Rick Robb|votes=446|percentage=11.45}}
+{{election box candidate with party link no change|party=Independent politician|candidate=Wayne Morgan|votes=309|percentage=7.93}}
+{{Election box total no change|votes=3,896|percentage=100.0}}
+{{Election box end}}
+
+== Notes ==
+<references group="lower-alpha" />
+
+==References==
+{{reflist}}{{2026 United States elections}}
+
+[[Category:2026 state legislature elections in the United States|Alaska Senate]]
+[[Category:2026 Alaska elections|Senate]]
+[[Category:Alaska State Senate elections]]

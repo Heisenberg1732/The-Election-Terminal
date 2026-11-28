@@ -1,0 +1,13 @@
+{
+  "separate_village_county_parts": ["3904950862", "3904967440", "3904979100", "3904979282"],
+  "authority_url": "https://www.vote.franklincountyohio.gov/election-info/2026",
+  "description": "Minerva Park, Riverlea, Urbancrest and Valleyview have independent precinct-name prefixes in the BOE exports. Other non-independent villages remain within their township reporting area. Native Census independent village MCDs are already separated.",
+  "aliases": {
+    "39049": {
+      "grandview": {
+        "name": "Grandview Heights",
+        "authority_url": "https://www.vote.franklincountyohio.gov/maps-and-data/ward-maps"
+      }
+    }
+  }
+}

@@ -1,0 +1,74 @@
+# U.S. general-election scraper implementation — November 3, 2026
+
+The approved routing, data-integrity and reliability fixes have been implemented while retaining the existing map layout, styling and controls. The integration uses public official feeds where positively identified and a free civicAPI fallback. **This is a substantial coverage expansion, not a certification that every election-night contest has a working feed.** Independent official ballot reconciliation remains incomplete.
+
+Scope: federal contests, statewide offices, state legislatures and statewide measures in all 50 states and D.C. Local municipal, school-board and county contests are outside this implementation. Statewide judicial/board offices are included under the existing Other menu. No paid API subscription or new dependency was added. civicAPI documents free access without authentication; attribution is required for non-personal projects. [civicAPI documentation](https://civicapi.org/api-documentation)
+
+## Deployed coverage
+
+| Item | Observed value |
+|---|---:|
+| Loaded Nov. 3 GENERAL contest records | 6,597 |
+| Contest records with an implemented source binding | 6,526 |
+| Jurisdictions represented | 51 |
+| Pinned civicAPI contest bindings | 6,517 |
+| Positively identified official ballot rosters | 628 |
+| Reviewed source-to-native geographic bindings | 54,867 |
+| Existing records still needing source reconciliation | 71 |
+| Contests with additional existing candidate records requiring review | 258 |
+| Retained candidate affiliations differing from current source labels | 2 |
+
+These sets overlap; do not add the official and secondary-feed counts. Binding a source proves an implemented route and validated identity, not guaranteed upstream uptime, complete local geography, correct election calls or independently complete ballots. The [contest ledger](output/audits/us_readiness_2026-11-03/implemented_contest_coverage.csv) and [state ledger](output/audits/us_readiness_2026-11-03/implemented_state_coverage.csv) contain the actual identities. The preimplementation numbers in `US_ELECTION_READINESS_2026-11-03.md` remain historical findings.
+
+## What changed
+
+1. **General elections have a separate ingestion and runtime path.** `ingestion/load_us_general_results.py` creates/reuses dated general races, choices and source bindings; it never imports vote totals. The legacy primary civicAPI importer is not used. `app/services/us_general_results.py` serves pinned general contests through the existing provider factory. Startup nomination derivation respects these dated source rosters.
+
+2. **Official-source selection fails closed.** Enhanced Voting general results require positive production/date/stage checks, including Georgia and Rhode Island V2. Connecticut can select the dated general election; ordinary party-less generals are accepted in the supported Rhode Island and Oklahoma paths. Georgia federal House matches exclude state House contests with the same district number. Incumbent/party suffixes become reviewed candidate aliases rather than display-name replacements. Six official archives underpin the roster checks: NC, VA, WA, UT, GA and RI.
+
+3. **Whole candidate batches are validated.** General-result writes require complete mapped source choices. Unknown candidates cannot silently disappear from the denominator. Stable database IDs, exact names and reviewed literal name variants are used; no surname-only or edit-distance merges were added. Party aliases such as Democratic/DEM and Republican/REP preserve original people and portraits. A scoped correction retired deployment-only duplicate aliases and retained 423 original candidate identities without deleting rows. Dated complete official rosters can mark superseded general nominees withdrawn while retaining their history.
+
+4. **Current rosters are versioned.** A current catalog check covered all 51 jurisdictions. Failed/omitted catalog rows were checked through 736 exact detail requests: 734 passed unchanged election-identity guards; the remaining two were Alaska measure-title shortenings, resolved through an explicit title allowlist. In total 773 current detail files were archived with checksums; the remaining catalog rosters matched pinned identities. Original archives were retained. Two changed affiliation labels retain existing database parties/map colors and appear in the review ledger; neither became an automatic party reassignment. Future substantive roster/identity changes are quarantined until reconciled.
+
+5. **Seat and geography exceptions are represented.** Idaho A/B seats and Washington positions remain separate contests on shared geometry. West Virginia regular/unexpired terms remain separate. D.C.'s delegate reuses its existing app identity; shadow offices are not voting U.S. senators. New Hampshire's 39 overlapping floterial districts use another existing-style chamber button, alongside the base districts. Official seat assets reconcile NH's House to 400 seats and Vermont's chambers to 150/30. [NH apportionment](https://gc.nh.gov/rsa/html/LXIII/662/662-5.htm), [NH boundary authority](https://www.nheconomy.com/office-of-planning-and-development/what-we-do/geographic-information-systems/political-districts), [VT House statute](https://legislature.vermont.gov/statutes/section/17/034/01893b), [VT Senate statute](https://legislature.vermont.gov/statutes/section/17/033/01881)
+
+6. **Local votes are actual reporting-unit counts.** County/town/Alaska House-district crosswalks use native map IDs. Legislative drill-down can display real local rows. NH ward rollups sum explicitly identified constituent wards, with parent/child duplication guards. County totals are never allocated to township polygons. Unmatched units remain unshaded. Existing explicitly labelled legacy district-wide-only displays remain distinguishable from real local results.
+
+7. **Fetching is shared and bounded.** Official shared payloads use client-scoped single-flight caching. The updater publishes completed fetches without waiting for every source in the batch and retains bounded concurrency. The new fallback uses one state search when it fits, narrower partitions for large states, retained valid first-page/partition rows and exact-detail fallback for omitted contests. A failed chamber query no longer discards successful state results. State caches target 60 seconds; detail caches target 120 seconds. These are cache settings, not measured source-to-screen guarantees. Background validation and viewed-race priority use a shared request budget, bounded workers, Retry-After handling and negative caching. Retained detail keeps its original timestamp.
+
+8. **Progress cannot falsely certify or clinch an election.** New `source_progress` provenance is separate from certification and trustworthy remaining-ballot estimates. It does not trigger a mathematical clinch or stop polling merely at 100%. Existing `counties_reporting` receives the same completion protection. Editorial winner flags are not copied into finality. Multi-seat and ranked-choice general totals are excluded from the single-winner math path.
+
+9. **Operations are inspectable.** Source discovery continues hourly through election night and stops its intensive window Nov. 10, instead of stopping on the morning of Nov. 3. Counted production feeds remain eligible; test/unknown environments do not. An additive read-only endpoint, `/api/ops/us-general`, reports validation progress, queue depth, quarantines and errors. Existing `/api/ops/live-status` and `/api/ops/jobs` remain available. The normal UI styling and broadcasting address remain unchanged.
+
+## Validation and measured limits
+
+- **532 regression tests passed**, with one existing Starlette/httpx deprecation warning. Transcript: [final tests](output/audits/us_readiness_2026-11-03/tests_current_catalog_release.txt). Both changed map scripts passed `node --check`.
+- All **6,517** archived/current pinned payloads passed identity/roster checks and an in-memory positive-count parser replay, including local breakdown validation, with **zero global or local parser failures**. Synthetic counts were never written to the database or program's data files. [Replay evidence](output/audits/us_readiness_2026-11-03/current_replay_integrity.txt)
+- A second current-data replay import added **zero offices, races or candidates**. [Idempotence evidence](output/audits/us_readiness_2026-11-03/current_replay_idempotence.txt)
+- Immediate pre/post-import SHA comparisons verify unchanged stored snapshots, primary races, primary candidates and poll-closing rows. The running app's ordinary background collectors can legitimately change data between those checkpoints; the early-morning snapshot is not used as a later immutable baseline. [Production integrity evidence](output/audits/us_readiness_2026-11-03/production_current_integrity.txt)
+- Existing candidate IDs, names, parties and portrait URLs were checked separately; the earlier check covered all 12,054 predeployment candidates. [Candidate/portrait evidence](output/audits/us_readiness_2026-11-03/candidate_media_integrity.json)
+- The final real-server smoke run passed **57 HTTP checks with zero failures**, including general-race lists for all 51 jurisdictions, the main page, results, Washington seat-position routes, NH floterials, Vermont chambers and operations. Earlier checks covered Georgia's corrected House routes. Timings in the JSON artifacts are individual observations, not performance benchmarks or rendering measurements. Search requests observed around 13 seconds motivated reducing requests and isolating failures. Network failures including HTTP 503 occurred and were handled; upstream availability cannot be guaranteed. [Final HTTP evidence](output/audits/us_readiness_2026-11-03/live_final_smoke.json)
+- At the saved post-restart health checkpoint, **293** current production details had passed background validation, with **zero quarantined contests or recorded detail errors**; the rest of the queue was still running. This checkpoint is not a completed election-night test. [Runtime checkpoint](output/audits/us_readiness_2026-11-03/runtime_health.json)
+- All versioned changed-detail payloads contained **zero votes** at pre-count verification. Actual election-night batch delivery, sustained throughput, map animation and tablet delivery have **not** been measured against live counted November returns.
+
+## Remaining coverage and review work
+
+The [71 unbound records](output/audits/us_readiness_2026-11-03/remaining_unbound_contests.csv) comprise 66 ballot-measure records, two state Senate records, one state House record and two lieutenant-governor records. Many measure entries are older unconfirmed placeholders or initiative/bill identifiers alongside newly loaded numbered measures; 71 is **not** a verified count of real elections missing tonight. Do not guess purpose-to-number joins, delete historical records or manufacture independent lieutenant-governor vote totals for joint tickets.
+
+Genuine source gaps still require attention, including Tennessee's three amendments and Vermont's two constitutional proposals. Check current official ballots and published result feeds. Independently reconcile unopposed, cancelled and special elections; a gap against a chamber's full membership does not automatically mean missing November vote counts. NCSL lists regular seats, not necessarily the same number of contest records in multi-member districts. [NCSL schedule](https://www.ncsl.org/elections-and-campaigns/2026-legislative-races-by-state-and-chamber), [Tennessee amendments](https://sos.tn.gov/elections/announcements/2026-proposed-constitutional-amendments), [Vermont proposals](https://governor.vermont.gov/press-release/governor-phil-scott-formally-proclaims-constitutional-amendment-proposals-3-and-4)
+
+The [candidate review ledger](output/audits/us_readiness_2026-11-03/remaining_candidate_review.csv) retains unmatched existing candidates rather than silently deleting them. The [affiliation ledger](output/audits/us_readiness_2026-11-03/source_affiliation_review.csv) identifies two source-label disagreements. The [source review ledger](output/audits/us_readiness_2026-11-03/remaining_source_review.csv) contains six out-of-scope D.C. Council records and six duplicate Virginia measure-source records representing three questions; Virginia's official bindings cover those questions. Source binding, roster review and live health are separate facts.
+
+Correction to the earlier audit: the examined Alaska quoted nicknames contain valid Unicode curly quotes, not confirmed replacement-character corruption. Runtime roster changes and quote-style differences were reconciled from canonical JSON; terminal rendering alone is not evidence of damaged data.
+
+Startup also exposed unrelated existing Morocco/Bulgaria collector errors. They are recorded in the server logs and were not folded into this U.S. implementation.
+
+## Operation, updates and rollback
+
+Run the app through its usual launcher. This deployment's controlled restart uses `output/audits/us_readiness_2026-11-03/run_approved_server.py`, binds `0.0.0.0:8000`, retains the existing environment and background services, and suppresses only the boot hook that launches another coding agent. Normal launcher behavior was not changed.
+
+For another roster refresh: run `python -B -m scripts.refresh_us_general_rosters`, then `--retry-unavailable`; review the versioned artifacts and explicit identity failures. Copy the database and existing crosswalk to disposable paths, run `python -B -m ingestion.load_us_general_results --database COPY --registry COPY_JSON --apply`, repeat it to confirm idempotence, then run `scripts.verify_us_general_replay` with the matching pre-import `--baseline`. Only promote after those checks. The importer does not discover a complete official ballot independently.
+
+Full original code/data backups are under `output/backups/us_general_20261103T142856Z/`; a later predeployment database is under `output/backups/us_general_predeploy_20261103T193247Z/`. The final pre-refresh database path is recorded in [final_deployment_backup.txt](output/audits/us_readiness_2026-11-03/final_deployment_backup.txt). Stop the verified app process before restoring a database. Restore only this implementation's backed-up files, retaining unrelated edits; do not use a repository-wide reset. Reverting the database would also revert legitimate subsequent collector updates, so use the most recent appropriate backup deliberately.
+
+Machine-readable coverage and per-contest CSVs can be regenerated with `python -B -m scripts.us_general_coverage_report`. Check current runtime health before election-night use; this report deliberately does not certify universal coverage or promise a fixed update delay.

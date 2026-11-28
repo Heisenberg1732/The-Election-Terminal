@@ -1,0 +1,945 @@
+<!-- title: 2026 Missouri State Senate election -->
+{{Short description|None}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=September 2023}}
+{{Infobox election
+| election_name = 2026 Missouri Senate election
+| country = Missouri
+| type = legislative
+| ongoing = no
+| previous_election = 2024 Missouri Senate election
+| previous_year = 2024
+| next_election = 2028 Missouri Senate election
+| next_year = 2028
+| seats_for_election = 17 even-numbered districts in the [[Missouri Senate]]
+| majority_seats = 18
+| election_date = {{Start date|2026|11|03}}
+| image1 = 
+| leader1 = [[Cindy O'Laughlin]]<br />(term limited)
+| party1 = Missouri Republican Party
+| leader_since1 = January 8, 2025
+| leaders_seat1 = {{nowrap|18th - [[Shelbina, Missouri|Shelbina]]}}
+| seats_before1 = '''24'''
+| seats_needed1 = {{steady}}
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = 
+| leader2 = [[Doug Beck]]
+| party2 = Missouri Democratic Party
+| leader_since2 = June 30, 2024
+| leaders_seat2 = {{nowrap|1st - [[Affton, Missouri|Affton]]}}
+| seats_before2 = 10
+| seats_needed2 = {{increase}} 8
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = 2026_Missouri_State_Senate_incumbent_retirements.svg
+| map_caption = '''Map of the incumbents:'''<br/>{{legend0|#cb001a|Republican retiring or term-limited}} {{legend0|#F48882|Republican incumbent}}<br/>{{legend0|#0172b1|Democrat retiring or term-limited}} {{legend0|#92C5DE|Democratic incumbent}}<br/>{{legend0|#D3D3D3|No election}}
+| title = President pro tempore
+| before_election = [[Cindy O'Laughlin]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{electionsMO}}
+
+The '''2026 [[Missouri Senate]] election''' is to take place on Tuesday, November 3, 2026, with the primary election are to take place on Tuesday, August 4, 2026.<ref>{{Cite web |title=Missouri State Senate elections, 2026 |url=https://ballotpedia.org/Missouri_State_Senate_elections,_2026 |access-date=2025-03-30 |website=Ballotpedia |language=en}}</ref> [[Missouri]] voters selected state senators in the 17 even-numbered districts of the [[Missouri Senate|Senate]] to serve four-year terms.<ref name="MOS">{{Cite web |title=Missouri Senate |url=https://www.senate.mo.gov/Senators |access-date=June 19, 2024 |website=[[Missouri General Assembly]] |language=en-US}}</ref>
+
+The election coincides with [[2026 United States elections|United States national elections]] and [[2026 Missouri elections|Missouri state elections]], including [[2026 United States House of Representatives elections in Missouri|U.S. House]], [[2026 Missouri State Auditor election|auditor]], and [[2026 Missouri House of Representatives election|Missouri House]].
+
+Following the [[2024 Missouri Senate election|previous election in 2024]], [[Missouri Republican Party|Republicans]] held a 24-to-10-seat supermajority over [[Missouri Democratic Party|Democrats]].<ref>{{Cite web |title=State legislative elections, 2026 |url=https://ballotpedia.org/State_legislative_elections,_2026 |access-date=2025-05-23 |website=Ballotpedia |language=en}}</ref> The balance of power remained unchanged, with [[Missouri Republican Party|Republicans]] keeping their supermajority of 24-to-10 over [[Missouri Democratic Party|Democrats]].
+
+==Retirements==
+===Democratic===
+* [[Missouri's 4th Senate district|District 4]]: [[Karla May]] is term-limited.<ref name="termlimits"/>
+* [[Missouri's 14th Senate district|District 14]]: [[Brian Williams (Missouri politician)|Brian Williams]] is term-limited.<ref name="termlimits"/>
+
+===Republican===
+* [[Missouri's 6th Senate district|District 6]]: [[Mike Bernskoetter]] is term-limited.<ref name="termlimits"/>
+* [[Missouri's 8th Senate district|District 8]]: [[Mike Cierpiot]] is term-limited.<ref name="termlimits"/>
+* [[Missouri's 10th Senate district|District 10]]: [[Travis Fitzwater]] is retiring.<ref name=Fitzwater>{{cite web |last1=Palermo |first1=Gregg |title=State Sen. Travis Fitzwater won't seek re-election to St. Charles Co. area seat |url=https://spectrumlocalnews.com/mo/st-louis/news/2026/02/23/fitzwater-won-t-seek-re-election |publisher=[[Spectrum News]] |access-date=1 March 2026 |date=23 February 2026}}</ref>
+* [[Missouri's 16th Senate district|District 16]]: [[Justin Brown (politician)|Justin Brown]] is term-limited.<ref name="termlimits"/>
+* [[Missouri's 18th Senate district|District 18]]: [[Cindy O'Laughlin]] is term-limited.<ref name="termlimits"/>
+* [[Missouri's 22nd Senate district|District 22]]: [[Mary Elizabeth Coleman]] is retiring.<ref name="termlimits"/>
+* [[Missouri's 28th Senate district|District 28]]: [[Sandy Crawford]] is term-limited.<ref name="termlimits"/>
+* [[Missouri's 30th Senate district|District 30]]: [[Lincoln Hough]] is term-limited.<ref name="termlimits">{{cite web |title=’26 State Senate Tipsheet |url=https://themissouritimes.com/26-state-senate-tipsheet/ |publisher=The Missouri Times |access-date=19 September 2025 |date=1 April 2025}}</ref>
+* [[Missouri's 34th Senate district|District 34]]: [[Tony Luetkemeyer]] is term-limited.<ref name="termlimits"/>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Likely|R}}
+| January 22, 2026
+|}
+
+==Summary of results by [[Missouri Senate|Senate]] district==
+''Italics'' denote an open seat held by the incumbent party; '''bold text''' denotes a gain for a party.
+
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! colspan="1" class="sortable"| [[Missouri Senate|District]]
+! {{Abbr|2024 pres.|2024 presidential election margin}}<ref>https://davesredistricting.org/maps#viewmap::8d25c96a-2a78-40b2-b2f0-c504ecaa6762</ref>
+! class="unsortable"|[[Incumbent]]
+! colspan="2"| Party
+! class="unsortable"|Elected senator
+! colspan="2"| Party
+|-
+| [[Missouri's 2nd Senate district|2]]
+| {{Shading PVI|R|23.30}}
+| [[Nick Schroer]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Democratic Party|Rep]]
+| 
+| 
+| 
+|-
+| [[Missouri's 4th Senate district|4]]
+| {{Shading PVI|D|49.58}}
+| [[Karla May]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Missouri Democratic Party|Dem]]
+| 
+| 
+| 
+|-
+| [[Missouri's 6th Senate district|6]]
+| {{Shading PVI|R|48.91}}
+| [[Mike Bernskoetter]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Republican Party|Rep]]
+| 
+| 
+| 
+|-
+| [[Missouri's 8th Senate district|8]]
+| {{Shading PVI|R|5.20}}
+| [[Mike Cierpiot]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Republican Party|Rep]]
+| 
+| 
+| 
+|-
+| [[Missouri's 10th Senate district|10]]
+| {{Shading PVI|R|46.44}}
+| [[Travis Fitzwater]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Republican Party|Rep]]
+| 
+| 
+| 
+|-
+| [[Missouri's 12th Senate district|12]]
+| {{Shading PVI|R|57.04}}
+| [[Rusty Black]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Republican Party|Rep]]
+| 
+| 
+| 
+|-
+| [[Missouri's 14th Senate district|14]]
+| {{Shading PVI|D|52.64}}
+| [[Brian Williams (Missouri politician)|Brian Williams]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Missouri Democratic Party|Dem]]
+| 
+| 
+| 
+|-
+| [[Missouri's 16th Senate district|16]]
+| {{Shading PVI|R|58.40}}
+| [[Justin Brown (politician)|Justin Brown]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Republican Party|Rep]]
+| 
+| 
+| 
+|-
+| [[Missouri's 18th Senate district|18]]
+| {{Shading PVI|R|53.83}}
+| [[Cindy O'Laughlin]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Republican Party|Rep]]
+| 
+| 
+| 
+|-
+| [[Missouri's 20th Senate district|20]]
+| {{Shading PVI|R|48.05}}
+| [[Curtis Trent]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Republican Party|Rep]]
+| 
+| 
+| 
+|-
+| [[Missouri's 22nd Senate district|22]]
+| {{Shading PVI|R|33.48}}
+| [[Mary Elizabeth Coleman]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Republican Party|Rep]]
+| 
+| 
+| 
+|-
+| [[Missouri's 24th Senate district|24]]
+| {{Shading PVI|D|13.72}}
+| [[Tracy McCreery]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Missouri Democratic Party|Dem]]
+| 
+| 
+| 
+|-
+| [[Missouri's 26th Senate district|26]]
+| {{Shading PVI|R|48.24}}
+| [[Ben Brown (politician)|Ben Brown]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Republican Party|Rep]]
+| 
+| 
+| 
+|-
+| [[Missouri's 28th Senate district|28]]
+| {{Shading PVI|R|58.17}}
+| [[Sandy Crawford]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Republican Party|Rep]]
+| 
+| 
+| 
+|-
+| [[Missouri's 30th Senate district|30]]
+| {{Shading PVI|R|2.50}}
+| [[Lincoln Hough]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Republican Party|Rep]]
+| 
+| 
+| 
+|-
+| [[Missouri's 32nd Senate district|32]]
+| {{Shading PVI|R|50.89}}
+| [[Jill Carter (Missouri politician)|Jill Carter]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Republican Party|Rep]]
+| 
+| 
+| 
+|-
+| [[Missouri's 34th Senate district|34]]
+| {{Shading PVI|R|11.06}}
+| [[Tony Luetkemeyer]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Missouri Republican Party|Rep]]
+| 
+| 
+| 
+|}
+† - Incumbent term-limited or retiring
+
+==Detailed results by [[Missouri Senate|Senate district]]==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 2|District 2]] • [[#District 4|District 4]] • [[#District 6|District 6]] • [[#District 8|District 8]] • [[#District 10|District 10]] • [[#District 12|District 12]] • [[#District 14|District 14]] • [[#District 16|District 16]] • [[#District 18|District 18]] • [[#District 20|District 20]] • [[#District 22|District 22]] • [[#District 24|District 24]] • [[#District 26|District 26]] • [[#District 28|District 28]] • [[#District 30|District 30]] • [[#District 32|District 32]] • [[#District 34|District 34]]__NOTOC__
+|}
+
+==District 2==
+{{See also|Missouri's 2nd Senate district}}
+The 2nd district encompasses south central [[St. Charles County, Missouri|St. Charles County]] and includes [[O'Fallon, Missouri|O'Fallon]], [[Lake St. Louis, Missouri|Lake St. Louis]], [[Dardenne Prairie, Missouri|Dardenne Prairie]] and [[Cottleville, Missouri|Cottleville]]. The incumbent is Republican [[Nick Schroer]].
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+13
+|}
+{{collapse top|title=2nd District Republican primary details}}
+
+===Candidates===
+*[[Nick Schroer]], incumbent senator<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C151237#gsc.tab=0 |access-date=2026-01-28 |website=mec.mo.gov}}</ref><ref name="termlimits"/>
+
+{{collapse bottom}}
+
+{{collapse top|title=2nd District Democratic primary details}}
+
+===Candidates===
+* Susan Shumway, chaplain<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C253268#gsc.tab=0 |access-date=2026-01-28 |website=mec.mo.gov}}</ref>
+
+{{collapse bottom}}
+
+==District 4==
+{{See also|Missouri's 4th Senate district}}
+The 4th district is split between southwestern [[St. Louis, Missouri|St. Louis]], including [[St. Louis Hills, St. Louis|St. Louis Hills]], [[North Hampton, St. Louis|North Hampton]] and [[Cheltenham, St. Louis|Cheltenham]], and [[St. Louis County, Missouri|St. Louis County]], including [[Richmond Heights, Missouri|Richmond Heights]], [[Brentwood, Missouri|Brentwood]], [[Maplewood, Missouri|Maplewood]] and part of [[Shrewsbury, Missouri|Shrewsbury]]. The incumbent is Democrat [[Karla May]], who is term-limited.
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #92C5DE;" |D+24
+|}
+
+{{collapse top|title=4th District Democratic primary details}}
+
+===Candidates===
+*[[Steve Butz]], state representative of District 81<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C171401#gsc.tab=0 |access-date=2026-01-28 |website=mec.mo.gov}}</ref><ref name=D4candidates>{{cite web |last1=Erickson |first1=Kurt |title=Race for St. Louis Senate district shaping up as attorney joins field |url=https://www.stltoday.com/news/local/government-politics/article_e841ddcc-9989-4ecd-a0f3-930ece7ba17a.html |publisher=[[St. Louis Post-Dispatch]] |access-date=26 January 2026 |archive-url=https://archive.today/20250923104614/https://www.stltoday.com/news/local/government-politics/article_e841ddcc-9989-4ecd-a0f3-930ece7ba17a.html |archive-date=23 September 2025 |date=22 September 2025 |url-status=live |url-access=subscription}}</ref>
+* [[Peter Merideth]], former state representative of District 80<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C151123#gsc.tab=0 |access-date=2026-01-28 |website=mec.mo.gov}}</ref>
+*[[Gina Mitten]], former state representative of District 83<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C121086#gsc.tab=0 |access-date=2026-01-28 |website=mec.mo.gov}}</ref><ref name=D4candidates/>
+
+'''Withdrew'''
+*Chris Clark, attorney<ref>{{cite web |last1=Holt |first1=Ella |title=Chris Clark suspends campaign for Missouri Senate District 4 |url=https://www.firstalert4.com/2026/03/16/chris-clark-suspends-campaign-missouri-senate-district-4/ |publisher=[[KMOV]] |access-date=20 March 2026 |date=16 March 2026}}</ref>
+
+'''Endorsements'''
+{{Endorsements box
+| title = Steve Butz
+| list =
+'''Labor unions'''
+*[[International Association of Fire Fighters|IAFF]] Local 73 & 2665<ref name=D4endorsements>{{cite web |last1=Holleman |first1=Joe |title=Steve Butz gets key public safety endorsements in Missouri Senate run |url=https://www.stltoday.com/news/local/column/joe-holleman/article_4be212db-baa6-4cba-9631-bb01202f59be.html |publisher=[[St. Louis Post-Dispatch]] |access-date=26 January 2026 |archive-url=https://archive.today/20251215190607/https://www.stltoday.com/news/local/column/joe-holleman/article_4be212db-baa6-4cba-9631-bb01202f59be.html |archive-date=15 December 2025 |date=15 December 2025 |url-status=live |url-access=subscription}}</ref>
+}}
+{{Endorsements box
+| title = Gina Mitten
+| list =
+'''Labor unions'''
+*Missouri-Kansas-Nebraska Conference of [[Teamsters]]<ref name=D4endorsements/>
+}}
+
+{{collapse bottom}}
+
+==District 6==
+{{See also|Missouri's 6th Senate district}}
+The 6th district is made up of [[Cole County, Missouri|Cole]], [[Camden County, Missouri|Camden]], [[Miller County, Missouri|Miller]], [[Morgan County, Missouri|Morgan]] and [[Moniteau County, Missouri|Moniteau]] counties, and includes the state capital of [[Jefferson City, Missouri|Jefferson City]]. The incumbent is Republican [[Mike Bernskoetter]], who is term-limited.
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+25
+|}
+
+{{collapse top|title=6th District Republican primary details}}
+
+=== Candidates ===
+* Amber Buckles<ref>{{Cite web |title=SOS, Missouri - Elections: Offices Filed in Candidate Filing |url=https://s1.sos.mo.gov/candidatesonweb/DisplayCandidatesPlacement.aspx?}}</ref>
+*Isaac Skelton, [[Camden County, Missouri|Camden County]] commissioner<ref>{{cite web |last1=Sanders |first1=Matthew |title=Camden County commissioner enters Republican state Senate primary on final day of filing |url=https://abc17news.com/politics/your-voice-your-vote/2026/03/31/camden-county-commissioner-enters-republican-state-senate-primary-on-final-day-of-filing/ |publisher=[[KMIZ]] |access-date=April 1, 2026 |date=March 31, 2026}}</ref>
+*Derrick Spicer, sales director and former [[Jefferson City, Missouri|Jefferson City]] councilman (2021–2025)<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C242950#gsc.tab=0 |access-date=2026-01-28 |website=mec.mo.gov}}</ref><ref>{{cite web |last1=Garcia |first1=Lizabeth |title=Former JC councilman announces run for state senate |url=https://www.newstribune.com/news/2025/aug/22/former-jc-councilman-announces-run-for-state/ |publisher=[[News Tribune (Jefferson City)|News Tribune]] |access-date=21 September 2025 |archive-url=https://archive.today/20250921051531/https://www.newstribune.com/news/2025/aug/22/former-jc-councilman-announces-run-for-state/ |archive-date=21 September 2025 |date=22 August 2025 |url-status=live |url-access=subscription}}</ref>
+*[[Lisa Thomas]], former state representative<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C263883#gsc.tab=0 |access-date=2026-01-28 |website=mec.mo.gov}}</ref>
+*[[Rudy Veit]], state representative of District 59<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C171121#gsc.tab=0 |access-date=2026-01-28 |website=mec.mo.gov}}</ref><ref>{{cite web |last1=Richey |first1=Jacob |title=Wardsville Republican representative announces run for state Senate |url=https://www.komu.com/news/midmissourinews/wardsville-republican-representative-announces-run-for-state-senate/article_a5ab43c6-6c32-4930-b4ed-d26160a123f4.html |publisher=[[KOMU-TV]] |access-date=21 September 2025 |date=5 June 2025}}</ref>
+*Jake Vogel, former U.S. Army ranger and son of former state senator [[Carl Vogel]]<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C253575#gsc.tab=0 |access-date=2026-01-28 |website=mec.mo.gov}}</ref><ref name=Vogel>{{cite web |last1=Sanders |first1=Matthew |title=Jefferson City businessman seeks state Senate seat |url=https://abc17news.com/news/jefferson-city/2025/08/11/jefferson-city-businessman-seeks-state-senate-seat/ |publisher=[[KMIZ]] |access-date=21 September 2025 |date=11 August 2025}}</ref>
+
+'''Declined'''
+*[[Chuck Gatschenberger]], former state representative (2009–2015)<ref>{{cite web |title=MOScout Weekender: Gatsch Out Of Senate 6 - Kehoe Approval Numbers - Hallway on VTLs - WWTW and more... |url=https://moscout.com/daily-updates-1/2026/1/31/moscout-weekender-gatsch-out-of-senate-6-kehoe-approval-numbers-hallway-on-vlts-wwtw-and-more |publisher=Missouri Scout |access-date=11 February 2026 |date=31 January 2026 |url-access=registration}}</ref>
+
+;Polling
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Amber<br />Buckles
+! style="width:100px;"| Isaac<br />Skelton
+! style="width:100px;"| Derrick<br />Spicer
+! style="width:100px;"| Lisa<br />Thomas
+! style="width:100px;"| Rudy<br />Veit
+! style="width:100px;"| Jake<br />Vogel
+! Undecided
+|-
+|style="text-align:left;"|Remington Research Group (R)<ref name="MOScout7.17">{{cite web |title=MOScout Daily Update: New Polls in Senate 6 & 8 - Butz Polling Memo Shows Tied Race - Rook Hubby in New Ad - Vice Signalling and more... |url=https://moscout.com/daily-updates-1/2026/7/17/moscout-daily-update-new-polls-in-senate-6-amp-8-butz-polling-memo-shows-tied-race-rook-hubby-in-new-ad-vice-signaling-and-more |publisher=The Missouri Scout |access-date=August 6, 2026 |date=July 17, 2026 |url-access=registration}}</ref>{{Efn-ua|name=MOScout|Poll sponsored by the Missouri Scout}}
+|July 14–16, 2026
+|315 (LV)
+|±&nbsp;5.4%
+|4%
+|8%
+|12%
+|8%
+|20%
+|{{party shading/Republican}}|'''23%'''
+|{{party shading/Undecided}}|'''25%'''
+|}
+
+{{collapse bottom}}
+
+==District 8==
+{{See also|Missouri's 8th Senate district}}
+The 8th district is composed of southeastern [[Jackson County, Missouri|Jackson County]], including [[Lee's Summit, Missouri|Lee's Summit]], [[Blue Springs, Missouri|Blue Springs]] and [[Greenwood, Missouri|Greenwood]]. The incumbent is Republican [[Mike Cierpiot]], who is term-limited.
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+4
+|}
+
+{{collapse top|title=8th District Republican primary details}}
+
+===Candidates===
+* [[Jonathan Patterson]], state representative and [[Speaker of the Missouri House of Representatives|speaker of the Missouri House]]<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C161393#gsc.tab=0 |access-date=2026-01-28 |website=mec.mo.gov}}</ref>
+* [[Dan Stacy]], former state representative of District 31<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C161140#gsc.tab=0 |access-date=2026-01-28 |website=mec.mo.gov}}</ref>
+
+;Polling
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|Key:<br />A – all adults<br />RV – registered voters<br />LV – likely voters<br />V – unclear|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Jonathan<br />Patterson
+! style="width:100px;"| Dan<br />Stacy
+! Undecided
+|-
+|style="text-align:left;"|Remington Research Group (R)<ref name="MOScout7.17"/>{{Efn-ua|name=MOScout}}
+|July 14–16, 2026
+|303 (LV)
+|±&nbsp;5.4%
+|{{party shading/Republican}}|'''34%'''
+|11%
+|{{party shading/Undecided}}|'''55%'''
+|-
+|style="text-align:left;"|Remington Research Group (R)<ref>{{cite web |title=MOScout Daily Update: Burks' Path - Winners from MRL's Endorsements - Harbison Flips on A5 - JP Poll and more... |url=https://moscout.com/daily-updates-1/2026/6/16/moscout-daily-update-burks-path-winners-from-mrls-endorsements-harbison-flips-on-a5-jp-poll-and-more |publisher=The Missouri Scout |access-date=June 17, 2026 |date=June 16, 2026 |url-access=registration}}</ref>
+|June 9–12, 2026
+|–
+|±&nbsp;4.9%
+|{{party shading/Republican}}|'''27%'''
+|13%
+|{{party shading/Undecided}}|'''60%'''
+|}
+
+{{collapse bottom}}
+
+{{collapse top|title=8th District Democratic primary details}}
+
+===Candidates===
+* [[Keri Ingle]], state representative of District 35<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C171130#gsc.tab=0 |access-date=2026-01-28 |website=mec.mo.gov}}</ref>
+
+{{collapse bottom}}
+
+;Polling
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Jon<br />Patterson (R)
+! style="width:100px;"| Keri<br />Ingle (D)
+! Undecided
+|-
+|style="text-align:left;"|Remington Research Group (R)<ref>{{cite web |title=MOScout Weekender: Senate 8 Poll Shows Ingle Up (But Within MOE) - Hallway Index - WWTTW and more... |url=https://moscout.com/daily-updates-1/2026/10/3/moscout-weekender-senate-8-poll-shows-ingle-up-but-within-moe-hallway-index-wwtw-and-more |publisher=The Missouri Scout |access-date=October 8, 2026 |date=October 3, 2026 |url-access=registration}}</ref>{{Efn-ua|name=MOScout}}
+|September 30 – October 1, 2026
+|596 (LV)
+|±&nbsp;4.0%
+|45%
+|{{party shading/Democratic}}|'''48%'''
+|7%
+|}
+
+==District 10==
+{{See also|Missouri's 10th Senate district}}
+The 10th district is made up of [[Lincoln County, Missouri|Lincoln]], [[Callaway County, Missouri|Callaway]], [[Pike County, Missouri|Pike]] and [[Montgomery County, Missouri|Montgomery]] counties, and northwestern [[St. Charles County, Missouri|St. Charles]] County. The incumbent is Republican [[Travis Fitzwater]], who is retiring.<ref name=Fitzwater/>
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+24
+|}
+
+{{collapse top|title=10th District Republican primary details}}
+
+===Candidates===
+*[[Tricia Byrnes (politician)|Tricia Byrnes]], state representative<ref name=TBMD>{{cite web |last1=Palermo |first1=Greg |title=Early shakeup for Wentzville-area State Senate race |url=https://spectrumnews1.com/oh/cleveland/news/2026/02/25/state-senate-wentzville-seat |publisher=[[Spectrum News]] |access-date=1 March 2026 |date=25 February 2026}}</ref>
+*Mike Deering, Missouri Cattlemen’s Association executive vice president<ref name=TBMD/>
+
+'''Declined'''
+*Mike Carter, [[Wentzville, Missouri|Wentzville]] municipal judge, candidate for this seat in [[2022 Missouri State Senate election#District 10|2022]] and for secretary of state in [[2024 Missouri Secretary of State election|2024]] ''(endorsed Byrnes)''<ref name=TBMD/>
+*[[Travis Fitzwater]], incumbent senator<ref name=Fitzwater/>
+*[[Doyle Justus]], state representative<ref name=Marchtipsheet>{{cite web |last1=Kroesen |first1=Jake |title=State Senate Tipsheet: March 2026 |url=https://themissouritimes.com/state-senate-tipsheet-march-2026/ |publisher=The Missouri Times |access-date=April 2, 2026 |date=March 23, 2026}}</ref>
+*[[Chad Perkins]], [[speaker pro tempore]] of the [[Missouri House of Representatives]]<ref name=Fitzwater/>
+*[[Jim Schulte]], state representative<ref name=Marchtipsheet/>
+
+;Polling
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Tricia<br />Byrnes
+! style="width:100px;"| Mike<br />Deering
+! Undecided
+|-
+|style="text-align:left;"|Remington Research Group (R)<ref name=MOScout7.18>{{cite web |title=MOScout Weekender: New Polls for Senate 10 & 14 - Hallway on Data Center Debate - WWWTW and more... |url=https://moscout.com/daily-updates-1/2026/7/18/moscout-weekender-new-polls-for-senate-10-amp-14-hallway-on-data-center-debate-wwtw-and-more |publisher=The Missouri Scout |access-date=August 9, 2026 |date=July 18, 2026 |url-access=registration}}</ref>{{Efn-ua|name=MOScout}}
+|July 15–17, 2026
+|309 (LV)
+|±&nbsp;5.4%
+|29%
+|{{party shading/Republican}}|'''33%'''
+|{{party shading/Undecided}}|'''38%'''
+|}
+
+{{collapse bottom}}
+
+==District 12==
+{{See also|Missouri's 12th Senate district}}
+The 12th district is located in northwestern Missouri and includes [[Nodaway County, Missouri|Nodaway]], [[Clinton County, Missouri|Clinton]], [[Andrew County, Missouri|Andrew]], [[Livingston County, Missouri|Livingston]], [[Linn County, Missouri|Linn]], [[DeKalb County, Missouri|DeKalb]], [[Grundy County, Missouri|Grundy]], [[Caldwell County, Missouri|Caldwell]], [[Carroll County, Missouri|Carroll]], [[Daviess County, Missouri|Daviess]], [[Harrison County, Missouri|Harrison]], [[Chariton County, Missouri|Chariton]], [[Gentry County, Missouri|Gentry]], [[Sullivan County, Missouri|Sullivan]], [[Atchison County, Missouri|Atchison]], [[Holt County, Missouri|Holt]], [[Mercer County, Missouri|Mercer]] and [[Worth County, Missouri|Worth]] counties, as well as northeastern [[Buchanan County, Missouri|Buchanan]] County. The incumbent is Republican [[Rusty Black]].
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+29
+|}
+
+{{collapse top|title=12th District Republican primary details}}
+
+=== Candidates ===
+*[[Rusty Black]], incumbent senator<ref name="termlimits"/>
+*Freddie Griffin Jr., heavy equipment operator and candidate for {{ushr|MO|6}} in [[2024 United States House of Representatives elections in Missouri#District 6|2024]]<ref>{{cite web |last1=Sears |first1=Jason |title=Freddie Griffin, Jr. challenges Sen. Rusty Black in Missouri's 12th Senate District Republican primary |url=https://charitonbeacon.com/news/local-news/2025/09/08/freddie-griffin-jr-challenges-sen-rusty-black-in-missouris-12th-senate-district-republican-primary/ |publisher=The Chariton Beacon |access-date=21 September 2025 |date=8 September 2025}}</ref>
+
+{{collapse bottom}}
+
+==District 14==
+{{See also|Missouri's 14th Senate district}}
+The 14th district is based in northern [[St. Louis County, Missouri|St. Louis County]] and includes [[University City, Missouri|University City]], [[Hazelwood, Missouri|Hazelwood]], [[Ferguson, Missouri|Ferguson]] and [[Overland, Missouri|Overland]]. The incumbent is Democrat [[Brian Williams (Missouri politician)|Brian Williams]], who is term-limited.
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #92C5DE;" |D+27
+|}
+
+{{collapse top|title=14th District Democratic primary details}}
+
+=== Candidates ===
+*John Bowman, president of the [[St. Louis County, Missouri|St. Louis County]] [[NAACP]] and former state representative<ref>{{cite web |last1=Reid |first1=Alvin |title=John Bowman enters five-way race for 14th Senate District seat |url=https://www.stlamerican.com/news/local-news/john-bowman-enters-five-way-race-for-14th-senate-district-seat/ |publisher=[[The St. Louis American]] |access-date=22 September 2025 |date=14 August 2025}}</ref>
+*Shante Duncan, consultant<ref name=SD14>{{cite web |last1=Erickson |first1=Kurt |title=Crowded North County field vying to replace Brian Williams in Missouri Senate |url=https://www.stltoday.com/news/local/government-politics/article_e5ba5a66-ddf5-497b-b93b-8a89890f592c.html |publisher=[[St. Louis Post-Dispatch]] |access-date=22 September 2025 |archive-url=https://archive.today/20250812103030/https://www.stltoday.com/news/local/government-politics/article_e5ba5a66-ddf5-497b-b93b-8a89890f592c.html |archive-date=12 August 2025 |date=11 August 2025 |url-status=live |url-access=subscription}}</ref>
+*Joe Palm, former [[Presidency of Joe Biden|Biden administration]] aide<ref name=SD14/>
+*[[Raychel Proudie]], state representative<ref>{{cite web |last1=Holleman |first1=Joe |title=Rep. Raychel Proudie announces state Senate bid for north St. Louis County |url=https://www.stltoday.com/news/local/column/joe-holleman/article_9976ec7e-9e1c-4418-9bff-2e0af0093548.html |publisher=[[St. Louis Post-Dispatch]] |access-date=22 September 2025 |archive-url=https://archive.today/20250604023946/https://www.stltoday.com/news/local/column/joe-holleman/article_9976ec7e-9e1c-4418-9bff-2e0af0093548.html |archive-date=4 June 2025 |date=3 June 2025 |url-status=live |url-access=subscription}}</ref>
+
+'''Withdrew'''
+*[[Doug Clemens (politician)|Doug Clemens]], state representative ''(running for [[St. Louis County, Missouri|St. Louis County]] [[County Assessor|assessor]])''<ref name=Ehlmannraises>{{cite web |last1=Drebes |first1=Dave |title=Drebes: Why Steve Ehlmann is in good shape for re-election in St. Charles County |url=https://www.bizjournals.com/stlouis/news/2026/01/23/drebes-steve-ehlmann-good-shape.html |publisher=St. Louis Business Journal |access-date=25 January 2026 |archive-url=https://archive.today/20260124152029/https://www.bizjournals.com/stlouis/news/2026/01/23/drebes-steve-ehlmann-good-shape.html |archive-date=24 January 2026 |date=23 January 2026 |url-status=live |url-access=subscription}}</ref>
+
+;Polling
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| John<br />Bowman
+! style="width:100px;"| Shante<br />Duncan
+! style="width:100px;"| Joe<br />Palm
+! style="width:100px;"| Raychel<br />Proudie
+! Undecided
+|-
+|style="text-align:left;"|Remington Research Group (R)<ref name=MOScout7.18/>{{Efn-ua|name=MOScout}}
+|July 14–17, 2026
+|313 (LV)
+|±&nbsp;5.34%
+|8%
+|4%
+|3%
+|{{party shading/Democratic}}|'''25%'''
+|{{party shading/Undecided}}|'''60%'''
+|}
+
+{{collapse bottom}}
+
+==District 16==
+{{See also|Missouri's 16th Senate district}}
+The 16th district encompasses south-central Missouri and includes [[Pulaski County, Missouri|Pulaski]], [[Phelps County, Missouri|Phelps]], [[Laclede County, Missouri|Laclede]], [[Wright County, Missouri|Wright]], [[Dent County, Missouri|Dent]] and [[Maries County, Missouri|Maries]] counties. The incumbent is Republican [[Justin Brown (politician)|Justin Brown]], who is term-limited.
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+30
+|}
+
+{{collapse top|title=16th District Republican primary details}}
+
+===Candidates===
+*[[Bill Hardwick]], state representative of District 121<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C190754#gsc.tab=0 |access-date=2026-01-29 |website=mec.mo.gov}}</ref><ref>{{cite web |title=MOScout Daily Update: Steelman in Senate 16 - Freedom Caucus Numbers - Rust Passes - O’Laughlin Shakes Fist at MODoT (Again) and more… |url=https://moscout.com/daily-updates-1/2025/1/6/moscout-daily-update-steelman-in-senate-16-freedom-caucus-numbers-rust-passes-olaughlin-shakes-fist-at-modot-again-and-more |publisher=The Missouri Scout |access-date=22 September 2025 |archive-url=https://archive.today/20250922023526/https://moscout.com/daily-updates-1/2025/1/6/moscout-daily-update-steelman-in-senate-16-freedom-caucus-numbers-rust-passes-olaughlin-shakes-fist-at-modot-again-and-more |archive-date=22 September 2025 |date=6 January 2025 |url-status=live |url-access=registration}}</ref>
+*[[Hannah Kelly (politician)|Hannah Kelly]], former state representative of District 141 (2017–2025)<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C151179#gsc.tab=0 |access-date=2026-01-29 |website=mec.mo.gov}}</ref><ref>{{cite web |last1=Hohenfeldt |first1=R.D. |title=Wright County woman seeking office held by Sen. Brown |url=https://www.phelpscountyfocus.com/news/article_00d45670-4480-4dc5-a898-ff75eacf33e9.html |publisher=Phelps County Focus |access-date=22 September 2025 |date=23 April 2025}}</ref>
+* [[Jeff Knight (politician)|Jeff Knight]], representative of Missouri House District 142<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C171201#gsc.tab=0 |access-date=2026-01-29 |website=mec.mo.gov}}</ref>
+* Philip Lohmann, returning candidate<ref>{{Cite web |title=SOS, Missouri - Elections: Offices Filed in Candidate Filing |url=https://s1.sos.mo.gov/candidatesonweb/DisplayCandidatesPlacement.aspx?OfficeCode=20%20SE%2016&ElectionCode=750006905 |access-date=2026-02-28 |website=s1.sos.mo.gov}}</ref>
+*[[Don Mayhew]], state representative of District 124<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C180199#gsc.tab=0 |access-date=2026-01-29 |website=mec.mo.gov}}</ref>
+
+'''Withdrew'''
+*Joseph Steelman, businessman and son of [[David Steelman|David]] and [[Sarah Steelman]]<ref>{{cite web |title=MOScout Daily Update: Steelman Exits Senate 16 - House Perfects Budget - Labor Funds War-chest - Nexus Reps RAC and more... |url=https://moscout.com/daily-updates-1/2026/3/25/moscout-daily-update-steelman-exits-senate-16-house-perfects-budget-labor-funds-war-chest-nexus-reps-rac-and-more |publisher=Missouri Scout |access-date=March 31, 2026 |date=March 25, 2026 |url-status=live |url-access=registration}}</ref>
+
+;Polling
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Bill<br />Hardwick
+! style="width:100px;"| Hannah<br />Kelly
+! style="width:100px;"| Philip<br />Lohmann
+! style="width:100px;"| Don<br />Mayhew
+! Undecided
+|-
+|style="text-align:left;"|Remington Research Group (R)<ref name=MOScout7.21>{{cite web |title=MOScout Daily Update: New Polls in Senate 16 & 18 - Latest Pro-A5 Ad - The Ghost of Christofanelli - Who's Consulting for Who and more... |url=https://moscout.com/daily-updates-1/2026/7/21/moscout-daily-update-new-polls-in-senate-16-amp-18-latest-pro-a5-ad-the-ghost-of-christofanelli-whos-consulting-for-who-and-more |publisher=The Missouri Scout |access-date=August 9, 2026 |date=July 21, 2026 |url-access=registration}}</ref>{{Efn-ua|name=MOScout}}
+|July 17–20, 2026
+|304 (LV)
+|±&nbsp;5.4%
+|{{party shading/Republican}}|'''30%'''
+|23%
+|1%
+|19%
+|27%
+|}
+
+{{collapse bottom}}
+
+==District 18==
+{{See also|Missouri's 18th Senate district}}
+The 18th district is located in northeastern Missouri and includes [[Marion County, Missouri|Marion]], [[Adair County, Missouri|Adair]], [[Audrain County, Missouri|Audrain]], [[Randolph County, Missouri|Randolph]], [[Macon County, Missouri|Macon]], [[Ralls County, Missouri|Ralls]], [[Lewis County, Missouri|Lewis]], [[Monroe County, Missouri|Monroe]], [[Clark County, Missouri|Clark]], [[Shelby County, Missouri|Shelby]], [[Scotland County, Missouri|Scotland]], [[Putnam County, Missouri|Putnam]], [[Schuyler County, Missouri|Schuyler]] and [[Knox County, Missouri|Knox]] counties. The incumbent is Republican [[Cindy O'Laughlin]], who is term-limited.
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+27
+|}
+
+{{collapse top|title=18th District Republican primary details}}
+
+===Candidates===
+*Dustin Blue, businessowner and [[United States Army|Army]] veteran<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C253509#gsc.tab=0 |access-date=2026-01-29 |website=mec.mo.gov}}</ref><ref>{{cite web |last1=Louis |first1=Jayla |title=Mexico, Missouri, Army veteran announces candidacy for MO Senate District 18 |url=https://www.wgem.com/2025/05/08/mexico-missouri-army-veteran-announces-candidacy-mo-senate-district-18/ |publisher=[[WGEM-TV]] |access-date=22 September 2025 |date=8 May 2025}}</ref>
+* [[Ed Lewis (Missouri politician)|Ed Lewis]], state representative<ref>{{Cite web |title=SOS, Missouri - Elections: Offices Filed in Candidate Filing |url=https://s1.sos.mo.gov/candidatesonweb/DisplayCandidatesPlacement.aspx?OfficeCode=20%20SE%2018&ElectionCode=750006905 |access-date=2026-02-24 |website=s1.sos.mo.gov}}</ref>
+*[[Greg Sharpe]], state representative of District 4<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C171336#gsc.tab=0 |access-date=2026-01-29 |website=mec.mo.gov}}</ref><ref>{{cite web |title=Press Release: Greg Sharpe Officially Launches Campaign for Missouri State Senate – District 18 |url=https://themissouritimes.com/press-release-greg-sharpe-officially-launches-campaign-for-missouri-state-senate-district-18/ |publisher=The Missouri Times |access-date=26 January 2026 |date=17 November 2025}}</ref>
+
+'''Withdrew'''
+*Sarah Graff, [[Moberly, Missouri|Moberly]] city councilwoman and staff member of Congressman [[Sam Graves]]<ref name=MOScout2.25.2026/>
+
+'''Declined'''
+*[[Louis Riggs]], state representative<ref name="termlimits"/>
+
+'''Endorsements'''
+{{Endorsements box
+| title = Sarah Graff ''(withdrew)''
+| list =
+'''State legislators'''
+*<s>[[Cindy O'Laughlin]], incumbent state senator<ref name=MOScout2.25.2026>{{cite web |title=MOScout Daily Update: Burks to Ante $1M - Byrnes Enters Senate 10 - Lewis in Senate 18 - Warnings on Sales Tax Change - Windham to Food Search and more... |url=https://moscout.com/daily-updates-1/2026/2/25/moscout-daily-update-burks-to-ante-1m-byrnes-enters-senate-10-lewis-in-senate-18-warning-on-sales-tax-change-windham-to-food-search-and-more |publisher=Missouri Scout |access-date=13 March 2026 |date=25 February 2026 |url-access=registration}}</ref></s>
+}}
+{{Endorsements box
+| title = Ed Lewis
+| list =
+'''State legislators'''
+*[[Cindy O'Laughlin]], incumbent state senator<ref name=MOScout2.25.2026/>
+}}
+
+;Polling
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Dustin<br />Blue
+! style="width:100px;"| Ed<br />Lewis
+! style="width:100px;"| Greg<br />Sharpe
+! Undecided
+|-
+|style="text-align:left;"|Remington Research Group (R)<ref name=MOScout7.21/>{{Efn-ua|name=MOScout}}
+|July 17–20, 2026
+|296 (LV)
+|±&nbsp;5.4%
+|{{party shading/Republican}}|'''28%'''
+|21%
+|26%
+|25%
+|}
+
+{{collapse bottom}}
+
+==District 20==
+{{See also|Missouri's 20th Senate district}}
+The 20th district is based in southwestern Missouri and includes [[Webster County, Missouri|Webster]], [[Barton County, Missouri|Barton]] and [[Dade County, Missouri|Dade]] counties, as well as [[Greene County, Missouri|Greene]] County, excluding [[Springfield, Missouri|Springfield]]. The incumbent is Republican [[Curtis Trent]].
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+25
+|}
+
+{{collapse top|title=20th District Republican primary details}}
+
+===Candidates===
+*Lori Rook, attorney and candidate for state treasurer in [[2024 Missouri State Treasurer election|2024]]<ref>{{Cite web|title=Committee Info|url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C253563#gsc.tab=0|website=mec.mo.gov|access-date=2026-01-30}}</ref><ref name=SD20>{{cite web |last1=McGee |first1=Jack |title=Lori Rook challenging Curtis Trent for Senate District 20 in 2026 Republican primary |url=https://sgfcitizen.org/government/elections/lori-rook-challenging-curtis-trent-for-senate-district-20-in-2026-republican-primary/ |publisher=Springfield Daily Citizen |access-date=22 September 2025 |date=10 July 2025}}</ref>
+*[[Curtis Trent]], incumbent senator<ref>{{Cite web|title=Committee Info|url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C151073#gsc.tab=0|website=mec.mo.gov|access-date=2026-01-30}}</ref><ref name="termlimits"/>
+
+'''Declined'''
+*[[Ann Kelley (politician)|Ann Kelley]], state representative<ref name=SD20/>
+
+;Polling
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Lori<br />Rook
+! style="width:100px;"| Curtis<br />Trent
+! Undecided
+|-
+|style="text-align:left;"|Remington Research Group (R)<ref name=MOScout7.20>{{cite web |title=MOScout Daily Update: New Polls in Senate 20 & 28 - New Mitten Spot - Mayhew Flips on A5 - RenewMO Backs Sharpe and more... |url=https://moscout.com/daily-updates-1/2026/7/20/moscout-daily-update-new-polls-in-senate-20-amp-28-new-mitten-spot-mayhew-flips-on-a5-renewmo-backs-sharpe-and-more |publisher=The Missouri Scout |access-date=August 9, 2026 |date=July 20, 2026 |url-access=registration}}</ref>{{Efn-ua|name=MOScout}}
+|July 17–19, 2026
+|301 (LV)
+|±&nbsp;5.4%
+|{{party shading/Republican}}|'''39%'''
+|35%
+|26%
+|}
+
+{{collapse bottom}}
+
+{{collapse top|title=20th District Democratic primary details}}
+
+* Sean Falconer, medical instructor<ref>{{Cite web|title=Committee Info|url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C253724#gsc.tab=0|website=mec.mo.gov|access-date=2026-01-30}}</ref>
+
+{{collapse bottom}}
+
+==District 22==
+{{See also|Missouri's 22nd Senate district}}
+The 22nd district encompasses northern [[Jefferson County, Missouri|Jefferson]] County and includes [[Arnold, Missouri|Arnold]], [[Festus, Missouri|Festus]], [[De Soto, Missouri|De Soto]], [[Pevely, Missouri|Pevely]] and [[Herculaneum, Missouri|Herculaneum]]. The incumbent is Republican [[Mary Elizabeth Coleman]], who is retiring.<ref>{{cite web |last1=Rosenbaum |first1=Jason |title=Missouri state Sen. Mary Elizabeth Coleman won’t run for a second term |url=https://www.stlpr.org/news-briefs/2025-03-25/missouri-state-sen-mary-elizabeth-coleman-wont-run-for-a-second-term |publisher=[[KWMU]] |access-date=22 September 2025 |date=25 March 2025}}</ref>
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+17
+|}
+
+{{collapse top|title=22nd District Republican primary details}}
+
+===Candidates===
+*[[Jim Avery (politician)|Jim Avery]], former state representative<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C253526#gsc.tab=0 |access-date=2026-02-06 |website=mec.mo.gov}}</ref><ref>{{cite web |title=Press Release: Combat Veteran and Former State Representative Jim Avery Announces His Candidacy for Missouri State Senate, District 22 |url=https://themissouritimes.com/press-release-combat-veteran-and-former-state-representative-jim-avery-announces-his-candidacy-for-missouri-state-senate-district-22/ |publisher=The Missouri Times |access-date=22 September 2025 |date=3 June 2025}}</ref>
+*David Robertson, retired college professor<ref>{{cite web |last1=Krausz |first1=Tony |title=Three to run for District 22 state Senate seat |url=https://www.myleaderpaper.com/news/missouri-state-sentate-district-22-david-casteel-renee-reuter-mary-elizabeth-coleman/article_56a50b82-8931-4c46-98ce-275cd569d67e.html |publisher=Leader Publications |access-date=22 September 2025 |date=2 April 2025}}</ref>
+
+'''Withdrew'''
+*[[David Casteel]], state representative ''([[2026 Missouri House of Representatives election|running for re-election]])''<ref name=Ehlmannraises/>
+*[[Renee Reuter]], state representative ''(running for [[Jefferson County, Missouri|Jefferson County]] [[Associate justice|associate judge]])''<ref>{{cite web |last1=Inserra |first1=Teresa |title=Reuter announces intent to run for associate judge |url=https://www.myleaderpaper.com/news/reuter-announces-plans-to-run-for-associate-judge/article_7da6cc75-4093-4b69-b8e1-55c2cd06d996.html |publisher=Leader Publications |access-date=25 January 2026 |date=23 January 2026}}</ref>
+
+'''Deceased'''
+*[[Ken Waller (politician)|Ken Waller]], state representative<ref>{{cite web |last1=Inserra |first1=Teresa |title=Waller announces District 22 state Senate run |url=https://www.myleaderpaper.com/news/ken-waller-announces-bid-for-state-senate-seat/article_c6f12775-f6c2-4bbf-a1ef-c36c168c593e.html |publisher=Leader Publications |access-date=22 September 2025 |date=31 July 2025}}</ref><ref>{{cite web |last1=Rosenbaum |first1=Jason |title=Ken Waller, Republican Jefferson County political trailblazer, dies at 63 |url=https://www.stlpr.org/government-politics-issues/2025-08-24/ken-waller-republican-jefferson-county-political-trailblazer-dies-at-63 |publisher=[[KWMU]] |access-date=22 September 2025 |date=24 August 2025}}</ref>
+
+{{collapse bottom}}
+
+{{collapse top|title=22nd District Democratic primary details}}
+
+===Candidates===
+* Jeff Abney, attorney<ref>{{Cite web |title=SOS, Missouri - Elections: Offices Filed in Candidate Filing |url=https://s1.sos.mo.gov/candidatesonweb/DisplayCandidatesPlacement.aspx?OfficeCode=20%20SE%2022&ElectionCode=750006905 |access-date=2026-02-24 |website=s1.sos.mo.gov}}</ref>
+{{collapse bottom}}
+
+==District 24==
+{{See also|Missouri's 24th Senate district}}
+The 24th district is located in central [[St. Louis County, Missouri|St. Louis County]] and includes [[Kirkwood, Missouri|Kirkwood]], [[Maryland Heights, Missouri|Maryland Heights]], [[Creve Coeur, Missouri|Creve Coeur]] and [[Des Peres, Missouri|Des Peres]]. The incumbent is Democrat [[Tracy McCreery]].
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #92C5DE;" |D+6
+|}
+
+{{collapse top|title=24th District Democratic primary details}}
+
+===Candidates===
+*[[Tracy McCreery]], incumbent senator<ref name="termlimits"/>
+
+{{collapse bottom}}
+
+==District 26==
+{{See also|Missouri's 26th Senate district}}
+The 26th district is made up of several counties west of the [[Greater St. Louis]] metropolitan area, including [[Franklin County, Missouri|Franklin]], [[Warren County, Missouri|Warren]], [[Gasconade County, Missouri|Gasconade]] and [[Osage County, Missouri|Osage]] counties, as well as a small portion of western [[St. Louis County, Missouri|St. Louis County]]. The incumbent is Republican [[Ben Brown (politician)|Ben Brown]].
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+25
+|}
+
+{{collapse top|title=26th District Republican primary details}}
+
+===Candidates===
+*[[Ben Brown (politician)|Ben Brown]], incumbent senator<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C211597#gsc.tab=0 |access-date=2026-02-06 |website=mec.mo.gov}}</ref><ref name="termlimits"/>
+
+{{collapse bottom}}
+
+{{collapse top|title=26th District Democratic primary details}}
+
+===Candidates===
+* Victoria Taylor Wors, retired human resources manager<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C253620#gsc.tab=0 |access-date=2026-02-06 |website=mec.mo.gov}}</ref>
+
+{{collapse bottom}}
+
+==District 28==
+{{See also|Missouri's 28th Senate district}}
+The 28th district is based in western Missouri and includes [[Pettis County, Missouri|Pettis]], [[Polk County, Missouri|Polk]], [[Henry County, Missouri|Henry]], [[Vernon County, Missouri|Vernon]], [[Benton County, Missouri|Benton]], [[Dallas County, Missouri|Dallas]], [[Cedar County, Missouri|Cedar]], [[St. Clair County, Missouri|St. Clair]] and [[Hickory County, Missouri|Hickory]] counties. The incumbent is Republican [[Sandy Crawford]], who is term-limited.
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+30
+|}
+
+{{collapse top|title=28th District Republican primary details}}
+
+===Candidates===
+*Sam Alexander, [[Emergency room|ER]] physician and candidate for {{ushr|MO|7}} in [[2022 United States House of Representatives elections in Missouri#District 7|2022]]<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C253485#gsc.tab=0 |access-date=2026-02-06 |website=mec.mo.gov}}</ref><ref>{{cite web |title=Press Release: Dr. Sam Alexander Officially Announces His Candidacy for Missouri State Senate, District 28 |url=https://themissouritimes.com/press-release-dr-sam-alexander-officially-announces-his-candidacy-for-missouri-state-senate-district-28/ |publisher=The Missouri Times |access-date=22 September 2025 |date=7 May 2025}}</ref>
+*Chuck Lentz, [[Southwest Baptist University]] professor<ref name=Marchtipsheet/>
+*[[Brad Pollitt]], state representative of District 52<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C180227#gsc.tab=0 |access-date=2026-02-06 |website=mec.mo.gov}}</ref><ref>{{cite web |title=Press Release: Brad Pollitt announces bid for Missouri State Senate |url=https://themissouritimes.com/press-release-brad-pollitt-announces-bid-for-missouri-state-senate/ |publisher=The Missouri Times |access-date=22 September 2025 |date=17 March 2025}}</ref>
+
+'''Endorsements'''
+{{Endorsements box
+| title = Brad Pollitt
+| list =
+'''State legislators'''
+*[[Sandy Crawford]], incumbent state senator<ref name=Marchtipsheet/>
+}}
+
+;Polling
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Sam<br />Alexander
+! style="width:100px;"| Chuck<br />Lentz
+! style="width:100px;"| Brad<br />Pollitt
+! Undecided
+|-
+|style="text-align:left;"|Remington Research Group (R)<ref name=MOScout7.20/>{{Efn-ua|name=MOScout}}
+|July 17–19, 2026
+|304 (LV)
+|±&nbsp;5.4%
+|{{party shading/Republican}}|'''28%'''
+|17%
+|25%
+|{{party shading/Undecided}}|'''30%'''
+|}
+
+{{collapse bottom}}
+
+{{collapse top|title=28th District Democratic primary details}}
+
+===Candidates===
+* Mike McCaffree, real estate agent<ref>{{Cite web |title=SOS, Missouri - Elections: Offices Filed in Candidate Filing |url=https://s1.sos.mo.gov/candidatesonweb/DisplayCandidatesPlacement.aspx?OfficeCode=20%20SE%2028&ElectionCode=750006905 |access-date=2026-02-28 |website=s1.sos.mo.gov}}</ref>
+
+{{collapse bottom}}
+
+==District 30==
+{{See also|Missouri's 30th Senate district}}
+The 30th district consists solely of the city of [[Springfield, Missouri|Springfield]]. The incumbent is Republican [[Lincoln Hough]], who is term-limited.
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+2
+|}
+
+{{collapse top|title=30th District Republican primary details}}
+
+===Candidates===
+*[[Melanie Stinnett]], state representative of District 133<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C211706#gsc.tab=0 |access-date=2026-02-06 |website=mec.mo.gov}}</ref><ref>{{cite web |last1=Mieze |first1=Marta |title=Rep. Melanie Stinnett announces run for Lincoln Hough's Missouri Senate seat |url=https://www.news-leader.com/story/news/politics/elections/2025/04/30/springfield-representative-melanie-stinnett-running-missouri-senate-seat/83370619007/ |publisher=[[Springfield News-Leader]] |access-date=22 September 2025 |date=30 April 2025}}</ref>
+
+{{collapse bottom}}
+
+{{collapse top|title=30th District Democratic primary details}}
+
+===Candidates===
+*[[Betsy Fogle]], state representative of District 135<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C190984#gsc.tab=0 |access-date=2026-02-06 |website=mec.mo.gov}}</ref><ref>{{cite web |last1=Kroesen |first1=Jake |title=Fogle Kicks Off Senate Bid |url=https://themissouritimes.com/fogle-kicks-off-senate-bid/ |publisher=The Missouri Times |access-date=22 September 2025 |date=9 June 2025}}</ref>
+
+{{collapse bottom}}
+
+{{collapse top|title=30th District Libertarian primary details}}
+
+===Candidates===
+* [[Cecil Ince]], Libertarian activist and perennial candidate<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C263889#gsc.tab=0 |access-date=2026-02-06 |website=mec.mo.gov}}</ref>
+
+{{collapse bottom}}
+
+==District 32==
+{{See also|Missouri's 32nd Senate district}}
+The 32nd district is located in southwest Missouri and includes [[Jasper County, Missouri|Jasper]] and [[Newton County, Missouri|Newton]] counties. The incumbent is Republican [[Jill Carter (Missouri politician)|Jill Carter]].
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+26
+|}
+
+{{collapse top|title=32nd District Republican primary details}}
+
+===Candidates===
+*[[Jill Carter (Missouri politician)|Jill Carter]], incumbent senator<ref name="termlimits"/>
+* Ellen Nichols, neurosurgeon<ref>{{Cite web |title=SOS, Missouri - Elections: Offices Filed in Candidate Filing |url=https://s1.sos.mo.gov/candidatesonweb/DisplayCandidatesPlacement.aspx?OfficeCode=20%20SE%2032&ElectionCode=750006905 |access-date=2026-02-28 |website=s1.sos.mo.gov}}</ref>
+
+;Polling
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Jill<br />Carter
+! style="width:100px;"| Ellen<br />Nichols
+! Undecided
+|-
+|style="text-align:left;"|Remington Research Group (R)<ref name=MOScout7.22>{{cite web |title=MOScout Daily Update: New Polls in Senate 32 & 34 - Butz Adds $200K+ - New CD5 Ads - Reed's Road Bill and more... |url=https://moscout.com/daily-updates-1/2026/7/22/moscout-daily-update-new-polls-in-senate-32-amp-34-butz-adds-200k-new-cd-5-ads-reeds-road-bill-and-more |publisher=The Missouri Scout |access-date=August 9, 2026 |date=July 22, 2026 |url-access=registration}}</ref>{{Efn-ua|name=MOScout}}
+|July 19–21, 2026
+|345 (LV)
+|±&nbsp;5.2%
+|{{party shading/Republican}}|'''43%'''
+|26%
+|31%
+|}
+
+{{collapse bottom}}
+
+==District 34==
+{{See also|Missouri's 34th Senate district}}
+The 34th district consists of [[Platte County, Missouri|Platte]] County and western [[Buchanan County, Missouri|Buchanan]] County. The incumbent is Republican [[Tony Luetkemeyer]], who is term-limited.
+{| class="wikitable" style="text-align:center"
+| align="left" |Estimated Partisan Voting Index
+| align="left"style="background-color: #F48882;" |R+6
+|}
+
+{{collapse top|title=34th District Republican primary details}}
+
+===Candidates===
+* Ryan Gerster, business owner<ref name=rgmj>{{cite web |last1=Roush |first1=Chris |title=6 candidates file to run for Missouri Senate seat |url=https://www.kq2.com/news/2026/03/31/6-candidates-file-to-run-for-missouri-senate-seat/ |publisher=[[KQTV]] |access-date=April 9, 2026 |date=March 31, 2026}}</ref>
+* [[Mike Jones (Missouri politician)|Mike Jones]], state representative<ref name=rgmj/>
+* [[Sean Pouche]], state representative of District 13<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C201429#gsc.tab=0 |access-date=2026-02-06 |website=mec.mo.gov}}</ref>
+
+'''Withdrew'''
+*[[Brenda Shields]], state representative and wife of former state senator [[Charles W. Shields|Charlie Shields]]<ref>{{cite web |last1=Kroesen |first1=Jake |title=Rep. Brenda Shields Withdraws From SD 34 Race |url=https://themissouritimes.com/rep-brenda-shields-withdraws-from-sd-34-race/ |publisher=The Missouri Times |access-date=26 January 2026 |date=23 September 2025}}</ref>
+* Nathan Willett, [[Kansas City, Missouri|Kansas City]] councilman and teacher ''([[2026 United States House of Representatives elections in Missouri#District 6|running for Congress]])''<ref>{{cite web |last1=Neilson |first1=David |title=KCMO Councilman Nathan Willett files to run for Congress in the 6th congressional district |url=https://spectrumlocalnews.com/mo/st-louis/news/2026/03/30/kcmo-councilman-nathan-willett-files-to-run-for-congress |publisher=[[Spectrum News]] |access-date=March 31, 2026 |date=March 30, 2026}}</ref>
+
+;Polling
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Ryan<br />Gerster
+! style="width:100px;"| Mike<br />Jones
+! style="width:100px;"| Sean<br />Pouche
+! Undecided
+|-
+|style="text-align:left;"|Remington Research Group (R)<ref name=MOScout7.22/>{{Efn-ua|name=MOScout}}
+|July 19–21, 2026
+|304 (LV)
+|±&nbsp;5.4%
+|3%
+|{{party shading/Republican}}|'''36%'''
+|10%
+|{{party shading/Undecided}}|'''51%'''
+|}
+
+{{collapse bottom}}
+
+{{collapse top|title=34th District Democratic primary details}}
+
+===Candidates===
+* Shereka Barnes, codirector of non-profit Kids Win Missouri<ref>{{Cite web |title=SOS, Missouri - Elections: Offices Filed in Candidate Filing |url=https://s1.sos.mo.gov/candidatesonweb/DisplayCandidatesPlacement.aspx?OfficeCode=20%20SE%2034&ElectionCode=750006905 |access-date=2026-02-28 |website=s1.sos.mo.gov}}</ref><ref>{{Cite web |title=Board of Directors |url=https://kidswinmissouri.org/about/board-of-directors/ |access-date=2026-02-28 |website=Kids Win Missouri |language=en-US}}</ref>
+* Pam May, retired paralegal<ref>{{Cite web |title=Committee Info |url=https://mec.mo.gov/MEC/Campaign_Finance/CommInfo.aspx?MECID=C253719#gsc.tab=0 |access-date=2026-02-06 |website=mec.mo.gov}}</ref>
+
+{{collapse bottom}}
+
+== See also ==
+* [[2026 United States elections]]
+* [[2026 United States House of Representatives elections in Missouri]]
+* [[2026 Missouri elections]]
+* [[2026 Missouri House of Representatives election]]
+* [[Missouri General Assembly]]
+* [[Missouri Senate]]
+
+== Notes ==
+{{notelist}}
+;Partisan clients
+{{notelist-ua}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+* [https://www.senate.mo.gov/Senators State Senate]
+* [https://ballotpedia.org/Missouri_State_Senate_elections,_2026 Election] at [[Ballotpedia]]
+
+{{2026 United States elections}}
+
+[[Category:2026 Missouri elections|Senate]]
+[[Category:2026 state legislature elections in the United States|Missouri Senate]]
+[[Category:Missouri Senate elections|2026]]

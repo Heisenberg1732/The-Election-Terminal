@@ -1,0 +1,105 @@
+{
+  "winner": "PLN",
+  "candidates": [
+    {
+      "name": "PLN",
+      "pct": 38.87,
+      "votes": 4871
+    },
+    {
+      "name": "PPSO",
+      "pct": 29.99,
+      "votes": 3758
+    },
+    {
+      "name": "CAC",
+      "pct": 14.34,
+      "votes": 1797
+    },
+    {
+      "name": "FA",
+      "pct": 9.12,
+      "votes": 1143
+    },
+    {
+      "name": "PUSC",
+      "pct": 3.0,
+      "votes": 376
+    },
+    {
+      "name": "PA",
+      "pct": 1.66,
+      "votes": 208
+    },
+    {
+      "name": "PNR",
+      "pct": 0.77,
+      "votes": 97
+    },
+    {
+      "name": "PLP",
+      "pct": 0.73,
+      "votes": 91
+    },
+    {
+      "name": "UP",
+      "pct": 0.62,
+      "votes": 78
+    },
+    {
+      "name": "PPSD",
+      "pct": 0.26,
+      "votes": 32
+    },
+    {
+      "name": "PDLCT",
+      "pct": 0.13,
+      "votes": 16
+    },
+    {
+      "name": "CDS",
+      "pct": 0.13,
+      "votes": 16
+    },
+    {
+      "name": "PNG",
+      "pct": 0.1,
+      "votes": 12
+    },
+    {
+      "name": "PIN",
+      "pct": 0.08,
+      "votes": 10
+    },
+    {
+      "name": "PJSC",
+      "pct": 0.06,
+      "votes": 8
+    },
+    {
+      "name": "PUCD",
+      "pct": 0.06,
+      "votes": 7
+    },
+    {
+      "name": "PEN",
+      "pct": 0.05,
+      "votes": 6
+    },
+    {
+      "name": "ACRM",
+      "pct": 0.03,
+      "votes": 4
+    },
+    {
+      "name": "PEL",
+      "pct": 0.01,
+      "votes": 1
+    },
+    {
+      "name": "CR1",
+      "pct": 0.01,
+      "votes": 1
+    }
+  ]
+}

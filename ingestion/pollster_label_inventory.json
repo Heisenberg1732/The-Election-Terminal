@@ -1,0 +1,7288 @@
+{
+ "note": "Raw labels exactly as stored; the counts are NOT unique organizations (aliases, sponsors and joint releases are still separate rows) and NOT a 2016-present corpus.",
+ "sql_poll_counts": {
+  "polls": 1321,
+  "generic_ballot_polls": 5,
+  "topic_polls": 14
+ },
+ "static_poll_counts": {
+  "australia_polls.json": 53,
+  "brazil_polls.json": 297,
+  "bulgaria_polls.json": 11,
+  "elsalvador_polls.json": 7,
+  "estonia_polls.json": 49,
+  "france_polls.json": 217,
+  "israel_polls.json": 3,
+  "italy_polls.json": 221,
+  "leg_finland_polls.json": 20,
+  "leg_mexico_polls.json": 23,
+  "poland_polls.json": 104,
+  "serbia_polls.json": 8,
+  "slovakia_polls.json": 120,
+  "spain_polls.json": 140
+ },
+ "distinct_labels": 483,
+ "reviewed_labels": 0,
+ "open_labels": 483,
+ "labels": [
+  {
+   "label": "1892 Polling",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-14",
+   "last_field_date": "2026-05-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "20/20 Insight",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2023-09-28",
+   "last_field_date": "2026-03-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "2022 election",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2022-04-10",
+   "last_field_date": "2022-04-10",
+   "polls_without_source_url": 1,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "2023 election",
+   "uses": {
+    "static:leg_finland_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FIN"
+   ],
+   "first_field_date": "2023-04-02",
+   "last_field_date": "2023-04-02",
+   "polls_without_source_url": 1,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "2040 Strategy Group",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-08",
+   "last_field_date": "2026-07-25",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "40dB/Prisa",
+   "uses": {
+    "static:spain_polls.json": 10
+   },
+   "polls": 10,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-01-05",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "[https://drive.google.com/file/d/1DCAIhBUbNlAs1nlAi8ixGADhRWejHXom/view DM Strategies]",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-19",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "A2 Insights",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-28",
+   "last_field_date": "2026-06-28",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "AARP (Fabrizio Ward/Impact Research)",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-16",
+   "last_field_date": "2026-09-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Abacus Data",
+   "uses": {
+    "sql:polls": 5
+   },
+   "polls": 5,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-28",
+   "last_field_date": "2026-08-28",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "ActiVote",
+   "uses": {
+    "sql:polls": 10
+   },
+   "polls": 10,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-14",
+   "last_field_date": "2026-10-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Advanced Targeting Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-16",
+   "last_field_date": "2026-09-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "AIF Center",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-08-27",
+   "last_field_date": "2025-08-27",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "AKO",
+   "uses": {
+    "static:slovakia_polls.json": 35
+   },
+   "polls": 35,
+   "countries": [
+    "SVK"
+   ],
+   "first_field_date": "2023-11-14",
+   "last_field_date": "2026-09-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Alaska Survey Research",
+   "uses": {
+    "sql:polls": 13
+   },
+   "polls": 13,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2023-04-25",
+   "last_field_date": "2026-10-03",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Alfa",
+   "uses": {
+    "static:brazil_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-10-19",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Alpha Research",
+   "uses": {
+    "static:bulgaria_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "BGR"
+   ],
+   "first_field_date": "2026-10-01",
+   "last_field_date": "2026-10-22",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "American Pulse",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-24",
+   "last_field_date": "2026-09-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "American Pulse Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-24",
+   "last_field_date": "2026-09-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "AP-NORC",
+   "uses": {
+    "sql:topic_polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-27",
+   "last_field_date": "2026-07-27",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Applecart",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-25",
+   "last_field_date": "2026-05-25",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "ARC Rynek i Opinia",
+   "uses": {
+    "static:poland_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-08-02",
+   "last_field_date": "2026-08-02",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Arizona State University",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-04",
+   "last_field_date": "2026-09-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ateneo del Dato",
+   "uses": {
+    "static:spain_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-04-26",
+   "last_field_date": "2026-04-26",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ateneo del Dato/elDiario.es",
+   "uses": {
+    "static:spain_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-02-22",
+   "last_field_date": "2026-10-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Atlanta Journal-Constitution/University of Georgia SPIA",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-15",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "AtlasIntel",
+   "uses": {
+    "static:brazil_polls.json": 28
+   },
+   "polls": 28,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-01-20",
+   "last_field_date": "2026-10-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Beacon Insights",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-02",
+   "last_field_date": "2026-05-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Beacon Research/ Cygnal",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-21",
+   "last_field_date": "2026-09-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Beacon Research/ Shaw & Co. Research",
+   "uses": {
+    "sql:polls": 17
+   },
+   "polls": 17,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-27",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Beacon Research/Shaw & Co. Research",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-27",
+   "last_field_date": "2026-08-10",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Becerra Mizuno y Asociados",
+   "uses": {
+    "static:leg_mexico_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "MEX"
+   ],
+   "first_field_date": "2026-05-12",
+   "last_field_date": "2026-05-12",
+   "polls_without_source_url": 1,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Bedrock Polling",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-07",
+   "last_field_date": "2026-04-07",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Berkeley IGS",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-24",
+   "last_field_date": "2026-09-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "BiDiMedia",
+   "uses": {
+    "static:italy_polls.json": 15
+   },
+   "polls": 15,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-01-16",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Big Data",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-26",
+   "last_field_date": "2026-09-26",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Big Data Poll",
+   "uses": {
+    "sql:polls": 5
+   },
+   "polls": 5,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-20",
+   "last_field_date": "2026-09-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Blueprint Polling",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-24",
+   "last_field_date": "2026-07-28",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Bowling Green State University/YouGov",
+   "uses": {
+    "sql:polls": 15
+   },
+   "polls": 15,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-02-21",
+   "last_field_date": "2026-10-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Braun Research/Vermont Public",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-21",
+   "last_field_date": "2026-09-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Buendía & Márquez",
+   "uses": {
+    "static:leg_mexico_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "MEX"
+   ],
+   "first_field_date": "2026-02-17",
+   "last_field_date": "2026-08-26",
+   "polls_without_source_url": 3,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Bullfinch Group",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-06",
+   "last_field_date": "2026-09-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Bullfinch Group/Independent Center",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-16",
+   "last_field_date": "2026-07-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Carolina Journal Poll",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-10",
+   "last_field_date": "2026-08-10",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Carolina Journal/John Locke Foundation",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-15",
+   "last_field_date": "2026-07-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Catawba College/YouGov",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-03-18",
+   "last_field_date": "2026-09-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "CBOS",
+   "uses": {
+    "static:poland_polls.json": 10
+   },
+   "polls": 10,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-01-28",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "CBS News/YouGov",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-16",
+   "last_field_date": "2026-10-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "CBS/YouGov",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-01",
+   "last_field_date": "2026-10-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Celeste-Tel/Onda Cero",
+   "uses": {
+    "static:spain_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-09-21",
+   "last_field_date": "2026-09-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Center for Excellence in Polling",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-01-24",
+   "last_field_date": "2026-01-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "CEPP",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-26",
+   "last_field_date": "2026-05-26",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Change Research",
+   "uses": {
+    "sql:polls": 29
+   },
+   "polls": 29,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-03-13",
+   "last_field_date": "2026-10-10",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Change Research (I)",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-30",
+   "last_field_date": "2026-07-30",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cherry Communications",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-09",
+   "last_field_date": "2026-05-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Christopher Newport University Wason Center",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-10",
+   "last_field_date": "2026-10-10",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "CHS & Associates",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-04",
+   "last_field_date": "2026-08-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "CIS (Ateneo del Dato)",
+   "uses": {
+    "static:spain_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-04-10",
+   "last_field_date": "2026-06-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "CIS (Demócrata)",
+   "uses": {
+    "static:spain_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-06-30",
+   "last_field_date": "2026-06-30",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "CIS (Logoslab)",
+   "uses": {
+    "static:spain_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-01-10",
+   "last_field_date": "2026-02-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "CIS (Opina 360)",
+   "uses": {
+    "static:spain_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-10-06",
+   "last_field_date": "2026-10-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "CIS (Sondaxe)",
+   "uses": {
+    "static:spain_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-07-06",
+   "last_field_date": "2026-07-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "CIS (Target Point)",
+   "uses": {
+    "static:spain_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-03-06",
+   "last_field_date": "2026-09-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "City Forward Collective/CFC Action Fund (YouGov)",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-09",
+   "last_field_date": "2026-10-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cluster 17",
+   "uses": {
+    "static:italy_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-09-24",
+   "last_field_date": "2026-09-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cluster17",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2025-10-01",
+   "last_field_date": "2025-10-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cluster17 (scenario 1)",
+   "uses": {
+    "static:france_polls.json": 4
+   },
+   "polls": 4,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-07-24",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cluster17 (scenario 2)",
+   "uses": {
+    "static:france_polls.json": 4
+   },
+   "polls": 4,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-07-24",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cluster17 (scenario 3)",
+   "uses": {
+    "static:france_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-09-01",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cluster17 (scenario 4)",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-10-15",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cluster17 (scenario 5)",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-10-15",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cluster17/Agenda Pública",
+   "uses": {
+    "static:spain_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-08-25",
+   "last_field_date": "2026-08-25",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "CNN/SSRS",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-06",
+   "last_field_date": "2026-10-05",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "co/efficient",
+   "uses": {
+    "sql:polls": 41
+   },
+   "polls": 41,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-09-19",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cole Hargrave Snodgrass & Associates",
+   "uses": {
+    "sql:polls": 7
+   },
+   "polls": 7,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-02-15",
+   "last_field_date": "2026-01-30",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Concord Public Opinion Partners",
+   "uses": {
+    "sql:polls": 6
+   },
+   "polls": 6,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-28",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Conquest Communications Group/ South Carolina Policy Council",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-21",
+   "last_field_date": "2026-05-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cook Political Report (New River Strategies/GS Strategy Group)",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-13",
+   "last_field_date": "2026-10-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Crosby for Congress",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-10",
+   "last_field_date": "2026-09-23",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cross Timbers Poll",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-30",
+   "last_field_date": "2026-10-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "CRTA",
+   "uses": {
+    "static:serbia_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "SRB"
+   ],
+   "first_field_date": "2026-07-15",
+   "last_field_date": "2026-07-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cygnal",
+   "uses": {
+    "sql:polls": 27
+   },
+   "polls": 27,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-05-17",
+   "last_field_date": "2026-10-17",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Cygnal/Beacon Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-21",
+   "last_field_date": "2026-09-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Data for Progress",
+   "uses": {
+    "sql:polls": 8
+   },
+   "polls": 8,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-07-27",
+   "last_field_date": "2026-10-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Data Poll",
+   "uses": {
+    "static:elsalvador_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "SLV"
+   ],
+   "first_field_date": "2026-02-18",
+   "last_field_date": "2026-07-12",
+   "polls_without_source_url": 2,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Data10/Okdiario",
+   "uses": {
+    "static:spain_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-02-10",
+   "last_field_date": "2026-10-02",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Datafolha",
+   "uses": {
+    "static:brazil_polls.json": 29
+   },
+   "polls": 29,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-03-05",
+   "last_field_date": "2026-10-22",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "DataTrends",
+   "uses": {
+    "static:brazil_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-10-17",
+   "last_field_date": "2026-10-17",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "David Binder Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-04",
+   "last_field_date": "2026-04-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "David J Wolfson",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-06",
+   "last_field_date": "2026-07-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "DCCC",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-30",
+   "last_field_date": "2026-10-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "DCCC Analytics Department",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-23",
+   "last_field_date": "2026-09-23",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "De las Heras Demotecnia",
+   "uses": {
+    "static:leg_mexico_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "MEX"
+   ],
+   "first_field_date": "2026-06-08",
+   "last_field_date": "2026-06-08",
+   "polls_without_source_url": 1,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Demopolis",
+   "uses": {
+    "static:italy_polls.json": 4
+   },
+   "polls": 4,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-04-08",
+   "last_field_date": "2026-07-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Demos&Pi",
+   "uses": {
+    "static:italy_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-05-06",
+   "last_field_date": "2026-05-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "DemosAU/Premier National",
+   "uses": {
+    "static:australia_polls.json": 7
+   },
+   "polls": 7,
+   "countries": [
+    "AUS"
+   ],
+   "first_field_date": "2025-03-21",
+   "last_field_date": "2026-09-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Detroit News/WDIV-TV (Channel 4)",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-11",
+   "last_field_date": "2026-07-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "DHM Research",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-10",
+   "last_field_date": "2026-10-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "DYM/Henneo",
+   "uses": {
+    "static:spain_polls.json": 7
+   },
+   "polls": 7,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-01-18",
+   "last_field_date": "2026-10-07",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "East Carolina University",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-03",
+   "last_field_date": "2026-10-03",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Echelon Insights",
+   "uses": {
+    "sql:polls": 6
+   },
+   "polls": 6,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-09",
+   "last_field_date": "2026-04-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Economist/YouGov",
+   "uses": {
+    "sql:topic_polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-10",
+   "last_field_date": "2026-08-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "El Financiero",
+   "uses": {
+    "static:leg_mexico_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "MEX"
+   ],
+   "first_field_date": "2026-09-15",
+   "last_field_date": "2026-09-15",
+   "polls_without_source_url": 1,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Elabe",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2025-10-31",
+   "last_field_date": "2025-10-31",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Elabe (scenario 1)",
+   "uses": {
+    "static:france_polls.json": 5
+   },
+   "polls": 5,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2025-04-04",
+   "last_field_date": "2026-10-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Elabe (scenario 2)",
+   "uses": {
+    "static:france_polls.json": 5
+   },
+   "polls": 5,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2025-04-04",
+   "last_field_date": "2026-10-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Elabe (scenario 3)",
+   "uses": {
+    "static:france_polls.json": 4
+   },
+   "polls": 4,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2025-04-04",
+   "last_field_date": "2026-10-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Elabe (scenario 4)",
+   "uses": {
+    "static:france_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-07-10",
+   "last_field_date": "2026-10-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Elabe (scenario 5)",
+   "uses": {
+    "static:france_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-07-10",
+   "last_field_date": "2026-10-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Elabe (scenario 6)",
+   "uses": {
+    "static:france_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-07-10",
+   "last_field_date": "2026-10-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Electoralia",
+   "uses": {
+    "static:leg_mexico_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "MEX"
+   ],
+   "first_field_date": "2026-03-30",
+   "last_field_date": "2026-05-02",
+   "polls_without_source_url": 2,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Elon University",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-31",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Elon University/YouGov",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-31",
+   "last_field_date": "2026-08-31",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "EM-Analytics/Electomanía",
+   "uses": {
+    "static:spain_polls.json": 43
+   },
+   "polls": 43,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-01-03",
+   "last_field_date": "2026-10-17",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Embold Research",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-11",
+   "last_field_date": "2026-08-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "EMC Research",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-22",
+   "last_field_date": "2026-06-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Emerson College",
+   "uses": {
+    "sql:generic_ballot_polls": 2,
+    "sql:polls": 39
+   },
+   "polls": 41,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-08-19",
+   "last_field_date": "2026-10-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Emerson College Polling",
+   "uses": {
+    "sql:polls": 10
+   },
+   "polls": 10,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-07-30",
+   "last_field_date": "2026-09-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Emerson College Polling/KELOLAND",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-16",
+   "last_field_date": "2026-07-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Emerson College Polling/Nexstar",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-15",
+   "last_field_date": "2026-07-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Emerson College Polling/Nexstar Media",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-06",
+   "last_field_date": "2026-10-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Emerson College Polling/PIX11",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-29",
+   "last_field_date": "2026-09-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Emerson College/WGN-TV",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-01-05",
+   "last_field_date": "2026-01-05",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Emerson College/WPRI-TV",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-11",
+   "last_field_date": "2026-10-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "EMG",
+   "uses": {
+    "static:italy_polls.json": 29
+   },
+   "polls": 29,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-01-07",
+   "last_field_date": "2026-10-20",
+   "polls_without_source_url": 1,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Emor",
+   "uses": {
+    "static:estonia_polls.json": 5
+   },
+   "polls": 5,
+   "countries": [
+    "EST"
+   ],
+   "first_field_date": "2026-03-18",
+   "last_field_date": "2026-07-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Enkoll",
+   "uses": {
+    "static:leg_mexico_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "MEX"
+   ],
+   "first_field_date": "2026-02-28",
+   "last_field_date": "2026-08-29",
+   "polls_without_source_url": 3,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "EPIC-MRA",
+   "uses": {
+    "sql:polls": 5
+   },
+   "polls": 5,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-11-11",
+   "last_field_date": "2026-08-28",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Equis Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-09",
+   "last_field_date": "2026-09-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Eumetra",
+   "uses": {
+    "static:italy_polls.json": 19
+   },
+   "polls": 19,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-01-07",
+   "last_field_date": "2026-10-21",
+   "polls_without_source_url": 1,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Expedition Strategies",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-03-29",
+   "last_field_date": "2026-03-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Fabrizio Lee & Associates",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-11",
+   "last_field_date": "2026-08-30",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Fabrizio Ward/ Impact Research",
+   "uses": {
+    "sql:polls": 7
+   },
+   "polls": 7,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-16",
+   "last_field_date": "2026-09-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Fabrizio Ward/Impact Research",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-28",
+   "last_field_date": "2026-09-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Fabrizio, Lee & Associates",
+   "uses": {
+    "sql:polls": 9
+   },
+   "polls": 9,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-01-16",
+   "last_field_date": "2026-10-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Faktor Plus",
+   "uses": {
+    "static:serbia_polls.json": 4
+   },
+   "polls": 4,
+   "countries": [
+    "SRB"
+   ],
+   "first_field_date": "2026-04-30",
+   "last_field_date": "2026-09-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "First Tuesday Strategies",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-03-21",
+   "last_field_date": "2025-03-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "FM3 Research",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-04",
+   "last_field_date": "2026-07-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Focus",
+   "uses": {
+    "static:slovakia_polls.json": 26
+   },
+   "polls": 26,
+   "countries": [
+    "SVK"
+   ],
+   "first_field_date": "2023-11-22",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Fox News (Beacon Research/Shaw & Co. Research)",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-10",
+   "last_field_date": "2026-08-10",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Fox News (Beacon Research/Shaw & Co.)",
+   "uses": {
+    "sql:polls": 6
+   },
+   "polls": 6,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-01",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Fox News/Beacon Research",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-27",
+   "last_field_date": "2026-08-10",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Franklin & Marshall College",
+   "uses": {
+    "sql:polls": 5
+   },
+   "polls": 5,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-03-01",
+   "last_field_date": "2026-09-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Frederick Polls",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-09-25",
+   "last_field_date": "2025-09-25",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Freshwater",
+   "uses": {
+    "static:australia_polls.json": 7
+   },
+   "polls": 7,
+   "countries": [
+    "AUS"
+   ],
+   "first_field_date": "2025-11-17",
+   "last_field_date": "2026-09-28",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Futura",
+   "uses": {
+    "static:brazil_polls.json": 34
+   },
+   "polls": 34,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-01-19",
+   "last_field_date": "2026-10-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "GAD3/ABC",
+   "uses": {
+    "static:spain_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-05-28",
+   "last_field_date": "2026-09-03",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "GAD3/Vocento",
+   "uses": {
+    "static:spain_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-10-08",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Gallup",
+   "uses": {
+    "static:bulgaria_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "BGR"
+   ],
+   "first_field_date": "2026-10-06",
+   "last_field_date": "2026-10-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "GBAO",
+   "uses": {
+    "sql:polls": 19
+   },
+   "polls": 19,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-08-11",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "GBAO Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-02",
+   "last_field_date": "2026-07-02",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Gerp",
+   "uses": {
+    "static:brazil_polls.json": 7
+   },
+   "polls": 7,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-02-02",
+   "last_field_date": "2026-10-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "GESOP/Prensa Ibérica",
+   "uses": {
+    "static:spain_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-01-15",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Glengariff Group",
+   "uses": {
+    "sql:polls": 12
+   },
+   "polls": 12,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-05-08",
+   "last_field_date": "2026-09-03",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Global Strategy Group",
+   "uses": {
+    "sql:polls": 15
+   },
+   "polls": 15,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-06-11",
+   "last_field_date": "2026-10-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Gobernarte",
+   "uses": {
+    "static:leg_mexico_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "MEX"
+   ],
+   "first_field_date": "2026-01-18",
+   "last_field_date": "2026-06-24",
+   "polls_without_source_url": 2,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "GQR",
+   "uses": {
+    "sql:polls": 11
+   },
+   "polls": 11,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-02",
+   "last_field_date": "2026-10-05",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "GQR Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-11-23",
+   "last_field_date": "2025-11-23",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Grassroots Targeting",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-06",
+   "last_field_date": "2026-07-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "GrayHouse",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-04-24",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "GreatBlue Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-08",
+   "last_field_date": "2026-09-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Greg Rigamer",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-13",
+   "last_field_date": "2026-08-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "GS Strategy Group/ New River Strategies",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-13",
+   "last_field_date": "2026-10-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "GS Strategy Group/New River Strategies",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-13",
+   "last_field_date": "2026-10-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Hamalgama Métrica/Vozpópuli",
+   "uses": {
+    "static:spain_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-07-06",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Harper Polling",
+   "uses": {
+    "sql:polls": 8
+   },
+   "polls": 8,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-08-12",
+   "last_field_date": "2026-09-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Harris Interactive (scenario 1)",
+   "uses": {
+    "static:france_polls.json": 12
+   },
+   "polls": 12,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-09-04",
+   "last_field_date": "2026-10-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Harris Interactive (scenario 2)",
+   "uses": {
+    "static:france_polls.json": 12
+   },
+   "polls": 12,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-09-04",
+   "last_field_date": "2026-10-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Harris Interactive (scenario 3)",
+   "uses": {
+    "static:france_polls.json": 8
+   },
+   "polls": 8,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-09-04",
+   "last_field_date": "2026-10-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Harris Interactive (scenario 4)",
+   "uses": {
+    "static:france_polls.json": 8
+   },
+   "polls": 8,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-09-04",
+   "last_field_date": "2026-10-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Harris Interactive (scenario 5)",
+   "uses": {
+    "static:france_polls.json": 7
+   },
+   "polls": 7,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-09-04",
+   "last_field_date": "2026-10-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Harris Interactive (scenario 6)",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-09-04",
+   "last_field_date": "2023-09-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Harris Interactive (scenario 7)",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-09-04",
+   "last_field_date": "2023-09-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Harris Interactive (scenario 8)",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-09-04",
+   "last_field_date": "2023-09-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Hart Research",
+   "uses": {
+    "sql:polls": 9
+   },
+   "polls": 9,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-09-22",
+   "last_field_date": "2026-09-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Hart Research Associates",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-13",
+   "last_field_date": "2026-09-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Harvard CAPS/Harris Poll",
+   "uses": {
+    "sql:topic_polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-30",
+   "last_field_date": "2026-08-30",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Hendrix College",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-13",
+   "last_field_date": "2026-10-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "High Point University",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-18",
+   "last_field_date": "2026-09-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "High Point University/YouGov",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-06",
+   "last_field_date": "2026-08-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "HighGround Public Affairs",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-18",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Hoffman Research Group",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-24",
+   "last_field_date": "2026-05-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "https://www.adnkronos.com/politica/sondaggio-elezioni-porta-a-porta-voto-oggi_4UYGeZfLpQjvhtzMT3wLJK --> Only Numbers",
+   "uses": {
+    "static:italy_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-10-15",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "IBRiS / Onet",
+   "uses": {
+    "static:poland_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-01-21",
+   "last_field_date": "2026-08-27",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "IBRiS / Polsat News",
+   "uses": {
+    "static:poland_polls.json": 6
+   },
+   "polls": 6,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-03-15",
+   "last_field_date": "2026-10-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "IBRiS / Rz",
+   "uses": {
+    "static:poland_polls.json": 9
+   },
+   "polls": 9,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-01-03",
+   "last_field_date": "2026-09-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ideia",
+   "uses": {
+    "static:brazil_polls.json": 21
+   },
+   "polls": 21,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-01-12",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 13,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ifop",
+   "uses": {
+    "static:france_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2025-05-20",
+   "last_field_date": "2025-09-25",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ifop (scenario 1)",
+   "uses": {
+    "static:france_polls.json": 15
+   },
+   "polls": 15,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-03-31",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ifop (scenario 10)",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-09-29",
+   "last_field_date": "2026-09-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ifop (scenario 2)",
+   "uses": {
+    "static:france_polls.json": 15
+   },
+   "polls": 15,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-03-31",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ifop (scenario 3)",
+   "uses": {
+    "static:france_polls.json": 11
+   },
+   "polls": 11,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-03-31",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ifop (scenario 4)",
+   "uses": {
+    "static:france_polls.json": 11
+   },
+   "polls": 11,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-03-31",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ifop (scenario 5)",
+   "uses": {
+    "static:france_polls.json": 6
+   },
+   "polls": 6,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-03-31",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ifop (scenario 6)",
+   "uses": {
+    "static:france_polls.json": 4
+   },
+   "polls": 4,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2024-04-18",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ifop (scenario 7)",
+   "uses": {
+    "static:france_polls.json": 4
+   },
+   "polls": 4,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2024-04-18",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ifop (scenario 8)",
+   "uses": {
+    "static:france_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2024-04-18",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ifop (scenario 9)",
+   "uses": {
+    "static:france_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2024-04-18",
+   "last_field_date": "2026-09-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ifop/Hexagone",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2025-04-18",
+   "last_field_date": "2025-04-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "IMOP/El Confidencial",
+   "uses": {
+    "static:spain_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-10-07",
+   "last_field_date": "2026-10-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Impact Research",
+   "uses": {
+    "sql:polls": 25
+   },
+   "polls": 25,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-06-22",
+   "last_field_date": "2026-10-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Independent Center Voice",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-01",
+   "last_field_date": "2026-08-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Independent Voter Project",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-28",
+   "last_field_date": "2026-09-28",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Indexa",
+   "uses": {
+    "static:brazil_polls.json": 14
+   },
+   "polls": 14,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-05-24",
+   "last_field_date": "2026-10-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Innovative Communication Strategies",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-21",
+   "last_field_date": "2026-07-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Inquire LLC",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-29",
+   "last_field_date": "2026-07-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "InsiderAdvantage",
+   "uses": {
+    "sql:polls": 26
+   },
+   "polls": 26,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-17",
+   "last_field_date": "2026-10-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "InsiderAdvantage/ Rosetta Stone",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-12-19",
+   "last_field_date": "2025-12-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "InsiderAdvantage/JMO",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-17",
+   "last_field_date": "2026-08-17",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "InvyMark/laSexta",
+   "uses": {
+    "static:spain_polls.json": 4
+   },
+   "polls": 4,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-05-29",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ipespe",
+   "uses": {
+    "static:brazil_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-10-08",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ipsos",
+   "uses": {
+    "static:italy_polls.json": 8,
+    "static:serbia_polls.json": 1,
+    "static:slovakia_polls.json": 27
+   },
+   "polls": 36,
+   "countries": [
+    "ITA",
+    "SRB",
+    "SVK"
+   ],
+   "first_field_date": "2023-11-07",
+   "last_field_date": "2026-10-22",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ipsos (scenario 1)",
+   "uses": {
+    "static:france_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-05-28",
+   "last_field_date": "2026-09-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ipsos (scenario 2)",
+   "uses": {
+    "static:france_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-05-28",
+   "last_field_date": "2026-09-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ipsos (scenario 3)",
+   "uses": {
+    "static:france_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-09-02",
+   "last_field_date": "2026-09-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ipsos (scenario 4)",
+   "uses": {
+    "static:france_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-09-02",
+   "last_field_date": "2026-09-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ipsos (scenario 5)",
+   "uses": {
+    "static:france_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-09-02",
+   "last_field_date": "2026-09-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ipsos (scenario 6)",
+   "uses": {
+    "static:france_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-09-02",
+   "last_field_date": "2026-09-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "IPSOS / \"19:30\" TVP Info",
+   "uses": {
+    "static:poland_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-02-20",
+   "last_field_date": "2026-02-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ipsos/La Vanguardia",
+   "uses": {
+    "static:spain_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-04-08",
+   "last_field_date": "2026-06-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "IUDOP",
+   "uses": {
+    "static:elsalvador_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "SLV"
+   ],
+   "first_field_date": "2026-06-30",
+   "last_field_date": "2026-06-30",
+   "polls_without_source_url": 2,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ixè",
+   "uses": {
+    "static:italy_polls.json": 5
+   },
+   "polls": 5,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-01-27",
+   "last_field_date": "2026-09-10",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "J.L. Partners",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-11-10",
+   "last_field_date": "2026-08-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "JMC Analytics",
+   "uses": {
+    "sql:polls": 8
+   },
+   "polls": 8,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-03-08",
+   "last_field_date": "2026-06-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "John Zogby Strategies",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-01-08",
+   "last_field_date": "2026-01-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Kantar",
+   "uses": {
+    "static:israel_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "ISR"
+   ],
+   "first_field_date": "2026-08-09",
+   "last_field_date": "2026-08-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Kantar Emor",
+   "uses": {
+    "static:estonia_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "EST"
+   ],
+   "first_field_date": "2026-01-21",
+   "last_field_date": "2026-02-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Keating Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-23",
+   "last_field_date": "2026-07-23",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "KeyData/Público",
+   "uses": {
+    "static:spain_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-01-22",
+   "last_field_date": "2026-07-17",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Kreate Strategies",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-02-07",
+   "last_field_date": "2026-08-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "KTSP/SurveyUSA",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-04",
+   "last_field_date": "2026-08-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Lab21",
+   "uses": {
+    "static:italy_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-07-17",
+   "last_field_date": "2026-10-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "LaEncuesta.MX",
+   "uses": {
+    "static:leg_mexico_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "MEX"
+   ],
+   "first_field_date": "2026-07-26",
+   "last_field_date": "2026-09-29",
+   "polls_without_source_url": 3,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Lake Research Partners",
+   "uses": {
+    "sql:polls": 11
+   },
+   "polls": 11,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-07-29",
+   "last_field_date": "2026-10-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Listener Group/ Political Matrix News",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-03",
+   "last_field_date": "2026-07-23",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "LPG Datos",
+   "uses": {
+    "static:elsalvador_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "SLV"
+   ],
+   "first_field_date": "2026-01-25",
+   "last_field_date": "2026-05-23",
+   "polls_without_source_url": 3,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "MAD Global Strategy",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-04",
+   "last_field_date": "2026-06-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Maine People's Resource Center",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-29",
+   "last_field_date": "2026-09-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Manhattan Institute",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-01",
+   "last_field_date": "2026-10-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Marist College",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-20",
+   "last_field_date": "2026-09-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Marist Poll",
+   "uses": {
+    "sql:polls": 9
+   },
+   "polls": 9,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-20",
+   "last_field_date": "2026-10-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Marist University",
+   "uses": {
+    "sql:polls": 11
+   },
+   "polls": 11,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-19",
+   "last_field_date": "2026-10-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Market Links",
+   "uses": {
+    "static:bulgaria_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "BGR"
+   ],
+   "first_field_date": "2026-09-29",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Marquette Law School Poll",
+   "uses": {
+    "sql:generic_ballot_polls": 1,
+    "sql:polls": 3,
+    "sql:topic_polls": 2
+   },
+   "polls": 6,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-31",
+   "last_field_date": "2026-09-23",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Marquette University",
+   "uses": {
+    "sql:polls": 8
+   },
+   "polls": 8,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-10-22",
+   "last_field_date": "2026-07-27",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Mason-Dixon",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-10",
+   "last_field_date": "2026-10-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Mason-Dixon Polling & Strategy",
+   "uses": {
+    "sql:polls": 9
+   },
+   "polls": 9,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-04-14",
+   "last_field_date": "2026-10-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "MassINC Polling Group",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-22",
+   "last_field_date": "2026-09-22",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "McLaughlin & Associates",
+   "uses": {
+    "sql:polls": 8
+   },
+   "polls": 8,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-08-25",
+   "last_field_date": "2026-09-30",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "McLaughlin and Associates",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-17",
+   "last_field_date": "2026-09-17",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "MDA",
+   "uses": {
+    "static:brazil_polls.json": 11
+   },
+   "polls": 11,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-04-12",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "MDW Communications",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-03",
+   "last_field_date": "2026-10-10",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Meeting Street Insights",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-08-12",
+   "last_field_date": "2026-05-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Michigan State University/YouGov",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-03-24",
+   "last_field_date": "2026-08-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Miller Consulting Services",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-11",
+   "last_field_date": "2026-09-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Minnesota Private Business Council",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-25",
+   "last_field_date": "2026-06-25",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Mitchell Research",
+   "uses": {
+    "sql:polls": 14
+   },
+   "polls": 14,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-03-13",
+   "last_field_date": "2026-07-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Mitchell Research & Communications",
+   "uses": {
+    "sql:polls": 5
+   },
+   "polls": 5,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-11-21",
+   "last_field_date": "2026-10-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Mitofsky",
+   "uses": {
+    "static:leg_mexico_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "MEX"
+   ],
+   "first_field_date": "2026-08-16",
+   "last_field_date": "2026-08-16",
+   "polls_without_source_url": 1,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "More in Common",
+   "uses": {
+    "static:spain_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-04-25",
+   "last_field_date": "2026-08-28",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Moxie Strategies",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-28",
+   "last_field_date": "2026-07-28",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Myara",
+   "uses": {
+    "static:bulgaria_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "BGR"
+   ],
+   "first_field_date": "2026-10-04",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "National Public Affairs",
+   "uses": {
+    "sql:polls": 8
+   },
+   "polls": 8,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-05",
+   "last_field_date": "2026-10-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "National Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-02-19",
+   "last_field_date": "2025-02-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "NC Report/La Razón",
+   "uses": {
+    "static:spain_polls.json": 8
+   },
+   "polls": 8,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-01-09",
+   "last_field_date": "2026-10-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Nelson Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-17",
+   "last_field_date": "2026-04-17",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "New York Times/Portland Press Herald/ Siena University",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-26",
+   "last_field_date": "2026-09-22",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "New York Times/Siena College",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-27",
+   "last_field_date": "2026-06-27",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "New York Times/Siena University",
+   "uses": {
+    "sql:polls": 16
+   },
+   "polls": 16,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-27",
+   "last_field_date": "2026-10-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Newspoll",
+   "uses": {
+    "static:australia_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "AUS"
+   ],
+   "first_field_date": "2025-06-30",
+   "last_field_date": "2026-07-26",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "NextGen P",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-12-17",
+   "last_field_date": "2026-07-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "NextGen Polling",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-19",
+   "last_field_date": "2026-08-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Nexus",
+   "uses": {
+    "static:brazil_polls.json": 34
+   },
+   "polls": 34,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-03-29",
+   "last_field_date": "2026-10-18",
+   "polls_without_source_url": 4,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Nexus Strategies/ Strategic Partners Solutions",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-03-09",
+   "last_field_date": "2026-03-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "NMS",
+   "uses": {
+    "static:slovakia_polls.json": 32
+   },
+   "polls": 32,
+   "countries": [
+    "SVK"
+   ],
+   "first_field_date": "2024-01-14",
+   "last_field_date": "2026-10-05",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Noble Predictive Insights",
+   "uses": {
+    "sql:polls": 15
+   },
+   "polls": 15,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-02-13",
+   "last_field_date": "2026-10-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "NonDoc Media",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-25",
+   "last_field_date": "2026-05-25",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Normington Petts",
+   "uses": {
+    "sql:polls": 5
+   },
+   "polls": 5,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-23",
+   "last_field_date": "2026-09-28",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Norstat",
+   "uses": {
+    "static:estonia_polls.json": 35
+   },
+   "polls": 35,
+   "countries": [
+    "EST"
+   ],
+   "first_field_date": "2026-01-03",
+   "last_field_date": "2026-09-27",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Noto",
+   "uses": {
+    "static:italy_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-10-06",
+   "last_field_date": "2026-10-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "NSPM",
+   "uses": {
+    "static:serbia_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "SRB"
+   ],
+   "first_field_date": "2026-07-30",
+   "last_field_date": "2026-10-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "NYT/Philadelphia Inquirer/Siena University",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-21",
+   "last_field_date": "2026-08-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "NYT/Siena College",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-30",
+   "last_field_date": "2026-09-30",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "ODEC/Mediaflows–UV",
+   "uses": {
+    "static:spain_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-07-09",
+   "last_field_date": "2026-07-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Odoxa",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2025-04-24",
+   "last_field_date": "2025-04-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Odoxa (scenario 1)",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-10-07",
+   "last_field_date": "2026-10-07",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Odoxa (scenario 2)",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-10-07",
+   "last_field_date": "2026-10-07",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "OGB",
+   "uses": {
+    "static:poland_polls.json": 10
+   },
+   "polls": 10,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-01-19",
+   "last_field_date": "2026-10-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "On Message Inc.",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-03-08",
+   "last_field_date": "2026-03-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Only Numbers",
+   "uses": {
+    "static:italy_polls.json": 18
+   },
+   "polls": 18,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-03-31",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "OnMessage Inc.",
+   "uses": {
+    "sql:polls": 6
+   },
+   "polls": 6,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-01-19",
+   "last_field_date": "2026-10-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Opinia24",
+   "uses": {
+    "static:poland_polls.json": 10
+   },
+   "polls": 10,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-01-14",
+   "last_field_date": "2026-10-07",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Opinia24 / \"Fakty\" TVN, TVN24",
+   "uses": {
+    "static:poland_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-03-12",
+   "last_field_date": "2026-03-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Opinia24 / GW",
+   "uses": {
+    "static:poland_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-04-30",
+   "last_field_date": "2026-04-30",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Opinion Diagnostics",
+   "uses": {
+    "sql:polls": 6
+   },
+   "polls": 6,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-16",
+   "last_field_date": "2026-09-25",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "OpinionWay",
+   "uses": {
+    "static:france_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2023-04-13",
+   "last_field_date": "2026-10-22",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "OpinionWay (scenario 1)",
+   "uses": {
+    "static:france_polls.json": 6
+   },
+   "polls": 6,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2024-09-12",
+   "last_field_date": "2026-10-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "OpinionWay (scenario 2)",
+   "uses": {
+    "static:france_polls.json": 6
+   },
+   "polls": 6,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2024-09-12",
+   "last_field_date": "2026-10-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "OpinionWay (scenario 3)",
+   "uses": {
+    "static:france_polls.json": 6
+   },
+   "polls": 6,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2024-09-12",
+   "last_field_date": "2026-10-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "OpinionWay (scenario 4)",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2024-09-12",
+   "last_field_date": "2024-09-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "OpinionWay (scenario 5)",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2024-09-12",
+   "last_field_date": "2024-09-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "OpinionWay (scenario 6)",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2024-09-12",
+   "last_field_date": "2024-09-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Osage Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-01-23",
+   "last_field_date": "2026-01-23",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Overton Insights",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-26",
+   "last_field_date": "2026-08-26",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Palver",
+   "uses": {
+    "static:brazil_polls.json": 14
+   },
+   "polls": 14,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-08-07",
+   "last_field_date": "2026-10-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Pan Atlantic Research",
+   "uses": {
+    "sql:polls": 6
+   },
+   "polls": 6,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-12-07",
+   "last_field_date": "2026-05-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Parametría",
+   "uses": {
+    "static:leg_mexico_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "MEX"
+   ],
+   "first_field_date": "2026-08-05",
+   "last_field_date": "2026-08-05",
+   "polls_without_source_url": 1,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Paraná Pesquisas",
+   "uses": {
+    "static:brazil_polls.json": 6
+   },
+   "polls": 6,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-01-28",
+   "last_field_date": "2026-03-28",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Patriot Polling",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-01-29",
+   "last_field_date": "2026-03-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Peak Insights",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-01",
+   "last_field_date": "2026-08-25",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "PennLive",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-24",
+   "last_field_date": "2026-10-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Piepoli",
+   "uses": {
+    "static:italy_polls.json": 9
+   },
+   "polls": 9,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-04-15",
+   "last_field_date": "2026-10-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Platform Communications",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-09-30",
+   "last_field_date": "2026-08-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Platform Communications (Badger Battleground Poll)",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-13",
+   "last_field_date": "2026-08-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "PoderData",
+   "uses": {
+    "static:brazil_polls.json": 27
+   },
+   "polls": 27,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-05-28",
+   "last_field_date": "2026-10-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Pollfinity Research",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-14",
+   "last_field_date": "2026-10-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Pollster",
+   "uses": {
+    "static:poland_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-10-21",
+   "last_field_date": "2026-10-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Pollster / \"SE.pl\"",
+   "uses": {
+    "static:poland_polls.json": 12
+   },
+   "polls": 12,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-01-01",
+   "last_field_date": "2026-10-07",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "PPIC",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-06",
+   "last_field_date": "2026-09-10",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "PPP",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-19",
+   "last_field_date": "2026-09-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Public Opinion Strategies",
+   "uses": {
+    "sql:polls": 9
+   },
+   "polls": 9,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-12-11",
+   "last_field_date": "2026-09-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Public Opinon Strategies",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-16",
+   "last_field_date": "2026-10-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Public Policy Polling",
+   "uses": {
+    "sql:polls": 43
+   },
+   "polls": 43,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2024-12-05",
+   "last_field_date": "2026-10-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Public Policy Polling (for Democratic Governors Association)",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-16",
+   "last_field_date": "2026-07-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Public Policy Polling (I)",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-11-14",
+   "last_field_date": "2026-02-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Public Policy Research/Texas Southern University",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-22",
+   "last_field_date": "2026-08-22",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Pulse Decision Science",
+   "uses": {
+    "sql:polls": 8
+   },
+   "polls": 8,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-04-09",
+   "last_field_date": "2026-06-23",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Quaest",
+   "uses": {
+    "static:brazil_polls.json": 31
+   },
+   "polls": 31,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-01-11",
+   "last_field_date": "2026-10-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Quantus Insights",
+   "uses": {
+    "sql:polls": 33
+   },
+   "polls": 33,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-08-07",
+   "last_field_date": "2026-10-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Quinnipiac University",
+   "uses": {
+    "sql:generic_ballot_polls": 1,
+    "sql:polls": 7,
+    "sql:topic_polls": 1
+   },
+   "polls": 9,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-09-29",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Quinnipiac University Polling Institute",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-14",
+   "last_field_date": "2026-10-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Quorum",
+   "uses": {
+    "static:italy_polls.json": 15
+   },
+   "polls": 15,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-01-20",
+   "last_field_date": "2026-10-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Ragnar Research Partners",
+   "uses": {
+    "sql:polls": 8
+   },
+   "polls": 8,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-11-17",
+   "last_field_date": "2026-03-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Rasmussen Reports",
+   "uses": {
+    "sql:generic_ballot_polls": 1,
+    "sql:polls": 17,
+    "sql:topic_polls": 3
+   },
+   "polls": 21,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-12",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Real Time",
+   "uses": {
+    "static:brazil_polls.json": 16
+   },
+   "polls": 16,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-02-07",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "ReconMR/Siena University",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-11",
+   "last_field_date": "2026-09-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Red Oak Strategic",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-12",
+   "last_field_date": "2026-07-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "RedBridge/Accent",
+   "uses": {
+    "static:australia_polls.json": 17
+   },
+   "polls": 17,
+   "countries": [
+    "AUS"
+   ],
+   "first_field_date": "2024-03-20",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Remington Research Group",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-29",
+   "last_field_date": "2026-04-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Research & Polling Inc.",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-24",
+   "last_field_date": "2026-10-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Research Partner",
+   "uses": {
+    "static:poland_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-03-23",
+   "last_field_date": "2026-09-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Research Partner / BS",
+   "uses": {
+    "static:poland_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-04-13",
+   "last_field_date": "2026-04-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Resolve",
+   "uses": {
+    "static:australia_polls.json": 14
+   },
+   "polls": 14,
+   "countries": [
+    "AUS"
+   ],
+   "first_field_date": "2024-03-24",
+   "last_field_date": "2026-10-10",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Resonance Media",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-03",
+   "last_field_date": "2026-10-03",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Reuters/Ipsos",
+   "uses": {
+    "sql:topic_polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-17",
+   "last_field_date": "2026-08-17",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "RMG Research",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-24",
+   "last_field_date": "2026-09-25",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Rosetta Stone Communications",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-10-25",
+   "last_field_date": "2025-10-25",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "rowspan=\"3\" Hart Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-04",
+   "last_field_date": "2026-08-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Roy Morgan",
+   "uses": {
+    "static:australia_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "AUS"
+   ],
+   "first_field_date": "2026-02-16",
+   "last_field_date": "2026-08-07",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Rutgers University Eagleton Institute of Politics",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-07",
+   "last_field_date": "2026-09-07",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "S.M.L.T.",
+   "uses": {
+    "static:israel_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ISR"
+   ],
+   "first_field_date": "2026-09-07",
+   "last_field_date": "2026-09-07",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Sacred Heart University/WFSB/CT Insider",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-26",
+   "last_field_date": "2026-07-26",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Saint Anselm College",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-03-18",
+   "last_field_date": "2026-08-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Sea Polling",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-29",
+   "last_field_date": "2026-08-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "SEA Polling",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-30",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Siena College",
+   "uses": {
+    "sql:polls": 8
+   },
+   "polls": 8,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-06-26",
+   "last_field_date": "2026-09-17",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Siena College Research Institute",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-23",
+   "last_field_date": "2026-08-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Siena College Research Institute/NYT",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-28",
+   "last_field_date": "2026-06-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Siena College Research Institute/NYT/Portland Press Herald",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-26",
+   "last_field_date": "2026-09-22",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Siena College/Texas A&M",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-30",
+   "last_field_date": "2026-07-30",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Siena University",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-06",
+   "last_field_date": "2026-10-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Sigma Dos/El Mundo",
+   "uses": {
+    "static:spain_polls.json": 10
+   },
+   "polls": 10,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-01-30",
+   "last_field_date": "2026-10-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Sigma Piave",
+   "uses": {
+    "static:italy_polls.json": 5
+   },
+   "polls": 5,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-04-20",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Slingshot Strategies",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-01-21",
+   "last_field_date": "2026-08-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "SoCal Strategies",
+   "uses": {
+    "sql:polls": 5
+   },
+   "polls": 5,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-21",
+   "last_field_date": "2026-09-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Social Changes",
+   "uses": {
+    "static:poland_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-09-14",
+   "last_field_date": "2026-09-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Social Changes / Interia",
+   "uses": {
+    "static:poland_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-04-20",
+   "last_field_date": "2026-08-03",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Social Changes / wPolityce.pl",
+   "uses": {
+    "static:poland_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-09-22",
+   "last_field_date": "2026-09-22",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Social Changes / wPolsce24",
+   "uses": {
+    "static:poland_polls.json": 5
+   },
+   "polls": 5,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-02-17",
+   "last_field_date": "2026-08-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Social Changes / wPolsce24, wPolityce.pl",
+   "uses": {
+    "static:poland_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-10-19",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "SocioMétrica/El Español",
+   "uses": {
+    "static:spain_polls.json": 10
+   },
+   "polls": 10,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-01-10",
+   "last_field_date": "2026-10-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Sova Harris",
+   "uses": {
+    "static:bulgaria_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "BGR"
+   ],
+   "first_field_date": "2026-09-28",
+   "last_field_date": "2026-10-17",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "SSRS",
+   "uses": {
+    "sql:polls": 6
+   },
+   "polls": 6,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-06",
+   "last_field_date": "2026-10-05",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "St. Pete Polls",
+   "uses": {
+    "sql:polls": 6
+   },
+   "polls": 6,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-10-15",
+   "last_field_date": "2026-10-07",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Starboard Communications",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-04",
+   "last_field_date": "2026-06-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "State Navigate",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-13",
+   "last_field_date": "2026-10-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Statistical Research Corporation",
+   "uses": {
+    "static:leg_mexico_polls.json": 3
+   },
+   "polls": 3,
+   "countries": [
+    "MEX"
+   ],
+   "first_field_date": "2026-02-28",
+   "last_field_date": "2026-08-11",
+   "polls_without_source_url": 3,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Stealth Analytics",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-15",
+   "last_field_date": "2026-08-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Stetson University",
+   "uses": {
+    "sql:polls": 5
+   },
+   "polls": 5,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-13",
+   "last_field_date": "2026-10-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "StimSight Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-12",
+   "last_field_date": "2026-09-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Stratus Intelligence",
+   "uses": {
+    "sql:polls": 9
+   },
+   "polls": 9,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-09-25",
+   "last_field_date": "2026-09-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Suffolk University",
+   "uses": {
+    "sql:polls": 11
+   },
+   "polls": 11,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-11-23",
+   "last_field_date": "2026-10-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Suffolk University/USA Today",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-27",
+   "last_field_date": "2026-09-27",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Sumar",
+   "uses": {
+    "static:spain_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-03-25",
+   "last_field_date": "2026-03-25",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "SurveyUSA",
+   "uses": {
+    "sql:polls": 13
+   },
+   "polls": 13,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-03-04",
+   "last_field_date": "2026-10-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "SurveyUSA (WRAL/WSOC)",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-11",
+   "last_field_date": "2026-10-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Susquehanna Polling & Research",
+   "uses": {
+    "sql:polls": 5
+   },
+   "polls": 5,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-03-29",
+   "last_field_date": "2026-10-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Susquehanna Polling and Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-11",
+   "last_field_date": "2026-10-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "SWG",
+   "uses": {
+    "static:italy_polls.json": 37
+   },
+   "polls": 37,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-01-12",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Talk Business & Politics-Hendrix College",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-12",
+   "last_field_date": "2026-08-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Taloustutkimus",
+   "uses": {
+    "static:leg_finland_polls.json": 9
+   },
+   "polls": 9,
+   "countries": [
+    "FIN"
+   ],
+   "first_field_date": "2026-02-03",
+   "last_field_date": "2026-10-05",
+   "polls_without_source_url": 9,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Target Insyght",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-02-08",
+   "last_field_date": "2025-03-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Target Point/El Debate",
+   "uses": {
+    "static:spain_polls.json": 8
+   },
+   "polls": 8,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-01-15",
+   "last_field_date": "2026-10-09",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "TargetSmart",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-12",
+   "last_field_date": "2026-09-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Targoz Market Research",
+   "uses": {
+    "sql:polls": 18
+   },
+   "polls": 18,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-08-01",
+   "last_field_date": "2026-10-04",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Targoz Market Research/ South Carolina Policy Council",
+   "uses": {
+    "sql:polls": 5
+   },
+   "polls": 5,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-07-25",
+   "last_field_date": "2026-02-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Tarrance Group",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-29",
+   "last_field_date": "2026-07-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Tavern Research",
+   "uses": {
+    "sql:polls": 8
+   },
+   "polls": 8,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-11",
+   "last_field_date": "2026-08-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Tecnè",
+   "uses": {
+    "static:italy_polls.json": 13
+   },
+   "polls": 13,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-04-03",
+   "last_field_date": "2026-09-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Termometro Politico",
+   "uses": {
+    "static:italy_polls.json": 30
+   },
+   "polls": 30,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-01-15",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Texas A&M University/ReconMR/Siena University",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-30",
+   "last_field_date": "2026-07-30",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Texas Politics Project (UT Austin)",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-12",
+   "last_field_date": "2026-06-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Texas Public Opinion Research",
+   "uses": {
+    "sql:polls": 9
+   },
+   "polls": 9,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-20",
+   "last_field_date": "2026-09-22",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Texas Southern University",
+   "uses": {
+    "sql:polls": 6
+   },
+   "polls": 6,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-12-11",
+   "last_field_date": "2026-09-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Texas Southern University/YouGov",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-05",
+   "last_field_date": "2026-05-05",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "The Alabama Poll",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-16",
+   "last_field_date": "2026-10-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "The American Promise",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-09-05",
+   "last_field_date": "2026-02-26",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "The Bullfinch Group",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-01",
+   "last_field_date": "2026-06-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "The Bullfinch Group/Independent Center",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-16",
+   "last_field_date": "2026-07-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "The Citadel",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-31",
+   "last_field_date": "2026-05-31",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "The New York Times/The Philadelphia Inquirer/Siena University",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-22",
+   "last_field_date": "2026-09-22",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "The Public Sentiment Institute",
+   "uses": {
+    "sql:polls": 10
+   },
+   "polls": 10,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-20",
+   "last_field_date": "2026-08-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "The Public Sentiment Institute/ Virginia Project",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-05-05",
+   "last_field_date": "2026-05-05",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "The Tarrance Group",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-30",
+   "last_field_date": "2026-07-30",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "The Tarrance Group (RGA)",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-29",
+   "last_field_date": "2026-07-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "The Trafalgar Group",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-10",
+   "last_field_date": "2026-09-10",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "The Tyson Group",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-12-09",
+   "last_field_date": "2026-07-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "The Washington Post/SSPG",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-05",
+   "last_field_date": "2026-10-05",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "TIPP Insights",
+   "uses": {
+    "sql:polls": 10,
+    "sql:topic_polls": 2
+   },
+   "polls": 12,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-08-01",
+   "last_field_date": "2026-08-28",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "TIPP Insights (League of American Workers)",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-18",
+   "last_field_date": "2026-08-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Torchlight Strategies",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-19",
+   "last_field_date": "2026-09-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Trafalgar Group",
+   "uses": {
+    "sql:polls": 30
+   },
+   "polls": 30,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-03-10",
+   "last_field_date": "2026-10-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Trend",
+   "uses": {
+    "static:bulgaria_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "BGR"
+   ],
+   "first_field_date": "2026-10-02",
+   "last_field_date": "2026-10-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Tulchin Research",
+   "uses": {
+    "sql:polls": 8
+   },
+   "polls": 8,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-04",
+   "last_field_date": "2026-08-31",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Turu-uuringute AS",
+   "uses": {
+    "static:estonia_polls.json": 7
+   },
+   "polls": 7,
+   "countries": [
+    "EST"
+   ],
+   "first_field_date": "2026-01-19",
+   "last_field_date": "2026-08-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Tyson Group",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-03",
+   "last_field_date": "2026-10-08",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "UMass Amherst/YouGov",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-10-29",
+   "last_field_date": "2026-10-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "UMass Lowell/YouGov",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-28",
+   "last_field_date": "2026-09-28",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "UMass Poll",
+   "uses": {
+    "sql:topic_polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-26",
+   "last_field_date": "2026-08-26",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "UNH Survey Center",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-21",
+   "last_field_date": "2026-08-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "United Surveys / WP.pl",
+   "uses": {
+    "static:poland_polls.json": 24
+   },
+   "polls": 24,
+   "countries": [
+    "POL"
+   ],
+   "first_field_date": "2026-01-04",
+   "last_field_date": "2026-10-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of California, Berkely Jack Citrin Center for Public Opinion Research/TrueDot/Politico",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-14",
+   "last_field_date": "2026-09-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of Georgia",
+   "uses": {
+    "sql:polls": 5
+   },
+   "polls": 5,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-10-21",
+   "last_field_date": "2026-04-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of Georgia School of Public and International Affairs",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-15",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of Houston",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-07",
+   "last_field_date": "2026-10-07",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of Houston Hobby School",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-15",
+   "last_field_date": "2026-10-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of Houston/ Texas Southern University",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-10-01",
+   "last_field_date": "2025-10-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of Houston/YouGov",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-01-31",
+   "last_field_date": "2026-01-31",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of Massachusetts/YouGov",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-14",
+   "last_field_date": "2026-09-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of New Hampshire",
+   "uses": {
+    "sql:polls": 36
+   },
+   "polls": 36,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-09-23",
+   "last_field_date": "2026-09-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of New Hampshire Survey Center (Pine Tree State Poll)",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-20",
+   "last_field_date": "2026-07-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of North Florida",
+   "uses": {
+    "sql:polls": 5
+   },
+   "polls": 5,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-10-25",
+   "last_field_date": "2026-07-17",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of Texas/ Texas Politics Project",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-16",
+   "last_field_date": "2026-02-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of Texas/Texas Politics Project",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-16",
+   "last_field_date": "2026-06-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "University of Texas/Texas Politics Project (YouGov)",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-13",
+   "last_field_date": "2026-08-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Univision/YouGov",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-04",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Upswing Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-05",
+   "last_field_date": "2026-09-05",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "URI/YouGov",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-08-18",
+   "last_field_date": "2025-08-18",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "UT Tyler",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-09-24",
+   "last_field_date": "2026-02-22",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "UT/Texas Politics Project",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-13",
+   "last_field_date": "2026-10-05",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Varela y Asociados",
+   "uses": {
+    "static:leg_mexico_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "MEX"
+   ],
+   "first_field_date": "2026-03-28",
+   "last_field_date": "2026-05-31",
+   "polls_without_source_url": 2,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Verasight/VoteHub",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-20",
+   "last_field_date": "2026-10-20",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Verian",
+   "uses": {
+    "static:france_polls.json": 1,
+    "static:leg_finland_polls.json": 10
+   },
+   "polls": 11,
+   "countries": [
+    "FIN",
+    "FRA"
+   ],
+   "first_field_date": "2026-01-19",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 10,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Verita",
+   "uses": {
+    "static:brazil_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-10-16",
+   "last_field_date": "2026-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Victory Enterprises",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-04-15",
+   "last_field_date": "2026-04-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Victory Insights",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-02-25",
+   "last_field_date": "2025-11-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Victory Research",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-11-24",
+   "last_field_date": "2025-11-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "VictoryPhones",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-02-08",
+   "last_field_date": "2026-03-24",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Vote TXT",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2023-05-19",
+   "last_field_date": "2023-05-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "VoteNexus",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-07",
+   "last_field_date": "2026-10-07",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Vox Brasil",
+   "uses": {
+    "static:brazil_polls.json": 19
+   },
+   "polls": 19,
+   "countries": [
+    "BRA"
+   ],
+   "first_field_date": "2026-05-12",
+   "last_field_date": "2026-10-22",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Washington Post/Schar School",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-05",
+   "last_field_date": "2026-10-05",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "WDIV-TV/Detroit News",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-09-03",
+   "last_field_date": "2026-09-03",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Wedgewood Polls",
+   "uses": {
+    "sql:polls": 18
+   },
+   "polls": 18,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-04",
+   "last_field_date": "2026-10-14",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Wick",
+   "uses": {
+    "sql:polls": 8
+   },
+   "polls": 8,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-11-26",
+   "last_field_date": "2026-10-06",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Winpoll",
+   "uses": {
+    "static:italy_polls.json": 8
+   },
+   "polls": 8,
+   "countries": [
+    "ITA"
+   ],
+   "first_field_date": "2026-01-30",
+   "last_field_date": "2026-09-10",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Winston/Artículo14",
+   "uses": {
+    "static:spain_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "ESP"
+   ],
+   "first_field_date": "2026-10-01",
+   "last_field_date": "2026-10-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Winthrop University",
+   "uses": {
+    "sql:polls": 2
+   },
+   "polls": 2,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-10-19",
+   "last_field_date": "2025-10-19",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Wolf & Smith",
+   "uses": {
+    "static:australia_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "AUS"
+   ],
+   "first_field_date": "2024-08-29",
+   "last_field_date": "2024-08-29",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Wolfson Poll",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-08-16",
+   "last_field_date": "2026-08-16",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Workbench Strategy",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-10-13",
+   "last_field_date": "2026-10-13",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "WPA Intelligence",
+   "uses": {
+    "sql:polls": 1
+   },
+   "polls": 1,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-01-15",
+   "last_field_date": "2025-01-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "yes. every kid.",
+   "uses": {
+    "sql:polls": 9
+   },
+   "polls": 9,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2025-07-21",
+   "last_field_date": "2026-07-11",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "YouGov",
+   "uses": {
+    "sql:polls": 23
+   },
+   "polls": 23,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-03-02",
+   "last_field_date": "2026-10-12",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "YouGov (MRP)",
+   "uses": {
+    "static:australia_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "AUS"
+   ],
+   "first_field_date": "2026-07-10",
+   "last_field_date": "2026-07-10",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "YouGov (scenario 1)",
+   "uses": {
+    "static:france_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-09-21",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "YouGov (scenario 2)",
+   "uses": {
+    "static:france_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-09-21",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "YouGov (scenario 3)",
+   "uses": {
+    "static:france_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-09-21",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "YouGov (scenario 4)",
+   "uses": {
+    "static:france_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-09-21",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "YouGov (scenario 5)",
+   "uses": {
+    "static:france_polls.json": 2
+   },
+   "polls": 2,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-09-21",
+   "last_field_date": "2026-10-15",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "YouGov (scenario 6)",
+   "uses": {
+    "static:france_polls.json": 1
+   },
+   "polls": 1,
+   "countries": [
+    "FRA"
+   ],
+   "first_field_date": "2026-09-21",
+   "last_field_date": "2026-09-21",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Z to A Research",
+   "uses": {
+    "sql:polls": 4
+   },
+   "polls": 4,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-07-08",
+   "last_field_date": "2026-10-01",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  },
+  {
+   "label": "Zenith Research",
+   "uses": {
+    "sql:polls": 3
+   },
+   "polls": 3,
+   "countries": [
+    "USA"
+   ],
+   "first_field_date": "2026-06-14",
+   "last_field_date": "2026-09-27",
+   "polls_without_source_url": 0,
+   "organization_id": null,
+   "status": "open"
+  }
+ ]
+}

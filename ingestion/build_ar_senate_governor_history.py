@@ -19,10 +19,8 @@ SoS site (dead links to a defunct ENR portal), or Wikipedia (no full county
 table present on those race pages).
 """
 import csv
-import io
 import os
 import re
-import sys
 import time
 import urllib.request
 
@@ -251,7 +249,6 @@ def load_2004_senate():
         for c in counties_alpha_sorted:
             if c in first_page:
                 continue
-            heading = c if c == "St. Francis" else c
             # county heading appears as "<Name> County" on its own report page
             if re.search(rf"(?m)^{re.escape(c)} County\s*$", t):
                 first_page[c] = i

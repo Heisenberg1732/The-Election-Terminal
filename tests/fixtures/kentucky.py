@@ -20,6 +20,11 @@ KY_POLL_CLOSES = [
         local_close_time=time(18, 0),
         timezone="America/New_York",
         region_label="Eastern KY",
+        # Real, sourced fact (see the reports_progressively research this
+        # fixture backs): Kentucky's own election officials post results as
+        # each region's polls close, confirmed via lex18.com and the UK
+        # election-law blog's account of the 2015 gubernatorial race.
+        reports_progressively=True,
     ),
     PollClose(
         state_fips="21",
@@ -27,5 +32,6 @@ KY_POLL_CLOSES = [
         local_close_time=time(18, 0),
         timezone="America/Chicago",
         region_label="Western KY",
+        reports_progressively=True,
     ),
 ]

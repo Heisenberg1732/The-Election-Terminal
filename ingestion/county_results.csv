@@ -135,3 +135,59 @@ OH,GOVERNOR,,PRIMARY,REP,2026-05-05,false,Lorain,,Heather Hill,2026-05-05T22:00:
 OH,GOVERNOR,,PRIMARY,REP,2026-05-05,false,Summit,,Vivek Ramaswamy,2026-05-05T22:00:00-04:00,25611,0.8081,1.0,true,,,https://www.boe.ohio.gov/summit/c/elecres/20260505results.pdf
 OH,GOVERNOR,,PRIMARY,REP,2026-05-05,false,Summit,,Casey Putsch,2026-05-05T22:00:00-04:00,4353,0.1374,1.0,true,,,https://www.boe.ohio.gov/summit/c/elecres/20260505results.pdf
 OH,GOVERNOR,,PRIMARY,REP,2026-05-05,false,Summit,,Heather Hill,2026-05-05T22:00:00-04:00,1727,0.0545,1.0,true,,,https://www.boe.ohio.gov/summit/c/elecres/20260505results.pdf
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 1,,Kenyan McDuffie,2026-06-16T23:00:00-04:00,4771,0.2407,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 1,,Rini Sampath,2026-06-16T23:00:00-04:00,866,0.0437,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 1,,Gary Goodweather,2026-06-16T23:00:00-04:00,619,0.0312,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 1,,Janeese Lewis George,2026-06-16T23:00:00-04:00,13051,0.6585,1.0,true,true,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 1,,Ernest Johnson,2026-06-16T23:00:00-04:00,82,0.0041,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 1,,Hope Solomon,2026-06-16T23:00:00-04:00,141,0.0071,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 1,,Vincent Orange,2026-06-16T23:00:00-04:00,246,0.0124,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 2,,Kenyan McDuffie,2026-06-16T23:00:00-04:00,5269,0.3709,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 2,,Rini Sampath,2026-06-16T23:00:00-04:00,717,0.0505,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 2,,Gary Goodweather,2026-06-16T23:00:00-04:00,760,0.0535,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 2,,Janeese Lewis George,2026-06-16T23:00:00-04:00,6982,0.4914,1.0,true,true,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 2,,Ernest Johnson,2026-06-16T23:00:00-04:00,49,0.0034,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 2,,Hope Solomon,2026-06-16T23:00:00-04:00,215,0.0151,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 2,,Vincent Orange,2026-06-16T23:00:00-04:00,174,0.0122,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 3,,Kenyan McDuffie,2026-06-16T23:00:00-04:00,9202,0.453,1.0,true,true,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 3,,Rini Sampath,2026-06-16T23:00:00-04:00,581,0.0286,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 3,,Gary Goodweather,2026-06-16T23:00:00-04:00,995,0.049,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 3,,Janeese Lewis George,2026-06-16T23:00:00-04:00,8866,0.4365,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 3,,Ernest Johnson,2026-06-16T23:00:00-04:00,45,0.0022,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 3,,Hope Solomon,2026-06-16T23:00:00-04:00,387,0.0191,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 3,,Vincent Orange,2026-06-16T23:00:00-04:00,200,0.0098,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 4,,Kenyan McDuffie,2026-06-16T23:00:00-04:00,8143,0.3562,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 4,,Rini Sampath,2026-06-16T23:00:00-04:00,442,0.0193,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 4,,Gary Goodweather,2026-06-16T23:00:00-04:00,488,0.0213,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 4,,Janeese Lewis George,2026-06-16T23:00:00-04:00,13049,0.5708,1.0,true,true,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 4,,Ernest Johnson,2026-06-16T23:00:00-04:00,75,0.0033,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 4,,Hope Solomon,2026-06-16T23:00:00-04:00,141,0.0062,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 4,,Vincent Orange,2026-06-16T23:00:00-04:00,473,0.0207,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 5,,Kenyan McDuffie,2026-06-16T23:00:00-04:00,6896,0.3424,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 5,,Rini Sampath,2026-06-16T23:00:00-04:00,546,0.0271,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 5,,Gary Goodweather,2026-06-16T23:00:00-04:00,428,0.0213,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 5,,Janeese Lewis George,2026-06-16T23:00:00-04:00,11219,0.5571,1.0,true,true,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 5,,Ernest Johnson,2026-06-16T23:00:00-04:00,97,0.0048,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 5,,Hope Solomon,2026-06-16T23:00:00-04:00,123,0.0061,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 5,,Vincent Orange,2026-06-16T23:00:00-04:00,767,0.0381,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 6,,Kenyan McDuffie,2026-06-16T23:00:00-04:00,6502,0.3216,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 6,,Rini Sampath,2026-06-16T23:00:00-04:00,919,0.0455,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 6,,Gary Goodweather,2026-06-16T23:00:00-04:00,668,0.033,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 6,,Janeese Lewis George,2026-06-16T23:00:00-04:00,11430,0.5654,1.0,true,true,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 6,,Ernest Johnson,2026-06-16T23:00:00-04:00,76,0.0038,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 6,,Hope Solomon,2026-06-16T23:00:00-04:00,237,0.0117,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 6,,Vincent Orange,2026-06-16T23:00:00-04:00,320,0.0158,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 7,,Kenyan McDuffie,2026-06-16T23:00:00-04:00,5444,0.3779,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 7,,Rini Sampath,2026-06-16T23:00:00-04:00,306,0.0212,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 7,,Gary Goodweather,2026-06-16T23:00:00-04:00,273,0.019,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 7,,Janeese Lewis George,2026-06-16T23:00:00-04:00,7140,0.4957,1.0,true,true,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 7,,Ernest Johnson,2026-06-16T23:00:00-04:00,169,0.0117,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 7,,Hope Solomon,2026-06-16T23:00:00-04:00,147,0.0102,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 7,,Vincent Orange,2026-06-16T23:00:00-04:00,838,0.0582,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 8,,Kenyan McDuffie,2026-06-16T23:00:00-04:00,3187,0.3564,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 8,,Rini Sampath,2026-06-16T23:00:00-04:00,167,0.0187,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 8,,Gary Goodweather,2026-06-16T23:00:00-04:00,172,0.0192,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 8,,Janeese Lewis George,2026-06-16T23:00:00-04:00,4539,0.5076,1.0,true,true,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 8,,Ernest Johnson,2026-06-16T23:00:00-04:00,124,0.0139,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 8,,Hope Solomon,2026-06-16T23:00:00-04:00,110,0.0123,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ward 8,,Vincent Orange,2026-06-16T23:00:00-04:00,564,0.0631,1.0,true,,,https://electionresults.dcboe.org/election_results/2026-Primary-Election

@@ -3,14 +3,405 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{% block title %}2026 Midterms{% endblock %}</title>
+  <!-- Installable on a tablet/phone ("Add to Home screen"): opens full screen with its own icon, no browser bars. -->
+  <link rel="manifest" href="/static/manifest.webmanifest">
+  <meta name="theme-color" content="#1a1a2e">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Election Terminal">
+  <link rel="apple-touch-icon" href="/static/images/app/apple-touch-icon.png">
+  <title>{% block title %}The Election Terminal{% endblock %}</title>
+  <link rel="icon" href="/static/images/app/favicon.svg?v={{ static_version('images/app/favicon.svg') }}" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/static/css/style.css?v={{ static_version('css/style.css') }}" />
+  {% if metternich_enabled() %}<link rel="stylesheet" href="/static/css/metternich.css?v={{ static_version('css/metternich.css') }}" />{% endif %}
+  <link rel="stylesheet" href="/static/css/swing_maps.css?v={{ static_version('css/swing_maps.css') }}" />
   {% block extra_head %}{% endblock %}
 </head>
-<body>
-  <header class="topbar">
-    <a class="brand" href="/">2026 Midterms</a>
+<body{% if metternich_enabled() and poll_country is defined and poll_country %} data-metternich-country="{{ poll_country }}"{% endif %}>
+  <!-- Touch-primary devices only (see style.css's own (pointer: coarse)
+       media query, the same real signal remote_sync.js's own
+       isTouchPrimaryDevice uses elsewhere) -- a full-screen block, not
+       just a suggestion, while such a device is in portrait. Pure CSS: no
+       JS needed, the browser re-evaluates the media query (and so shows/
+       hides this) the instant the device actually rotates. -->
+  <div class="orientation-lock-overlay" id="orientation-lock-overlay">
+    <div class="orientation-lock-message">
+      <svg class="orientation-lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="4" y="2" width="16" height="20" rx="2"></rect>
+        <line x1="4" y1="6" x2="20" y2="6"></line>
+        <line x1="4" y1="18" x2="20" y2="18"></line>
+      </svg>
+      <p>Rotate your device to landscape to use The Election Terminal.</p>
+    </div>
+  </div>
+  <header class="topbar" id="topbar">
+    <!-- The logo: the wordmark in JetBrains Mono, then a trend line. The line is ONE path (so its corners are true joins), every segment climbs or falls at the
+         same 50 degrees, and the arrowhead sits exactly on the last segment's axis. It is drawn from baseline to ascender height, so it scales with the text.
+         After it, a command-prompt cursor that blinks (style.css). -->
+    <a class="brand" href="/" aria-label="The Election Terminal"><span class="brand-word">the-election-terminal</span><svg class="brand-mark" viewBox="0 0 90 60" aria-hidden="true" focusable="false"><path class="brand-line" d="M2 58 L38.9 14 L59 38 L82.1 10.45"/><path class="brand-head" d="M89.2 2 L86.2 16.45 L75.45 7.45 Z"/></svg><span class="brand-cursor" aria-hidden="true"></span></a>
+    <div class="peru-topbar-label hidden" id="peru-topbar-label">
+      <img src="/static/images/flags/peru.svg" alt="" class="peru-flag-icon">
+      <span>Peru</span>
+    </div>
+    <div class="colombia-topbar-label hidden" id="colombia-topbar-label">
+      <img src="/static/images/flags/colombia.svg" alt="" class="colombia-flag-icon">
+      <span>Colombia</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="uk-topbar-label">
+      <img src="/static/images/flags/uk.svg" alt="" class="uk-flag-icon">
+      <span>United Kingdom</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="brazil-topbar-label">
+      <img src="/static/images/flags/brazil.svg" alt="" class="uk-flag-icon">
+      <span>Brazil</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="hungary-topbar-label">
+      <img src="/static/images/flags/hungary.svg" alt="" class="uk-flag-icon">
+      <span>Hungary</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="thailand-topbar-label">
+      <img src="/static/images/flags/thailand.svg" alt="" class="uk-flag-icon">
+      <span>Thailand</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="malta-topbar-label">
+      <img src="/static/images/flags/malta.svg" alt="" class="uk-flag-icon">
+      <span>Malta</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="denmark-topbar-label">
+      <img src="/static/images/flags/denmark.svg" alt="" class="uk-flag-icon">
+      <span>Denmark</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="faroe-topbar-label">
+      <img src="/static/images/flags/faroe.svg" alt="" class="uk-flag-icon">
+      <span>Faroe Islands</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="japan-topbar-label">
+      <img src="/static/images/flags/japan.svg" alt="" class="uk-flag-icon">
+      <span>Japan</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="iceland-topbar-label">
+      <img src="/static/images/flags/iceland.svg" alt="" class="uk-flag-icon">
+      <span>Iceland</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="portugal-topbar-label">
+      <img src="/static/images/flags/portugal.svg" alt="" class="uk-flag-icon">
+      <span>Portugal</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="barbados-topbar-label">
+      <img src="/static/images/flags/barbados.svg" alt="" class="uk-flag-icon">
+      <span>Barbados</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="costarica-topbar-label">
+      <img src="/static/images/flags/costarica.svg" alt="" class="uk-flag-icon">
+      <span>Costa Rica</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="nepal-topbar-label">
+      <img src="/static/images/flags/nepal.svg" alt="" class="uk-flag-icon">
+      <span>Nepal</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="germany-topbar-label">
+      <img src="/static/images/flags/germany.svg" alt="" class="uk-flag-icon">
+      <span>Germany</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="sweden-topbar-label">
+      <img src="/static/images/flags/sweden.svg" alt="" class="uk-flag-icon">
+      <span>Sweden</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="russia-topbar-label">
+      <img src="/static/images/flags/russia.svg" alt="" class="uk-flag-icon">
+      <span>Russia</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="morocco-topbar-label">
+      <img src="/static/images/flags/morocco.svg" alt="" class="uk-flag-icon">
+      <span>Morocco</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="algeria-topbar-label">
+      <img src="/static/images/flags/algeria.svg" alt="" class="uk-flag-icon">
+      <span>Algeria</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="antigua-topbar-label">
+      <img src="/static/images/flags/antigua.svg" alt="" class="uk-flag-icon">
+      <span>Antigua and Barbuda</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="kazakhstan-topbar-label">
+      <img src="/static/images/flags/kazakhstan.svg" alt="" class="uk-flag-icon">
+      <span>Kazakhstan</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="latvia-topbar-label">
+      <img src="/static/images/flags/latvia.svg" alt="" class="uk-flag-icon">
+      <span>Latvia</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="bulgaria-topbar-label">
+      <img src="/static/images/flags/bulgaria.svg" alt="" class="uk-flag-icon">
+      <span>Bulgaria</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="australia-topbar-label">
+      <img src="/static/images/flags/australia.svg" alt="" class="uk-flag-icon">
+      <span>Australia</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="elsalvador-topbar-label">
+      <img src="/static/images/flags/elsalvador.svg" alt="" class="uk-flag-icon">
+      <span>El Salvador — 2027 Elections</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="switzerland-topbar-label">
+      <img src="/static/images/flags/switzerland.svg" alt="" class="uk-flag-icon">
+      <span>Switzerland — Federal Election</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="andorra-topbar-label">
+      <img src="/static/images/flags/andorra.svg" alt="" class="uk-flag-icon">
+      <span>Andorra — General Council Election</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="nationalshell-topbar-label">
+      <img src="" alt="" class="uk-flag-icon">
+      <span></span>
+    </div>
+    <div class="uk-topbar-label hidden" id="combined-topbar-label">
+      <img src="" alt="" class="uk-flag-icon">
+      <span></span>
+    </div>
+    <div class="uk-topbar-label hidden" id="presidential-topbar-label">
+      <img src="" alt="" class="uk-flag-icon">
+      <span></span>
+    </div>
+    <div class="uk-topbar-label hidden" id="legislative-topbar-label">
+      <img src="" alt="" class="uk-flag-icon">
+      <span></span>
+    </div>
+    <div class="uk-topbar-label hidden" id="mongolia-topbar-label">
+      <img src="/static/images/flags/mongolia.svg" alt="" class="uk-flag-icon">
+      <span>Mongolia — Presidential Election</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="estonia-topbar-label">
+      <img src="/static/images/flags/estonia.svg" alt="" class="uk-flag-icon">
+      <span>Estonia — Parliamentary Election</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="slovenia-topbar-label">
+      <img src="/static/images/flags/slovenia.svg" alt="" class="uk-flag-icon">
+      <span>Slovenia — Presidential Election</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="slovakia-topbar-label">
+      <img src="/static/images/flags/slovakia.svg" alt="" class="uk-flag-icon">
+      <span>Slovakia — Parliamentary Election</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="poland-topbar-label">
+      <img src="/static/images/flags/poland.svg" alt="" class="uk-flag-icon">
+      <span>Poland — Parliamentary Election</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="italy-topbar-label">
+      <img src="/static/images/flags/italy.svg" alt="" class="uk-flag-icon">
+      <span>Italy — General Election</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="france-topbar-label">
+      <img src="/static/images/flags/france.svg" alt="" class="uk-flag-icon">
+      <span>France — Presidential Election</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="serbia-topbar-label">
+      <img src="/static/images/flags/serbia.svg" alt="" class="uk-flag-icon">
+      <span>Serbia</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="israel-topbar-label">
+      <img src="/static/images/flags/israel.svg" alt="" class="uk-flag-icon">
+      <span>Israel — Knesset Election</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="nz-topbar-label">
+      <img src="/static/images/flags/new_zealand.svg" alt="" class="uk-flag-icon">
+      <span>New Zealand — General Election</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="spain-topbar-label">
+      <img src="/static/images/flags/spain.svg" alt="" class="uk-flag-icon">
+      <span>Spain — General Election</span>
+    </div>
+    <div class="uk-topbar-label hidden" id="canada-topbar-label">
+      <img src="/static/images/flags/canada.svg" alt="" class="uk-flag-icon">
+      <span>Canada</span>
+    </div>
+    {# Polling pages: the same flag + name label the country's map shows in the top bar (server-rendered; the map pages use the hidden labels above). #}
+    {% set poll_flags = {'BRA': ('brazil', 'Brazil'), 'FRA': ('france', 'France'), 'SLV': ('elsalvador', 'El Salvador'), 'BGR': ('bulgaria', 'Bulgaria'), 'SVK': ('slovakia', 'Slovakia'),
+                         'POL': ('poland', 'Poland'), 'ITA': ('italy', 'Italy'), 'ISR': ('israel', 'Israel'), 'NZL': ('new_zealand', 'New Zealand'), 'ESP': ('spain', 'Spain'),
+                         'SRB': ('serbia', 'Serbia'), 'AUS': ('australia', 'Australia'), 'EST': ('estonia', 'Estonia'), 'FIN': ('finland', 'Finland'), 'MEX': ('mexico', 'Mexico')} %}
+    {% if poll_country is defined and poll_country in poll_flags %}
+    <div class="uk-topbar-label" id="poll-country-topbar-label">
+      <img src="/static/images/flags/{{ poll_flags[poll_country][0] }}.svg" alt="" class="uk-flag-icon">
+      <span>{{ poll_flags[poll_country][1] }}</span>
+    </div>
+    {% elif request.url.path.startswith('/polls') %}
+    <div class="uk-topbar-label" id="poll-country-topbar-label">
+      <img src="/static/images/flags/us.svg" alt="" class="uk-flag-icon">
+      <span>United States</span>
+    </div>
+    {% endif %}
+    {# World-map only: world_year.js shows it while the actual world map is on screen (hidden on every country,
+       U.S., polls and other page). 2027 is an empty geography-only shell -- no election data has been added. #}
+    <div class="nav-dropdown hidden" id="nav-dropdown-year">
+      <button type="button" class="nav-dropdown-trigger">Year <span class="nav-dropdown-caret">&#9662;</span></button>
+      <div class="nav-dropdown-menu">
+        <a href="/?year=2026" data-world-year="2026" class="active">2026</a>
+        <a href="/?year=2027" data-world-year="2027">2027</a>
+      </div>
+    </div>
+    <div class="national-office-toggle" id="national-office-toggle">
+      <div class="nav-dropdown" id="nav-dropdown-election">
+        <button type="button" class="nav-dropdown-trigger">Election Maps <span class="nav-dropdown-caret">&#9662;</span></button>
+        <div class="nav-dropdown-menu">
+          {# On a non-US country's polling pages the menu lists only that
+             country's own elections (each lands on its map via ?country=). #}
+          {% if poll_country == 'BRA' %}
+          <a href="/?country=BRA">Presidential Election</a>
+          {% elif poll_country == 'FRA' %}
+          <a href="/?country=FRA&year=2027">Presidential Election</a>
+          {% elif poll_country == 'SLV' %}
+          <a href="/?country=SLV&year=2027">Presidential &amp; Legislative Elections</a>
+          {% elif poll_country == 'BGR' %}
+          <a href="/?country=BGR">Presidential &amp; Parliamentary Elections</a>
+          {% elif poll_country == 'SVK' %}
+          <a href="/?country=SVK&year=2027">Parliamentary Election</a>
+          {% elif poll_country == 'POL' %}
+          <a href="/?country=POL&year=2027">Parliamentary Election</a>
+          {% elif poll_country == 'ITA' %}
+          <a href="/?country=ITA&year=2027">General Election</a>
+          {% elif poll_country == 'ISR' %}
+          <a href="/?country=ISR">Knesset Election</a>
+          {% elif poll_country == 'NZL' %}
+          <a href="/?country=NZL">General Election</a>
+          {% elif poll_country == 'ESP' %}
+          <a href="/?country=ESP">General Election</a>
+          {% elif poll_country == 'SRB' %}
+          <a href="/?country=SRB">Parliamentary Election</a>
+          {% elif poll_country == 'AUS' %}
+          <a href="/?country=AUS">State Elections</a>
+          {% else %}
+          <a href="/?office=SENATE" data-office="SENATE">Senate</a>
+          <a href="/?office=HOUSE" data-office="HOUSE">House</a>
+          <a href="/?office=HOUSE_SPECIAL" data-office="HOUSE_SPECIAL">House (Special)</a>
+          <a href="/?office=SENATE_SPECIAL" data-office="SENATE_SPECIAL">Senate (Special)</a>
+          <a href="/?office=GOVERNOR" data-office="GOVERNOR">Governor</a>
+          <a href="/?office=STATE_LEGISLATIVE" data-office="STATE_LEGISLATIVE">State Legislative Elections</a>
+          <a href="/?office=EARLY_VOTE" data-office="EARLY_VOTE">Early Voting Map</a>
+          {% endif %}
+        </div>
+      </div>
+      {% if not poll_country %}
+      <div class="nav-dropdown" id="nav-dropdown-dataviz">
+        <button type="button" class="nav-dropdown-trigger">Data Maps & Tools <span class="nav-dropdown-caret">&#9662;</span></button>
+        <div class="nav-dropdown-menu">
+          <a href="/?office=MARGIN_MAP" data-office="MARGIN_MAP">Margin Maps</a>
+          <a href="/?office=SWING_MAP" data-office="SWING_MAP">Swing Maps</a>
+          <a href="/?office=VOTER_REGISTRATION" data-office="VOTER_REGISTRATION">Voter Registration Map</a>
+          <a href="/?office=DEMOGRAPHIC_MAP" data-office="DEMOGRAPHIC_MAP">Demographic Maps</a>
+        </div>
+      </div>
+      {% endif %}
+      <!-- Replaces #nav-dropdown-election while Canada's own map is on
+           screen (see enterCanadaFromWorld/backToWorldMap in map_app.js)
+           -- unlike Peru/Colombia/etc. (one real office each, so a plain
+           flag+name topbar label is enough, see .peru-topbar-label's own
+           CSS comment), Canada tracks two real election TYPES at once
+           (General Election: BC/Quebec; Referendum: Alberta), so it gets
+           a real dropdown here same as the US's own. Lists election
+           TYPES, not individual provinces (user-reported, 2026-10-07: the
+           provinces/territories a real election type actually covers can
+           change -- e.g. BC's own real newly-called snap election -- so a
+           per-province shortcut list drifts out of date; a type switch
+           always lands on that type's own plain province map, same real
+           map a click on Canada's own shape already shows, rather than
+           jumping straight into one specific province). See
+           switchCanadaMapType in map_app.js. -->
+      <div class="nav-dropdown hidden" id="nav-dropdown-canada-election">
+        <button type="button" class="nav-dropdown-trigger">Election Maps <span class="nav-dropdown-caret">&#9662;</span></button>
+        <div class="nav-dropdown-menu">
+          <a href="#" data-canada-map-type="GENERAL">General Election</a>
+          <a href="#" data-canada-map-type="REFERENDUM">Referendum</a>
+        </div>
+      </div>
+    </div>
+    <!-- Polls. U.S. only gets the dropdown (Election Polls / Poll Grading). Every other country keeps the ORIGINAL single "Polls" button exactly as before, pointing at that
+         country's own polling (map_app.js rewrites its href per country; /polls?country=ISO3 and /polls/<country>/... pages render it directly via poll_country).
+         Which of the two shows is decided by the map (setWorldNavVisible / each country's entry) and, on the server-rendered polling pages, by poll_country below. -->
+    {% set non_us_polls = poll_country is defined and poll_country and poll_country != 'US' %}
+    <a class="polls-nav-link{% if not non_us_polls %} hidden{% endif %}{% if non_us_polls and request.url.path.startswith('/polls') %} active{% endif %}" id="polls-nav-link-country" href="{{ '/polls?country=' ~ poll_country if non_us_polls else '/polls' }}">Polls</a>
+    <div class="nav-dropdown{% if request.url.path.startswith('/polls') %} active{% endif %}{% if non_us_polls %} hidden{% endif %}" id="nav-dropdown-polls">
+      <button type="button" class="nav-dropdown-trigger">Polls <span class="nav-dropdown-caret">&#9662;</span></button>
+      <div class="nav-dropdown-menu">
+        <a class="polls-election-link{% if request.url.path == '/polls' %} active{% endif %}" href="/polls">Election Polls</a>
+        <a class="poll-grading-nav-link{% if request.url.path.startswith('/polls/grading') %} active{% endif %}" href="/polls/grading">Poll Grading</a>
+      </div>
+    </div>
     {% block topbar_extra %}{% endblock %}
+    <!-- Single on/off broadcasting control -- replaces the earlier
+         "Remote" dropdown (pick Display vs. Control, then separately turn
+         broadcasting on) entirely. There's no longer a real second choice
+         to put in a menu: remote_sync.js's own toggleRemoteBroadcast
+         starts a display with a pairing QR; scanning its link selects the
+         controller role. One always-visible button covers both "start"
+         and "pause/resume" -- see toggleRemoteBroadcast's own comment.
+         Its OWN text is always the ACTION a click takes, the opposite of
+         the current state ("Turn Broadcasting On" only shows while
+         broadcasting is actually off, same convention as a play/pause
+         button) -- see updateRemoteToggleButton. .active marks it on. -->
+    <div class="remote-group">
+      <!-- Compact connected-session indicator, replacing an earlier full-
+           width bottom bar -- see remote_sync.js's own renderControllerBanner/
+           renderDisplayBanner (room code, join instructions, "last sent"/
+           "last followed" diagnostics all move to this element's title
+           tooltip instead of always-visible text). Purely informational
+           (no onclick) -- #remote-toggle-btn above is the one control for
+           turning broadcasting on/off. Empty/hidden whenever no remote
+           session is active. -->
+      <span id="remote-status" class="remote-status hidden"></span>
+      <!-- Elections calendar (see static/js/calendar.js): same size and style as Settings, opens a month view with a day-details sidebar. -->
+      <button type="button" id="calendar-btn" class="settings-btn calendar-btn" aria-label="Election calendar" title="Election calendar" aria-haspopup="dialog" aria-expanded="false" aria-controls="calendar-overlay">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+          <line x1="16" y1="2" x2="16" y2="6"></line>
+          <line x1="8" y1="2" x2="8" y2="6"></line>
+          <line x1="3" y1="10" x2="21" y2="10"></line>
+        </svg>
+      </button>
+      {% if metternich_enabled() %}
+      <button type="button" id="metternich-btn" class="settings-btn" aria-label="Open Metternich voice assistant" title="Metternich" aria-expanded="false" aria-controls="metternich-panel">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="5"></rect><path d="M12 2v3M2 11v4M22 11v4M8 15c2 2 6 2 8 0"></path><circle cx="8.5" cy="11" r="1" fill="currentColor" stroke="none"></circle><circle cx="15.5" cy="11" r="1" fill="currentColor" stroke="none"></circle></svg>
+      </button>
+      {% endif %}
+      <!-- Settings: a gear button that opens a small drop-down (FAQ for now). -->
+      <div class="settings-dropdown" id="settings-dropdown">
+        <button type="button" id="settings-btn" class="settings-btn" aria-label="Settings" title="Settings" aria-haspopup="true" aria-expanded="false">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h0a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h0a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v0a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+        </button>
+        <div class="settings-menu" id="settings-menu">
+          <!-- The broadcasting on/off control lives here (it used to sit in the topbar): a button, not a link, so it goes to no page -- it flips broadcasting and the topbar's LIVE indicator
+               (#remote-status) appears on this device, and on the tablet it is paired with. remote_sync.js keeps its text and .active state current. -->
+          <button type="button" id="remote-toggle-btn" class="settings-menu-item"{% if not remote_available(request) %} hidden{% endif %}>Turn Broadcasting On</button>
+          <a href="/faq">FAQ</a>
+        </div>
+      </div>
+      <!-- Traditional expand-arrows / compress-arrows glyph pair (see
+           remote_sync.js's own toggleFullscreen/updateFullscreenButton) --
+           only one of the two SVGs is ever visible, swapped based on
+           document.fullscreenElement. Uses the same standard Fullscreen
+           API on both desktop and touch devices (element.requestFullscreen/
+           document.exitFullscreen); hidden outright at load on a browser
+           that doesn't expose it at all rather than showing a dead button. -->
+      <button type="button" id="fullscreen-btn" class="fullscreen-btn" title="Enter full screen" aria-label="Enter full screen">
+        <svg id="fullscreen-icon-expand" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <polyline points="8 3 3 3 3 8"></polyline>
+          <polyline points="16 3 21 3 21 8"></polyline>
+          <polyline points="3 16 3 21 8 21"></polyline>
+          <polyline points="21 16 21 21 16 21"></polyline>
+        </svg>
+        <svg id="fullscreen-icon-compress" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="hidden">
+          <polyline points="9 3 9 9 3 9"></polyline>
+          <polyline points="15 3 15 9 21 9"></polyline>
+          <polyline points="9 21 9 15 3 15"></polyline>
+          <polyline points="15 21 15 15 21 15"></polyline>
+        </svg>
+      </button>
+    </div>
   </header>
   <div id="ticker-bar" class="ticker-bar">
     <div id="ticker-track" class="ticker-track"></div>
@@ -18,7 +409,41 @@
   <main>
     {% block content %}{% endblock %}
   </main>
+  {% if metternich_enabled() %}{% include 'metternich.html' %}{% endif %}
   {% block scripts %}{% endblock %}
+  {# A non-US country's polling pages carry that country's own ticker (its
+     election/political news and local time(s)), never the US one. #}
+  {% set poll_ticker_key = {'BRA': 'brazil', 'FRA': 'france', 'ITA': 'italy', 'POL': 'poland', 'EST': 'estonia', 'FIN': 'finland', 'MEX': 'mexico', 'SVK': 'slovakia', 'SLV': 'elsalvador', 'BGR': 'bulgaria', 'ISR': 'israel', 'NZL': 'nz', 'ESP': 'spain', 'SRB': 'serbia', 'AUS': 'australia'}.get(poll_country) if poll_country else none %}
+  {% if poll_ticker_key %}
+  <script nonce="{{ csp_nonce(request) }}">window.tickerScope = "country"; window.tickerCountry = {{ poll_ticker_key | tojson }};</script>
+  {% endif %}
+  <script nonce="{{ csp_nonce(request) }}">
+    (function () {
+      var dropdown = document.getElementById("settings-dropdown");
+      var button = document.getElementById("settings-btn");
+      if (!dropdown || !button) return;
+      function setOpen(open) {
+        dropdown.classList.toggle("open", open);
+        button.setAttribute("aria-expanded", open ? "true" : "false");
+      }
+      button.addEventListener("click", function (e) { e.stopPropagation(); setOpen(!dropdown.classList.contains("open")); });
+      document.addEventListener("click", function (e) { if (!dropdown.contains(e.target)) setOpen(false); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
+    })();
+  </script>
+  <script nonce="{{ csp_nonce(request) }}">window.LEGISLATIVE_MANIFEST = {{ legislative_manifest() | tojson }};</script>
+  <script nonce="{{ csp_nonce(request) }}">window.PRESIDENTIAL_MANIFEST = {{ presidential_manifest() | tojson }};</script>
+  <script nonce="{{ csp_nonce(request) }}">window.COMBINED_MANIFEST = {{ combined_manifest() | tojson }};</script>
+  <script src="/static/js/portrait_fallback.js?v={{ static_version('js/portrait_fallback.js') }}"></script>
   <script src="/static/js/ticker.js?v={{ static_version('js/ticker.js') }}" defer></script>
+  <script src="/static/js/remote_sanitize.js?v={{ static_version('js/remote_sanitize.js') }}"></script>
+  <script src="/static/js/calendar.js?v={{ static_version('js/calendar.js') }}"></script>
+  <script src="/static/js/ui_motion.js?v={{ static_version('js/ui_motion.js') }}"></script>
+  <script src="/static/vendor/qrcode-generator.js?v={{ static_version('vendor/qrcode-generator.js') }}"></script>
+  <script nonce="{{ csp_nonce(request) }}">window.REMOTE_RELAY_PORT = {{ remote_relay_port(request) | tojson }}; window.REMOTE_STRONG_ROOM_CODES = {{ remote_strong_codes(request) | tojson }};</script>
+  <script src="/static/js/remote_sync.js?v={{ static_version('js/remote_sync.js') }}"></script>
+  <script src="/static/js/declutter.js?v={{ static_version('js/declutter.js') }}"></script>
+  <script src="/static/js/polling_refresh.js?v={{ static_version('js/polling_refresh.js') }}" defer></script>
+  {% if metternich_enabled() %}<script src="/static/js/metternich.js?v={{ static_version('js/metternich.js') }}" defer></script>{% endif %}
 </body>
 </html>

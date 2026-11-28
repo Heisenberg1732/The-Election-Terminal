@@ -1,0 +1,1940 @@
+<!-- title: 2026 South Dakota Senate election -->
+{{Short description|none}}
+{{Distinguish|2026 United States Senate election in South Dakota}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 South Dakota Senate election
+| country = South Dakota
+| ongoing = yes
+| type = legislative
+| previous_election = 2024 South Dakota Senate election
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election
+| next_year = 2028
+| seats_for_election = All 35 seats in the [[South Dakota Senate]]
+| majority_seats = 18
+| election_date = November 3, 2026
+
+| image1 =
+| leader1 = [[Chris Karr]]
+| party1 = South Dakota Republican Party
+| leaders_seat1 = [[South Dakota's 11th legislative district|11th]]–[[Sioux Falls, South Dakota|Sioux Falls]]
+| last_election1 = 78.65%, 32 seats
+| seats_before1 = 32
+| seats_needed1 = {{steady}}
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 =
+
+| image2 = 
+| leader2 = [[Liz Larson]] 
+| party2 = South Dakota Democratic Party
+| leaders_seat2 = [[South Dakota's 10th legislative district|10th]]–[[Sioux Falls, South Dakota|Sioux Falls]]
+| last_election2 = 19.94%, 3 seats
+| seats_before2 = 3
+| seats_needed2 = {{up}} 15
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 =
+
+| map_image = 2026_South_Dakota_Senate_retirements_map.svg
+| map_size = 450px
+| map_caption = '''Status of the incumbents:'''<br />{{legend0|#CA0120|Republican incumbent retiring or term-limited}}<br />{{legend0|#0671B0|Democratic incumbent retiring or term-limited}}<br />{{legend0|#F48882|Republican incumbent}} {{legend0|#92C5DE|Democratic incumbent}}
+
+| title             = Senate President Pro Tempore
+| before_election   = [[Chris Karr]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+{{Elections in South Dakota sidebar}}
+The '''2026 South Dakota Senate election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect members of the [[South Dakota Senate]] in all 35 of the [[U.S. state]] of [[South Dakota]]'s legislative districts to serve a two-year term.<ref>{{Cite web |title=South Dakota State Senate elections, 2026 |url=https://ballotpedia.org/South_Dakota_State_Senate_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref>
+
+==Retirements==
+Senators serving continuously since the 2018 general election are ineligible to serve another consecutive term.
+===Democratic===
+#[[South Dakota's 15th legislative district|District 15]]: [[Jamie Smith (politician)|Jamie Smith]] is running for [[2026 Sioux Falls mayoral election|mayor of Sioux Falls]].
+#[[South Dakota's 27th legislative district|District 27]]: [[Red Dawn Foster]] is term-limited.<ref name="LToO">{{cite web |title=Legislative Terms of Office |url=https://mylrc.sdlegislature.gov/api/Documents/72128.pdf |website=SD Legislature |access-date=31 March 2026}}</ref>
+
+===Republican===
+#[[South Dakota's 2nd legislative district|District 2]]: [[Steve Kolbeck]] is retiring.
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|}
+
+==Overview==
+{| class="wikitable"
+! colspan="13" | 2026 South Dakota Senate election results and statistics
+|- align="center"
+! colspan="2" rowspan="2" |Party
+! colspan="2" | Candidates
+! colspan="2" rowspan="2" | Seats won
+! colspan="3" | Aggregate votes
+! colspan="2" | 2024 general
+! colspan="2" | Change
+|-
+! Prim.
+! Gen.
+! No.
+! colspan="2" | Percent
+! Seats won
+! Vote %
+! Seats
+! Vote %
+|-
+! style="background-color:{{party color|Republican Party (US)}}" |
+| style="width: 130px" |[[South Dakota  Republican Party|Republican]]
+| align="right" | 59
+| align="right" | 34
+| align="center" rowspan=3 | {{abbr|TBD|To be determined}}
+| {{percentage bar|0||c={{party color|Republican Party (United States)}}|border-color=#c0c0c0|background-color=#f0f0f0}}
+| align="center" rowspan=3 colspan=2 | {{abbr|TBD|To be determined}}
+| {{percentage bar|0||c={{party color|Republican Party (United States)}}|border-color=#c0c0c0|background-color=#f0f0f0}}
+
+| align="right" | 32
+| align="right" | 78.65%
+| align="center" rowspan=3 colspan=2 | {{abbr|TBD|To be determined}}
+
+|-
+! style="background-color:{{party color|Democratic Party (US)}}" |
+| style="width: 130px" |[[South Dakota  Democratic Party|Democratic]]
+| align="right" | 11
+| align="right" | 10
+| {{percentage bar|0||c={{party color|Democratic Party (United States)}}|border-color=#c0c0c0|background-color=#f0f0f0}}
+| {{percentage bar|0||c={{party color|Democratic Party (United States)}}|border-color=#c0c0c0|background-color=#f0f0f0}}
+
+| align="right" | 3
+| align="right" | 19.94%
+
+|-
+! style="background-color:{{party color|Independent}}" |
+|[[Independent politician|Independents]]
+| align="right" | 
+| align="right" | 3
+| {{percentage bar|0||c={{party color|Independent (US)}}|border-color=#c0c0c0|background-color=#f0f0f0}}
+| {{percentage bar|0||c={{party color|Independent (US)}}|border-color=#c0c0c0|background-color=#f0f0f0}}
+
+| align="right" | 0
+| align="right" | 1.41%
+
+|-
+! colspan="2" | Totals
+! 70
+! align="center" | 47
+! colspan=2 | 35
+! align="center" | {{abbr|TBD|To be determined}}
+! colspan=2 | 100%
+!35
+!—
+!—
+!—
+|-
+| colspan=6 | [[Voter turnout|Turnout]]
+| align="center" rowspan=2 colspan=2 | {{abbr|TBD|To be determined}}
+| {{percentage bar|0||c=#cccccc|border-color=#c0c0c0|background-color=#f0f0f0}}
+| align="center"| —
+| align="right" | 69.93%
+| align="center" colspan=2 | {{abbr|TBD|To be determined}}
+|-
+| colspan=6 | [[Voter registration|Registered voters]]
+|}
+
+==Detailed results==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 1|District 1]] • [[#District 2|District 2]] • [[#District 3|District 3]] • [[#District 4|District 4]] • [[#District 5|District 5]] • [[#District 6|District 6]] • [[#District 7|District 7]] • [[#District 8|District 8]] • [[#District 9|District 9]] • [[#District 10|District 10]] • [[#District 11|District 11]] • [[#District 12|District 12]] • [[#District 13|District 13]] • [[#District 14|District 14]] • [[#District 15|District 15]] • [[#District 16|District 16]] • [[#District 17|District 17]] • [[#District 18|District 18]] • [[#District 19|District 19]] • [[#District 20|District 20]] • [[#District 21|District 21]] • [[#District 22|District 22]] • [[#District 23|District 23]] • [[#District 24|District 24]] • [[#District 25|District 25]] • [[#District 26|District 26]] • [[#District 27|District 27]] • [[#District 28|District 28]] • [[#District 29|District 29]] • [[#District 30|District 30]] • [[#District 31|District 31]] • [[#District 32|District 32]] • [[#District 33|District 33]] • [[#District 34|District 34]] • [[#District 35|District 35]]__NOTOC__
+|}
+
+===District 1===
+{{See also|South Dakota's 1st legislative district}}
+{{Infobox election
+| election_name = District 1 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 1
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 1
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Michael Rohl (politician)|Michael Rohl]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Michael Rohl (politician)|Michael Rohl]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 1 is Republican [[Michael Rohl (politician)|Michael Rohl]], first elected in 2020. At the 2024 general election, he was re-elected unopposed. He is running for re-election. Should he win another term, he will be ineligible to run in 2028.<ref name="LToO"/>
+
+====Republican primary====
+=====Nominee=====
+*[[Michael Rohl (politician)|Michael Rohl]], incumbent senator<ref name="CandidateList">{{cite web |title=2026 Primary Election Candidate List |url=https://vip.sdsos.gov/candidatelist.aspx?eid=773 |website=SD SOS |access-date=31 March 2026}}</ref>
+
+===District 2===
+{{See also|South Dakota's 2nd legislative district}}
+{{Infobox election
+| election_name = District 2 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 2
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 2
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[John Sjaarda]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Steve Kolbeck]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 2 is Republican [[Steve Kolbeck]], first elected in 2022. At the 2024 general election, he was re-elected unopposed. He is retiring.
+
+====Republican primary====
+=====Nominee=====
+*[[John Sjaarda]], state representative from this district (2023–present)<ref name="CandidateList"/>
+
+=====Eliminated in primary=====
+*[[David Kull]], state representative from this district (2023–present)<ref name="CandidateList"/>
+
+=====Withdrawn=====
+*Manuel Luschas ''(running for state representative)''<ref name="CandidateList"/>
+
+=====Declined=====
+*[[Steve Kolbeck]], incumbent senator ''(running for Republican precinct committeman in Minnehaha County)''<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 2 election, Republican primary<ref name="SOSPrimUnoff">{{cite web |title=Unofficial Results Primary Election June 2, 2026 |url=https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST |website=South Dakota Secretary of State |access-date=3 June 2026}}</ref><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[John Sjaarda]]
+ |votes      = 2,309
+ |percentage = 62.07%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[David Kull]]
+ |votes      = 1,411
+ |percentage = 37.93%
+}}
+{{Election box total no change
+| votes      = 3,720
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 3===
+{{See also|South Dakota's 3rd legislative district}}
+{{Infobox election
+| election_name = District 3 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 3
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 3
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Katherine Washnok]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Carl E. Perry]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 3 is Republican [[Carl E. Perry]], first elected in 2024 unopposed at the general election. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*Katherine Washnok, candidate for this district in 2024<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*[[Carl E. Perry]], incumbent senator<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 3 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = Katherine Washnok
+ |votes      = 2,508
+ |percentage = 63.48%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Carl E. Perry]] (incumbent)
+ |votes      = 1,443
+ |percentage = 36.52%
+}}
+{{Election box total no change
+| votes      = 3,951
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 4===
+{{See also|South Dakota's 4th legislative district}}
+{{Infobox election
+| election_name = District 4 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 4
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 4
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = 
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Stephanie Sauder]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 4 is Republican [[Stephanie Sauder]], first elected in 2024 unopposed at the general election. She is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Stephanie Sauder]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*[[Tim Begalka]], former senator from this district (2011–2015)<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 4 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Stephanie Sauder]] (incumbent) 
+ |votes      = 2,804
+ |percentage = 50.95%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Tim Begalka]]
+ |votes      = 2,699
+ |percentage = 49.05%
+}}
+{{Election box total no change
+| votes      = 5,503
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 5===
+{{See also|South Dakota's 5th legislative district}}
+{{Infobox election
+| election_name = District 5 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 5
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 5
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Glen Vilhauer]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Glen Vilhauer]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 5 is Republican [[Glen Vilhauer]], first elected in 2024 with 71.1 percent of the vote at the general election. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Glen Vilhauer]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*[[Josephine Garcia]], state representative from this district (2025–present)<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 5 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Glen Vilhauer]] (incumbent)
+ |votes      = 1,852
+ |percentage = 59.07%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Josephine Garcia]]
+ |votes      = 1,283
+ |percentage = 40.93%
+}}
+{{Election box total no change
+| votes      = 3,135
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 6===
+{{See also|South Dakota's 6th legislative district}}
+{{Infobox election
+| election_name = District 6 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 6
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 6
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Ernie Otten]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Ernie Otten]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 6 is Republican [[Ernie Otten]], first elected in 2024 unopposed at the general election, though he has previously served four terms, from 2013 to 2021. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Ernie Otten]], incumbent senator<ref name="CandidateList"/>
+
+===District 7===
+{{See also|South Dakota's 7th legislative district}}
+{{Infobox election
+| election_name = District 7 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 7
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 7
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Tim Reed]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Tim Reed]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 7 is Republican [[Tim Reed]], first elected in 2022. At the 2024 general election, he was re-elected unopposed. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Tim Reed]], incumbent senator<ref name="CandidateList"/>
+
+===District 8===
+{{See also|South Dakota's 8th legislative district}}
+{{Infobox election
+| election_name = District 8 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 8
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 8
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Casey Crabtree]]
+| popular_vote1 = 
+| percentage1 =
+
+| party2 = Independent (US)
+| nominee2 = Clint Hoyer
+| popular_vote2 = 
+| percentage2 =
+
+| title             = Senator
+| before_election   = [[Casey Crabtree]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 8 is Republican [[Casey Crabtree]], first appointed in 2020. At the 2024 general election, he was re-elected unopposed. He is running for re-election. Should he win another term, he will be ineligible to run in 2028.<ref name="LToO"/>
+
+====Republican primary====
+=====Nominee=====
+*[[Casey Crabtree]], incumbent senator<ref name="CandidateList"/>
+=====Disqualified=====
+*Patricia Shiery<ref name="CandidateList"/>
+=====Withdrawn=====
+*Todd Wilkinson ''(running for state representative)''<ref name="CandidateList"/>
+
+====Independent candidates====
+=====Declared=====
+*Clint Hoyer<ref>{{cite web |title=2026 General Election Candidate List |url=https://vip.sdsos.gov/candidatelist.aspx?eid=774 |website=SD SOS |access-date=3 June 2026}}</ref>
+
+===District 9===
+{{See also|South Dakota's 9th legislative district}}
+{{Infobox election
+| election_name = District 9 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 9
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 9
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Joy Hohn]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Joy Hohn]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 9 is Republican [[Joy Hohn]], first elected in 2024 unopposed at the general election. She is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Joy Hohn]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*Daryl Christensen, candidate for state representative from this district in 2024<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 9 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Joy Hohn]] (incumbent)
+ |votes      = 1,626
+ |percentage = 58.49%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = Daryl Christensen
+ |votes      = 1,154
+ |percentage = 41.51%
+}}
+{{Election box total no change
+| votes      = 2,780
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 10===
+{{See also|South Dakota's 10th legislative district}}
+{{Infobox election
+| election_name = District 10 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 10
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 10
+| next_year = 2028
+
+| party1 = South Dakota Democratic Party
+| nominee1 = [[Liz Larson]]
+| popular_vote1 =
+| percentage1 =
+
+| party2 = South Dakota Republican Party
+| nominee2 = Michael Dupic
+| popular_vote2 =
+| percentage2 =
+
+| title             = Senator
+| before_election   = [[Liz Larson]]
+| before_party      = South Dakota Democratic Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 10 is Democrat [[Liz Larson]], first elected in 2022. At the 2024 general election, she was re-elected unopposed. She is running for re-election.
+
+====Democratic primary====
+=====Nominee=====
+*[[Liz Larson]], incumbent senator<ref name="CandidateList"/>
+
+====Republican primary====
+=====Nominee=====
+*Michael Dupic ''(initial candidacy successfully challenged, but successfully petitioned again)''<ref name="CandidateList"/>
+
+===District 11===
+{{See also|South Dakota's 11th legislative district}}
+{{Infobox election
+| election_name = District 11 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 11
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 11
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Chris Karr]]
+| popular_vote1 =
+| percentage1 =
+
+| party2 = South Dakota Democratic Party
+| nominee2 = Aaron Matson
+| popular_vote2 =
+| percentage2 =
+
+| title             = Senator
+| before_election   = [[Chris Karr]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 11 is Republican [[Chris Karr]], first elected in 2024 with 58.9 percent of the vote at the general election. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Chris Karr]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*Graham Oey, attorney<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 11 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Chris Karr]] (incumbent) 
+ |votes      = 1,587
+ |percentage = 60.92%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = Graham Oey
+ |votes      = 1,018
+ |percentage = 39.08%
+}}
+{{Election box total no change
+| votes      = 2,605
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+====Democratic primary====
+=====Nominee=====
+*Aaron Matson, nominee for state representative from this district in 2024 and nominee for Treasurer in [[2018 South Dakota elections#State Treasurer|2018]]<ref name="CandidateList"/>
+
+===District 12===
+{{See also|South Dakota's 12th legislative district}}
+{{Infobox election
+| election_name = District 12 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 12
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 12
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = Kari Shanard-Koenders
+| popular_vote1 =
+| percentage1 =
+
+| party2 = South Dakota Democratic Party
+| nominee2 = Joe Zweifel
+| popular_vote2 =
+| percentage2 =
+
+| title             = Senator
+| before_election   = [[Arch Beal]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 12 is Republican [[Arch Beal]], first elected in 2022. He was re-elected in 2024 with 55.7 percent of the vote at the general election. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*Kari Shanard-Koenders, executive director of the state Board of Pharmacy<ref name="CandidateList"/>
+=====Withdrawn=====
+*[[Arch Beal]], incumbent senator<ref name="CandidateList"/>
+
+====Democratic primary====
+=====Nominee=====
+*Joe Zweifel, deputy executive director of the [[South Dakota Democratic Party]]<ref>{{cite news|last=Huber|first=Mackenzie|date=April 17, 2026|title=Democrats fail to field candidates for a majority of South Dakota legislative seats|newspaper=[[South Dakota Searchlight]]|url=https://southdakotasearchlight.com/2026/04/17/democrats-fail-to-field-candidates-for-a-majority-of-south-dakota-legislative-seats/|access-date=June 17, 2026}}</ref>
+
+===District 13===
+{{See also|South Dakota's 13th legislative district}}
+{{Infobox election
+| election_name = District 13 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 13
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 13
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Sue Peterson]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Sue Peterson]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 13 is Republican [[Sue Peterson]], first elected in 2024 with 58.5 percent of the vote at the general election. She is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Sue Peterson]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*Dan Kippley<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 13 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Sue Peterson]] (incumbent)
+ |votes      = 2,405
+ |percentage = 58.01%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = Dan Kippley
+ |votes      = 1,741
+ |percentage = 41.99%
+}}
+{{Election box total no change
+| votes      = 4,146
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 14===
+{{See also|South Dakota's 14th legislative district}}
+{{Infobox election
+| election_name = District 14 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 14
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 14
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Larry Zikmund]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Larry Zikmund]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 14 is Republican [[Larry Zikmund]], first elected in 2020. He was re-elected in 2024 with 54.6 percent of the vote at the general election. He is running for re-election. Should he win another term, he will be ineligible to run in 2028.<ref name="LToO"/>
+
+====Republican primary====
+=====Nominee=====
+*[[Larry Zikmund]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*[[R. Shawn Tornow]], former state representative from this district (2011–2013)<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 14 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Larry Zikmund]] (incumbent) 
+ |votes      = 2,449
+ |percentage = 71.92%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[R. Shawn Tornow]]
+ |votes      = 956
+ |percentage = 28.08%
+}}
+{{Election box total no change
+| votes      = 3,405
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 15===
+{{See also|South Dakota's 15th legislative district}}
+{{Infobox election
+| election_name = District 15 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 15
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 15
+| next_year = 2028
+
+| party1 = South Dakota Democratic Party
+| nominee1 = [[Erik Muckey]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Jamie Smith (politician)|Jamie Smith]]
+| before_party      = South Dakota Democratic Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 15 is Democrat [[Jamie Smith (politician)|Jamie Smith]], first elected in 2024 with 52.4 percent of the vote at the general election. He is retiring.
+
+====Democratic primary====
+=====Nominee=====
+*[[Erik Muckey]], state representative from this district (2025–present)<ref name="CandidateList"/>
+=====Declined=====
+*[[Jamie Smith (politician)|Jamie Smith]], incumbent senator ''([[2026 Sioux Falls mayoral election|running for mayor of Sioux Falls]])''<ref name="CandidateList"/>
+
+===District 16===
+{{See also|South Dakota's 16th legislative district}}
+{{Infobox election
+| election_name = District 16 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 16
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 16
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Kevin D. Jensen]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Kevin D. Jensen]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 16 is Republican [[Kevin D. Jensen]], first elected in 2024 unopposed at the general election. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Kevin D. Jensen]], incumbent senator<ref name="CandidateList"/>
+
+===District 17===
+{{See also|South Dakota's 17th legislative district}}
+{{Infobox election
+| election_name = District 17 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 17
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 17
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Sydney Davis (South Dakota politician)|Sydney Davis]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Sydney Davis (South Dakota politician)|Sydney Davis]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 17 is Republican [[Sydney Davis (South Dakota politician)|Sydney Davis]], first elected in 2022. She was re-elected in 2024 unopposed at the general election. She is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Sydney Davis (South Dakota politician)|Sydney Davis]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*Jeffrey Church<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 17 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Sydney Davis (South Dakota politician)|Sydney Davis]] (incumbent)
+ |votes      = 1,944
+ |percentage = 76.54%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = Jeffrey D. Church
+ |votes      = 596
+ |percentage = 23.46%
+}}
+{{Election box total no change
+| votes      = 2,540
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 18===
+{{See also|South Dakota's 18th legislative district}}
+{{Infobox election
+| election_name = District 18 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 18
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 18
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Lauren Nelson (politician)|Lauren Nelson]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Lauren Nelson (politician)|Lauren Nelson]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 18 is Republican [[Lauren Nelson (politician)|Lauren Nelson]], first elected in 2024 with 57.2 percent of the vote at the general election. She is running for re-election, facing a primary bid from former senator [[Jean Hunhoff]], whom she narrowly beat in the 2024 Republican primary with 52.0 percent of the vote.
+
+====Republican primary====
+=====Nominee=====
+*[[Lauren Nelson (politician)|Lauren Nelson]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*[[Jean Hunhoff]], former senator from this district (2021–2025)<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 18 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Lauren Nelson (politician)|Lauren Nelson]] (incumbent)
+ |votes      = 1,885
+ |percentage = 53.44%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Jean Hunhoff]]
+ |votes      = 1,642
+ |percentage = 46.56%
+}}
+{{Election box total no change
+| votes      = 3,527
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+====Democratic primary====
+=====Nominee=====
+*Kay Swihart<ref name="CandidateList"/>
+
+===District 19===
+{{See also|South Dakota's 19th legislative district}}
+{{Infobox election
+| election_name = District 19 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 19
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 19
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Kyle Schoenfish]]
+| popular_vote1 =
+| percentage1 =
+
+| party2 = South Dakota Democratic Party
+| nominee2 = Russell Graeff
+| popular_vote2 =
+| percentage2 =
+
+| title             = Senator
+| before_election   = [[Kyle Schoenfish]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 19 is Republican [[Kyle Schoenfish]], first elected in 2020. He was re-elected in 2024 with 77.2 percent of the vote at the general election. He is running for re-election. Should he win another term, he will be ineligible to run in 2028.<ref name="LToO"/>
+
+====Republican primary====
+=====Nominee=====
+*[[Kyle Schoenfish]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*Donna Olson<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 19 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Kyle Schoenfish]] (incumbent) 
+ |votes      = 2,985
+ |percentage = 65.81%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = Donna Olson
+ |votes      = 1,551
+ |percentage = 34.19%
+}}
+{{Election box total no change
+| votes      = 4,536
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+====Democratic primary====
+=====Nominee=====
+*Russell Graeff, nominee for this district in 2022 and 2016<ref name="CandidateList"/>
+
+===District 20===
+{{See also|South Dakota's 20th legislative district}}
+{{Infobox election
+| election_name = District 20 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 20
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 20
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Paul Miskimins]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Paul Miskimins]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 20 is Republican [[Paul Miskimins]], first elected in 2024 unopposed at the general election. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Paul Miskimins]], incumbent senator<ref name="CandidateList"/>
+
+===District 21===
+{{See also|South Dakota's 21st legislative district}}
+{{Infobox election
+| election_name = District 21 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 21
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 21
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Mykala Voita]]
+| popular_vote1 =
+| percentage1 =
+
+| party2 = South Dakota Democratic Party
+| nominee2 = Dan Andersson
+| popular_vote2 =
+| percentage2 =
+
+| title             = Senator
+| before_election   = [[Mykala Voita]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 21 is Republican [[Mykala Voita]], first elected in 2024 with 77.1 percent of the vote at the general election. She is running for re-election, facing a primary bid from former senator [[Erin Tobin]], whom she narrowly beat in the 2024 Republican primary with 50.7 percent of the vote.
+
+====Republican primary====
+=====Nominee=====
+*[[Mykala Voita]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*[[Erin Tobin]], former senator from this district (2021–2025)<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 21 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Mykala Voita]] (incumbent) 
+ |votes      = 3,273
+ |percentage = 59.04%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Erin Tobin]]
+ |votes      = 2,271
+ |percentage = 40.96%
+}}
+{{Election box total no change
+| votes      = 5,544
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+====Democratic primary====
+=====Nominee=====
+*Dan Andersson, nominee for this district in 2022 and 2016<ref name="CandidateList"/>
+
+===District 22===
+{{See also|South Dakota's 22nd legislative district}}
+{{Infobox election
+| election_name = District 22 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 22
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 22
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Brandon Wipf]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Brandon Wipf]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 22 is Republican [[Brandon Wipf]], first appointed in 2025. He replaced Republican [[David Wheeler (South Dakota politician)|David Wheeler]], who was re-elected in 2024 with 73.2 percent of the vote at the general election. Wipf is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Brandon Wipf]], incumbent senator<ref name="CandidateList"/>
+
+===District 23===
+{{See also|South Dakota's 23rd legislative district}}
+{{Infobox election
+| election_name = District 23 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 23
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 23
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Mark Lapka]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Mark Lapka]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 23 is Republican [[Mark Lapka]], first elected in 2024 unopposed at the general election. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Mark Lapka]], incumbent senator<ref name="CandidateList"/>
+
+===District 24===
+{{See also|South Dakota's 24th legislative district}}
+{{Infobox election
+| election_name = District 24 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 24
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 24
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Jim Mehlhaff]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Jim Mehlhaff]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 24 is Republican [[Jim Mehlhaff]], first elected in 2022. He was re-elected in 2024 unopposed at the general election. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Jim Mehlhaff]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*Brian Murphy<ref name="CandidateList"/>
+*Mark Nelson<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 24 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Jim Mehlhaff]] (incumbent)
+ |votes      = 3,391
+ |percentage = 55.39%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = Brian Joseph Murphy
+ |votes      = 1,773
+ |percentage = 28.96%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = Mark James Nelson
+ |votes      = 958
+ |percentage = 15.65%
+}}
+{{Election box total no change
+| votes      = 6,122
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 25===
+{{See also|South Dakota's 25th legislative district}}
+{{Infobox election
+| election_name = District 25 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 25
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 25
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Tom Pischke]]
+| popular_vote1 = 
+| percentage1 =
+
+| party2 = Independent (US)
+| nominee2 = [[Bryan Breitling]]
+| popular_vote2 = 
+| percentage2 =
+
+| title             = Senator
+| before_election   = [[Tom Pischke]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 25 is Republican [[Tom Pischke]], first elected in 2022. He was re-elected in 2024 with 72.7 of the vote at the general election. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Tom Pischke]], incumbent senator<ref name="CandidateList"/>
+
+====Independent candidates====
+=====Declared=====
+*[[Bryan Breitling]], former senator from the 23rd district (2021–2025)<ref name="CandidateList"/>
+
+===District 26===
+{{See also|South Dakota's 26th legislative district}}
+{{Infobox election
+| election_name = District 26 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 26
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 26
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Rebecca Reimer]]
+| popular_vote1 =
+| percentage1 =
+
+| party2 = South Dakota Democratic Party
+| nominee2 = [[Shawn Bordeaux]]
+| popular_vote2 = 
+| percentage2 =
+
+| title             = Senator
+| before_election   = [[Tamara Grove]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 26 is Republican [[Tamara Grove]], first elected in 2024 with 57.3 of the vote at the general election. She is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Rebecca Reimer]], state representative from District 26B (2018–present)<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*[[Tamara Grove]], incumbent senator<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 26 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Rebecca Reimer]]
+ |votes      = 1,210
+ |percentage = 53.26%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Tamara Grove]] (incumbent)
+ |votes      = 1,062
+ |percentage = 46.74%
+}}
+{{Election box total no change
+| votes      = 2,272
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+====Democratic primary====
+=====Nominee=====
+*[[Shawn Bordeaux]], former senator from this district (2023–2025)<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*Luke Lunderman, candidate for state representative from District 26A in 2018<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 26 election, Democratic primary<ref name="SOSPrimUnoff">{{cite web |title=Unofficial Results Primary Election June 2, 2026 |url=https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST |website=South Dakota Secretary of State |access-date=3 June 2026}}</ref><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Democratic Party
+ |candidate  = [[Shawn Bordeaux]]
+ |votes      = 762
+ |percentage = 60.28%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Democratic Party
+ |candidate  = Troy Luke Lunderman
+ |votes      = 502
+ |percentage = 39.72%
+}}
+{{Election box total no change
+| votes      = 1,264
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 27===
+{{See also|South Dakota's 27th legislative district}}
+{{Infobox election
+| election_name = District 27 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 27
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 27
+| next_year = 2028
+
+| party1 = South Dakota Democratic Party
+| nominee1 = [[Celestine Stadnick]]
+| popular_vote1 =
+| percentage1 =
+
+| party2 = South Dakota Republican Party
+| nominee2 = [[Anthony Kathol]]
+| popular_vote2 = 
+| percentage2 =
+
+| title             = Senator
+| before_election   = [[Red Dawn Foster]]
+| before_party      = South Dakota Democratic Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 27 is Democrat [[Red Dawn Foster]], first elected in 2018. She was re-elected in 2024 with 52.0 of the vote at the general election. She ineligible for a fifth consecutive term.<ref name="LToO"/>
+
+====Democratic primary====
+=====Nominee=====
+*Celestine Stadnick, principal of [[Little Wound School]]<ref name="CandidateList"/>
+=====Term-limited=====
+*[[Red Dawn Foster]], incumbent senator<ref name="LToO"/>
+
+====Republican primary====
+=====Nominee=====
+*Anthony Kathol, nominee for this district in 2024<ref name="CandidateList"/>
+
+====Independent candidates====
+=====Nominee=====
+*[[Peri Pourier]], state representative from this district (2019–present)
+
+===District 28===
+{{See also|South Dakota's 28th legislative district}}
+{{Infobox election
+| election_name = District 28 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 28
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 28
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[J. Sam Marty]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[J. Sam Marty]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 28 is Republican [[J. Sam Marty]], first elected in 2024 with 64.1 of the vote at the general election. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[J. Sam Marty]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*[[Ryan Maher]], former senator from this district (2007–2015, 2017–2025)<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 28 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[J. Sam Marty]] (incumbent)
+ |votes      = 2,095
+ |percentage = 51.79%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Ryan Maher]]
+ |votes      = 1,950
+ |percentage = 48.21%
+}}
+{{Election box total no change
+| votes      = 4,045
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 29===
+{{See also|South Dakota's 29th legislative district}}
+{{Infobox election
+| election_name = District 29 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 29
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 29
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[William J. Meirose]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[J. Sam Marty]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 29 is Republican [[John Carley]], first elected in 2024 unopposed at the general election. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*William J. Meirose, [[U.S. Army]] veteran and pastor<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*[[John Carley]], incumbent senator<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 29 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = William J. Meirose
+ |votes      = 2,280
+ |percentage = 51.46%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[John Carley]] (incumbent)
+ |votes      = 2,151
+ |percentage = 48.54%
+}}
+{{Election box total no change
+| votes      = 4,431
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 30===
+{{See also|South Dakota's 30th legislative district}}
+{{Infobox election
+| election_name = District 30 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 30
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 30
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Amber Hulse]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Amber Hulse]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 30 is Republican [[Amber Hulse]], first elected in with 74.4 of the vote at the general election. She is running for re-election, facing a primary bid from former senator [[Julie Frye-Mueller]], whom she narrowly beat in the 2024 Republican primary with 45.9 percent of the vote.
+
+====Republican primary====
+=====Nominee=====
+*[[Amber Hulse]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*[[Julie Frye-Mueller]], former senator from this district (2021–2023, 2023–2025)<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 30 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Amber Hulse]]
+ |votes      = 4,139
+ |percentage = 66.51%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Julie Frye-Mueller]]
+ |votes      = 2,084
+ |percentage = 33.49%
+}}
+{{Election box total no change
+| votes      = 6,223
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 31===
+{{See also|South Dakota's 31st legislative district}}
+{{Infobox election
+| election_name = District 31 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 31
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 31
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Randy Deibert]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Randy Deibert]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 31 is Republican [[Randy Deibert]], first elected in 2022. He was re-elected in 2024 unopposed at the general election. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Randy Deibert]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*[[John Teupel]], former state representative from this district<ref>{{cite web |title=John E. Teupel |url=https://sdlegislature.gov/Historical/Legislator/Profile/3705 |website=SD Legislature |access-date=31 March 2026}}</ref><ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 31 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Randy Deibert]] (incumbent) 
+ |votes      = 2,692
+ |percentage = 56.45%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[John Teupel]]
+ |votes      = 2,077
+ |percentage = 43.55%
+}}
+{{Election box total no change
+| votes      = 4,769
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+===District 32===
+{{See also|South Dakota's 32nd legislative district}}
+{{Infobox election
+| election_name = District 32 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 32
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 32
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Helene Duhamel]]
+| popular_vote1 =
+| percentage1 =
+
+| party2 = South Dakota Democratic Party
+| nominee2 = Jeff Shelton
+| popular_vote2 = 
+| percentage2 =
+
+| title             = Senator
+| before_election   = [[Helene Duhamel]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 32 is Republican [[Helene Duhamel]], first appointed in 2019. She was re-elected in 2024 with 60.0 percent of the vote at the general election. She is running for re-election. Should she win another term, she will be ineligible to run in 2028.<ref name="LToO"/>
+
+====Republican primary====
+=====Nominee=====
+*[[Helene Duhamel]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*Karen McNeal, independent candidate for this district in 2024<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 32 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Helene Duhamel]] (incumbent) 
+ |votes      = 1,316
+ |percentage = 63.42%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = Karen McNeal
+ |votes      = 759
+ |percentage = 36.58%
+}}
+{{Election box total no change
+| votes      = 2,075
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+====Democratic primary====
+=====Nominee=====
+*Jeff Shelton, archaeologist<ref name="CandidateList"/>
+
+===District 33===
+{{See also|South Dakota's 33rd legislative district}}
+{{Infobox election
+| election_name = District 33 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 33
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 33
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[David Johnson (South Dakota politician)|David Johnson]]
+| popular_vote1 =
+| percentage1 =
+
+| party2 = South Dakota Democratic Party
+| nominee2 = Christopher Baumgartner
+| popular_vote2 = 
+| percentage2 =
+
+| title             = Senator
+| before_election   = [[Curt Voight]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 33 is Republican [[Curt Voight]], first elected in 2024 unopposed at the general election. He is running for re-election, facing a primary bid from former senator [[David Johnson (South Dakota politician)|David Johnson]], whom he beat in the 2024 Republican primary with 55.8 percent of the vote.
+
+====Republican primary====
+=====Nominee=====
+*[[David Johnson (South Dakota politician)|David Johnson]], former senator from this district (2021–2025)<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*[[Curt Voight]], incumbent senator<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 33 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[David Johnson (South Dakota politician)|David Johnson]]
+ |votes      = 2,409
+ |percentage = 51.82%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Curt Voight]] (incumbent) 
+ |votes      = 2,240
+ |percentage = 48.18%
+}}
+{{Election box total no change
+| votes      = 4,649
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+====Democratic primary====
+=====Nominee=====
+*Christopher Baumgartner<ref name="CandidateList"/>
+
+===District 34===
+{{See also|South Dakota's 34th legislative district}}
+{{Infobox election
+| election_name = District 34 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 34
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 34
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Taffy Howard]]
+| popular_vote1 =
+| percentage1 =
+
+| party2 = South Dakota Democratic Party
+| nominee2 = Michael Calabrese
+| popular_vote2 = 
+| percentage2 =
+
+| title             = Senator
+| before_election   = [[Taffy Howard]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 34 is Republican [[Taffy Howard]], first elected in 2024 with 60.2 percent of the vote at the general election. She is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Taffy Howard]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*Jason E. Green, candidate for this district in 2024<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 34 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Taffy Howard]] (incumbent) 
+ |votes      = 2,334
+ |percentage = 57.01%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = Jason E. Green
+ |votes      = 1,760
+ |percentage = 42.99%
+}}
+{{Election box total no change
+| votes      = 4,094
+| percentage = 100.00%
+}}
+{{Election box end}}
+ 
+====Democratic primary====
+=====Nominee=====
+*Michael Calabrese, nominee for the 32nd district in 2020<ref name="CandidateList"/>
+
+===District 35===
+{{See also|South Dakota's 35th legislative district}}
+{{Infobox election
+| election_name = District 35 election
+| country = South Dakota
+| type = presidential
+| previous_election = 2024 South Dakota Senate election#District 35
+| previous_year = 2024
+| next_election = 2028 South Dakota State Senate election#District 35
+| next_year = 2028
+
+| party1 = South Dakota Republican Party
+| nominee1 = [[Greg Blanc]]
+| popular_vote1 =
+| percentage1 =
+
+| title             = Senator
+| before_election   = [[Greg Blanc]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+The incumbent senator for District 35 is Republican [[Greg Blanc]], first elected in 2024 unopposed at the general election. He is running for re-election.
+
+====Republican primary====
+=====Nominee=====
+*[[Greg Blanc]], incumbent senator<ref name="CandidateList"/>
+=====Eliminated in primary=====
+*Nicole Mitzel<ref name="CandidateList"/>
+
+=====Results=====
+{{Election box begin no change 
+|title = District 35 election, Republican primary<ref name="SOSPrimUnoff"/><br>Unofficial results
+}}
+{{Election box winning candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = [[Greg Blanc]] (incumbent)
+ |votes      = 1,289
+ |percentage = 52.21%
+}}
+{{Election box  candidate with party link no change
+ |party      = South Dakota Republican Party
+ |candidate  = Nicole Mitzel
+ |votes      = 1,180
+ |percentage = 47.79%
+}}
+{{Election box total no change
+| votes      = 2,469
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{Div col|colwidth=30em}}
+
+'''Official campaign websites for 1st district candidates'''
+*[https://www.rohlforsouthdakota.com/ Michael Rohl (R)]
+
+'''Official campaign websites for 2nd district candidates'''
+*[https://www.johnsjaarda.net/ John Sjaarda (R)]
+
+'''Official campaign websites for 3rd district candidates'''
+*[https://www.katieforsd.com/ Katherine Washnok (R)]
+
+'''Official campaign websites for 4th district candidates'''
+*[https://www.sauderforsenate.com/ Stephanie Sauder (R)]
+
+'''Official campaign websites for 5th district candidates'''
+*[https://www.glenforsdsenate.com/ Glen Vilhauer (R)]
+
+'''Official campaign websites for 7th district candidates'''
+*[https://votereed.com/ Tim Reed (R)]
+
+'''Official campaign websites for 8th district candidates'''
+*[https://crabtreeforsouthdakota.com/ Casey Crabtree (R)]
+
+'''Official campaign websites for 9th district candidates'''
+*[https://www.joyhohn.com/ Joy Hohn (R)]
+
+'''Official campaign websites for 10th district candidates'''
+*[https://michaeldupicforsouthdakotasenate.com/ Michael Dupic (R)]
+*[https://www.lizforsdsenate.com/ Liz Larson (D)]
+
+'''Official campaign websites for 11th district candidates'''
+*[https://www.karrforsouthdakota.com/ Chris Karr (R)]
+*[https://www.aaronfor11.com/ Aaron Matson (D)]
+
+'''Official campaign websites for 12th district candidates'''
+*[https://zweifelforsd.com/ Joe Zweifel (D)]
+
+'''Official campaign websites for 13th district candidates'''
+*[https://www.suefordistrict13.com/ Sue Peterson (R)]
+
+'''Official campaign websites for 14th district candidates'''
+*[https://www.larryzikmund.com/ Larry P. Zikmund (R)]
+
+'''Official campaign websites for 15th district candidates'''
+*[https://www.erikmuckey.com/ Erik Muckey (D)]
+
+'''Official campaign websites for 17th district candidates'''
+*[https://lily-bellflower-w8zd.squarespace.com/ Sydney Davis (R)]
+
+'''Official campaign websites for 18th district candidates'''
+*[https://laurennelsonforsenate.com/ Lauren Nelson (R)]
+
+'''Official campaign websites for 21st district candidates'''
+*[https://danandersson.com/ Dan Andersson (D)]
+*[https://www.voita4sd.us/ Mykala Voita (R)]
+
+'''Official campaign websites for 22nd district candidates'''
+*[https://www.brandonwipf.com/ Brandon Wipf (R)]
+
+'''Official campaign websites for 24th district candidates'''
+*[https://jimmehlhaff.com/ Jim Mehlhaff (R)]
+
+'''Official campaign websites for 25th district candidates'''
+*[https://www.bartsamplesdsenate.com/ Bart Sample (R)]
+
+'''Official campaign websites for 26th district candidates'''
+*[https://www.rebeccareimer.com/ Rebecca Reimer (R)]
+
+'''Official campaign websites for 27th district candidates'''
+*[https://www.anthonykathol.com/ Anthony Kathol (R)]
+*[https://celestine.vote/ Celestine Stadnick (D)]
+
+'''Official campaign websites for 28th district candidates'''
+*[https://www.samforsd.com/ J. Sam Marty (R)]
+
+'''Official campaign websites for 29th district candidates'''
+*[https://www.meiroseforsenate.com/ Bill Meirose (R)]
+
+'''Official campaign websites for 30th district candidates'''
+*[https://www.amberforsouthdakota.com/ Amber Hulse (R)]
+
+'''Official campaign websites for 31st district candidates'''
+*[https://deibert4senate31.com/ Randy Deibert (R)]
+
+'''Official campaign websites for 32nd district candidates'''
+*[https://www.heleneduhamel.com/ Helene Duhamel (R)]
+*[https://www.sheltonforsdsenate.com/ Jeff Shelton (D)]
+
+'''Official campaign websites for 33rd district candidates'''
+*[https://chrisforsenate33.com/ Christopher Baumgartner (D)]
+*[https://davidjohnson33.com/ David Johnson (R)]
+
+'''Official campaign websites for 34th district candidates'''
+*[https://www.mcforsd.com/ Michael Calabrese (D)]
+*[https://www.taffyhoward.com/ Taffy Howard (R)]
+
+'''Official campaign websites for 35th district candidates'''
+*[https://gregblancforsenate.com/ Greg Blanc (R)]
+
+{{div col end}}
+
+{{2026 United States elections}}
+
+[[Category:2026 South Dakota elections]]
+[[Category:2026 state legislature elections in the United States|South Dakota Senate]]
+[[Category:South Dakota Senate elections]]

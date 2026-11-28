@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Berlin's real Landesflagge: a plain white field bearing the
+     heraldic Berlin bear (Wappenbär) standing upright, with a red tongue
+     and claws. Unlike every other German state flag this app ships so
+     far (all plain horizontal stripes, see e.g. mecklenburg_vorpommern.svg's
+     own comment), Berlin's real flag has no stripe pattern at all, just
+     this one charge on a white ground. A simplified silhouette (basic
+     shapes, not a traced heraldic drawing) that reads correctly at the
+     small icon size this file is actually used at (topbar/sidebar flag
+     icons), which is what matters here, not fidelity to the official
+     achievement's own fine detail. -->
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600">
+  <rect width="900" height="600" fill="#ffffff"/>
+  <g fill="#000000">
+    <!-- hind legs -->
+    <ellipse cx="330" cy="470" rx="45" ry="90"/>
+    <ellipse cx="500" cy="470" rx="45" ry="90"/>
+    <!-- torso -->
+    <ellipse cx="420" cy="330" rx="140" ry="150"/>
+    <!-- front legs, raised -->
+    <ellipse cx="300" cy="230" rx="40" ry="95" transform="rotate(-25 300 230)"/>
+    <ellipse cx="545" cy="220" rx="40" ry="95" transform="rotate(20 545 220)"/>
+    <!-- head -->
+    <circle cx="420" cy="190" r="90"/>
+    <!-- ears -->
+    <circle cx="360" cy="120" r="26"/>
+    <circle cx="480" cy="120" r="26"/>
+  </g>
+  <!-- muzzle -->
+  <ellipse cx="420" cy="215" rx="42" ry="32" fill="#ffffff"/>
+  <circle cx="420" cy="225" r="10" fill="#000000"/>
+  <!-- tongue -->
+  <ellipse cx="420" cy="248" rx="12" ry="16" fill="#de0029"/>
+  <!-- claws -->
+  <g fill="#de0029">
+    <circle cx="270" cy="150" r="7"/>
+    <circle cx="590" cy="150" r="7"/>
+    <circle cx="300" cy="555" r="7"/>
+    <circle cx="360" cy="555" r="7"/>
+    <circle cx="470" cy="555" r="7"/>
+    <circle cx="530" cy="555" r="7"/>
+  </g>
+</svg>

@@ -1,0 +1,98 @@
+{% extends "base.html" %}
+{% block title %}FAQ — 2026 Midterms{% endblock %}
+{% block extra_head %}
+  <!-- The navigation buttons (Year, Election Maps, Data Maps & Tools, Polls) are not offered on this page. -->
+  <style>.topbar .nav-dropdown, .topbar .national-office-toggle, .topbar .polls-nav-link, .topbar #nav-dropdown-polls { display: none !important; }</style>
+{% endblock %}
+{% block content %}
+  <div class="faq-page">
+    <div class="faq-page-nav">
+      <!-- Goes back to whatever page the visitor came from (a map, a polling page, ...). -->
+      <button type="button" class="faq-back-btn" id="faq-back-btn" aria-label="Back to the previous page" title="Back to the previous page">&larr;</button>
+    </div>
+    <h1>FAQ</h1>
+    <p class="faq-intro">Select a question to show or hide its answer.</p>
+    {% macro question(title, id) %}
+      <details class="faq-item" id="{{ id }}">
+        <summary>
+          <span>{{ title }}</span>
+          <svg class="faq-chevron" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg>
+        </summary>
+        <div class="faq-answer">{{ caller() }}</div>
+      </details>
+    {% endmacro %}
+    <div class="faq-questions">
+      {% call question("What can I do with The Election Terminal?", "faq-overview") %}
+        <p>The Election Terminal brings election results, polls and voter-related data together in interactive maps. You can explore supported U.S. and international elections, compare candidates or parties, inspect local vote counts, and view early voting, voter registration and demographic information where data is available.</p>
+      {% endcall %}
+      {% call question("How do I find an election or switch between races?", "faq-navigation") %}
+        <p>Use Election Maps to choose the election type, then select a country or U.S. state. The sidebar lists the available races and, where applicable, primary, general or runoff elections. Use the year selector to explore other supported years. Click a region to see its results or open a more detailed map when that level of data is available.</p>
+      {% endcall %}
+      {% call question("Where does the data come from?", "faq-sources") %}
+        <p>Sources vary by election and dataset. They include official election commissions, U.S. state and county election offices, configured public results feeds, poll releases and published reference sources. Registration figures come from election authorities, while U.S. demographic maps use Census data. Available geographic detail and publication schedules depend on what each source provides. <a href="/static/data/portrait_credits.json">Portrait sources, credits and licenses</a> identify the photographers, reuse terms and image modifications.</p>
+      {% endcall %}
+      {% call question("How often are election results updated?", "faq-updates") %}
+        <p>The program checks connected sources on schedules appropriate to each election, with more frequent checks during live counting. New results are reflected in connected maps when they are received and processed. A source may publish in batches, so publication delays, network access and validation can affect when an update appears.</p>
+      {% endcall %}
+      {% call question("What do the map colors and shading options mean?", "faq-shading") %}
+        <p>Colors identify the candidate, party or ballot-measure choice represented on the map. Candidate or party strength shading shows the size of the lead, flat shading emphasizes the leading or winning side, and votes-left shading focuses on counting progress where available. Check the map and shade keys for the meaning of the colors in the current view.</p>
+      {% endcall %}
+      {% call question("Does being in the lead mean a candidate has won?", "faq-calls") %}
+        <p>No. A lead reflects the votes reported so far and can change as more ballots are counted. Winner and projection labels identify races the program or its connected sources have called; a projection is not the same as official certification. Too Early to Call and Too Close to Call labels indicate that the available information does not support a call yet.</p>
+      {% endcall %}
+      {% call question("What do the percentage counted and votes-left figures mean?", "faq-counting") %}
+        <p>Counting progress may come from a source's reported precincts or polling stations, or from an estimate of the expected final vote. These are different measures, so read the label beside the bar. Estimated votes left can change as turnout expectations or source information improve. A full progress bar alone does not establish that results have been certified.</p>
+      {% endcall %}
+      {% call question("Why are some areas gray or missing results?", "faq-missing-data") %}
+        <p>An area may not have reported yet, its source may not publish results at that geographic level, or its data may still need validation and a reliable boundary match. Some small counts are withheld by election authorities. Missing information is kept separate from a genuine zero, so a blank area does not necessarily mean nobody voted there.</p>
+      {% endcall %}
+      {% call question("How do I switch between counties and municipalities?", "faq-subdivisions") %}
+        <p>In supported U.S. states, use the County and Municipality buttons in the right sidebar. Municipality views use the local units available in that state's map, such as townships, cities, towns or boroughs. Coverage is specific to the selected race; a municipality can have results for one contest but not another. Hover or click an area to inspect its vote breakdown.</p>
+      {% endcall %}
+      {% call question("What does the tree map show?", "faq-treemap") %}
+        <p>A tree map displays areas as tiles instead of geographic shapes, making larger and smaller units easier to compare. The sizing basis depends on the current view and available data: it may use registered voters, population or reported votes. The colors still follow the selected election and shading mode. Use the view's labels and key to interpret the tiles.</p>
+      {% endcall %}
+      {% call question("How should I read polls and polling averages?", "faq-polls") %}
+        <p>Polls are surveys, not counted election results. Consider the pollster, fieldwork dates, sample, population surveyed and margin of error when comparing them. Polling averages combine available surveys using the program's weighting rules, so they may differ from a simple arithmetic average. A lead in a poll or average does not guarantee the election outcome.</p>
+      {% endcall %}
+      {% call question("How are pollsters graded?", "faq-poll-grades") %}
+        <p>Poll grading compares a pollster's past election polls with completed election results. Accuracy and the consistency of its misses are the main considerations, with political bias given a smaller role. The amount of usable polling history also affects confidence in the score. A high grade describes a stronger historical record; it does not guarantee that a new poll will be accurate.</p>
+      {% endcall %}
+      {% call question("What do early voting, registration and demographic maps measure?", "faq-data-maps") %}
+        <p>These maps describe different datasets: early voting tracks reported participation or returned ballots, registration maps show registered voters, and demographic maps show population characteristics. Party registration or participation in a party's primary is not proof of how someone voted in a general election. Check the selected dataset, reporting date and available breakdown before comparing areas.</p>
+      {% endcall %}
+      {% call question("Where can I find election dates and poll-closing times?", "faq-calendar") %}
+        <p>Open the calendar icon in the top bar and select a date to see its listed elections and available poll-closing information. Times are shown relative to your device's time zone. Elections can have several closing times when different regions use different schedules, and unconfirmed information should not be treated as a final announced time.</p>
+      {% endcall %}
+      {% call question("Can I control the display from a tablet?", "faq-broadcasting") %}
+        <p>Turn broadcasting on from the display computer, then scan its QR code with the tablet and open the controller link. The devices must be able to reach the same program server through the local network or the configured remote connection. Supported interactions on the controller are mirrored to the connected display, including map navigation and drawing tools.</p>
+      {% endcall %}
+      {% if metternich_enabled() %}
+      {% call question("How do I use the Metternich assistant?", "faq-assistant") %}
+        <p>Open the assistant's face icon to access its controls and text input. With voice listening enabled and microphone permission granted, use its name or the assistant wake phrase, then ask for a supported action such as opening an election's results or polling. Broader AI answers depend on the configured provider; check the underlying election data when accuracy matters.</p>
+      {% endcall %}
+      {% endif %}
+      {% call question("Can I access a data sheet for this program?", "faq-data-sheet") %}
+        <p>Yes. <a class="faq-datasheet-link" href="/datasheet.pdf?download=1" download>Download the data sheet PDF</a> or <a href="/faq/datasheet">open its preview</a>. It brings together available voting and election results, polling, voter registration and demographic data held by the program, presented as tables with source notes. The PDF is a periodically compiled snapshot; some detailed geographic breakdowns available on the maps are not included in the printed export.</p>
+      {% endcall %}
+      {% call question("Terms of Service", "faq-terms") %}
+        <p><strong>Last updated: November 27, 2026.</strong> These terms govern your use of The Election Terminal, an independent election-information website. Access is currently free. By using the website, you agree to these terms; if you do not agree, please stop using it.</p>
+        <p><strong>Election information.</strong> The website provides results, polling, maps, estimates and analysis for informational purposes. It is not an election authority and does not administer elections or certify results. Reported counts can be incomplete, delayed, corrected or unavailable. Projections, pollster grades and modeled scenarios involve uncertainty and are not guarantees. For official results, voting requirements and deadlines, consult the relevant election authority.</p>
+        <p><strong>Acceptable use.</strong> You may use the website for lawful purposes. Do not disrupt its operation, introduce malicious code, attempt unauthorized access, bypass access controls, or use broadcasting or administrative functions without permission. Do not present altered data or an unofficial projection as an official certified result.</p>
+        <p><strong>Content and reuse.</strong> Photographs, maps, datasets, logos and other third-party materials remain subject to their owners' rights and applicable licenses. Display on this website does not grant permission to reproduce them. Follow source-specific reuse conditions and retain required attribution. <a href="/static/data/portrait_credits.json">Portrait credits and recorded reuse terms</a> are available separately. Nothing in these terms limits uses permitted by law or a material's own license.</p>
+        <p><strong>Availability and third-party sources.</strong> Features and data coverage may change, and uninterrupted service or any particular update speed is not guaranteed. Linked websites and outside services have their own terms and policies; their inclusion does not imply endorsement or that The Election Terminal controls their content.</p>
+        <p><strong>Warranties and responsibility.</strong> To the extent permitted by applicable law, the website is provided as available, without warranties of accuracy, completeness, timeliness or fitness for a particular purpose. To that same extent, its operator is not responsible for indirect or consequential loss arising from use of, or inability to use, the website. These provisions do not exclude any liability or legal rights that cannot lawfully be excluded.</p>
+        <p><strong>Changes to these terms.</strong> Updated terms will be posted here with a revised date and apply to future use. If a provision is found unenforceable, the remaining provisions continue to apply to the extent permitted by law.</p>
+      {% endcall %}
+    </div>
+  </div>
+{% endblock %}
+{% block scripts %}
+  <script nonce="{{ csp_nonce(request) }}">
+    document.getElementById("faq-back-btn").addEventListener("click", function () {
+      // Straight back in the browser's history; with no earlier page (opened directly), go to the map.
+      if (window.history.length > 1) window.history.back();
+      else window.location.href = "/";
+    });
+  </script>
+{% endblock %}

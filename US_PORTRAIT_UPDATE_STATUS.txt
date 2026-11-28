@@ -1,0 +1,53 @@
+U.S. PORTRAIT UPDATE STATUS
+2026-11-27T21:54:21.674052+00:00
+
+Installed: 616 new real-photo cutouts; 639 existing portraits recentered.
+Updated 2,158 candidate photo references across the following office types:
+  ATTORNEY_GENERAL: 25
+  GOVERNOR: 81
+  HOUSE: 911
+  HOUSE_SPECIAL: 11
+  LIEUTENANT_GOVERNOR: 22
+  OTHER_STATEWIDE: 2
+  SECRETARY_OF_STATE: 12
+  SENATE: 100
+  STATE_HOUSE: 38
+  STATE_LEG_LOWER: 736
+  STATE_LEG_UPPER: 220
+
+The votes-over-time graph, script include and chart-loading calls are removed.
+Its backend history and public API remain available for existing result/certification functions.
+
+Quality and validation
+  - Existing circle layout and party-color backgrounds preserved.
+  - No generated faces, relighting or replacement clothing.
+  - The centering pass repositions approved photo pixels without resampling.
+  - Blaise Ingoglia received a separately reviewed full-original crop.
+  - All nine publication integrity checks retained the candidate identity, party, incumbency and withdrawal fields across 24,076 rows.
+  - 50 targeted portrait tests passed; the chamber-call-count browser test passed.
+  - Live Senate, governor, secretary-of-state, other statewide and upper/lower/state-House legislative results endpoints returned the new portrait URLs; static image hashes matched.
+  - Live home page returns 200 and contains no votes-over-time graph host or script.
+
+Coverage: 2,423 of 23,462 real candidate entries currently reference reviewed photographic portraits. Duplicate primary/general entries and aliases are included in these counts.
+The remaining 21,039 entries include placeholders and legacy/unverified images. This is an unfinished research/review queue, not evidence that no public portrait exists.
+
+Remaining work
+  - Source collection is running with one worker and --include-reviewed, so potential newer releases for already pictured candidates remain in scope.
+  - Source collection writes research files only. Publication requires separate identity, office/district, recency, reuse-status and final-cutout checks.
+  - data/us_office_portraits/all_us/portrait_downloads.json records all source dispositions.
+  - Source collection progress: source_research_stdout.log; source_research_pid.txt identifies the launcher.
+  - Batch001, batch002, batch007, batch008 and batch009 cutout_review_held.json files list photos needing cleaner masks or better lighting/quality. Sources exist for these cases; repair/research is pending.
+  - Elaine Luria remains on her current image because the original crops the crown; seek a complete current portrait.
+  - Career-roster matching alone does not cover every challenger, campaign, judicial office or private-sector biography. Those require individual source research.
+  - Retired officials with district-only image URLs are held because the URL can show their successor. Same-name federal/state legislators require separate identity confirmation.
+  - Source reuse rights remain explicitly unverified where the owner selected the release without a verified license. Government publication alone is not recorded as a public-domain grant.
+
+Reproducibility
+  - Published batches: data/us_office_portraits/all_us/batches/001, 002, 003, 005, 006, 007, 008, 009, 010.
+  - Each contains source/derivative hashes, exact candidate IDs, publication receipts, prior-reference backups and integrity checks.
+  - source_page_corrections.json in batch002 records primary-publisher attribution improvements.
+  - existing_framing_inventory.json locates the exact prior approved originals and masks.
+  - Working from an approved PNG preserves the original-photo and previous-recipe source chain in the manifest.
+
+Temporary cleanup
+  Automatic approval review rejected deletion of unpublished generated batch004 with "blocked by policy". That temporary folder remains; the running program and published portraits do not depend on it.

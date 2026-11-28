@@ -1,0 +1,208 @@
+{
+  "schema": 1,
+  "reviewed_on": "2026-11-02",
+  "scope": "Targeted original-source supplement, not a complete historical record. No unresolved 2026 results used. Source PDF/xlsx files are retained for audit. No joint partnership grade is inferred.",
+  "sources": {
+    "umbc_2024": {
+      "file": "data/pollster_identity_review_2026_11_02/umbc_2024_part2.pdf",
+      "url": "https://politics.umbc.edu/wp-content/uploads/sites/778/2024/10/UMBC-Poll-October-9-2024-FINAL.pdf",
+      "note": "Original release, pages 1-5, 6-8, 13: 863 LV; one fielded sample, two scored election questions. Field period September 23-28, 2024.",
+      "sha256": "7da02af006c665cc6d274043a51daddd5cc58d62f2266ea3e86f3bd74d804c1e"
+    },
+    "hart_2022": {
+      "file": "data/pollster_identity_review_2026_11_02/hart_2022_crosstabs.xlsx",
+      "url": "https://www.immigrantjusticefund.org/s/NILC-IJF-Crosstabs-Oct-2022.xlsx",
+      "note": "Title sheet establishes October 10-21, 2022 field period. Crosstabs Q3ABTH, rows 178-187, columns T:X: published Total Democrat and Total Republican, including leaners. Memo October 27 corroborates shares. Use raw published candidate totals, not separately rounded net margins. State samples share the study field period; exact state end dates/unweighted sample sizes are not reported here, so sizes stay null.",
+      "sha256": "befc727a7e588d889563b069750186cbd54689a885c0374c5b777576cb89a3e3"
+    },
+    "md_2024_senate": {
+      "file": "data/pollster_identity_review_2026_11_02/md_2024_senate.html",
+      "url": "https://elections.maryland.gov/elections/archive/2024/General_Results/gen_results_2024_2.html",
+      "note": "Official final candidate vote totals, all candidates/write-ins in denominator. Corrects rounded older archive benchmark, for all polls of the same stored contest.",
+      "sha256": "7b77f1ccd82940a6a1ab351f4ea3eb8b5409a3c57595f610249f01322cdae4f8"
+    }
+  },
+  "outcome_updates": [
+    {
+      "contest_id": "silver:race:2024_Sen-G_MD",
+      "candidates": [
+        "Angela Alsobrooks",
+        "Larry Hogan"
+      ],
+      "expected_previous": [
+        0.5479999999999999,
+        0.429
+      ],
+      "candidate_votes": [
+        1650912,
+        1294344
+      ],
+      "total_votes": 3021378,
+      "url": "https://elections.maryland.gov/elections/archive/2024/General_Results/gen_results_2024_2.html",
+      "evidence": "md_2024_senate"
+    }
+  ],
+  "surveys": [
+    {
+      "id": "hart-14409-2022-AZ",
+      "pollster_id": "reviewed:hart-research-associates",
+      "label": "Hart Research Associates",
+      "field_start": "2022-10-10",
+      "field_end": "2022-10-21",
+      "field_date_kind": "study_field_end_date",
+      "sample_size": null,
+      "partisan": "D",
+      "methodology": "LV; pre-message vote incl. leaners; shared study field period",
+      "evidence": "hart_2022",
+      "questions": [
+        {
+          "contest_id": "fte:race:8919",
+          "candidates": [
+            "Mark Kelly",
+            "Blake Masters"
+          ],
+          "shares": [
+            0.47,
+            0.43
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hart-14409-2022-GA",
+      "pollster_id": "reviewed:hart-research-associates",
+      "label": "Hart Research Associates",
+      "field_start": "2022-10-10",
+      "field_end": "2022-10-21",
+      "field_date_kind": "study_field_end_date",
+      "sample_size": null,
+      "partisan": "D",
+      "methodology": "LV; pre-message vote incl. leaners; shared study field period",
+      "evidence": "hart_2022",
+      "questions": [
+        {
+          "contest_id": "fte:race:8925",
+          "candidates": [
+            "Raphael Warnock",
+            "Herschel Junior Walker"
+          ],
+          "shares": [
+            0.48,
+            0.45
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hart-14409-2022-NV",
+      "pollster_id": "reviewed:hart-research-associates",
+      "label": "Hart Research Associates",
+      "field_start": "2022-10-10",
+      "field_end": "2022-10-21",
+      "field_date_kind": "study_field_end_date",
+      "sample_size": null,
+      "partisan": "D",
+      "methodology": "LV; pre-message vote incl. leaners; shared study field period",
+      "evidence": "hart_2022",
+      "questions": [
+        {
+          "contest_id": "fte:race:8937",
+          "candidates": [
+            "Catherine Cortez Masto",
+            "Adam Paul Laxalt"
+          ],
+          "shares": [
+            0.47,
+            0.46
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hart-14409-2022-PA",
+      "pollster_id": "reviewed:hart-research-associates",
+      "label": "Hart Research Associates",
+      "field_start": "2022-10-10",
+      "field_end": "2022-10-21",
+      "field_date_kind": "study_field_end_date",
+      "sample_size": null,
+      "partisan": "D",
+      "methodology": "LV; pre-message vote incl. leaners; shared study field period",
+      "evidence": "hart_2022",
+      "questions": [
+        {
+          "contest_id": "fte:race:8945",
+          "candidates": [
+            "John Fetterman",
+            "Mehmet Oz"
+          ],
+          "shares": [
+            0.46,
+            0.44
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hart-14409-2022-WI",
+      "pollster_id": "reviewed:hart-research-associates",
+      "label": "Hart Research Associates",
+      "field_start": "2022-10-10",
+      "field_end": "2022-10-21",
+      "field_date_kind": "study_field_end_date",
+      "sample_size": null,
+      "partisan": "D",
+      "methodology": "LV; pre-message vote incl. leaners; shared study field period",
+      "evidence": "hart_2022",
+      "questions": [
+        {
+          "contest_id": "fte:race:8951",
+          "candidates": [
+            "Mandela Barnes",
+            "Ron Johnson"
+          ],
+          "shares": [
+            0.46,
+            0.48
+          ]
+        }
+      ]
+    },
+    {
+      "id": "umbc-2024-09-23-28",
+      "pollster_id": "reviewed:umbc",
+      "label": "UMBC Institute of Politics",
+      "field_start": "2024-09-23",
+      "field_end": "2024-09-28",
+      "field_date_kind": "field_end_date",
+      "sample_size": 863,
+      "partisan": null,
+      "methodology": "Live phone/text-to-web, LV; one sample with two questions",
+      "evidence": "umbc_2024",
+      "questions": [
+        {
+          "contest_id": "silver:race:2024_Pres-G_MD",
+          "candidates": [
+            "Kamala Harris",
+            "Donald Trump"
+          ],
+          "shares": [
+            0.57,
+            0.35
+          ]
+        },
+        {
+          "contest_id": "silver:race:2024_Sen-G_MD",
+          "candidates": [
+            "Angela Alsobrooks",
+            "Larry Hogan"
+          ],
+          "shares": [
+            0.48,
+            0.39
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1205 @@
+<!-- title: 2026 Illinois House of Representatives election -->
+{{Short description|none}}
+{{Distinguish|2026 United States House of Representatives elections in Illinois}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=March 2026}}
+{{Infobox election
+| election_name = 2026 Illinois House of Representatives election
+| country = Illinois
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Illinois House of Representatives election
+| previous_year = 2024
+| next_election = 2028 Illinois House of Representatives election
+| next_year = 2028
+| turnout = 
+| seats_for_election = All 118 seats in the [[Illinois House of Representatives]]
+| majority_seats = 60
+| election_date = {{Start date|2026|11|03}}
+| image1 = [[File:Chris Welch May 2023.jpg|x150px]]
+| image1_size = 
+| leader1 = [[Emanuel Chris Welch|Emanuel "Chris" Welch]]
+| party1 = Democratic Party (United States)
+| leaders_seat1 = 7th
+| last_election1 = '''78'''
+| seats1 = 
+| image2 = [[File:Tony McCombie May 2023.jpg|x150px]]
+| leader2 = [[Tony McCombie]]
+| party2 = Republican Party (United States)
+| leaders_seat2 = 89th
+| last_election2 = 40
+| seats2 = 
+| map_image = Illinois State House 2026 Retirements.svg
+| map_caption = {{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring}}<br />{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}}
+| title = Speaker
+| posttitle = 
+| before_election = [[Emanuel Chris Welch|Emanuel "Chris" Welch]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{ElectionsIL}}
+The '''2026 Illinois House of Representatives election''' will be held on November 3, 2026, to elect all 118 members of the [[Illinois House of Representatives]].
+
+==Retirements==
+===Democratic===
+#District 8: [[La Shawn Ford]] is retiring to [[2026 United States House of Representatives elections in Illinois#District 7|run for U.S. Representative]] in [[Illinois's 7th congressional district]].<ref name="LSFord">{{cite web|last=Mordacq|first=Jessica|url=https://www.austinweeklynews.com/2025/07/31/davis-endorsement/|title=Davis endorses La Shawn Ford, announces retirement|work=[[Austin Weekly News]]|date=July 31, 2025|accessdate=July 31, 2025}}</ref>
+#District 12: [[Margaret Croke]] is retiring to run for [[comptroller of Illinois]].<ref name="Croke" />
+#District 13: [[Hoan Huynh]] is retiring to [[2026 United States House of Representatives elections in Illinois#District 9|run for U.S. Representative]] in [[Illinois's 9th congressional district]].<ref name="Huynh" />
+#District 42: [[Terra Costa Howard]] is retiring to serve as a circuit judge in [[Illinois circuit courts#Eighteenth Circuit|Illinois's Eighteenth Judicial Circuit Court]].<ref name="auto2">{{cite news |last1=Sarkauskas |first1=Susan |title=State lawmaker Howard to become DuPage County judge |url=https://www.dailyherald.com/20250923/news/state-lawmaker-howard-to-become-dupage-county-judge/ |access-date=27 September 2025 |work=Daily Herald |date=23 September 2025 |ref=Costa Howard}}</ref>
+#District 51: [[Nabeela Syed]] is retiring to [[2026 Illinois Senate election#District 26|run for state senator]] in District 26.<ref name="Syed" />
+#District 55: [[Marty Moylan]] is retiring.<ref name="Moylan">{{cite news |last1=Wessell |first1=Todd |title=Moylan Aide Files To Run For 55th Dist. State Rep.; Moylan Says He Won’t Seek Reelection |url=https://www.journal-topics.com/articles/moylan-aide-files-to-run-for-55th-dist-state-rep-will-moylan-drop-out/ |access-date=November 3, 2025 |work=[[Journal & Topics]] |date=November 3, 2025}}</ref>
+#District 84: [[Stephanie Kifowit]] is retiring to run for [[comptroller of Illinois]].<ref name="Kifowit" />
+
+===Republican===
+#District 47: [[Amy Grant (politician)|Amy Grant]] is retiring.<ref name="Grant">{{cite news |last1=Smith |first1=Katlyn |title=Rep. Amy Grant of Wheaton to step aside after current term |url=https://www.dailyherald.com/20250807/news/rep-amy-grant-of-wheaton-to-step-aside-after-current-term/ |access-date=August 9, 2025 |work=Daily Herald |date=August 7, 2025}}</ref>
+#District 105: [[Dennis Tipsword]] is retiring to run for [[Woodford County, Illinois|Woodford County]] sheriff.<ref name="Tipsword" />
+#District 118: [[Paul Jacobs (politician)|Paul Jacobs]] is retiring to [[2026 Illinois Senate election#District 59|run for state senator]] in District 59.<ref name="Jacobs118">{{cite news |last1=Heisserer |first1=Brian |title=State Rep. Jacobs to run for State Sen. Fowler's seat in 2026 |url=https://www.kfvs12.com/2025/07/25/state-rep-jacobs-run-state-sen-fowlers-seat-2026/ |access-date=July 25, 2025 |work=[[KFVS-TV]] |date=July 25, 2025 |language=en}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|}
+
+==District index==
+
+{| id=toc class=toc summary=Contents
+|-
+| style="text-align:center" |
+[[#District 1|District 1]] • [[#District 2|District 2]] • [[#District 3|District 3]] • [[#District 4|District 4]] • [[#District 5|District 5]] • [[#District 6|District 6]] • [[#District 7|District 7]] • [[#District 8|District 8]] • [[#District 9|District 9]] • [[#District 10|District 10]] • [[#District 11|District 11]] • [[#District 12|District 12]] • [[#District 13|District 13]] • [[#District 14|District 14]] • [[#District 15|District 15]] • [[#District 16|District 16]] • [[#District 17|District 17]] • [[#District 18|District 18]] • [[#District 19|District 19]] • [[#District 20|District 20]] • [[#District 21|District 21]] • [[#District 22|District 22]] • [[#District 23|District 23]] • [[#District 24|District 24]] • [[#District 25|District 25]] • [[#District 26|District 26]] • [[#District 27|District 27]] • [[#District 28|District 28]] • [[#District 29|District 29]] • [[#District 30|District 30]] • [[#District 31|District 31]] • [[#District 32|District 32]] • [[#District 33|District 33]] • [[#District 34|District 34]] • [[#District 35|District 35]] • [[#District 36|District 36]] • [[#District 37|District 37]] • [[#District 38|District 38]] • [[#District 39|District 39]] • [[#District 40|District 40]] • [[#District 41|District 41]] • [[#District 42|District 42]] • [[#District 43|District 43]] • [[#District 44|District 44]] • [[#District 45|District 45]] • [[#District 46|District 46]] • [[#District 47|District 47]] • [[#District 48|District 48]] • [[#District 49|District 49]] • [[#District 50|District 50]] • [[#District 51|District 51]] • [[#District 52|District 52]] • [[#District 53|District 53]] • [[#District 54|District 54]] • [[#District 55|District 55]] • [[#District 56|District 56]] • [[#District 57|District 57]] • [[#District 58|District 58]] • [[#District 59|District 59]] • [[#District 60|District 60]] • [[#District 61|District 61]] • [[#District 62|District 62]] • [[#District 63|District 63]] • [[#District 64|District 64]] • [[#District 65|District 65]] • [[#District 66|District 66]] • [[#District 67|District 67]] • [[#District 68|District 68]] • [[#District 69|District 69]] • [[#District 70|District 70]] • [[#District 71|District 71]] • [[#District 72|District 72]] • [[#District 73|District 73]] • [[#District 74|District 74]] • [[#District 75|District 75]] • [[#District 76|District 76]] • [[#District 77|District 77]] • [[#District 78|District 78]] • [[#District 79|District 79]] • [[#District 80|District 80]] • [[#District 81|District 81]] • [[#District 82|District 82]] • [[#District 83|District 83]] • [[#District 84|District 84]] • [[#District 85|District 85]] • [[#District 86|District 86]] • [[#District 87|District 87]] • [[#District 88|District 88]] • [[#District 89|District 89]] • [[#District 90|District 90]] • [[#District 91|District 91]] • [[#District 92|District 92]] • [[#District 93|District 93]] • [[#District 94|District 94]] • [[#District 95|District 95]] • [[#District 96|District 96]] • [[#District 97|District 97]] • [[#District 98|District 98]] • [[#District 99|District 99]] • [[#District 100|District 100]] • [[#District 101|District 101]] • [[#District 102|District 102]] • [[#District 103|District 103]] • [[#District 104|District 104]] • [[#District 105|District 105]] • [[#District 106|District 106]] • [[#District 107|District 107]] • [[#District 108|District 108]] • [[#District 109|District 109]] • [[#District 110|District 110]] • [[#District 111|District 111]] • [[#District 112|District 112]] • [[#District 113|District 113]] • [[#District 114|District 114]] • [[#District 115|District 115]] • [[#District 116|District 116]] • [[#District 117|District 117]] • [[#District 118|District 118]]
+__NOTOC__
+|}
+
+==District 1==
+The incumbent is Democrat [[Aaron Ortiz]], who has not yet stated if he will run for re-election in 2026.
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = [[Aaron Ortiz|Aaron M. Ortiz]] ([[incumbent]])
+| votes = 4746
+| percentage = 64.52
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Guadalupe Rivera
+| votes = 2610
+| percentage = 35.48
+}}
+{{Election box total no change
+| votes = 7,356
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 2==
+The incumbent is Democrat [[Elizabeth Hernandez (politician)|Elizabeth Hernandez]], who has not yet stated if she will run for re-election in 2026.
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = [[Elizabeth Hernandez (politician)|Elizabeth Hernandez]] ([[incumbent]])
+| votes = 9,480
+| percentage = 100.0
+}}
+{{Election box total no change
+| votes = 9,480
+| percentage = 100.0
+}}
+{{Election box end}}
+{{Election box begin no change
+| title = Republican primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Illinois Republican Party
+| candidate = Laura Hruska
+| votes = 1,371
+| percentage = 100.0
+}}
+{{Election box total no change
+| votes = 1,371
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 3==
+The incumbent is Democrat [[Eva-Dina Delgado]], who has not yet stated if she will run for re-election in 2026.
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = [[Eva-Dina Delgado]] ([[incumbent]])
+| votes = 10,244
+| percentage = 100.0
+}}
+{{Election box total no change
+| votes = 10,244
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 4==
+The incumbent is Democrat [[Lilian Jiménez]], who has not yet stated if she will run for re-election in 2026.
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = [[Lilian Jiménez]] ([[incumbent]])
+| votes = 9,726
+| percentage = 88.99
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Kirk Ortiz
+| votes = 1,203
+| percentage = 11.01
+}}
+{{Election box total no change
+| votes = 10,929
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 5==
+The incumbent is Democrat [[Kimberly du Buclet]], who has not yet stated if she will run for re-election in 2026.
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = [[Kimberly du Buclet]] ([[incumbent]])
+| votes = 12,943
+| percentage = 100
+}}
+{{Election box total no change
+| votes = 12,943
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 6==
+The incumbent is Democrat [[Sonya Harper]], who has not yet stated if she will run for re-election in 2026.
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = [[Sonya Harper]] ([[incumbent]])
+| votes = 8,628
+| percentage = 100
+}}
+{{Election box total no change
+| votes = 8,628
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 7==
+The incumbent is Democrat [[Chris Welch (politician)|Chris Welch]], who has not yet stated if he will run for re-election in 2026.
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = [[Chris Welch (politician)|Chris Welch]] ([[incumbent]])
+| votes = 15,142
+| percentage = 100
+}}
+{{Election box total no change
+| votes = 15,142
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 8==
+The incumbent is Democrat [[La Shawn Ford]], who is retiring to [[2026 United States House of Representatives elections in Illinois#District 7|run for the U.S. House of Representatives]] in [[Illinois's 7th congressional district]].<ref name="LSFord" />
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Shantel Franklin
+| votes = 6,406
+| percentage = 46.25
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Latonya Mitts
+| votes = 3,561
+| percentage = 25.71
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Jill Bush
+| votes = 2,241
+| percentage = 16.18
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = John Harrell
+| votes = 1,644
+| percentage = 11.87
+}}
+{{Election box total no change
+| votes = 13,852
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 9==
+The incumbent is Democrat [[Yolonda Morris]], who has not yet stated if she will run for re-election in 2026.
+
+==District 10==
+The incumbent is Democrat [[Jawaharial Williams]], who is running for re-election.<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=WYO2eqppn30VatqI03xRAQ==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+
+==District 11==
+The incumbent is Democrat [[Ann Williams (politician)|Ann Williams]], who has not yet stated if she will run for re-election in 2026.
+
+==District 12==
+The incumbent is Democrat [[Margaret Croke]], who is retiring to run for [[comptroller of Illinois]].<ref name="Croke">{{cite news |last1=Weckerly |first1=Brian |title=Rep. Margaret Croke to run for Illinois State Comptroller |url=https://www.ourquadcities.com/your-local-election-headquarters/rep-margaret-croke-to-run-for-illinois-state-comptroller/ |access-date=August 9, 2025 |work=[[WHBF-TV]] |date=July 24, 2025}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*Litcy Ludvic Kurisinkal, Local School Council Chair<ref>{{Cite web|url=https://www.litcy4staterep.org/|title=Litcy 4 IL State Representative &#124; Join the Movement — Support Community Values|website=Litcy 4 IL State Representative}}</ref>
+*Karim Lakhani, Chief Development Officer of Lakhani Hospitality<ref>{{Cite web|url=https://www.votekarim.com/about|title=About|website=Vote Karim}}</ref>
+*Paul Kendrick, Lincoln Park High School Local Council<ref>{{Cite web|url=https://www.paulforillinois.com/|title=Paul For Illinois|website=Paul For Illinois}}</ref>
+*Mac Lebuhn, Senior Policy Advisor<ref>{{Cite web|url=https://www.maclebuhn.com/about|title=Mac LeBuhn|website=Mac for Illinois}}</ref>
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Paul Kendrick
+| votes = 8,719
+| percentage = 47.54
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Litcy Ludvic Kurisinkal
+| votes = 4,360
+| percentage = 23.77
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Karim Lakhani
+| votes = 3,004
+| percentage = 16.38
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Mac Lebuhn
+| votes = 2,259
+| percentage = 12.32
+}}
+{{Election box total no change
+| votes = 18,342
+| percentage = 100.0
+}}
+{{Election box end}}
+===Republican primary===
+====Candidates====
+=====Declared=====
+*Justin J. Kumar, Board Member of the Lupus Society of Illinois<ref>{{Cite web|url=https://www.lupusil.org/about-2/|title=About Us}}</ref>
+
+{{Election box begin no change
+| title = Republican primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Illinois Republican Party
+| candidate = Justin J. Kumar
+| votes = 971
+| percentage = 100
+}}
+{{Election box total no change
+| votes = 971
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 13==
+The incumbent is Democrat [[Hoan Huynh]], who is retiring to [[2026 United States House of Representatives elections in Illinois#District 9|run for the U.S. House of Representatives]] in [[Illinois's 9th congressional district]].<ref name="Huynh">{{Cite web |date=2025-07-02 |title=State Rep. Hoan Huynh joins crowded race to replace Congresswoman Jan Schakowsky |url=https://chicago.suntimes.com/politics/2025/07/02/state-rep-hoan-huynh-joins-crowded-race-to-replace-congresswoman-jan-schakowsky |access-date=2025-07-02 |website=[[Chicago Sun-Times]] |author=Sfondeles, Tina |language=en}}</ref>
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Demerike Palecek
+| votes = 11,367
+| percentage = 42.68
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = James O'Brien
+| votes = 7,229
+| percentage = 27.14
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Sunjay Kumar
+| votes = 3,565
+| percentage = 13.39
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Adam Braun
+| votes = 2,915
+| percentage = 10.95
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Ridge Knapp
+| votes = 1,557
+| percentage = 5.85
+}}
+{{Election box total no change
+| votes = 26,633
+| percentage = 100.0
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = Republican primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Illinois Republican Party
+| candidate = Terry Nguyen Le
+| votes = 639
+| percentage = 100.0
+}}
+{{Election box total no change
+| votes = 639
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 14==
+The incumbent is Democrat [[Kelly Cassidy]], who has not yet stated if she will run for re-election in 2026.
+
+==District 15==
+The incumbent is Democrat [[Michael Kelly (Illinois politician)|Michael Kelly]], who has not yet stated if he will run for re-election in 2026.
+
+==District 16==
+The incumbent is Democrat [[Kevin Olickal]], who has not yet stated if he will run for re-election in 2026.
+
+==District 17==
+The incumbent is Democrat [[Jennifer Gong-Gershowitz]], who has not yet stated if she will run for re-election in 2026.
+
+==District 18==
+The incumbent is Democrat [[Robyn Gabel]], who has not yet stated if she will run for re-election in 2026.
+
+==District 19==
+The incumbent is Democrat [[Lindsey LaPointe]], who has not yet stated if she will run for re-election in 2026.
+
+==District 20==
+The incumbent is Republican [[Bradley Stephens]], who has not yet stated if he will run for re-election in 2026.
+
+==District 21==
+The incumbent is Democrat [[Abdelnasser Rashid]], who has not yet stated if he will run for re-election in 2026.
+
+==District 22==
+The incumbent is Democrat [[Angelica Guerrero-Cuellar]], who has not yet stated if she will run for re-election in 2026.
+
+==District 23==
+The incumbent is Democrat [[Edgar Gonzalez Jr.]], who has not yet stated if he will run for re-election in 2026.
+
+==District 24==
+The incumbent is Democrat [[Theresa Mah]], who has not yet stated if she will run for re-election in 2026.
+
+==District 25==
+The incumbent is Democrat [[Curtis Tarver]], who has not yet stated if he will run for re-election in 2026.
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*Antoinette Jewel Simmons<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=NXbFEY5ydcql71QxuWye8Q==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+
+==District 26==
+The incumbent is Democrat [[Kam Buckner]], who is running for re-election.<ref>{{Cite web |last=Kapos |first=Shia |date=2025-08-07 |title=Pritzker, Texas Dems 'undeterred' amid threats |url=https://www.politico.com/newsletters/illinois-playbook/2025/08/07/pritzker-texas-dems-undeterred-amid-threats-00497022 |access-date=2025-08-08 |website=POLITICO |language=en}}</ref>
+
+==District 27==
+The incumbent is Democrat [[Justin Slaughter]], who has not yet stated if he will run for re-election in 2026.
+
+==District 28==
+The incumbent is Democrat [[Robert Rita]], who is running for re-election.<ref name="auto1">{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=RlYz1eKIzbm4K6DotGDzXg==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*[[Robert Rita]], incumbent state representative<ref name="auto1"/>
+*Dyvonna A. Moss<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=XWal8St8Y1vxxzWOFicOVg==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+*Nadeja A. Henry<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=NXbFEY5ydcoAy+op1DdyEw==&ElectionID=Z2J/vYpKX8w=|title=Error Display|website=www.elections.il.gov}}</ref>
+*Paris Walker Thomas, sales marketing manager<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=NXbFEY5ydcpLcbI0wI7V1Q==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+==District 29==
+The incumbent is Democrat [[Thaddeus Jones (politician)|Thaddeus Jones]], who has not yet stated if he will run for re-election in 2026.
+
+==District 30==
+The incumbent is Democrat [[Will Davis (Illinois politician)|Will Davis]], who has not yet stated if he will run for re-election in 2026.
+
+==District 31==
+The incumbent is Democrat [[Michael Crawford (politician)|Michael Crawford]], who has not yet stated if he will run for re-election in 2026.
+
+==District 32==
+The incumbent is Democrat [[Lisa Davis (politician)|Lisa Davis]], who has not yet stated if she will run for re-election in 2026.
+
+==District 33==
+The incumbent is Democrat [[Marcus C. Evans Jr.]], who has not yet stated if he will run for re-election in 2026.
+
+==District 34==
+The incumbent is Democrat [[Nicholas Smith (Illinois politician)|Nicholas Smith]], who has not yet stated if he will run for re-election in 2026.
+
+==District 35==
+The incumbent is Democrat [[Mary Gill (Illinois politician)|Mary Gill]], who has not yet stated if she will run for re-election in 2026.
+
+==District 36==
+The incumbent is Democrat [[Rick Ryan]], who has not yet stated if he will run for re-election in 2026.
+
+==District 37==
+The incumbent is Republican [[Patrick Sheehan (Illinois politician)|Patrick Sheehan]], who was appointed to the Illinois House of Representatives in April 2024, succeeding [[Tim Ozinga]]. Sheehan is running for re-election.<ref>{{cite news |last1=Earnest |first1=Andrea |title=State Rep. Patrick Sheehan Announces Re-Election Campaign |url=https://patch.com/illinois/homerglen-lockport/state-rep-patrick-sheehan-announces-re-election-campaign |access-date=August 9, 2025 |work=Homer Glen-Lockport, IL Patch |date=July 31, 2025 |language=en}}</ref>
+
+==District 38==
+The incumbent is Democrat [[Debbie Meyers-Martin]], who has not yet stated if she will run for re-election in 2026.
+
+==District 39==
+The incumbent is Democrat [[Will Guzzardi]], who has not yet stated if he will run for re-election in 2026.
+
+==District 40==
+The incumbent is Democrat [[Jaime Andrade Jr.]], who has not yet stated if he will run for re-election in 2026.
+
+==District 41==
+The incumbent is Democrat [[Janet Yang Rohr]], who has not yet stated if she will run for re-election in 2026.
+
+==District 42==
+The incumbent is Democrat [[Margaret DeLaRosa]] who was appointed to replace [[Terra Costa Howard]], who resigned to serve as a circuit judge in [[Illinois circuit courts#Eighteenth Circuit|Illinois's Eighteenth Judicial Circuit Court]].<ref name="auto2"/>" She defeated DuPage County Board Member Lynn LaPlante in the primary.
+
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Margaret A. Delarosa
+| votes = 9,396
+| percentage = 58.86
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Lynn LaPlante
+| votes = 6,568
+| percentage = 41.14
+}}
+{{Election box total no change
+| votes = 15,964
+| percentage = 100.0
+}}
+{{Election box end}}
+
+{{Election box begin no change
+| title = Republican primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Illinois Republican Party
+| candidate = Stephanie W. Trussell
+| votes = 5,259
+| percentage = 100.0
+}}
+{{Election box total no change
+| votes = 5,259
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 43==
+The incumbent is Democrat [[Anna Moeller]], who is running for re-election.<ref>{{cite news |title=Illinois Rep. Anna Moeller won't run for congressional seat, but announces House reelection bid |url=https://www.chicagotribune.com/2025/06/03/moeller-wont-run-for-congressional-seat-announces-house-reelection-bid/ |access-date=June 3, 2025 |work=[[Chicago Tribune]] |date=June 3, 2025}}</ref>
+
+==District 44==
+The incumbent is Democrat [[Fred Crespo]], who has not yet stated if he will run for re-election in 2026.
+
+==District 45==
+The incumbent is Democrat [[Martha Deuter]], who has not yet stated if she will run for re-election in 2026.
+
+==District 46==
+The incumbent is Democrat [[Diane Blair-Sherlock]], who has not yet stated if she will run for re-election in 2026.
+
+==District 47==
+The incumbent is Republican [[Amy Grant (politician)|Amy Grant]], who is retiring.<ref name="Grant"/>
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Erica Bray-Parker
+| votes = 12,266
+| percentage = 100.0
+}}
+{{Election box total no change
+| votes = 12,266
+| percentage = 100.0
+}}
+{{Election box end}}
+{{Election box begin no change
+| title = Republican primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Illinois Republican Party
+| candidate = Robert A. Vrankovich
+| votes = 6,866
+| percentage = 100.0
+}}
+{{Election box total no change
+| votes = 6,866
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 48==
+The incumbent is Republican [[Jennifer Sanalitro]], who has not yet stated if she will run for re-election in 2026.
+
+==District 49==
+The incumbent is Democrat [[Maura Hirschauer]], who has not yet stated if she will run for re-election in 2026.
+
+==District 50==
+The incumbent is Democrat [[Barbara Hernandez]], who has not yet stated if she will run for re-election in 2026.
+
+==District 51==
+The incumbent is Democratic [[Nabeela Syed]], who is retiring to [[2026 Illinois Senate election#District 26|run for state senator]] in District 26.<ref name="Syed">{{cite news |last1=Kapos |first1=Shia |title=Danny Davis is making news |url=https://www.politico.com/newsletters/illinois-playbook/2025/07/31/danny-davis-is-making-news-00486394 |access-date=July 31, 2025 |work=Politico |date=July 31, 2025 |language=en}}</ref>
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Jenny Levin
+| votes = 10,796
+| percentage = 100.0
+}}
+{{Election box total no change
+| votes = 10,796
+| percentage = 100.0
+}}
+{{Election box end}}
+{{Election box begin no change
+| title = Republican primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Illinois Republican Party
+| candidate = Lori Smith
+| votes = 3,403
+| percentage = 100.0
+}}
+{{Election box total no change
+| votes = 3,403
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 52==
+The incumbent is Republican [[Martin McLaughlin (politician)|Martin McLaughlin]], who is running for re-election.<ref>{{cite news |title=State Representative Martin McLaughlin Announces Re-Election Campaign for the 52nd District |url=https://barringtonhillsobserver.com/2025/08/06/state-representative-martin-mclaughlin-announces-re-election-campaign-for-the-52nd-district/ |access-date=August 9, 2025 |work=The Barrington Hills Observer |date=August 6, 2025}}</ref> He will be challenged by Democrat Maria Peterson.<ref>https://www.chicagotribune.com/2026/03/18/state-house-district-52-primary/</ref>
+
+==District 53==
+The incumbent is Democrat [[Nicolle Grasse]], who has not yet stated if she will run for re-election in 2026.
+
+==District 54==
+The incumbent is Democrat [[Mary Beth Canty]], who is running for re-election.<ref>{{cite news |last1=Kapos |first1=Shia |title=Power plays by Mike Quigley, Brendan Reilly |url=https://www.politico.com/newsletters/illinois-playbook/2025/08/08/power-plays-by-mike-quigley-brendan-reilly-00499437 |access-date=August 9, 2025 |work=Politico |date=August 8, 2025 |language=en}}</ref>
+
+==District 55==
+The incumbent is Democrat [[Marty Moylan]], who is retiring.<ref name="Moylan"/>
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Justin Cochran
+| votes = 8,811
+| percentage = 100.0
+}}
+{{Election box total no change
+| votes = 8,811
+| percentage = 100.0
+}}
+{{Election box end}}
+{{Election box begin no change
+| title = Republican primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Illinois Republican Party
+| candidate = Joseph Johnson
+| votes = 2,507
+| percentage = 100.0
+}}
+{{Election box total no change
+| votes = 2,507
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 56==
+The incumbent is Democrat [[Michelle Mussman]], who has not yet stated if she will run for re-election in 2026.
+
+==District 57==
+The incumbent is Democrat [[Tracy Katz Muhl]], who has not yet stated if she will run for re-election in 2026.
+
+==District 58==
+The incumbent is Democrat [[Bob Morgan (Illinois politician)|Bob Morgan]], who has not yet stated if he will run for re-election in 2026.
+
+==District 59==
+The incumbent is Democrat [[Daniel Didech]], who has not yet stated if he will run for re-election in 2026.
+
+==District 60==
+The incumbent is Democrat [[Rita Mayfield]], who has not yet stated if she will run for re-election in 2026.
+
+==District 61==
+The incumbent is Democrat [[Joyce Mason]], who has not yet stated if she will run for re-election in 2026.
+
+==District 62==
+The incumbent is Democrat [[Laura Faver Dias]], who has not yet stated if she will run for re-election in 2026.
+
+==District 63==
+The incumbent is Republican [[Steve Reick]], who is running for re-election.<ref>{{cite news |last1=O'Brien |first1=Claire |title=Reick will run for sixth term in Illinois House |url=https://www.dailyherald.com/20250802/news/reick-will-run-for-sixth-term-in-illinois-house/ |access-date=August 9, 2025 |work=Daily Herald |date=August 2, 2025}}</ref>
+
+==District 64==
+The incumbent is Republican [[Tom Weber]], who has not yet stated if he will run for re-election in 2026.
+
+==District 65==
+The incumbent is Republican [[Dan Ugaste]], who is running for re-election.<ref>{{cite news |title=State Rep. Dan Ugaste of 65th District announces run for re-election |url=https://www.chicagotribune.com/2025/07/10/state-rep-dan-ugaste-of-65th-district-announces-run-for-re-election/ |access-date=August 9, 2025 |work=Chicago Tribune |date=July 11, 2025}}</ref>
+
+==District 66==
+The incumbent is Democrat [[Suzanne Ness]], who has not yet stated if she will run for re-election in 2026.
+
+==District 67==
+The incumbent is Democrat [[Maurice West]], who is running for re-election.<ref>{{cite news |title=Illinois representative Maurice West announces re-election campaign for 67th district |url=https://www.wifr.com/2025/08/06/illinois-representative-maurice-west-announces-re-election-campaign-67th-district/ |access-date=August 9, 2025 |work=[[WIFR-LD]] |date=August 6, 2025 |language=en}}</ref>
+
+==District 68==
+The incumbent is Democrat [[Dave Vella]], who is running for re-election.<ref>{{cite news |last1=Johnston |first1=Ryan |title=Illinois Rep. Dave Vella announces re-election campaign |url=https://www.mystateline.com/news/illinois-representative-vella-reelection/ |access-date=September 2, 2025 |work=[[WTVO]] |date=August 19, 2025}}</ref>
+
+==District 69==
+The incumbent is Republican [[Joe Sosnowski]], who has not yet stated if he will run for re-election in 2026.
+
+==District 70==
+The incumbent is Republican [[Jeff Keicher]], who is running for re-election.<ref>{{cite news |last1=Rettke |first1=Kelsey |title=GOP State Rep. Jeff Keicher to seek reelection in 2026 |url=https://www.dailyherald.com/20250706/news/gop-state-rep-jeff-keicher-to-seek-reelection-in-2026/ |access-date=August 9, 2025 |work=Daily Herald |date=July 6, 2025}}</ref>
+
+==District 71==
+The incumbent is Republican [[Daniel Swanson]], who is running for re-election. Kermit Thomas is the presumptive [[Democratic Party (United States)|Democratic]] nominee <ref>{{cite news |title=Dan Swanson launches re-election campaign for Illinois' 71st District |url=https://www.wgil.com/2025/07/15/dan-swanson-launches-re-election-campaign-for-illinois-71st-district/ |access-date=August 9, 2025 |work=[[WGIL]] |date=July 15, 2025}}</ref>
+
+==District 72==
+The incumbent is Democrat [[Gregg Johnson (politician)|Gregg Johnson]], He will run for re-election in 2026.
+
+==District 73==
+The incumbent is Republican [[Ryan Spain]], who is running for re-election.<ref>{{cite news |last1=Katz |first1=Tom |title=Spain Announces Re-Election Bid |url=https://www.regionalmedianews.com/news/local/tricounties-local/spain-announces-re-election-bid/ |access-date=August 9, 2025 |work=Regional Media News |date=July 25, 2025}}</ref>
+
+==District 74==
+The incumbent is Republican [[Bradley Fritts]], who is running for re-election.<ref>{{cite news |title=Dixon’s Fritts will seek third term in Illinois House |url=https://www.shawlocal.com/sauk-valley/2025/07/15/dixons-fritts-will-seek-third-term-in-illinois-house/ |access-date=August 9, 2025 |work=Shaw Local News Network |date=July 15, 2025 |language=en}}</ref>
+
+==District 75==
+The incumbent is Republican [[Jed Davis (politician)|Jed Davis]], who is running for re-election.<ref>{{cite news |last1=Lissau |first1=Russell |title=Republican state lawmaker won't run for Congress in 14th District after all |url=https://www.dailyherald.com/20250630/us-congress-politics/republican-state-lawmaker-wont-run-for-congress-in-14th-district-after-all/ |access-date=June 30, 2025 |work=[[Daily Herald (Arlington Heights, Illinois)|Daily Herald]] |date=June 30, 2025}}</ref>
+
+==District 76==
+The incumbent is Democrat [[Murri Briel]], who is running for re-election.<ref name="auto4">Kruger, E. (2025, October 28). Local candidates for State Office had their first day of filing Monday. WSPY NEWS. https://www.wspynews.com/news/local/local-candidates-for-state-office-had-their-first-day-of-filing-monday/article_ab4609c9-c7e3-4223-ae03-06894b771fb4.html </ref>
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*[[Murri Briel]], incumbent State Representative<ref name="auto4"/>
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*Liz Bishop, resident of LaSalle, Illinois<ref>{{Cite web|url=https://electlizbishop.com/|title=Home|website=Liz Bishop for State Representative}}</ref>
+*Crystal Loughran, resident of Peru, Illinois<ref>{{Cite web|url=https://crystalloughran.com/|title=Crystal Loughran|first=Crystal|last=Loughran|website=Crystal Loughran}}</ref>
+
+==District 77==
+The incumbent is Democrat [[Norma Hernandez]], who has not yet stated if she will run for re-election in 2026.
+
+==District 78==
+The incumbent is Democrat [[Camille Lilly]], who has not yet stated if she will run for re-election in 2026.
+
+==District 79==
+The incumbent is Republican [[Jackie Haas (politician)|Jackie Haas]], who has not yet stated if she will run for re-election in 2026.
+
+==District 80==
+The incumbent is Democrat [[Anthony DeLuca (Illinois politician)|Anthony DeLuca]], who is running for re-election.<ref>{{cite news |title=Rep. Anthony DeLuca Announces Re-election Bid |url=https://www.enewspf.com/latest-news/rep-anthony-deluca-announces-re-election-bi/#gsc.tab=0 |access-date=August 9, 2025 |work=eNews Park Forest |date=August 4, 2025}}</ref>
+
+==District 81==
+The incumbent is Democrat [[Anne Stava-Murray]], who has not yet stated if she will run for re-election in 2026.
+
+==District 82==
+The incumbent is Republican [[Nicole La Ha]], who has not yet stated if she will run for re-election in 2026.
+
+==District 83==
+The incumbent is Democrat [[Matt Hanson (politician)|Matt Hanson]], who has not yet stated if he will run for re-election in 2026.
+
+==District 84==
+The incumbent is Democrat [[Stephanie Kifowit]], who is retiring to run for [[comptroller of Illinois]].<ref name="Kifowit">{{cite news |last1=Pearson |first1=Rick |title=State Rep. Stephanie Kifowit joins growing Democratic field running for Illinois comptroller |url=https://www.chicagotribune.com/2025/08/11/stephanie-kifowit-running-comptroller/ |access-date=August 14, 2025 |work=Chicago Tribune |date=August 11, 2025}}</ref>
+
+{{Election box begin no change
+| title = Democratic primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Saba Haider
+| votes = 6,601
+| percentage = 63.5
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Illinois
+| candidate = Jared Ploger
+| votes = 3,794
+| percentage = 36.5
+}}
+{{Election box total no change
+| votes = 10,395
+| percentage = 100.0
+}}
+{{Election box end}}
+{{Election box begin no change
+| title = Republican primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Illinois Republican Party
+| candidate = Brian Scopa
+| votes = 2,794
+| percentage = 100
+}}
+{{Election box total no change
+| votes = 2,794
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 85==
+The incumbent is Democrat [[Dagmara Avelar]], who has not yet stated if she will run for re-election in 2026.
+
+==District 86==
+The incumbent is Democrat [[Lawrence M. Walsh Jr.]], who has not yet stated if he will run for re-election in 2026.
+
+==District 87==
+The incumbent is Republican [[Bill Hauter]], who has not yet stated if he will run for re-election in 2026.
+
+==District 88==
+The incumbent is Republican [[Regan Deering]], who is running for re-election.<ref>{{cite news |last1=Romano |first1=Lindsay |title=Regan Deering Announces Re-Election Campaign for State Representative |url=https://nowdecatur.com/2025/06/30/regan-deering-announces-re-election-campaign-for-state-representative/ |access-date=August 9, 2025 |work=[[WSOY (AM)|NowDecatur.com]] |date=June 30, 2025 |language=en}}</ref>
+
+==District 89==
+The incumbent is Republican [[Tony McCombie]], who is running for re-election.<ref>{{cite news |title=Tony McCombie to run for reelection |url=https://www.kwqc.com/2025/06/24/tony-mccombie-run-reelection/ |access-date=August 9, 2025 |work=[[KWQC-TV]] |date=June 24, 2025 |language=en}}</ref>
+
+==District 90==
+The incumbent is Republican [[John Cabello]], who is running for re-election.<ref>{{cite news |last1=Clark |first1=John |title=John Cabello seeks re-election in 2026 Illinois State race |url=https://www.mystateline.com/news/local-news/john-cabello-announces-2026-campaign/ |access-date=August 9, 2025 |work=[[WTVO]] |date=June 25, 2025}}</ref>
+
+==District 91==
+The incumbent is Democrat [[Sharon Chung]], who has not yet stated if she will run for re-election in 2026.
+
+==District 92==
+The incumbent is Democrat [[Jehan Gordon-Booth]], who has not yet stated if she will run for re-election in 2026.
+
+==District 93==
+The incumbent is Republican [[Travis Weaver]], who has not yet stated if he will run for re-election in 2026.
+
+==District 94==
+The incumbent is Republican [[Norine Hammond]], who is running for re-election.<ref>{{cite news |title=Hammond announces reelection campaign for Illinois 94th District |url=https://www.whig.com/news/elections/hammond-announces-reelection-campaign-for-illinois-94th-district/article_d616054e-942a-47f6-a2d7-3e9951d239c9.html |access-date=August 9, 2025 |work=Herald-Whig |date=July 7, 2025 |language=en}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*Norine Hammond, incumbent state representative<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=69mvOBh4MTPNIurkb5oZMg==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+*Joshua S. Higgins, member of the West Central School Board<ref>{{Cite web|url=https://www.higginsforrep.com/|title=Higgins For Rep|website=Higgins For Rep}}</ref>
+*Bailey Templeton, state organizer for You Are The Power<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=P6s1AvT8/9V7v5PBcNHh/g==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+==District 95==
+The incumbent is Republican [[Michael Coffey (Illinois politician)|Michael Coffey]], who has not yet stated if he will run for re-election in 2026.
+
+==District 96==
+The incumbent is Democrat [[Sue Scherer]], who has not yet stated if she will run for re-election in 2026.
+
+==District 97==
+The incumbent is Democrat [[Harry Benton]], who has not yet stated if he will run for re-election in 2026.
+
+==District 98==
+The incumbent is Democrat [[Natalie Manley]], who has not yet stated if she will run for re-election in 2026.
+
+==District 99==
+The incumbent is Republican [[Kyle Moore (politician)|Kyle Moore]], who is running for re-election.<ref>{{cite news |last1=Louis |first1=Jayla |title=Illinois State Rep. Moore announces reelection campaign |url=https://www.wgem.com/2025/07/02/illinois-state-rep-moore-announces-reelection-campaign/ |access-date=August 9, 2025 |work=[[WGEM-TV]] |date=July 2, 2025 |language=en}}</ref>
+
+==District 100==
+The incumbent is Republican [[C. D. Davidsmeyer]], who is running for re-election.<ref>{{cite news |last1=McDaniel-Ogletree |first1=Samantha |title=State Rep. C.D. Davidsmeyer to seek reelection in 2026 |url=https://www.myjournalcourier.com/news/article/c-d-davidsmeyer-seek-reelection-2026-20763736.php |access-date=August 9, 2025 |work=My Journal Courier |date=July 10, 2025}}</ref>
+
+==District 101==
+The incumbent is Republican [[Chris Miller (politician)|Chris Miller]], who is running for re-election.<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=ks9EtsV3wcfRCtY0n1qIhw==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*Douglas Fagan<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=wgpIrs/QT1kaJQMCVHW4xA==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+
+==District 102==
+The incumbent is Republican [[Adam Niemerg]], who has not yet stated if he will run for re-election in 2026.
+
+==District 103==
+The incumbent is Democrat [[Carol Ammons]], who has not yet stated if she will run for re-election in 2026.
+
+==District 104==
+The incumbent is Republican [[Brandun Schweizer]], who is running for re-election<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=oZKhQ7q9DvYtwN1MiXWg4g==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*Mary Catherine Roberson<ref>TAYLOR, L. (2025, August 22). Roberson announces campaign for State House seat. Gazette. https://www.news-gazette.com/news/roberson-announces-campaign-for-state-house-seat/article_eb9b0d1b-bd06-4a57-a30d-363c238ffb79.html</ref>
+
+==District 105==
+The incumbent is Republican [[Dennis Tipsword]], who is retiring to run for [[Woodford County, Illinois|Woodford County]] sheriff.<ref name="Tipsword">{{cite news |last1=Stein |first1=Steve |title=State Rep. Dennis Tipsword reverses reelection plan, will run for Woodford County sheriff |url=https://www.northernpublicradio.org/illinois/2025-08-01/state-rep-dennis-tipsword-reverses-reelection-plan-will-run-for-woodford-county-sheriff |access-date=August 9, 2025 |work=[[WCBU]] |date=August 1, 2025 |language=en}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Tim Ruestman, Woodford County Coroner<ref>Hughes, V. (2025, August 6). Woodford County coroner Tim Ruestman to run for State representative. WGLT. https://www.wglt.org/local-news/2025-08-05/woodford-county-coroner-tim-ruestman-to-run-for-state-representative </ref>
+{{Election box begin no change
+| title = Republican primary results<ref name=ILPrimary>{{Cite web|title=Election Results: 2026 General Primary|last=Illinois State Board of Elections|url=https://www.elections.il.gov/ElectionOperations/ElectionVoteTotals.aspx?ID=Z2J%2fvYpKX8w%3d&OfficeType=TPsWaFcg2f%2bZHFrYI%2b6FR0aY47e3tS2y}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Illinois Republican Party
+| candidate = Tim Ruestman
+| votes = 8,617
+| percentage = 100.0
+}}
+{{Election box total no change
+| votes = 8,617
+| percentage = 100.0
+}}
+{{Election box end}}
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*Lisa Diana Tejeda<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=/v/CG6IBPeK6kCapZvkPmg==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+
+==District 106==
+The incumbent is Republican [[Jason Bunting]], who is running for re-election.<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=SPqRrYBpm26dPLb22sFitA==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+
+==District 107==
+The incumbent is Republican [[Brad Halbrook]], who is running for re-election.<ref name="auto3">{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=d1oaL+M1inLu4lZ8DPYaiQ==&ElectionID=Z2J/vYpKX8w=|title=Error Display|website=www.elections.il.gov}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*[[Brad Halbrook]], incumbent state representative<ref name="auto3"/>
+*John Hauge, engineer<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=ql8p92W3u2WIUeJQQb/B2w==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+
+==District 108==
+The incumbent is Republican [[Wayne Rosenthal (politician)|Wayne Rosenthal]], who is running for re-election.<ref>{{cite news |last1=Crawford |first1=Sean |title=Rosenthal to seek reelection to the Illinois House |url=https://www.nprillinois.org/government-politics/2025-07-16/rosenthal-to-seek-reelection-to-the-illinois-house |access-date=August 9, 2025 |work=NPR Illinois |date=July 16, 2025 |language=en}}</ref>
+
+==District 109==
+The incumbent is Republican [[Charles Meier]], who is running for re-election.<ref name="auto">{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=IjbhkpR9uOtpXPjiSwyA+A==&ElectionID=Z2J/vYpKX8w=|title=Error Display|website=www.elections.il.gov}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*[[Charles Meier]], incumbent state representative<ref name="auto"/>
+*Zachary Meyer, attorney<ref>Wimberly, C. (2025, July 11). Candidate announcement for State Representative in Illinois’ 109th District, Zachery Meyer. South Central Illinois’ News, Sports and Weather Station. https://southernillinoisnow.com/2025/07/11/candidate-announcement-for-state-representative-in-illinois-109th-district-zachery-meyer-07-11-12/</ref>
+==District 110==
+The incumbent is Republican [[Blaine Wilhour]], who is running for re-election.<ref>{{cite news |last1=Sapp |first1=Greg |title=Wilhour to Seek Re-Election in 2026 |url=https://www.thexradio.com/news/local-news/18927-wilhour-to-seek-re-election-in-2026/ |access-date=September 22, 2025 |work=[[WXEF]] |date=September 19, 2025}}</ref>
+
+==District 111==
+The incumbent is Republican [[Amy Elik]], who is running for re-election.<ref>{{cite news |last1=Stewart |first1=Stephen |title=State Representative Amy Elik Announces Re-Election Campaign "I'll Keep Fighting for Taxpayers & Protecting Our Values" |url=https://www.riverbender.com/news/details/state-representative-amy-elik-announces-reelection-campaign-ill-keep-fighting-for-taxpayers--protecting-our-values-83743.cfm |access-date=August 9, 2025 |work=RiverBender.com |date=June 24, 2025}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*Rosetta Brown, Alton Alderwoman of the Fourth Ward<ref>Sinks, S. (2025, November 28). Alton Alderwoman Rosie Brown outlines goals for State representative campaign. Riverbender. https://www.riverbender.com/news/details/alton-alderwoman-rosie-brown-outlines-goals-for-state-representative-campaign-88619.cfm ''RiverBender.com''. Retrieved November 28, 2025.</ref>
+
+==District 112==
+The incumbent is Democrat [[Katie Stuart (politician)|Katie Stuart]], who has not yet stated if she will run for re-election in 2026.
+
+==District 113==
+The incumbent is Democrat [[Jay Hoffman (politician)|Jay Hoffman]], who has not yet stated if he will run for re-election in 2026.
+
+==District 114==
+The incumbent is Republican [[Kevin Schmidt (politician)|Kevin Schmidt]], who has not yet stated if he will run for re-election in 2026.
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*George McClellan, Jr.<ref>{{Cite web|url=https://www.elections.il.gov/ElectionOperations/CandidateDetailEO.aspx?CandidateID=5fAmAU1nLqm4QRDIu8urpA==&ElectionID=Z2J/vYpKX8w=|title=Candidate Detail EO|website=www.elections.il.gov}}</ref>
+
+==District 115==
+The incumbent is Republican [[David Friess]], who has not yet stated if he will run for re-election in 2026.
+
+==District 116==
+The incumbent is Republican [[Dave Severin]], who has not yet stated if he will run for re-election in 2026.
+
+==District 117==
+The incumbent is Republican [[Patrick Windhorst]], who has not yet stated if he will run for re-election in 2026.
+
+==District 118==
+The incumbent is Republican [[Paul Jacobs (politician)|Paul Jacobs]], who is retiring to run for state senator in District 59.<ref name="Jacobs118" /> Jacobs resigned to be appointed to the [[Illinois State Senate]] and was replaced by [[Scott Doody]], who had won the Republican primary for the general election.<ref>{{cite web|url=https://www.wsiu.org/politics-elections/2026-06-25/scott-doody-sworn-in-as-state-representative-for-118th-district|title=Scott Doody sworn in as State Representative for 118th District|first=Brad|last=Palmer|date=June 25, 2026|accessdate=June 27, 2026|website=[[WSIU-TV|WSIU]]}}</ref> 
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*[[Scott Doody]], Former Radio Host<ref>Palmer, B. (2025, September 22). An Anna Man is joining the race for the open 118th District House seat. WSIU. https://www.wsiu.org/politics-elections/2025-09-22/an-anna-man-is-joining-the-race-for-the-open-118th-district-house-seat</ref>
+*Dayton Loyd, Former Military Veteran<ref>{{Cite web|url=https://www.daytonloyd.com/|title=Dayton A Loyd For State Representative &#124; Support Trusted Leadership Today|website=Dayton A Loyd For State Representative}}</ref>
+*Harold J. Visser<ref>{{Cite web|url=https://www.haroldjvisser.com/|title=Harold for Illinois Representative|website=Harold for IL Rep}}</ref>
+
+====Withdrawn====
+*Joe DeBose, Former Illinois Army National Guard<ref>Pfingsten, P. (2026, January 7). DeBose withdraws from House race. The Illinoize. https://www.theillinoize.com/articles/debose-withdraws-from-house-race </ref>
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*Chip Markel, Former Military Veteran<ref>{{Cite web|url=https://chipforstaterep.com/meet-chip/|title=Meet Chip Markel}}</ref>
+
+==References==
+{{reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 1st district candidates'''
+*[https://www.aaronortiz.org/ Aarón Ortíz (D)]
+'''Official campaign websites for 2nd district candidates'''
+*[https://lisaforstatehouse.com/ Elizabeth Hernandez (D)]
+'''Official campaign websites for 3rd district candidates'''
+*[https://www.delgadoforstaterep.com Eva-Dina Delgado (D)]
+'''Official campaign websites for 4th district candidates'''
+*[https://www.lilianforstaterep.com Lilian Jiménez (D)]
+'''Official campaign websites for 5th district candidates'''
+*[https://kim4staterep.com Kimberly du Buclet (D)]
+'''Official campaign websites for 7th district candidates'''
+*[https://www.votechriswelch.com/ Chris Welch (D)]
+'''Official campaign websites for 8th district candidates'''
+*[https://shantelforstaterep.com Shantel Franklin (D)]
+'''Official campaign websites for 10th district candidates'''
+*[http://www.friends4jawaharial.com/ Jawaharial Omar Williams (D)]
+'''Official campaign websites for 12th district candidates'''
+*[https://www.paulforillinois.com/ Paul Kendrick (D)]
+*[https://kumarforil12.com/ Justin Kumar (R)]
+'''Official campaign websites for 13th district candidates'''
+*[https://www.demiforillinois.com/ Demi Palecek (D)]
+'''Official campaign websites for 14th district candidates'''
+*[https://www.citizensforcassidy.com/ Kelly Cassidy (D)]
+'''Official campaign websites for 15th district candidates'''
+*[https://www.kellyfor15.com/ Michael Kelly (D)]
+'''Official campaign websites for 17th district candidates'''
+*[https://www.jim4hd17.com/ Jim Geldermann (R)]
+*[https://www.jenggforrep.com/ Jennifer Gong-Gershowitz (D)]
+'''Official campaign websites for 18th district candidates'''
+*[https://www.robynforrep.com/ Robyn Gabel (D)]
+'''Official campaign websites for 19th district candidates'''
+*[https://www.lindseylapointe.com/ Lindsey LaPointe (D)]
+*[https://www.jzfor19.com/ John Zimmers (R)]
+'''Official campaign websites for 20th district candidates'''
+*[https://repbradstephens.com/ Brad Stephens (R)]
+'''Official campaign websites for 21st district candidates'''
+*[https://www.rashidforillinois.com/ Abdelnassir Rashid (D)]
+*[https://www.teamericsu.com/ Eric Su (R)]
+'''Official campaign websites for 22nd district candidates'''
+*[https://www.friendsofrepangie.com/ Angelica Guerrero-Cuellar (D)]
+'''Official campaign websites for 23rd district candidates'''
+*[https://www.edgargonzalezjr.com/ Edgar Gonzalez Jr. (D)]
+'''Official campaign websites for 24th district candidates'''
+*[https://www.theresamah.com/ Theresa Mah (D)]
+'''Official campaign websites for 25th district candidates'''
+*[https://www.citizensforantoinette.com/ Antoinette Simmons (R)]
+'''Official campaign websites for 26th district candidates'''
+*[https://www.kambuckner.com/ Kambium Buckner (D)]
+'''Official campaign websites for 27th district candidates'''
+*[https://www.justinslaughterforstaterep.com/ Justin Slaughter (D)]
+'''Official campaign websites for 29th district candidates'''
+*[https://www.thaddeusjonesforstaterep.com/ Thaddeus Jones (D)]
+*[https://wilsonil29.com/ Monet Wilson (I)]
+'''Official campaign websites for 31st district candidates'''
+*[https://www.drmikecrawford.com/ Michael Crawford (D)]
+'''Official campaign websites for 32nd district candidates'''
+*[https://www.lisadavisforstaterepresentative.com/ Lisa Davis (D)]
+'''Official campaign websites for 33rd district candidates'''
+*[https://www.ilevans.com/ Marcus Evans (D)]
+'''Official campaign websites for 34th district candidates'''
+*[https://www.cleopatracowley34.com/ Cleopatra Cowley (D)]
+'''Official campaign websites for 35th district candidates'''
+*[https://www.repdaviddewar.com/ David Dewar (R)]
+*[https://maryegill.com/ Mary Gill (D)]
+'''Official campaign websites for 36th district candidates'''
+*[https://www.rickryan36district.com/ Rick Ryan (D)]
+*[https://www.shep4staterep.com/ David Sheppard (R)]
+'''Official campaign websites for 39th district candidates'''
+*[https://www.willguzzardi.com/ Will Guzzardi (D)]
+'''Official campaign websites for 40th district candidates'''
+*[https://www.miguelfor40.org/ Miguel Alvelo-Rivera (D)]
+'''Official campaign websites for 41st district candidates'''
+*[https://ajayforilhouse41.com/ Ajay Gupta (R)]
+*[https://www.janetforillinois.com/ Janet Yang Rohr (D)]
+'''Official campaign websites for 42nd district candidates'''
+*[https://delarosaforillinois.com/ Margaret DeLaRosa (D)]
+*[https://www.trussellforillinois.com/ Stephanie Trussell (R)]
+'''Official campaign websites for 43rd district candidates'''
+*[https://annamoeller.org/ Anna Moeller (D)]
+'''Official campaign websites for 44th district candidates'''
+*[https://www.ralphforillinois.com/ Ralph Black (R)]
+'''Official campaign websites for 45th district candidates'''
+*[https://www.martiforil45.com/ Martha Deuter (D)]
+*[https://gina4illinois.com/ Gina Parrilli (R)]
+'''Official campaign websites for 46th district candidates'''
+*[https://blairsherlockfor46.com/ Diane Blair-Sherlock (D)]
+'''Official campaign websites for 47th district candidates'''
+*[https://ericaforil47.com/ Erica Bray-Parker (D)]
+*[https://www.robertforillinois.com/ Robert Vrankovich (R)]
+'''Official campaign websites for 48th district candidates'''
+*[https://www.zahorakforil48.com/ Amanda Zahorak (D)]
+*[https://www.jennifersanalitro.com/ Jennifer Sanalitro (R)]
+'''Official campaign websites for 49th district candidates'''
+*[https://jp4il.com/ John Paul Augustynowicz (R)]
+*[https://www.votemaura.com/ Maura Hirschauer (D)]
+'''Official campaign websites for 50th district candidates'''
+*[https://www.friendsofbarbarahernandez.com/ Barbara Hernandez (D)]
+'''Official campaign websites for 51st district candidates'''
+*[https://jennylevin.com/ Jenny Levin (D)]
+*[https://www.loriforillinois.com/ Lori Smith (R)]
+'''Official campaign websites for 52nd district candidates'''
+*[https://martyforillinois.com/ Martin McLaughlin (R)]
+*[https://www.mariafor52.com/ Maria Peterson (D)]
+'''Official campaign websites for 53rd district candidates'''
+*[https://www.bauerfor53.com/ Elizabeth Bauer (R)]
+*[https://www.grasseforstaterep.com/ Nicolle Grasse (D)]
+'''Official campaign websites for 54th district candidates'''
+*[https://marybethcanty.com/ Mary Beth Canty (D)]
+*[https://www.citizensforjosephtracy.com/ Joseph Tracy (R)]
+'''Official campaign websites for 55th district candidates'''
+*[https://www.josephforillinois.com/ Joseph Johnson (R)]
+'''Official campaign websites for 56th district candidates'''
+*[https://www.votemichelle.org/ Michelle Mussman (D)]
+*[https://readforil56.com/ Rhys Read (R)]
+'''Official campaign websites for 57th district candidates'''
+*[https://behrforillinois.com/ Daniel Behr (R)]
+*[https://tracyforrep.com/ Tracy Katz Muhl (D)]
+'''Official campaign websites for 58th district candidates'''
+*[https://www.bobmorganforillinois.com/ Bob Morgan (D)]
+'''Official campaign websites for 59th district candidates'''
+*[https://www.danieldidech.com/ Daniel Didech (D)]
+'''Official campaign websites for 60th district candidates'''
+*[https://www.voteritamayfield.com/ Rita Mayfield (D)]
+'''Official campaign websites for 61st district candidates'''
+*[https://www.votejoycemason.com/ Joyce Mason (D)]
+'''Official campaign websites for 62nd district candidates'''
+*[https://laurafaverdias.com/ Laura Dias (D)]
+'''Official campaign websites for 63rd district candidates'''
+*[https://ilikereick.com/ Steven Reick (R)]
+'''Official campaign websites for 64th district candidates'''
+*[https://ajforstaterep.com/ AJ Johnson (D)]
+'''Official campaign websites for 65th district candidates'''
+*[https://www.votericky.com/ Ricky Rivard (D)]
+*[https://ugasteforillinois.com/ Dan Ugaste (R)]
+'''Official campaign websites for 66th district candidates'''
+*[https://citizensforsuzanneness.com/ Suzanne Ness (D)]
+*[https://www.laurieparman.info/ Laurie Parman (R)]
+'''Official campaign websites for 67th district candidates'''
+*[https://www.mauricewest.com/ Maurice West II (D)]
+'''Official campaign websites for 68th district candidates'''
+*[https://kathyeaston.com/ Kathy Easton (R)]
+*[https://www.davevella.com/ Dave Vella (D)]
+'''Official campaign websites for 69th district candidates'''
+*[https://pete4illinois.com/ Peter Janko (D)]
+*[https://joesosnowski.com/ Joe Sosnowski (R)]
+'''Official campaign websites for 70th district candidates'''
+*[https://veronica4il.com/ Veronica Garcia-Martinez (D)]
+*[https://keicherforrep.com/ Jeff Keicher (R)]
+'''Official campaign websites for 71st district candidates'''
+*[https://swansonstrongil.com/ Daniel Swanson (R)]
+*[https://kermitforillinois.com/ Kermit Thomas (D)]
+'''Official campaign websites for 72nd district candidates'''
+*[https://gregg4illinois.com/ Gregg Johnson (D)]
+'''Official campaign websites for 73rd district candidates'''
+*[https://www.doplerforillinois.com/ Nicole Dopler (D)]
+*[https://www.ryanspain.com/ Ryan Spain (R)]
+'''Official campaign websites for 74th district candidates'''
+*[https://fritts4rep.com/ Brad Fritts (R)]
+'''Official campaign websites for 75th district candidates'''
+*[https://jedforfreedom.com/ Jed Davis (R)]
+*[https://votemccree.com/ Caroline McCree (D)]
+'''Official campaign websites for 76th district candidates'''
+* [https://electlizbishop.com/ Liz Bishop (R)]
+* [https://staterepbriel.com/ Murri Briel (D)]
+'''Official campaign websites for 77th district candidates'''
+*[https://www.normaforstaterep.com/ Norma Hernandez (D)]
+'''Official campaign websites for 79th district candidates'''
+*[https://votejackie.com/ Jackie Haas (R)]
+'''Official campaign websites for 80th district candidates'''
+*[https://www.beatyforillinois.com/ Adam Beaty (R)]
+'''Official campaign websites for 81st district candidates'''
+*[https://hois4staterep.com/ Laura Hois (R)]
+*[https://www.teamstavamurray.com/ Anne Stava (D)]
+'''Official campaign websites for 82nd district candidates'''
+*[https://nicoleforillinois.org/ Nicole La Ha (R)]
+'''Official campaign websites for 83rd district candidates'''
+*[https://votematthanson.com/ Matt Hanson (D)]
+*[https://www.jesserodriguez4il83.com/ Jesse Rodriguez (R)]
+'''Official campaign websites for 84th district candidates'''
+*[https://www.sabahaider.com/ Saba Haider (D)]
+*[https://scopaforillinois.com/ Brian Scopa (R)]
+'''Official campaign websites for 85th district candidates'''
+*[https://www.votedee85.com/ Dagmara Avelar (D)]
+'''Official campaign websites for 86th district candidates'''
+*[https://friendsforlarrywalshjr.com/ Lawrence Walsh Jr. (D)]
+'''Official campaign websites for 87th district candidates'''
+*[https://www.hauterforrep.com/ Bill Hauter (R)]
+'''Official campaign websites for 88th district candidates'''
+*[https://www.reganforillinois.com/ Regan Deering (R)]
+'''Official campaign websites for 89th district candidates'''
+*[https://www.mccombieforillinois.com/ Tony McCombie (R)]
+'''Official campaign websites for 90th district candidates'''
+*[https://johncabello.com/ John Cabello (R)]
+'''Official campaign websites for 91st district candidates'''
+*[https://www.chungforillinois.com/ Sharon Chung (D)]
+'''Official campaign websites for 94th district candidates'''
+* [https://www.higginsforrep.com/ Josh Higgins (R)]
+'''Official campaign websites for 95th district candidates'''
+*[https://www.repmikecoffey.com/ Mike Coffey (R)]
+'''Official campaign websites for 97th district candidates'''
+*[https://www.jdhfor97.com/ Jessica Dixon Heitman (D)]
+*[https://www.gabbyforillinois.com/ Gabby Shanahan (R)]
+'''Official campaign websites for 98th district candidates'''
+*[https://nonaparker4stsaterep.com/ Nona Parker (R)]
+'''Official campaign websites for 99th district candidates'''
+*[https://www.moore4illinois.com/ Kyle Moore (R)]
+'''Official campaign websites for 101st district candidates'''
+*[https://dougfagan.com/ Douglas Fagan (D)]
+'''Official campaign websites for 102nd district candidates'''
+*[https://niemergforstaterep.com/ Adam Niemerg (R)]
+'''Official campaign websites for 103rd district candidates'''
+*[https://www.carolammonsforillinois.com/ Carol Ammons (D)]
+'''Official campaign websites for 104th district candidates'''
+*[https://www.robersonforillinois.com/ Mary Catherine Roberson (D)]
+*[https://brandun4il.com/ Brandun Schweizer (R)]
+'''Official campaign websites for 105th district candidates'''
+*[https://www.timruestman.com/ Tim Ruestman (R)]
+'''Official campaign websites for 107th district candidates'''
+*[https://www.bradhalbrook.com/ Brad Halbrook (R)]
+'''Official campaign websites for 109th district candidates'''
+*[https://www.charliemeier.org/ Charles Meier (R)]
+'''Official campaign websites for 110th district candidates'''
+*[https://wilhour4il.com/ Blaine Wilhour (R)]
+'''Official campaign websites for 111th district candidates'''
+*[https://www.rosiebrownforillinoisstaterep111.com/ Rosetta Brown (D)]
+*[https://www.amyelik.com/ Amy Elik (R)]
+'''Official campaign websites for 112th district candidates'''
+*[https://www.fordforus.com/ Jimmy Ford (R)]
+*[https://www.stuartforilrep.com/ Katie Stuart (D)]
+'''Official campaign websites for 113th district candidates'''
+*[https://hoffmanfor113.com/ Jay Hoffman (D)]
+'''Official campaign websites for 114th district candidates'''
+*[https://schmidtforil.com/ Kevin Schmidt (R)]
+'''Official campaign websites for 116th district candidates'''
+*[https://daveseverin.com/ Dave Severin (R)]
+'''Official campaign websites for 117th district candidates'''
+*[https://www.votewindhorst.com/ Patrick Windhorst (R)]
+'''Official campaign websites for 118th district candidates'''
+* [https://chipforstaterep.com/ Chip Markel (D)]
+{{div col end}}
+
+{{2026 United States elections}}
+{{Illinois elections}}
+
+[[Category:2026 Illinois elections|House of Representatives]]
+[[Category:2026 state legislature elections in the United States|Illinois House]]
+[[Category:Illinois House of Representatives elections]]

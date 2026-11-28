@@ -1,0 +1,1041 @@
+<!-- title: 2026 Washington State Senate election -->
+{{Short description|None}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = Washington State Senate elections, 2026
+| country = Washington
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Washington State Senate election
+| previous_year = 2024
+| next_election = 2028 Washington State Senate election
+| next_year = 2028
+| seats_for_election = 24 of 49 seats in the [[Washington State Senate]]
+| majority_seats = 25
+| election_date = November 3, 2026
+| image1 = Jamie Pedersen (cropped).jpg
+| leader1 = [[Jamie Pedersen]]
+| party1 = Washington State Democratic Party
+| leaders_seat1 = [[Washington's 43rd legislative district|43rd]]–[[Seattle]]
+| seats_before1 = 30
+| seats1 = 
+| seat_change1 = 
+| seats_needed1 = {{steady}}
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = JohnBraun.png
+| leader2 = [[John Braun]]
+| party2 = Washington State Republican Party
+| leaders_seat2 = [[Washington's 20th legislative district|20th]]–[[Centralia, Washington|Centralia]]
+| seats_before2 = 19
+| seats2 = 
+| seat_change2 = 
+| seats_needed2 = {{increase}} 6
+| popular_vote2 = 
+| percentage2 =
+| map_image = 2026 Washington State Senate election map.svg
+| map_size = 
+| map_caption = {{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring}}<br />{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}} 
+| swing2 = 
+| title = [[Majority leader|Majority Leader]]
+| before_election = [[Jamie Pedersen]]
+| before_party = [[Democratic Party (United States)|Democratic]]
+| after_election = [[Jamie Pedersen]]
+| after_party = [[Democratic Party (United States)|Democratic]]
+}}
+{{ElectionsWA}}
+The '''2026 Washington State Senate election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect 24 of the 49 the members of the [[Washington State Senate]] in the [[U.S. state]] of [[Washington (state)|Washington]]'s [[Washington legislative districts|legislative districts]] to serve a four-year term.<ref>{{Cite web |title=Washington State Senate elections, 2026 |url=https://ballotpedia.org/Washington_State_Senate_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref>
+
+Elections will be held concurrently with the [[2026 United States elections|2026 US midterm election]], as well as elections to the [[2026 United States House of Representatives elections in Washington|US House of Representatives]], Washington [[2026 Washington House of Representatives election|State House]], [[2026 Washington Supreme Court election|Washington Supreme Court]], and various county and local offices.<ref>{{Cite web |title=Scheduled Races |url=https://voter.votewa.gov/ScheduledRaces.aspx?y=2026&c=99 |access-date=2026-04-07 |website=voter.votewa.gov}}</ref> [[Primary election|Primary elections]] will be held on August 4, 2026 using a [[top-two primary]] where all candidates are listed on the same ballot and the two candidates with the most votes advance to the [[general election]].<ref>{{Cite web |last=Sharille |date=2026-02-27 |title=The 2026 Midterms: Key Dates and Events • Bipartisan Policy Center |url=https://bipartisanpolicy.org/article/the-2026-midterms-key-dates-and-events/ |access-date=2026-04-07 |website=Bipartisan Policy Center |language=en-US}}</ref><ref>{{Cite web |title=Top Two Primary: FAQs for Candidates {{!}} WA Secretary of State |url=https://www.sos.wa.gov/elections/candidates/frequently-asked-questions/top-two-primary-faqs-candidates |access-date=2026-04-07 |website=www.sos.wa.gov}}</ref>
+
+This will be the first electoral cycle for this cohort of State Senators using the new legislative district boundaries after the court ordered [[Washington State Redistricting Commission#Soto Palmer v. Hobbs|redistricting in 2024]]. The redistricting was triggered when [[United States district court|U.S. District Court]] Judge for the [[United States District Court for the Western District of Washington|Western District of Washington]] [[Robert S. Lasnik|Robert Lasnik]] ruled that the [[Washington's 15th legislative district|15th District]] as it was drawn in 2022 was in violation of the [[Voting Rights Act of 1965]].<ref name=":7">{{Cite web |date=2024-03-16 |title=Judge OKs new WA legislative map |url=https://www.seattletimes.com/seattle-news/politics/judge-approves-new-wa-legislative-map-to-give-latinos-more-voting-power/ |access-date=2026-02-06 |website=The Seattle Times |language=en-US}}</ref> The seats up for election in the State Senate in 2026 that had boundary changes due to this redistricting are [[Washington's 7th legislative district|District 7]], [[Washington's 8th Legislative District|District 8]], [[Washington's 13th legislative district|District 13]], [[Washington's 15th legislative district|District 15]], and [[Washington's 31st legislative district|District 31]].<ref name=":8">{{Cite web |last=Cornfield |first=Jerry |date=2024-05-08 |title=Washington Republicans wrestle with realities of a redrawn political map • Washington State Standard |url=https://washingtonstatestandard.com/2024/05/07/washington-republicans-wrestle-with-realities-of-a-redrawn-political-map/ |access-date=2026-02-06 |website=Washington State Standard |language=en-US}}</ref>
+
+== Partisan background ==
+Of the State Senate seats that are up for election in 2026, only the [[Washington's 35th legislative district|35th District]] is held by a [[Republican Party (United States)|Republican]] in a legislative district that [[Kamala Harris]] won in [[2024 United States presidential election in Washington (state)|2024]]. In addition, of the districts with a Senator up for election in 2026, only the [[Washington's 26th legislative district|26th District]] has a member of the [[Washington House of Representatives|State House]] from the same district who is of a different party than the incumbent State Senator.
+
+All other districts up for election in 2026 are represented by the party whose presidential nominee carried the district in 2024 and are of the same political party as both members of the State House from their district.
+[[File:24wapresbyld.svg|center|thumb|250x250px|{{col-begin}} {{col-2}} '''Harris''' {{legend|#B5C8ED|40–50%}} {{legend|#8EABE3|50–60%}} {{legend|#678DD8|60–70%}} {{legend|#3F6FCE|70–80%}} {{legend|#2F56A3|80–90%}} {{legend|#1F3E7A|90–100%}} {{col-2}} '''Trump''' {{legend|#F1B6B4|40–50%}} {{legend|#EE8984|50–60%}} {{legend|#E65650|60–70%}} {{col-end}}]]On April 16th, 2026, the [[Republican State Leadership Committee]] (RSLC) announced that they would be investing in Washington state legislative races to protect incumbents and flip seats. They did not announce investments in any specific races at that time.<ref>{{Cite news |last=Vakil |first=Caroline |date=April 16, 2026 |title=Republicans announce 2026 target map for state legislatures, highlight redistricting |url=https://thehill.com/homenews/state-watch/5834102-republican-state-legislatures-redistricting/ |access-date=April 20, 2026 |work=[[The Hill (newspaper)|The Hill]]}}</ref><ref>{{Cite web |last=Jorge-Tuñón |first=Edith |date=April 16, 2026 |title=RSLC Announces State Legislative Targets for 2026 |url=https://thehill.com/wp-content/uploads/sites/2/2026/04/RSLC_2026Targets5.pdf |access-date=April 20, 2026 |website=[[The Hill (newspaper)|The Hill]]}}</ref>
+
+== Outgoing incumbents ==
+
+=== Retirements ===
+
+# [[Washington's 8th legislative district|District 8]]: [[Matt Boehnke]] (R) is retiring to [[2026 United States House of Representatives elections in Washington#District 4|run for Congress]].<ref name=":5">{{cite news |last1=Cornfield |first1=Jerry |title=State senator is latest Republican to join central WA congressional race |url=https://washingtonstatestandard.com/2026/01/22/state-senator-is-latest-republican-to-join-central-wa-congressional-race/ |access-date=January 23, 2026 |work=[[Washington State Standard]] |date=January 22, 2026}}</ref>
+# [[Washington's 13th legislative district|District 13]]: [[Judy Warnick]] (R) is retiring<ref name=":9">{{Cite web |last=Herald |first=Cheryl Schweizer-Columbia Basin |date=2026-03-12 |title=State Sen. Judy Warnick announces retirement |url=https://www.yakimaherald.com/news/northwest/state-sen-judy-warnick-announces-retirement/article_cd7fa1fb-b02b-57ab-a187-a89a739a3227.html |access-date=2026-03-13 |website=Yakima Herald-Republic |language=en}}</ref>
+# [[Washington's 29th legislative district|District 29]]: [[Steve Conway (politician)|Steve Conway]] (D) is retiring.<ref name=":6">{{Cite web|title=Veteran Democratic state Sen. Steve Conway to retire from WA Legislature • Washington State Standard|url=https://washingtonstatestandard.com/briefs/veteran-democratic-state-sen-steve-conway-to-retire-from-wa-legislature/|website=Washington State Standard|access-date=2026-01-23|language=en-US}}</ref>
+# [[Washington's 37th legislative district|District 37]]: [[Rebecca Saldaña]] (D) is retiring to run for the [[King County Council]].<ref>{{Cite web |last=Goldstein-Street |first=Jake |date=2025-12-09 |title=WA state Sen. Rebecca Saldaña won’t seek reelection • Washington State Standard |url=https://washingtonstatestandard.com/2025/12/08/wa-state-sen-rebecca-saldana-wont-seek-reelection/ |access-date=2025-12-09 |website=Washington State Standard |language=en-US}}</ref>
+# [[Washington's 42nd legislative district|District 42]]: [[Sharon Shewmake]] (D) is retiring.<ref name=":3" />
+
+=== Incumbents running in a new district ===
+# [[Washington's 15th legislative district|District 15]]: [[Nikki Torres]] (R) is running in the [[Washington's 8th Legislative District|8th District]].<ref name=":5" />
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|}
+
+==Summary of results by district==
+
+* Districts not listed were not up for election in 2026. 
+* † Incumbent did not seek re-election in that seat.
+
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! {{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Dave's Redistricting |url=https://davesredistricting.org/maps#stats::bab1e382-9bf0-4d3f-84df-7310e9b04184 |access-date=June 29, 2026 |language=en}}</ref> !! Incumbent !! colspan="2" | Party !! Elected Senator !! colspan="2" | Outcome
+|-
+| [[Washington's 6th legislative district|6th]]
+| {{Shading PVI|R|10.9}}
+| {{sortname|Jeff|Holy}}
+| style="background:{{party color|Republican Party (United States)}};" |
+| [[Washington Republican Party|Rep]]
+| TBD
+|
+|
+|-
+| [[Washington's 7th legislative district|7th]]
+| {{Shading PVI|R|31.9}}
+| {{sortname|Shelly|Short}}
+| style="background:{{party color|Republican Party (United States)}};" |
+| [[Washington Republican Party|Rep]]
+| TBD
+|
+|
+|-
+| [[Washington's 8th legislative district|8th]]
+| {{Shading PVI|R|23.7}}
+| {{sortname|Matt|Boehnke}}†
+| style="background:{{party color|Republican Party (United States)}};" |
+| [[Washington Republican Party|Rep]]
+| TBD
+|
+|
+|-
+| [[Washington's 13th legislative district|13th]]
+| {{Shading PVI|R|28.0}}
+| {{sortname|Judy|Warnick}}†
+| style="background:{{party color|Republican Party (United States)}};" |
+| [[Washington Republican Party|Rep]]
+| TBD
+|
+|
+|-
+| [[Washington's 15th legislative district|15th]]
+| {{Shading PVI|R|23.5}}
+| {{sortname|Nikki|Torres}}†
+| style="background:{{party color|Republican Party (United States)}};" |
+| [[Washington Republican Party|Rep]]
+| TBD
+|
+|
+|-
+| [[Washington's 21st legislative district|21st]]
+| {{Shading PVI|D|36.5}}
+| {{sortname|Marko|Liias}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 26th legislative district|26th]]
+| {{Shading PVI|D|9.4}}
+| {{sortname|Deborah|Krishnadasan}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 29th legislative district|29th]]
+| {{Shading PVI|D|20.6}}
+| {{sortname|Steve|Conway|dab=politician}}†
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 30th legislative district|30th]]
+| {{Shading PVI|D|19.9}}
+| {{sortname|Claire|Wilson|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 31st legislative district|31st]]
+| {{Shading PVI|R|7.1}}
+| {{sortname|Phil|Fortunato}}
+| style="background:{{party color|Republican Party (United States)}};" |
+| [[Washington Republican Party|Rep]]
+| TBD
+|
+|
+|-
+| [[Washington's 32nd legislative district|32nd]]
+| {{Shading PVI|D|53.0}}
+| {{sortname|Jesse|Salomon}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 33rd legislative district|33rd]]
+| {{Shading PVI|D|36.2}}
+| {{sortname|Tina|Orwall}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 34th legislative district|34th]]
+| {{Shading PVI|D|69.6}}
+| {{sortname|Emily|Alvarado|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 35th legislative district|35th]]
+| {{Shading PVI|D|0.7}}
+| {{sortname|Drew|MacEwen}}
+| style="background:{{party color|Republican Party (United States)}};" |
+| [[Washington Republican Party|Rep]]
+| TBD
+|
+|
+|-
+| [[Washington's 36th legislative district|36th]]
+| {{Shading PVI|D|80.9}}
+| {{sortname|Noel|Frame}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 37th legislative district|37th]]
+| {{Shading PVI|D|73.3}}
+| {{sortname|Rebecca|Saldaña}}†
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 38th legislative district|38th]]
+| {{Shading PVI|D|19.2}}
+| {{sortname|June|Robinson}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 42nd legislative district|42nd]]
+| {{Shading PVI|D|9.8}}
+| {{sortname|Sharon|Shewmake}}†
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 43rd legislative district|43rd]]
+| {{Shading PVI|D|81.3}}
+| {{sortname|Jamie|Pedersen}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 44th legislative district|44th]]
+| {{Shading PVI|D|20.7}}
+| {{sortname|John|Lovick|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 45th legislative district|45th]]
+| {{Shading PVI|D|44.0}}
+| {{sortname|Manka|Dhingra}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 46th legislative district|46th]]
+| {{Shading PVI|D|78.3}}
+| {{sortname|Javier|Valdez}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 47th legislative district|47th]]
+| {{Shading PVI|D|15.1}}
+| {{sortname|Claudia|Kauffman}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+| [[Washington's 48th legislative district|48th]]
+| {{Shading PVI|D|44.9}}
+| {{sortname|Vandana|Slatter}}
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Washington Democratic Party|Dem]]
+| TBD
+|
+|
+|}
+
+==List of districts==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 6|District 6]] • [[#District 7|District 7]] • [[#District 8|District 8]] • [[#District 13|District 13]] • [[#District 15|District 15]] • [[#District 21|District 21]] • [[#District 26|District 26]] • [[#District 29|District 29]] • [[#District 30|District 30]] • [[#District 31|District 31]] • [[#District 32|District 32]] • [[#District 33|District 33]] • [[#District 34|District 34]] • [[#District 35|District 35]] • [[#District 36|District 36]] • [[#District 37|District 37]] • [[#District 38|District 38]] • [[#District 42|District 42]] • [[#District 43|District 43]] • [[#District 44|District 44]] • [[#District 45|District 45]] • [[#District 46|District 46]] • [[#District 47|District 47]] • [[#District 48|District 48]] __NOTOC__
+|}
+
+== District 6 ==
+The [[Washington's 6th legislative district|6th district]] is represented by Republican [[Jeff Holy]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+=== Candidates ===
+
+==== Advacned to general ====
+
+* [[Jeff Holy]] (Republican), incumbent state senator<ref>{{Cite web |title=Jeff Holy {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3296708 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+
+=== Endorsements ===
+{{Endorsements box|title=Jeff Holy (R)
+|list=
+;Organizations 
+*[[Mainstream Republicans of Washington]]<ref>https://www.washingtonmainstream.org/endorsements-1</ref>
+}}
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 6th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=[[Jeff Holy]] (incumbent)|votes=18,890|percentage=91.8}}
+{{Election box write-in with party link no change|votes=1,694|percentage=8.2}}
+{{Election box total no change|votes=20,584|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=[[Jeff Holy]] (incumbent)|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 7 ==
+The [[Washington's 7th legislative district|7th district]] is represented by Republican [[Shelly Short]], who is running for re-election.
+
+=== Candidates ===
+
+==== Advanced to general====
+
+* Ronald McCoy (Independent), former mayor of [[Chewelah, Washington|Chewelah]], [[Chewelah, Washington|Chewelah]] City Council member, and candidate for [[Washington House of Representatives|state house]] in the [[Washington's 7th legislative district|7th district]] in [[2024 Washington House of Representatives election#District 7|2024]]<ref name=":12" /><ref>{{Cite web |title=Ronald McCoy, a candidate for House Pos. 2, Legislative District 7 (Northeastern Washington) in the 2024 Washington Primary Election, Aug. 6 |url=https://www.spokesman.com/elections/2024/washington-primary-election-aug-6/candidates/ronald-mccoy/ |access-date=2026-05-05 |website=www.spokesman.com |language=en}}</ref>
+* [[Shelly Short]] (Republican), incumbent state senator<ref>{{Cite web |title=Shelly Short {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/689452 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+
+==== Eliminated in primary ====
+
+* Brandon Ray Medina (Republican)<ref>{{Cite web |title=Candidate Finance Report {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3391723 |access-date=2026-04-30 |website=www.pdc.wa.gov}}</ref>
+* David Swoap (Republican)<ref name=":12" />
+
+=== Endorsements ===
+{{Endorsements box|title=Shelly Short (R)
+|list=
+;Organizations
+*[[Mainstream Republicans of Washington]]<ref>https://www.washingtonmainstream.org/endorsements-1</ref>
+}}
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 7th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=[[Shelly Short]] (incumbent)|votes=20,456|percentage=58.3}}
+{{Election box winning candidate with party link no change|party=No party preference|candidate=Ronald McCoy|votes=9,528|percentage=27.1}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=Brandon Ray Medina|votes=2,947|percentage=8.4}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=David Swoap|votes=1,969|percentage=5.6}}
+{{Election box write-in with party link no change|votes=153|percentage=0.6}}
+{{Election box total no change|votes=35,107|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=[[Shelly Short]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=No party preference|candidate=Ronald McCoy|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 8 ==
+The [[Washington's 8th legislative district|8th district]] is represented by Republican [[Matt Boehnke]], who is retiring to [[2026 United States House of Representatives elections in Washington#District 4|run for U.S. House]] in [[Washington's 4th congressional district]] to replace retiring incumbent [[Dan Newhouse]] (R-[[Sunnyside, Washington|Sunnyside]]).<ref name=":5" />
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* Gabe Galbraith (Republican), president of the [[Kennewick School District|Kennewick School Board]]<ref>{{Cite web |last=Rosane |first=Eric |date=2025-01-06 |title=Tri-Cities school board leader plans WA Senate run amid political shakeup |url=https://www.tri-cityherald.com/news/local/article314219782.html |access-date=2026-01-08 |website=Tri-City Herald}}</ref>
+* [[Nikki Torres]] (Republican), incumbent state senator for the [[Washington's 15th legislative district|15th district]]<ref name="torres">{{Cite web |last=Cornfield |first=Jerry |date=2026-01-22 |title=State senator is latest Republican to join central WA congressional race • Washington State Standard |url=https://washingtonstatestandard.com/2026/01/22/state-senator-is-latest-republican-to-join-central-wa-congressional-race/ |access-date=2026-01-23 |website=Washington State Standard |language=en-US}}</ref>
+
+==== Declined ====
+
+* [[Matt Boehnke]] (Republican), incumbent state senator ''([[2026 United States House of Representatives elections in Washington#District 4|running for U.S. House]])''<ref name=":5" />
+* [[Stephanie Barnard]] (Republican), [[Washington House of Representatives|state representative]] for the [[Washington's 8th legislative district|8th district]]<ref name="torres" />
+* [[April Connors]] (Republican), [[Washington House of Representatives|state representative]] for the [[Washington's 8th legislative district|8th district]]<ref name="torres" />
+
+==== Withdrawn ====
+
+* Douglas McKinley (Democratic), lawyer and candidate for [[Washington's 4th congressional district|WA CD 4]] in [[2020 United States House of Representatives elections in Washington#District 4|2020]]<ref name=":12" /><ref>{{Cite web |last=Johnson |first=Zach |date=2020-10-17 |title=Dan Newhouse faces Doug McKinley for 4th Congressional District |url=https://www.wenatcheeworld.com/business/dan-newhouse-faces-doug-mckinley-for-4th-congressional-district/article_d13a50c0-0de3-11eb-a30b-ef034a85f89b.html |access-date=2026-05-09 |website=[[The Wenatchee World]] |language=en}}</ref>
+
+=== Endorsements ===
+{{Endorsements box|top|title=Nikki Torres (R)|width=50em}}'''State legislators'''
+*[[Stephanie Barnard]], state representative from the [[Washington's 8th Legislative District|8th district]]<ref name = "torres" />
+*[[April Connors]], state representative from the [[Washington's 8th Legislative District|8th district]]<ref name = "torres" />
+'''Organizations'''
+*[[Mainstream Republicans of Washington]]<ref>https://www.washingtonmainstream.org/endorsements-1</ref>
+{{Endorsements box|bottom}}
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 8th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=[[Nikki Torres]]|votes=15,841|percentage=52.0}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=Gabe Galbraith|votes=14,123|percentage=46.3}}
+{{Election box write-in with party link no change|votes=525|percentage=1.7}}
+{{Election box total no change|votes=30,489|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=[[Nikki Torres]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=Gabe Galbraith|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 13 ==
+The [[Washington's 13th legislative district|13th district]] is represented by Republican [[Judy Warnick]] who is retiring.<ref name=":9" />
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* [[Alex Ybarra]] (Republican), incumbent state representative for the 13th district<ref>{{Cite web |title=Candidate Finance Report {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3391572 |access-date=2026-04-06 |website=www.pdc.wa.gov}}</ref><ref>{{Cite web |last=SCHWEIZER |first=CHERYL |date=2026-04-02 |title=Ybarra announces run for Washington Senate |url=https://columbiabasinherald.com/news/2026/apr/02/ybarra-announces-run-for-washington-senate/ |access-date=2026-04-06 |website=Columbia Basin Herald |language=en}}</ref>
+
+==== Declined ====
+
+* [[Tom Dent]] (Republican), incumbent state representative<ref>{{Cite web |title=Tom Dent {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3253665 |access-date=2025-12-11 |website=www.pdc.wa.gov}}</ref><ref>{{Cite web |date=2026-04-06 |title=Tom Dent Seeks Sixth Term in Washington House |url=https://kpq.com/tom-dent-reelection-washington-house/ |access-date=2026-04-07 |website=News Radio 560 KPQ |language=en}}</ref>
+* [[Judy Warnick]] (Republican), incumbent state senator<ref>{{Cite web |title=Judy Warnick {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3253633 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+
+=== Endorsements ===
+{{Endorsements box|title=Alex Ybarra (R)
+|list=
+;Organizations
+*[[Mainstream Republicans of Washington]]<ref>https://www.washingtonmainstream.org/endorsements-1</ref>
+}}
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 13th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=[[Alex Ybarra]]|votes=20,303|percentage=97.2}}
+{{Election box write-in with party link no change|votes=589|percentage=2.8}}
+{{Election box total no change|votes=20,892|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=[[Alex Ybarra]]|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 15 ==
+The [[Washington's 15th legislative district|15th district]] is represented by Republican [[Nikki Torres]], who initially was going to run for re-election in this seat, but decided to run for the [[Washington's 8th Legislative District|8th district]]'s open state senate seat vacated by [[Matt Boehnke]].<ref name = "torres" /><ref name=":0">{{cite news |last1=Kenzo Sundeen |first1=Jasper |title=State Sen. Nikki Torres announces reelection bid for 15th District |url=https://www.yakimaherald.com/news/local/government/state-sen-nikki-torres-announces-reelection-bid-for-15th-district/article_fd8b1773-ceda-4654-910d-f213a2aebb15.html |access-date=August 12, 2025 |work=[[Yakima Herald-Republic]] |date=March 27, 2025 |language=en}}</ref>
+
+Sen. Torres was first elected to this seat in [[2022 Washington State Senate election#District 15|2022]], but was drawn out of the district by court ordered [[Washington State Redistricting Commission|redistricting in 2024]].<ref name=":7" /><ref name=":8" /> She continued to represent the district in the Senate despite no longer residing in it.
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* [[Jeremie Dufault]] (Republican), incumbent state representative for the 15th district<ref name="dufault">{{Cite web |last=Lee |first=Bobby |date=2025-03-28 |title=Yakima's Rep. Jeremie Dufault announces state Senate run |url=https://www.nbcrightnow.com/news/yakimas-rep-jeremie-dufault-announces-state-senate-run/article_4a75efb2-4213-4e88-8c3b-5109d544e919.html |access-date=2025-11-08 |website=NonStop Local Tri-Cities/Yakima |language=en}}</ref>
+
+==== Declined ====
+* [[Nikki Torres]] (Republican), incumbent state senator (running in the [[Washington's 8th legislative district|8th district]])<ref name = "torres" />
+
+=== Endorsements ===
+{{Endorsements box|top|title=Jeremie Dufault (R)|width=50em}}
+'''State legislators'''
+*[[Chris Corry]], state representative from the [[Washington's 15th legislative district|15th district]]<ref name = "dufault" />
+
+'''Local officials'''
+*Matt Brown, mayor of [[Yakima, Washington|Yakima]]<ref name = "dufault" />
+{{Endorsements box|bottom}}
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 15th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=[[Jeremie Dufault]]|votes=23,612|percentage=95.3}}
+{{Election box write-in with party link no change|votes=1,160|percentage=4.7}}
+{{Election box total no change|votes=24,772|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=[[Jeremie Dufault]]|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 21 ==
+The [[Washington's 21st legislative district|21st district]] is represented by Democrat [[Marko Liias]], who is running for re-election.
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* Riaz Khan (Republican), former [[Mukilteo, Washington|Mukilteo]] City Council member, former vice-chair of the 21st District Democrats, and candidate for state house in this district in [[2024 Washington House of Representatives election#District 21|2024]]<ref name=":12" /><ref>{{Cite web |last=Baumbach |first=Jenelle |date=2024-07-18 |title=Mukilteo state House candidate arrested weeks before jumping into race |url=https://www.heraldnet.com/2024/07/18/mukilteo-state-house-candidate-arrested-weeks-before-jumping-into-race/ |access-date=2026-05-08 |website=HeraldNet.com |language=en}}</ref>
+* [[Marko Liias]] (Democratic), incumbent state senator<ref>{{Cite web |title=Marko Liias {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/689190 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 21st State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Marko Liias]] (incumbent)|votes=23,221|percentage=72.1}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=Riaz Khan|votes=8,841|percentage=27.4}}
+{{Election box write-in with party link no change|votes=155|percentage=0.5}}
+{{Election box total no change|votes=32,217|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Marko Liias]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=Riaz Khan|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 26 ==
+The [[Washington's 26th legislative district|26th district]] is represented by Democrat [[Deborah Krishnadasan]], who is running for re-election.
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* [[Deborah Krishnadasan]] (Democratic), incumbent state senator<ref>{{Cite web |title=Deborah Krishnadasan {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3382166 |access-date=2025-12-11 |website=www.pdc.wa.gov}}</ref>
+* Gary Parker (Republican), restaurant owner<ref>{{Cite web |last=Wilson |first=Conor |title=Gig Harbor restaurant owner to run for 26th district state Senate seat |url=https://www.kitsapsun.com/story/news/politics/2026/03/04/wa-senate-26th-district-election-adds-gig-harbor-businessman-gary-parker/88952574007/ |access-date=2026-03-09 |website=Kitsap Sun |language=en-US}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Deborah Krishnadasan (D)
+|list=
+; Organizations
+* [[Fuse Washington]]<ref name=fuse>{{Cite web |title=Fuse’s 2026 Primary Election Endorsements|url=https://www.fusewashington.org/news/blog/fuses-2026-primary-election-endorsements|access-date=June 19, 2026 |website=Fuse Washington|date=March 24, 2026}}</ref>
+}}
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 26th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Deborah Krishnadasan]] (incumbent)|votes=27,198|percentage=57.5}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=Gary Parker|votes=20,074|percentage=42.4}}
+{{Election box write-in with party link no change|votes=28|percentage=0.1}}
+{{Election box total no change|votes=47,300|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Deborah Krishnadasan]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=Gary Parker|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 29 ==
+The [[Washington's 29th legislative district|29th district]] is represented by Democrat [[Steve Conway (politician)|Steve Conway]], who is retiring. [[Sharlett Mena]] confirmed she would run for the seat and [[Melanie Morgan (politician)|Melanie Morgan]], the other state representative for the district, stated she would support Mena for the state senate seat.<ref name=":6" />
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* David Anderson (Democratic), [[STEM]] professor at [[Tacoma Community College]]<ref name=":12" /><ref>{{Cite web |title=David Anderson : Tacoma Community College |url=https://www.tacomacc.edu/directory/danderson |access-date=2026-05-09 |website=www.tacomacc.edu}}</ref>
+* [[Sharlett Mena]] (Democratic), incumbent state representative for the [[Washington's 29th legislative district|29th district]]<ref name=":6" />
+
+==== Declined ====
+
+* [[Steve Conway (politician)|Steve Conway]] (Democratic), incumbent state senator for the [[Washington's 29th legislative district|29th district]]<ref name=":6" />
+* [[Melanie Morgan (politician)|Melanie Morgan]] (Democratic), incumbent state representative for the [[Washington's 29th legislative district|29th district]]<ref name=":6" />
+==== Endorsements ====
+{{Endorsements box
+|title=Sharlett Mena (D)
+|list=
+;Labor unions 
+* [[United Farm Workers]]<ref>{{Cite web |title=Endorsements|url=https://ufw.org/creating-change/endorsements/|access-date=August 3, 2026 |website=United Farm Workers}}</ref>
+
+; Organizations
+* [[Fuse Washington]]<ref name=fuse/>
+}}
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 29th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Sharlett Mena]] |votes=11,965|percentage=69.8}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=David Anderson |votes=4,394|percentage=25.6}}
+{{Election box write-in with party link no change|votes=782|percentage=4.6}}
+{{Election box total no change|votes=17,141|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Sharlett Mena]] |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=David Anderson |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 30 ==
+The [[Washington's 30th legislative district|30th district]] is represented by Democrat [[Claire Wilson (politician)|Claire Wilson]], who is running for re-election.
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* Michael Rutland (Republican)<ref name=":12" />
+* [[Claire Wilson (politician)|Claire Wilson]] (Democratic), incumbent state senator<ref>{{Cite web |title=Claire Wilson {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/689043 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 30th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Claire Wilson (politician)|Claire Wilson]] (incumbent) |votes=13,373|percentage=61.9}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=Michael Rutland |votes=8,234|percentage=38.1}}
+{{Election box write-in with party link no change|votes=11|percentage=0.1}}
+{{Election box total no change|votes=21,618|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Claire Wilson (politician)|Claire Wilson]] (incumbent) |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=Michael Rutland |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 31 ==
+The [[Washington's 31st legislative district|31st district]] is represented by Republican [[Phil Fortunato]], who is running for re-election.
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* [[Phil Fortunato]] (Republican), incumbent state senator<ref>{{Cite web |title=Phil Fortunato {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/2069118 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+* Tamara Stramel (Democratic)<ref>{{Cite web |title=Candidate Finance Report {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3391113 |access-date=2026-02-06 |website=www.pdc.wa.gov}}</ref>
+
+=== Endorsements ===
+{{Endorsements box|title=Phil Fortunato (R)
+|list=
+;Organizations
+*[[Mainstream Republicans of Washington]]<ref>https://www.washingtonmainstream.org/endorsements-1</ref>
+}}
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 31st State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=[[Phil Fortunato]] (incumbent) |votes=18,260|percentage=54.3}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=Tamara Stramel |votes=15,319|percentage=45.6}}
+{{Election box write-in with party link no change|votes=31|percentage=0.1}}
+{{Election box total no change|votes=33,610|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=[[Phil Fortunato]] (incumbent) |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=Tamara Stramel |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 32 ==
+The [[Washington's 32nd legislative district|32nd district]] is represented by Democrat [[Jesse Salomon]], who is running for re-election.<ref name=":1">{{Cite web |last=Cornfield |first=Jerry |date=2025-07-07 |title=WA House member looks to unseat senator from her own party • Washington State Standard |url=https://washingtonstatestandard.com/2025/07/07/dueling-democrats-wa-house-member-looks-to-unseat-senator-from-her-own-party/ |access-date=2025-11-08 |website=Washington State Standard |language=en-US}}</ref>
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* [[Cindy Ryu]] (Democratic), incumbent state representative for the 32nd district<ref name=":1" />
+* [[Jesse Salomon]] (Democratic), incumbent state senator<ref name=":1" />
+
+==== Eliminated in primary ====
+
+* Ira McBee (Republican)<ref>{{Cite web |title=Candidate Finance Report {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3391793 |access-date=2026-05-04 |website=www.pdc.wa.gov}}</ref>
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 32nd State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Cindy Ryu]] |votes=17,013|percentage=43.9}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Jesse Salomon]] (incumbent) |votes=14,600|percentage=37.7}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=Ira McBee |votes=7,077|percentage=18.3}}
+{{Election box write-in with party link no change|votes=50|percentage=0.1}}
+{{Election box total no change|votes=38,740|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Cindy Ryu]] |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Jesse Salomon]] (incumbent) |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 33 ==
+The [[Washington's 33rd legislative district|33rd district]] is represented by Democrat [[Tina Orwall]], who is running for re-election.
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* [[Tina Orwall]] (Democratic), incumbent state senator<ref>{{Cite web |title=Candidate Finance Report {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3390990 |access-date=2026-04-16 |website=www.pdc.wa.gov}}</ref><ref>{{Cite web |last=Staff |first=B.-Town Blog |date=2026-04-14 |title=Sen. Tina Orwall launches re-election campaign for 33rd District |url=https://b-townblog.com/sen-tina-orwall-launches-re-election-campaign-for-33rd-district/ |access-date=2026-04-16 |website=The B-Town (Burien) Blog |language=en-US}}</ref>
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 33rd State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Tina Orwall]] (incumbent) |votes=19,248|percentage=95.3}}
+{{Election box write-in with party link no change|votes=943|percentage=4.7}}
+{{Election box total no change|votes=20,191|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Tina Orwall]] (incumbent) |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 34 ==
+The [[Washington's 34th legislative district|34th district]] is represented by Democrat [[Emily Alvarado (politician)|Emily Alvarado]], who is running for re-election.
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* [[Emily Alvarado (politician)|Emily Alvarado]] (Democratic), incumbent state senator<ref>{{Cite web |title=Emily Alvarado {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3382084 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 34th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Emily Alvarado (politician)|Emily Alvarado]] (incumbent) |votes=32,588|percentage=97.3}}
+{{Election box write-in with party link no change|votes=892|percentage=2.7}}
+{{Election box total no change|votes=33,480|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Emily Alvarado (politician)|Emily Alvarado]] (incumbent) |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 35 ==
+The [[Washington's 35th legislative district|35th district]] is represented by Republican [[Drew MacEwen]], who is running for re-election.
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* [[Drew MacEwen]] (Republican), incumbent state senator<ref>{{Cite web |title=Drew MacEwen {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3253583 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+* Carolina Mejia (Democratic), [[Thurston County, Washington|Thurston County]] Council member<ref name=":12">{{Cite web |title=PRIMARY 2026 Candidate List |url=https://voter.votewa.gov/CandidateList.aspx?e=898&_gl=1*18njy4z*_ga*MTc4MDE2Mzg5OC4xNzc3MzA4OTky*_ga_7B08VE04WV*czE3Nzc5MTMxMjQkbzQkZzAkdDE3Nzc5MTMxMjQkajYwJGwwJGgw*_ga_X6SDF160YQ*czE3Nzc5MTMxMjQkbzQkZzAkdDE3Nzc5MTMxMjQkajYwJGwwJGgw |access-date=2026-05-04 |website=voter.votewa.gov}}</ref><ref>{{Cite web |title=Candidate Finance Report {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3391797 |access-date=2026-05-04 |website=www.pdc.wa.gov}}</ref><ref>{{Cite web |title=Commissioner Carolina Mejia, District 1 {{!}} Thurston County |url=https://www.thurstoncountywa.gov/departments/board-county-commissioners/commissioner-district-1 |access-date=2026-05-04 |website=www.thurstoncountywa.gov}}</ref>
+
+=== Endorsements ===
+{{Endorsements box|title=Drew MacEwen (R)
+|list=
+;Organizations 
+*[[Mainstream Republicans of Washington]]<ref>https://www.washingtonmainstream.org/endorsements-1</ref>
+}}
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 35th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=[[Drew MacEwen]] (incumbent) |votes=20,441|percentage=50.1}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=Carolina Mejia |votes=20,310|percentage=49.8}}
+{{Election box write-in with party link no change|votes=49|percentage=0.1}}
+{{Election box total no change|votes=40,800|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=[[Drew MacEwen]] (incumbent) |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=Carolina Mejia |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 36 ==
+The [[Washington's 36th legislative district|36th district]] is represented by Democrat [[Noel Frame]], who is running for re-election.
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* Jillian England (Republican), 36th District Republicans vice-chair<ref>{{Cite web |title=Candidate Finance Report {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3393497 |access-date=2026-05-07 |website=www.pdc.wa.gov}}</ref><ref>{{Cite web |last=Republicans |first=LD 36 |title=LD 36 Republicans |url=https://seattle36ers.org/about-us |access-date=2026-05-07 |website=LD 36 Republicans |language=en-US}}</ref>
+* [[Noel Frame]] (Democratic), incumbent state senator<ref>{{Cite web |title=Noel Frame {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/689035 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 36th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Noel Frame]] (incumbent) |votes=37,987|percentage=87.7}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=Jillian England |votes=5,257|percentage=12.1}}
+{{Election box write-in with party link no change|votes=91|percentage=0.2}}
+{{Election box total no change|votes=43,335|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Noel Frame]] (incumbent) |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=Jillian England |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 37 ==
+The [[Washington's 37th legislative district|37th district]] is represented by Democrat [[Rebecca Saldaña]], who will not run for re-election. She will run for the [[King County Council]] District 2 seat that was vacated by [[Girmay Zahilay]] when he won election to become [[King County Executive]] in [[2025 King County Executive election|November 2025]]. The two representatives for the district [[Chipalo Street]] and [[Sharon Tomiko Santos]] stated that they discussed who should run for her vacant seat and decided that Rep. Street would.<ref>{{Cite web |last=Goldstein-Street |first=Jake |date=2025-12-09 |title=WA state Sen. Rebecca Saldaña won’t seek reelection • Washington State Standard |url=https://washingtonstatestandard.com/2025/12/08/wa-state-sen-rebecca-saldana-wont-seek-reelection/ |access-date=2025-12-09 |website=Washington State Standard |language=en-US}}</ref>
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* Tatiana Brown (Democratic), public health and policy researcher<ref>{{Cite web |last=Chow |first=Evelyn |date=2026-08-03 |title=37th Legislative District 2026 primary tests progressive Seattle's next chapter |url=https://iexaminer.org/37th-legislative-district-2026-primary-tests-progressive-seattles-next-chapter/ |access-date=2026-08-06 |website=International Examiner |language=en-US}}</ref>
+* [[Chipalo Street]] (Democratic), incumbent state representative for the 37th district<ref>{{Cite web |title=Candidate Finance Report {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3391541 |access-date=2026-04-30 |website=www.pdc.wa.gov}}</ref><ref>{{Cite web |last=Goldstein-Street |first=Jake |date=2025-12-09 |title=WA state Sen. Rebecca Saldaña won’t seek reelection • Washington State Standard |url=https://washingtonstatestandard.com/2025/12/08/wa-state-sen-rebecca-saldana-wont-seek-reelection/ |access-date=2025-12-09 |website=Washington State Standard |language=en-US}}</ref>
+
+==== Declined ====
+
+* [[Rebecca Saldaña]] (Democratic), incumbent state senator<ref>{{Cite web |title=Rebecca Saldaña {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/689013 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+* [[Sharon Tomiko Santos]] (Democratic), state representative<ref>{{Cite web |last=Goldstein-Street |first=Jake |date=2025-12-09 |title=WA state Sen. Rebecca Saldaña won’t seek reelection • Washington State Standard |url=https://washingtonstatestandard.com/2025/12/08/wa-state-sen-rebecca-saldana-wont-seek-reelection/ |access-date=2025-12-09 |website=Washington State Standard |language=en-US}}</ref>
+
+==== Withdrawn ====
+
+* Emijah Smith (Democratic), community organizer and candidate for state house in this district in [[2022 Washington House of Representatives election#District 37|2022]]<ref name=":12" /><ref>{{Cite web |last=Ahmed |first=Nura |date=2022-07-20 |title=Meet Emijah Smith, 37th Legislative District Primary Candidate |url=https://southseattleemerald.org/news/2022/07/20/37th-legislative-district-candidate-emijah-smith |access-date=2026-05-09 |website=[[South Seattle Emerald]] |language=en}}</ref>
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 37th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Chipalo Street]] |votes=26,434|percentage=73.9}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=Tatiana Brown |votes=8,970|percentage=25.1}}
+{{Election box write-in with party link no change|votes=351|percentage=1.0}}
+{{Election box total no change|votes=35,775|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Chipalo Street]] |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=Tatiana Brown |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 38 ==
+The [[Washington's 38th legislative district|38th district]] is represented by Democrat [[June Robinson]], who is running for re-election.
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* Brad Bender (Republican)<ref name=":12" />
+* [[June Robinson]] (Democratic), incumbent state senator<ref>{{Cite web |title=June Robinson {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/689180 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 38th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[June Robinson]] (incumbent) |votes=18,539|percentage=66.2}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=Brad Bender |votes=9,422|percentage=33.6}}
+{{Election box write-in with party link no change|votes=54|percentage=0.2}}
+{{Election box total no change|votes=28,015|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[June Robinson]] (incumbent) |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=Brad Bender |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 42 ==
+The [[Washington's 42nd legislative district|42nd district]] is represented by Democrat [[Sharon Shewmake]], who will not seek re-election.<ref name=":3">{{Cite web |last=Teehan |first=Joe |date=2025-12-02 |title=State Senator Sharon Shewmake says she won’t seek reelection in 2026 |url=https://mybellinghamnow.com/news/297792-state-senator-sharon-shewmake-says-she-wont-seek-reelection-in-2026/ |access-date=2025-12-03 |website=My Bellingham Now |language=en-US}}</ref> Both Democratic State Representatives for the district have also declined to seek the Senate seat.<ref name=":4">{{Cite web |last=Tellman |first=Julia |date=2025-12-08 |title=Port of Bellingham commissioner announces run for state senate |url=https://www.cascadiadaily.com/2025/dec/08/port-of-bellingham-commissioner-michael-shepard-announces-run-for-state-senate/ |access-date=2025-12-09 |website=Washington State Standard |language=en-US}}</ref><ref name=":2">{{Cite web |last=Tellman |first=Julia |date=2025-12-01 |title=WA state Sen. Sharon Shewmake not running for reelection in 2026 |url=https://washingtonstatestandard.com/2025/12/01/wa-state-sen-sharon-shewmake-not-running-for-reelection-next-year/ |access-date=2025-12-03 |website=Washington State Standard |language=en-US}}</ref>
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* Erika Creydt (Republican), clinical psychologist and [[Blaine School District|Blaine School Board]] director<ref>{{Cite web |title=Erika Creydt {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3390926 |access-date=2025-12-28 |website=www.pdc.wa.gov}}</ref><ref>{{Cite web |last=Alden |first=Charlotte |date=2026-01-19 |title=Blaine School Board director Erika Creydt announces run for state Senate {{!}} Cascadia Daily News |url=https://www.cascadiadaily.com/2026/jan/19/blaine-school-board-director-erika-creydt-announces-run-for-state-senate/ |access-date=2026-02-06 |language=en-US}}</ref>
+* Michael Shepard (Democratic), [[Port of Bellingham]] commissioner<ref name=":4" />
+
+==== Eliminated in Primary ====
+* Ryan Bowman (Independent), full-time caregiver and small business owner<ref>{{Cite web |title=Candidate Finance Report {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3391153 |access-date=2026-02-06 |website=www.pdc.wa.gov}}</ref><ref>{{Cite news |last=Mittendorf |first=Robert |date=2026-05-08 |title=These Whatcom County candidates have filed to run in the August primary election |url=https://amp.bellinghamherald.com/news/politics-government/election/local-election/article315589536.html |access-date=2026-05-08 |work=[[The Bellingham Herald]]}}</ref>
+* Eamonn Collins (Democratic), teacher at the [[Lummi Nation School]], chair of the [[Whatcom County, Washington|Whatcom County]] Democrats<ref>{{Cite web |title=Candidate Finance Report {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3391260 |access-date=2026-02-25 |website=www.pdc.wa.gov}}</ref><ref name="Collins">{{Cite web |last=Gates |first=Sophia |date=2026-02-24 |title=Whatcom Democrats chair running for state Senate {{!}} Cascadia Daily News |url=https://www.cascadiadaily.com/2026/feb/24/whatcom-democrats-chair-running-for-state-senate/ |access-date=2026-02-25 |language=en-US}}</ref>
+
+==== Declined ====
+
+* Ben Elenbaas (Republican), incumbent [[Whatcom County Council]] member<ref name=":2" />
+* [[Alicia Rule]] (Democratic), state representative<ref name=":4" />
+* [[Simon Sefzik]] (Republican), former state senator<ref name=":2" />
+* [[Sharon Shewmake]] (Democratic), incumbent state senator ''(retiring)''<ref name=":3" />
+* [[Joe Timmons (politician)|Joe Timmons]] (Democratic), state representative<ref name=":2" />
+
+==== Endorsements ====
+{{Endorsements box|top|title=Eamonn Collins (D)|width=50em}}
+'''Local officials'''
+* Kaylee Galloway, [[Whatcom County Council]] member for district 1 (2022–present)<ref name = "Collins" />
+* Elizabeth Boyle, [[Whatcom County Council]] member for district 2 (2026–present)<ref name = "Collins" />
+* Jessica Rienstra, [[Whatcom County Council]] member for district 3 (2026–present)<ref name = "Collins" />
+* Jon Scanlon, [[Whatcom County Council]] member for at-large position B (2024–present)<ref name = "Collins" />
+* Jace Cotton [[Bellingham, Washington|Bellingham]] City Council member (2024–present)<ref name = "Collins" />
+{{Endorsements box|bottom}}
+
+{{Endorsements box|title=Erika Creydt (R)|width=50em
+|list=
+;Organizations 
+*[[Mainstream Republicans of Washington]]<ref>https://www.washingtonmainstream.org/endorsements-1</ref>
+}}
+
+{{Endorsements box|top|title=Michael Shepard (D)|width=50em}}'''State legislators'''
+*[[Jamie Pedersen]], State Senate [[Majority Leader]], [[Washington State Senate|state senator]] from the [[Washington's 43rd legislative district|43rd district]]<ref name="Shepard">{{Cite news |last=Lucia |first=Bill |last2=Goldstein-Street |first2=Jake |date=2026-05-08 |title=Legislative races to watch as Washington’s election season revs up |url=https://washingtonstatestandard.com/2026/05/08/a-dozen-legislative-races-to-watch-as-washingtons-election-season-revs-up/ |access-date=2026-05-08 |work=[[States Newsroom|Washington State Standard]] |department=Politics}}</ref>
+*[[Sharon Shewmake]], incumbent state senator from the [[Washington's 42nd legislative district|42nd district]]<ref name= "Shepard"/>
+{{Endorsements box|bottom}}
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 42nd State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=Erika Creydt |votes=22,125|percentage=44.56}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=Michael Shepard |votes=13,125|percentage=26.43}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=Eamonn Collins |votes=13,121|percentage=26.42}}
+{{Election box candidate with party link no change|party=No party preference|candidate=Ryan Bowman |votes=1,248|percentage=2.51}}
+{{Election box write-in with party link no change|votes=35|percentage=0.07}}
+{{Election box total no change|votes=50,451|percentage=100.00}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=Erika Creydt |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=Michael Shepard |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 43 ==
+The [[Washington's 43rd legislative district|43rd district]] is represented by Democrat and incumbent [[Majority Leader]] [[Jamie Pedersen]], who is running for re-election.<ref name="MacriTH">{{Cite web |last=jseattle |date=2026-04-21 |title=Up for reelection in 2026, housing champ Rep. Macri holding town hall as she draws young challenger |url=https://www.capitolhillseattle.com/2026/04/up-for-reelection-in-2026-housing-champ-rep-macri-holding-town-hall-as-she-draws-young-challenger/ |access-date=2026-04-22 |website=CHS Capitol Hill Seattle News |language=en-US}}</ref>
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* [[Jamie Pedersen]] (Democratic), incumbent state senator and Senate [[majority leader]]<ref name="MacriTH"/><ref>{{Cite web |title=Jamie Pedersen {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/689492 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+* Hannah Sabio-Howell (Democratic), former state senate staffer<ref>{{Cite web |title=Candidate Finance Report {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3391366 |access-date=2026-04-22 |website=www.pdc.wa.gov}}</ref><ref name="Sabio-Howell">{{Cite web |last=jseattle |date=2026-03-09 |title=43rd District political fight: A First Hill ‘tax the rich’ labor leader is taking on a Capitol Hill architect of the Millionaires Tax — Here’s why |url=https://www.capitolhillseattle.com/2026/03/43rd-district-political-fight-a-first-hill-tax-the-rich-labor-leader-is-taking-on-a-capitol-hill-architect-of-the-millionaires-tax-heres-why/ |access-date=2026-03-09 |website=CHS Capitol Hill Seattle News |language=en-US}}</ref>
+
+==== Eliminated in primary ====
+
+* Heather-Marie Wilson (No party preference), wife of former Seattle city council candidate Kenneth Wilson<ref name=":12" /><ref>{{Cite news |last=Beekman |first=Daniel |date=2021-08-21 |title=Teresa Mosqueda defends Seattle City Council Position 8 seat against challenger Kenneth Wilson |url=https://www.seattletimes.com/seattle-news/politics/teresa-mosqueda-defends-seattle-city-council-position-8-seat-against-challenger-kenneth-wilson/ |access-date=2026-05-08 |work=[[The Seattle Times]]}}</ref>
+
+=== Endorsements ===
+{{Endorsements box|top|title=Jamie Pedersen (D)|width=50em}}
+'''State officials'''
+*[[Bob Ferguson (politician)|Bob Ferguson]], [[List of governors of Washington|governor of Washington]] (2023–present)<ref name="MacriTH"/>
+
+'''State legislators'''
+* [[Nicole Macri]], [[Washington House of Representatives|state representative]] from the [[Washington's 43rd legislative district|43rd district]] (2017–present)<ref name="MacriTH"/>
+{{Endorsements box|bottom}}
+
+{{Endorsements box|top|title=Hannah Sabio-Howell (D)|width=50em}}'''State legislators'''
+* [[Rebecca Saldaña]], [[Washington State Senate|state senator]] from the [[Washington's 37th legislative district|37th district]] (2016–present)<ref>{{Cite web |last=Goldstein-Street |first=Jake|last2=Ford|first2=Aspen |date=2026-05-12 |title=More legislative races to watch this year in WA • Washington State Standard |url=https://washingtonstatestandard.com/2026/05/12/more-legislative-races-to-watch-this-year-in-wa/ |access-date=2026-05-12 |website=Washington State Standard |language=en-US}}</ref>
+* [[Shaun Scott (politician)|Shaun Scott]], [[Washington House of Representatives|state representative]] from the [[Washington's 43rd legislative district|43rd district]] (2025–present)<ref name="MacriTH"/>
+
+'''Local officials'''
+* Toshiko Hasegawa, [[Port of Seattle]] commissioner for position 4 (2022–present)<ref name="Sabio-Howell"/>
+* [[Alexis Mercedes Rinck]], [[Seattle City Council]] member from the 8th position (2024–present)<ref name="Sabio-Howell"/>
+* [[Katie Wilson]], mayor of [[Seattle]] (2026–present)<ref>{{cite web |last1=Brunner |first1=Jim |last2=Kroman |first2=David |title=Seattle Mayor Wilson backs lefty challengers to veteran WA Democrats |url=https://www.seattletimes.com/seattle-news/politics/seattle-mayor-wilson-backs-lefty-challengers-to-veteran-wa-democrats/ |publisher=[[The Seattle Times]] |access-date=July 1, 2026 |date=June 29, 2026}}</ref>
+
+'''Organizations'''
+* Washington [[Working Families Party]]<ref name=WFP>{{Cite web |title=Washington Working Families Party Our Candidates|url=https://workingfamilies.org/state/washington/|access-date=June 18, 2026 |website=Working Families Party}}</ref>
+{{Endorsements box|bottom}}
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 43rd State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Jamie Pedersen]] (incumbent) |votes=23,157|percentage=67.1}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=Hannah Sabio-Howell |votes=8,024|percentage=23.3}}
+{{Election box candidate with party link no change|party=No party preference|candidate=Heather-Marie Wilson|votes=3,242|percentage=9.4}}
+{{Election box write-in with party link no change|votes=89|percentage=0.3}}
+{{Election box total no change|votes=34,512|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Jamie Pedersen]] (incumbent) |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=Hannah Sabio-Howell |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 44 ==
+The [[Washington's 44th legislative district|44th district]] is represented by Democrat [[John Lovick (politician)|John Lovick]], who is running for re-election.
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* Sherri Larkin (Republican), [[Snohomish School District]] board member<ref>{{Cite web |title=Candidate Finance Report {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3391680 |access-date=2026-04-30 |website=www.pdc.wa.gov}}</ref><ref>{{Cite web |title=School Board |url=https://www.sno.wednet.edu/our-district/school-board |access-date=2026-04-30 |website=www.sno.wednet.edu |language=en-US}}</ref>
+* [[John Lovick (politician)|John Lovick]] (Democratic), incumbent state senator<ref>{{Cite web |title=John Lovick {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/689174 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 44th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[John Lovick]] (incumbent) |votes=22,270|percentage=61.9}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=Sherri Larkin |votes=13,675|percentage=38.0}}
+{{Election box write-in with party link no change|votes=53|percentage=0.2}}
+{{Election box total no change|votes=35,998|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[John Lovick]] (incumbent) |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=Sherri Larkin |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 45 ==
+The [[Washington's 45th legislative district|45th district]] is represented by Democrat [[Manka Dhingra]], who is running for re-election.<ref name=":10">{{Cite web |last=Villeneuve |first=Andrew |date=2026-04-19 |title=Longtime Washington State Democratic Representative Larry Springer won't seek reelection in 2026 |url=https://www.nwprogressive.org/weblog/2026/04/longtime-washington-state-democratic-representative-larry-springer-wont-seek-reelection-in-2026.html |access-date=2026-04-22 |website=NPI's Cascadia Advocate |language=en-US}}</ref>
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* [[Manka Dhingra]] (Democratic), incumbent state senator<ref name=":10" /><ref>{{Cite web |title=Manka Dhingra {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/688990 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 45th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Manka Dhingra]] (incumbent) |votes=25,137|percentage=90.4}}
+{{Election box write-in with party link no change|votes=2,663|percentage=9.6}}
+{{Election box total no change|votes=27,800|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Manka Dhingra]] (incumbent) |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 46 ==
+The [[Washington's 46th legislative district|46th district]] is represented by Democrat [[Javier Valdez]], who is running for re-election.<ref name=":11">{{Cite web |last=Daily |first=Ella Goulet The |date=2026-04-13 |title=46th District legislators, incumbents begin campaigning for November election |url=https://www.dailyuw.com/article/46th-district-legislators-incumbents-begin-campaigning-for-november-elections-20260413 |access-date=2026-04-22 |website=The Daily |language=en}}</ref>
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* Sandra Stephens (Republican)<ref name=":12" />
+* [[Javier Valdez]] (Democratic), incumbent state senator<ref name=":11" /><ref>{{Cite web |title=Javier Valdez {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/689297 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 46th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Javier Valdez]] (incumbent) |votes=38,737|percentage=90.6}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=Sandra Stephens |votes=3,925|percentage=9.2}}
+{{Election box write-in with party link no change|votes=108|percentage=0.3}}
+{{Election box total no change|votes=42,770|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Javier Valdez]] (incumbent) |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=Sandra Stephens |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 47 ==
+The [[Washington's 47th legislative district|47th district]] is represented by Democrat [[Claudia Kauffman]], who is running for re-election.
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* [[Claudia Kauffman]] (Democratic), incumbent state senator<ref>{{Cite web |title=Claudia Kauffman {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/689018 |access-date=2025-11-08 |website=www.pdc.wa.gov}}</ref>
+* Kristina Soltys (Republican), [[Covington, Washington|Covington]] City Council member<ref>{{Cite web |last=Gill |first=Jasneet |date=2026-04-10 |title=Kristina Soltys runs for State Senate |url=https://seattlered.com/legislature/kristina-soltys-state-senate/4117820 |access-date=2026-04-16 |website=seattlered.com |language=en}}</ref>
+
+==== Withdrawn ====
+
+* [[2024 United States House of Representatives elections in Washington|Carmen Goers]] (Republican), banker and runner-up for [[United States House of Representatives|U.S. representative]] from [[Washington's 8th congressional district|WA-08]] in [[2024 United States House of Representatives elections in Washington#District 8|2024]]<ref>{{Cite web |last=Schaefer |first=Scott |date=2026-05-04 |title=Carmen Goers steps aside from 47th Legislative District Senate bid, cites family considerations |url=https://ilovekent.net/carmen-goers-steps-aside-from-47th-legislative-district-senate-bid-cites-family-considerations/ |access-date=2026-05-04 |website=iLoveKent |language=en-US}}</ref>
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 47th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Claudia Kauffman]] (incumbent) |votes=15,333|percentage=59.1}}
+{{Election box winning candidate with party link no change|party=Washington Republican Party|candidate=Kristina Soltys |votes=10,564|percentage=40.7}}
+{{Election box write-in with party link no change|votes=33|percentage=0.1}}
+{{Election box total no change|votes=25,930|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Claudia Kauffman]] (incumbent) |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Washington Republican Party|candidate=Kristina Soltys |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== District 48 ==
+The [[Washington's 48th legislative district|48th district]] is represented by Democrat [[Vandana Slatter]], who is running for re-election.
+
+=== Candidates ===
+
+==== Advanced to general ====
+
+* [[Vandana Slatter]] (Democratic), incumbent state senator<ref>{{Cite web |title=Vandana Slatter {{!}} Washington State Public Disclosure Commission (PDC) |url=https://www.pdc.wa.gov/political-disclosure-reporting-data/browse-search-data/candidates/3390973 |access-date=2026-01-15 |website=www.pdc.wa.gov}}</ref>
+
+=== Results ===
+{{Election box open primary begin no change|title=Washington's 48th State Senate District, 2026}}
+{{Election box winning candidate with party link no change|party=Washington Democratic Party|candidate=[[Vandana Slatter]] (incumbent) |votes=18,778|percentage=94.6}}
+{{Election box write-in with party link no change|votes=1,083|percentage=5.5}}
+{{Election box total no change|votes=19,861|percentage=100.0}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change|party=Washington Democratic Party|candidate=[[Vandana Slatter]] (incumbent) |votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== See also ==
+
+* [[Washington State Senate]]
+* [[Elections in Washington (state)]]
+* [[Washington State Redistricting Commission]]
+* [[Political party strength in Washington (state)]]
+
+== References ==
+{{Reflist}}
+
+{{2026 United States elections}}{{Elections in Washington (state) footer}}
+
+[[Category:2026 Washington (state) elections]]
+[[Category:2026 state legislature elections in the United States|Washington Senate]]
+[[Category:Washington State Senate elections]]

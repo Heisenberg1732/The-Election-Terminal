@@ -3,7 +3,7 @@ import pytest
 
 from app.models.election import OfficeType
 from app.services import kansas_client
-from app.services.kansas_client import match_race, parse_page, race_to_results
+from app.services.kansas_client import match_race, parse_page, race_to_county_results, race_to_results
 
 # Trimmed but structurally real fixture -- mirrors the actual DOM verified
 # live against https://www.kssos.org/ent/kssos_ent.html on 2026-08-04,
@@ -37,6 +37,12 @@ _REAL_PAGE_HTML = """
 <div class='col-2'><p>0</p></div>
 <div class='col-1'><p>&nbsp;</p></div>
 </div>
+</div>
+<div class='race-details collapse' id='all-races-1002'>
+<map name='Map3' id='Map3'>
+<area shape='poly' coords='1,1' alt='Allen' title="<table><tr><td align='left' colspan='2'><span class='county'>Allen County</span><br/>22 of 22 precincts reporting</td></tr><tr><td>Candidate</td><td>Votes</td></tr><tr><td colspan='2'><hr/></td><tr><tr><td>R-Roger Marshall</td><td>1,191</td></tr> <tr><td>R-Pond Naramore</td><td>319</td></tr></table>" />
+<area shape='poly' coords='2,2' alt='Anderson' title="<table><tr><td align='left' colspan='2'><span class='county'>Anderson County</span><br/>17 of 17 precincts reporting</td></tr><tr><td>Candidate</td><td>Votes</td></tr><tr><td colspan='2'><hr/></td><tr><tr><td>R-Roger Marshall</td><td>984</td></tr> <tr><td>R-Pond Naramore</td><td>132</td></tr></table>" />
+</map>
 </div>
 </div>
 </div>
@@ -145,6 +151,43 @@ def test_race_to_results_computes_pct_reporting():
     assert results[0].pct_reporting == pytest.approx(12 / 1410)
     assert results[0].votes == 734
     assert results[0].vote_pct == 0.60
+
+
+# ---------- real per-county breakdown (embedded map tooltips) ----------
+
+def test_race_to_county_results_reads_real_embedded_map():
+    races = parse_page(_REAL_PAGE_HTML)
+    senate = races[0]
+    county_results = race_to_county_results(senate)
+    assert set(county_results.keys()) == {"Roger Marshall", "Pond Naramore"}
+    marshall_counties = {r.county_name: r.votes for r in county_results["Roger Marshall"]}
+    assert marshall_counties == {"Allen": 1191, "Anderson": 984}
+    naramore_counties = {r.county_name: r.votes for r in county_results["Pond Naramore"]}
+    assert naramore_counties == {"Allen": 319, "Anderson": 132}
+
+
+def test_race_to_county_results_strips_party_prefix():
+    races = parse_page(_REAL_PAGE_HTML)
+    county_results = race_to_county_results(races[0])
+    assert "R-Roger Marshall" not in county_results
+    assert "Roger Marshall" in county_results
+
+
+def test_race_to_county_results_reads_real_per_county_pct_reporting():
+    races = parse_page(_REAL_PAGE_HTML)
+    county_results = race_to_county_results(races[0])
+    allen_row = next(r for r in county_results["Roger Marshall"] if r.county_name == "Allen")
+    assert allen_row.pct_reporting == pytest.approx(22 / 22)
+    anderson_row = next(r for r in county_results["Roger Marshall"] if r.county_name == "Anderson")
+    assert anderson_row.pct_reporting == pytest.approx(17 / 17)
+
+
+def test_race_to_county_results_empty_for_a_race_with_no_embedded_map():
+    # US House 1 (D), in this fixture, has no <map> at all -- a real,
+    # disclosed per-race gap (see module docstring), not an error.
+    races = parse_page(_REAL_PAGE_HTML)
+    house1 = races[1]
+    assert race_to_county_results(house1) == {}
 
 
 @pytest.mark.asyncio

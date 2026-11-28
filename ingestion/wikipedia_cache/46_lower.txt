@@ -1,0 +1,876 @@
+<!-- title: 2026 South Dakota House of Representatives election -->
+{{Short description|American state election}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name     = 2026 South Dakota House of Representatives election
+| country           = South Dakota
+| type              = legislative
+| ongoing           = yes
+| previous_election = 2024 South Dakota House of Representatives election
+| previous_year     = 2024
+| election_date     = {{start date|2026|11|03}}
+| next_election     = 2028 South Dakota House of Representatives election
+| next_year         = 2028
+| seats_for_election= All 70 seats in the [[South Dakota House of Representatives]]
+| majority_seats    = 36
+| turnout           =
+
+| image1            = Jon Hansen Headshot (3x4 crop).jpg
+| leader1           = [[Jon Hansen]]
+| party1            = South Dakota Republican Party
+| leaders_seat1     = [[South Dakota's 25th legislative district|25th]]
+| last_election1    = 64
+| seats_before1     = 65
+| seats_after1      = 
+| seats_needed1     = {{steady}}
+| seat_change1      = 
+| popular_vote1     = 
+| percentage1       = 
+| swing1            =
+
+| image2            = 3x4.svg 
+| leader2           = [[Erin Healy]]
+| party2            = South Dakota Democratic Party
+| leaders_seat2     = [[South Dakota's 10th legislative district|10th]]
+| last_election2    = 6
+| seats_before2     = 5
+| seats_after2      = 
+| seats_needed2     = {{increase}} 31
+| seat_change2      = 
+| popular_vote2     = 
+| percentage2       = 
+| swing2            =
+
+| map_image         = [[File:2026 South Dakota House of Representatives election results map.svg|450px]]
+| map_caption       = '''Map of the incumbents:'''<br/>{{legend0|#F48882|Republican incumbent}}<br/>{{legend0|#92C5DE|Democratic incumbent}}
+
+| title             = [[List of speakers of the South Dakota House of Representatives|Speaker]]
+| before_election   = [[Jon Hansen]]
+| before_party      = South Dakota Republican Party
+| after_election    = 
+| after_party       = 
+}}
+
+{{ElectionsSD}}
+
+The '''2026 South Dakota House of Representatives election''' will be held on November 3, 2026, to elect all 70 members of the state's [[South Dakota House of Representatives|House of Representatives]], alongside other [[2026 South Dakota elections|state]] and federal elections.
+
+== Background ==
+{{see also|2024 South Dakota House of Representatives election}}
+
+At the previous election in 2024, the [[Republican Party (United States)|Republican Party]] retained control of the House, taking 64 seats and flipping one seat from the [[Democratic Party (United States)|Democratic Party]]. The Democratic Party took 6 seats in the House.<ref>{{cite news |last1=Hult |first1=John |title=Democrats lose ground in Legislature, but pick up seat in longtime Republican district |url=https://southdakotasearchlight.com/2024/11/06/democrats-lose-ground-in-legislature-but-pick-up-seat-in-longtime-republican-district/ |access-date=May 3, 2025 |work=South Dakota Searchlight |publisher=[[States Newsroom]] |date=November 6, 2024}}</ref>
+
+===Retiring incumbents===
+Representatives who have served eight years in the chamber are not eligible for re-election.<ref>{{cite news |last1=Anthony |first1=Michael |title=House kills term limits definitions after Senate gets its version through committee |url=https://www.kfyrtv.com/2025/04/28/house-kills-term-limits-definitions-after-senate-gets-its-version-through-committee/ |access-date=May 3, 2025 |publisher=[[KFYR-TV]] |date=April 28, 2025}}</ref>
+
+====Republicans====
+#[[South Dakota's 2nd legislative district|District 2]]: [[David Kull]] and [[John Sjaarda]] are retiring to [[2026 South Dakota Senate election|run for state senate]].<ref name="SLEW">{{cite web|url=https://uncrewed.substack.com/p/state-legislative-election-watch-8f1|title=State Legislative Election Watch- 2026 South Dakota Primary Preview|date=May 31, 2026|access-date=June 1, 2026}}</ref>
+#[[South Dakota's 3rd legislative district|District 3]]: [[Brandei Schaefbauer]] is retiring.<ref name="SLEW"/>
+#[[South Dakota's 5th legislative district|District 5]]: [[Josephine Garcia]] is retiring to [[2026 South Dakota Senate election|run for state senate]].<ref name="SLEW"/>
+#[[South Dakota's 6th legislative district|District 6]]: [[Aaron Aylward]] is retiring.<ref name="SLEW"/>
+#[[South Dakota's 8th legislative district|District 8]]: [[Tim Reisch]] and [[Tim Walburg]] are retiring.<ref name="SLEW"/>
+#[[South Dakota's 9th legislative district|District 9]]: [[Bethany Soye]] is retiring.<ref name="SLEW"/>
+#[[South Dakota's 12th legislative district|District 12]]: [[Greg Jamison]] is retiring to [[2026 Sioux Falls mayoral election|run for mayor of Sioux Falls]].<ref>{{cite news|last=Brown|first=Parker|title=State Legislator becomes sixth candidate to enter Sioux Falls mayoral race|newspaper=Dakota News Now|date=January 7, 2026|url=https://www.dakotanewsnow.com/2026/01/08/state-legislator-becomes-sixth-candidate-enter-sioux-falls-mayoral-race/|access-date=February 20, 2026}}</ref>
+#[[South Dakota's 16th legislative district|District 16]]: [[Karla Lems]] is retiring to [[2026 South Dakota gubernatorial election|run for lieutenant governor]].<ref>{{cite news |last1=Huber |first1=Makenzie |title=First candidate for governor focuses on property rights, spending and halting 'corporate welfare' |url=https://southdakotasearchlight.com/2025/04/24/first-candidate-governor-race-jon-hansen-focuses-property-rights-spending-cuts-halting-corporate-welfare-karla-lems/ |access-date=April 28, 2025 |work=[[South Dakota Searchlight]] |date=April 25, 2025}}</ref>
+#[[South Dakota's 17th legislative district|District 17]]: [[William Shorma]] is retiring.<ref name="SLEW"/>
+#[[South Dakota's 18th legislative district|District 18]]: [[Julie Auch]] is retiring.<ref name="SLEW"/>
+#[[South Dakota's 20th legislative district|District 20]]: [[Kaley Nolz]] is retiring.<ref>{{cite web|url=https://www.mitchellrepublic.com/opinion/columns/nolz-i-wont-be-seeking-re-election-for-state-legislature|title=Nolz: I won't be seeking re-election for state Legislature|last=Nolz|first=Kaley|date=March 31, 2026|access-date=June 1, 2026|website=[[Mitchell Daily Republic]]}}</ref>
+#[[South Dakota's 23rd legislative district|District 23]]: [[Scott Moore (South Dakota politician)|Scott Moore]] is retiring.<ref name="SLEW"/>
+#[[South Dakota's 24th legislative district|District 24]]: [[Will Mortenson]] is retiring.<ref name="SLEW"/>
+#[[South Dakota's 25th legislative district|District 25]]: [[Jon Hansen]] is term-limited<ref name="termlimits">{{cite web |title=Legislative Terms of Office |url=https://mylrc.sdlegislature.gov/api/Documents/Resource/72128.pdf?Year=2021 |publisher=[[Secretary of State of South Dakota]] |access-date=June 1, 2026 |date=June 13, 2025}}</ref> and [[Leslie Heinemann]] is retiring.<ref name="SLEW"/>
+#[[South Dakota's 26th legislative district#26B|District 26B]]: [[Rebecca Reimer]] is term-limited.<ref name="termlimits" />
+#[[South Dakota's 27th legislative district|District 27]]: [[Peri Pourier]] is term-limited.<ref name="termlimits" />
+#[[South Dakota's 35th legislative district|District 35]]: [[Tina Mulally]] and [[Tony Randolph]] are term-limited.<ref name="termlimits" />
+
+====Democrats====
+#[[South Dakota's 10th legislative district|District 10]]: [[Erin Healy]] is term-limited.<ref name="termlimits" />
+#[[South Dakota's 15th legislative district|District 15]]: [[Eric Muckey]] is retiring to [[2026 South Dakota Senate election|run for state senate]].<ref>{{cite web|url=https://www.dakotanewsnow.com/2026/01/06/district-15-democratic-legislators-announce-new-candidate/|title=District 15 Democratic legislators announce new candidate|date=January 6, 2026|access-date=June 1, 2026|website=[[KDLT-TV]]}}</ref>
+
+==Incumbents defeated==
+===In primary elections===
+====Republicans====
+#[[South Dakota's 1st legislative district|District 1]]: [[Logan Manhart]] lost renomination to Daniel Kjos.<ref name="Primary Losses">{{cite web|url=https://southdakotasearchlight.com/2026/06/03/many-state-legislative-races-pending-several-in-line-for-recount-as-former-lawmakers-seek-return/|title=Many state legislative races pending, several in line for recount as former lawmakers seek return|last=Hult|first=John|date=June 3, 2026|access-date=June 3, 2026|website=[[States Newsroom|South Dakota Searchlight]]}}</ref>
+#[[South Dakota's 3rd legislative district|District 3]]: [[Al Novstrup]] lost renomination to Tim Hanigan and Spencer Sommers.<ref name="Primary Losses"/>
+#[[South Dakota's 4th legislative district|District 4]]: [[Dylan C. Jordan|Dylan Jordan]] and [[Kent Roe]] lost renomination to [[Fred Deutsch]] and Ryan Kohl.<ref name="Primary Losses"/>
+#[[South Dakota's 6th legislative district|District 6]]: [[Tim Czmowski]] lost renomination to Jerry Jongeling and Elliott Neff.<ref name="Primary Losses"/>
+#[[South Dakota's 10th legislative district|District 10]]: [[Bobbi Andera]] lost renomination to Kim Petterson and John Pohlman.<ref name="Primary Losses"/>
+#[[South Dakota's 16th legislative district|District 16]]: [[Tony Kayser]] lost renomination to [[Tyler Tordsen]].<ref name="Primary Losses"/>
+#[[South Dakota's 29th legislative district|District 29]]: [[Terri Jorgenson]] and [[Kathy Rice]] lost renomination to [[Gary Cammack]] and Gary Deering.<ref name="Primary Losses"/>
+#[[South Dakota's 34th legislative district|District 34]]: [[Heather Baxter]] lost renomination to [[Becky Drury]].<ref name="Primary Losses"/>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|}
+
+== Results by district ==
+=== District 1 ===
+{{Election box begin no change
+| title = District 1 Republican primary<ref name="primary-results">{{cite web |title=Legislative Races |url=https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST |publisher=[[South Dakota Secretary of State]] |access-date=July 3, 2026 |archive-url=https://web.archive.org/web/20260624221044/https://electionresults.sd.gov/resultsSW.aspx?type=LEG&map=DIST |archive-date=June 24, 2026}}</ref>
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Nick Fosness]] (incumbent)
+| votes = 1,855
+| percentage = 29.58%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Daniel Kjos
+| votes = 1,664
+| percentage = 26.53%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Logan Manhart]] (incumbent)
+| votes = 1,398
+| percentage = 22.29%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Keith Miller
+| votes = 1,355
+| percentage = 21.60%
+}}{{Election box total no change
+| votes = 6,272
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 2 ===
+{{Election box begin no change
+| title = District 2 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Adam Long
+| votes = 2,004
+| percentage = 32.57%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Manuel Luschas
+| votes = 1,634
+| percentage = 26.56%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Brandon Lane
+| votes = 1,394
+| percentage = 22.66%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Dawn Hill
+| votes = 1,120
+| percentage = 18.21%
+}}{{Election box total no change
+| votes = 6,152
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 3 ===
+{{Election box begin no change
+| title = District 3 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Spencer Sommers
+| votes = 2,217
+| percentage = 32.17%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Timothy Hanigan
+| votes = 1,980
+| percentage = 28.73%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Al Novstrup]] (incumbent)
+| votes = 1,598
+| percentage = 23.19%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Kaleb Weis]]
+| votes = 1,096
+| percentage = 15.90%
+}}{{Election box total no change
+| votes = 6,891
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 4 ===
+{{Election box begin no change
+| title = District 4 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Ryan Kohl
+| votes = 2,385
+| percentage = 26.40%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Fred Deutsch]]
+| votes = 2,326
+| percentage = 25.74%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Kent Roe]] (incumbent)
+| votes = 2,254
+| percentage = 24.95%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Dylan C. Jordan]] (incumbent)
+| votes = 1,837
+| percentage = 20.33%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Gary William Hudiburgh III
+| votes = 233
+| percentage = 2.58%
+}}{{Election box total no change
+| votes = 9,035
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 5 ===
+
+
+=== District 6 ===
+{{Election box begin no change
+| title = District 6 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Jerry Jongeling
+| votes = 1,413
+| percentage = 33.27%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Elliott Neff
+| votes = 1,390
+| percentage = 32.73%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Ned Horsted
+| votes = 737
+| percentage = 17.35%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Tim Czmowski]] (incumbent)
+| votes = 707
+| percentage = 16.65%
+}}{{Election box total no change
+| votes = 4,247
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 7 ===
+{{Election box begin no change
+| title = District 7 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Mellissa Heermann]] (incumbent)
+| votes = 1,683
+| percentage = 38.58%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Roger DeGroot]] (incumbent)
+| votes = 1,678
+| percentage = 38.47%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Dennis Willert
+| votes = 1,001
+| percentage = 22.95%
+}}{{Election box total no change
+| votes = 4,362
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 8 ===
+{{Election box begin no change
+| title = District 8 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Todd Wilkinson
+| votes = 2,657
+| percentage = 37.43%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Jon Nelson
+| votes = 1,606
+| percentage = 22.62%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Danny Brown
+| votes = 1,293
+| percentage = 18.21%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Samuel Krueger
+| votes = 778
+| percentage = 10.96%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = James Sapp
+| votes = 765
+| percentage = 10.78%
+}}{{Election box total no change
+| votes = 7,099
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 9 ===
+{{Election box begin no change
+| title = District 9 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Tesa Schwans]] (incumbent)
+| votes = 1,541
+| percentage = 33.20%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Megan Tschetter
+| votes = 1,247
+| percentage = 26.87%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Randy Bury
+| votes = 1,017
+| percentage = 21.91%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Zach Mulder
+| votes = 836
+| percentage = 18.01%
+}}{{Election box total no change
+| votes = 4,641
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 10 ===
+{{Election box begin no change
+| title = District 10 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = John Pohlman
+| votes = 948
+| percentage = 34.88%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Kimberly Petterson
+| votes = 908
+| percentage = 33.41%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Bobbi Andera]] (incumbent)
+| votes = 862
+| percentage = 31.71%
+}}{{Election box total no change
+| votes = 2,718
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 11 ===
+{{Election box begin no change
+| title = District 11 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Keri Weems]] (incumbent)
+| votes = 1,589
+| percentage = 38.44%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Brian Mulder]] (incumbent)
+| votes = 1,582
+| percentage = 38.27%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = John C. Kunnari
+| votes = 963
+| percentage = 23.29%
+}}{{Election box total no change
+| votes = 4,134
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 12 ===
+
+
+=== District 13 ===
+{{Election box begin no change
+| title = District 13 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Jack Kolbeck]] (incumbent)
+| votes = 2,237
+| percentage = 35.25%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[John Hughes (South Dakota politician)|John Hughes]] (incumbent)
+| votes = 2,118
+| percentage = 33.38%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Nick Kotzea
+| votes = 1,991
+| percentage = 31.37%
+}}{{Election box total no change
+| votes = 6,346
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 14 ===
+{{Election box begin no change
+| title = District 14 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Taylor Rehfeldt]] (incumbent)
+| votes = 2,457
+| percentage = 42.64%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Tyler Tordsen]]
+| votes = 1,678
+| percentage = 29.12%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Tony Kayser]] (incumbent)
+| votes = 1,627
+| percentage = 28.24%
+}}{{Election box total no change
+| votes = 5,762
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 15 ===
+
+
+=== District 16 ===
+{{Election box begin no change
+| title = District 16 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Lisa Bogue
+| votes = 2,192
+| percentage = 42.64%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[John Shubeck]] (incumbent)
+| votes = 1,947
+| percentage = 29.12%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Jason D. VanDenTop
+| votes = 1,879
+| percentage = 28.24%
+}}{{Election box total no change
+| votes = 5,762
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 17 ===
+{{Election box begin no change
+| title = District 17 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Chris Kassin]] (incumbent)
+| votes = 2,133
+| percentage = 60.15%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Troy Redler
+| votes = 1,106
+| percentage = 31.19%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Robin Schiro
+| votes = 307
+| percentage = 8.66%
+}}{{Election box total no change
+| votes = 3,546
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 18 ===
+{{Election box begin no change
+| title = District 18 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Mike Stevens (South Dakota politician)|Mike Stevens]] (incumbent)
+| votes = 2,256
+| percentage = 41.31%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = John R. Marquardt
+| votes = 1,719
+| percentage = 31.48%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Michael Nutley
+| votes = 1,486
+| percentage = 27.21%
+}}{{Election box total no change
+| votes = 5,461
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 19 ===
+{{Election box begin no change
+| title = District 19 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Jessica Bahmuller]] (incumbent)
+| votes = 3,385
+| percentage = 44.55%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Drew Peterson (politician)|Drew Peterson]] (incumbent)
+| votes = 2,767
+| percentage = 36.41%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Tanner Michael Hento
+| votes = 1,447
+| percentage = 19.04%
+}}{{Election box total no change
+| votes = 7,599
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 20 ===
+
+
+=== District 21 ===
+{{Election box begin no change
+| title = District 21 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Marty Overweg]] (incumbent)
+| votes = 3,222
+| percentage = 35.09%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Jim Halverson]] (incumbent)
+| votes = 2,761
+| percentage = 30.07%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = John H. Harter
+| votes = 2,053
+| percentage = 22.36%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Wyatt DeJong
+| votes = 1,147
+| percentage = 12.49%
+}}{{Election box total no change
+| votes = 9,183
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 22 ===
+
+
+=== District 23 ===
+{{Election box begin no change
+| title = District 23 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Spencer Gosch]] (incumbent)
+| votes = 3,871
+| percentage = 44.17%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Dick Werner]]
+| votes = 2,504
+| percentage = 28.57%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Amber Werdel
+| votes = 2,388
+| percentage = 27.25%
+}}{{Election box total no change
+| votes = 8,763
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 24 ===
+{{Election box begin no change
+| title = District 24 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Mike Weisgram]] (incumbent)
+| votes = 3,707
+| percentage = 32.57%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Laurie Gill
+| votes = 2,627
+| percentage = 23.08%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Regan Bollweg
+| votes = 2,330
+| percentage = 20.47%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Tim Rounds]]
+| votes = 1,824
+| percentage = 16.02%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Brian Burge
+| votes = 895
+| percentage = 7.86%
+}}{{Election box total no change
+| votes = 11,383
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 25 ===
+{{Election box begin no change
+| title = District 25 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Nick Buchholz
+| votes = 1,986
+| percentage = 34.68%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Carrie Sanderson
+| votes = 1,922
+| percentage = 33.56%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Bart L. Sample
+| votes = 1,819
+| percentage = 31.76%
+}}{{Election box total no change
+| votes = 5,727
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 26A ===
+
+
+=== District 26B ===
+{{Election box begin no change
+| title = District 26B Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Angi Hanzlik
+| votes = 882
+| percentage = 53.71%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Will Mahnke
+| votes = 760
+| percentage = 46.29%
+}}{{Election box total no change
+| votes = 1,642
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 27 ===
+Incumbent Republican [[Liz Marty May]] is running for re-election, while [[Peri Pourier]], who [[Party switching in the United States|switched]] to the Republican Party in 2025, is [[2026 South Dakota Senate election#District 27|running for state Senate]] as an independent. Democrat Elizabeth Lone Eagle's petition for the primary ballot was rejected, and no other candidates besides May filed for the primary. Lone Eagle later filed as an independent and was joined on the ballot for the general election by three other independents.<ref>{{Cite web |last=Heidelberger |first=Cory Allen |date=2026-05-01 |title=Independents Give Voters November Choices in Five Legislative Races |url=https://dakotafreepress.com/2026/05/01/independents-give-voters-november-choices-in-five-legislative-races/ |access-date=2026-10-12 |website=Dakota Free Press |language=en-US}}</ref> No independent has been elected to the South Dakota Legislature since [[2010 South Dakota House of Representatives election|2010]], but at least one is guaranteed to win in this election.<ref>{{Cite web |last=Nuttycombe |first=Chaz |date=2026-10-11 |title=The 20 strangest state legislative races of 2026 |url=https://projects.statenavigate.com/features/2026-strangest-races/ |access-date=2026-10-12 |website=[[State Navigate]] |language=en}}</ref>{{Election box begin no change 
+|title = District 27 general election
+}}
+{{Election box candidate with party link no change
+| party = Independent politician
+| candidate = Evangeline Poor Bear
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = Independent politician
+| candidate = Elizabeth Lone Eagle
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = Independent politician
+| candidate = Joe Flood
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Liz Marty May]] (incumbent)
+| votes =
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = Independent politician
+| candidate = Jay Yohner
+| votes =
+| percentage =
+}}
+{{Election box total no change
+| votes =
+| percentage =
+}}
+{{Election box end}}
+
+=== District 28A ===
+
+
+=== District 28B ===
+{{Election box begin no change
+| title = District 28B Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Travis Ismay]] (incumbent)
+| votes = 1,597
+| percentage = 54.88%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Larry Schmaltz
+| votes = 1,313
+| percentage = 45.12%
+}}{{Election box total no change
+| votes = 2,910
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 29 ===
+{{Election box begin no change
+| title = District 29 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Gary Deering
+| votes = 2,199
+| percentage = 27.97%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Gary Cammack]]
+| votes = 2,135
+| percentage = 27.15%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Kathy Rice]] (incumbent)
+| votes = 1,957
+| percentage = 24.89%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Terri Jorgenson]] (incumbent)
+| votes = 1,572
+| percentage = 19.99%
+}}{{Election box total no change
+| votes = 7,863
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 30 ===
+{{Election box begin no change
+| title = District 30 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Tim Goodwin (South Dakota politician)|Tim Goodwin]] (incumbent)
+| votes = 3,709
+| percentage = 39.16%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Trish Ladner]] (incumbent)
+| votes = 3,450
+| percentage = 36.42%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Stephen Saint
+| votes = 2,313
+| percentage = 24.42%
+}}{{Election box total no change
+| votes = 9,472
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 31 ===
+
+
+=== District 32 ===
+
+
+=== District 33 ===
+{{Election box begin no change
+| title = District 33 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Phil Jensen]] (incumbent)
+| votes = 2,286
+| percentage = 30.63%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Curt Massie]] (incumbent)
+| votes = 1,988
+| percentage = 26.64%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Jeff Marlette
+| votes = 1,983
+| percentage = 26.57%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Sandra Comer
+| votes = 1,206
+| percentage = 16.16%
+}}{{Election box total no change
+| votes = 7,463
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 34 ===
+{{Election box begin no change
+| title = District 34 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Mike Derby]] (incumbent)
+| votes = 2,710
+| percentage = 42.44%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Becky Drury]]
+| votes = 1,861
+| percentage = 29.14%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Heather Baxter]] (incumbent)
+| votes = 1,815
+| percentage = 28.42%
+}}{{Election box total no change
+| votes = 6,386
+| percentage = 100.00%
+}}{{Election box end}}
+
+=== District 35 ===
+{{Election box begin no change
+| title = District 35 Republican primary<ref name="primary-results" />
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Dale Bartscher
+| votes = 1,241
+| percentage = 33.78%
+}}{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Jason Fleming
+| votes = 1,205
+| percentage = 32.80%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Jace West
+| votes = 744
+| percentage = 20.25%
+}}{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Emmett Reistroffer
+| votes = 484
+| percentage = 13.17%
+}}{{Election box total no change
+| votes = 3,674
+| percentage = 100.00%
+}}{{Election box end}}
+
+== References ==
+{{reflist}}
+
+{{2026 United States elections}}
+
+[[Category:2026 state legislature elections in the United States|South Dakota House]]
+[[Category:2026 South Dakota elections|House]]
+[[Category:South Dakota House of Representatives elections]]
+[[Category:Long stubs with short prose]]
+
+{{SouthDakota-election-stub}}

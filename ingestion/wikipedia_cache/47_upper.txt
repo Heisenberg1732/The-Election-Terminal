@@ -1,0 +1,1156 @@
+<!-- title: 2026 Tennessee Senate election -->
+{{Short description|none}} <!-- "none" is preferred when the title is already sufficiently detailed; see [[WP:SDNONE]] -->
+{{Distinguish|2026 United States Senate election in Tennessee}}
+{{For|related races|2026 United States state legislative elections}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=March 2025}}
+{{Infobox election
+| election_name = 2026 Tennessee Senate election
+| country = Tennessee
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Tennessee Senate election
+| previous_year = 2024
+| next_election = 2028 Tennessee Senate election
+| next_year = 2028
+| seats_for_election = 17 of 33 seats in the [[Tennessee Senate]]
+| majority_seats = 17
+| election_date = November 3, 2026
+| 1blank = Seats up
+| image1 = File:Randy McNally.jpg
+| leader1 = [[Randy McNally]]<br>(retiring)
+| party1 = Tennessee Republican Party
+| leaders_seat1 = [[Tennessee's 5th Senate district|5th]]–[[Oak Ridge, Tennessee|Oak Ridge]]
+| seats_before1 = '''27'''
+| seats_needed1 = {{steady}}
+| 1data1 = 13
+| image2 = File:Raumesh_Akbari_2021_(cropped).jpg
+| leader2 = [[Raumesh Akbari]]
+| party2 = Tennessee Democratic Party
+| leaders_seat2 = [[Tennessee's 29th Senate district|29th]]–[[Memphis, Tennessee|Memphis]]
+| seats_before2 = 6
+| seats_needed2 = {{up}} 11
+| 1data2 = 4
+| map_image = 2026 Tennessee Senate election.svg
+| map_size = 330px
+| map_caption = '''Map of the incumbents:'''<br/>{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}}<br/>{{legend0|#92C5DE|Democratic incumbent}}<br/>{{legend0|#D3D3D3|No election}}
+| title = [[Lieutenant Governor of Tennessee|Speaker]]
+| before_election = [[Randy McNally]]
+| before_party = Tennessee Republican Party
+| after_election = 
+| after_party = 
+}}
+{{ElectionsTN}}
+
+The '''2026 Tennessee Senate election''' is scheduled to be held on November 3, 2026. Seventeen members of the thirty-three member [[Tennessee Senate]], the upper chamber of [[Tennessee]]'s [[state legislature]], will be elected. The elections will coincide with the [[2026 Tennessee gubernatorial election|governor]], [[2026 United States House of Representatives elections in Tennessee|U.S. House]], and [[2026 Tennessee House of Representatives election|state house]] elections. The [[Partisan primary|primary elections]] will be held on August 6, 2026. Tennessee has [[open primary|open primaries]], meaning that any voter can choose to vote on either a Republican or Democratic ballot during primary elections.<ref>{{cite news |last1=Leyva |first1=Diani |title=How to update your political party in Tennessee? What to know before early voting and the presidential election |url=https://www.tennessean.com/story/news/politics/elections/2024/10/15/early-voting-how-to-change-my-political-party-in-tennessee/75669590007/ |access-date=28 March 2025 |work=The Tennessean |date=15 October 2024}}</ref>
+
+{{TOC limit|2}}
+
+== Partisan background ==
+In the [[2024 United States presidential election in Tennessee|2024 presidential election in Tennessee]], [[Republican Party (United States)|Republican]] [[Donald Trump]] won 27 of the 33 state senate districts, while [[Democratic Party (United States)|Democrat]] [[Kamala Harris]] won six. Going into the 2026 elections, Republicans hold 27 seats in the Tennessee State Senate, while Democrats hold six.
+
+After the 2020 redistricting process, which was led by Republicans, most state senate districts strongly favor one party, leaving few districts that are considered competitive.<ref>{{Cite web |title=About the Tennessee Legislature |url=https://wapp.capitol.tn.gov/Apps/GeneralAssembly/About.aspx |access-date=2025-06-17 |website=wapp.capitol.tn.gov}}</ref><ref>{{Cite web |title=Legislative Partisan Splits {{!}} Stateside Associates |url=https://www.stateside.com/state-resource/legislative-partisan-splits |access-date=2025-06-17 |website=www.stateside.com}}</ref>
+
+[[File:2024 TN Pres by State Senate district.svg|alt=2020 data by House district|center|thumb|300x300px|2024 presidential data by senate district
+{{collapsible list
+| title = {{legend|#e81b22|Trump}}|{{legend|#E27F90|50–60%}}|{{legend|#CC2F4A|60–70%}}|{{legend|#D40000|70–80%}}|{{legend|#AA0000|80–90%}}
+}}{{collapsible list
+| title = {{legend|#3233fd|Harris}}|||{{legend|#86B6F2|50–60%}}|{{legend|#4389E3|60–70%}}|{{legend|#1666CB|70–80%}}|{{legend|#0645B4|80–90%}}
+}}]]
+
+== Retirements ==
+
+=== Republicans ===
+* [[Tennessee's 5th Senate district|District 5]]: [[Randy McNally]], [[Speaker of the Tennessee Senate and Lieutenant Governor of Tennessee|speaker of the Tennessee Senate and lieutenant governor of Tennessee]]<ref>{{Cite web |last=Keller |first=Sydney |date=2026-02-26 |title=Tennessee Lt. Gov. Randy McNally announces he will not seek re-election in 2026 |url=https://fox17.com/news/local/tennessee-lt-gov-randy-mcnally-announces-he-will-not-seek-re-election-in-2026 |access-date=2026-02-26 |website=WZTV |language=en}}</ref>
+
+== Predictions ==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|}
+
+== Summary of results ==
+
+{| class="wikitable sortable"
+! No.
+! [[Incumbent]]
+! colspan="2"| Party
+! Elected senator
+! colspan="2"| Outcome
+|-
+! [[Tennessee's 1st Senate district|1st]]
+| {{sortname|J. Adam|Lowe}} 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep]]
+| ''TBD''
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep hold]]
+|-
+! [[Tennessee's 3rd Senate district|3rd]]
+| {{sortname|Rusty |Crowe}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep]]
+| ''TBD''
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep hold]]
+|-
+! [[Tennessee's 5th Senate district|5th]]
+| {{sortname|Randy|McNally}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep]]
+| colspan=3 style="text-align:center;" | ''TBD''
+|-
+! [[Tennessee's 7th Senate district|7th]]
+| {{sortname|Richard|Briggs}} 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep]]
+| colspan=3 style="text-align:center;" | ''TBD''
+|-
+! [[Tennessee's 9th Senate district|9th]]
+| {{sortname|Steve|Southerland|dab=Tennessee politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep]]
+| ''TBD''
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep hold]]
+|-
+! [[Tennessee's 11th Senate district|11th]]
+| {{sortname|Bo|Watson}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep]]
+| colspan=3 style="text-align:center;" | ''TBD''
+|-
+! [[Tennessee's 13th Senate district|13th]]
+| {{sortname|Dawn|White}} 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep]]
+| colspan=3 style="text-align:center;" | ''TBD''
+|-
+! [[Tennessee's 15th Senate district|15th]]
+| {{sortname|Paul|Bailey|dab=politician}} 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep]]
+| {{sortname|Paul|Bailey|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep hold]]
+|-
+! [[Tennessee's 17th Senate district|17th]]
+| {{sortname|Mark|Pody}} 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep]]
+| colspan=3 style="text-align:center;" | ''TBD''
+|-
+! [[Tennessee's 19th Senate district|19th]]
+| {{sortname|Charlane|Oliver}} 
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Tennessee Democratic Party|Dem]]
+| {{sortname|Charlane|Oliver}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Tennessee Democratic Party|Dem hold]]
+|-
+! [[Tennessee's 21st Senate district|21st]]
+| {{sortname|Jeff|Yarbro}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Tennessee Democratic Party|Dem]]
+| {{sortname|Jeff|Yarbro}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Tennessee Democratic Party|Dem hold]]
+|-
+! [[Tennessee's 23rd Senate district|23rd]]
+| {{sortname|Kerry|Roberts}} 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep]]
+| colspan=3 style="text-align:center;" | ''TBD''
+|-
+! [[Tennessee's 25th Senate district|25th]]
+| {{sortname|Ed|Jackson|dab=Tennessee politician}} 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep]]
+| {{sortname|Ed|Jackson|dab=Tennessee politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep hold]]
+|-
+! [[Tennessee's 27th Senate district|27th]]
+| {{sortname|Jack|Johnson|dab=American politician}} 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep]]
+| colspan=3 style="text-align:center;" | ''TBD''
+|-
+! [[Tennessee's 29th Senate district|29th]]
+| {{sortname|Raumesh|Akbari}} 
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Tennessee Democratic Party|Dem]]
+| {{sortname|Raumesh|Akbari}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Tennessee Democratic Party|Dem hold]]
+|-
+! [[Tennessee's 31st Senate district|31st]]
+| {{sortname|Brent|Taylor|dab=Tennessee politician}} 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Tennessee Republican Party|Rep]]
+| colspan=3 style="text-align:center;" | ''TBD''
+|-
+! [[Tennessee's 33rd Senate district|33rd]]
+| {{sortname|London|Lamar}} 
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Tennessee Democratic Party|Dem]]
+| ''TBD''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Tennessee Democratic Party|Dem hold]]
+|-
+|}
+
+==Background==
+{| class="wikitable sortable"
+! No.
+! Counties
+! 2022 state senate margin
+|-
+! [[Tennessee's 1st Senate district|1st]]
+| [[Bradley County, Tennessee|Bradley]], [[McMinn County, Tennessee|McMinn]], [[Meigs County, Tennessee|Meigs]], [[Rhea County, Tennessee|Rhea]]
+| {{Shading PVI|R|66.1}}
+|-
+! [[Tennessee's 3rd Senate district|3rd]]
+| [[Carter County, Tennessee|Carter]], [[Johnson County, Tennessee|Johnson]], [[Washington County, Tennessee|Washington]]
+| {{Shading PVI|R|49.9}}
+|-
+! [[Tennessee's 5th Senate district|5th]]
+| [[Anderson County, Tennessee|Anderson]], [[Knox County, Tennessee|Knox]], [[Loudon County, Tennessee|Loudon]]
+| {{Shading PVI|R|99.9}}
+|-
+! [[Tennessee's 7th Senate district|7th]]
+| Knox
+| {{Shading PVI|R|24.7}}
+|-
+! [[Tennessee's 9th Senate district|9th]]
+| [[Cocke County, Tennessee|Cocke]], [[Greene County, Tennessee|Greene]], [[Hamblen County, Tennessee|Hamblen]], [[Sevier County, Tennessee|Sevier]], [[Unicoi County, Tennessee|Unicoi]]
+| {{Shading PVI|R|65.8}}
+|-
+! [[Tennessee's 11th Senate district|11th]]
+| [[Hamilton County, Tennessee|Hamilton]]
+| {{Shading PVI|R|100}}
+|-
+! [[Tennessee's 13th Senate district|13th]]
+| [[Rutherford County, Tennessee|Rutherford]]
+| {{Shading PVI|R|29.4}}
+|-
+! [[Tennessee's 15th Senate district|15th]]
+| [[Cumberland County, Tennessee|Cumberland]], [[Jackson County, Tennessee|Jackson]], [[Putnam County, Tennessee|Putnam]], [[Smith County, Tennessee|Smith]], [[Van Buren County, Tennessee|Van Buren]], [[White County, Tennessee|White]]
+| {{Shading PVI|R|100}}
+|-
+! [[Tennessee's 17th Senate district|17th]]
+| [[Davidson County, Tennessee|Davidson]], [[Wilson County, Tennessee|Wilson]]
+| {{Shading PVI|R|100}}
+|-
+! [[Tennessee's 19th Senate district|19th]]
+| Davidson 
+| {{Shading PVI|D|65.8}}
+|-
+! [[Tennessee's 21st Senate district|21st]]
+| Davidson 
+| {{Shading PVI|D|53.4}}
+|-
+! [[Tennessee's 23rd Senate district|23rd]]
+| [[Cheatham County, Tennessee|Cheatham]], [[Dickson County, Tennessee|Dickson]], [[Humphreys County, Tennessee|Humphreys]], [[Hickman County, Tennessee|Hickman]], [[Robertson County, Tennessee|Robertson]]
+| {{Shading PVI|R|100}}
+|-
+! [[Tennessee's 25th Senate district|25th]]
+| [[Crockett County, Tennessee|Crockett]], [[Decatur County, Tennessee|Decatur]], [[Dyer County, Tennessee|Dyer]], [[Henderson County, Tennessee|Henderson]], [[Lake County, Tennessee|Lake]], [[Perry County, Tennessee|Perry]], [[Madison County, Tennessee|Madison]]
+| {{Shading PVI|R|58.8}}
+|-
+! [[Tennessee's 27th Senate district|27th]]
+| [[Williamson County, Tennessee|Williamson]]
+| {{Shading PVI|R|100}}
+|-
+! [[Tennessee's 29th Senate district|29th]]
+| [[Shelby County, Tennessee|Shelby]]
+| {{Shading PVI|D|100}}
+|-
+! [[Tennessee's 31st Senate district|31st]]
+| Shelby
+| {{Shading PVI|R|32.6}}
+|-
+! [[Tennessee's 33rd Senate district|33rd]]
+| Shelby
+| {{Shading PVI|D|62.81}}
+|-
+|}
+
+== District 1 ==
+{{Infobox election
+| election_name = District 1 election, Republican primary
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 1
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 1
+| next_year = 2030
+| votes_for_election = ''Election not currently contested by any other political party or independent politician.''
+
+| nominee1 = [[J. Adam Lowe]]
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| nominee2 = Dennis H. Beavers
+| party2 = Republican Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| nominee3 = Teresa Congioloso
+| party3 = Republican Party (United States)
+| popular_vote3 =
+| percentage3 =
+
+| title = Senator
+| posttitle =
+| before_election = [[J. Adam Lowe]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 1st Senate district}}
+
+District 1 covers much of rural [[East Tennessee]] bordering [[Hamilton County, Tennessee|Hamilton County]] and [[Georgia (U.S. state)|Georgia]]. The district includes all of [[Rhea County, Tennessee|Rhea]], [[Meigs County, Tennessee|Meigs]], and [[McMinn County, Tennessee|McMinn]] counties, and part of [[Bradley County, Tennessee|Bradley County]]. Communities in the district include [[Dayton, Tennessee|Dayton]], [[Decatur, Tennessee|Decatur]], [[Athens, Tennessee|Athens]], and [[Cleveland, Tennessee|Cleveland]].<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 10, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[J. Adam Lowe]], incumbent senator<ref name="March11Filed"/>
+=====Eliminated in primary=====
+*Teresa Congioloso, real estate professional<ref name="March11Filed"/>
+*Dennis H. Beavers, disqualified candidate for this district in [[2022 Tennessee Senate election#District 1|2022]]<ref name="March11Filed">{{cite web |title=Petitions Filed for Tennessee Senate as of March 11, 2026 |url=https://sos-prod.tnsosgovfiles.com/s3fs-public/document/TNSenate_Filed_2026-03-11.pdf |website=Tennessee Secretary of State |access-date=12 March 2026}}</ref>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 1st district (Republican primary)}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[J. Adam Lowe]] (incumbent)|votes=15,314|percentage=65.2}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Teresa Congioloso|votes=4,489|percentage=19.1}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Dennis H. Beavers|votes=3,694|percentage=15.7}}
+{{Election box end}}
+
+== District 3 ==
+{{Infobox election
+| election_name = District 3 election, Republican primary
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 3
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 3
+| next_year = 2030
+| votes_for_election = ''Election not currently contested by any other political party or independent politician.''
+
+| image1 = File:Rusty_Crowe.jpg
+| nominee1 = [[Rusty Crowe]]
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = Dan Pohlgeers 
+| party2 = Republican Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Rusty Crowe]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 3rd Senate district}}
+
+District 3 is based in [[Johnson City, Tennessee|Johnson City]], the southernmost [[Tri-Cities, Tennessee|Tri-Cities]], covering all of [[Johnson County, Tennessee|Johnson]], [[Washington County, Tennessee|Washington]], and [[Carter County, Tennessee|Carter County]]. Other communities in the district include [[Elizabethton, Tennessee|Elizabethton]], [[Jonesborough, Tennessee|Jonesborough]], [[Erwin, Tennessee|Erwin]], [[Oak Grove, Washington County, Tennessee|Oak Grove]], and [[Unicoi, Tennessee|Unicoi]].<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 11, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Rusty Crowe]], incumbent senator<ref name="March11Filed"/>
+=====Eliminated in primary=====
+*Dan Pohlgeers, businessman<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 3rd district (Republican primary)}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Rusty Crowe]] (incumbent)|votes=15,820|percentage=59.8}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Dan Pohlgeers|votes=10,621|percentage=40.2}}
+{{Election box end}}
+
+== District 5 ==
+{{Infobox election
+| election_name = District 5 election
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 5
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 5
+| next_year = 2030
+
+| nominee1 = Jimmy Matlock
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| nominee2 = David Miller
+| party2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Randy McNally]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 5th Senate district}}
+
+District 5 covers all of [[Anderson County, Tennessee|Anderson]] and [[Loudon County, Tennessee|Loudon]] counties, and part of [[Knox County, Tennessee|Knox County]] in the [[Knoxville metropolitan area]], including some of [[Knoxville, Tennessee|Knoxville]] proper, as well as the surrounding communities of [[Clinton, Tennessee|Clinton]], [[Lenoir City, Tennessee|Lenoir City]], [[Loudon, Tennessee|Loudon]], [[Tellico Village, Tennessee|Tellico Village]], [[Oliver Springs, Tennessee|Oliver Springs]], and northern [[Oak Ridge, Tennessee|Oak Ridge]].<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 12, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+Incumbent [[Republican Party (United States)|Republican]] [[Randy McNally]] announced his retirement on February 26, citing health concerns. McNally has represented District 5 in the Tennessee Senate for 10 terms, having first been elected in 1986. His retirement ends a legislative career spanning 40 years.<ref>{{Cite web |last=Elliott |first=Stephen |date=2026-02-26 |title=Lt. Gov. McNally Won't Seek Reelection, Cites Health Concerns |url=https://nashvillebanner.com/2026/02/26/randy-mcnally-retires-senate/ |access-date=2026-02-26 |website=Nashville Banner |language=en-US}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+
+*[[Jimmy Matlock]], former state representative from the 21st district (2007–2019) and candidate for [[Tennessee's 2nd congressional district]] in [[2018 United States House of Representatives elections in Tennessee#District 2|2018]]<ref name="March11Filed"/>
+
+=====Withdrawn or disqualified candidatesy=====
+*[[Stacey Campfield]], former senator from the [[Tennessee's 7th Senate district|7th district]] (2010–2014) and state representative from the 18th district (2005–2010)<ref name="March11Filed"/>
+====Declined====
+*[[Randy McNally]], incumbent senator
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 5th district (Republican primary)}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Jimmy Matlock]]|votes=21,911|percentage=100}}
+{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*David Miller, teacher<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 5th district (Democratic primary)}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=David Miller|votes=9,320|percentage=100}}
+{{Election box end}}
+
+== District 7 ==
+{{Infobox election
+| election_name = District 7 election
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 7
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 7
+| next_year = 2030
+
+| nominee1 = Richard Briggs
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| nominee2 = Bryan Langan
+| party2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Richard Briggs]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 7th Senate district}}
+
+District 7 covers swath of [[Knox County, Tennessee|Knox County]], including parts of downtown [[Knoxville, Tennessee|Knoxville]], as well as nearby suburbs such as [[Farragut, Tennessee|Farragut]].<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 13, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Richard Briggs]], incumbent senator<ref name="March11Filed"/>
+=====Eliminated in primary=====
+*Kent Morrell, candidate for this district in [[2022 Tennessee Senate election#District 7|2022]]<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 7th district (Republican primary)}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Richard Briggs]]|votes=13,686|percentage=66.3}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Kent Morrell|votes=6,948|percentage=33.7}}
+{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Bryan Langan, nominee for this district in [[2022 Tennessee Senate election#District 7|2022]]<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 7th district (Democratic primary)}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Bryan Langan|votes=11,876|percentage=100}}
+{{Election box end}}
+
+== District 9 ==
+{{Infobox election
+| election_name = District 9 election, Republican primary
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 9
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 9
+| next_year = 2030
+| votes_for_election = ''Election not currently contested by any other political party or independent politician.''
+
+| image1 = 
+| nominee1 = [[Steve Southerland (Tennessee politician)|{{nowrap|Steve Southerland}}]]
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| nominee2 = {{nowrap|Chad Huntsman}}
+| party2 = Republican Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Steve Southerland (Tennessee politician)|Steve Southerland]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 9th Senate district}}
+
+District 9 is located to the northeast of [[Knoxville, Tennessee|Knoxville]], and stretches to areas outside of the [[Tri-Cities, Tennessee|Tri-Cities]] region. It includes parts of the [[Morristown metropolitan area|Morristown Metropolitan Area]]. It covers [[Sevier County, Tennessee|Sevier]], [[Greene County, Tennessee|Greene]], [[Hamblen County, Tennessee|Hamblen]], [[Cocke County, Tennessee|Cocke]], and [[Unicoi County, Tennessee|Unicoi]] counties. Notable cities in the district include [[Morristown, Tennessee|Morristown]], [[Newport, Tennessee|Newport]], [[Gatlinburg, Tennessee|Gatlinburg]], and [[Greeneville, Tennessee|Greeneville]].<ref>{{cite web |title=Senate District 9 {{ndash}} Sen. Steve Southerland |url=https://wapp.capitol.tn.gov/apps/DistrictMaps/default.aspx?district=S9&ga=113 |archive-url=https://web.archive.org/web/20230225161012/https://wapp.capitol.tn.gov/apps/DistrictMaps/default.aspx?district=S9&ga=113 |archive-date=February 25, 2023 |access-date=25 April 2023 |website=wapp.capitol.tn.gov |publisher=[[Tennessee General Assembly]] |language=en-us}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*Chad Huntsman, pharmacist<ref name="March11Filed"/>
+*[[Steve Southerland (Tennessee politician)|Steve Southerland]], incumbent senator<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 9th district (Republican primary)}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Chad Huntsman|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Steve Southerland (Tennessee politician)|Steve Southerland]] (incumbent)|votes=|percentage=}}
+{{Election box end}}
+
+== District 11 ==
+{{Infobox election
+| election_name = District 11 election
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 11
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 11
+| next_year = 2030
+
+| image1 = File:Senator Bo Watson visits Birchwood Cares IRT (5) (cropped).jpg
+| nominee1 = [[Bo Watson]]<br>''(presumptive)''
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = TBD
+| party2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Bo Watson]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 11th Senate district}}
+
+District 11 is based in the northern suburbs of [[Chattanooga, Tennessee|Chattanooga]] in [[Hamilton County, Tennessee|Hamilton County]], including some of the city proper, as well as [[Soddy-Daisy, Tennessee|Soddy-Daisy]], [[Middle Valley, Tennessee|Middle Valley]], [[Signal Mountain, Tennessee|Signal Mountain]], [[Harrison, Tennessee|Harrison]], and part of [[Collegedale, Tennessee|Collegedale]] and [[Red Bank, Tennessee|Red Bank]].<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 15, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Republican primary===
+====Presumptive nominee====
+*[[Bo Watson]], incumbent senator<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 11th district (Republican primary)}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Bo Watson]] (incumbent)|votes=|percentage=}}
+{{Election box end}}
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*Steven Overheim<ref name="March11Filed"/>
+*Tim Roberts, candidate for state representative from the 26th district in [[2022 Tennessee House of Representatives election#District 26|2022]]<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 11th district (Democratic primary)}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Steven Overheim|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Tim Roberts|votes=|percentage=}}
+{{Election box end}}
+
+== District 13 ==
+{{Infobox election
+| election_name = District 13 election
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 13
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 13
+| next_year = 2030
+
+| nominee1 = [[Dawn White]]<br>''(presumptive)''
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| nominee2 = Angela Evans<br>''(presumptive)''
+| party2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Dawn White]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 13th Senate district}}
+
+District 13 is based in [[Murfreesboro, Tennessee|Murfreesboro]], including most of the city proper and part of [[Smyrna, Tennessee|Smyrna]] and western [[Rutherford County, Tennessee|Rutherford County]].<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 16, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Republican primary===
+====Presumptive nominee====
+*[[Dawn White]], incumbent senator<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 13th district (Republican primary)}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Dawn White]] (incumbent)|votes=|percentage=}}
+{{Election box end}}
+
+===Democratic primary===
+====Presumptive nominee====
+*Angela Evans<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 13th district (Democratic primary)}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Angela Evans|votes=|percentage=}}
+{{Election box end}}
+
+== District 15 ==
+{{Infobox election
+| election_name = District 15 election
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 15
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 15
+| next_year = 2030
+
+| image1 = File:Paul_Bailey_with_Mike_Turner_&_Charles_Curtiss_(13785714573)_(cropped).jpg
+| nominee1 = [[Paul Bailey (politician)|Paul Bailey]]<br>''(presumptive)''
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Paul Bailey (politician)|Paul Bailey]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 15th Senate district}}
+
+District 15 covers much of rural [[Middle Tennessee]], including all of [[Cumberland County, Tennessee|Cumberland]], [[Jackson County, Tennessee|Jackson]], [[Putnam County, Tennessee|Putnam]], [[Smith County, Tennessee|Smith]], [[Van Buren County, Tennessee|Van Buren]], and [[White County, Tennessee|White]] counties. Communities in the district include [[Cookeville, Tennessee|Cookeville]], [[Crossville, Tennessee|Crossville]], [[Sparta, Tennessee|Sparta]], [[Fairfield Glade, Tennessee|Fairfield Glade]], [[Lake Tansi Village, Tennessee|Lake Tansi Village]], [[Algood, Tennessee|Algood]], [[Monterey, Tennessee|Monterey]], and [[Gainesboro, Tennessee|Gainesboro]].<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 17, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Republican primary===
+====Presumptive nominee====
+*[[Paul Bailey (politician)|Paul Bailey]], incumbent senator<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 15th district (Republican primary)}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Paul Bailey (politician)|Paul Bailey]] (incumbent)|votes=|percentage=}}
+{{Election box end}}
+
+{{clear}}
+
+== District 17 ==
+{{Infobox election
+| election_name = District 17 election
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 17
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 17
+| next_year = 2030
+
+| image1 =
+| nominee1 = 
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 =
+| nominee2 = 
+| party2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Mark Pody]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 17th Senate district}}
+
+District 17 covers rural and suburban and urban [[Middle Tennessee]]. It covers all of [[Wilson County, Tennessee|Wilson]] and the eastern part of [[Davidson County, Tennessee|Davidson County]]. Communities in the district includes [[Mount Juliet, Tennessee|Mount Juliet]], [[Lebanon, Tennessee|Lebanon]], [[Green Hill, Tennessee|Green Hill]] and part of [[Nashville, Tennessee|Nashville]]. The [[Nashville International Airport]] is mostly located within the district.<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 18, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Declared=====
+*Theodore "Butch" Baker<ref name="March11Filed"/>
+*[[Mark Pody]], incumbent senator<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 17th district (Republican primary)}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Mark Pody]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Theodore "Butch" Baker|votes=|percentage=}}
+{{Election box end}}
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*Joni Cochran, nominee for state representative from the 46th district in [[2024 Tennessee House of Representatives election#District 46|2024]]<ref name="March11Filed"/>
+*Lindsey Patrick-Wright, librarian<ref name="March11Filed"/>
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 17th district (Democratic primary)}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Joni Cochran|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Lindsey Patrick-Wright|votes=|percentage=}}
+{{Election box end}}
+
+== District 19 ==
+{{Infobox election
+| election_name = District 19 election
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 19
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 19
+| next_year = 2030
+
+| image1 =
+| nominee1 = {{nowrap|[[Charlane Oliver]]}}<br>''(presumptive)''
+| party1 = Democratic Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Charlane Oliver]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 19th Senate district}}
+
+District 19 is based in downtown [[Nashville, Tennessee|Nashville]], covering some or all of North Nashville, [[Antioch, Tennessee|Antioch]], [[East Nashville, Tennessee|East Nashville]], [[Madison, Tennessee|Madison]], and [[Goodlettsville, Tennessee|Goodlettsville]]. The district, located in [[Davidson County, Tennessee|Davidson County]], is the only majority-Black Senate district in the state outside of [[Memphis, Tennessee|Memphis]]. A small part of the [[Nashville International Airport]] is located in this district.<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 19, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Democratic primary===
+====Presumptive nominee====
+*[[Charlane Oliver]], incumbent senator<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 19th district (Democratic primary)}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Charlane Oliver]] (incumbent)|votes=|percentage=}}
+{{Election box end}}
+
+{{clear}}
+
+== District 21 ==
+{{Infobox election
+| election_name = District 21 election
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 21
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 21
+| next_year = 2030
+
+| image1 = File:Jeff_Yarbro_2023.jpg
+| nominee1 = {{nowrap|[[Jeff Yarbro]]}}<br>''(presumptive)''
+| party1 = Democratic Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Jeff Yarbro]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 21st Senate district}}
+
+District 21 is a convoluted district covering much of central [[Nashville, Tennessee|Nashville]] and its inner suburbs in [[Davidson County, Tennessee|Davidson County]], snaking its way from the Nations and Sylvan Park, down to [[Berry Hill, Tennessee|Berry Hill]] and Grassmere, eastwards to the border of [[La Vergne, Tennessee|La Vergne]]. [[Vanderbilt University]] is located within the district.<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 20, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Democratic primary===
+====Presumptive nominee====
+*[[Jeff Yarbro]], incumbent senator<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 21st district (Democratic primary)}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Jeff Yarbro]] (incumbent)|votes=|percentage=}}
+{{Election box end}}
+
+{{clear}}
+
+== District 23 ==
+{{Infobox election
+| election_name = District 23 election
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 23
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 23
+| next_year = 2030
+
+| image1 = File:Kerry_Roberts.png
+| nominee1 = [[Kerry Roberts]]<br>''(presumptive)''
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = David Lee Marcum 
+| party2 = Independent (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Kerry Roberts]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 23rd Senate district}}
+
+District 23 is based in the rural and suburban areas to the west of [[Nashville, Tennessee|Nashville]], covering all of [[Cheatham County, Tennessee|Cheatham]], [[Dickson County, Tennessee|Dickson]], [[Hickman County, Tennessee|Hickman]], [[Humphreys County, Tennessee|Humphreys]], [[Robertson County, Tennessee|Robertson]] counties, and part of [[Montgomery County, Tennessee|Montgomery County]]. Communities in the district include [[Springfield, Tennessee|Springfield]], [[Dickson, Tennessee|Dickson]], [[Ashland City, Tennessee|Ashland City]], [[Waverly, Tennessee|Waverly]], [[Greenbrier, Tennessee|Greenbrier]], [[Coopertown, Tennessee|Coopertown]], [[Centerville, Tennessee|Centerville]], [[Pleasant View, Tennessee|Pleasant View]], [[White Bluff, Tennessee|White Bluff]], and parts of [[White House, Tennessee|White House]], [[Portland, Tennessee|Portland]], and [[Millersville, Tennessee|Millersville]].<ref name=":0" />
+
+===Republican primary===
+====Presumptive nominee====
+*[[Kerry Roberts]], incumbent senator<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 23rd district (Republican primary)}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Kerry Roberts]] (incumbent)|votes=|percentage=}}
+{{Election box end}}
+
+===General election===
+====Independent candidates====
+*David Lee Marcum<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 23rd district}}
+{{Election box candidate with party link no change|party=Independent (US)|candidate=David Lee Marcum|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box end}}
+
+
+== District 25 ==
+{{Infobox election
+| election_name = District 25 election
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 25
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 25
+| next_year = 2030
+
+| image1 = 
+| nominee1 = [[Ed Jackson (Tennessee politician)|Ed Jackson]]<br>''(presumptive)''
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Kerry Roberts]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 25th Senate district}}
+
+District 25 spans the state's border along the [[Mississippi River]], also stretching inland to cover the city of [[Jackson, Tennessee|Jackson]]. The district covers all of [[Crockett County, Tennessee|Crockett]], [[Dyer County, Tennessee|Dyer]], [[Lake County, Tennessee|Lake]], [[Madison County, Tennessee|Madison]], [[Henderson County, Tennessee|Henderson]], [[Decatur County, Tennessee|Decatur]], and [[Perry County, Tennessee|Perry]] counties; other communities within the district include [[Dyersburg, Tennessee|Dyersburg]], [[Tiptonville, Tennessee|Tiptonville]], [[Newbern, Tennessee|Newbern]], and [[Alamo, Tennessee|Alamo]].<ref name=":0">{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 23, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Republican primary===
+====Presumptive nominee====
+*[[Ed Jackson (Tennessee politician)|Ed Jackson]], incumbent senator<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 25th district (Republican primary)}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Ed Jackson (Tennessee politician)|Ed Jackson]] (incumbent)|votes=|percentage=}}
+{{Election box end}}
+
+{{clear}}
+
+== District 27 ==
+{{Infobox election
+| election_name = District 27 election
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 27
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 27
+| next_year = 2030
+
+| image1 = 
+| nominee1 = [[Jack Johnson (American politician)|Jack Johnson]]<br>''(presumptive)''
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = David A. Hardy<br>''(presumptive)''
+| party2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Jack Johnson (American politician)|Jack Johnson]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 27th Senate district}}
+
+District 27 covers most of [[Williamson County, Tennessee|Williamson County]] in the southern suburbs of [[Nashville, Tennessee|Nashville]], including the communities of [[Franklin, Tennessee|Franklin]], [[Brentwood, Tennessee|Brentwood]], [[Fairview, Tennessee|Fairview]], [[Nolensville, Tennessee|Nolensville]]. It also includes most of [[Thompson's Station, Tennessee|Thompson's Station]] and part of [[Spring Hill, Tennessee|Spring Hill]].<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 21, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Republican primary===
+====Presumptive nominee====
+*[[Jack Johnson (American politician)|Jack Johnson]], incumbent senator<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 27th district (Republican primary)}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Jack Johnson (American politician)|Jack Johnson]] (incumbent)|votes=|percentage=}}
+{{Election box end}}
+
+===Democratic primary===
+====Presumptive nominee====
+*David A. Hardy<ref name="March11Filed"/>
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 27th district (Democratic primary)}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=David A. Hardy |votes=|percentage=}}
+{{Election box end}}
+
+== District 29 ==
+{{Infobox election
+| election_name = District 29 election
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 29
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 29
+| next_year = 2030
+
+| image1 = File:Raumesh_Akbari_2021_(cropped).jpg
+| nominee1 = {{nowrap|[[Raumesh Akbari]]}}<br>''(presumptive)''
+| party1 = Democratic Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Raumesh Akbari]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 29th Senate district}}
+
+District 29 is based in [[Memphis, Tennessee|Memphis]], following the [[Mississippi River]] to cover parts of [[South Memphis, Memphis, Tennessee|South]] and [[Downtown Memphis, Tennessee|Downtown Memphis]], including much of historic [[Beale Street]], as well as [[Millington, Tennessee|Millington]] and other unincorporated [[Shelby County, Tennessee|Shelby County]] suburbs to the north.<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 24, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Democratic primary===
+====Presumptive nominee====
+*[[Raumesh Akbari]], incumbent senator<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 29th district (Democratic primary)}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Raumesh Akbari]] (incumbent)|votes=|percentage=}}
+{{Election box end}}
+
+{{clear}}
+
+== District 31 ==
+{{Infobox election
+| election_name = District 31 election
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 31
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 31
+| next_year = 2030
+
+| image1 = File:Brent_Taylor_(Tennessee_politician).jpg
+| nominee1 = [[Brent Taylor (Tennessee politician)|Brent Taylor]]<br>''(presumptive)''
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = David Weatherspoon<br>''(presumptive)''
+| party2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Brent Taylor (Tennessee politician)|Brent Taylor]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 31st Senate district}}
+
+District 31 covers parts of [[Memphis, Tennessee|Memphis]] and its immediate suburbs to the east, including [[Germantown, Tennessee|Germantown]] and most of [[Collierville, Tennessee|Collierville]], and some of unincorporated [[Shelby County, Tennessee|Shelby County]].<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 25, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Republican primary===
+====Presumptive nominee====
+*[[Brent Taylor (Tennessee politician)|Brent Taylor]], incumbent senator<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 31st district (Republican primary)}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Brent Taylor (Tennessee politician)|Brent Taylor]] (incumbent)|votes=|percentage=}}
+{{Election box end}}
+
+===Democratic primary===
+====Presumptive nominee====
+*David Weatherspoon, candidate for this district in [[2018_Tennessee_Senate_election#District_31|2018]]<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 31st district (Democratic primary)}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=David Weatherspoon |votes=|percentage=}}
+{{Election box end}}
+
+== District 33 ==
+{{Infobox election
+| election_name = District 33 election, Democratic primary
+| country = Tennessee
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Tennessee Senate election#District 33
+| previous_year = 2022
+| next_election = 2030 Tennessee Senate election#District 33
+| next_year = 2030
+| votes_for_election = ''Election not contested by any other political party or independent politician.''
+
+| image1 = File:London_Lamar_(cropped).png
+| nominee1 = [[London Lamar]]
+| party1 = Democratic Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = Tamika L. Abrum
+| party2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[London Lamar]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{see also|Tennessee's 33rd Senate district}}
+
+District 33 is based in [[South Memphis, Memphis, Tennessee|South]] and Southwest [[Memphis, Tennessee|Memphis]], also covering small parts of [[Collierville, Tennessee|Collierville]] and other [[Shelby County, Tennessee|Shelby County]] areas.<ref>{{Cite web |title=Tennessee District Maps |url=http://wapp.capitol.tn.gov/Apps/fmlv3/districts.aspx |access-date=July 26, 2020 |publisher=Tennessee General Assembly}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Declared=====
+*Tamika L. Abrum<ref name="March11Filed"/>
+*[[London Lamar]], incumbent senator<ref name="March11Filed"/>
+
+====Results====
+{{Election box begin no change|title=2026 Tennessee Senate election, 33rd district (Democratic primary)}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Tamika L. Abrum |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[London Lamar]] (incumbent) |votes=|percentage=}}
+{{Election box end}}
+
+==See also==
+* [[2026 Tennessee elections]]
+* [[2026 Tennessee House of Representatives election]]
+* [[List of Tennessee General Assemblies]]
+
+== References ==
+{{reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 1st district candidates'''
+*[https://www.loweforsenate.com/ J. Adam Lowe (R)]
+'''Official campaign websites for 3rd district candidates'''
+*[https://www.rustycrowetn.com/ Rusty Crowe (R)]
+'''Official campaign websites for 5th district candidates'''
+*[https://www.jimmymatlockforstatesenate.com/ Jimmy Matlock (R)]
+*[https://www.davidmillerfortennessee.com/ David Miller (D)]
+'''Official campaign websites for 7th district candidates'''
+*[https://www.briggsforsenate.com/ Richard Briggs (R)]
+*[https://www.langan4tn.com/ Bryan Langan (D)]
+'''Official campaign websites for 11th district candidates'''
+*[https://www.bofortn.com/ Bo Watson (R)]
+*[https://votetimroberts.com/ Tim Roberts (D)]
+'''Official campaign websites for 13th district candidates'''
+*[https://www.votedawn.com/ Dawn White (R)]
+*[https://awynnforsenate.com/ Angela Wynn (D)]
+'''Official campaign websites for 15th district candidates'''
+*[https://paulbaileyfortn.com/ Paul Bailey (R)]
+'''Official campaign websites for 17th district candidates'''
+*[https://www.lindseyfortn.com Lindsey Patrick-Wright (D)]
+*[https://markpody.com/ Mark Pody (R)]
+'''Official campaign websites for 19th district candidates'''
+*[https://www.oliverfortnsenate.com/ Charlane Oliver (D)]
+'''Official campaign websites for 23rd district candidates'''
+*[https://www.kerryroberts.com/ Kerry Roberts (R)]
+'''Official campaign websites for 25th district candidates'''
+*[https://www.edjacksonforsenate.com/ Ed Jackson (R)]
+'''Official campaign websites for 27th district candidates'''
+*[https://www.davidhardy4tn.com/ David Hardy (D)]
+*[https://www.johnsonfortennessee.com/ Jack Johnson (R)]
+'''Official campaign websites for 31st district candidates'''
+*[https://brenttaylorforsenate.com/ Brent Taylor (R)]
+*[https://www.davidweatherspoonfortn.com/ David Weatherspoon (D)]
+'''Official campaign websites for 33rd district candidates'''
+*[https://www.londonlamar.com/ London Lamar (D)]
+{{div col end}}
+
+{{2026 United States elections}}
+
+[[Category:2026 Tennessee elections|Senate]]
+[[Category:Tennessee Senate elections]]
+[[Category:2026 state legislature elections in the United States|Tennessee Senate]]

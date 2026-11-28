@@ -1,0 +1,122 @@
+{
+  "source": "https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data",
+  "retrieved": "2026-11-09",
+  "electionDate": "2026-11-03",
+  "contest": {
+    "ID": "70199",
+    "SpecificTitle": "U. S. Representative -- 5th Congressional District",
+    "GeneralTitle": "U.S. Representative",
+    "OfficeLevel": "145",
+    "IsPresidentialNominee": "0",
+    "IsMultiParish": "1",
+    "NumberToBeElected": "1",
+    "SummaryText": null,
+    "FullText": null,
+    "IsClosedParty": "0",
+    "CanHaveRunoff": "1",
+    "Choice": [
+      {
+        "Color": "0x8970cb",
+        "ID": "125294",
+        "Desc": "Stewart Cathey, Jr. (REP)"
+      },
+      {
+        "Color": "0xb6dc6b",
+        "ID": "127858",
+        "Desc": "Misti Cordell (REP)"
+      },
+      {
+        "Color": "0xffec6c",
+        "ID": "127807",
+        "Desc": "Oscar \"Omar\" Dantzler (REP)"
+      },
+      {
+        "Color": "0xff836b",
+        "ID": "124686",
+        "Desc": "Michael Echols (REP)"
+      },
+      {
+        "Color": "0xa20017",
+        "ID": "125503",
+        "Desc": "\"Gabe\" Firment (REP)"
+      },
+      {
+        "Color": "0x81b1d5",
+        "ID": "126355",
+        "Desc": "Austin Magee (REP)"
+      },
+      {
+        "Color": "0x009899",
+        "ID": "125791",
+        "Desc": "Dan McKay (DEM)"
+      },
+      {
+        "Color": "0xed1b24",
+        "ID": "128703",
+        "Desc": "Patricia \"Pat\" Moore (DEM)"
+      },
+      {
+        "Color": "0x2db04a",
+        "ID": "128161",
+        "Desc": "Antonio Wilson (DEM)"
+      }
+    ]
+  },
+  "result": {
+    "ID": "70199",
+    "PrecinctsReporting": "791",
+    "PrecinctsExpected": "791",
+    "NumAbsenteeReporting": "24",
+    "NumAbsenteeExpected": "24",
+    "VoterCountQualified": "483703",
+    "VoterCountVoted": "0",
+    "Choice": [
+      {
+        "ID": "125294",
+        "VoteTotal": "28168",
+        "Outcome": "Defeated"
+      },
+      {
+        "ID": "127858",
+        "VoteTotal": "33371",
+        "Outcome": "Defeated"
+      },
+      {
+        "ID": "127807",
+        "VoteTotal": "2233",
+        "Outcome": "Defeated"
+      },
+      {
+        "ID": "124686",
+        "VoteTotal": "32905",
+        "Outcome": "Defeated"
+      },
+      {
+        "ID": "125503",
+        "VoteTotal": "39126",
+        "Outcome": "Runoff"
+      },
+      {
+        "ID": "126355",
+        "VoteTotal": "7910",
+        "Outcome": "Defeated"
+      },
+      {
+        "ID": "125791",
+        "VoteTotal": "16051",
+        "Outcome": "Defeated"
+      },
+      {
+        "ID": "128703",
+        "VoteTotal": "40786",
+        "Outcome": "Runoff"
+      },
+      {
+        "ID": "128161",
+        "VoteTotal": "27371",
+        "Outcome": "Defeated"
+      }
+    ]
+  },
+  "parish01": null
+}

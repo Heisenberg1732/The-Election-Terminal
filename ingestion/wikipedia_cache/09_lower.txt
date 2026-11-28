@@ -1,0 +1,2831 @@
+<!-- title: 2026 Connecticut House of Representatives election -->
+{{Short description|none}}
+{{Distinguish|2026 United States House of Representatives elections in Connecticut}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Connecticut House of Representatives elections
+| country = Connecticut
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Connecticut House of Representatives election
+| previous_year = 2024
+| next_election = 2028 Connecticut House of Representatives election
+| next_year = 2028
+| seats_for_election = All 151 seats in the [[Connecticut House of Representatives]]
+| majority_seats = 76
+| election_date = November 3, 2026
+| image1 = MattRitterCT.png
+| leader1 = [[Matthew Ritter]]
+| party1 = Democratic Party (United States)
+| leaders_seat1 = [[Connecticut's 1st House of Representatives district|1st district]]
+| last_election1 = '''102'''
+| seats1 = 
+| popular_vote1 = 
+| percentage1 = 
+| seat_change1 = 
+| image2 = Vincent J. Candelora (R) (cropped).png
+| leader2 = [[Vincent Candelora]]
+| party2 = Republican Party (United States)
+| leaders_seat2 = [[Connecticut's 86th House of Representatives district|86th district]]
+| last_election2 = 49
+| seats2 = 
+| popular_vote2 = 
+| percentage2 = 
+| seat_change2 = 
+| map_image = [[File:Connecticut House of Representatives Election Results, 2026.svg|350px]]
+| map_caption = '''Map of the incumbents:'''<br/>{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring or lost renomination}} <br/>{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}}
+| title = [[Speaker of the Connecticut House of Representatives|Speaker]]
+| before_election = [[Matthew Ritter]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{Elections in Connecticut sidebar}}
+The '''2026 Connecticut House of Representatives election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Primary elections will take place on August 11, 2026. Voters will elect members of the [[Connecticut House of Representatives]] in all 151 of the [[U.S. state]] of [[Connecticut]]'s legislative districts to serve a two-year term.<ref>{{Cite web |title=Connecticut House of Representatives elections, 2026 |url=https://ballotpedia.org/Connecticut_House_of_Representatives_elections,_2026 |access-date=2025-08-09 |website=Ballotpedia |language=en}}</ref>
+
+==Retirements==
+===Democrats===
+#District 5: [[Maryam Khan]] is retiring to run for the [[Connecticut's 2nd State Senate district|2nd Senate district]].<ref>{{Cite web |last=Brown |first=Andrew |date=2026-05-19 |title=Doug McCrory loses Democratic nod; three-way primary set |url=https://ctmirror.org/2026/05/18/doug-mccrory-loses-democratic-nod-three-way-primary-set/ |access-date=2026-05-25 |website=CT Mirror |language=en-US}}</ref>
+#District 10: [[Henry Genga]] is retiring.<ref>{{Cite web |last=Staff |first=CT Mirror |date=2026-02-13 |title=Open CT House seat, Eversource's earnings: CT politics news |url=https://ctmirror.org/2026/02/13/ct-politics-news-house-seat-eversource/ |access-date=2026-05-25 |website=CT Mirror |language=en-US}}</ref>
+#District 18: [[Jillian Gilchrest]] is retiring to [[2026 United States House of Representatives elections in Connecticut#District 1|run for the U.S. House of Representatives]] in {{ushr|CT|1|CT-01}}.<ref name="Gilchrest">{{cite news |last1=Cerulli |first1=Mike |title=State Rep. Jillian Gilchrest announces bid for Connecticut’s 1st Congressional District |url=https://www.wtnh.com/news/elections/state-rep-jillian-gilchrest-announces-bid-for-connecticuts-1st-congressional-district/ |access-date=August 26, 2025 |work=[[WTNH]] |date=August 26, 2025}}</ref>
+#District 19: [[Tammy Exum]] is retiring.<ref>{{cite news |title=West Hartford State Rep. Tammy Exum Won't Seek Another Term |url=https://we-ha.com/west-hartford-state-rep-tammy-exum-not-seeking-another-term/ |access-date=January 23, 2026 |work=West Hartford News |date=January 16, 2026}}</ref>
+#District 83: [[Jack Fazzino]] is retiring to run for the [[Connecticut's 13th State Senate district|13th Senate district]].<ref>{{Cite web |last=Godin |first=Mary Ellen |date=2025-12-11 |title=Meriden state representative files paperwork to run for Senate seat held by Jan Hochadel |url=https://www.ctinsider.com/recordjournal/article/jack-fazzino-ct-state-senate-13-district-21232661.php |access-date=2026-05-25 |website=CT Insider |language=en}}</ref>
+#District 85: [[Mary Mushinsky]] is retiring.<ref>{{Cite web |last=Pazniokas |first=Mark |date=2026-02-27 |title=Mary Mushinsky, longest-serving member of CT House, to retire |url=https://ctmirror.org/2026/02/26/mary-mushinsky-longest-serving-member-of-ct-house-to-retire/ |access-date=2026-05-25 |website=CT Mirror |language=en-US}}</ref>
+#District 97: [[Alphonse Paolillo|Al Paolillo]] is retiring to run for the [[Connecticut's 11th State Senate district|11th Senate district]].<ref>{{cite news |last=Bass|first=Paul |title=Al P: I’m All In For Senate Race |url=https://www.newhavenindependent.org/2026/05/04/al-p-im-all-in-for-senate-race/ |work=[[New Haven Independent]] |date=May 4, 2026}}</ref>
+#District 118: [[Frank Smith (Connecticut politician)|Frank Smith]] is retiring.<ref>{{Cite web |last=Report |first=Staff |date=2026-03-06 |title=Rep. Frank Smith To Retire This Year |url=https://ctnewsjunkie.com/2026/03/06/rep-frank-smith-to-retire-this-year/ |access-date=2026-05-25 |website=CT News Junkie |language=en-US}}</ref>
+#District 136: [[Jonathan Steinberg (politician)|Jonathan Steinberg]] is retiring.<ref>{{Cite web |last=Pazniokas |first=Mark |date=2026-01-08 |title=Rep. Jonathan Steinberg, leader of energy committee, to retire |url=https://ctmirror.org/2026/01/08/rep-jonathan-steinberg-leader-of-energy-committee-to-retire/ |access-date=2026-05-25 |website=CT Mirror |language=en-US}}</ref>
+
+===Republicans===
+#District 8: [[Tim Ackert]] is retiring to run for [[2026 Connecticut gubernatorial election#Republican primary|lieutenant governor]].<ref>{{Cite web |title=Tim Ackert bids his colleagues a bitter farewell. Stewart running mate feels “betrayed”–but not by her. — Daily Ructions |url=https://www.dailyructions.com/tim-ackert-bids-his-colleagues-a-bitter-farewell-stewart-running-mate-feels-betrayed-but-not-by-her/ |access-date=2026-05-25}}</ref>
+#District 23: [[Devin Carney]] is retiring.
+#District 34: [[Irene Haines]] is retiring.
+#District 113: [[Amy Romano]] is retiring
+
+==Incumbents defeated==
+===In primary election===
+====Democrats====
+#[[Connecticut's 92nd House of Representatives district|District 92]]: [[Patricia Dillon|Pat Dillon]] lost re-nomination to Eli Sabin.
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2026 Connecticut State Legislative Forecast |url=https://projects.statenavigate.com/25-26/states/ct/forecast-lower.html |access-date=2026-10-15 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Safe|D}}
+| October 14, 2026
+|}
+
+
+==Summary of results by district==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! {{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Dave's Redistricting |url=https://davesredistricting.org/maps#viewmap::2e38109d-9987-46e3-9ff0-dd6c3caa59e8 |access-date=September 7, 2026 |language=en}}</ref> !! Incumbent !! colspan="2" | Party !! Elected Representative !! colspan="2" | Outcome
+|-
+! [[Connecticut's 1st House of Representatives district|1]]
+| {{Shading PVI|D|73.8}}
+| {{sortname|Matthew|Ritter}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 2nd House of Representatives district|2]]
+| {{Shading PVI|D|12.1}}
+| {{sortname|Raghib|Allie-Brennan}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 3rd House of Representatives district|3]]
+| {{Shading PVI|D|51.5}}
+| {{sortname|Minnie|Gonzalez}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 4th House of Representatives district|4]]
+| {{Shading PVI|D|60.9}}
+| {{sortname|Julio|Concepcion}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 5th House of Representatives district|5]]
+| {{Shading PVI|D|58.8}}
+| {{sortname|Maryam|Khan}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 6th House of Representatives district|6]]
+| {{Shading PVI|D|46.7}}
+| {{sortname|James|Sánchez|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 7th House of Representatives district|7]]
+| {{Shading PVI|D|81.3}}
+| {{sortname|Joshua|Hall|Joshua M. Hall}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 8th House of Representatives district|8]]
+| {{Shading PVI|D|1.6}}
+| {{sortname|Tim|Ackert}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 9th House of Representatives district|9]]
+| {{Shading PVI|D|31.7}}
+| {{sortname|Jason|Rojas}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 10th House of Representatives district|10]]
+| {{Shading PVI|D|37.7}}
+| {{sortname|Henry|Genga}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 11th House of Representatives district|11]]
+| {{Shading PVI|D|39.7}}
+| {{sortname|Patrick|Biggins}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 12th House of Representatives district|12]]
+| {{Shading PVI|D|32.0}}
+| {{sortname|Geoff|Luxenberg}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 13th House of Representatives district|13]]
+| {{Shading PVI|D|30.5}}
+| {{sortname|Jason|Edward Doucette}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 14th House of Representatives district|14]]
+| {{Shading PVI|D|20.2}}
+| {{sortname|Tom|Delnicki}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 15th House of Representatives district|15]]
+| {{Shading PVI|D|67.5}}
+| {{sortname|Bobby|Gibson}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 16th House of Representatives district|16]]
+| {{Shading PVI|D|29.7}}
+| {{sortname|Melissa|Osborne}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 17th House of Representatives district|17]]
+| {{Shading PVI|D|20.8}}
+| {{sortname|Eleni|Kavros DeGraw}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 18th House of Representatives district|18]]
+| {{Shading PVI|D|55.7}}
+| style="background:#E9E9E9;" | {{sortname|Jillian|Gilchrest}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 19th House of Representatives district|19]]
+| {{Shading PVI|D|46.4}}
+| {{sortname|Tammy|Exum}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 20th House of Representatives district|20]]
+| {{Shading PVI|D|27.1}}
+| {{sortname|Kate|Farrar}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 21st House of Representatives district|21]]
+| {{Shading PVI|D|20.3}}
+| {{sortname|Mike|Demicco}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 22nd House of Representatives district|22]]
+| {{Shading PVI|R|3.8}}
+| {{sortname|Rebecca|Martinez}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 23rd House of Representatives district|23]]
+| {{Shading PVI|D|18.0}}
+| {{sortname|Devin|Carney}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 24th House of Representatives district|24]]
+| {{Shading PVI|D|26.0}}
+| {{sortname|Emmanuel|Sanchez|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 25th House of Representatives district|25]]
+| {{Shading PVI|D|30.6}}
+| [[Iris Sanchez]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 26th House of Representatives district|26]]
+| {{Shading PVI|D|15.0}}
+| {{sortname|David|DeFronzo}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 27th House of Representatives district|27]]
+| {{Shading PVI|D|14.5}}
+| {{sortname|Gary|Turco}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 28th assembly district|28]]
+| {{Shading PVI|D|13.9}}
+| {{sortname|Amy|Morrin Bello}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 29th assembly district|29]]
+| {{Shading PVI|D|9.3}}
+| {{sortname|Kerry|Szeps Wood}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 30th House of Representatives district|30]]
+| {{Shading PVI|R|7.2}}
+| {{sortname|Donna|Veach}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 31st assembly district|31]]
+| {{Shading PVI|D|25.2}}
+| {{sortname|Jill|Barry}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 32nd House of Representatives district|32]]
+| {{Shading PVI|D|8.2}}
+| {{sortname|Christie|Carpino}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 33rd House of Representatives district|33]]
+| {{Shading PVI|D|32.3}}
+| {{sortname|Brandon|Chafee}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 34th House of Representatives district|34]]
+| {{Shading PVI|D|0.5}}
+| {{sortname|Irene|Haines}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 35th House of Representatives district|35]]
+| {{Shading PVI|D|6.8}}
+| {{sortname|Chris|Aniskovich}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 36th House of Representatives district|36]]
+| {{Shading PVI|D|16.2}}
+| {{sortname|Renee|LaMark Muir}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 37th House of Representatives district|37]]
+| {{Shading PVI|D|18.6}}
+| {{sortname|Nick|Menapace}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 38th House of Representatives district|38]]
+| {{Shading PVI|D|8.7}}
+| {{sortname|Nick|Gauthier}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 39th assembly district|39]]
+| {{Shading PVI|D|44.1}}
+| {{sortname|Anthony|Nolan|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 40th House of Representatives district|40]]
+| {{Shading PVI|D|22.2}}
+| {{sortname|Dan|Gaiewski}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 41st House of Representatives district|41]]
+| {{Shading PVI|D|32.8}}
+| {{sortname|Aundre|Bumgardner}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 42nd House of Representatives district|42]]
+| {{Shading PVI|D|27.9}}
+| {{sortname|Savet|Constantine}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 43rd assembly district|43]]
+| {{Shading PVI|D|9.4}}
+| {{sortname|Greg|Howard|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 44th assembly district|44]]
+| {{Shading PVI|R|24.0}}
+| {{sortname|Anne|Dauphinais}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 45th House of Representatives district|45]]
+| {{Shading PVI|R|12.6}}
+| {{sortname|Brian|Lanoue}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 46th House of Representatives district|46]]
+| {{Shading PVI|D|23.2}}
+| {{sortname|Derell|Wilson}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 47th House of Representatives district|47]]
+| {{Shading PVI|R|16.6}}
+| {{sortname|Doug|Dubitsky}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 48th House of Representatives district|48]]
+| {{Shading PVI|D|0.9}}
+| {{sortname|Mark|DeCaprio}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 49th House of Representatives district|49]]
+| {{Shading PVI|D|19.8}}
+| {{sortname|Susan|Johnson|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 50th House of Representatives district|50]]
+| {{Shading PVI|D|1.9}}
+| {{sortname|Pat|Boyd}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 51st House of Representatives district|51]]
+| {{Shading PVI|R|19.2}}
+| {{sortname|Chris|Stewart|dab=Connecticut politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 52nd assembly district|52]]
+| {{Shading PVI|R|14.7}}
+| {{sortname|Kurt|Vail}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 53rd House of Representatives district|53]]
+| {{Shading PVI|D|5.5}}
+| {{sortname|Tammy|Nuccio}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 54th assembly district|54]]
+| {{Shading PVI|D|49.0}}
+| {{sortname|Gregory|Haddad}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 55th House of Representatives district|55]]
+| {{Shading PVI|D|7.9}}
+| {{sortname|Steve|Weir}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 56th House of Representatives district|56]]
+| {{Shading PVI|D|18.7}}
+| {{sortname|Kevin|Brown|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 57th House of Representatives district|57]]
+| {{Shading PVI|D|3.5}}
+| {{sortname|Jaime|Foster}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 58th assembly district|58]]
+| {{Shading PVI|D|6.6}}
+| {{sortname|John|Santanella}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 59th assembly district|59]]
+| {{Shading PVI|R|0.2}}
+| {{sortname|Carol|Hall|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 60th House of Representatives district|60]]
+| {{Shading PVI|D|28.2}}
+| {{sortname|Jane|Garibay}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 61st assembly district|61]]
+| {{Shading PVI|D|1.1}}
+| {{sortname|Tami|Zawistowski}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 62nd assembly district|62]]
+| {{Shading PVI|D|1.1}}
+| {{sortname|Mark|Anderson|dab=Connecticut politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 63rd assembly district|63]]
+| {{Shading PVI|R|15.6}}
+| {{sortname|Jay|Case}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 64th assembly district|64]]
+| {{Shading PVI|D|28.2}}
+| {{sortname|Maria|Horn}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 65th assembly district|65]]
+| {{Shading PVI|R|11.3}}
+| {{sortname|Joseph|Canino}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 66th House of Representatives district|66]]
+| {{Shading PVI|R|3.4}}
+| {{sortname|Karen|Reddington-Hughes}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 67th House of Representatives district|67]]
+| {{Shading PVI|R|5.2}}
+| {{sortname|Bill|Buckbee}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 68th House of Representatives district|68]]
+| {{Shading PVI|R|28.9}}
+| {{sortname|Joseph|Polletta}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 69th House of Representatives district|69]]
+| {{Shading PVI|D|3.0}}
+| {{sortname|Jason|Buchsbaum}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 70th House of Representatives district|70]]
+| {{Shading PVI|R|10.2}}
+| {{sortname|Seth|Bronko}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 71st House of Representatives district|71]]
+| {{Shading PVI|R|8.9}}
+| {{sortname|William|Pizzuto}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 72nd House of Representatives district|72]]
+| {{Shading PVI|D|27.7}}
+| {{sortname|Larry|Butler|dab=Connecticut politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 73rd House of Representatives district|73]]
+| {{Shading PVI|D|9.5}}
+| {{sortname|Ronald|Napoli Jr.}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 74th House of Representatives district|74]]
+| {{Shading PVI|D|10.2}}
+| {{sortname|Michael|DiGiovancarlo}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 75th House of Representatives district|75]]
+| {{Shading PVI|D|21.2}}
+| {{sortname|Geraldo|Reyes}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 76th House of Representatives district|76]]
+| {{Shading PVI|R|18.9}}
+| {{sortname|John|Piscopo}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 77th House of Representatives district|77]]
+| {{Shading PVI|R|0.5}}
+| {{sortname|Cara|Pavalock-D'Amato}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 78th House of Representatives district|78]]
+| {{Shading PVI|R|16.4}}
+| {{sortname|Joe|Hoxha}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 79th House of Representatives district|79]]
+| {{Shading PVI|D|4.2}}
+| {{sortname|Mary|Fortier}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 80th House of Representatives district|80]]
+| {{Shading PVI|R|25.6}}
+| {{sortname|Gale|Mastrofrancesco}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 81st House of Representatives district|81]]
+| {{Shading PVI|R|3.4}}
+| {{sortname|Chris|Poulos|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 82nd House of Representatives district|82]]
+| {{Shading PVI|D|13.0}}
+| {{sortname|Michael|Quinn|dab=American politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 83rd House of Representatives district|83]]
+| {{Shading PVI|D|2.0}}
+| {{sortname|Jack|Fazzino}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 84th House of Representatives district|84]]
+| {{Shading PVI|D|19.3}}
+| {{sortname|Hilda|Santiago}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 85th House of Representatives district|85]]
+| {{Shading PVI|D|7.5}}
+| {{sortname|Mary|Mushinsky}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 86th House of Representatives district|86]]
+| {{Shading PVI|R|13.1}}
+| {{sortname|Vincent|Candelora}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 87th assembly district|87]]
+| {{Shading PVI|R|7.7}}
+| {{sortname|Dave|Yaccarino}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 88th House of Representatives district|88]]
+| {{Shading PVI|D|41.6}}
+| style="background:#E9E9E9;" | {{sortname|Josh|Elliott|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 89th House of Representatives district|89]]
+| {{Shading PVI|R|10.0}}
+| {{sortname|Lezlye|Zupkus}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 90th House of Representatives district|90]]
+| {{Shading PVI|R|1.8}}
+| {{sortname|Craig|Fishbein}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 91st House of Representatives district|91]]
+| {{Shading PVI|D|52.9}}
+| {{sortname|Laurie|Sweet}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 92nd House of Representatives district|92]]
+| {{Shading PVI|D|71.4}}
+| {{sortname|Patricia|Dillon}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 93rd House of Representatives district|93]]
+| {{Shading PVI|D|71.1}}
+| {{sortname|Toni|Walker}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 94th House of Representatives district|94]]
+| {{Shading PVI|D|72.9}}
+| {{sortname|Steven|Winter|dab=Connecticut politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 95th House of Representatives district|95]]
+| {{Shading PVI|D|50.0}}
+| {{sortname|Juan|Candelaria}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 96th House of Representatives district|96]]
+| {{Shading PVI|D|73.4}}
+| {{sortname|Roland|Lemar}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 97th House of Representatives district|97]]
+| {{Shading PVI|D|36.9}}
+| {{sortname|Alphonse|Paolillo}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 98th House of Representatives district|98]]
+| {{Shading PVI|D|30.0}}
+| {{sortname|Moira|Rader}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 99th House of Representatives district|99]]
+| {{Shading PVI|R|9.6}}
+| {{sortname|Joseph|Zullo}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 100th House of Representatives district|100]]
+| {{Shading PVI|D|25.9}}
+| {{sortname|Kai|Belton}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 101st House of Representatives district|101]]
+| {{Shading PVI|D|18.7}}
+| {{sortname|John-Michael|Parker}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 102nd House of Representatives district|102]]
+| {{Shading PVI|D|14.8}}
+| {{sortname|Robin|Comey}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 103rd House of Representatives district|103]]
+| {{Shading PVI|D|14.6}}
+| {{sortname|Liz|Linehan}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 104th House of Representatives district|104]]
+| {{Shading PVI|D|2.0}}
+| {{sortname|Kara|Rochelle}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 105th House of Representatives district|105]]
+| {{Shading PVI|R|17.3}}
+| {{sortname|Nicole|Klarides-Ditria}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 106th House of Representatives district|106]]
+| {{Shading PVI|D|10.2}}
+| {{sortname|Mitch|Bolinsky}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 107th House of Representatives district|107]]
+| {{Shading PVI|R|2.1}}
+| {{sortname|Martin|Foncello}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 108th House of Representatives|108]]
+| {{Shading PVI|R|4.1}}
+| {{sortname|Patrick|Callahan|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 109th House of Representatives district|109]]
+| {{Shading PVI|D|5.2}}
+| {{sortname|Farley|Santos}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 110th House of Representatives district|110]]
+| {{Shading PVI|D|13.5}}
+| {{sortname|Bob|Godfrey|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 111th House of Representatives district|111]]
+| {{Shading PVI|D|27.3}}
+| {{sortname|Aimee|Berger-Girvalo}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 112th House of Representatives district|112]]
+| {{Shading PVI|R|1.9}}
+| {{sortname|Tony|Scott|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 113th House of Representatives district|113]]
+| {{Shading PVI|R|10.8}}
+| {{sortname|Amy|Romano}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 114th House of Representatives district|114]]
+| {{Shading PVI|D|13.2}}
+| {{sortname|Mary|Welander}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 115th House of Representatives district|115]]
+| {{Shading PVI|D|21.4}}
+| {{sortname|Bill|Heffernan|dab=Connecticut politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 116th House of Representatives district|116]]
+| {{Shading PVI|D|42.4}}
+| {{sortname|Treneé|McGee}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 117th House of Representatives district|117]]
+| {{Shading PVI|D|4.0}}
+| {{sortname|Michael|Shannon|dab=Connecticut politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 118th House of Representatives district|118]]
+| {{Shading PVI|D|9.4}}
+| {{sortname|Frank|Smith|dab=Connecticut politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 119th House of Representatives district|119]]
+| {{Shading PVI|R|12.5}}
+| {{sortname|Kathy|Kennedy}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 120th House of Representatives district|120]]
+| {{Shading PVI|D|11.6}}
+| {{sortname|Kaitlyn|Shake}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 121st House of Representatives district|121]]
+| {{Shading PVI|D|27.4}}
+| {{sortname|Joe|Gresko}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 122nd House of Representatives district|122]]
+| {{Shading PVI|R|3.5}}
+| {{sortname|Ben|McGorty}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 123rd House of Representatives district|123]]
+| {{Shading PVI|D|4.3}}
+| {{sortname|David|Rutigliano}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 124th House of Representatives district|124]]
+| {{Shading PVI|D|54.5}}
+| {{sortname|Andre|Baker}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 125th House of Representatives district|125]]
+| {{Shading PVI|D|15.7}}
+| {{sortname|Tom|O'Dea|Tom O'Dea (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 126th House of Representatives district|126]]
+| {{Shading PVI|D|50.9}}
+| {{sortname|Fred|Gee|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 127th House of Representatives district|127]]
+| {{Shading PVI|D|32.7}}
+| {{sortname|Marcus|Brown|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 128th House of Representatives district|128]]
+| {{Shading PVI|D|50.5}}
+| {{sortname|Christopher|Rosario}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 129th House of Representatives district|129]]
+| {{Shading PVI|D|44.7}}
+| {{sortname|Steven|Stafstrom}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 130th House of Representatives district|130]]
+| {{Shading PVI|D|55.6}}
+| {{sortname|Antonio|Felipe}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 131st House of Representatives district|131]]
+| {{Shading PVI|R|16.3}}
+| {{sortname|Arnold|Jensen}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 132nd House of Representatives district|132]]
+| {{Shading PVI|D|27.0}}
+| {{sortname|Jennifer|Leeper}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 133rd House of Representatives district|133]]
+| {{Shading PVI|D|26.8}}
+| {{sortname|Cristin|McCarthy Vahey}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 134th House of Representatives district|134]]
+| {{Shading PVI|D|17.2}}
+| {{sortname|Sarah|Keitt}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 135th assembly district|135]]
+| {{Shading PVI|D|30.3}}
+| {{sortname|Anne|Hughes|Anne Meiman Hughes}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 136th House of Representatives district|136]]
+| {{Shading PVI|D|44.0}}
+| {{sortname|Jonathan|Steinberg|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 137th assembly district|137]]
+| {{Shading PVI|D|31.2}}
+| {{sortname|Kadeem|Roberts}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 138th assembly district|138]]
+| {{Shading PVI|D|4.9}}
+| {{sortname|Kenneth|Gucker}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 139th assembly district|139]]
+| {{Shading PVI|D|7.6}}
+| {{sortname|Kevin|Ryan|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 140th assembly district|140]]
+| {{Shading PVI|D|42.1}}
+| {{sortname|Travis|Simms}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 141st assembly district|141]]
+| {{Shading PVI|D|22.8}}
+| {{sortname|Tracy|Marra}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 142nd assembly district|142]]
+| {{Shading PVI|D|25.7}}
+| {{sortname|Lucy|Dathan}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 143rd assembly district|143]]
+| {{Shading PVI|D|22.4}}
+| {{sortname|Dominique|Johnson|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 144th House of Representatives district|144]]
+| {{Shading PVI|D|27.6}}
+| {{sortname|Hubert Douglas|Delany}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 145th assembly district|145]]
+| {{Shading PVI|D|43.9}}
+| {{sortname|Corey|Paris}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 146th House of Representatives district|146]]
+| {{Shading PVI|D|31.2}}
+| {{sortname|Eilish|Collins Main}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 147th House of Representatives district|147]]
+| {{Shading PVI|D|17.4}}
+| {{sortname|Matt|Blumenthal}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 148th House of Representatives district|148]]
+| {{Shading PVI|D|26.4}}
+| {{sortname|Jonathan|Jacobson|dab=Connecticut politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 149th House of Representatives district|149]]
+| {{Shading PVI|D|13.0}}
+| {{sortname|Tina|Courpas}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Connecticut Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 150th House of Representatives district|150]]
+| {{Shading PVI|D|22.2}}
+| {{sortname|Steve|Meskers}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+! [[Connecticut's 151st House of Representatives district|151]]
+| {{Shading PVI|D|16.5}}
+| {{sortname|Hector|Arzeno}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Connecticut Democratic Party|Dem]]
+| TBD
+| 
+| 
+|}
+
+==List of districts==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 1|District 1]] • [[#District 2|District 2]] • [[#District 3|District 3]] • [[#District 4|District 4]] • [[#District 5|District 5]] • [[#District 6|District 6]] • [[#District 7|District 7]] • [[#District 8|District 8]] • [[#District 9|District 9]] • [[#District 10|District 10]] • [[#District 11|District 11]] • [[#District 12|District 12]] • [[#District 13|District 13]] • [[#District 14|District 14]] • [[#District 15|District 15]] • [[#District 16|District 16]] • [[#District 17|District 17]] • [[#District 18|District 18]] • [[#District 19|District 19]] • [[#District 20|District 20]] • [[#District 21|District 21]] • [[#District 22|District 22]] • [[#District 23|District 23]] • [[#District 24|District 24]] • [[#District 25|District 25]] • [[#District 26|District 26]] • [[#District 27|District 27]] • [[#District 28|District 28]] • [[#District 29|District 29]] • [[#District 30|District 30]] • [[#District 31|District 31]] • [[#District 32|District 32]] • [[#District 33|District 33]] • [[#District 34|District 34]] • [[#District 35|District 35]] • [[#District 36|District 36]] • [[#District 37|District 37]] • [[#District 38|District 38]] • [[#District 39|District 39]] • [[#District 40|District 40]] • [[#District 41|District 41]] • [[#District 42|District 42]] • [[#District 43|District 43]] • [[#District 44|District 44]] • [[#District 45|District 45]] • [[#District 46|District 46]] • [[#District 47|District 47]] • [[#District 48|District 48]] • [[#District 49|District 49]] • [[#District 50|District 50]] • [[#District 51|District 51]] • [[#District 52|District 52]] • [[#District 53|District 53]] • [[#District 54|District 54]] • [[#District 55|District 55]] • [[#District 56|District 56]] • [[#District 57|District 57]] • [[#District 58|District 58]] • [[#District 59|District 59]] • [[#District 60|District 60]] • [[#District 61|District 61]] • [[#District 62|District 62]] • [[#District 63|District 63]] • [[#District 64|District 64]] • [[#District 65|District 65]] • [[#District 66|District 66]] • [[#District 67|District 67]] • [[#District 68|District 68]] • [[#District 69|District 69]] • [[#District 70|District 70]] • [[#District 71|District 71]] • [[#District 72|District 72]] • [[#District 73|District 73]] • [[#District 74|District 74]] • [[#District 75|District 75]] • [[#District 76|District 76]] • [[#District 77|District 77]] • [[#District 78|District 78]] • [[#District 79|District 79]] • [[#District 80|District 80]] • [[#District 81|District 81]] • [[#District 82|District 82]] • [[#District 83|District 83]] • [[#District 84|District 84]] • [[#District 85|District 85]] • [[#District 86|District 86]] • [[#District 87|District 87]] • [[#District 88|District 88]] • [[#District 89|District 89]] • [[#District 90|District 90]] • [[#District 91|District 91]] • [[#District 92|District 92]] • [[#District 93|District 93]] • [[#District 94|District 94]] • [[#District 95|District 95]] • [[#District 96|District 96]] • [[#District 97|District 97]] • [[#District 98|District 98]] • [[#District 99|District 99]] • [[#District 100|District 100]] • [[#District 101|District 101]] • [[#District 102|District 102]] • [[#District 103|District 103]] • [[#District 104|District 104]] • [[#District 105|District 105]] • [[#District 106|District 106]] • [[#District 107|District 107]] • [[#District 108|District 108]] • [[#District 109|District 109]] • [[#District 110|District 110]] • [[#District 111|District 111]] • [[#District 112|District 112]] • [[#District 113|District 113]] • [[#District 114|District 114]] • [[#District 115|District 115]] • [[#District 116|District 116]] • [[#District 117|District 117]] • [[#District 118|District 118]] • [[#District 119|District 119]] • [[#District 120|District 120]] • [[#District 121|District 121]] • [[#District 122|District 122]] • [[#District 123|District 123]] • [[#District 124|District 124]] • [[#District 125|District 125]] • [[#District 126|District 126]] • [[#District 127|District 127]] • [[#District 128|District 128]] • [[#District 129|District 129]] • [[#District 130|District 130]] • [[#District 131|District 131]] • [[#District 132|District 132]] • [[#District 133|District 133]] • [[#District 134|District 134]] • [[#District 135|District 135]] • [[#District 136|District 136]] • [[#District 137|District 137]] • [[#District 138|District 138]] • [[#District 139|District 139]] • [[#District 140|District 140]] • [[#District 141|District 141]] • [[#District 142|District 142]] • [[#District 143|District 143]] • [[#District 144|District 144]] • [[#District 145|District 145]] • [[#District 146|District 146]] • [[#District 147|District 147]] • [[#District 148|District 148]] • [[#District 149|District 149]] • [[#District 150|District 150]] • [[#District 151|District 151]] __NOTOC__
+|}
+
+==Election results==
+Source:<ref>{{Cite news |title=Candidate and Exploratory Committee Lists |url=https://seec.ct.gov/Portal/TreasurerCorner/CommitteeLists |website=Connecticut State Elections Enforcement Commission}}</ref>
+
+=== District 1 ===
+{{Election box begin no change|title=Connecticut's 1st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Matthew Ritter]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+=== District 2 ===
+{{Election box begin no change|title=Connecticut's 2nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Raghib Allie-Brennan]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Deborah Rizzo|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 3 ===
+{{Election box begin no change|title=Connecticut's 3rd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Minnie Gonzalez]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 4 ===
+{{Election box begin no change|title=August 11, 2026 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=[[Julio Concepcion]] (incumbent)|votes=554|percentage=67.1%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Venice Sotomayor|votes=272|percentage=32.9%}}
+{{Election box total no change|votes=826|percentage=100%}}
+{{Election box end}}
+{{Election box begin no change|title=Connecticut's 4th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Julio Concepcion]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 5 ===
+{{Election box begin no change|title=Connecticut's 5th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Kyle Anderson|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 6 ===
+{{Election box begin no change|title=Connecticut's 6th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=James Sanchez (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Nicole Roscoe|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 7 ===
+{{Election box begin no change|title=Connecticut's 7th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Joshua M. Hall]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 8 ===
+{{Election box begin no change|title=Connecticut's 8th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=William Gifford|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Francis Lombard|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 9 ===
+{{Election box begin no change|title=Connecticut's 9th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Jason Rojas]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 10 ===
+{{Election box begin no change|title=Connecticut's 10th House of Representatives district primary election, 2026}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)
+|candidate=Angie Parkinson|votes=840|percentage=51.3%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Tyron Harris|votes=798|percentage=48.7%}}
+{{Election box total no change|votes=1,638|percentage=100%}}
+{{Election box end}}
+{{Election box begin no change|title=Connecticut's 10th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Angie Parkinson|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Chris Tierinni|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 11 ===
+{{Election box begin no change|title=Connecticut's 11th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Patrick Biggins]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Salema Davis|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 12 ===
+{{Election box begin no change|title=Connecticut's 12th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Geoff Luxenberg]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 13 ===
+{{Election box begin no change|title=Connecticut's 13th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Jason Doucette]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Bianca Stanescu|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 14 ===
+{{Election box begin no change|title=Connecticut's 14th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Tom Delnicki]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Harrison Amadasun|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 15 ===
+{{Election box begin no change|title=Connecticut's 15th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Bobby Gibson]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Seth Pitts|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 16 ===
+{{Election box begin no change|title=Connecticut's 16th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Melissa Osborne]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Jason Levy|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 17 ===
+{{Election box begin no change|title=Connecticut's 17th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Eleni Kavros DeGraw]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Andrew Ziemba|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 18 ===
+{{Election box begin no change|title=Connecticut's 18th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Tiffani McGinnis|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Phillip Tummescheit|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 19 ===
+{{Election box begin no change|title=Connecticut's 19th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Olalye Onikuyide|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 20 ===
+{{Election box begin no change|title=Connecticut's 20th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Kate Farrar]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 21 ===
+{{Election box begin no change|title=Connecticut's 21st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Mike Demicco]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Gary Palumbo|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 22 ===
+{{Election box begin no change|title=Connecticut's 22nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Rebecca Martinez]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Richard Mette|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 23 ===
+{{Election box begin no change|title=Connecticut's 23rd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Barbara Labriola|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Jane Wisialowski|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 24 ===
+{{Election box begin no change|title=Connecticut's 24th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Manny Sanchez (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Tina Santana|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 25 ===
+{{Election box begin no change|title=Connecticut's 25th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Iris Sanchez]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=James Vaughan|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 26 ===
+{{Election box begin no change|title=Connecticut's 26th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[David DeFronzo]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Sal Simsek|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 27 ===
+{{Election box begin no change|title=Connecticut's 27th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Gary Turco]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 28 ===
+{{Election box begin no change|title=Connecticut's 28th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Amy Morrin Bello]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=William Davidson|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 29 ===
+{{Election box begin no change|title=Connecticut's 29th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Kerry Szeps Wood]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Stanley Stasiowski|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 30 ===
+{{Election box begin no change|title=Connecticut's 30th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Donna Veach]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Linda Pierce|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 31 ===
+Incumbent Representative Jill Barry initially ran for reelection as a Democrat. However, at the nominating convention on May 21, she unexpectedly lost the party nomination to Moses Carelus. Instead of challenging Carelus in the primary, Barry opted to run on both the Republican and Independent lines for the general election.<ref>{{cite news |last=Keating |first=Christopher |title= National anti-incumbent wave comes to CT with veteran lawmakers ousted in primaries, caucuses |url=https://www.courant.com/2026/08/30/national-anti-incumbent-wave-comes-to-ct-with-veteran-lawmakers-ousted-in-primaries-caucuses/ |date= 30 August 2026}}</ref> It is unknown that if Barry wins reelection whether she will serve as an Independent, Republican, or rejoin the Democratic Party in the next term.<ref>https://www.nhregister.com/politics/article/jill-barry-lose-democratic-endorsement-independent-22334146.php</ref>
+{{Election box begin no change|title=May 21, 2026 Democratic caucus<ref>{{Cite news |title=Moses Carelus defeats Glastonbury Democratic incumbent Jill Barry in caucus surprise |url=https://www.dailyructions.com/moses-carelus-defeats-glastonbury-democratic-incumbent-jill-barry-in-caucus-surprise/ |website=Daily Ructions |author=Kevin Rennie |date=May 21, 2026}}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Moses Carelus|votes=59|percentage=62.8%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Jill Barry]] (incumbent)|votes=35|percentage=37.2%}}
+{{Election box total no change|votes=94|percentage=100.0%}}
+{{Election box end}}
+
+{{Election box begin no change|title=August 11, 2026 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Moses Carelus|votes=1,528|percentage=68.2%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Anthony DiLizia|votes=713|percentage=31.8%}}
+{{Election box total no change|votes=2,241|percentage=100%}}
+{{Election box end}}
+
+{{Election box begin no change|title=Connecticut's 31st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Independent Party of Connecticut 
+|candidate=''Jill Barry'' |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=''Jill Barry''|votes=|percentage=%}}
+{{Election box candidate no change|party=Total
+|candidate=[[Jill Barry]] (Incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Moses Carelus|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 32 ===
+{{Election box begin no change|title=Connecticut's 32th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Christie Carpino]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Marilyn Teitelbaum Dworkin|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 33 ===
+{{Election box begin no change|title=Connecticut's 33rd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Brandon Chafee]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 34 ===
+{{Election box begin no change|title=Connecticut's 34th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Melissa Ziobron |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Meghan Rosenfeld|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 35 ===
+{{Election box begin no change|title=Connecticut's 35th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Chris Aniskovich]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Cinzia Lettieri|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 36 ===
+{{Election box begin no change|title=Connecticut's 36th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Renee LaMark Muir]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Guy Tuccero|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 37 ===
+{{Election box begin no change|title=Connecticut's 37th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Nick Menapace]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Anne Santoro|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 38 ===
+{{Election box begin no change|title=Connecticut's 38th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Nick Gauthier]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=John Foley|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 39 ===
+{{Election box begin no change|title=Connecticut's 39th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Anthony Nolan (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=John Russell|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 40 ===
+{{Election box begin no change|title=Connecticut's 40th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Dan Gaiewski]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Isabelle Roode|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 41 ===
+{{Election box begin no change|title=Connecticut's 41st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Aundre Bumgardner]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Thaler Hefel|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 42 ===
+{{Election box begin no change|title=Connecticut's 42nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Savet Constantine]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 43 ===
+{{Election box begin no change|title=Connecticut's 43rd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Greg Howard (politician)|Greg Howard]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Bill Heughins|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 44 ===
+{{Election box begin no change|title=Connecticut's 44th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Anne Dauphinais]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Samantha Derenthal|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 45 ===
+{{Election box begin no change|title=Connecticut's 45th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Brian Lanoue]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Matt Danieluk|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 46 ===
+{{Election box begin no change|title=Connecticut's 46th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Derell Wilson]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Marica Wilbur|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 47 ===
+{{Election box begin no change|title=Connecticut's 47th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Doug Dubitsky]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Marcus Palumbo|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 48 ===
+{{Election box begin no change|title=Connecticut's 48th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Mark DeCaprio]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Bob Fernandez|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 49 ===
+{{Election box begin no change|title=Connecticut's 49th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Susan Johnson (politician)|Susan Johnson]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Brian Saucier|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 50 ===
+{{Election box begin no change|title=August 11, 2026 Republican Primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)
+|candidate=Anthony Emilio|votes=368|percentage=80.3%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Jaden MacCormack|votes=90|percentage=19.7%}}
+{{Election box total no change|votes=458|percentage=100%}}
+{{Election box end}}
+{{Election box begin no change|title=Connecticut's 50th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Pat Boyd]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Anthony Emilio|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 51 ===
+{{Election box begin no change|title=Connecticut's 51st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Chris Stewart (Connecticut politician)|Chris Stewart]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Lina Wagner|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 52 ===
+{{Election box begin no change|title=Connecticut's 52nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Kurt Vail]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Vincent Tocci |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 53 ===
+{{Election box begin no change|title=Connecticut's 53rd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Tammy Nuccio]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Michelle Cunningham |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 54 ===
+{{Election box begin no change|title=Connecticut's 54th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Gregory Haddad]] (incumbent) |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 55 ===
+{{Election box begin no change|title=Connecticut's 55th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Steve Weir]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Ellen Paul |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 56 ===
+{{Election box begin no change|title=Connecticut's 56th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Kevin Brown (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Andy Tedford |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 57 ===
+{{Election box begin no change|title=Connecticut's 57th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Jaime Foster]] (incumbent) |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 58 ===
+On July 30th, the [[Connecticut Supreme Court]] ruled that Tom Tyler would be allowed back on the primary ballot after a lower-court ruling had disqualified him. Due to the Supreme Court's ruling, the primary election for this district has been postponed to September 1st so that new ballots can be printed.<ref>https://www.courant.com/2026/07/31/two-challengers-placed-on-primary-ballot-by-ct-supreme-court-against-state-legislators/</ref>
+
+{{Election box begin no change|title=Connecticut's 58th House of Representatives district primary election, 2026}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)
+|candidate=[[John Santanella]] (incumbent)|votes=878|percentage=83%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Tom Tyler|votes=174|percentage=17%}}
+{{Election box total no change|votes=1,052|percentage=100%}}
+{{Election box end}}
+{{Election box begin no change|title=Connecticut's 58th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[John Santanella]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Marie Pyznar|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 59 ===
+{{Election box begin no change|title=Connecticut's 59th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Carol Hall (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Rick LeBorious |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 60 ===
+{{Election box begin no change|title=Connecticut's 60th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Jane Garibay]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Chantelle Ankerman |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 61 ===
+{{Election box begin no change|title=Connecticut's 61st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Tami Zawistowski ]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=James Mol |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 62 ===
+{{Election box begin no change|title=Connecticut's 62nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Mark Anderson (Connecticut politician)|Mark Anderson]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Kim Becker |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 63 ===
+{{Election box begin no change|title=Connecticut's 63rd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Jay Case]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Caitlin Hall |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 64 ===
+{{Election box begin no change|title=Connecticut's 64th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Maria Horn]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Katelynn Borraiz |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 65 ===
+{{Election box begin no change|title=Connecticut's 65th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Joe Canino]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Edward Corey |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 66 ===
+{{Election box begin no change|title=Connecticut's 66th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Karen Reddington-Hughes]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Suzanne Lovig |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 67 ===
+{{Election box begin no change|title=Connecticut's 67th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Bill Buckbee]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Alexandra Thomas |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 68 ===
+{{Election box begin no change|title=Connecticut's 68th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Joseph Polletta]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 69 ===
+{{Election box begin no change|title=Connecticut's 69th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Jason Buchsbaum]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 70 ===
+{{Election box begin no change|title=Connecticut's 70th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Seth Bronko]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Jeff Litke |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 71 ===
+{{Election box begin no change|title=August 11, 2026 Primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)
+|candidate=[[William Pizzuto]] (incumbent)|votes=580|percentage=64.9%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Michael Grosso |votes=314|percentage=35.1}}
+{{Election box total no change|votes=894|percentage=100%}}
+{{Election box end}}
+{{Election box begin no change|title=Connecticut's 71st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[William Pizzuto]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Stephen Farrucci III |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 72 ===
+{{Election box begin no change|title=Connecticut's 72nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Larry Butler (Connecticut politician)|Larry Butler]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 73 ===
+{{Election box begin no change|title=Connecticut's 73rd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Ronald Napoli Jr.]] |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Terence Lott Sr. |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 74 ===
+{{Election box begin no change|title=Connecticut's 74th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Michael DiGiovancarlo]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Ollie Gray III |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 75 ===
+{{Election box begin no change|title=Connecticut's 75th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Geraldo Reyes]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Faithalee Goclowski |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 76 ===
+{{Election box begin no change|title=Connecticut's 76th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[John Piscopo]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Jennifer Davis |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 77 ===
+{{Election box begin no change|title=Connecticut's 77th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Cara Pavalock-D'Amato]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=DeWayne Wynn Jr. |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 78 ===
+{{Election box begin no change|title=Connecticut's 78th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Joe Hoxha]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Sean Moore |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 79 ===
+{{Election box begin no change|title=Connecticut's 79th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Mary Fortier]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Cheryl Thibeault|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 80 ===
+{{Election box begin no change|title=Connecticut's 80th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Gale Mastrofrancesco]] (incumbent)) |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Cheryl Hilton|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 81 ===
+{{Election box begin no change|title=Connecticut's 81st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Chris Poulos]] (incumbent) |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Timothy Wilk|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 82 ===
+{{Election box begin no change|title=Connecticut's 82nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=[[Michael Quinn (American politician)|Michael Quinn]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 83 ===
+{{Election box begin no change|title=Connecticut's 83rd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=Chad Cardillo |votes=|percentage=%}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Bob Ham|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 84 ===
+{{Election box begin no change|title=Connecticut's 84th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=[[Hilda Santiago]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 85 ===
+{{Election box begin no change|title=Connecticut's 85th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=Samuel Carmody|votes=|percentage=%}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Tom Laffin |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 86 ===
+{{Election box begin no change|title=Connecticut's 86th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=[[Vincent Candelora]] (incumbent) |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 87 ===
+{{Election box begin no change|title=Connecticut's 87th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=[[Dave Yaccarino]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=Kathleen Kimball |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 88 ===
+{{Election box begin no change|title=Connecticut's 88th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=Josh Elliott (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Hudson Molinari|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 89 ===
+{{Election box begin no change|title=Connecticut's 142nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=[[Lezlye Zupkus]] (incumbent) |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 90 ===
+{{Election box begin no change|title=Connecticut's 90th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=[[Craig Fishbein]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=David Fritz|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 91 ===
+{{Election box begin no change|title=Connecticut's 91st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=[[Laurie Sweet]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 92 ===
+{{Election box begin no change|title=Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Eli Sabin |votes=1,263|percentage=44.3%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=[[Patricia Dillon]] (incumbent)|votes=1,018|percentage=35.7%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Justin Farmer|votes=570|percentage=20.0%}}
+{{Election box total no change|votes=2,851|percentage=100%}}
+{{Election box end}}
+{{Election box begin no change|title=Connecticut's 92nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Eli Sabin|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 93 ===
+{{Election box begin no change|title=Connecticut's 93rd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Toni Walker]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 94 ===
+{{Election box begin no change|title=Connecticut's 94th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Steven Winter (Connecticut politician)|Steven Winter]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 95 ===
+{{Election box begin no change|title=Connecticut's 95th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Juan Candelaria]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 96 ===
+{{Election box begin no change|title=Connecticut's 96th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Roland Lemar]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 97 ===
+{{Election box begin no change|title=Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Wildaliz Bermudez|votes=905|percentage=53.6%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Leland Moore|votes=783|percentage=46.4%}}
+{{Election box total no change|votes=1,688|percentage=100%}}
+{{Election box end}}
+{{Election box begin no change|title=Connecticut's 97th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Wildaliz Bermudez|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Kimberely DeMayo|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 98 ===
+{{Election box begin no change|title=Connecticut's 98th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Moira Rader]] (incumbent) |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Carlyle Ciccone|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 99 ===
+{{Election box begin no change|title=Connecticut's 99th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Joseph Zullo]] (incumbent) |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Karen Martin|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 100 ===
+{{Election box begin no change|title=Connecticut's 100th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Kai Juanna Belton]] (incumbent) |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Susan Manke|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 101 ===
+{{Election box begin no change|title=Connecticut's 101st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[John-Michael Parker]] (incumbent) |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Mary Ann Connelly|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 102 ===
+{{Election box begin no change|title=Connecticut's 102nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Robin Comey]] (incumbent) |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Paul Crisci|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 103 ===
+{{Election box begin no change|title=Connecticut's 103rd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Liz Linehan]] (incumbent) |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Jeff Weiss|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 104 ===
+{{Election box begin no change|title=Connecticut's 104th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Kara Rochelle]] (incumbent) |votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Daniel Sexton|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 105 ===
+{{Election box begin no change|title=Connecticut's 105h House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=[[Nicole Klarides-Ditria]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Josh Beaupre|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 106 ===
+{{Election box begin no change|title=Connecticut's 106th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=[[Mitch Bolinsky]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Michelle Embree Ku |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 107 ===
+{{Election box begin no change|title=Connecticut's 107th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=[[Marty Foncello]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Julie Kerton |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 108 ===
+{{Election box begin no change|title=Connecticut's 108th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Pat Callahan (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Anne Weisberg |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 109 ===
+{{Election box begin no change|title=Connecticut's 109th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Farley Santos]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Ed Vachovetz |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 110 ===
+{{Election box begin no change|title=Connecticut's 110th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Bob Godfrey (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Anthony Rongetti |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 111 ===
+{{Election box begin no change|title=Connecticut's 111th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Aimee Berger-Girvalo]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Blake Consentino|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 112 ===
+{{Election box begin no change|title=Connecticut's 112th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Tony Scott (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Wiley Mullins |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 113 ===
+{{Election box begin no change|title=Connecticut's 113th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Joe Lauretti|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Bryan Lizotte |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 114 ===
+{{Election box begin no change|title=Connecticut's 114th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Mary Welander]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Brooke Hopkins |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 115 ===
+{{Election box begin no change|title=Connecticut's 115th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[William Heffernan III]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Victor Borras |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 116 ===
+{{Election box begin no change|title=Connecticut's 116th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Trenee McGee]] (incumbent) |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 117 ===
+{{Election box begin no change|title=Connecticut's 117th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[MJ Shannon]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Raymond Collins III |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 118 ===
+{{Election box begin no change|title=Connecticut's 118th House of Representatives district primary election, 2026}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)
+|candidate=Toni Lombardi|votes=1,129|percentage=72.9%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Christopher Saley|votes=419|percentage=27.1%}}
+{{Election box total no change|votes=1,548|percentage=100%}}
+{{Election box end}}
+{{Election box begin no change|title=Connecticut's 118th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Toni Lombardi|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Steve Visconti |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 119 ===
+{{Election box begin no change|title=Connecticut's 119th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=[[Kathy Kennedy]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Alex Armstrong |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 120 ===
+{{Election box begin no change|title=Connecticut's 120th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Kaitlyn Shake]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Troy Gargiulo |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 121 ===
+{{Election box begin no change|title=Connecticut's 121st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Joe Gresko]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Rafael Irizarry |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 122 ===
+{{Election box begin no change|title=Connecticut's 122nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=[[Ben McGorty]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Mandy Kilmartin|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 123 ===
+{{Election box begin no change|title=Connecticut's 123rd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=[[David Rutigliano]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Bill Mecca |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 124 ===
+{{Election box begin no change|title=Connecticut's 124th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Andre Baker]] (incumbent) |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 125 ===
+{{Election box begin no change|title=Connecticut's 125th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=[[Tom O'Dea (politician)|Tom O'Dea]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Meredith Tobitsch |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 126 ===
+{{Election box begin no change|title=Connecticut's 126th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Fred Gee (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 127 ===
+{{Election box begin no change|title=Connecticut's 127th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Marcus Brown (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 128 ===
+{{Election box begin no change|title=Connecticut's 128th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Christopher Rosario]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 129 ===
+{{Election box begin no change|title=Connecticut's 129th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Steven Stafstrom]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 130 ===
+{{Election box begin no change|title=Connecticut's 130th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Antonio Felipe]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 131 ===
+{{Election box begin no change|title=Connecticut's 131st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=[[Arnold Jensen]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Heather Stafford |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 132 ===
+{{Election box begin no change|title=Connecticut's 132nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Jennifer Leeper]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Carol Pontrelli|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 133 ===
+{{Election box begin no change|title=Connecticut's 133rd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Cristin McCarthy Vahey]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Lisa Miro |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 134 ===
+{{Election box begin no change|title=Connecticut's 134th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Sarah Keitt]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Ken Astarita |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 135 ===
+{{Election box begin no change|title=Connecticut's 135th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Anne Hughes (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Darrell Harris |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 136 ===
+{{Election box begin no change|title=Connecticut's 136th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Lee Goldstein|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Douglas Ouellette|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 137 ===
+{{Election box begin no change|title=Connecticut's 137th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Kadeem Roberts]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Tricia Ciccone|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 138 ===
+{{Election box begin no change|title=Connecticut's 138th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Kenneth Gucker]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Irving Fox |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 139 ===
+{{Election box begin no change|title=Connecticut's 139th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Larry Pemberton]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Brandon Sabbag |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 140 ===
+{{Election box begin no change|title=Connecticut's 140th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=[[Travis Simms]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Republican Party (US)
+|candidate=Enrique Santiago |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 141 ===
+{{Election box begin no change|title=Connecticut's 141st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=[[Tracy Marra]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Erika Procaccini |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 142 ===
+Previously, incumbent State Representative [[Lucy Dathan]] sought the Democratic nomination for the [[Connecticut's 26th State Senate district|26th Senate district]] held by retiring State Senator [[Ceci Maher]]. However, she lost the Democratic endorsement for the district to Samantha Nestor, the First Selectwoman of Weston. Dathan soon withdrew and ran for re-election to her state house seat.
+
+Jack Pavia and Tina Duryea, the two Democratic candidates who initially ran to succeed Dathan, immediately dropped out and endorsed her for re-election. 
+
+{{Election box begin no change|title=Connecticut's 142nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=[[Lucy Dathan]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Donald Mastronardi|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 143 ===
+{{Election box begin no change|title=Connecticut's 143rd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=[[Dominique Johnson (politician)|Dominique Johnson]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Greg Helms|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 144 ===
+{{Election box begin no change|title=Connecticut's 144th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=[[Hubert Douglas Delany|Hubert Delany]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Layne Rodney|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 145 ===
+{{Election box begin no change|title=Connecticut's 145th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=[[Corey Paris]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Andrew Krill|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 146 ===
+{{Election box begin no change|title=Connecticut's 142nd House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=[[Eilish Collins Main]] (incumbent)|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 147 ===
+{{Election box begin no change|title=Connecticut's 147th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=[[Matt Blumenthal]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Carola Cammann|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 148 ===
+{{Election box begin no change|title=Connecticut's 148th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=Jonathan Jacobson (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Ensly Maizo|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 149 ===
+{{Election box begin no change|title=Connecticut's 149th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=[[Tina Courpas]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)
+|candidate=Amiel Goldberg |votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 150 ===
+{{Election box begin no change|title=Connecticut's 150th House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=[[Steve Meskers]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Jonathan Goldstein|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+=== District 151 ===
+{{Election box begin no change|title=Connecticut's 151st House of Representatives district election, 2026}}
+{{Election box candidate with party link no change|party= Democratic Party (US)
+|candidate=[[Hector Arzeno]] (incumbent)|votes=|percentage=%}}
+{{Election box candidate with party link no change|party= Republican Party (US)
+|candidate=Michael Mason|votes=|percentage=%}}
+{{Election box total no change|votes=|percentage=%}}
+{{Election box end}}
+
+==Notes==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+{{Elections in Connecticut footer|state=collapsed}}
+{{2026 United States elections}}
+
+[[Category:2026 Connecticut elections]]
+[[Category:2026 state legislature elections in the United States|Connecticut House]]
+[[Category:Connecticut House of Representatives elections]]

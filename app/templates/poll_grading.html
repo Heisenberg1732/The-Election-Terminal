@@ -1,0 +1,92 @@
+{% extends "base.html" %}
+{% block title %}Poll Grading — 2026 Midterms{% endblock %}
+{% block content %}
+  <div class="polls-page poll-grading-page">
+    <h1>Poll Grading</h1>
+    <p class="hint">How accurate each polling organization has been in the past, from 1 (weakest historical accuracy) to 5 (strongest), judged by comparing its published polls with the actual results. A grade describes an organization's historical reliability across all U.S. elections; it is not a verdict on any single poll or on a firm's honesty.</p>
+
+    {% if version %}
+    <p class="hint poll-grading-coverage" id="poll-grading-coverage">
+      Ratings version {{ version.id }}, trained on results known through {{ version.cutoff.strftime('%b %d, %Y') }}. {{ version.data_note }}
+      {% if weighting_enabled %}Accuracy weighting is ON in the poll averages.{% else %}Accuracy weighting is currently off in the poll averages; grades are shown for reference.{% endif %}
+    </p>
+    {% else %}
+    <p class="hint">No pollster ratings have been published yet.</p>
+    {% endif %}
+
+    {% if averages %}
+    <h2 class="race-polling-section-heading">The average U.S. poll</h2>
+    <div class="race-polling-table-wrap">
+      <table class="race-polling-table poll-grading-table" id="poll-grading-averages">
+        <thead><tr><th>Average of</th><th>Organizations</th><th>Grade</th><th>Avg miss (pts)</th><th>Median miss</th><th>RMS miss</th><th>Political lean</th><th>Surveys</th></tr></thead>
+        <tbody>
+          {% for a in averages %}
+          <tr>
+            <td>{{ a.label }}</td><td>{{ a.organizations }}</td>
+            <td>{% if a.grade_score is not none %}<strong class="poll-grade" title="{{ grade_meaning[a.grade] }}">{{ '%.2f' % a.grade_score }}</strong> <span class="poll-grade-meaning">{{ {5: 'Strongest', 4: 'Above avg', 3: 'Average', 2: 'Below avg', 1: 'Weakest'}[a.grade] }}</span>{% else %}n/a{% endif %}</td>
+            <td>{{ format_pp(a.mean_abs_error_pp) }}</td><td>{{ format_pp(a.median_abs_error_pp) }}</td><td>{{ format_pp(a.rmse_pp) }}</td>
+            <td>{{ format_lean(a.political_lean) }}{% if a.political_lean is not none %} <span class="poll-grade-meaning">{{ lean_word(a.political_lean) }}</span>{% endif %}</td>
+            <td>{{ '%d' % a.surveys if loop.first else '%.1f' % a.surveys }}{% if not loop.first %} each{% endif %}</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% endif %}
+
+    <form class="polls-filter-bar" id="poll-grading-filters" method="get" action="/polls/grading">
+      <div class="polls-filter-group poll-grading-search">
+        <label for="pg-q">Polling organization</label>
+        <input id="pg-q" type="search" name="q" value="{{ q }}" placeholder="Start typing a name" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="pg-suggest" aria-autocomplete="list">
+        <ul id="pg-suggest" class="poll-grading-suggest" role="listbox" hidden></ul>
+      </div>
+      <div class="polls-filter-group">
+        <label for="pg-sort">Sort by</label>
+        <select id="pg-sort" name="sort">
+          {% for key, label in sort_options %}<option value="{{ key }}"{% if sort == key %} selected{% endif %}>{{ label }}</option>{% endfor %}
+        </select>
+      </div>
+      <button type="submit" class="polls-filter-reset">Search</button>
+      {% if q or sort != 'grade' %}<a class="polls-filter-reset" href="/polls/grading">Clear</a>{% endif %}
+    </form>
+
+    <p class="hint">{{ total }} polling organization{{ '' if total == 1 else 's' }}{% if q %} match &ldquo;{{ q }}&rdquo;{% else %} rated{% endif %}. Political lean runs from &minus;1 (leans heavily Democratic) through 0 (neutral) to +1 (leans heavily Republican).</p>
+    <div class="race-polling-table-wrap">
+      <table class="race-polling-table poll-grading-table" id="poll-grading-table">
+        <thead>
+          <tr>
+            <th>Pollster</th><th>Grade</th><th>Confidence</th><th>Avg miss (pts)</th><th>Political lean</th>
+            <th>Surveys</th><th>Contests</th><th>Cycles</th><th>First poll</th><th>Latest poll</th><th>Weight</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for r in rows %}
+          <tr>
+            <td><a href="/polls/grading/{{ r.pollster_id }}">{{ r.pollster }}</a></td>
+            <td>{% if r.grade %}<strong class="poll-grade" title="{{ grade_meaning[r.grade] }}">{{ '%.2f' % r.grade_score }}</strong> <span class="poll-grade-meaning" title="{{ grade_meaning[r.grade] }}">{{ {5: 'Strongest', 4: 'Above avg', 3: 'Average', 2: 'Below avg', 1: 'Weakest'}[r.grade] }}</span>{% else %}Not yet graded{% endif %}</td>
+            <td>{{ {'ESTABLISHED': 'Established', 'PROVISIONAL': 'Provisional', 'NOT_YET_GRADED': 'Not yet graded'}[r.status] }}</td>
+            <td>{{ format_pp(r.mean_abs_error_pp) }}</td>
+            <td>{{ format_lean(r.political_lean) }}{% if r.political_lean is not none %} <span class="poll-grade-meaning">{{ lean_word(r.political_lean) }}</span>{% endif %}</td>
+            <td>{{ r.surveys }}</td><td>{{ r.contests }}</td><td>{{ r.cycles }}</td>
+            <td>{{ r.first_survey_date.strftime('%b %Y') if r.first_survey_date else 'n/a' }}</td>
+            <td>{{ r.last_survey_date.strftime('%b %Y') if r.last_survey_date else 'n/a' }}</td>
+            <td>{{ '%.2f' % r.multiplier }}{% if not r.grade %} (neutral){% endif %}</td>
+          </tr>
+          {% endfor %}
+          {% if not rows %}<tr><td colspan="11">{% if q %}No polling organization matches &ldquo;{{ q }}&rdquo;.{% else %}No pollster has been rated yet.{% endif %}</td></tr>{% endif %}
+        </tbody>
+      </table>
+    </div>
+
+    {% if pages > 1 %}
+    <nav class="poll-grading-pager" aria-label="Pages">
+      {% if page > 1 %}<a href="/polls/grading?{{ (page_params | dictsort | map('join', '=') | list + ['page=' ~ (page - 1)]) | join('&') }}">&larr; Previous</a>{% endif %}
+      <span class="hint">Page {{ page }} of {{ pages }}</span>
+      {% if page < pages %}<a href="/polls/grading?{{ (page_params | dictsort | map('join', '=') | list + ['page=' ~ (page + 1)]) | join('&') }}">Next &rarr;</a>{% endif %}
+    </nav>
+    {% endif %}
+  </div>
+{% endblock %}
+{% block scripts %}
+  <script src="/static/js/poll_grading.js?v={{ static_version('js/poll_grading.js') }}"></script>
+{% endblock %}

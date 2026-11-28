@@ -31,14 +31,13 @@ import argparse
 from datetime import date, timedelta
 
 from app.db import SessionLocal, init_db
-from app.models.election import ElectionType, Race, ResultSnapshot
+from app.models.election import Race, ResultSnapshot
 
 DEFAULT_MIN_DAYS_OLD = 14
-TODAY = date(2026, 7, 23)
 
 
 def finalize(db, min_days_old: int, dry_run: bool) -> int:
-    cutoff = TODAY - timedelta(days=min_days_old)
+    cutoff = date.today() - timedelta(days=min_days_old)
     rows = (
         db.query(ResultSnapshot)
         .join(Race)

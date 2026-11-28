@@ -7,7 +7,11 @@ entries, controversies, etc.), each with its own source_url, the same
 in app/models/election.py).
 
 CSV columns: headline, published_at (YYYY-MM-DD), source_name, source_url,
-state_abbr (blank for a national-level headline), office_type
+country (blank defaults to "United States" -- every row before this column
+existed was a US headline; a real international headline for the World
+Map's own ticker sets its real country name here, e.g. "Sweden"),
+state_abbr (blank for a national-level headline; only meaningful for
+country == "United States"), office_type
 (SENATE|HOUSE|GOVERNOR|ATTORNEY_GENERAL|SECRETARY_OF_STATE|OTHER_STATEWIDE,
 blank if not tied to one office type).
 
@@ -50,6 +54,7 @@ def load_csv(db, csv_path: Path) -> tuple[int, int]:
             if db.query(Headline).filter(Headline.source_url == source_url).first() is not None:
                 continue  # already loaded — additive, not a resync
 
+            country = (row.get("country") or "").strip() or "United States"
             state_abbr = (row.get("state_abbr") or "").strip().upper() or None
             office_type_raw = (row.get("office_type") or "").strip().upper()
             office_type = OfficeType(office_type_raw) if office_type_raw else None
@@ -59,6 +64,7 @@ def load_csv(db, csv_path: Path) -> tuple[int, int]:
                 published_at=date.fromisoformat(row["published_at"].strip()),
                 source_name=row["source_name"].strip(),
                 source_url=source_url,
+                country=country,
                 state_abbr=state_abbr,
                 office_type=office_type,
             ))

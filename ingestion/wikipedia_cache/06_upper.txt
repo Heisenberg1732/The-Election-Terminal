@@ -1,0 +1,2618 @@
+<!-- title: 2026 California State Senate election -->
+{{Short description|none}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 California State Senate election
+| country = California
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 California State Senate election
+| previous_year = 2024
+| election_date = {{Start date|2026|11|03}}
+| next_election = 2028 California State Senate election
+| next_year = 2028
+| seats_for_election = 20 seats from even-numbered districts in the [[California State Senate]]
+| majority_seats = 21
+| image_size = 150x150px
+| image1 = Monique Limón (cropped).png
+| leader1 = [[Monique Limón]]
+| party1 = California Democratic Party
+| leader_since1 = November 17th, 2025
+| leaders_seat1 = [[California's 21st senatorial district|21st]]–[[Santa Barbara, California|Santa Barbara]]
+| seats_before1 = 30
+| seats_needed1 = {{steady}}
+| seats_after1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Brian Jones, 2018 (cropped).jpg
+| leader2 = [[Brian Jones (politician)|Brian Jones]]<br>''(term-limited)''
+| party2 = California Republican Party
+| leader_since2 = December 5, 2022
+| leaders_seat2 = [[California's 40th senatorial district|40th]]–[[Santee, California|Santee]]
+| seats_before2 = 10
+| seats_needed2 = {{gain}} 11
+| seats_after2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| map_image = {{Switcher
+| [[File:2026 California State Senate election.svg|400px]]
+| Incumbent status in each district}}
+| map_caption = '''Legend:'''<br />{{legend0|#0671B0|Democratic incumbent term-limited or retiring}} {{legend0|#CA0120|Republican incumbent term-limited or retiring}}<br />{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#F48882|Republican incumbent}}
+| title = [[President pro tempore of the California State Senate|President pro tempore]]
+| before_election = [[Monique Limón]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{Elections in California}}
+
+The '''2026 California State Senate election''' will be held on November 3, 2026, with the primary election to be held on June 2. Voters in the [[California State Senate districts|20 even-numbered districts]] of the [[California State Senate]] will elect their representatives to four-year terms. The elections will coincide with elections for other offices, including for [[2026 California gubernatorial election|governor]] and the [[2026 California State Assembly election|state assembly]].
+
+{{toclimit|2}}
+
+==Outgoing incumbents==
+===Democrats===
+#[[California's 2nd State Senate district|2nd]]: [[Mike McGuire (politician)|Mike McGuire]] (D–[[Geyserville, California|Geyserville]]): Termed out of office and [[2026 United States House of Representatives elections in California#District 1|running for U.S. House]].
+#[[California's 10th State Senate district|10th]]: [[Aisha Wahab]] (D–[[Hayward, California|Hayward]]): [[2026 United States House of Representatives elections in California#District 14|Running for U.S. House]].<ref name = "bay-area">{{Cite web |last=Martin |first=Kyle |date=2026-01-24 |title=Bay Area state senator adds her name to the growing list of candidates hoping to replace Eric Swalwell |url=https://www.mercurynews.com/2026/01/24/bay-area-state-senator-adds-her-name-to-the-growing-list-of-candidates-hoping-to-replace-eric-swalwell/ |access-date=2026-01-24 |website=The Mercury News |language=en-US}}</ref>
+#[[California's 14th State Senate district|14th]]: [[Anna Caballero]] (D–[[Merced, California|Merced]]): Termed out of office and [[2026 California State Treasurer election|running for state treasurer]].
+#[[California's 24th State Senate district|24th]]: [[Ben Allen (California politician)|Ben Allen]] (D–[[Santa Monica, California|Santa Monica]]): Termed out of office and [[2026 California Insurance Commissioner election|running for insurance commissioner]].
+#[[California's 26th State Senate district|26th]]: [[María Elena Durazo]] (D-[[Los Angeles]]): [[2026 Los Angeles County Board of Supervisors election|running for the Los Angeles County Board of Supervisors]].<ref name="Durazo LA Supervisor"/>
+#[[California's 34th State Senate district|34th]]: [[Tom Umberg]] (D–[[Santa Ana, California|Santa Ana]]): Termed out of office and [[2026 California State Board of Equalization elections#District 4|running for the State Board of Equalization]].
+
+===Republicans===
+#[[California's 12th State Senate district|12th]]: [[Shannon Grove]] (R–[[Bakersfield, California|Bakersfield]]): Termed out of office and running for the [[2026 California State Board of Equalization elections|State Board of Equalization]].<ref>{{Cite web |last=Segall |first=Peter |date=August 27, 2025 |title=Grove seeks seat on Board of Equalization |url=https://www.bakersfield.com/news/grove-seeks-seat-on-board-of-equalization/article_5f79f318-a68f-477b-afb0-3563641718b4.html |access-date=November 27, 2025 |website=[[The Bakersfield Californian]] |language=en}}</ref>
+# [[California's 40th State Senate district|40th]]: [[Brian Jones (politician)|Brian Jones]] (R-[[Santee, California|Santee]]): Termed out of office.
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2026 California State Legislative Forecast |url=https://projects.statenavigate.com/25-26/states/ca/forecast-upper.html |access-date=2026-10-15 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Safe|D}}
+| October 14, 2026
+|}
+
+
+==Summary by district==
+† - Incumbent not seeking re-election<br>
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District
+! class="unsortable"| [[Incumbent]]
+! colspan="2"| Party
+! class="unsortable"| Elected senator
+! colspan="2"| Party
+|-
+| [[California's 2nd State Senate district|2nd]]
+| [[Mike McGuire (politician)|Mike McGuire]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| |
+| 
+|-
+| [[California's 4th State Senate district|4th]]
+| [[Marie Alvarado-Gil]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep{{efn|name=MAG|Originally elected as a Democrat in 2022, switched parties August 8, 2024.}}
+|
+| |
+|
+|-
+| [[California's 6th State Senate district|6th]]
+| [[Roger Niello]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+| |
+|
+|-
+| [[California's 8th State Senate district|8th]]
+| [[Angelique Ashby]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| |
+| 
+|-
+| [[California's 10th State Senate district|10th]]
+| [[Aisha Wahab]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| |
+| 
+|-
+| [[California's 12th State Senate district|12th]]
+| [[Shannon Grove]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| |
+|
+|-
+| [[California's 14th State Senate district|14th]]
+| [[Anna Caballero]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+| |
+|
+|-
+| [[California's 16th State Senate district|16th]]
+| [[Melissa Hurtado]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| |
+| 
+|-
+| [[California's 18th State Senate district|18th]]
+| [[Steve Padilla]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| |
+| 
+|-
+| [[California's 20th State Senate district|20th]]
+| [[Caroline Menjivar]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| |
+| 
+|-
+| [[California's 22nd State Senate district|22nd]]
+| [[Susan Rubio]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+| | 
+|
+|-
+| [[California's 24th State Senate district|24th]]
+| [[Ben Allen (California politician)|Ben Allen]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[California's 26th State Senate district|26th]]
+| [[María Elena Durazo]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[California's 28th State Senate district|28th]]
+| [[Lola Smallwood-Cuevas]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| |
+| 
+|-
+| [[California's 30th State Senate district|30th]]
+| [[Bob Archuleta]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| |
+| 
+|-
+| [[California's 32nd State Senate district|32nd]]
+| [[Kelly Seyarto]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| |
+| 
+|-
+| [[California's 34th State Senate district|34th]]
+| [[Tom Umberg]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| |
+| 
+|-
+| [[California's 36th State Senate district|36th]]
+| [[Tony Strickland]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| | 
+| |
+| 
+|-
+| [[California's 38th State Senate district|38th]]
+| [[Catherine Blakespear]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| |
+| 
+|-
+| [[California's 40th State Senate district|40th]]
+| [[Brian Jones (politician)|Brian Jones]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| |
+| 
+|-
+|}
+
+==District 2==
+{{Infobox election
+| election_name = District 2
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 2
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 2
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Assemblyman Damon Connolly (cropped).jpg
+| nominee1 = [[Damon Connolly]]
+| party1 = Democratic Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Tief Gibbs
+| party2 = Republican Party (US)
+| popular_vote2 = 
+| percentage2 =
+| title = Senator
+| before_election = [[Mike McGuire (politician)|Mike McGuire]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{see also|California's 2nd State Senate district}}
+The 2nd district encompasses most of the [[North Coast (California)|North Coast]] region, stretching from the [[Oregon]] border to the northern [[Bay Area]] to include [[Del Norte County, California|Del Norte]], [[Humboldt County, California|Humboldt]], [[Trinity County, California|Trinity]], [[Mendocino County, California|Mendocino]], [[Sonoma County|Sonoma]], and [[Marin County, California|Marin]] counties. The incumbent is three-term Democrat [[Mike McGuire (politician)|Mike McGuire]] of [[Healdsburg, California|Healdsburg]], who is term-limited and running for the [[United States House of Representatives]].
+
+===Candidates===
+====Declared====
+* [[Damon Connolly]] (Democratic), [[California State Assembly|state assemblymember]] from [[California's 12th State Assembly district|AD-12]] (2022–present)<ref name="Connolly running">{{cite web|url=https://www.pressdemocrat.com/article/news/connolly-mcguire-senate/|title=Assemblymember Damon Connolly joins race for Mike McGuire's North Coast Senate seat|date=April 3, 2025|access-date=April 4, 2025|last=Murphy|first=Austin|website=[[The Press Democrat]]}}</ref>
+*Tief Gibbs (Republican), office manager and candidate for {{ushr|CA|2}} in [[2024 United States House of Representatives elections in California#District 2|2024]]<ref>{{cite web |last1=Halstead |first1=Richard |title=McGuire announces plan to run for Congress |url=https://www.marinij.com/2025/11/13/mcguire-announces-plan-to-run-for-congress/ |website=[[Marin Independent Journal]] |access-date=December 22, 2025 |date=November 13, 2025}}</ref>
+*Aaron Smith (Republican)<ref name="sd2cand1">{{cite web |last1=Alexander |first1=Sage |title=Not Many Running for District 2 California State Legislature Seats |url=https://lostcoastoutpost.com/2026/mar/17/not-many-filed-candidacy-district-2-california-sta/ |website=Lost Coast Outpost |access-date=March 21, 2026 |date=March 17, 2026}}</ref>
+
+====Withdrawn====
+* James Gore (Democratic), [[Sonoma County Board of Supervisors|Sonoma County supervisor]] (2015–present)<ref>{{cite web|url=https://www.ukiahdailyjournal.com/2024/11/08/james-gore-announces-run-for-north-coast-senate-seat/|title=James Gore announces run for North Coast Senate seat|last=Gower|first=Bode|date=November 8, 2024|access-date=January 14, 2024|website=[[Ukiah Daily Journal]]}}</ref><ref>{{cite web|url=https://www.pressdemocrat.com/2025/10/08/sonoma-county-supervisor-james-gore-drops-out-of-state-senate-race/|title=Sonoma County Supervisor James Gore drops out of state Senate race|last=Murphy|first=Emma|date=October 8, 2025|access-date=December 16, 2025|website=[[The Press Democrat]]}}</ref>
+* [[Natalie Rogers (politician)|Natalie Rogers]] (Democratic), [[Santa Rosa, California|Santa Rosa]] city councilor (2020–present)<ref>{{cite web|url=https://www.pressdemocrat.com/article/news/natalie-rogers-california-senate-district-2/|title=Santa Rosa council member Natalie Rogers joins race to replace state Sen. Mike McGuire|last=Pineda|first=Paulina|date=February 12, 2025|access-date=February 26, 2025|website=[[The Press Democrat]]}}</ref><ref>{{cite web|url=https://www.pressdemocrat.com/2025/12/12/santa-rosa-council-member-natalie-rogers-drops-state-senate-campaign/|title=Santa Rosa Council member Natalie Rogers drops out of state Senate race|date=December 12, 2025|access-date=December 19, 2025|last=Murphy|first=Emma|website=[[The Press Democrat]]}}</ref>
+
+====Declined====
+* Ariel Kelley (Democratic), [[Healdsburg]] city councilor and candidate for [[California's 2nd State Assembly district]] in [[2024 California State Assembly election#District 2|2024]]<ref name="Connolly running"/>
+
+===Endorsements===
+{{endorsements box
+|title=Damon Connolly (D)
+|width=70em
+|list=
+;U.S. representatives
+*[[Jared Huffman]], [[California's 2nd congressional district|CA-02]] (2013–present)<ref name=lco>{{cite web|title=Not Many Running for District 2 California State Legislature Seats|url=https://lostcoastoutpost.com/2026/mar/17/not-many-filed-candidacy-district-2-california-sta/|website=Lost Coast Outpost|last=Alexander|first=Sage|date=March 17, 2026|access-date=May 17, 2026}}</ref>
+
+;Statewide officials
+*[[Rob Bonta]], [[California Attorney General|attorney general of California]] (2021–present)<ref name=lco/>
+
+;State legislators
+*[[Wesley Chesbro]], [[California State Senate|state senator]] from the [[California's 2nd senatorial district|2nd district]] (1998–2006) and [[California State Assembly|state assemblymember]] from the [[California's 1st State Assembly district|1st district]] (2008–2012) and the [[California's 2nd State Assembly district|2nd district]] (2012–2014)<ref name=lco/>
+*[[Mike McGuire (politician)|Mike McGuire]], [[California State Senate|state senator]] from the [[California's 2nd senatorial district|2nd district]] (2014–present)<ref name=lco/>
+*[[Chris Rogers (politician)|Chris Rogers]], [[California State Assembly|state assemblymember]] from the [[California's 2nd State Assembly district|2nd district]] (2024–present)<ref name=lco/>
+
+;Labor unions
+*[[Association of California State Supervisors]]<ref name=bvg2>{{cite web|title=Voter Guide for California State Senate District 2|url=https://bluevoterguide.org/district/CA/California_State_Senate_District_2/37194/|publisher=Blue Voter Guide|access-date=May 16, 2026}}</ref>
+*[[California Faculty Association]]<ref name=bvg2/>
+*[[California Federation of Teachers]]<ref name=bvg2/>
+*[[California Labor Federation]]<ref name=bvg2/>
+*[[California Nurses Association/National Nurses Organizing Committee|California Nurses Association]]<ref name=bvg2/>
+*[[California School Employees Association]]<ref name=bvg2/>
+*[[California State Retirees]]<ref name=bvg2/>
+*[[National Union of Healthcare Workers]]<ref name=bvg2/>
+*[[North America's Building Trades Unions|North Bay Building Trades]]<ref name=bvg2/>
+*[[Service Employees International Union|SEIU]] California<ref name=bvg2/>
+*[[SEIU UHW]]<ref name=bvg2/>
+*[[Teamsters]] Joint Council 7<ref name=bvg2/>
+*[[United Auto Workers]] National and Region 6 CA<ref name=bvg2/>
+*[[United Food and Commercial Workers]] Western States Council<ref name=bvg2/>
+;Organizations
+*[[California Environmental Voters]]<ref name=bvg2/>
+*California [[College Democrats of America|College Democrats]]<ref name=bvg2/>
+*[[California YIMBY]]<ref name=bvg2/>
+*California [[Young Democrats of America|Young Democrats]]<ref name=bvg2/>
+*[[Center for Biological Diversity]] Action Fund<ref name=cbd>{{cite web|url=https://centeractionfund.org/2026-california-endorsements/|title=2026 California Endorsements|access-date=May 18, 2026}}</ref>
+*[[Equality California]]<ref name=bvg2/>
+*[[Jane Fonda Climate PAC]]<ref name=bvg2/>
+*[[Moms Demand Action]]<ref name=bvg2/>
+*[[Sierra Club]] Redwood<ref name=bvg2/>
+
+;Political parties
+*[[California Democratic Party]]<ref name=cadem>{{cite web|url=https://cadem.org/wp-content/uploads/2026/02/Final-RATIFIED-2026-Primary-Election-Consent-Calendar.pdf|access-date=April 21, 2026|title=2026 Primary Election Endorsements|website=California Democratic Party}}</ref>
+*[[California Working Families Party]]<ref>{{cite web|url=https://workingfamilies.org/candidates|access-date=April 21, 2026|title=Our 2026 Candidates}}</ref>
+*[[Lake County, California|Lake County]] Democratic Party<ref name=bvg2/>
+
+;Newspapers
+*''[[Marin Independent Journal]]''<ref>{{cite web|title=Editorial: Connolly best in race for state Senate seat|url=https://www.marinij.com/2026/05/02/editorial-connolly-best-in-race-for-state-senate-seat/|website=[[Marin Independent Journal]]|date=May 2, 2026|access-date=May 17, 2026}}</ref>
+*''[[The Press Democrat]]''<ref>{{cite web|title=PD Editorial: Connolly for state Senate and Lucan for state Assembly|url=https://www.pressdemocrat.com/2026/05/08/pd-editorial-connolly-and-lucan-are-top-legislative-picks/|website=[[The Press Democrat]]|date=May 8, 2026|access-date=May 17, 2026}}</ref>
+
+;Government bodies
+*[[Arcata, California|Arcata City Council]]<ref name=lco/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 2nd State Senate district election<ref name="2026-ca-primary-certified-results">{{cite web|url=https://elections.cdn.sos.ca.gov/sov/2026-primary/sov/complete-sov.pdf|title=Primary Election * June 2, 2026 - STATEMENT OF VOTE|date=July 10, 2026|website=[[California Secretary of State]]|access-date=July 11, 2026|url-status=live|archive-date=July 11, 2026|archive-url=https://web.archive.org/web/20260711024152/https://elections.cdn.sos.ca.gov/sov/2026-primary/sov/complete-sov.pdf}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Damon Connolly]]
+| votes = 232,240
+| percentage = 73.38
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Tief Gibbs
+| votes = 51,149
+| percentage = 16.16
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Aaron Smith
+| votes = 33,112
+| percentage = 10.46
+}}
+{{Election box total no change
+| votes = 316,501
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Damon Connolly]]
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Tief Gibbs
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 4==
+{{Infobox election
+| election_name = District 4
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 4
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 4
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = 3x4.svg
+| nominee1 = Alexandra Duarte
+| party1 = Republican Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Jaron Brandon, 2020s (cropped).jpg
+| nominee2 = Jaron Brandon
+| party2 = Democratic Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Marie Alvarado-Gil]]
+| before_party = California Republican Party
+| after_election = 
+| after_party = 
+}}
+{{see also|California's 4th State Senate district}}
+The 4th district is located in the northeastern [[Central Valley (California)|Central Valley]], the central [[Sierra Nevada]], and [[Death Valley]], including [[Stanislaus County|Stanislaus]], [[Calaveras County|Calaveras]], [[Amador County|Amador]], [[El Dorado County|El Dorado]], [[Placer County|Placer]], [[Alpine County|Alpine]], [[Tuolumne County|Tuolumne]], [[Mariposa County|Mariposa]], [[Madera County|Madera]], [[Mono County|Mono]], and [[Inyo County|Inyo]] counties. The incumbent is one-term Republican{{efn|name=MAG}} [[Marie Alvarado-Gil]] of [[Jackson, California|Jackson]], who was elected with 52.7% of the vote in [[2026 California State Senate election#District 4|2024]]. Alvarado-Gil will not advance to the general election after being eliminated in the [[Nonpartisan primary|jungle primary]] by Democrat Tuolumne County Supervisor Jaron Brandon and Republican almond farmer Alexandra Duarte.
+
+===Candidates===
+====Advanced to general====
+* Jaron Brandon (Democratic), [[Tuolumne County]] supervisor (2020–present)<ref>{{cite news |work=[[KVML]] |access-date=April 5, 2025 |url=https://www.mymotherlode.com/news/local/3697831/supervisor-brandon-running-for-california-senate.html |author=Hansen, B.J. |date=March 28, 2025 |title=Supervisor Brandon Running For California Senate}}</ref>
+* Alexandra Duarte (Republican), almond farmer and wife of former U.S. Representative [[John Duarte (politician)|John Duarte]]<ref>{{cite web|url=https://sjvsun.com/news/politics/alexandra-duarte-launches-challenge-to-alvarado-gil-for-state-senate/|title=Alexandra Duarte launches challenge to Alvarado-Gil for State Senate|date=August 26, 2025|access-date=August 26, 2025|website=San Joaquin Valley Sun|last=Gligich|first=Daniel}}</ref>
+
+====Eliminated in primary====
+* [[Marie Alvarado-Gil]] (Republican), incumbent state senator (2022–present)<ref>{{cite web|url=https://www.turlockjournal.com/news/government/young-to-challenge-alvarado-gil-for-district-4-senate-seat/|title=Young to challenge Alvarado-Gil for District 4 senate seat|date=August 9, 2024|access-date=September 18, 2024|last=Cortez|first=Jeff|website=[[Turlock Journal]]}}</ref>
+
+====Withdrawn====
+* Jeramy Young (Republican), [[Livermore, California|Livermore]] chief of police and former mayor of [[Hughson, California|Hughson]] (2016–2020) ''(endorsed Duarte)''<ref>{{cite web |title=Young drops out of D-4 state senate race; Danbom exits D-5 Congressional race |url=https://www.turlockjournal.com/news/government/young-drops-out-of-d-4-state-senate-race-danbom-exits-d-5-congressional-race/ |website=Turlock Journal |access-date=8 February 2026}}</ref>
+
+===Endorsements===
+{{endorsements box
+|title=Jaron Brandon (D)
+|width=70em
+|list=
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+;Newspapers
+*''[[The Sacramento Bee]]''<ref>{{cite news |title=Read The Bee's endorsement in California's 4th Senate District primary {{!}} Opinion |url=https://www.sacbee.com/opinion/election-endorsements/article315615255.html|date=May 3, 2026|access-date=May 4, 2026 |work=[[The Sacramento Bee]]}}</ref>
+}}
+{{endorsements box
+|title=Alexandra Duarte (R)
+|width=70em
+|list=
+;Local officials
+*Jeramy Young, former mayor of [[Hughson, California|Hughson]] and former candidate for this seat<ref>{{cite news |last=Quinn |first=Kathleen |date=2026-02-04 |title=Hughson ex-mayor drops out of CA Senate race against Alvarado-Gil, endorses Duarte |url=https://www.modbee.com/news/politics-government/article314577904.html |work= |location= |publisher=[[The Modesto Bee]] |access-date=June 16, 2026}}</ref>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 4th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = Jaron Brandon
+| votes = 109,094
+| percentage = 41.33
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Alexandra Duarte
+| votes = 84,630
+| percentage = 32.06
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = [[Marie Alvarado-Gil]] (incumbent)
+| votes = 70,217
+| percentage = 26.60
+}}
+{{Election box total no change
+| votes = 263,941
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Jaron Brandon
+| votes = 
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Alexandra Duarte
+| votes = 
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 6==
+{{Infobox election
+| election_name = District 6
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 6
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 6
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Roger Niello, 2022 (cropped).jpg
+| nominee1 = [[Roger Niello]]
+| party1 = Republican Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Sean Frame
+| party2 = Democratic Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Roger Niello]]
+| before_party = California Republican Party
+| after_election = 
+| after_party = 
+}}
+{{see also|California's 6th State Senate district}}
+The 6th district is located in northern and eastern suburbs of the [[Sacramento metropolitan area]], including the [[Sacramento County]] cities of [[Rancho Cordova, California|Rancho Cordova]], [[Carmichael, California|Carmichael]], [[Fair Oaks, California|Fair Oaks]], [[Gold River, California|Gold River]], [[Arden-Arcade]], [[Folsom, California|Folsom]], [[Orangevale]], [[Citrus Heights, California|Citrus Heights]], and [[Antelope, California|Antelope]], and the western [[Placer County]] [[exurbs]] of [[Granite Bay]], [[Roseville, California|Roseville]], [[Rocklin, California|Rocklin]], [[Loomis, California|Loomis]], Whitney, and [[Lincoln, California|Lincoln]]. The incumbent is one-term Republican [[Roger Niello]] of [[Fair Oaks, California|Fair Oaks]], who is eligible to run for re-election.
+
+===Candidates===
+====Declared====
+*Sean Frame (Democratic), former [[Placerville, California|Placerville]] Union School District trustee and candidate for [[California's 6th State Assembly district]] in [[2024 California State Assembly election#District 6|2024]]<ref name="sd06cand">{{cite web |last1=Wolffe |first1=Kate |title=Your guide to California's 6th District state Senate race |url=https://www.sacbee.com/news/politics-government/capitol-alert/article315319498.html |website=[[The Sacramento Bee]] |access-date=April 11, 2026 |date=April 10, 2026}}</ref>
+*[[Roger Niello]] (Republican), incumbent state senator<ref name="sd06cand"/>
+*Sara Velasco (Democratic)<ref name="sd06cand"/>
+
+===Endorsements===
+{{endorsements box
+|title=Sean Frame (D)
+|width=70em
+|list=
+;Political parties
+*California [[Working Families Party]]<ref name=cawfp>{{cite web|title=Our Candidates |url=https://workingfamilies.org/state/california/|website=Working Families Party |access-date=April 22, 2026}}</ref>
+}}
+{{endorsements box
+|title=Roger Niello (R)
+|width=70em
+|list=
+;Newspapers
+*''[[The Sacramento Bee]]''<ref>{{cite news |title=Election endorsement: The Bee backs a voice that is needed in Sacramento {{!}} Opinion |url=https://www.sacbee.com/opinion/election-endorsements/article315333323.html|date=April 10, 2026|access-date=April 24, 2026 |work=[[The Sacramento Bee]]}}</ref>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 6th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = [[Roger Niello]] (incumbent)
+| votes = 160,336
+| percentage = 56.19
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = Sean Frame
+| votes = 81,323
+| percentage = 28.50
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Sara Velasco
+| votes = 43,708
+| percentage = 15.32
+}}
+{{Election box total no change
+| votes = 285,367
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = [[Roger Niello]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Sean Frame
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 8==
+{{Infobox election
+| election_name = District 8
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 8
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 8
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Angelique Ashby headshot2 (cropped).jpg
+| nominee1 = [[Angelique Ashby]]
+| party1 = Democratic Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Susan Mason
+| party2 = Republican Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Angelique Ashby]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{see also|California's 8th State Senate district}}
+The 8th district is located in the core of the [[Sacramento metropolitan area]], consisting of the state capital of [[Sacramento, California|Sacramento]] and surrounding suburbs, including [[Rio Linda, California|Rio Linda]], [[McClellan Park]], [[North Highlands, California|North Highlands]], [[Vineyard, California|Vineyard]], [[Rosemont, California|Rosemont]], [[Florin, California|Florin]], and [[Elk Grove, California|Elk Grove]]. The incumbent is one-term Democrat [[Angelique Ashby]] of [[Sacramento, California|Sacramento]], who is eligible to run for re-election.
+
+===Candidates===
+====Declared====
+*[[Angelique Ashby]] (Democratic), incumbent state senator
+*Susan Mason (Republican), retired nurse<ref name="cand1"/>
+*Linda Roberts (Peace and Freedom)<ref name="cand1"/>
+
+===Endorsements===
+{{endorsements box
+|title=Angelique Ashby (D)
+|width=70em
+|list=
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+;Newspapers
+*''[[The Sacramento Bee]]''<ref>{{cite news |title=How this Sacramento state senator is making her mark in the Capitol {{!}} Opinion |url=https://www.sacbee.com/opinion/election-endorsements/article315593405.html|date=May 3, 2026|access-date=May 4, 2026 |work=[[The Sacramento Bee]]}}</ref>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 8th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Angelique Ashby]] (incumbent)
+| votes = 138,974
+| percentage = 68.10
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Susan A. Mason
+| votes = 55,573
+| percentage = 27.23
+}}
+{{Election box candidate with party link no change
+| party = Peace and Freedom Party
+| candidate = Linda "LR" Roberts
+| votes = 9,538
+| percentage = 4.67
+}}
+{{Election box total no change
+| votes = 204,085
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Angelique Ashby]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Susan Mason
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 10==
+{{Infobox election
+| election_name = District 10
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 10
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 10
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Scott Sakakihara, 2020s (cropped).jpg
+| nominee1 = Scott Sakakihara
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Linda Price
+| party2 = Republican Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Aisha Wahab]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{see also|California's 10th State Senate district}}
+The 10th district is located in the [[East Bay]] in [[Alameda County]] and the northwestern corner of [[Silicon Valley]] in [[Santa Clara County]], including [[Fremont, California|Fremont]], [[Hayward, California|Hayward]], [[Union City, California|Union City]], [[Newark, California|Newark]], [[Milpitas, California|Milpitas]], [[Sunnyvale, California|Sunnyvale]], and [[Santa Clara, California|Santa Clara]]. The incumbent is one-term Democrat [[Aisha Wahab]] of [[Hayward, California|Hayward]], who is eligible to run for re-election, but has chosen to run for [[2026 United States House of Representatives elections in California#District 14|California's 14th congressional district]] instead.
+
+===Candidates===
+====Declared====
+*David Cohen (Democratic), [[San Jose City Council|San Jose city councilmember]]<ref name="Cohen in">{{Cite web |last=Pho |first=Brandon |date=2026-02-05 |title=San Jose councilmember seeks state Senate seat |url=https://sanjosespotlight.com/san-jose-councilmember-seeks-state-senate-seat/ |access-date=2026-02-07 |website=San José Spotlight |language=en-US}}</ref>
+*Anne Kepner (Democratic), [[West Valley–Mission Community College District]] trustee<ref>{{cite web |title=In their words: The chemist, attorney and ex-Palantir exec fighting an expensive war to represent Silicon Valley, Alameda County in Senate |url=https://www.mercurynews.com/2026/05/08/in-their-words-the-chemist-attorney-and-ex-palantir-exec-fighting-an-expensive-war-to-represent-silicon-valley-alameda-county-in-senate/ |website=[[The Mercury News]] |date=May 8, 2026}}</ref>
+*Raymond Liu (Democratic), [[Fremont, California|Fremont]] city councilor<ref>{{cite web |last1=Martin |first1=Kyle |title=Money starts to shape race for Aisha Wahab's East Bay state Senate seat |url=https://www.mercurynews.com/2026/05/08/money-starts-to-shape-race-for-aisha-wahabs-east-bay-state-senate-seat/|website=[[The Mercury News]] |date=May 8, 2026}}</ref>
+*Carmen Montano (Democratic), [[List of mayors of Milpitas, California|mayor of Milpitas]]<ref name="Montano in">{{cite web |last1=Shapiro |first1=Eric |title=Milpitas Mayor Carmen Montano announces run for California Senate District 10 |url=https://milpitasbeat.com/milpitas-mayor-carmen-montano-announces-run-for-california-senate-district-10/ |website=The Milpitas Beat |access-date=December 22, 2025 |date=November 10, 2025}}</ref>
+*Linda Price (Republican), businesswoman<ref name="cand1"/>
+*Scott Sakakihara (Democratic), [[Union City, California|Union City]] councilmember<ref>{{cite web |last1=Shapiro |first1=Eric |title=Scott Sakakihara launches campaign for State Senate District 10 |url=https://milpitasbeat.com/scott-sakakihara-launches-campaign-for-state-senate-district-10/ |website=The Milpitas Beat |date=January 23, 2026}}</ref>
+
+====Declined====
+*[[Alex Lee (politician)|Alex Lee]] (Democratic), [[California State Assembly|state assemblymember]] from [[California's 24th State Assembly district|AD-24]] (2022–present) ''([[2026 California State Assembly election#District 24|running for re-election]])''<ref>{{Cite Instagram |last=Lee |first=Lee |link=https://www.instagram.com/reel/DT9QuSQkkSM/?utm_source=ig_web_copy_link&igsh=NTc4MTIwNjQ2YQ== |title=My big campaign announcement for 2026 is this… |user=alex_lee |date=25 January 2026 |postid=DT9QuSQkkSM |access-date=25 January 2026}}</ref>
+*[[Aisha Wahab]] (Democratic), incumbent state senator ''([[2026 United States House of Representatives elections in California#District 14|running for U.S. House]])''<ref name = "bay-area" />
+
+===Endorsements===
+{{Endorsements box
+|title= David Cohen (D)
+|width=70em
+|list=
+;U.S. representatives
+*[[Ro Khanna]], [[California's 17th congressional district|CA-17]] (2017–present) ''(co-endorsement with Montano)''<ref name=kqed>{{cite web|title=State Senate, District 10|url=https://www.kqed.org/voterguide/california/state-senate-10th-district|website=[[KQED Inc.|KQED]]|access-date=May 8, 2026}}</ref>
+*[[Sam Liccardo]], [[California's 16th congressional district|CA-16]] (2025–present)<ref name=ivn>{{cite web|title=Independent Voters Will Soon Decide Open Silicon Valley Senate Seat|url=https://ivn.us/independent-voters-will-soon-decide-open-silicon-valley-senate-seat-2026-05-04/|website=Independent Voter News|last=McCormick|first=Cara Brown|date=May 4, 2026|access-date=May 23, 2026}}</ref>
+*[[Zoe Lofgren]], [[California's 18th congressional district|CA-18]] (1995–present)<ref name=ivn/>
+;State legislators
+*[[Josh Becker (politician)|Josh Becker]], [[California's 13th senatorial district|SD-13]] (2020–present)<ref name=ivn/>
+*[[Josh Newman (politician)|Josh Newman]], [[California's 29th senatorial district|SD-29]] (2016–2018, 2020–2024)<ref name=ivn/>
+;Organizations
+*[[350 Bay Area]] Action<ref name=bvg10>{{cite web|title=Voter Guide for California State Senate District 10|url=https://bluevoterguide.org/district/CA/California_State_Senate_District_10/36083/|publisher=Blue Voter Guide|access-date=May 8, 2026}}</ref>
+*[[California Environmental Voters]] ''(co-endorsement with Kepner)''<ref name=bvg10/>
+*[[Center for Biological Diversity]] Action Fund<ref name=cbd/>
+;Newspapers
+*''[[Bay Area Reporter]]''<ref>{{cite web|title=Editorial: David Cohen for E. Bay Senate seat|url=https://www.ebar.com/story/166504/News/News/Editorial%3A%20David%20Cohen%20for%20E.%20Bay%20Senate%20seat|website=[[Bay Area Reporter]]|date=May 20, 2026|access-date=May 20, 2026}}</ref>
+*''[[East Bay Times]]''<ref name=mercend/>
+*''[[The Mercury News]]''<ref name=mercend>{{cite web|title=Endorsement: David Cohen is Santa Clara and Alameda counties' best hope in state Senate|url=https://www.mercurynews.com/2026/05/08/endorsement-send-david-cohen-to-senate-to-represent-alameda-and-santa-clara-counties/|website=[[The Mercury News]]|date=May 8, 2026|access-date=May 8, 2026}}</ref>
+}}
+{{Endorsements box
+|title= Anne Kepner (D)
+|width=70em
+|list=
+;State legislators
+*[[Liz Ortega]], [[California's 20th State Assembly district|AD-20]] (2022–present)<ref name=kqed/>
+;Labor unions
+*[[AFL-CIO]] Alameda County<ref name=bvg10/>
+*[[South Bay Labor Council|AFL-CIO South Bay Labor Council]]<ref name=bvg10/>
+*[[California Faculty Association]]<ref name=bvg10/>
+*[[California Labor Federation]]<ref name=kqed/>
+*[[California Nurses Association/National Nurses Organizing Committee|California Nurses Association]]<ref name=bvg10/>
+*[[California School Employees Association]]<ref name=bvg10/>
+*[[California Teachers Association]]<ref>{{cite web|title=State Senate|url=https://calmatters.org/california-voter-guide-2026/state-senate/|website=[[CalMatters]]|access-date=May 15, 2026}}</ref>
+*[[International Brotherhood of Electrical Workers|IBEW]] Local 332<ref name=bvg10/>
+*[[Service Employees International Union|SEIU]] California and Local 521<ref name=kqed/><ref name=bvg10/>
+*[[SEIU UHW]]<ref name=bvg10/>
+*[[United Food and Commercial Workers]] Western States Council<ref name=bvg10/>
+;Organizations
+*[[California Environmental Voters]] ''(co-endorsement with Cohen)''<ref name=bvg10/>
+*[[Council on American–Islamic Relations]] Action<ref name=bvg10/>
+*[[Moms Demand Action]] ''(co-endorsement with Montano and Sakakihara)''<ref name=bvg10/>
+}}
+{{Endorsements box
+|title= Raymond Liu (D)
+|width=70em
+|list=
+;Individuals
+*[[Abobaker Mojadidi]], Muslim activist<ref name=kqed/>
+}}
+{{Endorsements box
+|title= Carmen Montano (D)
+|width=70em
+|list=
+;U.S. representatives
+*[[Ro Khanna]], [[California's 17th congressional district|CA-17]] (2017–present) ''(co-endorsement with Cohen)''<ref name=kqed/>
+;Local officials
+*[[Jose Esteves]], former [[List of mayors of Milpitas, California|mayor of Milpitas]] (2002–2008, 2010–2016) ''(Republican)''<ref name="Montano in"/>
+;Labor unions
+*[[International Association of Fire Fighters|IAFF]] Local 1699<ref name=kqed/>
+;Organizations
+*[[Moms Demand Action]] ''(co-endorsement with Kepner and Sakakihara)''<ref name=bvg10/>
+}}
+{{Endorsements box
+|title= Scott Sakakihara (D)
+|width=70em
+|list=
+;U.S. representatives
+*[[Mike Honda]], former [[California's 17th congressional district|CA-17]] (2001–2017)<ref name=rafu>{{cite web|title=Scott Sakakihara Running for State Senate in Bay Area|url=https://rafu.com/2026/05/scott-sakakihara-running-for-state-senate-in-bay-area/|website=[[Rafu Shimpo]]|date=May 30, 2026|access-date=June 6, 2026}}</ref>
+*[[Mark Takano]], [[California's 39th congressional district|CA-39]] (2013–present)<ref name=rafu/>
+*[[Jill Tokuda]], [[Hawaii's 2nd congressional district|HI-02]] (2023–present)<ref name=rafu/>
+;State legislators
+*[[Jessica Caloza]], [[California's 52nd State Assembly district|AD-52]] (2024–present)<ref name=rafu/>
+*[[Mike Fong]], [[California's 49th State Assembly district|AD-49]] (2022–present)<ref name=rafu/>
+*[[Stephanie Nguyen (politician)|Stephanie Nguyen]], [[California's 10th State Assembly district|AD-10]] (2022–present)<ref name=rafu/>
+*[[Phil Ting]], former [[California's 19th State Assembly district|AD-20]] (2012–2024)<ref name=rafu/>
+;Local officials
+*[[David Chiu (politician)|David Chiu]], [[City Attorney of San Francisco|San Francisco city attorney]] (2021–present)<ref name=rafu/>
+*[[Adena Ishii]], [[List of mayors of Berkeley, California|mayor of Berkeley]] (2024–present)<ref name=rafu/>
+;Labor unions
+*[[International Association of Fire Fighters|IAFF]] Local 55<ref name=kqed/>
+*[[Teamsters]] Joint Council 7<ref name=bvg10/>
+;Organizations
+*[[Moms Demand Action]] ''(co-endorsement with Kepner and Montano)''<ref name=bvg10/>
+}}
+{{Endorsements box
+|title=Declined to endorse
+|width=70em
+|list=
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 10th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = Scott Sakakihara
+| votes = 52,762
+| percentage = 29.08
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Linda R. Price
+| votes = 42,079
+| percentage = 23.20
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Anne Kepner
+| votes = 27,752
+| percentage = 15.30
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = David Cohen
+| votes = 27,059
+| percentage = 14.92
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Carmen Montano
+| votes = 17,284
+| percentage = 9.53
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Raymond Liu 
+| votes = 14,477
+| percentage = 7.98
+}}
+{{Election box total no change
+| votes = 181,413
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Scott Sakakihara
+| votes = 
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Linda Price
+| votes = 
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}-->
+{{Election box end}}
+
+==District 12==
+{{Infobox election
+| election_name = District 12
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 12
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 12
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Cities of Honor Program - Nathan Magsig.jpg
+| nominee1 = Nathan Magsig
+| party1 = Republican Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = William Brown Jr.
+| party2 = Libertarian Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Shannon Grove]]
+| before_party = California Republican Party
+| after_election = 
+| after_party = 
+}}
+{{see also|California's 12th State Senate district}}
+
+The 12th district encompasses the southeastern [[Central Valley (California)|Central Valley]] and the northwestern corner of the [[Mojave Desert]], including most of [[Kern County]] and the eastern portions of [[Tulare County]] and [[Fresno County]]. The incumbent is two-term Republican [[Shannon Grove]] of [[Bakersfield, California|Bakersfield]], who is term-limited and running for the [[California State Board of Equalization]].
+
+===Candidates===
+====Declared====
+*William Brown (Libertarian), clinical social worker<ref name="cand1"/>
+*Nathan Magsig (Republican), [[Fresno County]] [[County Supervisor|supervisor]] and candidate for {{ushr|CA|5}} in [[2022 United States House of Representatives elections in California#District 5|2022]]<ref>{{cite web|url=https://gvwire.com/2025/01/23/as-the-fresno-gop-turns-cease-and-desist-letter-sent-to-rebel-leader/|title=As the Fresno GOP Turns: Cease and Desist Letter Sent to Rebel Leader|last=Taub|first=David|date=January 23, 2025|access-date=February 9, 2025|website=GV Wire}}</ref>
+*Louis Anthony Miramontes (Republican), mechanic<ref name="cand1"/>
+
+====Withdrawn====
+*Michael Maher (Republican), aviation business owner and runner-up for {{ushr|CA|21}} in [[2022 United States House of Representatives elections in California#District 21|2022]] and [[2024 United States House of Representatives elections in California#District 21|2024]]<ref>{{cite web|url=https://gvwire.com/2025/02/19/mahers-campaign-for-state-senate-is-a-moving-experience/|title=Maher's Campaign for State Senate Is a Moving Experience|last=Taub|first=David|date=February 19, 2025|access-date=February 26, 2025|website=GV Wire}}</ref><ref>{{cite web |last1=Taub |first1=David |title=Fallout Continues Over Vang's Bungled Call for Transparency |url=https://gvwire.com/2026/01/09/fallout-continues-over-vangs-bungled-call-for-transparency/ |website=GV Wire |access-date=March 21, 2026 |date=January 9, 2026}}</ref>
+
+===Endorsements===
+{{Endorsements box
+|title= Nathan Magsig (R)
+|width=70em
+|list=
+;Newspapers
+*''[[The Bakersfield Californian]]''<ref name=tbc>{{cite web|title=Our View: Bakersfield Californian primary recommendations|url=https://www.bakersfield.com/opinion/our-view/our-view-bakersfield-californian-primary-recommendations/article_a78f3281-9dd2-46da-b0e6-e34bc0680abe.html|website=[[The Bakersfield Californian]]|date=May 30, 2026|access-date=May 30, 2026}}</ref>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 12th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Nathan Magsig
+| votes = 122,702
+| percentage = 59.49
+}}
+{{Election box winning candidate with party link no change
+| party = Libertarian Party of California
+| candidate = William Brown Jr.
+| votes = 54,728
+| percentage = 26.53
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Louis Anthony Miramontes
+| votes = 28,839
+| percentage = 13.98
+}}
+{{Election box total no change
+| votes = 206,269
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Nathan Magsig
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Libertarian Party of California
+| candidate = William Brown
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 14==
+{{Infobox election
+| election_name = District 14
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 14
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 14
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Soria portrait 2025 (cropped).jpg
+| nominee1 = [[Esmeralda Soria]]
+| party1 = Democratic Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Darin Dupont, 2024.jpg
+| nominee2 = Darin DuPont
+| party2 = Republican Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Anna Caballero]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{see also|California's 14th State Senate district}}
+The 14th district is located in the western [[Central Valley (California)|Central Valley]], including [[Merced County, California|Merced County]] and western [[Fresno County, California|Fresno County]]. The incumbent is two-term Democrat [[Anna Caballero]] of [[Merced, California|Merced]], who is term-limited and running for state treasurer.
+
+===Candidates===
+====Declared====
+*Darin DuPont (Republican), [[Merced, California|Merced]] city councilmember (2024–present)<ref>{{cite web |title=Merced City Councilman DuPont jumps into race for State Senate |url=https://mercedcountytimes.com/merced-councilman-darin-dupont-announces-campaign-for-state-senate-district-14/ |website=[[Merced County Times]] |access-date=February 25, 2026 |date=February 12, 2026}}</ref>
+*Esmeralda Hurtado (Democratic), [[Sanger, California|Sanger]] city councilmember (2019–present) and sister of state senator [[Melissa Hurtado]]<ref>{{cite web|url=https://losbanosenterprise.com/california/2025/sanger-councilmember-esmeralda-hurtado-enters-2026-race-for-california-state-senate-district-14/|date=October 31, 2025|access-date=November 10, 2025|last=Hernandez|first=Karissa|website=[[Los Banos Enterprise]]|title=Sanger Councilmember Esmeralda Hurtado Enters 2026 Race for California State Senate District 14}}</ref>
+*[[Esmeralda Soria]] (Democratic), [[California State Assembly|state assemblymember]] from the [[California's 27th State Assembly district|27th district]] (2022–present)<ref name="Soria running">{{cite web|url=https://sjvsun.com/news/politics/soria-launches-campaign-for-state-senate/|title=Soria launches campaign for State Senate|last=Gligich|first=Daniel|date=March 17, 2025|access-date=March 18, 2025|website=San Joaquin Valley Sun}}</ref>
+
+====Withdrawn====
+*[[Nelson Esparza]], [[Fresno, California|Fresno]] city councilor (2019–present) ''(endorsed Soria)''<ref name="McEwen 9/21/2025">{{cite web|url=https://gvwire.com/2025/08/21/fresno-councilmember-esparza-suspends-state-senate-bid-backs-soria//|title=Fresno Councilmember Esparza Suspends State Senate Bid, Backs Soria|date=August 21, 2025|access-date= August 21, 2025|last=McEwen|first=Bill|website=GV Wire}}</ref>
+
+===Endorsements===
+{{Endorsements box
+|title= Esmeralda Soria (D)
+|width=70em
+|list=
+;State legislators
+*[[Anna Caballero]], incumbent state senator<ref name="Soria running"/>
+;Local officials
+*[[Nelson Esparza]], Fresno city councilor (2019–present)<ref name="McEwen 9/21/2025"/>
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+}}
+{{Endorsements box
+|title= Nelson Esparza (D) ''(withdrawn)''
+|width=70em
+|list=
+;U.S. representatives
+*[[Jim Costa]], {{ushr|CA|21|CA-21}} (2005–present)<ref name="Backing Esparza">{{cite web|url=https://www.fresnobee.com/news/local/article291013620.html|title=City Councilmember in Fresno gathers support for 2026 state Senate run. Who's backing him?|last=Sheehan|first=Tim|date=August 15, 2024|access-date=September 18, 2024|website=[[The Fresno Bee]]}}</ref>
+*[[Adam Gray]], {{ushr|CA|13|CA-13}} (2025–present)<ref name="Soria running"/>
+;Municipal officials
+*[[Jerry Dyer]], mayor of [[Fresno, California|Fresno]] (2021–present) ''(Republican)''<ref name="Backing Esparza"/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 14th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Esmeralda Soria]]
+| votes = 59,522
+| percentage = 45.82
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Darin S. DuPont
+| votes = 52,440
+| percentage = 40.37
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Esmeralda Hurtado 
+| votes = 17,946
+| percentage = 13.81
+}}
+{{Election box total no change
+| votes = 129,908
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Esmeralda Soria]]
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Darin DuPont
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 16==
+{{Infobox election
+| election_name = District 16
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 16
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 16
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Hurtado-headshot lg (cropped).jpg
+| nominee1 = [[Melissa Hurtado]]
+| party1 = Democratic Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Guillermo Gonzalez
+| party2 = Republican Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Melissa Hurtado]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{see also|California's 16th State Senate district}}
+The 16th district encompasses the southwestern [[Central Valley (California)|Central Valley]], including [[Kings County, California|Kings County]], western [[Tulare County]], and northwestern [[Kern County]]. The incumbent is two-term Democrat [[Melissa Hurtado]] of [[Bakersfield, California|Bakersfield]], who is eligible to run for re-election.
+
+===Candidates===
+====Declared====
+* Guillermo Gonzalez (Republican), congressional aide and businessman<ref>{{cite web |last1=Gligich |first1=Daniel |title=Guillermo Gonzalez launches Senate challenge to Hurtado with GOP backing |url=https://sjvsun.com/news/politics/guillermo-gonzalez-launches-senate-challenge-to-hurtado-with-gop-backing/ |website=The San Joaquin Valley Sun |access-date=January 21, 2026 |date=January 14, 2026}}</ref>
+*[[Melissa Hurtado]] (Democratic), incumbent state senator<ref>{{cite web |last1=Demonte |first1=Vincent |title=Sen. Melissa Hurtado discusses reelection and her time in Sacramento |url=https://www.kget.com/news/politics/your-local-elections/sen-melissa-hurtado-discusses-reelection-and-her-time-in-sacramento/ |website=[[KGET-TV]] |access-date=April 11, 2026 |date=April 6, 2026}}</ref>
+* Manpreet Kaur (Democratic), vice mayor of [[Bakersfield, CA|Bakersfield]]<ref name="Kaur in">{{cite web |last1=Segall |first1=Peter |title=Kaur makes state Senate run official |url=https://www.bakersfield.com/news/kaur-makes-state-senate-run-official/article_7d1f038a-b3e3-46da-9639-e229e9e23b7b.html |website=[[Bakersfield.com]] |access-date=March 9, 2026 |date=March 4, 2026}}</ref>
+
+===Endorsements===
+{{Endorsements box
+|title= Manpreet Kaur (D)
+|width=70em
+|list=
+;Organizations
+*[[Courage California]]<ref>{{cite web|url=https://couragecalifornia.org/april-2026-primary-endorsements/|title=Courage Announces Endorsements of Two State Legislative Candidates: 2026 Primary Election|last=Chavez|first=Angela|date=April 1, 2026|access-date=April 21, 2026|website=Courage California}}</ref>
+;Political parties
+*[[California Working Families Party]]<ref name="Kaur in"/>
+;Newspapers
+*''[[The Bakersfield Californian]] (co-endorsement with Hurtado)''<ref name=tbc/>
+}}
+{{Endorsements box
+|title= Melissa Hurtado (D)
+|width=70em
+|list=
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+;Newspapers
+*''[[The Bakersfield Californian]] (co-endorsement with Kaur)''<ref name=tbc/>
+}}
+
+===Post-primary endorsements===
+{{Endorsements box
+|title= Melissa Hurtado (D)
+|list=
+;Executive branch officials
+* [[Xavier Becerra]], former [[United States Secretary of Health and Human Services|secretary of health and human services]] (2021–2025) and former [[California Attorney General]] (2017–2021)<ref>{{cite web |last1=Hoyle |first1=Sam |title=Xavier Becerra endorses state Sen. Melissa Hurtado for reelection in first Kern County visit since primary |url=https://www.turnto23.com/news/in-your-neighborhood/bakersfield/xavier-becerra-endorses-state-sen-melissa-hurtado-for-reelection-in-first-kern-county-visit-since-primary |website=KERO 23 |access-date=September 3, 2026 |language=en |date=September 3, 2026}}</ref>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 16th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Guillermo Asuncion Gonzalez
+| votes = 48,434
+| percentage = 45.24
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Melissa Hurtado]] (incumbent)
+| votes = 38,123
+| percentage = 35.61
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Manpreet Kaur
+| votes = 20,492
+| percentage = 19.14
+}}
+{{Election box total no change
+| votes = 107,049
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Melissa Hurtado]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Guillermo Gonzalez
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 18==
+{{Infobox election
+| election_name = District 18
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 18
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 18
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Steve Padilla, 2023.jpg
+| nominee1 = [[Steve Padilla]]
+| party1 = Democratic Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Art Hodges
+| party2 = Republican Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Steve Padilla]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{see also|California's 18th State Senate district}}
+The 18th district stretches along the [[Mexico–United States border]] and includes rural [[Imperial Valley]] and areas of California along the [[Colorado River]], including [[Needles, California|Needles]], [[Blythe, California|Blythe]] and [[Indio, California|Indio]], but most of the population is in southern [[San Diego County]], including [[Imperial Beach]], [[Otay Mesa, California|Otay Mesa]], [[Chula Vista]], [[National City, California|National City]], [[Lincoln Acres]], [[Bonita, California|Bonita]], the [[Tijuana River Valley]], and the southeast side of [[San Diego]]. The incumbent is one-term Democrat [[Steve Padilla]] of [[Chula Vista, California|Chula Vista]], who is eligible for re-election.
+
+===Candidates===
+====Declared====
+*Art "Bishop" Hodges (Republican), pastor<ref name="cand1"/>
+*[[Steve Padilla]] (Democratic), incumbent state senator<ref name="Bajko 2/5/25">{{cite web|url=https://www.ebar.com/story.php?ch=politics&sc=&id=337764&title=political_notebook:_ca_lgbtq_2026_legislative_races_begin|title=Political Notebook: CA LGBTQ 2026 legislative races begin|date=February 5, 2025|access-date=February 9, 2025|last=Bajko|first=Matthew|website=[[Bay Area Reporter]]}}</ref>
+
+===Endorsements===
+{{endorsements box
+|title=Steve Padilla (D)
+|width=70em
+|list=
+;Organizations
+*[[Center for Biological Diversity]] Action Fund<ref name=cbd/>
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 18th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Steve Padilla]] (incumbent)
+| votes = 102,089
+| percentage = 63.84
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Art Hodges
+| votes = 57,835
+| percentage = 36.16
+}}
+{{Election box total no change
+| votes = 159,924
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Steve Padilla]] (incumbent)
+| votes = 
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Art Hodges
+| votes = 
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 20==
+{{Infobox election
+| election_name = District 20
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 20
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 20
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Caroline Menjivar, 2026 (cropped).jpg
+| nominee1 = [[Caroline Menjivar]]
+| party1 = Democratic Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Tony Rodriguez
+| party2 = Republican Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Caroline Menjivar]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{see also|California's 20th State Senate district}}
+The 20th district contains most of the [[San Fernando Valley]] section of northern [[Los Angeles County]], including the cities of [[Burbank, California|Burbank]], [[San Fernando, California|San Fernando]] and the [[Los Angeles]] neighborhoods of [[Van Nuys, California|Van Nuys]], [[Tarzana, Los Angeles|Tarzana]], [[Reseda, California|Reseda]], [[Canoga Park]], [[Tujunga, Los Angeles|Tujunga]], [[Sun Valley, California|Sun Valley]], [[Shadow Hills]], [[Lake View Terrace]], [[Arleta, California|Arleta]], [[Panorama City, Los Angeles|Panorama City]], [[Pacoima, California|Pacoima]], [[Mission Hills, Los Angeles|Mission Hills]], and [[Sylmar, California|Sylmar]]. The incumbent is one-term Democrat [[Caroline Menjivar]] of [[Panorama City, California|Panorama City]], who is eligible for reelection.
+
+===Candidates===
+====Declared====
+*Roberto David LaCarra (Democratic), [[Los Angeles Valley College]] professor<ref name="cand1"/>
+*[[Caroline Menjivar]] (Democratic), incumbent state senator<ref name="Bajko 2/5/25"/>
+*Tony Rodriguez (Republican)<ref name="lacand1"/>
+
+===Endorsements===
+{{endorsements box
+|title=Caroline Menjivar (D)
+|width=70em
+|list=
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+*California [[Working Families Party]]<ref name=cawfp/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 20th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Caroline Menjivar]] (incumbent)
+| votes = 97,191
+| percentage = 62.05
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Tony Rodriguez
+| votes = 43,622
+| percentage = 27.85
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Roberto David LaCarra
+| votes = 15,832
+| percentage = 10.11
+}}
+{{Election box total no change
+| votes = 156,645
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Caroline Menjivar]] (incumbent)
+| votes = 
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Tony Rodriguez
+| votes = 
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 22==
+{{Infobox election
+| election_name = District 22
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 22
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 22
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Susan Rubio portrait 2025 (cropped).jpg
+| nominee1 = [[Susan Rubio]]
+| party1 = Democratic Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Mike Netter
+| party2 = Republican Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Susan Rubio]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|California's 22nd State Senate district}}
+The 22nd district consists of the eastern [[San Gabriel Valley]] and the [[Pomona Valley]] in eastern [[Los Angeles County]], including [[El Monte, California|El Monte]], [[West Covina, California|West Covina]], [[Covina, California|Covina]], [[Duarte, California|Duarte]], [[Baldwin Park, California|Baldwin Park]], [[Irwindale]], [[Vincent, California|Vincent]], [[Azusa, California|Azusa]], [[San Dimas, California|San Dimas]], [[La Verne, California|La Verne]], and [[Pomona, California|Pomona]], as well as [[Montclair, California|Montclair]], [[Chino, California|Chino]], and [[Ontario, California|Ontario]] in the southwestern corner of [[San Bernardino County]]. The incumbent is two-term Democrat [[Susan Rubio]], who is eligible to run for re-election.
+
+===Candidates===
+====Declared====
+*R.R. Jimenez (no party preference)<ref name="cand1"/>
+*Mike Netter (Republican)<ref name="cand1"/>
+*[[Susan Rubio]] (Democratic), incumbent state senator
+
+===Endorsements===
+{{endorsements box
+|title=Susan Rubio (D)
+|width=70em
+|list=
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 22nd State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Susan Rubio]] (incumbent)
+| votes = 107,472
+| percentage = 62.30
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Mike Netter
+| votes = 59,749
+| percentage = 34.64
+}}
+{{Election box candidate with party link no change
+| party = No party preference
+| candidate = R. R. Jimenez
+| votes = 5,282
+| percentage = 3.06
+}}
+{{Election box total no change
+| votes = 172,503
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Susan Rubio]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Mike Netter
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 24==
+{{Infobox election
+| election_name = District 24
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 24
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 24
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = John Erickson, 2023 (cropped).jpg
+| nominee1 = John Erickson
+| party1 = Democratic Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Portrait of Brian Goldsmith (cropped).jpg
+| nominee2 = Brian Goldsmith
+| party2 = Democratic Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Ben Allen (California politician)|Ben Allen]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|California's 24th State Senate district}}
+The 24th district contains the [[Westside (Los Angeles County)|Westside]] [[Los Angeles]] neighborhoods of [[Venice, California|Venice]], [[West Los Angeles]], [[Pacific Palisades, Los Angeles|Pacific Palisades]], [[Brentwood, Los Angeles|Brentwood]], [[Bel Air, Los Angeles|Bel Air]], [[Century City]], [[Sunset Strip]], [[Laurel Canyon]], [[Hollywood, Los Angeles|Hollywood]], and [[Miracle Mile, Los Angeles|Miracle Mile]], and the [[Santa Monica Mountains]] cities such as [[Hidden Hills, California|Hidden Hills]], [[Calabasas, California|Calabasas]], [[Topanga, California|Topanga]], and [[Malibu, California|Malibu]], as well as most of the [[South Bay, Los Angeles|South Bay]] cities of [[Los Angeles County]], including [[Rancho Palos Verdes]], [[Rolling Hills, California|Rolling Hills]], [[Torrance, California|Torrance]], [[Redondo Beach, California|Redondo Beach]], [[Manhattan Beach, California|Manhattan Beach]], [[El Segundo, California|El Segundo]], [[Marina Del Rey]], [[Santa Monica, California|Santa Monica]], [[Beverly Hills]], and [[West Hollywood]]. The incumbent is three-term Democrat [[Ben Allen (California politician)|Ben Allen]] of [[Santa Monica, California|Santa Monica]], who is term-limited and running for [[California Insurance Commissioner|California insurance commissioner]].
+
+===Candidates===
+====Declared====
+*Eric Alegria (Democratic), [[Palos Verdes Peninsula Unified School District|Palos Verdes Peninsula School Board]] member<ref>{{cite news |author=Alegria, Eric |access-date=April 5, 2025 |date=March 27, 2025 |url=https://www.dailybreeze.com/2025/03/27/eric-alegria-why-im-running-for-state-senate-in-2026/ |title=Eric Alegria: Why I'm running for state Senate in 2026 |work=[[Daily Breeze]]}}</ref>
+*Amaris Dordar (Democratic), private practice attorney<ref name="sd24cand">{{cite web |last1=Tat |first1=Linh |title=With state Sen. Ben Allen term limited, the race for the 24th District seat heats up |url=https://www.dailynews.com/2025/05/02/with-state-sen-ben-allen-term-limited-the-race-for-the-24th-district-seat-heats-up/ |website=[[Los Angeles Daily News]] |access-date=December 22, 2025 |date=May 2, 2025}}</ref>
+*John Erickson (Democratic), [[West Hollywood]] city councilmember (2020–present)<ref name="Block 3/4/2025">{{cite web|url=https://wehoonline.com/2025/03/04/john-erickson-launches-bid-california-state-senate/|archive-url=https://web.archive.org/web/20250306051637/https://wehoonline.com/2025/03/04/john-erickson-launches-bid-california-state-senate/|url-status=dead|archive-date=2025-03-06|title=John Erickson launches bid for California State Senate|date=March 4, 2025|access-date=March 6, 2025|last=Block|first=Larry|website=WEHO Online}}</ref>
+*Ellen Evans (Democratic), president of the Doheny Sunset Plaza neighborhood council<ref>{{cite web |last1=Collins |first1=Rance |title=Ellen Evans eyes taking neighborhood experience to state senate |url=https://beverlypress.com/2026/04/ellen-evans-eyes-taking-neighborhood-experience-to-state-senate/ |website=Beverly Press and Park Labrea News |date=April 22, 2026}}</ref>
+*Brian Goldsmith (Democratic), business owner<ref>{{cite web |last1=Raziel |first1=Benjamin |title=Brian Goldsmith's Senate Bid Rooted in Fighting Antisemitism in California |url=https://jewishjournal.com/community/388712/brian-goldsmiths-senate-bid-rooted-in-fighting-antisemitism-in-california/ |website=[[The Jewish Journal of Greater Los Angeles]] |date=May 14, 2026}}</ref>
+*Kristina Irwin (Republican), [[Palisades Charter High School]] trustee and runner-up for this district in [[2022 California State Senate election#District 24|2022]]<ref>{{cite news |work=[[KHTS (AM)|KHTS]] |access-date=April 8, 2025 |author=Sparks, Jennifer |date=January 19, 2025 |url=https://www.hometownstation.com/podcasts/politics-and-the-pulpit-kristina-irwin-state-senate-candidate-february-19-2025-537770 |title=Politics and The Pulpit –Kristina Irwin, State Senate Candidate- February 19, 2025}}</ref>
+*G. Rick Marshall (Republican), clinical IT specialist<ref>{{cite web |last1=Collins |first1=Rance |title=Marshall argues for a rightward turn in 24th District |url=https://beverlypress.com/2026/05/marshall-argues-for-a-rightward-turn-in-24th-district/ |website=Beverly Press & Park Labrea News |access-date=May 20, 2026 |date=May 6, 2026}}</ref>
+*Mike Newhouse (Democratic), member of the [[Los Angeles]] Planning Commission and candidate for [[Los Angeles's 11th City Council district]] in [[2022 Los Angeles elections#District 11|2022]]<ref>{{cite web |title=Meet Mike Newhouse: The Westside Problem Solver Running for California's 24th Senate District |url=https://larchmontbuzz.com/larchmont-village-news/meet-mike-newhouse-the-westside-problem-solver-running-for-californias-24th-senate-district/ |website=Larchmont Buzz |date=May 22, 2026}}</ref>
+*Sion Roy (Democratic), [[Santa Monica College]] trustee and former president of the [[Los Angeles County Medical Association]]<ref name=smc>{{cite news |work=[[Santa Monica Daily Press]] |access-date=April 5, 2025 |url=https://smdp.com/government-politics-2/smc-boardmember-sion-roy-declares-early-entry-into-race-to-replace-ben-allen/ |date=March 20, 2025 |author=Hall, Matthew |title=SMC Boardmember Sion Roy declares early entry into race to replace Ben Allen}}</ref>
+*Zennon Ulyate-Crow (Democratic), housing advocate<ref name="OjedaLookout">{{cite web
+ |url=https://lookout.co/recent-ucsc-grad-hopes-to-be-one-of-youngest-elected-to-california-senate/story
+ |title=Recent UCSC grad hopes to be one of youngest elected to California Senate
+ |last=Ojeda
+ |first=Hillary
+ |date=March 6, 2026
+ |website=Lookout Santa Cruz
+ |access-date=March 6, 2026
+}}</ref>
+
+===Endorsements===
+{{Endorsements box
+| title = Eric Alegria (D)
+|width=70em
+| list =
+;Statewide officials
+* [[John Chiang (California politician)|John Chiang]], former [[California State Treasurer|treasurer of California]] (2015–2019)<ref name="citywatchla.com">https://www.citywatchla.com/election-2024/32235-endorsements-for-alegria-cash-for-newhouse-sd-24-race-heats-up-to-replace-ben-allen</ref>
+
+;State legislators
+* [[Mike Gatto]], former [[California State Assembly|state assemblymember]]<ref name="citywatchla.com"/>
+* [[Anthony Rendon]], [[California State Assembly|state assemblymember]]<ref name="citywatchla.com"/>
+
+;Labor unions
+* [[International Brotherhood of Electrical Workers]] Local 40<ref name="citywatchla.com"/>
+}}
+{{Endorsements box
+| title = Zennon Ulyate-Crow (D)
+|width=70em
+| list =
+;Local officials
+*[[Fred Keeley]], mayor of [[Santa Cruz, California|Santa Cruz]] (2022–present)<ref name="OjedaLookout"/>
+* [[Michael Tubbs]], former [[Mayor of Stockton, California|mayor of Stockton]] (2017–2021)<ref name="OjedaLookout"/>
+}}
+{{Endorsements box
+| title = John Erickson (D)
+|width=70em
+| list =
+;Executive branch officials
+*[[Hilda Solis]], [[chair of Los Angeles County]] (2015–2016, 2022–2023, 2025–present) and former [[United States Secretary of Labor|U.S. secretary of labor]] (2009–2013)<ref name="Boast"/>
+;Statewide officials
+*[[Fiona Ma]], [[California State Treasurer|treasurer of California]] (2019–present)<ref name="Boast">{{cite web |last1=Collins |first1=Rance |title=Erickson, Goldsmith boast endorsements in state senate race |url=https://beverlypress.com/2026/03/erickson-goldsmith-boast-endorsements-in-state-senate-race/ |website=Beverly Press & Park Labrea News |access-date=10 March 2026 |date=5 March 2026}}</ref> 
+
+;Municipal officials
+*[[Kathryn Barger]], [[Los Angeles County Supervisor|supervisor of Los Angeles County]] from the 5th district (2016–present)<ref name="Boast"/>
+*[[Janice Hahn]], [[Los Angeles County Supervisor|supervisor of Los Angeles County]] from the 4th district (2016–present)<ref name="Boast"/>
+*[[Lindsey Horvath]], [[Los Angeles County Supervisor|supervisor of Los Angeles County]] from the 3rd district (2022–present)<ref name="Boast"/>
+*[[Los Angeles County Assessor#List of assessors|Jeffrey Prang]], [[Los Angeles County Assessor|assessor of Los Angeles County]] (2014–present)<ref name="Boast"/>
+
+;Labor unions 
+*[[California Federation of Teachers]]<ref>{{cite web|url=https://www.politico.com/newsletters/california-playbook/2025/11/24/the-shapeshifting-governors-race-00666711|title=The shapeshifting governor's race|last1=Mason|last2=Gardiner|last3=Jones|first1=Melanie|first2=Dustin|first3=Blake|date=November 24, 2025|access-date=November 24, 2025|website=[[Politico]]}}</ref>
+*[[Los Angeles County Federation of Labor]]<ref>{{cite web|url=https://www.politico.com/newsletters/california-playbook/2026/01/28/the-case-for-and-against-a-matt-mahan-run-00751638|title=The case for (and against) a Matt Mahan run|last1=Gardiner|last2=Jones|first1=Dustin|first2=Blake|date=January 28, 2026|access-date=January 28, 2026|website=[[Politico]]}}</ref>
+*[[International Association of Fire Fighters|Los Angeles County Firefighters]]<ref>{{cite web|url=https://www.politico.com/newsletters/california-playbook/2026/02/20/lockout-fears-for-dems-and-olympics-anxiety-in-la-00790494|title=Lockout fears for Dems and Olympics anxiety in LA|last1=Gardiner|last2=Jones|first1=Dustin|first2=Blake|date=February 20, 2026|access-date=February 20, 2026|website=[[Politico]]}}</ref>
+*[[UNITE HERE]] Local 11<ref name="Boast"/>
+
+;Organizations
+*[[Abundant Housing LA]]<ref name="Boast"/>
+*[[Equality California]]<ref name="Boast"/>
+
+;Political parties
+*California [[Working Families Party]]<ref name=cawfp/>
+}}
+{{Endorsements box
+| title = Ellen Evans (D)
+|width=70em
+| list =
+;State legislators
+*[[Rick Zbur]], [[California State Assembly|state assemblymember]] from the [[California's 51st State Assembly district|51st district]] (2022–present) ''(co-endorsement with Goldsmith, Newhouse, and Roy)''<ref name="11/19 Playbook">{{cite web|url=https://www.politico.com/newsletters/california-playbook/2025/11/19/maybe-this-time-tom-steyer-will-break-through-00658618|title=Maybe this time… Tom Steyer will break through|last1=Jones|last2=Gardiner|last3=White|first1=Blake|first2=Dustin|first3=Jeremy|date=November 19, 2025|access-date=November 19, 2025|website=[[Politico]]}}</ref>
+}}
+{{Endorsements box
+| title = Brian Goldsmith (D)
+|width=70em
+| list =
+;Executive branch officials
+*[[Pete Buttigieg]], former [[United States Secretary of Transportation|U.S. secretary of transportation]] (2021–2025)<ref name="CA Playbook 11/3/25">{{cite web|url=https://www.politico.com/newsletters/california-playbook/2025/11/03/gavin-newsoms-mountain-top-moment-00633158|title=Gavin Newsom's mountain top moment|last1=Jones|first1=Blake|last2=Gardiner|first2=Dustin|date=November 3, 2025|access-date=November 3, 2025|website=[[Politico]]}}</ref>
+*[[Hillary Clinton]], former [[United States Secretary of State|secretary of state]] (2009–2013)<ref>{{cite web|url=https://www.politico.com/newsletters/california-playbook/2026/02/19/newsoms-multi-tasking-book-tour-00787827|title=Newsom's multi-tasking book tour|last1=Jones|last2=Gardiner|last3=Mason|first1=Blake|first2=Dustin|first3=Melanie|date=February 19, 2026|access-date=February 19, 2026|website=[[Politico]]}}</ref>
+
+;U.S. senators
+*[[Barbara Boxer]], former [[United States Senate|U.S. senator]] from [[California]] (1993–2017)<ref name="Westside Current">{{cite web |url=https://www.westsidecurrent.com/state_elections/senate-hopeful-brian-goldsmith-pitches-a-fresh-perspective-for-district-24/article_a2c2c44a-6d3d-4fc4-ab19-ed944bafd195.html |title=Senate Hopeful Brian Goldsmith Pitches a Fresh Perspective for District 24 |work=Westside Current |date=April 1, 2026}}</ref>
+
+;U.S. representatives
+*[[Nancy Pelosi]], [[California's 11th congressional district|CA-11]] (2023–present)<ref name="CA Playbook 11/3/25"/>
+
+;State legislators
+*[[Jesse Gabriel]], [[California State Assembly|state assemblymember]] from the [[California's 51st State Assembly district|46th district]] (2018–present)<ref name="Westside Current"/>
+*[[Jacqui Irwin]], [[California State Assembly|state assemblymember]] from the [[California's 42nd State Assembly district|42nd district]] (2014–present)<ref>{{cite web |url=https://beverlyhillscourier.com/2026/06/19/assemblywoman-irwin-endorses-goldsmith-for-state-senate/](https://beverlyhillscourier.com/2026/06/19/assemblywoman-irwin-endorses-goldsmith-for-state-senate/) |title=Assemblywoman Irwin Endorses Goldsmith for State Senate |work=Beverly Hills Courier |date=June 19, 2026}}</ref>
+*[[Henry Stern (California politician)|Henry Stern]], [[California State Senate|state senator]] from the [[California's 27th State Senate district|27th district]] (2016–present)<ref>{{cite web |url=https://www.theacorn.com/articles/open-senate-seat-draws-crowded-field/|title=Open Senate seat draws crowded field |work=The Acorn |date=April 10, 2026}}</ref>
+*[[Rick Zbur]], [[California State Assembly|state assemblymember]] from the [[California's 51st State Assembly district|51st district]] (2022–present) ''(co-endorsement with Evans, Newhouse, and Roy)''<ref name="11/19 Playbook"/>
+
+;Municipal officials
+*[[Lili Bosse]], former [[mayor of Beverly Hills]] (2014–2015, 2017–2018, 2022–2023)<ref name="WEHO TIMES">{{cite web |url=https://wehotimes.com/west-hollywood-council-member-lauren-meister-endorses-brian-goldsmith-for-state-senate-district-24/ |title=West Hollywood Council Member Lauren Meister Endorses Brian Goldsmith for State Senate District 24 |work=WEHO TIMES |date=April 8, 2026}}</ref>
+*[[Nathan Hochman]], [[Los Angeles County District Attorney|Los Angeles County district attorney]] (2024–present)<ref>{{cite web |url=https://beverlyhillscourier.com/2026/04/23/the-courier-interview-candidate-and-local-resident-brian-goldsmith-on-his-state-senate-race/ |title=The Courier Interview: Candidate and Local Resident Brian Goldsmith on His State Senate Race |work=Beverly Hills Courier |date=April 23, 2026}}</ref>
+*[[Antonio Villaraigosa]], former [[mayor of Los Angeles]] (2005–2013)<ref name="CA Playbook 6/30/25">{{cite web|url=https://www.politico.com/newsletters/california-playbook/2025/06/30/newsom-just-cant-quit-fox-news-00432232|title=Newsom just can't quit Fox News|last1=Jones|first1=Blake|last2=Gardiner|first2=Dustin|date=June 30, 2025|access-date=June 30, 2025|website=[[Politico]]}}</ref>
+
+;Individuals
+*Eric Alegria, former member of the [[Palos Verdes Peninsula Unified School District]] Board of Education and former candidate for this seat<ref name="FormerBack"//>
+*[[Rick Caruso]], CEO of [[Caruso (company)|Caruso]]<ref name="CA Playbook 6/30/25"/>
+*[[Katie Couric]], journalist<ref>{{Cite web |url=https://www.politico.com/newsletters/california-playbook/2025/12/17/meet-the-crypto-billionaire-hedging-his-bets-for-governor-00694484 |title=Meet the crypto billionaire hedging his bets for governor |work=[[Politico]] |language=en-US |date=December 17, 2025 |access-date=December 19, 2025 |last1=Gardiner |first1=Dustin |last2=Jones |first2=Blake}}</ref>
+*Ellen Evans, president of the Doheny Sunset Plaza Neighborhood Association and former candidate for this seat<ref name="FormerBack"/>
+*Mike Newhouse, former vice president of the [[Government of Los Angeles#Personnel Department|Los Angeles City Planning Commission]] and former candidate for this seat<ref name="FormerBack">{{cite web |url=https://www.westsidecurrent.com/elections/brian-goldsmith-secures-backing-from-three-former-senate-district-24-rivals/article_d3ac5831-967b-461d-a8cb-8c2ac4ad6911.html |title=Brian Goldsmith Secures Backing from Three Former Senate District 24 Rivals |work=Westside Current |date=July 15, 2026}}</ref>
+
+;Labor unions
+*[[International Association of Fire Fighters|CAL FIRE]] Local 2881<ref>{{cite web|url=https://www.politico.com/newsletters/california-playbook/2026/02/09/la-gets-its-own-zohran-kinda-00771024|title=LA gets its own Zohran — kinda|last1=Gardiner|last2=Jones|last3=Mason|first1=Dustin|first2=Blake|first3=Melanie|date=February 9, 2026|access-date=February 10, 2026|website=[[Politico]]}}</ref>
+*[[International Alliance of Theatrical Stage Employees]]<ref name="WEHO TIMES"/>
+*[[Los Angeles Police Protective League]]<ref name="WEHO TIMES"/>
+
+;Organizations
+*[[California Environmental Voters]]<ref>{{cite web |url=[https://www.westsidecurrent.com/elections/goldsmith-expands-support-after-leading-democratic-caucus-vote/article_092cd9e8-8dcd-4325-bc24-681017ca8f6e.html](https://www.westsidecurrent.com/elections/goldsmith-expands-support-after-leading-democratic-caucus-vote/article_092cd9e8-8dcd-4325-bc24-681017ca8f6e.html) |title=Goldsmith Expands Support After Leading Democratic Caucus Vote |work=Westside Current |date=August 7, 2026}}</ref>
+*[[California Legislative Jewish Caucus]]<ref name="Westside Current"/>
+}}
+{{Endorsements box
+| title = Mike Newhouse (D)
+|width=70em
+| list =
+;State legislators
+*[[Rick Zbur]], [[California State Assembly|state assemblymember]] from the [[California's 51st State Assembly district|51st district]] (2022–present) ''(co-endorsement with Evans, Goldsmith, and Roy)''<ref name="11/19 Playbook"/>
+;Labor unions
+*California [[National Fraternal Order of Police|Fraternal Order of Police]]<ref name="CITYWATCH">{{cite web |last1=Antonicello |first1=Nick |title=Senate Race Tight; Clinton Weighs In, Endorsements Roll Out |url=https://www.citywatchla.com/neighborhood-politics/32311-senate-race-tight-clinton-weighs-in-endorsements-roll-out |website=CityWatch LA |access-date=24 February 2026 |language=en-us |date=23 February 2026}}</ref>
+}}
+{{Endorsements box
+| title = Sion Roy (D)
+|width=70em
+| list =
+;State legislators
+*[[Richard Bloom]], former state assemblymember<ref name=smc/>
+*[[Rick Zbur]], [[California State Assembly|state assemblymember]] from the [[California's 51st State Assembly district|51st district]] (2022–present) ''(co-endorsement with Evans, Goldsmith, and Newhouse)''<ref name="11/19 Playbook"/>
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 24th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = John M. Erickson
+| votes = 62,397
+| percentage = 20.50
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = Brian Goldsmith
+| votes = 55,627
+| percentage = 18.28
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = G. Rick Marshall
+| votes = 53,350
+| percentage = 17.53
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Kristina Irwin
+| votes = 42,939
+| percentage = 14.11
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Sion Roy
+| votes = 41,956
+| percentage = 13.78
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Mike Newhouse
+| votes = 13,824
+| percentage = 4.54
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Eric Alegria
+| votes = 12,412
+| percentage = 4.08
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Amaris Samara Dordar
+| votes = 9,351
+| percentage = 3.07
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Ellen Evans
+| votes = 9,024
+| percentage = 2.96
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Zennon Ulyate-Crow 
+| votes = 3,498
+| percentage = 1.15
+}}
+{{Election box total no change
+| votes = 304,378
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = John M. Erickson
+| votes = 
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Brian Goldsmith
+| votes = 
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box hold with party link no change
+| winner = California Democratic Party
+}}
+{{Election box end}}
+
+==District 26==
+{{Infobox election
+| election_name = District 26
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 26
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 26
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = 3x4.svg
+| nominee1 = Sara Hernandez 
+| party1 = Democratic Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Sarah Rascón
+| party2 = Democratic Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Maria Elena Durazo]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|California's 26th State Senate district}}
+The 26th district is located in the central and eastern [[Los Angeles]] neighborhoods of [[Los Feliz]], [[East Hollywood]], [[Silver Lake, Los Angeles|Silver Lake]], [[Echo Park]], [[Cypress Park]], [[Koreatown, Los Angeles|Koreatown]], [[Wilshire Center]], [[Westlake, Los Angeles|Westlake]], [[Glassell Park]], [[Eagle Rock, Los Angeles|Eagle Rock]], [[Garvanza]], [[Lincoln Heights, Los Angeles|Lincoln Heights]], [[Hermon, Los Angeles|Hermon]], [[Little Tokyo]], [[Chinatown, Los Angeles|Chinatown]], [[Boyle Heights]], and [[El Sereno, Los Angeles|El Sereno]], along with the adjascent communities of [[City Terrace]], [[East Los Angeles]] and [[Vernon, California|Vernon]]. The incumbent is second-term Democrat [[Maria Elena Durazo]] of [[Los Angeles]], who is eligible to run for re-election but is instead running for the [[Los Angeles County Board of Supervisors]].
+
+===Candidates===
+====Declared====
+*Claudia Agraz (Republican)<ref name="lacand1">{{cite web |last1=Tat |first1=Linh |title=These are the California State Senate seats LA County voters are watching |url=https://www.dailynews.com/2026/03/18/these-are-the-california-state-senate-seats-la-county-voters-are-watching/ |website=[[Los Angeles Daily News]] |access-date=March 21, 2026 |date=March 18, 2026}}</ref>
+*Paul Bowers (Democratic), retired teacher<ref name="lacand1"/>
+*Juan Camacho (Democratic), [[Equality California]] Institute board president<ref name="CA Playbook 7/7/25">{{cite web|url=https://www.politico.com/newsletters/california-playbook/2025/07/07/how-trolling-trump-is-helping-gavin-newsom-00441062|title=How trolling Trump is helping Gavin Newsom|last1=Gardiner|first1=Dustin|last2=Piper|first2=Jessica|last3=Jones|first3=Blake|date=July 7, 2025|access-date=July 7, 2025|website=[[Politico]]}}</ref>
+*[[Wendy Carrillo]] (Democratic), former [[California State Assembly|state assemblymember]] from the [[California's 52nd State Assembly district|52nd district]] (2017–2024) and candidate for [[Los Angeles's 14th City Council district]] in [[2024 Los Angeles elections#District 14|2024]]<ref>{{cite web|url=https://www.dailynews.com/2025/03/13/former-assemblymember-wendy-carrillo-announces-run-for-state-senate/|title= Former Assemblymember Wendy Carrillo announces run for state Senate |date=March 13, 2025|website=[[Los Angeles Daily News]]|author=Tat, Linh}}</ref>
+*Sara Hernandez (Democratic), [[Los Angeles Community College District|Los Angeles Community College School Board]] trustee<ref name="Durazo LA Supervisor"/>
+* Sang "Sam Shin" Masog (Republican), pastor<ref name="lacand1"/>
+*[[Maebe A. Girl|Maebe Pudlo]] (Democratic), [[Silver Lake, Los Angeles|Silver Lake]] [[Neighborhood councils of Los Angeles|neighborhood councilmember]] and candidate for {{ushr|CA|30}} in [[2020 United States House of Representatives elections in California#District 30|2020]], [[2022 United States House of Representatives elections in California#District 30|2022]], and [[2024 California's 30th congressional district election|2024]]<ref name="Lang">{{Cite web|last=Lang |first=Nico |title=Meet the Silver Lake drag queen looking to make history in the Senate race |work=Los Angeles Public Press |date=June 16, 2025 |url=https://lapublicpress.org/2025/06/silver-lake-drag-queen-senate-race/ |access-date=June 18, 2025 }}</ref>
+*Sarah Rascón (Democratic), former director of county and regional affairs for [[Los Angeles Mayor]] [[Karen Bass]]<ref>{{cite web|url=https://www.dailynews.com/2025/06/05/environmental-advocate-sarah-rascon-seeks-state-senate-seat-representing-parts-of-northeast-la/|title=Environmental advocate Sarah Rascón seeks state Senate seat representing parts of Northeast LA|first=Linh|last=Tat|date=June 5, 2025|access-date=July 9, 2025|website=[[Los Angeles Daily News]]}}</ref>
+
+====Declined====
+*[[Maria Elena Durazo]] (Democratic), incumbent state senator ''([[2026 Los Angeles County elections#District 1|running for the Los Angeles County Board of Supervisors]])''<ref name="Durazo LA Supervisor">{{cite web|url=https://www.dailynews.com/2025/03/10/state-sen-maria-elena-durazo-will-run-for-la-county-board-of-supervisors-in-2026/|title=State Sen. María Elena Durazo will run for LA County Board of Supervisors in 2026|date=March 10, 2025|access-date=March 11, 2025|last=Tat|first=Linh|website=[[Los Angeles Daily News]]}}</ref>
+
+===Endorsements===
+{{Endorsements box
+|title= Juan Camacho (D)
+|width=70em
+|list=
+;Statewide officials
+*[[Ricardo Lara]], [[California Insurance Commissioner|insurance commissioner of California]] (2019–present)<ref name="Bajko 7/14/25"/>
+;State legislators
+*[[Mark Gonzalez (politician)|Mark Gonzalez]], [[California State Assembly|state assemblymember]] from the [[California's 54th State Assembly district|54th district]] (2024–present)<ref name="CA Playbook 7/7/25"/>
+*[[Rick Zbur]], [[California State Assembly|state assemblymember]] from the [[California's 51st State Assembly district|51st district]] (2022–present)<ref name="CA Playbook 7/7/25"/>
+;Organizations
+*[[Equality California]]<ref name="Bajko 7/14/25">{{cite web|url=https://www.ebar.com/story/155786/News/Political%20Notes%3A%20CA%20LGBTQ%20rights%20group%20wades%20into%201st%202026%20legislative%20race|title=Political Notes: CA LGBTQ rights group wades into 1st 2026 legislative race|last=Bajko|first=Matthew|date=July 14, 2025|access-date=July 14, 2025|website=[[Bay Area Reporter]]}}</ref>
+}}
+{{Endorsements box
+|title= Wendy Carrillo (D)
+|width=70em
+|list=
+;Organizations
+*[[Center for Biological Diversity]] Action Fund<ref name=cbd/>
+}}
+{{Endorsements box
+|title= Sara Hernandez (D)
+|width=70em
+|list=
+;Individuals
+*[[Dolores Huerta]], labor leader<ref name=citywatch-sara>{{cite web|url=https://www.citywatchla.com/la-election-2022/32637-who-can-best-serve-la-in-the-state-senate-examining-sara-hernandez|title=Who Can Best Serve LA in the State Senate? Examining Sara Hernandez |date=April 30, 2026|access-date=May 18, 2026|website=City Watch|last=Johnson|first=Hans}}</ref>
+
+;Labor unions
+*[[California Federation of Teachers]]<ref name=citywatch-sara/>
+*[[California Teachers Association]]<ref name=citywatch-sara/>
+
+;Organizations
+*[[Center for New Liberalism]]<ref>{{cite web|url=https://cnliberalism.org/posts/la-new-liberals-endorse-sara-hernandez-for-california-senate-district-26|title=Center for New Liberalism & LA New Liberals Endorse Sara Hernandez for California Senate District 26|date=April 17, 2026|access-date=May 18, 2026|website=[[Center for New Liberalism]]}}</ref>
+*[[Sierra Club]]<ref name=citywatch-sara/>
+
+;Newspapers
+*''[[La Opinión]]''<ref>{{cite web|title=Editorial: por Sara Hernández al Senado estatal|url=https://laopinion.com/2026/05/20/editorial-por-sara-hernandez-al-senado-estatal/|website=[[La Opinión]]|date=May 20, 2026|access-date=May 30, 2026|language=es}}</ref>
+}}
+{{endorsements box
+|title=Declined to endorse
+|width=70em
+|list=
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 26th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = Sara Hernandez
+| votes = 54,799
+| percentage = 31.17
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = Sarah Rascón
+| votes = 34,158
+| percentage = 19.43
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Wendy Carrillo]]
+| votes = 24,111
+| percentage = 13.72
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Maebe A. Girl|Maebe Pudlo]]
+| votes = 22,886
+| percentage = 13.02
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Claudia Agraz
+| votes = 13,736
+| percentage = 7.81
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Juan Camacho
+| votes = 13,392
+| percentage = 7.62
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Sang "Sam Shin" Masog
+| votes = 10,199
+| percentage = 5.80
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Paul A. Bowers
+| votes = 2,500
+| percentage = 1.42
+}}
+{{Election box total no change
+| votes = 175,781
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Sara Hernandez
+| votes = 
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Sarah Rascón
+| votes = 
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box hold with party link no change
+| winner = California Democratic Party
+}}
+{{Election box end}}
+
+==District 28==
+{{Infobox election
+| election_name = District 28
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 28
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 28
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Member of the California Senate Lola Smallwood-Cuevas (cropped).jpg
+| nominee1 = [[Lola Smallwood-Cuevas]]
+| party1 = Democratic Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Joe Lisuzzo
+| party2 = Republican Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Lola Smallwood-Cuevas]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|California's 28th State Senate district}}
+The 28th district contains [[Downtown Los Angeles]] and most of [[South Central Los Angeles]], including [[Park La Brea]], [[Pico Union]], [[Mid-City, Los Angeles|Mid City]], [[West Adams, Los Angeles|West Adams]], [[Baldwin Hills, Los Angeles|Baldwin Hills]], [[Hyde Park, Los Angeles|Hyde Park]], [[Nevin, Los Angeles|Nevin]], [[Leimert Park]], [[Jefferson Park, Los Angeles|Jefferson Park]], [[Crenshaw, Los Angeles|Crenshaw]], [[Vermont Square]], [[Adams-Normandie, Los Angeles|Adams-Normandie]], [[Florence, Los Angeles|Florence]], [[Exposition Park, Los Angeles|Exposition Park]], [[University Park, Los Angeles|University Park]], and [[Skid Row, Los Angeles|Skid Row]], as well as suburbs of [[Culver City]], [[Ladera Heights]], and a small part of the [[Westside (Los Angeles County)|Westside Los Angeles]] neighborhoods, including [[Palms, Los Angeles|Palms]], [[Mar Vista]] and [[Playa Vista]]. The incumbent is first-term Democrat [[Lola Smallwood-Cuevas]] of [[Los Angeles]], who is eligible to run for re-election.
+
+===Candidates===
+====Declared====
+*Daphne Bradford (no party preference), educator<ref name="cand1"/>
+*Joe Lisuzzo (Republican), restaurant owner<ref name="cand1"/>
+*[[Lola Smallwood-Cuevas]] (Democratic), incumbent state senator
+
+===Endorsement===
+{{endorsements box
+|title=Lola Smallwood-Cuevas (D)
+|width=70em
+|list=
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+*California [[Working Families Party]]<ref name=cawfp/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 28th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Lola Smallwood-Cuevas]] (incumbent)
+| votes = 151,178
+| percentage = 77.51
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Joe Lisuzzo
+| votes = 31,606
+| percentage = 16.20
+}}
+{{Election box candidate with party link no change
+| party = No party preference
+| candidate = Daphne D. Bradford
+| votes = 12,265
+| percentage = 6.29
+}}
+{{Election box total no change
+| votes = 195,049
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Lola Smallwood-Cuevas]] (incumbent)
+| votes = 
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Joe Lisuzzo
+| votes = 
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 30==
+{{Infobox election
+| election_name = District 30
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 30
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 30
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Bob Archuleta (cropped).jpg
+| nominee1 = [[Bob Archuleta]]
+| party1 = Democratic Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Araceli Martinez
+| party2 = Republican Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Bob Archuleta]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|California's 30th State Senate district}}
+The 30th district contains the [[Gateway Cities]] region of southeastern [[Los Angeles County]], including [[Downey, California|Downey]], [[Norwalk, California|Norwalk]], [[Bellflower, California|Bellflower]], [[La Mirada]], [[Santa Fe Springs]], [[Los Nietos, California|Los Nietos]], [[Montebello, California|Montebello]], [[Pico Rivera]], [[Whittier, California|Whittier]], [[Hacienda Heights]], [[La Puente]], [[Valinda]], [[Avocado Heights, California|Avocado Heights]], [[Industry, California|Industry]], [[Rowland Heights]], [[Walnut, California|Walnut]], and [[Diamond Bar]], along with [[Brea, California|Brea]] in northeastern [[Orange County, California|Orange County]]. The incumbent is second-term Democrat [[Bob Archuleta]] of [[Pico Rivera, California|Pico Rivera]], who is eligible to run for re-election.
+
+===Candidates===
+====Declared====
+*[[Bob Archuleta]] (Democratic), incumbent state senator
+*Araceli Martinez (Republican), small business owner<ref name="cand1">{{cite web |title=2026 Primary Election Notice to Candidates - State Senate |url=https://elections.cdn.sos.ca.gov/statewide-elections/2026-primary/state-senate.pdf |website=[[California Secretary of State]] |date=March 21, 2026}}</ref>
+
+===Endorsements===
+{{endorsements box
+|title=Bob Archuleta (D)
+|width=70em
+|list=
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 30th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Bob J. Archuleta]] (incumbent)
+| votes = 124,926
+| percentage = 65.11
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Araceli Martinez
+| votes = 66,945
+| percentage = 34.89
+}}
+{{Election box total no change
+| votes = 191,871
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Bob Archuleta]] (incumbent)
+| votes = 
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Araceli Martinez
+| votes = 
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 32==
+{{Infobox election
+| election_name = District 32
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 32
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 32
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Kelly Seyarto, 2022 (cropped).jpg
+| nominee1 = [[Kelly Seyarto]]
+| party1 = Republican Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Tiffanie Tate
+| party2 = Democratic Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Kelly Seyarto]]
+| before_party = California Republican Party
+| after_election = 
+| after_party = 
+}}
+{{see also|California's 32nd State Senate district}}
+The 32nd district consists of the southwestern corner of the [[Inland Empire]], including the [[Riverside County]] communities of [[Temecula]], [[Murrieta, California|Murrieta]], [[Wildomar, California|Wildomar]], [[Lake Elsinore, California|Lake Elsinore]], [[Canyon Lake, California|Canyon Lake]], [[Lakeland Village, California|Lakeland Village]], [[Alberhill]], [[Menifee, California|Menifee]], [[Sage, California|Sage]], and [[Idyllwild]], along with [[Yorba Linda, California|Yorba Linda]] in eastern [[Orange County, California|Orange County]], [[Chino Hills, California|Chino Hills]] in southwestern [[San Bernardino County]] and the rural, northeastern corner of [[San Diego County, California|San Diego County]]. The incumbent is first-term Republican [[Kelly Seyarto]] of [[Murrieta, California|Murrieta]], who is eligible to run for re-election.
+
+===Candidates===
+====Declared====
+*[[Kelly Seyarto]] (Republican), incumbent state senator
+*Tiffanie Tate (Democratic), [[obstetrician-gynecologist]]<ref name="occand1">{{cite web |last1=Schallhorn |first1=Kaitlyn |title=Here’s who filed to run for state legislative races in Orange County in 2026 |url=https://www.ocregister.com/2026/03/16/heres-who-filed-to-run-for-state-legislative-races-in-orange-county-in-2026/ |website=[[The Orange County Register]] |access-date=March 21, 2026 |date=March 16, 2026}}</ref>
+
+===Endorsements===
+{{endorsements box
+|title=Tiffanie Tate (D)
+|width=70em
+|list=
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 32nd State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = [[Kelly Seyarto]] (incumbent)
+| votes = 147,211
+| percentage = 58.17
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = Tiffanie Tate
+| votes = 105,870
+| percentage = 41.83
+}}
+{{Election box total no change
+| votes = 253,081
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = [[Kelly Seyarto]] (incumbent)
+| votes = 
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Tiffanie Tate
+| votes = 
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 34==
+{{Infobox election
+| election_name = District 34
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 34
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 34
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Avelino Valencia, 2022 (cropped).jpg
+| nominee1 = [[Avelino Valencia]]
+| party1 = Democratic Party (US)
+| popular_vote1 = 
+| percentage1 =
+| image2 = Rhonda Shader Portrait (cropped).jpg
+| nominee2 = Rhonda Shader
+| party2 = Republican Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Tom Umberg]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{see also|California's 34th State Senate district}}
+The 34th district is based in northern [[Orange County, California|Orange County]], including most of [[Santa Ana, California|Santa Ana]], [[Anaheim, California|Anaheim]], [[Placentia, California|Placentia]], [[Fullerton, California|Fullerton]], [[Buena Park]], [[La Habra]], and the west side of [[Orange, California|Orange]], along with the unincorporated community of [[South Whittier, California|South Whittier]] in Los Angeles County. The incumbent is second-term Democrat [[Tom Umberg]] of [[Santa Ana, California|Santa Ana]], who is term-limited and running for the [[California State Board of Equalization]].
+
+===Candidates===
+====Declared====
+*Rhonda Shader (Republican), former mayor of [[Placentia, California|Placentia]] and runner-up for this district in [[2022 California State Senate election#District 34|2022]]<ref>{{cite news |work=[[The Orange County Register]] |access-date=April 6, 2025 |date=February 8, 2025 |url=https://www.ocregister.com/2025/02/08/former-placentia-mayor-rhonda-shader-running-for-californias-34th-senate-district/ |author=Kang, Hanna |title=Former Placentia Mayor Rhonda Shader running for California's 34th Senate District}}</ref>
+*[[Avelino Valencia]] (Democratic), [[California State Assembly|state assemblymember]] from the [[California's 68th State Assembly district|68th district]] (2022–present)<ref>{{cite web|url=https://www.ocregister.com/2024/12/12/avelino-valencia-launches-2026-bid-for-state-senate-seat/|title=Assemblyman Avelino Valencia launches 2026 bid for state Senate seat|last=Schallhorn|first=Kaitlyn|date=December 12, 2024|access-date=December 18, 2024|website=[[Orange County Register]]}}</ref>
+
+====Declined====
+*[[Josh Newman (politician)|Josh Newman]] (Democratic), former [[California State Senate|state senator]] from the [[California's 29th senatorial district|29th district]] (2016–2018, 2020–2024) ''([[2026 California Superintendent of Public Instruction election|running for superintendent of public instruction]])''<ref>{{cite web|url=https://www.dailynews.com/2025/04/11/former-sen-josh-newman-is-now-running-for-californias-schools-chief/|title=Former Sen. Josh Newman is now running for California's schools chief|last=Schallhorn|first=Kaitlyn|date=April 11, 2025|access-date=April 13, 2025|website=[[Los Angeles Daily News]]|quote=Newman, earlier this year, had said he planned to run for the 34th State Senate District in 2026}}</ref>
+
+===Endorsements===
+{{Endorsements box
+|title= Avelino Valencia (D)
+|width=70em
+|list=
+;U.S. senators
+*[[Adam Schiff]], [[U.S. senator]] from California (2025–present)<ref>{{cite web|url=https://www.politico.com/newsletters/californiaplaybook|last1=Jones|first1=Blake|last2=Gardiner|first2=Dustin|title=Newsom buddies up to Trump|date=February 6, 2025|access-date=February 6, 2025|website=[[Politico]]}}</ref>
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 34th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Avelino Valencia]]
+| votes = 92,826
+| percentage = 65.19
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Rhonda Shader
+| votes = 49,569
+| percentage = 34.81
+}}
+{{Election box total no change
+| votes = 142,395
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Avelino Valencia]]
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Rhonda Shader
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 36==
+{{Infobox election
+| election_name = District 36
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = List of special elections to the California State Senate#2025 36th district special election
+| previous_year = 2025 (special)
+| next_election = 2030 California State Senate election#District 36
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Senator Tony Strickland - California State Senate Official Headshot (cropped).jpg
+| nominee1 = [[Tony Strickland]]
+| party1 = Republican Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Chris Duncan (cropped).jpg
+| nominee2 = Chris Duncan
+| party2 = Democratic Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = {{switcher|[[File:CA-SD-36-primary.png|x150px]]|Primary county results|default=2}}
+| map_size =
+| map_caption = '''Strickland:''' {{legend0|#e27f7f|50–60%}}<br/>'''Duncan:''' {{legend0|#6674de|60–70%}}
+| title = Senator
+| before_election = [[Tony Strickland]]
+| before_party = California Republican Party
+| after_election = 
+| after_party = 
+}}
+{{see also|California's 36th State Senate district}}
+The 36th district encompasses most of coastal [[Orange County, California|Orange County]], including [[Seal Beach]], [[Huntington Beach]], [[Newport Beach]], [[Emerald Bay, Orange County, California|Emerald Bay]], [[Laguna Beach]], and [[Dana Point]], and the [[Little Saigon, Orange County|Little Saigon]] area of northwestern Orange County, including [[Garden Grove, California|Garden Grove]], [[Westminster, California|Westminster]], [[Fountain Valley, California|Fountain Valley]], [[Midway City]], [[Stanton, California|Stanton]], [[Cypress, California|Cypress]], [[Rossmoor, California|Rossmoor]], and [[Los Alamitos, California|Los Alimitos]], along with [[Artesia, California|Artesia]], [[Cerritos, California|Cerritos]], and [[Hawaiian Gardens]] in southeastern [[Los Angeles County, California|Los Angeles County]]. The incumbent is Republican [[Tony Strickland]], who was elected in a [[List of special elections to the California State Senate#2025 36th district special election|special election]] in 2025.
+
+===Candidates===
+====Declared====
+*Chris Duncan (Democratic), former mayor of [[San Clemente, California|San Clemente]] and runner-up for [[California's 74th State Assembly district]] in [[2022 California State Assembly election#District 74|2022]] and [[2024 California State Assembly election#District 74|2024]]<ref>{{Cite web |last=Jones |first=Blake |last2=Gardiner |first2=Dustin |date=2025-12-18 |title=Kamala Harris makes a Kimmel cameo |url=https://www.politico.com/newsletters/california-playbook/2025/12/18/kamala-harris-makes-a-kimmel-cameo-00697181 |access-date=2025-12-18 |website=[[Politico]] |language=en}}</ref>
+*[[Tony Strickland]] (Republican), incumbent state senator
+
+====Withdrawn====
+*Rick Foster (Democratic), member of the [[Orange County, California|Orange County]] Development Processing Review Committee<ref>{{cite web |last1=Schallhorn |first1=Kaitlyn |title=Democrat Rick Foster launches bid for coastal state Senate seat |url=https://www.ocregister.com/2025/08/25/democrat-rick-foster-launches-bid-for-coastal-state-senate-seat/ |website=[[The Orange County Register]] |access-date=October 13, 2025 |date=August 25, 2025}}</ref><ref>{{cite web |last1=Foster |first1=Rick |title=After careful consideration and conversations with friends, supporters and Democratic leaders, I am suspending my campaign for State Senate District 36. |url=https://www.facebook.com/RickFosterforStateSenate2026/posts/pfbid02uJ4ebrf89XzTmWRQ2Mgvm7YzcyL7T81P9VwCzo5F5mn8uys1y7PXmDE5nASCmBTBl |website=[[Facebook]] |access-date=March 21, 2026 |date=January 25, 2026}}</ref>
+
+===Endorsement===
+{{endorsements box
+|title=Chris Duncan (D)
+|width=70em
+|list=
+;Organizations
+*[[Center for Biological Diversity]] Action Fund<ref name=cbd/>
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 36th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = [[Tony Strickland]] (incumbent)
+| votes = 145,638
+| percentage = 53.43
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = Chris Duncan
+| votes = 126,952
+| percentage = 46.57
+}}
+{{Election box total no change
+| votes = 272,590
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = [[Tony Strickland]] (incumbent)
+| votes = 
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = Chris Duncan
+| votes = 
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 38==
+{{Infobox election
+| election_name = District 38
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 38
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 38
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = 2025 portrait Catherine Blakespear (cropped).jpg
+| nominee1 = [[Catherine Blakespear]]
+| party1 = Democratic Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Laura Bassett
+| party2 = Republican Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Catherine Blakespear]]
+| before_party = California Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|California's 38th State Senate district}}
+The 38th district encompasses the coastal [[North County (San Diego area)|North County]] [[San Diego County, California|San Diego County]] communities of [[La Jolla]], [[Del Mar, California|Del Mar]], [[Solana Beach]], [[Cardiff, California|Cardiff]], [[Rancho Santa Fe]], [[Encinitas]], [[Carlsbad, California|Carlsbad]], [[Vista, California|Vista]], [[Oceanside, California|Oceanside]], [[San Luis Rey]], and [[Camp Pendleton Marine Corps Base]], along with the southern edge of [[Orange County, California|Orange County]], including [[San Clemente, California|San Clemente]], [[San Juan Capistrano]], [[Ladera Ranch]], [[Las Flores, California|Las Flores]], and [[Rancho Santa Margarita, California|Rancho Santa Margarita]]. The incumbent is one-term Democrat [[Catherine Blakespear]] of [[Encinitas, California|Encinitas]], who is eligible to run for re-election.
+
+===Candidates===
+==== Declared ====
+* Laura Bassett (Republican), professional [[fiduciary]]<ref>{{Cite web |date=2025-12-03 |title=Republican Laura Bassett, interested in coastal issues, launches bid for state Senate seat |url=https://www.ocregister.com/2025/12/03/republican-laura-bassett-interested-in-coastal-issues-launches-bid-for-state-senate-seat/ |access-date=2025-12-16 |website=Orange County Register |language=en-US}}</ref>
+*[[Catherine Blakespear]] (Democratic), incumbent state senator
+
+====Withdrawn====
+*Armen Kurdian (Republican), U.S. Navy veteran, candidate for [[Vista, California|Vista]] city council in 2022 ''([[2026 United States House of Representatives elections in California#District 49|running for U.S. House]])''<ref>{{cite web |title=Wow was that fun! Thank you everyone for showing up last night…with loyal supporters as you we can truly be heroes. This race is about all of you! |url=https://www.facebook.com/watch/?v=1805123570152975&ref=sharing |website=[[Facebook]] |date=January 5, 2026}}</ref>
+
+===Endorsements===
+{{endorsements box
+|title=Catherine Blakespear (D)
+|width=70em
+|list=
+;Organizations
+*[[Center for Biological Diversity]] Action Fund<ref name=cbd/>
+
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 38th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Catherine S. Blakespear]] (incumbent)
+| votes = 155,938
+| percentage = 54.71
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Laura Bassett
+| votes = 129,078
+| percentage = 45.29
+}}
+{{Election box total no change
+| votes = 285,016
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Catherine Blakespear]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Laura Bassett
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==District 40==
+{{Infobox election
+| election_name = District 40
+| country = California
+| type = presidential
+| ongoing = no
+| previous_election = 2022 California State Senate election#District 40
+| previous_year = 2022
+| next_election = 2030 California State Senate election#District 40
+| next_year = 2030
+| election_date = {{Start date|2026|11|03}}
+| image1 = Kristie (cropped).jpg
+| nominee1 = Kristie Bruce-Lane
+| party1 = Republican Party (US)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = CityAttorneyMaraElliott (cropped).jpg
+| nominee2 = [[Mara Elliott]]
+| party2 = Democratic Party (US)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| before_election = [[Brian Jones (politician)|Brian Jones]]
+| before_party = California Republican Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|California's 40th State Senate district}}
+The 40th district encompasses much of inland [[San Diego County, California|San Diego County]], including [[Santee, California|Santee]], [[Poway]], [[Alpine, California|Alpine]], [[Pine Valley, California|Pine Valley]], [[Ramona, California|Ramona]], [[San Marcos, California|San Marcos]], [[Escondido, California|Escondido]], [[Hidden Meadows]], [[Valley Center, California|Valley Center]], [[Pauma Valley]], and [[Fallbrook]], as well as the northeastern parts of the city of [[San Diego]]. The incumbent is second-term Republican [[Brian Jones (politician)|Brian Jones]] of [[Santee, California|Santee]], who is term-limited and ineligible to run for re-election.
+
+===Candidates===
+====Declared====
+*Kristie Bruce-Lane (Republican), former member of the [[Olivenhain]] Municipal Water District Board of Directors and runner-up for [[California's 76th State Assembly district]] in [[2022 California State Assembly election#District 76|2022]] and [[2024 California State Assembly election#District 76|2024]]<ref name="Place 1/21/25">{{cite web|url=https://thecoastnews.com/three-candidates-vying-for-40th-state-senate-seat-in-2026/|title=Three candidates vying for 40th state Senate seat in 2026|last=Place|first=Leo|date=January 21, 2025|access-date=February 9, 2025|website=[[The Coast News]]}}</ref>
+*[[Mara Elliott]] (Democratic), former [[San Diego City Attorney]] (2016–2024)<ref>{{cite web |title=Former city attorney Mara Elliott announces candidacy for state Senate |url=https://timesofsandiego.com/politics/2025/09/04/former-city-attorney-mara-elliott-announces-candidacy-for-state-senate/ |website=Times of San Diego |access-date=October 14, 2025 |date=September 4, 2025}}</ref>
+*Ed Musgrove (Republican), [[San Marcos, California|San Marcos]] city councilor<ref name="Place 1/21/25"/>
+
+====Withdrawn====
+*Sabrina Bazzo (Democratic), [[San Diego Unified School District]] trustee<ref>{{cite web |last1=Jennewein |first1=Chris |title=School trustee Bazzo to run for 40th District state Senate seat in 2026 |url=https://timesofsandiego.com/politics/2025/09/20/school-trustee-sabrina-bazzo-run-40th-state-senate-district-2026/ |website=Times of San Diego |access-date=December 22, 2025 |date=September 20, 2025}}</ref><ref>{{cite web |last1=Bazzo |first1=Sabrina |title=Dear friends, I wanted to share an important update. After a great deal of thought I have decided to suspend my campaign for California State Senate |url=https://www.facebook.com/sabrinabazzoca/posts/pfbid08UkmNckVJDXLGCGjJwBbas6fn28jvjdgpfEbswkvcjtNFmBc7n979MSEUKCFWxmGl |website=[[Facebook]] |access-date=March 21, 2026 |date=November 20, 2025}}</ref>
+*[[Marni von Wilpert]] (Democratic), [[San Diego city council]]or from District 5 (2020–present) ''([[2026 United States House of Representatives elections in California#District 48|running for U.S. House]])''<ref name=swipes>{{cite web|url=https://www.politico.com/newsletters/california-playbook/2025/09/04/scoop-villaraigosa-swipes-at-porter-and-becerra-00543279|title=SCOOP: Villaraigosa swipes at Porter and Becerra|last1=Gardiner|last2=Jones|last3=Mason|first1=Dustin|first2=Blake|first3=Melanie|date=September 4, 2025|access-date=September 4, 2025|website=[[Politico]]}}</ref>
+
+===Endorsements===
+{{Endorsements box
+| title = Kristie Bruce-Lane (R)
+|width=70em
+| list =
+;Executive branch officials
+*[[Richard Grenell]], [[Ambassadors of the United States#Special envoys, representatives, and coordinators|special presidential envoy for special missions]] (2025–present)<ref name=swipes/>
+
+;Organizations
+*[[California College Republicans]]<ref>{{cite web|author=California College Republicans|title=The College Republicans are proud to endorse Kristie Bruce-Lane |url=https://www.instagram.com/p/DGjQgllSEQb/?igsh=NTc4MTIwNjQ2YQ== |website=Instagram |access-date=21 May 2026}}</ref>
+*[[Reform California]]<ref>{{cite web|author=Reform California|title=Priority Candidates - Kristie Bruce-Lane for State Senate |url=https://www.reformcalifornia.org/voter-guides/san-diego |website=Reform California |access-date=21 May 2026}}</ref>
+}}
+{{endorsements box
+|title=Mara Elliott (D)
+|width=70em
+|list=
+;Political parties
+*[[California Democratic Party]]<ref name=cadem/>
+}}
+{{Endorsements box
+| title = Ed Musgrove (R)
+|width=70em
+| list =
+;State legislators
+*[[Brian Jones (politician)|Brian Jones]], incumbent state senator from the 40th district<ref name=swipes/>
+}}
+
+===Results===
+{{Election box open primary begin no change
+| title = 2026 California's 40th State Senate district election<ref name="2026-ca-primary-certified-results" />
+}}
+{{Election box winning candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Mara Elliott]]
+| votes = 125,669
+| percentage = 47.95
+}}
+{{Election box winning candidate with party link no change
+| party = California Republican Party
+| candidate = Kristie Bruce-Lane
+| votes = 72,709
+| percentage = 27.74
+}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Ed Musgrove
+| votes = 63,716
+| percentage = 24.31
+}}
+{{Election box total no change
+| votes = 262,094
+| percentage = 100.0
+}}
+{{Election box open primary general election no change}}
+{{Election box candidate with party link no change
+| party = California Republican Party
+| candidate = Kristie Bruce-Lane
+| votes = 
+| percentage =
+}}
+{{Election box candidate with party link no change
+| party = California Democratic Party
+| candidate = [[Mara Elliott]]
+| votes = 
+| percentage =
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Notes==
+{{notelist}}
+
+==References==
+{{reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 2nd district candidates'''
+*[https://www.damonconnolly.com/ Damon Connolly (D) for State Senate]
+*[https://tief4senate.org/ Tief Gibbs (R) for State Senate]
+
+'''Official campaign websites for 4th district candidates'''
+*[https://votejaron.com/ Jaron Brandon (D) for State Senate]
+*[https://www.alexandraforsenate.com/ Alexandra Duarte (R) for State Senate]
+
+'''Official campaign websites for 6th district candidates'''
+*[https://www.seanframe.com/ Sean Frame (D) for State Senate]
+
+'''Official campaign websites for 10th district candidates'''
+*[https://www.lindapriceforsenate.com/ Linda Price (R) for State Senate]
+*[https://www.electscott.com/ Scott Sakakihara (D) for State Senate]
+
+'''Official campaign websites for 12th district candidates'''
+*[https://williambrownsd12.com/ William Brown Jr. (L) for State Senate]
+*[https://www.nathanmagsig.com/ Nathan Magsig (R) for State Senate]
+
+'''Official campaign websites for 14th district candidates'''
+*[https://dupontforsenate.com/ Darin DuPont (R) for State Senate]
+*[https://soriaforcalifornia.com/ Esmeralda Soria (D) for State Senate]
+
+'''Official campaign websites for 16th district candidates'''
+*[https://www.gonzalezforsenate.com/ Guillermo Gonzalez (R) for State Senate]
+*[https://www.melissahurtado.com/ Melissa Hurtado (D) for State Senate]
+
+'''Official campaign websites for 18th district candidates'''
+*[https://www.arthodgesforsenate.com/ Art Hodges (R) for State Senate]
+*[https://www.votestevepadilla.com/ Steve Padilla (D) for State Senate]
+
+'''Official campaign websites for 20th district candidates'''
+*[https://www.carolinemenjivar.com/ Caroline Menjivar (D) for State Senate]
+*[https://tony4senate.com/ Tony Rodriguez (R) for State Senate]
+
+'''Official campaign websites for 22nd district candidates'''
+*[https://www.netter.vote/ Mike Netter (R) for State Senate]
+*[https://www.susanrubio.com/ Susan Rubio (D) for State Senate]
+
+'''Official campaign websites for 24th district candidates'''
+*[https://www.johnerickson4senate.com/ John Erickson (D) for State Senate]
+*[https://www.briangoldsmith.com/ Brian Goldsmith (D) for State Senate]
+
+'''Official campaign websites for 26th district candidates'''
+*[https://www.sarahernandez.com/ Sara Hernandez (D) for State Senate]
+*[https://www.rasconforsenate.com/ Sarah Rascón (D) for State Senate]
+
+'''Official campaign websites for 34th district candidates'''
+*[https://shaderforsenate.com/ Rhonda Shader (R) for State Senate]
+*[https://www.avelinovalencia.com/ Avelino Valencia (D) for State Senate]
+
+'''Official campaign websites for 36th district candidates'''
+*[https://www.votechrisduncan.com/ Chris Duncan (D) for State Senate]
+*[https://www.stricklandforsenate.com/ Tony Strickland (R) for State Senate]
+
+'''Official campaign websites for 38th district candidates'''
+*[https://www.bassettforca.com/ Laura Bassett (R) for State Senate]
+*[https://catherineblakespear.com/ Catherine Blakespear (D) for State Senate]
+
+'''Official campaign websites for 40th district candidates'''
+*[https://www.kristiebrucelane.com/ Kristie Bruce-Lane (R) for State Senate]
+*[https://maraelliott.com/ Mara Elliott (D) for State Senate]
+{{div col end}}
+
+{{2026 United States elections}}
+{{Elections in California footer}}
+
+[[Category:2026 California elections|State Senate]]
+[[Category:2026 state legislature elections in the United States|California State Senate]]
+[[Category:California State Senate elections]]

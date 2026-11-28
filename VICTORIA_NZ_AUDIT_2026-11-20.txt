@@ -1,0 +1,106 @@
+VICTORIA AND NEW ZEALAND RESULTS AUDIT
+20 November 2026 — America/New_York
+
+VICTORIA: SCRAPER EXISTS; LIVE 2026 FORMAT VALIDATION STILL PENDING
+
+The official election is Saturday 28 November 2026. Polls close at 18:00
+Australia/Melbourne, which is 02:00 EST on Saturday 28 November. They do not
+close tomorrow, 21 November. The existing application schedule is correct.
+
+The VEC public results scraper and supervised background job are already wired
+into the application. It waits one minute between sweeps on election day and
+the following day, then ten minutes for the following two weeks. The Assembly map's
+88 district names match all 88 districts on the current official VEC list, with
+no missing or extra names. Council ingestion supports 8 five-member regions.
+Assembly seats require explicitly declared members; Council seats require
+explicitly declared STV winners, rather than first-preference leaders.
+
+Confirmed and fixed two discovery edge cases: links on the official apex host
+(vec.vic.gov.au) were rejected, and a results-index link with a trailing slash
+could generate a double slash in district request URLs. Discovery now normalizes
+both official hosts and removes trailing slashes while retaining year checks.
+
+Live HTTP probes successfully parsed the historical Albert Park district and
+Eastern Victoria region pages. Test-only pipeline replays cover all 88 district
+slots and 8 region slots. These historical fixtures are NOT 2026 election data
+and were never written into the production Victoria results artifact.
+
+At the time of this audit, the official public results index still links only
+2022 and older elections. No public 2026 results link is available to validate
+the production 2026 HTML layout. Therefore full live readiness is conditional:
+the public page format must be checked when the VEC publishes it. Existing
+last-good results are retained on fetch/parse failures. All pre-close results,
+including the 25 November VEC trial's test data, are rejected.
+
+The separate VEC XML feed requires an access application, signed terms, and
+approval; no authorised account is configured or assumed by this audit.
+No protected endpoint was bypassed and no paid service was added.
+
+Sources:
+https://www.vec.vic.gov.au/voting/2026-state-election
+https://www.vec.vic.gov.au/results/state-election-results
+https://www.vec.vic.gov.au/about-us/media/2026-results-data-feed
+
+NEW ZEALAND: TWO CONFIRMED ISSUES REPAIRED
+
+1. The collector's old media.election.net.nz XML URLs return 404. The last
+   successful automatic retrieval had been 9 November, although the retained
+   national vote totals still match the official preliminary results.
+   The collector now uses the working, public, year-scoped official endpoint:
+   https://electionresults.govt.nz/electionresults_2026_preliminary/xml/
+   The voting-place service shares this endpoint. The read-only audit script
+   now imports the collector's endpoint instead of duplicating the retired URL.
+
+2. The displayed 82.4% used a historical 2023 valid-vote turnout assumption.
+   The Commission has published a current estimate: 2,432,403 ordinary ballots
+   counted, including informal ballots, plus approximately 399,365 special
+   ballots, for an estimated 2,831,768 total ballots. This gives 85.896973%,
+   displayed as 85.9%, and 399,365 estimated ballots remaining.
+
+   The estimate now compares all counted ballots with all expected ballots.
+   The separate candidate/party totals remain valid votes: 2,418,565 valid
+   party votes nationally. Valid party votes are not divided by an all-ballot
+   denominator. Scope, source and method remain explicit in the API and the
+   progress block's existing hover explanation. The historical valid-vote
+   estimate remains a fallback when compatible current ballot data are absent.
+
+   100% voting-place reporting refers to the preliminary ordinary count. It
+   does not mean all special ballots have been counted or results certified.
+   The official count is scheduled for release on 27 November. An estimate
+   overtaken by actual counts becomes unavailable rather than falsely reaching
+   100%. No certification or new race call was invented.
+
+Sources:
+https://elections.nz/media-and-news/2026/2026-general-election-preliminary-results
+https://elections.nz/media-and-news/2026/official-count-underway
+https://elections.nz/media-and-news/2026/progress-on-official-count
+https://electionresults.govt.nz/electionresults_2026_preliminary/index.html
+
+VERIFICATION
+
+- Baseline: 43 existing focused tests passed before changes.
+- After changes: 60 service/parser tests passed, including voting-place tests,
+  both-house Victoria pipeline replays, and ballot-denominator regressions.
+- 2 browser tests passed for NZ progress updates and Victoria's existing layout.
+- Read-only public-source audit fetched all 71 NZ electorate result files,
+  all three identity metadata files, statistics, national results, voting-place
+  metadata and a voting-place result. All 71 electorates were accessible.
+- A production collector refresh published all 71 electorates with zero errors,
+  preserved all 469 electorate candidate identities, and reconciled national
+  party rows to 2,418,565 valid party votes.
+- The main server was restarted to load the repaired collector and estimate.
+  Runtime job health and a live browser check are recorded with the evidence.
+- Existing UI layout, party colours, portraits and navigation were preserved.
+
+Evidence directory:
+output/audits/nz_victoria_2026-11-20/
+  victoria_readiness.json
+  nz/readiness_probe.json and captured official XML
+  nz_live_before_repair.json
+  nz_repair_verification.json
+  runtime_health.json
+  nz_live_verified.png
+
+Remaining operational check: validate Victoria's actual 2026 public district
+and region pages when published. Current historical parser tests and a running
+job alone do not prove that an unpublished live feed will parse successfully.

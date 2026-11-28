@@ -1,0 +1,410 @@
+<!-- title: 2026 New Hampshire Senate election -->
+{{Short description|Upcoming New Hampshire state Senate election}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 New Hampshire Senate election
+| country = New Hampshire
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 New Hampshire Senate election
+| previous_year = 2024
+| next_election = 2028 New Hampshire Senate election 
+| next_year = ''2028''
+| seats_for_election = All 24 seats in the [[New Hampshire Senate]]
+| majority_seats = 13
+| election_date = November 3, 2026
+| image1 = Sharon Carson The Benefits of Family (1) (cropped).jpg
+| image1_size = x150px
+| leader1 = [[Sharon Carson]]
+| party1 = Republican Party (United States)
+| leaders_seat1 = [[New Hampshire's 14th State Senate District|14th District]]
+| last_election1 = '''16'''
+| seats_needed1 = {{steady}}
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = Rebecca Perkins Kwoka, April 2024 (cropped).png
+| image2_size = x150px
+| leader2 = [[Rebecca Perkins Kwoka]]
+| party2 = Democratic Party (United States)
+| leaders_seat2 = [[New Hampshire's 21st State Senate District|21st District]]
+| last_election2 = 8
+| seats_needed2 = {{increase}} 5
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = 2026 New Hampshire Senate election incumbents.svg
+| map_caption = Status of the incumbents<br />{{legend0|#F48882|Republican incumbent}} {{legend0|#92C5DE|Democratic incumbent}} 
+| title = [[List of presidents of the New Hampshire Senate|President]]
+| before_election = [[Sharon Carson]]
+| before_party = [[New Hampshire Republican Party|Republican]]
+| after_election = TBD
+| after_party = 
+}}
+{{confuse|2026 United States Senate election in New Hampshire}}
+The '''2026''' '''New Hampshire Senate election''' will take place on November 3, 2026, to elect all 24 members to the [[New Hampshire Senate]]. The election will coincide with elections for [[2026 New Hampshire gubernatorial election|governor]], [[2026 United States Senate election in New Hampshire|U.S. Senate]], [[2026 United States House of Representatives elections in New Hampshire|U.S. House of Representatives]], and the [[New Hampshire House of Representatives]].
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Lean|R}}
+| January 22, 2026
+|}
+
+==Generic ballot polling==
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- valign="bottom"
+!Poll source
+!Date(s)<br />administered
+!Sample<br />size{{efn|name="Key"|Key:<br />A – all adults<br />RV – registered voters<br />LV – likely voters<br />V – unclear}}
+!Margin<br />of error
+! style="width:100px;" |Republican
+! style="width:100px;" |Democratic
+! Other
+! Undecided
+|-
+|style="text-align:left;"|[[University of New Hampshire]]<ref>{{cite web |title=Pappas Opens Narrow Lead Over Sununu in New Hampshire Senate Race, Race for Governor Tightens 9/24/2026 |url=https://scholars.unh.edu/survey_center_polls/1005/ |publisher=[[University of New Hampshire]] |access-date=September 25, 2026 |date=September 24, 2026}}</ref>
+|September 17–21, 2026
+|1,418 (LV)
+|±&nbsp;2.6%
+|41%
+|{{party shading/Democratic}}|'''51%'''
+|1%
+|8%
+|}
+
+== Crossover seats ==
+Two districts voted for one party in the [[2024 United States presidential election|2024 presidential election]] and another in the [[2024 New Hampshire Senate election|2024 senate election]].
+
+=== Democratic ===
+No districts won by [[Donald Trump]] in 2024 were represented by Democrats.
+
+=== Republican ===
+This lists the districts in which [[Kamala Harris]] won in 2024 but were represented by Republicans:
+
+{| class="wikitable sortable"
+|-
+! colspan=2 | District
+! colspan=3 | Incumbent
+
+|- valign=bottom
+! #
+! Harris margin of<br />victory in 2024
+! Member
+! Party
+! Incumbent margin<br />of victory in 2024<ref name="Election Results" />
+ 
+|-
+! 11
+| {{shading PVI|D|6.06}}
+| {{sortname|Tim|McGough}}
+| {{party shading/Text/Republican}}
+| {{shading PVI|R|1.85}}
+
+|-
+! 12
+| {{shading PVI|D|0.70}}
+| {{sortname|Kevin|Avard}}
+| {{party shading/Text/Republican}}
+| {{shading PVI|R|11.82}}
+
+|}
+
+== Detailed results ==
+
+== District 1 ==
+Incumbent [[David Rochefort]], who was first elected in 2024 with 56.82% of the vote, is running for reelection
+
+'''<big>Republican primary</big>'''
+
+'''Presumptive nominee'''
+
+* [[David Rochefort]], incumbent (2024-present)<ref name=":1">{{Cite web |last=InDepthNH.org |first=PAULA TRACY |date=2026-06-13 |title=Table Set for Elections This Fall in New Hampshire |url=https://indepthnh.org/2026/06/13/table-set-for-elections-this-fall-in-new-hampshire/ |access-date=2026-07-21 |website=InDepthNH.org |language=en-US}}</ref>
+
+'''<big>Democratic primary</big>'''
+
+'''Presumptive nominee'''
+
+* Cathleen Fountain, member of the White Mountains Regional school board<ref name=":1" />
+
+== District 2 ==
+Incumbent [[Timothy Lang Sr.]], who was re-elected in 2024 with 58.28% of the vote, is running for reelection.
+
+'''<big>Republican primary</big>'''
+
+'''Presumptive nominee'''
+
+* [[Timothy Lang Sr.]], incumbent (2024-present)<ref name=":2">{{Cite web |last=Sun |first=DELANEY NICKERSON, The Laconia Daily |date=2026-07-13 |title=Webber, running as a Democrat, challenges Lang for Senate seat |url=https://www.laconiadailysun.com/news/local/webber-running-as-a-democrat-challenges-lang-for-senate-seat/article_bec9f306-e9bc-41c1-8e38-240e9281ec55.html |access-date=2026-07-21 |website=The Laconia Daily Sun |language=en}}</ref>
+
+'''<big>Democratic primary</big>'''
+
+'''Presumptive nominee'''
+
+* Kurt Webber, educator, veteran and candidate for [[New Hampshire House of Representatives|state representative]] in [[2024 New Hampshire House of Representatives election|2024]] and [[2022 New Hampshire House of Representatives election|2022]]<ref name=":2" />
+
+== District 3 ==
+Incumbent [[Mark McConkey]], who was first elected in 2024 with 56.70% of the vote, is running for reelection.
+
+'''<big>Republican primary</big>'''
+
+'''Presumptive nominee'''
+
+* [[Mark McConkey]], incumbent (2024-present)<ref name=":1" />
+
+<big>'''Democratic primary'''</big>
+
+'''Presumptive nominee'''
+
+* [[Bobbi Boudman]], [[New Hampshire House of Representatives|state representative]] (2026-present)<ref>{{Cite web |last=Steer |first=Daymond |date=2026-06-03 |title=Boudman to run for state Senate |url=https://www.conwaydailysun.com/news/local/boudman-to-run-for-state-senate/article_399a9486-f939-433b-abab-833c57ae0c31.html |access-date=2026-08-04 |website=The Conway Daily Sun |language=en}}</ref>
+
+== District 4 ==
+Incumbent [[David H. Watters]], who was re-elected in 2024 with 60.45% of the vote, is eligible to run again but has not stated if he will do so.
+
+=== Republican primary ===
+
+==== Declared ====
+
+* [[Shawn Mickelonis]], Former [[New Hampshire House of Representatives|State Representative]] and nominee for this district in [[2024 New Hampshire Senate election|2024]]<ref>{{Cite web |title=New Hampshire Campaign Finance System |url=https://cfs.sos.nh.gov/public/cf/candidateprofile?guid=b22b3690-9cef-4eba-a690-68b273a60f8d&tabName=COM |website=New Hampshire Secretary of State}}</ref>
+
+== District 5 ==
+Incumbent [[Suzanne Prentiss]], who was re-elected in 2024 with 66.21% of the vote, is eligible to run again but has not stated if she will do so.
+
+== District 6 ==
+Incumbent [[James P. Gray (New Hampshire politician)|James P. Gray]], who was re-elected in 2024 with 59.77% of the vote, is eligible to run again but has not stated if he will do so.
+
+== District 7 ==
+Incumbent [[Dan Innis]], who was re-elected in 2024 with 55.48% of the vote, stated that he was retiring to run for [[2026 United States Senate election in New Hampshire|U.S. Senate]] but later dropped out and endorsed former Senator [[John E. Sununu|John Sununu]] and now running for re-election.<ref>{{cite web|url=https://nhjournal.com/innis-suspends-us-senate-campaign-backs-john-e-sununu/|title=Innis Suspends US Senate Campaign, Backs John E. Sununu|website=NH Journal|access-date=September 25, 2025}}</ref>
+
+=== Republican primary ===
+
+==== Declared ====
+
+* [[Dan Innis]], Incumbent<ref>{{Cite web |last=Sexton |first=Adam |date=2025-09-25 |title=Innis suspends race for US Senate to support possible John E. Sununu run |url=https://www.wmur.com/article/innis-senate-sununu-92525/68066355 |access-date=2026-01-19 |website=WMUR |language=en}}</ref>
+* Scott Maltzie, Professor at [[Lakes Region Community College]]<ref>{{Cite web |title=NH Campaign Finance System |url=https://cfs.sos.nh.gov/public/cf/candidateprofile?guid=84ff9789-5f99-40a8-8e3e-ea0af5595247&tabName=COM |website=New Hampshire Secretary of State}}</ref>
+
+== District 8 ==
+Incumbent [[Ruth Ward]], who was re-elected in 2024 with 58.25% of the vote, is retiring.
+
+'''<big>Republican primary</big>'''
+
+'''Presumptive nominee'''
+
+* [[Jim Creighton (politician)|Jim Creighton]], [[U.S. army]] veteran and [[New Hampshire House of Representatives|state representative]] (2020-present)<ref>{{Cite web |last=Brooks |first=Ryann |date=2026-06-08 |title=New Hampshire Senate seat: Jim Creighton to run |url=https://ledgertranscript.com/2026/06/08/rep-jim-creighton-nh-senate/ |access-date=2026-07-21 |website=Monadnock Ledger-Transcript |language=en-US}}</ref>
+
+'''Declined'''
+
+* [[Ruth Ward]], incumbent (2016-present)<ref>{{Cite web |last=Matherly |first=Charlotte |date=2026-06-04 |title=Ruth Ward to retire after a decade in NH Senate |url=https://www.concordmonitor.com/2026/06/04/ruth-ward-to-retire-after-a-decade-in-nh-senate/ |access-date=2026-07-21 |website=Concord Monitor |language=en-US}}</ref>
+
+<big>'''Democratic primary'''</big>
+
+'''Presumptive nominee'''
+
+* David Trumble, organic farmer, college debate coach, and candidate for this district in [[2024 New Hampshire Senate election|2024]]<ref>{{Cite web |last=InDepthNH.org |first=PAULA TRACY |date=2026-06-13 |title=Table Set for Elections This Fall in New Hampshire |url=https://indepthnh.org/2026/06/13/table-set-for-elections-this-fall-in-new-hampshire/ |access-date=2026-07-21 |website=InDepthNH.org |language=en-US}}</ref>
+
+== District 9 ==
+Incumbent [[Denise Ricciardi]], who was re-elected in 2024 with 51.49% of the vote, is eligible to run again but has not stated if she will do so.
+
+== District 10 ==
+Incumbent [[Donovan Fenton]], who was re-elected in 2024 with 63.12% of the vote, is eligible to run again but has not stated if he will do so.
+
+== District 11 ==
+Incumbent [[Tim McGough]], who was first elected in 2024 with 50.90% of the vote, is eligible to run again but has not stated if he will do so.
+
+== District 12 ==
+Incumbent [[Kevin Avard]], who was re-elected in 2024 with 55.88% of the vote, is eligible to run again but has not stated if he will do so.
+
+'''<big>Democratic primary</big>'''
+
+'''Declared'''
+
+* Carryl Roy, Member of the [[Hollis, New Hampshire]] school board<ref>{{Cite web |last=Rowland |first=Juliana |title=Roy Launches State Senate Campaign, Citing Affordability and Schools |url=https://hollisbrooklinenews.org/roy-launches-state-senate-campaign-citing-affordability-and-schools-p11772-296.htm |access-date=2026-02-16 |website=Hollis Brookline News |language=en}}</ref>
+
+== District 13 ==
+Incumbent [[Cindy Rosenwald]], who was re-elected in 2024 with 56.72% of the vote, is retiring.<ref>{{Cite web |title=Cindy Rosenwald, the no. 2 Senate Democrat in New Hampshire, announces retirement • New Hampshire Bulletin |url=https://newhampshirebulletin.com/briefs/cindy-rosenwald-the-no-2-senate-democrat-in-new-hampshire-announces-retirement/ |access-date=2026-04-08 |website=New Hampshire Bulletin |language=en-US}}</ref>
+
+<big>'''Democratic primary'''</big>
+
+'''Declared'''
+
+* [[Laura Telerski]], State Representative and Deputy House Minority Leader<ref>{{Cite web |date=2026-04-10 |title=Telerski announces run for Senate Nh District 13 following Rosenwald's retirement » Nashua Ink Link |url=https://nashua.inklink.news/telerski-announces-run-for-senate-nh-district-13-following-rosenwalds-retirement/ |access-date=2026-04-11 |language=en-US}}</ref>
+
+'''Declined'''
+
+* [[Cindy Rosenwald]], Incumbent<ref>{{Cite web |title=Cindy Rosenwald, the no. 2 Senate Democrat in New Hampshire, announces retirement • New Hampshire Bulletin |url=https://newhampshirebulletin.com/briefs/cindy-rosenwald-the-no-2-senate-democrat-in-new-hampshire-announces-retirement/ |access-date=2026-04-11 |website=New Hampshire Bulletin |language=en-US}}</ref>
+
+== District 14 ==
+Incumbent [[Sharon Carson]], who was re-elected in 2024 with 58.76% of the vote, is eligible to run again but has not stated if she will do so.
+
+== District 15 ==
+Incumbent [[Tara Reardon]], who was elected in 2024 with 62.89% of the vote, is eligible to run again but has not stated if she will do so.
+
+== District 16 ==
+Incumbent [[Keith Murphy]], who was re-elected in 2024 with 56.63% of the vote, is running for reelection.
+
+'''<big>Republican primary</big>'''
+
+'''Declared'''
+
+* Anthony Clements, member of the [[Raymond, New Hampshire]] school board<ref>{{Cite web |title=Anthony Clements |url=https://ballotpedia.org/Anthony_Clements |access-date=2026-07-21 |website=Ballotpedia |language=en}}</ref>
+* [[Keith Murphy]], incumbent (2022-present)<ref>{{Cite web |last=InDepthNH.org |first=PAULA TRACY |date=2026-06-13 |title=Table Set for Elections This Fall in New Hampshire |url=https://indepthnh.org/2026/06/13/table-set-for-elections-this-fall-in-new-hampshire/ |access-date=2026-07-21 |website=InDepthNH.org |language=en-US}}</ref>
+
+'''<big>Democratic primary</big>'''
+
+'''Declared'''
+
+* David DePuy, candidate for [[New Hampshire House of Representatives|state representative]] in [[2024 New Hampshire House of Representatives election|2024]]
+* Dian McCarthy, small business owner and former member of the [[Goffstown, New Hampshire]] school board<ref>{{Cite web |date=2026-05-21 |title=McCarthy announces State Senate campaign - Manchester Ink Link |url=https://manchester.inklink.news/mccarthy-announces-state-senate-campaign/ |access-date=2026-07-21 |language=en-US}}</ref>
+
+== District 17 ==
+Incumbent [[Howard Pearl]], who was re-elected in 2024 with 57.72% of the vote, is eligible to run again but has not stated if he will do so.
+
+== District 18 ==
+Incumbent [[Victoria Sullivan]], who was re-elected in 2024 with 51.42% of the vote, is eligible to run again but has not stated if she will do so.
+
+<big>'''Democratic primary'''</big>
+
+'''Declared'''
+
+* Leonard Bell, [[Southern New Hampshire University]] faculty member<ref>{{Cite web |date=2026-06-14 |title=2026 NH elections to watch: Governor, US and state Senate, House fields are set |url=https://granitepostnews.com/news/2026-nh-elections-to-watch-governor-us-and-state-senate-house-fields-are-set/ |access-date=2026-06-16 |language=en-US}}</ref>
+
+'''Declined'''
+
+* [[Donna Soucy]], former [[New Hampshire Senate|state senator]] from this district<ref>{{Cite web |last=Writer |first=Staff |date=2026-06-08 |title=2026 Candidate Filing Update: Who's in? Who's Out? |url=https://nhjournal.com/2026-candidate-filing-update-whos-in-whos-out/ |access-date=2026-06-16 |website=NH Journal |language=en-US}}</ref>
+
+== District 19 ==
+Incumbent [[Regina Birdsell]], who was re-elected in 2024 with 60.76% of the vote, is eligible to run again but has not stated if she will do so.
+
+== District 20 ==
+Incumbent [[Patrick Long (New Hampshire state senator)|Pat Long]], who was elected in 2024 with 56.05% of the vote, is eligible to run again but has not stated if he will do so.
+
+<big>'''Democratic primary'''</big>
+
+'''Declared'''
+
+* [[Patrick Long (New Hampshire state senator)|Pat Long]], incumbent<ref name=":0">{{Cite web |last=Tracy |first=Paula |last2=InDepthNH.org |last3=June 13 |first3=InDepthNH org |last4=2026 |date=2026-06-13 |title=Table Set for Elections This Fall in New Hampshire |url=https://indepthnh.org/2026/06/13/table-set-for-elections-this-fall-in-new-hampshire/ |access-date=2026-06-16 |website=InDepthNH.org |language=en-US}}</ref>
+* Matthew Ping, candidate for [[2024 New Hampshire House of Representatives election|state representative in 2024]]<ref name=":0" />
+
+== District 21 ==
+Incumbent [[Rebecca Perkins Kwoka]], who was re-elected in 2024 with 66.89% of the vote, is eligible to run again but has not stated if she will do so.
+
+== District 22 ==
+Incumbent [[Daryl Abbas]], who was re-elected in 2024 with 63.92% of the vote, is running for reelection
+
+'''<big>Republican primary</big>'''
+
+'''Presumptive nominee'''
+
+* [[Daryl Abbas]], incumbent (2024-present)<ref name=":1" />
+
+<big>'''Democratic primary'''</big>
+
+'''Presumptive nominee'''
+
+* Chris Tardif, chair of the [[Atkinson, New Hampshire]] trustees of trust funds<ref name=":1" />
+
+== District 23 ==
+Incumbent [[Bill Gannon (New Hampshire politician)|Bill Gannon]], who was re-elected in 2024 with 62.36% of the vote, is eligible to run again but has not stated if he will do so.
+
+== District 24 ==
+Incumbent [[Debra Altschiller]], who was re-elected in 2024 with 54.74% of the vote, considered running for [[United States House of Representatives|Congress]] but ultimately decided to run for reelection.<ref>{{Cite web |date=2025-06-04 |title=Hampton's Carleigh Beriont launches campaign for NH 1st District seat in US House |url=https://www.yahoo.com/news/hamptons-carleigh-beriont-launches-campaign-190038279.html |access-date=2025-08-07 |website=Yahoo News |language=en-US}}</ref>
+
+<big>'''Democratic primary'''</big>
+
+'''Presumptive nominee'''
+
+* [[Debra Altschiller]], incumbent (2022-present)<ref name=":1" />
+
+<big>'''Republican primary'''</big>
+
+'''Presumptive nominee'''
+
+* [[Lou Gargiulo]], former [[New Hampshire House of Representatives|state representative]] (1992-1996) and candidate for this district in [[2020 New Hampshire Senate election|2020]]<ref name=":1" />
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 1st district candidates'''
+*[https://fountainfornh.org/ Cathleen Fountain (D)]
+*[https://rochefort4nh.com/ David Rochefort (R)]
+'''Official campaign websites for 2nd district candidates'''
+*[https://www.votetimlang.com Tim Lang (R)]
+*[https://webbernh.com/ Kurt Webber (D)]
+'''Official campaign websites for 3rd district candidates'''
+*[https://www.voteboudman.com/ Bobbi Boudman (D)]
+*[https://mcconkeyfornewhampshire.com/ Mark McConkey (R)]
+'''Official campaign websites for 4th district candidates'''
+*[https://www.mickelonisfornh.com/ Shawn Mickelonis (R)]
+*[https://www.davidwattersforsenate.org/ David Watters (D)]
+'''Official campaign websites for 5th district candidates'''
+*[https://www.prentissfornh.com/ Suzanne Prentiss (D)]
+*[https://schoeffter4nh.com/ Conrad Schoeffter (R)]
+'''Official campaign websites for 6th district candidates'''
+*[https://cecilfornh.com/ Cecil Abels (D)]
+*[https://www.jpgraynh.com/ James Gray (R)]
+'''Official campaign websites for 7th district candidates'''
+*[https://www.rebeccafornh.com/ Rebecca Harned (D)]
+*[https://innisfornh.com/ Dan Innis (R)]
+'''Official campaign websites for 8th district candidates'''
+*[https://creighton4nh.com/ Jim Creighton (R)]
+*[https://www.trumble4nh.com/ David Trumble (D)]
+'''Official campaign websites for 9th district candidates'''
+*[https://www.mclaughlinforsenate.com/ Matthew McLaughlin (D)]
+*[https://www.denisericciardi.org/ Denise Ricciardi (R)]
+'''Official campaign websites for 10th district candidates'''
+*[https://donovanfenton.com/ Donovan Fenton (D)]
+'''Official campaign websites for 11th district candidates'''
+*[https://www.shannonchandleyfornh.com/ Shannon Chandley (D)]
+*[https://votemcgough.org/ Tim McGough (R)]
+'''Official campaign websites for 12th district candidates'''
+*[https://www.senatoravard.com/ Kevin Avard (R)]
+*[https://www.carrylroyfornh.com/ Carryl Roy (D)]
+'''Official campaign websites for 13th district candidates'''
+*[https://www.lauratelerski.com/ Laura Telerski (D)]
+'''Official campaign websites for 14th district candidates'''
+*[https://sencarson.com/ Sharon Carson (R)]
+'''Official campaign websites for 15th district candidates'''
+*[https://www.tarareardon.com/ Tara Reardon (D)]
+'''Official campaign websites for 16th district candidates'''
+*[https://www.mccarthy4nh.com/ Dian McCarthy (D)]
+*[https://keithmurphy4nh.com/ Keith Murphy (R)]
+'''Official campaign websites for 17th district candidates'''
+*[https://www.bobfornh.com/ Robert Lawliss (D)]
+*[https://www.pearlforsenate.com/ Howard Pearl (R)]
+'''Official campaign websites for 18th district candidates'''
+*[https://www.bellfornewhampshire.com/ Leonard Bell (D)]
+*[https://victoriasullivan4nh.com/ Victoria Sullivan (R)]
+'''Official campaign websites for 19th district candidates'''
+*[https://www.reginafornh.com/ Regina Birdsell (R)]
+'''Official campaign websites for 20th district candidates'''
+*[https://www.patrick4nh.com/ Patrick Binder (R)]
+*[https://www.longfornh.com/ Patrick Long (D)]
+'''Official campaign websites for 21st district candidates'''
+*[https://www.voterebeccanh.com/ Rebecca Perkins Kwoka (D)]
+'''Official campaign websites for 22nd district candidates'''
+*[https://www.abbasfornh.com/ Daryl Abbas (R)]
+*[https://christardif.com/ Chris Tardif (D)]
+'''Official campaign websites for 23rd district candidates'''
+*[https://www.williamgannon.net/ William Gannon (R)]
+'''Official campaign websites for 24th district candidates'''
+*[https://www.debraaltschiller.org/ Debra Altschiller (D)]
+
+{{div col end}}
+
+{{2026 United States elections}}
+
+[[Category:2026 New Hampshire elections|Senate]]
+[[Category:New Hampshire Senate elections]]
+[[Category:2026 state legislature elections in the United States|New Hampshire Senate]]

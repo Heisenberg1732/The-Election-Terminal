@@ -1,0 +1,2 @@
+# Advisories accepted for the pinned set, one per line: `<advisory id> <reason it does not apply / how it is mitigated>`.
+# Empty on 2026-10-22: the locked set had no advisories at that time.

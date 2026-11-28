@@ -355,3 +355,27 @@ def test_every_approved_manifest_asset_exists_is_a_real_cutout_and_matches_its_r
         analysis = inv.analyze_file(path)
         assert analysis["class"] == "approved_cutout" and analysis["sha256"] == manifest["assets"][person_entry["canonical"]]["sha256"]
         assert person_entry["identity"]["verified"] and person_entry["rights"]["license"] and person_entry["source"]["file_page"]
+
+
+# ---- backfill: reference upgrades ----------------------------------------------------------------------------------------------------------------------------
+def test_upgrade_refs_rewrites_only_photo_keys_and_keeps_query():
+    data = {"a": [{"photo": "/static/images/x/old.jpg?v=3", "name": "/static/images/x/old.jpg"}], "photo": "/static/images/x/other.jpg"}
+    out, changed = pm.upgrade_refs(data, {"/static/images/x/old.jpg": "/static/images/x/old_cut.png"})
+    assert changed == 1
+    assert out["a"][0]["photo"] == "/static/images/x/old_cut.png?v=3"
+    assert out["a"][0]["name"] == "/static/images/x/old.jpg"            # only photo-like keys are touched
+    assert out["photo"] == "/static/images/x/other.jpg"
+
+
+def test_upgrade_refs_without_upgrades_is_a_noop():
+    data = {"photo": "/static/images/x/old.jpg"}
+    assert pm.upgrade_refs(data, {}) == (data, 0)
+
+
+def test_upgrade_target_files_exist_and_are_cutouts():
+    manifest = pm.load()
+    for old, new in manifest.get("upgrades", {}).items():
+        path = pm.STATIC / new.removeprefix("/static/")
+        assert path.exists(), new
+        assert manifest["assets"][new]["status"] == "approved"
+        assert pp.is_true_cutout(Image.open(path).convert("RGBA")), new

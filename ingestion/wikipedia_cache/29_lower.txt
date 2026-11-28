@@ -1,0 +1,124 @@
+<!-- title: 2026 Missouri House of Representatives election -->
+{{Short description|none}}
+<!-- "none" is preferred when the title is already sufficiently detailed; see [[WP:SDNONE]] -->
+{{Distinguish|2026 United States House of Representatives elections in Missouri}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=January 2025}}
+{{Infobox election
+| election_date = {{Start date|2026|11|03}}
+| election_name = 2026 Missouri House of Representatives elections
+| country = Missouri
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Missouri House of Representatives election
+| previous_year = 2024
+| next_election = 2028 Missouri House of Representatives election
+| next_year = 2028
+| seats_for_election = All 163 seats in the [[Missouri House of Representatives]]
+| majority_seats = 82
+| leader1 = [[Jonathan Patterson|Jon Patterson]]
+| party1 = Missouri Republican Party
+| leaders_seat1 = {{nowrap|30th – [[Lee's Summit, Missouri|Lee's Summit]]}}
+| seats_before1 = 106
+| seats_needed1 = {{steady}}
+| last_election1 = '''111'''
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 =
+| leader2 = [[Ashley Aune]]
+| party2 = Missouri Democratic Party
+| leaders_seat2 = {{nowrap|14th – [[Kansas City, Missouri|Kansas City]]}}
+| seats_before2 = 52
+| seats_needed2 = {{increase}} 30
+| last_election2 = 52
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = Missouri State House 2026 Results.svg
+| map_size = 380px
+| map_caption = '''Map of the incumbents:'''<br/>{{legend0|#F48882|Republican incumbent}}<br/>{{legend0|#92C5DE|Democratic incumbent}}
+| title = Speaker
+| before_election = [[Jonathan Patterson|Jon Patterson]]
+| before_party = Missouri Republican Party
+}}
+
+{{electionsMO}}
+
+The '''2026 Missouri House of Representatives election''' is to take place on November 3, 2026, as part of the biennial [[2026 United States elections]]. It will be held alongside numerous other federal, state, and local elections, including the 2026 Missouri Senate election. All 163 seats in the [[Missouri House of Representatives]] will be up for election. Primary elections took place on August 4, 2026.
+
+==Vacant seats==
+*District 95: Republican [[Michael O'Donnell (Missouri politician)|Michael O'Donnell]] resigned in January 2025.
+*District 110: Republican [[Justin Sparks]] resigned in November 2025.<ref>{{cite news |url=https://www.stlpr.org/news-briefs/2025-11-24/missouri-state-rep-justin-sparks-resigns-for-u-s-department-of-homeland-security-job |title= Missouri state Rep. Justin Sparks resigns for U.S. Department of Homeland Security job |date=November 24, 2025 |agency=[[KWMU]] |first=Jason |last=Rosenbaum |access-date=November 24, 2025}}</ref>
+*District 114: Republican [[Ken Waller (politician)|Ken Waller]] died in August 2025.
+*District 149: Republican [[Donnie Brown]] resigned in August 2025.
+*District 160: Republican [[Ben Baker (politician)|Ben Baker]] resigned in May 2025.
+
+==Incumbents retiring==
+===Democratic===
+* District 22: [[Yolanda Young (politician)|Yolanda Young]] is term-limited.
+* District 35: [[Keri Ingle]] is term-limited.
+* District 37: [[Mark Sharp]] is term-limited.
+* District 71: [[LaDonna Appelbaum]] is term-limited.
+* District 72: [[Doug Clemens (politician)|Doug Clemens]] is term-limited.
+* District 73: [[Raychel Proudie]] is term-limited.
+* District 79: [[LaKeySha Frazier-Bosley]] is term-limited.
+* District 81: [[Steve Butz]] is term-limited.
+* District 99: [[Ian Mackey]] is term-limited.
+* District 135: [[Betsy Fogle]] is running for [[2026 Missouri State Senate election#District 30|state senate]].<ref>{{cite news |last1=McGee |first1=Jack |title=Springfield state Rep. Betsy Fogle to run for Lincoln Hough’s state senate seat in 2026 |url=https://sgfcitizen.org/government/missouri-government-politics/springfield-state-rep-betsy-fogle-to-run-for-lincoln-houghs-state-senate-seat-in-2026/ |access-date=May 12, 2025 |work=Springfield Daily Citizen |date=May 12, 2025}}</ref>
+
+===Republican===
+* District 3: [[Danny Busick]] is term-limited.
+* District 4: [[Greg Sharpe]] is term-limited.
+* District 5: [[Louis Riggs]] is term-limited.
+* District 7: [[Peggy McGaugh]] is term-limited.
+* District 10: [[Bill Falkner]] is term-limited.
+* District 11: [[Brenda Shields]] is term-limited.
+* District 30: [[Jonathan Patterson]] is term-limited.
+* District 32: [[Jeff Coleman (Missouri politician)|Jeff Coleman]] is term-limited.
+* District 43: [[Kent Haden]] is term-limited.
+* District 52: [[Brad Pollitt]] is term-limited.
+* District 57: [[Rodger Reedy]] is term-limited.
+* District 59: [[Rudy Veit]] is term-limited.
+* District 60: [[Dave Griffith]] is term-limited.
+* District 94: [[Jim Murphy (Missouri politician)|Jim Murphy]] is term-limited.
+* District 97: [[David Casteel]] is running for [[2026 Missouri State Senate election#District 22|state senate]].<ref>{{cite press release |url=https://themissouritimes.com/press-release-david-casteel-announces-state-senate-campaign-to-replace-outgoing-sen-coleman/ |title=David Casteel announces state senate campaign to replace outgoing Sen. Coleman |date=March 27, 2025 |publisher=The Missouri Times |access-date=April 26, 2025}}</ref>
+* District 112: [[Renee Reuter]] is running for [[2026 Missouri State Senate election#District 22|state senate]].<ref>{{cite web |last1=Krausz |first1=Tony |title=Three to run for District 22 state Senate seat |url=https://www.myleaderpaper.com/news/missouri-state-sentate-district-22-david-casteel-renee-reuter-mary-elizabeth-coleman/article_56a50b82-8931-4c46-98ce-275cd569d67e.html |publisher=Leader Publications |access-date=22 September 2025 |date=2 April 2025}}</ref>
+* District 116: [[Dale Wright (politician)|Dale Wright]] is term-limited.
+* District 118: [[Mike McGirl]] is term-limited.
+* District 124: [[Don Mayhew]] is term-limited.
+* District 127: [[Ann Kelley (politician)|Ann Kelley]] is term-limited.
+* District 129: [[John Black (Missouri politician)|John Black]] is term-limited.
+* District 133: [[Melanie Stinnett]] is running for [[2026 Missouri State Senate election#District 22|state senate]].<ref>{{cite news |url=https://sgfcitizen.org/government/missouri-government-politics/recently-reelected-state-rep-melanie-stinnett-to-run-for-springfields-senate-seat-in-2026/ |title=Recently reelected state Rep. Melanie Stinnett to run for Springfield's senate seat in 2026 |date=December 20, 2024 |newspaper=Springfield Daily Citizen |first=Jack |last=McGee |access-date=April 26, 2025}}</ref>
+* District 142: [[Jeff Knight (politician)|Jeff Knight]] is term-limited.
+* District 146: [[Barry Hovis]] is term-limited.
+* District 152: [[Hardy Billington]] is term-limited.
+* District 158: [[Scott Cupps]] is term-limited.
+* District 159: [[Dirk Deaton]] is term-limited.
+* District 161: [[Lane Roberts]] is term-limited.
+* District 162: [[Bob Bromley (Missouri politician)|Bob Bromley]] is term-limited.
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Likely|R}}
+| January 22, 2026
+|}
+
+==See also==
+* [[List of Missouri General Assemblies]]
+
+==References==
+{{reflist}}
+{{2026 United States elections}}
+
+[[Category:2026 state legislature elections in the United States|Missouri House]]
+[[Category:Missouri House of Representatives elections]]
+[[Category:2026 Missouri elections|House of Representatives]]

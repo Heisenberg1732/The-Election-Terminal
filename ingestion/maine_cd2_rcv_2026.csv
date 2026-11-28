@@ -1,0 +1,9 @@
+round_number,candidate,votes,round_total,note
+1,Paul LePage,170263,341248,First-choice totals. Total includes 6017 blank ballots (blank first choice, undeclared write-in first, or multiple first choices)
+1,Matthew Dunlap,164845,341248,
+1,Write-in,123,341248,Declared write-ins only
+2,Paul LePage,170710,337131,Blank ballots eliminated: 447 to LePage; 333 to Dunlap; 1120 ranked an undeclared write-in; the rest exhausted
+2,Matthew Dunlap,165178,337131,
+2,Write-in,1243,337131,Declared (123) plus undeclared (1120) write-ins
+3,Paul LePage,170890,336322,Write-ins eliminated: 180 to LePage; 254 to Dunlap; the rest exhausted
+3,Matthew Dunlap,165432,336322,

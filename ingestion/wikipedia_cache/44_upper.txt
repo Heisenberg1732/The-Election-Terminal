@@ -1,0 +1,455 @@
+<!-- title: 2026 Rhode Island Senate election -->
+{{One source|date=May 2025}}
+{{Short description|none}}
+{{Distinguish|2026 United States Senate election in Rhode Island}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=September 2023}}
+{{Infobox election
+| election_name = 2026 Rhode Island Senate election
+| country = Rhode Island
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Rhode Island Senate election
+| previous_year = 2024
+| next_election = 2028 Rhode Island Senate election
+| next_year = 2028
+| seats_for_election = All 38 seats in the [[Rhode Island Senate]]
+| majority_seats = 20
+| election_date = {{Start date|2026|11|03}}
+
+| image1 = 3x4.svg
+| image_size = 150x150px 
+| leader1 = [[Frank Ciccone]] 
+| party1 = Democratic Party (United States)
+| leader_since1 = 29 April 2025
+| leaders_seat1 = 7–[[Providence, Rhode Island|Providence]]
+| last_election1 = 34 seats, 72.8%
+| seats_before1 = 33
+| seats_needed1 = {{steady}}
+
+| image2 = File:Jessica de la Cruz by Gage Skidmore 2.jpg
+| leader2 = [[Jessica de la Cruz]]
+| party2 = Republican Party (United States)
+| leader_since2 = August 2, 2022
+| leaders_seat2 = 23–[[North Smithfield, Rhode Island|North Smithfield]]
+| last_election2 = 4 seats, 22.6%
+| seats_before2 = 4
+| seats_needed2 = 16 {{up}}
+| seat_change2 = {{decrease}} 1
+
+| map_image = 2026_Rhode_Island_Senate_incumbent_map.svg
+| map_caption = '''Incumbents as of May 2025:'''<br />{{legend0|#92C5DE|Democratic}} {{legend0|#F48882|Republican}} {{legend0|#808080|Vacant{{efn|name=Ruggerio|District 4 occupied by Sen. [[Dominick J. Ruggerio]] (D) until April 2025, seat to be filled in an [[2025 Rhode Island Senate District 4 special election|August 2025 special election]].}}}}
+| title = [[President of the Rhode Island Senate|President]]
+| before_election = [[Valarie Lawson]]
+| before_party = [[Rhode Island Democratic Party|Democratic]]
+}}
+{{ElectionsRI}}
+The '''2026 Rhode Island Senate election''' is scheduled to take place on Tuesday, November 3, 2026, with party primaries scheduled for Wednesday, September 9, 2026.<ref>{{cite web |title=2026 Statewide Elections |url=https://vote.sos.ri.gov/forms/elections/ElectionPage/PPPEng.html |website=Rhode Island Department of State |access-date=28 May 2025}}</ref> [[Rhode Island]] voters will elect 38 representatives to serve two-year terms in the [[Rhode Island Senate]].
+
+The election will take place in tandem with elections for the [[2026 Rhode Island gubernatorial election|governor]], [[2026 Rhode Island lieutenant gubernatorial election|lieutenant governor]], [[2026 United States Senate election in Rhode Island|U.S. Senate]], [[2026 United States House of Representatives elections in Rhode Island|U.S. House]], and the [[2026 Rhode Island House of Representatives election|state house]].
+
+{{TOC limit|3}}
+
+==2025–2026 special elections==
+===District 4: August 5, 2025===
+{{Infobox election
+| election_name = 2025 District 4 special election
+| country = Rhode Island
+| type = by-election
+| turnout = 
+| previous_election = 2024 Rhode Island Senate election
+| previous_year = 2024
+| election_date = August 5, 2025
+| next_election = 2026 Rhode Island Senate election
+| next_year = 2026
+| party1 = Democratic Party (United States)
+| candidate1 = '''[[Stefano Famiglietti]]'''
+| popular_vote1 = '''1,706'''
+| percentage1 = '''83.02%'''
+| party2 = Republican Party (United States)
+| candidate2 = Alex Asermely
+| popular_vote2 = 333
+| percentage2 = 16.20
+| map_image = 
+| map_caption = 
+| title = Senator
+| before_election = [[Dominick J. Ruggerio]]
+| before_party = Democratic Party (US)
+| after_election = [[Stefano Famiglietti]]
+| after_party = Democratic Party (US)
+}}
+A special election for Senate District 4 took take place on August 5, 2025, with the primary taking place July 8. The vacancy was caused by the death of Senate President [[Dominick J. Ruggerio]] from [[cancer]] on the morning of 21 April 2025. He had represented the 4th district since 2005, but served in the legislature continuously since 1981. He served as majority leader from 2009 to 2017, and served as [[President of the Rhode Island Senate]] from 2017 until his death.<ref>{{cite news |last1=Fitzpatrick |first1=Edward |title=What happens next: R.I. senators must choose a new leader. Key bills hinge on their choice. |url=https://www.bostonglobe.com/2025/04/21/metro/ri-senate-elect-new-president-leadership/ |access-date=17 July 2025 |work=[[The Boston Globe]] |date=21 April 2025}}</ref> [[Valarie Lawson]] was chosen to succeed Ruggerio as Senate President.<ref>{{cite news |last1=Brill |first1=Lauren |last2=Nesi |first2=Ted |title=Lawson, Ciccone tapped to lead RI Senate after death of Ruggerio |url=https://www.wpri.com/news/politics-government/lawson-ciccone-tapped-to-lead-ri-senate-after-death-of-ruggerio/ |access-date=17 July 2025 |work=WPRI.com |date=29 April 2025 |archive-url=https://web.archive.org/web/20250504151138/https://www.wpri.com/news/politics-government/lawson-ciccone-tapped-to-lead-ri-senate-after-death-of-ruggerio/ |archive-date=May 4, 2025 |url-status=dead}}</ref> Stefano Famiglietti won both the primary and general election.
+
+Senate District 4 represents portions of the municipalities of [[North Providence, Rhode Island|North Providence]] and [[Providence, Rhode Island|Providence]]. As of July 2025, registered voters affiliated with the Democratic Party heavily outnumber registered Republicans. Of the 21,169 registered voters, 9,519 or 45.0% are registered Democrats, 2,356 or 11.1% are registered Republicans, and 9,294 or 43.9% have no partisan affiliation.<ref>{{cite web |title=Rhode Island Voter Registration, State Senate District 4 |url=https://datahub.sos.ri.gov/RegisteredVoter.aspx |website=Rhode Island Secretary of State |access-date=17 July 2025}}</ref>
+
+====Democratic primary====
+=====Nominee=====
+*[[Stefano Famiglietti]], [[North Providence, Rhode Island|North Providence]] Councilmember from the 2nd district<ref name="Signal"/>
+
+=====Eliminated in primary=====
+*Lenny Cioe, nurse and candidate for this seat in [[2020 Rhode Island Senate election|2020]], [[2022 Rhode Island Senate election|2022]], and [[2024 Rhode Island Senate election|2024]]<ref name="Signal">{{cite web|url=https://rhodeislandcurrent.com/2025/05/30/six-candidates-signal-intent-to-run-for-r-i-senate-seat/|title=Six candidates signal intent to run for R.I. Senate seat|last=Lavin|first=Nancy|date=May 30, 2025|access-date=July 9, 2025|website=[[States Newsroom|Rhode Island Current]]}}</ref>
+*[[Marcia Ranglin-Vassell]], former [[Rhode Island House of Representatives|state representative]] from the 5th district (2017-2023)<ref name="Baccari 5/1/2025">{{cite web|url=https://www.wpri.com/news/elections/former-state-rep-ranglin-vassell-to-run-for-ruggerios-senate-seat/|title=Former state Rep. Ranglin-Vassell to run for Ruggerio's Senate seat|date=May 1, 2025|access-date=May 6, 2025|last=Baccari|first=Raymond|website=[[WPRI-TV]]}}</ref>
+*Manny Taveras, account executive and brother of former [[List of mayors of Providence, Rhode Island|Mayor of Providence]] [[Angel Taveras]]<ref name="Signal"/>
+
+=====Endorsements=====
+{{Endorsements box
+| title = Stefano Famiglietti
+| width = 50em
+| list =
+;State legislators
+*[[Frank Ciccone]], Majority Leader of the [[Rhode Island Senate]] (2025–present) from the 7th district (2005–present)<ref name="Heat">{{cite web|url=https://rhodeislandcurrent.com/2025/07/07/the-heat-is-on-in-r-i-senate-district-4-ahead-of-tuesdays-democratic-primary/|title=The heat is on in R.I. Senate District 4 ahead of Tuesday’s Democratic primary|last=Lavin|first=Nancy|date=July 7, 2025|access-date=July 9, 2025|website=[[States Newsroom|Rhode Island Current]]}}</ref>
+
+;Labor unions
+*Rhode Island [[AFL-CIO]]<ref name="Heat"/>
+}}
+
+=====Results=====
+[[File:Rhode Island Senate District 4 Democratic primary, 2025 special.svg|thumb|Democratic primary results by ward:
+{{collapsible list
+| title = {{legend|#8da9e2|Famiglietti}}|{{legend|#6674DE|60–70%}}|{{legend|#3933E5|80–90%}}
+}}{{collapsible list
+| title = {{legend|#51C2C2|Ranglin-Vassell}}|{{legend|#51C2C2|50–60%}}
+}}]]
+{{Election box begin no change
+|title=Democratic primary results<ref>{{cite web|url=https://app.enhancedvoting.com/results/public/RhodeIsland/elections/spec25|title=Special Election Central Falls City Council Ward 4 & Referendum and Special Election Senate District 4 Primary|date=July 8, 2025|access-date=July 16, 2025}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Stefano Famiglietti]]
+| votes = 1,664
+| percentage = 68.06%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Marcia Ranglin-Vassell]]
+| votes = 382
+| percentage = 15.62%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Lenny Cioe
+| votes = 281
+| percentage = 11.49%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Manny Taveras
+| votes = 118
+| percentage = 4.83%
+}}
+{{Election box total no change
+| votes = 2,445
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+====Republican nominee====
+Attorney Alex Asermely was the only Republican candidate to file.<ref name="Signal"/>
+
+====Independent and third party candidates====
+=====Withdrawn=====
+*Stephen Tocco, former [[Smithfield, Rhode Island|Smithfield]] Councilmember, Democratic candidate for this district in [[2022 Rhode Island Senate election|2022]], and perennial candidate<ref>{{cite web|url=https://rhodeislandcurrent.com/briefs/five-of-six-potential-candidates-meet-signature-requirements-for-senate-district-4-special-election/|title=Five of six potential candidates meet signature requirements for Senate District 4 special election|last=Lavin|first=Nancy|date=June 10, 2025|access-date=July 9, 2025|website=[[States Newsroom|Rhode Island Current]]}}</ref>
+
+====General election====
+=====Results=====
+{{Election box begin no change
+|title=General election
+}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Stefano Famiglietti]]|votes=1,706|percentage=83.02%}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Alex Asermely|votes=333|percentage=16.20%}}
+{{Election box write-in with party link no change|votes=16|percentage=0.78%}}
+{{Election box total no change
+| votes = {{sum|1706|333|16}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+==Summary==
+===Predictions===
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|}
+
+===Incumbents by [[Rhode Island Senate|State Senate]] district===
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! colspan="1" class="sortable"| [[Rhode Island Senate|Senate]] district
+! class="unsortable"|[[Incumbent]]
+! colspan="2"| Party
+! class="unsortable"|Elected Senator
+! colspan="2"| Party
+|-
+| 1
+| [[Jake Bissaillon]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 2
+| [[Ana Quezada]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 3
+| [[Sam Zurier]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 4
+| [[Stefano Famiglietti]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 5
+| [[Sam Bell (Rhode Island politician)|Sam Bell]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 6
+| [[Tiara Mack]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 7
+| [[Frank Ciccone]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 8
+| [[Lori Urso]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 9
+| [[John Burke (Rhode Island politician)|John Burke]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 10
+| [[Walter Felag]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 11
+| [[Linda Ujifusa]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 12
+| [[Louis DiPalma]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 13
+| [[Dawn Euer]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 14
+| [[Valarie Lawson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 15
+| [[Meghan Kallman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 16
+| [[Jonathon Acosta]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 17
+| [[Thomas Paolino]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| colspan=3|''TBD''
+|-
+| 18
+| [[Robert Britto]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 19
+| [[Ryan W. Pearson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 20
+| [[Brian Thompson (politician)|Brian Thompson]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 21
+| [[Gordon Rogers]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| colspan=3|''TBD''
+|-
+| 22
+| [[David Tikoian]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 23
+| [[Jessica de la Cruz]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| colspan=3|''TBD''
+|-
+| 24
+| [[Melissa Murray (politician)|Melissa Murray]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 25
+| [[Andrew Dimitri]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 26
+| [[Todd Patalano]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 27
+| [[Hanna Gallo]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 28
+| [[Lammis Vargas]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 29
+| [[Peter Appollonio Jr.]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 30
+| [[Mark McKenney]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 31
+| [[Matthew LaMountain]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 32
+| [[Pamela J. Lauria]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 33
+| [[Leonidas Raptakis]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 34
+| [[Elaine J. Morgan]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Rhode Island Republican Party|Rep]]
+| colspan=3|''TBD''
+|-
+| 35
+| [[Bridget Valverde]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 36
+| [[Alana DiMario]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 37
+| [[V. Susan Sosnowski]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+| 38
+| [[Victoria Gu]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Rhode Island Democratic Party|Dem]]
+| colspan=3|''TBD''
+|-
+|}
+
+==Background==
+[[File:2024 RI Senate election by vote share.svg|350px|thumb|[[2024 Rhode Island Senate election]] by vote share<br>
+{{col-begin}}
+{{col-2}}
+'''Democrats:'''
+{{legend|#0D0596|90–100%}}
+{{legend|#584CDE|70–80%}}
+{{legend|#6674DE|60–70%}}
+{{legend|#7996E2|50–60%}}
+{{col-2}}
+'''Republicans:'''
+{{legend|#A80000|90–100%}}
+{{legend|#D75D5D|60–70%}}
+{{legend|#E27F7F|50–60%}}
+{{col-end}}
+]]
+
+== See also ==
+* [[2026 United States elections]]
+* [[2026 United States Senate election in Rhode Island]]
+* [[2026 United States House of Representatives elections in Rhode Island]]
+* [[2024 Rhode Island Senate election]]
+* [[Rhode Island Senate]]
+
+==Notes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+==External links==
+* [https://www.rilegislature.gov/senators/default.aspx State Senate]
+* [https://ballotpedia.org/Rhode_Island_State_Senate_elections,_2026 Election] at [[Ballotpedia]]
+
+{{2026 United States elections}}
+
+[[Category:Rhode Island Senate elections|2026]]
+[[Category:2026 Rhode Island elections|Senate]]
+[[Category:2026 state legislature elections in the United States|Rhode Island Senate]]

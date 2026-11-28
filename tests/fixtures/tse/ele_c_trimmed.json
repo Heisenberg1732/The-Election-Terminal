@@ -1,0 +1,67 @@
+{
+ "dg": "18/10/2026",
+ "hg": "12:38:11",
+ "f": "o",
+ "idg": "3715499",
+ "arq": [
+  {
+   "tp": "ft",
+   "dir": "<base>/<ambiente>/<ciclo>/<cd_eleicao>/fotos/<uf>"
+  },
+  {
+   "tp": "cm",
+   "dir": "<base>/<ambiente>/<ciclo>/<cd_eleicao>/config"
+  },
+  {
+   "tp": "e",
+   "dir": "<base>/<ambiente>/<ciclo>/<cd_eleicao>/dados/<uf>"
+  },
+  {
+   "tp": "cs",
+   "dir": "<base>/<ambiente>/<ciclo>/arquivo-urna/<cd_pleito>/config/<uf>"
+  },
+  {
+   "tp": "ab",
+   "dir": "<base>/<ambiente>/<ciclo>/<cd_eleicao>/dados/<uf>"
+  },
+  {
+   "tp": "u",
+   "dir": "<base>/<ambiente>/<ciclo>/<cd_eleicao>/dados/<uf>"
+  },
+  {
+   "tp": "aux",
+   "dir": "<base>/<ambiente>/<ciclo>/arquivo-urna/<cd_pleito>/dados/<uf>/<municipio>/<zona>/<secao>"
+  }
+ ],
+ "pl": [
+  {
+   "cd": "3220",
+   "cdpr": "1219",
+   "c": "ele2026",
+   "dt": "04/10/2026",
+   "dtlim": "04/10/2034",
+   "e": [
+    {
+     "cd": "6257",
+     "cdt2": "6258",
+     "sqele": "20322002026",
+     "nm": "Eleição Ordinária Federal - 2026 1º Turno",
+     "t": "1",
+     "tp": "8",
+     "abr": [
+      {
+       "cd": "br",
+       "cp": [
+        {
+         "cd": "1",
+         "ds": "Presidente",
+         "tp": "1"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -36,10 +36,9 @@ def test_order_items_priority():
 
     polls_closed = [{"id": "polls-closed-1", "kind": "polls_closed", "is_key": False, "interrupt": False, "text": "x"}]
     election_today = [{"id": "election-today-1", "kind": "election_today", "is_key": False, "interrupt": False, "text": "x"}]
-    key_polls = [{"id": "poll-1", "kind": "poll", "is_key": True, "interrupt": False, "text": "x"}]
     headlines = [{"id": "headline-1", "kind": "headline", "is_key": False, "interrupt": False, "text": "x"}]
 
-    ordered = _order_items(results, polls_closed, election_today, key_polls, headlines)
+    ordered = _order_items(results, polls_closed, election_today, headlines)
 
     assert [i["id"] for i in ordered] == [
         called_key["id"],
@@ -48,12 +47,76 @@ def test_order_items_priority():
         election_today[0]["id"],
         called_other["id"],
         live_other["id"],
-        key_polls[0]["id"],
         headlines[0]["id"],
     ]
 
 
 def test_order_items_skips_empty_categories():
     called_key = _item("result_called", True)
-    ordered = _order_items([called_key], [], [], [], [])
+    ordered = _order_items([called_key], [], [], [])
     assert ordered == [called_key]
+
+
+def _world_db(rows):
+    """In-memory SQLite session holding the given (headline, date, country) rows."""
+    from sqlalchemy import create_engine
+    from sqlalchemy.orm import sessionmaker
+
+    from app.db import Base
+    from app.models.election import Headline
+
+    engine = create_engine("sqlite://")
+    Base.metadata.create_all(engine)
+    db = sessionmaker(bind=engine)()
+    for i, (text, published, country) in enumerate(rows):
+        db.add(Headline(headline=text, published_at=published, source_name="t", source_url=f"https://x/{i}", country=country))
+    db.commit()
+    return db
+
+
+def test_world_ticker_spreads_across_countries_and_caps_us():
+    from datetime import timezone
+
+    from app.services import ticker_service
+
+    now = datetime(2026, 10, 13, 12, 0, tzinfo=timezone.utc)
+    rows = [(f"US story {i}", date(2026, 10, 12 - i % 3), "United States") for i in range(10)]
+    rows += [("Sweden vote count", date(2026, 9, 20), "Sweden"), ("Brazil runoff set", date(2026, 10, 5), "Brazil")]
+    items = ticker_service.build_world_ticker_items(_world_db(rows), now)
+    texts = [i["text"] for i in items]
+    assert sum(t.startswith("US story") for t in texts) == ticker_service.WORLD_US_HEADLINE_CAP
+    assert any("Sweden" in t for t in texts) and any("Brazil" in t for t in texts)
+    # the first round deals one story per country, so a US story can't take every early slot
+    assert sum(t.startswith("US story") for t in texts[:3]) <= 1
+
+
+def test_world_ticker_tags_foreign_headlines_without_their_country():
+    from datetime import timezone
+
+    from app.services import ticker_service
+
+    now = datetime(2026, 10, 13, 12, 0, tzinfo=timezone.utc)
+    rows = [("Would anyone like to be the prime minister?", date(2026, 10, 7), "New Zealand"),
+            ("Sweden's talks end with no result", date(2026, 9, 28), "Sweden")]
+    texts = [i["text"] for i in ticker_service.build_world_ticker_items(_world_db(rows), now)]
+    assert "New Zealand: Would anyone like to be the prime minister?" in texts
+    assert "Sweden's talks end with no result" in texts  # already names the country
+
+
+def test_country_ticker_has_only_that_countrys_headlines():
+    from datetime import timezone
+
+    from app.services import ticker_service
+
+    now = datetime(2026, 10, 13, 12, 0, tzinfo=timezone.utc)
+    rows = [
+        ("Sweden talks end", date(2026, 9, 28), "Sweden"),
+        ("Older Sweden story", date(2026, 8, 1), "Sweden"),
+        ("Brazil runoff set", date(2026, 10, 5), "Brazil"),
+        ("US Senate poll", date(2026, 10, 10), "United States"),
+        ("Ancient Sweden story", date(2025, 1, 1), "Sweden"),
+    ]
+    db = _world_db(rows)
+    texts = [i["text"] for i in ticker_service.build_country_ticker_items(db, now, "sweden")]
+    assert texts == ["Sweden talks end", "Older Sweden story"]  # newest first, in the window, no other country
+    assert ticker_service.build_country_ticker_items(db, now, "atlantis") == []

@@ -1,0 +1,3059 @@
+<!-- title: 2026 Arizona Senate election -->
+{{Short description|2026 election in Arizona, United States}}
+{{see also|2026 United States state legislative elections|2026 Arizona elections}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Arizona Senate election
+| country = Arizona
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Arizona Senate election
+| previous_year = 2024
+| election_date = November 3, 2026
+| next_election = 2028 Arizona Senate election
+| next_year = 2028
+| seats_for_election = All 30 seats of the [[Arizona Senate]]
+| majority_seats = 16
+| image1 = File:Warren_Petersen by Gage Skidmore 2.jpg
+| leader1 = [[Warren Petersen]] <br /> (retiring)
+| party1 = Arizona Republican Party
+| leader_since1 = January 9, 2023
+| last_election1 = 17 seats, 53.40%
+| seats_before1 = '''17'''
+| seats_needed1 = {{steady}}
+| seats_1 = 
+| seats_after1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = File:Priya Sundareshan (54272869644) (cropped).jpg
+| leader2 = [[Priya Sundareshan]]
+| party2 = Arizona Democratic Party
+| leader_since2 = January 13, 2025
+| last_election2 = 13 seats, 46.33%
+| seats_before2 = 13
+| seats_needed2 = {{increase}} 3
+| seats_2 = 
+| seats_after2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = [[File:2026 Arizona State Senate election.svg|300px]]
+| map_caption = '''Incumbents and retirements:''' <br/>{{Legend0|#F48882|Republican incumbent}}<br/>{{Legend0|#CA0120|Republican incumbent retiring}}<br/> {{Legend0|#92C5DE|Democratic incumbent}}<br/>{{Legend0|#0671B0|Democratic incumbent retiring}}
+| title = President of the Senate
+| before_election = [[Warren Petersen]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+| leaders_seat1 = {{nowrap|[[Arizona's 14th legislative district|14th]]&ndash;[[Gilbert, Arizona|Gilbert]]}}| leaders_seat2 = {{nowrap|[[Arizona's 18th legislative district|18th]]&ndash;[[Tucson, Arizona|Tucson]]}}
+}}
+{{ElectionsAZ}}
+
+The '''2026 Arizona Senate election''' will be held on November 3, 2026. Voters will elect members of the [[Arizona Senate]] in all 30 of the state's [[List of Arizona legislative districts|legislative districts]] to serve a two-year term. Primary elections were held on July 21, 2026.
+
+The [[Arizona Republican Party|Republican Party]] holds a majority over the [[Arizona Democratic Party|Democratic Party]], controlling 17 seats to the latter's 13 seats.
+
+== Background ==
+=== Partisan background ===
+In the 2024 presidential election, Donald Trump won 17 districts, while Kamala Harris won 13. In the previous election in 2024, the Republican Party increased its margin by one seat, with a total of 17 seats, compared to the 13 seats held by the Democratic Party.
+[[File:AZ 2024 Presidential Results by State Legislative District.svg|236x236px|thumb|center| {{col-begin}} {{col-2}} '''Harris''' {{legend|#B9D7FF|40–50%}} {{legend|#86B6F2|50–60%}} {{legend|#4389E3|60–70%}} {{legend|#1666CB|70–80%}}{{col-2}} '''Trump'''  {{legend|#E27F90|50–60%}} {{legend|#CC2F4A|60–70%}} {{legend|#D40000|70–80%}}  {{col-end}} ]]
+
+==Predictions==
+{| class="wikitable" style="text-align:center" 
+!Source
+!Ranking
+!As of
+|-
+|align=left|[[Sabato's Crystal Ball]]<ref>{{cite web|last=Jacobson|first=Louis|title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/|website=[[Sabato's Crystal Ball]]|access-date=January 22, 2026|date=January 22, 2026}}</ref>
+|{{USRaceRating|Tossup}}
+|January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2026 Arizona State Legislative Forecast |url=https://projects.statenavigate.com/25-26/states/az/forecast-upper.html |access-date=2026-10-14 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Likely|D|flip}}
+| October 14, 2026
+|}
+
+
+== Overview ==
+{| class="wikitable"
+|-
+|colspan=13 align=center|
+|-
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidates
+! colspan="2" | Votes
+! colspan="3" | Seats
+|-
+! {{Abbr|No.|Number}}
+! %
+! Before
+! After
+! +/–
+|-
+! style="background-color:{{party color|Republican Party (United States)}}" |
+| [[Arizona Republican Party|Republican]]
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" {{party shading/Republican}} | 
+| align="right" | 
+| align="right" | 
+|-
+! style="background-color:{{party color|Democratic Party (United States)}}" |
+| [[Arizona Democratic Party|Democratic]]
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 
+|-
+! style="background-color:{{party color|Green Party (United States)}}" |
+| [[Arizona Green Party|Green]]
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 
+|-
+! style="background-color:{{party color|Independent}}" |
+| [[Independent politician|Independent]]
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 
+|-
+| colspan="3" align="left" | '''Total'''
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 
+|}
+
+== Retiring incumbents ==
+=== Republicans ===
+#[[Arizona's 13th legislative district|District 13]]: [[J.D. Mesnard]] is term-limited and running for San Marcos [[justice of the peace]].<ref>{{cite web|url=https://pro.stateaffairs.com/az/yellow-sheet/senate/mesnard-jd-justice-peace-run|title=J.D. Mesnard to run for Justice of the Peace in San Marcos|date=March 20, 2026|access-date=March 21, 2026|website=State Affairs|first=Jordan|last=Gerard}}</ref>
+#[[Arizona's 14th legislative district|District 14]]: [[Warren Petersen]] is retiring to run for [[2026 Arizona Attorney General election|attorney general]].<ref>{{cite news |work=[[KJZZ-TV]] |access-date=January 27, 2025 |url=https://www.kjzz.org/politics/2025-01-27/senate-president-warren-petersen-takes-step-toward-arizona-attorney-general-run |date=January 27, 2025 |author=Sanchez, Camryn |title=Senate President Warren Petersen takes step toward Arizona attorney general run}}</ref>
+#[[Arizona's 17th legislative district|District 17]]: [[Vince Leach]] is retiring.<ref name=":2">{{Cite web|title=Sen. Vince Leach announces retirement, won't seek re-election|url=https://pro.stateaffairs.com/az/yellow-sheet/politics/gop-senator-leach-announces-retirement|website=State Affairs|access-date=2026-01-30|language=en}}</ref>
+#[[Arizona's 19th legislative district|District 19]]: [[David Gowan]] is term-limited and is running for [[2026 Arizona House of Representatives election#District 19|state house]].<ref name="Fierce">{{cite web|url=https://azcapitoltimes.com/news/2026/05/29/legislative-candidates-face-fierce-competition-ahead-of-july-primaries/|title=Legislative candidates face fierce competition ahead of July primaries|last=Thorington|first=Jakob|date=May 29, 2025|access-date=September 26, 2026|website=[[Arizona Capitol Times]]}}</ref>
+#[[Arizona's 30th legislative district|District 30]]: [[Hildy Angius]] is retiring.<ref name="McMillen 11/7/25">{{cite web|url=https://www.mohavedailynews.com/news/angius-wont-run-for-state-legislature-in-2026/article_cebd7d45-1b03-4044-9473-ecbd36844571.html|title=Angius won't run for state legislature in 2026|first=Bill|last=McMillen|website=[[Mohave Valley Daily News]]|date=November 7, 2025|access-date=December 18, 2025}}</ref>
+
+=== Democrats ===
+#[[Arizona's 5th legislative district|District 5]]: [[Lela Alston]] is term-limited.<ref>{{cite web|url=https://www.kjzz.org/podcast/prickly-a-podcast-from-kjzzs-politics-desk/2026-06-23/sen-lela-alston-is-retiring-after-34-years-in-the-arizona-legislature-heres-what-she-learned|title=Sen. Lela Alston is retiring after 34 years in the Arizona Legislature. Here's what she learned|last1=Sanchez|last2=Schutsky|first1=Camryn|first2=Wayne|date=June 23, 2026|access-date=September 26, 2026|website=[[KJZZ (FM)|KJZZ]]}}</ref>
+#[[Arizona's 6th legislative district|District 6]]: [[Theresa Hatathlie]] is retiring.<ref>{{cite web|url=https://navajotimes.com/reznews/hatathlie-wont-seek-another-term-but-says-her-work-isnt-done/|title=Hatathlie won’t seek another term, but says her work isn’t done|last=Quintero|first=Donovan|date=July 2, 2026|access-date=September 25, 2026|website=[[Navajo Times]]}}</ref>
+#[[Arizona's 12th legislative district|District 12]]: [[Mitzi Epstein]] is retiring.<ref>{{cite web|url=https://pro.stateaffairs.com/az/yellow-sheet/elections/mitzi-epstein-wont-run-2026|title=Epstein declines 2026 reelection bid, cites frustrations of working within minority party|last=Priest|first=Reagan|date=September 9, 2025|access-date=September 25, 2026|website=[[Arizona Capitol Times]]}}</ref>
+#[[Arizona's 20th legislative district|District 20]]: [[Sally Ann Gonzales]] is term-limited and is running for [[2026 Arizona House of Representatives election#District 20|state house]].<ref name="Fierce"/>
+<!--== Incumbents defeated ==
+===In general election===
+====Democrats====
+-->
+
+== Summary of results by district ==
+† - Incumbent not seeking re-election <br/>
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! |{{Abbr|2024 pres.|2024 presidential election margin}}<ref>{{Cite web|title=Dave's Redistricting|url=https://davesredistricting.org/maps#stats::72e34ca5-9ae1-4ddd-96f0-697bd261294e|access-date=2025-01-26}}</ref> !! Incumbent !! colspan="2" | Party !! Elected senator !! colspan="2" | Outcome
+|-
+| [[Arizona's 1st legislative district|1st]] 
+| {{Shading PVI|R |33.2}}
+| [[Mark Finchem]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Arizona's 2nd legislative district|2nd]] 
+| {{Shading PVI|R |5.6}}
+| [[Shawnna Bolick]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Arizona's 3rd legislative district|3rd]] 
+| {{Shading PVI|R |24.5}}
+| [[John Kavanagh (Arizona politician)|John Kavanagh]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Arizona's 4th legislative district|4th]] 
+| {{Shading PVI|R |3.5}}
+| [[Carine Werner]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]]
+|
+|
+|
+|-
+| [[Arizona's 5th legislative district|5th]] 
+| {{Shading PVI|D |36.4}}
+| [[Lela Alston]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Arizona's 6th legislative district|6th]] 
+| {{Shading PVI|D |27.2}}
+| [[Theresa Hatathlie]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Arizona's 7th legislative district|7th]] 
+| {{Shading PVI|R |29.9}}
+| [[Wendy Rogers (politician)|Wendy Rogers]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Arizona's 8th legislative district|8th]] 
+| {{Shading PVI|D |19.7}}
+| [[Lauren Kuby]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Arizona's 9th legislative district|9th]] 
+| {{Shading PVI|D |3.0}}
+| [[Kiana Sears]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Arizona's 10th legislative district|10th]] 
+| {{Shading PVI|R |20.9}}
+| [[Dave Farnsworth]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]]
+|
+|
+|
+|-
+| [[Arizona's 11th legislative district|11th]] 
+| {{Shading PVI|D |39.8}}
+| [[Catherine Miranda]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Arizona's 12th legislative district|12th]] 
+| {{Shading PVI|D |15.9}}
+| [[Mitzi Epstein]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Arizona's 13th legislative district|13th]] 
+| {{Shading PVI|R |1.2}}
+| [[J. D. Mesnard]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]]
+|
+|
+|
+|-
+| [[Arizona's 14th legislative district|14th]] 
+| {{Shading PVI|R |18.3}}
+| [[Warren Petersen]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]]
+|
+|
+|
+|-
+| [[Arizona's 15th legislative district|15th]] 
+| {{Shading PVI|R |30.5}}
+| [[Jake Hoffman (Arizona politician)|Jake Hoffman]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]]
+|
+|
+|
+|-
+| [[Arizona's 16th legislative district|16th]] 
+| {{Shading PVI|R |9.4}}
+| [[T. J. Shope]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]]
+|
+|
+|
+|-
+| [[Arizona's 17th legislative district|17th]] 
+| {{Shading PVI|R |3.9}}
+| [[Vince Leach]]† 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]]
+|
+|
+|
+|-
+| [[Arizona's 18th legislative district|18th]] 
+| {{Shading PVI|D |24.0}}
+| [[Priya Sundareshan]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Arizona's 19th legislative district|19th]] 
+| {{Shading PVI|R |23.0}}
+| [[David Gowan]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Arizona's 20th legislative district|20th]] 
+| {{Shading PVI|D |43.2}}
+| [[Sally Ann Gonzales]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Arizona's 21st legislative district|21st]] 
+| {{Shading PVI|D |18.5}}
+| [[Rosanna Gabaldón]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Arizona's 22nd legislative district|22nd]] 
+| {{Shading PVI|D |21.1}}
+| [[Eva Diaz (Arizona politician)|Eva Diaz]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Arizona's 23rd legislative district|23rd]] 
+| {{Shading PVI|D |1.8}}
+| [[Brian Fernandez (politician)|Brian Fernandez]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Arizona's 24th legislative district|24th]] 
+| {{Shading PVI|D |20.5}}
+| [[Analise Ortiz]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Arizona's 25th legislative district|25th]] 
+| {{Shading PVI|R |29.4}}
+| [[Tim Dunn (politician)|Tim Dunn]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]]  
+|
+|
+|
+|-
+| [[Arizona's 26th legislative district|26th]] 
+| {{Shading PVI|D |28.8}}
+| [[Flavio Bravo]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Arizona's 27th legislative district|27th]] 
+| {{Shading PVI|R |11.3}}
+| [[Kevin Payne (politician)|Kevin Payne]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]]
+|
+|
+|
+|-
+| [[Arizona's 28th legislative district|28th]] 
+| {{Shading PVI|R |23.1}}
+| [[Frank Carroll (Arizona politician)|Frank Carroll]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]]  
+|
+|
+|
+|-
+| [[Arizona's 29th legislative district|29th]]
+| {{Shading PVI|R |18.3}}
+| [[Janae Shamp]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]]
+|
+|
+|
+|-
+| [[Arizona's 30th legislative district|30th]] 
+| {{Shading PVI|R |55.2}}
+| [[Hildy Angius]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]]
+|
+|
+|
+|-
+|}
+
+{{notelist}}
+
+== District 1 ==
+{{Infobox election
+| election_name = 2026 Arizona's 1st legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 1
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = Mark Finchem (52484896992) (cropped).jpg
+| nominee1 = [[Mark Finchem]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Christine Dargon
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Mark Finchem]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 1st legislative district}}
+
+The 1st district is located in [[Northern Arizona]], containing almost all of [[Yavapai County, Arizona|Yavapai County]] and a small section of [[Coconino County, Arizona|Coconino County]] containing [[Sedona, Arizona|Sedona]]. The incumbent is one-term Republican [[Mark Finchem]] of [[Prescott, Arizona|Prescott]], who is eligible to run for re-election.
+
+In 2024, Finchem defeated Democratic nominee Mike Fogel 69.5% to 34.1% after winning the Republican primary against incumbent Senator [[Ken Bennett]].
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* [[Mark Finchem]], incumbent state senator (2025–present)<ref>{{Cite web |title=Senator Mark Finchem - Never Stop Fighting |url=https://votefinchem.com/ |archive-url=https://web.archive.org/web/20260407004012/https://votefinchem.com/ |archive-date=7 April 2026 |access-date=7 April 2026}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Mark Finchem (R)
+|$139,675.00
+|$113,823.26
+|$37,467.39
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1">{{Cite web |title=SeeTheMoney |url=https://seethemoney.az.gov/#JurisdictionId=0%7CPage=1%7CstartYear=2025%7CendYear=2026%7CIsLessActive=false%7CShowOfficeHolder=false%7CView=Detail%7CTablePage=1%7CTableLength=10 |access-date=2026-01-22 |website=seethemoney.az.gov}}</ref>
+|}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref>{{Cite web |title=2026 Arizona Primary Results|url=https://azsos.gov/elections/election-information/2026-election-info |access-date=2026-08-09}}</ref>}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Mark Finchem]]|votes=41,659|percentage=100.00}}
+{{Election box total no change|votes=41,659|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* Christine Dargon, psychologist, educator, and wellness entrepreneur<ref>{{Cite web|title=Christine Dargon reannounces campaign for state senate following controversy with Democrats in the Verde Valley|url=https://www.verdenews.com/news/christine-dargon-reannounces-campaign-for-state-senate-following-controversy-with-democrats-in-the-verde-valley/article_7bd0d5ff-7d62-49d5-b86e-0da8c02617da.html|website=The Verde Independent|date=2026-01-27|access-date=2026-01-30|language=en|first=NICHOLAS VALDEZ The Verde|last=Independent}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Christine Dargon (D)
+|$100.00
+|$127.64
+|$2,150.00
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Christine Ellen Dargon|votes=17,722|percentage=100.00}}
+{{Election box total no change|votes=17,722|percentage=100.0}}
+{{Election box end}}
+
+== District 2 ==
+{{Infobox election
+| election_name = 2026 Arizona's 2nd legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 2
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Shawnna_Bolick_2022_(cropped).jpg
+| nominee1 = [[Shawnna Bolick]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Amelia Gallitano
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Shawnna Bolick]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 2nd legislative district}}
+
+The 2nd district is located in [[Maricopa County, Arizona|Maricopa County]], containing a portion of [[Phoenix, Arizona|Phoenix]]. The incumbent is two-term Republican [[Shawnna Bolick]], who is eligible to run for re-election.
+
+In 2024, Senator Bolick defeated Democratic nominee [[Judy Schwiebert]] 50.8% to 47.2%.
+
+=== Republican primary ===
+
+==== Nominee ====
+* [[Shawnna Bolick]], incumbent state senator (2023–present)<ref name=":0">{{Cite news |last=Thorington |first=Jakob |date=10 January 2026 |title=Lawmakers face re-election amid shifting political landscape |url=https://azcapitoltimes.com/news/2026/01/10/lawmakers-face-re-election-amid-shifting-political-landscape/ |access-date=21 January 2026 |work=[[Arizona Capitol Times]]}}</ref>
+
+==== Eliminated in primary ====
+* Timothy Ferrara, community leader<ref name=":0" /><ref>{{Cite web|title=Timothy Ferrara for Arizona State House|url=https://voteferrara4az.com/|website=voteferrara4az.com|access-date=2026-01-30|language=en|first=Timothy Ferrara|last=Campaign}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Timothy Ferrara (R)
+|$3,665.00
+|$445.71
+|$705.00
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Shawnna Bolick]]|votes=11,617|percentage=71.44}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Timothy John Ferrara|votes=4,645|percentage=28.56}}
+{{Election box total no change|votes=16,262|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+====Nominee====
+
+* Amelia Gallitano, doctor, scientist, and professor at the [[University of Arizona College of Medicine – Phoenix]]<ref>{{Cite web |title=Amelia L. Gallitano-Mendel {{!}} The University of Arizona College of Medicine – Phoenix |url=https://phoenixmed.arizona.edu/directory/gallitano-mendel-amelia |access-date=2026-03-18 |website=phoenixmed.arizona.edu}}</ref><ref>{{Cite web |title=Amelia For AZ |url=https://www.ameliaforaz.com/ |access-date=2026-03-18 |website=Amelia For AZ |language=en-US}}</ref>
+
+==== Eliminated in primary ====
+* Dan Toporek, veteran, former staffer for [[Mark Kelly|U.S. Senator Mark Kelly]], and former FAA safety inspector<ref name=":0" /><ref>{{Cite web|title=DanforAZ.org {{!}} Support Community Leadership Today|url=https://www.danforaz.org/|website=DanforAZ.org|access-date=2026-01-22|language=en-US}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Amelia Gallitano (D)
+|$0.00
+|$0.00
+|$0.00
+|-
+| {{party shading/Democratic}} |Dan Toporek (D)
+|$13,282.94
+|$10,649.54
+|$3,946.46
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Amelia Gallitano|votes=11,453|percentage=77.39}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Daniel Toporek|votes=3,347|percentage=22.61}}
+{{Election box total no change|votes=14,800|percentage=100.0}}
+{{Election box end}}
+
+== District 3 ==
+{{Infobox election
+| election_name = 2026 Arizona's 3rd legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 3
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:John_Kavanagh_by_Gage_Skidmore_3.jpg
+| nominee1 = [[John Kavanagh (Arizona politician)|John Kavanagh]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Jeff Fortney
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[John Kavanagh (Arizona politician)|John Kavanagh]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 3rd legislative district}}
+
+The 3rd district occupies the northeast tip of [[Maricopa County, Arizona|Maricopa County]], containing portions of [[Phoenix, Arizona|Phoenix]], most of [[Scottsdale, Arizona|Scottsdale]], and all of [[Fountain Hills, Arizona|Fountain Hills]], [[Rio Verde, Arizona|Rio Verde]], [[Cave Creek, Arizona|Cave Creek]], [[Carefree, Arizona|Carefree]], [[New River, Arizona|New River]], and [[Anthem, Arizona|Anthem]]. The incumbent is four-term Republican [[John Kavanagh (Arizona politician)|John Kavanagh]], who is eligible to run for re-election due to serving non-consecutive terms.
+
+In 2024, Senator Kavanaugh was [[Uncontested election|unopposed]] in his re-election bid.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* [[John Kavanagh (Arizona politician)|John Kavanagh]], incumbent state senator (2015–2019, 2023–present)<ref>{{Cite web |title=Re-Elect State Senator John Kavanagh {{!}} Arizona State Senate District 3 |url=https://www.electkavanagh.com/ |access-date=2026-04-06 |website=Elect Kavanagh |language=en}}</ref>
+
+==== Eliminated in primary ====
+* Robert Wallace, conservative activist and grassroots organizer<ref>{{Cite web|title=Robert 4 You|url=https://www.robert4you.com/|website=Robert 4 You|access-date=2026-01-30|language=en-US}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |John Kavanagh (R)
+|$91,535.61
+|$6,253.94
+|$175,293.20
+|-
+| {{party shading/Republican}} |Robert Wallace (R)
+|$239.40
+|$0.00
+|$239.40
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[John Kavanagh (Arizona politician)|John Kavanagh]]|votes=35,902|percentage=85.23}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Robert Michael Wallace|votes=6,224|percentage=14.77}}
+{{Election box total no change|votes=42,126|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* Jeff Fortney, at-large member of the [[Cave Creek Unified School District]] (2021–present)<ref>{{Cite web |title=Jeff Fortney |url=https://electfortney.com/ |access-date=2026-04-06 |website=Jeff Fortney |language=en}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Jeff Fortney (D)
+|$7,195.00
+|$3,490.88
+|$3,704.12
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Jeffrey Fortney|votes=19,696|percentage=100.00}}
+{{Election box total no change|votes=19,696|percentage=100.0}}
+{{Election box end}}
+
+
+== District 4 ==
+{{Infobox election
+| election_name = 2026 Arizona's 4th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 4
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Carine Werner by Gage Skidmore (cropped).png
+| nominee1 = [[Carine Werner]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = File:Aaron_Lieberman_by_Gage_Skidmore.jpg
+| nominee2 = [[Aaron Lieberman]]
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Carine Werner]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 4th legislative district}}
+
+The 4th district is located in [[Maricopa County, Arizona|Maricopa County]], containing portions of [[Phoenix, Arizona|Phoenix]] and [[Scottsdale, Arizona|Scottsdale]] and all of [[Paradise Valley, Arizona|Paradise Valley]]. The incumbent is one-term Republican [[Carine Werner]], who is eligible to run for re-election.
+
+In 2024, Werner defeated incumbent Democratic Senator [[Christine Marsh]], 51.9% to 48.1%.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* [[Carine Werner]], incumbent state senator (2025–present)<ref name=":3">{{Cite web |title=Aaron Lieberman and Carine Werner face off for LD 4 Senate Race - Daily Independent |url=https://www.yourvalley.net/stories/aaron-lieberman-and-carine-werner-face-off-for-ld-4-senate-race,673393 |access-date=2026-04-07 |website=The Daily Independent at YourValley.net |language=en}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Carine Werner (R)
+|$304,437.96
+|$40,682.51
+|$272,939.27
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Carine Werner]]|votes=25,102|percentage=100.00}}
+{{Election box total no change|votes=25,102|percentage=100.0}}
+{{Election box end}}
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Aaron Lieberman]], former state representative from the [[Arizona's 28th legislative district|28th district]] and candidate for governor in [[2022 Arizona gubernatorial election|2022]]<ref name=":3" />
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Aaron Lieberman (D)
+|$101,585.00
+|$13,187.39
+|$88,397.61
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Aaron Lieberman]]|votes=22,545|percentage=100.00}}
+{{Election box total no change|votes=22,545|percentage=100.0}}
+{{Election box end}}
+
+== District 5 ==
+{{Infobox election
+| election_name = 2026 Arizona's 5th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 5
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Christine_Marsh_(53875214286)_(cropped).jpg
+| nominee1 = [[Christine Marsh]]
+| party1 = Arizona Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Jason LaForest
+| party2 = [[Arizona Independent Party|Independent]]
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Lela Alston]]
+| before_party = Arizona Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 5th legislative district}}
+
+The 5th district is located in [[Maricopa County, Arizona|Maricopa County]], located entirely in central [[Phoenix, Arizona|Phoenix]]. The incumbent is thirteen-term Democrat [[Lela Alston]], who is ineligible to run for re-election.
+
+In 2024, Senator Alston defeated Republican nominee Joshua Ortega 68.3% to 31.7%.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Christine Marsh]], public school teacher and former state senator from the [[Arizona's 27th legislative district|27th]] and [[Arizona's 4th legislative district|4th district]] (2021–2025)<ref>{{Cite web |title=Home {{!}} Christine Marsh for State Senate |url=https://www.christineportermarsh.com/ |access-date=2026-01-24 |website=Chris. Marsh AZ_NEW |language=en}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Christine Marsh (D)
+|$53,325.34
+|$24,650.56
+|$28,633.34
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Christine Marsh]]|votes=21,771|percentage=100.00}}
+{{Election box total no change|votes=21,771|percentage=100.0}}
+{{Election box end}}
+
+=== Independents and third-party candidates ===
+
+==== Declared ====
+
+* Jason LaForest, financial strategist at the [[Arizona Department of Health Services]]<ref>{{Cite web |title=JASON LAFOREST FOR ARIZONA STATE SENATOR LD5 |url=https://www.laforest4az.com/ |access-date=2026-01-24 |website=www.laforest4az.com |language=en}}</ref> (Arizona Independent)
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Independent}} |Jason LaForest (I)
+|$800.00
+|$870.32
+|$897.77
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=No Labels primary results}}
+{{Election box candidate with party link no change|party=No Labels Party|candidate=Jason LaForest|votes=303|percentage=100.00}}
+{{Election box total no change|votes=303|percentage=100.0}}
+{{Election box end}}
+
+== District 6 ==
+{{Infobox election
+| election_name = 2026 Arizona's 6th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 6
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Jamescita_Peshlakai by Gage Skidmore.jpg
+| nominee1 = [[Jamescita Peshlakai]]
+| party1 = Arizona Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Lloyd Johnson
+| party2 = Arizona Republican Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Theresa Hatathlie]]
+| before_party = Arizona Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 6th legislative district}}
+
+The 6th district contains all of [[Apache County, Arizona|Apache County]], as well as parts of [[Coconino County, Arizona|Coconino]], [[Gila County, Arizona|Gila]], [[Graham County, Arizona|Graham]], [[Mohave County, Arizona|Mohave]], [[Navajo County, Arizona|Navajo]], and [[Pinal County, Arizona|Pinal]] County. The [[Navajo Nation|Havasupai]], [[Navajo Nation|Hopi]], [[Hualapai Indian Nation|Hualapai]], [[Kaibab Indian Reservation|Kaibab]], [[Navajo Nation|Navajo]], [[San Carlos Apache Indian Reservation|San Carlos Apache]], [[San Juan Southern Paiute Tribe of Arizona|San Juan Southern Paiute]], and [[White Mountain Apache]] tribes are all located in this district. The incumbent is three-term Democrat [[Theresa Hatathlie]], who is eligible to run for re-election.
+
+In 2024, Senator Hatathlie was unopposed in her re-election bid.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Jamescita Peshlakai]], former state senator from the [[Arizona's 7th legislative district|7th district]] (2017–2021)<ref>{{Cite web |last=Allen |first=Krista |date=2026-01-08 |title=Mae, Jamescita Peshlakai launch joint bid for Arizona House in Legislative District 6 |url=https://navajotimes.com/reznews/mae-jamescita-peshlakai-launch-joint-bid-for-arizona-house-in-legislative-district-6/ |access-date=2026-03-18 |website=Navajo Times |language=en-US}}</ref>
+
+==== Eliminated in primary ====
+* [[Myron Tsosie]], incumbent state representative (2019–present)<ref>{{Cite web |date=7 November 2025 |title=Candidate Statement of Interest |url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/tsosie-myron-24096-28149.pdf |access-date=24 January 2026}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Jamescita Peshlakai (D)
+|$945.00
+|$0.00
+|$1,105.00
+|-
+| {{party shading/Democratic}} |Myron Tsosie (D)
+|$2,750.00
+|$0.00
+|$2,750.00
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Jamescita Peshlakai]]|votes=15,987|percentage=56.18}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Myron Tsosie]]|votes=12,468|percentage=43.82}}
+{{Election box total no change|votes=28,455|percentage=100.0}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* Lloyd Johnson, maintenance manager<ref>{{Cite web |title=Lloyd Johnson For AZ {{!}} Arizona LD6 State Representative Candidate {{!}} Arizona |url=https://www.lloydjohnson4az.com/ |access-date=2026-01-24 |website=Lloyd Johnson For AZ |language=en}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Lloyd Johnson (R)
+|$1,316.03
+|$701.95
+|$1,761.40
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Lloyd Johnson|votes=8,872|percentage=100.00}}
+{{Election box total no change|votes=8,872|percentage=100.0}}
+{{Election box end}}
+
+== District 7 ==
+{{Infobox election
+| election_name = 2026 Arizona's 7th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 7
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Wendy Rogers by Gage Skidmore 2.jpg
+| nominee1 = [[Wendy Rogers (politician)|Wendy Rogers]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Mike Montiel
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Wendy Rogers (politician)|Wendy Rogers]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 7th legislative district}}
+
+The 7th district consists of parts of [[Coconino County, Arizona|Coconino]], [[Gila County, Arizona|Gila]], [[Navajo County, Arizona|Navajo]], and [[Pinal County, Arizona|Pinal]] County. The incumbent is three-term Republican [[Wendy Rogers (politician)|Wendy Rogers]], who is eligible to run for re-election.
+
+In 2024, Senator Rogers defeated Democratic nominee Haley Creighton 65.0% to 35.0%.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* [[Wendy Rogers (politician)|Wendy Rogers]], incumbent state senator (2021–present)<ref>{{Cite web |date=2016-01-07 |title=Wendy Rogers for AZ State Senate |url=https://wendyrogers.org/ |access-date=2026-04-07 |language=en-US}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Wendy Rogers (R)
+|$438,804.11
+|$238,865.46
+|$233,328.77
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Wendy Rogers (politician)|Wendy Rogers]]|votes=30,032|percentage=100.00}}
+{{Election box total no change|votes=30,032|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* Mike Montiel, veteran and community organizer<ref>{{Cite web |title=Arizona Center for Rural Leadership - Member public profile |url=https://centrl.org/Sys/PublicProfile/80618340 |access-date=2026-01-24 |website=centrl.org}}</ref><ref>{{Cite web |date=11 September 2025 |title=Candidate Statement of Interest |url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/montiel-michiel-23979-27961.pdf |access-date=24 January 2026}}</ref><ref>{{Cite web |last=Waters |first=O. Jerry |date=2026-02-17 |title=Mike Montiel for Arizona Senate LD 7 |url=https://www.paysonroundup.com/opinion/mike-montiel-for-arizona-senate-ld-7/article_f650ba35-4d8c-41f1-b49b-aaef65719a51.html |access-date=2026-04-06 |website=paysonroundup.com |language=en}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Michiel "Mike" Montiel|votes=14,211|percentage=100.00}}
+{{Election box total no change|votes=14,211|percentage=100.0}}
+{{Election box end}}
+
+== District 8 ==
+{{Infobox election
+| election_name = 2026 Arizona's 8th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 8
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Lauren_Kuby_by_Gage_Skidmore.jpg
+| nominee1 = [[Lauren Kuby]]
+| party1 = Arizona Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Bill Loughrige
+| party2 = Arizona Republican Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Lauren Kuby]]
+| before_party = Arizona Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 8th legislative district}}
+
+The 8th district is located in [[Maricopa County, Arizona|Maricopa County]], and consists of small parts of [[Mesa, Arizona|Mesa]], [[Scottsdale, Arizona|Scottsdale]], and [[Phoenix, Arizona|Phoenix]], as well as northern [[Tempe, Arizona|Tempe]]. The incumbent is one-term Democrat [[Lauren Kuby]], who is eligible to run for re-election.
+
+In 2024, Kuby defeated Republican nominee Roxana Holzapfel 60.6% to 39.4%.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Lauren Kuby]], incumbent state senator (2025–present)<ref>{{Cite web |title=Lauren Kuby for State Senate |url=https://www.kubyforsenate.com/ |access-date=2026-01-25 |website=Lauren Kuby for State Senate |language=en-US}}</ref>
+
+==== Eliminated in primary ====
+* [[Deborah Nardozzi]], former state representative for this district (2024–2025)<ref>{{Cite web |title=Deborah for Arizona {{!}} Support Arizona Leadership Today |url=https://www.deborahforarizona.com/ |access-date=2026-01-25 |website=Deborah for Arizona |language=en-US}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Lauren Kuby (D)
+|$74,731.85
+|$9,910.90
+|$62,207.94
+|-
+| {{party shading/Democratic}} |Deborah Nardozzi (D)
+|$39,826.00
+|$13,390.06
+|$25,800.94
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Lauren Kuby]]|votes=12,981|percentage=76.77}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Deborah Nardozzi]]|votes=3,928|percentage=23.23}}
+{{Election box total no change|votes=16,909|percentage=100.0}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* Bill Loughrige '(write-in)'
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Bill Loughrige (Write-in)|votes=572|percentage=100.00}}
+{{Election box total no change|votes=572|percentage=100.0}}
+{{Election box end}}
+
+== District 9 ==
+{{Infobox election
+| election_name = 2026 Arizona's 9th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 9
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Kiana Sears by Gage Skidmore.jpg
+| nominee1 = [[Kiana Sears]]
+| party1 = Arizona Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Blank4x5.svg
+| nominee2 = Bridget Fitzgibbons
+| party2 = Arizona Republican Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Kiana Sears]]
+| before_party = Arizona Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 9th legislative district}}
+
+The 9th district is located in [[Maricopa County, Arizona|Maricopa County]], and consists almost entirely of western [[Mesa, Arizona|Mesa]], as well a very small portion of [[Tempe, Arizona|Tempe]]. The incumbent is one-term Democrat [[Kiana Sears]], who was appointed to her position in 2025 after the resignation of Senator [[Eva Burch]] and is eligible to run for re-election.
+
+In 2024, incumbent Senator Burch defeated Republican nominee Robert Scantlebury 51.7% to 48.3%.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Kiana Sears]], incumbent state senator (2025–present)<ref>{{Cite web |last=Arizona |first=Kiana Maria Sears for |title=Kiana Maria Sears for Arizona |url=https://searsforarizona.com/ |access-date=2026-01-25 |website=Kiana Maria Sears for Arizona |language=en-US}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Kiana Sears (D)
+|$11,420.00
+|$3,142.17
+|$8,277.83
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Kiana Maria Sears]]|votes=12,161|percentage=100.00}}
+{{Election box total no change|votes=12,161|percentage=100.0}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* Bridget Fitzgibbons, physician<ref>{{Cite web |title=Dr. Bridget Fitzgibbons for Arizona State Senate LD9 |url=https://bridgetfitzgibbons.com/ |access-date=2026-01-25 |website=Dr. Bridget Fitzgibbons for Arizona State Senate LD9 |language=en-US}}</ref>
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Bridget Fitzgibbons|votes=10,538|percentage=100.00}}
+{{Election box total no change|votes=10,538|percentage=100.0}}
+{{Election box end}}
+
+== District 10 ==
+{{Infobox election
+| election_name = 2026 Arizona's 10th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 10
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:David Farnsworth by Gage Skidmore.jpg
+| nominee1 = [[Dave Farnsworth]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Blair Moses
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Dave Farnsworth]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 10th legislative district}}
+
+The 10th district is located in [[Maricopa County, Arizona|Maricopa County]], and consists of western [[Mesa, Arizona|Mesa]] and a small portion of [[Apache Junction, Arizona|Apache Junction]]. The incumbent is six-term Republican [[Dave Farnsworth]], who is eligible to run for re-election due to serving non-consecutive terms.
+
+In 2024, Senator Farnsworth defeated Democratic nominee Robert Doyle 61.5% to 38.5%.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* [[Dave Farnsworth]], incumbent state senator (2013–2021, 2023–present)<ref>{{Cite web |title=Wayback Machine |url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/farnsworth-david-23575-27231.pdf |archive-url=https://web.archive.org/web/20250607140035/https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/farnsworth-david-23575-27231.pdf |archive-date=2025-06-07 |access-date=2026-01-25 |website=apps.arizona.vote}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Dave Farnsworth (R)
+|$0.00
+|$0.00
+|$0.00
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[David Farnsworth]]|votes=24,189|percentage=100.00}}
+{{Election box total no change|votes=24,189|percentage=100.0}}
+{{Election box end}}
+=== Democratic primary ===
+
+==== Nominee ====
+
+* Blair Moses, lawyer<ref>{{Cite web |title=Blair Moses |url=https://ballotpedia.org/Blair_Moses |access-date=2026-04-06 |website=Ballotpedia |language=en}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Blair Moses (D)
+|$2,679.05
+|$151.27
+|$2,463.73
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Blair Moses|votes=14,577|percentage=100.00}}
+{{Election box total no change|votes=14,577|percentage=100.0}}
+{{Election box end}}
+=== Independents and third-party candidates ===
+
+==== Declared ====
+
+* Nick Fierro, doctor (Independent)<ref>{{Cite web |title=Home |url=https://vote4nickfierro.com/ |access-date=2026-04-06 |website=vote4nickfierro.com}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Independent}} |Nick Fierro (I)
+|$2,161.84
+|$59.96
+|$424.04
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+== District 11 ==
+{{Infobox election
+| election_name = 2026 Arizona's 11th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 11
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Catherine_Miranda_by_Gage_Skidmore.jpg
+| nominee1 = [[Catherine Miranda]]
+| party1 = Arizona Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = File:Joshua Ayala by Gage Skidmore.jpg
+| nominee2 = Joshua Ayala
+| party2 = Arizona Republican Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Catherine Miranda]]
+| before_party = Arizona Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 11th legislative district}}
+
+The 11th district is located in [[Maricopa County, Arizona|Maricopa County]] and consists of [[Guadalupe, Arizona|Guadalupe]] and southern [[Phoenix, Arizona|Phoenix]]. The incumbent is four-term Democrat [[Catherine Miranda]], who is eligible to run for re-election due to serving non-consecutive terms.
+
+In 2024, Senator Miranda defeated Republican nominee Joshua Ayala 72.2% to 27.8%.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Catherine Miranda]], incumbent state senator (2015–2019, 2023–present)<ref>{{Cite web |title=HOME |url=https://www.mirandaforsenate.com/ |access-date=2026-01-26 |website=Catherine Miranda fo |language=en}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Catherine Miranda (D)
+|$18,750.00
+|$12,331.79
+|$36,671.11
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Catherine Miranda]]|votes=12,905|percentage=100.00}}
+{{Election box total no change|votes=12,905|percentage=100.0}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* Joshua Ayala, business executive and nominee for this district in [[2024 Arizona Senate election#District 11|2024]]<ref>{{Cite web |title=Joshua Ayala |url=https://ballotpedia.org/Joshua_Ayala |access-date=2026-01-26 |website=Ballotpedia |language=en}}</ref><ref>{{Cite web |date=24 August 2025 |title=Candidate Statement of Interest |url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/ayala-joshua-23960-27921.pdf |access-date=25 January 2026}}</ref>
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Joshua Ayala|votes=3,435|percentage=100.00}}
+{{Election box total no change|votes=3,435|percentage=100.0}}
+{{Election box end}}
+
+== District 12 ==
+{{Infobox election
+| election_name = 2026 Arizona's 12th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 12
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = Patty Contreras by Gage Skidmore 2.jpg
+| nominee1 = [[Patty Contreras]]
+| party1 = Arizona Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Anthony Ramirez
+| party2 = [[Arizona Independent Party|Independent]]
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Mitzi Epstein]]
+| before_party = Arizona Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{see also|Arizona's 12th legislative district}}
+
+The 12th district is located in [[Maricopa County, Arizona|Maricopa County]] and consists of parts of [[Chandler, Arizona|Chandler]], [[Tempe, Arizona|Tempe]], and [[Phoenix, Arizona|Phoenix]]. The incumbent is two-term Democrat [[Mitzi Epstein]], who is eligible to run for re-election but has opted to retire.<ref>{{Cite web |title=Sen. Epstein plans to exit Senate, cites minority constraints |url=https://pro.stateaffairs.com/AZ/elections/mitzi-epstein-wont-run-2026 |access-date=2026-01-26 |website=State Affairs |language=en}}</ref>
+
+In 2024, Senator Epstein defeated Republican nominee Cara Vicini 58.1% to 41.9%.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Patty Contreras]], incumbent state representative for this district (2023–present)<ref>{{Cite web |title=Home |url=https://www.contrerasforaz.net/ |access-date=2026-01-26 |website=PATTY CONTRERAS FOR ARIZONA |language=en}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Patty Contreras (D)
+|$22,137.00
+|$7,403.16
+|$31,324.30
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Patty Contreras|Patricia "Patty" Contreras]]|votes=22,070|percentage=100.00}}
+{{Election box total no change|votes=22,070|percentage=100.0}}
+{{Election box end}}
+
+=== Independents and third-party candidates ===
+
+==== Declared ====
+
+* Anthony Ramirez, attorney (Arizona Independent)<ref>{{Cite web |last=Ramirez |first=Anthony |date=23 February 2026 |title=Anthony Jason Ramirez's Post |url=https://www.facebook.com/ajramirez1969/posts/pfbid02HBjtFbBoHbptH2vFSRJMHYRHmRSAAdiffzjr1rnk5zdM2XBLgvHdPmULT9L5cdfFl |access-date=18 March 2026}}</ref>
+==== Results ====
+{{Election box begin no change|title=No Labels primary results}}
+{{Election box winning candidate with party link no change|party=No Labels Party|candidate=Anthony Jason Ramirez|votes=445|percentage=100.00}}
+{{Election box total no change|votes=445|percentage=100.0}}
+{{Election box end}}
+
+== District 13 ==
+{{Infobox election
+| election_name = 2026 Arizona's 13th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 13
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Julie_Willoughby_by_Gage_Skidmore_3.jpg
+| nominee1 = [[Julie Willoughby]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Kristie O'Brien
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[J.D. Mesnard]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 13th legislative district}}
+
+The 13th district is located in [[Maricopa County, Arizona|Maricopa County]] and consists of most of [[Chandler, Arizona|Chandler]] and [[Sun Lakes, Arizona|Sun Lakes]], as well as small parts of western [[Gilbert, Arizona|Gilbert]]. The incumbent is four-term Republican [[J. D. Mesnard]], who is ineligible to run for re-election.
+
+In 2024, Senator Mesnard defeated Democratic nominee Sharon Lee Winters 53.1% to 46.9%.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* [[Julie Willoughby]], incumbent state representative for this district<ref>{{Cite web |last=Willoughby |first=Elect Julie |title=Elect Julie Willoughby |url=https://juliewilloughby.org/ |access-date=2026-01-26 |website=Elect Julie Willoughby |language=en-US}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Julie Willoughby (R)
+|$144,277.68
+|$11,666.61
+|$132,611.07
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Julie Willoughby]]|votes=20,222|percentage=100.00}}
+{{Election box total no change|votes=20,222|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* Kristie O'Brien, lawyer<ref>{{Cite web |title=Kristie O’Brien. Arizona State Senate {{!}} Empower Arizona Families Today |url=https://www.kristieforaz.com/ |access-date=2026-01-26 |website=Kristie O’Brien. Arizona State Senate |language=en-US}}</ref>
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Kristie O'Brien|votes=17,165|percentage=100.00}}
+{{Election box total no change|votes=17,165|percentage=100.0}}
+{{Election box end}}
+
+== District 14 ==
+{{Infobox election
+| election_name = 2026 Arizona's 14th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 14
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = Mylie Biggs Speaking 2025 AmericaFest (cropped).jpg
+| nominee1 = Mylie Biggs
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Stephanie Walsh
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Warren Petersen]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 14th legislative district}}
+
+The 14th district is located in [[Maricopa County, Arizona|Maricopa County]] and consists of most of [[Gilbert, Arizona|Gilbert]], as well as tiny parts of [[Queen Creek, Arizona|Queen Creek]] and [[Chandler, Arizona|Chandler]]. The incumbent is four-term Republican and [[President of the Arizona Senate]], [[Warren Petersen]], who is eligible to run for re-election due to serving non-consecutive terms but has opted to instead [[2026 Arizona Attorney General election|run for attorney general]].<ref>{{Cite web |title=Warren Petersen for Attorney General |url=https://www.petersenforag.com/ |access-date=2026-01-26 |website=Petersen for Attorney General |language=en-US}}</ref>
+
+In 2024, Senator Petersen defeated Democratic nominee Elizabeth Brown 60.1% to 39.9%.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* Mylie Biggs, conservative political activist and daughter of U.S. representative [[Andy Biggs]]<ref>{{Cite web|title=Biggs’ daughter said women shouldn’t hold public office. But she’s running for AZ state Senate|url=https://www.kjzz.org/politics/2025-08-07/biggs-daughter-said-women-shouldnt-hold-public-office-but-shes-running-for-az-state-senate|language=en-US|last=Sanchez|first=Camryn|date=August 7, 2025|access-date=July 27, 2026|website=[[KJZZ (FM)]]}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Mylie Biggs (R)
+|$7,313.38
+|$1,412.71
+|$11,811.34
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Mylie Biggs|votes=21,255|percentage=100.00}}
+{{Election box total no change|votes=21,255|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* Stephanie Walsh, engineer<ref>{{Cite web |title=Home |url=https://www.walshforarizona.com/ |access-date=2026-01-26 |website=Walsh For Arizona Se |language=en}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Stephanie Walsh (D)
+|$8,175.00
+|$4,201.79
+|$4,470.51
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Stephanie Walsh|votes=13,317|percentage=100.00}}
+{{Election box total no change|votes=13,317|percentage=100.0}}
+{{Election box end}}
+
+== District 15 ==
+{{Infobox election
+| election_name = 2026 Arizona's 15th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 15
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Jake_Hoffman_by_Gage_Skidmore.jpg
+| nominee1 = [[Jake Hoffman (politician)|Jake Hoffman]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Jayme Accalia
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Jake Hoffman (politician)|Jake Hoffman]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+{{see also|Arizona's 15th legislative district}}
+
+The 15th district is located in [[Maricopa County, Arizona|Maricopa]] and [[Pinal County, Arizona|Pinal County]], and consists of all of [[San Tan Valley, Arizona|San Tan Valley]], almost all of [[Queen Creek, Arizona|Queen Creek]], and the southern tip of [[Mesa, Arizona|Mesa]]. The incumbent is two-term Republican [[Jake Hoffman (politician)|Jake Hoffman]], who is eligible to run for re-election.
+
+In 2024, Senator Hoffman defeated Democratic nominee Alan Smith 63.7% to 31.9%, with independent candidate Evan Olson also taking 4.4%.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* [[Jake Hoffman (politician)|Jake Hoffman]], incumbent state senator (2023–present)<ref>{{Cite web |date=6 November 2025 |title=Candidate Statement of Interest |url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/hoffman-jake-24095-28146.pdf |access-date=27 January 2026}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Jake Hoffman (politician)|Jake Hoffman]]|votes=26,391|percentage=100.00}}
+{{Election box total no change|votes=26,391|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* Jayme Accalia, culinary professional and sustainable food systems advocate<ref>{{Cite web |date=25 January 2026 |title=Candidate Statement of Interest |url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/accalia-jayme-24597-28750.pdf |access-date=27 January 2026}}</ref><ref>{{Cite web |title=Jayme Accalia |url=https://ballotpedia.org/Jayme_Accalia |access-date=2026-04-07 |website=Ballotpedia |language=en}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Jayme Accalia|votes=12,327|percentage=100.00}}
+{{Election box total no change|votes=12,327|percentage=100.0}}
+{{Election box end}}
+
+== District 16 ==
+{{Infobox election
+| election_name = 2026 Arizona's 16th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 16
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = T. J. Shope by Gage Skidmore 2.jpg
+| nominee1 = [[T.J. Shope]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Elaine Aldrete
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[T.J. Shope]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 16th legislative district}}
+
+The 16th district consists of parts of [[Maricopa County, Arizona|Maricopa]], [[Pima County, Arizona|Pima]], and [[Pinal County, Arizona|Pinal County]]. The incumbent is three-term Republican [[T. J. Shope]], who is eligible to run for re-election.
+
+In 2024, Senator Shope defeated Democratic nominee Stacey Seaman 56.0% to 44.0%.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* [[T. J. Shope]], incumbent state senator (2020–present)<ref>{{Cite web |title=T.J. Shope for Arizona Senate |url=https://tjshope.com/ |access-date=2026-01-27 |website=T.J. Shope for Arizona Senate |language=en-US}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |T.J. Shope (R)
+|$143,819.06
+|$29,160.04
+|$114,659.02
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[T. J. Shope|Thomas "T.J." Shope]]|votes=17,012|percentage=100.00}}
+{{Election box total no change|votes=17,012|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* Elaine Aldrete, former treasurer for [[Keith Seaman (Arizona politician)|Keith Seaman]]<ref>{{Cite web |last=Rommel |first=Nick |title=As Democrats hope to flip state legislature, fundraising in southern Arizona swing districts is slow |url=https://news.azpm.org/p/azpmnews/2026/1/22/228073-as-democrats-hope-to-flip-state-legislature-fundraising-in-southern-arizona-swing-districts-is-slow/ |access-date=2026-01-27 |website=news.azpm.org |language=en}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Elaine Aldrete (D)
+|$2,130.00
+|$433.63
+|$1,696.37
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Elaine Aldrete|votes=14,239|percentage=100.00}}
+{{Election box total no change|votes=14,239|percentage=100.0}}
+{{Election box end}}
+
+== District 17 ==
+{{Infobox election
+| election_name = 2026 Arizona's 17th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 17
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = 3x4.svg
+| nominee1 = Chris King
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = File:Edgar Soto speaking at a political event (cropped).png
+| nominee2 = Edgar Soto
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Vince Leach]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 17th legislative district}}
+
+The 17th district consists of northeastern [[Pima County, Arizona|Pima County]], as well as a small part of [[Pinal County, Arizona|Pinal County]]. The incumbent is four-term Republican [[Vince Leach]], who is eligible to run for re-election due to serving non-consecutive terms but has opted to retire.
+
+In 2024, Leach defeated Democratic nominee John McLean 51% to 49% after winning the Republican primary against incumbent Senator [[Justine Wadsack]].
+
+=== Republican primary ===
+
+==== Nominee ====
+* Chris King, at-large member of the [[Vail Unified School District]] (2021–present)<ref>{{Cite web|title=King for State Senate|url=https://www.chriskingforaz.com/|website=King for State Senate|access-date=2026-01-30|language=en-US}}</ref>
+
+==== Eliminated in primary ====
+* Anthony Dunham, veteran and retired law enforcement officer<ref>{{Cite web|title=Anthony Dunham {{!}} Republican for Arizona State Senate District 17|url=https://www.dunhamforarizona.com/|website=www.dunhamforarizona.com|access-date=2026-01-30}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Anthony Dunham (R)
+|$0.00
+|$0.00
+|$0.00
+|-
+| {{party shading/Republican}} |Chris King (R)
+|$39,126.77
+|$9,456.01
+|$29,584.58
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Christopher King]]|votes=19,795|percentage=62.91}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Anthony Dunham|votes=11,672|percentage=37.09}}
+{{Election box total no change|votes=31,467|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+* Edgar Soto, vice president of the [[Pima Community College#Desert Vista campus|Pima Community College Desert Vista campus]] (2018–present)<ref>{{Cite web|title=Edgar Soto|url=http://www.aspeninstitute.org/people/edgar-soto/|website=Aspen Institute|access-date=2026-01-30|language=en-US}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Edgar Soto (D)
+|$0.00
+|$0.00
+|$0.00
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Edgar Soto|votes=27,771|percentage=100.00}}
+{{Election box total no change|votes=27,771|percentage=100.0}}
+{{Election box end}}
+
+== District 18 ==
+{{Infobox election
+| election_name = 2026 Arizona's 18th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 18
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Priya_Sundareshan_(54272869644)_(cropped).jpg
+| nominee1 = [[Priya Sundareshan]]
+| party1 = Arizona Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Douglas Everett
+| party2 = Arizona Republican Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Priya Sundareshan]]
+| before_party = Arizona Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{see also|Arizona's 18th legislative district}}
+
+The 18th district is located in [[Pima County, Arizona|Pima County]], containing [[Casas Adobes, Arizona|Casas Adobes]], [[Catalina Foothills, Arizona|Catalina Foothills]], and parts of northern [[Tucson, Arizona|Tucson]]. The incumbent is two-term Democrat and [[Arizona Senate#Leadership|Minority Leader of the Senate]] [[Priya Sundareshan]], who is eligible to run for re-election.
+
+In 2024, Senator Sundareshan was unopposed in her re-election bid.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Priya Sundareshan]], incumbent state senator (2023–present)<ref>{{Cite web|title=Priya Sundareshan for Arizona State Senate – Priya for AZ State Senate LD 18|url=https://www.priya4az.com/|access-date=2026-01-30|language=en}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Priya Sundareshan]]|votes=28,891|percentage=100.00}}
+{{Election box total no change|votes=28,891|percentage=100.0}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* Douglas Everett, retired engineer<ref>{{Cite web|title=Douglas Everett LD18|url=https://sites.google.com/view/arizonadougster|website=sites.google.com|access-date=2026-01-30|language=en-US}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Douglas Everett (R)
+|$23,189.16
+|$1,397.61
+|$1,250.00
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Douglas Everett|votes=15,215|percentage=100.00}}
+{{Election box total no change|votes=15,215|percentage=100.0}}
+{{Election box end}}
+
+== District 19 ==
+{{Infobox election
+| election_name = 2026 Arizona's 19th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 19
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Gail_Griffin_by_Gage_Skidmore_2.jpg
+| nominee1 = [[Gail Griffin]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Bob Karp
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[David Gowan]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+{{see also|Arizona's 19th legislative district}}
+
+The 19th district consists of all of [[Greenlee County, Arizona|Greenlee County]], most of [[Cochise County, Arizona|Cochise]] and [[Graham County, Arizona|Graham County]], and parts of [[Pima County, Arizona|Pima]] and [[Santa Cruz County, Arizona|Santa Cruz County]].The incumbent is four-term Republican [[David Gowan]], who is ineligible to run for re-election.
+
+In 2024, Senator Gowan defeated Democratic nominee Bob Karp 62.6% to 37.4%.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* [[Gail Griffin]], incumbent state representative for this district and the [[Arizona's 14th legislative district|14th district]] (2019–present)<ref>{{Cite web|url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/griffin-gail-23563-27219.pdf|title=Candidate Statement of Interest|date=1 March 2025|access-date=30 January 2026}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Gail Griffin (R)
+|$84,400.00
+|$14,382.89
+|$69,736.11
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Gail Griffin]]|votes=25,115|percentage=100.00}}
+{{Election box total no change|votes=25,115|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+*Bob Karp '(write-in)'
+
+==== Did not file ====
+* Ryan Slawson, small business owner<ref>{{Cite web|title=Ryan Slawson for AZ Senate LD19 {{!}} Get Involved with Arizona Progress|url=https://www.slawsonforazdistrict19.org/|website=Ryan Slawson for AZ Senate LD19|access-date=2026-01-30|language=en-US}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Ryan Slawson (D)
+|$0.00
+|$0.00
+|$0.00
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Bob Karp (Write-in)|votes=2,145|percentage=100.00}}
+{{Election box total no change|votes=2,145|percentage=100.0}}
+{{Election box end}}
+
+== District 20 ==
+{{Infobox election
+| election_name = 2026 Arizona's 20th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 20
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Alma_Hernandez_by_Gage_Skidmore_2.jpg
+| nominee1 = [[Alma Hernandez]]
+| party1 = Arizona Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Sally Ann Gonzales]]
+| before_party = Arizona Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 20th legislative district}}
+
+The 20th district is located in [[Pima County, Arizona|Pima County]], and consists of all of [[Flowing Wells, Arizona|Flowing Wells]], [[South Tucson, Arizona|South Tucson]], and [[Valencia West, Arizona|Valencia West]], most of [[Drexel Heights, Arizona|Drexel Heights]] and northwest [[Tucson, Arizona|Tucson]], and a small part of [[Tucson Mountains, Arizona|Tucson Mountains]].The incumbent is four-term Democrat [[Sally Ann Gonzales]], who is ineligible to run for re-election.
+
+In 2024, Senator Gonzales was unopposed in her re-election bid.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Alma Hernandez]], incumbent state representative from the [[Arizona's 3rd legislative district|3rd]] and [[Arizona's 20th legislative district|20th]] district (2019–present)<ref>{{Cite web|title=Alma For Arizona|url=https://www.almaforarizona.org/|website=Alma For Arizona|access-date=2026-01-30}}</ref>
+
+==== Eliminated in primary ====
+* Rocque Perez, former member of the [[Tucson, Arizona#Government|Tucson City Council]] (2025)<ref>{{Cite web|title=Rocque for Arizona State Senate|url=https://www.rocqueperez.com/|website=Rocque for Arizona|access-date=2026-01-30|language=en}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Alma Hernandez (D)
+|$70,762.51
+|$54,912.67
+|$15,849.84
+|-
+| {{party shading/Democratic}} |Rocque Perez (D)
+|$10,204.51
+|$6,254.51
+|$3,730.74
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+[[File:Map of Arizona's 20th legislative district, 2026 Democratic primary for State Senate (precincts).svg|thumb|309x309px|Results by precinct{{collapsible list
+| title = {{legend|#829cd1|Hernandez}}|{{legend|#8da9e2|50–60%}}
+{{legend|#678cd7|60–70%}}|{{legend|#4170cd|70–80%}}|||||
+}}{{collapsible list
+| title = {{legend|#63ad74|Perez}}|{{legend|#73bc84|50–60%}}
+{{legend|#3fa457|60–70%}}|{{legend|#008c21|70–80%}}|
+}}]]
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Alma Hernandez]]|votes=11,184|percentage=51.38}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Rocque Perez|votes=10,584|percentage=48.62}}
+{{Election box total no change|votes=21,768|percentage=100.0}}
+{{Election box end}}
+
+== District 21 ==
+{{Infobox election
+| election_name = 2026 Arizona's 21st legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 21
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = Rosanna Gabaldon by Gage Skidmore.jpg
+| nominee1 = [[Rosanna Gabaldón]]
+| party1 = Arizona Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Esteban Flores
+| party2 = Arizona Republican Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Rosanna Gabaldón]]
+| before_party = Arizona Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 21st legislative district}}
+
+The 21st district consists of parts of [[Cochise County, Arizona|Cochise]], [[Pima County, Arizona|Pima]], and [[Santa Cruz County, Arizona|Santa Cruz County]]. The incumbent is three-term Democrat [[Rosanna Gabaldón]], who is eligible to run for re-election.
+
+In 2024, Senator Gabaldón was unopposed in her re-election bid.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Rosanna Gabaldón]], incumbent state senator (2021–present)<ref>{{Cite web|title=Rosanna Gabaldón|url=https://ballotpedia.org/Rosanna_Gabald%C3%B3n|website=Ballotpedia|access-date=2026-01-30|language=en}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Rosanna Gabaldón (D)
+|$19,719.00
+|$18,053.26
+|$15,994.85
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Rosanna Gabaldón]]|votes=18,920|percentage=100.00}}
+{{Election box total no change|votes=18,920|percentage=100.0}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* Esteban Flores, public servant<ref>{{Cite web|title=Home|url=https://www.estebanfloresforaz.com/|website=www.estebanfloresforaz.com|access-date=2026-01-30|language=en}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Esteban Flores (R)
+|$147.38
+|$0.00
+|$147.38
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Esteban Flores|votes=7,785|percentage=100.00}}
+{{Election box total no change|votes=7,785|percentage=100.0}}
+{{Election box end}}
+
+== District 22 ==
+{{Infobox election
+| election_name = 2026 Arizona's 22nd legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 22
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Eva Diaz by Gage Skidmore.jpg
+| nominee1 = [[Eva Diaz (Arizona politician)|Eva Diaz]]
+| party1 = Arizona Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Eva Diaz (Arizona politician)|Eva Diaz]]
+| before_party = Arizona Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{see also|Arizona's 22nd legislative district}}
+
+The 22nd district is located in [[Maricopa County, Arizona|Maricopa County]] and contains all of [[Avondale, Arizona|Avondale]] and [[Tolleson, Arizona|Tolleson]], as well as parts of [[Phoenix, Arizona|Phoenix]], [[Glendale, Arizona|Glendale]], and [[Goodyear, Arizona|Goodyear]]. The incumbent is two-term Democrat [[Eva Diaz (Arizona politician)|Eva Diaz]], who is eligible to run for re-election.
+
+In 2024, Senator Diaz defeated Republican nominee Steve Robinson 64.6% to 35.4%.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Eva Diaz (Arizona politician)|Eva Diaz]], incumbent state senator (2023–present)<ref>{{Cite web|title=Eva Diaz For Arizona Senate 22nd District|url=https://www.evadiaz4az.com/|website=Eva Diaz For Arizona Senate 22nd District|access-date=2026-01-30|language=en-US}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Eva Diaz (Arizona politician)|Eva Diaz]]|votes=10,499|percentage=100.00}}
+{{Election box total no change|votes=10,499|percentage=100.0}}
+{{Election box end}}
+
+== District 23 ==
+{{Infobox election
+| election_name = 2026 Arizona's 23rd legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 23
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = Brian Fernandez by Gage Skidmore 2.jpg
+| nominee1 = [[Brian Fernandez (politician)|Brian Fernandez]]
+| party1 = Arizona Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Michelle Altherr (51545342965).jpg
+| nominee2 = Michelle Altherr
+| party2 = Arizona Republican Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Brian Fernandez (politician)|Brian Fernandez]]
+| before_party = Arizona Democratic Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 23rd legislative district}}
+
+The 23rd district contains parts of [[Maricopa County, Arizona|Maricopa]], [[Pima County, Arizona|Pima]], [[Pinal County, Arizona|Pinal]], and [[Yuma County, Arizona|Yuma County]]. The incumbent is two-term Democrat [[Brian Fernandez (politician)|Brian Fernandez]], who is eligible to run for re-election.
+
+In 2024, Senator Fernandez defeated Republican nominee Michelle Altherr 53.8% to 46.2%.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Brian Fernandez (politician)|Brian Fernandez]], incumbent state senator (2023–present)<ref>{{Cite web|title=Brian Fernandez for Arizona State Senate|url=https://www.briansfernandez.com/|website=Brian Fernandez for Arizona State Senate|access-date=2026-01-30|language=en-US}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Brian Fernandez|votes=12,426|percentage=100.00}}
+{{Election box total no change|votes=12,426|percentage=100.0}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* Michelle Altherr, veteran and nominee for this district in [[2024 Arizona Senate election#District 23|2024]]<ref>{{Cite web|title=Altherr LD 23|url=https://www.altherrld23.com/|website=Altherr LD 23|access-date=2026-01-30|language=en-US}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Michelle Altherr (R)
+|$6,216.00
+|$6,419.99
+|$124.31
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Michelle Altherr|votes=8,563|percentage=100.00}}
+{{Election box total no change|votes=8,563|percentage=100.0}}
+{{Election box end}}
+
+== District 24 ==
+{{Infobox election
+| election_name = 2026 Arizona's 24th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 24
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = Analise Ortiz by Gage Skidmore.jpg
+| nominee1 = [[Analise Ortiz]]
+| party1 = Arizona Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Frank Steele
+| party2 = Arizona Republican Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Analise Ortiz]]
+| before_party = Arizona Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{see also|Arizona's 24th legislative district}}
+
+The 24th district is located in [[Maricopa County, Arizona|Maricopa County]] and includes parts of [[Glendale, Arizona|Glendale]] and [[Phoenix, Arizona|Phoenix]]. The incumbent is one-term Democrat [[Analise Ortiz]], who is eligible to run for re-election.
+
+In 2024, Oritz was unopposed in her election bid.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Analise Ortiz]], incumbent state senator (2025–present)<ref>{{Cite web|title=Home|url=https://www.ortizforaz.com/|website=Analise Ortiz for AZ|access-date=2026-01-30|language=en}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Analise Ortiz]]|votes=9,938|percentage=100.00}}
+{{Election box total no change|votes=9,938|percentage=100.0}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* Frank Steele, chairman of the Legislative District 24 Republican Party<ref>{{Cite web|title=Home|url=https://azld24gop.org/|website=Azld24 Gop|access-date=2026-01-30|language=en-US}}</ref><ref>{{Cite web|url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/steele-frank-24405-28520.pdf|title=Candidate Statement of Interest|date=11 January 2026|access-date=30 January 2026}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Frank Steele (R)
+|$0.00
+|$0.00
+|$0.00
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Frank Steele|votes=4,066|percentage=100.00}}
+{{Election box total no change|votes=4,066|percentage=100.0}}
+{{Election box end}}
+
+== District 25 ==
+{{Infobox election
+| election_name = 2026 Arizona's 25th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 25
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Tim Dunn by Gage Skidmore.jpg
+| nominee1 = [[Tim Dunn (politician)|Tim Dunn]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Laura Huber
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Tim Dunn (politician)|Tim Dunn]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 25th legislative district}}
+
+The 25th district contains parts of [[Maricopa County, Arizona|Maricopa]] and [[Yuma County, Arizona|Yuma County]]. The incumbent is one-term Republican [[Tim Dunn (politician)|Tim Dunn]], who is eligible to run for re-election.
+
+In 2024, Dunn was unopposed in his election bid.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* [[Tim Dunn (politician)|Tim Dunn]], incumbent state senator (2025–present)<ref>{{Cite web|url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/dunn-timothy-23623-27331.pdf|title=Candidate Statement of Interest|date=21 March 2025|access-date=30 January 2026}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Tim Dunn (politician)|Timothy "Tim" Dunn]]|votes=22,443|percentage=100.00}}
+{{Election box total no change|votes=22,443|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* Laura Huber, mental health counselor<ref>{{Cite web|title=Laura Huber for Arizona State Senate|url=https://www.laurahuberforazsenate.com/|website=Laura Huber for Arizona State Senate|access-date=2026-01-30|language=en-US}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|- style="text-align: center;"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Laura Huber (D)
+|$7,066.39
+|$5,060.51
+|$543.77
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Laura Huber|votes=11,377|percentage=100.00}}
+{{Election box total no change|votes=11,377|percentage=100.0}}
+{{Election box end}}
+
+== District 26 ==
+{{Infobox election
+| election_name = 2026 Arizona's 26th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 26
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = Flavio Bravo by Gage Skidmore.jpg
+| nominee1 = [[Flavio Bravo]]
+| party1 = Arizona Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Jim Bishop
+| party2 = Arizona Republican Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Flavio Bravo]]
+| before_party = Arizona Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{see also|Arizona's 26th legislative district}}
+
+The 26th district is located in [[Maricopa County, Arizona|Maricopa County]], and is mostly contained in a portion of western [[Phoenix, Arizona|Phoenix]] along with a small part of [[Glendale, Arizona|Glendale]]. The incumbent is two-term Democrat [[Flavio Bravo]], who is eligible to run for re-election.
+
+In 2024, Senator Bravo defeated Republican nominee Vic Harris 66.3% to 33.7%.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* [[Flavio Bravo]], incumbent state senator (2023–present)<ref>{{Cite web|url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/bravo-flavio-23711-27495.pdf|title=Candidate Statement of Interest|date=25 April 2025|access-date=30 January 2026}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Flavio Bravo]]|votes=7,994|percentage=100.00}}
+{{Election box total no change|votes=7,994|percentage=100.0}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* Jim Bishop<ref>{{Cite web|url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/bishop-jim-24094-28157.pdf|title=Candidate Statement of Interest|date=9 November 2025|access-date=30 January 2026}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Jim Bishop|votes=3,153|percentage=100.00}}
+{{Election box total no change|votes=3,153|percentage=100.0}}
+{{Election box end}}
+
+== District 27 ==
+{{Infobox election
+| election_name = 2026 Arizona's 27th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 27
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Kevin_Payne_by_Gage_Skidmore.jpg
+| nominee1 = [[Kevin Payne (politician)|Kevin Payne]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Kyle Clayton 
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Kevin Payne (politician)|Kevin Payne]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+{{see also|Arizona's 27th legislative district}}
+
+The 27th district is located in [[Maricopa County, Arizona|Maricopa County]], and contains parts of [[Glendale, Arizona|Glendale]], [[Peoria, Arizona|Peoria]], and [[Phoenix, Arizona|Phoenix]]. The incumbent is one-term Republican [[Kevin Payne (politician)|Kevin Payne]], who is eligible to run for re-election.
+
+In 2024, Payne was unopposed in his election bid.
+
+=== Republican primary ===
+
+==== Nominee ====
+* [[Kevin Payne (politician)|Kevin Payne]], incumbent state senator (2025–present)<ref>{{Cite web|url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/payne-kevin-23966-27937.pdf|title=Candidate Statement of Interest|date=1 September 2025|access-date=30 January 2026}}</ref>
+
+==== Eliminated in primary ====
+* [[Anthony Kern]], former state senator from the [[Arizona's 27th legislative district|27th]] district (2023–2025)<ref>{{Cite web|title=Vote Kern|url=https://www.votekern.com/|website=Vote Kern|access-date=2026-01-30|language=en-US}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Kevin Payne (politician)|Kevin Payne]]|votes=8,536|percentage=50.88}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Anthony Kern]]|votes=8,240|percentage=49.12}}
+{{Election box total no change|votes=16,776|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* Kyle Clayton, realtor and board president of the [[Washington Elementary School District]]<ref>{{Cite web|title=Kyle Clayton for Arizona|url=https://www.kyleforarizona.com/|website=Kyle Clayton for Arizona|access-date=2026-01-30|language=en-US}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Kyle Clayton (D)
+|$1,000.00
+|$57.72
+|$942.28
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Kyle Clayton|votes=12,382|percentage=100.00}}
+{{Election box total no change|votes=12,382|percentage=100.0}}
+{{Election box end}}
+
+== District 28 ==
+{{Infobox election
+| election_name = 2026 Arizona's 28th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 28
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Frank Carroll by Gage Skidmore.jpg
+| nominee1 = [[Frank Carroll (Arizona politician)|Frank Carroll]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Michael Braun
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Frank Carroll (Arizona politician)|Frank Carroll]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+{{see also|Arizona's 28th legislative district}}
+
+The 28th district is located in [[Maricopa County, Arizona|Maricopa County]], and contains [[Sun City, Arizona|Sun City]] and [[Sun City West, Arizona|Sun City West]], most of [[Peoria, Arizona|Peoria]], and parts of [[Phoenix, Arizona|Phoenix]] and [[Surprise, Arizona|Surprise]]. The incumbent is two-term Republican [[Frank Carroll (Arizona politician)|Frank Carroll]], who is eligible to run for re-election.
+
+In 2024, Senator Carroll defeated Democratic write-in candidate Shauna Dempsey 98.9% to 1.1%.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* [[Frank Carroll (Arizona politician)|Frank Carroll]], incumbent state senator (2023–present)<ref>{{Cite web|title=HOME|url=https://www.votefrankcarroll.com/|website=Frankcarroll|access-date=2026-01-30|language=en}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Frank Carroll (Arizona politician)|Frank Carroll]]|votes=32,411|percentage=100.00}}
+{{Election box total no change|votes=32,411|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* Michael Braun<ref>{{Cite web|url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/braun-michael-23895-27810.pdf|title=Candidate Statement of Interest|date=24 July 2025|access-date=30 January 2026}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|- style="text-align: center;"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Michael Braun (D)
+|$810.00
+|$243.97
+|$706.14
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Michael Braun|votes=18,256|percentage=100.00}}
+{{Election box total no change|votes=18,256|percentage=100.0}}
+{{Election box end}}
+
+== District 29 ==
+{{Infobox election
+| election_name = 2026 Arizona's 29th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 29
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = Janae Shamp by Gage Skidmore.jpg
+| nominee1 = [[Janae Shamp]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Eric Stafford by Gage Skidmore.jpg
+| nominee2 = Eric Stafford
+| party2 = Arizona Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Janae Shamp]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+
+{{see also|Arizona's 29th legislative district}}
+
+The 29th district is located in [[Maricopa County, Arizona|Maricopa County]], and contains [[Circle City, Arizona|Circle City]], [[El Mirage, Arizona|El Mirage]], [[Litchfield Park, Arizona|Litchfield Park]], [[Morristown, Arizona|Morristown]], [[Youngtown, Arizona|Youngtown]], most of [[Surprise, Arizona|Surprise]], and parts of [[Glendale, Arizona|Glendale]], [[Goodyear, Arizona|Goodyear]], and [[Peoria, Arizona|Peoria]]. The incumbent is two-term Republican and [[Majority Leader of the Arizona Senate]] [[Janae Shamp]], who is eligible to run for re-election.
+
+In 2024, Senator Shamp defeated Democratic nominee Eric Stafford 59.3% to 40.7%.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+* [[Janae Shamp]], incumbent state senator (2023–present)<ref>{{Cite web|url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/shamp-janae-23712-27497.pdf|title=Candidate Statement of Interest|date=26 April 2025|access-date=30 January 2026}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Republican}} |Janae Shamp (R)
+|$35,452.99
+|$22,539.67
+|$147,183.44
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Janae Shamp]]|votes=21,466|percentage=100.00}}
+{{Election box total no change|votes=21,466|percentage=100.0}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+* Eric Stafford, community organizer and nominee for this district in [[2024 Arizona Senate election#District 29|2024]]<ref>{{Cite web|title=Eric Stafford For LD29 Arizona Senate {{!}} Putting Arizonans First|url=https://stafford4az.com/|website=stafford4az.com|access-date=2026-01-30|language=en}}</ref>
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|- style="text-align: center;"
+! colspan="4" |Campaign finance reports as of March 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+| {{party shading/Democratic}} |Eric Stafford (D)
+|$25,592.82
+|$1,644.70
+|$2,669.38
+|-
+! colspan="4" |<small>Source:</small> <small>See the Money</small><ref name=":1" />
+|}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Eric Stafford|votes=14,015|percentage=100.00}}
+{{Election box total no change|votes=14,015|percentage=100.0}}
+{{Election box end}}
+
+== District 30 ==
+{{Infobox election
+| election_name = 2026 Arizona's 30th legislative district Senate election
+| country = Arizona
+| type = presidential
+| ongoing = no
+| previous_election = 2024 Arizona Senate election#District 30
+| previous_year = 2024
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 
+| next_year = 2028
+| image_size = x150px
+| image1 = File:Leo_Biasiucci_by_Gage_Skidmore.jpg
+| nominee1 = [[Leo Biasiucci]]
+| party1 = Arizona Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State Senator
+| before_election = [[Hildy Angius]]
+| before_party = Arizona Republican Party
+| after_election = 
+| after_party = 
+}}
+{{see also|Arizona's 30th legislative district}}
+
+The 30th district contains [[La Paz County, Arizona|La Paz County]], parts of [[Maricopa County, Arizona|Maricopa]] and [[Mohave County, Arizona|Mohave County]], and all of the town of [[Wickenburg, Arizona|Wickenburg]], which includes a very small portion of [[Yavapai County, Arizona|Yavapai County]]. The incumbent is one-term Republican [[Hildy Angius]], who is eligible to run for re-election but announced she would run for the [[2026 Arizona House of Representatives election|Arizona House of Representatives]] before ultimately opting to retire.<ref name="McMillen 11/7/25"/>
+
+In 2024, Angius defeated Democratic nominee J'aime MorgAine 78.5% to 21.5%.
+
+=== Republican primary ===
+==== Nominee ====
+* [[Leo Biasiucci]], state representative from the [[Arizona's 30th legislative district|30th]] district (2019–present) and former majority leader (2023–2025)<ref name="Thorington">{{cite web|url=https://azcapitoltimes.com/news/2025/08/16/2026-election-offers-collection-of-want-to-be-and-used-to-be-candidates/|title=2026 election offers collection of want-to-be and used-to-be candidates|first=Jakob|last=Thorington|date=August 16, 2025|access-date=December 18, 2025|website=[[Arizona Capitol Times]]|archive-date=October 8, 2025|archive-url=https://web.archive.org/web/20251008101124/https://azcapitoltimes.com/news/2025/08/16/2026-election-offers-collection-of-want-to-be-and-used-to-be-candidates/|url-status=live}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Leo Biasiucci]]|votes=35,730|percentage=100.00}}
+{{Election box total no change|votes=35,730|percentage=100.0}}
+{{Election box end}}
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 1st district candidates'''
+*[https://dargonforazsenate.com/ Christine Dargon (D)]
+*[https://votefinchem.com/ Mark Finchem (R)]
+'''Official campaign websites for 2nd district candidates'''
+*[https://bolickforarizona.com/ Shawnna Bolick (R)]
+*[https://www.ameliaforaz.com/ Amelia Gallitano (D)]
+'''Official campaign websites for 3rd district candidates'''
+*[https://electfortney.com/ Jeff Fortney (D)]
+*[https://www.electkavanagh.com/ John Kavanagh (R)]
+'''Official campaign websites for 4th district candidates'''
+*[https://www.aaron4az.com/ Aaron Lieberman (D)]
+*[https://www.wernerforaz.com/ Carine Werner (R)]
+'''Official campaign websites for 5th district candidates'''
+*[https://www.laforest4az.com/ Jason LaForest (NL)]
+*[https://www.christineportermarsh.com/ Christine Marsh (D)]
+'''Official campaign websites for 6th district candidates'''
+*[https://www.lloydjohnson4az.com/ Lloyd Johnson (R)]
+'''Official campaign websites for 7th district candidates'''
+*[https://www.itsallmike.com/ Michiel Montiel (D)]
+*[https://wendyrogers.org/ Wendy Rogers (R)]
+'''Official campaign websites for 8th district candidates'''
+*[https://www.kubyforsenate.com/ Lauren Kuby (D)]
+'''Official campaign websites for 9th district candidates'''
+*[https://bridgetfitzgibbons.com/ Bridget Fitzgibbons (R)]
+*[https://searsforarizona.com/ Kiana Sears (D)]
+'''Official campaign websites for 10th district candidates'''
+*[https://vote4nickfierro.com/ Nick Fierro (I)]
+*[https://www.blairforarizona.com/ Blair Moses (D)]
+'''Official campaign websites for 11th district candidates'''
+*[https://ld11.vote/josh-ayala/ Josh Ayala (R)]
+*[https://www.mirandaforsenate.com/ Catherine Miranda (D)]
+'''Official campaign websites for 12th district candidates'''
+*[https://www.contrerasforaz.net/ Patricia Contreras (D)]
+*[http://ramirezforaz.com/ Anthony Ramirez (NL)]
+'''Official campaign websites for 13th district candidates'''
+*[https://www.kristieforaz.com/ Kristie O'Brien (D)]
+*[https://juliewilloughby.org/ Julie Willoughby (R)]
+'''Official campaign websites for 14th district candidates'''
+*[https://www.myliebiggsforaz.com/ Mylie Biggs (R)]
+*[https://www.walshforarizona.com/ Stephanie Walsh (D)]
+'''Official campaign websites for 15th district candidates'''
+*[https://www.accaliaforarizona.com/ Jayme Accalia (D)]
+'''Official campaign websites for 16th district candidates'''
+*[https://aldrete4az.org/ Elaine Aldrete (D)]
+*[https://tjshope.com/ Thomas Shope (R)]
+'''Official campaign websites for 17th district candidates'''
+*[https://www.chriskingforaz.com/ Christopher King (R)]
+*[https://www.sotoforarizona.com/ Edgar Soto (D)]
+'''Official campaign websites for 18th district candidates'''
+*[https://vote.arizonadougster.com/ Douglas Everett (R)]
+*[https://www.priya4az.com/ Priya Sundareshan (D)]
+'''Official campaign websites for 19th district candidates'''
+*[https://gailgriffinaz.com/ Gail Griffin (R)]
+*[https://www.rwkarp.com/ Bob Karp (D)]
+'''Official campaign websites for 20th district candidates'''
+*[https://www.almaforarizona.org/ Alma Hernandez (D)]
+'''Official campaign websites for 21st district candidates'''
+*[https://estebanfloresforaz.com/ Esteban Flores (R)]
+*[https://votegabaldon.com/ Rosanna Gabaldón (D)]
+'''Official campaign websites for 22nd district candidates'''
+*[https://www.evadiaz4az.com/ Eva Diaz (D)]
+'''Official campaign websites for 23rd district candidates'''
+*[https://www.altherrld23.com/ Michelle Altherr (R)]
+*[https://www.briansfernandez.com/ Brian Fernandez (D)]
+'''Official campaign websites for 24th district candidates'''
+*[https://www.ortizforaz.com/ Analise Ortiz (D)]
+*[https://steeleforaz.com/ Frank Steele (R)]
+'''Official campaign websites for 25th district candidates'''
+*[https://www.timdunnaz.com/ Tim Dunn (R)]
+*[https://www.laurahuberforazsenate.com/ Laura Huber (D)]
+'''Official campaign websites for 26th district candidates'''
+*[https://bishop4az.com/ Jim Bishop (R)]
+*[https://www.flaviobravo.com/ Flavio Bravo (D)]
+'''Official campaign websites for 27th district candidates'''
+*[https://www.kyleforarizona.com/ Kyle Clayton (D)]
+*[https://www.electkevinpayne.com/ Kevin Payne (R)]
+'''Official campaign websites for 28th district candidates'''
+*[https://braun4az28.com/ Michael Braun (D)]
+*[https://www.votefrankcarroll.com/ Frank Carroll (R)]
+'''Official campaign websites for 29th district candidates'''
+*[https://voteforshamp.com/ Janae Shamp (R)]
+*[https://stafford4az.com/ Eric Stafford (D)]
+'''Official campaign websites for 30th district candidates'''
+*[https://www.leobiasiucci.com/ Leo Biasiucci (R)]
+
+{{div col end}}
+
+{{2026 United States elections}}
+
+[[Category:Arizona Senate elections]]
+[[Category:2026 Arizona elections|Senate]]
+[[Category:2026 state legislature elections in the United States|Arizona Senate]]
