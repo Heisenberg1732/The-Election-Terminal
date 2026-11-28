@@ -12569,6 +12569,29 @@ function ausPrevious(res, id) {
 function ausIsLive(res) {
   return Boolean(res.districts && Object.keys(res.districts).length);
 }
+function ausVoteEstimate(res, id = null) {
+  const est = id == null ? res.voteEstimate : res.districts?.[id]?.voteEstimate || res.districtVoteEstimates?.[id];
+  return est?.available ? est : null;
+}
+const ausVotesLeftCaps = new WeakMap();
+function ausVotesLeftCap() {
+  const res = australiaCurrent()?.results;
+  if (!res) return 0;
+  if (ausVotesLeftCaps.has(res)) return ausVotesLeftCaps.get(res);
+  const cap = Math.max(0, ...res.districtList.map(d => ausVoteEstimate(res, d.id)?.expectedTotalVotes || 0));
+  ausVotesLeftCaps.set(res, cap);
+  return cap;
+}
+function ausCountProgressHtml(res, id = null, tooltipMode = false) {
+  const est = ausVoteEstimate(res, id);
+  if (!est) return "";
+  const note = est.estimated ? "Historical turnout estimate, adjusted for enrolment where known. Not an official remaining-ballot count." : "Official count complete";
+  const pct = Math.floor(est.pctCounted * 10) / 10;
+  if (tooltipMode) return `<div class="tooltip-votes-left" title="${note}">${est.estimated ? "~" : ""}${est.remainingVotes.toLocaleString("en-US")} votes left</div>`
+    + reportingBarHtml(pct / 100, { tooltip: true })
+    + `<div class="tooltip-reporting">${pct}% Expected Vote In &middot; ${est.countedVotes.toLocaleString("en-US")} votes counted</div>`;
+  return `<div class="aus-vote-progress" title="${note}">${expectedVoteInHtml(est.pctCounted / 100, est.remainingVotes)}<div class="expected-votes-counted">${est.countedVotes.toLocaleString("en-US")} Votes Counted</div></div>`;
+}
 function ausShade(hex, margin) {
   const base = hexToRgb(hex);
   if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
@@ -12585,6 +12608,10 @@ function ausDistrictColor(props) {
   const cur = australiaCurrent();
   if (!cur) return NO_RESULT_COLOR;
   const d = ausLive(cur.results, props.id);
+  if (australiaCode === "VIC" && countyColorMode === "VOTES_LEFT") {
+    const est = ausVoteEstimate(cur.results, props.id);
+    return est ? votesLeftCountShade(est.remainingVotes, ausVotesLeftCap()) : NO_RESULT_COLOR;
+  }
   if (!d) return ausIsLive(cur.results) ? NO_RESULT_COLOR : STATUS_COLORS.UPCOMING;
   const lead = d.winner || d.projection || d.leader;
   return ausShade(ausParty(cur.results, lead.partyId).color, ausMargin(d));
@@ -12654,12 +12681,12 @@ function australiaDistrictTooltip(props) {
     const f = d.finalCount && d.finalCount.candidates;
     const fin = f && f.length > 1 ? `<div class="tooltip-margin">After preferences: ${f[0].name} ${f[0].pct.toFixed(2)}% – ${f[1].name} ${f[1].pct.toFixed(2)}%</div>` : "";
     const state = d.winner ? (res.election.final ? "final" : "winner declared") : d.projection ? `ABC projects ${ausParty(res, d.projection.partyId).name}` : `Count in progress — ${d.leader.name} leading`;
-    return `${head}<div class="tooltip-more">First preferences — ${state}</div>${rows}${more}${fin}`;
+    return `${head}<div class="tooltip-more">First preferences — ${state}</div>${rows}${more}${fin}${ausCountProgressHtml(res, props.id, true)}`;
   }
   const prev = ausPrevious(res, props.id);
   const status = ausIsLive(res) ? "No votes counted here yet" : ausStatusText(res);
   const line = prev ? `<div class="tooltip-more">${prev.election}: ${prev.winner.name} (${partyShortLabel(prev.winner.party)})</div>` : "";
-  return `${head}<div class="tooltip-candidate">${status}</div>${line}`;
+  return `${head}<div class="tooltip-candidate">${status}</div>${line}${ausCountProgressHtml(res, props.id, true)}`;
 }
 
 function showAustraliaDistrictDetail(id) {
@@ -12674,7 +12701,7 @@ function showAustraliaDistrictDetail(id) {
   const d = ausLive(res, id);
   const src = `<a href="${res.election.source}" target="_blank" rel="noopener">${res.election.sourceName}</a>`;
   if (!d) {
-    el.innerHTML = `<h4>${name}</h4><p class="hint">No votes counted yet</p>`;
+    el.innerHTML = `<h4>${name}</h4><p class="hint">No votes counted yet</p>${ausCountProgressHtml(res, id)}`;
     return;
   }
   if (d) {
@@ -12691,7 +12718,7 @@ function showAustraliaDistrictDetail(id) {
       <div class="candidate-list-scroll">${ausCandidateRowsHtml(res, d, { isLeader: true })}</div>
       ${fin}
       <p class="hint">${d.formal.toLocaleString()} formal votes${d.enrolment ? ` &middot; ${d.enrolment.toLocaleString()} enrolled voters` : ""}</p>
-      ${reportingBarHtml(d.winner ? 1 : null)}<div class="reporting">${d.winner ? "Winner declared" : "Count in progress"} &middot; Source: ${src}</div>`;
+      ${ausCountProgressHtml(res, id) || (australiaCode === "VIC" ? "" : reportingBarHtml(d.winner ? 1 : null))}<div class="reporting">${d.winner ? "Winner declared" : "Count in progress"} &middot; Source: ${src}</div>`;
     return;
   }
 
@@ -12735,7 +12762,7 @@ function renderAustraliaSidebar() {
   }).join("");
   const heading = hasResults ? "State Results" : parties.some((p) => p.leader) ? "Party Leaders" : "Parties";
   const status = hasResults
-    ? parliamentStatusLineHtml({ status: e.final ? "FINAL" : e.status, pctReporting: e.pctReporting })
+    ? (ausCountProgressHtml(res) || (australiaCode === "VIC" ? "" : parliamentStatusLineHtml({ status: e.final ? "FINAL" : e.status, pctReporting: e.pctReporting })))
       + (!e.final && projectedCount > (e.declaredSeats || 0) ? `<div class="reporting">${projectedCount} of ${e.seats} seats projected &middot; <a href="https://www.abc.net.au/news/elections/vic/2026/results" target="_blank" rel="noopener">ABC News</a></div>` : !e.final && Number.isInteger(e.declaredSeats) ? `<div class="reporting">${e.declaredSeats} of ${e.seats} seats declared</div>` : "")
     : countedBarHtml(0, `0% counted &middot; ${formatRaceDate(e.date)}`);
   el.innerHTML = `<h3>${heading}</h3><div class="candidate-list-scroll">${rows}</div>${status}`;
@@ -12813,6 +12840,11 @@ function enterAustraliaElection(code) {
     if (activeCountryMap !== "australia") return;
     australiaView = "election";
     australiaCode = code;
+    appLayout.classList.toggle("australia-victoria-selected", code === "VIC");
+    if (code !== "VIC" && countyColorMode === "VOTES_LEFT") {
+      countyColorMode = "MARGIN";
+      document.querySelectorAll("#color-mode-toggle button").forEach(b => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
+    }
     australiaDistrictId = null;
     mapType = "GEOGRAPHIC";
     document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
@@ -12838,6 +12870,7 @@ function backToAustraliaStates() {
   tooltip.style.display = "none";
   mapType = "GEOGRAPHIC";
   appLayout.classList.remove("australia-election-selected");
+  appLayout.classList.remove("australia-victoria-selected");
   resetZoom();
   setBackButtonLabel("World Map");
   updateBackToWorldBtnVisibility();

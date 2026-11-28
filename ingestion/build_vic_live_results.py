@@ -23,6 +23,7 @@ from zoneinfo import ZoneInfo
 
 from app.services import vec_client as vec
 from app.services import abc_vic_client as abc
+from app.services import vic_vote_estimate
 from ingestion import australia_parties as parties
 from ingestion.atomic_write import atomic_write_json
 
@@ -225,6 +226,7 @@ def refresh(now=None) -> bool:
     })
     if council:data['council']=council
     apply_portraits(data)
+    vic_vote_estimate.apply(data)
     comparable = json.loads(before)
     if {**data, 'election': {**data['election'], 'lastRetrieved': comparable['election'].get('lastRetrieved')}} == comparable:
         return False
