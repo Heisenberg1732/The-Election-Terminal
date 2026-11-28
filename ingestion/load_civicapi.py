@@ -40,6 +40,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import re
 import time
 from datetime import datetime
 from typing import Optional
@@ -123,6 +124,15 @@ def _is_house_race(r: dict) -> bool:
     return r.get("type") == "House of Representatives"
 
 
+def _office_type_matches(civicapi_type: str):
+    """civicAPI's own `type` field is a clean, exact match for these three
+    office types (confirmed live: "Lieutenant Governor", "Attorney General",
+    "Secretary of State") -- no state-legislature-style false-positive risk
+    the way a bare "Governor"/"Senate" text search has, so no keyword
+    exclusion list is needed, same reasoning as _is_house_race."""
+    return lambda r: r.get("type") == civicapi_type
+
+
 # (office_type, search query suffix, result limit, extra per-result filter).
 # House gets a higher limit than Senate/Governor: a single state can have up
 # to 52 districts x several races each, well past civicAPI's ~200-result
@@ -133,6 +143,9 @@ OFFICE_QUERIES = [
     (OfficeType.SENATE, "US Senate", 200, lambda r: is_correct_office(r["election_name"], OfficeType.SENATE)),
     (OfficeType.GOVERNOR, "Governor", 200, lambda r: is_correct_office(r["election_name"], OfficeType.GOVERNOR)),
     (OfficeType.HOUSE, "US House", 500, _is_house_race),
+    (OfficeType.LIEUTENANT_GOVERNOR, "Lieutenant Governor", 200, _office_type_matches("Lieutenant Governor")),
+    (OfficeType.ATTORNEY_GENERAL, "Attorney General", 200, _office_type_matches("Attorney General")),
+    (OfficeType.SECRETARY_OF_STATE, "Secretary of State", 200, _office_type_matches("Secretary of State")),
 ]
 
 
@@ -235,12 +248,19 @@ def is_third_party_only_primary(party: Optional[str], candidates: list[dict]) ->
         return False
     if party is not None:
         return True  # explicit non-major party on the race itself (e.g. "LIB")
-    # party is None: nonpartisan on the race, but that covers both a real
-    # blanket primary (candidates span multiple parties) and a minor party's
-    # own primary (all candidates share one party civicAPI didn't recognize
-    # as DEM/REP) — only the latter should be skipped.
+    # party is None: nonpartisan on the race, but that covers a real blanket
+    # primary (candidates span multiple parties), a minor party's own
+    # primary (all candidates share one party civicAPI didn't recognize as
+    # DEM/REP), *and* a genuine same-party runoff from a nonpartisan special
+    # election (e.g. Texas's TX-18 special runoff: a jungle-style first
+    # round produced two Democrats as the top two, so the runoff itself has
+    # no Republican in it at all) — only the minor-party case should be
+    # skipped, so a single shared canonical party only triggers the skip
+    # when that party isn't DEM/REP.
     canon = {_canonical_party(c.get("party")) for c in candidates}
-    return len(canon) <= 1
+    if len(canon) > 1:
+        return False
+    return next(iter(canon)) not in MAIN_PARTIES
 
 
 def get_or_create_race(db, office: Office, party: Optional[str], election_date, is_runoff: bool) -> Race:
@@ -304,13 +324,52 @@ def insert_snapshot_if_new(
     return True
 
 
+def is_special_election(election_name: str) -> bool:
+    """A "Special" race fills a *different* term than the regular 2026
+    cycle -- e.g. New Jersey's 11th District special election (primary Feb
+    5, general Apr 16, 2026) filled the remainder of Mikie Sherrill's term
+    after she resigned to become governor, entirely separate from that same
+    seat's regular primary (June 2) and general (Nov 3) for the next full
+    term. This app tracks the regular 2026 midterm cycle only -- confirmed
+    live that civicAPI consistently puts "Special" in the election_name for
+    these (e.g. "New Jersey US House 11 Republican Special Primary"), and
+    that a state's *rescheduled* regular primary (Alabama's redistricting-
+    delayed 1st/2nd/6th/7th District primaries, held Aug 11 instead of the
+    state's normal May 19 date) is never labeled "Special" by civicAPI --
+    it's still just "Alabama US House 1 Republican Primary" -- so this
+    check only ever excludes genuine off-cycle vacancy elections.
+    """
+    return "special" in election_name.lower()
+
+
 def load_race(db, state: State, office_type: OfficeType, summary: dict, stats: dict, dry_run: bool) -> None:
     detail = race_detail(summary["id"])
+    # The regular HOUSE map only ever wants the regular 2026 cycle -- see
+    # is_special_election's docstring. HOUSE_SPECIAL is the inverse: it's
+    # loaded by explicit race ID (see ingestion callers building the House
+    # (Special) map), never by the state-wide OFFICE_QUERIES sweep, so this
+    # skip would only ever throw away the exact data it was asked to fetch.
+    if office_type == OfficeType.HOUSE and is_special_election(detail["election_name"]):
+        print(f"  Skipping special election (different term than the regular cycle): {detail['election_name']}")
+        stats["skipped_special"] = stats.get("skipped_special", 0) + 1
+        return
     party = party_from_name(detail["election_name"])
     is_runoff = is_runoff_race(detail["election_name"])
     election_date = datetime.fromisoformat(detail["election_date"].replace("Z", "+00:00")).date()
     timestamp = datetime.fromisoformat(detail["last_updated"].replace("Z", "+00:00"))
-    is_final = (detail.get("percent_reporting") or 0) >= 99.5
+    # civicAPI's own per-candidate "winner" flag is itself a considered,
+    # sourced declaration -- confirmed live that real, obviously-decided
+    # races (e.g. Michigan's Governor Democratic primary, 83%-17%) can sit
+    # at 98-99% reporting indefinitely (uncounted provisional/damaged
+    # ballots that never resolve), never crossing a fixed 99.5% threshold
+    # even though civicAPI itself has already called a winner. Trusting the
+    # source's own declaration (same principle clarity_client.py's
+    # contest_to_results already uses for Clarity data: a declared winner
+    # means "decided", not merely "count reached some percentage") avoids
+    # permanently under-calling races like this one. The reporting-percent
+    # check remains as a fallback for the rarer case where a race is fully
+    # counted but no explicit winner was ever flagged.
+    is_final = any(c.get("winner") for c in detail.get("candidates", [])) or (detail.get("percent_reporting") or 0) >= 99.5
     # Maine reports by township, not county (see seed_town_subdivisions_for_
     # state) — confirmed directly against civicAPI's own region_results,
     # which label Maine's regions "Township" but Connecticut/Vermont/Rhode
@@ -321,13 +380,22 @@ def load_race(db, state: State, office_type: OfficeType, summary: dict, stats: d
     # is needed there, just matching civicAPI's own label for the region
     # type.
     if state.abbr == "ME":
-        region_type = "Township"
-    elif state.abbr in ("CT", "VT", "RI"):
-        region_type = "Town"
+        region_types = {"Township"}
+    elif state.abbr in ("CT", "VT", "RI", "NH"):
+        region_types = {"Town"}
     elif state.abbr == "LA":
-        region_type = "Parish"
+        region_types = {"Parish"}
+    elif state.abbr == "VA":
+        # Virginia's 38 independent cities are a distinct administrative
+        # unit from its counties (both hold their own elections, both carry
+        # standard county-equivalent FIPS codes) -- civicAPI tags them
+        # "City" rather than "County", so a single-type filter here was
+        # silently dropping every one of them (verified live: all 38 of
+        # VA's independent cities came back type="City", 0 came back
+        # type="County").
+        region_types = {"County", "City"}
     else:
-        region_type = "County"
+        region_types = {"County"}
 
     candidates_raw = detail.get("candidates", [])
     if is_third_party_only_primary(party, candidates_raw):
@@ -340,7 +408,40 @@ def load_race(db, state: State, office_type: OfficeType, summary: dict, stats: d
               f"reporting={detail.get('percent_reporting')}%, regions={len(detail.get('region_results') or {})})")
         return
 
-    district = district_number_from_civicapi(detail.get("district")) if office_type == OfficeType.HOUSE else None
+    is_house_like = office_type in (OfficeType.HOUSE, OfficeType.HOUSE_SPECIAL)
+    district = district_number_from_civicapi(detail.get("district")) if is_house_like else None
+    if is_house_like and district is None:
+        # Unlike North Dakota's "ND-AL" (handled by
+        # district_number_from_civicapi itself), civicAPI's Vermont House
+        # race omits the `district` field entirely rather than tagging it
+        # at-large -- confirmed live (detail["district"] is None). Silently
+        # falling through to Office.district=None here created a second,
+        # disconnected Office row for the same at-large seat every time
+        # this script re-ran (the exact same failure mode the ND-AL fix's
+        # docstring warns about), each one orphaning whichever load ran
+        # first. A state with exactly one Census-seeded District row *is*
+        # its at-large seat ("00") — anything else (a real multi-district
+        # state civicAPI just didn't tag) is left as None rather than
+        # guessed.
+        district_count = db.query(District).filter(District.state_fips == state.fips).count()
+        if district_count == 1:
+            district = "00"
+        else:
+            # North Carolina omits the `district` field entirely on every
+            # House race, even though it has 14 real districts -- confirmed
+            # live (detail["district"] is None for e.g. "North Carolina US
+            # House 1 Republican Primary"). Falling through to
+            # Office.district=None here collapsed all 14 districts' worth
+            # of candidates into one shared phantom "at-large" office,
+            # exactly the disconnected-office failure the comment above
+            # describes for Vermont, just for every district in the state
+            # instead of one. election_name reliably spells out "US House
+            # N" for a real district race (never for the genuine at-large
+            # case above, which says "At-Large" instead) -- parse it as a
+            # last resort only, never guessed when absent.
+            m = re.search(r"US House (\d+)\b", detail["election_name"])
+            if m:
+                district = m.group(1).zfill(2)
     office = get_or_create_office(db, state, office_type, district)
     race = get_or_create_race(db, office, party, election_date, is_runoff)
 
@@ -379,7 +480,7 @@ def load_race(db, state: State, office_type: OfficeType, summary: dict, stats: d
         county_by_name = {c.name.strip().lower(): c for c in counties}
 
     for region in region_results.values():
-        if region.get("type") != region_type:
+        if region.get("type") not in region_types:
             continue
         fips = region.get("fips")
         county = db.get(County, fips) if fips else None
@@ -388,8 +489,38 @@ def load_race(db, state: State, office_type: OfficeType, summary: dict, stats: d
             # and Maine's townships never have one — fall back to matching by
             # name. Safe here since, unlike Maryland's Baltimore City/County,
             # none of the states/regions hitting this fallback have name
-            # collisions in our data.
-            county = county_by_name.get((region.get("name") or "").strip().lower())
+            # collisions in our data. Normalize "&"-style joiners first —
+            # verified live that civicAPI's own name field for Virginia's
+            # King and Queen County comes back as the malformed "King &Amp;
+            # Queen" (a literal, mis-cased "&amp;" entity, never decoded on
+            # their end), which wouldn't otherwise match our "King and Queen".
+            region_name = re.sub(r"&[a-zA-Z]*;?", " and ", region.get("name") or "")
+            # civicAPI spells out "Saint" (e.g. "Saint Albans", "Saint
+            # Johnsbury"); Census/our County table abbreviates "St." for the
+            # same Vermont towns — normalize before matching.
+            region_name = re.sub(r"\bsaint\b", "st.", region_name, flags=re.IGNORECASE)
+            region_name = re.sub(r"\s+", " ", region_name).strip().lower()
+            county = county_by_name.get(region_name)
+            if county is None and region_name.endswith(" city"):
+                # civicAPI suffixes every Virginia independent city "City"
+                # (e.g. "Norfolk City"), but our County table only keeps that
+                # suffix on the 4 whose name collides with a same-named
+                # county (Fairfax/Fairfax City, Franklin/Franklin City,
+                # Richmond/Richmond City, Roanoke/Roanoke City) — those 4
+                # already matched above with the suffix intact, so this
+                # strip-and-retry only ever fires for the other 34
+                # independent cities, where it's unambiguous. Vermont's
+                # Barre/Newport/Rutland/St. Albans city-vs-town pairs match
+                # directly above instead, since our County table now keeps
+                # "City"/"Town" on both of those (see
+                # seed_town_subdivisions_for_state's NAMELSAD fallback).
+                county = county_by_name.get(region_name[: -len(" city")])
+            if county is None and region_name.endswith(" town"):
+                # Same idea for Vermont's non-colliding towns -- civicAPI
+                # calls them e.g. "Essex Town", our County table just has
+                # "Essex" (no suffix needed since there's no same-named
+                # Essex city to disambiguate from).
+                county = county_by_name.get(region_name[: -len(" town")])
         if county is None:
             continue  # genuinely unmatched (territory, name mismatch, etc.)
         for c in region.get("candidates", []):
@@ -468,6 +599,8 @@ def run(state_abbrs: list[str], dry_run: bool) -> None:
     print(f"New result snapshots: {stats['snapshots']}")
     if stats.get("skipped_third_party"):
         print(f"Standalone minor-party primaries skipped: {stats['skipped_third_party']}")
+    if stats.get("skipped_special"):
+        print(f"Special (off-cycle) elections skipped: {stats['skipped_special']}")
     if stats["skipped_states"]:
         print(f"States with no civicAPI coverage: {', '.join(stats['skipped_states'])}")
 

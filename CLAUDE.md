@@ -48,6 +48,22 @@ data or assumptions baked into code:
   Design the results-fetching layer behind an interface (`ResultsProvider`) so a
   different provider (e.g., a state Secretary of State feed, or a project like
   OpenElections for historical/certified data) can be swapped in.
+  **Every new state-specific `ResultsProvider` must be designed for real
+  county-level coverage from the start, not statewide-only with county support
+  added later.** Before writing a scraper's first version, actively look for the
+  source's own real per-county/per-locality data — a nested breakdown in the same
+  JSON payload, a per-county drill-down page, an embedded map/tooltip, a detail
+  endpoint alongside the summary one — the same way `florida_client.py`,
+  `alaska_client.py`, `kansas_client.py`, and `enhanced_voting_client.py` all
+  ended up finding one (in every one of those cases the real per-county data
+  existed and simply hadn't been looked for yet). Resolve county names to this
+  app's real `County.fips` rows (by name, or directly when the source's own id
+  scheme already encodes the FIPS suffix, as Virginia's Enhanced Voting feed
+  does) — never guessed or invented. Only skip county-level wiring, and say so
+  explicitly in the provider's docstring, when you've actually confirmed (by
+  fetching the real source, not by assuming) that no real per-county data exists
+  at all yet — e.g. Wyoming's election-night PDF, which is genuinely
+  statewide-only until county canvassing certifies weeks later.
 - **Race calendar / candidates / office list**: Pull from a maintained reference
   source (e.g., Ballotpedia's API/data exports, or hand-curated + periodically
   verified data) rather than hardcoding candidate lists, since these change up to
@@ -153,6 +169,114 @@ requirements.txt
 - **No fabricated data**: If a data source is unavailable, show "data unavailable"
   in the UI rather than generating placeholder numbers.
 
+## Multi-Country Expansion — the US Map is the Reference Standard
+
+This project now covers more than the US (e.g. Peru's regional/department-level
+results are already wired into the world map landing screen). **The US map's
+existing build is the baseline every other country's map is expected to match** —
+not a rough model to loosely gesture at, but the actual bar for feature parity.
+When building or reviewing a map for any other country, hold it to the same
+standard as the US implementation:
+
+- **Real per-locality data, not statewide/national-only.** Same rule as the
+  `ResultsProvider` guidance above: actively look for the source's own
+  real sub-national breakdown (region/department/province/county-equivalent)
+  before settling for a country-level total. Only skip it, with an explicit
+  docstring note on why, after actually confirming no such data exists yet.
+- **Drill-down interaction**: national view → click a region → county/department-
+  equivalent choropleth → click/hover a locality → candidate-level vote share,
+  votes counted, and % reporting — the same three-level pattern as
+  state → county → county-detail in the US map.
+- **Parliamentary constituency clicks depend on usable child results**: open a
+  smaller map only when that constituency has connected, correctly matched child
+  results and geography. Otherwise show its existing result card on the left and
+  preserve the national/state map, zoom, shading, insets and right-hand summary.
+  Use `selectParliamentaryLeaf` in `map_app.js` for these sidebar-only selections.
+  Geometry alone, a source found but not yet integrated, and whole municipalities
+  spanning several seats do not qualify for result drill-down. Voting-place
+  results require verified points or source-defined reporting areas. Preserve real
+  region-to-member-constituency navigation. See `PARLIAMENTARY_SUBDIVISION_AUDIT.md`.
+- **A constituency that opens a smaller map keeps its results on the RIGHT**: when a parliamentary constituency click opens child results (municipalities, nomination districts, precincts --
+  Denmark, Greenland, Sweden, Latvia, Bulgaria's assembly, Hungary's reconciled seats), the constituency's own results replace the national results in the right sidebar, laid out the same
+  way (leader photo and `Leader (ABBR)`, votes and share, seats won). The left card stays empty until a child is selected, and then holds only that child's results. Register the right-hand
+  list with `showConstituencySummary(prefix, heading, render)` in `map_app.js` (clear it with `clearConstituencySummary` on back/enter); `moveResultsToLeftCard` then moves only child
+  results left and redraws the constituency summary on the right, and `result_presentation.js` draws no projection/government labels on it. Leaf seats without a child map still use the left card.
+- **One count-progress block for every election, the U.S. included**: the green bar, then `X% Expected Vote In`, then under it `N Votes Estimated Remaining` (`0` once final; omitted, never
+  invented, when the source gives no figure). U.S. panels draw it with `expectedVoteInHtml` in `map_app.js`; every other map is normalized by `declutter.js`, which also adds the bar where a map
+  had none. 2027 elections are excluded from the bar.
+- **Local result cards use the U.S. county layout for every election**: portrait
+  and full name/party, votes and share on the next line, the existing map-color
+  vote bar, then source reporting/remaining-vote information. The shared
+  `local_results_card.js` and `local_results_card.css` apply this to the left
+  result panels. Wrap long names instead of clipping them or requiring horizontal
+  scrolling. Local candidate lists use the sidebar's vertical scroll rather than
+  an artificial three-row scroll box. Preserve unknown values, seat-only data,
+  ballot distinctions and source reporting units; never invent missing vote counts
+  or remaining-vote estimates to fill the card.
+- **Poll-close / election-date handling**: explicit tzinfo, converted only at
+  render time, "upcoming vs. live vs. called" computed from the actual
+  scheduled time vs. now — not from presence/absence of result rows.
+- **Geometry**: simplified boundaries fit for web rendering, sourced from that
+  country's own authoritative cartographic boundary files — not hand-drawn or
+  approximated.
+- **No fabricated data anywhere** — same "data unavailable" rule as the US map.
+- **Same visual/UX language**: same choropleth shading conventions (margin vs.
+  raw vs. votes-left toggle), same ticker/ticker-service integration, same
+  primary/general (or that country's equivalent electoral-stage) toggle pattern,
+  same ResultSnapshot-shaped data model so a new country's `ResultsProvider`
+  slots into the existing live-updater/websocket pipeline rather than needing
+  its own bespoke plumbing.
+- **Parliamentary party rows show the leader, UK-style**: wherever a parliamentary
+  (legislative / party-list) election lists parties in a sidebar, label each row
+  `Leader Name (ABBR)` -- the party leader followed by the party's abbreviation or
+  commonly used condensed name in parentheses (e.g. `Keir Starmer (Labour)`,
+  `Nayib Bukele (NI)`), with the leader's photo, and the party's full name as the
+  secondary line. Fall back to `Party Name (ABBR)` only when no leader is known.
+  Never show the bare full party name or a separate "Leader: X" line instead. This
+  applies to every parliamentary election added from now on.
+- **Live counts say "Too Early to Call" or "Too Close to Call"**: whenever live results are coming in and the contest is not yet called, the results panel shows one of those two
+  pills (`callStateBadgeHtml` in `map_app.js`), decided by the single shared rule in `app/services/call_characterization.py` -- *too early* = too little of the expected vote
+  counted, or too few separate vote batches to see how it is breaking; *too close* = plenty counted from several batches, yet the system's own calling rules cannot call it.
+  Nothing is labelled when the contest is called, final, empty, uncontested, or the results are not fresh. A country's builder computes it (`characterize`, a
+  `ingestion/batch_log.py` batch count where the feed keeps no history) and writes `callCharacterization` into its results file; the frontend never re-derives it.
+- **Calls are decision-desk projections, not just arithmetic**: a country with a live count by sub-national unit (municipality, state, district) with counting progress calls its contest through
+  `app/services/vote_projection.py` -- each unit's uncounted vote estimated from its own progress, its split predicted from the unit's own count pooled with its region's, the final margin's
+  uncertainty built from station, unit, regional, national and remaining-vote errors, and a call made at a 99.5% win probability (withdrawn only below 95%) once the count is past "too early".
+  Unmodellable vote (abroad, nothing counted) is assumed to go against the leader. The error scales are conservative defaults, not fitted to past elections, and must be said so. The
+  arithmetic rule (`race_calling_service`) remains an outer check. Wired for Serbia (assembly + presidential), Brazil and Israel (national totals only: the CEC feed has no geography, so the model carries a wide extra error); proportional
+  legislatures also project seats (`app/services/seat_projection.py`: D'Hondt for Serbia, Bader-Ofer for Israel) with a range until the count is complete; the U.S. uses `ap_style_call_service`.
+  Countries with no live results feed yet (New Zealand 7 Nov, Victoria 28 Nov) get the same treatment when one is wired. A new country's builder
+  passes its units to `vote_projection.project` and stores the result under `projection`.
+- **Parliamentary winners say how they can govern**: beside the WINNER / LARGEST PARTY label of every parliamentary result list (national, state and provincial), a MAJORITY label (the party holds more
+  than half the seats) or MINORITY label (the most seats, short of half) appears once seats are settled. Lists that already draw their seat counts get it from the shared pass
+  `addGovernmentLabelsToLists` in `map_app.js`; Serbia draws its own from the seat projection (`governmentTypeBadgeHtml`). A new parliamentary list must show "N seats" in or right after each
+  party's row for the pass to find it.
+- **Every map has a Map Key**: each country map (and each election stage of it)
+  must show the "Map Key" panel explaining its fills. Add the country's provider
+  to `COUNTRY_KEY_PROVIDERS` in `app/static/js/country_key.js` (the parties /
+  candidates whose colours the map uses; upcoming elections included, so the key is
+  right when results arrive). `tests/test_country_map_keys.py` fails when an
+  `activeCountryMap` has no provider.
+- **Presidential-election insets are part of the map**: overseas-vote boxes and far-flung
+  regions (San Andres, Azores, Madeira, Isla del Coco, ...) are drawn *inside* the
+  country's zoom layer as captioned dashed frames, France-style, via `bakedInsetLayout` /
+  `renderBakedInsets` in `map_app.js` -- never as floating HTML corner cards -- so they
+  zoom with the map and are never hidden.
+- **The default view of a map with insets is the election map itself**: entering such a country shows the real results geometry with the same
+  projection and the same inset maps, shaded neutral and not clickable, so choosing an election moves nothing and only brings in the results -- no
+  silhouette, no zoom or cross-fade. Draw the default view with the results renderer (`renderPortugalSilhouette` and its siblings), add its neutral
+  rules to "Default view of a map with insets" in `style.css`, and list the country in `FIXED_LAYOUT_COUNTRY_MAPS` (`map_app.js`). Elections of one
+  country share one frame (Bulgaria's assembly keeps the room its presidential Abroad inset takes). `tests/browser/test_fixed_layout.py` checks it.
+- **Parliamentary-election components ride on the map too**: overseas-constituency insets
+  and national seat lists (top-up / party-list seat grids) live in `#map-widget-layer`
+  (`map.html`), whose transform `map_app.js` keeps equal to the zoom transform, so they pan
+  and zoom with the map and never hide. They are placed on the map as before -- the main
+  country is NOT resized to make room. Inset maps use the dashed, captioned frame look.
+
+If a shortcut is taken for a new country (e.g. a data source genuinely has no
+sub-national breakdown yet, mirroring Wyoming's PDF case), call it out
+explicitly rather than silently shipping something less capable than the US map.
+
 ## Open Decisions for the Implementer
 
 - Which live-results provider will actually be licensed (AP is standard but paid;
@@ -170,3 +294,22 @@ requirements.txt
 - Include fixture data for at least one split-timezone state (e.g., Kentucky) to
   verify poll-close-time logic.
 - Include a test for the "upcoming vs. live vs. called" state-machine transitions.
+
+## Security: the site is public (SECURITY_AUDIT.md)
+The rules new work must keep; `tests/test_security.py` enforces most of them.
+- **Text from sources is never markup.** Names, notes and links come from other people's pages. Data files reach `app/static/data` only through
+  `ingestion/atomic_write.py` (`atomic_write_json` / `publish_generation`), which removes HTML tags; JSON answers are cleaned the same way by
+  `security.JsonMarkupMiddleware`. A builder that wants emphasis or a link sends it as data (a field), never as HTML inside a string.
+- **Pages run only their own scripts.** Every inline `<script>` carries `nonce="{{ csp_nonce(request) }}"`; no inline `on…=` handlers (wire controls
+  with `addEventListener`), no `javascript:` links, no `eval`, no script or frame from another site. A link taken from data must be an ordinary
+  `http(s)` address.
+- **Owner-only tools ask `security.is_trusted_network(scope)`**, never "is the address local": anything that spends money, changes data, lists
+  broadcast rooms or shows the server's workings. On a public site (`security.public_mode()`) nobody is trusted; `/api/ops/*` needs `OPS_TOKEN`.
+- **An endpoint that calls an outside service or does heavy work** is added to `security.COSTLY_PATH_RE` and answers through `security.upstream_cache`.
+- **A request parameter never becomes part of a file name** without a strict pattern (`^[0-9]{4}$` for a district id).
+- **Before a deploy**: `python scripts/osv_scan.py constraints.txt` reports 0 advisories; secrets go in the host's secret store, never in `fly.toml`.
+
+## Portraits for new elections
+Candidate/leader photos go through `python -m ingestion.portrait_tool` (discover -> publish, review the result visually, `unpublish` on any defect). A portrait is a transparent
+cutout (512x256 canvas) so the party colour shows behind it; never hotlink or store an opaque thumbnail. Country builders resolve photos with `portrait_manifest.canonical_for(name)`
+and must not overwrite manifest-approved files. Identity must be verified against a Wikidata id; only freely licensed Commons files are used; credits live in `portrait_credits.json`.

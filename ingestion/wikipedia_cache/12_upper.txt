@@ -1,0 +1,2297 @@
+<!-- title: 2026 Florida Senate election -->
+{{Short description|none}}
+{{for|related races|2026 Florida elections}}
+{{distinguish|text=the [[2026 United States Senate special election in Florida]]}}
+<!-- "none" is preferred when the title is already sufficiently detailed; see [[WP:SDNONE]] -->
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=January 2025}}
+{{Infobox election
+| election_name = {{nowrap|2026 Florida Senate election}}
+| country = Florida
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Florida Senate election
+| previous_year = 2024
+| next_election = 2028 Florida Senate election<!---
+*Tracie Davis will be Dem caucus leader during the 2026–2028 session
+https://floridapolitics.com/archives/663909-senate-democrats-pick-tracie-davis-to-lead-caucus-in-2026/
+*State rep. Toby Overdorf running for 31st district
+https://floridapolitics.com/archives/746136-toby-overdorf-launches-campaign-for-sd-31/
+*Former state rep. Michael Grant running for 27th district https://floridapolitics.com/archives/800067-michael-grant-launches-2028-bid-for-ben-albrittons-senate-seat-with-20-plus-endorsements-in-hand/
+--->
+| next_year = 2028
+| previous_seat_election = 2022 Florida Senate election
+| previous_seat_year = 2022
+| next_seat_election = 2030 Florida Senate election
+| next_seat_year = ''2030''
+| seats_for_election = 20 of the 40 seats in the [[Florida Senate]]
+| majority_seats = 21
+| election_date = {{Start date|2026|11|03}}
+| image1 = [[File:Ben Albritton Portrait (cropped).jpg|160x160px]]
+| leader1 = [[Ben Albritton]]
+| party1 = Republican Party of Florida
+| leaders_seat1 = 27th - [[Wauchula, Florida|Wauchula]]
+| leader_since1 = November 19, 2024
+| last_election1 = 28 seats, 60.83%
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = [[File:Senator Lori Berman (cropped) (cropped).jpg|160x160px]]
+| leader2 = [[Lori Berman]]<br />(term limited)
+| party2 = Florida Democratic Party
+| leaders_seat2 = 26 - [[Lantana, Florida|Lantana]]
+| leader_since2 = April 24, 2025
+| last_election2 = 12 seats, 38.94%
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = 2026 Florida State Senate election.svg
+| map_size = 300px
+| map_caption = '''Incumbents and retirements:'''<br />{{Legend0|#F48882|Republican incumbent}} {{Legend0|#CA0120|Republican incumbent term-limited}}<br />{{Legend0|#92C5DE|Democratic incumbent}} {{Legend0|#0671B0|Democratic incumbent term-limited}}
+| title = President
+| posttitle = 
+| before_election = [[Ben Albritton]]
+| before_party = Republican Party of Florida
+| after_election = 
+| after_party = 
+| turnout = 
+| seats_before1 = '''27'''
+| seats_before2 = 12
+| 1data1 = 13
+| 1data2 = 7
+| 1data4 = 0
+| 1blank = Seats up
+| party4 = Independent politician
+| last_election4 = N/A
+| seats_before4 = 1
+| seats_needed1 = {{steady}}
+| seats_needed2 = {{increase}} 9
+| seats_needed4 = N/A
+}}
+{{ElectionsFL}}The '''2026 elections for the Florida Senate''' will take place on Tuesday, November 3, 2026, to elect state [[Florida Senate|senators]] from 20 of 40 districts. The [[Republican Party of Florida|Republican Party]] has held a Senate majority since 1995.{{toclimit|2}}
+
+==Term-limited and retiring incumbents==
+===Republicans===
+*[[Florida's 8th Senate district|8th district]]: [[Tom Wright (politician)|Tom Wright]]
+*[[Florida's 22nd Senate district|22nd district]]: [[Joe Gruters]]
+*[[Florida's 28th Senate district|28th district]]: [[Kathleen Passidomo]]
+
+===Democrats===
+*[[Florida's 16th Senate district|16th district]]: [[Darryl Rouson]]
+*[[Florida's 26th Senate district|26th district]]: [[Lori Berman]]
+*[[Florida's 30th Senate district|30th district]]: [[Tina Polsky]]<ref name="Polsky">{{cite web|url=https://floridapolitics.com/archives/798460-tina-polsky-wont-seek-re-election-in-november-opening-senate-seat/|title=Tina Polsky won't seek re-election in November, opening Senate seat|last=Scheckner|first=Jesse|date=May 26, 2026|access-date=May 28, 2026|website=[[Florida Politics]]}}</ref>
+*[[Florida's 34th Senate district|34th district]]: [[Shevrin Jones]]<ref name="Shevrin"/>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Likely|R}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2026 Florida State Legislative Forecast |url=https://projects.statenavigate.com/25-26/states/fl/forecast-upper.html |access-date=2026-09-10 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Very Likely|R}}
+| September 09, 2026
+|}
+
+==Special elections==
+{{Main|2025 Florida state legislative special elections}}
+
+===District 11 (special)===
+On July 21, 2025, incumbent Republican [[Blaise Ingoglia]] resigned after being appointed [[Chief Financial Officer of Florida]].<ref>{{cite web |last1=Gabrielle |first1=Russon |title=Blaise Ingoglia sworn in as Florida's next Chief Financial Officer |url=https://floridapolitics.com/archives/748072-blaise-ingoglia-sworn-in-as-floridas-next-chief-financial-officer/ |publisher=[[Florida Politics]] |access-date=22 July 2025 |date=21 July 2025}}</ref> A special election was held on December 9, 2025.<ref>{{cite web |last1=Ogles |first1=Jacob |title=Gov. Ron DeSantis sets Special Elections to replace Blaise Ingoglia, Joe Casello |url=https://floridapolitics.com/archives/748348-gov-ron-desantis-sets-special-elections-to-replace-blaise-ingoglia-joe-casello/ |publisher=[[Florida Politics]] |access-date=23 July 2025 |date=22 July 2025}}</ref>
+
+{{Election box begin no change
+| title = Republican primary
+}}{{Election box winning candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Ralph Massullo]]
+| votes      = 22,525
+| percentage = 79.53
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = Anthony Brice
+| votes      = 5,799
+| percentage = 20.47
+}}{{Election box total no change
+| votes      = 28,324
+| percentage = 100.00
+}}{{Election box end}}
+
+{{Election box begin no change
+| title = 2025 Florida Senate special election, 11th District
+}}{{Election box winning candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Ralph Massullo]]
+| votes      = 49,088
+| percentage = 59.22
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Ash Marwah
+| votes      = 33,803
+| percentage = 40.78
+}}{{Election box total no change
+| votes      = 82,891
+| percentage = 100.00
+}}{{Election box end}}
+
+===District 14 (special)===
+{{Infobox election
+| election_name = 14th district special election
+| country = Florida
+| type = presidential
+| ongoing = no
+| previous_election = 2022 Florida Senate election#District 14
+| previous_year = 2022
+| next_election = 2026 Florida Senate election#District 14
+| next_year = 2026 (general)
+| election_date = March 24, 2026
+| image_size = 150x150px
+| image1 = Brian Nathan.jpg
+| nominee1 = '''[[Brian Nathan]]'''
+| party1 = Democratic Party (US)
+| popular_vote1 = '''40,212'''
+| percentage1 = '''50.25%'''
+| image2 = Official legislative portrait of State Representative Josie Tomkow.jpg
+| nominee2 = [[Josie Tomkow]]
+| party2 = Republican Party (US)
+| popular_vote2 = 39,804
+| percentage2 = 49.75%
+| title = Senator
+| before_election = [[Jay Collins]]
+| before_party = Republican Party (US)
+| after_election = [[Brian Nathan]]
+| after_party = Democratic Party (US)
+| map_image = 2026 Florida's 14th State Senate District special election by precinct.svg
+| map_size = 170px
+| map_caption = Precinct results <br />'''Nathan:''' {{legend0|#7996e2|50–60%}} {{legend0|#6674de|60–70%}} {{legend0|#584cde|70–80%}} {{legend0|#3933e5|80–90%}} <br />'''Tomkow:''' {{legend0|#E27F7F|50–60%}} {{legend0|#d75d5d|60–70%}} {{legend0|#D72F30|70–80%}}
+}}
+On August 12, 2025, incumbent Republican [[Jay Collins]] resigned after being appointed [[Lieutenant Governor of Florida]].<ref name=JayCollins/> A special election was held on March 24, 2026.<ref name=Collinsdate>{{cite web |last1=Perry |first1=Mitch |title=DeSantis announces special election dates for Jay Collins' former Senate seat |url=https://floridaphoenix.com/briefs/desantis-announces-special-election-dates-for-jay-collins-former-senate-seat/ |publisher=[[Florida Phoenix]] |access-date=3 December 2025 |date=24 October 2025}}</ref>
+
+{{Election box begin no change
+| title = 2026 Florida Senate special election, 14th District<ref>{{cite web |title=Summary Results - Election Night Reporting |url=https://enr.electionsfl.org/HIL/3921/Summary/ |website=enr.electionsfl.org |publisher=Hillsborough County Supervisor of Elections Craig Latimer |access-date=25 March 2026}}</ref>
+}}{{Election box winning candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[Brian Nathan]]
+| votes      = 40,212
+| percentage = 50.25
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Josie Tomkow]]
+| votes      = 39,804
+| percentage = 49.75
+}}{{Election box total no change
+| votes      = 80,016
+| percentage = 100.00
+}}{{Election box gain with party link no change
+| winner     = Democratic Party (United States)
+| loser      = Republican Party (United States)
+}}{{Election box end}}
+
+===District 15 (special)===
+On February 13, 2025, incumbent Democrat [[Geraldine Thompson]] died following complications from knee replacement surgery.<ref>{{cite web |last1=Kam |first1=Dara |title=Central Florida legislator Geraldine Thompson, a civil-rights leader, dies at 76 |url=https://www.tallahassee.com/story/news/local/state/2025/02/14/geraldine-thompson-florida-legislator-and-civil-rights-leader-dies/78608706007/ |publisher=[[Tallahassee Democrat]] |access-date=14 February 2025 |date=14 February 2025}}</ref> A special election was held on September 2, 2025.<ref>{{cite web |title=STATE OF FLORIDA OFFICE OF THE GOVERNOR EXECUTIVE ORDER NUMBER 25-77 |url=https://www.flgov.com/eog/sites/default/files/executive-orders/2025/EO%2025-77.pdf |access-date=15 April 2025 |date=8 April 2025}}</ref>
+
+{{Election box begin no change
+| title = Democratic primary
+}}{{Election box winning candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[LaVon Bracy Davis]]
+| votes      = 5,533
+| percentage = 42.96
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Coretta Anthony-Smith
+| votes      = 3,646
+| percentage = 28.31
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[Alan Grayson]]
+| votes      = 2,153
+| percentage = 16.72
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[Randolph Bracy]]
+| votes      = 1,548
+| percentage = 12.02
+}}{{Election box total no change
+| votes      = 12,880
+| percentage = 100.00
+}}{{Election box end}}
+
+{{Election box begin no change
+| title = 2025 Florida Senate special election, 15th District
+}}{{Election box winning candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[LaVon Bracy Davis]]
+| votes      = 17,771
+| percentage = 72.58
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = Willie Montague
+| votes      = 6,713
+| percentage = 27.42
+}}{{Election box total no change
+| votes      = 24,484
+| percentage = 100.00
+}}{{Election box end}}
+
+===District 19 (special)===
+On November 26, 2024, incumbent Republican [[Randy Fine]] submitted his resignation, effective March 31, 2025, to [[2025 Florida's 6th congressional district special election|run for Congress]].<ref>{{cite web|url=https://floridapolitics.com/archives/709749-randy-fine-officially-resigns-from-florida-senate/|title=Randy Fine officially resigns from Florida Senate|last=Ogles|first=Jacob|date=November 26, 2024|access-date=January 20, 2025|website=[[Florida Politics]]}}</ref> A special election was held on June 10, 2025.<ref>{{cite web |last1=Ogles |first1=Jacob |title=Special Election scheduled to replace Randy Fine in SD 19 |url=https://floridapolitics.com/archives/717151-special-election-scheduled-to-replace-randy-fine-in-sd-19/ |publisher=[[Florida Politics]] |access-date=23 January 2025 |date=22 January 2025}}</ref>
+
+{{Election box begin no change
+| title = Republican primary
+}}{{Election box winning candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Debbie Mayfield]]
+| votes      = 23,637
+| percentage = 60.81
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = Mark Lightner III
+| votes      = 6,264
+| percentage = 16.12
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = Tim Thomas
+| votes      = 5,183
+| percentage = 13.33
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = Marcie Adkins
+| votes      = 3,786
+| percentage = 9.74
+}}{{Election box total no change
+| votes      = 38,870
+| percentage = 100.00
+}}{{Election box end}}
+
+{{Election box begin no change
+| title = 2025 Florida Senate special election, 19th District
+}}{{Election box winning candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Debbie Mayfield]]
+| votes      = 37,546
+| percentage = 54.44
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Vance Ahrens
+| votes      = 31,419
+| percentage = 45.56
+}}{{Election box total no change
+| votes      = 68,965
+| percentage = 100.00
+}}{{Election box end}}
+
+== Summary of results ==
+<!---''Italics'' denote an open seat held by the incumbent party; '''bold text''' denotes a gain for a party.--->
+*Only even-numbered seats will be up for election in 2026.
+{| class="wikitable sortable"
+! District
+! {{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Dave's Redistricting |url=https://davesredistricting.org/maps#stats::91f2ce50-b3c1-4d74-87f2-d3a9fa078129 |access-date=June 29, 2026 |language=en}}</ref>
+! [[Incumbent]]
+! colspan="2"| Party
+! Elected<br />Senator
+! colspan="2"| Outcome
+|-
+| [[Florida's 2nd Senate district|2]]
+| {{Shading PVI|R|48.6}}
+| {{sortname|Jay|Trumbull}}
+| {{party color cell|Republican Party (United States)}}
+| [[Republican Party of Florida|Rep]]
+| 
+| 
+| 
+|-
+| [[Florida's 4th Senate district|4]]
+| {{Shading PVI|R|23.8}}
+| {{sortname|Clay|Yarborough}}
+| {{party color cell|Republican Party (United States)}}
+| [[Republican Party of Florida|Rep]]
+| [[Clay Yarborough]]
+| 
+| 
+|-
+| [[Florida's 6th Senate district|6]]
+| {{Shading PVI|R|27.5}}
+| {{sortname|Jennifer|Bradley}}
+| {{party color cell|Republican Party (United States)}}
+| [[Republican Party of Florida|Rep]]
+| 
+| 
+| 
+|-
+| [[Florida's 8th Senate district|8]]
+| {{Shading PVI|R|22.0}}
+| {{sortname|Tom|Wright|link=Tom Wright (politician)}}
+| {{party color cell|Republican Party (United States)}}
+| [[Republican Party of Florida|Rep]]
+| 
+| 
+| 
+|-
+| [[Florida's 10th Senate district|10]]
+| {{Shading PVI|R|1.6}}
+| {{sortname|Jason|Brodeur}}
+| {{party color cell|Republican Party (United States)}}
+| [[Republican Party of Florida|Rep]]
+| 
+| 
+| 
+|-
+| [[Florida's 12th Senate district|12]]
+| {{Shading PVI|R|15.6}}
+| {{sortname|Colleen|Burton}}
+| {{party color cell|Republican Party (United States)}}
+| [[Republican Party of Florida|Rep]]
+| 
+| 
+| 
+|-
+| [[Florida's 14th Senate district|14]]
+| {{Shading PVI|R|7.4}}
+| [[Brian Nathan]]
+| {{party color cell|Democratic Party (United States)}}
+| [[Florida Democratic Party|Dem]]
+| 
+| 
+| 
+|-
+| [[Florida's 16th Senate district|16]]
+| {{Shading PVI|D|25.7}}
+| {{sortname|Darryl|Rouson}}
+| {{party color cell|Democratic Party (United States)}}
+| [[Florida Democratic Party|Dem]]
+| [[Fentrice Driskell]]
+| 
+| 
+|-
+| [[Florida's 18th Senate district|18]]
+| {{Shading PVI|R|9.6}}
+| {{sortname|Nick|DiCeglie}}
+| {{party color cell|Republican Party (United States)}}
+| [[Republican Party of Florida|Rep]]
+| 
+| 
+| 
+|-
+| [[Florida's 20th Senate district|20]]
+| {{Shading PVI|R|18.9}}
+| {{sortname|Jim|Boyd|link=Jim Boyd (politician)}}
+| {{party color cell|Republican Party (United States)}}
+| [[Republican Party of Florida|Rep]]
+| 
+| 
+| 
+|-
+| [[Florida's 22nd Senate district|22]]
+| {{Shading PVI|R|18.0}}
+| {{sortname|Joe|Gruters}}
+| {{party color cell|Republican Party (United States)}}
+| [[Republican Party of Florida|Rep]]
+| 
+| 
+| 
+|-
+| [[Florida's 24th Senate district|24]]
+| {{Shading PVI|D|10.1}}
+| {{sortname|Mack|Bernard}}
+| {{party color cell|Democratic Party (United States)}}
+| [[Florida Democratic Party|Dem]]
+| 
+| 
+| 
+|-
+| [[Florida's 26th Senate district|26]]
+| {{Shading PVI|D|5.7}}
+| {{sortname|Lori|Berman}}
+| {{party color cell|Democratic Party (United States)}}
+| [[Florida Democratic Party|Dem]]
+| 
+| 
+| 
+|-
+| [[Florida's 28th Senate district|28]]
+| {{Shading PVI|R|31.4}}
+| {{sortname|Kathleen|Passidomo}}
+| {{party color cell|Republican Party (United States)}}
+| [[Republican Party of Florida|Rep]]
+| 
+| 
+| 
+|-
+| [[Florida's 30th Senate district|30]]
+| {{Shading PVI|D|8.5}}
+| {{sortname|Tina|Polsky}}
+| {{party color cell|Democratic Party (United States)}}
+| [[Florida Democratic Party|Dem]]
+| 
+| 
+| 
+|-
+| [[Florida's 32nd Senate district|32]]
+| {{Shading PVI|D|39.1}}
+| {{sortname|Rosalind|Osgood}}
+| {{party color cell|Democratic Party (United States)}}
+| [[Florida Democratic Party|Dem]]
+| 
+| 
+| 
+|-
+| [[Florida's 34th Senate district|34]]
+| {{Shading PVI|D|38.9}}
+| {{sortname|Shevrin|Jones}}
+| {{party color cell|Democratic Party (United States)}}
+| [[Florida Democratic Party|Dem]]
+| 
+| 
+| 
+|-
+| [[Florida's 36th Senate district|36]]
+| {{Shading PVI|R|15.9}}
+| {{sortname|Ileana|Garcia}}
+| {{party color cell|Republican Party (United States)}}
+| [[Republican Party of Florida|Rep]]
+| 
+| 
+| 
+|-
+| [[Florida's 38th Senate district|38]]
+| {{Shading PVI|R|10.1}}
+| {{sortname|Alexis|Calatayud}}
+| {{party color cell|Republican Party (United States)}}
+| [[Republican Party of Florida|Rep]]
+| 
+| 
+| 
+|-
+| [[Florida's 40th Senate district|40]]
+| {{Shading PVI|R|27.2}}
+| {{sortname|Ana|Maria Rodriguez|link=Ana Maria Rodriguez (politician)}}
+| {{party color cell|Republican Party (United States)}}
+| [[Republican Party of Florida|Rep]]
+| 
+| 
+| 
+|}
+
+==District 2==
+{{see also|Florida's 2nd Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 2nd Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 2
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 2
+| next_year = 2030
+| image_size = x150px
+| image1 = S02 5389.jpg
+| nominee1 = [[Jay Trumbull]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Lauren Donahoo
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Jay Trumbull]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The [[Florida's 2nd Senate district|2nd district]] is located in the middle of the [[Florida panhandle]], containing [[Bay County, Florida|Bay]], [[Calhoun County, Florida|Calhoun]], [[Holmes County, Florida|Holmes]], [[Jackson County, Florida|Jackson]], [[Walton County, Florida|Walton]], and [[Washington County, Florida|Washington]] Counties, and part of [[Okaloosa County, Florida|Okaloosa]] County.
+
+The incumbent is Republican [[Jay Trumbull]], who was elected with 78.22% of the vote in 2022.
+
+===Republican nominee===
+*[[Jay Trumbull]], incumbent state senator<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=83820 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+===Democratic nominee===
+*Lauren Donahoo<ref name="CanList">{{cite web|title=Candidate Listing for 2026 General Election|url=https://dos.elections.myflorida.com/candidates/canlist.asp|publisher=Florida Department of State|access-date=June 19, 2026}} {{Dead link|date=October 2026 |bot=InternetArchiveBot }}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Jay Trumbull]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Lauren Donahoo
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 4==
+{{see also|Florida's 4th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 4th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 4
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 4
+| next_year = 2030
+| image_size = x150px
+| image1 = S04 5394.jpg
+| candidate1 = '''[[Clay Yarborough]]''' ''(Uncontested)''
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Clay Yarborough]]
+| before_party = Republican Party (United States)
+| after_election = [[Clay Yarborough]]
+| after_party = Republican Party (United States)
+}}
+The [[Florida's 4th Senate district|4th district]] is composed of all of [[Nassau County, Florida|Nassau]] County and outer [[Duval County, Florida|Duval]] County. The incumbent is Republican [[Clay Yarborough]], who was elected with 67.71% of the vote in 2022. As Yarborough ran for re-election unopposed, both the primary and general elections were cancelled.
+
+===Republican nominee===
+*[[Clay Yarborough]], incumbent state senator<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=83661 |publisher=[[Florida Department of State]] |access-date=March 4, 2026}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Did not qualify=====
+*Sharmin Turner<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=92568 |publisher=[[Florida Department of State]] |access-date=August 25, 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change 
+| title=General election results
+}}{{Election box candidate unopposed with party link
+| party      = Republican Party of Florida
+| candidate  = [[Clay Yarborough]] (incumbent)
+}}{{Election box total no change
+| votes = —
+| percentage = —
+}}{{Election box hold with party link no change
+| winner = Republican Party of Florida
+}}{{Election box end}}
+
+==District 6==
+{{see also|Florida's 6th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 6th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 6
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 6
+| next_year = 2030
+| image_size = x150px
+| image1 = Senator Jennifer Bradley-new.jpg
+| nominee1 = [[Jennifer Bradley]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Jason Bellamy-Fults
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Jennifer Bradley]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The [[Florida's 6th Senate district|6th district]] is located in [[North central Florida]], and includes [[Baker County, Florida|Baker]], [[Bradford County, Florida|Bradford]], [[Clay County, Florida|Clay]], [[Columbia County, Florida|Columbia]], [[Gilchrist County, Florida|Gilchrist]] and [[Union County, Florida|Union]] Counties, as well as the northern half of [[Alachua County, Florida|Alachua]] County, including part of [[Gainesville, Florida|Gainesville]]. The incumbent is Republican [[Jennifer Bradley]], who was re-elected unopposed in 2022.
+
+===Republican nominee===
+*[[Jennifer Bradley]], incumbent state senator<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=83480 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+===Democratic nominee===
+*Jason Bellamy-Fults, union official<ref>{{cite web |last1=A.G. |first1=Gancarski |title=Jenn Bradley draws opposition in SD 6 from Democrat Jason Bellamy-Fults |url=https://floridapolitics.com/archives/792076-jenn-bradley-draws-opposition-in-sd-6-from-democrat-jason-bellamy-fults/ |publisher=[[Florida Politics]] |access-date=April 22, 2026 |date=April 21, 2026}}</ref>
+
+===American Solidarity nominee===
+*Joseph Thorton<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=90858 |publisher=[[Florida Department of State]] |access-date=August 27, 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Jennifer Bradley]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Jason Bellamy-Fults
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = American Solidarity Party
+| candidate  = Joseph Thorton
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 8==
+{{see also|Florida's 8th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 8th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 8
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 8
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = Jake Johansson
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Judy Ngying
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Tom Wright (politician)|Tom Wright]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent is Republican [[Tom Wright (politician)|Tom Wright]], who was re-elected with 63% of the vote in 2022. Wright is term-limited.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Jake Johansson, [[Volusia County, Florida|Volusia County]] councilman<ref name=jjef>{{cite web |last1=Harper |first1=Mark |title=2026 Florida Senate race in Volusia, Brevard begins to take shape, with two contenders |url=https://www.news-journalonline.com/story/news/politics/elections/2024/12/04/volusia-county-councilman-former-lawmaker-in-2026-florida-senate-race/76748928007/ |publisher=[[The Daytona Beach News-Journal]] |access-date=21 December 2024 |date=4 December 2024}}</ref>
+
+=====Failed to qualify=====
+*Jason Marshall Voelz<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89073 |publisher=[[Florida Department of State]] |access-date=22 March 2025}}</ref>
+
+=====Withdrew=====
+*Heather Louise Bendl<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89058 |publisher=[[Florida Department of State]] |access-date=14 March 2025}}</ref> (''[[2026 Florida House of Representatives election#District 30|running for state representative]]'')<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89057 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+*[[Elizabeth Fetterhoff]], former state representative (2018–2022)<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=88772 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Jake Johansson
+| list =
+;State legislators
+*[[Ben Albritton]], [[List of presidents of the Florida Senate|President of the Florida Senate]]<ref name=leaders>{{cite web |last1=Ogles |first1=Jacob |title=Senate Republican leaders back Jake Johansson in open SD 8 race |url=https://floridapolitics.com/archives/728041-senate-republican-leaders-back-jake-johansson-in-open-sd-8-race/ |publisher=[[Florida Senate]] |access-date=16 June 2025 |date=25 March 2025}}</ref>
+*[[Jim Boyd (politician)|Jim Boyd]], majority leader of the Florida Senate<ref name=leaders/>
+*[[Jay Trumbull]], state senator<ref name=leaders/>
+*[[Tom Wright (politician)|Tom Wright]], incumbent state senator for this district<ref>{{cite web |last1=Ogles |first1=Jacob |title='Carry the torch': Tommy Wright endorses Jake Johansson as his favored successor in SD 8 |url=https://floridapolitics.com/archives/727515-carry-the-torch-tommy-wright-endorses-jake-johansson-as-his-favored-successor-in-sd-8/ |publisher=[[Florida Politics]] |access-date=22 March 2025 |date=21 March 2025}}</ref>
+;Organizations
+*[[Florida Chamber of Commerce]]<ref>{{cite web |last1=Wilson |first1=Drew |title=Florida Chamber backs Jake Johansson for SD 8 |url=https://floridapolitics.com/archives/767855-florida-chamber-backs-jake-johansson-for-sd-8/ |publisher=[[Florida Politics]] |access-date=3 December 2025 |date=3 December 2025}}</ref>
+}}
+
+===Democratic nominee===
+*Judy Ngying, teacher<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89602 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+===Libertarian nominee===
+*Gabe Wozniak<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89632 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = Jake Johansson
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Judy Ngying
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Libertarian Party of Florida
+| candidate  = Gabe Wozniak
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 10==
+{{see also|Florida's 10th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 10th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 10
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 10
+| next_year = 2030
+| image_size = x150px
+| image1 = Sen. Jason Brodeur, 2024 portrait.jpg
+| candidate1 = [[Jason Brodeur]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = John Lowndes
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = state senator
+| before_election = [[Jason Brodeur]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+
+The incumbent is Republican [[Jason Brodeur]], who was re-elected with 54.45% of the vote in 2022.
+
+===Republican primary===
+====Candidates====
+====Nominee====
+*[[Jason Brodeur]], incumbent state senator<ref>{{Cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=83691 |work=[[Florida Department of State]] |access-date=July 13, 2025}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*John Lowndes, mayor of [[Maitland, Florida|Maitland]]<ref name=Lowndes10>{{cite web |last1=Russon |first1=Gabrielle |title=Maitland Mayor John Lowndes is seeking to challenge Jason Brodeur in SD 10 |url=https://floridapolitics.com/archives/799409-maitland-mayor-john-lowndes-is-seeking-to-challenge-jason-brodeur-in-sd-10/ |publisher=[[Florida Politics]] |access-date=June 2, 2026 |date=June 1, 2026}}</ref>
+
+=====Eliminated in primary=====
+*H. Alexander Duncan<ref name=Lowndes10/>
+
+====Results====
+{{Election box begin no change
+| title = Democratic primary results<ref name=primaryresults>{{cite web |title=Primary results |url=https://floridaelectionwatch.gov/DistrictOffices/StateSenator |publisher=Florida Department of State Division of Elections |access-date=August 26, 2026}}</ref>
+}}{{Election box winning candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = John Lowndes
+| votes      = 24,797
+| percentage = 70.85
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = H. Alexander Duncan
+| votes      = 10,200
+| percentage = 20.15
+}}{{Election box total no change
+| votes      = 34,997
+| percentage = 100.00
+}}{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Jason Brodeur]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = John Lowndes
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 12==
+{{see also|Florida's 12th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 12th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 12
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 12
+| next_year = 2030
+| image_size = x150px
+| image1 = Colleen Burton.jpg
+| candidate1 = [[Colleen Burton]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Alfred Reynolds
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Colleen Burton]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent is Republican [[Colleen Burton]], who was elected with 63.17% of the vote in 2022.
+
+===Republican nominee===
+*[[Colleen Burton]], incumbent state senator<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=83614 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+===Democratic nominee===
+*Alfred Reynolds, law study professor<ref>{{cite web |last1=White |first1=Gary |title=Candidates emerge for Polk's 2026 elections in races from School Board to U.S. House |url=https://www.theledger.com/story/news/politics/elections/local/2025/07/17/polks-2026-candidates-emerge-from-school-board-to-u-s-house/85197937007/ |publisher=[[The Ledger]] |access-date=6 October 2025 |date=17 July 2025}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Colleen Burton]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Alfred Reynolds
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 14==
+{{see also|Florida's 14th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 14th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 14
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 14
+| next_year = 2030
+| image_size = x150px
+| image1 = Brian Nathan.jpg
+| candidate1 = [[Brian Nathan]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Official legislative portrait of State Representative Josie Tomkow.jpg
+| candidate2 = [[Josie Tomkow]]
+| party2 = Republican Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Brian Nathan]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent was Republican [[Jay Collins]], who flipped the district and was elected with 54.8% of the vote in 2022. On August 12, 2025, Collins resigned after being appointed [[Lieutenant Governor of Florida]].<ref name=JayCollins>{{cite web |last1=Rohrer |first1=Gary |last2=Bridges |first2=C. A. |title=Gov. Ron DeSantis taps Jay Collins to be lieutenant governor of Florida |url=https://www.tallahassee.com/story/news/local/state/2025/08/12/gov-ron-desantis-taps-jay-collins-to-be-florida-lieutenant-governor/85615398007/ |publisher=[[The Tallahassee Democrat]] |access-date=12 August 2025 |date=12 August 2025}}</ref> A special election for the seat was held on March 24, 2026,<ref name=Collinsdate/> in which Democrat [[Brian Nathan]] narrowly defeated Republican [[Josie Tomkow]] in an upset, flipping the seat back to the Democrats.<ref name=SD14>{{cite web |last1=Taylor |first1=Janelle |title=Brian Nathan edges out Josie Tomkow in SD 14 as she pledges a rematch in November |url=https://floridapolitics.com/archives/786775-brian-nathan-edges-out-josie-tomkow-in-sd-14-as-she-pledges-a-rematch-in-november/ |publisher=[[Florida Politics]] |access-date=25 March 2026 |date=24 March 2026}}</ref>
+
+===Democratic nominee===
+*[[Brian Nathan]], incumbent state senator
+
+====Endorsements====
+{{Endorsements box
+|title=Brian Nathan
+|list=
+;Labor unions
+*[[American Federation of State, County and Municipal Employees|AFSCME]] Florida<ref>{{cite web |last1=Scheckner |first1=Jesse |title=AFSCME Florida announces fleet of mostly Miami-focused endorsements ahead of Midterms |url=https://floridapolitics.com/archives/799454-afscme-florida-announces-fleet-of-mostly-miami-focused-endorsements-ahead-of-midterms/ |publisher=[[Florida Politics]] |access-date=June 2, 2026 |date=June 1, 2026}}</ref>
+}}
+
+===Republican nominee===
+*[[Josie Tomkow]], former state representative (2018–2025) and nominee for this district in the 2026 special election<ref name=SD14/>
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[Brian Nathan]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Josie Tomkow]]
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 16==
+{{see also|Florida's 16th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 16th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 16
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 16
+| next_year = 2030
+| image_size = x150px
+| image1 = File:Rep. Fentrice Driskell, 2022 portrait.jpg
+| candidate1 = '''[[Fentrice Driskell]]''' (''Uncontested'')
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Darryl Rouson]]
+| before_party = Democratic Party (United States)
+| after_election = [[Fentrice Driskell]]
+| after_party = Democratic Party (United States)
+}}
+The incumbent is Democrat [[Darryl Rouson]], who was re-elected with 63.94% of the vote in 2022. Rouson is term-limited. As no non-Democratic candidate filed in the race, state representative [[Fentrice Driskell]], who won the Democratic primary, was elected outright upon doing so.<ref>{{cite web |last1=Mendoza |first1=Jesse |title=Fentrice Driskell heads to Florida Senate after defeating Michele Rayner in SD 16 |url=https://floridapolitics.com/archives/813788-fentrice-driskell-heads-to-florida-senate-after-defeating-michele-rayner-in-sd-16/ |publisher=[[Florida Politics]] |access-date=August 23, 2026 |date=August 18, 2026}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Fentrice Driskell]], minority leader of the [[Florida House of Representatives]]<ref name="Driskell">{{cite web|url=https://floridapolitics.com/archives/746895-fentrice-driskell-jumps-into-sd-16-race-to-replace-darryl-rouson/|title=Fentrice Driskell jumps into SD 16 race to replace Darryl Rouson|last=Taylor|first=Janelle|date=July 14, 2025|access-date=July 15, 2025|website=[[Florida Politics]]}}</ref>
+
+=====Eliminated in primary=====
+*[[Michele Rayner]], state representative<ref name=mral>{{cite web |last1=Taylor |first1=Janelle |title=Michele Rayner launches bid to replace Darryl Rouson in Senate |url=https://floridapolitics.com/archives/710143-michele-rayner-launches-bid-to-replace-darryl-rouson-in-senate/ |publisher=[[Florida Politics]] |access-date=21 December 2024 |date=2 December 2024}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Fentrice Driskell
+| colwidth = 60
+| list =
+;U.S. representatives
+*[[Jim Davis (Florida politician)|Jim Davis]], {{ushr|FL|11|FL-11}} (1997–2007)<ref name=Driskellends>{{cite web |last1=Taylor |first1=Janelle |title=Frank Peterman adds St. Pete support for Fentrice Driskell in open SD 16 Primary |url=https://floridapolitics.com/archives/809095-frank-peterman-adds-st-pete-support-for-fentrice-driskell-in-open-sd-16-primary/ |publisher=[[Florida Politics]] |access-date=August 26, 2026 |date=July 23, 2026}}</ref>
+
+;Statewide officials
+*[[Alex Sink]], former [[Chief Financial Officer of Florida]] (2007–2011)<ref name=Driskellends/>
+
+;State legislators
+*[[Wallace Aristide]], state representative<ref name=Driskellends/>
+*[[Lori Berman]], state senator<ref name=Driskellends/>
+*[[Daryl Campbell (politician)|Daryl Campbell]], state representative<ref name=Driskellends/>
+*[[Betty Castor]], former state senator (1976–1978, 1982–1986)<ref name=Driskellends/>
+*[[Dan Daley]], state representative<ref name=Driskellends/>
+*[[Michael Gottlieb (politician)|Michael Gottlieb]], state representative<ref name=Driskellends/>
+*[[James Hargrett]], former state senator (1993–2001)<ref name=Kriseman16/>
+*[[Adam Hattersley]], former state representative (2018–2020)<ref name=Driskellends/>
+*[[Arthenia Joyner]], former state senator (2006–2016)<ref name="Driskell"/>
+*[[Les Miller (Florida politician)|Les Miller]], former state senator (2000–2006)<ref name=Kriseman16/>
+*[[Frank Peterman]], former state representative (2000–2008)<ref name=Driskellends/>
+*[[Tina Polsky]], state senator<ref name=Driskellends/>
+*[[Leonard Spencer]], state representative<ref name=Driskellends/>
+*[[Kelly Skidmore]], state representative<ref name=Driskellends/>
+*[[Debra Tendrich]], state representative<ref name=Driskellends/>
+
+;Local officials
+*[[Bob Buckhorn]], former [[List of mayors of Tampa, Florida|mayor of Tampa]] (2011–2019)<ref name="Driskell"/>
+*[[Rick Kriseman]], former [[Mayors of St. Petersburg, Florida|mayor of St. Petersburg]] (2014–2022)<ref name=Kriseman16>{{cite web |last1=Mendoza |first1=Jesse |title=Rick Kriseman endorses Fentrice Driskell in SD 16 race |url=https://floridapolitics.com/archives/808510-rick-kriseman-endorses-fentrice-driskell-in-sd-16-race/ |publisher=[[Florida Politics]] |access-date=July 22, 2026 |date=July 20, 2026}}</ref>
+*[[Gwen Miller]], former [[Tampa City Council|Tampa city councilor]] (1995–2011)<ref name=Driskellends/>
+*[[Andrew H. Warren]], former [[state attorney]] for the [[Circuit court (Florida)#Circuits|Thirteenth Judicial Circuit of Florida]] (2017–2023)<ref name=Driskellends/>
+
+;Organizations
+*Florida [[AFL-CIO]]<ref name=Kriseman16/>
+*[[Sierra Club]] Florida<ref name=Kriseman16/>
+
+;Labor unions
+*[[International Brotherhood of Electrical Workers|IBEW]] Locals  824 & 915<ref name=Kriseman16/>
+*[[International Brotherhood of Teamsters|Teamsters]] Local 79<ref name=Kriseman16/>
+}}
+{{Endorsements box
+| title = Michele Rayner
+| colwidth = 60
+| list =
+;State legislators
+*[[Robin Bartleman]], state representative<ref name=raynerends>{{cite web |last1=Taylor |first1=Janelle |title=Michele Rayner rolls out more endorsements as she seeks to secure Dem stronghold in SD 16 |url=https://floridapolitics.com/archives/711432-michele-rayner-rolls-out-more-endorsements-as-she-seeks-to-secure-dem-stronghold-in-sd-16/ |publisher=[[Florida Politics]] |access-date=21 December 2024 |date=11 December 2024}}</ref>
+*[[LaVon Bracy Davis]], state senator<ref name=5SD16>{{cite web |last1=Mendoza |first1=Jesse |title=5 Senate Democrats back Michele Rayner in SD 16 race against Fentrice Driskell |url=https://floridapolitics.com/archives/806365-5-senate-democrats-back-michele-rayner-in-sd-16-race-against-fentrice-driskell/ |publisher=[[Florida Politics]] |access-date=July 8, 2026 |date=July 8, 2026}}</ref>
+*[[Daryl Campbell (politician)|Daryl Campbell]], state representative<ref name=raynerends/>
+*[[Joseph Casello|Joe Casello]], state representative<ref name=raynerends/>
+*[[Hillary Cassel]], state representative<ref name=raynerends/>
+*[[Kevin Chambliss]], state representative<ref name=raynerends/>
+*[[Lindsay Cross]], state representative<ref name=raynerends/>
+*[[Dan Daley]], state representative<ref name=raynerends/>
+*[[LaVon Bracy Davis]], state representative<ref name=raynerends/>
+*[[Jervonte Edmonds|Tae Edmonds]], state representative<ref name=raynerends/>
+*[[Anna Eskamani]], state representative<ref name=raynerends/>
+*[[Ashley Gantt]], state representative<ref name=raynerends/>
+*[[Michael Gottlieb (politician)|Mike Gottlieb]], state representative<ref name=raynerends/>
+*[[Rita Harris (politician)|Rita Harris]], state representative<ref name=raynerends/>
+*[[Dianne Hart]], state representative<ref name=raynerends/>
+*[[Christine Hunschofsky]], state representative<ref name=raynerends/>
+*[[Shevrin Jones]], state senator<ref name=5SD16/>
+*[[Rosalind Osgood]], state senator<ref name=5SD16/>
+*[[Felicia Robinson]], state representative<ref name=raynerends/>
+*[[Barbara Sharief]], state senator<ref name=5SD16/>
+*[[Carlos Guillermo Smith]], state senator<ref name=5SD16/>
+*[[Allison Tant]], state representative<ref name=raynerends/>
+*[[Marie Woodson]], state representative<ref name=raynerends/>
+
+;Local officials
+*[[Ken Welch]], [[Mayors of St. Petersburg, Florida|mayor of St. Petersburg]]<ref name=Kriseman16/>
+
+;Organizations
+*[[LGBTQ+ Victory Fund]]<ref>{{Cite web|url=https://victoryfund.org/news/lgbtq-victory-fund-endorses-18-new-candidates-in-june-for-2026-campaigns/|title=LGBTQ+ Victory Fund endorses 18 new candidates in June for 2026 campaigns|date=July 7, 2026|website=LGBTQ+ Victory Fund}}</ref>
+}}
+
+====Polling====
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- valign="bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"|Key:<br />A – all adults<br />RV – registered voters<br />LV – likely voters<br />V – unclear}}
+! Margin<br />of error
+! style="width:100px;" | Fentrice<br />Driskell
+! style="width:100px;" | Michele<br />Rayner
+! Undecided
+|-
+| style="text-align: left;" |Impact Research (D)<ref>{{Cite web |last=Taylor |first=Janelle Irwin |date=2026-07-28 |title=Poll: Fentrice Driskell opens double-digit lead over Michele Rayner in SD 16 race |url=https://floridapolitics.com/archives/809989-poll-fentrice-driskell-opens-double-digit-lead-over-michele-rayner-in-sd-16-race/ |access-date=2026-08-13 |website=[[Florida Politics]] |language=en-US}}</ref><ref>{{Cite web |title=#fentricedriskell #michelerayner #fentricedriskellmicheleraynerpolling {{!}} Fentrice Driskell |url=https://www.linkedin.com/posts/fentricedriskell_fentricedriskell-michelerayner-fentricedriskellmicheleraynerpolling-activity-7493769895357210625-X1jP |access-date=2026-08-13 |website=[[LinkedIn]] |language=en}}</ref>
+|July 22–23, 2026
+|402 (LV)
+|±&nbsp;4.9%
+|{{party shading/Democratic}}|'''33%'''
+|19%
+|{{party shading/Undecided}}|'''48%'''
+|-
+| style="text-align:left;" |Impact Research (D)<ref>{{cite web |last1=Taylor |first1=Janelle |title=Poll: Fentrice Driskell, Michele Rayner locked in tight race for SD 16, but voters are still largely on the fence |url=https://floridapolitics.com/archives/799358-poll-fentrice-driskell-michele-rayner-locked-in-tight-race-for-sd-16-but-voters-are-still-largely-on-the-fence/ |publisher=[[Florida Politics]] |access-date=August 26, 2026 |date=June 1, 2026}}</ref>
+|May 12–16, 2026
+|–
+|±&nbsp;4.9%
+|22%
+|{{party shading/Democratic}}|'''26%'''
+|{{party shading/Undecided}}|'''52%'''
+|-
+| style="text-align:left;" |Clarity Campaign Labs<ref>{{cite web |last1=Mendoza |first1=Jesse |title=Democratic poll suggests Michele Rayner leads Fentrice Driskell in SD 16 race |url=https://floridapolitics.com/archives/794018-democratic-poll-suggests-michele-rayner-leads-fentrice-driskell-in-sd-16-race/ |publisher=[[Florida Politics]] |access-date=May 1, 2026 |date=April 30, 2026}}</ref>{{Efn-ua|Poll conducted for Florida Senate Victory, the fundraising arm of the Florida Senate Democratic Caucus}}
+|April 8–13, 2026
+|417 (RV)
+|±&nbsp;4.8%
+|19%
+|{{party shading/Democratic}}|'''31%'''
+|{{party shading/Undecided}}|'''50%'''
+|}
+
+====Results====
+{{Election box begin no change
+| title = Democratic primary results<ref name=primaryresults/>
+}}{{Election box winning candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[Fentrice Driskell]]
+| votes      = 35,924
+| percentage = 59.66
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[Michele Rayner]]
+| votes      = 24,287
+| percentage = 40.34
+}}{{Election box total no change
+| votes      = 60,211
+| percentage = 100.00
+}}{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change 
+| title=General election results
+}}{{Election box candidate unopposed with party link
+| party      = Florida Democratic Party
+| candidate  = [[Fentrice Driskell]]
+}}{{Election box total no change
+| votes = —
+| percentage = —
+}}{{Election box hold with party link no change
+| winner =  Florida Democratic Party
+}}{{Election box end}}
+
+==District 18==
+{{see also|Florida's 18th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 18th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 18
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 18
+| next_year = 2030
+| image_size = x150px
+| image1 = Nick DiCeglie.jpg
+| nominee1 = [[Nick DiCeglie]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Karla Kemp
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Nick DiCeglie]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent is Republican [[Nick DiCeglie]], who was elected with 56.89% of the vote in 2022.
+
+===Republican nominee===
+*[[Nick DiCeglie]], incumbent state senator<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=83641 |publisher=[[Florida Department of State]] |access-date=March 4, 2026}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Karla Kemp, sustainability consultant (''[[2026 United States House of Representatives elections in Florida#District 13|previously ran for Congress]]'')<ref>{{cite web|title=Karla Kemp dips out of CD 13 race, shifts campaign to Nick DiCeglie's SD 18 seat|url=https://floridapolitics.com/archives/801601-karla-kemp-dips-out-of-cd-13-race-shifts-campaign-to-nick-diceglies-sd-18-seat/|last=Mendoza|first=Jesse|date=June 12, 2026|access-date=June 12, 2026|website=[[Florida Politics]]}}</ref>
+
+=====Eliminated in primary=====
+*Linda Harris<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=90430 |publisher=[[Florida Department of State]] |access-date=April 28, 2026}}</ref>
+
+====Results====
+{{Election box begin no change
+| title = Democratic primary results<ref name=primaryresults/>
+}}{{Election box winning candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Karla Kemp
+| votes      = 21,442
+| percentage = 59.85
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Linda Harris
+| votes      = 14,385
+| percentage = 40.15
+}}{{Election box total no change
+| votes      = 35,827
+| percentage = 100.00
+}}{{Election box end}}
+
+===General election===
+====Post-primary endorsements====
+{{Endorsements box
+| title = Nick DiCeglie
+| list =
+;Sheriffs
+*[[Bob Gualtieri]], [[Pinellas County, Florida|Pinellas County]] sheriff<ref>{{cite web |last1=Taylor |first1=Janelle |title=Bob Gualtieri backs ‘fierce defender’ Nick DiCeglie for re-election |url=https://floridapolitics.com/archives/816619-bob-gualtieri-backs-fierce-defender-nick-diceglie-for-re-election/ |publisher=[[Florida Politics]] |access-date=August 27, 2026 |date=August 26, 2026}}</ref>
+}}
+
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Nick DiCeglie]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Karla Kemp
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 20==
+{{see also|Florida's 20th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 20th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 20
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 20
+| next_year = 2030
+| image_size = x150px
+| image1 = State Representative Jim Boyd.jpg
+| candidate1 = [[Jim Boyd (politician)|Jim Boyd]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Gerald Baldi
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = state senator
+| before_election = [[Jim Boyd (politician)|Jim Boyd]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent is Republican [[Jim Boyd (politician)|Jim Boyd]], who was re-elected unopposed in 2022.
+
+===Republican nominee===
+*[[Jim Boyd (politician)|Jim Boyd]], incumbent state senator<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=83587 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Gerald Baldi<ref name="CanList" />
+
+=====Eliminated in primary=====
+*John Houman, retired engineer and perennial candidate<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89841 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+====Results====
+{{Election box begin no change
+| title = Democratic primary results<ref name=primaryresults/>
+}}{{Election box winning candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Gerald Baldi
+| votes      = 20,187
+| percentage = 66.83
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = John Houman
+| votes      = 10,018
+| percentage = 33.17
+}}{{Election box total no change
+| votes      = 30,205
+| percentage = 100.00
+}}{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Jim Boyd (politician)|Jim Boyd]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Gerald Baldi
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 22==
+{{see also|Florida's 22nd Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 22nd Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 22
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 22
+| next_year = 2030
+| image_size = x150px
+| image1 = File:State Representative James Buchanan.jpg
+| candidate1 = [[James Buchanan (Florida politician)|James Buchanan]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Lew Wasserman
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Joe Gruters]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent is Republican [[Joe Gruters]], who was re-elected unopposed in 2022. Gruters is term-limited.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[James Buchanan (Florida politician)|James Buchanan]], state representative<ref>{{cite web |last1=Ogles |first1=Jacob |title=James Buchanan first to file to succeed Joe Gruters in SD 22 |url=https://floridapolitics.com/archives/714277-james-buchanan-first-to-file-to-succeed-joe-gruters-in-sd-22/ |publisher=[[Florida Politics]] |access-date=15 January 2025 |date=7 January 2025}}</ref>
+
+=====Eliminated in primary=====
+*Victor Rohe, [[Sarasota Memorial Hospital]] board member<ref>{{cite web |last1=Mendoza |first1=Jesse |title=Victor Rohe to challenge James Buchanan in SD 22 Republican Primary |url=https://floridapolitics.com/archives/779577-victor-rohe-to-challenge-james-buchanan-in-sd-22-republican-primary/ |publisher=[[Florida Politics]] |access-date=12 February 2026 |date=11 February 2026}}</ref>
+
+=====Withdrew=====
+*Andrew Clough<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89478 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+=====Declined=====
+*[[Fiona McFarland]], state representative (''[[2026 Florida House of Representatives election#District 73|running for re-election]], endorsed Buchanan'')<ref name=McFarland>{{cite web |last1=Ogles |first1=Jacob |title=Fiona McFarland to seek re-election in House, endorses James Buchanan for SD 22 seat |url=https://floridapolitics.com/archives/753256-fiona-mcfarland-to-seek-re-election-in-house-endorses-james-buchanan-for-sd-22-seat/ |publisher=[[Florida Politics]] |access-date=28 August 2025 |date=26 August 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = James Buchanan
+| list =
+;State legislators
+*[[Ben Albritton]], President of the Florida Senate<ref name=buchananends>{{cite web |last1=Ogles |first1=Jacob |title=Senate GOP leaders back James Buchanan's bid for SD 22 seat |url=https://floridapolitics.com/archives/756340-senate-gop-leaders-back-james-buchanans-bid-for-sd-22-seat/ |publisher=[[Florida Politics]] |access-date=16 September 2025 |date=16 September 2025}}</ref>
+*[[Jim Boyd (politician)|Jim Boyd]], Majority Leader of the Florida Senate<ref name=buchananends/>
+*[[Fiona McFarland]], state representative<ref name=McFarland/>
+*[[Jay Trumbull]], state senator from the [[Florida's 2nd Senate district|2nd district]]<ref name=buchananends/>
+;Organizations
+*[[Florida Chamber of Commerce]]<ref>{{cite web |last1=Mendoza |first1=Jesse |title=Florida Chamber of Commerce endorses James Buchanan for SD 22, praising pro-business record |url=https://floridapolitics.com/archives/779495-florida-chamber-of-commerce-endorses-james-buchanan-for-sd-22-praising-pro-business-record/ |publisher=[[Florida Politics]] |access-date=12 February 2026 |date=12 February 2026}}</ref>
+}}
+
+====Results====
+{{Election box begin no change
+| title = Republican primary results<ref name=primaryresults/>
+}}{{Election box winning candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[James Buchanan (Florida politician)|James Buchanan]]
+| votes      = 51,298
+| percentage = 77.84
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = Victor Rohe
+| votes      = 14,605
+| percentage = 22.16
+}}{{Election box total no change
+| votes      = 65,903
+| percentage = 100.00
+}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Lew Wasserman<ref name=Hyde22/>
+
+====Failed to qualify====
+*Arianna O'Donnell<ref name=Hyde22/>
+
+===Independents===
+*Martin Hyde, Republican candidate for {{ushr|FL|16}} in [[2022 United States House of Representatives elections in Florida#District 16|2022]]<ref name=Hyde22>{{cite web |last1=Ogles |first1=Jacob |title='I can't stand by': Martin Hyde jumps into open SD 22 race |url=https://floridapolitics.com/archives/800642-i-cant-stand-by-martin-hyde-jumps-into-open-sd-22-race/ |publisher=[[Florida Politics]] |access-date=June 8, 2026 |date=June 8, 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[James Buchanan (Florida politician)|James Buchanan]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Lew Wasserman
+| votes      = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party      = Independent politician
+| candidate  = Martin Hyde
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 24==
+{{see also|Florida's 24th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 24th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 24
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 24
+| next_year = 2030
+| image_size = x150px
+| image1 = Mack Bernard.jpeg
+| candidate1 = [[Mack Bernard]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Jackie Green
+| party2 = Republican Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Mack Bernard]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent is Democrat [[Mack Bernard]], who was elected unopposed in a special election in 2024.
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Mack Bernard]], incumbent state senator<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=88562 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+=====Declined=====
+*[[David Silvers]], former state representative (2016–2024)<ref>{{cite web |last1=Scheckner |first1=Jesse |title=Bobby Powell, Mack Bernard targeting 2024 seat swap as David Silvers postpones Senate bid |url=https://floridapolitics.com/archives/616534-bobby-powell-mack-bernard-targeting-seat-swap-in-2024/ |publisher=[[Florida Politics]] |access-date=21 December 2024 |date=6 June 2023}}</ref> (''running in the 26th district'')<ref name=silvers26/>
+
+===Republican nominee===
+*Jackie Green<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89340 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[Mack Bernard]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = Jackie Green
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 26==
+{{see also|Florida's 26th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 26th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 26
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 26
+| next_year = 2030
+| image_size = x150px
+| image1 = Florida State Rep David Silvers.jpg
+| candidate1 = [[David Silvers]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Official legislative portrait of State Representative Rick Roth.jpg
+| candidate2 = [[Rick Roth]]
+| party2 = Republican Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Lori Berman]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+
+The incumbent is Democrat [[Lori Berman]], who was re-elected with 54.8% of the vote in 2022. Berman is term-limited.
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[David Silvers]], former state representative (2016–2024)<ref name=silvers26>{{cite web |last1=Scheckner |first1=Jesse |title=David Silvers launches 2026 campaign to succeed Lori Berman in SD 26 |url=https://floridapolitics.com/archives/617998-david-silvers-launches-2026-campaign-to-succeed-lori-berman-in-sd-26/ |publisher=[[Florida Politics]] |access-date=21 December 2024 |date=13 June 2023}}</ref>
+
+=====Withdrawn=====
+*Yvette Drucker, deputy mayor of [[Boca Raton, Florida|Boca Raton]] (''running for [[Palm Beach County, Florida|Palm Beach County]] clerk'')<ref>{{cite web |last1=Scheckner |first1=Jesse |title=Yvette Drucker switches races, now running for Palm Beach County Clerk |url=https://floridapolitics.com/archives/752587-yvette-drucker-switches-races-now-running-for-palm-beach-county-clerk/ |publisher=Florida Politics |access-date=22 September 2025 |date=21 August 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Yvette Drucker (''withdrawn'')
+| width = 50em
+| list =
+;State legislators
+*[[Lori Berman]], incumbent state senator for this district<ref name=lbtp>{{cite web |last1=Scheckner |first1=Jesse |title=Lori Berman, Tina Polsky endorse 'strong advocate' Yvette Drucker for Senate |url=https://floridapolitics.com/archives/674790-lori-berman-tina-polsky-endorse-strong-advocate-yvette-drucker-for-senate/ |publisher=[[Florida Politics]] |access-date=21 December 2024 |date=16 May 2024}}</ref>
+*[[Tina Polsky]], state senator<ref name=lbtp/>
+}}
+{{Endorsements box
+| title = David Silvers
+| colwidth = 60
+| list =
+;State legislators
+*[[Daryl Campbell (politician)|Daryl Campbell]], state representative<ref name=silversends>{{cite web |last1=Scheckner |first1=Jesse |title=20 current, former lawmakers endorse David Silvers for Senate |url=https://floridapolitics.com/archives/675125-20-current-former-lawmakers-endorse-david-silvers-for-senate/ |publisher=[[Florida Politics]] |access-date=21 December 2024 |date=20 May 2024}}</ref>
+*[[Joseph Casello|Joe Casello]], state representative<ref name=silversends/>
+*[[Hillary Cassel]], state representative<ref name=silversends/>
+*[[Kevin Chambliss]], state representative<ref name=silversends/>
+*[[Dan Daley]], state representative<ref name=silversends/>
+*[[Tracie Davis]], state senator<ref name=silversends/>
+*[[Ben Diamond]], former state representative (2016–2022)<ref name=silversends/>
+*[[Bobby DuBose]], former state representative (2014–2022)<ref name=silversends/>
+*[[Nick Duran]], former state representative (2016–2022)<ref name=silversends/>
+*[[Katie Edwards-Walpole]], former state representative (2012–2018)<ref name=silversends/>
+*[[Javier Fernandez (American politician)|Javier Fernandez]], former state representative (2018–2020)<ref name=silversends/>
+*[[Joe Geller]], former state representative (2014–2022)<ref name=silversends/>
+*[[Michael Gottlieb (politician)|Mike Gottlieb]], state representative<ref name=silversends/>
+*[[Evan Jenne]], former state representative (2014–2022)<ref name=silversends/>
+*[[Shevrin Jones]], state senator<ref name=silversends/>
+*[[Darryl Rouson]], state senator<ref name=silversends/>
+*[[Kelly Skidmore]], state representative<ref name=silversends/>
+*[[Susan Valdes]], state representative<ref name=silversends/>
+*[[Katherine Waldron]], state representative<ref name=silversends/>
+*[[Matt Willhite]], former state representative (2016–2024)<ref name=silversends/>
+}}
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Rick Roth]], state representative<ref>{{cite web |title=State Rep. Rick Roth will run for Palm Beach County's Senate District 26 |url=https://www.sun-sentinel.com/2024/01/18/state-rep-rick-roth-will-run-for-palm-beach-countys-senate-district-26/ |publisher=[[Sun Sentinel]] |access-date=21 December 2024 |archive-url=https://archive.today/20240122211904/https://www.sun-sentinel.com/2024/01/18/state-rep-rick-roth-will-run-for-palm-beach-countys-senate-district-26/ |archive-date=22 January 2024 |date=18 January 2024 |url-status=live |url-access=subscription}}</ref>
+
+=====Failed to qualify=====
+*Stephen Iacullo, attorney and businessman<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89526 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[David Silvers]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Rick Roth]]
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 28==
+{{see also|Florida's 28th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 28th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 28
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 28
+| next_year = 2030
+| image_size = x150px
+| image1 = Lauren Melo.jpg
+| candidate1 = [[Lauren Melo]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = David Silverberg
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Kathleen Passidomo]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent is Republican [[Kathleen Passidomo]], who was re-elected unopposed in 2022. Passidomo is term-limited.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Lauren Melo]], state representative<ref>{{cite web |last1=Ogles |first1=Jacob |title=Lauren Melo files to succeed Kathleen Passidomo in SD 28 |url=https://floridapolitics.com/archives/721908-lauren-melo-files-to-succeed-kathleen-passidomo-in-sd-28/ |publisher=[[Florida Politics]] |access-date=19 February 2025 |date=19 February 2025}}</ref>
+
+=====Withdrawn=====
+*[[Bob Rommel]], former state representative (2016–2024)<ref>{{cite web|url=https://floridapolitics.com/archives/723985-bob-rommel-to-work-with-erika-donalds-at-america-first-policy-institutes-florida-chapter/|title=Bob Rommel to work with Erika Donalds at America First Policy Institute's Florida chapter|last=Ogles|first=Jacob|date=March 3, 2025|access-date=March 3, 2025|website=[[Florida Politics]]}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Lauren Melo
+| width = 50em
+| list =
+;State legislators
+*[[Ben Albritton]], President of the Florida Senate<ref name=meloends>{{cite web |last1=Ogles |first1=Jacob |title=Senate Republican leaders back Lauren Melo's bid in SD 28 |url=https://floridapolitics.com/archives/725551-senate-republican-leaders-back-lauren-melos-bid-in-sd-28/ |publisher=[[Florida Politics]] |access-date=11 March 2025 |date=11 March 2025}}</ref>
+*[[Jim Boyd (politician)|Jim Boyd]], state senator<ref name=meloends/>
+*[[Kathleen Passidomo]], incumbent senator for this district<ref>{{cite web |last1=Ogles |first1=Jacob |title=Kathleen Passidomo endorses Lauren Melo as preferred successor in SD 28 |url=https://floridapolitics.com/archives/722027-kathleen-passidomo-endorses-lauren-melo-as-preferred-successor-in-sd-28/ |publisher=[[Florida Politics]] |access-date=21 February 2025 |date=19 February 2025}}</ref>
+*[[Jay Trumbull]], state senator<ref name=meloends/>
+;Organizations
+*[[Florida Chamber of Commerce]]<ref>{{cite web |last1=Ogles |first1=Jacob |title=Florida Chamber backs Lauren Melo for SD 28 |url=https://floridapolitics.com/archives/755159-florida-chamber-backs-up-lauren-melos-bid-for-sd-28/ |publisher=[[Florida Politics]] |access-date=9 September 2025 |date=9 September 2025}}</ref>
+}}
+
+===Democratic nominee===
+*David Silverberg, journalist<ref>{{cite web |last1=Ogles |first1=Jacob |title=David Silverberg steps away from notepad to run for Kathleen Passidomo's Senate seat |url=https://floridapolitics.com/archives/788210-david-silverberg-steps-away-from-notepad-to-run-for-kathleen-passidomos-senate-seat/ |publisher=[[Florida Politics]] |access-date=April 1, 2026 |date=March 31, 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Lauren Melo]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = David Silverberg
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 30==
+{{see also|Florida's 30th Senate district}}
+{{Infobox election
+| election_name = 2024 Florida's 30th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 30
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 30
+| next_year = 2030
+| image_size = x150px
+| image1 = State Senator Lauren Book.jpg
+| nominee1 = [[Lauren Book]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Hector Rivera
+| party2 = Republican Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Tina Polsky]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent is Democrat [[Tina Polsky]], who was re-elected with 55.4% of the vote in 2022. She is retiring.
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Lauren Book]], former minority leader of the [[Florida Senate]] (2021–2024) from the [[Florida's 35th Senate district|35th district]] (2016–2024)<ref name="Book">{{cite web|url=https://floridapolitics.com/archives/798515-continuing-the-fight-lauren-book-launches-campaign-for-sd-30-expediting-hopeful-return/|title='Continuing the fight': Lauren Book launches campaign for SD 30, expediting hopeful return|last=Scheckner|first=Jesse|date=May 27, 2026|access-date=May 28, 2026|website=[[Florida Politics]]}}</ref>
+
+=====Declined=====
+*[[Dan Daley]], [[Florida House of Representatives|state representative]] from the [[Florida's 96th House of Representatives district|96th district]] (2019–present) (''[[2026 Florida House of Representatives election#District 96|running for re-election]]'')<ref>{{cite web |last1=Scheckner |first1=Jesse |title=Dan Daley passes on SD 30 bid to again run for HD 96, citing 'outside' influences on Senate race |url=https://floridapolitics.com/archives/799412-dan-daley-passes-on-sd-30-bid-to-again-run-for-hd-96-citing-outside-influences-on-senate-race/ |publisher=[[Florida Politics]] |access-date=June 2, 2026 |date=June 1, 2026}}</ref>
+*[[Tina Polsky]], incumbent state senator<ref name="Polsky"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Lauren Book
+| width = 50em
+| list =
+;U.S. representatives
+*[[Jared Moskowitz]], {{ushr|FL|23}} (2023–present)<ref>{{cite web |last1=Scheckner |first1=Jesse |title='She delivers results': Jared Moskowitz endorses Lauren Book for SD 30 |url=https://floridapolitics.com/archives/799009-she-delivers-results-jared-moskowitz-endorses-lauren-book-for-sd-30/ |publisher=[[Florida Politics]] |access-date=May 29, 2026 |date=May 29, 2026}}</ref>
+;State legislators
+*[[Lori Berman]], state senator<ref name="Book"/>
+*[[Mack Bernard]], state senator<ref name="Book"/>
+*[[Tina Polsky]], incumbent state senator for this district<ref name="Book"/>
+*[[Kevin Rader (politician)|Kevin Rader]], former state senator (2016–2020)<ref>{{cite web |last1=Scheckner |first1=Jesse |title=More South Florida leaders rally behind Lauren Book in SD 30 bid as Dem field clears |url=https://floridapolitics.com/archives/799658-more-south-florida-leaders-rally-behind-lauren-book-in-sd-30-bid-as-dem-field-clears/ |publisher=[[Florida Politics]] |access-date=June 2, 2026 |date=June 2, 2026}}</ref>
+;Organizations
+*[[Dolphin Democrats]]<ref>{{Cite web |date=July 9, 2026 |title=Announcement: Second Round of Endorsements for the 2026 Election |url=https://www.dolphindems.org/endorsements/announcement-second-round-of-endorsements-for-the-2026-election/ |work=[[Dolphin Democrats]] |access-date=September 12, 2026}}</ref>
+}}
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Hector Rivera<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=92596 |publisher=[[Florida Department of State]] |access-date=August 27, 2026}}</ref>
+
+=====Eliminated in primary=====
+*Jerusa Zitta<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89731 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+====Results====
+{{Election box begin no change
+| title = Republican primary results<ref name=primaryresults/>
+}}{{Election box winning candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = Hector Rivera
+| votes      = 10,601
+| percentage = 61.33
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = Jerusa Zitta
+| votes      = 6,683
+| percentage = 38.67
+}}{{Election box total no change
+| votes      = 17,284
+| percentage = 100.00
+}}{{Election box end}}
+
+===General election===
+====Post-primary endorsements====
+{{Endorsements box
+| title = Lauren Book
+|list =
+;Organizations
+*[[Giffords]]<ref>{{cite web |last1=Scheckner |first1=Jesse |title=‘She refuses to be intimidated’: Giffords endorses ‘advocate’ Lauren Book for SD 30 |url=https://floridapolitics.com/archives/821576-she-refuses-to-be-intimidated-giffords-endorses-advocate-lauren-book-for-sd-30/ |publisher=[[Florida Politics]] |access-date=September 24, 2026 |date=September 24, 2026}}</ref>
+}}
+
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[Lauren Book]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = Hector Rivera
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 32==
+{{see also|Florida's 32nd Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 32nd State Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 32
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 32
+| next_year = 2030
+| image_size = x150px
+| image1 = Rosalind Osgood Portrait.jpg
+| candidate1 = [[Rosalind Osgood]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Crescente Furnaguera
+| party2 = Independent politician
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Rosalind Osgood]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent is Democrat [[Rosalind Osgood]], who was re-elected unopposed in 2022.
+
+===Democratic nominee===
+*[[Rosalind Osgood]], incumbent state senator<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=83937 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+===Independents===
+====Declared====
+*Crescente Furnaguera<ref name="CanList" />
+
+====Failed to qualify====
+*Ruth Carter-Lynch, businesswoman<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=83695 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[Rosalind Osgood]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Independent politician
+| candidate  = Crescente Furnaguera
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 34==
+{{see also|Florida's 34th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 34th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 34
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 34
+| next_year = 2030
+| image_size = x150px
+| image1 = File:Ashley Gantt.jpg
+| candidate1 = [[Ashley Gantt]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Elizabeth Jeanty
+| party2 = Republican Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Shevrin Jones]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent is Democratic [[Shevrin Jones]], who was re-elected unopposed in 2022. He is retiring to [[2026 United States House of Representatives elections in Florida#District 24|run for Congress]].<ref name=Shevrinrunning/>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Ashley Gantt]], state representative from the [[Florida's 109th House of Representatives district|109th district]] (2022–present)<ref>{{cite web |last1=Ogles |first1=Jacob |title=Ashley Gantt launches campaign to succeed Shevrin Jones in SD 34 |url=https://floridapolitics.com/archives/799012-ashley-gantt-launches-campaign-to-succeed-shevrin-jones-in-sd-34/ |publisher=[[Florida Politics]] |access-date=May 29, 2026 |date=May 29, 2026}}</ref>
+
+=====Eliminated in primary=====
+*Shannan Ighodaro<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=91835 |publisher=[[Florida Department of State]] |access-date=August 27, 2026}}</ref>
+*Christine Alexandria Sanon-Jules Olivo<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=92132 |publisher=[[Florida Department of State]] |access-date=August 27, 2026}}</ref>
+
+=====Withdrew=====
+*Pitchie Escarment<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=88723 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+=====Declined=====
+*[[Shevrin Jones]], incumbent state senator<ref name=Shevrin>{{cite web |last1=Scheckner |first1=Jesse |title=Shevrin Jones announces he won't run for re-election. Is a congressional bid imminent? |url=https://floridapolitics.com/archives/798637-shevrin-jones-announces-he-wont-run-for-re-election-is-a-congressional-bid-imminent/ |publisher=[[Florida Politics]] |access-date=May 27, 2026 |date=May 27, 2026}}</ref> (''[[2026 United States House of Representatives elections in Florida#District 24|running for Congress]]'', endorsed Gantt)<ref name=Shevrinrunning>{{cite web |last1=Scheckner |first1=Jesse |title='The future is OURS to build': Shevrin Jones to launch CD 24 campaign in Pembroke Pines |url=https://floridapolitics.com/archives/800169-the-future-is-ours-to-build-shevrin-jones-to-launch-cd-24-campaign-in-pembroke-pines/ |publisher=[[Florida Politics]] |access-date=June 4, 2026 |date=June 4, 2026}}</ref><ref name=Ganttends2/>
+
+====Endorsements====
+{{Endorsements box
+| title = Ashley Gantt
+| colwidth = 60
+| list =
+;State legislators
+*[[Kristen Arrington]], state senator<ref name=Ganttends2>{{cite web |last1=Scheckner |first1=Jesse |title=‘Ready for this moment’: Entire Senate Democratic Caucus unites behind Ashley Gantt for SD 34 |url=https://floridapolitics.com/archives/801383-ready-for-this-moment-entire-senate-democratic-caucus-unites-behind-ashley-gantt-for-sd-34/ |publisher=[[Florida Politics]] |access-date=July 22, 2026 |date=June 11, 2026}}</ref>
+*[[Lori Berman]], state senator<ref name=Ganttends>{{cite web |last1=Scheckner |first1=Jesse |title='She finds the fights that matter': Senate Democratic leaders line up behind Ashley Gantt's SD 34 bid |url=https://floridapolitics.com/archives/799781-she-finds-the-fights-that-matter-senate-democratic-leaders-line-up-behind-ashley-gantts-sd-34-bid/ |publisher=[[Florida Politics]] |access-date=June 2, 2026 |date=June 2, 2026}}</ref>
+*[[Mack Bernard]], state senator<ref name=Ganttends/>
+*[[LaVon Bracy Davis]], state senator<ref name=Ganttends/>
+*[[Tracie Davis]], state senator<ref name=Ganttends2/>
+*[[Shevrin Jones]], incumbent state senator for this district<ref name=Ganttends2/>
+*[[Carlos Guillermo Smith]], state senator<ref name=Ganttends/>
+*[[Brian Nathan]], state senator<ref name=Ganttends2/>
+*[[Rosalind Osgood]], state senator<ref name=Ganttends/>
+*[[Tina Polsky]], state senator<ref name=Ganttends/>
+*[[Darryl Rouson]], state senator<ref name=Ganttends2/>
+*[[Barbara Sharief]], state senator<ref name=Ganttends/>
+
+;Local officials
+*[[Eileen Higgins]], [[List of mayors of Miami|mayor of Miami]]<ref>{{cite web |last1=Scheckner |first1=Jesse |title=‘The kind of leader we need’: Eileen Higgins backs ‘effective voice’ Ashley Gantt for SD 34 |url=https://floridapolitics.com/archives/810460-the-kind-of-leader-we-need-eileen-higgins-backs-effective-voice-ashley-gantt-for-sd-34/ |publisher=[[Florida Politics]] |access-date=July 31, 2026 |date=June 30, 2026}}</ref>
+*[[Daniella Levine Cava]], mayor of [[Miami-Dade County, Florida|Miami-Dade County]] (''previously endorsed Jones'')<ref>{{cite web |last1=Scheckner |first1=Jesse |title='Dedicated, effective, and passionate': Daniella Levine Cava endorses Ashley Gantt for SD 34 |url=https://floridapolitics.com/archives/800703-dedicated-effective-and-passionate-daniella-levine-cava-endorses-ashley-gantt-for-sd-34/ |publisher=[[Florida Politics]] |access-date=June 8, 2026 |date=June 8, 2026}}</ref>
+
+;Newspapers
+*''[[Miami Herald]]''<ref>{{cite web |title=Herald endorsement: Democratic primary for Senate District 34 {{!}} Opinion |url=https://www.miamiherald.com/opinion/election-recommendations/article316443644.html |publisher=[[Miami Herald]] |access-date=August 27, 2026 |archive-url=https://web.archive.org/web/20260818043827/https://www.miamiherald.com/opinion/election-recommendations/article316443644.html |archive-date=August 18, 2026 |url-status=live |url-access=subscription}}</ref>
+
+;Labor unions
+*[[American Federation of State, County and Municipal Employees|AFSCME]] Florida Council 79<ref name=Ganttunions>{{cite web |last1=Scheckner |first1=Jesse |title=More labor unions back ‘champion for working people’ Ashley Gantt for SD 34 |url=https://floridapolitics.com/archives/811946-more-labor-unions-back-champion-for-working-people-ashley-gantt-for-sd-34/ |publisher=[[Florida Politics]] |access-date=August 6, 2026 |date=August 6, 2026}}</ref>
+*[[Associated Builders and Contractors]] Florida East Coast chapter<ref>{{cite web |last1=Scheckner |first1=Jesse |title=Ashley Gantt adds 6 local leaders, 2 major trade groups to SD 34 endorsement roster |url=https://floridapolitics.com/archives/808717-ashley-gantt-adds-6-local-leaders-2-major-trade-groups-to-sd-34-endorsement-roster/ |publisher=[[Florida Politics]] |access-date=July 22, 2026 |date=July 21, 2026}}</ref>
+*Florida & South Florida [[AFL-CIO]]s<ref name=Ganttunions/>
+*[[Service Employees International Union|SEIU]] Local 1991<ref name=Ganttunions/>
+}}
+{{Endorsements box
+| title = Shevrin Jones (''declined'')
+| list =
+;Local officials
+*<s>[[Daniella Levine Cava]], mayor of [[Miami-Dade County, Florida|Miami-Dade County]]</s><ref>{{cite web |last1=Scheckner |first1=Jesse |title=Daniella Levine Cava endorses 5 Miami-Dade Democrats for Legislature |url=https://floridapolitics.com/archives/795518-daniella-levine-cava-endorses-5-miami-dade-democrats-for-legislature/ |publisher=[[Florida Politics]] |access-date=June 11, 2026 |date=May 11, 2026}}</ref> (''switched endorsement to Gantt after Jones declined'')
+}}
+
+====Results====
+{{Election box begin no change
+| title = Democratic primary results<ref name=primaryresults/>
+}}{{Election box winning candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[Ashley Gantt]]
+| votes      = 26,401
+| percentage = 62.56
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Shannan Ighodaro
+| votes      = 8,796
+| percentage = 20.84
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Christine Alexandria Sanon-Jules Olivo
+| votes      = 7,007
+| percentage = 16.60
+}}{{Election box total no change
+| votes      = 42,204
+| percentage = 100.00
+}}{{Election box end}}
+
+===Republican nominee===
+*Elizabeth Jeanty<ref name="CanList" />
+
+===Independents===
+====Candidates====
+=====Did not qualify=====
+*Francisco Amador<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=91875 |publisher=[[Florida Department of State]] |access-date=August 27, 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = [[Ashley Gantt]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = Elizabeth Jeanty
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 36==
+{{see also|Florida's 36th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 36th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 36
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 36
+| next_year = 2030
+| image_size = x150px
+| image1 = Ileana Garcia.jpg
+| candidate1 = [[Ileana Garcia]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = George Lavin
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Ileana Garcia]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent is Republican [[Ileana Garcia]], who was re-elected with 59.19% of the vote in 2022.
+
+===Republican nominee===
+*[[Ileana Garcia]], incumbent state senator<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=83608 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+===Democratic nominee===
+*George Lávin, legal consultant<ref>{{cite web |last1=Scheckner |first1=Jesse |title=Ileana Garcia no longer unopposed after West Miami Democrat George Lávin files to run in SD 36 |url=https://floridapolitics.com/archives/801451-ileana-garcia-no-longer-unopposed-after-west-miami-democrat-george-lavin-files-to-run-in-sd-36/ |publisher=[[Florida Politics]] |access-date=June 11, 2026 |date=June 11, 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Ileana Garcia]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = George Lavin
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 38==
+{{see also|Florida's 38th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 38th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 38
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 38
+| next_year = 2030
+| image_size = x150px
+| image1 = Alexis Calatayud.jpg
+| candidate1 = [[Alexis Calatayud]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Richard Lamondin
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Alexis Calatayud]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent is Republican [[Alexis Calatayud]], who flipped the district and was elected with 54.39% of the vote in 2022.
+
+===Republican nominee===
+*[[Alexis Calatayud]], incumbent state senator<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=83774 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Richard Lamondin, environmental services company CEO (''previously [[2026 United States House of Representatives elections in Florida#District 27|ran for Congress]]'')<ref name=Lpivot>{{cite web |last1=Scheckner |first1=Jesse |title=Richard Lamondin pivots from congressional run to SD 38 challenge, drawing early party support |url=https://floridapolitics.com/archives/789151-richard-lamondin-pivots-from-congressional-run-to-sd-38-challenge-drawing-early-party-support/ |publisher=[[Florida Politics]] |access-date=April 7, 2026 |date=April 7, 2026}}</ref>
+
+=====Withdrew=====
+*Heniy Dixon<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89789 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Richard Lamondin
+| colwidth = 60
+| list = 
+;Party officials
+*[[Nikki Fried]], chair of the [[Florida Democratic Party]] (2023–present)<ref name=Lpivot/>
+;State legislators
+*[[Kristen Arrington]], [[Florida's 25th Senate district|SD-25]] (2024–present)<ref name=kalbd>{{cite web |last1=Scheckner |first1=Jesse |title='Richard is in this for the right reason': 2 more Senators back Richard Lamondin for SD 38 |url=https://floridapolitics.com/archives/791085-richard-is-in-this-for-the-right-reason-2-more-senators-back-richard-lamondin-for-sd-38/ |publisher=[[Florida Politics]] |access-date=April 16, 2026 |date=April 16, 2026}}</ref>
+*[[Lori Berman]], [[Florida's 31st Senate district|SD-31]] (2018–present)<ref>{{cite web |last1=Scheckner |first1=Jesse |title='A new generation of leadership': Lori Berman endorses Richard Lamondin for SD 38 |url=https://floridapolitics.com/archives/790548-a-new-generation-of-leadership-lori-berman-endorses-richard-lamondin-for-sd-38/ |publisher=[[Florida Politics]] |access-date=May 19, 2026 |date=April 14, 2026}}</ref>
+*[[Mack Bernard]], [[Florida's 24th Senate district|SD-24]] (2024–present)<ref name=problemsolver>{{cite web |last1=Scheckner |first1=Jesse |title='Problem solver' Richard Lamondin bolsters South Florida party support after SD 38 switch |url=https://floridapolitics.com/archives/790056-problem-solver-richard-lamondin-bolsters-south-florida-party-support-after-sd-38-switch/ |publisher=[[Florida Politics]] |access-date=April 13, 2026 |date=April 12, 2026}}</ref>
+*[[LaVon Bracy Davis]], [[Florida's 15th Senate district|SD-15]] (2025–present)<ref name=kalbd/>
+*[[Tracie Davis]], [[Florida's 5th Senate district|SD-05]] (2022–present)<ref name=Lpivot/>
+*[[Ashley Gantt]], [[Florida's 109th House of Representatives district|HD-109]] (2022–present)<ref name=easyLamondin>{{cite web |last1=Scheckner |first1=Jesse |title='Easy call': 6 more current, former elected officials line up behind Richard Lamondin for SD 38 |url=https://floridapolitics.com/archives/797150-easy-call-6-more-current-former-elected-officials-line-up-behind-richard-lamondin-for-sd-38/ |publisher=[[Florida Politics]] |access-date=May 19, 2026 |date=May 19, 2026}}</ref>
+*[[Shevrin Jones]], [[Florida's 34th Senate district|SD-34]] (2020–present)<ref name=Lpivot/>
+*[[Juan-Carlos Planas]], [[Florida's 114th House of Representatives district|HD-114]] (2002–2010)<ref name=easyLamondin/> (''Democrat, elected as a Republican'')
+*[[Tina Polsky]], [[Florida's 30th Senate district|SD-30]] (2022–present)<ref name=problemsolver/>
+;Local officials
+*[[Kevin Burns (mayor)|Kevin Burns]], former mayor of [[North Miami, Florida|North Miami]] (2005–2009)<ref name=easyLamondin/>
+*[[Manny Diaz (Florida politician)|Manny Diaz]], former [[List of mayors of Miami|mayor of Miami]] (2001–2009)<ref name=problemsolver/>
+*[[Cindy Lerner]], former mayor of [[Pinecrest, Florida|Pinecrest]] (2008–2016)<ref name=problemsolver/>
+*[[David Richardson (Florida politician)|David Richardson]], [[Miami Beach, Florida|Miami Beach]] city commissioner (2019–present)<ref name=problemsolver/>
+*[[Ken Russell (politician)|Ken Russell]], former [[Miami, Florida|Miami]] city commissioner (2015–2022)<ref name=problemsolver/>
+;Individuals
+*[[Marvin Dunn]], historian and activist<ref name=problemsolver/>
+*Robin Peguero, former investigative counsel for the [[January 6 Committee]] and candidate for {{ushr|FL|27}} in [[2026 United States House of Representatives elections in Florida|2026]]<ref>{{cite web |last1=Scheckner |first1=Jesse |title=Robin Peguero endorses 'real deal' Richard Lamondin for SD 38 |url=https://floridapolitics.com/archives/797944-robin-peguero-endorses-real-deal-richard-lamondin-for-sd-38/ |publisher=[[Florida Politics]] |access-date=May 23, 2026 |date=May 22, 2026}}</ref>
+*[[Eliott Rodriguez]], television journalist and candidate for {{ushr|FL|27}} in [[2026 United States House of Representatives elections in Florida|2026]]<ref>{{cite web |last1=Scheckner |first1=Jesse |title='Real leadership': Eliott Rodriguez backs former congressional rival Richard Lamondin for SD 38 |url=https://floridapolitics.com/archives/797735-real-leadership-eliott-rodriguez-backs-former-congressional-rival-richard-lamondin-for-sd-38/ |publisher=[[Florida Politics]] |access-date=May 22, 2026 |date=May 21, 2026}}</ref>
+}}
+
+===Independent===
+*Jeffrey Solomon<ref name="CanList" />
+
+===General election===
+====Post-primary endorsements====
+{{Endorsements box
+| title = Richard Lamondin
+| list =
+;Local officials
+*[[Daniella Levine Cava]], mayor of [[Miami-Dade County, Florida|Miami-Dade County]]<ref>{{cite web |last1=Scheckner |first1=Jesse |title=‘He cares deeply’: Daniella Levine Cava endorses Richard Lamondin for SD 38 |url=https://floridapolitics.com/archives/821361-he-cares-deeply-daniella-levine-cava-endorses-richard-lamondin-for-sd-38/ |publisher=[[Florida Politics]] |access-date=September 23, 2026 |date=September 23, 2026}}</ref>
+;Organizations
+*[[Giffords]]<ref>{{cite web |last1=Scheckner |first1=Jesse |title=‘He refuses to be intimidated by the gun lobby’: Giffords backs Richard Lamondin for SD 38 |url=https://floridapolitics.com/archives/820543-he-refuses-to-be-intimidated-by-the-gun-lobby-giffords-backs-richard-lamondin-for-sd-38/ |publisher=[[Florida Politics]] |access-date=September 17, 2026 |date=September 17, 2026}}</ref>
+}}
+
+====Polling====
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- valign="bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;" | Alexis<br />Calatayud (R)
+! style="width:100px;" | Richard<br />Lamondin
+! Other
+! Undecided
+|-
+| style="text-align: left;" |Impact Research (D)<ref name=ImpactSD38>{{cite web |last1=Scheckner |first1=Jesse |title=Poll: Richard Lamondin tied with incumbent Alexis Calatayud in SD 38 as Election Day nears |url=https://floridapolitics.com/archives/824673-poll-richard-lamondin-tied-with-incumbent-alexis-calatayud-in-sd-38-as-election-day-nears/ |publisher=[[Florida Politics]] |access-date=October 14, 2026 |date=October 13, 2026}}</ref>
+|October 5–8, 2026
+|400 (LV)
+|±&nbsp;4.9%
+|'''40%'''
+|'''40%'''
+|4%{{Efn|Jeffrey Solomon (I) with 4%}}
+|15%
+|-
+| style="text-align: left;" |Impact Research (D)<ref name=ImpactSD38/>
+|July 2026
+|–
+|–
+|{{party shading/Republican}}|'''43%'''
+|36%
+|–
+|21%
+|}
+
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Alexis Calatayud]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Richard Lamondin
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Independent politician
+| candidate  = Jeffrey Solomon
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==District 40==
+{{see also|Florida's 40th Senate district}}
+{{Infobox election
+| election_name = 2026 Florida's 40th Senate district election
+| country = Florida
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Florida Senate election#District 40
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Florida Senate election#District 40
+| next_year = 2030
+| image_size = x150px
+| image1 = Ana Maria Rodriguez.jpg
+| candidate1 = [[Ana Maria Rodriguez (politician)|Ana Maria Rodriguez]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Jose Antonio Stoute
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = Senator
+| before_election = [[Ana Maria Rodriguez (politician)|Ana Maria Rodriguez]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The incumbent is Republican [[Ana Maria Rodriguez (politician)|Ana Maria Rodriguez]], who was re-elected unopposed in 2022.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Ana Maria Rodriguez (politician)|Ana Maria Rodriguez]], incumbent state senator<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=83549 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+=====Withdrew=====
+*Marco Insua<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=89799 |publisher=[[Florida Department of State]] |access-date=4 March 2026}}</ref>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Jose Antonio Stoute<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=91115 |publisher=[[Florida Department of State]] |access-date=August 27, 2026}}</ref>
+
+=====Withdrew=====
+*James Carles<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=90851 |publisher=[[Florida Department of State]] |access-date=August 27, 2026}}</ref>
+
+===Independents===
+*Ramiro Orta<ref>{{cite web |title=Candidate Tracking system - Florida Division of Elections - Department of State |url=https://dos.elections.myflorida.com/candidates/CanDetail.asp?account=90681 |publisher=[[Florida Department of State]] |access-date=August 27, 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+| title = General election results
+}}{{Election box candidate with party link no change
+| party      = Republican Party of Florida
+| candidate  = [[Ana Maria Rodriguez (politician)|Ana Maria Rodriguez]]
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Florida Democratic Party
+| candidate  = Jose Antonion Stoute
+| votes      = 
+| percentage = 
+}}{{Election box candidate with party link no change
+| party      = Independent politician
+| candidate  = Ramiro Orta
+| votes      = 
+| percentage = 
+}}{{Election box total no change
+| votes      = 
+| percentage = 
+}}{{Election box end}}
+
+==See also==
+*[[2026 Florida elections]]
+**[[2026 Florida gubernatorial election]]
+**[[2026 Florida Attorney General election]]
+**[[2026 Florida Chief Financial Officer election]]
+**[[2026 Florida Commissioner of Agriculture election]]
+**[[2026 Florida House of Representatives election]]
+*[[List of Florida state legislatures]]
+*[[Politics of Florida]]
+**[[Political party strength in Florida]]
+**[[Florida Democratic Party]]
+**[[Republican Party of Florida]]
+*[[Government of Florida]]
+
+==Notes==
+{{notelist}}
+'''Partisan clients'''<br />
+{{notelist-ua}}
+
+==References==
+{{reflist}}
+
+{{FloridaLegislatureDist}}
+{{2026 United States elections}}
+
+[[Category:2026 Florida elections|Senate]]
+[[Category:2026 state legislature elections in the United States|Florida Senate]]
+[[Category:Florida Senate elections]]

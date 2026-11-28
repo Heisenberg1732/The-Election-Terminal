@@ -1,0 +1,9 @@
+{
+  "enabled": true,
+  "electionYear": 2026,
+  "timezone": "America/New_York",
+  "runAt": "2027-01-01T00:10:00-05:00",
+  "watchUntil": "2027-02-01T00:00:00-05:00",
+  "retryHours": 24,
+  "description": "Grade raw 2026 midterm polls against complete provider-final results with a post-canvass recheck. Catch up after a missed run and revisit daily for corrections or unresolved results. Never grade projections as outcomes."
+}

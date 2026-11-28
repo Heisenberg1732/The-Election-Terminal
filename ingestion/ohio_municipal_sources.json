@@ -1,0 +1,40 @@
+[
+  {
+    "county_fips": "39049",
+    "county_number": 25,
+    "county": "Franklin",
+    "election_date": "2026-11-03",
+    "stage": "GENERAL",
+    "authority_url": "https://www.vote.franklincountyohio.gov/election-info/2026",
+    "url": "https://www.vote.franklincountyohio.gov/getmedia/2fc16de9-5bc0-45a7-a6dc-4b4d997e2bcc/ElectionResultsCSV",
+    "external_counties": [
+      "Clark County",
+      "Delaware County",
+      "Fairfield County",
+      "Fayette County",
+      "Highland County",
+      "Madison County",
+      "Miami County",
+      "Pickaway County"
+    ]
+  },
+  {
+    "county_fips": "39049",
+    "county_number": 25,
+    "county": "Franklin",
+    "election_date": "2026-05-05",
+    "stage": "PRIMARY",
+    "authority_url": "https://www.vote.franklincountyohio.gov/election-info/2026",
+    "url": "https://www.vote.franklincountyohio.gov/getmedia/74196bc9-f81b-4c29-8825-1a6997ac04bf/2026-Primary-Election_EXPORT_Official",
+    "external_counties": [
+      "Clark County",
+      "Delaware County",
+      "Fairfield County",
+      "Fayette County",
+      "Highland County",
+      "Madison County",
+      "Miami County",
+      "Pickaway County"
+    ]
+  }
+]

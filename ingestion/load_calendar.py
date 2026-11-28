@@ -8,7 +8,11 @@ maintain (see election_calendar.template.csv) and upserts it into the DB.
 CSV columns:
   state_abbr, election_date (YYYY-MM-DD), local_close_time (HH:MM, 24h),
   timezone (IANA id, e.g. America/New_York), region_label (optional, for
-  split-timezone states), notes (source citation / caveats)
+  split-timezone states), notes (source citation / caveats), source_url,
+  reports_progressively (true/false — optional, defaults to false; only
+  meaningful for a split-timezone state, see PollClose's own docstring for
+  what this real, sourced-per-state fact means and why false is the safe
+  default absent a citation)
 
 Usage:
   python -m ingestion.load_calendar path/to/election_calendar.csv
@@ -42,6 +46,7 @@ def load_csv(db, csv_path: Path) -> int:
                 )
             election_date = date.fromisoformat(row["election_date"].strip())
             close_time = datetime.strptime(row["local_close_time"].strip(), "%H:%M").time()
+            reports_progressively = (row.get("reports_progressively") or "").strip().lower() == "true"
 
             existing = (
                 db.query(PollClose)
@@ -56,6 +61,7 @@ def load_csv(db, csv_path: Path) -> int:
                 existing.local_close_time = close_time
                 existing.timezone = row["timezone"].strip()
                 existing.notes = row.get("notes") or None
+                existing.reports_progressively = reports_progressively
             else:
                 db.add(PollClose(
                     state_fips=state.fips,
@@ -64,6 +70,7 @@ def load_csv(db, csv_path: Path) -> int:
                     timezone=row["timezone"].strip(),
                     region_label=row.get("region_label") or None,
                     notes=row.get("notes") or None,
+                    reports_progressively=reports_progressively,
                 ))
                 count += 1
     db.commit()

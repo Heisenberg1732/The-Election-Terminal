@@ -1,0 +1,265 @@
+"""Ownership, supervision and health state for the app's background work (CODEBASE_AUDIT.md A16/A32).
+
+Before this module the lifespan started ~40 independent fire-and-forget tasks: one that crashed stayed dead without a trace until shutdown, a sweep that failed was
+invisible, and cancelling a task awaiting asyncio.to_thread returned at once while its worker thread kept running (so a quick restart could overlap an old writer with a
+new one). Here every background coroutine is owned by one registry which
+
+  * supervises long-running loops: an exception that escapes one is recorded and the loop is restarted with bounded exponential backoff (CancelledError still ends it);
+  * records one-shot jobs (startup sweeps, warm-ups): start, success or failure, duration;
+  * runs worker threads through `to_thread`, which tracks them, so shutdown can wait (bounded) for in-flight writers and say which ones did not finish;
+  * keeps last-start / last-success / last-error / duration / restarts per job, plus the event-loop lag, for the /api/ops/jobs health document.
+
+A loop with no heartbeat is only known to be alive, not to have produced fresh data: `beat()` is how a loop reports a completed cycle and when the next one is due, and
+only then can health call it stale. Nothing here labels data live or final -- it reports whether the workers that refresh it are running.
+"""
+from __future__ import annotations
+
+import asyncio
+import contextvars
+import logging
+import threading
+import time
+from dataclasses import dataclass, field
+from datetime import datetime, timezone
+from typing import Any, Awaitable, Callable
+
+logger = logging.getLogger(__name__)
+
+RESTART_BACKOFF_START = 5.0
+RESTART_BACKOFF_CAP = 300.0
+HEALTHY_RUN_SECONDS = 60.0                  # a loop that ran this long before failing starts its backoff over
+THREAD_DRAIN_SECONDS = 15.0                 # how long shutdown waits for in-flight worker threads
+LAG_PROBE_SECONDS = 0.5
+STALE_GRACE_SECONDS = 60.0                  # a beat may be this late (beyond twice the announced interval) before the job is called stale
+
+
+def _now() -> datetime:
+    return datetime.now(timezone.utc)
+
+
+@dataclass
+class JobState:
+    name: str
+    kind: str                                # "loop" | "oneshot"
+    status: str = "pending"                  # pending | running | restarting | ok | failed | exited | cancelled
+    started_at: datetime | None = None
+    last_start: datetime | None = None
+    last_success: datetime | None = None
+    last_error: str | None = None
+    last_error_at: datetime | None = None
+    last_duration: float | None = None
+    restarts: int = 0
+    stale_after_monotonic: float | None = None  # set by beat(): after this moment without another beat the job is stale
+    beating: bool = False
+    task: asyncio.Task | None = field(default=None, repr=False)
+
+
+class JobRegistry:
+    def __init__(self) -> None:
+        self.jobs: dict[str, JobState] = {}
+        self._threads: dict[int, tuple[str, float]] = {}
+        self._thread_lock = threading.Lock()
+        self._thread_seq = 0
+        self.loop_lag_max = 0.0
+        self.loop_lag_last = 0.0
+        self.unfinished_threads: list[str] = []
+
+    # ---- lifecycle -----------------------------------------------------------------------------------------------------------------------------------------
+    def reset(self) -> None:
+        """A fresh start (the lifespan calls this first, so repeated start/stop in one process begins from a clean state)."""
+        self.jobs.clear()
+        self.loop_lag_max = self.loop_lag_last = 0.0
+        self.unfinished_threads = []
+
+    def _register(self, name: str, kind: str) -> JobState:
+        if name in self.jobs and self.jobs[name].task is not None and not self.jobs[name].task.done():
+            raise ValueError(f"background job {name!r} is already running")
+        state = JobState(name=name, kind=kind, started_at=_now())
+        self.jobs[name] = state
+        return state
+
+    def spawn_loop(self, name: str, factory: Callable[[], Awaitable[Any]]) -> asyncio.Task:
+        """Run `factory()` (a never-ending coroutine) under supervision."""
+        state = self._register(name, "loop")
+        state.task = asyncio.create_task(self._supervise(state, factory), name=f"job:{name}")
+        return state.task
+
+    def spawn_once(self, name: str, factory: Callable[[], Awaitable[Any]]) -> asyncio.Task:
+        """Run `factory()` once, recording how it ended."""
+        state = self._register(name, "oneshot")
+        state.task = asyncio.create_task(self._run_once(state, factory), name=f"job:{name}")
+        return state.task
+
+    async def _run_once(self, state: JobState, factory: Callable[[], Awaitable[Any]]) -> None:
+        state.status, state.last_start = "running", _now()
+        started = time.monotonic()
+        try:
+            await factory()
+        except asyncio.CancelledError:
+            state.status = "cancelled"
+            raise
+        except Exception as exc:
+            self._record_error(state, exc)
+            state.status = "failed"
+            logger.exception("Background job %s failed", state.name)
+        else:
+            state.status, state.last_success = "ok", _now()
+        finally:
+            state.last_duration = time.monotonic() - started
+
+    async def _supervise(self, state: JobState, factory: Callable[[], Awaitable[Any]]) -> None:
+        backoff = RESTART_BACKOFF_START
+        while True:
+            state.status, state.last_start = "running", _now()
+            started = time.monotonic()
+            try:
+                await factory()
+            except asyncio.CancelledError:
+                state.status = "cancelled"
+                raise
+            except Exception as exc:
+                self._record_error(state, exc)
+                state.last_duration = time.monotonic() - started
+                if time.monotonic() - started >= HEALTHY_RUN_SECONDS:
+                    backoff = RESTART_BACKOFF_START
+                state.restarts += 1
+                state.status = "restarting"
+                logger.exception("Background loop %s crashed -- restarting in %.0fs", state.name, backoff)
+                try:
+                    await asyncio.sleep(backoff)
+                except asyncio.CancelledError:
+                    state.status = "cancelled"
+                    raise
+                backoff = min(backoff * 2, RESTART_BACKOFF_CAP)
+            else:
+                state.status = "exited"                           # a "forever" loop that returned: recorded, not silently restarted
+                state.last_duration = time.monotonic() - started
+                return
+
+    @staticmethod
+    def _record_error(state: JobState, exc: BaseException) -> None:
+        state.last_error = f"{type(exc).__name__}: {exc}"[:500]
+        state.last_error_at = _now()
+
+    # ---- heartbeat -----------------------------------------------------------------------------------------------------------------------------------------
+    def beat(self, name: str, *, error: BaseException | None = None, next_in_seconds: float | None = None) -> None:
+        """A loop reports one completed cycle (or a failed one) and, optionally, when the next is due, which is what lets health call it stale."""
+        state = self.jobs.get(name)
+        if state is None:
+            return
+        state.beating = True
+        if error is None:
+            state.last_success = _now()
+        else:
+            self._record_error(state, error)
+        state.stale_after_monotonic = None if next_in_seconds is None else time.monotonic() + 2 * next_in_seconds + STALE_GRACE_SECONDS
+
+    # ---- worker threads ------------------------------------------------------------------------------------------------------------------------------------
+    async def to_thread(self, name: str, func: Callable[..., Any], *args: Any, **kwargs: Any) -> Any:
+        """asyncio.to_thread, but the worker is tracked until it actually finishes -- cancelling the awaiting task does not stop the thread, and shutdown needs to
+        know whether any are still running."""
+        with self._thread_lock:
+            self._thread_seq += 1
+            token = self._thread_seq
+            self._threads[token] = (name, time.monotonic())
+        ctx = contextvars.copy_context()
+
+        def run() -> Any:
+            try:
+                return ctx.run(func, *args, **kwargs)
+            finally:
+                with self._thread_lock:
+                    self._threads.pop(token, None)
+
+        return await asyncio.get_running_loop().run_in_executor(None, run)
+
+    def threads_in_flight(self) -> list[str]:
+        with self._thread_lock:
+            return sorted(name for name, _started in self._threads.values())
+
+    async def run_async_builder(self, name: str, builder: Callable[..., Any]) -> Any:
+        """Run an independent ingestion pipeline off the HTTP event loop.
+
+        These builders create/close their own async clients but also perform
+        synchronous requests, parsing and atomic JSON writes. Do not use this
+        for coroutines sharing a server-loop client, lock or database session.
+        The existing worker tracking also preserves shutdown/drain behavior.
+        """
+        return await self.to_thread(name, lambda: asyncio.run(builder()))
+
+    # ---- event-loop lag ------------------------------------------------------------------------------------------------------------------------------------
+    async def _lag_probe(self) -> None:
+        while True:
+            before = time.monotonic()
+            await asyncio.sleep(LAG_PROBE_SECONDS)
+            lag = max(0.0, time.monotonic() - before - LAG_PROBE_SECONDS)
+            self.loop_lag_last = lag
+            self.loop_lag_max = max(self.loop_lag_max, lag)
+
+    def start_lag_probe(self) -> asyncio.Task:
+        return self.spawn_loop("event_loop_lag_probe", self._lag_probe)
+
+    # ---- shutdown ------------------------------------------------------------------------------------------------------------------------------------------
+    async def shutdown(self, thread_timeout: float = THREAD_DRAIN_SECONDS) -> list[str]:
+        """Cancel every job, wait for the tasks, then wait (bounded) for tracked worker threads so a restart cannot overlap an old writer. Returns the names of
+        threads that were still running at the deadline (also kept in `unfinished_threads` and logged)."""
+        tasks = [s.task for s in self.jobs.values() if s.task is not None]
+        for task in tasks:
+            task.cancel()
+        results = await asyncio.gather(*tasks, return_exceptions=True)
+        for task, result in zip(tasks, results):
+            if isinstance(result, BaseException) and not isinstance(result, asyncio.CancelledError):
+                logger.error("Background task %s raised during shutdown", task.get_name(), exc_info=result)
+        deadline = time.monotonic() + thread_timeout
+        while self.threads_in_flight() and time.monotonic() < deadline:
+            await asyncio.sleep(0.05)
+        self.unfinished_threads = self.threads_in_flight()
+        if self.unfinished_threads:
+            logger.warning("Shutdown deadline reached with worker threads still running: %s", self.unfinished_threads)
+        return self.unfinished_threads
+
+    # ---- health --------------------------------------------------------------------------------------------------------------------------------------------
+    def snapshot(self) -> dict:
+        mono = time.monotonic()
+        jobs = {}
+        failed: list[str] = []
+        stale: list[str] = []
+        for name, s in sorted(self.jobs.items()):
+            problem = None
+            if s.status in ("failed", "restarting"):
+                problem = "failed"
+            elif s.status == "exited":
+                problem = "failed"                                   # a forever-loop that ended is not healthy
+            elif s.beating and s.stale_after_monotonic is not None and s.status == "running" and mono > s.stale_after_monotonic:
+                problem = "stale"
+            if problem == "failed":
+                failed.append(name)
+            elif problem == "stale":
+                stale.append(name)
+            jobs[name] = {
+                "kind": s.kind,
+                "status": s.status,
+                "problem": problem,
+                "restarts": s.restarts,
+                "last_start": s.last_start.isoformat() if s.last_start else None,
+                "last_success": s.last_success.isoformat() if s.last_success else None,
+                "last_error": s.last_error,
+                "last_error_at": s.last_error_at.isoformat() if s.last_error_at else None,
+                "last_duration_seconds": None if s.last_duration is None else round(s.last_duration, 3),
+                "reports_cycles": s.beating,
+            }
+        in_flight = self.threads_in_flight()
+        return {
+            "http": "ok",
+            "workers_ok": not failed and not stale,
+            "failed_jobs": failed,
+            "stale_jobs": stale,
+            "threads_in_flight": in_flight,
+            "unfinished_threads_at_last_shutdown": self.unfinished_threads,
+            "event_loop_lag_seconds": {"last": round(self.loop_lag_last, 4), "max": round(self.loop_lag_max, 4)},
+            "note": "A job without reports_cycles is known to be running, not to have refreshed its data recently.",
+            "jobs": jobs,
+        }
+
+
+jobs = JobRegistry()

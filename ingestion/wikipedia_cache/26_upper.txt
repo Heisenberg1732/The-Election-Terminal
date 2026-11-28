@@ -1,0 +1,2954 @@
+<!-- title: 2026 Michigan Senate election -->
+{{Short description|none}}
+{{For|related races|2026 United States state legislative elections|2026 Michigan elections}}
+{{Distinguish|2026 United States Senate election in Michigan}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=April 2025}}
+{{Infobox election
+| election_name = 2026 Michigan Senate election
+| country = Michigan
+| type = legislative
+| previous_election = 2022 Michigan Senate election
+| previous_year = 2022
+| next_election = 2030 Michigan Senate election
+| next_year = 2030
+| seats_for_election = All 38 seats in the [[Michigan Senate]]
+| majority_seats = 20
+| election_date = {{Start date|2026|11|03}}
+| turnout = 
+| image1 = File:3x4.svg
+| image_size = 150x150px
+| party1 = Democratic Party (United States)
+| leader1 = [[Winnie Brinks]] <br/>(''term-limited'')
+| leader_since1 = January 1, 2023
+| leaders_seat1 = [[Michigan's 29th Senate district|29th]]–[[Grand Rapids, Michigan|Grand Rapids]]
+| last_election1 = 20 seats, 50.41%
+| seats_before1 = 20
+| seats_after1 = 
+| seat_change1 = {{steady}}
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = File:Aric Nesbitt speaking (12210193175) (cropped).jpg
+| party2 = Republican Party (United States)
+| leader2 = [[Aric Nesbitt]] <br/>(''term-limited'')
+| leaders_seat2 = [[Michigan's 20th Senate district|20th]]–[[Porter Township, Van Buren County, Michigan|Porter]]
+| leader_since2 = January 11, 2023
+| last_election2 = 18 seats, 48.75%
+| seats_before2 = 18
+| seats_after2 = 
+| seat_change2 = {{decrease}}4
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| title = [[List of majority leaders of the Michigan Senate|Majority Leader]]
+| before_election = [[Winnie Brinks]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+| map_image = File:2026 Michigan Senate candidate retirement map.svg
+| seats_needed1 = {{steady}}
+| seats_needed2 = {{increase}} 2
+| ongoing = yes
+| map_size = 250px
+| map_caption = '''Results:'''<br/>{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring or term-limited}}<br/>{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring or term-limited}}<br/>{{legend0|#808080|Vacant}}
+}}
+{{Elections in Michigan sidebar}}
+
+The '''2026 Michigan Senate election''' will take place on November 3, 2026, to elect all 38 members to the [[Michigan Senate]]. The election will coincide with [[:Category:2026 Michigan elections|elections]] for all of Michigan's constitutional offices: [[2026 Michigan gubernatorial election|governor]], attorney general, secretary of state and all 110 seats in the [[Michigan House of Representatives]]. Seats in the Michigan Senate were last elected in [[2022 Michigan Senate election|2022]].
+
+{{TOC limit|2}}
+
+== Background ==
+[[File:Michigan Senate redrawn districts prior to 2026 election.svg|thumb|Districts in yellow were redrawn prior to the 2026 election]]
+Under the Michigan Constitution, state representatives and senators are limited to twelve years combined in either chamber of the legislature, after voters approved on November 8, 2022, a constitutional amendment that revised term limits.<ref>{{Cite web |last=DesOrmeau |first=Taylor |date=November 9, 2022 |title=Proposal 1: Voters pass plan to shorten term limits, require politicians to disclose finances |url=https://www.mlive.com/politics/2022/11/proposal-1-voters-pass-plan-to-shorten-term-limits-require-politicians-to-disclose-finances.html |access-date=November 22, 2022 |website=mlive |language=en}}</ref> Michigan has what are considered the toughest term limits in the country.<ref>{{cite web |author=Bill Ballenger |date=October 11, 2016 |title=Michigan's Term Limits Are Toughest in Nation |url=http://www.theballengerreport.com/michigans-term-limits-toughest-nation/ |access-date=November 26, 2020 |work=The Ballenger Report}}</ref>
+
+In the previous election, Democrats gained four seats, winning control of the chamber for the first time since 1984.<ref>{{Cite news |last=Perkins |first=Tom |date=2022-11-17 |title=How Michigan Democrats took control for the first time in decades |url=https://www.theguardian.com/us-news/2022/nov/17/michigan-democrats-state-senate-house |access-date=2023-04-29 |work=The Guardian |language=en-GB |issn=0261-3077}}</ref>
+
+In 2023, several districts in the [[metro Detroit]] area were struck down as unconstitutional and the redistricting panel was ordered to draw new maps that could be used. A final map was chosen in July 2024 and new district lines will be in effect for the 2026 elections.<ref>{{Cite web |last=King |first=Jon |date=2024-07-26 |title=Federal court grants final approval to new Michigan Senate districts |url=https://michiganadvance.com/2024/07/26/federal-court-grants-final-approval-to-new-michigan-senate-districts/ |access-date=2025-04-30 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Tossup}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2025 Michigan Forecasts |url=https://projects.statenavigate.com/25-26/states/mi/forecast.html#upper |access-date=2026-09-02 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Lean|D}}
+| August 27, 2026
+|}
+
+== Outgoing incumbents ==
+
+=== Term-limited ===
+In total, '''8 Democrats''' and '''10 Republicans''' are term-limited.
+
+*[[Erika Geiss]] (D–[[Taylor, Michigan|Taylor]]), representing [[Michigan's 1st Senate district|district 1]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 6th district 2019–2023}} is term-limited.
+*[[Sylvia Santana]] (D–[[Detroit]]), representing [[Michigan's 2nd Senate district|district 2]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 3rd district 2019–2023}} is term-limited and running for [[Michigan State University]] Board of Trustees.<ref>{{Cite web |last=Smith |first=Nick |date=March 4, 2026 |title=Santana to run for MSU Board of Trustees, sets up contested nomination fight |url=https://www.gongwer.com/news/#article-650410109 |website=[[Capital News Service (Michigan)|Gongwer]] |access-date=March 4, 2026}}</ref>
+*[[Stephanie Chang]] (D–[[Detroit]]), representing [[Michigan's 3rd Senate district|district 3]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 1st district 2019–2023}} is term-limited.
+*[[Jeremy Moss]] (D–[[Southfield, Michigan|Southfield]]), representing [[Michigan's 7th Senate district|district 7]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 11th district 2019–2023}} is term-limited and [[2026 United States House of Representatives elections in Michigan#District 11|running for U.S. Congress]].
+*[[Paul Wojno]] (D–[[Warren, Michigan|Warren]]), representing [[Michigan's 10th Senate district|district 10]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 9th district 2019–2023}} is term-limited.
+*[[Jeff Irwin (politician)|Jeff Irwin]] (D–[[Ann Arbor, Michigan|Ann Arbor]]), representing [[Michigan's 15th Senate district|district 15]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 18th district 2019–2023}} is term-limited.
+*[[Sean McCann (politician)|Sean McCann]] (D–[[Kalamazoo, Michigan|Kalamazoo]]), representing [[Michigan's 19th Senate district|district 19]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 20th district 2019–2023}} is term-limited and [[2026 United States House of Representatives elections in Michigan#District 4|running for U.S. Congress]].<ref>{{cite news |last1=Davidson |first1=Kyle |date=July 14, 2025 |title=Facing term limits, McCann to join Democratic race for Michigan's 4th Congressional District |url=https://michiganadvance.com/briefs/facing-term-limits-mccann-to-join-democratic-race-for-michigans-4th-congressional-district/ |access-date=July 14, 2025 |work=[[Michigan Advance]]}}</ref>
+*[[Aric Nesbitt]] (R–[[Porter Township, Van Buren County, Michigan|Porter Township]]), representing [[Michigan's 20th Senate district|district 20]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 26th district 2019–2023}} is term-limited.
+*[[Lana Theis]] (R–[[Brighton Township, Michigan|Brighton Township]]), representing [[Michigan's 22nd Senate district|district 22]] since [[2018 Michigan Senate election|2018]], is term-limited.
+*[[Jim Runestad]] (R–[[White Lake Township, Michigan|White Lake Township]]), representing [[Michigan's 23rd Senate district|district 23]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 15th district 2019–2023}} is term-limited.
+*[[Ruth Johnson]] (R–[[Holly, Michigan|Holly]]), representing [[Michigan's 24th Senate district|district 24]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 14th district 2019–2023}} is term-limited.
+*[[Dan Lauwers]] (R–[[Capac, Michigan|Capac]]), representing [[Michigan's 25th Senate district|district 25]] since [[2018 Michigan Senate election|2018]], is term-limited.
+*[[Kevin Daley (politician)|Kevin Daley]] (R–[[Arcadia Township, Lapeer County, Michigan|Lum]]), representing [[Michigan's 26th Senate district|district 26]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 31st district 2019–2023}} is term-limited.
+*[[Winnie Brinks]] (D–[[Grand Rapids, Michigan|Grand Rapids]]), representing [[Michigan's 29th Senate district|district 29]] since [[2018 Michigan Senate election|2018]], is term-limited.
+*[[Roger Victory]] (R–[[Hudsonville, Michigan|Hudsonville]]), representing [[Michigan's 31st Senate district|district 31]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 30th district 2019–2023}} is term-limited and running for [[Michigan State University]] Board of Trustees.<ref>{{Cite web |last=Smith |first=Nick |date=January 7, 2026 |title=Victory officially announces MSU trustee campaign, earns ag endorsements |url=https://www.gongwer.com/news/?article_ID=650040106 |website=[[Capital News Service (Michigan)|Gongwer]] |access-date=March 4, 2026}}</ref>
+*[[Jon Bumstead]] (R–[[Newaygo, Michigan|Newaygo]]), representing [[Michigan's 32nd Senate district|district 32]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 34th district 2019–2023}} is term-limited.
+*[[Rick Outman]] (R–[[Six Lakes, Michigan|Six Lakes]]), representing [[Michigan's 33rd Senate district|district 33]] since [[2018 Michigan Senate election|2018]], is term-limited.
+*[[Ed McBroom]] (R–[[Vulcan, Michigan|Vulcan]]), representing [[Michigan's 38th Senate district|district 38]] since [[2018 Michigan Senate election|2018]], is term-limited.
+
+=== Retiring ===
+
+*[[Rosemary Bayer]] (D–[[West Bloomfield Township, Michigan|West Bloomfield]]), representing [[Michigan's 13th Senate district|district 13]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 12th district 2019–2023}} is retiring.<ref name="bw">{{Cite web |last=Solis |first=Ben |date=August 11, 2025 |title=Bayer will not seek reelection in Southeast Michigan state Senate district |url=https://michiganadvance.com/2025/08/11/bayer-will-not-seek-reelection-in-southeast-michigan-state-senate-district/ |access-date=August 12, 2025 |website=[[Michigan Advance]]}}</ref>
+*[[Mallory McMorrow]] (D–[[Royal Oak, Michigan|Royal Oak]]), representing [[Michigan's 8th Senate district|district 8]] since [[2022 Michigan Senate election|2022]],{{Efn|Previously represented the 13th district 2019–2023}} is retiring.<ref name=":1">{{Cite web |last=King |first=Jon |date=July 5, 2026 |title=McMorrow suspends U.S. Senate campaign |url=https://michiganadvance.com/2026/07/05/mcmorrow-withdraws-from-u-s-senate-race/ |access-date=July 5, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+*[[Sam Singh]] (D–[[East Lansing, Michigan|East Lansing]]), representing [[Michigan's 28th Senate district|district 28]] since [[2022 Michigan Senate election|2022]], is retiring.<ref name="ss">{{Cite web |last=Davidson |first=Kyle |date=March 2, 2026 |title=East Lansing Sen. Sam Singh decides against reelection bid |url=https://michiganadvance.com/briefs/east-lansing-sen-sam-singh-decides-against-reelection-bid/ |access-date=March 2, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+== Special election ==
+
+=== District 35 ===
+Following the resignation of [[Kristen McDonald Rivet]], who resigned to take a seat in the [[United States House of Representatives]], a [[By-election|special election]] took place to fill the vacancy. Primary elections took place on February 3, 2026, and the general election took place on May 5, 2026.<ref>{{Cite web |last=Hendrickson |first=Clara |date=August 29, 2025 |title=Gov. Gretchen Whitmer calls special election to fill long-vacant Michigan Senate seat |url=https://www.freep.com/story/news/politics/2025/08/29/whitmer-special-election-michigan-senate-seat/85757347007/ |access-date=August 29, 2025 |website=[[Detroit Free Press]] |language=en-US}}</ref> Democratic governor [[Gretchen Whitmer]] was criticized for the long delay between Rivet's resignation and the calling of the special election, which left the seat vacant for over a year.<ref>{{Cite web |last=Davidson |first=Kyle |date=April 25, 2025 |title=Whitmer catches further criticism as delay in filling vacant Michigan Senate seat continues |url=https://michiganadvance.com/2025/04/25/whitmer-catches-further-criticism-as-delay-in-filling-vacant-michigan-senate-seat-continues/ |access-date=December 14, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref> This election was considered important because if Republicans won the general election, then the [[Michigan Senate]] would have become tied.<ref name="ff">{{Cite web |last=Mauger |first=Craig |date=February 4, 2026 |title=Firefighter, lawyer advance in pivotal Michigan Senate race |url=https://www.detroitnews.com/story/news/politics/2026/02/04/michigan-senate-35th-district-primary-election-results-chedrick-greene-jason-tunney-pamela-pugh/88500310007/ |archive-url=https://archive.today/20260204132156/https://www.detroitnews.com/story/news/politics/2026/02/04/michigan-senate-35th-district-primary-election-results-chedrick-greene-jason-tunney-pamela-pugh/88500310007/ |archive-date=February 4, 2026 |access-date=February 15, 2026 |website=[[The Detroit News]] |language=en-US}}</ref>
+
+Six Democrats ran in their primary, with [[Pamela Pugh]] and [[Chedrick Greene]] considered to be the frontrunners. Pugh, the president of the [[Michigan Department of Education|Michigan Board of Education]], was considered to be the more progressive candidate and had the backing of [[United States House of Representatives|U.S. Representative]] [[Rashida Tlaib]] and multiple state legislators.<ref>{{Cite web |last=VanderMolen |first=Abigail |date=January 29, 2026 |title=Greene, Pugh stack up endorsements ahead of Michigan's 35th Senate primary |url=https://www.ourmidland.com/news/article/michigan-35th-senate-endorsements-21322341.php |access-date=February 15, 2026 |website=[[Midland Daily News]] |language=en}}</ref> Greene, a [[Saginaw, Michigan|Saginaw]] fire captain, had the backing of numerous labor unions and [[Kristen McDonald Rivet]], the district's most recent senator.<ref>{{Cite web |last=Goetz |first=Dylan |date=December 3, 2025 |title=McDonald Rivet endorses Greene for Michigan's 35th District Senate seat |url=https://www.mlive.com/news/saginaw-bay-city/2025/12/mcdonald-rivet-endorses-greene-for-michigans-35th-district-senate-seat.html |access-date=February 15, 2026 |website=[[MLive Media Group|MLive]] |language=en}}</ref> Greene won the primary by 33%. Four Republicans ran for their nomination, with attorney Jason Tunney and businessman Christian Velasquez emerging as the frontrunners. Tunney went on to win the primary by 9%.<ref name="ff"/>
+
+{{collapse top|title=Democratic primary details}}
+
+==== Nominee ====
+
+*[[Chedrick Greene]], [[Saginaw, Michigan|Saginaw]] fire captain<ref>{{Cite web |last=VanderMolen |first=Abigail |date=September 30, 2025 |title=Meet 35th District Senate candidate Chedrick Greene |url=https://www.ourmidland.com/news/article/chedrick-greene-launches-bid-michigan-senate-35th-21075548.php |access-date=October 2, 2025 |website=[[Midland Daily News]] |language=en-US}}</ref><ref name="gt">{{Cite web |last=Dailey |first=Katherine |date=2026-02-04 |title=Greene, Tunney win Democratic, Republican nominations in 35th Senate special primary |url=https://michiganadvance.com/2026/02/04/greene-tunney-win-democratic-republican-nominations-in-35th-senate-special-primary/ |access-date=2026-02-04 |website=Michigan Advance |language=en-US}}</ref>
+
+==== Eliminated in primary ====
+*Brandell Adams, chair of the [[Saginaw County, Michigan|Saginaw County]] Democrats and former [[Bridgeport Charter Township, Michigan|Bridgeport Township]] trustee<ref name="ce">{{Cite web |last=Maddox |first=Tiffany |date=July 22, 2025 |title=Candidates enter race for Michigan's open 35th Senate District seat |url=https://www.abc12.com/news/local/candidates-enter-race-for-michigans-open-35th-senate-district-seat/article_e400adcb-3032-4644-9741-c1406382c3fc.html |access-date=July 23, 2025 |website=[[WJRT-TV|WJRT]] |language=en}}</ref>
+*Martin Blank, trauma surgeon and Republican candidate for [[Michigan's 8th congressional district]] in [[2024 United States House of Representatives elections in Michigan#District 8|2024]]<ref name="hh"/><ref name="ms"/>
+*William Morrone, medical examiner<ref name="hh">{{Cite web |last=Jackson |first=Colin |date=September 24, 2025 |title=Light on “heavy hitters,” six candidates have filed for Michigan's vacant 35th Senate District so far |url=https://www.wemu.org/michigan-news/2025-09-24/light-on-heavy-hitters-six-candidates-have-filed-for-michigans-vacant-35th-senate-district-so-far |access-date=September 26, 2025 |website=[[WEMU]] |language=en}}</ref><ref name="ms"/>
+*[[Pamela Pugh]], president of the [[Michigan Department of Education|Michigan State Board of Education]] and candidate for [[Michigan's 8th congressional district]] in [[2024 United States House of Representatives elections in Michigan#District 8|2024]]<ref name="ce"/>
+*Serenity Hope Salak, substitute teacher<ref name="ha">{{Cite web |last=Engel |first=Justin |date=October 1, 2025 |title=Here are the 10 state Senate candidates seeking vacant seat in 2026 election |url=https://www.mlive.com/news/saginaw-bay-city/2025/10/here-are-the-10-state-senate-candidates-seeking-vacant-seat-in-2026-election.html |access-date=October 2, 2025 |website=[[The Saginaw News]] |language=en-US}}</ref><ref name="ms"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Chedrick Greene
+|list=
+'''Executive branch officials'''
+*[[Eric Holder]], former [[United States Attorney General|United States attorney general]] (2009–2015) ''(post-primary)''<ref name="WMPB23">{{Cite web |last=King |first=Jon |date=March 13, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/03/13/your-weekly-michigan-political-brief-23/ |access-date=March 13, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+'''U.S representatives'''
+*[[Kristen McDonald Rivet]], {{ushr|MI|8|MI-8}} (2025–present)<ref>{{Cite web |last=Goetz |first=Dylan |date=December 3, 2025 |title=McDonald Rivet endorses Greene for Michigan's 35th District Senate seat |url=https://www.mlive.com/news/saginaw-bay-city/2025/12/mcdonald-rivet-endorses-greene-for-michigans-35th-district-senate-seat.html |access-date=December 5, 2025 |website=[[MLive Media Group|MLive]] |language=en}}</ref>
+
+'''Statewide officials'''
+*[[Gretchen Whitmer]], [[governor of Michigan]] (2019–present) ''(post-primary)''<ref>{{Cite web |last=King |first=Jon |date=March 6, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/03/06/your-weekly-michigan-political-brief-22/ |access-date=March 6, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+'''State legislators'''
+*[[Amos O'Neal]], [[Michigan's 94th House of Representatives district|HD-94]] (2021–present)<ref>{{Cite web|title=Your Weekly Michigan Political Brief|url=https://michiganadvance.com/2025/11/28/your-weekly-michigan-political-brief-9/|website=[[Michigan Advance]]|date=November 28, 2025|access-date=November 28, 2025|language=en-US|first=Ben|last=Solis}}</ref>
+
+'''Local officials'''
+*Carol Cottrell, former mayor of [[Saginaw, Michigan|Saginaw]] (2005–2007)<ref name="BeforePrimary">{{Cite web |last=VanderMolen |first=Abigail |date=January 29, 2026 |title=Greene, Pugh stack up endorsements ahead of Michigan's 35th Senate primary |url=https://www.ourmidland.com/news/article/michigan-35th-senate-endorsements-21322341.php |access-date=January 29, 2026 |website=[[Midland Daily News]] |language=en-US}}</ref>
+*Christopher Girard, mayor of [[Bay City, Michigan|Bay City]] (2025–present)<ref name="BeforePrimary"/>
+*Weston Prince, [[Bay County, Michigan|Bay County]] Treasurer (2022–present)<ref name="BeforePrimary"/>
+
+'''Labor unions'''
+*[[International Brotherhood of Electrical Workers]] Michigan<ref name=WMPB13/>
+*[[International Brotherhood of Teamsters]] Local 406<ref name=WMPB13/>
+*[[International Union of Painters and Allied Trades]] ''(post primary)''<ref name="WMPB29"/>
+*[[Laborers' International Union of North America]] Local 1098<ref name="Greene1">{{Cite web |last=King |first=Jon |date=October 31, 2025 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2025/10/31/your-weekly-michigan-political-brief-5/ |access-date=October 31, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref>
+*Michigan [[AFL-CIO]]<ref>{{Cite web |last=King |first=Jon |date=November 21, 2025 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2025/11/21/your-weekly-michigan-political-brief-8/ |access-date=November 21, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref>
+*Michigan Association of Police Organizations ''(post primary)''<ref name="WMPB30">{{Cite web |last=King |first=Jon |date=May 1, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/05/01/your-weekly-michigan-political-brief-30/ |access-date=May 1, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+*Michigan [[National Nurses United|Nurses Association]] ''(post primary)''<ref name="WMPB29">{{Cite web |last=King |first=Jon |date=April 24, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/04/24/your-weekly-michigan-political-brief-29/ |access-date=April 24, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+*Michigan Professional Fire Fighters Union<ref name="Greene1"/>
+*[[National Association of Social Workers]]-Michigan ''(post primary)''<ref name="WMPB30" />
+*[[United Association]] Local 85<ref name="Greene1"/>
+*[[United Food and Commercial Workers]] Locals 876 and 951<ref name=WMPB13/>
+
+'''Organizations'''
+*[[Giffords]]<ref name="WMPB16">{{Cite web |last=King |first=Jon |date=January 23, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/01/23/your-weekly-michigan-political-brief-16/ |access-date=January 23, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+*[[Michigan Association for Justice]]<ref name="WMPB16"/>
+*[[Michigan Democratic Party]] LGBT&A Caucus<ref name="WMPB16"/>
+*[[VoteVets.org|VoteVets]]<ref name="BeforePrimary"/>
+}}
+{{Endorsements box
+|title=Brandell Adams
+|list=
+'''Local officials'''
+*John McColgan, [[Saginaw County, Michigan|Sawinaw County]] prosecutor (2013–present)<ref name="BeforePrimary"/>
+*Lisa Ingram, [[Saginaw Charter Township, Michigan|Saginaw Township]] clerk (2024–present)<ref name="BeforePrimary"/>
+}}
+{{Endorsements box
+|title=William Marrone
+|list=
+'''Individuals'''
+*[[Nancy Grace]], former news anchor at [[HLN (TV network)|HLN]]<ref name="BeforePrimary"/>
+}}
+{{Endorsements box
+|title=Pamela Pugh
+|list=
+'''State legislators'''
+*[[Emily Dievendorf]], [[Michigan's 77th House of Representatives district|HD-77]] (2023–present)<ref name="state legislators"/>
+*[[Sylvia Santana]], [[Michigan's 2nd Senate district|SD-02]] (2019–present)<ref name="state legislators">{{Cite web |last=VanderMolen |first=Abigail |date=December 6, 2025 |title=Who's running for Michigan's 35th Senate? Ten candidates court voters ahead of special election |url=https://www.ourmidland.com/news/article/michigan-35th-senate-race-see-candidates-21227152.php |access-date=December 29, 2025 |website=[[Midland Daily News]] |language=en}}</ref>
+*[[Dylan Wegela]], [[Michigan's 26th House of Representatives district|HD-26]] (2023–present)<ref name="BeforePrimary"/>
+*[[Regina Weiss]], [[Michigan's 5th House of Representatives district|HD-5]] (2021–present)<ref name="BeforePrimary"/>
+*[[Jimmie Wilson Jr.]], [[Michigan's 32nd House of Representatives district|HD-32]] (2023–present)<ref name="BeforePrimary"/>
+
+'''Local officials'''
+*[[Gary L. Loster]], former mayor of [[Saginaw, Michigan|Saginaw]] (1993–2001)<ref name="BeforePrimary"/>
+*Joyce Seals, former mayor of [[Saginaw, Michigan|Saginaw]] (2007–2009<ref name="BeforePrimary"/>
+
+'''Organizations'''
+*[[314 Action]]<ref name="state legislators"/>
+*[[Michigan Democratic Party]] Progressive Caucus<ref name="state legislators"/>
+*Michigan [[Working Families Party]]<ref name="BeforePrimary"/>}}
+{{collapse bottom}}
+{{collapse top|title=Republican primary details
+}}
+
+==== Nominee ====
+*Jason Tunney, attorney<ref name="wm"/><ref name="gt"/>
+
+==== Eliminated in primary ====
+*Chadwick Twillman, businessman<ref name="ce"/>
+*Christian Velasquez, businessman<ref name="hh"/><ref name="ms">{{Cite web |last=Moon |first=Krista |date=2025-10-24 |title=2026 Candidates for Michigan Senate District 35 |url=https://michwomen.com/blog/2026-candidates-for-michigan-senate-district-35 |access-date=2025-11-14 |website=michwomen.com |language=en}}</ref>
+*Andrew Wendt, former [[Saginaw, Michigan|Saginaw]] city councilor<ref name="ha"/><ref>{{Cite web |last=Vandermolen |first=Abigail |date=November 5, 2025 |title=Meet 35th district senate candidate Andrew Carlos Wendt |url=https://www.ourmidland.com/news/article/michigan-35th-gop-hopeful-wendt-focuses-21140858.php |website=[[Midland Daily News]]}}</ref>
+
+==== Declined ====
+*[[Bill G. Schuette]], [[Michigan House of Representatives|state representative]] from the [[Michigan's 95th House of Representatives district|95th district]] (2023–present) ''(running for [[2026 Michigan House of Representatives election|re-election]])''<ref>{{cite news |last1=Chalk |first1=Dan |date=September 12, 2025 |title=Rep. Schuette will run for third state House term |url=https://www.ourmidland.com/news/article/rep-schuette-run-third-state-house-term-21045433.php |access-date=September 12, 2025 |work=[[Midland Daily News]]}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Jason Tunney
+|list=
+'''Statewide officials'''
+*[[Mike Cox (American politician)|Mike Cox]], former [[Michigan Attorney General|Michigan attorney general]] (2003–2011) and candidate for governor in [[2010 Michigan gubernatorial election|2010]] ''(post-primary)''<ref name="WMPB26">{{Cite web |last=King |first=Jon |date=April 3, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/04/03/your-weekly-michigan-political-brief-26/ |access-date=April 3, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+'''Organizations'''
+*[[National Federation of Independent Business|NFIB]] ''(post-primary)''<ref name="Michigan Brief Feb 13, 26">{{Cite web |last=King |first=Jon |date=February 13, 2026 |title=Your Weekly Michigan Political Brief|url=https://michiganadvance.com/2026/02/13/your-weekly-michigan-political-brief-19/ |access-date=February 13, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+}}
+{{Endorsements box
+|title=Christian Velasquez
+|list=
+'''U.S. representatives'''
+*[[Dave Camp]], former {{ushr|MI|4|MI-4}} (1991–2015)<ref name="state legislators"/>
+
+'''State legislators'''
+*[[Kevin Daley (politician)|Kevin Daley]], [[Michigan's 26th Senate district|SD-26]] (2019–present)<ref name="state legislators"/>
+*5 former state senators<ref name="state legislators"/>
+}}
+{{collapse bottom}}
+
+{{Election box begin no change
+|title=Democratic primary results<ref name="SpecialPrimaryResults">{{Cite web |date=February 3, 2026 |title=2026 Michigan Election Results - Special Primary |url=https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=2-3-2026 |access-date=February 15, 2026 |website=[[Michigan Secretary of State]]}}</ref>}}
+{{Election box winning candidate with party link no change
+|candidate=[[Chedrick Greene]]
+|party=Democratic Party (United States)
+|votes=16,085
+|percentage=60.40}}
+{{Election box candidate with party link no change
+|candidate=[[Pamela Pugh]]
+|party=Democratic Party (United States)
+|votes=7,373
+|percentage=27.69}}
+{{Election box candidate with party link no change
+|candidate=Martin Blank
+|party=Democratic Party (United States)
+|votes=1,188
+|percentage=4.46
+}}
+{{Election box candidate with party link no change
+|candidate=Serenity Hope Salak
+|party=Democratic Party (United States)
+|votes=712
+|percentage=2.67
+}}
+{{Election box candidate with party link no change
+|candidate=Brandell Adams
+|party=Democratic Party (United States)
+|votes=674
+|percentage=2.53
+}}
+{{Election box candidate with party link no change
+|candidate=William Morrone
+|party=Democratic Party (United States)
+|votes=599
+|percentage=2.25
+}}
+{{Election box total no change
+|votes=26631
+|percentage=100.0
+}}
+{{Election box end}}
+{{Election box begin no change
+|title=Republican primary results<ref name="SpecialPrimaryResults"/>}}
+{{Election box winning candidate with party link no change
+|candidate=Jason Tunney
+|party=Republican Party (United States)
+|votes=9,335
+|percentage=51.20
+}}
+{{Election box candidate with party link no change
+|candidate=Christian Velasquez
+|party=Republican Party (United States)
+|votes=7,735
+|percentage=42.43
+}}
+{{Election box candidate with party link no change
+|candidate=Chadwick Twillman
+|party=Republican Party (United States)
+|votes=690
+|percentage=3.78
+}}
+{{Election box candidate with party link no change
+|candidate=Andrew Wendt
+|party=Republican Party (United States)
+|votes=472
+|percentage=2.59
+}}
+{{Election box total no change
+|votes=18,232
+|percentage=100
+}}
+{{Election box end}}
+{{Election box begin no change
+|title=General election results<ref>{{Cite web |date=May 5, 2026 |title=2026 Michigan Election Results - Special General |url=https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=5-5-2026 |access-date=May 6, 2026 |website=[[Michigan Department of State|Michigan Secretary of State]]}}</ref>}}
+{{Election box winning candidate with party link no change
+|party=Democratic Party (United States)
+|candidate=[[Chedrick Greene]]
+|votes=36,583
+|percentage=58.88
+}}
+{{Election box candidate with party link no change
+|candidate=Jason Tunney
+|party=Republican Party (United States)
+|votes=24,491
+|percentage=39.42
+}}
+{{Election box candidate with party link no change
+|candidate=Ali Sledz
+|party=Libertarian Party (United States)
+|votes=1,058
+|percentage=1.70
+}}
+{{Election box total no change
+|votes=62,132
+|percentage=100.00
+}}
+{{Election box hold with party link no swing
+|winner=Democratic Party (United States)
+}}
+{{Election box end}}
+
+== Results summary ==
+† - Incumbent not seeking re-election or term-limited
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+!District
+!{{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=MI State Lege |url=https://docs.google.com/spreadsheets/d/1OZJjmikaEtOL5wn4IwhrdtEUIsgnhX2vs-jrYsQRkSw/edit?gid=0#gid=0 |access-date=July 16, 2026 |language=en}}</ref>
+!class="unsortable" |[[Incumbent]]
+! colspan="2" |Party
+!class="unsortable" |Elected senator
+! colspan="2" |Outcome
+|-
+|[[Michigan's 1st Senate district|1st]]
+| {{Shading PVI|D|51.8}}
+|[[Erika Geiss]]†
+| {{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+|
+|
+|-
+|[[Michigan's 2nd Senate district|2nd]]
+| {{Shading PVI|R|2.5}}
+|[[Sylvia Santana]]†
+|{{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+|
+|
+|-
+|[[Michigan's 3rd Senate district|3rd]]
+| {{Shading PVI|D|76.8}}
+|[[Stephanie Chang]]†
+| {{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+| 
+|
+|-
+|[[Michigan's 4th Senate district|4th]]
+| {{Shading PVI|D|0.1}}
+|[[Darrin Camilleri]]
+|{{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+|
+|
+|-
+|[[Michigan's 5th Senate district|5th]]
+| {{Shading PVI|D|14.9}}
+| colspan="3" |None {{Small|(open seat)}}
+| TBD
+|
+|
+|-
+|[[Michigan's 6th Senate district|6th]]
+| {{Shading PVI|D|77.7}}
+|[[Mary Cavanagh]]
+|{{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+|
+|
+|-
+|[[Michigan's 7th Senate district|7th]]
+| {{Shading PVI|D|36.2}}
+|[[Jeremy Moss]]†
+| {{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+| 
+|
+
+|-
+| rowspan="2" |[[Michigan's 8th Senate district|8th]]
+| rowspan="2"  {{Shading PVI|D|11.6}}
+|[[Mallory McMorrow]]†{{Efn|Redistricted into the 10th district}}
+|{{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+|
+|
+|-
+|[[Dayna Polehanki]]{{Efn|Redistricted from the 5th district}}
+| {{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+|
+|
+|-
+|[[Michigan's 9th Senate district|9th]]
+| {{Shading PVI|R|5.1}}
+|[[Michael Webber (politician)|Michael Webber]]
+| {{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+| 
+|
+|-
+|[[Michigan's 10th Senate district|10th]]
+| {{Shading PVI|D|30.5}}
+|[[Paul Wojno]]†
+|{{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+|
+|
+|-
+|[[Michigan's 11th Senate district|11th]]
+| {{Shading PVI|D|3.2}}
+|[[Veronica Klinefelt]]
+| {{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+| 
+|
+|-
+|[[Michigan's 12th Senate district|12th]]
+| {{Shading PVI|R|7.2}}
+|[[Kevin Hertel]]
+|{{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+|
+|
+|-
+|[[Michigan's 13th Senate district|13th]]
+| {{Shading PVI|R|1.7}}
+|[[Rosemary Bayer]]†
+| {{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+| 
+|
+|-
+|[[Michigan's 14th Senate district|14th]]
+| {{Shading PVI|D|9.7}}
+|[[Sue Shink]]
+|{{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+|
+|
+|-
+|[[Michigan's 15th Senate district|15th]]
+| {{Shading PVI|D|43.0}}
+|[[Jeff Irwin (politician)|Jeff Irwin]]†
+| {{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+|
+|
+|-
+|[[Michigan's 16th Senate district|16th]]
+| {{Shading PVI|R|30.0}}
+|[[Joe Bellino (politician)|Joe Bellino]]
+|{{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 17th Senate district|17th]]
+| {{Shading PVI|R|30.0}}
+|[[Jonathan Lindsey]]
+| {{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 18th Senate district|18th]]
+| {{Shading PVI|R|23.7}}
+|[[Thomas Albert (politician)|Thomas Albert]]
+|{{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 19th Senate district|19th]]
+| {{Shading PVI|D|17.1}}
+|[[Sean McCann (politician)|Sean McCann]]†
+| {{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+| 
+|
+|-
+|[[Michigan's 20th Senate district|20th]]
+| {{Shading PVI|R|16.5}}
+|[[Aric Nesbitt]]†
+|{{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 21st Senate district|21st]]
+| {{Shading PVI|D|12.3}}
+|[[Sarah Anthony]]
+| {{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+| 
+|
+|-
+|[[Michigan's 22nd Senate district|22nd]]
+| {{Shading PVI|R|24.0}}
+|[[Lana Theis]]†
+|{{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 23rd Senate district|23rd]]
+| {{Shading PVI|R|23.1}}
+|[[Jim Runestad]]†
+| {{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+| 
+|
+|-
+|[[Michigan's 24th Senate district|24th]]
+| {{Shading PVI|R|27.5}}
+|[[Ruth Johnson]]†
+|{{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 25th Senate district|25th]]
+| {{Shading PVI|R|37.3}}
+|[[Dan Lauwers]]†
+| {{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+| 
+|
+|-
+|[[Michigan's 26th Senate district|26th]]
+| {{Shading PVI|R|27.4}}
+|[[Kevin Daley (politician)|Kevin Daley]]†
+|{{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 27th Senate district|27th]]
+| {{Shading PVI|D|18.5}}
+|[[John Daniel Cherry]]
+| {{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+| 
+|
+|-
+|[[Michigan's 28th Senate district|28th]]
+| {{Shading PVI|D|9.5}}
+|[[Sam Singh]]†
+|{{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+|
+|
+|-
+|[[Michigan's 29th Senate district|29th]]
+| {{Shading PVI|D|25.9}}
+|[[Winnie Brinks]]†
+|{{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+|
+|
+|-
+|[[Michigan's 30th Senate district|30th]]
+| {{Shading PVI|D|4.5}}
+|[[Mark Huizenga]]
+|{{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 31st Senate district|31st]]
+| {{Shading PVI|R|18.6}}
+|[[Roger Victory]]†
+| {{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 32nd Senate district|32nd]]
+| {{Shading PVI|R|6.9}}
+|[[Jon Bumstead]]†
+|{{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 33rd Senate district|33rd]]
+| {{Shading PVI|R|34.7}}
+|[[Rick Outman]]†
+| {{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 34th Senate district|34th]]
+| {{Shading PVI|R|31.0}}
+|[[Roger Hauck]]
+|{{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 35th Senate district|35th]]
+| {{Shading PVI|D|0.9}}
+|[[Chedrick Greene]]
+|{{party color cell|Democratic Party (United States)}}
+|[[Michigan Democratic Party|Dem]]
+|TBD
+|
+|
+|-
+|[[Michigan's 36th Senate district|36th]]
+| {{Shading PVI|R|36.8}}
+|[[Michele Hoitenga]]
+|{{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 37th Senate district|37th]]
+| {{Shading PVI|R|10.7}}
+|[[John Damoose]]
+| {{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|
+|-
+|[[Michigan's 38th Senate district|38th]]
+| {{Shading PVI|R|18.1}}
+|[[Ed McBroom]]†
+|{{party color cell|Republican Party (United States)}}
+|[[Michigan Republican Party|Rep]]
+|TBD
+|
+|}
+
+== District 1 ==
+The incumbent Democrat [[Erika Geiss]], who was re-elected with 71.57% of the vote in 2022, is term-limited.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*[[Justin Onwenu]], [[Detroit]] director of Entrepreneurship and Economic Opportunity<ref name="Onwenu1">{{Cite web |last=Davidson |first=Kyle |date=September 30, 2025 |title=Detroit director of entrepreneurship and economic opportunity announces bid for state Senate |url=https://michiganadvance.com/briefs/detroit-director-of-entrepreneurship-and-economic-opportunity-announces-bid-for-state-senate/ |access-date=October 1, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+==== Eliminated in primary ====
+
+*[[Abraham Aiyash]], former majority leader of the [[Michigan House of Representatives]] (2023–2025) from the [[Michigan's 9th House of Representatives district|9th district]] (2020–2024)<ref>{{Cite web |last=Solis |first=Ben |date=February 9, 2026 |title=Progressive Abraham Aiyash makes his return to politics official with Michigan Senate bid |url=https://michiganadvance.com/briefs/progressive-abraham-aiyash-makes-his-return-to-politics-official-with-michigan-senate-bid/ |access-date=February 9, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Abraham Aiyash
+|list=
+;U.S. representatives
+*[[Rashida Tlaib]], {{ushr|MI|12|MI-12}} (2019–present)<ref name="WMPB42">{{Cite web |last=King |first=Jon |date=July 24, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/07/24/your-weekly-michigan-political-brief-42/ |access-date=July 24, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+;State legislators
+*[[Stephanie Young (politician)|Stephanie Young]], [[Michigan's 16th House of Representatives district|HD-16]] (2021–present)<ref name="WMPB42" />
+
+;Labor unions
+*[[American Federation of Teachers]]<ref name="WMPB42" />
+*[[International Brotherhood of Electrical Workers]] Local 58<ref name="WMPB42" />
+*[[Laborers' International Union of North America|LiUNA]] Local 1191<ref name="WMPB42" />
+*[[Michigan Education Association]]<ref name="WMPB42" />
+*Michigan [[National Nurses United|Nurses Association]]<ref name="WMPB42" />
+*Michigan [[International Association of Fire Fighters|Professional Fire Fighters Union]]<ref name="WMPB42" />
+*[[UNITE HERE]] Local 24<ref name="WMPB42" />
+
+;Organizations
+*[[Council on American-Islamic Relations]]<ref>{{Cite web |title=Michigan Primary Election 2026 |url=https://cairaction.org/michigan/ |access-date=June 17, 2026 |website=CAIR Action}}</ref>
+*[[Michigan Democratic Party]] Progressive Caucus<ref name=mdp-progressive>{{cite web|url=https://www.miprogressivecaucus.com/our-candidates|title=2026 MDP Convention Candidates|access-date=April 24, 2026}}</ref>
+*[[Emgage]] Action<ref name=emgage>{{cite web|url=https://emgageaction.org/endorsements/|title=See Our Endorsees|access-date=April 24, 2026}}</ref>
+}}
+
+{{Endorsements box
+|title=Justin Onwenu
+|list=
+;U.S. senators
+*[[Bernie Sanders]], [[Vermont]] (2007–present) ''(post-primary)''<ref>{{Cite web |last=King |first=Jon |date=August 14, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/08/14/your-weekly-michigan-political-brief-44/ |access-date=August 14, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+;U.S. representatives
+*[[Andy Levin]], {{ushr|MI|9|MI-9}} (2019–2023)<ref name="Onwenu1"/>
+
+;State legislators
+*[[Tyrone Carter (politician)|Tyrone Carter]], [[Michigan's 1st House of Representatives district|HD-1]] (2019–present)<ref name="Onwenu1"/>
+*[[Helena Scott (politician)|Helena Scott]], [[Michigan's 8th House of Representatives district|HD-8]] (2021–present)<ref name="Onwenu1"/>
+*[[Joe Tate (politician)|Joe Tate]], [[Michigan's 9th House of Representatives district|HD-9]] (2019–present)<ref name="Onwenu1"/>
+
+;Local officials
+*[[Warren Evans]], [[Wayne County, Michigan|Wayne County]] executive (2015–present)<ref>{{Cite web |last=King |first=Jon |date=December 12, 2025 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2025/12/12/your-weekly-michigan-political-brief-11/ |access-date=December 12, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref>
+*[[Mary Sheffield]], [[List of mayors of Detroit|mayor of Detroit]] (2026–present)<ref>{{Cite web |last=Robinson |first=Sam |date=July 1, 2026 |title=Sheffield Endorses Detroit Area Legislative Candidates |url=https://michiganchronicle.com/sheffield-endorses-detroit-area-legislative-candidates/ |access-date=July 2, 2026 |website=[[Michigan Chronicle]] |language=en-US}}</ref>
+
+;Labor unions
+*Michigan [[AFL-CIO]] ''(post-primary)''<ref name="WMPB45"/>
+
+;Organizations
+*[[Michigan Democratic Party]] Black Caucus<ref name="Onwenu1"/>
+*[[Run for Something]]<ref>{{Cite web |title=Justin Onwenu |url=https://directory.runforsomething.net/candidate/4d4529c903e810381421407810c8944d/onwenu-justin/ |access-date=December 19, 2025 |website=[[Run for Something]]}}</ref>
+
+;Newspapers
+*''[[Detroit Free Press]]'' ''(post-primary)''<ref name="FreepOct">{{Cite web |last= |first= |date=October 6, 2026 |title=Every Freep endorsement in Michigan election: Governor, SOS, AG, U.S. Senate, House, state Legislature, proposals |url=https://www.freep.com/story/opinion/editorials/2026/10/06/detroit-free-press-endorsements-november-3-election/92102815007/ |access-date=October 6, 2026 |website=[[Detroit Free Press]] |language=en-US}}</ref>
+*''[[Michigan Chronicle]]''<ref>{{Cite web |date=July 29, 2026 |title=Michigan Chronicle Endorsement: Justin Onwenu for Michigan's 1st State Senate District |url=https://michiganchronicle.com/michigan-chronicle-endorsement-justin-onwenu-for-michigans-1st-state-senate-district/ |access-date=July 29, 2026 |website=[[Michigan Chronicle]] |language=en-US}}</ref>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary">{{Cite web |date=August 4, 2026 |title=2026 Michigan Primary Election Results |url=https://mvic.sos.state.mi.us/votehistory/Index?type=C&electionDate=8-4-2026 |url-status=live |archive-url=https://ghostarchive.org/archive/WI2rS |archive-date=September 12, 2026 |access-date=August 6, 2026 |website=[[Michigan Department of State|Michigan Secretary of State]]}}</ref>}}
+{{Election box winning candidate with party link no change|candidate=[[Justin Onwenu]]|party=Democratic Party (United States)|votes=18,928|percentage=58.67}}
+{{Election box candidate with party link no change|candidate=[[Abraham Aiyash]]|party=Democratic Party (United States)|votes=13,336|percentage=41.33}}
+{{Election box total no change|votes=32,264|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Patrick O'Connell<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Patrick O'Connell|party=Republican Party (United States)|votes=4,060|percentage=100.00}}
+{{Election box total no change|votes=4,060|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 1st Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Justin Onwenu|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Patrick O'Connell|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 2 ==
+The incumbent Democrat [[Sylvia Santana]], who was re-elected with 67.99% of the vote in 2022, is term-limited.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*Abbas Alawieh, co-founder of the [[Uncommitted Movement]] and former chief of staff to [[Cori Bush]]<ref>{{Cite news |last=Vakil |first=Caroline |date=December 4, 2025 |title='Uncommitted' co-founder launches state Senate bid in Michigan |url=https://thehill.com/homenews/campaign/5633880-uncommitted-cofounder-michigan-senate/ |work=[[The Hill (newspaper)|The Hill]] |access-date=December 6, 2025}}</ref>
+
+==== Eliminated in primary ====
+
+*[[Erin Byrnes]], state representative from the [[Michigan's 15th House of Representatives district|15th district]] (2023–present)<ref>{{Cite web |date=February 20, 2026 |title=2026 Dearborn, Dearborn Heights Legislative Races Take Shape |url=https://arabamericannews.com/2026/02/20/dearborn-and-dearborn-heights-prepare-for-high-stakes-2026-michigan-legislature-races/ |access-date=April 23, 2026 |website=[[The Arab American News]]}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Abbas Alawieh
+|list=
+;U.S. senators
+*[[Bernie Sanders]], [[Vermont]] (2007–present) ''(Independent)''<ref>{{cite news |last=Corbett |first=Jessica|title=‘Building a Movement for the Future,’ Bernie Sanders Endorses 61 State and Local Progressives |url=https://www.commondreams.org/news/bernie-sanders-endorsement|access-date=May 16, 2026 |work=Common Dreams |date=May 15, 2026}}</ref>
+
+;Statewide officials
+*[[Gretchen Whitmer]], [[governor of Michigan]] (2019–present)<ref>{{Cite web |last=Vento |first=Sophia |date=August 5, 2026 |title=‘Uncommitted’ movement co-founder wins Democratic state Senate primary in Michigan |url=https://thehill.com/homenews/campaign/5999927-uncommited-movement-alawieh-wins-michigan-senate-primary/ |access-date=August 14, 2026 |website=[[The Hill (newspaper)|The Hill]]}}</ref>
+
+;Local officials
+*[[Warren Evans]], [[Wayne County, Michigan|Wayne County]] executive (2015–present)<ref>{{Cite web |last=Robinson |first=Sam |date=January 27, 2026 |title=Wayne County Executive Endorses Uncommitted Leader in Dearborn-Detroit State Senate Primary |url=https://michiganchronicle.com/wayne-county-executive-endorses-uncommitted-leader-in-dearborn-detroit-state-senate-primary/ |access-date=January 27, 2026 |website=[[Michigan Chronicle]] |language=en-US}}</ref>
+
+;Labor unions
+*Michigan [[AFL-CIO]] ''(post-primary)''<ref name="WMPB45"/>
+
+;Organizations
+*[[Michigan Democratic Party]] Progressive Caucus<ref name=mdp-progressive/>
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+
+;Newspapers
+*''[[Detroit Free Press]]'' ''(post-primary)''<ref name="FreepOct"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Abbas Alawieh|party=Democratic Party (United States)|votes=23,734|percentage=58.88}}
+{{Election box candidate with party link no change|candidate=[[Erin Byrnes]]|party=Democratic Party (United States)|votes=16,578|percentage=41.12}}
+{{Election box total no change|votes=40,312|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Harry Sawicki<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Harry Sawicki|party=Republican Party (United States)|votes=9,068|percentage=100.00}}
+{{Election box total no change|votes=9,068|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 2nd Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Abbas Alawieh|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Harry Sawicki|votes=|percentage=}}{{Election box candidate with party link no change|party=Working Class Party|candidate=Larry Betts|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 3 ==
+The incumbent Democrat [[Stephanie Chang]], who was re-elected with 85.67% of the vote in 2022, is term-limited.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*John Conyers III, hedge fund manager, candidate for [[Michigan's 13th congressional district]] in 2018's [[2018 Michigan's 13th congressional district special election|special]] and [[2018 United States House of Representatives elections in Michigan#District 13|regular]] elections, and son of former U.S. representative [[John Conyers]]<ref>{{Cite web |last=Smith |first=Nick |date=September 11, 2025 |title=Conyers III enters 3rd Senate District race |url=https://pro.stateaffairs.com/mi/news/john-conyers-iii-senate-bid |access-date=November 18, 2025 |website=State Affairs}}</ref>
+
+==== Eliminated in primary ====
+*Mohammed Alam<ref name="uc"/>
+*LeJuan Council<ref name="uc">{{Cite web |last=Benson |first=Jocelyn |date=November 30, 2025 |title=Unofficial Primary Election Candidate Listing |url=https://mi-boe.entellitrak.com/etk-mi-boe-prod/page.request.do?page=page.miboePublicReport&electionType=PRI&electionYear=2026 |access-date=November 30, 2025 |website=[[Michigan Department of State]]|archive-url=https://web.archive.org/web/20260728202311/https://mi-boe.entellitrak.com/etk-mi-boe-prod/page.request.do?page=page.miboePublicReport&electionType=PRI&electionYear=2026|archive-date=July 28, 2026|url-status=live}}</ref>
+*[[LaTanya Garrett]], former state representative from the [[Michigan's 7th House of Representatives district|7th district]] (2015–2021)<ref name="uc"/>
+*Korey Hall, Michigan director of Community Affairs<ref name=":0">{{Cite web |last=Robinson |first=Sam |date=2026-03-19 |title=This Detroit Mom is Running for Competitive Eastside State Senate Seat |url=https://michiganchronicle.com/this-detroit-mom-is-running-for-competitive-eastside-state-senate-seat/ |access-date=2026-03-24 |website=The Michigan Chronicle |language=en-US}}</ref>
+*Kimberly Hill Knott<ref name="uc"/>
+*[[Adam Hollier]], former state senator from the [[Michigan's 2nd Senate district|2nd district]] (2018–2022) and candidate for [[Michigan's 13th congressional district]] in [[2022 United States House of Representatives elections in Michigan#District 13|2022]] and [[2024 United States House of Representatives elections in Michigan#District 13|2024]] ''(previously ran for [[2026 United States House of Representatives elections in Michigan#District 13|congress]] and [[2026 Michigan Secretary of State election#Democratic convention|secretary of state]])<ref>{{Cite web |last=Solis|first=Ben|date=February 3, 2026|title=Adam Hollier out of secretary of state race, aims to rejoin Michigan Senate in 2026|url=https://michiganadvance.com/2026/02/03/adam-hollier-out-of-secretary-of-state-race-aims-to-rejoin-michigan-senate-in-2026/|access-date=February 3, 2026|website=[[Michigan Advance]]|language=en-US}}</ref>''
+*Gary Hunter<ref name="uc" />
+*Toinu Reeves<ref name="uc"/>
+*Abraham Shaw<ref name="uc"/>
+*Eboni Taylor, vice-president of Programs at Higher Heights for America PAC<ref name=":0" /><ref name="WMPB18">{{Cite web |last=King |first=Jon |date=February 6, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/02/06/your-weekly-michigan-political-brief-18/ |access-date=February 6, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+==== Withdrawn ====
+
+*Bobby Christian, activist and organizer<ref name="uc" />
+*Theodore Jones<ref name="uc" />
+*Rachel Udabe<ref name="uc" />
+
+==== Endorsements ====
+{{Endorsements box
+|title=John Conyers III
+|list=
+;Labor unions
+*Michigan [[AFL-CIO]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+{{Endorsements box
+|title=Korey Hall
+|list=
+;Statewide officials
+*[[Gretchen Whitmer]], [[governor of Michigan]] (2019–present)<ref>{{Cite web |last=Robinson |first=Sam |date=June 4, 2026 |title=East Side State Senate Candidate Endorsed by Gov. Whitmer |url=https://michiganchronicle.com/east-side-state-senate-candidate-endorsed-by-gov-whitmer/ |access-date=June 4, 2026 |website=[[Michigan Chronicle]] |language=en-US}}</ref>
+
+;State legislators
+*[[Amos O'Neal]], [[Michigan's 94th House of Representatives district|HD-94]] (2021–present)<ref name="Taylor" />
+
+;Local officials
+*[[Warren Evans]], [[Wayne County, Michigan|Wayne County]] executive (2015–present)<ref name="Taylor" />
+
+;Individuals
+*[[Horace Sheffield III]], pastor and talk show host<ref name="Taylor" />
+
+;Labor unions
+*Michigan Regional Council of [[United Brotherhood of Carpenters and Joiners of America|Carpenters and Millwrights]]<ref name="Taylor" />
+*[[International Brotherhood of Teamsters]] Local 214<ref name="Taylor" />
+
+;Newspapers
+*''[[Michigan Chronicle]]''<ref>{{Cite web |date=July 29, 2026 |title=Endorsement: Korey Hall Brings the Experience and Relationships to Move District 3 Forward |url=https://michiganchronicle.com/endorsement-korey-hall-brings-the-experience-and-relationships-to-move-district-3-forward/ |access-date=July 29, 2026 |website=[[Michigan Chronicle]] |language=en-US}}</ref>
+}}
+{{Endorsements box
+|title=Adam Hollier
+|list=
+;State legislators
+*[[Brian Banks (politician)|Brian Banks]], [[Michigan's 1st House of Representatives district|HD-1]] (2013–2017)<ref name="Taylor" />
+*[[LaMar Lemmons III]], [[Michigan's 3rd House of Representatives district|HD-3]] (1999–2003, 2005–2007)<ref name="Taylor">{{Cite web |last=Robinson |first=Sam |date=March 19, 2026 |title=This Detroit Mom is Running for Competitive Eastside State Senate Seat |url=https://michiganchronicle.com/this-detroit-mom-is-running-for-competitive-eastside-state-senate-seat/ |access-date=March 24, 2026 |website=Michigan Chronicle |language=en-US}}</ref>
+*[[Harvey Santana]], [[Michigan's 9th House of Representatives district|HD-9]] (2011–2016)<ref name="Taylor" />
+}}
+{{Endorsements box
+|title=Eboni Taylor
+|list=
+;U.S. senators
+*[[Bernie Sanders]], [[Vermont]] (2007–present) ''(Independent)''<ref>{{Cite web |last=King |first=Jon |date=May 15, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/05/15/your-weekly-michigan-political-brief-32/ |access-date=May 15, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+;U.S. representatives
+*[[Rashida Tlaib]], {{ushr|MI|12|MI-12}} (2019–present)<ref name="TaylorAlawieh">{{Cite web |last=Perkins |first=Tom |date=May 29, 2026 |title=Taylor, Alawieh seek to unite Black and Arab-American voters in Michigan Senate bids |url=https://michiganadvance.com/2026/05/29/taylor-alawieh-seek-to-unite-black-and-arab-american-voters-in-michigan-senate-bids/ |access-date=May 29, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+;State legislators
+*[[Stephanie Chang]], incumbent state senator (2019–present)<ref name="WMPB18"/>
+
+;Local officials
+*Adam Alharbi, mayor of [[Hamtramck, Michigan|Hamtramck]] (2026–present)<ref name="TaylorAlawieh"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=John Conyers III|party=Democratic Party (United States)|votes=9,426|percentage=24.40}}
+{{Election box candidate with party link no change|candidate=[[Adam Hollier]]|party=Democratic Party (United States)|votes=7,488|percentage=19.39}}
+{{Election box candidate with party link no change|candidate=Eboni Taylor|party=Democratic Party (United States)|votes=7,248|percentage=18.76}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Korey Hall|votes=4,225|percentage=10.94}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[LaTanya Garrett]]|votes=2,829|percentage=7.32}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Mohammad Alam|votes=2,179|percentage=5.64}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Toinu Reeves|votes=1,998|percentage=5.17}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Kimberly Hill Knott|votes=1,734|percentage=4.49}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Abraham Shaw|votes=517|percentage=1.34}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Gary Hunter|votes=494|percentage=1.28}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=LeJuan Council|votes=489|percentage=1.27}}
+{{Election box total no change|votes=38,627|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Mark Ashley Price<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Mark Ashley Price|party=Republican Party (United States)|votes=989|percentage=100}}
+{{Election box total no change|votes=989|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 3rd Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=John Conyers III|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Mark Ashley Price|votes=|percentage=}}{{Election box candidate with party link no change|party=Working Class Party|candidate=David Roehrig|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 4 ==
+The incumbent Democrat [[Darrin Camilleri]], who was elected with 55.34% of the vote in 2022, is seeking re-election.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*[[Darrin Camilleri]], incumbent state senator (2023–present)<ref name="rc"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Darrin Camilleri
+|list=
+;Organizations
+*[[Latino Victory|Latino Victory Fund]]<ref name="WMPB23"/>
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+
+;Newspapers
+*''[[Detroit Free Press]]'' ''(post-primary)''<ref name="FreepOct"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Darrin Camilleri]] (incumbent)|party=Democratic Party (United States)|votes=35,309|percentage=100}}
+{{Election box total no change|votes=35,309|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Marcie Grzywacz, [[Rockwood, Michigan|Rockwood]] city councilor (2023–present)<ref name="rc">{{Cite web |last=Smith |first=Nick |date=November 5, 2025 |title=Rockwood council member enters 4th Senate District race for GOP |url=https://pro.stateaffairs.com/mi/news/4th-senate-district-republican-entry |archive-url=https://web.archive.org/web/20251222231656/https://pro.stateaffairs.com/mi/news/4th-senate-district-republican-entry |archive-date=December 22, 2025 |access-date=December 6, 2025 |website=[[Capital News Service (Michigan)|Gongwer]] |language=en-US |url-status=bot: unknown}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Marcie Grzywacz
+|list=
+;Organizations
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Marcie Grzywacz|party=Republican Party (United States)|votes=18,602|percentage=100}}
+{{Election box total no change|votes=18,602|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 4th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Darrin Camilleri]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Marcie Grzywacz|votes=|percentage=}}{{Election box candidate with party link no change|party=Constitution Party (United States)|candidate=Beth Ann Socia|votes=|percentage=}}{{Election box candidate with party link no change|party=Working Class Party|candidate=Walter Willis|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 5 ==
+The incumbent Democrat [[Dayna Polehanki]], who was re-elected with 61.07% of the vote in 2022, is eligible for re-election but was moved into the 8th district as a result of redistricting.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*[[Matt Koleszar]], state representative from the [[Michigan's 22nd House of Representatives district|22nd district]] (2019–present)<ref>{{Cite web |last=Sergent|first=Katie|date=April 10, 2025 |title=Rep. Matt Koleszar announces campaign for Michigan Senate's open 5th District |url=https://wwmt.com/news/state/matt-koleszar-fifth-district-michigan-senate-campaign-politics-government-wayne-county-inkster-garden-city-state |access-date=July 1, 2025 |website=[[WWMT]]}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Matt Koleszar
+|list=
+;Newspapers
+*''[[Detroit Free Press]]'' ''(post-primary)''<ref name="FreepOct"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Matt Koleszar]]|party=Democratic Party (United States)|votes=41,595|percentage=100}}
+{{Election box total no change|votes=41,595|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Estelle Oliansky<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Estelle Oliansky|party=Republican Party (United States)|votes=15,796|percentage=100}}
+{{Election box total no change|votes=15,796|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 5th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Matt Koleszar]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Estelle Oliansky|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 6 ==
+The incumbent Democrat [[Mary Cavanagh]], who was elected with 68.01% of the vote in 2022, is eligible for re-election.
+
+=== Democratic primary ===
+
+==== Nominee ====
+*[[Mary Cavanagh]], incumbent state senator (2023–present)<ref name="uc"/>
+
+==== Eliminated in primary ====
+
+*Stephen Jensen<ref name="uc" />
+
+==== Endorsements ====
+{{Endorsements box
+|title=Mary Cavanagh
+|list=
+;Newspapers
+*''[[Detroit Free Press]]'' ''(post-primary)''<ref name="FreepOct"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Mary Cavanagh]] (incumbent)|party=Democratic Party (United States)|votes=37,383|percentage=85.70}}
+{{Election box candidate with party link no change|candidate=Stephen Jensen|party=Democratic Party (United States)|votes=6,240|percentage=14.30}}
+{{Election box total no change|votes=43,623|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Joi Pokerwinski<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Joi Pokerwinski|party=Republican Party (United States)|votes=2,278|percentage=100}}
+{{Election box total no change|votes=2,278|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 6th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Mary Cavanagh]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Joi Pokerwinski|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 7 ==
+The incumbent Democrat [[Jeremy Moss]], who was re-elected with 74.21% of the vote in 2022, is term-limited and [[2026 United States House of Representatives elections in Michigan#District 11|running for Congress]].
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*[[Jason Hoskins (politician)|Jason Hoskins]], state representative from the [[Michigan's 18th House of Representatives district|18th district]] (2023–present)<ref name="yw">{{Cite web |last=King |first=Jon |date=November 14, 2025 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2025/11/14/your-weekly-michigan-political-brief-7/ |access-date=November 14, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+==== Eliminated in primary ====
+*Shadia Martini, [[2022 Michigan House of Representatives election#District 54|2022]] and [[2024 Michigan House of Representatives election#District 54|2024]] nominee for [[Michigan's 54th House of Representatives district]]<ref name="uc"/>
+*Rakesh Ramakrishnan<ref name="uc"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Jason Hoskins
+|list=
+;Organizations
+*[[LGBTQ+ Victory Fund]]<ref>{{Cite web|url=https://victoryfund.org/news/lgbtq-victory-fund-endorses-18-new-candidates-in-june-for-2026-campaigns/|title=LGBTQ+ Victory Fund endorses 18 new candidates in June for 2026 campaigns|date=July 7, 2026|website=LGBTQ+ Victory Fund}}</ref>
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+
+;Newspapers
+*''[[Detroit Free Press]]'' ''(post-primary)''<ref name="FreepOct"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Jason Hoskins (politician)|Jason Hoskins]]|party=Democratic Party (United States)|votes=29,117|percentage=57.20}}
+{{Election box candidate with party link no change|candidate=Shadia Martini|party=Democratic Party (United States)|votes=17,040|percentage=33.48}}
+{{Election box candidate with party link no change|candidate=Rakesh Ramakrishnan|party=Democratic Party (United States)|votes=4,744|percentage=9.32}}
+{{Election box total no change|votes=50,901|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Anthony Paesano, attorney and nominee for [[Michigan's 19th House of Representatives district]] in [[2022 Michigan House of Representatives election#District 19|2022]]<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Anthony Paesano|party=Republican Party (United States)|votes=11,686|percentage=100}}
+{{Election box total no change|votes=11,686|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 7th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Jason Hoskins]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Anthony Paesano|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 8 ==
+The incumbent Democrat [[Mallory McMorrow]], who was re-elected with 78.94% of the vote in 2022, was retiring to [[2026 United States Senate election in Michigan|run for U.S. Senate]]. McMorrow suspended her campaign in July 2026.<ref name=":1" /> Fellow Democratic state senator [[Dayna Polehanki]] was moved into this district as a result of redistricting.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*[[Dayna Polehanki]], state senator from the [[Michigan's 5th Senate district|5th district]] (2019–present)<ref name="uc"/>
+
+==== Withdrawn ====
+*Dean Raymond Wojtowicz<ref name="uc" />
+
+==== Declined ====
+
+*[[Mallory McMorrow]], incumbent state senator (2019–present) ''([[2026 United States Senate election in Michigan|ran for U.S. Senate]])''<ref name=":1" />
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Dayna Polehanki]]|party=Democratic Party (United States)|votes=46,011|percentage=100}}
+{{Election box total no change|votes=46,011|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Kenneth D. Massey<ref name="uc"/>
+
+==== Disqualified ====
+*Jody White ''([[2026 Michigan Supreme Court election#U.S. Taxpayers Party convention|running for state supreme court]])''<ref name="uc" />
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Kenneth D. Massey|party=Republican Party (United States)|votes=22,002|percentage=100.00}}
+{{Election box total no change|votes=22,002|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 8th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Dayna Polehanki]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Kenneth D. Massey|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 9 ==
+The incumbent Republican [[Michael Webber (politician)|Michael Webber]], who was re-elected with 50.35% of the vote in 2022, is eligible for re-election.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*[[Michael Webber (politician)|Michael Webber]], incumbent state senator (2023–present)<ref name="MacombShake">{{Cite web |last=Cook |first=Jameson |date=April 25, 2026 |title=Shake up coming in state Senate while House could retain continuity in Macomb |url=https://www.macombdaily.com/2026/04/25/shake-up-coming-in-state-senate-while-house-could-retain-continuity-in-macomb/ |access-date=April 25, 2026 |website=[[The Macomb Daily]] |language=en-US|archive-url=https://web.archive.org/web/20260427061112/https://www.macombdaily.com/2026/04/25/shake-up-coming-in-state-senate-while-house-could-retain-continuity-in-macomb/|archive-date=April 27, 2026}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Michael Webber (politician)|Michael Webber]] (incumbent)|party=Republican Party (United States)|votes=20,148|percentage=100}}
+{{Election box total no change|votes=20,148|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+*Theresa Brooks, [[Troy, Michigan|Troy]] city councilor<ref name="MacombShake" />
+
+==== Eliminated in primary ====
+
+*Brendan Johnson, [[Oakland County Board of Commissioners|Oakland County commissioner]] from the 4th district (2023–present)<ref name="yw" />
+*Ren Nushaj<ref name="MacombShake" />
+
+==== Endorsements ====
+{{Endorsements box
+|title=Theresa Brooks
+|list=
+;Labor unions
+*Michigan [[AFL-CIO]] ''(post-primary)''<ref name="WMPB45"/>
+
+;Organizations
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+*[[Vote Mama]]<ref name="WMPB41">{{Cite web |last=King |first=Jon |date=July 17, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/07/17/your-weekly-michigan-political-brief-41/ |access-date=July 17, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+;Newspapers
+*''[[Detroit Free Press]]'' ''(post-primary)''<ref name="FreepOct"/>
+}}
+{{Endorsements box
+|title=Brendan Johnson
+|list=
+;Organizations
+*[[LGBTQ+ Victory Fund]]<ref>{{cite web |title=LGBTQ+ Victory Fund endorses 29 new candidates in May for 2026 campaigns|url=https://victoryfund.org/news/lgbtq-victory-fund-endorses-29-new-candidates-in-may-for-2026-campaigns/|date=June 1, 2026|access-date=June 27, 2026|website=LGBTQ+ Victory Fund}}</ref>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Theresa Brooks|party=Democratic Party (United States)|votes=17,487|percentage=46.73}}
+{{Election box candidate with party link no change|candidate=Brendan Johnson|party=Democratic Party (United States)|votes=11,243|percentage=30.05}}
+{{Election box candidate with party link no change|candidate=Ren Nushaj|party=Democratic Party (United States)|votes=8,690|percentage=23.22}}
+{{Election box total no change|votes=37,420|percentage=100.00}}
+{{Election box end}}
+
+=== Independents ===
+==== Nominee ====
+
+*Philippe M. Cicchini<ref>{{Cite web|title=Your Weekly Michigan Political Brief|url=https://michiganadvance.com/2026/01/30/your-weekly-michigan-political-brief-17/|website=[[Michigan Advance]]|date=January 30, 2026|access-date=January 30, 2026|language=en-US|first=Jon|last=King}}</ref>
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 9th Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Michael Webber (politician)|Michael Webber]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Theresa Brooks|votes=|percentage=}}{{Election box candidate with party link no change|party=Working Class Party|candidate=Jacob Schodowski|votes=|percentage=}}{{Election box candidate with party link no change|party=Independent politician|candidate=Philippe M. Cicchini|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 10 ==
+The incumbent Democrat [[Paul Wojno]], who was re-elected with 67.70% of the vote in 2022, is term-limited.
+
+=== Democratic primary ===
+
+==== Nominee ====
+*[[Natalie Price (politician)|Natalie Price]], state representative from the [[Michigan's 6th House of Representatives district|6th district]] (2023–present)<ref name="WMPB13">{{Cite web |last=King |first=Jon |date=December 26, 2025 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2025/12/26/your-weekly-michigan-political-brief-13/ |access-date=December 26, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+==== Eliminated in primary ====
+
+*Mark Anthony Murphy Jr.<ref name="MacombShake" />
+*Amanda Treppa, member of the [[Royal Oak, Michigan|Royal Oak]] Local Officers Compensation Committee<ref name="MacombShake" />
+
+==== Endorsements ====
+{{Endorsements box
+|title=Natalie Price
+|list=
+;Local officials
+*Michael Fournier, [[Royal Oak, Michigan|Royal Oak]] mayor (2016–present)<ref name=WMPB13/>
+
+;Labor unions
+*Michigan [[AFL-CIO]] ''(post-primary)''<ref name="WMPB45"/>
+
+;Newspapers
+*''[[Detroit Free Press]]'' ''(post-primary)''<ref name="FreepOct"/>
+}}
+{{Endorsements box
+|title=Amanda Treppa
+|list=
+;Local officials
+*[[Karen McDonald (politician)|Karen McDonald]], [[Oakland County, Michigan|Oakland County]] prosecutor (2021–present)<ref name="WMPB40">{{Cite web |last=King |first=Jon |date=July 10, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/07/10/your-weekly-michigan-political-brief-40/ |access-date=July 10, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+;Organizations
+*[[Michigan Democratic Party]] Progressive Caucus<ref name=mdp-progressive/>
+*[[Run for Something]]<ref>{{Cite web |title=Amanda Treppa |url=https://directory.runforsomething.net/candidate/7913347d61af78a9d29534d924ccdd8c/treppa-amanda/ |access-date=April 24, 2026|website=[[Run for Something]]}}</ref>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Natalie Price (politician)|Natalie Price]]|party=Democratic Party (United States)|votes=36,567|percentage=64.96}}
+{{Election box candidate with party link no change|candidate=Amanda Treppa|party=Democratic Party (United States)|votes=15,276|percentage=27.13}}
+{{Election box candidate with party link no change|candidate=Mark Anthony Murphy Jr.|party=Democratic Party (United States)|votes=4,451|percentage=7.91}}
+{{Election box total no change|votes=56,294|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Presumptive nominee ====
+*Michelle Nard, former [[Democratic Party (United States)|Democratic]] [[Macomb County Board of Commissioners|Macomb County commissioner]] from the 12th district (2021–2025)<ref name="MacombShake" />
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Michelle Nard|party=Republican Party (United States)|votes=11,424|percentage=100}}
+{{Election box total no change|votes=11,424|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 10th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Natalie Price (politician)|Natalie Price]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Michelle Nard|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 11 ==
+The incumbent Democrat [[Veronica Klinefelt]], who was elected with 52.69% of the vote in 2022, is eligible for re-election.
+
+=== Democratic primary ===
+==== Nominee ====
+*[[Veronica Klinefelt]], incumbent state senator (2023–present)<ref name="MacombShake" />
+
+==== Eliminated in primary ====
+
+*Joseph Hunt<ref name="MacombShake" />
+*Alysha Johnson<ref name="MacombShake" />
+
+==== Endorsements ====
+{{Endorsements box
+|title=Veronica Klinefelt
+|list=
+;Organizations
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+
+;Newspapers
+*''[[Detroit Free Press]]'' ''(post-primary)''<ref name="FreepOct"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Veronica Klinefelt]] (incumbent)|party=Democratic Party (United States)|votes=17,636|percentage=56.62}}
+{{Election box candidate with party link no change|candidate=Alysha Johnson|party=Democratic Party (United States)|votes=10,090|percentage=32.39}}
+{{Election box candidate with party link no change|candidate=Joseph Hunt|party=Democratic Party (United States)|votes=3,423|percentage=10.99}}
+{{Election box total no change|votes=31,149|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*Johnnie Townsend, 2025 candidate for [[Sterling Heights, Michigan|Sterling Heights]] city council and former nonprofit president<ref>{{Cite web |last= |first= |date=January 16, 2026 |title=Posthumus Not Seeking Re-Election; More Election News |url=https://home.mirs.news/post/posthumus-not-seeking-re-election-more-election-news |access-date=February 6, 2026 |website=[[Capital News Service (Michigan)|MIRS]] |language=en}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Johnnie Townsend|party=Republican Party (United States)|votes=14,476|percentage=100}}
+{{Election box total no change|votes=14,476|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 11th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Veronica Klinefelt]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Johnnie Townsend|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 12 ==
+The incumbent Democrat [[Kevin Hertel]], who was elected with 50.2% of the vote in 2022, is running for re-election.
+
+=== Democratic primary ===
+==== Nominee ====
+*[[Kevin Hertel]], incumbent state senator (2023–present)<ref>{{Cite web |title=Gongwer News Service-Michigan |url=https://www.gongwer.com/directories/bio.cfm?nameid=397201 |access-date=2025-10-31 |website=www.gongwer.com}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Kevin Hertel
+|list=
+;State legislators
+*[[Michigan's 31st House of Representatives district|Paul Gieleghem]], former [[Michigan's 31st House of Representatives district|HD-31]] (1999–2004) ''(post-primary)''<ref name="WMPB45"/>
+
+;Organizations
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+
+;Newspapers
+*''[[Detroit Free Press]]'' ''(post-primary)''<ref name="FreepOct"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Kevin Hertel]]|party=Democratic Party (United States)|votes=35,910|percentage=100}}
+{{Election box total no change|votes=35,910|percentage=100.00}}
+{{Election box end}}
+
+==== Republican primary ====
+
+==== Nominee ====
+*John Goldwater, businessman<ref name="MacombShake" /><ref name=":2">{{Cite web |last=LeBlanc |first=Beth |title=10 surprises, upsets in Michigan state House, Senate primaries |url=https://www.detroitnews.com/story/news/politics/elections/2026/08/05/michigan-could-elect-its-first-openly-transgender-state-rep/91150053007/ |access-date=August 10, 2026 |website=The Detroit News |language=en-US|date=August 5, 2026|archive-url=https://web.archive.org/web/20260807145501/https://www.detroitnews.com/story/news/politics/elections/2026/08/05/michigan-could-elect-its-first-openly-transgender-state-rep/91150053007/|archive-date=August 7, 2026}}</ref>
+
+==== Eliminated in primary ====
+
+*Joseph A. Backus<ref name="MacombShake" />
+*Patrick Biange<ref name="MacombShake" />
+*Eileen Tesch<ref name="MacombShake" />
+*Shelley Wright, businesswoman<ref name="rg">{{Cite web |last= |first= |date=October 17, 2025 |title=Republicans Got A Candidate In Competitive SD-12 |url=https://home.mirs.news/post/republicans-got-a-candidate-in-competitive-sd-12 |access-date=November 14, 2025 |website=MIRS |language=en}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=John Goldwater
+|list=
+;Organizations
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+{{Endorsements box
+|title=Shelley Wright
+|list=
+;State legislators
+*[[Pamela Hornberger]], former [[Michigan's 32nd House of Representatives district|HD-32]] (2017–2023)<ref name="rg"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=John Goldwater|party=Republican Party (United States)|votes=11,613|percentage=47.01}}
+{{Election box candidate with party link no change|candidate=Shelley Wright|party=Republican Party (United States)|votes=4,958|percentage=20.07}}
+{{Election box candidate with party link no change|candidate=Joseph Backus|party=Republican Party (United States)|votes=4,199|percentage=17.00}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Eileen Tesch|votes=2,763|percentage=11.19}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Patrick Bainge|votes=1,169|percentage=4.73}}
+{{Election box total no change|votes=24,702|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 12th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Kevin Hertel]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=John Goldwater|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 13 ==
+The incumbent Democrat [[Rosemary Bayer]], who was re-elected with 57.17% in 2022, is retiring.
+
+=== Democratic primary ===
+
+==== Nominee ====
+*Sean Carlson, [[Oakland County, Michigan|Oakland County]] deputy executive<ref name="Carlson">{{Cite web |last=Wethington |first=Paula |date=August 21, 2025 |title=Sean Carlson announces campaign for Michigan Senate District 13 |url=https://www.cbsnews.com/detroit/news/sean-carlson-campaign-michigan-senate-district-13/ |access-date=September 11, 2025 |website=[[WWJ-TV|CBS Detroit]]}}</ref>
+
+==== Eliminated in primary ====
+*DC Anderson<ref name="uc"/>
+*Cecil George<ref name="uc"/>
+
+==== Declined ====
+
+*[[Rosemary Bayer]], incumbent state senator (2019–present)<ref name="bw"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Sean Carlson
+|list=
+;State legislators
+*[[Rosemary Bayer]], incumbent state senator (2019–present)<ref name="Carlson"/>
+
+;Organizations
+*Michigan Association of Police Organizations PAC ''(post-primary)''<ref name="WMPB52">{{Cite web |last=King |first=Jon |date=October 9, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/10/09/your-weekly-michigan-political-brief-52/ |access-date=October 9, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+*[[Small Business Association of Michigan|Small Biz PAC]] ''(post-primary)''<ref name="WMPB52"/>
+
+;Newspapers
+*''[[Detroit Free Press]]'' ''(post-primary)''<ref name="FreepOct"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Sean Carlson|party=Democratic Party (United States)|votes=23,218|percentage=60.08}}
+{{Election box candidate with party link no change|candidate=Cecil George|party=Democratic Party (United States)|votes=10,742|percentage=27.79}}
+{{Election box candidate with party link no change|candidate=DC Anderson|party=Democratic Party (United States)|votes=4,688|percentage=12.13}}
+{{Election box total no change|votes=38,648|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*[[Ryan Berman]], former state representative from the [[Michigan's 39th House of Representatives district|39th district]] (2019–2022)<ref>{{Cite web |last=King |first=Jon |date=November 7, 2025 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2025/11/07/your-weekly-michigan-political-brief-6/ |access-date=November 7, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Ryan Berman
+|list=
+;Organizations
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Ryan Berman]]|party=Republican Party (United States)|votes=21,591|percentage=100}}
+{{Election box total no change|votes=21,591|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 13th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Sean Carlson|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Ryan Berman|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 14 ==
+The incumbent Democrat, [[Sue Shink]], who was re-elected with 55.80% of the vote in 2022, is running for re-election.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*[[Sue Shink]], incumbent state senator (2023–present)<ref name="EMILYsList1">{{Cite web |last=Davidson |first=Kyle |date=October 28, 2025 |title=EMILYs List backs seven Dems in effort to preserve Michigan Senate Majority and flip the House |url=https://michiganadvance.com/?post_type=briefs&p=97844 |access-date=October 29, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Sue Shink
+|list=
+;Organizations
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Sue Shink]] (incumbent)|party=Democratic Party (United States)|votes=43,462|percentage=100}}
+{{Election box total no change|votes=43,462|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Tawn Shawnelle Beliger<ref name="uc"/>
+
+==== Withdrawn ====
+*Brandon Bradley<ref name="uc"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Sue Shink
+|list=
+;Organizations
+*[[EMILYs List]]<ref name="EMILYsList1"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Tawn Shawnelle Beliger|party=Republican Party (United States)|votes=19,659|percentage=100}}
+{{Election box total no change|votes=19,659|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 14th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Sue Shink]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Tawn Shawnelle Beliger|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 15 ==
+The incumbent Democrat [[Jeff Irwin (politician)|Jeff Irwin]], who was re-elected with 74.15% of the vote in 2022, is term-limited.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*[[Felicia Brabec]], state representative from the [[Michigan's 33rd House of Representatives district|33rd district]] (2021–2025)<ref>{{Cite web |last=Meerschaert |first=Kevin |date=March 7, 2025 |title=Felicia Brabec kicks off 2026 bid for Michigan Senate |url=https://www.wemu.org/wemu-news/2025-03-07/felicia-brabec-kicks-off-2026-bid-for-michigan-senate |access-date=April 25, 2025 |website=[[WEMU]]}}</ref>
+
+==== Eliminated in primary ====
+*Michael White<ref name="uc"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Felicia Brabec
+|list=
+;Organizations
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Felicia Brabec]]|party=Democratic Party (United States)|votes=43,000|percentage=75.86}}
+{{Election box candidate with party link no change|candidate=Michael White|party=Democratic Party (United States)|votes=13,685|percentage=24.14}}
+{{Election box total no change|votes=56,685|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Jason Rogers<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Jason Rogers|party=Republican Party (United States)|votes=10,633|percentage=100}}
+{{Election box total no change|votes=10,633|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 15th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Felicia Brabec]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Jason Rogers|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 16 ==
+The incumbent Republican [[Joe Bellino (politician)|Joe Bellino]], who was elected with 65.01% of the vote in 2022, is eligible for re-election.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*[[Joe Bellino (politician)|Joe Bellino]], incumbent state senator (2023–present)<ref>{{Cite web|title=State Sen. Bellino Running for Reelection|url=https://www.wlen.com/2026/01/26/state-sen-bellino-running-for-reelection/|website=WLEN-FM Radio 103.9|access-date=January 29, 2026|language=en-US|date=January 26, 2026}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Joe Bellino (politician)|Joe Bellino]]|party=Republican Party (United States)|votes=26,257|percentage=100}}
+{{Election box total no change|votes=26,257|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+*Deandre Barnes<ref name="uc"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Deandre Barnes
+|list=
+;Organizations
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Deandre Barnes|party=Democratic Party (United States)|votes=21,746|percentage=100}}
+{{Election box total no change|votes=21,746|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 16th Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Joe Bellino]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Deandre Barnes|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 17 ==
+The incumbent Republican [[Jonathan Lindsey]], who was elected with 65.39% of the vote in 2022, is eligible for re-election.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*[[Jonathan Lindsey]], incumbent state senator (2023–present)<ref name="uc" />
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Jonathan Lindsey]] (incumbent)|party=Republican Party (United States)|votes=26,515|percentage=100}}
+{{Election box total no change|votes=26,515|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*Ashleigh Baker<ref name="uc" />
+
+==== Eliminated in primary ====
+
+*Mike Jones<ref name="uc" />
+*Brett Muchow<ref name="uc" />
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Ashleigh Baker|party=Democratic Party (United States)|votes=11,166|percentage=55.25}}
+{{Election box candidate with party link no change|candidate=Brett Muchow|party=Democratic Party (United States)|votes=5,174|percentage=25.60}}
+{{Election box candidate with party link no change|candidate=Mike Jones|party=Democratic Party (United States)|votes=3,871|percentage=19.15}}
+{{Election box total no change|votes=20,211|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 17th Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Jonathan Lindsey]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Ashleigh Baker|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 18 ==
+The incumbent Republican [[Thomas Albert (politician)|Thomas Albert]], who was elected with 61.96% of the vote in 2022, is eligible for re-election.
+
+=== Republican primary ===
+
+==== Nominee ====
+*[[Thomas Albert (politician)|Thomas Albert]], incumbent state senator (2023–present)<ref name="uc" />
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Thomas Albert (politician)|Thomas Albert]] (incumbent)|party=Republican Party (United States)|votes=28,587|percentage=100}}
+{{Election box total no change|votes=28,587|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+*Anthony Pennock<ref name="uc"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Anthony Pennock
+|list=
+;Labor unions
+*Michigan [[AFL-CIO]] ''(post-primary)''<ref name="WMPB45"/>}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Anthony Pennock|party=Democratic Party (United States)|votes=25,671|percentage=100}}
+{{Election box total no change|votes=25,671|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 18th Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Thomas Albert (politician)|Thomas Albert]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Anthony Pennock|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 19 ==
+The incumbent Democrat [[Sean McCann (politician)|Sean McCann]], who was re-elected with 59.79% of the vote in 2022, is term-limited and running for [[2026 United States House of Representatives elections in Michigan#District 4|U.S. House]].
+
+=== Democratic primary ===
+
+==== Nominee ====
+*[[Julie Rogers (politician)|Julie Rogers]], state representative from the [[Michigan's 41st House of Representatives district|41st district]] (2021–present)<ref>{{cite news |last1=Arney |first1=Michael |title=State Representative Julie Rogers running for state Senate |url=https://wkzo.com/2025/07/22/816791/ |access-date=July 22, 2025 |work=[[WKZO (AM)|WKZO]] |date=July 22, 2025 |language=en}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Julie Rogers
+|list=
+;Organizations
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Julie Rogers (politician)|Julie Rogers]]|party=Democratic Party (United States)|votes=43,446|percentage=100}}
+{{Election box total no change|votes=43,446|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Shaun Young<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Shaun Young|party=Republican Party (United States)|votes=18,149|percentage=100}}
+{{Election box total no change|votes=18,149|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 19th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Julie Rogers (politician)|Julie Rogers]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Shaun Young|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 20 ==
+The incumbent Republican Minority Leader [[Aric Nesbitt]], who was re-elected with 60.95% of the vote in 2022, is term-limited.
+
+=== Republican primary ===
+
+==== Nominee ====
+*Chris Moraitis, attorney<ref>{{Cite news |last=Stevens |first=Gary |date=September 30, 2025 |title=Kleinjans, Moraitis Announce State Senate Aspirations |url=https://whtc.com/2025/09/30/kleinjans-moraitis-announce-state-senate-aspirations/ |access-date=November 18, 2025 |work=WHTC}}</ref>
+
+==== Eliminated in primary ====
+*Curtis Clark<ref name="uc"/>
+*Kenny Clevenger, [[Casco Township, Allegan County, Michigan|Casco Township]] treasurer (2021–present) and former [[Allegan County, Michigan|Allegan County]] Republican party chairman (2022–2025)<ref>{{Cite news |date=August 21, 2025 |title=Clevenger to run for Michigan Senate District 20 |url=https://www.heraldpalladium.com/communities/south_haven/clevenger-to-run-for-michigan-senate-district-20/article_f40f3cbf-b4da-5e0d-963c-eb42022481f3.html |access-date=September 11, 2025 |work=[[The Herald-Palladium]]}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Chris Moraitis
+|list=
+;Organizations
+*Michigan Chamber of Commerce ''(post-primary)''<ref name="WMPB45"/>
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Chris Moraitis|party=Republican Party (United States)|votes=12,716|percentage=42.59}}
+{{Election box candidate with party link no change|candidate=Kenny Clevenger|party=Republican Party (United States)|votes=12,527|percentage=41.96}}
+{{Election box candidate with party link no change|candidate=Curtis Clark|party=Republican Party (United States)|votes=4,611|percentage=15.45}}
+{{Election box total no change|votes=29,854|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*Dale Murney<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Dale Murney|party=Democratic Party (United States)|votes=26,946|percentage=100}}
+{{Election box total no change|votes=26,946|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 20th Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Chris Moraitis|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Dale Murney|votes=|percentage=}}{{Election box candidate with party link no change|party=Green Party of the United States|candidate=Shamara Clay|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 21 ==
+The incumbent Democrat [[Sarah Anthony]], who was elected with 60.29% of the vote in 2022, is eligible for re-election.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*[[Sarah Anthony]], incumbent state senator (2023–present)<ref name="uc" />
+
+==== Endorsements ====
+{{Endorsements box
+|title=Sarah Anthony
+|list=
+;Organizations
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Sarah Anthony]] (incumbent)|party=Democratic Party (United States)|votes=41,633|percentage=100}}
+{{Election box total no change|votes=41,633|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Josh Burns<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Josh Burns|party=Republican Party (United States)|votes=17,770|percentage=100}}
+{{Election box total no change|votes=17,770|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 21st Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Sarah Anthony]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Josh Burns|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 22 ==
+The incumbent Republican, [[Lana Theis]], who was re-elected with 60.68% of the vote in 2022, is term-limited.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*Mike Murphy, [[Livingston County, Michigan|Livingston County]] sheriff (2017–present)<ref>{{Cite news |last=Wellington |first=Paula |date=March 25, 2025 |title=Mike Murphy announces candidacy for Michigan state Senate seat |url=https://www.cbsnews.com/detroit/news/livingston-county-sheriff-mike-murphy-michigan-senate/ |access-date=April 25, 2025 |work=[[WWJ-TV|CBS Detroit]]}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Mike Murphy
+|list=
+;Organizations
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Mike Murphy|party=Republican Party (United States)|votes=33,990|percentage=100}}
+{{Election box total no change|votes=33,990|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*Rob Hower, small business owner<ref>{{Cite web |last=Rajkovic |first=Nik |date=September 30, 2025 |title=Democrat Rob Hower Seeks MI's 22nd State Senate Seat |url=https://whmi.com/news/article/democrat-rob-hower-seeks-mis-22nd-state-senate-seat |access-date=October 11, 2025 |website=[[WHMI-FM]]}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Rob Hower|party=Democratic Party (United States)|votes=31,050|percentage=100}}
+{{Election box total no change|votes=31,050|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 22nd Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Mike Murphy|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Rob Hower|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 23 ==
+The incumbent Republican, [[Jim Runestad]], who was re-elected with 59.38% of the vote in 2022, is term-limited.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*[[Donni Steele]], state representative from the [[Michigan's 54th House of Representatives district|54th district]] (2021–present)<ref>{{Cite web |last=Davidson |first=Kyle |title=Steele files to run for open state Senate seat, leaving House seat vulnerable |url=https://michiganadvance.com/briefs/steele-files-to-run-for-open-state-senate-seat-leaving-house-seat-vulnerable/ |access-date=August 24, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+==== Eliminated in primary ====
+*Daniel Lawless<ref name="uc"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Donni Steele
+|list=
+;Organizations
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Donni Steele]]|party=Republican Party (United States)|votes=23,150|percentage=62.00}}
+{{Election box candidate with party link no change|candidate=Daniel Lawless|party=Republican Party (United States)|votes=14,188|percentage=38.00}}
+{{Election box total no change|votes=37,338|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+*Greg Hill<ref name="uc"/>
+
+==== Eliminated in primary ====
+
+*Margarette Gupta<ref name="uc" />
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Greg Hill|party=Democratic Party (United States)|votes=18,471|percentage=56.41}}
+{{Election box candidate with party link no change|candidate=Margarette Gupta|party=Democratic Party (United States)|votes=14,273|percentage=43.59}}
+{{Election box total no change|votes=32,744|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 23rd Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Donni Steele]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Greg Hill|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 24 ==
+The incumbent Republican, [[Ruth Johnson]], who was re-elected with 65.80% of the vote in 2022, is term-limited.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*[[Doug Wozniak]], state representative from the [[Michigan's 59th House of Representatives district|59th district]] (2023–present)<ref name=":10">{{Cite web |last=Smith |first=Nick |date=February 6, 2026 |title=Wozniak announces run for open 24th Senate seat |url=https://www.gongwer.com/news/?article_ID=650250105 |access-date=March 4, 2026 |website=[[Capital News Service (Michigan)|Gongwer]] |language=en-US}}</ref>
+
+==== Eliminated in primary ====
+
+*[[Terence Mekoski]], former state representative from the [[Michigan's 36th House of Representatives district|36th district]] (2022–2023)<ref name="MacombShake" />
+
+==== Endorsements ====
+{{Endorsements box
+|title=Doug Wozniak
+|list=
+;Organizations
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+
+;Newspapers
+*''[[Detroit Free Press]]'' ''(post-primary)''<ref name="FreepOct"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Doug Wozniak]]|party=Republican Party (United States)|votes=20,829|percentage=69.60}}
+{{Election box candidate with party link no change|candidate=[[Terence Mekoski]]|party=Republican Party (United States)|votes=9,099|percentage=30.40}}
+{{Election box total no change|votes=29,928|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+*Edlira Sako, nominee for [[Macomb County Board of Commissioners]]' 7th district in 2024<ref name="MacombShake" />
+
+==== Eliminated in primary ====
+
+*Frank Borsellino, candidate for [[Macomb County Board of Commissioners]]' 7th district in 2024<ref name="MacombShake" />
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Edlira Sako|party=Democratic Party (United States)|votes=14,592|percentage=52.62}}
+{{Election box candidate with party link no change|candidate=Frank Borsellino|party=Democratic Party (United States)|votes=13,141|percentage=47.38}}
+{{Election box total no change|votes=27,733|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 24th Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Doug Wozniak]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Edlira Sako|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 25 ==
+The incumbent Republican, [[Dan Lauwers]], who was re-elected with 66.83% of the vote in 2022, is term-limited.
+
+=== Republican primary ===
+
+==== Nominee ====
+*[[Andrew Beeler]], former state representative from the [[Michigan's 64th House of Representatives district|64th district]] (2021–2024)<ref name="MacombShake" />
+
+==== Eliminated in primary ====
+
+*[[Gary Eisen]], former state representative from the [[Michigan's 81st House of Representatives district|81st district]] (2021–2023)<ref name="MacombShake" />
+*John Mahaney, perennial candidate<ref name="MacombShake" />
+*Randy Schultz, 2024 candidate for [[Mussey Township, Michigan|Mussey Township]] supervisor<ref name="MacombShake" />
+
+==== Endorsements ====
+{{Endorsements box
+|title=Andrew Beeler
+|list=
+;Organizations
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Andrew Beeler]]|party=Republican Party (United States)|votes=21,918|percentage=62.21}}
+{{Election box candidate with party link no change|candidate=[[Gary Eisen]]|party=Republican Party (United States)|votes=6,365|percentage=18.07}}
+{{Election box candidate with party link no change|candidate=Randy Schultz|party=Republican Party (United States)|votes=5,221|percentage=14.82}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=John Mahaney|votes=1,727|percentage=4.90}}
+{{Election box total no change|votes=35,231|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+*April Osentowski<ref name="MacombShake" />
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=April Osentowski|party=Democratic Party (United States)|votes=22,694|percentage=100}}
+{{Election box total no change|votes=22,694|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 25th Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Andrew Beeler]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=April Osentoski|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 26 ==
+The incumbent Republican, [[Kevin Daley (politician)|Kevin Daley]], who was re-elected with 62.45% of the vote in 2022, is term-limited.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*[[Matthew Bierlein]], state representative from the [[Michigan's 97th House of Representatives district|97th district]] (2023–present)<ref>{{Cite web |date=January 7, 2026 |title=State Rep. Matthew Bierlein announces bid for Michigan Senate seat |url=https://www.mlive.com/news/saginaw-bay-city/2026/01/state-rep-matthew-bierlein-announces-bid-for-michigan-senate-seat.html |access-date=January 9, 2026 |website=mlive |language=en}}</ref>
+
+==== Eliminated in primary ====
+
+*Daltson Atwell, landscaping contractor ''([[2026 United States House of Representatives elections in Michigan#District 9|previously ran for U.S. House of Representatives]])''<ref>{{Cite web |last=Jeltema |first=Ryan |date=January 19, 2026 |title=Small business owner from Birch Run campaigning for Michigan Senate |url=https://www.abc12.com/news/politics/small-business-owner-from-birch-run-campaigning-for-michigan-senate/article_38413488-1c2a-4ced-8f51-5e38c9d440f5.html |access-date=January 21, 2026 |website=[[WJRT-TV|WJRT]] |language=en}}</ref>
+*Gabriel Lossing, farmer and veteran<ref>{{Cite web |last=Jeltema |first=Ryan |date=January 26, 2026 |title=Young farmer from Lapeer County announces State Senate campaign |url=https://www.abc12.com/news/local/young-farmer-from-lapeer-county-announces-state-senate-campaign/article_5b9870fe-b003-4471-baa6-4bae9fa04c0f.html |access-date=January 28, 2026 |website=[[WJRT-TV|WJRT]] |language=en}}</ref>
+*Candice Miller, retired businesswoman and [[2022 United States House of Representatives elections in Michigan|2022]] candidate for the [[United States House of Representatives|House of Representatives]]<ref name="vr">{{Cite web |last=Jeltema |first=Ryan |date=February 25, 2026 |title=Veteran and retired teacher joins 26th District State Senate race |url=https://www.abc12.com/news/local/veteran-and-retired-teacher-joins-26th-district-state-senate-race/article_ea161a2e-2312-48a8-880d-7ac9de35716c.html |access-date=February 25, 2026 |website=[[WJRT-TV|WJRT]] |language=en}}</ref>
+*James Graham<ref name="uc" />
+
+==== Endorsements ====
+{{Endorsements box
+|title=Matthew Bierlein
+|list=
+;Organizations
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Matthew Bierlein]]|party=Republican Party (United States)|votes=14,183|percentage=42.99}}
+{{Election box candidate with party link no change|candidate=Gabriel Lossing|party=Republican Party (United States)|votes=8,154|percentage=24.71}}
+{{Election box candidate with party link no change|candidate=Daltson Atwell|party=Republican Party (United States)|votes=5,559|percentage=16.85}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Candice Miller|votes=3,766|percentage=11.41}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=James Graham|votes=1,331|percentage=4.03}}
+{{Election box total no change|votes=32,993|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*Brendan J. Johnson<ref>{{Cite web |last=Jeltema |first=Ryan |date=February 27, 2026 |title=Bridgeport Democrat announces campaign for 26th District State Senate |url=https://www.abc12.com/news/local/bridgeport-democrat-announces-campaign-for-26th-district-state-senate/article_4ac26ce3-ea12-41ac-96d5-47e3af918762.html |access-date=March 2, 2026 |website=[[WJRT-TV|WJRT]] |language=en}}</ref>
+
+==== Eliminated in primary ====
+
+*Martin Cousineau<ref name="uc"/>
+
+==== Withdrawn ====
+
+*John Hall, veteran and retired teacher<ref name="uc" />
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Brendan J. Johnson|party=Democratic Party (United States)|votes=15,849|percentage=56.98}}
+{{Election box candidate with party link no change|candidate=Martin Cousineau|party=Democratic Party (United States)|votes=11,968|percentage=43.02}}
+{{Election box total no change|votes=27,817|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 26th Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Matthew Bierlein]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Brendan J. Johnson|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 27 ==
+The incumbent Democrat [[John Daniel Cherry]], who was elected with 64.09% of the vote in 2022, is eligible for re-election.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*[[John Daniel Cherry]], incumbent state senator (2023–present)<ref name="uc" />
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[John Daniel Cherry]] (incumbent)|party=Democratic Party (United States)|votes=36,352|percentage=100}}
+{{Election box total no change|votes=36,352|percentage=100.00}}
+{{Election box end}}
+
+===Republican primary ===
+
+==== Nominee ====
+
+*Bill Bain, [[Flushing Township, Michigan|Flushing Township]] trustee<ref>{{Cite web |last=Campbell |first=Madeline |date=October 23, 2025 |title=Flushing Township Trustee Bill Bain announces run for Senate seat |url=https://geneseecountyview.com/articles/geneseecountyview-front-page/flushing-township-trustee-bill-bain-announces-run-for-senate-seat/ |access-date=November 18, 2025 |website=Genesee County View}}</ref>
+
+==== Eliminated in primary ====
+
+*Tammy Parillo
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Bill Bain|party=Republican Party (United States)|votes=8,364|percentage=64.12}}
+{{Election box candidate with party link no change|candidate=Tammy Parillo|party=Republican Party (United States)|votes=4,680|percentage=35.88}}
+{{Election box total no change|votes=13,044|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 27th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[John Daniel Cherry]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Bill Bain|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 28 ==
+The incumbent Democrat [[Sam Singh]], who was elected with 55.80% of the vote in 2022, is retiring.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*Rashida Harrison, assistant professor at [[Michigan State University]]<ref name=":2" />
+
+==== Eliminated in primary ====
+
+*Ted Kilvington<ref name="uc"/>
+*Robert Orlando Pena<ref name="uc"/>
+*Mark Polsdofer, [[Ingham County, Michigan|Ingham County]] commissioner from the 14th district (2019–present)<ref name="ss"/>
+
+==== Declined ====
+
+*[[Sam Singh]], incumbent state senator (2023–present)<ref name="ss"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Rashida Harrison
+|list=
+;Organizations
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Rashida Harrison|party=Democratic Party (United States)|votes=17,723|percentage=41.76}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Mark Polsdofer|votes=16,078|percentage=37.88}}
+{{Election box candidate with party link no change|candidate=Robert Pena|party=Democratic Party (United States)|votes=4,969|percentage=11.71}}{{Election box candidate with party link no change|candidate=Ted Kilvington|party=Democratic Party (United States)|votes=3,672|percentage=8.65}}
+{{Election box total no change|votes=42,442|percentage=100.00}}
+{{Election box end}}
+
+=== Republican Primary===
+
+==== Nominee ====
+*Julie DeRose<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Julie DeRose|party=Republican Party (United States)|votes=19,287|percentage=100}}
+{{Election box total no change|votes=19,287|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 28th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Rashida Harrison|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Julie DeRose|votes=|percentage=}}{{Election box candidate with party link no change|party=Libertarian Party (United States)|candidate=Brandon Crabill|votes=|percentage=}}{{Election box candidate with party link no change|party=Working Class Party|candidate=Wes Peterson|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 29 ==
+The incumbent Democratic Majority Leader [[Winnie Brinks]], who was re-elected with 60.30% of the vote in 2022, is term-limited.
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*Abbie Groff-Blaszak, [[East Grand Rapids, Michigan|East Grand Rapids]] city commissioner<ref name="uc"/>
+
+==== Eliminated in primary ====
+*Ivan Diaz, former [[Kent County, Michigan|Kent County]] [[County commission|commissioner]] (2023–2025)<ref name="wm">{{Cite web |last=King |first=Jon |date=September 26, 2025 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2025/09/26/the-advance-at-a-glance-political-roundup/ |access-date=September 28, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref>
+*[[Phil Skaggs]], state representative from the [[Michigan's 80th House of Representatives district|80th district]] (2023–present)<ref>{{Cite web |last=Smith |first=Nick |date=July 3, 2025 |title=Skaggs announces campaign for 29th Senate District |url=https://www.gongwer.com/news/?article_ID=641290105 |access-date=July 11, 2025 |website=[[Capital News Service (Michigan)|Gongwer]]}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Ivan Diaz
+|list=
+;Organizations
+*[[Michigan Democratic Party]] Progressive Caucus<ref name=mdp-progressive/>
+}}
+{{Endorsements box
+|title=Abbie Groff-Baszak
+|list=
+;Labor unions
+*Michigan [[AFL-CIO]] ''(post-primary)''<ref name="WMPB45"/>
+
+;Organizations
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+*[[Vote Mama]]<ref name="WMPB41"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Abbie Groff-Blaszak|votes=19,101|percentage=47.66}}
+{{Election box candidate with party link no change|candidate=[[Phil Skaggs]]|party=Democratic Party (United States)|votes=13,113|percentage=32.72}}
+{{Election box candidate with party link no change|candidate=Ivan Diaz|party=Democratic Party (United States)|votes=7,865|percentage=19.62}}
+{{Election box total no change|votes=40,079|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Brady Middleton<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Brady Middleton|party=Republican Party (United States)|votes=13,405|percentage=100}}
+{{Election box total no change|votes=13,405|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 29th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Abbie Groff-Blaszak|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Brady Middleton|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 30 ==
+The incumbent Republican, [[Mark Huizenga]], who was re-elected with 49.18% of the vote in 2022, is eligible for a second full term after being initially elected via the [[2021 Michigan Senate special election]].
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*[[Mark Huizenga]], incumbent state senator (2021–present)<ref name="kl">{{Cite web |last=King |first=Jon |date=September 22, 2025 |title=Kreuzer launches campaign for Michigan's 30th Senate District |url=https://michiganadvance.com/briefs/kreuzer-launches-campaign-for-michigans-30th-senate-district/ |access-date=September 23, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Mark Huizenga]] (incumbent)|party=Republican Party (United States)|votes=26,812|percentage=100}}
+{{Election box total no change|votes=26,812|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*[[Carol Glanville]], state representative from the [[Michigan's 84th House of Representatives district|84th district]] (2022–present)<ref>{{Cite web |last=Davidson |first=Kyle |date=September 16, 2025 |title=Glanville launches campaign to flip west Michigan Senate seat |url=https://michiganadvance.com/briefs/glanville-launches-campaign-to-flip-west-michigan-senate-seat/ |access-date=September 16, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+==== Eliminated in primary ====
+
+*Rickie Kreuzer, nonprofit executive director and member of the Michigan State Board of Nursing<ref name="kl"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Carol Glanville
+|list=
+;Organizations
+*[[EMILYs List]]<ref name="EMILYsList1"/>
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Carol Glanville]]|party=Democratic Party (United States)|votes=36,013|percentage=83.43}}
+{{Election box candidate with party link no change|candidate=Rickie Kreuzer|party=Democratic Party (United States)|votes=7,151|percentage=16.57}}
+{{Election box total no change|votes=43,164|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 30th Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Mark Huizenga]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Carol Glanville]]|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 31 ==
+The incumbent Republican, [[Roger Victory]], who was re-elected with 62.11% of the vote in 2022, is term-limited.
+
+=== Republican primary ===
+
+==== Nominee====
+*John Wetzel, businessman<ref name=":3">{{Cite news |last=Van Gilder |first=Rachel |last2=MacLean |first2=Duncan |date=Jul 27, 2026 |title=Meet the Republicans running for the 31st state Senate seat |url=https://www.woodtv.com/news/elections/meet-the-republicans-running-for-the-31st-state-senate-seat/ |work=[[WOOD-TV]]|access-date=August 10, 2026}}</ref>
+
+==== Eliminated in primary ====
+
+*Kevin Maas, businessman<ref name=":3" />
+*Michael Markey Jr., businessman, disqualified candidate for governor in [[2022 Michigan gubernatorial election|2022]], and candidate for [[Michigan's 3rd congressional district]] in [[2024 United States House of Representatives elections in Michigan#District 3|2024]] ''([[2026 United States House of Representatives elections in Michigan#District 3|previously ran for U.S. House]])''<ref>{{Cite web |last=Smith |first=Nick |date=May 6, 2025 |title=Markey announces bid for state Senate |url=https://www.gongwer.com/news/?article_ID=640890112 |access-date=November 18, 2025 |website= [[Capital News Service (Michigan)|Gongwer]]}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=John Wetzel
+|list=
+;Organizations
+*Michigan Chamber of Commerce ''(post-primary)''<ref name="WMPB45"/>
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=John Wetzel|party=Republican Party (United States)|votes=16,514|percentage=40.23}}
+{{Election box candidate with party link no change|candidate=Kevin Maas|party=Republican Party (United States)|votes=13,428|percentage=32.71}}
+{{Election box candidate with party link no change|candidate=Michael Markey Jr.|party=Republican Party (United States)|votes=11,112|percentage=27.07}}
+{{Election box total no change|votes=41,054|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+*Chris Kleinjans, former [[Ottawa County, Michigan|Ottawa County]] commissioner (2024)<ref>{{Cite web |last=Leach |first=Sarah |date=October 6, 2025 |title=Ottawa Democratic firebrand Chris Kleinjans announces bid for Michigan's 31st Senate seat |url=https://michiganadvance.com/2025/10/06/ottawa-democratic-firebrand-chris-kleinjans-announces-bid-for-michigans-31st-senate-seat/ |access-date=October 7, 2025 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+==== Eliminated in primary ====
+*Keagan Host<ref name="uc"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Chris Kleinjans
+|list=
+;Organizations
+*[[Reproductive Freedom for All]] ''(post-primary)''<ref name="WMPB52"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Chris Kleinjans|party=Democratic Party (United States)|votes=24,165|percentage=75.40}}
+{{Election box candidate with party link no change|candidate=Keagan Host|party=Democratic Party (United States)|votes=7,886|percentage=24.60}}
+{{Election box total no change|votes=32,051|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 31st Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=John Wetzel|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Chris Kleinjans|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 32 ==
+The incumbent Republican, [[Jon Bumstead]], who was re-elected with 52.83% of the vote in 2022, is term-limited.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*Kim Cole, [[Mason County, Michigan|Mason County]] sheriff (2012–present)<ref name="ColeDay1">{{Cite web |last=Fedder |first=Michelle |date=September 11, 2025 |title=Mason County sheriff announces candidacy for Michigan Senate seat |url=https://www.manisteenews.com/news/article/kim-cole-michigan-32nd-senate-21040961.php |access-date=September 12, 2025 |website=Manistee News Advocate}}</ref>
+
+==== Eliminated in primary ====
+
+*Max Riekse, veteran, teacher, [[2016 Michigan House of Representatives election|2016]] [[Libertarian Party (United States)|Libertarian]] nominee for state house, and 2024 nominee for [[Muskegon County, Michigan|Muskegon County]] sheriff<ref>{{Cite web |last=Tucker |first=Kayla |date=2026-02-26 |title=See who's running in the 32nd District Michigan Senate race |url=https://www.mlive.com/news/muskegon/2026/02/see-whos-running-in-the-32nd-district-michigan-senate-race.html |access-date=2026-02-28 |website=mlive |language=en}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Kim Cole
+|list=
+;State legislators
+*[[Jon Bumstead]], incumbent state senator (2019–present)<ref name="ColeDay1"/>
+
+;Organizations
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Kim Cole|party=Republican Party (United States)|votes=20,496|percentage=76.05}}
+{{Election box candidate with party link no change|candidate=Max Riekse|party=Republican Party (United States)|votes=6,453|percentage=23.95}}
+{{Election box total no change|votes=26,949|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*Rebecca Amidon, adjunct professor at [[Mid Michigan College]]<ref>{{Cite web |last=Tomaszewski |first=Lois |date=September 11, 2025 |title=Sheriff Cole ready to step into run for Bumstead's seat |url=https://www.shorelinemedia.net/ludington_daily_news/news/elections/sheriff-cole-ready-to-step-into-run-for-bumsteads-seat/article_ee005170-2533-41c0-a684-e3e957f64966.html |access-date=October 7, 2025 |website=[[Ludington Daily News]] |language=en}}</ref>
+
+==== Withdrawn ====
+*Jay Kilgo, [[Muskegon, Michigan|Muskegon]] city commissioner<ref>{{Cite news |last= |first= |date=January 14, 2026 |title=Kilgo launches bid for Michigan Senate District 32 |url=https://www.manisteenews.com/news/article/jay-kilgo-senate-32-21293408.php |work=[[Manistee News Advocate]]|access-date=January 14, 2026}}</ref><ref name="uc" />
+
+==== Endorsements ====
+{{Endorsements box
+|title=Rebecca Amidon
+|list=
+;U.S. senators
+*[[Debbie Stabenow]], former [[Michigan]] (2001–2025) ''(post-primary)''<ref name="WMPB47">{{Cite web |last=King |first=Jon |date=September 4, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/09/04/your-weekly-michigan-political-brief-47/ |access-date=September 4, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+;State legislators
+*[[Mary Valentine]], former [[Michigan's 91st House of Representatives district|HD-91]] (2007–2011)<ref name="WMPB23"/>
+
+;Local officials
+*[[Barbara Byrum]], [[Ingham County, Michigan|Ingham County]] clerk (2013–present)<ref>{{Cite web |last=King |first=Jon |date=February 27, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/02/27/your-weekly-michigan-political-brief-21/ |access-date=February 27, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+;Labor unions
+*[[EMILYs List]]<ref name="WMPB30" />
+*[[International Brotherhood of Teamsters]] Local 406<ref name="WMPB30" />
+
+;Organizations
+*[[Manistee County, Michigan|Manistee County]] Democratic Party<ref name="WMPB30" />
+*[[Mason County, Michigan|Mason County]] Democratic Party<ref name="WMPB30" />
+*[[Vote Mama]]<ref name="WMPB26"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Rebecca Amidon|party=Democratic Party (United States)|votes=32,271|percentage=100}}
+{{Election box total no change|votes=32,271|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 32nd Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Kim Cole|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Rebecca Amidon|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 33 ==
+The incumbent Republican, [[Rick Outman]], who was re-elected with 66.25% of the vote in 2022, is term-limited.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*[[Gina Johnsen]], state representative from the [[Michigan's 78th House of Representatives district|78th district]] (2023–present)<ref name="jf"/>
+
+==== Eliminated in primary ====
+
+*Katie DeBoer, [[Kent County, Michigan|Kent County]] commissioner from the 4th district<ref>{{Cite web |last=Smith |first=Nick |date=September 17, 2025 |title=Kent County commissioner enters GOP primary in 33rd Senate |url=https://www.gongwer.com/news/?article_ID=641810112 |access-date=November 18, 2025 |website=[[Capital News Service (Michigan)|Gongwer]]}}</ref>
+*[[Joseph Fox (Michigan politician)|Joseph Fox]], state representative from the [[Michigan's 101st House of Representatives district|101st district]] (2023–present)<ref name="jf">{{Cite web |last=Smith |first=Nick |date=August 29, 2025 |title=Johnsen files for 33rd Senate District, setting up primary with Fox |url=https://www.gongwer.com/news/?article_ID=641690106 |access-date=September 4, 2025 |website=[[Capital News Service (Michigan)|Gongwer]]}}</ref>
+*Tom Norton, veteran<ref name="jf"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Gina Johnsen
+|list=
+;State legislators
+*[[Jon Bumstead]], [[Michigan's 32nd Senate district|SD-32]] (2019–present)<ref name="JohnsenDay1"/>
+*[[Mark Huizenga]], [[Michigan's 30th Senate district|SD-30]] (2019–present)<ref name="JohnsenDay1"/>
+*[[Roger Victory]], [[Michigan's 31st Senate district|SD-31]] (2019–present)<ref name ="JohnsenDay1">{{Cite web |last=Durnbaugh |first=Elena |date=September 5, 2025 |title=Senators endorse Johnsen for 33rd District |url=https://www.gongwer.com/news/?article_ID=641730106 |access-date=September 8, 2025 |website=[[Capital News Service (Michigan)|Gongwer]]}}</ref>
+
+;Organizations
+*Michigan Chamber of Commerce ''(post-primary)''<ref name="WMPB45"/>
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Gina Johnsen]]|party=Republican Party (United States)|votes=11,904|percentage=32.68}}{{Election box candidate with party link no change|candidate=Katie DeBoer|party=Republican Party (United States)|votes=10,434|percentage=28.64}}
+{{Election box candidate with party link no change|candidate=[[Joseph Fox (Michigan politician)|Joseph Fox]]|party=Republican Party (United States)|votes=7,719|percentage=21.19}}
+{{Election box candidate with party link no change|candidate=Thomas Norton|party=Republican Party (United States)|votes=6,373|percentage=17.50}}{{Election box total no change|votes=36,430|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+*Stan Opal<ref name="uc"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Stan Opal
+|list=
+;Labor unions
+*Michigan [[AFL-CIO]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Stan Opal|party=Democratic Party (United States)|votes=22,227|percentage=100}}
+{{Election box total no change|votes=22,227|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 33rd Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Gina Johnsen]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Stan Opan|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 34 ==
+The incumbent Republican, [[Roger Hauck]], who was elected with 64.35% of the vote in 2022, is eligible for re-election.
+
+=== Republican primary ===
+
+==== Nominee ====
+*[[Roger Hauck]], incumbent state senator (2023–present)<ref name="uc" />
+
+==== Eliminated in primary ====
+
+*Rhonda Lange, realtor and member of the Michigan Independent Redistricting Commission<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Roger Hauck]] (incumbent)|party=Republican Party (United States)|votes=25,943|percentage=84.74}}
+{{Election box candidate with party link no change|candidate=Rhonda Lange|party=Republican Party (United States)|votes=4,671|percentage=15.26}}
+{{Election box total no change|votes=30,614|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+*Tyler Landgraf<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Tyler Landgraf|party=Democratic Party (United States)|votes=22,200|percentage=100}}
+{{Election box total no change|votes=22,200|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 34th Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Roger Hauck]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Tyler Landgraf|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 35 ==
+The Democratic state senator from this seat, [[Kristen McDonald Rivet]], was elected with 53.38% of the vote in 2022. Rivet later resigned to take a seat in the [[United States House of Representatives]], and fellow Democrat [[Chedrick Greene]] was elected in a [[By-election|special election]] to succeed her.
+
+=== Democratic primary ===
+
+==== Nominee ====
+*[[Chedrick Greene]], incumbent state senator (2026–present)<ref name="uc"/>
+
+==== Withdrawn ====
+*Brandell Adams, chair of the [[Saginaw County, Michigan|Saginaw County]] Democrats, former [[Bridgeport Charter Township, Michigan|Bridgeport Township]] trustee, and candidate for this seat in the special election<ref name="uc"/>
+*Serenity Hope Salak, substitute teacher and candidate for this seat in the special election<ref name="uc"/>
+
+==== Endorsements ====
+{{Endorsements box
+|title=Chedrick Greene
+|list=
+;Labor unions
+*Michigan [[AFL-CIO]]<ref name="WMPB40"/>
+*[[Michigan Education Association]]<ref name="WMPB40"/>
+
+;Organizations
+*Michigan [[National Fraternal Order of Police|Fraternal Order of Police]] ''(post-primary)''<ref>{{Cite web |last=King |first=Jon |date=September 25, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/09/25/your-weekly-michigan-political-brief-50/ |access-date=September 25, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+*[[Small Business Association of Michigan|Small Biz PAC]] ''(post-primary)''<ref name="WMPB52"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Chedrick Greene]] (incumbent)|party=Democratic Party (United States)|votes=37,569|percentage=100}}
+{{Election box total no change|votes=37,569|percentage=100.00}}
+{{Election box end}}
+
+=== Republican primary ===
+
+==== Nominee ====
+*Jason Tunney, attorney and nominee for this seat in the special election<ref name="uc" />
+
+==== Eliminated in primary ====
+
+*Chadwick Twillman, businessman and candidate for this seat in the special election<ref name="uc" />
+
+==== Endorsements ====
+{{Endorsements box
+|title=Jason Tunney
+|list=
+;U.S. representatives
+*[[Mike Rogers (Michigan politician)|Mike Rogers]], {{ushr|MI|8|MI-8}} (2001–2015) ''(post-primary)''<ref name="WMPB45">{{Cite web |last=King |first=Jon |date=August 21, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/08/21/your-weekly-michigan-political-brief-45/ |access-date=August 21, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+;Organizations
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Jason Tunney|party=Republican Party (United States)|votes=20,362|percentage=89.64}}
+{{Election box candidate with party link no change|candidate=Chadwick Twillman|party=Republican Party (United States)|votes=2,353|percentage=10.36}}
+{{Election box total no change|votes=22,715|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 35th Senate district election results}}{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Chedrick Greene]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Jason Tunney|votes=|percentage=}}{{Election box candidate with party link no change|party=Constitution Party (United States)|candidate=Laurie Atwood|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 36 ==
+The incumbent Republican, [[Michele Hoitenga]], who was elected with 66.26% of the vote in 2022, is running for re-election.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*[[Michele Hoitenga]], incumbent state senator (2022–present)<ref>{{Cite web |title=Hoitenga to seek another term |url=https://www.thealpenanews.com/news/2026/01/hoitenga-to-seek-another-term/ |access-date=January 21, 2026 |website=[[The Alpena News]] |language=en-US|date=January 17, 2026|last=Jambor|first=Josh}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[Michele Hoitenga]] (incumbent)|party=Republican Party (United States)|votes=39,198|percentage=100}}
+{{Election box total no change|votes=39,198|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*Mark Yonkman<ref>{{Cite web |last=King |first=Jon |date=May 22, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/05/22/your-weekly-michigan-political-brief-33/ |access-date=May 22, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Mark Yonkman|party=Democratic Party (United States)|votes=25,922|percentage=100}}
+{{Election box total no change|votes=25,922|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 36th Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Michele Hoitenga]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Mark Yonkman|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 37 ==
+The incumbent Republican, [[John Damoose]], who was elected with 55.46% of the vote in 2022, is eligible for re-election.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*[[John Damoose]], incumbent state senator (2022–present)<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[John Damoose]] (incumbent)|party=Republican Party (United States)|votes=34,470|percentage=100}}
+{{Election box total no change|votes=34,470|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+
+*Kate Gallup<ref name="uc"/>
+
+==== Eliminated in primary ====
+
+*Mitchell Treadwell<ref name="uc"/>
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Kate Gallup|party=Democratic Party (United States)|votes=32,236|percentage=78.09}}
+{{Election box candidate with party link no change|candidate=Mitchell Treadwell|party=Democratic Party (United States)|votes=9,045|percentage=21.91}}
+{{Election box total no change|votes=41,281|percentage=100.00}}
+{{Election box end}}
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 37th Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[John Damoose]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Kate Gallup|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== District 38 ==
+The incumbent Republican, [[Ed McBroom]], who was re-elected with 62.23% of the vote in 2022, is term-limited.
+
+=== Republican primary ===
+
+==== Nominee ====
+
+*[[David Prestin]], state representative from the [[Michigan's 108th House of Representatives district|108th district]] (2023–present)<ref name="Prestin1">{{cite web |title=Rep. Dave Prestin to join race for Michigan State Senate seat |url=https://www.uppermichiganssource.com/2025/10/22/rep-dave-prestin-join-race-michigan-state-senate-seat/ |access-date=October 22, 2025 |work=[[WLUC]] |date=October 22, 2025}}</ref>
+
+==== Eliminated in primary ====
+
+*[[Beau LaFave]], former state representative from the [[Michigan's 108th House of Representatives district|108th district]] (2017–2022) and [[2022 Michigan Secretary of State election|2022]] candidate for [[Michigan Secretary of State|Secretary of State]]<ref>{{cite web |last1=Simmons |first1=Lily |title=Former representative Beau LaFave announces run for Michigan Senate |url=https://wzmq19.com/news/354240/former-representative-beau-lafave-announces-run-for-michigan-senate/ |access-date=October 22, 2025 |work=[[WZMQ]] |date=October 22, 2025}}</ref>
+
+==== Withdrawn ====
+
+*Christopher Reynolds, teacher ([[2026 Michigan House of Representatives election#District 108|''running for state representative'']])<ref>{{Cite web |last=Branstrom |first=R.R. |date=January 8, 2026 |title=Reynolds switches run from state Senate to House Rep |url=https://www.dailypress.net/news/local-news/2026/01/reynolds-withdraws-from-senate-race-enters-bid-for-house-rep/ |archive-url=https://archive.today/20260113000411/https://www.dailypress.net/news/local-news/2026/01/reynolds-withdraws-from-senate-race-enters-bid-for-house-rep/ |archive-date=January 13, 2026 |access-date=January 9, 2026 |website=Daily Press |language=en-US}}</ref>
+*Kayla Wikstrom, [[Libertarian Party (United States)|Libertarian]] nominee for the [[Michigan's 108th House of Representatives district|108th district]] in [[2024 Michigan House of Representatives election#District 108|2024]]<ref name="uc" />
+
+==== Endorsements ====
+{{Endorsements box
+|title=Beau LaFave
+|list=
+;U.S. representatives
+*[[Jack Bergman]], {{ushr|MI|1|MI-1}} (2017–present)<ref name="Bergman Endorcement">{{Cite web |last=Fournier |first=Thomas |date=February 12, 2026 |title=Congressman Jack Bergman endorses Beau LaFave for Michigan State Senate seat |url=https://keweenawreport.com/2026/02/11/congressman-jack-bergman-endorses-beau-lafave-for-michigan-senate-seat/# |access-date=February 12, 2026 |website=Keweenaw Report |language=en-US}}</ref>
+}}
+{{Endorsements box
+|title=David Prestin
+|list=
+;State legislators
+*[[Ed McBroom]], incumbent state senator (2019–present)<ref name="Prestin1"/>
+
+;Individuals
+*[[Ted Nugent]], singer and songwriter<ref>{{Cite web |last=King |first=Jon |date=May 29, 2026 |title=Your Weekly Michigan Political Brief |url=https://michiganadvance.com/2026/05/29/your-weekly-michigan-political-brief-34/ |access-date=May 29, 2026 |website=[[Michigan Advance]] |language=en-US}}</ref>
+
+;Organizations
+*Michigan Chamber of Commerce ''(post-primary)''<ref name="WMPB45"/>
+*[[National Federation of Independent Businesses]] ''(post-primary)''<ref name="WMPB45"/>
+}}
+
+==== Results ====
+{{Election box begin no change|title=Republican primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=[[David Prestin]]|party=Republican Party (United States)|votes=17,099|percentage=52.99}}
+{{Election box candidate with party link no change|candidate=[[Beau LaFave]]|party=Republican Party (United States)|votes=15,168|percentage=47.01}}
+{{Election box total no change|votes=32,267|percentage=100.00}}
+{{Election box end}}
+
+=== Democratic primary ===
+
+==== Nominee ====
+*Kelli van Ginhoven, vice chair of the [[Delta County, Michigan|Delta County]] Board of Commissioners from the 4th district<ref>{{Cite web |last=Tudor |first=Jerry |date=August 22, 2025 |title=2 new State Senate candidates announce campaigns |url=https://www.uppermichiganssource.com/2025/08/22/2-new-state-senate-candidates-announce-campaigns/ |access-date=September 11, 2025 |website=[[WLUC-TV]] |language=en}}</ref>
+
+==== Withdrawn ====
+*Jake La Jeunesse, teacher<ref name="uc"/>
+*Chris Mapps, veteran<ref name="uc" />
+
+==== Results ====
+{{Election box begin no change|title=Democratic primary results<ref name="AugustPrimary"/>}}
+{{Election box winning candidate with party link no change|candidate=Kelli van Ginhoven|party=Democratic Party (United States)|votes=30,552|percentage=100}}
+{{Election box total no change|votes=30,552|percentage=100.00}}
+{{Election box end}}
+
+=== Independents ===
+
+==== Declared ====
+
+*[[Sara Cambensy]], former Democratic state representative from the [[Michigan's 109th House of Representatives district|109th district]] (2017–2022)<ref>{{Cite web |last= |first= |date=April 23, 2026 |title=Chris Mapps withdraws from 38th State Senate race |url=https://www.uppermichiganssource.com/2026/04/23/chris-mapps-withdraws-38th-state-senate-race/ |access-date=April 24, 2026 |website=www.uppermichiganssource.com |language=en}}</ref>
+
+=== General election ===
+
+==== Results ====
+{{Election box begin no change|title=2026 Michigan's 38th Senate district election results}}{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[David Prestin]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Kelli van Ginhoven|votes=|percentage=}}{{Election box candidate with party link no change|party=Independent politician|candidate=[[Sara Cambensy]]|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}
+{{Election box end}}
+
+== Notes ==
+<references group="lower-alpha"/>
+
+== References ==
+<references/>
+
+==External links==
+{{Div col|colwidth=30em}}
+'''Official campaign websites for 1st district candidates'''
+*[https://www.justinformi.com/ Justin Onwenu (D)]
+
+'''Official campaign websites for 2nd district candidates'''
+*[https://www.abbasformi.com/ Abbas Alawieh (D)]
+*[https://www.harrysawickiforsenate.org Harry Sawicki (R)]
+
+'''Official campaign websites for 3rd district candidates'''
+*[https://conyersformichigan.com/ John Conyers III (D)]
+
+'''Official campaign websites for 4th district candidates'''
+*[https://darrincamilleri.com/ Darrin Camilleri (D)]
+*[https://www.marcieg.com/ Marcie Grzywacz (R)]
+
+'''Official campaign websites for 5th district candidates'''
+*[https://mattformichigan.org/ Matt Koleszar (D)]
+
+'''Official campaign websites for 6th district candidates'''
+*[https://www.maryformichigan.com Mary Cavanagh (D)]
+
+'''Official campaign websites for 7th district candidates'''
+*[https://www.vote-jason-hoskins.com/ Jason Hoskins (D)]
+
+'''Official campaign websites for 8th district candidates'''
+*[https://kenmassey.org Kenneth Massey (R)]
+*[https://www.daynaforsenate.com Dayna Polehanki (D)]
+
+'''Official campaign websites for 9th district candidates'''
+*[https://www.drbrooksforsenate.com/ Theresa Brooks (D)]
+*[https://www.cicchiniformi.com/ Philippe Cicchini (I)]
+*[https://www.electwebber.com/ Michael Webber (R)]
+
+'''Official campaign websites for 10th district candidates'''
+*[https://www.votenard.org Michelle Nard (R)]
+*[https://www.votenatalieprice.com/ Natalie Price (D)]
+
+'''Official campaign websites for 11th district candidates'''
+*[https://veronicaklinefelt.com/ Veronica Klinefelt (D)]
+
+'''Official campaign websites for 12th district candidates'''
+*[https://www.goldwaterforstatesenate.com/ John Goldwater (R)]
+*[https://www.kevinhertelforsenate.com/ Kevin Hertel (D)]
+
+'''Official campaign websites for 13th district candidates'''
+*[https://electryanberman.com/ Ryan Berman (R)]
+*[https://www.seancarlsonforsenate.com/ Sean Carlson (D)]
+
+'''Official campaign websites for 14th district candidates'''
+*[https://votetawn.com Tawn Shawnelle Beliger (R)]
+*[https://www.votesueshink.com/ Sue Shink (D)]
+
+'''Official campaign websites for 15th district candidates'''
+*[https://www.feliciabrabec.com/ Felicia Brabec (D)]
+*[https://www.electjasonrogers.org Jason Rogers (R)]
+
+'''Official campaign websites for 16th district candidates'''
+*[https://www.deandrebarnes.com Deandre Barnes (D)]
+ 
+'''Official campaign websites for 17th district candidates'''
+*[https://ashleighbakerformisenate.com Ashleigh Baker (D)]
+*[https://jonathan4michigan.com Jonathan Lindsey (R)]
+
+'''Official campaign websites for 18th district candidates'''
+*[https://www.votealbert.com Thomas Albert (R)]
+*[https://www.pennock4misenate.com Anthony Pennock (D)]
+
+'''Official campaign websites for 19th district candidates'''
+*[https://www.juliemrogers.com/ Julie Rogers (D)]
+*[https://www.shaun-for-state-senate.com Shaun Young (R)]
+
+'''Official campaign websites for 20th district candidates'''
+*[https://chrismoraitisforstatesenate.com/ Chris Moraitis (R)]
+*[https://www.murney4senate.com Dale Murney (D)]
+
+'''Official campaign websites for 21st district candidates'''
+*[https://www.votesarahanthony.com Sarah Anthony (D)]
+*[https://joshburns.me Josh Burns (R)]
+
+'''Official campaign websites for 22nd district candidates'''
+*[https://robhower.com/ Rob Hower (D)]
+*[https://www.mikemurphyforsenate.com/ Mike Murphy (R)]
+
+'''Official campaign websites for 23rd district candidates'''
+*[https://www.greghillformichigan.com Greg Hill (D)]
+*[https://www.donnisteele.com/ Donni Steele (R)]
+
+'''Official campaign websites for 24th district candidates'''
+*[https://dougwozniak.com/ Doug Wozniak (R)]
+
+'''Official campaign websites for 25th district candidates'''
+*[https://www.beelerformichigan.com/ Andrew Beeler (R)]
+*[https://www.aprilformichigan.com/ April Osentowski (D)]
+
+'''Official campaign websites for 26th district candidates'''
+*[https://www.matthewformichigan.com/ Matthew Bierlein (R)]
+*[https://johnsonforsenate.us/ Brendan J. Johnson (D)]
+
+'''Official campaign websites for 27th district candidates'''
+*[https://www.cherryformichigan.com John Daniel Chery (D)]
+*[https://www.billbain.com/ Bill Bain (R)]
+
+'''Official campaign websites for 28th district candidates'''
+*[https://derose4mi.com Julie DeRose (R)]
+*[https://www.rashidaharrisonforstatesenate.com Rashida Harrison (D)]
+
+'''Official campaign websites for 29th district candidates'''
+*[https://www.abbiegroffblaszak.com Abbie Groff-Blaszak (D)]
+*[https://www.bradymiddleton.com Brady Middleton (R)]
+
+'''Official campaign websites for 30th district candidates'''
+*[https://voteglanville.com/ Carol Glanville (D)]
+*[https://votehuizenga.com/ Mark Huizenga (R)]
+
+'''Official campaign websites for 31st district candidates'''
+*[https://kleinjansformichigan.com/ Chris Kleinjans (D)]
+*[https://www.wetzel4michigan.com John Wetzel (R)]
+
+'''Official campaign websites for 32nd district candidates'''
+*[https://www.rebeccaamidon.com/ Rebecca Amidon (D)]
+*[https://coleforsenate.com/ Kim Cole (R)]
+
+'''Official campaign websites for 33rd district candidates'''
+*[https://www.ginaformichigan.com/ Gina Johnsen (R)]
+*[https://stanopalforthe33rd.com Stan Opal (D)]
+
+'''Official campaign websites for 34th district candidates'''
+*[https://rogerhauck.com Roger Hauck (R)]
+
+'''Official campaign websites for 35th district special election candidates'''
+*[https://chedrickgreene.com/ Chedrick Greene (D)]
+*[https://www.sledzforliberty.com/ Ali Sledz (L)]
+*[https://www.tunneyforsenate.com/ Jason Tunney (R)]
+
+'''Official campaign websites for 35th district regular election candidates'''
+*[https://chedrickgreene.com/ Chedrick Greene (D)]
+*[https://www.tunneyforsenate.com/ Jason Tunney (R)]
+
+'''Official campaign websites for 36th district candidates'''
+*[https://www.yonkmanforsenate.org/ Mark Yonkman (D)]
+
+'''Official campaign websites for 37th district candidates'''
+*[https://www.damooseforsenate.com John Damoose (R)]
+*[https://www.gallupformichigan.com Kate Gallup (D)]
+
+'''Official campaign websites for 38th district candidates'''
+*[https://sara4senate.com/ Sara Cambensy (I)]
+*[https://www.kvgforsenate2026.com/ Kelli Van Ginhoven (D)]
+*[https://daveprestinforsenate.com/ David Prestin (R)]
+{{Div col end}}
+
+{{2026 United States elections}}
+
+[[Category:2026 Michigan elections|Senate]]
+[[Category:Michigan Senate elections]]
+[[Category:2026 state legislature elections in the United States|Michigan Senate]]

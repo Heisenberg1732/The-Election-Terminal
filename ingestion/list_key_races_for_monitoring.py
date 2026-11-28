@@ -21,7 +21,7 @@ Usage:
 """
 from __future__ import annotations
 
-from datetime import date, timezone, datetime
+from datetime import timezone, datetime
 
 from app.db import SessionLocal, init_db
 from app.models.election import Candidate, ElectionType, Office, OfficeType, Race, State

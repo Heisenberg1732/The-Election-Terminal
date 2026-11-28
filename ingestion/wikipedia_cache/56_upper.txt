@@ -1,0 +1,854 @@
+<!-- title: 2026 Wyoming Senate election -->
+{{Short description|none}}
+{{Distinguish|2026 United States Senate election in Wyoming}}
+{{Use mdy dates|date=January 2025}}
+{{Use American English|date=June 2025}}
+<!-- "none" is preferred when the title is already sufficiently detailed; see [[WP:SDNONE]] -->
+{{Infobox election
+| election_name = 2026 Wyoming State Senate election
+| country = Wyoming
+| type = legislative
+| previous_election = 2024 Wyoming State Senate election
+| previous_year = 2024
+| outgoing_members = [[2022 Wyoming State Senate election|2022]] <!--these seats' last election-->
+| next_election = 2028 Wyoming State Senate election
+| next_year = 2028
+| elected_members = [[2030 Wyoming State Senate election|2030]]  <!--these seats' next election-->
+| ongoing = yes
+| seats_for_election = 17 of the 31 seats in the [[Wyoming Senate]]<br>(odd-numbered seats and one special election)
+| majority_seats = 16
+| election_date = {{Start date|2026|11|03}}
+
+| 1blank = 2022 gen.
+| 2blank = Seats up
+| 3blank = Seats won
+| image_size = 150x150px 
+
+| image1 = File:Bo_Biteman_by_Gage_Skidmore.jpg
+| leader1 = [[Bo Biteman]]<br>''(retiring)''
+| party1 = [[Wyoming Republican Party|Republican]]
+| leaders_seat1 = [[Wyoming's 21st State Senate district|21st]]–[[Ranchester, Wyoming|Ranchester]]
+| last_election1 = 15 seats, 89.78%
+| leader_since1 = January 14, 2025
+| seats_before1 = 29
+| seats_needed1 = {{steady}}
+| 1data1 = 14 seats, 75.31%
+| 2data1 = 15
+
+| image2 = File:Mike Gierau, Congressional Field Hearing (54767963286) (cropped).jpg
+| leader2 = [[Mike Gierau]]
+| party2 = [[Wyoming Democratic Party|Democratic]]
+| leaders_seat2 = [[Wyoming's 17th State Senate district|17th]]–[[Jackson, Wyoming|Jackson]]
+| last_election2 = 0 seats, 6.61%
+| leader_since2 = January 14, 2025
+| seats_before2 = 2
+| seats_needed2 = {{increase}} 14
+| 1data2 = 2 seats, 17.28%
+| 2data2 = 2
+
+| map_image          = File:2026 Wyoming Senate election map incumbents.svg
+| map_size           = 300px
+| map_caption        = {{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}}<br/>{{legend0|#92C5DE|Democratic incumbent}}<br/>{{Legend0|#d3d3d3|No election}}
+| title = [[President of the Senate]]
+| before_election = [[Bo Biteman]]
+| before_party = [[Wyoming Republican Party|Republican]]
+| after_election = TBD
+| after_party = 
+}}
+{{Elections in Wyoming sidebar}}
+The '''2026 [[Wyoming Senate]] election''' will be held on November 3, 2026, to elect members of the [[Wyoming Legislature]] for the 69th Wyoming Legislature.<ref>{{Cite web|title=Wyoming State Senate elections, 2026|url=https://ballotpedia.org/Wyoming_State_Senate_elections,_2026|access-date=August 6, 2025|website=[[Ballotpedia]]|language=en}}</ref> Partisan primaries will held on August 18, 2026.<ref>{{Cite web|date=May 9, 2025 |title=2026 State Primary Election Dates |url=https://www.ncsl.org/elections-and-campaigns/2026-state-primary-election-dates|website= NCSL |access-date=5 August 2025}}</ref> Part of the [[2026 United States elections]], the election will be held alongside races for [[2026 Wyoming House of Representatives election|state house of representatives]], [[2026 United States House of Representatives election in Wyoming|U.S. House]], and [[2026 United States Senate elections#Wyoming|U.S. Senate]].
+
+{{horizontal TOC|limit=2|nonum=yes}}
+
+==Background==
+Both primary and general elections in the state use a [[plurality voting]] system to select candidates. Also known as [[first-past-the-post]], a candidate only needs to win the most votes out of any candidate and does not need to attain an outright majority. Wyoming utilizes [[closed primaries]], in which voters must be registered members of a political party to participate in a primary election. Voters have until 96 days before the primary to do so.<ref>{{cite web |title=Primary elections in Wyoming |url=https://ballotpedia.org/Primary_elections_in_Wyoming |website=[[Ballotpedia]] |access-date=23 June 2025}}</ref> Some Republican legislators have introduced a bill to create [[runoff elections]] for primaries,<ref>{{cite news |last1=Clements |first1=Chris |title=Hand counting votes? Ban on ballot drop boxes? Election bills move through Legislature |url=https://www.wyomingpublicmedia.org/politics-government/2025-01-30/hand-counting-votes-ban-on-ballot-drop-boxes-election-bills-move-through-legislature |access-date=23 June 2025 |work=Wyoming Public Radio |date=30 January 2025}}</ref> but has not succeeded.
+
+==Retirements==
+===Republicans===
+#[[Wyoming's 5th State Senate district|District 5]]: [[Lynn Hutchings]] is retiring<ref name=Filings/>
+#[[Wyoming's 7th State Senate district|District 7]]: [[Stephan Pappas]] is retiring<ref name=Filings/>
+#[[Wyoming's 11th State Senate district|District 11]]: [[Larry S. Hicks]] is retiring<ref name=Filings/>
+#[[Wyoming's 19th State Senate district|District 19]]: [[Dan Laursen]] is retiring<ref name=Filings/>
+#[[Wyoming's 21st State Senate district|District 21]]: [[Bo Biteman]] is retiring to [[2026 United States House of Representatives election in Wyoming|run for Congress]].<ref name=Filings/>
+#[[Wyoming's 23rd State Senate district|District 23]]: [[Eric Barlow]] is retiring to [[2026 Wyoming gubernatorial election|run for governor]].<ref name="Barlow">{{cite news |last1=Hill |first1=Alex |title=Wyoming Senator Eric Barlow announces 2026 gubernatorial campaign |url=https://www.yourwyominglink.com/news/politics/wyoming-senator-eric-barlow-announces-2026-gubernatorial-campaign/article_932d7583-9c74-4bc4-80fb-5fde1c577234.html |access-date=August 13, 2025 |work=Your Wyoming Link |date=August 13, 2025 |language=en}}</ref>
+#[[Wyoming's 27th State Senate district|District 27]]: [[Bill Landen]] is retiring<ref name=Filings/>
+
+==Incumbents defeated==
+===In primary elections===
+====Republicans====
+#[[Wyoming's 29th State Senate district|District 29]]: [[Bob Ide]] lost renomination to Lisa Engebretsen.<ref>{{cite web|url=https://www.bhfs.com/insight/2026-wyoming-primary-election-recap-in-a-deep-red-state-the-primary-is-the-election/|title=2026 Wyoming Primary Election Recap: In a Deep Red State, the Primary Is The Election|date=August 21, 2026|access-date=August 25, 2026|website=[[Brownstein Hyatt Farber Schreck]]}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|}
+
+==Summary by district==
+† = incumbent who did not seek re-election<br>
+''Italics'' = non-incumbent<br>
+'''Bold''' = district flipped from one party to the other<br>
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District
+! class="unsortable"| [[Incumbent]]
+! colspan="2"| Party
+! class="unsortable"| Elected Senator
+! colspan="2"| Party
+|-
+| [[Wyoming's 1st State Senate district|1st]]
+| [[Ogden Driskill]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 3rd State Senate district|3rd]]
+| [[Cheri Steinmetz]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 5th State Senate district|5th]]
+| [[Lynn Hutchings]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 6th State Senate district|6th]] sp
+| [[Taft Love]]{{efn|Replacing [[Darin Smith]], who was elected in 2024 and resigned on August 11, 2025}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 7th State Senate district|7th]]
+| [[Stephan Pappas]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 9th State Senate district|9th]]
+| [[Chris Rothfuss]] 
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Wyoming Democratic Party|Dem]]
+|-
+| [[Wyoming's 11th State Senate district|11th]]
+| [[Larry S. Hicks]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 13th State Senate district|13th]]
+| [[Stacy Jones (Wyoming politician)|Stacy Jones]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 15th State Senate district|15th]]
+| [[Wendy Davis Schuler]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 17th State Senate district|17th]]
+| [[Mike Gierau]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Wyoming Democratic Party|Dem]]
+|-
+| [[Wyoming's 19th State Senate district|19th]]
+| [[Dan Laursen]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 21st State Senate district|21st]]
+| [[Bo Biteman]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 23rd State Senate district|23rd]]
+| [[Eric Barlow]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 25th State Senate district|25th]]
+| [[Cale Case]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 27th State Senate district|27th]]
+| [[Bill Landen]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 29th State Senate district|29th]]
+| [[Bob Ide]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+| [[Wyoming's 31st State Senate district|31st]]
+| [[Evie Brennan]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Wyoming Republican Party|Rep]]
+|-
+|}
+{{notelist}}
+<!--
+==Predictions==
+
+==Retirements==
+
+==Detailed results==
+===General election===
+===Republican primaries===
+===Democratic primaries===
+-->
+==By district==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 1|District 1]] • [[#District 3|District 3]] • [[#District 5|District 5]] • [[#District 6|District 6 (special)]] • [[#District 7|District 7]] • [[#District 9|District 9]] • [[#District 11|District 11]] • [[#District 13|District 13]] • [[#District 15|District 15]] • [[#District 17|District 17]] • [[#District 19|District 19]] • [[#District 21|District 21]] • [[#District 23|District 23]] • [[#District 25|District 25]] • [[#District 27|District 27]] • [[#District 29|District 29]] • [[#District 31|District 31]]__NOTOC__
+|}
+
+===District 1===
+{{See also|Wyoming's 1st State Senate district}}
+Wyoming Senate District 1 is located in the northeastern corner of Wyoming, representing the entirety of [[Crook County, Wyoming|Crook County]] and portions of [[Campbell County, Wyoming|Campbell]] and [[Weston County, Wyoming|Weston]] counties.<ref name="DistrictsReport"/> House Districts 1 and 52 are nested within SD 1.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Ogden Driskill]] since his election in [[2010 Wyoming Senate election|2010]]. He won re-election in the [[2022 Wyoming Senate election|2022 general election]] with 75.18% of the vote with significant [[Write-in candidate|write-in]] opposition, he only won renomination in the [[Republican Party (US)|Republican]] primary with a plurality of 39.82% against two opponents.<ref name=2022results>{{cite news |title=Wyoming State Senate elections, 2022|url=https://ballotpedia.org/Wyoming_State_Senate_elections,_2022 |work=[[Ballotpedia]]|access-date=6 August 2025}}</ref>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*[[Ogden Driskill]], incumbent Senator (2011-present)<ref name=Filings>{{cite web|url=https://sos.wyo.gov/Elections/Docs/2026/2026_WY_Primary_Election_Candidates.pdf|title=2026 Unofficial Primary Election Candidate Roster|date=4 June 2026|access-date=6 June 2026|website=Wyoming Secretary of State}}</ref>
+*[[Chip Neiman]], [[Speaker of the Wyoming House of Representatives]] (2025-present)<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff">{{cite web |title=Statewide Senate Unofficial Summary |url=https://sos.wyo.gov/Elections/Docs/2026/Results/Primary/2026_Statewide_Senate_Candidates_Summary.pdf |website=Wyoming SOS |access-date=19 August 2026}}</ref>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Ogden Driskill]] (incumbent)
+  |votes      = 2,923
+  |percentage = 51.80
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Chip Neiman]]
+  |votes      = 2,705
+  |percentage = 47.93
+}}
+{{Election box write-in with party link no change
+  |votes      = 15
+  |percentage = 0.27
+}}
+{{Election box total no change
+  |votes      = 5,643
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 3===
+{{See also|Wyoming's 3rd State Senate district}}
+Wyoming Senate District 3 is located on the western edge of Wyoming, representing the entirety of [[Goshen County, Wyoming|Goshen]] and [[Niobrara County, Wyoming|Niobrara]] counties and a portion of [[Weston County, Wyoming|Weston County]].<ref name="DistrictsReport"/> House Districts 2 and 5 are nested within SD 3.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Cheri Steinmetz]] since her election in 2018. She won re-election in the [[2022 Wyoming Senate election|2022 general election]] unopposed with 96.56% of the vote, winning renomination in the [[Republican Party (US)|Republican]] primary with 63.64% of the vote.<ref name=2022results/>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*[[Cheri Steinmetz]], incumbent Senator (2019-present)<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Cheri Steinmetz]] (incumbent)
+  |votes      = 4,438
+  |percentage = 96.88
+}}
+{{Election box write-in with party link no change
+  |votes      = 143
+  |percentage = 3.12
+}}
+{{Election box total no change
+  |votes      = 4,581
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 5===
+{{See also|Wyoming's 5th State Senate district}}
+Wyoming Senate District 5 is located in southeastern Wyoming in the [[Cheyenne, Wyoming|Cheyenne]] area, representing a portion of [[Laramie County, Wyoming|Laramie County]].<ref name="DistrictsReport"/> House Districts 12 and 42 are nested within SD 5.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Lynn Hutchings]] since her election in 2018. She won re-election in the [[2022 Wyoming Senate election|2022 general election]] with 70.58% of the vote against a [[Democratic Party (US)|Democratic]] opponent, winning renomination in the [[Republican Party (US)|Republican]] primary unopposed with 95.99% of the vote.<ref name=2022results/>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*[[Ben Hornok]], former member of the [[Wyoming House of Representatives]] (2023-2025)<ref name=Filings/>
+*Lauren Schoenfeld, former [[Sweetwater County, Wyoming|Sweetwater County]] commissioner<ref>{{cite web|url=https://capcity.news/community/elections/2026/05/15/lauren-schoenfeld-announces-campaign-for-wyoming-senate-district-5/|last=Byrd|first=Klark|date=15 May 2026|access-date=6 June 2026|title= Lauren Schoenfeld announces campaign for Wyoming Senate District 5}}</ref>
+*Meagan Harrington<ref name=Filings/>
+*Ronald McCleary<ref name=Filings/>
+======Declined======
+*[[Lynn Hutchings]], incumbent Senator (2019-present)<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Lauren Schoenfeld]]
+  |votes      = 1,252
+  |percentage = 42.43
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Ben Hornok]]
+  |votes      = 1,185
+  |percentage = 40.16
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Meagan Herrington
+  |votes      = 373
+  |percentage = 12.64
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Ronald McCleary
+  |votes      = 120
+  |percentage = 4.07
+}}
+{{Election box write-in with party link no change
+  |votes      = 21
+  |percentage = 0.71
+}}
+{{Election box total no change
+  |votes      = 2,951
+  |percentage = 100.00
+}}{{Election box end}}
+
+====Democratic primary====
+=====Candidates=====
+======Declared======
+*Ted Hanlon, solar and wind energy installer<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Democratic primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Ted Hanlon
+  |votes      = 341
+  |percentage = 97.71
+}}
+{{Election box write-in with party link no change
+  |votes      = 8
+  |percentage = 2.29
+}}
+{{Election box total no change
+  |votes      = 349
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 6===
+{{See also|Wyoming's 6th State Senate district}}
+Wyoming Senate District 6 is located in southeastern Wyoming, representing [[Platte County, Wyoming|Platte County]] and a portion of [[Laramie County, Wyoming|Laramie County]].<ref name="DistrictsReport"/> House Districts 4 and 10 are nested within SD 6.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Taft Love]] since his appointment in August 2025. Love replaced Senator [[Darin Smith]], who was elected in the [[2024 Wyoming Senate election|2024 general election]] unopposed with 95.48% of the vote, winning nomination in the open [[Republican Party (US)|Republican]] primary with 37.60% of the vote against five opponents.<ref name=2022results/> Smith was appointed [[United States Attorney]] for the [[District of Wyoming]] on August 11, 2025, and Love, who came in third in the 2024 Republican primary, was appointed to take his place. Ordinarily this seat would be up for election in 2028, but Love's appointment necessitates a [[special election]] to take place in 2026. Love has declared his intention to run for re-election.<ref>{{cite news |last1=Walker |first1=Jackson |title=Former County GOP Chair Chosen To Fill Senate Seat Vacated By Trump Appointee |url=https://cowboystatedaily.com/2025/08/29/former-county-gop-chair-chosen-to-fill-senate-seat-vacated-by-trump-appointee/ |access-date=30 September 2025 |work=Cowboy State Daily |date=29 August 2025}}</ref>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*[[Taft Love]], incumbent Senator (2025-present)<ref name=Filings/>
+*Roy Birt, retired postal worker<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Special Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Taft Love]] (incumbent)
+  |votes      = 2,684
+  |percentage = 52.52
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Roy Birt
+  |votes      = 2,394
+  |percentage = 46.85
+}}
+{{Election box write-in with party link no change
+  |votes      = 32
+  |percentage = 0.63
+}}
+{{Election box total no change
+  |votes      = 5,110
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 7===
+{{See also|Wyoming's 7th State Senate district}}
+Wyoming Senate District 7 is located in southeastern Wyoming in the [[Cheyenne, Wyoming|Cheyenne]] area, representing a portion of [[Laramie County, Wyoming|Laramie County]].<ref name="DistrictsReport"/> House Districts 9 and 41 are nested within SD 7.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Stephan Pappas]] since his election in 2014. He won re-election in the [[2022 Wyoming Senate election|2022 general election]] with 56.82% of the vote against a [[Democratic Party (US)|Democratic]] opponent, winning renomination in the [[Republican Party (US)|Republican]] primary with 51.90% of the vote against two opponents.<ref name=2022results/>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*Dr. Mark Rinne, [[Cheyenne, Wyoming|Cheyenne]] city councilor<ref>{{cite web|url=https://capcity.news/community/elections/2026/03/27/cheyenne-city-councilor-mark-rinne-to-run-for-wyoming-senate-district-7/|last=Byrd|first=Klark|date=27 March 2026|access-date=6 June 2026|website=Cap City News|title=Cheyenne City Councilor Mark Rinne to run for Wyoming Senate District 7}}</ref>
+======Declined======
+*[[Stephan Pappas]], incumbent Senator (2015-present)<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Mark Rinne]]
+  |votes      = 2,801
+  |percentage = 93.59
+}}
+{{Election box write-in with party link no change
+  |votes      = 192
+  |percentage = 6.41
+}}
+{{Election box total no change
+  |votes      = 2,993
+  |percentage = 100.00
+}}{{Election box end}}
+
+====Democratic primary====
+=====Candidates=====
+======Declared======
+*Jim Lee<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Democratic primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Jim Lee
+  |votes      = 613
+  |percentage = 97.77
+}}
+{{Election box write-in with party link no change
+  |votes      = 14
+  |percentage = 2.23
+}}
+{{Election box total no change
+  |votes      = 627
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 9===
+{{See also|Wyoming's 9th State Senate district}}
+Wyoming Senate District 9 is located in southeastern Wyoming in the city of [[Laramie, Wyoming|Laramie]], representing a portion of [[Albany County, Wyoming|Albany County]].<ref name="DistrictsReport"/> House Districts 13 and 45 are nested within SD 9.<ref name="Nesting"/> It has been represented by Democrat [[Chris Rothfuss]] since his election in 2010. He won re-election in the [[2022 Wyoming Senate election|2022 general election]] with 62.80% of the vote against a [[Republican Party (US)|Republican]] opponent, winning renomination in the [[Democratic Party (US)|Democratic]] primary unopposed with 99.48% of the vote.<ref name=2022results/>
+
+====Democratic primary====
+=====Candidates=====
+======Declared======
+*[[Chris Rothfuss]], incumbent Senator (2011-present)<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Democratic primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Chris Rothfuss]] (incumbent)
+  |votes      = 801
+  |percentage = 99.75
+}}
+{{Election box write-in with party link no change
+  |votes      = 2
+  |percentage = 0.25
+}}
+{{Election box total no change
+  |votes      = 803
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 11===
+{{See also|Wyoming's 11th State Senate district}}
+Wyoming Senate District 11 is located in southern Wyoming, representing the entirety of [[Carbon County, Wyoming|Carbon County]] and a portion of [[Sweetwater County, Wyoming|Sweetwater County]].<ref name="DistrictsReport"/> House Districts 15 and 47 are nested within SD 11.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Larry S. Hicks]] since his election in 2010. He won re-election in the [[2022 Wyoming Senate election|2022 general election]] with 78.36% of the vote against a [[Constitution Party (US)|Constitution Party]] opponent, winning renomination in the [[Republican Party (US)|Republican]] primary unopposed with 96.90% of the vote.<ref name=2022results/>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*[[Bob Davis (Wyoming politician)|Bob Davis]], member of the [[Wyoming House of Representatives]] (2023-present)<ref>{{cite web|url=https://www.wyomingnews.com/rocketminer/davis-to-run-for-wyoming-senate-district-11-seat/article_dcb39c64-3d5a-4cbc-9867-5c3dfdcb6846.html|website=RocketMiner|date=2 April 2026|title= Davis to run for Wyoming Senate District 11 seat|access-date=6 June 2026}}</ref>
+======Declined======
+*[[Larry S. Hicks]], incumbent Senator (2011-present)<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Bob Davis (Wyoming politician)|Bob Davis]]
+  |votes      = 2,728
+  |percentage = 98.45
+}}
+{{Election box write-in with party link no change
+  |votes      = 43
+  |percentage = 1.55
+}}
+{{Election box total no change
+  |votes      = 2,771
+  |percentage = 100.00
+}}{{Election box end}}
+
+====Democratic primary====
+=====Candidates=====
+======Declared======
+*Jim Wilson, electrical control operator<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Democratic primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Jim Wilson
+  |votes      = 297
+  |percentage = 97.38
+}}
+{{Election box write-in with party link no change
+  |votes      = 8
+  |percentage = 2.62
+}}
+{{Election box total no change
+  |votes      = 305
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 13===
+{{See also|Wyoming's 13th State Senate district}}
+Wyoming Senate District 13 is located in southeastern Wyoming in the [[Green River, Wyoming|Green River]]–[[Rock Springs, Wyoming|Rock Springs]] area, representing a portion of [[Sweetwater County, Wyoming|Sweetwater County]].<ref name="DistrictsReport"/> House Districts 39 and 60 are nested within SD 13.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Stacy Jones (Wyoming politician)|Stacy Jones]] since the [[2022 Wyoming Senate election|2022 general election]] where she defeated a [[Democratic Party (US)|Democratic]] opponent with 75.76% of the vote. She defeated incumbent senator [[Tom James (Wyoming politician)|Tom James]] in the [[Republican Party (US)|Republican]] primary with 67.67% of the vote.<ref name=2022results/>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*[[Stacy Jones (Wyoming politician)|Stacy Jones]], incumbent Senator (2023-present)<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Stacy Jones (Wyoming politician)|Stacy Jones]] (incumbent)
+  |votes      = 2,489
+  |percentage = 98.69
+}}
+{{Election box write-in with party link no change
+  |votes      = 33
+  |percentage = 1.31
+}}
+{{Election box total no change
+  |votes      = 2,522
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 15===
+{{See also|Wyoming's 15th State Senate district}}
+Wyoming Senate District 15 is located in southeastern Wyoming, representing a portion of [[Uinta County, Wyoming|Uinta County]].<ref name="DistrictsReport"/> House Districts 19 and 49 are nested within SD 15.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Wendy Davis Schuler]] since her election in 2018. She won re-election in the [[2022 Wyoming Senate election|2022 general election]] with 96.45% of the vote, winning renomination in the [[Republican Party (US)|Republican]] primary with 61.40% of the vote.<ref name=2022results/>
+
+====Republican Primary====
+=====Candidates=====
+======Declared======
+*[[Wendy Davis Schuler]], incumbent Senator (2019-present)<ref name=Filings/>
+*Chris Katzl, educator and writer<ref name=Filings/>
+*Jen Hegeman, [[Evanston, Wyoming|Evanston]] city council member<ref name=Filings/>
+*Tina Johnson<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Wendy Davis Schuler]] (incumbent)
+  |votes      = 2,551
+  |percentage = 61.75
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Tina Johnson
+  |votes      = 1,041
+  |percentage = 25.20
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Jen Hegeman
+  |votes      = 350
+  |percentage = 8.47
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Chris Katzl
+  |votes      = 184
+  |percentage = 4.45
+}}
+{{Election box write-in with party link no change
+  |votes      = 5
+  |percentage = 0.12
+}}
+{{Election box total no change
+  |votes      = 4,131
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 17===
+{{See also|Wyoming's 17th State Senate district}}
+Wyoming Senate District 17 is located in northeastern Wyoming, representing a portion of [[Teton County, Wyoming|Teton County]],<ref name="DistrictsReport"/> the only county that voted for [[Democratic Party (US)|Democratic]] nominee Kamala Harris in the 2024 presidential election. House Districts 16 and 23 are nested within SD 17.<ref name="Nesting"/> It has been represented by Democrat [[Mike Gierau]] since his election in 2018. He won re-election in the [[2022 Wyoming Senate election|2022 general election]] with 62.80% against [[Republican Party (US)|Republican]] and Libertarian opponents, winning renomination in the [[Democratic Party (US)|Democratic]] primary unopposed with 97.92% of the vote.<ref name=2022results/>
+
+====Democratic primary====
+=====Candidates=====
+======Declared======
+*[[Mike Gierau]], incumbent Senator (2015-present)<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Democratic primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Mike Gierau]] (incumbent)
+  |votes      = 1,200
+  |percentage = 99.67
+}}
+{{Election box write-in with party link no change
+  |votes      = 4
+  |percentage = 0.33
+}}
+{{Election box total no change
+  |votes      = 1,204
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 19===
+{{See also|Wyoming's 19th State Senate district}}
+Wyoming Senate District 19 is located in northern Wyoming, representing portions of [[Big Horn County, Wyoming|Big Horn]] and [[Park County, Wyoming|Park]] counties.<ref name="DistrictsReport"/> House Districts 25 and 26 are nested within SD 19.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Dan Laursen]] since the [[2022 Wyoming Senate election|2022 general election]] where he won unopposed with 93.85% of the vote. He defeated incumbent senator [[R. J. Kost]] and another opponent in the [[Republican Party (US)|Republican]] primary with a plurality of 42.91%.<ref name=2022results/>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*[[Paul Hoeft]], member of the [[Wyoming House of Representatives]] (2025-present)<ref>{{cite web|url=https://www.powelltribune.com/stories/hoeft-seeks-to-move-up-to-senate,174686|website=Powell Tribune|last=Baker|first=CJ|title=Hoeft seeks to move up to Senate|date=28 April 2026|access-date=6 June 2026}}</ref>
+*[[R. J. Kost]], former member of the [[Wyoming Senate]] (2019-2023)<ref>{{cite web|url=https://www.basinrepublican-rustler.com/content/r-j-kost-seeks-return-state-senate|website=Basin Republican Rustler|last=Peck|first=David|date=5 March 2026|access-date=6 June 2026|title= R. J. Kost seeks return to State Senate}}</ref>
+======Declined======
+*[[Dan Laursen]], incumbent Senator (2023-present)<ref name=Filings/>
+
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[R. J. Kost]]
+  |votes      = 2,752
+  |percentage = 53.32
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Paul Hoeft]]
+  |votes      = 2,395
+  |percentage = 46.41
+}}
+{{Election box write-in with party link no change
+  |votes      = 14
+  |percentage = 0.27
+}}
+{{Election box total no change
+  |votes      = 5,161
+  |percentage = 100.00
+}}{{Election box end}}
+===District 21===
+{{See also|Wyoming's 21st State Senate district}}
+Wyoming Senate District 21 is located in northern Wyoming, representing a portion of [[Sheridan County, Wyoming|Sheridan County]].<ref name="DistrictsReport"/> SD 21 and 22 are not subject to House District nesting.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Bo Biteman]] since his election in 2018. He won re-election in the [[2022 Wyoming Senate election|2022 general election]] with 73.18% of the vote against a [[Democratic Party (US)|Democratic]] opponent, winning renomination in the [[Republican Party (US)|Republican]] primary unopposed with 95.22% of the vote.<ref name=2022results/>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*[[Ken Pendergraft]], member of the [[Wyoming House of Representatives]] (2023-present)<ref name=SD21>{{cite web|url=https://cowboystatedaily.com/2026/03/18/state-rep-and-business-owner-battle-for-open-wyoming-senate-seat/|title=Battle For Biteman's Seat: House Rep. Ken Pendergraft Vies To Move Over To Senate|date=18 March 2026|access-date=6 June 2026|last=McFarland|first=Clair|website=Cowboy State Daily}}</ref>
+*Melissa Butcher, small business owner<ref name=SD21/>
+======Declined======
+*[[Bo Biteman]], incumbent Senator (2019-present)<ref name=SD21/>
+
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Melissa Butcher]]
+  |votes      = 3,361
+  |percentage = 58.18
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Ken Pendergraft]]
+  |votes      = 2,391
+  |percentage = 41.39
+}}
+{{Election box write-in with party link no change
+  |votes      = 25
+  |percentage = 0.43
+}}
+{{Election box total no change
+  |votes      = 5,777
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 23===
+{{See also|Wyoming's 23rd State Senate district}}
+Wyoming Senate District 23 is located in northeastern Wyoming, representing a portion of [[Campbell County, Wyoming|Campbell County]].<ref name="DistrictsReport"/> House Districts 3 and 31 are nested within SD 23.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Eric Barlow]] since the [[2022 Wyoming Senate election|2022 general election]] where he won 72.35% of the vote against an independent opponent. He won the [[Republican Party (US)|Republican]] primary with 80.47% of the vote with significant [[Write-in candidate|write-in]] opposition after incumbent senator [[Jeff Wasserburger]] did not stand for re-election.<ref name=2022results/>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*[[Abby Angelos]], member of the [[Wyoming House of Representatives]] (2023-present)<ref name=SD23>{{cite web|url=https://cowboystatedaily.com/2026/03/27/wyoming-house-rep-abby-angelos-not-john-bear-runs-for-barlows-senate-seat/|title=Wyoming House Rep. Abby Angelos — Not John Bear — Runs For Barlow’s Senate Seat|date=27 March 2026|website=Cowboy State Daily|access-date=6 June 2026|last=McFarland|first=Clair}}</ref>
+*Dwayne Dillinger, executive director of the [[Campbell County, Wyoming|Campbell County]] Parks & Recreation department<ref name=SD23/>
+======Declined======
+*[[Eric Barlow]], incumbent Senator (2023-present) ''([[2026 Wyoming gubernatorial election|running for governor]])''<ref name="Barlow" />
+*[[John Bear (politician)|John Bear]], member of the [[Wyoming House of Representatives]] (2021-present)<ref name=SD23/>
+
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Abby Angelos]]
+  |votes      = 2,054
+  |percentage = 55.19
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Dwayne Dillinger
+  |votes      = 1,657
+  |percentage = 44.52
+}}
+{{Election box write-in with party link no change
+  |votes      = 11
+  |percentage = 0.30
+}}
+{{Election box total no change
+  |votes      = 3,722
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 25===
+{{See also|Wyoming's 25th State Senate district}}
+Wyoming Senate District 25 is located in central Wyoming, representing a portion of [[Fremont County, Wyoming|Fremont County]].<ref name="DistrictsReport"/> House Districts 33 and 54 are nested within SD 25.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Cale Case]] since his election in 1998. He won re-election in the [[2022 Wyoming Senate election|2022 general election]] with 89.01% of the vote with some [[Write-in candidate|write-in]] opposition, winning renomination in the [[Republican Party (US)|Republican]] primary with 54.89% of the vote.<ref name=2022results/>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*[[Cale Case]], incumbent Senator (1999-present)<ref name=Filings/>
+*Lisa Wilson<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Cale Case]] (incumbent)
+  |votes      = 2,604
+  |percentage = 62.78
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Lisa Wilson
+  |votes      = 1,536
+  |percentage = 37.03
+}}
+{{Election box write-in with party link no change
+  |votes      = 8
+  |percentage = 0.19
+}}
+{{Election box total no change
+  |votes      = 4,148
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 27===
+{{See also|Wyoming's 27th State Senate district}}
+Wyoming Senate District 27 is located in central Wyoming in the [[Casper, Wyoming|Casper]] area, representing a portion of [[Natrona County, Wyoming|Natrona County]].<ref name="DistrictsReport"/> House Districts 35 and 36 are nested within SD 27.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Bill Landen]] since his election in 2006. He won re-election in the [[2022 Wyoming Senate election|2022 general election]] unopposed with 97.50% of the vote, winning renomination in the [[Republican Party (US)|Republican]] primary unopposed with 98.07% of the vote.<ref name=2022results/>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*Jim Corkery<ref name=Filings/>
+*Kevin Helling, surgeon<ref name=SD27>{{cite web|url=https://oilcity.news/government/state/2026/04/10/dr-kevin-helling-to-run-for-landens-wyoming-sd-27-seat/|title= Dr Kevin Helling to run for Landen’s Wyoming SD 27 seat|date=10 April 2026|access-date=6 June 2026|website=Oil City News}}</ref>
+*Marcia Neumiller, [[Natrona County, Wyoming|Natrona County]] [[Wyoming Republican Party]] state committeewoman<ref name=Filings/>
+======Declined======
+*[[Bill Landen]], incumbent Senator (2007-present)<ref name=SD27/>
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Kevin Helling]]
+  |votes      = 1,928
+  |percentage = 52.97
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Marcia Neumiller
+  |votes      = 1,093
+  |percentage = 30.02
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Jim Corkery
+  |votes      = 612
+  |percentage = 16.81
+}}
+{{Election box write-in with party link no change
+  |votes      = 7
+  |percentage = 0.19
+}}
+{{Election box total no change
+  |votes      = 3,640
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 29===
+{{See also|Wyoming's 29th State Senate district}}
+Wyoming Senate District 29 is located in central Wyoming in the [[Casper, Wyoming|Casper]] area, representing a portion of [[Natrona County, Wyoming|Natrona County]].<ref name="DistrictsReport"/> House Districts 37 and 39 are nested within SD 29.<ref name="Nesting"/> It has been represented by [[Republican Party (US)|Republican]] [[Bob Ide]] since the [[2022 Wyoming Senate election|2022 general election]] where he was elected unopposed with 91.44% of the vote with some [[Write-in candidate|write-in]] opposition. He defeated incumbent senator [[Drew Perkins]] in the Republican primary with 52.65% of the vote.<ref name=2022results/>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*[[Bob Ide]], incumbent Senator (2022-present)<ref name=SD29/>
+*Lisa Engebretsen, former [[Casper, Wyoming|Casper]] city councilor<ref name=SD29>{{cite web|url=https://oilcity.news/community/elections/2026/05/26/lisa-engebretsen-announces-campaign-for-wyoming-senate-district-29/|title= Lisa Engebretsen announces campaign for Wyoming Senate District 29|last=Byrd|first=Klark|date=26 May 2026|access-date=6 June 2026|website=Oil City News}}</ref>
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Lisa Engebretsen]]
+  |votes      = 2,153
+  |percentage = 52.27
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Bob Ide]] (incumbent)
+  |votes      = 1,954
+  |percentage = 47.44
+}}
+{{Election box write-in with party link no change
+  |votes      = 12
+  |percentage = 0.29
+}}
+{{Election box total no change
+  |votes      = 4,119
+  |percentage = 100.00
+}}{{Election box end}}
+
+===District 31===
+{{See also|Wyoming's 31st State Senate district}}
+Wyoming Senate District 31 is located in southeastern Wyoming in the [[Cheyenne, Wyoming|Cheyenne]] area, representing a portion of [[Laramie County, Wyoming|Laramie County]].<ref name="DistrictsReport">{{cite web |title=Statewide Senate Districts and House Districts By County Report |url=https://sos.wyo.gov/Elections/Docs/2024/2024_Districts_and_Precincts_by_County.pdf |website=Wyoming Secretary of State |access-date=23 June 2025}}</ref> House Districts 43 and 61 are nested within SD 31.<ref name="Nesting">{{cite web |title=2024 Wyoming Statutes Title 28 - Legislature Chapter 2 - Legislative Districts of Members Section 28-2-118 - Senate Legislative Districts; List of Nested House Districts Formed to Create Senate Districts. |url=https://law.justia.com/codes/wyoming/title-28/chapter-2/section-28-2-118/ |website=[[Justia]] |access-date=23 June 2025}}</ref> SD 31 was added after the 2020 redistricting cycle, with [[Republican Party (US)|Republican]] [[Evie Brennan]] representing the district since its creation. She was first elected in the [[2022 Wyoming Senate election|2022 general election]] unopposed with 96.21% of the vote, winning the [[Republican Party (US)|Republican]] primary with 56.44% of the vote.<ref name=2022results/>
+
+====Republican primary====
+=====Candidates=====
+======Declared======
+*[[Evie Brennan]], incumbent Senator (2023-present)<ref name=Filings/>
+*[[Daniel Singh]], member of the [[Wyoming House of Representatives]] (2023-present)<ref>{{cite web|url=https://capcity.news/community/elections/2026/04/14/state-rep-daniel-singh-announces-bid-for-senate-district-31-seat/|title= State Rep. Daniel Singh announces bid for Senate District 31 seat|last=Culkin|first=Tommy|date=14 April 2026|access-date=6 June 2026}}</ref>
+=====Results=====
+{{Election box begin no change |title=Republican primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Evie Brennan]] (incumbent)
+  |votes      = 1,753
+  |percentage = 65.36
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Daniel Singh]]
+  |votes      = 894
+  |percentage = 33.33
+}}
+{{Election box write-in with party link no change
+  |votes      = 35
+  |percentage = 1.30
+}}
+{{Election box total no change
+  |votes      = 2,682
+  |percentage = 100.00
+}}{{Election box end}}
+
+====Democratic primary====
+=====Candidates=====
+======Declared======
+*Shifa Hamid<ref name=Filings/>
+=====Results=====
+{{Election box begin no change |title=Democratic primary results<ref name="PrimUnoff"/>}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Shifa Hamid
+  |votes      = 381
+  |percentage = 97.19
+}}
+{{Election box write-in with party link no change
+  |votes      = 11
+  |percentage = 2.81
+}}
+{{Election box total no change
+  |votes      = 392
+  |percentage = 100.00
+}}{{Election box end}}
+
+==References==
+{{reflist}}
+
+==See also==
+* [[List of Wyoming legislatures]]
+
+{{2026 United States elections}}
+
+[[Category:2026 Wyoming elections]]
+[[Category:2026 state legislature elections in the United States|Wyoming Senate]]
+[[Category:Wyoming Senate elections]]

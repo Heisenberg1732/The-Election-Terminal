@@ -1,0 +1,2281 @@
+<!-- title: 2026 Alabama Senate election -->
+{{short description|Legislative election in Alabama}}
+{{distinguish|2026 United States Senate election in Alabama}}
+{{see also|2026 United States state legislative elections|2026 Alabama elections}}
+{{Use American English|date=June 2026}}
+{{use mdy dates|date=March 2023}}
+{{Infobox election
+| election_name = 2026 Alabama Senate election
+| country = Alabama
+| type = legislative
+| ongoing = yes
+| previous_election = 2022 Alabama Senate election
+| previous_year = 2022
+| election_date = November 3, 2026
+| next_election = 2030 Alabama Senate election
+| next_year = 2030
+| seats_for_election = All 35 seats of the [[Alabama Senate]]
+| majority_seats = 18
+| image_size = 150x150px
+| image1 = Garlan Gudger (cropped).png
+| leader1 = [[Garlan Gudger]]
+| party1 = Alabama Republican Party
+| leader_since1 = December 3, 2024
+| seats_before1 = '''27'''
+| seats_needed1 = {{steady}}
+| seats_after1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = Bobby Singleton (cropped).png
+| leader2 = [[Bobby Singleton (politician)|Bobby Singleton]]
+| party2 = Alabama Democratic Party
+| leader_since2 = January 8, 2019
+| seats_before2 = 8
+| seats_needed2 = {{gain}} 10
+| seats_after2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = 2026_Alabama_Senate_incumbents.svg
+| map_caption = '''Map of the incumbents:''' <br />{{legend0|#F48882|Republican incumbent}} {{legend0|#ca0120|Republican incumbent retiring or lost primary}}<br />{{legend0|#92C5DE|Democratic incumbent}}
+| title = President pro tempore of the Senate
+| before_election = [[Garlan Gudger]]
+| before_party = Alabama Republican Party
+| after_election = 
+| after_party = 
+| leaders_seat1 = [[Alabama's 4th Senate district|4th]]
+| leaders_seat2 = [[Alabama's 24th Senate district|24th]]
+}}
+{{Elections in Alabama sidebar}}
+ 
+The '''2026 Alabama Senate election''' will be held on November 3, 2026. Voters will elect members of the [[Alabama Senate]] in all 35 of the [[U.S. state]] of [[Alabama]]'s legislative districts to serve a four-year term. The first round of the primary took place on May 19, 2026.
+
+Prior to the election, the [[Republican Party of Alabama]] held a wide majority over the [[Democratic Party of Alabama]], controlling 27 seats to their eight seats.
+
+This election will take place alongside races for [[2026 United States Senate election in Alabama |U.S. Senate]], [[2026 United States House of Representatives elections in Alabama |U.S. House]], [[2026 Alabama gubernatorial election|governor]], [[2026 Alabama House of Representatives election|state house]], and [[2026 Alabama elections|numerous other state and local offices]].
+
+== Background ==
+===''Stone v. Allen''===
+During the [[2020 United States redistricting cycle|2020 redistricting cycle]], Alabama's congressional and state legislative maps faced legal challenges for alleged violations of Section 2 of the [[Voting Rights Act of 1965]]. 27% of Alabama's population is [[African American]], but only eight of Alabama's senate districts, or 23%, were drawn with a black majority. The initial complaint challenged twelve of the senate districts and twenty-one of the state house districts, although the lawsuit was ultimately reduced to four of the senate districts in [[Huntsville, Alabama|Huntsville]] and [[Montgomery, Alabama|Montgomery]].<ref>{{cite web |title=Complaint in ''Thomas v. Merrill''|url=https://vhdshf2oms2wcnsvk7sdv3so.blob.core.windows.net/thearp-media/documents/Complaint_12.15.21.pdf|date=15 November 2021|access-date=March 30, 2024}}</ref><ref>{{cite web |title=Fourth Amended Complaint in ''Stone v. Allen''|url=https://vhdshf2oms2wcnsvk7sdv3so.blob.core.windows.net/thearp-media/documents/AL_221-cv-1531_126.pdf|date=6 December 2023|access-date=March 30, 2024}}</ref>
+
+On 29 May 2026, a federal appeals court allowed the legislature to use the state senate maps drawn in 2021 after a previous ruling had forced the redrawing of two senate districts in Montgomery.<ref>{{cite news |last1=Barrett |first1=Anna |title=Federal appeals court allows Alabama to use 2021 state Senate map |url=https://alabamareflector.com/2026/05/29/federal-appeals-court-allows-alabama-to-use-2021-state-senate-map/ |access-date=30 May 2026 |date=29 May 2026}}</ref> On the same day, Governor [[Kay Ivey]] voided the results of the primaries in newly-drawn senate districts 25 and 26, calling a new special primary for the two districts to take place on August 11.<ref>{{cite web |title=Senate Districts 25 and 26 Special Primary Election Proclamation |url=https://governor.alabama.gov/newsroom/2026/05/senate-districts-25-and-26-special-primary-election-proclamation/ |website=Office of the Governor of Alabama |access-date=30 May 2026}}</ref>
+
+==Special elections since 2022==
+{{transcluded section|source=List of special elections to the Alabama Senate # 2023–2026 Legislature}}
+{{#section-h:List of special elections to the Alabama Senate|2023–2026 Legislature}}
+
+==Retirements==
+===Republicans===
+#[[Alabama's 2nd Senate district|District 2]]: [[Tom Butler (Alabama politician)|Tom Butler]] is retiring<ref>{{cite web |last1=McLaughlin |first1=Bud |title=Tom Butler, longtime Alabama State Senator, not seeking re-election in 2026 |url=https://yellowhammernews.com/tom-butler-longtime-alabama-state-senator-not-seeking-re-election-in-2026/ |website=Yellowhammer News |date=July 7, 2025 |access-date=7 July 2025}}</ref>
+#[[Alabama's 34th Senate district|District 34]]: [[Jack W. Williams (politician)|Jack Williams]] is retiring to run for [[2026 Alabama Commissioner of Agriculture and Industries election|commissioner of Agriculture and Industries]].<ref>{{cite web |last1=Moseley |first1=Brandon |title=Jack Williams – candidate for Commissioner of Agriculture – campaigns in St. Clair County |url=https://www.alabamagazette.com/story/2024/10/01/news/jack-williams-candidate-for-commissioner-of-agriculture-campaigns-in-st-clair-county/4442.html |website=The Alabama Gazette |access-date=November 18, 2024 |date=October 1, 2024}}</ref>
+
+==Incumbents defeated==
+===In primary elections===
+====Republicans====
+#[[Alabama's 15th Senate district|District 15]]: [[Dan Roberts (politician)|Dan Roberts]] lost renomination to Scott Ortis.<ref name="Primary Losses">{{cite web|url=https://www.al.com/politics/2026/05/these-8-veteran-lawmakers-lost-in-alabamas-primary-election.html|title=These 8 veteran lawmakers lost in Alabama’s primary election|last=Cason|first=Mike|date=May 20, 2026|access-date=May 20, 2026|website=[[List of Advance subsidiaries#Alabama Media Group|AL.com]]}}</ref>
+#[[Alabama's 22nd Senate district|District 22]]: [[Greg Albritton]] lost renomination to Terry Waters.<ref name="Primary Losses"/>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2026 Alabama State Legislative Forecast |url=https://projects.statenavigate.com/25-26/states/al/forecast-upper.html |access-date=2026-10-14 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Safe|R}}
+| October 14, 2026
+|}
+
+
+== Overview ==
+{| class="wikitable"
+|-
+|colspan=13 align=center|[[File:Alabama State Senate Composition 2023.svg|300px]]
+|-
+! rowspan="2" colspan="2" | Party
+! rowspan="2" | Candidates
+! colspan="2" | Votes
+! colspan="3" | Seats
+|-
+! {{Abbr|No.|Number}}
+! %
+! Before
+! After
+! +/–
+|-
+! style="background-color:{{party color|Republican Party (United States)}}" |
+| [[Arizona Republican Party|Republican]]
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" {{party shading/Republican}} | 27
+| align="right" | 
+| align="right" | 
+|-
+! style="background-color:{{party color|Democratic Party (United States)}}" |
+| [[Alabama Democratic Party|Democratic]]
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 8
+| align="right" | 
+| align="right" | 
+|-
+| colspan="3" align="left" | '''Total'''
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 
+| align="right" | 
+|}
+
+== Summary of results by Alabama Senate district ==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! Incumbent !! colspan="2" | Party !! Elected senator !! colspan="2" | Outcome
+|-
+| [[Alabama's 1st Senate district|1st]]
+| [[Tim Melson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| [[Tim Melson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]]
+|-
+| [[Alabama's 2nd Senate district|2nd]]
+| [[Tom Butler (Alabama politician)|Tom Butler]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 3rd Senate district|3rd]]
+| [[Arthur Orr]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 4th Senate district|4th]]
+| [[Garlan Gudger]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]]
+|-
+| [[Alabama's 5th Senate district|5th]]
+| [[Matt Woods (politician)|Matt Woods]]{{efn|Succeeded Republican senator [[Greg Reed]], who resigned in 2025 to join governor [[Kay Ivey]]'s administration, after a [[2025 Alabama Senate District 5 special election|June 2025 special election]].}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| [[Matt Woods (politician)|Matt Woods]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+|-
+| [[Alabama's 6th Senate district|6th]]
+| [[Larry Stutts]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 7th Senate district|7th]]
+| [[Sam Givhan]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 8th Senate district|8th]]
+| [[Steve Livingston]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 9th Senate district|9th]]
+| [[Wes Kitchens]]{{efn|Kitchens took office in a special election following the resignation of [[Clay Scofield]].}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| [[Wes Kitchens]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+|-
+| [[Alabama's 10th Senate district|10th]]
+| [[Andrew Jones (American politician)|Andrew Jones]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]]
+|-
+| [[Alabama's 11th Senate district|11th]]
+| [[Lance Bell]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 12th Senate district|12th]]
+| [[Keith Kelley (politician)|Keith Kelley]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| [[Keith Kelley (politician)|Keith Kelley]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+|-
+| [[Alabama's 13th Senate district|13th]]
+| [[Randy Price]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 14th Senate district|14th]]
+| [[April Weaver]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 15th Senate district|15th]]
+| [[Dan Roberts (politician)|Dan Roberts]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]]
+|-
+| [[Alabama's 16th Senate district|16th]]
+| [[J. T. Waggoner]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 17th Senate district|17th]]
+| [[Shay Shelnutt]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| [[Shay Shelnutt]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+|-
+| [[Alabama's 18th Senate district|18th]]
+| [[Rodger Smitherman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Alabama Democratic Party|Dem]] 
+| [[Rodger Smitherman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Alabama Democratic Party|Dem]] 
+|-
+| [[Alabama's 19th Senate district|19th]]
+| [[Merika Coleman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Alabama Democratic Party|Dem]] 
+| [[Merika Coleman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Alabama Democratic Party|Dem]] 
+|-
+| [[Alabama's 20th Senate district|20th]]
+| [[Linda Coleman-Madison]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Alabama Democratic Party|Dem]] 
+| [[Linda Coleman-Madison]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Alabama Democratic Party|Dem]] 
+|-
+| [[Alabama's 21st Senate district|21st]]
+| [[Gerald Allen (politician)|Gerald Allen]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| [[Gerald Allen (politician)|Gerald Allen]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+|-
+| [[Alabama's 22nd Senate district|22nd]]
+| [[Greg Albritton]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 23rd Senate district|23rd]]
+| [[Robert Stewart (Alabama politician)|Robert Stewart]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Alabama Democratic Party|Dem]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 24th Senate district|24th]]
+| [[Bobby Singleton (politician)|Bobby Singleton]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Alabama Democratic Party|Dem]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 25th Senate district|25th]]
+| [[Will Barfoot]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 26th Senate district|26th]]
+| [[Kirk Hatcher]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Alabama Democratic Party|Dem]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 27th Senate district|27th]]
+| [[Jay Hovey]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| [[Jay Hovey]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]]
+|-
+| [[Alabama's 28th Senate district|28th]]
+| [[Billy Beasley]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Alabama Democratic Party|Dem]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 29th Senate district|29th]]
+| [[Donnie Chesteen]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 30th Senate district|30th]]
+| [[Clyde Chambliss]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| [[Clyde Chambliss]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+|-
+| [[Alabama's 31st Senate district|31st]]
+| [[Josh Carnley]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| [[Josh Carnley]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+|-
+| [[Alabama's 32nd Senate district|32nd]]
+| [[Chris Elliott (politician)|Chris Elliott]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| 
+| 
+|-
+| [[Alabama's 33rd Senate district|33rd]]
+| [[Vivian Davis Figures]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Alabama Democratic Party|Dem]] 
+| [[Vivian Davis Figures]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Alabama Democratic Party|Dem]] 
+|-
+| [[Alabama's 34th Senate district|34th]]
+| [[Jack W. Williams (politician)|Jack W. Williams]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| TBD
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]]
+|-
+| [[Alabama's 35th Senate district|35th]]
+| [[David Sessions]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+| [[David Sessions]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Alabama Republican Party|Rep]] 
+|-
+|}
+
+==List of districts==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 1|District 1]] • [[#District 2|District 2]] • [[#District 3|District 3]] • [[#District 4|District 4]] • [[#District 5|District 5]] • [[#District 6|District 6]] • [[#District 7|District 7]] • [[#District 8|District 8]] • [[#District 9|District 9]] • [[#District 10|District 10]] • [[#District 11|District 11]] • [[#District 12|District 12]] • [[#District 13|District 13]] • [[#District 14|District 14]] • [[#District 15|District 15]] • [[#District 16|District 16]] • [[#District 17|District 17]] • [[#District 18|District 18]] • [[#District 19|District 19]] • [[#District 20|District 20]] • [[#District 21|District 21]] • [[#District 22|District 22]] • [[#District 23|District 23]] • [[#District 24|District 24]] • [[#District 25|District 25]] • [[#District 26|District 26]] • [[#District 27|District 27]] • [[#District 28|District 28]] • [[#District 29|District 29]] • [[#District 30|District 30]] • [[#District 31|District 31]] • [[#District 32|District 32]] • [[#District 33|District 33]] • [[#District 34|District 34]] • [[#District 35|District 35]]__NOTOC__
+|}
+
+==District 1==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Tim Melson]], incumbent state senator<ref>{{cite web |last1=Shipley |first1=Austen |title='More work to do': State Sen. Tim Melson announces re-election bid for District 1 |url=https://1819news.com/news/item/more-work-to-do-state-sen-tim-melson-announces-re-election-bid-for-district-1 |website=1819 News |access-date=17 October 2025 |date=October 17, 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Tim Melson
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA">{{cite web |title=Alabama Realtors PAC announces 2026 House, Senate endorsements |url=https://www.alreporter.com/2026/04/29/alabama-realtors-pac-announces-2026-house-senate-endorsements/ |website=Alabama Political Reporter |access-date=30 April 2026 |date=April 29, 2026}}</ref>
+*[[Manufacture Alabama]]<ref name="Manufacture1">{{cite web |title=Manufacture Alabama announces Senate 2026 election cycle endorsements |url=https://www.alreporter.com/2025/12/23/manufacture-alabama-announces-senate-2026-election-cycle-endorsements/ |website=Alabama Political Reporter |access-date=23 December 2025 |date=December 23, 2025}}</ref>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 1st Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Tim Melson]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 2==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*John Roberts, businessman and candidate for [[U.S. representative]] in [[2022 United States House of Representatives elections in Alabama#District 5|2022]]<ref>{{cite web |last1=Everett |first1=Grayson |title=John Roberts, GOP businessman and one-time North Alabama congressional candidate, running for State Senate District 2 |url=https://yellowhammernews.com/john-roberts-gop-businessman-and-one-time-north-alabama-congressional-candidate-running-for-state-senate-district-2/ |website=Yellowhammer News |date=July 10, 2025 |access-date=10 July 2025}}</ref>
+
+=====Declined=====
+*[[Tom Butler (Alabama politician)|Tom Butler]], incumbent state senator<ref>{{cite web |last1=Taylor |first1=Caleb |title=Report: State Sen. Tom Butler won't seek re-election in 2026 |url=https://1819news.com/news/item/report-state-sen-tom-butler-wont-seek-re-election-in-2026 |website=1819 News |access-date=7 July 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = John Roberts
+| list =
+'''Organizations'''
+*[[Alabama Farmers Federation]]<ref>{{cite web |title=ALFA endorses John Roberts for Alabama State Senate: ‘will be an outstanding public servant’ |url=https://yellowhammernews.com/alfa-endorses-john-roberts-for-alabama-state-senate-will-be-an-outstanding-public-servant/ |website=Yellowhammer News |access-date=12 December 2025 |date=December 12, 2025}}</ref>
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref>{{cite web |title=BCA's ProgressPAC endorses John Roberts for Senate District 2 |url=https://www.alreporter.com/2025/07/29/bcas-progresspac-endorses-john-roberts-for-senate-district-2/ |website=Alabama Political Reporter |date=July 29, 2025 |access-date=29 July 2025}}</ref>
+*[[Manufacture Alabama]]<ref name="RobertsHarwell">{{cite web |last1=Shipley |first1=Austen |title=Roberts, Harwell endorsed by Manufacture Alabama in state Senate bids |url=https://1819news.com/news/item/roberts-harwell-endorsed-by-manufacture-alabama-in-state-senate-bids |website=1819 News |access-date=28 December 2025 |date=December 26, 2025}}</ref>
+}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Rudolph Valentino Drake<ref name=ALD2026/>
+
+=====Eliminated in primary=====
+*Alex House, academic advisor<ref name=ALD2026>{{#invoke:cite|web|title=2026 Candidates|url=https://aldemocrats.org/2026-qualified-candidates|work=Alabama Democrats |date=January 8, 2026}}</ref>
+
+=====Eliminated in primary=====
+*Guy Sotomayor, pilot and nominee for [[Madison County, Alabama|Madison County]] Commission chair in 2024<ref name="FTFVF">{{cite web |title=Our Candidates |url=https://www.forthefuturepac.com/candidates |website=For The Future Victory Fund |access-date=2 December 2025}}</ref>
+
+====Results====
+{{Election box begin no change
+ | title=Democratic primary<ref name="Primary">{{cite web |title=Unofficial Election Night Results |url=https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001290 |website=Alabama Secretary of State |access-date=20 May 2026}}</ref>}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Rudolph Valentino Drake
+ | votes=4,561
+ | percentage=36.57}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Alex House
+ | votes=4,221
+ | percentage=33.85}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Guy Sotomayor
+ | votes=3,689
+ | percentage=29.58}}
+{{Election box total no change
+ | votes=12,471
+ | percentage=100.00}}
+{{Election box end}}
+
+====Runoff====
+=====Results=====
+{{Election box begin no change
+ | title=Democratic primary runoff<ref>{{cite web |title=2026 PRIMARY RUNOFF ELECTION Statewide Results |url=https://www2.alabamavotes.gov/electionNight/statewideResultsByContest.aspx?ecode=1001295 |website=Alabama Secretary of State |access-date=17 June 2026}}</ref>}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Rudolph Valentino Drake
+ | votes=3,146
+ | percentage=53.49}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Alex House
+ | votes=2,736
+ | percentage=46.51}}
+{{Election box total no change
+ | votes=5,882
+ | percentage=100.00}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 2nd Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=John Roberts
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Rudolph Valentino Drake
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 3==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Arthur Orr]], incumbent state senator<ref>{{cite web |title=Sen. Arthur Orr qualifies for new term in Alabama Senate |url=https://www.alreporter.com/2026/01/16/sen-arthur-orr-qualifies-for-new-term-in-alabama-senate/ |website=Alabama Political Reporter |access-date=16 January 2026 |date=January 16, 2026}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Arthur Orr
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA2">{{cite web |title=BCA’s ProgressPAC endorses lawmakers for 2026 election cycle |url=https://www.alreporter.com/2025/11/21/bcas-progresspac-endorses-lawmakers-for-2026-election-cycle/ |website=Alabama Political Reporter |access-date=21 November 2025 |date=November 21, 2025}}</ref>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*John Dickey, educator<ref>{{cite web |last1=Smith |first1=Kayla |title=Meet the Candidates: Madison County Democrats mobilizing for 2026 |url=https://whnt.com/news/politics/your-local-election-headquarters/meet-the-candidates-madison-county-democrats-mobilizing-for-2026/ |access-date=December 13, 2025 |work=[[WHNT]] |date=November 5, 2025}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 3rd Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Arthur Orr]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=John Dickey
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 4==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Garlan Gudger]], incumbent state senator<ref name="RQualified"/>
+
+=====Eliminated in primary=====
+*JR Bowling, candidate for state house in [[2018 Alabama House of Representatives election|2018]]<ref>{{cite web |title=JR Bowling announces candidacy for Senate District 4 |url=https://www.alreporter.com/2025/12/22/jr-bowling-announces-candidacy-for-senate-district-4/ |website=Alabama Political Reporter |access-date=22 December 2025 |date=December 22, 2025}}</ref>
+
+=====Declined=====
+*Justin Pruett, former member of the [[Hanceville, Alabama|Hanceville]] City Council<ref>{{cite web |last1=Taylor |first1=Caleb |title=Justin Pruett declines primary challenge against Pro-Tem Garlan Gudger days after announcing bid |url=https://1819news.com/news/item/justin-pruett-declines-primary-challenge-against-pro-tem-garlan-gudger-days-after-announcing-bid |website=1819 News |access-date=5 January 2026 |date=January 5, 2026}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = J.R. Bowling
+| list =
+'''Organizations'''
+*[[National Association for Gun Rights]]<ref name="NAGR">{{cite web |last1=Fogel |first1=Apryl Marie |title=National Association for Gun Rights makes primary endorsements |url=https://1819news.com/news/item/national-association-for-gun-rights-makes-primary-endorsements |website=1819 News |access-date=6 May 2026 |date=May 5, 2026}}</ref>
+}}
+{{Endorsements box
+| title = Garlan Gudger
+| list =
+'''Organizations'''
+*[[Alabama Forestry Association]]<ref>{{cite web |last1=Blevins |first1=Sherri |title=Alabama Forestry Association endorses Gudger and Ledbetter for re-election to home districts |url=https://yellowhammernews.com/alabama-forestry-association-endorses-gudger-and-ledbetter-for-re-election-to-home-districts/ |website=Yellowhammer News |access-date=14 October 2025 |date=October 14, 2025}}</ref>
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref>{{cite web |title=BCA's ProgressPAC endorses Senate Pro Tem Gudger, Speaker Ledbetter for re-election |url=https://www.alreporter.com/2025/07/02/bcas-progresspac-endorses-senate-pro-tem-gudger-speaker-ledbetter-for-re-election/ |website=Alabama Political Reporter |date=July 2, 2025 |access-date=2 July 2025}}</ref>
+*[[Electric Cooperatives of Alabama]]<ref>{{cite web |last1=Monger |first1=Craig |title=Electric co-ops endorse Gudger for reelection — ‘We are grateful for his leadership’ |url=https://1819news.com/news/item/electric-co-ops-endorse-gudger-for-reelection-we-are-grateful-for-his-leadership |website=1819 News |access-date=2 December 2025 |date=July 22, 2025}}</ref>
+*[[Manufacture Alabama]]<ref>{{cite web |title=Manufacture Alabama endorses Ledbetter, Gudger for reelection |url=https://www.alreporter.com/2025/11/04/manufacture-alabama-endorses-ledbetter-gudger-for-reelection/ |website=Alabama Political Reporter |access-date=4 November 2025 |date=November 4, 2025}}</ref>
+*[[Political Victory Fund|National Rifle Association Political Victory Fund]]<ref name="NRA">{{cite web |last1=Fogel |first1=Apryl Marie |title=NRA PAC makes primary endorsements; Passes on several key races |url=https://1819news.com/news/item/nra-pac-makes-primary-endorsements-passes-on-several-key-races |website=1819 News |access-date=29 April 2026 |date=April 29, 2026}}</ref>
+}}
+
+====Polling====
+{{hidden begin|titlestyle=background:#cff|title=Hypothetical polling|contentstyle=border:solid 1px silver; padding:8px; background:var(--background-color-base); color:var(--color-base);}}
+
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- valign=bottom
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|Key:<br />A – all adults<br />RV – registered voters<br />LV – likely voters<br />V – unclear|name="Key"}}
+! Margin<br />of error
+! style="width:60px;"| Garlan<br />Gudger
+! style="width:60px;"| Cindy<br />Myrex
+! style="width:60px;"| Kerry<br />Watson
+! style="width:60px;"| Bradley<br />Williams
+! Undecided
+|-
+|style="text-align:left;" rowspan=3|Cullman Daily<ref>{{cite web |last1=Taylor |first1=Caleb |title=Cindy Myrex for Senate? Poll shows her in statistical tie with Garlan Gudger in State Senate race in 2026 |url=https://1819news.com/news/item/cindy-myrex-for-senate-poll-shows-her-in-statistical-tie-with-garlan-gudger-in-state-senate-race-in-2026 |website=1819 News |access-date=14 August 2025 |date=August 13, 2025}}</ref>
+|rowspan=3|August 13, 2025
+|rowspan=3|355 (V)
+|rowspan=3|±&nbsp;5%
+|{{party shading/Republican}}|'''30%'''
+|29%
+|{{N/A}}
+|{{N/A}}
+|{{party shading/Undecided}}|'''41%'''
+|-
+|{{party shading/Republican}}|'''31%'''
+|{{N/A}}
+|22%
+|{{N/A}}
+|{{party shading/Undecided}}|'''47%'''
+|-
+|{{party shading/Republican}}|'''33%'''
+|{{N/A}}
+|{{N/A}}
+|23%
+|{{party shading/Undecided}}|'''44%'''
+|}
+
+{{hidden end}}
+
+====Results====
+{{Election box begin no change
+ | title=Republican primary<ref name="Primary"/>}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Garlan Gudger]] (incumbent)
+ | votes=15,422
+ | percentage=64.65}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=J.R. Bowling
+ | votes=8,432
+ | percentage=35.35}}
+{{Election box total no change
+ | votes=23,854
+ | percentage=100.00}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 4th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Garlan Gudger]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 5==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Matt Woods (politician)|Matt Woods]], incumbent senator<ref name="RQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Matt Woods
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA R1">{{cite web |last1=Blevins |first1=Sherri |title=BCA endorses first round of ‘pro-business legislative champions’ in 2026 election cycle |url=https://yellowhammernews.com/bca-endorses-first-round-of-pro-business-legislative-champions-in-2026-election-cycle/ |website=Yellowhammer News |access-date=24 September 2025 |date=September 23, 2025}}</ref>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 5th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Matt Woods (politician)|Matt Woods]]
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 6==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Larry Stutts]], incumbent state senator<ref>{{cite web |last1=Taylor |first1=Caleb |title=State Sen. Larry Stutts announces reelection run in 2026 |url=https://1819news.com/news/item/state-sen-larry-stutts-announces-re-election-run-in-2026 |website=1819 News |access-date=5 December 2025 |date=December 5, 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Larry Stutts
+| list =
+'''Organizations'''
+*[[Alabama Farmers Federation]]<ref>{{cite web |title=Alabama Farmers Federation endorses Sen. Larry Stutts and Norman Crow |url=https://www.alreporter.com/2025/07/23/alabama-farmers-federation-endorses-sen-larry-stutts-and-norman-crow/ |website=Alabama Political Reporter |date=July 23, 2025 |access-date=23 July 2025}}</ref>
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Bobby Martin<ref name=ALD2026/>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 6th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Larry Stutts]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Bobby Martin
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 7==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Sam Givhan]], incumbent state senator<ref name="RQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Sam Givhan
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA2"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Jared Sluss<ref name=ALD2026/>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 7th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Sam Givhan]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Jared Sluss
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 8==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Steve Livingston]], incumbent state senator<ref>{{cite web |last1=Moseley |first1=Brandon |title=The 2026 election campaign season starts off with a bang in Henagar |url=https://www.alabamagazette.com/story/2025/07/01/news/the-2026-election-campaign-season-starts-off-with-a-bang-in-henagar/7074.html |website=The Alabama Gazette |access-date=6 July 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Steve Livingston
+| list =
+'''Organizations'''
+*[[Alabama Forestry Association]]<ref>{{cite web |title=Alabama Forestry Association Endorses Livingston, Stadthagen for Legislature |url=https://alpolitics.com/alabama-forestry-association-endorses-livingston-stadthagen-for-legislature/ |website=ALPolitics.com |access-date=29 October 2025 |date=October 29, 2025}}</ref>
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA R1"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Katie Kramer<ref name=ALD2026/>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 8th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Steve Livingston]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Katie Kramer
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 9==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Wes Kitchens]], incumbent state senator<ref name="RQualified">{{cite web |title=Qualified 2026 Republican Candidates |url=https://algop.org/qualified-2026-republican-candidates/ |website=Alabama Republican Party |access-date=5 January 2026}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Wes Kitchens
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA R1"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 9th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Wes Kitchens]]
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 10==
+
+===Republican primary===
+
+====Candidates====
+
+=====Nominee=====
+*[[Andrew Jones (American politician)|Andrew Jones]], incumbent state senator<ref>{{cite web |last1=Shipley |first1=Austen |title=Andrew Jones announces re-election bid to Alabama Senate |url=https://yellowhammernews.com/andrew-jones-announces-re-election-bid-to-alabama-senate/ |website=Yellowhammer News |date=May 21, 2025 |access-date=22 May 2025}}</ref>
+
+=====Eliminated in primary=====
+*Amy Dozier Minton, vice chair of the [[Etowah County, Alabama|Etowah County]] Republican Party<ref>{{cite web |last1=Taylor |first1=Caleb |title=Amy Dozier Minton announces State Senate District 10 run |url=https://1819news.com/news/item/amy-dozier-minton-announces-state-senate-district-10-run |website=1819 News |access-date=20 June 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Andrew Jones
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA2"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+*[[Political Victory Fund|National Rifle Association Political Victory Fund]]<ref name="NRA"/>
+}}
+{{Endorsements box
+| title = Amy Dozier Minton
+| list =
+'''Organizations'''
+*[[Alabama Farmers Federation]]<ref>{{cite web |title=Alabama Farmers Federation endorses Amy Minton for SD10 |url=https://www.alreporter.com/2025/09/11/alabama-farmers-federation-endorses-amy-minton-for-sd10/ |website=Alabama Political Reporter |access-date=11 September 2025 |date=September 11, 2025}}</ref>
+}}
+
+====Results====
+{{Election box begin no change
+ | title=Republican primary<ref name="Primary"/>}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Andrew Jones (American politician)|Andrew Jones]] (incumbent)
+ | votes=8,308
+ | percentage=53.83}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=Amy Dozier Minton
+ | votes=7,127
+ | percentage=46.17}}
+{{Election box total no change
+ | votes=15,435
+ | percentage=100.00}}
+{{Election box end}}
+
+===Independent candidates===
+====Declared====
+*Jesse Battles, business owner and disqualified candidate in the primary election<ref>{{cite web |last1=Taylor |first1=Caleb |title=Jesse Battles running as independent in Senate District 10 |url=https://1819news.com/news/item/jesse-battles-running-as-independent-in-senate-district-10 |website=1819 News |access-date=20 April 2026 |date=April 20, 2026}}</ref>
+
+===General election===
+
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 10th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Andrew Jones (American politician)|Andrew Jones]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Independent politician
+ | candidate=Jesse Battles
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 11==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Lance Bell]], incumbent state senator<ref name="RQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Lance Bell
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA R1"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Donald Mottern, journalist<ref>{{cite web |title=Donald Mottern announces bid for state Senate District 11 |url=https://www.shelbycountyreporter.com/2025/07/03/donald-mottern-announces-bid-for-state-senate-district-11/ |website=Shelby County Reporter |date=July 3, 2025 |access-date=22 July 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Donald Mottern
+| list =
+'''Organizations'''
+*[[Alabama Cannabis Coalition]]<ref>{{cite web |title=The Alabama Cannabis Coalition has publicly endorsed Donald Mottern for Alabama State Senate, District 11 in the 2026 Midterm Election. |url=https://www.facebook.com/ALCANNACOALITION/photos/the-alabama-cannabis-coalition-has-publicly-endorsed-donald-mottern-for-alabama-/1055646356695015/?_rdr |website=Facebook |publisher=Alabama Cannabis Coalition |access-date=22 July 2025}}</ref>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 11th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Lance Bell]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Donald Mottern
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 12==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Keith Kelley (politician)|Keith Kelley]], incumbent state senator<ref>{{cite web |last1=Everett |first1=Grayson |title=State Sen. Keith Kelley announces 2026 re-election bid: ‘I show up. I listen. And I follow through.’ |url=https://yellowhammernews.com/state-sen-keith-kelley-announces-2026-re-election-bid-i-show-up-i-listen-and-i-follow-through/ |website=Yellowhammer News |access-date=18 December 2025 |date=December 18, 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Keith Kelley
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA2"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 12th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Keith Kelley (politician)|Keith Kelley]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 13==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Randy Price]], incumbent state senator<ref name="RQualified"/>
+
+=====Eliminated in primary=====
+*[[Gerald Dial]], former state senator (1983–2006, 2010–2018)<ref>{{cite web |last1=Taylor |first1=Caleb |title=Former State Sen. Gerald Dial qualifies for State Senate District 13 bid |url=https://1819news.com/news/item/former-state-sen-gerald-dial-qualifies-for-state-senate-district-13-bid |website=1819 News |access-date=23 January 2026 |date=January 23, 2026}}</ref><ref name="Primary"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Gerald Dial
+| list =
+'''Organizations'''
+*[[National Association for Gun Rights]]<ref name="NAGR"/>
+}}
+{{Endorsements box
+| title = Randy Price
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA2"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+*[[Political Victory Fund|National Rifle Association Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+{{Election box begin no change
+ | title=Republican primary<ref name="Primary"/>}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Randy Price]] (incumbent)
+ | votes=11,457
+ | percentage=62.15}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Gerald Dial]]
+ | votes=6,976
+ | percentage=37.85}}
+{{Election box total no change
+ | votes=18,433
+ | percentage=100.00}}
+{{Election box end}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Jamie Forsyth<ref name=ALD2026/>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 13th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Randy Price]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Jamie Forsyth
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 14==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[April Weaver]], incumbent state senator<ref>{{cite web |title=April Weaver announces candidacy for new term in Alabama Senate |url=https://www.alreporter.com/2025/08/12/april-weaver-announces-candidacy-for-new-term-in-alabama-senate/ |website=Alabama Political Reporter |access-date=12 August 2025 |date=August 12, 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = April Weaver
+| list =
+'''Organizations'''
+*[[Alabama Farmers Federation]]<ref>{{cite web |title=Alabama Farmers Federation announces several endorsements |url=https://www.alreporter.com/2025/08/06/alabama-farmers-federation-announces-several-endorsements/ |website=Alabama Political Reporter |access-date=6 August 2025}}</ref>
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA2"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Mandie Ledkins, community advocate<ref>{{cite web |last1=Wortham |first1=Noah |title=Alabaster's Mandie Ledkins announces candidacy for Senate District 14 |url=https://www.shelbycountyreporter.com/2025/06/13/alabasters-mandie-ledkins-announces-candidacy-for-senate-district-14/ |website=Shelby County Reporter |date=June 13, 2025 |access-date=23 July 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Mandie Ledkins
+| list =
+'''Organizations'''
+*[[Alabama Cannabis Coalition]]<ref>{{cite web |title=The Alabama Cannabis Coalition has publicly endorsed Mandie Ledkins for Alabama State Senate, District 14 in the 2026 Midterm Election. |url=https://www.facebook.com/photo/?fbid=1055643370028647&set=a.592960579630264 |website=Facebook |publisher=Alabama Cannabis Coalition |access-date=23 July 2025}}</ref>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 14th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[April Weaver]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Mandie Ledkins
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 15==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Scott Ortis, home infusion and enteral care business owner<ref>{{cite web |last1=Everett |first1=Grayson |title=Republican businessman Scott Ortis launches 2026 Alabama Senate bid against Dan Roberts: ‘I am not a career politician’ |url=https://yellowhammernews.com/republican-businessman-scott-ortis-launches-2026-alabama-senate-bid-against-dan-roberts-i-am-not-a-career-politician/ |website=Yellowhammer News |access-date=30 December 2025 |date=December 30, 2025}}</ref>
+
+=====Eliminated in primary=====
+*[[Dan Roberts (Alabama politician)|Dan Roberts]], incumbent state senator<ref name="RQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Scott Ortis
+| list =
+'''Organizations'''
+*[[Business Council of Alabama]]<ref>{{cite web |last1=Knowles |first1=Sawyer |title=BCA endorses Ortis over incumbent in Alabama Senate District 15 Republican primary |url=https://yellowhammernews.com/bca-endorses-ortis-over-incumbent-in-alabama-senate-district-15-republican-primary/ |website=Yellowhammer News |access-date=29 April 2026 |date=April 29, 2026}}</ref>
+}}
+{{Endorsements box
+| title = Dan Roberts
+| list =
+'''Organizations'''
+*[[Alabama Farmers Federation]]<ref>{{cite web |title=Alabama Farmers Federation endorses Sen. Dan Roberts |url=https://www.alreporter.com/2025/09/24/alabama-farmers-federation-endorses-sen-dan-roberts/ |website=Alabama Political Reporter |access-date=24 September 2025 |date=September 24, 2025}}</ref>
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+*[[Political Victory Fund|National Rifle Association Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+{{Election box begin no change
+ | title=Republican primary<ref name="Primary"/>}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=Scott Ortis
+ | votes=8,300
+ | percentage=52.06}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Dan Roberts (politician)|Dan Roberts]] (incumbent)
+ | votes=7,643
+ | percentage=47.94}}
+{{Election box total no change
+ | votes=15,943
+ | percentage=100.00}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 15th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Scott Ortis]]
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 16==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[J. T. Waggoner|Jabo Waggoner]], incumbent state senator<ref>{{cite web |last1=Everett |first1=Grayson |title=Legendary Alabama statesman Jabo Waggoner announces he will seek another term in 2026 |url=https://yellowhammernews.com/legendary-alabama-statesman-jabo-waggoner-announces-he-will-seek-another-term-in-2026/ |website=Yellowhammer News |access-date=22 September 2025 |date=September 22, 2025}}</ref>
+
+=====Eliminated in primary=====
+*Nate Carson<ref name="RQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Jabo Waggoner
+| list =
+'''U.S. representatives'''
+*[[Newt Gingrich]], speaker of the house (1995–1999) from {{ushr|GA|6|GA-06}} (1979–1999)<ref>{{cite web |title=‘An icon of the conservative movement in Alabama’: Newt Gingrich endorses Jabo Waggoner 2026 re-elect bid |url=https://yellowhammernews.com/an-icon-of-the-conservative-movement-in-alabama-newt-gingrich-endorses-jabo-waggoner-2026-re-elect-bid/ |website=Yellowhammer News |access-date=1 April 2026 |date=April 1, 2026}}</ref>
+
+'''Local officials'''
+*[[Nick Derzis]], mayor of [[Hoover, Alabama|Hoover]] (2025–present)<ref>{{cite web |last1=Blevins |first1=Sherri |title=Mayor Nick Derzis endorses Jabo Waggoner for re-election ahead of May 19 primary |url=https://yellowhammernews.com/mayor-nick-derzis-endorses-jabo-waggoner-for-re-election-ahead-of-may-19-primary/ |website=Yellowhammer News |access-date=17 April 2026 |date=April 17, 2026}}</ref>
+
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA R1"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+*[[Political Victory Fund|National Rifle Association Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+{{Election box begin no change
+ | title=Republican primary<ref name="Primary"/>}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[J. T. Waggoner|J.T. "Jabo" Waggoner]] (incumbent)
+ | votes=7,695
+ | percentage=54.13}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=Nate Carlson
+ | votes=6,522
+ | percentage=45.87}}
+{{Election box total no change
+ | votes=14,217
+ | percentage=100.00}}
+{{Election box end}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Spencer Stone, educator<ref>{{cite web |last1=Jobin |first1=Alex |title=Meet the educator running against Alabama’s longest-serving lawmaker |url=https://www.alreporter.com/2026/01/12/meet-the-educator-running-against-alabamas-longest-serving-lawmaker/ |website=Alabama Political Reporter |access-date=12 January 2026 |date=January 12, 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 16th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[J. T. Waggoner]]
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Spencer Stone
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 17==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Shay Shelnutt]], incumbent state senator<ref name="RQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Shay Shelnutt
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA R1"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 17th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Shay Shelnutt]]
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 18==
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Rodger Smitherman]], incumbent state senator<ref name="DQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Rodger Smitherman
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA R1"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 18th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=[[Rodger Smitherman]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 19==
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Merika Coleman]], incumbent state senator<ref name="DQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Merika Coleman
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA2"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 19th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate= [[Merika Coleman]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 20==
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Linda Coleman-Madison]], incumbent state senator<ref name="DQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Linda Coleman-Madison
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 20th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=[[Linda Coleman-Madison]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 21==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Gerald Allen (politician)|Gerald Allen]], incumbent state senator<ref>{{cite web |last1=Taylor |first1=Caleb |title=Gerald Allen announces re-election bid to State Senate in 2026 |url=https://1819news.com/news/item/gerald-allen-announces-re-election-bid-to-state-senate-in-2026 |website=1819 News |access-date=17 July 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Gerald Allen
+| list =
+'''Organizations'''
+*[[Alabama Farmers Federation]]<ref>{{cite web |title=Alabama Farmers Federation endorses Sen. Gerald Allen, Rep. Jeana Ross |url=https://www.alreporter.com/2025/11/10/alabama-farmers-federation-endorses-sen-gerald-allen-rep-jeana-ross/ |website=Alabama Political Reporter |access-date=14 November 2025 |date=November 10, 2025}}</ref>
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA2"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+*[[National Association for Gun Rights]]<ref name="NAGR"/>
+}}
+
+===Independent candidates===
+====Declared====
+*Jolie Woodrow Minor Jr.<ref name="Independents">{{cite web |title=State Certification of Independent Candidate |url=https://www.sos.alabama.gov/sites/default/files/election-2026/2026GeneralElection-StateCertificationofIndependentCandidate.pdf |website=Alabama Secretary of State |access-date=1 September 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 21st Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Gerald Allen (politician)|Gerald Allen]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Independent politician
+ | candidate=Jolie Woodrow Minor Jr.
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 22==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Terry Waters, farmer and small business owner<ref>{{cite web |title=Terry Waters announces candidacy for Alabama Senate District 22 |url=https://www.alreporter.com/2026/02/12/terry-waters-announces-candidacy-for-alabama-senate-district-22/ |website=Alabama Political Reporter |access-date=12 February 2026 |date=February 12, 2026}}</ref>
+
+=====Eliminated in primary=====
+*[[Greg Albritton]], incumbent state senator<ref>{{cite web |title=Albritton announces re-election bid for Alabama Senate District 22 |url=https://www.alreporter.com/2025/05/22/albritton-announces-re-election-bid-for-alabama-senate-district-22/ |website=Alabama Political Reporter |date=May 22, 2025 |access-date=22 May 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Greg Albritton
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA R1"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+====Results====
+{{Election box begin no change
+ | title=Republican primary<ref name="Primary"/>}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=Terry L. Waters
+ | votes=9,084
+ | percentage=52.11}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Greg Albritton]] (incumbent)
+ | votes=8,349
+ | percentage=47.89}}
+{{Election box total no change
+ | votes=17,433
+ | percentage=100.00}}
+{{Election box end}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Ashley Sharpe<ref name="DQualified"/>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 22nd Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=Terry Waters
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Ashley Sharpe
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 23==
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Robert Stewart (Alabama politician)|Robert Stewart]], incumbent state senator<ref name="DQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Robert Stewart
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Thayer Spencer<ref name="RQualified"/>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 23rd Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=[[Robert Stewart (Alabama politician)|Robert Stewart]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=Thayer Spencer
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 24==
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Bobby Singleton (politician)|Bobby Singleton]], incumbent state senator<ref name="DQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Bobby Singleton
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA R1"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===Republican primary===
+====Candidates====
+=====Disqualified=====
+*Richard Benderson<ref>{{cite web |last1=Benderson |first1=Richard |title=Letter to Editor: Candidate questions ballot access for Alabama Senate District 24 |url=https://www.blackbeltnewsnetwork.com/opinion/letter-to-editor-candidate-questions-ballot-access-for-alabama-senate-district-24/article_25130404-0475-4bfe-ad22-41869617abf9.html |website=Black Belt News Network |access-date=26 February 2026 |date=February 23, 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 24th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=[[Bobby Singleton (politician)|Bobby Singleton]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 25==
+===Republican primary (voided)===
+====Candidates====
+=====Nominee=====
+*Russell "Ty" Taylor<ref name="RQualified"/>
+
+=====Declined=====
+*[[Will Barfoot]], incumbent state senator ''(running in the 26th district)''<ref name="Bar">{{cite web |last1=Taylor |first1=Caleb |title=‘Badly flawed rulings’: State Sen. Barfoot to run for new district in 2026 after federal court’s redistricting order |url=https://1819news.com/news/item/badly-flawed-rulings-state-sen-barfoot-to-run-for-new-district-in-2026-after-federal-courts-redistricting-order |website=1819 News |access-date=29 December 2025 |date=December 29, 2025}}</ref>
+
+===Democratic primary (voided)===
+====Candidates====
+=====Nominee=====
+*[[Kirk Hatcher]], incumbent state senator for the 26th district<ref name="DQualified">{{cite web |title=2026 Qualified Candidates |url=https://aldemocrats.org/2026-qualified-candidates |website=Alabama Democratic Party |access-date=7 January 2026}}</ref>
+
+=====Eliminated in primary=====
+*Phadra Carson Foster<ref name="DQualified"/>
+*KK Middleton<ref name="DQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Kirk Hatcher
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+}}
+
+====Results====
+{{Election box begin no change
+ | title=Democratic primary (voided)<ref name="Primary"/>}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=[[Kirk Hatcher]] (incumbent)
+ | votes=12,250
+ | percentage=55.40}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Phadra Carson Foster
+ | votes=5,312
+ | percentage=24.02}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=KK Middleton
+ | votes=4,549
+ | percentage=20.57}}
+{{Election box total no change
+ | votes=22,111
+ | percentage=100.00}}
+{{Election box end}}
+
+===Special Republican primary===
+====Candidates====
+=====Declared=====
+*[[Will Barfoot]], incumbent state senator ''(previously ran in this district, then in the 26th district)''<ref name="CourtClears">{{cite news |last1=Umbro |first1=Jessica |title=Court clears Alabama to use previously replaced 2021 state Senate map; Ivey calls special elections |url=https://www.wsfa.com/2026/05/29/court-clears-alabama-use-previously-replaced-2021-state-senate-map-ivey-calls-special-elections/ |access-date=31 May 2026 |work=WSFA |date=29 May 2026}}</ref>
+
+===Special Democratic primary===
+====Candidates====
+=====Presumptive nominee=====
+*Phadra Carson Foster, candidate for this district in the regular primary<ref>{{cite web |title=Democratic Party Certification of Candidates for State Senate District 25 and 26 |url=https://www.sos.alabama.gov/sites/default/files/election-2026/DemocratCertificationofCandidates-SD25and26.pdf |website=Alabama Secretary of State |access-date=3 June 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 25th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Will Barfoot]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Phadra Carson Foster
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 26==
+===Democratic primary (voided)===
+====Candidates====
+=====Nominee=====
+*[[Tabitha Isner]], vice chair of the [[Alabama Democratic Party]] (2022–present)<ref name="DQualified"/>
+
+=====Declined=====
+*[[Kirk Hatcher]], incumbent state senator ''(running in the 25th district)''<ref name="DQualified"/>
+
+===Republican primary (voided)===
+====Candidates====
+=====Nominee=====
+*[[Will Barfoot]], incumbent state senator for the 25th district ''(previously ran in the 25th district)''<ref name="Bar"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Will Barfoot
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA2"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===Special Democratic primary===
+====Candidates====
+=====Presumptive nominee=====
+*[[Kirk Hatcher]], incumbent state senator ''(previously ran in this district, then in the 25th district)''<ref name="CourtClears"/>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 26th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=[[Kirk Hatcher]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 27==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Jay Hovey]], incumbent state senator<ref>{{cite web |last1=Taylor |first1=Caleb |title=Jay Hovey running for re-election to State Senate in 2026 |url=https://1819news.com/news/item/jay-hovey-running-for-re-election-to-state-senate-in-2026 |website=[[1819 News]] |access-date=17 July 2025}}</ref>
+
+=====Eliminated in primary=====
+*Doug Cannon, member of the [[Lee County, Alabama|Lee County]] Commission from district 1 (2021–present)<ref>{{cite web |last1=Taylor |first1=Caleb |title=Doug Cannon announces primary challenge of State Sen. Jay Hovey for District 27 |url=https://1819news.com/news/item/doug-cannon-announces-primary-challenge-of-state-sen-jay-hovey-for-district-27 |website=1819 News |access-date=6 January 2026 |date=January 6, 2026}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Jay Hovey
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA R1"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+*[[Political Victory Fund|National Rifle Association Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+{{Election box begin no change
+ | title=Republican primary<ref name="Primary"/>}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Jay Hovey]] (incumbent)
+ | votes=10,933
+ | percentage=68.90}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=Doug Cannon
+ | votes=4,936
+ | percentage=31.10}}
+{{Election box total no change
+ | votes=15,869
+ | percentage=100.00}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 27th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Jay Hovey]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 28==
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Billy Beasley]], incumbent state senator<ref name="WaggonerBeasley">{{cite web |last1=Sell |first1=Mary |title=Alabama Senate 2026: Waggoner 'undecided' on reelection bid |url=https://aldailynews.com/alabama-senate-2026-waggoner-undecided-on-reelection-bid/ |website=Alabama Daily News |date=July 10, 2025 |access-date=12 July 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Billy Beasley
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+}}
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Brent Comer<ref name="RQualified"/>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 28th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=[[Billy Beasley]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=Brent Comer
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 29==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Donnie Chesteen]], incumbent state senator<ref>{{cite web |title=Sen. Donnie Chesteen launches reelection campaign |url=https://www.alreporter.com/2026/01/16/sen-donnie-chesteen-launches-reelection-campaign/ |website=Alabama Political Reporter |access-date=16 January 2026 |date=January 16, 2026}}</ref>
+
+=====Eliminated in primary=====
+*Val Paul<ref name="RQualified"/>
+*Zachary Hurst, law enforcement officer<ref name="NovPrimary">{{cite web |last1=Sell |first1=Mary |title=State House 2026: Who, so far, has primary challengers |url=https://aldailynews.com/state-house-2026-who-so-far-has-primary-challengers/ |website=Alabama Daily News |access-date=25 November 2025 |date=November 21, 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Donnie Chesteen
+| list =
+'''Organizations'''
+*[[Alabama Farmers Federation]]<ref>{{cite web |title=Alabama Farmers Federation endorses Sen. Donnie Chesteen |url=https://www.alreporter.com/2025/09/09/alabama-farmers-federation-endorses-sen-donnie-chesteen/ |website=Alabama Political Reporter |access-date=9 September 2025 |date=September 9, 2025}}</ref>
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA R1"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+*[[Political Victory Fund|National Rifle Association Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+{{Election box begin no change
+ | title=Republican primary<ref name="Primary"/>}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Donnie Chesteen]] (incumbent)
+ | votes=14,068
+ | percentage=85.00}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=Zachary J. Hurst
+ | votes=1,952
+ | percentage=11.79}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=Val Glasgow Paul
+ | votes=530
+ | percentage=3.20}}
+{{Election box total no change
+ | votes=16,550
+ | percentage=100.00}}
+{{Election box end}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Jimmy McCray<ref name="DQualified"/>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 29th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Donnie Chesteen]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Jimmy McCray
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 30==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Clyde Chambliss]], incumbent state senator<ref name="RQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Clyde Chambliss
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA2"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 30th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Clyde Chambliss]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 31==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Josh Carnley]], incumbent state senator<ref>{{cite web |last1=Taylor |first1=Caleb |title=Josh Carnley running for re-election to State Senate in 2026 |url=https://1819news.com/news/item/josh-carnley-running-for-re-election-to-state-senate-in-2026 |website=1819 News |access-date=11 November 2025 |date=November 11, 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Josh Carnley
+| list =
+'''Organizations'''
+*[[Alabama Farmers Federation]]<ref>{{cite web |title=Alabama Farmers Federation endorses Sen. Josh Carnley for Senate District 31 |url=https://www.alreporter.com/2025/07/29/alabama-farmers-federation-endorses-sen-josh-carnley-for-senate-district-31/ |website=Alabama Political Reporter |date=July 29, 2025 |access-date=29 July 2025}}</ref>
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA R1"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 31st Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Josh Carnley]] (incumbent)
+ | votes=
+}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 32==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Chris Elliott (politician)|Chris Elliott]], incumbent state senator<ref>{{cite web |last1=Everett |first1=Grayson |title=Chris Elliott announces 2026 campaign for Alabama Senate, vows to continue being ‘a concerned taxpayer, not a politician’ |url=https://yellowhammernews.com/chris-elliott-announces-2026-campaign-for-alabama-senate-vows-to-continue-being-a-concerned-taxpayer-not-a-politician/ |website=Yellowhammer News |access-date=29 October 2025 |date=October 29, 2025}}</ref>
+
+=====Eliminated in primary=====
+*Mike Van, car salesman<ref>{{cite web |last1=Thomas |first1=Erica |title=‘We’ve got to work together’: Foley’s Mike Van to challenge Elliott in Republican primary |url=https://1819news.com/news/item/weve-got-to-work-together-foleys-mike-van-to-challenge-elliott-in-republican-primary |website=1819 News |access-date=16 November 2025 |date=November 16, 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Chris Elliott
+| list =
+'''Organizations'''
+*[[Alabama Farmers Federation]]<ref>{{cite web |title=Alabama Farmers Federation endorses Sen. Chris Elliott in Senate District 32 |url=https://www.alreporter.com/2025/07/25/alabama-farmers-federation-endorses-sen-chris-elliott-in-senate-district-32/ |website=Alabama Political Reporter |date=July 25, 2025 |access-date=25 July 2025}}</ref>
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA R1"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+*[[Political Victory Fund|National Rifle Association Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+{{Election box begin no change
+ | title=Republican primary<ref name="Primary"/>}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Chris Elliott (politician)|Chris Elliott]] (incumbent)
+ | votes=14,561
+ | percentage=72.78}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=Mike Vandenheuvel
+ | votes=5,445
+ | percentage=27.22}}
+{{Election box total no change
+ | votes=20,006
+ | percentage=100.00}}
+{{Election box end}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Janet Appleby<ref name="DQualified"/>
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 32nd Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Chris Elliott (politician)|Chris Elliott]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=Janet Appleby
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 33==
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Vivian Davis Figures]], incumbent state senator<ref name="DQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Vivian Davis Figures
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 33rd Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Democratic Party
+ | candidate=[[Vivian Davis Figures]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 34==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Rusty Glover]], former state senator (2006–2018)<ref name="34thcand">{{cite web |last1=Poor |first1=Jeff |title=Glover, Harwell announce likely bids for District 34 open state senate seat |url=https://1819news.com/news/item/glover-harwell-announce-likely-bids-for-district-34-open-state-senate-seat |website=1819 News |access-date=12 July 2025}}</ref>
+
+=====Eliminated in primary=====
+*Doug Harwell, former [[Mobile County, Alabama|Mobile County]] School Board member<ref name="34thcand"/>
+
+=====Did not file=====
+*[[Brett Easterbrook]], state representative from the 65th district (2018–present)<ref name="HouseRetire">{{cite web |last1=Cason |first1=Mike |title=Who’s running in Alabama’s 2026 House elections? Some powerful lawmakers are stepping down |url=https://www.al.com/politics/2025/09/whos-running-in-alabamas-2026-house-elections-some-powerful-lawmakers-are-stepping-down.html |website=AL.com |date=September 12, 2025 |access-date=25 September 2025}}</ref>
+
+=====Declined=====
+*[[Jack W. Williams (politician)|Jack W. Williams]], incumbent state senator ''([[2026 Alabama Commissioner of Agriculture and Industries election|running for Agriculture Commissioner]])''<ref>{{cite web |last1=Taylor |first1=Caleb |title=Jack Williams officially announces 2026 Ag Commissioner run |url=https://1819news.com/news/item/jack-williams-officially-announces-2026-ag-commissioner-run |website=1819 News |access-date=16 June 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Rusty Glover
+| list =
+'''Organizations'''
+*[[Alabama Farmers Federation]]<ref>{{cite web |title=Alabama Farmers Federation endorses Rusty Glover for Senate District 34 |url=https://www.alreporter.com/2025/07/30/alabama-farmers-federation-endorses-rusty-glover-for-senate-district-34/ |website=Alabama Political Reporter |date=July 30, 2025 |access-date=30 July 2025}}</ref>
+*[[National Association for Gun Rights]]<ref name="NAGR"/>
+}}
+{{Endorsements box
+| title = Doug Harwell
+| list =
+'''Local officials'''
+*Paul Burch, [[Mobile County, Alabama|Mobile County]] sheriff<ref>{{cite web |last1=Shipley |first1=Austen |title=Mobile County Sheriff endorses Harwell in District 34 race- 'True supporter of law enforcement' |url=https://yellowhammernews.com/mobile-county-sheriff-endorses-harwell-in-district-34-race-true-supporter-of-law-enforcement/ |website=Yellowhammer News |date=May 9, 2025 |access-date=12 July 2025}}</ref>
+*[[Sandy Stimpson]], former [[List of mayors of Mobile, Alabama|mayor]] of [[Mobile, Alabama|Mobile]] (2013–2025)<ref>{{cite web |last1=Thomas |first1=Erica |title=Former Mobile Mayor Sandy Stimpson voices support for State Senate candidate Doug Harwell |url=https://1819news.com/news/item/former-mobile-mayor-sandy-stimpson-voices-support-for-state-senate-candidate-doug-harwell |website=1819 News |access-date=5 May 2026 |date=May 5, 2026}}</ref>
+
+'''Organizations'''
+*Alabama [[Associated Builders and Contractors]]<ref>{{cite web |title=Alabama Associated General Contractors endorses Doug Harwell for Alabama Senate District 34 |url=https://yellowhammernews.com/alabama-associated-general-contractors-endorses-doug-harwell-for-alabama-senate-district-34/ |website=Yellowhammer News |access-date=15 September 2025 |date=September 15, 2025}}</ref>
+*[[Business Council of Alabama]]<ref>{{cite web |title=BCA’s ProgressPAC Endorses Newcomers Alicia Escott Lumpkin, Jessica Massey Ross, and Doug Harwell for the Alabama Legislature |url=https://www.bcatoday.org/bcas-progresspac-endorses-newcomers-alicia-escott-lumpkin-jessica-massey-ross-and-doug-harwell-for-the-alabama-legislature |website=Business Council of Alabama |access-date=10 October 2025 |date=October 8, 2025}}</ref>
+*[[Manufacture Alabama]]<ref name="RobertsHarwell"/>
+}}
+
+====Results====
+{{Election box begin no change
+ | title=Republican primary<ref name="Primary"/>}}
+{{Election box winning candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Rusty Glover]]
+ | votes=7,187
+ | percentage=54.55}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=Doug Harwell
+ | votes=5,987
+ | percentage=45.45}}
+{{Election box total no change
+ | votes=13,174
+ | percentage=100.00}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 34th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[Rusty Glover]]
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+==District 35==
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[David Sessions]], incumbent state senator<ref name="RQualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = David Sessions
+| list =
+'''Organizations'''
+*[[Alabama Realtors PAC]]<ref name="RealtorsA"/>
+*[[Business Council of Alabama]]<ref name="BCA2"/>
+*[[Manufacture Alabama]]<ref name="Manufacture1"/>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change
+ | title=2026 Alabama's 35th Senate district election
+}}
+{{Election box candidate with party link no change
+ | party=Alabama Republican Party
+ | candidate=[[David Sessions]] (incumbent)
+ | votes=
+ | percentage=}}
+{{Election box write-in with party link no change
+ | votes=
+ | percentage=}}
+{{Election box total no change
+ | votes=
+ | percentage=100.00}}
+{{Election box end}}
+
+== Notes ==
+{{notelist}}
+
+==See also==
+* [[List of Alabama state legislatures]]
+
+==References==
+{{Reflist}}
+
+==External links==
+'''Official campaign websites for 2nd district candidates'''
+*[https://www.johnrobertsal.com/ John Roberts (R) for State Senate]
+*[https://www.guysotomayor.com/ Guy Sotomayor (D) for State Senate]
+
+'''Official campaign websites for 3rd district candidates'''
+*[https://dickey4alabama.com/ John Dickey (D) for State Senate]
+
+'''Official campaign websites for 4th district candidates'''
+*[https://jr4district4.com/ JR Bowling (R) for State Senate]
+
+'''Official campaign websites for 10th district candidates'''
+*[https://jessebattles.com/ Jesse Battles (R) for State Senate]
+*[https://andrewandyou.com/ Andrew Jones (R) for State Senate]
+*[https://www.amymintonforalabamasenate.com/ Amy Minton (R) for State Senate]
+
+'''Official campaign websites for 11th district candidates'''
+*[https://motternforalabama.com/ Donald Mottern (D) for State Senate]
+
+'''Official campaign websites for 14th district candidates'''
+*[https://mandie4al.squarespace.com/ Mandie Ledkins (D) for State Senate]
+
+'''Official campaign websites for 21st district candidates'''
+*[https://electjodieminor.com/ Jodie Minor (D) for State Senate]
+
+'''Official campaign websites for 27th district candidates'''
+*[https://www.jayhoveyforalabama.com/ Jay Hovey (R) for State Senate]
+
+'''Official campaign websites for 32nd district candidates'''
+*[https://electchriselliott.com/ Chris Elliott (R) for State Senate]
+
+'''Official campaign websites for 34th district candidates'''
+*[https://electrustyglover.com/ Rusty Glover (R) for State Senate]
+*[https://electdougharwell.com/ Doug Harwell (R) for State Senate]
+
+{{2026 United States elections}}
+{{Elections in Alabama footer}}
+
+[[Category:2026 Alabama elections|Senate]]
+[[Category:Alabama Senate elections]]
+[[Category:2026 state legislature elections in the United States|Alabama Senate]]

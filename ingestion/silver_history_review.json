@@ -1,0 +1,1885 @@
+{
+  "schemaVersion": 1,
+  "reviewedOn": "2026-10-30",
+  "source": "https://www.natesilver.net/p/pollster-ratings-silver-bulletin",
+  "download": "https://www.natesilver.net/api/v1/file/95ab4b0b-119b-4330-9392-f767d35ad2a7.xlsx",
+  "useNote": "Raw poll data used with attribution to Silver Bulletin; not its grades. Actual election dates 2024-01-01 through 2025-12-31 only. Source poll dates are not independently verified field-end dates. Outcome availability uses the existing election-day convention where certification dates are absent.",
+  "pollsters": {
+    "251": {
+      "sourceName": "Big Data Poll",
+      "sourceNames": [
+        "Big Data Poll"
+      ],
+      "pollsterId": "silver:251",
+      "canonicalName": "Big Data Poll",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "304": {
+      "sourceName": "Selzer",
+      "sourceNames": [
+        "Selzer"
+      ],
+      "pollsterId": "fte:304",
+      "canonicalName": "Selzer & Co.",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'Selzer' and FiveThirtyEight label 'Selzer & Co.' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "243": {
+      "sourceName": "InsiderAdvantage",
+      "sourceNames": [
+        "InsiderAdvantage"
+      ],
+      "pollsterId": "fte:243",
+      "canonicalName": "InsiderAdvantage",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "88": {
+      "sourceName": "Emerson College",
+      "sourceNames": [
+        "Emerson College"
+      ],
+      "pollsterId": "fte:88",
+      "canonicalName": "Emerson College",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "338": {
+      "sourceName": "Trafalgar Group",
+      "sourceNames": [
+        "Trafalgar Group"
+      ],
+      "pollsterId": "fte:338",
+      "canonicalName": "Trafalgar Group",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "494": {
+      "sourceName": "Saint Anselm College",
+      "sourceNames": [
+        "Saint Anselm College"
+      ],
+      "pollsterId": "fte:494",
+      "canonicalName": "Saint Anselm College Survey Center",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'Saint Anselm College' and FiveThirtyEight label 'Saint Anselm College Survey Center' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "323": {
+      "sourceName": "Suffolk University",
+      "sourceNames": [
+        "Suffolk University"
+      ],
+      "pollsterId": "fte:323",
+      "canonicalName": "Suffolk University",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "215": {
+      "sourceName": "Monmouth University",
+      "sourceNames": [
+        "Monmouth University"
+      ],
+      "pollsterId": "fte:215",
+      "canonicalName": "Monmouth University Polling Institute",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'Monmouth University' and FiveThirtyEight label 'Monmouth University Polling Institute' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "357": {
+      "sourceName": "University of New Hampshire",
+      "sourceNames": [
+        "University of New Hampshire"
+      ],
+      "pollsterId": "fte:357",
+      "canonicalName": "University of New Hampshire Survey Center",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'University of New Hampshire' and FiveThirtyEight label 'University of New Hampshire Survey Center' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "9": {
+      "sourceName": "American Research Group",
+      "sourceNames": [
+        "American Research Group"
+      ],
+      "pollsterId": "fte:9",
+      "canonicalName": "American Research Group",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "619": {
+      "sourceName": "J.L. Partners",
+      "sourceNames": [
+        "J.L. Partners"
+      ],
+      "pollsterId": "fte:619",
+      "canonicalName": "J.L. Partners",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "471": {
+      "sourceName": "Civiqs",
+      "sourceNames": [
+        "Civiqs"
+      ],
+      "pollsterId": "fte:471",
+      "canonicalName": "Civiqs",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "9032": {
+      "sourceName": "Trafalgar/Insider Advantage",
+      "sourceNames": [
+        "Trafalgar/Insider Advantage"
+      ],
+      "pollsterId": "silver:9032",
+      "canonicalName": "Trafalgar/Insider Advantage",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "67": {
+      "sourceName": "Cygnal",
+      "sourceNames": [
+        "Cygnal"
+      ],
+      "pollsterId": "fte:67",
+      "canonicalName": "Cygnal",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "301": {
+      "sourceName": "Schoen Cooperman Research",
+      "sourceNames": [
+        "Schoen Cooperman Research"
+      ],
+      "pollsterId": "fte:301",
+      "canonicalName": "Schoen Cooperman Research",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "117": {
+      "sourceName": "Glengariff Group",
+      "sourceNames": [
+        "Glengariff Group"
+      ],
+      "pollsterId": "fte:117",
+      "canonicalName": "Glengariff Group",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "14": {
+      "sourceName": "Impact Research",
+      "sourceNames": [
+        "Impact Research"
+      ],
+      "pollsterId": "fte:14",
+      "canonicalName": "Impact Research",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "305": {
+      "sourceName": "Siena College",
+      "sourceNames": [
+        "Siena College"
+      ],
+      "pollsterId": "fte:305",
+      "canonicalName": "Siena College",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "878": {
+      "sourceName": "Gotham Polling & Analytics",
+      "sourceNames": [
+        "Gotham Polling & Analytics"
+      ],
+      "pollsterId": "silver:878",
+      "canonicalName": "Gotham Polling & Analytics",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "239": {
+      "sourceName": "OnMessage Inc.",
+      "sourceNames": [
+        "OnMessage Inc."
+      ],
+      "pollsterId": "fte:239",
+      "canonicalName": "OnMessage Inc.",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "50": {
+      "sourceName": "Christopher Newport University",
+      "sourceNames": [
+        "Christopher Newport University"
+      ],
+      "pollsterId": "fte:50",
+      "canonicalName": "Christopher Newport University Wason Center for Civic Leadership",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'Christopher Newport University' and FiveThirtyEight label 'Christopher Newport University Wason Center for Civic Leadership' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "49": {
+      "sourceName": "Cherry Communications",
+      "sourceNames": [
+        "Cherry Communications"
+      ],
+      "pollsterId": "fte:49",
+      "canonicalName": "Cherry Communications",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "555": {
+      "sourceName": "RMG Research",
+      "sourceNames": [
+        "RMG Research"
+      ],
+      "pollsterId": "fte:555",
+      "canonicalName": "RMG Research",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "144": {
+      "sourceName": "TIPP Insights",
+      "sourceNames": [
+        "TIPP Insights"
+      ],
+      "pollsterId": "fte:144",
+      "canonicalName": "TIPP Insights",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "391": {
+      "sourceName": "YouGov",
+      "sourceNames": [
+        "YouGov"
+      ],
+      "pollsterId": "fte:391",
+      "canonicalName": "YouGov",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "218": {
+      "sourceName": "Morning Consult",
+      "sourceNames": [
+        "Morning Consult"
+      ],
+      "pollsterId": "fte:218",
+      "canonicalName": "Morning Consult",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "355": {
+      "sourceName": "University of Massachusetts Lowell",
+      "sourceNames": [
+        "University of Massachusetts Lowell"
+      ],
+      "pollsterId": "fte:355",
+      "canonicalName": "University of Massachusetts Lowell Center for Public Opinion",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'University of Massachusetts Lowell' and FiveThirtyEight label 'University of Massachusetts Lowell Center for Public Opinion' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "885": {
+      "sourceName": "Consultor√≠a Acad√©mica e Investigaci√≥n Social LLC",
+      "sourceNames": [
+        "Consultor√≠a Acad√©mica e Investigaci√≥n Social LLC"
+      ],
+      "pollsterId": "silver:885",
+      "canonicalName": "Consultoría Académica e Investigación Social LLC",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "263": {
+      "sourceName": "Public Policy Polling",
+      "sourceNames": [
+        "Public Policy Polling"
+      ],
+      "pollsterId": "fte:263",
+      "canonicalName": "Public Policy Polling",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "68": {
+      "sourceName": "DCCC",
+      "sourceNames": [
+        "DCCC"
+      ],
+      "pollsterId": "fte:68",
+      "canonicalName": "DCCC Targeting and Analytics Department",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'DCCC' and FiveThirtyEight label 'DCCC Targeting and Analytics Department' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "203": {
+      "sourceName": "McLaughlin & Associates",
+      "sourceNames": [
+        "McLaughlin & Associates"
+      ],
+      "pollsterId": "fte:203",
+      "canonicalName": "McLaughlin & Associates",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "880": {
+      "sourceName": "Truedot",
+      "sourceNames": [
+        "Truedot"
+      ],
+      "pollsterId": "silver:880",
+      "canonicalName": "Truedot",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "859": {
+      "sourceName": "Quantus Insights",
+      "sourceNames": [
+        "Quantus Insights"
+      ],
+      "pollsterId": "silver:859",
+      "canonicalName": "Quantus Insights",
+      "aliases": [
+        "Quantus Insights (R)"
+      ],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "757": {
+      "sourceName": "KAConsulting",
+      "sourceNames": [
+        "KAConsulting"
+      ],
+      "pollsterId": "fte:757",
+      "canonicalName": "KAConsulting",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "52": {
+      "sourceName": "Clarity Campaign Labs",
+      "sourceNames": [
+        "Clarity Campaign Labs"
+      ],
+      "pollsterId": "fte:52",
+      "canonicalName": "Clarity Campaign Labs",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "514": {
+      "sourceName": "co/efficient",
+      "sourceNames": [
+        "co/efficient"
+      ],
+      "pollsterId": "fte:514",
+      "canonicalName": "co/efficient",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "562": {
+      "sourceName": "Redfield & Wilton Strategies",
+      "sourceNames": [
+        "Redfield & Wilton Strategies"
+      ],
+      "pollsterId": "fte:562",
+      "canonicalName": "Redfield & Wilton Strategies",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "133": {
+      "sourceName": "Harris Insights & Analytics",
+      "sourceNames": [
+        "Harris Insights & Analytics"
+      ],
+      "pollsterId": "fte:133",
+      "canonicalName": "Harris Insights & Analytics",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "383": {
+      "sourceName": "WPA Intelligence",
+      "sourceNames": [
+        "WPA Intelligence"
+      ],
+      "pollsterId": "fte:383",
+      "canonicalName": "WPA Intelligence",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "221": {
+      "sourceName": "Hart Research Associates/Public Opinion Strategies",
+      "sourceNames": [
+        "Hart Research Associates/Public Opinion Strategies"
+      ],
+      "pollsterId": "fte:221",
+      "canonicalName": "Hart Research Associates/Public Opinion Strategies",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "837": {
+      "sourceName": "Focaldata",
+      "sourceNames": [
+        "Focaldata"
+      ],
+      "pollsterId": "silver:837",
+      "canonicalName": "Focaldata",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "458": {
+      "sourceName": "University of Texas at Tyler",
+      "sourceNames": [
+        "University of Texas at Tyler"
+      ],
+      "pollsterId": "fte:458",
+      "canonicalName": "University of Texas at Tyler Center for Opinion Research",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'University of Texas at Tyler' and FiveThirtyEight label 'University of Texas at Tyler Center for Opinion Research' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "553": {
+      "sourceName": "Concord Public Opinion Partners",
+      "sourceNames": [
+        "Concord Public Opinion Partners"
+      ],
+      "pollsterId": "fte:553",
+      "canonicalName": "Concord Public Opinion Partners",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "124": {
+      "sourceName": "Gravis Marketing/Kaplan Strategies",
+      "sourceNames": [
+        "Gravis Marketing/Kaplan Strategies"
+      ],
+      "pollsterId": "silver:124",
+      "canonicalName": "Gravis Marketing/Kaplan Strategies",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Gravis Marketing/Kaplan Strategies stays separate from Gravis Marketing-only history. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "9050": {
+      "sourceName": "State Navigate",
+      "sourceNames": [
+        "State Navigate"
+      ],
+      "pollsterId": "silver:9050",
+      "canonicalName": "State Navigate",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "325": {
+      "sourceName": "SurveyUSA",
+      "sourceNames": [
+        "SurveyUSA"
+      ],
+      "pollsterId": "fte:325",
+      "canonicalName": "SurveyUSA",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "360": {
+      "sourceName": "University of North Florida",
+      "sourceNames": [
+        "University of North Florida"
+      ],
+      "pollsterId": "fte:360",
+      "canonicalName": "University of North Florida Public Opinion Research Lab",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'University of North Florida' and FiveThirtyEight label 'University of North Florida Public Opinion Research Lab' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "467": {
+      "sourceName": "Axis Research",
+      "sourceNames": [
+        "Axis Research"
+      ],
+      "pollsterId": "fte:467",
+      "canonicalName": "Axis Research",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "295": {
+      "sourceName": "Rutgers University",
+      "sourceNames": [
+        "Rutgers University"
+      ],
+      "pollsterId": "fte:295",
+      "canonicalName": "Rutgers University Eagleton Center for Public Interest Polling",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'Rutgers University' and FiveThirtyEight label 'Rutgers University Eagleton Center for Public Interest Polling' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "154": {
+      "sourceName": "Ipsos",
+      "sourceNames": [
+        "Ipsos"
+      ],
+      "pollsterId": "fte:154",
+      "canonicalName": "Ipsos",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "126": {
+      "sourceName": "GQR",
+      "sourceNames": [
+        "GQR",
+        "Greenberg Quinlan Rosner"
+      ],
+      "pollsterId": "fte:126",
+      "canonicalName": "GQR",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "754": {
+      "sourceName": "The Washington Post/George Mason University Schar School of Policy and Government",
+      "sourceNames": [
+        "The Washington Post/George Mason University Schar School of Policy and Government"
+      ],
+      "pollsterId": "fte:754",
+      "canonicalName": "The Washington Post/George Mason University Schar School of Policy and Government",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "183": {
+      "sourceName": "Marist College",
+      "sourceNames": [
+        "Marist College"
+      ],
+      "pollsterId": "fte:183",
+      "canonicalName": "Marist College",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "881": {
+      "sourceName": "Paradigm",
+      "sourceNames": [
+        "Paradigm"
+      ],
+      "pollsterId": "silver:881",
+      "canonicalName": "Paradigm",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "416": {
+      "sourceName": "HighGround Inc.",
+      "sourceNames": [
+        "HighGround Inc."
+      ],
+      "pollsterId": "fte:416",
+      "canonicalName": "HighGround Inc.",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "870": {
+      "sourceName": "Hunt Research",
+      "sourceNames": [
+        "Hunt Research"
+      ],
+      "pollsterId": "silver:870",
+      "canonicalName": "Hunt Research",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "3": {
+      "sourceName": "The Washington Post",
+      "sourceNames": [
+        "The Washington Post"
+      ],
+      "pollsterId": "silver:3",
+      "canonicalName": "The Washington Post",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Washington Post-only polling stays separate from ABC News/The Washington Post joint history. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "267": {
+      "sourceName": "Quinnipiac University",
+      "sourceNames": [
+        "Quinnipiac University"
+      ],
+      "pollsterId": "fte:267",
+      "canonicalName": "Quinnipiac University",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "48": {
+      "sourceName": "Change Research",
+      "sourceNames": [
+        "Change Research"
+      ],
+      "pollsterId": "fte:48",
+      "canonicalName": "Change Research",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "277": {
+      "sourceName": "Rasmussen Reports",
+      "sourceNames": [
+        "Rasmussen Reports"
+      ],
+      "pollsterId": "fte:277",
+      "canonicalName": "Rasmussen Reports",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "314": {
+      "sourceName": "St. Pete Polls",
+      "sourceNames": [
+        "St. Pete Polls"
+      ],
+      "pollsterId": "fte:314",
+      "canonicalName": "St. Pete Polls",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "796": {
+      "sourceName": "Fabrizio, Lee & Associates/GBAO",
+      "sourceNames": [
+        "Fabrizio, Lee & Associates/GBAO"
+      ],
+      "pollsterId": "silver:796",
+      "canonicalName": "Fabrizio, Lee & Associates/GBAO",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "326": {
+      "sourceName": "Susquehanna Polling & Research Inc.",
+      "sourceNames": [
+        "Susquehanna Polling & Research Inc."
+      ],
+      "pollsterId": "fte:326",
+      "canonicalName": "Susquehanna Polling & Research Inc.",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "523": {
+      "sourceName": "East Carolina University",
+      "sourceNames": [
+        "East Carolina University"
+      ],
+      "pollsterId": "fte:523",
+      "canonicalName": "East Carolina University Center for Survey Research",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'East Carolina University' and FiveThirtyEight label 'East Carolina University Center for Survey Research' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "37": {
+      "sourceName": "Big Village",
+      "sourceNames": [
+        "Big Village"
+      ],
+      "pollsterId": "fte:37",
+      "canonicalName": "Big Village",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "883": {
+      "sourceName": "Deltapoll",
+      "sourceNames": [
+        "Deltapoll"
+      ],
+      "pollsterId": "silver:883",
+      "canonicalName": "Deltapoll",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "195": {
+      "sourceName": "Marquette University Law School",
+      "sourceNames": [
+        "Marquette University Law School"
+      ],
+      "pollsterId": "fte:195",
+      "canonicalName": "Marquette University Law School",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "109": {
+      "sourceName": "GBAO",
+      "sourceNames": [
+        "GBAO"
+      ],
+      "pollsterId": "fte:109",
+      "canonicalName": "GBAO",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "884": {
+      "sourceName": "LIT Data",
+      "sourceNames": [
+        "LIT Data"
+      ],
+      "pollsterId": "silver:884",
+      "canonicalName": "LIT Data",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "297": {
+      "sourceName": "SSRS",
+      "sourceNames": [
+        "SSRS"
+      ],
+      "pollsterId": "fte:297",
+      "canonicalName": "SSRS",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "448": {
+      "sourceName": "The New York Times/Siena College",
+      "sourceNames": [
+        "The New York Times/Siena College"
+      ],
+      "pollsterId": "fte:448",
+      "canonicalName": "The New York Times/Siena College",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "517": {
+      "sourceName": "Ragnar Research Partners",
+      "sourceNames": [
+        "Ragnar Research Partners"
+      ],
+      "pollsterId": "fte:517",
+      "canonicalName": "Ragnar Research Partners",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "155": {
+      "sourceName": "Alaska Survey Research",
+      "sourceNames": [
+        "Alaska Survey Research"
+      ],
+      "pollsterId": "fte:155",
+      "canonicalName": "Alaska Survey Research",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "832": {
+      "sourceName": "The Citadel",
+      "sourceNames": [
+        "The Citadel"
+      ],
+      "pollsterId": "silver:832",
+      "canonicalName": "The Citadel",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "887": {
+      "sourceName": "IZQ Strategies",
+      "sourceNames": [
+        "IZQ Strategies"
+      ],
+      "pollsterId": "silver:887",
+      "canonicalName": "IZQ Strategies",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "877": {
+      "sourceName": "Montgomery Research",
+      "sourceNames": [
+        "Montgomery Research"
+      ],
+      "pollsterId": "silver:877",
+      "canonicalName": "Montgomery Research",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "768": {
+      "sourceName": "National Public Affairs",
+      "sourceNames": [
+        "National Public Affairs"
+      ],
+      "pollsterId": "silver:768",
+      "canonicalName": "National Public Affairs",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "666": {
+      "sourceName": "Tufts University",
+      "sourceNames": [
+        "Tufts University"
+      ],
+      "pollsterId": "fte:666",
+      "canonicalName": "Tufts University Public Opinion Lab",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'Tufts University' and FiveThirtyEight label 'Tufts University Public Opinion Lab' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "770": {
+      "sourceName": "Florida Atlantic University/Mainstreet Research",
+      "sourceNames": [
+        "Florida Atlantic University/Mainstreet Research"
+      ],
+      "pollsterId": "silver:770",
+      "canonicalName": "Florida Atlantic University/Mainstreet Research",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "92": {
+      "sourceName": "Fairleigh Dickinson University",
+      "sourceNames": [
+        "Fairleigh Dickinson University"
+      ],
+      "pollsterId": "fte:92",
+      "canonicalName": "Fairleigh Dickinson University",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "235": {
+      "sourceName": "OH Predictive Insights",
+      "sourceNames": [
+        "OH Predictive Insights"
+      ],
+      "pollsterId": "fte:235",
+      "canonicalName": "Noble Predictive Insights",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'OH Predictive Insights' and FiveThirtyEight label 'Noble Predictive Insights' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Documented rename: https://www.noblepredictiveinsights.com/post/noble-predictive-insights-formerly-o-h-predictive-insights-announces-new-website-launch Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "233": {
+      "sourceName": "North Star Opinion Research",
+      "sourceNames": [
+        "North Star Opinion Research"
+      ],
+      "pollsterId": "fte:233",
+      "canonicalName": "North Star Opinion Research",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "257": {
+      "sourceName": "Praecones Analytica",
+      "sourceNames": [
+        "Praecones Analytica"
+      ],
+      "pollsterId": "fte:257",
+      "canonicalName": "Praecones Analytica",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "457": {
+      "sourceName": "University of California Berkeley",
+      "sourceNames": [
+        "University of California Berkeley"
+      ],
+      "pollsterId": "fte:457",
+      "canonicalName": "University of California Berkeley Institute of Governmental Studies",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'University of California Berkeley' and FiveThirtyEight label 'University of California Berkeley Institute of Governmental Studies' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "732": {
+      "sourceName": "Patriot Polling",
+      "sourceNames": [
+        "Patriot Polling"
+      ],
+      "pollsterId": "fte:732",
+      "canonicalName": "Patriot Polling",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "13": {
+      "sourceName": "Angus Reid Global",
+      "sourceNames": [
+        "Angus Reid Global"
+      ],
+      "pollsterId": "fte:13",
+      "canonicalName": "Angus Reid Global",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "9051": {
+      "sourceName": "A2 Insights",
+      "sourceNames": [
+        "A2 Insights"
+      ],
+      "pollsterId": "silver:9051",
+      "canonicalName": "A2 Insights",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "292": {
+      "sourceName": "Roanoke College",
+      "sourceNames": [
+        "Roanoke College"
+      ],
+      "pollsterId": "fte:292",
+      "canonicalName": "Roanoke College Institute for Policy and Opinion Research",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'Roanoke College' and FiveThirtyEight label 'Roanoke College Institute for Policy and Opinion Research' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "103": {
+      "sourceName": "Beacon Research/Shaw & Co. Research",
+      "sourceNames": [
+        "Beacon Research/Shaw & Co. Research"
+      ],
+      "pollsterId": "fte:103",
+      "canonicalName": "Beacon Research/Shaw & Co. Research",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "552": {
+      "sourceName": "Pasquines",
+      "sourceNames": [
+        "Pasquines"
+      ],
+      "pollsterId": "fte:552",
+      "canonicalName": "Pasquines",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "269": {
+      "sourceName": "RABA Research",
+      "sourceNames": [
+        "RABA Research"
+      ],
+      "pollsterId": "fte:269",
+      "canonicalName": "RABA Research",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "84": {
+      "sourceName": "EPIC-MRA",
+      "sourceNames": [
+        "EPIC-MRA"
+      ],
+      "pollsterId": "fte:84",
+      "canonicalName": "EPIC-MRA",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "413": {
+      "sourceName": "Global Strategy Group/GBAO (Navigator Research)",
+      "sourceNames": [
+        "Global Strategy Group/GBAO (Navigator Research)"
+      ],
+      "pollsterId": "fte:413",
+      "canonicalName": "Global Strategy Group/GBAO (Navigator Research)",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "745": {
+      "sourceName": "Torchlight Strategies",
+      "sourceNames": [
+        "Torchlight Strategies"
+      ],
+      "pollsterId": "silver:745",
+      "canonicalName": "Torchlight Strategies",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "546": {
+      "sourceName": "AtlasIntel",
+      "sourceNames": [
+        "AtlasIntel"
+      ],
+      "pollsterId": "fte:546",
+      "canonicalName": "AtlasIntel",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "545": {
+      "sourceName": "Beacon Research",
+      "sourceNames": [
+        "Beacon Research"
+      ],
+      "pollsterId": "fte:545",
+      "canonicalName": "Beacon Research",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "73": {
+      "sourceName": "Data Orbital",
+      "sourceNames": [
+        "Data Orbital"
+      ],
+      "pollsterId": "fte:73",
+      "canonicalName": "Data Orbital",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "522": {
+      "sourceName": "Data for Progress",
+      "sourceNames": [
+        "Data for Progress"
+      ],
+      "pollsterId": "fte:522",
+      "canonicalName": "Data for Progress",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "333": {
+      "sourceName": "Tarrance Group",
+      "sourceNames": [
+        "Tarrance Group"
+      ],
+      "pollsterId": "fte:333",
+      "canonicalName": "Tarrance Group",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "279": {
+      "sourceName": "Remington Research Group",
+      "sourceNames": [
+        "Remington Research Group"
+      ],
+      "pollsterId": "fte:279",
+      "canonicalName": "Remington Research Group",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "213": {
+      "sourceName": "Mitchell Research & Communications",
+      "sourceNames": [
+        "Mitchell Research & Communications"
+      ],
+      "pollsterId": "fte:213",
+      "canonicalName": "Mitchell Research & Communications",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "730": {
+      "sourceName": "Stetson University",
+      "sourceNames": [
+        "Stetson University"
+      ],
+      "pollsterId": "fte:730",
+      "canonicalName": "Stetson University Center for Public Opinion Research",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'Stetson University' and FiveThirtyEight label 'Stetson University Center for Public Opinion Research' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "407": {
+      "sourceName": "Echelon Insights",
+      "sourceNames": [
+        "Echelon Insights"
+      ],
+      "pollsterId": "fte:407",
+      "canonicalName": "Echelon Insights",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "219": {
+      "sourceName": "Muhlenberg College",
+      "sourceNames": [
+        "Muhlenberg College"
+      ],
+      "pollsterId": "fte:219",
+      "canonicalName": "Muhlenberg College Institute of Public Opinion",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'Muhlenberg College' and FiveThirtyEight label 'Muhlenberg College Institute of Public Opinion' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "836": {
+      "sourceName": "American Pulse Research & Polling",
+      "sourceNames": [
+        "American Pulse Research & Polling"
+      ],
+      "pollsterId": "fte:497",
+      "canonicalName": "American Pulse Research & Polling",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "161": {
+      "sourceName": "Keating Research",
+      "sourceNames": [
+        "Keating Research"
+      ],
+      "pollsterId": "fte:161",
+      "canonicalName": "Keating Research",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "470": {
+      "sourceName": "Blueprint Polling",
+      "sourceNames": [
+        "Blueprint Polling"
+      ],
+      "pollsterId": "fte:470",
+      "canonicalName": "Blueprint Polling",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "886": {
+      "sourceName": "Miami University",
+      "sourceNames": [
+        "Miami University"
+      ],
+      "pollsterId": "silver:886",
+      "canonicalName": "Miami University",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "599": {
+      "sourceName": "El Nuevo D√≠a/The Research Office",
+      "sourceNames": [
+        "El Nuevo D√≠a/The Research Office"
+      ],
+      "pollsterId": "fte:599",
+      "canonicalName": "El Nuevo Día/The Research Office",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "198": {
+      "sourceName": "MassINC Polling Group",
+      "sourceNames": [
+        "MassINC Polling Group"
+      ],
+      "pollsterId": "fte:198",
+      "canonicalName": "MassINC Polling Group",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "454": {
+      "sourceName": "Targoz Market Research",
+      "sourceNames": [
+        "Targoz Market Research"
+      ],
+      "pollsterId": "fte:454",
+      "canonicalName": "Targoz Market Research",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "673": {
+      "sourceName": "Victory Insights",
+      "sourceNames": [
+        "Victory Insights"
+      ],
+      "pollsterId": "fte:673",
+      "canonicalName": "Victory Insights",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "572": {
+      "sourceName": "Leger",
+      "sourceNames": [
+        "Leger"
+      ],
+      "pollsterId": "fte:572",
+      "canonicalName": "Leger",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "449": {
+      "sourceName": "Research Co.",
+      "sourceNames": [
+        "Research Co."
+      ],
+      "pollsterId": "fte:449",
+      "canonicalName": "Research Co.",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "879": {
+      "sourceName": "The Dartmouth Poll",
+      "sourceNames": [
+        "The Dartmouth Poll"
+      ],
+      "pollsterId": "silver:879",
+      "canonicalName": "The Dartmouth Poll",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "838": {
+      "sourceName": "M3 Strategies",
+      "sourceNames": [
+        "M3 Strategies"
+      ],
+      "pollsterId": "silver:838",
+      "canonicalName": "M3 Strategies",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "583": {
+      "sourceName": "John Zogby Strategies",
+      "sourceNames": [
+        "John Zogby Strategies"
+      ],
+      "pollsterId": "fte:583",
+      "canonicalName": "John Zogby Strategies",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "889": {
+      "sourceName": "Survation",
+      "sourceNames": [
+        "Survation"
+      ],
+      "pollsterId": "silver:889",
+      "canonicalName": "Survation",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "395": {
+      "sourceName": "Zogby Analytics",
+      "sourceNames": [
+        "Zogby Analytics"
+      ],
+      "pollsterId": "fte:395",
+      "canonicalName": "Zogby Analytics",
+      "aliases": [],
+      "evidence": "Exact organization name agrees in both published historical archives; a numeric ID alone is not identity evidence. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "139": {
+      "sourceName": "High Point University",
+      "sourceNames": [
+        "High Point University"
+      ],
+      "pollsterId": "fte:139",
+      "canonicalName": "High Point University Survey Research Center",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'High Point University' and FiveThirtyEight label 'High Point University Survey Research Center' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "827": {
+      "sourceName": "Capen Analytics",
+      "sourceNames": [
+        "Capen Analytics"
+      ],
+      "pollsterId": "silver:827",
+      "canonicalName": "Capen Analytics",
+      "aliases": [],
+      "evidence": "Distinct organization in the newer archive; no borrowing of another organization rating or unreviewed fuzzy name matching. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    },
+    "386": {
+      "sourceName": "Winthrop University",
+      "sourceNames": [
+        "Winthrop University"
+      ],
+      "pollsterId": "fte:386",
+      "canonicalName": "Winthrop University Center for Public Opinion & Policy Research",
+      "aliases": [],
+      "evidence": "Explicit review: Silver Bulletin label 'Winthrop University' and FiveThirtyEight label 'Winthrop University Center for Public Opinion & Policy Research' name the same institution/firm under expanded or abbreviated names; source organization IDs also agree. Source: https://www.natesilver.net/p/pollster-ratings-silver-bulletin ; reviewed 2026-10-30."
+    }
+  },
+  "outcomes": {
+    "2024_Pres-G_AL": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        772412,
+        1462616
+      ],
+      "totalVotes": 2265090,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_AK": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        140026,
+        184458
+      ],
+      "totalVotes": 338177,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_AZ": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        1582860,
+        1770242
+      ],
+      "totalVotes": 3390161,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_AR": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        396905,
+        759241
+      ],
+      "totalVotes": 1182676,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_CA": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        9276179,
+        6081697
+      ],
+      "totalVotes": 15865475,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_CO": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        1728159,
+        1377441
+      ],
+      "totalVotes": 3192745,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_CT": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        992053,
+        736918
+      ],
+      "totalVotes": 1759010,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_DE": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        289758,
+        214351
+      ],
+      "totalVotes": 512912,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_DC": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        294185,
+        21076
+      ],
+      "totalVotes": 325869,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_FL": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        4683038,
+        6110125
+      ],
+      "totalVotes": 10893752,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_GA": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        2548017,
+        2663117
+      ],
+      "totalVotes": 5250905,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_HI": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        313044,
+        193661
+      ],
+      "totalVotes": 516701,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_ID": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        274972,
+        605246
+      ],
+      "totalVotes": 905057,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_IL": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        3062863,
+        2449079
+      ],
+      "totalVotes": 5633310,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_IN": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        1163603,
+        1720347
+      ],
+      "totalVotes": 2936677,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_IA": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        707278,
+        927019
+      ],
+      "totalVotes": 1663506,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_KS": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        544853,
+        758802
+      ],
+      "totalVotes": 1327591,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_KY": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        704043,
+        1337494
+      ],
+      "totalVotes": 2074530,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_LA": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        766870,
+        1208505
+      ],
+      "totalVotes": 2006975,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_ME": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        435652,
+        377977
+      ],
+      "totalVotes": 831375,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_MD": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        1902577,
+        1035550
+      ],
+      "totalVotes": 3038334,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_MA": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        2126518,
+        1251303
+      ],
+      "totalVotes": 3473668,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_MI": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        2736533,
+        2816636
+      ],
+      "totalVotes": 5664186,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_MN": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        1656979,
+        1519032
+      ],
+      "totalVotes": 3253920,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_MS": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        466668,
+        747744
+      ],
+      "totalVotes": 1228008,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_MO": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        1200599,
+        1751986
+      ],
+      "totalVotes": 2995327,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_MT": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        231906,
+        352079
+      ],
+      "totalVotes": 602990,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_NE": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        369995,
+        564816
+      ],
+      "totalVotes": 952182,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_NV": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        705197,
+        751205
+      ],
+      "totalVotes": 1484840,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_NH": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        418488,
+        395523
+      ],
+      "totalVotes": 826189,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_NJ": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        2220713,
+        1968215
+      ],
+      "totalVotes": 4272725,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_NM": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        478802,
+        423391
+      ],
+      "totalVotes": 923403,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_NY": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        4619195,
+        3578899
+      ],
+      "totalVotes": 8262495,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_NC": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        2715375,
+        2898423
+      ],
+      "totalVotes": 5699141,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_ND": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        112327,
+        246505
+      ],
+      "totalVotes": 368155,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_OH": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        2533699,
+        3180116
+      ],
+      "totalVotes": 5767788,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_OK": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        499599,
+        1036213
+      ],
+      "totalVotes": 1566173,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_OR": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        1240600,
+        919480
+      ],
+      "totalVotes": 2244493,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_PA": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        3423042,
+        3543308
+      ],
+      "totalVotes": 7058732,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_RI": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        285156,
+        214406
+      ],
+      "totalVotes": 513386,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_SC": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        1028452,
+        1483747
+      ],
+      "totalVotes": 2548140,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_SD": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        146859,
+        272081
+      ],
+      "totalVotes": 428922,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_TN": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        1056265,
+        1966865
+      ],
+      "totalVotes": 3063942,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_TX": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        4835250,
+        6393597
+      ],
+      "totalVotes": 11388674,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_UT": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        562566,
+        883818
+      ],
+      "totalVotes": 1488494,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_VT": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        235791,
+        119395
+      ],
+      "totalVotes": 369422,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_VA": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        2333778,
+        2074097
+      ],
+      "totalVotes": 4503288,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_WA": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        2245849,
+        1530923
+      ],
+      "totalVotes": 3924243,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_WV": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        214309,
+        533556
+      ],
+      "totalVotes": 762582,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_WI": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        1668229,
+        1697626
+      ],
+      "totalVotes": 3422918,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_WY": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        69527,
+        192633
+      ],
+      "totalVotes": 269048,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2024_Pres-G_US": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        75017613,
+        77302580
+      ],
+      "totalVotes": 155238302,
+      "source": "https://www.fec.gov/documents/5645/2024presgeresults.xlsx"
+    },
+    "2025_Gov-G_VA": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        1976857,
+        1449586
+      ],
+      "totalVotes": 3433340,
+      "source": "https://va2.elstats.civera.com/api/download_contest/164996_table.csv?split_party=false"
+    },
+    "2025_Gov-G_NJ": {
+      "parties": [
+        "DEM",
+        "REP"
+      ],
+      "candidateVotes": [
+        1896610,
+        1417705
+      ],
+      "totalVotes": 3334359,
+      "source": "https://www.nj.gov/state/elections/assets/pdf/election-results/2025/2025-official-general-results-governor.pdf"
+    }
+  },
+  "excludedRaces": {
+    "2024_House-G_AK-1": "Mixed first-choice and ranked-choice final-round outcomes under one race key; no reliable per-question vote-basis field. Quarantine until original questions/rounds are reviewed."
+  }
+}

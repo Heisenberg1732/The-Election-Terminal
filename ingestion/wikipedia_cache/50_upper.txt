@@ -1,0 +1,2320 @@
+<!-- title: 2026 Vermont Senate election -->
+{{Short description|none}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name      = 2026 Vermont Senate election
+| country            = Vermont
+| type               = legislative
+| ongoing            = yes
+| previous_election  = 2024 Vermont Senate election
+| previous_year      = 2024
+| next_election      = 2028 Vermont Senate election
+| next_year          = 2028
+| seats_for_election = All 30 seats in the [[Vermont Senate]]
+| majority_seats     = 16
+| election_date      = November 5, 2026
+| image1             = Phil Baruth at State Senate Forum (cropped).jpg
+| leader1            = [[Philip Baruth]]<br>''(retiring)''
+| party1             = Vermont Democratic Party
+| leader_since1      = November 13, 2022
+| leaders_seat1      = [[Chittenden County, Vermont|Chittenden Central]]
+| last_election1     = '''16 seats'''
+| seats_before1      = '''16'''
+| seats1             = 
+| seats_needed1       = {{steady}}
+| popular_vote1      = 
+| percentage1        = 
+| swing1             = 
+| image2             = Scott Beck at Senate Republican Press Conference (cropped).png
+| leader2            = [[Scott Beck (politician)|Scott Beck]]
+| party2             = Vermont Republican Party
+| leader_since2      = November 26, 2024
+| leaders_seat2      = [[Caledonia County, Vermont|Caledonia]]
+| last_election2     = 13 seats
+| seats_before2      = 13
+| seats2             = 13
+| seats_needed2       = {{increase}} 2
+| popular_vote2      = 
+| percentage2        = 
+| swing2             = 
+| image3             = Tanya Vyhovsky at State Senate Forum (cropped).jpg
+| leader3            = [[Tanya Vyhovsky]]<br /><small>(de facto)</small>
+| party3             = Vermont Progressive Party
+| leader_since3      = January 6, 2023
+| leaders_seat3      = [[Chittenden County, Vermont|Chittenden Central]]
+| last_election3     = 1 seat
+| seats_before3      = 1
+| seats3             = 
+| seats_needed3       = {{increase}} 15
+| popular_vote3      = 
+| percentage3        = 
+| swing3             = 
+| map_image          = 
+| map_size           = 150px
+| map_caption        = 
+| title              = [[President pro tempore of the Vermont Senate|President pro tempore]]
+| before_election    = [[Philip Baruth]]
+| before_party       = [[Vermont Democratic Party|Democratic]]/[[Vermont Progressive Party|Progressive]]
+| after_election     = 
+| after_party        = 
+}}
+{{Elections in Vermont sidebar}}
+The '''2026 Vermont Senate election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Primary elections were held on August 11. [[Vermont]] voters will elect members of the [[Vermont State Senate]] in all 125 of the [[U.S. state]] of [[Vermont]]'s legislative districts to serve a two-year term.<ref>{{Cite web |title=Vermont State Senate elections, 2026 |url=https://ballotpedia.org/Vermont_State_Senate_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref>
+
+Voters will elect all 30 state senators from 16 districts, with each district electing between one and three senators. Districts that elect more than one senator use [[plurality block voting]]; in districts that elect two senators, each voter can select up to two candidates on their ballot, and in districts that elect three senators, voters can select up to three candidates. Under Vermont's [[electoral fusion]] system, candidates can receive the nomination of more than one party, with all their nominations being listed on the ballot.
+
+{{toclimit|2}}
+
+==Retirements==
+===Democrats===
+#[[Bennington (Vermont Senate district)|Bennington]]: [[Philip Baruth]] is retiring.<ref name=baruth/>
+#[[Windsor (Vermont Senate district)|Windsor]]: [[Alison H. Clarkson|Alison Clarkson]] is retiring.<ref name=clarkson/>
+
+===Republicans===
+#[[Chittenden-North (Vermont Senate district)|Chittenden-North]]: [[Chris Mattos]] is retiring.<ref name=north/>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|}
+
+==Addison==
+{{Infobox election
+| election_name = 2026 Vermont Senate Addison<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Addison
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Addison
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = Ruth Hardy at Senate Education Committee Hearing (cropped).jpg
+| nominee1 = [[Ruth Hardy]]
+| party1 = Vermont Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Steven Heffernan (cropped).png
+| nominee2 = [[Steven Heffernan]]
+| party2 = Vermont Republican Party
+| popular_vote2 = 
+| percentage2 = 
+| image4 = 
+| nominee4 = Hannah Sessions
+| party4 = Vermont Democratic Party
+| popular_vote4 = 10,998
+| percentage4 = 25.80%
+| image5 = 
+| nominee5 = Andrew Klein
+| party5 = Vermont Republican Party
+| popular_vote5 = 
+| percentage5 = 
+| title = Senators
+| before_election = [[Ruth Hardy]] ([[Vermont Democratic Party|Dem]])<br />[[Steven Heffernan]] ([[Vermont Republican Party|Rep]])
+| after_election = 
+}}
+
+*Elects two senators.
+The incumbents are Democrat [[Ruth Hardy]] and Republican [[Steven Heffernan]], who won with 27.5% and 27.3% of the vote in 2024, respectively. Hardy and Heffernan are running for re-election.
+
+===Democratic primary===
+====Declared====
+*[[Ruth Hardy]], incumbent senator<ref name=environment>{{cite news |work=[[Middlebury College|The Middlebury Campus]] |url=https://www.middleburycampus.com/article/2026/04/a-state-of-the-state-addison-county-and-vermonts-political-environment |access-date=July 27, 2026 |date=April 30, 2026 |title=A State of the State: Addison County and Vermont’s political environment |author1=Simonds, Isaac |author2=Adler, Phoebe |author3=Dellit, Elisabeth |author4=Huffard, Edith |quote=Both Heffernan and Hardy are running for reelection in 2026.}}</ref>
+*Hannah Sessions, former member of the Vermont Housing and Conservation Board<ref>{{Cite news |author=Page, Guy |date=February 14, 2026 |work=Vermont Daily Chronicle |url=https://vermontdailychronicle.com/democrat-goat-farmer-launches-senate-campaign/ |access-date=July 27, 2026 |title=Democrat goat farmer launches Senate campaign}}</ref>
+
+====Endorsements====
+{{Endorsements box|title=Ruth Hardy|list=
+;Organizations
+* [[Sierra Club]] Vermont<ref name = "HardyBallotpedia">{{Cite web |title=Ruth Hardy |url=https://ballotpedia.org/Ruth_Hardy |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Sessions)''
+*  [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "HardyBallotpedia"/>
+}}
+{{Endorsements box|title=Hannah Sessions|list=
+;Organizations
+* [[Sierra Club]] Vermont<ref name = "SessionsBallotpedia">{{Cite web |title=Hannah Sessions |url=https://ballotpedia.org/Hannah_Sessions |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Hardy)''
+* [[Vermont Progressive Party]]<ref name = "SessionsBallotpedia"/>
+}}
+
+====Results====
+{{Election box begin no change
+|title = Addison Senate district Democratic primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Hannah Sessions
+| votes = 5,649
+| percentage = 50.66
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Ruth Hardy]] (incumbent)
+| votes = 5,439
+| percentage = 48.78
+}}
+{{Election box write-in with party link no change
+| votes = 62
+| percentage = 0.56
+}}
+{{Election box total no change
+| votes = 11,150
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Republican primary===
+====Declared====
+*[[Steven Heffernan]], incumbent senator<ref name=environment/>
+*Andrew Klein, former member of the [[Middlebury, Vermont|Middlebury]] Planning & Zoning Commission<ref>{{cite news |work=[[Addison Independent]] |url=https://www.addisonindependent.com/2026/06/18/klein-stresses-growth-in-state-senate-bid/ |date=June 18, 2026 |access-date=July 27, 2026 |author=Flowers, John |title=Klein stresses Vt. growth in state Senate bid |url-access=subscription}}</ref>
+*Andrea Treadway, chair of the [[Orwell, Vermont|Orwell]] Selectboard<ref>{{cite news |work=[[Addison Independent]] |url=https://www.addisonindependent.com/2026/04/02/orwells-treadway-announces-senate-bid/ |date=April 2, 2026 |access-date=July 27, 2026 |author=Flowers, John |title=Orwell’s Treadway announces Senate bid |url-access=subscription}}</ref>
+
+====Results====
+{{Election box begin no change
+|title = Addison Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Steven Heffernan]] (incumbent)
+| votes = 1,638
+| percentage = 48.40
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Andrew Klein
+| votes = 1,132
+| percentage = 33.45
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Andrea Treadway
+| votes = 585
+| percentage = 17.29
+}}
+{{Election box write-in with party link no change
+| votes = 26
+| percentage = 0.77
+}}
+{{Election box total no change
+| votes = 3,384
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+|title = Addison Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Ruth Hardy]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Steven Heffernan]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Andrew Klein
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Hannah Sessions
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Bennington==
+{{Infobox election
+| election_name = 2026 Vermont Senate Bennington<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Bennington
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Bennington
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = Seth Bongartz on Positively Vermont (cropped).png
+| nominee1 = [[Seth Bongartz]]
+| party1 = Vermont Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Rob Plunkett at Senate Agriculture meeting.png
+| nominee2 = [[Rob Plunkett]]
+| party2 = Vermont Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| image4 = 
+| nominee4 = Lawrence Whitmire
+| party4 = Vermont Republican Party
+| popular_vote4 = 
+| percentage4 = 
+| image5 = 
+| nominee5 = Josh Williams
+| party5 = Vermont Republican Party
+| popular_vote5 = 
+| percentage5 = 
+| title = Senators
+| before_election = [[Seth Bongartz]] ([[Vermont Democratic Party|Dem]])<br />[[Rob Plunkett]] ([[Vermont Democratic Party|Dem]])
+| after_election = 
+}}
+
+*Elects two senators.
+The incumbents are Democrats [[Seth Bongartz]] and [[Rob Plunkett]], who won with 27.4% and 24.9% of the vote in 2024, respectively (52.3% combined). Bongartz and Plunkett are running for re-election.
+
+===Democratic primary===
+====Declared====
+*[[Seth Bongartz]], incumbent senator<ref name=lineups>{{cite news |url=https://www.benningtonbanner.com/local-news/race-lineups-coming-into-focus-for-august-primaries/article_04044e32-b590-4901-bd5c-2ec1750c37e5.html |access-date=July 27, 2026 |work=[[The Bennington Banner]] |author=Therrien, Jim |date=May 28, 2026 |title=Race lineups coming into focus for August primaries}}</ref>
+*Amy Moore, former member of the [[Bennington County]] Regional Commission<ref>{{cite news |url=https://www.benningtonbanner.com/local-news/amy-moore-is-running-for-a-bennington-county-seat-in-the-vermont-senate/article_ff5dc33d-c568-40af-a4a9-349c4b4c2bb4.html |access-date=July 27, 2026 |work=[[The Bennington Banner]] |author=Therrien, Jim |date=July 7, 2026 |title=Amy Moore is running for a Bennington County seat in the Vermont Senate}}</ref>
+*[[Rob Plunkett]], incumbent senator<ref name=lineups/>
+
+==== Endorsements ====
+{{Endorsements box|title=Seth Bongartz|list=
+;Organizations
+* [[Sierra Club]] Vermont<ref name = "BongartzBallotpedia">{{Cite web |title=Seth Bongartz |url=https://ballotpedia.org/Seth_Bongartz |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref>
+* [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "BongartzBallotpedia"/> ''(co-endorsement with Plunkett)''
+* [[Vermont State Employees' Association]]<ref name = "BongartzBallotpedia"/> ''(co-endorsement with Plunkett)''
+}}
+{{Endorsements box|title=Rob Plunkett|list=
+;Organizations
+* [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "PlunkettBallotpedia">{{Cite web |title=Robert Plunkett |url=https://ballotpedia.org/Robert_Plunkett |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Bongartz)''
+* [[Vermont State Employees' Association]]<ref name = "PlunkettBallotpedia"/> ''(co-endorsement with Bongartz)''
+}}
+
+==== Results ====
+{{Election box begin no change
+|title = Bennington Senate district Democratic primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Seth Bongartz]] (incumbent)
+| votes = 2,830
+| percentage = 38.09
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Rob Plunkett]] (incumbent)
+| votes = 2,712
+| percentage = 36.50
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Amy Moore
+| votes = 1,808
+| percentage = 24.33
+}}
+{{Election box write-in with party link no change
+| votes = 76
+| percentage = 1.0%
+}}
+{{Election box total no change
+| votes = 7,430
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Republican primary===
+====Declared====
+*Lawrence Whitmire, construction contractor and independent candidate for this district in [[2024 Vermont Senate election#Bennington|2024]]<ref>{{cite press release |url=https://vermontdailychronicle.com/whitmire-announces-run-for-bennington-senate-seat/ |via=Vermont Daily Chronicle |access-date=July 27, 2026 |date=May 14, 2026 |title=Whitmire announces run for Bennington Senate seat}}</ref>
+*Josh Williams, real estate agent<ref>{{cite news |work=[[Manchester Journal]] |url=https://www.manchesterjournal.com/local-news/williams-announces-campaign-for-senate-clayton-for-house/article_95db05a0-b383-436a-a58c-5c0370d2896f.html |date=April 23, 2026 |title=Williams announces campaign for Senate; Clayton for House |access-date=July 27, 2026}}</ref>
+
+====Results====
+{{Election box begin no change
+|title = Bennington Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Lawrence Whitmire
+| votes = 1,207
+| percentage = 58.94
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Josh Williams
+| votes = 806
+| percentage = 39.36
+}}
+{{Election box write-in with party link no change
+| votes = 32
+| percentage = 1.56
+}}
+{{Election box total no change
+| votes = 2,048
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Progressive primary===
+====Declared====
+*Rachel Shaw, sales and marketing professional<ref>{{cite news |url=https://www.benningtonbanner.com/local-news/bennington-woman-running-for-state-senate-seat/article_636c0382-182c-4f6d-b787-d257b9d7f0f2.html |access-date=July 27, 2026 |work=[[The Bennington Banner]] |author=Therrien, Jim |date=June 16, 2026 |title=Bennington woman running for state Senate seat}}</ref>
+
+====Endorsements====
+{{Endorsements box|title=Rachel Shaw|list=
+;Organizations
+* [[Vermont Progressive Party]]<ref name = "ShawBallotpedia">{{Cite web |title=Rachel Shaw |url=https://ballotpedia.org/Rachel_Shaw |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref>
+}}
+
+====Results====
+{{Election box begin no change
+|title = Bennington Senate district Progressive primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Progressive Party
+| candidate = Rachel Shaw
+| votes = 27
+| percentage = 71.05
+}}
+{{Election box write-in with party link no change
+| votes = 11
+| percentage = 28.95
+}}
+{{Election box total no change
+| votes = 38
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===General election===
+==== Results ====
+{{Election box begin no change
+|title = Bennington Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Seth Bongartz]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Rob Plunkett]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Progressive Party
+| candidate = Rachel Shaw
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Lawrence Whitmire
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Josh Williams
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Caledonia==
+{{Infobox election
+| election_name = 2026 Vermont Senate Caledonia<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Caledonia
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Caledonia
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = Scott Beck at Senate Republican Press Conference (cropped).png
+| nominee1 = [[Scott Beck (politician)|Scott Beck]]
+| party1 = Vermont Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = David Roth
+| party2 = Vermont Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| title = Senators
+| before_election = [[Scott Beck (politician)|Scott Beck]]
+| before_party = Vermont Republican Party
+| after_election = 
+| after_party = 
+}}
+
+The incumbent is Republican [[Scott Beck (politician)|Scott Beck]], who won with 58.3% of the vote in 2024. Beck is running for re-election.
+
+===Republican primary===
+====Declared====
+*[[Scott Beck (politician)|Scott Beck]], incumbent senator<ref name=filing>{{cite web |work=[[Vermont Secretary of State]] |url=https://sos.vermont.gov/elections/election-info-resources/candidates |access-date=July 27, 2026 |title=General Election Candidates}}</ref>
+
+====Results====
+{{Election box begin no change
+|title = Caledonia Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Scott Beck (politician)|Scott Beck]] (incumbent)
+| votes = 1,096
+| percentage = 98.65
+}}
+{{Election box write-in with party link no change
+| votes = 15
+| percentage = 1.35
+}}
+{{Election box total no change
+| votes = 1,211
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Democratic primary===
+====Declared====
+*David Roth, former member of the Vermont Future of Agriculture Commission<ref name=filing/>
+
+====Results====
+{{Election box begin no change
+|title = Caledonia Senate district Democratic primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = David Roth
+| votes = 1,997
+| percentage = 96.38
+}}
+{{Election box write-in with party link no change
+| votes = 75
+| percentage = 3.62
+}}
+{{Election box total no change
+| votes = 2,072
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+|title = Caledonia Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Scott Beck (politician)|Scott Beck]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = David Roth
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Chittenden Central==
+{{Infobox election
+| election_name = 2026 Vermont Senate Chittenden Central<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Chittenden Central
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Chittenden Central
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = Nikhil Goyal at VCV Candidate Forum (cropped).png
+| nominee1 = [[Nikhil Goyal]]
+| party1 = Vermont Democratic Party
+| alliance1 = Vermont Progressive Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Martine Gulick at State Senate Forum (cropped).jpg
+| nominee2 = [[Martine Gulick]]
+| party2 = Vermont Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| image4 = Tanya Vyhovsky at State Senate Forum (cropped).jpg
+| nominee4 = [[Tanya Vyhovsky]]
+| party4 = Vermont Progressive Party
+| alliance4 = Vermont Democratic Party
+| popular_vote4 = 
+| percentage4 = 
+| image5 = 
+| nominee5 = Louie Manno
+| party5 = Vermont Republican Party
+| popular_vote5 = 
+| percentage5 = 
+| title = Senators
+| before_election = [[Martine Gulick]] ([[Vermont Democratic Party|Dem]])<br />[[Philip Baruth]] ([[Vermont Democratic Party|Dem]]/[[Vermont Progressive Party|Prog]])<br />[[Tanya Vyhovsky]] ([[Vermont Progressive Party|Prog]]/[[Vermont Democratic Party|Dem]])
+| after_election = 
+}}
+
+*Elects three senators.
+The incumbents are Democrats [[Philip Baruth]] and [[Martine Gulick]] and Progressive [[Tanya Vyhovsky]], who won unopposed in 2024. Gulick and Vyhovsky are running for re-election, while Baruth is not.
+
+===Democratic primary===
+====Declared====
+*[[Nikhil Goyal]], former senior policy adviser to U.S. Senator [[Bernie Sanders]]<ref>{{cite news |access-date=July 28, 2026 |work=[[Seven Days (newspaper)|Seven Days]] |author=Flanders, Colin |date=January 12, 2026 |url=https://www.sevendaysvt.com/news/nikhil-goyal-announces-run-for-vermont-senate/ |title=Nikhil Goyal Announces Run for Vermont Senate}}</ref>
+*[[Martine Gulick]], incumbent senator<ref name=cost>{{cite news |work=[[VTDigger]] |access-date=July 28, 2026 |author=Wells-Spackman, Theo |date=July 17, 2026 |url=https://vtdigger.org/2026/07/17/what-does-it-cost-to-break-into-the-vermont-senate-in-chittenden-county-campaign-funds-reach-new-heights/ |title=What does it cost to break into the Vermont Senate? In Chittenden County, campaign funds reach new heights. |quote=Sen. Tanya Vyhovsky, a Progressive/Democrat, and Democratic Sen. Martine Gulick are the incumbents running in the three-seat district.}}</ref>
+*Elaine Haney, [[Essex Junction]] city councilor<ref>{{cite news |work=[[WPTZ]] |access-date=July 28, 2026 |url=https://www.mynbc5.com/article/elaine-haney-announces-candidacy-for-state-senate/70235716 |author=Malone, James |date=February 3, 2026 |title=Elaine Haney announces candidacy for state Senate}}</ref>
+*[[Tanya Vyhovsky]], incumbent senator<ref name=cost/>
+
+====Declined====
+*[[Philip Baruth]], incumbent senator and president pro tempore<ref name=baruth>{{cite news |work=[[VTDigger]] |access-date=July 28, 2026 |url=https://vtdigger.org/2026/02/20/vermont-senate-president-phil-baruth-says-he-wont-run-for-reelection/ |date=February 20, 2026 |author=Robinson, Shaun |title=Vermont Senate President Phil Baruth says he won’t run for reelection}}</ref>
+
+====Endorsements====
+{{Endorsements box|title=Nikhil Goyal|list=
+;Organizations
+* [[Vermont Progressive Party]]<ref name = "GoyalBallotpedia">{{Cite web |title=Nikhil Goyal |url=https://ballotpedia.org/Nikhil_Goyal |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Vyhovsky)''
+* [[Vermont State Employees' Association]]<ref name = "GoyalBallotpedia"/> ''(co-endorsement with Gulick and Vyhovsky)''
+}}
+{{Endorsements box|title=Martine Gulick|list=
+;Organizations
+* [[Sierra Club]] Vermont<ref name = "GulickBallotpedia">{{Cite web |title=Martine Gulick |url=https://ballotpedia.org/Martine_Gulick |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Vyhovsky)''
+* [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "GulickBallotpedia"/> ''(co-endorsement with Vyhovsky)''
+* [[Vermont State Employees' Association]]<ref name = "GulickBallotpedia"/> ''(co-endorsement with Goyal and Vyhovsky)''
+}}
+{{Endorsements box|title=Tanya Vyhovsky|list=
+;Organizations
+* Green Mountain [[Democratic Socialists of America]]<ref name = "VyhovskyBallotpedia"/>
+* [[Sierra Club]] Vermont<ref name = "VyhovskyBallotpedia">{{Cite web |title=Tanya Vyhovsky |url=https://ballotpedia.org/Tanya_Vyhovsky |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Gulick)''
+* [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "VyhovskyBallotpedia"/> ''(co-endorsement with Gulick)''
+* [[Vermont Progressive Party]]<ref name = "VyhovskyBallotpedia"/> ''(co-endorsement with Goyal)''
+* [[Vermont State Employees' Association]]<ref name = "VyhovskyBallotpedia"/> ''(co-endorsement with Goyal and Gulick)''
+}}
+
+====Results====
+{{Election box begin no change
+|title = Chittenden Central Senate district Democratic primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Nikhil Goyal]]
+| votes = 6,598
+| percentage = 27.50
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Martine Gulick]] (incumbent)
+| votes = 6,256
+| percentage = 26.07
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Tanya Vyhovsky]] (incumbent)
+| votes = 5,830
+| percentage = 24.30
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Elaine Haney
+| votes = 5,157
+| percentage = 21.49
+}}
+{{Election box write-in with party link no change
+| votes = 143
+| percentage = 0.60
+}}
+{{Election box total no change
+| votes = 23,996
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Republican primary===
+====Nominated after primary====
+*Louie Manno, grocery store owner and former radio host<ref name=filing/>
+
+===General election===
+====Results====
+{{Election box begin no change
+|title = Chittenden Central Senate district general election, 2026
+}}
+{{Election box candidate no change
+| party      = [[Vermont Democratic Party|Democratic]]/[[Vermont Progressive Party|Progressive]]
+| color      = {{party color|Vermont Democratic Party}}
+| candidate = [[Nikhil Goyal]]
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Martine Gulick]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Louie Manno
+| votes = 
+| percentage = 
+}}
+{{Election box candidate no change
+| party      = [[Vermont Progressive Party|Progressive]]/[[Vermont Democratic Party|Democratic]]
+| color      = {{party color|Vermont Progressive Party}}
+| candidate = [[Tanya Vyhovsky]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Chittenden North==
+{{Infobox election
+| election_name = 2026 Vermont Senate Chittenden North<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Chittenden North
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Chittenden North
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = Ashley Bartley at Proposal 3 Hearing (cropped).png
+| nominee1 = [[Ashley Bartley]]
+| party1 = Vermont Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Irene Wrenner at State Senate Forum (cropped).jpg
+| nominee2 = [[Irene Wrenner]]
+| party2 = Vermont Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| title = Senators
+| before_election = [[Chris Mattos]]
+| before_party = Vermont Republican Party
+| after_election = 
+| after_party = 
+}}
+
+The incumbent is Republican [[Chris Mattos]], who won with 56.0% of the vote in 2024. Mattos is not running for re-election.
+
+===Republican primary===
+====Declared====
+*[[Ashley Bartley]], state representative<ref name=north/>
+
+====Declined====
+*[[Chris Mattos]], incumbent senator<ref name=north>{{cite news |url=https://www.samessenger.com/news/government/bartley-and-wrenner-run-for-chittenden-north-senate-seat/article_0304137c-e786-4f18-96cb-69a4e13fe041.html |access-date=July 28, 2026 |work=[[St. Albans Messenger]] |author=Higdon, Bridget |date=May 18, 2026 |title=Ashley Bartley and Irene Wrenner announce candidacies for Chittenden North senate seat}}</ref>
+
+====Results====
+{{Election box begin no change
+|title = Chittenden North Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Ashley Bartley]]
+| votes = 757
+| percentage = 98.18
+}}
+{{Election box write-in with party link no change
+| votes = 14
+| percentage = 1.82
+}}
+{{Election box total no change
+| votes = 771
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Democratic primary===
+====Declared====
+*[[Irene Wrenner]], former state senator<ref name=north/>
+
+====Results====
+{{Election box begin no change
+|title = Chittenden North Senate district Democratic primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Irene Wrenner]]
+| votes = 2,184
+| percentage = 94.63
+}}
+{{Election box write-in with party link no change
+| votes = 124
+| percentage = 5.37
+}}
+{{Election box total no change
+| votes = 2,308
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+|title = Chittenden North Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Ashley Bartley]]
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Irene Wrenner]]
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Chittenden Southeast==
+{{Infobox election
+| election_name = 2026 Vermont Senate Chittenden Southeast<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Chittenden Southeast
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Chittenden Southeast
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = ThomasChittendenVT (cropped).jpg
+| nominee1 = [[Thomas Chittenden (Vermont state senator)|Thomas Chittenden]]
+| party1 = Vermont Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Virginia Lyons at State Senate Forum (cropped).jpg
+| nominee2 = [[Virginia V. Lyons|Ginny Lyons]]
+| party2 = Vermont Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| image3 = Kesha Ram Hinsdale at State Senate Forum (cropped).jpg
+| nominee3 = [[Kesha Ram Hinsdale]]
+| party3 = Vermont Democratic Party
+| popular_vote3 = 
+| percentage3 = 
+| image4 = Bruce Roy at CHI-2 State Representative Forum alternate (cropped).png
+| nominee4 = Bruce Roy
+| party4 = Vermont Republican Party
+| popular_vote4 = 
+| percentage4 = 
+| image5 = 
+| nominee5 = Javen Sears
+| party5 = Vermont Republican Party
+| popular_vote5 = 
+| percentage5 = 
+| image6 = 
+| nominee6 = Rohan St. Marthe
+| party6 = Vermont Republican Party
+| popular_vote6 = 
+| percentage6 = 
+| title = Senators
+| before_election = [[Thomas Chittenden (Vermont state senator)|Thomas Chittenden]] ([[Vermont Democratic Party|Dem]])<br />[[Kesha Ram Hinsdale]] ([[Vermont Democratic Party|Dem]]/[[Vermont Progressive Party|Prog]])<br />[[Virginia V. Lyons|Ginny Lyons]] ([[Vermont Democratic Party|Dem]])
+| after_election = 
+}}
+
+*Elects three senators.
+The incumbents are Democrats [[Thomas Chittenden (Vermont state senator)|Thomas Chittenden]], [[Kesha Ram Hinsdale]], and [[Virginia V. Lyons|Ginny Lyons]], who won with 26.9%, 20.1%, and 23.3% of the vote in 2024, respectively (70.3% combined). All three incumbents are running for re-election.
+
+===Democratic primary===
+====Declared====
+*[[Thomas Chittenden (Vermont state senator)|Thomas Chittenden]], incumbent senator<ref name=charlotte/>
+*Joanna Grossman, former chair of the [[Chittenden County]] Democratic Party<ref>{{cite news |author=Darr, Liberty |url=https://www.vtcng.com/thecitizenvt/community/former-political-organizer-launches-her-own-senate-bid/article_162c151c-3dda-4e2b-81ce-f9238351de2f.html |access-date=July 28, 2026 |date=March 26, 2026 |title=Former political organizer launches her own Senate bid |work=[[Vermont Community Newspaper Group]]}}</ref>
+*[[Kesha Ram Hinsdale]], incumbent senator<ref name=charlotte/>
+*Elizabeth Hunt, pediatrician<ref name=charlotte>{{cite news |access-date=July 28, 2026 |work=[[Seven Days (newspaper)|Seven Days]] |date=April 2, 2026 |author=Flanders, Colin |url=https://www.sevendaysvt.com/news/charlotte-pediatrician-launches-campaign-for-state-senate/ |title=Charlotte Pediatrician Launches Campaign for State Senate}}</ref>
+*[[Virginia V. Lyons|Ginny Lyons]], incumbent senator<ref name=charlotte/>
+
+==== Endorsements ====
+{{Endorsements box|title=Thomas Chittenden|list=
+;Organizations
+* [[Vermont State Employees' Association]]<ref name = "ChittendenBallotpedia">{{Cite web |title=Thomas Chittenden |url=https://ballotpedia.org/Thomas_Chittenden |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Hinsdale and Lyons)''
+}}
+{{Endorsements box|title=Kesha Ram Hinsdale|list=
+;Organizations
+* [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "HinsdaleBallotpedia">{{Cite web |title=Kesha Ram Hinsdale |url=https://ballotpedia.org/Kesha_Ram_Hinsdale |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Lyons)''
+* [[Vermont State Employees' Association]]<ref name = "HinsdaleBallotpedia"/> ''(co-endorsement with Chittenden and Lyons)''
+}}
+{{Endorsements box|title=Ginny Lyons|list=
+;Organizations
+* [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "LyonsBallotpedia">{{Cite web |title=Ginny Lyons |url=https://ballotpedia.org/Virginia_Lyons |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Hinsdale)''
+* [[Vermont State Employees' Association]]<ref name = "LyonsBallotpedia"/> ''(co-endorsement with Chittenden and Hinsdale)''
+}}
+
+==== Results ====
+{{Election box begin no change
+|title = Chittenden Southeast Senate district Democratic primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Thomas Chittenden (Vermont state senator)|Thomas Chittenden]] (incumbent)
+| votes = 9,332
+| percentage = 24.04
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Kesha Ram Hinsdale]] (incumbent)
+| votes = 9,160
+| percentage = 23.60
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Virginia V. Lyons|Ginny Lyons]] (incumbent)
+| votes = 8,428
+| percentage = 21.71
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Elizabeth Hunt
+| votes = 6,571
+| percentage = 16.93
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Joanna Grossman
+| votes = 5,131
+| percentage = 13.22
+}}
+{{Election box write-in with party link no change
+| votes = 208
+| percentage = 0.54
+}}
+{{Election box total no change
+| votes = 38,821
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Republican primary===
+====Declared====
+*Bruce Roy, former [[Essex Junction]] school board member and nominee for this district in [[2024 Vermont Senate election#Chittenden Southeast|2024]]<ref>{{cite news |author=Darr, Liberty |url=https://www.vtcng.com/otherpapersbvt/news/local_news/roy-makes-second-senate-bid/article_7856a9d7-2151-44fa-91c5-cb73d469c044.html |access-date=July 28, 2026 |date=May 7, 2026 |title=Roy makes second Senate bid |work=[[Vermont Community Newspaper Group]]}}</ref>
+*Javen Sears, high school track and debate coach<ref>{{cite news |access-date=July 28, 2026 |work=[[Seven Days (newspaper)|Seven Days]] |date=May 12, 2026 |author=Flanders, Colin |url=https://www.sevendaysvt.com/news/young-republican-enters-race-for-state-senate/ |title=Young Republican Enters Race for State Senate}}</ref>
+*Rohan St. Marthe, store manager and nominee for this district in [[2022 Vermont Senate election#Chittenden Southeast|2022]] and [[2024 Vermont Senate election#Chittenden Southeast|2024]] ''(write-in)''
+
+====Results====
+{{Election box begin no change
+|title = Chittenden Southeast Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Bruce Roy
+| votes = 1,187
+| percentage = 54.85
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Javen Sears
+| votes = 773
+| percentage = 35.72
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Rohan St. Marthe ''(write-in)''
+| votes = 83
+| percentage = 3.84
+}}
+{{Election box write-in with party link no change
+| votes = 103
+| percentage = 4.76
+}}
+{{Election box total no change
+| votes = 2,164
+| percentage = 100.0
+}}
+{{Election box end}}
+
+====Results====
+{{Election box begin no change
+|title = Chittenden Southeast Senate district Republican primary election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Thomas Chittenden (Vermont state senator)|Thomas Chittenden]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Kesha Ram Hinsdale]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Virginia V. Lyons|Ginny Lyons]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Bruce Roy
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Javen Sears
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Rohan St. Marthe
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Essex==
+{{Infobox election
+| election_name = 2026 Vermont Senate Essex<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Essex
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Essex
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = Russ Ingalls at Senate Agriculture Meeting (cropped).png
+| nominee1 = [[Russ Ingalls]]
+| party1 = Vermont Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| title = Senators
+| before_election = [[Russ Ingalls]]
+| before_party = Vermont Republican Party
+| after_election = 
+| after_party = 
+}}
+
+The incumbent is Republican [[Russ Ingalls]], who won with only write-in opposition in 2024. Ingalls is running for re-election.
+
+===Republican primary===
+====Declared====
+*[[Russ Ingalls]], incumbent senator<ref name=filing/>
+
+====Results====
+{{Election box begin no change
+|title = Essex Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Russ Ingalls]] (incumbent)
+| votes = 1,121
+| percentage = 98.85
+}}
+{{Election box write-in with party link no change
+| votes = 13
+| percentage = 1.15
+}}
+{{Election box total no change
+| votes = 1,134
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+|title = Essex Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Russ Ingalls]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Franklin==
+{{Infobox election
+| election_name = 2026 Vermont Senate Franklin<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Franklin
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Franklin
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = Randy Brock for Vermont Lt Governor 2016 - 20151020-IMG 7818 (cropped).jpg
+| nominee1 = [[Randy Brock]]
+| party1 = Vermont Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Robert Norris at Senate Republican Press Conference (cropped).png
+| nominee2 = [[Robert Norris (Vermont politician)|Robert Norris]]
+| party2 = Vermont Republican Party
+| popular_vote2 = 
+| percentage2 = 
+| image4 = 
+| nominee4 = Alexander Bobella
+| party4 = Vermont Democratic Party
+| popular_vote4 = 
+| percentage4 = 
+| image5 = 
+| nominee5 = Gregory Rainville
+| party5 = Vermont Democratic Party
+| popular_vote5 = 
+| percentage5 = 
+| title = Senators
+| before_election = [[Randy Brock]] ([[Vermont Republican Party|Rep]])<br />[[Robert Norris (Vermont politician)|Robert Norris]] ([[Vermont Republican Party|Rep]])
+| after_election = 
+}}
+
+*Elects two senators.
+The incumbents are Republicans [[Randy Brock]] and [[Robert Norris (Vermont politician)|Robert Norris]], who won unopposed in 2024. Brock and Norris are running for re-election.
+
+===Republican primary===
+====Declared====
+*[[Randy Brock]], incumbent senator<ref name=filing/>
+*[[Robert Norris (Vermont politician)|Robert Norris]], incumbent senator<ref name=filing/>
+
+====Results====
+{{Election box begin no change
+|title = Franklin Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Robert Norris (Vermont politician)|Robert Norris]] (incumbent)
+| votes = 1,491
+| percentage = 49.62
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Randy Brock]] (incumbent)
+| votes = 1,443
+| percentage = 48.02
+}}
+{{Election box write-in with party link no change
+| votes = 65
+| percentage = 2.16
+}}
+{{Election box total no change
+| votes = 3,005
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Democratic primary===
+====Declared====
+*Alexander Bobella, member of the [[St. Albans (city), Vermont|St. Albans]] Climate and Energy Advisory Commission<ref>{{cite press release |access-date=July 29, 2026 |date=April 6, 2026 |url=https://www.samessenger.com/opinion/letters_to_editor/letter-to-the-editor-alexander-bobella-announces-candidacy-for-franklin-county-senator/article_929b521c-6b94-4c56-b349-c2dbab3a698d.html |title=Alexander Bobella announces candidacy for Franklin County senator |via=[[St. Albans Messenger]]}}</ref>
+*Gregory Rainville, former Vermont Superior Court judge<ref>{{cite press release |access-date=July 29, 2026 |date=April 2, 2026 |url=https://www.samessenger.com/opinion/letters_to_editor/letter-to-the-editor-rainville-announces-run-for-franklin-county-senator/article_9d7893f1-3011-4b5d-9361-e46a2ceb3fb5.html |title=Rainville announces run for Franklin County senator |via=[[St. Albans Messenger]]}}</ref>
+
+====Endorsements====
+{{Endorsements box|title=Alexander Bobella|list=
+;Organizations
+* Green Mountain [[Democratic Socialists of America]]<ref name = "BobellaBallotpedia">{{Cite web |title=Alexander Bobella |url=https://ballotpedia.org/Alexander_Bobella |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref>
+}}
+
+====Results====
+{{Election box begin no change
+|title = Franklin Senate district Democratic primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Gregory Rainville
+| votes = 1,800
+| percentage = 50.27
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Alexander Bobella
+| votes = 1,570
+| percentage = 43.84
+}}
+{{Election box write-in with party link no change
+| votes = 207
+| percentage = 5.78
+}}
+{{Election box total no change
+| votes = 3,581
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+|title = Franklin Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Alexander Bobella
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Randy Brock]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Robert Norris (Vermont politician)|Robert Norris]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Gregory Rainville
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Grand Isle==
+{{Infobox election
+| election_name = 2026 Vermont Senate Grand Isle<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Grand Isle
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Grand Isle
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = Patrick Brennan on Under The Dome (cropped).png
+| nominee1 = [[Patrick Brennan (politician)|Patrick Brennan]]
+| party1 = Vermont Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Kim Gleason
+| party2 = Vermont Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| title = Senators
+| before_election = [[Patrick Brennan (politician)|Patrick Brennan]]
+| before_party = Vermont Republican Party
+| after_election = 
+| after_party = 
+}}
+
+The incumbent is Republican [[Patrick Brennan (politician)|Patrick Brennan]], who won with 52.8% of the vote in 2024. Brennan is running for re-election.
+
+===Republican primary===
+====Declared====
+*[[Patrick Brennan (politician)|Patrick Brennan]], incumbent senator<ref name=filing/>
+
+====Results====
+{{Election box begin no change
+|title = Grand Isle Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Patrick Brennan (politician)|Patrick Brennan]] (incumbent)
+| votes = 718
+| percentage = 99.31
+}}
+{{Election box write-in with party link no change
+| votes = 5
+| percentage = 0.07
+}}
+{{Election box total no change
+| votes = 723
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Democratic primary===
+====Declared====
+*Kim Gleason, former member of the [[Vermont State Board of Education]]<ref name=filing/>
+
+====Results====
+{{Election box begin no change
+|title = Grand Isle Senate district Democratic primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Kim Gleason
+| votes = 2,479
+| percentage = 95.13
+}}
+{{Election box write-in with party link no change
+| votes = 127
+| percentage = 4.87
+}}
+{{Election box total no change
+| votes = 2,606
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+|title = Grand Isle Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Patrick Brennan (politician)|Patrick Brennan]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Kim Gleason
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Lamoille==
+{{Infobox election
+| election_name = 2026 Vermont Senate Lamoille<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Lamoille
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Lamoille
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = Richard Westman at Morristown Town Meeting (cropped).jpg
+| nominee1 = [[Richard A. Westman|Richard Westman]]
+| party1 = Vermont Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| title = Senators
+| before_election = [[Richard A. Westman|Richard Westman]]
+| before_party = Vermont Republican Party
+| after_election = 
+| after_party = 
+}}
+
+The incumbent is Republican [[Richard A. Westman|Richard Westman]], who won with 64.0% of the vote in 2024 against an independent candidate. Westman is running for re-election.
+
+===Republican primary===
+====Declared====
+*[[Richard A. Westman|Richard Westman]], incumbent senator<ref name=filing/>
+
+====Results====
+{{Election box begin no change
+|title = Lamoille Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Richard A. Westman|Richard Westman]] (incumbent)
+| votes = 571
+| percentage = 98.45
+}}
+{{Election box write-in with party link no change
+| votes = 9
+| percentage = 1.55
+}}
+{{Election box total no change
+| votes = 580
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+|title = Lamoille Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Richard A. Westman|Richard Westman]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Orange==
+{{Infobox election
+| election_name = 2026 Vermont Senate Orange<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Orange
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Orange
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = 3x4.svg
+| nominee1 = [[John Benson (Vermont politician)|John Benson]]
+| party1 = Vermont Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Monique Priestley (cropped).jpg
+| nominee2 = [[Monique Priestley]]
+| party2 = Vermont Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| title = Senators
+| before_election = [[John Benson (Vermont politician)|John Benson]]
+| before_party = Vermont Republican Party
+| after_election = 
+| after_party = 
+}}
+
+The incumbent was Republican [[Larry Hart (politician)|Larry Hart]], who won with 56.5% of the vote in 2024 before stepping down in October 2025 to prioritize his "health and emotional well-being."<ref name=resigns>{{cite news |work=[[VTDigger]] |access-date=July 29, 2026 |date=October 29, 2025 |url=https://vtdigger.org/2025/10/29/orange-county-gop-senator-resigns-local-democratic-rep-says-shes-running/ |author=Weinstein, Ethan |title=Orange County GOP senator resigns, local Democratic rep says she’s running}}</ref> Governor [[Phil Scott]] appointed [[Brookfield, Vermont|Brookfield]] Selectboard chair [[John Benson (Vermont politician)|John Benson]] to replace Hart.<ref>{{cite news |work=[[VTDigger]] |access-date=July 29, 2026 |date=January 2, 2026 |url=https://vtdigger.org/2026/01/02/two-lawmakers-appointed-to-fill-vermont-house-and-senate-vacancies-before-session-begins/ |author=Weinstein, Ethan |title=Two lawmakers appointed to fill Vermont House and Senate vacancies before session begins}}</ref> Benson is running for a full term in office.
+
+===Republican primary===
+====Declared====
+*[[John Benson (Vermont politician)|John Benson]], appointed incumbent senator<ref name=chief>{{cite news |work=Vermont Daily Chronicle |access-date=July 29, 2026 |date=June 17, 2026 |url=https://vermontdailychronicle.com/john-benson-engineer-and-fire-chief-seeks-elected-seat-in-vermont-senate/ |title=John Benson, engineer and fire Chief, seeks elected seat in Vermont Senate}}</ref>
+
+====Results====
+{{Election box begin no change
+|title = Orange Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[John Benson (Vermont politician)|John Benson]] (incumbent)
+| votes = 936
+| percentage = 98.32
+}}
+{{Election box write-in with party link no change
+| votes = 16
+| percentage = 1.68
+}}
+{{Election box total no change
+| votes = 952
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Democratic primary===
+====Declared====
+*Rose Lucenti, [[Randolph, Vermont|Randolph]] Justice of the Peace<ref name=chief/>
+*[[Monique Priestley]], state representative<ref name=resigns/>
+
+====Endorsements====
+{{Endorsements box|title=Rose Lucenti|list=
+;Organizations
+* [[Vermont State Employees' Association]]<ref name = "LucentiBallotpedia">{{Cite web |title=Rose Lucenti |url=https://ballotpedia.org/Rose_Lucenti |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref>
+}}
+
+====Results====
+{{Election box begin no change
+|title = Orange Senate district Democratic primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Monique Priestley]]
+| votes = 1,874
+| percentage = 70.82
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Rose Lucenti
+| votes = 745
+| percentage = 28.16
+}}
+{{Election box write-in with party link no change
+| votes = 26
+| percentage = 0.98
+}}
+{{Election box total no change
+| votes = 2,646
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+|title = Orange Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[John Benson (Vermont politician)|John Benson]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Monique Priestley]]
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Orleans==
+{{Infobox election
+| election_name = 2026 Vermont Senate Orleans<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Orleans
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Orleans
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = 
+| nominee1 = [[John Morley (Vermont politician)|John Morley]]
+| party1 = Vermont Republican Party
+| popular_vote1 = 
+| percentage1 = 
+| title = Senators
+| before_election = [[John Morley (Vermont politician)|John Morley]]
+| before_party = Vermont Republican Party
+| after_election = 
+| after_party = 
+}}
+
+The incumbent was Republican [[Samuel Douglass (politician)|Samuel Douglass]], who won with 59.2% of the vote in 2024 before stepping down in October 2025 after facing calls to resign due to his involvement in the [[Young Republican group chat leaks]]. Governor [[Phil Scott]] appointed former state representative [[John Morley (Vermont politician)|John Morley]] to replace Douglass.<ref>{{cite news |work=[[VTDigger]] |access-date=July 29, 2026 |date=December 5, 2026 |url=https://vtdigger.org/2025/12/05/former-state-rep-john-morley-appointed-to-orleans-county-senate-seat/ |author=Weinstein, Ethan |title=Former state rep John Morley appointed to Orleans County Senate seat}}</ref> Morley is running for a full term in office.
+
+===Republican primary===
+====Declared====
+*[[John Morley (Vermont politician)|John Morley]], appointed incumbent senator<ref name=filing/>
+
+====Results====
+{{Election box begin no change
+|title = Orleans Senate district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[John Morley (Vermont politician)|John Morley]] (incumbent)
+| votes = 855
+| percentage = 99.65
+}}
+{{Election box write-in with party link no change
+| votes = 3
+| percentage = 0.35
+}}
+{{Election box total no change
+| votes = 858
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Democratic primary===
+====Withdrawn====
+*Gaston Bathalon, [[Troy, Vermont|Troy]] selectman<ref>{{cite news |url=https://vermontdailychronicle.com/orleans-county-senate-candidate-steps-away/ |work=Vermont Daily Chronicle |access-date=July 29, 2026 |date=March 30, 2026 |title=Orleans County Senate candidate steps away}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change
+|title = Orleans Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[John Morley (Vermont politician)|John Morley]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Rutland==
+{{Infobox election
+| election_name     = 2026 Vermont Senate Rutland district election
+| country           = Vermont
+| type              = presidential
+| ongoing           = yes
+| previous_election = 2024 Vermont Senate election#Rutland
+| previous_year     = 2024
+| next_election     = 2028 Vermont Senate election#Rutland
+| next_year         = 2028
+| election_date     = November 5, 2026
+| image_size        = x150px
+| image1            = Brian Collamore at Senate Republicans Press Conference (cropped).png
+| nominee1          = [[Brian Collamore]]
+| party1            = Vermont Republican Party
+| popular_vote1     = 
+| percentage1       = 
+| image2            = Dave Weeks at Senate Health and Welfare Meeting (cropped).png
+| nominee2          = [[Dave Weeks]]
+| party2            = Vermont Republican Party
+| popular_vote2     = 
+| percentage2       = 
+| image3            = Terry Williams at Senate Health and Welfare Meeting (cropped).png
+| nominee3          = [[Terry Williams (Vermont politician)|Terry Williams]]
+| party3            = Vermont Republican Party
+| popular_vote3     = 
+| percentage3       = 
+| title             = Senators
+| before_election   = [[Brian Collamore]] ([[Vermont Republican Party|Rep]])<br />[[Dave Weeks]] ([[Vermont Republican Party|Rep]])<br />[[Terry Williams (Vermont politician)|Terry Williams]] ([[Vermont Republican Party|Rep]])
+| after_election    = 
+}}
+
+*Elects three senators.
+The incumbents are Republicans [[Brian Collamore]], [[Terry Williams (Vermont politician)|Terry Williams]], and [[Dave Weeks]], who won with 22.5%, 19.7%, and 19.6% of the vote in 2024, respectively (61.8% combined). All three incumbents are running for re-election.
+
+===Republican primary===
+====Declared====
+*[[Brian Collamore]], incumbent senator<ref name=filing/>
+*[[Dave Weeks]], incumbent senator<ref name=filing/>
+*[[Terry Williams (Vermont politician)|Terry Williams]], incumbent senator<ref name=filing/>
+
+====Results====
+{{Election box begin no change
+|title = Rutland Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Brian Collamore]] (incumbent)
+| votes = 2,234
+| percentage = 35.16
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Terry Williams (Vermont politician)|Terry Williams]] (incumbent)
+| votes = 2,088
+| percentage = 32.87
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Dave Weeks]] (incumbent)
+| votes = 2,011
+| percentage = 31.65
+}}
+{{Election box write-in with party link no change
+| votes = 17
+| percentage = 0.27
+}}
+{{Election box total no change
+| votes = 6,353
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Independents===
+====Declared====
+*[[Dave Wolk]], former Democratic state senator<ref>{{cite news |work=[[VTDigger]] |access-date=July 30, 2026 |author=Solasa, Greta |title=Rutland County assistant judge resigns, plans to run as independent for Vermont Senate |date=February 2, 2026 |url=https://vtdigger.org/2026/02/02/rutland-county-assistant-judge-resigns-plans-to-run-as-independent-for-state-senate/}}</ref>
+
+====Results====
+{{Election box begin no change
+|title = Rutland Senate district Republican primary election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Brian Collamore]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Dave Weeks]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Terry Williams (Vermont politician)|Terry Williams]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Independent (US)
+| candidate = [[Dave Wolk]]
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Washington==
+{{Infobox election
+| election_name = 2026 Vermont Senate Washington<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Washington
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Washington
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = Ann Cummings on Montpelier Civic Forum (cropped).jpg
+| nominee1 = [[Ann Cummings]]
+| party1 = Vermont Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Andrew Perchlik on Montpelier Civic Forum (cropped).jpg
+| nominee2 = [[Andrew Perchlik]]
+| party2 = Vermont Democratic Party
+| alliance2 = Vermont Progressive Party
+| popular_vote2 = 
+| percentage2 = 
+| image3 = Anne Watson (crop 4).jpg
+| nominee3 = [[Anne Watson]]
+| party3 = Vermont Democratic Party
+| alliance3 = Vermont Progressive Party
+| popular_vote3 = 
+| percentage3 = 
+| image4 = Rob LaClair at House Government Operations (cropped).png
+| nominee4 = [[Robert LaClair]]
+| party4 = Vermont Republican Party
+| popular_vote4 = 
+| percentage4 = 
+| image5 = 3x4.svg
+| nominee5 = Christopher Neddo
+| party5 = Vermont Republican Party
+| popular_vote5 = 
+| percentage5 = 
+| image6 = 3x4.svg
+| nominee6 = Peter Schmeekle
+| party6 = Vermont Republican Party
+| popular_vote6 = 
+| percentage6 = 
+| title = Senators
+| before_election = [[Ann Cummings]] ([[Vermont Democratic Party|Dem]])<br />[[Andrew Perchlik]] ([[Vermont Democratic Party|Dem]]/[[Vermont Progressive Party|Prog]])<br />[[Anne Watson]] ([[Vermont Democratic Party|Dem]]/[[Vermont Progressive Party|Prog]])
+| after_election = 
+}}
+
+*Elects three senators.
+The incumbents are Democrats [[Ann Cummings]], [[Andrew Perchlik]], and [[Anne Watson]], who won with 22.6%, 17.8%, and 19.2% of the vote in 2024, respectively (59.6% combined). All three incumbents are running for re-election.
+
+===Democratic primary===
+====Declared====
+*[[Ann Cummings]], incumbent senator<ref name=filing/>
+*Gabriel Lajeunesse, former member of the Vermont Community Development Board<ref>{{cite news |access-date=July 29, 2026 |work=[[Montpelier Bridge]] |date=March 20, 2026 |url=https://thebridgevt.org/2026/03/lajeunesse-and-kohn-announce-campaigns-for-vermont-legislature/ |author=Hemenway, Cassandra |title=LaJeunesse and Kohn Announce Campaigns for Vermont Legislature}}</ref>
+*[[Andrew Perchlik]], incumbent senator<ref name=filing/>
+*[[Anne Watson]], incumbent senator<ref name=filing/>
+
+==== Endorsements ====
+{{Endorsements box|title=Ann Cummings|list=
+;Organizations
+* [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "CummingsBallotpedia">{{Cite web |title=Ann Cummings |url=https://ballotpedia.org/Ann_Cummings |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Perchalik and Watson)''
+* [[Vermont State Employees' Association]]<ref name = "CummingsBallotpedia"/> ''(co-endorsement with Perchalik and Watson)''
+}}
+{{Endorsements box|title=Andrew Perchlik|list=
+;Organizations
+* [[Sierra Club]] Vermont<ref name = "PerchlikBallotpedia">{{Cite web |title=Andrew Perchlik |url=https://ballotpedia.org/Andrew_Perchlik |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Watson)''
+* [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "PerchlikBallotpedia"/> ''(co-endorsement with Cummings and Watson)''
+* [[Vermont State Employees' Association]]<ref name = "PerchlikBallotpedia"/> ''(co-endorsement with Cummings and Watson)''
+}}
+{{Endorsements box|title=Anne Watson|list=
+;Organizations
+* [[Sierra Club]] Vermont<ref name = "WatsonBallotpedia">{{Cite web |title=Anne Watson |url=https://ballotpedia.org/Anne_Watson |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Perchalik)''
+* [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "WatsonBallotpedia"/> ''(co-endorsement with Cummings and Perchalik)''
+* [[Vermont State Employees' Association]]<ref name = "WatsonBallotpedia"/> ''(co-endorsement with Cummings and Perchalik)''
+}}
+
+==== Results ====
+{{Election box begin no change
+|title = Washington Senate district Democratic primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Anne Watson]] (incumbent)
+| votes = 7,647
+| percentage = 29.61
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Ann Cummings]] (incumbent)
+| votes = 7,090
+| percentage = 27.46
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Andrew Perchlik]] (incumbent)
+| votes = 7,003
+| percentage = 27.12
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Gabriel Lajeunesse
+| votes = 3,930
+| percentage = 15.22
+}}
+{{Election box write-in with party link no change
+| votes = 143
+| percentage = 0.55
+}}
+{{Election box total no change
+| votes = 25,822
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Republican primary===
+====Declared====
+*[[Robert LaClair]], former state representative<ref>{{cite news |author=Page, Guy |work=Vermont Daily Chronicle |date=April 29, 2026 |url=https://vermontdailychronicle.com/breaking-former-house-member-to-challenge-three-incumbent-washington-county-senators/ |title=Breaking: Former House member to challenge three incumbent Washington County senators |access-date=July 29, 2026}}</ref>
+*Christopher Neddo, vice chair of the [[Barre (town), Vermont|Barre]] Development Review Board<ref name=filing/>
+*Peter Schmeeckle, musician<ref name=filing/>
+
+====Results====
+{{Election box begin no change
+|title = Washington Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Robert LaClair]]
+| votes = 1,762
+| percentage = 35.57
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Christopher Neddo
+| votes = 1,749
+| percentage = 35.30
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Peter Schmeeckle
+| votes = 1,364
+| percentage = 27.53
+}}
+{{Election box write-in with party link no change
+| votes = 79
+| percentage = 1.59
+}}
+{{Election box total no change
+| votes = 4,954
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change
+|title = Washington Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Ann Cummings]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = [[Robert LaClair]]
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Christopher Neddo
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Andrew Perchlik]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Peter Schmeeckle
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Anne Watson]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Windham==
+{{Infobox election
+| election_name = 2026 Vermont Senate Windham<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Windham
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Windham
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = Wendy Harrison at Winooski City Council meeting (cropped).jpg
+| nominee1 = [[Wendy Harrison]]
+| party1 = Vermont Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Nader Hashim at House Judiciary Committee meeting (cropped).jpg
+| nominee2 = [[Nader Hashim]]
+| party2 = Vermont Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| image4 = 
+| nominee4 = Dale Gassett
+| party4 = Vermont Republican Party
+| popular_vote4 = 
+| percentage4 = 
+| image5 = 
+| nominee5 = Rusty Sage
+| party5 = Vermont Republican Party
+| popular_vote5 = 
+| percentage5 = 
+| title = Senators
+| before_election = [[Wendy Harrison]] ([[Vermont Democratic Party|Dem]])<br />[[Nader Hashim]] ([[Vermont Democratic Party|Dem]])
+| after_election = 
+}}
+
+*Elects two senators.
+The incumbents are Democrats [[Wendy Harrison]] and [[Nader Hashim]], who won with 35.6% and 31.0% of the vote in 2024, respectively (66.6% combined). Harrison and Hashim are running for re-election.
+
+===Democratic primary===
+====Declared====
+*[[Wendy Harrison]], incumbent senator<ref name=filing/>
+*[[Nader Hashim]], incumbent senator<ref name=filing/>
+
+====Endorsements====
+{{Endorsements box|title=Wendy Harrison|list=
+;Organizations
+* [[Sierra Club]] Vermont<ref name = "HarrisonBallotpedia">{{Cite web |title=Wendy Harrison |url=https://ballotpedia.org/Wendy_Harrison |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Hashim)''
+* [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "HarrisonBallotpedia"/> ''(co-endorsement with Hashim)''
+}}
+{{Endorsements box|title=Nader Hashim|list=
+;Organizations
+* [[Sierra Club]] Vermont<ref name = "HashimBallotpedia">{{Cite web |title=Nader Hashim |url=https://ballotpedia.org/Nader_Hashim |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Harrison)''
+* [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "HashimBallotpedia"/> ''(co-endorsement with Harrison)''
+}}
+
+====Results====
+{{Election box begin no change
+|title = Windham Senate district Democratic primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Nader Hashim]] (incumbent)
+| votes = 4,867
+| percentage = 50.78
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Wendy Harrison]] (incumbent)
+| votes = 4,693
+| percentage = 48.97
+}}
+{{Election box write-in with party link no change
+| votes = 22
+| percentage = 0.23
+}}
+{{Election box total no change
+| votes = 9,584
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Republican primary===
+====Declared====
+*Dale Gassett, former chair of the [[Windham County, Vermont|Windham County]] Republican Party and nominee for this district in [[2024 Vermont Senate election#Windham|2024]]<ref name=filing/>
+*Rusty Sage, former [[Marlboro, Vermont|Marlboro]] Fire Chief<ref name=filing/>
+
+====Results====
+{{Election box begin no change
+|title = Windham Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Rusty Sage
+| votes = 589
+| percentage = 49.87
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Dale Gassett
+| votes = 579
+| percentage = 49.03
+}}
+{{Election box write-in with party link no change
+| votes = 13
+| percentage = 1.10
+}}
+{{Election box total no change
+| votes = 1,181
+| percentage = 100.0
+}}
+{{Election box end}}
+
+====Results====
+{{Election box begin no change
+|title = Windham Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Dale Gassett
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Wendy Harrison]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Nader Hashim]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Rusty Sage
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+==Windsor==
+{{Infobox election
+| election_name = 2026 Vermont Senate Windsor<br />district election
+| country = Vermont
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Vermont Senate election#Windsor
+| previous_year = 2024
+| next_election = 2028 Vermont Senate election#Windsor
+| next_year = 2028
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = Elizabeth Burrows at Windsor District Senate Candidate Forum (closer crop).png
+| nominee1 = [[Elizabeth Burrows]]
+| party1 = Vermont Democratic Party
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Joe Major (cropped).jpg
+| nominee2 = [[Joe Major]]
+| party2 = Vermont Democratic Party
+| popular_vote2 = 
+| percentage2 = 
+| image3 = Becca White at Windsor Candidate Forum (cropped).png
+| nominee3 = [[Rebecca White (Vermont politician)|Rebecca White]]
+| party3 = Vermont Democratic Party
+| popular_vote3 = 
+| percentage3 = 
+| image4 = Jonathan Gleason at Windsor Candidate Forum (cropped).png
+| nominee4 = Jonathan Gleason
+| party4 = Vermont Republican Party
+| popular_vote4 = 
+| percentage4 = 
+| image5 = Andrea Murray at Windsor Candidates Forum (cropped).png
+| nominee5 = Andrea Murray
+| party5 = Vermont Republican Party
+| popular_vote5 = 
+| percentage5 = 
+| image6 = Jack Williams at Windsor Candidate Forum (cropped).png
+| nominee6 = Jack Williams
+| party6 = Vermont Republican Party
+| popular_vote6 = 
+| percentage6 = 
+| title = Senators
+| before_election = [[Alison H. Clarkson|Alison Clarkson]] ([[Vermont Democratic Party|Dem]])<br />[[Joe Major]] ([[Vermont Democratic Party|Dem]])<br />[[Rebecca White (Vermont politician)|Rebecca White]] ([[Vermont Democratic Party|Dem]])
+| after_election = 
+}}
+
+*Elects three senators.
+The incumbents are Democrats [[Alison H. Clarkson|Alison Clarkson]], [[Joe Major]], and [[Rebecca White (American politician)|Rebecca White]], who won with 20.0%, 18.8%, and 20.0% of the vote in 2024, respectively (58.8% combined). Major and White are running for re-election, while Clarkson is not.
+
+===Democratic primary===
+====Declared====
+*Ben Brickner, chair of the [[Pomfret, Vermont|Pomfret]] Selectboard<ref>{{cite news |url=https://mountaintimes.info/2026/04/15/ben-brickner-launches-campaign-for-vt-senate/ |date=April 15, 2026 |access-date=July 30, 2026 |author=Mikula, Polly |title=Pomfret Select Board Chair Ben Brickner launches campaign for Vt Senate |work=[[The Mountain Times (Vermont newspaper)|The Mountain Times]]}}</ref>
+*[[Elizabeth Burrows]], state representative<ref name=burrows>{{cite news |access-date=July 30, 2026 |url=https://www.chestertelegraph.org/2026/03/23/rep-burrows-announces-run-for-clarksons-senate-seat/ |date=March 23, 2026 |work=[[The Chester Telegraph]] |title=Rep. Burrows announces run for Clarkson’s Senate seat}}</ref>
+*[[Heather Chase]], former state representative<ref name=chase>{{cite news |access-date=July 30, 2026 |url=https://www.chestertelegraph.org/2026/03/16/chesters-chase-announces-run-for-democratic-nomination-for-state-senates-windsor-district/ |author=Prairie, Cynthia |date=March 16, 2026 |work=[[The Chester Telegraph]] |title=Chester’s Chase announces run for Democratic nomination for state Senate’s Windsor District}}</ref>
+*Chris Dube, president of [[International Association of Fire Fighters|Professional Fire Fighters of Vermont]]<ref>{{cite news |work=[[VTDigger]] |access-date=July 30, 2026 |date=July 14, 2026 |url=https://vtdigger.org/2026/07/14/in-a-crowded-windsor-county-senate-primary-similar-democrats-vie-to-distinguish-themselves/ |author=Gieger, Olivia |title=In a crowded Windsor County Senate primary, similar Democrats vie to distinguish themselves}}</ref>
+*[[Joe Major]], incumbent senator<ref name=burrows/>
+*[[Rebecca White (American politician)|Rebecca White]], incumbent senator<ref name=burrows/>
+
+====Declined====
+*[[Alison H. Clarkson|Alison Clarkson]], incumbent senator<ref name=clarkson>{{cite news |work=[[WPTZ]] |author=Crandall, Alexis |url=https://www.mynbc5.com/article/vermont-senator-alison-clarkson-retiring/70654555 |access-date=July 30, 2026 |date=March 7, 2026 |title=Vermont Senator Alison Clarkson retiring at end of session}}</ref>
+
+==== Endorsements ====
+{{Endorsements box|title=Elizabeth Burrows|list=
+;Organizations
+* [[Vermont Progressive Party]]<ref name = "BurrowsBallotpedia">{{Cite web |title=Elizabeth Burrows |url=https://ballotpedia.org/Elizabeth_Burrows |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref>
+* [[Vermont State Employees' Association]]<ref name = "BurrowsBallotpedia"/> ''(co-endorsement with Dube and White)''
+}}
+{{Endorsements box|title=Chris Dube|list=
+;Organizations
+* [[Vermont State Employees' Association]]<ref name = "DubeBallotpedia">{{Cite web |title=Christopher Dube |url=https://ballotpedia.org/Christopher_Dube |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Burrows and White)''
+}}
+{{Endorsements box|title=Joe Major|list=
+;Organizations
+* [[Sierra Club]] Vermont<ref name = "MajorBallotpedia">{{Cite web |title=Joe Major |url=https://ballotpedia.org/Joe_Major |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with White)''
+* [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "MajorBallotpedia"/> ''(co-endorsement with White)''
+}}
+{{Endorsements box|title=Rebecca White|list=
+;Organizations
+* [[Sierra Club]] Vermont<ref name = "WhiteBallotpedia">{{Cite web |title=Rebecca White |url=https://ballotpedia.org/Rebecca_White |access-date=2026-08-07 |website=Ballotpedia |language=en}}</ref> ''(co-endorsement with Major)''
+* [[League of Conservation Voters|Vermont Conservation Voters]]<ref name = "WhiteBallotpedia"/> ''(co-endorsement with Major)''
+* [[Vermont State Employees' Association]]<ref name = "WhiteBallotpedia"/> ''(co-endorsement with Burrows and Dube)''
+}}
+
+==== Results ====
+{{Election box begin no change
+|title = Windsor Senate district Democratic primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Rebecca White (Vermont politician)|Rebecca White]] (incumbent)
+| votes = 6,267
+| percentage = 26.67
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Joe Major]] (incumbent)
+| votes = 4,610
+| percentage = 19.62
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Elizabeth Burrows]]
+| votes = 3,846
+| percentage = 16.76
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Heather Chase]]
+| votes = 3,700
+| percentage = 15.75
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Ben Brickner
+| votes = 3,551
+| percentage = 15.11
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = Chris Dube
+| votes = 1,414
+| percentage = 6.02
+}}
+{{Election box write-in with party link no change
+| votes = 95
+| percentage = 0.40
+}}
+{{Election box total no change
+| votes = 23,495
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Republican primary===
+====Declared====
+*Jonathan Gleason, ski instructor and nominee for this district in [[2024 Vermont Senate election#Windsor|2024]]<ref name=chase/>
+*Andrea Murray, member of the [[Weathersfield, Vermont|Weathersfield]] Development Review Board and nominee for this district in [[2024 Vermont Senate election#Windsor|2024]]<ref name=filing/>
+*Jack Williams, retired quality assurance professional and nominee for this district in [[2016 Vermont Senate election#Windsor|2016]], [[2018 Vermont Senate election#Windsor|2018]], [[2020 Vermont Senate election#Windsor|2020]], and [[2024 Vermont Senate election#Windsor|2024]]<ref name=filing/>
+
+====Results====
+{{Election box begin no change
+|title = Windsor Senate district Republican primary election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Andrea Murray
+| votes = 1,531
+| percentage = 35.56
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Jack Williams
+| votes = 1,390
+| percentage = 32.28
+}}
+{{Election box winning candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Jonathan Gleason
+| votes = 1,294
+| percentage = 30.05
+}}
+{{Election box write-in with party link no change
+| votes = 71
+| percentage = 1.65
+}}
+{{Election box total no change
+| votes = 4,306
+| percentage = 100.0
+}}
+{{Election box end}}
+
+===Independents===
+====Declared====
+*Joe Izzo<ref name=filing/>
+
+===General election===
+====Results====
+{{Election box begin no change
+|title = Windsor Senate district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Elizabeth Burrows]]
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Jonathan Gleason
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Independent (US)
+| candidate = Joe Izzo
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Joe Major]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Andrea Murray
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Democratic Party
+| candidate = [[Rebecca White (Vermont politician)|Rebecca White]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Vermont Republican Party
+| candidate = Jack Williams
+| votes = 
+| percentage = 
+}}
+{{Election box write-in with party link no change
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.0
+}}
+{{Election box end}}
+
+== References ==
+{{Reflist}}{{2026 United States elections}}
+
+[[Category:2026 Vermont elections]]
+[[Category:2026 state legislature elections in the United States|Vermont Senate]]
+[[Category:Vermont Senate elections]]

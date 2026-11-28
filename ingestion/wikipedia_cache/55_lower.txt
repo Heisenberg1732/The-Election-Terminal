@@ -1,0 +1,2698 @@
+<!-- title: 2026 Wisconsin State Assembly election -->
+{{Short description|American state election}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=January 2025}}
+{{Infobox election
+| election_name = 2026 Wisconsin State Assembly election
+| country = Wisconsin
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Wisconsin State Assembly election
+| previous_year = 2024
+| next_election = 2028 Wisconsin State Assembly election
+| next_year = 2028
+| seats_for_election = All 99 seats in the [[Wisconsin State Assembly]]
+| election_date = November 3, 2026
+| majority_seats = 50
+| image1 = Robin Vos speaks at Racine Tea Party event (8378614585).jpg
+| image1_size = x150px
+| leader1 = [[Robin Vos]]<br/>(retiring)
+| party1 = Republican Party of Wisconsin
+| leaders_seat1 = [[Wisconsin's 33rd Assembly district|33rd]]–[[Rochester, Wisconsin|Rochester]]
+| last_election1 = 54 seats, 50.58%
+| seats_before1 = '''54'''
+| seats_needed1 = {{steady}}
+| seats_after1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = Greta Neubauer Bans off our Bodies (cropped).jpg
+| image2_size = x150px
+| leader2 = [[Greta Neubauer]]
+| party2 = Democratic Party of Wisconsin
+| leaders_seat2 = [[Wisconsin's 66th Assembly district|66th]]–[[Racine, Wisconsin|Racine]]
+| last_election2 = 45 seats, 48.74%
+| seats_before2 = 45
+| seats_needed2 = {{increase}} 5
+| seats_after2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = [[file:Wisconsin State Assembly 2026.svg|260px]]
+| map_caption = '''Map of the incumbents:'''<br />{{Legend0|#F48882|Republican incumbent}} {{Legend0|#CA0120|Republican incumbent retiring}}<br />{{Legend0|#92C5DE|Democratic incumbent}} {{Legend0|#0671B0|Democratic incumbent retiring}}
+| title = [[Speaker of the Wisconsin State Assembly|Speaker]]
+| before_election = [[Robin Vos]]
+| before_party = Republican Party of Wisconsin
+| leader_since1 = January 7, 2013
+| leader_since2 = January 10, 2022
+| image_size = 150x150px
+}}
+
+{{ElectionsWI}}
+The '''2026 Wisconsin State Assembly election''' will take place on November&nbsp;3, 2026, to elect all 99 members of the Wisconsin State Assembly for the [[108th Wisconsin Legislature]]. The primary took place on August&nbsp;11, 2026. 54 Assembly seats are currently held by Republicans and 45 seats are held by Democrats.
+
+==Background==
+=== Partisan background ===
+In the 2024 US Presidential Election, Donald Trump won 50 districts, while Kamala Harris won 49. Republicans represent five districts where Harris had won in 2024, while one Democrat represents a district which voted for Donald Trump:
+
+* District 21 (Harris +4.05%), represented by [[Jessie Rodriguez]]
+* District 51 (Harris +3.49%), represented by [[Todd Novak]]
+* District 53 (Harris +4.35%), represented by [[Dean Kaufert]]
+* District 61 (Harris +2.20%), represented by [[Bob Donovan]]
+* District 88 (Harris +0.35%), represented by [[Ben Franklin (Wisconsin politician)|Ben Franklin]]
+* District 94 (Trump +2.15%), represented by [[Steve Doyle (politician)|Steve Doyle]]
+
+[[File:WI-24-pres-ad.svg |236x236px|thumb|center| {{col-begin}} {{col-2}} '''Harris''' {{legend|#B9D7FF|40–50%}} {{legend|#86B6F2|50–60%}} {{legend|#4389E3|60–70%}} {{legend|#1666CB|70–80%}}
+{{legend|#0645B4|80–90%}}{{col-2}} '''Trump'''  {{legend|#F2B3BE|40–50%}} {{legend|#E27F90|50–60%}} {{legend|#CC2F4A|60–70%}} {{legend|#D40000|70–80%}} {{col-end}}]]
+
+=== Background ===
+Following redistricting as a result of the [[Wisconsin Supreme Court]]'s decision in ''[[Clarke v. Wisconsin Elections Commission]]'', the [[2024 Wisconsin State Assembly election]] saw the Democrats gain 10 seats, putting them at 45 seats to the Republicans' 54. The Democratic Party had also gained 4 seats in the simultaneous [[2024 Wisconsin Senate election|state senate election]].<ref name="WIWatchGerrymanderDead">{{cite news |last=Kelly |first=Jack |date=7 November 2024 |title=Democrats flip 14 legislative seats, affirming GOP gerrymander is dead |url=https://wisconsinwatch.org/2024/11/wisconsin-election-assembly-senate-democrat-republican-gerrymander/ |newspaper=[[Wisconsin Watch]] |location=London}}</ref>
+
+==Predictions==
+
+=== Statewide ===
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align="left" |[[Marquette University Law School|Marquette University Law]]<ref name=":7">{{Cite web |last=Johnson|first=John|date=July 20, 2026|title=Rating the Battleground Districts in the Wisconsin Legislature|url=https://law.marquette.edu/facultyblog/2026/07/rating-the-battleground-districts-in-the-wisconsin-legislature/|access-date=2026-09-22|website=Marquette University Law School|language=en-US}}</ref>
+|{{USRaceRating|Tossup}}
+|July 20, 2026
+|-
+| align="left" | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Tossup}}
+| January 22, 2026
+|-
+| align="left" |[[State Navigate]]<ref name = "SN">{{Cite web |title=Wisconsin |url=https://projects.statenavigate.com/25-26/states/wi/forecast-lower.html |access-date=2026-09-22 |website=[[State Navigate]] |language=en|url-access=subscription}}</ref>
+|{{US political race rating|Lean|D|flip}}
+|September 22, 2026
+|}
+
+=== Competitive districts ===
+{| class="wikitable sortable"
+!District
+!Incumbent
+!Previous<br/>result
+![[Marquette University Law School|Marquette]]
+<small>July 20, 2026</small><ref name=":7" />
+![[State Navigate]]{{Efn|1=Ratings simplified from percentages:
+*<60% = "Tilt"
+*60–75% = "Lean"
+*75–95% = "Likely"
+*>95% = "Safe"}}<br><small>Sept. 22, 2026</small><ref name="SN"/>
+|-
+!15th
+| {{Party shading/Republican}} |[[Adam Neylon]]
+| {{Party shading/Republican}} data-sort-value="59.07" |59.07% R
+| {{USRaceRating|Safe|R}}
+| {{USRaceRating|Likely|R}}
+|-
+!21st
+| {{Party shading/Republican}} |[[Jessie Rodriguez]]<br />{{Small|(retiring)}}
+| {{Party shading/Republican}} data-sort-value="51.27" |51.27% R
+| {{USRaceRating|Lean|D|flip}}
+| {{USRaceRating|Likely|D|flip}}
+|-
+!22nd
+| {{Party shading/Republican}} |[[Paul Melotik]]
+| {{Party shading/Republican}} data-sort-value="58.00" |58.00% R
+| {{USRaceRating|Safe|R}}
+| {{USRaceRating|Likely|R}}
+|-
+!24th
+| {{Party shading/Republican}} |[[Dan Knodl]]
+| {{Party shading/Republican}} data-sort-value="59.94" |59.94% R
+| {{USRaceRating|Safe|R}}
+| {{USRaceRating|Likely|R}}
+|-
+!26th
+| {{Party shading/Democratic}} |[[Joe Sheehan (politician)|Joe Sheehan]]
+| {{Party shading/Democratic}} data-sort-value="-51.35" |51.35% D
+| {{USRaceRating|Safe|D}}
+| {{USRaceRating|Likely|D}}
+|-
+!30th
+| {{Party shading/Republican}} |[[Shannon Zimmerman]]
+| {{Party shading/Republican}} data-sort-value="54.21" |54.21% R
+| {{USRaceRating|Lean|R}}
+| {{USRaceRating|Tilt|R}}
+|-
+!51st
+| {{Party shading/Republican}} |[[Todd Novak]]
+| {{Party shading/Republican}} data-sort-value="51.66" |51.66% R
+| {{USRaceRating|Tossup}}
+| {{USRaceRating|Tilt|D|flip}}
+|-
+!53rd
+| {{Party shading/Republican}} |[[Dean Kaufert]]<br />{{Small|(retiring)}}
+| {{Party shading/Republican}} data-sort-value="50.51" |50.51% R
+| {{USRaceRating|Lean|D|flip}}
+| {{USRaceRating|Likely|D|flip}}
+|-
+!61st
+| {{Party shading/Republican}} |[[Bob Donovan]]
+| {{Party shading/Republican}} data-sort-value="51.54" |51.54% R
+| {{USRaceRating|Tossup}}
+| {{USRaceRating|Lean|D|flip}}
+|-
+!82nd
+| {{Party shading/Republican}} |[[Scott Allen (politician)|Scott Allen]]<br />{{Small|(retiring)}}
+| {{Party shading/Republican}} data-sort-value="57.18" |57.18% R
+| {{USRaceRating|Safe|R}}
+| {{USRaceRating|Likely|R}}
+|-
+!85th
+| {{Party shading/Republican}} |[[Patrick Snyder]]
+| {{Party shading/Republican}} data-sort-value="53.17" |53.17% R
+| {{USRaceRating|Lean|R}}
+| {{USRaceRating|Tilt|D|flip}}
+|-
+!88th
+| {{Party shading/Republican}} |[[Ben Franklin (Wisconsin politician)|Ben Franklin]]
+| {{Party shading/Republican}} data-sort-value="50.29" |50.29% R
+| {{USRaceRating|Tossup}}
+| {{USRaceRating|Lean|D|flip}}
+|-
+!89th
+| {{Party shading/Democratic}} |[[Ryan Spaude]]
+| {{Party shading/Democratic}} data-sort-value="-51.32" |51.32% D
+| {{USRaceRating|Safe|D}}
+| {{USRaceRating|Likely|D}}
+|-
+!92nd
+| {{Party shading/Republican}} |[[Clint Moses]]
+| {{Party shading/Republican}} data-sort-value="53.25" |53.25% R
+| {{USRaceRating|Lean|R}}
+| {{USRaceRating|Tilt|R}}
+|-
+!94th
+| {{Party shading/Democratic}} |[[Steve Doyle (politician)|Steve Doyle]]
+| {{Party shading/Democratic}} data-sort-value="-50.29" |50.29% D
+| {{USRaceRating|Lean|D}}
+| {{USRaceRating|Likely|D}}
+|}
+
+== Summary ==
+{| class="wikitable" style="text-align:center"
+! colspan="2" rowspan="3" |
+! colspan="2" |Party<div style="font-size:80%">(majority caucus shading)</div>
+! rowspan="3" |Total
+|- style="height:5px"
+| style="background-color:{{party color|Democratic Party (United States)}}" |
+| style="background-color:{{party color|Republican Party (United States)}}" |
+|-
+![[Wisconsin Democratic Party|Democratic]]
+![[Wisconsin Republican Party|Republican]]
+|-
+! colspan="2" | Last election (2024)
+|35
+|64
+|99
+|-
+! colspan="2" style="font-size:80%" |Total after last election (2024)
+|45
+| {{party shading/Republican}} |54
+|99
+|-
+| colspan="5" |
+|-
+! colspan="2" style="font-size:80%" |Total before this election
+|45
+| {{party shading/Republican}} |54
+|99
+|-
+! colspan="2" |Up for election
+!45
+! {{party shading/Republican}} |54
+!99
+|-
+! rowspan="4" style="font-size:80%" |of which:
+| style="font-size:80%" |Incumbent retiring
+|3
+|9
+|12
+|-
+| style="font-size:80%" |Open
+|3
+|9
+|12
+|-
+| style="font-size:80%" |Vacated
+|0
+|0
+|0
+|-
+| style="font-size:80%" |Unopposed
+|2
+|5
+|7<!--|-
+! nowrap style="background:#ccc" colspan=2 | This election
+!  
+!  
+!
+
+|-
+! nowrap style="font-size:80%"  colspan=2 | Change from last election
+|  
+|  
+|
+|-
+| colspan=5 |
+
+|-
+! nowrap style="font-size:80%" colspan=2 | Total after this election
+!  
+! 
+!
+
+|-
+! nowrap style="font-size:80%"  colspan=2 | Change in total
+|  
+|  
+|-->
+|}
+
+== Outgoing incumbents ==
+=== Retirements ===
+* [[Scott Allen (politician)|Scott Allen]] (R–[[Waukesha, Wisconsin|Waukesha]]), representing district 82 since [[2024 Wisconsin State Assembly election|2025]],{{Efn|Previously represented the 97th district from [[2014 Wisconsin State Assembly election|2015]]–2025}} is retiring.<ref name="Allen">{{Cite news |date=April 14, 2026 |title=Allen won’t seek reelection to the Assembly after losing Waukesha mayoral bid |url=https://www.wispolitics.com/2026/allen-wont-seek-reelection-to-the-assembly-after-losing-waukesha-mayoral-bid/ |access-date=April 14, 2026 |work=[[WisPolitics]]}}</ref>
+* [[Robert Brooks (Wisconsin politician)|Robert Brooks]] (R–[[Saukville, Wisconsin|Saukville]]), representing district 59 since 2025,{{Efn|Previously represented the 60th district from [[2014 Wisconsin State Assembly election|2015]]–2025}} is retiring.<ref name="Brooks">{{Cite news |date=April 9, 2026 |title=Brooks won’t seek reelection to the Assembly |url=https://www.wispolitics.com/2026/brooks-wont-seek-reelection-to-the-assembly/ |access-date=April 9, 2026 |work=[[WisPolitics]]}}</ref>
+* [[Rick Gundrum]] (R–[[Slinger, Wisconsin|Slinger]]), representing district 58 since 2018, is retiring.<ref name="Gundrum">{{Cite news |date=March 19, 2026 |title=Rep. Gundrum: Will not seek re-election to the 58th Assembly District |url=https://www.wispolitics.com/2026/rep-gundrum-will-not-seek-re-election-to-the-58th-assembly-district/ |access-date=March 19, 2026 |work=[[WisPolitics]]}}</ref>
+* [[Dean Kaufert]] (R-[[Neenah, Wisconsin|Neenah]]), representing district 53 since 2025,{{Efn|Previously represented the 55th district from 1991–2013.}} is retiring.<ref name="Kaufert">{{Cite news |date=April 27, 2026 |title=Neenah’s Dean Kaufert announces retirement from state Assembly |url=https://www.wbay.com/2026/04/27/neenahs-dean-kaufert-announces-retirement-state-assembly/ |access-date=April 27, 2026 |work=[[WBAY]]}}</ref>
+* [[Dave Murphy (politician)|Dave Murphy]] (R–[[Hortonville, Wisconsin|Hortonville]]), representing district 56 since [[2012 Wisconsin State Assembly election|2013]], is retiring.<ref name="Murphy56">{{cite news |last1=Behnke |first1=Duke |title=State Rep. Dave Murphy buys home outside his district, raising questions about residency |url=https://www.postcrescent.com/story/news/local/2025/09/12/state-rep-dave-murphy-buys-home-outside-the-56th-assembly-district-in-appleton/86062907007/ |access-date=September 12, 2025 |work=[[The Post-Crescent]] |date=September 12, 2025 |quote=Murphy said he doesn't intend to run for reelection.}}</ref>
+* [[Jerry L. O'Connor]] (R–[[Fond du Lac, Wisconsin|Fond du Lac]]), representing district 60 since 2025,{{Efn|Previously represented the 52nd district in [[2022 Wisconsin State Assembly election|2023]]–2025}} is retiring.<ref name="O'Connor">{{Cite news |date=April 9, 2026 |title=O’Connor won’t seek reelection |url=https://www.wispolitics.com/2026/oconnor-wont-seek-reelection/ |access-date=April 9, 2026 |work=[[WisPolitics]]}}</ref>
+* [[Kevin David Petersen]] (R–[[Waupaca, Wisconsin|Waupaca]]), representing district 57 since 2025,{{Efn|Previously represented the 40th district from 2007–2025.}} is retiring.<ref name="Petersen">{{Cite news |date=March 19, 2026 |title=Petersen not seeking reelection |url=https://www.wispolitics.com/2026/petersen-not-seeking-reelection/ |access-date=March 19, 2026 |work=[[WisPolitics]]}}</ref>
+* [[Jessie Rodriguez]] (R–[[Oak Creek, Wisconsin|Oak Creek]]), representing district 21 since 2013 is retiring.<ref name="Rodriguez">{{cite news |title=Rodriguez won’t seek reelection to Milwaukee Assembly swing seat |url=https://www.wispolitics.com/2026/rodriguez-wont-seek-reelection-to-milwaukee-assembly-swing-seat/|access-date=May 7, 2026 |work=[[WisPolitics]] |date=May 7, 2026 |quote=}}</ref>
+* [[Robin Vos]] (R–[[Rochester, Wisconsin|Rochester]]), representing district 33 since 2025,{{Efn|Previously represented the 63rd district from 2005–2025.}} is retiring.<ref name="Vos">{{cite news |last1=Fleury |first1=Amy |title=Republican Assembly Speaker Robin Vos announces he won't run for reelection |url=https://www.wisn.com/article/wisconsin-assembly-speaker-robin-vos-announces-he-wont-run-for-reelection/70422180 |access-date=September 12, 2025 |work=[[WISN-TV]] |date=February 19, 2026 |quote=}}</ref>
+
+=== Seeking other office ===
+* [[Francesca Hong]] (D–[[Madison, Wisconsin|Madison]]), representing district 76 since [[2020 Wisconsin State Assembly election|2021]], is retiring to [[2026 Wisconsin gubernatorial election|run for governor]]<ref>{{Cite news |last=Van Wagtendonk |first=Anya |date=September 17, 2025 |title=Madison Rep. Francesca Hong joins Democratic primary for governor |url=https://www.wpr.org/news/madison-francesca-hong-democrat-governor-campaign-2026 |access-date=September 17, 2025 |work=[[Wisconsin Public Radio]]}}</ref>
+* [[Jenna Jacobson]] (D–[[Oregon, Wisconsin|Oregon]]), representing district 50 since [[2024 Wisconsin State Assembly election|2025]],{{Efn|Previously represented the 43rd district from [[2022 Wisconsin State Assembly election|2023]]–2025}} is retiring to [[2026 Wisconsin Senate election|run for Senate]] in the [[Wisconsin's 17th Senate district|17th district]].<ref>{{cite news |last1=Kaska |first1=Jimmie |date=July 7, 2025 |title=Jacobson announces state Senate run in southwestern Wisconsin |url=https://wmdxradio.com/news/2025/07/07/jacobson-announces-state-senate-run-in-southwestern-wisconsin |access-date=July 7, 2025 |work=Civic Media}}</ref>
+* [[Robyn Vining]] (D–[[Wauwatosa, Wisconsin|Wauwatosa]]), representing district 13 since 2025,{{Efn|Previously represented the 14th district from [[2018 Wisconsin State Assembly election|2019]]–2025}} is retiring to [[2026 Wisconsin Senate election|run for Senate]] in [[Wisconsin's 5th Senate district|5th district]]<ref>{{Cite web |last=Smith |first=Matt |date=July 17, 2025 |title=Democrats awaiting Gov. Evers' reelection decision push to regain control of state Senate |url=https://www.wisn.com/article/democrats-awaiting-gov-evers-reelection-decision-push-to-regain-control-of-state-senate/65441565 |access-date=July 17, 2025 |website=[[WISN-TV]]}}</ref>
+
+=== Lost renomination ===
+
+* [[Sylvia Ortiz-Velez]] (D–[[Milwaukee]]), representing district 8 since 2021, lost renomination to Ismael Luna (D–[[Milwaukee]])
+
+== Incumbents and candidates ==
+{| class="wikitable sortable"
+! rowspan="2" |District
+! rowspan="2" |{{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=WI 2024 State House |url=https://davesredistricting.org/maps#stats::c4f3821b-51c4-4f41-99d8-c4c9d67e116f |publisher=Dave's Redistricting |access-date=September 13, 2025}}</ref>
+! colspan="4" |Incumbent
+! class="unsortable" |This race<ref name="Tracker">{{Cite web |title=Candidates on Ballot By Election_November 3 2026 General Election |url=https://elections.wi.gov/media/40951/download |access-date=August 25, 2026 |website=[[Wisconsin Elections Commission]]}}</ref>
+|-
+!Member
+!Party
+!First elected
+!Status
+!Candidates
+|-
+![[Wisconsin's 1st Assembly district|01]]
+| {{Shading PVI|R|14.8}}
+|[[Joel Kitchens]]
+| {{Party shading/Republican}} |Republican
+|2014
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Joel Kitchens]] (Rep.)<ref name="Dist1">{{Cite news |date=April 14, 2026 |title=Kitchens faces challenge for Assembly, independent to run for Senate |url=https://www.greenbaypressgazette.com/story/news/local/door-co/news/2026/04/17/kitchens-faces-challenge-for-assembly-independent-to-run-for-senate/89650250007/ |access-date=April 21, 2026 |work=[[Green Bay Press-Gazette]]}}</ref>
+* {{Party stripe|Democratic Party (US)}}Renee Paplham (Dem.)<ref name="Dist1" />
+{{endplainlist}}
+|-
+![[Wisconsin's 2nd Assembly district|02]]
+| {{Shading PVI|R|23.5}}
+|[[Shae Sortwell]]
+| {{Party shading/Republican}} |Republican
+|2018
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Alicia Saunders (Dem.)<ref>{{Cite news |date=April 9, 2026 |title=Saunders campaign: Navy veteran and sanitation worker challenges seven-year incumbent: “This district deserves better”
+ |url=https://www.wispolitics.com/2026/saunders-campaign-navy-veteran-and-sanitation-worker-challenges-seven-year-incumbent-this-district-deserves-better/ |access-date=April 9, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Republican Party (US)}}[[Shae Sortwell]] (Rep.)<ref>{{Cite news |date=April 14, 2026 |title=Rep. Sortwell: Announces re-election bid |url=https://www.wispolitics.com/2026/rep-sortwell-announces-re-election-bid/ |access-date=April 14, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 3rd Assembly district|03]]
+| {{Shading PVI|R|22.9}}
+|[[Ron Tusler]]
+| {{Party shading/Republican}} |Republican
+|2016
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Michael J. Goodwin (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}[[Ron Tusler]] (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 4th Assembly district|04]]
+| {{Shading PVI|R|29}}
+|[[David Steffen]]
+| {{Party shading/Republican}} |Republican
+|2014
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[David Steffen]] (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}Alexia Unertl (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 5th Assembly district|05]]
+| {{Shading PVI|R|21.2}}
+|[[Joy Goeben]]
+| {{Party shading/Republican}} |Republican
+|2022
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Joy Goeben]] (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}Justin Schumacher (Dem.)<ref name="Tracker" />
+* {{Party stripe|Green Party (US)}}David Schupbach (Grn.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 6th Assembly district|06]]
+| {{Shading PVI|R|32.2}}
+|[[Elijah Behnke]]
+| {{Party shading/Republican}} |Republican
+|2021 {{Small|(special)}}
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Elijah Behnke]] (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}Shirley Hinze (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 7th Assembly district|07]]
+| {{Shading PVI|D|14.5}}
+|[[Karen Kirsch]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Karen Kirsch]] (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Lee Whiting (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 8th Assembly district|08]]
+| {{Shading PVI|D|46.3}}
+|[[Sylvia Ortiz-Velez]]
+| {{Party shading/Democratic}} |Democratic
+|2020
+|style="background:#DDDDDD" |Incumbent lost renomination
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Ismael Luna (Dem.)<ref>{{Cite news |date=February 16, 2026 |title=Luna campaign: South Side community advocate and nonprofit professional Ismael Luna launches campaign for Wisconsin State Assembly District 8
+ |url=https://www.wispolitics.com/2026/luna-campaign-south-side-community-advocate-and-nonprofit-professional-ismael-luna-launches-campaign-for-wisconsin-state-assembly-district-8/ |access-date=February 18, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Republican Party (US)}}Angel Sanchez (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 9th Assembly district|09]]
+| {{Shading PVI|D|33.7}}
+|[[Priscilla Prado]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Samuel Guerreo (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Priscilla Prado]] (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 10th Assembly district|10]]
+| {{Shading PVI|D|69.3}}
+|[[Darrin Madison]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Green Party (US)}}Robert Longwell-Grice (Grn.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Darrin Madison]] (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 11th Assembly district|11]]
+| {{Shading PVI|D|75.2}}
+|[[Sequanna Taylor]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Shandowlyon Reaves (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Sequanna Taylor]] (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 12th Assembly district|12]]
+| {{Shading PVI|D|59.6}}
+|[[Russell Goodwin]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Russell Goodwin]] (Dem.)<ref>{{Cite news |date=April 16, 2026 |title=Russell campaign: Incumbent Democratic State Rep. Rev. Russell Antonio Goodwin, Sr. announces re-election bid for 12th Assembly District |url=https://www.wispolitics.com/2026/russell-campaign-incumbent-democratic-state-rep-rev-russell-antonio-goodwin-sr-announces-re-election-bid-for-12th-assembly-district/ |access-date=April 16, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 13th Assembly district|13]]
+| {{Shading PVI|D|20.5}}
+|[[Robyn Vining]]
+| {{Party shading/Democratic}} |Democratic
+|2018
+| {{Party shading/Hold}} | Incumbent retiring to<br>[[2026 Wisconsin Senate election|run for state senate]]<ref>{{Cite web |last=Smith |first=Matt |date=July 17, 2025 |title=Democrats awaiting Gov. Evers' reelection decision push to regain control of state Senate |url=https://www.wisn.com/article/democrats-awaiting-gov-evers-reelection-decision-push-to-regain-control-of-state-senate/65441565 |access-date=July 17, 2025 |website=[[WISN-TV]]}}</ref>
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Mike Morgan (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}Amy Zimmerman (Dem.)<ref>{{Cite news |date=July 30, 2025 |title=Zimmerman campaign: Amy Zimmerman of Brookfield will run for open District 13 State Assembly seat |url=https://www.wispolitics.com/2025/zimmerman-campaign-amy-zimmerman-of-brookfield-will-run-for-open-district-13-state-assembly-seat/ |access-date=July 30, 2025 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 14th Assembly district|14]]
+| {{Shading PVI|D|10.1}}
+|[[Angelito Tenorio]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}AmyRose Murphy (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Angelito Tenorio]] (Dem.)<ref>{{Cite news |date=April 15, 2026 |title=Tenorio campaign: State Representative Angelito Tenorio announces re-election campaign for Wisconsin’s 14th Assembly District |url=https://www.wispolitics.com/2026/tenorio-campaign-state-representative-angelito-tenorio-announces-re-election-campaign-for-wisconsins-14th-assembly-district/ |access-date=April 15, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 15th Assembly district|15]]
+| {{Shading PVI|R|12.4}}
+|[[Adam Neylon]]
+| {{Party shading/Republican}} |Republican
+|2013 {{Small|(special)}}
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Adam Neylon]] (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}Stephen Tryon (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 16th Assembly district|16]]
+| {{Shading PVI|D|71.5}}
+|[[Kalan Haywood]]
+| {{Party shading/Democratic}} |Democratic
+|2018
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Alciro Deacon (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Kalan Haywood]] (Dem.)<ref>{{Cite news |date=April 15, 2026 |title=Haywood campaign: Rep. Kalan Haywood announces reelection campaign for Wisconsin’s 16th Assembly District |url=https://www.wispolitics.com/2026/haywood-campaign-rep-kalan-haywood-announces-reelection-campaign-for-wisconsins-16th-assembly-district/ |access-date=April 15, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 17th Assembly district|17]]
+| {{Shading PVI|D|67.6}}
+|[[Supreme Moore Omokunde]]
+| {{Party shading/Democratic}} |Democratic
+|2020
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Charlene Abughrin (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Supreme Moore Omokunde]] (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 18th Assembly district|18]]
+| {{Shading PVI|D|66.3}}
+|[[Margaret Arney]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Margaret Arney]] (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Joel Richmond (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 19th Assembly district|19]]
+| {{Shading PVI|D|59.8}}
+|[[Ryan Clancy]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Ryan Clancy]] (Dem.)<ref>{{Cite news |date=January 20, 2026 |title=Wisconsin Electoral Socialists: Endorses Rep. Francesca Hong for WI governor and Rep. Ryan Clancy for re-election to WI Assembly District 19 |url=https://www.wispolitics.com/2026/wisconsin-electoral-socialists-endorses-rep-francesca-hong-for-wi-governor-and-rep-ryan-clancy-for-re-election-to-wi-assembly-district-19/ |access-date=February 9, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Republican Party (US)}}Yasmine B. Outlaw (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 20th Assembly district|20]]
+| {{Shading PVI|D|18.8}}
+|[[Christine Sinicki]]
+| {{Party shading/Democratic}} |Democratic
+|1998
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Kyle Cleary (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Christine Sinicki]] (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 21st Assembly district|21]]
+| {{Shading PVI|D|4.1}}
+|[[Jessie Rodriguez]]
+| {{Party shading/Republican}} |Republican
+|2013 {{Small|(special)}}
+|{{Party shading/Hold}} | Incumbent retiring<ref name="Rodriguez" />
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Dan J. Bukiewicz (Dem.)<ref>{{Cite news |date=January 15, 2026 |title=Bukiewicz campaign: Dan J. Bukiewicz announces Assembly bid |url=https://www.wispolitics.com/2026/bukiewicz-campaign-dan-j-bukiewicz-announces-assembly-bid/ |access-date=January 15, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Republican Party (US)}}Dylan Pfaffenbach (Rep.)<ref>{{Cite news |date=May 8, 2026 |title=Pfaffenbach announces campaign for Wisconsin state Assembly in the 21st District |url=https://www.wispolitics.com/2026/pfaffenbach-campaign-dylan-pfaffenbach-announces-campaign-for-wisconsin-state-assembly-in-the-21st-district/ |access-date=May 8, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 22nd Assembly district|22]]
+| {{Shading PVI|R|9.8}}
+|[[Paul Melotik]]
+| {{Party shading/Republican}} |Republican
+|2023 {{Small|(special)}}
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Dana Glasstein (Dem.)<ref name="Ozaukee-county" >{{Cite news |date=May 12, 2026 |title=Ballot is filling up for Ozaukee County's November election
+ |url=https://www.wispolitics.com/2026/luna-campaign-south-side-community-advocate-and-nonprofit-professional-ismael-luna-launches-campaign-for-wisconsin-state-assembly-district-8/ |access-date=May 27, 2026 |work=Ozaukee County News Graphic}}</ref>
+* {{Party stripe|Republican Party (US)}}[[Paul Melotik]] (Rep.)<ref>{{Cite news |date=April 16, 2026 |title=Melotik campaign: Announces re-election for Wisconsin’s 22nd Assembly District |url=https://www.wispolitics.com/2026/melotik-campaign-announces-re-election-for-wisconsins-22nd-assembly-district/ |access-date=April 16, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 23rd Assembly district|23]]
+| {{Shading PVI|D|28.5}}
+|[[Deb Andraca]]
+| {{Party shading/Democratic}} |Democratic
+|2020
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Deb Andraca]] (Dem.)<ref name="Ozaukee-county" />
+* {{Party stripe|Republican Party (US)}}Aleaner Pabonnie (Rep.)<ref name="Ozaukee-county" />
+{{endplainlist}}
+|-
+![[Wisconsin's 24th Assembly district|24]]
+| {{Shading PVI|R|9.9}}
+|[[Dan Knodl]]
+| {{Party shading/Republican}} |Republican
+|2008{{efn|Resigned in 2023.}}<br />2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Matt Brown (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}[[Dan Knodl]] (Rep.)<ref>{{Cite news |date=April 16, 2026 |title=Knodl campaign: Announces reelection campaign |url=https://www.wispolitics.com/2026/knodl-campaign-announces-reelection-campaign/ |access-date=April 17, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 25th Assembly district|25]]
+| {{Shading PVI|R|15.4}}
+|[[Paul Tittl]]
+| {{Party shading/Republican}} |Republican
+|2012
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Chris Able (Dem.)<ref>{{Cite news |date=March 23, 2026 |author=Devine, Steven |title=Local Democrat Announces Run for 25th Assembly District |url=https://www.seehafernews.com/2026/03/23/local-democrat-announces-run-for-25th-assembly-district/ |access-date=May 4, 2026 |work=Seehafer News}}</ref>
+* {{Party stripe|Republican Party (US)}}[[Paul Tittl]] (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 26th Assembly district|26]]
+| {{Shading PVI|D|2.7}}
+|[[Joe Sheehan (politician)|Joe Sheehan]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}John Belanger (Rep.)<ref>{{Cite news |date=April 15, 2026 |title=Sheboygan alder John Belanger running for state Assembly seat |author=Garner, Alex|url=https://www.sheboyganpress.com/story/news/politics/elections/2026/04/15/sheboygan-alder-john-belanger-running-wisconsin-assembly/89606092007/ |access-date=April 21, 2026 |work=[[The Sheboygan Press]]}}</ref>
+* {{Party stripe|Democratic Party (US)}}[[Joe Sheehan (politician)|Joe Sheehan]] (Dem.)<ref>{{Cite news |date=April 20, 2026 |title=Sheehan campaign: Announces candidacy for re-election to the 26th Assembly District |url=https://www.wispolitics.com/2026/sheehan-campaign-announces-candidacy-for-re-election-to-the-26th-assembly-district/ |access-date=April 21, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 27th Assembly district|27]]
+| {{Shading PVI|R|30}}
+|[[Lindee Brill]]
+| {{Party shading/Republican}} |Republican
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Lindee Brill]] (Rep.)<ref>{{Cite news |date=April 6, 2026 |title=Brill campaign: Lindee Brill launches re-election campaign for the 27th district |url=https://www.wispolitics.com/2026/brill-campaign-lindee-brill-launches-re-election-campaign-for-the-27th-district/ |access-date=April 6, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 28th Assembly district|28]]
+| {{Shading PVI|R|30.4}}
+|[[Robin Kreibich]]
+| {{Party shading/Republican}} |Republican
+|1992{{efn|Defeated in 2006 general election.}}<br />2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Robin Kreibich]] (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}Robin Lillesve (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 29th Assembly district|29]]
+| {{Shading PVI|R|27.8}}
+|[[Treig Pronschinske]]
+| {{Party shading/Republican}} |Republican
+|2016
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Chris Danou]] (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}[[Treig Pronschinske]] (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 30th Assembly district|30]]
+| {{Shading PVI|R|4.4}}
+|[[Shannon Zimmerman]]
+| {{Party shading/Republican}} |Republican
+|2016
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Kevin Knoke (Dem.)<ref>{{Cite news |date=February 5, 2026 |title=Knoke campaign: Announces bid for 30th Assembly District |url=https://www.wispolitics.com/2026/knoke-campaign-announces-bid-for-30th-assembly-district/ |access-date=February 9, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Republican Party (US)}}[[Shannon Zimmerman]] (Rep.)<ref>{{Cite news |date=April 21, 2026 |title=Rep. Zimmerman: Announces reelection campaign for Wisconsin State Assembly |url=https://www.wispolitics.com/2026/rep-zimmerman-announces-reelection-campaign-for-wisconsin-state-assembly/ |access-date=April 21, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 31st Assembly district|31]]
+| {{Shading PVI|R|22.6}}
+|[[Tyler August]]
+| {{Party shading/Republican}} |Republican
+|2010
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Tyler August]] (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}John Perryman (Dem.)<ref name="Tracker" />
+{{Endplainlist}}
+|-
+![[Wisconsin's 32nd Assembly district|32]]
+| {{Shading PVI|R|31.3}}
+|[[Amanda Nedweski]]
+| {{Party shading/Republican}} |Republican
+|2022
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Greg Miller (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}[[Amanda Nedweski]] (Rep.)<ref>{{Cite news |date=February 27, 2026 |title=Nedweski campaign: Rep. Nedweski election announcement |url=https://www.wispolitics.com/2026/nedweski-campaign-rep-nedweski-election-announcement/ |access-date=March 6, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 33rd Assembly district|33]]
+| {{Shading PVI|R|29.5}}
+|[[Robin Vos]]
+| {{Party shading/Republican}} |Republican
+|2004
+|{{Party shading/Hold}} | Incumbent retiring<ref name="Vos" />
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Maria Elena Bisabarros (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Rick Stacey (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 34th Assembly district|34]]
+| {{Shading PVI|R|19.7}}
+|[[Rob Swearingen]]
+| {{Party shading/Republican}} |Republican
+|2012
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Rob Swearingen]] (Rep.)<ref>{{Cite news |date=April 22, 2026 |title=Swearingen campaign: Launches re-election campaign
+ |url=https://www.wispolitics.com/2026/swearingen-campaign-launches-re-election-campaign/ |access-date=April 22, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Democratic Party (US)}}Merlin Van Buren (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 35th Assembly district|35]]
+| {{Shading PVI|R|30.4}}
+|[[Calvin Callahan]]
+| {{Party shading/Republican}} |Republican
+|2020
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Calvin Callahan]] (Rep.)<ref>{{Cite news |date=April 14, 2026 |title=Rep. Callahan: Announces campaign for re-election |url=https://www.wispolitics.com/2026/rep-callahan-announces-campaign-for-re-election-2/ |access-date=April 14, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Democratic Party (US)}}Elizabeth McCrank (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 36th Assembly district|36]]
+| {{Shading PVI|R|38.2}}
+|[[Jeffrey Mursau]]
+| {{Party shading/Republican}} |Republican
+|2004
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Independent politician}}Shena Chapman (Ind.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}[[Jeffrey Mursau]] (Rep.)<ref>{{Cite news |date=April 14, 2026 |title=Rep. Mursau: Announces re-election bid for Wisconsin State Assembly
+ |url=https://www.wispolitics.com/2026/rep-mursau-announces-re-election-bid-for-wisconsin-state-assembly/ |access-date=April 14, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 37th Assembly district|37]]
+| {{Shading PVI|R|28.4}}
+|[[Mark Born]]
+| {{Party shading/Republican}} |Republican
+|2012
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}LaToya Bates (Dem.)<ref>{{cite news |title=Bates campaign: LaToya Bates announces campaign for State Assembly |url=https://www.wispolitics.com/2025/bates-campaign-latoya-bates-announces-campaign-for-state-assembly/ |access-date=April 21, 2025 |work=[[WisPolitics]] |date=April 21, 2025}}</ref>
+* {{Party stripe|Republican Party (US)}}[[Mark Born]] (Rep.)<ref>{{Cite news |date=April 19, 2026 |title=Born Seeks 8th Term in Wisconsin Assembly
+ |url=https://dailydodge.com/born-seeks-8th-term-in-wisconsin-assembly/ |access-date=April 21, 2026 |work=Daily Dodge}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 38th Assembly district|38]]
+| {{Shading PVI|R|30.5}}
+|[[William Penterman]]
+| {{Party shading/Republican}} |Republican
+|2021 {{Small|(special)}}
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Terri Wenkman (Dem.)<ref>{{Cite news |date=March 8, 2026 |title=Wenkman launches District 38 state Assembly campaign |url=https://www.dailyunion.com/wenkman-launches-district-38-state-assembly-campaign/article_c68df0c3-11ac-49b8-88cc-8273c255e706.html |access-date=March 23, 2026 |work=Daily Jefferson County Union}}</ref>
+* {{Party stripe|Republican Party (US)}}[[William Penterman]] (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 39th Assembly district|39]]
+| {{Shading PVI|R|33.3}}
+|[[Alex Dallman]]
+| {{Party shading/Republican}} |Republican
+|2020
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Alex Dallman]] (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}Michael Skivington (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 40th Assembly district|40]]
+| {{Shading PVI|D|4.9}}
+|[[Karen DeSanto]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{Plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Karen DeSanto]] (Dem.)<ref name="Tracker" />
+*{{Party stripe|Republican Party (US)}}Julie Helmer (Rep.)<ref name="Tracker" />
+{{Endplainlist}}
+|-
+![[Wisconsin's 41st Assembly district|41]]
+| {{Shading PVI|R|17.4}}
+|[[Tony Kurtz]]
+| {{Party shading/Republican}} |Republican
+|2018
+|Incumbent running
+|{{Plainlist}}
+* {{Party stripe|Democratic Party (US)}}Zach Commons (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}[[Tony Kurtz]] (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 42nd Assembly district|42]]
+| {{Shading PVI|D|14.9}}
+|[[Maureen McCarville]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{Plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Maureen McCarville]] (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Keith F. Miller (Rep.)<ref name="Tracker" />
+{{Endplainlist}}
+|-
+![[Wisconsin's 43rd Assembly district|43]]
+| {{Shading PVI|D|5.2}}
+|[[Brienne Brown]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Brienne Brown]] (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Paul McGraw (Rep.)<ref>{{Cite news |date=November 16, 2025 |title=Paul McGraw announces bid for 43rd state Assembly seat |url=https://www.gazettextra.com/news/local/paul-mcgraw-announces-bid-for-43rd-state-assembly-seat/article_32c28e42-32e4-49ac-8e01-612717fd84ab.html |access-date=November 19, 2025 |work=[[The Gazette (Janesville, Wisconsin)|The Gazette]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 44th Assembly district|44]]
+| {{Shading PVI|D|10.8}}
+|[[Ann Roe]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{Plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Ann Roe]] (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Ron Woodman (Rep.)<ref name="Tracker" />
+{{Endplainlist}}
+|-
+![[Wisconsin's 45th Assembly district|45]]
+| {{Shading PVI|D|7.3}}
+|[[Clinton Anderson (Wisconsin politician)|Clinton Anderson]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Clinton Anderson (Wisconsin politician)|Clinton Anderson]] (Dem.)<ref>{{Cite news |date=February 17, 2026 |author= Calderon, Samantha |title=Rep. Anderson announces reelection bid for Wisconsin Assembly |url=https://fox47.com/news/beyond-the-podium/rep-anderson-announces-reelection-bid-for-wisconsin-assembly |access-date=March 6, 2026 |work=[[WMSN-TV]]}}</ref>
+* {{Party stripe|Republican Party (US)}}Jocelyn Jordan (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 46th Assembly district|46]]
+| {{Shading PVI|D|8.1}}
+|[[Joan Fitzgerald (politician)|Joan Fitzgerald]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{Plainlist}}
+* {{Party stripe|Republican Party (US)}}John Donahue (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Joan Fitzgerald (politician)|Joan Fitzgerald]] (Dem.)<ref name="Tracker" />
+{{Endplainlist}}
+|-
+![[Wisconsin's 47th Assembly district|47]]
+| {{Shading PVI|D|43.3}}
+|[[Randy Udell]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+*{{Party stripe|Republican Party (US)}}Sandy Bakk (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Randy Udell]] (Dem.)<ref>{{Cite news |date=March 12, 2026 |title=Udell campaign: Announces re-election bid for 47th Assembly District |url=https://www.wispolitics.com/2026/udell-campaign-announces-re-election-bid-for-47th-assembly-district/ |access-date=April 6, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 48th Assembly district|48]]
+| {{Shading PVI|D|37}}
+|[[Andrew Hysell]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Andrew Hysell]] (Dem.)<ref>{{Cite news |date=April 15, 2026 |title=Hysell campaign: Announces his candidacy for reelection to the 48th Assembly District. |url=https://www.wispolitics.com/2026/hysell-campaign-announces-his-candidacy-for-reelection-to-the-48th-assembly-district/ |access-date=April 15, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Republican Party (US)}}Mark Kjorlie (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 49th Assembly district|49]]
+| {{Shading PVI|R|17.2}}
+|[[Travis Tranel]]
+| {{Party shading/Republican}} |Republican
+|2010
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}John Rindy (Dem.)<ref>{{Cite news |date=February 17, 2026 |author= Strzalka, Konrad |title=Potosi Democrat seeks Tranel's seat in Wisconsin Assembly |url=https://www.telegraphherald.com/news/tri-state/article_d0fe227f-2783-4315-8393-6ce1457c7e14.html |access-date=February 18, 2026 |work=Telegraph Herald}}</ref>
+* {{Party stripe|Republican Party (US)}}[[Travis Tranel]] (Dem.)<ref>{{Cite news |date=April 20, 2026 |title=Rep. Tranel: Highlights southwest Wisconsin tour with Congressman Tom Tiffany |url=https://www.wispolitics.com/2026/rep-tranel-highlights-southwest-wisconsin-tour-with-congressman-tom-tiffany/ |access-date=May 6, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 50th Assembly district|50]]
+| {{Shading PVI|D|14.3}}
+|[[Jenna Jacobson]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|{{Party shading/Hold}} | Incumbent retiring to<br>[[2026 Wisconsin Senate election|run for state senate]]<ref>{{cite news |last1=Kaska |first1=Jimmie |title=Jacobson announces state Senate run in southwestern Wisconsin |url=https://wmdxradio.com/news/2025/07/07/jacobson-announces-state-senate-run-in-southwestern-wisconsin |access-date=July 7, 2025 |work=Civic Media |date=July 7, 2025 |language=en}}</ref>
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Jon Aleckson (Rep.)<ref>{{Cite news |date=April 17, 2026 |title=Aleckson campaign: Announces candidacy for Wisconsin Assembly District 50 |url=https://www.wispolitics.com/2026/aleckson-campaign-announces-candidacy-for-wisconsin-assembly-district-50/ |access-date=April 17, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Democratic Party (US)}}Bill Oemichen (Dem.)<ref>{{cite news |title=New Glarus' Bill Oemichen Announces Assembly Run |url=https://www.newglarus360.com/new-glarus-bill-oemichen-announces-assembly-run |access-date=April 14, 2026 |work=[[New Glarus 360]] |date=April 10, 2026}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 51st Assembly district|51]]
+| {{Shading PVI|D|5.2}}
+|[[Todd Novak]]
+| {{Party shading/Republican}} |Republican
+|2014
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Ben Gruber (Dem.)<ref>{{cite news |title=Gruber campaign: Announces bid for Assembly District 51 |url=https://www.wispolitics.com/2026/gruber-campaign-announces-bid-for-assembly-district-51/ |access-date=January 26, 2026 |work=[[WisPolitics]] |date=January 26, 2026}}</ref>
+* {{Party stripe|Republican Party (US)}}[[Todd Novak]] (Rep.)<ref>{{Cite news |date=January 12, 2026 |title=Novak campaign: Running in 2026 to continue work as independent voice for 51st Assembly District |url=https://www.wispolitics.com/2026/novak-campaign-running-in-2026-to-continue-work-as-independent-voice-for-51st-assembly-district/ |access-date=January 13, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|American Solidarity Party}}Nathan Tataje (Sol.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 52nd Assembly district|52]]
+| {{Shading PVI|D|14.6}}
+|[[Lee Snodgrass]]
+| {{Party shading/Democratic}} |Democratic
+|2020
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Reive Pullen (Rep.)<ref>{{Cite news |date=October 21, 2025 |title=Pullen campaign: Announces candidacy for Wisconsin State Assembly District 52 |url=https://www.wispolitics.com/2025/pullen-campaign-announces-candidacy-for-wisconsin-state-assembly-district-52/ |access-date=October 21, 2025 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Democratic Party (US)}}[[Lee Snodgrass]] (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 53rd Assembly district|53]]
+| {{Shading PVI|D|4.4}}
+|[[Dean Kaufert]]
+| {{Party shading/Republican}} |Republican
+|1990{{efn|Did not run for re-election in 2014.}}<br />2024
+|{{Party shading/Hold}} | Incumbent retiring<ref name="Kaufert"/>
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}David Daniels (Rep.)<ref name="Tracker" />
+* {{Party stripe|Independent politician}}Rachael Dowling (Ind.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}Becky Nichols (Dem.)<ref>{{Cite news |date=May 18, 2026 |title=Assembly Democrats: Former Menasha Common Council Member Becky Nichols announces bid for Assembly District 53 |url=https://www.wispolitics.com/2026/assembly-democrats-former-menasha-common-council-member-becky-nichols-announces-bid-for-assembly-district-53/ |access-date=May 20, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 54th Assembly district|54]]
+| {{Shading PVI|D|6.9}}
+|[[Lori Palmeri]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent running
+||{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Lori Palmeri]] (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Tim Paterson (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 55th Assembly district|55]]
+| {{Shading PVI|R|16.6}}
+|[[Nate Gustafson]]
+| {{Party shading/Republican}} |Republican
+|2022
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Alex Corrigan (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}[[Nate Gustafson]] (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 56th Assembly district|56]]
+| {{Shading PVI|R|27.2}}
+|[[Dave Murphy (Wisconsin politician)|Dave Murphy]]
+| {{Party shading/Republican}} |Republican
+|2012
+|{{Party shading/Hold}} | Incumbent retiring<ref name="Murphy56" />
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Grace Abitz (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Anthony Phillips (Rep.)<ref>{{Cite news |date=September 23, 2025 |title=Phillips campaign: Announces bid for the 56th AD |url=https://www.wispolitics.com/2025/phillips-campaign-announces-bid-for-the-56th-ad/ |access-date=September 23, 2025 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 57th Assembly district|57]]
+| {{Shading PVI|R|34.3}}
+|[[Kevin David Petersen]]
+| {{Party shading/Republican}} |Republican
+|2006
+|{{Party shading/Hold}} | Incumbent retiring<ref name="Petersen" />
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Kevin Krentz (Rep.)<ref>{{Cite news |date=March 19, 2026 |title=Krentz campaign: Kevin Krentz to run for AD57 |url=https://www.wispolitics.com/2026/krentz-campaign-kevin-krentz-to-run-for-ad57/ |access-date=March 19, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Democratic Party (US)}}Joey Marschall (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 58th Assembly district|58]]
+| {{Shading PVI|R|36.5}}
+|[[Rick Gundrum]]
+| {{Party shading/Republican}} |Republican
+|2018 {{Small|(special)}}
+|{{Party shading/Hold}} | Incumbent retiring<ref name="Gundrum" />
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Dennis D. Degenhardt (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Bernie Newman (Rep.)<ref>{{Cite news |date=April 22, 2026 |author= Steffes, Judy |title=Bernie Newman announces candidacy for 58th Assembly District |url=https://www.washingtoncountyinsider.com/bernie-newman-58assembly/ |access-date=April 27, 2026 |work=Washington County Insider}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 59th Assembly district|59]]
+| {{Shading PVI|R|47.8}}
+|[[Robert Brooks (Wisconsin politician)|Robert Brooks]]
+| {{Party shading/Republican}} |Republican
+|2014
+|{{Party shading/Hold}} | Incumbent retiring<ref name="Brooks" />
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Jack Holzman (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Bradley Petersen (Rep.)<ref>{{Cite news |date=April 9, 2026 |title=Petersen campaign: Launches campaign to defend faith, family, and freedom in Wisconsin’s 59th Assembly District |url=https://www.wispolitics.com/2026/petersen-campaign-launches-campaign-to-defend-faith-family-and-freedom-in-wisconsins-59th-assembly-district/ |access-date=April 13, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 60th Assembly district|60]]
+| {{Shading PVI|R|14.3}}
+|[[Jerry L. O'Connor]]
+| {{Party shading/Republican}} |Republican
+|2022
+| {{Party shading/hold}} |Incumbent retiring.<ref name="O'Connor" />
+|{{plainlist}}
+* {{Party stripe|Independent politician}}Tiffany Brault (Ind.)<ref>{{cite news |title=Brault campaign: Tiffany Brault announces run for Wisconsin’s 60th Assembly District |url=https://www.wispolitics.com/2026/brault-campaign-tiffany-brault-announces-run-for-wisconsins-60th-assembly-district/ |access-date=April 22, 2026 |work=[[WisPolitics]] |date=April 22, 2026}}</ref>
+* {{Party stripe|Republican Party (US)}}Marty Ryan (Rep.)<ref>{{cite news |title=Marty Ryan announces candidacy for Wisconsin’s 60th Assembly District |url=https://kfiz.com/marty-ryan-announces-candidacy-for-wisconsins-60th-assembly-district/ |access-date=April 14, 2026 |work=[[KFIZ (AM)|KFIZ]] |date=April 10, 2026}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 61st Assembly district|61]]
+| {{Shading PVI|D|2.2}}
+|[[Bob Donovan]]
+| {{Party shading/Republican}} |Republican
+|2022
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Ben Brist (Dem.)<ref>{{cite news |title=Brist campaign: Army veteran Ben Brist announces campaign for Wisconsin’s 61st Assembly District |url=https://www.wispolitics.com/2026/brist-campaign-army-veteran-ben-brist-announces-campaign-for-wisconsins-61st-assembly-district/ |access-date=March 19, 2026 |work=[[WisPolitics]] |date=March 19, 2026}}</ref>
+* {{Party stripe|Republican Party (US)}}[[Bob Donovan]] (Rep.)<ref>{{cite news |title=More Assembly Republicans announce 2026 plans: Rodriguez retiring, Donovan to seek reelection |url=https://wisconsinexaminer.com/briefs/more-assembly-republicans-announce-2026-plans-rodriguez-retiring-donovan-to-seek-reelection/ |access-date=May 8, 2026 |work=[[Wisconsin Examiner]] |date=May 7, 2026}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 62nd Assembly district|62]]
+| {{Shading PVI|D|22.1}}
+|[[Angelina Cruz]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{Plainlist}}
+* {{Party stripe|Republican Party (US)}}Mike Bellagio (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Angelina Cruz]] (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 63rd Assembly district|63]]
+| {{Shading PVI|R|14.2}}
+|[[Robert Wittke]]
+| {{Party shading/Republican}} |Republican
+|2018
+|Incumbent running
+|{{Plainlist}}
+* {{Party stripe|Democratic Party (US)}}Eddie Phanichkul (Dem)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}[[Robert Wittke]] (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 64th Assembly district|64]]
+| {{Shading PVI|D|6.3}}
+|[[Tip McGuire]]
+| {{Party shading/Democratic}} |Democratic
+|2019 {{Small|(special)}}
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Ed Hibsch (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Tip McGuire]] (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 65th Assembly district|65]]
+| {{Shading PVI|D|7}}
+|[[Ben DeSmidt]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Ben DeSmidt]] (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Valerie Kretchmer (Rep.)<ref>{{Cite news |date=April 14, 2026 |author=Mathewson, Kevin |title=Pleasant Prairie Community Advocate Valerie Kretchmer Launches Run for State Assembly |url=https://kenoshacountyeye.com/2026/04/14/pleasant-prairie-community-advocate-valerie-kretchmer-launches-run-for-state-assembly/ |access-date=May 4, 2026 |work=Kenosha County Eye}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 66th Assembly district|66]]
+| {{Shading PVI|D|9.4}}
+|[[Greta Neubauer]]
+| {{Party shading/Democratic}} |Democratic
+|2018 {{Small|(special)}}
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Greta Neubauer]] (Dem.)<ref>{{Cite news |date=April 16, 2026 |title=Neubauer campaign: Assembly Democratic Leader Greta Neubauer announces re-election bid. |url=https://www.wispolitics.com/2026/neubauer-campaign-assembly-democratic-leader-greta-neubauer-announces-re-election-bid/ |access-date=April 17, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Republican Party (US)}}Gina Cefalu Paulick (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 67th Assembly district|67]]
+| {{Shading PVI|R|29.5}}
+|[[David Armstrong (Wisconsin politician)|David Armstrong]]
+| {{Party shading/Republican}} |Republican
+|2020
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[David Armstrong (Wisconsin politician)|David Armstrong]] (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}Indiana Thompson (Dem.)<ref>{{Cite news |date=February 4, 2026 |author= Moran, Jim |title=Pine Crest Golf owner running for 67th District |url=https://www.chetekalert.com/news/top_stories/article_85607c16-0ba7-476a-b482-782b67176498.html |access-date=February 20, 2026 |work=The Chetek Alert}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 68th Assembly district|68]]
+| {{Shading PVI|R|37.6}}
+|[[Rob Summerfield]]
+| {{Party shading/Republican}} |Republican
+|2016
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Elisha King (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}[[Rob Summerfield]] (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 69th Assembly district|69]]
+| {{Shading PVI|R|41.3}}
+|[[Karen Hurd]]
+| {{Party shading/Republican}} |Republican
+|2022
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Roger Halls (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}[[Karen Hurd]] (Rep.)<ref>{{Cite news |date=April 27, 2026 |title=Hurd campaign: Running for a 3rd term as Assemblywoman |url=https://www.wispolitics.com/2026/hurd-campaign-running-for-a-3rd-term-as-assemblywoman/ |access-date=April 28, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Independent politician}}Josh Kelley (Ind.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 70th Assembly district|70]]
+| {{Shading PVI|R|25.8}}
+|[[Nancy VanderMeer]]
+| {{Party shading/Republican}} |Republican
+|2014
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Stephanie Stuve-Bodeen]] (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}[[Nancy VanderMeer]] (Rep.)<ref name="Tracker" />
+{{Endplainlist}}
+|-
+![[Wisconsin's 71st Assembly district|71]]
+| {{Shading PVI|D|6.7}}
+|[[Vinnie Miresse]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Jeff Disher (Rep.)<ref>{{Cite news |date=May 22, 2026 |author=Makuski, Brandi |title=Stevens Point business owner announces bid for State Assembly |url=https://spmetrowire.com/stevens-point-business-owner-announces-bid-for-state-assembly/ |access-date=May 27, 2026 |work=Steven's Point/Plover Metro Wire}}</ref>
+* {{Party stripe|Democratic Party (US)}}[[Vinnie Miresse]] (Dem.)<ref>{{Cite news |date=April 23, 2026 |author=Lynn, Patrick |title=Miresse announces re-election bid for State Assembly |url=https://spmetrowire.com/miresse-announces-re-election-bid-for-state-assembly/ |access-date=May 6, 2026 |work=Steven's Point/Plover Metro Wire}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 72nd Assembly district|72]]
+| {{Shading PVI|R|22.8}}
+|[[Scott Krug]]
+| {{Party shading/Republican}} |Republican
+|2010
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Scott Krug]] (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}Christine Maltese (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 73rd Assembly district|73]]
+| {{Shading PVI|D|15.5}}
+|[[Angela Stroud]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{Plainlist}}
+* {{Party stripe|Republican Party (US)}}Frank Kostka (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Angela Stroud]] (Dem.)<ref name="Tracker" />
+{{Endplainlist}}
+|-
+![[Wisconsin's 74th Assembly district|74]]
+| {{Shading PVI|R|21.9}}
+|[[Chanz Green]]
+| {{Party shading/Republican}} |Republican
+|2022
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Chanz Green]] (Rep.)<ref>{{Cite news |date=April 20, 2026 |title=Green campaign: Chanz Green announces re-election for the 74 th Assembly District |url=https://www.wispolitics.com/2026/green-campaign-chanz-green-announces-re-election-for-the-74-th-assembly-district/ |access-date=April 21, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Democratic Party (US)}}Paul Johnson (Dem.)<ref>{{Cite news |date=April 22, 2026 |title=Paul Johnson Announces Campaign for 74th Assembly District |url=https://drydenwire.com/news/paul-johnson-announces-campaign-for-74th-assembly-district/ |access-date=April 27, 2026 |work=Dryden Wire}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 75th Assembly district|75]]
+| {{Shading PVI|R|31.2}}
+|[[Duke Tucker]]
+| {{Party shading/Republican}} |Republican
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Keith Mogel (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}[[Duke Tucker]] (Rep.)<ref>{{Cite news |date=April 27, 2026 |title=Tucker campaign: Duke Tucker running for re-election in the 75th Assembly District |url=https://www.wispolitics.com/2026/tucker-campaign-duke-tucker-running-for-re-election-in-the-75th-assembly-district/ |access-date=April 27, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 76th Assembly district|76]]
+| {{Shading PVI|D|79}}
+|[[Francesca Hong]]
+| {{Party shading/Democratic}} |Democratic
+|2020
+| {{Party shading/Hold}} | Incumbent retiring to<br>[[2026 Wisconsin gubernatorial election|run for Governor]]<ref>{{Cite web |last=Spears |first=Baylor |date=September 18, 2025 |title=State Rep. Francesca Hong, a bartender and Democratic Socialist, joins primary field for governor |url=https://wisconsinexaminer.com/2025/09/18/state-rep-francesca-hong-a-bartender-and-democratic-socialist-joins-primary-field-for-governor/ |access-date=September 22, 2025 |website=[[Wisconsin Examiner]]}}</ref>
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Nina Chat (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Dina Nina Martinez-Rutherford]] (Dem.)<ref>{{Cite news |date=September 18, 2025 |title=Martinez-Rutherford campaign: Dina Nina Martinez-Rutherford announces campaign for Wisconsin State Assembly District 76 |url=https://www.wispolitics.com/2025/martinez-rutherford-campaign-dina-nina-martinez-rutherford-announces-campaign-for-wisconsin-state-assembly-district-76/ |access-date=September 22, 2025 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 77th Assembly district|77]]
+| {{Shading PVI|D|64.9}}
+|[[Renuka Mayadev]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Renuka Mayadev]] (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Jane McCormick (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 78th Assembly district|78]]
+| {{Shading PVI|D|61.7}}
+|[[Shelia Stubbs]]
+| {{Party shading/Democratic}} |Democratic
+|2018
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Henry Johnson (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Shelia Stubbs]] (Dem.)<ref>{{Cite news |date=April 15, 2026 |title=Stubbs campaign: Representative Shelia Stubbs announces campaign for re-election to 78th Assembly District |url=https://www.wispolitics.com/2026/stubbs-campaign-representative-shelia-stubbs-announces-campaign-for-re-election-to-78th-assembly-district/ |access-date=April 15, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 79th Assembly district|79]]
+| {{Shading PVI|D|71.8}}
+|[[Lisa Subeck]]
+| {{Party shading/Democratic}} |Democratic
+|2014
+|Incumbent running
+|{{Plainlist}}
+* {{Party stripe|Republican Party (US)}}John Fons (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Lisa Subeck]] (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 80th Assembly district|80]]
+| {{Shading PVI|D|48.3}}
+|[[Mike Bare]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Simran Arora (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Mike Bare]] (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 81st Assembly district|81]]
+| {{Shading PVI|D|38.8}}
+|[[Alex Joers]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Alex Joers]] (Dem.)<ref>{{Cite news |date=April 30, 2026 |author=Baumann, Roberta |title=Rep. Joers looks ahead to a third term in state Assembly |url=https://www.hngnews.com/tribune_enterprise/news/local/rep-joers-looks-ahead-to-a-third-term-in-state-assembly/article_a1ec6924-491e-4af4-8aba-9db28127aea4.html |access-date=May 6, 2026 |work=Waunakee Tribune}}</ref>
+* {{Party stripe|Republican Party (US)}}Mark S. Maier (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 82nd Assembly district|82]]
+| {{Shading PVI|R|8.1}}
+|[[Scott Allen (politician)|Scott Allen]]
+| {{Party shading/Republican}} |Republican
+|2014
+|{{Party shading/Hold}} | Incumbent retiring<ref name="Allen" />
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Rico Camacho (Dem.)<ref>{{Cite news |date=November 19, 2025 |title=Waukesha Alderman Camacho announces campaign for Assembly seat in 2026 |url=https://www.gmtoday.com/the_freeman/news/82nd-assembly-district-2026/article_1ced7111-40b1-4891-a36f-7edb92d65d86.html |access-date=November 19, 2025 |work=[[The Waukesha Freeman]]}}</ref>
+* {{Party stripe|Republican Party (US)}}Bryson Reyes (Rep.)<ref>{{Cite news |date=April 14, 2026 |title=Reyes campaign: Bryson Reyes announces candidacy for Wisconsin’s 82nd Assembly District |url=https://www.wispolitics.com/2026/reyes-campaign-bryson-reyes-announces-candidacy-for-wisconsins-82nd-assembly-district/ |access-date=April 14, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 83rd Assembly district|83]]
+| {{Shading PVI|R|17.4}}
+|[[Dave Maxey]]
+| {{Party shading/Republican}} |Republican
+|2022
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Dave Maxey]] (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 84th Assembly district|84]]
+| {{Shading PVI|R|38.1}}
+|[[Chuck Wichgers]]
+| {{Party shading/Republican}} |Republican
+|2016
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Chuck Wichgers]] (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 85th Assembly district|85]]
+| {{Shading PVI|R|0.6}}
+|[[Patrick Snyder]]
+| {{Party shading/Republican}} |Republican
+|2016
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}John Kroll (Dem.)<ref>{{cite news |title=Kroll campaign: Launches bid for 85th Assembly District |url=https://www.wispolitics.com/2026/kroll-campaign-launches-bid-for-85th-assembly-district/ |access-date=February 2, 2026 |work=[[WisPolitics]] |date=February 3, 2026}}</ref>
+* {{Party stripe|Republican Party (US)}}[[Patrick Snyder]] (Rep.)<ref>{{Cite news |date=March 31, 2026 |title=Snyder campaign: Seeking re-election to State Assembly |url=https://www.wispolitics.com/2026/snyder-campaign-seeking-re-election-to-state-assembly/ |access-date=April 6, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 86th Assembly district|86]]
+| {{Shading PVI|R|27.8}}
+|[[John Spiros]]
+| {{Party shading/Republican}} |Republican
+|2012
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[John Spiros]] (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}Andy Wuethrich (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 87th Assembly district|87]]
+| {{Shading PVI|R|26.1}}
+|[[Brent Jacobson]]
+| {{Party shading/Republican}} |Republican
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Brent Jacobson]] (Rep.)<ref>{{Cite news |date=March 27, 2026 |title=Jacobson campaign: Announces Assembly re-election bid |url=https://www.wispolitics.com/2026/jacobson-campaign-announces-assembly-re-election-bid/ |access-date=April 6, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Democratic Party (US)}}Bob Look (Dem.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 88th Assembly district|88]]
+| {{Shading PVI|D|0.4}}
+|[[Ben Franklin (Wisconsin politician)|Ben Franklin]]
+| {{Party shading/Republican}} |Republican
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Ben Franklin (Wisconsin politician)|Ben Franklin]] (Rep.)<ref>{{Cite news |date=April 16, 2026 |title=Rep. Franklin: Announces re-election campaign for 88th Assembly District |url=https://www.wispolitics.com/2026/rep-franklin-announces-re-election-campaign-for-88th-assembly-district/ |access-date=April 17, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Democratic Party (US)}}Brandy Tollefson (Dem.)<ref>{{cite news |title=Tollefson campaign: Brandy Tollefson announces bid for 88th Assembly District |url=https://www.wispolitics.com/2025/tollefson-campaign-brandy-tollefson-announces-bid-for-88th-assembly-district/ |access-date=January 16, 2026 |work=[[WisPolitics]] |date=December 15, 2025}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 89th Assembly district|89]]
+| {{Shading PVI|D|2}}
+|[[Ryan Spaude]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Bobby Lindsey (Rep.)<ref>{{Cite news |date=April 28, 2026 |title=Lindsey campaign: Running for the 89th Assembly District |url=https://www.wispolitics.com/2026/lindsey-campaign-running-for-the-89th-assembly-district/ |access-date=April 28, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Democratic Party (US)}}[[Ryan Spaude]] (Dem.)<ref>{{Cite news |date=March 12, 2025 |title=Rep. Spaude: Announces re-election bid |url=https://www.wispolitics.com/2026/rep-spaude-announces-re-election-bid/ |access-date=April 6, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 90th Assembly district|90]]
+| {{Shading PVI|D|10}}
+|[[Amaad Rivera-Wagner]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Jessica Henderson (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Amaad Rivera-Wagner]] (Dem.)<ref>{{Cite news |date=April 27, 2025 |title=Rep. Rivera-Wagner: Announces reelection bid, highlighting record of results for Green Bay |url=https://www.wispolitics.com/2026/rep-rivera-wagner-announces-reelection-bid-highlighting-record-of-results-for-green-bay/ |access-date=April 27, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 91st Assembly district|91]]
+| {{Shading PVI|D|4.5}}
+|[[Jodi Emerson]]
+| {{Party shading/Democratic}} |Democratic
+|2018
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Jodi Emerson]] (Dem.)<ref>{{Cite news |date=October 29, 2025 |title=Emerson campaign: EMILYs List endorses Representative Jodi Emerson for reelection to the Wisconsin Assembly |url=https://www.wispolitics.com/2025/emerson-campaign-emilys-list-endorses-representative-jodi-emerson-for-reelection-to-the-wisconsin-assembly/ |access-date=February 9, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Republican Party (US)}}Bruce Stabenow (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 92nd Assembly district|92]]
+| {{Shading PVI|R|7}}
+|[[Clint Moses]]
+| {{Party shading/Republican}} |Republican
+|2020
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Jeremiah Fredrickson (Dem.)<ref>{{Cite news |date=February 9, 2026 |title=Fredrickson campaign: Jeremiah Fredrickson launches campaign for 92nd Assembly District |url=https://www.wispolitics.com/2026/fredrickson-campaign-jeremiah-fredrickson-launches-campaign-for-92nd-assembly-district/ |access-date=February 9, 2026 |work=[[WisPolitics]]}}</ref>
+* {{Party stripe|Republican Party (US)}}[[Clint Moses]] (Rep.)<ref>{{Cite news |date=May 6, 2026 |title=Moses campaign: Moses launches re-election bid to continue delivering for western Wisconsin |url=https://www.wispolitics.com/2026/moses-campaign-moses-launches-re-election-bid-to-continue-delivering-for-western-wisconsin/ |access-date=May 6, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 93rd Assembly district|93]]
+| {{Shading PVI|D|8.3}}
+|[[Christian Phelps]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Michael Ayala (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Christian Phelps]] (Dem.)<ref>{{Cite news |date=April 9, 2026 |title=Rep. Christian Phelps announces reelection campaign months ahead of fall election |url=https://www.leadertelegram.com/news/local/rep-christian-phelps-announces-reelection-campaign-months-ahead-of-fall-election/article_a1ba0fc6-ed8f-41ee-b389-a5aba2242a7a.html |access-date=April 12, 2026 |work=[[Leader-Telegram]]}}</ref>{{endplainlist}}
+|-
+![[Wisconsin's 94th Assembly district|94]]
+| {{Shading PVI|R|2.2}}
+|[[Steve Doyle (Wisconsin politician)|Steve Doyle]]
+| {{Party shading/Democratic}} |Democratic
+|2011 {{Small|(special)}}
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Steve Doyle (politician)|Steve Doyle]] (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Keith Purnell (Rep.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 95th Assembly district|95]]
+| {{Shading PVI|D|2.2}}
+|[[Jill Billings]]
+| {{Party shading/Democratic}} |Democratic
+|2011 {{Small|(special)}}
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}[[Jill Billings]] (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}Cedric Schnitzler (Rep.)<ref name="Tracker" />
+* {{Party stripe|Independent politician}}Paul Michael Weber (Ind.)<ref name="Tracker" />
+{{endplainlist}}
+|-
+![[Wisconsin's 96th Assembly district|96]]
+| {{Shading PVI|D|8.3}}
+|[[Tara Johnson]]
+| {{Party shading/Democratic}} |Democratic
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}Jim Green (Rep.)<ref name="Tracker" />
+* {{Party stripe|Democratic Party (US)}}[[Tara Johnson]] (Dem.)<ref>{{Cite news |date=April 13, 2025 |title=Johnson campaign: Representative Tara Johnson announces re-election bid in 96th Assembly District |url=https://www.wispolitics.com/2026/johnson-campaign-representative-tara-johnson-announces-re-election-bid-in-96th-assembly-district/ |access-date=April 13, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 97th Assembly district|97]]
+| {{Shading PVI|R|33.7}}
+|[[Cindi Duchow]]
+| {{Party shading/Republican}} |Republican
+|2015 {{Small|(special)}}
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Cindi Duchow]] (Rep.)<ref>{{Cite news |date=April 20, 2026 |title=Rep. Duchow: Announces re-election bid for 97th Assembly District |url=https://www.wispolitics.com/2026/rep-duchow-announces-re-election-bid-for-97th-assembly-district/ |access-date=April 21, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 98th Assembly district|98]]
+| {{Shading PVI|R|35.3}}
+|[[Jim Piwowarczyk]]
+| {{Party shading/Republican}} |Republican
+|2024
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Democratic Party (US)}}Matt Philibert (Dem.)<ref name="Tracker" />
+* {{Party stripe|Republican Party (US)}}[[Jim Piwowarczyk]] (Rep.)<ref>{{Cite news |date=April 14, 2026 |title=Rep. Piwowarczyk: Announces re-election campaign for the 98th Assembly District
+ |url=https://www.wispolitics.com/2026/rep-piwowarczyk-announces-re-election-campaign-for-the-98th-assembly-district/ |access-date=April 14, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|-
+![[Wisconsin's 99th Assembly district|99]]
+| {{Shading PVI|R|31.9}}
+|[[Barbara Dittrich]]
+| {{Party shading/Republican}} |Republican
+|2018
+|Incumbent running
+|{{plainlist}}
+* {{Party stripe|Republican Party (US)}}[[Barbara Dittrich]] (Rep.)<ref>{{Cite news |date=April 14, 2026 |title=Rep. Dittrich: Announces re-election bid for Wisconsin’s 99th Assembly District
+ |url=https://www.wispolitics.com/2026/rep-dittrich-announces-re-election-bid-for-wisconsins-99th-assembly-district/ |access-date=April 14, 2026 |work=[[WisPolitics]]}}</ref>
+{{endplainlist}}
+|}
+
+== Detailed results ==
+{| class="toc" id="toc" summary="Contents"
+| align="center" |[[2026 Wisconsin State Assembly election#District 1|District 1]] • [[2026 Wisconsin State Assembly election#District 2|District 2]] • [[2026 Wisconsin State Assembly election#District 3|District 3]] • [[2026 Wisconsin State Assembly election#District 4|District 4]] • [[2026 Wisconsin State Assembly election#District 5|District 5]] • [[2026 Wisconsin State Assembly election#District 6|District 6]] • [[2026 Wisconsin State Assembly election#District 7|District 7]] • [[2026 Wisconsin State Assembly election#District 8|District 8]] • [[2026 Wisconsin State Assembly election#District 9|District 9]] • [[2026 Wisconsin State Assembly election#District 10|District 10]] • [[2026 Wisconsin State Assembly election#District 11|District 11]] • [[2026 Wisconsin State Assembly election#District 12|District 12]] • [[2026 Wisconsin State Assembly election#District 13|District 13]] • [[2026 Wisconsin State Assembly election#District 14|District 14]] • [[2026 Wisconsin State Assembly election#District 15|District 15]] • [[2026 Wisconsin State Assembly election#District 16|District 16]] • [[2026 Wisconsin State Assembly election#District 17|District 17]] • [[2026 Wisconsin State Assembly election#District 18|District 18]] • [[2026 Wisconsin State Assembly election#District 19|District 19]] • [[2026 Wisconsin State Assembly election#District 20|District 20]] • [[2026 Wisconsin State Assembly election#District 21|District 21]] • [[2026 Wisconsin State Assembly election#District 22|District 22]] • [[2026 Wisconsin State Assembly election#District 23|District 23]] • [[2026 Wisconsin State Assembly election#District 24|District 24]] • [[2026 Wisconsin State Assembly election#District 25|District 25]] • [[2026 Wisconsin State Assembly election#District 26|District 26]] • [[2026 Wisconsin State Assembly election#District 27|District 27]] • [[2026 Wisconsin State Assembly election#District 28|District 28]] • [[2026 Wisconsin State Assembly election#District 29|District 29]] • [[2026 Wisconsin State Assembly election#District 30|District 30]] • [[2026 Wisconsin State Assembly election#District 31|District 31]] • [[2026 Wisconsin State Assembly election#District 32|District 32]] • [[2026 Wisconsin State Assembly election#District 33|District 33]] • [[2026 Wisconsin State Assembly election#District 34|District 34]] • [[2026 Wisconsin State Assembly election#District 35|District 35]] • [[2026 Wisconsin State Assembly election#District 36|District 36]] • [[2026 Wisconsin State Assembly election#District 37|District 37]] • [[2026 Wisconsin State Assembly election#District 38|District 38]] • [[2026 Wisconsin State Assembly election#District 39|District 39]] • [[2026 Wisconsin State Assembly election#District 40|District 40]] • [[2026 Wisconsin State Assembly election#District 41|District 41]] • [[2026 Wisconsin State Assembly election#District 42|District 42]] • [[2026 Wisconsin State Assembly election#District 43|District 43]] • [[2026 Wisconsin State Assembly election#District 44|District 44]] • [[2026 Wisconsin State Assembly election#District 45|District 45]] • [[2026 Wisconsin State Assembly election#District 46|District 46]] • [[2026 Wisconsin State Assembly election#District 47|District 47]] • [[2026 Wisconsin State Assembly election#District 48|District 48]] • [[2026 Wisconsin State Assembly election#District 49|District 49]] • [[2026 Wisconsin State Assembly election#District 50|District 50]] • [[2026 Wisconsin State Assembly election#District 51|District 51]] • [[2026 Wisconsin State Assembly election#District 52|District 52]] • [[2026 Wisconsin State Assembly election#District 53|District 53]] • [[2026 Wisconsin State Assembly election#District 54|District 54]] • [[2026 Wisconsin State Assembly election#District 55|District 55]] • [[2026 Wisconsin State Assembly election#District 56|District 56]] • [[2026 Wisconsin State Assembly election#District 57|District 57]] • [[2026 Wisconsin State Assembly election#District 58|District 58]] • [[2026 Wisconsin State Assembly election#District 59|District 59]] • [[2026 Wisconsin State Assembly election#District 60|District 60]] • [[2026 Wisconsin State Assembly election#District 61|District 61]] • [[2026 Wisconsin State Assembly election#District 62|District 62]] • [[2026 Wisconsin State Assembly election#District 63|District 63]] • [[2026 Wisconsin State Assembly election#District 64|District 64]] • [[2026 Wisconsin State Assembly election#District 65|District 65]] • [[2026 Wisconsin State Assembly election#District 66|District 66]] • [[2026 Wisconsin State Assembly election#District 67|District 67]] • [[2026 Wisconsin State Assembly election#District 68|District 68]] • [[2026 Wisconsin State Assembly election#District 69|District 69]] • [[2026 Wisconsin State Assembly election#District 70|District 70]] • [[2026 Wisconsin State Assembly election#District 71|District 71]] • [[2026 Wisconsin State Assembly election#District 72|District 72]] • [[2026 Wisconsin State Assembly election#District 73|District 73]] • [[2026 Wisconsin State Assembly election#District 74|District 74]] • [[2026 Wisconsin State Assembly election#District 75|District 75]] • [[2026 Wisconsin State Assembly election#District 76|District 76]] • [[2026 Wisconsin State Assembly election#District 77|District 77]] • [[2026 Wisconsin State Assembly election#District 78|District 78]] • [[2026 Wisconsin State Assembly election#District 79|District 79]] • [[2026 Wisconsin State Assembly election#District 80|District 80]] • [[2026 Wisconsin State Assembly election#District 81|District 81]] • [[2026 Wisconsin State Assembly election#District 82|District 82]] • [[2026 Wisconsin State Assembly election#District 83|District 83]] • [[2026 Wisconsin State Assembly election#District 84|District 84]] • [[2026 Wisconsin State Assembly election#District 85|District 85]] • [[2026 Wisconsin State Assembly election#District 86|District 86]] • [[2026 Wisconsin State Assembly election#District 87|District 87]] • [[2026 Wisconsin State Assembly election#District 88|District 88]] • [[2026 Wisconsin State Assembly election#District 89|District 89]] • [[2026 Wisconsin State Assembly election#District 90|District 90]] • [[2026 Wisconsin State Assembly election#District 91|District 91]] • [[2026 Wisconsin State Assembly election#District 92|District 92]] • [[2026 Wisconsin State Assembly election#District 93|District 93]] • [[2026 Wisconsin State Assembly election#District 94|District 94]] • [[2026 Wisconsin State Assembly election#District 95|District 95]] • [[2026 Wisconsin State Assembly election#District 96|District 96]] • [[2026 Wisconsin State Assembly election#District 97|District 97]] • [[2026 Wisconsin State Assembly election#District 98|District 98]] • [[2026 Wisconsin State Assembly election#District 99|District 99]]
+|}
+
+=== District 1 ===
+Incumbent Republican [[Joel Kitchens]] is running for re-election. He will face Democrat Renee Paplham in a rematch of the 2024 race.
+{{Election box begin no change|title=District 1 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Joel Kitchens]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Renee Paplham|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 2 ===
+Incumbent Republican [[Shae Sortwell]] is running for re-election. He will face Democrat Alicia Saunders in a rematch of the 2024 race.
+{{Election box begin no change|title=District 2 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Alicia Saunders|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Shae Sortwell]] (incumbent)|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 3 ===
+Incumbent Republican [[Ron Tusler]] is running for re-election. He will face Democrat Michael J. Goodwin. Tusler was initially running unopposed, but Goodwin won the Democratic nomination after running a write-in campaign in the Democratic primary.
+{{Election box begin no change|title=District 3 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Ron Tusler]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Michael J. Goodwin|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 4 ===
+Incumbent Republican [[David Steffen]] is running for re-election. He will face Democrat Alexia Unertl in the general election.
+{{Election box begin no change|title=District 4 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[David Steffen]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Alexia Unertl|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 5 ===
+Incumbent Republican Joy Goeben is running for re-election. She will face Democrat Justin Schumacher and Green party candidate David Schupbach in the general election.
+{{Election box begin no change|title=District 5 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Joy Goeben]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Justin Schumacher|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Green Party (United States)|candidate=David Schupbach|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 6 ===
+Incumbent Republican [[Elijah Behnke]] is running for re-election. He will face Democrat Shirley Hinze in a rematch of the 2024 race.
+{{Election box begin no change|title=District 6 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Elijah Behnke]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Shirley Hinze|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 7 ===
+Incumbent Democrat [[Karen Kirsch]] is running for re-election. She will face Republican Lee Whiting in a rematch of the 2024 race.
+{{Election box begin no change|title=District 7 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Karen Kirsch]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Lee Whiting|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 8 ===
+
+[[File:2026 Wisconsin's 8th Assembly district Democratic primary election results by precinct.svg|thumb|284x284px|Results by precinct:
+{{legend|#51C2C2|Luna—50–60%}}
+{{legend|#2AACAC|Luna—60–70%}}
+{{legend|#009696|Luna—70–80%}}
+{{legend|#008080|Luna—80–90%}}
+{{legend|#6674DE|Ortiz-Velez—60–70%}}
+{{legend|#808080|No Votes}}]]
+
+Incumbent Democrat [[Sylvia Ortiz-Velez]] ran for re-election. She faced one candidate in the Democratic primary, community activist and first-time candidate [[Ismael Luna]], who had begun his challenge to Ortiz-Velez following her break with the Democratic caucus in late 2025, as well as due to alleged threats she had made against several Democratic colleagues. During her tenure as representative, Ortiz-Velez had also drawn criticism for voting with Republicans on several pieces of legislation.<ref name="luna-defeats">{{cite news |last1=Kilmer |first1=Graham |title=Progressive Primary Challenger Luna Defeats Ortiz-Velez |url=https://urbanmilwaukee.com/2026/08/11/progressive-primary-challenger-luna-defeats-ortiz-velez/ |access-date=13 August 2026 |work=[[Urban Milwaukee]] |date=August 11, 2026 |language=en}}</ref> Durng the campaign, the two candidates shared broadly similar platforms, including support for an [[AI data center]] moratorium, renewing the lapsed Knowles-Nelson Stewardship Program, and opposing cooperation between [[United States Immigration and Customs Enforcement|ICE]] and local and state governments. However, the two candidates differed on the issue of the failed proposed budget-surplus deal, with Ortiz-Velez having voted in favor of the proposal, while Luna stated he would have voted against it.<ref>{{Cite web |last=Carlson |first=Grace |date=August 5, 2026 |title=Primary interview series: Luna challenges Ortiz-Velez in 8th AD Dem primary |url=https://www.wispolitics.com/2026/luna-challenges-ortiz-velez-in-8th-ad-dem-primary/ |access-date=August 30, 2026 |website=[[WisPolitics]]}}</ref> Throughout the primary, Luna saw his campaign gain the support of the Assembly Democratic Campaign Committee and the [[Working Families Party]], as well as Milwaukee alder [[JoCasta Zamarripa]], who represented the district prior to Ortiz-Velez,<ref>{{cite news |title=Former State Representative and Alderwoman JoCasta Zamarripa: Vote for Ismael Luna for Wisconsin’s 8th Assembly District |url=https://urbanmilwaukee.com/pressrelease/former-state-representative-and-alderwoman-jocasta-zamarripa-vote-for-ismael-luna-for-wisconsins-8th-assembly-district/ |access-date=13 August 2026 |work=[[Urban Milwaukee]] |date=August 10, 2026 |language=en}}</ref> while Ortiz-Velez was supported by the Jobs First Coalition Political Fund, a Republican donor-group.<ref>{{Cite news |date=August 11, 2026 |title=Luna beats Ortiz-Velez in 8th AD Dem primary |url=https://www.wispolitics.com/2026/luna-beats-ortiz-velez-in-8th-ad-dem-primary/ |access-date=August 30, 2026 |work=[[WisPolitics]] - Battleground Wisconsin}}</ref> Ortiz-Velez was defeated in her bid for renomination by a 40-point margin.
+
+Luna will face Republican Angel Sanchez in the general election.
+
+{{Election box begin no change|title=District 8 Democratic primary<ref name="primaryresults">{{cite web |title=Canvass Results for 2026 Partisan Primary - 8/11/2026 |url=https://elections.wi.gov/sites/default/files/documents/August%202026%20Partisan%20Primary_Summary%20Results.pdf |website=[[Wisconsin Elections Commission]]|date=August 27, 2026}}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Ismael Luna|votes=2,201|percentage=70.25}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Sylvia Ortiz-Velez]] (incumbent)|votes=928|percentage=29.62}}
+{{Election box write-in with party link no change|votes=4|percentage=0.13}}
+{{Election box total no change|votes=3,133|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 8 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Ismael Luna|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Angel Sanchez|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 9 ===
+Incumbent Democrat [[Priscilla Prado]] is running for re-election. She faced Milwaukee school board member Mimi D. Reza in the Democratic primary. During the primary the two Democrats agreed on several issues, such as increasing funding for public schools, renewing the lapsed Knowles-Nelson Stewardship Fund, prohibiting local and state involvement with ICE, as well as protecting local communities from the harms of AI data centers. However, the two candidates diverged on the issue of how the state should regulate AI data centers.<ref>{{Cite web |last=Carlson |first=Grace |date=August 10, 2026 |title=Primary interview series: Reza challenges Prado in 9th AD Dem primary |url=https://www.wispolitics.com/2026/reza-challenges-prado-in-9th-ad-dem-primary/ |access-date=August 30, 2026 |website=[[WisPolitics]]}}</ref> The campaign also notably became a proxy for the feud between Prado and fellow Milwaukee legislator Sylvia Ortiz-Velez, as Reza's candidacy had been endorsed and promoted by Ortiz-Velez.<ref>{{Cite news |last=Kilmer |first=Graham |date=August 13, 2026 |title=Prado Defeats Primary Challenger |url=https://urbanmilwaukee.com/2026/08/12/prado-defeats-primary-challenger/ |access-date=August 30, 2026 |work=[[Urban Milwaukee]]}}</ref> Prado defeated Reza by 42-point margin. 
+
+Prado will face Republican college student Samuel Guerreo in the general election.
+{{Election box begin no change|title=District 9 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Priscilla Prado]] (incumbent)|votes=3,019|percentage=70.67}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Mimi D. Reza|votes=1,237|percentage=28.96}}
+{{Election box write-in with party link no change|votes=16|percentage=0.37}}
+{{Election box total no change|votes=4,272|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 9 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Priscilla Prado]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Samuel Guerreo|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 10 ===
+Incumbent Democrat [[Darrin Madison]] is running for re-election. He will face Green Party candidate Robert Longwell-Grice in the general election.
+{{Election box begin no change|title=District 10 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Darrin Madison]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Green Party (United States)|candidate=Robert Longwell-Grice|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 11 ===
+Incumbent Democrat [[Sequanna Taylor]] is running for re-election. She will face Republican Shandowlyon Reaves in the general election.
+{{Election box begin no change|title=District 11 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Sequanna Taylor]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Shandowlyon Reaves|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 12 ===
+[[File:2026 Wisconsin's 12th Assembly district Democratic primary election results by precinct.svg|thumb|321x321px|Precinct results:{{legend|#7996E2|Goodwin—50–60%}}
+{{legend|#6674DE|Goodwin—60–70%}}
+{{legend|#51C2C2|Roman—50–60%}}]]
+Incumbent Democrat [[Russell Goodwin]] is running for re-election. He faced local activist Jordan Roman in the Democratic primary. During the primary Goodwin, who has been characterized as a moderate throughout his first term, faced opposition from more liberal Democrats.<ref>{{Cite news |last=Kilmer |first=Graham |date=August 12, 2026 |title=Goodwin Hangs Onto Northwest Side Assembly Seat |url=https://urbanmilwaukee.com/2026/08/12/goodwin-hangs-onto-northwest-side-assembly-seat/ |access-date=August 30, 2026 |work=[[Urban Milwaukee]]}}</ref> He additionally drew criticism and lost support from LGBTQ+ rights groups for voting with Republicans on bills which would prohibit transgender students participation in school sports.<ref>{{Cite news |last=Redman |first=Henry |date=June 9, 2026 |title=Elections commission hears challenges to candidates’ ballot access |url=https://wisconsinexaminer.com/2026/06/09/elections-commission-hears-challenges-to-candidates-ballot-access/ |access-date=August 30, 2026 |work=[[Wisconsin Examiner]]}}</ref><ref>{{Cite news |last=Gunn |first=Erik |date=August 12, 2026 |title=State Legislature primaries set stage for November contests in Assembly, Senate |url=https://wisconsinexaminer.com/2026/08/12/state-legislature-primaries-set-stage-for-november-contests-in-assembly-senate/ |access-date=August 30, 2026 |work=[[Wisconsin Examiner]]}}</ref> The two candidates offered similar proposals to foster police-community relationships,<ref>{{Cite news |last=Mesa |first=Blaise |date=July 28, 2026 |title=Meet the candidates running to represent Assembly District 12 |url=https://www.jsonline.com/story/news/politics/elections/2026/07/28/district-12-primary-race-pits-two-democrats-against-each-other/90956060007/ |url-access=subscription |archive-url=https://web.archive.org/web/20260729164808/https://www.jsonline.com/story/news/politics/elections/2026/07/28/district-12-primary-race-pits-two-democrats-against-each-other/90956060007/ |archive-date=July 29, 2026 |access-date=August 30, 2026}}</ref> renew the lapsed Knowles-Nelson Stewardship Program, and oppose cooperation between [[United States Immigration and Customs Enforcement|ICE]] and local and state governments.<ref name=":0">{{Cite news |date=July 8, 2026 |title=Primary interview series: Goodwin, Roman differ on state surplus in 12 AD Dem primary |url=https://www.wispolitics.com/2026/primary-interview-series-goodwin-roman-differ-on-state-surplus-in-12-ad-dem-primary/ |access-date=August 30, 2026 |work=[[WisPolitics]]}}</ref> The two candidates, however, differed on several major issues which faced the legislature that term. One such issue was over a moratorium on the construction of AI data centers, with Goodwin opposing a moratorium and Roman supporting one. Another major area the candidates diverged was on the failed proposed budget-surplus deal, with Goodwin having voted in favor of the proposal, while Roman argued the proposal was imperfect and should have been renegotiated.<ref name=":0" /> On election night, Goodwin defeated Roman by an eight-point margin. Goodwin is running unopposed in the general election.
+{{Election box begin no change|title=District 12 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Russell Goodwin]] (incumbent)|votes=3,746|percentage=53.89}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Jordan Roman|votes=3,184|percentage=45.81}}
+{{Election box write-in with party link no change|votes=21|percentage=0.30}}
+{{Election box total no change|votes=6,951|percentage=100.0}}
+{{Election box end}}
+
+{{Election box begin no change|title=District 12 general election}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Russell Goodwin]] (incumbent)|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 13 ===
+[[File:2026 Wisconsin's 13th Assembly district Democratic primary election results by precinct.svg|thumb|Precinct results:{{legend|#7996E2|Zimmerman—50–60%}}
+{{legend|#6674DE|Zimmerman—60–70%}}
+{{legend|#584CDE|Zimmerman—70–80%}}
+{{legend|#51C2C2|Sanchez—50–60%}}
+{{legend|#2AACAC|Sanchez—60–70%}}{{legend|#808080|No votes}}]]
+Incumbent Democrat [[Robyn Vining]] has declined to seek re-election, instead running for state senate. Democrats David Sanchez and Amy Zimmerman ran to succeed her, with Zimmerman winning the nomination by a close three-point margin. Zimmerman will face Republican Mike Morgan in the general election.
+{{Election box begin no change|title=District 13 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Amy Zimmerman|votes=6,409|percentage=51.12}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=David Sanchez|votes=6,118|percentage=48.80}}
+{{Election box write-in with party link no change|votes=10|percentage=0.08}}
+{{Election box total no change|votes=12,537|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 13 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Amy Zimmerman|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Mike Morgan|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 14 ===
+Incumbent Democrat [[Angelito Tenorio]] is running for re-election. He will face Republican AmyRose Murphy in the general election.
+{{Election box begin no change|title=District 14 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Angelito Tenorio]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=AmyRose Murphy|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 15 ===
+Incumbent Republican [[Adam Neylon]] is running for re-election. He will face Democrat Stephen Tryon in the general election.
+{{Election box begin no change|title=District 15 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Adam Neylon]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Stephen Tryon|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 16 ===
+Incumbent Democrat [[Kalan Haywood]] is running for re-election. He will face Republican Alciro Deacon in the general election.
+{{Election box begin no change|title=District 16 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Kalan Haywood]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Alciro Deacon|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 17 ===
+Incumbent Democrat [[Supreme Moore Omokunde]] is running for re-election. He will face Republican Charlene Abughrin in the general election.
+{{Election box begin no change|title=District 17 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Supreme Moore Omokunde]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Charlene Abughrin|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 18 ===
+Incumbent Democrat [[Margaret Arney]] is running for re-election. She will face Republican Joel Richmond in the general election.
+{{Election box begin no change|title=District 18 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Margaret Arney]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Joel Richmond|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 19 ===
+
+[[File:2026 Wisconsin's 19th Assembly district Democratic primary election results by precinct.svg|thumb|388x388px|Results by precinct:
+{{legend|#7996E2|Clancy—50–60%}}
+{{legend|#6674DE|Clancy—60–70%}}
+{{legend|#584CDE|Clancy—70–80%}}
+{{legend|#51C2C2|Maniaci—50–60%}}
+{{legend|#2AACAC|Maniaci—60–70%}}
+{{legend|#808080|No votes}}]]
+
+Incumbent Democrat [[Ryan Clancy]] is running for re-election. He defeated Democrat Bridget Maniaci in the Democratic primary. Clancy will face Republican Yasmine B. Outlaw in the general election.
+{{Election box begin no change|title=District 19 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Ryan Clancy]] (incumbent)|votes=8,257|percentage=54.31}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Bridget Maniaci|votes=6,914|percentage=45.47}}
+{{Election box write-in with party link no change|votes=34|percentage=0.22}}
+{{Election box total no change|votes=15,205|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 19 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Ryan Clancy]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Yasmine B. Outlaw|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+{{Clear}}
+
+=== District 20 ===
+Incumbent Democrat [[Christine Sinicki]] is running for re-election. She will face Republican Kyle Cleary in the general election.
+{{Election box begin no change|title=District 20 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Christine Sinicki]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Kyle Cleary|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 21 ===
+[[File:2026 Wisconsin's 21st Assembly district Democratic primary election results by precinct.svg|thumb|282x282px|Precinct results:{{legend|#7996E2|Bukiewicz—50–60%}}
+{{legend|#6674DE|Bukiewicz—60–70%}}
+{{legend|#584CDE|Bukiewicz—70–80%}}
+{{legend|#51C2C2|Liners—50–60%}}
+{{legend|#2AACAC|Liners—60–70%}}
+{{legend|#808080|No votes}}]]
+Incumbent Republican [[Jessie Rodriguez]] has declined to seek re-election. Republican Dylan Pfaffenbach is running to succeed her. Two Democrats, union leader Dan J. Bukiewicz and former priest David Liners, are running for the Democratic nomination. Pfaffenbach will face the winner of the Democratic primary in the general election.
+{{Election box begin no change|title=District 21 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Dan J. Bukiewicz|votes=4,585|percentage=56.69}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=David Liners|votes=3,485|percentage=43.09}}
+{{Election box write-in with party link no change|votes=18|percentage=0.22}}
+{{Election box total no change|votes=8,088|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 21 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Dylan Pfaffenbach|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Dan J. Bukiewicz|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+{{Clear}}
+
+=== District 22 ===
+Incumbent Republican [[Paul Melotik]] is running for re-election. He will face Democrat Dana Glasstein in a rematch of the 2024 election.
+{{Election box begin no change|title=District 22 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Paul Melotik]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Dana Glasstein|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 23 ===
+Incumbent Democrat [[Deb Andraca]] is running for re-election. She will face Republican Aleaner Pabonnie.
+{{Election box begin no change|title=District 23 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Deb Andraca]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=John Belanger|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 24 ===
+Incumbent Republican [[Dan Knodl]] is running for re-election. He will face Democrat Matt Brown.
+{{Election box begin no change|title=District 24 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Dan Knodl]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Matt Brown|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 25 ===
+Incumbent Republican [[Paul Tittl]] is running for re-election. He will face Democrat Chris Able.
+{{Election box begin no change|title=District 25 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Paul Tittl]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Chris Able|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 26 ===
+Incumbent Democrat [[Joe Sheehan (politician)|Joe Sheehan]] is running for re-election. He will face Republican John Belanger.
+{{Election box begin no change|title=District 26 Republican primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=John Belanger|votes=2,080|percentage=63.45}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=James Brotz|votes=748|percentage=22.82}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Tyler Schneekloth|votes=444|percentage=13.55}}
+{{Election box write-in with party link no change|votes=6|percentage=0.18}}
+{{Election box total no change|votes=3,278|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 26 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Joe Sheehan (politician)|Joe Sheehan]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=John Belanger|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 27 ===
+Incumbent Republican [[Lindee Brill]] is running for re-election unopposed.
+{{Election box begin no change|title=District 27 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Lindee Brill]] (incumbent)|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 28 ===
+Incumbent Republican [[Robin Kreibich]] is running for re-election. He will face Democrat Robin Lillesve.
+{{Election box begin no change|title=District 28 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Robin Kreibich]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Robin Lillesve|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 29 ===
+Incumbent Republican [[Treig Pronschinske]] is running for re-election. He will face Democrat and former legislator [[Chris Danou]] in a rematch of the 2016 race in what was then the 92nd Assembly district.
+{{Election box begin no change|title=District 29 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Treig Pronschinske]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Chris Danou]]|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 30 ===
+Incumbent Republican [[Shannon Zimmerman]] is running for re-election. He will face Democrat and educator Kevin Knoke in the general election.
+{{Election box begin no change|title=District 30 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Shannon Zimmerman]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Kevin Knoke|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 31 ===
+Incumbent Republican [[Tyler August]] is running for re-election. He will face Democrat John Perryman in the general election.
+{{Election box begin no change|title=District 31 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Tyler August]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=John Perryman|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 32 ===
+Incumbent Republican [[Amanda Nedweski]] is running for re-election. She will face Democrat Greg Miller in the general election.
+{{Election box begin no change|title=District 32 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Amanda Nedweski]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Greg Miller|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 33 ===
+Incumbent Republican and Assembly speaker [[Robin Vos]] has declined to seek re-election. Republican and [[Union Grove, Wisconsin|Union Grove]] village president Steve Wicklund will face Democrat and business owner Maria Elena Bisabarros in the general election.
+{{Election box begin no change|title=District 33 Republican primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Steve Wicklund|votes=3,950|percentage=54.42}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Rick Stacey|votes=3,301|percentage=45.47}}
+{{Election box write-in with party link no change|votes=8|percentage=0.11}}
+{{Election box total no change|votes=7,259|percentage=100.0}}
+{{Election box end}}
+
+{{Election box begin no change|title=District 33 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Maria Elena Bisabarros|votes=2,924|percentage=61.73}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Rick Bailey|votes=1,807|percentage=38.15}}
+{{Election box write-in with party link no change|votes=6|percentage=0.13}}
+{{Election box total no change|votes=4,737|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 33 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Rick Stacey|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate= Maria Elena Bisabarros|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 34 ===
+Incumbent Republican [[Rob Swearingen]] is running for re-election. He will face Democrat Merlin Van Buren in a rematch of the 2012 race for this seat.
+{{Election box begin no change|title=District 34 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Rob Swearingen]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate= Merlin Van Buren|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 35 ===
+Incumbent Republican [[Calvin Callahan]] is running for re-election. He will face Democrat Elizabeth McCrank in a rematch of the 2024 race for this seat.
+{{Election box begin no change|title=District 35 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Calvin Callahan]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate= Elizabeth McCrank|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 36 ===
+Incumbent Republican [[Jeffrey Mursau]] is running for re-election. He will face Independent Shena Chapman in the general election.
+{{Election box begin no change|title=District 36 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Jeffrey Mursau]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Independent politician|candidate= Shena Chapman|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 37 ===
+Incumbent [[Mark Born]] is running for re-election. He faced Republican Steve Rydzewski in the primary, defeating him by 30-points. Born will face Democrat LaToya Bates in a rematch of the 2024 race for this seat.
+{{Election box begin no change|title=District 37 Republican primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Mark Born]] (incumbent)|votes=4,124|percentage=65.66}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Steve Rydzewski|votes=2,157|percentage=34.34}}
+{{Election box write-in with party link no change|votes=0|percentage=0.00}}
+{{Election box total no change|votes=6,281|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 37 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Mark Born]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate= LaToya Bates|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 38 ===
+Incumbent Republican [[William Penterman]] is running for re-election. He will face Democrat Terri Wenkman in the general election.
+{{Election box begin no change|title=District 38 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[William Penterman]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate= Terri Wenkman|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 39 ===
+Incumbent Republican [[Alex Dallman]] is running for re-election. He will face Democrat Michael Skivington in the general election.
+{{Election box begin no change|title=District 39 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Alex Dallman]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate= Michael Skivington|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 40 ===
+Incumbent Democrat [[Karen DeSanto]] is running for re-election. She will face Republican Julie Helmer in the general election.
+{{Election box begin no change|title=District 40 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Karen DeSanto]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Julie Helmer|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 41 ===
+Incumbent Republican [[Tony Kurtz]] is running for re-election. He will face Democrat Zach Commons in the general election.
+{{Election box begin no change|title=District 41 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Tony Kurtz]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate= Zach Commons|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 42 ===
+Incumbent Democrat [[Maureen McCarville]] is running for re-election. She will face Republican Keith F. Miller in the general election.
+{{Election box begin no change|title=District 42 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Maureen McCarville]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Keith F. Miller|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 43 ===
+Incumbent Democrat [[Brienne Brown]] is running for re-election. She will face Republican Paul McGraw in the general election.
+{{Election box begin no change|title=District 43 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Brienne Brown]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Keith F. Miller|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 44 ===
+Incumbent Democrat [[Ann Roe]] is running for re-election. She will face Republican Ron Woodman in the general election.
+{{Election box begin no change|title=District 44 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Ann Roe]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Ron Woodman|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 45 ===
+Incumbent Democrat [[Clinton Anderson (Wisconsin politician)|Clinton Anderson]] is running for re-election. He will face Republican Jocelyn Jordan in the general election.
+{{Election box begin no change|title=District 45 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Clinton Anderson (Wisconsin politician)|Clinton Anderson]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Jocelyn Jordan|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 46 ===
+Incumbent Democrat [[Joan Fitzgerald (politician)|Joan Fitzgerald]] is running for re-election. She will face Republican John Donahue in the general election.
+{{Election box begin no change|title=District 46 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Joan Fitzgerald (politician)|Joan Fitzgerald]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=John Donahue|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 47 ===
+Incumbent Democrat [[Randy Udell]] is running for re-election. He will face Republican Sandy Bakk in the general election.
+{{Election box begin no change|title=District 47 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Randy Udell]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Sandy Bakk|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 48 ===
+Incumbent Democrat [[Andrew Hysell]] is running for re-election. He will face Republican Mark Kjorlie in the general election.
+{{Election box begin no change|title=District 48 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Andrew Hysell]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Mark Kjorlie|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 49 ===
+Incumbent Republican [[Travis Tranel]] is running for re-election. He will face Democrat John Rindy in the general election.
+{{Election box begin no change|title=District 49 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Travis Tranel]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate= John Rindy|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 50 ===
+[[File:2026 Wisconsin's 50th Assembly district Democratic primary election results by precinct.svg|thumb|Precinct results:{{legend|#BDD3FF|Oemichen—30–40%}}{{legend|#A5B0FF|Oemichen—40–50%}}{{legend|#7996E2|Oemichen—50–60%}}{{legend|#6674DE|Oemichen—60–70%}}{{legend|#584CDE|Oemichen—70–80%}}{{legend|#3933E5|Oemichen—80–90%}}{{legend|#7DDDDD|Mittness—40–50%}}{{legend|#51C2C2|Mittness—50–60%}}{{legend|#2AACAC|Mittness—60–70%}}{{legend|#FFC5DA|Caves—30–40%}}{{legend|#FFAACC|Caves—40–50%}}]]
+Incumbent Democrat [[Jenna Jacobson]] declined to seek re-election, instead running for Wisconsin State Senate. Democrat Bill Oemichen defeated Josh Mittness and Bryna Caves and will face Republican Jon Aleckson in the general election.
+{{Election box begin no change|title=District 50 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Bill Oemichen|votes=5,058|percentage=50.47}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Josh Mittness|votes=3,089|percentage=30.82}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Bryna Caves|votes=1,869|percentage=18.65}}
+{{Election box write-in with party link no change|votes=6|percentage=0.06}}
+{{Election box total no change|votes=10,022|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 50 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Bill Oemichen|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Jon Aleckson|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}{{Clear}}
+
+=== District 51 ===
+Incumbent Republican [[Todd Novak]] is running for re-election. He will face Democrat Ben Gruber and [[American Solidarity Party|American Solidarity]] candidate Nathan Tataje in the general election.
+{{Election box begin no change|title=District 51 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Todd Novak]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate= Ben Gruber|votes=|percentage=}}
+{{Election box candidate with party link no change|party=American Solidarity Party|candidate= Nathan Tataje|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 52 ===
+Incumbent Democrat [[Lee Snodgrass]] is running for re-election. She will face Republican Reive Pullen in the general election.
+{{Election box begin no change|title=District 52 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Lee Snodgrass]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Reive Pullen|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 53 ===
+Incumbent Republican [[Dean Kaufert]] has declined to seek re-election. Republican David Daniels will face Democrat Becky Nichols and independent Rachael Dowling in the general election.
+{{Election box begin no change|title=District 53 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=David Daniels|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Independent politician|candidate=Rachael Dowling|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Becky Nichols|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 54 ===
+Incumbent Democrat [[Lori Palmeri]] is running for re-election. She will face Republican Tim Paterson in the general election in a rematch of the 2024 race.
+{{Election box begin no change|title=District 54 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Lori Palmeri]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Tim Paterson|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 55 ===
+Incumbent Republican [[Nate Gustafson]] is running for re-election. He will face Democrat Alex Corrigan in the general election.
+{{Election box begin no change|title=District 55 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Nate Gustafson]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Alex Corrigan|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 56 ===
+Incumbent Republican [[Dave Murphy (politician)|Dave Murphy]] has declined to seek re-election. Republican Anthony Phillips will face Democrat Grace Abitz, who defeated Shawna Riley in the Democratic primary, in the general election.
+{{Election box begin no change|title=District 56 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Grace Abitz|votes=3,251|percentage=58.94}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Shawna Riley|votes=2,264|percentage=41.04}}
+{{Election box write-in with party link no change|votes=1|percentage=0.02}}
+{{Election box total no change|votes=5,516|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 56 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Anthony Phillips|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Grace Abitz|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 57 ===
+Incumbent Republican [[Kevin David Petersen]] has declined to seek re-election. Republican candidate and dairy farmer Kevin Krentz defeated salesperson Ed Delgado, former representative and perennial candidate [[William Lorge|Bill Lorge]], and 2024 independent candidate Dylan Testin in the Republican primary. Krentz will face Democratic candidate and bartender Joey Marschall in the general election.
+{{Election box begin no change|title=District 57 Republican primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Kevin Krentz|votes=5,120|percentage=55.72}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Dylan Testin|votes=2,396|percentage=26.08}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[William Lorge|Bill Lorge]]|votes=870|percentage=9.47}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Ed Delgado|votes=799|percentage=8.70}}
+{{Election box write-in with party link no change|votes=3|percentage=0.03}}
+{{Election box total no change|votes=9,188|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 57 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Kevin Krentz|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Joey Marschall|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 58 ===
+Incumbent Republican [[Rick Gundrum]] has declined to seek re-election. Republican Bernie Newman faced and defeated Chris Bossert in the Republican primary, Newman will face Democrat Dennis D. Degenhardt in the primary.
+{{Election box begin no change|title=District 58 Republican primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Bernie Newman|votes=4,284|percentage=59.52}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Chris Bossert|votes=2,909|percentage=40.41}}
+{{Election box write-in with party link no change|votes=5|percentage=0.07}}
+{{Election box total no change|votes=7,198|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 58 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Bernie Newman|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Dennis D. Degenhardt|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 59 ===
+Incumbent Republican [[Robert Brooks (Wisconsin politician)|Robert Brooks]] has declined to seek re-election. Republican Bradley Petersen will face Democrat Jack Holzman in the general election.
+{{Election box begin no change|title=District 59 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Bradley Petersen|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Jack Holzman|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 60 ===
+Incumbent Republican [[Jerry L. O'Connor]] has declined to seek re-election. Republican Marty Ryan will face independent Tiffany Brault in the general election.
+{{Election box begin no change|title=District 60 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Marty Ryan|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Independent politician|candidate= Tiffany Brault|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 61 ===
+
+[[File:2026 Wisconsin's 61st Assembly district Democratic primary election results by precinct.svg|thumb|284x284px|Primary results by precinct:
+{{legend|#A5B0FF|Brist—40–50%}}
+{{legend|#7996E2|Brist—50–60%}}
+{{legend|#7DDDDD|Chambers—40–50%}}
+{{legend|#51C2C2|Chambers—50–60%}}
+{{legend|#D2B1D9|Tie—43.51%}}
+{{legend|#808080|No Votes}}]]
+
+Incumbent Republican [[Bob Donovan]] is running for re-election. He will face Democrat Ben Brist in the general election. Brist defeated Lawanda Chambers and Brian Bock in the Democratic primary.
+{{Election box begin no change|title=District 61 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Ben Brist|votes=3,605|percentage=44.07}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Lawanda Chambers|votes=3,077|percentage=37.62}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Brian Bock|votes=1,489|percentage=18.20}}
+{{Election box write-in with party link no change|votes=9|percentage=0.11}}
+{{Election box total no change|votes=8,180|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 61 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Bob Donovan]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Ben Brist|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 62 ===
+Incumbent Democrat [[Angelina Cruz]] is running for re-election. She will face Republican Mike Bellagio.
+{{Election box begin no change|title=District 62 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Angelina Cruz]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Mike Bellagio|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 63 ===
+Incumbent Republican [[Robert Wittke]] is running for re-election. He will face Democrat Eddie Phanichkul in the general election.
+{{Election box begin no change|title=District 63 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Robert Wittke]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Eddie Phanichkul|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 64 ===
+Incumbent Democrat [[Tip McGuire]] is running for re-election. He will face four-time candidate for this district Ed Hibsch in the general election.
+{{Election box begin no change|title=District 62 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Tip McGuire]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Ed Hibsch|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 65 ===
+Incumbent Democrat [[Ben DeSmidt]] is running for re-election. He will face Republican Valerie Kretchmer in the general election.
+{{Election box begin no change|title=District 65 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Ben DeSmidt]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Valerie Kretchmer|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 66 ===
+Incumbent Democrat and minority leader [[Greta Neubauer]] is running for re-election. She will face Republican Gina Cefalu Paulick in the general election.
+{{Election box begin no change|title=District 66 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Greta Neubauer]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Gina Cefalu Paulick|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 67 ===
+Incumbent Republican [[David Armstrong (Wisconsin politician)|David Armstrong]] is running for re-election. He will face Democrat Indiana Thompson in the general election.
+{{Election box begin no change|title=District 67 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[David Armstrong (Wisconsin politician)|David Armstrong]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Indiana Thompson|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 68 ===
+Incumbent Republican [[Rob Summerfield]] is running for re-election. He will face Elisha King in the general election.
+{{Election box begin no change|title=District 68 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Rob Summerfield]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Elisha King|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 69 ===
+Incumbent Republican [[Karen Hurd]] is running for re-election. She will face Democrat Roger Hall and independent Josh Kelley in a rematch of the 2024 election.
+{{Election box begin no change|title=District 68 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Karen Hurd]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Roger Hall|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Independent politician|candidate=Josh Kelley|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 70 ===
+Incumbent Republican [[Nancy VanderMeer]] is running for re-election. She will face Democratic candidate and author [[Stephanie Stuve-Bodeen]].
+{{Election box begin no change|title=District 70 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Nancy VanderMeer]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Stephanie Stuve-Bodeen]]|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 71 ===
+Incumbent Democrat [[Vinnie Miresse]] is running for re-election. He will face Republican Jeff Disher in the general election.
+{{Election box begin no change|title=District 71 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Vinnie Miresse]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Jeff Disher|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 72 ===
+Incumbent Republican [[Scott Krug]] is running for re-election. He will face Democrat Christine Maltese in the general election.
+{{Election box begin no change|title=District 72 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Scott Krug]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Christine Maltese|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 73 ===
+Incumbent Democrat [[Angela Stroud]] is running for re-election. She will face Republican Frank Kostka in a rematch of the 2024 election.
+{{Election box begin no change|title=District 71 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Angela Stroud]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Frank Kostka|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 74 ===
+[[File:2026_Wisconsin's_74th_Assembly_district_Republican_primary_election_results_by_precinct.svg|thumb|Precinct results:{{legend|#E27F7F|Green—50–60%}}
+{{legend|#D75D5D|Green—60–70%}}
+{{legend|#D72F30|Green—70–80%}}
+{{legend|#C21B18|Green—80–90%}}
+{{legend|#A80000|Green—90–100%}}
+{{legend|#FFB380|Harbridge—50–60%}}
+{{legend|#FF9955|Harbridge—60–70%}}
+{{legend|#FF7F2A|Harbridge—70–80%}}
+{{legend|#AE8BB1|Tie—50%}}]]
+Incumbent Republican [[Chanz Green]] is running for re-election. He defeated Republican Scott Harbridge by a 30-point margin in the primary. Green will face Democrat Paul Johnson in the general election.
+{{Election box begin no change|title=District 74 Republican primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Chanz Green]] (incumbent)|votes=6,578|percentage=63.34}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Scott Harbridge|votes=3,797|percentage=36.56}}
+{{Election box write-in with party link no change|votes=10|percentage=0.10}}
+{{Election box total no change|votes=10,365|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 74 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Chanz Green]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Paul Johnson|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 75 ===
+Incumbent Republican [[Duke Tucker]] is running for re-election. He will face Democrat Keith Mogel in the general election.
+{{Election box begin no change|title=District 75 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Duke Tucker]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Keith Mogel|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 76 ===
+[[File:2026 Wisconsin's 76th Assembly district Democratic primary election results by precinct.svg|thumb|374x374px|Results by precinct:
+{{legend|#DFEEFF|Martinez-Rutherford—20-30%}}
+{{legend|#BDD3FF|Martinez-Rutherford—30–40%}}
+{{legend|#A5B0FF|Martinez-Rutherford—40–50%}}
+{{legend|#FFE0EA|Bennett—30–40%}}
+{{legend|#FFC5DA|Bennett—30–40%}}
+{{legend|#FFAACC|Bennett—40–50%}}
+{{legend|#D0F9F9|Ben-Ami—20-30%}}
+{{legend|#ACF2F2|Ben-Ami—30–40%}}
+{{legend|#EFE7F5|Martinez-Rutherford–Ben-Ami tie—26.63%}}]]
+
+Incumbent Democrat [[Francesca Hong]] declined to seek re-election, instead seeking the Democratic nomination for governor. Madison District 15 Alderwoman [[Dina Nina Martinez-Rutherford]] defeated former District 8 Alderwoman Juliana Bennett, policy director to Assistant Assembly Minority Leader [[Kalan Haywood]] Isaia Ben-Ami, activist Tony Castañeda, and journalist Zoe Sullivan in the primary election and will face Republican Nina Chat.<ref>{{Cite news |last=Nururdin |first=Enjoyiana |date=19 June 2026 |title=Candidates for Francesca Hong's Assembly seat explain their views |url=https://captimes.com/news/government/candidates-for-francesca-hongs-assembly-seat-explain-their-views/article_6f017b78-e9e2-4265-b153-5b791e7ccd7b.html |url-status=live |archive-url=https://web.archive.org/web/20260819010040/https://captimes.com/news/government/candidates-for-francesca-hongs-assembly-seat-explain-their-views/article_6f017b78-e9e2-4265-b153-5b791e7ccd7b.html |archive-date=19 August 2026 |access-date=18 August 2026 |website=[[The Capital Times]]}}</ref><ref>{{Cite news |last=Hans |first=Kat |date=12 August 2026 |title=Dina Nina Martinez-Rutherford wins Democratic primary for Madison Assembly seat |url=https://isthmus.com/news/news/dina-nina-martinez-rutherford-wins-democratic-primary-for-Assembly/ |url-status=live |archive-url=https://web.archive.org/web/20260819010044/https://isthmus.com/news/news/dina-nina-martinez-rutherford-wins-democratic-primary-for-Assembly/ |archive-date=19 August 2026 |access-date=18 August 2026 |website=[[Isthmus (newspaper)]]}}</ref><ref>{{Cite web |date=18 August 2026 |title=2026 Partisan Primary - DEM Representative to the Assembly District 76 - Votes by Precinct |url=https://elections.countyofdane.com/Precincts-Result/194/0065 |url-status=live |archive-url=https://web.archive.org/web/20260819011033/https://elections.countyofdane.com/Precincts-Result/194/0065 |archive-date=19 August 2026 |access-date=18 August 2026 |website=County of Dane, Wisconsin}}</ref>
+
+{{Election box begin no change|title=District 76 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Dina Nina Martinez-Rutherford]]|votes=6,170|percentage=29.42}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Juliana Bennett|votes=5,668|percentage=27.03}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Isaia Ben-Ami|votes=4,573|percentage=21.81}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Tony Castañeda|votes=3,213|percentage=15.32}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Zoe Sullivan|votes=1,313|percentage=6.26}}
+{{Election box write-in with party link no change|votes=33|percentage=0.16}}
+{{Election box total no change|votes=20,970|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 76 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Dina Nina Martinez-Rutherford]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Nina Chat|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}{{Clear}}
+
+=== District 77 ===
+Incumbent Democrat [[Renuka Mayadev]] is running for re-election. She will face Republican Jane McCormick in the general election.
+{{Election box begin no change|title=District 77 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Renuka Mayadev]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Jane McCormick|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 78 ===
+Incumbent Democrat [[Shelia Stubbs]] is running for re-election. She will face Republican Henry Johnson in the general election.
+{{Election box begin no change|title=District 78 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Shelia Stubbs]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Henry Johnson|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 79 ===
+Incumbent Democrat [[Lisa Subeck]] is running for re-election. She will face Republican John Fons in the general election.
+{{Election box begin no change|title=District 79 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Lisa Subeck]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=John Fons|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 80 ===
+Incumbent Democrat [[Mike Bare]] is running for re-election. He will face Republican Simran Arora in the general election.
+{{Election box begin no change|title=District 80 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Mike Bare]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Simran Arora|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 81 ===
+Incumbent Democrat [[Alex Joers]] is running for re-election. He will face Republican Mark S. Maier in the general election.
+{{Election box begin no change|title=District 81 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Alex Joers]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Mark S. Maier|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 82 ===
+Incumbent Republican [[Scott Allen (politician)|Scott Allen]] declined to seek re-election. Republican Bryson Reyes will face Democrat Rico Comancho in the general election.
+{{Election box begin no change|title=District 82 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Bryson Reyes|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Rico Comancho|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 83 ===
+Incumbent Republican [[Dave Maxey]] is running for re-election unopposed.
+{{Election box begin no change|title=District 83 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Dave Maxey]] (incumbent)|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 84 ===
+Incumbent Republican [[Chuck Wichgers]] is running for re-election unopposed.
+{{Election box begin no change|title=District 84 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Chuck Wichgers]] (incumbent)|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 85 ===
+Incumbent Republican [[Patrick Snyder]] is running for re-election. He will face Democrat John Kroll in the general election.
+{{Election box begin no change|title=District 85 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Patrick Snyder]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=John Kroll|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 86 ===
+Incumbent Republican [[John Spiros]] is running for re-election. He will face Democrat Andy Wuethrich in the general election.
+{{Election box begin no change|title=District 86 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[John Spiros]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Andy Wuethrich|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 87 ===
+Incumbent Republican [[Brent Jacobson]] is running for re-election. He will face Democrat Bob Look in the general election.
+{{Election box begin no change|title=District 87 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Brent Jacobson]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Bob Look|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 88 ===
+Incumbent Republican [[Ben Franklin (Wisconsin politician)|Ben Franklin]] is running for re-election. He will face Democrat Brandy Tollefson in the general election.
+{{Election box begin no change|title=District 88 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Ben Franklin (Wisconsin politician)|Ben Franklin]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Brandy Tollefson|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 89 ===
+Incumbent Democrat [[Ryan Spaude]] is running for re-election. He will face Republican Bobby Lindsey in the general election.
+{{Election box begin no change|title=District 89 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Ryan Spaude]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Bobby Lindsey|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 90 ===
+Incumbent Democrat [[Amaad Rivera-Wagner]] is running for re-election. He will face Republican Jessica Henderson in a rematch of the 2024 election.
+{{Election box begin no change|title=District 90 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Amaad Rivera-Wagner]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Jessica Henderson|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 91 ===
+Incumbent Democrat [[Jodi Emerson]] is running for re-election. She will face Republican Bruce Stabenow in the general election.
+{{Election box begin no change|title=District 91 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Jodi Emerson]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Bruce Stabenow|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 92 ===
+Incumbent Republican [[Clint Moses]] is running for re-election. He will face Democrat Jeremiah Fredrickson, who defeated candidate Mel Martin in the Democratic primary.
+{{Election box begin no change|title=District 92 Democratic primary<ref name="primaryresults"/>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Jeremiah Fredrickson|votes=4,955|percentage=79.19}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Mel M. Martin|votes=1,295|percentage=20.70}}
+{{Election box write-in with party link no change|votes=7|percentage=0.11}}
+{{Election box total no change|votes=6,257|percentage=100.0}}
+{{Election box end}}
+{{Election box begin no change|title=District 92 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Clint Moses]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Jeremiah Fredrickson|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 93 ===
+Incumbent Democrat [[Christian Phelps]] is running for re-election. He will face Republican Michael Ayala in the general election.
+{{Election box begin no change|title=District 93 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Christian Phelps]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Michael Ayala|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 94 ===
+Incumbent Democrat [[Steve Doyle (politician)|Steve Doyle]] is running for re-election. He will face Republican Keith Purnell in the general election.
+{{Election box begin no change|title=District 94 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Steve Doyle (politician)|Steve Doyle]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Keith Purnell|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 95 ===
+Incumbent Democrat [[Jill Billings]] is running for re-election. She will face Republican Cedric Schnitzler and independent candidate Paul Michael Weber in the general election.
+{{Election box begin no change|title=District 95 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Jill Billings]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Cedric Schnitzler|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Independent politician|candidate=Paul Michael Weber|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 96 ===
+Incumbent Democrat [[Tara Johnson]] is running for re-election. She will face Republican Jim Green in the general election.
+{{Election box begin no change|title=District 96 general election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Tara Johnson]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Jim Green|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 97 ===
+Incumbent Republican [[Cindi Duchow]] is running for re-election unopposed.
+{{Election box begin no change|title=District 97 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Cindi Duchow]] (incumbent)|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 98 ===
+Incumbent Republican [[Jim Piwowarczyk]] is running for re-election. He will face Democrat Matt Philibert in the general election.
+{{Election box begin no change|title=District 98 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Jim Piwowarczyk]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Matt Philibert|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+=== District 99 ===
+Incumbent Republican [[Barbara Dittrich]] is running for re-election unopposed.
+{{Election box begin no change|title=District 99 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Barbara Dittrich]] (incumbent)|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}
+
+== See also ==
+
+* [[Redistricting in Wisconsin]]
+** ''[[Clarke v. Wisconsin Elections Commission]]''
+* [[2026 Wisconsin elections]]
+** [[2026 Wisconsin gubernatorial election]]
+** [[2026 Wisconsin Attorney General election]]
+** [[2026 Wisconsin Senate election]]
+** [[2026 United States House of Representatives elections in Wisconsin]]
+* [[2026 United States elections]]
+* [[Elections in Wisconsin]]
+* [[Wisconsin State Assembly]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 1st district candidates'''
+*[https://www.joelkitchens.com/ Joel Kitchens (R)]
+*[https://paplhamforassembly.com/ Renee Paplham (D)]
+'''Official campaign websites for 2nd district candidates'''
+*[https://aliciasaundersforwisco.com/ Alicia Saunders (D)]
+*[https://www.votesortwell.com/ Shae Sortwell (R)]
+'''Official campaign websites for 3rd district candidates'''
+*[https://www.goodwinforwi.com/ Michael Goodwin (D)]
+*[http://rontuslerforassembly.com/ Ron Tusler (R)]
+'''Official campaign websites for 5th district candidates'''
+*[https://www.joygoeben.com/ Joy Goeben (R)]
+*[https://www.justinschumacherforwisconsin.org/ Justin Schumacher (D)]
+*[https://www.schupbachwi.com/ David Schupbach (G)]
+'''Official campaign websites for 6th district candidates'''
+*[https://elijahbehnke.com/ Elijah Behnke (R)]
+'''Official campaign websites for 7th district candidates'''
+*[https://www.karenforassembly.com/ Karen Kirsch (D)]
+*[https://www.leewhitingforassembly.com/ Lee Whiting (R)]
+'''Official campaign websites for 8th district candidates'''
+*[https://www.ismaelluna.com/ Ismael Luna (D)]
+'''Official campaign websites for 9th district candidates'''
+*[https://guerreroforwisconsin.com/ Samuel Guerrero (R)]
+*[https://www.priscillaforassembly.com/ Priscilla Prado (D)]
+'''Official campaign websites for 10th district candidates'''
+*[https://rob4thepeople.carrd.co/ Robert Longwell-Grice (G)]
+*[https://www.darrinmadison.com/ Darrin Madison Jr. (D)]
+'''Official campaign websites for 11th district candidates'''
+*[https://www.shandowlyon4wi.com/ Shandowlyon Reaves (R)]
+*[https://www.vote4sequannataylor.org/ Sequanna Taylor (D)]
+'''Official campaign websites for 12th district candidates'''
+*[https://www.goodwinforassembly.com/ Russell Goodwin (D)]
+'''Official campaign websites for 13th district candidates'''
+*[https://www.mikemorganwi.com/ Mike Morgan (R)]
+*[https://www.amyforwi.com/ Amy Zimmerman (D)]
+'''Official campaign websites for 14th district candidates'''
+*[https://www.angelitotenorio.com/ Angelito Tenorio (D)]
+'''Official campaign websites for 15th district candidates'''
+*[https://www.adamneylon.com/ Adam Neylon (R)]
+*[https://stephentryon4wisconsin.com/ Stephen Tryon (D)]
+'''Official campaign websites for 16th district candidates'''
+*[https://www.deaconforwi.com/ Alciro Deacon (R)]
+*[https://haywoodforwi.com/ Kalan Haywood (D)]
+'''Official campaign websites for 17th district candidates'''
+*[https://www.supremeforassembly.com/ Supreme Moore Omokunde (D)]
+'''Official campaign websites for 18th district candidates'''
+*[https://www.votearney.com/ Margaret Arney (D)]
+*[https://joelrichmondforassembly.com/ Joel Richmond (R)]
+'''Official campaign websites for 19th district candidates'''
+*[https://www.clancyforassembly.com/ Ryan Clancy (D)]
+*[https://www.outlaw.vote/ Yasmine Outlaw (R)]
+'''Official campaign websites for 20th district candidates'''
+*[https://www.clearyforwisconsin.com/ Kyle Cleary (R)]
+*[https://www.votesinicki.org/ Christine Sinicki (D)]
+'''Official campaign websites for 21st district candidates'''
+*[https://www.danbukiewicz.com/ Dan Bukiewicz (D)]
+*[https://www.dylanforassembly.com/ Dylan Pfaffenbach (R)]
+'''Official campaign websites for 22nd district candidates'''
+*[https://www.danaforwi.com/ Dana Glasstein (D)]
+*[https://melotikforassembly.com/ Paul Melotik (R)]
+'''Official campaign websites for 23rd district candidates'''
+*[https://www.debforwi.com/ Deb Andraca (D)]
+'''Official campaign websites for 24th district candidates'''
+*[https://www.mattforwisconsin.com/ Matt Brown (D)]
+*[https://www.danknodl.org/ Dan Knodl (R)]
+'''Official campaign websites for 25th district candidates'''
+*[https://able.vote/ Christopher Able (D)]
+*[https://www.tittlassembly.com/ Paul Tittl (R)]
+'''Official campaign websites for 26th district candidates'''
+*[https://www.belangerforassembly.com/ John Belanger (R)]
+*[https://sheehanforassembly.com/ Joe Sheehan (D)]
+'''Official campaign websites for 27th district candidates'''
+*[https://www.lindeeforwiassembly.com/ Lindee Brill (R)]
+'''Official campaign websites for 28th district candidates'''
+*[https://www.kreibichforassembly.com/ Rob Kreibich (R)]
+*[https://www.robin4wisconsin.com/ Robin Lillesve (D)]
+'''Official campaign websites for 29th district candidates'''
+*[http://www.treigpronschinske.com/ Treig Pronschinske (R)]
+'''Official campaign websites for 30th district candidates'''
+*[https://www.kevinknoke.com/ Kevin Knoke (D)]
+*[http://www.shannonzimmerman.com/ Shannon Zimmerman (R)]
+'''Official campaign websites for 31st district candidates'''
+*[https://tyleraugust.com/ Tyler August (R)]
+*[https://perryman4assembly.com/ John Perryman (D)]
+'''Official campaign websites for 32nd district candidates'''
+*[https://gregmiller32assembly.com/ Greg Miller (D)]
+*[https://www.nedweski4assembly.com/ Amanda Nedweski (R)]
+'''Official campaign websites for 33rd district candidates'''
+*[https://bisabarrosforassembly33.com/ Maria Elena Bisabarros (D)]
+*[https://wicklundforassembly.com/ Steve Wicklund (R)]
+'''Official campaign websites for 34th district candidates'''
+*[https://www.robswearingen.com/ Rob Swearingen (R)]
+*[https://www.vanburen4wi.com/ Merlin Van Buren (D)]
+'''Official campaign websites for 35th district candidates'''
+*[https://www.callahanforwisconsin.com/ Calvin Callahan (R)]
+*[https://www.mccrankforthepeople.com/ Elizabeth McCrank (D)]
+'''Official campaign websites for 36th district candidates'''
+*[https://www.chapmanforassembly.org/ Shena Chapman (I)]
+'''Official campaign websites for 37th district candidates'''
+*[https://www.latoyabates.com/ LaToya Bates (D)]
+*[http://www.votemarkborn.com/ Mark Born (R)]
+'''Official campaign websites for 38th district candidates'''
+*[https://www.voteterriwenkman.com/ Terri Wenkman (D)]
+'''Official campaign websites for 39th district candidates'''
+*[https://alexdallman.com/ Alex Dallman (R)]
+*[https://www.skivington4wi.com/ Michael Skivington (D)]
+'''Official campaign websites for 40th district candidates'''
+*[https://karendesantoforassembly.com/ Karen DeSanto (D)]
+*[https://helmerforassembly.com/ Julie Helmer (R)]
+'''Official campaign websites for 41st district candidates'''
+*[https://kurtzforassembly.com/ Tony Kurtz (R)]
+'''Official campaign websites for 42nd district candidates'''
+*[https://www.mccarville4assembly.com/ Maureen McCarville (D)]
+*[https://www.keithmillerforassembly.com/ Keith Miller (R)]
+'''Official campaign websites for 43rd district candidates'''
+*[https://brienneforwisconsin.com/ Brienne Brown (D)]
+*[https://votepaulmcgraw.com/ Paul McGraw (R)]
+'''Official campaign websites for 44th district candidates'''
+*[https://www.annroeforwi.org/ Ann Roe (D)]
+*[https://ronwoodman.com/ Ron Woodman (R)]
+'''Official campaign websites for 45th district candidates'''
+*[https://www.clintonforassembly.com/ Clinton Anderson (D)]
+'''Official campaign websites for 46th district candidates'''
+*[https://www.votejohndonohue.com/ John Donohue (R)]
+*[https://www.joanfitzgeraldforassembly.com/ Joan Fitzgerald (D)]
+'''Official campaign websites for 47th district candidates'''
+*[https://www.udellforassembly.com/ Randy Udell (D)]
+'''Official campaign websites for 48th district candidates'''
+*[https://hysellforassembly.com/ Andrew Hysell (D)]
+*[https://markkjorlie.com/ Mark Kjorlie (R)]
+'''Official campaign websites for 49th district candidates'''
+*[https://www.johnrindyforwisconsin.com/ John Rindy (D)]
+*[https://travistranel.com/ Travis Tranel (R)]
+'''Official campaign websites for 50th district candidates'''
+*[https://www.jonaleckson.com/ Jon Aleckson (R)]
+*[https://www.billforwisconsinassembly.com/ Bill Oemichen (D)]
+'''Official campaign websites for 51st district candidates'''
+*[https://www.ben-gruber.com/ Ben Gruber (D)]
+*[https://www.novakforwisconsin.com/ Todd Novak (R)]
+*[https://www.tatajeforassembly.com/ Nathan Tataje (ASP)]
+'''Official campaign websites for 52nd district candidates'''
+*[https://pullen4wi.com/ Reive Pullen (R)]
+*[https://www.votesnodgrass.com/ Lee Snodgrass (D)]
+'''Official campaign websites for 53rd district candidates'''
+*[https://daviddanielsforassembly.com/ David Daniels (R)]
+*[https://www.dowlingforassembly.com/ Rachael Dowling (I)]
+*[https://www.beckynicholsforassembly.com/ Becky Nichols (D)]
+'''Official campaign websites for 54th district candidates'''
+*[https://www.palmeriforassembly.com/ Lori Palmeri (D)]
+*[https://www.timpatersonforassembly.com/ Tim Paterson (R)]
+'''Official campaign websites for 55th district candidates'''
+*[https://www.alexfor55th.com/ Alex Corrigan (D)]
+*[https://www.gus4.us/ Nate Gustafson (R)]
+'''Official campaign websites for 56th district candidates'''
+*[https://www.graceabitz.com/ Grace Abitz (D)]
+*[https://phillipsforwisconsin.com/ Anthony Phillips (R)]
+'''Official campaign websites for 57th district candidates'''
+*[https://www.krentzforassembly.com/ Kevin Krentz (R)]
+*[https://www.joey4wisconsin.com/ Joey Marschall (D)]
+'''Official campaign websites for 58th district candidates'''
+*[https://bernienewmanforwi.com/ Bernie Newman (R)]
+'''Official campaign websites for 59th district candidates'''
+*[https://www.jackforwi.com/ Jack Holzman (D)]
+*[https://votebradleypetersen.com/ Bradley Petersen (R)]
+'''Official campaign websites for 60th district candidates'''
+*[https://www.tiffanybraultforwi.com/ Tiffany Brault (I)]
+*[https://martyforassembly.com/ Marty Ryan (R)]
+'''Official campaign websites for 61st district candidates'''
+*[https://www.bristforassembly.com/ Ben Brist (D)]
+*[https://www.donovanforassembly.com/ Bob Donovan (R)]
+'''Official campaign websites for 63rd district candidates'''
+*[https://www.eddieforwi.com/ Eddie Phanichkul (D)]
+*[https://wittkeforassembly.com/ Robert Wittke (R)]
+'''Official campaign websites for 64th district candidates'''
+*[https://tipmcguire.com/ Tip McGuire (D)]
+'''Official campaign websites for 65th district candidates'''
+*[https://www.benforwisconsin.com/ Ben DeSmidt (D)]
+'''Official campaign websites for 66th district candidates'''
+*[https://votegreta.com/ Greta Neubauer (D)]
+*[https://www.voteginapaulick.com/ Gina Cefalu Paulick (R)]
+
+{{div col end}}
+
+{{2026 United States elections}}
+
+[[Category:Wisconsin State Assembly elections]]
+[[Category:2026 Wisconsin elections]]
+[[Category:2026 state legislature elections in the United States|Wisconsin Assembly]]
+[[Category:Long stubs with short prose]]

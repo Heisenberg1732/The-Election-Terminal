@@ -163,7 +163,7 @@ def build_inventory(*, static: Path = STATIC, data_dir: Path = DATA_DIR, include
     # files on disk that nothing references (possibly stale; reported, never touched)
     referenced = {k for k in assets}
     on_disk = [f"/static/{p.relative_to(static).as_posix()}" for p in (static / "images").rglob("*") if p.is_file() and p.suffix.lower() in (".png", ".jpg", ".jpeg", ".webp")
-               and any(part.endswith(("_candidates", "_leaders")) or part in ("vietnam", "us_2027_governor") for part in p.relative_to(static / "images").parts)]
+               and any(part.endswith(("_candidates", "_leaders")) or part in ("us_2027_governor",) for part in p.relative_to(static / "images").parts)]
     unreferenced = sorted(set(on_disk) - referenced)
     return {"references": entries, "assets": assets, "unreferenced": unreferenced}
 

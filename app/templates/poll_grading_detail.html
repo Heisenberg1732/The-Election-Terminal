@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block title %}{{ pollster.name }} — Poll Grading — 2026 Midterms{% endblock %}
+{% block content %}
+  <div class="polls-page poll-grading-page">
+    <div class="race-polling-page-nav"><a class="back-link" href="/polls/grading">&larr; Back to Poll Grading</a></div>
+    <h1>{{ pollster.name }}</h1>
+    <p class="hint">
+      Identity source: {{ pollster.source }}{% if pollster.source_id %} (id {{ pollster.source_id }}){% endif %}.
+      {% if pollster.aapor_roper is not none %}{{ 'Member' if pollster.aapor_roper else 'Not a member' }} of the AAPOR Transparency Initiative or Roper Center, as published by the source — a disclosure signal, not an accuracy rating.{% endif %}
+      {% if pollster.active is not none %}{{ 'Still publishing polls.' if pollster.active else 'Appears to have stopped publishing polls.' }}{% endif %}
+    </p>
+    {% if version %}<p class="hint">Ratings version {{ version.id }} through {{ version.cutoff.strftime('%b %d, %Y') }}. {{ version.data_note }}</p>{% endif %}
+
+    <h2 class="race-polling-section-heading">Rating across all U.S. elections</h2>
+    <div class="race-polling-table-wrap">
+      <table class="race-polling-table poll-grading-table" id="poll-grading-ratings">
+        <thead><tr><th>Grade</th><th>Confidence</th><th>Avg miss (pts)</th><th>Median miss</th><th>RMS miss</th><th>Political lean</th><th>Surveys</th><th>Contests</th><th>Cycles</th><th>Weight</th></tr></thead>
+        <tbody>
+          {% for r in ratings %}
+          <tr>
+            <td>{% if r.grade %}<strong class="poll-grade" title="{{ grade_meaning[r.grade] }}">{{ '%.2f' % r.grade_score }}</strong> <span class="poll-grade-meaning" title="{{ grade_meaning[r.grade] }}">{{ {5: 'Strongest', 4: 'Above avg', 3: 'Average', 2: 'Below avg', 1: 'Weakest'}[r.grade] }}</span>{% else %}Not yet graded{% endif %}</td>
+            <td>{{ {'ESTABLISHED': 'Established', 'PROVISIONAL': 'Provisional (limited history)', 'NOT_YET_GRADED': 'Not yet graded'}[r.status] }}</td>
+            <td>{{ format_pp(r.mean_abs_error_pp) }}</td><td>{{ format_pp(r.median_abs_error_pp) }}</td><td>{{ format_pp(r.rmse_pp) }}</td>
+            <td>{{ format_lean(r.political_lean) }}{% if r.political_lean is not none %} <span class="poll-grade-meaning">{{ lean_word(r.political_lean) }}</span>{% endif %}</td>
+            <td>{{ r.surveys }}</td><td>{{ r.contests }}</td><td>{{ r.cycles }}</td><td>{{ '%.2f' % r.multiplier }}{% if not r.grade %} (neutral){% endif %}</td>
+          </tr>
+          {% endfor %}
+          {% if not ratings %}<tr><td colspan="10">No rating has been published for this pollster.</td></tr>{% endif %}
+        </tbody>
+      </table>
+    </div>
+    <p class="hint">Political lean compares this firm's Democratic-vs-Republican margins with other firms polling the same races: &minus;1 leans heavily Democratic, 0 is neutral, +1 leans heavily Republican. Accuracy accounts for 90% of the grade; the magnitude of measured political lean accounts for 10%, equally in either direction. Lean is never subtracted from the firm's published polls.</p>
+
+    {% if exclusions %}
+    <p class="hint">Polls kept out of scoring, with the reason:
+      {% for reason, n in exclusions.items() %}{{ n }} — {{ reason }}{{ '; ' if not loop.last }}{% endfor %}.
+    </p>
+    {% endif %}
+
+    <h2 class="race-polling-section-heading">Past polls next to the actual results</h2>
+    <p class="hint">{{ total }} poll question{{ '' if total == 1 else 's' }}. Dates follow each source's convention: field end where documented, otherwise its source poll date or median field date. Questions from the same sample count as one survey. The error is the poll's margin minus the actual margin between the top two finishers, in percentage points.</p>
+    <div class="race-polling-table-wrap">
+      <table class="race-polling-table poll-grading-table" id="poll-grading-polls">
+        <thead><tr><th>Poll date</th><th>Election</th><th>Matchup</th><th>Poll</th><th>Result</th><th>Poll margin</th><th>Actual margin</th><th>Error (pts)</th><th>Days out</th><th>Method</th><th>Scored</th></tr></thead>
+        <tbody>
+          {% for p in polls %}
+          <tr>
+            <td>{{ p.field_date.strftime('%b %d, %Y') if p.field_date else 'unknown' }}</td>
+            <td>{{ p.cycle }} {{ p.ballot_label }} — {{ p.location }}</td>
+            <td>{{ p.cand1 }}{% if p.cand1_party %} ({{ p.cand1_party }}){% endif %} vs {{ p.cand2 }}{% if p.cand2_party %} ({{ p.cand2_party }}){% endif %}</td>
+            <td>{{ '%.0f' % (p.poll_pcts[0] * 100) if p.poll_pcts[0] is not none else 'n/a' }}% – {{ '%.0f' % (p.poll_pcts[1] * 100) if p.poll_pcts[1] is not none else 'n/a' }}%</td>
+            <td>{{ '%.1f' % (p.actual[0] * 100) }}% – {{ '%.1f' % (p.actual[1] * 100) }}%</td>
+            <td>{{ '%+.1f' % p.poll_margin_pp if p.poll_margin_pp is not none else 'n/a' }}</td>
+            <td>{{ '%+.1f' % p.result_margin_pp if p.result_margin_pp is not none else 'n/a' }}</td>
+            <td>{{ '%+.1f' % p.signed_error_pp if p.signed_error_pp is not none else 'n/a' }}</td>
+            <td>{{ p.horizon or 'n/a' }}</td>
+            <td>{{ p.methodology or 'not stated' }}{% if p.partisan %} · {{ p.partisan }} internal/partisan{% endif %}</td>
+            <td>{% if p.eligible %}Scored{% elif p.eligible is false %}Excluded: {{ p.exclusion_reason }}{% else %}Pending{% endif %}</td>
+          </tr>
+          {% endfor %}
+          {% if not polls %}<tr><td colspan="11">No historical polls are stored for this pollster.</td></tr>{% endif %}
+        </tbody>
+      </table>
+    </div>
+    {% if pages > 1 %}
+    <nav class="poll-grading-pager" aria-label="Pages">
+      {% if page > 1 %}<a href="/polls/grading/{{ pollster.id }}?{{ (page_params | dictsort | map('join', '=') | list + ['page=' ~ (page - 1)]) | join('&') }}">&larr; Previous</a>{% endif %}
+      <span class="hint">Page {{ page }} of {{ pages }}</span>
+      {% if page < pages %}<a href="/polls/grading/{{ pollster.id }}?{{ (page_params | dictsort | map('join', '=') | list + ['page=' ~ (page + 1)]) | join('&') }}">Next &rarr;</a>{% endif %}
+    </nav>
+    {% endif %}
+  </div>
+{% endblock %}

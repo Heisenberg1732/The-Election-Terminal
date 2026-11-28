@@ -63,6 +63,13 @@ def _ensure_general_poll_close(db, state_fips: str) -> None:
             local_close_time=tpl.local_close_time,
             timezone=tpl.timezone,
             region_label=tpl.region_label,
+            # Real per-state fact (see PollClose.reports_progressively),
+            # not per-election -- carried over from the template row rather
+            # than left at the model's False default, or a state confirmed
+            # to report progressively (e.g. Kentucky) would silently read
+            # as "withholds until fully closed" for its general just
+            # because that row was inferred rather than loaded from the CSV.
+            reports_progressively=tpl.reports_progressively,
             notes=(
                 "Poll-close time inferred from this state's other 2026 election(s) — "
                 "poll hours are set by statute, not per election."

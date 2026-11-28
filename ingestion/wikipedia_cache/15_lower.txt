@@ -1,0 +1,1564 @@
+<!-- title: 2026 Hawaii House of Representatives election -->
+{{Short description|none}}
+{{Distinguish|2026 United States House of Representatives elections in Hawaii}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=January 2025}}
+{{Infobox election
+| election_name = 2026 Hawaii House of Representatives election
+| country = Hawaii
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Hawaii House of Representatives election
+| previous_year = 2024
+| next_election = 2028 Hawaii House of Representatives election
+| next_year = 2028
+| seats_for_election = All 51 seats in the [[Hawaii House of Representatives]]
+| majority_seats = 26
+| election_date = November 3, 2026
+| image1 = File:Nakamura 005 (cropped).jpg
+| image_size = 160x160px
+| leader1 = [[Nadine Nakamura]]
+| party1 = Democratic Party (United States)
+| leaders_seat1 = [https://ballotpedia.org/Hawaii_House_of_Representatives_District_15 15th]—[[Kapaa, Hawaii|Kapa{{okina}}a]]
+| last_election1 = 42
+| seats_before1 = 41
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = File:Lauren Cheape for 45 (cropped).jpg
+| leader2 = [[Lauren Matsumoto]]
+| party2 = Republican Party (United States)
+| leaders_seat2 = [https://ballotpedia.org/Hawaii_House_of_Representatives_District_38 38th]—[[Mililani]]
+| last_election2 = 9
+| seats_before2 = 10
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = Hawaii House of Representatives Election 2026 Retirements.svg
+| map_size = 310px
+| map_caption = '''Legend:'''<br />{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring}}<br />{{legend0|#F48882|Republican incumbent}}
+| title = [[List of Speakers of the Hawaii House of Representatives|Speaker]]
+| before_election = [[Nadine Nakamura]]
+| before_party = [[Hawaii Democratic Party|Democratic]]
+| after_election = 
+| after_party = 
+}}
+{{Elections in Hawaii sidebar}}
+
+The '''2026 Hawaii House of Representatives election''' are scheduled to be held on November 3, 2026, as part of the [[2026 United States elections]]. All 51 seats in the [[Hawaii House of Representatives]] will be elected.
+
+{{toclimit|2}}
+
+== Background ==
+State representatives in [[Hawaii]] represent an average of 28,630 residents as of the [[2020 United States census]].<ref>{{cite web |title=Population represented by state legislators |url=https://ballotpedia.org/Population_represented_by_state_legislators |website=Ballotpedia |access-date=30 May 2025 }}</ref> Democrats hold a [[supermajority]] in the chamber. However, Republicans gained three seats in the 2024 election, growing their caucus from 6 to 9 members.
+
+On March 16, 2026, Representative [[Elle Cochran]] switched parties from Democratic to Republican, bringing the Republican caucus to 10 members, the first time their number reached double digits in more than twenty years.<ref>{{Cite web |last=Brestovansky |first=Michael |title=Aloha State Daily {{!}} Switching sides: Maui Rep. Elle Cochran quits Dems, joins GOP |url=https://alohastatedaily.com/2026/03/16/switching-sides-maui-rep-elle-cochran-quits-dems-joins-gop/ |access-date=2026-03-22 |website=Aloha State Daily |language=en}}</ref>
+
+The deadline to file for candidacy was June 2, 2026. Primary elections took place on August 8, 2026.<ref>{{cite web|url=https://www.hawaiipublicradio.org/local-news/2025-09-26/state-rep-della-au-belatti-rep-ed-case-congress-election|title=State Rep. Della Au Belatti to campaign for Congress seat held by Rep. Ed Case|first=Emma|last=Caires|date=September 26, 2025|access-date=October 2, 2025|website=[[Hawaii Public Radio]]}}</ref>
+
+==Retirements==
+As of March 21, 2026, three incumbents have announced their intention not to run for re-election:
+
+===Democrats===
+
+# District 21: [[Jackson Sayama]] is running for the [[2026 Hawaii Senate election|Hawaii State Senate]], Senate District 10.<ref>{{Cite web |last=Blog |first=The Sunshine |date=2026-02-22 |title=The Sunshine Blog: Getting Serious About The Silly Season |url=https://www.civilbeat.org/2026/02/the-sunshine-blog-getting-serious-about-the-silly-season/ |access-date=2026-03-22 |website=Honolulu Civil Beat |language=en}}</ref>
+# District 26: [[Della Au Belatti]] is running for [[2026 Hawaii gubernatorial election#Lieutenant governor|lieutenant governor]].<ref name="Della12">{{cite web |last1=Estrada |first1=Jeremiah |title=Hawaii Rep. Della Au Belatti announces plans to run for Congress |url=https://www.kitv.com/news/politics/hawaii-rep-della-au-belatti-announces-plans-to-run-for-congress/article_c2247f97-c101-4cd1-9aa5-77e430f46ca6.html |work=Island News |access-date=25 September 2025 |language=en |date=25 September 2025}}</ref>
+
+===Republicans===
+
+# District 39: [[Elijah Pierick]] is running for the [[2026 Hawaii Senate election|Hawaii State Senate]], Senate District 19.<ref>{{Cite AV media |url=https://www.facebook.com/reel/863574106284678/ |title=Elijah Pierick Announces 2026 State Senate Run {{!}} District 19 Fundraiser Dinner |type=Video |language=en |access-date=2026-04-01 |via=www.facebook.com}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2026 Hawaii State Legislative Forecast |url=https://projects.statenavigate.com/25-26/states/hi/forecast-lower.html |access-date=2026-10-15 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Safe|D}}
+| October 14, 2026
+|}
+
+
+== Incumbents defeated ==
+=== In Primary Election ===
+# District 43: [[Kanani Souza]] lost renomination to Sheila Medeiros.<ref>{{Cite web |last=Gomes |first=Andrew |date=2026-08-16 |title=2 incumbent Hawaii lawmakers lose to challengers in primary tie-breakers |url=https://www.staradvertiser.com/2026/08/15/breaking-news/2-incumbent-hawaii-lawmakers-lose-to-challengers-in-tie-breakers/ |access-date=2026-08-16 |website=Honolulu Star-Advertiser |language=en}}</ref> The primary election result was invalidated by the [[Supreme Court of Hawaii]] and a special general election will be held between Medeiros and Souza concurrent with the regularly scheduled general election.<ref name="Supreme Court 43rd"/>
+
+==Results==
+===By district===
+*{{dagger}}: incumbent is not seeking re-election.
+{| class="wikitable sortable" style="font-size:95%;line-height:14px;"
+! District
+! [[Incumbent]]
+! colspan=2| Party
+! Elected<br>representative
+! colspan=2| Party
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_1 1]
+|  [[Matthias Kusch]]{{efn|Initially appointed to seat on August 30, 2024, after the death of [[Mark Nakashima]] and re-appointed on November 27 after Nakashima was posthumously re-elected in [[2024 Hawaii House of Representatives election|2024]].<ref>{{cite news |title=Office of the Governor – News Release – Gov. Green Names House District Successor |url=https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-gov-green-names-house-district-successor/ |access-date=1 September 2024 |date=30 August 2024}}</ref><ref>{{cite web|url=https://spectrumlocalnews.com/hi/hawaii/news/2024/11/28/kusch-reappointed-to-new-house-term|title=Kusch reappointed to new House term|last=Tsai|first=Michael|date=November 27, 2024|access-date=December 31, 2024|website=[[Spectrum News]]}}</ref>}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_2 2]
+| [[Sue Lee Loy]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_3 3]
+| [[Chris Toshiro Todd]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_4 4]
+| [[Greggor Ilagan]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_5 5]
+| [[Jeanné Kapela]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_6 6]
+| [[Kirstin Kahaloa]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_7 7]
+| [[Nicole Lowen]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_8 8]
+| [[David Tarnas]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_9 9]
+| [[Justin Woodson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_10 10]
+| [[Tyson Miyake]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_11 11]
+| [[Terez Amato]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_12 12]
+| [[Kyle Yamashita]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_13 13]
+| [[Mahina Poepoe]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_14 14]
+| [[Elle Cochran]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep{{efn|Initially elected as a Democrat, [[Elle Cochran]] switched party affiliation to Republican on March 16, 2026.<ref>{{Cite web|title=Lahaina Rep. Elle Cochran switches party affiliation to Republican
+|url=https://www.hawaiipublicradio.org/local-news/2026-03-16/lahaina-rep-elle-cochran-switches-party-affiliation-to-republican|website=Hawaii Public Radio|access-date=2026-03-18|language=en-US}}</ref>}}
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_15 15]
+| [[Nadine Nakamura]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_16 16]
+| [[Luke Evslin]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_17 17]
+| [[Dee Morikawa]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_18 18]
+| [[Joe Gedeon (politician)|Joe Gedeon]]{{efn|Appointed by Gov. Josh Green on May 28, 2025 to fill vacancy created by the resignation of [[Gene Ward]].<ref name="Gedeon">{{cite news| last=Dayton | first=Kevin | title=Republican Named To Represent East Oʻahu After Rep. Gene Ward's Death | date=May 28, 2025 | work=Honolulu Civil Beat | url=https://www.civilbeat.org/2025/05/republican-named-to-represent-east-o%ca%bbahu-after-rep-gene-wards-death/ | access-date=May 28, 2025}}</ref>}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_19 19]
+| [[Mark Hashem]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_20 20]
+| [[Tina Nakada Grandinetti]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_21 21]
+| [[Jackson Sayama]]{{dagger}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_22 22]
+| [[Andrew Takuya Garrett]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_23 23]
+| [[Ikaika Olds]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_24 24]
+| [[Adrian Tam]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_25 25]
+| [[Kim Coco Iwamoto]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_26 26]
+| [[Della Au Belatti]]{{dagger}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_27 27]
+| [[Jenna Takenouchi]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_28 28]
+| [[Cov Ratcliffe]]{{efn|Appointed by Gov. Josh Green on April 13, 2026, after [[Daniel Holt]] was appointed to the [[Hawaii Department of Land and Natural Resources]].<ref>{{Cite news|url=https://www.hawaiipublicradio.org/local-news/2026-02-14/state-rep-daniel-holt-steps-down-accepts-job-at-dlnr|title=State Rep. Daniel Holt steps down, accepts job at DLNR|work=Hawaiʻi Public Radio |date=February 14, 2026}}</ref>}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_29 29]
+| [[Ikaika Hussey]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_30 30]
+| [[Shirley Ann Templo]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_31 31]
+| [[Linda Ichiyama]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_32 32]
+| [[Garner Shimizu]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_33 33]
+| [[Sam Satoru Kong]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_34 34]
+| [[Gregg Takayama]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_35 35]
+| [[Cory Chun]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_36 36]
+| [[Daisy Hartsfield]]{{efn|Appointed by Gov. Josh Green on January&nbsp;12, 2026 to fill vacancy created by the appointment of [[Rachele Lamosao]] to the State Senate.<ref>{{cite news |title=Office of the Governor — News Release — Gov. Green Appoints Daisy Hartsfield to Represent House District 36 |url=https://governor.hawaii.gov/newsroom/office-of-the-governor-news-release-gov-green-appoints-daisy-hartsfield-to-represent-house-district-36/ |access-date=21 January 2026 |date=12 January 2026}}</ref>}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_37 37]
+| [[Trish La Chica]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_38 38]
+| [[Lauren Matsumoto]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_39 39]
+| [[Elijah Pierick]]{{dagger}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_40 40]
+| [[Julie Reyes Oda]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_41 41]
+| [[David Alcos]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_42 42]
+| [[Diamond Garcia]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_43 43]
+| [[Kanani Souza]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_44 44]
+| [[Darius Kila]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_45 45]
+| [[Chris Muraoka]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_46 46]
+| [[Amy Perruso]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_47 47]
+| [[Sean Quinlan]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_48 48]
+| [[Lisa Kitagawa]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_49 49]
+| [[Scot Matayoshi]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_50 50]
+| [[Mike Lee (Hawaii politician)|Mike Lee]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [https://ballotpedia.org/Hawaii_House_of_Representatives_District_51 51]
+| [[Lisa Marten]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|}
+{{notelist}}
+
+==Detailed results==
+Primary election results:<ref>{{cite web|url=https://elections.hawaii.gov/wp-content/results/2026%20Primary/histatewide.pdf|title=PRIMARY ELECTION 2026 - State of Hawaii - Statewide|date=August 14, 2026|access-date=September 10, 2026}}</ref> ''(uncontested primary elections are not included below)''
+<!--General election results: add results ref here-->
+
+===District 2===
+{{Election box begin no change
+|title = District 2 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Sue Lee Loy|Sue Keohokapu Lee Loy]] (incumbent)
+| votes = 4,055
+| percentage = 65.0
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Cristina (Tina) Holt
+| votes = 1,443 
+| percentage = 23.1
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  693
+| percentage = 11.1
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 2
+| percentage = 0.00
+}}
+{{Election box total no change
+| votes = {{sum|4055|1443|693|2}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 3===
+{{Election box begin no change
+|title = District 3 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Chris Toshiro Todd|Chris L.T. Todd]] (incumbent)
+| votes = 2,446
+| percentage = 60.7
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Kuulei (Kiana) Keawekane
+| votes = 1,284 
+| percentage = 31.9
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  225
+| percentage = 5.6
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 2
+| percentage = 0.00
+}}
+{{Election box total no change
+| votes = {{sum|2446|1284|225|2}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 4===
+{{Election box begin no change
+|title = District 4 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Greggor Ilagan]] (incumbent)
+| votes = 2,468
+| percentage = 62.5
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Tamlyn (Tam) Hunt
+| votes = 1,272  
+| percentage = 32.2
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  128
+| percentage = 3.2
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 3
+| percentage = 0.1
+}}
+{{Election box total no change
+| votes = {{sum|2468|1272|128|3}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 5===
+{{Election box begin no change
+|title = District 5 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Jeanne Kapela]] (incumbent)
+| votes = 2,706 
+| percentage = 63.9
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Matt Kaneali'i-Kleinfelder
+| votes = 1,183 
+| percentage = 27.9
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  284
+| percentage = 6.7
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 4
+| percentage = 0.1
+}}
+{{Election box total no change
+| votes = {{sum|2706|1183|284|4}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 8===
+{{Election box begin no change
+|title = District 8 Republican primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Hawaii Republican Party
+| candidate = Monique Perreira
+| votes = 783
+| percentage = 68.3
+}}
+{{Election box candidate with party link no change
+| party = Hawaii Republican Party
+| candidate = Hope Alohalani Cermelj
+| votes = 205
+| percentage = 17.9
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  111
+| percentage = 9.7
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 2
+| percentage = 0.2
+}}
+{{Election box total no change
+| votes = {{sum|783|205|111|2}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 10===
+{{Election box begin no change
+|title = District 10 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Tyson Miyake|Tyson K. Miyake]] (incumbent)
+| votes = 3,764
+| percentage = 67.7
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Ki’i Kaho’ohanohano
+| votes = 1,219 
+| percentage = 21.9
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  419
+| percentage = 7.5
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 3
+| percentage = 0.1
+}}
+{{Election box total no change
+| votes = {{sum|3764|1219|419|3}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 12===
+{{Election box begin no change
+|title = District 12 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Kyle Yamashita|Kyle T. Yamashita]] (incumbent)
+| votes = 3,071
+| percentage = 50.8
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Keoni Kuoha
+| votes = 2,477 
+| percentage = 41.0
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  352
+| percentage = 5.8
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 7
+| percentage = 0.1
+}}
+{{Election box total no change
+| votes = {{sum|3071|2477|352|7}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 14===
+{{Election box begin no change
+|title = District 14 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Sne Patel
+| votes = 995
+| percentage = 31.5
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Ashley Olson
+| votes = 931
+| percentage = 29.5
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Kanamu Balinbin
+| votes = 726
+| percentage = 23.0
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  375
+| percentage = 11.9
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 3
+| percentage = 0.1
+}}
+{{Election box total no change
+| votes = {{sum|995|931|726|375|3}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 17===
+{{Election box begin no change
+|title = District 17 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Dee Morikawa|Daynette (Dee) Morikawa]] (incumbent)
+| votes = 3,251
+| percentage = 62.8
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Chad K. Schimmelfennig
+| votes = 1,268 
+| percentage = 24.5
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  505
+| percentage = 9.8
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 5
+| percentage = 0.1
+}}
+{{Election box total no change
+| votes = {{sum|3251|1268|505|5}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 19===
+{{Election box begin no change
+|title = District 19 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Mark Hashem|Mark Jun Hashem]] (incumbent)
+| votes = 4,161
+| percentage = 52.1
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Kahi Pacarro
+| votes = 3,156
+| percentage = 39.5
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  554
+| percentage = 6.9
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 1
+| percentage = 0.0
+}}
+{{Election box total no change
+| votes = {{sum|4161|3156|554|1}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 21===
+{{Election box begin no change
+|title = District 21 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Derek Turbin
+| votes = 2,638
+| percentage = 41.9
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Jake Takaya Morrow
+| votes = 1,360 
+| percentage = 21.6
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Andrew Phomsouvanh
+| votes = 1,340 
+| percentage = 21.3
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Angie Knight
+| votes = 347 
+| percentage = 5.5
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Ranell Asuega-Fualaau
+| votes = 167 
+| percentage = 2.6
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  329
+| percentage = 5.2
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 8
+| percentage = 0.1
+}}
+{{Election box total no change
+| votes = {{sum|2638|1360|1340|347|167|329|8}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 24===
+{{Election box begin no change
+|title = District 24 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Adrian Tam]] (incumbent)
+| votes = 3,061
+| percentage = 79.3
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Bulla Eastman
+| votes = 452
+| percentage = 11.7
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  223
+| percentage = 5.8
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 4
+| percentage = 0.1
+}}
+{{Election box total no change
+| votes = {{sum|3061|452|223|4}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 26===
+{{Election box begin no change
+|title = District 26 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Ian M.A. Ross
+| votes = 2,017
+| percentage = 39.0
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Nathan Kenichi Char
+| votes = 1,509
+| percentage = 29.2
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Janel S. Fujinaka
+| votes = 742
+| percentage = 14.4
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Arjuna Heim
+| votes = 421
+| percentage = 8.1
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  405
+| percentage = 7.8
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 2
+| percentage = 0.0
+}}
+{{Election box total no change
+| votes = {{sum|2017|1509|742|421|405|2}}
+| percentage = 100%
+}}
+{{Election box end}}
+{{Election box begin no change
+|title = District 26 Republican primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Hawaii Republican Party
+| candidate = Tony Silva
+| votes = 393
+| percentage = 46.0
+}}
+{{Election box candidate with party link no change
+| party = Hawaii Republican Party
+| candidate = Robin C. (Robyn) McCreary
+| votes = 343
+| percentage = 40.2
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  68
+| percentage = 8.0
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 0
+| percentage = 0.0
+}}
+{{Election box total no change
+| votes = {{sum|393|343|68}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 28===
+{{Election box begin no change
+|title = District 28 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Cov Ratcliffe|Michael (Cov) Ratcliffe]] (incumbent)
+| votes = 732
+| percentage = 27.1
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Nadia Alves
+| votes = 644
+| percentage = 23.9
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Anthony A. (Tony) Nagatani
+| votes = 571
+| percentage = 21.2
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Reno Abihai
+| votes = 252
+| percentage = 9.3
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Ernest Caravalho
+| votes = 203
+| percentage = 7.5
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  199
+| percentage = 7.4
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 5
+| percentage = 0.2
+}}
+{{Election box total no change
+| votes = {{sum|732|644|571|252|203|199|5}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 29===
+{{Election box begin no change
+|title = District 29 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Ikaika Hussey]] (incumbent)
+| votes = 1,398
+| percentage = 47.6
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[John Mizuno|John M. Mizuno]]
+| votes = 1,361
+| percentage = 46.3
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  58
+| percentage = 2.0
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 3
+| percentage = 0.1
+}}
+{{Election box total no change
+| votes = {{sum|1398|1361|58|3}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 30===
+{{Election box begin no change
+|title = District 30 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Shirley Ann Templo]] (incumbent)
+| votes = 1,192
+| percentage = 62.4
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Kekoa O Pololu Kealoha
+| votes = 439
+| percentage = 23.0
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Faatea S. Faatea
+| votes = 118
+| percentage = 6.2
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  65
+| percentage = 3.4
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 0
+| percentage = 0.0
+}}
+{{Election box total no change
+| votes = {{sum|1192|439|118|65}}
+| percentage = 100%
+}}
+{{Election box end}}
+{{Election box begin no change
+|title = District 30 Republican primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Hawaii Republican Party
+| candidate = Amanda Ybanez
+| votes = 220
+| percentage = 41.3
+}}
+{{Election box candidate with party link no change
+| party = Hawaii Republican Party
+| candidate = Angela Melody Young
+| votes = 180
+| percentage = 33.8
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  40
+| percentage = 7.5
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 0
+| percentage = 0.0
+}}
+{{Election box total no change
+| votes = {{sum|220|180|40}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 36===
+{{Election box begin no change
+|title = District 36 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Daisy Hartsfield|Daisy Balais Hartsfield]] (incumbent)
+| votes = 988
+| percentage = 43.5
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Eric C. Barsatan
+| votes = 736
+| percentage = 32.4
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Maurice Morita
+| votes = 350
+| percentage = 15.4
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  107
+| percentage = 4.7
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 4
+| percentage = 0.2
+}}
+{{Election box total no change
+| votes = {{sum|988|736|350|107|4}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 37===
+{{Election box begin no change
+|title = District 37 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Trish La Chica]] (incumbent)
+| votes = 5,043
+| percentage = 43.5
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Trevor T. Nagamine
+| votes = 1,180
+| percentage = 17.2
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  557
+| percentage = 8.1
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 2
+| percentage = 0.0
+}}
+{{Election box total no change
+| votes = {{sum|5043|1180|557|2}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 39===
+{{Election box begin no change
+|title = District 39 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Corey Rosenlee
+| votes = 2,186
+| percentage = 57.8
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Loren Keola Doctolero
+| votes = 1,303
+| percentage = 34.4
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  210
+| percentage = 5.5
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 2
+| percentage = 0.1
+}}
+{{Election box total no change
+| votes = {{sum|2186|1303|210|2}}
+| percentage = 100%
+}}
+{{Election box end}}
+{{Election box begin no change
+|title = District 39 Republican primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Hawaii Republican Party
+| candidate = Daniel (Danny) DeGracia
+| votes = 776
+| percentage = 55.2
+}}
+{{Election box candidate with party link no change
+| party = Hawaii Republican Party
+| candidate = Wayne Kaiwi
+| votes = 474
+| percentage = 33.7
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  87
+| percentage = 6.2
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 0
+| percentage = 0.0
+}}
+{{Election box total no change
+| votes = {{sum|776|474|87}}
+| percentage = 100%
+}}
+{{Election box end}}
+===District 43===
+Incumbent [[Kanani Souza]] and challenger Sheila Medeiros tied in the Republican primary election, leading the Hawaii Office of Elections to draw lots from a basket and ultimately declare Medeiros the winner. As no Democratic candidate had filed for the general election, Medeiros was seen as likely to be elected to the seat. However, Souza sued to challenge the result after two voters who did not live in the district were mistakenly given ballots for the race. On September 4, the [[Supreme Court of Hawaii]] invalidated the Office of Elections' lots procedure and ruled that a special general election between Medeiros and Souza will be held concurrent with the regularly scheduled general election to determine the district's representative.<ref name="Supreme Court 43rd">{{Cite web|url=https://www.civilbeat.org/2026/09/high-court-orders-new-election-for-hawaiʻi-house-race/|title=High Court Orders New Election For Hawaiʻi House Race|date=September 4, 2026|access-date=September 11, 2026|website=[[Honolulu Civil Beat]]|first=Chad|last=Blair}}</ref> On September 9th, Medeiros filed a request for the court to reconsider its ruling.<ref>{{cite web|url=https://www.hawaiinewsnow.com/2026/09/11/hawaii-supreme-court-filings-challenge-tied-primary-outcomes-ballot-printing-looms/|title=Hawaii Supreme Court filings challenge tied primary outcomes as ballot printing looms|first=Lynn|last=Kawano|date=September 10, 2026|access-date=September 11, 2026|website=[[Hawaii News Now]]}}</ref>
+{{Election box begin no change
+|title = District 43 Republican primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Hawaii Republican Party
+| candidate = Sheila Medeiros
+| votes = 842
+| percentage = 45.6
+}}
+{{Election box candidate with party link no change
+| party = Hawaii Republican Party
+| candidate = [[Kanani Souza]] (incumbent)
+| votes = 842
+| percentage = 45.6
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  35
+| percentage = 1.9
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 3
+| percentage = 0.2
+}}
+{{Election box total no change
+| votes = {{sum|842|842|35|3}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 44===
+{{Election box begin no change
+|title = District 44 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Darius Kila|Darius K. Kila]] (incumbent)
+| votes = 1,760
+| percentage = 82.0
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Michael P. Kahikina
+| votes = 228
+| percentage = 10.6
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  75
+| percentage = 3.5
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 1
+| percentage = 0.0
+}}
+{{Election box total no change
+| votes = {{sum|1760|228|75|1}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 46===
+{{Election box begin no change
+|title = District 46 Republican primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Hawaii Republican Party
+| candidate = Daniel Michael Gabriel
+| votes = 800
+| percentage = 64.7
+}}
+{{Election box candidate with party link no change
+| party = Hawaii Republican Party
+| candidate = Rocklin Youngstrom
+| votes = 247
+| percentage = 20.0
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  122
+| percentage = 9.9
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 1
+| percentage = 0.1
+}}
+{{Election box total no change
+| votes = {{sum|800|247|122|1}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 51===
+{{Election box begin no change
+|title = District 51 Democratic primary election
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = [[Lisa Marten]] (incumbent)
+| votes = 3,387
+| percentage = 64.5
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Micah C.K. Kalama
+| votes = 1,342
+| percentage = 25.6
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party of Hawaii
+| candidate = Steve Haumschild
+| votes = 253
+| percentage = 4.8
+}}
+{{Election box candidate no change
+| candidate = ''[[Undervote|Blank votes]]''
+| party = 
+| votes =  141
+| percentage = 2.7
+}}
+{{Election box candidate no change
+| candidate = ''[[Overvote|Over votes]]''
+| party = 
+| votes = 6
+| percentage = 0.1
+}}
+{{Election box total no change
+| votes = {{sum|3387|1342|253|141|6}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+== See also ==
+* [[Elections in Hawaii]]
+* [[List of Hawaii state legislatures]]
+
+== References ==
+{{Reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 2nd district candidates'''
+*[https://www.kennealy4hawaii.com/ Jonathan Kennealy (R)]
+*[https://www.sueleeloy.com/ Susan Lee Loy (D)]
+'''Official campaign websites for 4th district candidates'''
+*[https://voteilagan.com/ Greggor Ilagan (D)]
+'''Official campaign websites for 5th district candidates'''
+*[https://www.jeannekapela.com/ Jeanné Kapela (D)]
+*[https://votemccormick.com/ Dalene McCormick (R)]
+'''Official campaign websites for 8th district candidates'''
+*[https://www.moniqueforhawaii.com/ Monique Perreira (R)]
+*[https://www.votetarnas.com/ David Tarnas (D)]
+'''Official campaign websites for 10th district candidates'''
+*[https://teampatriotteampre.wixsite.com/travisbumanglag/ Travis Bumanglag (R)]
+*[https://www.tysonmiyake.com/ Tyson Miyake (D)]
+'''Official campaign websites for 11th district candidates'''
+*[https://terezamato.nationbuilder.com/ Terez Amato (D)]
+*[https://sheilawalkermaui.com/ Sheila Walker (R)]
+'''Official campaign websites for 12th district candidates'''
+*[https://danjohnsonhi.com/ Dan Johnson (R)]
+'''Official campaign websites for 13th district candidates'''
+*[https://www.votemahina.com/ Mahina Poepoe (D)]
+'''Official campaign websites for 14th district candidates'''
+*[https://www.votepaele.com/ Pa'ele Kiakona (G)]
+*[https://www.joinpatel.com/ Sne Patel (D)]
+'''Official campaign websites for 16th district candidates'''
+*[https://www.lukeevslin.com/ Luke Evslin (D)]
+*[https://www.davidforkauai.com/ David Hazlebeck (R)]
+'''Official campaign websites for 17th district candidates'''
+*[https://www.mistycluett.com/ Misty Cluett (R)]
+'''Official campaign websites for 18th district candidates'''
+*[https://joegedeon.com/ Joe Gedeon (R)]
+*[https://www.wataruforhawaiikai.com/ James Wataru (D)]
+'''Official campaign websites for 20th district candidates'''
+*[https://www.davidasing.com/ David D. W. Asing (R)]
+*[https://www.tinaforhawaii.com/ Tina Nakada Grandinetti (D)]
+'''Official campaign websites for 23rd district candidates'''
+*[https://victormuh.com/ Victor Muh (R)]
+*[https://www.oldsforhawaii.com/ Ikaika Olds (D)]
+'''Official campaign websites for 26th district candidates'''
+*[https://rossforhawaii.com/ Ian Ross (D)]
+'''Official campaign websites for 29th district candidates'''
+*[https://tessabaloshawaii.com/ Tess Abalos (R)]
+*[https://ikaikahussey.com/ Ikaika Hussey (D)]
+'''Official campaign websites for 30th district candidates'''
+*[https://www.voteybanezdist30.com/ Amanda Ybanez (R)]
+'''Official campaign websites for 31st district candidates'''
+*[https://www.lindaichiyama.com/ Linda Ichiyama (D)]
+*[https://www.friendsofnancyvaldez.org/ Nancy Valdez (R)]
+'''Official campaign websites for 32nd district candidates'''
+*[https://www.micahaiu.com/ Micah Aiu (D)]
+*[https://www.voteshimizu.com/ Garner Shimizu (R)]
+'''Official campaign websites for 34th district candidates'''
+*[https://votegaiusdupio.my.canva.site/ Gaius Dupio II (R)]
+'''Official campaign websites for 39th district candidates'''
+*[https://www.danny4hawaii.com/ Daniel de Gracia (R)]
+*[https://www.coreyrosenlee.com/ Corey Rosenlee (D)]
+'''Official campaign websites for 40th district candidates'''
+*[https://www.repreyesoda.com/ Julie Reyes Oda (R)]
+'''Official campaign websites for 42nd district candidates'''
+*[https://votemakana.com/ Anthony Makana Paris (D)]
+*[https://www.diamondgarcia.com/ Diamond Garcia (R)]
+'''Official campaign websites for 44th district candidates'''
+*[https://dariuskila.com/ Darius Kila (D)]
+*[https://www.charlaweaver.com/ Charla Weaver (R)]
+'''Official campaign websites for 45th district candidates'''
+*[https://kalehuaforhawaii.com/ Kalehua Kaopua (D)]
+*[https://www.chrismuraoka.com/ Chris Muraoka (R)]
+'''Official campaign websites for 46th district candidates'''
+*[https://www.votedmg.com/ Daniel Gabriel (R)]
+*[https://www.voteamyperruso.com/ Amy Perruso (D)]
+'''Official campaign websites for 47th district candidates'''
+*[https://www.marktalaeai.com/ Mark Talaeai (R)]
+'''Official campaign websites for 49th district candidates'''
+*[https://www.scotmatayoshi.com/ Scot Matayoshi (D)]
+*[https://www.rodasforhawaii.com/ 'Ale Rodas (R)]
+'''Official campaign websites for 50th district candidates'''
+*[https://mikeleeforhawaii.com/ Michael Lee (D)]
+
+{{div col end}}
+
+{{2026 United States elections}}
+{{Elections in Hawaii footer}}
+
+[[Category:2026 Hawaii elections]]
+[[Category:Hawaii House of Representatives elections]]
+[[Category:2026 state legislature elections in the United States|Hawaii House of Representatives election]]

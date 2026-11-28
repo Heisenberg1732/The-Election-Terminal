@@ -1,0 +1,315 @@
+<!-- title: 2026 Oregon State Senate election -->
+{{Short description|none}}
+{{Distinguish|2026 United States Senate election in Oregon}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Oregon State Senate election
+| country = Oregon
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Oregon Senate election
+| previous_year = 2024
+| next_election = 2028 Oregon Senate election
+| next_year = 2028
+| seats_for_election = 15 of 30 seats in the [[Oregon State Senate]]
+| majority_seats = 16
+| election_date = November 3, 2026
+| image1 = Rob_Wagner.jpg
+| leader1 = [[Rob Wagner (politician)|Rob Wagner]]
+| party1 = Democratic Party of Oregon
+| leader_since1 = January 9, 2023
+| leaders_seat1 = [[Oregon's 19th Senate district|19]]–[[Lake Oswego, Oregon|Lake Oswego]]
+| last_election1 = '''18 seats'''
+| image2 = File:Bruce Starr 2023.jpg
+| leader2 = [[Bruce Starr]]
+| party2 = Oregon Republican Party
+| leader_since2 = September 15, 2025<ref>{{cite web |last1=VanderHart |first1=Dirk |title=Oregon Senate Republicans have a new leader |url=https://www.opb.org/article/2025/09/15/oregon-senate-republican-bruce-starr-leader/ |publisher=Oregon Public Broadcasting |access-date=9 November 2025}}</ref>
+| leaders_seat2 = [[Oregon's 12th Senate district|12]]–[[Dundee, Oregon|Dundee]]
+| last_election2 = 12 seats
+}}
+{{Elections in Oregon sidebar}}
+The '''2026 Oregon Senate election''' will be held on November 3, 2026, alongside  the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect half the members of the [[Oregon Senate]] in the [[U.S. state]] of [[Oregon]] to serve a four-year term.<ref>{{Cite web |title=Oregon State Senate elections, 2026 |url=https://ballotpedia.org/Oregon_State_Senate_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref>
+== Electoral system ==
+The 15 members of the Senate up for election were elected from [[Single-member district|single-member districts]] via [[first-past-the-post voting]] for four-year terms.
+
+Contested nominations of recognized major parties ([[Democratic Party of Oregon|Democratic]] and [[Oregon Republican Party|Republican]]) for each district are determined by a [[Partisan primary|primary election]] on May 19, 2026.
+
+Minor party candidates are nominated by petition. [[Write-in candidate|Write-in candidates]] must file a request with the [[Oregon Secretary of State|Secretary of State]]'s office for votes for them to be counted. Candidates for the state Senate in 2026 are required to file to run from September 11, 2025, to March 10, 2026.<ref>{{Cite web |title=Public Elections Calendar {{!}} data.oregon.gov {{!}} Oregon's Open Data Portal {{!}} Oregon.gov |url=https://data.oregon.gov/Administrative/Public-Elections-Calendar/tzci-8iq5 |access-date=November 9, 2025 |website=data.oregon.gov}}</ref>
+==Outgoing incumbents==
+===Retirements===
+
+* [[Jeff Golden]] (D–[[Ashland, Oregon|Ashland]]), representing [[Oregon's 3rd Senate district|district 3]] since [[2018 Oregon State Senate election|2019]] is retiring.<ref>{{Cite web |title=Jeff Golden withdraws from Southern Oregon Senate race, plans to retire |url=https://www.opb.org/article/2026/02/15/jeff-golden-withdraws-from-southern-oregon-senate-race/ |access-date=2026-02-17 |website=opb |language=en}}</ref>
+
+=== Seeking other office ===
+
+* [[Christine Drazan]] (R–[[Canby, Oregon|Canby]]), representing [[Oregon's 26th Senate district|district 26]] since 2025 is retiring to [[2026 Oregon gubernatorial election|run for governor]].<ref name="Drazan">{{Cite web |title=Republican Christine Drazan appointed to Oregon Senate |url=https://www.opb.org/article/2025/10/23/republican-christine-drazan-appointed-oregon-senate/ |access-date=2025-12-27 |website=opb |language=en}}</ref>
+
+===Disqualified===
+{{See also|2022 Oregon Ballot Measure 113}}
+*[[Cedric Ross Hayden]] (R–[[Lane County, Oregon|Fall Creek]]), representing [[Oregon's 6th Senate district|district 6]] since [[2022 Oregon State Senate election|2023]], was barred from seeking re-election.
+*[[Kim Thatcher]] (R–[[Keizer, Oregon|Keizer]]), representing [[Oregon's 11th Senate district|district 11]] since 2023, was barred from seeking re-election.
+*[[Suzanne Weber]] (R–[[Tillamook, Oregon|Tillamook]]), representing [[Oregon's 16th Senate district|district 16]] since 2023, was barred from seeking re-election.
+
+===Lost renomination===
+*[[Janeen Sollman]] (D–[[Hillsboro, Oregon|Hillsboro]]), representing [[Oregon's 15th Senate district|district 15]] since 2022, lost renomination to Myrna Muñoz<ref>{{cite web|url=https://www.wweek.com/news/state/2026/05/21/myrna-munoz-unseats-sen-janeen-sollman-in-key-democratic-primary/|title=Myrna Muñoz Unseats Sen. Janeen Sollman in Key Democratic Primary|last=Mesh|first=Aaron|date=May 21, 2026|access-date=May 21, 2026|website=[[Willamette Week]]}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|}
+
+== District overview ==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! class="unsortable" | [[Oregon State Senate#81st Senate|District]]
+! class="unsortable" | [[Incumbent]]
+! colspan="2" | Party
+! Previous Margin of victory
+! class="unsortable" | Elected Senator
+! colspan="2" | Party
+|-
+| [[Oregon's 3rd Senate district|3rd]]
+| style="background:#E9E9E9;" | [[Jeff Golden]]
+|style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 3.86%
+| TBD
+|-
+| [[Oregon's 4th Senate district|4th]]
+| [[Floyd Prozanski]]
+|style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 64.11%
+| TBD
+|-
+| [[Oregon's 6th Senate district|6th]]
+| style="background:#E9E9E9;" | [[Cedric Ross Hayden|Cedric Hayden]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 30.62%
+| TBD
+|-
+| [[Oregon's 7th Senate district|7th]]
+| [[James Manning Jr.]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 29.08%
+| TBD
+|-
+| [[Oregon's 8th Senate district|8th]]
+| [[Sara Gelser Blouin]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 19.65%
+| TBD
+|-
+| [[Oregon's 10th Senate district|10th]]
+| [[Deb Patterson]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 6.93%
+| TBD
+|-
+| [[Oregon's 11th Senate district|11th]]
+| style="background:#E9E9E9;" | [[Kim Thatcher]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 5.15%
+| TBD
+|-
+| [[Oregon's 13th Senate district|13th]]
+| [[Courtney Neron Misslin]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 16.15%
+| TBD
+|-
+| [[Oregon's 15th Senate district|15th]]
+| style="background:#E9E9E9;" | [[Janeen Sollman]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 11.12%
+| TBD
+|-
+| [[Oregon's 16th Senate district|16th]]
+| style="background:#E9E9E9;" | [[Suzanne Weber]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 13.13%
+| TBD
+|-
+| [[Oregon's 17th Senate district|17th]]
+| [[Lisa Reynolds]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 57.98%
+| TBD
+|-
+| [[Oregon's 19th Senate district|19th]]
+| [[Rob Wagner (politician)|Rob Wagner]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 32.18%
+| TBD
+|-
+| [[Oregon's 20th Senate district|20th]]
+| [[Mark Meek]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 0.81%
+| TBD
+|-
+| [[Oregon's 24th Senate district|24th]]
+| [[Kayse Jama]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 17.55%
+| TBD
+|-
+| [[Oregon's 26th Senate district|26th]]
+| style="background:#E9E9E9;" | [[Christine Drazan]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 18.31%
+| TBD
+|}
+
+== Detailed results ==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 3|District 3]] • [[#District 4|District 4]] • [[#District 6|District 6]] • [[#District 7|District 7]] • [[#District 8|District 8]] • [[#District 10|District 10]] • [[#District 11|District 11]] • [[#District 13|District 13]] • [[#District 15|District 15]] • [[#District 16|District 16]] • [[#District 17|District 17]] • [[#District 19|District 19]]• [[#District 20|District 20]] • [[#District 24|District 24]] • [[#District 26|District 26]]__NOTOC__
+|}
+
+=== District 3 ===
+Incumbent Democrat [[Jeff Golden]] declined to seek re-election.{{Election box begin no change|title=Democratic primary results<ref name="prim">{{cite web |title=UNOFFICIAL PRIMARY ELECTION Results MAY 19, 2026|url=https://results.oregonvotes.gov/resultsSW.aspx?type=SENATE&map=CTY |website=Oregon Secretary of State |access-date=May 25, 2026}}</ref>}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=Denise Krause|votes=6,078|percentage=35.31}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=Tonia Moro|votes=5,869|percentage=34.09}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=Cristian Mendoza Ruvalcaba|votes=3,051|percentage=17.72}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=Kevin Stine|votes=1,766|percentage=10.26}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=Jim Crary|votes=369|percentage=2.14}}
+{{Election box write-in with party link no change|votes=82|percentage=0.48}}
+{{Election box total no change|votes=17,215|percentage=100.00}}
+{{Election box end}}{{Election box begin no change|title=[[Oregon's 3rd Senate district]] results}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate= Denise Krause |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=Brad Hicks|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=}}{{Election box end}}
+
+=== District 4 ===
+Incumbent Democrat [[Floyd Prozanski]] is running for re-election.{{Election box begin no change|title=[[Oregon's 4th Senate district]] results}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=[[Floyd Prozanski]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=TBD|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}{{Election box total no change|votes=|percentage=100.00}}
+{{Election box end}}
+
+=== District 6 ===
+Incumbent Republican [[Cedric Ross Hayden]] was barred from seeking re-election.{{Election box begin no change|title=Republican primary results<ref name="prim" />}}
+{{Election box winning candidate with party link no change|party=Oregon Republican Party|candidate=Jack Tibbetts|votes=10,964|percentage=51.03}}
+{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=[[Jami Cate]]|votes=9,503|percentage=44.23}}
+{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=Nicole De Graff|votes=949|percentage=4.42}}
+{{Election box write-in with party link no change|votes=69|percentage=0.32}}
+{{Election box total no change|votes=21,485|percentage=100.00}}{{Election box end}}{{Election box begin no change|title=[[Oregon's 6th Senate district]] results}}
+{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=Jack Tibbetts|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=Sierrah Williams|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.00}}{{Election box end}}
+
+=== District 7 ===
+Incumbent Democrat [[James Manning Jr.]] is running for re-election.{{Election box begin no change|title=[[Oregon's 7th Senate district]] results}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=[[James Manning Jr.]] (incumbent)|votes=|percentage=}}{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=Jack Huff|votes=|percentage=}}{{Election box write-in with party link no change|votes=|percentage=}}{{Election box total no change|votes=|percentage=100.00}}{{Election box end}}
+
+=== District 8 ===
+Incumbent Democrat [[Sara Gelser Blouin]] is running for re-election.{{Election box begin no change|title=[[Oregon's 8th Senate district]] results}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=[[Sara Gelser Blouin]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=Valerie Draper Woldeit|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.00}}{{Election box end}}
+
+=== District 10 ===
+Incumbent Democrat [[Deb Patterson (politician)|Deb Patterson]] is running for re-election.{{Election box begin no change|title=[[Oregon's 10th Senate district]] results<ref name="general">{{cite web |title=November 5, 2024, General Election Abstract of Votes |url=https://digitalcollections.library.oregon.gov/pdf/web/viewer.html?file=/assets/displaypdf/292513 |website=Oregon Secretary of State |access-date=26 January 2025}}</ref>}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=[[Deb Patterson (politician)|Deb Patterson]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=Angela Plowhead|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.00}}{{Election box end}}
+
+=== District 11 ===
+Incumbent Republican [[Kim Thatcher]] was barred from seeking re-election.{{Election box begin no change|title=Democratic primary results<ref name="prim" />}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Oregon|candidate=Virginia Stapleton|votes=4,947|percentage=67.65}}{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=[[Teresa Alonso Leon]]|votes=2,325|percentage=31.79}}{{Election box write-in with party link no change|votes=41|percentage=0.56}}{{Election box total no change|votes=7,313|percentage=100.00}}{{Election box end}}{{Election box begin no change|title=[[Oregon's 11th Senate district]] results}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=Virginia Stapleton|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=[[Tracy Cramer]]|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.00}}{{Election box end}}
+
+=== District 13 ===
+Incumbent Democrat [[Courtney Neron Misslin]] is running for re-election.{{Election box begin no change|title=[[Oregon's 13th Senate district]] results}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=[[Courtney Neron Misslin]] (incumbent)|votes=|percentage=}}{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=Glenn Lancaster|votes=|percentage=}}{{Election box write-in with party link no change|votes=|percentage=}}{{Election box total no change|votes=|percentage=100.00}}{{Election box end}}
+
+=== District 15 ===
+Incumbent Democrat [[Janeen Sollman]] ran for re-election. She lost renomination to educator Myrna Muñoz. Muñoz announced her campaign against Sollman, a moderate Democrat, in part to provide a progressive alternative.<ref name=":0">{{Cite news |last=Knudsen |first=Dirk |date=February 18, 2026 |title=Challenger Emerges: Myrna Muñoz to Take On Senator Sollman in SD 15 Primary And Comes Out Swinging |url=https://hillsboroherald.com/challenger-emerges-myrna-munoz-to-take-on-senator-sollman-in-sd-15-primary-and-comes-out-swinging/ |access-date=May 29, 2026 |work=Hillsborough Herald}}</ref> She made opposition to [[AI data center|AI data centers]] and ICE a major part of her platform.<ref name=":0" /> Her campaign additionally drew support from organized labor and various advocacy groups.<ref>{{Cite news |last=VanderHart |first=Dirk |date=April 2, 2026 |title=Some Oregon Democrats get an unlikely primary foe: Their party’s top boosters |url=https://www.opb.org/article/2026/04/02/oregon-democrats-may-primary-election-labor-unions/ |access-date=May 29, 2026 |work=[[Oregon Public Broadcasting]]}}</ref> The contest was described as a factional battle between the party's centrist and left wing factions.<ref>{{Cite news |last=Silverman |first=Julia |date=April 23, 2026 |title=Can Oregon’s progressive left unseat 2 of the Legislature’s most moderate Democrats? |url=https://www.oregonlive.com/politics/2026/04/can-oregons-progressive-left-unseat-2-of-the-legislatures-most-moderate-democrats.html |access-date=May 29, 2026 |work=[[The Oregonian]]}}</ref> Muñoz defeated Sollman by a six-point margin. She will face Republican Harold Hutchinson in the general election.{{Election box begin no change|title=Democratic primary results<ref name="prim" />}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Oregon|candidate=Myrna Muñoz|votes=6,678|percentage=51.79}}{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=[[Janeen Sollman]] (incumbent)|votes=5,885|percentage=45.64}}{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=Nelly Donis-Purcell|votes=283|percentage=2.19}}{{Election box write-in with party link no change|votes=49|percentage=0.38}}{{Election box total no change|votes=12,895|percentage=100.00}}{{Election box end}}{{Election box begin no change|title=[[Oregon's 15th Senate district]] results}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=Myrna Muñoz|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=Harold Hutchinson|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}{{Election box total no change|votes=|percentage=100.00}}{{Election box end}}
+
+=== District 16 ===
+Incumbent Republican [[Suzanne Weber]] was barred from seeking re-election.{{Election box begin no change|title=Republican primary results<ref name="prim" />}}
+{{Election box winning candidate with party link no change|candidate=Courtney Bangs|party=Oregon Republican Party|votes=10,289|percentage=62.36}}
+{{Election box candidate with party link no change|candidate=Tripp Dietrich|party=Oregon Republican Party|votes=4,981|percentage=30.19}}
+{{Election box candidate with party link no change|candidate=Frank Masterfield|party=Oregon Republican Party|votes=1,146|percentage=6.95}}
+{{Election box write-in with party link no change|votes=84|percentage=0.51}}
+{{Election box total no change|votes=16,500|percentage=100.00}}
+{{Election box end}}{{Election box begin no change|title=Democratic primary results<ref name="prim" />}}
+{{Election box winning candidate with party link no change|candidate=[[Rachel Armitage (politician)|Rachel Armitage]]|party=Democratic Party (United States)|votes=12,090|percentage=85.22}}
+{{Election box candidate with party link no change|candidate=Jordan Guttierrez|party=Democratic Party (United States)|votes=1,156|percentage=8.15}}
+{{Election box candidate with party link no change|candidate=Aaron Dickie|party=Democratic Party (United States)|votes=725|percentage=5.11}}
+{{Election box write-in with party link no change|votes=216|percentage=1.52}}
+{{Election box total no change|votes=14,187|percentage=100.00}}
+{{Election box end}}{{Election box begin no change|title=[[Oregon's 16th Senate district]] results}}
+{{Election box candidate with party link no change|candidate=Courtney Bangs|party=Oregon Republican Party|votes=|percentage=}}
+{{Election box candidate with party link no change|candidate=[[Rachel Armitage (politician)|Rachel Armitage]]|party=Democratic Party (United States)|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.00}}
+{{Election box end}}
+
+=== District 17 ===
+Incumbent Democrat [[Lisa Reynolds]] is running for re-election.{{Election box begin no change|title=Democratic primary results<ref name="prim" />}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Oregon|candidate=[[Lisa Reynolds]] (incumbent)|votes=14,240|percentage=86.33}}{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=Autumn Sharp|votes=2,205|percentage=13.37}}{{Election box write-in with party link no change|votes=50|percentage=0.30}}{{Election box total no change|votes=16,495|percentage=100.00}}{{Election box end}}{{Election box begin no change|title=[[Oregon's 17th Senate district]] results<ref name="general" />}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=[[Lisa Reynolds]] (incumbent)|votes=|percentage=}}{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=John Chee|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.00}}{{Election box end}}
+
+=== District 19 ===
+Incumbent Democrat and Senate President [[Rob Wagner (politician)|Rob Wagner]] is running for re-election.{{Election box begin no change|title=[[Oregon's 19th Senate district]] results}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=[[Rob Wagner (politician)|Rob Wagner]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=Mary Dirksen|votes=|percentage=}}
+{{Election box write-in with party link no change|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.00}}{{Election box end}}
+
+=== District 20 ===
+Incumbent Democrat [[Mark Meek]] is running for re-election.{{Election box begin no change|title=[[Oregon's 20th Senate district]] results}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=[[Mark Meek]] (incumbent)|votes=|percentage=}}{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=Michelle Stroh|votes=|percentage=}}{{Election box write-in with party link no change|votes=|percentage=}}{{Election box total no change|votes=|percentage=100.00}}{{Election box end}}
+
+=== District 24 ===
+Incumbent Democrat [[Kayse Jama]] is running for re-election.{{Election box begin no change|title=[[Oregon's 24th Senate district]] results<ref name="general" />}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=[[Kayse Jama]] (incumbent)|votes=|percentage=}}{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=TBD|votes=|percentage=}}{{Election box write-in with party link no change|votes=|percentage=}}{{Election box total no change|votes=|percentage=100.00}}{{Election box end}}
+
+=== District 26 ===
+Incumbent Republican [[Christine Drazan]] declined to seek re-election, instead [[2026 Oregon gubernatorial election|running for governor of Oregon]].{{Election box begin no change|title=Democratic primary results<ref name="prim" />}}
+{{Election box winning candidate with party link no change|party=Democratic Party of Oregon|candidate=Nicole Bassett|votes=12,852 |percentage=90.71}}
+{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=Matthew Favro|votes=1,156|percentage=8.16}}{{Election box write-in with party link no change|votes=160|percentage=1.13}}{{Election box total no change|votes=14,168|percentage=100.00}}{{Election box end}}{{Election box begin no change|title=[[Oregon's 26th Senate district]] results<ref name="general" />}}
+{{Election box candidate with party link no change|party=Oregon Republican Party|candidate=[[Jeff Helfrich]]|votes=|percentage=}}{{Election box candidate with party link no change|party=Democratic Party of Oregon|candidate=Nicole Bassett|votes=|percentage=}}{{Election box write-in with party link no change|votes=|percentage=}}{{Election box total no change|votes=|percentage=100.00}}{{Election box end}}
+
+== References ==
+{{Reflist}}{{2026 United States elections}}
+
+[[Category:2026 Oregon elections]]
+[[Category:2026 state legislature elections in the United States|Oregon Senate]]
+[[Category:Oregon Senate elections]]
+[[Category:Long stubs with short prose]]
+
+{{Oregon-election-stub}}

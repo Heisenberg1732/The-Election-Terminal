@@ -1,0 +1,420 @@
+<!-- title: 2026 Colorado Senate election -->
+{{Short description|none}} <!-- "none" is preferred when the title is already sufficiently detailed; see [[WP:SDNONE]] -->
+{{Distinguish|2026 United States Senate election in Colorado}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=September 2023}}
+{{Infobox election
+| election_name = 2026 Colorado Senate election
+| country = Colorado
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Colorado Senate election
+| previous_year = 2024
+| election_date = November 3, 2026
+| next_election = 2028 Colorado Senate election
+| next_year = 2028
+| seats_for_election = 18 of the 35 seats in the [[Colorado Senate]]
+| majority_seats = 18
+| image_size = x160px
+| image1 = Colorado State Senator Robert Rodriguez in 2023.jpg
+| leader1 = [[Robert Rodriguez (politician)|Robert Rodriguez]]<br/>(term-limited)
+| party1 = Colorado Democratic Party
+| leader_since1 = September 8, 2023
+| seats_before1 = '''23'''
+| seats_needed1 = {{steady}}
+| seats_after1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = {{increase}} 7.30 [[Percentage points|pp]]
+| image2 = Colorado State Senator Cleave Simpson in 2023.jpg
+| leader2 = [[Cleave Simpson]]
+| party2 = Colorado Republican Party
+| leader_since2 = June 12, 2025
+| seats_before2 = 12
+| seats_after2 = 
+| seats_needed2 = {{increase}} 6
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map = [[File:2026 Colorado State Senate election.svg|350px]]
+| map_caption = '''Map of the incumbents:'''<br />{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring or term-limited}} <br />{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring or term-limited}}<br/>{{legend0|#6D6D6D|Vacant}} {{legend0|#D3D3D3|No election}}
+| title = [[President of the Colorado Senate|President of the Senate]]
+| before_election = [[James Coleman (politician)|James Coleman]]
+| before_party = [[Colorado Democratic Party|Democratic]]
+| after_election = 
+| after_party = 
+| last_election1 = 12 seats, 56.35%
+| last_election2 = 6 seats, 41.01%
+| leaders_seat1 = {{nowrap|[[Colorado's 32nd Senate district|32nd]]&ndash;[[Denver, Colorado|Denver]]}}
+| leaders_seat2 = {{nowrap|[[Colorado's 6th Senate district|6th]]&ndash;[[Alamosa, Colorado|Alamosa]]}}
+| 1blank = Seats up
+| 1data1 = 11
+| 1data2 = 6
+}}
+{{Elections in Colorado}}
+The '''2026 Colorado Senate election''' is scheduled to be held on November 3, 2026. Voters in 18 out of the 35 districts of the state [[Colorado Senate|Senate]] will elect their representative for a four-year term.<ref name=senatetermlimits>{{cite web|url=https://leg.colorado.gov/publications/senate-term-limits|title=Senate Term Limits|website=Colorado General Assembly}}</ref> This election will coincide with other Colorado elections of the same year and the biennial [[2026 United States elections|United States elections]].
+
+== Background ==
+[[File:2024 co pres sd.svg|400px|thumb|center| {{col-begin}} {{col-2}} '''Harris''' {{legend|#B9D7FF|40–50%}} {{legend|#86B6F2|50–60%}} {{legend|#4389E3|60–70%}} {{legend|#1666CB|70–80%}} {{legend|#0645B4|80-90%}}{{col-2}} '''Trump''' {{legend|#F2B3BE|40–50%}} {{legend|#E27F90|50–60%}} {{legend|#CC2F4A|60–70%}} {{legend|#d40000|70–80%}}  {{col-end}}]]
+In the 2024 US Presidential Election, Kamala Harris won 24 districts, while Donald Trump won 11. Republicans represented one district where Harris had won in 2024: District 30 (Harris +2.42%), represented by John Carson. Additionally, one Democrat, Nick Hinrichsen, represented District 3, which Trump won by 5.13%.
+
+==Retiring incumbents==
+===Democrats===
+* [[Colorado's 3rd Senate district|District 3]]: [[Nick Hinrichsen]] is retiring.<ref>{{cite news |last1=Bartolo|first1=James|title=Incumbent Pueblo state senator won't seek reelection. What's next for Pueblo Democrats?|url=https://www.chieftain.com/story/news/2025/06/05/pueblos-nick-hinrichsen-drops-out-of-senate-district-3-race/84048379007/ |access-date=June 9, 2025 |work=The Pueblo Chieftain |date=June 5, 2025}}</ref>
+* [[Colorado's 20th Senate district|District 20:]] [[Lisa Cutter]] is retiring to run for Jefferson County Commissioner.<ref>{{Cite web |title=TRACER Colorado |url=https://tracer.sos.colorado.gov/PublicSite/SearchPages/CandidateDetail.aspx?OrgID=49224&Type=CA&SeqID=63454 |access-date=November 18, 2025}}</ref>
+* [[Colorado's 22nd Senate district|District 22]]: [[Jessie Danielson]] is term-limited.
+* [[Colorado's 32nd Senate district|District 32]]: [[Robert Rodriguez (politician)|Robert Rodriguez]] is term-limited.
+* [[Colorado's 34th Senate district|District 34]]: [[Julie Gonzales]] is term-limited and [[2026 United States Senate election in Colorado|ran for the U.S. Senate]]
+
+===Republicans===
+* [[Colorado's 4th Senate district|District 4]]: [[Mark Baisley]] is retiring to [[2026 United States Senate election in Colorado|run for the U.S. Senate]].<ref>{{Cite web |last=Toomer|first=Lindsey |date=January 5, 2026 |title= Republican Mark Baisley now running for U.S. Senate, drops bid for Colorado governor|url= https://coloradonewsline.com/briefs/mark-baisley-senate-colorado/ |access-date=January 6, 2026 |website=Colorado Newsline |language=en}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{Cite web |last=Jacobson |first=Louis |date=16 October 2026 |title=The Key State Legislative Races: GOP Plays Defense in Midwest and Elsewhere |url=https://centerforpolitics.org/crystalball/the-key-state-legislative-races-gop-plays-defense-in-midwest-and-elsewhere/ |access-date=16 October 2026 |website=Sabato's Crystal Ball}}</ref>
+|{{USRaceRating|Safe|D}}
+| October 16, 2026
+|-
+| align="left" |[[State Navigate]]<ref>{{Cite web |title=2025 Colorado Forecasts |url=https://projects.statenavigate.com/25-26/states/co/forecast.html#upper |access-date=2026-09-02 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Safe|D}}
+|August 27, 2026
+|}
+
+==Incumbents and candidates==
+† - Incumbent term-limited or not seeking re-election
+{| class="wikitable sortable"
+|- valign="bottom"
+! colspan="1" rowspan="2" | Dist.
+! rowspan="2" |{{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{Cite web|title=Dave's Redistricting|url=https://davesredistricting.org/join/9b5ec272-1fba-4a7a-ac6c-f2dcb4c6d0ae|access-date=2025-06-09}}</ref>
+! colspan="4" |Incumbent
+! class="unsortable" |This race
+|-
+!Member
+!Party 
+!First Elected
+!Status
+!Candidates<ref>{{Cite web |title=2026 Unofficial Primary Election Candidate List |url=https://www.sos.state.co.us/pubs/elections/vote/primaryCandidates.html |access-date=2026-04-29 |website=www.sos.state.co.us}}</ref>
+|-
+|[[Colorado's 1st Senate district|1st]] 
+| {{Shading PVI|R |44.4}}
+|[[Byron Pelton]]
+| {{Party shading/Republican}} |Republican
+|2022
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}Jamie Jeffery
+*{{Party stripe|Republican Party (US)}}[[Byron Pelton]]
+}}
+|-
+| [[Colorado's 3rd Senate district|3rd]] 
+| {{Shading PVI|R |5.1}}
+| [[Nick Hinrichsen]]†
+| {{Party shading/Democratic}} |Democratic
+| 2022 (Appointed)
+|{{Party shading/Hold}} |Incumbent Retiring
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}Dana Charles
+*{{Party stripe|Democratic Party (US)}}Aaron Gutierrez
+}}
+|-
+| [[Colorado's 4th Senate district|4th]] 
+| {{Shading PVI|R |17.2}}
+| [[Mark Baisley]]†
+| {{Party shading/Republican}} |Republican
+| 2022
+|{{Party shading/Hold}} |Incumbent Retiring
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}Teddy Collins
+*{{Party stripe|Democratic Party (US)}}Justin Kurth
+}}
+|-
+| [[Colorado's 7th Senate district|7th]] 
+| {{Shading PVI|R |24.8}}
+| [[Janice Rich]]
+| {{Party shading/Republican}} |Republican
+| 2022
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}[[Janice Rich]]
+}}
+|-
+| [[Colorado's 8th Senate district|8th]] 
+| {{Shading PVI|D |10.2}}
+| [[Dylan Roberts]]
+| {{Party shading/Democratic}} |Democratic
+| 2022
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}Corey Marshall
+*{{Party stripe|Democratic Party (US)}}[[Dylan Roberts]]
+}}
+|-
+| [[Colorado's 9th Senate district|9th]] 
+| {{Shading PVI|R |14.6}}
+| [[Lynda Zamora Wilson]]
+| {{Party shading/Republican}} |Republican
+| 2025 (Appointed)
+| {{party shading/Loss}} |Incumbent Lost Re-nomination
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}[[Terri Carver]]
+*{{Party stripe|Democratic Party (US)}}William Delano Moses III
+}} 
+|-
+| [[Colorado's 11th Senate district|11th]] 
+| {{Shading PVI|D |4.3}}
+| [[Tony Exum]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}[[Tony Exum]]
+*{{Party stripe|Republican Party (US)}}Levon Stilson
+*{{Party stripe|Libertarian Party (US)}}Janet Turner
+}} 
+|-
+| [[Colorado's 15th Senate district|15th]] 
+| {{Shading PVI|D |7.7}}
+| [[Janice Marchman]]
+| {{Party shading/Democratic}} |Democratic
+|2022
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}[[Janice Marchman]]
+*{{Party stripe|Republican Party (US)}}Rob Woodward
+}}
+|-
+| [[Colorado's 17th Senate district|17th]] 
+| {{Shading PVI|D |39.6}}
+| [[Katie Wallace]]
+| {{Party shading/Democratic}} |Democratic
+|2025 (Appointed)
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}Pat Miller
+*{{Party stripe|Democratic Party (US)}}[[Katie Wallace]]
+}}
+|-
+| [[Colorado's 20th Senate district|20th]] 
+| {{Shading PVI|D |17.3}}
+| [[Lisa Cutter]]†
+| {{Party shading/Democratic}} |Democratic
+| 2022
+|{{Party shading/Hold}} |Incumbent Retiring
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}[[Sheila Lieder]]
+*{{Party stripe|Republican Party (US)}}Richard Mancuso
+}}
+|-
+| [[Colorado's 21st Senate district|21st]] 
+| {{Shading PVI|D |3.7}}
+| [[Adrienne Benavidez]]
+| {{Party shading/Democratic}} |Democratic
+| 2026 (Appointed)
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}Frederick Alfred Jr
+*{{Party stripe|Democratic Party (US)}}[[Adrienne Benavidez]]
+}}
+|-
+| [[Colorado's 22nd Senate district|22nd]] 
+| {{Shading PVI|D |32.9}}
+| [[Jessie Danielson]]†
+| {{Party shading/Democratic}} |Democratic
+| 2018
+|{{Party shading/Hold}} |Incumbent Retiring
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}[[Monica Duran]]
+*{{Party stripe|Republican Party (US)}}Steve Harkess
+}}
+|-
+| [[Colorado's 24th Senate district|24th]] 
+| {{Shading PVI|D |6.7}}
+| [[Kyle Mullica]]
+| {{Party shading/Democratic}} |Democratic
+| 2022
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}Kevin Allen
+*{{Party stripe|Democratic Party (US)}}[[Kyle Mullica]]
+}}
+|-
+| [[Colorado's 25th Senate district|25th]] 
+| {{Shading PVI|D |23.1}}
+| [[William Lindstedt]]
+| {{Party shading/Democratic}} |Democratic
+| 2026 (Appointed)
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}Rich Guggenheim
+*{{Party stripe|Democratic Party (US)}}[[William Lindstedt]]
+*{{Party stripe|Independent}}Mark Philip Bromley
+}}
+|-
+| [[Colorado's 27th Senate district|27th]] 
+| {{Shading PVI|D |12.1}}
+| [[Tom Sullivan (Colorado politician)|Tom Sullivan]]
+| {{Party shading/Democratic}} |Democratic
+| 2022
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}Danielle Lammon
+*{{Party stripe|Democratic Party (US)}}[[Tom Sullivan (Colorado politician)|Tom Sullivan]]
+*{{Party stripe|Libertarian Party (US)}}Michele Poague
+}}
+|-
+| [[Colorado's 29th Senate district|29th]] 
+| {{Shading PVI|D |27}}
+| [[Iman Jodeh]]
+| {{Party shading/Democratic}} |Democratic
+| 2025 (Appointed)
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}[[Iman Jodeh]]
+*{{Party stripe|Republican Party (US)}}Robert McKenna
+}}
+|-
+| [[Colorado's 30th Senate district|30th]] 
+| {{Shading PVI|D |2.4}}
+| [[John Carson (Colorado politician)|John Carson]]
+| {{Party shading/Republican}} |Republican
+| 2025 (Appointed)
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}[[John Carson (Colorado politician)|John Carson]]
+*{{Party stripe|Democratic Party (US)}}Kevin Leung
+}}
+|-
+| [[Colorado's 31st Senate district|31st]] 
+| {{Shading PVI|D |64.5}}
+| [[Matt Ball (Colorado politician)|Matt Ball]]
+| {{Party shading/Democratic}} |Democratic
+| 2025 (Appointed)
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}[[Matt Ball (Colorado politician)|Matt Ball]]}}
+|-
+| [[Colorado's 32nd Senate district|32nd]] 
+| {{Shading PVI|D |47.7}}
+| [[Robert Rodriguez (politician)|Robert Rodriguez]]†
+| {{Party shading/Democratic}} |Democratic
+| 2018
+|{{Party shading/Hold}} |Incumbent Retiring
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}[[Emily Sirota]]
+*{{Party stripe|Republican Party (US)}}Sydnnia Wulff
+}}
+|-
+| [[Colorado's 34th Senate district|34th]] 
+| {{Shading PVI|D |57.8}}
+| [[Julie Gonzales]]†
+| {{Party shading/Democratic}} |Democratic
+| 2018
+|{{Party shading/Hold}} |Incumbent Retiring
+|{{Plainlist|
+*{{Party stripe|Republican Party (US)}}Jack Daus
+*{{Party stripe|Democratic Party (US)}}Chela Garcia Irlando
+*{{Party stripe|Libertarian Party (US)}}Jacob Luria
+}}
+|-
+| [[Colorado's 35th Senate district|35th]] 
+| {{Shading PVI|R |43.5}}
+| [[Rod Pelton]]
+| {{Party shading/Republican}} |Republican
+| 2022
+|	Incumbent Running
+|{{Plainlist|
+*{{Party stripe|Democratic Party (US)}}Duane Gurule
+*{{Party stripe|Republican Party (US)}}[[Rod Pelton]]
+*{{Party stripe|Libertarian Party (US)}}Richard Graf
+*{{Party stripe|Independent}}Travis Star Nelson
+}}
+|-
+|}
+
+== Detailed Results ==
+{{Election box begin no change|title=District 1 Democratic primary<ref>{{cite web |title=Primary Election Results - June 30, 2026 |url=https://www.sos.state.co.us/pubs/elections/Results/2026/2026PrimaryStateAbstractofResultsCast.pdf |website=[[Secretary of State of Colorado]]|date=October 4, 2026}}</ref>}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Jamie Jeffery|votes=8,930|percentage=100.00}}
+{{Election box total no change|votes=8,930|percentage=100.00}}
+{{Election box end}}
+{{Election box begin no change|title=District 1 Republican primary<ref>{{cite web |title=Canvass Results for 2026 Partisan Primary - 8/11/2026 |url=https://elections.wi.gov/sites/default/files/documents/August%202026%20Partisan%20Primary_Summary%20Results.pdf |website=[[Wisconsin Elections Commission]]|date=October 3, 2026}}</ref>}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Byron Pelton]] (incumbent)|votes=23,402|percentage=100.00}}
+{{Election box total no change|votes=23,402|percentage=100.00}}
+{{Election box end}}
+{{Election box begin no change|title=District 1 general election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Byron Pelton]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Jamie Jeffery|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}
+{{Election box end}}{{Clear}}
+
+==Footnotes==
+{{notelist}}
+
+==References==
+{{Reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 1st district candidates'''
+*[https://www.jamiejefferycolorado.com/ Jamie Jeffery (D)]
+*[https://www.byronpelton.com/ Byron Pelton (R)]
+'''Official campaign websites for 3rd district candidates'''
+*[https://www.danacharles4colorado.com/ Dana Charles (R)]
+*[https://www.aaronforpueblo.com/ Aaron Gutierrez (D)]
+'''Official campaign websites for 4th district candidates'''
+*[https://www.collinsforcolorado.com/ Teddy Collins (R)]
+*[https://www.kurthforcolorado.com/ Justin Kurth (D)]
+'''Official campaign websites for 7th district candidates'''
+*[https://www.janicerichforcolorado.com/ Janice Rich (R)]
+'''Official campaign websites for 8th district candidates'''
+*[https://marshall4co.com/ Corey Marshall (R)]
+*[https://dylanroberts.org/ Dylan Roberts (D)]
+'''Official campaign websites for 9th district candidates'''
+*[https://www.terricarver.org/ Terri Carver (R)]
+*[https://www.moses4senatesd9.org/ William Moses (D)]
+'''Official campaign websites for 11th district candidates'''
+*[https://www.tonyexum.com/ Thomas Exum Sr. (D)]
+*[https://stilson4colorado.com/ Levon Stilson (R)]
+'''Official campaign websites for 15th district candidates'''
+*[https://www.janiceforcolorado.com/ Janice Marchman (D)]
+*[https://woodwardforcolorado.com/ Rob Woodward (R)]
+'''Official campaign websites for 20th district candidates'''
+*[https://www.liederforcolorado.com/ Sheila Lieder (D)]
+*[https://www.mancusoforcolorado.com/ Rich Mancuso (R)]
+'''Official campaign websites for 22nd district candidates'''
+*[https://www.monicaduran.com/ Monica Duran (D)]
+*[https://steve4colorado.us/ Steve Harkess (R)]
+'''Official campaign websites for 24th district candidates'''
+*[https://kevinallenforsd24.com/ Kevin Allen (R)]
+*[https://kylemullica.com/ Kyle Mullica (D)]
+'''Official campaign websites for 25th district candidates'''
+*[https://www.votebromley.com/ Mark Bromley (I)]
+*[https://paulforsd25.com/ Paul Kohlhoff (R)]
+*[https://www.williamforcolorado.com/ William Lindstedt (D)]
+'''Official campaign websites for 27th district candidates'''
+*[https://danielleforsd27.com/ Danielle Lammon (R)]
+*[http://sullivanforcolorado.com/ Tom Sullivan (D)]
+'''Official campaign websites for 30th district candidates'''
+*[https://www.carsonforstatesenate.com/ John Carson (R)]
+*[https://www.kevinfordougco.com/ Kevin Leung (D)]
+'''Official campaign websites for 32nd district candidates'''
+*[https://emilyforcolorado.com/ Emily Sirota (D)]
+'''Official campaign websites for 34th district candidates'''
+*[https://www.chelaforcolorado.com/ Chela Garcia Irlando (D)]
+*[https://jenniferforcoloradosenate.com/ Jennifer Qualteri (R)]
+'''Official campaign websites for 35th district candidates'''
+*[https://www.travisforcolorado.com/ Travis Nelson (I)]
+*[https://www.peltonforcolorado.com/ Rod Pelton (R)]
+
+{{div col end}}
+
+{{2026 United States elections}}
+
+[[Category:2026 Colorado elections|Senate]]
+[[Category:Colorado Senate elections]]
+[[Category:2026 state legislature elections in the United States|Colorado Senate]]

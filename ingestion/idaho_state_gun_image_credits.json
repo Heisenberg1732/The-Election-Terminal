@@ -1,0 +1,12 @@
+{
+  "ballotQuestion": "Idaho advisory question, House Bill 932 (Official State Gun), 2026-11-03",
+  "processing": "Each photo was cut out from its background (or taken from the Commons transparent version), cropped to the one firearm, and placed on the program's 512x256 transparent canvas so the option's colour shows behind it. Files: app/static/images/candidates/<candidate id>.png",
+  "images": {
+    "14893": {"option": "Winchester Model 1894", "commonsFile": "File:Winchester-94-32spl noBG.png", "license": "CC BY-SA 4.0", "page": "https://commons.wikimedia.org/wiki/File:Winchester-94-32spl_noBG.png"},
+    "14894": {"option": "Winchester Model 1873", "commonsFile": "File:Winchester 1873 Rifle.jpg", "license": "CC0", "page": "https://commons.wikimedia.org/wiki/File:Winchester_1873_Rifle.jpg"},
+    "14895": {"option": "Colt Single Action Army", "commonsFile": "File:Colt single action 3.jpg", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:Colt_single_action_3.jpg"},
+    "14896": {"option": "M1 Garand", "commonsFile": "File:M1 Garand rifle USA noBG new.png", "license": "CC BY-SA 4.0", "attribution": "Armémuseum (The Swedish Army Museum)", "page": "https://commons.wikimedia.org/wiki/File:M1_Garand_rifle_USA_noBG_new.png"},
+    "14897": {"option": "Colt M1911", "commonsFile": "File:M1911 and M1911A1 pistols.JPG", "license": "Public domain", "page": "https://commons.wikimedia.org/wiki/File:M1911_and_M1911A1_pistols.JPG"},
+    "14898": {"option": "Remington Model 700", "commonsFile": "File:Remington Model 700.JPG", "license": "CC BY-SA 3.0", "attribution": "en:User:M855GT", "page": "https://commons.wikimedia.org/wiki/File:Remington_Model_700.JPG"}
+  }
+}

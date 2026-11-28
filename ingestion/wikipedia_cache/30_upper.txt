@@ -1,0 +1,815 @@
+<!-- title: 2026 Montana Senate election -->
+{{Short description|none}}
+{{Distinguish|2026 United States Senate election in Montana}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Montana Senate election
+| country = Montana
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Montana Senate election
+| previous_year = 2024
+| next_election = 2028 Montana Senate election
+| next_year = 2028
+| seats_for_election = 25 of 50 seats in the [[Montana Senate]]
+| majority_seats = 26
+| election_date = {{Start date|2026|11|03}}
+| turnout = 
+| image1 = 
+| image_size1 = 
+| leader1 = [[Matt Regier]]
+| party1 = Republican Party (United States)
+| colour1 = ff3333
+| leader_since1 = January 6, 2025
+| leaders_seat1 = 5th
+| last_election1 = '''32'''
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = 
+| image_size2 = 
+| leader2 = [[Pat Flowers (politician)|Pat Flowers]] (term-limited)
+| party2 = Democratic Party (United States)
+| colour2 = 3333ff
+| leader_since2 = January 2, 2023
+| leaders_seat2 = 31st
+| last_election2 = 18
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| title = [[President of the Senate|Senate President]]
+| before_election = [[Matt Regier]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+| map_image = 2026_Montana_Senate_election_retirements_map_with_district_numbers.svg
+| map_size = 
+| map_caption = {{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Term-limited or retiring Republican}}<br />{{legend0|#92C5DE|Democratic hold}} {{legend0|#0671B0|Term-limited or retiring Democrat}}<br/>{{legend0|#D3D3D3|No election}}
+}}
+{{Elections in Montana}}
+
+The '''2026 Montana Senate election''' will be held on November 3, 2026, to elect half of the members of the [[Montana Senate]].<ref>{{Cite web |title=Montana State Senate elections, 2026 |url=https://ballotpedia.org/Montana_State_Senate_elections,_2026 |access-date=July 14, 2025 |website=Ballotpedia |language=en}}</ref>
+
+==Retirements==
+
+===Republicans===
+#District 1: [[Mike Cuffe]] is term-limited.
+#District 4: [[John Fuller (Montana politician)|John Fuller]] did not file for re-election.
+#District 9: [[Bruce Gillespie (politician)|Bruce Gillespie]] is term-limited.
+#District 10: [[Jeremy Trebas]] is [[2026 Montana Public Service Commission election|running for Public Service Commission]].
+#District 11: [[Daniel Emrich]] did not file for re-election.
+#District 12: [[Wendy McKamey]] did not file for re-election.
+#District 14: [[Russel Tempel]] is term-limited.
+#District 18: [[Kenneth Bogner]] is term-limited.
+#District 29: [[John Esp]] is term-limited.
+#District 43: [[Jason Ellsworth]] is term-limited.
+
+===Democrats===
+#District 8: [[Susan Webber (politician)|Susan Webber]] is term-limited.
+#District 31: [[Pat Flowers (politician)|Pat Flowers]] is term-limited.
+#District 32: [[Denise Hayman]] did not file for re-election.
+#District 41: [[Janet Ellis (politician)|Janet Ellis]] is term-limited.
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|}
+
+==Summary of results by district==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! |{{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Dave's Redistricting |url=https://davesredistricting.org/maps#stats::def19658-4d7c-4d36-a9c8-6d22ed5bf6ec |access-date=July 15, 2025}}</ref> !! Incumbent !! colspan="2" | Party !! Elected Senator !! colspan="2" | Outcome
+|-
+|1st
+| {{Shading PVI|R|54.9}}
+| style="background:#E9E9E9;"| {{sortname|Mike|Cuffe}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|4th
+| {{Shading PVI|R|32.2}}
+| style="background:#E9E9E9;"|  {{sortname|John|Fuller|dab=Montana politician}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|6th
+| {{Shading PVI|R|42.8}}
+| {{sortname|Mark|Noland}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|8th
+| {{Shading PVI|D|9.1}}
+| style="background:#E9E9E9;"| {{sortname|Susan|Webber|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Montana Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+|9th
+| {{Shading PVI|R|47.7}}
+| style="background:#E9E9E9;"| {{sortname|Bruce|Gillespie|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|10th
+| {{Shading PVI|R|5.6}}
+| style="background:#E9E9E9;"|  {{sortname|Jeremy|Trebas}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|11th
+| {{Shading PVI|R|20.0}}
+| style="background:#E9E9E9;"| {{sortname|Daniel|Emrich}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|12th
+| {{Shading PVI|R|15.4}}
+| style="background:#E9E9E9;"| {{sortname|Wendy|McKamey}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|14th
+| {{Shading PVI|R|39.7}}
+| style="background:#E9E9E9;"| {{sortname|Russel|Tempel}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|18th
+| {{Shading PVI|R|55.7}}
+| style="background:#E9E9E9;"| {{sortname|Kenneth|Bogner}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|19th
+| {{Shading PVI|R|59.6}}
+| {{sortname|Barry|Usher}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|22nd
+| {{Shading PVI|R|30.5}}
+| {{sortname|Daniel|Zolnikov}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|23rd
+| {{Shading PVI|D|1.1}}
+| {{sortname|Emma|Kerr-Carpenter}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Montana Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+|25th
+| {{Shading PVI|R|24.1}}
+| {{sortname|Dennis|Lenz}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|28th
+| {{Shading PVI|R|46.5}}
+| {{sortname|Forrest|Mandeville}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|29th
+| {{Shading PVI|D|2.2}}
+| style="background:#E9E9E9;"| {{sortname|John|Esp}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|31st
+| {{Shading PVI|D|18.0}}
+| style="background:#E9E9E9;"| {{sortname|Pat|Flowers|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Montana Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+|32nd
+| {{Shading PVI|D|8.6}}
+| style="background:#E9E9E9;"| {{sortname|Denise|Hayman}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Montana Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+|34th
+| {{Shading PVI|R|34.2}}
+| {{sortname|Shelley|Vance}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|41st
+| {{Shading PVI|D|6.5}}
+| style="background:#E9E9E9;"| {{sortname|Janet|Ellis|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Montana Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+|42nd
+| {{Shading PVI|R|13.1}}
+| {{sortname|Mary Ann|Dunwell}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Montana Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+|43rd
+| {{Shading PVI|R|38.9}}
+| style="background:#E9E9E9;"| {{sortname|Jason|Ellsworth}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Montana Republican Party|Rep]]
+| TBD
+|
+|
+|-
+|48th
+| {{Shading PVI|D|40.5}}
+| {{sortname|Andrea|Olsen}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Montana Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+|49th
+| {{Shading PVI|D|17.1}}
+| {{sortname|Willis|Curdy}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Montana Democratic Party|Dem]]
+| TBD
+|
+|
+|-
+|50th
+| {{Shading PVI|D|31.1}}
+| {{sortname|Shane|Morigeau}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Montana Democratic Party|Dem]]
+| TBD
+|
+|
+|}
+
+== List of districts ==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 1|District 1]] • [[#District 4|District 4]] • [[#District 6|District 6]] • [[#District 8|District 8]] • [[#District 9|District 9]] • [[#District 10|District 10]] • [[#District 11|District 11]] • [[#District 12|District 12]] • [[#District 14|District 14]] • [[#District 18|District 18]] • [[#District 19|District 19]] • [[#District 22|District 22]] • [[#District 23|District 23]] • [[#District 25|District 25]] • [[#District 28|District 28]] • [[#District 29|District 29]] • [[#District 31|District 31]] • [[#District 32|District 32]] • [[#District 34|District 34]] • [[#District 41|District 41]] • [[#District 42|District 42]] • [[#District 43|District 43]] • [[#District 48|District 48]] • [[#District 49|District 49]] • [[#District 50|District 50]] __NOTOC__
+|}
+
+==District 1==
+The 1st district includes all of [[Lincoln County, Montana|Lincoln County]] and a portion of [[Flathead County, Montana|Flathead County]].<ref name="districts">{{cite web |title=Districts and Legislators of the 69th Montana Legislature (2025 - 2026) |url=https://www.legmt.gov/districts/ |publisher=Montana Legislature |access-date=July 17, 2025 |date=16 September 2024}}</ref> The incumbent is Republican [[Mike Cuffe]], who is term-limited and cannot run for re-election to another term.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Steve Gunderson (Montana politician)|Steve Gunderson]], former state representative from the 1st district (2017–2025)<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*Vincent Backen<ref name="PrimaryListSOS">{{cite web |title=Federal Primary 2026 |url=https://candidatefiling.mt.gov/candidatefiling/CandidateList.aspx?e=450002928 |website=[[Montana Secretary of State]] |access-date=28 May 2026}}</ref>
+*[[Neil Duram]], state representative from the 1st district (2025–present)<ref name="PrimaryListSOS"/>
+
+=====Term-limited=====
+*[[Mike Cuffe]], incumbent senator
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Jonathan Russell Jameson<ref name="PrimaryListSOS"/>
+
+==District 4==
+The 4th district encompasses the city of [[Kalispell, Montana|Kalispell]].<ref name="districts" /> The incumbent is Republican [[John Fuller (Montana politician)|John Fuller]], who was elected in 2022 with 62.2% of the vote.<ref name="MT2022">{{cite web |title=2022 Legislative General Election Canvass |url=https://sosmt.gov/wp-admin/admin-ajax.php?juwpfisadmin=false&action=wpfd&task=file.download&wpfd_category_id=32&wpfd_file_id=57558&token=4da10c4cd65766c3798549896424f7a9&preview=1 |publisher=Montana Secretary of State |access-date=July 17, 2025}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Presumptive nominee=====
+*[[Amy Regier]], state representative from the 6th district (2021–present)<ref name="PrimaryListSOS"/>
+=====Declined=====
+*[[John Fuller (Montana politician)|John Fuller]], incumbent senator
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Kyle Waterman, nominee for this district in [[2022 Montana Senate election#District 4|2022]] and for the second senate district in [[2020 Montana Senate election#District 2|2020]]<ref name="PrimaryListSOS"/>
+
+==District 6==
+The 6th district includes portions of [[Flathead County, Montana|Flathead]], [[Glacier County, Montana|Glacier]], and [[Lake County, Montana|Lake]] counties.<ref name="districts" /> The incumbent is Republican [[Mark Noland]], who was elected to the 5th district in 2022 with 100% of the vote.<ref name="MT2022"/>
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Mark Noland]], incumbent senator<ref name="PrimaryListSOS"/>
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Patrick Fitzpatrick<ref name="PrimaryListSOS"/>
+
+==District 8==
+The 6th district includes all or portions of [[Flathead County, Montana|Flathead]] and [[Lake County, Montana|Lake]] counties.<ref name="districts" /> The incumbent is Democrat [[Susan Webber (politician)|Susan Webber]], who is term-limited and cannot run for re-election to another term.
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Tyson Running Wolf]], state representative from the 16th district (2021–present)<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*Jade-Heather Ackerman<ref name="PrimaryListSOS"/>
+
+=====Term-limited=====
+*[[Susan Webber (politician)|Susan Webber]], incumbent senator
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Christopher Paul Buckles, nominee for the 100th state representative district in 2024<ref name="PrimaryListSOS"/>
+
+==District 9==
+The 9th district includes all of [[Teton County, Wyoming|Teton]] and [[Toole County, Montana|Toole]] counties, and most of [[Pondera County, Montana|Pondera]] and [[Lewis and Clark County, Montana|Lewis and Clark]] counties, excluding [[Heart Butte, Montana|Heart Butte]] and [[Helena, Montana|Helena]].<ref name="districts" /> The incumbent is Republican [[Bruce Gillespie (politician)|Bruce Gillespie]], who is term-limited and cannot run for re-election to another term.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Llew Jones]], state representative from the 18th district (2019–present), former state senator (2011–2019) from the 9th (2015–2019) and 14th districts (2011–2015)<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*[[Zachary Wirth]], state representative (2023–present) from the 17th (2025–present) and 80th districts (2023–2025)<ref name="PrimaryListSOS"/>
+
+=====Term-limited=====
+*[[Bruce Gillespie (politician)|Bruce Gillespie]], incumbent senator
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Noy Holland<ref name="PrimaryListSOS"/>
+
+==District 10==
+The 10th district encompasses the city of [[Great Falls, Montana|Great Falls]].<ref name="districts" /> The incumbent is Republican [[Jeremy Trebas]], who was elected to the 13th district in 2022 with 51.7% of the vote.<ref name="MT2022" />
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Jessica Dyrdahl<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*Maximus Dascoulias<ref name="PrimaryListSOS"/>
+
+=====Declined=====
+*[[Jeremy Trebas]], incumbent senator ''([[2026 Montana Public Service Commission election|running for Public Service Commission]])''
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Margaret Mitchell<ref name="PrimaryListSOS"/>
+
+==District 11==
+The 11th district encompasses the northern outskirts of the city of [[Great Falls, Montana|Great Falls]].<ref name="districts" /> The incumbent is Republican [[Daniel Emrich]], who was elected in 2022 with 52.9% of the vote.<ref name="MT2022" />
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Steven Galloway (politician)|Steven Galloway]], former state representative from the 24th district (2021–2025)<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*Ed Buttrey<ref name="PrimaryListSOS"/>
+
+=====Declined=====
+*[[Daniel Emrich]], incumbent senator
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Valynda Holland<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*Mark Winters<ref name="PrimaryListSOS"/>
+
+=====Withdrawn=====
+*Brooke Winters<ref name="PrimaryListSOS"/>
+
+==District 12==
+The 12th district encompasses the southern outskirts of the city of [[Great Falls, Montana|Great Falls]].<ref name="districts" /> The incumbent is Republican [[Wendy McKamey]], who was elected in 2022 with 56.0% of the vote.<ref name="MT2022" />
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[George Nikolakakos]], state representative from the 26th district (2023–present)<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*[[Randy Pinocci]], [[Montana Public Service Commission|state public service commissioner]] from the 1st district (2019–present)<ref name="PrimaryListSOS"/>
+
+=====Declined=====
+*[[Wendy McKamey]], incumbent senator
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Mindy Leach, optometrist<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*James G. Whitaker, Republican candidate for the 22nd state representative district in 2024 and the 11th state senate district in 2010<ref name="PrimaryListSOS"/>
+
+=====Withdrawn=====
+*Mark Winters ''(running in the 11th district)''<ref name="PrimaryListSOS"/>
+
+==District 14==
+The 14th district includes all of [[Liberty County, Montana|Liberty County]] and the northern portions of [[Blaine County, Montana|Blaine]], [[Hill County, Montana|Hill]], [[Phillips County, Montana|Phillips]], and [[Valley County, Montana|Valley]] counties.<ref name="districts" /> The incumbent is Republican [[Russel Tempel]], who is term-limited and cannot run for re-election to another term.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Eric Albus]], state representative from the 28th district (2025–present)<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*Mark L. Wicks<ref name="PrimaryListSOS"/>
+
+=====Term-limited=====
+*[[Russel Tempel]], incumbent senator
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Blake Borst, nominee for the 28th state representative district in 2024<ref name="PrimaryListSOS"/>
+
+==District 18==
+The 18th district includes all or portions of [[Big Horn County, Montana|Big Horn]], [[Custer County, Montana|Custer]], [[Garfield County, Montana|Garfield]], [[Rosebud County, Montana|Rosebud]], [[Treasure County, Montana|Treasure]], and [[Yellowstone County, Montana|Yellowstone]] counties.<ref name="districts" /> The incumbent is Republican [[Kenneth Bogner]], who is term-limited and cannot run for re-election to another term.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Greg Kmetz]], state representative (2023–present) from the 36th (2025–present) and 38th districts (2023–2025)<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*Doug Martens<ref name="PrimaryListSOS"/>
+
+=====Term-limited=====
+*[[Kenneth Bogner]], incumbent senator
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Stan Taylor, nominee for the 36th state representative district in 2024<ref name="PrimaryListSOS"/>
+
+==District 19==
+The 19th district includes all or portions of [[Fergus County, Montana|Fergus]], [[Golden Valley County, Montana|Golden Valley]], [[Musselshell County, Montana|Musselshell]], [[Petroleum County, Montana|Petroleum]], and [[Yellowstone County, Montana|Yellowstone]] counties.<ref name="districts" /> The incumbent is Republican [[Barry Usher]], who was elected to the 20th district in 2022 with 100% of the vote.<ref name="MT2022" />
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Chris Rindal<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*[[Barry Usher]], incumbent senator<ref name="PrimaryListSOS"/>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Deanna Daigrepont<ref name="PrimaryListSOS"/>
+
+==District 22==
+The 22nd district encompasses the northern outskirts of [[Billings, Montana|Billings]].<ref name="districts" /> The incumbent is Republican [[Daniel Zolnikov]], who was elected in 2022 with 65.7% of the vote.<ref name="MT2022" />
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Daniel Zolnikov]], incumbent senator<ref name="PrimaryListSOS"/>
+===Democratic primary===
+====Candidates====
+=====Removed from ballot=====
+*Lyle Hedin<ref name="PrimaryListSOS"/>
+
+==District 23==
+The 23rd district encompasses the city of [[Billings, Montana|Billings]].<ref name="districts" /> The incumbent is Democrat [[Emma Kerr-Carpenter]], who was appointed to the seat in December 2024, following the resignation of [[Katharin Kelker]].<ref>{{cite news |last1=Nile |first1=Amy |title=Billings Democrat Emma Kerr-Carpenter appointed to Montana Senate |url=https://billingsgazette.com/news/state-regional/government-politics/elections/kerr-carpenter-appointed-to-replace-kelker-in-montana-senate/article_34cc3816-b0ff-11ef-bc0f-5bc0e1d5651a.html |access-date=July 17, 2025 |work=Billings Gazette |date=December 3, 2024 |language=en}}</ref> Kelker was elected in 2022 with 56.0% of the vote.<ref name="MT2022" />
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Emma Kerr-Carpenter]], incumbent senator<ref name="PrimaryListSOS"/>
+=====Removed from ballot=====
+*Justin Kucera<ref name="PrimaryListSOS"/>
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*JoAnna Oblander<ref name="PrimaryListSOS"/>
+
+==District 25==
+The 25th district encompasses the western outskirts of [[Billings, Montana|Billings]].<ref name="districts" /> The incumbent is Republican [[Dennis Lenz]], who was elected to the 27th district in 2022 with 100% of the vote.<ref name="MT2022" />
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Dennis Lenz]], incumbent senator<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*Tom Bick<ref name="PrimaryListSOS"/>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Julie Hippler, educator<ref name="PrimaryListSOS"/>
+
+==District 28==
+The 28th district includes all or portions of [[Carbon County, Montana|Carbon]], [[Stillwater County, Montana|Stillwater]], and [[Sweet Grass County, Montana|Sweet Grass]] counties.<ref name="districts" /> The incumbent is Republican [[Forrest Mandeville]], who was elected to the 29th district in 2022 with 100% of the vote.<ref name="MT2022" />
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Forrest Mandeville]], incumbent senator<ref name="PrimaryListSOS"/>
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Kelly Hale<ref name="PrimaryListSOS"/>
+
+==District 29==
+The 29th district includes all of [[Park County, Montana|Park County]] and a portion of [[Gallatin County, Montana|Gallatin County]], including the eastern outskirts of [[Bozeman, Montana|Bozeman]].<ref name="districts" /> The incumbent is Republican [[John Esp]], who is term-limited and cannot seek re-election to another term.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Jason Gunderson, nominee for the 58th state representative district in 2024<ref name="PrimaryListSOS"/>
+=====Term-limited=====
+*[[John Esp]], incumbent senator
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Scott Rosenzweig]], state representative from the 57th district (2025–present)<ref name="PrimaryListSOS"/>
+
+==District 31==
+The 31st district encompasses the city of [[Bozeman, Montana|Bozeman]].<ref name="districts" /> The incumbent is Democrat [[Pat Flowers (politician)|Pat Flowers]], the minority leader of the Montana Senate, who is term-limited and cannot seek re-election to another term.
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Kathleen Williams (politician)|Kathleen Williams]], former state representative (2011–2017) from the 61st (2011–2015) and 65th districts (2015–2017)<ref name="PrimaryListSOS"/>
+=====Term-limited=====
+*[[Pat Flowers (politician)|Pat Flowers]], incumbent senator
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Richard Aungier<ref name="PrimaryListSOS"/>
+
+==District 32==
+The 32nd district encompasses the northwestern outskirts of the city of [[Bozeman, Montana|Bozeman]].<ref name="districts"/> The incumbent is Democrat [[Denise Hayman]], who was elected to the 33rd district in 2022 with 67.9% of the vote.<ref name="MT2022"/>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Kelly Kortum]], state representative from the 65th district (2021–present)<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*[[Becky Edwards (Montana politician)|Becky Edwards]], state representative from the 61st district (2025–present)<ref name="PrimaryListSOS"/>
+
+=====Removed from ballot=====
+*Wes Siler<ref name="PrimaryListSOS"/>
+=====Declined=====
+*[[Denise Hayman]], incumbent senator
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Neal Ganser, businessowner and nominee for the 33rd state senate district in 2024 and the 61st state representative district in 2016<ref name="PrimaryListSOS"/>
+
+==District 34==
+The 34th district includes a portion of [[Gallatin County, Montana|Gallatin County]], including the city of [[Belgrade, Montana|Belgrade]].<ref name="districts"/> The incumbent is Republican [[Shelley Vance]], who was elected in 2022 with 63.9% of the vote.<ref name="MT2022"/>
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Caleb Hinkle]], state representative from the 68th district (2021–present)<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*[[Shelley Vance]], incumbent senator<ref name="PrimaryListSOS"/>
+
+=====Withdrawn=====
+*Randy Chamberlin<ref name="PrimaryListSOS"/>
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Carl Anderson<ref name="PrimaryListSOS"/>
+
+==District 41==
+The 41st district encompasses the city of [[Helena, Montana|Helena]].<ref name="districts"/> The incumbent is Democrat [[Janet Ellis (politician)|Janet Ellis]], who is term-limited and cannot seek re-election to another term.
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Erin Farris-Olsen, consultant and nominee for the [[Clerk of the Montana Supreme Court]] in [[2024 Clerk of the Montana Supreme Court election|2024]]<ref name="PrimaryListSOS"/>
+
+=====Eliminated in primary=====
+*Dana Toole, former member of the [[Helena Public School District|Helena School Board]]<ref>{{cite news |last1=Warren |first1=Bradley |title=Former Helena School Board chair, Dana Toole to run for open state senate seat |url=https://www.montanarightnow.com/helena/former-helena-school-board-chair-dana-toole-to-run-for-open-state-senate-seat/article_00e9521a-0d27-4749-b037-479452b2e3f8.html |access-date=August 1, 2025 |work=NonStop Local Montana |date=July 30, 2025 |language=en}}</ref>
+
+=====Term-limited=====
+*[[Janet Ellis (politician)|Janet Ellis]], incumbent senator
+===Libertarian primary===
+====Candidates====
+=====Nominee=====
+*Dru Koester, businessowner<ref name="PrimaryListSOS"/>
+
+==District 42==
+The 42nd district includes an eastern portion of [[Lewis and Clark County, Montana|Lewis and Clark County]], including [[East Helena, Montana|East Helena]].<ref name="districts"/> The incumbent is Democrat [[Mary Ann Dunwell]], who was elected in 2022 with 55.3% of the vote.<ref name="MT2022" />
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Mary Ann Dunwell]], incumbent senator<ref name="PrimaryListSOS"/>
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Stephen Lapraim<ref name="PrimaryListSOS"/>
+===== Eliminated in primary =====
+*Nicholas Lancette<ref name="PrimaryListSOS"/>
+*Mike Talia<ref name="PrimaryListSOS"/>
+=====Withdrawn=====
+*Kevin Kleinworth<ref name="PrimaryListSOS"/>
+
+==District 43==
+The 43rd district encompasses most of [[Ravalli County, Montana|Ravalli County]], including the city of [[Hamilton, Montana|Hamilton]].<ref name="districts"/> The incumbent is Republican [[Jason Ellsworth]], who is term-limited and cannot run for re-election to another term.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[David Bedey]], state representative from the 86th district (2019–present)<ref name="PrimaryListSOS"/>
+===== Eliminated in primary =====
+*[[Kathy Love (politician)|Kathy Love]], state representative from the 85th district (2025–present)<ref name="PrimaryListSOS"/>
+=====Term-limited=====
+*[[Jason Ellsworth]], incumbent senator
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Stephen Leuchtman<ref name="PrimaryListSOS"/>
+
+==District 48==
+The 48th district encompasses the city of [[Missoula, Montana|Missoula]].<ref name="districts"/> The incumbent is Democrat [[Andrea Olsen]], who was elected to the 50th district in 2022 with 72.6% of the vote.<ref name="MT2022" />
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Andrea Olsen]], incumbent senator<ref name="PrimaryListSOS"/>
+
+==District 49==
+The 49th district encompasses the western outskirts of [[Missoula, Montana|Missoula]].<ref name="districts"/> The incumbent is Democrat [[Willis Curdy]], who was elected in 2022 with 54.4% of the vote.<ref name="MT2022" />
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Willis Curdy]], incumbent senator<ref name="PrimaryListSOS"/>
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Brad Tschida]], state representative from the  97th district (2015–present)<ref name="PrimaryListSOS"/>
+
+==District 50==
+The 50th district encompasses the northern outskirts of [[Missoula, Montana|Missoula]].<ref name="districts"/> The incumbent is Democrat [[Shane Morigeau]], who was elected in 2022 with 63.9% of the vote.<ref name="MT2022" />
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Shane Morigeau]], incumbent senator<ref name="PrimaryListSOS"/>
+
+== References ==
+{{Reflist}}
+
+==External links==
+'''Official campaign websites for 1st district candidates'''
+*[https://www.gunderson4senate.com/ Steve Gunderson (R) for State Senate]
+*[https://www.jonathan-russell-jameson-for-mt-sd1.com/ Jonathan Russell Jameson (D) for State Senate]
+
+'''Official campaign websites for 4th district candidates'''
+*[https://www.amyformontana.com/ Amy Regier (R) for State Senate]
+*[https://waterman4senate.com/ Kyle Waterman (D) for State Senate]
+
+'''Official campaign websites for 6th district candidates'''
+*[https://www.marknolandformontana.com/ Mark Noland (R) for State Senate]
+
+'''Official campaign websites for 9th district candidates'''
+*[https://www.noyhollandformtsd9.com/ Noy Holland (D) for State Senate]
+*[https://votellewjones.com/ Llew Jones (R) for State Senate]
+
+'''Official campaign websites for 10th district candidates'''
+*[https://jessicaformontana.com/ Jessica Dyrdahl (R) for State Senate]
+*[https://mitchell406.com/ Margaret Mitchell (D) for State Senate]
+
+'''Official campaign websites for 11th district candidates'''
+*[https://www.stevenformontana.com/ Steven Galloway (R) for State Senate]
+*[https://www.valyndaformt.com/ Valynda Holland (D) for State Senate]
+
+'''Official campaign websites for 12th district candidates'''
+*[https://mindy4mt.com/ Mindy Leach (D) for State Senate]
+*[https://www.georgeforus.com/ George Nikolakakos (R) for State Senate]
+
+'''Official campaign websites for 14th district candidates'''
+*[https://www.albusformontana.com/ Eric Albus (R) for State Senate]
+
+'''Official campaign websites for 18th district candidates'''
+*[https://www.gregkmetzforsenate.com/ Greg Kmetz (R) for State Senate]
+
+'''Official campaign websites for 19th district candidates'''
+*[https://drdeannaformontana.com/ Deanna Daigrepont (D) for State Senate]
+*[https://www.rindal4senate.com/ Chris Rindal (R) for State Senate]
+
+'''Official campaign websites for 22nd district candidates'''
+*[https://danielzolnikov.com/serving-you Daniel Zolnikov (R) for State Senate]
+
+'''Official campaign websites for 23rd district candidates'''
+*[https://emmaformontana.org/ Emma Kerr-Carpenter (D) for State Senate]
+*[https://joannaoblanderformt.com/ JoAnna Oblander (R) for State Senate]
+
+'''Official campaign websites for 25th district candidates'''
+*[https://www.hipplerformontana.com/ Julie Hippler (D) for State Senate]
+*[https://dennislenz.com/ Dennis Lenz (R) for State Senate]
+
+'''Official campaign websites for 28th district candidates'''
+*[https://kellyhaleformontana.com/ Kelly Hale (D) for State Senate]
+
+'''Official campaign websites for 29th district candidates'''
+*[https://jgundersonmt.com/ Jason Gunderson (R) for State Senate]
+*[https://www.rosenzweigformontana.com/ Scott Rosenzweig (D) for State Senate]
+
+'''Official campaign websites for 31st district candidates'''
+*[https://richardformontana.com/ Richard Aungier (R) for State Senate]
+*[https://www.kathleenformontana.com/ Kathleen Williams (D) for State Senate]
+
+'''Official campaign websites for 32nd district candidates'''
+*[https://nealganser.com/ Neal Ganser (R) for State Senate]
+*[https://kellyformt.com/ Kelly Kortum (D) for State Senate]
+
+'''Official campaign websites for 34th district candidates'''
+*[https://calebhinkle.com/ Caleb Hinkle (D) for State Senate]
+
+'''Official campaign websites for 41st district candidates'''
+*[https://www.erin4montana.com/ Erin Farris-Olsen (D) for State Senate]
+*[https://www.dru4montana.com/ Dru Koester (L) for State Senate]
+
+'''Official campaign websites for 42nd district candidates'''
+*[https://www.maryanndunwell.com/ Mary Ann Dunwell (D) for State Senate]
+*[https://www.lapraim4mt.com/ Stephen Lapraim (R) for State Senate]
+
+'''Official campaign websites for 43rd district candidates'''
+*[https://www.davidbedey.com/ David Bedey (R) for State Senate]
+
+'''Official campaign websites for 48th district candidates'''
+*[https://www.andreaolsenmt.com/ Andrea Olsen (D) for State Senate]
+
+'''Official campaign websites for 49th district candidates'''
+*[https://willisformontana.com/ Willis Curdy (D) for State Senate]
+
+{{2026 United States elections}}
+
+[[Category:2026 Montana elections]]
+[[Category:2026 state legislature elections in the United States|Montana Senate]]
+[[Category:Montana Senate elections]]

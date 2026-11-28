@@ -1,0 +1,418 @@
+<!-- title: 2026 Oklahoma Senate election -->
+{{Short description|none}} <!-- "none" is preferred when the title is already sufficiently detailed; see [[WP:SDNONE]] -->
+{{Distinguish|2026 United States Senate election in Oklahoma}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=September 2023}}
+{{Infobox election
+| election_name      = 2026 Oklahoma Senate election
+| country            = Oklahoma
+| type               = legislative
+| ongoing            = yes
+| previous_election  = [[2024 Oklahoma Senate election]]
+| previous_year      = [[2024 Oklahoma Senate election|2024]]
+| next_election      = [[2028 Oklahoma Senate election]]
+| next_year          = 2028
+| seats_for_election = 25 of 48 seats from the [[Oklahoma Senate]]<br>(24 regularly-scheduled, 1 special ''(District 17)'')
+| majority_seats     = 25
+| election_date      = {{Start date|2026|11|03}}
+| image1             = Lonnie_Paxton.jpg
+| image_size = 150x150px
+| leader1            = [[Lonnie Paxton]]
+| party1             = Republican Party (United States)
+| leaders_seat1      = 23-[[Tuttle, Oklahoma|Tuttle]]
+| seats_before1      = 40
+| seats_after1       = 
+| seat_change1       = 
+| popular_vote1      = 
+| percentage1        = 
+| swing1             = 
+| image2             = Julia_Kirt.jpg
+| leader2            = [[Julia Kirt]]
+| party2             = Democratic Party (United States)
+| leaders_seat2      = 30th-[[Oklahoma City, Oklahoma|Oklahoma City]]
+| seats_before2      = 8
+| seats_after2       = 
+| seat_change2       = 
+| popular_vote2      = 
+| percentage2        = 
+| swing2             = 
+| map_image          = {{Switcher
+| [[File:2026_Oklahoma_Senate_election_incumbents_map.svg|340px]]
+{{Legend0|#F48882|Republican incumbent}} {{Legend0|#CA0120|Republican incumbent retiring or term-limited}} {{Legend0|#92C5DE|Democratic incumbent}}<br />{{legend0|#D3D3D3|No election}}
+| Status of the incumbents
+| [[File:2026_Oklahoma_Senate_election_results_map.svg|340px]]
+'''Republican:''' {{legend0|#850400|Only party to file}}<br />'''Democratic:''' {{legend0|#244079|Only party to file}}<br />{{legend0|#808080|'''Result TBD'''}}
+| Results by winning party vote share
+}}
+
+| map_caption        = 
+| title              = [[President pro tempore of the Oklahoma Senate|President Pro Temp]]
+| before_election    = [[Lonnie Paxton]]
+| before_party       = Republican Party (US)
+| after_election     = 
+| after_party        = 
+}}
+{{ElectionsOK}}
+The '''2026 Oklahoma Senate election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect half the members of the [[Oklahoma Senate]] in the [[U.S. state]] of [[Oklahoma]] to serve a two-year term.<ref>{{Cite web |title=Oklahoma State Senate elections, 2026 |url=https://ballotpedia.org/Oklahoma_State_Senate_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref>
+{{multiple image
+ | perrow = 1
+ | align = right
+ | total_width = 410
+
+ | image1 = 2024 Oklahoma Senate partisanship.svg
+ | image2 = 2026 Oklahoma Senate partisanship.svg
+ | footer = Partisanship of the Oklahoma Senate after the 2024 and 2026 elections.<br />{{Legend|#FF0000|Republican}}{{Legend|#0000FF|Democratic}}{{Legend|#808080|TBD}}
+
+}}
+==Retirements==
+===Republicans===
+#District 17: [[Shane Jett]] is term limited.
+#District 18: [[Jack Stewart (Oklahoma politician)|Jack Stewart]] lost his August runoff primary election.<ref name="NonDoc-Runoff" /> 
+#District 24: [[Darrell Weaver]] is retiring to run for Lt. Governor.<ref name="Weaver announce">{{cite news |last1=Hoberock |first1=Barbara |title=Republican state senator announces bid for Oklahoma lieutenant governor |url=https://oklahomavoice.com/briefs/republican-state-senator-announces-bid-for-oklahoma-lieutenant-governor/ |access-date=April 21, 2025 |work=Oklahoma Voice |date=April 21, 2025}}</ref> 
+#District 26: [[Darcy Jech]] is term limited.
+#District 32: [[Dusty Deevers]] lost his June primary election. <ref name="June results" />
+#District 34: [[Dana Prieto]] lost his August runoff primary election.<ref name="NonDoc-Runoff">{{cite news |last1=Douglas |first1=Blake |title=Oklahoma Senate runoffs: Freedom Caucus cofounder Prieto ousted, incumbent Stewart loses seat |url=https://nondoc.com/2026/08/25/oklahoma-senate-runoffs-freedom-caucus-cofounder-prieto-ousted-incumbent-stewart-loses-seat/ |access-date=August 26, 2026 |work=NonDoc |date=August 26, 2026}}</ref>
+#District 38: [[Brent Howard]] is retiring.
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|}
+==Special elections==
+{| class="wikitable sortable"
+|-
+! colspan=1 | District
+! colspan=4 | Incumbent
+! rowspan=2 class="unsortable" | Candidates<ref name="filingofficial-April1" /><ref name="June results" />
+
+|- valign=bottom
+! Location
+! Member
+! Party
+! First<br />elected
+! Status
+|-
+| 17
+| [[Shane Jett]]
+|{{Party shading/Republican}} | Republican
+| 2020{{efn|Jett previously serve in the [[Oklahoma House of Representatives]] from 2004 to 2010.}}
+|{{Party shading/Hold}}| Incumbent term  limited.
+|nowrap | {{Plainlist|
+*{{Party stripe|Democratic Party (US)}} Ed Bolt
+*{{Party stripe|Republican Party (US)}} [[Justin Wood (politician)|Justin Freeland Wood]]
+'''Eliminated in runoff'''
+*{{Party stripe|Republican Party (US)}} Abby Thompson
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} Randy Cornelius
+*{{Party stripe|Republican Party (US)}} Steve King
+}}
+|}
+
+==Summary of elections==
+{| class="wikitable sortable"
+|-
+! colspan=1 | District
+! colspan=4 | Incumbent
+! rowspan=2 class="unsortable" | Candidates<ref name="filingofficial-April1">{{cite web |title=Candidate filing |url=https://filings.okelections.gov/ViewCandidates/2026040120260403/99/all |website=filings.okelections.gov |publisher=[[Oklahoma State Election Board]] |access-date=April 1, 2026}}</ref><ref name="June results">{{cite web |title=Oklahoma Unofficial Results |url=https://results.okelections.gov/OKER/?elecDate=20260616 |website=results.okelections.gov |publisher=[[Oklahoma State Election Board]] |access-date=June 17, 2026}}</ref>
+|- valign=bottom
+! Location
+! Member
+! Party
+! First<br />elected
+! Status
+|-
+| 2
+| [[Ally Seifried]]
+| {{Party shading/Republican}} | Rep
+| 2022
+| Incumbent running for reelection
+| nowrap | {{Plainlist|
+*{{Party stripe|Democratic Party (US)}} Randy Cowling
+*{{Party stripe|Republican Party (US)}} [[Ally Seifried]]
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} Payton Pepin
+}}
+|-
+| 4
+| [[Tom Woods (Oklahoma politician)|Tom Woods]]
+| {{Party shading/Republican}} | Rep
+| 2022
+| Incumbent running for reelection
+|  nowrap | {{Plainlist|
+*{{Party stripe|Democratic Party (US)}} Ellen Cuff
+*{{Party stripe|Republican Party (US)}} [[Tom Woods (Oklahoma politician)|Tom Woods]]
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} Kenny Smith
+}}
+|-
+| 6
+| [[David Bullard (Oklahoma politician)|David Bullard]]
+| {{Party shading/Republican}} | Rep
+| 2018
+| Incumbent running for reelection
+| nowrap | {{Plainlist|
+*{{Party stripe|Republican Party (US)}} [[David Bullard (Oklahoma politician)|David Bullard]]
+*{{Party stripe|Democratic Party (US)}} Patrick Southerland
+}}
+|-
+| 8
+| [[Bryan Logan]]
+| {{Party shading/Republican}} | Rep
+| 2025 (special)
+| Incumbent running for reelection 
+| nowrap | {{Plainlist|
+*{{Party stripe|Democratic Party (US)}} Nathan Brewer
+*{{Party stripe|Republican Party (US)}} [[Bryan Logan]]
+}}
+|-
+| 10
+| [[Bill Coleman (Oklahoma politician)|Bill Coleman]]
+| {{Party shading/Republican}} | Rep
+| 2018
+| Incumbent running for reelection
+| nowrap | {{Plainlist|
+*{{Party stripe|Republican Party (US)}} [[Bill Coleman (Oklahoma politician)|Bill Coleman]]
+*{{Party stripe|Democratic Party (US)}} Chayelynn Moore
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} Jadan A. Terrazas
+}}
+|-
+| 12
+| [[Todd Gollihare]]
+| {{Party shading/Republican}} | Rep
+| 2022
+| Incumbent running for reelection
+| nowrap | {{Plainlist|
+*{{Party stripe|Republican Party (US)}} [[Todd Gollihare]]
+*{{Party stripe|Democratic Party (US)}} Erica Watkins
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} Wm Craig Stump
+}}
+|-
+| 14
+| [[Jerry Alvord]]
+| {{Party shading/Republican}} | Rep
+| 2022
+| Incumbent reelected unopposed
+| nowrap | {{Plainlist|
+*{{Party stripe|Republican Party (US)}} [[Jerry Alvord]]
+}}
+|-
+| 16
+| [[Mary B. Boren]]
+| {{Party shading/Democratic}} | Dem
+| 2018
+|  Incumbent reelected unopposed
+| nowrap | {{Plainlist|
+*{{Party stripe|Democratic Party (US)}} [[Mary B. Boren]]
+}}
+|-
+| 18
+| [[Jack Stewart (Oklahoma politician)|Jack Stewart]]
+| {{Party shading/Republican}} | Rep
+| 2022
+|{{Party shading/Hold}} | Incumbent lost renomination
+| nowrap | {{Plainlist|
+*{{Party stripe|Republican Party (US)}} Tyler Herring
+*{{Party stripe|Democratic Party (US)}} Meredith McGinnis
+'''Eliminated in runoff'''
+*{{Party stripe|Republican Party (US)}} [[Jack Stewart (Oklahoma politician)|Jack Stewart]]
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} Misty Shannon
+}}
+|-
+| 20
+| [[Chuck Hall (Oklahoma politician)|Chuck Hall]]
+| {{Party shading/Republican}} | Rep
+| 2018
+| Incumbent reelected
+| nowrap | {{Plainlist|
+*{{Party stripe|Republican Party (US)}} [[Chuck Hall (Oklahoma politician)|Chuck Hall]]
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} Mark LeMarr 
+}}
+|-
+| 22
+| [[Kristen Thompson]]
+| {{Party shading/Republican}} | Rep
+| 2022
+| Incumbent running for reelection
+| nowrap | {{Plainlist|
+*{{Party stripe|Democratic Party (US)}} Kenny Kemper
+*{{Party stripe|Republican Party (US)}} [[Kristen Thompson]]
+}}
+|-
+| 24
+| [[Darrell Weaver]]
+| {{Party shading/Republican}} | Rep
+| 2018
+| {{Party shading/Hold}} |Incumbent retiring to [[2026 Oklahoma lieutenant gubernatorial election|run for Lt. Governor]].<ref name="Weaver announce" />
+| nowrap | {{Plainlist|
+*{{Party stripe|independent}} Melissa Elder
+*{{Party stripe|Republican Party (US)}} Jon Painter
+*{{Party stripe|Democratic Party (US)}} Johnathan Morales
+'''Eliminated in runoff'''
+*{{Party stripe|Republican Party (US)}} Robert Keyes
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} Heather Boss
+*{{Party stripe|Republican Party (US)}} Tammi Didlot
+*{{Party stripe|Republican Party (US)}} Bryan Husted
+}}
+|-
+| 26
+| [[Darcy Jech]]
+| {{Party shading/Republican}} | Rep
+| 2014
+| {{Party shading/Republican/Hold}} | Incumbent term limited
+| nowrap | {{Plainlist|
+*{{Party stripe|Republican Party (US)}} [[Jessica Winegeart]]
+'''Eliminated in runoff'''
+*{{Party stripe|Republican Party (US)}} Rick Koch
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} Brady Butler
+}}
+|-
+| 28
+| [[Grant Green (Oklahoma politician)|Grant Green]]
+| {{Party shading/Republican}} | Rep
+| 2022
+| Incumbent running for reelection
+| nowrap | {{Plainlist|
+*{{Party stripe|Democratic Party (US)}} Kevin M. Connor
+*{{Party stripe|Republican Party (US)}} [[Grant Green (Oklahoma politician)|Grant Green]]
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} Robert Trimble
+}}
+|-
+| 30
+| [[Julia Kirt]]
+| {{Party shading/Democratic}} | Dem 
+| 2018
+| Incumbent reelected unopposed 
+| nowrap | {{Plainlist|
+*{{Party stripe|Democratic Party (US)}} [[Julia Kirt]]
+}}
+|-
+| 32
+| [[Dusty Deevers]]
+| {{Party shading/Republican}} | Rep
+| 2023 (special)
+| {{Party shading/Hold}} | Incumbent lost renomination
+| nowrap | {{Plainlist|
+*{{Party stripe|Republican Party (US)}} Curtis Erwin
+*{{Party stripe|Democratic Party (US)}} Booker T. Newton
+*{{Party stripe|independent}} Valentin Peña
+'''Eliminated in runoff'''
+*{{Party stripe|Republican Party (US)}} Jean Hausheer
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} [[Dusty Deevers]]
+}}
+|-
+| 34
+| [[Dana Prieto]]
+| {{Party shading/Republican}} | Rep
+| 2022
+| {{Party shading/Hold}} |Incumbent lost renomination
+| nowrap | {{Plainlist|
+*{{Party stripe|Republican Party (US)}} Aaron Forst
+*{{Party stripe|Democratic Party (US)}} Amy Hossain
+'''Eliminated in runoff'''
+*{{Party stripe|Republican Party (US)}} [[Dana Prieto]]
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} Brent Driskill
+*{{Party stripe|Republican Party (US)}} Kent Taylor
+}}
+|-
+| 36
+| [[John Haste]]
+| {{Party shading/Republican}} | Rep
+| 2018
+| Incumbent running for reelection
+| nowrap | {{Plainlist|
+*{{Party stripe|Republican Party (US)}} [[John Haste]]
+*{{Party stripe|Democratic Party (US)}} Rick Larsen
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} Philip A. Weiland
+}}
+|-
+| 38
+| [[Brent Howard]]
+| {{Party shading/Republican}} | Rep
+| 2018
+| {{Party shading/Republican/Hold}} |Incumbent retiring 
+| nowrap | {{Plainlist|
+*'''{{Party stripe|Republican Party (US)}} [[Rick Vernon]]''' - 51%
+*{{Party stripe|Republican Party (US)}} Joe B. Buchanan - 43%
+*{{Party stripe|Republican Party (US)}} [[Barry Christian]] - 6%{{efn|Christian died before the primary election.<ref>{{cite news |last1=Douglas |first1=Blake |title=SD 38 candidate Barry Christian found dead after disappearance |url=https://nondoc.com/2026/04/30/sd-38-candidate-barry-christian-found-dead-after-disappearance/ |access-date=April 30, 2026 |work=NonDoc |date=April 30, 2026}}</ref>}}
+}}
+|-
+| 40
+| [[Carri Hicks]]
+| {{Party shading/Democratic}} | Dem
+| 2018
+| Incumbent reelected unopposed
+| nowrap | {{Plainlist|
+*{{Party stripe|Democratic Party (US)}} [[Carri Hicks]]
+}}
+|-
+| 42
+| [[Brenda Stanley]]
+| {{Party shading/Republican}} | Rep
+| 2018
+| Incumbent running for reelection
+| nowrap | {{Plainlist|
+*{{Party stripe|Democratic Party (US)}} Chris Jones
+*{{Party stripe|Republican Party (US)}} [[Brenda Stanley]]
+'''Eliminated in primary'''
+*{{Party stripe|Republican Party (US)}} Malana Bracht
+}}
+|-
+| 44
+| [[Michael Brooks-Jimenez]]
+| {{Party shading/Democratic}} | Dem
+| 2017 (special)
+| Incumbent reelected unopposed
+| nowrap | {{Plainlist|
+*{{Party stripe|Democratic Party (US)}} [[Michael Brooks-Jimenez]]
+}}
+|-
+| 46
+| [[Mark Mann (politician)|Mark Mann]]
+| {{Party shading/Democratic}} | Dem
+| 2024 (special)
+| Incumbent reelected unopposed
+| nowrap | {{Plainlist|
+*{{Party stripe|Democratic Party (US)}} [[Mark Mann (politician)|Mark Mann]]
+}}
+|-
+| 48
+| [[Nikki Nice]]
+| {{Party shading/Democratic}} | Dem
+| 2024 (special)
+| Incumbent  reelected unopposed
+| nowrap | {{Plainlist|
+*{{Party stripe|Democratic Party (US)}} [[Nikki Nice]]
+}}
+|}
+
+== See also == 
+* [[2026 Oklahoma House of Representatives election]]
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist}}{{2026 United States elections}}
+
+[[Category:2026 Oklahoma elections]]
+[[Category:2026 state legislature elections in the United States|Oklahoma Senate]]
+[[Category:Oklahoma Senate elections]]
+[[Category:Long stubs with short prose]]
+
+{{Oklahoma-election-stub}}

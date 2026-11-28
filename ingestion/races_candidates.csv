@@ -1,4 +1,4 @@
-state_abbr,office_type,district,election_type,party,election_date,is_runoff,candidate_name,candidate_party,incumbent,withdrawn,source_url
+state_abbr,office_type,district,election_type,party,election_date,is_runoff,candidate_name,candidate_party,incumbent,withdrawn,source_url,is_special
 GA,SENATE,,PRIMARY,DEM,2026-05-19,false,Jon Ossoff,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
 GA,SENATE,,PRIMARY,REP,2026-05-19,false,Mike Collins,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
 GA,SENATE,,PRIMARY,REP,2026-05-19,false,Derek Dooley,REP,false,false,https://www.nbcnews.com/politics/2026-election/georgia-senate-midterms-primary-winner-collins-rcna350028
@@ -6,10 +6,11 @@ MI,SENATE,,PRIMARY,DEM,2026-08-04,false,Abdul El-Sayed,DEM,false,false,https://e
 MI,SENATE,,PRIMARY,DEM,2026-08-04,false,Haley Stevens,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
 MI,SENATE,,PRIMARY,DEM,2026-08-04,false,Mallory McMorrow,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
 MI,SENATE,,PRIMARY,REP,2026-08-04,false,Mike Rogers,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
-ME,SENATE,,PRIMARY,REP,2026-06-09,false,Susan M Collins,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
-ME,SENATE,,PRIMARY,DEM,2026-06-09,false,David A Costello,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
-ME,SENATE,,PRIMARY,DEM,2026-06-09,false,Graham C Platner,DEM,false,false,https://www.aljazeera.com/news/2026/6/10/graham-platner-wins-maine-primary-election-results-and-key-takeaways
-ME,SENATE,,PRIMARY,DEM,2026-06-09,false,Janet T Mills,DEM,false,false,https://www.aljazeera.com/news/2026/6/10/graham-platner-wins-maine-primary-election-results-and-key-takeaways
+ME,SENATE,,PRIMARY,REP,2026-06-09,false,Susan Collins,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
+ME,SENATE,,PRIMARY,DEM,2026-06-09,false,David Costello,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
+ME,SENATE,,PRIMARY,DEM,2026-06-09,false,Graham Platner,DEM,false,false,https://www.aljazeera.com/news/2026/6/10/graham-platner-wins-maine-primary-election-results-and-key-takeaways
+ME,SENATE,,PRIMARY,DEM,2026-06-09,false,Janet Mills,DEM,false,false,https://www.aljazeera.com/news/2026/6/10/graham-platner-wins-maine-primary-election-results-and-key-takeaways
+ME,SENATE,,PRIMARY,DEM,2026-06-09,false,Andrea LaFlamme,DEM,false,false,https://ballotpedia.org/Andrea_LaFlamme
 ME,SENATE,,GENERAL,,2026-11-03,false,Graham Platner,DEM,false,true,https://www.npr.org/2026/07/27/nx-s1-5903160/maine-democrats-pick-troy-jackson-to-replace-graham-platner-in-senate-race
 ME,SENATE,,GENERAL,,2026-11-03,false,Troy Jackson,DEM,false,false,https://www.npr.org/2026/07/27/nx-s1-5903160/maine-democrats-pick-troy-jackson-to-replace-graham-platner-in-senate-race
 NC,SENATE,,PRIMARY,DEM,2026-03-03,false,Roy Cooper,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
@@ -17,13 +18,23 @@ NC,SENATE,,PRIMARY,REP,2026-03-03,false,Michael Whatley,REP,false,false,https://
 NC,SENATE,,PRIMARY,REP,2026-03-03,false,Don Brown,REP,false,false,https://www.wral.com/news/nccapitol/election-primary-north-carolina-us-senate-cooper-whately-march-2026/
 OH,SENATE,,PRIMARY,DEM,2026-05-05,false,Sherrod Brown,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
 OH,SENATE,,PRIMARY,REP,2026-05-05,false,Jon Husted,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
-AK,SENATE,,PRIMARY,,2026-08-18,false,Dan Sullivan,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
+AK,SENATE,,PRIMARY,,2026-08-18,false,Dan S. Sullivan,REP,true,false,https://www.adn.com/politics/2026/06/30/election-officials-sample-ballot-shows-how-they-seek-to-distinguish-two-dan-sullivans-in-us-senate-race/
+AK,SENATE,,PRIMARY,,2026-08-18,false,Daniel J. Sullivan Jr.,REP,false,false,https://www.adn.com/politics/2026/06/29/alaska-supreme-court-rules-that-dan-j-sullivan-can-appear-on-the-ballot-against-sen-dan-sullivan/
 AK,SENATE,,PRIMARY,,2026-08-18,false,Mary Peltola,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
 NH,SENATE,,PRIMARY,DEM,2026-09-08,false,Chris Pappas,DEM,false,false,https://newhampshirereview.com/articles/nh-senate-2026-unh-poll-pappas-sununu-brown-shaheen/
 NH,SENATE,,PRIMARY,DEM,2026-09-08,false,Jared Sullivan,DEM,false,false,https://newhampshirereview.com/articles/nh-senate-2026-unh-poll-pappas-sununu-brown-shaheen/
 NH,SENATE,,PRIMARY,DEM,2026-09-08,false,Karishma Manzur,DEM,false,false,https://newhampshirereview.com/articles/nh-senate-2026-unh-poll-pappas-sununu-brown-shaheen/
+NH,SENATE,,PRIMARY,DEM,2026-09-08,false,David Jarvis,DEM,false,false,https://www.nbcnews.com/firecracker/api/v2/state-results/2026-primary-elections/new-hampshire-senate-results
+NH,SENATE,,PRIMARY,DEM,2026-09-08,false,Maxwell Saal,DEM,false,false,https://www.nbcnews.com/firecracker/api/v2/state-results/2026-primary-elections/new-hampshire-senate-results
+NH,SENATE,,PRIMARY,DEM,2026-09-08,false,John Vail,DEM,false,false,https://www.nbcnews.com/firecracker/api/v2/state-results/2026-primary-elections/new-hampshire-senate-results
 NH,SENATE,,PRIMARY,REP,2026-09-08,false,John Sununu,REP,false,false,https://newhampshirereview.com/articles/nh-senate-2026-unh-poll-pappas-sununu-brown-shaheen/
 NH,SENATE,,PRIMARY,REP,2026-09-08,false,Scott Brown,REP,false,false,https://newhampshirereview.com/articles/nh-senate-2026-unh-poll-pappas-sununu-brown-shaheen/
+NH,SENATE,,PRIMARY,REP,2026-09-08,false,Mary Maxwell,REP,false,false,https://www.nbcnews.com/firecracker/api/v2/state-results/2026-primary-elections/new-hampshire-senate-results
+NH,SENATE,,PRIMARY,REP,2026-09-08,false,Tom Alciere,REP,false,false,https://www.nbcnews.com/firecracker/api/v2/state-results/2026-primary-elections/new-hampshire-senate-results
+NH,SENATE,,PRIMARY,REP,2026-09-08,false,Sky Danley,REP,false,false,https://www.nbcnews.com/firecracker/api/v2/state-results/2026-primary-elections/new-hampshire-senate-results
+NH,SENATE,,PRIMARY,REP,2026-09-08,false,Andy Martin,REP,false,false,https://www.nbcnews.com/firecracker/api/v2/state-results/2026-primary-elections/new-hampshire-senate-results
+NH,SENATE,,PRIMARY,REP,2026-09-08,false,Richard McMenamon II,REP,false,false,https://www.nbcnews.com/firecracker/api/v2/state-results/2026-primary-elections/new-hampshire-senate-results
+NH,SENATE,,PRIMARY,REP,2026-09-08,false,Sabrina Smith,REP,false,false,https://www.nbcnews.com/firecracker/api/v2/state-results/2026-primary-elections/new-hampshire-senate-results
 MN,SENATE,,PRIMARY,DEM,2026-08-11,false,Angie Craig,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
 MN,SENATE,,PRIMARY,DEM,2026-08-11,false,Peggy Flanagan,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
 MN,SENATE,,PRIMARY,REP,2026-08-11,false,Royce White,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
@@ -43,6 +54,7 @@ TX,SENATE,,GENERAL,,2026-11-03,false,James Talarico,DEM,false,false,https://en.w
 TX,SENATE,,GENERAL,,2026-11-03,false,Ken Paxton,REP,false,false,https://www.texastribune.org/2026/05/26/texas-john-cornyn-ken-paxton-us-senate-republican-primary-runoff/
 NE,SENATE,,GENERAL,,2026-11-03,false,Pete Ricketts,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
 NE,SENATE,,GENERAL,,2026-11-03,false,Dan Osborn,IND,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_elections
+NE,SENATE,,GENERAL,,2026-11-03,false,Cindy Burbank,DEM,false,true,owner decision 2026-11-03: removed from the Nebraska Senate general election list
 AL,SENATE,,PRIMARY,REP,2026-05-19,false,Barry Moore,REP,false,false,https://news.ballotpedia.org/2026/05/22/barry-moore-and-jared-hudson-advanced-from-the-may-19-republican-primary-for-the-u-s-senate-in-alabama-to-the-june-16-primary-runoff/
 AL,SENATE,,PRIMARY,REP,2026-05-19,false,Steve Marshall,REP,false,false,https://news.ballotpedia.org/2026/05/22/barry-moore-and-jared-hudson-advanced-from-the-may-19-republican-primary-for-the-u-s-senate-in-alabama-to-the-june-16-primary-runoff/
 AL,SENATE,,PRIMARY,REP,2026-05-19,false,Jared Hudson,REP,false,false,https://news.ballotpedia.org/2026/05/22/barry-moore-and-jared-hudson-advanced-from-the-may-19-republican-primary-for-the-u-s-senate-in-alabama-to-the-june-16-primary-runoff/
@@ -70,6 +82,8 @@ ID,SENATE,,PRIMARY,REP,2026-05-19,false,Joe Evans,REP,false,false,https://idahoc
 ID,SENATE,,PRIMARY,DEM,2026-05-19,false,David Roth,DEM,false,false,https://idahocapitalsun.com/2026/05/19/democratic-federal-candidate-roth-wins-primary-election-contest/
 ID,SENATE,,PRIMARY,DEM,2026-05-19,false,Brad Moore,DEM,false,false,https://idahocapitalsun.com/2026/05/19/democratic-federal-candidate-roth-wins-primary-election-contest/
 ID,SENATE,,PRIMARY,DEM,2026-05-19,false,Nickolas 007 Bonds,DEM,false,false,https://idahocapitalsun.com/2026/05/19/democratic-federal-candidate-roth-wins-primary-election-contest/
+ID,SENATE,,GENERAL,,2026-11-03,false,David Roth,DEM,false,true,https://rollcall.com/2026/07/29/idaho-democrat-is-latest-senate-nominee-to-drop-out-in-boost-to-independent-rival/
+ID,SENATE,,GENERAL,,2026-11-03,false,Todd Achilles,IND,false,false,https://rollcall.com/2026/07/29/idaho-democrat-is-latest-senate-nominee-to-drop-out-in-boost-to-independent-rival/
 IL,SENATE,,PRIMARY,DEM,2026-03-17,false,Juliana Stratton,DEM,false,false,https://19thnews.org/2026/03/illinois-election-results-senate-stratton/
 IL,SENATE,,PRIMARY,DEM,2026-03-17,false,Raja Krishnamoorthi,DEM,false,false,https://19thnews.org/2026/03/illinois-election-results-senate-stratton/
 IL,SENATE,,PRIMARY,DEM,2026-03-17,false,Robin Kelly,DEM,false,false,https://19thnews.org/2026/03/illinois-election-results-senate-stratton/
@@ -140,9 +154,9 @@ OR,SENATE,,PRIMARY,REP,2026-05-19,false,Russ McAlmond,REP,false,false,https://en
 OR,SENATE,,PRIMARY,REP,2026-05-19,false,Deborah C. Brown,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Oregon
 OR,SENATE,,PRIMARY,REP,2026-05-19,false,David Burch,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Oregon
 OR,SENATE,,PRIMARY,REP,2026-05-19,false,Tim Skelton,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Oregon
-RI,SENATE,,PRIMARY,DEM,2026-09-08,false,Jack Reed,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Rhode_Island
-RI,SENATE,,PRIMARY,DEM,2026-09-08,false,Connor Burbridge,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Rhode_Island
-RI,SENATE,,PRIMARY,REP,2026-09-08,false,Raymond McKay,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Rhode_Island
+RI,SENATE,,PRIMARY,DEM,2026-09-09,false,Jack Reed,DEM,true,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Rhode_Island
+RI,SENATE,,PRIMARY,DEM,2026-09-09,false,Connor Burbridge,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Rhode_Island
+RI,SENATE,,PRIMARY,REP,2026-09-09,false,Raymond McKay,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Rhode_Island
 SC,SENATE,,PRIMARY,REP,2026-06-09,false,Lindsey Graham,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina
 SC,SENATE,,PRIMARY,REP,2026-06-09,false,Mark Lynch,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina
 SC,SENATE,,PRIMARY,REP,2026-06-09,false,Calvin Cowen,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Carolina
@@ -154,6 +168,8 @@ SC,SENATE,,PRIMARY,DEM,2026-06-09,false,Brandon P Brown,DEM,false,false,https://
 SD,SENATE,,PRIMARY,REP,2026-06-02,false,Mike Rounds,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Dakota
 SD,SENATE,,PRIMARY,REP,2026-06-02,false,Justin McNeal,REP,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Dakota
 SD,SENATE,,PRIMARY,DEM,2026-06-02,false,Julian Beaudion,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_South_Dakota
+SD,SENATE,,GENERAL,,2026-11-03,false,Julian Beaudion,DEM,false,true,https://www.nbcnews.com/politics/2026-election/democrat-drops-out-south-dakota-senate-race-independent-candidate-rcna590883
+SD,SENATE,,GENERAL,,2026-11-03,false,Brian Bengs,IND,false,false,https://www.nbcnews.com/politics/2026-election/democrat-drops-out-south-dakota-senate-race-independent-candidate-rcna590883
 TN,SENATE,,PRIMARY,REP,2026-08-06,false,Bill Hagerty,REP,true,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Tennessee
 TN,SENATE,,PRIMARY,DEM,2026-08-06,false,Marquita Bradshaw,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Tennessee
 TN,SENATE,,PRIMARY,DEM,2026-08-06,false,Maria Brewer,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Tennessee
@@ -229,16 +245,27 @@ CO,GOVERNOR,,PRIMARY,REP,2026-06-30,false,Scott Bottoms,REP,false,false,https://
 CT,GOVERNOR,,PRIMARY,DEM,2026-08-11,false,Ned Lamont,DEM,true,false,https://ctmirror.org/2026/05/16/lamont-clinches-ct-democratic-party-endorsement-but-will-face-primary/
 CT,GOVERNOR,,PRIMARY,DEM,2026-08-11,false,Josh Elliott,DEM,false,false,https://ctmirror.org/2026/05/16/lamont-clinches-ct-democratic-party-endorsement-but-will-face-primary/
 CT,GOVERNOR,,PRIMARY,REP,2026-08-11,false,Ryan Fazio,REP,false,false,"https://ballotpedia.org/Connecticut_gubernatorial_and_lieutenant_gubernatorial_election,_2026"
-CT,GOVERNOR,,PRIMARY,REP,2026-08-11,false,Betsy McCaughey,REP,false,false,"https://ballotpedia.org/Connecticut_gubernatorial_and_lieutenant_gubernatorial_election,_2026"
-CT,GOVERNOR,,PRIMARY,REP,2026-08-11,false,Erin Stewart,REP,false,false,"https://ballotpedia.org/Connecticut_gubernatorial_and_lieutenant_gubernatorial_election,_2026"
-CT,GOVERNOR,,PRIMARY,REP,2026-08-11,false,Timothy Wilcox,REP,false,false,"https://ballotpedia.org/Connecticut_gubernatorial_and_lieutenant_gubernatorial_election,_2026"
+CT,GOVERNOR,,PRIMARY,REP,2026-08-11,false,Betsy McCaughey,REP,false,true,"https://www.nbcconnecticut.com/news/politics/sen-ryan-fazio-wins-republican-endorsement-in-race-for-governor/3736416/"
+CT,GOVERNOR,,PRIMARY,REP,2026-08-11,false,Erin Stewart,REP,false,true,"https://www.wtnh.com/news/elections/connecticut-gop-race-narrows-to-two-candidates/"
+CT,GOVERNOR,,PRIMARY,REP,2026-08-11,false,Timothy Wilcox,REP,false,true,"https://www.nbcconnecticut.com/news/politics/sen-ryan-fazio-wins-republican-endorsement-in-race-for-governor/3736416/"
 FL,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Byron Donalds,REP,false,false,https://www.floridapoliticalreview.com/whos-running-for-governor-in-2026-breaking-down-the-leading-republican-and-democratic-hopefuls-in-a-high-stakes-gubernatorial-race/
 FL,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Jay Collins,REP,false,false,https://www.floridapoliticalreview.com/whos-running-for-governor-in-2026-breaking-down-the-leading-republican-and-democratic-hopefuls-in-a-high-stakes-gubernatorial-race/
 FL,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Paul Renner,REP,false,false,https://www.floridapoliticalreview.com/whos-running-for-governor-in-2026-breaking-down-the-leading-republican-and-democratic-hopefuls-in-a-high-stakes-gubernatorial-race/
 FL,GOVERNOR,,PRIMARY,REP,2026-08-18,false,James Fishback,REP,false,false,https://www.floridapoliticalreview.com/whos-running-for-governor-in-2026-breaking-down-the-leading-republican-and-democratic-hopefuls-in-a-high-stakes-gubernatorial-race/
-FL,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Charles Burkett,REP,false,false,https://www.floridapoliticalreview.com/whos-running-for-governor-in-2026-breaking-down-the-leading-republican-and-democratic-hopefuls-in-a-high-stakes-gubernatorial-race/
+FL,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Jim Holcomb,REP,false,false,https://dos.elections.myflorida.com/candidates/
+FL,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Arthur Joseph McCaffrey,REP,false,false,https://dos.elections.myflorida.com/candidates/
+FL,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Daniel Nokovich,REP,false,false,https://dos.elections.myflorida.com/candidates/
+FL,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Rachel Rodriguez,REP,false,false,https://dos.elections.myflorida.com/candidates/
+FL,GOVERNOR,,PRIMARY,REP,2026-08-18,false,James W. Shaw,REP,false,false,https://dos.elections.myflorida.com/candidates/
+FL,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Caneste Succe,REP,false,false,https://dos.elections.myflorida.com/candidates/
+FL,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Bobby Williams,REP,false,false,https://dos.elections.myflorida.com/candidates/
 FL,GOVERNOR,,PRIMARY,DEM,2026-08-18,false,David Jolly,DEM,false,false,https://www.floridapoliticalreview.com/whos-running-for-governor-in-2026-breaking-down-the-leading-republican-and-democratic-hopefuls-in-a-high-stakes-gubernatorial-race/
-FL,GOVERNOR,,PRIMARY,DEM,2026-08-18,false,Jerry Demings,DEM,false,false,https://www.floridapoliticalreview.com/whos-running-for-governor-in-2026-breaking-down-the-leading-republican-and-democratic-hopefuls-in-a-high-stakes-gubernatorial-race/
+FL,GOVERNOR,,PRIMARY,DEM,2026-08-18,false,Jerry Demings,DEM,false,true,https://dos.elections.myflorida.com/candidates/
+FL,GOVERNOR,,PRIMARY,DEM,2026-08-18,false,Evelyn Castillo-Bach,DEM,false,false,https://dos.elections.myflorida.com/candidates/
+FL,GOVERNOR,,PRIMARY,DEM,2026-08-18,false,Thomas Eloy Fernandez,DEM,false,false,https://dos.elections.myflorida.com/candidates/
+FL,GOVERNOR,,PRIMARY,DEM,2026-08-18,false,Dayna Marie Foster,DEM,false,false,https://dos.elections.myflorida.com/candidates/
+FL,GOVERNOR,,PRIMARY,DEM,2026-08-18,false,Dotie Joseph,DEM,false,false,https://dos.elections.myflorida.com/candidates/
+FL,GOVERNOR,,PRIMARY,DEM,2026-08-18,false,Stephann Norman,DEM,false,false,https://dos.elections.myflorida.com/candidates/
 GA,GOVERNOR,,PRIMARY,DEM,2026-05-19,false,Keisha Lance Bottoms,DEM,false,false,https://news.ballotpedia.org/2026/05/20/keisha-bottoms-won-the-democratic-primary-for-governor-in-georgia/
 GA,GOVERNOR,,PRIMARY,DEM,2026-05-19,false,Derrick Jackson,DEM,false,false,https://news.ballotpedia.org/2026/05/20/keisha-bottoms-won-the-democratic-primary-for-governor-in-georgia/
 GA,GOVERNOR,,PRIMARY,DEM,2026-05-19,false,Jason Esteves,DEM,false,false,https://news.ballotpedia.org/2026/05/20/keisha-bottoms-won-the-democratic-primary-for-governor-in-georgia/
@@ -357,12 +384,12 @@ OR,GOVERNOR,,PRIMARY,REP,2026-05-19,false,Chris Dudley,REP,false,false,https://w
 OR,GOVERNOR,,PRIMARY,REP,2026-05-19,false,Ed Diehl,REP,false,false,https://www.newsnationnow.com/us-news/west/oregon-primary-election-results-2026/
 PA,GOVERNOR,,PRIMARY,DEM,2026-05-19,false,Josh Shapiro,DEM,true,false,https://www.nbcnews.com/politics/2026-primary-elections/pennsylvania-governor-results
 PA,GOVERNOR,,PRIMARY,REP,2026-05-19,false,Stacy Garrity,REP,false,false,https://www.nbcnews.com/politics/2026-primary-elections/pennsylvania-governor-results
-RI,GOVERNOR,,PRIMARY,DEM,2026-09-08,false,Dan McKee,DEM,true,false,https://rhodeislandcurrent.com/2026/06/23/gov-mckee-and-his-main-rival-foulkes-officially-declare-their-candidacy-for-september-primary/
-RI,GOVERNOR,,PRIMARY,DEM,2026-09-08,false,Helena Foulkes,DEM,false,false,https://rhodeislandcurrent.com/2026/06/23/gov-mckee-and-his-main-rival-foulkes-officially-declare-their-candidacy-for-september-primary/
-RI,GOVERNOR,,PRIMARY,DEM,2026-09-08,false,Gregory Stevens,DEM,false,false,https://rhodeislandcurrent.com/2026/06/23/gov-mckee-and-his-main-rival-foulkes-officially-declare-their-candidacy-for-september-primary/
-RI,GOVERNOR,,PRIMARY,REP,2026-09-08,false,Aaron Guckian,REP,false,false,"https://ballotpedia.org/Rhode_Island_gubernatorial_election,_2026"
-RI,GOVERNOR,,PRIMARY,REP,2026-09-08,false,Elaine Pelino,REP,false,false,"https://ballotpedia.org/Rhode_Island_gubernatorial_election,_2026"
-RI,GOVERNOR,,PRIMARY,REP,2026-09-08,false,Robert Raimondo,REP,false,false,"https://ballotpedia.org/Rhode_Island_gubernatorial_election,_2026"
+RI,GOVERNOR,,PRIMARY,DEM,2026-09-09,false,Dan McKee,DEM,true,false,https://rhodeislandcurrent.com/2026/06/23/gov-mckee-and-his-main-rival-foulkes-officially-declare-their-candidacy-for-september-primary/
+RI,GOVERNOR,,PRIMARY,DEM,2026-09-09,false,Helena Foulkes,DEM,false,false,https://rhodeislandcurrent.com/2026/06/23/gov-mckee-and-his-main-rival-foulkes-officially-declare-their-candidacy-for-september-primary/
+RI,GOVERNOR,,PRIMARY,DEM,2026-09-09,false,Gregory Stevens,DEM,false,false,https://rhodeislandcurrent.com/2026/06/23/gov-mckee-and-his-main-rival-foulkes-officially-declare-their-candidacy-for-september-primary/
+RI,GOVERNOR,,PRIMARY,REP,2026-09-09,false,Aaron Guckian,REP,false,false,"https://ballotpedia.org/Rhode_Island_gubernatorial_election,_2026"
+RI,GOVERNOR,,PRIMARY,REP,2026-09-09,false,Elaine Pelino,REP,false,false,"https://ballotpedia.org/Rhode_Island_gubernatorial_election,_2026"
+RI,GOVERNOR,,PRIMARY,REP,2026-09-09,false,Robert Raimondo,REP,false,false,"https://ballotpedia.org/Rhode_Island_gubernatorial_election,_2026"
 SC,GOVERNOR,,PRIMARY,REP,2026-06-09,false,Pamela Evette,REP,false,false,https://www.npr.org/2026/06/09/nx-s1-5851591/trump-south-carolina-evette-wilson-governor
 SC,GOVERNOR,,PRIMARY,REP,2026-06-09,false,Alan Wilson,REP,false,false,https://www.npr.org/2026/06/09/nx-s1-5851591/trump-south-carolina-evette-wilson-governor
 SC,GOVERNOR,,PRIMARY,REP,2026-06-09,false,Nancy Mace,REP,false,false,https://www.npr.org/2026/06/09/nx-s1-5851591/trump-south-carolina-evette-wilson-governor
@@ -398,7 +425,9 @@ WI,GOVERNOR,,PRIMARY,REP,2026-08-11,false,Tom Tiffany,REP,false,false,https://ww
 WY,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Eric Barlow,REP,false,false,"https://ballotpedia.org/Wyoming_gubernatorial_election,_2026_(August_18_Republican_primary)"
 WY,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Megan Degenfelder,REP,false,false,"https://ballotpedia.org/Wyoming_gubernatorial_election,_2026_(August_18_Republican_primary)"
 WY,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Brent Bien,REP,false,false,"https://ballotpedia.org/Wyoming_gubernatorial_election,_2026_(August_18_Republican_primary)"
-WY,GOVERNOR,,PRIMARY,DEM,2026-08-18,false,Gabriel Green,DEM,false,false,https://en.wikipedia.org/wiki/2026_Wyoming_gubernatorial_election
+WY,GOVERNOR,,PRIMARY,REP,2026-08-18,false,Curt Blake,REP,false,false,"https://ballotpedia.org/Wyoming_gubernatorial_election,_2026_(August_18_Republican_primary)"
+WY,GOVERNOR,,PRIMARY,DEM,2026-08-18,false,Kenneth R. Casner,DEM,false,false,https://en.wikipedia.org/wiki/2026_Wyoming_gubernatorial_election
+WY,GOVERNOR,,GENERAL,,2026-11-03,false,Rebecca Bextel,CON,false,false,https://en.wikipedia.org/wiki/2026_Wyoming_gubernatorial_election
 MT,SENATE,,PRIMARY,DEM,2026-06-02,false,Alani Bankhead,DEM,false,false,https://dailymontanan.com/
 MT,SENATE,,PRIMARY,DEM,2026-06-02,false,Reilly Neill,DEM,false,false,https://dailymontanan.com/
 MT,SENATE,,PRIMARY,DEM,2026-06-02,false,Michael Hummert,DEM,false,false,https://dailymontanan.com/
@@ -424,11 +453,18 @@ TX,SENATE,,PRIMARY,REP,2026-05-26,true,Ken Paxton,REP,false,false,https://www.te
 TX,SENATE,,PRIMARY,REP,2026-05-26,true,John Cornyn,REP,true,false,https://www.texastribune.org/2026/05/26/texas-john-cornyn-ken-paxton-us-senate-republican-primary-runoff/
 SC,GOVERNOR,,PRIMARY,REP,2026-06-23,true,Alan Wilson,REP,false,false,https://www.nbcnews.com/politics/2026-election/south-carolina-governor-runoff-election-winner-wilson-rcna351122
 SC,GOVERNOR,,PRIMARY,REP,2026-06-23,true,Pamela Evette,REP,false,false,https://www.nbcnews.com/politics/2026-election/south-carolina-governor-runoff-election-winner-wilson-rcna351122
-SC,SENATE,,PRIMARY,REP,2026-08-11,false,Darline Graham,REP,true,false,https://rollcall.com/2026/07/20/fry-norman-join-gop-special-election-primary-for-grahams-seat/
+SC,SENATE,,PRIMARY,REP,2026-08-11,false,Darline Graham,REP,true,false,https://rollcall.com/2026/07/20/fry-norman-join-gop-special-election-primary-for-grahams-seat/,true
 SC,SENATE,,PRIMARY,REP,2026-08-11,false,Russell Fry,REP,false,false,https://rollcall.com/2026/07/20/fry-norman-join-gop-special-election-primary-for-grahams-seat/
 SC,SENATE,,PRIMARY,REP,2026-08-11,false,Ralph W Norman,REP,false,false,https://rollcall.com/2026/07/20/fry-norman-join-gop-special-election-primary-for-grahams-seat/
 SC,SENATE,,PRIMARY,REP,2026-08-11,false,Mark Lynch,REP,false,false,https://rollcall.com/2026/07/20/fry-norman-join-gop-special-election-primary-for-grahams-seat/
 SC,SENATE,,PRIMARY,REP,2026-08-11,false,Duke Buckner,REP,false,false,https://www.fitsnews.com/2026/07/14/2026-senate-special-pamela-evettes-predicament/
+SC,SENATE,,PRIMARY,REP,2026-08-11,false,Mark Sanford,REP,false,false,https://www.wsoctv.com/news/local/2026-south-carolina-political-beat-us-senate-special-republican-primary-candidate-guide/M47RP37C6VAG5JJD442VRPKMXM/
+SC,SENATE,,PRIMARY,REP,2026-08-11,false,Danny Ford II,REP,false,false,https://www.foxcarolina.com/2026/08/04/us-senate-special-election-candidate-profile-danny-ford-ii/
+SC,SENATE,,PRIMARY,REP,2026-08-11,false,Mark McBride,REP,false,false,https://www.wsoctv.com/news/local/2026-south-carolina-political-beat-us-senate-special-republican-primary-candidate-guide/M47RP37C6VAG5JJD442VRPKMXM/
+SC,SENATE,,PRIMARY,REP,2026-08-11,false,Glenda Gail Parker,REP,false,false,https://www.wsoctv.com/news/local/2026-south-carolina-political-beat-us-senate-special-republican-primary-candidate-guide/M47RP37C6VAG5JJD442VRPKMXM/
+SC,SENATE,,PRIMARY,REP,2026-08-11,false,Samuel Sam Shepherd,REP,false,false,https://www.wsoctv.com/news/local/2026-south-carolina-political-beat-us-senate-special-republican-primary-candidate-guide/M47RP37C6VAG5JJD442VRPKMXM/
+SC,SENATE,,PRIMARY,REP,2026-08-25,true,Darline Graham,REP,true,false,https://www.wistv.com/2026/08/12/graham-norman-set-aug-25-runoff-south-carolina-senate-race/,true
+SC,SENATE,,PRIMARY,REP,2026-08-25,true,Ralph W Norman,REP,false,false,https://www.wistv.com/2026/08/12/graham-norman-set-aug-25-runoff-south-carolina-senate-race/
 OK,HOUSE,01,PRIMARY,REP,2026-06-16,false,Mark Tedford,REP,false,false,https://nondoc.com/2026/06/17/cd-1-jackson-lahmeyer-drops-out-day-after-primary-trump-flips-endorsement/
 OK,HOUSE,01,PRIMARY,REP,2026-06-16,false,Jackson Lahmeyer,REP,false,true,https://nondoc.com/2026/06/17/cd-1-jackson-lahmeyer-drops-out-day-after-primary-trump-flips-endorsement/
 OK,HOUSE,01,PRIMARY,DEM,2026-06-16,false,John Croisant,DEM,false,false,https://en.wikipedia.org/wiki/2026_United_States_House_of_Representatives_elections_in_Oklahoma
@@ -771,12 +807,12 @@ OK,ATTORNEY_GENERAL,,PRIMARY,DEM,2026-06-16,false,Nick Coffey,DEM,false,false,ht
 OK,ATTORNEY_GENERAL,,PRIMARY,REP,2026-06-16,false,Jon Echols,REP,false,false,https://en.wikipedia.org/wiki/2026_Oklahoma_Attorney_General_election
 OK,ATTORNEY_GENERAL,,PRIMARY,REP,2026-06-16,false,Jeff Starling,REP,false,false,https://en.wikipedia.org/wiki/2026_Oklahoma_Attorney_General_election
 OK,ATTORNEY_GENERAL,,PRIMARY,REP,2026-06-16,false,Chris Kannady,REP,false,true,https://en.wikipedia.org/wiki/2026_Oklahoma_Attorney_General_election
-RI,ATTORNEY_GENERAL,,PRIMARY,DEM,2026-09-08,false,Kimberly Ahern,DEM,false,false,https://en.wikipedia.org/wiki/2026_Rhode_Island_Attorney_General_election
-RI,ATTORNEY_GENERAL,,PRIMARY,DEM,2026-09-08,false,Keith Hoffmann,DEM,false,false,https://en.wikipedia.org/wiki/2026_Rhode_Island_Attorney_General_election
-RI,ATTORNEY_GENERAL,,PRIMARY,DEM,2026-09-08,false,Jason Knight,DEM,false,false,https://en.wikipedia.org/wiki/2026_Rhode_Island_Attorney_General_election
-RI,ATTORNEY_GENERAL,,PRIMARY,DEM,2026-09-08,false,Joseph J. Solomon Jr.,DEM,false,false,https://en.wikipedia.org/wiki/2026_Rhode_Island_Attorney_General_election
-RI,ATTORNEY_GENERAL,,PRIMARY,DEM,2026-09-08,false,Robert Craven,DEM,false,true,https://en.wikipedia.org/wiki/2026_Rhode_Island_Attorney_General_election
-RI,ATTORNEY_GENERAL,,PRIMARY,REP,2026-09-08,false,Alan Gordon,REP,false,false,https://en.wikipedia.org/wiki/2026_Rhode_Island_Attorney_General_election
+RI,ATTORNEY_GENERAL,,PRIMARY,DEM,2026-09-09,false,Kimberly Ahern,DEM,false,false,https://en.wikipedia.org/wiki/2026_Rhode_Island_Attorney_General_election
+RI,ATTORNEY_GENERAL,,PRIMARY,DEM,2026-09-09,false,Keith Hoffmann,DEM,false,false,https://en.wikipedia.org/wiki/2026_Rhode_Island_Attorney_General_election
+RI,ATTORNEY_GENERAL,,PRIMARY,DEM,2026-09-09,false,Jason Knight,DEM,false,false,https://en.wikipedia.org/wiki/2026_Rhode_Island_Attorney_General_election
+RI,ATTORNEY_GENERAL,,PRIMARY,DEM,2026-09-09,false,Joseph J. Solomon Jr.,DEM,false,false,https://en.wikipedia.org/wiki/2026_Rhode_Island_Attorney_General_election
+RI,ATTORNEY_GENERAL,,PRIMARY,DEM,2026-09-09,false,Robert Craven,DEM,false,true,https://en.wikipedia.org/wiki/2026_Rhode_Island_Attorney_General_election
+RI,ATTORNEY_GENERAL,,PRIMARY,REP,2026-09-09,false,Alan Gordon,REP,false,false,https://en.wikipedia.org/wiki/2026_Rhode_Island_Attorney_General_election
 SC,ATTORNEY_GENERAL,,PRIMARY,DEM,2026-06-09,false,Richard Hricik,DEM,false,false,https://en.wikipedia.org/wiki/2026_South_Carolina_Attorney_General_election
 SC,ATTORNEY_GENERAL,,PRIMARY,REP,2026-06-09,false,David Stumbo,REP,false,false,https://en.wikipedia.org/wiki/2026_South_Carolina_Attorney_General_election
 SC,ATTORNEY_GENERAL,,PRIMARY,REP,2026-06-09,false,Stephen Goldfinch,REP,false,false,https://en.wikipedia.org/wiki/2026_South_Carolina_Attorney_General_election
@@ -862,3 +898,46 @@ CA,ATTORNEY_GENERAL,,PRIMARY,,2026-06-02,false,Rob Bonta,DEM,true,false,https://
 CA,ATTORNEY_GENERAL,,PRIMARY,,2026-06-02,false,Michael Gates,REP,false,false,https://en.wikipedia.org/wiki/2026_California_Attorney_General_election
 CA,SECRETARY_OF_STATE,,PRIMARY,,2026-06-02,false,Shirley Weber,DEM,true,false,https://en.wikipedia.org/wiki/2026_California_Secretary_of_State_election
 CA,SECRETARY_OF_STATE,,PRIMARY,,2026-06-02,false,Don Wagner,REP,false,false,https://en.wikipedia.org/wiki/2026_California_Secretary_of_State_election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Janeese Lewis George,DEM,false,false,https://en.wikipedia.org/wiki/2026_Washington%2C_D.C.%2C_mayoral_election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Kenyan McDuffie,DEM,false,false,https://en.wikipedia.org/wiki/2026_Washington%2C_D.C.%2C_mayoral_election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Rini Sampath,DEM,false,false,https://en.wikipedia.org/wiki/2026_Washington%2C_D.C.%2C_mayoral_election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Gary Goodweather,DEM,false,false,https://en.wikipedia.org/wiki/2026_Washington%2C_D.C.%2C_mayoral_election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Vincent Orange,DEM,false,false,https://en.wikipedia.org/wiki/2026_Washington%2C_D.C.%2C_mayoral_election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Hope Solomon,DEM,false,false,https://en.wikipedia.org/wiki/2026_Washington%2C_D.C.%2C_mayoral_election
+DC,GOVERNOR,,PRIMARY,DEM,2026-06-16,false,Ernest Johnson,DEM,false,false,https://en.wikipedia.org/wiki/2026_Washington%2C_D.C.%2C_mayoral_election
+DC,GOVERNOR,,GENERAL,,2026-11-03,false,Janeese Lewis George,DEM,false,false,https://en.wikipedia.org/wiki/2026_Washington%2C_D.C.%2C_mayoral_election
+DC,GOVERNOR,,GENERAL,,2026-11-03,false,Robert L. Gross,GRN,false,false,https://en.wikipedia.org/wiki/2026_Washington%2C_D.C.%2C_mayoral_election
+DC,GOVERNOR,,GENERAL,,2026-11-03,false,Rhonda Hamilton,IND,false,false,https://en.wikipedia.org/wiki/2026_Washington%2C_D.C.%2C_mayoral_election
+DC,GOVERNOR,,GENERAL,,2026-11-03,false,Nadeem Adam Khan,IND,false,false,https://en.wikipedia.org/wiki/2026_Washington%2C_D.C.%2C_mayoral_election
+NC,HOUSE,11,GENERAL,,2026-11-03,false,Chuck Edwards,REP,true,true,https://ncnewsline.com/2026/08/05/republicans-democrats-agree-rep-edwards-made-right-call-withdrawing-from-nc-11-race/
+NC,HOUSE,11,GENERAL,,2026-11-03,false,Jennifer Balkcom,REP,false,false,https://ncnewsline.com/2026/08/10/ncgop-to-select-new-nc-11-candidate-after-us-rep-edwards-withdrawal/
+MA,HOUSE,01,PRIMARY,DEM,2026-09-01,false,Richard E. Neal,DEM,true,false,https://electionstats.state.ma.us/
+MA,HOUSE,01,PRIMARY,DEM,2026-09-01,false,Jeromie Whalen,DEM,false,false,https://electionstats.state.ma.us/
+MA,HOUSE,02,PRIMARY,DEM,2026-09-01,false,James P. McGovern,DEM,true,false,https://electionstats.state.ma.us/
+MA,HOUSE,03,PRIMARY,DEM,2026-09-01,false,Lori Loureiro Trahan,DEM,true,false,https://electionstats.state.ma.us/
+MA,HOUSE,04,PRIMARY,DEM,2026-09-01,false,Jake Auchincloss,DEM,true,false,https://electionstats.state.ma.us/
+MA,HOUSE,04,PRIMARY,DEM,2026-09-01,false,Jason Poulos,DEM,false,false,https://electionstats.state.ma.us/
+MA,HOUSE,04,PRIMARY,REP,2026-09-01,false,Thomas Stalcup,REP,false,false,https://electionstats.state.ma.us/
+MA,HOUSE,05,PRIMARY,DEM,2026-09-01,false,Katherine M. Clark,DEM,true,false,https://electionstats.state.ma.us/
+MA,HOUSE,05,PRIMARY,DEM,2026-09-01,false,Jonathan Paz,DEM,false,false,https://electionstats.state.ma.us/
+MA,HOUSE,05,PRIMARY,DEM,2026-09-01,false,Tarik Samman,DEM,false,false,https://electionstats.state.ma.us/
+MA,HOUSE,05,PRIMARY,REP,2026-09-01,false,Walter Grochowski,REP,false,false,https://electionstats.state.ma.us/
+MA,HOUSE,06,PRIMARY,DEM,2026-09-01,false,Dan Koh,DEM,false,false,https://electionstats.state.ma.us/
+MA,HOUSE,06,PRIMARY,DEM,2026-09-01,false,Tram T. Nguyen,DEM,false,false,https://electionstats.state.ma.us/
+MA,HOUSE,06,PRIMARY,DEM,2026-09-01,false,Mariah L. Lancaster,DEM,false,false,https://electionstats.state.ma.us/
+MA,HOUSE,06,PRIMARY,DEM,2026-09-01,false,Bethany Andres-Beck,DEM,false,false,https://electionstats.state.ma.us/
+MA,HOUSE,06,PRIMARY,REP,2026-09-01,false,Micah Quinney Jones,REP,false,false,https://electionstats.state.ma.us/
+MA,HOUSE,07,PRIMARY,DEM,2026-09-01,false,Ayanna S. Pressley,DEM,true,false,https://electionstats.state.ma.us/
+MA,HOUSE,08,PRIMARY,DEM,2026-09-01,false,Stephen F. Lynch,DEM,true,false,https://electionstats.state.ma.us/
+MA,HOUSE,08,PRIMARY,DEM,2026-09-01,false,Patrick Thomas Roath,DEM,false,false,https://electionstats.state.ma.us/
+MA,HOUSE,08,PRIMARY,REP,2026-09-01,false,Robert Gerald Burke,REP,false,false,https://electionstats.state.ma.us/
+MA,HOUSE,09,PRIMARY,DEM,2026-09-01,false,Bill Keating,DEM,true,false,https://electionstats.state.ma.us/
+MA,HOUSE,09,PRIMARY,DEM,2026-09-01,false,Craig Swallow,DEM,false,false,https://electionstats.state.ma.us/
+MA,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2026-09-01,false,Kimberley Driscoll,DEM,true,false,https://electionstats.state.ma.us/
+MA,LIEUTENANT_GOVERNOR,,PRIMARY,REP,2026-09-01,false,Shawn Oliver,REP,false,false,https://electionstats.state.ma.us/
+MA,LIEUTENANT_GOVERNOR,,PRIMARY,REP,2026-09-01,false,Anne M. Manning-Martin,REP,false,false,https://electionstats.state.ma.us/
+MA,SECRETARY_OF_STATE,,PRIMARY,DEM,2026-09-01,false,William Francis Galvin,DEM,true,false,https://electionstats.state.ma.us/
+MA,SECRETARY_OF_STATE,,PRIMARY,REP,2026-09-01,false,Anne R. Brensley,REP,false,false,https://electionstats.state.ma.us/
+NH,SENATE,,GENERAL,,2026-11-03,false,Chris Pappas,DEM,false,false,https://www.nbcnews.com/politics/2026-election/chris-pappas-john-sununu-new-hampshire-senate-primary-winner-rcna596479
+NH,SENATE,,GENERAL,,2026-11-03,false,John Sununu,REP,false,false,https://www.nbcnews.com/politics/2026-election/chris-pappas-john-sununu-new-hampshire-senate-primary-winner-rcna596479
+NH,GOVERNOR,,GENERAL,,2026-11-03,false,Kelly Ayotte,REP,true,false,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election

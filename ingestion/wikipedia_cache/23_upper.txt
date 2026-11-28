@@ -1,0 +1,109 @@
+<!-- title: 2026 Maine Senate election -->
+{{Short description|United States local election}}
+{{Distinguish|2026 United States Senate election in Maine}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Maine Senate election
+| country = Maine
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Maine Senate election
+| previous_year = 2024
+| next_election = 2028 Maine Senate election
+| next_year = 2028
+| seats_for_election = All 35 seats in the [[Maine Senate]]
+| majority_seats = 18
+| election_date = November 3, 2026
+| 1blank = Seats up
+| 2blank = Races won
+| image1 = 
+| leader1 = [[Mattie Daughtry]]
+| party1 = [[Maine Democratic Party|Democratic]]
+| colour1 = 3333ff
+| leaders_seat1 = [[Maine's 23rd State Senate district|23rd]]
+| leader_since1 = December 4, 2024
+| last_election1 = '''20'''
+| seats_needed1 = {{steady}}
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| 1data1 = '''20'''
+| 2data1 = 
+| image2 = 
+| leader2 = [[Trey Stewart]]
+| party2 = [[Maine Republican Party|Republican]]
+| colour2 = ff3333
+| leader_since2 = November 10, 2022
+| leaders_seat2 = 2nd
+| last_election2 = 15
+| seats_needed2 = {{increase}} 4
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| 1data2 = 14
+| 2data2 = 
+| title = [[List of presidents of the Maine Senate|President of the Maine Senate]]
+| before_election = [[Mattie Daughtry ]]
+| before_party = [[Democratic Party of Maine|Democratic]]
+| 1data4 = 0
+| party4 = Independent politician
+| last_election4 = N/A
+| seats_before4 = 1
+| after_election = 
+| after_party = 
+| seats_before1 = '''20'''
+| seats_before2 = 14
+| map_image = 2026_Maine_Senate_retirements_with_district_numbers.svg
+| map_caption = {{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671b0|Democratic incumbent retiring}}<br />{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}}<br />{{legend0|#666666|Independent incumbent retiring}}
+}}
+{{ElectionsME}}
+The '''2026 Maine Senate election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect members of the [[Maine State Senate|Maine Senate]] in all 35 seats to serve a two-year term.<ref>{{Cite web |title=Maine State Senate elections, 2026 |url=https://ballotpedia.org/Maine_State_Senate_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref>
+
+==Retirements==
+
+=== Democrat ===
+
+* District 9: [[Joe Baldacci]] is retiring to run for the [[United States House of Representatives]] from [[Maine's 2nd congressional district]].<ref>{{Cite web |last=Flisiuk |first=Francis |date=2026-01-12 |title=Baldacci seeks Democratic nomination for Maine's sprawling 2nd District |url=https://www.wmtw.com/article/joe-baldacci-runs-maine-2nd-district/69974054 |access-date=2026-01-14 |website=WMTW |language=en}}</ref>
+* District 12: [[Pinny Beebe-Center]] is retiring.<ref>{{Cite web |last=Betts |first=Stephen |date=2025-10-07 |title=Rockland Councilor, State Rep Seek Knox County Senate Seat |url=https://www.midcoastvillager.com/news/politics/rockland-councilor-state-rep-seek-knox-county-senate-seat/article_8cdae306-4182-4351-999d-b8ad6657ec87.html |access-date=2026-03-17 |website=Midcoast Villager |language=en}}</ref>
+* District 21: [[Peggy Rotundo]] is retiring.<ref>{{Cite web |date=2026-01-14 |title=Lewiston Chamber of Commerce CEO announces Maine Senate campaign |url=https://www.newscentermaine.com/video/news/politics/elections/candidates/lewiston-chamber-of-commerce-ceo-announces-maine-senate-campaign/97-33697ba5-f3bd-4a7d-9436-67a65d37e8b2 |access-date=2026-03-17 |website=newscentermaine.com |language=en-US}}</ref>
+* District 30: [[Stacy Brenner]] is retiring.<ref>{{Cite web |title=Ellie Sato To Run For State Senate - The Gorham Times |url=https://www.gorhamtimes.com/ellie-sato-to-run-for-state-senate/ |access-date=2026-03-17 |language=en-US}}</ref>
+* District 34: [[Joe Rafferty (Maine politician)|Joe Rafferty]] is retiring.<ref>{{Cite web |date=2025-11-12 |title=Kennebunk senator will not seek reelection in 2026 |url=https://www.pressherald.com/2025/11/12/kennebunk-senator-will-not-seek-reelection-in-2026/ |access-date=2026-03-17 |website=The Portland Press Herald |language=en-US}}</ref>
+* District 35: [[Mark Lawrence (politician)|Mark Lawrence]] is term-limited.<ref>{{Cite web |title=Rykerson announces bid for Maine Senate District 35 |url=https://www.seacoastonline.com/story/news/politics/elections/2025/11/19/rykerson-announces-bid-for-maine-senate-district-35/87328395007/ |access-date=2026-03-17 |website=Portsmouth Herald |language=en-US}}</ref>
+
+===Republican===
+* District 1: [[Susan Y. Bernard]] is retiring to run for the [[2026 Maine House of Representatives election|Maine House of Representatives]].<ref name=":0">{{Cite web |date=March 16, 2026 |title=Maine Primary candidates for June 9, 2026 primaries |url=https://www.maine.gov/sos/sites/maine.gov.sos/files/inline-files/2026%20Primary%20Candidate%20List-posting%203.16.xlsx |website=Maine Secretary of State}}</ref>
+* District 3: [[Brad Farrin]] is term-limited.<ref name=":0" />
+* District 4: [[Stacey Guerin]] is term-limited.<ref>{{Cite web |last=O'Connor |first=Daniel |date=2026-02-05 |title=The crowded race to replace a Maine lawmaker includes her husband |url=https://www.bangordailynews.com/2026/02/05/politics/maine-senate-republican-primary-stacey-guerin-joam40zk0w/ |access-date=2026-03-17 |website=Bangor Daily News |language=en-US}}</ref>
+* District 5: [[Russell Black]] is term-limited.<ref name=":0" />
+* District 6: [[Marianne Moore (politician)|Marianne Moore]] is term-limited.<ref>{{Cite web |last=O'Connor |first=Daniel |date=2026-01-08 |title=Republican faces pushback Down East early in his Maine Senate run |url=https://www.bangordailynews.com/2026/01/08/politics/billy-bob-faulkingham-maine-senate-pushback-joam40zk0w/ |access-date=2026-03-17 |website=Bangor Daily News |language=en-US}}</ref>
+* District 15: [[Richard Bradstreet]] is retiring.<ref name=":0" />
+* District 17: [[Jeff Timberlake]] is term-limited.<ref name=":0" />
+* District 22: [[James Libby]] is retiring.<ref name="LibbyME">{{cite news |last1=St Pierre |first1=Ariana |title=Sen. James Libby running for governor of Maine |url=https://wgme.com/news/local/sen-james-libby-running-for-governor-of-maine-republicans-democrats-shenna-bellows-troy-jackson-angus-king-iii-david-jones-janet-mills |access-date=May 22, 2025 |work=[[WGME-TV]] |date=May 22, 2025 |language=en}}</ref><ref>https://www.wmtw.com/article/maine-governor-race-jim-libby-drops-out-republican/70977411</ref>
+
+===Independent===
+* District 18: [[Rick Bennett (Maine politician)|Rick Bennett]] is retiring to run for [[2026 Maine gubernatorial election|Governor]]. He was a Republican until announcing his campaign.<ref>{{cite news |title=State Sen. Rick Bennett launches gubernatorial campaign for 2026 |url=https://www.newscentermaine.com/article/news/politics/maine-politics/republican-state-senator-rick-bennet-run-for-maine-governor-2026-independent-candidate/97-575d0eb1-e965-417c-a5b1-217d0ad441f3 |access-date=June 24, 2025 |work=[[WCSH]]|date=June 24, 2025}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Likely|D}}
+| January 22, 2026
+|}
+
+== References ==
+{{Reflist}}
+
+{{2026 United States elections}}
+{{Elections in Maine footer}}
+
+[[Category:2026 Maine elections]]
+[[Category:2026 state legislature elections in the United States|Maine Senate]]
+[[Category:Maine Senate elections]]
+
+{{Maine-election-stub}}

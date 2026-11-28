@@ -7,7 +7,7 @@ Ballotpedia/SoS data, never hardcoded here.
 import enum
 from datetime import date, datetime, time
 
-from sqlalchemy import Boolean, Date, DateTime, Enum, Float, ForeignKey, Integer, String, Time
+from sqlalchemy import Boolean, Date, DateTime, Enum, Float, ForeignKey, Index, Integer, String, Time
 from sqlalchemy.orm import Mapped, mapped_column, relationship
 
 from app.db import Base
@@ -16,6 +16,16 @@ from app.db import Base
 class OfficeType(str, enum.Enum):
     SENATE = "SENATE"
     HOUSE = "HOUSE"
+    # A special House election for a seat vacated mid-term (resignation,
+    # death, expulsion) — kept as its own OfficeType, not a flag on HOUSE,
+    # so it gets its own map/nav section entirely separate from each
+    # district's regular-cycle race (see CLAUDE.md's no-fabrication rule:
+    # a special election is a genuinely different contest, often with a
+    # different candidate field and date, not a variant of the regular one).
+    HOUSE_SPECIAL = "HOUSE_SPECIAL"
+    # A special U.S. Senate election for a seat vacated mid-term (2027: Minnesota, after Amy Klobuchar resigns to become governor) -- its own OfficeType for the same reason as
+    # HOUSE_SPECIAL: a different contest, date and field from the seat's regular-cycle race, with its own "Senate (Special)" map and menu entry.
+    SENATE_SPECIAL = "SENATE_SPECIAL"
     GOVERNOR = "GOVERNOR"
     LIEUTENANT_GOVERNOR = "LIEUTENANT_GOVERNOR"
     ATTORNEY_GENERAL = "ATTORNEY_GENERAL"
@@ -27,6 +37,27 @@ class OfficeType(str, enum.Enum):
     # be filtered out of every endpoint that lists real races (state_races)
     # rather than relying on client-side omission.
     HYPOTHETICAL_MARGIN = "HYPOTHETICAL_MARGIN"
+    # A real STATE legislative chamber seat (currently Alaska's own 40 real
+    # State House districts only -- see ingestion/load_ak_state_house_races.py
+    # and app/services/alaska_client.py's own module docstring). Kept
+    # distinct from HOUSE (which means the FEDERAL US House everywhere else
+    # in this app) since it's a genuinely different real office with its
+    # own real candidates/party control, not a variant of it. Office.district
+    # holds the real Alaska House district number ("1".."40"), same string-
+    # keyed convention District uses -- but geometry comes from
+    # AlaskaHouseDistrict, never the federal District model.
+    STATE_HOUSE = "STATE_HOUSE"
+    # State legislative seats everywhere else (Alaska's lower chamber stays STATE_HOUSE, above). One Office
+    # per chamber + official district id (Office.district keeps the native Census SLD code, e.g. "001",
+    # "37B"); the nonpartisan Nebraska Legislature is STATE_LEG_UPPER. Kept apart from the federal HOUSE and
+    # from the live-results/ticker machinery (see STATE_LEGISLATIVE_OFFICE_TYPES below).
+    STATE_LEG_UPPER = "STATE_LEG_UPPER"
+    STATE_LEG_LOWER = "STATE_LEG_LOWER"
+
+
+# Excluded from the live-results sweeps and the election-night ticker: no live provider covers these
+# seats, and thousands of them must not flood those feeds.
+STATE_LEGISLATIVE_OFFICE_TYPES = (OfficeType.STATE_LEG_UPPER, OfficeType.STATE_LEG_LOWER)
 
 
 class HistoricalOfficeType(str, enum.Enum):
@@ -49,6 +80,33 @@ class RaceStatus(str, enum.Enum):
     UPCOMING = "UPCOMING"
     LIVE = "LIVE"
     CALLED = "CALLED"
+
+
+class CallBasis(str, enum.Enum):
+    """How a CALLED race actually got called -- see
+    app/services/race_calling_service.py. Never conflated in the UI: a
+    provider-certified result and this app's own arithmetic projection are
+    disclosed with different language (see CandidateResult.is_final's
+    frontend usage vs. Race.call_basis), the same way a modeled Margin Map
+    scenario is never shown with the same styling as a real reported result.
+    """
+
+    # The results provider itself marked every candidate's snapshot
+    # is_final=True -- a real certified/official call from the source
+    # (AP, a state's own ENR system marking "certified":true, etc.).
+    PROVIDER_FINAL = "PROVIDER_FINAL"
+    # No provider certification exists (many of this app's scrapers never
+    # emit is_final=True at all -- see florida_client.py's module
+    # docstring), but the leader's real vote total already exceeds what the
+    # trailing candidate could reach even winning 100% of this app's own
+    # real, disclosed precinct_ratio_votes_left estimate. Pure arithmetic on real
+    # reported numbers, never a statistical/demographic prediction -- see
+    # race_calling_service.is_mathematically_clinched for the exact rule
+    # and its minimum-reporting safety margin.
+    MATH_CLINCHED = "MATH_CLINCHED"
+    # A race the news networks' decision desks (NBC News's results feed: its own projected-winner flag) have called. Adopted by owner decision 2026-11-03 so this app's
+    # calls follow the same projections the major networks make; still requires the projected winner to be the current statewide vote leader (see live_updater).
+    NETWORK_PROJECTION = "NETWORK_PROJECTION"
 
 
 class PrimaryType(str, enum.Enum):
@@ -78,9 +136,6 @@ class State(Base):
     poll_closes: Mapped[list["PollClose"]] = relationship(back_populates="state")
     districts: Mapped[list["District"]] = relationship(back_populates="state")
 
-    def timezone_id_list(self) -> list[str]:
-        return [tz.strip() for tz in self.timezone_ids.split(",") if tz.strip()]
-
 
 class County(Base):
     """The map's drill-down geographic unit within a state.
@@ -98,8 +153,125 @@ class County(Base):
     state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False)
     name: Mapped[str] = mapped_column(String, nullable=False)
     geometry_geojson: Mapped[str | None] = mapped_column(String, nullable=True)  # cached simplified geometry
+    # Real IANA timezone id for this county specifically (e.g.
+    # "America/Kentucky/Louisville"), computed geometrically from a real,
+    # OpenStreetMap-derived timezone-boundary dataset (see app/geo/
+    # compute_county_timezones.py) -- not looked up from state_timezones.py,
+    # which only lists which zone(s) a *state* touches, not which county is
+    # in which. Only populated for counties in a state with more than one
+    # timezone (see STATE_TIMEZONES) -- null elsewhere, since a single-zone
+    # state's county timezone is already fully implied by its state and
+    # storing it there would be redundant, unsourced-feeling duplication.
+    timezone: Mapped[str | None] = mapped_column(String, nullable=True)
 
     state: Mapped["State"] = relationship(back_populates="counties")
+
+
+class AlaskaHouseDistrict(Base):
+    """Alaska's real 40 State House Districts -- the live-results
+    drill-down geographic unit for Alaska's real 2026 Senate/House/
+    Governor races specifically (see app/services/alaska_client.py's
+    module docstring), NOT a replacement for County's Alaska rows, which
+    stay real boroughs/census areas and continue backing Margin Maps'
+    historical shading there (see ingestion/
+    historical_county_results_ak_senate_governor.csv) — two genuinely
+    different, both-real geographies for the same state, not a conflict.
+    ResultSnapshot.county_fips holds this table's district_number for a
+    live AK race's county-level rows, and a real County.fips for
+    everything else (including AK's own HYPOTHETICAL_MARGIN scenario
+    race) — see that column's own docstring.
+
+    Kept as its own table rather than repurposing County (the way Maine's
+    townships do) specifically to avoid breaking that real, separately-
+    sourced Alaska historical data — and rather than reusing District (US
+    House congressional districts) because seed_house_races.py,
+    load_cook_pvi.py, and the district-scoped map routes all assume every
+    District row corresponds 1:1 to a congressional seat, which these
+    aren't.
+
+    Boundaries: Census's real cb_*_02_sldl_500k cartographic file (see
+    app/geo/load_boundaries.py's load_ak_house_districts/
+    seed_ak_house_districts) — LSY=2022 confirms this reflects Alaska's
+    real court-ordered post-redistricting-litigation map, current for the
+    2026 cycle.
+    """
+
+    __tablename__ = "alaska_house_districts"
+
+    # Zero-padded "01".."40" -- the same real district-number prefix
+    # Alaska's own precinct-CSV Pct_Id scheme already uses (e.g.
+    # "01-600" is District 1's precinct 600), so alaska_client.py needs no
+    # reformatting to key results by this same string.
+    district_number: Mapped[str] = mapped_column(String(2), primary_key=True)
+    name: Mapped[str] = mapped_column(String, nullable=False)  # e.g. "State House District 1"
+    geometry_geojson: Mapped[str | None] = mapped_column(String, nullable=True)
+
+
+class AlaskaHouseDistrictVoterRegistration(Base):
+    """Real registered-voter counts per Alaska State House District --
+    AlaskaHouseDistrict's counterpart to CountyVoterRegistration, backing
+    the Voter Registration Map for Alaska specifically (see that model's
+    docstring for why Alaska needs its own separate table rather than
+    reusing County/CountyVoterRegistration: boroughs stay real, separate,
+    already-sourced geography that must keep working unmodified).
+
+    Real, sourced, and -- unlike the existing borough-level
+    CountyVoterRegistration rows for Alaska, which needed their own GIS
+    spatial join against a precinct layer because no DOE-published
+    precinct-to-borough table exists -- these come directly from the
+    Alaska Division of Elections' own real, already-computed "VOTER COUNT
+    IN HOUSE DISTRICT" subtotal rows in its own "Voters Count by Party and
+    Precinct" report, requiring no crosswalk/aggregation of this app's own
+    at all (see ingestion/load_ak_house_district_voter_registration.py).
+    """
+
+    __tablename__ = "alaska_house_district_voter_registration"
+
+    district_number: Mapped[str] = mapped_column(
+        ForeignKey("alaska_house_districts.district_number"), primary_key=True
+    )
+    registered_voters: Mapped[int] = mapped_column(Integer, nullable=False)
+    dem_registered_voters: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    rep_registered_voters: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    as_of_date: Mapped[date] = mapped_column(Date, nullable=False)
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
+    notes: Mapped[str | None] = mapped_column(String, nullable=True)
+
+    @property
+    def county_fips(self) -> str:
+        """Same "HistoricalCountyResult-like" duck-typed shape as
+        AlaskaHouseDistrictHistoricalResult's own county_fips property --
+        lets a row here satisfy margin_scenario_service.compute_independent_
+        pool's real "CountyVoterRegistration-like" contract unchanged."""
+        return self.district_number
+
+
+class Place(Base):
+    """Every real incorporated Census "place" (city/town) nationally (see
+    app/geo/load_places.py) -- the full roster, not just each state's top
+    10. The map only ever shows a small selection at once (a state's top
+    10 + capital, or a single House district's own top 5 + capital -- see
+    select_top_places), computed live from this table per request rather
+    than pre-filtered at ingestion time, since a district's own biggest
+    cities aren't necessarily anywhere in the state's overall top 10.
+    Name/coordinates/population come straight from the Census Gazetteer +
+    Population Estimates Program, never hardcoded (per CLAUDE.md) -- only
+    the state->capital-name mapping used to find `is_capital` is a static
+    reference table, same class of permanent geographic fact as
+    app/geo/state_timezones.py.
+    """
+
+    __tablename__ = "places"
+
+    fips: Mapped[str] = mapped_column(String(7), primary_key=True)  # Census place GEOID (2-digit state FIPS + 5-digit place code)
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False, index=True)
+    name: Mapped[str] = mapped_column(String, nullable=False)
+    lat: Mapped[float] = mapped_column(Float, nullable=False)
+    lon: Mapped[float] = mapped_column(Float, nullable=False)
+    population: Mapped[int] = mapped_column(Integer, nullable=False)
+    is_capital: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+
+    state: Mapped["State"] = relationship()
 
 
 class CountyVoterRegistration(Base):
@@ -131,6 +303,264 @@ class CountyVoterRegistration(Base):
     notes: Mapped[str | None] = mapped_column(String, nullable=True)
 
     county: Mapped["County"] = relationship()
+
+
+class CountyEthnicity(Base):
+    """Real county-level race/ethnicity population counts from the US
+    Census Bureau's American Community Survey 5-Year Estimates — backs the
+    Demographic Maps' "Ethnic Maps" category (see
+    ingestion/load_census_demographics.py, which sources this from ACS
+    detail table B03002, "Hispanic or Latino Origin by Race", via the
+    no-API-key-required table-based Summary File flat data at
+    www2.census.gov, not the api.census.gov endpoint, which now requires a
+    signed-up key for actual data queries).
+
+    Each *_alone column is a NON-Hispanic count for that race alone (ACS's
+    own convention — Hispanic/Latino is asked as a separate ethnicity
+    question, not a race, so it's its own mutually-exclusive column here
+    rather than double-counted inside e.g. white_alone). These seven
+    columns are mutually exclusive and sum to total_population:
+    white_alone + black_alone + hispanic_latino + asian_alone +
+    american_indian_alaska_native_alone +
+    native_hawaiian_pacific_islander_alone + two_or_more_or_other.
+
+    two_or_more_or_other combines ACS's own "Two or more races" and "Some
+    other race alone" (both non-Hispanic) into one bucket -- both are
+    small, residual categories nationally, and this app's UI shows them as
+    a single "Two or More Races / Other" subcategory rather than adding an
+    eighth near-empty button for most counties.
+
+    Nullable columns reflect a real ACS data-quality suppression
+    (published as -666666666 in the source file) for a very small
+    population/county, never an invented zero -- see
+    load_census_demographics.py's _int_or_none.
+
+    The *_vap columns are the same seven groups' real VOTING-AGE (18 and
+    older) population instead of total population -- sourced from ACS's
+    race-iteration "Sex by Age" tables (B01001B/C/D/E/F/G/H/I, plus the
+    base B01001 for total_voting_age_population across every race) rather
+    than derived by scaling total_population, since age distribution
+    varies meaningfully by race/ethnicity group and a scaled estimate
+    would silently misstate it. This is age-based only -- it does NOT
+    filter by citizenship, so it's a real "old enough to vote" population,
+    not a "legally eligible to vote" one (Citizen Voting Age Population,
+    a separate, less timely Census Bureau special tabulation this app
+    doesn't source). Demographic Maps' Ethnic Maps category shows these
+    columns, not the total-population ones above, since "where do voters
+    of each group live" is the real question that map answers.
+    """
+
+    __tablename__ = "county_ethnicity"
+
+    county_fips: Mapped[str] = mapped_column(ForeignKey("counties.fips"), primary_key=True)
+    total_population: Mapped[int] = mapped_column(Integer, nullable=False)
+    white_alone: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    black_alone: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    hispanic_latino: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    asian_alone: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    american_indian_alaska_native_alone: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    native_hawaiian_pacific_islander_alone: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    two_or_more_or_other: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    total_voting_age_population: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    white_alone_vap: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    black_alone_vap: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    hispanic_latino_vap: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    asian_alone_vap: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    american_indian_alaska_native_alone_vap: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    native_hawaiian_pacific_islander_alone_vap: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    two_or_more_or_other_vap: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    # ACS 5-Year Estimates vintage, e.g. "2019-2023" -- the survey years
+    # this vintage's estimates were collected across, per Census's own
+    # naming convention for a 5-year period estimate.
+    vintage: Mapped[str] = mapped_column(String, nullable=False)
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
+
+    county: Mapped["County"] = relationship()
+
+
+class CountyAgeDistribution(Base):
+    """Real county-level age breakdown from the US Census Bureau's ACS
+    5-Year Estimates — backs Demographic Maps' "Age Maps" category (see
+    ingestion/load_census_demographics.py, sourced from ACS detail table
+    B01001 "Sex by Age" -- the same table CountyEthnicity.
+    total_voting_age_population is itself computed from, so this reuses
+    that same already-fetched data rather than a second real download).
+
+    Four real Census age bins, each a share of total_population --
+    age_18_29 + age_30_44 + age_45_64 + age_65_plus, chosen for their real
+    electoral relevance (age_18_29 is the classic "young voter" cohort;
+    age_65_plus is the classic "senior voter" cohort) rather than the
+    Census's own finer default age brackets, which don't map as directly
+    onto anything this app's users would ask "where do voters of this age
+    live" about. The non-voting-age population (under 18) is deliberately
+    not one of Age Maps' own subcategories -- this table doesn't need a
+    fifth column for it just to sum cleanly, since nothing here is
+    presented as summing to 100%.
+
+    Nullable columns reflect a real ACS data-quality suppression
+    (-666666666 in the source file) for a very small county, never an
+    invented number -- same convention as every other Demographic Maps
+    table.
+    """
+
+    __tablename__ = "county_age_distribution"
+
+    county_fips: Mapped[str] = mapped_column(ForeignKey("counties.fips"), primary_key=True)
+    total_population: Mapped[int] = mapped_column(Integer, nullable=False)
+    age_18_29: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    age_30_44: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    age_45_64: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    age_65_plus: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    vintage: Mapped[str] = mapped_column(String, nullable=False)
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
+
+    county: Mapped["County"] = relationship()
+
+
+class CountyEducation(Base):
+    """Real county-level educational attainment from the US Census Bureau's
+    American Community Survey 5-Year Estimates, table B15003 ("Educational
+    Attainment for the Population 25 Years and Over") -- backs the Demographic
+    Maps' "Education Maps" category (see ingestion/load_census_demographics.py).
+
+    Every column is a real count of people 25 and older whose HIGHEST level
+    attained is that one (the levels are mutually exclusive and add up to
+    population_25_plus), from these B15003 lines: no_schooling = 2;
+    grade_school = 3-12 (nursery through 8th grade); some_high_school = 13-16
+    (9th to 12th grade, no diploma); high_school_diploma = 17 + 18 (diploma or
+    GED); some_college = 19 + 20 (less than or more than a year, no degree);
+    associate = 21; bachelors = 22; masters = 23; professional = 24 (professional
+    school degree, e.g. law or medicine); doctorate = 25. Shares are computed at
+    read time against population_25_plus, never stored.
+
+    A column is NULL where the Census suppressed any of its lines (-666666666) for
+    a very small county -- never an invented number.
+    """
+
+    __tablename__ = "county_education"
+
+    county_fips: Mapped[str] = mapped_column(ForeignKey("counties.fips"), primary_key=True)
+    population_25_plus: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    no_schooling: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    grade_school: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    some_high_school: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    high_school_diploma: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    some_college: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    associate: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    bachelors: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    masters: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    professional: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    doctorate: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    vintage: Mapped[str] = mapped_column(String, nullable=False)
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
+
+
+class CountySocioeconomic(Base):
+    """Real county-level socioeconomic indicators from the US Census
+    Bureau's American Community Survey 5-Year Estimates — backs the
+    Demographic Maps' "Socioeconomic Maps" category (see
+    ingestion/load_census_demographics.py). Sourced from ACS detail tables
+    B19013 (median household income), B17001 (poverty status), B15003
+    (educational attainment), and B23025 (employment status) -- the same
+    no-API-key table-based Summary File source as CountyEthnicity.
+
+    Rates (poverty rate, % bachelor's-or-higher, unemployment rate) are
+    deliberately NOT stored here, only their real numerator/denominator
+    counts -- computed fresh at read time in
+    app/api/routes_map.py (same "transparent function of the underlying
+    real counts, never a separately-editable derived number" principle as
+    app/services/polling_service.py's averaging).
+
+    poverty_universe is smaller than total_population (it excludes
+    institutionalized populations, people in college dorms/military
+    barracks, etc. -- whoever ACS's poverty universe excludes), and
+    population_25_plus is smaller still -- each rate's own real denominator
+    is stored alongside its numerator rather than reused from
+    CountyEthnicity.total_population, which would silently misstate the
+    rate for any county where these universes diverge.
+
+    Nullable columns reflect a real ACS data-quality suppression
+    (-666666666 in the source file) for a very small county, never an
+    invented number.
+    """
+
+    __tablename__ = "county_socioeconomic"
+
+    county_fips: Mapped[str] = mapped_column(ForeignKey("counties.fips"), primary_key=True)
+    median_household_income: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    poverty_universe: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    below_poverty: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    population_25_plus: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    bachelors_or_higher: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    civilian_labor_force: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    unemployed: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    vintage: Mapped[str] = mapped_column(String, nullable=False)
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
+
+    county: Mapped["County"] = relationship()
+
+
+class VoterRegistrationSource(Base):
+    """Tracks one state's real voter-registration data source for
+    app/services/voter_registration_updater.py's recurring refresh job --
+    not the registration numbers themselves (see CountyVoterRegistration
+    for those), just where they come from and how often that source
+    actually publishes a new one.
+
+    check_interval_days is a real, observed re-check cadence for THIS
+    state's own source (e.g. New Hampshire's Secretary of State publishes
+    its "Party Registration History" report on a real, observed roughly-
+    quarterly schedule -- confirmed live against that report's own past
+    dates: Feb/May/Aug/Nov each year -- so checking every 7 days is more
+    than frequent enough to pick up a new report within about a week of
+    real publication without hammering their server daily for a dataset
+    that only changes four times a year). This is deliberately NOT a
+    single global interval for every state -- a state whose board of
+    elections publishes monthly, weekly, or continuously would get its own
+    real, separately-researched value here rather than inheriting one
+    state's cadence. A state with no row here simply isn't in the
+    automated refresh loop yet (see voter_registration_updater.FETCHERS),
+    not silently checked on some made-up default.
+
+    last_checked_at records every real check attempt (whether or not it
+    found a newer report); last_known_as_of records the as_of_date of the
+    real report actually loaded most recently -- kept separate so "we
+    checked recently" and "the data is recent" are never conflated (sos.nh.gov
+    could be checked today and still have last posted back in August).
+    """
+
+    __tablename__ = "voter_registration_sources"
+
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), primary_key=True)
+    check_interval_days: Mapped[int] = mapped_column(Integer, nullable=False)
+    last_checked_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    last_known_as_of: Mapped[date | None] = mapped_column(Date, nullable=True)
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
+    notes: Mapped[str] = mapped_column(String, nullable=False)
+
+    state: Mapped["State"] = relationship()
+
+
+class PollingRefreshState(Base):
+    """Tracks the single global daily polling-refresh job's own last-run
+    time (see app/services/polling_updater.py) -- one row (id=1, a fixed
+    singleton key), not per-state or per-race, since the underlying real
+    source it checks (Wikipedia's own polling tables, which themselves
+    aggregate real polls from dozens of individual pollsters per race) is
+    swept across every real eligible race in one run each time, not one
+    state's own source on its own separate schedule (contrast with
+    VoterRegistrationSource, which genuinely is per-state).
+
+    last_run_log_path points at that run's own full real output (see
+    scripts/logs/polling_refresh_*.log) rather than storing the (often
+    large) output text in the database itself.
+    """
+
+    __tablename__ = "polling_refresh_state"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True)
+    last_run_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    last_run_log_path: Mapped[str | None] = mapped_column(String, nullable=True)
 
 
 class HistoricalCountyResult(Base):
@@ -174,6 +604,102 @@ class HistoricalCountyResult(Base):
     source_url: Mapped[str] = mapped_column(String, nullable=False)
 
 
+class AlaskaHouseDistrictHistoricalResult(Base):
+    """AlaskaHouseDistrict's counterpart to HistoricalCountyResult -- the
+    same real, sourced two-party vote totals for a past President/Senate/
+    Governor election, but keyed to Alaska's own 40 real State House
+    Districts instead of its boroughs/census areas, backing Margin Maps
+    specifically for Alaska (see that model's own docstring for why every
+    OTHER real Alaska election view in this app already uses these same
+    districts as its county substitute; Margin Maps were the one holdout,
+    because no real district-level historical source had been found yet
+    when they were first built).
+
+    Deliberately only 2000-Alaska's-current-districts-first-used-in cycles
+    are ever loaded here -- concretely 2022 (Senate + Governor) and 2024
+    (President), the ONLY two real cycles margin_scenario_service.py's own
+    model actually consumes (see that module's docstring, point 1) AND the
+    only two real cycles cast under Alaska's CURRENT district lines (the
+    2021 Alaska Redistricting Board plan, first used in the 2022 election).
+    An earlier cycle's results were cast under different, incompatible
+    district boundaries and would misattribute real historical votes to
+    the wrong district if loaded here under today's numbering -- see
+    ingestion/ak_raw/build_district_historical.py's own module docstring.
+
+    county_fips is a real property, not a mapped column: it returns
+    district_number under that name so a row here satisfies the exact same
+    "HistoricalCountyResult-like object" duck-typed shape margin_scenario_
+    service.py's own pure functions already accept (compute_actual_share,
+    compute_turnout_baseline, compute_state_scenario, ...) -- no changes
+    needed to that module's own computation logic to consume these rows
+    alongside (for Alaska specifically, in place of) real County-keyed
+    ones. state_fips is likewise a fixed real property (Alaska's own,
+    "02") rather than a stored column, since every row here is Alaska's.
+    """
+
+    __tablename__ = "ak_house_district_historical_results"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    district_number: Mapped[str] = mapped_column(
+        ForeignKey("alaska_house_districts.district_number"), nullable=False
+    )
+    office_type: Mapped[HistoricalOfficeType] = mapped_column(Enum(HistoricalOfficeType), nullable=False)
+    year: Mapped[int] = mapped_column(Integer, nullable=False)
+    race_label: Mapped[str] = mapped_column(String, nullable=False, default="")
+    rep_votes: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    dem_votes: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    other_votes: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
+
+    @property
+    def county_fips(self) -> str:
+        return self.district_number
+
+    @property
+    def state_fips(self) -> str:
+        return "02"
+
+
+class MarginScenarioCountyDetail(Base):
+    """One county's real breakdown of the two levers behind a Margin Map
+    hypothetical scenario's swing (see app/services/margin_scenario_service.py):
+    how many additional turnout votes, and how many converted registered
+    independents, this county's own share of the statewide swing represents.
+
+    Keyed by office_id, not race_id — Office is the stable per-state/
+    per-scenario identity (see ingestion/compute_margin_scenarios.py, which
+    creates exactly one Race per Office here), so this joins through the
+    same Office a scenario's Race already hangs off of.
+
+    independents_needed/independents_available are nullable together: a
+    county with no sourced registered_voters total at all (see
+    CountyVoterRegistration's own docstring) has no real independent
+    count to draw from, so the whole gap for that county is closed via
+    turnout_votes_needed alone, never a guessed independent figure. A
+    county WITH data that simply doesn't need any conversion in this
+    scenario gets 0, not null — null means "unknown," 0 means "known and
+    zero."
+
+    independents_needed's SIGN is the direction, not just the magnitude
+    (see margin_scenario_service.compute_state_scenario's own docstring on
+    is_worst_case_defection): POSITIVE means independents converting
+    TOWARD this scenario's target party (the ordinary case, a trailing
+    party closing its gap); NEGATIVE means independents defecting AWAY
+    from it (the "worst case victory" case, trimming a real blowout down
+    to a bare margin). turnout_votes_needed is always non-negative — the
+    worst-case-defection branch never adds new turnout, only reallocates
+    existing real/estimated turnout between the two parties.
+    """
+
+    __tablename__ = "margin_scenario_county_detail"
+
+    office_id: Mapped[int] = mapped_column(ForeignKey("offices.id"), primary_key=True)
+    county_fips: Mapped[str] = mapped_column(ForeignKey("counties.fips"), primary_key=True)
+    turnout_votes_needed: Mapped[int] = mapped_column(Integer, nullable=False)
+    independents_needed: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    independents_available: Mapped[int | None] = mapped_column(Integer, nullable=True)
+
+
 class District(Base):
     """A US House congressional district — the map's drill-down geographic
     unit for OfficeType.HOUSE, parallel to County for Senate/Governor.
@@ -205,6 +731,33 @@ class District(Base):
     state: Mapped["State"] = relationship(back_populates="districts")
 
 
+class District2024(Base):
+    """Pre-2025-2026-redistricting congressional district boundaries — the
+    lines actually used in the November 2024 election — for the ~10 states
+    whose `District` row now reflects a newer, mid-decade enacted map
+    instead (see app/geo/load_boundaries.py's MID_DECADE_REDISTRICTED_STATES).
+
+    Only ever populated for those states: every other state's `District`
+    row already *is* its 2024 boundary (Census's cd119 file was never
+    updated to reflect a redraw that didn't happen there), so duplicating
+    it here would be redundant. Exists solely for the House (Special) map,
+    which deliberately shows districts as they existed for the 2024
+    election rather than whatever's newly in effect for the regular 2026
+    House map — a genuinely different geometry, not a display variant, so
+    it gets its own table rather than a flag on District.
+    """
+
+    __tablename__ = "districts_2024"
+
+    fips: Mapped[str] = mapped_column(String(4), primary_key=True)  # same Census GEOID scheme as District
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False)
+    district_number: Mapped[str] = mapped_column(String, nullable=False)
+    name: Mapped[str] = mapped_column(String, nullable=False)
+    is_at_large: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    geometry_geojson: Mapped[str | None] = mapped_column(String, nullable=True)
+    cook_pvi: Mapped[str | None] = mapped_column(String, nullable=True)
+
+
 class Office(Base):
     __tablename__ = "offices"
 
@@ -228,6 +781,23 @@ class Office(Base):
     # `description` only when this is true — a paraphrase must never be
     # displayed as if it were the real ballot language.
     official_text: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    # Only ever populated for OfficeType.SENATE (see ingestion/senate_classes.csv):
+    # the seat's real Senate class ("II"/"III"), whether the 2026 contest is a
+    # special election for a vacated seat, and a short sourced note on how the
+    # seat came to be on this year's ballot (retirement, vacancy, appointment).
+    senate_class: Mapped[str | None] = mapped_column(String, nullable=True)
+    # The party that held this seat going into the election (DEM | REP | OTHER): the basis for calling a result a FLIP. From the results feeds' own "previous party"
+    # (ingestion/load_previous_party.py); None when unknown -- a flip is never claimed without it.
+    previous_party: Mapped[str | None] = mapped_column(String, nullable=True)
+    is_special_election: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    election_background: Mapped[str | None] = mapped_column(String, nullable=True)
+    election_background_url: Mapped[str | None] = mapped_column(String, nullable=True)
+    # Members elected from this district: set only for a multi-member state legislative district (Maryland's
+    # House of Delegates has 3 per district, ...). NULL means one seat. Drives "advances" (primary) and
+    # "winners" (general) for every one of the top-N, see ingestion/load_state_legislative_races.py.
+    seats: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    seat_position: Mapped[str | None] = mapped_column(String(24), nullable=True)
+    term_label: Mapped[str | None] = mapped_column(String(80), nullable=True)
 
     state: Mapped["State"] = relationship(back_populates="offices")
     races: Mapped[list["Race"]] = relationship(back_populates="office")
@@ -242,20 +812,75 @@ class Race(Base):
     party: Mapped[str | None] = mapped_column(String, nullable=True)  # set for closed primaries
     election_date: Mapped[date] = mapped_column(Date, nullable=False)
     status: Mapped[RaceStatus] = mapped_column(Enum(RaceStatus), nullable=False, default=RaceStatus.UPCOMING)
+    # Only meaningful when status == CALLED -- see CallBasis and
+    # race_calling_service. Null for every non-CALLED race.
+    call_basis: Mapped[CallBasis | None] = mapped_column(Enum(CallBasis), nullable=True)
+    # Set the moment status transitions to CALLED (see live_updater.poll_once).
+    # Drives the bounded post-call county-backfill polling window -- without
+    # this there'd be no way to tell a race called five minutes ago from one
+    # called five months ago, and we'd either poll every CALLED race forever
+    # or never pick up late-certified county data (e.g. Wyoming's PbP files,
+    # published weeks after election night).
+    called_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
     # A runoff is modeled as its own Race (own date, own candidates who
     # advanced, own results) rather than folded into the first-round
     # primary's row, so the UI can list/select them separately.
     is_runoff: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    # True only for a genuine special-election nomination process filling a
+    # vacancy created mid-cycle (e.g. South Carolina's real Aug 2026 GOP
+    # Senate primary + runoff, called after the regular nominee Lindsey
+    # Graham died on 2026-07-11, to pick his replacement on the November
+    # ballot) -- a wholly separate real election from that same office's
+    # ORIGINAL regular primary (see load_races_candidates.py's
+    # _get_or_create_race docstring for why these don't collide as Race
+    # rows). Drives the race list's "Senate Special" label (see
+    # map_app.js's renderRaceList) so these are never shown as if they were
+    # the regular primary. Never true for the eventual GENERAL race itself
+    # -- by November there is just one nominee per party, however they got
+    # there, so that race is labeled as a normal general election.
+    is_special: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
     # True only for a race actually decided by ranked-choice tabulation
     # rounds (in this app's data: Maine's primaries, when no candidate wins
     # a first-choice majority) — gates whether results are shown as a single
     # statewide tally or as ResultSnapshot.round_number-keyed RCV rounds.
     is_rcv: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
+    # Set once live_updater's one-time "final check" poll (see
+    # live_updater.FINAL_CHECK_DELAY/_races_due_for_final_check) has run for
+    # this race, ~30 days after its own election_date -- a real, live
+    # results feed is consulted one more time regardless of the race's
+    # current status or how complete its data already looks, to pick up a
+    # late-certified vote count (recounts, provisional/military ballots,
+    # canvass corrections) this app's earlier, near-real-time polling could
+    # never have seen. Null until that check actually runs; never reset
+    # afterward -- this is a one-time check, not a recurring poll.
+    final_check_completed_at: Mapped[datetime | None] = mapped_column(DateTime, nullable=True)
 
     office: Mapped["Office"] = relationship(back_populates="races")
     candidates: Mapped[list["Candidate"]] = relationship(back_populates="race")
     results: Mapped[list["ResultSnapshot"]] = relationship(back_populates="race")
     polls: Mapped[list["Poll"]] = relationship(back_populates="race")
+
+
+class PolymarketMapping(Base):
+    """Which Polymarket event corresponds to one of this app's races --
+    just the stable pointer (see ingestion/match_polymarket_markets.py for
+    how it's found: Polymarket's public search API + per-candidate name
+    matching, kept only when every major candidate matches with real
+    trading volume behind it). The actual odds are never stored here or
+    anywhere else -- app/services/polymarket_service.py fetches Polymarket
+    live on every request, matching each returned candidate sub-market back
+    to a real Candidate row by name at that same moment, so a page refresh
+    always shows Polymarket's current price, never a stale snapshot.
+    """
+
+    __tablename__ = "polymarket_mappings"
+
+    race_id: Mapped[int] = mapped_column(ForeignKey("races.id"), primary_key=True)
+    event_id: Mapped[str] = mapped_column(String, nullable=False)
+    event_slug: Mapped[str] = mapped_column(String, nullable=False)
+    matched_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+
+    race: Mapped["Race"] = relationship()
 
 
 class Candidate(Base):
@@ -272,22 +897,66 @@ class Candidate(Base):
     # than silently erasing the fact they were ever on the ballot.
     withdrawn: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
     # Nullable: only ever set from a real sourced photo (Wikipedia/Wikimedia
-    # Commons infobox images, resolved to a direct file URL) — never
-    # generated or guessed. Left null rather than a placeholder/generic
-    # silhouette when no sourced photo has been found yet.
+    # Commons infobox images, or a reviewed public-use photograph, resolved to a
+    # direct file URL) — never generated or guessed. Null and the program's
+    # local person-icon URL both represent an unavailable portrait. U.S.
+    # Senate, House and governor imports require a reviewed public-use indoor
+    # photograph; app.services.us_portrait_policy enforces that on ORM writes.
     photo_url: Mapped[str | None] = mapped_column(String, nullable=True)
 
     race: Mapped["Race"] = relationship(back_populates="candidates")
     results: Mapped[list["ResultSnapshot"]] = relationship(back_populates="candidate")
 
 
+class FecCandidateMapping(Base):
+    """Which FEC candidate ID corresponds to one of this app's Candidate
+    rows -- just the stable pointer (see
+    ingestion/match_fec_candidates.py: OpenFEC's /v1/candidates/ endpoint
+    filtered by state+office+district+cycle, matched by last name and
+    party). The actual fundraising totals (raised/spent/cash on hand) are
+    never stored here or anywhere else -- app/services/fec_service.py
+    fetches OpenFEC live on every request, so a page refresh always shows
+    the candidate's most recently filed totals, never a stale snapshot.
+
+    Keyed by Candidate (not Race, unlike PolymarketMapping) since a
+    candidate's FEC identity doesn't depend on which of this app's races
+    they're attached to -- one real person, one FEC candidate_id.
+    """
+
+    __tablename__ = "fec_candidate_mappings"
+
+    candidate_id: Mapped[int] = mapped_column(ForeignKey("candidates.id"), primary_key=True)
+    fec_candidate_id: Mapped[str] = mapped_column(String, nullable=False)
+    matched_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+
+    candidate: Mapped["Candidate"] = relationship()
+
+
 class ResultSnapshot(Base):
     __tablename__ = "result_snapshots"
+    # Every hot-path query in this app filters by race_id first (almost
+    # always further narrowed by county_fips) -- with 2.5M+ real rows
+    # accumulated over a live cycle and no index, each one was a full table
+    # scan. Composite so a plain race_id filter (leftmost column) and a
+    # race_id+county_fips filter (the common "statewide" or "this county"
+    # shape) both hit it.
+    __table_args__ = (Index("ix_result_snapshots_race_id_county_fips", "race_id", "county_fips"),)
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     race_id: Mapped[int] = mapped_column(ForeignKey("races.id"), nullable=False)
-    # Null => statewide/district-level total. Populated => county-level drill-down row.
-    county_fips: Mapped[str | None] = mapped_column(ForeignKey("counties.fips"), nullable=True)
+    # Null => statewide/district-level total. Populated => a geographic
+    # drill-down row -- normally a real County.fips, but for Alaska's live
+    # 2026 Senate/House/Governor races this instead holds a real
+    # AlaskaHouseDistrict.district_number (see that model's docstring for
+    # why Alaska specifically needs a second, non-County geographic key;
+    # AK's own HYPOTHETICAL_MARGIN scenario race is the one AK exception
+    # that still uses a real County.fips here, same as every other state).
+    # Deliberately NOT a DB-level ForeignKey (was
+    # ForeignKey("counties.fips") until this AK rework) so it can hold
+    # either table's real id -- every write site already only ever inserts
+    # an id it just fetched from the matching real table, so the FK wasn't
+    # catching anything app code doesn't already guarantee.
+    county_fips: Mapped[str | None] = mapped_column(String(12), nullable=True)
     candidate_id: Mapped[int] = mapped_column(ForeignKey("candidates.id"), nullable=False)
     # Nullable: some sourced results only confirm a winner/margin description
     # ("won easily," "unopposed") without a precise certified count — better to
@@ -309,9 +978,92 @@ class ResultSnapshot(Base):
     # their absence in round N+1 after appearing in round N means they were
     # eliminated after round N — that's derived, not separately stored.
     round_number: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    # What pct_reporting measures for this row -- see results_provider.
+    # REPORTING_BASES. Nullable (not defaulted to "unknown") so rows written
+    # before this column existed stay distinguishable from a provider that
+    # actually declared "unknown". Added for the 2026 general (see
+    # improvements.txt plan section 2a); app/db.py's _ensure_columns backfills
+    # the column onto an existing table.
+    reporting_basis: Mapped[str | None] = mapped_column(String(32), nullable=True)
+    # The source's own "last updated" stamp, when it publishes one (see
+    # RaceResultRecord.source_published_at) -- distinct from `timestamp`,
+    # which is when this app fetched it.
+    source_published_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    source_provider: Mapped[str | None] = mapped_column(String(160), nullable=True)
 
     race: Mapped["Race"] = relationship(back_populates="results")
     candidate: Mapped["Candidate"] = relationship(back_populates="results")
+
+
+class MunicipalSnapshot(Base):
+    """One candidate's tally in one MUNICIPALITY (a Census county subdivision: a township, city, town, borough or village) -- the "Subdivision by: Municipality" map of NJ, PA, IL, NY, MI and AR.
+
+    Deliberately NOT stored in result_snapshots: those rows feed the live pipeline (county backfill, "counties reporting", race calls) which counts a row's county_fips as a county, and a
+    municipality is not one. Rows come from official files loaded by ingestion/load_municipal_results.py (never from a guess); a municipality with no row simply has no results. Same
+    field meanings as ResultSnapshot, so the map's shared candidate/margin code reads either."""
+
+    __tablename__ = "municipal_snapshots"
+    __table_args__ = (Index("ix_municipal_snapshots_race_geoid", "race_id", "municipality_geoid"),)
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    race_id: Mapped[int] = mapped_column(ForeignKey("races.id"), nullable=False)
+    # The Census county-subdivision GEOID (state + county + subdivision: 10 digits), the key of app/geo/municipal_boundaries' geometry.
+    municipality_geoid: Mapped[str] = mapped_column(String(12), nullable=False)
+    candidate_id: Mapped[int] = mapped_column(ForeignKey("candidates.id"), nullable=False)
+    votes: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    vote_pct: Mapped[float | None] = mapped_column(Float, nullable=True)
+    pct_reporting: Mapped[float] = mapped_column(Float, nullable=False, default=1.0)
+    timestamp: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    is_final: Mapped[bool] = mapped_column(Boolean, default=False)
+    winner: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+    advanced: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+    source_name: Mapped[str | None] = mapped_column(String(160), nullable=True)      # who published it (e.g. "Bergen County Clerk")
+    source_url: Mapped[str | None] = mapped_column(String(500), nullable=True)
+
+    candidate: Mapped["Candidate"] = relationship()
+
+
+class PrecinctSnapshot(Base):
+    """One candidate's tally in one PRECINCT (a Census 2020 voting district, see app/geo/precinct_boundaries.py) -- the "Subdivision by: Precinct" map of every state without the municipal map.
+
+    Its own table for the same reason as municipal_snapshots: result_snapshots rows feed the live pipeline (county backfill, "counties reporting", race calls), which counts a row's county_fips as a
+    county, and a precinct is not one. Rows come from official files loaded by ingestion/load_precinct_results.py or a state builder (never from a guess); a precinct with no row has no results."""
+
+    __tablename__ = "precinct_snapshots"
+    __table_args__ = (Index("ix_precinct_snapshots_race_geoid", "race_id", "precinct_geoid"),)
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    race_id: Mapped[int] = mapped_column(ForeignKey("races.id"), nullable=False)
+    # Opaque key of the boundary feature: Census VTD GEOID, or county FIPS +
+    # native source ID for a verified source-specific edition (Arkansas 2026).
+    precinct_geoid: Mapped[str] = mapped_column(String(24), nullable=False)
+    candidate_id: Mapped[int] = mapped_column(ForeignKey("candidates.id"), nullable=False)
+    votes: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    vote_pct: Mapped[float | None] = mapped_column(Float, nullable=True)
+    pct_reporting: Mapped[float] = mapped_column(Float, nullable=False, default=1.0)
+    timestamp: Mapped[datetime] = mapped_column(DateTime(timezone=True), nullable=False)
+    is_final: Mapped[bool] = mapped_column(Boolean, default=False)
+    winner: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+    advanced: Mapped[bool | None] = mapped_column(Boolean, nullable=True)
+    source_name: Mapped[str | None] = mapped_column(String(160), nullable=True)
+    source_url: Mapped[str | None] = mapped_column(String(500), nullable=True)
+
+    candidate: Mapped["Candidate"] = relationship()
+
+
+# Covers distinct unit/candidate keys and the exact existing authority order.
+# Added after columns are declared so the expression compiles for each dialect.
+from app.services.snapshot_selection import authority_order
+Index("ix_result_snapshots_authority", ResultSnapshot.race_id,
+      ResultSnapshot.county_fips, ResultSnapshot.candidate_id,
+      *authority_order(ResultSnapshot))
+# Only statewide rows participate in provider-roster selection. A small
+# partial index avoids sorting all statewide batches to find one source tip.
+Index("ix_result_snapshots_statewide_provider", ResultSnapshot.race_id,
+      ResultSnapshot.is_final.desc(), ResultSnapshot.timestamp.desc(),
+      ResultSnapshot.id.desc(), ResultSnapshot.source_provider,
+      sqlite_where=ResultSnapshot.county_fips.is_(None),
+      postgresql_where=ResultSnapshot.county_fips.is_(None))
 
 
 class Poll(Base):
@@ -357,6 +1109,9 @@ class Poll(Base):
     # in ingestion/polls.csv, not calculated by this app.
     house_effect_party: Mapped[str | None] = mapped_column(String, nullable=True)
     house_effect_pts: Mapped[float | None] = mapped_column(Float, nullable=True)
+    # Ranked-choice polls publish two sets of numbers from the same sample: the first-choice shares and the result after the ranked-choice rounds. NULL (the usual case) and
+    # "FIRST_CHOICE" are an ordinary topline; "FINAL_ROUND" is the after-reallocation head-to-head (averaged separately, never mixed with first choices).
+    rcv_stage: Mapped[str | None] = mapped_column(String, nullable=True)
 
     race: Mapped["Race"] = relationship(back_populates="polls")
     responses: Mapped[list["PollResponse"]] = relationship(back_populates="poll")
@@ -372,6 +1127,27 @@ class PollResponse(Base):
 
     poll: Mapped["Poll"] = relationship(back_populates="responses")
     candidate: Mapped["Candidate"] = relationship()
+
+
+class PollSourceRecord(Base):
+    """Provenance sidecar for an imported poll (US polling audit, stage 3): which provider's record it came from, its question identity, when this app first and last saw it and a hash of the
+    source content. A sidecar rather than columns on `polls`, so no public poll document changes. `revisions` counts how often the same source record came back with different content -- a
+    correction signal with an audit trail, never a second independent survey."""
+
+    __tablename__ = "poll_source_records"
+    __table_args__ = (Index("ix_poll_source_identity", "provider", "source_id", "context"),)
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    provider: Mapped[str] = mapped_column(String, nullable=False)
+    source_id: Mapped[str] = mapped_column(String, nullable=False)
+    context: Mapped[str] = mapped_column(String, nullable=False, default="")      # the logical question: category + question id (one poll id can carry several races)
+    poll_kind: Mapped[str] = mapped_column(String, nullable=False)                # "race" | "generic" | "topic"
+    poll_id: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    content_hash: Mapped[str] = mapped_column(String, nullable=False)
+    source_posted: Mapped[str | None] = mapped_column(String, nullable=True)      # the provider's own posting string, kept verbatim (its timezone is unverified)
+    revisions: Mapped[int] = mapped_column(Integer, nullable=False, default=0)
+    first_seen_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
+    last_seen_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
 
 
 class GenericBallotPoll(Base):
@@ -405,10 +1181,49 @@ class GenericBallotResponse(Base):
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     poll_id: Mapped[int] = mapped_column(ForeignKey("generic_ballot_polls.id"), nullable=False)
-    party: Mapped[str] = mapped_column(String, nullable=False)  # "DEM" or "REP"
+    party: Mapped[str] = mapped_column(String, nullable=False)  # "DEM", "REP", or "OTHER" (a pollster's own "someone else"/"not sure" bucket, only when explicitly reported)
     pct: Mapped[float] = mapped_column(Float, nullable=False)  # 0-1 fraction, same convention as PollResponse.pct
 
     poll: Mapped["GenericBallotPoll"] = relationship(back_populates="responses")
+
+
+class TopicPoll(Base):
+    """A real, sourced poll about a subject that isn't a specific race and
+    isn't the two-party generic ballot either — presidential job approval,
+    an organization's/movement's favorability among a named subgroup, etc.
+    Same real-data-only rule and shape as GenericBallotPoll/Poll, just keyed
+    by a free-text `topic` (see TOPIC_LABELS in routes_map.py) and each
+    response by a free-text `label` ("Approve"/"Disapprove",
+    "Favorable"/"Unfavorable") instead of a fixed party or Candidate.
+
+    Only ever populated from real, published polls (see
+    ingestion/load_topic_polls.py / ingestion/topic_polls.csv).
+    """
+
+    __tablename__ = "topic_polls"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    topic: Mapped[str] = mapped_column(String, nullable=False)
+    pollster: Mapped[str] = mapped_column(String, nullable=False)
+    field_end_date: Mapped[date] = mapped_column(Date, nullable=False)
+    sample_size: Mapped[int | None] = mapped_column(Integer, nullable=True)
+    population: Mapped[str | None] = mapped_column(String, nullable=True)  # "LV" | "RV" | "A", when reported
+    source_url: Mapped[str] = mapped_column(String, nullable=False)
+    house_effect_party: Mapped[str | None] = mapped_column(String, nullable=True)
+    house_effect_pts: Mapped[float | None] = mapped_column(Float, nullable=True)
+
+    responses: Mapped[list["TopicPollResponse"]] = relationship(back_populates="poll")
+
+
+class TopicPollResponse(Base):
+    __tablename__ = "topic_poll_responses"
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    poll_id: Mapped[int] = mapped_column(ForeignKey("topic_polls.id"), nullable=False)
+    label: Mapped[str] = mapped_column(String, nullable=False)  # e.g. "Approve", "Favorable"
+    pct: Mapped[float] = mapped_column(Float, nullable=False)  # 0-1 fraction, same convention as PollResponse.pct
+
+    poll: Mapped["TopicPoll"] = relationship(back_populates="responses")
 
 
 class PollClose(Base):
@@ -428,6 +1243,24 @@ class PollClose(Base):
     timezone: Mapped[str] = mapped_column(String, nullable=False)  # IANA tz id, e.g. "America/New_York"
     region_label: Mapped[str | None] = mapped_column(String, nullable=True)  # e.g. "Eastern KY" for split states
     notes: Mapped[str | None] = mapped_column(String, nullable=True)  # source citation / caveats
+    # A real, sourced per-state fact (cited in `notes`/the CSV's source_url):
+    # does this state's own election officials publish raw vote counts as
+    # each timezone region's own polls close (True — confirmed for Kentucky,
+    # moderate confidence for Texas), or hold ALL results, statewide, until
+    # the LAST region has closed (False — confirmed for FL/MI/SD/ID/OR, and
+    # the historically standard practice generally, adopted after the
+    # 1980/2000 elections to avoid early results affecting turnout in a
+    # still-voting part of the same state)? Only meaningful when this state
+    # has more than one PollClose row for the same election_date — moot
+    # otherwise. Defaults to False (wait for the whole state) for any state
+    # without a real citation confirming otherwise, since that's both the
+    # majority-confirmed and the historically standard behavior — never
+    # defaults to True (progressive) without a real source; see calendar_
+    # service.py's effective_poll_close_et for how this is actually used.
+    # Same value repeated on every region-row for a given state/election_date
+    # (it's a per-state fact, but this model has no natural state-level row
+    # to hang it on instead — see PollClose's own docstring above).
+    reports_progressively: Mapped[bool] = mapped_column(Boolean, nullable=False, default=False)
 
     state: Mapped["State"] = relationship(back_populates="poll_closes")
 
@@ -441,6 +1274,13 @@ class Headline(Base):
     ingestion/load_headlines.py) from real reporting, each with its own
     source_url, the same way Office.is_key_race is curated from
     ingestion/key_races.csv rather than derived automatically.
+
+    country distinguishes the US midterm-cycle headlines the (US-scoped)
+    ticker has always shown from the real international election headlines
+    added for the World Map's own ticker (see ticker_service.py's
+    build_ticker_items vs. build_world_ticker_items) — the US ticker filters
+    to country == "United States" so the two scopes never bleed into each
+    other; the world ticker shows every country, the US included.
     """
 
     __tablename__ = "headlines"
@@ -450,9 +1290,11 @@ class Headline(Base):
     published_at: Mapped[date] = mapped_column(Date, nullable=False)
     source_name: Mapped[str] = mapped_column(String, nullable=False)
     source_url: Mapped[str] = mapped_column(String, nullable=False, unique=True)
+    country: Mapped[str] = mapped_column(String, nullable=False, default="United States")
     # Optional tagging for context/display — not a hard FK, since a
     # national-level headline (e.g. "House majority outlook shifts") has no
-    # single state/office to point at.
+    # single state/office to point at. Only ever set for country ==
+    # "United States" rows -- a foreign headline has no US state/office.
     state_abbr: Mapped[str | None] = mapped_column(String(2), nullable=True)
     office_type: Mapped[OfficeType | None] = mapped_column(Enum(OfficeType), nullable=True)
 

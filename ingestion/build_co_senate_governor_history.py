@@ -12,7 +12,6 @@ Output columns:
   rep_votes, dem_votes, other_votes, source_url
 """
 import csv
-import io
 import sys
 import requests
 

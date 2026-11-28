@@ -1,0 +1,2072 @@
+<!-- title: 2026 Nebraska Legislature election -->
+{{Short description|none}}
+{{Distinguish|2026 United States House of Representatives elections in Nebraska|2026 United States Senate election in Nebraska}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=May 2026}}
+{{Infobox election
+| election_name = 2026 Nebraska Legislature election
+| country = Nebraska
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Nebraska Legislature election
+| previous_year = 2024
+| next_election = 2028 Nebraska Legislature election
+| next_year = 2028
+| previous_seat_election = 2022 Nebraska Legislature election
+| previous_seat_year = 2022
+| next_seat_election = 2030  Nebraska Legislature election
+| next_seat_year = ''2030''
+| seats_for_election = 25{{efn|including 1 special election}} of the 49 seats in the [[Nebraska Legislature]]
+| majority_seats = 25
+| election_date = November 3, 2026<br />{{nobold|''Officially nonpartisan''}}
+| 1blank = Seats up
+| leader1 = [[John Arch (politician)|John Arch]]<br>(term-limited)
+| party1 = [[Nebraska Republican Party|Republican]]
+| leader_since1 = January 4, 2023
+| leaders_seat1 = 14th district
+| last_election1 = 33
+| seats_before1 = 33
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| 1data1 = 18
+| image1 = File:John Arch (53491995270) (cropped).jpg
+| leader2 = None
+| party2 = [[Nebraska Democratic Party|Democratic]]
+| leader_since2 = n/a
+| leaders_seat2 = n/a
+| last_election2 = 15
+| seats_before2 = 15{{efn|[[Megan Hunt (politician)|Megan Hunt]] of [[Omaha]] was elected as a [[Nebraska Democratic Party|Democrat]] but switched party affiliation to [[Independent politician|Independent]] in May 2023.|name=Hunt}}
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| 1data2 = 6
+| image2 = 3x4.svg
+| leader3 = None
+| color3 = 
+| party3 = Independent politician
+| leader_since3 = n/a
+| leaders_seat3 = n/a
+| last_election3 = 1
+| seats_before3 = 1{{efn|name=Hunt}}
+| seats_needed3 = 
+| seats3 = 1
+| seat_change3 = 
+| popular_vote3 = 
+| percentage3 = 
+| swing3 = 
+| 1data3 = 1
+| image3 = 3x4.svg
+| map_image = File:2026 Nebraska Legislature election retirements with district numbers and metropolitan area insets.svg
+| map_size = 300px
+| map_caption = {{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Term-limited Republican}}<br />{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Term-limited or retiring Democrat}}<br/>{{legend0|#666666|Term-limited Independent}}<br />{{legend0|#d0d0d0|No election}}
+| title = [[List of Speakers of the Nebraska Legislature|Speaker]]
+| before_election = [[John Arch (politician)|John Arch]]
+| before_party = [[Nebraska Republican Party|Republican]]
+| after_election = 
+| after_party = 
+}}
+{{Elections in Nebraska sidebar}}
+The '''2026 Nebraska Legislature election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect members of the [[Nebraska Legislature]] in half of the [[U.S. state]] of [[Nebraska]]'s 49 legislative districts to serve a two-year term.<ref>{{Cite web |title=Nebraska State Senate elections, 2026 |url=https://ballotpedia.org/Nebraska_State_Senate_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref> Primary elections were held on May 12, 2026.
+
+== Background ==
+Nebraska's legislature is [[Unicameralism|unicameral]] and officially [[Non-partisan democracy|nonpartisan]], however partisan endorsements and acknowledged party registration makes the [[de facto]] partisan affiliation of every legislator known. Bills in the legislature require a two-thirds [[supermajority]] to overcome a [[filibuster]], which Republicans gained prior to the [[2024 Nebraska Legislature election|2024 election]] due to a Democrat who switched parties. They retained this supermajority in the 2024 election, where both parties flipped the same number of seats.<ref>{{Cite web |last=Beach |first=Brian |last2=Media |first2=Reporter Nebraska Public |title=Republicans set to retain supermajority in Unicameral |url=https://nebraskapublicmedia.org/es/news/news-articles/republicans-set-to-retain-filibuster-proof-majority-in-unicameral/ |access-date=2026-04-03 |website=Nebraska Public Media |language=en}}</ref> Despite their supermajority, Republicans have been unable to pass some of their legislative priorities, such as a near-total [[Abortion in Nebraska|abortion ban]] and [[2025–2026 United States redistricting|mid-decade redistricting]], due to opposition from Senator [[Merv Riepe]]. Intra-party opposition has also blocked attempts to switch the state's allocation of electoral votes in presidential elections from the [[congressional district method]] to a winner-take-all method.<ref name=":10">{{Cite web |last=Piper |first=Jessica |date=2026-04-03 |title=How a House win in Nebraska could cost Democrats the presidency |url=https://www.politico.com/news/2026/04/03/could-nebraska-win-democrats-the-house-but-lose-them-the-presidency-00856836 |access-date=2026-04-03 |website=POLITICO |language=en}}</ref>
+
+Democrats are seeking to break Republicans' supermajority in the chamber, which requires a net gain of one seat from the Republicans. This was complicated, however, by the candidacy of Democratic Senator [[John Cavanaugh (politician)|John Cavanaugh]], who is not up for re-election until 2028, for the state's [[Nebraska's 2nd congressional district|second congressional district]]. If Cavanaugh had won, his seat would have been filled by an unrestricted gubernatorial appointment, likely a Republican, for the remainder of his term. To mitigate this, Democrats are investing heavily in a number of seats won by Donald Trump in the 2024 election with backing from the [[Democratic Legislative Campaign Committee]].<ref name=":10" />
+
+==Retirements==
+===Republican===
+#District 2: [[Robert Clements (Nebraska politician)|Robert Clements]] is term-limited.
+#District 14: [[John Arch (politician)|John Arch]] is term-limited.
+#District 16: [[Ben Hansen]] is term-limited.
+#District 18: [[Christy Armendariz]] is retiring.<ref name="Armendariz">{{cite news |last1=Wendling |first1=Zach |title=Omaha State Sen. Christy Armendariz will not seek reelection in 2026 |url=https://nebraskaexaminer.com/2025/09/30/omaha-state-sen-christy-armendariz-will-not-seek-reelection-in-2026/ |access-date=September 30, 2025 |work=Nebraska Examiner |date=September 30, 2025}}</ref>
+#District 22: [[Mike Moser (politician)|Mike Moser]] is term-limited.
+#District 30: [[Myron Dorn]] is term-limited.
+#District 32: [[Tom Brandt (politician)|Tom Brandt]] is term-limited.
+#District 38: [[Dave Murman]] is term-limited.
+
+===Democratic===
+#District 6: [[Machaela Cavanaugh]] is term-limited.
+#District 10: [[Wendy DeBoer]] is term-limited and [[2026 Nebraska Public Service Commission election|running for the Public Service Commission]].<ref>{{Cite web |last=Wendling |first=Zach |date=2025-08-14 |title=State Sen. Wendy DeBoer running for Nebraska Public Service Commission • Nebraska Examiner |url=https://nebraskaexaminer.com/2025/08/14/state-sen-wendy-deboer-running-for-nebraska-public-service-commission-in-2026/ |access-date=2026-04-08 |website=Nebraska Examiner |language=en-US}}</ref>
+#District 28: [[Jane Raybould]] is retiring.<ref name="Raybould">{{cite news |last1=Bane |first1=Katie |title=Sen. Jane Raybould to not seek reelection to Nebraska Legislature |url=https://www.ketv.com/article/sen-jane-raybould-to-not-seek-reelection-to-nebraska-legislature/65048944 |access-date=August 11, 2025 |work=[[KETV]] |date=June 12, 2025 |language=en}}</ref>
+
+===Independent===
+#District 8: [[Megan Hunt (politician)|Megan Hunt]] is term-limited.
+
+==Summary==
+===Results by district===
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! |{{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=The 2024 Election at a Precinct Level |url=https://votehub.com/2024-map/ |website=VoteHub |access-date=September 30, 2025}}</ref> !! Incumbent !! colspan="2" | Party !! Elected Senator !! colspan="2" | Outcome
+|-
+| 2nd
+| {{Shading PVI|R|24.9}}
+| style="background:#E9E9E9;"| {{sortname|Robert|Clements|dab=Nebraska politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 4th
+| {{Shading PVI|R|5.9}}
+| {{sortname|Brad|von Gillern}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 6th
+| {{Shading PVI|D|15.8}}
+| style="background:#E9E9E9;"| {{sortname|Machaela|Cavanaugh}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Nebraska Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 8th
+| {{Shading PVI|D|36.8}}
+| style="background:#E9E9E9;"| {{sortname|Megan|Hunt|dab=politician}}
+| style="background:{{party color|Independent}};"|
+| [[Independent politician|Ind]]
+| TBD
+| 
+| 
+|-
+| 10th
+| {{Shading PVI|D|8.2}}
+| style="background:#E9E9E9;"| {{sortname|Wendy|DeBoer}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Nebraska Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 12th
+| {{Shading PVI|D|2.3}}
+| {{sortname|Merv|Riepe}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 14th
+| {{Shading PVI|R|8.7}}
+| style="background:#E9E9E9;"| {{sortname|John|Arch|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 16th
+| {{Shading PVI|R|47.6}}
+| style="background:#E9E9E9;"| {{sortname|Ben|Hansen}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 18th
+| {{Shading PVI|R|1.7}}
+| style="background:#E9E9E9;"| {{sortname|Christy|Armendariz}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 20th
+| {{Shading PVI|D|10.8}}
+| {{sortname|John|Fredrickson}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Nebraska Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 22nd
+| {{Shading PVI|R|59.2}}
+| style="background:#E9E9E9;"| {{sortname|Mike|Moser|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 24th
+| {{Shading PVI|R|51.4}}
+| {{sortname|Jana|Hughes}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 26th
+| {{Shading PVI|D|10.2}}
+| {{sortname|George|Dungan}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Nebraska Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 28th
+| {{Shading PVI|D|33.1}}
+| style="background:#E9E9E9;"| {{sortname|Jane|Raybould}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Nebraska Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 30th
+| {{Shading PVI|R|20.8}}
+| style="background:#E9E9E9;"| {{sortname|Myron|Dorn}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 32nd
+| {{Shading PVI|R|44.6}}
+| style="background:#E9E9E9;"| {{sortname|Tom|Brandt|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 34th
+| {{Shading PVI|R|53.4}}
+| {{sortname|Loren|Lippincott}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 36th
+| {{Shading PVI|R|23.2}}
+| {{sortname|Rick|Holdcroft}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 38th
+| {{Shading PVI|R|66.4}}
+| style="background:#E9E9E9;"| {{sortname|Dave|Murman}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 40th
+| {{Shading PVI|R|70.5}}
+| {{sortname|Barry|DeKay}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 41st (special)
+| {{Shading PVI|R|64.3}}
+| {{sortname|Fred|Meyer|Fred Meyer (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 42nd
+| {{Shading PVI|R|58}}
+| {{sortname|Mike|Jacobson}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 44th
+| {{Shading PVI|R|61.9}}
+| {{sortname|Teresa|Ibach}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 46th
+| {{Shading PVI|D|13.7}}
+| {{sortname|Danielle|Conrad}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Nebraska Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 48th
+| {{Shading PVI|R|50.4}}
+| {{sortname|Brian|Hardin}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Nebraska Republican Party|Rep]]
+| TBD
+| 
+| 
+|}
+===Maps===
+[[File:2026 Nebraska Legislature primary vote share by party.svg|thumb|350px|center|Combined primary vote share by party. A stripe indicates that the party with the most primary votes is different from the partisan affiliation of the incumbent senator. {{col-begin}} {{col-3}} '''Republicans''' {{legend|#ed8783|50–60%}} {{legend|#e55651|60–70%}} {{legend|#d02923|70–80%}} {{legend|#b00600|80–90%}} {{legend|#850400|90–100%}} {{col-3}} '''Democrats''' {{legend|#8da9e2|50–60%}} {{legend|#678cd7|60–70%}} {{legend|#4170cd|70–80%}} {{legend|#3358a2|80–90%}} {{legend|#244079|80–90%}}  {{col-3}} '''Independents''' {{legend|#c0a32f|50–60%}} {{col-end}}]]
+
+== List of districts ==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 2|District 2]] • [[#District 4|District 4]] • [[#District 6|District 6]] • [[#District 8|District 8]] • [[#District 10|District 10]] • [[#District 12|District 12]] • [[#District 14|District 14]] • [[#District 16|District 16]] • [[#District 18|District 18]] • [[#District 20|District 20]] • [[#District 22|District 22]] • [[#District 24|District 24]] • [[#District 26|District 26]] • [[#District 28|District 28]] • [[#District 30|District 30]] • [[#District 32|District 32]] • [[#District 34|District 34]] • [[#District 36|District 36]] • [[#District 38|District 38]] • [[#District 40|District 40]] • [[#District 41 (Special)|District 41 (Special)]] • [[#District 42|District 42]] • [[#District 44|District 44]] • [[#District 46|District 46]] • [[#District 48|District 48]]__NOTOC__
+|}
+
+== District 2 ==
+{{Infobox election
+| election_name = District 2 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 2
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 2
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Dean Helmick 
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Caitlin Knutson 
+| party2 = Nonpartisan candidate
+| alliance2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Robert Clements (Nebraska politician)|Robert Clements]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 2nd district is represented by Republican [[Robert Clements (Nebraska politician)|Robert Clements]], who is term-limited and cannot seek re-election. It encompasses all of [[Cass County, Nebraska|Cass County]] along with parts of eastern Lincoln.
+
+=== Candidates ===
+==== Advanced to general ====
+*Dean Helmick (Republican), former [[Cass County, Nebraska|Cass County]] GOP chairman<ref>{{Cite web |last=Wendling |first=Zach |date=2026-02-18 |title=No statewide surprises at Nebraska incumbent filing deadline for 2026 election |url=https://nebraskaexaminer.com/2026/02/17/no-surprises-at-nebraska-incumbent-filing-deadline-for-2026-election/ |access-date=2026-02-27 |website=Nebraska Examiner |language=en-US}}</ref>
+*Caitlin Knutson (Democratic), former special education teacher<ref>{{cite web |last1=Wegley |first1=Andrew |title=Former special education teacher joins race for District 2 seat in Nebraska Legislature |url=https://journalstar.com/news/state-regional/government-politics/elections/article_236e3eff-ddbe-4e1c-96c6-632b200789e2.html |publisher=[[Lincoln Journal Star]] |access-date=23 October 2025 |archive-url=https://web.archive.org/web/20251003015140/https://journalstar.com/news/state-regional/government-politics/elections/article_236e3eff-ddbe-4e1c-96c6-632b200789e2.html |archive-date=3 October 2025 |date=2 October 2025 |url-status=live |url-access=subscription}}</ref>
+
+==== Eliminated in primary ====
+*Jayden Speed (Democratic), university student<ref>{{cite web |last1=Fryzek |first1=Katelyn |date=29 September 2025 |title=College student Jayden Speed runs for Nebraska Legislature |url=https://www.dailynebraskan.com/news/college-student-jayden-speed-runs-for-nebraska-legislature/article_3e0a2c7a-8c8d-4737-9f4c-b3a446faaea4.html |access-date=7 October 2025 |publisher=[[The Daily Nebraskan]]}}</ref>
+
+====Endorsements====
+{{Endorsements box
+|title=Jayden Speed
+|colwidth=
+|width=
+|list=
+;Organizations
+* [[Run for Something]]<ref>{{cite web |title=56 Young Candidates Charting a New Path Forward in 2026 |url=https://runforsomething.medium.com/56-young-candidates-charting-a-new-path-forward-in-2026-8db630888429 |access-date=April 14, 2026 |date=December 18, 2025}}</ref>
+}}
+
+==== Results ====
+{{Election box open primary begin no change
+| title = Nebraska's 2nd legislative district election, 2026<ref name="LDPrimaryOfficial">{{cite web|url=https://sos.nebraska.gov/sites/default/files/doc/elections/2026/2026_Primary_Canvass_Book.pdf|title=Official Results of Nebraska Primary Election May 12, 2026|access-date=July 7, 2026}}</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Dean Helmick
+| votes = 4,679
+| percentage = 45.92%
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Caitlin Knutson
+| votes = 3,381
+| percentage = 34.74%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Jayden Speed
+| votes = 1,672
+| percentage = 17.18%
+}}
+{{Election box total no change
+| votes = 9,732
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 4 ==
+{{Infobox election
+| election_name = District 4 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 4
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 4
+| next_year = 2030
+
+| image1 = File:Brad von Gillern on April 10, 2025 (cropped).png
+| nominee1 = [[Brad von Gillern]]
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = Cindy Maxwell-Ostdiek 
+| party2 = Nonpartisan candidate
+| alliance2 = 
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Brad von Gillern]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+
+The 4th district is represented by Republican [[Brad von Gillern]], who is running for re-election.<ref name=candidatelist/>
+
+=== Candidates ===
+
+==== Declared ====
+
+* [[Brad von Gillern]] (Republican), incumbent State Sentator<ref name=candidatelist>{{cite web |title=Final Statewide Primary Candidate List May 12, 2026 Primary Election |url=https://sos.nebraska.gov/sites/default/files/doc/elections/2026/Final_Statewide_Primary_Candidate_Filing_List_3.23.26.pdf |publisher=[[Secretary of State of Nebraska]] |access-date=April 14, 2026 |date=March 23, 2026}}</ref>
+* Cindy Maxwell-Ostdiek (Independent), nonprofit president and candidate for the seat in 2022<ref name=candidatelist/>
+
+==== Results ====
+{{Election box open primary begin no change
+| title = Nebraska's 4th legislative district election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Independent
+| candidate = Cindy Maxwell-Ostdiek
+| votes = 5,232
+| percentage = 53.39%
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = [[Brad von Gillern]] (incumbent)
+| votes = 4,568
+| percentage = 46.61%
+}}
+{{Election box total no change
+| votes = 9,800
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 6 ==
+{{Infobox election
+| election_name = District 6 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 6
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 6
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Patrick Leahy  
+| party1 = Nonpartisan candidate
+| alliance1 = Democratic Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Nate Ostdiek 
+| party2 = Nonpartisan candidate
+| alliance2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Machaela Cavanaugh]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 6th district is represented by Democrat [[Machaela Cavanaugh]], who is term-limited and cannot seek re-election.
+
+=== Candidates ===
+==== Declared ====
+*Nate Ostdiek (Democratic), university student<ref>{{cite web |last1=Ahlstrom |first1=Morgan |title=Political newcomer Nate Ostdiek launches campaign for NE Legislature seat |url=https://nebraska.tv/news/local/political-newcomer-nate-ostdiek-launches-campaign-for-nebraska-senate-seat |publisher=[[Nebraska Television Network]] |access-date=23 October 2025 |date=15 September 2025}}</ref>
+*Patrick Leahy (Democratic), recycling executive<ref>{{cite web |title=Patrick Leahy announces candidacy for Nebraska Legislature |url=https://www.wowt.com/2025/11/06/patrick-leahy-announces-candidacy-nebraska-legislature/ |access-date=November 20, 2025 |work=[[WOWT]] |date=November 6, 2025}}</ref>
+
+==== Endorsements ====
+{{Endorsements box|
+title=Nate Ostdiek
+|list=
+'''Organizations'''
+*[[Run for Something]]<ref>https://directory.runforsomething.net/candidate/137cda7a845ddcc5306ea3890f724665/ostdiek-nate/</ref>
+}}
+
+==== Results ====
+{{Election box open primary begin no change
+| title = Nebraska's 6th legislative district election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Patrick Leahy
+| votes = 4,965
+| percentage = 59.34%
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Nate Ostdiek
+| votes = 3,402
+| percentage = 40.66%
+}}
+{{Election box total no change
+| votes = 8,367
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 8 ==
+{{Infobox election
+| election_name = District 8 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 8
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 8
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Erin Feichtinger 
+| party1 = Nonpartisan candidate
+| alliance1 = Democratic Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Josh Livingston
+| party2 = Nonpartisan candidate
+| alliance2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Megan Hunt (politician)|Megan Hunt]]
+| before_party = [[Independent politician|Independent]]
+| after_election = 
+| after_party = 
+}}
+The 8th district is represented by Independent [[Megan Hunt (politician)|Megan Hunt]], who is term-limited and cannot seek re-election.
+
+=== Candidates ===
+==== Advanced to general ====
+*Erin Feichtinger (Democratic), nonprofit policy director<ref>{{cite web |last1=Reyes |first1=Josh |title=Omaha candidate touts progressive policy background in run for Nebraska Legislature |url=https://journalstar.com/news/state-regional/article_77ca243c-6457-58aa-b639-2ac88bcd1b7e.html?mode=nowapp |publisher=[[Lincoln Journal Star]] |access-date=April 14, 2026 |date=June 27, 2025}}</ref>
+*Josh Livingston (Democratic), Former Deputy Sarpy County and Family Law Attorney<ref>{{cite web |last1=Reyes |first1=Josh |title=Omaha attorney Josh Livingston announces candidacy for Nebraska Legislature |url=https://omaha.com/news/state-regional/government-politics/elections/article_458c080c-c959-4306-bab8-35be53a8d905.html |publisher=[[Omaha World-Herald]] |date=16 June 2025 |archive-date=17 June 2025 |access-date=5 December 2025 |archive-url=https://web.archive.org/web/20250617061105/https://omaha.com/news/state-regional/government-politics/elections/article_458c080c-c959-4306-bab8-35be53a8d905.html |url-access=subscription}}</ref>
+==== Eliminated in primary ====
+*Terry Brewer (Republican), pastor and candidate for mayor of [[Omaha, Nebraska|Omaha]] in [[2017 Omaha mayoral election|2017]]<ref>{{Cite web |last=Riley |first=Elaina |date=2025-10-14 |title=Election 2026: Former Omaha mayoral candidate looking for spot in state senate |url=https://www.wowt.com/2025/10/14/election-2026-former-omaha-mayoral-candidate-looking-spot-state-senate/ |access-date=2025-10-23 |website=[[WOWT]] |language=en}}</ref>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 8th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Erin Feichtinger
+| votes = 5,378
+| percentage = 65.70%
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Josh Livingston
+| votes = 1,470
+| percentage = 17.96%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (US)
+| candidate = Terry Brewer
+| votes = 1,338
+| percentage = 16.34%
+}}
+{{Election box total no change
+| votes = 8,186
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 10 ==
+{{Infobox election
+| election_name = District 10 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 10 
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 10 
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Cindy Johnson 
+| party1 = Nonpartisan candidate
+| alliance1 = Democratic Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Rebecca Rens
+| party2 = Nonpartisan candidate
+| alliance2 = Republican Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Wendy DeBoer]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 10th district is represented by Democrat [[Wendy DeBoer]], who is term-limited and cannot seek re-election.
+===Candidates===
+====Declared====
+*Cindy Johnson (Democratic), [[Audiology|audiologist]] and education advocate<ref>{{cite web |last1=Reyes |first1=Josh |title=Omaha audiologist and education advocate seeks to join Nebraska Legislature |url=https://omaha.com/news/local/government-politics/elections/article_99fa8920-96c2-4bd3-9c35-4110e47759d5.html |publisher=[[Omaha World-Herald]] |date=27 October 2025 |access-date=5 December 2025}}</ref>
+*Rebecca Rens (Republican), [[University of Nebraska Medical Center]] Board of Counselors member<ref name=candidatelist/>
+
+==== Results ====
+{{Election box open primary begin no change
+| title = Nebraska's 10th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Cindy Johnson
+| votes = 4,251
+| percentage = 60.10%
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Rebecca Rens 
+| votes = 2,822
+| percentage = 39.90%
+}}
+{{Election box total no change
+| votes = 7,073
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 12 ==
+{{Infobox election
+| election_name = District 12 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 12
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 12
+| next_year = 2030
+
+| image1 = Merv Riepe (35592517331) (cropped).jpg
+| nominee1 = [[Merv Riepe]]
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = Christy Knorr
+| party2 = Nonpartisan candidate
+| alliance2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Merv Riepe]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 12th district is represented by Republican [[Merv Riepe]], who is running for re-election.<ref name=Riepe>{{cite web |last1=Stanton |first1=Tom |date=November 20, 2025 |title=State Senator Merv Riepe Launches Re-Election Campaign |url=https://klin.com/2025/11/20/state-senator-merv-riepe-launches-re-election-campaign/ |access-date=November 20, 2025 |work=[[KLIN]]}}</ref>
+
+=== Candidates ===
+==== Advanced to general ====
+*[[Merv Riepe]] (Republican), incumbent State Senator<ref name="Riepe" />
+*Christy Knorr (Democratic), nurse<ref>{{cite web |last1=Reyes |first1=Josh |title=Hospice nurse pledges to follow voters' will in bid for Omaha metro legislative seat |url=https://omaha.com/news/state-regional/government-politics/elections/article_48ca2ba6-1b06-4cca-a85f-e5f983b015e2.html |publisher=[[Omaha World-Herald]] |access-date=24 October 2025 |archive-url=https://web.archive.org/web/20250924125020/https://omaha.com/news/state-regional/government-politics/elections/article_48ca2ba6-1b06-4cca-a85f-e5f983b015e2.html |archive-date=24 September 2025 |date=24 September 2025 |url-status=live |url-access=subscription}}</ref>
+==== Eliminated in primary ====
+*Thomas Kastrup (Democratic)<ref>https://nebraskaexaminer.com/voter-guides/contests/2026-primary-nebraska-legislature-district-12/</ref>
+*Robin Richards (Democratic write-in), President of the [[Ralston, Nebraska|Ralston]] School Board and candidate for the seat in [[2022 Nebraska Legislature election|2022]]<ref>{{cite web |last1=Reyes |first1=Josh |title=Ralston school board president making another run for Nebraska Legislature |url=https://omaha.com/news/state-regional/government-politics/elections/article_320230fa-0d6b-46cf-84df-cdd97d78cf00.html |publisher=[[Omaha World-Herald]] |date=25 September 2025 |access-date=5 December 2025}}</ref>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 12th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = [[Merv Riepe]] (incumbent)
+| votes = 2,276
+| percentage = 37.11%
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Christy Knorr
+| votes = 2,123
+| percentage = 34.62%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Thomas Kastrup
+| votes =1,395
+| percentage = 22.75%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Robin Richards ''(write-in)''
+| votes = 310
+| percentage = 5.05%
+}}
+{{Election box write-in with party link no change
+| votes = 29
+| percentage = 0.47%
+}}
+{{Election box total no change
+| votes = 6,133
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 14 ==
+{{Infobox election
+| election_name = District 14 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 14 
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 14 
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Bill Bowes 
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = SuAnn Witt 
+| party2 = Nonpartisan candidate
+| alliance2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[John Arch (politician)|John Arch]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 14th district is represented by Republican [[John Arch (politician)|John Arch]], who is term-limited and cannot seek re-election.
+
+=== Candidates ===
+==== Advanced to general ====
+* Bill Bowes (Republican), Former [[Papillion, Nebraska|Papillion]]-[[La Vista, Nebraska|La Vista]] fire chief<ref name=candidatelist/>
+* SuAnn Witt (Democratic), [[Papillion-La Vista Public Schools|Papillion La Vista School Board]] president<ref name=candidatelist/>
+==== Eliminated in primary====
+* Jay Jackson (Republican), lawyer and [[United States Air Force Reserve|U.S. Air Force Reserve]] colonel<ref name=candidatelist/>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 14th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = SuAnn Witt
+| votes = 2,797
+| percentage = 42.53%
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Bill Bowes
+| votes = 2,231
+| percentage = 33.93%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (US)
+| candidate = Jay Jackson
+| votes = 1,548
+| percentage = 23.54%
+}}
+{{Election box total no change
+| votes = 6,576
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 16 ==
+{{Infobox election
+| election_name = District 16 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 16 
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 16
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Ted Japp 
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Cindy Chatt
+| party2 = Nonpartisan candidate
+| alliance2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Ben Hansen]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 16th district is represented by Republican [[Ben Hansen]], who is term-limited and cannot seek re-election.
+
+=== Declared ===
+*Cindy Chatt (Democratic), businesswoman<ref name=candidatelist/>
+*Ted Japp (Republican), former Papio-Missouri River Natural Resources District board member<ref>{{Cite web |date=2025-12-23 |title=Japp announces candidacy for District 16 seat in Nebraska Legislature |url=https://norfolkdailynews.com/news/japp-announces-candidacy-for-district-16-seat-in-nebraska-legislature/article_0f227d5a-43cf-42a1-a53f-bc48a2722f54.html |access-date=2026-01-29 |website=The Norfolk Daily News |language=en}}</ref>
+
+{{Election box open primary begin no change
+| title = Nebraska's 16th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Ted Japp
+| votes = 5,198
+| percentage = 63.04%
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Cindy Chatt
+| votes = 3,048
+| percentage = 36.96%
+}}
+{{Election box total no change
+| votes = 8,246
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 18 ==
+{{Infobox election
+| election_name = District 18 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 18
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 18
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Taylor Royal 
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Jess Goldoni 
+| party2 = Nonpartisan candidate
+| alliance2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Christy Armendariz]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 18th district is represented by Republican [[Christy Armendariz]], who is retiring.<ref name="Armendariz" />
+
+=== Candidates ===
+==== Advanced to general ====
+*Jess Goldoni (Democratic), businesswoman<ref>{{cite web |last1=Wendling |first1=Zach |date=30 September 2025 |title=Businesswoman, AI strategist runs for Nebraska Legislative District 18 |url=https://nebraskaexaminer.com/2025/09/30/businesswoman-ai-strategist-runs-for-nebraska-legislative-district-18/ |access-date=7 October 2025 |publisher=[[Nebraska Examiner]]}}</ref>
+*Taylor Royal (Republican), financial planner and candidate for [[Nebraska State Treasurer]] in [[2018 Nebraska elections#State Treasurer|2018]] and mayor of [[Omaha, Nebraska|Omaha]] in [[2017 Omaha mayoral election|2017]]<ref>{{cite web |last1=Wendling |first1=Zach |title=Financial planner, former Omaha mayoral candidate runs for Nebraska Legislative District 18 |url=https://nebraskaexaminer.com/2025/09/30/financial-planner-former-omaha-mayoral-candidate-runs-for-nebraska-legislative-district-18/ |publisher=[[Nebraska Examiner]] |access-date=7 October 2025 |date=30 September 2025}}</ref>
+==== Eliminated in primary ====
+*Derek Schwartz (Republican), [[La Vista, Nebraska|La Vista]] police officer<ref>{{Cite web |last=Wendling |first=Zach |date=2026-02-12 |title=La Vista police officer runs for Nebraska Legislative District 18 • Nebraska Examiner |url=https://nebraskaexaminer.com/2026/02/12/la-vista-police-officer-runs-for-nebraska-legislative-district-18/ |access-date=2026-02-27 |website=Nebraska Examiner |language=en-US}}</ref>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 18th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Jess Goldoni
+| votes = 3,441
+| percentage = 44.53%
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Taylor Royal 
+| votes = 2,522
+| percentage = 32.64%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (US)
+| candidate = Derek Schwartz
+| votes = 1,764
+| percentage = 22.83%
+}}
+{{Election box total no change
+| votes = 7,727
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 20 ==
+{{Infobox election
+| election_name = District 20 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 20 
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 20 
+| next_year = 2030
+
+| image1 = File:John Frederickson on April 10, 2025.png
+| nominee1 = [[John Fredrickson]]
+| party1 = Nonpartisan candidate
+| alliance1 = Democratic Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = Chris Anderson
+| party2 = Nonpartisan candidate
+| alliance2 = Republican Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[John Fredrickson]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 20th district is represented by Democrat [[John Fredrickson]], who is running for re-election.<ref name=Fredrickson>{{cite web |last1=Reyes |first1=Josh |date=September 25, 2025 |title=Omaha lawmaker John Fredrickson emphasizes bipartisan work in bid for reelection |url=https://omaha.com/news/state-regional/government-politics/elections/article_5d43b6e9-89e8-450f-8686-e7fce405ea5b.html |access-date=September 26, 2025 |work=[[Omaha World-Herald]]}}</ref>
+
+=== Candidates ===
+==== Advanced to general ====
+*Chris Anderson (Republican), aerospace industry consultant<ref name=candidatelist/>
+*[[John Fredrickson]] (Democratic), incumbent State Senator<ref name=Fredrickson/>
+==== Eliminated in primary ====
+*Dan Witt, retired [[Omaha Public Power District]] planner<ref name=candidatelist/>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 20th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = [[John Fredrickson]] (incumbent)
+| votes = 6,134
+| percentage = 59.94%
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Chris Anderson
+| votes = 2,582
+| percentage = 25.23%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (US)
+| candidate = Dan Witt
+| votes = 1,517
+| percentage = 14.82%
+}}
+{{Election box total no change
+| votes = 10,233
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 22 ==
+{{Infobox election
+| election_name = District 22 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 22
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 22
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Dawson Brunswick 
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = 
+| party2 = 
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Mike Moser (politician)|Mike Moser]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 22nd district is represented by Republican [[Mike Moser (politician)|Mike Moser]], who is term-limited and cannot seek re-election.
+
+=== Candidates ===
+
+==== Declared ====
+
+* Dawson Brunswick (Republican), [[Columbus, Nebraska|Columbus]]-area Chamber of Commerce president<ref>{{cite web |title=Chamber president announces candidacy for Legislative District 22 |url=https://norfolkdailynews.com/news/chamber-president-announces-candidacy-for-legislative-district-22/article_1903d7e2-23d5-43d3-8bae-d4c9ca213ca8.html |publisher=Norfolk Daily News |access-date=April 14, 2026 |date=February 14, 2026}}</ref>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 22nd legislative district election, 2026<<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Dawson Brunswick
+| votes = 4,938
+| percentage = 100.00%
+}}
+{{Election box total no change
+| votes = 4,938
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 24 ==
+{{Infobox election
+| election_name = District 24 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 24
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 24
+| next_year = 2030
+
+| image1 = Senator Jana Hughes (cropped).png
+| nominee1 = [[Jana Hughes]]
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = Dan Winter 
+| party2 = Nonpartisan candidate
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Jana Hughes]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 24th district is represented by Republican [[Jana Hughes]], who is running for re-election.<ref name=":0">{{cite web |last1=Kennedy |first1=Doug |title=State lawmaker from Seward to seek another term |url=https://southeast.newschannelnebraska.com/story/52889489/state-lawmaker-from-seward-to-seek-another-term |publisher=[[News Channel Nebraska]] |access-date=7 October 2025 |date=30 June 2025}}</ref>
+
+=== Candidates ===
+==== Declared ====
+*[[Jana Hughes]] (Republican), incumbent State Senator<ref name=":0" />
+*Dan Winter<ref name=candidatelist/>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 24th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = [[Jana Hughes]] (incumbent)
+| votes =5,179
+| percentage = 75.13%
+}}
+{{Election box winning candidate with party link no change
+| party = Nonpartisan candidate
+| candidate = Dan Winter
+| votes = 1,714
+| percentage = 24.87%
+}}
+{{Election box total no change
+| votes = 6,893
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 26 ==
+{{Infobox election
+| election_name = District 26 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 26
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 26
+| next_year = 2030
+
+| image1 = George Dungan on April 10, 2025 (cropped).png
+| nominee1 = [[George Dungan III]]
+| party1 = Nonpartisan candidate
+| alliance1 = Democratic Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = Tobias Howard
+| party2 = Nonpartisan candidate
+| alliance2 = Republican Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[George Dungan III]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+
+The 26th district is represented by Democrat [[George Dungan III]], who is running for re-election.<ref name=":1">{{cite web |title=Senator George Dungan announces re-election campaign |url=https://www.1011now.com/2025/06/11/senator-george-dungan-announces-re-election-campaign/ |publisher=[[KOLN]] |access-date=7 October 2025 |date=11 June 2025}}</ref>
+
+=== Candidates ===
+==== Declared ====
+*[[George Dungan III]] (Democratic), incumbent State Senator<ref name=":1" />
+*Tobias Howard (Republican)<ref>{{cite web |title=Legislative District 26 |url=https://nebraskaexaminer.com/voter-guides/contests/2026-primary-nebraska-legislature-district-26/ |website=[[Nebraska Examiner]] |access-date=13 May 2026}}</ref>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 26th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = [[George Dungan III]] (incumbent)
+| votes = 4,420
+| percentage = 72.44%
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Tobias Howard
+| votes = 1,682
+| percentage = 27.56%
+}}
+{{Election box total no change
+| votes = 6,102
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 28 ==
+{{Infobox election
+| election_name = District 28 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 28
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 28
+| next_year = 2030
+
+| image1 = File:Patty_Pansing_Brooks.jpg
+| nominee1 = [[Patty Pansing Brooks]]
+| party1 = Nonpartisan candidate
+| alliance1 = Democratic Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = Colby Woodson 
+| party2 = Nonpartisan candidate
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Jane Raybould]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+
+The 28th district is represented by Democrat [[Jane Raybould]], who announced in June 2025 that she would not seek re-election in 2026.<ref name="Raybould" />
+
+=== Candidates ===
+==== Advanced to general ====
+*[[Patty Pansing Brooks]] (Democratic), former State Senator<ref>{{cite news |last1=Wegley |first1=Andrew |title=Former Lincoln Sen. Patty Pansing Brooks will seek return to Legislature in 2026 |url=https://journalstar.com/news/state-regional/government-politics/elections/article_2ab8fd85-3187-4acb-a0bd-83be88b0b9fe.html |access-date=August 11, 2025 |work=[[Lincoln Journal Star]] |date=June 13, 2025 |language=en}}</ref>
+*Colby Woodson (Independent)<ref name=candidatelist/>
+==== Eliminated in primary ====
+*Chad Kulig<ref name=candidatelist/>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 28th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = [[Patty Pansing Brooks]]
+| votes = 5,410
+| percentage = 79.65%
+}}
+{{Election box winning candidate with party link no change
+| party = Independent
+| candidate = Colby Woodson
+| votes = 941
+| percentage = 13.85%
+}}
+{{Election box candidate with party link no change
+| party = Nonpartisan candidate
+| candidate = Chad Kulig
+| votes = 441
+| percentage = 6.49%
+}}
+{{Election box total no change
+| votes = 6,792
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 30 ==
+{{Infobox election
+| election_name = District 30 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 30
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 30
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Cally Ideus 
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Janet Bock
+| party2 = Nonpartisan candidate
+| alliance2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Myron Dorn]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 30th district is represented by Republican [[Myron Dorn]], who is term-limited and cannot seek re-election.
+
+=== Candidates ===
+
+==== Declared ====
+
+* Janet Bock, (Democrat), [[Advanced practice nurse|advanced practice nurse]]<ref name=candidatelist/>
+* Cally Ideus (Republican), insurance agent and nonprofit owner<ref>{{Cite web |last=Schlotterbeck |first=Rob |date=2025-06-18 |title=Veteran, Filley businesswoman Ideus to run for District 30 seat |url=https://beatricedailysun.com/news/local/government-politics/article_9a52d91c-68de-4418-8fe4-00b57dca2356.html |access-date=2026-02-27 |website=The Beatrice Daily Sun |language=en}}</ref>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 30th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Cally Ideus
+| votes =5,922
+| percentage = 56.37%
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Janet Bock
+| votes = 4,584
+| percentage = 43.63%
+}}
+{{Election box total no change
+| votes = 10,506
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 32 ==
+{{Infobox election
+| election_name = District 32 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 32
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 32
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Mark Schoenrock 
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Shay Smith
+| party2 = Nonpartisan candidate
+| alliance2 = 
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Tom Brandt]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 32nd district is represented by Republican [[Tom Brandt (politician)|Tom Brandt]], who is term-limited and cannot seek re-election.
+
+=== Candidates ===
+==== Declared ====
+*Mark Schoenrock (Republican), [[Jefferson County, Nebraska|Jefferson County]] Commissioner<ref name=candidatelist/>
+*Shay Smith (Independent), attorney<ref>{{Cite web |last=Hopkins |first=Gordon |date=2025-09-05 |title=Another Candidate Enters Race for District 32 |url=https://fairburyjournalnews.com/another-candidate-enters-race-for-district-32/ |access-date=2025-10-23 |website=Fairbury Journal News |language=en-US}}</ref>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 32nd legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Mark Schoenrock
+| votes = 4,513
+| percentage = 60.90%
+}}
+{{Election box winning candidate with party link no change
+| party = Independent
+| candidate = Shay Smith
+| votes = 2,897
+| percentage = 39.10%
+}}
+{{Election box total no change
+| votes = 7,410
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 34 ==
+{{Infobox election
+| election_name = District 34 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 34
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 34
+| next_year = 2030
+
+| image1 = File:Senator_Loren_Lippincott_on_March_7,_2025.png
+| nominee1 = [[Loren Lippincott]]
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = Ben Blodgett 
+| party2 = Nonpartisan candidate
+| alliance2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Loren Lippincott]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+
+The 34th district is represented by Republican [[Loren Lippincott]], who is running for re-election.<ref name=":2">{{cite web |title=Loren Lippincott announces reelection campaign for Nebraska Legislature |url=https://www.centralnebraskatoday.com/2025/08/04/loren-lippincott-announces-reelection-campaign-for-nebraska-legislature/ |publisher=Central Nebraska Today |access-date=7 October 2025 |date=4 August 2025}}</ref>
+
+=== Candidates ===
+==== Advanced to general ====
+*Ben Blodgett (Democrat), electrician<ref name=candidatelist/>
+*[[Loren Lippincott]] (Republican), incumbent state senator<ref name=":2" />
+==== Eliminated in primary ====
+*Arron Kowalski (Republican), perennial candidate<ref name=candidatelist/>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 34th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = [[Loren Lippincott]] (incumbent)
+| votes = 4,611
+| percentage = 56.16%
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Ben Blodgett
+| votes = 2,258
+| percentage = 27.50%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (US)
+| candidate = Arron Kowalski
+| votes = 1,342
+| percentage = 16.34%
+}}
+{{Election box total no change
+| votes = 8,211
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 36 ==
+{{Infobox election
+| election_name = District 36 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 36
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 36
+| next_year = 2030
+
+| image1 = File:Rick_Holdcroft_(53491996015)_(cropped).jpg
+| nominee1 = [[Rick Holdcroft]]
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = Darin Tompkins
+| party2 = Nonpartisan candidate
+| alliance2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Rick Holdcroft]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+
+The 36th district is represented by Republican [[Rick Holdcroft]], who is running for re-election.<ref name=":3">{{cite web |last1=Reyes |first1=Josh |title=State Sen. Rick Holdcroft of Bellevue to seek reelection to Nebraska Legislature |url=https://omaha.com/news/local/government-politics/elections/article_a3b57f33-53d2-473e-b4bd-c6639f7ea392.html |publisher=[[Omaha World-Herald]] |access-date=7 October 2025 |archive-url=https://web.archive.org/web/20250906123431/https://omaha.com/news/local/government-politics/elections/article_a3b57f33-53d2-473e-b4bd-c6639f7ea392.html |archive-date=6 September 2025 |date=6 September 2025 |url-status=live |url-access=subscription}}</ref>
+
+=== Candidates ===
+==== Declared ====
+*[[Rick Holdcroft]] (Republican), incumbent state senator<ref name=":3" />
+*Darin Tompkins (Democratic), business leader<ref>{{cite web |title=Legislative District 36 |url=https://nebraskaexaminer.com/voter-guides/contests/2026-primary-nebraska-legislature-district-36/ |website=[[Nebraska Examiner]] |access-date=13 May 2026}}</ref>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 36th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Darin Tompkins
+| votes = 2,918
+| percentage = 52.91%
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = [[Rick Holdcroft]] (incumbent)
+| votes = 2,597
+| percentage = 47.09%
+}}
+{{Election box total no change
+| votes = 5,515
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 38 ==
+{{Infobox election
+| election_name = District 38 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 38
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 38
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Tim Anderson 
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Janell Anderson Ehrke
+| party2 = Nonpartisan candidate
+| alliance2 = Republican Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Dave Murman]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 38th district is represented by Republican [[Dave Murman]], who is term-limited and cannot seek re-election.
+
+=== Candidates ===
+==== Advanced to general ====
+*Tim Anderson (Republican), Mayor of [[Sutton, Nebraska|Sutton]] (2024–present)<ref>{{Cite web |date=2025-06-18 |title=Tim Anderson announces campaign for Nebraska Legislature in District 38 |url=https://www.theclaycountynews.com/article/1888,tim-anderson-announces-campaign-for-nebraska-legislature-in-district-38 |access-date=2025-10-23 |website=The Clay County News |language=en}}</ref>
+*Janell Anderson Ehrke (Republican), Founder and CEO of GROW Nebraska<ref>{{Cite web |last=Norgaard |first=Victoria |date=2026-02-16 |title=Rural business leader runs for Nebraska Legislature |url=https://www.ksnblocal4.com/2026/02/16/rural-business-leader-runs-nebraska-legislature/ |access-date=2026-02-27 |website=[[KSNB-TV|KSNB]] |language=en}}</ref>
+==== Eliminated in primary ====
+*Jon Capps (Republican), Vice Chair of the [[Webster County, Nebraska|Webster County]] GOP<ref>{{Cite web |title=Meet the Candidates Vying for District 38 Seat in Nebraska Legislature - Panhandle NCN |url=https://panhandle.newschannelnebraska.com/story/203003591/meet-the-candidates-vying-for-district-38-seat-in-nebraska-legislature |access-date=2026-02-27 |website=News Channel Nebraska |language=es}}</ref>
+*Melanie Knight (Democratic), Education advocate<ref>{{cite web |title=Knight announces campaign for Legislature in District 38 |url=https://www.valleyvoicene.com/news/knight-announces-campaign-legislature-district-38 |website=valleyvoicene.com |publisher=Valley Voice |access-date=5 December 2025}}</ref>
+*Wes Wilmot (Republican), Vice Chair of [[Furnas County, Nebraska|Furnas County]] GOP<ref>{{Cite web |date=2025-08-26 |title=Conservative Republican Wes Wilmot launches campaign for District 38 |url=https://ruralradio.com/krvn/news/conservative-republican-wes-wilmot-launches-campaign-for-district-38/ |access-date=2026-02-27 |website=KRVN 880 – KRVN 93.1 – KAMI |language=en-US}}</ref>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 38th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Tim Anderson
+| votes = 3,130
+| percentage = 34.57%
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Janell Anderson Ehrke
+| votes = 2,805
+| percentage = 30.98%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (US)
+| candidate = Wes Wilmot
+| votes = 1,372
+| percentage = 15.16%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (US)
+| candidate = Melanie Knight
+| votes = 1,031
+| percentage = 11.39%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (US)
+| candidate = Jon Capps
+| votes = 715
+| percentage = 7.90%
+}}
+{{Election box total no change
+| votes = 9,053
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 40 ==
+{{Infobox election
+| election_name = District 40 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 40
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 40
+| next_year = 2030
+
+| image1 = File:Barry_DeKay_on_April_15,_2025.png
+| nominee1 = [[Barry DeKay]]
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Barry DeKay]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 40th district is represented by Republican [[Barry DeKay]], who is running for re-election.<ref name=":4">{{cite web |last1=Cobler |first1=Ariana |title=Senator Barry DeKay launches reelection bid for NE's District 40 |url=https://nebraska.tv/news/local/senator-barry-dekay-launches-reelection-bid-for-nebraskas-district-40 |publisher=[[Nebraska Television Network]] |access-date=7 October 2025 |date=9 July 2025}}</ref>
+
+=== Candidates ===
+==== Declared ====
+*[[Barry DeKay]] (Republican), incumbent state senator<ref name=":4" />
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 40th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = [[Barry DeKay]] (incumbent)
+| votes = 9,492
+| percentage = 100.00%
+}}
+{{Election box total no change
+| votes = 9,492
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 41 (special) ==
+{{Infobox election
+| election_name = District 41 special election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2024 Nebraska Legislature election#District 41 
+| previous_year = 2024
+| next_election = 2028 Nebraska Legislature election#District 41
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Joe Johnson 
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Jeremy Heneger 
+| party2 = Nonpartisan candidate
+| alliance2 =
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Fred Meyer (politician)|Fred Meyer]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 41st district is represented by Republican [[Fred Meyer (politician)|Fred Meyer]], who has not announced whether he will run for the seat in the special election. Meyer was appointed to this seat after the resignation of incumbent [[Dan McKeon]], who faced expulsion for sexual misconduct.<ref>{{Cite web |last=Dunker |first=Chris |date=2026-01-14 |title=Pillen appoints former Sen. Fred Meyer to fill District 41 seat |url=https://journalstar.com/news/state-regional/government-politics/article_7bea53cf-530d-4b08-9fc2-1f3d29c3c67b.html |access-date=2026-04-03 |website=JournalStar.com |language=en}}</ref>
+
+=== Candidates ===
+==== Advanced to general ====
+* Jeremy Heneger<ref name=candidatelist/>
+* Joe Johnson (Republican), businessman<ref>{{Cite web |last=Legislature |first=Joe Johnson for Nebraska |title=Joe Johnson files to run for Nebraska Legislature in District 41 |url=https://www.centralnebraskatoday.com/2026/02/09/joe-johnson-files-to-run-for-nebraska-legislature-in-district-41/ |access-date=2026-02-27 |website=Central Nebraska Today |language=en}}</ref>
+==== Eliminated in primary ====
+* Jacob W. Sikes (Republican), [[Orthotics|orthotist]]<ref>{{cite web |title=Jacob Sikes announces candidacy for District 41 Legislature |url=https://www.centralnebraskatoday.com/2026/03/11/jacob-sikes-announces-candidacy-for-district-41-legislature/ |publisher=Central Nebraska Today |access-date=April 14, 2026 |date=March 11, 2026}}</ref>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 41st legislative district election special election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Joe Johnson
+| votes = 3,212
+| percentage = 44.39%
+}}
+{{Election box winning candidate with party link no change
+| party = Nonpartisan candidate
+| candidate = Jeremy Heneger
+| votes = 2,092
+| percentage = 28.91%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (US)
+| candidate = Jacob W. Sikes
+| votes = 1,932
+| percentage = 26.70%
+}}
+{{Election box total no change
+| votes = 7,236
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 42 ==
+{{Infobox election
+| election_name = District 42 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 42
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 42
+| next_year = 2030
+
+| image1 = 
+| nominee1 = [[Mike Jacobson]]
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Shaylee Scranton 
+| party2 = Nonpartisan candidate
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Mike Jacobson]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+
+The 42nd district is represented by Republican [[Mike Jacobson]], who is running for re-election.<ref name=":5">{{cite web |last1=Wendling |first1=Zach |title=Election 2026     Government & Politics  Briefly Nebraska lawmaker announces skin cancer diagnosis, pledges to seek reelection in 2026 |url=https://nebraskaexaminer.com/briefs/nebraska-lawmaker-announces-skin-cancer-diagnosis-pledges-to-seek-reelection-in-2026/ |publisher=[[Nebraska Examiner]] |access-date=7 October 2025 |date=18 June 2025}}</ref>
+
+=== Candidates ===
+==== Declared ====
+*[[Mike Jacobson]] (Republican), incumbent state senator<ref name=":5" />
+*Shaylee Scranton<ref name=candidatelist/>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 42nd legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = [[Mike Jacobson]] (incumbent)
+| votes = 4,846
+| percentage = 74.18%
+}}
+{{Election box winning candidate with party link no change
+| party = Independent
+| candidate = Shaylee Scranton
+| votes = 1,687
+| percentage = 25.82%
+}}
+{{Election box total no change
+| votes = 6,533
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 44 ==
+{{Infobox election
+| election_name = District 44 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 44 
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 44
+| next_year = 2030
+
+| image1 = 
+| nominee1 = [[Teresa Ibach]]
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Teresa Ibach]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 44th district is represented by Republican [[Teresa Ibach]], who is running for re-election.<ref name=":6">{{cite web |title=Southwest Nebraska senator seeks reelection |url=https://www.ksnblocal4.com/2025/09/24/southwest-nebraska-senator-seeks-reelection/ |publisher=[[KSNB-TV]] |access-date=7 October 2025 |date=24 September 2025}}</ref>
+
+=== Candidates ===
+==== Declared ====
+*[[Teresa Ibach]] (Republican), incumbent state senator<ref name=":6" />
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 44th legislative district election, 2026<<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = [[Teresa Ibach]] (incumbent)
+| votes = 4,861
+| percentage = 100.00%
+}}
+{{Election box total no change
+| votes = 4,861
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 46 ==
+{{Infobox election
+| election_name = District 46 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 46 
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 46 
+| next_year = 2030
+
+| image1 = File:Senator_Danielle_Conrad_headshot.png
+| nominee1 = [[Danielle Conrad]]
+| party1 = Nonpartisan candidate
+| alliance1 = Democratic Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Danielle Conrad]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 46th district is represented by Democrat [[Danielle Conrad]], who is running for re-election.<ref name=":7">{{cite web |title=Senator Danielle Conrad announces re-election campaign |url=https://www.1011now.com/2025/09/16/senator-danielle-conrad-announces-re-election-campaign/ |publisher=[[KOLN]] |access-date=7 October 2025 |date=15 September 2025}}</ref>
+
+=== Candidates ===
+==== Declared ====
+*[[Danielle Conrad]] (Democratic), incumbent state senator<ref name=":7" />
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 46th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (US)
+| candidate = [[Danielle Conrad]] (incumbent)
+| votes = 2,735
+| percentage = 100.00%
+}}
+{{Election box total no change
+| votes = 2,735
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+== District 48 ==
+{{Infobox election
+| election_name = District 48 election
+| country = Nebraska 
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Nebraska Legislature election#District 48 
+| previous_year = 2022
+| next_election = 2030 Nebraska Legislature election#District 48 
+| next_year = 2030
+
+| image1 = File:Brian_Hardin_(53491730908)_(cropped).jpg
+| nominee1 = [[Brian Hardin]]
+| party1 = Nonpartisan candidate
+| alliance1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 3x4.svg
+| nominee2 = Tobias Howard
+| party2 = Nonpartisan candidate
+| alliance2 = Republican Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Brian Hardin]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The 48th district is represented by Republican [[Brian Hardin]], who is running for re-election.<ref name=":8">{{cite news |title=Brian Hardin announces reelection campaign for Nebraska Legislature |url=https://starherald.com/news/local/government-politics/article_f7be1887-cd12-41e1-a7c5-642ff35a5552.html |access-date=August 11, 2025 |work=[[Star-Herald]] |date=August 11, 2025 |language=en}}</ref>
+
+=== Candidates ===
+==== Declared ====
+*[[Brian Hardin]] (Republican), incumbent state senator<ref name=":8" />
+*Jessica Landers, lawyer and former police officer<ref name=D48>{{cite web |last1=Ourada |first1=Jackie |title=Western Nebraska couple, former K-12 educator challenging District 48 incumbent |url=https://nebraskapublicmedia.org/es/news/news-articles/western-nebraska-couple-former-k-12-educator-challenging-district-48-incumbent/ |publisher=[[Nebraska Public Media]] |access-date=April 14, 2026 |date=March 5, 2026}}</ref>
+*Sam Landers, part-time massage therapist<ref name=D48/>
+*Kurt Zadina, retired school teacher<ref name=D48/>
+
+===Results===
+{{Election box open primary begin no change
+| title = Nebraska's 48th legislative district election, 2026<ref name="LDPrimaryOfficial"/>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = [[Brian Hardin]] (incumbent)
+| votes =2,867
+| percentage = 61.26%
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (US)
+| candidate = Jessica Landers
+| votes = 880
+| percentage = 18.80%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (US)
+| candidate = Kurt Zadina
+| votes = 516
+| percentage = 11.03%
+}}
+{{Election box candidate with party link no change
+| party = Nonpartisan candidate
+| candidate = Sam Landers
+| votes = 417
+| percentage = 8.91%
+}}
+{{Election box total no change
+| votes = 4,680
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+==Notes==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 2nd district candidates'''
+*[https://www.helmickforlegislature.com/ Dean Helmick for Legislature]
+*[https://www.knutsonforlegislature.com/ Caitlin Knutson for Legislature]
+*[https://www.speedfornebraska.com/ Jayden Speed for Legislature]
+
+'''Official campaign websites for 4th district candidates'''
+*[https://www.cindyfornebraska.com/ Cindy Maxwell-Ostdiek for Legislature]
+*[https://vongillern4ne.com/ Brad von Gillern for Legislature]
+
+'''Official campaign websites for 6th district candidates'''
+*[https://leahyfornebraska.com/ Patrick Leahy for Legislature]
+*[https://www.natefornebraska.com/ Nate Ostdiek for Legislature]
+
+'''Official campaign websites for 8th district candidates'''
+*[https://terrybrewerfornebraska.com/ Terry Brewer for Legislature]
+*[https://erinfornebraska.com/ Erin Feichtinger for Legislature]
+*[https://www.livingstonfornebraska.com/ Josh Livingston for Legislature]
+
+'''Official campaign websites for 10th district candidates'''
+*[https://cindyjohnsonforne.com/ Cindy Johnson for Legislature]
+*[https://www.rebeccaforne.com/ Rebecca Rens for Legislature]
+
+'''Official campaign websites for 12th district candidates'''
+*[https://kastrupforne.com/ Thomas Kastrup for Legislature]
+*[https://christyknorr4ne.com/ Christy Knorr for Legislature]
+*[https://www.richards4ne.com/ Robin Richards for Legislature]
+*[https://voteriepe.com/ Merv Riepe for Legislature]
+
+'''Official campaign websites for 14th district candidates'''
+*[https://votebowes.com/ Bill Bowes for Legislature]
+*[https://www.votejayjackson.com/ Jay Jackson for Legislature]
+*[https://wittfornebraska.com/ SuAnn Witt for Legislature]
+
+'''Official campaign websites for 16th district candidates'''
+*[https://www.chattfornebraska.com/ Cindy Chatt for Legislature]
+*[https://www.tedjapp.com/ Ted Japp for Legislature]
+
+'''Official campaign websites for 18th district candidates'''
+*[https://jessgoldoni.com/ Jess Goldoni for Legislature]
+*[https://www.royalforlegislature.com/ Taylor Royal for Legislature]
+*[https://www.schwartzfornebraska.com/ Derek Schwartz for Legislature]
+
+'''Official campaign websites for 20th district candidates'''
+*[https://andersonforne.com/ Chris Anderson for Legislature]
+*[https://www.johnfornebraska.com/ John Fredrickson for Legislature]
+*[https://danwitt.org/ Dan Witt for Legislature]
+
+'''Official campaign websites for 22nd district candidates'''
+*[https://www.brunswickforlegislature.com/ Dawson Brunswick for Legislature]
+
+'''Official campaign websites for 24th district candidates'''
+*[https://janahughesforlegislature.com/ Jana Hughes for Legislature]
+
+'''Official campaign websites for 26th district candidates'''
+*[https://georgefornebraska.com/ George Dungan for Legislature]
+*[https://www.howardfornebraska.com/ Tobias Howard for Legislature]
+
+'''Official campaign websites for 28th district candidates'''
+*[https://pattyfornebraska.com/ Patty Pansing Brooks for Legislature]
+
+'''Official campaign websites for 30th district candidates'''
+*[https://www.bockfornebraska.com/ Janet Bock for Legislature]
+*[https://www.ideusfornebraska.com/ Cally Ideus for Legislature]
+
+'''Official campaign websites for 32nd district candidates'''
+*[https://www.schoenrockforlegislature.com/ Mark Schoenrock for Legislature]
+*[https://shayfornebraska.com/ Shaylene Smith for Legislature]
+
+'''Official campaign websites for 34th district candidates'''
+*[https://benfor34.com/ Ben Blodgett for Legislature]
+*[https://lorenlippincott.com/ Loren Lippincott for Legislature]
+
+'''Official campaign websites for 36th district candidates'''
+*[https://rickholdcroft.com/ Rick Holdcroft for Legislature]
+*[https://tompkinsfornebraska.com/ Darin Tompkins for Legislature]
+
+'''Official campaign websites for 38th district candidates'''
+*[https://www.votetimanderson.com/ Tim Anderson for Legislature]
+*[https://www.joncapps.com/ Jon Capps for Legislature]
+*[https://www.janellandersonehrkeforlegislature.com/ Janell Anderson Ehrke for Legislature]
+*[https://www.knightforlegislature.com/ Melanie Knight for Legislature]
+*[https://www.weswilmot.com/ Wes Wilmot for Legislature]
+
+'''Official campaign websites for 41st district candidates'''
+*[https://henegerfornebraska.com/ Jeremy Heneger for Legislature]
+*[https://johnsonforlegislature.com/ Joe Johnson for Legislature]
+
+'''Official campaign websites for 42nd district candidates'''
+*[https://www.senatormikejacobson.com/ Mike Jacobson for Legislature]
+*[https://scrantonfornebraska.com/ Shaylee Scranton for Legislature]
+
+'''Official campaign websites for 44th district candidates'''
+*[https://www.teresaibach.com/ Teresa Ibach for Legislature]
+
+'''Official campaign websites for 46th district candidates'''
+*[https://conradforlegislature.com/ Danielle Conrad for Legislature]
+
+'''Official campaign websites for 48th district candidates'''
+*[https://hardin2026.com/ Brian Hardin for Legislature]
+*[https://votelanders.com/ Landers for Legislature]
+{{div col end}}
+
+{{2026 United States elections}}
+
+[[Category:2026 Nebraska elections|Legislature]]
+[[Category:2026 state legislature elections in the United States|Nebraska Legislature]]
+[[Category:Nebraska Legislature elections]]

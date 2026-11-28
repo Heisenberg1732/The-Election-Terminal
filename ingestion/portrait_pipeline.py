@@ -207,6 +207,27 @@ def validate_framing(canvas: Image.Image) -> list[str]:
     clear = 1 - alpha.sum() / alpha.size
     if clear < 0.1:
         issues.append("almost no transparent background (a surviving opaque backdrop?)")
+    issues.extend(stray_fragment_issues(canvas))
+    return issues
+
+
+def stray_fragment_issues(canvas: Image.Image) -> list[str]:
+    """A surviving piece of the original backdrop (a flag, a curtain, a second head) shows up as disconnected fragments and a haze of half-transparent pixels. Calibrated on the existing cutouts:
+    300 sampled legacy files all have ONE connected subject (>= 99.87% of the solid pixels) and at most 6.6% semi-transparent pixels; a rejected U.S. portrait had 23 fragments and 52% haze."""
+    from scipy import ndimage
+
+    a = np.asarray(canvas.getchannel("A"))
+    solid = a > 32
+    if not solid.any():
+        return []
+    labels, count = ndimage.label(solid)
+    sizes = ndimage.sum(solid, labels, range(1, count + 1))
+    issues = []
+    if sizes.max() / sizes.sum() < 0.985 or sizes.sum() - sizes.max() > 150:
+        issues.append(f"{count - 1} disconnected fragment(s) beside the subject ({int(sizes.sum() - sizes.max())} px): a surviving backdrop patch?")
+    haze = ((a > 12) & (a < 220)).sum() / solid.sum()
+    if haze > 0.12:
+        issues.append(f"{haze:.0%} of the subject is half-transparent (a surviving backdrop patch?)")
     return issues
 
 
@@ -216,7 +237,7 @@ def recipe_key(source_sha: str, override: tuple[int, int, int, int] | None, mode
 
 
 # ---- the pipeline ----------------------------------------------------------------------------------------------------------------------------------------------------
-def process(data: bytes, *, segmenter: Segmenter | None = None, override: tuple[int, int, int, int] | None = None, stage: Path | None = None, name: str = "portrait") -> Result:
+def process(data: bytes, *, segmenter: Segmenter | None = None, override: tuple[int, int, int, int] | None = None, stage: Path | None = None, name: str = "portrait", min_long_edge: int = MIN_LONG_EDGE) -> Result:
     """Runs one source through the pipeline. `stage` (a temp/staging directory) is the ONLY place anything is written; None is a true dry run."""
     try:
         image, sha = decode(data)
@@ -230,8 +251,8 @@ def process(data: bytes, *, segmenter: Segmenter | None = None, override: tuple[
         image = image.resize((round(width * scale), round(height * scale)), Image.LANCZOS)
     metrics = {"source_width": width, "source_height": height, "long_edge": max(width, height)}
     issues: list[str] = []
-    if max(width, height) < MIN_LONG_EDGE:
-        return Result("rejected", issues=[f"source is {width}x{height}: below {MIN_LONG_EDGE}px on the long edge"], metrics=metrics, source_sha256=sha, recipe_key=key)
+    if max(width, height) < min_long_edge:
+        return Result("rejected", issues=[f"source is {width}x{height}: below {min_long_edge}px on the long edge"], metrics=metrics, source_sha256=sha, recipe_key=key)
     if max(width, height) < PREFERRED_LONG_EDGE:
         issues.append(f"source long edge {max(width, height)}px is below the preferred {PREFERRED_LONG_EDGE}px")
     if is_true_cutout(image):

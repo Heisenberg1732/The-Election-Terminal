@@ -18,6 +18,21 @@ must require the "united states" prefix or it will conflate the two), a
 no candidate cells), or a trailing "Total Votes" summary row (skipped by
 name).
 
+Real per-county breakdown, for the races that have one (confirmed live:
+present for Senate/Governor/some others, absent for several down-ballot
+races on the same page -- a real page-generation gap, not a parsing bug;
+handled by simply returning no county data for that race, same as any
+other real availability gap): each race's own `.race-details` block embeds
+a clickable Kansas county map (`<map><area .../></map>`, one `<area>` per
+one of Kansas's 105 real counties), whose `alt` attribute is that county's
+real plain name (e.g. "Allen") and whose `title` attribute embeds a full,
+real, county-specific HTML mini-table (unescaped, i.e. literal `<td>` tags
+inside the attribute value -- confirmed BeautifulSoup parses this
+correctly as a plain string attribute despite that) with that COUNTY's own
+"X of Y precincts reporting" line and its own real party-prefixed
+candidate/vote rows (e.g. "R-Roger Marshall", "1,191") -- see
+_parse_county_tooltip.
+
 Pure functions only -- no ResultsProvider/DB/network dependency here (the
 network fetch itself lives in results_provider.py, same separation
 clarity_client.py and enhanced_voting_client.py use) -- independently
@@ -49,14 +64,88 @@ class KansasChoiceResult:
 
 
 @dataclass(frozen=True)
+class KansasCountyResult:
+    county_name: str  # real Kansas county name, e.g. "Allen" (verified against this app's own County table)
+    votes: int
+    pct_reporting: float  # this COUNTY's own real precincts-reporting fraction, not the statewide figure
+
+
+@dataclass(frozen=True)
 class _ParsedRace:
     heading: str  # verbatim <h3> text, e.g. "United States Senate (R)"
     precincts_reporting: int
     total_precincts: int
     candidates: list[tuple[str, int, float]]  # (name, votes, pct 0-1)
+    # {candidate_name: [KansasCountyResult, ...]} -- empty when this race's
+    # page section has no embedded county map at all (a real, disclosed
+    # per-race gap -- see module docstring).
+    county_results: dict[str, list[KansasCountyResult]]
 
 
 _PRECINCTS_RE = re.compile(r"Precincts Reporting:\s*(\d+)\s*of\s*(\d+)", re.IGNORECASE)
+_COUNTY_PRECINCTS_RE = re.compile(r"(\d+)\s*of\s*(\d+)\s*precincts reporting", re.IGNORECASE)
+_PARTY_PREFIX_RE = re.compile(r"^[A-Za-z]{1,3}-")
+
+
+def _parse_county_tooltip(title_html: str) -> tuple[str, float, list[tuple[str, int]]] | None:
+    """One county `<area>`'s real tooltip table -> (county name, that
+    county's own real pct_reporting, [(candidate name, votes), ...]).
+    Candidate names here carry a real party-prefix Kansas embeds
+    (e.g. "R-Roger Marshall") -- stripped here since this app's own
+    Candidate rows never include it."""
+    inner = BeautifulSoup(title_html, "html.parser")
+    county_span = inner.find("span", class_="county")
+    if county_span is None:
+        return None
+    county_name = county_span.get_text(strip=True)
+    if county_name.lower().endswith(" county"):
+        county_name = county_name[: -len(" county")]
+
+    header_text = inner.get_text(" ", strip=True)
+    m = _COUNTY_PRECINCTS_RE.search(header_text)
+    pct_reporting = (int(m.group(1)) / int(m.group(2))) if m and int(m.group(2)) else 0.0
+
+    texts = [td.get_text(strip=True) for td in inner.find_all("td")]
+    try:
+        start = texts.index("Votes") + 1
+    except ValueError:
+        return county_name, pct_reporting, []
+
+    pairs: list[tuple[str, int]] = []
+    rest = texts[start:]
+    i = 0
+    while i < len(rest) - 1:
+        name_text, votes_text = rest[i], rest[i + 1]
+        if not name_text or not votes_text.replace(",", "").isdigit():
+            i += 1
+            continue
+        name = _PARTY_PREFIX_RE.sub("", name_text).strip()
+        pairs.append((name, int(votes_text.replace(",", ""))))
+        i += 2
+    return county_name, pct_reporting, pairs
+
+
+def _parse_county_breakdown(race_div) -> dict[str, list[KansasCountyResult]]:
+    """Every real county's own results for one race block, keyed by
+    candidate name -- empty dict if this race's section has no embedded
+    county map (see module docstring)."""
+    county_map = race_div.find("map")
+    if county_map is None:
+        return {}
+    by_candidate: dict[str, list[KansasCountyResult]] = {}
+    for area in county_map.find_all("area"):
+        title = area.get("title")
+        if not title:
+            continue
+        parsed = _parse_county_tooltip(title)
+        if parsed is None:
+            continue
+        county_name, pct_reporting, pairs = parsed
+        for name, votes in pairs:
+            by_candidate.setdefault(name, []).append(
+                KansasCountyResult(county_name=county_name, votes=votes, pct_reporting=pct_reporting)
+            )
+    return by_candidate
 
 
 def parse_page(html: str) -> list[_ParsedRace]:
@@ -80,7 +169,6 @@ def parse_page(html: str) -> list[_ParsedRace]:
         candidate_list = race_div.select_one(".race-candidate-list")
         if candidate_list is not None:
             for row in candidate_list.select(".row"):
-                cols = row.find_all("div", recursive=False)
                 col6 = row.select_one(".col-6 p")
                 col2 = row.select_one(".col-2 p")
                 col1 = row.select_one(".col-1 p")
@@ -105,6 +193,7 @@ def parse_page(html: str) -> list[_ParsedRace]:
             precincts_reporting=precincts_reporting,
             total_precincts=total_precincts,
             candidates=candidates,
+            county_results=_parse_county_breakdown(race_div),
         ))
     return races
 
@@ -160,3 +249,10 @@ def race_to_results(race: _ParsedRace) -> list[KansasChoiceResult]:
         KansasChoiceResult(name=name, votes=votes, vote_pct=pct, pct_reporting=pct_reporting)
         for name, votes, pct in race.candidates
     ]
+
+
+def race_to_county_results(race: _ParsedRace) -> dict[str, list[KansasCountyResult]]:
+    """{candidate name: [KansasCountyResult, ...]} -- real per-county rows
+    for this race, or an empty dict for a race whose page section has no
+    embedded county map (see module docstring)."""
+    return race.county_results

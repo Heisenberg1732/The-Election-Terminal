@@ -1,0 +1,11 @@
+.parliament-projection-status {
+  display: inline-block;
+  background: #e9edf2;
+  color: #344054;
+  margin: 0 0 0.65rem;
+}
+.candidate-row .parliament-outcome-badge,
+.candidate-row .govt-type-badge {
+  max-width: 100%;
+  white-space: normal;
+}

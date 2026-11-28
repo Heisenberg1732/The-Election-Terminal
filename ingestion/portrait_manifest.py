@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+from functools import lru_cache
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -25,6 +26,56 @@ MANIFEST_PATH = ROOT / "ingestion" / "portrait_manifest.json"
 STATIC = ROOT / "app" / "static"
 APPROVED_STATUSES = {"approved", "legacy_approved"}
 UNRECORDED = "unrecorded (asset predates the manifest)"
+
+
+@lru_cache(maxsize=1)
+def _studio_paths(path: str, modified_ns: int, size: int) -> frozenset[str]:
+    """Cache reviewed real portraits; refresh on manifest changes."""
+    data = load(Path(path))
+    return frozenset(url for url, asset in data["assets"].items()
+                     if asset.get("status") in APPROVED_STATUSES
+                     and (asset.get("studio_approved") is True or asset.get("portrait_approved") is True)
+                     and asset.get("photographic") is True)
+
+
+def is_verified_portrait(url: str | None, manifest: dict | None = None) -> bool:
+    """Protect reviewed photographic portraits, including approved even outdoor light."""
+    if not url or not url.startswith("/static/"):
+        return False
+    base = url.split("?", 1)[0]
+    if manifest is not None:
+        asset = manifest.get("assets", {}).get(base, {})
+        return (asset.get("status") in APPROVED_STATUSES
+                and (asset.get("studio_approved") is True or asset.get("portrait_approved") is True)
+                and asset.get("photographic") is True)
+    try:
+        stamp = MANIFEST_PATH.stat()
+        return base in _studio_paths(str(MANIFEST_PATH), stamp.st_mtime_ns, stamp.st_size)
+    except OSError:
+        return False
+
+
+def is_verified_studio_photo(url: str | None, manifest: dict | None = None) -> bool:
+    """Compatibility name for existing importers; use is_verified_portrait in new code."""
+    return is_verified_portrait(url, manifest)
+
+
+@lru_cache(maxsize=1)
+def _centered_paths(path: str, modified_ns: int, size: int) -> frozenset[str]:
+    data = load(Path(path))
+    return frozenset(url for url, asset in data['assets'].items()
+                     if asset.get('status') in APPROVED_STATUSES and asset.get('centering_approved') is True)
+
+
+def is_reviewed_centered_photo(url: str | None) -> bool:
+    """Keep reviewed framing without claiming that legacy reuse rights are known."""
+    if not url or not url.startswith('/static/'):
+        return False
+    try:
+        stamp = MANIFEST_PATH.stat()
+        return url.split('?', 1)[0] in _centered_paths(str(MANIFEST_PATH), stamp.st_mtime_ns, stamp.st_size)
+    except OSError:
+        return False
 
 
 def load(path: Path = MANIFEST_PATH) -> dict:
@@ -164,3 +215,66 @@ def credits(manifest: dict | None = None) -> list[dict]:
         rows.append({"person": (person.get("names") or [pid])[0], "id": pid, "author": rights.get("author"), "license": rights.get("license"), "license_url": rights.get("license_url"),
                      "source_page": source.get("file_page"), "modification": rights.get("modification_notice")})
     return rows
+
+
+# ---- reference upgrades ---------------------------------------------------------------------------------------------------------------------------------------
+def _canonical_by_name(manifest: dict | None = None) -> dict[str, str]:
+    manifest = manifest if manifest is not None else load()
+    out: dict[str, str] = {}
+    for person in manifest["people"].values():
+        path = person.get("canonical")
+        if path and manifest["assets"].get(path, {}).get("status") in APPROVED_STATUSES:
+            for name in person.get("names", []):
+                out[name] = path
+    return out
+
+
+def upgrade_refs(data, upgrades: dict | None = None):
+    """Rewrites every photo-like string in `data` (any JSON value) whose path has an approved cutout recorded in the manifest's `upgrades` map (old opaque path -> new cutout path). Returns (data, changed).
+    Called by atomic_write_json for files published under app/static/data, so a builder that re-downloads an opaque thumbnail still ends up referencing the approved cutout."""
+    if upgrades is None:
+        upgrades = load().get("upgrades", {})
+    keys = {"photo", "photoUrl", "photo_url", "image", "avatar", "photoPath"}
+    changed = 0
+    by_name = _canonical_by_name()
+
+    def walk(node):
+        nonlocal changed
+        if isinstance(node, dict):
+            # a person with no photo at all gets their approved portrait (matched by exact display name; the manifest entry was verified against a Wikidata id)
+            if "photo" in node and not node["photo"]:
+                who = node.get("leader") if isinstance(node.get("leader"), str) else node.get("name")
+                if isinstance(who, str) and who in by_name and "abbr" not in node or (isinstance(node.get("leader"), str) and node["leader"] in by_name):
+                    node["photo"] = by_name[who if who in by_name else node["leader"]]
+                    changed += 1
+            for k, v in node.items():
+                if k in keys and isinstance(v, str):
+                    base, _, query = v.partition("?")
+                    if base in upgrades:
+                        node[k] = upgrades[base] + (f"?{query}" if query else "")
+                        changed += 1
+                else:
+                    walk(v)
+        elif isinstance(node, list):
+            for v in node:
+                walk(v)
+
+    walk(data)
+    return data, changed
+
+
+def upgrade_files(data_dir: Path | None = None) -> int:
+    """One-off pass over the already-published static data files (count of files changed)."""
+    data_dir = data_dir or STATIC / "data"
+    upgrades = load().get("upgrades", {})
+    files = 0
+    for path in sorted(data_dir.glob("*.json")):
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        data, changed = upgrade_refs(data, upgrades)
+        if changed:
+            atomic_write_json(path, data)
+            files += 1
+    return files

@@ -1,0 +1,180 @@
+{
+  "schema": 1,
+  "rules": [
+    "An alias entry needs evidence (a URL or citation and a note) -- never fuzzy string similarity alone.",
+    "Polling firm, sponsor/publisher, fieldwork provider, joint venture and parent entity stay distinct organizations.",
+    "A joint release is ONE survey, not an independent observation for each partner.",
+    "A name change keeps both periods (from/to); a new name never inherits another firm's grade.",
+    "A label with no reviewed entry stays 'open' and is graded 'Not yet graded'."
+  ],
+  "organizations": [
+    {
+      "id": "reviewed:umbc",
+      "name": "University of Maryland, Baltimore County (UMBC)",
+      "country": "USA",
+      "kind": "firm",
+      "aliases": [
+        {
+          "label": "UMBC",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The university identifies the UMBC Poll as its Institute of Politics survey. This is Baltimore County, not the separate College Park/Washington Post partnership. Source: https://politics.umbc.edu/umbcpoll/"
+        },
+        {
+          "label": "UMBC Poll",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The university identifies the UMBC Poll as its Institute of Politics survey. This is Baltimore County, not the separate College Park/Washington Post partnership. Source: https://politics.umbc.edu/umbcpoll/"
+        },
+        {
+          "label": "UMBC Institute of Politics",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The university identifies the UMBC Poll as its Institute of Politics survey. This is Baltimore County, not the separate College Park/Washington Post partnership. Source: https://politics.umbc.edu/umbcpoll/"
+        },
+        {
+          "label": "University of Maryland, Baltimore County",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The university identifies the UMBC Poll as its Institute of Politics survey. This is Baltimore County, not the separate College Park/Washington Post partnership. Source: https://politics.umbc.edu/umbcpoll/"
+        },
+        {
+          "label": "University of Maryland Baltimore County",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The university identifies the UMBC Poll as its Institute of Politics survey. This is Baltimore County, not the separate College Park/Washington Post partnership. Source: https://politics.umbc.edu/umbcpoll/"
+        },
+        {
+          "label": "University of Maryland, Baltimore County (UMBC)",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The university identifies the UMBC Poll as its Institute of Politics survey. This is Baltimore County, not the separate College Park/Washington Post partnership. Source: https://politics.umbc.edu/umbcpoll/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed:hart-research-associates",
+      "name": "Hart Research Associates",
+      "country": "USA",
+      "kind": "firm",
+      "aliases": [
+        {
+          "label": "Hart Research",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The original Hart-authored NILC memo and crosstabs identify Hart as the polling firm. Standalone Hart is distinct from Hart/Public Opinion Strategies and Garin-Hart-Yang series. Source: https://www.immigrantjusticefund.org/press/2022/10/31/new-poll-shows-battleground-state-voters-want-candidates-to-deliver-pro-immigrant-solutions"
+        },
+        {
+          "label": "Hart Research Associates",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The original Hart-authored NILC memo and crosstabs identify Hart as the polling firm. Standalone Hart is distinct from Hart/Public Opinion Strategies and Garin-Hart-Yang series. Source: https://www.immigrantjusticefund.org/press/2022/10/31/new-poll-shows-battleground-state-voters-want-candidates-to-deliver-pro-immigrant-solutions"
+        },
+        {
+          "label": "Hart Research (D)",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The original Hart-authored NILC memo and crosstabs identify Hart as the polling firm. Standalone Hart is distinct from Hart/Public Opinion Strategies and Garin-Hart-Yang series. Source: https://www.immigrantjusticefund.org/press/2022/10/31/new-poll-shows-battleground-state-voters-want-candidates-to-deliver-pro-immigrant-solutions"
+        },
+        {
+          "label": "Hart Research Associates (D)",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The original Hart-authored NILC memo and crosstabs identify Hart as the polling firm. Standalone Hart is distinct from Hart/Public Opinion Strategies and Garin-Hart-Yang series. Source: https://www.immigrantjusticefund.org/press/2022/10/31/new-poll-shows-battleground-state-voters-want-candidates-to-deliver-pro-immigrant-solutions"
+        }
+      ]
+    },
+    {
+      "id": "fte:484",
+      "name": "Lincoln Park Strategies",
+      "country": "USA",
+      "kind": "firm",
+      "aliases": [
+        {
+          "label": "Lincoln Park Strategies",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "Publication names Lincoln Park Strategies as one of two firms. Its existing individual historical record stays separate from their joint release. Source: https://marylandmatters.org/2026/09/24/poll-wording-of-redistricting-amendment-difficult-for-voters-to-understand/"
+        },
+        {
+          "label": "Lincoln Park Strategies (D)",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "Publication names Lincoln Park Strategies as one of two firms. Its existing individual historical record stays separate from their joint release. Source: https://marylandmatters.org/2026/09/24/poll-wording-of-redistricting-amendment-difficult-for-voters-to-understand/"
+        }
+      ]
+    },
+    {
+      "id": "fte:517",
+      "name": "Ragnar Research Partners",
+      "country": "USA",
+      "kind": "firm",
+      "aliases": [
+        {
+          "label": "Ragnar Research Partners",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "Publication names Ragnar Research Partners as one of two firms. Existing individual historical record stays separate from the joint release. Source: https://marylandmatters.org/2026/09/24/poll-wording-of-redistricting-amendment-difficult-for-voters-to-understand/"
+        },
+        {
+          "label": "Ragnar Research Partners (R)",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "Publication names Ragnar Research Partners as one of two firms. Existing individual historical record stays separate from the joint release. Source: https://marylandmatters.org/2026/09/24/poll-wording-of-redistricting-amendment-difficult-for-voters-to-understand/"
+        }
+      ]
+    },
+    {
+      "id": "reviewed:lincoln-park-ragnar",
+      "name": "Lincoln Park Strategies/Ragnar Research Partners",
+      "country": "USA",
+      "kind": "partnership",
+      "aliases": [
+        {
+          "label": "Lincoln Park Strategies/Ragnar Research Partners",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The Maryland Question 3 September 10-13, 2026 survey was jointly conducted. Keep one partnership identity; never duplicate the survey in both individual firms or borrow their grades. Source: https://marylandmatters.org/2026/09/24/poll-wording-of-redistricting-amendment-difficult-for-voters-to-understand/"
+        },
+        {
+          "label": "Ragnar Research Partners/Lincoln Park Strategies",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The Maryland Question 3 September 10-13, 2026 survey was jointly conducted. Keep one partnership identity; never duplicate the survey in both individual firms or borrow their grades. Source: https://marylandmatters.org/2026/09/24/poll-wording-of-redistricting-amendment-difficult-for-voters-to-understand/"
+        },
+        {
+          "label": "Lincoln Park Strategies (D)/Ragnar Research Partners (R)",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The Maryland Question 3 September 10-13, 2026 survey was jointly conducted. Keep one partnership identity; never duplicate the survey in both individual firms or borrow their grades. Source: https://marylandmatters.org/2026/09/24/poll-wording-of-redistricting-amendment-difficult-for-voters-to-understand/"
+        },
+        {
+          "label": "Lincoln Park Strategies (D) / Ragnar Research Partners (R)",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The Maryland Question 3 September 10-13, 2026 survey was jointly conducted. Keep one partnership identity; never duplicate the survey in both individual firms or borrow their grades. Source: https://marylandmatters.org/2026/09/24/poll-wording-of-redistricting-amendment-difficult-for-voters-to-understand/"
+        },
+        {
+          "label": "Ragnar Research Partners (R)/Lincoln Park Strategies (D)",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The Maryland Question 3 September 10-13, 2026 survey was jointly conducted. Keep one partnership identity; never duplicate the survey in both individual firms or borrow their grades. Source: https://marylandmatters.org/2026/09/24/poll-wording-of-redistricting-amendment-difficult-for-voters-to-understand/"
+        },
+        {
+          "label": "Ragnar Research Partners (R) / Lincoln Park Strategies (D)",
+          "evidence_type": "verified_source_identity",
+          "evidence_note": "The Maryland Question 3 September 10-13, 2026 survey was jointly conducted. Keep one partnership identity; never duplicate the survey in both individual firms or borrow their grades. Source: https://marylandmatters.org/2026/09/24/poll-wording-of-redistricting-amendment-difficult-for-voters-to-understand/"
+        }
+      ]
+    }
+  ],
+  "open_review_cases": [
+    {
+      "question": "Emerson College vs Emerson College Polling: same organization under a changed label?",
+      "search": [
+        "emerson"
+      ]
+    },
+    {
+      "question": "Economist/YouGov (a partnership) vs YouGov (the firm): separate series or the same fieldwork?",
+      "search": [
+        "yougov"
+      ]
+    },
+    {
+      "question": "Reuters/Ipsos (a partnership) vs Ipsos (the firm): separate series or the same fieldwork?",
+      "search": [
+        "ipsos"
+      ]
+    },
+    {
+      "question": "AARP polls are fielded by Fabrizio Ward and Impact Research: sponsor vs fieldwork provider.",
+      "search": [
+        "aarp",
+        "fabrizio",
+        "impact research"
+      ]
+    }
+  ]
+}

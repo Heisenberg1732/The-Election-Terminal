@@ -1,0 +1,2104 @@
+<!-- title: 2026 Arizona House of Representatives election -->
+{{Short description|none}}
+{{for|related races|2026 United States state legislative elections}}
+{{distinguish|2026 United States House of Representatives elections in Arizona}}
+{{more citations needed|date=May 2025}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=February 2026}}
+{{Infobox election
+| election_name = 2026 Arizona House of Representatives elections
+| country = Arizona
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Arizona House of Representatives election
+| previous_year = 2024
+| next_election = 2028 Arizona State House of Representatives election
+| next_year = 2028
+| seats_for_election = All 60 seats in the [[Arizona House of Representatives]]
+| majority_seats = 31
+| election_date = November 3, 2026
+| image_size = x150px
+| image1 = Steve Montenegro (54272869724) (cropped).jpg
+| leader1 = [[Steve Montenegro]]
+| party1 = Republican Party (United States)
+| leaders_seat1 = {{nowrap|[[Arizona's 29th legislative district|29th]]&ndash;[[Surprise, Arizona|Surprise]]}}
+| leader_since1 = January 13, 2025
+| last_election1 = 33 seats, 54.8%
+| seats1 = 
+| seats_needed1 = {{steady}}
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = Oscar De Los Santos by Gage Skidmore.jpg
+| leader2 = [[Oscar De Los Santos]]
+| party2 = Democratic Party (United States)
+| leaders_seat2 = {{nowrap|[[Arizona's 11th legislative district|11th]]&ndash;[[Phoenix, Arizona|Phoenix]]}}
+| leader_since2 = January 13, 2025
+| last_election2 = 27 seats, 44.3%
+| seats2 = 
+| seats_needed2 = {{increase}} 4
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = 2026 Arizona State House election.svg
+| map_size = 300px
+| map_caption = '''Incumbents and retirements:''' <br/>{{Legend0|#F48882|Republican incumbent}} {{Legend0|#CA0120|Republican incumbent retiring}}<br/> {{Legend0|#92C5DE|Democratic incumbent}} {{Legend0|#0671B0|Democratic incumbent retiring}}
+| title = [[Speaker (politics)|Speaker]]
+| before_election = [[Steve Montenegro]]
+| before_party = [[Republican Party (United States)|Republican]]
+| after_election = 
+| after_party = 
+}}
+
+{{ElectionsAZ}}
+The '''2026 Arizona House of Representatives elections''' will be held on November 3, 2026. Voters will elect all 60 members of the [[Arizona House of Representatives]] to serve two-year terms with two members chosen from each of the state's 30 [[List of Arizona legislative districts|legislative districts]]. Primary elections will be held on a date to be determined.
+
+Prior to the elections, [[Arizona Republican Party|Republicans]] held a majority of 33 members over the 27 [[Arizona Democratic Party|Democrats]]. To flip control of the chamber, Democrats would need to gain four seats. Each district is home to two seats.
+
+{{toclimit|2}}
+
+== Background ==
+=== Partisan background ===
+In the 2024 presidential election, Donald Trump won 17 districts, while Kamala Harris won 13. 
+[[File:AZ 2024 Presidential Results by State Legislative District.svg|236x236px|thumb|center| {{col-begin}} {{col-2}} '''Harris''' {{legend|#B9D7FF|40–50%}} {{legend|#86B6F2|50–60%}} {{legend|#4389E3|60–70%}} {{legend|#1666CB|70–80%}}{{col-2}} '''Trump'''  {{legend|#E27F90|50–60%}} {{legend|#CC2F4A|60–70%}} {{legend|#D40000|70–80%}}  {{col-end}}]]
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Tossup}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2026 Arizona State Legislative Forecast |url=https://projects.statenavigate.com/25-26/states/az/forecast-lower.html |access-date=2026-10-14 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Likely|D|flip}}
+| October 14, 2026
+|}
+
+
+==Retiring incumbents==
+===Republicans===
+#[[Arizona's 3rd legislative district|District 3]]: [[Alexander Kolodin]] is retiring to run for [[2026 Arizona Secretary of State election|secretary of state]].<ref>{{Cite web|url=https://www.kjzz.org/politics/2025-03-31/far-right-candidate-rep-alexander-kolodin-joins-2026-arizona-secretary-of-state-race|title=Far-right candidate Rep. Alexander Kolodin joins 2026 Arizona secretary of state race|first=Camryn|last=Sanchez|date=April 1, 2025|publisher=KJZZ|access-date=February 28, 2026|archive-date=February 8, 2026|archive-url=https://web.archive.org/web/20260208113547/https://www.kjzz.org/politics/2025-03-31/far-right-candidate-rep-alexander-kolodin-joins-2026-arizona-secretary-of-state-race|url-status=live}}</ref>
+#[[Arizona's 7th legislative district|District 7]]: [[Sylvia Allen]] is retiring.<ref>{{cite web|url=https://www.azcentral.com/story/news/politics/arizona/2026/04/29/sylvia-allen-former-lawmaker-returning-to-arizona-legislature/89829892007/|title=Former Arizona lawmaker Sylvia Allen to return to Legislature|last=Rummel|first=Helen|date=April 29, 2026|access-date=September 26, 2026|website=[[The Arizona Republic]]}}</ref>
+#[[Arizona's 10th legislative district|District 10]]: [[Ralph Heap]] is retiring to run for [[2026 Arizona elections#Corporation Commission|corporation commissioner]].<ref name="CorpCom">{{Cite web|url=https://azcapitoltimes.com/news/2025/06/10/freedom-caucus-announces-primary-challengers-for-arizona-corporation-commission/|title=Freedom Caucus announces primary challengers for Arizona Corporation Commission|date=June 10, 2025|access-date=February 28, 2026|website=Arizona Capitol Times|archive-date=November 7, 2025|archive-url=https://web.archive.org/web/20251107185904/https://azcapitoltimes.com/news/2025/06/10/freedom-caucus-announces-primary-challengers-for-arizona-corporation-commission/|url-status=live}}</ref>
+#[[Arizona's 13th legislative district|District 13]]: [[Jeff Weninger]] is retiring to run for [[2026 Chandler mayoral election|mayor of Chandler]] and [[Julie Willoughby]] is retiring to run for [[2026 Arizona Senate election#District 13|state senate]].<ref>{{Cite web|url=https://www.azcentral.com/story/news/local/chandler/2025/07/23/arizona-legislator-jeff-weninger-run-chandler-mayor/85330775007/|title=Arizona legislator Jeff Weninger to run for Chandler mayor|date=July 23, 2025|access-date=February 28, 2026|last=De Young|first=Lauren|archive-url=https://web.archive.org/web/20250723123114/https://eu.azcentral.com/story/news/local/chandler/2025/07/23/arizona-legislator-jeff-weninger-run-chandler-mayor/85330775007/|archive-date=July 23, 2025|url-status=dead}}</ref><ref name="Thorington">{{cite web|url=https://azcapitoltimes.com/news/2025/08/16/2026-election-offers-collection-of-want-to-be-and-used-to-be-candidates/|title=2026 election offers collection of want-to-be and used-to-be candidates|first=Jakob|last=Thorington|date=August 16, 2025|access-date=December 18, 2025|website=[[Arizona Capitol Times]]|archive-date=October 8, 2025|archive-url=https://web.archive.org/web/20251008101124/https://azcapitoltimes.com/news/2025/08/16/2026-election-offers-collection-of-want-to-be-and-used-to-be-candidates/|url-status=live}}</ref>
+#[[Arizona's 14th legislative district|District 14]]: [[Khyl Powell]] is retiring.<ref>{{Cite web|url=https://pro.stateaffairs.com/az/yellow-sheet/legislature/wadsack-lyons-compete-powell-seat-2|title=Rep. Khyl Powell drops reelection bid due to health|date=March 9, 2026|access-date=May 23, 2026|last=Priest|first=Reagan}}</ref>
+#[[Arizona's 19th legislative district|District 19]]: [[Gail Griffin]] is term-limited and is retiring to run for [[2026 Arizona Senate election#District 19|state senate]].<ref name="Thorington"/>
+#[[Arizona's 30th legislative district|District 30]]: [[Leo Biasiucci]] is term-limited and is retiring to run for [[2026 Arizona Senate election#District 30|state senate]] and [[John Gillette]] is retiring.<ref name="Thorington"/><ref>{{cite web|url=https://arizonaglobe.com/party-business/gillette-announces-exit-from-az-legislature/|title=Gillette Announces Exit from AZ Legislature|last=Kelly|first=Christy|date=July 8, 2025|access-date=September 26, 2026}}</ref>
+
+===Democrats===
+#[[Arizona's 6th legislative district|District 6]]: [[Myron Tsosie]] is term-limited and is running for [[2026 Arizona Senate election#District 6|state senate]].<ref>{{Cite web |last=Tsosie |first=Myron |date=November 7, 2025 |title=Candidate Statement of Interest: Myron Tsosie |url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/tsosie-myron-24096-28149.pdf |access-date=February 28, 2026}}</ref>
+#[[Arizona's 9th legislative district|District 9]]: [[Seth Blattman]] is retiring.<ref>{{cite news |last1=Sanchez |first1=Camryn |title=Mesa Democrat Rep. Seth Blattman won't seek reelection, sites low pay |url=https://www.kjzz.org/politics/2025-12-05/mesa-democrat-rep-seth-blattman-wont-seek-reelection-sites-low-pay |access-date=December 5, 2025 |publisher=[[KJZZ-TV]] |date=December 5, 2025 |language=en |archive-date=December 6, 2025 |archive-url=https://web.archive.org/web/20251206005029/https://www.kjzz.org/politics/2025-12-05/mesa-democrat-rep-seth-blattman-wont-seek-reelection-sites-low-pay |url-status=live }}</ref>
+#[[Arizona's 12th legislative district|District 12]]: [[Patty Contreras]] is retiring to run for [[2026 Arizona Senate election#District 12|state senate]].<ref>{{Cite web |last=Patty |first=Contreras |date=September 8, 2025 |title=Candidate Statement of Interest: Patty Contreras |url=https://apps.arizona.vote/electioninfo/assets/68/0/StatementsOfInterest/contreras-patricia-23972-27951.pdf |access-date=February 28, 2026}}</ref>
+#[[Arizona's 20th legislative district|District 20]]: [[Alma Hernandez]] is term-limited and is retiring to run for [[2026 Arizona Senate election|state senate]].<ref name="Thorington"/>
+#[[Arizona's 22nd legislative district|District 22]]: [[Lupe Contreras]] is retiring to run for Agua Fria [[Justice of the peace|justice of the peace]].<ref>{{cite web|url=https://azcapitoltimes.com/news/2026/04/19/lupe-contreras-life-legacy-and-the-arizona-legislature/|title=Lupe Contreras: Life, legacy and the Arizona Legislature|last=Thorington|first=Jakob|date=April 19, 2026|access-date=September 26, 2026|website=[[Arizona Capitol Times]]}}</ref>
+#[[Arizona's 24th legislative district|District 24]]: [[Anna Abeytia]] is retiring.<ref>{{cite web|url=https://pro.stateaffairs.com/az/legislative-report/legislature/arizona-state-legislature-changes|title=Farewell to these lawmakers; we’ll still be here|last=Thorington|first=Jakob|date=June 16, 2026|access-date=September 26, 2026|website=[[Arizona Capitol Times]]}}</ref>
+
+==Incumbents defeated==
+===In primaries===
+====Democrats====
+#[[Arizona's 21st legislative district|District 21]]: [[Stephanie Stahl Hamilton]] lost renomination to Miranda Lopez.<ref name="Primary Losses">{{cite web|url=https://azcapitoltimes.com/news/2026/07/30/few-arizona-lawmakers-see-upsets-in-their-primary-races/|title=Few Arizona lawmakers see upsets in their primary races|last=Thorington|first=Jakob|date=July 30, 2026|access-date=September 26, 2026|website=[[Arizona Capitol Times]]}}</ref>
+#[[Arizona's 24th legislative district|District 24]]: [[Lydia Hernandez]] lost renomination to Lisbeth Arescurenaga  and Alberto Flores.<ref name="Primary Losses"/>
+
+==Summary of results by district==
+† - Incumbent not seeking re-election <br/>
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! [[List of Arizona legislative districts|District]]
+! {{Abbr|2024 pres.|2024 presidential election margin}}<ref>{{Cite web|title=Dave's Redistricting|url=https://davesredistricting.org/maps#stats::72e34ca5-9ae1-4ddd-96f0-697bd261294e|access-date=November 16, 2025|archive-date=February 28, 2023|archive-url=https://web.archive.org/web/20230228051204/https://davesredistricting.org/maps#stats::72e34ca5-9ae1-4ddd-96f0-697bd261294e|url-status=live}}</ref>
+! class="unsortable"| [[Incumbent]]
+! colspan="2"| Party
+! Elected representative
+! colspan="2"| Party
+
+|-
+| rowspan="2" | [[Arizona's 1st legislative district|1st]]
+| rowspan="2"  {{Shading PVI|R|33.2}}
+| [[Selina Bliss]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Quang Nguyen]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 2nd legislative district|2nd]]
+| rowspan="2"  {{Shading PVI|R|5.6}}
+| [[Stephanie Simacek]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Justin Wilmeth]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 3rd legislative district|3rd]]
+| rowspan="2"  {{Shading PVI|R|24.5}}
+| [[Alexander Kolodin]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Cody Reim]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 4th legislative district|4th]]
+| rowspan="2"  {{Shading PVI|R|3.5}}
+| [[Matt Gress]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Pamela Carter (Arizona politician)|Pamela Carter]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 5th legislative district|5th]]
+| rowspan="2" {{Shading PVI|D|36.4}}
+| [[Sarah Liguori]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Aaron Marquez]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 6th legislative district|6th]]
+| rowspan="2" {{Shading PVI|D|27.2}}
+| [[Mae Peshlakai]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Myron Tsosie]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 7th legislative district|7th]]
+| rowspan="2" {{Shading PVI|R|29.9}}
+| [[Walt Blackman]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Sylvia Allen]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 8th legislative district|8th]]
+| rowspan="2" {{Shading PVI|D|19.7}}
+| [[Janeen Connolly]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Brian Garcia (politician)|Brian Garcia]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 9th legislative district|9th]]
+| rowspan="2" {{Shading PVI|D|3.0}}
+| [[Lorena Austin]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Seth Blattman]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 10th legislative district|10th]]
+| rowspan="2" {{Shading PVI|R|20.9}}
+| [[Justin Olson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Ralph Heap]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 11th legislative district|11th]]
+| rowspan="2" {{Shading PVI|D|39.8}}
+| [[Oscar De Los Santos]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Junelle Cavero]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 12th legislative district|12th]]
+| rowspan="2" {{Shading PVI|D|15.9}}
+| [[Patty Contreras]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Stacey Travers]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 13th legislative district|13th]]
+| rowspan="2" {{Shading PVI|R|1.2}}
+| [[Jeff Weninger]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Julie Willoughby]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 14th legislative district|14th]]
+| rowspan="2" {{Shading PVI|R|18.3}}
+| [[Khyl Powell]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Laurin Hendrix]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 15th legislative district|15th]]
+| rowspan="2" {{Shading PVI|R|30.5}}
+| [[Michael Way (politician)|Michael Way]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Neal Carter (politician)|Neal Carter]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 16th legislative district|16th]]
+| rowspan="2" {{Shading PVI|R|9.4}}
+| [[Teresa Martinez]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Chris Lopez]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 17th legislative district|17th]]
+| rowspan="2" {{Shading PVI|R|3.9}}
+| [[Rachel Jones (Arizona politician)|Rachel Jones]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Kevin Volk]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 18th legislative district|18th]]
+| rowspan="2" {{Shading PVI|D|24.0}}
+| [[Nancy Gutierrez (Arizona politician)|Nancy Gutierrez]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Christopher Mathis]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 19th legislative district|19th]]
+| rowspan="2" {{Shading PVI|R|23.0}}
+| [[Gail Griffin]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Lupe Diaz]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 20th legislative district|20th]]
+| rowspan="2" {{Shading PVI|D|43.2}}
+| [[Betty Villegas]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Alma Hernandez]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 21st legislative district|21st]]
+| rowspan="2" {{Shading PVI|D|18.5}}
+| [[Consuelo Hernandez (politician)|Consuelo Hernandez]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Stephanie Stahl Hamilton]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 22nd legislative district|22nd]]
+| rowspan="2" {{Shading PVI|D|21.1}}
+| [[Lupe Contreras]] †
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Elda Luna-Nájera]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 23rd legislative district|23rd]]
+| rowspan="2" {{Shading PVI|D|1.8}}
+| [[Mariana Sandoval]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Michele Pena]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 24th legislative district|24th]]
+| rowspan="2" {{Shading PVI|D|20.5}}
+| [[Anna Abeytia]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Lydia Hernandez]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 25th legislative district|25th]]
+| rowspan="2" {{Shading PVI|R|29.4}}
+| [[Nick Kupper]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Michael Carbone]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 26th legislative district|26th]]
+| rowspan="2" {{Shading PVI|D|28.8}}
+| [[Cesar Aguilar]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+| [[Quantá Crews]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Arizona Democratic Party|Dem]]
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 27th legislative district|27th]]
+| rowspan="2" {{Shading PVI|R|11.3}}
+| [[Lisa Fink]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Tony Rivero]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 28th legislative district|28th]]
+| rowspan="2" {{Shading PVI|R|23.1}}
+| [[Beverly Pingerelli]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[David Livingston (politician)|David Livingston]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 29th legislative district|29th]]
+| rowspan="2" {{Shading PVI|R|18.3}}
+| [[Steve Montenegro]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[James Taylor (Arizona politician)|James Taylor]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+
+| rowspan="2" | [[Arizona's 30th legislative district|30th]]
+| rowspan="2" {{Shading PVI|R|55.2}}
+| [[Hildy Angius]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+| [[Leo Biasiucci]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Arizona Republican Party|Rep]] 
+|
+|
+|
+|-
+|}
+
+==Detailed results==
+{| id=toc class=toc summary=Contents
+| align=center | [[#District 1|District 1]] • [[#District 2|District 2]] • [[#District 3|District 3]] • [[#District 4|District 4]] • [[#District 5|District 5]] • [[#District 6|District 6]] • [[#District 7|District 7]] • [[#District 8|District 8]] • [[#District 9|District 9]] • [[#District 10|District 10]] • [[#District 11|District 11]] • [[#District 12|District 12]] • [[#District 13|District 13]] • [[#District 14|District 14]] • [[#District 15|District 15]] • [[#District 16|District 16]] • [[#District 17|District 17]] • [[#District 18|District 18]] • [[#District 19|District 19]] • [[#District 20|District 20]] • [[#District 21|District 21]] • [[#District 22|District 22]] • [[#District 23|District 23]] • [[#District 24|District 24]] • [[#District 25|District 25]] • [[#District 26|District 26]] • [[#District 27|District 27]] • [[#District 28|District 28]] • [[#District 29|District 29]] • [[#District 30|District 30]]__NOTOC__
+|}
+
+===District 1===
+
+{{Election box begin no change
+| title = Primary election results <ref>{{Cite web |title=2026 Arizona Primary Results|url=https://azsos.gov/elections/election-information/2026-election-info |access-date=2026-08-09}}</ref>
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Selina Bliss]] (incumbent)
+| votes = 33,391
+| percentage = {{percentage|33391|{{sum|33391|33231|12074}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Quang Nguyen]] (incumbent)
+| votes = 33,231
+| percentage = {{percentage|33231|{{sum|33391|33231|12074}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Shawn Dell Wildman
+| votes = 12,074
+| percentage = {{percentage|12074|{{sum|33391|33231|12074}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|33391|33231|12074}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Sandy Zalecki
+| votes = 17,459
+| percentage = {{percentage|17459|{{sum|17459}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|17459}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 2===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Justin Wilmeth]] (incumbent)
+| votes = 13,407
+| percentage = {{percentage|13407|{{sum|13407|1845}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Paul Carver (Write-in)
+| votes = 1,845
+| percentage = {{percentage|1845|{{sum|13407|1845}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|13407|1845}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Stephanie Simacek]] (incumbent)
+| votes = 14,490
+| percentage = {{percentage|14490|{{sum|14490}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|14490}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 3===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = George Khalaf
+| votes = 23,165
+| percentage = {{percentage|23165|{{sum|23165|18713|18046|8863}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Cody Reim]] (incumbent)
+| votes = 18,713
+| percentage = {{percentage|18713|{{sum|23165|18713|18046|8863}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Jay Schlum
+| votes = 18,046
+| percentage = {{percentage|18046|{{sum|23165|18713|18046|8863}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Thomas M. Walsh II
+| votes = 8,863
+| percentage = {{percentage|8863|{{sum|23165|18713|18046|8863}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|23165|18713|18046|8863}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Julie Gable
+| votes = 18,522
+| percentage = {{percentage|18522|{{sum|18522|14509}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Rick Spargo
+| votes = 14,509
+| percentage = {{percentage|14509|{{sum|18522|14509}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|18522|14509}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[No Labels Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = No Labels Party
+| candidate = John Skirbst (Write-in)
+| votes = 7
+| percentage = {{percentage|7|{{sum|7}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|7}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 4===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Matt Gress]] (incumbent)
+| votes = 20,955
+| percentage = {{percentage|20955|{{sum|20955|15572|9717}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Pamela Carter (Arizona politician)|Pamela Carter]] (incumbent)
+| votes = 15,572
+| percentage = {{percentage|15572|{{sum|20955|15572|9717}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Sandra Christensen
+| votes = 9,717
+| percentage = {{percentage|9717|{{sum|20955|15572|9717}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|20955|15572|9717}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Karen Gresham
+| votes = 20,079
+| percentage = {{percentage|20079|{{sum|20079|18762}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Tammy Caputi
+| votes = 18,762
+| percentage = {{percentage|18762|{{sum|20079|18762}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|20079|18762}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 5===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Sarah Liguori]] (incumbent)
+| votes = 19,718
+| percentage = {{percentage|19718|{{sum|19718|17403}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Aaron Márquez]] (incumbent)
+| votes = 17,403
+| percentage = {{percentage|17403|{{sum|19718|17403}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|19718|17403}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 6===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Mae Peshlakai]] (incumbent)
+| votes = 17,323
+| percentage = {{percentage|17323|{{sum|17323|12067|11452}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Ian Teller
+| votes = 12,067
+| percentage = {{percentage|12067|{{sum|17323|12067|11452}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Angela Maloney
+| votes = 11,452
+| percentage = {{percentage|11452|{{sum|17323|12067|11452}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|17323|12067|11452}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Green Party|Green Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Green Party
+| candidate = Brendan Trachsel (Write-in)
+| votes = 8
+| percentage = {{percentage|8|{{sum|8}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|8}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 7===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Walter Blackman]] (incumbent)
+| votes = 19,404
+| percentage = {{percentage|19404|{{sum|19404|14972|11913|9111}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[David Cook (Arizona politician)|David Cook Sr.]]
+| votes = 14,972
+| percentage = {{percentage|14972|{{sum|19404|14972|11913|9111}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Andrew Costanzo
+| votes = 11,913
+| percentage = {{percentage|11913|{{sum|19404|14972|11913|9111}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Barby Ingle
+| votes = 9,111
+| percentage = {{percentage|9111|{{sum|19404|14972|11913|9111}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|19404|14972|11913|9111}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Samuel Martin
+| votes = 14,308
+| percentage = {{percentage|14308|{{sum|14308}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|14308}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Green Party|Green Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Green Party
+| candidate = [[Richard Grayson (writer)|Richard Grayson]] (Write-in)
+| votes = 1
+| percentage = {{percentage|1|{{sum|1}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|1}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+===District 8===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Donald Hawker
+| votes = 6,883
+| percentage = {{percentage|6883|{{sum|6883}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|6883}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Brian Garcia (politician)|Brian Garcia]] (incumbent)
+| votes = 12,315
+| percentage = {{percentage|12315|{{sum|12315|9015|7629}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Janeen Connolly]] (incumbent)
+| votes = 9,015
+| percentage = {{percentage|9015|{{sum|12315|9015|7629}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Claudia Kline
+| votes = 7,629
+| percentage = {{percentage|7629|{{sum|12315|9015|7629}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|12315|9015|7629}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 9===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Bradley Bettencourt
+| votes = 10,441
+| percentage = {{percentage|10441|{{sum|10441|251}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Sage Stroh (Write-in)
+| votes = 251
+| percentage = {{percentage|251|{{sum|10441|251}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|10441|251}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Lorena Austin]] (incumbent)
+| votes = 11,252
+| percentage = {{percentage|11252|{{sum|11252|9290}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Jacob Martinez
+| votes = 9,290
+| percentage = {{percentage|9290|{{sum|11252|9290}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|11252|9290}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 10===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Justin Olson]] (incumbent)
+| votes = 19,183
+| percentage = {{percentage|19183|{{sum|19183|15086|9303}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = James Rogers
+| votes = 15,086
+| percentage = {{percentage|15086|{{sum|19183|15086|9303}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Ciara Anderson
+| votes = 9,303
+| percentage = {{percentage|9303|{{sum|19183|15086|9303}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|19183|15086|9303}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Helen Hunter
+| votes = 12,862
+| percentage = {{percentage|12862|{{sum|12862|10428|32}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Brian Calaway
+| votes = 10,428
+| percentage = {{percentage|10428|{{sum|12862|10428|32}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Robert Hernandez McDonald Jr. (Write-in)
+| votes = 32
+| percentage = {{percentage|32|{{sum|12862|10428|32}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|12862|10428|32}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[No Labels Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = No Labels Party
+| candidate = David Scott
+| votes = 516
+| percentage = {{percentage|516|{{sum|516}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|516}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 11===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Joseph Charles Dailey
+| votes = 2,946
+| percentage = {{percentage|2946|{{sum|2946|2574}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Cesar Aleman
+| votes = 2,574
+| percentage = {{percentage|2574|{{sum|2946|2574}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|2946|2574}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Oscar De Los Santos]] (incumbent)
+| votes = 11,424
+| percentage = {{percentage|11424|{{sum|11424|10446}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Junelle Cavero]] (incumbent)
+| votes = 10,446
+| percentage = {{percentage|10446|{{sum|11424|10446}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|11424|10446}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 12===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = David Richardson
+| votes = 13,668
+| percentage = {{percentage|13668|{{sum|13668}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|13668}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Stacey Travers]] (incumbent)
+| votes = 18,942
+| percentage = {{percentage|18942|{{sum|18942|18683}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Armando Montero
+| votes = 18,683
+| percentage = {{percentage|18683|{{sum|18942|18683}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|18942|18683}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 13===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Kevin Hartke
+| votes = 15,729
+| percentage = {{percentage|15729|{{sum|15729|12594|7992}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Janet Weninger
+| votes = 12,594
+| percentage = {{percentage|12594|{{sum|15729|12594|7992}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Debra Schinke
+| votes = 7,992
+| percentage = {{percentage|7992|{{sum|15729|12594|7992}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|15729|12594|7992}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Racquel Armstrong
+| votes = 15,298
+| percentage = {{percentage|15298|{{sum|15298|12972}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Jacob Weinberg
+| votes = 12,972
+| percentage = {{percentage|12972|{{sum|15298|12972}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|15298|12972}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 14===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Tyler Farnsworth
+| votes = 17,364
+| percentage = {{percentage|17364|{{sum|17364|15868|8424}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Laurin Hendrix]] (incumbent)
+| votes = 15,868
+| percentage = {{percentage|15868|{{sum|17364|15868|8424}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Jed Lyons
+| votes = 8,424
+| percentage = {{percentage|8424|{{sum|17364|15868|8424}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|17364|15868|8424}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Mary Rose
+| votes = 13,281
+| percentage = {{percentage|13281|{{sum|13281}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|13281}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 15===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Neal Carter (politician)|Neal Carter]] (incumbent)
+| votes = 22,107
+| percentage = {{percentage|22107|{{sum|22107|21212}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Michael Way (politician)|Michael Way]] (incumbent)
+| votes = 21,212
+| percentage = {{percentage|21212|{{sum|22107|21212}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|22107|21212}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 16===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Chris Lopez]] (incumbent)
+| votes = 13,973
+| percentage = {{percentage|13973|{{sum|13973|13205}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Teresa Martinez]] (incumbent)
+| votes = 13,205
+| percentage = {{percentage|13205|{{sum|13973|13205}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|13973|13205}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Julia Gusse
+| votes = 14,511
+| percentage = {{percentage|14511|{{sum|14511}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|14511}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 17===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = John Winchester
+| votes = 21,720
+| percentage = {{percentage|21720|{{sum|21720|21667}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Rachel Keshel]] (incumbent)
+| votes = 21,667
+| percentage = {{percentage|21667|{{sum|21720|21667}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|21720|21667}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Hollace Lyon
+| votes = 24,109
+| percentage = {{percentage|24109|{{sum|24109|23293}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Kevin Volk]] (incumbent)
+| votes = 23,293
+| percentage = {{percentage|23293|{{sum|24109|23293}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|24109|23293}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 18===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Bob Dohse
+| votes = 15,044
+| percentage = {{percentage|15044|{{sum|15044}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|15044}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Nancy Gutierrez (Arizona politician)|Nancy Gutierrez]] (incumbent)
+| votes = 27,096
+| percentage = {{percentage|27096|{{sum|27096|23557}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Chris Mathis]] (incumbent)
+| votes = 23,557
+| percentage = {{percentage|23557|{{sum|27096|23557}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|27096|23557}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 19===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[David Gowan]]
+| votes = 19,490
+| percentage = {{percentage|19490|{{sum|19490|14307|10601}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Lupe Diaz]] (incumbent)
+| votes = 14,307
+| percentage = {{percentage|14307|{{sum|19490|14307|10601}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Cheryl Caswell
+| votes = 10,601
+| percentage = {{percentage|10601|{{sum|19490|14307|10601}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|19490|14307|10601}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Jackie Anderson
+| votes = 13,456
+| percentage = {{percentage|13456|{{sum|13456|13430}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Aiden Swallow
+| votes = 13,430
+| percentage = {{percentage|13430|{{sum|13456|13430}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|13456|13430}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 20===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Katherine Weasel (Write-in)
+| votes = 204
+| percentage = {{percentage|204|{{sum|204}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|204}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Sally Ann Gonzales]]
+| votes = 12,532
+| percentage = {{percentage|12532|{{sum|12532|12240|7290|6059}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Betty Villegas]] (incumbent)
+| votes = 12,240
+| percentage = {{percentage|12240|{{sum|12532|12240|7290|6059}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Genoveva Diaz
+| votes = 7,290
+| percentage = {{percentage|7290|{{sum|12532|12240|7290|6059}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Ben Koehler
+| votes = 6,059
+| percentage = {{percentage|6059|{{sum|12532|12240|7290|6059}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|12532|12240|7290|6059}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 21===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Christopher Kibbey
+| votes = 7,830
+| percentage = {{percentage|7830|{{sum|7830}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|7830}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Consuelo Hernandez (politician)|Consuelo Hernandez]] (incumbent)
+| votes = 10,205
+| percentage = {{percentage|10205|{{sum|10205|8677|8395|6976}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Miranda Lopez
+| votes = 8,677
+| percentage = {{percentage|8677|{{sum|10205|8677|8395|6976}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Stephanie Stahl Hamilton]] (incumbent)
+| votes = 8,395
+| percentage = {{percentage|8395|{{sum|10205|8677|8395|6976}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Maritza Higuera
+| votes = 6,976
+| percentage = {{percentage|6976|{{sum|10205|8677|8395|6976}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|10205|8677|8395|6976}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 22===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Blaine Griffin Sr. (Write-in)
+| votes = 118
+| percentage = {{percentage|118|{{sum|118|116}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Diana Jones (Write-in)
+| votes = 116
+| percentage = {{percentage|116|{{sum|118|116}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|118|116}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Elda Luna-Nájera]] (incumbent)
+| votes = 5,682
+| percentage = {{percentage|5682|{{sum|5682|5392|4846|1898|1597}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Betsy Munoz
+| votes = 5,392
+| percentage = {{percentage|5392|{{sum|5682|5392|4846|1898|1597}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Veronica Bejarano-Malone
+| votes = 4,846
+| percentage = {{percentage|4846|{{sum|5682|5392|4846|1898|1597}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Steven Chapman
+| votes = 1,898
+| percentage = {{percentage|1898|{{sum|5682|5392|4846|1898|1597}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Gwen Johnston
+| votes = 1,597
+| percentage = {{percentage|1597|{{sum|5682|5392|4846|1898|1597}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|5682|5392|4846|1898|1597}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 23===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Michele Peña]] (incumbent)
+| votes = 6,908
+| percentage = {{percentage|6908|{{sum|6908|6077}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Gary Snyder
+| votes = 6,077
+| percentage = {{percentage|6077|{{sum|6908|6077}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|6908|6077}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Mariana Sandoval]] (incumbent)
+| votes = 8,546
+| percentage = {{percentage|8546|{{sum|8546|5719|4096|3976}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Emilia Cortez
+| votes = 5,719
+| percentage = {{percentage|5719|{{sum|8546|5719|4096|3976}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Juan Manuel Guerrero
+| votes = 4,096
+| percentage = {{percentage|4096|{{sum|8546|5719|4096|3976}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Naomi Miguel
+| votes = 3,976
+| percentage = {{percentage|3976|{{sum|8546|5719|4096|3976}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|8546|5719|4096|3976}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 24===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Delores McLaughlin
+| votes = 3,987
+| percentage = {{percentage|3987|{{sum|3987}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|3987}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Alberto Flores
+| votes = 7,468
+| percentage = {{percentage|7468|{{sum|7468|6930|2666|1628}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Lisbeth Arescurenaga
+| votes = 6,930
+| percentage = {{percentage|6930|{{sum|7468|6930|2666|1628}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Lydia Hernandez]] (incumbent)
+| votes = 2,666
+| percentage = {{percentage|2666|{{sum|7468|6930|2666|1628}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Rosa Cantu
+| votes = 1,628
+| percentage = {{percentage|1628|{{sum|7468|6930|2666|1628}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|7468|6930|2666|1628}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 25===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Michael Carbone]] (incumbent)
+| votes = 18,931
+| percentage = {{percentage|18931|{{sum|18931|16758}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Nick Kupper]] (incumbent)
+| votes = 16,758
+| percentage = {{percentage|16758|{{sum|18931|16758}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|18931|16758}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Tiffany Byrne
+| votes = 11,357
+| percentage = {{percentage|11357|{{sum|11357}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|11357}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 26===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Frank Roberts
+| votes = 2,639
+| percentage = {{percentage|2639|{{sum|2639|2448}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Jonathan McKenna
+| votes = 2,448
+| percentage = {{percentage|2448|{{sum|2639|2448}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|2639|2448}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Cesar Aguilar]] (incumbent)
+| votes = 7,242
+| percentage = {{percentage|7242|{{sum|7242|6040}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = [[Quantá Crews]] (incumbent)
+| votes = 6,040
+| percentage = {{percentage|6040|{{sum|7242|6040}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|7242|6040}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Green Party|Green Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Green Party
+| candidate = Hector Gomez
+| votes = 10
+| percentage = {{percentage|10|{{sum|10}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|10}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 27===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Lisa Fink]] (incumbent)
+| votes = 13,796
+| percentage = {{percentage|13796|{{sum|13796|12442}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Tony Rivero]] (incumbent)
+| votes = 12,442
+| percentage = {{percentage|12442|{{sum|13796|12442}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|13796|12442}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Deborah Howard
+| votes = 12,510
+| percentage = {{percentage|12510|{{sum|12510}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|12510}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 28===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Beverly Pingerelli]] (incumbent)
+| votes = 25,694
+| percentage = {{percentage|25694|{{sum|25694|23982|11819}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[David Livingston (politician)|David Livingston]] (incumbent)
+| votes = 23,982
+| percentage = {{percentage|23982|{{sum|25694|23982|11819}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Heather Rooks
+| votes = 11,819
+| percentage = {{percentage|11819|{{sum|25694|23982|11819}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|25694|23982|11819}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Barbara Fike
+| votes = 15,901
+| percentage = {{percentage|15901|{{sum|15901|13352}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Marc Graham
+| votes = 13,352
+| percentage = {{percentage|13352|{{sum|15901|13352}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|15901|13352}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 29===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[Steve Montenegro]] (incumbent)
+| votes = 18,695
+| percentage = {{percentage|18695|{{sum|18695|16747}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = [[James Taylor (Arizona politician)|James Taylor]] (incumbent)
+| votes = 16,747
+| percentage = {{percentage|16747|{{sum|18695|16747}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|18695|16747}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Christine Scianna
+| votes = 14,068
+| percentage = {{percentage|14068|{{sum|14068}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|14068}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+
+===District 30===
+
+{{Election box begin no change
+| title = Primary election results
+}}
+|-
+!colspan="5"|[[Arizona Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Mike Gannuscio
+| votes = 21,146
+| percentage = {{percentage|21146|{{sum|21146|17903|12267|6565|3787}}|2|pad=yes}}
+}}
+{{Election box winning candidate with party link no change
+| party = Arizona Republican Party
+| candidate = David Rose
+| votes = 17,903
+| percentage = {{percentage|17903|{{sum|21146|17903|12267|6565|3787}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Grace Hecht
+| votes = 12,267
+| percentage = {{percentage|12267|{{sum|21146|17903|12267|6565|3787}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Catherine Lopez-Rajaniemi
+| votes = 6,565
+| percentage = {{percentage|6565|{{sum|21146|17903|12267|6565|3787}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Arizona Republican Party
+| candidate = Caroline Strecker
+| votes = 3,787
+| percentage = {{percentage|3787|{{sum|21146|17903|12267|6565|3787}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|21146|17903|12267|6565|3787}}
+| percentage = 100%
+}}
+|-
+!colspan="5"|[[Arizona Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change
+| party = Arizona Democratic Party
+| candidate = Brian McMahan
+| votes = 7,975
+| percentage = {{percentage|7975|{{sum|7975}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|7975}}
+| percentage = 100%
+}}
+{{Election box end}}
+
+==References==
+{{Reflist}}
+
+{{2026 United States elections}}
+
+[[Category:2026 Arizona elections|House]]
+[[Category:2026 state legislature elections in the United States|Arizona House]]

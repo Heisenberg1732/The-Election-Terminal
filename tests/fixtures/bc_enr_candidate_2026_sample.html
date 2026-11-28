@@ -1,0 +1,921 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> - Event Night Reporting</title>
+    <base href="https://electionsbcenr.blob.core.windows.net/electionsbcenr/" />
+
+    <link href="/ENR_Prod_MVC/Content/css?v=oG0yXyeHRFIX8atIyj_IKAPNqNYnwJIOoVYAPNlLPaI1" rel="stylesheet"/>
+
+    
+
+    <link href="/ENR_Prod_MVC/Content/navigation-bar.css" rel="stylesheet"/>
+
+
+    <!--This is for Azure since bundling is not working from that URL
+
+
+    <!-- Common base URL for scripts and styles -->
+
+
+
+
+    <!-- Individual script links for ~/bundles/jquery -->
+    
+    
+    
+    
+
+    <!-- Individual script links for ~/bundles/jqueryval -->
+    
+    
+
+    <!-- Individual script link for ~/bundles/modernizr -->
+    
+
+    <!-- Individual script link for ~/bundles/bootstrap -->
+    
+
+    <!-- Individual script link for replaceCanName -->
+    
+
+    <style>
+
+    
+            @font-face {
+                font-family: 'BcSans';
+                src: url('https://electionsbcenr.blob.core.windows.net/electionsbcenr/BcSansFont_Web/2023_01_01_BCSans-Regular_2f.otf') format('opentype');
+            }
+    
+     @font-face {
+         font-family: 'BebasNeue Bold';
+         src: url('https://electionsbcenr.blob.core.windows.net/electionsbcenr/BebasNeue/BebasNeue-Bold.otf') format('opentype');
+     }
+
+
+
+
+    </style>
+
+    <!-- Individual style links for ~/Content/css -->
+    <link href="https://electionsbcenr.blob.core.windows.net/electionsbcenr/Content/bootstrap.css" rel="stylesheet" />
+    <link href="https://electionsbcenr.blob.core.windows.net/electionsbcenr/Content/starter.css" rel="stylesheet" />
+    <link href="https://electionsbcenr.blob.core.windows.net/electionsbcenr/Content/Site.css" rel="stylesheet" />
+    <link href="https://electionsbcenr.blob.core.windows.net/electionsbcenr/Content/navigation-bar.css" rel="stylesheet" />
+
+
+
+<meta http-equiv="refresh" content="180"></head>
+<body>
+    <header class="bg-white" style="padding: 1rem; border-bottom:10px solid #DB282E">
+        <div class="hcontainer bg-white row" style="display: flex; justify-content: space-between; align-items: center;">
+
+            <div style="font-size: 2rem; " class="col-sm-9 col-9 order-md-1 order-2 ">
+                <h3 id="eventFullName" class="" style="font-size: 4rem; margin-bottom: 0; font-weight: bold; font-family: 'BebasNeue Bold'; text-transform: uppercase;padding-left:2.5rem;">2026 Provincial General Election</h3>
+            </div>
+
+            <div id="div1" style="padding: .5rem; text-align: center;" class="col-sm-3 col-3 order-md-2 order-1">
+                <div style="margin-bottom: 1rem;">
+                    <a href="http://elections.bc.ca/" class="image-link bg-white" target="_blank">
+                        <img src="https://electionsbcenr.blob.core.windows.net/electionsbcenr/Images/EBC_logo.png" alt="Home" class="logo" style="max-width: 100%;width:80%" />
+                        <img src="https://electionsbcenr.blob.core.windows.net/electionsbcenr/Images/_logo_mobile.png" alt="Mobile Screen Image" class="logo-mobile" style="" />
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+    
+
+
+<div class="container body-content">
+    
+
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+<style>
+    /* Add styling for the pinned rows */
+    .pinned td {
+        background-color: #d6eaf8; /* You can adjust the background color */
+    }
+
+    .push-right {
+        margin-left: auto;
+        width: 25rem;
+        text-align:right;
+    }
+</style>
+
+
+
+<div id="divViewStart">
+    <div class="row justify-content-center" id="divTotals">
+        <div class="box col-lg-3 col-md-4 col-sm-6 col-5">
+            <div class="content">
+                <div class="main-line">
+                        INITIAL COUNT
+
+                </div>
+                <div class="icon tick-mark">
+                    <i class="fas fa-circle"></i>
+                </div>
+            </div>
+            <div class="small-line">In Progress</div>
+        </div>
+
+        <div class="box col-lg-3 col-md-4 col-sm-6 col-5">
+            <div class="content">
+                <div class="main-line">FINAL COUNT</div>
+                <div class="icon cross-mark">
+                    <i class="fas fa-circle"></i>
+                </div>
+            </div>
+            <div class="small-line">November 6, 2026</div>
+        </div>
+
+        <div class="push-right">
+            <div class="content">
+                As of October 24, 2026 22:07 PST<br />
+                Results update automatically every 3 minutes.
+            </div>
+        </div>
+
+        <div class="row">
+            <p>Initial count is in progress.<br/>
+<strong>Results reported on election night are preliminary.</strong>
+<br/><br/>
+Most ballots are counted on election night, including:</p>
+<p style='margin: 0 0 0 40px; text-indent: -15px; margin-top: -1rem;'>&#8226;&nbsp;All ballots cast at district electoral offices and advance voting places</p>
+<p style='margin: 0 0 0 40px; text-indent: -15px;'>&#8226;&nbsp;All ballots cast at assigned voting places on Final Voting Day</p>
+<p style='margin: 0 0 0 40px; text-indent: -15px;'>&#8226;&nbsp;In-district ballots cast at special voting opportunities</p>
+<p>
+<br/>
+Ballots not counted on election night include:</p>
+<p style='margin: 0 0 0 40px; text-indent: -15px;margin-top: -1rem;'>&#8226;&nbsp;Vote-by-mail ballots</p>
+<p style='margin: 0 0 0 40px; text-indent: -15px;'>&#8226;&nbsp;Assisted telephone voting ballots</p>
+<p style='margin: 0 0 0 40px; text-indent: -15px;'>&#8226;&nbsp;Absentee ballots cast at special voting opportunities</p>
+<p style='margin: 0 0 0 40px; text-indent: -15px;'>&#8226;&nbsp;Absentee ballots cast on Final Voting Day</p>
+<p>
+<br/>
+These ballots are counted about two weeks after election day. Elections BC conducts additional integrity checks on these ballots to ensure that only eligible voters vote, and that they only vote once.<br/>
+<p>Read more about <a  style='display:inline !important;' href='https://electionsbcenr.blob.core.windows.net/electionsbcenr/counting-processes.pdf' target='_blank'>counting processes</a>.
+ </p></p>
+            <p></p>
+        </div>
+
+
+
+
+
+
+        <!--<div>-->
+        <!--Common table-->
+        <!--<label for="partySelection" style="vertical-align:top;">Select Party:</label>
+        <select id="partySelection" style="width:34rem;text-align:center;" multiple onchange="filterTableByParty(this)">
+                    <option value="BC Green Party" style="background-color: #808080">BC Green Party</option>
+                    <option value="BC NDP" style="background-color: #808080">BC NDP</option>
+                    <option value="Conservative Party" style="background-color: #808080">Conservative Party</option>
+                    <option value="CWP" style="background-color: #808080">CWP</option>
+                    <option value="CentreBC" style="background-color: #808080">CentreBC</option>
+                    <option value="Christian Heritage Party of B.C." style="background-color: #808080">Christian Heritage Party of B.C.</option>
+                    <option value="Communist Party of BC" style="background-color: #808080">Communist Party of BC</option>
+                    <option value="Freedom Party of BC" style="background-color: #808080">Freedom Party of BC</option>
+                    <option value="Libertarian" style="background-color: #808080">Libertarian</option>
+                    <option value="OneBC" style="background-color: #808080">OneBC</option>
+                    <option value="Independent" style="background-color: #808080">Independent</option>
+                    <option value="Other" style="background-color: #808080">Other</option>
+        </select>
+    </div>-->
+        
+        <div class="content">
+                <div id="partyTableContainer">
+                    <br />
+                    <table border="1" style="">
+                        <thead>
+                            <tr>
+                                <th class="col-sm-3">Party</th>
+                                <th colspan="2" class="col-sm-5" style="text-align:center">Electoral Districts Leading</th>
+                                <th style="text-align:center" align="center" class="col-sm-2">Total Votes</th>
+                                <th style="text-align:center" align="center" class="col-sm-2">% of Vote</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="partyTableBody">
+                                                        <tr data-party="BC Green Party" class="visible-row">
+                                                            <td>
+                                                                BC Green Party
+                                                            </td>
+                                                            <td class="col-sm-4">
+                                                                <div class="bar" style="width: 4.3010752688172px;background-color: #009A44"></div>
+
+                                                                
+
+
+                                                            </td>
+                                                            <td style="text-align:center" lass="col-sm-1">2</td>
+                                                            <td style="text-align:center">
+
+                                                                164,715
+                                                            </td>
+                                                            
+                                                            <td style="text-align:center">
+
+                                                                10.99 <span>%</span>
+                                                            </td>
+
+
+                                                        </tr>
+                                                        <tr data-party="BC NDP" class="visible-row">
+                                                            <td>
+                                                                BC NDP
+                                                            </td>
+                                                            <td class="col-sm-4">
+                                                                <div class="bar" style="width: 62.3655913978495px;background-color: #ff6633"></div>
+
+                                                                
+
+
+                                                            </td>
+                                                            <td style="text-align:center" lass="col-sm-1">29</td>
+                                                            <td style="text-align:center">
+
+                                                                565,574
+                                                            </td>
+                                                            
+                                                            <td style="text-align:center">
+
+                                                                37.74 <span>%</span>
+                                                            </td>
+
+
+                                                        </tr>
+                                                        <tr data-party="Conservative Party" class="visible-row">
+                                                            <td>
+                                                                Conservative Party
+                                                            </td>
+                                                            <td class="col-sm-4">
+                                                                <div class="bar" style="width: 133.333333333333px;background-color: #004AAD"></div>
+
+                                                                
+
+
+                                                            </td>
+                                                            <td style="text-align:center" lass="col-sm-1">62</td>
+                                                            <td style="text-align:center">
+
+                                                                716,316
+                                                            </td>
+                                                            
+                                                            <td style="text-align:center">
+
+                                                                47.80 <span>%</span>
+                                                            </td>
+
+
+                                                        </tr>
+                                                        <tr data-party="CWP" class="hidden-row">
+                                                            <td>
+                                                                CWP
+                                                            </td>
+                                                            <td class="col-sm-4">
+                                                                <div class="bar" style="width: 0px;background-color: #808080"></div>
+
+                                                                
+
+
+                                                            </td>
+                                                            <td style="text-align:center" lass="col-sm-1">0</td>
+                                                            <td style="text-align:center">
+
+                                                                242
+                                                            </td>
+                                                            
+                                                            <td style="text-align:center">
+
+                                                                0.02 <span>%</span>
+                                                            </td>
+
+
+                                                        </tr>
+                                                        <tr data-party="CentreBC" class="hidden-row">
+                                                            <td>
+                                                                CentreBC
+                                                            </td>
+                                                            <td class="col-sm-4">
+                                                                <div class="bar" style="width: 0px;background-color: #808080"></div>
+
+                                                                
+
+
+                                                            </td>
+                                                            <td style="text-align:center" lass="col-sm-1">0</td>
+                                                            <td style="text-align:center">
+
+                                                                23,414
+                                                            </td>
+                                                            
+                                                            <td style="text-align:center">
+
+                                                                1.56 <span>%</span>
+                                                            </td>
+
+
+                                                        </tr>
+                                                        <tr data-party="Christian Heritage Party of B.C." class="hidden-row">
+                                                            <td>
+                                                                Christian Heritage Party of B.C.
+                                                            </td>
+                                                            <td class="col-sm-4">
+                                                                <div class="bar" style="width: 0px;background-color: #808080"></div>
+
+                                                                
+
+
+                                                            </td>
+                                                            <td style="text-align:center" lass="col-sm-1">0</td>
+                                                            <td style="text-align:center">
+
+                                                                331
+                                                            </td>
+                                                            
+                                                            <td style="text-align:center">
+
+                                                                0.02 <span>%</span>
+                                                            </td>
+
+
+                                                        </tr>
+                                                        <tr data-party="Communist Party of BC" class="hidden-row">
+                                                            <td>
+                                                                Communist Party of BC
+                                                            </td>
+                                                            <td class="col-sm-4">
+                                                                <div class="bar" style="width: 0px;background-color: #808080"></div>
+
+                                                                
+
+
+                                                            </td>
+                                                            <td style="text-align:center" lass="col-sm-1">0</td>
+                                                            <td style="text-align:center">
+
+                                                                480
+                                                            </td>
+                                                            
+                                                            <td style="text-align:center">
+
+                                                                0.03 <span>%</span>
+                                                            </td>
+
+
+                                                        </tr>
+                                                        <tr data-party="Freedom Party of BC" class="hidden-row">
+                                                            <td>
+                                                                Freedom Party of BC
+                                                            </td>
+                                                            <td class="col-sm-4">
+                                                                <div class="bar" style="width: 0px;background-color: #808080"></div>
+
+                                                                
+
+
+                                                            </td>
+                                                            <td style="text-align:center" lass="col-sm-1">0</td>
+                                                            <td style="text-align:center">
+
+                                                                127
+                                                            </td>
+                                                            
+                                                            <td style="text-align:center">
+
+                                                                0.01 <span>%</span>
+                                                            </td>
+
+
+                                                        </tr>
+                                                        <tr data-party="Libertarian" class="hidden-row">
+                                                            <td>
+                                                                Libertarian
+                                                            </td>
+                                                            <td class="col-sm-4">
+                                                                <div class="bar" style="width: 0px;background-color: #808080"></div>
+
+                                                                
+
+
+                                                            </td>
+                                                            <td style="text-align:center" lass="col-sm-1">0</td>
+                                                            <td style="text-align:center">
+
+                                                                986
+                                                            </td>
+                                                            
+                                                            <td style="text-align:center">
+
+                                                                0.07 <span>%</span>
+                                                            </td>
+
+
+                                                        </tr>
+                                                        <tr data-party="OneBC" class="hidden-row">
+                                                            <td>
+                                                                OneBC
+                                                            </td>
+                                                            <td class="col-sm-4">
+                                                                <div class="bar" style="width: 0px;background-color: #808080"></div>
+
+                                                                
+
+
+                                                            </td>
+                                                            <td style="text-align:center" lass="col-sm-1">0</td>
+                                                            <td style="text-align:center">
+
+                                                                21,811
+                                                            </td>
+                                                            
+                                                            <td style="text-align:center">
+
+                                                                1.46 <span>%</span>
+                                                            </td>
+
+
+                                                        </tr>
+                                                        <tr data-party="Independent" class="hidden-row">
+                                                            <td>
+                                                                Independent
+                                                            </td>
+                                                            <td class="col-sm-4">
+                                                                <div class="bar" style="width: 0px;background-color: #808080"></div>
+
+                                                                
+
+
+                                                            </td>
+                                                            <td style="text-align:center" lass="col-sm-1">0</td>
+                                                            <td style="text-align:center">
+
+                                                                2,716
+                                                            </td>
+                                                            
+                                                            <td style="text-align:center">
+
+                                                                0.18 <span>%</span>
+                                                            </td>
+
+
+                                                        </tr>
+                                                        <tr data-party="Other" class="hidden-row">
+                                                            <td>
+                                                                Unaffiliated
+                                                            </td>
+                                                            <td class="col-sm-4">
+                                                                <div class="bar" style="width: 0px;background-color: #808080"></div>
+
+                                                                
+
+
+                                                            </td>
+                                                            <td style="text-align:center" lass="col-sm-1">0</td>
+                                                            <td style="text-align:center">
+
+                                                                1,805
+                                                            </td>
+                                                            
+                                                            <td style="text-align:center">
+
+                                                                0.12 <span>%</span>
+                                                            </td>
+
+
+                                                        </tr>
+
+                        </tbody>
+                            <tr id="viewMoreRow">
+                                <td colspan="6">
+                                    <button id="viewMoreButton">View More</button>
+                                </td>
+                            </tr>
+                    </table>
+                    <br />
+
+
+                </div>
+            <!---->
+        </div>
+        
+        <div class="row justify-content-center" style="padding:10px;" id="divInfoTable">
+            <div class="box col-md-3 col-12" style="margin:0px;">
+                <div class="content">
+                    <div class="main-line">84.12%</div>
+                </div>
+                <div class="small-line">Of ballot boxes reporting</div>
+            </div>
+
+            <div class="box col-md-3 col-12" style="margin:0px;">
+                <div class="content">
+                    <div class="main-line">40.19%</div>
+                </div>
+                <div class="small-line">Preliminary Voter Turnout</div>
+            </div>
+
+            <div class="box col-md-3 col-12" style="margin:0px;">
+                <div class="content">
+                    <div class="main-line">1,502,272</div>
+                </div>
+                <div class="small-line">Total Votes Considered</div>
+            </div>
+
+            <div class="box col-md-3 col-12" style="margin:0px;">
+                <div class="content">
+                    <div class="main-line">3,738,182</div>
+                </div>
+                <div class="small-line">Registered voters as of October 14, 2026</div>
+            </div>
+        </div>
+        <style>
+            .bar {
+                height: 20px; /* Set the height of the bar */
+                /*border: 1px solid #2980b9;*/ /* Add a border for visual distinction */
+                margin-top: 5px; /* Add some margin for spacing between bars */
+            }
+
+            .visible-row {
+                display: table-row;
+            }
+
+            .hidden-row {
+                display: none;
+            }
+        </style>
+        
+
+    </div>
+</div>
+<br />
+<style>
+    #divHeader #mainNavbar {
+        display: flex;
+        align-items: center;
+        width: 100%;
+        gap: 1rem;
+    }
+
+    #divHeader #searchContainer {
+        margin-left: auto;
+    }
+
+    #divHeader .search-box-wrapper {
+        position: relative;
+        display: inline-block;
+    }
+
+    #divHeader #searchBox {
+        padding: 8px 34px 8px 12px;
+        width: 320px;
+        max-width: 100%;
+        font-size: 1rem;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+        box-sizing: border-box;
+    }
+
+    #divHeader #clearSearch {
+        position: absolute;
+        right: 6px;
+        top: 50%;
+        transform: translateY(-50%);
+        background: none;
+        border: none;
+        font-size: 1rem;
+        line-height: 1;
+        cursor: pointer;
+        color: #555;
+        padding: 4px 6px;
+    }
+
+    @media (max-width: 768px) {
+        #divHeader .container {
+            width: 100%;
+            max-width: 100%;
+            padding-left: 12px;
+            padding-right: 12px;
+        }
+
+        #divHeader #mainNavbar {
+            flex-wrap: wrap;
+        }
+
+        #divHeader #searchContainer {
+            margin-left: 0;
+            width: 100%;
+        }
+
+        #divHeader .search-box-wrapper {
+            display: block;
+            width: 100%;
+        }
+
+        #divHeader #searchBox {
+            width: 100%;
+        }
+    }
+</style>
+<nav id="divHeader" class="navbar navbar-expand navbar-light" style="">
+    <div class="container">
+        
+
+        <!-- Add Azure Links Here-->
+        <div class="" id="mainNavbar">
+            <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" style="background-color: #da282e;" href="https://results.elections.bc.ca/Results_11684_GE-2026-10-24_Candidate.html">Results by Candidate</a></li>
+                        <li class="nav-item"><a class="nav-link" href="https://results.elections.bc.ca/Results_11684_GE-2026-10-24_Party.html">Results by Party</a></li>
+
+            </ul>
+
+            <div id="searchContainer">
+                <div class="search-box-wrapper">
+                    <input type="text" id="searchBox" placeholder="Search by Electoral District or Candidate" aria-label="Search by Electoral District or Candidate" autocomplete="off" />
+                    <button type="button" id="clearSearch" aria-label="Clear search">X</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+<br />
+<br />
+
+<!DOCTYPE html>
+<html>
+<head>
+
+    <title>Candidate Report View</title>
+    <style>
+        #searchContainer {
+            margin: 10px 0;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .search-box-wrapper {
+            position: relative;
+            display: inline-block;
+        }
+
+        #searchBox {
+            padding: 8px 34px 8px 12px;
+            width: 360px;
+            max-width: 100%;
+            font-size: 1rem;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        #clearSearch {
+            position: absolute;
+            right: 6px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            font-size: 1rem;
+            line-height: 1;
+            cursor: pointer;
+            color: #555;
+            padding: 4px 6px;
+        }
+
+        @media (max-width: 768px) {
+            #resultsWrapper {
+                display: flex;
+                flex-direction: column;
+            }
+
+            #resultsWrapper .content {
+                order: 1;
+            }
+
+            #searchContainer {
+                order: 2;
+                justify-content: flex-start;
+            }
+        }
+    </style>
+<meta http-equiv="refresh" content="180"></head>
+<body>
+    <div id="resultsWrapper">
+    <div class="content" style=" overflow-x: auto; ">
+        <table id="tblReport">
+            <thead>
+                <tr>
+                    <th>Electoral District</th>
+                    <th>Candidate's Ballot Name</th>
+                    <th>Affiliation</th>
+                    <th>Total Votes</th>
+                    <th>% of Votes</th>
+                </tr>
+            </thead>
+            <tbody>
+
+
+                        <tr data-ed="Abbotsford-Mission" data-index=1>
+                            <td>
+                                        <b> Abbotsford-Mission</b>
+                            </td>
+
+                            <td data-canname="Pam Alexis">Pam Alexis</td>
+                            <td>BC NDP</td>
+                            <td style="text-align:right">7,429</td>
+                            <td style="text-align:right">35.94%</td>
+                        </tr>
+                        <tr data-ed="Abbotsford-Mission" data-index=2>
+                            <td>
+                            </td>
+
+                            <td data-canname="Virender Dass">Virender Dass</td>
+                            <td>OneBC</td>
+                            <td style="text-align:right">525</td>
+                            <td style="text-align:right">2.54%</td>
+                        </tr>
+                        <tr data-ed="Abbotsford-Mission" data-index=3>
+                            <td>
+                            </td>
+
+                            <td data-canname="Lakhwinder Jhaj">Lakhwinder Jhaj</td>
+                            <td>CentreBC</td>
+                            <td style="text-align:right">726</td>
+                            <td style="text-align:right">3.51%</td>
+                        </tr>
+                        <tr data-ed="Abbotsford-Mission" data-index=4>
+                            <td>
+                            </td>
+
+                            <td data-canname="Darryl Kropp">Darryl Kropp</td>
+                            <td>Conservative Party</td>
+                            <td style="text-align:right">11,655</td>
+                            <td style="text-align:right">56.38%</td>
+                        </tr>
+                        <tr data-ed="Abbotsford-Mission" data-index=5>
+                            <td>
+                            </td>
+
+                            <td data-canname="Jeff Monds">Jeff Monds</td>
+                            <td>Libertarian</td>
+                            <td style="text-align:right">294</td>
+                            <td style="text-align:right">1.42%</td>
+                        </tr>
+                            <!-- Total of valid votes and total of % popular vote-->
+            <tr data-ed="Abbotsford-Mission" data-index=6>
+
+
+                <td></td>
+                <td>Total Valid Votes</td>
+                <td></td>
+                <td style="text-align:right;font-weight:bold;">20,629</td>
+                 <td style="text-align: right;font-weight:bold;">99.80%</td>
+
+            </tr>
+                            <!-- Rejected votes row -->
+            <tr data-ed="Abbotsford-Mission" data-index=6>
+                <td></td>
+                <td>Rejected Ballots*</td>
+                <td></td>
+                <td style="text-align:right;">42</td>
+                <td style="text-align:right;">0.20%</td>
+            </tr>
+                            <!-- Total considered votes row -->
+            <tr data-ed="Abbotsford-Mission" data-index=6>
+                <td></td>
+                <td>Total Considered Votes</td>
+                <td></td>
+                <td style="text-align:right;font-weight:bold;">20,671</td>
+                 <td style="text-align: right;font-weight:bold;">100%</td>
+            </tr>
+                                <!-- Insert a new e row before starting a new district for ballot boxes reporting totals  -->
+                                <tr style="border:none;" data-ed="Abbotsford-Mission" data-index=7>
+
+
+                                    <td colspan="5" style="border-bottom: none; border-top: none;">Advance voting ballot boxes | 5 of 5 reported (Not Verified)</td>
+
+                                </tr>
+                                <tr style="border-bottom:5px solid black" data-ed="Abbotsford-Mission" data-index=8>
+                                    <td colspan="5" style="border-bottom: none; border-top: none; ">Final Voting Day ballot boxes | 75 of 75 reported (Not Verified)</td>
+                                </tr>
+                        <tr data-ed="Abbotsford South" data-index=9>
+                            <td>
+                                        <b> Abbotsford South</b>
+                            </td>
+
+                            <td data-canname="Leah Ballantyne">Leah Ballantyne</td>
+                            <td>BC NDP</td>
+                            <td style="text-align:right">4,668</td>
+                            <td style="text-align:right">29.99%</td>
+                        </tr>
+                        <tr data-ed="Abbotsford South" data-index=10>
+                            <td>
+                            </td>
+
+                            <td data-canname="Bruce Banman">Bruce Banman</td>
+                            <td>Conservative Party</td>
+                            <td style="text-align:right">9,852</td>
+                            <td style="text-align:right">63.29%</td>
+                        </tr>
+                        <tr data-ed="Abbotsford South" data-index=11>
+                            <td>
+                            </td>
+
+                            <td data-canname="Robin Roy">Robin Roy</td>
+                            <td>OneBC</td>
+                            <td style="text-align:right">1,002</td>
+                            <td style="text-align:right">6.44%</td>
+                        </tr>
+                            <!-- Total of valid votes and total of % popular vote-->
+            <tr data-ed="Abbotsford South" data-index=12>
+
+
+                <td></td>
+                <td>Total Valid Votes</td>
+                <td></td>
+                <td style="text-align:right;font-weight:bold;">15,522</td>
+                 <td style="text-align: right;font-weight:bold;">99.71%</td>
+
+            </tr>
+                            <!-- Rejected votes row -->
+            <tr data-ed="Abbotsford South" data-index=12>
+                <td></td>
+                <td>Rejected Ballots*</td>
+                <td></td>
+                <td style="text-align:right;">45</td>
+                <td style="text-align:right;">0.29%</td>
+            </tr>
+                            <!-- Total considered votes row -->
+            <tr data-ed="Abbotsford South" data-index=12>
+                <td></td>
+                <td>Total Considered Votes</td>
+                <td></td>
+                <td style="text-align:right;font-weight:bold;">15,567</td>
+                 <td style="text-align: right;font-weight:bold;">100%</td>
+            </tr>
+                                <!-- Insert a new e row before starting a new district for ballot boxes reporting totals  -->
+                                <tr style="border:none;" data-ed="Abbotsford South" data-index=13>
+
+
+                                    <td colspan="5" style="border-bottom: none; border-top: none;">Advance voting ballot boxes | 2 of 4 reported (Not Verified)</td>
+
+                                </tr>
+                                <tr style="border-bottom:5px solid black" data-ed="Abbotsford South" data-index=14>
+                                    <td colspan="5" style="border-bottom: none; border-top: none; ">Final Voting Day ballot boxes | 70 of 71 reported (Not Verified)</td>
+                                </tr>
+                        </tbody>
+        </table>
+    </div>
+    </div>
+
+    
+
+</body>
+</html>
+
+
+
+    
+    <div style="padding-left:20px;">
+        <p style="font-size:small;">*Rejected ballots are ballots that cannot be counted because they were not marked clearly for one candidate.</p>
+        <br />
+        <br />
+        		
+			<span><strong>List of Political Party Abbreviations</strong></span>
+            <ul>
+              <li><strong>NDP         </strong>       BC NDP</li>
+              <li><strong>BCG          </strong>       BC Green Party</li>
+              <li><strong>CP              </strong>       Conservative Party</li>
+              <li><strong>OTHER    </strong>       Parties not listed individually are grouped in the "OTHER" category above: 
+                 CentreBC, Christian Heritage Party of BC, Communist Party of BC, CWP, Freedom Party of BC, Libertarian, OneBC.
+				 The "OTHER" category also includes Independent and Unaffiliated candidates.               
+              </li>
+            </ul>
+
+    </div>
+   
+</div>
+<footer>
+    <div style="padding:20px;" class="container row">
+        <div class="col-md-8" >
+            <a href="http://elections.bc.ca/" target="_blank">
+                <img src="images/footerLogo.png" class="ebcLogo" alt="Elections BC logo">
+            </a>
+           
+        </div>
+        <div class="col-md-4 pull-right">
+            <span style="margin-top: 10px; vertical-align: -webkit-baseline-middle; font-size: clamp(0.7rem, 1vw + 0.5rem, 1.2rem);" >Copyright © 2026 Elections BC</span>
+        </div>
+       
+    </div>
+</footer>
+
+
+   
+    
+    
+</body>
+</html>

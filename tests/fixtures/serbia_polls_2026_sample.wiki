@@ -1,0 +1,154 @@
+<!-- the 2026 section of the real Wikipedia page, fetched 2026-10-14 -->
+=== 2026 ===
+{| class="wikitable" style="text-align:center; font-size:85%; line-height:16px; margin-bottom:0"
+! rowspan="4"| Polling firm
+! rowspan="4"| Date of publication
+! rowspan="4"| Sample size
+! rowspan="3"| [[Serbia Must Not Stop|SNS–led<br />coalition]]
+! rowspan="3"| [[Socialist Party of Serbia|SPS]]–[[United Serbia|JS]]
+! rowspan="3"| [[Student List]]
+! colspan="2"| [[Platform for a European Serbia|PES]]
+! rowspan="3"| [[People's Movement of Serbia|NPS]]{{efn|name=Pro-Student|Announced their withdrawal from the election and support for the Student list}}
+! rowspan="3"| [[Green–Left Front|ZLF]]{{efn|name=Pro-Student|Announced their withdrawal from the election and support for the Student list}}
+! rowspan="3"| [[Democratic Party (Serbia)|DS]]{{efn|name=Pro-Student}}
+! colspan="2"| [[National Democratic Alternative (Serbia)|NADA]]
+! rowspan="3"| [[We – Power of the People|MI–SN]]
+! rowspan="3"| [[Kreni-Promeni|KP]]{{efn|name=Pro-Student}}
+! rowspan="4"| Others
+! rowspan="4"| Lead
+|-
+! colspan="2" style="background:#14458C; width:60px"|
+! colspan="2" style="background:{{party color|National Democratic Alternative (Serbia)}}; width:60px"|
+|-
+! [[Party of Freedom and Justice|SSP]]
+! [[Serbia Centre|SRCE]]
+! [[New Democratic Party of Serbia|NDSS]]
+! Monarchists
+|-
+! style="background:{{party color|Serbian Progressive Party}}; width:60px"|
+! style="background:{{party color|Socialist Party of Serbia}}; width:60px" |
+! style="background:{{party color|Student List}}; width:60px" |
+! style="background:{{party color|Party of Freedom and Justice}}; width:60px"|
+! style="background:{{party color|Serbia Centre}}; width:60px"|
+! style="background:{{party color|People's Movement of Serbia}}; width:60px"|
+! style="background:{{party color|Green–Left Front}}; width:60px"|
+! style="background:{{party color|Democratic Party (Serbia)}}; width:60px"|
+! style="background:{{party color|Democratic Party of Serbia}}; width:60px"|
+! style="background:{{party color|Movement for the Restoration of the Kingdom of Serbia}}; width:60px"|
+! style="background:{{party color|We – Power of the People}}; width:60px"|
+! style="background:{{party color|Kreni-Promeni}}; width:60px"|
+|-
+| Faktor Plus<ref>{{cite news|url=https://www.blic.rs/vesti/politika/najnovije-istrazivanje-faktor-plusa-vucic-na-486-evo-koliko-imaju-studenti/trlmfkj|date=21 September 2026 |title=EKSKLUZIVNO! Ovo je najnovije istraživanje agencije "Faktor plus": Vučić SVE BLIŽI APSOLUTNOJ VEĆINI, evo koliko ima Studentska lista! Cenzus prelaze još samo dve liste |trans-title= |access-date=21 September 2026 |website=[[Blic]] |language=sr}}</ref>
+| 21 September
+| 986
+| style="background:#C8D9EC" |'''48.6'''
+| 4.9
+| 37.1
+| colspan="2" | 3.6
+| –
+| –
+| –
+| colspan="2" | 2.8
+| 1.2
+| –
+| 1.8
+| style="background:{{party color|Serbian Progressive Party}}; color:white" | 11.5
+|-
+|NSPM<ref>{{Cite web |url=https://www.nspm.rs/hronika/djordje-vukadinovic-vucic-nije-uspeo-da-pocepa-studentsku-listu-i-u-zavrsicu-kampanje-ne-ulazi-kao-favorit.-ali-ne-treba-potceniti-njegov-destruktivni-potencijal.html |title=Ђорђе Вукадиновић: Вучић није успео да поцепа "Студентску листу" и у завршицу кампање не улази као фаворит. Али не треба потценити његов деструктивни потенцијал |date=30 September 2026 |access-date=30 September 2026|website=NSPM.rs}}</ref>
+|30 September{{efn|The opinion poll was conducted in early September 2026.}}
+|–
+|41.7
+|–
+| style="background:#F7E1EB"|'''44.4'''
+| colspan="2" |–
+|–
+|–
+|–
+| colspan="2" |–
+|–
+|–
+|13.9
+| style="background:{{party color|Student List}}; color:white"| 2.7
+|-
+| Faktor Plus<ref>{{cite web |date=4 September 2026 |title=EKSKLUZIVNO! Najnovije istraživanje agencije "Faktor Plus": VUČIĆ NA IVICI APSOLUTNE VEĆINE! |trans-title= |url=https://www.blic.rs/vesti/politika/najnovije-istrazivanje-agencije-faktor-plus-aleksandar-vucic-na-ivici-apsolutne/jrsr5sg |access-date=4 September 2026 |website=[[Blic]] |language=sr}}</ref>
+| 4 September
+| 1,200
+| style="background:#C8D9EC" |'''47.2'''
+| 4.9
+| 31.5
+| colspan="2" | 3.6
+| 3.4{{efn|Together with [[New Face of Serbia|NLS]] and [[Ecological Uprising|EU]]}}
+| –
+| –
+| colspan="2" | 2.1
+| 2.9
+| –
+| 4.4{{efn|[[Serbian Radical Party|SRS]]: 2.0%, Others: 2.4%}}
+| style="background:{{party color|Serbian Progressive Party}}; color:white" | 15.7
+|-
+| NSPM<ref>{{cite web |title=NSPM: Studentska lista ispred SNS-a, još četiri liste preko cenzusa |url=https://vreme.com/vesti/nspm-studentska-lista-ispred-sns-jos-cetiri-liste-preko-cenzusa/ |website=[[Vreme]] |language=sr |date=29 July 2026 |access-date=29 July 2026 }}</ref><ref>{{cite web |title=Umereni optimizam u priči bez unapred poznatog kraja |url=https://vreme.com/vreme/umereni-optimizam-u-prici-bez-unapred-poznatog-kraja/ |website=[[Vreme]] |language=sr |date=29 July 2026 |access-date=30 July 2026 |url-access=subscription}}</ref>
+| 30 July
+| 1,000
+| 37.5
+| 4.9
+| style="background:#F7E1EB"| '''39.6'''
+| colspan="2" | 4.2
+| 5.6{{efn|Together with [[New Face of Serbia|NLS]], [[Ecological Uprising|EU]] and PODES}}
+| –
+| –
+| 2.3
+| –
+| 3.8
+| –
+| 2.1
+| style="background:{{party color|Student List}}; color:white"| 2.1
+|-
+| CRTA<ref>{{cite web |date=15 July 2026 |title=Istraživanje Crte: Za Studentsku listu bi glasalo skoro deset odsto više građana nego za SNS |trans-title= |url=https://n1info.rs/vesti/crta-istrazivanje-izbori-studentska-lista-sns/ |access-date=15 July 2026 |website=N1 |language=sr}}</ref>
+| 15 July
+| 2,324
+| 35.7
+| 3.8
+| style="background:#F7E1EB"| '''44.9'''
+| 0.9
+| 0.4
+| 2.2
+| 0.4
+| 0.8
+| 1.5
+| –
+| 2.0
+| 2.8
+| 4.6{{efn|[[Serbian Radical Party|SRS]]: 1.4%, [[Serbian Party Oathkeepers|SSZ]]: 0.9%, [[Alliance of Vojvodina Hungarians|VMSZ/SVM]]:1.3%}}
+| style="background:{{party color|Student List}}; color:white"| 9.2{{efn|Undecided (excluded): 12.2%}}
+|-
+| Faktor Plus<ref>{{cite web |date=26 June 2026 |title=NAJNOVIJE ISTRAŽIVANJE! Ekskluzivno: SNS sa Vučićem na 47,1 %, studentska lista na 30,7! Evo koliko ima ProEU opozicija i kakav problem se nazire za studente |trans-title= |url=https://www.blic.rs/vesti/politika/najnovije-istrazivanje-sns-i-vucic-na-471-odsto-evo-koliko-imaju-studenti/vh32kd1 |access-date=26 June 2026 |website=[[Blic]] |language=sr}}</ref>
+| 26 June
+| 1,200
+| style="background:#C8D9EC" |'''47.1'''
+| 5.0
+| 30.7
+| colspan="2" | 4.5
+| 3.8{{efn|Together with [[New Face of Serbia|NLS]]}}
+| –
+| –
+| colspan="2" | 2.2
+| 3.0
+| –
+| 3.7{{efn|[[Serbian Radical Party|SRS]]: 2.0%, Others: 1.7%}}
+| style="background:{{party color|Serbian Progressive Party}}; color:white" | 16.4
+|-
+| Faktor Plus<ref>{{cite web |date=30 April 2026 |title=NAJNOVIJE ISTRAŽIVANJE! Ekskluzivno: SNS sa Vučićem na 46,4%, studentska lista sa Đokićem na 28,7! Evo šta je NAJVEĆI PROBLEM ZA VLAST I OPOZICIJU |trans-title= |url=https://www.blic.rs/vesti/politika/najnovije-istrazivanje-javnog-mnjenja-evo-koliko-imaju-vucic-i-sns-koliko-studenti/hf1b1nz |access-date=30 April 2026 |website=[[Blic]] |language=sr}}</ref>
+| 30 April
+| 1,000
+| style="background:#C8D9EC" |'''46.4'''
+| 5.0
+| 28.7
+| colspan="5" | 8.6{{efn|Together with [[Ecological Uprising|EU]], [[Movement of Free Citizens (Serbia)|PSG]] and [[Social Democratic Party (Serbia)|SDS]]}}
+| colspan="2" | 2.5
+| 3.0
+| 1.8
+| 4.0{{efn|[[Serbian Radical Party|SRS]]: 2.0%, [[Serbian Party Oathkeepers|SSZ]]: 1.0%, , Others: 2.0%}}
+| style="background:{{party color|Serbian Progressive Party}}; color:white" | 19.7
+|-
+|}
+

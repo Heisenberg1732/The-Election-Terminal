@@ -1,0 +1,29 @@
+# Project-owned lint policy (CODEBASE_AUDIT.md Stage 13). This file is what defines lint for CI and for everyone who checks out the repo: ruff stops looking for
+# configuration once it finds this one, so a developer's personal/global ruff settings (which previously enabled ~650 style diagnostics) no longer decide anything.
+#
+# Scope: correctness first. Rule groups are added one at a time after triage, never switched on wholesale; see LINT_BASELINE.md for the counts per group that were
+# triaged and left out on purpose.
+target-version = "py312"
+line-length = 200
+extend-exclude = [
+    "data",                    # databases and downloaded boundary files
+    "app/static",              # vendored/minified JS and data, not Python
+    "ingestion/ak_raw",        # one-off Alaska PDF/CSV scratch scripts, not part of the app or the tests (hard-coded paths, imports mid-file)
+    "ingestion/*_raw",
+]
+
+[lint]
+# E4/E7/E9: import placement, statement and syntax errors; F: pyflakes (undefined names F821, unused imports/variables F401/F841, ...).
+select = ["E4", "E7", "E9", "F"]
+ignore = [
+    "E701",   # `if x: return y` on one line: used deliberately in small guard clauses.
+    "E731",   # `f = lambda ...`: used for short local callables in builders and tests.
+    "E741",   # ambiguous names (`l`, `I`, `O`): short comprehension/loop variables in data-wrangling scripts; renaming risks regressions for no correctness gain.
+]
+
+[lint.per-file-ignores]
+# Dense lookup tables written as `a = 1; b = 2` rows; reformatting them would only churn the file.
+"app/services/france_polling_client.py" = ["E702"]
+"app/services/wikipedia_legislative.py" = ["E702"]
+# One-off history builders that run top-to-bottom as scripts and import beside the code that needs the import.
+"ingestion/build_id_senate_governor_history.py" = ["E402"]

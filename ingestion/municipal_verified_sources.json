@@ -1,0 +1,10 @@
+[
+  {"county_fips":"17167","county":"Sangamon","state":"IL","kind":"clarity","url":"https://results.enr.clarityelections.com/IL/Sangamon/127490/","authority_url":"https://sangamonil.gov/departments/a-c/county-clerk/elections/election-information/election-results"},
+  {"county_fips":"17097","county":"Lake","state":"IL","kind":"clarity","url":"https://results.enr.clarityelections.com/IL/Lake/127289/","authority_url":"https://www.lakecountyil.gov/317/Election-Results"},
+  {"county_fips":"42003","county":"Allegheny","state":"PA","kind":"clarity","url":"https://results.enr.clarityelections.com/PA/Allegheny/127287/","authority_url":"https://www.alleghenycounty.us/Government/Elections/Election-Results"},
+  {"county_fips":"42133","county":"York","state":"PA","kind":"clarity","url":"https://results.enr.clarityelections.com/PA/York/127397/","authority_url":"https://yorkcountypa.gov/978/Previous-Election-Results"},
+  {"county_fips":"34005","county":"Burlington","state":"NJ","kind":"clarity","url":"https://results.enr.clarityelections.com/NJ/Burlington/127582/","authority_url":"https://www.nj.gov/state/elections/election-night-results.shtml"},
+  {"county_fips":"34029","county":"Ocean","state":"NJ","kind":"clarity","url":"https://results.enr.clarityelections.com/NJ/Ocean/127556/","authority_url":"https://www.nj.gov/state/elections/election-night-results.shtml"},
+  {"county_fips":"26161","county":"Washtenaw","state":"MI","kind":"washtenaw","url":"https://electionresults.ewashtenaw.org/electionreporting/nov2026/index.jsp","authority_url":"https://www.washtenaw.org/election-results"},
+  {"county_fips":"26059","county":"Hillsdale","state":"MI","kind":"precinct_pdf","url":"https://hillsdalecounty.gov/images/elections/resultuploads/Precinct_Results-11-12-2026_11-36-16_AM.pdf","authority_url":"https://hillsdalecounty.gov/"}
+]

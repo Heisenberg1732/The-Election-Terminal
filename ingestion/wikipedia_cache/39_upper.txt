@@ -1,0 +1,949 @@
+<!-- title: 2026 Ohio Senate election -->
+{{Short description|none}}
+{{Distinguish|2026 United States Senate special election in Ohio}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = {{nowrap|2026 Ohio Senate election}}
+| country = Ohio
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Ohio Senate election
+| previous_year = 2024
+| next_election = 2028 Ohio Senate election
+| next_year = ''2028''
+| seats_for_election = 17 of 33 seats in the [[Ohio Senate]]
+| majority_seats = 17
+| election_date = {{Start date|2026|11|03}}
+| image1 = File:Theresa Gavarone.jpg
+| leader1 = [[Theresa Gavarone]]
+| party1 = Republican Party (United States)
+| leaders_seat1 = [[Ohio's 2nd senatorial district|2nd]]–[[Bowling Green, Ohio|Bowling Green]]
+| last_election1 = 14 seats, 62.01%
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = File:Nickie Antonio portrait.jpg
+| leader2 = {{nowrap|[[Nickie Antonio]]}}<br>(term-limited)
+| party2 = Democratic Party (United States)
+| leaders_seat2 = [[Ohio's 23rd senatorial district|23rd]]–[[Lakewood, Ohio|Lakewood]]
+| last_election2 = 3 seats, 37.99%
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = 2026 Ohio State Senate election.svg
+| map_caption = {{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Term-limited or retiring Republican}}<br />{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Term-limited or retiring Democrat}}<br />{{legend0|#D3D3D3|No election}}
+| title = [[List of presidents of the Ohio Senate|President of the Senate]]
+| posttitle = 
+| before_election = [[Rob McColley]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+| 1blank = Seats up
+| 1data1 = 11
+| 1data2 = 6
+| seats_before1 = 24
+| seats_before2 = 9
+| seats_needed1 = {{steady}}
+| seats_needed2 = {{increase}} 8
+| leader_since1 = January 6, 2025
+| leader_since2 = January 3, 2023
+| previous_seat_election = 2022 Ohio Senate election
+| next_seat_election = 2030 Ohio Senate election
+| previous_seat_year = 2022
+| next_seat_year = ''2030''
+}}
+{{ElectionsOH}}
+
+The '''2026 Ohio Senate election''' will be held on November 3, 2026, to elect senators in 17 odd-numbered districts of the [[Ohio Senate]].<ref>{{Cite web |title=Ohio State Senate elections, 2026 |url=https://ballotpedia.org/Ohio_State_Senate_elections,_2026 |access-date=July 14, 2025 |website=Ballotpedia |language=en}}</ref>
+
+==Outgoing incumbents==
+===Republican===
+#[[Ohio's 1st senatorial district|District 1]]: [[Rob McColley]] is term-limited.
+#[[Ohio's 5th senatorial district|District 5]]: [[Steve Huffman (Ohio politician)|Steve Huffman]] is term-limited.
+#[[Ohio's 7th senatorial district|District 7]]: [[Steve Wilson (Ohio politician)|Steve Wilson]] is term-limited.
+#[[Ohio's 13th senatorial district|District 13]]: [[Nathan Manning]] is term-limited.
+#[[Ohio's 19th senatorial district|District 19]]: [[Andrew Brenner]] is term-limited.
+#[[Ohio's 27th senatorial district|District 27]]: [[Kristina Roegner]] is term-limited.
+
+===Democratic===
+#[[Ohio's 15th senatorial district|District 15]]: [[Hearcel Craig]] is term-limited.
+#[[Ohio's 23rd senatorial district|District 23]]: [[Nickie Antonio]] is term-limited.
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Likely|R}}
+| January 22, 2026
+|}
+
+==Results==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! |{{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Dave's Redistricting |url=https://davesredistricting.org/maps#stats::12110497-58f6-416f-a13d-100dcbd88450 |access-date=July 14, 2025 |language=en}}</ref> !! Incumbent !! colspan="2" | Party !! Elected Senator !! colspan="2" | Outcome
+|-
+|1st
+|{{Shading PVI|R|49.0}}
+| style="background:#E9E9E9;"| {{sortname|Rob|McColley}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Ohio Republican Party|Rep]] 
+| TBD
+|
+|
+|-
+|3rd
+|{{Shading PVI|R|10.7}}
+|{{sortname|Michele|Reynolds}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Ohio Republican Party|Rep]] 
+| TBD
+|
+|
+|-
+|5th
+|{{Shading PVI|R|36.3}}
+| style="background:#E9E9E9;"| {{sortname|Steve|Huffman|dab=Ohio politician}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Ohio Republican Party|Rep]] 
+| TBD
+|
+|
+|-
+|7th
+|{{Shading PVI|R|16.9}}
+| style="background:#E9E9E9;"| {{sortname|Steve|Wilson|dab=Ohio politician}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Ohio Republican Party|Rep]] 
+| TBD
+|
+|
+|-
+|9th
+|{{Shading PVI|D|49.1}}
+|{{sortname|Catherine|Ingram}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Ohio Democratic Party|Dem]] 
+| TBD
+|
+|
+|-
+|11th
+|{{Shading PVI|D|21.0}}
+|{{sortname|Paula|Hicks-Hudson}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Ohio Democratic Party|Dem]] 
+| TBD
+|
+|
+|-
+|13th
+|{{Shading PVI|R|10.8}}
+| style="background:#E9E9E9;"| {{sortname|Nathan|Manning}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Ohio Republican Party|Rep]] 
+| TBD
+|
+|
+|-
+|15th
+|{{Shading PVI|D|56.8}}
+| style="background:#E9E9E9;"| {{sortname|Hearcel|Craig}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Ohio Democratic Party|Dem]] 
+| TBD
+|
+|
+|-
+|17th
+|{{Shading PVI|R|51.7}}
+|{{sortname|Shane|Wilkin}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Ohio Republican Party|Rep]] 
+| TBD
+|
+|
+|-
+|19th
+|{{Shading PVI|R|20.8}}
+| style="background:#E9E9E9;"| {{sortname|Andrew|Brenner}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Ohio Republican Party|Rep]] 
+| TBD
+|
+|
+|-
+|21st
+|{{Shading PVI|D|66.6}}
+|{{sortname|Kent|Smith|dab=American politician}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Ohio Democratic Party|Dem]] 
+| TBD
+|
+|
+|-
+|23rd
+|{{Shading PVI|D|41.2}}
+| style="background:#E9E9E9;"| {{sortname|Nickie|Antonio}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Ohio Democratic Party|Dem]] 
+| TBD
+|
+|
+|-
+|25th
+|{{Shading PVI|D|31.3}}
+|{{sortname|Bill|DeMora}}
+| style="background:{{party color|Democratic Party (United States)}};"| 
+| [[Ohio Democratic Party|Dem]] 
+| TBD
+|
+|
+|-
+|27th
+|{{Shading PVI|R|5.8}}
+| style="background:#E9E9E9;"| {{sortname|Kristina|Roegner}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Ohio Republican Party|Rep]] 
+| TBD
+|
+|
+|-
+|29th
+|{{Shading PVI|R|20.1}}
+|{{sortname|Jane|Timken}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Ohio Republican Party|Rep]] 
+| TBD
+|
+|
+|-
+|31st
+|{{Shading PVI|R|43.0}}
+|{{sortname|Al|Landis}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Ohio Republican Party|Rep]] 
+| TBD
+|
+|
+|-
+|33rd
+|{{Shading PVI|R|23.9}}
+|{{sortname|Alessandro|Cutrona}}
+| style="background:{{party color|Republican Party (United States)}};"| 
+| [[Ohio Republican Party|Rep]] 
+| TBD
+|
+|
+|}
+
+== List of districts ==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 1|District 1]] • [[#District 3|District 3]] • [[#District 5|District 5]] • [[#District 7|District 7]] • [[#District 9|District 9]] • [[#District 11|District 11]] • [[#District 13|District 13]] • [[#District 15|District 15]] • [[#District 17|District 17]] • [[#District 19|District 19]] • [[#District 21|District 21]] • [[#District 23|District 23]] • [[#District 25|District 25]] • [[#District 27|District 27]] • [[#District 29|District 29]] • [[#District 31|District 31]] • [[#District 33|District 33]] __NOTOC__
+|}
+
+==District 1==
+The 1st district includes a portion of [[Logan County, Ohio|Logan County]] and all of [[Defiance County, Ohio|Defiance]], [[Fulton County, Ohio|Fulton]], [[Hancock County, Ohio|Hancock]], [[Hardin County, Ohio|Hardin]], [[Henry County, Ohio|Henry]], [[Paulding County, Ohio|Paulding]], [[Putnam County, Ohio|Putnam]], [[Van Wert County, Ohio|Van Wert]], and [[Williams County, Ohio|Williams]] counties.<ref name="districtmap">{{cite web |title=Find Your Senator |url=https://ohiosenate.gov/members/district-map |publisher=Ohio Senate |access-date=July 14, 2025 |language=en}}</ref> The incumbent is Republican [[Rob McColley]], who is the [[president of the Ohio Senate]], who is term-limited and cannot run for re-election.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Craig Riedel]], former state representative from the 82nd district (2017–2022) and candidate for {{ushr|OH|9}} in [[2024 United States House of Representatives elections in Ohio#District 9|2024]]<ref>{{cite news |last1=Cummins |first1=Todd |title=Riedel eyes return to Statehouse with focus on tax cuts, school choice |url=https://www.hometownstations.com/news/putnam_county/riedel-eyes-return-to-statehouse-with-focus-on-tax-cuts-school-choice/article_5aec969e-86c8-484c-933b-8e6854cc3c5b.html |access-date=July 14, 2025 |work=[[WLIO]] |date=April 30, 2025 |language=en}}</ref>
+
+=====Eliminated in primary=====
+*[[Jim Hoops]], state representative from the 81st district (1999–2006, 2018–present)<ref>{{cite news |last1=Cummins |first1=Todd |title=Hoops eyes Ohio Senate seat in 2026 election |url=https://www.hometownstations.com/news/putnam_county/hoops-eyes-ohio-senate-seat-in-2026-election/article_2dc9883b-1f0d-4839-9fce-f57e83f448cb.html |access-date=July 14, 2025 |work=[[WLIO]] |date=April 14, 2025 |language=en}}</ref>
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results">{{Cite web |title=May 5, 2026 Primary/Special Election Official Canvass|url= https://publicfiles.ohiosos.gov/election-results/past-elections/2026/Primary+Special%20Election%20-%20May%205,%202026/group1/summary-level-official-results-2026-primary---republican.xlsx |website=Ohio Secretary of State |access-date=June 7, 2026}}</ref>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=[[Craig Riedel]]
+|votes=22,242
+|percentage=50.99
+}}
+{{Election box candidate with party link no change
+|party=Ohio Republican Party
+|candidate=[[Jim Hoops]]
+|votes=21,382
+|percentage=49.01
+}}
+{{Election box total no change|votes=43,624|percentage=100.0}}
+{{Election box end}}
+
+==District 3==
+The 3rd district includes the southern half of [[Franklin County, Ohio|Franklin County]] and all of [[Madison County, Ohio|Madison]] and [[Pickaway County, Ohio|Pickaway]] counties.<ref name="districtmap"/> The incumbent is Republican [[Michele Reynolds]], who was elected with 52.7% of the vote in 2022.<ref name="OH2022">{{cite news |title=2022 Ohio State Senate Election Results |url=https://www.statesmanjournal.com/elections/results/2022-11-08/state/ohio/upper/ |access-date=July 14, 2025 |work=Statesman Journal |date=November 8, 2022 |language=en}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Michele Reynolds]], incumbent state senator
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=[[Michele Reynolds]] (incumbent)
+|votes=	17,678
+|percentage= 100.0
+}}
+{{Election box total no change|votes=17,678	|percentage=100.0}}
+{{Election box end}}
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Stacie Baker, [[Reynoldsburg, Ohio|Reynoldsburg]] city councilmember (2017–present)
+=====Eliminated in primary=====
+*Natasha Wheatley-Caffrey, nonprofit professional
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results">{{Cite web |title=May 5, 2026 Primary/Special Election Official Canvass|url= https://publicfiles.ohiosos.gov/election-results/past-elections/2026/Primary+Special%20Election%20-%20May%205,%202026/group1/summary-level-official-results-2026-primary---democratic.xlsx |website=Ohio Secretary of State |access-date=June 7, 2026}}</ref>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=Stacie Baker
+|votes=	11,167
+|percentage= 55.85
+}}
+{{Election box candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=Natasha Wheatley-Caffrey
+|votes=8,826
+|percentage=44.15
+}}
+{{Election box total no change|votes=19,993	|percentage=100.0}}
+{{Election box end}}
+
+==District 5==
+The 5th district includes portions of [[Butler County, Ohio|Butler]], [[Darke County, Ohio|Darke]], and [[Montgomery County, Ohio|Montgomery]] counties and all of [[Miami County, Ohio|Miami]] and [[Preble County, Ohio|Preble]] counties.<ref name="districtmap"/> The incumbent is Republican [[Steve Huffman (Ohio politician)|Steve Huffman]], who is term-limited and cannot run for re-election.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Phil Plummer]], state representative from the 39th district (2019–present)<ref>{{cite news |last1=McPherson |first1=LeAnne Marie |title=State Rep. Phil Plummer seeks Ohio Senate seat in 2026 |url=https://www.wdtn.com/news/state-rep-phil-plummer-seeks-ohio-senate-seat-in-2026/ |access-date=July 14, 2025 |work=[[WDTN]] |date=July 8, 2025}}</ref>
+=====Did not file=====
+*[[Rodney Creech]], state representative from the 40th district (2023–present)<ref>{{cite news |last1=Kreemer |first1=Avery |title=Ohio House speaker asked Rep. Creech to resign, removed him from committees after sexual misconduct probe |url=https://www.daytondailynews.com/local/rep-creech-removed-from-committee-posts-after-sexual-misconduct-probe-no-further-sanctions-expected/BZZHZLGBOZHKDD7MXHZMKEUYXE/ |access-date=July 14, 2025 |work=[[Dayton Daily News Building|Dayton Daily News]] |date=May 14, 2025 |language=English}}</ref>
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=[[Phil Plummer]]
+|votes=26,868
+|percentage= 100.0
+}}
+{{Election box total no change|votes=26,868|percentage=100.0}}
+{{Election box end}}
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Jeffrey Harris
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=Jeffrey Harris ''(write-in)''
+|votes=584
+|percentage= 100.0
+}}
+{{Election box total no change|votes=584|percentage=100.0}}
+{{Election box end}}
+
+==District 7==
+The 7th district includes portions of [[Hamilton County, Ohio|Hamilton County]] and all of [[Warren County, Ohio|Warren County]].<ref name="districtmap"/> The incumbent is Republican [[Steve Wilson (Ohio politician)|Steve Wilson]], who is term-limited and cannot run for re-election.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Zac Haines, marketing company [[CEO]]<ref>{{cite web |title=Ohio State Senate elections, 2026 |url=https://ballotpedia.org/Ohio_State_Senate_elections,_2026 |website=Ballotpedia |access-date=10 November 2025 |language=en}}</ref>
+=====Eliminated in primary=====
+*Kim Lukens
+
+====Endorsements====
+{{Endorsements box
+|title=Zac Haines
+|list=
+;U.S. representatives
+*[[Steve Chabot]], former [[Ohio's 1st congressional district|OH-01]] (1995–2009, 2011–2023)<ref>{{cite web |title=Week in review: October 26, 2025 |url=https://ohiocpa.com/get-involved/news/2025/10/24/week-in-review--october-26--2026 |website=The Ohio Society of CPAs |language=en}}</ref>
+}}
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=Zac Haines
+|votes=22,360
+|percentage= 77.35
+}}
+{{Election box candidate with party link no change
+|party=Ohio Republican Party
+|candidate=Kim Lukens
+|votes=6,549
+|percentage= 22.65
+}}
+{{Election box total no change|votes=28,909|percentage=100.0}}
+{{Election box end}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Cara Jacob, physician
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=Cara Jacob
+|votes=19,095
+|percentage= 100.0
+}}
+{{Election box total no change|votes=19,095|percentage=100.0}}
+{{Election box end}}
+
+==District 9==
+The 9th district encompasses the city of [[Cincinnati]].<ref name="districtmap"/> The incumbent is Democrat [[Catherine Ingram]], who was elected with 72.5% of the vote in 2022.<ref name="OH2022"/>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Catherine Ingram]], incumbent state senator
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=[[Catherine Ingram]] (incumbent)
+|votes=29,593
+|percentage= 100.0
+}}
+{{Election box total no change|votes=29,593|percentage=100.0}}
+{{Election box end}}
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Linda Matthews
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=Linda Matthews ''(write-in)''
+|votes=214
+|percentage= 100.0
+}}
+{{Election box total no change|votes=214|percentage=100.0}}
+{{Election box end}}
+
+==District 11==
+The 11th district encompasses the city of [[Toledo, Ohio|Toledo]].<ref name="districtmap"/> The incumbent is Democrat [[Paula Hicks-Hudson]], who was elected with 55.1% of the vote in 2022.<ref name="OH2022"/>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Paula Hicks-Hudson]], incumbent state senator
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=[[Paula Hicks-Hudson]] (incumbent)
+|votes=20,711
+|percentage= 100.0
+}}
+{{Election box total no change|votes=20,711|percentage=100.0}}
+{{Election box end}}
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*James Nowak, attorney
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=James Nowak
+|votes=8,565
+|percentage= 100.0
+}}
+{{Election box total no change|votes=8,565|percentage=100.0}}
+{{Election box end}}
+===Libertarian primary===
+====Candidates====
+=====Nominee=====
+*Kenneth Sharp
+====Results====
+{{Election box begin no change|title=Libertarian primary results<ref name= "Libertarian primary results">{{Cite web |title=May 5, 2026 Primary/Special Election Official Canvass|url= https://publicfiles.ohiosos.gov/election-results/past-elections/2026/Primary+Special%20Election%20-%20May%205,%202026/group1/summary-level-official-results-2026-primary---libertarian.xlsx |website=Ohio Secretary of State |access-date=June 7, 2026}}</ref>}}
+{{Election box winning candidate with party link no change
+|party=Libertarian Party of Ohio
+|candidate=Kenneth Sharp
+|votes=277
+|percentage= 100.0
+}}
+{{Election box total no change|votes=277|percentage=100.0}}
+{{Election box end}}
+
+==District 13==
+The 13th district includes all of [[Lorain County, Ohio|Lorain County]] and most of [[Huron County, Ohio|Huron County]].<ref name="districtmap"/> The incumbent is Republican [[Nathan Manning]], who is term-limited and cannot run for re-election.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Gayle Manning]], speaker pro tempore and state representative from the 52nd district (2019-present) ''(Incumbent [[Nathan Manning]]'s mother)''
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=[[Gayle Manning]]
+|votes=20,979
+|percentage= 100.0
+}}
+{{Election box total no change|votes=20,979|percentage=100.0}}
+{{Election box end}}
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Joe Miller (Ohio politician)|Joe Miller]], state representative from the 53rd district (2019–present)
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=[[Joe Miller (Ohio politician)|Joe Miller]]
+|votes=24,808
+|percentage= 100.0
+}}
+{{Election box total no change|votes=24,808|percentage=100.0}}
+{{Election box end}}
+
+==District 15==
+The 15th district encompasses the city of [[Columbus, Ohio|Columbus]].<ref name="districtmap"/> The incumbent is Democrat [[Hearcel Craig]], who is term-limited and cannot run for re-election.
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Latyna Humphrey]], state representative from the 2nd district (2023–present)
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=[[Latyna Humphrey]]
+|votes=28,462
+|percentage= 100.0
+}}
+{{Election box total no change|votes=28,462|percentage=100.0}}
+{{Election box end}}
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Joseph Healy
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=Joseph Healy
+|votes=3,841
+|percentage= 100.0
+}}
+{{Election box total no change|votes=3,841|percentage=100.0}}
+{{Election box end}}
+
+==District 17==
+The 17th district includes a portion of [[Perry County, Ohio|Perry County]] and all of [[Fayette County, Ohio|Fayette]], [[Highland County, Ohio|Highland]], [[Hocking County, Ohio|Hocking]], [[Gallia County, Ohio|Gallia]], [[Jackson County, Ohio|Jackson]], [[Lawrence County, Ohio|Lawrence]], [[Pike County, Ohio|Pike]], [[Ross County, Ohio|Ross]], and [[Vinton County, Ohio|Vinton]] counties.<ref name="districtmap"/> The incumbent is Republican [[Shane Wilkin]], who was elected with 74.4% of the vote in 2022.<ref name="OH2022"/>
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Shane Wilkin]], incumbent state senator
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=[[Shane Wilkin]] (incumbent)
+|votes=24,283
+|percentage= 100.0
+}}
+{{Election box total no change|votes=24,283|percentage=100.0}}
+{{Election box end}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Brian Deer, coach
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=Brian Deer
+|votes=9,436
+|percentage= 100.0
+}}
+{{Election box total no change|votes=9,436|percentage=100.0}}
+{{Election box end}}
+
+==District 19==
+The 19th district includes all of [[Coshocton County, Ohio|Coshocton]], [[Delaware County, Ohio|Delaware]], [[Holmes County, Ohio|Holmes]], and [[Knox County, Ohio|Knox]] counties.<ref name="districtmap"/> The incumbent is Republican [[Andrew Brenner]], who is term-limited and cannot run for re-election.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Ryan Rivers, former Orange township trustee<ref>{{cite news |title=Rivers declares run for State Senate |url=https://www.knoxpages.com/2026/04/27/lear-rivers-vie-for-ohio-district-19-senate-seat/ |access-date=May 5, 2026 |work=Knox Pages |date=April 27, 2025 |language=en}}</ref>
+=====Eliminated in primary=====
+*[[Beth Lear]], state representative from the 61st district (2023–present)<ref name="CPA713">{{cite news |title=Week in review: July 13, 2025 |url=https://ohiocpa.com/get-involved/news/2025/07/11/week-in-review-july-13-2025 |access-date=July 14, 2025 |work=The Ohio Society of CPAs |date=July 11, 2025 |language=en}}</ref>
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=Ryan Rivers
+|votes=18,344
+|percentage= 51.84
+}}
+{{Election box candidate with party link no change
+|party=Ohio Republican Party
+|candidate=[[Beth Lear]]
+|votes=17,042
+|percentage= 48.16
+}}
+{{Election box total no change|votes=35,386|percentage=100.0}}
+{{Election box end}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Janet Wagner<ref>{{cite news |title=Democratic Candidates |url=https://ohiodeladems.org/2026-election/ |access-date=May 5, 2026|work=Delaware County Democratic Primary|language=en}}</ref>
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=Janet Wagner
+|votes=17,874
+|percentage= 100.0
+}}
+{{Election box total no change|votes=17,874|percentage=100.0}}
+{{Election box end}}
+
+==District 21==
+The 21st district includes the cities of [[Beachwood, Ohio|Beachwood]], [[Cleveland Heights, Ohio|Cleveland Heights]], [[Euclid, Ohio|Euclid]], [[Garfield Heights, Ohio|Garfield Heights]], [[Shaker Heights, Ohio|Shaker Heights]], and [[Warrensville Heights, Ohio|Warrensville Heights]] in suburban Cleveland.<ref name="districtmap"/> The incumbent is Democrat [[Kent Smith (American politician)|Kent Smith]], who was elected with 82.8% of the vote in 2022.<ref name="OH2022"/>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Kent Smith (American politician)|Kent Smith]], incumbent state senator
+=====Eliminated in primary=====
+*Delores Ford, member of the [[Ohio State Board of Education]] from the 11th district (2025–present)
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=[[Kent Smith (American politician)|Kent Smith]] (incumbent)
+|votes=30,445
+|percentage= 68.09
+}}
+{{Election box candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=Delores Ford
+|votes=14,271
+|percentage= 31.91
+}}
+{{Election box total no change|votes=44,716|percentage=100.0}}
+{{Election box end}}
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Mikhail Alterman, nominee for this district in [[2022 Ohio Senate election|2022]]
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=Mikhail Alterman
+|votes=3,401
+|percentage= 100.0
+}}
+{{Election box total no change|votes=3,401|percentage=100.0}}
+{{Election box end}}
+
+==District 23==
+The 23rd district encompasses the cities of [[Cleveland]], [[Lakewood, Ohio|Lakewood]], and [[Westlake, Ohio|Westlake]].<ref name="districtmap"/> The incumbent is Democrat [[Nickie Antonio]], the minority leader of the Ohio Senate, who is term-limited and cannot run for re-election.
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Bride Rose Sweeney]], state representative from the 16th district (2023–present)
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=[[Bride Rose Sweeney]] 
+|votes=29,023
+|percentage= 100.0
+}}
+{{Election box total no change|votes=29,023|percentage=100.0}}
+{{Election box end}}
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Robert Dintaman
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=Robert Dintaman
+|votes=6,008
+|percentage= 100.0
+}}
+{{Election box total no change|votes=6,008|percentage=100.0}}
+{{Election box end}}
+
+==District 25==
+The 25th district encompasses the communities of [[Upper Arlington, Ohio|Upper Arlington]] and [[Minerva Park, Ohio|Minerva Park]].<ref name="districtmap"/> The incumbent is Democrat [[Bill DeMora]], who was elected with 72.6% of the vote in 2022.<ref name="OH2022"/>
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Bill DeMora]], incumbent state senator
+=====Eliminated in primary=====
+*Jesse Baker
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=[[Bill DeMora]] (incumbent)
+|votes=16,103
+|percentage= 56.14
+}}
+{{Election box candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=Jesse Baker
+|votes=12,582
+|percentage= 43.86
+}}
+{{Election box total no change|votes=28,685|percentage=100.0}}
+{{Election box end}}
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*Don Roberts, attorney
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=Don Roberts
+|votes=8,142
+|percentage= 100.0
+}}
+{{Election box total no change|votes=8,142|percentage=100.0}}
+{{Election box end}}
+
+==District 27==
+The 27th district includes all of [[Portage County, Ohio|Portage County]], as well as portions of [[Geauga County, Ohio|Geauga]] and [[Summit County, Ohio|Summit]] counties.<ref name="districtmap"/> The incumbent is Republican [[Kristina Roegner]], who is term-limited and cannot run for re-election.
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Steve Demetriou]], state representative from the 35th district (2023–present)<ref>{{cite news |last1=Schreck |first1=Isabella |title=Legislative update: Politicians talk House GOP budget, Demetriou runs for Ohio Senate |url=https://theportager.com/legislative-update-politicians-talk-house-gop-budget-demetriou-runs-for-ohio-senate/ |access-date=July 14, 2025 |work=The Portager |date=May 19, 2025}}</ref>
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=[[Steve Demetriou]]
+|votes=21,809
+|percentage= 100.0
+}}
+{{Election box total no change|votes=21,809|percentage=100.0}}
+{{Election box end}}
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Mike Roberto, former superintendent of the [[Aurora City School District]] (2020–2023)<ref>https://signalohio.org/these-ohio-educators-were-fed-up-democrats-recruited-them-to-run-for-the-statehouse-election-2026/</ref>
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=Mike Roberto
+|votes=27,632
+|percentage= 100.0
+}}
+{{Election box total no change|votes=27,632|percentage=100.0}}
+{{Election box end}}
+
+==District 29==
+The 29th district includes most of [[Stark County, Ohio|Stark County]], including the communities of [[Alliance, Ohio|Alliance]], [[Canton, Ohio|Canton]], [[Massillon, Ohio|Massillon]], and [[Waynesburg, Ohio|Waynesburg]].<ref name="districtmap"/> The incumbent is Republican [[Jane Timken]], who was appointed to the Senate in January 2025 following the death of [[Kirk Schuring]].<ref>{{cite news |last1=Trau |first1=Morgan |title=Former Ohio GOP Chair Jane Timken appointed to open state Senate seat |url=https://ohiocapitaljournal.com/briefs/former-ohio-gop-chair-jane-timken-appointed-to-open-state-senate-seat/ |access-date=July 14, 2025 |work=Ohio Capital Journal |date=January 27, 2025}}</ref> Schuring was re-elected with no formal opposition in 2022.<ref name="OH2022"/>
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Jane Timken]], incumbent state senator<ref>{{cite news |last1=Springer |first1=Grace |title=Jane Timken will represent Stark County in Ohio Senate. Here are her plans for office |url=https://www.cantonrep.com/story/news/local/stark-county/2025/01/27/jane-timken-headed-to-ohio-senate-discusses-plans-for-the-job/77926076007/ |access-date=July 14, 2025 |work=Canton Repository |date=January 27, 2025 |quote=[Timken] said she plans to seek reelection.}}</ref>
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=[[Jane Timken]] (incumbent)
+|votes=26,068
+|percentage= 100.0
+}}
+{{Election box total no change|votes=26,068|percentage=100.0}}
+{{Election box end}}
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*[[Thomas West (American politician)|Thomas West]], former state representative from the 49th district (2017–2023)
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=[[Thomas West (American politician)|Thomas West]]
+|votes=22,087
+|percentage= 100.0
+}}
+{{Election box total no change|votes=22,087|percentage=100.0}}
+{{Election box end}}
+
+===Libertarian primary===
+====Candidates====
+=====Failed to qualify=====
+*Zach Moore
+
+====Results====
+{{Election box begin no change|title=Libertarian primary results<ref name= "Libertarian primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Libertarian Party of Ohio
+|candidate=Zach Moore ''(write-in)''
+|votes=3
+|percentage= 100.0
+}}
+{{Election box total no change|votes=3	|percentage=100.0}}
+{{Election box end}}
+
+==District 31==
+The 31st district includes all of [[Muskingum County, Ohio|Muskingum]], [[Tuscarawas County, Ohio|Tuscarawas]], and [[Wayne County, Ohio|Wayne]] counties, as well as portions of [[Guernsey County, Ohio|Guernsey]] and [[Stark County, Ohio|Stark]] counties.<ref name="districtmap"/> The incumbent is Republican [[Al Landis]], who was elected with no formal opposition in 2022.<ref name="OH2022"/>
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Al Landis]], incumbent state senator
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=[[Al Landis]] (incumbent)
+|votes=22,286
+|percentage= 100.0
+}}
+{{Election box total no change|votes=22,286|percentage=100.0}}
+{{Election box end}}
+
+===Democratic primary===
+====Candidates====
+=====Nominee=====
+*Laura Sirot
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=Laura Sirot
+|votes=11,777
+|percentage= 100.0
+}}
+{{Election box total no change|votes=11,777|percentage=100.0}}
+{{Election box end}}
+
+==District 33==
+The 33rd district includes all of [[Carroll County, Ohio|Carroll]], [[Columbiana County, Ohio|Columbiana]], and [[Mahoning County, Ohio|Mahoning]] counties.<ref name="districtmap"/> The incumbent is Republican [[Al Cutrona]], who was elected with 60.9% of the vote in 2024.<ref>{{cite news |title=2024 OH State Senate General Election Results |url=https://www.usatoday.com/elections/results/2024-11-05/ohio/state-senate |access-date=July 14, 2025 |work=USA Today |date=November 5, 2024 |language=en}}</ref>
+
+===Republican primary===
+====Candidates====
+=====Nominee=====
+*[[Al Cutrona]], incumbent state senator
+====Results====
+{{Election box begin no change|title=Republican primary results<ref name=" Republican primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Republican Party
+|candidate=[[Al Cutrona]] (incumbent)
+|votes=22,963
+|percentage= 100.0
+}}
+{{Election box total no change|votes=22,963|percentage=100.0}}
+{{Election box end}}
+
+===Democratic primary===
+====Candidates====
+====Nominee====
+*Michael Kripchak, businessman and former congressional candidate<ref>{{cite web |last1=Skolnick |first1=David |title=Kripchak files to challenge Cutrona for state senator |url=https://www.salemnews.net/news/local-news/2026/01/kripchak-files-to-challenge-cutrona-for-state-senator/ |website=Salem News |date=January 31, 2026 |access-date=January 31, 2026}}</ref>
+====Results====
+{{Election box begin no change|title=Democratic primary results<ref name=" Democratic primary results"/>}}
+{{Election box winning candidate with party link no change
+|party=Ohio Democratic Party
+|candidate=Michael Kripchak
+|votes=20,087
+|percentage= 100.0
+}}
+{{Election box total no change|votes=20,087|percentage=100.0}}
+{{Election box end}}
+
+== References ==
+{{Reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 1st district candidates'''
+*[https://craigriedelforohio.com/ Craig Riedel (R) for State Senate]
+
+'''Official campaign websites for 3rd district candidates'''
+*[https://www.staciebakerforohio.org/ Stacie Baker (D) for State Senate]
+*[https://www.michelereynolds.org/ Michele Reynolds (R) for State Senate]
+
+'''Official campaign websites for 5th district candidates'''
+*[https://www.plummerforohio.com/ Phil Plummer (R) for State Senate]
+
+'''Official campaign websites for 7th district candidates'''
+*[https://www.hainesforohio.com/ Zac Haines (R) for State Senate]
+*[https://www.caraforohio.com/ Cara Jacob (D) for State Senate]
+
+'''Official campaign websites for 9th district candidates'''
+*[https://cathyingram.com/ Catherine Ingram (D) for State Senate]
+*[https://www.votelindamatthews.com/ Linda Matthews (R) for State Senate]
+
+'''Official campaign websites for 11th district candidates'''
+*[https://paulahickshudson.com/ Paula Hicks-Hudson (D) for State Senate]
+
+'''Official campaign websites for 13th district candidates'''
+*[https://www.gaylemanning.com/ Gayle Manning (R) for State Senate]
+*[https://www.joemillerforohio.com/ Joe Miller (D) for State Senate]
+
+'''Official campaign websites for 15th district candidates'''
+*[https://latynamhumphrey.com/ Latyna Humphrey (D) for State Senate]
+
+'''Official campaign websites for 17th district candidates'''
+*[https://shanewilkin.com/ Shane Wilkin (R) for State Senate]
+
+'''Official campaign websites for 19th district candidates'''
+*[https://riversforohio.com Ryan Rivers (R) for State Senate]
+*[https://www.electjan.com/ Janet Wagner (D) for State Senate]
+
+'''Official campaign websites for 21st district candidates'''
+*[https://www.kentsmith.org/ Kent Smith (D) for State Senate]
+
+'''Official campaign websites for 23rd district candidates'''
+*[https://www.dintaman4ohio.com/ Robert Dintaman (R) for State Senate]
+*[https://www.briderosesweeney.com/ Bride Rose Sweeney (D) for State Senate]
+
+'''Official campaign websites for 25th district candidates'''
+*[https://demoraforohio.com/ Bill DeMora (D) for State Senate]
+*[https://www.donrobertsforohio.com/ Don Roberts (R) for State Senate]
+
+'''Official campaign websites for 27th district candidates'''
+*[https://www.steveforohiosenate.com/ Steve Demetriou (R) for State Senate]
+*[https://www.roberto4ohio.com/ Mike Roberto (D) for State Senate]
+
+'''Official campaign websites for 29th district candidates'''
+*[https://www.janetimkenforohio.com/ Jane Timken (R) for State Senate]
+
+'''Official campaign websites for 31st district candidates'''
+*[https://www.landisohio.com/ Al Landis (R) for State Senate]
+*[https://www.sirotforohio.org/ Laura Sirot (D) for State Senate]
+
+'''Official campaign websites for 33rd district candidates'''
+*[https://www.cutronaforohio.com/ Al Cutrona (R) for State Senate]
+*[https://www.kripchak.com/ Michael Kripchak (D) for State Senate]
+{{div col end}}
+{{2026 United States elections}}
+
+[[Category:2026 Ohio elections]]
+[[Category:2026 state legislature elections in the United States|Ohio Senate]]
+[[Category:Ohio Senate elections]]

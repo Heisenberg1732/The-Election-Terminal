@@ -1,20 +1,34 @@
+# Runtime dependencies of the deployed app (what the Dockerfile installs). Exact, tested versions live in constraints.txt -- install with:
+#     pip install -r requirements.txt -c constraints.txt
+# Ingestion/builders: requirements-ingestion.txt. Tests and tooling: requirements-dev.txt. Regenerate the lock with scripts/refresh_constraints.md.
 fastapi>=0.111
 uvicorn[standard]>=0.30
+websockets>=15.0         # isolated broadcast relay's compatible WebSocket bridge
 sqlalchemy>=2.0
 aiosqlite>=0.20
 psycopg2-binary>=2.9
 jinja2>=3.1
 python-multipart>=0.0.9
 geopandas>=0.14
-fiona>=1.9
-shapely>=2.0
+fiona>=1.9              # app/geo/load_boundaries.py selects the fiona I/O engine explicitly
+shapely>=2.1           # shared-border coverage simplification and gap-width checks
 pyproj>=3.6
 requests>=2.32
-apscheduler>=3.10
 pydantic>=2.7
 python-dateutil>=2.9
 tzdata>=2024.1
 httpx>=0.27
+sniffio>=1.3            # httpcore imports it on EVERY async request; when it is missing the failed import scans sys.path each time (measured: ~half the event-loop CPU of the live-results fetchers)
+timezonefinder>=6.5
+pdfplumber>=0.11
+pypdf>=6.21.4              # daily collection of original public polling toplines (reads PDFs fetched from the web: 6.21.4 closes the long-runtime / memory advisories)
+beautifulsoup4>=4.12
+openpyxl>=3.1
+reportlab>=4.0
 
-pytest>=8.2
-pytest-asyncio>=0.23
+# Security floors for packages reached only through the ones above (CODEBASE_AUDIT.md A14, OSV advisories checked 2026-10-22).
+certifi>=2026.10.19        # GHSA-6q48-6c7w-9gw2
+urllib3>=2.8.0             # GHSA-8988-9cw3-xx77 and streaming/decompression advisories
+cryptography>=50.0.0       # GHSA-g6cj-pr64-35w5 (pulled in by pdfminer.six)
+pillow>=13.0.0             # GHSA-8g5g-8vmr-9782 and other image-decoder advisories (pulled in by reportlab/pdfplumber)
+soupsieve>=4.0.0           # GHSA-mmhr-3c5m-f64f, GHSA-6655-6qjp-jx7x and two more: slow selector matching on hostile HTML (pulled in by beautifulsoup4; the results scrapers parse pages from the web)

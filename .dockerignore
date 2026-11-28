@@ -1,0 +1,45 @@
+.venv/
+.git/
+.github/
+__pycache__/
+**/__pycache__/
+*.pyc
+.pytest_cache/
+.claude/
+.env
+.env.*
+!.env.example
+
+# Dev-only tooling -- not imported by the running app. (ingestion/ IS imported by app/services/*, so it ships; only its raw scrape inputs and cache
+# are excluded below.) Excluding scripts/ also keeps
+# scripts/daily_election_data_check.md out of the image, so
+# app/services/boot_check.py's maybe_trigger_boot_check() sees no prompt
+# file and skips (it would otherwise try to spawn a local `claude` CLI
+# that doesn't exist in this container).
+scripts/
+tests/
+ingestion/ak_raw/
+ingestion/wikipedia_cache/
+
+# Owner-only state and working copies never ship in an image (SECURITY_AUDIT.md): the saved assistant API account (encrypted for this Windows
+# account, useless and unwanted on a server), database backups made by repair scripts (4+ GB of old copies) and leftover temporary files.
+data/metternich/anthropic_account.json
+data/metternich/anthropic_account.tmp
+data/backups/
+# Portrait research, unreleased source images and the reversible archive of
+# unused unverified photos are private maintenance data, not website assets.
+data/us_public_portraits/
+data/us_studio_portraits/
+data/us_office_portraits/
+**/*.tmp
+
+# Stale local backups -- never needed for a fresh deploy, and this one
+# alone is ~700MB.
+data/*.bak*
+data/uvicorn.*.log
+*.log
+
+bash_commands_raw.txt
+mcp_calls_raw.txt
+ps_commands_raw.txt
+civicapi_*.json

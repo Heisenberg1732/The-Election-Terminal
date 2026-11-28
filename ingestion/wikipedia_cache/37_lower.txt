@@ -1,0 +1,4970 @@
+<!-- title: 2026 North Carolina House of Representatives election -->
+{{Short description|none}}
+{{distinguish|2026 United States House of Representatives elections in North Carolina}}
+{{For|related races|2026 United States state legislative elections}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_date = {{Start date|2026|11|03}}
+| election_name = 2026 North Carolina House of Representatives election
+| country = North Carolina
+| type = legislative
+| ongoing = yes
+| previous_year = 2024
+| previous_election = 2024 North Carolina House of Representatives election
+| next_year = 2028
+| next_election = 2028 North Carolina House of Representatives election
+| seats_for_election = All 120 seats in the [[North Carolina House of Representatives]]
+| majority_seats = 61
+| image1 = Rep._Destin_Hall.jpg
+| party1 = [[North Carolina Republican Party|Republican]]
+| colour1 = ff3333
+| leader_since1 = January 8, 2025
+| leader1 = [[Destin Hall]]
+| leaders_seat1 = [[North Carolina's 87th House district|87th]] - [[Granite Falls, North Carolina|Granite Falls]]
+| last_election1 = '''71 seats''', 47.51%
+| seats_before1 = '''71'''
+| seats_needed1 = {{steady}}
+| image2 = Robert T. Reives, II (2023 portrait).jpg
+| colour2 = 3333ff
+| leader2 = [[Robert T. Reives II|Robert Reives]]
+| party2 = [[North Carolina Democratic Party|Democratic]]
+| leaders_seat2 = [[North Carolina's 54th House district|54th]] - [[Goldston, North Carolina|Goldston]]
+| leader_since2 = January 1, 2021
+| last_election2 = 49 seats, '''51.20%'''
+| seats_before2 = 47
+| seats_needed2 = {{increase}} 14
+| image4 =
+| colour4 = 
+| leader4 = 
+| party4 = [[Independent politician|Independent]]
+| leaders_seat4 = 
+| leader_since4 = 
+| last_election4 = 0 seats, N/A
+| seats_before4 = 2
+| seats_needed4 = N/A
+| map_image = File:2026 North Carolina House of Representatives election.svg
+| map_size = 300px
+| map_caption = {{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}}<br /> {{legend0|#92C5DE|Democratic incumbent}}<br />{{legend0|#808080|Vacant}}
+| before_election = [[Destin Hall]]
+| before_party = [[Republican Party (United States)|Republican]]
+| title = [[Speaker (politics)|Speaker]]
+}}
+
+{{Elections in North Carolina sidebar}}
+The '''2026 North Carolina House of Representatives election''' will be held on November 3, 2026, to elect all 120 members to [[North Carolina]]'s [[North Carolina House of Representatives|House of Representatives]]. Representatives will serve two-year terms. The election will coincide with elections for other offices, including for the [[2026 United States Senate election in North Carolina|U.S Senate]], [[2026 United States House of Representatives elections in North Carolina|U.S. House of Representatives]], and [[2026 North Carolina Senate election|State Senate]].<ref>{{Cite web |title=North Carolina House of Representatives elections, 2026 |url=https://ballotpedia.org/North_Carolina_House_of_Representatives_elections,_2026 |access-date=2025-09-10 |website=Ballotpedia |language=en}}</ref> Primary elections will be held on March 3.<ref>{{Cite web |title=Election Day {{!}} 2026 Primary Election |url=https://www.ncsbe.gov/news/events/election-day-2026-primary-election |access-date=19 May 2025 |website=North Carolina State Board of Elections}}</ref>
+
+In [[2024 North Carolina House of Representatives election|2024]], Democrats broke the Republican's veto-proof super majority in newly drawn districts by one seat.<ref>{{cite news |title=Democrats Break the GOP Supermajority in the Legislature–But Barely |url=https://www.theassemblync.com/politics/democrats-republicans-nc-assembly-supermajority/ |access-date=April 29, 2025 |publisher=The Assemby NC |date=November 6, 2024}}</ref> They also won the popular vote, getting 51% of the vote. Despite this however, Democrats only won 49 seats.
+
+{{Horizontal TOC|nonum=yes|noparens=yes|limit=4}}
+
+== Background ==
+Republicans have controlled the North Carolina House of Representatives since the [[2010 North Carolina House of Representatives election|2010 election]]. Republicans lost their [[supermajority]] in the chamber in the 2024 election, greatly increasing the [[veto power]] of incoming Democratic governor [[Josh Stein]].<ref>{{Cite web |last=Sherman |first=Lucille |date=2024-11-06 |title=NC Democrats break GOP legislative supermajority |url=https://www.axios.com/local/raleigh/2024/11/06/nc-democrats-break-gop-legislative-supermajority |access-date=2026-01-07 |website=Axios |language=en}}</ref> Prior to the swearing-in of the new legislature, however, Republicans overrode the [[Veto power in the United States#In state government|veto]] of outgoing governor [[Roy Cooper]] to strip numerous powers from statewide offices which Democrats had [[2024 North Carolina Council of State elections|won]].<ref>{{Cite web |last=Sherman |first=Lucille |date=December 11, 2024 |title=North Carolina GOP strips power from governor, attorney general |url=https://www.axios.com/local/raleigh/2024/12/11/nc-gop-governor-power-legislature-disaster-relief |access-date=January 7, 2026 |website=Axios}}</ref> Despite the loss of their supermajority, Republicans have still managed to override several of Stein's vetoes through crossover support from Democrats.<ref>{{Cite web |last=Hodges |first=David |date=2026-02-23 |title=North Carolina House veto battles could hinge on upcoming Democratic primaries |url=https://www.wbtv.com/2026/02/23/nc-house-veto-battles-could-hinge-upcoming-democratic-primaries/ |access-date=2026-03-04 |website=WBTV |language=en}}</ref> As it had in previous election cycles, this left the Democrats who voted with Republicans vulnerable to primary challenges, including some challengers supported directly by Stein. Ultimately, three Democrats, [[Shelly Willingham]], [[Carla Cunningham]], and [[Nasif Majeed]], lost renomination to more progressive challengers, often by large margins.<ref>{{Cite web |last=Perez Uribe Guinassi |first=Luciana |date=March 4, 2026 |title=Several NC Democratic lawmakers who voted with the GOP ousted in primary |url=https://www.newsobserver.com/news/politics-government/election/article314916863.html |access-date=March 4, 2026 |website=Raleigh News & Observer}}</ref> Cunningham and Majeed both [[Party switching in the United States|switched parties]] to become independents after their primary losses.<ref>{{Cite web |last=Kingdollar |first=Brandon |date=2026-04-27 |title=NC Rep. Nasif Majeed leaves Democratic Party, becoming second to do so after primary loss |url=https://ncnewsline.com/2026/04/27/nc-rep-nasif-majeed-leaves-democratic-party-becoming-second-to-do-so-after-primary-loss/ |access-date=2026-04-28 |website=NC Newsline |language=en-US}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Likely|R}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2025 North Carolina Forecasts |url=https://projects.statenavigate.com/25-26/states/nc/forecast.html#lower |access-date=2026-09-03 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Likely|R}}
+| August 27, 2026
+|}
+
+
+==Polling==
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- valign="bottom"
+!Poll source
+!Date(s)<br>administered
+!Sample<br>size{{efn|Key:<br />A – all adults<br />RV – registered voters<br />LV – likely voters<br />V – unclear|name="Key"}}
+!Margin<br>of error
+! style="width:100px;" |Republican
+! style="width:100px;" |Democratic
+!Other
+!Undecided
+|-
+|style="text-align: left;" |[[Catawba College]]/[[YouGov]]<ref>{{cite web |title=New Catawba College-YouGov Survey Finds Trump Approval Slips Further as Cooper Maintains Double-Digit Senate Lead in North Carolina |url=https://www.catawba.edu/news/all-news/2026/yougov-39/ |publisher=[[Catawba College]] |access-date=October 1, 2026 |date=September 30, 2026}}</ref>
+|September 4–15, 2026
+|885 (LV)
+|–
+|39%
+| {{party shading/Democratic}} |'''48%'''
+|1%{{Efn|"I would not vote in this race" with 1%; "I would vote for another candidate" with 0%}}
+|13%
+|-
+|style="text-align:left;"|[[Harper Polling]] (R)<ref>{{Cite web|url=https://bloximages.newyork1.vip.townnews.com/thecentersquare.com/content/tncms/assets/v3/editorial/8/85/885dfc5a-352d-4949-8a33-aad807ecee4c/6a05ccdfa3461.pdf.pdf|title=Survey of Likely 2026 General Election Voters|date=May 14, 2026|access-date=May 14, 2026}}</ref>
+|May 10–11, 2026
+|600 (LV)
+|±&#x20;4.0%
+|41%
+| {{party shading/Democratic}} |'''48%'''
+|–
+|11%
+|-
+|style="text-align:left;" rowspan="2|[[High Point University]]/[[YouGov]]<ref>{{Cite web|url=https://www.highpoint.edu/src/files/2023/08/HPU-Poll-120-Memo-1.pdf|title=High Point University Poll 120: Memo Release|website=[[High Point University]]|date=April 16, 2026|access-date=April 16, 2026}}</ref>
+|rowspan="2|March 26 – April 6, 2026
+|703 (LV)
+|±&nbsp;4.3%
+|43%
+|{{party shading/Democratic}}|'''47%'''
+|2%
+|7%
+|-
+|800 (RV)
+|±&nbsp;4.1%
+|41%
+|{{party shading/Democratic}}|'''45%'''
+|2%
+|11%
+|-
+| style="text-align:left;"|[[Harper Polling]] (R)<ref>{{Cite web|url=https://www.carolinajournal.com/polls/march-2026-roy-cooper-leads-michael-whatley-in-senate-race-by-nearly-8-points/|title=March 2026 — Roy Cooper leads Michael Whatley in Senate Race by nearly 8 points |first=David N.|last=Bass|website=Carolina Journal|date=September 18, 2025|access-date=March 26, 2026}}</ref>{{efn-ua|name=CJ|Poll sponsored by ''The Carolina Journal''}}
+|March 22–23, 2026
+|600 (LV)
+|±&nbsp;4.0%
+|43%
+|{{party shading/Democratic}} |'''45%'''
+|–
+|12%
+|-
+| style="text-align: left;" |[[Change Research]] (D)<ref>{{Cite web |date=2026-02-20|title=North Carolina Voters – February 2026|url=https://changeresearch.com/north-carolina-voters-february-2026/|access-date=2026-02-20|language=en-US}}</ref>
+|January 31 – February 4, 2026
+|1,069 (V)
+|±&nbsp;3.1%
+|42%
+| {{party shading/Democratic}} |'''45%'''
+|–
+|14%
+|-
+| style="text-align: left;" |[[Change Research]] (D)<ref>{{Cite web |date=2026-01-20|title=The January Carolina Forward Poll - Carolina Forward|url=https://carolinaforward.org/blog/the-january-carolina-forward-poll/|access-date=2026-01-20|language=en-US}}</ref>{{efn-ua|Poll sponsored by Carolina Forward|name=CFWD}}
+|January 5–7, 2026
+|1,105 (LV)
+|±&nbsp;3.5%
+|'''43%'''
+|'''43%'''
+|–
+|14%
+|}
+
+==Results summary==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! class="unsortable"|District
+!  {{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Dave's Redistricting |url=https://davesredistricting.org/maps#stats::42841eaa-3a00-49ce-ba28-77726707251a |access-date=June 26, 2026 |language=en}}</ref>
+! class="unsortable"|[[Incumbent]]
+! colspan="2"| Party
+! class="unsortable"|Elected
+! colspan="2"|Party
+|-
+| [[North Carolina's 1st House district|1st]]
+| {{Shading PVI|R|29.7}}
+| [[Ed Goodwin]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 2nd House district|2nd]]
+| {{Shading PVI|D|10.1}}
+| [[Ray Jeffers]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Ray Jeffers]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 3rd House district|3rd]]
+| {{Shading PVI|R|20.1}}
+| [[Steve Tyson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 4th House district|4th]]
+| {{Shading PVI|R|24.3}}
+| [[Jimmy Dixon (politician)|Jimmy Dixon]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 5th House district|5th]]
+| {{Shading PVI|R|6.7}}
+| [[Bill Ward (North Carolina politician)|Bill Ward]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 6th House district|6th]]
+| {{Shading PVI|R|22.2}}
+| [[Joe Pike]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 7th House district|7th]]
+| {{Shading PVI|R|12.5}}
+| [[Matthew Winslow]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 8th House district|8th]]
+| {{Shading PVI|D|26.8}}
+| [[Gloristine Brown]]
+| style="background:{{party color|Democratic Party (United States)}}"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 9th House district|9th]]
+| {{Shading PVI|R|9.8}}
+| [[Timothy Reeder]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 10th House district|10th]]
+| {{Shading PVI|R|16.3}}
+| [[John R. Bell IV|John Bell]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 11th House district|11th]]
+| {{Shading PVI|D|32.5}}
+| [[Allison Dahle]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 12th House district|12th]]
+| {{Shading PVI|R|11.6}}
+| [[Chris Humphrey (politician)|Chris Humphrey]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 13th House district|13th]]
+| {{Shading PVI|R|40.4}}
+| [[Celeste Cairns]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 14th House district|14th]]
+| {{Shading PVI|R|31.4}}
+| [[Wyatt Gable]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Wyatt Gable]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[North Carolina's 15th House district|15th]]
+| {{Shading PVI|R|33.4}}
+| [[Phil Shepard]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 16th House district|16th]]
+| {{Shading PVI|R|39.2}}
+| [[Carson Smith (politician)|Carson Smith]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 17th House district|17th]]
+| {{Shading PVI|R|23.1}}
+| [[Frank Iler]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 18th House district|18th]]
+| {{Shading PVI|D|21.3}}
+| [[Deb Butler]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 19th House district|19th]]
+| {{Shading PVI|R|20.9}}
+| [[Charlie Miller (North Carolina politician)|Charlie Miller]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 20th House district|20th]]
+| {{Shading PVI|R|10.2}}
+| [[Ted Davis Jr.]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 21st House district|21st]]
+| {{Shading PVI|D|26.3}}
+| [[Ya Liu]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 22nd House district|22nd]]
+| {{Shading PVI|R|26.9}}
+| [[William Brisson]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 23rd House district|23rd]]
+| {{Shading PVI|D|17.0}}
+| [[Shelly Willingham]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 24th House district|24th]]
+| {{Shading PVI|R|1.7}}
+| [[Dante Pittman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[North Carolina's 25th House district|25th]]
+| {{Shading PVI|D|0.1}}
+| [[Allen Chesser]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 26th House district|26th]]
+| {{Shading PVI|R|11.6}}
+| [[Donna McDowell White]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 27th House district|27th]]
+| {{Shading PVI|D|17.0}}
+| [[Rodney D. Pierce|Rodney Pierce]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[North Carolina's 28th House district|28th]]
+| {{Shading PVI|R|34.1}}
+| [[Larry C. Strickland|Larry Strickland]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 29th House district|29th]]
+| {{Shading PVI|D|68.3}}
+| [[Vernetta Alston]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Vernetta Alston]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem 
+|-
+| [[North Carolina's 30th House district|30th]]
+| {{Shading PVI|D|71.0}}
+| [[Marcia Morey]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 31st House district|31st]]
+| {{Shading PVI|D|60.1}}
+| [[Zack Forde-Hawkins]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Zack Forde-Hawkins]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 32nd House district|32nd]]
+| {{Shading PVI|D|0.5}}
+| [[Bryan Cohn]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[North Carolina's 33rd House district|33rd]]
+| {{Shading PVI|D|41.1}}
+| [[Monika Johnson-Hostler]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[North Carolina's 34th House district|34th]]
+| {{Shading PVI|D|30.8}}
+| [[Tim Longest]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 35th House district|35th]]
+| {{Shading PVI|R|1.9}}
+| [[Mike Schietzelt]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[North Carolina's 36th House district|36th]]
+| {{Shading PVI|D|11.7}}
+| [[Julie von Haefen]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 37th House district|37th]]
+| {{Shading PVI|R|2.9}}
+| [[Erin Paré]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 38th House district|38th]]
+| {{Shading PVI|D|62.0}}
+| [[Abe Jones (politician)|Abe Jones]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Abe Jones (politician)|Abe Jones]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 39th House district|39th]]
+| {{Shading PVI|D|25.1}}
+| [[James Roberson (politician)|James Roberson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[North Carolina's 40th House district|40th]]
+| {{Shading PVI|D|27.7}}
+| [[Phil Rubin]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 41st House district|41st]]
+| {{Shading PVI|D|34.1}}
+| [[Maria Cervania]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 42nd House district|42nd]]
+| {{Shading PVI|D|46.5}}
+| [[Mike Colvin]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Mike Colvin]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 43rd House district|43rd]]
+| {{Shading PVI|R|12.5}}
+| [[Diane Wheatley]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 44th House district|44th]]
+| {{Shading PVI|D|20.4}}
+| [[Charles Smith (North Carolina politician)|Charles Smith]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem 
+| 
+| 
+| 
+|-
+| [[North Carolina's 45th House district|45th]]
+| {{Shading PVI|D|15.0}}
+| [[Frances Jackson (politician)|Frances Jackson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Frances Jackson (politician)|Frances Jackson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem 
+|-
+| [[North Carolina's 46th House district|46th]]
+| {{Shading PVI|R|34.8}}
+| [[Brenden Jones]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 47th House district|47th]]
+| {{Shading PVI|R|24.0}}
+| [[John Lowery (politician)|John Lowery]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 48th House district|48th]]
+| {{Shading PVI|D|0.9}}
+| [[Garland E. Pierce|Garland Pierce]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 49th House district|49th]]
+| {{Shading PVI|D|40.2}}
+| [[Cynthia Ball]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 50th House district|50th]]
+| {{Shading PVI|D|15.1}}
+| [[Renee Price]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Renee Price]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem 
+|-
+| [[North Carolina's 51st House district|51st]]
+| {{Shading PVI|R|25.7}}
+| [[John I. Sauls|John Sauls]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 52nd House district|52nd]]
+| {{Shading PVI|R|18.9}}
+| [[Ben Moss]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 53rd House district|53rd]]
+| {{Shading PVI|R|25.6}}
+| [[Howard Penny Jr.]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 54th House district|54th]]
+| {{Shading PVI|D|8.4}}
+| [[Robert T. Reives II|Robert Reives]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Robert T. Reives II|Robert Reives]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 55th House district|55th]]
+| {{Shading PVI|R|25.8}}
+| [[Mark Brody]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 56th House district|56th]]
+| {{Shading PVI|D|71.5}}
+| [[Allen Buansi]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 57th House district|57th]]
+| {{Shading PVI|D|35.3}}
+| [[Tracy Clark (politician)|Tracy Clark]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Tracy Clark (politician)|Tracy Clark]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 58th House district|58th]]
+| {{Shading PVI|D|49.8}}
+| [[Amos Quick]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Amos Quick]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 59th House district|59th]]
+| {{Shading PVI|R|9.9}}
+| [[Alan Branson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 60th House district|60th]]
+| {{Shading PVI|D|24.3}}
+| [[Amanda Cook (politician)|Amanda Cook]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem 
+| 
+| 
+| 
+|-
+| [[North Carolina's 61st House district|61st]]
+| {{Shading PVI|D|56.0}}
+| [[Pricey Harrison]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Pricey Harrison]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 62nd House district|62nd]]
+| {{Shading PVI|R|6.0}}
+| [[John Blust]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+|  
+|-
+| [[North Carolina's 63rd House district|63rd]]
+| {{Shading PVI|R|7.7}}
+| [[Stephen M. Ross (politician)|Stephen Ross]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 64th House district|64th]]
+| {{Shading PVI|R|8.6}}
+| [[Dennis Riddell]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 65th House district|65th]]
+| {{Shading PVI|R|35.8}}
+| [[Reece Pyrtle]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 66th House district|66th]]
+| {{Shading PVI|D|27.5}}
+| [[Sarah Crawford (politician)|Sarah Crawford]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Sarah Crawford (politician)|Sarah Crawford]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 67th House district|67th]]
+| {{Shading PVI|R|47.4}}
+| [[Cody Huneycutt]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 68th House district|68th]]
+| {{Shading PVI|R|20.7}}
+| [[David Willis (politician)|David Willis]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 69th House district|69th]]
+| {{Shading PVI|R|24.9}}
+| [[Dean Arp]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 70th House district|70th]]
+| {{Shading PVI|R|52.9}}
+| [[Brian Biggs (politician)|Brian Biggs]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 71st House district|71st]]
+| {{Shading PVI|D|38.3}}
+| [[Kanika Brown]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Kanika Brown]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 72nd House district|72nd]]
+| {{Shading PVI|D|48.8}}
+| [[Amber Baker]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Amber Baker]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 73rd House district|73rd]]
+| {{Shading PVI|R|6.4}}
+| [[Jonathan Almond]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+|
+|
+|
+|-
+| [[North Carolina's 74th House district|74th]]
+| {{Shading PVI|R|7.4}}
+| [[Jeff Zenger]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 75th House district|75th]]
+| {{Shading PVI|R|11.9}}
+| [[Donny Lambeth]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 76th House district|76th]]
+| {{Shading PVI|R|24.1}}
+| [[Harry J. Warren|Harry Warren]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 77th House district|77th]]
+| {{Shading PVI|R|53.2}}
+| [[Julia C. Howard|Julia Craven Howard]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 78th House district|78th]]
+| {{Shading PVI|R|49.5}}
+| [[Neal Jackson (North Carolina politician)|Neal Jackson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+|  
+|-
+| [[North Carolina's 79th House district|79th]]
+| {{Shading PVI|R|27.3}}
+| [[Keith Kidwell]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| ''Darren Armstrong''
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[North Carolina's 80th House district|80th]]
+| {{Shading PVI|R|50.4}}
+| [[Sam Watford]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 81st House district|81st]]
+| {{Shading PVI|R|43.5}}
+| [[Larry Potts]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 82nd House district|82nd]]
+| {{Shading PVI|R|8.5}}
+| [[Brian Echevarria]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 83rd House district|83rd]] 
+| {{Shading PVI|R|31.2}}
+| [[Grant Campbell (American politician)|Grant Campbell]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[North Carolina's 84th House district|84th]]
+| {{Shading PVI|R|35.8}}
+| [[Jeffrey McNeely]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 85th House district|85th]]
+| {{Shading PVI|R|46.9}}
+| [[Dudley Greene]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 86th House district|86th]]
+| {{Shading PVI|R|41.1}}
+| [[Hugh Blackwell]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 87th House district|87th]]
+| {{Shading PVI|R|49.2}}
+| [[Destin Hall]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 88th House district|88th]]
+| {{Shading PVI|D|37.9}}
+| [[Mary Gardner Belk|Mary Belk]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 89th House district|89th]]
+| {{Shading PVI|R|49.1}}
+| [[Mitchell S. Setzer|Mitchell Setzer]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 90th House district|90th]]
+| {{Shading PVI|R|56.4}}
+| Dan Kiger
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 91st House district|91st]]
+| {{Shading PVI|R|34.4}}
+| [[Kyle Hall]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 92nd House district|92nd]]
+| {{Shading PVI|D|38.8}}
+| [[Terry M. Brown Jr.|Terry Brown]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Terry M. Brown Jr.|Terry Brown]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 93rd House district|93rd]]
+| {{Shading PVI|R|16.2}}
+| [[Ray Pickett]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 94th House district|94th]]
+| {{Shading PVI|R|57.6}}
+| [[Blair Eddins]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 95th House district|95th]]
+| {{Shading PVI|R|27.2}}
+| [[Todd Carver]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 96th House district|96th]]
+| {{Shading PVI|R|26.7}}
+| [[Jay Adams (politician)|Jay Adams]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 97th House district|97th]]
+| {{Shading PVI|R|45.6}}
+| [[Heather Rhyne]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 98th House district|98th]]
+| {{Shading PVI|D|2.6}}
+| [[Beth Gardner Helfrich|Beth Helfrich]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem 
+|
+|
+|
+|-
+| [[North Carolina's 99th House district|99th]]
+| {{Shading PVI|D|63.9}}
+| [[Nasif Majeed]]
+| style="background:{{party color|Independent (United States)}};"|
+| Ind
+| ''Veleria Levy''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem 
+|-
+| [[North Carolina's 100th House district|100th]]
+| {{Shading PVI|D|25.1}}
+| [[Julia Greenfield]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Julia Greenfield]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 101st House district|101st]]
+| {{Shading PVI|D|37.4}}
+| [[Carolyn Logan]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Carolyn Logan]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 102nd House district|102nd]]
+| {{Shading PVI|D|48.4}}
+| [[Becky Carney]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 103rd House district|103rd]]
+| {{Shading PVI|D|14.5}}
+| [[Laura Budd]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Laura Budd]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 104th House district|104th]]
+| {{Shading PVI|D|19.1}}
+| [[Brandon Lofton]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 105th House district|105th]]
+| {{Shading PVI|D|0.6}}
+| [[Tricia Cotham]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 106th House district|106th]]
+| {{Shading PVI|D|50.8}}
+| [[Carla Cunningham]]
+| style="background:{{party color|Independent (United States)}};"|
+| Ind
+| ''Rodney Sadler''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem 
+|-
+| [[North Carolina's 107th House district|107th]]
+| {{Shading PVI|D|59.5}}
+| [[Aisha Dew]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Aisha Dew]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 108th House district|108th]]
+| {{Shading PVI|R|29.9}}
+| [[John Torbett]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 109th House district|109th]]
+| {{Shading PVI|R|14.9}}
+| [[Donnie Loftis]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 110th House district|110th]]
+| {{Shading PVI|R|32.2}}
+| [[Kelly Hastings]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 111th House district|111th]]
+| {{Shading PVI|R|47.7}}
+| [[Paul Scott (North Carolina politician)|Paul Scott]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+|   
+|-
+| [[North Carolina's 112th House district|112th]]
+| {{Shading PVI|D|52.1}}
+| [[Jordan Lopez]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Jordan Lopez]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 113th House district|113th]]
+| {{Shading PVI|R|31.4}}
+| [[Jake Johnson (politician)|Jake Johnson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 114th House district|114th]]
+| {{Shading PVI|D|17.5}}
+| [[Eric Ager]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Eric Ager]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 115th House district|115th]]
+| {{Shading PVI|R|2.9}}
+| [[Lindsey Prather]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[North Carolina's 116th House district|116th]]
+| {{Shading PVI|D|60.7}}
+| [[Brian Turner (politician)|Brian Turner]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Brian Turner (politician)|Brian Turner]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[North Carolina's 117th House district|117th]]
+| {{Shading PVI|R|11.9}}
+| [[Jennifer Balkcom]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 118th House district|118th]]
+| {{Shading PVI|R|24.6}}
+| [[Mark Pless]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+| [[North Carolina's 119th House district|119th]]
+| {{Shading PVI|R|12.5}}
+| [[Anna Ferguson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[North Carolina's 120th House district|120th]]
+| {{Shading PVI|R|48.6}}
+| [[Karl Gillespie]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep 
+| 
+| 
+| 
+|-
+|}
+† - Incumbent not seeking re-election
+
+{| class="wikitable"
+|+
+! colspan="2" |Party
+!Seats contested
+!Current seats
+|-
+! style="background-color:{{party color|Republican Party (United States)}}"|
+| Republican
+|96
+|71
+|-
+! style="background-color:{{party color|Democratic Party (United States)}}"|
+|Democratic
+|118
+|49
+|-
+|-
+! style="background-color:{{party color|Libertarian Party (United States)}}"|
+| Libertarian
+|9
+|0
+|-
+|
+|'''Total'''
+|'''223'''
+|'''120'''
+|}
+
+===Retirements===
+====Republicans====
+*[[North Carolina's 7th House district|District 7]]: [[Matthew Winslow]] is retiring.<ref>{{cite news |last1=Dillon |first1=A.P. |title=Statehouse Rep. Matthew Winslow will not seek reelection |url=https://nsjonline.com/article/2025/12/statehouse-rep-matthew-winslow-will-not-seek-reelection/ |access-date=December 24, 2025 |work=[[North State Journal]] |date=December 16, 2025 |archive-url=https://web.archive.org/web/20251224225040/https://nsjonline.com/article/2025/12/statehouse-rep-matthew-winslow-will-not-seek-reelection/ |archive-date=December 24, 2025 |language=English |url-status=live}}</ref>
+*[[North Carolina's 20th House district|District 20]]: [[Ted Davis Jr.]] is retiring.<ref>{{Cite web |date=November 17, 2025 |first=Jon |last=Evans |title=Rep. Ted Davis to retire at end of current term, NHC Commissioner Scalise plans run for the seat |url=https://www.wect.com/2025/11/17/rep-ted-davis-retire-end-current-term-nhc-commissioner-scalise-plans-run-seat/ |access-date=December 5, 2025 |website=[[WECT]]}}</ref>
+*[[North Carolina's 22nd House district|District 22]]: [[William Brisson]] is retiring.<ref>{{Cite web |date=November 24, 2025 |title=Rep. Brisson announces retirement from NC House |url=https://www.clintonnc.com/news/111491/rep-britt-announces-retirement-from-nc-house |access-date=December 5, 2025 |website=[[The Sampson Independent]]}}</ref>
+*[[North Carolina's 51st House district|District 51]]: [[John I. Sauls|John Sauls]] is retiring.<ref>{{cite news |title=Taylor, Laudate file for office |url=https://rantnc.com/2025/12/15/taylor-laudate-file-for-office/ |access-date=December 24, 2025 |work=The Rant |date=December 15, 2025 |archive-url=https://web.archive.org/web/20251224235931/https://rantnc.com/2025/12/15/taylor-laudate-file-for-office/ |archive-date=December 24, 2025 |language=English |url-status=live}}</ref>
+*[[North Carolina's 55th House district|District 55]]: [[Mark Brody]] is retiring.<ref>{{Cite web |date=July 10, 2025 |title=Brody won't seek reelection |url=https://enquirerjournal.com/enquirer_journal/brody-wont-seek-reelection/article_16ce4ee1-9007-5349-b8f2-cc7ea9046408.html |url-access=subscription |access-date=November 6, 2025 |website=The Enquirer Journal}}</ref>
+*[[North Carolina's 63rd House district|District 63]]: [[Stephen M. Ross (politician)|Stephen Ross]] is retiring.<ref>{{Cite web |date=December 3, 2025 |title=State Rep. Stephen Ross won’t run for reelection |url=https://alamancenews.com/state-rep-stephen-ross-wont-run-for-reelection/ |access-date=December 5, 2025 |website=[[The Alamance News]]}}</ref>
+*[[North Carolina's 76th House district|District 76]]: [[Harry J. Warren|Harry Warren]] is retiring to run for [[Rowan County, North Carolina|Rowan County]] Clerk of Superior Court.<ref>{{Cite web |last=Sullivan |first=Robert |date=2025-12-02 |title=Warren announces candidacy for Clerk of Superior Court, stepping back from Raleigh |url=https://www.salisburypost.com/2025/12/02/warren-announces-candidacy-for-clerk-of-superior-court-stepping-back-from-raleigh/ |access-date=2025-12-04 |website=Salisbury Post |language=en}}</ref>
+#[[North Carolina's 117th House district|District 117]]: [[Jennifer Balkcom]] is retiring to [[2026 United States House of Representatives elections in North Carolina#District 11|run for Congress]] in {{ushr|NC|11}}.<ref>{{cite news |last1=González |first1=Oriana |title=N.C. Republicans Pick State Lawmaker to Replace Chuck Edwards on Ballot |url=https://www.notus.org/2026-election/north-carolina-chuck-edwards-replace-ballot-jennifer-balkcom |access-date=August 10, 2026 |work=[[NOTUS (website)|NOTUS]] |date=August 10, 2026}}</ref>
+
+
+===Incumbents defeated in primary elections===
+Four Republican and three Democratic incumbents lost renomination in their respective primary elections.<ref>{{cite web|url=https://www.wunc.org/politics/2026-03-03/at-least-eight-incumbent-nc-legislators-lose-primaries|title=At least eight incumbent NC legislators lose their primaries|first=Colin|last=Campbell|date=March 3, 2026|access-date=March 7, 2026|website=[[WUNC (FM)|WUNC]]}}</ref>
+====Republicans====
+*[[North Carolina's 65th House district|District 65]]: [[Reece Pyrtle]] lost renomination to Seth Woodall.
+*[[North Carolina's 79th House district|District 79]]: [[Keith Kidwell]] lost renomination to Darren Armstrong.
+*[[North Carolina's 110th House district|District 110]]: [[Kelly Hastings]] lost renomination to Caroline Eason.
+*[[North Carolina's 118th House district|District 118]]: [[Mark Pless]] lost renomination to Jimmy Rogers.
+====Democrats====
+*[[North Carolina's 23rd House district|District 23]]: [[Shelly Willingham]] lost renomination to Patricia Smith.
+*[[North Carolina's 99th House district|District 99]]: [[Nasif Majeed]] lost renomination to Veleria Levy.
+*[[North Carolina's 106th House district|District 106]]: [[Carla Cunningham]] lost renomination to Rodney Sadler.
+
+==Detailed results==
+<ref>{{cite web|url=https://s3.amazonaws.com/dl.ncsbe.gov/Elections/2026/Candidate%20Filing/2026_primary_candidate_list_by_contest_federal_and_state.pdf|title=2026 Primary Candidate List By Contest - Federal and State Only|publisher=North Carolina State Board of Elections|date=December 19, 2025|accessdate=December 21, 2025}}</ref>
+===Districts 1-19===
+====District 1====
+Incumbent Republican [[Ed Goodwin]] has represented the 1st district since 2019.
+{{Election box begin no change|title=North Carolina House of Representatives 1st district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1507] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Ed Goodwin]] (incumbent)
+| votes = 5,078
+| percentage = 52.51%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = John Spruill
+| votes = 4,593
+| percentage = 47.49% 
+}}
+{{Election box total no change
+| votes = 9,671
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 1st district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Ed Goodwin]] (incumbent)
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Claude (Dorsey) Harris
+| votes =  
+| percentage = 
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 2====
+Incumbent Democrat [[Ray Jeffers]] has represented the 2nd district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 2nd district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Ray Jeffers]] (incumbent)
+| votes = 
+| percentage =  100%
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 3====
+Incumbent Republican [[Steve Tyson]] has represented the 3rd district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 3rd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party =  Republican Party (United States)
+| candidate = [[Steve Tyson]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Diannia Bright
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Libertarian Party (United States)
+| candidate = Angela Humphries
+| votes = 
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 4====
+Incumbent Republican [[Jimmy Dixon (politician)|Jimmy Dixon]] has represented the 4th district since 2011.
+{{Election box begin no change|title=North Carolina House of Representatives 4th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1516] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Jimmy Dixon (politician)|Jimmy Dixon]] (incumbent)
+| votes = 5,489
+| percentage = 81.67%  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Marcella Barbour
+| votes = 1,232
+| percentage = 18.33%
+}}
+{{Election box total no change
+| votes = 6,721
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 4th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Jimmy Dixon (politician)|Jimmy Dixon]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Vernon Moore
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 5====
+Incumbent Republican [[Bill Ward (North Carolina politician)|Bill Ward]] has represented the 5th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 5th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Bill Ward (North Carolina politician)|Bill Ward]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Sam Davis III
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 6====
+Incumbent Republican [[Joe Pike]] has represented the 6th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 6th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1520] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Tony Spears
+| votes = 2,489
+| percentage = 60.32%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Joshua Estep
+| votes = 1,637
+| percentage = 39.68%
+}}
+{{Election box total no change
+| votes = 4,126
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 6th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1520] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Joe Pike]] (incumbent)
+| votes = 2,139
+| percentage = 53.39% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = W. H. (Bill) Morris
+| votes = 1,867
+| percentage = 46.61%
+}}
+{{Election box total no change
+| votes = 4,006
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 6th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Joe Pike]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Tony Spears
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 7====
+Incumbent Republican [[Matthew Winslow]] has represented the 7th district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 7th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Cory Thornton
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Mark Speed
+| votes =   
+| percentage =    
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 8====
+Incumbent Democrat [[Gloristine Brown]] has represented the 8th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 8th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Gloristine Brown]] (incumbent)
+| votes = 
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Cathy Thorne Bynum
+| votes =   
+| percentage = 
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 9====
+Incumbent Republican [[Timothy Reeder]] has represented the 9th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 9th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1529] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Claire Kempner
+| votes = 4,797
+| percentage = 67.21%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Lenton Brown
+| votes = 2,340
+| percentage = 32.79%
+}}
+{{Election box total no change
+| votes = 7,137
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 9th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Timothy Reeder]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Claire Kempner
+| votes = 
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 10====
+Incumbent Republican [[John R. Bell IV|John Bell]] has represented the 10th district since 2013.
+{{Election box begin no change|title=North Carolina House of Representatives 10th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[John R. Bell IV|John Bell]] (incumbent)
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Zyaire Webb
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 11====
+Incumbent Democrat [[Allison Dahle]] has represented the 11th district since 2019.
+{{Election box begin no change|title=North Carolina House of Representatives 11th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Allison Dahle]] (incumbent)
+| votes =   
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Libertarian Party (United States)
+| candidate = Matthew Kordon
+| votes = 
+| percentage =  
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 12====
+Incumbent Republican [[Chris Humphrey (politician)|Chris Humphrey]] has represented the 12th district since 2019
+{{Election box begin no change
+|title = North Carolina House of Representatives 12th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Chris Humphrey (politician)|Chris Humphrey]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Don Hardy
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 13====
+Incumbent Republican [[Celeste Cairns]] has represented the 13th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 13th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Celeste Cairns]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Jason Moore
+| votes =  
+| percentage =   
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 14====
+Incumbent Republican [[Wyatt Gable]] has represented the 14th district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 14th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Wyatt Gable]] (incumbent)
+| votes =  
+| percentage = 100%
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Republican Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 15====
+Incumbent Republican [[Phil Shepard]] has represented the 15th district since 2011.
+{{Election box begin no change|title=North Carolina House of Representatives 15th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Phil Shepard]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Christopher Schulte
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 16====
+Incumbent Republican [[Carson Smith (politician)|Carson Smith]] has represented the 16th district since 2019.
+{{Election box begin no change|title=North Carolina House of Representatives 16th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1552] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Carson Smith (politician)|Carson Smith]] (incumbent)
+| votes = 6,380
+| percentage = 76.48%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Joshua Patti
+| votes = 1,962
+| percentage = 23.52%
+}}
+{{Election box total no change
+| votes = 8,342
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 16th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Carson Smith (politician)|Carson Smith]] (incumbent)
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Jim Harris
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 17====
+Incumbent Republican [[Frank Iler]] has represented the 17th district since 2009.
+{{Election box begin no change|title=North Carolina House of Representatives 17th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1555] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Frank Iler]] (incumbent)
+| votes = 8,385
+| percentage = 74.38%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Nia Moore
+| votes = 2,888
+| percentage = 25.62%
+}}
+{{Election box total no change
+| votes = 11,273
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 17th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Frank Iler]] (incumbent)
+| votes =  
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Dennis Breen
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 18====
+Incumbent Democrat [[Deb Butler]] has represented the 18th district since 2017.
+{{Election box begin no change|title=North Carolina House of Representatives 18th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Deb Butler]] (incumbent)
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Latisha Grady
+| votes =  
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 19====
+Incumbent Republican [[Charlie Miller (North Carolina politician)|Charlie Miller]] has represented the 19th district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 19th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Charlie Miller (North Carolina politician)|Charlie Miller]] (incumbent)
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Scott Nasif
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+===Districts 20-39===
+====District 20====
+Incumbent Republican [[Ted Davis Jr.]] has represented the 20th district and its predecessors since 2012. Davis Jr. isn't seeking re-election.
+{{Election box begin no change|title=North Carolina House of Representatives 20th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Dane Scalise
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Tim Merrick
+| votes = 
+| percentage =  
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 21====
+Incumbent Democrat [[Ya Liu]] has represented the 21st district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 21st district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Ya Liu]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States) 
+| candidate = Bryson Johnson
+| votes = 
+| percentage =   
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 22====
+Incumbent Republican [[William Brisson]] has represented the 22nd district since 2007. Brisson isn't seeking re-election.
+{{Election box begin no change|title=North Carolina House of Representatives 22nd district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1570] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Wellie Jackson
+| votes = 7,155
+| percentage = 77.23%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Jerol Kivett
+| votes = 2,109
+| percentage = 22.77%  
+}}
+{{Election box total no change
+| votes = 9,264
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 22nd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Wellie Jackson
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Jimmy Melvin
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 23====
+Incumbent Democrat [[Shelly Willingham]] has represented the 23rd district since 2015.
+{{Election box begin no change|title=North Carolina House of Representatives 23rd district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1571] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Patricia Smith
+| votes = 5,231
+| percentage = 55.70%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Shelly Willingham]] (incumbent)
+| votes = 4,161
+| percentage = 44.30%
+}}
+{{Election box total no change
+| votes = 9,392
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 23rd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Patricia Smith 
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Brent Roberson
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 24====
+Incumbent Democrat [[Dante Pittman]] has represented the 24th district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 24th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Dante Pittman]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Blake Boykin
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 25====
+Incumbent Republican [[Allen Chesser]] has represented the 25th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 25th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1577] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Lorenza Wilkins
+| votes = 4,964
+| percentage = 57.07%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Harris Walker
+| votes = 3,734
+| percentage = 42.93%
+}}
+{{Election box total no change
+| votes = 8,698
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 25th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Allen Chesser]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Lorenza Wilkins
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Libertarian Party (United States)
+| candidate = Nick Taylor
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 26====
+Incumbent Republican [[Donna McDowell White]] has represented the 26th district since 2017.
+{{Election box begin no change|title=North Carolina House of Representatives 26th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1582] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Donna McDowell White]] (incumbent)
+| votes = 4,816
+| percentage = 70.46% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Margie Beth Riedel
+| votes = 2,019
+| percentage = 29.54%
+}}
+{{Election box total no change
+| votes = 6,835
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 26th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Donna McDowell White]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = L'Bertrice Solomon
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 27====
+Incumbent Democrat [[Rodney D. Pierce|Rodney Pierce]] has represented the 27th district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 27th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1583] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Rodney D. Pierce|Rodney Pierce]] (incumbent)
+| votes = 8,715
+| percentage = 64.17%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Michael H. Wray|Michael Wray]]
+| votes = 4,866
+| percentage = 35.83%
+}}
+{{Election box total no change
+| votes = 13,581
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 27th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Rodney D. Pierce|Rodney Pierce]] (incumbent)
+| votes =   
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Kenneth Bentley Jr.
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 28====
+Incumbent Republican [[Larry C. Strickland|Larry Strickland]] has represented the 28th district since 2017.
+{{Election box begin no change|title=North Carolina House of Representatives 28th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1588] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Larry C. Strickland|Larry Strickland]] (incumbent)
+| votes = 7,056
+| percentage = 89.11%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Eric Bowles Sr.
+| votes = 862
+| percentage = 10.89%
+}}
+{{Election box total no change
+| votes = 7,918
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 28th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Larry C. Strickland|Larry Strickland]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = D. Matthew Bailey
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 29====
+Incumbent Democrat [[Vernetta Alston]] has represented the 29th district since 2020.
+{{Election box begin no change|title=North Carolina House of Representatives 29th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Vernetta Alston]] (incumbent)
+| votes =  
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 30====
+Incumbent Democrat [[Marcia Morey]] has represented the 30th district since 2017.
+{{Election box begin no change|title=North Carolina House of Representatives 30th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Marcia Morey]] (incumbent) 
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Libertarian Party (United States)
+| candidate = Ray Ubinger
+| votes =  
+| percentage =   
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 31====
+Incumbent Democrat [[Zack Forde-Hawkins]] has represented the 31st district since 2019.
+{{Election box begin no change|title=North Carolina House of Representatives 31st district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Zack Forde-Hawkins]] (incumbent)
+| votes =  
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 32====
+Incumbent Democrat [[Bryan Cohn]] has represented the 32nd district since 2025. Cohn initially chose not seek re-election;<ref>{{cite news |last1=Ingram |first1=Kyle |title=NC Democrat who flipped competitive House seat announces he won’t seek reelection |url=https://www.newsobserver.com/news/politics-government/article313832257.html |access-date=December 24, 2025 |work=[[The News & Observer]] |date=December 19, 2025 |archive-url=https://web.archive.org/web/20251224224755/https://www.newsobserver.com/news/politics-government/article313832257.html |archive-date=December 24, 2025 |language=English |url-status=live}}</ref> Democratic nominee Curtis McRae later withdrew from the race due to health issues and Cohn re-entered the race to replace McRae as the Democratic nominee.<ref>{{cite news|url=https://wizs.com/the-local-skinny-bryan-cohn-accepts-nomination-to-replace-mcrae-in-house-district-32-contest/|title=The Local Skinny! Bryan Cohn Accepts Nomination To Replace McRae In House District 32 Contest|publisher=WIZS Radio|date=June 23, 2026|accessdate=July 2, 2026}}</ref>
+{{Election box begin no change|title=North Carolina House of Representatives 32nd district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1598] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States) 
+| candidate = Curtis McRae
+| votes = 5,073
+| percentage = 63.73%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Melissa Elliott
+| votes = 2,887
+| percentage = 36.27%
+}}
+{{Election box total no change
+| votes = 7,960
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 32nd district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1598] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Frank Sossamon]]
+| votes = 4,996
+| percentage = 88.44%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Pamela Ayscue
+| votes = 653
+| percentage = 11.56%
+}}
+{{Election box total no change
+| votes = 5,649
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 32nd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Bryan Cohn]] (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Frank Sossamon]]
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 33====
+Incumbent Democrat [[Monika Johnson-Hostler]] has represented the 33rd district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 33rd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party =  Democratic Party (United States)
+| candidate = [[Monika Johnson-Hostler]] (incumbent)
+| votes =   
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States) 
+| candidate = Matthew Orr
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 34====
+Incumbent Democrat [[Tim Longest]] has represented the 34th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 34th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Tim Longest]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Libertarian Party (United States) 
+| candidate = Ed George
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 35====
+Incumbent Republican [[Mike Schietzelt]] has represented the 35th district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 35th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1609] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Mike Schietzelt]] (incumbent)
+| votes = 5,047
+| percentage = 90.99%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Michele Joyner-Dinwiddie
+| votes = 500
+| percentage = 9.01%
+}}
+{{Election box total no change
+| votes = 5,547
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 35th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Mike Schietzelt]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Evonne Hopkins
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =    
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 36====
+Incumbent Democrat [[Julie von Haefen]] has represented the 36th district since 2019.
+{{Election box begin no change|title=North Carolina House of Representatives 36th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Julie von Haefen]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Mary Insprucker
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 37====
+Incumbent Republican [[Erin Paré]] has represented the 37th district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 37th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1613] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States) 
+| candidate = Winn Decker
+| votes = 4,720
+| percentage = 50.34%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Marcus Gadson
+| votes = 3,568
+| percentage = 38.05%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States) 
+| candidate = Ralph Clements
+| votes = 1,088
+| percentage = 11.60%
+}}
+{{Election box total no change
+| votes = 9,376
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 37th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Erin Paré]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Winn Decker
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 38====
+Incumbent Democrat [[Abe Jones (politician)|Abe Jones]] has represented the 38th District since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 38th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1616] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Abe Jones (politician)|Abe Jones]] (incumbent)
+| votes = 7,417
+| percentage = 69.63%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Collin Fearns
+| votes = 3,235
+| percentage = 30.37%
+}}
+{{Election box total no change
+| votes = 10,652
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 38th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Abe Jones (politician)|Abe Jones]] (incumbent)
+| votes =  
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 39====
+Incumbent Democrat [[James Roberson (politician)|James Roberson]] has represented the 39th district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 39th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[James Roberson (politician)|James Roberson]] (incumbent)
+| votes =   
+| percentage = 
+}} 
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Jorge Cordova
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Libertarian Party (United States) 
+| candidate = Wayne Cockrell
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+===Districts 40-59===
+====District 40====
+Incumbent Democrat [[Phil Rubin]] has represented the 40th district since his appointment in 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 40th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Phil Rubin]] (incumbent)
+| votes = 
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Libertarian Party (United States) 
+| candidate = Lucas Everett Jones
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 41====
+Incumbent Democrat [[Maria Cervania]] has represented the 41st district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 41st district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Maria Cervania]] (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States) 
+| candidate = Bruce Forster
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 42====
+Incumbent Democrat [[Mike Colvin]] has represented the 42nd district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 42nd district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Mike Colvin]] (incumbent)
+| votes =  
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 43====
+Incumbent Republican [[Diane Wheatley]] has represented the 43rd district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 43rd district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1631] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Janene Ackles
+| votes = 3,913
+| percentage = 67.03%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Ronald Pittman
+| votes = 1,925
+| percentage = 32.97%
+}}
+{{Election box total no change
+| votes = 5,838
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 43rd district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1631] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Diane Wheatley]] (incumbent)
+| votes = 2,397
+| percentage = 59.49%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Clarence Goins Jr.
+| votes = 1,632
+| percentage = 40.51% 
+}}
+{{Election box total no change
+| votes = 4,029
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 43rd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Diane Wheatley]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Janene Ackles
+| votes =   
+| percentage =  
+}}
+{{Election box total no change
+| votes =    
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 44====
+Incumbent Democrat [[Charles Smith (North Carolina politician)|Charles Smith]] has represented the 44th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 44th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Charles Smith (North Carolina politician)|Charles Smith]] (incumbent)
+| votes =    
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Jackie Weyhenmeyer
+| votes =  
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 45====
+Incumbent Democrat [[Frances Jackson (politician)|Frances Jackson]] has represented the 45th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 45th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1637] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Frances Jackson (politician)|Frances Jackson]] (incumbent)
+| votes = 3,373
+| percentage = 60.02%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = QuDerrick Covington
+| votes = 2,247
+| percentage = 39.98% 
+}}
+{{Election box total no change
+| votes = 5,620
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 45th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Frances Jackson (politician)|Frances Jackson]] (incumbent)
+| votes =  
+| percentage = 100%
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 46====
+Incumbent Republican [[Brenden Jones]] has represented the 46th district since 2017.
+{{Election box begin no change|title=North Carolina House of Representatives 46th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Brenden Jones]] (incumbent)
+| votes =    
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Brittany Newton
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 47====
+Incumbent Republican [[John Lowery (politician)|John Lowery]] has represented the 47th district since 2025, when he was appointed to succeed his brother [[Jarrod Lowery]].
+{{Election box begin no change|title=North Carolina House of Representatives 47th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[John Lowery (politician)|John Lowery]] (incumbent)
+| votes =   
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Eshonda Hooper
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 48====
+Incumbent Democrat [[Garland E. Pierce|Garland Pierce]] has represented the 48th district since 2005.
+{{Election box begin no change|title=North Carolina House of Representatives 48th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1648] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Ralph Carter
+| votes = 2,105
+| percentage = 59.33% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Kirk Lowery
+| votes = 1,443
+| percentage = 40.67% 
+}}
+{{Election box total no change
+| votes = 3,548
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 48th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States) 
+| candidate = [[Garland E. Pierce|Garland Pierce]] (incumbent)
+| votes = 
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Ralph Carter
+| votes =   
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 49====
+Incumbent Democrat [[Cynthia Ball]] has represented the 49th district since 2017.
+{{Election box begin no change|title=North Carolina House of Representatives 49th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Cynthia Ball]] (incumbent)
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Daran Thomas
+| votes =   
+| percentage =  
+}}
+{{Election box total no change
+| votes =    
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 50====
+Incumbent Democrat [[Renee Price]] has represented the 50th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 50th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1652] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Renee Price]] (incumbent)
+| votes = 10,189
+| percentage = 74.01% 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Mary Lucas
+| votes = 3,039
+| percentage = 22.07% 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Brandall Redd
+| votes = 539
+| percentage = 3.92% 
+}}
+{{Election box total no change
+| votes = 13,767
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 50th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Renee Price]] (incumbent)
+| votes =   
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 51====
+Incumbent Republican [[John I. Sauls|John Sauls]] has represented the 51st district since 2017.
+{{Election box begin no change|title=North Carolina House of Representatives 51st district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1657] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Charles Taylor
+| votes = 3,005
+| percentage = 54.16% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Sherry Lynn Womack
+| votes = 2,543
+| percentage = 45.84% 
+}}
+{{Election box total no change
+| votes = 5,548
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 51st district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Charles Taylor
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Tasherra Nichols McDuffie
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 52====
+Incumbent Republican [[Ben Moss]] has represented the 52nd district and its predecessors since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 52nd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Ben Moss]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Joe Parfitt
+| votes =  
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 53====
+Incumbent Republican [[Howard Penny Jr.]] has represented the 53rd district since 2020.
+{{Election box begin no change|title=North Carolina House of Representatives 53rd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Howard Penny Jr.]] (incumbent)
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Kevin Thurman
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Libertarian Party (United States)
+| candidate = Christopher Sessions
+| votes =  
+| percentage = 
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 54====
+Incumbent Democratic Minority Leader [[Robert T. Reives II|Robert Reives]] has represented the 54th district since 2014.
+{{Election box begin no change|title=North Carolina House of Representatives 54th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Robert T. Reives II|Robert Reives]] (incumbent)
+| votes =  
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 55====
+Incumbent Republican [[Mark Brody]] has represented the 55th district since 2013. Brody isn't seeking re-election.
+{{Election box begin no change|title=North Carolina House of Representatives 55th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1669] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Clancy Baucom
+| votes = 4,516
+| percentage = 79.19% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = John Powell
+| votes = 792
+| percentage = 13.89% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Richard Miller
+| votes = 395
+| percentage = 6.93% 
+}}
+{{Election box total no change
+| votes = 5,703
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 55th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Clancy Baucom
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = John Kirkpatrick IV
+| votes =   
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 56====
+Incumbent Democrat [[Allen Buansi]] has represented the 56th district since 2022.
+{{Election box begin no change|title=North Carolina House of Representatives 56th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Allen Buansi]] (incumbent)
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Libertarian Party (United States)
+| candidate = Matthew Clements
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 57====
+Incumbent Democrat [[Tracy Clark (politician)|Tracy Clark]] has represented the 57th district since 2024.
+{{Election box begin no change|title=North Carolina House of Representatives 57th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Tracy Clark (politician)|Tracy Clark]] (incumbent)
+| votes =   
+| percentage =  100%
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 58====
+Incumbent Democrat [[Amos Quick]] has represented the 58th District since 2017.
+{{Election box begin no change|title=North Carolina House of Representatives 58th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Amos Quick]] (incumbent)
+| votes =  
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 59====
+Incumbent Republican [[Alan Branson]] has represented the 59th district since 2024.
+{{Election box begin no change|title=North Carolina House of Representatives 59th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1679] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Elma Hairston
+| votes = 4,649
+| percentage = 59.26% 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = C. Bradley Hunt II
+| votes = 3,196
+| percentage = 40.74% 
+}}
+{{Election box total no change
+| votes = 7,845 
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 59th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Alan Branson]] (incumbent)
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Elma Hairston
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+===Districts 60-79===
+====District 60====
+Incumbent Democrat [[Amanda Cook (politician)|Amanda Cook]] has represented the 60th district since 2025, when she was appointed to succeed [[Cecil Brockman]].
+{{Election box begin no change|title=North Carolina House of Representatives 60th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1682] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Amanda Cook (politician)|Amanda Cook]] (incumbent)
+| votes = 2,958 
+| percentage = 42.44% 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Angie Williams-McMichael
+| votes = 2,068 
+| percentage = 29.67% 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Joseph (Joe) Alston
+| votes = 1,136 
+| percentage = 16.30% 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Bruce Davis
+| votes = 808
+| percentage = 11.59% 
+}}
+{{Election box total no change
+| votes = 6,970
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 60th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Amanda Cook (politician)|Amanda Cook]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Joseph Perrotta
+| votes =  
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 61====
+Incumbent Democrat [[Pricey Harrison]] has represented the 61st district and its predecessors since 2005.
+{{Election box begin no change|title=North Carolina House of Representatives 61st district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Pricey Harrison]] (incumbent)
+| votes = 
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 62====
+Incumbent Republican [[John Blust]] has represented the 62nd district since 2024.
+{{Election box begin no change|title=North Carolina House of Representatives 62nd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[John Blust]] (incumbent)
+| votes =   
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Shelly Headen
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 63====
+Incumbent Republican [[Stephen M. Ross (politician)|Stephen Ross]] has represented the 63rd district since 2023. Ross isn't seeking re-election.
+{{Election box begin no change|title=North Carolina House of Representatives 63rd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Ryan Moffitt
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Ian Baltutis
+| votes =  
+| percentage = 
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 64====
+Incumbent Republican [[Dennis Riddell]] has represented the 64th district since 2013.
+{{Election box begin no change|title=North Carolina House of Representatives 64th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Dennis Riddell]] (incumbent)
+| votes =  
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = LeVon Barnes
+| votes =   
+| percentage =   
+}} 
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 65====
+Incumbent Republican [[Reece Pyrtle]] has represented the 65th district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 65th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1699] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Seth Woodall
+| votes = 7,670
+| percentage = 57.52%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Reece Pyrtle]] (incumbent)
+| votes = 5,204
+| percentage = 39.03%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Joseph Gibson III
+| votes = 460
+| percentage = 3.45% 
+}}
+{{Election box total no change
+| votes = 13,334
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 65th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Seth Woodall
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Gavin McGaughey
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 66====
+Incumbent Democrat [[Sarah Crawford (politician)|Sarah Crawford]] has represented the 66th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 66th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Sarah Crawford (politician)|Sarah Crawford]] (incumbent)
+| votes =   
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 67====
+Incumbent Republican [[Cody Huneycutt]] has represented the 67th district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 67th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1703] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Jocelyn Torres
+| votes = 1,880 
+| percentage = 66.48% 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Roddrick Howell
+| votes = 948 
+| percentage = 33.52% 
+}}
+{{Election box total no change
+| votes = 2,828
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 67th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Cody Huneycutt]] (incumbent)
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Jocelyn Torres
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 68====
+Incumbent Republican [[David Willis (politician)|David Willis]] has represented the 68th district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 68th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[David Willis (politician)|David Willis]] (incumbent)
+| votes =   
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Derek Warriner
+| votes = 
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 69====
+Incumbent Republican [[Dean Arp]] has represented the 69th district since 2013.
+{{Election box begin no change|title=North Carolina House of Representatives 69th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Dean Arp]] (incumbent)
+| votes = 
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Heidi Sinsley
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 70====
+Incumbent Republican [[Brian Biggs (politician)|Brian Biggs]] has represented the 70th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 70th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Brian Biggs (politician)|Brian Biggs]] (incumbent)
+| votes =   
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = William (Bill) McCaskill
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 71====
+Incumbent Democrat [[Kanika Brown]] has represented the 71st district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 71st district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Kanika Brown]] (incumbent)
+| votes =   
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 72====
+Incumbent Democrat [[Amber Baker]] has represented the 72nd district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 72nd district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Amber Baker]] (incumbent)
+| votes =   
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 73====
+Incumbent Republican [[Jonathan Almond]] has represented the 73rd district since 2025. Democratic primary candidate Kim DeLaney passed away on January 26, 2026, before the primary election took place, leaving Thomas Monks as the sole remaining democrat in the race.<ref>{{cite news |title=NC House candidate Kim Delaney unexpectedly passes away |url=https://www.wsoctv.com/news/local/nc-house-candidate-kim-delaney-unexpectedly-passes-away/OKWB2LQKGRBKDBRFCCZXR4CIRE/ |access-date=January 27, 2026 |publisher=WSOC-TV |date=January 26, 2026}}</ref>
+
+{{Election box begin no change|title=North Carolina House of Representatives 73rd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Jonathan Almond]] (incumbent)
+| votes =  
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Thomas Monks
+| votes =   
+| percentage =  
+}}
+{{Election box total no change
+| votes =    
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 74====
+Incumbent Republican [[Jeff Zenger]] has represented the 74th district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 74th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Jeff Zenger]] (incumbent)
+| votes =   
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Amy Taylor North
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 75====
+Incumbent Republican [[Donny Lambeth]] has represented the 75th district since 2013.
+{{Election box begin no change|title=North Carolina House of Representatives 75th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Donny Lambeth]] (incumbent)
+| votes =  
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Jen Wiles
+| votes =   
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 76====
+Incumbent Republican [[Harry J. Warren|Harry Warren]] has represented the 76th district and its predecessors since 2011. Warren is retiring to run for Rowan County Clerk of Superior Court.<ref>{{Cite web |last=Sullivan |first=Robert |date=2025-12-02 |title=Warren announces candidacy for Clerk of Superior Court, stepping back from Raleigh |url=https://www.salisburypost.com/2025/12/02/warren-announces-candidacy-for-clerk-of-superior-court-stepping-back-from-raleigh/ |access-date=2025-12-04 |website=Salisbury Post |language=en}}</ref>
+{{Election box begin no change|title=North Carolina House of Representatives 76th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Greg Edds
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Scott Huffman
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 77====
+Incumbent Republican [[Julia C. Howard|Julia Craven Howard]] has represented the 77th district and its predecessors since 1989.
+{{Election box begin no change|title=North Carolina House of Representatives 77th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Julia C. Howard|Julia Craven Howard]] (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Sabrina Harris
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 78====
+Incumbent Republican [[Neal Jackson (North Carolina politician)|Neal Jackson]] has represented the 78th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 78th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1738] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Neal Jackson (North Carolina politician)|Neal Jackson]] (incumbent)
+| votes = 8,450 
+| percentage = 72.00% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Mark Dutton
+| votes = 3,286
+| percentage = 28.00% 
+}}
+{{Election box total no change
+| votes = 11,736 
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 78th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Neal Jackson (North Carolina politician)|Neal Jackson]] (incumbent)
+| votes =   
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Matt Borja
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 79====
+Incumbent Republican [[Keith Kidwell]] has represented the 79th district since 2019.
+{{Election box begin no change|title=North Carolina House of Representatives 79th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1741] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Darren Armstrong
+| votes = 7,447
+| percentage = 52.27%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Keith Kidwell]] (incumbent)
+| votes = 6,799
+| percentage = 47.73%
+}}
+{{Election box total no change
+| votes = 14,246
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 79th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Darren Armstrong
+| votes =   
+| percentage =  100%
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Republican Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+===Districts 80-99===
+====District 80====
+Incumbent Republican [[Sam Watford]] has represented the 80th district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 80th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1744] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Sam Watford]] (incumbent)
+| votes = 5,415
+| percentage = 74.38% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Joseph Byrne
+| votes = 1,865 
+| percentage = 25.62% 
+}}
+{{Election box total no change
+| votes = 7,280 
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 80th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Sam Watford]] (incumbent)
+| votes =   
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = JacQuez Johnson
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 81====
+Incumbent Republican [[Larry Potts]] has represented the 81st district since 2017.
+{{Election box begin no change|title=North Carolina House of Representatives 81st district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1747] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Larry Potts]] (incumbent)
+| votes = 6,929 
+| percentage = 83.12% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Pamela Zanni
+| votes = 1,407 
+| percentage = 16.88% 
+}}
+{{Election box total no change
+| votes = 8,336
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 81st district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Larry Potts]] (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Dylan Tucker
+| votes =  
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 82====
+Incumbent Republican [[Brian Echevarria]] has represented the 82nd district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 82nd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Brian Echevarria]] (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Chris Bishopp
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 83====
+Incumbent Republican [[Grant Campbell (American politician)|Grant Campbell]] has represented the 83rd district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 83rd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Grant Campbell (American politician)|Grant Campbell]] (incumbent)
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Cortez Ferrell
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 84====
+Incumbent Republican [[Jeffrey McNeely]] has represented the 84th district since 2019.
+{{Election box begin no change|title=North Carolina House of Representatives 84th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Jeffrey McNeely]] (incumbent)
+| votes =    
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Chris Gilbert
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 85====
+Incumbent Republican [[Dudley Greene]] has represented the 85th district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 85th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Dudley Greene]] (incumbent)
+| votes =   
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Suzanne Gavenus
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =    
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 86====
+Incumbent Republican [[Hugh Blackwell]] has represented the 86th district since 2009.
+{{Election box begin no change|title=North Carolina House of Representatives 86th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Hugh Blackwell]] (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Wesley Hendrix
+| votes =   
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 87====
+Incumbent Republican Speaker of the House [[Destin Hall]] has represented the 87th district since 2017.
+{{Election box begin no change|title=North Carolina House of Representatives 87th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Destin Hall]] (incumbent)
+| votes =   
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Iris Bender
+| votes =   
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 88====
+Incumbent Democrat [[Mary Gardner Belk|Mary Belk]] has represented the 88th district since 2017.
+{{Election box begin no change|title=North Carolina House of Representatives 88th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Mary Gardner Belk|Mary Belk]] (incumbent)
+| votes =   
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Ray Craig
+| votes =  
+| percentage = 
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 89====
+Incumbent Republican [[Mitchell S. Setzer|Mitchell Setzer]] has represented the 89th district and its predecessors since 1999.
+{{Election box begin no change|title=North Carolina House of Representatives 89th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1771] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Mitchell S. Setzer|Mitchell Setzer]] (incumbent)
+| votes = 8,022
+| percentage = 86.18% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Lisa Deaton Koperski
+| votes = 1,286 
+| percentage = 13.82% 
+}}
+{{Election box total no change
+| votes = 9,308 
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 89th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Mitchell S. Setzer|Mitchell Setzer]] (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Robert (Spider) Thompson
+| votes =   
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 90====
+Incumbent Republican [[Sarah Stevens (politician)|Sarah Stevens]] has represented the 90th district since 2009. Stevens retired to run for the [[2026 North Carolina judicial elections#Supreme_Court_Seat_1|North Carolina Supreme Court]] and later resigned her seat early.<ref name="Stevens">{{cite web|title=Longtime North Carolina House member Sarah Stevens plans to run for state Supreme Court |url=https://www.wral.com/story/longtime-north-carolina-house-member-sarah-stevens-plans-to-run-for-state-supreme-court/21985859/|publisher=[[WRAL-TV|WRAL]]|access-date=16 May 2025 |date=30 April 2025}}</ref> Republican nominee Dan Kiger was appointed to finish the remainder of Stevens' term.<ref>{{cite news|url=https://www.carolinajournal.com/rep-kiger-sworn-into-nc-house-after-delay-veto-dispute/|title=Rep. Kiger sworn into NC House after delay, veto dispute|author=Andrew Pomeranz|publisher=John Locke Foundation|work=The Carolina Journal|date=June 26, 2026|accessdate=July 2, 2026}}</ref>
+{{Election box begin no change|title=North Carolina House of Representatives 90th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1774] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Dan Kiger
+| votes = 7,459 
+| percentage = 51.91% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Paul Barker
+| votes = 5,156 
+| percentage = 35.89% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = A.J. Daoud
+| votes = 1,753 
+| percentage = 12.20% 
+}}
+{{Election box total no change
+| votes = 14,368 
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 90th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Dan Kiger (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Ken Badgett
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 91====
+Incumbent Republican [[Kyle Hall]] has represented the 91st district since 2015.
+{{Election box begin no change|title=North Carolina House of Representatives 91st district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Kyle Hall]] (incumbent)
+| votes =  
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Lucille Puckett
+| votes =   
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 92====
+Incumbent Democrat [[Terry M. Brown Jr.|Terry Brown]] has represented the 92nd district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 92nd district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Terry M. Brown Jr.|Terry Brown]] (incumbent)
+| votes =  
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =    
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 93====
+Incumbent Republican [[Ray Pickett]] has represented the 93rd district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 93rd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Ray Pickett]] (incumbent)
+| votes =   
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Charlie Wallin
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 94====
+Incumbent Republican [[Blair Eddins]] has represented the 94th district since 2024.
+{{Election box begin no change|title=North Carolina House of Representatives 94th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Blair Eddins]] (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Andy Warren
+| votes = 
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 95====
+Incumbent Republican [[Todd Carver]] has represented the 95th district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 95th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1789] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Todd Carver]] (incumbent)
+| votes = 3,181 
+| percentage = 59.49% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Mike Kubiniec
+| votes = 2,166 
+| percentage = 40.51% 
+}}
+{{Election box total no change
+| votes = 5,347
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 95th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Todd Carver]] (incumbent)
+| votes =   
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Michael Robinson
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 96====
+Incumbent Republican [[Jay Adams (politician)|Jay Adams]] has represented the 96th district since 2015.
+{{Election box begin no change|title=North Carolina House of Representatives 96th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Jay Adams (politician)|Jay Adams]] (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Park Inglefield
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 97====
+Incumbent Republican [[Heather Rhyne]] has represented the 97th district since 2024.
+{{Election box begin no change|title=North Carolina House of Representatives 97th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Heather Rhyne]] (incumbent)
+| votes =   
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Greg McBryde
+| votes = 
+| percentage = 
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 98====
+Incumbent Democrat [[Beth Gardner Helfrich|Beth Helfrich]] has represented the 98th district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 98th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Beth Gardner Helfrich|Beth Helfrich]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[John W. Rhodes|John Rhodes]]
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 99====
+Incumbent Democrat [[Nasif Majeed]] has represented the 99th district since 2019.
+{{Election box begin no change|title=North Carolina House of Representatives 99th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1799] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Veleria Levy
+| votes = 4,966
+| percentage = 68.56%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Nasif Majeed]] (incumbent)
+| votes = 1,896
+| percentage = 26.18%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Tucker Neal
+| votes = 381
+| percentage = 5.26%
+}}
+{{Election box total no change
+| votes = 7,243
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 99th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Veleria Levy
+| votes =   
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+===Districts 100-120===
+====District 100====
+Incumbent Democrat [[Julia Greenfield]] has represented the 100th district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 100th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Julia Greenfield]] (incumbent)
+| votes = 
+| percentage = 100%
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 101====
+Incumbent Democrat [[Carolyn Logan]] has represented the 101st district since 2019.
+{{Election box begin no change|title=North Carolina House of Representatives 101st district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Carolyn Logan]] (incumbent)
+| votes =  
+| percentage = 100%
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 102====
+Incumbent Democrat [[Becky Carney]] has represented the 102nd district since 2003.
+{{Election box begin no change|title=North Carolina House of Representatives 102nd district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Becky Carney]] (incumbent)
+| votes = 
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Daniel Schmidt
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 103====
+Incumbent Democrat [[Laura Budd]] has represented the 103rd district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 103rd district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Laura Budd]] (incumbent)
+| votes = 
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 104====
+Incumbent Democrat [[Brandon Lofton]] has represented the 104th district since 2019.
+{{Election box begin no change|title=North Carolina House of Representatives 104th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Brandon Lofton]] (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Trina Boyd
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 105====
+Incumbent Republican [[Tricia Cotham]] has represented the 105th district and its predecessors since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 105th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1819] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Tricia Cotham]] (incumbent)
+| votes = 4,372 
+| percentage = 84.53% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Kelly VanHorn
+| votes = 800 
+| percentage = 15.47% 
+}}
+{{Election box total no change
+| votes = 5,172 
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 105th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Tricia Cotham]] (incumbent)
+| votes =  
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Ken McCool
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 106====
+Incumbent Democrat [[Carla Cunningham]] has represented the 106th district since 2013.
+{{Election box begin no change|title=North Carolina House of Representatives 106th district Democratic primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1820] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Rodney Sadler
+| votes = 7,727
+| percentage = 69.95%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Carla Cunningham]] (incumbent)
+| votes = 2,404
+| percentage = 21.76%
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Vermanno Bowman
+| votes = 916
+| percentage = 8.29%
+}}
+{{Election box total no change
+| votes = 11,047
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 106th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Rodney Sadler
+| votes =   
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =    
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 107====
+Incumbent Democrat [[Aisha Dew]] has represented the 107th district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 107th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Aisha Dew]] (incumbent)
+| votes =   
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =    
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 108====
+Incumbent Republican [[John Torbett]] has represented the 108th district since 2011.
+{{Election box begin no change|title=North Carolina House of Representatives 108th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[John Torbett]] (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Sydnie Hutchinson
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 109====
+Incumbent Republican [[Donnie Loftis]] has represented the 109th district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 109th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Donnie Loftis]] (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Mark Carver
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 110====
+Incumbent Republican [[Kelly Hastings]] has represented the 110th district since 2011.
+{{Election box begin no change|title=North Carolina House of Representatives 110th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1834] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Caroline Eason
+| votes = 3,584
+| percentage = 53.63%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Kelly Hastings]] (incumbent)
+| votes = 3,099
+| percentage = 46.37%
+}}
+{{Election box total no change
+| votes = 6,683
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 110th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Caroline Eason
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Mary Silver
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 111====
+Incumbent Republican [[Paul Scott (North Carolina politician)|Paul Scott]] has represented the 111th district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 111th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Paul Scott (North Carolina politician)|Paul Scott]] (incumbent)
+| votes =   
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Jerry Blake
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 112====
+Incumbent Democrat [[Jordan Lopez]] has represented the 112th district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 112th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Jordan Lopez]] (incumbent)
+| votes =  
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 113====
+Incumbent Republican [[Jake Johnson (politician)|Jake Johnson]] has represented the 113th district since 2019.
+{{Election box begin no change|title=North Carolina House of Representatives 113th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1843] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Jake Johnson (politician)|Jake Johnson]] (incumbent)
+| votes = 7,341 
+| percentage = 61.04%  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Mike Hager]]
+| votes = 4,685 
+| percentage = 38.96% 
+}}
+{{Election box total no change
+| votes = 12,026 
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 113th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Jake Johnson (politician)|Jake Johnson]] (incumbent)
+| votes =   
+| percentage = 
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Mason Rhodes
+| votes =   
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 114====
+Incumbent Democrat [[Eric Ager]] has represented the 114th district since 2023.
+{{Election box begin no change|title=North Carolina House of Representatives 114th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Eric Ager]] (incumbent)
+| votes =   
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 115====
+Incumbent Democrat [[Lindsey Prather]] has represented the 115th district since 2023. 
+{{Election box begin no change|title=North Carolina House of Representatives 115th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Lindsey Prather]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Anthony Penland
+| votes =  
+| percentage =  
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 116====
+Incumbent Democrat [[Brian Turner (politician)|Brian Turner]] has represented the 116th district since 2025.
+{{Election box begin no change|title=North Carolina House of Representatives 116th district general election, 2026
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Brian Turner (politician)|Brian Turner]] (incumbent)
+| votes =  
+| percentage = 100%
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box hold with party link no change
+| winner = Democratic Party (United States)
+}}
+{{Election box end}}
+{{clear}}
+
+====District 117====
+Incumbent Republican [[Jennifer Balkcom]] has represented the 117th district since 2023. 
+{{Election box begin no change|title=North Carolina House of Representatives 117th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1855] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Jennifer Balkcom]] (incumbent)
+| votes = 5,974 
+| percentage = 76.17%  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Christopher Lamar Wilson
+| votes = 1,869 
+| percentage = 23.83% 
+}}
+{{Election box total no change
+| votes = 7,843 
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 117th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = TBD
+| votes =   
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Lynne Russo
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 118====
+Incumbent Republican [[Mark Pless]] has represented the 118th district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 118th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1858] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Jimmy Rogers
+| votes = 4,965
+| percentage = 54.71%
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Mark Pless]] (incumbent)
+| votes = 4,110
+| percentage = 45.29%
+}}
+{{Election box total no change
+| votes = 9,075
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 118th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Jimmy Rogers
+| votes =   
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Danny Davis
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =   
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 119====
+Incumbent Republican [[Mike Clampitt]] represented the 119th district from 2021 until his death on March 18, 2026. Republican [[Anna Ferguson]] was appointed to finish Clampitt's term.
+{{Election box begin no change|title=North Carolina House of Representatives 119th district Republican primary election, 2026<ref>[https://er.ncsbe.gov/?election_dt=03/03/2026&county_id=0&office=NCH&contest=1861] ''North Carolina State Board of Elections''.</ref>
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Mike Clampitt]] (incumbent)
+| votes = 4,508  
+| percentage = 56.72%  
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Anna Ferguson]]
+| votes = 2,988 
+| percentage = 37.59% 
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Mike Yow
+| votes = 452 
+| percentage = 5.69% 
+}}
+{{Election box total no change
+| votes = 7,948 
+| percentage = 100%
+}}
+{{Election box end}}
+
+{{Election box begin no change|title=North Carolina House of Representatives 119th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Anna Ferguson]] (incumbent)
+| votes =   
+| percentage =   
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Mark Burrows
+| votes =   
+| percentage =   
+}}
+{{Election box total no change
+| votes =    
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+====District 120====
+Incumbent Republican [[Karl Gillespie]] has represented the 120th district since 2021.
+{{Election box begin no change|title=North Carolina House of Representatives 120th district general election, 2026
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Karl Gillespie]] (incumbent)
+| votes =  
+| percentage =  
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Caleb Brown
+| votes =   
+| percentage =  
+}}
+{{Election box total no change
+| votes =  
+| percentage = 100%
+}}
+{{Election box end}}
+{{clear}}
+
+==See also==
+* [[2026 North Carolina elections]]
+* [[2026 North Carolina Senate election]]
+* [[List of North Carolina state legislatures]]
+
+==Notes==
+{{notelist}}
+{{notelist-ua}}
+
+==References==
+{{Reflist}}
+
+{{2026 United States elections}}
+{{North Carolina State Legislatures}}
+
+[[Category:2026 state legislature elections in the United States|North Carolina House of Representatives]]
+[[Category:2026 North Carolina elections|House of Representatives]]
+[[Category:North Carolina House of Representatives elections|2026]]

@@ -1,0 +1,3076 @@
+<!-- title: 2026 West Virginia Senate election -->
+{{Short description|none}}
+{{Distinguish|2026 United States Senate election in West Virginia}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 West Virginia Senate election
+| type = legislative
+| ongoing = yes
+| country = West Virginia
+| image1_size = 150px
+| previous_election = 2024 West Virginia Senate election
+| previous_year = 2024
+| next_election = 2028 West Virginia Senate election
+| next_year = ''2028''
+| election_date = November 3, 2026
+| seats_for_election = 19 of 34 seats in the [[West Virginia Senate]]<br>(17 regular, 2 special)
+| majority_seats = 18
+| 1blank = Seats up
+| 2blank = Races won
+| leader1 = [[Randy Smith (politician)|Randy Smith]]
+| party1 = West Virginia Republican Party
+| leader_since1 = January 8, 2025
+| leaders_seat1 = [[West Virginia's 14th Senate district|14th]]–[[Preston County, West Virginia|Preston]]
+| last_election1 = {{nowrap|16 seats, 79.30%}}
+| seats_before1 = 32
+| seats_needed1 = {{steady}}
+| 1data1 = 18
+| 2data1 = 
+| leader2 = [[Mike Woelfel]] ''(retiring)''
+| party2 = West Virginia Democratic Party
+| leader_since2 = {{nowrap|January 11, 2023}}
+| leaders_seat2 = [[West Virginia's 5th Senate district|5th]]–[[Cabell County, West Virginia|Cabell]]
+| last_election2 = 1 seat, 19.61%
+| seats_before2 = 2
+| seats_needed2 = {{increase}} 16
+| 1data2 = 1
+| 2data2 = 
+| map_image = File:2026 West Virginia State Senate election incumbents.svg
+| map_caption = '''Status of the incumbents:'''<br> {{Legend0|#F48882|Republican incumbent}} {{Legend0|#CA0120|Republican incumbent retiring or lost renomination}} <br> {{Legend0|#0671B0|Democratic incumbent retiring}}<br>''Circular insets (Districts 3 and 17): special elections''
+| title = [[President of the Senate|Senate President]]
+| before_election = [[Randy Smith (politician)|Randy Smith]]
+| before_party = West Virginia Republican Party
+| after_election = 
+| after_party = West Virginia Republican Party
+}}
+
+{{Elections in West Virginia sidebar}}
+The '''2026 West Virginia Senate election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref name=":0">{{Cite web|title=Wesforwv|url=http://wesforwv.com/|website=Wesforwv|access-date=2026-02-01|language=it-IT}}</ref> Voters will elect half the members of the [[West Virginia Senate]] to serve a four-year term.<ref name=":1">{{Cite web|title=Richie Robb for State Senate|url=https://www.richierobb.com/|website=Richie Robb for State Senate|access-date=2026-02-01|language=en}}</ref> Two other Senate seats will hold special elections. Primary elections were held on May 12, 2026.
+
+As of November 1, 2025, there were 34 active candidacies for the 2026 state senate election.<ref name="Candidates">{{cite web |title=Candidates & Committees |url=https://cfrs.wvsos.gov/public/gettoknow |website=West Virginia Secretary of State |access-date=10 October 2025}}</ref> Candidate filing for office ended on January 31, 2026, with Republicans filing in all 17 regular elections and both specials, and with Democrats filing in 15 regular elections and one special.
+
+This election will take place alongside races for [[2026 United States Senate election in West Virginia|U.S. Senate]], [[2026 United States House of Representatives elections in West Virginia|U.S. House]], [[2026 West Virginia House of Delegates election|state house]], and [[2026 West Virginia elections|numerous other state and local elections]].
+
+{{TOC limit|2}}
+
+==Crossover seat==
+Only one state senate district, District 5, voted for Republican presidential candidate [[Donald Trump]] in 2024 and a Democratic state senate nominee in the 2022 general election:
+
+{| class="wikitable"
+! District !! Delegate !! Residence !! Senate<br>vote !! Presidential<br>vote
+|-
+| 5th || [[Mike Woelfel]] || [[Huntington, West Virginia|Huntington]] || {{Shading PVI|D|12.0}} || {{Shading PVI|R|24.7}} 
+|-
+|}
+
+==Appointments==
+According to §3-10-5 of West Virginia Code, vacancies in the state senate are filled through appointment by the governor of one of three candidates chosen by the executive committee of the outgoing member's party.<ref>{{Cite web |title=West Virginia Code 3-10-5 |url=https://code.wvlegislature.gov/3-10-5 |access-date=2022-04-18 |website=West Virginia Code |language=en-US}}</ref> Below is a list of appointments made during the 86th Legislature.
+{| class="wikitable sortable"
+! rowspan="2" |District
+! colspan="2" |Incumbent
+! rowspan="2" |Party
+! colspan="2" |Appointee
+! rowspan="2" class="unsortable" |Ref.
+|-
+!Departing member
+!First elected
+!Incoming member
+!Appt. date
+|-
+|7th
+|{{sortname|Michael B.|Stuart}}
+|2022
+| {{Party shading/Republican}} |Rep
+|{{sortname|Zack|Maynard}}
+|{{Date table sorting|2025|10|30}}
+|<ref>{{cite web|url=https://wvmetronews.com/2025/10/30/maynard-named-to-open-seat-in-state-senate/|last=Jenkins|first=Jeff|date=October 30, 2025|access-date=November 1, 2025|website=[[West Virginia MetroNews]]|title=Maynard named to open seat in state senate}}</ref>
+|-
+|17th
+|{{sortname|Eric |Nelson |link=Eric Nelson (West Virginia politician)}}
+|2020
+| {{Party shading/Republican}} |Rep
+|{{sortname|Anne|Charnock|link=Anne Charnock (politician)}}
+|{{Date table sorting|2025|2|4}}
+|<ref>{{cite web | url=https://governor.wv.gov/article/governor-patrick-morrisey-appoints-anne-charnock-fill-vacancy-17th-senate-district | title=Governor Patrick Morrisey Appoints Anne Charnock to Fill Vacancy in 17th Senate District | publisher=Governor.WV.Gov | date=February 4, 2025 | accessdate=18 June 2025}}</ref>
+|-
+|}
+
+==Predictions==
+
+=== Statewide ===
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2025 WV Forecasts |url=https://projects.statenavigate.com/25-26/states/wv/forecast.html#upper |access-date=2026-02-12 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Safe|R}}
+| February 10, 2026
+|}
+
+=== Competitive districts ===
+{| class="wikitable sortable"
+!District
+!Incumbent
+!Last result
+![[State Navigate]]{{Efn|1=Ratings simplified from percentages:
+*<60% = "Tilt"
+*60–75% = "Lean"
+*75–95% = "Likely"
+*>95% = "Safe"}}<br><small>February 10, 2026</small><ref>{{Cite web |title=2025 WV Forecasts |url=https://projects.statenavigate.com/25-26/states/wv/forecast.html#upper |access-date=2026-02-13 |website=projects.statenavigate.com |language=en}}</ref>
+|-
+!1st
+| {{Party shading/Republican}} |[[Laura Wakim Chapman|Laura Chapman]]
+| data-sort-value="60.46" {{Party shading/Republican}} |60.46% R
+| {{USRaceRating|Likely|R}}
+|-
+!5th
+| {{Party shading/Democratic}} |[[Mike Woelfel]] (retiring)
+| data-sort-value="-50.18" {{Party shading/Democratic}} |53.97% D
+| {{USRaceRating|Likely|R|flip}}
+|-
+!8th
+| {{Party shading/Republican}} |[[T. Kevan Bartlett]]
+| data-sort-value="56.76" {{Party shading/Republican}} |56.76% R
+| {{USRaceRating|Likely|R}}
+|-
+!13th
+| {{Party shading/Republican}} |[[Mike Oliverio]]
+| data-sort-value="50.29" {{Party shading/Republican}} |50.29% R
+| {{USRaceRating|Likely|D|flip}}
+|-
+!17th
+| {{Party shading/Republican}} |[[Tom Takubo]]
+| data-sort-value="58.45" {{Party shading/Republican}} |58.45% R
+| {{USRaceRating|Likely|R}}
+|-
+!17th (special)
+| {{Party shading/Republican}} |[[Anne Charnock (politician)|Anne Charnock]]
+| data-sort-value="64.27" {{Party shading/Republican}} |64.27% R
+| {{USRaceRating|Likely|R}}
+|}
+
+==Results==
+===By district===
+{| class="wikitable sortable"
+|-
+! rowspan=2 | District !! rowspan=2 |{{Abbr|2024<br>Pres.|2024 Presidential election margin}}<ref>{{Cite web|title=Dave's Redistricting|url=https://davesredistricting.org/maps#viewmap::c3ca956f-0b1d-4750-894d-b2e9dadc642c |access-date=2026-03-25}}</ref>
+!! colspan=4 | Incumbent !! rowspan=2 class="unsortable" | Candidates<ref>{{cite web |title=Candidates Listing by Office |url=https://candidates.wvsos.gov/regular |website=WV SOS |access-date=1 August 2026}}</ref>
+|-
+! Member !! Party !! First elected !! Status
+
+|-
+|[[#District 1|1st]]
+|{{Shading PVI|R|39.2}}
+|[[Laura Wakim Chapman|Laura Chapman]]
+|{{Party shading/Republican}} |Republican
+|[[2022 West Virginia Senate election|2022]]
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Republican Party (US)}}[[Laura Wakim Chapman|Laura Chapman]] (Republican)
+*{{Party stripe|Democratic Party (US)}}[[Shawn Fluharty]] (Democratic)
+{{endplainlist}}
+
+|-
+|[[#District 2|2nd]]
+|{{Shading PVI|R|41.6}}
+|[[Charles H. Clements]]
+|{{Party shading/Republican}} | Republican
+|{{small|2017 (app)}}<br>[[2018 West Virginia Senate election|2018]]
+|{{Party shading/Hold}} | Incumbent retiring.
+|nowrap |{{plainlist}}
+*{{Party stripe|Democratic Party (US)}}Chris Claypole (Democratic)
+*{{Party stripe|Republican Party (US)}}Toby Heaney (Republican)
+{{endplainlist}}
+
+|-
+|[[#District 3 (regular)|3rd]]
+|rowspan=2 {{Shading PVI|R|48.0}}
+|[[Mike Azinger]]
+|{{Party shading/Republican}} | Republican
+|[[2016 West Virginia Senate election|2016 (sp)]]
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Republican Party (US)}}[[Mike Azinger]] (Republican)
+*{{Party stripe|Constitution Party (US)}}Ronnie Green (Constitution)
+*{{Party stripe|Democratic Party (US)}}Caci Petrehn (Democratic)
+{{endplainlist}}
+
+|-
+|[[#District 3 (special)|3rd (sp)]]
+|[[Trenton Barnhart]]
+|{{Party shading/Republican}} | Republican
+|{{small|2026 (app)}}
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Republican Party (US)}}[[Trenton Barnhart]] (Republican)
+{{endplainlist}}
+
+|-
+|[[#District 4|4th]]
+|{{Shading PVI|R|49.8}}
+|[[Eric Tarr]]
+|{{Party shading/Republican}} | Republican
+|[[2018 West Virginia Senate election|2018]]
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Democratic Party (US)}}Zachary Abbott (Democratic)
+*{{Party stripe|Libertarian Party (US)}}Stephanie Butcher (Libertarian)
+*{{Party stripe|Republican Party (US)}}[[Eric Tarr]] (Republican)
+{{endplainlist}}
+
+|-
+|[[#District 5|5th]]
+|{{Shading PVI|R|24.7}}
+|[[Mike Woelfel]]
+|{{Party shading/Democratic}} | Democratic
+|[[2014 West Virginia Senate election|2014]]
+|{{Party shading/Hold}} | Incumbent retiring.
+|nowrap |{{plainlist}}
+*{{Party stripe|Democratic Party (US)}}DuRon Jackson (Democratic)
+*{{Party stripe|Republican Party (US)}}Chris Miller (Republican)
+*{{Party stripe|Constitution Party (US)}}Glendon Watts (Constitution)
+{{endplainlist}}
+
+|-
+|[[#District 6|6th]]
+|{{Shading PVI|R|62.2}}
+|[[Mark R. Maynard]]
+|{{Party shading/Republican}} | Republican
+|[[2014 West Virginia Senate election|2014]]
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Democratic Party (US)}}Wyatt Lilly (Democratic)
+*{{Party stripe|Republican Party (US)}}[[Mark R. Maynard|Mark Maynard]] (Republican)
+{{endplainlist}}
+|-
+|[[#District 7|7th]]
+|{{Shading PVI|R|56.3}}
+|[[Zack Maynard]]
+|{{Party shading/Republican}} | Republican
+|{{small|2025 (app)}}
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Democratic Party (US)}}Cynthia Brake (Democratic)
+*{{Party stripe|Independent Party (US)}}Shawn M. Legg (Independent)
+*{{Party stripe|Republican Party (US)}}[[Zack Maynard]] (Republican)
+{{endplainlist}}
+
+|-
+|[[#District 8|8th]]
+|{{Shading PVI|R|27.4}}
+|[[T. Kevan Bartlett]]
+|{{Party shading/Republican}} | Republican
+|{{small|2025 (app)}}
+|{{Party shading/Hold}} | Incumbent lost renomination.
+|nowrap |{{plainlist}}
+*{{Party stripe|Democratic Party (US)}}Kim Hundley (Democratic)
+*{{Party stripe|Republican Party (US)}}Lance V. Wheeler (Republican)
+{{endplainlist}}
+
+|-
+|[[#District 9|9th]]
+|{{Shading PVI|R|55.6}}
+|[[Rollan Roberts]]
+|{{Party shading/Republican}} | Republican
+|[[2018 West Virginia Senate election|2018]]
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Democratic Party (US)}}Christy Cardwell (Democratic)
+*{{Party stripe|Republican Party (US)}}[[Rollan Roberts]] (Republican)
+{{endplainlist}}
+
+|-
+|[[#District 10|10th]]
+|{{Shading PVI|R|50.0}}
+|[[Vince Deeds]]
+|{{Party shading/Republican}} | Republican
+|[[2022 West Virginia Senate election|2022]]
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Republican Party (US)}}[[Vince Deeds]] (Republican)
+*{{Party stripe|Democratic Party (US)}}Kent Gilkerson (Democratic)
+{{endplainlist}}
+
+|-
+|[[#District 11|11th]]
+|{{Shading PVI|R|54.1}}
+|[[Bill Hamilton (West Virginia politician)|Bill Hamilton]]
+|{{Party shading/Republican}} | Republican
+|[[2018 West Virginia Senate election|2018]]
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Democratic Party (US)}}Kevin Leon Carpenter (Democratic)
+*{{Party stripe|Republican Party (US)}}[[Bill Hamilton (West Virginia politician)|Bill Hamilton]] (Republican)
+{{endplainlist}}
+
+|-
+|[[#District 12|12th]]
+|{{Shading PVI|R|47.2}}
+|[[Ben Queen (politician)|Ben Queen]]
+|{{Party shading/Republican}} | Republican
+|[[2022 West Virginia Senate election|2022]]
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Democratic Party (US)}}Lynette Murray (Democratic)
+*{{Party stripe|Republican Party (US)}}[[Ben Queen (politician)|Ben Queen]] (Republican)
+{{endplainlist}}
+
+|-
+|[[#District 13|13th]]
+|{{Shading PVI|R|5.6}}
+|[[Mike Oliverio]]
+|{{Party shading/Republican}} | Republican
+|[[2022 West Virginia Senate election|2022]]
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Republican Party (US)}}[[Mike Oliverio]] (Republican)
+*{{Party stripe|Libertarian Party (US)}}Taylor Richmond (Libertarian)
+*{{Party stripe|Democratic Party (US)}}[[John Williams (West Virginia politician)|John Williams]] (Democratic)
+{{endplainlist}}
+
+|-
+|[[#District 14|14th]]
+|{{Shading PVI|R|59.5}}
+|[[Jay Taylor (West Virginia politician)|Jay Taylor]]
+|{{Party shading/Republican}} | Republican
+|[[2022 West Virginia Senate election|2022]]
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Democratic Party (US)}}Jason Armentrout (Democratic)
+*{{Party stripe|Republican Party (US)}}[[Jay Taylor (West Virginia politician)|Jay Taylor]] (Republican)
+{{endplainlist}}
+
+|-
+|[[#District 15|15th]]
+|{{Shading PVI|R|45.9}}
+|[[Darren Thorne]]
+|{{Party shading/Republican}} | Republican
+|{{small|2024 (app)}}
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Democratic Party (US)}}Elizabeth Ferris (Democratic)
+*{{Party stripe|Republican Party (US)}}[[Darren Thorne]] (Republican)
+{{endplainlist}}
+
+|-
+|[[#District 16|16th]]
+|{{Shading PVI|R|23.6}}
+|[[Jason Barrett (West Virginia politician)|Jason Barrett]]
+|{{Party shading/Republican}} | Republican
+|[[2022 West Virginia Senate election|2022]]
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Republican Party (US)}}[[Jason Barrett (West Virginia politician)|Jason Barrett]] (Republican)
+*{{Party stripe|Libertarian Party (US)}}Travis Bost (Libertarian)
+{{endplainlist}}
+
+|-
+|[[#District 17 (regular)|17th]]
+|rowspan=2 {{Shading PVI|R|21.3}}
+|[[Tom Takubo]]
+|{{Party shading/Republican}} | Republican
+|[[2014 West Virginia Senate election|2014]]
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Democratic Party (US)}}Wes Holden (Democratic)
+*{{Party stripe|Republican Party (US)}}[[Tom Takubo]] (Republican)
+{{endplainlist}}
+
+|-
+|[[#District 17 (special)|17th (sp)]]
+|[[Anne Charnock (politician)|Anne Charnock]]
+|{{Party shading/Republican}} | Republican
+|{{small|2025 (app)}}
+|Incumbent running for re-election.
+|nowrap |{{plainlist}}
+*{{Party stripe|Republican Party (US)}}[[Anne Charnock (politician)|Anne Charnock]] (Republican)
+*{{Party stripe|Democratic Party (US)}}Richie Robb (Democratic)
+{{endplainlist}}
+|}
+
+== District 1 ==
+{{Infobox election
+| election_name = District 1 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 1
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 1
+| next_year = 2030
+
+| image1 = 
+| nominee1 = [[Laura Wakim Chapman|Laura Chapman]]
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = [[Shawn Fluharty]]
+| party2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Laura Wakim Chapman|Laura Chapman]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 1st Senate district}}
+[[File:Wvsen1.svg|thumb|District 1, highlighted in red]]
+The [[West Virginia's 1st Senate district|first Senate district]] is located within the [[Northern panhandle of West Virginia|state's Northern Panhandle]]. Contained within the district are the entirety of the counties of [[Brooke County, West Virginia|Brooke]], [[Hancock County, West Virginia|Hancock]], and [[Ohio County, West Virginia|Ohio]], along with portions of [[Marshall County, West Virginia|Marshall County]]. The largest municipality in the district is [[Wheeling, West Virginia|Wheeling]]; other communities within the district include [[Bethlehem, West Virginia|Bethlehem]], [[Chester, West Virginia|Chester]], [[Follansbee, West Virginia|Follansbee]], [[Hooverson Heights, West Virginia|Hooverson]], [[Wellsburg, West Virginia|Wellsburg]], and [[Weirton, West Virginia|Weirton]].<ref name="DRAboundaries">{{cite web |title=WV 2022 State Senate |url=https://davesredistricting.org/maps#viewmap::c3ca956f-0b1d-4750-894d-b2e9dadc642c |website=[[Dave's Redistricting]] |access-date=16 February 2026}}</ref>
+
+The incumbent for this seat is [[Laura Wakim Chapman|Laura Chapman]], a Republican, first elected in [[2022 West Virginia Senate election#District 1|2022]], winning the general election with 60.5 percent of the vote, flipping a Democratic-held seat. She is running for re-election. Republican nominee [[Donald Trump]] won this district with 68.7 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav">{{cite web |title=State Navigate - West Virginia State Senate |url=https://projects.statenavigate.com/districts/states/wv/upper/ |website=[[State Navigate]] |access-date=16 February 2026}}</ref>
+
+=== Republican primary ===
+==== Nominee ====
+*[[Laura Wakim Chapman|Laura Chapman]], incumbent senator<ref name="Qualified">{{cite web |title=Candidates Listing by Office |url=https://candidates.wvsos.gov/ |website=[[West Virginia Secretary of State]] |access-date=16 February 2026}}</ref>
+==== Eliminated in primary ====
+*Joe Eddy, CEO<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Laura Chapman
+| list =
+'''U.S. representatives'''
+*[[David McIntosh (politician)|David McIntosh]], former [[IN-02]] (1995–2001)<ref name="SFF">{{cite web|url=https://www.clubforgrowth.org/school-freedom-fund-ousts-wv-anti-school-freedom-finance-chair-helps-12-conservatives-win-primaries/|title=School Freedom Fund Ousts WV Anti School Freedom Finance Chair, Helps 12 Conservatives Win Primaries|last=Mitola|first=Will|date=May 13, 2026|access-date=May 16, 2026}}</ref>
+
+'''Statewide officials'''
+*[[Patrick Morrisey]], [[List of governors of West Virginia|governor of West Virginia]] (2025–present)<ref name="Capito">{{cite web|url=https://www.theintelligencer.net/news/top-headlines/2026/05/capito-endorses-eddy-dobkin-in-state-senate-races/|title=Capito Endorses Eddy, Dobkin In State Senate Races|last=King|first=Joselyn|date=May 8, 2026|access-date=May 9, 2026|website=[[The Intelligencer and Wheeling News-Register]]}}</ref>
+
+'''Organizations'''
+*[[Club for Growth|School Freedom Fund]]<ref name="SFF"/>
+}}
+{{Endorsements box
+| title = Joe Eddy
+| list =
+'''U.S. senators'''
+*[[Shelley Moore Capito]], [[West Virginia]] (2015–present)<ref name="Capito"/>
+
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber">{{cite web|url=https://wvchamber.com/wp-content/uploads/2026-Primary-West-Virginia-Chamber-PAC-Endorsements.pdf|title=2026 Primary Election Endorsements|date=April 20, 2026|access-date=May 9, 2026}}</ref>
+}}
+
+====Fundraising====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}|Laura Chapman (R)
+| align="right" | $60,108.86
+| align="right" | $7,271.72
+| align="right" | $52,937.14
+|-
+|{{party shading/Republican}}|Joe Eddy (R)
+| align="right" | $60,709.68
+| align="right" | $24,858.47
+| align="right" | $55,851.21
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+
+====Polling====
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"|Key:<br />A – all adults<br />RV – registered voters<br />LV – likely voters<br />V – unclear}}
+! Margin<br />of error
+! style="width:100px;"| Laura<br />Chapman
+! style="width:100px;"| Joe<br />Eddy
+! Undecided
+|-
+|style="text-align:left;|[[State Navigate]]<ref>{{cite web|url=https://statenavigate.org/wv/state-navigate-poll-in-the-northern-panhandle-republican-primary-voters-dismiss-electability/|title=State Navigate Poll: In the Northern Panhandle, Republican Primary Voters Dismiss Electability|date=March 5, 2026|access-date=March 8, 2026|website=[[State Navigate]]}}</ref>
+|February 27–28, 2026
+|415 (LV)
+|±&nbsp;4.8%
+|{{party shading/Republican}}|'''40%'''
+|15%
+|{{party shading/Undecided}}|'''46%'''
+|}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 1st district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Laura Wakim Chapman|Laura Chapman]] (incumbent)|votes= 4,054|percentage=59.24%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Joe Eddy|votes=2,789|percentage=40.76%}}
+{{Election box total no change|votes=6,843|percentage=100.00%}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+*[[Shawn Fluharty]], [[West Virginia House of Delegates|state delegate]] from the 5th district (2014–present)<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Shawn Fluharty
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA">{{cite web|url=https://cwad2-13.org/news/2026-west-virginia-primary-endorsements|title=2026 West Virginia Primary Endorsements|date=April 8, 2026|access-date=May 9, 2026}}</ref>
+}}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 1st district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=[[Shawn Fluharty]]|votes=5,462|percentage=100.00%}}
+{{Election box total no change|votes=5,462|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+====Polling====
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br>administered
+! Sample<br>size{{efn|name="Key"|Key:<br />A – all adults<br />RV – registered voters<br />LV – likely voters<br />V – unclear}}
+! Margin<br>of error
+! style="width:100px;" |Laura<br/>Chapman (R)
+! style="width:100px;" |Shawn<br/>Fluharty (D)
+! Other
+! Undecided
+|-
+| style="text-align:left;"|[[State Navigate]]<ref>{{cite web|url=https://projects.statenavigate.com/interactives/wv/sd-1-live-poll/|title=West Virginia Senate District 1 live polling|date=September 30, 2026|access-date=September 30, 2026}}</ref>
+|September 28–29, 2026
+|1,065 (LV)
+|±{{nbsp}}3.3%
+|{{party shading/Republican}}|'''48%'''
+|43%
+|{{sdash}}
+|9%
+|}
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 1st district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Laura Wakim Chapman|Laura Chapman]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = [[Shawn Fluharty]]
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 2 ==
+{{Infobox election
+| election_name = District 2 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 2
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 2
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Toby Heaney 
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Chris Claypole
+| party2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Charles H. Clements]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 2nd Senate district}}
+[[File:Wvsen2.svg|thumb|District 2, highlighted in red]]
+The [[West Virginia's 2nd Senate district|second Senate district]] is located within the mid-Ohio Valley region. Contained within the district are the entirety of the counties of [[Doddridge County, West Virginia|Doddridge]], [[Tyler County, West Virginia|Tyler]], and [[Wetzel County, West Virginia|Wetzel]], along with portions of the counties of [[Marion County, West Virginia|Marion]], [[Marshall County, West Virginia|Marshall]], and [[Monongalia County, West Virginia|Monongalia]]. The largest municipality in the district is [[Moundsville, West Virginia|Moundsville]]; other communities within the district include [[Cheat Lake, West Virginia|Cheat Lake]], [[New Martinsville, West Virginia|New Martinsville]], and [[Paden City, West Virginia|Paden City]].<ref name="DRAboundaries"/>
+ 
+The incumbent for this seat is [[Charles H. Clements]], a Republican, first appointed in 2017. He was re-elected to this seat in [[2018 West Virginia Senate election#District 2|2018]] and [[2022 West Virginia Senate election#District 2|2022]], winning the general election with 58.5 and 62.4 percent of the vote respectively. He has declined to run for re-election, instead endorsing attorney Bob Dobkin for the Republican nomination. Republican nominee [[Donald Trump]] won this district with 69.7 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*Toby Heaney, veteran and candidate for West Virginia's 76th house district in [[2022 West Virginia House of Delegates election#District 76|2022]] and [[2024 West Virginia House of Delegates election#District 76|2024]]<ref name="Qualified"/>
+
+==== Eliminated in primary ====
+*Bob Dobkin, attorney<ref name="Qualified"/>
+
+==== Declined ====
+*[[Charles H. Clements|Charles Clements]], incumbent senator ''(endorsed Dobkin)''<ref name="Clements">{{cite news |last1=Beard |first1=David |title=State District 2 Sen. Charles Clements will not seek reelection |url=https://www.dominionpost.com/2025/11/07/state-district-2-sen-charles-clements-will-not-seek-reelection/ |access-date=13 November 2025 |work=[[The Dominion Post (Morgantown)]] |date=7 November 2025}}</ref>
+
+==== Endorsements ====
+{{Endorsements box
+| title = Bob Dobkin
+| list =
+'''U.S. senators'''
+*[[Shelley Moore Capito]], [[West Virginia]] (2015–present)<ref name="Capito"/>
+
+'''State legislators'''
+*[[Charles H. Clements|Charles Clements]], [[West Virginia Senate|state senator]] from the [[West Virginia's 2nd Senate district|2nd district]] (2017–present)<ref name="Clements"/>
+*[[Tom Takubo]], former majority leader of the [[West Virginia Senate]] (2019–2025) from the [[West Virginia's 17th Senate district|17th district]] (2015–present)<ref name="SN 2nd Poll">{{cite web|url=https://statenavigate.org/wp-content/uploads/2026/05/WV_SD2_GOP_Primary_Poll_Briefing.pdf|title=West Virginia Senate District 2: Republican Primary Poll Briefing|date=May 9, 2026|access-date=May 9, 2026|website=[[State Navigate]]}}</ref>
+
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+{{Endorsements box
+| title = Toby Heaney
+| list =
+'''U.S. representatives'''
+*[[David McIntosh (politician)|David McIntosh]], former [[IN-02]] (1995–2001)<ref name="SFF"/>
+
+'''State legislators'''
+*[[Chris Rose (politician)|Chris Rose]], [[West Virginia Senate|state senator]] from the [[West Virginia's 2nd Senate district|2nd district]] (2024–present)<ref name="SN 2nd Poll"/>
+
+'''Organizations'''
+*[[Americans for Prosperity]]<ref name="AFP">{{cite web|url=https://americansforprosperity.org/press-release/afp-wv-releases-first-round-of-2026-endorsements/|title=AFP-WV Releases First Round of 2026 Endorsements|date=March 19, 2026|access-date=May 9, 2026}}</ref>
+*[[Club for Growth|School Freedom Fund]]<ref name="SFF"/>
+}}
+
+====Fundraising====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}|Charles H. Clements (R)
+| align="right" | $5,600.00
+| align="right" | $5,600.00
+| align="right" | $0.00
+|-
+|{{party shading/Republican}}|Bob Dobkin (R)
+| align="right" | $16,186.91
+| align="right" | $2,204.04
+| align="right" | $13,982.87
+|-
+|{{party shading/Republican}}|Toby Heaney (R)
+| align="right" | $17,352.67
+| align="right" | $11,027.84
+| align="right" | $10,324.83
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+
+====Polling====
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Bob<br />Dobkin
+! style="width:100px;"| Toby<br />Heaney
+! Undecided
+|-
+|style="text-align:left;" rowspan="2"|[[State Navigate]]<ref name="SN 2nd Poll"/>
+|rowspan="2"|April 27–29, 2026
+|rowspan="2"|381 (LV)
+|rowspan="2"|±&nbsp;5.0%
+|28%
+|{{party shading/Republican}}|'''29%'''
+|{{party shading/Undecided}}|'''43%'''
+|-
+|33%{{efn|name="Lean"|With voters who lean towards a given candidate}}
+|{{party shading/Republican}}|'''36%'''
+|31%
+|}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 2nd district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=Toby Heaney|votes=3,729|percentage=54.61%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Bob Dobkin|votes=3,100|percentage=45.39%}}
+{{Election box total no change|votes=6,829|percentage=100.00%}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+*Chris Claypole<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Chris Claypole
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA"/>
+}}
+
+====Fundraising====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Democratic}}|Chris Claypole (D)
+| align="right" | $1,731.44
+| align="right" | $744.74
+| align="right" | $419.26
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 2nd district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Chris Claypole|votes=5,160|percentage=100.00%}}
+{{Election box total no change|votes=5,160|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 2nd district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = Toby Heaney
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Chris Claypole 
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 3 (regular) ==
+{{Infobox election
+| election_name = District 3 regular election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 3
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 3
+| next_year = 2030
+
+| image1 = 
+| nominee1 = [[Mike Azinger]]
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Caci Petrehn
+| party2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Mike Azinger]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 3rd Senate district}}
+[[File:Wvsen3.svg|thumb|District 3, highlighted in red]]
+The [[West Virginia's 3rd Senate district|third Senate district]] is based in the city of [[Parkersburg, West Virginia|Parkersburg]] and contains the entirety of the counties of [[Pleasants County, West Virginia|Pleasants]], [[Ritchie County, West Virginia|Ritchie]], [[Wirt County, West Virginia|Wirt]], and [[Wood County, West Virginia|Wood]]. Other communities within the district include [[Blennerhassett, West Virginia|Blennerhassett]], [[Vienna, West Virginia|Vienna]], and [[Williamstown, West Virginia|Williamstown]].<ref name="DRAboundaries"/>
+ 
+The incumbent for this seat is [[Mike Azinger]], a Republican, first elected in 2016. He was re-elected to this seat in [[2018 West Virginia Senate election#District 3|2018]] and [[2022 West Virginia Senate election#District 3|2022]], winning the general election with 57.4 and 65.7 percent of the vote respectively. He faced a strong primary challenge in 2022, winning his primary with just 51.5 percent of the vote. He is running for re-election. Republican nominee [[Donald Trump]] won this district with 73.2 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*[[Mike Azinger]], incumbent senator<ref name="Qualified"/>
+
+==== Eliminated in primary ====
+*[[Bob Fehrenbacher]], [[West Virginia House of Delegates|state delegate]] from the 11th district (2022–present)<ref name="Qualified"/>
+
+==== Did not qualify ====
+*William Wesley Cox<ref name="Candidates"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Mike Azinger
+| list =
+'''Statewide officials'''
+*[[Patrick Morrisey]], [[List of governors of West Virginia|governor of West Virginia]] (2025–present)<ref name="Officials">{{cite web|url=https://www.theintermountain.com/news/local-news/2026/05/officials-weigh-in-on-statehouse-races/|title=Officials weigh in on statehouse races|last=Allen Adams|first=Steven|date=May 9, 2026|access-date=May 9, 2026|website=[[The Inter-Mountain]]}}</ref>
+}}
+{{Endorsements box
+| title = Bob Fehrenbacher
+| list =
+'''U.S. senators'''
+*[[Shelley Moore Capito]], [[West Virginia]] (2015–present)<ref name="Officials"/>
+
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+
+====Fundraising====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}|Mike Azinger (R)
+| align="right" | $31,528.16
+| align="right" | $1,116.50
+| align="right" | $30,411.66
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 3rd district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Mike Azinger]] (incumbent)|votes=5,840|percentage=61.13%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Bob Fehrenbacher]]|votes=3,714|percentage=38.87%}}
+{{Election box total no change|votes=9,554|percentage=100.00% }}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+* Caci Petrehn<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Caci Petrehn
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA"/>
+}}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 3rd district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Caci Petrehn|votes=4,248|percentage=100.00%}}
+{{Election box total no change|votes=4,248|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 3rd district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Mike Azinger]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Caci Petrehn 
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 3 (special) ==
+{{Infobox election
+| election_name = District 3 special Republican primary election
+| votes_for_election = ''Election not currently contested by any other political party or independent politician.''
+| country = West Virginia
+| type = presidential
+| ongoing = no
+| previous_election = 2024 West Virginia Senate election#District 3
+| previous_year = 2024
+| next_election = 2028 West Virginia Senate election#District 3
+| next_year = 2028
+| election_date = May 12, 2026
+
+| image1 = 
+| nominee1 = '''[[Trenton Barnhart]]'''
+| party1 = Republican Party (United States)
+| popular_vote1 = '''5,477'''
+| percentage1 = '''60.69%'''
+
+| image2 = 
+| nominee2 =Jason S. Harshbarger
+| party2 = Republican Party (United States)
+| popular_vote2 = 3,547
+| percentage2 = 39.31%
+
+| map_image = File:West Virginia's 3rd Senate district Republican primary results by county, 2026 special.svg
+| map_size = 210px
+| map_caption = County results<br>'''Barnhart:''' {{legend0|#ed8783|50–60%}} {{legend0|#e55651|60–70%}} {{legend0|#b00600|80–90%}} <br>'''Harshbarger:''' {{legend0|#d79346|50–60%}}
+| title = Senator
+| posttitle =
+| before_election = [[Trenton Barnhart]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+ 
+The incumbent for this seat is [[Trenton Barnhart]], a Republican, first appointed in 2026, never being elected to this seat in his own right. He is running for re-election. No Democrats filed to run for the seat, likely making the Republican primary [[tantamount to election]]. Republican nominee [[Donald Trump]] won this district with 73.2 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*[[Trenton Barnhart]], incumbent senator<ref name="Qualified"/>
+
+==== Eliminated in primary ====
+*[[Jason Harshbarger]], former [[West Virginia House of Delegates|state delegate]] from the 7th district (2016–2019)<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Trenton Barnhart
+| list =
+'''U.S. representatives'''
+*[[David McIntosh (politician)|David McIntosh]], former [[IN-02]] (1995–2001)<ref name="SFF"/>
+
+'''Statewide officials'''
+*[[Patrick Morrisey]], [[List of governors of West Virginia|governor of West Virginia]] (2025–present)<ref name="Officials"/>
+
+'''Organizations'''
+*[[Club for Growth|School Freedom Fund]]<ref name="SFF"/>
+}}
+{{Endorsements box
+| title = Jason Harshbarger
+| list =
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 3rd district (special Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Trenton Barnhart]] (incumbent)|votes=5,477  |percentage=60.69% }}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Jason S. Harshbarger|votes=3,547 |percentage=39.31% }}
+{{Election box total no change|votes=9,024|percentage=100.00% }}
+{{Election box end}}
+
+== District 4 ==
+{{Infobox election
+| election_name = District 4 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 4
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 4
+| next_year = 2030
+
+| image1 = 
+| nominee1 = Eric Tarr
+| party1 = Republican Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Zachary Abbott
+| party2 = Democratic Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Eric Tarr]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 4th Senate district}}
+[[File:Wvsen4.svg|thumb|District 4, highlighted in red]]
+The [[West Virginia's 4th Senate district|fourth Senate district]] contains the entirety of [[Mason County, West Virginia|Mason County]], along with portions of the counties of [[Cabell County, West Virginia|Cabell]], [[Jackson County, West Virginia|Jackson]], and [[Putnam County, West Virginia|Putnam]]. The largest municipality in the district is [[Teays Valley, West Virginia|Teays Valley]]; other communities within the district include [[Culloden, West Virginia|Culloden]], [[Hurricane, West Virginia|Hurricane]], [[Milton, West Virginia|Milton]], [[Point Pleasant, West Virginia|Point Pleasant]], [[Ravenswood, West Virginia|Ravenswood]], [[Ripley, West Virginia|Ripley]], and [[Winfield, West Virginia|Winfield]].<ref name="DRAboundaries"/>
+ 
+The incumbent for this seat is [[Eric Tarr]], a Republican, first elected in 2018. He was elected to this seat in the [[2018 West Virginia Senate election#District 4|2018 general election]] with 51.8 percent of the vote and was re-elected in [[2022 West Virginia Senate election#District 4|2022]] without opposition. He is running for re-election. Republican nominee [[Donald Trump]] won this district with 74.0 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*[[Eric Tarr]], incumbent senator<ref name="Qualified"/>
+==== Eliminated in primary ====
+*Phillip D. Surface<ref name="Qualified"/>
+*Travis Willard<ref name="Qualified"/>
+==== Did not qualify ====
+*Kenneth D. Matthews Jr.<ref name="Candidates"/>
+====Fundraising====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}|Phillip D. Surface (R)
+| align="right" | $51,352.81
+| align="right" | $14,133.65
+| align="right" | $54,250.29
+|-
+|{{party shading/Republican}}|Eric Tarr (R)
+| align="right" | $22,942.28
+| align="right" | $12,977.17
+| align="right" | $64,361.22
+|-
+|{{party shading/Republican}}|Travis Willard (R)
+| align="right" | $11,058.89
+| align="right" | $10,398.06
+| align="right" | $660.83
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 4th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Eric Tarr]] (incumbent)|votes=3,449|percentage=38.81%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Phillip D. Surface|votes=2,788|percentage=31.37%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Travis Willard|votes=2,651|percentage=29.83%}}
+{{Election box total no change|votes=8,888|percentage=100.00%}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+* Zachary Abbott<ref name="Qualified"/>
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 4th district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Zachary Abbott|votes=3,829|percentage=100.00%}}
+{{Election box total no change|votes=3,829|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 4th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Eric Tarr]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Zachary Abbott
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 5 ==
+{{Infobox election
+| election_name = District 5 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 5
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 5
+| next_year = 2030
+
+| image1 = 
+| nominee1 = DuRon Jackson
+| party1 = Democratic Party (United States)
+| popular_vote1 =
+| percentage1 =
+
+| image2 = 
+| nominee2 = Chris Miller
+| party2 = Republican Party (United States)
+| popular_vote2 =
+| percentage2 =
+
+| title = Senator
+| posttitle =
+| before_election = [[Mike Woelfel]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 5th Senate district}}
+[[File:Wvsen5.svg|thumb|District 5, highlighted in red]]
+The [[West Virginia's 5th Senate district|fifth Senate district]] is based in the city of [[Huntington, West Virginia|Huntington]] and contains portions of the counties of [[Cabell County, West Virginia|Cabell]] and [[Wayne County, West Virginia|Wayne]]. Other communities within the district include [[Kenova, West Virginia|Kenova]] and [[Barboursville, West Virginia|Barboursville]].<ref name="DRAboundaries"/>
+ 
+The incumbent for this seat is [[minority leader]] [[Mike Woelfel]], a Democrat, first elected in the [[2014 West Virginia Senate election#SD 5|2014 general election]] with 49.8 percent of the vote. He was re-elected to this seat in [[2018 West Virginia Senate election#District 5|2018]] and [[2022 West Virginia Senate election#District 5|2022]], winning the general election with 59.7 and 54.0 percent of the vote respectively. He has declined to run for re-election. Republican nominee [[Donald Trump]] won this district with 61.3 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Democratic primary ===
+==== Nominee ====
+* DuRon Jackson, former member of [[Huntington, West Virginia|Huntington]] City Council<ref name="Qualified"/>
+==== Eliminated in primary ====
+* Josh Keck, educator<ref name="Qualified"/>
+* Paul David Ross<ref name="Qualified"/>
+
+==== Declined ====
+*[[Mike Woelfel]], incumbent senator<ref>{{Cite web |title=Minority Leader Woelfel to retire from the West Virginia Senate after 2026 |url=https://www.newsandsentinel.com/news/local-news/2026/01/minority-leader-woelfel-to-retire-from-the-west-virginia-senate-after-2026/ |access-date=2026-01-08 |website=newsandsentinel.com |language=en-US}}</ref>
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 5th district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate= DuRon Jackson|votes=2,726|percentage=44.47%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Josh Keck|votes=2,389|percentage=38.97%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Paul David Ross|votes=1,015|percentage=16.56%}}
+{{Election box total no change|votes=6,130|percentage=100.00%}}
+{{Election box end}}
+
+=== Republican primary ===
+==== Nominee ====
+* Chris Miller, auto salesman, son of U.S. Representative [[Carol Miller (politician)|Carol Miller]], and candidate for governor in [[2024 West Virginia gubernatorial election|2024]]<ref>{{Cite web |last=Koennecke |first=Grace |date=2026-01-07 |title=Former W.Va. gubernatorial candidate running for State Senate |url=https://www.wsaz.com/2026/01/07/former-wva-gubernatorial-candidate-running-state-senate/ |access-date=2026-01-07 |website=www.wsaz.com |language=en}}</ref><ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Chris Miller
+| list =
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 5th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=Chris Miller|votes=3,992|percentage=100.00%}}
+{{Election box total no change|votes=3,992|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 5th district}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = DuRon Jackson
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = Chris Miller
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 6 ==
+{{Infobox election
+| election_name = District 6 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 6
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 6
+| next_year = 2030
+| image1 = 
+| nominee1 = [[Mark R. Maynard]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Wyatt Lilly
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| posttitle = 
+| before_election = [[Mark R. Maynard]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 6th Senate district}}
+[[File:Wvsen6.svg|thumb|District 6, highlighted in red]]
+The [[West Virginia's 6th Senate district|sixth Senate district]] is located along the state's southwestern border. Contained within the district are the entirety of the counties of [[McDowell County, West Virginia|McDowell]], [[Mingo County, West Virginia|Mingo]], and [[Mercer County, West Virginia|Mercer]], along with portions of [[Wayne County, West Virginia|Wayne County]]. The largest municipality in the district is [[Bluefield, West Virginia|Bluefield]]; other communities within the district include [[Bluewell, West Virginia|Bluewell]], [[Princeton, West Virginia|Princeton]], [[Welch, West Virginia|Welch]], and [[Williamson, West Virginia|Williamson]].<ref name="DRAboundaries"/>
+
+The incumbent for this seat is [[Mark R. Maynard|Mark Maynard]], a Republican, first elected in the [[2014 West Virginia Senate election#SD 6|2014 general election]] with 50.8 percent of the vote. He was re-elected to this seat in [[2018 West Virginia Senate election#District 5|2018]] and [[2022 West Virginia Senate election#District 5|2022]], winning the general election with 61.5 and 73.4 percent of the vote respectively. He is running for re-election. Republican nominee [[Donald Trump]] won this district with 80.4 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Candidates ====
+==== Nominee ====
+*[[Mark R. Maynard|Mark Maynard]], incumbent senator<ref name="Qualified"/>
+==== Eliminated in primary ====
+*Jeff Disibbio, Democratic nominee for this district in [[2024 West Virginia Senate election|2024]]<ref name="Qualified"/>
+*[[Eric Porterfield]], former [[West Virginia House of Delegates|state delegate]] from the 27th district (2018–2020) and candidate for this district in [[2024 West Virginia Senate election#District 6|2024]]<ref name="Qualified"/>
+*Edwin Ray Vanover, Democratic nominee for the 26th house district in [[2012 West Virginia House of Delegates election#District 26|2012]]<ref name="Qualified"/>
+
+==== Did not qualify ====
+*Robert "Rocky" Seay, Democratic nominee for this district in [[2016 West Virginia Senate election|2016]]<ref name="Candidates"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Jeff Disibbio
+| list =
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+{{Endorsements box
+| title = Mark Maynard
+| list =
+'''U.S. representatives'''
+*[[David McIntosh (politician)|David McIntosh]], former [[IN-02]] (1995–2001)<ref name="SFF"/>
+
+'''Statewide officials'''
+*[[Patrick Morrisey]], [[List of governors of West Virginia|governor of West Virginia]] (2025–present)<ref name="Officials"/>
+
+'''Organizations'''
+*[[Americans for Prosperity]]<ref name="AFP"/>
+*[[Club for Growth|School Freedom Fund]]<ref name="SFF"/>
+}}
+
+====Fundraising====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}|Jeff Disibbio (R)
+| align="right" | $20,794.60
+| align="right" | $1,000.00
+| align="right" | $19,394.60
+|-
+|{{party shading/Republican}}|Mark Maynard (R)
+| align="right" | $5,600.00
+| align="right" | $5,899.59
+| align="right" | $6,488.83
+|-
+|{{party shading/Republican}}|Edwin Ray Vanover (R)
+| align="right" | $0.00
+| align="right" | $0.00
+| align="right" | $0.00
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 6th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Mark R. Maynard|Mark Maynard]] (incumbent)|votes=2,878|percentage=49.72%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Jeff Disibbio|votes=1,699|percentage=29.35%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Eric Porterfield|votes=868|percentage=15.00%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Edwin Ray Vanover|votes=343|percentage=5.93%}}
+{{Election box total no change|votes=5,788|percentage=100.00%}}
+
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+* Wyatt Lilly<ref name="Qualified"/>
+==== Eliminated in primary ====
+* Joshua Hamby<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Wyatt Lilly
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA"/>
+}}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 6th district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Wyatt Lilly|votes=1,786|percentage=54.32%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Joshua Hamby|votes=1,502|percentage=45.68%}}
+{{Election box total no change|votes=3,288|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 6th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Mark R. Maynard|Mark Maynard]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Wyatt Lilly
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 7 ==
+{{Infobox election
+| election_name = District 7 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 7
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 7
+| next_year = 2030
+| image1 = 
+| nominee1 = [[Zack Maynard]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Cindy Brake
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| posttitle = 
+| before_election = [[Zack Maynard]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 7th Senate district}}
+[[File:Wvsen7.svg|thumb|District 7, highlighted in red]]
+
+The [[West Virginia's 7th Senate district|seventh Senate district]] is located in [[Southern West Virginia]]. Contained within the district are the entirety of the counties of [[Boone County, West Virginia|Boone]], [[Lincoln County, West Virginia|Lincoln]], and [[Logan County, West Virginia|Logan]], along with portions of [[Kanawha County, West Virginia|Kanawha County]]. The largest municipality in the district is [[Madison, West Virginia|Madison]].<ref name="DRAboundaries"/>
+
+The incumbent for this seat is [[Zack Maynard]], a Republican, first appointed in 2025 to fill a vacancy left by the resignation of [[Michael B. Stuart]] in October 2025, who was appointed General Counsel to the [[U.S. Department of Health and Human Services]].<ref>{{cite news |last1=Patterson |first1=Jessica |title=Stuart resigns from West Virginia Senate for new federal role |url=https://www.wowktv.com/west-virginia-politics-2024/stuart-resigns-from-west-virginia-senate-for-new-federal-role/ |access-date=11 October 2025 |work=[[WOWK-TV]] |date=9 October 2025}}</ref> Stuart was re-elected in [[2022 West Virginia Senate election#District 7|2022]] with 58.2 percent of the vote, flipping a Democratic-held seat. Maynard is running for re-election. He is running for re-election. Republican nominee [[Donald Trump]] won this district with 77.3 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*[[Zack Maynard]], incumbent senator<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Zack Maynard
+| list =
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+
+====Fundraising====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}|Zack Maynard (R)
+| align="right" | $33,792.46
+| align="right" | $10.25
+| align="right" | $33,700.00
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 7th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Zack Maynard]] (incumbent)|votes=3,469|percentage=100.00%}}
+{{Election box total no change|party=Republican Party (US)|candidate=[[Zack Maynard]] (incumbent)|votes=3,469|percentage=100.00%}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+* Cynthia Brake<ref name="Qualified"/>
+==== Eliminated in primary ====
+* Michael Karr<ref name="Qualified"/>
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 7th district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Cynthia Brake|votes=2,382 |percentage=57.11%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Michael Karr|votes=1,789|percentage=42.89%}}
+{{Election box total no change|votes=4,171|percentage=100.00%}}
+{{Election box end}}
+
+=== Independent candidates ===
+==== Filed ====
+*Shawn M. Legg<ref name="Candidates"/>
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 7th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Zack Maynard]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Cynthia Brake
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Independent Party
+  |candidate  = Shawn M. Legg
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 8 ==
+{{Infobox election
+| election_name = District 8 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 8
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 8
+| next_year = 2030
+| image1 = 
+| nominee1 = Lance V. Wheeler
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Kim Hundley
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| posttitle = 
+| before_election = [[T. Kevan Bartlett]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 8th Senate district}}
+[[File:Wvsen8.svg|thumb|District 8, highlighted in red]]
+The [[West Virginia's 8th Senate district|eighth Senate district]] is based in northern [[Charleston, West Virginia|Charleston]], the state's capital and largest city. Contained within the district are the entirety of the counties of [[Clay County, West Virginia|Clay]] and [[Roane County, West Virginia|Roane]], along with portions of the counties of [[Jackson County, West Virginia|Jackson]], [[Kanawha County, West Virginia|Kanawha]], and [[Putnam County, West Virginia|Putnam]]. Other communities within the district include [[Cross Lanes, West Virginia|Cross Lanes]], [[Dunbar, West Virginia|Dunbar]], [[Nitro, West Virginia|Nitro]], and [[Spencer, West Virginia|Spencer]].<ref name="DRAboundaries"/>
+ 
+The incumbent for this seat is [[T. Kevan Bartlett]], a Republican, first appointed in 2025 to fill a vacancy left by the resignation of [[Mark Hunt (politician)|Mark Hunt]] to become [[West Virginia State Auditor|state auditor]]. Hunt was first elected in [[2022 West Virginia Senate election#District 8|2022]] with 56.8 percent of the vote, flipping a Democratic-held seat. Bartlett is running for re-election. Republican nominee [[Donald Trump]] won this district with 62.7 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*Lance Wheeler, candidate for this district in [[2014 West Virginia Senate election#SD 8|2014]]<ref name="Qualified"/>
+==== Eliminated in primary ====
+*[[T. Kevan Bartlett]], incumbent senator<ref name="Qualified"/>
+*Steven Eshenaur, veteran and physician<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = T. Kevan Bartlett
+| list =
+'''Statewide officials'''
+*[[Patrick Morrisey]], [[List of governors of West Virginia|governor of West Virginia]] (2025–present)<ref name="Officials"/>
+}}
+{{Endorsements box
+| title = Steven Eshenaur
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA"/>
+
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+{{Endorsements box
+| title = Lance Wheeler
+| list =
+'''Organizations'''
+*[[Americans for Prosperity]]<ref name="AFP"/>
+}}
+
+====Fundraising====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}| T. Kevan Bartlett (R)
+| align="right" | $20,030.00
+| align="right" | $8,470.12
+| align="right" | $11,559.88
+|-
+|{{party shading/Republican}}| Steven Eshenaur (R)
+| align="right" | $74,560.00
+| align="right" | $8,941.96
+| align="right" | $46,013.72
+|-
+|{{party shading/Republican}}| Lance V. Wheeler (R)
+| align="right" | $59,572.20
+| align="right" | $4,142.39
+| align="right" | $55,237.81
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+====Results====
+[[File:2026 West Virginia Senate district 8 Republican primary results by precinct.svg|thumb|Precinct results
+{{collapsible list
+| title = {{legend|#ed8783|Wheeler}}
+|{{legend|#fbdedd|30–40%}}
+|{{legend|#f1b4b2|40–50%}}
+|{{legend|#ed8783|50–60%}}
+|{{legend|#e55651|60–70%}}
+|{{legend|#d02923|70–80%}}
+|{{legend|#b00600|80–90%}}
+|{{legend|#850400|90–100%}}
+}}
+{{collapsible list
+| title = {{legend|#d79346|Bartlett}}
+|{{legend|#f9e1c6|30–40%}}
+|{{legend|#e8ba85|40–50%}}
+|{{legend|#d79346|50–60%}}
+|{{legend|#c56900|60–70%}}
+|{{legend|#6e3b00|90–100%}}
+}}
+{{collapsible list
+| title = {{legend|#87be51|Eshenaur}}
+|{{legend|#ddf0ca|30–40%}}
+|{{legend|#b1d68d|40–50%}}
+|{{legend|#87be51|50–60%}}
+}}
+{{collapsible list
+| title = {{legend|#c88fe4|Tie}}
+|{{legend|#f2dffc|30–40%}}
+|{{legend|#dcb7ef|40–50%}}
+|{{legend|#c88fe4|50%}}
+}}
+]]
+{{Election box begin no change|title=2026 West Virginia Senate election, 8th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=Lance V. Wheeler|votes=2,095|percentage=37.35%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[T. Kevan Bartlett]] (incumbent)|votes=1,908|percentage=34.02%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Steven Eshenaur|votes=1,606|percentage=28.63%}}
+{{Election box total no change|votes=5,609|percentage=100.00%}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+* Kim Hundley<ref name="Qualified"/>
+==== Withdrawn ====
+*Mark Tabbert<ref name="Qualified"/>
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 8th district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Kim Hundley|votes=5,435|percentage=100.00%}}
+{{Election box total no change|votes=5,435|percentage=100.00%}}
+{{Election box end}}
+
+=== Mountain primary ===
+==== Did not qualify ====
+*Chase Linko-Looper, nominee for governor in [[2024 West Virginia gubernatorial election|2024]]<ref name="Candidates"/>
+
+===General election===
+====Polling====
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"|Key:<br />A – all adults<br />RV – registered voters<br />LV – likely voters<br />V – unclear}}
+! Margin<br />of error
+! style="width:100px;"| Lance<br />Wheeler (R)
+! style="width:100px;"| Kim<br />Hundley (D)
+! Undecided
+|-
+|style="text-align:left;|[[State Navigate]]<ref>{{cite web|url=https://statenavigate.org/wv/state-navigate-poll-in-the-northern-panhandle-republican-primary-voters-dismiss-electability/|title=State Navigate Poll: In the Northern Panhandle, Republican Primary Voters Dismiss Electability|date=March 5, 2026|access-date=March 8, 2026|website=[[State Navigate]]}}</ref>
+|September 30 – October 1, 2026
+|1,002 (LV)
+|±&nbsp;3.4%
+|{{party shading/Republican}}|'''46%'''
+|40%
+|14%
+|}
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 8th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = Lance V. Wheeler
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Kim Hundley
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 9 ==
+{{Infobox election
+| election_name = District 9 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 9
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 9
+| next_year = 2030
+| image1 = 
+| nominee1 = [[Rollan Roberts]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Christy Cardwell
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| posttitle = 
+| before_election = [[Rollan Roberts]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 9th Senate district}}
+[[File:Wvsen9.svg|thumb|District 9, highlighted in red]]
+The [[West Virginia's 9th Senate district|ninth Senate district]] is based in the city of [[Beckley, West Virginia|Beckley]] and contains the entirety of the counties of [[Raleigh County, West Virginia|Raleigh]] and [[Wyoming County, West Virginia|Wyoming]], along with portions of [[Fayette County, West Virginia|Fayette County]]. Other communities within the district include [[Crab Orchard, West Virginia|Crab Orchard]] and [[Oak Hill, West Virginia|Oak Hill]].<ref name="DRAboundaries"/>
+ 
+The incumbent for this seat is [[Rollan Roberts]], a Republican, first elected in 2018. He was re-elected in [[2022 West Virginia Senate election#District 9|2022]] with 78.1 percent of the vote. He faced a strong primary opponent in 2022, winning re-nomination with 51.7 percent of the vote. Roberts is running for re-election. Republican nominee [[Donald Trump]] won this district with 77.0 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*[[Rollan Roberts]], incumbent senator<ref name="Qualified"/>
+
+==== Eliminated in primary ====
+*Michael Antolini, businessman and physician<ref name="Qualified"/>
+*[[Adam Vance]], [[West Virginia House of Delegates|state delegate]] from the 35th district (2022–present)<ref name="Qualified"/>
+
+==== Endorsements ====
+{{Endorsements box
+| title = Michael Antolini
+| list =
+'''U.S. senators'''
+*[[Shelley Moore Capito]], [[West Virginia]] (2015–present)<ref name="Officials"/>
+
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+{{Endorsements box
+| title = Rollan Roberts
+| list =
+'''U.S. representatives'''
+*[[David McIntosh (politician)|David McIntosh]], former [[IN-02]] (1995–2001)<ref name="SFF"/>
+
+'''State legislators'''
+*[[Randy Smith (politician)|Randy Smith]], [[president of the West Virginia Senate]] (2025–present) from the [[West Virginia's 14th Senate district|14th district]] (2017–present)<ref name="SN 9th Poll">{{cite web|url=https://statenavigate.org/wp-content/uploads/2026/05/WV_SD9_GOP_Primary_Poll_Briefing.pdf|title=West Virginia Senate District 9: Republican Primary Poll Briefing|date=May 9, 2026|access-date=May 9, 2026|website=[[State Navigate]]}}</ref>
+
+'''Organizations'''
+*[[Americans for Prosperity]]<ref name="AFP"/>
+*[[Club for Growth|School Freedom Fund]]<ref name="SFF"/>
+}}
+{{Endorsements box
+| title = Adam Vance
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA"/>
+}}
+
+====Fundraising====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}| Michael Antolini (R)
+| align="right" | $39,477.82
+| align="right" | $5,653.94
+| align="right" | $62,263.06
+|-
+|{{party shading/Republican}}| Rollan Roberts (R)
+| align="right" | $71,082.60
+| align="right" | $3,933.56
+| align="right" | $68,149.04
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+
+====Polling====
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Michael<br />Antolini
+! style="width:100px;"| Rollan<br />Roberts
+! style="width:100px;"| Adam<br />Vance
+! Undecided
+|-
+|style="text-align:left;" rowspan="2"|[[State Navigate]]<ref name="SN 9th Poll"/>
+|rowspan="2"|May 3–6, 2026
+|rowspan="2"|424 (LV)
+|rowspan="2"|±&nbsp;5.5%
+|{{party shading/Republican}}|'''28%'''
+|{{party shading/Republican}}|'''28%'''
+|14%
+|19%
+|-
+|29%{{efn|name="Lean"}}
+|{{party shading/Republican}}|'''35%'''
+|17%
+|{{party shading/Undecided}}|'''29%'''
+|}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 9th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Rollan Roberts]] (incumbent)|votes=3,114|percentage=44.65%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Michael Antolini|votes=2,343|percentage=33.59%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Adam Vance|votes=1,518|percentage=21.76%}}
+{{Election box total no change|votes=6,975|percentage=100.00%}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+* Christy Cardwell<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Christy Cardwell
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA"/>
+}}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 9th district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Christy Cardwell|votes=3,589|percentage=100.00%}}
+{{Election box total no change|votes=3,589|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 9th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Rollan Roberts]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Christy Cardwell
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 10 ==
+{{Infobox election
+| election_name = District 10 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 10
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 10
+| next_year = 2030
+| image1 = 
+| nominee1 = [[Vince Deeds]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Kent Gilkerson
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| posttitle = 
+| before_election = [[Vince Deeds]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 10th Senate district}}
+[[File:Wvsen10.svg|thumb|District 10, highlighted in red]]
+The [[West Virginia's 10th Senate district|tenth Senate district]] is located in [[Southern West Virginia]]. Contained within the district are the entirety of the counties of [[Greenbrier County, West Virginia|Greenbrier]], [[Monroe County, West Virginia|Monroe]], [[Nicholas County, West Virginia|Nicholas]], and [[Summers County, West Virginia|Summers]], along with portions of [[Fayette County, West Virginia|Fayette County]]. The largest municipality in the district is [[Lewisburg, West Virginia|Lewisburg]]; other communities within the district include [[Craigsville, West Virginia|Craigsville]], [[Fayetteville, West Virginia|Fayetteville]], [[Summersville, West Virginia|Summersville]], and [[White Sulphur Springs, West Virginia|White Sulphur Springs]].<ref name="DRAboundaries"/>
+ 
+The incumbent for this seat is [[Vince Deeds]], a Republican, first elected in [[2022 West Virginia Senate election#District 10|2022]] with 58.7 percent of the vote, flipping a Democratic-held seat. Deeds is running for re-election. Republican nominee [[Donald Trump]] won this district with 74.1 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*[[Vince Deeds]], incumbent senator<ref name="Qualified"/>
+==== Eliminated in primary ====
+*Jonathan Comer, pastor<ref name="Qualified"/>
+==== Disqualified ====
+*Robert Shirley Love<ref>https://www.wvva.com/2026/03/18/fayette-county-senate-candidate-removed-ballot-following-lawsuit-challenging-eligibility/</ref>
+
+====Endorsements====
+{{Endorsements box
+| title = Jonathan Comer
+| list =
+'''Statewide officials'''
+*[[Patrick Morrisey]], [[List of governors of West Virginia|governor of West Virginia]] (2025–present)<ref name="Officials"/>
+}}
+{{Endorsements box
+| title = Vince Deeds
+| list =
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}| Vince Deeds (R)
+| align="right" | $30,715.00
+| align="right" | $11,944.94
+| align="right" | $18,770.06
+|-
+|{{party shading/Republican}}| Robert Shirley Love (R)
+| align="right" | $0.00
+| align="right" | $0.00
+| align="right" | $0.00
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 10th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Vince Deeds]] (incumbent)|votes=5,832|percentage=66.54%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Jonathan Comer|votes=2,932|percentage=33.46%}}
+{{Election box total no change|votes=8,764|percentage=100.00%}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+* Kent Gilkerson, farmer<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Kent Gilkerson
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA"/>
+}}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 10th district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Kent Gilkerson|votes=4,558|percentage=100.00%}}
+{{Election box total no change|votes=4,558|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 10th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Vince Deeds]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Kent Gilkerson
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 11 ==
+{{Infobox election
+| election_name = District 11 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 11
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 11
+| next_year = 2030
+| image1 = 
+| nominee1 = [[Bill Hamilton (West Virginia politician)|Bill Hamilton]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Kevin Leon Carpenter
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| posttitle = 
+| before_election = [[Bill Hamilton (West Virginia politician)|Bill Hamilton]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 11th Senate district}}
+[[File:Wvsen11.svg|thumb|District 11, highlighted in red]]
+The [[West Virginia's 11th Senate district|eleventh Senate district]] is located on the eastern border of the state. Contained within the district are the entirety of the counties of [[Barbour County, West Virginia|Barbour]], [[Braxton County, West Virginia|Braxton]], [[Pendleton County, West Virginia|Pendleton]], [[Pocahontas County, West Virginia|Pocahontas]], [[Randolph County, West Virginia|Randolph]], [[Upshur County, West Virginia|Upshur]], and [[Webster County, West Virginia|Webster]]. The largest municipality in the district is [[Elkins, West Virginia|Elkins]]; other communities within the district include [[Buckhannon, West Virginia|Buckhannon]] and [[Philippi, West Virginia|Philippi]].<ref name="DRAboundaries"/>
+
+The incumbent for this seat is [[Bill Hamilton (West Virginia politician)|Bill Hamilton]], a Republican, first elected in 2018. He was re-elected in [[2022 West Virginia Senate election#District 11|2022]] unopposed. Hamilton is running for re-election. Republican nominee [[Donald Trump]] won this district with 76.1 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*[[Bill Hamilton (West Virginia politician)|Bill Hamilton]], incumbent senator<ref name="Qualified"/>
+==== Eliminated in primary ====
+*[[Robert L. Karnes]], former senator from this district (2014–2018, 2020–2024)<ref name="Qualified"/>
+*Jack Reger, former [[Buckhannon, West Virginia|Buckhannon]] city councilor<ref>{{cite news |title=Jack Reger announces candidacy for West Virginia State Senate |url=https://www.wvnews.com/recorddelta/news/jack-reger-announces-candidacy-for-west-virginia-state-senate/article_078e2e4a-a9c4-4ce7-bc8e-a41dda24f202.html |access-date=13 November 2025 |work=[[Record Delta]] |date=21 October 2025}}</ref><ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Bill Hamilton
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA"/>
+
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}| Bill Hamilton (R)
+| align="right" | $107,304.54
+| align="right" | $9,861.92
+| align="right" | $97,442.62
+|-
+|{{party shading/Republican}}| Robert L. Karnes (R)
+| align="right" | $3,800.00
+| align="right" | $11.08
+| align="right" | $3,788.92
+|-
+|{{party shading/Republican}}| Jack Reger (R)
+| align="right" | $800.00
+| align="right" | $12.89
+| align="right" | $787.11
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 11th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Bill Hamilton (West Virginia politician)|Bill Hamilton]] (incumbent)|votes= 3,509|percentage=43.89%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Jack Reger|votes=2,317|percentage=28.98%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Robert L. Karnes]]|votes=2,169|percentage=27.13%}}
+{{Election box total no change|votes=7,995|percentage=100.00%}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+* Kevin Leon Carpenter<ref name="Qualified"/>
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 11th district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Kevin Leon Carpenter|votes=4,620|percentage=100.00%}}
+{{Election box total no change|votes=4,620|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 11th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Bill Hamilton (West Virginia politician)|Bill Hamilton]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Kevin Leon Carpenter
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 12 ==
+{{Infobox election
+| election_name = District 12 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 12
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 12
+| next_year = 2030
+| image1 = 
+| nominee1 = [[Ben Queen (politician)|Ben Queen]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Lynette Murray
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| posttitle = 
+| before_election = [[Ben Queen (politician)|Ben Queen]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 12th Senate district}}
+[[File:Wvsen12.svg|thumb|District 12, highlighted in red]]
+The [[West Virginia's 12th Senate district|twelfth Senate district]] is located in the center of the state. Contained within the district are the entirety of the counties of [[Calhoun County, West Virginia|Calhoun]], [[Gilmer County, West Virginia|Gilmer]], [[Harrison County, West Virginia|Harrison]], and [[Lewis County, West Virginia|Lewis]], along with portions of [[Tyler County, West Virginia|Tyler County]]. The largest municipality in the district is [[Clarksburg, West Virginia|Clarksburg]]; other communities within the district include [[Bridgeport, West Virginia|Bridgeport]] and [[Shinnston, West Virginia|Shinnston]].<ref name="DRAboundaries"/>
+
+The incumbent for this seat is [[Ben Queen (politician)|Ben Queen]], a Republican, first elected in [[2022 West Virginia Senate election#District 12|2022]] with 68.7 percent of the vote, flipping a Democratic-held seat. Queen is running for re-election. Republican nominee [[Donald Trump]] won this district with 72.6 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*[[Ben Queen (politician)|Ben Queen]], incumbent senator<ref name="Qualified"/>
+==== Eliminated in primary ====
+*Joseph Earley, candidate for West Virginia's 2nd congressional district in [[2024 United States House of Representatives elections in West Virginia#District 2|2024]]<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Ben Queen
+| list =
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}| Ben Queen (R)
+| align="right" | $24,050.00
+| align="right" | $10,462.29
+| align="right" | $13,587.71
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 12th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Ben Queen (politician)|Ben Queen]] (incumbent)|votes=3,729|percentage=54.53%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Joseph Earley|votes=3,109|percentage=45.47%}}
+{{Election box total no change|votes=6,838|percentage=100.00%}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+* Lynette Murray<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Lynette Murray
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA"/>
+}}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 12th district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Lynette Murray|votes=4,888|percentage=100.00%}}
+{{Election box total no change|votes=4,888|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 12th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Ben Queen (politician)|Ben Queen]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Lynette Murray
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 13 ==
+{{Infobox election
+| election_name = District 13 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 13
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 13
+| next_year = 2030
+| image1 = 
+| nominee1 = [[Mike Oliverio]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = [[John Williams (West Virginia politician)|John Williams]]
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| posttitle = 
+| before_election = [[Mike Oliverio]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 13th Senate district}}
+[[File:Wvsen13.svg|thumb|District 13, highlighted in red]]
+The [[West Virginia's 13th Senate district|thirteenth Senate district]] is based in the city of [[Morgantown, West Virginia|Morgantown]] and contains portions of the counties of [[Marion County, West Virginia|Marion]] and [[Monongalia County, West Virginia|Monongalia]]. Other communities within the district include [[Brookhaven, West Virginia|Brookhaven]], [[Fairmont, West Virginia|Fairmont]], [[Pleasant Valley, Marion County, West Virginia|Pleasant Valley]], and [[Westover, West Virginia|Westover]].<ref name="DRAboundaries"/>
+
+The incumbent for this seat is [[Mike Oliverio]], a Republican, first elected in 1994 as a Democrat. After twelve years out of office, he was re-elected in [[2022 West Virginia Senate election#District 13|2022]] as a Republican with 50.3 percent of the vote, flipping a Democratic-held seat. Oliverio is running for re-election. Republican nominee [[Donald Trump]] won this district with 51.5 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*[[Mike Oliverio]], incumbent senator<ref>{{cite web |last1=Nolting |first1=Mike |title=Oliverio announces plans to run for reelection in state senate |url=https://wvmetronews.com/2025/12/01/oliverio-announces-plans-to-run-for-reelection-in-state-senate/ |access-date=December 17, 2025 |work=[[WV MetroNews]] |date=December 1, 2025}}</ref><ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Mike Oliverio
+| list =
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}| Mike Oliverio (R)
+| align="right" | $149,991.36
+| align="right" | $20,252.48
+| align="right" | $102,549.39
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 13th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Mike Oliverio]] (incumbent)|votes=3,464|percentage=100.00%}}
+{{Election box total no change|votes=3,464|percentage=100.00%}}
+{{Election box end}}
+
+==== Democratic primary ====
+==== Nominee ====
+*[[John Williams (West Virginia politician)|John Williams]], member of the [[West Virginia House of Delegates]] from the 80th district (2016–present)<ref>{{cite web |last1=Kersey |first1=Lori |title=Del. John Williams announces state Senate bid |url=https://westvirginiawatch.com/briefs/del-john-williams-announces-state-senate-bid/ |access-date=December 17, 2025 |work=[[West Virginia Watch]] |date=December 16, 2025}}</ref><ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = John Williams
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA"/>
+}}
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Democratic}}| John Williams (D)
+| align="right" | $12,868.00
+| align="right" | $3,422.68
+| align="right" | $9,445.32
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 13th district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=[[John Williams (West Virginia politician)|John Williams]]|votes=7,410|percentage=100.00%}}
+{{Election box total no change|votes=7,410|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 13th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Mike Oliverio]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = [[John Williams (West Virginia politician)|John Williams]]
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 14 ==
+{{Infobox election
+| election_name = District 14 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 14
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 14
+| next_year = 2030
+| image1 = 
+| nominee1 = [[Jay Taylor (West Virginia politician)|Jay Taylor]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Jason Armentrout
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| posttitle = 
+| before_election = [[Jay Taylor (West Virginia politician)|Jay Taylor]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 14th Senate district}}
+[[File:Wvsen14.svg|thumb|District 14, highlighted in red]]
+The [[West Virginia's 14th Senate district|fourteenth Senate district]] is located at the base of [[Eastern panhandle of West Virginia|the state's eastern panhandle]]. Contained within the district are the entirety of the counties of [[Grant County, West Virginia|Grant]], [[Hardy County, West Virginia|Hardy]], [[Mineral County, West Virginia|Mineral]], [[Preston County, West Virginia|Preston]], and [[Tucker County, West Virginia|Tucker]], along with portions of [[Taylor County, West Virginia|Taylor County]]. The largest municipality in the district is [[Keyser, West Virginia|Keyser]]; other communities within the district include [[Grafton, West Virginia|Grafton]], [[Kingwood, West Virginia|Kingwood]], [[Moorefield, West Virginia|Moorefield]], and [[Petersburg, West Virginia|Petersburg]].<ref name="DRAboundaries"/>
+
+The incumbent for this seat is President ''pro tempore'' [[Jay Taylor (West Virginia politician)|Jay Taylor]], a Republican, first elected in [[2022 West Virginia Senate election#District 14|2022]] with 76.2 percent of the vote. Taylor is running for re-election. Republican nominee [[Donald Trump]] won this district with 78.9 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*[[Jay Taylor (West Virginia politician)|Jay Taylor]], incumbent senator<ref name="Qualified"/>
+==== Eliminated in primary ====
+*Marc Harman, former [[West Virginia House of Delegates|state delegate]] from [[Grant County, West Virginia|Grant County]] (1981–1989)<ref>{{cite book |title=West Virginia Blue Book, 2018 |date=2018 |page=470 |url=https://www.wvlegislature.gov/legisdocs/publications/bluebook/2017-2018/0331_WVS_BlueBook.pdf |access-date=14 October 2025}}</ref><ref name="Qualified"/>
+*[[Mike Manypenny]], former Democratic [[West Virginia House of Delegates|state delegate]] from the 49th district (2009–2015) and Democratic nominee for [[West Virginia's 2nd congressional district]]{{efn|This district was numbered as the 1st district prior to the [[2020 United States redistricting cycle|2020 redistricting cycle]].}} in [[2016 United States House of Representatives elections in West Virginia#District 1|2016]]<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Marc Harman
+| list =
+'''U.S. senators'''
+*[[Shelley Moore Capito]], [[West Virginia]] (2015–present)<ref name="Officials"/>
+
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+{{Endorsements box
+| title = Mike Manypenny
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA"/>
+}}
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}| Marc Lee Harman (R)
+| align="right" | $26,150.00
+| align="right" | $2,684.23
+| align="right" | $23,465.77
+|-
+|{{party shading/Republican}}| Jay Taylor (R)
+| align="right" | $32,735.00
+| align="right" | $8,988.55
+| align="right" | $23,746.45
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+
+====Polling====
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Marc Lee<br />Harman
+! style="width:100px;"| Mike<br />Manypenny
+! style="width:100px;"| Jay<br />Taylor
+! Undecided
+|-
+|style="text-align:left;|[[State Navigate]]<ref>{{cite web|url=https://statenavigate.org/wv/state-navigate-poll-whos-ahead-in-the-wv-sd-14-gop-primary-no-one-essentially/|title=State Navigate Poll: Who’s Ahead in the WV SD-14 GOP Primary? No One, Essentially|date=March 31, 2026|access-date=March 31, 2026|website=[[State Navigate]]}}</ref>
+|March 21–22, 2026
+|223 (LV)
+|±&nbsp;7.4%
+|{{party shading/Republican}}|'''18%'''
+|8%
+|15%
+|{{party shading/Undecided}}|'''59%'''
+|}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 14th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Jay Taylor (West Virginia politician)|Jay Taylor]] (incumbent)|votes=4,207|percentage=47.03%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Marc Lee Harman|votes=3,843|percentage=42.96%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Mike Manypenny]]|votes=895|percentage=10.01%}}
+{{Election box total no change|votes=8,945|percentage=100.00%}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+*Jason Armentrout, independent candidate for the 15th district in [[2018 West Virginia Senate election#District 15|2018]]<ref name="Qualified"/>
+==== Fundraising ====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Democratic}}| Jason Armentrout (D)
+| align="right" | $0.00
+| align="right" | $0.00
+| align="right" | $0.00
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 14th district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Jason Armentrout|votes=3,406|percentage=100.00%}}
+{{Election box total no change|votes=3,406|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 14th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Jay Taylor (West Virginia politician)|Jay Taylor]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Jason Armentrout
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 15 ==
+{{Infobox election
+| election_name = District 15 election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 15
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 15
+| next_year = 2030
+| image1 = 
+| nominee1 = [[Darren Thorne]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Elizabeth Ferris
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| posttitle = 
+| before_election = [[Darren Thorne]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 15th Senate district}}
+[[File:Wvsen15.svg|thumb|District 15, highlighted in red]]
+The [[West Virginia's 15th Senate district|fifteenth Senate district]] is located within [[Eastern panhandle of West Virginia|the state's eastern panhandle]]. Contained within the district are the entirety of the counties of [[Hampshire County, West Virginia|Hampshire]] and [[Morgan County, West Virginia|Morgan]], along with portions of [[Berkeley County, West Virginia|Berkeley County]]. The district contains the eastern half of [[Martinsburg, West Virginia|Martinsburg]], the largest community entirely residing within the district is [[Romney, West Virginia|Romney]].<ref name="DRAboundaries"/>
+
+The incumbent for this seat is [[Darren Thorne]], a Republican, first appointed to fill a vacancy left by the resignation of [[Charles S. Trump]], who was [[2024_West_Virginia_elections#Supreme_Court_of_Appeals|elected to the state Court of Appeals]]. Trump was re-elected to the Senate in [[2022 West Virginia Senate election#District 15|2022]] with 80.4 percent of the vote. Thorne is running for re-election. Republican nominee [[Donald Trump]] won this district with 72.1 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Candidates ====
+==== Nominee ====
+*[[Darren Thorne]], incumbent senator<ref name="Qualified"/>
+==== Eliminated in primary ====
+*[[Ken Reed (West Virginia politician)|Ken Reed]], former member of the [[West Virginia House of Delegates]] from the 59th district (2020–2022) and candidate for West Virginia's 2nd congressional district in [[2014 United States House of Representatives elections in West Virginia#District 2|2014]]<ref name="Qualified"/>
+*Robert Wolford<ref name="Qualified"/>
+====Endorsements====
+{{Endorsements box
+| title = Ken Reed
+| list =
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+{{Endorsements box
+| title = Darren Thorne
+| list =
+'''U.S. representatives'''
+*[[David McIntosh (politician)|David McIntosh]], former [[IN-02]] (1995–2001)<ref name="SFF"/>
+
+'''Organizations'''
+*[[Americans for Prosperity]]<ref name="AFP"/>
+*[[Club for Growth|School Freedom Fund]]<ref name="SFF"/>
+}}
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}| Ken Reed (R)
+| align="right" | $3,400.00
+| align="right" | $289.41
+| align="right" | $3,110.59
+|-
+|{{party shading/Republican}}| Darren Thorne (R)
+| align="right" | $34,341.03
+| align="right" | $17,552.68
+| align="right" | $16,196.39
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 15th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Darren Thorne]] (incumbent)|votes=4,209|percentage=55.31%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Ken Reed (West Virginia politician)|Ken Reed]]|votes=2,703|percentage=35.52%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Robert Wolford|votes=698|percentage=9.17%}}
+{{Election box total no change|votes=7,610|percentage=100.00%}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+* Elizabeth Ferris, educator<ref name="Qualified"/>
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 15th district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Elizabeth Ferris|votes=3,322|percentage=100.00%}}
+{{Election box total no change|votes=3,322|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 15th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Darren Thorne]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Elizabeth Ferris
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 16 ==
+{{Infobox election
+| election_name = District 16 election
+| country = West Virginia
+| type = presidential
+| ongoing = no
+| previous_election = 2022 West Virginia Senate election#District 16
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 16
+| next_year = 2030
+| election_date = 
+
+| image1 = 
+| nominee1 = [[Jason Barrett (West Virginia politician)|Jason Barrett]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 =Travis Bost
+| party2 = Libertarian Party (United States)
+| popular_vote2 = 
+| percentage2 =
+
+| map_image = 
+| map_size = 210px
+| map_caption = 
+ 
+| title = Senator
+| posttitle = 
+| before_election = [[Jason Barrett (West Virginia politician)|Jason Barrett]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 16th Senate district}}
+[[File:Wvsen16.svg|thumb|District 16, highlighted in red]]
+The [[West Virginia's 16th Senate district|sixteenth Senate district]] is located on the far edge of [[Eastern panhandle of West Virginia|the state's eastern panhandle]]. Contained within the district are the entirety of [[Jefferson County, West Virginia|Jefferson County]], along with portions of [[Berkeley County, West Virginia|Berkeley County]]. The district contains the western half of [[Martinsburg, West Virginia|Martinsburg]]; other communities within the district include [[Charles Town, West Virginia|Charles Town]], [[Inwood, West Virginia|Inwood]], [[Ranson|Charles Town]], and [[Shannondale, West Virginia|Shannondale]].<ref name="DRAboundaries"/>
+
+The incumbent for this seat is [[Jason Barrett (West Virginia politician)|Jason Barrett]], a Republican, first elected in [[2022 West Virginia Senate election#District 16|2022]] with 60.5 percent of the vote, flipping a Democratic-held seat. Barrett is running for re-election. No Democrats filed to run for the seat, likely making the Republican primary [[tantamount to election]]. Republican nominee [[Donald Trump]] won this district with 60.8 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*[[Jason Barrett (West Virginia politician)|Jason Barrett]], incumbent senator<ref name="Qualified"/>
+==== Eliminated in primary ====
+*Chantele Mack<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Jason Barrett
+| list =
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}| Jason Barrett (R)
+| align="right" | $125,445.23
+| align="right" | $2,523.08
+| align="right" | $120,396.80
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 16th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Jason Barrett (West Virginia politician)|Jason Barrett]] (incumbent)|votes=3,509|percentage=63.16%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Chantele Mack|votes=2,047|percentage=36.84%}}
+{{Election box total no change|votes=5,556|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 16th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Jason Barrett (West Virginia politician)|Jason Barrett]]
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 17 (regular) ==
+{{Infobox election
+| election_name = District 17 regular election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 16
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 16
+| next_year = 2030
+| image1 = 
+| nominee1 = [[Tom Takubo]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Wes Holden
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| posttitle = 
+| before_election = [[Tom Takubo]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+{{See also|West Virginia's 17th Senate district}}
+[[File:Wvsen17.svg|thumb|District 17, highlighted in red]]
+The [[West Virginia's 17th Senate district|seventeenth Senate district]] is based in southern [[Charleston, West Virginia|Charleston]], the state's capital and largest city, entirely within [[Kanawha County, West Virginia|Kanawha County]]. Other communities within the district include [[Pinch, West Virginia|Pinch]], [[Sissonville, West Virginia|Sissonville]], [[South Charleston, West Virginia|South Charleston]], and [[St. Albans, West Virginia|St. Albans]].<ref name="DRAboundaries"/>
+
+The incumbent for this seat is [[Tom Takubo]], a Republican, first elected in 2014. He was re-elected in [[2022 West Virginia Senate election#District 17|2022]] with 58.5 percent of the vote. Takubo is running for re-election. Republican nominee [[Donald Trump]] won this district with 59.5 percent of the vote in the [[2024 United States presidential election in West Virginia|2024 presidential election]].<ref name="SNav"/>
+
+=== Republican primary ===
+==== Nominee ====
+*[[Tom Takubo]], incumbent senator<ref name="Qualified"/>
+==== Eliminated in primary ====
+*[[Chris Pritt]], former [[West Virginia House of Delegates|state delegate]] from the 36th district (2020–2024) and candidate for this district in [[2024 West Virginia Senate election#District 17|2024]]<ref name="Qualified"/>
+
+==== Disqualified ====
+*[[Doug Skaff]], former Democratic minority leader of the [[West Virginia House of Delegates]] (2020–2023) from the 57th district (2008–2014, 2018–2023) ''(deceased)''<ref>{{cite news |last1=Kirk |first1=Sam |title=Doug Skaff killed in collision with tractor trailer on I-79 in Lewis County |url=https://www.wvnstv.com/news/west-virginia-news/doug-skaff-killed-in-collision-with-tractor-trailer-on-i-79-in-lewis-county/ |access-date=10 October 2025 |work=[[WVNS TV]] |date=11 June 2025}}</ref><ref name="Candidates"/>
+
+==== Endorsements ====
+{{Endorsements box
+| title = Chris Pritt
+| list =
+'''Statewide officials'''
+*[[Patrick Morrisey]], [[List of governors of West Virginia|governor of West Virginia]] (2025–present)<ref name="SN May 17th Poll">{{cite web|url=https://statenavigate.org/wp-content/uploads/2026/05/WV_SD17_GOP_Primary_Poll_Briefing.pdf|title=West Virginia Senate District 3 (Regular): Republican Primary Poll Briefing|date=May 9, 2026|access-date=May 9, 2026}}</ref>
+
+'''State legislators'''
+*[[Randy Smith (politician)|Randy Smith]], [[president of the West Virginia Senate]] (2025–present) from the [[West Virginia's 14th Senate district|14th district]] (2017–present)<ref name="SN May 17th Poll"/>
+}}
+{{Endorsements box
+| title = Tom Takubo
+| list =
+'''U.S. senators'''
+*[[Shelley Moore Capito]], [[West Virginia]] (2015–present)<ref name="Officials"/>
+
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}| Chris Pritt (R)
+| align="right" | $16,851.00
+| align="right" | $149.84
+| align="right" | $16,701.16
+|-
+|{{party shading/Republican}}| Tom Takubo (R)
+| align="right" | $85,075.64
+| align="right" | $4,057.24
+| align="right" | $81,018.40
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+
+====Polling====
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Chris<br />Pritt
+! style="width:100px;"| Tom<br />Takubo
+! Undecided
+|-
+|style="text-align:left;" rowspan="2"|[[State Navigate]]<ref name="SN May 17th Poll"/>
+|rowspan="2"|May 3–6, 2026
+|rowspan="2"|360 (LV)
+|rowspan="2"|±&nbsp;5.5%
+|36%
+|{{party shading/Republican}}|'''40%'''
+|24%
+|-
+|41%{{efn|name="Lean"}}
+|{{party shading/Republican}}|'''42%'''
+|17%
+|-
+|style="text-align:left;|[[State Navigate]]<ref name="SN April 17th Poll">{{cite web|url=https://statenavigate.org/wv/state-navigate-poll-tom-takubo-is-in-a-tight-race/|title=State Navigate Poll: Tom Takubo is in a tight race|date=April 24, 2026|access-date=April 24, 2026|website=[[State Navigate]]}}</ref>
+|April 10–12, 2026
+|324 (LV)
+|±&nbsp;5.4%
+|39%
+|{{party shading/Republican}}|'''40%'''
+|21%
+|}
+
+====Results====
+[[File:2026 West Virginia Senate district 17 regular Republican primary results by precinct.svg|thumb|Precinct results
+{{collapsible list
+| title = {{legend|#ed8783|Takubo}}
+|{{legend|#ed8783|50–60%}}
+|{{legend|#e55651|60–70%}}
+|{{legend|#d02923|70–80%}}
+|{{legend|#b00600|80–90%}}
+|{{legend|#850400|90–100%}}
+}}
+{{collapsible list
+| title = {{legend|#d79346|Pritt}}
+|{{legend|#d79346|50–60%}}
+|{{legend|#c56900|60–70%}}
+|{{legend|#b25f00|70–80%}}
+|{{legend|#6e3b00|90–100%}}
+}}
+{{legend|#c88fe4|Tie}}
+{{legend|#cccccc|No votes}}
+]]
+{{Election box begin no change|title=2026 West Virginia Senate election, 17th district (Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Tom Takubo]] (incumbent)|votes= 3,863|percentage=56.09%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=[[Chris Pritt]]|votes=3,024|percentage=43.91%}}
+{{Election box total no change|votes=6,887|percentage=100.00%}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+*Wes Holden, legislative staffer and independent candidate for [[West Virginia's 1st congressional district]] in [[2024 United States House of Representatives elections in West Virginia#District 1|2024]]<ref name=":0" /><ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Wes Holden
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA"/>
+}}
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Democratic}}| Wes Holden (D)
+| align="right" | $3,210.00
+| align="right" | $3,210.00
+| align="right" | $0.00
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 17th district (Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Wes Holden|votes=5,360|percentage=100.00%}}
+{{Election box total no change|votes=5,360|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate election, 17th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Tom Takubo]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Wes Holden
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== District 17 (special) ==
+{{Infobox election
+| election_name = District 17 special election
+| country = West Virginia
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 West Virginia Senate election#District 16
+| previous_year = 2022
+| next_election = 2030 West Virginia Senate election#District 16
+| next_year = 2030
+| image1 = 
+| nominee1 = [[Anne Charnock (politician)|Anne Charnock]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Richie Robb
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| title = Senator
+| posttitle = 
+| before_election = [[Anne Charnock (politician)|Anne Charnock]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+
+=== Republican primary ===
+==== Nominee ====
+*[[Anne Charnock (politician)|Anne Charnock]], incumbent senator<ref name="Qualified"/>
+==== Eliminated in primary ====
+*Michael Jarrouj, restaurateur<ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Anne Charnock
+| list =
+'''U.S. representatives'''
+*[[David McIntosh (politician)|David McIntosh]], former [[IN-02]] (1995–2001)<ref name="SFF"/>
+
+'''Statewide officials'''
+*[[Patrick Morrisey]], [[List of governors of West Virginia|governor of West Virginia]] (2025–present)<ref name="Officials"/>
+
+'''Organizations'''
+*[[Americans for Prosperity]]<ref name="AFP"/>
+*[[Club for Growth|School Freedom Fund]]<ref name="SFF"/>
+}}
+{{Endorsements box
+| title = Michael Jarrouj
+| list =
+'''Organizations'''
+*West Virginia [[Chamber of commerce|Chamber of Commerce]]<ref name="Chamber"/>
+}}
+
+==== Fundraising ====
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of January 7, 2026
+|- style="text-align:center;"
+!Candidate
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}| Anne Charnock (R)
+| align="right" | $38,594.80
+| align="right" | $718.28
+| align="right" | $37,287.85
+|-
+|{{party shading/Republican}}| Michael Jarrouj (R)
+| align="right" | $0.00
+| align="right" | $0.00
+| align="right" | $0.00
+|-
+! colspan="4" |<small>Source: [[West Virginia Secretary of State]]</small>
+|}
+
+====Polling====
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- style="vertical-align:bottom"
+! Poll source
+! Date(s)<br />administered
+! Sample<br />size{{efn|name="Key"}}
+! Margin<br />of error
+! style="width:100px;"| Anne<br />Charnock
+! style="width:100px;"| Michael<br />Jarrouj
+! Undecided
+|-
+|style="text-align:left;" rowspan="2"|[[State Navigate]]<ref>{{cite web|url=https://statenavigate.org/wp-content/uploads/2026/05/WV_SD17_Special_GOP_Primary_Poll_Briefing.pdf|title=West Virginia Senate District 3 (Special): Republican Primary Poll Briefing|date=May 9, 2026|access-date=May 9, 2026}}</ref>
+|rowspan="2"|May 3–6, 2026
+|rowspan="2"|360 (LV)
+|rowspan="2"|±&nbsp;5.5%
+|{{party shading/Republican}}|'''54%'''
+|28%
+|18%
+|-
+|{{party shading/Republican}}|'''54%'''{{efn|name="Lean"}}
+|28%
+|18%
+|-
+|style="text-align:left;|[[State Navigate]]<ref name="SN April 17th Poll"/>
+|April 10–12, 2026
+|324 (LV)
+|±&nbsp;5.4%
+|{{party shading/Republican}}|'''42%'''
+|26%
+|33%
+|}
+
+====Results====
+{{Election box begin no change|title=2026 West Virginia Senate election, 17th district (special Republican primary)}}
+{{Election box winning candidate with party link no change|party=Republican Party (US)|candidate=[[Anne Charnock (politician)|Anne Charnock]] (incumbent)|votes=3,787|percentage=56.74%}}
+{{Election box candidate with party link no change|party=Republican Party (US)|candidate=Michael Jarrouj|votes=2,887|percentage=43.26%}}
+{{Election box total no change|votes=6,674|percentage=100.00%}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Nominee ====
+* Richie Robb, former mayor of [[South Charleston, West Virginia|South Charleston]], candidate for attorney general in [[2024 West Virginia Attorney General election|2024]], U.S. Senate in [[2020 United States Senate election in West Virginia|2020]], and Republican candidate for the Supreme Court of Appeals in [[1996 West Virginia Supreme Court of Appeals election|1996]]<ref name=":1" /><ref name="Qualified"/>
+==== Eliminated in primary ====
+* Ted Boettner, economist<ref name=":2">{{Cite web|title=Ted Boettner, Author at Ohio River Valley Institute|url=https://ohiorivervalleyinstitute.org/author/t_boettner/|website=Ohio River Valley Institute|access-date=2026-02-01|language=en-US}}</ref><ref name="Qualified"/>
+
+====Endorsements====
+{{Endorsements box
+| title = Ted Boettner
+| list =
+'''Labor unions'''
+*[[Communications Workers of America]] District 2-13<ref name="CWA"/>
+}}
+
+====Results====
+[[File:2026 West Virginia Senate district 17 special Democratic primary results by precinct.svg|thumb|Precinct results
+{{collapsible list
+| title = {{legend|#8da9e2|Robb}}
+|{{legend|#8da9e2|50–60%}}
+|{{legend|#678cd7|60–70%}}
+|{{legend|#4170cd|70–80%}}
+|{{legend|#3358a2|80–90%}}
+|{{legend|#244079|90–100%}}
+}}
+{{collapsible list
+| title = {{legend|#c0a32f|Boettner}}
+|{{legend|#c0a32f|50–60%}}
+|{{legend|#a88600|60–70%}}
+|{{legend|#907300|70–80%}}
+|{{legend|#564500|90–100%}}
+}}
+{{legend|#c88fe4|Tie}}
+{{legend|#cccccc|No votes}}
+]]
+{{Election box begin no change|title=2026 West Virginia Senate election, 17th district (special Democratic primary)}}
+{{Election box winning candidate with party link no change|party=Democratic Party (US)|candidate=Richie Robb|votes=3,839|percentage=50.35%}}
+{{Election box candidate with party link no change|party=Democratic Party (US)|candidate=Ted Boettner|votes=3,785|percentage=49.65%}}
+{{Election box total no change|votes=7,624|percentage=100.00%}}
+{{Election box end}}
+
+===General election===
+
+====Results====
+{{Election box begin|title=2026 West Virginia Senate Special election, 17th district}}
+{{Election box candidate with party link 
+  |party      = Republican Party (United States)
+  |candidate  = [[Anne Charnock (politician)|Anne Charnock]] (incumbent)
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box candidate with party link 
+  |party      = Democratic Party (United States)
+  |candidate  = Richie Robb
+  |votes      = 
+  |percentage = 
+  |change = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 
+}}
+{{Election box end}}
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+==External websites==
+'''Official campaign websites for 1st district candidates'''
+*[https://lauraforwv.com/ Laura Chapman for Senate (R)]
+*[https://joe4wv.com/ Joe Eddy for Senate (R)]
+'''Official campaign websites for 2nd district candidates'''
+*[https://toby4wv.com/ Toby Heaney for Senate (R)]
+*[https://claypoleforwv.com/ Chris Claypole for Senate (D)]
+'''Official campaign websites for 4th district candidates'''
+*[https://www.willardforwv.com/ Travis Willard for Senate (R)]
+'''Official campaign websites for 8th district candidates'''
+*[https://doceforwv.com/ Steven Eshenaur for Senate (R)]
+'''Official campaign websites for 9th district candidates'''
+*[https://antoliniforwv.com/ Michael Antolini for Senate (R)]
+'''Official campaign websites for 10th district candidates'''
+*[https://deeds4wv.com/ Vince Deeds for Senate (R)]
+*[https://loveforwv.com/ Robert Shirley Love for Senate (R)]
+'''Official campaign websites for 16th district candidates'''
+*[https://barrettforwv.com/ Jason Barrett for Senate (R)]
+
+{{2026 United States elections}}
+
+[[Category:2026 West Virginia elections|Senate]]
+[[Category:2026 state legislature elections in the United States|West Virginia Senate]]
+[[Category:West Virginia Senate elections]]

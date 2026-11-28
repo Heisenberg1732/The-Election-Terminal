@@ -1,0 +1,274 @@
+state_abbr,county_fips,county_name,year,office_type,race_label,rep_votes,dem_votes,other_votes,source_url
+RI,4400105140,Barrington,2000,PRESIDENT,,3864,4585,622,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400109280,Bristol,2000,PRESIDENT,,3065,5914,540,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400711800,Burrillville,2000,PRESIDENT,,2228,3211,431,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400714140,Central Falls,2000,PRESIDENT,,611,2750,117,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400914500,Charlestown,2000,PRESIDENT,,1456,1780,389,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400318640,Coventry,2000,PRESIDENT,,5111,8415,962,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400719180,Cranston,2000,PRESIDENT,,10420,21204,1984,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400720080,Cumberland,2000,PRESIDENT,,5129,8521,888,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400322240,East Greenwich,2000,PRESIDENT,,3039,2961,468,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400722960,East Providence,2000,PRESIDENT,,5072,13033,1163,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400925300,Exeter,2000,PRESIDENT,,1097,1298,263,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400727460,Foster,2000,PRESIDENT,,827,1049,205,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400730340,Glocester,2000,PRESIDENT,,1765,2167,365,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400935380,Hopkinton,2000,PRESIDENT,,1274,1575,284,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400536820,Jamestown,2000,PRESIDENT,,1224,1789,334,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400737720,Johnston,2000,PRESIDENT,,4054,9013,599,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400741500,Lincoln,2000,PRESIDENT,,3850,5733,646,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400542400,Little Compton,2000,PRESIDENT,,930,987,201,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400545460,Middletown,2000,PRESIDENT,,2794,3825,460,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400948340,Narragansett,2000,PRESIDENT,,2753,4447,807,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400950500,New Shoreham,2000,PRESIDENT,,320,594,122,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400549960,Newport,2000,PRESIDENT,,3312,5833,747,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400951580,North Kingstown,2000,PRESIDENT,,5385,6461,1076,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400751760,North Providence,2000,PRESIDENT,,4015,10190,756,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400752480,North Smithfield,2000,PRESIDENT,,2054,2956,373,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400754640,Pawtucket,2000,PRESIDENT,,4598,15429,1370,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400557880,Portsmouth,2000,PRESIDENT,,3703,4549,574,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400759000,Providence,2000,PRESIDENT,,7669,31979,3762,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400961160,Richmond,2000,PRESIDENT,,1125,1591,309,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400764220,Scituate,2000,PRESIDENT,,2346,2340,387,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400766200,Smithfield,2000,PRESIDENT,,3433,5000,628,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400967460,South Kingstown,2000,PRESIDENT,,4050,6290,1482,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400570880,Tiverton,2000,PRESIDENT,,2295,3807,432,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400173760,Warren,2000,PRESIDENT,,1446,2925,291,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400374300,Warwick,2000,PRESIDENT,,12741,23948,2669,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400377720,West Greenwich,2000,PRESIDENT,,1035,1140,188,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400378440,West Warwick,2000,PRESIDENT,,3365,6801,571,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400977000,Westerly,2000,PRESIDENT,,3793,5524,616,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400780780,Woonsocket,2000,PRESIDENT,,3307,7894,639,https://elections.ri.gov/elections/results/2000/generalelection/compres.php
+RI,4400105140,Barrington,2004,PRESIDENT,,4020,5291,139,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400109280,Bristol,2004,PRESIDENT,,4000,6276,151,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400711800,Burrillville,2004,PRESIDENT,,3024,3204,111,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400714140,Central Falls,2004,PRESIDENT,,807,2647,44,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400914500,Charlestown,2004,PRESIDENT,,1838,2279,85,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400318640,Coventry,2004,PRESIDENT,,7249,8417,273,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400719180,Cranston,2004,PRESIDENT,,14471,20331,479,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400720080,Cumberland,2004,PRESIDENT,,6874,8753,244,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400322240,East Greenwich,2004,PRESIDENT,,3690,3289,129,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400722960,East Providence,2004,PRESIDENT,,6359,13655,318,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400925300,Exeter,2004,PRESIDENT,,1439,1506,66,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400727460,Foster,2004,PRESIDENT,,1121,1224,59,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400730340,Glocester,2004,PRESIDENT,,2357,2425,93,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400935380,Hopkinton,2004,PRESIDENT,,1589,1838,105,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400536820,Jamestown,2004,PRESIDENT,,1372,2133,86,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400737720,Johnston,2004,PRESIDENT,,5848,7870,186,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400741500,Lincoln,2004,PRESIDENT,,4966,5783,161,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400542400,Little Compton,2004,PRESIDENT,,1056,1195,56,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400545460,Middletown,2004,PRESIDENT,,3146,4024,129,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400948340,Narragansett,2004,PRESIDENT,,3444,4921,153,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400549960,Newport,2004,PRESIDENT,,3699,6475,186,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400950500,New Shoreham,2004,PRESIDENT,,338,696,35,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400951580,North Kingstown,2004,PRESIDENT,,6536,7430,264,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400751760,North Providence,2004,PRESIDENT,,5662,9671,209,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400752480,North Smithfield,2004,PRESIDENT,,2716,2961,77,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400754640,Pawtucket,2004,PRESIDENT,,6394,15567,398,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400557880,Portsmouth,2004,PRESIDENT,,4337,4868,143,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400759000,Providence,2004,PRESIDENT,,9787,35917,930,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400961160,Richmond,2004,PRESIDENT,,1591,1853,84,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400764220,Scituate,2004,PRESIDENT,,3001,2510,123,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400766200,Smithfield,2004,PRESIDENT,,4425,4861,148,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400967460,South Kingstown,2004,PRESIDENT,,4949,8091,274,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400570880,Tiverton,2004,PRESIDENT,,3012,4297,123,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400173760,Warren,2004,PRESIDENT,,1835,2881,84,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400374300,Warwick,2004,PRESIDENT,,16640,23164,663,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400977000,Westerly,2004,PRESIDENT,,4809,6065,208,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400377720,West Greenwich,2004,PRESIDENT,,1466,1300,68,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400378440,West Warwick,2004,PRESIDENT,,4654,6660,180,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400780780,Woonsocket,2004,PRESIDENT,,4525,7432,219,https://elections.ri.gov/elections/results/2004/generalelection/pres.php
+RI,4400105140,Barrington,2008,PRESIDENT,,3666,6075,137,https://www.ri.gov/election/results/2008/general_election/barrington/
+RI,4400109280,Bristol,2008,PRESIDENT,,3834,6833,166,https://www.ri.gov/election/results/2008/general_election/bristol/
+RI,4400711800,Burrillville,2008,PRESIDENT,,3160,3730,165,https://www.ri.gov/election/results/2008/general_election/burrillville/
+RI,4400714140,Central Falls,2008,PRESIDENT,,661,3191,42,https://www.ri.gov/election/results/2008/general_election/central_falls/
+RI,4400914500,Charlestown,2008,PRESIDENT,,1693,2670,92,https://www.ri.gov/election/results/2008/general_election/charlestown/
+RI,4400318640,Coventry,2008,PRESIDENT,,7367,9622,316,https://www.ri.gov/election/results/2008/general_election/coventry/
+RI,4400719180,Cranston,2008,PRESIDENT,,13981,22520,561,https://www.ri.gov/election/results/2008/general_election/cranston/
+RI,4400720080,Cumberland,2008,PRESIDENT,,6941,9707,283,https://www.ri.gov/election/results/2008/general_election/cumberland/
+RI,4400322240,East Greenwich,2008,PRESIDENT,,3570,3916,118,https://www.ri.gov/election/results/2008/general_election/east_greenwich/
+RI,4400722960,East Providence,2008,PRESIDENT,,6216,15380,379,https://www.ri.gov/election/results/2008/general_election/east_providence/
+RI,4400925300,Exeter,2008,PRESIDENT,,1447,1763,66,https://www.ri.gov/election/results/2008/general_election/exeter/
+RI,4400727460,Foster,2008,PRESIDENT,,1155,1337,73,https://www.ri.gov/election/results/2008/general_election/foster/
+RI,4400730340,Glocester,2008,PRESIDENT,,2498,2639,117,https://www.ri.gov/election/results/2008/general_election/glocester/
+RI,4400935380,Hopkinton,2008,PRESIDENT,,1691,2247,103,https://www.ri.gov/election/results/2008/general_election/hopkinton/
+RI,4400536820,Jamestown,2008,PRESIDENT,,1300,2316,69,https://www.ri.gov/election/results/2008/general_election/jamestown/
+RI,4400737720,Johnston,2008,PRESIDENT,,6066,7763,279,https://www.ri.gov/election/results/2008/general_election/johnston/
+RI,4400741500,Lincoln,2008,PRESIDENT,,4831,6264,185,https://www.ri.gov/election/results/2008/general_election/lincoln/
+RI,4400542400,Little Compton,2008,PRESIDENT,,911,1327,41,https://www.ri.gov/election/results/2008/general_election/little_compton/
+RI,4400545460,Middletown,2008,PRESIDENT,,2964,4631,108,https://www.ri.gov/election/results/2008/general_election/middletown/
+RI,4400948340,Narragansett,2008,PRESIDENT,,3170,4983,127,https://www.ri.gov/election/results/2008/general_election/narragansett/
+RI,4400950500,New Shoreham,2008,PRESIDENT,,285,758,17,https://www.ri.gov/election/results/2008/general_election/new_shoreham/
+RI,4400549960,Newport,2008,PRESIDENT,,3215,6989,153,https://www.ri.gov/election/results/2008/general_election/newport/
+RI,4400951580,North Kingstown,2008,PRESIDENT,,6285,8562,248,https://www.ri.gov/election/results/2008/general_election/north_kingstown/
+RI,4400751760,North Providence,2008,PRESIDENT,,5933,9954,249,https://www.ri.gov/election/results/2008/general_election/north_providence/
+RI,4400752480,North Smithfield,2008,PRESIDENT,,2839,3290,121,https://www.ri.gov/election/results/2008/general_election/north_smithfield/
+RI,4400754640,Pawtucket,2008,PRESIDENT,,6098,18486,425,https://www.ri.gov/election/results/2008/general_election/pawtucket/
+RI,4400557880,Portsmouth,2008,PRESIDENT,,4276,5464,140,https://www.ri.gov/election/results/2008/general_election/portsmouth/
+RI,4400759000,Providence,2008,PRESIDENT,,8548,46276,666,https://www.ri.gov/election/results/2008/general_election/providence/
+RI,4400961160,Richmond,2008,PRESIDENT,,1654,2273,83,https://www.ri.gov/election/results/2008/general_election/richmond/
+RI,4400764220,Scituate,2008,PRESIDENT,,3025,2763,141,https://www.ri.gov/election/results/2008/general_election/scituate/
+RI,4400766200,Smithfield,2008,PRESIDENT,,4660,5464,206,https://www.ri.gov/election/results/2008/general_election/smithfield/
+RI,4400967460,South Kingstown,2008,PRESIDENT,,4689,9336,246,https://www.ri.gov/election/results/2008/general_election/south_kingstown/
+RI,4400570880,Tiverton,2008,PRESIDENT,,3051,4752,135,https://www.ri.gov/election/results/2008/general_election/tiverton/
+RI,4400173760,Warren,2008,PRESIDENT,,1760,3254,82,https://www.ri.gov/election/results/2008/general_election/warren/
+RI,4400374300,Warwick,2008,PRESIDENT,,16541,25802,770,https://www.ri.gov/election/results/2008/general_election/warwick/
+RI,4400377720,West Greenwich,2008,PRESIDENT,,1567,1591,63,https://www.ri.gov/election/results/2008/general_election/west_greenwich/
+RI,4400378440,West Warwick,2008,PRESIDENT,,4735,7475,225,https://www.ri.gov/election/results/2008/general_election/west_warwick/
+RI,4400977000,Westerly,2008,PRESIDENT,,4710,6490,199,https://www.ri.gov/election/results/2008/general_election/westerly/
+RI,4400780780,Woonsocket,2008,PRESIDENT,,4398,8678,209,https://www.ri.gov/election/results/2008/general_election/woonsocket/
+RI,4400105140,Barrington,2012,PRESIDENT,,3836,5557,163,https://rigov.s3.amazonaws.com/election/results/2012/general_election/barrington.json
+RI,4400109280,Bristol,2012,PRESIDENT,,3707,6359,201,https://rigov.s3.amazonaws.com/election/results/2012/general_election/bristol.json
+RI,4400711800,Burrillville,2012,PRESIDENT,,3044,3666,179,https://rigov.s3.amazonaws.com/election/results/2012/general_election/burrillville.json
+RI,4400714140,Central Falls,2012,PRESIDENT,,512,3410,49,https://rigov.s3.amazonaws.com/election/results/2012/general_election/central_falls.json
+RI,4400914500,Charlestown,2012,PRESIDENT,,1616,2445,116,https://rigov.s3.amazonaws.com/election/results/2012/general_election/charlestown.json
+RI,4400318640,Coventry,2012,PRESIDENT,,6969,9122,415,https://rigov.s3.amazonaws.com/election/results/2012/general_election/coventry.json
+RI,4400719180,Cranston,2012,PRESIDENT,,13008,21388,574,https://rigov.s3.amazonaws.com/election/results/2012/general_election/cranston.json
+RI,4400720080,Cumberland,2012,PRESIDENT,,7106,9291,279,https://rigov.s3.amazonaws.com/election/results/2012/general_election/cumberland.json
+RI,4400322240,East Greenwich,2012,PRESIDENT,,3649,3535,124,https://rigov.s3.amazonaws.com/election/results/2012/general_election/east_greenwich.json
+RI,4400722960,East Providence,2012,PRESIDENT,,5752,14095,406,https://rigov.s3.amazonaws.com/election/results/2012/general_election/east_providence.json
+RI,4400925300,Exeter,2012,PRESIDENT,,1541,1743,97,https://rigov.s3.amazonaws.com/election/results/2012/general_election/exeter.json
+RI,4400727460,Foster,2012,PRESIDENT,,1091,1280,72,https://rigov.s3.amazonaws.com/election/results/2012/general_election/foster.json
+RI,4400730340,Glocester,2012,PRESIDENT,,2410,2539,98,https://rigov.s3.amazonaws.com/election/results/2012/general_election/glocester.json
+RI,4400935380,Hopkinton,2012,PRESIDENT,,1602,2164,122,https://rigov.s3.amazonaws.com/election/results/2012/general_election/hopkinton.json
+RI,4400536820,Jamestown,2012,PRESIDENT,,1329,2181,93,https://rigov.s3.amazonaws.com/election/results/2012/general_election/jamestown.json
+RI,4400737720,Johnston,2012,PRESIDENT,,5417,7503,205,https://rigov.s3.amazonaws.com/election/results/2012/general_election/johnston.json
+RI,4400741500,Lincoln,2012,PRESIDENT,,4866,6028,170,https://rigov.s3.amazonaws.com/election/results/2012/general_election/lincoln.json
+RI,4400542400,Little Compton,2012,PRESIDENT,,908,1214,50,https://rigov.s3.amazonaws.com/election/results/2012/general_election/little_compton.json
+RI,4400545460,Middletown,2012,PRESIDENT,,2785,4304,134,https://rigov.s3.amazonaws.com/election/results/2012/general_election/middletown.json
+RI,4400948340,Narragansett,2012,PRESIDENT,,3223,4339,194,https://rigov.s3.amazonaws.com/election/results/2012/general_election/narragansett.json
+RI,4400950500,New Shoreham,2012,PRESIDENT,,276,666,30,https://rigov.s3.amazonaws.com/election/results/2012/general_election/new_shoreham.json
+RI,4400549960,Newport,2012,PRESIDENT,,2959,6174,180,https://rigov.s3.amazonaws.com/election/results/2012/general_election/newport.json
+RI,4400951580,North Kingstown,2012,PRESIDENT,,6451,7847,383,https://rigov.s3.amazonaws.com/election/results/2012/general_election/north_kingstown.json
+RI,4400751760,North Providence,2012,PRESIDENT,,5404,9613,281,https://rigov.s3.amazonaws.com/election/results/2012/general_election/north_providence.json
+RI,4400752480,North Smithfield,2012,PRESIDENT,,2852,3050,135,https://rigov.s3.amazonaws.com/election/results/2012/general_election/north_smithfield.json
+RI,4400754640,Pawtucket,2012,PRESIDENT,,5228,18155,401,https://rigov.s3.amazonaws.com/election/results/2012/general_election/pawtucket.json
+RI,4400557880,Portsmouth,2012,PRESIDENT,,4165,5017,181,https://rigov.s3.amazonaws.com/election/results/2012/general_election/portsmouth.json
+RI,4400759000,Providence,2012,PRESIDENT,,7282,43617,1038,https://rigov.s3.amazonaws.com/election/results/2012/general_election/providence.json
+RI,4400961160,Richmond,2012,PRESIDENT,,1555,2002,129,https://rigov.s3.amazonaws.com/election/results/2012/general_election/richmond.json
+RI,4400764220,Scituate,2012,PRESIDENT,,3018,2607,135,https://rigov.s3.amazonaws.com/election/results/2012/general_election/scituate.json
+RI,4400766200,Smithfield,2012,PRESIDENT,,4681,5293,189,https://rigov.s3.amazonaws.com/election/results/2012/general_election/smithfield.json
+RI,4400967460,South Kingstown,2012,PRESIDENT,,4720,8611,367,https://rigov.s3.amazonaws.com/election/results/2012/general_election/south_kingstown.json
+RI,4400570880,Tiverton,2012,PRESIDENT,,3056,4573,149,https://rigov.s3.amazonaws.com/election/results/2012/general_election/tiverton.json
+RI,4400173760,Warren,2012,PRESIDENT,,1688,3058,107,https://rigov.s3.amazonaws.com/election/results/2012/general_election/warren.json
+RI,4400374300,Warwick,2012,PRESIDENT,,15027,24448,905,https://rigov.s3.amazonaws.com/election/results/2012/general_election/warwick.json
+RI,4400377720,West Greenwich,2012,PRESIDENT,,1590,1503,69,https://rigov.s3.amazonaws.com/election/results/2012/general_election/west_greenwich.json
+RI,4400378440,West Warwick,2012,PRESIDENT,,4332,6956,279,https://rigov.s3.amazonaws.com/election/results/2012/general_election/west_warwick.json
+RI,4400977000,Westerly,2012,PRESIDENT,,4382,6071,187,https://rigov.s3.amazonaws.com/election/results/2012/general_election/westerly.json
+RI,4400780780,Woonsocket,2012,PRESIDENT,,4114,7985,270,https://rigov.s3.amazonaws.com/election/results/2012/general_election/woonsocket.json
+RI,4400105140,Barrington,2016,PRESIDENT,,2898,6153,707,https://rigov.s3.amazonaws.com/election/results/2016/general_election/barrington.json
+RI,4400109280,Bristol,2016,PRESIDENT,,4080,5771,814,https://rigov.s3.amazonaws.com/election/results/2016/general_election/bristol.json
+RI,4400711800,Burrillville,2016,PRESIDENT,,4139,2558,573,https://rigov.s3.amazonaws.com/election/results/2016/general_election/burrillville.json
+RI,4400714140,Central Falls,2016,PRESIDENT,,657,3394,185,https://rigov.s3.amazonaws.com/election/results/2016/general_election/central_falls.json
+RI,4400914500,Charlestown,2016,PRESIDENT,,1906,2207,330,https://rigov.s3.amazonaws.com/election/results/2016/general_election/charlestown.json
+RI,4400318640,Coventry,2016,PRESIDENT,,9199,7032,1283,https://rigov.s3.amazonaws.com/election/results/2016/general_election/coventry.json
+RI,4400719180,Cranston,2016,PRESIDENT,,15934,18763,2099,https://rigov.s3.amazonaws.com/election/results/2016/general_election/cranston.json
+RI,4400720080,Cumberland,2016,PRESIDENT,,7444,8655,1138,https://rigov.s3.amazonaws.com/election/results/2016/general_election/cumberland.json
+RI,4400322240,East Greenwich,2016,PRESIDENT,,3122,4019,548,https://rigov.s3.amazonaws.com/election/results/2016/general_election/east_greenwich.json
+RI,4400722960,East Providence,2016,PRESIDENT,,7134,11904,1372,https://rigov.s3.amazonaws.com/election/results/2016/general_election/east_providence.json
+RI,4400925300,Exeter,2016,PRESIDENT,,1820,1471,295,https://rigov.s3.amazonaws.com/election/results/2016/general_election/exeter.json
+RI,4400727460,Foster,2016,PRESIDENT,,1374,967,193,https://rigov.s3.amazonaws.com/election/results/2016/general_election/foster.json
+RI,4400730340,Glocester,2016,PRESIDENT,,2914,1977,372,https://rigov.s3.amazonaws.com/election/results/2016/general_election/glocester.json
+RI,4400935380,Hopkinton,2016,PRESIDENT,,2135,1766,325,https://rigov.s3.amazonaws.com/election/results/2016/general_election/hopkinton.json
+RI,4400536820,Jamestown,2016,PRESIDENT,,1148,2172,243,https://rigov.s3.amazonaws.com/election/results/2016/general_election/jamestown.json
+RI,4400737720,Johnston,2016,PRESIDENT,,7563,5652,629,https://rigov.s3.amazonaws.com/election/results/2016/general_election/johnston.json
+RI,4400741500,Lincoln,2016,PRESIDENT,,5410,5279,719,https://rigov.s3.amazonaws.com/election/results/2016/general_election/lincoln.json
+RI,4400542400,Little Compton,2016,PRESIDENT,,821,1165,200,https://rigov.s3.amazonaws.com/election/results/2016/general_election/little_compton.json
+RI,4400545460,Middletown,2016,PRESIDENT,,2745,4248,564,https://rigov.s3.amazonaws.com/election/results/2016/general_election/middletown.json
+RI,4400948340,Narragansett,2016,PRESIDENT,,3292,4214,571,https://rigov.s3.amazonaws.com/election/results/2016/general_election/narragansett.json
+RI,4400950500,New Shoreham,2016,PRESIDENT,,214,609,68,https://rigov.s3.amazonaws.com/election/results/2016/general_election/new_shoreham.json
+RI,4400549960,Newport,2016,PRESIDENT,,2644,6287,727,https://rigov.s3.amazonaws.com/election/results/2016/general_election/newport.json
+RI,4400951580,North Kingstown,2016,PRESIDENT,,6147,7793,1316,https://rigov.s3.amazonaws.com/election/results/2016/general_election/north_kingstown.json
+RI,4400751760,North Providence,2016,PRESIDENT,,6936,7760,815,https://rigov.s3.amazonaws.com/election/results/2016/general_election/north_providence.json
+RI,4400752480,North Smithfield,2016,PRESIDENT,,3242,2570,439,https://rigov.s3.amazonaws.com/election/results/2016/general_election/north_smithfield.json
+RI,4400754640,Pawtucket,2016,PRESIDENT,,6221,15574,1206,https://rigov.s3.amazonaws.com/election/results/2016/general_election/pawtucket.json
+RI,4400557880,Portsmouth,2016,PRESIDENT,,3922,4945,791,https://rigov.s3.amazonaws.com/election/results/2016/general_election/portsmouth.json
+RI,4400759000,Providence,2016,PRESIDENT,,7682,45053,2904,https://rigov.s3.amazonaws.com/election/results/2016/general_election/providence.json
+RI,4400961160,Richmond,2016,PRESIDENT,,2058,1713,356,https://rigov.s3.amazonaws.com/election/results/2016/general_election/richmond.json
+RI,4400764220,Scituate,2016,PRESIDENT,,3536,2045,424,https://rigov.s3.amazonaws.com/election/results/2016/general_election/scituate.json
+RI,4400766200,Smithfield,2016,PRESIDENT,,5254,4402,722,https://rigov.s3.amazonaws.com/election/results/2016/general_election/smithfield.json
+RI,4400967460,South Kingstown,2016,PRESIDENT,,4627,8677,1313,https://rigov.s3.amazonaws.com/election/results/2016/general_election/south_kingstown.json
+RI,4400570880,Tiverton,2016,PRESIDENT,,3797,4034,592,https://rigov.s3.amazonaws.com/election/results/2016/general_election/tiverton.json
+RI,4400173760,Warren,2016,PRESIDENT,,1987,2685,380,https://rigov.s3.amazonaws.com/election/results/2016/general_election/warren.json
+RI,4400374300,Warwick,2016,PRESIDENT,,18338,20038,3064,https://rigov.s3.amazonaws.com/election/results/2016/general_election/warwick.json
+RI,4400377720,West Greenwich,2016,PRESIDENT,,1953,1159,262,https://rigov.s3.amazonaws.com/election/results/2016/general_election/west_greenwich.json
+RI,4400378440,West Warwick,2016,PRESIDENT,,5724,5540,772,https://rigov.s3.amazonaws.com/election/results/2016/general_election/west_warwick.json
+RI,4400977000,Westerly,2016,PRESIDENT,,5031,5291,824,https://rigov.s3.amazonaws.com/election/results/2016/general_election/westerly.json
+RI,4400780780,Woonsocket,2016,PRESIDENT,,5442,6346,903,https://rigov.s3.amazonaws.com/election/results/2016/general_election/woonsocket.json
+RI,4400105140,Barrington,2020,PRESIDENT,,2889,7713,230,https://rigov.s3.amazonaws.com/election/results/2020/general_election/barrington.json
+RI,4400109280,Bristol,2020,PRESIDENT,,4595,6813,249,https://rigov.s3.amazonaws.com/election/results/2020/general_election/bristol.json
+RI,4400711800,Burrillville,2020,PRESIDENT,,4906,3434,198,https://rigov.s3.amazonaws.com/election/results/2020/general_election/burrillville.json
+RI,4400714140,Central Falls,2020,PRESIDENT,,1113,3073,86,https://rigov.s3.amazonaws.com/election/results/2020/general_election/central_falls.json
+RI,4400914500,Charlestown,2020,PRESIDENT,,2198,2909,113,https://rigov.s3.amazonaws.com/election/results/2020/general_election/charlestown.json
+RI,4400318640,Coventry,2020,PRESIDENT,,10461,9123,420,https://rigov.s3.amazonaws.com/election/results/2020/general_election/coventry.json
+RI,4400719180,Cranston,2020,PRESIDENT,,17313,23039,701,https://rigov.s3.amazonaws.com/election/results/2020/general_election/cranston.json
+RI,4400720080,Cumberland,2020,PRESIDENT,,8418,10869,391,https://rigov.s3.amazonaws.com/election/results/2020/general_election/cumberland.json
+RI,4400322240,East Greenwich,2020,PRESIDENT,,3227,5218,202,https://rigov.s3.amazonaws.com/election/results/2020/general_election/east_greenwich.json
+RI,4400722960,East Providence,2020,PRESIDENT,,7930,14735,488,https://rigov.s3.amazonaws.com/election/results/2020/general_election/east_providence.json
+RI,4400925300,Exeter,2020,PRESIDENT,,2009,1974,99,https://rigov.s3.amazonaws.com/election/results/2020/general_election/exeter.json
+RI,4400727460,Foster,2020,PRESIDENT,,1582,1224,59,https://rigov.s3.amazonaws.com/election/results/2020/general_election/foster.json
+RI,4400730340,Glocester,2020,PRESIDENT,,3351,2638,124,https://rigov.s3.amazonaws.com/election/results/2020/general_election/glocester.json
+RI,4400935380,Hopkinton,2020,PRESIDENT,,2423,2298,125,https://rigov.s3.amazonaws.com/election/results/2020/general_election/hopkinton.json
+RI,4400536820,Jamestown,2020,PRESIDENT,,1212,2795,77,https://rigov.s3.amazonaws.com/election/results/2020/general_election/jamestown.json
+RI,4400737720,Johnston,2020,PRESIDENT,,8222,6838,203,https://rigov.s3.amazonaws.com/election/results/2020/general_election/johnston.json
+RI,4400741500,Lincoln,2020,PRESIDENT,,5779,6633,259,https://rigov.s3.amazonaws.com/election/results/2020/general_election/lincoln.json
+RI,4400542400,Little Compton,2020,PRESIDENT,,951,1524,60,https://rigov.s3.amazonaws.com/election/results/2020/general_election/little_compton.json
+RI,4400545460,Middletown,2020,PRESIDENT,,2885,5529,194,https://rigov.s3.amazonaws.com/election/results/2020/general_election/middletown.json
+RI,4400948340,Narragansett,2020,PRESIDENT,,3551,5333,146,https://rigov.s3.amazonaws.com/election/results/2020/general_election/narragansett.json
+RI,4400950500,New Shoreham,2020,PRESIDENT,,195,748,12,https://rigov.s3.amazonaws.com/election/results/2020/general_election/new_shoreham.json
+RI,4400549960,Newport,2020,PRESIDENT,,2662,7866,184,https://rigov.s3.amazonaws.com/election/results/2020/general_election/newport.json
+RI,4400951580,North Kingstown,2020,PRESIDENT,,6633,10534,410,https://rigov.s3.amazonaws.com/election/results/2020/general_election/north_kingstown.json
+RI,4400751760,North Providence,2020,PRESIDENT,,7129,9438,284,https://rigov.s3.amazonaws.com/election/results/2020/general_election/north_providence.json
+RI,4400752480,North Smithfield,2020,PRESIDENT,,3550,3507,149,https://rigov.s3.amazonaws.com/election/results/2020/general_election/north_smithfield.json
+RI,4400754640,Pawtucket,2020,PRESIDENT,,7257,18053,478,https://rigov.s3.amazonaws.com/election/results/2020/general_election/pawtucket.json
+RI,4400557880,Portsmouth,2020,PRESIDENT,,3995,6649,273,https://rigov.s3.amazonaws.com/election/results/2020/general_election/portsmouth.json
+RI,4400759000,Providence,2020,PRESIDENT,,10186,45941,1040,https://rigov.s3.amazonaws.com/election/results/2020/general_election/providence.json
+RI,4400961160,Richmond,2020,PRESIDENT,,2343,2346,119,https://rigov.s3.amazonaws.com/election/results/2020/general_election/richmond.json
+RI,4400764220,Scituate,2020,PRESIDENT,,3806,2735,142,https://rigov.s3.amazonaws.com/election/results/2020/general_election/scituate.json
+RI,4400766200,Smithfield,2020,PRESIDENT,,5744,5566,218,https://rigov.s3.amazonaws.com/election/results/2020/general_election/smithfield.json
+RI,4400967460,South Kingstown,2020,PRESIDENT,,5003,11254,431,https://rigov.s3.amazonaws.com/election/results/2020/general_election/south_kingstown.json
+RI,4400570880,Tiverton,2020,PRESIDENT,,4017,5123,152,https://rigov.s3.amazonaws.com/election/results/2020/general_election/tiverton.json
+RI,4400173760,Warren,2020,PRESIDENT,,2261,3524,141,https://rigov.s3.amazonaws.com/election/results/2020/general_election/warren.json
+RI,4400374300,Warwick,2020,PRESIDENT,,19578,25845,1018,https://rigov.s3.amazonaws.com/election/results/2020/general_election/warwick.json
+RI,4400377720,West Greenwich,2020,PRESIDENT,,2242,1693,65,https://rigov.s3.amazonaws.com/election/results/2020/general_election/west_greenwich.json
+RI,4400378440,West Warwick,2020,PRESIDENT,,6493,7234,274,https://rigov.s3.amazonaws.com/election/results/2020/general_election/west_warwick.json
+RI,4400977000,Westerly,2020,PRESIDENT,,5463,7153,238,https://rigov.s3.amazonaws.com/election/results/2020/general_election/westerly.json
+RI,4400780780,Woonsocket,2020,PRESIDENT,,6265,7289,284,https://rigov.s3.amazonaws.com/election/results/2020/general_election/woonsocket.json
+RI,4400105140,Barrington,2024,PRESIDENT,,2865,7389,353,https://rigov.s3.amazonaws.com/election/results/2024/general_election/barrington.json
+RI,4400109280,Bristol,2024,PRESIDENT,,4721,6590,305,https://rigov.s3.amazonaws.com/election/results/2024/general_election/bristol.json
+RI,4400711800,Burrillville,2024,PRESIDENT,,5378,3158,188,https://rigov.s3.amazonaws.com/election/results/2024/general_election/burrillville.json
+RI,4400714140,Central Falls,2024,PRESIDENT,,1265,2335,83,https://rigov.s3.amazonaws.com/election/results/2024/general_election/central_falls.json
+RI,4400914500,Charlestown,2024,PRESIDENT,,2350,2867,137,https://rigov.s3.amazonaws.com/election/results/2024/general_election/charlestown.json
+RI,4400318640,Coventry,2024,PRESIDENT,,11222,8624,486,https://rigov.s3.amazonaws.com/election/results/2024/general_election/coventry.json
+RI,4400719180,Cranston,2024,PRESIDENT,,18638,21168,1000,https://rigov.s3.amazonaws.com/election/results/2024/general_election/cranston.json
+RI,4400720080,Cumberland,2024,PRESIDENT,,8771,10101,533,https://rigov.s3.amazonaws.com/election/results/2024/general_election/cumberland.json
+RI,4400322240,East Greenwich,2024,PRESIDENT,,3203,5089,257,https://rigov.s3.amazonaws.com/election/results/2024/general_election/east_greenwich.json
+RI,4400722960,East Providence,2024,PRESIDENT,,8663,13750,583,https://rigov.s3.amazonaws.com/election/results/2024/general_election/east_providence.json
+RI,4400925300,Exeter,2024,PRESIDENT,,2075,1870,129,https://rigov.s3.amazonaws.com/election/results/2024/general_election/exeter.json
+RI,4400727460,Foster,2024,PRESIDENT,,1760,1113,75,https://rigov.s3.amazonaws.com/election/results/2024/general_election/foster.json
+RI,4400730340,Glocester,2024,PRESIDENT,,3781,2470,129,https://rigov.s3.amazonaws.com/election/results/2024/general_election/glocester.json
+RI,4400935380,Hopkinton,2024,PRESIDENT,,2610,2262,120,https://rigov.s3.amazonaws.com/election/results/2024/general_election/hopkinton.json
+RI,4400536820,Jamestown,2024,PRESIDENT,,1171,2657,118,https://rigov.s3.amazonaws.com/election/results/2024/general_election/jamestown.json
+RI,4400737720,Johnston,2024,PRESIDENT,,9212,6205,300,https://rigov.s3.amazonaws.com/election/results/2024/general_election/johnston.json
+RI,4400741500,Lincoln,2024,PRESIDENT,,6001,6268,334,https://rigov.s3.amazonaws.com/election/results/2024/general_election/lincoln.json
+RI,4400542400,Little Compton,2024,PRESIDENT,,974,1518,70,https://rigov.s3.amazonaws.com/election/results/2024/general_election/little_compton.json
+RI,4400545460,Middletown,2024,PRESIDENT,,2832,4968,232,https://rigov.s3.amazonaws.com/election/results/2024/general_election/middletown.json
+RI,4400948340,Narragansett,2024,PRESIDENT,,3823,5051,226,https://rigov.s3.amazonaws.com/election/results/2024/general_election/narragansett.json
+RI,4400950500,New Shoreham,2024,PRESIDENT,,177,661,30,https://rigov.s3.amazonaws.com/election/results/2024/general_election/new_shoreham.json
+RI,4400549960,Newport,2024,PRESIDENT,,2784,7102,274,https://rigov.s3.amazonaws.com/election/results/2024/general_election/newport.json
+RI,4400951580,North Kingstown,2024,PRESIDENT,,6673,10145,550,https://rigov.s3.amazonaws.com/election/results/2024/general_election/north_kingstown.json
+RI,4400751760,North Providence,2024,PRESIDENT,,7461,8550,340,https://rigov.s3.amazonaws.com/election/results/2024/general_election/north_providence.json
+RI,4400752480,North Smithfield,2024,PRESIDENT,,3692,3343,170,https://rigov.s3.amazonaws.com/election/results/2024/general_election/north_smithfield.json
+RI,4400754640,Pawtucket,2024,PRESIDENT,,8003,15934,723,https://rigov.s3.amazonaws.com/election/results/2024/general_election/pawtucket.json
+RI,4400557880,Portsmouth,2024,PRESIDENT,,4029,6347,332,https://rigov.s3.amazonaws.com/election/results/2024/general_election/portsmouth.json
+RI,4400759000,Providence,2024,PRESIDENT,,12971,41481,1943,https://rigov.s3.amazonaws.com/election/results/2024/general_election/providence.json
+RI,4400961160,Richmond,2024,PRESIDENT,,2493,2331,147,https://rigov.s3.amazonaws.com/election/results/2024/general_election/richmond.json
+RI,4400764220,Scituate,2024,PRESIDENT,,3983,2538,158,https://rigov.s3.amazonaws.com/election/results/2024/general_election/scituate.json
+RI,4400766200,Smithfield,2024,PRESIDENT,,6214,5254,289,https://rigov.s3.amazonaws.com/election/results/2024/general_election/smithfield.json
+RI,4400967460,South Kingstown,2024,PRESIDENT,,5382,10749,557,https://rigov.s3.amazonaws.com/election/results/2024/general_election/south_kingstown.json
+RI,4400570880,Tiverton,2024,PRESIDENT,,4237,4740,233,https://rigov.s3.amazonaws.com/election/results/2024/general_election/tiverton.json
+RI,4400173760,Warren,2024,PRESIDENT,,2462,3479,171,https://rigov.s3.amazonaws.com/election/results/2024/general_election/warren.json
+RI,4400374300,Warwick,2024,PRESIDENT,,20602,24186,1196,https://rigov.s3.amazonaws.com/election/results/2024/general_election/warwick.json
+RI,4400377720,West Greenwich,2024,PRESIDENT,,2413,1573,94,https://rigov.s3.amazonaws.com/election/results/2024/general_election/west_greenwich.json
+RI,4400378440,West Warwick,2024,PRESIDENT,,7086,6797,320,https://rigov.s3.amazonaws.com/election/results/2024/general_election/west_warwick.json
+RI,4400977000,Westerly,2024,PRESIDENT,,5664,6653,304,https://rigov.s3.amazonaws.com/election/results/2024/general_election/westerly.json
+RI,4400780780,Woonsocket,2024,PRESIDENT,,6650,6434,286,https://rigov.s3.amazonaws.com/election/results/2024/general_election/woonsocket.json

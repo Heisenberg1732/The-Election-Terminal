@@ -1,0 +1,2377 @@
+<!-- title: 2026 Indiana Senate election -->
+{{Short description|none}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=January 2025}}
+<!-- "none" is preferred when the title is already sufficiently detailed; see [[WP:SDNONE]] -->
+
+{{Infobox election
+| election_name = 2026 Indiana Senate election
+| country = Indiana
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Indiana Senate election
+| previous_year = 2024
+| election_date = {{Start date|2026|11|03}}
+| next_election = 2028 Indiana Senate election
+| next_year = 2028
+| previous_seat_election = 2022 Indiana Senate election
+| previous_seat_year = 2022
+| next_seat_election = 2030  Indiana Senate election
+| next_seat_year = ''2030''
+| seats_for_election = 25 of the 50 seats in the [[Indiana Senate]]
+| majority_seats = 26
+| turnout = 
+| 1blank = Seats up
+| image_size = 160x160px
+| image1 = State-of-the-State-2020-041 (49387486086) (cropped).jpg
+| leader1 = [[Rodric Bray]]
+| party1 = Republican Party (US)
+| leader_since1 = November 20, 2018
+| leaders_seat1 = 37th district
+| seats_before1 = 40
+| seats_after1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| 1data1 = 22
+| image2 = ShelliYoder (3x4a).jpg
+| leader2 = [[Shelli Yoder]]
+| party2 = Democratic Party (US)
+| leader_since2 = January 13, 2025
+| leaders_seat2 = 40th district
+| seats_before2 = 10
+| seats_after2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| 1data2 = 3
+| title = President pro tempore
+| before_election = [[Rodric Bray]]
+| before_party = Republican Party (US)
+| after_election = 
+| after_party = 
+| map_image = 2026_Indiana_Senate_incumbents.svg
+| map_size = 250px
+| map_caption = '''Map of incumbents:'''<br/>{{legend0|#F48882|Republican incumbent running}} {{legend0|#CA0120|Republican incumbent retiring or lost renomination}}<br/>{{legend0|#92C5DE|Democratic incumbent running}} {{legend0|#0671B0|Democratic incumbent retiring}}<br/>{{legend0|#D3D3D3|No election}}
+}}
+
+{{ElectionsIN}}
+
+The '''2026 Indiana Senate election''' will be held on November 3, 2026, in the [[U.S. state]] of [[Indiana]], coinciding with other elections in the state, including for [[2026 United States House of Representatives elections in Indiana|U.S. House]], [[2026 Indiana Secretary of State election|Indiana secretary of state]], [[2026 Indiana State Treasurer election|Indiana treasurer]], [[Indiana State Auditor|Indiana state auditor]], and [[2026 Indiana House of Representatives election|Indiana House]], as well as various other local elections. Voters will elect members in 25 of the 50 seats in the [[Indiana Senate]] to serve four-year terms in single-member constituencies. The primary elections took place on May 5.<ref>{{Cite web|url=https://www.ncsl.org/elections-and-campaigns/2026-state-primary-election-dates|title= 2026 State Primary Election Dates |access-date=July 28, 2025|website=National Council of State Legislatures}}</ref>
+{{TOC limit|2}}
+
+== Primary election ==
+
+=== Failed congressional redistricting ===
+{{Main|2025 Indiana redistricting attempt}}
+[[File:2025 Indiana Senate redistricting vote.svg|thumb|2025 Indiana Senate redistricting vote
+{{legend|#e81b23|Republican no (21)}}
+{{legend|#ffc8cd|Republican yes (19)}}
+{{legend|#3333ff|Democratic no (10)}}]]
+[[File:2026 Republican primary results for Indiana Senate redistricting opponents.svg|thumb|GOP redistricting opponents primary results
+{{legend|#cb001a|Lost re-nomination}}
+{{legend|#E896A4|Retired}}
+{{legend|#00a99d|Won re-nomination}}]]
+
+In late 2025, as a part of the broader [[2025–2026 United States redistricting]], Republican President [[Donald Trump]] urged the state of Indiana [[2025 Indiana redistricting attempt|to redraw its congressional districts]] to oust two incumbent Democratic congressmen from the state. The proposal ran into unexpectedly-strong opposition in the Republican-[[supermajority]] Senate, with over a dozen Republican senators voicing opposition to the move ahead of the vote. In an attempt to pressure holdouts to vote in favor of redrawing the map, Trump vowed to back primary challengers to all Republicans who vote against it.<ref>{{Cite web |last=Pellish |first=Aaron |date=2025-12-10 |title=Trump threatens to primary Indiana Republicans ahead of key redistricting vote |url=https://www.politico.com/news/2025/12/10/trump-indiana-redistricting-republicans-rodric-bray-00686257 |access-date=2025-12-11 |website=POLITICO |language=en}}</ref> Independent of these actions, a number of senators were targets of threats of violence against them ahead of the vote, including [[bomb threat]]s and [[swatting]] calls.<ref>{{Cite web |last=Uribe |first=Raquel Coronell |last2=Lebowitz |first2=Megan |date=2025-12-01 |title=At least 11 Indiana Republicans were targeted with threats or swatting attacks amid redistricting pressure from Trump |url=https://www.nbcnews.com/politics/2026-election/indiana-republicans-swatting-attacks-redistricting-rcna246689 |access-date=2025-12-11 |website=NBC News |language=en}}</ref> Ultimately, the Senate on December 11, 2025, voted 31–19 against redrawing the congressional maps, with 21 Republicans joining all 10 Democrats in opposition.<ref>{{Cite web |last=Vakil |first=Caroline |date=December 11, 2025 |title=Indiana Senate rejects new House map, defying Trump |url=https://thehill.com/homenews/campaign/5644276-indiana-senate-rejects-gop-map/ |access-date=December 11, 2025 |website=[[The Hill (newspaper)|The Hill]]}}</ref>
+
+=== Campaign ===
+Following the vote, Republican [[Governor of Indiana|Governor]] [[Mike Braun]] vowed to assist Trump in primarying the Republican senators who voted against redistricting.<ref>{{Cite web |last=Fields |first=Ashleigh |date=December 12, 2025 |title=Indiana governor says he'll help primary Republicans who defied Trump on redistricting |url=https://thehill.com/homenews/campaign/5645998-braun-challenges-republican-lawmakers/ |access-date=December 12, 2025 |website=[[The Hill (newspaper)|The Hill]]}}</ref> The [[Conservatism in the United States|conservative]] organization [[Turning Point Action]] additionally promised to donate large amounts of money to further that goal.<ref>{{Cite web |last=Muñiz |first=Leslie Bonilla |date=2025-12-05 |title=Turning Point vows to 'throw so much money' into primarying anti-redistricting Indiana Senate GOP • Indiana Capital Chronicle |url=https://indianacapitalchronicle.com/2025/12/05/turning-point-vows-to-throw-so-much-money-into-primarying-anti-redistricting-indiana-senate-gop/ |access-date=2025-12-29 |website=Indiana Capital Chronicle |language=en-US}}</ref> Senator [[Greg Walker (politician)|Greg Walker]], who was adamantly against redistricting, reversed his decision to retire and announced in January 2026 that he would run for reelection.<ref name="Walker_2"/> In the leadup to the primary, [[Super PAC]]s and other outside groups have spent unprecedentedly high amounts of money on primary races, exclusively targeting Republicans who voted against redistricting, regardless of other ideological factors.<ref>{{Cite web |last=Dwyer |first=Kayla |date=April 7, 2026 |title=Inside the Indiana GOP's unprecedented 'civil war' over the primary election |url=https://www.indystar.com/story/news/politics/2026/04/07/inside-the-indiana-gops-unprecedented-civil-war-over-the-election/89424391007/ |access-date=April 7, 2026 |website=Indy Star}}</ref> [[President of the United States|President]] [[Donald Trump]] [[List of political endorsements by Donald Trump|endorsed]] all incumbent Republican senators who voted for redistricting and endorsed eight primary challengers, one for nearly every Republican senator running who voted against it.<ref name="TrumpHill">{{cite web |last=Vakil|first=Caroline|title=Trump announces slate of Indiana endorsements ahead of May primary |url=https://thehill.com/homenews/campaign/5820541-trump-endorses-indiana-republicans/|work=[[The Hill (newspaper)|The Hill]] |date=April 7, 2026}}</ref><ref name="TrumpE"/>
+
+Ad spending in these races has topped $8 million, raising concerns that this money is being diverted from competitive general election races across the country. Additionally, some have described the challengers' campaigns as lacking a clear focus beyond retribution from Trump. Despite this, multiple incumbents have expressed concern about their prospects based on their internal polling. Trump allies expressed hope to oust between three and five of the eight incumbents they are challenging.<ref>{{Cite web |last=Wren |first=Adam |date=2026-04-23 |title=Trump's redistricting revenge tour in Indiana isn't going so well |url=https://www.politico.com/news/2026/04/23/indiana-redistricting-revenge-trump-00890079 |access-date=2026-04-24 |website=POLITICO |language=en}}</ref>
+
+=== Results ===
+Five of the seven challengers whom Trump endorsed defeated an incumbent state senator. A sixth incumbent who voted against redistricting whose challenger was not endorsed by Trump also lost renomination.<ref>{{Cite web |last=Smith|first=Mitch|date=2026-05-05 |title=Trump Gets Payback on Indiana Republicans: 5 Takeaways |url=https://www.nytimes.com/2026/05/05/us/politics/trump-indiana-takeaways.html |access-date=2026-04-24 |website=New York Times|language=en}}</ref>
+
+==Overview==
+{| class="wikitable"
+|-
+! colspan="11" | 2026 Indiana State Senate general election
+|- style="text-align:center"
+! colspan=2 style="width: 15em" |Party
+! style="width: 5em" |Votes
+! style="width: 7em" |Percentage
+! style="width: 5em" |% change
+! style="width: 5em" |Seats<br />before
+! style="width: 5em" |Seats<br />up
+! style="width: 7em" |Candidates
+! style="width: 5em" |Seats<br />won
+! style="width: 5em" |Seats<br />after
+! style="width: 5em" |+/– 
+|-
+! style="background-color:#FF3333; width: 3px" |
+| style="width: 130px" | [[Republican Party of Indiana|Republican]]
+| align="center" |
+| align="center" |
+| align="center" |
+| align="center" |40
+| align="center" |22
+| align="center" |24
+| align="center" |
+| align="center" |
+| align="center" |
+|-
+! style="background-color:#3333FF; width: 3px" |
+| style="width: 130px" | [[Democratic Party of Indiana|Democratic]]
+| align="center" |
+| align="center" |
+| align="center" |
+| align="center" |10
+| align="center" |3
+| align="center" |24
+| align="center" |
+| align="center" |
+| align="center" |
+|-
+! style="background-color:gold; width: 3px" |
+| style="width: 130px" | [[Libertarian Party of Indiana|Libertarian]]
+| style="text-align:center" |
+| style="text-align:center" |
+| style="text-align:center" |
+| align="center" |0
+| align="center" |0
+| align="center" |1
+| align="center" |
+| align="center" |
+| align="center" |
+|-
+! colspan="2" style="text-align:left" | Totals
+! style="text-align:center" |
+! style="text-align:center" |
+! style="text-align:center" | —
+! style="text-align:center" | 50
+! style="text-align:center" | 25
+! style="text-align:center" | 49
+! style="text-align:center" | 25
+! style="text-align:center" | 50
+! style="text-align:center" | —
+|-
+|}
+
+===Predictions===
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|}
+
+== Retirements ==
+A total of four incumbent state senators – two Republicans and two Democrats – announced their retirements.
+
+=== Republicans ===
+# District 31: [[Kyle Walker (politician)|Kyle Walker]] retired.<ref name="ir">{{cite web |last=Davies|first=Tom|title=Republican senator against Indiana redistricting not seek reelection|url=https://indianacapitalchronicle.com/2025/12/03/republican-senator-against-indiana-redistricting-not-seek-reelection/|work=Indiana Capital Chronicle |date=December 3, 2025}}</ref>
+# District 39: [[Eric Bassler]] retired.<ref name="Bassler2">{{cite web |last=Davies|first=Tom|title=Senator Bassler plans 2026 exit, says 3 terms is enough|url=https://pro.stateaffairs.com/in/elections/indiana-senate-republican-bassler-retirement|work=State Affairs|date=July 11, 2025}}</ref>
+
+=== Democrats ===
+# District 29: [[J. D. Ford]] retired to [[2026 United States House of Representatives elections in Indiana#District 5|run for Indiana's 5th congressional district]].<ref name="Ford2">{{cite web |last=Davies|first=Tom|title=Democratic legislator seeks to challenge GOP Rep. Spartz|url=https://indianacapitalchronicle.com/briefs/democratic-legislator-seeks-to-challenge-gop-rep-spartz/|work=[[States Newsroom|Indiana Capital Chronicle]]|date=January 14, 2026}}</ref>
+# District 46: [[Andrea Hunley]] retired to [[2027 Indianapolis mayoral election|run for mayor of Indianapolis]] in 2027.<ref name="Hunley2">{{cite web |last=Potter|first=Mike|title='Our city needs bold leadership' Indiana State Sen. Andrea Hunley not seeking reelection|url=https://www.wthr.com/article/news/politics/crossroads-politics/our-city-needs-bold-leadership-indiana-state-senator-andrea-hunley-not-seeking-reelection-democrat-assistant-minority-leader-indianapolis-mayor/531-3dafe0d6-38e2-4571-9e20-1e1134f969f0|work=[[WTHR]]|date=January 16, 2026}}</ref><ref>{{Cite web |last=Blanchard |first=Peter |date=April 20, 2026|title=Andrea Hunley to run for Indy mayor in 2027 |url=https://mirrorindy.org/andrea-hunley-indianapolis-mayor-campaign-joe-hogsett/ |access-date=April 21, 2026 |website=Mirror Indy |language=en-US}}</ref>
+
+==Incumbents defeated==
+===In primary elections===
+====Republicans====
+#District 1: [[Dan Dernulc]] lost renomination to [[Trevor De Vries]].
+#District 6: [[Rick Niemeyer]] lost renomination to [[Jay Starkey]].
+#District 11: [[Linda Rogers (politician)|Linda Rogers]] lost renomination to [[Brian Schmutzler]].
+#District 17: [[Nick McKinley]] lost renomination to Chris Parker.
+#District 19: [[Travis Holdman]] lost renomination to [[Blake Fiechter]].
+#District 21: [[Jim Buck (Indiana politician)|Jim Buck]] lost renomination to [[Tracey Powell]].
+#District 41: [[Greg Walker (politician)|Greg Walker]] lost renomination to [[Michelle Davis (politician)|Michelle Davis]].
+
+== District 1 ==
+{{Infobox election
+| election_name = 1st district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 1
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = Trevor De Vries
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Scott Houldieson 
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Dan Dernulc]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+Incumbent Republican [[Dan Dernulc]] ran for re-election.<ref name="ICC_6">{{cite web |last=Davies |first=Tom |title=A final list of candidate filings for House, Senate and Congress|url=https://indianacapitalchronicle.com/2026/02/09/a-final-list-of-candidate-filings-for-house-senate-and-congress/|work=[[States Newsroom|Indiana Capital Chronicle]] |date=February 9, 2026}}</ref> He was previously elected in 2022 with 52.3% of the vote. Dernulc voted against [[2025 Indiana redistricting|redistricting]].<ref name=RED>{{cite web |last1=Davies |first1=Tom |last2=Smith|first2=Casey|date=December 11, 2025 |title=Senate Republicans reject Trump's plea for gerrymandered maps|url=https://indianacapitalchronicle.com/2025/12/11/senate-republicans-reject-trumps-plea-for-gerrymandered-maps/ |website=Indiana Capital Chronicle|access-date=April 23, 2026}}</ref> Donald Trump won this district with 52.9% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA">{{cite web|url=https://davesredistricting.org/maps#viewmap::f2d2e4a3-f50d-4f77-bc5d-027ba0e2717e|title=IN 2022 State Senate|work=[[Dave's Redistricting]]|access-date=October 9, 2026}}</ref>
+
+
+===Republican primary===
+====Nominee====
+* Trevor De Vries, insurance broker<ref>{{Cite news |last=Vakil |first=Caroline |date=April 7, 2026 |title=Trump announces slate of Indiana endorsements ahead of May primary |url=https://thehill.com/homenews/campaign/5820541-trump-endorses-indiana-republicans/ |access-date=April 7, 2026 |work=[[The Hill (newspaper)|The Hill]]}}</ref><ref name="ICC_2">{{cite web |last=Davies |first=Tom |title=Who's running for Indiana's congressional, legislative seats |url=https://indianacapitalchronicle.com/2026/01/19/whos-running-for-indianas-congressional-legislative-seats-2/|work=[[States Newsroom|Indiana Capital Chronicle]] |date=January 19, 2026}}</ref>
+
+====Eliminated in primary====
+* [[Dan Dernulc]], incumbent state senator
+* Nader Liddawi, financial analyst<ref name="ICC_6" /><ref>{{Cite web |title=Senate District 1 - Republican Voter Guide |url=https://indianacapitalchronicle.com/voter-guides/contests/senate-district-1-republican/ |access-date=April 7, 2026 |website=[[Indiana Capital Chronicle]]}}</ref>
+
+====Endorsements====
+{{Endorsements box
+|title=Dan Dernulc
+|width=50em
+|list=
+'''Organizations'''
+*[[National Federation of Independent Business|National Federation of Independent Business Indiana PAC]]<ref name=NFIB>{{cite web |title=NFIB's Indiana PAC endorsed 26 candidates  |url=https://www.nfib.com/news/news/indianas-small-businesses-announce-endorsements-for-primary-election/ |work=[[National Federation of Independent Business]]}}</ref>
+}}
+{{Endorsements box
+|title=Trevor De Vries
+|width=50em
+|list=
+'''Organizations'''
+*[[Americans for Prosperity]]<ref name="AFP"/>
+*[[Turning Point Action]]<ref name="Braun">{{cite web |last=Dwyer |first=Kayla |title=Gov. Braun endorses challengers to Indiana senators in GOP primary after redistricting fight|url=https://www.indystar.com/story/news/politics/2026/04/14/indiana-primary-election-mike-braun-endorsements-redistricting-fallout/89612168007|work=[[The Indianapolis Star]] |date=April 14, 2026}}</ref>
+}}
+
+====Results====
+[[File:2026 IN SD-01 Republican primary election results by precinct.svg|200px|thumb|Results by precinct:{{Collapsible list
+| title = {{legend|#E27F7F|De Vries}}|{{legend|#E27F7F|50–60%}}|{{legend|#D75D5D|60–70%}}|{{legend|#D72F30|70–80%}}|{{legend|#C21B18|80–90%}}|{{legend|#A80000|90–100%}}}}]]
+{{Election box begin no change|title=District 1 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Trevor De Vries|votes=6,765|percentage=75.1}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Dan Dernulc]] (incumbent)|votes=2,097|percentage=23.3}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Nader Liddawi|votes=142|percentage=1.6}}
+{{Election box total no change|votes=9,004|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+* Scott Houldieson
+
+====Results====
+{{Election box begin no change|title=District 1 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Scott Houldieson|votes=8,173|percentage=100.0}}
+{{Election box total no change|votes=8,173|percentage=100.0}}{{Election box end}}
+
+===General election===
+==== Post-primary endorsements ====
+{{Endorsements box
+|title=Trevor De Vries
+|width=50em
+|list=
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE26"/>
+*[[National Right to Life Committee|Indiana Right to Life]]<ref>{{cite web |title=Indiana Right to Life PAC endorses Trevor De Vries |url=https://irtl.org/indiana-right-to-life-pac-endorses-trevor-de-vries/ |work=Indiana Right to Life}}</ref>
+}}
+{{Endorsements box
+|title=Scott Houldieson
+|width=50em
+|list=
+;Executive branch officials
+*[[Pete Buttigieg]], former [[United States Secretary of Transportation|secretary of transportation]] (2021–2025) and former mayor of [[South Bend, Indiana]] (2012–2020)<ref>{{cite web |last1=Wren |first1=Adam |title=Buttigieg's plan to help Dems win again starts with the Indiana state legislature |url= https://www.politico.com/news/2026/08/13/buttigieg-indiana-state-house-senate-endorsements-01035850 |access-date=October 9, 2026 |work=[[Politico]] |date=August 13, 2026}}</ref>
+
+'''U.S. senators'''
+*[[Bernie Sanders]], [[Vermont]] (2007–present) ''(Independent)''<ref name=bernie>{{cite news |last=Corbett |first=Jessica|title='Building a Movement for the Future,' Bernie Sanders Endorses 61 State and Local Progressives |url=https://www.commondreams.org/news/bernie-sanders-endorsement|access-date=May 16, 2026 |work=Common Dreams |date=May 15, 2026}}</ref>
+
+'''Labor unions'''
+*[[Indiana AFL–CIO]]<ref name="AFLEndorses">{{cite web|url= https://inaflcio.org/elajfklasdf/labor-2026|title=Indiana AFL-CIO Labor 2026 Endorsements|website=inaflcio.org|access-date=September 26, 2026}}</ref>
+
+}}
+
+====Results====
+{{Election box begin no change|title=District 1 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Trevor De Vries |votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Scott Houldieson|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 4 ==
+{{Infobox election
+| election_name = 4th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 4
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = File:Senator Rodney Pol (cropped).jpg
+| candidate1 = [[Rodney Pol Jr.]] 
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Nate Uldricks
+| party2 = Republican Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Rodney Pol Jr.]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Democrat [[Rodney Pol Jr.]] since 2021. He was elected with 52.3% of the vote in 2022. Donald Trump won this district with 50.0% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Democratic primary===
+====Nominee====
+*[[Rodney Pol Jr.]], incumbent state senator<ref>{{cite web |title=Pol files for re-election to Indiana Senate|url=https://www.lpheralddispatch.com/news/local/pol-files-for-re-election-to-indiana-senate/article_81f7961d-a11f-5ca4-ab02-6f90397711bb.html|work=[[La Porte County Herald-Dispatch]] |date=February 3, 2026}}</ref>
+
+====Results====
+{{Election box begin no change|title=District 4 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=[[Rodney Pol Jr.]] (incumbent)|votes=7,457|percentage=100.0}}
+{{Election box total no change|votes=7,457|percentage=100.0}}{{Election box end}}
+
+===Republican primary===
+====Nominee====
+*Nate Uldricks, [[Porter County, Indiana|Porter County]] GOP chairman<ref name=Uldricks>{{cite web |last=Carden|first=Dan|title=Porter County GOP chairman launches bid for Indiana Senate seat |url=https://nwitimes.com/news/state-regional/government-politics/elections/article_135b48fc-856c-472d-91ca-9fdd32505d44.html|work=[[The Times of Northwest Indiana]] |date=November 19, 2025}}</ref>
+
+====Eliminated in primary====
+*Johannes Poulard, candidate for this district in [[2022 Indiana Senate election#District 4|2022]]<ref>{{cite web |title=Johannes Poulard Announces Bid for Indiana State Senate District 4, Files Lawsuit Alleging Malicious Prosecution|url=https://www.hoosierenquirer.com/post/johannes-poulard-announces-bid-for-indiana-state-senate-district-4-files-lawsuit-alleging-malicious|work=Hoosier Enquirer |date=January 13, 2026}}</ref>
+
+====Endorsements====
+{{Endorsements box
+|title=Nate Uldricks
+|width=50em
+|list=
+'''Statewide officials'''
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+
+'''Local officials'''
+*Austin Bonta, mayor of [[Portage, Indiana|Portage]] (2023–present)<ref name="Uldricks"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 4 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Nate Uldricks|votes=3,371|percentage=74.3}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Johannes Poulard|votes=1,164|percentage=25.7}}
+{{Election box total no change|votes=4,535|percentage=100.0}}{{Election box end}}
+
+===General election===
+==== Post-primary endorsements ====
+{{Endorsements box
+|title=Rodney Pol
+|width=50em
+|list=
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name=INFBE26>{{cite web |last=|first=|title=2026 General Election Endorsements |url=https://www.infarmbureau.org/docs/default-source/default-document-library/public-policy/2026-general-election-endorsements.pdf?sfvrsn=ce3b44d8_3|work=Indiana Farm Bureau |date=}}</ref>
+}}
+====Results====
+{{Election box begin no change|title=District 4 election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[Rodney Pol Jr.]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Nate Uldricks|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 6 ==
+{{Infobox election
+| election_name = 6th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 6
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = Jay Starkey
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Kate-Lynn Holley 
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Rick Niemeyer]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Rick Niemeyer]] since 2014. Niemeyer was re-elected unopposed in 2022. Niemeyer voted against [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 67.2% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*Jay Starkey, carpenter<ref name="ICC_3">{{cite web |last=Davies |first=Tom |title=Who's running for Indiana's congressional, legislative seats |url=https://indianacapitalchronicle.com/2026/01/26/whos-running-for-indianas-congressional-legislative-seats-3/|work=[[States Newsroom|Indiana Capital Chronicle]] |date=January 26, 2026}}</ref>
+
+====Eliminated in primary====
+*[[Rick Niemeyer]], incumbent state senator<ref name="ICC_6"/>
+
+====Endorsements====
+{{Endorsements box
+|title=Jay Starkey
+|width=50em
+|list=
+'''Statewide officials'''
+*[[Micah Beckwith]], [[lieutenant governor of Indiana]] (2025–present)<ref name="Trump_4/9">{{cite web |last=Davies|first=Tom|title=Trump dives deeper into Indiana's Republican primary fights|url=https://indianacapitalchronicle.com/2026/04/09/trump-dives-deeper-into-indianas-republican-primary-fights/|work=[[States Newsroom|Indiana Capital Chronicle]]|date=April 9, 2026}}</ref>
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+*[[Todd Rokita]], [[Indiana Attorney General|attorney general of Indiana]] (2021–present) and former {{ushr|in|4|IN-04}} (2011–2019)<ref name="Trump_4/9"/>
+
+'''Organizations'''
+*[[Americans for Prosperity]]<ref name="AFP">{{cite web |last= |first= |date=March 2, 2026 |title=IAFP-IN OFFICIALLY BACKS CANDIDATES IN FIVE STATE SENATE RACES |url=https://americansforprosperity.org/press-release/afp-in-officially-backs-candidates-in-five-state-senate-races/ |work=[[Americans for Prosperity]]}}</ref>
+}}
+{{Endorsements box
+|title=Rick Niemeyer
+|width=50em
+|list=
+'''Organizations'''
+*[[National Federation of Independent Business|National Federation of Independent Business Indiana PAC]]<ref name = NFIB/>
+}}
+
+====Results====
+[[File:2026 IN SD-06 GOP primary results by county.svg|thumb|130px|Results by county:{{Collapsible list
+| title = {{legend|#E27F7F|Starkey}}|{{legend|#E27F7F|50–60%}}|{{legend|#D75D5D|60–70%}}}}{{Collapsible list
+| title = {{legend|#FF9A50|Niemeyer}}|{{legend|#EE8E50|60–70%}}
+}}]]
+{{Election box begin no change|title=District 6 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Jay Starkey|votes=6,340|percentage=56.1}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Rick Niemeyer]] (incumbent)|votes=4,968|percentage=43.9}}
+{{Election box total no change|votes=11,308|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Kate-Lynn Holley, realtor and former [[WWE]] wrestler<ref name="ICC_6"/>
+
+====Results====
+{{Election box begin no change|title=District 6 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Kate-Lynn Holley|votes=5,225|percentage=100.0}}
+{{Election box total no change|votes=5,225|percentage=100.0}}{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 6 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Jay Starkey|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Kate-Lynn Holley|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 11 ==
+{{Infobox election
+| election_name = 11th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 11
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = Brian Schmutzler
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Gabrianna Gratzol 
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Linda Rogers (politician)|Linda Rogers]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Linda Rogers (politician)|Linda Rogers]] since 2018. Rogers was re-elected with 61.7% of the vote in 2022. Rogers voted against [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 56.2% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*Brian Schmutzler, physician<ref>{{cite web |last=Zimney |first=Jon |title=Dr. Brian Schmutzler announces bid for Indiana Senate District 11 |url=https://www.953mnc.com/2026/01/19/dr-brian-schmutzler-announces-bid-for-indiana-senate-district-11/|work=[[WTRC-FM]] |date=January 19, 2026}}</ref>
+
+====Eliminated in primary====
+*[[Linda Rogers (politician)|Linda Rogers]], incumbent state senator<ref name="ICC">{{cite web |last=Davies |first=Tom |title=Who's running for Indiana's congressional, legislative seats |url=https://indianacapitalchronicle.com/2026/01/12/whos-running-for-indianas-congressional-legislative-seats/|work=[[States Newsroom|Indiana Capital Chronicle]] |date=January 12, 2026}}</ref>
+
+====Endorsements====
+{{Endorsements box
+|title=Brian Schmutzler
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name="TrumpHill"/>
+
+'''U.S. representatives'''
+*[[Marlin Stutzman]], {{ushr|IN|3|IN-3}} (2010–2017) and (2025–present)<ref>{{cite web |last=Williams |first=Josh |title=Congressman Marlin Stutzman Throws His Support Behind Brian Schmutzler For State Senate |url=https://wowo.com/congressman-marlin-stutzman-throws-his-support-behind-brian-schmutzler-for-state-senate/|work=[[WOWO]] |date=March 12, 2026}}</ref>
+
+'''Statewide officials'''
+*[[Micah Beckwith]], [[lieutenant governor of Indiana]] (2025–present)<ref name="auto">{{cite web |last=Dwyer |first=Kayla |title=Inside the Indiana GOP's unprecedented 'civil war' over the primary election|url=https://www.indystar.com/story/news/politics/2026/04/07/inside-the-indiana-gops-unprecedented-civil-war-over-the-election/89424391007/|work=[[The Indianapolis Star]] |date=April 7, 2026}}</ref>
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+
+'''Organizations'''
+*[[Turning Point Action]]<ref name=TPA>{{cite web |title=2026 State Legislative Endorsements |url=https://www.tpaction.com/endorsements |work=[[Turning Point Action]]}}</ref>
+}}
+{{Endorsements box
+|title=Linda Rogers
+|width=50em
+|list=
+'''Statewide officials'''
+*[[Mitch Daniels]], former [[governor of Indiana]] (2005–2013)<ref name="auto"/>
+
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name=INFBE>{{cite web |last=Grant |first=Heidi |title=Indiana Farm Bureau PACs Endorse 33 Candidates for Primary |url=https://www.infarmbureau.org/resources/news-media/2026/03/30/indiana-farm-bureau-pacs-endorse-33-candidates-for-primary|work=Indiana Farm Bureau |date=March 30, 2026}}</ref>
+*[[National Federation of Independent Business|National Federation of Independent Business Indiana PAC]]<ref name = NFIB/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name=NRA>{{cite web|url=https://www.nrapvf.org/grades/Indiana/|title=Indiana|date= |publisher=nrapvf.org|access-date=April 13, 2026}}</ref>
+}}
+
+====Results====
+[[File:2026 IN SD-11 GOP primary results by county.svg|thumb|Results by county:{{Collapsible list
+| title = {{legend|#E27F7F|Schmultzer}}|{{legend|#E27F7F|50–60%}}|{{legend|#D75D5D|60–70%}}}}]]
+{{Election box begin no change|title=District 11 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Brian Schmutzler|votes=5,461|percentage=59.2}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Linda Rogers (politician)|Linda Rogers]] (incumbent)|votes=3,758|percentage=40.8}}
+{{Election box total no change|votes=9,219|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Gabrianna Gratzol, community organizer and activist<ref>{{Cite web |title=Gabrianna Gratzol for Senate District 11 {{!}} Elect Change Now – Join the Movement |url=https://www.gabriannagratzolforsenatedistrict11.org/ |access-date=2026-01-01 |website=Gabrianna Gratzol for Senate District 11 |language=en-US}}</ref>
+{{Election box begin no change|title=District 11 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Gabrianna Gratzol|votes=4,577|percentage=100.0}}
+{{Election box total no change|votes=4,577|percentage=100.0}}{{Election box end}}
+
+===General election===
+==== Post-primary endorsements ====
+{{Endorsements box
+|title=Brian Schmutzler
+|width=50em
+|list=
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE26"/>
+}}
+{{Endorsements box
+|title=Gabrianna Gratzol
+|width=50em
+|list=
+;Executive branch officials
+*[[Pete Buttigieg]], former [[United States Secretary of Transportation|secretary of transportation]] (2021–2025) and former mayor of [[South Bend, Indiana]] (2012–2020)<ref>{{cite web |last1=Wren |first1=Adam |title=Buttigieg's plan to help Dems win again starts with the Indiana state legislature |url= https://www.politico.com/news/2026/08/13/buttigieg-indiana-state-house-senate-endorsements-01035850 |access-date=October 9, 2026 |work=[[Politico]] |date=August 13, 2026}}</ref>
+
+}}
+
+====Results====
+{{Election box begin no change|title=District 11 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Brian Schmutzler|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Gabrianna Gratzol|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 14 ==
+{{Infobox election
+| election_name = 14th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 14
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = [[Tyler Johnson (politician)|Tyler Johnson]] 
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Blaine Sefton 
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Tyler Johnson (politician)|Tyler Johnson]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Tyler Johnson (politician)|Tyler Johnson]] since 2022. Johnson was elected with 65.1% of the vote in 2022. Johnson voted for [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 62.1% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*[[Tyler Johnson (politician)|Tyler Johnson]], incumbent state senator<ref name="ICC"/>
+
+====Endorsements====
+{{Endorsements box
+|title=Tyler Johnson
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name="TrumpE"/>
+}}
+
+===Democratic primary===
+====Nominee====
+*Blaine Sefton<ref name="ICC_6"/>
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 14 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Tyler Johnson (politician)|Tyler Johnson]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Blaine Sefton|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 15 ==
+{{Infobox election
+| election_name = 15th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 15
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = [[Liz Brown (politician)|Liz Brown]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Julie McGill
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Liz Brown (politician)|Liz Brown]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Liz Brown (politician)|Liz Brown]] since 2014. Brown was re-elected unopposed in 2022. Brown voted for [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 57.6% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+Although Brown voted in favor of redistricting, she faced a prominent primary challenge from former [[Allen County, Indiana|Allen County]] councilman and U.S. senator [[Jim Banks]] staffer Darren Vogt primarily due to her refusal as chair of the state Senate Judiciary Committee to schedule a hearing for a [[Todd Rokita]]-backed immigration bill.<ref name="Brown">{{cite web|url=https://indianacapitalchronicle.com/2025/07/28/longtime-republican-faces-primary-fight-and-dark-money-is-already-flowing/|title=Longtime Republican faces primary fight and dark money is already flowing|date=July 28, 2025 |publisher=[[States Newsroom|Indiana Capital Chronicle]]|access-date=July 28, 2025|last=Kelly|first=Niki}}</ref> Certified primary results showed Brown leading by a narrow margin of 15 votes. On May 19, Vogt filed a recount petition.<ref>{{cite web|url=https://indianacapitalchronicle.com/briefs/challenger-seeks-recount-of-15-vote-loss-to-republican-sen-liz-brown/|title=Challenger seeks recount of 15-vote loss to Republican Sen. Liz Brown|date=May 19, 2026 |publisher=[[States Newsroom|Indiana Capital Chronicle]]|access-date=May 19, 2026|last=Davies|first=Tom}}</ref>
+
+====Declared====
+*[[Liz Brown (politician)|Liz Brown]], incumbent state senator<ref name="Brown" />
+
+====Eliminated in primary====
+*Darren Vogt, [[Northwest Allen County Schools]] board member, former [[Allen County, Indiana|Allen County]] councilman, candidate for this district in 2014<ref>{{cite web |last=Carroll|first=Joe|title=Liz Brown to face challenger for Indiana State Senate seat in upcoming primary |url=https://www.wane.com/top-stories/liz-brown-to-face-challenger-for-indiana-state-senate-seat-upcoming-primary/|work=[[WANE-TV]] |date=July 31, 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+|title=Liz Brown
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name="TrumpE">{{cite web |last=Davis |first=Tom |title=Trump endorses Sen. Liz Brown, other Republicans who supported Indiana redistricting |url=https://indianacapitalchronicle.com/briefs/trump-endorses-sen-liz-brown-other-republicans-who-supported-indiana-redistricting/|work=[[States Newsroom|Indiana Capital Chronicle]] |date=March 24, 2026}}</ref>
+
+'''Statewide officials'''
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+
+'''State legislators'''
+*[[Robert Morris (Indiana politician)|Bob Morris]], state representative for the 84th district (2010–present)<ref>{{cite web |last=Williams|first=Josh|title=Inside the Statehouse: State Rep. Bob Morris Endorses State Senator Liz Brown|url=https://wowo.com/inside-the-statehouse-state-rep-bob-morris-endorses-liz-brown/|work=[[WOWO]] |date=August 4, 2025}}</ref>
+
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE"/>
+*[[National Federation of Independent Business|National Federation of Independent Business Indiana PAC]]<ref name = NFIB/>
+}}
+{{Endorsements box
+|title=Darren Vogt
+|width=50em
+|list=
+'''U.S. senators'''
+*[[Jim Banks]], [[Indiana]] (2025–present)<ref name="Brown"/>
+
+'''Statewide officials'''
+*[[Daniel Elliott (Indiana politician)|Daniel Elliott]], [[Indiana state treasurer]] (2023–present)<ref name="auto"/>
+*[[Todd Rokita]], [[Indiana Attorney General|attorney general of Indiana]] (2021–present) and former {{ushr|in|4|IN-04}} (2011–2019)<ref>{{cite web |last=Gray|first=Macy|title=Rokita Responds to Liz Brown – Endorses Darren Vogt|url=https://wowo.com/rokita-responds-to-liz-brown-endorses-darren-vogt/|work=[[WOWO]] |date=August 6, 2025}}</ref>
+
+'''Organizations'''
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 15 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Liz Brown (politician)|Liz Brown]] (incumbent)|votes=5,241|percentage=50.1}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Darren Vogt|votes=5,227|percentage=49.9}}
+{{Election box total no change|votes=10,468|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Julie McGill, small business owner<ref name="ICC_6"/>
+
+====Eliminated in primary====
+*Chloe Andis, U.S. Air Force veteran, defense consultant<ref name=Andis>{{cite web|url=https://www.chloeforhoosiers.com/|title=Chloe Andis is running for Indiana State Senate, District 15 to raise the standard of living for all Hoosiers. |access-date=December 5, 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+|title=Chloe Andis
+|width=50em
+|list=
+'''Organizations'''
+*[[Run for Something]]<ref>{{Cite web|url=https://directory.runforsomething.net/candidate/fe0da62c7ec11c6abea2f2ededb6431e/andis-chloe/|title=Chloe Andis|website=Run For Something}}</ref>
+}}
+
+====Results====
+{{Election box begin no change|title=District 15 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Julie McGill|votes=3,092|percentage=55.6}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Chloe Andis|votes=2,466|percentage=44.4}}
+{{Election box total no change|votes=5,558|percentage=100.0}}{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 15 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Liz Brown (politician)|Liz Brown]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Julie McGill|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 17 ==
+{{Infobox election
+| election_name = 17th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 17
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = Chris Parker
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Cynthia Wehr 
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Nick McKinley]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+
+The district has been represented by Republican [[Andy Zay]] since 2016. Zay was re-elected with 75.1% of the vote in 2022. In December 2025, Governor [[Mike Braun]] appointed Zay to the [[Indiana Utility Regulatory Commission]].<ref name="ZayIURC2">{{cite web|last=Parker|first=Cierra|url=https://www.21alivenews.com/2025/12/12/governor-mike-braun-announces-three-new-additions-indiana-utility-regulatory-commission/|title=Governor Mike Braun announces three new additions to Indiana Utility Regulatory Commission|date=December 12, 2025|work=[[WPTA]]|access-date=December 12, 2025}}</ref> During the caucus election among precinct committee members, [[Nick McKinley]] was elected to fill the remainder of Zay's term.<ref name=McKinley>{{cite web|last=Samels|first=Grace|url=https://fox59.com/news/mckinley-elected-to-state-senate-after-zay-steps-down/|title=McKinley elected to State Senate after Zay steps down|date=February 7, 2026 |work=[[WXIN|Fox 59]]|access-date=February 7, 2026}}</ref> Donald Trump won this district with 72.2% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*Chris Parker, realtor<ref name="ICC_6"/>
+
+====Eliminated in primary====
+*Michael Hensley, school board president of [[North Manchester, Indiana|Manchester]] Community Schools<ref name=ICC_4>{{cite web|last=Davies|first=Tom|url=https://indianacapitalchronicle.com/2026/02/02/whos-running-for-indianas-congressional-legislative-seats-4/|title=Who's running for Indiana's congressional, legislative seats|date=November 21, 2025 |work=[[States Newsroom|Indiana Capital Chronicle]]|access-date=February 2, 2026}}</ref>
+*[[Nick McKinley]], incumbent state senator<ref name="McKinley"/>
+
+====Declined====
+*[[Andy Zay]], former state senator (2016–2026)<ref name="ZayIURC2"/>
+
+====Endorsements====
+{{Endorsements box
+|title=Nick McKinley
+|width=50em
+|list=
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE"/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+[[File:2026 IN SD-17 GOP primary results by county.svg|thumb|170px|Results by county:{{Collapsible list
+| title = {{legend|#E27F7F|Parker}}|{{legend|#E27F7F|50–60%}}|{{legend|#D75D5D|60–70%}}}}{{Collapsible list
+| title = {{legend|#FF9A50|McKinley}}|{{legend|#FF9A50|50–60%}}
+}}]]
+{{Election box begin no change|title=District 17 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Chris Parker|votes=5,667|percentage=46.1}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Nick McKinley]] (incumbent)|votes=5,113|percentage=41.6}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Michael Hensley|votes=1,512|percentage=12.3}}
+{{Election box total no change|votes=12,292|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Cynthia Wehr, nurse<ref name="ICC_6"/>
+{{Election box begin no change|title=District 17 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Cynthia M. Wehr|votes=2,801|percentage=100.0}}
+{{Election box total no change|votes=2,801|percentage=100.0}}{{Election box end}}
+
+===General election===
+==== Post-primary endorsements ====
+{{Endorsements box
+|title=Chris Parker
+|width=50em
+|list=
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE26"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 17 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Chris Parker|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Cynthia Wehr|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 19 ==
+{{Infobox election
+| election_name = 19th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 19
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = Blake Fiechter
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Timothy Murphy 
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Travis Holdman]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Travis Holdman]] since 2008. Holdman was re-elected unopposed in 2022. Holdman voted against [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 68.5% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*Blake Fiechter, [[Bluffton, Indiana|Bluffton]] city councilman<ref>{{cite web |last=Dutton |first=Christa |title=Trump Makes Good on Threat to Primary Indiana Senators Who Foiled Redistricting Plan |url=https://www.notus.org/2026-election/trump-indiana-endorsements-down-ballot-redistricting|work=[[NOTUS (website)|NOTUS]] |date=January 27, 2026}}</ref>
+
+====Eliminated in primary====
+*[[Travis Holdman]], incumbent state senator<ref>{{cite web |last=Bullock |first=Alexander |title=State Sen. Travis Holdman announces re-election campaign |url=https://www.21alivenews.com/2026/01/07/state-sen-travis-holdman-announces-re-election-campaign/|work=[[WPTA]] |date=January 7, 2026}}</ref>
+
+====Endorsements====
+{{Endorsements box
+|title=Blake Fiechter
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name=Bluffton>{{cite web |last=Rowley |first=Dick |title=President Trump endorses Bluffton councilman for Indiana State Senate race |url=https://www.wane.com/news/your-local-election-hq/president-trump-endorses-bluffton-councilman-for-indiana-state-senate-race/ |work=[[WANE-TV]] |date=January 22, 2026 |access-date=January 23, 2026 |archive-url=https://web.archive.org/web/20260124080505/https://www.wane.com/news/your-local-election-hq/president-trump-endorses-bluffton-councilman-for-indiana-state-senate-race/ |archive-date=January 24, 2026 |url-status=dead}}</ref>
+
+'''U.S. senators'''
+*[[Jim Banks]], [[Indiana]] (2025–present)<ref name="WH_meeting">{{cite web |last=Dwyer |first=Kayla |title=Trump meets challengers to Indiana senators who opposed redistricting |url=https://www.indystar.com/story/news/politics/2026/03/05/trump-meets-challengers-to-indiana-redistricting-opponents/88987823007/|work=[[The Indianapolis Star]] |date=March 5, 2026}}</ref>
+'''U.S. representatives'''
+*[[Erin Houchin]], {{ushr|IN|9|IN-9}} (2023–present)<ref name=WH_meeting/>
+'''Statewide officials'''
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+'''Organizations'''
+*[[Turning Point Action]]<ref name="TPA"/>
+}}
+{{Endorsements box
+|title=Travis Holdman
+|width=50em
+|list=
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE"/>
+*[[National Federation of Independent Business|National Federation of Independent Business Indiana PAC]]<ref name = NFIB/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+[[File:2026 IN SD-19 GOP primary results by county.svg|thumb|170px|Results by county:{{Collapsible list
+| title = {{legend|#E27F7F|Fietcher}}|{{legend|#E27F7F|50–60%}}|{{legend|#D75D5D|60–70%}}}}]]
+{{Election box begin no change|title=District 19 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Blake Fiechter|votes=8,684
+|percentage= 61.5}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Travis Holdman]] (incumbent)|votes=5,441|percentage=38.5}}
+{{Election box total no change|votes=14,125|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Timothy Murphy, pastor<ref name=CountyCandidates>{{cite web |last=Shabazz |first=Abdul Hakim |title=Country Candidates |url=https://indypolitics.org/country-candidates/|work=Indy Politics |date=January 7, 2026}}</ref><ref>{{cite web|url=https://www.murphyfor19.com/meet-timothy|title=Meet Timothy|website=Murphy for 19|access-date=January 7, 2026}}</ref>
+{{Election box begin no change|title=District 19 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Timothy Murphy|votes=3,288|percentage=100.0}}
+{{Election box total no change|votes=3,288|percentage=100.0}}{{Election box end}}
+
+===General election===
+==== Post-primary endorsements ====
+{{Endorsements box
+|title=Blake Fiechter
+|width=50em
+|list=
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE26"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 19 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Blake Fiechter|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Timothy Murphy|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 21 ==
+{{Infobox election
+| election_name = 21st district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 21
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = Tracey Powell
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Kirsten Root
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Jim Buck (Indiana politician)|Jim Buck]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Jim Buck (Indiana politician)|Jim Buck]] since 2008. Buck was re-elected with 64% of the vote in 2022. Buck voted against [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 61.0% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*Tracey Powell, [[Tipton County, Indiana|Tipton County]] commissioner<ref>{{cite web |title=Tipton County Commissioner Tracey Powell running for State District 21 seat|url=https://readthereporter.com/tipton-county-commissioner-tracey-powell-running-for-state-district-21-seat/|work=Read the Reporter |date=September 9, 2025}}</ref>
+
+====Eliminated in primary====
+*[[Jim Buck (Indiana politician)|Jim Buck]], incumbent state senator<ref>{{cite web |last=Davies|first=Tom|title=Buck to seek Senate reelection; Steuerwald could face self-funding challenger|url=https://pro.stateaffairs.com/in/elections/indiana-campaigns-buck-steuerwald|work=State Affairs |date=August 8, 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+|title=Jim Buck
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Mike Pence]], [[vice president of the United States]] (2017–2021)<ref>{{cite web |last1=Dwyer |first1=Kayla |title=Mike Pence endorses Indiana Senate candidate, breaking with Trump |url=https://www.indystar.com/story/news/politics/2026/04/10/mike-pence-endorses-indiana-senate-candidate-breaking-with-trump/89550134007/ |website=The Indianapolis Star |access-date=April 11, 2026 |date=April 10, 2026}}</ref>
+
+'''Statewide officials'''
+*[[Mitch Daniels]], former [[governor of Indiana]] (2005–2013)<ref name = 
+"Buck">{{cite web |title=State Senator Jim Buck announces more endorsements|url=https://readthereporter.com/state-senator-jim-buck-announces-more-endorsements/|work=Hamilton County Reporter|date=April 21, 2026}}</ref>
+*[[Edwin Simcox]], former [[Indiana Secretary of State]] (1978–1986)<ref name = "Buck"/>
+
+'''State legislators'''
+*[[Michael Karickhoff]], state representative for the 30th district (2010–present)<ref name = "Buck"/>
+
+'''Local officials'''
+*Andy Cook, former mayor of [[Westfield, Indiana|Westfield]] (2008–2024)<ref name = "Buck"/>
+
+'''Organizations'''
+
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE"/>
+*[[National Federation of Independent Business|National Federation of Independent Business Indiana PAC]]<ref name = NFIB/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+}}
+{{Endorsements box
+|title=Tracey Powell
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref>{{cite web |last=Knox|first=Brady|title=Trump backs challenger to Indiana state senator who voted against redistricting|url=https://www.washingtonexaminer.com/news/campaigns/state/4434813/trump-endorsement-indiana-state-senator-redistricting/|work=[[Washington Examiner]] |date=January 26, 2026}}</ref>
+
+'''U.S. senators'''
+*[[Jim Banks]], [[Indiana]] (2025–present)<ref name="WH_meeting"/>
+
+'''U.S. representatives'''
+*[[Erin Houchin]], {{ushr|IN|9|IN-9}} (2023–present)<ref name=WH_meeting/>
+
+'''Statewide officials'''
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+
+'''Local officials'''
+*Scott Willis, mayor of [[Westfield, Indiana|Westfield]] (2024–present)<ref>{{cite web |title=Westfield Mayor Scott Willis endorses Tracey Powell for State Senate District 21|url=https://readthereporter.com/westfield-mayor-scott-willis-endorses-tracey-powell-for-state-senate-district-21/|work=Hamilton County Reporter|date=March 19, 2026}}</ref>
+
+'''Organizations'''
+*[[Americans for Prosperity]]<ref name="AFP"/>
+*[[Turning Point Action]]<ref name="TPA"/>
+}}
+
+====Results====
+[[File:2026 IN SD-21 GOP primary results by county.svg|thumb|170px|Results by county:{{Collapsible list
+| title = {{legend|#E27F7F|Powell}}|{{legend|#D75D5D|60–70%}}|{{legend|#D72F30|70–80%}}}}]]
+{{Election box begin no change|title=District 21 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Tracey Powell|votes=8,523|percentage=64.7}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Jim Buck (Indiana politician)|Jim Buck]] (incumbent)|votes=4,648|percentage=35.3}}
+{{Election box total no change|votes=13,171|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Kirsten Root, social worker<ref>{{cite web |title=Kirsten Root announces campaign for Indiana State Senate District 21; launches community input survey |url=https://readthereporter.com/kirsten-root-announces-campaign-for-indiana-state-senate-district-21-launches-community-input-survey/|work=Hamilton County Reporter |date=January 23, 2026}}</ref>
+
+====Eliminated in primary====
+*Joseph Kazlas, [[United States Navy|Navy]] veteran<ref name="ICC_6"/>
+
+====Endorsements====
+{{Endorsements box
+|title=Kirsten Root
+|list=
+'''Organizations'''
+*[[Vote Common Good]]<ref>{{cite web |title=2026 Candidates for Common Good |url=https://www.votecommongood.com/candidates-for-common-good-2026/ |website=Vote Common Good |access-date=21 January 2026}}</ref>
+}}
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 21 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Tracey Powell|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Kirsten Root|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 22 ==
+{{Infobox election
+| election_name = 22nd district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 22
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = 150x150px
+| image1 = File:Ron_Alting.jpg
+| candidate1 = [[Ron Alting]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Natasha Baker
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Ron Alting]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Ron Alting]] since 1998. Alting was re-elected unopposed in 2022. Alting voted for [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 56.2% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" /> Alting suspended his general election campaign amidst [[shoplifting]] allegations.<ref>{{Cite web |last=Longnecker |first=Emily |date=October 8, 2026 |title=Indiana state senator steps back from campaigning amid allegations of shoplifting |url=https://www.wthr.com/article/news/politics/indiana-state-senator-ron-alting-campaign-allegations-shoplifting/531-286400a6-0c79-45c7-be25-c376edd53a19 |access-date=October 12, 2026 |website=WTHR}}</ref>
+
+===Republican primary===
+====Nominee====
+*[[Ron Alting]], incumbent state senator<ref name="ICC_3"/>
+
+====Eliminated in primary====
+*Richard Bagsby, pastor and candidate for [[2022 Indiana House of Representatives election#District 41|House District 41 in 2022]]<ref name=Bagsby>{{cite web |last=Davies|first=Tom |title=Beckwith backing primary challenger to Republican Sen. Alting |url=https://pro.stateaffairs.com/in/elections/beckwith-alting-senate-primary|work=State Affairs |date=May 14, 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+|title=Ron Alting
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name="TrumpE"/>
+
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE"/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+}}
+{{Endorsements box
+|title=Richard Bagsby
+|width=50em
+|list=
+'''Statewide officials'''
+*[[Micah Beckwith]], [[lieutenant governor of Indiana]] (2025–present)<ref name="Bagsby"/>
+}}
+
+====Results====
+[[File:2026 IN SD-22 GOP primary results by county.svg|thumb|170px|Results by county:{{Collapsible list
+| title = {{legend|#E27F7F|Alting}}|{{legend|#E27F7F|50–60%}}}}]]
+{{Election box begin no change|title=District 22 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Ron Alting]] (incumbent)|votes=4,954|percentage=59.1}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Richard Bagsby|votes=3,424|percentage=40.9}}
+{{Election box total no change|votes=8,378|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Natasha Baker, teacher<ref>{{cite web |last=Bangert|first=Dave |title=This and that: Democrat announces run for Alting's seat in Indiana Senate |url=https://www.basedinlafayette.com/p/this-and-that-democrat-announces?fbclid=IwY2xjawN3AalleHRuA2FlbQIxMABicmlkETFCZWx0SkpOZHRLT1c3TkJTAR4NaZjh8n5UsoWF-j3jbfW4pollP6V3Eqtr9FQteeieMAPAajexDPXn4jJZ1w_aem_TouoJB8xdHoVWlYnDa2foQ|work=Based in Lafayette|date=October 29, 2025}}</ref>
+
+====Eliminated in primary====
+*Marlena Edmondson, student service coordinator<ref>{{cite web |last=Bangert|first=Dave |title=2ND DEMOCRAT PLANS SENATE DIST. 22 CHALLENGE FOR ALTING'S SEAT|url=https://www.basedinlafayette.com/p/2nd-democrat-plans-senate-dist-22|work=Based in Lafayette|date=December 22, 2025}}</ref>
+
+====Results====
+{{Election box begin no change|title=District 22 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Natasha Baker|votes=3,554|percentage=62.1}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Marlena Edmondson|votes=2,045|percentage=37.9}}
+{{Election box total no change|votes=5,599|percentage=100.0}}{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 22 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Ron Alting]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Natasha Baker|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 23 ==
+{{Infobox election
+| election_name = 23rd district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 23
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = Spencer Deery (cropped).jpg
+| candidate1 = [[Spencer Deery]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = [[David Sanders (biologist)|David Sanders]] 
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Spencer Deery]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Spencer Deery]] since 2022. Deery was elected with 63.6% of the vote in 2022. Deery voted against [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 62.2% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Declared====
+*Paula Copenhaver, former [[Fountain County]] clerk; governmental affairs director for [[Lieutenant Governor of Indiana|Lt. Gov.]] [[Micah Beckwith]]; and candidate for this seat in [[2022 Indiana Senate election#District 23|2022]]<ref name=Copenhaver>{{cite web |last=Bangert|first=Dave |title=Trump promised primaries over failed redistricting, one lands for Spencer Deery in Senate District 23 |url=https://www.basedinlafayette.com/p/trump-promised-primaries-over-failed|work=Based in Lafayette, Indiana |date=November 18, 2025}}</ref>
+*[[Spencer Deery]], incumbent state senator<ref name="Copenhaver" />
+
+====Endorsements====
+{{Endorsements box
+|title=Paula Copenhaver
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name=Trump_Hill>{{cite web |last=Vakil |first=Caroline |title=Trump endorses challengers to Indiana Republicans who opposed redistricting|url=https://thehill.com/homenews/campaign/5710240-indiana-gop-senators-redistricting-trump/|work=[[The Hill (newspaper)|The Hill]] |date=January 28, 2026}}</ref>
+
+'''U.S. senators'''
+*[[Jim Banks]], [[Indiana]] (2025–present)<ref name="WH_meeting"/>
+
+'''U.S. representatives'''
+*[[Erin Houchin]], {{ushr|IN|9|IN-9}} (2023–present)<ref name=WH_meeting/>
+
+'''Statewide officials'''
+*[[Micah Beckwith]], [[lieutenant governor of Indiana]] (2025–present)<ref name="Copenhaver"/>
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+
+'''Organizations'''
+*[[Turning Point Action]]<ref name="TPA"/>
+}}
+{{Endorsements box
+|title=Spencer Deery
+|width=50em
+|list=
+'''Statewide officials'''
+*[[Mitch Daniels]], former [[governor of Indiana]] (2005–2013)<ref>{{cite web |last=Bangert |first=Dave |title=As Trump lines up redistricting payback, Mitch Daniels comes to Sen. Deery's side|url=https://www.basedinlafayette.com/p/as-trump-lines-up-redistricting-payback?source=queue|work=Based in Lafayette |date=January 25, 2026}}</ref>
+
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE"/>
+*[[National Federation of Independent Business|National Federation of Independent Business Indiana PAC]]<ref name = NFIB/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+[[File:2026 IN SD-23 GOP primary results by county.svg|thumb|150px|Results by county:{{Collapsible list
+| title = {{legend|#E27F7F|Deery}}|{{legend|#D75D5D|60–70%}}}}{{Collapsible list
+| title = {{legend|#FF9A50|Copenhaver}}|{{legend|#FF9A50|50–60%}}|{{legend|#EE8E50|60–70%}}
+}}]]
+The Republican primary for this district was incredibly close with Paula Copenhaver be certified as the winner on August 10, 2026, over three months past the primary election date.<ref name=WRTV23>{{cite web|url=https://www.wrtv.com/news/local-news/recount-flips-indiana-senate-district-23-win-to-paula-copenhaver|first=Garrett|last=Bergquist|title=Recount flips Indiana Senate District 23 win to Paula Copenhaver|work=[[WRTV]]|date=August 10, 2026|access-date=August 10, 2026}}</ref><ref>{{cite web|url=https://fox59.com/news/politics/trump-backed-republican-candidate-wins-indiana-state-senate-district-23-race-after-recount/|first=Tyler|last=Haughn|title=Trump-backed Republican candidate wins Indiana State Senate District 23 race after recount|work=[[WXIN]]|date=August 10, 2026|access-date=August 10, 2026}}</ref> Initially, incumbent Senator [[Spencer Deery]] led by 3 votes.<ref>{{cite news |last1=Muñiz |first1=Leslie Bonilla |title=GOP Sen. Deery's lead firms up to 3 votes over Trump-backed challenger |url=https://indianacapitalchronicle.com/briefs/gop-sen-deerys-lead-firms-up-to-3-votes-over-trump-backed-challenger/ |access-date=13 May 2026 |work=[[Indiana Capital Chronicle]] |date=13 May 2026}}</ref> Indiana does not provide automatic recounts, but state law permits candidates to request one within fourteen days of the election.<ref>{{cite web |title=Recount laws in Indiana |url=https://ballotpedia.org/Recount_laws_in_Indiana |website=[[Ballotpedia]] |access-date=13 May 2026}}</ref> Copenhaver filed a recount petition on May 21, challenging the validity of ballots cast by 14 Democratic voters who publicly stated that they had requested a Republican primary ballot to vote for Deery.<ref>{{cite web|url=https://indianacitizen.org/gop-recounts-copenhaver-vogt-file-petitions-after-narrow-losses-in-indiana-senate-primary-races/|first=Marilyn|last=Odendahl|title=GOP RECOUNTS: Copenhaver, Vogt file petitions after narrow losses in Indiana Senate primary races|work=The Indiana Citizen|date=May 21, 2026|access-date=June 7, 2026}}</ref> Copenhaver's petition to challenge the voters was denied,<ref>{{cite web|url=https://www.wthr.com/article/news/local/indiana/senate-district-23-recount-challenge-moves-forward-after-key-commission-rulings-spencer-deery-paula-copenhaver/531-1e5b8a20-4d63-49cd-8d8b-ee7db8282d15|first=Emily|last=Longnecker|title=Indiana Senate District 23 recount challenge moves forward after key commission rulings|work=[[WTHR]]|date=August 10, 2026|access-date=August 10, 2026}}</ref> but in a later meeting the Indiana Recount Commission rejected 8 ballots for Deery and 2 for Copenhaver, based on either lack of signature of the county clerk or one or both set of initials from election judges, bringing the vote tally to 6,332 votes to 6,329 votes in Copenhaver's favor. Deery's lawyer says she plans to appeal to the [[Indiana Court of Appeals]].<ref name = WRTV23/> On September 10, the [[Indiana Supreme Court]] overturned the commission's decision to reject those 10 votes, citing a state statue that makes ballots legally countable despite errors by election officials. The court's decision ruled Deery as the winner.<ref>{{cite web|url=https://www.indystar.com/story/news/politics/2026/09/10/indiana-supreme-court-rules-deery-winner-in-recount-case/91694946007/|first=Cate|last=Charron|title=Indiana Supreme Court rules Deery winner in recount case|work=[[IndyStar]]|date=September 10, 2026|access-date=September 10, 2026}}</ref>
+
+{{Election box begin no change|title=District 23 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Spencer Deery]] (incumbent)|votes=6,337|percentage=50.01}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Paula Copenhaver|votes=6,334|percentage=49.99}}
+{{Election box total no change|votes=12,661|percentage=100.00}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*[[David Sanders (biologist)|David Sanders]], [[West Lafayette, Indiana|West Lafayette]] city council member and nominee for this district in [[2022 Indiana Senate election#District 23|2022]]<ref>{{cite web |last=Bangert|first=Dave |title=WL City Council member David Sanders plans another run for Indiana Senate seat|url=https://www.basedinlafayette.com/p/wl-city-council-member-david-sanders-8ff|work=Based in Lafayette|date=January 5, 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 23 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate= [[Spencer Deery]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=[[David Sanders (biologist)|David Sanders]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Independent|candidate=Joshua Brant|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 25 ==
+{{Infobox election
+| election_name = 25th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 25
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = 150x150px
+| image1 = File:Mike_Gaskill.jpg
+| candidate1 = [[Mike Gaskill]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Tamie Dixon-Tatum
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Mike Gaskill]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Mike Gaskill]] since 2022. Gaskill was elected with 64.1% of the vote in 2022. Gaskill voted for [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 63.2% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+===Republican primary===
+====Nominee====
+*[[Mike Gaskill]], incumbent state senator<ref name="ICC"/>
+
+====Eliminated in primary====
+*Katherine Callahan, small business owner<ref name="ICC_6"/>
+
+====Endorsements====
+{{Endorsements box
+|title=Mike Gaskill
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name="TrumpE"/>
+
+'''Statewide officials'''
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE"/>
+*[[National Federation of Independent Business|National Federation of Independent Business Indiana PAC]]<ref name = NFIB/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 25 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Mike Gaskill]] (incumbent)|votes=5,453|percentage=55.4}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Katherine Callahan|votes=4,394|percentage=44.6}}
+{{Election box total no change|votes=9,847|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Tamie Dixon-Tatum, office manager and perennial candidate<ref name="ICC_6"/>
+
+====Eliminated in primary====
+*Todd Shelton, small business owner<ref name="ICC_6"/>
+
+====Results====
+{{Election box begin no change|title=District 25 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Tamie Dixon-Tatum|votes=4,699|percentage=65.0}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Todd Shelton|votes=2,527|percentage=35.0}}
+{{Election box total no change|votes=7,226|percentage=100.0}}{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 25 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Mike Gaskill]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Tamie Dixon-Tatum|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 26 ==
+{{Infobox election
+| election_name = 26th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 26
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = 150x150px
+| image1 = File:Rep_Scott_Alexander.jpg
+| candidate1 = [[Scott Alexander (Indiana politician)|Scott Alexander]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Andrew Dale 
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Scott Alexander (Indiana politician)|Scott Alexander]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Scott Alexander (Indiana politician)|Scott Alexander]] since 2022. Alexander was elected with 61% of the vote in 2022. Alexander voted for [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 60.5% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*[[Scott Alexander (Indiana politician)|Scott Alexander]], incumbent state senator<ref>{{cite web |last= |first= |title=Alexander announces run for re-election to Indiana Senate seat|url=https://www.thestarpress.com/story/news/local/2025/12/24/republican-alexander-seeking-re-election-to-indiana-senate-seat/87906331007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z114545p001850c001850d00----v114545d--42--b--42--&gca-ft=183&gca-ds=sophi|work=[[The Star Press]] |date=December 24, 2025}}</ref>
+
+====Eliminated in primary====
+*Katherine Nunley-Kritsch, small business owner and candidate for this seat in [[2022 Indiana Senate election#District 26|2022]]<ref name="ICC_6"/>
+
+====Endorsements====
+{{Endorsements box
+|title=Scott Alexander
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name="TrumpE"/>
+
+'''Statewide officials'''
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE"/>
+*[[National Federation of Independent Business|National Federation of Independent Business Indiana PAC]]<ref name = NFIB/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 26 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Scott Alexander (Indiana politician)|Scott Alexander]] (incumbent)|votes=6,322|percentage=72.1}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Katherine Nunley-Kritsch|votes=2,450|percentage=27.9}}
+{{Election box total no change|votes=8,772|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Andrew Dale, chairman of [[Delaware County, Indiana|Delaware County]] Democratic party<ref>{{cite web |last= |first= |title=Democratic chairman Andrew Dale will seek Indiana Senate seat|url=https://www.thestarpress.com/story/news/politics/elections/2025/12/31/democrat-andrew-dale-will-run-for-indiana-senate-district-26-seat/87959882007/|work=[[The Star Press]] |date=December 31, 2025}}</ref>
+
+===Socialist Party of Indiana convention===
+====Nominee====
+*Tanya Pearson<ref>{{cite web |last=Hakim-Shabazz |first=Abdul |title=First Ballard, Now Brown: Talk of New Political Party Surfaces Again in Indianapolis|url=https://indypolitics.org/first-ballard-now-brown-talk-of-new-political-party-surfaces-again-in-indianapolis/|work=Indy Politics |date=March 16, 2026}}</ref> ''(no ballot or write-in access)''<ref>{{cite news |title=2026 Indiana General Election Candidate List |url=https://indianacitizen.org/2026-indiana-general-election-candidate-list/ |work=Indiana Citizen |access-date=October 13, 2026}}</ref><ref>{{cite web |title=2026 General Election Candidate List |url=https://www.in.gov/sos/elections/candidate-information/ |website=IN.gov |publisher=Indiana Secretary of State |access-date=October 13, 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 26 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Scott Alexander (Indiana politician)|Scott Alexander]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Andrew Dale|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 27 ==
+{{Infobox election
+| election_name = 27th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 27
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = 150x150px
+| image1 = File:Jeff_Raatz.jpg
+| candidate1 = [[Jeff Raatz]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Ron Itnyre 
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Jeff Raatz]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Jeff Raatz]] since 2014. Raatz was re-elected with 71.2% of the vote in 2022. Raatz voted for [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 70.9% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*[[Jeff Raatz]], incumbent state senator<ref name="ICC_6"/>
+
+====Eliminated in primary====
+*Anthony Lee Jones, retail worker<ref name="ICC_6"/><ref>{{Cite web |last=Jones |first=Anthony Lee |date=February 2, 2026 |title=Statement of Economic Interest of Anthony Lee Jones |url=https://iga.in.gov/publications/statement_economic_interest/Jones,-Anthony-Lee.pdf |website=Indiana General Assembly}}</ref>
+
+====Endorsements====
+{{Endorsements box
+|title=Jeff Raatz
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name="TrumpE"/>
+
+'''Statewide officials'''
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE"/>
+*[[National Federation of Independent Business|National Federation of Independent Business Indiana PAC]]<ref name = NFIB/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 27 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Jeff Raatz]] (incumbent)|votes=9,329|percentage=69.3}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Anthony Lee Jones|votes=4,128|percentage=30.7}}
+{{Election box total no change|votes=13,457|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Ron Itnyre, professor at [[Indiana University-East]]<ref>{{cite web |last=Itnyre|first=Ron |title=Dr. Ron Itnyre announces candidacy for Indiana State Senate |url=https://www.thecouriertimes.com/government/dr-ron-itnyre-announces-candidacy-for-indiana-state-senate/article_0da1dcde-96ee-5cea-870c-599f30d02c0c.html|work=The Courier Times |date=February 6, 2026}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 27 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Jeff Raatz]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Ron Itnyre|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 29 ==
+{{Infobox election
+| election_name = 29th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 29
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = 150x150px
+| image1 = 3x4.svg
+| candidate1 = Kristina Moorhead
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = File:John_Ruckelshaus.jpg
+| candidate2 = [[John Ruckelshaus]]
+| party2 = Republican Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[J. D. Ford]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Democrat [[J. D. Ford]] since 2018. Ford was re-elected with 51.7% of the vote in 2022. Ford announced he is choosing to run for {{ushr|in|5}} leaving this seat open.<ref name="Ford2" /> Kamala Harris won this district with 56.3% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Democratic primary===
+====Nominee====
+*Kristina Moorhead, health advocate<ref>{{cite web|title=Moorhead announces campaign for Indiana Senate District 29 |url=https://readthereporter.com/moorhead-announces-campaign-for-indiana-senate-district-29/|work=Hamilton County Reporter |date=January 20, 2026}}</ref>
+
+====Eliminated in primary====
+*David W. Greene, pastor<ref name=Indy>{{cite web |last=Allen |first=Jake |title=Indy has 3 open State Senate seats. Here's who has filed to run so far|url=https://www.indystar.com/story/news/politics/2026/01/22/indianapolis-state-senate-district-29-31-46-candidates-2026-andrea-hunley-kyle-walker/88263433007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z11xx01p118550c118550d00----v11xx01d--60--b--60--&gca-ft=201&gca-ds=sophi|work=[[The Indianapolis Star]] |date=January 22, 2026}}</ref>
+*Demetrice Hicks, [[Pike Township, Marion County, Indiana|Pike Township]] board member<ref>{{cite web|title=Hicks announces candidacy for District 29 Senate seat |url=https://youarecurrent.com/2026/01/22/hicks-announces-candidacy-for-district-29-senate-seat/|work=Current Publishing |date=January 22, 2026}}</ref>
+*Kevin Short, healthcare worker and candidate for [[2020 Indiana House of Representatives election#District 40|House District 40 in 2020]]<ref name="ICC_6"/>
+
+====Declined====
+*[[J. D. Ford]], incumbent state senator ''([[2026 United States House of Representatives elections in Indiana#District 5|running for U.S. House for 5th district]])<ref name="Ford2"/>''
+
+====Endorsements====
+{{Endorsements box
+|title=Demetrice Hicks
+|width=50em
+|list=
+'''State legislators'''
+*[[Renee Pack]], state representative from the 92nd district (2020–present)<ref name=HicksEndorse>{{cite web |title=Three state representatives endorse Hicks for State Senate |url=https://readthereporter.com/three-state-representatives-endorse-hicks-for-state-senate/|work=Hamilton County Reporter|date=February 13, 2026}}</ref>
+*[[Cherrish Pryor]], state representative from the 94th district (2008–present)<ref name=HicksEndorse />
+*[[Robin Shackleford]], state representative from the 98th district (2012–present)<ref name=HicksEndorse />
+}}
+
+====Results====
+{{Election box begin no change|title=District 29 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Kristina Moorhead|votes=5,385|percentage=51.1}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Demetrice Hicks|votes=2,702|percentage=25.7}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=David W. Greene|votes=2,155|percentage=20.5}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Kevin Short|votes=286|percentage=4.7}}
+{{Election box total no change|votes=10,528|percentage=100.0}}{{Election box end}}
+
+===Republican primary===
+====Nominee====
+*[[John Ruckelshaus]], former state senator for the 30th district (2016–2020)<ref>{{cite web |last=Davies|first=Tom|title=Indiana candidate filings start amid Republican conflict, Democratic optimism|url=https://indianacapitalchronicle.com/2026/01/08/indiana-candidate-filings-start-amid-republican-conflict-democratic-optimism/|work=[[States Newsroom|Indiana Capital Chronicle]] |date=January 8, 2026}}</ref>
+
+====Eliminated in primary====
+*[[Mike Delph]], former state senator for this district (2005–2018)<ref name=ICC_5>{{cite web |last=Davies|first=Tom|title=Surprise US House candidate filing joins GOP Indiana Senate battles as key primaries|url=https://indianacapitalchronicle.com/2026/02/06/surprise-us-house-candidate-filing-joins-gop-indiana-senate-battles-as-key-primaries/|work=[[States Newsroom|Indiana Capital Chronicle]] |date=February 6, 2026}}</ref>
+*V. Roni Ford, former regional deputy director for [[United States Senate|U.S. senator]] [[Todd Young]] and former [[Metropolitan School District of Pike Township]] member<ref name="Indy"/>
+
+====Endorsements====
+{{Endorsements box
+|title=Mike Delph
+|width=50em
+|list=
+'''Statewide officials'''
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+*[[Todd Rokita]], [[Indiana Attorney General|attorney general of Indiana]] (2021–present) and former {{ushr|in|4|IN-04}} (2011–2019)<ref name="SD-29_Star">{{cite web |last=Allen |first=Jake |title=Former GOP lawmakers are hoping for a do over as they battle in this swing Senate district|url=https://www.indystar.com/story/news/politics/2026/04/15/indiana-state-senate-district-29-carmel-zionsville-election-candidates-mike-delph/89503686007/|work=[[The Indianapolis Star]] |date=April 15, 2026}}</ref>
+
+'''Individuals'''
+*[[James Bopp|Jim Bopp]], lawyer and [[Indiana University]] trustee<ref name="SD-29_Star"/>
+}}
+{{Endorsements box
+|title=John Ruckelshaus
+|width=50em
+|list=
+'''Statewide officials'''
+*[[Mitch Daniels]], former [[governor of Indiana]] (2005–2013)<ref name="SD-29_Star"/>
+
+'''Organizations'''
+*Indiana Chamber of Commerce<ref name="SD-29_Star"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 29 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[John Ruckelshaus]]|votes=3,334|percentage=49.1}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Mike Delph]]|votes=2,946|percentage=43.4}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=V. Roni Ford|votes=512|percentage=7.5}}
+{{Election box total no change|votes=6,792|percentage=100.0}}{{Election box end}}
+
+===General election===
+==== Post-primary endorsements ====
+{{Endorsements box
+|title=John Ruckelshaus
+|width=50em
+|list=
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE26"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 29 election}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Kristina Moorhead|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[John Ruckelshaus]]|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 31 ==
+{{Infobox election
+| election_name = 31st district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 31
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = Juanita Albright
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Kerry Forestal
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Kyle Walker (politician)|Kyle Walker]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Kyle Walker (politician)|Kyle Walker]] since 2020. Walker was re-elected with 55.4% of the vote in 2022. He announced he would not seek reelection due to his opposition of [[2025 Indiana redistricting|redistricting]].<ref name="ir"/> Kamala Harris won this district with 50.4% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*Juanita Albright, doctor and [[Hamilton Southeastern Schools]] Board of Trustees president<ref>{{cite web |title=Albright announces bid for Senate District 31|url=https://youarecurrent.com/2025/12/04/albright-announces-bid-for-senate-district-31/|work=Current Publishing |date=December 4, 2025}}</ref>
+
+====Eliminated in primary====
+*Tiffanie Ditlevson, [[Fishers, Indiana|Fishers]] city councilor<ref>{{cite web |title=Ditlevson files for Senate District 31 Republican primary |url=https://youarecurrent.com/2026/01/15/ditlevson-files-for-senate-district-31-republican-primary/|work=Current Publishing |date=January 15, 2026}}</ref>
+*Travis Hankins, businessman, candidate for [[Indiana's 9th congressional district]] in [[2010 United States House of Representatives elections in Indiana#District 9|2010]], and candidate for [[Indiana's 6th congressional district]] in [[2012 United States House of Representatives elections in Indiana#District 6|2012]]<ref name="ICC_2"/>
+*Jan Kepley Keefer, attorney<ref name="ICC_6"/>
+
+====Declined====
+*[[Kyle Walker (politician)|Kyle Walker]], incumbent state senator<ref name="ir"/>
+
+====Endorsements====
+{{Endorsements box
+|title=Juanita Albright
+|width=50em
+|list=
+'''U.S. senators'''
+*[[Jim Banks]], [[Indiana]] (2025–present)<ref>{{cite web |last=Lannan|first=Larry|title=Banks endorses Albright in crowded Senate District 31 Republican primary|url=https://www.larryinfishers.com/2026/03/16/banks-endorses-albright-in-crowded-senate-district-31-republican-primary/|work=LarryInFishers |date=March 16, 2026}}</ref>
+
+'''Statewide officials'''
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+
+'''Organizations'''
+*[[Americans for Prosperity]]<ref name="AFP"/>
+*Indiana Chamber of Commerce<ref name="Current31"/>
+*[[National Right to Life Committee|Indiana Right to Life]]<ref name="Current31">{{cite web |last=Kheiry |first=Leila|title=Senate District 31 primary a crowded field |url=https://youarecurrent.com/2026/03/25/senate-district-31-primary-a-crowded-field/|work=Current Publishing|date=March 25, 2026}}</ref>
+*[[Indiana State Police]] Alliance<ref>{{cite web |last=Lannan|first=Larry|title=Indiana State Police Alliance Endorses Albright in Senate District 31 Race|url=https://www.larryinfishers.com/2026/03/09/indiana-state-police-alliance-endorses-albright-in-senate-district-31-race/|work=LarryInFishers |date=March 9, 2026}}</ref>
+}}
+{{Endorsements box
+|title=Tiffanie Ditlevson
+|width=50em
+|list=
+'''Local officials'''
+*Scott Fadness, mayor of [[Fishers, Indiana|Fishers]] (2015–present)<ref>{{cite web |title=Fishers Mayor Scott Fadness endorses Tiffanie Ditlevson for State Senate|url=https://readthereporter.com/fishers-mayor-scott-fadness-endorses-tiffanie-ditlevson-for-state-senate/|work=Hamilton County Reporter|date=March 13, 2026}}</ref>
+}}
+
+====Results====
+{{Election box begin no change|title=District 31 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=Juanita Albright|votes=3,516|percentage=37.7}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Tiffanie Ditlevson|votes=2,332|percentage=25.0}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Travis Hankins|votes=1,781|percentage=19.1}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Jan Kepley Keefer|votes=1,699|percentage=18.2}}
+{{Election box total no change|votes=9,328|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Kerry Forestal, [[Marion County, Indiana|Marion County]] sheriff<ref>{{cite web |last=Kelly|first=Niki|title=Marion County sheriff to run for open state Indiana Senate seat|url=https://indianacapitalchronicle.com/briefs/marion-county-sheriff-to-run-for-open-state-indiana-senate-seat/|work=Indiana Capital Chronicle |date=December 16, 2025}}</ref>
+
+====Eliminated in primary====
+*Andrew Dezelan, former [[Indiana Senate|Indiana State Senate]] staffer<ref name="ICC_5"/>
+*Lasima Packett, community advocate and veteran<ref>{{cite web |title=Army Veteran Lasima Packett announces candidacy for Indiana State Senate District 31 |url=https://readthereporter.com/army-veteran-lasima-packett-announces-candidacy-for-indiana-state-senate-district-31/|work=Hamilton County Reporter |date=December 23, 2025}}</ref>
+*Catherine Torzewski, realtor and small business owner<ref>{{cite web|last=Smith|first=Casey|title=Fishers realtor Catherine Torzewski becomes latest candidate in open Indiana Senate race|url=https://indianacapitalchronicle.com/briefs/fishers-realtor-catherine-torzewski-becomes-second-candidate-in-open-indiana-senate-race/|work=Indiana Capital Chronicle |date=December 22, 2025}}</ref>
+
+====Endorsements====
+{{Endorsements box
+|title=Lasima Packett
+|width=50em
+|list=
+'''State legislators'''
+*[[Cherrish Pryor]], state representative from the 94th district (2008–present)<ref name="Current31"/>
+*[[Robin Shackleford]], state representative from the 98th district (2012–present)<ref name="Current31"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 31 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Kerry Forestal|votes=4,153|percentage=37.7}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Catherine Torzewski|votes=3,909|percentage=35.5}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Lasima Packett|votes=1,805|percentage=16.4}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Andrew Dezelan|votes=1,141|percentage=10.4}}
+{{Election box total no change|votes=11,008|percentage=100.0}}{{Election box end}}
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 31 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Juanita Albright|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Kerry Forestal|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 38 ==
+{{Infobox election
+| election_name = 38th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 38
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 181st Intelligence Wing's 9-11 Memorial 5k Run Greg Goode (cropped).jpg
+| candidate1 = [[Greg Goode]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Kacey Blundell
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Greg Goode]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Greg Goode]] since 2023. In 2023, Goode was appointed to the [[Indiana Senate]] after [[Jon Ford (American politician)|Jon Ford]], resigned.<ref name="new">{{cite news |access-date=January 9, 2024 |date=October 9, 2023 |author=Kelly, Niki |work=[[Indiana Capital Chronicle]] |url=https://indianacapitalchronicle.com/briefs/new-senator-chosen-in-caucus/ |title=New senator chosen in caucus}}</ref> Goode voted against [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 63.1% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*[[Greg Goode]], incumbent state senator<ref name="ICC_2"/>
+
+====Eliminated in primary====
+*Alexandra Wilson, network engineer<ref name="ICC_6"/>
+*Brenda Wilson, [[Vigo County]] council member<ref>{{cite web |title=Vigo council member files for GOP primary against state Sen. Goode|url=https://www.tribstar.com/news/local_news/vigo-council-member-files-for-gop-primary-against-state-sen-goode/article_c3e7dbc0-5122-4d84-80b9-f8b2c9d5ecae.html|work=[[Tribune-Star]] |date=January 23, 2026}}</ref>
+
+====Endorsements====
+{{Endorsements box
+|title=Greg Goode
+|width=50em
+|list=
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE"/>
+*[[National Federation of Independent Business|National Federation of Independent Business Indiana PAC]]<ref name = NFIB/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+}}
+{{Endorsements box
+|title=Brenda Wilson
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name="Trump_1/28">{{cite web |last=Hanson |first=Austin |title=President Trump endorses candidate running against Indiana senator who voted no on redistricting |url=https://fox59.com/news/president-trump-endorses-candidate-running-against-indiana-senator-who-voted-no-on-redistricting/ |work=[[WXIN|Fox 59]] |date=January 27, 2026 |access-date=January 28, 2026 |archive-url=https://web.archive.org/web/20260129051416/https://fox59.com/news/president-trump-endorses-candidate-running-against-indiana-senator-who-voted-no-on-redistricting/ |archive-date=January 29, 2026 |url-status=dead}}</ref>
+
+'''U.S. senators'''
+*[[Jim Banks]], [[Indiana]] (2025–present)<ref name="WH_meeting"/>
+
+'''U.S. representatives'''
+*[[Erin Houchin]], {{ushr|IN|9|IN-9}} (2023–present)<ref name=WH_meeting/>
+
+'''Statewide officials'''
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+
+'''Individuals'''
+*[[James Bopp|Jim Bopp]], lawyer and [[Indiana University]] trustee<ref>{{cite web |last=Davies |first=Tom |title=Dual Wilson candidates tangle Trump backed challenge to Republican senator|url=https://indianacapitalchronicle.com/2026/02/25/dual-wilson-candidates-tangle-trump-backed-challenge-to-republican-senator/|work=[[States Newsroom|Indiana Capital Chronicle]] |date=February 25, 2026}}</ref>
+
+'''Organizations'''
+*[[Turning Point Action]]<ref name="TPA"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 38 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Greg Goode]] (incumbent)|votes=6,631|percentage=53.5}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Brenda Wilson|votes=4,471|percentage=36.1}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Alexandra Wilson|votes=1,289|percentage=10.4}}
+{{Election box total no change|votes=12,391|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Kacey Blundell, social worker<ref>{{cite web |last=Yousif|first=Keri|title=Meet the Candidates: Kacey Blundell, State Senate – District 38|url=https://terrehautevice.com/2025/11/13/meet-the-candidates-kacey-blundell-state-senate-district-38/|work=[[Tribune-Star]] |date=November 13, 2025}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 38 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Greg Goode]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Kacey Blundell|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 39 ==
+{{Infobox election
+| election_name = 39th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 39
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = [[Jeff Ellington]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Eric Bassler]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Eric Bassler]] since 2014. Bassler was re-elected unopposed in 2022. Bassler voted against [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> In July 2025, Bassler announced he would not be seeking reelection.<ref name="Bassler2" /> Donald Trump won this district with 76.9% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*[[Jeff Ellington]], former state representative for the 62nd district (2015–2022)<ref name=FormerLawmakers>{{cite web |last=Davies |first=Tom |title=Former lawmakers seek Statehouse comebacks in open races|url=https://pro.stateaffairs.com/in/elections/ellington-young-return-indiana-statehouse|work=State Affairs |date=September 19, 2025}}</ref>
+
+====Eliminated in primary====
+*Tanner Bouchie, attorney<ref>{{cite web |last=Davies|first=Tom |title=Lawyer starts possible primary challenge to Republican Senator Bassler |url=https://pro.stateaffairs.com/in/elections/indiana-senate-republican-bassler-bouchie|work=State Affairs |date=July 9, 2025}}</ref>
+*Kristi Risk, governmental affairs director for [[lieutenant governor of Indiana]] and candidate for [[IN-8]] in [[2010 United States House of Representatives elections in Indiana#District 8|2010]], [[2012 United States House of Representatives elections in Indiana#District 8|2012]], and [[2024 United States House of Representatives elections in Indiana#District 8|2024]]<ref>{{cite web |title=Reflecting on 2025: A Call for Servant Leadership in District 39 |url=https://www.suncommercial.com/gcdailyworld/news/article_48a46cfc-786a-5fd4-92c6-8d1a0e339a4c.html|work=[[Greene County Daily World]] |date=December 29, 2025}}</ref>
+
+====Declined====
+*[[Eric Bassler]], incumbent state senator<ref name="Bassler2" />
+
+====Endorsements====
+{{Endorsements box
+|title=Jeff Ellington
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name=Trump_Hill/>
+
+'''U.S. senators'''
+*[[Jim Banks]], [[Indiana]] (2025–present)<ref name="WH_meeting"/>
+
+'''U.S. representatives'''
+*[[Erin Houchin]], {{ushr|IN|9|IN-9}} (2023–present)<ref name=WH_meeting/>
+
+'''Statewide officials'''
+*[[Todd Rokita]], [[Indiana Attorney General|attorney general of Indiana]] (2021–present) and former {{ushr|in|4|IN-04}} (2011–2019)<ref>{{cite web |title=Indiana Attorney General Todd Rokita endorses Jeff Ellington|url=https://www.sullivan-times.com/news/indiana-attorney-general-todd-rokita-endorses-jeff-ellington/article_9bf79e23-97a3-503f-b8fa-7468b12266f6.html|work=Sullivan Daily Times |date=August 6, 2025}}</ref>
+
+'''Individuals'''
+*[[James Bopp|Jim Bopp]], lawyer and [[Indiana University]] trustee<ref name="Ellington">{{cite web |title=Indiana Right to Life, Jim Bopp and Indiana Family Action endorse Jeff Ellington|url=https://www.sullivan-times.com/news/indiana-right-to-life-jim-bopp-and-indiana-family-action-endorse-jeff-ellington/article_085fef33-168d-5d2c-a6eb-78923f7d5cad.html|work=Sullivan Daily Times |date=March 20, 2026}}</ref>
+
+'''Organizations'''
+*[[National Right to Life Committee|Indiana Right to Life]] ''(co-endorsement with Risk)''<ref name=Ellington/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+*[[Turning Point Action]]<ref name="TPA"/>
+}}
+{{Endorsements box
+|title=Kristi Risk
+|width=50em
+|list=
+'''State legislators'''
+*[[Ryan Mishler]], state senator from the 9th district (2004–present)<ref>{{cite web |title= Risk endorsed by Mishler|url=https://www.sullivan-times.com/news/risk-endorsed-by-mishler/article_d9304822-7b92-51c4-9265-85994015e699.html|work=Sullivan Daily Times |date=March 20, 2026}}</ref>
+
+'''Organizations'''
+*[[American Family Association]]<ref>{{cite web |title=Indiana State Senate District 39 Candidate Kristi Risk Earns American Family Association Endorsement|url=https://wjts.tv/2026/03/indiana-state-senate-district-39-candidate-kristi-risk-earns-american-family-association-endorsement/|work=WJTS |date=April 28, 2026}}</ref>
+*Indiana Chamber of Commerce<ref>{{cite web |title=Indiana Chamber of Commerce endorses Kristi Risk for State Senate District 39|url=https://www.sullivan-times.com/news/indiana-chamber-of-commerce-endorses-kristi-risk-for-state-senate-district-39/article_42d67c67-efcc-5ab0-96b9-66a88f0c9903.html|work=Sullivan Daily Times |date=March 24, 2026}}</ref>
+*[[National Right to Life Committee|Indiana Right to Life]] ''(co-endorsement with Ellington)''<ref>{{cite web |title= Risk endorsed by Indiana Right to Life |url=https://www.suncommercial.com/gcdailyworld/article_2388705c-1e2c-5469-9625-0795400aa7f0.html|work=[[Greene County Daily World]] |date=March 20, 2026}}</ref>
+}}
+
+====Results====
+{{Election box begin no change|title=District 39 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Jeff Ellington]]|votes=7,940|percentage=46.2}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Kristi Risk|votes=5,377|percentage=31.3}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Tanner Bouchie|votes=3,865|percentage=22.5}}
+{{Election box total no change|votes=17,182|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Withdrew====
+*Joseph Baughman, autoworker<ref name="ICC_6"/>
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 39 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Jeff Ellington]]|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 41 ==
+{{Infobox election
+| election_name = 41st district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 41
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = Representative Michelle Davis (cropped).jpg
+| candidate1 = [[Michelle Davis (politician)|Michelle Davis]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Ross Thomas 
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Greg Walker (politician)|Greg Walker]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Greg Walker (politician)|Greg Walker]] since 2006. Walker was re-elected with 67.8% of the vote in 2022. In August 2025, Walker announced he would not run for reelection; however, he reversed his decision in January 2026 and ran for reelection. He cited the political turmoil from [[2025 Indiana redistricting|redistricting]] as his reason to rejoin the race.<ref name=Walker>{{cite web |last=East |first=Andy |title=Walker will not seek reelection to state Senate seat |url=https://www.therepublic.com/2025/08/12/walker-will-not-seek-reelection-to-state-senate-seat/|work=[[The Republic (Columbus, Indiana)|The Republic]] |date=August 12, 2025}}</ref><ref name=Walker_2>{{cite web |last=Davies |first=Tom |title=Redistricting foe Sen. Greg Walker changes mind, says he'll seek reelection|url=https://indianacapitalchronicle.com/2026/01/07/redistricting-foe-sen-greg-walker-changes-mind-says-hell-seek-reelection/|work=Indiana Capital Chronicle |date=January 7, 2026}}</ref> Walker voted against [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 65.3% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*[[Michelle Davis (politician)|Michelle Davis]], state representative for the 58th district (2020–present)<ref name="DavisEntersRace">{{cite web |last1=Crenshaw |first1=Noah |title=State Rep. Davis to seek Senate District 41 seat next year |url=https://dailyjournal.net/2025/08/21/state-rep-davis-to-seek-senate-district-41-seat-next-year/ |website=Daily Journal |access-date=August 21, 2025 |date=August 21, 2025}}</ref>
+
+====Eliminated in primary====
+*[[Greg Walker (politician)|Greg Walker]], incumbent state senator<ref name="Walker_2"/>
+
+====Declined====
+*[[Greg Pence]], former [[U.S. representative]] for {{ushr|IN|6}} (2019–2025)<ref name="Walker"/>
+*[[Milo E. Smith|Milo Smith]], former state representative for the 59th district (2006–2018)<ref name="Walker"/><ref name="FormerLawmakers"/>
+
+====Endorsements====
+{{Endorsements box
+|title=Michelle Davis
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref>{{cite web |last=Davies |first=Tom |title=Trump posts endorsement of Republican challenger to Indiana redistricting foe |url=https://indianacapitalchronicle.com/briefs/trump-posts-endorsement-of-republican-challenger-to-indiana-redistricting-foe/|work=[[States Newsroom|Indiana Capital Chronicle]] |date=January 26, 2026}}</ref>
+
+'''U.S. senators'''
+*[[Jim Banks]], [[Indiana]] (2025–present)<ref>{{cite web |last=Dwyer|first=Kayla|title=U.S. Sen. Jim Banks gets involved in Statehouse primaries|url=https://www.indystar.com/story/news/politics/2026/01/09/u-s-sen-jim-banks-gets-involved-in-statehouse-gop-primaries/88081414007|work=[[Indianapolis Star]] |date=January 9, 2026}}</ref>
+
+'''U.S. representatives'''
+*[[Erin Houchin]], {{ushr|IN|9|IN-9}} (2023–present)<ref name=WH_meeting/>
+
+'''Statewide officials'''
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+*[[Daniel Elliott (Indiana politician)|Daniel Elliott]], [[Indiana state treasurer]] (2023–present)<ref name="auto"/>
+
+'''State legislators'''
+*[[Joanna King]], state representative for the 40th district (2020–present)<ref name="DavisEntersRace"/>
+*[[Julie McGuire]], state representative for the 93rd district (2022–present)<ref name="DavisEntersRace"/>
+
+'''Organizations'''
+*[[Americans for Prosperity]]<ref name="AFP"/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+*[[Turning Point Action]]<ref name="TPA"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 41 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Michelle Davis (politician)|Michelle Davis]]|votes=7,314|percentage=58.8}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Greg Walker (politician)|Greg Walker]] (incumbent)|votes=5,134|percentage=41.2}}
+{{Election box total no change|votes=12,448|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Ross Thomas, attorney, chairman of the [[Bartholomew County]] Democratic Party, candidate for this seat in [[2018 Indiana Senate election#District 41|2018]], and candidate for Indiana House District 59 in [[2022 Indiana House of Representatives election#District 59|2022]] and [[2024 Indiana House of Representatives election#District 59|2024]]<ref name="ICC"/>
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 41 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Michelle Davis (politician)|Michelle Davis]]|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Ross Thomas|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 43 ==
+{{Infobox election
+| election_name = 43rd district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 43
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = [[Randy Maxwell]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Byron Holland 
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Randy Maxwell]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Randy Maxwell]] since 2023. In September 2023, Maxwell won a caucus held to appoint a new state senator for the 43rd district, garnering 56 of the 80 votes available.<ref name=WSCH>{{cite web |last=Thayer|first=Travis|title=Randy Maxwell Wins Senate District 43 Caucus|url=https://www.eaglecountryonline.com/news/local-news/senate-district-43-caucus/|work=[[WSCH]]|date=September 12, 2023}}</ref> Maxwell voted for [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 75.3% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Declared====
+*[[Randy Maxwell]], incumbent state senator<ref name="ICC"/>
+
+==== Eliminated in primary ====
+*Joe Volk, farmer and small business owner<ref>{{cite web |title=Slate of candidates announced by election office |url=https://www.madisoncourier.com/north_vernon/slate-of-candidates-announced-by-election-office/article_07edcf5d-7f76-5cd2-a967-acdfa4eb4060.html|work=[[Madison Courier]] |date=February 6, 2026}}</ref>
+
+====Endorsements====
+{{Endorsements box
+|title=Randy Maxwell
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name="TrumpE"/>
+
+'''Statewide officials'''
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+
+'''Organizations'''
+*[[National Federation of Independent Business|National Federation of Independent Business Indiana PAC]]<ref name = NFIB/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 43 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Randy Maxwell]] (incumbent)|votes=7,874|percentage=60.1}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Joe Volk|votes=5,134|percentage=39.9}}
+{{Election box total no change|votes=13,108|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Byron Holland<ref name="CountyCandidates"/>
+
+===General election===
+==== Post-primary endorsements ====
+{{Endorsements box
+|title=Randy Maxwell
+|width=50em
+|list=
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE26"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 43 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Randy Maxwell]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Byron Holland|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 45 ==
+{{Infobox election
+| election_name = 45th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 45
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = File:Chris Garten.jpg
+| candidate1 = [[Chris Garten]] 
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| candidate2 = Nick Marshall
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Chris Garten]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Chris Garten]] since 2018. Garten was re-elected with 62.1% of the vote in 2022. Garten voted for [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 58.8% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*[[Chris Garten]], incumbent state senator<ref name="ICC_6"/>
+
+====Endorsements====
+{{Endorsements box
+|title=Chris Garten
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name="TrumpE"/>
+}}
+
+===Democratic primary===
+====Nominee====
+*Nick Marshall, foster care advocate and nominee for this district in [[2022 Indiana Senate election#District 45|2022]]<ref>{{cite web |title=Bring It On! – November 17, 2025: Nick Marshall, Candidate for Indiana State Senate|url=https://wfhb.org/bring-it-on-november-17-2025-nick-marshall-candidate-for-indiana-state-senate/|work=[[WFHB]] |date=November 17, 2025}}</ref>
+
+===Libertarian convention===
+====Nominee====
+*Larry Mahaney<ref>{{cite web |last=Hakim-Shabazz|first=Abdul |title=Libertarian Party of Indiana Nominates 2026 Slate, Focuses on Ballot Access |url=https://indypolitics.org/libertarian-party-of-indiana-nominates-2026-slate-focuses-on-ballot-access/|work=Indy Politics |date=March 21, 2026}}</ref>
+
+===General election===
+==== Post-primary endorsements ====
+{{Endorsements box
+|title=Chris Garten
+|width=50em
+|list=
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE26"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 45 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Chris Garten]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Nick Marshall|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Libertarian Party (United States)|candidate=Larry Mahaney|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 46 ==
+{{Infobox election
+| election_name = 46th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 46
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = Allissa Impink
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = 
+| party2 = 
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Andrea Hunley]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+
+The district has been represented by Democrat [[Andrea Hunley]] since 2022. Hunley was elected with 72.9% of the vote in 2022. She announced she would not seek reelection.<ref name="Hunley2" /> Kamala Harris won this district with 69.9% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Democratic primary===
+====Nominee====
+*Allissa Impink, [[Indianapolis Public Schools]] board member<ref>{{cite web |last=Pak-Harvey |first=Amelia |title=IPS school board member Allissa Impink announces run for Senate District 46|url=https://www.chalkbeat.org/indiana/2026/01/16/ips-school-board-member-allissa-impink-announces-run-for-indiana-senate/|work=[[Chalkbeat]] |date=January 16, 2026}}</ref>
+
+====Eliminated in primary====
+*Sam Glynn<ref name="ICC_6"/>
+*Clif Marsiglio, activist, candidate for lieutenant governor in [[2024 Indiana gubernatorial election#Lieutenant governor selection 2|2024]], and candidate for Indianapolis mayor in [[2023 Indianapolis mayoral election#Democratic primary|2023]]<ref name="Indy"/>
+
+====Declined====
+*[[Andrea Hunley]], incumbent state senator<ref name="Hunley2"/>
+
+====Endorsements====
+{{Endorsements box
+|title=Allissa Impink
+|width=50em
+|list=
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 46 Democratic primary}}
+{{Election box winning candidate with party link no change|party=Democratic Party (United States)|candidate=Allissa Impink|votes=7,865|percentage=68.5}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Clif Marsiglio|votes=2,243|percentage=19.5}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Sam Glynn|votes=1,381|percentage=12.0}}
+{{Election box total no change|votes=11,489|percentage=100.0}}{{Election box end}}
+
+== District 47 ==
+{{Infobox election
+| election_name = 47th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 47
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = [[Gary Byrne (politician)|Gary Byrne]] 
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Ethan Sweetland-May
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Gary Byrne (politician)|Gary Byrne]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Gary Byrne (politician)|Gary Byrne]] since 2022. Byrne was elected with 66.8% of the vote in 2022. Byrne voted for [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 65.7% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*[[Gary Byrne (politician)|Gary Byrne]], incumbent state senator<ref name="ICC"/>
+
+====Endorsements====
+{{Endorsements box
+|title=Gary Byrne
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name="TrumpE"/>
+}}
+
+===Democratic primary===
+====Nominee====
+*Ethan Sweetland-May, account executive<ref name="CountyCandidates"/>
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 47 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Gary Byrne (politician)|Gary Byrne]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Ethan Sweetland-May|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 48 ==
+{{Infobox election
+| election_name = 48th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 48
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = 
+| candidate1 = [[Daryl Schmitt]] 
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Brad Hochgesang 
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Daryl Schmitt]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Daryl Schmitt]] since 2024. After [[Mark Messmer]] was elected as the [[United States House of Representatives|U.S. representative]] for [[Indiana's 8th congressional district]], Daryl Schmitt was chosen to replace him.<ref>{{Cite web |title=Schmitt sworn in as Senate District 48 state senator |url=https://www.indianasenaterepublicans.com/schmitt-sworn-in-as-senate-district-48-state-senator |access-date=2025-02-10 |website=Indiana Senate Republicans}}</ref> Schmitt voted for [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 71.3% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*[[Daryl Schmitt]], incumbent state senator<ref name="ICC"/>
+
+====Endorsements====
+{{Endorsements box
+|title=Daryl Schmitt
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name="TrumpE"/>
+}}
+
+===Democratic primary===
+====Nominee====
+*Brad Hochgesang, software engineer<ref name="ICC_6"/>
+
+====Results====
+{{Election box begin no change|title=District 49 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Daryl Schmitt]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Brad Hochgesang|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== District 49 ==
+{{Infobox election
+| election_name = 49th district election
+| country = Indiana
+| type = presidential
+| ongoing = yes
+| previous_election = 2022 Indiana State Senate election#District 49
+| previous_year = 2022
+| election_date = <!--Don't need election date in section infoboxes when the date is the same as in the article's main infobox.-->
+| next_election = 2030 Indiana State Senate election
+| next_year = 2030
+| image_size = x150px
+| image1 = File:Jim_Tomes.jpg
+| candidate1 = [[Jim Tomes]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| candidate2 = Cindi Clayton 
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 
+| map_size = 
+| map_caption = 
+| title = State senator
+| before_election = [[Jim Tomes]]
+| before_party = Republican Party (United States)
+| after_election = 
+| after_party = 
+}}
+The district has been represented by Republican [[Jim Tomes]] since 2010. Tomes was re-elected unopposed in 2022. Tomes voted for [[2025 Indiana redistricting|redistricting]].<ref name="RED"/> Donald Trump won this district with 60.2% of the vote in the [[2024 United States presidential election in Indiana|2024 presidential election]].<ref name="DRA" />
+
+===Republican primary===
+====Nominee====
+*[[Jim Tomes]], incumbent state senator<ref name="ICC"/>
+
+====Eliminated in primary====
+*Brandi Durham Pugh<ref>{{cite web |last=Jagielo |first=Tim |title=Tomes, Hostettler face new challengers |url=https://news.wnin.org/2026-02-06/tomes-hostettler-face-new-challengers|work=[[WNIN (TV)|WNIN]] |date=February 6, 2026}}</ref>
+====Endorsements====
+{{Endorsements box
+|title=Jim Tomes
+|width=50em
+|list=
+'''Executive branch officials'''
+*[[Donald Trump]], [[president of the United States]] (2017–2021, 2025–present)<ref name="TrumpE"/>
+
+'''Statewide officials'''
+*[[Mike Braun]], [[governor of Indiana]] (2025–present) and former [[United States Senate|senator]] (2019–2025)<ref name="Braun"/>
+
+'''Organizations'''
+*[[American Farm Bureau Federation#List of state Farm Bureaus|Indiana Farm Bureau AgELECT PAC]]<ref name="INFBE"/>
+*[[National Federation of Independent Business|National Federation of Independent Business Indiana PAC]]<ref name = NFIB/>
+*[[Political Victory Fund|NRA Political Victory Fund]]<ref name="NRA"/>
+}}
+
+====Results====
+{{Election box begin no change|title=District 43 Republican primary}}
+{{Election box winning candidate with party link no change|party=Republican Party (United States)|candidate=[[Jim Tomes]] (incumbent)|votes=2,529|percentage=81.8}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=Brandi Pugh|votes=562|percentage=18.2}}
+{{Election box total no change|votes=3,091|percentage=100.0}}{{Election box end}}
+
+===Democratic primary===
+====Nominee====
+*Cindi Clayton, professor<ref>{{cite web |last=Newland |first=Andrew |title=Cindi Clayton launches campaign for state senate |url=https://www.tristatehomepage.com/news/your-local-election-hq/cindi-clayton-launches-campaign-for-state-senate/|work=[[WEHT]] |date=November 22, 2025}}</ref>
+
+===General election===
+====Results====
+{{Election box begin no change|title=District 49 election}}
+{{Election box candidate with party link no change|party=Republican Party (United States)|candidate=[[Jim Tomes]] (incumbent)|votes=|percentage=}}
+{{Election box candidate with party link no change|party=Democratic Party (United States)|candidate=Cindi Clayton|votes=|percentage=}}
+{{Election box total no change|votes=|percentage=100.0}}{{Election box end}}
+
+== References ==
+{{reflist}}
+
+{{2026 United States elections}}
+
+[[Category:Indiana Senate elections]]
+[[Category:2026 Indiana elections]]
+[[Category:2026 state legislature elections in the United States|Indiana Senate]]

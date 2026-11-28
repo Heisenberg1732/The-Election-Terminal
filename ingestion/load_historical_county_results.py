@@ -37,6 +37,29 @@ from pathlib import Path
 from app.db import SessionLocal, init_db
 from app.models.election import County, HistoricalCountyResult, HistoricalOfficeType, State
 
+# Real county FIPS reassignments the live County table can't resolve on
+# its own: app/geo/load_boundaries.py seeds County straight from Census's
+# CURRENT cb_* shapefile, which only ever carries a county's real, current
+# code -- a source CSV row still citing a real, now-retired code (even one
+# genuinely correct for the year it describes) would otherwise fall
+# through to the unmatched/null-FK path below. Every entry here is a
+# real, confirmed reassignment of the SAME real county, not a guess or a
+# rename lookup table for hypothetical future cases:
+#   46113 -> 46102: Shannon County, SD was renamed Oglala Lakota County
+#   and reassigned this FIPS code by the Census Bureau effective 1 May
+#   2015 (confirmed live 2026-09: the real countypres_2000-2024.csv
+#   source itself is inconsistent about this exact county -- 2000-2012
+#   rows correctly use 46113/"SHANNON" [real for those years], 2016/2020
+#   correctly use 46102/"OGLALA LAKOTA", but the 2024 row uses the
+#   updated name with the stale FIPS, which otherwise silently excluded
+#   that one real row from every county-level calculation). Resolving
+#   EVERY row for this same real county to 46102 here (not just 2024's)
+#   is deliberate -- they all describe the same real place/population,
+#   just under its two real names at different points in time.
+_RETIRED_COUNTY_FIPS_CROSSWALK: dict[str, str] = {
+    "46113": "46102",
+}
+
 
 def parse_int(s: str | None) -> int | None:
     s = (s or "").strip()
@@ -59,11 +82,12 @@ def load_csv(db, csv_path: Path) -> tuple[int, list[str]]:
             continue
 
         raw_county_fips = row["county_fips"].strip()
+        lookup_fips = _RETIRED_COUNTY_FIPS_CROSSWALK.get(raw_county_fips, raw_county_fips)
         county = (
             db.query(County)
-            .filter(County.state_fips == state.fips, County.fips == raw_county_fips)
+            .filter(County.state_fips == state.fips, County.fips == lookup_fips)
             .first()
-            if raw_county_fips
+            if lookup_fips
             else None
         )
         if county is None:

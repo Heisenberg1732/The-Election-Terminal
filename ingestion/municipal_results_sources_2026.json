@@ -1,0 +1,2737 @@
+{
+  "checkedAt": "2026-11-10T02:14:47.444096+00:00",
+  "reviewDateEastern": "2026-11-09",
+  "publicSourcesOnly": true,
+  "completeMunicipalCoverageVerified": false,
+  "electionVotesImportedByThisAudit": false,
+  "scope": "Sources for 2026 primary/general federal, statewide and legislative races and measures where published. Coverage is not inferred from an election directory or county totals.",
+  "states": {
+    "NJ": {
+      "primary": {
+        "status": "county_sources_required",
+        "entrypoint": "https://www.nj.gov/state/elections/election-information-2026.shtml",
+        "note": "Statewide candidate PDFs are county totals; use county precinct exports for municipal counts."
+      },
+      "general": {
+        "status": "official_county_directory_available",
+        "entrypoint": "https://www.nj.gov/state/elections/election-night-results.shtml",
+        "note": "Official directory names all 21 county results sources; date and precinct content still require per-feed validation."
+      },
+      "countyCount": 21,
+      "counties": [
+        {
+          "county": "Atlantic",
+          "countyFips": "34001",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Atlantic/127487/web.345435/#/summary"
+        },
+        {
+          "county": "Bergen",
+          "countyFips": "34003",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://www.bergencountyclerk.gov/Election/"
+        },
+        {
+          "county": "Burlington",
+          "countyFips": "34005",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Burlington/127582/web.345435/#/summary"
+        },
+        {
+          "county": "Camden",
+          "countyFips": "34007",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://www.camdencounty.com/service/voting-and-elections/election-results/"
+        },
+        {
+          "county": "Cape May",
+          "countyFips": "34009",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Cape_May/127585/web.345435/#/summary"
+        },
+        {
+          "county": "Cumberland",
+          "countyFips": "34011",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "2026 GENERAL ELECTION",
+              "sourceDate": "11/3/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/NJ/Cumberland/127562/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 PRIMARY ELECTION",
+              "sourceDate": "6/2/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/NJ/Cumberland/126483/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Cumberland/127562/web.345435/#/summary"
+        },
+        {
+          "county": "Essex",
+          "countyFips": "34013",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "2026 General Election",
+              "sourceDate": "11/3/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/NJ/Essex/127486/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Cedar Grove September Special School",
+              "sourceDate": "9/15/2026 12:00:00 AM",
+              "stageFromTitle": "OTHER",
+              "url": "https://results.enr.clarityelections.com/NJ/Essex/127278/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Millburn Election",
+              "sourceDate": "6/16/2026 12:00:00 AM",
+              "stageFromTitle": "OTHER",
+              "url": "https://results.enr.clarityelections.com/NJ/Essex/126664/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Newark Run-Off",
+              "sourceDate": "6/8/2026 12:00:00 AM",
+              "stageFromTitle": "OTHER",
+              "url": "https://results.enr.clarityelections.com/NJ/Essex/126661/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Primary Election",
+              "sourceDate": "6/2/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/NJ/Essex/126379/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Newark May Municipal Election",
+              "sourceDate": "5/12/2026 12:00:00 AM",
+              "stageFromTitle": "OTHER",
+              "url": "https://results.enr.clarityelections.com/NJ/Essex/126285/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Bell-Irv-Org May Municipal Election",
+              "sourceDate": "5/12/2026 12:00:00 AM",
+              "stageFromTitle": "OTHER",
+              "url": "https://results.enr.clarityelections.com/NJ/Essex/126286/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 April School Election",
+              "sourceDate": "4/21/2026 12:00:00 AM",
+              "stageFromTitle": "OTHER",
+              "url": "https://results.enr.clarityelections.com/NJ/Essex/126190/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Special General Election",
+              "sourceDate": "4/16/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/NJ/Essex/126073/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 March Special School",
+              "sourceDate": "3/10/2026 12:00:00 AM",
+              "stageFromTitle": "OTHER",
+              "url": "https://results.enr.clarityelections.com/NJ/Essex/126019/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Special Primary Election",
+              "sourceDate": "2/5/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/NJ/Essex/125920/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Essex/127486/web.345435/#/summary"
+        },
+        {
+          "county": "Gloucester",
+          "countyFips": "34015",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Gloucester/127298/web.345435/#/summary"
+        },
+        {
+          "county": "Hudson",
+          "countyFips": "34017",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Hudson/127495/web.345435/#/summary"
+        },
+        {
+          "county": "Hunterdon",
+          "countyFips": "34019",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://www.co.hunterdon.nj.us/236/County-Clerk"
+        },
+        {
+          "county": "Mercer",
+          "countyFips": "34021",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Mercer/127554/web.345435/#/summary"
+        },
+        {
+          "county": "Middlesex",
+          "countyFips": "34023",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Middlesex/127580/web.345435/#/summary"
+        },
+        {
+          "county": "Monmouth",
+          "countyFips": "34025",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Monmouth/127586/web.345435/#/summary"
+        },
+        {
+          "county": "Morris",
+          "countyFips": "34027",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Morris/127576/web.345435/#/summary"
+        },
+        {
+          "county": "Ocean",
+          "countyFips": "34029",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Ocean/127556/web.345435/#/summary"
+        },
+        {
+          "county": "Passaic",
+          "countyFips": "34031",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "2026 General Election",
+              "sourceDate": "11/3/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/NJ/Passaic/127401/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Primary Election",
+              "sourceDate": "6/2/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/NJ/Passaic/126384/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Paterson Municipal",
+              "sourceDate": "5/12/2026 12:00:00 AM",
+              "stageFromTitle": "OTHER",
+              "url": "https://results.enr.clarityelections.com/NJ/Passaic/126191/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Passaic/Totowa Schoolboard",
+              "sourceDate": "4/21/2026 12:00:00 AM",
+              "stageFromTitle": "OTHER",
+              "url": "https://results.enr.clarityelections.com/NJ/Passaic/126182/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Special General Election",
+              "sourceDate": "4/16/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/NJ/Passaic/126067/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Special Primary Election",
+              "sourceDate": "2/5/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/NJ/Passaic/125917/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Passaic/"
+        },
+        {
+          "county": "Salem",
+          "countyFips": "34033",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://www.livevoterturnout.com/ENR/salemnjenr/13/en/Index_13.html"
+        },
+        {
+          "county": "Somerset",
+          "countyFips": "34035",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "2026 General Election",
+              "sourceDate": "11/3/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/NJ/Somerset/127569/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Primary Election",
+              "sourceDate": "6/2/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/NJ/Somerset/126491/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Somerset Hills Special School Election",
+              "sourceDate": "3/10/2026 12:00:00 AM",
+              "stageFromTitle": "OTHER",
+              "url": "https://results.enr.clarityelections.com/NJ/Somerset/126056/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Somerset/"
+        },
+        {
+          "county": "Sussex",
+          "countyFips": "34037",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://www.sussexcountyclerk.org/939/General-Election"
+        },
+        {
+          "county": "Union",
+          "countyFips": "34039",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://results.enr.clarityelections.com/NJ/Union/127567/web.345435/#/summary"
+        },
+        {
+          "county": "Warren",
+          "countyFips": "34041",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [],
+          "officialGeneralEntrypoint": "https://www.warrencountyvotes.com/elections/past-election-results"
+        }
+      ]
+    },
+    "PA": {
+      "primary": {
+        "status": "statewide_precinct_file_verified",
+        "dataUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/bulk-data/2026-general-primary/er/electionreturns_2026_primary_precinctreturns.txt",
+        "readmeUrl": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/bulk-data/2026-general-primary/er/electionreturns_2026_primary_readmefile.txt",
+        "records": 93814,
+        "countyCount": 67,
+        "officeCodes": [
+          "GOV",
+          "LTG",
+          "STH",
+          "STS",
+          "USC"
+        ],
+        "municipalityFields": "Type at column 22, name at column 23, ward/district breakdowns at columns 24-27 (1-based)."
+      },
+      "general": {
+        "status": "county_precinct_sources_required",
+        "entrypoint": "https://www.pa.gov/agencies/dos/resources/voting-and-elections-resources/voting-and-election-statistics/election-data",
+        "note": "The currently published statewide bulk page lists the 2026 primary; central live returns are county-level, not municipal. County files supplement it."
+      },
+      "countyCount": 67,
+      "counties": [
+        {
+          "county": "Adams",
+          "countyFips": "42001",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Allegheny",
+          "countyFips": "42003",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Armstrong",
+          "countyFips": "42005",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Beaver",
+          "countyFips": "42007",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "2026 General Election",
+              "sourceDate": "11/3/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/PA/Beaver/127285/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ]
+        },
+        {
+          "county": "Bedford",
+          "countyFips": "42009",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Berks",
+          "countyFips": "42011",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Blair",
+          "countyFips": "42013",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Bradford",
+          "countyFips": "42015",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Bucks",
+          "countyFips": "42017",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Butler",
+          "countyFips": "42019",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Cambria",
+          "countyFips": "42021",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Cameron",
+          "countyFips": "42023",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Carbon",
+          "countyFips": "42025",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Centre",
+          "countyFips": "42027",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Chester",
+          "countyFips": "42029",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Clarion",
+          "countyFips": "42031",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Clearfield",
+          "countyFips": "42033",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Clinton",
+          "countyFips": "42035",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Columbia",
+          "countyFips": "42037",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Crawford",
+          "countyFips": "42039",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "2026 General Municipal Primary",
+              "sourceDate": "5/19/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/PA/Crawford/126362/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ]
+        },
+        {
+          "county": "Cumberland",
+          "countyFips": "42041",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Dauphin",
+          "countyFips": "42043",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Delaware",
+          "countyFips": "42045",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Elk",
+          "countyFips": "42047",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Erie",
+          "countyFips": "42049",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Fayette",
+          "countyFips": "42051",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "2026 General Election",
+              "sourceDate": "11/3/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/PA/Fayette/127583/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Primary Election",
+              "sourceDate": "5/19/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/PA/Fayette/126353/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ]
+        },
+        {
+          "county": "Forest",
+          "countyFips": "42053",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Franklin",
+          "countyFips": "42055",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Fulton",
+          "countyFips": "42057",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Greene",
+          "countyFips": "42059",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Huntingdon",
+          "countyFips": "42061",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Indiana",
+          "countyFips": "42063",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Jefferson",
+          "countyFips": "42065",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Juniata",
+          "countyFips": "42067",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Lackawanna",
+          "countyFips": "42069",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Lancaster",
+          "countyFips": "42071",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Lawrence",
+          "countyFips": "42073",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Lebanon",
+          "countyFips": "42075",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Lehigh",
+          "countyFips": "42077",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Luzerne",
+          "countyFips": "42079",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Lycoming",
+          "countyFips": "42081",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "McKean",
+          "countyFips": "42083",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Mercer",
+          "countyFips": "42085",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Mifflin",
+          "countyFips": "42087",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Monroe",
+          "countyFips": "42089",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Montgomery",
+          "countyFips": "42091",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Montour",
+          "countyFips": "42093",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Northampton",
+          "countyFips": "42095",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Northumberland",
+          "countyFips": "42097",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Perry",
+          "countyFips": "42099",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Philadelphia",
+          "countyFips": "42101",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Pike",
+          "countyFips": "42103",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Potter",
+          "countyFips": "42105",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Schuylkill",
+          "countyFips": "42107",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Snyder",
+          "countyFips": "42109",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Somerset",
+          "countyFips": "42111",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Sullivan",
+          "countyFips": "42113",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Susquehanna",
+          "countyFips": "42115",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Tioga",
+          "countyFips": "42117",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Union",
+          "countyFips": "42119",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Venango",
+          "countyFips": "42121",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Warren",
+          "countyFips": "42123",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Washington",
+          "countyFips": "42125",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Wayne",
+          "countyFips": "42127",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Westmoreland",
+          "countyFips": "42129",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Wyoming",
+          "countyFips": "42131",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "York",
+          "countyFips": "42133",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        }
+      ]
+    },
+    "IL": {
+      "primary": {
+        "status": "precinct_download_directory_verified",
+        "entrypoint": "https://www.elections.il.gov/electionoperations/ElectionVoteTotalsPrecinct.aspx?ID=Z2J%2FvYpKX8w%3D",
+        "jurisdictionCount": 108,
+        "downloads": {
+          "ADAMS": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-1-ADAMS-2026GP.csv",
+          "ALEXANDER": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-2-ALEXANDER-2026GP.csv",
+          "BOND": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-3-BOND-2026GP.csv",
+          "BOONE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-4-BOONE-2026GP.csv",
+          "BROWN": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-5-BROWN-2026GP.csv",
+          "BUREAU": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-6-BUREAU-2026GP.csv",
+          "CALHOUN": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-7-CALHOUN-2026GP.csv",
+          "CARROLL": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-8-CARROLL-2026GP.csv",
+          "CASS": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-9-CASS-2026GP.csv",
+          "CHAMPAIGN": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-10-CHAMPAIGN-2026GP.csv",
+          "CHRISTIAN": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-11-CHRISTIAN-2026GP.csv",
+          "CITY OF BLOOMINGTON McLEAN": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-104-CITY OF BLOOMINGTON-McLEAN-2026GP.csv",
+          "CITY OF CHICAGO COOK": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-105-CITY OF CHICAGO-COOK-2026GP.csv",
+          "CITY OF DANVILLE VERMILION": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-106-CITY OF DANVILLE-VERMILION-2026GP.csv",
+          "CITY OF EAST ST. LOUIS ST. CLAIR": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-107-CITY OF EAST ST. LOUIS-ST. CLAIR-2026GP.csv",
+          "CITY OF GALESBURG KNOX": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-108-CITY OF GALESBURG-KNOX-2026GP.csv",
+          "CITY OF ROCKFORD WINNEBAGO": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-110-CITY OF ROCKFORD-WINNEBAGO-2026GP.csv",
+          "CLARK": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-12-CLARK-2026GP.csv",
+          "CLAY": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-13-CLAY-2026GP.csv",
+          "CLINTON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-14-CLINTON-2026GP.csv",
+          "COLES": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-15-COLES-2026GP.csv",
+          "COOK": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-16-COOK-2026GP.csv",
+          "CRAWFORD": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-17-CRAWFORD-2026GP.csv",
+          "CUMBERLAND": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-18-CUMBERLAND-2026GP.csv",
+          "DeKALB": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-19-DeKALB-2026GP.csv",
+          "DeWITT": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-20-DeWITT-2026GP.csv",
+          "DOUGLAS": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-21-DOUGLAS-2026GP.csv",
+          "DuPAGE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-22-DuPAGE-2026GP.csv",
+          "EDGAR": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-23-EDGAR-2026GP.csv",
+          "EDWARDS": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-24-EDWARDS-2026GP.csv",
+          "EFFINGHAM": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-25-EFFINGHAM-2026GP.csv",
+          "FAYETTE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-26-FAYETTE-2026GP.csv",
+          "FORD": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-27-FORD-2026GP.csv",
+          "FRANKLIN": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-28-FRANKLIN-2026GP.csv",
+          "FULTON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-29-FULTON-2026GP.csv",
+          "GALLATIN": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-30-GALLATIN-2026GP.csv",
+          "GREENE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-31-GREENE-2026GP.csv",
+          "GRUNDY": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-32-GRUNDY-2026GP.csv",
+          "HAMILTON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-33-HAMILTON-2026GP.csv",
+          "HANCOCK": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-34-HANCOCK-2026GP.csv",
+          "HARDIN": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-35-HARDIN-2026GP.csv",
+          "HENDERSON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-36-HENDERSON-2026GP.csv",
+          "HENRY": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-37-HENRY-2026GP.csv",
+          "IROQUOIS": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-38-IROQUOIS-2026GP.csv",
+          "JACKSON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-39-JACKSON-2026GP.csv",
+          "JASPER": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-40-JASPER-2026GP.csv",
+          "JEFFERSON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-41-JEFFERSON-2026GP.csv",
+          "JERSEY": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-42-JERSEY-2026GP.csv",
+          "JoDAVIESS": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-43-JoDAVIESS-2026GP.csv",
+          "JOHNSON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-44-JOHNSON-2026GP.csv",
+          "KANE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-45-KANE-2026GP.csv",
+          "KANKAKEE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-46-KANKAKEE-2026GP.csv",
+          "KENDALL": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-47-KENDALL-2026GP.csv",
+          "KNOX": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-48-KNOX-2026GP.csv",
+          "LAKE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-49-LAKE-2026GP.csv",
+          "LaSALLE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-50-LaSALLE-2026GP.csv",
+          "LAWRENCE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-51-LAWRENCE-2026GP.csv",
+          "LEE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-52-LEE-2026GP.csv",
+          "LIVINGSTON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-53-LIVINGSTON-2026GP.csv",
+          "LOGAN": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-54-LOGAN-2026GP.csv",
+          "MACON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-55-MACON-2026GP.csv",
+          "MACOUPIN": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-56-MACOUPIN-2026GP.csv",
+          "MADISON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-57-MADISON-2026GP.csv",
+          "MARION": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-58-MARION-2026GP.csv",
+          "MARSHALL": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-59-MARSHALL-2026GP.csv",
+          "MASON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-60-MASON-2026GP.csv",
+          "MASSAC": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-61-MASSAC-2026GP.csv",
+          "McDONOUGH": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-62-McDONOUGH-2026GP.csv",
+          "McHENRY": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-63-McHENRY-2026GP.csv",
+          "McLEAN": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-64-McLEAN-2026GP.csv",
+          "MENARD": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-65-MENARD-2026GP.csv",
+          "MERCER": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-66-MERCER-2026GP.csv",
+          "MONROE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-67-MONROE-2026GP.csv",
+          "MONTGOMERY": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-68-MONTGOMERY-2026GP.csv",
+          "MORGAN": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-69-MORGAN-2026GP.csv",
+          "MOULTRIE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-70-MOULTRIE-2026GP.csv",
+          "OGLE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-71-OGLE-2026GP.csv",
+          "PEORIA": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-72-PEORIA-2026GP.csv",
+          "PERRY": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-73-PERRY-2026GP.csv",
+          "PIATT": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-74-PIATT-2026GP.csv",
+          "PIKE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-75-PIKE-2026GP.csv",
+          "POPE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-76-POPE-2026GP.csv",
+          "PULASKI": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-77-PULASKI-2026GP.csv",
+          "PUTNAM": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-78-PUTNAM-2026GP.csv",
+          "RANDOLPH": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-79-RANDOLPH-2026GP.csv",
+          "RICHLAND": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-80-RICHLAND-2026GP.csv",
+          "ROCK ISLAND": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-81-ROCK ISLAND-2026GP.csv",
+          "SALINE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-82-SALINE-2026GP.csv",
+          "SANGAMON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-83-SANGAMON-2026GP.csv",
+          "SCHUYLER": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-84-SCHUYLER-2026GP.csv",
+          "SCOTT": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-85-SCOTT-2026GP.csv",
+          "SHELBY": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-86-SHELBY-2026GP.csv",
+          "ST. CLAIR": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-88-ST. CLAIR-2026GP.csv",
+          "STARK": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-87-STARK-2026GP.csv",
+          "STEPHENSON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-89-STEPHENSON-2026GP.csv",
+          "TAZEWELL": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-90-TAZEWELL-2026GP.csv",
+          "UNION": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-91-UNION-2026GP.csv",
+          "VERMILION": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-92-VERMILION-2026GP.csv",
+          "WABASH": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-93-WABASH-2026GP.csv",
+          "WARREN": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-94-WARREN-2026GP.csv",
+          "WASHINGTON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-95-WASHINGTON-2026GP.csv",
+          "WAYNE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-96-WAYNE-2026GP.csv",
+          "WHITE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-97-WHITE-2026GP.csv",
+          "WHITESIDE": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-98-WHITESIDE-2026GP.csv",
+          "WILL": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-99-WILL-2026GP.csv",
+          "WILLIAMSON": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-100-WILLIAMSON-2026GP.csv",
+          "WINNEBAGO": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-101-WINNEBAGO-2026GP.csv",
+          "WOODFORD": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-102-WOODFORD-2026GP.csv"
+        },
+        "verifiedSample": "https://www.elections.il.gov/Downloads/ElectionOperations/ElectionResults/69/69-1-ADAMS-2026GP.csv",
+        "note": "Separate county and city authorities must be included. Each linked file still needs a content/date check before ingestion."
+      },
+      "general": {
+        "status": "local_authority_sources_until_statewide_precinct_publication",
+        "entrypoint": "https://www.elections.il.gov/electionoperations/DownloadVoteTotals.aspx",
+        "authorityDirectory": "https://www.elections.il.gov/ElectionOperations/ElectionAuthorities.aspx",
+        "note": "The checked precinct directory offers 2026 GENERAL PRIMARY; a 2026 general download must not be inferred by changing its ID/filename."
+      },
+      "countyCount": 102,
+      "counties": [
+        {
+          "county": "Adams",
+          "countyFips": "17001",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Alexander",
+          "countyFips": "17003",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Bond",
+          "countyFips": "17005",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Boone",
+          "countyFips": "17007",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Brown",
+          "countyFips": "17009",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Bureau",
+          "countyFips": "17011",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Calhoun",
+          "countyFips": "17013",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Carroll",
+          "countyFips": "17015",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Cass",
+          "countyFips": "17017",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Champaign",
+          "countyFips": "17019",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Christian",
+          "countyFips": "17021",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Clark",
+          "countyFips": "17023",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Clay",
+          "countyFips": "17025",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Clinton",
+          "countyFips": "17027",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Coles",
+          "countyFips": "17029",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Cook",
+          "countyFips": "17031",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Crawford",
+          "countyFips": "17033",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Cumberland",
+          "countyFips": "17035",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "De Witt",
+          "countyFips": "17039",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "DeKalb",
+          "countyFips": "17037",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Douglas",
+          "countyFips": "17041",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "DuPage",
+          "countyFips": "17043",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "2026 General Election",
+              "sourceDate": "11/3/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/IL/DuPage/127290/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 General Primary Election",
+              "sourceDate": "3/17/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/IL/DuPage/125941/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ]
+        },
+        {
+          "county": "Edgar",
+          "countyFips": "17045",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Edwards",
+          "countyFips": "17047",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Effingham",
+          "countyFips": "17049",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Fayette",
+          "countyFips": "17051",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Ford",
+          "countyFips": "17053",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Franklin",
+          "countyFips": "17055",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Fulton",
+          "countyFips": "17057",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Gallatin",
+          "countyFips": "17059",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Greene",
+          "countyFips": "17061",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Grundy",
+          "countyFips": "17063",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Hamilton",
+          "countyFips": "17065",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Hancock",
+          "countyFips": "17067",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Hardin",
+          "countyFips": "17069",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Henderson",
+          "countyFips": "17071",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Henry",
+          "countyFips": "17073",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Iroquois",
+          "countyFips": "17075",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Jackson",
+          "countyFips": "17077",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Jasper",
+          "countyFips": "17079",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Jefferson",
+          "countyFips": "17081",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Jersey",
+          "countyFips": "17083",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Jo Daviess",
+          "countyFips": "17085",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Johnson",
+          "countyFips": "17087",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Kane",
+          "countyFips": "17089",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Kankakee",
+          "countyFips": "17091",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Kendall",
+          "countyFips": "17093",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Knox",
+          "countyFips": "17095",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "LaSalle",
+          "countyFips": "17099",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Lake",
+          "countyFips": "17097",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Lawrence",
+          "countyFips": "17101",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Lee",
+          "countyFips": "17103",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Livingston",
+          "countyFips": "17105",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Logan",
+          "countyFips": "17107",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Macon",
+          "countyFips": "17115",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Macoupin",
+          "countyFips": "17117",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "2026 General Election",
+              "sourceDate": "11/3/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/IL/Macoupin/127399/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 Primary Election",
+              "sourceDate": "3/17/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/IL/Macoupin/125972/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ]
+        },
+        {
+          "county": "Madison",
+          "countyFips": "17119",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "2026 General Election",
+              "sourceDate": "11/3/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/IL/Madison/127555/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 General Primary Election",
+              "sourceDate": "3/17/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/IL/Madison/126058/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ]
+        },
+        {
+          "county": "Marion",
+          "countyFips": "17121",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Marshall",
+          "countyFips": "17123",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Mason",
+          "countyFips": "17125",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Massac",
+          "countyFips": "17127",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "McDonough",
+          "countyFips": "17109",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "McHenry",
+          "countyFips": "17111",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "2026 General Election",
+              "sourceDate": "11/3/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/IL/McHenry/127286/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "2026 General Primary Election",
+              "sourceDate": "3/17/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/IL/McHenry/125970/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ]
+        },
+        {
+          "county": "McLean",
+          "countyFips": "17113",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Menard",
+          "countyFips": "17129",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Mercer",
+          "countyFips": "17131",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Monroe",
+          "countyFips": "17133",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Montgomery",
+          "countyFips": "17135",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Morgan",
+          "countyFips": "17137",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Moultrie",
+          "countyFips": "17139",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Ogle",
+          "countyFips": "17141",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Peoria",
+          "countyFips": "17143",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Perry",
+          "countyFips": "17145",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Piatt",
+          "countyFips": "17147",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Pike",
+          "countyFips": "17149",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Pope",
+          "countyFips": "17151",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Pulaski",
+          "countyFips": "17153",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Putnam",
+          "countyFips": "17155",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Randolph",
+          "countyFips": "17157",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Richland",
+          "countyFips": "17159",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Rock Island",
+          "countyFips": "17161",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Saline",
+          "countyFips": "17165",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Sangamon",
+          "countyFips": "17167",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Schuyler",
+          "countyFips": "17169",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Scott",
+          "countyFips": "17171",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Shelby",
+          "countyFips": "17173",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "St. Clair",
+          "countyFips": "17163",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Stark",
+          "countyFips": "17175",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Stephenson",
+          "countyFips": "17177",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Tazewell",
+          "countyFips": "17179",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Union",
+          "countyFips": "17181",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Vermilion",
+          "countyFips": "17183",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Wabash",
+          "countyFips": "17185",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Warren",
+          "countyFips": "17187",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Washington",
+          "countyFips": "17189",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Wayne",
+          "countyFips": "17191",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "White",
+          "countyFips": "17193",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Whiteside",
+          "countyFips": "17195",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Will",
+          "countyFips": "17197",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Williamson",
+          "countyFips": "17199",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Winnebago",
+          "countyFips": "17201",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Woodford",
+          "countyFips": "17203",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        }
+      ]
+    },
+    "MI": {
+      "primary": {
+        "status": "county_details_available_central_precinct_gap",
+        "entrypoint": "https://mvic.sos.state.mi.us/votehistory/Index?electionDate=8-4-2026&type=P",
+        "verifiedCountyPage": "https://www.waynecountymi.gov/Government/Elected-Officials/Clerk/Elections/Election-Results-Candidates/August-4th-2026-Primary-Election",
+        "countyFiles": [
+          {
+            "label": "Official Precinct by Precinct (PDF, 6MB)",
+            "url": "https://www.waynecountymi.gov/files/assets/mainsite/v/1/clerk/documents/elections/official-canvass-pct-by-pct8426.pdf"
+          }
+        ]
+      },
+      "general": {
+        "status": "county_details_available_central_precinct_gap",
+        "entrypoint": "https://mvic.sos.state.mi.us/votehistory/Index?electionDate=11-3-2026&type=P",
+        "verifiedCountyPage": "https://www.waynecountymi.gov/Government/Elected-Officials/Clerk/Elections/Election-Results-Candidates/November-3rd-2026-General-Election",
+        "countyFiles": [
+          {
+            "label": "Unofficial Precinct Detail (XLSX, 13MB)",
+            "url": "https://www.waynecountymi.gov/files/assets/mainsite/v/1/clerk/documents/elections/link-statementofvotescastrpt_un.xlsx"
+          },
+          {
+            "label": "Unofficial Precinct Detail (XLSX, 243KB)",
+            "url": "https://www.waynecountymi.gov/files/assets/mainsite/v/1/clerk/documents/elections/vbs-statementofvotescast.xlsx"
+          }
+        ],
+        "note": "Wayne has two complementary spreadsheets; both are needed. The central Wayne precinct endpoint explicitly returned no precinct results for both checked dates."
+      },
+      "countyCount": 83,
+      "counties": [
+        {
+          "county": "Alcona",
+          "countyFips": "26001",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Alger",
+          "countyFips": "26003",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Allegan",
+          "countyFips": "26005",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Alpena",
+          "countyFips": "26007",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Antrim",
+          "countyFips": "26009",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Arenac",
+          "countyFips": "26011",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Baraga",
+          "countyFips": "26013",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Barry",
+          "countyFips": "26015",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Bay",
+          "countyFips": "26017",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Benzie",
+          "countyFips": "26019",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Berrien",
+          "countyFips": "26021",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Branch",
+          "countyFips": "26023",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Calhoun",
+          "countyFips": "26025",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Cass",
+          "countyFips": "26027",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Charlevoix",
+          "countyFips": "26029",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Cheboygan",
+          "countyFips": "26031",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Chippewa",
+          "countyFips": "26033",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Clare",
+          "countyFips": "26035",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Clinton",
+          "countyFips": "26037",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Crawford",
+          "countyFips": "26039",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Delta",
+          "countyFips": "26041",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Dickinson",
+          "countyFips": "26043",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Eaton",
+          "countyFips": "26045",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Emmet",
+          "countyFips": "26047",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Genesee",
+          "countyFips": "26049",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Gladwin",
+          "countyFips": "26051",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Gogebic",
+          "countyFips": "26053",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Grand Traverse",
+          "countyFips": "26055",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "August 4, 2026 Primary Election",
+              "sourceDate": "8/4/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/MI/Grand_Traverse/127066/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ]
+        },
+        {
+          "county": "Gratiot",
+          "countyFips": "26057",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Hillsdale",
+          "countyFips": "26059",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Houghton",
+          "countyFips": "26061",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Huron",
+          "countyFips": "26063",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Ingham",
+          "countyFips": "26065",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Ionia",
+          "countyFips": "26067",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Iosco",
+          "countyFips": "26069",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Iron",
+          "countyFips": "26071",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Isabella",
+          "countyFips": "26073",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Jackson",
+          "countyFips": "26075",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Kalamazoo",
+          "countyFips": "26077",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Kalkaska",
+          "countyFips": "26079",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Kent",
+          "countyFips": "26081",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Keweenaw",
+          "countyFips": "26083",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Lake",
+          "countyFips": "26085",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Lapeer",
+          "countyFips": "26087",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Leelanau",
+          "countyFips": "26089",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Lenawee",
+          "countyFips": "26091",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Livingston",
+          "countyFips": "26093",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Luce",
+          "countyFips": "26095",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Mackinac",
+          "countyFips": "26097",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Macomb",
+          "countyFips": "26099",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Manistee",
+          "countyFips": "26101",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Marquette",
+          "countyFips": "26103",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Mason",
+          "countyFips": "26105",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Mecosta",
+          "countyFips": "26107",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Menominee",
+          "countyFips": "26109",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Midland",
+          "countyFips": "26111",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Missaukee",
+          "countyFips": "26113",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Monroe",
+          "countyFips": "26115",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Montcalm",
+          "countyFips": "26117",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Montmorency",
+          "countyFips": "26119",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Muskegon",
+          "countyFips": "26121",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Newaygo",
+          "countyFips": "26123",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Oakland",
+          "countyFips": "26125",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Oceana",
+          "countyFips": "26127",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Ogemaw",
+          "countyFips": "26129",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Ontonagon",
+          "countyFips": "26131",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Osceola",
+          "countyFips": "26133",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Oscoda",
+          "countyFips": "26135",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Otsego",
+          "countyFips": "26137",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Ottawa",
+          "countyFips": "26139",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "11/03/2026 State General Election",
+              "sourceDate": "11/3/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/MI/Ottawa/127391/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "08/04/2026 Primary Election",
+              "sourceDate": "8/4/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/MI/Ottawa/126772/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "05/05/2026 Special Election",
+              "sourceDate": "5/5/2026 12:00:00 AM",
+              "stageFromTitle": "OTHER",
+              "url": "https://results.enr.clarityelections.com/MI/Ottawa/126063/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ]
+        },
+        {
+          "county": "Presque Isle",
+          "countyFips": "26141",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Roscommon",
+          "countyFips": "26143",
+          "municipalDetailCompletenessVerified": false,
+          "sources": [
+            {
+              "platform": "Clarity",
+              "title": "November 3, 2026 - General Election",
+              "sourceDate": "11/3/2026 12:00:00 AM",
+              "stageFromTitle": "GENERAL",
+              "url": "https://results.enr.clarityelections.com/MI/Roscommon/127296/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "August 4, 2026 Primary Election",
+              "sourceDate": "8/4/2026 12:00:00 AM",
+              "stageFromTitle": "PRIMARY",
+              "url": "https://results.enr.clarityelections.com/MI/Roscommon/126770/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            },
+            {
+              "platform": "Clarity",
+              "title": "May 5, 2026 - Special Election",
+              "sourceDate": "5/5/2026 12:00:00 AM",
+              "stageFromTitle": "OTHER",
+              "url": "https://results.enr.clarityelections.com/MI/Roscommon/126065/",
+              "status": "listed_in_county_index_requires_date_roster_and_precinct_validation"
+            }
+          ]
+        },
+        {
+          "county": "Saginaw",
+          "countyFips": "26145",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Sanilac",
+          "countyFips": "26151",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Schoolcraft",
+          "countyFips": "26153",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Shiawassee",
+          "countyFips": "26155",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "St. Clair",
+          "countyFips": "26147",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "St. Joseph",
+          "countyFips": "26149",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Tuscola",
+          "countyFips": "26157",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Van Buren",
+          "countyFips": "26159",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Washtenaw",
+          "countyFips": "26161",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Wayne",
+          "countyFips": "26163",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Wexford",
+          "countyFips": "26165",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        }
+      ]
+    },
+    "NY": {
+      "primary": {
+        "status": "county_and_city_sources_verified_partial_statewide_coverage",
+        "entrypoint": "https://vote.nyc/page/election-results-summary",
+        "nycElectionDistrictCsvCount": 124,
+        "nycElectionDistrictCsv": [
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01000600000Citywide Democratic State Comptroller Citywide EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01001600007Crossover Democratic Representative in Congress 7th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01001600010Crossover Democratic Representative in Congress 10th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01001600011Crossover Democratic Representative in Congress 11th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01001600013Crossover Democratic Representative in Congress 13th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01001600014Crossover Democratic Representative in Congress 14th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01001700012Crossover Democratic State Senator 12th Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01001700015Crossover Democratic State Senator 15th Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01001700023Crossover Democratic State Senator 23rd Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01001700029Crossover Democratic State Senator 29th Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01001700031Crossover Democratic State Senator 31st Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01001900037Crossover Democratic Member of the Assembly 37th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01100600000New York Democratic State Comptroller Citywide EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101600010New York Democratic Representative in Congress 10th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101600012New York Democratic Representative in Congress 12th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101600013New York Democratic Representative in Congress 13th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101700027New York Democratic State Senator 27th Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101700029New York Democratic State Senator 29th Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101700031New York Democratic State Senator 31st Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101900037New York Democratic Member of the Assembly 37th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101900065New York Democratic Member of the Assembly 65th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101900068New York Democratic Member of the Assembly 68th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101900069New York Democratic Member of the Assembly 69th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101900070New York Democratic Member of the Assembly 70th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101900071New York Democratic Member of the Assembly 71st Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101900072New York Democratic Member of the Assembly 72nd Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01101900075New York Democratic Member of the Assembly 75th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01102400065New York Democratic State Committee 65th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01102400068New York Democratic State Committee 68th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01102400071New York Democratic State Committee 71st Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01102400072New York Democratic State Committee 72nd Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01104800066New York Democratic Delegate to Judicial Convention 66th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01104800071New York Democratic Delegate to Judicial Convention 71st Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01104800072New York Democratic Delegate to Judicial Convention 72nd Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01104900066New York Democratic Alternate Delegate to the Judicial Convention 66th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01104900072New York Democratic Alternate Delegate to the Judicial Convention 72nd Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01200600000Bronx Democratic State Comptroller Citywide EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01201600013Bronx Democratic Representative in Congress 13th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01201600014Bronx Democratic Representative in Congress 14th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01201600015Bronx Democratic Representative in Congress 15th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01201700029Bronx Democratic State Senator 29th Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01201700031Bronx Democratic State Senator 31st Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01201900081Bronx Democratic Member of the Assembly 81st Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01201900082Bronx Democratic Member of the Assembly 82nd Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01201900084Bronx Democratic Member of the Assembly 84th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01201900087Bronx Democratic Member of the Assembly 87th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01202400081Bronx Democratic State Committee 81st Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01203800081Bronx Democratic District Leader Democratic Leadership District 81 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01203800084Bronx Democratic District Leader Democratic Leadership District 84 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01206481012Bronx Democratic County Committee 012_81 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01206481014Bronx Democratic County Committee 014_81 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01206481020Bronx Democratic County Committee 020_81 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01206481023Bronx Democratic County Committee 023_81 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01206481029Bronx Democratic County Committee 029_81 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01206481030Bronx Democratic County Committee 030_81 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01206481037Bronx Democratic County Committee 037_81 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01300600000Kings Democratic State Comptroller Citywide EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301600007Kings Democratic Representative in Congress 7th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301600009Kings Democratic Representative in Congress 9th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301600010Kings Democratic Representative in Congress 10th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301600011Kings Democratic Representative in Congress 11th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301700012Kings Democratic State Senator 12th Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301700015Kings Democratic State Senator 15th Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301700023Kings Democratic State Senator 23rd Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301700025Kings Democratic State Senator 25th Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301900043Kings Democratic Member of the Assembly 43rd Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301900046Kings Democratic Member of the Assembly 46th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301900050Kings Democratic Member of the Assembly 50th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301900052Kings Democratic Member of the Assembly 52nd Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301900054Kings Democratic Member of the Assembly 54th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301900056Kings Democratic Member of the Assembly 56th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301900057Kings Democratic Member of the Assembly 57th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01301900059Kings Democratic Member of the Assembly 59th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01302101206Kings Democratic Judge of the Civil Court - District 6th Municipal Court District - Kings EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01302101208Kings Democratic Judge of the Civil Court - District 8th Municipal Court District - Kings EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01302400043Kings Democratic State Committee 43rd Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01302400054Kings Democratic State Committee 54th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01302400056Kings Democratic State Committee 56th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01302400057Kings Democratic State Committee 57th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01302400058Kings Democratic State Committee 58th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01302400059Kings Democratic State Committee 59th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01304800054Kings Democratic Delegate to Judicial Convention 54th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01304800057Kings Democratic Delegate to Judicial Convention 57th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01306442022Kings Democratic County Committee 022_42 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01306442027Kings Democratic County Committee 027_42 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01306442049Kings Democratic County Committee 049_42 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01306443038Kings Democratic County Committee 038_43 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01306443059Kings Democratic County Committee 059_43 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01306451023Kings Democratic County Committee 023_51 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01306452024Kings Democratic County Committee 024_52 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01306454048Kings Democratic County Committee 048_54 EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01400600000Queens Democratic State Comptroller Citywide EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401000013Queens Democratic Judge of the Civil Court - County Queens EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401600003Queens Democratic Representative in Congress 3rd Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401600006Queens Democratic Representative in Congress 6th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401600007Queens Democratic Representative in Congress 7th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401600014Queens Democratic Representative in Congress 14th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401700012Queens Democratic State Senator 12th Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401700013Queens Democratic State Senator 13th Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401700015Queens Democratic State Senator 15th Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401900023Queens Democratic Member of the Assembly 23rd Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401900028Queens Democratic Member of the Assembly 28th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401900032Queens Democratic Member of the Assembly 32nd Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401900033Queens Democratic Member of the Assembly 33rd Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401900034Queens Democratic Member of the Assembly 34th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401900036Queens Democratic Member of the Assembly 36th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401900037Queens Democratic Member of the Assembly 37th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401900038Queens Democratic Member of the Assembly 38th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01401900039Queens Democratic Member of the Assembly 39th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01402400024Queens Democratic State Committee 24th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01402400035Queens Democratic State Committee 35th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01402400039Queens Democratic State Committee 39th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/0140380028BQueens Democratic District Leader Democratic Leadership District 28 Part B EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/0140380034AQueens Democratic District Leader Democratic Leadership District 34 Part A EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/0140380035AQueens Democratic District Leader Democratic Leadership District 35 Part A EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/0140380035BQueens Democratic District Leader Democratic Leadership District 35 Part B EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01404800024Queens Democratic Delegate to Judicial Convention 24th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01404800033Queens Democratic Delegate to Judicial Convention 33rd Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01500600000Richmond Democratic State Comptroller Citywide EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01501600011Richmond Democratic Representative in Congress 11th Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/01501700023Richmond Democratic State Senator 23rd Senatorial District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/02201900086Bronx Republican Member of the Assembly 86th Assembly District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/02401600003Queens Republican Representative in Congress 3rd Congressional District EDLevel.csv",
+          "https://vote.nyc/sites/default/files/pdf/election_results/2026/20260623Primary Election/02401900026Queens Republican Member of the Assembly 26th Assembly District EDLevel.csv"
+        ],
+        "monroeFiles": [
+          {
+            "label": "2026 Primary Election Results (.xlsx)",
+            "url": "https://www.monroecounty.gov/files/boe/Election%20Results/Election%20Canvass%20Books/PE26%20Official%20Results%20Excel%20Reports.zip"
+          }
+        ]
+      },
+      "general": {
+        "status": "county_and_city_sources_verified_partial_statewide_coverage",
+        "entrypoint": "https://enr.boenyc.gov/",
+        "monroeFiles": [
+          {
+            "label": "2026 General Election Results - Election Night (.xlsx)",
+            "url": "https://www.monroecounty.gov/files/boe/Election%20Results/Election%20Canvass%20Books/GE26%20Election%20Night.zip"
+          }
+        ],
+        "monroeLive": "https://app.enhancedvoting.com/results/public/monroe-county-ny/GE2026",
+        "note": "Monroe files contain precinct/LTED identifiers and fusion-party ballot lines: an official town crosswalk and per-person ballot-line sum are needed. Do not treat legislative districts as municipalities."
+      },
+      "countyCount": 62,
+      "counties": [
+        {
+          "county": "Albany",
+          "countyFips": "36001",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Allegany",
+          "countyFips": "36003",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Bronx",
+          "countyFips": "36005",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Broome",
+          "countyFips": "36007",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Cattaraugus",
+          "countyFips": "36009",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Cayuga",
+          "countyFips": "36011",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Chautauqua",
+          "countyFips": "36013",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Chemung",
+          "countyFips": "36015",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Chenango",
+          "countyFips": "36017",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Clinton",
+          "countyFips": "36019",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Columbia",
+          "countyFips": "36021",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Cortland",
+          "countyFips": "36023",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Delaware",
+          "countyFips": "36025",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Dutchess",
+          "countyFips": "36027",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Erie",
+          "countyFips": "36029",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Essex",
+          "countyFips": "36031",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Franklin",
+          "countyFips": "36033",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Fulton",
+          "countyFips": "36035",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Genesee",
+          "countyFips": "36037",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Greene",
+          "countyFips": "36039",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Hamilton",
+          "countyFips": "36041",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Herkimer",
+          "countyFips": "36043",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Jefferson",
+          "countyFips": "36045",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Kings",
+          "countyFips": "36047",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Lewis",
+          "countyFips": "36049",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Livingston",
+          "countyFips": "36051",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Madison",
+          "countyFips": "36053",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Monroe",
+          "countyFips": "36055",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Montgomery",
+          "countyFips": "36057",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Nassau",
+          "countyFips": "36059",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "New York",
+          "countyFips": "36061",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Niagara",
+          "countyFips": "36063",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Oneida",
+          "countyFips": "36065",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Onondaga",
+          "countyFips": "36067",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Ontario",
+          "countyFips": "36069",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Orange",
+          "countyFips": "36071",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Orleans",
+          "countyFips": "36073",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Oswego",
+          "countyFips": "36075",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Otsego",
+          "countyFips": "36077",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Putnam",
+          "countyFips": "36079",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Queens",
+          "countyFips": "36081",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Rensselaer",
+          "countyFips": "36083",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Richmond",
+          "countyFips": "36085",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Rockland",
+          "countyFips": "36087",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Saratoga",
+          "countyFips": "36091",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Schenectady",
+          "countyFips": "36093",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Schoharie",
+          "countyFips": "36095",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Schuyler",
+          "countyFips": "36097",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Seneca",
+          "countyFips": "36099",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "St. Lawrence",
+          "countyFips": "36089",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Steuben",
+          "countyFips": "36101",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Suffolk",
+          "countyFips": "36103",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Sullivan",
+          "countyFips": "36105",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Tioga",
+          "countyFips": "36107",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Tompkins",
+          "countyFips": "36109",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Ulster",
+          "countyFips": "36111",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Warren",
+          "countyFips": "36113",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Washington",
+          "countyFips": "36115",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Wayne",
+          "countyFips": "36117",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Westchester",
+          "countyFips": "36119",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Wyoming",
+          "countyFips": "36121",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        },
+        {
+          "county": "Yates",
+          "countyFips": "36123",
+          "municipalDetailCompletenessVerified": false,
+          "sources": []
+        }
+      ]
+    }
+  }
+}

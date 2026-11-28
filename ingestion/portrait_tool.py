@@ -82,7 +82,7 @@ def unpublish_person(qid: str, reason: str, *, portrait_dir: Path = PORTRAIT_DIR
 
 def write_credits(path: Path = CREDITS_PATH) -> int:
     rows = portrait_manifest.credits()
-    atomic_write_json(path, {"note": "Portraits processed from Wikimedia Commons files; each row names the author, licence and source page. Cropped and background-removed for display.", "credits": rows})
+    atomic_write_json(path, {"note": "Reviewed portrait sources, authors, licences and modifications. Photographs are cropped and background-removed for display; each row records its source and reuse terms.", "credits": rows})
     return len(rows)
 
 

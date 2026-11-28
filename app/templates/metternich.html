@@ -1,0 +1,29 @@
+<section id="metternich-panel" class="metternich-panel" aria-labelledby="metternich-title" hidden>
+  <div class="metternich-heading"><strong id="metternich-title">Metternich</strong><button type="button" id="metternich-close" aria-label="Close Metternich">&times;</button></div>
+  <div class="metternich-body">
+    <p id="metternich-status" role="status" aria-live="polite">Microphone off</p>
+    <div class="metternich-controls">
+      <button type="button" id="metternich-listen" aria-pressed="false">Enable microphone</button>
+      <button type="button" id="metternich-test-voice">Test voice</button>
+      <label><input type="checkbox" id="metternich-spoken" checked> Spoken answers</label>
+    </div>
+    <label class="metternich-hint">Wait through pauses: <select id="metternich-pause" aria-label="Pause before sending a spoken request"><option value="4">4 seconds</option><option value="8">8 seconds</option><option value="12" selected>12 seconds</option><option value="20">20 seconds</option><option value="0">Until I say “that's all”</option></select></label>
+    <p class="metternich-hint">Take your time. Say “that's all” to send your request immediately.</p>
+    <p class="metternich-hint">Say “Metternich” or “Hey assistant”, wait for his reply, then ask for a view. You can close this panel and use voice on any page. Keep the tab visible. Wake replies stay audible when spoken answers are off.</p>
+    <form id="metternich-form"><input id="metternich-command" type="text" maxlength="600" autocomplete="off" aria-label="Command for Metternich" placeholder="Show South Carolina Senate results"><button type="submit">Go</button></form>
+    <p id="metternich-heard" class="metternich-hint"></p>
+    <p id="metternich-message" aria-live="polite">Try “Show the 2026 U.S. Senate results for South Carolina”, “Show New Zealand”, or “Help”.</p>
+    <div id="metternich-sources" class="metternich-sources"></div>
+    <div id="metternich-choices" class="metternich-choices"></div>
+    <p id="metternich-voice-info" class="metternich-hint"></p>
+    <details class="metternich-account"><summary>AI account</summary>
+      <p id="metternich-account-status" class="metternich-hint">Checking Anthropic connection…</p>
+      <a class="metternich-hint" href="https://platform.claude.com/settings/keys" target="_blank" rel="noopener noreferrer">Create or manage an Anthropic API key</a>
+      <form id="metternich-account-form"><input type="password" id="metternich-api-key" autocomplete="off" aria-label="Anthropic API key" placeholder="Anthropic API key"><button type="submit">Connect</button></form>
+      <button type="button" id="metternich-disconnect">Disconnect saved key</button>
+      <p class="metternich-hint">Configure this on the laptop at localhost. Windows protects the saved key; it is never shown again. Questions, recent conversation and relevant stored results are sent to Anthropic. API billing is separate from Claude Code. Up to 100 questions per day, with at most two web searches per question. Navigation stays local.</p>
+    </details>
+    <p class="metternich-hint metternich-privacy">Listening is off until you enable it. Voice recognition needs a supported browser on localhost or HTTPS; your browser may send audio to its speech service. The Terminal receives only commands after the wake word. Microphone access stays on this device, not the broadcast display.</p>
+  </div>
+</section>
+<div id="metternich-indicator" class="metternich-indicator" role="status" aria-live="polite" hidden></div>

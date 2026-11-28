@@ -1,0 +1,326 @@
+<!-- title: 2026 Minnesota Senate election -->
+{{Short description|Legislative election in Minnesota}}
+{{about|the election to the [[Minnesota Senate]]|the election to the U.S. Senate| 2026 United States Senate election in Minnesota}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=April 2024}}
+{{Infobox election
+| election_name = 2026 Minnesota Senate election
+| type = legislative
+| election_date = November 3, 2026
+| country = Minnesota
+| flag_year = 
+| vote_type = popular
+| party_colour = yes
+| previous_election = 2022 Minnesota Senate election
+| previous_year = 2022
+| next_election = 2030 Minnesota Senate election
+| next_year = 2030
+| party1 = Minnesota Democratic–Farmer–Labor Party
+| leaders_seat1 = 64th–[[Saint Paul, Minnesota|St. Paul]]
+| leader_since1 = February 6th, 2024
+| image1_size = x160px
+| image1 = 2017ErinMurphy (cropped).jpg
+| leader1 = [[Erin Murphy (Minnesota politician)|Erin Murphy]]
+| leaders_seat2 = 1st–[[East Grand Forks, Minnesota|East Grand Forks]]
+| party2 = Republican Party (US)
+| leader_since2 = January 3rd, 2023
+| last_election1 = 34 seats, 50.70%
+| last_election2 = 33 seats, 48.27%
+| seats_before1 = 34
+| seats_before2 = 33
+| image2_size = x160px
+| image2 = Minnesota State Senator Mark Johnson.jpg
+| leader2 = [[Mark Johnson (Minnesota politician)|Mark Johnson]]
+| before_party = Minnesota Democratic–Farmer–Labor Party
+| before_election = [[Erin Murphy (Minnesota politician)|Erin Murphy]]
+| title = [[Majority Leader]]
+| seats_for_election = All 67 seats in the [[Minnesota Senate]]
+| majority_seats = 34
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| seats_after2 = 
+| seats_after1 = 
+| after_party = 
+| after_election = 
+| map_image = 2026 Minnesota Senate retirements map.svg
+| map_caption = '''Map of the incumbents:'''<br />{{Legend0|#93C5DD|DFL incumbent}} {{Legend0|#0971B0|DFL incumbent retiring}}<br />{{Legend0|#FF9998|Republican incumbent}} {{Legend0|#CA0020|Republican incumbent retiring or lost renomination}}
+| ongoing = yes
+| seats_needed1 = {{no change}}
+| seats_needed2 = {{increase}} 1
+}}
+{{Elections in Minnesota sidebar}}
+The '''2026 Minnesota Senate election''' will take place on November 3, 2026. All 67 districts in the Minnesota Senate will be up for election to a four-year term. Primary elections were held on August 11, 2026.<ref name="MNOSS">{{cite web |title=Elections Calendar |url=https://www.sos.state.mn.us/election-administration-campaigns/elections-calendar/ |access-date=12 April 2024 |website=Minnesota Secretary of State}}</ref> Currently, 34 seats are held by DFLers and 33 seats are held by Republicans.
+
+The election will coincide with the election of the [[Minnesota House of Representatives|State House of Representatives]], as well as various [[2026 Minnesota elections|federal, state, and local elections]].
+
+== Background ==
+The [[2022 Minnesota Senate election|last election]] in 2022 resulted in the [[Minnesota Democratic-Farmer-Labor Party]] attaining a majority in the chamber for the first time since [[2012 Minnesota Senate election|2012]], gaining the DFL a [[Government trifecta|trifecta]] from 2023 until 2025.<ref>{{Cite web |title=Minnesota Democrats win Capitol ‘trifecta’ |url=https://www.mprnews.org/story/2022/11/09/minnesota-democrats-win-capitol-trifecta |access-date=2023-04-29 |website=MPR News |language=en}}</ref> As Minnesota Senate seats follow a [[List_of_United_States_state_legislatures#State_legislatures|2,4,4 term length]] schedule, there was no regularly scheduled Minnesota Senate election in 2024.<ref>{{cite web |title=Frequently Asked Questions About the Minnesota Legislature |url=https://www.leg.mn.gov/leg/faq/faq?subject=10#:~:text=How%20long%20are%20terms%20for,for%20a%20two%2Dyear%20term. |access-date=12 April 2024 |website=Minnesota Legislature |quote=Senators are elected for a four-year term and representatives are elected for a two-year term. However, in election years ending in 0, such as 2010 or 2020, Senators serve for a two-year term in order to provide for the redistricting process done in conjunction with the United States census.}}</ref><ref>{{cite web |title=Senate Member Information 2023 – 2024 |url=https://www.senate.mn/members |website=Minnesota Legislature |access-date=12 April 2024 |quote=Current Members of the Minnesota State Senate are serving a four-year term. Elections occur in years ending with 0, 2 or 6.}}</ref>
+
+==Outgoing members==
+===Retiring===
+*[[Jim Carlson (Minnesota politician)|Jim Carlson]] (DFL–[[Eagan, Minnesota|Eagan]]), representing district 52 since [[2022 Minnesota Senate election|2023]],{{Efn|Previously elected to the 38th district in [[2006 Minnesota Senate election|2006]], defeated for re-election in 2010, and elected to the 51st district in [[2012 Minnesota Senate election|2012]]}} is retiring.<ref>{{Cite news |date=October 7, 2025 |title=State senator from Eagan to retire at end of term |url=https://kstp.com/kstp-news/local-news/state-senator-from-eagan-jim-carlson-to-retire-at-end-of-term/ |access-date=October 31, 2025 |work=[[KSTP-TV|KSTP]]}}</ref>
+*[[Steve Cwodzinski]] (DFL–[[Eden Prairie, Minnesota|Eden Prairie]]), representing district 49 since [[2016 Minnesota Senate election|2017]], is retiring.<ref>{{cite news |last1=Cwodzinski |first1=Steve |title=Senator Steve Cwodzinski Announces Retirement After Serving Nearly a Decade in the Minnesota Senate|url=https://senatedfl.mn/senator-steve-cwodzinski-announces-retirement-after-serving-nearly-a-decade-in-the-minnesota-senate/|access-date=December 4, 2025 |work=Minnesota Senate DFL |date=November 17, 2025 |language=en}}</ref>
+*[[Gary Dahms]] (R–[[Redwood Falls, Minnesota|Redwood Falls]]), representing district 15 since [[2010 Minnesota Senate election|2011]], is retiring.<ref>{{cite web |last1=Olson |first1=Blois |title=Morning Take: Fraud, Feds and Freezing |url=https://www.thedailyagenda.com/p/morning-take-fraud-feds-and-freezing |publisher=The Daily Agenda |access-date=22 January 2026 |date=22 January 2026 |quote=New this morning, State Senator Gary Dahms will not seek re-election in 2026. Dahms told me in Marshall just a few weeks ago that running again was his plan.}}</ref>
+*[[Rich Draheim]] (R–[[Madison Lake, Minnesota|Madison Lake]]), representing district 22 since [[2022 Minnesota Senate election|2023]],{{Efn|Previously elected to the 20th district in [[2016 Minnesota Senate election|2016]] and [[2020 Minnesota Senate election|2020]]}} is retiring.<ref>{{cite news |last1=Staff |first1=Fox 9 |title=Sen. Draheim isn't seeking reelection, citing belief in term limits|url=https://www.fox9.com/news/rich-draheim-reelection-term-limits-2026|access-date=December 4, 2025 |work=Fox 9 |date=November 17, 2025 |language=en}}</ref>
+*[[Steve Drazkowski]] (R–[[Mazeppa, Minnesota|Mazeppa]]), representing district 20 since [[2022 Minnesota Senate election|2023]] is retiring.<ref>{{cite news |title=Minnesota Sen. Steve Drazkowski will not seek re-election in 2026 |url=https://www.postbulletin.com/news/local/minnesota-sen-steve-drazkowski-will-not-seek-re-election-in-2026 |access-date=December 10, 2025 |work=[[Rochester Post Bulletin]] |date=December 9, 2025}}</ref>
+*[[Jeff Howe]] (R–[[Rockville, Minnesota|Rockville]]), representing district 13 since [[2018 Minnesota Senate district 13 special election|2019]], is retiring.<ref>{{cite news |last1=Schmidt |first1=Corey |title=Republican Sen. Jeff Howe won't seek reelection to Minnesota Senate |url=https://www.sctimes.com/story/news/politics/2025/11/24/minnesota-state-sen-jeff-howe-wont-seek-reelection-rockville-cold-spring/87435747007/|access-date=November 25, 2025 |work=Saint Cloud Times |date=November 24, 2025 |language=en}}</ref>
+*[[Warren Limmer]] (R–[[Maple Grove, Minnesota|Maple Grove]]), representing district 37 since [[2022 Minnesota Senate election|2022]],{{Efn|Previously elected to the 33rd district in 1995, [[1996 Minnesota Senate election|1996]], and [[2000 Minnesota Senate election|2000]], elected to the 32nd district in [[2002 Minnesota Senate election|2002]], [[2006 Minnesota Senate election|2006]], and [[2010 Minnesota Senate election|2010]], and elected to the 34th district in [[2012 Minnesota Senate election|2012]], [[2016 Minnesota Senate election|2016]], and [[2020 Minnesota Senate election|2020]]}} is retiring.<ref>{{cite news |last1=Ferguson |first1=Dana |title=Long-serving Republican Warren Limmer to retire from Minnesota Senate seat after this year|url=https://www.mprnews.org/story/2026/02/02/republican-warren-limmer-to-retire-from-minnesota-senate-seat-after-this-year|access-date=February 2, 2026 |work=MPR News |date=February 2, 2026 |language=en}}</ref>
+*[[Alice Mann (politician)|Alice Mann]] (DFL–[[Edina, Minnesota|Edina]]), representing district 50 since [[2022 Minnesota Senate election|2023]], is retiring.<ref>{{cite news |last1=Brown |first1=Kyle |title=DFL Sen. Alice Mann will not run for a new term |url=https://kstp.com/kstp-news/local-news/dfl-sen-alice-mann-will-not-run-for-a-new-term/ |access-date=December 4, 2025 |work=KSTP |date=December 1, 2025 |language=en}}</ref>
+*[[Jeremy Miller (politician)|Jeremy Miller]] (R–[[Winona, Minnesota|Winona]]), representing district 26 since [[2022 Minnesota Senate election|2023]],{{Efn|Previously elected to the 31st district in [[2010 Minnesota Senate election|2010]] and the 28th district in [[2012 Minnesota Senate election|2012]]}} is retiring.<ref>{{cite news |last1=Michaelson |first1=Gavin |title=Minn. state Sen. Jeremy Miller will not seek reelection in 2026 |url=https://lacrossetribune.com/news/local/government-politics/elections/article_8450e322-3212-56cf-a7e6-62c61d983800.html |access-date=September 8, 2025 |work=La Crosse Tribune |date=September 8, 2025 |language=en}}</ref>
+*[[Carla Nelson]] (R–[[Rochester, Minnesota|Rochester]]), representing district 24 since [[2022 Minnesota Senate election|2023]],{{Efn|Previously elected to the 30th district in [[2010 Minnesota Senate election|2010]], and elected to the 30th district in [[2012 Minnesota Senate election|2012]], [[2016 Minnesota Senate election|2016]], and [[2020 Minnesota Senate election|2020]]}} is retiring.<ref>{{cite news |last1=Paris |first1=Ryan |title=Sen. Carla Nelson announces retirement, bringing career spanning three decades to a close |url=https://www.kttc.com/2026/05/14/sen-carla-nelson-announces-retirement-bringing-career-spanning-three-decades-close/ |access-date=15 May 2026 |work=KTTC |date=May 14, 2026}}</ref>
+*[[Sandy Pappas]] (DFL–[[Saint Paul, Minnesota|St. Paul]]), representing district 65 since [[1990 Minnesota Senate election|1991]], is retiring.<ref>{{cite news |last1=Bakst |first1=Brian |last2=Cox| first2= Peter|title=State Sen. Sandy Pappas to retire after 2026 legislative session|url=https://www.mprnews.org/story/2025/11/06/state-senator-sandy-pappas-to-retire-after-2026-legislative-session |access-date=December 4, 2025 |work=[[MPR News]] |date=November 6, 2025}}</ref>
+*[[Ann Rest]] (DFL–[[New Hope, Minnesota|New Hope]]), representing district 43 since [[2000 Minnesota Senate election|2023]],{{Efn|Previously elected to the 46th district in [[2000 Minnesota Senate election|2000]] and the 45th district in [[2012 Minnesota Senate election|2012]]}} is retiring.<ref>{{cite news |last1=Griffith |first1=Michelle |title=Longtime DFL Sen. Ann Rest to retire after term ends in 2027 • Minnesota Reformer |url=https://minnesotareformer.com/briefs/longtime-dfl-sen-ann-rest-to-retire-after-term-ends-in-2027/ |access-date=September 16, 2025 |work=Minnesota Reformer |date=September 16, 2025}}</ref>
+*[[Bill Weber (Minnesota politician)|Bill Weber]] (R–[[Luverne, Minnesota|Luverne]]), representing district 21 since [[2022 Minnesota Senate election|2023]],{{Efn|Previously elected to the 22nd district in [[2012 Minnesota Senate election|2012]], [[2016 Minnesota Senate election|2016]], and [[2020 Minnesota Senate election|2020]]}} is retiring.<ref>{{cite news |last1=MNSRC|title=Weber not seeking reelection in 2026
+|url=https://www.mnsenaterepublicans.com/weber-not-seeking-reelection-in-2026/ |access-date=January 22, 2026 |work=Minnesota Senate Republican Conference|date=January 15, 2025}}</ref>
+*[[Melissa Halvorson Wiklund|Melissa Wiklund]] (DFL–[[Bloomington, Minnesota|Bloomington]]), representing district 51 since [[2022 Minnesota Senate election|2023]],{{Efn|Previously elected to the 50th district in [[2012 Minnesota Senate election|2012]]}} is retiring.<ref>{{cite news |last1=Hanks |first1=Mike |title=Wiklund will not seek reelection to Minnesota Senate
+|url=https://www.hometownsource.com/sun_current/free/wiklund-will-not-seek-reelection-to-minnesota-senate/article_0828e122-d148-4859-9818-8c217e36e0c5.html |access-date=December 16, 2025 |work=[[Sun Current newspapers|Bloomington-Richfield Sun Current]]|date=December 18, 2025}}</ref>
+*[[Tou Xiong]] (DFL–[[Maplewood, Minnesota|Maplewood]]), representing district 44 since [[2022 Minnesota Senate election|2023]], is retiring.<ref>{{cite news |last1=Xiong |first1=Tou |title=Senator Tou Xiong Will Not Seek Re-Election
+|url=https://senatedfl.mn/senator-tou-xiong-will-not-seek-re-election/ |access-date=January 22, 2026 |work=Minnesota Senate DFL|date=January 14, 2026}}</ref>
+
+===Lost renomination===
+*[[Paul Utke]] (R–[[Park Rapids, Minnesota|Park Rapids]]), representing district 5 since [[2022 Minnesota Senate election|2022]],{{Efn|Previously elected to the 2nd district in [[2016 Minnesota Senate election|2016]], and [[2020 Minnesota Senate election|2020]].}} lost renomination to district 5B representative [[Mike Wiener]].<ref>{{cite news |last1=Spewak |first1=Danny |title=State Senate candidate wins close GOP primary after overnight shift in results |url=https://www.kare11.com/article/news/politics/state-senate-candidate-wins-close-gop-primary-minnesota/89-a19bd87b-0112-4008-a128-38a14e3e7e19|access-date=August 31, 2026 |work=[[Kare 11]] |date=August 17, 2026}}</ref>
+===Seeking other office===
+*[[Matt Klein]] (DFL–[[Mendota Heights, Minnesota|Mendota Heights]]), representing district 53 since [[2022 Minnesota Senate election|2023]],{{Efn|Previously elected to the 52nd district in [[2016 Minnesota Senate election|2016]], and [[2020 Minnesota Senate election|2020]].}} is running for district 2 of the [[2026 United States House of Representatives elections in Minnesota# District 2|U.S. House of Representatives]].<ref>{{cite news |last1=Kashiwagi |first1=Sydney |title=Minnesota state Sen. Matt Klein enters the Second Congressional District race |url=https://www.startribune.com/minnesota-state-sen-matt-klein-enters-the-second-congressional-district-race/601344989 |access-date=May 6, 2025 |work=[[Minnesota Star Tribune]] |date=May 6, 2025}}</ref>
+*[[Eric Pratt]] (R–[[Prior Lake, Minnesota|Prior Lake]]), representing district 54 since [[2022 Minnesota Senate election|2023]],{{Efn|Previously elected to the 55th district in [[2012 Minnesota Senate election|2012]], [[2016 Minnesota Senate election|2016]], and [[2020 Minnesota Senate election|2020]].}} is running for district 2 of the [[2026 United States House of Representatives elections in Minnesota# District 2|U.S. House of Representatives]].<ref>{{cite news |last1=Kashiwagi |first1=Sydney |date=21 July 2025 |title=Republican Eric Pratt will run for open congressional seat amid criticism over past Trump comments |url=https://www.startribune.com/state-sen-eric-pratt-enters-cd2-field-immediately-throwing-support-behind-trump-amid-criticism/601438046 |access-date=July 21, 2025 |work=[[Minnesota Star Tribune]] |language=en}}</ref>
+
+==Primary election results==
+A primary election was held on August 11, 2026 in 15 districts to nominate Republican and DFL candidates.<ref>{{cite web |title=Primary Election |url=https://sos.mn.gov/elections-voting/how-elections-work/primary-election/ |website=[[Minnesota Secretary of State]] |access-date=June 23, 2026}}</ref> Six Republican nominations and 10 DFL nominations were contested, with six incumbents challenged for their party's nomination.<ref name="filings">{{Cite web |title=Candidate Filings |url=https://candidates.sos.mn.gov/ |access-date=June 23, 2026 |publisher=[[Minnesota Secretary of State]]}}</ref>
+
+{| class="wikitable"
+|+
+! District
+! Party
+! Candidates
+! Votes
+! %
+|-
+| rowspan="2" | [[Minnesota's 5th Senate district|5]]
+| rowspan="2" {{Party shading/Republican}} | Republican
+| '''[[Mike Wiener]]'''
+| style="text-align:right; font-weight:bold" |5,803
+| style="text-align:right; font-weight:bold" |50.84
+|-
+| [[Paul Utke|Paul Utke (inc)]]
+| style="text-align:right" |5,611
+| style="text-align:right" |49.16
+|-
+| rowspan="2" | [[Minnesota's 10th Senate district|10]]
+| rowspan="2" {{Party shading/Republican}} | Republican
+| '''[[Nathan Wesenberg]] (inc)'''
+| style="text-align:right; font-weight:bold" |9,069
+| style="text-align:right; font-weight:bold" |74.21
+|-
+| Deb Holthaus
+| style="text-align:right" |3,152
+| style="text-align:right" |25.97
+|-
+| rowspan="2" | [[Minnesota's 13th Senate district|13]]
+| rowspan="2" {{Party shading/Republican}} | Republican
+| '''Jared J. Gapinski'''
+| style="text-align:right; font-weight:bold" |6,449
+| style="text-align:right; font-weight:bold" |65.87
+|-
+| Aaron Brutger
+| style="text-align:right" |3,341
+| style="text-align:right" |34.13
+|-
+| rowspan="4" | [[Minnesota's 19th Senate district|19]]
+| rowspan="2" {{Party shading/Republican}} | Republican
+| '''[[John Jasinski (politician)|John R. Jasinski]] (inc)'''
+| style="text-align:right; font-weight:bold" |6,088
+| style="text-align:right; font-weight:bold" |88.22
+|-
+| Crystal Alan
+| style="text-align:right" |813
+| style="text-align:right" |11.78
+|-
+| rowspan="2" {{Party shading/DFL}} | DFL
+| '''Sam Powell''' 
+| style="text-align:right; font-weight:bold" |3,856
+| style="text-align:right; font-weight:bold" |79.24
+|-
+| Adama Youhn Doumbouya
+| style="text-align:right" |1,010
+| style="text-align:right" |20.76
+|-
+| rowspan="2" | [[Minnesota's 20th Senate district|20]]
+| rowspan="2" {{Party shading/Republican}} | Republican
+| '''[[Steven Jacob|Steven E. Jacob]]''' 
+| style="text-align:right; font-weight:bold" |6,586
+| style="text-align:right; font-weight:bold" |83.43
+|-
+| Theodore "Teddy" Kimble
+| style="text-align:right" |1,308
+| style="text-align:right" |16.57
+|-
+| rowspan="2" | 23
+| rowspan="2" {{Party shading/DFL}} | DFL
+| '''Angie Hanson'''
+| style="text-align:right; font-weight:bold" |4,667
+| style="text-align:right; font-weight:bold" |86.55
+|-
+| Jennifer Ney
+| style="text-align:right" |725
+| style="text-align:right" |13.45
+|-
+| rowspan="2" | 29
+| rowspan="2" {{Party shading/DFL}} | DFL
+| '''Louis McNutt'''
+| style="text-align:right; font-weight:bold" |2,967
+| style="text-align:right; font-weight:bold" |58.56
+|-
+| Dan Fiskum
+| style="text-align:right" |2,100
+| style="text-align:right" |41.44
+|-
+| rowspan="2" | [[Minnesota's 37th Senate district|37]]
+| rowspan="2" {{Party shading/DFL}} | DFL
+| '''Kristy Janigo'''
+| style="text-align:right; font-weight:bold" |8,468
+| style="text-align:right; font-weight:bold" |84.17
+|-
+| Austin Chanen
+| style="text-align:right" |1,593
+| style="text-align:right" |15.83
+|-
+| rowspan="2" | [[Minnesota's 38th Senate district|38]]
+| rowspan="2" {{Party shading/DFL}} | DFL
+| '''[[Susan Pha]] (inc)'''
+| style="text-align:right; font-weight:bold" |5,623
+| style="text-align:right; font-weight:bold" |74.89
+|-
+| Nehemiah Garley
+| style="text-align:right" |1,885
+| style="text-align:right" |25.11
+|-
+| rowspan="2" | 44
+| rowspan="2" {{Party shading/DFL}} | DFL
+| '''Sam Rosemark'''
+| style="text-align:right; font-weight:bold" |4,596
+| style="text-align:right; font-weight:bold" |51.90
+|-
+| Teresa Miller
+| style="text-align:right" |4,260
+| style="text-align:right" |48.10
+|-
+| rowspan="2" | 46
+| rowspan="2" {{Party shading/DFL}} | DFL
+| '''[[Ron Latz]] (inc)'''
+| style="text-align:right; font-weight:bold" |10,876
+| style="text-align:right; font-weight:bold" |59.77
+|-
+| Lynette Lungay Dumalag
+| style="text-align:right" |7,321
+| style="text-align:right" |40.23
+|-
+| rowspan="4" | 50
+| rowspan="4" {{Party shading/DFL}} | DFL
+| '''Karla Hult'''
+| style="text-align:right; font-weight:bold" |9,472
+| style="text-align:right; font-weight:bold" |58.88
+|-
+| Nelly Korman
+| style="text-align:right" |3,467
+| style="text-align:right" |21.55
+|-
+| John McClellan
+| style="text-align:right" |2,103
+| style="text-align:right" |13.07
+|-
+| Amal Ibrahim
+| style="text-align:right" |1,046
+| style="text-align:right" |6.50
+|-
+| rowspan="2" | 56
+| rowspan="2" {{Party shading/Republican}} | Republican
+| '''Raymond David Petersen'''
+| style="text-align:right; font-weight:bold" |2,938
+| style="text-align:right; font-weight:bold" |59.34
+|-
+| Julida Alter
+| style="text-align:right" |2,013
+| style="text-align:right" |40.66
+|-
+| rowspan="3" | 62
+| rowspan="3" {{Party shading/DFL}} | DFL
+| '''[[Omar Fateh]] (inc)'''
+| style="text-align:right; font-weight:bold" |12,827
+| style="text-align:right; font-weight:bold" |78.29
+|-
+| Jeanelle Austin
+| style="text-align:right" |2,355
+| style="text-align:right" |14.37
+|-
+| Brenda Short
+| style="text-align:right" |1,202
+| style="text-align:right" |7.34
+|-
+| rowspan="2" | [[Minnesota's 65th Senate district|65]]
+| rowspan="2" {{Party shading/DFL}} | DFL
+| '''Robyn Gulley'''
+| style="text-align:right; font-weight:bold" |7,652
+| style="text-align:right; font-weight:bold" |70.69
+|-
+| Natasha Bennett
+| style="text-align:right" |3,173
+| style="text-align:right" |29.31
+|-
+| colspan="5" |Source: [[Minnesota Secretary of State]]<ref name="primary_results">{{Cite web |title=Home - Election Results |date=August 11, 2026 |url=https://electionresults.sos.mn.gov/20260811 |access-date=August 27, 2026 |publisher=[[Minnesota Secretary of State]]}}</ref>
+|}
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Tossup}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2025 Minnesota Forecasts |url=https://projects.statenavigate.com/25-26/states/mn/forecast.html#upper |access-date=2026-09-02 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|}
+
+==Fundraising==
+{| class="wikitable sortable"
+|-
+! colspan=4 |Campaign finance reports as of December 31, 2025{{efn|per the January 1 – December 31 Year-End Report}}
+|- style="text-align:center;"
+!Committee
+!Raised
+!Spent
+!Cash on hand
+|-
+|{{party shading/Republican}}|Senate Victory Fund (R)<ref>{{cite web |title=Campaign finance report, Senate Victory Fund |url=https://cfb.mn.gov/reports-and-data/viewers/campaign-finance/party-unit/20013/2026/ |website=MN Campaign Finance Board |access-date=20 February 2026}}</ref>
+|$1,571,172
+|$681,307
+|$2,375,563
+|-
+|{{party shading/DFL}}|DFL Senate Caucus<ref>{{cite web |title=Campaign finance report, DFL Senate Caucus |url=https://cfb.mn.gov/reports-and-data/viewers/campaign-finance/party-unit/20011/2026/ |website=MN Campaign Finance Board |access-date=20 February 2026}}</ref>
+|$2,071,357
+|$1,346,046
+|$2,889,445
+|-
+! colspan="4" |<small>Source: Minnesota Campaign Finance Board<ref>{{cite web |url=https://cfb.mn.gov/reports-and-data/viewers/campaign-finance/party-unit/ |website= cfb.mn.gov |title= Campaign Finance Viewer, Party Unit |access-date=20 February 2026}}</ref></small>
+|}
+
+==Notes==
+{{Notelist}}
+
+==References==
+{{reflist}}
+
+{{Minnesota elections}}
+{{2026 United States elections}}
+
+[[Category:Minnesota Senate elections]]
+[[Category:2026 state legislature elections in the United States|Minnesota Senate]]
+[[Category:2026 Minnesota elections|Senate]]

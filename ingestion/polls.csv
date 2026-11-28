@@ -10,9 +10,7 @@ GA,GOVERNOR,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-27,1002
 NC,SENATE,GENERAL,,false,Emerson College Polling,2025-07-30,1000,,https://emersoncollegepolling.com/north-carolina-2026-poll-cooper-starts-us-senate-race-with-six-point-lead-and-clear-name-recognition-advantage-over-whatley/,Roy Cooper,0.47
 NC,SENATE,GENERAL,,false,Emerson College Polling,2025-07-30,1000,,https://emersoncollegepolling.com/north-carolina-2026-poll-cooper-starts-us-senate-race-with-six-point-lead-and-clear-name-recognition-advantage-over-whatley/,Michael Whatley,0.41
 ME,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-27,1003,RV,https://www.foxnews.com/politics/fox-news-poll-maine-senate-race-tight-concerns-about-both-candidates,Susan Collins,0.50
-ME,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-27,1003,RV,https://www.foxnews.com/politics/fox-news-poll-maine-senate-race-tight-concerns-about-both-candidates,Graham Platner,0.47
 ME,SENATE,GENERAL,,false,Siena College Research Institute/NYT/Portland Press Herald,2026-06-26,600,LV,https://sri.siena.edu/2026/06/29/new-york-times-press-herald-siena-poll-of-maine-voters/,Susan Collins,0.47
-ME,SENATE,GENERAL,,false,Siena College Research Institute/NYT/Portland Press Herald,2026-06-26,600,LV,https://sri.siena.edu/2026/06/29/new-york-times-press-herald-siena-poll-of-maine-voters/,Graham Platner,0.49
 ME,SENATE,GENERAL,,false,Z to A Research,2026-07-08,988,LV,https://static.notus.org/c6/b8/3b325ab74864925b21d2c25f8242/poll-memo-maine-senate-july-2026.pdf,Susan Collins,0.48,,,,
 ME,SENATE,GENERAL,,false,Z to A Research,2026-07-08,988,LV,https://static.notus.org/c6/b8/3b325ab74864925b21d2c25f8242/poll-memo-maine-senate-july-2026.pdf,Troy Jackson,0.47,,,,
 ME,SENATE,GENERAL,,false,University of New Hampshire Survey Center (Pine Tree State Poll),2026-07-20,1178,LV,https://scholars.unh.edu/survey_center_polls/981/,Susan Collins,0.46,,,,
@@ -27,7 +25,7 @@ TX,SENATE,GENERAL,,false,Texas Politics Project (UT Austin),2026-06-12,1200,RV,h
 TX,SENATE,GENERAL,,false,Texas Politics Project (UT Austin),2026-06-12,1200,RV,https://texaspolitics.utexas.edu/blog/june-poll-finds-a-competitive-u-s-senate-race-in-texas-amid-continuing-economic-concerns-data-center-backlash,James Talarico,0.42
 IA,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-27,1003,RV,https://www.foxnews.com/politics/fox-news-poll-close-senate-contest-brewing-iowa,Josh Turek,0.50
 IA,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-06-27,1003,RV,https://www.foxnews.com/politics/fox-news-poll-close-senate-contest-brewing-iowa,Ashley Hinson,0.46
-AK,SENATE,PRIMARY,,false,Siena College Research Institute/NYT,2026-06-29,593,LV,https://alaskawatchman.com/2026/07/01/sullivan-holds-slim-lead-over-peltola-in-nyt-alaska-senate-poll/,Dan Sullivan,0.47
+AK,SENATE,PRIMARY,,false,Siena College Research Institute/NYT,2026-06-29,593,LV,https://alaskawatchman.com/2026/07/01/sullivan-holds-slim-lead-over-peltola-in-nyt-alaska-senate-poll/,Dan S. Sullivan,0.47
 AK,SENATE,PRIMARY,,false,Siena College Research Institute/NYT,2026-06-29,593,LV,https://alaskawatchman.com/2026/07/01/sullivan-holds-slim-lead-over-peltola-in-nyt-alaska-senate-poll/,Mary Peltola,0.45
 AZ,GOVERNOR,GENERAL,,false,Emerson College Polling,2025-12-15,,,https://emersoncollegepolling.com/arizona-2026-governor/,Katie Hobbs,0.44
 AZ,GOVERNOR,GENERAL,,false,Emerson College Polling,2025-12-15,,,https://emersoncollegepolling.com/arizona-2026-governor/,Andy Biggs,0.43
@@ -75,3 +73,803 @@ TX,GOVERNOR,GENERAL,,false,Texas Public Opinion Research,2026-04-20,,LV,https://
 TX,GOVERNOR,GENERAL,,false,Texas Public Opinion Research,2026-04-20,,LV,https://www.khou.com/article/news/politics/elections/texas-2026-primary-poll-abbott-roy-patrick/285-eae50bce-fe6b-42ff-ac44-54f51609a0b6,Gina Hinojosa,0.43,,
 AZ,HOUSE,GENERAL,,false,Normington Petts,2026-06-11,,,https://integrityindex.us/race/arizona-6-2026,JoAnna Mendoza,0.47,DEM,0.014,,06
 AZ,HOUSE,GENERAL,,false,Normington Petts,2026-06-11,,,https://integrityindex.us/race/arizona-6-2026,Juan Ciscomani,0.45,DEM,0.014,,06
+AZ,GOVERNOR,GENERAL,,false,AARP (Fabrizio Ward/Impact Research),2026-07-28,913,LV,https://www.aarp.org/press/releases/2026-08-06-new-aarp-arizona-poll-close-governors-race-could-hinge-on-older-voters.html,Katie Hobbs,0.52
+AZ,GOVERNOR,GENERAL,,false,AARP (Fabrizio Ward/Impact Research),2026-07-28,913,LV,https://www.aarp.org/press/releases/2026-08-06-new-aarp-arizona-poll-close-governors-race-could-hinge-on-older-voters.html,Andy Biggs,0.44
+AZ,GOVERNOR,GENERAL,,false,HighGround Public Affairs,2026-08-18,400,LV,https://azhighground.com/hobbs-builds-double-digit-lead-in-arizona/,Katie Hobbs,0.495
+AZ,GOVERNOR,GENERAL,,false,HighGround Public Affairs,2026-08-18,400,LV,https://azhighground.com/hobbs-builds-double-digit-lead-in-arizona/,Andy Biggs,0.343
+AZ,GOVERNOR,GENERAL,,false,Noble Predictive Insights,2026-08-13,923,LV,https://www.noblepredictiveinsights.com/post/katie-hobbs-leads-andy-biggs-in-the-grand-canyon-state,Katie Hobbs,0.48
+AZ,GOVERNOR,GENERAL,,false,Noble Predictive Insights,2026-08-13,923,LV,https://www.noblepredictiveinsights.com/post/katie-hobbs-leads-andy-biggs-in-the-grand-canyon-state,Andy Biggs,0.35
+GA,GOVERNOR,GENERAL,,false,Quantus Insights,2026-08-01,815,LV,https://quantusinsights.org/polling/f/georgia-voters-put-affordability-first-as-2026-races-tighten,Keisha Lance Bottoms,0.464
+GA,GOVERNOR,GENERAL,,false,Quantus Insights,2026-08-01,815,LV,https://quantusinsights.org/polling/f/georgia-voters-put-affordability-first-as-2026-races-tighten,Rick Jackson,0.449
+GA,GOVERNOR,GENERAL,,false,InsiderAdvantage,2026-08-17,800,LV,https://insideradvantage.com/insideradvantage-georgia-survey-gop-governors-race-remain-a-two-man-contest-senate-contest-could-become-close-between-all-three-major-candidates/,Rick Jackson,0.463
+GA,GOVERNOR,GENERAL,,false,InsiderAdvantage,2026-08-17,800,LV,https://insideradvantage.com/insideradvantage-georgia-survey-gop-governors-race-remain-a-two-man-contest-senate-contest-could-become-close-between-all-three-major-candidates/,Keisha Lance Bottoms,0.462
+NV,GOVERNOR,GENERAL,,false,The Tarrance Group (RGA),2026-07-29,550,LV,https://thenevadaindependent.com/article/three-gop-polls-show-lombardo-with-sizable-lead-in-nevada-governors-race,Joe Lombardo,0.50
+NV,GOVERNOR,GENERAL,,false,The Tarrance Group (RGA),2026-07-29,550,LV,https://thenevadaindependent.com/article/three-gop-polls-show-lombardo-with-sizable-lead-in-nevada-governors-race,Aaron Ford,0.43
+NY,GOVERNOR,GENERAL,,false,Siena College Research Institute,2026-08-06,811,LV,https://sri.siena.edu/2026/08/12/siena-poll-of-likely-new-york-state-voters-hochul-49-blakeman-39/,Kathy Hochul,0.49
+NY,GOVERNOR,GENERAL,,false,Siena College Research Institute,2026-08-06,811,LV,https://sri.siena.edu/2026/08/12/siena-poll-of-likely-new-york-state-voters-hochul-49-blakeman-39/,Bruce Blakeman,0.39
+OH,GOVERNOR,GENERAL,,false,Wedgewood Polls,2026-08-13,800,LV,https://thehill.com/homenews/campaign/6031596-brown-acton-lead-ohio-polls/,Amy Acton,0.47
+OH,GOVERNOR,GENERAL,,false,Wedgewood Polls,2026-08-13,800,LV,https://thehill.com/homenews/campaign/6031596-brown-acton-lead-ohio-polls/,Vivek Ramaswamy,0.46
+OH,GOVERNOR,GENERAL,,false,Fox News (Beacon Research/Shaw & Co. Research),2026-08-10,1008,RV,https://www.msn.com/en-us/news/news/fox-news-poll-gives-vivek-ramaswamy-a-narrow-50-48-lead-in-ohio-governor-race/ar-AA2a9RGW,Vivek Ramaswamy,0.50
+OH,GOVERNOR,GENERAL,,false,Fox News (Beacon Research/Shaw & Co. Research),2026-08-10,1008,RV,https://www.msn.com/en-us/news/news/fox-news-poll-gives-vivek-ramaswamy-a-narrow-50-48-lead-in-ohio-governor-race/ar-AA2a9RGW,Amy Acton,0.48
+PA,GOVERNOR,GENERAL,,false,NYT/Philadelphia Inquirer/Siena University,2026-08-21,760,LV,https://sri.siena.edu/2026/08/25/new-york-times-philadelphia-inquirer-siena-university-poll-of-pennsylvania-voters/,Josh Shapiro,0.55
+PA,GOVERNOR,GENERAL,,false,NYT/Philadelphia Inquirer/Siena University,2026-08-21,760,LV,https://sri.siena.edu/2026/08/25/new-york-times-philadelphia-inquirer-siena-university-poll-of-pennsylvania-voters/,Stacy Garrity,0.39
+TX,GOVERNOR,GENERAL,,false,Emerson College Polling,2026-08-10,1000,LV,https://emersoncollegepolling.com/texas-2026-poll-paxton-and-talarico/,Greg Abbott,0.49
+TX,GOVERNOR,GENERAL,,false,Emerson College Polling,2026-08-10,1000,LV,https://emersoncollegepolling.com/texas-2026-poll-paxton-and-talarico/,Gina Hinojosa,0.45
+TX,GOVERNOR,GENERAL,,false,UT/Texas Politics Project,2026-08-13,1200,RV,https://texaspolitics.utexas.edu/blog/new-ut-texas-politics-project-poll-finds-talarico-leading-paxton-abbott-leading-hinojosa-continued-resistance-to-data-centers-2,Greg Abbott,0.45
+TX,GOVERNOR,GENERAL,,false,UT/Texas Politics Project,2026-08-13,1200,RV,https://texaspolitics.utexas.edu/blog/new-ut-texas-politics-project-poll-finds-talarico-leading-paxton-abbott-leading-hinojosa-continued-resistance-to-data-centers-2,Gina Hinojosa,0.40
+TX,GOVERNOR,GENERAL,,false,Texas Public Opinion Research,2026-08-24,1000,LV,https://texaspublicopinionresearch.substack.com/p/new-poll-in-texas-general-election,Greg Abbott,0.49
+TX,GOVERNOR,GENERAL,,false,Texas Public Opinion Research,2026-08-24,1000,LV,https://texaspublicopinionresearch.substack.com/p/new-poll-in-texas-general-election,Gina Hinojosa,0.42
+WI,GOVERNOR,GENERAL,,false,Platform Communications (Badger Battleground Poll),2026-08-13,500,LV,https://www.wispolitics.com/2026/platform-communications-new-battleground-poll-shows-crowley-holds-narrow-early-lead-over-tiffany/,David Crowley,0.48
+WI,GOVERNOR,GENERAL,,false,Platform Communications (Badger Battleground Poll),2026-08-13,500,LV,https://www.wispolitics.com/2026/platform-communications-new-battleground-poll-shows-crowley-holds-narrow-early-lead-over-tiffany/,Tom Tiffany,0.44
+WI,GOVERNOR,GENERAL,,false,TIPP Insights (League of American Workers),2026-08-18,1434,RV,https://www.dailysignal.com/2026/08/21/data-center-backlash-wisconsin/,David Crowley,0.47
+WI,GOVERNOR,GENERAL,,false,TIPP Insights (League of American Workers),2026-08-18,1434,RV,https://www.dailysignal.com/2026/08/21/data-center-backlash-wisconsin/,Tom Tiffany,0.43
+WI,GOVERNOR,GENERAL,,false,Marquette Law School Poll,2026-08-20,738,LV,https://law.marquette.edu/poll/2026/08/26/detailed-results-of-the-marquette-law-school-wisconsin-poll-august-12-20-2026/,David Crowley,0.49
+WI,GOVERNOR,GENERAL,,false,Marquette Law School Poll,2026-08-20,738,LV,https://law.marquette.edu/poll/2026/08/26/detailed-results-of-the-marquette-law-school-wisconsin-poll-august-12-20-2026/,Tom Tiffany,0.44
+AR,SENATE,GENERAL,,false,Talk Business & Politics-Hendrix College,2026-08-12,1217,LV,https://talkbusiness.net/2026/08/poll-tight-race-for-us-senate-between-cotton-shoffner/,Hallie Shoffner,0.474
+AR,SENATE,GENERAL,,false,Talk Business & Politics-Hendrix College,2026-08-12,1217,LV,https://talkbusiness.net/2026/08/poll-tight-race-for-us-senate-between-cotton-shoffner/,Tom Cotton,0.44
+AR,SENATE,GENERAL,,false,J.L. Partners,2026-08-18,803,LV,https://www.washingtonexaminer.com/news/washington-secrets/4691684/tom-cotton-16-point-lead-polls-arkansas-senate-race/,Tom Cotton,0.51
+AR,SENATE,GENERAL,,false,J.L. Partners,2026-08-18,803,LV,https://www.washingtonexaminer.com/news/washington-secrets/4691684/tom-cotton-16-point-lead-polls-arkansas-senate-race/,Hallie Shoffner,0.35
+GA,SENATE,GENERAL,,false,InsiderAdvantage/JMO,2026-08-17,800,LV,https://jamesmagazinega.com/2026/08/18/exclusive-jmo-insideradvantage-georgia-survey-ossoff-leads-jackson-lance-bottoms-tied/,Jon Ossoff,0.50
+GA,SENATE,GENERAL,,false,InsiderAdvantage/JMO,2026-08-17,800,LV,https://jamesmagazinega.com/2026/08/18/exclusive-jmo-insideradvantage-georgia-survey-ossoff-leads-jackson-lance-bottoms-tied/,Mike Collins,0.43
+IA,SENATE,GENERAL,,false,Emerson College,2026-08-04,712,LV,https://emersoncollegepolling.com/iowa-2026-poll/,Ashley Hinson,0.48
+IA,SENATE,GENERAL,,false,Emerson College,2026-08-04,712,LV,https://emersoncollegepolling.com/iowa-2026-poll/,Josh Turek,0.45
+IA,SENATE,GENERAL,,false,Suffolk University,2026-08-23,500,LV,https://iowacapitaldispatch.com/2026/08/26/new-poll-shows-tight-races-for-iowa-governor-u-s-senate-in-2026/,Ashley Hinson,0.45
+IA,SENATE,GENERAL,,false,Suffolk University,2026-08-23,500,LV,https://iowacapitaldispatch.com/2026/08/26/new-poll-shows-tight-races-for-iowa-governor-u-s-senate-in-2026/,Josh Turek,0.41
+IA,SENATE,GENERAL,,false,Abacus Data,2026-08-28,1507,LV,https://www.pollsmax.com/senate/iowa/,Ashley Hinson,0.45
+IA,SENATE,GENERAL,,false,Abacus Data,2026-08-28,1507,LV,https://www.pollsmax.com/senate/iowa/,Josh Turek,0.54
+IA,SENATE,GENERAL,,false,Wedgewood Polls,2026-08-29,600,LV,https://thehill.com/homenews/campaign/6051379-iowa-senate-governor-polls/,Ashley Hinson,0.50
+IA,SENATE,GENERAL,,false,Wedgewood Polls,2026-08-29,600,LV,https://thehill.com/homenews/campaign/6051379-iowa-senate-governor-polls/,Josh Turek,0.48
+ME,SENATE,GENERAL,,false,Hart Research,2026-08-01,802,LV,https://www.newsweek.com/new-maine-senate-poll-shows-susan-collins-slipping-as-midterms-loom-12316806,Troy Jackson,0.49
+ME,SENATE,GENERAL,,false,Hart Research,2026-08-01,802,LV,https://www.newsweek.com/new-maine-senate-poll-shows-susan-collins-slipping-as-midterms-loom-12316806,Susan Collins,0.45
+ME,SENATE,GENERAL,,false,Fox News/Beacon Research,2026-08-10,1000,RV,https://www.foxnews.com/politics/fox-news-poll-new-matchup-same-result-maine-senate-race-stays-locked,Troy Jackson,0.48
+ME,SENATE,GENERAL,,false,Fox News/Beacon Research,2026-08-10,1000,RV,https://www.foxnews.com/politics/fox-news-poll-new-matchup-same-result-maine-senate-race-stays-locked,Susan Collins,0.46
+ME,SENATE,GENERAL,,false,Abacus Data,2026-08-28,1507,LV,https://www.pollsmax.com/senate/maine/,Troy Jackson,0.52
+ME,SENATE,GENERAL,,false,Abacus Data,2026-08-28,1507,LV,https://www.pollsmax.com/senate/maine/,Susan Collins,0.43
+NC,SENATE,GENERAL,,false,Elon University,2026-07-31,800,LV,https://www.elon.edu/u/news/2026/08/12/elon-poll-cooper-continues-to-lead-in-north-carolina-u-s-senate-race/,Roy Cooper,0.53
+NC,SENATE,GENERAL,,false,Elon University,2026-07-31,800,LV,https://www.elon.edu/u/news/2026/08/12/elon-poll-cooper-continues-to-lead-in-north-carolina-u-s-senate-race/,Michael Whatley,0.42
+NC,SENATE,GENERAL,,false,Carolina Journal Poll,2026-08-10,600,LV,https://www.carolinajournal.com/polls/august-2026-coopers-lead-over-whatley-grows-to-12-5-points/,Roy Cooper,0.52
+NC,SENATE,GENERAL,,false,Carolina Journal Poll,2026-08-10,600,LV,https://www.carolinajournal.com/polls/august-2026-coopers-lead-over-whatley-grows-to-12-5-points/,Michael Whatley,0.39
+NC,SENATE,GENERAL,,false,High Point University,2026-08-18,660,LV,https://thehill.com/homenews/campaign/6043934-cooper-leads-whatley-nc-senate/,Roy Cooper,0.50
+NC,SENATE,GENERAL,,false,High Point University,2026-08-18,660,LV,https://thehill.com/homenews/campaign/6043934-cooper-leads-whatley-nc-senate/,Michael Whatley,0.45
+OH,SENATE,GENERAL,,false,Fox News/Beacon Research,2026-08-10,1008,RV,https://www.foxnews.com/politics/fox-news-poll-economic-anxiety-candidate-concerns-define-ohio-senate-race,Sherrod Brown,0.53
+OH,SENATE,GENERAL,,false,Fox News/Beacon Research,2026-08-10,1008,RV,https://www.foxnews.com/politics/fox-news-poll-economic-anxiety-candidate-concerns-define-ohio-senate-race,Jon Husted,0.45
+OH,SENATE,GENERAL,,false,Wedgewood Polls,2026-08-13,800,LV,https://thehill.com/homenews/campaign/6031596-brown-acton-lead-ohio-polls/,Sherrod Brown,0.48
+OH,SENATE,GENERAL,,false,Wedgewood Polls,2026-08-13,800,LV,https://thehill.com/homenews/campaign/6031596-brown-acton-lead-ohio-polls/,Jon Husted,0.44
+OH,SENATE,GENERAL,,false,Abacus Data,2026-08-28,1507,LV,https://www.pollsmax.com/senate/ohio/,Sherrod Brown,0.52
+OH,SENATE,GENERAL,,false,Abacus Data,2026-08-28,1507,LV,https://www.pollsmax.com/senate/ohio/,Jon Husted,0.46
+TX,SENATE,GENERAL,,false,SoCal Strategies,2026-06-21,800,LV,https://www.pollsmax.com/senate/texas/,Ken Paxton,0.49
+TX,SENATE,GENERAL,,false,SoCal Strategies,2026-06-21,800,LV,https://www.pollsmax.com/senate/texas/,James Talarico,0.47
+TX,SENATE,GENERAL,,false,New York Times/Siena College,2026-06-27,656,LV,https://www.pollsmax.com/senate/texas/,Ken Paxton,0.47
+TX,SENATE,GENERAL,,false,New York Times/Siena College,2026-06-27,656,LV,https://www.pollsmax.com/senate/texas/,James Talarico,0.47
+TX,SENATE,GENERAL,,false,A2 Insights,2026-06-28,618,LV,https://www.pollsmax.com/senate/texas/,Ken Paxton,0.46
+TX,SENATE,GENERAL,,false,A2 Insights,2026-06-28,618,LV,https://www.pollsmax.com/senate/texas/,James Talarico,0.48
+TX,SENATE,GENERAL,,false,Slingshot Strategies,2026-07-17,1048,LV,https://www.pollsmax.com/senate/texas/,Ken Paxton,0.40
+TX,SENATE,GENERAL,,false,Slingshot Strategies,2026-07-17,1048,LV,https://www.pollsmax.com/senate/texas/,James Talarico,0.45
+TX,SENATE,GENERAL,,false,Fox News/Beacon Research,2026-07-27,1006,RV,https://www.pollsmax.com/senate/texas/,Ken Paxton,0.48
+TX,SENATE,GENERAL,,false,Fox News/Beacon Research,2026-07-27,1006,RV,https://www.pollsmax.com/senate/texas/,James Talarico,0.51
+TX,SENATE,GENERAL,,false,Texas Southern University,2026-07-30,1200,RV,https://www.houstonpublicmedia.org/articles/news/politics/election-2026/2026/08/04/558614/talarico-paxton-poll-senate-texas-southern-university-black-voters/,Ken Paxton,0.45
+TX,SENATE,GENERAL,,false,Texas Southern University,2026-07-30,1200,RV,https://www.houstonpublicmedia.org/articles/news/politics/election-2026/2026/08/04/558614/talarico-paxton-poll-senate-texas-southern-university-black-voters/,James Talarico,0.47
+TX,SENATE,GENERAL,,false,Siena College/Texas A&M,2026-07-30,619,LV,https://www.pollsmax.com/senate/texas/,Ken Paxton,0.43
+TX,SENATE,GENERAL,,false,Siena College/Texas A&M,2026-07-30,619,LV,https://www.pollsmax.com/senate/texas/,James Talarico,0.47
+TX,SENATE,GENERAL,,false,YouGov,2026-07-31,1001,RV,https://www.pollsmax.com/senate/texas/,Ken Paxton,0.45
+TX,SENATE,GENERAL,,false,YouGov,2026-07-31,1001,RV,https://www.pollsmax.com/senate/texas/,James Talarico,0.48
+TX,SENATE,GENERAL,,false,Wedgewood Polls,2026-07-31,800,LV,https://www.pollsmax.com/senate/texas/,Ken Paxton,0.46
+TX,SENATE,GENERAL,,false,Wedgewood Polls,2026-07-31,800,LV,https://www.pollsmax.com/senate/texas/,James Talarico,0.48
+TX,SENATE,GENERAL,,false,Emerson College,2026-08-10,1000,LV,https://emersoncollegepolling.com/texas-2026-poll-paxton-and-talarico/,Ken Paxton,0.47
+TX,SENATE,GENERAL,,false,Emerson College,2026-08-10,1000,LV,https://emersoncollegepolling.com/texas-2026-poll-paxton-and-talarico/,James Talarico,0.46
+TX,SENATE,GENERAL,,false,University of Texas/Texas Politics Project (YouGov),2026-08-13,1200,RV,https://www.houstonpublicmedia.org/articles/news/politics/election-2026/2026/08/25/560302/james-talarico-continues-to-edge-out-ken-paxton-in-texas-u-s-senate-race-new-poll-finds/,Ken Paxton,0.39
+TX,SENATE,GENERAL,,false,University of Texas/Texas Politics Project (YouGov),2026-08-13,1200,RV,https://www.houstonpublicmedia.org/articles/news/politics/election-2026/2026/08/25/560302/james-talarico-continues-to-edge-out-ken-paxton-in-texas-u-s-senate-race-new-poll-finds/,James Talarico,0.42
+TX,SENATE,GENERAL,,false,Slingshot Strategies,2026-08-24,1000,LV,https://www.pollsmax.com/senate/texas/,Ken Paxton,0.42
+TX,SENATE,GENERAL,,false,Slingshot Strategies,2026-08-24,1000,LV,https://www.pollsmax.com/senate/texas/,James Talarico,0.48
+AK,SENATE,GENERAL,,false,Data for Progress,2026-08-04,605,LV,https://www.dataforprogress.org/blog/2026/8/17/as-alaskas-affordability-crisis-deepens-peltola-leads-in-senate-race,Mary Peltola,0.53
+AK,SENATE,GENERAL,,false,Data for Progress,2026-08-04,605,LV,https://www.dataforprogress.org/blog/2026/8/17/as-alaskas-affordability-crisis-deepens-peltola-leads-in-senate-race,Dan S. Sullivan,0.47
+AK,SENATE,GENERAL,,false,Alaska Survey Research,2026-08-05,1371,LV,https://www.newsweek.com/mary-peltola-chances-beating-dan-sullivan-flip-alaska-senate-seat-12337111,Mary Peltola,0.51
+AK,SENATE,GENERAL,,false,Alaska Survey Research,2026-08-05,1371,LV,https://www.newsweek.com/mary-peltola-chances-beating-dan-sullivan-flip-alaska-senate-seat-12337111,Dan S. Sullivan,0.49
+SC,SENATE,GENERAL,,false,Impact Research,2026-08-24,700,LV,https://www.pollsmax.com/senate/south-carolina/,Darline Graham,0.41
+SC,SENATE,GENERAL,,false,Impact Research,2026-08-24,700,LV,https://www.pollsmax.com/senate/south-carolina/,Annie Andrews,0.41
+SC,SENATE,GENERAL,,false,Abacus Data,2026-08-28,1507,LV,https://www.pollsmax.com/senate/south-carolina/,Darline Graham,0.55
+SC,SENATE,GENERAL,,false,Abacus Data,2026-08-28,1507,LV,https://www.pollsmax.com/senate/south-carolina/,Annie Andrews,0.42
+MI,SENATE,GENERAL,,false,TIPP Insights,2026-08-10,1215,LV,https://www.pollsmax.com/senate/michigan/,Abdul El-Sayed,0.45
+MI,SENATE,GENERAL,,false,TIPP Insights,2026-08-10,1215,LV,https://www.pollsmax.com/senate/michigan/,Mike Rogers,0.42
+MI,SENATE,GENERAL,,false,Fox News/Beacon Research,2026-08-10,1006,RV,https://www.foxnews.com/politics/fox-news-poll-senate-battle-looms-michigan,Mike Rogers,0.51
+MI,SENATE,GENERAL,,false,Fox News/Beacon Research,2026-08-10,1006,RV,https://www.foxnews.com/politics/fox-news-poll-senate-battle-looms-michigan,Abdul El-Sayed,0.47
+MI,SENATE,GENERAL,,false,Fabrizio Lee & Associates,2026-08-11,877,LV,https://www.pollsmax.com/senate/michigan/,Abdul El-Sayed,0.48
+MI,SENATE,GENERAL,,false,Fabrizio Lee & Associates,2026-08-11,877,LV,https://www.pollsmax.com/senate/michigan/,Mike Rogers,0.47
+MI,SENATE,GENERAL,,false,Susquehanna Polling & Research,2026-08-17,800,LV,https://www.fox2detroit.com/news/el-sayed-rogers-michigan-senate-polls-susquehanna-aarp,Abdul El-Sayed,0.46
+MI,SENATE,GENERAL,,false,Susquehanna Polling & Research,2026-08-17,800,LV,https://www.fox2detroit.com/news/el-sayed-rogers-michigan-senate-polls-susquehanna-aarp,Mike Rogers,0.39
+MI,SENATE,GENERAL,,false,EPIC-MRA,2026-08-28,600,LV,https://www.pollsmax.com/senate/michigan/,Abdul El-Sayed,0.47
+MI,SENATE,GENERAL,,false,EPIC-MRA,2026-08-28,600,LV,https://www.pollsmax.com/senate/michigan/,Mike Rogers,0.43
+MI,SENATE,GENERAL,,false,Abacus Data,2026-08-28,1507,LV,https://www.pollsmax.com/senate/michigan/,Abdul El-Sayed,0.49
+MI,SENATE,GENERAL,,false,Abacus Data,2026-08-28,1507,LV,https://www.pollsmax.com/senate/michigan/,Mike Rogers,0.45
+IA,SENATE,GENERAL,,false,Emerson College,2026-09-01,750,LV,https://emersoncollegepolling.com/iowa-2026-poll-hinson-leads-turek/,Ashley Hinson,0.50
+IA,SENATE,GENERAL,,false,Emerson College,2026-09-01,750,LV,https://emersoncollegepolling.com/iowa-2026-poll-hinson-leads-turek/,Josh Turek,0.45
+IA,GOVERNOR,GENERAL,,false,Emerson College,2026-09-01,750,LV,https://emersoncollegepolling.com/iowa-2026-poll-hinson-leads-turek/,Rob Sand,0.49
+IA,GOVERNOR,GENERAL,,false,Emerson College,2026-09-01,750,LV,https://emersoncollegepolling.com/iowa-2026-poll-hinson-leads-turek/,Zach Lahn,0.46
+NH,SENATE,GENERAL,,false,Saint Anselm College,2026-03-18,1491,RV,https://www.anselm.edu/about/anselmian-hub/news/new-poll-saint-anselm-college-survey-shows-democrats-gaining-ground-republicans-face-political-headwinds,Chris Pappas,0.46
+NH,SENATE,GENERAL,,false,Saint Anselm College,2026-03-18,1491,RV,https://www.anselm.edu/about/anselmian-hub/news/new-poll-saint-anselm-college-survey-shows-democrats-gaining-ground-republicans-face-political-headwinds,John Sununu,0.43
+NH,SENATE,GENERAL,,false,Emerson College,2026-03-23,1000,LV,https://emersoncollegepolling.com/new-hampshire-2026-sununu-leads-gop-nomination-ties-pappas-for-senate/,Chris Pappas,0.45
+NH,SENATE,GENERAL,,false,Emerson College,2026-03-23,1000,LV,https://emersoncollegepolling.com/new-hampshire-2026-sununu-leads-gop-nomination-ties-pappas-for-senate/,John Sununu,0.44
+NH,SENATE,GENERAL,,false,UNH Survey Center,2026-04-21,1295,LV,https://scholars.unh.edu/survey_center_polls/944/,Chris Pappas,0.49
+NH,SENATE,GENERAL,,false,UNH Survey Center,2026-04-21,1295,LV,https://scholars.unh.edu/survey_center_polls/944/,John Sununu,0.42
+NH,SENATE,GENERAL,,false,UNH Survey Center,2026-06-23,2396,LV,https://scholars.unh.edu/survey_center_polls/974/,Chris Pappas,0.47
+NH,SENATE,GENERAL,,false,UNH Survey Center,2026-06-23,2396,LV,https://scholars.unh.edu/survey_center_polls/974/,John Sununu,0.44
+NH,SENATE,GENERAL,,false,Saint Anselm College,2026-06-25,739,LV,https://www.anselm.edu/about/anselmian-hub/news/saint-anselm-college-survey-center-june-poll-finds-democrats-expand-generic-ballot-lead,Chris Pappas,0.47
+NH,SENATE,GENERAL,,false,Saint Anselm College,2026-06-25,739,LV,https://www.anselm.edu/about/anselmian-hub/news/saint-anselm-college-survey-center-june-poll-finds-democrats-expand-generic-ballot-lead,John Sununu,0.41
+NH,SENATE,GENERAL,,false,Saint Anselm College,2026-08-18,1411,LV,https://www.anselm.edu/about/anselmian-hub/news/new-saint-anselm-college-poll-finds-republicans-facing-midterm-headwinds-democratic-lead-widens,Chris Pappas,0.48
+NH,SENATE,GENERAL,,false,Saint Anselm College,2026-08-18,1411,LV,https://www.anselm.edu/about/anselmian-hub/news/new-saint-anselm-college-poll-finds-republicans-facing-midterm-headwinds-democratic-lead-widens,John Sununu,0.41
+NH,SENATE,GENERAL,,false,UNH Survey Center,2026-08-24,1878,LV,https://scholars.unh.edu/survey_center_polls/988/,Chris Pappas,0.43
+NH,SENATE,GENERAL,,false,UNH Survey Center,2026-08-24,1878,LV,https://scholars.unh.edu/survey_center_polls/988/,John Sununu,0.45
+NH,SENATE,GENERAL,,false,Fabrizio Lee & Associates,2026-08-30,600,LV,https://www.breitbart.com/politics/2026/09/03/john-sununu-leads-chris-pappas-new-hampshire-senate-gop-poll/,Chris Pappas,0.36
+NH,SENATE,GENERAL,,false,Fabrizio Lee & Associates,2026-08-30,600,LV,https://www.breitbart.com/politics/2026/09/03/john-sununu-leads-chris-pappas-new-hampshire-senate-gop-poll/,John Sununu,0.37
+ME,SENATE,GENERAL,,false,CNN/SSRS,2026-09-06,880,LV,https://www.pressherald.com/2026/09/09/still-no-space-between-susan-collins-troy-jackson-in-maine-senate-race-cnn-poll-finds/,Troy Jackson,0.48
+ME,SENATE,GENERAL,,false,CNN/SSRS,2026-09-06,880,LV,https://www.pressherald.com/2026/09/09/still-no-space-between-susan-collins-troy-jackson-in-maine-senate-race-cnn-poll-finds/,Susan Collins,0.45
+MI,SENATE,GENERAL,,false,CNN/SSRS,2026-09-06,843,LV,https://www.cnn.com/2026/09/09/politics/cnn-polls-maine-senate-michigan-senate-abdul-el-sayed-susan-collins,Abdul El-Sayed,0.47
+MI,SENATE,GENERAL,,false,CNN/SSRS,2026-09-06,843,LV,https://www.cnn.com/2026/09/09/politics/cnn-polls-maine-senate-michigan-senate-abdul-el-sayed-susan-collins,Mike Rogers,0.44
+MI,SENATE,GENERAL,,false,WDIV-TV/Detroit News,2026-09-03,600,LV,https://www.detroitnews.com/story/news/politics/2026/09/08/michigan-senate-poll-mike-rogers-abdul-el-sayed/91653231007/,Mike Rogers,0.458
+MI,SENATE,GENERAL,,false,WDIV-TV/Detroit News,2026-09-03,600,LV,https://www.detroitnews.com/story/news/politics/2026/09/08/michigan-senate-poll-mike-rogers-abdul-el-sayed/91653231007/,Abdul El-Sayed,0.444
+TX,SENATE,GENERAL,,false,AARP (Fabrizio Ward/Impact Research),2026-09-01,895,LV,https://www.aarp.org/press/releases/2026-09-10-new-aarp-texas-poll-highly-motivated-older-voters-could-shape-close-senate-governor-races/,James Talarico,0.48
+TX,SENATE,GENERAL,,false,AARP (Fabrizio Ward/Impact Research),2026-09-01,895,LV,https://www.aarp.org/press/releases/2026-09-10-new-aarp-texas-poll-highly-motivated-older-voters-could-shape-close-senate-governor-races/,Ken Paxton,0.44
+IA,SENATE,GENERAL,,false,Rasmussen Reports,2026-09-10,1031,LV,https://www.rasmussenreports.com/public_content/politics/elections/election_2026/election_2026_iowa_senate,Josh Turek,0.45
+IA,SENATE,GENERAL,,false,Rasmussen Reports,2026-09-10,1031,LV,https://www.rasmussenreports.com/public_content/politics/elections/election_2026/election_2026_iowa_senate,Ashley Hinson,0.40
+NC,SENATE,GENERAL,,false,Elon University,2026-08-31,800,LV,https://www.elon.edu/u/news/2026/09/10/elon-university-poll-cooper-maintains-double-digit-lead-in-north-carolina-u-s-senate-race/,Roy Cooper,0.49
+NC,SENATE,GENERAL,,false,Elon University,2026-08-31,800,LV,https://www.elon.edu/u/news/2026/09/10/elon-university-poll-cooper-maintains-double-digit-lead-in-north-carolina-u-s-senate-race/,Michael Whatley,0.38
+NC,SENATE,GENERAL,,false,East Carolina University,2026-09-03,675,LV,https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-leads-whatley-by-7-points,Roy Cooper,0.46
+NC,SENATE,GENERAL,,false,East Carolina University,2026-09-03,675,LV,https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-leads-whatley-by-7-points,Michael Whatley,0.39
+MI,SENATE,GENERAL,,false,Trafalgar Group,2026-09-09,1079,LV,https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/MI-Gen-Sen-Full-Report-0910.pdf,Abdul El-Sayed,0.463
+MI,SENATE,GENERAL,,false,Trafalgar Group,2026-09-09,1079,LV,https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/MI-Gen-Sen-Full-Report-0910.pdf,Mike Rogers,0.448
+GA,SENATE,GENERAL,,false,Trafalgar Group,2026-09-12,1091,LV,https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/GA-General-Full-Report-0912.pdf,Jon Ossoff,0.494
+GA,SENATE,GENERAL,,false,Trafalgar Group,2026-09-12,1091,LV,https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/GA-General-Full-Report-0912.pdf,Mike Collins,0.428
+NV,GOVERNOR,GENERAL,,false,Emerson College Polling,2026-09-08,680,LV,https://emersoncollegepolling.com/nevada-2026-poll-ford-and-lombardo/,Aaron Ford,0.44
+NV,GOVERNOR,GENERAL,,false,Emerson College Polling,2026-09-08,680,LV,https://emersoncollegepolling.com/nevada-2026-poll-ford-and-lombardo/,Joe Lombardo,0.42
+TX,SENATE,GENERAL,,false,Emerson College Polling,2026-09-14,1000,LV,https://emersoncollegepolling.com/texas-2026-poll-talarico-and-paxton-in-dead-heat-abbott-maintains-edge/,James Talarico,0.47,,,,
+TX,SENATE,GENERAL,,false,Emerson College Polling,2026-09-14,1000,LV,https://emersoncollegepolling.com/texas-2026-poll-talarico-and-paxton-in-dead-heat-abbott-maintains-edge/,Ken Paxton,0.46,,,,
+MI,SENATE,GENERAL,,false,Emerson College Polling,2026-09-14,1000,LV,https://emersoncollegepolling.com/michigan-2026-poll-el-sayed-and-rogers-locked-in-close-election/,Abdul El-Sayed,0.48,,,,
+MI,SENATE,GENERAL,,false,Emerson College Polling,2026-09-14,1000,LV,https://emersoncollegepolling.com/michigan-2026-poll-el-sayed-and-rogers-locked-in-close-election/,Mike Rogers,0.46,,,,
+ME,SENATE,GENERAL,,false,Quantus Insights,2026-09-15,644,LV,https://www.breitbart.com/politics/2026/09/16/poll-susan-collins-holds-narrow-lead-democrat-troy-jackson-maine/,Susan Collins,0.471,,,,
+ME,SENATE,GENERAL,,false,Quantus Insights,2026-09-15,644,LV,https://www.breitbart.com/politics/2026/09/16/poll-susan-collins-holds-narrow-lead-democrat-troy-jackson-maine/,Troy Jackson,0.464,,,,
+GA,GOVERNOR,GENERAL,,false,Rasmussen Reports,2026-09-14,1019,LV,https://www.rasmussenreports.com/public_content/politics/elections/election_2026/election_2026_georgia_governor,Rick Jackson,0.48,,,,
+GA,GOVERNOR,GENERAL,,false,Rasmussen Reports,2026-09-14,1019,LV,https://www.rasmussenreports.com/public_content/politics/elections/election_2026/election_2026_georgia_governor,Keisha Lance Bottoms,0.45,,,,
+OH,SENATE,GENERAL,,false,Bowling Green State University/YouGov,2026-09-10,1000,LV,https://www.wkyc.com/article/news/politics/elections/new-bgsuyougov-poll-shows-democrats-holding-narrow-2026-leads-in-ohio-governor-senate-races/512-8b33a16e-72f4-48ee-8862-8d422b48f806,Sherrod Brown,0.48,,,,
+OH,SENATE,GENERAL,,false,Bowling Green State University/YouGov,2026-09-10,1000,LV,https://www.wkyc.com/article/news/politics/elections/new-bgsuyougov-poll-shows-democrats-holding-narrow-2026-leads-in-ohio-governor-senate-races/512-8b33a16e-72f4-48ee-8862-8d422b48f806,Jon Husted,0.45,,,,
+IA,SENATE,GENERAL,,false,co/efficient,2026-09-16,831,LV,https://battlegrounds.coefficient.org/ia/,Ashley Hinson,0.46,,,,
+IA,SENATE,GENERAL,,false,co/efficient,2026-09-16,831,LV,https://battlegrounds.coefficient.org/ia/,Josh Turek,0.42,,,,
+KS,GOVERNOR,GENERAL,,false,Emerson College Polling,2026-09-16,750,LV,https://emersoncollegepolling.com/kansas-2026/,Ty Masterson,0.51,,,,
+KS,GOVERNOR,GENERAL,,false,Emerson College Polling,2026-09-16,750,LV,https://emersoncollegepolling.com/kansas-2026/,Cindy Holscher,0.44,,,,
+CO,HOUSE,GENERAL,,false,McLaughlin and Associates,2026-09-17,400,LV,https://coloradosun.com/2026/09/23/gabe-evans-manny-rutinel-poll/,Gabe Evans,0.48,,,,08
+CO,HOUSE,GENERAL,,false,McLaughlin and Associates,2026-09-17,400,LV,https://coloradosun.com/2026/09/23/gabe-evans-manny-rutinel-poll/,Manny Rutinel,0.46,,,,08
+FL,HOUSE,GENERAL,,false,Beacon Insights,2026-05-20,,,https://electionsfla.com/races/fl-25-house,Jared Moskowitz,0.43,,,,25
+FL,HOUSE,GENERAL,,false,Beacon Insights,2026-05-20,,,https://electionsfla.com/races/fl-25-house,Scott Singer,0.33,,,,25
+FL,HOUSE,GENERAL,,false,National Research Inc.,2026-10-15,400,LV,https://floridapolitics.com/archives/826146-internal-poll-gives-scott-singer-7-point-lead-over-incumbent-jared-moskowitz-in-cd-25/,Scott Singer,0.49,,,,25
+FL,HOUSE,GENERAL,,false,National Research Inc.,2026-10-15,400,LV,https://floridapolitics.com/archives/826146-internal-poll-gives-scott-singer-7-point-lead-over-incumbent-jared-moskowitz-in-cd-25/,Jared Moskowitz,0.42,,,,25
+FL,HOUSE,GENERAL,,false,Public Policy Polling,2026-10-22,592,LV,https://floridapolitics.com/archives/826445-democrats-answer-gop-internal-with-a-poll-showing-jared-moskowitz-up-47-to-42-in-cd-25/,Jared Moskowitz,0.47,,,,25
+FL,HOUSE,GENERAL,,false,Public Policy Polling,2026-10-22,592,LV,https://floridapolitics.com/archives/826445-democrats-answer-gop-internal-with-a-poll-showing-jared-moskowitz-up-47-to-42-in-cd-25/,Scott Singer,0.42,,,,25
+IA,HOUSE,GENERAL,,false,Bullfinch Group/Independent Center,2026-07-16,,,https://www.newsweek.com/christina-bohannan-edges-out-republican-incumbent-iowa-poll-2089555,Christina Bohannan,0.40,,,,01
+IA,HOUSE,GENERAL,,false,Bullfinch Group/Independent Center,2026-07-16,,,https://www.newsweek.com/christina-bohannan-edges-out-republican-incumbent-iowa-poll-2089555,Mariannette Miller-Meeks,0.35,,,,01
+IA,HOUSE,GENERAL,,false,Change Research,2025-10-27,638,LV,https://laurabelin.substack.com/p/ia-03-poll-tests-messages-against,Sarah Trone Garriott,0.53,,,,03
+IA,HOUSE,GENERAL,,false,Change Research,2025-10-27,638,LV,https://laurabelin.substack.com/p/ia-03-poll-tests-messages-against,Zach Nunn,0.40,,,,03
+MI,HOUSE,GENERAL,,false,Global Strategy Group,2026-08-13,,,https://www.thehousemajoritypac.com/news/hmp-poll-william-lawrence-leads-tom-barrett-in-mi-07,William Lawrence,0.49,,,,07
+MI,HOUSE,GENERAL,,false,Global Strategy Group,2026-08-13,,,https://www.thehousemajoritypac.com/news/hmp-poll-william-lawrence-leads-tom-barrett-in-mi-07,Tom Barrett,0.47,,,,07
+NJ,HOUSE,GENERAL,,false,StimSight Research,2026-09-12,,,https://centraljersey.com/2026/09/19/poll-shows-bennett-narrowly-ahead-of-kean-in-nj-7-as-firefighters-union-switches/,Rebecca Bennett,0.47,,,,07
+NJ,HOUSE,GENERAL,,false,StimSight Research,2026-09-12,,,https://centraljersey.com/2026/09/19/poll-shows-bennett-narrowly-ahead-of-kean-in-nj-7-as-firefighters-union-switches/,Thomas Kean Jr.,0.42,,,,07
+NY,HOUSE,GENERAL,,false,FM3 Research,2026-07-01,,,https://www.thehousemajoritypac.com/news/hmp-poll-cait-conley-leads-mike-lawler-in-ny-17,Cait Conley,0.51,,,,17
+NY,HOUSE,GENERAL,,false,FM3 Research,2026-07-01,,,https://www.thehousemajoritypac.com/news/hmp-poll-cait-conley-leads-mike-lawler-in-ny-17,Mike Lawler,0.45,,,,17
+OH,HOUSE,GENERAL,,false,co/efficient,2026-08-06,,,https://www.newsweek.com/poll-shows-max-miller-down-double-digits-as-he-loans-campaign-1-million-12294903,Brian Poindexter,0.47,,,,07
+OH,HOUSE,GENERAL,,false,co/efficient,2026-08-06,,,https://www.newsweek.com/poll-shows-max-miller-down-double-digits-as-he-loans-campaign-1-million-12294903,Max Miller,0.33,,,,07
+OH,HOUSE,GENERAL,,false,McLaughlin & Associates,2026-04-20,,,https://www.nrcc.org/2026/05/15/nrcc-releases-battleground-polling-in-oh-09/,Derek Merrin,0.47,,,,09
+OH,HOUSE,GENERAL,,false,McLaughlin & Associates,2026-04-20,,,https://www.nrcc.org/2026/05/15/nrcc-releases-battleground-polling-in-oh-09/,Marcy Kaptur,0.43,,,,09
+PA,HOUSE,GENERAL,,false,GBAO Research,2026-07-02,550,LV,https://prediction.com/news/brooks-leads-mackenzie-47-43-in-pa-07-s-only-sep-19-2026,Bob Brooks,0.47,,,,07
+PA,HOUSE,GENERAL,,false,GBAO Research,2026-07-02,550,LV,https://prediction.com/news/brooks-leads-mackenzie-47-43-in-pa-07-s-only-sep-19-2026,Ryan Mackenzie,0.43,,,,07
+PA,HOUSE,GENERAL,,false,Impact Research,2026-06-11,500,LV,https://www.newsweek.com/paige-cognetti-rob-bresnahan-pennsylvania-poll-2123211,Paige Cognetti,0.46,,,,08
+PA,HOUSE,GENERAL,,false,Impact Research,2026-06-11,500,LV,https://www.newsweek.com/paige-cognetti-rob-bresnahan-pennsylvania-poll-2123211,Rob Bresnahan Jr,0.45,,,,08
+PA,HOUSE,GENERAL,,false,Normington Petts,2026-04-23,,,https://www.cityandstatepa.com/politics/2026/05/janelle-stelson-works-toward-november-rematch-scott-perry/413531/,Janelle Stelson,0.51,,,,10
+PA,HOUSE,GENERAL,,false,Normington Petts,2026-04-23,,,https://www.cityandstatepa.com/politics/2026/05/janelle-stelson-works-toward-november-rematch-scott-perry/413531/,Scott Perry,0.45,,,,10
+TX,HOUSE,GENERAL,,false,Texas Southern University,2026-07-30,,,https://texpolls.com/races/us-house-tx34-2026,Vicente Gonzalez,0.45,,,,34
+TX,HOUSE,GENERAL,,false,Texas Southern University,2026-07-30,,,https://texpolls.com/races/us-house-tx34-2026,Eric Flores,0.42,,,,34
+TX,HOUSE,GENERAL,,false,Washington Post/Schar School,2026-10-19,626,LV,https://www.washingtonpost.com/politics/2026/10/23/two-texas-districts-gop-had-counted-now-feature-tight-house-races/,Vicente Gonzalez,0.50,,,,34
+TX,HOUSE,GENERAL,,false,Washington Post/Schar School,2026-10-19,626,LV,https://www.washingtonpost.com/politics/2026/10/23/two-texas-districts-gop-had-counted-now-feature-tight-house-races/,Eric Flores,0.43,,,,34
+WI,HOUSE,GENERAL,,false,FM3 Research,2026-06-25,,,https://www.thehousemajoritypac.com/news/hmp-poll-rebecca-cooke-leads-derrick-van-orden-in-wi-03,Rebecca Cooke,0.50,,,,03
+WI,HOUSE,GENERAL,,false,FM3 Research,2026-06-25,,,https://www.thehousemajoritypac.com/news/hmp-poll-rebecca-cooke-leads-derrick-van-orden-in-wi-03,Derrick Van Orden,0.46,,,,03
+NC,HOUSE,GENERAL,,false,GQR,2026-06-28,,,https://www.thecentersquare.com/north_carolina/article_900beff5-c690-4e5f-85c5-5d9fd9d63738.html,Don Davis,0.45,,,,01
+NC,HOUSE,GENERAL,,false,GQR,2026-06-28,,,https://www.thecentersquare.com/north_carolina/article_900beff5-c690-4e5f-85c5-5d9fd9d63738.html,Laurie Buckhout,0.41,,,,01
+GA,SENATE,GENERAL,,false,Quantus Insights,2026-09-16,645,LV,https://www.dailysignal.com/2026/09/22/poll-senate-race-collins/,Jon Ossoff,0.482,,,,
+GA,SENATE,GENERAL,,false,Quantus Insights,2026-09-16,645,LV,https://www.dailysignal.com/2026/09/22/poll-senate-race-collins/,Mike Collins,0.444,,,,
+GA,SENATE,GENERAL,,false,YouGov,2026-09-18,3447,RV,https://www.atlantanewsfirst.com/2026/09/23/new-poll-ossoff-holds-double-digit-lead-over-collins-governors-race-dead-heat/,Jon Ossoff,0.51,,,,
+GA,SENATE,GENERAL,,false,YouGov,2026-09-18,3447,RV,https://www.atlantanewsfirst.com/2026/09/23/new-poll-ossoff-holds-double-digit-lead-over-collins-governors-race-dead-heat/,Mike Collins,0.41,,,,
+GA,GOVERNOR,GENERAL,,false,YouGov,2026-09-18,3447,RV,https://www.atlantanewsfirst.com/2026/09/23/new-poll-ossoff-holds-double-digit-lead-over-collins-governors-race-dead-heat/,Rick Jackson,0.45,,,,
+GA,GOVERNOR,GENERAL,,false,YouGov,2026-09-18,3447,RV,https://www.atlantanewsfirst.com/2026/09/23/new-poll-ossoff-holds-double-digit-lead-over-collins-governors-race-dead-heat/,Keisha Lance Bottoms,0.44,,,,
+TX,SENATE,GENERAL,,false,Texas Southern University,2026-09-19,1800,LV,https://www.fox7austin.com/election/james-talarico-ken-paxton-texas-us-senate-tsu-poll,James Talarico,0.47,,,,
+TX,SENATE,GENERAL,,false,Texas Southern University,2026-09-19,1800,LV,https://www.fox7austin.com/election/james-talarico-ken-paxton-texas-us-senate-tsu-poll,Ken Paxton,0.46,,,,
+IA,SENATE,GENERAL,,false,Marist Poll,2026-09-20,1050,RV,https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-september-2026/,Josh Turek,0.50,,,,
+IA,SENATE,GENERAL,,false,Marist Poll,2026-09-20,1050,RV,https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-september-2026/,Ashley Hinson,0.42,,,,
+MI,SENATE,GENERAL,,false,Suffolk University,2026-09-20,500,LV,https://cbsaustin.com/news/nation-world/poll-democrat-abdul-el-sayed-leading-republican-mike-rogers-by-comfortable-margin-in-michigans-senate-race-midterm-election,Abdul El-Sayed,0.47,,,,
+MI,SENATE,GENERAL,,false,Suffolk University,2026-09-20,500,LV,https://cbsaustin.com/news/nation-world/poll-democrat-abdul-el-sayed-leading-republican-mike-rogers-by-comfortable-margin-in-michigans-senate-race-midterm-election,Mike Rogers,0.40,,,,
+OH,SENATE,GENERAL,,false,Trafalgar Group,2026-09-16,1085,LV,https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/OH-Midterms-Full-Report-0917.pdf,Sherrod Brown,0.45,,,,
+OH,SENATE,GENERAL,,false,Trafalgar Group,2026-09-16,1085,LV,https://www.thetrafalgargroup.org/wp-content/uploads/2026/09/OH-Midterms-Full-Report-0917.pdf,Jon Husted,0.42,,,,
+TX,SENATE,GENERAL,,false,Marist Poll,2026-09-20,1139,RV,https://maristpoll.marist.edu/polls/2026-midterm-elections-in-texas-september-2026/,James Talarico,0.50,,,,
+TX,SENATE,GENERAL,,false,Marist Poll,2026-09-20,1139,RV,https://maristpoll.marist.edu/polls/2026-midterm-elections-in-texas-september-2026/,Ken Paxton,0.44,,,,
+SC,SENATE,PRIMARY,REP,true,Trafalgar Group,2026-08-24,1031,LV,https://twitter.com/RobertCahaly/status/2092072107240837128,Darline Graham,0.48,,,2026-08-25,
+SC,SENATE,PRIMARY,REP,true,Trafalgar Group,2026-08-24,1031,LV,https://twitter.com/RobertCahaly/status/2092072107240837128,Ralph W Norman,0.48,,,2026-08-25,
+
+NC,SENATE,GENERAL,,false,Rasmussen Reports,2026-09-22,1047,LV,https://www.rasmussenreports.com/public_content/politics/elections/election_2026/election_2026_north_carolina_senate,Roy Cooper,0.48,,,,
+NC,SENATE,GENERAL,,false,Rasmussen Reports,2026-09-22,1047,LV,https://www.rasmussenreports.com/public_content/politics/elections/election_2026/election_2026_north_carolina_senate,Michael Whatley,0.41,,,,
+ME,SENATE,GENERAL,,false,Siena College Research Institute/NYT/Portland Press Herald,2026-09-22,619,LV,https://sri.siena.edu/2026/09/24/nytimes-siena-poll-of-likely-voters/,Susan Collins,0.49,,,,
+ME,SENATE,GENERAL,,false,Siena College Research Institute/NYT/Portland Press Herald,2026-09-22,619,LV,https://sri.siena.edu/2026/09/24/nytimes-siena-poll-of-likely-voters/,Troy Jackson,0.46,,,,
+OH,SENATE,GENERAL,,false,Rasmussen Reports,2026-09-23,1115,LV,https://www.rasmussenreports.com/public_content/politics/elections/election_2026/election_2026_ohio_senate,Sherrod Brown,0.46,,,,
+OH,SENATE,GENERAL,,false,Rasmussen Reports,2026-09-23,1115,LV,https://www.rasmussenreports.com/public_content/politics/elections/election_2026/election_2026_ohio_senate,Jon Husted,0.43,,,,
+NC,SENATE,GENERAL,,false,Catawba College/YouGov,2026-09-15,885,LV,https://www.newslinelocal.com/2026/09/30/election-2026-cooper-leads-whatley-by-12-in-catawba-poll/,Roy Cooper,0.48,,,,
+NC,SENATE,GENERAL,,false,Catawba College/YouGov,2026-09-15,885,LV,https://www.newslinelocal.com/2026/09/30/election-2026-cooper-leads-whatley-by-12-in-catawba-poll/,Michael Whatley,0.37,,,,
+NY,HOUSE,GENERAL,,false,Emerson College Polling/PIX11,2026-09-29,400,LV,https://emersoncollegepolling.com/ny-17-2026-poll/,Cait Conley,0.48,,,,17
+NY,HOUSE,GENERAL,,false,Emerson College Polling/PIX11,2026-09-29,400,LV,https://emersoncollegepolling.com/ny-17-2026-poll/,Mike Lawler,0.46,,,,17
+OH,SENATE,GENERAL,,false,Suffolk University/USA Today,2026-09-27,500,LV,https://www.nbc4i.com/news/your-local-election-hq/two-ohio-polls-show-sherrod-brown-leading-jon-husted-in-u-s-senate-race/,Sherrod Brown,0.47,,,,
+OH,SENATE,GENERAL,,false,Suffolk University/USA Today,2026-09-27,500,LV,https://www.nbc4i.com/news/your-local-election-hq/two-ohio-polls-show-sherrod-brown-leading-jon-husted-in-u-s-senate-race/,Jon Husted,0.44,,,,
+WI,GOVERNOR,GENERAL,,false,Marquette Law School Poll,2026-09-23,692,LV,https://www.tmj4.com/news/state/new-poll-crowley-holds-narrow-edge-over-tiffany-in-wisconsin-race-for-governor,David Crowley,0.49,,,,
+WI,GOVERNOR,GENERAL,,false,Marquette Law School Poll,2026-09-23,692,LV,https://www.tmj4.com/news/state/new-poll-crowley-holds-narrow-edge-over-tiffany-in-wisconsin-race-for-governor,Tom Tiffany,0.46,,,,
+KS,GOVERNOR,GENERAL,,false,NYT/Siena College,2026-09-30,605,LV,https://sri.siena.edu/2026/10/04/nytimes-siena-poll-of-likely-voters-gubernatorial-races-2/,Ty Masterson,0.49,,,,
+KS,GOVERNOR,GENERAL,,false,NYT/Siena College,2026-09-30,605,LV,https://sri.siena.edu/2026/10/04/nytimes-siena-poll-of-likely-voters-gubernatorial-races-2/,Cindy Holscher,0.44,,,,
+NC,SENATE,GENERAL,,false,East Carolina University,2026-10-03,810,LV,https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-s-lead-holds-at-7-points,Roy Cooper,0.50,,,,
+NC,SENATE,GENERAL,,false,East Carolina University,2026-10-03,810,LV,https://surveyresearch-ecu.reportablenews.com/pr/ecu-poll-cooper-s-lead-holds-at-7-points,Michael Whatley,0.43,,,,
+OH,SENATE,GENERAL,,false,CNN/SSRS,2026-10-05,760,RV,https://www.cnn.com/2026/10/08/politics/cnn-polls-ohio-iowa-senate-governor-midterms,Sherrod Brown,0.49,,,,
+OH,SENATE,GENERAL,,false,CNN/SSRS,2026-10-05,760,RV,https://www.cnn.com/2026/10/08/politics/cnn-polls-ohio-iowa-senate-governor-midterms,Jon Husted,0.43,,,,
+PA,GOVERNOR,GENERAL,,false,Quinnipiac University,2026-10-05,1159,LV,https://poll.qu.edu/poll-release?releaseid=3970,Josh Shapiro,0.59,,,,
+PA,GOVERNOR,GENERAL,,false,Quinnipiac University,2026-10-05,1159,LV,https://poll.qu.edu/poll-release?releaseid=3970,Stacy Garrity,0.34,,,,
+TX,SENATE,GENERAL,,false,Trafalgar Group,2026-10-08,1086,LV,https://www.thetrafalgargroup.org/wp-content/uploads/2026/10/TX-Midterms-Report-1009.pdf,James Talarico,0.471,,,,
+TX,SENATE,GENERAL,,false,Trafalgar Group,2026-10-08,1086,LV,https://www.thetrafalgargroup.org/wp-content/uploads/2026/10/TX-Midterms-Report-1009.pdf,Ken Paxton,0.436,,,,
+MI,GOVERNOR,GENERAL,,false,Mitchell Research & Communications,2026-10-01,682,LV,https://upnorthlive.com/news/local/michigan-governor-poll-jocelyn-benson-john-james-election-2026-mitchell-research-el-sayed-rogers,Jocelyn Benson,0.46,,,,
+MI,GOVERNOR,GENERAL,,false,Mitchell Research & Communications,2026-10-01,682,LV,https://upnorthlive.com/news/local/michigan-governor-poll-jocelyn-benson-john-james-election-2026-mitchell-research-el-sayed-rogers,John James,0.39,,,,
+GA,SENATE,GENERAL,,false,Trafalgar Group,2026-10-09,1101,LV,https://www.thetrafalgargroup.org/news/ga-senate-gen-1010/,Jon Ossoff,0.51,,,,
+GA,SENATE,GENERAL,,false,Trafalgar Group,2026-10-09,1101,LV,https://www.thetrafalgargroup.org/news/ga-senate-gen-1010/,Mike Collins,0.43,,,,
+ME,SENATE,GENERAL,,false,Marist Poll,2026-10-04,1505,RV,https://maristpoll.marist.edu/polls/midterm-elections-in-maine-october-2026/,Troy Jackson,0.51,,,,
+ME,SENATE,GENERAL,,false,Marist Poll,2026-10-04,1505,RV,https://maristpoll.marist.edu/polls/midterm-elections-in-maine-october-2026/,Susan Collins,0.47,,,,
+ME,SENATE,GENERAL,,false,Washington Post/Schar School,2026-10-05,,LV,https://www.washingtonpost.com/politics/2026/10/09/poll-democrat-troy-jackson-narrowly-leads-susan-collins-maine-senate-race/,Troy Jackson,0.50,,,,
+ME,SENATE,GENERAL,,false,Washington Post/Schar School,2026-10-05,,LV,https://www.washingtonpost.com/politics/2026/10/09/poll-democrat-troy-jackson-narrowly-leads-susan-collins-maine-senate-race/,Susan Collins,0.46,,,,
+NC,SENATE,GENERAL,,false,SurveyUSA (WRAL/WSOC),2026-10-11,643,LV,https://www.wral.com/news/nccapitol/wral-nc-us-senate-poll-cooper-whatley-tillis-trump-stein-approval-midterm-october-2026/,Roy Cooper,0.54,,,,
+NC,SENATE,GENERAL,,false,SurveyUSA (WRAL/WSOC),2026-10-11,643,LV,https://www.wral.com/news/nccapitol/wral-nc-us-senate-poll-cooper-whatley-tillis-trump-stein-approval-midterm-october-2026/,Michael Whatley,0.40,,,,
+TX,SENATE,GENERAL,,false,UMass Lowell/YouGov,2026-09-28,850,LV,https://www.uml.edu/news/press-releases/2026/10092026-texas-poll.aspx,James Talarico,0.45,,,,
+TX,SENATE,GENERAL,,false,UMass Lowell/YouGov,2026-09-28,850,LV,https://www.uml.edu/news/press-releases/2026/10092026-texas-poll.aspx,Ken Paxton,0.45,,,,
+GA,GOVERNOR,GENERAL,,false,InsiderAdvantage,2026-10-13,800,LV,https://www.atlantanewsfirst.com/2026/10/14/new-poll-shows-jackson-leading-bottoms-despite-skipping-gpb-governors-debate/,Rick Jackson,0.49,,,,
+GA,GOVERNOR,GENERAL,,false,InsiderAdvantage,2026-10-13,800,LV,https://www.atlantanewsfirst.com/2026/10/14/new-poll-shows-jackson-leading-bottoms-despite-skipping-gpb-governors-debate/,Keisha Lance Bottoms,0.47,,,,
+TX,SENATE,GENERAL,,false,Marist Poll,2026-10-11,1196,LV,https://maristpoll.marist.edu/polls/2026-midterm-elections-in-texas-october-2026/,James Talarico,0.47,,,,
+TX,SENATE,GENERAL,,false,Marist Poll,2026-10-11,1196,LV,https://maristpoll.marist.edu/polls/2026-midterm-elections-in-texas-october-2026/,Ken Paxton,0.45,,,,
+IA,GOVERNOR,GENERAL,,false,Marist Poll,2026-10-11,1100,LV,https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-october-2026/,Rob Sand,0.52,,,,
+IA,GOVERNOR,GENERAL,,false,Marist Poll,2026-10-11,1100,LV,https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-october-2026/,Zach Lahn,0.45,,,,
+IA,SENATE,GENERAL,,false,Marist Poll,2026-10-11,1100,LV,https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-october-2026/,Josh Turek,0.48,,,,
+IA,SENATE,GENERAL,,false,Marist Poll,2026-10-11,1100,LV,https://maristpoll.marist.edu/polls/2026-midterm-elections-in-iowa-october-2026/,Ashley Hinson,0.45,,,,
+ME,SENATE,GENERAL,,false,Suffolk University,2026-10-11,500,LV,https://www.newsweek.com/maine-senate-polling-as-susan-collins-troy-jackson-head-into-fourth-debate-12569146,Troy Jackson,0.49,,,,
+ME,SENATE,GENERAL,,false,Suffolk University,2026-10-11,500,LV,https://www.newsweek.com/maine-senate-polling-as-susan-collins-troy-jackson-head-into-fourth-debate-12569146,Susan Collins,0.47,,,,
+VA,HOUSE,GENERAL,,false,Christopher Newport University Wason Center,2026-10-10,702,LV,https://cnu.edu/wason/surveys/archive/2026-10-14.html,Elaine G. Luria,0.46,,,,02
+VA,HOUSE,GENERAL,,false,Christopher Newport University Wason Center,2026-10-10,702,LV,https://cnu.edu/wason/surveys/archive/2026-10-14.html,Jen Kiggans,0.43,,,,02
+TX,SENATE,GENERAL,,false,UT/Texas Politics Project,2026-10-05,861,LV,https://texaspolitics.utexas.edu/blog/new-ut-texas-politics-project-poll-finds-talarico-leading-paxton-abbott-leading-hinojosa-continued-resistance-to-data-centers-2,James Talarico,0.50,,,,
+TX,SENATE,GENERAL,,false,UT/Texas Politics Project,2026-10-05,861,LV,https://texaspolitics.utexas.edu/blog/new-ut-texas-politics-project-poll-finds-talarico-leading-paxton-abbott-leading-hinojosa-continued-resistance-to-data-centers-2,Ken Paxton,0.47,,,,
+MI,SENATE,GENERAL,,false,Tyson Group,2026-10-08,600,LV,https://www.breitbart.com/politics/2026/10/15/exclusive-poll-shows-mike-rogers-edging-out-abdul-el-sayed-in-michigan-senate-race/,Mike Rogers,0.46,,,,
+MI,SENATE,GENERAL,,false,Tyson Group,2026-10-08,600,LV,https://www.breitbart.com/politics/2026/10/15/exclusive-poll-shows-mike-rogers-edging-out-abdul-el-sayed-in-michigan-senate-race/,Abdul El-Sayed,0.44,,,,
+OH,SENATE,GENERAL,,false,co/efficient,2026-10-06,925,LV,https://battlegrounds.coefficient.org/oh/,Jon Husted,0.44,,,,
+OH,SENATE,GENERAL,,false,co/efficient,2026-10-06,925,LV,https://battlegrounds.coefficient.org/oh/,Sherrod Brown,0.43,,,,
+IA,SENATE,GENERAL,,false,Emerson College Polling/Nexstar Media,2026-10-06,650,LV,https://www.ourquadcities.com/news/state-news/iowa-news/iowa-2026-poll-toss-up-in-u-s-senate-race-sand-maintains-edge-for-governor/,Ashley Hinson,0.47,,,,
+IA,SENATE,GENERAL,,false,Emerson College Polling/Nexstar Media,2026-10-06,650,LV,https://www.ourquadcities.com/news/state-news/iowa-news/iowa-2026-poll-toss-up-in-u-s-senate-race-sand-maintains-edge-for-governor/,Josh Turek,0.45,,,,
+IA,GOVERNOR,GENERAL,,false,Emerson College Polling/Nexstar Media,2026-10-06,650,LV,https://www.ourquadcities.com/news/state-news/iowa-news/iowa-2026-poll-toss-up-in-u-s-senate-race-sand-maintains-edge-for-governor/,Rob Sand,0.49,,,,
+IA,GOVERNOR,GENERAL,,false,Emerson College Polling/Nexstar Media,2026-10-06,650,LV,https://www.ourquadcities.com/news/state-news/iowa-news/iowa-2026-poll-toss-up-in-u-s-senate-race-sand-maintains-edge-for-governor/,Zach Lahn,0.45,,,,
+NV,GOVERNOR,GENERAL,,false,Noble Predictive Insights,2026-09-26,708,LV,https://www.noblepredictiveinsights.com/post/lombardo-tries-to-escape-trump-s-orbit-up-2-over-ford,Joe Lombardo,0.45,,,,
+NV,GOVERNOR,GENERAL,,false,Noble Predictive Insights,2026-09-26,708,LV,https://www.noblepredictiveinsights.com/post/lombardo-tries-to-escape-trump-s-orbit-up-2-over-ford,Aaron Ford,0.43,,,,
+TX,SENATE,GENERAL,,false,InsiderAdvantage,2026-10-14,1200,LV,https://insideradvantage.com/insideradvantage-senate-surveys-texas-paxton-49-talarico-48-kansas-marshall-48-hamilton-47-maine-jackson-49-collins-47/,Ken Paxton,0.49,,,,
+TX,SENATE,GENERAL,,false,InsiderAdvantage,2026-10-14,1200,LV,https://insideradvantage.com/insideradvantage-senate-surveys-texas-paxton-49-talarico-48-kansas-marshall-48-hamilton-47-maine-jackson-49-collins-47/,James Talarico,0.48,,,,
+ME,SENATE,GENERAL,,false,InsiderAdvantage,2026-10-14,1200,LV,https://insideradvantage.com/insideradvantage-senate-surveys-texas-paxton-49-talarico-48-kansas-marshall-48-hamilton-47-maine-jackson-49-collins-47/,Troy Jackson,0.49,,,,
+ME,SENATE,GENERAL,,false,InsiderAdvantage,2026-10-14,1200,LV,https://insideradvantage.com/insideradvantage-senate-surveys-texas-paxton-49-talarico-48-kansas-marshall-48-hamilton-47-maine-jackson-49-collins-47/,Susan Collins,0.47,,,,
+OH,SENATE,GENERAL,,false,Bowling Green State University/YouGov,2026-10-09,1000,LV,https://thehill.com/homenews/campaign/6154137-ohio-polls-democrat-surge/,Sherrod Brown,0.48,,,,
+OH,SENATE,GENERAL,,false,Bowling Green State University/YouGov,2026-10-09,1000,LV,https://thehill.com/homenews/campaign/6154137-ohio-polls-democrat-surge/,Jon Husted,0.42,,,,
+GA,SENATE,GENERAL,,false,Wedgewood Polls,2026-10-03,600,LV,https://www.newsweek.com/jon-ossoff-extends-lead-over-mike-collins-in-georgia-senate-race-poll-12552612,Jon Ossoff,0.55,,,,
+GA,SENATE,GENERAL,,false,Wedgewood Polls,2026-10-03,600,LV,https://www.newsweek.com/jon-ossoff-extends-lead-over-mike-collins-in-georgia-senate-race-poll-12552612,Mike Collins,0.45,,,,
+AZ,GOVERNOR,GENERAL,,false,HighGround Public Affairs,2026-10-08,400,LV,https://www.dailykos.com/stories/2026/10/14/800111895/elections/gop-braces-for-devastating-wipeout-arizona/,Katie Hobbs,0.505,,,,
+AZ,GOVERNOR,GENERAL,,false,HighGround Public Affairs,2026-10-08,400,LV,https://www.dailykos.com/stories/2026/10/14/800111895/elections/gop-braces-for-devastating-wipeout-arizona/,Andy Biggs,0.337,,,,
+WI,GOVERNOR,GENERAL,,false,City Forward Collective/CFC Action Fund (YouGov),2026-10-09,2000,A,https://urbanmilwaukee.com/pressrelease/new-wisconsin-poll-crowley-leads-tiffany-46-to-42-in-governors-race/,David Crowley,0.46,,,,
+WI,GOVERNOR,GENERAL,,false,City Forward Collective/CFC Action Fund (YouGov),2026-10-09,2000,A,https://urbanmilwaukee.com/pressrelease/new-wisconsin-poll-crowley-leads-tiffany-46-to-42-in-governors-race/,Tom Tiffany,0.42,,,,
+TX,SENATE,GENERAL,,false,CBS News/YouGov,2026-10-16,1492,LV,https://www.cbsnews.com/news/texas-senate-talarico-paxton-poll/,James Talarico,0.51,,,,
+TX,SENATE,GENERAL,,false,CBS News/YouGov,2026-10-16,1492,LV,https://www.cbsnews.com/news/texas-senate-talarico-paxton-poll/,Ken Paxton,0.49,,,,
+PA,HOUSE,GENERAL,,false,Susquehanna Polling and Research,2026-10-11,300,LV,https://www.yahoo.com/news/politics/articles/janelle-stelson-leading-scott-perry-171153518.html,Janelle Stelson,0.49,,,,10
+PA,HOUSE,GENERAL,,false,Susquehanna Polling and Research,2026-10-11,300,LV,https://www.yahoo.com/news/politics/articles/janelle-stelson-leading-scott-perry-171153518.html,Scott Perry,0.46,,,,10
+GA,GOVERNOR,GENERAL,,false,Atlanta Journal-Constitution/University of Georgia SPIA,2026-10-15,1000,LV,https://www.wsbtv.com/news/local/ajcuga-poll-bottoms-jackson-dead-heat-georgia-governor-race/76TN3NROXRG4HDILVYDUMJS4RQ/,Rick Jackson,0.46,,,,
+GA,GOVERNOR,GENERAL,,false,Atlanta Journal-Constitution/University of Georgia SPIA,2026-10-15,1000,LV,https://www.wsbtv.com/news/local/ajcuga-poll-bottoms-jackson-dead-heat-georgia-governor-race/76TN3NROXRG4HDILVYDUMJS4RQ/,Keisha Lance Bottoms,0.45,,,,
+TX,SENATE,GENERAL,,false,University of Houston Hobby School,2026-10-14,2000,LV,https://www.uh.edu/news-events/stories/2026/october/10192026-hobby-texas-races.php,James Talarico,0.48,,,,
+TX,SENATE,GENERAL,,false,University of Houston Hobby School,2026-10-14,2000,LV,https://www.uh.edu/news-events/stories/2026/october/10192026-hobby-texas-races.php,Ken Paxton,0.46,,,,
+NC,SENATE,GENERAL,,false,Elon University,2026-10-08,800,LV,https://www.elon.edu/u/news/2026/10/20/final-elon-university-poll-before-election-day-cooper-has-double-digit-lead-over-whatley-in-nc-us-senate-race/,Roy Cooper,0.52,,,,
+NC,SENATE,GENERAL,,false,Elon University,2026-10-08,800,LV,https://www.elon.edu/u/news/2026/10/20/final-elon-university-poll-before-election-day-cooper-has-double-digit-lead-over-whatley-in-nc-us-senate-race/,Michael Whatley,0.39,,,,
+OH,SENATE,GENERAL,,false,Marist Poll,2026-10-18,1176,LV,https://maristpoll.marist.edu/polls/midterm-elections-in-ohio-october-2026/,Sherrod Brown,0.48,,,,
+OH,SENATE,GENERAL,,false,Marist Poll,2026-10-18,1176,LV,https://maristpoll.marist.edu/polls/midterm-elections-in-ohio-october-2026/,Jon Husted,0.44,,,,
+NV,GOVERNOR,GENERAL,,false,Noble Predictive Insights,2026-10-13,766,RV,https://www.noblepredictiveinsights.com/post/nevada-s-2026-governor-s-race-lombardo-and-ford-locked-in-early-dead-heat,Joe Lombardo,0.40,,,,
+NV,GOVERNOR,GENERAL,,false,Noble Predictive Insights,2026-10-13,766,RV,https://www.noblepredictiveinsights.com/post/nevada-s-2026-governor-s-race-lombardo-and-ford-locked-in-early-dead-heat,Aaron Ford,0.37,,,,
+AK,SENATE,GENERAL,,false,Rasmussen Reports,2026-10-15,775,LV,https://www.newsweek.com/mary-peltola-is-pulling-ahead-in-the-final-stretch-against-dan-sullivan-12592675,Mary Peltola,0.44,,,,
+AK,SENATE,GENERAL,,false,Rasmussen Reports,2026-10-15,775,LV,https://www.newsweek.com/mary-peltola-is-pulling-ahead-in-the-final-stretch-against-dan-sullivan-12592675,Dan S. Sullivan,0.42,,,,
+OH,SENATE,GENERAL,,false,ActiVote,2026-10-18,400,LV,https://www.activote.net/polls/2026/oh-u-s-senate/2026-10-18/,Jon Husted,0.502,,,,
+OH,SENATE,GENERAL,,false,ActiVote,2026-10-18,400,LV,https://www.activote.net/polls/2026/oh-u-s-senate/2026-10-18/,Sherrod Brown,0.498,,,,
+OH,SENATE,GENERAL,,false,Cook Political Report (New River Strategies/GS Strategy Group),2026-10-13,959,LV,https://www.newsweek.com/republicans-dealt-triple-senate-polling-blow-by-leading-election-forecaster-12602006,Sherrod Brown,0.49,,,,
+OH,SENATE,GENERAL,,false,Cook Political Report (New River Strategies/GS Strategy Group),2026-10-13,959,LV,https://www.newsweek.com/republicans-dealt-triple-senate-polling-blow-by-leading-election-forecaster-12602006,Jon Husted,0.43,,,,
+IA,SENATE,GENERAL,,false,Cook Political Report (New River Strategies/GS Strategy Group),2026-10-13,602,LV,https://www.newsweek.com/republicans-dealt-triple-senate-polling-blow-by-leading-election-forecaster-12602006,Josh Turek,0.46,,,,
+IA,SENATE,GENERAL,,false,Cook Political Report (New River Strategies/GS Strategy Group),2026-10-13,602,LV,https://www.newsweek.com/republicans-dealt-triple-senate-polling-blow-by-leading-election-forecaster-12602006,Ashley Hinson,0.44,,,,
+TX,SENATE,GENERAL,,false,Cook Political Report (New River Strategies/GS Strategy Group),2026-10-13,934,LV,https://www.newsweek.com/republicans-dealt-triple-senate-polling-blow-by-leading-election-forecaster-12602006,James Talarico,0.49,,,,
+TX,SENATE,GENERAL,,false,Cook Political Report (New River Strategies/GS Strategy Group),2026-10-13,934,LV,https://www.newsweek.com/republicans-dealt-triple-senate-polling-blow-by-leading-election-forecaster-12602006,Ken Paxton,0.44,,,,
+TX,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-10-19,1398,LV,https://www.foxnews.com/politics/fox-news-poll-texas-senate-race-galloping-toward-photo-finish,James Talarico,0.49,,,,
+TX,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-10-19,1398,LV,https://www.foxnews.com/politics/fox-news-poll-texas-senate-race-galloping-toward-photo-finish,Ken Paxton,0.49,,,,
+MI,SENATE,GENERAL,,false,Marist Poll,2026-10-18,1185,RV,https://maristpoll.marist.edu/polls/midterm-elections-in-michigan-october-2026/,Abdul El-Sayed,0.50,,,,
+MI,SENATE,GENERAL,,false,Marist Poll,2026-10-18,1185,RV,https://maristpoll.marist.edu/polls/midterm-elections-in-michigan-october-2026/,Mike Rogers,0.44,,,,
+MI,GOVERNOR,GENERAL,,false,Marist Poll,2026-10-18,1185,RV,https://maristpoll.marist.edu/polls/midterm-elections-in-michigan-october-2026/,Jocelyn Benson,0.56,,,,
+MI,GOVERNOR,GENERAL,,false,Marist Poll,2026-10-18,1185,RV,https://maristpoll.marist.edu/polls/midterm-elections-in-michigan-october-2026/,John James,0.45,,,,
+MN,SENATE,GENERAL,,false,Rasmussen Reports,2026-10-21,1182,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.48,,,,
+MN,SENATE,GENERAL,,false,Rasmussen Reports,2026-10-21,1182,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.45,,,,
+MN,SENATE,GENERAL,,false,Trafalgar Group,2026-10-15,1079,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.48,,,,
+MN,SENATE,GENERAL,,false,Trafalgar Group,2026-10-15,1079,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.45,,,,
+MN,SENATE,GENERAL,,false,SurveyUSA,2026-10-12,718,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.45,,,,
+MN,SENATE,GENERAL,,false,SurveyUSA,2026-10-12,718,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.42,,,,
+MN,SENATE,GENERAL,,false,Mason-Dixon Polling & Strategy,2026-10-07,800,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.47,,,,
+MN,SENATE,GENERAL,,false,Mason-Dixon Polling & Strategy,2026-10-07,800,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.43,,,,
+MN,SENATE,GENERAL,,false,Rasmussen Reports,2026-10-07,856,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.48,,,,
+MN,SENATE,GENERAL,,false,Rasmussen Reports,2026-10-07,856,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.45,,,,
+MN,SENATE,GENERAL,,false,Morning Consult,2026-10-07,1000,RV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.45,,,,
+MN,SENATE,GENERAL,,false,Morning Consult,2026-10-07,1000,RV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.41,,,,
+MN,SENATE,GENERAL,,false,GQR,2026-10-04,800,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.50,,,,
+MN,SENATE,GENERAL,,false,GQR,2026-10-04,800,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.42,,,,
+MN,SENATE,GENERAL,,false,Big Data Poll,2026-09-30,622,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.40,,,,
+MN,SENATE,GENERAL,,false,Big Data Poll,2026-09-30,622,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.38,,,,
+MN,SENATE,GENERAL,,false,InsiderAdvantage,2026-09-29,1200,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.46,,,,
+MN,SENATE,GENERAL,,false,InsiderAdvantage,2026-09-29,1200,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.45,,,,
+MN,SENATE,GENERAL,,false,co/efficient,2026-09-15,833,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.43,,,,
+MN,SENATE,GENERAL,,false,co/efficient,2026-09-15,833,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.42,,,,
+MN,SENATE,GENERAL,,false,SurveyUSA,2026-09-14,654,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.42,,,,
+MN,SENATE,GENERAL,,false,SurveyUSA,2026-09-14,654,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.42,,,,
+MN,SENATE,GENERAL,,false,Quantus Insights,2026-09-10,720,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.48,,,,
+MN,SENATE,GENERAL,,false,Quantus Insights,2026-09-10,720,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.44,,,,
+MN,SENATE,GENERAL,,false,TIPP Insights,2026-09-02,1201,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.44,,,,
+MN,SENATE,GENERAL,,false,TIPP Insights,2026-09-02,1201,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.42,,,,
+MN,SENATE,GENERAL,,false,Deep Root Analytics,2026-08-18,597,RV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.50,,,,
+MN,SENATE,GENERAL,,false,Deep Root Analytics,2026-08-18,597,RV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.45,,,,
+MN,SENATE,GENERAL,,false,SurveyUSA,2026-08-17,661,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.46,,,,
+MN,SENATE,GENERAL,,false,SurveyUSA,2026-08-17,661,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.41,,,,
+MN,SENATE,GENERAL,,false,Impact Research,2026-05-28,808,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.51,,,,
+MN,SENATE,GENERAL,,false,Impact Research,2026-05-28,808,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.44,,,,
+MN,SENATE,GENERAL,,false,Emerson College,2026-02-08,1000,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.47,,,,
+MN,SENATE,GENERAL,,false,Emerson College,2026-02-08,1000,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.41,,,,
+MN,SENATE,GENERAL,,false,Impact Research,2025-07-11,604,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Peggy Flanagan,0.48,,,,
+MN,SENATE,GENERAL,,false,Impact Research,2025-07-11,604,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_Minnesota,Michele Tafoya,0.45,,,,
+MN,GOVERNOR,GENERAL,,false,SurveyUSA,2026-10-12,718,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Amy Klobuchar,0.48,,,,
+MN,GOVERNOR,GENERAL,,false,SurveyUSA,2026-10-12,718,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Lisa Demuth,0.41,,,,
+MN,GOVERNOR,GENERAL,,false,Mason-Dixon Polling & Strategy,2026-10-07,800,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Amy Klobuchar,0.50,,,,
+MN,GOVERNOR,GENERAL,,false,Mason-Dixon Polling & Strategy,2026-10-07,800,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Lisa Demuth,0.41,,,,
+MN,GOVERNOR,GENERAL,,false,Morning Consult,2026-10-07,1000,RV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Amy Klobuchar,0.48,,,,
+MN,GOVERNOR,GENERAL,,false,Morning Consult,2026-10-07,1000,RV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Lisa Demuth,0.39,,,,
+MN,GOVERNOR,GENERAL,,false,co/efficient,2026-09-15,833,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Amy Klobuchar,0.47,,,,
+MN,GOVERNOR,GENERAL,,false,co/efficient,2026-09-15,833,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Lisa Demuth,0.45,,,,
+MN,GOVERNOR,GENERAL,,false,SurveyUSA,2026-09-14,654,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Amy Klobuchar,0.47,,,,
+MN,GOVERNOR,GENERAL,,false,SurveyUSA,2026-09-14,654,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Lisa Demuth,0.40,,,,
+MN,GOVERNOR,GENERAL,,false,TIPP Insights,2026-09-02,1201,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Amy Klobuchar,0.50,,,,
+MN,GOVERNOR,GENERAL,,false,TIPP Insights,2026-09-02,1201,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Lisa Demuth,0.40,,,,
+MN,GOVERNOR,GENERAL,,false,SurveyUSA,2026-08-17,661,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Amy Klobuchar,0.51,,,,
+MN,GOVERNOR,GENERAL,,false,SurveyUSA,2026-08-17,661,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Lisa Demuth,0.36,,,,
+MN,GOVERNOR,GENERAL,,false,Mason-Dixon Polling & Strategy,2026-06-10,800,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Amy Klobuchar,0.48,,,,
+MN,GOVERNOR,GENERAL,,false,Mason-Dixon Polling & Strategy,2026-06-10,800,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Lisa Demuth,0.40,,,,
+MN,GOVERNOR,GENERAL,,false,Emerson College,2026-02-08,1000,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Amy Klobuchar,0.51,,,,
+MN,GOVERNOR,GENERAL,,false,Emerson College,2026-02-08,1000,LV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Lisa Demuth,0.38,,,,
+MN,GOVERNOR,GENERAL,,false,SurveyUSA,2026-01-30,575,RV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Amy Klobuchar,0.49,,,,
+MN,GOVERNOR,GENERAL,,false,SurveyUSA,2026-01-30,575,RV,https://en.wikipedia.org/wiki/2026_Minnesota_gubernatorial_election,Lisa Demuth,0.34,,,,
+NH,SENATE,GENERAL,,false,Saint Anselm College,2026-10-20,1672,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.50,,,,
+NH,SENATE,GENERAL,,false,Saint Anselm College,2026-10-20,1672,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.43,,,,
+NH,SENATE,GENERAL,,false,National Public Affairs,2026-10-12,600,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.50,,,,
+NH,SENATE,GENERAL,,false,National Public Affairs,2026-10-12,600,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.45,,,,
+NH,SENATE,GENERAL,,false,YouGov,2026-10-05,1520,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.51,,,,
+NH,SENATE,GENERAL,,false,YouGov,2026-10-05,1520,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.43,,,,
+NH,SENATE,GENERAL,,false,Saint Anselm College,2026-09-29,1042,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.51,,,,
+NH,SENATE,GENERAL,,false,Saint Anselm College,2026-09-29,1042,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.44,,,,
+NH,SENATE,GENERAL,,false,Trafalgar Group,2026-09-27,1082,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.47,,,,
+NH,SENATE,GENERAL,,false,Trafalgar Group,2026-09-27,1082,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.41,,,,
+NH,SENATE,GENERAL,,false,New York Times/Siena College,2026-09-22,613,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.50,,,,
+NH,SENATE,GENERAL,,false,New York Times/Siena College,2026-09-22,613,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.45,,,,
+NH,SENATE,GENERAL,,false,UNH Survey Center,2026-09-21,1418,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.50,,,,
+NH,SENATE,GENERAL,,false,UNH Survey Center,2026-09-21,1418,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.42,,,,
+NH,SENATE,GENERAL,,false,InsiderAdvantage,2026-09-17,1200,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.48,,,,
+NH,SENATE,GENERAL,,false,InsiderAdvantage,2026-09-17,1200,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.40,,,,
+NH,SENATE,GENERAL,,false,co/efficient,2026-09-11,958,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.46,,,,
+NH,SENATE,GENERAL,,false,co/efficient,2026-09-11,958,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.46,,,,
+NH,SENATE,GENERAL,,false,Rasmussen Reports,2026-09-10,1000,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.45,,,,
+NH,SENATE,GENERAL,,false,Rasmussen Reports,2026-09-10,1000,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.34,,,,
+NH,SENATE,GENERAL,,false,Peak Insights,2026-06-27,500,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.43,,,,
+NH,SENATE,GENERAL,,false,Peak Insights,2026-06-27,500,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.42,,,,
+NH,SENATE,GENERAL,,false,yes. every kid.,2026-01-29,563,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.45,,,,
+NH,SENATE,GENERAL,,false,yes. every kid.,2026-01-29,563,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.41,,,,
+NH,SENATE,GENERAL,,false,UNH Survey Center,2026-01-19,2053,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.50,,,,
+NH,SENATE,GENERAL,,false,UNH Survey Center,2026-01-19,2053,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.45,,,,
+NH,SENATE,GENERAL,,false,NHJournal/Praecones Analytica,2025-12-28,603,RV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.42,,,,
+NH,SENATE,GENERAL,,false,NHJournal/Praecones Analytica,2025-12-28,603,RV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.36,,,,
+NH,SENATE,GENERAL,,false,Guidant Polling and Strategy,2025-12-11,600,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.47,,,,
+NH,SENATE,GENERAL,,false,Guidant Polling and Strategy,2025-12-11,600,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.44,,,,
+NH,SENATE,GENERAL,,false,Saint Anselm College,2025-11-19,2212,RV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.44,,,,
+NH,SENATE,GENERAL,,false,Saint Anselm College,2025-11-19,2212,RV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.41,,,,
+NH,SENATE,GENERAL,,false,co/efficient,2025-10-13,1034,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.45,,,,
+NH,SENATE,GENERAL,,false,co/efficient,2025-10-13,1034,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.42,,,,
+NH,SENATE,GENERAL,,false,UNH Survey Center,2025-09-23,1235,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.49,,,,
+NH,SENATE,GENERAL,,false,UNH Survey Center,2025-09-23,1235,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.43,,,,
+NH,SENATE,GENERAL,,false,co/efficient,2025-09-12,904,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.46,,,,
+NH,SENATE,GENERAL,,false,co/efficient,2025-09-12,904,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.43,,,,
+NH,SENATE,GENERAL,,false,1892 Polling,2025-09-04,500,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,Chris Pappas,0.45,,,,
+NH,SENATE,GENERAL,,false,1892 Polling,2025-09-04,500,LV,https://en.wikipedia.org/wiki/2026_United_States_Senate_election_in_New_Hampshire,John Sununu,0.43,,,,
+NH,GOVERNOR,GENERAL,,false,Saint Anselm College,2026-10-20,1672,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Kelly Ayotte,0.50,,,,
+NH,GOVERNOR,GENERAL,,false,Saint Anselm College,2026-10-20,1672,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Cinde Warmington,0.42,,,,
+NH,GOVERNOR,GENERAL,,false,National Public Affairs,2026-10-12,600,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Kelly Ayotte,0.54,,,,
+NH,GOVERNOR,GENERAL,,false,National Public Affairs,2026-10-12,600,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Cinde Warmington,0.38,,,,
+NH,GOVERNOR,GENERAL,,false,YouGov,2026-10-05,1520,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Kelly Ayotte,0.49,,,,
+NH,GOVERNOR,GENERAL,,false,YouGov,2026-10-05,1520,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Cinde Warmington,0.40,,,,
+NH,GOVERNOR,GENERAL,,false,Saint Anselm College,2026-09-29,1042,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Kelly Ayotte,0.52,,,,
+NH,GOVERNOR,GENERAL,,false,Saint Anselm College,2026-09-29,1042,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Cinde Warmington,0.45,,,,
+NH,GOVERNOR,GENERAL,,false,New York Times/Siena College,2026-09-22,613,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Kelly Ayotte,0.52,,,,
+NH,GOVERNOR,GENERAL,,false,New York Times/Siena College,2026-09-22,613,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Cinde Warmington,0.41,,,,
+NH,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-09-21,1418,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Kelly Ayotte,0.47,,,,
+NH,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-09-21,1418,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Cinde Warmington,0.43,,,,
+NH,GOVERNOR,GENERAL,,false,co/efficient,2026-09-11,958,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Kelly Ayotte,0.55,,,,
+NH,GOVERNOR,GENERAL,,false,co/efficient,2026-09-11,958,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Cinde Warmington,0.34,,,,
+NH,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-08-24,1878,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Kelly Ayotte,0.49,,,,
+NH,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-08-24,1878,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Cinde Warmington,0.39,,,,
+NH,GOVERNOR,GENERAL,,false,Saint Anselm College,2026-08-18,1411,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Kelly Ayotte,0.49,,,,
+NH,GOVERNOR,GENERAL,,false,Saint Anselm College,2026-08-18,1411,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Cinde Warmington,0.38,,,,
+NH,GOVERNOR,GENERAL,,false,Saint Anselm College,2026-06-25,1614,RV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Kelly Ayotte,0.45,,,,
+NH,GOVERNOR,GENERAL,,false,Saint Anselm College,2026-06-25,1614,RV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Cinde Warmington,0.37,,,,
+NH,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-06-23,2232,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Kelly Ayotte,0.44,,,,
+NH,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-06-23,2232,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Cinde Warmington,0.39,,,,
+NH,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-04-21,1117,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Kelly Ayotte,0.47,,,,
+NH,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-04-21,1117,LV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Cinde Warmington,0.39,,,,
+NH,GOVERNOR,GENERAL,,false,Saint Anselm College,2026-03-18,1491,RV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Kelly Ayotte,0.46,,,,
+NH,GOVERNOR,GENERAL,,false,Saint Anselm College,2026-03-18,1491,RV,https://en.wikipedia.org/wiki/2026_New_Hampshire_gubernatorial_election,Cinde Warmington,0.39,,,,
+MA,GOVERNOR,GENERAL,,false,Suffolk University,2026-10-18,500,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Maura Healey,0.59,,,,
+MA,GOVERNOR,GENERAL,,false,Suffolk University,2026-10-18,500,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Michael Minogue,0.36,,,,
+MA,GOVERNOR,GENERAL,,false,UMass Amherst/YouGov,2026-10-12,800,RV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Maura Healey,0.56,,,,
+MA,GOVERNOR,GENERAL,,false,UMass Amherst/YouGov,2026-10-12,800,RV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Michael Minogue,0.31,,,,
+MA,GOVERNOR,GENERAL,,false,MassINC Polling Group,2026-09-22,800,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Maura Healey,0.51,,,,
+MA,GOVERNOR,GENERAL,,false,MassINC Polling Group,2026-09-22,800,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Michael Minogue,0.30,,,,
+MA,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-09-21,564,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Maura Healey,0.54,,,,
+MA,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-09-21,564,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Michael Minogue,0.38,,,,
+MA,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-08-24,881,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Maura Healey,0.54,,,,
+MA,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-08-24,881,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Michael Minogue,0.30,,,,
+MA,GOVERNOR,GENERAL,,false,UMass Amherst/YouGov,2026-08-12,800,RV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Maura Healey,0.53,,,,
+MA,GOVERNOR,GENERAL,,false,UMass Amherst/YouGov,2026-08-12,800,RV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Michael Minogue,0.33,,,,
+MA,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-06-23,623,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Maura Healey,0.51,,,,
+MA,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-06-23,623,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Michael Minogue,0.32,,,,
+MA,GOVERNOR,GENERAL,,false,Suffolk University,2026-06-12,500,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Maura Healey,0.56,,,,
+MA,GOVERNOR,GENERAL,,false,Suffolk University,2026-06-12,500,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Michael Minogue,0.31,,,,
+MA,GOVERNOR,GENERAL,,false,Polity Research Consulting,2026-05-07,608,RV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Maura Healey,0.58,,,,
+MA,GOVERNOR,GENERAL,,false,Polity Research Consulting,2026-05-07,608,RV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Michael Minogue,0.31,,,,
+MA,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-04-20,599,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Maura Healey,0.52,,,,
+MA,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-04-20,599,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Michael Minogue,0.32,,,,
+MA,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-02-16,620,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Maura Healey,0.56,,,,
+MA,GOVERNOR,GENERAL,,false,UNH Survey Center,2026-02-16,620,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Michael Minogue,0.27,,,,
+MA,GOVERNOR,GENERAL,,false,UMass Amherst/YouGov,2025-10-29,800,A,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Maura Healey,0.51,,,,
+MA,GOVERNOR,GENERAL,,false,UMass Amherst/YouGov,2025-10-29,800,A,https://en.wikipedia.org/wiki/2026_Massachusetts_gubernatorial_election,Michael Minogue,0.26,,,,
+NM,GOVERNOR,GENERAL,,false,Research & Polling Inc.,2026-10-09,1125,LV,https://en.wikipedia.org/wiki/2026_New_Mexico_gubernatorial_election,Deb Haaland,0.49,,,,
+NM,GOVERNOR,GENERAL,,false,Research & Polling Inc.,2026-10-09,1125,LV,https://en.wikipedia.org/wiki/2026_New_Mexico_gubernatorial_election,Greggory Hull,0.42,,,,
+NM,GOVERNOR,GENERAL,,false,SurveyUSA,2026-09-30,567,LV,https://en.wikipedia.org/wiki/2026_New_Mexico_gubernatorial_election,Deb Haaland,0.47,,,,
+NM,GOVERNOR,GENERAL,,false,SurveyUSA,2026-09-30,567,LV,https://en.wikipedia.org/wiki/2026_New_Mexico_gubernatorial_election,Greggory Hull,0.41,,,,
+NM,GOVERNOR,GENERAL,,false,Research & Polling Inc.,2026-08-28,516,LV,https://en.wikipedia.org/wiki/2026_New_Mexico_gubernatorial_election,Deb Haaland,0.49,,,,
+NM,GOVERNOR,GENERAL,,false,Research & Polling Inc.,2026-08-28,516,LV,https://en.wikipedia.org/wiki/2026_New_Mexico_gubernatorial_election,Greggory Hull,0.43,,,,
+NM,GOVERNOR,GENERAL,,false,BSP Research,2026-08-07,800,RV,https://en.wikipedia.org/wiki/2026_New_Mexico_gubernatorial_election,Deb Haaland,0.41,,,,
+NM,GOVERNOR,GENERAL,,false,BSP Research,2026-08-07,800,RV,https://en.wikipedia.org/wiki/2026_New_Mexico_gubernatorial_election,Greggory Hull,0.24,,,,
+NM,GOVERNOR,GENERAL,,false,McLaughlin & Associates,2026-07-15,400,LV,https://en.wikipedia.org/wiki/2026_New_Mexico_gubernatorial_election,Deb Haaland,0.46,,,,
+NM,GOVERNOR,GENERAL,,false,McLaughlin & Associates,2026-07-15,400,LV,https://en.wikipedia.org/wiki/2026_New_Mexico_gubernatorial_election,Greggory Hull,0.45,,,,
+MD,GOVERNOR,GENERAL,,false,UMBC,2026-09-27,776,LV,https://en.wikipedia.org/wiki/2026_Maryland_gubernatorial_election,Wes Moore,0.51,,,,
+MD,GOVERNOR,GENERAL,,false,UMBC,2026-09-27,776,LV,https://en.wikipedia.org/wiki/2026_Maryland_gubernatorial_election,Dan Cox,0.24,,,,
+TN,GOVERNOR,GENERAL,,false,Spry Strategies,2026-10-15,635,LV,https://en.wikipedia.org/wiki/2026_Tennessee_gubernatorial_election,Marsha Blackburn,0.44,,,,
+TN,GOVERNOR,GENERAL,,false,Spry Strategies,2026-10-15,635,LV,https://en.wikipedia.org/wiki/2026_Tennessee_gubernatorial_election,Jerri Green,0.32,,,,
+GA,SENATE,GENERAL,,false,Atlanta Journal-Constitution/University of Georgia SPIA,2026-10-15,1000,LV,https://www.ajc.com/politics/2026/10/ajc-poll-ossoff-leads-collins-in-georgias-us-senate-race/,Jon Ossoff,0.48,,,,
+GA,SENATE,GENERAL,,false,Atlanta Journal-Constitution/University of Georgia SPIA,2026-10-15,1000,LV,https://www.ajc.com/politics/2026/10/ajc-poll-ossoff-leads-collins-in-georgias-us-senate-race/,Mike Collins,0.40,,,,
+NC,SENATE,GENERAL,,false,Carolina Journal Poll,2026-10-20,600,LV,https://www.carolinajournal.com/polls/october-2026-coopers-lead-over-whatley-narrows-to-10-points-in-nc-senate-race/,Roy Cooper,0.494,,,,
+NC,SENATE,GENERAL,,false,Carolina Journal Poll,2026-10-20,600,LV,https://www.carolinajournal.com/polls/october-2026-coopers-lead-over-whatley-narrows-to-10-points-in-nc-senate-race/,Michael Whatley,0.391,,,,
+NC,SENATE,GENERAL,,false,Quantus Insights,2026-10-25,722,LV,https://quantusinsights.org/polling/f/north-carolina-senate-cooper-holds-a-9-point-lead-over-whatley,Roy Cooper,0.514,,,,
+NC,SENATE,GENERAL,,false,Quantus Insights,2026-10-25,722,LV,https://quantusinsights.org/polling/f/north-carolina-senate-cooper-holds-a-9-point-lead-over-whatley,Michael Whatley,0.428,,,,
+TX,SENATE,GENERAL,,false,Texas Public Opinion Research,2026-10-18,969,LV,https://texaspublicopinionresearch.substack.com/p/october-poll-in-texas-general-election,James Talarico,0.51,,,,
+TX,SENATE,GENERAL,,false,Texas Public Opinion Research,2026-10-18,969,LV,https://texaspublicopinionresearch.substack.com/p/october-poll-in-texas-general-election,Ken Paxton,0.47,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,GrayHouse,2026-10-20,550,LV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Kris Mayes,0.50,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,GrayHouse,2026-10-20,550,LV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Warren Petersen,0.47,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,HighGround,2026-10-08,400,LV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Kris Mayes,0.51,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,HighGround,2026-10-08,400,LV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Warren Petersen,0.37,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2026-10-01,,,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Kris Mayes,0.50,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2026-10-01,,,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Warren Petersen,0.43,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Equis Research,2026-09-09,1214,RV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Kris Mayes,0.45,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Equis Research,2026-09-09,1214,RV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Warren Petersen,0.45,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Arizona State University,2026-09-04,1300,RV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Kris Mayes,0.42,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Arizona State University,2026-09-04,1300,RV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Warren Petersen,0.36,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Next Gen Polling,2026-08-19,1627,RV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Kris Mayes,0.37,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Next Gen Polling,2026-08-19,1627,RV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Warren Petersen,0.34,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,HighGround,2026-08-18,400,LV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Kris Mayes,0.48,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,HighGround,2026-08-18,400,LV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Warren Petersen,0.40,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Stealth Analytics,2026-08-13,530,LV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Kris Mayes,0.41,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Stealth Analytics,2026-08-13,530,LV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Warren Petersen,0.38,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Noble Predictive Insights,2026-08-13,923,LV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Kris Mayes,0.44,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Noble Predictive Insights,2026-08-13,923,LV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Warren Petersen,0.38,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Fabrizio Ward/Impact Research,2026-07-28,913,LV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Kris Mayes,0.48,,,,
+AZ,ATTORNEY_GENERAL,GENERAL,,false,Fabrizio Ward/Impact Research,2026-07-28,913,LV,https://en.wikipedia.org/wiki/2026_Arizona_Attorney_General_election,Warren Petersen,0.43,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,HighGround,2026-10-08,400,LV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Adrian Fontes,0.45,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,HighGround,2026-10-08,400,LV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Alexander Kolodin,0.34,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,GrayHouse,2026-10-08,550,LV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Adrian Fontes,0.48,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,GrayHouse,2026-10-08,550,LV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Alexander Kolodin,0.42,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,Equis Research,2026-09-09,1214,RV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Adrian Fontes,0.46,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,Equis Research,2026-09-09,1214,RV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Alexander Kolodin,0.44,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,Arizona State University,2026-09-04,1300,RV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Adrian Fontes,0.39,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,Arizona State University,2026-09-04,1300,RV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Alexander Kolodin,0.35,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,HighGround,2026-08-18,400,LV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Adrian Fontes,0.43,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,HighGround,2026-08-18,400,LV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Alexander Kolodin,0.35,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,GrayHouse,2026-08-13,600,LV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Adrian Fontes,0.46,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,GrayHouse,2026-08-13,600,LV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Alexander Kolodin,0.42,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,Stealth Analytics,2026-08-13,530,LV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Adrian Fontes,0.39,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,Stealth Analytics,2026-08-13,530,LV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Alexander Kolodin,0.38,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,Noble Predictive Insights,2026-08-13,923,LV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Adrian Fontes,0.41,,,,
+AZ,SECRETARY_OF_STATE,GENERAL,,false,Noble Predictive Insights,2026-08-13,923,LV,https://en.wikipedia.org/wiki/2026_Arizona_Secretary_of_State_election,Alexander Kolodin,0.35,,,,
+NV,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2026-10-01,,,https://en.wikipedia.org/wiki/2026_Nevada_Attorney_General_election,Nicole Cannizzaro,0.47,,,,
+NV,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2026-10-01,,,https://en.wikipedia.org/wiki/2026_Nevada_Attorney_General_election,Adriana Guzmán Fralick,0.44,,,,
+NV,ATTORNEY_GENERAL,GENERAL,,false,Noble Predictive Insights,2026-09-26,708,LV,https://en.wikipedia.org/wiki/2026_Nevada_Attorney_General_election,Nicole Cannizzaro,0.45,,,,
+NV,ATTORNEY_GENERAL,GENERAL,,false,Noble Predictive Insights,2026-09-26,708,LV,https://en.wikipedia.org/wiki/2026_Nevada_Attorney_General_election,Adriana Guzmán Fralick,0.37,,,,
+NV,LIEUTENANT_GOVERNOR,GENERAL,,false,Noble Predictive Insights,2026-09-26,708,LV,https://en.wikipedia.org/wiki/2026_Nevada_lieutenant_gubernatorial_election,Sandra Jauregui,0.41,,,,
+NV,LIEUTENANT_GOVERNOR,GENERAL,,false,Noble Predictive Insights,2026-09-26,708,LV,https://en.wikipedia.org/wiki/2026_Nevada_lieutenant_gubernatorial_election,Stavros Anthony,0.38,,,,
+WI,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2026-10-01,,,https://en.wikipedia.org/wiki/2026_Wisconsin_Attorney_General_election,Josh Kaul,0.50,,,,
+WI,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2026-10-01,,,https://en.wikipedia.org/wiki/2026_Wisconsin_Attorney_General_election,Eric Toney,0.43,,,,
+GA,ATTORNEY_GENERAL,GENERAL,,false,Atlanta Journal-Constitution/University of Georgia SPIA,2026-10-15,1000,LV,https://en.wikipedia.org/wiki/2026_Georgia_Attorney_General_election,Tanya Miller,0.44,,,,
+GA,ATTORNEY_GENERAL,GENERAL,,false,Atlanta Journal-Constitution/University of Georgia SPIA,2026-10-15,1000,LV,https://en.wikipedia.org/wiki/2026_Georgia_Attorney_General_election,Brian Strickland,0.44,,,,
+GA,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2026-10-01,,,https://en.wikipedia.org/wiki/2026_Georgia_Attorney_General_election,Tanya Miller,0.46,,,,
+GA,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2026-10-01,,,https://en.wikipedia.org/wiki/2026_Georgia_Attorney_General_election,Brian Strickland,0.43,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas Public Opinion Research,2026-10-18,969,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.48,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas Public Opinion Research,2026-10-18,969,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.50,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,University of Houston Hobby School,2026-10-14,2000,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.42,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,University of Houston Hobby School,2026-10-14,2000,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.47,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,UT/Texas Politics Project,2026-10-05,861,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.48,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,UT/Texas Politics Project,2026-10-05,861,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.47,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Stratus Intelligence,2026-09-24,865,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.42,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Stratus Intelligence,2026-09-24,865,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.47,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas Public Opinion Research,2026-09-22,1007,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.43,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas Public Opinion Research,2026-09-22,1007,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.46,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas Southern University,2026-09-19,1800,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.42,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas Southern University,2026-09-19,1800,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.47,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,ReconMR/Siena University,2026-09-11,614,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.44,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,ReconMR/Siena University,2026-09-11,614,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.45,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas Public Opinion Research,2026-08-24,1000,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.41,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas Public Opinion Research,2026-08-24,1000,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.44,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,UT/Texas Politics Project,2026-08-13,1200,RV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.35,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,UT/Texas Politics Project,2026-08-13,1200,RV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.40,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas A&M/ReconMR/Siena,2026-07-30,619,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.44,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas A&M/ReconMR/Siena,2026-07-30,619,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.46,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas Public Opinion Research,2026-07-17,1048,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.38,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas Public Opinion Research,2026-07-17,1048,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.39,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,UT/YouGov,2026-06-12,1200,RV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.36,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,UT/YouGov,2026-06-12,1200,RV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.41,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas A&M/ReconMR,2026-06-04,807,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.40,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas A&M/ReconMR,2026-06-04,807,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.45,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas Public Opinion Research,2026-05-28,1670,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Nathan Johnson,0.39,,,,
+TX,ATTORNEY_GENERAL,GENERAL,,false,Texas Public Opinion Research,2026-05-28,1670,LV,https://en.wikipedia.org/wiki/2026_Texas_Attorney_General_election,Mayes Middleton,0.44,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,SEA Polling & Strategic Design,2026-10-14,805,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,José Javier Rodríguez,0.35,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,SEA Polling & Strategic Design,2026-10-14,805,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,James Uthmeier,0.34,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,St. Pete Polls,2026-10-07,836,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,José Javier Rodríguez,0.43,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,St. Pete Polls,2026-10-07,836,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,James Uthmeier,0.45,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,Targoz Market Research,2026-10-04,854,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,José Javier Rodríguez,0.40,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,Targoz Market Research,2026-10-04,854,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,James Uthmeier,0.50,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,St. Pete Polls,2026-09-17,913,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,José Javier Rodríguez,0.42,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,St. Pete Polls,2026-09-17,913,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,James Uthmeier,0.43,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,Change Research,2026-09-09,1107,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,José Javier Rodríguez,0.46,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,Change Research,2026-09-09,1107,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,James Uthmeier,0.46,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,Change Research,2026-05-16,1593,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,José Javier Rodríguez,0.45,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,Change Research,2026-05-16,1593,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,James Uthmeier,0.41,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,MDW,2026-04-03,1834,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,José Javier Rodríguez,0.43,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,MDW,2026-04-03,1834,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,James Uthmeier,0.40,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,University of North Florida,2025-10-25,728,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,José Javier Rodríguez,0.35,,,,
+FL,ATTORNEY_GENERAL,GENERAL,,false,University of North Florida,2025-10-25,728,LV,https://en.wikipedia.org/wiki/2026_Florida_Attorney_General_election,James Uthmeier,0.41,,,,
+OH,ATTORNEY_GENERAL,GENERAL,,false,Tulchin Research,2026-08-04,600,LV,https://en.wikipedia.org/wiki/2026_Ohio_Attorney_General_election,John Kulewicz,0.36,,,,
+OH,ATTORNEY_GENERAL,GENERAL,,false,Tulchin Research,2026-08-04,600,LV,https://en.wikipedia.org/wiki/2026_Ohio_Attorney_General_election,Keith Faber,0.32,,,,
+OH,ATTORNEY_GENERAL,GENERAL,,false,Tulchin Research,2026-06-04,600,LV,https://en.wikipedia.org/wiki/2026_Ohio_Attorney_General_election,John Kulewicz,0.34,,,,
+OH,ATTORNEY_GENERAL,GENERAL,,false,Tulchin Research,2026-06-04,600,LV,https://en.wikipedia.org/wiki/2026_Ohio_Attorney_General_election,Keith Faber,0.34,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,SurveyUSA,2026-10-12,718,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Keith Ellison,0.45,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,SurveyUSA,2026-10-12,718,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Ron Schutz,0.44,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,Mason-Dixon Polling & Strategy,2026-10-07,800,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Keith Ellison,0.48,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,Mason-Dixon Polling & Strategy,2026-10-07,800,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Ron Schutz,0.40,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,Morning Consult,2026-10-07,1000,RV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Keith Ellison,0.43,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,Morning Consult,2026-10-07,1000,RV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Ron Schutz,0.39,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,SurveyUSA,2026-09-14,654,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Keith Ellison,0.43,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,SurveyUSA,2026-09-14,654,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Ron Schutz,0.45,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,SurveyUSA,2026-08-17,661,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Keith Ellison,0.43,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,SurveyUSA,2026-08-17,661,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Ron Schutz,0.43,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,SurveyUSA,2026-08-04,1435,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Keith Ellison,0.44,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,SurveyUSA,2026-08-04,1435,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Ron Schutz,0.36,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,SurveyUSA,2026-07-20,1387,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Keith Ellison,0.42,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,SurveyUSA,2026-07-20,1387,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Ron Schutz,0.38,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,SurveyUSA,2026-06-16,1440,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Keith Ellison,0.44,,,,
+MN,ATTORNEY_GENERAL,GENERAL,,false,SurveyUSA,2026-06-16,1440,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Attorney_General_election,Ron Schutz,0.37,,,,
+MN,SECRETARY_OF_STATE,GENERAL,,false,SurveyUSA,2026-10-12,718,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Secretary_of_State_election,Steve Simon,0.43,,,,
+MN,SECRETARY_OF_STATE,GENERAL,,false,SurveyUSA,2026-10-12,718,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Secretary_of_State_election,Tad Jude,0.37,,,,
+MN,SECRETARY_OF_STATE,GENERAL,,false,SurveyUSA,2026-09-14,654,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Secretary_of_State_election,Steve Simon,0.40,,,,
+MN,SECRETARY_OF_STATE,GENERAL,,false,SurveyUSA,2026-09-14,654,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Secretary_of_State_election,Tad Jude,0.36,,,,
+MN,SECRETARY_OF_STATE,GENERAL,,false,SurveyUSA,2026-08-17,661,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Secretary_of_State_election,Steve Simon,0.41,,,,
+MN,SECRETARY_OF_STATE,GENERAL,,false,SurveyUSA,2026-08-17,661,LV,https://en.wikipedia.org/wiki/2026_Minnesota_Secretary_of_State_election,Tad Jude,0.34,,,,
+KS,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2026-10-01,,,https://en.wikipedia.org/wiki/2026_Kansas_Attorney_General_election,Chris Mann,0.49,,,,
+KS,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2026-10-01,,,https://en.wikipedia.org/wiki/2026_Kansas_Attorney_General_election,Kris Kobach,0.45,,,,
+KS,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2026-09-16,800,LV,https://en.wikipedia.org/wiki/2026_Kansas_Attorney_General_election,Chris Mann,0.47,,,,
+KS,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2026-09-16,800,LV,https://en.wikipedia.org/wiki/2026_Kansas_Attorney_General_election,Kris Kobach,0.46,,,,
+KS,ATTORNEY_GENERAL,GENERAL,,false,Pulse Decision Science,2026-01-14,503,LV,https://en.wikipedia.org/wiki/2026_Kansas_Attorney_General_election,Chris Mann,0.37,,,,
+KS,ATTORNEY_GENERAL,GENERAL,,false,Pulse Decision Science,2026-01-14,503,LV,https://en.wikipedia.org/wiki/2026_Kansas_Attorney_General_election,Kris Kobach,0.47,,,,
+KS,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2025-11-16,600,LV,https://en.wikipedia.org/wiki/2026_Kansas_Attorney_General_election,Chris Mann,0.44,,,,
+KS,ATTORNEY_GENERAL,GENERAL,,false,Global Strategy Group,2025-11-16,600,LV,https://en.wikipedia.org/wiki/2026_Kansas_Attorney_General_election,Kris Kobach,0.46,,,,
+NY,ATTORNEY_GENERAL,GENERAL,,false,OnMessage Inc.,2026-10-14,1000,LV,https://en.wikipedia.org/wiki/2026_New_York_Attorney_General_election,Letitia James,0.51,,,,
+NY,ATTORNEY_GENERAL,GENERAL,,false,OnMessage Inc.,2026-10-14,1000,LV,https://en.wikipedia.org/wiki/2026_New_York_Attorney_General_election,Saritha Komatireddy,0.45,,,,
+NY,ATTORNEY_GENERAL,GENERAL,,false,Siena College,2026-09-17,1144,LV,https://en.wikipedia.org/wiki/2026_New_York_Attorney_General_election,Letitia James,0.52,,,,
+NY,ATTORNEY_GENERAL,GENERAL,,false,Siena College,2026-09-17,1144,LV,https://en.wikipedia.org/wiki/2026_New_York_Attorney_General_election,Saritha Komatireddy,0.39,,,,
+NY,ATTORNEY_GENERAL,GENERAL,,false,Siena College,2026-08-06,811,LV,https://en.wikipedia.org/wiki/2026_New_York_Attorney_General_election,Letitia James,0.54,,,,
+NY,ATTORNEY_GENERAL,GENERAL,,false,Siena College,2026-08-06,811,LV,https://en.wikipedia.org/wiki/2026_New_York_Attorney_General_election,Saritha Komatireddy,0.36,,,,
+MA,ATTORNEY_GENERAL,GENERAL,,false,Suffolk University,2026-10-18,500,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_Attorney_General_election,Andrea Campbell,0.54,,,,
+MA,ATTORNEY_GENERAL,GENERAL,,false,Suffolk University,2026-10-18,500,LV,https://en.wikipedia.org/wiki/2026_Massachusetts_Attorney_General_election,Michael Walsh,0.28,,,,
+MA,ATTORNEY_GENERAL,GENERAL,,false,UMass Amherst/YouGov,2026-10-12,800,RV,https://en.wikipedia.org/wiki/2026_Massachusetts_Attorney_General_election,Andrea Campbell,0.55,,,,
+MA,ATTORNEY_GENERAL,GENERAL,,false,UMass Amherst/YouGov,2026-10-12,800,RV,https://en.wikipedia.org/wiki/2026_Massachusetts_Attorney_General_election,Michael Walsh,0.31,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas Public Opinion Research,2026-10-18,969,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.50,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas Public Opinion Research,2026-10-18,969,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.47,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,University of Houston Hobby School,2026-10-14,2000,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.47,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,University of Houston Hobby School,2026-10-14,2000,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.42,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT/Texas Politics Project,2026-10-05,861,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.46,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT/Texas Politics Project,2026-10-05,861,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.49,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Stratus Intelligence,2026-09-24,865,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.49,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Stratus Intelligence,2026-09-24,865,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.44,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas Public Opinion Research,2026-09-22,1007,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.47,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas Public Opinion Research,2026-09-22,1007,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.44,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas Southern University,2026-09-19,1800,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.47,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas Southern University,2026-09-19,1800,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.41,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,ReconMR/Siena University,2026-09-11,614,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.46,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,ReconMR/Siena University,2026-09-11,614,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.47,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas Public Opinion Research,2026-08-24,1000,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.47,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas Public Opinion Research,2026-08-24,1000,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.41,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT/Texas Politics Project,2026-08-13,1200,RV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.42,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT/Texas Politics Project,2026-08-13,1200,RV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.35,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas A&M/ReconMR/Siena,2026-07-30,619,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.46,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas A&M/ReconMR/Siena,2026-07-30,619,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.48,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT/YouGov,2026-06-12,1200,RV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.43,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT/YouGov,2026-06-12,1200,RV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.36,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas A&M/ReconMR,2026-06-04,807,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.49,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas A&M/ReconMR,2026-06-04,807,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.44,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas Southern University/YouGov,2026-05-05,1223,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.47,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,Texas Southern University/YouGov,2026-05-05,1223,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.40,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT/Texas Politics Project,2026-04-20,1200,RV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.35,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT/Texas Politics Project,2026-04-20,1200,RV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.31,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT Tyler,2026-02-22,1117,RV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.47,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT Tyler,2026-02-22,1117,RV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.42,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT/Texas Politics Project,2026-02-16,1300,RV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.37,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT/Texas Politics Project,2026-02-16,1300,RV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.31,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,University of Houston/YouGov,2026-01-31,1502,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.46,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,University of Houston/YouGov,2026-01-31,1502,LV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.41,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT Tyler,2025-06-07,1154,RV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Dan Patrick,0.46,,,,
+TX,LIEUTENANT_GOVERNOR,GENERAL,,false,UT Tyler,2025-06-07,1154,RV,https://en.wikipedia.org/wiki/2026_Texas_lieutenant_gubernatorial_election,Vikki Goodwin,0.42,,,,
+GA,LIEUTENANT_GOVERNOR,GENERAL,,false,Quantus Insights,2026-10-17,755,LV,https://en.wikipedia.org/wiki/2026_Georgia_lieutenant_gubernatorial_election,Greg Dolezal,0.47,,,,
+GA,LIEUTENANT_GOVERNOR,GENERAL,,false,Quantus Insights,2026-10-17,755,LV,https://en.wikipedia.org/wiki/2026_Georgia_lieutenant_gubernatorial_election,Josh McLaurin,0.47,,,,
+GA,LIEUTENANT_GOVERNOR,GENERAL,,false,State Navigate,2026-07-13,448,LV,https://en.wikipedia.org/wiki/2026_Georgia_lieutenant_gubernatorial_election,Greg Dolezal,0.39,,,,
+GA,LIEUTENANT_GOVERNOR,GENERAL,,false,State Navigate,2026-07-13,448,LV,https://en.wikipedia.org/wiki/2026_Georgia_lieutenant_gubernatorial_election,Josh McLaurin,0.43,,,,
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.55,,,,Proposition 1
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.43,,,,Proposition 1
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.60,,,,Proposition 2
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.39,,,,Proposition 2
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.58,,,,Proposition 3
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.40,,,,Proposition 3
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.42,,,,Proposition 4
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.53,,,,Proposition 4
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.35,,,,Proposition 5
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.59,,,,Proposition 5
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.61,,,,Proposition 37
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.35,,,,Proposition 37
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.55,,,,Proposition 38
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.42,,,,Proposition 38
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.43,,,,Proposition 39
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.55,,,,Proposition 39
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.52,,,,Proposition 40
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.46,,,,Proposition 40
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.51,,,,Proposition 41
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.44,,,,Proposition 41
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.54,,,,Proposition 42
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.43,,,,Proposition 42
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.43,,,,Proposition 43
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.51,,,,Proposition 43
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.34,,,,Proposition 44
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.61,,,,Proposition 44
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,Yes,0.49,,,,Proposition 45
+CA,BALLOT_MEASURE,GENERAL,,false,Public Policy Institute of California,2026-09-10,1103,LV,https://www.ppic.org/pdf/ppic-statewide-survey-californians-and-their-government-september-2026.pdf,No,0.46,,,,Proposition 45
+CA,BALLOT_MEASURE,GENERAL,,false,NBCUniversal Local/Telemundo Station Group,2026-09-24,,LV,https://www.nbcnews.com/politics/2026-election/california-poll-voters-back-billionaire-tax-proposal-falls-short-major-rcna600354,Yes,0.48,,,,Proposition 40
+CA,BALLOT_MEASURE,GENERAL,,false,NBCUniversal Local/Telemundo Station Group,2026-09-24,,LV,https://www.nbcnews.com/politics/2026-election/california-poll-voters-back-billionaire-tax-proposal-falls-short-major-rcna600354,No,0.38,,,,Proposition 40
+CA,BALLOT_MEASURE,GENERAL,,false,NBCUniversal Local/Telemundo Station Group,2026-09-24,,LV,https://www.nbcnews.com/politics/2026-election/california-poll-voters-back-billionaire-tax-proposal-falls-short-major-rcna600354,Yes,0.49,,,,Proposition 39
+CA,BALLOT_MEASURE,GENERAL,,false,NBCUniversal Local/Telemundo Station Group,2026-09-24,,LV,https://www.nbcnews.com/politics/2026-election/california-poll-voters-back-billionaire-tax-proposal-falls-short-major-rcna600354,No,0.42,,,,Proposition 39
+NV,BALLOT_MEASURE,GENERAL,,false,Noble Predictive Insights,2026-09-26,708,LV,https://en.wikipedia.org/wiki/2026_Nevada_Question_6,Yes,0.69,,,,Question 6
+NV,BALLOT_MEASURE,GENERAL,,false,Noble Predictive Insights,2026-09-26,708,LV,https://en.wikipedia.org/wiki/2026_Nevada_Question_6,No,0.22,,,,Question 6
+NV,BALLOT_MEASURE,GENERAL,,false,Noble Predictive Insights,2026-09-26,708,LV,https://en.wikipedia.org/wiki/2026_Nevada_Question_7,Yes,0.67,,,,Question 7
+NV,BALLOT_MEASURE,GENERAL,,false,Noble Predictive Insights,2026-09-26,708,LV,https://en.wikipedia.org/wiki/2026_Nevada_Question_7,No,0.25,,,,Question 7
+MO,BALLOT_MEASURE,GENERAL,,false,SLU/YouGov,2026-08-24,900,LV,https://www.slu.edu/news/2026/september/slu-poll.php,Yes,0.43,,,,Amendment 3
+MO,BALLOT_MEASURE,GENERAL,,false,SLU/YouGov,2026-08-24,900,LV,https://www.slu.edu/news/2026/september/slu-poll.php,No,0.44,,,,Amendment 3
+MO,BALLOT_MEASURE,GENERAL,,false,SLU/YouGov,2026-02-22,900,LV,https://en.wikipedia.org/wiki/2026_Missouri_Amendment_3,Yes,0.47,,,,Amendment 3
+MO,BALLOT_MEASURE,GENERAL,,false,SLU/YouGov,2026-02-22,900,LV,https://en.wikipedia.org/wiki/2026_Missouri_Amendment_3,No,0.40,,,,Amendment 3
+MO,BALLOT_MEASURE,GENERAL,,false,SLU/YouGov,2026-08-24,900,LV,https://www.slu.edu/news/2026/september/slu-poll.php,Yes,0.48,,,,Amendment 6
+MO,BALLOT_MEASURE,GENERAL,,false,SLU/YouGov,2026-08-24,900,LV,https://www.slu.edu/news/2026/september/slu-poll.php,No,0.21,,,,Amendment 6
+MO,BALLOT_MEASURE,GENERAL,,false,SLU/YouGov,2026-08-24,900,LV,https://www.slu.edu/news/2026/september/slu-poll.php,Yes,0.35,,,,Proposition A
+MO,BALLOT_MEASURE,GENERAL,,false,SLU/YouGov,2026-08-24,900,LV,https://www.slu.edu/news/2026/september/slu-poll.php,No,0.32,,,,Proposition A
+MA,BALLOT_MEASURE,GENERAL,,false,Suffolk University,2026-10-18,500,RV,https://www.wbur.org/news/2026/10/20/massachusetts-ballot-questions-poll-suffolk-globe,Yes,0.46,,,,Question 3
+MA,BALLOT_MEASURE,GENERAL,,false,Suffolk University,2026-10-18,500,RV,https://www.wbur.org/news/2026/10/20/massachusetts-ballot-questions-poll-suffolk-globe,No,0.41,,,,Question 3
+MA,BALLOT_MEASURE,GENERAL,,false,Suffolk University,2026-10-18,500,RV,https://www.wbur.org/news/2026/10/20/massachusetts-ballot-questions-poll-suffolk-globe,Yes,0.40,,,,Question 5
+MA,BALLOT_MEASURE,GENERAL,,false,Suffolk University,2026-10-18,500,RV,https://www.wbur.org/news/2026/10/20/massachusetts-ballot-questions-poll-suffolk-globe,No,0.38,,,,Question 5
+MA,BALLOT_MEASURE,GENERAL,,false,Suffolk University,2026-10-18,500,RV,https://www.wbur.org/news/2026/10/20/massachusetts-ballot-questions-poll-suffolk-globe,Yes,0.49,,,,Question 6
+MA,BALLOT_MEASURE,GENERAL,,false,Suffolk University,2026-10-18,500,RV,https://www.wbur.org/news/2026/10/20/massachusetts-ballot-questions-poll-suffolk-globe,No,0.39,,,,Question 6
+MA,BALLOT_MEASURE,GENERAL,,false,Suffolk University,2026-10-18,500,RV,https://www.wbur.org/news/2026/10/20/massachusetts-ballot-questions-poll-suffolk-globe,Yes,0.412,,,,Question 7
+MA,BALLOT_MEASURE,GENERAL,,false,Suffolk University,2026-10-18,500,RV,https://www.wbur.org/news/2026/10/20/massachusetts-ballot-questions-poll-suffolk-globe,No,0.406,,,,Question 7
+MA,BALLOT_MEASURE,GENERAL,,false,UMass Amherst/YouGov,2026-08-12,800,RV,https://boston.com/news/politics/2026/08/19/poll-has-good-news-for-mass-ballot-questions-except-these-two,Yes,0.45,,,,Question 2
+MA,BALLOT_MEASURE,GENERAL,,false,UMass Amherst/YouGov,2026-08-12,800,RV,https://boston.com/news/politics/2026/08/19/poll-has-good-news-for-mass-ballot-questions-except-these-two,No,0.24,,,,Question 2
+MA,BALLOT_MEASURE,GENERAL,,false,UMass Amherst/YouGov,2026-08-12,800,RV,https://boston.com/news/politics/2026/08/19/poll-has-good-news-for-mass-ballot-questions-except-these-two,Yes,0.33,,,,Question 8
+MA,BALLOT_MEASURE,GENERAL,,false,UMass Amherst/YouGov,2026-08-12,800,RV,https://boston.com/news/politics/2026/08/19/poll-has-good-news-for-mass-ballot-questions-except-these-two,No,0.55,,,,Question 8
+FL,BALLOT_MEASURE,GENERAL,,false,University of North Florida,2026-10-19,1471,LV,https://news4jax.com/news/local/2026/10/21/unf-poll-shows-tight-florida-governor-senate-races/,Yes,0.50,,,,Amendment 3
+FL,BALLOT_MEASURE,GENERAL,,false,University of North Florida,2026-10-19,1471,LV,https://news4jax.com/news/local/2026/10/21/unf-poll-shows-tight-florida-governor-senate-races/,No,0.30,,,,Amendment 3
+ME,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-10-20,1514,LV,https://www.foxnews.com/politics/fox-news-poll-nail-biter-maine-senate-race,Susan Collins,0.49,,,,
+ME,SENATE,GENERAL,,false,Fox News (Beacon Research/Shaw & Co.),2026-10-20,1514,LV,https://www.foxnews.com/politics/fox-news-poll-nail-biter-maine-senate-race,Troy Jackson,0.49,,,,
+ME,SENATE,GENERAL,,false,Marist Poll,2026-10-25,1449,RV,https://maristpoll.marist.edu/polls/the-midterm-elections-in-maine-october-2026/,Troy Jackson,0.49,,,,
+ME,SENATE,GENERAL,,false,Marist Poll,2026-10-25,1449,RV,https://maristpoll.marist.edu/polls/the-midterm-elections-in-maine-october-2026/,Susan Collins,0.47,,,,
+PA,HOUSE,GENERAL,,false,Siena College Research Institute/NYT/Philadelphia Inquirer,2026-10-22,404,LV,https://sri.siena.edu/2026/10/25/nytimes-philadelphia-inquirer-siena-poll-of-likely-pennsylvania-congressional-district-voters/,Janelle Stelson,0.48,,,,10
+PA,HOUSE,GENERAL,,false,Siena College Research Institute/NYT/Philadelphia Inquirer,2026-10-22,404,LV,https://sri.siena.edu/2026/10/25/nytimes-philadelphia-inquirer-siena-poll-of-likely-pennsylvania-congressional-district-voters/,Scott Perry,0.48,,,,10
+KS,GOVERNOR,GENERAL,,false,Global Strategy Group,2026-10-21,600,LV,https://data.ddhq.io/polls/2026/10/23/Global-Strategy-Group/Cindy-Holscher-Kansas-2026-10-18-2026-10-21,Cindy Holscher,0.47,,,,
+KS,GOVERNOR,GENERAL,,false,Global Strategy Group,2026-10-21,600,LV,https://data.ddhq.io/polls/2026/10/23/Global-Strategy-Group/Cindy-Holscher-Kansas-2026-10-18-2026-10-21,Ty Masterson,0.47,,,,
+TX,SENATE,GENERAL,,false,Emerson College Polling/Nexstar Media,2026-10-19,1000,LV,https://emersoncollegepolling.com/texas-2026-poll-toss-up/,James Talarico,0.48,,,,
+TX,SENATE,GENERAL,,false,Emerson College Polling/Nexstar Media,2026-10-19,1000,LV,https://emersoncollegepolling.com/texas-2026-poll-toss-up/,Ken Paxton,0.46,,,,
+MI,GOVERNOR,GENERAL,,false,MSU IPPSR State of the State Survey (YouGov),2026-10-19,1000,LV,https://ippsr.msu.edu/news/msu-poll-shows-benson-large-lead-while-el-sayed-roger-race-tight,Jocelyn Benson,0.533,,,,
+MI,GOVERNOR,GENERAL,,false,MSU IPPSR State of the State Survey (YouGov),2026-10-19,1000,LV,https://ippsr.msu.edu/news/msu-poll-shows-benson-large-lead-while-el-sayed-roger-race-tight,John James,0.409,,,,
+MI,GOVERNOR,GENERAL,,false,Glengariff Group (Detroit News/WDIV-TV),2026-10-22,600,LV,https://www.detroitnews.com/story/news/politics/2026/10/27/jocelyn-bensons-lead-over-john-james-grows-in-michigan-governor-race/92441176007/,Jocelyn Benson,0.514,,,,
+MI,GOVERNOR,GENERAL,,false,Glengariff Group (Detroit News/WDIV-TV),2026-10-22,600,LV,https://www.detroitnews.com/story/news/politics/2026/10/27/jocelyn-bensons-lead-over-john-james-grows-in-michigan-governor-race/92441176007/,John James,0.445,,,,
+MI,GOVERNOR,GENERAL,,false,RedBox Research (A Fight Worth Having),2026-10-23,2696,LV,https://afightworthhaving.com/polling/2026/michigan,Jocelyn Benson,0.486,,,,
+MI,GOVERNOR,GENERAL,,false,RedBox Research (A Fight Worth Having),2026-10-23,2696,LV,https://afightworthhaving.com/polling/2026/michigan,John James,0.428,,,,
+MI,SENATE,GENERAL,,false,MSU IPPSR State of the State Survey (YouGov),2026-10-19,1000,LV,https://ippsr.msu.edu/news/msu-poll-shows-benson-large-lead-while-el-sayed-roger-race-tight,Abdul El-Sayed,0.48,,,,
+MI,SENATE,GENERAL,,false,MSU IPPSR State of the State Survey (YouGov),2026-10-19,1000,LV,https://ippsr.msu.edu/news/msu-poll-shows-benson-large-lead-while-el-sayed-roger-race-tight,Mike Rogers,0.455,,,,
+MI,SENATE,GENERAL,,false,Glengariff Group (Detroit News/WDIV-TV),2026-10-22,600,LV,https://www.detroitnews.com/story/news/politics/2026/10/27/michigan-senate-poll/92440627007/,Abdul El-Sayed,0.514,,,,
+MI,SENATE,GENERAL,,false,Glengariff Group (Detroit News/WDIV-TV),2026-10-22,600,LV,https://www.detroitnews.com/story/news/politics/2026/10/27/michigan-senate-poll/92440627007/,Mike Rogers,0.451,,,,
+MI,SENATE,GENERAL,,false,RedBox Research (A Fight Worth Having),2026-10-23,2696,LV,https://afightworthhaving.com/polling/2026/michigan,Abdul El-Sayed,0.489,,,,
+MI,SENATE,GENERAL,,false,RedBox Research (A Fight Worth Having),2026-10-23,2696,LV,https://afightworthhaving.com/polling/2026/michigan,Mike Rogers,0.440,,,,
+MI,HOUSE,GENERAL,,false,RedBox Research (A Fight Worth Having),2026-10-23,889,LV,https://afightworthhaving.com/polling/2026/mi-10,Michael Bouchard,0.472,,,,10
+MI,HOUSE,GENERAL,,false,RedBox Research (A Fight Worth Having),2026-10-23,889,LV,https://afightworthhaving.com/polling/2026/mi-10,Christina Bertrand Hines,0.424,,,,10
+PA,HOUSE,GENERAL,,false,Siena College Research Institute/NYT/Philadelphia Inquirer,2026-10-22,400,LV,https://sri.siena.edu/2026/10/25/nytimes-philadelphia-inquirer-siena-poll-of-likely-pennsylvania-congressional-district-voters/,Paige Cognetti,0.51,,,,08
+PA,HOUSE,GENERAL,,false,Siena College Research Institute/NYT/Philadelphia Inquirer,2026-10-22,400,LV,https://sri.siena.edu/2026/10/25/nytimes-philadelphia-inquirer-siena-poll-of-likely-pennsylvania-congressional-district-voters/,Rob Bresnahan Jr,0.46,,,,08
+AZ,GOVERNOR,GENERAL,,false,HighGround Public Affairs,2026-10-25,400,LV,https://azhighground.com/trailing-republicans-gain-ground-in-latest-survey/,Katie Hobbs,0.515,,,,
+AZ,GOVERNOR,GENERAL,,false,HighGround Public Affairs,2026-10-25,400,LV,https://azhighground.com/trailing-republicans-gain-ground-in-latest-survey/,Andy Biggs,0.393,,,,
+PA,GOVERNOR,GENERAL,,false,Franklin & Marshall College,2026-10-18,,LV,https://www.fandmpoll.org/franklin-marshall-college-poll-release-october-2026/,Josh Shapiro,0.59,,,,
+PA,GOVERNOR,GENERAL,,false,Franklin & Marshall College,2026-10-18,,LV,https://www.fandmpoll.org/franklin-marshall-college-poll-release-october-2026/,Stacy Garrity,0.36,,,,
+AK,SENATE,GENERAL,,false,Data for Progress,2026-10-16,694,LV,https://www.dataforprogress.org/blog/2026/10/20/every-statewide-race-in-alaska-is-close-as-7-in-10-voters-worry-about-affording-gas-and-food,Mary Peltola,0.47,,,,
+AK,SENATE,GENERAL,,false,Data for Progress,2026-10-16,694,LV,https://www.dataforprogress.org/blog/2026/10/20/every-statewide-race-in-alaska-is-close-as-7-in-10-voters-worry-about-affording-gas-and-food,Dan S. Sullivan,0.44,,,,
+AK,SENATE,GENERAL,,false,Data for Progress,2026-10-16,694,LV,https://www.dataforprogress.org/blog/2026/10/20/every-statewide-race-in-alaska-is-close-as-7-in-10-voters-worry-about-affording-gas-and-food,Daniel J. Sullivan Jr.,0.04,,,,
+TX,SENATE,GENERAL,,false,N+ Univision/YouGov,2026-10-21,1000,RV,https://politicalwire.com/2026/10/27/james-talarico-ahead-in-texas-senate-race/,James Talarico,0.50,,,,
+TX,SENATE,GENERAL,,false,N+ Univision/YouGov,2026-10-21,1000,RV,https://politicalwire.com/2026/10/27/james-talarico-ahead-in-texas-senate-race/,Ken Paxton,0.45,,,,
+OH,SENATE,GENERAL,,false,Suffolk University/USA Today,2026-10-26,500,LV,https://politicalwire.com/2026/10/28/democrats-hold-leads-in-ohio/,Sherrod Brown,0.47,,,,
+OH,SENATE,GENERAL,,false,Suffolk University/USA Today,2026-10-26,500,LV,https://politicalwire.com/2026/10/28/democrats-hold-leads-in-ohio/,Jon Husted,0.44,,,,
+PA,HOUSE,GENERAL,,false,Siena College Research Institute/NYT/Philadelphia Inquirer,2026-10-22,,LV,https://sri.siena.edu/2026/10/25/nytimes-philadelphia-inquirer-siena-poll-of-likely-pennsylvania-congressional-district-voters/,Bob Brooks,0.49,,,,07
+PA,HOUSE,GENERAL,,false,Siena College Research Institute/NYT/Philadelphia Inquirer,2026-10-22,,LV,https://sri.siena.edu/2026/10/25/nytimes-philadelphia-inquirer-siena-poll-of-likely-pennsylvania-congressional-district-voters/,Ryan Mackenzie,0.44,,,,07
+WI,GOVERNOR,GENERAL,,false,Marquette Law School Poll,2026-10-22,818,LV,https://today.marquette.edu/2026/10/marquette-law-school-poll-finds-crowley-at-51-tiffany-44-among-likely-voters-in-final-survey-before-nov-3-election/,David Crowley,0.51,,,,
+WI,GOVERNOR,GENERAL,,false,Marquette Law School Poll,2026-10-22,818,LV,https://today.marquette.edu/2026/10/marquette-law-school-poll-finds-crowley-at-51-tiffany-44-among-likely-voters-in-final-survey-before-nov-3-election/,Tom Tiffany,0.44,,,,
+MI,SENATE,GENERAL,,false,Mitchell Research/CBS Detroit,2026-10-27,636,LV,https://www.clickondetroit.com/news/local/2026/10/27/democratic-candidate-el-sayed-leads-michigan-us-senate-race-new-poll-finds/,Abdul El-Sayed,0.51,,,,
+MI,SENATE,GENERAL,,false,Mitchell Research/CBS Detroit,2026-10-27,636,LV,https://www.clickondetroit.com/news/local/2026/10/27/democratic-candidate-el-sayed-leads-michigan-us-senate-race-new-poll-finds/,Mike Rogers,0.44,,,,
+MI,SENATE,GENERAL,,false,CNN/SSRS,2026-10-27,768,LV,https://abc17news.com/politics/national-politics/cnn-us-politics/2026/10/29/democrats-in-striking-distance-new-cnn-polls-in-four-states-highlight-partys-path-to-senate-majority/,Abdul El-Sayed,0.49,,,,
+MI,SENATE,GENERAL,,false,CNN/SSRS,2026-10-27,768,LV,https://abc17news.com/politics/national-politics/cnn-us-politics/2026/10/29/democrats-in-striking-distance-new-cnn-polls-in-four-states-highlight-partys-path-to-senate-majority/,Mike Rogers,0.42,,,,
+TX,SENATE,GENERAL,,false,ActiVote,2026-10-28,400,LV,https://www.activote.net/polls/2026/tx-u-s-senate/2026-10-29/,James Talarico,0.521,,,,
+TX,SENATE,GENERAL,,false,ActiVote,2026-10-28,400,LV,https://www.activote.net/polls/2026/tx-u-s-senate/2026-10-29/,Ken Paxton,0.479,,,,
+TX,SENATE,GENERAL,,false,CNN/SSRS,2026-10-27,923,LV,https://abc17news.com/politics/national-politics/cnn-us-politics/2026/10/29/democrats-in-striking-distance-new-cnn-polls-in-four-states-highlight-partys-path-to-senate-majority/,James Talarico,0.49,,,,
+TX,SENATE,GENERAL,,false,CNN/SSRS,2026-10-27,923,LV,https://abc17news.com/politics/national-politics/cnn-us-politics/2026/10/29/democrats-in-striking-distance-new-cnn-polls-in-four-states-highlight-partys-path-to-senate-majority/,Ken Paxton,0.43,,,,
+ME,SENATE,GENERAL,,false,CNN/SSRS,2026-10-26,783,LV,https://www.pressherald.com/2026/10/29/what-the-latest-cnn-poll-found-about-maines-races-before-election-day/,Troy Jackson,0.49,,,,
+ME,SENATE,GENERAL,,false,CNN/SSRS,2026-10-26,783,LV,https://www.pressherald.com/2026/10/29/what-the-latest-cnn-poll-found-about-maines-races-before-election-day/,Susan Collins,0.45,,,,
+KS,GOVERNOR,GENERAL,,false,CNN/SSRS,2026-10-26,838,LV,https://sunflowerstatejournal.com/hamilton-masterson-lead-in-new-cnn-poll/,Ty Masterson,0.50,,,,
+KS,GOVERNOR,GENERAL,,false,CNN/SSRS,2026-10-26,838,LV,https://sunflowerstatejournal.com/hamilton-masterson-lead-in-new-cnn-poll/,Cindy Holscher,0.45,,,,
+AZ,GOVERNOR,GENERAL,,false,Noble Predictive Insights,2026-10-28,511,LV,https://www.noblepredictiveinsights.com/post/az-poll-of-record-hobbs-6-yee-bucks-the-trend,Katie Hobbs,0.51,,,,
+AZ,GOVERNOR,GENERAL,,false,Noble Predictive Insights,2026-10-28,511,LV,https://www.noblepredictiveinsights.com/post/az-poll-of-record-hobbs-6-yee-bucks-the-trend,Andy Biggs,0.45,,,,
+ME,SENATE,GENERAL,,false,Data for Progress,2026-10-27,652,LV,https://www.newsweek.com/democrats-boost-senate-battlegrounds-midterms-polls-12644622,Troy Jackson,0.50,,,,
+ME,SENATE,GENERAL,,false,Data for Progress,2026-10-27,652,LV,https://www.newsweek.com/democrats-boost-senate-battlegrounds-midterms-polls-12644622,Susan Collins,0.45,,,,
+MI,SENATE,GENERAL,,false,Data for Progress,2026-10-25,622,LV,https://www.newsweek.com/democrats-boost-senate-battlegrounds-midterms-polls-12644622,Abdul El-Sayed,0.50,,,,
+MI,SENATE,GENERAL,,false,Data for Progress,2026-10-25,622,LV,https://www.newsweek.com/democrats-boost-senate-battlegrounds-midterms-polls-12644622,Mike Rogers,0.46,,,,
+TX,SENATE,GENERAL,,false,Data for Progress,2026-10-26,712,LV,https://www.newsweek.com/democrats-boost-senate-battlegrounds-midterms-polls-12644622,James Talarico,0.49,,,,
+TX,SENATE,GENERAL,,false,Data for Progress,2026-10-26,712,LV,https://www.newsweek.com/democrats-boost-senate-battlegrounds-midterms-polls-12644622,Ken Paxton,0.45,,,,
+AK,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,610,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Mary Peltola,0.48,,,,
+AK,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,610,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Dan S. Sullivan,0.46,,,,
+IA,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,705,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Josh Turek,0.48,,,,
+IA,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,705,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Ashley Hinson,0.47,,,,
+MI,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,1011,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Abdul El-Sayed,0.53,,,,
+MI,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,1011,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Mike Rogers,0.42,,,,
+OH,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,717,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Sherrod Brown,0.49,,,,
+OH,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,717,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Jon Husted,0.44,,,,
+ME,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,714,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Troy Jackson,0.51,,,,
+ME,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,714,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Susan Collins,0.45,,,,
+TX,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,1215,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,James Talarico,0.50,,,,
+TX,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,1215,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Ken Paxton,0.43,,,,
+IA,GOVERNOR,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,705,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Rob Sand,0.51,,,,
+IA,GOVERNOR,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,705,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Zach Lahn,0.43,,,,
+KS,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,736,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Adam Hamilton,0.49,,,,
+KS,SENATE,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,736,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Roger Marshall,0.44,,,,
+TX,GOVERNOR,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,1215,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Gina Hinojosa,0.48,,,,
+TX,GOVERNOR,GENERAL,,false,Siena College Research Institute/NYT,2026-11-01,1215,LV,https://sri.siena.edu/2026/11/01/nytimes-siena-poll-of-likely-voters-alaska-iowa-kansas-maine-michigan-ohio-and-texas/,Greg Abbott,0.47,,,,

@@ -1,0 +1,1576 @@
+<!-- title: 2026 Iowa House of Representatives election -->
+{{Short description|none}}
+{{Distinguish|2026 United States House of Representatives elections in Iowa}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Iowa House of Representatives election
+| country = Iowa
+| type = legislative
+| ongoing = no
+| previous_election = 2024 Iowa House of Representatives election
+| previous_year = 2024
+| next_election = 2028 Iowa House of Representatives election
+| next_year = 2028
+| seats_for_election = All 100 seats in the [[Iowa House of Representatives]]
+| majority_seats = 51
+| election_date = November 4, 2026
+| image1 = File:Pat Grassley 88th General Assembly Portrait (cropped).jpg
+| image_size = 150x150px
+| leader1 = [[Pat Grassley]]
+| party1 = [[Republican Party of Iowa|Republican]]
+| leader_since1 = January 13, 2020
+| leaders_seat1 = [[Iowa's 57th House of Representatives district|57th district]]
+| seats_before1 = 67
+| seats1 = 
+| seat_change1 = 
+| seats_needed1 = {{steady}}
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = File:BrianMeyer (cropped).jpg
+| leader2 = [[Brian Meyer (politician)|Brian Meyer]]
+| party2 = [[Iowa Democratic Party|Democratic]]
+| leader_since2 = May 15, 2025
+| leaders_seat2 = [[Iowa's 29th House of Representatives district|29th district]]
+| seats_before2 = 33
+| seats2 = 
+| seat_change2 = 
+| seats_needed2 = {{increase}} 15
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = [[File:2026 Iowa House of Representatives Election Retirements.svg|350px]]
+| map_caption = '''Legend:'''<br />{{legend0|#92C5DE|Democratic incumbent}} <br />{{legend0|#0671B0|Democratic incumbent retiring or lost renomination}}<br />{{legend0|#F48882|Republican incumbent}}<br />{{legend0|#CA0120|Republican incumbent retiring or lost renomination}}
+| title = [[Speaker (politics)|Speaker of the House]]
+| before_election = [[Pat Grassley]]
+| before_party = [[Republican Party of Iowa|Republican]]
+| after_election = 
+| after_party = 
+}}
+{{Elections in Iowa sidebar}}
+The '''2026 Iowa House of Representatives election''' will be held on November 3, 2026, alongside the [[2026 Iowa Senate election|Iowa Senate election]] and the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect members of the [[Iowa House of Representatives]] in all 100 of the [[U.S. state]] of [[Iowa]]'s legislative districts to serve a two-year term.<ref>{{Cite web |title=Iowa House of Representatives elections, 2026 |url=https://ballotpedia.org/Iowa_House_of_Representatives_elections,_2026 |access-date=2025-08-09 |website=Ballotpedia |language=en}}</ref>
+
+== Retirements ==
+=== Republicans ===
+* [[Iowa's 3rd House of Representatives district|District 3]]: [[Tom Jeneary]] is retiring.<ref name="Jeneary">{{cite news |last1=McNett |first1=Jared |title=Northwest Iowa State Rep. Tom Jeneary not seeking another term |url=https://siouxcityjournal.com/news/local/government-politics/elections/article_3b4b7729-65c9-44bd-95c1-48edb7169dfc.html |access-date=January 9, 2026 |work=[[Sioux City Journal]] |date=January 9, 2026}}</ref>
+* [[Iowa's 5th House of Representatives district|District 5]]: [[Zach Dieken]] is retiring.<ref name="Dieken">{{cite news |title=Dieken will not seek re-election to Iowa House |url=https://www.nwestiowa.com/nwest_iowa_review/dieken-will-not-seek-re-election-to-iowa-house/article_82294378-ecee-42e4-b2dd-6aa178d0eecd.html |access-date=June 21, 2026 |work=N'West Iowa Review |date=January 3, 2026}}</ref>
+* [[Iowa's 7th House of Representatives district|District 7]]: [[Mike Sexton (politician)|Mike Sexton]] retired to accept a federal appointment in the [[USDA]].<ref name= "Resigned1">{{cite web|url=https://www.kcci.com/article/mike-sexton-iowa-house-resigns-appointment-president-trump/67970110|title=Iowa state representative resigns to accept appointment by President Trump|date=September 19, 2025|publisher=[[KCCI]]|access-date=September 19, 2025}}</ref>{{efn|[[Wendy Larson]] won a 2025 special election to fill Sexton's seat.}}
+* [[Iowa's 15th House of Representatives district|District 15]]: [[Matt Windschitl]] is retiring to [[2026 United States House of Representatives elections in Iowa#District 4|run for U.S. Congress]].<ref name= "Windschitl">{{cite web|url=https://iowacapitaldispatch.com/2025/07/08/iowa-house-majority-leader-matt-windschitl-announces-4th-congressional-district-run/|title=Iowa House Majority Leader Matt Windschitl announces 4th Congressional District run|date=July 8, 2025|access-date=August 21, 2025}}</ref>{{efn|Windschitl suspended his campaign in February 2026 and will not run to retain his seat in the House.}}<ref name="auto4">{{cite web | title=Matt Windschitl ends congressional run, won't run to retain House seat | website=[[The Des Moines Register]] | url=https://www.desmoinesregister.com/story/news/politics/elections/2026/02/06/matt-windschitl-ends-congressional-bid-iowa-house-election-2026-gop/88553666007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z116501p118850c118850e008950v116501d--49--b--49--&gca-ft=225&gca-ds=sophi }}</ref>
+* [[Iowa's 37th House of Representatives district|District 37]]: [[Barb Kniff McCulla]] is retiring to run for the [[Iowa Senate]].<ref name="auto5">{{cite web | title=Kniff McCulla seeks Senate District 19 seat | date=27 January 2026 | url=https://www.oskaloosa.com/news/local_news/kniff-mcculla-seeks-senate-district-19-seat/article_1bc6d7f1-7e01-4fbf-b9f8-d5c7f3097251.html }}</ref>
+* [[Iowa's 38th House of Representatives district|District 38]]: [[Jon Dunwell]] will not seek re-election.<ref>{{Cite web|url=https://www.newtondailynews.com/article/762,jon-dunwell-will-not-seek-reelection-citing-expanded-role-at-the-family-leader|title=Jon Dunwell will not seek reelection, citing expanded role at The Family Leader|date=January 8, 2026|website=Newton Daily News}}</ref><ref>https://governor.iowa.gov/press-release/2026-10-05/gov-reynolds-appoints-jon-dunwell-iowa-utilities-commission</ref>
+* [[Iowa's 43rd House of Representatives district|District 43]]: [[Eddie Andrews (American politician)|Eddie Andrews]] is retiring to [[2026 Iowa gubernatorial election|run for governor]].<ref name= "Andrews">{{cite web|url=https://www.kcci.com/article/eddie-andrews-iowa-governor-republican-candidate-2026/64969066|title=Iowa Rep. Eddie Andrews announces bid for governor|publisher=[[KCCI]]|date=June 4, 2025|access-date=August 21, 2025}}</ref>
+* [[Iowa's 55th House of Representatives district|District 55]]: [[Shannon Latham]] is retiring.<ref name="auto2">{{cite web | title=Iowa House Rep. Shannon Latham won't seek reelection | date=10 March 2026 | url=https://www.kimt.com/news/iowa-house-rep-shannon-latham-wont-seek-reelection/article_2f918568-bf7a-44af-8531-cc05beebba8a.html }}</ref><ref name="auto7">{{cite web | title=Rep. Shannon Latham will not seek reelection to Iowa House | url=https://www.radioonthego.com/2026/03/10/rep-shannon-latham-will-not-seek-reelection-to-iowa-house/ }}</ref>
+* [[Iowa's 100th House of Representatives district|District 100]]: [[Martin Graber]] died on January 31, 2025.<ref>{{cite web | title=Republican Iowa state Rep. Martin Graber dies unexpectedly at 72 | website=[[The Des Moines Register]] | url=https://www.desmoinesregister.com/story/news/politics/2025/01/31/martin-graber-dies-unexpectedly-at-72-iowa-state-rep/78098990007/ }}</ref>{{efn|[[Blaine Watkins]] won a 2025 special election to fill Graber's seat.}}
+
+=== Democrats ===
+*[[Iowa's 1st House of Representatives district|District 1]]: [[J.D. Scholten]] is retiring.<ref>{{Cite web|url=https://www.kwit.org/podcast/spm-news/2026-04-15/iowa-representative-j-d-scholten-gives-retirement-speech|title=Iowa representative J.D. Scholten gives retirement speech|first=Alejandra|last=Perez|website=Siouxland Public Media}}</ref>
+*[[Iowa's 20th House of Representatives district|District 20]]: [[Josh Turek]] is retiring to [[2026 United States Senate election in Iowa|run for the U.S. Senate]].<ref name= "Turek">{{cite web|url=https://iowacapitaldispatch.com/2025/08/12/iowa-rep-josh-turek-two-time-paralympian-launches-campaign-for-u-s-senate/|title=Iowa Rep. Josh Turek, two-time Paralympian, launches campaign for U.S. Senate|last=Opsahl|first=Robin|date=August 12, 2025|publisher=[[Iowa Capital Dispatch]]|access-date=August 21, 2025}}</ref>
+*[[Iowa's 32nd House of Representatives district|District 32]]: [[Jennifer Konfrst]] is retiring to [[2026 United States House of Representatives elections in Iowa#District 3|run for U.S. Congress]].<ref name= "Konfrst">{{cite web|url=https://iowacapitaldispatch.com/2025/05/08/democrat-jennifer-konfrst-launches-3rd-congressional-district-campaign/|title=Democrat Jennifer Konfrst launches 3rd Congressional District campaign|last=Opsahl|first=Robin|publisher=[[Iowa Capital Dispatch]]|date=May 8, 2025|access-date=August 21, 2025}}</ref>{{efn|Konfrst suspended her campaign in January 2026 and endorsed [[Sarah Trone Garriott]].}}
+*[[Iowa's 33rd House of Representatives district|District 33]]: [[Ruth Ann Gaines]] is retiring.<ref>{{cite news |last1=Payne |first1=Marissa |title=Rep. Ruth Ann Gaines to retire from Iowa House, won't seek reelection |url=https://www.desmoinesregister.com/story/news/politics/elections/2025/12/12/ruth-ann-gaines-retirement-iowa-house-2026/87734746007/ |access-date=December 12, 2025 |work=[[The Des Moines Register]] |date=December 12, 2025}}</ref>
+*[[Iowa's 39th House of Representatives district|District 39]]: [[Rick Olson (Iowa politician)|Rick Olson]] is retiring.<ref name= "Olson">{{cite web|url=https://www.bleedingheartland.com/2025/08/29/nate-boulton-planning-political-comeback-in-iowa-house-district-39/|title=Nate Boulton planning political comeback in Iowa House district 39|publisher=Bleeding Heartland|date=August 29, 2025|access-date=September 3, 2025}}</ref>
+*[[Iowa's 42nd House of Representatives district|District 42]]: [[Heather Matson]] is retiring to [[2026 Iowa Senate election|run for Iowa Senate]].<ref>{{cite web|last= |first= |date= |title=Heather Matson for Iowa Senate  |url=https://www.matsonforiowa.com |website= |location= |publisher= |access-date=December 4, 2025}}</ref>
+*[[Iowa's 61st House of Representatives district|District 61]]: [[Timi Brown-Powers]] is retiring to run for the [[Iowa Senate]].<ref>{{cite web | title=Timi Brown-Powers | url=https://ballotpedia.org/Timi_Brown-Powers }}</ref><ref name="auto6">{{Cite web | title=Representative Timi Brown-Powers | url=https://www.facebook.com/rep.timi/ | access-date=2026-08-01 | website=www.facebook.com}}</ref>
+*[[Iowa's 71st House of Representatives district|District 71]]: [[Lindsay James (politician)|Lindsay James]] is retiring to [[2026 United States House of Representatives elections in Iowa#District 2|run for U.S. Congress]].<ref name= "James">{{cite web|url=https://iowacapitaldispatch.com/2025/08/19/democrat-lindsay-james-announces-2nd-congressional-district-bid/|title=Democrat Lindsay James announces 2nd Congressional District bid|publisher=[[Iowa Capital Dispatch]]|last=Opsahl|first=Robin|date=August 19, 2025|access-date=August 22, 2025}}</ref>
+*[[Iowa's 75th House of Representatives district|District 75]]: [[Bob Kressig]] is retiring.<ref name="Kressig">{{cite web|url=https://www.kcrg.com/2025/12/23/cedar-falls-state-rep-bob-kressig-announces-retirement/|title=Cedar Falls Rep. Bob Kressig announces retirement|publisher=[[KCRG-TV]]|date=December 23, 2025|access-date=January 6, 2026}}</ref>
+*[[Iowa's 78th House of Representatives district|District 78]]: [[Sami Scheetz]] resigned in April 2025 to serve on the [[Linn County, Iowa|Linn County]] Board of Supervisors.<ref>{{Cite web | title=Sami Scheetz resigns from Iowa House seat to fill Linn County role | url=https://www.desmoinesregister.com/story/news/politics/2025/04/01/sami-scheetz-resigns-from-iowa-house-district-78-seat-to-fill-linn-county-role/82761609007/ | access-date=2026-08-01 | website=www.desmoinesregister.com}}</ref>{{efn|[[Angelina Ramirez|Angel Ramirez]] won an April 2025 special election to fill Scheetz's seat.}}
+*[[Iowa's 98th House of Representatives district|District 98]]: [[Monica Kurth]] is retiring.<ref name="Kurth">{{cite news |last1=Schlueter |first1=Mikaela |last2=Ickes |first2=Barb |title=Iowa State Rep. Monica Kurth not running for reelection |url=https://www.wqad.com/article/news/politics/iowa-politics/iowa-state-representatives-monica-kurth-district-98-no-reelection/526-1af73ee2-b0e0-452f-8c7b-80cdfd9e3b0c |access-date=September 1, 2025 |work=[[WQAD-TV]] |date=September 1, 2025}}</ref>
+==Incumbents defeated==
+===In primaries===
+====Democrats====
+#[[Iowa's 97th House of Representatives district|District 97]]: [[Ken Croken]] lost renomination to Adam Peters.<ref name="loss">{{cite web|url=https://iowacapitaldispatch.com/briefs/three-iowa-house-incumbents-lose-primary-elections/|first=Robin|last=Opsahl|title=Three Iowa House incumbents lose primary elections|work=[[States Newsroom|Iowa Capital Dispatch]]|date=June 3, 2026|access-date=July 1, 2026}}</ref>
+====Republicans====
+#[[Iowa's 45th House of Representatives district|District 45]]: [[Brian Lohse]] lost renomination to Austin Stubbs.<ref name="loss" />	
+#[[Iowa's 60th House of Representatives district|District 60]]: [[Jane Bloomingdale]] lost renomination to Dani Ollenburg.<ref name="loss" />
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Likely|R}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2025 Iowa Forecasts |url=https://projects.statenavigate.com/25-26/states/ia/forecast.html#lower |access-date=2026-09-02 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Likely|R}}
+| August 27, 2026
+|}
+
+
+== Summary of results by [[Iowa House of Representatives|Iowa House]] district ==
+''Italics'' denote a retiring Representative; '''bold text''' denotes a gain for a party.
+
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! class="unsortable"| [[Iowa House of Representatives|Iowa House]] District
+! {{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Dave's Redistricting |url=https://davesredistricting.org/maps#stats::3bba1647-f4a4-4374-8021-a8e4aeb6f15a |access-date=June 29, 2026 |language=en}}</ref>
+! class="unsortable"|[[Incumbent]]
+! colspan="2"| [[Political Party|Party]]
+! class="unsortable"|Elected [[Legislator#Terminology|Representative]]
+! colspan="2"| Party
+|-
+| [[Iowa's 1st House of Representatives district|District 1]]
+| {{Shading PVI|R|1.6}}
+| ''[[J.D. Scholten]]''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+|
+|-
+| [[Iowa's 2nd House of Representatives district|District 2]]
+| {{Shading PVI|R|18.6}}
+| [[Robert Henderson (American politician)|Robert Henderson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 3rd House of Representatives district|District 3]]
+| {{Shading PVI|R|57.1}}
+| ''[[Tom Jeneary]]''
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 4th House of Representatives district|District 4]]
+| {{Shading PVI|R|73.3}}
+| [[Skyler Wheeler]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 5th House of Representatives district|District 5]]
+| {{Shading PVI|R|56.4}}
+| ''[[Zach Dieken]]''
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 6th House of Representatives district|District 6]]
+| {{Shading PVI|R|36.2}}
+| [[Megan Jones (politician)|Megan Jones]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 7th House of Representatives district|District 7]]
+| {{Shading PVI|R|50.6}}
+| [[Wendy Larson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 8th House of Representatives district|District 8]]
+| {{Shading PVI|R|26.7}}
+| [[Ann Meyer]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 9th House of Representatives district|District 9]]
+| {{Shading PVI|R|38.8}}
+| [[Henry Stone (born 1971)|Henry Stone]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 10th House of Representatives district|District 10]]
+| {{Shading PVI|R|43.1}}
+| [[John Wills (politician)|John Wills]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 11th House of Representatives district|District 11]]
+| {{Shading PVI|R|40.7}}
+| [[Craig Williams (Iowa politician)|Craig Williams]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 12th House of Representatives district|District 12]]
+| {{Shading PVI|R|45.7}}
+| [[Steven Holt]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 13th House of Representatives district|District 13]]
+| {{Shading PVI|R|53.6}}
+| [[Travis Sitzmann]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 14th House of Representatives district|District 14]]
+| {{Shading PVI|R|26.8}}
+| [[Jacob Bossman]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 15th House of Representatives district|District 15]]
+| {{Shading PVI|R|35.1}}
+| ''[[Matt Windschitl]]''
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 16th House of Representatives district|District 16]]
+| {{Shading PVI|R|42.3}}
+| [[David Sieck]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 17th House of Representatives district|District 17]]
+| {{Shading PVI|R|44.0}}
+| [[Devon Wood]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 18th House of Representatives district|District 18]]
+| {{Shading PVI|R|40.3}}
+| [[Tom Moore (politician)|Tom Moore]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 19th House of Representatives district|District 19]]
+| {{Shading PVI|R|8.7}}
+| [[Brent Siegrist]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 20th House of Representatives district|District 20]]
+| {{Shading PVI|R|8.2}}
+| ''[[Josh Turek]]''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 21st House of Representatives district|District 21]]
+| {{Shading PVI|R|23.5}}
+| [[Brooke Boden]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 22nd House of Representatives district|District 22]]
+| {{Shading PVI|R|20.6}}
+| [[Samantha Fett]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 23rd House of Representatives district|District 23]]
+| {{Shading PVI|R|40.7}}
+| [[Ray Sorensen (politician)|Ray Sorensen]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|-
+| [[Iowa's 24th House of Representatives district|District 24]]
+| {{Shading PVI|R|47.7}}
+| [[Sam Wengryn]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 25th House of Representatives district|District 25]]
+| {{Shading PVI|R|28.1}}
+| [[Hans Wilz]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+|
+|
+|-
+| [[Iowa's 26th House of Representatives district|District 26]]
+| {{Shading PVI|R|50.2}}
+| [[Austin Harris]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 27th House of Representatives district|District 27]]
+| {{Shading PVI|D|0.9}}
+| [[Kenan Judge]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+|
+|
+|-
+| [[Iowa's 28th House of Representatives district|District 28]]
+| {{Shading PVI|R|1.7}}
+| [[David Young (Iowa politician)|David Young]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 29th House of Representatives district|District 29]]
+| {{Shading PVI|D|15.6}}
+| [[Brian Meyer (politician)|Brian Meyer]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 30th House of Representatives district|District 30]]
+| {{Shading PVI|D|17.8}}
+| [[Megan Srinivas]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 31st House of Representatives district|District 31]]
+| {{Shading PVI|D|14.9}}
+| [[Mary Madison]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 32nd House of Representatives district|District 32]]
+| {{Shading PVI|D|19.8}}
+| ''[[Jennifer Konfrst]]''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 33rd House of Representatives district|District 33]]
+| {{Shading PVI|D|24.6}}
+| ''[[Ruth Ann Gaines]]''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 34th House of Representatives district|District 34]]
+| {{Shading PVI|D|47.1}}
+| [[Rob Johnson (Iowa politician)|Rob Johnson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 35th House of Representatives district|District 35]]
+| {{Shading PVI|D|38.0}}
+| [[Sean Bagniewski]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 36th House of Representatives district|District 36]]
+| {{Shading PVI|D|52.0}}
+| [[Austin Baeth]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 37th House of Representatives district|District 37]]
+| {{Shading PVI|R|44.3}}
+| ''[[Barb Kniff McCulla]]''
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 38th House of Representatives district|District 38]]
+| {{Shading PVI|R|24.6}}
+| ''[[Jon Dunwell]]''
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 39th House of Representatives district|District 39]]
+| {{Shading PVI|R|0.8}}
+| ''[[Rick Olson (Iowa politician)|Rick Olson]]''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 40th House of Representatives district|District 40]]
+| {{Shading PVI|R|7.5}}
+| [[Bill Gustoff]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 41st House of Representatives district|District 41]]
+| {{Shading PVI|R|3.4}}
+| [[Ryan Weldon]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 42nd House of Representatives district|District 42]]
+| {{Shading PVI|R|0.6}}
+| ''[[Heather Matson]]''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 43rd House of Representatives district|District 43]]
+| {{Shading PVI|D|4.1}}
+| ''[[Eddie Andrews (American politician)|Eddie Andrews]]''
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 44th House of Representatives district|District 44]]
+| {{Shading PVI|D|9.7}}
+| [[Larry McBurney]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 45th House of Representatives district|District 45]]
+| {{Shading PVI|R|23.8}}
+| [[Brian Lohse]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 46th House of Representatives district|District 46]]
+| {{Shading PVI|R|8.7}}
+| [[Dan Gehlbach]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 47th House of Representatives district|District 47]]
+| {{Shading PVI|R|28.6}}
+| [[Carter Nordman]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 48th House of Representatives district|District 48]]
+| {{Shading PVI|R|17.7}}
+| [[Chad Behn]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 49th House of Representatives district|District 49]]
+| {{Shading PVI|D|24.5}}
+| [[Beth Wessel-Kroeschell]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 50th House of Representatives district|District 50]]
+| {{Shading PVI|D|29.4}}
+| [[Ross Wilburn]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 51st House of Representatives district|District 51]]
+| {{Shading PVI|R|21.3}}
+| [[Brett Barker]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 52nd House of Representatives district|District 52]]
+| {{Shading PVI|R|7.2}}
+| [[David Blom]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 53rd House of Representatives district|District 53]]
+| {{Shading PVI|R|19.3}}
+| [[Dean Fisher]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 54th House of Representatives district|District 54]]
+| {{Shading PVI|R|39.1}}
+| [[Joshua Meggers]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 55th House of Representatives district|District 55]]
+| {{Shading PVI|R|32.3}}
+| ''[[Shannon Latham]]''
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 56th House of Representatives district|District 56]]
+| {{Shading PVI|R|44.4}}
+| [[Mark Thompson (Iowa politician)|Mark Thompson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 57th House of Representatives district|District 57]]
+| {{Shading PVI|R|28.0}}
+| [[Pat Grassley]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 58th House of Representatives district|District 58]]
+| {{Shading PVI|R|33.1}}
+| [[Charley Thomson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 59th House of Representatives district|District 59]]
+| {{Shading PVI|R|5.2}}
+| [[Christian Hermanson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 60th House of Representatives district|District 60]]
+| {{Shading PVI|R|29.1}}
+| [[Jane Bloomingdale]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 61st House of Representatives district|District 61]]
+| {{Shading PVI|D|4.5}}
+| ''[[Timi Brown-Powers]]''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 62nd House of Representatives district|District 62]]
+| {{Shading PVI|D|22.0}}
+| [[Jerome Amos Jr.]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 63rd House of Representatives district|District 63]]
+| {{Shading PVI|R|18.0}}
+| [[Michael Bergan]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 64th House of Representatives district|District 64]]
+| {{Shading PVI|R|34.7}}
+| [[Jason Gearhart]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 65th House of Representatives district|District 65]]
+| {{Shading PVI|R|25.6}}
+| [[Shannon Lundgren]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 66th House of Representatives district|District 66]]
+| {{Shading PVI|R|30.9}}
+| [[Steven Bradley (politician)|Steven Bradley]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 67th House of Representatives district|District 67]]
+| {{Shading PVI|R|32.9}}
+| [[Craig Johnson (Iowa politician)|Craig Johnson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 68th House of Representatives district|District 68]]
+| {{Shading PVI|R|30.4}}
+| [[Chad Ingels]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 69th House of Representatives district|District 69]]
+| {{Shading PVI|R|12.4}}
+| [[Tom Determann]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 70th House of Representatives district|District 70]]
+| {{Shading PVI|R|28.6}}
+| [[Norlin Mommsen]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 71st House of Representatives district|District 71]]
+| {{Shading PVI|D|7.9}}
+| ''[[Lindsay James (politician)|Lindsay James]]''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 72nd House of Representatives district|District 72]]
+| {{Shading PVI|R|1.4}}
+| [[Jennifer Smith (Iowa politician)|Jennifer Smith]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 73rd House of Representatives district|District 73]]
+| {{Shading PVI|D|6.7}}
+| [[Elizabeth Wilson (politician)|Elizabeth Wilson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 74th House of Representatives district|District 74]]
+| {{Shading PVI|D|16.4}}
+| [[Eric Gjerde]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 75th House of Representatives district|District 75]]
+| {{Shading PVI|D|8.8}}
+| ''[[Bob Kressig]]''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 76th House of Representatives district|District 76]]
+| {{Shading PVI|R|18.2}}
+| [[Derek Wulf]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 77th House of Representatives district|District 77]]
+| {{Shading PVI|D|12.1}}
+| [[Jeff Cooling]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 78th House of Representatives district|District 78]]
+| {{Shading PVI|D|32.5}}
+| [[Angel Ramirez (politician)|Angel Ramirez]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 79th House of Representatives district|District 79]]
+| {{Shading PVI|D|16.7}}
+| [[Tracy Ehlert]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 80th House of Representatives district|District 80]]
+| {{Shading PVI|D|9.3}}
+| [[Aime Wichtendahl]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 81st House of Representatives district|District 81]]
+| {{Shading PVI|D|1.3}}
+| [[Daniel Gosa]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 82nd House of Representatives district|District 82]]
+| {{Shading PVI|R|22.3}}
+| [[Bobby Kaufmann]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 83rd House of Representatives district|District 83]]
+| {{Shading PVI|R|10.7}}
+| [[Cindy Golding]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 84th House of Representatives district|District 84]]
+| {{Shading PVI|R|27.7}}
+| [[Thomas Gerhold]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 85th House of Representatives district|District 85]]
+| {{Shading PVI|D|28.2}}
+| [[Amy Nielsen]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 86th House of Representatives district|District 86]]
+| {{Shading PVI|D|49.6}}
+| [[David Jacoby (politician)|David Jacoby]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 87th House of Representatives district|District 87]]
+| {{Shading PVI|R|20.9}}
+| [[Jeff Shipley]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 88th House of Representatives district|District 88]]
+| {{Shading PVI|R|49.0}}
+| [[Helena Hayes]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 89th House of Representatives district|District 89]]
+| {{Shading PVI|D|51.9}}
+| [[Elinor Levin]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 90th House of Representatives district|District 90]]
+| {{Shading PVI|D|53.2}}
+| [[Adam Zabner]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 91st House of Representatives district|District 91]]
+| {{Shading PVI|R|12.9}}
+| [[Judd Lawler]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 92nd House of Representatives district|District 92]]
+| {{Shading PVI|R|15.2}}
+| [[Heather Hora]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 93rd House of Representatives district|District 93]]
+| {{Shading PVI|R|8.1}}
+| [[Gary Mohr]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 94th House of Representatives district|District 94]]
+| {{Shading PVI|R|7.9}}
+| [[Mike Vondran]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 95th House of Representatives district|District 95]]
+| {{Shading PVI|R|41.0}}
+| [[Taylor Collins]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 96th House of Representatives district|District 96]]
+| {{Shading PVI|R|12.5}}
+| [[Mark Cisneros]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 97th House of Representatives district|District 97]]
+| {{Shading PVI|D|19.1}}
+| [[Ken Croken]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 98th House of Representatives district|District 98]]
+| {{Shading PVI|R|1.7}}
+| ''[[Monica Kurth]]''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|
+|
+|
+|-
+| [[Iowa's 99th House of Representatives district|District 99]]
+| {{Shading PVI|R|8.3}}
+| [[Matthew Rinker]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|-
+| [[Iowa's 100th House of Representatives district|District 100]]
+| {{Shading PVI|R|26.8}}
+| [[Blaine Watkins]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|
+|
+|
+|}
+
+== Per District Breakdown ==
+
+=== District 1 ===
+
+Incumbent Democrat [[J. D. Scholten]] was initially running for US Senate against [[Joni Ernst]], but dropped out endorsing fellow State Rep. [[Josh Turek]].<ref>{{Cite web|url=https://apnews.com/article/iowa-2026-senate-election-democrats-ernst-299c570fe11147335559f4ead51250eb|title=Iowa US Senate candidate ends bid to run against Republican incumbent Joni Ernst|first=Hannah|last=Fingerhut|date=August 18, 2025|website=AP News}}</ref>
+
+He has indicated his intention to retire from the Iowa House at the end of his current term.<ref>{{cite news |last1=Freeman |first1=Laila |title=J.D. Scholten will not be re-running for Iowa House, he announces |url=https://www.kcau9.com/news/politics/j-d-scholten-will-not-be-re-running-he-announces/ |access-date=June 21, 2026 |publisher=KCAU |date=February 12, 2026}}</ref>
+
+Democratic candidates Kenneth Kroll and Shawn Olorundami will run against Republican candidate Josh Steinhoff for this seat.<ref>{{cite news |last1=McNett |first1=Jared |title=Shawn Olorundami projected to take Iowa House District 1 Democratic primary |url=https://siouxcityjournal.com/news/local/government-politics/elections/article_c66d4747-062e-4722-b66e-02e4c28e6ca8.html |access-date=June 21, 2026 |work=Sioux City Journal |date=June 3, 2026}}</ref><ref>{{cite news |last1=Hayworth |first1=Bret |title=Olorundami, Kroll are Democrats competing for open Iowa House D1 seat in Sioux City |url=https://www.kwit.org/podcast/spm-news/2026-05-27/olorundami-kroll-are-democrats-competing-for-open-iowa-house-d1-seat-in-sioux-city |access-date=June 21, 2026 |publisher=KWIT |date=May 27, 2026}}</ref>
+
+=== District 2 ===
+
+Incumbent Republican [[Robert Henderson (American politician)|Robert Henderson]] is running for re-election.<ref>{{cite web |last1=McNett |first1=Jared |title=Iowa State Rep. Bob Henderson is making a bid for a third term |url=https://siouxcityjournal.com/news/local/government-politics/elections/article_c37e4197-6885-4236-b85f-cd72e5ae3a50.html |access-date=November 19, 2025 |work=[[Sioux City Journal]] |date=November 19, 2025}}</ref>
+
+=== District 3 ===
+
+Incumbent Republican [[Tom Jeneary]] is retiring.<ref name="Jeneary" /> Republican Robert Driesen is the only listed candidate running for this seat,<ref>{{cite news |last1=Rust |first1=Justin |title=Driesen announces run for Iowa House seat |url=https://www.nwestiowa.com/nwest_iowa_review/driesen-announces-run-for-iowa-house-seat/article_73c00ac1-1d22-493e-85a9-62c9c53a54d7.html |access-date=June 21, 2026 |work=N'West Iowa Review |date=January 26, 2026}}</ref> and the Democratic [[primary elections|primary]] was canceled.<ref name="auto3">{{cite web | title=Iowa House of Representatives elections, 2026 | url=https://ballotpedia.org/Iowa_House_of_Representatives_elections,_2026 }}</ref>
+
+=== District 4 ===
+
+Incumbent Republican [[Skyler Wheeler]] is seeking re-election, and was unopposed in the primary.<ref>{{cite news |last1=Hayworth |first1=Bret |last2=Perez |first2=Alejandra |title=Tuesday primary results for many Northwest Iowa races, including wins by incumbents Evans and Rowley |url=https://www.kwit.org/podcast/spm-news/2026-06-02/tuesday-primary-results-for-many-northwest-iowa-races |publisher=KWIT |access-date=June 21, 2026}}</ref>
+
+=== District 5 ===
+
+Incumbent Republican [[Zach Dieken]] is retiring.<ref name="Dieken" /> Farmer Keith Glienke declared his candidacy in January 2026.<ref name="kgjan2026">{{cite news |title=Dieken to Step Down; Glienke Enters House District 5 Race |url=https://stormlakeradio.com/news/dieken-to-step-down-glienke-enters-house-district-5-race/ |access-date=June 21, 2026 |publisher=Storm Lake Radio |date=January 14, 2026}}</ref> Glienke graduated from Aurelia High School in 1982, and earned a degree in finance from [[Buena Vista University|Buena Vista College]] in 1989. He served on the Aurelia school board from 1995 to 2007.<ref>{{cite news |last1=Rust |first1=Justin |title=Glienke announces run for Iowa House seat |url=https://www.nwestiowa.com/nwest_iowa_review/glienke-announces-run-for-iowa-house-seat/article_326b31f7-146c-4377-945b-aa21d754b893.html |access-date=June 21, 2026 |work=N'West Iowa Review |date=January 26, 2026}}</ref> Glienke defeated Alta-Aurelia teacher Michael Schnoes in the June Republican Party primary.<ref>{{cite news |last1=Hayworth |first1=Bret |title=Republicans Schnoes, Glienke square off in Iowa House District 3 primary election |url=https://www.kwit.org/podcast/spm-news/2026-05-26/republicans-schnoes-glienke-square-off-in-iowa-house-district-3-primary-election |access-date=June 21, 2026 |publisher=KWIT |date=May 26, 2026}}</ref><ref>{{cite news |title=Keith Glienke emerges victorious in Iowa House District 5 GOP contest |url=https://www.kttc.com/2026/06/03/keith-glienke-emerges-victorious-iowa-house-district-5-gop-contest/ |access-date=June 21, 2026 |publisher=KTTC |date=June 2, 2026}}</ref> As of June 2026, no Democratic Party candidate contested the Fifth District.<ref>{{cite news |last1=Rust |first1=Justin |title=Glienke, Schnoes face off for District 5 Iowa House seat |url=https://www.nwestiowa.com/nwest_iowa_review/glienke-schnoes-face-off-for-district-5-iowa-house-seat/article_7f891a78-600a-45d0-b854-76cf3ddc7d6a.html |access-date=June 21, 2026 |work=N'West Iowa Review |date=June 1, 2026}}</ref>
+
+=== District 6 ===
+
+Incumbent Republican [[Megan Jones (politician)|Megan Jones]] will run for re-election.<ref>{{cite web|last=Bower|first=George|url=https://northwestiowanow.com/news/278872-megan-jones-seeks-re-election/|title=Megan Jones Seeks Re-election|publisher=Northeast Iowa Now|date=September 16, 2025|access-date=September 19, 2025}}</ref>
+
+=== District 7 ===
+
+The incumbent Republican [[Mike Sexton (politician)|Mike Sexton]] resigned his seat to accept a federal appointment.<ref name= "Resigned1"/><ref>{{cite web|url=https://iowacapitaldispatch.com/briefs/mike-sexton-appointed-as-iowa-rural-development-director/|title=Mike Sexton appointed as Iowa Rural Development director|date=September 19, 2025|publisher=Iowa Capital Dispatch|access-date=September 19, 2025}}</ref> Rachel Burns announced her bid for this seat. <ref>{{cite web|url=https://www.idacountycourier.com/content/burns-declares-candidacy-iowa-house|title=Burns declares candidacy for Iowa House|date=September 22, 2025|publisher=Ida County Courier|access-date=September 27, 2025}}</ref> [[Wendy Larson]] won a December 2025 Special Election for this seat. She will seek re-election.<ref>{{cite web | title=Wendy Larson (Iowa) | url=https://ballotpedia.org/Wendy_Larson_(Iowa) }}</ref>
+
+=== District 8 ===
+
+Incumbent Republican [[Ann Meyer]] will seek re-election.<ref>{{Cite web|url=https://www.messengernews.net/news/local-news/2026/03/meyer-to-seek-reelection/|title=Meyer to seek reelection}}</ref>
+
+=== District 9===
+
+Incumbent Republican [[Henry Stone (born 1971)|Henry Stone]] will seek re-election.<ref>{{Cite web|url=https://globegazette.com/news/local/government-politics/elections/article_006233ef-6bde-478c-b5c1-da24901b912e.html|title=State Rep. Henry Stone of Forest City announces reelection bid|first=Globe Gazette|last=staff|date=October 24, 2025|website=Globe Gazette}}</ref>
+
+=== District 10 ===
+
+Incumbent Republican and [[speaker pro tempore]] [[John Wills (politician)|John Wills]] will seek re-election.<ref>{{Cite web|url=https://northwestiowanow.com/news/278872-state-rep-wills-seeks-sixth-term/|title=State Rep Wills Seeks Sixth Term - Northwest Iowa Now|first=George|last=Bower|date=September 22, 2025}}</ref>
+
+=== District 11 ===
+
+The previous incumbent [[Brian Best (Iowa politician)|Brian Best]] announced in January 2024, that this term would be his last, and he left office in 2025.<ref name= "Best">{{cite web|url=https://www.1380kcim.com/2024/01/03/rep-best-outlines-his-priorities-for-his-final-session-in-the-iowa-house/|title=Rep. Best Outlines His Priorities For His Final Session In The Iowa House|publisher=1380KCIM|date=January 3, 2024|access-date=August 21, 2025}}</ref> [[Craig Williams (Iowa politician)|Craig Williams]] was elected to this seat in 2024. He will seek re-election.<ref>{{cite web | title=Craig Williams (Iowa) | url=https://ballotpedia.org/Craig_Williams_(Iowa) }}</ref>
+
+=== District 12 ===
+
+Incumbent Republican [[Steven Holt]] will seek re-election.<ref>{{Cite web|url=https://www.kcci.com/article/steven-holt-reelection-iowa-house-district-12-2026-candidates/70174985|title=Iowa State Rep. Steven Holt announces reelection bid|date=January 28, 2026|website=KCCI}}</ref>
+
+=== District 13 ===
+
+Incumbent Republican [[Travis Sitzmann]] is running for re-election.<ref>{{cite web|url=https://www.siouxlandproud.com/news/your-local-election-hq/iowa-lawmaker-announces-reelection-campaign/|title=Iowa state lawmaker announces re-election campaign|publisher=Siouxland Proud|date=July 11, 2025|access-date=August 21, 2025}}</ref>
+
+=== District 14 ===
+
+Incumbent Republican [[Jacob Bossman]] is running for re-election.<ref>He posted this on his Facebook page.</ref>
+
+=== District 15 ===
+
+Incumbent Republican [[Matt Windschitl]] is retiring, and expressed his intent to run for election to Iowa's [[Iowa's 4th congressional district|4th District]] in the US House, to replace [[Randy Feenstra]] who is running for governor. However, Windschitl has since suspended his campaign and indicated that he will not seek to retain his seat in the House.<ref name="auto4"/><ref name= "Windschitl"/> The Republican primary for this district includes candidates Bryan Holder, Jason Sherer, and Toni Waite.<ref>{{Cite web|url=https://ballotpedia.org/Iowa_House_of_Representatives_District_15|title=Iowa House of Representatives District 15|website=Ballotpedia}}</ref>
+
+=== District 16 === 
+Incumbent Republican [[David Sieck]] is running for re-election.<ref>{{cite news |title=Candidates, races set for June Iowa Primary |url=https://www.southernminn.com/around_the_web/news/candidates-races-set-for-june-iowa-primary/article_0007fa20-a956-51f6-95ca-d488eaeb657d.html |access-date=June 21, 2026 |publisher=SouthernMinn.com |date=March 15, 2026}}</ref>
+
+=== District 17 ===
+
+Incumbent Republican [[Devon Wood]] will seek re-election.<ref>{{Cite web|url=https://www.kmaland.com/news/wood-files-for-re-election-to-iowa-house/article_8fb0311e-7314-49bf-b20c-5a93ec2fed1c.html|title=Wood files for re-election to Iowa House|first=Ethan|last=Hewett|date=March 12, 2026|website=KMAland.com}}</ref>
+
+=== District 18 === 
+Incumbent Republican [[Tom Moore (politician)|Tom Moore]] will seek re-election.<ref>{{cite web | title=Moore files for House reelection | date=13 March 2026 | url=https://www.kmaland.com/news/moore-files-for-house-reelection/article_387378bb-6eea-44d1-8c4b-da9df25dce04.html }}</ref>
+
+=== District 19 === 
+Incumbent Republican [[Brent Siegrist]] will seek re-election.<ref>{{cite web | title=Brent Siegrist | url=https://ballotpedia.org/Brent_Siegrist }}</ref>
+
+=== District 20 ===
+
+Incumbent Democrat [[Josh Turek]] is retiring to run for [[US Senate]].<ref name= "Turek"/>
+
+=== District 21 ===
+
+Incumbent Republican [[Brooke Boden]] will seek re-election.<ref>{{Cite web|url=https://warrens-voice.com/?p=1670|title=Rep. Brooke Boden Announces Re-Election Bid for Iowa House|first=Warren|last=Voice|date=March 13, 2026}}</ref> Simpson College Associate Dean Spencer Waugh is running for this seat as a Democrat.<ref>{{cite web|last=Sampson|first=Clayton|url=https://www.kniakrls.com/2025/09/16/spencer-waugh-announces-run-for-iowa-house-district-21/|title=Spencer Waugh Announces Run for Iowa House District 21|date=September 16, 2025|publisher=KNIA-KRLS|access-date=September 20, 2025}}</ref>
+
+=== District 22 ===
+Incumbent Republican [[Samantha Fett]] will seek re-election.<ref>{{cite web | title=Samantha Fett Announces Re-election Bid for 2026 | date=21 October 2025 | url=https://warrens-voice.com/?p=1238 }}</ref>
+
+=== District 23 ===
+Incumbent Republican [[Ray Sorensen (politician)|Ray Sorensen]] is running for re-election.<ref>{{cite web | title=Ray Sorensen | url=https://ballotpedia.org/Ray_Sorensen }}</ref>
+
+=== District 24 ===
+Incumbent Republican [[Sam Wengryn]] will seek re-election.<ref>{{cite web | title=Sam Wengryn | url=https://ballotpedia.org/Sam_Wengryn }}</ref>
+
+=== District 25 ===
+Incumbent Republican [[Hans Wilz]] will seek re-election.<ref>{{cite web | title=Wilz Announces Reelection Bid for Iowa House District 25 &#124; News &#124; Ottumwa Post | url=https://ottumwapost.com/wilz-announces-reelection-bid-for-iowa-house-district-p14991-236.htm }}</ref>
+
+=== District 26 ===
+Incumbent Republican [[Austin Harris]] will seek re-election.<ref>{{cite web | title=Representative Austin Harris Files for Re-Election &#124; News &#124; Ottumwa Post | url=https://ottumwapost.com/representative-austin-harris-files-for-reelection-p14996-236.htm }}</ref><ref>{{cite web | title=Austin Harris (Iowa) | url=https://ballotpedia.org/Austin_Harris_(Iowa) }}</ref>
+
+=== District 27 ===
+Incumbent Democrat [[Kenan Judge]] will run unopposed for re-election in both the primary and the general election.<ref>{{cite web | title=Meet the candidate for Iowa House District 27 serving Waukee and Clive | website=[[The Des Moines Register]] | url=https://www.desmoinesregister.com/story/news/politics/elections/2026/04/23/meet-the-candidate-for-iowa-house-district-27/89701319007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z115342p117150l004450c117150e009450v115342d--40--b--40--&gca-ft=196&gca-ds=sophi }}</ref>
+
+=== District 28 ===
+Incumbent Republican [[David Young (Iowa politician)|David Young]] is running for re-election.<ref>Per his personal Instagram.</ref><ref>{{cite web | title=David Young (Iowa) | url=https://ballotpedia.org/David_Young_(Iowa) }}</ref><ref>{{cite web | title=Hear Iowa House District 28 candidates on eminent domain, cancer rates | website=[[The Des Moines Register]] | url=https://www.desmoinesregister.com/story/news/politics/elections/2026/05/12/iowa-house-district-28-candidates-primary-election-2026-taxes-budget-deficits/89703504007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z119801p119550l004450c119550e005150v119801d--xx--b--xx--&gca-ft=173&gca-ds=sophi }}</ref>
+
+=== District 29 ===
+Incumbent Democrat and House [[Minority leader]] [[Brian Meyer (politician)|Brian Meyer]] will seek re-election.<ref>{{cite web | title=Brian Meyer (Iowa) | url=https://ballotpedia.org/Brian_Meyer_(Iowa) }}</ref><ref>{{cite web | title=Iowa House Democrats pick new leader once current session wraps up | date=8 May 2025 | url=https://cbs2iowa.com/news/local/iowa-house-democrats-pick-new-leader-once-current-session-wraps-up-brian-meyer-house-district-29-jennifer-konfrst-third-congressional-district }}</ref>
+
+=== District 30 ===
+Incumbent Democrat [[Megan Srinivas]] will seek re-election.<ref>{{Cite web | title=MSN | url=https://www.msn.com/en-us/politics/elections/meet-megan-srinivas-seeking-reelection-in-iowa-house-district-30/ar-AA225AIV?ocid=BingNewsSerp | access-date=2026-08-01 | website=www.msn.com}}</ref><ref>{{cite web | title=Megan Srinivas seeks reelection in Iowa House District 30 | date=May 2026 | url=https://holaamericanews.com/megan-srinivas-seeks-reelection-in-iowa-house-district-30/ }}</ref>
+
+=== District 31 ===
+Incumbent Democrat [[Mary Madison]] will seek re-election.<ref>{{cite web | title=Mary Madison | url=https://ballotpedia.org/Mary_Madison }}</ref>
+
+=== District 32 ===
+
+Incumbent Democrat [[Jennifer Konfrst]] is retiring to run for [[Iowa's 3rd congressional district]] in the US House, running against [[Zach Nunn]].<ref name= "Konfrst"/>
+
+=== District 33 ===
+Incumbent Democrat [[Ruth Ann Gaines]] is retiring.<ref>{{cite web | title=Longtime state representative from Des Moines will not seek reelection | date=12 December 2025 | url=https://www.kcci.com/article/iowa-politics-des-moines-representative-ruth-ann-gaines-retirement-2026/69710902 }}</ref> Various candidates will vie for the seat in the district.<ref name="auto3"/><ref>{{cite web | title=Des Moines-based Iowa House candidates sound off on cancer, education | website=[[The Des Moines Register]] | url=https://www.desmoinesregister.com/story/news/politics/elections/2026/05/08/iowa-house-district-33-des-moines-meet-the-candidates/89539408007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z116701p119450l115750c119450e110950v116701d--49--b--49--&gca-ft=191&gca-ds=sophi }}</ref>
+
+=== District 34 === 
+Incumbent Democrat [[Rob Johnson (Iowa politician)|Rob Johnson]] is seeking re-election.<ref>{{Cite web | title=Home - Rob Johnson For Iowa | url=https://robjohnsonforiowa.com/ | access-date=2026-08-01 | website=robjohnsonforiowa.com}}</ref><ref name="auto3"/>
+
+=== District 35 ===
+Incumbent Democrat [[Sean Bagniewski]] is running unopposed for re-election.<ref>{{cite web | title=Meet the candidate running for Iowa House District 35 in 2026 | date=24 April 2026 | url=https://bluewaterhealthyliving.com/news/national-news/iowa/meet-the-candidate-running-for-iowa-house-district-35-in-2026/ }}</ref><ref name="auto3"/>
+
+=== District 36 ===
+
+Incumbent Democrat [[Austin Baeth]] is running for re-election.<ref>{{cite web|url=https://www.ktiv.com/2025/05/21/whos-whos-out-whos-still-thinking/|title=Who's in? Who's out? Who's still thinking?|date=May 21, 2025|last=Price|first=Dave|publisher=KTIV|access-date=August 21, 2025}}</ref><ref>{{Cite web | title=MSN | url=https://www.msn.com/en-us/politics/elections/meet-the-candidate-running-for-iowa-house-district-36-in-2026/ar-AA21HItX | access-date=2026-08-01 | website=www.msn.com}}</ref>
+
+=== District 37 ===
+Incumbent Republican [[Barb Kniff McCulla]] is retiring to run for the [[Iowa Senate District 19]] seat.<ref name="auto5"/> Two Republicans, Jason Sandholt and Chase Spencer, are running in the primary.<ref name="auto3"/><ref>{{cite web | title=Hear candidates in Iowa House District 37 on taxes, eminent domain | website=[[The Des Moines Register]] | url=https://www.desmoinesregister.com/story/news/politics/elections/2026/05/08/iowa-house-district-37-candidates-primary-election-2026-taxes-cancer-rates/89738968007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z116401p118950l116150c118950e005850v116401d--48--b--48--&gca-ft=185&gca-ds=sophi }}</ref>
+
+=== District 38 ===
+Incumbent Republican [[Jon Dunwell]] is retiring.<ref>{{cite web | title=Jon Dunwell will not seek reelection, citing expanded role at the Family Leader | date=8 January 2026 | url=https://www.newtondailynews.com/article/762,jon-dunwell-will-not-seek-reelection-citing-expanded-role-at-the-family-leader }}</ref>
+
+=== District 39 ===
+
+Incumbent Democrat [[Rick Olson (Iowa politician)|Rick Olson]] announced his retirement.<ref name= "Olson"/> Former Democrat State Senator [[Nate Boulton]] announced he is running for this seat.<ref name= "Olson"/>
+
+=== District 40 ===
+Incumbent Republican [[Bill Gustoff]] is running for re-election.<ref>{{cite web | title=Bill Gustoff | url=https://ballotpedia.org/Bill_Gustoff }}</ref><ref name="auto3"/>
+
+=== District 41 ===
+Incumbent Republican [[Ryan Weldon]] is running for re-election. Former state Representative [[Molly Buck]], whom Weldon narrowly defeated in the [[2024 Iowa House of Representatives election#District 41|2024 election]], will try to flip the seat back.<ref>{{cite web | title=Republican Ryan Weldon beats incumbent in Iowa House District 41 in northern Ankeny | website=[[The Des Moines Register]] | url=https://www.desmoinesregister.com/story/news/politics/elections/2024/11/05/rep-molly-buck-ryan-weldon-vie-for-iowa-house-district-41-in-ankeny-2024-election/75721775007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z119001e006250v119001d--xx--b--xx--&gca-ft=229&gca-ds=sophi }}</ref><ref>{{Cite web | title=FOR IMMEDIATE RELEASE Wednesday,... - Molly Buck For Ankeny | url=https://www.facebook.com/MollyBuckForAnkeny/posts/782546677771004/ | access-date=2026-08-01 | website=www.facebook.com}}</ref><ref name="auto3"/>
+
+=== District 42 ===
+Incumbent Democrat [[Heather Matson]] is retiring to run for [[Iowa Senate]].<ref>{{Cite web | title=Heather Matson for Iowa Senate | url=https://www.matsonforiowa.com/ | access-date=2026-08-01 | website=www.matsonforiowa.com}}</ref> The district was decided by less than 200 votes in the [[2024 Iowa House of Representatives election#District 42|2024 election]]. Republican Heather Stephenson, whom Matson narrowly defeated in 2024, will run again, this time against [[Ankeny Schools]] board member Amy Tagliareni.<ref name="auto3"/>
+
+=== District 43 ===
+Incumbent Republican [[Eddie Andrews (American politician)|Eddie Andrews]] is retiring to run for governor.<ref name= "Andrews"/> The district is considered a swing and is expected to be hotly contested.<ref>{{cite web | title=Iowa House District 43 candidates on cancer rates, eminent domain | website=[[The Des Moines Register]] | url=https://www.desmoinesregister.com/story/news/politics/elections/2026/05/07/iowa-house-district-43-candidates-primary-election-2026-ballot/89703847007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z116501p118850l115750c118850e005150v116501d--49--b--49--&gca-ft=188&gca-ds=sophi }}</ref>
+
+=== District 44 ===
+Incumbent Democrat [[Larry McBurney]] is running unopposed for re-election.<ref>{{Cite web|url=https://www.iowaunitycoalition.com/iowa-unity-coalition-endorses-larry-mcburney-for-re-election-to-iowa-house-district-44|title=Iowa Unity Coalition Endorses Larry McBurney for Re-Election To Iowa House District 44}}</ref><ref name="auto3"/>
+
+=== District 45 ===
+Incumbent Republican [[Brian Lohse]] was defeated in a primary by Austin Stubbs.<ref>{{cite news |last1=Kealey |first1=Kate |title=GOP incumbent booted by Stubbs in Des Moines metro state House races |url=https://www.desmoinesregister.com/story/news/politics/elections/2026/06/02/iowa-primary-election-metro-house-district-race-results/90279422007/ |access-date=June 21, 2026 |work=Des Moines Register |date=June 2, 2026}}</ref>
+
+=== District 46 ===
+Incumbent Republican [[Dan Gehlbach]] is running for re-election.<ref>{{cite web | title=Hear Iowa House District 46 candidates on tax rates, budget deficits | website=[[The Des Moines Register]] | url=https://www.desmoinesregister.com/story/news/politics/elections/2026/05/07/iowa-house-district-46-candidates-primary-election-2026-taxes-cancer-rates/89827462007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z115801p118450l115950c118450e009250v115801d--40--b--40--&gca-ft=213&gca-ds=sophi }}</ref>
+
+=== District 47 ===
+
+Incumbent Republican [[Carter Nordman]] is running for re-election.<ref>{{cite web|url=https://www.carterforiowa.com/|title=Meet Carter |access-date=August 21, 2025}}</ref><ref>{{cite web | title=Hear Iowa House District 47 candidates on eminent domain, cancer rates | website=[[The Des Moines Register]] | url=https://www.desmoinesregister.com/story/news/politics/elections/2026/05/07/iowa-house-district-47-candidates-speak-on-water-quality-taxes/89704925007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z116601p119050l004350c119050e114050v116601d--50--b--50--&gca-ft=160&gca-ds=sophi }}</ref>
+
+=== District 48 ===
+Incumbent Republican [[Chad Behn]] will seek re-election.<ref>{{cite web | title=Hear Iowa House District 48 candidates on eminent domain, cancer rates | website=[[The Des Moines Register]] | url=https://www.desmoinesregister.com/story/news/politics/elections/2026/05/08/iowa-house-district-48-candidates-primary-election-2026-boone-story-county/89892830007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z115601p117750l004450c117750e009450v115601d--42--b--42--&gca-ft=155&gca-ds=sophi }}</ref>
+
+=== District 49 ===
+Incumbent Democrat [[Beth Wessel-Kroeschell]] will seek re-election unopposed.<ref name="auto3"/>
+
+=== District 50 ===
+Incumbent Democrat [[Ross Wilburn]] will seek re-election unopposed.<ref name="auto3"/><ref>{{Cite web | title=MSN | url=https://www.msn.com/en-us/news/politics/rep-ross-wilburn-running-unopposed-in-iowa-house-district-50/ar-AA22TTtV | access-date=2026-08-01 | website=www.msn.com}}</ref>
+
+=== District 51 ===
+
+Incumbent Republican [[Brett Barker]] is running for re-election.<ref>{{cite web | title=Hear Story County's House District 51 candidates on taxes, spending | website=[[The Des Moines Register]] | url=https://www.desmoinesregister.com/story/news/politics/elections/2026/05/08/iowa-house-district-51-candidates-2026-election/89540486007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z117101p119450l004450c119450e008450v117101d--56--b--56--&gca-ft=171&gca-ds=sophi }}</ref> Teresa Perin, a Marshalltown Highschool English teacher, is running for this seat as a Democrat.<ref>{{cite web|url=https://www.kcrg.com/2025/09/21/democrat-teresa-perin-announces-campaign-iowa-house-district-51/|publisher=KCRG|title=Democrat Teresa Perin announces campaign for Iowa House district 51|date=September 20, 2025|access-date=September 22, 2025}}</ref>
+
+=== District 52 ===
+Incumbent Republican [[David Blom]] is running for re-election.<ref name="auto3"/> He will face Democrat Mike Tupper in a district that had previously been held by Democrats for two decades prior to Blom's win in 2024.<ref>{{cite web | title=Republicans win Iowa House seat in Marshalltown for the first time this century | date=8 November 2024 | url=https://www.kcci.com/article/republican-david-blom-wins-marshalltown-iowa-house-seat/62844518 }}</ref>
+
+=== District 53 ===
+Incumbent Republican [[Dean Fisher]] will seek re-election.<ref>{{cite web | title=Fisher seeks reelection, reflects on legislative work and life at the Capitol | url=https://www.tamatoledonews.com/news/local-news/2026/03/20/fisher-seeks-reelection-reflects-on-legislative-work-and-life-at-the-capitol/ }}</ref>
+
+=== District 54 ===
+
+Incumbent Republican [[Joshua Meggers]] is running for re-election.<ref>{{cite news |title=Meggers announces re-election campaign for Iowa House |url=https://www.timescitizen.com/news/meggers-announces-re-election-campaign-for-iowa-house/article_13026f0b-659c-426e-bea8-ad440ce9cbe1.html |access-date=December 18, 2025 |work=Times-Citizen Communications |date=December 18, 2025}}</ref>
+
+=== District 55 ===
+Incumbent Republican [[Shannon Latham]] is retiring from the Iowa House to focus on her new role as the executive director of the Iowa [[National FFA Organization|FFA]] Foundation.<ref name="auto2"/><ref name="auto7"/>
+
+=== District 56 ===
+Incumbent Republican [[Mark Thompson (Iowa politician)|Mark Thompson]] will seek re-election.<ref>{{Cite web | title=Mark Thompson 4 Iowa | url=https://www.thompson4iowa.com/ | access-date=2026-08-01 | website=www.thompson4iowa.com}}</ref><ref name="auto3"/>
+
+=== District 57 ===
+
+Incumbent Republican and [[Speaker (politics)|House Speaker]] [[Pat Grassley]] announced he is running for re-election, instead of a gubernatorial bid.<ref>{{cite web|url=https://www.weareiowa.com/article/news/local/local-politics/pat-grassley-reelection-bid-house-speaker-district-57/524-371869fa-b353-4e56-ab5e-eb573180f591|title=Iowa House Speaker Pat Grassley announces bid for reelection in 2026|publisher=WeareIowa|date=June 30, 2025|access-date=August 21, 2025}}</ref> Shawn Ellerbroek, [[Wartburg College]] professor of biochemistry, announced his bid for this seat as a Democrat.<ref>{{cite web|url=https://www.communitynewspapergroup.com/waverly_newspapers/news/shawn-ellerbroek-announces-bid-for-iowa-house/article_b15bf833-b0b1-4b96-8c47-ca5860708f5a.html|title=Shawn Ellerbroek announces bid for Iowa House|date=September 24, 2025|access-date=September 27, 2025}}</ref>
+
+=== District 58 ===
+Incumbent Republican [[Charley Thomson]] will seek re-election.<ref>{{Cite web | title=Charley Thomson for Iowa House – Charles City Native.  Conservative Leader.  Businessman. | url=https://www.charleythomsonforhouse.com/ | access-date=2026-08-01 | website=www.charleythomsonforhouse.com}}</ref><ref name="auto3"/> 
+India May is running as a Democrat.<ref>{{cite web|url=https://cbs2iowa.com/news/local/woman-who-yelled-people-will-die-at-ernst-town-hall-is-running-in-2026-for-iowa-house-india-may-joni-medicaid-snap-cuts-republican-democrat-des-moines-district-78-election|title=Woman who yelled "people will die" at Ernst town hall is running in 2026 for Iowa House|date=June 4, 2025|publisher=CBS2|access-date=August 21, 2025}}</ref>
+
+=== District 59 ===
+Incumbent Republican [[Christian Hermanson]] will seek re-election.<ref>{{cite web | title=Iowa State Rep. Christian Hermanson announces reelection campaign | date=23 February 2026 | url=https://www.kaaltv.com/news/iowa-state-rep-christian-hermanson-announces-reelection-campaign/ }}</ref><ref name="auto1">{{cite web | title=Hermanson, Bloomingdale announce Iowa House reelection bids | date=23 February 2026 | url=https://www.kgloam.com/hermanson-bloomingdale-announce-iowa-house-reelection-bids/ }}</ref>
+
+=== District 60 ===
+Incumbent Republican [[Jane Bloomingdale]] sought re-election but was defeated in the June primary by Dani Ollenburg.<ref>{{Cite web|url=https://www.kaaltv.com/news/iowa-rep-jane-bloomingdale-announces-re-election-bid/|title=Iowa Rep. Jane Bloomingdale announces re-election bid|first=Josh|last=Frey|date=February 23, 2026}}</ref><ref name="auto1"/><ref>{{Cite web | title=Dani Ollenburg secures Republican nomination in Iowa House District 60 | url=https://www.kttc.com/2026/06/03/dani-ollenburg-secures-republican-nomination-iowa-house-district-60/ | access-date=2026-08-01 | website=www.kttc.com}}</ref>
+
+=== District 61 ===
+Incumbent Democrat [[Timi Brown-Powers]] will retire to run for election to [[Iowa Senate District 31]].<ref name="auto6"/> Democrat Vincent Collis, unopposed in the primary,<ref name="auto3"/><ref>{{cite web | title=Meet Vincent Collis Candidate for HD 61 | date=23 March 2026 | url=https://blogforiowa.com/2026/03/23/meet-vincent-collis-candidate-for-hd-61/ }}</ref> will face no-party candidate Lucas Hewitt in the general election.<ref>{{cite web | title=Candidate List, November 3, 2026 General Election | publisher=Iowa Secretary of State | date=July 9, 2026 | url=https://sos.iowa.gov/sites/default/files/2026-07/2026%20General%20-%20Candidate%20List%20Database%20-%20All%20Elections_1.pdf | access-date=September 1, 2026}}</ref><ref>{{cite news | title=Lucas Hewitt announces no-party campaign for Iowa House District 61 | work=The Courier | location=Waterloo, Iowa | date=April 11, 2026 | url=https://wcfcourier.com/news/local/government-politics/article_8ee098f7-1ea4-403a-ba0a-0f49230f5126.html | access-date=September 1, 2026}}</ref>
+
+=== District 62 ===
+Incumbent Democrat [[Jerome Amos Jr.]] wil seek re-election.<ref name="auto3"/>
+
+=== District 63 ===
+Incumbent Republican [[Michael Bergan]] will seek re-election.<ref name="auto3"/>
+
+=== District 64 ===
+Incumbent Republican [[Jason Gearhart]] is running for re-election.<ref>{{Cite web | title=Iowa House District 64 Information | url=https://gearhartforiowa64.com/ | access-date=2026-08-01 | website=gearhartforiowa64.com}}</ref><ref name="auto3"/> He will face Democrat Brian Bruening in the general election.
+
+=== District 65 ===
+
+Incumbent Republican [[Shannon Lundgren]] was initially retiring to run for [[Iowa's 2nd congressional district]] in the US House.<ref name="Lundgren">{{cite web|last=Opsahl|first=Robin|url=https://iowacapitaldispatch.com/2025/09/23/iowa-rep-shannon-lundgren-joins-growing-2nd-district-gop-field/|title=Iowa Rep. Shannon Lundgren joins growing 2nd District GOP field|date=September 23, 2025|access-date=September 23, 2025}}</ref> Since then, she has dropped out of the race for US House and has indicated she will seek reelection to District 65.<ref>{{Cite web|url=https://www.desmoinesregister.com/story/news/politics/elections/2026/01/26/shannon-lundgren-drops-bid-for-congress-iowa-2nd-district/88358946007/|title=Republican Shannon Lundgren ends campaign for Congress in 2nd District|first=Stephen|last=Gruber-Miller|website=The Des Moines Register}}</ref><ref name="auto3"/>
+=== District 66 ===
+Incumbent Republican [[Steve Bradley (politician)|Steven Bradley]] will seek re-election.<ref name="auto3"/><ref name="auto">{{Cite web | url=https://sos.iowa.gov/sites/default/files/2026-03/2026%20Primary%20-%20Candidate%20List%20Database%20-%20All%20Elections_0.pdf | title=Candidate List June 2, 2026 Primary Election | website=sos.iowa.gov}}</ref> He will face Democrat Matt English in the general election.
+
+=== District 67 ===
+Incumbent Republican [[Craig Johnson (Iowa politician)|Craig Johnson]] will seek re-election against Democrat Michael Coonrad.<ref name="auto3"/>
+
+=== District 68 ===
+Incumbent Republican [[Chad Ingels]] will run for re-election, but will face competition in both the primary and general election.<ref name="auto3"/><ref>{{cite web | title=Thimmesch announces candidacy for Iowa House District 68 | date=April 2026 | url=https://www.communitynewspapergroup.com/oelwein_daily_register/thimmesch-announces-candidacy-for-iowa-house-district-68/article_ea15de19-389b-4666-9485-8436154fc842.html }}</ref>
+
+=== District 69 ===
+Incumbent Republican [[Tom Determann]] is running for re-election.<ref>{{cite web | title=Determann seeks third Iowa House term | date=12 November 2025 | url=https://www.clintonherald.com/news/local_news/determann-seeks-third-iowa-house-term/article_585a653b-d224-4030-90fe-123e83856a49.html }}</ref> He will face Democrat Randy Meier.
+
+=== District 70 ===
+
+Incumbent Republican [[Norlin Mommsen]] is running for re-election.<ref>{{cite news |last1=Blount |first1=Jenna |title=Mommsen seeks fourth term in Iowa House |url=https://www.clintonherald.com/news/local_news/mommsen-seeks-fourth-term-in-iowa-house/article_8a02f9b4-6efd-4b7d-a6a7-f1c101000d23.html |access-date=December 12, 2025 |work=[[Clinton Herald]] |date=December 8, 2025}}</ref> Central Dewitt Principal George Pickup is running for this house seat as a Democrat.<ref>{{cite web|url=https://www.telegraphherald.com/news/iowa-illinois-wisconsin/article_261c922e-179d-48d5-9482-5f3f3a242afb.html|title=Retired principal to run for Iowa House seat representing Maquoketa|publisher=Telegraph Herald|date=August 7, 2025|access-date=August 22, 2025}}</ref>
+
+=== District 71 ===
+
+Incumbent Democrat [[Lindsay James (politician)|Lindsay James]] is retiring to run for [[Iowa's 2nd congressional district]].<ref name= "James"/><ref>{{cite web | title=State Rep. Lindsay James campaigns for Iowa's Second Congressional District seat | date=4 May 2026 | url=https://www.kcrg.com/2026/05/04/state-rep-lindsay-james-campaigns-iowas-second-congressional-district-seat/ }}</ref> Democrat Sam Wooden is running unopposed to succeed James.<ref>{{cite web | title=Sam Wooden | url=https://ballotpedia.org/Sam_Wooden }}</ref>
+
+=== District 72 ===
+Incumbent Republican [[Jennifer Smith (Iowa politician)|Jennifer Smith]] will run for re-election against Democrats Eli Licht and Matt Robinson.<ref name="auto3"/>
+
+=== District 73 ===
+Incumbent Democrat [[Elizabeth Wilson (politician)|Elizabeth Wilson]] is running unopposed for re-election.<ref name="auto3"/>
+
+=== District 74 ===
+Incumbent Democrat [[Eric Gjerde]] is running unopposed for re-election.<ref>{{Cite web | title=Iowa House District 74 {{!}} Eric Gjerde {{!}} Iowa House District 67 | url=https://www.ericforiowa.com/ | access-date=2026-08-01 | website=www.ericforiowa.com}}</ref><ref name="auto3"/>
+
+=== District 75 ===
+
+Incumbent Democrat and long-time Representative [[Bob Kressig]] is retiring.<ref name="Kressig"/> Two [[University of Northern Iowa]] graduates entered their names into the race as Democrats, but only one, Drew Stensland, made the final ballot.<ref>{{cite web | title=Two UNI alums enter race for open Iowa House District 75 seat | url=https://www.northerniowan.com/25162/showcase/two-uni-alums-enter-race-for-open-iowa-house-district-75-seat/ }}</ref><ref name="auto3"/> Kressig has personally endorsed him as his successor.<ref>{{cite web | title=State Rep. Bob Kressig endorses Drew Stensland as District 75 successor | date=2 March 2026 | url=https://wcfcourier.com/news/local/government-politics/article_98152ca9-5750-401b-8e02-661abf086a29.html }}</ref>
+
+=== District 76 ===
+Incumbent Republican [[Derek Wulf]] will seek re-election against Democrat Calvin Horn.<ref name="auto3"/>
+
+=== District 77 ===
+Incumbent Democrat [[Jeff Cooling]] will run for re-election unopposed.<ref name="auto3"/>
+
+=== District 78 ===
+[[Angel Ramirez (politician)|Angel Ramirez]], who succeeded [[Sami Scheetz]] in an April 2025 special election, will seek re-election unopposed.<ref>{{cite web | title=Democrat Angel Ramirez wins special election for Iowa House seat in a landslide | date=30 April 2025 | url=https://littlevillagemag.com/angel-ramirez-wins-special-election-for-iowa-house/ | archive-url=https://web.archive.org/web/20250504124637/https://littlevillagemag.com/angel-ramirez-wins-special-election-for-iowa-house/ | archive-date=4 May 2025 }}</ref><ref>{{Cite web|url=https://www.iowaunitycoalition.com/iowa-unity-coalition-endorses-angel-ramirez-for-re-election-to-iowa-house-district-78|title=Iowa Unity Coalition Endorses Angel Ramirez for Re-Election To Iowa House District 78}}</ref><ref>{{cite web | title=Angel Ramirez | url=https://discoverlatinoleaders.com/leaders/iowa/angel-ramirez }}</ref>
+
+=== District 79 ===
+Incumbent Democrat [[Tracy Ehlert]] will seek re-election against Republican Barclay Woerner.<ref name="auto3"/>
+
+=== District 80 ===
+Incumbent Democrat [[Aime Wichtendahl]] will seek re-election unopposed.<ref name="auto3"/><ref>{{cite web | title=About | url=https://aimeforiowa.org/about/ }}</ref><ref>{{Cite web |title=First openly transgender lawmaker announces 2026-re-election campaign |url=https://www.thegazette.com/news/elections/campaign-almanac-iowa-s-first-openly-transgender-lawmaker-announces-2026-re-election-campaign/article_db528bbd-757d-53c5-8fd1-c615fdade5c2.html}}</ref>
+
+=== District 81 ===
+
+Incumbent Democrat [[Daniel Gosa]], won the Democratic primary for this district.<ref>{{Cite web|url=https://qconline.com/news/local/government-politics/article_b4394e6d-c0b8-5e0a-806c-586e5459cb4b.html|title=Gosa announces reelection campaign for Iowa's 81st House District|first=Thomas Geyer|last=tgeyer@qctimes.com|date=December 6, 2025|website=Dispatch Argus}}</ref> Dillon Fillion, a 22-year-old student, won the Republican primary for this seat.
+
+=== District 82 ===
+Incumbent Republican and [[Majority leader|House majority leader]] [[Bobby Kaufmann]] is seeking re-election.<ref>{{Cite web | title=Iowa House Republicans tap Bobby Kaufmann to serve as majority leader | url=https://www.desmoinesregister.com/story/news/politics/2025/08/04/iowa-house-republicans-bobby-kaufmann-majority-leader-matt-windschitl/85510193007/?gnt-cfr=1&gca-cat=p&gca-uir=true&gca-epti=z11xx01p119850c119850e005650v11xx01d--49--b--49--&gca-ft=240&gca-ds=sophi | access-date=2026-08-01 | website=www.desmoinesregister.com}}</ref><ref name="auto3"/>
+
+=== District 83 ===
+Incumbent Republican [[Cindy Golding]] will seek re-election unopposed.<ref name="auto3"/>
+
+=== District 84 ===
+Incumbent Republican [[Thomas Gerhold]] will seek re-election.<ref name="auto3"/>
+
+=== District 85 ===
+Incumbent Democrat [[Amy Nielsen]] will seek re-election unopposed.<ref name="auto3"/>
+
+=== District 86 ===
+Incumbent Democrat [[David Jacoby (politician)|David Jacoby]] will seek re-election unopposed.<ref name="auto3"/>
+
+=== District 87 ===
+Incumbent Republican [[Jeff Shipley]] is seeking re-election.<ref name="auto3"/> Despite the district's strong Republican lean, Shipley is seen as potentially vulnerable due to his long history of highly controversial comments and legislation.<ref>{{Cite web |last=Nuttycombe |first=Chaz |date=2026-10-11 |title=The 20 strangest state legislative races of 2026 |url=https://projects.statenavigate.com/features/2026-strangest-races/ |access-date=2026-10-12 |website=[[State Navigate]] |language=en}}</ref>
+
+=== District 88 ===
+
+Incumbent Republican [[Helena Hayes]] will run for re-election.<ref>{{Cite web|url=http://oskynews.org/rep-helena-hayes-announces-2026-re-election-bid/|title=Rep. Helena Hayes Announces 2026 Re-Election Bid|first=Staff|last=Writer|date=October 2, 2025}}</ref> Gerald D. Hill, convicted sex offender, is running as a Republican.<ref>{{cite web|url=https://www.yahoo.com/news/keota-man-criminal-past-announces-014500031.html|title=Keota man with criminal past announces bid for Iowa House District 88|date=July 3, 2025|access-date=August 22, 2025}}</ref> The Democratic primary for this district was canceled.<ref name="auto3"/>
+
+=== District 89 ===
+Incumbent Democrat [[Elinor Levin]] is running against Independent Daniel Arch for re-election.<ref name="auto3"/>
+
+=== District 90 ===
+
+Incumbent Democrat and assistant minority leader<ref>{{cite web | title=Iowa House Democrats | url=https://iowahouse.org/leadership-1 }}</ref> [[Adam Zabner]] is running for re-election.<ref>{{cite web |last1=Halawith |first1=Liam |title=Iowa City State Rep. Adam Zabner announces reelection campaign |url=https://dailyiowan.com/2025/11/13/iowa-city-state-rep-adam-zabner-announces-reelection-campaign/ |access-date=November 16, 2025 |work=[[The Daily Iowan]] |date=November 13, 2025}}</ref>
+
+=== District 91 ===
+Incumbent Republican [[Judd Lawler]] is seeking re-election unopposed.<ref name="auto3"/>
+
+=== District 92 ===
+Incumbent Republican [[Heather Hora]] is seeking re-election.<ref>{{cite web | title=Rep. Heather Hora Announces Re-Election Bid for Iowa House | date=18 November 2025 | url=https://www.southeastiowaunion.com/washington/news/rep-heather-hora-announces-re-election-bid-for-iowa-house/article_83c9c6c6-1048-5ef7-9a96-cfe6713d33a9.html }}</ref>
+
+=== District 93 ===
+Incumbent Republican [[Gary Mohr]] is seeking re-election.<ref name="auto3"/>
+
+=== District 94 ===
+
+Incumbent Republican [[Mike Vondran]] is running unopposed for re-election.<ref>{{cite web|url=https://www.ourquadcities.com/news/local-news/vondran-davenport-will-seek-re-election-for-iowa-house/|title=Mike Vondran will seek re-election for Iowa House|date=August 18, 2025|publisher=OurQuadCities|access-date=August 23, 2025}}</ref>
+
+=== District 95 ===
+
+Incumbent Republican [[Taylor Collins]] is running unopposed for re-election.<ref>{{cite news |title=Collins to run for reelection in Iowa House |url=https://www.kwqc.com/2026/01/01/collins-run-reelection-iowa-house/ |access-date=January 1, 2026 |work=[[KWQC]] |date=January 1, 2026}}</ref>
+
+=== District 96 ===
+Incumbent Republican [[Mark Cisneros]] is seeking re-election, with challengers from both parties.<ref name="auto"/><ref name="auto3"/>
+
+=== District 97 ===
+Incumbent Democrat [[Ken Croken]] was defeated by Adam Peters in the primary.<ref name="auto3"/>
+
+=== District 98 ===
+
+Incumbent Democrat [[Monica Kurth]] is retiring.<ref name="Kurth" /> Democrat Andrew Fitzgerald<ref>{{cite web|url=https://www.kwqc.com/2025/09/03/andrew-fitzgerald-announces-run-iowa-house-district-98/|title=Andrew Fitzgerald announces run for Iowa House District 98|publisher=KWQC|date=September 2, 2025|access-date=September 2, 2025}}</ref> and Republican Nathan Ramker are both running for this seat.<ref name="Kurth" /><ref>{{cite web|url=https://www.kwqc.com/2025/09/03/nathan-ramker-run-iowa-house-district-98/|title=Nathan Ramker to run for Iowa House District 98|publisher=KWQC|date=September 2, 2025|access-date=September 2, 2025}}</ref>
+
+=== District 99 ===
+Incumbent Republican [[Matthew Rinker]] will seek re-election.<ref name="auto3"/>
+
+=== District 100 ===
+Incumbent Republican [[Blaine Watkins]], who was elected in a [[special election]] in 2025 after the death of Representative [[Martin Graber]], will seek re-election.<ref>{{cite web | title=Watkins says he'll seek re-election | date=23 November 2025 | url=https://www.pencitycurrent.com/stories/watkins-says-hell-seek-re-election,146010 }}</ref><ref>{{cite web | title=State Representative Watkins Announces Re-Election Campaign for 2026 | date=25 November 2025 | url=https://www.mississippivalleypublishing.com/the_hawk_eye/state-representative-watkins-announces-re-election-campaign-for-2026/article_9ceb9cff-34ce-4385-baa1-0f494fc5b145.html }}</ref> He will face former [[Fort Madison]] Mayor Matt Mohrfeld.<ref>{{cite web | title=Mohrfeld announces candidacy for Iowa House District 100 | date=14 November 2025 | url=https://www.mississippivalleypublishing.com/daily_gate/mohrfeld-announces-candidacy-for-iowa-house-district-100/article_3a98e52c-8135-4b07-8388-7b194de3b8f3.html }}</ref>
+
+== Notes ==
+{{notelist}}
+
+== References ==
+{{Reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 1st district candidates'''
+*[https://www.shawnforprogress.com/ Shawn Olorundami (D)]
+'''Official campaign websites for 2nd district candidates'''
+*[https://hendersonforhouse.com/ Robert Henderson (R)]
+'''Official campaign websites for 5th district candidates'''
+*[https://www.steinerforiowa.com/ Stephanie Steiner (D)]
+'''Official campaign websites for 7th district candidates'''
+*[https://burnsforiowa.com/ Rachel Burns (D)]
+*[https://wendylarsoniowa.com/ Wendy Larson (R)]
+'''Official campaign websites for 8th district candidates'''
+*[https://www.kriswilliamsforiowa.com/ Kristofer Williams (D)]
+'''Official campaign websites for 9th district candidates'''
+*[https://www.stoneforiowa.com/ Henry Stone (R)]
+'''Official campaign websites for 10th district candidates'''
+*[https://www.willsforiowa.com/ John Wills (R)]
+'''Official campaign websites for 11th district candidates'''
+*[https://www.billowenforiowahouse.com/ Bill Owen (D)]
+*[http://williamsforiowa.com/ Craig Williams (R)]
+'''Official campaign websites for 12th district candidates'''
+*[https://www.dustindurbinforiowahouse.com/ Dustin Durbin (D)]
+'''Official campaign websites for 15th district candidates'''
+*[https://www.schauerforiowa.com/ Benjamin Schauer (D)]
+*[https://shererstatehouse.com/ Jason Sherer (R)]
+'''Official campaign websites for 16th district candidates'''
+*[https://jackforiowa.com/ Jack Goodman (D)]
+'''Official campaign websites for 17th district candidates'''
+*[https://woodforiowa.com/ Devon Wood (R)]
+'''Official campaign websites for 19th district candidates'''
+*[https://benjaminlarson.org/ Benjamin Larson (D)]
+'''Official campaign websites for 20th district candidates'''
+*[https://www.armstrongforiowa.com/ Eric Armstrong (D)]
+'''Official campaign websites for 21st district candidates'''
+*[https://brookeforiowa.org/ Brooke Boden (R)]
+*[https://www.spencerwaughforiowa.com/ Spencer Waugh (D)]
+'''Official campaign websites for 22nd district candidates'''
+*[https://www.fettforhouse.com/ Samantha Fett (R)]
+*[https://taylorforhouse.com/ Rory Taylor (D)]
+'''Official campaign websites for 23rd district candidates'''
+*[https://sorensenforiowa.com/ Ray Sorensen (R)]
+*[https://www.votevarley.org/ Karen Varley (D)]
+'''Official campaign websites for 25th district candidates'''
+*[https://koltonforiowa25.com/ Kolton Jones (D)]
+*[https://www.wilzforiowa.com/ Hans Wilz (R)]
+'''Official campaign websites for 26th district candidates'''
+*[https://www.harrisforiowa.com/ Austin Harris (R)]
+*[https://mohlerforiowa.com/ Brett Mohler (D)]
+'''Official campaign websites for 27th district candidates'''
+*[https://www.kenanjudgeforiowans.com/ Kenan Judge (D)]
+'''Official campaign websites for 28th district candidates'''
+*[https://waltonforiowa.com/ Tom Walton (D)]
+'''Official campaign websites for 29th district candidates'''
+*[https://www.iowansformeyer.com/ Brian Meyer (D)]
+'''Official campaign websites for 30th district candidates'''
+*[https://www.megan4iowa.com/ Megan Srinivas (D)]
+'''Official campaign websites for 31st district candidates'''
+*[https://www.marymadisonforiowa.com/ Mary Madison (D)]
+'''Official campaign websites for 32nd district candidates'''
+*[https://www.mikeforiowa.com/ Mike Jones (D)]
+'''Official campaign websites for 33rd district candidates'''
+*[https://www.hammelforiowa.com/ Lynn Hammel (R)]
+*[https://ivetteforthepeople.com/ Ivette Muhammad (D)]
+'''Official campaign websites for 34th district candidates'''
+*[https://robjohnsonforiowa.com/ Rob Johnson (D)]
+'''Official campaign websites for 35th district candidates'''
+*[https://seanforiowa.com/ Sean Bagniewski (D)]
+'''Official campaign websites for 36th district candidates'''
+*[https://austinbaeth.com/ Austin Baeth (D)]
+'''Official campaign websites for 38th district candidates'''
+*[https://www.maggforiowa.com/ Brad Magg (D)]
+*[https://www.olesonforiowa.com/ Matt Oleson (R)]
+'''Official campaign websites for 39th district candidates'''
+*[https://nateboulton.com/ Nate Boulton (D)]
+*[https://troyclarkforiowa.com/ Troy Clark (R)]
+'''Official campaign websites for 40th district candidates'''
+*[https://www.gustoff4iowa.com/ Bill Gustoff (R)]
+*[https://www.heathersievers4iowa.com/ Heather Sievers (D)]
+'''Official campaign websites for 41st district candidates'''
+*[https://www.mollybuckforankeny.com/ Molly Buck (D)]
+*[https://www.voteryanweldon.com/ Ryan Weldon (R)]
+'''Official campaign websites for 42nd district candidates'''
+*[https://heatherstephensonforiowa.com/ Heather Stephenson (R)]
+*[https://amyforiowa42.com/ Amy Tagliareni (D)]
+'''Official campaign websites for 43rd district candidates'''
+*[https://jill4iowa.com/ Jill Alesch (D)]
+*[https://nicolehasso.com/ Nicole Hasso (R)]
+'''Official campaign websites for 44th district candidates'''
+*[https://www.mcburneyforiowa.com/ Larry McBurney (D)]
+'''Official campaign websites for 45th district candidates'''
+*[https://www.kendraforiowa.com/ Kendra Haug (D)]
+*[http://austinstubbsforiowa.com/ Austin Stubbs (R)]
+'''Official campaign websites for 46th district candidates'''
+*[https://dan4iowa.com/ Dan Gehlbach (R)]
+*[https://www.mandyforiowa.com/ Mandy Newton Rosenow (D)]
+'''Official campaign websites for 47th district candidates'''
+*[https://newforiowa.com/ Chris New (D)]
+*[https://www.carterforiowa.com/ Carter Nordman (R)]
+'''Official campaign websites for 48th district candidates'''
+*[https://www.olsenforiowa.net/ Benjamin Olsen (D)]
+'''Official campaign websites for 50th district candidates'''
+*[https://www.rosswilburn.org/ Ross Wilburn (D)]
+'''Official campaign websites for 51st district candidates'''
+*[https://www.barkerforiowa.com/ Brett Barker (R)]
+*[https://tperin.weebly.com/ Teresa Perin (D)]
+'''Official campaign websites for 52nd district candidates'''
+*[https://www.davidblom.com/ David Blom (R)]
+*[https://www.miketupperforiowahouse.com/ Mike Tupper (D)]
+'''Official campaign websites for 54th district candidates'''
+*[https://www.leilaforiowa.com/ Leila Staton (D)]
+'''Official campaign websites for 55th district candidates'''
+*[https://www.klaverforiowa.com/ Beau Klaver (R)]
+'''Official campaign websites for 56th district candidates'''
+*[https://www.thompson4iowa.com/ Mark Thompson (R)]
+'''Official campaign websites for 57th district candidates'''
+*[https://shawnforiowa.com/ Shawn Ellerbroek (D)]
+'''Official campaign websites for 58th district candidates'''
+*[https://mayforiowa.com/ India May (D)]
+*[https://www.charleythomsonforhouse.com/ Charley Thomson (R)]
+'''Official campaign websites for 59th district candidates'''
+*[https://hermansonforiowa.com/ Christian Hermanson (R)]
+*[https://www.welperforiowa.com/ Jacob Welper (D)]
+'''Official campaign websites for 60th district candidates'''
+*[https://www.daniforiowahouse.com/ Dani Ollenburg (R)]
+*[https://www.schmidtforiahouse.com/ Alexander Schmidt (D)]
+'''Official campaign websites for 61st district candidates'''
+*[https://vincentcollis.com/ Vincent Collis (D)]
+*[https://www.lucashewitt.com/ Lucas Hewitt (I)]
+'''Official campaign websites for 62nd district candidates'''
+*[https://www.amosforhouse62.com/ Jerome Amos Jr. (D)]
+'''Official campaign websites for 63rd district candidates'''
+*[https://www.thurlowforiowa.com/ Jeff Thurlow (D)]
+'''Official campaign websites for 64th district candidates'''
+*[https://www.brueningforiowa.com/ Brian Bruening (D)]
+*[https://gearhartforiowa64.com/ Jason Gearhart (R)]
+'''Official campaign websites for 65th district candidates'''
+*[https://www.shannonforiowa.com/ Shannon Lundgren (R)]
+*[https://wiezorekforiowa.com/ Carolyn Wiezorek (D)]
+'''Official campaign websites for 66th district candidates'''
+*[https://www.englishforiowa.com/ Matt English (D)]
+'''Official campaign websites for 67th district candidates'''
+*[https://michaelcoonrad.com/ Michael Coonrad (D)]
+'''Official campaign websites for 68th district candidates'''
+*[https://bodleyforiowa.com/ Scott Bodley (D)]
+'''Official campaign websites for 69th district candidates'''
+*[https://www.randymeieriowa.com/ Randy Meier (D)]
+'''Official campaign websites for 70th district candidates'''
+*[https://www.pickupforiowa.com/ George Pickup (D)]
+'''Official campaign websites for 71st district candidates'''
+*[https://www.samwooden.com/ Sam Wooden (D)]
+'''Official campaign websites for 72nd district candidates'''
+*[https://www.buildabetteriowa.com/ Matt Robinson (D)]
+*[https://www.smithforiowa.com/ Jennifer Smith (R)]
+'''Official campaign websites for 73rd district candidates'''
+*[https://www.elizabethwilsonforiowa.com/ Elizabeth Wilson (D)]
+'''Official campaign websites for 74th district candidates'''
+*[https://www.ericforiowa.com/ Eric Gjerde (D)]
+'''Official campaign websites for 75th district candidates'''
+*[https://www.drewforiowa.com/ Drew Stensland (D)]
+'''Official campaign websites for 76th district candidates'''
+*[https://www.calvinhornforhd76.com/ Calvin Horn (D)]
+'''Official campaign websites for 78th district candidates'''
+*[https://ramirezforiowa.com/ Angel Ramirez (D)]
+'''Official campaign websites for 79th district candidates'''
+*[https://www.tracyehlert.com/ Tracy Ehlert (D)]
+*[https://barclayforhouse.com/ Barclay Woerner (R)]
+'''Official campaign websites for 80th district candidates'''
+*[https://aimeforiowa.org/ Aime Wichtendahl (D)]
+'''Official campaign websites for 81st district candidates'''
+*[https://dillonfillion.com/ Dillion Fillion (R)]
+*[https://dangosaforiowa.com/ Daniel Gosa (D)]
+'''Official campaign websites for 82nd district candidates'''
+*[https://behrmannforiowa.com/ James Behrmann (D)]
+'''Official campaign websites for 83rd district candidates'''
+*[https://www.bergmanforiowa.com/ Mike Bergman (D)]
+*[https://cindygolding.com/ Cindy Golding (R)]
+'''Official campaign websites for 84th district candidates'''
+*[https://pollydenisonforiowa.com/ Polly Denison (D)]
+'''Official campaign websites for 87th district candidates'''
+*[https://odonnellforhouse87.com/ Thomas O'Donnell (D)]
+*[https://www.peaceloveiowa.com/ Jeff Shipley (R)]
+'''Official campaign websites for 88th district candidates'''
+*[https://www.helenaforhouse.com/ Helena Hayes (R)]
+'''Official campaign websites for 89th district candidates'''
+*[https://archforiowa.nationbuilder.com/ Daniel Arch (I)]
+*[https://www.levinforiowa.com/ Elinor Levin (D)]
+'''Official campaign websites for 90th district candidates'''
+*[https://www.zabnerforiowa.com/ Adam Zabner (D)]
+'''Official campaign websites for 91st district candidates'''
+*[https://markdivittforiowa.org/ Mark Divitt (D)]
+*[https://www.juddlawler.com/ Judd Lawler (R)]
+'''Official campaign websites for 92nd district candidates'''
+*[https://be4iowa.com/ Brittany Erickson (D)]
+'''Official campaign websites for 93rd district candidates'''
+*[https://sokoforiowa.com/ Keith Soko (D)]
+'''Official campaign websites for 94th district candidates'''
+*[https://roebuckforiowa.com/ Karen Roebuck (D)]
+*[https://iowansformikevondran.com/ Mike Vondran (R)]
+'''Official campaign websites for 96th district candidates'''
+*[https://cisnerosforiowa.com/ Mark Cisneros (R)]
+*[https://salazarforiowa.com/ Nick Salazar (D)]
+'''Official campaign websites for 97th district candidates'''
+*[https://adam4iowa.com/ Adam Peters (D)]
+'''Official campaign websites for 98th district candidates'''
+*[https://www.andrewforiowa.com/ Andrew Fitzgerald (D)]
+*[https://www.ramkerforiowans.com/ Nathan Ramker (R)]
+'''Official campaign websites for 99th district candidates'''
+*[https://www.kirkmanforiowa.com/ Jennifer Kirkman (D)]
+*[https://mattrinker.org/ Matthew Rinker (R)]
+'''Official campaign websites for 100th district candidates'''
+*[https://www.mohrfeldforiowasfuture.com/ Matt Mohrfeld (D)]
+
+{{div col end}}
+{{2026 United States elections}}
+
+[[Category:2026 Iowa elections]]
+[[Category:2026 state legislature elections in the United States|Iowa House]]
+[[Category:Iowa House of Representatives elections]]

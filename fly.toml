@@ -1,0 +1,44 @@
+app = "election-terminal-l258pd"
+primary_region = "iad"
+
+[build]
+
+[env]
+  # DATABASE_URL intentionally unset -- falls back to the SQLite file on
+  # the mounted volume below, same convention as local dev (see app/db.py).
+
+  # A public website: the owner-only tools are closed, every visitor is rate
+  # limited and browsers are told to use HTTPS only (app/services/security.py,
+  # SECURITY_AUDIT.md). The app also switches this on by itself on Fly; it is
+  # stated here so the deployed behaviour never depends on that detection.
+  ELECTION_TERMINAL_PUBLIC = "1"
+  # Secrets never go in this file. `python scripts/push_fly_secrets.py` copies
+  # them from the local .env to the app's secret store without showing them:
+  # FEC_API_KEY, STATSNZ_API_KEY, AP_ELECTIONS_API_KEY and OPS_TOKEN (it opens
+  # /api/ops/* to you, sent as an X-Ops-Token header); ANTHROPIC_API_KEY only
+  # with --with-assistant (for the assistant's open questions, together with
+  # METTERNICH_PUBLIC_CHAT=1). ALLOWED_HOSTS (your domain names, comma
+  # separated) can be set here once the domain is known; it refuses requests
+  # for other names.
+
+[[mounts]]
+  source = "election_data"
+  destination = "/app/data"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = "stop"
+  auto_start_machines = true
+  # 0 = the machine can scale to zero when idle (free-tier friendly) and
+  # wakes on the next request -- but the live-results background poller
+  # (app/services/live_updater.py) only runs while a machine is up, so it
+  # goes quiet whenever this scales to zero. Set to 1 for a race night
+  # where live polling matters continuously, at the cost of the machine
+  # staying up (and billing against Fly's usage-based free allowance)
+  # the whole time.
+  min_machines_running = 0
+
+[[vm]]
+  size = "shared-cpu-1x"
+  memory = "512mb"

@@ -46,6 +46,12 @@ def _last_run() -> datetime | None:
 def maybe_trigger_boot_check() -> bool:
     """Fire-and-forget; returns True if the check was launched, False if
     skipped because it already ran within the cooldown window."""
+    # Never on a public website: this launches an unattended AI agent with full permissions on the machine, which belongs on the owner's own computer only
+    # (SECURITY_AUDIT.md). BOOT_CHECK_ENABLED=0 also switches it off for a desktop launch.
+    from app.services import security
+
+    if security.public_mode() or not security.env_flag("BOOT_CHECK_ENABLED", True):
+        return False
     now = datetime.now(timezone.utc)
     last = _last_run()
     if last is not None and now - last < timedelta(hours=COOLDOWN_HOURS):
@@ -74,14 +80,24 @@ def maybe_trigger_boot_check() -> bool:
     # shutil.which, which does check PATHEXT-style shim extensions.
     claude_path = shutil.which("claude", path=env["PATH"]) or "claude"
 
-    with open(PROMPT_FILE, "r", encoding="utf-8") as prompt_f, \
-         open(log_path, "w", encoding="utf-8") as log_f:
-        subprocess.Popen(
-            [claude_path, "-p", "--dangerously-skip-permissions", "--output-format", "text"],
-            stdin=prompt_f,
-            stdout=log_f,
-            stderr=subprocess.STDOUT,
-            cwd=str(REPO_ROOT),
-            env=env,
-        )
+    # An optional extra must never be able to stop the web server from starting: a missing CLI, a permission error or an unwritable log is reported and
+    # the check is simply not run (and the cooldown marker written above is removed, since no run happened).
+    try:
+        with open(PROMPT_FILE, "r", encoding="utf-8") as prompt_f, \
+             open(log_path, "w", encoding="utf-8") as log_f:
+            subprocess.Popen(
+                [claude_path, "-p", "--dangerously-skip-permissions", "--output-format", "text"],
+                stdin=prompt_f,
+                stdout=log_f,
+                stderr=subprocess.STDOUT,
+                cwd=str(REPO_ROOT),
+                env=env,
+            )
+    except OSError as exc:
+        print(f"Boot check not launched ({exc.__class__.__name__}: {exc}); continuing startup.")
+        try:
+            MARKER_FILE.unlink()
+        except OSError:
+            pass
+        return False
     return True

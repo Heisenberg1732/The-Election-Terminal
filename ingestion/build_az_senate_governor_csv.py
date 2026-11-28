@@ -11,7 +11,6 @@ Output columns: state_abbr, county_fips, county_name, year, office_type,
 race_label, rep_votes, dem_votes, other_votes, source_url
 """
 import csv
-import glob
 import os
 from collections import defaultdict
 

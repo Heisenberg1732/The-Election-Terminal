@@ -1,0 +1,8 @@
+# Optional British male speech for Metternich. No paid speech API account.
+# Install separately so deployments without voice navigation remain lightweight.
+piper-tts==1.8.0
+# Natural British male voice; quantized CPU inference, no cloud speech account.
+kokoro-onnx==0.6.1
+# Free online Edge neural speech; spoken reply text is sent to Microsoft.
+# METTERNICH_VOICE=local disables online synthesis; local engines remain fallback.
+edge-tts==7.3.1

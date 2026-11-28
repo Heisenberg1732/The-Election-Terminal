@@ -1,0 +1,16 @@
+{
+  "179832": {
+    "state": "AK",
+    "archived_name": "Alaska Ballot Measure 2 - Repeal Ranked-Choice Voting and Open Primaries",
+    "current_name": "Alaska Ballot Measure 2 (Ranked Choice Voting)",
+    "evidence": "https://civicapi.org/api/v2/race/179832",
+    "review_note": "Same dated production contest ID, referendum scope and measure number; editorial title shortening only. Official measure: https://aws.state.ak.us/OnlinePublicNotices/notices/View.aspx?id=224503"
+  },
+  "179833": {
+    "state": "AK",
+    "archived_name": "Alaska Ballot Measure 3 - Citizenship Voting Requirement",
+    "current_name": "Alaska Ballot Measure 3 (Citizenship Voting)",
+    "evidence": "https://civicapi.org/api/v2/race/179833",
+    "review_note": "Same dated production contest ID, referendum scope and citizenship measure number; editorial title shortening only. General authority: https://www.elections.alaska.gov/petitions-and-ballot-measures/"
+  }
+}

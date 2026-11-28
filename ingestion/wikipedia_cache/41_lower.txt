@@ -1,0 +1,689 @@
+<!-- title: 2026 Oregon House of Representatives election -->
+{{Short description|none}}
+{{distinguish|text=the [[2026 United States House of Representatives elections in Oregon]]}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=November 2025}}
+{{Infobox election
+| election_name = 2026 Oregon House of Representatives election
+| country = Oregon
+| type = legislative
+| ongoing = no
+| previous_election = 2024 Oregon House of Representatives election
+| previous_year = 2024
+| next_election = 2028 Oregon House of Representatives election
+| next_year = 2028
+| seats_for_election = All 60 seats in the [[Oregon House of Representatives]]
+| majority_seats = 31
+| election_date = November 3, 2026
+| image_size = 160x180px
+| image1 = Julie Fahey Official Head Shot (cropped).jpg
+| leader1 = [[Julie Fahey]]
+| party1 = Democratic Party of Oregon
+| leader_since1 = March 7, 2024
+| leaders_seat1 = [[Oregon's 14th House district|14th]]–[[Eugene, Oregon|Eugene]]
+| last_election1 = '''36 seats, 60%'''
+| seats1 = TBD
+| seat_change1 = TBD
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = 3x4.svg
+| leader2 = [[Lucetta Elmer]]
+| party2 = Oregon Republican Party
+| leader_since2 = October 8, 2025<ref>{{cite web |last1=Maldonado |first1=Mia |title=Oregon House Republicans elect McMinnville's Rep. Lucetta Elmer to lead them |url=https://oregoncapitalchronicle.com/2025/10/08/oregon-house-republicans-elect-mcminnvilles-rep-lucetta-elmer-to-lead-them/ |publisher=Oregon Capitol Chronicle |access-date=10 November 2025}}</ref>
+| leaders_seat2 = [[Oregon's 24th House district|24th]]–[[McMinnville, Oregon|McMinnville]]
+| last_election2 = 24 seats, 40%
+| seats2 = TBD
+| seat_change2 = TBD
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| title = [[Speaker of the Oregon House of Representatives|Speaker]]
+| before_election = [[Julie Fahey]]
+| before_party = Democratic Party of Oregon
+| after_election = TBD
+| after_party = TBD
+| seats_before1 = '''37'''
+| seats_before2 = 23
+}}
+ <!-- "none" is preferred when the title is already sufficiently detailed; see [[WP:SDNONE]] -->
+
+{{Elections in Oregon}}
+The '''2026 Oregon House of Representatives election''' will be held on November 3, 2026, alongside the other [[2026 Oregon elections]] and [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect members of the [[Oregon House of Representatives]] in all 60 of the [[U.S. state]] of [[Oregon]]'s legislative districts to serve a two-year term.<ref>{{Cite web |title=Oregon House of Representatives elections, 2026 |url=https://ballotpedia.org/Oregon_House_of_Representatives_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref>
+
+== Retirements ==
+Seven representatives (3 Democrats and 5 Republicans) have announced that they will not be seeking re-election.
+
+=== Democrats ===
+Three Democrats are not seeking re-election.
+
+# [[Oregon's 7th House district|District 7]]: [[John Lively (politician)|John Lively]] is retiring.<ref>{{Cite web |last=Torres |first=Alan |title=Springfield State Rep. John Lively to retire from Legislature |url=https://www.registerguard.com/story/news/politics/state/2025/11/03/john-lively-springfield-oregon-state-representative-retiring/87072285007/ |access-date=2025-11-09 |website=The Register-Guard |language=en-US}}</ref>
+# [[Oregon's 27th House district|District 27]]: [[Ken Helm]] is retiring.<ref>{{Cite web |last=Baumhardt |first=Alex |date=2025-10-30 |title=Beaverton-area lawmaker, a specialist in land use and water laws, to retire from Legislature |url=https://www.oregonlive.com/politics/2025/10/beaverton-area-lawmaker-a-specialist-in-land-use-and-water-laws-to-retire-from-legislature.html |access-date=2025-11-09 |website=oregonlive |language=en}}</ref>
+# [[Oregon's 40th House district|District 40]]: [[Annessa Hartman]] is retiring due to illness.<ref>{{Cite web |title=Oregon Democrat who bucked her party on transportation vote won't seek reelection |url=https://www.opb.org/article/2025/09/09/oregon-democrat-rep-annessa-hartman-transportation-politics-gladstone/ |access-date=2025-11-09 |website=opb |language=en}}</ref><ref>{{Cite web |last=Fuentes |first=Carlos |date=March 16, 2026 |title=Democratic state lawmaker battling cancer will not run for county commission |url=https://www.oregonlive.com/politics/2026/03/democratic-state-lawmaker-battling-cancer-will-not-run-for-county-commission.html |access-date=March 17, 2026 |website=OregonLive}}</ref>
+
+=== Republicans ===
+Five Republicans are not seeking re-election
+
+# [[Oregon's 9th House district|District 9]]: [[Boomer Wright]] is retiring.<ref>{{Cite web |title=Coastal Oregon Republican Boomer Wright will retire • Oregon Capital Chronicle |url=https://oregoncapitalchronicle.com/briefs/coastal-oregon-republican-boomer-wright-will-retire/ |access-date=2026-02-11 |website=Oregon Capital Chronicle |language=en-US}}</ref>
+# [[Oregon's 11th House district|District 11]]: [[Jami Cate]] is retiring to [[2026 Oregon State Senate election|run for State Senate]] (eliminated in the State Senate primary).
+# [[Oregon's 17th House district|District 17]]: [[Ed Diehl]] is retiring to [[2026 Oregon gubernatorial election|run for the governorship of Oregon]] (eliminated in the gubernatorial primary).
+#[[Oregon's 18th House district|District 18]]: [[Rick Lewis (politician)|Rick Lewis]] is retiring.
+# [[Oregon's 52nd House district|District 52]]: [[Jeff Helfrich]] is retiring to [[2026 Oregon State Senate election|run for State Senate]].
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|}
+
+== District overview ==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! class="unsortable" | [[83rd Oregon Legislative Assembly#House|District]]
+! class="unsortable" | [[Incumbent]]
+! colspan="2" | Party
+! Margin of victory
+! class="unsortable" | Elected Representatives
+! colspan="2" | Party
+|-
+| [[Oregon's 1st House district|1st]]
+| [[Court Boice]]
+|style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 34.72%
+| TBD
+|-
+| [[Oregon's 2nd House district|2nd]]
+| [[Virgle Osborne]]
+|style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 42.63%
+| TBD
+|-
+| [[Oregon's 3rd House district|3rd]]
+| [[Dwayne Yunker]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 35.58%
+| TBD
+|-
+| [[Oregon's 4th House district|4th]]
+| [[Alek Skarlatos]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 40.54%
+| TBD
+|-
+| [[Oregon's 5th House district|5th]]
+| [[Pam Marsh]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 28.23%
+| TBD
+|-
+| [[Oregon's 6th House district|6th]]
+| [[Kim Wallan]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 16.09%
+| TBD
+|-
+| [[Oregon's 7th House district|7th]]
+| style="background:#999999;" | [[John Lively (politician)|John Lively]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 11.77%
+| TBD
+|-
+| [[Oregon's 8th House district|8th]]
+| [[Lisa Fragala]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 97.37%{{efn|name=unopposed|Ran unopposed.}}
+| TBD
+|-
+| [[Oregon's 9th House district|9th]]
+| style="background:#999999;" | [[Boomer Wright]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 23.85%
+| TBD
+|-
+| [[Oregon's 10th House district|10th]]
+| [[David Gomberg]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 97.37%{{efn|name=unopposed}}
+| TBD
+|-
+| [[Oregon's 11th House district|11th]]
+| style="background:#999999;" | [[Jami Cate]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 47.96%
+| TBD
+|-
+| [[Oregon's 12th House district|12th]]
+| [[Darin Harbick]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 15.48%
+| TBD
+|-
+| [[Oregon's 13th House district|13th]]
+| [[Nancy Nathanson]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 33.10%
+| TBD
+|-
+| [[Oregon's 14th House district|14th]]
+| [[Julie Fahey]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 94.09%{{efn|name=unopposed}}
+| TBD
+|-
+| [[Oregon's 15th House district|15th]]
+| [[Shelly Boshart Davis]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 17.54%
+| TBD
+|-
+| [[Oregon's 16th House district|16th]]
+| [[Sarah Finger McDonald]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 66.91%
+| TBD
+|-
+| [[Oregon's 17th House district|17th]]
+| [[Ed Diehl]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 38.70%
+| TBD
+|-
+| [[Oregon's 18th House district|18th]]
+| [[Rick Lewis (politician)|Rick Lewis]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 41.78%
+| TBD
+|-
+| [[Oregon's 19th House district|19th]]
+| [[Tom Andersen]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 8.66%
+| TBD
+|-
+| [[Oregon's 20th House district|20th]]
+| [[Paul Evans (Oregon politician)|Paul Evans]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 16.18%
+| TBD
+|-
+| [[Oregon's 21st House district|21st]]
+| [[Kevin Mannix]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 3.83%
+| TBD
+|-
+| [[Oregon's 22nd House district|22nd]]
+| [[Lesly Muñoz]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 0.77%
+| TBD
+|-
+| [[Oregon's 23rd House district|23rd]]
+| [[Anna Scharf]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 24.23%
+| TBD
+|-
+| [[Oregon's 24th House district|24th]]
+| [[Lucetta Elmer]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 19.39%
+| TBD
+|-
+| [[Oregon's 25th House district|25th]]
+| [[Ben Bowman (politician)|Ben Bowman]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 35.43%
+| TBD
+|-
+| [[Oregon's 26th House district|26th]]
+| [[Sue Rieke Smith]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 12.29%{{efn|Margin of victory of [[Courtney Neron Misslin]], who previously held this seat but was appointed to the [[state Senate|Oregon State Senate]].}}
+| TBD
+|-
+| [[Oregon's 27th House district|27th]]
+| style="background:#999999;" | [[Ken Helm]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 48.18%
+| TBD
+|-
+| [[Oregon's 28th House district|28th]]
+| [[Dacia Grayber]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 71.85%
+| TBD
+|-
+| [[Oregon's 29th House district|29th]]
+| [[Susan McLain]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 96.38%{{efn|name=unopposed}}
+| TBD
+|-
+| [[Oregon's 30th House district|30th]]
+| [[Nathan Sosa]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 96.43%{{efn|name=unopposed}}
+| TBD
+|-
+| [[Oregon's 31st House district|31st]]
+| [[Darcey Edwards]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 21.75%
+| TBD
+|-
+| [[Oregon's 32nd House district|32nd]]
+| [[Cyrus Javadi]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep{{efn|Javadi switched to the [[Democratic Party of Oregon|Democratic Party]] in September 2025.<ref>{{cite web |last1=VanderHart |first1=Dirk |title=Oregon state Rep. Cyrus Javadi switches political teams, registers as a Democrat |url=https://www.opb.org/article/2025/09/05/oregon-state-representative-cyrus-javadi-switches-parties-now-democrat/ |publisher=Oregon Public Broadcasting |access-date=10 November 2025}}</ref>}}
+| 4.36%
+| TBD
+|-
+| [[Oregon's 33rd House district|33rd]]
+| [[Shannon Jones Isadore]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 70.97%
+| TBD
+|-
+| [[Oregon's 34th House district|34th]]
+| [[Lisa Reynolds]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 43.05%
+| TBD
+|-
+| [[Oregon's 35th House district|35th]]
+| [[Farrah Chaichi]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 38.15%
+| TBD
+|-
+| [[Oregon's 36th House district|36th]]
+| [[Hai Pham]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 25.87%
+| TBD
+|-
+| [[Oregon's 37th House district|37th]]
+| [[Jules Walters]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 22.69%
+| TBD
+|-
+| [[Oregon's 38th House district|38th]]
+| [[Daniel Nguyen]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 97.86%{{efn|name=unopposed}}
+| TBD
+|-
+| [[Oregon's 39th House district|39th]]
+| [[April Dobson]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 9.09%
+| TBD
+|-
+| [[Oregon's 40th House district|40th]]
+| style="background:#999999;" | [[Annessa Hartman]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 11.86%
+| TBD
+|-
+| [[Oregon's 41st House district|41st]]
+| [[Mark Gamba]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 59.88%
+| TBD
+|-
+| [[Oregon's 42nd House district|42nd]]
+| [[Rob Nosse]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 98.53%{{efn|name=unopposed}}
+| TBD
+|-
+| [[Oregon's 43rd House district|43rd]]
+| [[Tawna Sanchez]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 84.46%
+| TBD
+|-
+| [[Oregon's 44th House district|44th]]
+| [[Travis Nelson (politician)|Travis Nelson]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 98.29%{{efn|name=unopposed}}
+| TBD
+|-
+| [[Oregon's 45th House district|45th]]
+| [[Thuy Tran]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 98.04%{{efn|name=unopposed}}
+| TBD
+|-
+| [[Oregon's 46th House district|46th]]
+| [[Willy Chotzen]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 65.40%
+| TBD
+|-
+| [[Oregon's 47th House district|47th]]
+| [[Andrea Valderrama]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 95.53%{{efn|name=unopposed}}
+| TBD
+|-
+| [[Oregon's 48th House district|48th]]
+| [[Lamar Wise]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 6.15%{{efn|Margin of victory of [[Hoa Nguyen (politician)|Hoa Nguyen]], who died October 9, 2025.}}
+| TBD
+|-
+| [[Oregon's 49th House district|49th]]
+| [[Zach Hudson]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 11.93%
+| TBD
+|-
+| [[Oregon's 50th House district|50th]]
+| [[Ricki Ruiz]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 9.32%
+| TBD
+|-
+| [[Oregon's 51st House district|51st]]
+| [[Matt Bunch]]{{efn|[[Christine Drazan]], who formerly held this seat, was appointed to the [[Oregon State Senate|state Senate]] in October 2025.}}
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 94.13%{{efn|name=unopposed}}{{efn|Margin of victory of [[Christine Drazan]], who was appointed to the [[Oregon State Senate|state Senate]] in October 2025.}}
+| TBD
+|-
+| [[Oregon's 52nd House district|52nd]]
+| style="background:#999999;" | [[Jeff Helfrich]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 3.79%
+| TBD
+|-
+| [[Oregon's 53rd House district|53rd]]
+| [[Emerson Levy]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 8.60%
+| TBD
+|-
+| [[Oregon's 54th House district|54th]]
+| [[Jason Kropf]]
+| style="background:{{party color|Democratic Party (US)}};"|
+| Dem
+| 96.47%{{efn|name=unopposed}}
+| TBD
+|-
+| [[Oregon's 55th House district|55th]]
+| [[E. Werner Reschke]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 39.36%
+| TBD
+|-
+| [[Oregon's 56th House district|56th]]
+| [[Emily McIntire]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 96.69%{{efn|name=unopposed}}
+| TBD
+|-
+| [[Oregon's 57th House district|57th]]
+| [[Greg Smith (Oregon politician)|Greg Smith]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 97.58%{{efn|name=unopposed}}
+| TBD
+|-
+| [[Oregon's 58th House district|58th]]
+| [[Bobby Levy]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 98.23%{{efn|name=unopposed}}
+| TBD
+|-
+| [[Oregon's 59th House district|59th]]
+| [[Vikki Breese-Iverson]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 43.49%
+| TBD
+|-
+| [[Oregon's 60th House district|60th]]
+| [[Mark Owens (Oregon politician)|Mark Owens]]
+| style="background:{{party color|Republican Party (US)}};"|
+| Rep
+| 98.79%{{efn|name=unopposed}}
+| TBD
+|}
+
+==Notes==
+{{notelist}}
+
+== References ==
+{{reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 1st district candidates'''
+*[https://www.courtboicefororegon.com/ Court Boice (R)]
+*[https://www.bretcecil.com/ Bret Cecil (D)]
+'''Official campaign websites for 2nd district candidates'''
+*[https://virgleosborne.com/ Virgle Osborne (R)]
+'''Official campaign websites for 3rd district candidates'''
+*[https://susanforjosephine.com/ Susan Fischer-Maki (D)]
+*[https://electdwayneyunker.info/ Dwayne Yunker (R)]
+'''Official campaign websites for 4th district candidates'''
+*[https://alekfororegon.com/ Alek Skarlatos (R)]
+'''Official campaign websites for 5th district candidates'''
+*[https://representativepammarsh.com/ Pam Marsh (D)]
+'''Official campaign websites for 6th district candidates'''
+*[https://www.committeetoelectjohnholm.com/ John Holm (D)]
+*[https://www.electkimwallan.com/ Kim Wallan (R)]
+'''Official campaign websites for 7th district candidates'''
+*[https://kori-rodley.com/ Kori Rodley (D)]
+*[https://www.wilsonforspringfield.com/ Adam Wilson (R)]
+'''Official campaign websites for 8th district candidates'''
+*[https://www.lisafragalafororegon.com/ Lisa Fragala (D)]
+*[https://www.billvivianhd8.net/ Bill Vivian (R)]
+'''Official campaign websites for 9th district candidates'''
+*[https://www.clairefororegon.com/ Claire Lynn (R)]
+'''Official campaign websites for 10th district candidates'''
+*[https://www.electgomberg.com/ David Gomberg (D)]
+'''Official campaign websites for 11th district candidates'''
+*[https://www.votekenjackola.com/ Ken Jackola (R)]
+*[https://www.ruralindependent.com/ Ivan Maluski (D)]
+'''Official campaign websites for 12th district candidates'''
+*[https://www.harbickfororegon.com/ Darin Harbick (R)]
+'''Official campaign websites for 13th district candidates'''
+*[https://www.nancynathanson.org/ Nancy Nathanson (D)]
+'''Official campaign websites for 14th district candidates'''
+*[https://kevinburtonhousedi.wixsite.com/kevin-burton-for-ore Kevin Burton (R)]
+*[https://www.juliefahey.org/ Julie Fahey (D)]
+'''Official campaign websites for 15th district candidates'''
+*[https://www.shellyboshartdavis.com/ Shelly Boshart Davis (R)]
+*[https://www.joannarobinsonfororegon.com/ Joanna Robinson (D)]
+'''Official campaign websites for 16th district candidates'''
+*[https://www.sarah-finger-mcdonald.com/ Sarah McDonald (D)]
+'''Official campaign websites for 17th district candidates'''
+*[https://www.farringtonfororegon.com/ Dan Farrington (R)]
+'''Official campaign websites for 18th district candidates'''
+*[https://www.kaufmannfororegon.com/ Roy Kaufmann (D)]
+*[https://amandaforor.com/ Amanda Staehely (R)]
+'''Official campaign websites for 19th district candidates'''
+*[https://www.electtomandersen.com/ Tom Andersen (D)]
+*[https://www.vote-annamunson.com/ Anna Munson (R)]
+'''Official campaign websites for 20th district candidates'''
+*[https://www.paulevans.org/ Paul Evans (D)]
+*[https://www.fudge4oregon.org/ Andrew Fudge (R)]
+'''Official campaign websites for 21st district candidates'''
+*[https://mannixfororegon.com/ Kevin Mannix (R)]
+*[https://www.welshfororegon.com/ Michael Welsh (D)]
+'''Official campaign websites for 22nd district candidates'''
+*[https://www.noemifororegon.com/ Noemi Legaspi (R)]
+*[https://leslyparaoregon.com/ Lesly Muñoz (D)]
+'''Official campaign websites for 23rd district candidates'''
+*[https://www.voteannascharf.com/ Anna Scharf (R)]
+*[https://vote4krisswright.com/ Kriss Wright (D)]
+'''Official campaign websites for 24th district candidates'''
+*[https://www.lucettafororegon.com/ Lucetta Elmer (R)]
+'''Official campaign websites for 25th district candidates'''
+*[https://www.benfororegon.com/ Ben Bowman (D)]
+*[https://bobniemeyer.com/ Bob Niemeyer (R)]
+'''Official campaign websites for 26th district candidates'''
+*[https://www.stephaniefororegon.com/ Stephanie Carkin (R)]
+*[https://www.votesueriekesmith.com/ Sue Rieke Smith (D)]
+*[https://www.terrioforus.com/ Steph Terrio (G)]
+'''Official campaign websites for 27th district candidates'''
+*[https://tammyfororegon.com/ Tammy Carpenter (D)]
+*[https://markfororegon.com/ Mark Norman (R)]
+'''Official campaign websites for 28th district candidates'''
+*[https://www.randallfororegon.com/ Randall Fryer (R)]
+*[https://www.daciafororegon.com/ Dacia Grayber (D)]
+'''Official campaign websites for 29th district candidates'''
+*[https://www.susanmclain.org/ Susan McLain (D)]
+*[https://brianschimmel.org/ Brian Schimmel (R)]
+'''Official campaign websites for 30th district candidates'''
+*[https://www.nathansosa.com/ Nathan Sosa (D)]
+'''Official campaign websites for 31st district candidates'''
+*[https://darceyfororegon.com/ Darcey Edwards (R)]
+*[https://goingdeepfororegon.org/ Tom Forest (D)]
+'''Official campaign websites for 32nd district candidates'''
+*[https://cyrusfororegon.com/ Cyrus Javadi (D)]
+*[https://www.votemaxsherman.com/ Max Sherman (R)]
+'''Official campaign websites for 33rd district candidates'''
+*[https://www.shannonjonesisadore.com/ Shannon Isadore (D)]
+*[https://www.ciattathompson.com/ Ciatta Thompson (R)]
+'''Official campaign websites for 34th district candidates'''
+*[https://www.shauniecousins.com/ Shaunie Cousins (R)]
+*[https://www.mariwatanabe.com/ Mari Watanabe (D)]
+'''Official campaign websites for 35th district candidates'''
+*[https://www.chaichifororegon.com/ Farrah Chaichi (D)]
+'''Official campaign websites for 36th district candidates'''
+*[https://orthfororegon.com/ Michael Orth (R)]
+*[https://haifororegon.com/ Hai Pham (D)]
+'''Official campaign websites for 37th district candidates'''
+*[https://www.voteforchadparker.com/ Chad Parker (R)]
+*[https://www.votejules.com/ Jules Walters (D)]
+'''Official campaign websites for 38th district candidates'''
+*[https://www.danielfororegon.com/ Daniel Nguyen (D)]
+'''Official campaign websites for 39th district candidates'''
+*[https://www.aprildobson.com/ April Dobson (D)]
+'''Official campaign websites for 40th district candidates'''
+*[https://www.voteadambaker.com/ Adam Baker (R)]
+*[https://hubbell4health.com/ Pat Hubbell (I)]
+*[https://www.sugarfororegon.com/ Michael Sugar (D)]
+'''Official campaign websites for 41st district candidates'''
+*[https://emilwaukieor.org/ Elvis Clark (R)]
+'''Official campaign websites for 42nd district candidates'''
+*[https://www.robnosse.com/ Rob Nosse (D)]
+*[https://vote.stra.us/ Morey Straus (L)]
+'''Official campaign websites for 43rd district candidates'''
+*[http://www.tawnasanchez.com/ Tawna Sanchez (D)]
+'''Official campaign websites for 44th district candidates'''
+*[https://www.nelsonfororegon.com/ Travis Nelson (D)]
+'''Official campaign websites for 45th district candidates'''
+*[https://www.robertneuman.org/jason-boyce-for-house-district-45/ Jason Boyce (R)]
+*[https://www.tranfororegon.com/ Thuy Tran (D)]
+'''Official campaign websites for 46th district candidates'''
+*[https://www.chotzenfororegon.com/ Willy Chotzen (D)]
+'''Official campaign websites for 47th district candidates'''
+*[https://www.dreafororegon.com/ Andrea Valderrama (D)]
+'''Official campaign websites for 48th district candidates'''
+*[https://www.andrewmorrisonfororegon.com/ Andrew Morrison (R)]
+*[https://www.wisefororegon.com/ Lamar Wise (D)]
+'''Official campaign websites for 49th district candidates'''
+*[https://electzachhudson.com/ Zach Hudson (D)]
+*[https://www.friendsofannwalker.com/ Ann Walker (R)]
+'''Official campaign websites for 50th district candidates'''
+*[https://www.ricki4oregon.com/ Ricki Ruiz (D)]
+'''Official campaign websites for 51st district candidates'''
+*[https://www.mattbunch51.com/ Matt Bunch (R)]
+*[https://www.darlameadfororegon.com/ Darla Mead (D)]
+'''Official campaign websites for 52nd district candidates'''
+*[https://www.hegefororegon.com/ Scott Hege (R)]
+*[https://www.hankfororegon.com/ Hank Sanders (D)]
+'''Official campaign websites for 53rd district candidates'''
+*[https://emersonvotes.com/ Emerson Levy (D)]
+*[https://www.electsummers.com/ Michael Summers (R)]
+'''Official campaign websites for 54th district candidates'''
+*[https://jasonkropfforbend.com/ Jason Kropf (D)]
+'''Official campaign websites for 55th district candidates'''
+*[https://wernerfororegon.com/ E. Werner Reschke (R)]
+'''Official campaign websites for 56th district candidates'''
+*[https://voteemilymcintire.com/ Emily McIntire (R)]
+'''Official campaign websites for 57th district candidates'''
+*[https://www.josiahdean.com/ Josiah Dean (G)]
+*[https://repgregsmith.com/ Greg Smith (R)]
+'''Official campaign websites for 58th district candidates'''
+*[https://briancampbell4orhd58.com/ Brian Campbell (D)]
+*[https://bobbylevyfororegon.com/ Bobby Levy (R)]
+'''Official campaign websites for 59th district candidates'''
+*[https://friendsofvikki.com/ Vikki Breese-Iverson (R)]
+'''Official campaign websites for 60th district candidates'''
+*[https://markowensfororegon.com/ Mark Owens (R)]
+
+{{div col end}}
+
+{{2026 United States elections}}
+
+[[Category:2026 Oregon elections]]
+[[Category:2026 state legislature elections in the United States|Oregon House]]
+[[Category:Oregon House of Representatives elections]]
+[[Category:Long stubs with short prose]]
+
+{{Oregon-election-stub}}

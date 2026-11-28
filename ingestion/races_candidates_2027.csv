@@ -1,0 +1,12 @@
+state_abbr,office_type,district,election_type,party,election_date,is_runoff,candidate_name,candidate_party,incumbent,withdrawn,source_url,is_special
+KY,GOVERNOR,,PRIMARY,DEM,2027-05-18,false,Rocky Adkins,DEM,false,false,https://en.wikipedia.org/wiki/2027_Kentucky_gubernatorial_election,
+KY,GOVERNOR,,PRIMARY,DEM,2027-05-18,false,Jacqueline Coleman,DEM,false,false,https://en.wikipedia.org/wiki/2027_Kentucky_gubernatorial_election,
+KY,GOVERNOR,,PRIMARY,REP,2027-05-18,false,,,,,https://en.wikipedia.org/wiki/2027_Kentucky_gubernatorial_election,
+LA,GOVERNOR,,GENERAL,,2027-10-09,false,,,,,https://www.sos.la.gov/media/byfpyc5f/elections-calendar-2027.pdf,
+LA,GOVERNOR,,GENERAL,,2027-11-20,true,,,,,https://www.sos.la.gov/media/byfpyc5f/elections-calendar-2027.pdf,
+MS,GOVERNOR,,PRIMARY,REP,2027-08-03,false,Lynn Fitch,REP,false,false,https://en.wikipedia.org/wiki/2027_Mississippi_gubernatorial_election,
+MS,GOVERNOR,,PRIMARY,REP,2027-08-03,false,Andy Gipson,REP,false,false,https://en.wikipedia.org/wiki/2027_Mississippi_gubernatorial_election,
+MS,GOVERNOR,,PRIMARY,REP,2027-08-03,false,Philip Gunn,REP,false,false,https://en.wikipedia.org/wiki/2027_Mississippi_gubernatorial_election,
+MS,GOVERNOR,,PRIMARY,REP,2027-08-03,false,Shad White,REP,false,false,https://en.wikipedia.org/wiki/2027_Mississippi_gubernatorial_election,
+MS,GOVERNOR,,PRIMARY,DEM,2027-08-03,false,,,,,https://www.sos.ms.gov/sites/default/files/publications/Election%20Calendar_2026.pdf,
+MN,SENATE_SPECIAL,,GENERAL,,2027-11-02,false,,,,,https://en.wikipedia.org/wiki/2027_United_States_Senate_special_election_in_Minnesota,true

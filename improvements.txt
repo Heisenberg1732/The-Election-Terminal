@@ -9967,3 +9967,1172 @@ credits/coverage), builder guards (Israel, NZ, Spain, Italy, France keep approve
 Spain 3, plus Smotrich); Peters, Deri and Davidson were withdrawn after review (microphone / background patch / clipped head) and fall back to their previous photo.
 Not done: worldwide backfill of the ~282 opaque files, per-person identity verification beyond the pilot, hardcoded JS photo maps, performance measurements.
 Rights: published portraits are Commons-licensed (some CC BY-SA); attributions are in app/static/data/portrait_credits.json for the FAQ. Legacy assets have unrecorded provenance.
+
+
+===============================================================================
+LIVE RESULTS ANIMATION - BARS, COUNTING TOTALS AND CHANGE LABELS
+PLAN ONLY (2026-10-27)
+===============================================================================
+
+OWNER REQUEST
+Replace abrupt/blinking live-result refreshes with smooth visual updates:
+- the existing green reporting/count-progress bar moves to its new value;
+- candidate/party bars grow or shrink as their published shares change;
+- vote totals visibly count to the newly received totals;
+- each candidate gets a short party-colored positive, negative or neutral
+  percentage-change label rising above their percentage, lasting about two
+  seconds, then settling/fading away.
+Apply this to actual live election results, preserving the established style.
+This is a plan for later implementation. No code, result, asset or API is changed.
+
+1. CURRENT PATHS AND LIKELY CAUSE OF THE FLASH
+Code findings, not a measured browser performance diagnosis:
+- app/api/routes_live.py pushes race_update notifications. map_app.js:37596-37665
+  already coalesces updates per race, refetches results and relevant geography.
+  Preserve that single-flight/coalescing behavior rather than increasing polls.
+- fetchRaceResults near map_app.js:33945-33966 guards the current state/race and
+  calls renderRaceSummary. renderRaceSummaryBody at :33823 onward replaces
+  raceSummaryEl.innerHTML, including ordinary live rows at :33901-33911.
+  Replacing nodes loses their previous visual values and transition state.
+- candidateRowsHtml at :32533 onward generates candidate rows; candidateVoteBarHtml
+  at :32328-32332 writes target width directly; partyShareBarHtml at :32337-32340
+  does the same for international party/share bars.
+- reportingBarHtml at :29936-29941 generates a new green fill with target width.
+  style.css:4083-4085 already has a 0.3-second width transition for several
+  reporting bars. A transition cannot connect old/new values when its DOM
+  element has been destroyed and recreated. More CSS alone is insufficient.
+- International refreshes such as refreshActiveCountryResults near :37467-37483
+  may invoke rerenderCurrentView. Separate result-value updates from navigation/
+  geometry changes so new totals do not briefly hide and recreate the map.
+- map_transitions.js handles actual map-entry fades. Keep those navigation
+  effects separate: a data refresh must not toggle a map layer just to redraw.
+- The body MutationObserver at map_app.js:32501-32505 schedules whole-list
+  margin/government/context processing. Animated number text can repeatedly
+  trigger it. Existing leadMarginHtml/addLeadMarginsToLists also derives some
+  labels from DOM vote text; interim animated numbers must not become data.
+- remote_sync.js:678-682 observes DOM mutations, debounces sync by 100 ms, and
+  :773-790 applies non-map mirrored regions with innerHTML. Per-frame number
+  changes can postpone synchronization or multiply expensive region snapshots;
+  mirrored HTML alone does not preserve local animation objects or start values.
+- State legislative refresh currently exits early at _runRaceUpdateRefresh
+  (:37607-37609) while sleg.active. Reconcile its actual supported live-refresh
+  hooks when integrating animations; motion cannot compensate for a view that
+  never receives new results. Do not create/claim missing scraper coverage.
+
+2. VISUAL SPECIFICATION - ANIMATION, NOT A REDESIGN
+Keep current fonts, dimensions, party colors, portraits, labels, bar geometry,
+candidate ordering rules, sidebar positions and navigation. Animate existing
+result elements rather than adding a new dashboard. Do not add rings, new
+ranking policy, sound, confetti, page flashes or repeating attention effects.
+
+Use one configurable motion profile as a starting point:
+- candidate bars, reporting fill and numeric count-up: approximately 800 ms
+  (tunable within roughly 600-1,000 ms), synchronized to the same update;
+- existing candidate rows changing position: roughly 400-500 ms if appropriate;
+- percentage-change badge: about 2,000 ms total, rising gently 10-14 px during
+  its first 200-250 ms, staying legible, then returning/fading during the final
+  250-300 ms. No bouncing/strobing. Normal final figures remain afterward.
+These are proposed settings, not performance measurements.
+
+A. Green progress bar:
+Move continuously from old to newly published progress, with the same green
+already in the program. Keep its caption/basis accurate: precincts reporting,
+counties with any votes, and estimated vote counted are different measures.
+Do not invent an estimated denominator or label all reporting as votes counted.
+If no valid percentage exists, retain the existing unavailable treatment.
+An official correction may reduce the fill; do not clamp progress to its
+previous maximum. A change of progress BASIS resets comparison rather than
+animating one incompatible metric into another.
+
+B. Candidate/party bars:
+Interpolate each existing share bar's actual width/scale to its own new share.
+Bars can grow OR shrink even when every candidate receives additional votes.
+Keep the existing proportional denominator and color resolver; do not normalize
+every leader's bar to 100%. Animate existing seat/electoral-vote bars only where
+those real metrics already exist, keeping units distinct. This feature does not
+add Electoral College results to a nonpresidential election.
+
+C. Numeric totals:
+Tween old to new vote totals with a shared requestAnimationFrame clock and
+existing number formatting. Use elapsed time, not one-vote-per-frame loops.
+Integer counts finish EXACTLY on the accepted new integer, with no overshoot,
+fake random increments or invented intermediate source batches. Show any
+validated downward correction by counting down, not taking max(old,new).
+The authoritative model/API/export values update immediately; intermediate
+display numbers are presentation only and must never enter result calculations,
+persistence, copy/export data, history or election-call logic.
+
+D. Row movement:
+Retain keyed candidate/party nodes and animate a position change only if the
+program's existing sorting says they should move. Do not silently replace the
+current photo/relevance/tie conventions with a new sort. Use stable identity,
+not row index/name text, so portraits, colors and deltas move with the person.
+Where an existing view does not reorder candidates, animate values in place.
+
+E. Percentage-change labels:
+Anchor one small absolute-positioned badge just above EACH displayed candidate/
+party percentage, outside the bar's clipping region. It should not push rows,
+cover names or capture pointer/touch events. Use that candidate's established
+party/candidate color for positive, negative AND neutral changes; sign/text
+communicates direction, not a new red-negative/green-positive scheme.
+Examples: '+0.1 pp', '-0.1 pp', '0.0 pp'. In the UI, use the existing typography
+and a compact unit convention; pp means percentage points, not relative percent.
+
+3. EXACT DELTA RULES AND A WORKED EXAMPLE
+For comparable snapshots A and B of the SAME context and candidate:
+  share_delta_pp = 100 * (new_share_fraction - old_share_fraction)
+  vote_delta = new_votes - old_votes
+If an adapter supplies 0-100 shares, normalize at its known boundary; never
+guess units or recompute a different denominator from a partial displayed field.
+Use the same valid share values/definition already shown by that view.
+Do not derive vote changes by parsing formatted/animated DOM text.
+
+Illustrative two-candidate update, with 5,000 newly reported votes:
+                       Before          After          Change label
+Candidate A            60,000 / 60.0%   63,105 / 60.1%   +0.1 pp (A's color)
+Candidate B            40,000 / 40.0%   41,895 / 39.9%   -0.1 pp (B's color)
+Total counted         100,000         105,000
+A's percentage margin  20.0 pp         20.2 pp          +0.2 pp in A's direction
+
+Both vote totals count UP, yet B's share/bar decreases. The shared margin change
+is NOT the same as either candidate's own share change. The user's vote/margin
+example is illustrative; compute actual deltas instead of assigning a fixed
+change to every 5,000 votes.
+
+Show both candidates' own labels above their percentages. Extend the same rule
+to every visible candidate in a multi-candidate race; do not assume the first
+two sum to 100%. If a separate percentage-margin field already exists, animate
+and optionally annotate that field with its own correctly labeled pp delta.
+An existing 'Leads by N votes' field uses a VOTE delta, never a pp badge.
+Do not add duplicate new margin lines throughout the app.
+
+Use the display's normal precision (initially one decimal pp) with deterministic
+rounding. Normalize '-0.0' to '0.0'; a real update with unchanged/rounding-neutral
+share can show '0.0 pp'. Do NOT flash neutral labels on every unchanged poll,
+heartbeat or new retrieval timestamp. Only accepted changed result data triggers
+a notice, and only comparable known shares produce numeric change labels.
+
+Avoid comparing absolute lead magnitudes across a leader flip. Keep a fixed
+candidate pair and signed margin when that pair is unchanged, or reset the
+shared-margin comparison when the compared leaders/pair changes. Individual
+candidate share labels remain attached to stable identities and stay meaningful.
+A different RCV round, runoff, party-list versus district vote, voting method,
+denominator, seat-versus-vote metric or changed source definition is a new
+comparison context, not a sudden +/- result swing.
+
+4. KEEP AUTHORITATIVE STATE SEPARATE FROM WHAT IS MID-ANIMATION
+Introduce a small shared presentation module under existing JS conventions
+(e.g. live_result_motion.js, proposed only) rather than separate timers in every
+country renderer or a new large animation dependency.
+
+Maintain, for each bounded visible-view key:
+- election/year/country, contest/race, chamber/seat/round, geography/selection,
+  voting-method/metric/basis, accepted revision/fingerprint, candidate IDs;
+- previous accepted target snapshot and current authoritative target snapshot;
+- displayed interpolated values and active timeline, keyed DOM references;
+- delta-window baseline, badge expiry and cancellation/navigation token.
+Data revisions/fingerprints must ignore irrelevant retrieval-time-only changes.
+Use an actual source/application revision when available, not arrival order as
+proof of source freshness. Preserve existing stale-response guards.
+
+On each accepted same-context update:
+1) validate data/view identity and reject stale/repeated snapshots;
+2) calculate deltas from comparable authoritative snapshots;
+3) commit the new target to the canonical model immediately;
+4) update existing keyed nodes and animate displayed values from their current
+   visual position to the new target;
+5) show/update brief delta badges, then remove them without replacing the rows;
+6) finish exactly at the latest target and release inactive timers/handles.
+
+A first load, return from another race/year/region, or unknown prior result is a
+baseline: render actual data without pretending its entire total just arrived.
+Animate from zero only if the SAME context already had an explicitly sourced
+zero. Never turn null/no-data into a fabricated zero or numeric delta.
+Loading/error states must retain the last good live display while refetching.
+
+Rapid updates must not queue full 800 ms + 2 s performances indefinitely.
+Retarget the active interpolation from its currently displayed value. Keep one
+pending latest target per context and one badge per candidate. For overlapping
+badge windows, a useful policy is replacing the badge with the NET change from
+that window's fixed accepted baseline to the newest target, bounded to roughly
+two seconds (small configurable extension permitted). Do not add already-
+cumulative snapshot totals or label coalesced client updates as a single official
+batch. After settling, establish the latest accepted target as the next baseline.
+Unchanged events must not extend the badge forever.
+
+Cancel view-scoped animations and clear comparison state on race/round/geography/
+year/mode changes; old asynchronous completions cannot repaint the new view.
+Late join/reconnect/return from a hidden tab should establish or reconcile a
+current baseline, not replay a backlog of missed election-night changes.
+A corrected final result can still update legitimately; winner/call badges and
+final status remain driven solely by authoritative existing rules, never timing.
+
+5. ELIMINATE THE BLANK REFRESH AT ITS CAUSE
+Create the result scaffold on first entry. For data-only updates, patch numeric
+text, share/progress fills, status and keyed rows without clearing the parent
+innerHTML, detaching the fullscreen container or toggling the map layer.
+Use a keyed DOM/D3 join or a small explicit patcher; retain node identity and
+existing event handlers. A CSS transition requires the old node/value to exist.
+Use a FLIP-style row-position transition only where a real existing reorder
+occurs, avoiding distortion of text/photos. No frame-by-frame layout reads.
+
+Separate result-value updates from the full loadCounties/render/navigation path:
+reuse already loaded boundary geometry and keyed geographic paths when only
+counts/colors change. Preserve selections, hover, map zoom/pan, scroll, focus,
+expanded panels, pen annotations and fullscreen. An optional short existing-style
+fill-color transition may ease changed map units; do not fade the whole map out.
+Keep map_transitions.js's entry animation for actual navigation only.
+
+Inventory consumers before integration: U.S. statewide/House/legislative views,
+open county/district detail, multi-selected totals, candidate/share lists,
+reporting and lead-margin labels, existing country national/regional results,
+tooltips while open, and any existing live seat/electoral-unit summaries.
+Country adapters retain their field definitions, existing layout and palette.
+Only renderers with actual changing sourced results need this live motion;
+historical/pending/empty shells, polls, simulations and early-vote participation
+must not be mislabeled as new live candidate votes.
+
+Move live lead-margin derivation to accepted numeric data, or ensure its existing
+DOM-based helper sees canonical targets rather than tween frames. Narrow/batch
+body-observer work so it is not rescanning every candidate on every frame or
+deleting/recreating badges. Avoid broad observer disconnection that would lose
+unrelated genuine navigation, party-label, pen or layout updates.
+
+6. LAPTOP/TABLET BROADCAST: SEND DATA CHANGES, NOT ANIMATION FRAMES
+This is necessary for the feature to work well in the actual broadcast workflow.
+Do not allow requestAnimationFrame text updates to generate full DOM snapshots,
+delay synchronization until a two-second badge disappears, or get reflected
+back as new authoritative results.
+
+Reuse existing room/relay and local rendering infrastructure. Prefer a small
+scoped semantic results-patch/animation envelope, when needed, carrying validated
+view identity, update ID/revision, old/new accepted targets, identity/color keys
+and timing/expiry information. Both endpoints animate locally from that event.
+Do NOT send a frame stream or create another scraper/poller per device.
+
+Preserve the existing sanitized DOM snapshot as initial-join/reconnect/legacy
+fallback. Snapshot serialization should use canonical final values and omit
+transient badges/animation scaffolding, not freeze a halfway count into the
+remote display. A display receiving only a final snapshot can show it accurately
+without motion; animated mirroring needs explicit old/new context, not a guess.
+
+Update remote_sync.js, remote_guard.py and remote_sanitize.js deliberately if
+the existing protocol needs an additive message/metadata shape. Preserve
+allowlists, numeric/range/size validation and fail-closed sanitization; never
+permit arbitrary executable HTML to enable animations. Bound one update and
+latest pending state per view, suppress echoed duplicates and drop stale
+patches/snapshots that would overwrite a newer animation target.
+
+Exclude only recognized transient animation mutations from replication or
+coordinate commits through a scoped result transaction; do not stop replication
+of other real UI/pen interactions. CSS/Web Animations can handle visual movement
+without a mutation each frame, but numeric tween text still needs explicit
+replication handling. Ensure delta labels expire locally on both devices and
+are not resurrected by later whole-region mirroring.
+
+Use compatible expiry/elapsed timing if synchronizing a late-arriving event;
+do not compare performance.now() from two separate machines or assume perfectly
+synchronized clocks. Exact frame alignment is less important than bounded
+traffic, the same accepted result/revision and correct final totals.
+Navigation/explicit fullscreen commands stay immediate. Result refresh must
+never request fullscreen, exit it, reload the page or replace device controls.
+Pen/annotation storage and overlay coordinates remain untouched.
+
+7. ACCESSIBILITY, RESOURCE USE AND RELIABILITY
+- Honor prefers-reduced-motion, following the existing map_transitions.js
+  convention: show exact target values immediately and use a static brief signed
+  badge if appropriate, without rising/counting/reordering motion. React to a
+  preference change and settle any active animation safely.
+- Use text signs as well as color. Keep existing contrast; if a party color is
+  too light, use the program's existing accessible text treatment while retaining
+  its identity. No fast flashing; the requested 'flash' is one soft appear/hold/
+  disappear event, not repeated full-panel strobing.
+- Screen readers should receive final changes once per coalesced update, not
+  every frame or every single increment. Preserve focus and reading order.
+- Use one timestamp-based requestAnimationFrame scheduler for visible numeric
+  updates, plus CSS/Web Animations for transform/opacity where practical.
+  Share the timeline for bars and totals. Avoid thousands of independent timers,
+  per-vote loops, new dependencies and source/network requests per animation.
+- Only animate visible/open elements. Pause/settle in hidden tabs and on reduced
+  motion; finish or cancel correctly after navigation, removal, disconnect and
+  rapid repeat updates. Bound context caches and remove old animation references.
+- Reduced capability or an animation exception must still render the latest
+  correct result. A presentation feature must never block votes or calls.
+
+Measure baseline and changed behavior on the user's laptop/tablet with the same
+source fixtures: refresh latency, frame/long-task behavior, memory after repeated
+updates, DOM node churn, observer callbacks and broadcast message bytes/counts.
+Aim for smooth normal updates (approximately the device's frame rate), no visible
+blank frames, no growing animation queue and no per-frame network traffic.
+These are acceptance targets, not measured claims. Do not 'solve' rendering
+load by increasing scraper delay or slowing legitimate result delivery.
+
+8. SMALL IMPLEMENTATION STAGES AND ACCEPTANCE GATES
+A. Inventory and baseline capture.
+   Map each live-refresh entry/renderer/broadcast path and capture the current
+   blanking behavior with deterministic old/new fixtures. Separate navigation
+   effects from result-only refreshes and document field units/IDs.
+   Gate: unchanged existing view and a list of all applicable U.S./world consumers.
+B. Pure snapshot comparison and animation state.
+   Implement/test context keys, valid deltas, null/zero, corrections, duplicate/
+   stale updates, format precision and interruption/coalescing behavior using
+   fixture data. No source/database math changes.
+   Gate: the worked example gives +0.1/-0.1 pp and +0.2 pp margin; no duplicate
+   or cross-context delta; canonical totals always equal the latest accepted data.
+C. One stable-node U.S. live-results pilot.
+   Patch renderRaceSummary/candidate rows/reporting in place; add synchronized
+   bars/count-up and two-second floating labels. Keep current typography/palette.
+   Gate: old/new nodes persist, no panel goes blank, both candidates animate,
+   downward corrections and neutral changes work, reduced motion is respected.
+D. Broadcast-safe integration BEFORE broad activation.
+   Ensure final-value snapshots, bounded semantic result updates, local motion
+   and transient-mutation exclusions work with the existing relay/sanitizer.
+   Gate: laptop/tablet agree on final values; no frame-rate snapshot traffic,
+   duplicate popup replay, pen loss, fullscreen exit or navigation delay.
+E. Extend common helpers to existing live views.
+   Cover county/district and multiselect views; state-legislative refresh where
+   actual supported data exists; country adapters and already-present vote/seat
+   bars. Keep historical/no-data/RCV-context transitions honest.
+   Gate: each inventoried renderer has a tested adapter or explicit reason it
+   cannot animate; no unrelated national/country view is rebuilt or redesigned.
+F. Browser rehearsal and bounded rollout.
+   Test real update bursts and throttled tablet rendering, then enable the
+   shared feature behind an existing-style runtime switch/fallback.
+   Gate: exact final results, no blank refresh, correct expiry, stable memory
+   and acceptable measured frame/network budgets. Disabling motion keeps new
+   results working with the same output contracts.
+
+9. TEST MATRIX AND HANDOFF
+Add focused JS comparison/timeline tests and browser tests under existing
+tests/browser conventions. Reuse relevant freshness, navigation and broadcast
+cost scenarios in test_stage7_freshness.py, test_stage5_navigation_races.py,
+test_stage6_broadcast_navigation.py and test_stage8_replication_cost.py.
+Do not write tests that merely mirror interpolation implementation.
+
+Verify:
+- +5,000 worked example; all candidates gain votes while a share decreases;
+- equal-share real update, rounding-neutral update, unchanged heartbeat/no popup;
+- explicit zero vs missing, first load, first valid results, removed/new candidate;
+- leader flip/tie, existing non-vote sort, third candidate and changed top pair;
+- correction decreasing votes/progress, late/final/retracted data where supported;
+- round/basis/year/country/geography/selection changes with no false comparison;
+- interrupted/rapid updates, duplicate fetches, stale responses and reconnect;
+- final integer endpoints, correct formatting/signs/colors and two-second cleanup;
+- keyed rows and map paths retained; no blank panel, focus/scroll/zoom changes;
+- body observers don't use interpolated values or scan the whole app per frame;
+- reduced motion, hidden tabs, screen readers and low-performance devices;
+- same accepted revision on broadcast endpoints; no transient DOM echo/flood;
+- fullscreen, tablet navigation and pen overlays unaffected.
+
+Do not use real election scrapers or mutate production results to manufacture
+animation tests. Fixtures can supply recorded/synthetic old/new values strictly
+inside the test environment, never as displayed live electoral data.
+No browser benchmark or test was run for this documentation-only request.
+
+Future handoff: shared view/snapshot contract, motion timing profile, correct
+pp/vote-delta examples, small renderer adapters, broadcast-safe delivery,
+deterministic tests, before/after measurements and a rollback/motion-off switch.
+
+10. REFERENCE DOCUMENTATION
+Timestamp-based rendering / hidden-tab considerations:
+https://developer.mozilla.org/en-US/docs/Web/API/Window/requestAnimationFrame
+Cancelable element animation:
+https://developer.mozilla.org/en-US/docs/Web/API/Element/animate
+Reduced-motion support:
+https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion
+
+STATUS: PLAN ONLY APPENDED TO improvements.txt.
+Only current code and reference documentation were read. No JS, CSS, template,
+backend, protocol, database, result snapshot, scraper, test or dependency was
+changed, and no animation was implemented. The owner will arrange implementation.
+
+
+
+===============================================================================
+ELECTIONS CALENDAR - TOP-BAR BUTTON, MONTH VIEW AND DAY SIDEBAR
+PLAN ONLY (2026-10-27)
+===============================================================================
+
+OWNER REQUEST
+Add a small calendar icon between the broadcasting control and Settings, matching
+the Settings button's size/style. Opening it shows the current month/year, with
+month/year navigation. Election days contain flags and election names, including
+multiple events. A right-hand day-details sidebar lists that day's elections and
+their poll-closing times converted to the viewing device's local time zone.
+This is a plan only; the implementing codebot will make future changes.
+
+Preserve the existing Election Terminal design, map behavior, result data,
+navigation, fullscreen, pen annotations and broadcasting. Only improvements.txt
+is changed by this planning task. No calendar UI, code, source data or schedule
+has been implemented.
+
+1. EXISTING BUILDING BLOCKS AND LIMITATIONS
+- app/templates/base.html:334-356 contains .remote-group: broadcasting button,
+  connection-status indicator, then settings-dropdown. Insert the new button
+  immediately before settings-dropdown, keeping the existing status indicator
+  associated with broadcasting. Do not reorder/remove the fullscreen control.
+- style.css:98-110 sets Settings to 1.9rem square, with a 16x16 SVG in the
+  template, transparent background, white stroke, outline and 4px corner radius.
+  Reuse that visual language for an inline calendar SVG, with a descriptive
+  title/accessible label. No icon package or image-generation dependency needed.
+- app/services/calendar_service.py already resolves U.S. PollClose local dates/
+  hours with IANA zones and applies split-region logic. Reuse its date/time
+  foundations; do not globally change existing Eastern-time contracts to build
+  this separate device-local calendar.
+- PollClose rows are loaded from ingestion/election_calendar.csv and its 2027
+  companion by load_calendar.py. The inspected DB has 159 rows across 37 dates
+  in 2026-2027; that is not a complete worldwide calendar.
+- World dates/times live in country result JSON, country_sources.py, presidential/
+  legislative/combined manifests, and some country-specific route/JS constants.
+  They differ in precision/status and may lack closing hours. Example: the
+  presidential manifest has rounds with null dates or conditional runoff dates;
+  combined countries can have an unconfirmed year.
+- routes_map.py already loads the three world manifests and local flag assets.
+  Israel's existing result file explicitly contains an offset-aware pollsClose;
+  its JS also has a fallback calculation. The calendar must distinguish actual
+  sourced metadata from a guessed/fallback time, not elevate guesses to facts.
+- app/db.py:53-66 applies an election-year scope to Race queries. Calendar year
+  browsing must not silently inherit the active map's year and hide 2027.
+- remote_sync.js mirrors selected DOM regions, while remote_guard.py has a
+  fixed allowed-region/protocol list. A new calendar overlay is not automatically
+  a broadcast-safe region, and device-local formatted text must not be copied
+  from another device as if its time zone were the same.
+
+2. USER FLOW AND LAYOUT
+Button:
+Add a type=button calendar control before Settings wherever those shared top-bar
+controls are available: world, U.S., country and relevant shared pages. Give it
+an accessible name 'Election calendar', title, expanded/control state, keyboard
+focus and hover behavior matching Settings. Keep the compact visible size and
+the existing touch conventions. Do not hide it because a map country/year has
+no election data.
+
+Opening:
+Use a calendar workspace/overlay below the top bar, inside the existing
+fullscreen root. The month grid occupies the main/left area and the day-details
+panel occupies its RIGHT side. This avoids navigating/reloading the map or
+destroying its existing sidebars/state. On opening, select TODAY and show its
+details on the right immediately. Clicking another date updates that sidebar.
+This satisfies both opening a calendar with a right sidebar and inspecting an
+individual election day.
+
+Each fresh normal opening starts from the current device-local month/year, not
+a hardcoded 2026 value, the server's UTC date, or the selected world-map year.
+For example, a device date of October 27, 2026 opens October 2026; opening in
+January 2027 opens January 2027 even if the underlying map remains on 2026.
+An explicit supported calendar deep link may select its requested date instead.
+
+Header:
+Provide previous/next month arrows, direct month and year controls at the top,
+and a compact Today action. Month changes cross December/January correctly;
+year changes handle leap days and selected-day clamping. Keep the month/year
+label prominent in the established type style. Support bounded years consistent
+with existing app date limits, without requiring an election to exist in a
+month before it can be viewed. Empty months remain usable.
+
+Grid:
+Use a normal seven-column calendar with weekday labels, correct leading/trailing
+cells and a consistent week-start convention for the app. Distinguish today,
+selected date and outside-month days without reusing party colors as selection
+colors. Each event line shows an existing local flag plus a short, unambiguous
+election title: country/region + office/election type + round when relevant.
+Multiple events stack. On crowded days show a few readable entries and '+N more';
+all are available in the selected day's sidebar, with no silent omissions.
+Do not shrink the font until hundreds of contests fit in one date cell.
+
+Day details:
+Show the selected full date, the device time zone, all events for that day,
+their flags/titles/location, round or chamber, schedule status, and closing
+times. Expand split-region schedules with clear region labels. Include known
+source links and date/time uncertainty notes in the existing compact hint style.
+A day without known entries says 'No elections recorded for this day', not that
+no election exists anywhere in the world. Leave the sidebar useful for empty days.
+
+Closing:
+Provide a clear close control; the calendar button can toggle it. Escape closes
+the calendar and focus returns to its opener. Close an open Settings menu before
+opening the calendar. The underlying map, current race/year, zoom, sidebar scroll,
+annotations and live data state must remain intact.
+
+3. ONE READ-ONLY EVENT CATALOG, USING CURRENT PROGRAM DATA
+Build a small normalization/presentation service (for example
+app/services/election_calendar_service.py) and a separate calendar API module.
+Do not repurpose the existing calendar_service.py's result-status decisions or
+start a second election scraper just because a user clicks a date.
+
+Inventory/adapt:
+A. SQL races/office/state metadata and PollClose rows for real U.S. elections,
+   including regular, primary, runoff, special, legislative and measure events.
+B. Existing world country result metadata, country_sources configuration and
+   presidential/legislative/combined manifests, including registered future years.
+C. Existing supported regional/territorial election metadata such as Canadian
+   provinces, U.K. devolved elections and Australia's actual regional contests.
+
+Exclude hypothetical margin/scenario races, test/mock feeds, poll fieldwork dates,
+empty map shells and synthetic placeholder dates. A program record is not proof
+that a January 1 proxy date is a real election day. Do not infer an event from a
+country's presence on the map or a filename's year. Date/time facts need a
+traceable source and precision/status; imported 'confirmed' text must not hide
+known contradictory or unverified scheduling information.
+
+Use canonical event identity plus phase/round and jurisdiction, not name/date
+alone. Merge duplicate appearances of the same election across SQL, result files
+and manifests; retain provenance and report conflicts. Preserve separate genuine
+elections or rounds in the same country on the same day. A presidential and a
+legislative vote can be grouped under one country heading with two real subevents.
+
+Group large U.S. election days by real election/jurisdiction/stage. For November
+3, show a U.S. general/midterm parent event and state/office groups in details,
+rather than thousands of individual race chips. Primary parties can be listed
+under the correct state primary event. Regional/special contests stay identifiable.
+A House/legislative district belonging to the same election is not a new national
+event; a separate date/round or special election is not deduplicated away.
+The sidebar must still expose all applicable state/region closing times.
+
+Suggested normalized event fields:
+- event ID, parent/group ID, country ISO3/jurisdiction IDs, title/type/round;
+- official local election date or inclusive date range, precision and status;
+- flag asset and existing supported-view target, if any;
+- poll-close entries with source-local date/time, IANA zone, region label,
+  offset-aware UTC instant, exception/precision/status and source reference;
+- source identifiers/URLs, verification/update revision and short notes.
+These are proposed fields; use compatible existing metadata where available.
+Do not add invented dates, poll hours, candidates or results to complete a row.
+
+Handle scheduled/confirmed, tentative, conditional runoff, postponed/cancelled,
+month/year-only and unknown dates explicitly. Put only exact-date events on
+specific day cells, labeling tentative/conditional dates. Undated/month-only
+items can appear in a small 'Date not confirmed' section for their known period;
+never assign the first or last day just to make them visible.
+For multi-day voting, show the real span on each applicable day, with final or
+regional closing times correctly attached. Overseas/advance voting is a separate
+phase only where current metadata actually provides it; no guessed schedule.
+
+4. DATE CELLS AND LOCAL CLOSING TIMES ARE DIFFERENT CONCEPTS
+Recommended explicit rule:
+Place an election in the grid on its OFFICIAL LOCAL ELECTION DATE, as published
+for that event. Convert the sidebar's poll-closing INSTANTS to the viewer's time
+zone. This keeps internationally recognized election-day labels stable while
+still giving the user local broadcast-planning times.
+
+If a conversion falls on another viewer-local date, show that date prominently:
+e.g. a Nov 3 Alaska election may close on Nov 4 in Eastern time. Do not display
+just '1:00 a.m.' under Nov 3 without noting Nov 4. Multiple regional closing dates
+must not be collapsed into one misleading instant. Mark a national event as
+having split closing times and list each sourced region/time.
+
+Keep all-day official dates as civil YYYY-MM-DD values/date tuples. Do NOT parse
+a bare date with new Date('YYYY-MM-DD') and then local-format it, which can shift
+a civil election date into the previous day. Do not fabricate midnight UTC as a
+poll close. Use local calendar arithmetic for the grid, separate from instant
+conversion for closing times.
+
+Time conversion:
+- Store/read source-local date + local close time + IANA zone, or an already
+  validated offset-aware instant. Resolve with Python zoneinfo and existing
+  date helpers, returning a precise UTC/offset-aware ISO instant to the browser.
+- Detect the viewer's zone using Intl.DateTimeFormat().resolvedOptions().timeZone.
+  Render with Intl.DateTimeFormat using that zone and the existing locale/time
+  conventions, including a readable zone abbreviation and date.
+- Do not hardcode EST, UTC-5, Israel-New York offsets, browser offset 'today',
+  or the server's time zone. Use the EVENT date's DST rules in both regions.
+  Eastern may be EDT or EST depending on that date; other devices may be Pacific,
+  London, Tokyo or anywhere else.
+- Reuse existing offset-aware *_et fields only as actual instants if necessary,
+  never by copying their preformatted 'ET' text. Preserve those public API fields
+  and the current map's semantics; new calendar formatting is device-local.
+- Avoid invalid Intl options combinations (e.g. mixing dateStyle/timeStyle with
+  individually specified components/timeZoneName). Use a tested shared formatter.
+- Handle invalid zones and genuinely ambiguous/nonexistent source-local times
+  as metadata exceptions, not silent guessed offsets. Keep tzdata available on
+  Windows as already provided by the project dependencies.
+
+Concrete example from CURRENT PROGRAM METADATA, not a new verification of the
+official Israeli election timetable:
+israel_election_results.json contains 2026-10-27T22:00:00+02:00. Converting that
+instant to America/New_York gives October 27, 2026, 4:00 p.m. EDT. Another event
+date may convert differently after a DST change. The calendar should use a
+verified pollsClose entry; it must not promote the JS's fallback/guess to a
+sourced official time.
+
+Missing closing time: list the election and 'Poll-closing time not confirmed'.
+Never borrow a neighboring country's hours, infer an hour from a capital city,
+or treat a map's election-complete status as evidence of a particular poll close.
+Poll closure and first published results are different; do not promise results
+will appear immediately at the displayed closing time.
+
+5. API, CACHE AND DATE-RANGE BEHAVIOR
+A bounded endpoint such as /api/election-calendar?year=2026&month=10 can return
+the requested month plus visible adjacent-day padding, a dataset revision,
+normalized event groups, UTC close instants and coverage/uncertainty metadata.
+Keep the response locale/time-zone neutral where practical: the browser formats
+instants. Validate month/year/range, cap response size, paginate/expand large day
+groups, and include date-range overlaps for multi-day events.
+
+Important year-scope integration:
+Calendar browsing is independent of worldYear and X-Election-Year used by the
+underlying map. Read explicit bounded dates across relevant years using the
+existing all_election_years query opt-out ONLY inside the narrowly scoped
+read-only catalog query when needed. Do not disable the default SQL scope
+globally, switch the active map year, or reuse 2026 country views as 2027 data.
+January padding and December/January event retrieval must include both years.
+
+Use batched SQL queries and existing manifest/generation readers; do not read
+every candidate's results or load map geometries to build a calendar month.
+Cache normalized events by accepted data/config revision; use bounded month
+caches and conditional revalidation. Render flags from current local static
+assets, with a text fallback if a flag is missing. Do not download new flags
+or call an LLM/news scraper when opening the calendar.
+
+Invalidate/refresh from actual schedule/metadata changes, not every vote update.
+If a daily metadata check is needed, use an ordinary background Python task,
+not a recurring Claude session. The calendar itself is a read-only consumer.
+On month/year navigation, abort or ignore stale responses via a view generation
+token; an October response must not overwrite a later-selected November.
+Retain last-good calendar data with a modest stale/error notice on failure.
+
+6. LIVE CLOCK, BROWSING AND SUPPORTED MAP LINKS
+Use the program/browser current clock on opening; keep a clock abstraction for
+tests. Update the Today marker at local midnight and recheck clock/zone on focus
+or visibility return. If the device's zone changes, reformat times without
+changing the selected official election date. A midnight tick must not snap a
+user who is browsing a different month back to Today.
+
+Opening/closing/browsing the calendar does not change active map mode or year.
+If details offer 'View election', use only already-supported registered country/
+race/year routes and their existing navigation code. A calendar schedule can
+exist before a results map does; show a descriptive unavailable-map note instead
+of enabling a fake country election or linking to the wrong year.
+No new world election data, result pages or external calendar subscription is
+implicitly required by this feature.
+
+7. LAPTOP/TABLET BROADCAST AND FULLSCREEN
+Place the overlay within the existing fullscreen root from the outset. Do not
+reload/navigate the page, replace the fullscreen element or request/exit fullscreen
+when toggling it. Preserve map/pen coordinates, current controls and device role.
+
+Calendar controls should work through the current tablet workflow. Mirror only
+calendar UI state (open, visible month/year, selected official date and dataset/
+event revision as needed) through a small validated protocol extension or existing
+state mechanism. Each device must format UTC closing instants in ITS OWN zone.
+Do not mirror the controller's preformatted time strings as the display's local
+time. For example, an Eastern tablet and Pacific laptop correctly show different
+local hours for the same instant, with their zone labels.
+
+remote_guard.py currently allows only existing mirrored regions/types; update
+validation/sanitization deliberately if new state messages are required. Bound
+year/month/date fields, preserve room ownership and reject arbitrary HTML/URLs.
+Do not bypass its allowlist to make the overlay work. A newly connected display
+should receive current calendar selection state, not replay old month clicks.
+
+Avoid making the calendar a large DOM snapshot on every hover/clock tick.
+Keep transient focus/hover local; coalesce rapid month changes; don't block
+result/pen/fullscreen messages behind calendar rendering. Closing the calendar
+restores the existing map display without wiping annotations or rebuilding it.
+
+8. ACCESSIBILITY AND RESPONSIVE PRESENTATION
+Use native buttons/selects and a labelled calendar workspace/dialog with an
+appropriate focus model. Reuse existing fonts, borders, backgrounds and spacing;
+scope new CSS under calendar-specific classes. The grid and right sidebar are
+the intentional new interface; the rest of the program retains its design.
+
+Support keyboard opening, month/year navigation, grid arrow keys, selection by
+Enter/Space and closing by Escape; return focus to the icon. Distinguish selected
+date and Today with more than color. Announce a month change and selected-day
+event summary politely, without reading every clock tick. Flags supplement text,
+not replace country names. Include meaningful button labels and full dates.
+
+On desktop/tablet landscape keep day details on the right. At narrow widths use
+a right-hand drawer within the calendar, or stack the same details after the
+grid when necessary for readability; retain all events and a clear back/close
+action. Long day lists scroll within the calendar rather than shifting the
+underlying map. Honor reduced motion for any opening transitions.
+If using native dialog/top-layer behavior, test it with the app's fullscreen
+root and broadcasting instead of assuming every browser handles both identically.
+Do not copy a date-picker demo's 'select date closes dialog' behavior: here
+selection must KEEP the calendar open and update the right sidebar.
+
+9. SMALL IMPLEMENTATION STAGES / ACCEPTANCE
+A. Catalog and date/time contract.
+   Inventory SQL/country/manifest schedule sources, statuses, flags, grouped
+   identity and unavailable times. Decide explicit official-date placement and
+   viewer-local close formatting, with synthetic fixtures confined to tests.
+   Gate: no placeholder or guessed date/hour becomes a confirmed calendar entry;
+   real duplicates group while separate rounds/contests remain distinguishable.
+B. Read-only calendar API and date adapters.
+   Add bounded cross-year queries, normalized source adapters, UTC instants,
+   revision caching and missing-data handling. Reuse existing source metadata.
+   Gate: 2026/2027 month queries return appropriate current catalog entries
+   without altering map-year scope, results, schedules or triggering scrapers.
+C. Shared top-bar icon and month/day interface.
+   Add the Settings-sized inline icon in the requested position; implement
+   current-month opening, month/year selectors, Today, event flags/names,
+   crowded-day overflow and the right-hand selected-day sidebar.
+   Gate: opening selects Today; multiple events are readable; selecting a date
+   updates details; closing restores the untouched underlying view.
+D. Time zones and broadcast integration.
+   Implement per-device formatting, midnight/focus updates, split closes,
+   rollover dates, unknown times and calendar-state synchronization.
+   Gate: correct DST/date conversion on different devices; valid protocol;
+   no fullscreen exit, pen loss, map-year change or unbounded snapshot traffic.
+E. Browser/accessibility rehearsal and handoff.
+   Test keyboard/touch/narrow layouts, failure/stale-response cases and current
+   source-change invalidation. Document coverage and a future-election metadata
+   checklist so new events join the same catalog rather than hardcoded UI lists.
+   Gate: all known supported event sources are represented or explicitly
+   documented as missing; unchanged app design/navigation and data integrity.
+
+10. TEST MATRIX AND FUTURE HANDOFF
+Extend existing tests/test_calendar_service.py, test_world_year.py and
+test_election_calendar_general_2026.py where relevant; add focused catalog/API
+and browser calendar tests under the existing test conventions.
+Cover:
+- October 27, 2026 initial month; Jan 1 rollover; leap February; 30/31-day months;
+- empty/crowded dates, multiple countries, separate rounds and combined offices;
+- U.S. election-day grouping and all sourced regional/state poll-close entries;
+- multi-day/overseas phases, postponed/cancelled and conditional/undated events;
+- current Israel metadata conversion; New York/London/Tokyo/Pacific viewers;
+- mismatched U.S./foreign DST transition weeks, 00:00/24-hour boundary handling,
+  next-/previous-viewer-date closes and invalid/ambiguous input times;
+- bare official dates never shifting via UTC parsing; invalid month/year/range;
+- explicit 2027 queries unaffected by the underlying 2026 SQL/map context;
+- late API responses, last-good data, revision changes, missing flags or times;
+- keyboard/focus/screen-reader semantics and overflow on touch devices;
+- broadcast joins, different endpoint zones, fullscreen and preserved pen/maps.
+
+No production-data mutation, app startup or test execution was needed for this
+documentation task. The implementer should provide a source/coverage inventory,
+calendar schema/API contract, scoped UI files, timezone fixtures, browser
+evidence and update checklist. No paid service or repeated Claude usage is needed
+to display current stored schedules; new dates/hours require separately verified
+source metadata, not fabrication.
+
+11. REFERENCE DOCUMENTATION
+Device-local date/time formatting and IANA timeZone options:
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Intl/DateTimeFormat
+Python IANA zone/DST resolution:
+https://docs.python.org/3/library/zoneinfo.html
+Native dialog/focus/modal behavior (if chosen):
+https://developer.mozilla.org/en-US/docs/Web/HTML/Element/dialog
+Keyboard/accessibility reference, to adapt for an event calendar rather than
+copying its close-on-selection date-input behavior:
+https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/examples/datepicker-dialog/
+
+STATUS: PLAN ONLY APPENDED TO improvements.txt.
+Only read-only inspection of existing code/data and reference documentation was
+performed. No application code, UI, calendar records, election dates, poll hours,
+database, API, protocol, asset, dependency, test or schedule was changed. Claude
+Code/the owner's implementing codebot will handle implementation separately.
+
+
+
+STATUS (2026-10-27) -- ALL-50-STATES NOV 3 RESULTS SOURCES (audit refresh)
+Re-ran the registry readers: verified EMPTY production general endpoints = 4 (NC NCSBE precinct file 1,380 contests/100 counties; UT, VA, WA Enhanced Voting, their general rows are in
+enhanced_voting_elections.csv). Verified live with votes = 0. Clarity election lists unreadable by automated request (403) for AR, CO, IA, KY, SC, WV; GA/RI Enhanced Voting listings show no Nov 3
+election yet; Ohio's feed was a test feed on 2026-10-22; MN's electionresults site answers a CAPTCHA; probe reachability varied between runs (37/51 on 10-22, 15/51 on 10-27). State
+legislative live results exist only for NC (provider-declared). ~44 states + DC have NO verified general results source. Built: app/services/us_source_watch.py (re-runs the discovery readers every
+6 h, hourly from Nov 1, stops at Nov 3 11:00 UTC; promotes nothing) + tests. NOT built: adapters for states whose Nov 3 feeds do not exist yet; they cannot be verified before polls close.
+
+================================================================================
+ISRAEL: RELIABLE GEOGRAPHIC RESULTS AND DISTRICT SHADING
+Plan only - 2026-10-27 - for CloudQ / the implementing codebot
+================================================================================
+
+REQUEST AND SCOPE
+Shade Israel's existing map areas using real local election returns even when
+the main Israeli database cannot be fetched automatically. Preserve the current
+UI, party colours, map boundaries, geographic/treemap controls, national results,
+broadcast/fullscreen behaviour and other countries. This is documentation only:
+do not treat it as an instruction to run scrapers or change production data now.
+
+Israel elects the Knesset in ONE nationwide constituency. The program's six
+districts are administrative/geographic reporting areas, not separate races or
+seat-awarding constituencies. Label their totals as aggregated local returns.
+Do not manufacture electoral districts, distribute national votes geographically,
+or infer local winners from national totals, polls or historical voting patterns.
+
+MAIN RECOMMENDATION
+Do not make precise polling-station coordinates a prerequisite for shading the
+existing six-district map. First join an official result's LOCALITY CODE to a
+verified locality-to-administrative-district crosswalk, then to the EXISTING shape
+ID. Station-level rows usually carry the locality code too. Exact building
+coordinates are an optional second phase for station markers, not the main join.
+If only national results are reachable, keep national coverage working and leave
+unsupported geographic fills neutral or explicitly stale.
+
+1. CURRENT CODE FINDINGS - READ-ONLY SNAPSHOT
+- app/services/israel_cec_client.py:62-126 discovers the votes-knesset resource
+  through the CKAN API and requires datastore_active. It currently reads a
+  per-locality feed; it is not a verified general-purpose CEC website adapter.
+  A resource without an active datastore can still have a downloadable file.
+- LocalityResult at :129-137 already preserves the official locality code.
+- ingestion/israel_locality_districts.py:38-70 and :149-167 currently join by
+  normalised Hebrew NAME rather than code. Names can collide or change.
+  normalise() removes parentheses and collapses double yod spellings.
+- district_for() at :50-58 falls back to the nearest shape within 0.15 DEGREES.
+  That is a substantial and latitude-dependent distance, and can place a locality
+  into a district it does not actually belong to. Do not use this as evidence
+  that votes originated within that shape.
+- data/israel_locality_districts.json currently holds 914 normalised-name entries
+  sourced from Wikidata coordinates. This is NOT a verified coverage percentage:
+  the denominator must be the current official locality/station roster.
+- expected_locality_names() at :99-110 selects the newest historical resource.
+  Previous election locality lists are useful seeds, not a current-cycle roster.
+- ingestion/israel_cec_import.py:53-97 already imports manually saved official CSV
+  and sums station rows by locality. It selects the newest CSV by filesystem mtime;
+  it does not establish election identity/source chronology from that alone.
+  :82 uses int(float(text)), which can silently truncate fractional input.
+  Station identity is discarded before aggregation, so duplicate station rows
+  need to be caught BEFORE this step.
+- ingestion/israel_cec_capture.py records browser responses but does not parse or
+  publish them. Its docstring describes past access failures; this is not proof
+  of the current host's status. Do not run this capture during plan preparation.
+- ingestion/build_israel_election_results.py:328-349 already creates
+  votesByParty/totalVotes/leadingParty and districtCoverage. Extend this route.
+  :581-613 handles official/manual/Wikipedia fallback. Review freshness across
+  all combinations: Wikipedia being reachable must not erase last-good official
+  district returns, and old manual files must not replace newer official counts.
+- app/static/js/map_app.js:27560 onward already supports party OR bloc standings.
+  israelDistrictAsCountyFeature() at :27646-27654 still directly reads
+  district.votesByBloc. New geographic rows have votesByParty instead, so clicking
+  or multiselecting them can throw. Use the shared standings adapter consistently.
+- At inspection, israel_election_results.json had isLive=true, cec=false,
+  cecFile=false, wikipedia=true, districtCoverage=null and districts=[].
+  National live status therefore does NOT establish live geographic coverage.
+  These are file observations, not a verified measurement of election-night
+  source availability. Recheck files/line numbers before implementation.
+
+2. SOURCE DISCOVERY WHEN THE MAIN DATABASE IS BLOCKED
+Separate three tasks: obtaining results, obtaining geography, and joining them.
+A working geography source cannot supply missing current vote counts.
+
+A. Official CEC results website and its public exports
+Start with the current election's actual locality and polling-station sections.
+Use ordinary browser navigation to inspect the download buttons and, where
+permitted, public JSON/CSV/XLSX requests the page itself makes. Record actual
+URLs, schema, election number, source timestamps, pagination and response types.
+The website's CDN locality section is indexed, but opening it during this review
+timed out. Its existence does not verify a functioning live data endpoint.
+Treat example URLs below as discovery entry points, not guaranteed working APIs.
+Reject pre-election test data, historical totals and mismatched election numbers.
+Do not infer results from cached search snippets.
+
+B. Official government open-data mirror
+Discover the current election's resources by package metadata. Check direct file
+downloads as well as datastore APIs; remove datastore_active as the ONLY way to
+discover usable resources. Verify current contents and update frequency first.
+The votes-knesset catalogue documents locality and station datasets, but that
+does not establish that the mirror updates during the count or matches the CEC
+website's latency. Archive-only resources must not be labelled live.
+
+C. Existing manual official-export import
+If a person can normally access and download the official export, make that the
+first practical fallback. Accept a copy saved locally with source URL, election,
+export/as-of time, retrieval time, file hash and grain recorded in a manifest.
+Validate in a staging area, then publish atomically through the existing builder.
+Use election/source revision metadata, not filesystem mtime, to choose a snapshot.
+A manually copied file is "official export, manually imported, as of [time]",
+not an automatically updating feed. Permit an explicit file path/manifest.
+Keep the last validated version on parse/access failures.
+
+D. Independent public republication - conditional fallback
+A freely accessible publisher's local results can be considered only after
+confirming permission, election identity, locality/station IDs, timestamp and
+that they are actual counts rather than exit polls or modelled results.
+Verify representative rows against official exports. Prefer one coherent
+snapshot; do not add together several publishers' cumulative totals.
+Publisher national-only counts cannot supply district shading.
+No paid feed is required by this plan.
+
+Access handling: classify timeouts, 403/challenges, 429, missing resources and
+schema errors separately. Use bounded retries, backoff and Retry-After. If an
+ordinary browser also encounters a challenge, switch to a permitted export or
+another source. No CAPTCHA bypass, stealth tooling, rotating proxies, borrowed
+tokens or dependence on an undocumented access workaround. Do not hardcode a
+national results feed from an unverified URL. Browser capture should be limited
+to required public result responses, exclude credentials and unrelated traffic,
+and retain a small bounded sample for parser fixtures.
+
+3. BUILD A CODE-BASED GEOGRAPHIC CROSSWALK OFFLINE
+Prefer the Israeli Central Bureau of Statistics locality file/dictionary or an
+official locality register carrying locality code and district classification.
+The CBS documents locality IDs and geography dictionary endpoints; inspect the
+actual current downloadable schema before implementing field mappings.
+Direct CBS publication/download may remain accessible when data.gov.il fails.
+Use the newest suitable authoritative snapshot with an explicit vintage; record
+and review changes between that vintage and the current election roster.
+
+Proposed records (adapt existing formats compatibly):
+  election_id, locality_code, Hebrew/English labels, official_district_code,
+  app_shape_id, mapping_method, source_url, source_vintage, reviewed_at.
+Optional geography fields:
+  lon, lat, source_crs, coordinate_source, precision, confidence, review_reason.
+Station records:
+  election_id + locality_code + station_id (+ official extra identifier if
+  needed), source_station_identifier, address, station_type, geometry_precision.
+
+- Keep identifiers as strings and preserve originals. Canonicalise locality IDs
+  according to official code rules. Preserve decimal station labels such as
+  41.1 and 41.6; they are distinct IDs, not arithmetic numbers.
+- Explicitly crosswalk source district codes to existing shape IDs:
+  Central ISR-3055; Haifa ISR-3054; Jerusalem ISR-3058; Northern ISR-3056;
+  Southern ISR-3053; Tel Aviv ISR-3057.
+  Verify source code meanings rather than equating numerical IDs.
+- Prefer documented administrative membership to coordinates. A regional
+  council's office location cannot stand in for each member locality.
+- If authoritative membership is unavailable, use verified locality coordinates
+  and polygon containment as a flagged fallback. Cache Wikidata/other licensed
+  gazetteer data locally; query only unresolved names during preparation.
+- Prepare polygon indexes once. Validate CRS, coordinate order and polygon
+  validity. Convert any projected coordinates using their DECLARED CRS.
+- Remove automatic 0.15-degree nearest-district allocation. Boundary disagreements
+  need an authoritative membership check or a documented reviewed override;
+  otherwise leave the row unassigned. Handle boundary points explicitly.
+- A name-only fallback must resolve uniquely with geographic evidence. Emit a
+  collision report rather than merging places after aggressive normalisation.
+- Leave locations outside the current six-shape footprint unassigned with their
+  own coverage category. Do not move them into the nearest displayed district.
+  Retain the existing boundary policy; a new territory/inset needs separate scope.
+- Historical station addresses are hints only. Station numbers/buildings can
+  change between elections. Reuse only after current-cycle identity verification.
+
+4. OPTIONAL STATION LOCATION RECOVERY
+For a station marker layer, try current CEC public station-location exports,
+official GovMap layers with documented usable access, and municipal election
+pages/PDFs listing station number, building and address. A current Kfar Saba
+municipal page provides a concrete example; it is not nationwide coverage.
+Reuse public, licensed address/building data for unresolved coordinates, with
+cached geocoding and manual review. Do not make a paid geocoder a dependency.
+Respect any public service's bulk-use limits; prefer downloadable local data.
+
+Several stations can occupy one school. Preserve their separate IDs even if
+coordinates coincide; cluster visually only if that layer is later approved.
+A polling building POINT is NOT the polygon of voters assigned to that station.
+Do not generate Voronoi cells, postcode areas or guessed "precincts" from points.
+Fine-grained shading requires authoritative locality/catchment boundaries and a
+verified relationship to results. Station points alone do not provide that.
+
+5. NORMALISE, VALIDATE AND AGGREGATE REAL RETURNS
+One selected coherent source snapshot per election, with an as-of time:
+  source -> validated station OR locality records -> locality code crosswalk
+  -> district/list totals -> existing results JSON -> existing map renderer.
+
+- Do not sum a locality total with its component stations. Detect totals/subtotal
+  rows and duplicate composite station IDs before grouping.
+- Validate integer counts without float truncation; handle known Hebrew headers,
+  BOM/UTF-8/Windows-1255 and documented CSV/XLSX formats deliberately.
+- Explicitly allow metadata columns. Never interpret an unfamiliar numeric
+  identifier/coordinate as a party vote column.
+- Check valid/invalid/cast arithmetic using documented source definitions.
+  Preserve unknown list-letter vote counts; fetch current official party symbols,
+  with reviewed secondary aliases only if needed. No silent vote loss.
+- Separate ordinary geographic returns, double-envelope/special national buckets,
+  unmatched localities and unresolved party identities. Do not geolocate special
+  voters by hospital, army base, embassy or counting-centre coordinates.
+- Track geography and party resolution as independent dimensions. Maintain one
+  disjoint vote reconciliation plus separate diagnostics to avoid counting an
+  unmapped AND unresolved vote twice. Reconcile all input party votes exactly.
+- Compare national totals only for compatible scope AND source revision.
+  Different publication times may create a temporary gap; report it, do not
+  spread the difference across districts.
+- Replace cumulative snapshots; never add them as batches. Allow documented
+  negative corrections with audit history. A disappearing row is not zero unless
+  the source explicitly defines a complete replacement snapshot.
+- Incomplete pagination, challenge HTML masquerading as CSV/JSON, malformed files
+  and incompatible snapshots must not overwrite last-good results.
+
+6. RENDERING AND LIVE RELIABILITY WITHOUT A REDESIGN
+Reuse israelDistrictStandings() for fill, details, tooltips, treemap, selection
+and multiselect; remove the votesByBloc-only path. Preserve existing colours,
+party/leader rows, map key, buttons and all national seat/calling logic.
+Do not introduce a local seat winner; use "leading among reported votes".
+
+Fix tie and zero-total handling: no arbitrary max()/first-entry party colour.
+Keep empty/unmapped areas neutral under existing conventions. Explain whether
+returns are partial, stale, aggregated by party or legacy bloc data. Never
+silently switch from party shading to an incompatible bloc snapshot on outage.
+Show district mapping coverage and source as-of time using existing hint styles.
+Mapping coverage is NOT percent counted. Polling stations reporting is NOT the
+share of ballots counted. Missing local progress must remain unknown; do not
+apply the national percent remaining as a district-specific statistic.
+
+Keep geography cached and build it independently of live ingestion. No geocoding
+or per-station fetch waterfall in the map render loop. Fetch a shared snapshot
+server-side on a source-appropriate interval (initial target 60-120 seconds if
+permitted; tune to measured publication cadence). Back off blocked sources.
+Reuse existing updater/freshness delivery and a single validated revision.
+Publish result/coverage metadata atomically. Background fetching must not block
+FastAPI's event loop. Update fills/details in place and preserve selection,
+zoom, fullscreen, annotations and tablet synchronization.
+Retain last-good geographic returns with their timestamp when a source fails.
+Do not mix them into newer national totals without marking their separate as-of.
+No election calling/projection redesign is part of this shading task.
+
+7. SMALL IMPLEMENTATION STAGES AND ACCEPTANCE CHECKS
+Stage A - Source evidence and baseline; no production changes.
+Record reachable/blocked entry points, sample exports, election identity, source
+revision semantics, roster counts and actual update cadence when observable.
+Inventory current mapping coverage by locality count AND reported vote weight.
+Deliver an explicit automatic/manual/unsupported coverage table.
+Acceptance: no source is called live-verified solely because a page is indexed
+or because old documentation says "confirmed live". State unverified items.
+
+Stage B - Offline code crosswalk and review report.
+Implement code-first mapping and migration of existing name-based mappings.
+Acceptance: every current locality has either one supported district mapping or
+a recorded unresolved/outside-footprint reason; ambiguous matches never shade.
+No nearest-district auto-assignment and no new map geometry.
+
+Stage C - Unified validated export/source ingestion.
+Harden the manual route first, then add the actually verified public transport.
+Acceptance: repeated import is idempotent; duplicate station rows are rejected;
+wrong election/test/old snapshots cannot silently replace current results;
+invalid input leaves the last good published file intact. District plus excluded
+vote buckets reconcile exactly with the accepted input snapshot.
+
+Stage D - Map integration and regression checks.
+Test party-only district rows through click, hover, multiselect and treemap.
+Acceptance: no undefined votesByBloc error; correct party colours and local
+counts; tie/zero/missing/stale states render honestly; national totals/seats and
+other countries retain behaviour. Laptop/tablet update the same revision without
+losing fullscreen, zoom or pen marks.
+
+Stage E - Optional station markers and operational rehearsal.
+Only pursue building-level coordinates if needed beyond the existing district
+map. Measure coverage/accuracy separately from district mapping.
+Rehearse official feed -> blocked feed -> manual snapshot -> restored feed.
+Acceptance: no double counting or stale reversion, no retry storm, explicit
+freshness, and recovery without restarting the app or changing UI layout.
+
+Implementer tests to add/extend:
+tests/test_israel_locality_districts.py, test_israel_cec_import.py and
+test_israel_cec_hardening.py; browser coverage for affected Israel map flows.
+Fixtures: duplicate names/different codes; leading zeros; decimal station IDs;
+same school/multiple stations; locality + station totals mixed; unknown columns;
+unknown lists; boundary/coast/outside polygons; special envelopes; 2022 file
+mislabelled 2026; HTML challenge; partial pages; tied leaders; negative corrections;
+out-of-order async responses and old manual files following newer live returns.
+Use local synthetic/recorded fixtures; tests must not require live CEC access.
+Measure local import/aggregate/render duration and memory with realistic roster
+sizes; record actual hardware and results. Initial local target: processing a
+complete station snapshot under 5 seconds excluding network, existing six-area
+fill refresh under 100 ms on the user's laptop. These are acceptance targets,
+not measurements from this documentation review.
+
+8. SOURCE REFERENCES AND VERIFIED LIMITS
+Official current election locality/station sections (indexed; direct open timed
+out in this review; no live schema or current local vote payload verified):
+https://cdn-votes26.bechirot.gov.il/cityresults?lang=he
+Official CEC results catalogue (locality and station resource descriptions):
+https://data.gov.il/datasets/central-election-committee/votes-knesset
+Existing code's CKAN discovery route - verify actual response before relying on:
+https://data.gov.il/api/3/action/package_show?id=votes-knesset
+CBS official locality-file catalogue (publication vintage needs checking):
+https://data.gov.il/he/datasets/lamas/localities-in-israel
+CBS geography dictionary documentation (readable during review; API payloads not
+tested; confirm accessible fields, download options and limits):
+https://www.cbs.gov.il/en/cbsNewBrand/Pages/API-Dictionary.aspx
+CBS locality-code definitions and changes over time:
+https://www.cbs.gov.il/he/publications/doclib/2023/socio_eco19_1903/intro_e.pdf
+Current official municipal station/address example, Kfar Saba:
+https://kfar-saba.muni.il/news/1944/
+Official voter information warns preliminary station maps can change:
+https://www.gov.il/he/pages/26elections-info
+Official electoral-system explanation, one nationwide constituency:
+https://www.gov.il/he/pages/election-about-info?chapterindex=4
+
+STATUS: PLAN ONLY. Appended to improvements.txt. No application code, result
+files, crosswalks, map boundaries, database, dependencies or schedules changed.
+No collector, browser capture, builder or ingestion command was executed.
+This plan adds geographic-source and matching guidance to the earlier Israel
+plans; it does not claim that automatic election-night access is solved.
+
+
+
+STATUS (2026-10-28) -- ISRAEL: RELIABLE GEOGRAPHIC RESULTS AND DISTRICT SHADING
+Stage A evidence: https://cdn-votes26.bechirot.gov.il resolves in DNS (147.237.2.202) but TCP connects time out from this network (a network-level block, not a challenge page); votes26.bechirot.gov.il
+answers 404 (bare host) and votes25 answered 403 earlier; data.gov.il has NO Knesset-26 resource (latest 25). Nothing is live-verified. CBS localities register (data.gov.il, vintage "2023", datastore active,
+1,484 localities, official district code + name per locality) IS reachable and is the crosswalk source. Stage B DONE: ingestion/israel_locality_codes.py builds data/israel_locality_codes.json (locality code ->
+official district -> existing shape id; district names verified against the file; district 7 Judea & Samaria is outside the six shapes and left unassigned with its reason). Coverage against the previous
+Knesset's roster by code: 86.2% of valid votes mapped to a district, 4.2% outside the footprint, 9.7% double-envelope ballots (no place), 215 votes in one locality absent from the register (Hebron); 1,091 of
+1,216 localities mapped. The name/Wikidata gazetteer remains only as a flagged fallback for a code the register lacks; the 0.15-degree nearest-district allocation is REMOVED (containment only). Stage C DONE:
+israel_cec_import.py rejects repeated stations, a locality total mixed with stations, fractional counts, saved web pages/JSON, wrong-election and hash-mismatched files; an optional manifest.json (election,
+asOf, sourceUrl, sha256, grain) selects the snapshot by asOf, not file time; aggregate_by_district reconciles every vote into disjoint buckets (assigned, assignedByNameFallback, outsideFootprint,
+unmappedLocality, special, unresolvedParty) with separate geography/party diagnostics; last good geographic returns survive an outage marked stale. Stage D DONE: party-only districts work through click, hover,
+multiselect and treemap (israelDistrictAsCountyFeature no longer reads votesByBloc), ties are neutral and said as ties, the card shows coverage/source/as-of. Measured (this machine, synthetic 12,000 stations over
+1,200 real locality codes): parse + sum + aggregate 1.56 s, 2.6 MB peak Python allocations (target < 5 s). NOT done: the verified public transport for the live feed (unreachable), Stage E station markers /
+station coordinates, district fill refresh timing on the laptop, laptop/tablet rehearsal. Districts shade only once real locality or station returns exist (the hand-saved CEC export route works today).
+
+================================================================================
+U.S. ELECTION NIGHT: LEADING/CALLED MAP FILLS AND ANIMATED CHAMBER SEAT TOTALS
+Audit and implementation plan - October 29, 2026 - NOT IMPLEMENTED
+================================================================================
+
+Read ELECTION_NIGHT_DISPLAY_AUDIT.md in the program folder for the complete
+implementation instructions, source locations, evidence and acceptance tests.
+This is a targeted extension of the earlier CALLS + DISPLAY CONSISTENCY and
+LIVE RESULTS ANIMATION plans, not a replacement of their calling safeguards.
+
+Requested behavior:
+- National Senate and governor states: after polls close and real returns show
+  a leader, use a fixed light tint of that party's existing map color while
+  uncalled (including Too Close to Call). An accepted call uses the actual
+  winner's full party color. A tie/no returns has no invented leader color.
+- Within a state's U.S. House district overview: apply the same light-leading /
+  solid-called rule. Keep county detail shading controls and other maps intact.
+- National Senate/House balance bars: only accepted calls add secured seats;
+  leads do not. Grow the winning party's segment, shrink unresolved seats and
+  tick its number to the exact new integer. Governor calls never add federal
+  legislative seats. Support independent/other winners and valid retractions.
+- Preserve fonts, colors, placement, majority markers, existing checkmark
+  policy, geometry, portraits, controls, pen marks, zoom and fullscreen.
+
+Audit findings:
+1. The partial behavior is planned already, but national and House overview
+   fills currently use the same green status color for LIVE and CALLED. Key
+   races remain gold. Backend overview properties lack leader/called-party data.
+2. Both chamber bars already have a call-count endpoint and shared renderer,
+   but segment/count innerHTML is replaced, with no chamber-bar animation.
+3. Ordinary race_update events do not refresh the national map/bar or an open
+   House district overview. Reconnect refresh is not a substitute for this.
+4. House counts include 436 contests against the 435 voting-seat baseline:
+   D.C. district 98's delegate contest must remain available in its own view
+   while being excluded from voting-control totals.
+5. An isolated correction fixture showed chamber_call_counts selecting an old
+   winner=True snapshot instead of the latest accepted winner. A browser
+   outage fixture reset a valid Senate total from 36 to its 34-seat baseline.
+   These require fixes before new seat animations can be trusted.
+
+Implement in independently testable stages:
+A. Authoritative summary/accounting: resolve the selected general contest and
+   latest accepted call once; add compatible result-summary fields to state /
+   district status APIs; count each eligible voting seat once for the displayed
+   cycle/term. Retain existing call policy and sourced held-seat baselines.
+B. Shared display colors: fixed light party tint for an uncalled real leader,
+   full winner color only after a valid call. Correct the key/tooltip labels;
+   key-race gold must not mask valid election-night result fills. Handle ties,
+   split Senate contests, pending runoffs, unavailable/stale feeds and parties.
+C. Live updates: consume relevant race events in open national and district
+   overview contexts, refresh lightweight statuses/totals, coalesce bursts,
+   invalidate status caches separately from geometry, reject stale asynchronous
+   responses, and retain last-good values on failures. Add a visible-view
+   fallback and reconnect catch-up. No full-map rebuild on each batch.
+D. Motion/broadcast: retain keyed bar segments and polygon nodes. Start with
+   roughly 500-650 ms seat-segment/count transitions and 300-450 ms live fill
+   transitions. Tick whole seats, keep authoritative totals separate, retarget
+   rapid changes and settle immediately for reduced motion. Broadcast accepted
+   targets or canonical settled snapshots, including bars inside #map; never
+   transmit animation frames or freeze a partly counted total on the tablet.
+
+Validation gates: leading is not called; one real win = one seat; both parties
+and independent calls work; latest corrections/retractions work; the voting
+seat total reconciles; no outage pretends to retract calls; no unchanged-update
+animation; no stale response paints another view; existing nodes survive;
+reduced-motion and laptop/tablet checks preserve pen/fullscreen behavior.
+
+Audit verification: 198 existing map/calendar/calling/motion tests passed.
+Browser-only synthetic probes and an in-memory counting fixture confirmed the
+gaps. Evidence: data/election_night_display_audit/. No application code, real
+votes, call records or UI styling was changed by this audit. Implementation is
+still required; follow ELECTION_NIGHT_DISPLAY_AUDIT.md rather than treating
+these existing partial components as a finished election-night feature.

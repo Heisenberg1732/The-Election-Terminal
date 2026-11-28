@@ -1,0 +1,798 @@
+<!-- title: 2026 Hawaii Senate election -->
+{{Short description|none}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=January 2025}}
+<!-- "none" is preferred when the title is already sufficiently detailed; see [[WP:SDNONE]] -->
+
+{{Infobox election
+| election_name      = 2026 Hawaii Senate election
+| country            = Hawaii
+| type               = legislative
+| ongoing            = yes
+| previous_election  = 2024 Hawaii Senate election
+| previous_year      = 2024
+| next_election      = 2028 Hawaii Senate election
+| next_year          = 2028
+| seats_for_election = 13 of the 25 seats in the [[Hawaii Senate]]
+| majority_seats     = 13
+| election_date      = November 3, 2026
+
+| 1blank             = Seats up
+| 2blank             = Seats won
+
+| image1             = File:Ron Kouchi.jpg
+| image_size = 160x160px 
+| leader1            = [[Ron Kouchi]]
+| party1             = Democratic Party (United States)
+| leaders_seat1      = 8–[[Lihue, Hawaii|Lihue]]
+| leader_since1      = May 5, 2015
+| seats_before1      = 22
+| seats_needed1      = {{steady}}
+| 1data1             = 12
+| last_election1     = 68.8%, 12 seats{{efn|Of districts last up in 2022}}
+| popular_vote1      = 
+| percentage1        = 
+| swing1             =
+
+| image2             = File:Senator_Awa_Visits_Marine_Corps_Base_Hawaii_(8)_(cropped).jpg
+| leader2            = [[Brenton Awa]]
+| party2             = Republican Party (United States)
+| leaders_seat2      = 23–[[Kahaluʻu, Hawaii|Kahaluʻu]]
+| leader_since2      = November 8, 2024
+| seats_before2      = 3
+| seats_needed2      = {{increase}} 10
+| 1data2             = 1
+| last_election2     = 29.2%, 1 seat
+| popular_vote2      = 
+| percentage2        = 
+| swing2             = 
+| map_image          = 2026 Hawaii State Senate Election incumbents.svg
+| map_size           = 310px
+| map_caption        = '''Incumbents:'''<br />{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#F48882|Republican incumbent}}<br/>{{legend0|#D3D3D3|No election}}
+| title = [[List of presidents of the Hawaii Senate|President]]
+| before_election = [[Ron Kouchi]]
+| before_party = [[Hawaii Democratic Party|Democratic]]
+| after_election = 
+| after_party = 
+}}
+{{Elections in Hawaii sidebar}}
+
+The '''2026 Hawaii Senate election''' is scheduled to be held on Tuesday, November 3, 2026, to elect 13 of 25 representatives to serve four-year terms in the [[Hawaii Senate]]. [[Partisan primaries]] will take place on August 8, 2026.<ref>{{cite web |title=Contest Schedule |url=https://elections.hawaii.gov/voting/contest-schedule/ |website=State of Hawaii Office of Elections |access-date=30 May 2025}}</ref> [[Hawaii Democratic Party|Democrats]] currently hold a veto-proof [[supermajority]] in the chamber.
+
+State senators in [[Hawaii]] represent an average of 58,405 residents as of the [[2020 United States census]].<ref>{{cite web |title=Population represented by state legislators |url=https://ballotpedia.org/Population_represented_by_state_legislators |website=Ballotpedia |access-date=30 May 2025}}</ref> If a primary or general election in a district sees only one candidate file, no election will be held. Four general elections in 2024 were canceled due to lack of competition.
+
+==Summary==
+
+===By district===
+†: Incumbent not running for reelection.
+‡: Special election.
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District
+! class="unsortable"|[[Incumbent]]
+! colspan="2"| Party
+! class="unsortable"|Elected Senator
+! colspan="2"| Party
+|-
+| 2nd
+| [[Joy San Buenaventura]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+| 5th
+| [[Troy Hashimoto]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+| 8th
+| [[Ron Kouchi]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+| 9th
+| [[Stanley Chang]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+| 10th
+| [[Les Ihara Jr.]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+| 11th
+| [[Carol Fukunaga]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+| 13th
+| [[Karl Rhoads]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+| 14th
+| [[Donna Mercado Kim]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+| 15th
+| [[Glenn Wakai]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+| 17th
+| [[Donovan Dela Cruz]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+| 18th
+| [[Danielle Bass]]‡
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+| 19th
+| [[Rachele Lamosao]]‡
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+| 20th
+| [[Kurt Fevella]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| colspan=3 | ''TBD''
+|-
+| 21st
+| [[Mike Gabbard]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+| 25th
+| [[Chris Lee (Hawaii politician)|Chris Lee]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| colspan=3 | ''TBD''
+|-
+|}
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2026 Hawaii State Legislative Forecast |url=https://projects.statenavigate.com/25-26/states/hi/forecast-upper.html |access-date=2026-10-15 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Safe|D}}
+| October 14, 2026
+|}
+
+
+==Background==
+{| class="sortable wikitable"
+|-
+! District !! County !! Reg. voters<br>(2022)<ref>{{cite web |title=Hawaii 2022 General Election - Turnout by State Senate District |url=https://histategis.maps.arcgis.com/apps/MapSeries/index.html?appid=1adb4502935e487b905db9c8d3b80f11 |website=ArcGIS |access-date=30 May 2025}}</ref> !! 2022 vote !! 2024 pres.<ref>{{cite web |title=HI 2022 State Senate |url=https://davesredistricting.org/maps#viewmap::c4d580e8-5bfd-4656-820d-b58c7ccfe92c |website=[[Dave's Redistricting]] |access-date=30 May 2025}}</ref>
+|-
+| 2nd || [[Hawaii County, Hawaii|Hawaii]] || 31,110
+| {{Party shading/Democratic}} | D+43.9
+| {{Party shading/Democratic}} | D+26.9
+|-
+| 5th || [[Maui County, Hawaii|Maui]] || 34,796	
+| {{Party shading/Democratic}} | D+Unopp.{{efn|District 5 had [[2024 Hawaii Senate election#District 5 (special)|a special election]] in 2024, but it was also unopposed.}}
+| {{Party shading/Democratic}} | D+24.7
+|-
+| 8th || [[Kauaʻi County, Hawaii|Kauaʻi]] || 48,494
+| {{Party shading/Democratic}} | D+48.3
+| {{Party shading/Democratic}} | D+19.5
+|-
+| 9th || [[Honolulu County, Hawaii|Honolulu]] || 39,591
+| {{Party shading/Democratic}} | D+40.5
+| {{Party shading/Democratic}} | D+36.7
+|-
+| 10th || [[Honolulu County, Hawaii|Honolulu]] || 32,962
+| {{Party shading/Democratic}} | D+34.0
+| {{Party shading/Democratic}} | D+42.5
+|-
+| 11th || [[Honolulu County, Hawaii|Honolulu]] || 34,811
+| {{Party shading/Democratic}} | D+50.6
+| {{Party shading/Democratic}} | D+46.1
+|-
+| 13th || [[Honolulu County, Hawaii|Honolulu]] || 30,596
+| {{Party shading/Democratic}} | D+42.4
+| {{Party shading/Democratic}} | D+34.7
+|-
+| 14th || [[Honolulu County, Hawaii|Honolulu]] || 26,267
+| {{Party shading/Democratic}} | D+47.1
+| {{Party shading/Democratic}} | D+18.1
+|-
+| 15th || [[Honolulu County, Hawaii|Honolulu]] || 31,254
+| {{Party shading/Democratic}} | D+35.4
+| {{Party shading/Democratic}} | D+14.0
+|-
+| 17th || [[Honolulu County, Hawaii|Honolulu]] || 34,101
+| {{Party shading/Democratic}} | D+30.4
+| {{Party shading/Democratic}} | D+15.6
+|-
+| 20th || [[Honolulu County, Hawaii|Honolulu]] || 31,964
+| {{Party shading/Republican}} | R+Unopp.
+| {{Party shading/Republican}} | R+4.8
+|-
+| 21st || [[Honolulu County, Hawaii|Honolulu]] || 33,170
+| {{Party shading/Democratic}} | D+17.8
+| {{Party shading/Republican}} | R+4.2
+|-
+| 25th || [[Honolulu County, Hawaii|Honolulu]] || 40,051
+| {{Party shading/Democratic}} | D+40.6
+| {{Party shading/Democratic}} | D+30.2
+|}
+
+== Retiring incumbents ==
+=== Democrats ===
+# District 13: [[Karl Rhoads]] is retiring.<ref name=":0" />
+# District 18: [[Michelle Kidani]] retired on June 30, 2026; [[Danielle Bass]] was appointed in August 2026 to serve the rest of her term.<ref>{{Cite web |last=Honolulu |first=Michael Tsai |title=State Sen. Michelle Kidani retires from Senate |url=https://spectrumlocalnews.com/hi/hawaii/news/2026/06/22/kidani-retires-from-senate |access-date=2026-08-17 |website=spectrumlocalnews.com |language=en}}</ref>
+
+== Incumbents defeated ==
+=== In Primary Election ===
+# District 10: [[Les Ihara Jr.]] lost renomination to [[Jackson Sayama]].<ref>{{Cite web |last=Staff |first=H. N. N. |date=2026-08-10 |title=Longtime state Sen. Les Ihara Jr. concedes District 10 seat to Jackson Sayama |url=https://www.hawaiinewsnow.com/2026/08/10/longtime-state-sen-les-ihara-jr-concedes-district-10-seat-jackson-sayama/ |access-date=2026-08-17 |website=www.hawaiinewsnow.com |language=en}}</ref>
+
+== Detailed results ==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 2|District 2]] • [[#District 5|District 5]] • [[#District 8|District 8]] • [[#District 9|District 9]] • [[#District 10|District 10]] • [[#District 11|District 11]] • [[#District 13|District 13]] • [[#District 14|District 14]] • [[#District 15|District 15]] • [[#District 17|District 17]] • [[#District 18 (special)|District 18 (special)]] • [[#District 19 (special)|District 19 (special)]] • [[#District 20|District 20]] •
+[[#District 21|District 21]] • [[#District 25|District 25]]
+|}
+
+=== District 2 ===
+----
+{{Infobox election
+| election_name = District 2 election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image_size = 150x150px
+| image1 = 20200107-Homelessness-Summit-125 (cropped).jpg
+| nominee1 = [[Joy San Buenaventura]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Fred Fogel
+| party2 = Libertarian Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| previous_election = 2022 Hawaii Senate election#District 2
+| previous_year = 2022
+| next_election = 2030 Hawaii Senate election#District 2
+| next_year = 2030
+| title = Senator
+| posttitle = 
+| before_election = [[Joy San Buenaventura]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Joy San Buenaventura]] was re-elected in 2022 with 69.74% of the vote. She is running for re-election.
+
+====Democratic primary====
+=====Nominee=====
+*[[Joy San Buenaventura]], incumbent senator<ref name="CandidateReport">{{cite web |title=2026 Candidate Report |url=https://olvr.hawaii.gov/Controls/CandidateFiling.aspx?elid=94 |website=Hawaii Office of Elections |access-date=15 March 2026}}</ref>
+=====Defeated=====
+*Tanya Yamanaka Aynessazian
+
+====Third-party and independent candidates====
+=====Filed=====
+*Fred Fogel, nominee for this district in [[2016 Hawaii Senate election#District 2|2016]] and [[2022 Hawaii Senate election#District 2|2022]], nominee for the 5th state house district in [[2024 Hawaii House of Representatives election#District 5|2024]], nominee for the 3rd state house district in [[2010 Hawaii House of Representatives election#District 3|2010]], [[2012 Hawaii House of Representatives election#District 3|2012]], [[2014 Hawaii House of Representatives election#District 3|2014]], and [[2018 Hawaii House of Representatives election#District 3|2018]], Democratic candidate for the 3rd state house district in [[2020 Hawaii House of Representatives election#District 3|2020]] ([[Libertarian Party of Hawaii|Libertarian]])<ref name="CandidateReport"/>
+{{clear}}
+
+=== District 5 ===
+----
+{{Infobox election
+| election_name = District 5 election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image_size = 150x150px
+| image1 = Troy Hashimoto - USINDOPACOM Hosts Hawaii State Legislature 2023 (Image 6 of 7) (cropped).jpg
+| nominee1 = [[Troy Hashimoto]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| previous_election = 2024 Hawaii Senate election#District 5 (special)
+| previous_year = 2024 (sp)
+| next_election = 2030 Hawaii Senate election#District 5
+| next_year = 2030
+| title = Senator
+| posttitle = 
+| before_election = [[Troy Hashimoto]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Troy Hashimoto]] was elected in a 2024 special election unopposed. He is unopposed in the primary and general elections.
+====Democratic primary====
+=====Nominee=====
+*[[Troy Hashimoto]], incumbent senator
+{{clear}}
+
+=== District 8 ===
+----
+{{Infobox election
+| election_name = District 8 election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image_size = 150x150px
+| image1 = Ron Kouchi.jpg
+| nominee1 = [[Ron Kouchi]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| previous_election = 2022 Hawaii Senate election#District 8
+| previous_year = 2022
+| next_election = 2030 Hawaii Senate election#District 8
+| next_year = 2030
+| title = Senator
+| posttitle = 
+| before_election = [[Ron Kouchi]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Ron Kouchi]] was re-elected in 2022 with 71.41% of the vote. Although previously signaling he would retire, Kouchi instead announced he would run for re-election.<ref name="Sunshine Blog 8/17/2025">{{cite web|url=https://www.civilbeat.org/2025/08/the-sunshine-blog-kouchis-running-after-all-so-what-will-kawakami-do/|title=The Sunshine Blog: Kouchi's Running After All. So What Will Kawakami Do?|date=August 17, 2025|access-date=August 21, 2025|website=[[Civil Beat]]}}</ref> He is unopposed in the primary and general elections.
+==== Democratic primary ====
+===== Nominee =====
+*[[Ron Kouchi]], incumbent senator (2010–present)<ref name="Sunshine Blog 8/17/2025"/>
+===== Declined =====
+*[[Derek Kawakami]], [[Mayor of Kauaʻi|mayor]] of [[Kauaʻi County]] (2018–present) ''(running for [[2026 Hawaii lieutenant gubernatorial election|lieutenant governor]])''<ref name="Sunshine Blog 8/17/2025"/>
+{{clear}}
+
+=== District 9 ===
+----
+{{Infobox election
+| election_name = District 9 election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image_size = 150x150px
+| image1 = Stanley Chang.jpg
+| nominee1 = [[Stanley Chang]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = David A. Croswell
+| party2 = Republican Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| previous_election = 2022 Hawaii Senate election#District 9
+| previous_year = 2022
+| next_election = 2030 Hawaii Senate election#District 9
+| next_year = 2030
+| title = Senator
+| posttitle = 
+| before_election = [[Stanley Chang]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Stanley Chang]] was re-elected in 2022 with 70.27% of the vote. He faces Republican David A. Croswell in the general election.
+
+====Democratic primary====
+=====Nominee=====
+*[[Stanley Chang]], incumbent senator
+
+====Republican primary====
+=====Nominee=====
+*David A. Croswell
+
+=== District 10 ===
+----
+{{Infobox election
+| election_name = District 10 election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+ image_size = 150x150px
+| image1 = Jackson Sayama.jpg
+| nominee1 = [[Jackson Sayama]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| previous_election = 2022 Hawaii Senate election#District 10
+| previous_year = 2022
+| next_election = 2030 Hawaii Senate election#District 10
+| next_year = 2030
+| title = Senator
+| posttitle = 
+| before_election = [[Les Ihara Jr.]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Les Ihara Jr.]] was re-elected in 2022 with 66.98% of the vote. He was defeated for re-nomination by state representative [[Jackson Sayama]], who is unopposed in the general election.
+====Democratic primary====
+=====Nominee=====
+*[[Jackson Sayama]], state representative (2020–present) from the 21st district (2022–present) and the 20th district (2020–2022)<ref name="CandidateReport"/>
+=====Eliminated=====
+*[[Les Ihara Jr.]], incumbent senator
+{{clear}}
+
+=== District 11 ===
+----
+{{Infobox election
+| election_name = District 11 election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image1 = Carol Fukunaga.png
+| nominee1 = [[Carol Fukunaga]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| previous_election = 2022 Hawaii Senate election#District 11
+| previous_year = 2022
+| next_election = 2030 Hawaii Senate election#District 11
+| next_year = 2030
+| title = Senator
+| posttitle = 
+| before_election = [[Carol Fukunaga]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Carol Fukunaga]] was elected in 2022 with 75.31% of the vote. She is unopposed in the primary and general elections.
+====Democratic primary====
+=====Nominee=====
+*[[Carol Fukunaga]], incumbent senator
+{{clear}}
+
+=== District 13 ===
+----
+{{Infobox election
+| election_name = District 13 election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image1 = 
+| nominee1 = Tricia Kwai Lin Nakamatsu
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Wallyn Kanoelani Christian
+| party2 = Republican Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| previous_election = 2022 Hawaii Senate election#District 13
+| previous_year = 2022
+| next_election = 2030 Hawaii Senate election#District 13
+| next_year = 2030
+| title = Senator
+| posttitle = 
+| before_election = [[Karl Rhoads]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Karl Rhoads]] was re-elected in 2022 with 64.36% of the vote. He is retiring.<ref name=":0">{{cite web |title=The Sunshine Blog: This Longtime Hawaiʻi Senator Is Calling It Quits |url=https://www.civilbeat.org/2025/11/the-sunshine-blog-this-longtime-hawaii-senator-is-calling-it-quits/ |publisher=[[Honolulu Civil Beat]] |access-date=6 November 2025 |date=2 November 2025}}</ref>
+
+====Democratic primary====
+=====Nominee=====
+*Tricia Kwai Lin Nakamatsu<ref name="CandidateReport"/>
+=====Eliminated=====
+*[[Lei Ahu Isa]], former at-large member of the [[Office of Hawaiian Affairs]] (2014–2022) and former state representative (1996–2002)<ref name="CandidateReport" />
+*Jordan K. Nakamura<ref name="CandidateReport"/>
+*James Logue
+*Lynn Vasquez, nominee for the 27th state house district in 2010<ref name="CandidateReport"/>
+=====Declined=====
+*[[Karl Rhoads]], incumbent senator
+
+====Republican primary====
+=====Nominee=====
+*Wallyn Kanoelani Christian, candidate for the 27th state house district in 2024, candidate for U.S. Senate in 2022<ref name="CandidateReport"/>
+{{clear}}
+
+=== District 14 ===
+----
+{{Infobox election
+| election_name = District 14 election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image1 = Donna Mercado Kim on 11 December 2023 - 9 (cropped).jpg
+| nominee1 = [[Donna Mercado Kim]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| previous_election = 2022 Hawaii Senate election#District 14
+| previous_year = 2022
+| next_election = 2030 Hawaii Senate election#District 14
+| next_year = 2030
+| title = Senator
+| posttitle = 
+| before_election = [[Donna Mercado Kim]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Donna Mercado Kim]] was re-elected in 2022 with 73.57% of the vote. She is running for re-election.
+
+====Democratic primary====
+=====Nominee=====
+*[[Donna Mercado Kim]], incumbent senator<ref name="CandidateReport"/>
+=====Eliminated=====
+*Christy Kikue MacPherson<ref name="CandidateReport"/>
+
+{{clear}}
+
+=== District 15 ===
+----
+{{Infobox election
+| election_name = District 15 election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image1 = Glenn Wakai - Joint Task Force-Red Hill Receives Honors from Hawaii State Legislature for the Successful Defueling of the Red Hill Bulk Fuel Storage Facility (Image 2 of 4) (cropped).jpg
+| nominee1 = [[Glenn Wakai]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| previous_election = 2022 Hawaii Senate election#District 15
+| previous_year = 2022
+| next_election = 2030 Hawaii Senate election#District 15
+| next_year = 2030
+| title = Senator
+| posttitle = 
+| before_election = [[Glenn Wakai]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Glenn Wakai]] was re-elected in 2022 with 67.69% of the vote. He is unopposed in the primary and general elections.
+
+====Democratic primary====
+=====Nominee=====
+*[[Glenn Wakai]], incumbent senator
+
+{{clear}}
+
+=== District 17 ===
+----
+{{Infobox election
+| election_name = District 17 election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image1 = Senator Donovan M. Dela Cruz.jpg
+| nominee1 = [[Donovan Dela Cruz]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| previous_election = 2022 Hawaii Senate election#District 17
+| previous_year = 2022
+| next_election = 2030 Hawaii Senate election#District 17
+| next_year = 2030
+| title = Senator
+| posttitle = 
+| before_election = [[Donovan Dela Cruz]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Donovan Dela Cruz]] was re-elected in 2022 with 65.20% of the vote. He defeated Nani H. Brown in the primary election and is unopposed in the general election.
+
+====Democratic primary====
+=====Nominee=====
+*[[Donovan Dela Cruz]], incumbent senator
+=====Eliminated=====
+*Nani H. Brown<ref name="CandidateReport"/>
+{{clear}}
+
+=== District 18 (special) ===
+----
+{{Infobox election
+| election_name = District 18 special election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image1 = 
+| nominee1 = [[Danielle Bass]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 
+| nominee2 = Kelly Kitashima
+| party2 = Republican Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| previous_election = 2024 Hawaii Senate election#District 18
+| previous_year = 2024
+| next_election = 2028 Hawaii Senate election#District 18
+| next_year = 2028
+| title = Senator
+| posttitle = 
+| before_election = [[Danielle Bass]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Danielle Bass]] was appointed effective August 2026 after [[Michelle Kidani]], who was re-elected in 2024 with 61.7% of the vote, resigned in June 2026. A special election to fill the remainder of her term will be held concurrent with regularly scheduled general election on November 3.<ref>{{cite web|url=https://elections.hawaii.gov/state-senate-district-18-proclamation/|title=State Senate district 18 proclamation |date=July 1, 2026|access-date=August 9, 2026|website=Hawaii Office of Elections}}</ref><ref>{{cite web|url=https://www.civilbeat.org/2026/08/is-this-any-way-to-choose-a-state-senator/|title=Is This Any Way To Choose A State Senator?|first=Chad|last=Blair|date=August 7, 2026|access-date=August 9, 2026|website=[[Honolulu Civil Beat]]}}</ref>
+====Democratic primary====
+=====Nominee=====
+*[[Danielle Bass]], appointed senator<ref>{{cite web|url=https://www.khon2.com/local-news/bass-kitashima-mililani-election/|title=Senate District 18 race set after Kidani retirement|first=Trent|last=Unebasami|date=August 31, 2026|access-date=October 9, 2026|website=[[KHON-TV]]}}</ref>
+=====Applied to be appointed=====
+*[[Beth Fukumoto]], former Republican state representative
+*Sechyi Laiu, attorney
+====Republican primary====
+=====Nominee=====
+*Kelly Kitashima, hotel manager and candidate for Hawaii Senate in [[2020 Hawaii Senate election|2020]] and the [[Honolulu City Council]] in 2018<ref>{{cite web|url=https://www.hawaiinewsnow.com/2026/08/13/hawaii-gop-names-candidate-open-state-senate-seat/|title=Hawaii GOP names candidate for open state Senate seat|date=August 12, 2026|access-date=August 14, 2026|website=[[Hawaii News Now]]}}</ref>
+=====Declined=====
+*[[Lauren Cheape Matsumoto]], state representative from the 39th district (2022–present)<ref name="CandidateReport"/>
+{{clear}}
+
+=== District 19 (special) ===
+----
+{{Infobox election
+| election_name = District 19 special election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image1 = Rachele Lamosao 2023.jpg
+| nominee1 = [[Rachele Lamosao]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = Elijah Pierick by Gage Skidmore.jpg
+| nominee2 = [[Elijah Pierick]]
+| party2 = Republican Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| previous_election = 2024 Hawaii Senate election#District 19
+| previous_year = 2024
+| next_election = 2028 Hawaii Senate election#District 19
+| next_year = 2028
+| title = Senator
+| posttitle = 
+| before_election = [[Rachele Lamosao]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Rachele Lamosao]] was appointed effective January 2026 after [[Henry Aquino]], who was re-elected in 2024 unopposed, resigned in November 2025. A special election to fill the remaining two years of his term will be held concurrent with regularly scheduled primary elections on August 8.<ref>{{cite web|url=https://www.civilbeat.org/2025/10/the-sunshine-blog-the-choices-to-replace-sen-henry-aquino-are-interesting/|title=The Sunshine Blog: Choices To Replace Sen. Henry Aquino Are, Uh, Interesting|date=October 12, 2025|access-date=December 26, 2025|website=[[Honolulu Civil Beat]]}}</ref>
+====Democratic primary====
+=====Nominee=====
+*[[Rachele Lamosao]], incumbent senator
+=====Eliminated=====
+*Inam Rahman
+====Republican primary====
+=====Nominee=====
+*[[Elijah Pierick]], state representative from the 39th district (2022–present)<ref name="CandidateReport"/>
+{{clear}}
+
+=== District 20 ===
+----
+{{Infobox election
+| election_name = District 20 election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image1 = Bob McDermott.jpg
+| nominee1 = [[Bob McDermott]]
+| party1 = Republican Party (United States)
+| popular_vote1 = 
+| percentage1 = 
+| image2 = 3x4.svg
+| nominee2 = Markus Owens
+| party2 = Democratic Party (United States)
+| popular_vote2 = 
+| percentage2 = 
+| previous_election = 2022 Hawaii Senate election#District 20
+| previous_year = 2022
+| next_election = 2030 Hawaii Senate election#District 20
+| next_year = 2030
+| title = Senator
+| posttitle = 
+| before_election = [[Kurt Fevella]]
+| before_party = Republican Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Republican [[Kurt Fevella]] was re-elected in 2022 unopposed. He is running for re-election. McDermott was selected as the Republican nominee following a tie breaking drawing.<ref name="Fevella">{{Cite web |last=Gomes |first=Andrew |date=2026-08-16 |title=2 incumbent Hawaii lawmakers lose to challengers in primary tie-breakers |url=https://www.staradvertiser.com/2026/08/15/breaking-news/2-incumbent-hawaii-lawmakers-lose-to-challengers-in-tie-breakers/ |access-date=2026-08-16 |website=Honolulu Star-Advertiser |language=en}}</ref>
+====Republican primary====
+'''Nominee'''
+
+* [[Bob McDermott]], former state representative (1996–2002, 2012–2022), nominee for U.S. Senate in [[2022 United States Senate election in Hawaii|2022]] and [[2024 United States Senate election in Hawaii|2024]]<ref name="CandidateReport" />
+
+=====Eliminated=====
+*[[Rida Cabanilla|Rida Cabanilla Arakawa]], former Democratic state representative (2004–2014, 2018–2020)
+*[[Kurt Fevella]], incumbent senator<ref name="CandidateReport" />
+====Democratic primary====
+=====Nominee=====
+*Markus Owens, realtor<ref name="CandidateReport"/>
+{{clear}}
+
+=== District 21 ===
+----
+{{Infobox election
+| election_name = District 21 election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image1 = Mike Gabbard.jpg
+| nominee1 = [[Mike Gabbard]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| previous_election = 2022 Hawaii Senate election#District 21
+| previous_year = 2022
+| next_election = 2030 Hawaii Senate election#District 21
+| next_year = 2030
+| title = Senator
+| posttitle = 
+| before_election = [[Mike Gabbard]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Mike Gabbard]] was re-elected in 2022 with 58.89% of the vote. He is unopposed in the primary and general elections.
+====Democratic primary====
+=====Nominee=====
+*[[Mike Gabbard]], incumbent senator<ref name="CandidateReport"/>
+{{clear}}
+
+=== District 25 ===
+----
+{{Infobox election
+| election_name = District 25 election
+| country = Hawaii
+| type = presidential
+| ongoing = yes
+| image1 = Chris Lee Hawaii (cropped).jpg
+| nominee1 = [[Chris Lee (Hawaii politician)|Chris Lee]]
+| party1 = Democratic Party (United States)
+| popular_vote1 = 
+| previous_election = 2022 Hawaii Senate election#District 25
+| previous_year = 2022
+| next_election = 2030 Hawaii Senate election#District 25
+| next_year = 2030
+| title = Senator
+| posttitle = 
+| before_election = [[Chris Lee (Hawaii politician)|Chris Lee]]
+| before_party = Democratic Party (Hawaii)
+| after_election = 
+| after_party = 
+}}
+Incumbent Democrat [[Chris Lee (Hawaii politician)|Chris Lee]] was re-elected in 2022 with 70.30% of the vote. He defeated Bobby Silva in the Democratic primary election and is unopposed in the general election.
+====Democratic primary====
+=====Nominee=====
+*[[Chris Lee (Hawaii politician)|Chris Lee]], incumbent senator
+=====Eliminated=====
+*Bobby Silva
+
+== See also ==
+* [[Elections in Hawaii]]
+* [[List of Hawaii state legislatures]]
+
+==Notes==
+{{notelist}}
+== References ==
+{{Reflist}}
+
+{{2026 United States elections}}
+{{Elections in Hawaii footer}}
+
+[[Category:2026 Hawaii elections|Senate]]
+[[Category:Hawaii Senate elections]]
+[[Category:2026 state legislature elections in the United States|Hawaii Senate election]]

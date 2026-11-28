@@ -1,0 +1,4650 @@
+<!-- title: 2026 Kentucky House of Representatives election -->
+{{Short description|none}}
+{{Distinguish|2026 United States House of Representatives elections in Kentucky}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=April 2025}}
+{{Infobox election
+| election_name = 2026 Kentucky House of Representatives election
+| country = Kentucky
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Kentucky House of Representatives election
+| previous_year = 2024
+| next_election = 2028 Kentucky House of Representatives election
+| next_year = 2028
+| seats_for_election = All 100 seats in the [[Kentucky House of Representatives]]
+| majority_seats = 51
+| election_date = November 3, 2026
+| image1 = House Speaker David W. Osborne.jpg
+| leader1 = [[David W. Osborne]]
+| party1 = Republican Party of Kentucky
+| leaders_seat1 = [[Kentucky's 59th House of Representatives district|59th]] – [[Prospect, Kentucky|Prospect]]
+| leader_since1 = January 8, 2018
+| last_election1 = '''80'''
+| seats_needed1 = {{steady}}
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| image2 = File:Pamela Stevenson.jpg
+| leader2 = [[Pamela Stevenson]]<br />(retiring)
+| party2 = Kentucky Democratic Party
+| leaders_seat2 = [[Kentucky's 43rd House of Representatives district|43rd]] – [[Louisville, Kentucky|Louisville]]
+| leader_since2 = January 7, 2025
+| last_election2 = 20
+| seats_needed2 = {{increase}} 31
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| map_image = 2026 Kentucky House of Representatives election retirements or losses of renomination map.svg
+| map_size = 340px
+| map_caption = '''Map of the incumbents:'''<br/>{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring or lost renomination}}<br/>{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring or lost renomination}}
+| title = [[Speaker of the Kentucky House of Representatives|Speaker]]
+| before_election = [[David W. Osborne]]
+| before_party = Republican Party of Kentucky
+| after_election = 
+| after_party = 
+}}
+{{ElectionsKY}}
+The '''2026 Kentucky House of Representatives election''' will be held on November 3, 2026. The Republican and Democratic primary elections were held on May 19. Following the [[2024 Kentucky House of Representatives election|2024 election]], Republicans and Democrats held 80 and 20 seats, respectively. The deadline for candidates to file was January 9, 2026.<ref>{{cite web |author=<!-- not stated --> |date= |title=Kentucky House of Representatives elections, 2026 |url=https://ballotpedia.org/Kentucky_House_of_Representatives_elections,_2026 |website=[[Ballotpedia]] |location=[[Middleton, Wisconsin]] |publisher=Lucy Burns Institute |access-date=April 24, 2025}}</ref>
+
+{{TOC limit|2}}
+
+== Overview ==
+{| class="wikitable"
+|-
+! colspan="2" rowspan="2" |Party
+! colspan="2" |Candidates
+! rowspan="2" |Votes
+! rowspan="2" |%
+! colspan="4" |Seats
+|-
+!Opposed
+!Unopposed
+!Before
+!After
+!+/−
+|-
+| style="background-color:{{party color|Republican Party of Kentucky}}" |
+|[[Republican Party of Kentucky|Republican]]
+| style="text-align:right;"|49
+| style="text-align:right;"|42
+| style="text-align:right;"|
+| style="text-align:right;"|
+| style="text-align:right;"|80
+| style="text-align:right;"|
+| style="text-align:center;"|
+|-
+| style="background-color:{{party color|Kentucky Democratic Party}}" |
+|[[Kentucky Democratic Party|Democratic]]
+| style="text-align:right;"|49
+| style="text-align:right;"|8
+| style="text-align:right;"|
+| style="text-align:right;"|
+| style="text-align:right;"|20
+| style="text-align:right;"|
+| style="text-align:center;"|
+|-
+| style="background-color:{{party color|Kentucky Party}}" |
+|[[Kentucky Party|Kentucky]]
+| style="text-align:right;"|1
+| style="text-align:right;"|0
+| style="text-align:right;"|
+| style="text-align:right;"|
+| style="text-align:right;"|0
+| style="text-align:right;"|
+| style="text-align:center;"|
+|-
+| style="background-color:{{party color|Independent}}" |
+|[[Independent politician|Independent]]
+| style="text-align:right;"|1
+| style="text-align:right;"|0
+| style="text-align:right;"|
+| style="text-align:right;"|
+| style="text-align:right;"|0
+| style="text-align:right;"|
+| style="text-align:center;"|
+|-
+| style="background-color:#ffffff" |
+|[[Write-in]]
+| style="text-align:right;"|1
+| style="text-align:right;"|0
+| style="text-align:right;"|
+| style="text-align:right;"|
+| style="text-align:right;"|N/A
+| style="text-align:right;"|N/A
+| style="text-align:center;"|N/A
+|-
+| colspan="2" |'''Total'''
+| style="text-align:right;"|'''101'''
+| style="text-align:right;"|'''50'''
+| style="text-align:right;"|''' '''
+| style="text-align:right;"|''' '''
+| style="text-align:right;"|'''100'''
+| style="text-align:right;"|'''100'''
+| style="text-align:right;"|'''±0'''
+|}
+
+== Retiring incumbents ==
+A total of nine representatives (two Democrats and seven Republicans) have announced their retirement, five of whom (two Democrats and three Republicans) are retiring to run for other offices.
+
+=== Democratic ===
+# [[Kentucky's 43rd House of Representatives district|43rd]]: [[Pamela Stevenson]] ([[Louisville, Kentucky|Louisville]]): Retiring to [[2026 United States Senate election in Kentucky|run for the United States Senate]].<ref>{{cite news |last=Schreiner |first=Bruce |date=March 31, 2025 |title=Pamela Stevenson, the top Democrat in the Kentucky House, launches campaign for the US Senate |url=https://apnews.com/article/kentucky-senate-campaign-6f4ddcf7b4596c6cf52065379d8abbcc |work=The [[Associated Press]] |location= |publisher= |access-date=April 24, 2025}}</ref>
+# [[Kentucky's 95th House of Representatives district|95th]]: [[Ashley Tackett Laferty]] ([[Martin, Kentucky|Martin]]): Retiring to run for [[Kentucky District Courts|District Court]] Judge.<ref>{{cite news |last1=Kidd |first1=Devin |title=Laferty announces she won't be filing for reelection to state House, will file for district judge seat |url=https://www.news-expressky.com/news/laferty-announces-she-wont-be-filing-for-reelection-to-state-house-will-file-for-district/article_8bb20d98-f824-4f0f-b817-7ee6228a2a09.html |access-date=1 January 2026 |work=Appalachian News-Express |date=1 January 2026}}</ref>
+
+=== Republican ===
+# [[Kentucky's 14th House of Representatives district|14th]]: [[Scott Lewis (politician)|Scott Lewis]] ([[Hartford, Kentucky|Hartford]]): Retiring.
+# [[Kentucky's 27th House of Representatives district|27th]]: [[Nancy Tate]] ([[Brandenburg, Kentucky|Brandenburg]]): Retiring.
+# [[Kentucky's 52nd House of Representatives district|52nd]]: [[Ken Upchurch]] ([[Monticello, Kentucky|Monticello]]): Retiring.
+# [[Kentucky's 70th House of Representatives district|70th]]: [[William Lawrence (Kentucky politician)|William Lawrence]] ([[Maysville, Kentucky|Maysville]]): Retiring to run for [[Mason County, Kentucky|Mason County]] Commissioner.
+# [[Kentucky's 73rd House of Representatives district|73rd]]: [[Ryan Dotson]] ([[Winchester, Kentucky|Winchester]]): Retiring to [[2026 United States House of Representatives elections in Kentucky#District 6|run for Kentucky's 6th congressional district]].<ref>{{cite news |last=Aulbach |first=Lucas |date=April 22, 2025 |title=As Andy Barr announces Senate run, first Kentucky candidate to replace him speaks up |url=https://www.courier-journal.com/story/news/politics/2025/04/22/ryan-dotson-enters-kentucky-us-house-race-andy-barr/83217603007/ |work=The [[Courier Journal]] |location=[[Louisville, Kentucky]] |publisher= |access-date=April 24, 2025}}</ref>
+# [[Kentucky's 74th House of Representatives district|74th]]: [[David Hale (Kentucky politician)|David Hale]] ([[Wellington, Menifee County, Kentucky|Wellington]]): Retiring.
+# [[Kentucky's 91st House of Representatives district|91st]]: [[Bill Wesley]] ([[Ravenna, Kentucky|Ravenna]]): Retiring to [[2026 Kentucky Senate election#District 30|run for Kentucky's 30th Senate district]].
+
+== Incumbents defeated ==
+Three incumbents lost renomination in the primary election.
+
+=== In the primary election ===
+==== Democrats ====
+Two Democrats lost renomination.
+
+# [[Kentucky's 30th House of Representatives district|30th]]: [[Daniel Grossberg]] (first elected in 2022) lost renomination to Mitra Subedi.
+# [[Kentucky's 44th House of Representatives district|44th]]: [[Beverly Chester-Burton]] (first elected in 2022) lost renomination to Kenya Wade.
+
+==== Republicans ====
+One Republican lost renomination.
+
+# [[Kentucky's 63rd House of Representatives district|63rd]]: [[Kim Banta]] (first elected in 2019) lost renomination to Cole Cuzick.
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|}
+
+== Crossover seats ==
+This is a list of seats that voted for one party in the [[2024 United States presidential election in Kentucky|2024 presidential election]] and another in the [[2024 Kentucky House of Representatives election|2024 house election]].
+
+=== Democratic ===
+This lists the districts which [[Donald Trump]] won in 2024 that are represented by Democrats:
+
+{| class="wikitable sortable"
+|-
+! colspan=2 | District
+! colspan=4 | Incumbent
+
+|- valign=bottom
+! #
+! Trump margin of<br />victory in 2024
+! Member
+! Party
+! First<br />elected
+! Incumbent margin<br />of victory in 2024
+
+|-
+! [[Kentucky's 38th House of Representatives district|38]]
+| {{shading PVI|R|1.40}}
+| {{sortname|Rachel|Roarx}}
+| {{party shading/Text/Democratic}}
+| [[2022 Kentucky House of Representatives election|2022]]
+| {{shading PVI|D|1.44}}
+
+|-
+! [[Kentucky's 45th House of Representatives district|45]]
+| {{shading PVI|R|4.05}}
+| {{sortname|Adam|Moore|dab=politician}}
+| {{party shading/Text/Democratic}}
+| [[2024 Kentucky House of Representatives election|2024]]
+| {{shading PVI|D|0.66}}
+
+|-
+! [[Kentucky's 57th House of Representatives district|57]]
+| {{shading PVI|R|1.96}}
+| {{sortname|Erika|Hancock}}
+| {{party shading/Text/Democratic}}
+| [[2024 Kentucky House of Representatives election|2024]]
+| {{shading PVI|D|10.82}}
+
+|-
+! [[Kentucky's 67th House of Representatives district|67]]
+| {{shading PVI|R|2.66}}
+| {{sortname|Matthew|Lehman|Matt Lehman (Kentucky politician)}}
+| {{party shading/Text/Democratic}}
+| [[2024 Kentucky House of Representatives election|2024]]
+| {{shading PVI|D|0.16}}
+
+|-
+! [[Kentucky's 95th House of Representatives district|95]]
+| {{shading PVI|R|57.65}}
+| {{sortname|Ashley|Tackett Laferty}}<br/><small>(retiring)</small>
+| {{party shading/Text/Democratic}}
+| [[2018 Kentucky House of Representatives election|2018]]
+| {{shading PVI|D|12.55}}
+
+|}
+
+=== Republican ===
+This lists the districts which [[Kamala Harris]] won in 2024 that are represented by Republicans:
+
+{| class="wikitable sortable"
+|-
+! colspan=2 | District
+! colspan=4 | Incumbent
+
+|- valign=bottom
+! #
+! Harris margin of<br />victory in 2024
+! Member
+! Party
+! First<br />elected
+! Incumbent margin<br />of victory in 2024
+ 
+|-
+! [[Kentucky's 31st House of Representatives district|31]]
+| {{shading PVI|D|3.23}}
+| {{sortname|Susan|Witten}}
+| {{party shading/Text/Republican}}
+| [[2022 Kentucky House of Representatives election|2022]]
+| {{shading PVI|R|1.43}}
+
+|-
+! [[Kentucky's 43rd House of Representatives district|48]]
+| {{shading PVI|D|2.33}}
+| {{sortname|Ken|Fleming|dab=politician}}
+| {{party shading/Text/Republican}}
+| [[2016 Kentucky House of Representatives election|2016]]<br />[[2018 Kentucky House of Representatives election|2018]] {{small|(lost)}}<br />[[2020 Kentucky House of Representatives election|2020]]
+| {{shading PVI|R|7.48}}
+
+|}
+
+== Summary by district ==
+† – Incumbent not seeking re-election
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! class="unsortable"|District
+! class="unsortable"|[[Incumbent]]
+! colspan="2"| Party
+! class="unsortable"|Elected
+! colspan="2"|Party
+|-
+| [[Kentucky's 1st House of Representatives district|1]]
+| [[Steven Rudy]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Steven Rudy]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 2nd House of Representatives district|2]]
+| [[Kim Holloway]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Kim Holloway]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 3rd House of Representatives district|3]]
+| [[Randy Bridges]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 4th House of Representatives district|4]]
+| [[Wade Williams (politician)|Wade Williams]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Wade Williams (politician)|Wade Williams]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 5th House of Representatives district|5]]
+| [[Mary Beth Imes]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Mary Beth Imes]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 6th House of Representatives district|6]]
+| [[Chris Freeland]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Chris Freeland]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 7th House of Representatives district|7]]
+| [[Suzanne Miles]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 8th House of Representatives district|8]]
+| [[Walker Thomas]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Walker Thomas]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 9th House of Representatives district|9]]
+| [[Myron Dossett]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Myron Dossett]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 10th House of Representatives district|10]]
+| [[Josh Calloway]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 11th House of Representatives district|11]]
+| [[J. T. Payne]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 12th House of Representatives district|12]]
+| [[Jim Gooch Jr.]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Jim Gooch Jr.]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 13th House of Representatives district|13]]
+| [[DJ Johnson (politician)|DJ Johnson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 14th House of Representatives district|14]]
+| [[Scott Lewis (politician)|Scott Lewis]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 15th House of Representatives district|15]]
+| [[Rebecca Raymer]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 16th House of Representatives district|16]]
+| [[Jason Petrie]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Jason Petrie]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 17th House of Representatives district|17]]
+| [[Robert Duvall (politician)|Robert Duvall]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Robert Duvall (politician)|Robert Duvall]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 18th House of Representatives district|18]]
+| [[Samara Heavrin]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Samara Heavrin]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 19th House of Representatives district|19]]
+| [[Michael Meredith (politician)|Michael Meredith]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Michael Meredith (politician)|Michael Meredith]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 20th House of Representatives district|20]]
+| [[Kevin Jackson (politician)|Kevin Jackson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Kevin Jackson (politician)|Kevin Jackson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 21st House of Representatives district|21]]
+| [[Amy Neighbors]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Amy Neighbors]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 22nd House of Representatives district|22]]
+| [[Shawn McPherson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Shawn McPherson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 23rd House of Representatives district|23]]
+| [[Steve Riley (politician)|Steve Riley]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Steve Riley (politician)|Steve Riley]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 24th House of Representatives district|24]]
+| [[Ryan Bivens]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 25th House of Representatives district|25]]
+| [[Steve Bratcher]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 26th House of Representatives district|26]]
+| [[Peyton Griffee]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Peyton Griffee]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 27th House of Representatives district|27]]
+| [[Nancy Tate]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 28th House of Representatives district|28]]
+| [[Jared Bauman]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 29th House of Representatives district|29]]
+| [[Chris Lewis (American politician)|Chris Lewis]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 30th House of Representatives district|30]]
+| [[Daniel Grossberg]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Mitra Subedi]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Kentucky's 31st House of Representatives district|31]]
+| [[Susan Witten]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 32nd House of Representatives district|32]]
+| [[Tina Bojanowski]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Tina Bojanowski]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Kentucky's 33rd House of Representatives district|33]]
+| [[Jason Nemes]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 34th House of Representatives district|34]]
+| [[Sarah Stalker]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[Kentucky's 35th House of Representatives district|35]]
+| [[Lisa Willner]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[Kentucky's 36th House of Representatives district|36]]
+| [[John Hodgson (Kentucky politician)|John Hodgson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 37th House of Representatives district|37]]
+| [[Emily Callaway]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Emily Callaway]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 38th House of Representatives district|38]]
+| [[Rachel Roarx]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[Kentucky's 39th House of Representatives district|39]]
+| [[Matt Lockett]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 40th House of Representatives district|40]]
+| [[Nima Kulkarni]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Nima Kulkarni]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Kentucky's 41st House of Representatives district|41]]
+| [[Mary Lou Marzian]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Mary Lou Marzian]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Kentucky's 42nd House of Representatives district|42]]
+| [[Joshua Watkins]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Joshua Watkins]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Kentucky's 43rd House of Representatives district|43]]
+| [[Pamela Stevenson]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[Kentucky's 44th House of Representatives district|44]]
+| [[Beverly Chester-Burton]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Kenya Wade]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Kentucky's 45th House of Representatives district|45]]
+| [[Adam Moore (politician)|Adam Moore]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[Kentucky's 46th House of Representatives district|46]]
+| [[Al Gentry (politician)|Al Gentry]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[Kentucky's 47th House of Representatives district|47]]
+| [[Felicia Rabourn]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Felicia Rabourn]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 48th House of Representatives district|48]]
+| [[Ken Fleming (politician)|Ken Fleming]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 49th House of Representatives district|49]]
+| [[Thomas Huff]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Thomas Huff]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 50th House of Representatives district|50]]
+| [[Candy Massaroni]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 51st House of Representatives district|51]]
+| [[Michael Sarge Pollock]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Michael Sarge Pollock]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 52nd House of Representatives district|52]]
+| [[Ken Upchurch]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Kevin Jones (Kentucky politician)|Kevin Jones]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 53rd House of Representatives district|53]]
+| [[James Tipton]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[James Tipton]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 54th House of Representatives district|54]]
+| [[Daniel Elliott (Kentucky politician)|Daniel Elliott]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Daniel Elliott (Kentucky politician)|Daniel Elliott]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 55th House of Representatives district|55]]
+| [[Kim King (politician)|Kim King]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 56th House of Representatives district|56]]
+| [[Daniel Fister]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 57th House of Representatives district|57]]
+| [[Erika Hancock]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Erika Hancock]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Kentucky's 58th House of Representatives district|58]]
+| [[Jennifer Decker (politician)|Jennifer Decker]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 59th House of Representatives district|59]]
+| [[David W. Osborne]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 60th House of Representatives district|60]]
+| [[Marianne Proctor]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 61st House of Representatives district|61]]
+| [[Savannah Maddox]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Savannah Maddox]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 62nd House of Representatives district|62]]
+| [[Tony Hampton]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 63rd House of Representatives district|63]]
+| [[Kim Banta]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Cole Cuzick]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 64th House of Representatives district|64]]
+| [[Kimberly Poore Moser]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 65th House of Representatives district|65]]
+| [[Stephanie Dietz]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 66th House of Representatives district|66]]
+| [[T. J. Roberts (politician)|T. J. Roberts]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 67th House of Representatives district|67]]
+| [[Matt Lehman (Kentucky politician)|Matthew Lehman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[Kentucky's 68th House of Representatives district|68]]
+| [[Mike Clines]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 69th House of Representatives district|69]]
+| [[Steven Doan]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 70th House of Representatives district|70]]
+| [[William Lawrence (Kentucky politician)|William Lawrence]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 71st House of Representatives district|71]]
+| [[Josh Bray (politician)|Josh Bray]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Josh Bray (politician)|Josh Bray]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 72nd House of Representatives district|72]]
+| [[Matthew Koch]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Matthew Koch]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 73rd House of Representatives district|73]]
+| [[Ryan Dotson]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 74th House of Representatives district|74]]
+| [[David Hale (Kentucky politician)|David Hale]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[David Charles (American politician)|David Charles]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 75th House of Representatives district|75]]
+| [[Lindsey Burke]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[Kentucky's 76th House of Representatives district|76]]
+| [[Anne Gay Donworth]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[Kentucky's 77th House of Representatives district|77]]
+| [[George Brown Jr. (Kentucky politician)|George Brown Jr.]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[Kentucky's 78th House of Representatives district|78]]
+| [[Mark Hart (politician)|Mark Hart]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Mark Hart (politician)|Mark Hart]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 79th House of Representatives district|79]]
+| [[Chad Aull]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| [[Chad Aull]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|-
+| [[Kentucky's 80th House of Representatives district|80]]
+| [[David Meade]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 81st House of Representatives district|81]]
+| [[Deanna Gordon]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 82nd House of Representatives district|82]]
+| [[Nick Wilson (Survivor contestant)|Nick Wilson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Nick Wilson (Survivor contestant)|Nick Wilson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 83rd House of Representatives district|83]]
+| [[Josh Branscum]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Josh Branscum]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 84th House of Representatives district|84]]
+| [[Chris Fugate]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Chris Fugate]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 85th House of Representatives district|85]]
+| [[Shane Baker]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Shane Baker]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 86th House of Representatives district|86]]
+| [[Tom Smith (Kentucky politician)|Tom Smith]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Tom Smith (Kentucky politician)|Tom Smith]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 87th House of Representatives district|87]]
+| [[Adam Bowling]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Adam Bowling]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 88th House of Representatives district|88]]
+| [[Vanessa Grossl]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 89th House of Representatives district|89]]
+| [[Timmy Truett]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Timmy Truett]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 90th House of Representatives district|90]]
+| [[Derek Lewis (American politician)|Derek Lewis]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Derek Lewis (American politician)|Derek Lewis]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 91st House of Representatives district|91]]
+| [[Bill Wesley]]†
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 92nd House of Representatives district|92]]
+| [[John Blanton]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[John Blanton]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 93rd House of Representatives district|93]]
+| [[Adrielle Camuel]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[Kentucky's 94th House of Representatives district|94]]
+| [[Mitch Whitaker]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Mitch Whitaker]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 95th House of Representatives district|95]]
+| [[Ashley Tackett Laferty]]†
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 
+| 
+| 
+|-
+| [[Kentucky's 96th House of Representatives district|96]]
+| [[Patrick Flannery (politician)|Patrick Flannery]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 97th House of Representatives district|97]]
+| [[Bobby McCool (politician)|Bobby McCool]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 98th House of Representatives district|98]]
+| [[Aaron Thompson (politician)|Aaron Thompson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Aaron Thompson (politician)|Aaron Thompson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|-
+| [[Kentucky's 99th House of Representatives district|99]]
+| [[Richard White (Kentucky politician)|Richard White]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 
+| 
+| 
+|-
+| [[Kentucky's 100th House of Representatives district|100]]
+| [[Scott Sharp (politician)|Scott Sharp]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| [[Scott Sharp (politician)|Scott Sharp]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|}
+
+== District 1 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Steven Rudy]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 1st House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Steven Jack Rudy]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 2 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Kim Holloway]], incumbent representative
+
+===== Eliminated in primary =====
+*Nate Cox
+*[[Richard Heath]], representative from the 2nd district (2012–2025)
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Kim Holloway]] (incumbent)
+  |votes      = 3,026
+  |percentage = 56.8
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Richard Heath]]
+  |votes      = 1,740
+  |percentage = 32.6
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Nate Cox
+  |votes      = 566
+  |percentage = 10.6
+}}
+{{Election box total no change
+  |votes      = 5,332
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 2nd House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Kim Holloway]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 3 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Randy Bridges]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Michael McVicker
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 3rd House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Randy Bridges]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Michael McVicker
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 4 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Wade Williams (politician)|Wade Williams]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 4th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[D. Wade Williams]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 5 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Mary Beth Imes]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 5th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Mary Beth Imes]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 6 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Chris Freeland]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 6th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Chris Freeland]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 7 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Suzanne Miles]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Laurie C. Campbell
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 7th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Suzanne Miles]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Laurie C. Campbell
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 8 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Walker Thomas]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 8th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Walker Wood Thomas]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 9 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Myron Dossett]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 9th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Myron B. Dossett]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 10 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Josh Calloway]], incumbent representative
+
+===== Eliminated in primary =====
+*Julie Cantwell, candidate for this district in [[2024 Kentucky House of Representatives election|2024]]
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Josh Calloway]] (incumbent)
+  |votes      = 4,315
+  |percentage = 64.7
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Julie Cantwell
+  |votes      = 2,353
+  |percentage = 35.3
+}}
+{{Election box total no change
+  |votes      = 6,668
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Candidates ====
+*John B. Whipple, candidate for this district in [[2024 Kentucky House of Representatives election|2024]]
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 10th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Josh Calloway]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = John B. Whipple
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 11 ==
+=== Republican primary ===
+==== Candidates ====
+*[[J. T. Payne]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Janelle Rowena Glass
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 11th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[J. T. Payne]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Janelle Rowena Glass
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 12 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Jim Gooch Jr.]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 12th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Jim Gooch Jr.]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 13 ==
+=== Republican primary ===
+==== Candidates ====
+*[[DJ Johnson (politician)|DJ Johnson]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Rhondalyn Randolph, pastor
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 13th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[DJ Johnson (politician)|DJ Johnson]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Rhondalyn Randolph
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 14 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*Wes Pate, nurse and member of the [[Lewisport, Kentucky|Lewisport]] City Council (2015–2023)
+
+===== Eliminated in primary =====
+*Marty Shephard, businessman
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Wes Pate
+  |votes      = 3,853
+  |percentage = 57.6
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Marty Shephard
+  |votes      = 2,832
+  |percentage = 42.4
+}}
+{{Election box total no change
+  |votes      = 6,685
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Candidates ====
+*Donna Haynes
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 14th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Wes Pate
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Donna Haynes
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 15 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Rebecca Raymer]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Chris Waddell
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 15th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Rebecca Raymer]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Chris Waddell
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 16 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Jason Petrie]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 16th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Jason Petrie]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 17 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Robert Duvall (politician)|Robert Duvall]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 17th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Robert Duvall (politician)|Robert B. Duvall]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 18 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Samara Heavrin]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 18th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Samara Heavrin]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 19 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Michael Meredith (politician)|Michael Meredith]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 19th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Michael Meredith (politician)|Michael Lee Meredith]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 20 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Kevin Jackson (politician)|Kevin Jackson]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 20th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Kevin Jackson (politician)|Kevin Jackson]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 21 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Amy Neighbors]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 21st House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Amy Neighbors]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 22 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Shawn McPherson]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 22nd House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Shawn McPherson]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 23 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Steve Riley (politician)|Steve Riley]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 23rd House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Steve Riley (politician)|Steve Riley]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 24 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Ryan Bivens]], incumbent representative
+
+===== Eliminated in primary =====
+*Steven T. Caven
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Ryan Dale Bivens]] (incumbent)
+  |votes      = 4,478
+  |percentage = 65.3
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Steven T. Caven
+  |votes      = 2,384
+  |percentage = 34.7
+}}
+{{Election box total no change
+  |votes      = 6,862
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Candidates ====
+*Johnny Pennington, [[perennial candidate]]
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 24th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Ryan Dale Bivens]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Johnny Pennington
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 25 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Steve Bratcher]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Cherlyn Evette Smith, candidate for this district in [[2024 Kentucky House of Representatives election|2024]]
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 25th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Steve Bratcher]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Cherlyn Evette Smith
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 26 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Peyton Griffee]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 26th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Peyton Griffee]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 27 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*Joseph Redmon, [[Libertarian Party (US)|Libertarian]] candidate for [[Meade County, Kentucky|Meade County]] constable in 2018
+
+===== Eliminated in primary =====
+*Sandra Carter
+*Rachelle Frazier, candidate for this district in [[2014 Kentucky House of Representatives election|2014]], [[2016 Kentucky House of Representatives election|2016]], and [[2018 Kentucky House of Representatives election|2018]]
+*Paul Smith
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Joseph Redmon
+  |votes      = 1,558
+  |percentage = 43.0
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Rachelle Frazier
+  |votes      = 1,054
+  |percentage = 29.1
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Paul Smith
+  |votes      = 570
+  |percentage = 15.7
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Sandra Carter
+  |votes      = 443
+  |percentage = 12.2
+}}
+{{Election box total no change
+  |votes      = 3,625
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Candidates ====
+*Susan C. Doman
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 27th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Joseph Redmon
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Susan C. Doman
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 28 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Jared Bauman]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Almaria Baker, candidate for this district in [[2022 Kentucky House of Representatives election|2022]] and [[2024 Kentucky House of Representatives election|2024]]
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 28th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Jared A. Bauman]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Almaria Baker
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 29 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Chris Lewis (American politician)|Chris Lewis]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Cassie Blausey
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 29th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Chris Lewis (American politician)|Chris Lewis]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Cassie Blausey
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 30 ==
+=== Democratic primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Mitra Subedi]], high school teacher and candidate for this district in [[2024 Kentucky House of Representatives election|2024]]
+
+===== Eliminated in primary =====
+*[[Daniel Grossberg]], incumbent representative
+*Cassie Lyles, high school teacher
+
+===== Withdrawn =====
+*Max Morley
+
+==== Results ====
+[[File:2026 Kentucky House of Representatives 30th district Democratic primary election results map by precinct.svg|thumb|200px|Results by precinct:
+{{collapsible list
+| title = {{legend|#8da9e2|Subedi}}
+| {{legend|#dee8fb|30–40%}}
+| {{legend|#b4c7ec|40–50%}}
+| {{legend|#8da9e2|50–60%}}
+| {{legend|#678cd7|60–70%}}
+| {{legend|#4170cd|70–80%}}
+}}
+{{collapsible list
+| title = {{legend|#73bc84|Lyles}}
+| {{legend|#d6efdc|30–40%}}
+| {{legend|#a3d5af|40–50%}}
+| {{legend|#73bc84|50–60%}}
+}}
+{{collapsible list
+| title = {{legend|#d79346|Grossberg}}
+| {{legend|#f9e1c6|30–40%}}
+}}
+]]
+{{Election box begin no change
+  |title      = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Mitra Subedi]]
+  |votes      = 2,095
+  |percentage = 44.7
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Cassie Lyles
+  |votes      = 1,495
+  |percentage = 31.9
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Daniel Grossberg]] (incumbent)
+  |votes      = 1,096
+  |percentage = 23.4
+}}
+{{Election box total no change
+  |votes      = 4,686
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 30th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Mitra Subedi]]
+  |party      = Democratic Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 31 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Susan Witten]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Tim Hall
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 31st House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Susan Tyler Witten]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Tim Hall
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 32 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Tina Bojanowski]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 32nd House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Tina Bojanowski]] (incumbent)
+  |party      = Democratic Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 33 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Jason Nemes]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+===== Nominee =====
+*Jennifer Hardin, businesswoman
+
+===== Eliminated in primary =====
+*Tarah Combs LeBlanc, energy consultant
+
+==== Results ====
+{{Election box begin no change
+  |title      = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Jennifer Hardin
+  |votes      = 2,930
+  |percentage = 65.5
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Tarah Combs LeBlanc
+  |votes      = 1,544
+  |percentage = 34.5
+}}
+{{Election box total no change
+  |votes      = 4,474
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 33rd House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Jason Michael Nemes]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Jennifer Hardin
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 34 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Sarah Stalker]], incumbent representative
+
+=== Republican primary ===
+==== Candidates ====
+*Victoria Ligon
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 34th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Sarah Stalker]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Victoria Ligon
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 35 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Lisa Willner]], incumbent representative
+
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*Bret Shultz
+
+===== Eliminated in primary =====
+*Charles Jungbert
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Bret Shultz
+  |votes      = 931
+  |percentage = 73.1
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Charles Jungbert
+  |votes      = 342
+  |percentage = 26.9
+}}
+{{Election box total no change
+  |votes      = 1,273
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 35th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Lisa Willner]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Bret Shultz
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 36 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*[[John Hodgson (Kentucky politician)|John Hodgson]], incumbent representative
+
+===== Eliminated in primary =====
+*Rex Toler
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[John Hodgson (Kentucky politician)|John F. Hodgson]] (incumbent)
+  |votes      = 3,576
+  |percentage = 81.4
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Rex Toler
+  |votes      = 815
+  |percentage = 18.6
+}}
+{{Election box total no change
+  |votes      = 4,391
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Candidates ====
+*William "Woody" Zorn, candidate for this district in [[2024 Kentucky House of Representatives election|2024]]
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 36th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[John Hodgson (Kentucky politician)|John F. Hodgson]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = William "Woody" Zorn
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 37 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Emily Callaway]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 37th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Emily Myers Callaway]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 38 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Rachel Roarx]], incumbent representative
+
+=== Republican primary ===
+==== Candidates ====
+*Carrie Sanders McKeehan, candidate for this district in [[2024 Kentucky House of Representatives election|2024]] and the 41st district in [[2022 Kentucky House of Representatives election|2022]]
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 38th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Rachel Roarx]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Carrie Sanders McKeehan
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 39 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Matt Lockett]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Ryan Stanford, candidate for this district in [[2024 Kentucky House of Representatives election|2024]]
+
+=== General election ===
+==== Endorsements ====
+{{Endorsements box|title=Ryan Stanford|colwidth=|list=;Organizations
+*[[Vote Common Good]]<ref>{{cite web |title=Candidates for Common Good |url=https://www.votecommongood.com/candidates-for-common-good-2026/ |website=votecommongood.com |access-date=20 February 2026}}</ref>}}
+
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 39th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Matt Lockett]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Ryan Stanford
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 40 ==
+=== Democratic primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Nima Kulkarni]], incumbent representative
+
+===== Eliminated in primary =====
+*Patrick Bryant Dunegan
+
+==== Results ====
+[[File:2026 Kentucky House of Representatives 40th district Democratic primary election results map by precinct.svg|thumb|200px|Results by precinct:
+{{collapsible list
+| title = {{legend|#8da9e2|Kulkarni}}
+| {{legend|#8da9e2|50–60%}}
+| {{legend|#678cd7|60–70%}}
+| {{legend|#4170cd|70–80%}}
+| {{legend|#3358a2|80–90%}}
+| {{legend|#244079|>90%}}
+}}
+]]
+{{Election box begin no change
+  |title      = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Nima Kulkarni]] (incumbent)
+  |votes      = 3,271
+  |percentage = 77.4
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Patrick Bryant Dunegan
+  |votes      = 954
+  |percentage = 22.6
+}}
+{{Election box total no change
+  |votes      = 4,225
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 40th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Nima Kulkarni]] (incumbent)
+  |party      = Democratic Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 41 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Mary Lou Marzian]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 41st House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Mary Lou Marzian]] (incumbent)
+  |party      = Democratic Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 42 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Joshua Watkins]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 42nd House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Joshua Watkins]] (incumbent)
+  |party      = Democratic Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 43 ==
+=== Democratic primary ===
+==== Candidates ====
+===== Nominee =====
+*Robert LeVertis Bell, public school teacher, candidate for this district in [[2022 Kentucky House of Representatives election|2022]], and candidate for the [[Louisville Metro Council]] in 2020
+
+===== Eliminated in primary =====
+*Joi McAtee
+
+==== Endorsements ====
+{{Endorsements box
+|title=Robert LeVertis Bell
+|colwidth=
+|list=
+;U.S. senators
+*[[Bernie Sanders]], [[Vermont]] (2007–present) ''(Independent)''<ref name=bernie>{{cite news |last=Corbett |first=Jessica|title='Building a Movement for the Future,' Bernie Sanders Endorses 61 State and Local Progressives |url=https://www.commondreams.org/news/bernie-sanders-endorsement|access-date=May 16, 2026 |work=Common Dreams |date=May 15, 2026}}</ref>
+;Organizations
+*Louisville [[Democratic Socialists of America]]<ref>{{cite web |title=LOUISVILLE DSA - Our Endorsed Candidates |url=https://www.dsalouisville.org/endorsements/our-endorsed-candidates |website=www.dsalouisville.org |access-date=8 February 2026}}</ref>
+}}
+
+==== Results ====
+[[File:2026 Kentucky House of Representatives 43rd district Democratic primary election results map by precinct.svg|thumb|200px|Results by precinct:
+{{collapsible list
+| title = {{legend|#8da9e2|Bell}}
+| {{legend|#8da9e2|50–60%}}
+| {{legend|#678cd7|60–70%}}
+| {{legend|#4170cd|70–80%}}
+| {{legend|#3358a2|80–90%}}
+}}
+{{collapsible list
+| title = {{legend|#73bc84|McAtee}}
+| {{legend|#73bc84|50–60%}}
+| {{legend|#008c21|70–80%}}
+}}
+{{collapsible list
+| title = {{legend|#80B3B3|Tie}}
+| {{legend|#80B3B3|50%}}
+}}
+]]
+{{Election box begin no change
+  |title      = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Robert LeVertis Bell
+  |votes      = 2,938
+  |percentage = 54.6
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Joi McAtee
+  |votes      = 2,447
+  |percentage = 45.4
+}}
+{{Election box total no change
+  |votes      = 5,385
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== Write-in candidates ===
+*Lisa Harris, candidate for [[mayor of Louisville]] in [[2026 Louisville mayoral election|2026]]
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 43rd House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Robert LeVertis Bell
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Write-in
+  |candidate  = Lisa Harris
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 44 ==
+=== Democratic primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Kenya Wade]]
+
+===== Eliminated in primary =====
+*[[Beverly Chester-Burton]], incumbent representative
+*Jesten S. Slaw, [[United States Army|U.S. Army]] [[Major (rank)|Major]]
+
+==== Results ====
+[[File:2026 Kentucky House of Representatives 44th district Democratic primary election results map by precinct.svg|thumb|200px|Results by precinct:
+{{collapsible list
+| title = {{legend|#8da9e2|Wade}}
+| {{legend|#b4c7ec|40–50%}}
+| {{legend|#8da9e2|50–60%}}
+}}
+{{collapsible list
+| title = {{legend|#73bc84|Chester-Burton}}
+| {{legend|#d6efdc|30–40%}}
+| {{legend|#a3d5af|40–50%}}
+| {{legend|#73bc84|50–60%}}
+| {{legend|#3fa457|60–70%}}
+}}
+{{collapsible list
+| title = {{legend|#80B3B3|Tie}}
+| {{legend|#ACCECE|40–50%}}
+}}
+]]
+{{Election box begin no change
+  |title      = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Kenya Wade]]
+  |votes      = 2,465
+  |percentage = 43.7
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Beverly Chester-Burton]] (incumbent)
+  |votes      = 2,460
+  |percentage = 43.6
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Jesten S. Slaw
+  |votes      = 711
+  |percentage = 12.6
+}}
+{{Election box total no change
+  |votes      = 5,636
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 44th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Kenya Wade]]
+  |party      = Democratic Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 45 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Adam Moore (politician)|Adam Moore]], incumbent representative
+
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Killian Timoney]], representative from the 45th district (2021–2025)
+
+===== Withdrawn =====
+*[[Jeff Thompson (Idaho politician)|Jeff Thompson]], member of the [[Idaho House of Representatives]] (2008–2018)<ref>{{Cite web |last=Horn |first=Austin |date=March 5, 2026 |title=Candidate dropout sets stage for key competitive Lexington House district |url=https://www.kentucky.com/news/politics-government/article314931614.html |access-date=March 5, 2026 |website=Lexington Herald-Leader}}</ref>
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 45th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Adam Moore (politician)|Adam Moore]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Killian Timoney]]
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 46 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Al Gentry (politician)|Al Gentry]], incumbent representative
+
+=== Republican primary ===
+==== Candidates ====
+*Brad Woolridge, [[Jefferson County, Kentucky|Jefferson County]] sheriff's office civilian instructor
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 46th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Al Gentry (politician)|Al Gentry]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Brad Woolridge
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 47 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Felicia Rabourn]], incumbent representative
+
+===== Eliminated in primary =====
+*Mark A. Gilkison, businessman and candidate for this district in [[2018 Kentucky House of Representatives election|2018]] and [[2024 Kentucky House of Representatives election|2024]]
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Felicia Rabourn]] (incumbent)
+  |votes      = 3,707
+  |percentage = 58.0
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Mark A. Gilkison
+  |votes      = 2,679
+  |percentage = 42.0
+}}
+{{Election box total no change
+  |votes      = 6,386
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 47th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Felicia Rabourn]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 48 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Ken Fleming (politician)|Ken Fleming]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+===== Nominee =====
+*Suhas Kulkarni, business owner and father of state representative [[Nima Kulkarni]]<ref>{{cite web |url=https://www.lpm.org/news/2026-01-09/immigrant-citizen-inspired-to-run-for-kentucky-office-not-the-time-to-sit-on-the-sidelines |title=Immigrant citizen inspired to run for Kentucky office: 'Not the time to sit on the sidelines' |date=January 9, 2026 |access-date=September 27, 2026 |website=[[Louisville Public Media]] |first1=Sylvia |last1=Goodman |first2=Joe |last2=Sonka}}</ref>
+
+===== Eliminated in primary =====
+*Nathan Bellows
+
+==== Results ====
+{{Election box begin no change
+  |title      = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Suhas Kulkarni
+  |votes      = 4,170
+  |percentage = 72.1
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Nathan Bellows
+  |votes      = 1,613
+  |percentage = 27.9
+}}
+{{Election box total no change
+  |votes      = 5,783
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 48th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Ken Fleming (politician)|Ken Fleming]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Suhas Kulkarni
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 49 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Thomas Huff]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 49th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Thomas Huff]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 50 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Candy Massaroni]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*J. D. Netherton
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 50th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Candy Massaroni]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = J. D. Netherton
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 51 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Michael Pollock (politician)|Michael Sarge Pollock]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 51st House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Michael Pollock (politician)|Michael "Sarge" Pollock]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 52 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Kevin Jones (Kentucky politician)|Kevin G. Jones]]
+
+===== Eliminated in primary =====
+*Michael Jonah Neal
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Kevin Jones (Kentucky politician)|Kevin G. Jones]]
+  |votes      = 5,429
+  |percentage = 65.0
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Michael Jonah Neal
+  |votes      = 2,922
+  |percentage = 35.0
+}}
+{{Election box total no change
+  |votes      = 8,351
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 52nd House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Kevin Jones (Kentucky politician)|Kevin G. Jones]]
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 53 ==
+=== Republican primary ===
+==== Candidates ====
+*[[James Tipton]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 53rd House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[James Allen Tipton]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 54 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Daniel Elliott (Kentucky politician)|Daniel Elliott]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 54th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Daniel Elliott (Kentucky politician)|Daniel B. Elliott]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 55 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Kim King (politician)|Kim King]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+===== Nominee =====
+*Katrina A. Sexton, member of the [[Burgin, Kentucky|Burgin]] Board of Education (2019–present) and the Burgin city council (2009–2011, 2017–2019) and candidate for this district in [[2024 Kentucky House of Representatives election|2024]]
+
+===== Eliminated in primary =====
+*Nathan Saucedo
+
+==== Results ====
+{{Election box begin no change
+  |title      = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Katrina A. Sexton
+  |votes      = 1,831
+  |percentage = 57.6
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Nathan Saucedo
+  |votes      = 1,347
+  |percentage = 42.4
+}}
+{{Election box total no change
+  |votes      = 3,178
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 55th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Kim King (politician)|Kim King]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Katrina A. Sexton
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 56 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Daniel Fister]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*David Graves
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 56th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Daniel A. Fister]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = David Graves
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 57 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Erika Hancock]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 57th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Erika Hancock]] (incumbent)
+  |party      = Democratic Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 58 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Jennifer Decker (politician)|Jennifer Decker]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Andrew Thomas Monarch
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 58th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Jennifer Decker (politician)|Jennifer Henson Decker]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Andrew Thomas Monarch
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 59 ==
+=== Republican primary ===
+==== Candidates ====
+*[[David W. Osborne]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+===== Nominee =====
+*Stephanie White
+
+===== Eliminated in primary =====
+*Pandora Sears
+
+==== Results ====
+{{Election box begin no change
+  |title      = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Stephanie White
+  |votes      = 2,635
+  |percentage = 80.5
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Pandora Sears
+  |votes      = 637
+  |percentage = 19.5
+}}
+{{Election box total no change
+  |votes      = 3,272
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 59th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[David W. Osborne]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Stephanie White
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 60 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Marianne Proctor]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Tracey Reid
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 60th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Marianne Proctor]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Tracey Reid
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 61 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Savannah Maddox]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 61st House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Savannah Maddox]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 62 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Tony Hampton]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Randy Jackson Simpkins
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 62nd House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Tony Hampton]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Randy Jackson Simpkins
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 63 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Cole Cuzick]]
+
+===== Eliminated in primary =====
+*[[Kim Banta]], incumbent representative
+*Seth Winslow Young
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Cole Cuzick]]
+  |votes      = 2,220
+  |percentage = 45.7
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Kim Banta]] (incumbent)
+  |votes      = 2,207
+  |percentage = 45.4
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Seth Winslow Young
+  |votes      = 435
+  |percentage = 8.9
+}}
+{{Election box total no change
+  |votes      = 4,862
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 63rd House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Cole Cuzick]]
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 64 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Kimberly Poore Moser]], incumbent representative
+
+===== Eliminated in primary =====
+*Scott Berger
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Kimberly Poore Moser]] (incumbent)
+  |votes      = 2,835
+  |percentage = 53.5
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Scott Berger
+  |votes      = 2,469
+  |percentage = 46.5
+}}
+{{Election box total no change
+  |votes      = 5,304
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Candidates ====
+===== Nominee =====
+*William Nick Whalen
+
+===== Eliminated in primary =====
+*Nicholas C. McHargue
+
+==== Results ====
+{{Election box begin no change
+  |title      = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = William Nick Whalen
+  |votes      = 1,400
+  |percentage = 63.9
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Nicholas C. McHargue
+  |votes      = 791
+  |percentage = 36.1
+}}
+{{Election box total no change
+  |votes      = 2,191
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 64th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Kimberly Poore Moser]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = William Nick Whalen
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 65 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Stephanie Dietz]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Aaron John Currin, candidate for this district in [[2024 Kentucky House of Representatives election|2024]]
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 65th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Stephanie A. Dietz]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Aaron John Currin
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 66 ==
+=== Republican primary ===
+==== Candidates ====
+*[[T. J. Roberts (politician)|T. J. Roberts]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Jason Ellis
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 66th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[T. J. Roberts (politician)|T. J. Roberts]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Jason Ellis
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 67 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Matt Lehman (Kentucky politician)|Matthew Lehman]], incumbent representative
+
+=== Republican primary ===
+==== Candidates ====
+*Terry Hatton, candidate for this district in [[2024 Kentucky House of Representatives election|2024]]
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 67th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Matt Lehman (Kentucky politician)|Matthew Lehman]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Terry Hatton
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 68 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Mike Clines]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Amy Amin
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 68th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Mike Clines]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Amy Amin
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 69 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Steven Doan]], incumbent representative
+
+===== Eliminated in primary =====
+*Jesse Foreman
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Steven Doan]] (incumbent)
+  |votes      = 2,727
+  |percentage = 78.2
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Jesse Foreman
+  |votes      = 758
+  |percentage = 21.8
+}}
+{{Election box total no change
+  |votes      = 3,485
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Candidates ====
+===== Nominee =====
+*Wilanne Stangel, candidate for this district in [[2024 Kentucky House of Representatives election|2024]]
+
+===== Eliminated in primary =====
+*Bryan G. Snapp
+
+==== Results ====
+{{Election box begin no change
+  |title      = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Wilanne Stangel
+  |votes      = 1,029
+  |percentage = 53.5
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Bryan G. Snapp
+  |votes      = 896
+  |percentage = 46.5
+}}
+{{Election box total no change
+  |votes      = 1,925
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 69th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Steven Doan]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Wilanne Stangel
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 70 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*Mike Fisher
+
+===== Eliminated in primary =====
+*Travis Huber, candidate for [[Judge/Executive]] of [[Mason County, Kentucky|Mason County]] in 2022
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Mike Fisher
+  |votes      = 3,020
+  |percentage = 57.9
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Travis Huber
+  |votes      = 2,196
+  |percentage = 42.1
+}}
+{{Election box total no change
+  |votes      = 5,216
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Candidates ====
+*Charlotte Harris, [[orthopedic surgeon]]
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 70th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Mike Fisher
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Charlotte Harris
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 71 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Josh Bray (politician)|Josh Bray]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 71st House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Josh Bray (politician)|Josh Bray]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 72 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Matthew Koch]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 72nd House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Matthew R. Koch]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 73 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*Daniel Konstantopoulos, [[Clark County, Kentucky|Clark County]] magistrate (2015–present)
+
+===== Eliminated in primary =====
+*[[Les Yates]], representative from the 73rd district (2019–2021) and [[judge/executive]] of [[Clark County, Kentucky|Clark County]] (2023–2026)<ref>{{Cite web |last=Staff |first=WKYT News |last2=Plank |first2=Jackson |date=2026-03-05 |title=Clark County Judge-Executive resigns |url=https://www.wkyt.com/2026/03/05/clark-county-judge-executive-resigns/ |access-date=2026-03-05 |website=WKYT |language=en}}</ref>
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Daniel Konstantopoulos
+  |votes      = 2,871
+  |percentage = 63.3
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Les Yates]]
+  |votes      = 1,667
+  |percentage = 36.7
+}}
+{{Election box total no change
+  |votes      = 4,538
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Candidates ====
+===== Nominee =====
+*Chelsea Kirk
+
+===== Eliminated in primary =====
+*Rory Houlihan, [[perennial candidate]]
+
+==== Results ====
+{{Election box begin no change
+  |title      = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Chelsea Kirk
+  |votes      = 2,226
+  |percentage = 61.8
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Rory Houlihan
+  |votes      = 1,377
+  |percentage = 38.2
+}}
+{{Election box total no change
+  |votes      = 3,603
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 73rd House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Daniel Konstantopoulos
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Chelsea Kirk
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 74 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*[[David Charles (American politician)|David F. Charles]], [[Montgomery County, Kentucky|Montgomery County]] Sheriff (2019–present)
+
+===== Eliminated in primary =====
+*Shannon Denniston, [[Libertarian Party (US)|Libertarian Party]] [[Montgomery County, Kentucky|Montgomery County]] magistrate (2015–present)
+*Aaron Williams
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[David Charles (American politician)|David F. Charles]]
+  |votes      = 3,224
+  |percentage = 65.5
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Shannon Denniston
+  |votes      = 1,098
+  |percentage = 22.3
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Aaron Williams
+  |votes      = 599
+  |percentage = 12.2
+}}
+{{Election box total no change
+  |votes      = 4,921
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 74th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[David Charles (American politician)|David F. Charles]]
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 75 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Lindsey Burke]], incumbent representative
+
+=== Republican primary ===
+==== Candidates ====
+*Jeff Forsyth
+
+=== Third-party candidates ===
+==== Kentucky Party ====
+*[[Geoff Young]]
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 75th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Lindsey Burke]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Jeff Forsyth
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Kentucky Party
+  |candidate  = [[Geoff Young|Geoffrey M. "Geoff" Young]]
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 76 ==
+=== Democratic primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Anne Gay Donworth]], incumbent representative
+
+===== Eliminated in primary =====
+*Jamie Palumbo, candidate for this district in [[2024 Kentucky House of Representatives election|2024]]
+
+==== Results ====
+{{Election box begin no change
+  |title      = Democratic primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Anne Gay Donworth]] (incumbent)
+  |votes      = 3,715
+  |percentage = 61.1
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Jamie Palumbo
+  |votes      = 2,366
+  |percentage = 38.9
+}}
+{{Election box total no change
+  |votes      = 6,081
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== Republican primary ===
+==== Candidates ====
+*Avram Phoenix Hicks
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 76th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Anne Gay Donworth]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Avram Phoenix Hicks
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 77 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[George Brown Jr. (Kentucky politician)|George Brown Jr.]], incumbent representative
+
+=== Republican primary ===
+==== Candidates ====
+*Jason Griffith, candidate for this district in [[2024 Kentucky House of Representatives election|2024]]
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 77th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[George Brown Jr. (Kentucky politician)|George A. Brown Jr.]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Jason Griffith
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 78 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Mark Hart (politician)|Mark Hart]], incumbent representative
+
+===== Eliminated in primary =====
+*Brandon N. Montano
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Mark Hart (politician)|Mark Hart]] (incumbent)
+  |votes      = 4,852
+  |percentage = 74.2
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Brandon N. Montano
+  |votes      = 1,683
+  |percentage = 25.8
+}}
+{{Election box total no change
+  |votes      = 6,535
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 78th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Mark Hart (politician)|Mark Hart]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 79 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Chad Aull]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 79th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Chad R. Aull]] (incumbent)
+  |party      = Democratic Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 80 ==
+=== Republican primary ===
+==== Candidates ====
+*[[David Meade]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Mary Russell
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 80th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[David Meade]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Mary Russell
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 81 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*[[Deanna Gordon]], incumbent representative
+
+===== Eliminated in primary =====
+*Andrew Simpson, candidate for [[Madison County, Kentucky|Madison County]] magistrate in 2022
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Deanna Frazier Gordon]] (incumbent)
+  |votes      = 3,212
+  |percentage = 65.6
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Andrew Simpson
+  |votes      = 1,682
+  |percentage = 34.4
+}}
+{{Election box total no change
+  |votes      = 4,894
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Candidates ====
+*Anthony Looney
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 81st House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Deanna Frazier Gordon]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Anthony Looney
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 82 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Nick Wilson (Survivor contestant)|Nick Wilson]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 82nd House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Nick Wilson (Survivor contestant)|Nick Wilson]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 83 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Josh Branscum]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 83rd House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Joshua Branscum]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 84 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Chris Fugate]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 84th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Chris Fugate]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 85 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Shane Baker]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 85th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[R. Shane Baker]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 86 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Tom Smith (Kentucky politician)|Tom Smith]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 86th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Tom Smith (Kentucky politician)|Tom O'Dell Smith]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 87 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Adam Bowling]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 87th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Adam Bowling]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 88 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Vanessa Grossl]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+===== Disqualified =====
+*Alisha Dawn Chaffin
+
+=== Independent candidates ===
+*L. Scott Miller
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 88th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Vanessa Grossl]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Independent politician
+  |candidate  = L. Scott Miller
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 89 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Timmy Truett]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 89th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Timmy Truett]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 90 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Derek Lewis (American politician)|Derek Lewis]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 90th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Derek Lewis (American politician)|Derek Lewis]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 91 ==
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*Darrell Billings, candidate for this district in [[2024 Kentucky House of Representatives election|2024]] and [[2022 Kentucky House of Representatives election|2022]]
+
+===== Eliminated in primary =====
+*Jeff Hensley
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Darrell Billings
+  |votes      = 2,881
+  |percentage = 50.9
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Jeff Hensley
+  |votes      = 2,783
+  |percentage = 49.1
+}}
+{{Election box total no change
+  |votes      = 5,664
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== Democratic primary ===
+==== Candidates ====
+*David Johnson
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 91st House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Darrell Billings
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = David Johnson
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 92 ==
+=== Republican primary ===
+==== Candidates ====
+*[[John Blanton]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 92nd House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[John Blanton]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 93 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Adrielle Camuel]], incumbent representative
+
+=== Republican primary ===
+==== Candidates ====
+*Hannah Beth Rivera
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 93rd House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Adrielle Camuel]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Hannah Beth Rivera
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 94 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Mitch Whitaker]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 94th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Mitchum Addison Whitaker]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 95 ==
+=== Democratic primary ===
+==== Candidates ====
+*[[Johnny Ray Turner]], senator from the [[Kentucky's 29th Senate district|29th district]] (2001–2021)
+
+=== Republican primary ===
+==== Candidates ====
+===== Nominee =====
+*Tanner Hesterberg, attorney and candidate for [[Kentucky's 29th Senate district]] in [[2024 Kentucky Senate election|2024]]<ref>{{Cite web |last=Hensley |first=Steve |date=December 17, 2025 |title=Attorney, former news anchor files for state representative |url=https://www.wymt.com/2025/12/17/attorney-former-news-anchor-files-state-representative/ |access-date=January 15, 2026 |website=[[WYMT-TV]]}}</ref>
+
+===== Eliminated in primary =====
+*Willie Crase Jr., candidate for [[Kentucky's 29th Senate district]] in [[2024 Kentucky Senate election|2024]] and Democratic nominee for [[County judge/executive|judge/executive]] of [[Floyd County, Kentucky|Floyd County]] in 2022<ref>{{Cite web |last=Hensley |first=Steve |date=December 18, 2025 |title=Pastor files to run for state representative |url=https://www.wymt.com/2025/12/18/pastor-files-run-state-representative/ |access-date=January 15, 2026 |website=[[WYMT-TV]]}}</ref>
+
+==== Results ====
+{{Election box begin no change
+  |title      = Republican primary results
+}}
+{{Election box winning candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Tanner Hesterberg
+  |votes      = 2,159
+  |percentage = 66.4
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Willie Crase Jr.
+  |votes      = 1,092
+  |percentage = 33.6
+}}
+{{Election box total no change
+  |votes      = 3,251
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 95th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = [[Johnny Ray Turner]]
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = Tanner Hesterberg
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 96 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Patrick Flannery (politician)|Patrick Flannery]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Pamela Lewis
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 96th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Patrick Flannery (politician)|Patrick Flannery]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Pamela Lewis
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 97 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Bobby McCool (politician)|Bobby McCool]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Rebekah D. Skaggs
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 97th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Bobby McCool (politician)|Bobby W. McCool]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Rebekah D. Skaggs
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 98 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Aaron Thompson (politician)|Aaron Thompson]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 98th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Aaron Thompson (politician)|Aaron Thompson]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 99 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Richard White (Kentucky politician)|Richard White]], incumbent representative
+
+=== Democratic primary ===
+==== Candidates ====
+*Iva Markicevic Daley, activist
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 99th House of Representatives district]] election
+}}
+{{Election box candidate with party link no change
+  |party      = Republican Party (United States)
+  |candidate  = [[Richard White (Kentucky politician)|Richard Lee White]] (incumbent)
+  |votes      = 
+  |percentage = 
+}}
+{{Election box candidate with party link no change
+  |party      = Democratic Party (United States)
+  |candidate  = Iva Markicevic Daley
+  |votes      = 
+  |percentage = 
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== District 100 ==
+=== Republican primary ===
+==== Candidates ====
+*[[Scott Sharp (politician)|Scott Sharp]], incumbent representative
+
+=== General election ===
+==== Results ====
+{{Election box begin no change
+  |title      = 2026 [[Kentucky's 100th House of Representatives district]] election
+}}
+{{Election box candidate unopposed with party link
+  |candidate  = [[Scott Sharp (politician)|Scott Sharp]] (incumbent)
+  |party      = Republican Party (United States)
+}}
+{{Election box total no change
+  |votes      = 
+  |percentage = 100.0
+}}
+{{Election box end}}
+
+== See also ==
+*[[2026 Kentucky elections]]
+**[[2026 Kentucky Senate election]]
+**[[2026 United States Senate election in Kentucky]]
+**[[2026 United States House of Representatives elections in Kentucky]]
+
+== References ==
+Candidate names throughout this article are those certified to appear on the primary or general election ballots.<ref>{{cite web |title=2026 Primary Election Candidates: Kentucky House of Representatives |url=https://web.sos.ky.gov/CandidateFilings/Default.aspx?id=12 |publisher=Kentucky Secretary of State |access-date=15 May 2026}}</ref><ref name=Candidates>{{cite web |last1=Pinski |first1=Hannah |title=Elections 2026: Meet the candidates for Kentucky state House, Senate seats |url=https://www.kentucky.com/news/politics-government/article314183062.html |publisher=[[Lexington Herald-Leader]] |access-date=February 7, 2026}}</ref>
+{{reflist}}
+
+{{2026 United States elections}}
+{{Elections in Kentucky footer}}
+
+[[Category:2026 state legislature elections in the United States|Kentucky House of Representatives]]
+[[Category:Kentucky House of Representatives elections]]
+[[Category:2026 Kentucky elections|House of Representatives]]
+[[Category:Long stubs with short prose]]
+
+{{Kentucky-election-stub}}

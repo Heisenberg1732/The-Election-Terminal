@@ -1,0 +1,14 @@
+# Data builders under ingestion/ -- run by hand or in CI, not part of the deployed image. Install with:
+#     pip install -r requirements-ingestion.txt -c constraints.txt
+-r requirements.txt
+lxml>=5.0
+pymupdf>=1.24
+mapbox-vector-tile>=2.0
+mercantile>=1.2
+topojson>=1.10
+svgpathtools>=1.6
+swemaps>=0.1
+# ingestion/fetch_bulgaria_cik.py (results.cik.bg refuses plain HTTP clients)
+playwright>=1.40
+# Optional photo background removal (ingestion/build_canada_province_leaders.py, process_scotland_candidate_photos.py): heavy ML stack, deliberately not
+# in the lock. Install ad hoc: pip install "rembg>=2.0.87"   (2.0.82 fixes GHSA-qr6x-7v33-6qmg; 2.0.87 is the first release that accepts Pillow 13)

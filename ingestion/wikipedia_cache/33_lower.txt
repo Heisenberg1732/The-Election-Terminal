@@ -1,0 +1,3349 @@
+<!-- title: 2026 New Hampshire House of Representatives election -->
+{{Short description|None}}
+{{Distinguish|2026 United States House of Representatives elections in New Hampshire}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 New Hampshire House of Representatives election
+| country = New Hampshire
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 New Hampshire House of Representatives election
+| previous_year = 2024
+| next_election = 2028 New Hampshire House of Representatives election
+| next_year = 2028
+| seats_for_election = All 400 seats in the [[New Hampshire House of Representatives]]
+| majority_seats = 201
+| election_date = November 3, 2026
+| leader1 = [[Sherman Packard]]
+| party1 = Republican Party (United States)
+| leaders_seat1 = Rockingham 16
+| last_election1 = '''222'''
+| seats_before1 = '''220'''
+| seats_needed1 = {{steady}}
+| seats_after1 = 
+| seat_change1 = 
+| leader2 = [[Alexis Simpson]]
+| party2 = Democratic Party (United States)
+| leaders_seat2 = Rockingham 33
+| last_election2 = 178
+| seats_before2 = 179
+| seats_needed2 = {{gain}} 22
+| seats_after2 = 
+| seat_change2 = 
+| map_image = 2026 New Hampshire State House election.svg
+| map_size = 360px
+| map_caption = {{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring}}<br />{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}} 
+| title = [[Speaker of the New Hampshire House of Representatives|Speaker]]
+| before_election = [[Sherman Packard]]
+| before_party = [[New Hampshire Republican Party|Republican]]
+| after_election = 
+| after_party = 
+}}
+{{Elections in New Hampshire sidebar}}
+The '''2026 New Hampshire House of Representatives election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect all 400 members of the [[New Hampshire House of Representatives]] to serve a two-year term.<ref>{{Cite web |title=New Hampshire House of Representatives elections, 2026 |url=https://ballotpedia.org/New_Hampshire_House_of_Representatives_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref>
+
+== Background ==
+In the [[2024 New Hampshire House of Representatives election]], Republicans picked up 21 seats, expanding their narrow one-seat majority.<ref>{{Cite web |last=Rogers |first=Josh |date=2024-11-06 |title=NH Republicans claim big State House wins and strengthen majorities in House and Senate |url=https://www.nhpr.org/nh-news/2024-11-06/nh-republicans-claim-big-state-house-wins-and-strengthen-majorities-in-house-and-senate |access-date=2025-08-10 |website=New Hampshire Public Radio |language=en}}</ref>
+
+==Retirements==
+===Democratic===
+* [[Strafford County, New Hampshire|Strafford]] 4th: [[Heath Howard]] is retiring to [[2026 United States House of Representatives elections in New Hampshire|run for U.S. house]].<ref>{{Cite web |date=2025-07-30 |title=First on WMUR: New Democratic candidate joins race for Congress in New Hampshire's 1st District |url=https://www.wmur.com/article/candidate-race-congress-new-hampshire-first-district-heath-howard/65549084 |access-date=2025-07-30 |website=[[WMUR-TV]] |language=en}}</ref>
+
+===Republican===
+* [[Hillsborough County, New Hampshire|Hillsborough]] 26th: [[Brian Cole (politician)|Brian Cole]] is retiring to [[2026 United States House of Representatives elections in New Hampshire|run for U.S. house]]<ref name=cole>{{Cite web |last=Graham |first=Michael |date=2025-08-05 |title=Manchester Republican Cole Enters NH-01 Primary |url=https://nhjournal.com/manchester-republican-cole-enters-nh-01-primary/ |access-date=2025-08-05 |website=NH Journal |language=en-US}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Tossup}}
+| January 22, 2026
+|}
+
+==Generic ballot polling==
+{| class="wikitable" style="font-size:90%;text-align:center;"
+|- valign="bottom"
+!Poll source
+!Date(s)<br />administered
+!Sample<br />size{{efn|name="Key"|Key:<br />A – all adults<br />RV – registered voters<br />LV – likely voters<br />V – unclear}}
+!Margin<br />of error
+! style="width:100px;" |Republican
+! style="width:100px;" |Democratic
+! Other
+! Undecided
+|-
+|style="text-align:left;"|[[University of New Hampshire]]<ref>{{cite web |title=Pappas Opens Narrow Lead Over Sununu in New Hampshire Senate Race, Race for Governor Tightens 9/24/2026 |url=https://scholars.unh.edu/survey_center_polls/1005/ |publisher=[[University of New Hampshire]] |access-date=September 25, 2026 |date=September 24, 2026}}</ref>
+|September 17–21, 2026
+|1,418 (LV)
+|±&nbsp;2.6%
+|39%
+|{{party shading/Democratic}}|'''49%'''
+|7%{{Efn|"Some Democrats, Some Republicans" with 7%}}
+|5%
+|}
+
+==Summary of results by district==
+† - Incumbent not seeking re-election 
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! colspan="2" | District !! Incumbent !! colspan="2" | Party !! colspan="2" | District !! Elected Representative !! colspan="2" | Outcome
+|-
+| rowspan=18|[[Belknap County, New Hampshire|Belknap]]
+|1
+| [[Tom Ploszaj]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=18|Belknap
+|1
+| TBD
+|
+|
+|-
+| rowspan="2" | 2
+| [[Matthew Coker]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan="2" | 2
+| TBD
+|
+|
+|-
+| [[Matthew Lunney]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| TBD
+|
+|
+|-
+|3
+| [[Juliet Harvey-Bolia]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|3
+| TBD
+|
+|
+|-
+|4
+| [[Travis Toner]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|4
+|TBD
+|
+|
+|-
+| rowspan=4| 5
+| [[Mike Bordes]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=4| 5
+|TBD
+|
+|
+|-
+| [[Sheri Minor]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Steven Bogert]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Charlie St. Clair]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan="4" |6
+| [[Harry Bean]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan="4" |6
+|TBD
+|
+|
+|-
+| [[Russell Dumais]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[David Nagel (politician)|David Nagel]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem{{Efn|Nagel [[Party switching in the United States|switched parties]] in February 2026<ref>{{Cite web |last=Perry |first=Gabriel |date=2026-02-04 |title=Rep. David Nagel switches party affiliation to Democrat |url=https://www.laconiadailysun.com/news/elections/rep-david-nagel-switches-party-affiliation-to-democrat/article_397c1cdf-c782-46ac-a764-b8250846ccbc.html |access-date=2026-02-11 |website=The Laconia Daily Sun |language=en}}</ref>}}
+|TBD
+|
+|
+|-
+| [[Glen Aldrich]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan="3" |7
+| [[Peter Varney]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan="3" |7
+|TBD
+|
+|
+|-
+| [[Paul Terry (New Hampshire politician)|Paul Terry]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Barbara Comtois]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan="2" | 8
+| [[Douglas Trottier]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan="2" | 8
+|TBD
+|
+|
+|-
+| [[Lisa Freeman (politician)|Lisa Freeman]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|colspan=10|
+|-
+| rowspan=15|[[Carroll County, New Hampshire|Carroll]]
+| rowspan="3" | 1
+| [[Stephen Woodcock (politician)|Stephen Woodcock]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=15|Carroll
+| rowspan="3" | 1
+| TBD
+|
+|
+|-
+| [[David Paige (New Hampshire politician)|David Paige]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| TBD
+|
+|
+|-
+| [[Thomas Buco]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| TBD
+|
+|
+|-
+| rowspan="2" |2
+| [[Anita Burroughs]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan="2" |2
+| TBD
+|
+|
+|-
+| [[Chris McAleer]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| TBD
+|
+|
+|-
+| rowspan="2" |3
+| [[Karel Crawford]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan="2" |3
+| TBD
+|
+|
+|-
+| [[Joseph Hamblen]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| TBD
+|
+|
+|-
+| rowspan="2" |4
+| [[Lino Avellani]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan="2" |4
+| TBD
+|
+|
+|-
+| [[Mike Belcher]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| TBD
+|
+|
+|-
+|5
+| [[Jonathan Smith (politician)|Jonathan Smith]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|5
+|TBD
+|
+|
+|-
+| rowspan=2| 6
+| [[Katy Peternel]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 6
+|TBD
+|
+|
+|-
+| [[John MacDonald (New Hampshire politician)|John MacDonald]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 7
+| [[Bobbi Boudman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|7
+|TBD
+|
+|
+|-
+| rowspan=2| 8
+| [[Richard Brown (New Hampshire politician)|Richard Brown]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 8
+|TBD
+|
+|
+|-
+| [[Brian R. Taylor]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|colspan=10|
+|-
+| rowspan="22" |[[Cheshire County, New Hampshire|Cheshire]]
+|1
+| [[Dylan Germana]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=22| Cheshire
+|1
+|TBD
+|
+|
+|-
+| 2
+| [[Dru Fox]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|2
+|TBD
+|
+|
+|-
+| 3
+| [[Philip Jones (New Hampshire politician)|Philip Jones]] 
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|3
+|TBD
+|
+|
+|-
+| 4
+|[[Jodi Newell]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+| Dem
+|4
+|TBD
+|
+|
+|-
+|5
+| [[Lucy Weber]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|5
+|TBD
+|
+|
+|-
+| rowspan=2| 6
+| [[Paul Berch]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 6
+|TBD
+|
+|
+|-
+| [[Cathryn Harvey]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| 7
+| [[Terri O'Rorke]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|7
+|TBD
+|
+|
+|-
+| 8
+| [[Lucius Parshall]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|8
+|TBD
+|
+|
+|-
+| 9
+| [[Rich Nalevanko]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|9
+|TBD
+|
+|
+|-
+| rowspan=2| 10
+| [[Barrett Faulkner]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 10
+|TBD
+|
+|
+|-
+| [[Sly Karasinski]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 11
+| [[Denis Murphy (American politician)|Denis Murphy]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|11
+|TBD
+|
+|
+|-
+| 12
+| [[Dick Thackston]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 12
+| TBD
+|
+|
+|-
+| 13
+| [[Richard Ames (New Hampshire politician)|Richard Ames]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 13
+| TBD
+|
+|
+|-
+| 14
+| [[John B. Hunt]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 14
+| TBD
+|
+|
+|-
+| rowspan=2| 15
+| [[Samantha Jacobs]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 15
+| TBD
+|
+|
+|-
+| [[Nicholas Germana]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| TBD
+|
+|
+|-
+| 16
+| [[James Gruber (politician)|James Gruber]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 16
+| TBD
+|
+|
+|-
+| 17
+| [[Jennifer Rhodes (politician)|Jennifer Rhodes]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 17
+| TBD
+|
+|
+|-
+| rowspan=2| 18
+| [[Jim Qualey]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 18
+| TBD
+|
+|
+|-
+| [[Rita Mattson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| TBD
+|
+|
+|-
+| colspan=10|
+|-
+| rowspan="9" |[[Coös County, New Hampshire|Coös]]
+| rowspan=2| 1
+| [[Sean Durkin (politician)|Sean Durkin]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan="9" | Coös
+| rowspan=2| 1
+| TBD
+|
+|
+|-
+| [[James Tierney Jr.]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| TBD
+|
+|
+|-
+| 2
+| [[Arnold Davis (politician)|Arnold Davis]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 2
+| TBD
+|
+|
+|-
+| 3
+| [[Mike Ouellet]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 3
+| TBD
+|
+|
+|-
+| 4
+| [[Seth King (politician)|Seth King]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 4
+| TBD
+|
+|
+|-
+| rowspan=2| 5
+| [[Marc Tremblay (politician)|Marc Tremblay]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 5
+| TBD
+|
+|
+|-
+| [[Pete Morency]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 6
+| [[Michael Murphy (New Hampshire politician)|Michael Murphy]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 6
+| TBD
+|
+|
+|-
+| 7
+| [[Lori Korzen]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 7
+| TBD
+|
+|
+|-
+|colspan=10|
+|-
+| rowspan="26" |[[Grafton County, New Hampshire|Grafton]]
+| rowspan="3" |1
+| [[Joseph Barton (New Hampshire politician)|Joseph Barton]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=26| Grafton
+| rowspan=3| 1
+|TBD
+|
+|
+|-
+| [[Darrell Louis]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Calvin Beaulier]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|2
+| [[Jared Sullivan]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|2
+|TBD
+|
+|
+|-
+|3
+| [[Jerry Stringham]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|3
+|TBD
+|
+|
+|-
+|4
+| [[Heather Baldwin]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|4
+|TBD
+|
+|
+|-
+| rowspan=2|5
+| [[Rick Ladd]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2|5
+|TBD
+|
+|
+|-
+| [[Marie Louise Bjelobrk]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 6
+| [[Linda Franz]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|6
+|TBD
+|
+|
+|-
+| 7
+| [[Janet Lucas (politician)|Janet Lucas]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|7
+|TBD
+|
+|
+|-
+| rowspan=3|8
+| [[Sallie Fellows]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3|8
+|TBD
+|
+|
+|-
+| [[Peter Lovett]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Bill Bolton (politician)|Bill Bolton]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| 9
+| [[Thomas Oppel]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|9
+|TBD
+|
+|
+|-
+| 10
+| [[John Sellers (New Hampshire politician)|John Sellers]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|10
+|TBD
+|
+|
+|-
+| 11
+| [[Lex Berezhny]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|11
+|TBD
+|
+|
+|-
+| rowspan=4| 12
+| [[Mary Hakken-Phillips]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=4| 12
+|TBD
+|
+|
+|-
+| [[Russell Muirhead]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Ellen Rockmore]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Terry Spahr]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| 13
+| [[Laurel Stavis]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|13
+|TBD
+|
+|
+|-
+| 14
+| [[George Sykes (New Hampshire politician)|George Sykes]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|14
+|TBD
+|
+|
+|-
+| 15
+| [[Thomas H. Cormen]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|15
+|TBD
+|
+|
+|-
+| 16
+| [[David Fracht]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|16
+|TBD
+|
+|
+|-
+| 17
+| [[Susan Almy]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|17
+|TBD
+|
+|
+|-
+| 18
+| [[Donald McFarlane]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|18
+|TBD
+|
+|
+|-
+|colspan=10|
+|-
+|rowspan=123|[[Hillsborough County, New Hampshire|Hillsborough]]
+| rowspan="4" |1
+|[[Jeffrey Tenczar]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=123| Hillsborough
+| rowspan=4|1
+|TBD
+|
+|
+|-
+|[[Sandra Panek]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Tom Mannion (politician)|Tom Mannion]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Tim Mannion]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=7| 2
+|[[Catherine Rombeau]] 
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=7| 2
+|TBD
+|
+|
+|-
+|[[Brian Labrie]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Kristin Noble]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Ted Gorski]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[John Schneller (politician)|John Schneller]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Loren Foxx]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Linda Gould]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=3|3
+|[[Paige Beauchemin]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3|3
+|TBD
+|
+|
+|-
+|[[Fred Davis Jr.]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Marc Plamondon]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=3|4
+|[[Sue Newman (politician)|Sue Newman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3|4
+|TBD
+|
+|
+|-
+|[[Linda Ryan (politician)|Linda Ryan]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Ray Newman (politician)|Ray Newman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=3|5
+|[[Heather Raymond]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3|5
+|TBD
+|
+|
+|-
+|[[Susan Elberger]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Dale Swanson (politician)|Dale Swanson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=3|6
+|[[Lee Ann Kluger]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3|6
+|TBD
+|
+|
+|-
+|[[Carry Spier]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Suzanne Vail]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=3|7
+|[[Alicia Gregg]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3|7
+|TBD
+|
+|
+|-
+|[[Louis Juris]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Catherine Sofikitis]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=3|8
+|[[Kevin Scully (New Hampshire politician)|Kevin Scully]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=3|8
+|TBD
+|
+|
+|-
+|[[Christal Lloyd]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Efstathia Booras]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=3|9
+|[[William Dolan]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3|9
+|TBD
+|
+|
+|-
+|[[Santosh Salvi]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Sanjeev Manohar]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=3|10
+|[[Linda Harriott-Gathright]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3|10
+|TBD
+|
+|
+|-
+|[[Marty Jack]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Bill Ohm]]
+| style="background:{{party color|Republican Party (United States)}};" |
+|Rep
+|TBD
+|
+|
+|-
+| rowspan=3| 11
+|[[Manoj Chourasia]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3| 11
+|TBD
+|
+|
+|-
+|[[Will Darby]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Laura Telerski]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=8|12
+|[[Maureen Mooney]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=8|12
+|TBD
+|
+|
+|-
+|[[Julie Miles]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Jeanine Notter]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Adam Presa]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Nancy Murphy]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[William Boyd III]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Rosemarie Rung]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Wendy Thomas (politician)|Wendy Thomas]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=6| 13
+|[[Cathy Kenny (politician)|Cathy Kenny]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=6| 13
+|TBD
+|
+|
+|-
+|[[Dillon Dumont]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Andrew Prout]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Jordan Ulery]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Robert Wherry (politician)|Robert Wherry]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Jeremy Slottje]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2| 14
+|[[Richard Lascelles]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 14
+|TBD
+|
+|
+|-
+|[[Raymond Peeples]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan="2" | 15
+|[[Mark McLean (politician)|Mark McLean]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan="2" | 15
+|TBD
+|
+|
+|-
+|[[Mark Proulx]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2| 16
+|[[Larry Gagne]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 16
+|TBD
+|
+|
+|-
+|[[Dan Bergeron]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=2| 17
+|[[Linda DiSilvestro]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 17
+|TBD
+|
+|
+|-
+|[[David Preece (politician)|David Preece]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=2|18
+|[[Jessica Grill]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2|18
+|TBD
+|
+|
+|-
+|[[Steven Kesselring]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2|19
+|[[Matt Drew]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2|19
+|TBD
+|
+|
+|-
+|[[Suzanne Chretien]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=2| 20
+|[[Alissandra Murray]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 20
+|TBD
+|
+|
+|-
+|[[Pierre Dupont (New Hampshire politician)|Pierre Dupont]] 
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2| 21
+|[[Christine Seibert]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 21
+|TBD
+|
+|
+|-
+|[[Matthew Wilhelm]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=2| 22
+|[[Patricia Cornell]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 22
+|TBD
+|
+|
+|-
+|[[Nicole Leapley]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=2| 23
+|[[Mary Ngwanda Georges]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 23
+|TBD
+|
+|
+|-
+|[[Jean Jeudy]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=2| 24
+|[[Christopher Herbert (politician)|Christopher Herbert]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 24
+|TBD
+|
+|
+|-
+|[[Donald Bouchard (politician)|Donald Bouchard]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=2| 25
+|[[Kathleen Paquette]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 25
+|TBD
+|
+|
+|-
+|[[Kathy Staub]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=2| 26
+|[[Brian Cole (politician)|Brian Cole]] †
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 26
+|TBD
+|
+|
+|-
+|[[Patrick Long (Hillsborough, New Hampshire, politician)|Patrick Long]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| 27
+|[[Mary Murphy (New Hampshire politician)|Mary Murphy]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|27
+|TBD
+|
+|
+|-
+| rowspan=2| 28
+|[[Keith Erf]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 28
+|TBD
+|
+|
+|-
+|[[Travis Corcoran]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=4| 29
+|[[Joe Alexander Jr.|Joe Alexander]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=4| 29
+|TBD
+|
+|
+|-
+|[[Sherri Reinfurt]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Sheila Seidel]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Henry Giasson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=3| 30
+|[[Jim Creighton (politician)|Jim Creighton]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=3| 30
+|TBD
+|
+|
+|-
+|[[Riché Colcombe]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Jim Fedolfi]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 31
+|[[Molly Howard]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|31
+|TBD
+|
+|
+|-
+| rowspan=3| 32
+|[[Diane Kelley]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=3| 32
+|TBD
+|
+|
+|-
+|[[Jim Kofalt]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Shane Sirois]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2| 33
+|[[Peter Leishman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 33
+|TBD
+|
+|
+|-
+|[[Jonah Wheeler]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=3| 34
+|[[Stephanie Grund]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3| 34
+|TBD
+|
+|
+|-
+|[[Daniel LeClerc]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Daniel Veilleux]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan="2" | 35
+|[[Liz Barbour]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan="2" | 35
+|TBD
+|
+|
+|-
+|[[Kat McGhee]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=2| 36
+|[[Diane Pauer]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 36
+|TBD
+|
+|
+|-
+|[[John Suiter]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 37
+|[[Megan Murray (politician)|Megan Murray]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 37
+|TBD
+|
+|
+|-
+| rowspan="2" | 38
+|[[Kimberly Rice]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan="2" | 38
+|TBD
+|
+|
+|-
+|[[Ralph Boehm]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2| 39
+|[[Mark Warden]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 39
+|TBD
+|
+|
+|-
+|[[Jonathan Morton]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=4| 40
+|[[Erin Kerwin]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=4| 40
+|TBD
+|
+|
+|-
+|[[Mark MacKenzie]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Trinidad Tellez]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Suraj Budathoki]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=3| 41
+|[[Tim Hartnett]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3| 41
+|TBD
+|
+|
+|-
+|[[Karen Hegner]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+|[[Lily Foss]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=3| 42
+|[[Keith Ammon]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=3| 42
+|TBD
+|
+|
+|-
+|[[Lisa Post (politician)|Lisa Post]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Gerald Griffin (politician)|Gerald Griffin]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan="4" |43
+|[[Peter Petrigno]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan="4" |43
+|TBD
+|
+|
+|-
+|[[Vanessa Sheehan]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Gary L. Daniels|Gary Daniels]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[Paul Dargie]] 
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=2| 44
+|[[Lisa Mazur]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 44
+|TBD
+|
+|
+|-
+|[[Ross Berry]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|45
+|[[Jack Flanagan (New Hampshire politician)|Jack Flanagan]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Rep
+|45
+|TBD
+|
+|
+|-
+|colspan=10|
+|-
+| rowspan=45| [[Merrimack County, New Hampshire|Merrimack]]
+| 1
+| [[Ricky Devoid]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=45| Merrimack
+| 1
+| TBD
+|
+|
+|-
+| 2
+| [[Gregory Hill (politician)|Gregory Hill]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|2
+|TBD
+|
+|
+|-
+| rowspan=2| 3
+| [[Bryan Morse (politician)|Bryan Morse]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 3
+|TBD
+|
+|
+|-
+| [[Ernesto Gonzalez (politician)|Ernesto Gonzalez]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2| 4
+| [[Jose Cambrils]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 4
+|TBD
+|
+|
+|-
+| [[Michael Moffett (politician)|Michael Moffett]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2| 5
+| [[Louise Andrus]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 5
+|TBD
+|
+|
+|-
+| [[Deborah Aylward]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 6
+| [[Tom Schamberg]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 6
+|TBD
+|
+|
+|-
+| rowspan=2| 7
+| [[Karen Ebel]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 7
+|TBD
+|
+|
+|-
+| [[Gregory Sargent]] 
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=3| 8
+| [[Tony Caplan]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3| 8
+|TBD
+|
+|
+|-
+| [[Eileen Kelly (politician)|Eileen Kelly]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Stephanie Payeur]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=4| 9
+| [[Eleana Colby]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=4| 9
+|TBD
+|
+|
+|-
+| [[Muriel Hall]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[David Luneau]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[James Newsom]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=4| 10
+| [[Thomas Walsh (New Hampshire politician)|Thomas Walsh]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=4| 10
+|TBD
+|
+|
+|-
+| [[John Leavitt (politician)|John Leavitt]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Stephen Boyd (New Hampshire politician)|Stephen Boyd]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Yury Polozov]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 11
+| [[Matthew Pitaro]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 11
+|TBD
+|
+|
+|-
+| rowspan=2| 12
+| [[Peter Mehegan]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 12
+|TBD
+|
+|
+|-
+| [[Brian Seaworth]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2| 13
+| [[Clayton Wood]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 13
+|TBD
+|
+|
+|-
+| [[Cyril Aures]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 14
+| [[Dan McGuire]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 14
+|TBD
+|
+|
+|-
+| 15
+| [[Tracy Bricchi]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|15
+|TBD
+|
+|
+|-
+| 16
+| [[Connie Lane (politician)|Connie Lane]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 16
+|TBD
+|
+|
+|-
+| 17
+| [[Beth Richards]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 17
+|TBD
+|
+|
+|-
+| 18
+| [[James MacKay (New Hampshire politician)|James MacKay]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 18
+|TBD
+|
+|
+|-
+| 19
+| [[Mary Jane Wallner]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 19
+|TBD
+|
+|
+|-
+| 20
+| [[Eric Gallager]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 20
+|TBD
+|
+|
+|-
+| 21
+| [[Timothy Soucy]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 21
+|TBD
+|
+|
+|-
+| 22
+| [[James Leon Roesener]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 22
+|TBD
+|
+|
+|-
+| 23
+| [[Merryl Gibbs]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 23
+|TBD
+|
+|
+|-
+| 24
+| [[Matthew Hicks]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 24
+|TBD
+|
+|
+|-
+| 25
+| [[James Thibualt]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 25
+|TBD
+|
+|
+|-
+| 26
+| [[Alvin See]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 26
+|TBD
+|
+|
+|-
+| rowspan=2| 27
+| [[Carol McGuire]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 27
+|TBD
+|
+|
+|-
+| [[Ray Plante]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 28
+| [[Jim Snodgrass]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 28
+|TBD
+|
+|
+|-
+| 29
+| [[Kris Schultz]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 29
+|TBD
+|
+|
+|-
+| 30
+| [[Gary Woods (politician)|Gary Woods]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 30
+|TBD
+|
+|
+|-
+|colspan=10|
+|-
+| rowspan=91|[[Rockingham County, New Hampshire|Rockingham]]
+| rowspan="3" | 1
+| [[Scott Bryer]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=91|Rockingham
+| rowspan="3" | 1
+|TBD
+|
+|
+|-
+| [[James Guzofski]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Paul Tudor]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan="3" |2
+| [[Jason Osborne (politician)|Jason Osborne]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan="3" |2
+|TBD
+|
+|
+|-
+| [[James Spillane]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Kevin Verville]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|3
+| [[Oliver Ford (politician)|Oliver Ford]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|3
+|TBD
+|
+|
+|-
+| rowspan=3| 4
+| [[Mike Drago]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=3| 4
+|TBD
+|
+|
+|-
+| [[Brian Nadeau]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Cindy Bennett]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2| 5
+| [[Mark Vallone]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 5
+|TBD
+|
+|
+|-
+| [[Michael Vose]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 6
+| [[Eric Turer]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 6
+|TBD
+|
+|
+|-
+| 7
+| [[Laurence Miner]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 7
+|TBD
+|
+|
+|-
+| 8
+| [[Sayra DeVito]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 8
+|TBD
+|
+|
+|-
+| rowspan=2| 9
+| [[Donald Selby]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 9
+|TBD
+|
+|
+|-
+| [[Vicki Wilson (politician)|Vicki Wilson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=3| 10
+| [[Michael Cahill (New Hampshire politician)|Michael Cahill]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3| 10
+|TBD
+|
+|
+|-
+| [[Ellen Read]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Toni Weinstein]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=4| 11
+| [[Julie Gilman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=4| 11
+|TBD
+|
+|
+|-
+| [[Mark Paige]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Gaby Grossman]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Linda Haskins]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=2| 12
+| [[Allison Knab]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 12
+|TBD
+|
+|
+|-
+| [[Zoe Manos]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=10| 13
+| [[David Love (politician)|David Love]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=10| 13
+|TBD
+|
+|
+|-
+| [[Jodi Nelson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Erica Layon]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Phyllis Katsakiores]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Charles Foote (New Hampshire politician)|Charles Foote]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[John Potucek (New Hampshire politician)|John Potucek]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Katherine Prudhomme O'Brien]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Stephen Pearson (politician)|Stephen Pearson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[David Milz]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Richard Tripp]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2| 14
+| [[Kenneth Weyler]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 14
+|TBD
+|
+|
+|-
+| [[Pam Brown (New Hampshire politician)|Pam Brown]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2|15
+| [[Joseph Guthrie (politician)|Joseph Guthrie]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2|15
+|TBD
+|
+|
+|-
+| [[Lilli Walsh]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=7| 16
+| [[Kristine Perez]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=7| 16
+|TBD
+|
+|
+|-
+| [[David Lundgren]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Tom Dolan (politician)|Tom Dolan]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Ron Dunn (politician)|Ron Dunn]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Douglas Thomas (New Hampshire politician)|Douglas Thomas]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Sherman Packard]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Wayne MacDonald]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=4| 17
+| [[Charles McMahon (politician)|Charles McMahon]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=4| 17
+|TBD
+|
+|
+|-
+| [[Katelyn Kuttab]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Daniel Popovici-Muller]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Robert J. Lynn (New Hampshire judge)|Robert Lynn]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2| 18
+| [[Debra DeSimone]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 18
+|TBD
+|
+|
+|-
+| [[Jay Markell]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 19
+| [[Susan Porcelli]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 19
+|TBD
+|
+|
+|-
+| rowspan=3| 20
+| [[Robert Harb]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=3| 20
+|TBD
+|
+|
+|-
+| [[Charles Melvin (politician)|Charles Melvin]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[James Summers (American politician)|James Summers]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 21
+| [[Jennifer Mandelbaum]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 21
+|TBD
+|
+|
+|-
+| 22
+| [[Kate Murray (New Hampshire politician)|Kate Murray]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 22
+|TBD
+|
+|
+|-
+| 23
+| [[Jim Maggiore]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 23
+|TBD
+|
+|
+|-
+| rowspan=2| 24
+| [[Jaci Grote]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 24
+|TBD
+|
+|
+|-
+| [[Dennis Malloy]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=9|25
+| [[Joseph Sweeney (American politician)|Joseph Sweeney]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=9|25
+|TBD
+|
+|
+|-
+| [[Fred Doucette]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Lorie Ball]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Tanya Donnelly (politician)|Tanya Donnelly]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[John Janigian]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+|[[John Sytek]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Valerie McDonnell]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Susan Vandecasteele]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Dennis Mannion (politician)|Dennis Mannion]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 26
+| [[Buzz Scherr]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 26
+|TBD
+|
+|
+|-
+| 27
+| [[Gerry Ward (politician)|Gerry Ward]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 27
+|TBD
+|
+|
+|-
+| 28
+| [[Carrie Sorensen]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 28
+|TBD
+|
+|
+|-
+| rowspan=4| 29
+| [[Chris Muns]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=4| 29
+|TBD
+|
+|
+|-
+| [[Nicholas Bridle]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Mike Edgar]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Erica de Vries]] 
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=2| 30
+| [[Aboul Khan]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 30
+|TBD
+|
+|
+|-
+| [[Matt Sabourin]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=2| 31
+| [[Jess Edwards]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=2| 31
+|TBD
+|
+|
+|-
+| [[Terry Roy]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 32
+| [[Melissa Litchfield]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 32
+|TBD
+|
+|
+|-
+| 33
+| [[Alexis Simpson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 33
+|TBD
+|
+|
+|-
+| 34
+| [[Mark Pearson (American politician)|Mark Pearson]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 34
+|TBD
+|
+|
+|-
+| 35
+| [[Julius Soti]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 35
+|TBD
+|
+|
+|-
+| 36
+| [[JD Bernardy]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 36
+|TBD
+|
+|
+|-
+| 37
+| [[David Meuse]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 37
+|TBD
+|
+|
+|-
+| 38
+| [[Peggy Balboni]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 38
+|TBD
+|
+|
+|-
+| 39
+| [[Ned Raynolds]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 39
+|TBD
+|
+|
+|-
+| 40
+| [[Linda McGrath]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 40
+|TBD
+|
+|
+|-
+|colspan=10|
+|-
+|rowspan=38| [[Strafford County, New Hampshire|Strafford]]
+| rowspan=2| 1
+| [[Susan DeLemus]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=38| Strafford
+| rowspan=2| 1
+|TBD
+|
+|
+|-
+| [[Robley Hall]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| rowspan=3|2
+| [[Glenn Bailey]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=3|2
+|TBD
+|
+|
+|-
+| [[Michael Granger (politician)|Michael Granger]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Claudine Burnham]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 3
+| [[Susan DeRoy]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 3
+|TBD
+|
+|
+|-
+| rowspan=3| 4
+| [[Len Turcotte]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Dem
+| rowspan=3| 4
+|TBD
+|
+|
+|-
+| [[Cassandra Levesque]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Heath Howard]] †
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 5
+| [[Thomas Kaczynski Jr.]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 5
+|TBD
+|
+|
+|-
+| 6
+| [[Denise DeDe-Poulin]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 6
+|TBD
+|
+|
+|-
+| 7
+| [[Aidan Ankarberg]]
+| style="background:{{party color|Independent}};"|
+| Ind{{efn|Ankarber [[Party switching in the United States|switched parties]] in December 2024.}}
+| 7
+|TBD
+|
+|
+|-
+| 8
+| [[Samuel Farrington]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 8
+|TBD
+|
+|
+|-
+| 9
+| [[Amy Malone]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 9
+|TBD
+|
+|
+|-
+| rowspan=4| 10
+| [[Marjorie Smith]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=4| 10
+|TBD
+|
+|
+|-
+| [[Loren Selig]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Timothy Horrigan]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Wayne Burton (politician)|Wayne Burton]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=3| 11
+| [[Janet Wall]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3| 11
+|TBD
+|
+|
+|-
+| [[Erik Johnson (politician)|Erik Johnson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Thomas Southworth]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| rowspan=4| 12
+| [[Billie Butler]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=4| 12
+|TBD
+|
+|
+|-
+| [[Myles England]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[John Stone (New Hampshire politician)|John Stone]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Wayne Pearson]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| 13
+| [[Peter Bixby]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 13
+|TBD
+|
+|
+|-
+| 14
+| [[Peter B. Schmidt]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 14
+|TBD
+|
+|
+|-
+| 15
+| [[Alice Wade]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 15
+|TBD
+|
+|
+|-
+| 16
+| [[Gary Gilmore (politician)|Gary Gilmore]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 16
+|TBD
+|
+|
+|-
+| 17
+| [[Jessica LaMontagne]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 17
+|TBD
+|
+|
+|-
+| 18
+| [[Michael Harrington (New Hampshire politician)|Michael Harrington]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 18
+|TBD
+|
+|
+|-
+| rowspan=3|19
+| [[David Walker (New Hampshire politician)|David Walker]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=3|19
+|TBD
+|
+|
+|-
+| [[John Larochelle]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Kelley Potenza]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 20
+| [[Allan Howland]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 20
+|TBD
+|
+|
+|-
+| rowspan=3| 21
+| [[Luz Bay]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=3| 21
+|TBD
+|
+|
+|-
+| [[Seth Miller (politician)|Seth Miller]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Geoffrey Smith (New Hampshire politician)|Geoffrey Smith]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+| Dem
+|TBD
+|
+|
+|-
+|colspan=10|
+|-
+| rowspan=13|[[Sullivan County, New Hampshire|Sullivan]]
+| 1
+| [[Brian Sullivan (New Hampshire politician)|Brian Sullivan]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=13| Sullivan
+| 1
+|TBD
+|
+|
+|-
+| 2
+| [[William Palmer (New Hampshire politician)|William Palmer]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| 2
+|TBD
+|
+|
+|-
+| rowspan=3| 3
+| [[Skip Rollins]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| rowspan=3| 3
+|TBD
+|
+|
+|-
+| [[Steven D. Smith]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| [[Walter Spilsbury]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 4
+| [[Judy Aron]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 4
+|TBD
+|
+|
+|-
+| 5
+| [[George Grant (New Hampshire politician)|George Grant]] 
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 5
+|TBD
+|
+|
+|-
+| rowspan=3| 6
+| [[Dale Girard]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep{{Efn|Girard [[Party switching in the United States|switched parties]] in April 2026}}
+| rowspan=3| 6
+|TBD
+|
+|
+|-
+| [[John Cloutier]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+|TBD
+|
+|
+|-
+| [[Wayne Hemingway (politician)|Wayne Hemingway]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|-
+| 7
+| [[Margaret Drye]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+| 7
+|TBD
+|
+|
+|-
+| rowspan=2| 8
+| [[Hope Damon]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
+| rowspan=2| 8
+|TBD
+|
+|
+|-
+| [[Michael Aron (American politician)|Michael Aron]]
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
+|TBD
+|
+|
+|}
+
+== Notes ==
+<references group="lower-alpha" />
+
+== References ==
+{{Reflist}}{{2026 United States elections}}
+
+[[Category:2026 New Hampshire elections|House of Representatives]]
+[[Category:2026 state legislature elections in the United States|New Hampshire House]]
+[[Category:New Hampshire House of Representatives elections]]
+[[Category:Long stubs with short prose]]
+
+{{New Hampshire-election-stub}}

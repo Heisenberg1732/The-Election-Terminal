@@ -1,0 +1,65 @@
+source_code,source_name,county_fips,county_name,source_url,verified_on
+01,Acadia,22001,Acadia,https://voterportal.sos.la.gov/graphical,2026-11-09
+02,Allen,22003,Allen,https://voterportal.sos.la.gov/graphical,2026-11-09
+03,Ascension,22005,Ascension,https://voterportal.sos.la.gov/graphical,2026-11-09
+04,Assumption,22007,Assumption,https://voterportal.sos.la.gov/graphical,2026-11-09
+05,Avoyelles,22009,Avoyelles,https://voterportal.sos.la.gov/graphical,2026-11-09
+06,Beauregard,22011,Beauregard,https://voterportal.sos.la.gov/graphical,2026-11-09
+07,Bienville,22013,Bienville,https://voterportal.sos.la.gov/graphical,2026-11-09
+08,Bossier,22015,Bossier,https://voterportal.sos.la.gov/graphical,2026-11-09
+09,Caddo,22017,Caddo,https://voterportal.sos.la.gov/graphical,2026-11-09
+10,Calcasieu,22019,Calcasieu,https://voterportal.sos.la.gov/graphical,2026-11-09
+11,Caldwell,22021,Caldwell,https://voterportal.sos.la.gov/graphical,2026-11-09
+12,Cameron,22023,Cameron,https://voterportal.sos.la.gov/graphical,2026-11-09
+13,Catahoula,22025,Catahoula,https://voterportal.sos.la.gov/graphical,2026-11-09
+14,Claiborne,22027,Claiborne,https://voterportal.sos.la.gov/graphical,2026-11-09
+15,Concordia,22029,Concordia,https://voterportal.sos.la.gov/graphical,2026-11-09
+16,De Soto,22031,De Soto,https://voterportal.sos.la.gov/graphical,2026-11-09
+17,East Baton Rouge,22033,East Baton Rouge,https://voterportal.sos.la.gov/graphical,2026-11-09
+18,East Carroll,22035,East Carroll,https://voterportal.sos.la.gov/graphical,2026-11-09
+19,East Feliciana,22037,East Feliciana,https://voterportal.sos.la.gov/graphical,2026-11-09
+20,Evangeline,22039,Evangeline,https://voterportal.sos.la.gov/graphical,2026-11-09
+21,Franklin,22041,Franklin,https://voterportal.sos.la.gov/graphical,2026-11-09
+22,Grant,22043,Grant,https://voterportal.sos.la.gov/graphical,2026-11-09
+23,Iberia,22045,Iberia,https://voterportal.sos.la.gov/graphical,2026-11-09
+24,Iberville,22047,Iberville,https://voterportal.sos.la.gov/graphical,2026-11-09
+25,Jackson,22049,Jackson,https://voterportal.sos.la.gov/graphical,2026-11-09
+26,Jefferson,22051,Jefferson,https://voterportal.sos.la.gov/graphical,2026-11-09
+27,Jefferson Davis,22053,Jefferson Davis,https://voterportal.sos.la.gov/graphical,2026-11-09
+28,Lafayette,22055,Lafayette,https://voterportal.sos.la.gov/graphical,2026-11-09
+29,Lafourche,22057,Lafourche,https://voterportal.sos.la.gov/graphical,2026-11-09
+30,Lasalle,22059,LaSalle,https://voterportal.sos.la.gov/graphical,2026-11-09
+31,Lincoln,22061,Lincoln,https://voterportal.sos.la.gov/graphical,2026-11-09
+32,Livingston,22063,Livingston,https://voterportal.sos.la.gov/graphical,2026-11-09
+33,Madison,22065,Madison,https://voterportal.sos.la.gov/graphical,2026-11-09
+34,Morehouse,22067,Morehouse,https://voterportal.sos.la.gov/graphical,2026-11-09
+35,Natchitoches,22069,Natchitoches,https://voterportal.sos.la.gov/graphical,2026-11-09
+36,Orleans,22071,Orleans,https://voterportal.sos.la.gov/graphical,2026-11-09
+37,Ouachita,22073,Ouachita,https://voterportal.sos.la.gov/graphical,2026-11-09
+38,Plaquemines,22075,Plaquemines,https://voterportal.sos.la.gov/graphical,2026-11-09
+39,Pointe Coupee,22077,Pointe Coupee,https://voterportal.sos.la.gov/graphical,2026-11-09
+40,Rapides,22079,Rapides,https://voterportal.sos.la.gov/graphical,2026-11-09
+41,Red River,22081,Red River,https://voterportal.sos.la.gov/graphical,2026-11-09
+42,Richland,22083,Richland,https://voterportal.sos.la.gov/graphical,2026-11-09
+43,Sabine,22085,Sabine,https://voterportal.sos.la.gov/graphical,2026-11-09
+44,St. Bernard,22087,St. Bernard,https://voterportal.sos.la.gov/graphical,2026-11-09
+45,St. Charles,22089,St. Charles,https://voterportal.sos.la.gov/graphical,2026-11-09
+46,St. Helena,22091,St. Helena,https://voterportal.sos.la.gov/graphical,2026-11-09
+47,St. James,22093,St. James,https://voterportal.sos.la.gov/graphical,2026-11-09
+48,St. John The Baptist,22095,St. John the Baptist,https://voterportal.sos.la.gov/graphical,2026-11-09
+49,St. Landry,22097,St. Landry,https://voterportal.sos.la.gov/graphical,2026-11-09
+50,St. Martin,22099,St. Martin,https://voterportal.sos.la.gov/graphical,2026-11-09
+51,St. Mary,22101,St. Mary,https://voterportal.sos.la.gov/graphical,2026-11-09
+52,St. Tammany,22103,St. Tammany,https://voterportal.sos.la.gov/graphical,2026-11-09
+53,Tangipahoa,22105,Tangipahoa,https://voterportal.sos.la.gov/graphical,2026-11-09
+54,Tensas,22107,Tensas,https://voterportal.sos.la.gov/graphical,2026-11-09
+55,Terrebonne,22109,Terrebonne,https://voterportal.sos.la.gov/graphical,2026-11-09
+56,Union,22111,Union,https://voterportal.sos.la.gov/graphical,2026-11-09
+57,Vermilion,22113,Vermilion,https://voterportal.sos.la.gov/graphical,2026-11-09
+58,Vernon,22115,Vernon,https://voterportal.sos.la.gov/graphical,2026-11-09
+59,Washington,22117,Washington,https://voterportal.sos.la.gov/graphical,2026-11-09
+60,Webster,22119,Webster,https://voterportal.sos.la.gov/graphical,2026-11-09
+61,West Baton Rouge,22121,West Baton Rouge,https://voterportal.sos.la.gov/graphical,2026-11-09
+62,West Carroll,22123,West Carroll,https://voterportal.sos.la.gov/graphical,2026-11-09
+63,West Feliciana,22125,West Feliciana,https://voterportal.sos.la.gov/graphical,2026-11-09
+64,Winn,22127,Winn,https://voterportal.sos.la.gov/graphical,2026-11-09

@@ -1,0 +1,5 @@
+# Optional offline portrait ingestion tools; not imported by the web server.
+# Original photographic RGB is preserved. Models only predict transparency;
+# OpenCV only supplies crop coordinates and never identifies a person.
+rembg[cpu]>=2.0,<3
+opencv-python-headless==4.14.0.94

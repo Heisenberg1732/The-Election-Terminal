@@ -1,0 +1,1222 @@
+{
+  "IN:STATE_LEG_UPPER:4:Rodney Pol": {
+    "source_party": "DEM",
+    "db_name": "Rodney Pol Jr.",
+    "db_party": "DEM"
+  },
+  "IN:STATE_LEG_LOWER:13:Ben Davis": {
+    "source_party": "SPI",
+    "db_name": "Ben Davis",
+    "db_party": "OTHER"
+  },
+  "TX:STATE_LEG_UPPER:13:BORRIS L.  MILES": {
+    "source_party": "DEM",
+    "db_name": "Borris Miles",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_UPPER:18:LOIS W. KOLKHORST": {
+    "source_party": "REP",
+    "db_name": "Lois Kolkhorst",
+    "db_party": "REP"
+  },
+  "TX:STATE_LEG_UPPER:24:JOE PAZ HERRERA": {
+    "source_party": "DEM",
+    "db_name": "Joe Herrera",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:2:BRENT A. MONEY": {
+    "source_party": "REP",
+    "db_name": "Brent Money",
+    "db_party": "REP"
+  },
+  "TX:STATE_LEG_LOWER:20:TERRY M. WILSON": {
+    "source_party": "REP",
+    "db_name": "Terry Wilson",
+    "db_party": "REP"
+  },
+  "TX:STATE_LEG_LOWER:25:CODY THANE VASUT": {
+    "source_party": "REP",
+    "db_name": "Cody Vasut",
+    "db_party": "REP"
+  },
+  "TX:STATE_LEG_LOWER:32:GABRIEL 'GABE' LOZANO MARROQUIN": {
+    "source_party": "DEM",
+    "db_name": "Gabriel Lazano Marroquin",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:36:SERGIO MU\u00d1OZ, JR": {
+    "source_party": "DEM",
+    "db_name": "Sergio Mu\u00f1oz",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:38:ERIN ELIZABETH GAMEZ": {
+    "source_party": "DEM",
+    "db_name": "Erin Gamez",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:39:ARMANDO MANDO MARTINEZ": {
+    "source_party": "DEM",
+    "db_name": "Armando Martinez",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:42:RICHARD PENA RAYMOND": {
+    "source_party": "DEM",
+    "db_name": "Richard Raymond",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:51:MARIA LUISA 'LULU' FLORES": {
+    "source_party": "DEM",
+    "db_name": "Lulu Flores",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:69:JAMES B. FRANK": {
+    "source_party": "REP",
+    "db_name": "James Frank",
+    "db_party": "REP"
+  },
+  "TX:STATE_LEG_LOWER:70:MIHAELA ELIZABETH PLESA": {
+    "source_party": "DEM",
+    "db_name": "Mihaela Plesa",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:74:EDDIE MORALES, JR": {
+    "source_party": "DEM",
+    "db_name": "Eddie Morales",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:75:MARY E GONZALEZ": {
+    "source_party": "DEM",
+    "db_name": "Mary Gonz\u00e1lez",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:77:VINCENT 'VINCE' PEREZ": {
+    "source_party": "DEM",
+    "db_name": "Vincent Perez",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:79:JESSE ROMERO": {
+    "source_party": "REP",
+    "db_name": "Jesus Romero",
+    "db_party": "REP"
+  },
+  "TX:STATE_LEG_LOWER:97:JOHN W. MCQUEENEY": {
+    "source_party": "REP",
+    "db_name": "John McQueeney",
+    "db_party": "REP"
+  },
+  "TX:STATE_LEG_LOWER:97:BETH LLEWELLYN MCLAUGHLIN": {
+    "source_party": "DEM",
+    "db_name": "Beth Llwellyn McLaughlin",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:102:ANA-MARIA RODRIGUEZ RAMOS": {
+    "source_party": "DEM",
+    "db_name": "Ana-Maria Ramos",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:113:RHETTA ANDREWS BOWERS": {
+    "source_party": "DEM",
+    "db_name": "Rhetta Bowers",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:119:ELIZABETH 'LIZ' CAMPOS": {
+    "source_party": "DEM",
+    "db_name": "Elizabeth Campos",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:125:RICARDO 'RICK' MARTINEZ": {
+    "source_party": "REP",
+    "db_name": "Ricardo Martinez",
+    "db_party": "REP"
+  },
+  "TX:STATE_LEG_LOWER:135:ODUS E. EVBAGHARU": {
+    "source_party": "DEM",
+    "db_name": "Odus Evbagharu",
+    "db_party": "DEM"
+  },
+  "TX:STATE_LEG_LOWER:136:JOHN H. BUCY, III": {
+    "source_party": "DEM",
+    "db_name": "John Bucy III",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:1:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:2:Eric Martin Van Buren": {
+    "source_party": "DEM",
+    "db_name": "Eric Van Buren",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:2:Paul D. Corderman": {
+    "source_party": "REP",
+    "db_name": "Paul Corderman",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_UPPER:2:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:3:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:4:William \"Bill\" Folden": {
+    "source_party": "REP",
+    "db_name": "William Folden",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_UPPER:4:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:5:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:6:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:7:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:8:Carl Jackson": {
+    "source_party": "DEM",
+    "db_name": "Carl W. Jackson",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:8:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:9:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:10:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:11:Shelly L. Hettleman": {
+    "source_party": "DEM",
+    "db_name": "Shelly Hettleman",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:11:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:12:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:13:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:14:Craig J. Zucker": {
+    "source_party": "DEM",
+    "db_name": "Craig Zucker",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:14:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:15:Brian J. Feldman": {
+    "source_party": "DEM",
+    "db_name": "Brian Feldman",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:15:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:16:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:17:Cheryl C. Kagan": {
+    "source_party": "DEM",
+    "db_name": "Cheryl Kagan",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:17:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:18:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:19:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:20:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:21:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:22:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:23:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:24:Tiffany Alston": {
+    "source_party": "DEM",
+    "db_name": "Tiffany T. Alston",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:24:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:25:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:26:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:27:Kevin M. Harris": {
+    "source_party": "DEM",
+    "db_name": "Kevin Harris",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:27:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:28:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:29:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:30:Shaneka T. Henson": {
+    "source_party": "DEM",
+    "db_name": "Shaneka Henson",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:30:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:31:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:32:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:33:Dawn D. Gile": {
+    "source_party": "DEM",
+    "db_name": "Dawn Gile",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:33:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:34:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:35:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:36:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:37:Katie G. Clendaniel": {
+    "source_party": "DEM",
+    "db_name": "Katie Clendaniel",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:37:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:38:Lino V. Cressotti": {
+    "source_party": "DEM",
+    "db_name": "Lino Cressotti",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:38:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:39:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:40:Alan Rebar": {
+    "source_party": "Working Class Party",
+    "db_name": "Alan Rebar",
+    "db_party": "OTHER"
+  },
+  "MD:STATE_LEG_UPPER:40:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:41:Malcolm P. Ruff": {
+    "source_party": "DEM",
+    "db_name": "Malcolm Ruff",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:41:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:42:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:43:Mary Washington": {
+    "source_party": "DEM",
+    "db_name": "Mary L. Washington",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:43:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:44:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:45:Cory V. McCray": {
+    "source_party": "DEM",
+    "db_name": "Cory McCray",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_UPPER:45:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:46:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_UPPER:47:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:1A:Jason M. Jobe": {
+    "source_party": "DEM",
+    "db_name": "Jason Jobe",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:1A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:1B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:1C:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:2A:John D. Leonard": {
+    "source_party": "DEM",
+    "db_name": "John Leonard",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:2A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:2B:Matthew J. Schindler": {
+    "source_party": "DEM",
+    "db_name": "Matthew Schindler",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:2B:Brenda J. Thiam": {
+    "source_party": "REP",
+    "db_name": "Brenda Thiam",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:2B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:3:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:4:Jason E. Keckler": {
+    "source_party": "REP",
+    "db_name": "Jason Keckler",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:4:Jesse T. Pippy": {
+    "source_party": "REP",
+    "db_name": "Jesse Pippy",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:4:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:5:Courtney Alexa Welch": {
+    "source_party": "DEM",
+    "db_name": "Courtney Welch",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:5:April R. Rose": {
+    "source_party": "REP",
+    "db_name": "April Rose",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:5:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:6:Artus W. Huffman": {
+    "source_party": "DEM",
+    "db_name": "Artus Huffman",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:6:Robin L. Grammer": {
+    "source_party": "REP",
+    "db_name": "Robin Grammer Jr.",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:6:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:7A:Ly Xinzhen Brown": {
+    "source_party": "DEM",
+    "db_name": "Ly X\u012bnzh\u00e8n M. Zh\u01cengs\u016bn Brown",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:7A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:7B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:8:Kim L. Ross": {
+    "source_party": "DEM",
+    "db_name": "Kim Ross",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:8:Brian A. Campbell": {
+    "source_party": "REP",
+    "db_name": "Brian Campbell",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:8:Steven J. Riemer": {
+    "source_party": "REP",
+    "db_name": "Steven Riemer",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:8:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:9A:Saif Rehman": {
+    "source_party": "Unaffiliated",
+    "db_name": "Saif Rehman",
+    "db_party": "IND"
+  },
+  "MD:STATE_LEG_LOWER:9A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:9B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:10:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:11A:Cheryl E. Pasteur": {
+    "source_party": "DEM",
+    "db_name": "Cheryl Pasteur",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:11A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:11B:Jon S. Cardin": {
+    "source_party": "DEM",
+    "db_name": "Jon Cardin",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:11B:John C. Gordon": {
+    "source_party": "REP",
+    "db_name": "John Gordon",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:11B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:12A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:12B:Blair L. Brannock": {
+    "source_party": "REP",
+    "db_name": "Blair Brannock",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:12B:Timothy McGarrahan (Write-In)": {
+    "source_party": "REP",
+    "db_name": "Timothy McGarrahan",
+    "db_party": "Write-In"
+  },
+  "MD:STATE_LEG_LOWER:12B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:13:Pam Lanman Guzzone": {
+    "source_party": "DEM",
+    "db_name": "Pam Guzzone",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:13:Gabriel Maximilian Moreno": {
+    "source_party": "DEM",
+    "db_name": "Gabriel Moreno",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:13:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:14:Anne R. Kaiser": {
+    "source_party": "DEM",
+    "db_name": "Anne Kaiser",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:14:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:15:David V. Fraser-Hidalgo": {
+    "source_party": "DEM",
+    "db_name": "David Fraser-Hidalgo",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:15:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:16:Ann Guthrie Hingston": {
+    "source_party": "REP",
+    "db_name": "Ann Hingston",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:16:Bob White": {
+    "source_party": "Working Class Party",
+    "db_name": "Bob White",
+    "db_party": "OTHER"
+  },
+  "MD:STATE_LEG_LOWER:16:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:17:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:18:Aaron M. Kaufman": {
+    "source_party": "DEM",
+    "db_name": "Aaron Kaufman",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:18:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:19:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:20:Jheanelle K. Wilkins": {
+    "source_party": "DEM",
+    "db_name": "Jheanelle Wilkins",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:20:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:21:Joseline A. Pe\u00f1a-Melnyk": {
+    "source_party": "DEM",
+    "db_name": "Joseline Pe\u00f1a-Melnyk",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:21:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:22:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:23:Kimberly Simmons Robinson": {
+    "source_party": "REP",
+    "db_name": "Kimberly Robinson",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:23:Lisa Russell (Write-In)": {
+    "source_party": "Unaffiliated",
+    "db_name": "Lisa Russell",
+    "db_party": "IND"
+  },
+  "MD:STATE_LEG_LOWER:23:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:24:Derrick L. Coley": {
+    "source_party": "DEM",
+    "db_name": "Derrick Coley",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:24:Andrea Fletcher Harrison": {
+    "source_party": "DEM",
+    "db_name": "Andrea Harrison",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:24:LaTasha R. Ward": {
+    "source_party": "DEM",
+    "db_name": "LaTasha Ward",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:24:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:25:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:26:Veronica Turner": {
+    "source_party": "DEM",
+    "db_name": "Veronica L. Turner",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:26:Jamila J. Woods": {
+    "source_party": "DEM",
+    "db_name": "Jamila Woods",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:26:JoAnn Y. Fisher": {
+    "source_party": "REP",
+    "db_name": "JoAnn Fisher",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:26:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:27A:Darrell C. Odom, Sr.": {
+    "source_party": "DEM",
+    "db_name": "Darrell Odom",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:27A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:27B:Jeffrie E. Long, Jr.": {
+    "source_party": "DEM",
+    "db_name": "Jeffrie Long Jr.",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:27B:Dan L. Thomas": {
+    "source_party": "REP",
+    "db_name": "Dan Thomas",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:27B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:27C:Jennifer M. Davidson": {
+    "source_party": "DEM",
+    "db_name": "Jennifer Davidson",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:27C:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:28:James Emerson Ashburn": {
+    "source_party": "REP",
+    "db_name": "James Ashburn",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:28:Winfield W. Clark, Jr.": {
+    "source_party": "REP",
+    "db_name": "Winfield Clark",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:28:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:29A:Jennifer Lynn Clancy": {
+    "source_party": "DEM",
+    "db_name": "Jennifer Clancy",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:29A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:29B:Adrianne M. Mathis": {
+    "source_party": "DEM",
+    "db_name": "Adrianne Mathis",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:29B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:29C:Todd B. Morgan": {
+    "source_party": "REP",
+    "db_name": "Todd Morgan",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:29C:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:30A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:30B:Seth Howard": {
+    "source_party": "REP",
+    "db_name": "Seth A. Howard",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:30B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:31:Heidi Buchanan Schmidt": {
+    "source_party": "DEM",
+    "db_name": "Heidi Schmidt",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:31:Ryan Kelly Shaban": {
+    "source_party": "DEM",
+    "db_name": "Ryan Shaban",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:31:Brian A. Chisholm": {
+    "source_party": "REP",
+    "db_name": "Brian Chisholm",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:31:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:32:Spencer F. Dixon": {
+    "source_party": "DEM",
+    "db_name": "Spencer Dixon",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:32:Marcus Damon Snipes, Jr.": {
+    "source_party": "REP",
+    "db_name": "Marcus Snipes",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:32:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:33A:Andrew C. Pruski": {
+    "source_party": "DEM",
+    "db_name": "Andrew Pruski",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:33A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:33B:Stuart M. Schmidt, Jr.": {
+    "source_party": "REP",
+    "db_name": "Stuart Schmidt Jr.",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:33B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:33C:Heather A. Bagnall": {
+    "source_party": "DEM",
+    "db_name": "Heather Bagnall",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:33C:Kristin M. Norris": {
+    "source_party": "REP",
+    "db_name": "Kristin Norris",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:33C:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:34A:Andre V. Johnson, Jr.": {
+    "source_party": "DEM",
+    "db_name": "Andre Johnson Jr.",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:34A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:34B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:35A:Michael A. Eckels, Jr.": {
+    "source_party": "DEM",
+    "db_name": "Michael Eckels",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:35A:Teresa Reilly": {
+    "source_party": "REP",
+    "db_name": "Teresa E. Reilly",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:35A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:35B:Blessing T. Oluwadare": {
+    "source_party": "DEM",
+    "db_name": "Blessing Oluwadare",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:35B:Derek J. Howell": {
+    "source_party": "REP",
+    "db_name": "Derek Howell",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:35B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:36:Nevin Crouse (Caroline County)": {
+    "source_party": "DEM",
+    "db_name": "Nevin Crouse",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:36:Michelle Ravert (Cecil County)": {
+    "source_party": "DEM",
+    "db_name": "Michelle Ravert",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:36:Crystal Woodward (Queen Anne's County)": {
+    "source_party": "DEM",
+    "db_name": "Crystal Woodward",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:36:Steve Arentz (Queen Anne's County)": {
+    "source_party": "REP",
+    "db_name": "Steve Arentz",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:36:Jeff Ghrist (Caroline County)": {
+    "source_party": "REP",
+    "db_name": "Jeff Ghrist",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:36:Jay A. Jacobs (Kent County)": {
+    "source_party": "REP",
+    "db_name": "Jay Jacobs",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:36:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:37A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:37B:Edmund J. Barrett (Wicomico County)": {
+    "source_party": "DEM",
+    "db_name": "Edmund Barrett",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:37B:Michele W. Johnson (Talbot County)": {
+    "source_party": "DEM",
+    "db_name": "Michele Johnson",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:37B:Chris Adams (Wicomico County)": {
+    "source_party": "REP",
+    "db_name": "Chris Adams",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:37B:Tom Hutchinson (Dorchester County)": {
+    "source_party": "REP",
+    "db_name": "Tom Hutchinson",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:37B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:38A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:38B:Barry S. Beauchamp": {
+    "source_party": "REP",
+    "db_name": "Barry Beauchamp",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:38B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:38C:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:39:Lesley J. Lopez": {
+    "source_party": "DEM",
+    "db_name": "Lesley Lopez",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:39:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:40:Marlon D. Amprey": {
+    "source_party": "DEM",
+    "db_name": "Marlon Amprey",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:40:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:41:Sean A. Stinnett": {
+    "source_party": "DEM",
+    "db_name": "Sean Stinnett",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:41:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:42A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:42B:Jeffry K. McDonald": {
+    "source_party": "REP",
+    "db_name": "Jeffry McDonald",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:42B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:42C:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:43A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:43B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:44A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:44B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:45:Chanel A. Branch": {
+    "source_party": "DEM",
+    "db_name": "Chanel Branch",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:45:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:46:Jeremy L. Amason": {
+    "source_party": "REP",
+    "db_name": "Jeremy Amason",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:46:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:47A:Diana M. Fennell": {
+    "source_party": "DEM",
+    "db_name": "Diana Fennell",
+    "db_party": "DEM"
+  },
+  "MD:STATE_LEG_LOWER:47A:Fred M. Price, Jr.": {
+    "source_party": "REP",
+    "db_name": "Fred Price",
+    "db_party": "REP"
+  },
+  "MD:STATE_LEG_LOWER:47A:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  },
+  "MD:STATE_LEG_LOWER:47B:Other Write-Ins": {
+    "source_party": "NP",
+    "db_name": "Write-in",
+    "db_party": "NP"
+  }
+}

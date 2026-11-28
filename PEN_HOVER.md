@@ -1,0 +1,7 @@
+﻿# S Pen hover previews
+
+Activate Pen, Eraser or Laser, then hover the stylus above the map. Hover movement now reveals the existing tool cursor even when the browser omits a new pointerenter event. Hover never starts an ink stroke or erases one. Leaving the map, cancelling a pointer, disabling/switching a tool, hiding the page or losing focus hides the preview. Touch release hides its contact cursor; pen/mouse hover can continue without contact.
+
+Broadcasting sends normalized hover coordinates separately from ink and map HTML, in either device direction. A mirrored laptop display can preview the currently active tool using its S Pen too. Publication is coalesced to roughly 30 updates/second with a small heartbeat for stationary hover, backpressure checks, and expiry of disconnected previews. Received cursors do not echo back. Cursor-only mutations do not serialize the map or delay real result updates. The relay validates exact fields, tool names, finite coordinates within the map and a hex color; hover messages cannot navigate or modify results.
+
+Browser tests simulate pen pointer events and two devices with different viewport sizes. They check hover without pointerenter, no accidental drawing/erasing, hide/reset behavior, both broadcast directions and fullscreen. Actual hover range and detection still depend on the S Pen digitizer, device settings and browser delivering hover events; automated tests cannot verify the physical pen hardware.

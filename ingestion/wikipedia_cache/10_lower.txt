@@ -1,0 +1,686 @@
+<!-- title: 2026 Delaware House of Representatives election -->
+{{Short description|none}}
+{{Distinguish|2026 United States House of Representatives election in Delaware}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| election_name = 2026 Delaware House of Representatives elections
+| country = Delaware
+| type = legislative
+| ongoing = yes
+| previous_election = 2024 Delaware House of Representatives election
+| previous_year = 2024
+| next_election = 2028 Delaware House of Representatives election
+| next_year = 2028
+| seats_for_election = All 41 seats in the [[Delaware House of Representatives]]
+| majority_seats = 21
+| election_date = November 3, 2026
+
+<!----Democratic Party---->
+| image1 = 
+| leader1 = [[Melissa Minor-Brown]]
+| party1 = Democratic Party (United States)
+| leaders_seat1 = 17th - [[New Castle, Delaware|New Castle]]
+| leader_since1 = January 14, 2025
+| last_election1 = '''27'''
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 =
+
+<!---Republican Party---->
+| image2 = 
+| leader2 = [[Timothy Dukes]]
+| party2 = Republican Party (United States)
+| leaders_seat2 = 40th- [[Laurel, Delaware|Laurel]]
+| leader_since2 = January 14, 2025
+| last_election2 = 14
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = 2026 Delaware State House retirements.svg
+| map_size = 200px
+| map_caption = {{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Democratic incumbent retiring}}<br/>{{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Republican incumbent retiring}}
+| title = [[Speaker of the Delaware House of Representatives|Speaker]]
+| before_election = [[Melissa Minor-Brown]]
+| before_party = Democratic Party (United States)
+| after_election = 
+| after_party = 
+}}
+The '''2026 Delaware House of Representatives election''' will be held on November 3, 2026, alongside the [[2026 Delaware Senate election|Delaware Senate election]] and the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect members of the [[Delaware House of Representatives]] in all 41 of the [[U.S. state]] of [[Delaware]]'s legislative districts to serve a two-year term.<ref>{{Cite web |title=Delaware House of Representatives elections, 2026 |url=https://ballotpedia.org/Delaware_House_of_Representatives_elections,_2026 |access-date=2025-08-07 |website=Ballotpedia |language=en}}</ref>
+
+==Retirements==
+===Democrats===
+#District 23: [[Mara Gorman]] is retiring to [[2026 Delaware Senate election|run for state senate]] in the 8th district.<ref name=gorman-senate>{{cite news |last1=Carlin |first1=Tim |title=Rep. Gorman to run for Sokola’s Senate seat |url=https://spotlightdelaware.org/2026/01/21/rep-gorman-to-run-for-sokolas-senate-seat/ |access-date=January 21, 2026 |work=Spotlight Delaware |date=January 21, 2026}}</ref>
+
+===Republicans===
+#District 33: [[Charles Postles Jr.]] is retiring.<ref name="Postles" />
+#District 38: [[Ronald E. Gray]] is retiring.<ref>{{Cite web |last=Irizarry |first=Joe |date=2026-04-13 |title=A seven-term incumbent downstate announces he's leaving office |url=https://www.delawarepublic.org/news/2026-04-13/a-seven-term-incumbent-downstate-announces-hes-leaving-office |access-date=2026-09-20 |website=Delaware Public Media |language=en}}</ref>
+#District 41: [[Richard G. Collins]] is retiring.<ref name="Collins">{{cite news |last1=Montes |first1=Olivia |title=These 2 Delaware House Republicans are not seeking reelection in 2026 |url=https://www.delawareonline.com/story/news/politics/2025/11/25/delaware-house-republicans-reelection-2026-richard-collins-charles-postles/87461947007/ |access-date=November 26, 2025 |work=[[The News Journal]] |date=November 25, 2025}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Likely|D}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2026 Delaware State Legislative Forecast |url=https://projects.statenavigate.com/25-26/states/de/forecast-lower.html |access-date=2026-10-15 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Safe|D}}
+| October 14, 2026
+|}
+
+
+==Summary of results by district==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! |{{Abbr|2024 pres.|2024 presidential election margin}}<ref>{{cite web |title=The 2024 Election at a Precinct Level |url=https://votehub.com/2024-map/ |website=VoteHub |access-date=November 26, 2025}}</ref> !! Incumbent !! colspan="2" | Party !! Elected representative !! colspan="2" | Outcome
+|-
+| 1st
+| {{Shading PVI|D|77.6}}
+| {{sortname|Nnamdi|Chukwuocha}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 2nd
+| {{Shading PVI|D|71.9}}
+| {{sortname|Stephanie|Bolden}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 3rd
+| {{Shading PVI|D|65.2}}
+| {{sortname|Josue|Ortega|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 4th
+| {{Shading PVI|R|6.7}}
+| {{sortname|Jeff|Hilovsky}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 5th
+| {{Shading PVI|D|57.7}}
+| {{sortname|Kendra|Johnson}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 6th
+| {{Shading PVI|D|35.1}}
+| {{sortname|Debra|Heffernan}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 7th
+| {{Shading PVI|D|37.2}}
+| {{sortname|Larry|Lambert}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 8th
+| {{Shading PVI|D|23.8}}
+| {{sortname|Sherae'a|Moore}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 9th
+| {{Shading PVI|D|15.5}}
+| {{sortname|Kevin|Hensley|dab=politician}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 10th
+| {{Shading PVI|D|25.5}}
+| {{sortname|Melanie|Ross Levin}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 11th
+| {{Shading PVI|R|24.3}}
+| {{sortname|Jeffrey|Spiegelman}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 12th
+| {{Shading PVI|D|28.8}}
+| {{sortname|Krista|Griffith}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 13th
+| {{Shading PVI|D|25.2}}
+| {{sortname|DeShanna|Neal}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 14th
+| {{Shading PVI|D|22.2}}
+| {{sortname|Claire|Snyder-Hall}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 15th
+| {{Shading PVI|D|34.1}}
+| {{sortname|Kamela|Smith}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 16th
+| {{Shading PVI|D|54.5}}
+| {{sortname|Franklin|Cooke Jr.}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 17th
+| {{Shading PVI|D|36.4}}
+| {{sortname|Melissa|Minor-Brown}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 18th
+| {{Shading PVI|D|40.1}}
+| {{sortname|Sophie|Phillips}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 19th
+| {{Shading PVI|D|16.1}}
+| {{sortname|Kimberly|Williams|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 20th
+| {{Shading PVI|D|8.5}}
+| {{sortname|Alonna|Berry}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 21st
+| {{Shading PVI|D|18.3}}
+| {{sortname|Frank|Burns|dab=Delaware politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 22nd
+| {{Shading PVI|D|16.3}}
+| {{sortname|Michael F.|Smith}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 23rd
+| {{Shading PVI|D|30.6}}
+| style="background:#E9E9E9;"| {{sortname|Mara|Gorman}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 24th
+| {{Shading PVI|D|26.7}}
+| {{sortname|Edward|Osienski}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 25th
+| {{Shading PVI|D|31.1}}
+| {{sortname|Cyndie|Romer}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 26th
+| {{Shading PVI|D|42.3}}
+| {{sortname|Madinah|Wilson-Anton}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 27th
+| {{Shading PVI|D|16.9}}
+| {{sortname|Eric|Morrison}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 28th
+| {{Shading PVI|D|16.6}}
+| {{sortname|William|Carson Jr.}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 29th
+| {{Shading PVI|D|16.9}}
+| {{sortname|William|Bush IV}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 30th
+| {{Shading PVI|R|35.6}}
+| {{sortname|W. Shannon|Morris}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 31st
+| {{Shading PVI|D|39.5}}
+| {{sortname|Sean|Lynn|dab=politician}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 32nd
+| {{Shading PVI|D|25.6}}
+| {{sortname|Kerri|Evelyn Harris}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[Delaware Democratic Party|Dem]]
+| TBD
+| 
+| 
+|-
+| 33rd
+| {{Shading PVI|R|14.1}}
+| style="background:#E9E9E9;"| {{sortname|Charles|Postles Jr.}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 34th
+| {{Shading PVI|D|5.3}}
+| {{sortname|Lyndon|Yearick}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 35th
+| {{Shading PVI|R|31.4}}
+| {{sortname|Jesse|Vanderwende}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 36th
+| {{Shading PVI|R|12.1}}
+| {{sortname|Bryan|Shupe}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 37th
+| {{Shading PVI|R|14.8}}
+| {{sortname|Valerie|Jones Giltner}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 38th
+| {{Shading PVI|R|11.8}}
+| {{sortname|Ronald E.|Gray}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 39th
+| {{Shading PVI|R|23}}
+| {{sortname|Daniel|Short}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 40th
+| {{Shading PVI|R|43.8}}
+| {{sortname|Timothy|Dukes}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|-
+| 41st
+| {{Shading PVI|R|26.9}}
+| style="background:#E9E9E9;"| {{sortname|Richard G.|Collins}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[Delaware Republican Party|Rep]]
+| TBD
+| 
+| 
+|}
+
+==List of districts==
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#District 1|District 1]] • [[#District 2|District 2]] • [[#District 3|District 3]] • [[#District 4|District 4]] • [[#District 5|District 5]] • [[#District 6|District 6]] • [[#District 7|District 7]] • [[#District 8|District 8]] • [[#District 9|District 9]] • [[#District 10|District 10]] • [[#District 11|District 11]] • [[#District 12|District 12]] • [[#District 13|District 13]] • [[#District 14|District 14]] • [[#District 15|District 15]] • [[#District 16|District 16]] • [[#District 17|District 17]] • [[#District 18|District 18]] • [[#District 19|District 19]] • [[#District 20|District 20]] • [[#District 21|District 21]] • [[#District 22|District 22]] • [[#District 23|District 23]] • [[#District 24|District 24]] • [[#District 25|District 25]] • [[#District 26|District 26]] • [[#District 27|District 27]] • [[#District 28|District 28]] • [[#District 29|District 29]] • [[#District 30|District 30]] • [[#District 31|District 31]] • [[#District 32|District 32]] • [[#District 33|District 33]] • [[#District 34|District 34]] • [[#District 35|District 35]] • [[#District 36|District 36]] • [[#District 37|District 37]] • [[#District 38|District 38]] • [[#District 39|District 39]] • [[#District 40|District 40]] • [[#District 41|District 41]] • __NOTOC__
+|}
+
+== District 1 ==
+The 1st district is represented by Democrat [[Nnamdi Chukwuocha]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 2 ==
+The 2nd district is represented by Democrat [[Stephanie Bolden]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 3 ==
+The 3rd district is represented by Democrat [[Josue Ortega (politician)|Josue Ortega]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 4 ==
+The 4th district is represented by Republican [[Jeff Hilovsky]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 5 ==
+The 5th district is represented by Democrat [[Kendra Johnson]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 6 ==
+The 6th district is represented by Democrat [[Debra Heffernan]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 7 ==
+The 7th district is represented by Democrat [[Larry Lambert]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 8 ==
+The 8th district is represented by Democrat [[Sherae'a Moore]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 9 ==
+The 9th district is represented by Republican [[Kevin Hensley (politician)|Kevin Hensley]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 10 ==
+The 10th district is represented by Democrat [[Melanie Ross Levin]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 11 ==
+The 11th district is represented by Republican [[Jeffrey Spiegelman]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 12 ==
+The 12th district is represented by Democrat [[Krista Griffith]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 13 ==
+The 13th district is represented by Democrat [[DeShanna Neal]], who is eligible to run for re-election but has not yet stated if they will do so.
+
+== District 14 ==
+The 14th district is represented by Democrat [[Claire Snyder-Hall]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 15 ==
+The 15th district is represented by Democrat [[Kamela Smith]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 16 ==
+The 16th district is represented by Democrat [[Franklin Cooke Jr.]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 17 ==
+The 17th district is represented by Democrat [[Melissa Minor-Brown]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 18 ==
+The 18th district is represented by Democrat [[Sophie Phillips]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 19 ==
+The 19th district is represented by Democrat [[Kimberly Williams (politician)|Kimberly Williams]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 20 ==
+The 20th district is represented by Democrat [[Alonna Berry]], who is running for reelection.
+
+== District 21 ==
+The 21st district is represented by Democrat [[Frank Burns (Delaware politician)|Frank Burns]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 22 ==
+The 22nd district is represented by Republican [[Michael F. Smith]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 23 ==
+The 23rd district is represented by Democrat [[Mara Gorman]], who is retiring to [[2026 Delaware Senate election|run for state senate]] in the 8th district.<ref name=gorman-senate/>
+
+== District 24 ==
+The 24th district is represented by Democrat [[Edward Osienski]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 25 ==
+The 25th district is represented by Democrat [[Cyndie Romer]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 26 ==
+The 26th district is represented by Democrat [[Madinah Wilson-Anton]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 27 ==
+The 27th district is represented by Democrat [[Eric Morrison]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 28 ==
+The 28th district is represented by Democrat [[William Carson Jr.]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 29 ==
+The 29th district is represented by Democrat [[William Bush IV]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 30 ==
+The 30th district is represented by Republican [[W. Shannon Morris]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 31 ==
+The 31st district is represented by Democrat [[Sean Lynn (politician)|Sean Lynn]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 32 ==
+The 32nd district is represented by Democrat [[Kerri Evelyn Harris]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 33 ==
+The 33rd district is represented by Republican [[Charles Postles Jr.]], who announced on November 25, 2025, that he would not seek re-election.<ref name="Postles">{{cite news |last1=Pencek |first1=Matthew |title=State Rep. Charles Postles announces he won’t seek reelection in 2026 |url=https://www.coasttv.com/news/state-rep-charles-postles-announces-he-won-t-seek-reelection-in-2026/article_66f2bc24-570c-4cdc-9850-8c3adb4c5ebc.html |access-date=November 25, 2025 |work=CoastTV |date=November 25, 2025 |language=en}}</ref>
+
+== District 34 ==
+The 34th district is represented by Republican [[Lyndon Yearick]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 35 ==
+The 35th district is represented by Republican [[Jesse Vanderwende]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 36 ==
+The 36th district is represented by Republican [[Bryan Shupe]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 37 ==
+The 37th district is represented by Republican [[Valerie Jones Giltner]], who is eligible to run for re-election but has not yet stated if she will do so.
+
+== District 38 ==
+The 38th district is represented by Republican [[Ronald E. Gray]], who has stated that he will not be running for reelection and has endorsed Carlie Carey for his seat.
+
+== District 39 ==
+The 39th district is represented by Republican [[Daniel Short]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 40 ==
+The 40th district is represented by Republican [[Timothy Dukes]], who is eligible to run for re-election but has not yet stated if he will do so.
+
+== District 41 ==
+The 41st district is represented by Republican [[Richard G. Collins]], who announced on November 25, 2025, that he would not seek re-election in 2026.<ref name="Collins" />
+
+== References ==
+{{Reflist}}
+
+==External links==
+{{div col start|colwidth=60}}
+'''Official campaign websites for 1st district candidates'''
+*[https://www.nnamdi-de.com/ Nnamdi Chukwuocha (D)]
+'''Official campaign websites for 2nd district candidates'''
+*[https://www.michellebooker.com/ Michelle Booker (D)]
+'''Official campaign websites for 3rd district candidates'''
+*[https://believeinbland.com/ Dexter Bland (I)]
+*[https://shawndottery.com/ Shawn Dottery (R)]
+*[https://brandenforthepeople.com/ Brandon Fletcher-Dominguez (D)]
+'''Official campaign websites for 4th district candidates'''
+*[https://www.lindner4delaware.com/ Gregg Lindner (D)]
+*[https://votezitofsky.com/ Dan Zitofsky (R)]
+'''Official campaign websites for 6th district candidates'''
+*[https://www.raefordelaware.com/ Rae Krantz (D)]
+'''Official campaign websites for 7th district candidates'''
+*[https://larryfordelaware.com/ Larry Lambert (D)]
+'''Official campaign websites for 8th district candidates'''
+*[https://mooreforde.com/ Sherae'a Moore (D)]
+*[https://taylor4de.com/ Gary Taylor (R)]
+'''Official campaign websites for 9th district candidates'''
+*[https://electayanna.com/ Ayanna Khan-Flowers (D)]
+*[https://jamarforde.com/ Jamar Money (R)]
+'''Official campaign websites for 10th district candidates'''
+*[https://www.melanierosslevin.com/ Melanie Ross Levin (D)]
+'''Official campaign websites for 11th district candidates'''
+*[https://www.pleasevoteparker.com/ Tori Parker (D)]
+*[http://www.jeffderepresentative.com/ Jeffrey Spiegelman (R)]
+'''Official campaign websites for 12th district candidates'''
+*[https://kristagriffith.com/ Krista Griffith (D)]
+*[https://picksteve4delaware.com/ Steve Pickering (R)]
+'''Official campaign websites for 13th district candidates'''
+*[https://www.deshanna4district13.com/ DeShanna Neal (D)]
+'''Official campaign websites for 14th district candidates'''
+*[https://mikefordelaware.com/ Mike Simpler (R)]
+*[https://clairesnyderhall.com/ Claire Snyder-Hall (D)]
+'''Official campaign websites for 15th district candidates'''
+*[https://www.kamelasmithfordelaware.com/ Kamela Smith (D)]
+'''Official campaign websites for 16th district candidates'''
+*[https://enalaforchange.com/ Enala Mwashitete (R)]
+*[https://pamelasalaam.com/ Pamela Salaam (D)]
+'''Official campaign websites for 18th district candidates'''
+*[https://www.sophiekp4de.com/ Sophie Phillips (D)]
+'''Official campaign websites for 19th district candidates'''
+*[https://www.janycecolmeryfordelaware.com/ Janyce Colmery (R)]
+*[https://kimwilliamsforstaterep.weebly.com/ Kimberly Williams (D)]
+'''Official campaign websites for 20th district candidates'''
+*[https://www.alonnaberry.com/ Alonna Berry (D)]
+*[https://www.dvornickdelaware.com/ Gene Dvornick (R)]
+'''Official campaign websites for 21st district candidates'''
+*[https://changeforthe21st.org/ Frank Burns (D)]
+'''Official campaign websites for 22nd district candidates'''
+*[https://www.alexgreenfordelaware.com/ Alex Green (D)]
+*[https://www.ilikemikesmith.com/ Michael Smith (R)]
+'''Official campaign websites for 23rd district candidates'''
+*[https://www.davefor23.com/ David Redlawsk (D)]
+'''Official campaign websites for 24th district candidates'''
+*[https://goeddieo.org/ Edward Osienski (D)]
+'''Official campaign websites for 25th district candidates'''
+*[https://romerfordelaware.com/ Cyndie Romer (D)]
+'''Official campaign websites for 26th district candidates'''
+*[https://www.madinahfordelaware.com/ Madinah Wilson-Anton (D)]
+'''Official campaign websites for 27th district candidates'''
+*[https://ericmorrisonforde27th.com/ Eric Morrison (D)]
+'''Official campaign websites for 28th district candidates'''
+*[https://www.tyeishagrier.com/ Tyeisha Grier (D)]
+'''Official campaign websites for 29th district candidates'''
+*[https://bush29th.com/ William Bush (D)]
+'''Official campaign websites for 30th district candidates'''
+*[https://votemorris.com/ Shannon Morris (R)]
+'''Official campaign websites for 31st district candidates'''
+*[https://electantonbrogden.com/ Anton Brogden (R)]
+*[https://www.winwithlynn.org/ Sean Lynn (D)]
+'''Official campaign websites for 32nd district candidates'''
+*[https://kerrievelynharris.com/ Kerri Evelyn Harris (D)]
+'''Official campaign websites for 33rd district candidates'''
+*[https://www.hudsonforthe33rd.com/ Morgan Hudson (R)]
+*[https://www.joshuapenningtonfordistrict33.com/ Joshua Pennington (D)]
+'''Official campaign websites for 34th district candidates'''
+*[https://www.annienormanfordelaware.com/ Annie Norman (D)]
+*[https://lyearickfordelaware.com/ Lyndon Yearick (R)]
+'''Official campaign websites for 35th district candidates'''
+*[https://jesse35.com/ Jesse Vanderwende (R)]
+'''Official campaign websites for 36th district candidates'''
+*[https://andygorlich.com/ Andrew Gorlich (D)]
+*[https://bryanshupe.com/ Bryan Shupe (R)]
+'''Official campaign websites for 37th district candidates'''
+*[https://valeriefor37th.com/ Valerie Jones Giltner (R)]
+'''Official campaign websites for 38th district candidates'''
+*[https://www.carliecarey38th.com/ Carlie Carey (R)]
+*[https://www.maddenfordelaware.org/ Maureen Madden (D)]
+'''Official campaign websites for 41st district candidates'''
+*[https://ryanstuckey.com/ Ryan Stuckey (D)]
+
+{{div col end}}
+
+{{2026 United States elections}}
+{{Elections in Delaware footer}}
+
+[[Category:2026 Delaware elections]]
+[[Category:2026 state legislature elections in the United States|Delaware House]]
+[[Category:Delaware House of Representatives elections]]

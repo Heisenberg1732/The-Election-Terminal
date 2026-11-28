@@ -1,0 +1,1713 @@
+<!-- title: 2026 Massachusetts Senate election -->
+{{Short description|none}}
+{{Distinguish|2026 United States Senate election in Massachusetts}}
+{{Use American English|date=June 2026}}
+{{Infobox election
+| registered = 
+| turnout = 
+| election_name = 2026 Massachusetts Senate election
+| country = Massachusetts
+| type = legislative
+| ongoing = no
+| previous_election = 2024 Massachusetts Senate election
+| previous_year = 2024
+| next_election = 2028 Massachusetts Senate election
+| next_year = 2028
+| seats_for_election = All 40 seats in the [[Massachusetts Senate]]
+| majority_seats = 21
+| election_date = November 3, 2026
+| image1 = {{CSS image crop|Image = Karen E. Spilka.jpg|bSize = 150|cWidth = 150|cHeight = 165|oTop = 0|oLeft = 0}}
+| leader1 = [[Karen Spilka]]
+| party1 = Massachusetts Democratic Party
+| leader_since1 = February 28, 2018
+| leaders_seat1 = [[Massachusetts Senate's 2nd Middlesex and Norfolk district|Middlesex and Norfolk]]
+| last_election1 = 35 seats
+| seats_before1 = 35
+| seats1 = 
+| seat_change1 = 
+| popular_vote1 = 
+| percentage1 = 
+| swing1 = 
+| image2 = {{CSS image crop|Image = Bruce Tarr 2010.jpg|bSize = 150|cWidth = 150|cHeight = 165|oTop = 0|oLeft = 0}}
+| leader2 = [[Bruce Tarr]]
+| party2 = Massachusetts Republican Party
+| leader_since2 = January 3, 2011
+| leaders_seat2 = [[Massachusetts Senate's 1st Essex and Middlesex district|1st Essex and Middlesex]]
+| last_election2 = 5 seats
+| seats_before2 = 5
+| seats2 = 
+| seat_change2 = 
+| popular_vote2 = 
+| percentage2 = 
+| swing2 = 
+| map_image = 
+| map_caption = 
+| title = [[President of the Massachusetts Senate|President]]
+| before_election = [[Karen Spilka]]
+| before_party = Massachusetts Democratic Party
+| after_election = 
+| after_party = 
+}}
+{{Elections in Massachusetts sidebar}}
+
+The '''2026 Massachusetts Senate election''' will be held on November 3, 2026, alongside the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Primary elections will be held on September 1, 2026.<ref>{{cite news |last1=Shook |first1=Ashley |date=September 22, 2025 |title=Massachusetts legislature approves 2026 primary election date |url=https://www.wwlp.com/news/massachusetts/massachusetts-legislature-approves-2026-primary-election-date/ |access-date=March 9, 2026 |work=[[WWLP]] |language=en}}</ref> Voters will elect members of the [[Massachusetts Senate]] in all 40 of the [[U.S. state]] of [[Massachusetts]]'s legislative districts to serve a two-year term.<ref>{{Cite web |title=Massachusetts State Senate elections, 2026 |url=https://ballotpedia.org/Massachusetts_State_Senate_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref> The election will coincide with [[2026 United States elections|United States national elections]] and [[2026 Massachusetts elections|Massachusetts state elections]], including [[2026 United States Senate election in Massachusetts|U.S. Senate]], [[2026 United States House of Representatives elections in Massachusetts|U.S. House]], [[2026 Massachusetts gubernatorial election|Governor]], and [[2026 Massachusetts House of Representatives election|Massachusetts House]].<ref>{{Cite web |title=Upcoming Elections |url=https://www.sec.state.ma.us/divisions/elections/recent-updates/upcoming-elections.htm |access-date=March 9, 2026 |website=[[Massachusetts Secretary of the Commonwealth]]}}</ref>
+
+[[Democratic Party (United States)|Democrats]] won 35 seats in [[2024 Massachusetts Senate election|2024]]. This fell to 34 after state senator [[Edward J. Kennedy|Ed Kennedy]] died in October 2025. He was replaced in a special election by fellow Democrat [[Vanna Howard]], bringing Democrats back to 35 seats.<ref name=":3" /> [[Republican Party (United States)|Republicans]] would need to net 16 seats to flip control of the chamber.<ref name=";2" /><ref name=";4" /> However, Republicans are leaving 29 seats—a majority—uncontested.<ref>{{Cite web |last=Lisinski |first=Chris |date=2026-05-28 |title=Yet again, legislative competition in Massachusetts will be woeful |url=https://commonwealthbeacon.org/politics/yet-again-legislative-competition-in-massachusetts-will-be-woeful/ |access-date=2026-06-08 |website=CommonWealth Beacon |language=en-US}}</ref>
+
+== 2026 special election: 1st Middlesex ==
+A special election in the [[Massachusetts Senate's 1st Middlesex district|1st Middlesex district]] was called after Democratic senator [[Edward J. Kennedy|Ed Kennedy]] died in October 2025. The election was won by Democratic state representative [[Vanna Howard]].<ref name=":3">{{Cite news |last=Kuznitz |first=Alison |date=March 4, 2026 |title=State Rep. Vanna Howard wins special election for Lowell state Senate seat |url=https://www.masslive.com/politics/2026/03/state-rep-vanna-howard-wins-special-election-for-lowell-state-senate-seat.html |access-date=March 8, 2026 |work=[[MassLive]]}}</ref>
+
+{{Election box begin no change|title=Primary election results<ref name=";2">{{cite web|title=Special General Election: 2026 - State Senate -1st Middlesex |url=https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:9|website=[[Massachusetts Secretary of the Commonwealth]] |access-date=March 11, 2026}}</ref><ref name=";4">{{cite web|title=Election Results Archive |url=https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:9/stage:Primaries/special_only_operand:=/special_only:1 |website=[[Massachusetts Secretary of the Commonwealth]] |access-date=March 8, 2026}}</ref>
+}}
+|-
+!colspan="5"|[[Massachusetts Democratic Party|Democratic Party]] primary results
+|-
+{{Election box winning candidate with party link no change|party=Massachusetts Democratic Party|candidate=[[Vanna Howard]]|votes=3339|percentage={{percentage|3339|{{sum|5743}}|2|pad=yes}}}}
+{{Election box candidate with party link no change|party=Massachusetts Democratic Party|candidate=[[Rodney Elliot]]|votes=2375|percentage={{percentage|2375|{{sum|5743}}|2|pad=yes}}}}
+{{Election box write-in with party link no change
+| votes = 29
+| percentage = {{percentage|29|{{sum|5743}}|2|pad=yes}}
+}}
+{{Election box total no change|votes={{sum|3339|2375|29}}|percentage=100.00%}}
+|-
+!colspan="5"|[[Massachusetts Republican Party|Republican Party]] primary results
+|-
+{{Election box winning candidate with party link no change|party=Massachusetts Republican Party|candidate=Sam Meas (write-in)|votes=372|percentage={{percentage|372|{{sum|626}}|2|pad=yes}}}}
+{{Election box write-in with party link no change
+| votes = 254
+| percentage = {{percentage|254|{{sum|626}}|2|pad=yes}}
+}}
+{{Election box total no change|votes={{sum|372|254}}|percentage=100.00%}}
+{{Election box end}}
+
+{{Election box begin no change
+|title = General election results<ref name=";2" /><ref>{{cite web|title=2026 State Senate Special General Election|url=https://electionstats.state.ma.us/elections/view/171923/|website=[[Massachusetts Secretary of the Commonwealth]]|access-date=March 18, 2026}}</ref>
+}}
+{{Election box winning candidate with party link no change
+|party = Massachusetts Democratic Party
+|candidate = [[Vanna Howard]]
+|votes = 4306
+|percentage = {{percentage|4306|{{sum|4306|1699|1379|16}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+|party = Massachusetts Republican Party
+|candidate = Sam Meas
+|votes = 1699
+|percentage = {{percentage|1699|{{sum|4306|1699|1379|16}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+|party = Independent
+|candidate = Joe Espinola
+|votes = 1379
+|percentage = {{percentage|1379|{{sum|4306|1699|1379|16}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+|votes = 16
+|percentage = {{percentage|16|{{sum|4306|1699|1379|16}}|2|pad=yes}}
+}}
+{{Election box total no change
+|votes= {{sum|4306|1699|1379|16}}
+|percentage= 100.00%
+}}
+{{Election box hold with party link no change
+|loser = Massachusetts Republican Party
+|winner = Massachusetts Democratic Party
+}}
+{{Election box end}}
+
+== Retirements ==
+
+# [[Massachusetts Senate's 2nd Middlesex district|2nd Middlesex:]] [[Patricia D. Jehlen]] is retiring.<ref name=":0">{{Cite web |title=‘It’s time to move on’: Longtime Somerville state senator says she won’t run for reelection |url=https://www.bostonglobe.com/2025/12/09/metro/somerville-cambridge-pat-jehlen-state-house-senate-reelection/ |access-date=March 13, 2026 |website=[[The Boston Globe]] |language=en-US|date=December 10, 2025|last=Gross|first=Samantha J.|url-access=subscription}}</ref>
+# [[Massachusetts Senate's 5th Middlesex district|5th Middlesex:]] [[Jason Lewis (Massachusetts politician)|Jason Lewis]] is retiring.<ref name=":2">{{Cite web |date=2026-02-24 |title=State senator who helped pass millionaire's tax, school funding reform won't run for reelection |url=https://www.wgbh.org/news/politics/2026-02-24/state-senator-who-helped-pass-millionaires-tax-school-funding-reform-wont-run-for-reelection |access-date=2026-03-08 |website=[[WGBH-TV]] |language=en}}</ref>
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|D}}
+| January 22, 2026
+|}
+
+== Summary of results by [[Massachusetts Senate|Senate]] district ==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! class="unsortable" |[[Massachusetts Senate|Senate]] district
+! {{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=Dave's Redistricting |url=https://davesredistricting.org/maps#viewmap::b32decd8-3ed9-4ab2-876b-c92cfa798e33 |access-date=September 7, 2026 |language=en}}</ref>
+![[Incumbent]]
+! colspan="2" |Party
+!Elected Senator
+! colspan="2" |Party
+|-
+|[[Massachusetts Senate's Berkshire, Hampshire, Franklin and Hampden district|Berkshire, Hampden, Franklin and Hampshire]]
+| {{Shading PVI|D|33.3}}
+|[[Paul Mark]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's Bristol and Norfolk district|Bristol and Norfolk]]
+| {{Shading PVI|D|15.8}}
+|[[Paul Feeney]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 1st Bristol and Plymouth district|1st Bristol and Plymouth]]
+| {{Shading PVI|R|6.9}}
+|[[Michael Rodrigues (politician)|Michael Rodrigues]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 2nd Bristol and Plymouth district|2nd Bristol and Plymouth]]
+| {{Shading PVI|D|3.1}}
+|[[Mark Montigny]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 1st Plymouth and Bristol district|3rd Bristol and Plymouth]]
+| {{Shading PVI|R|4.7}}
+|[[Kelly Dooner]]
+| style="background:{{party color|Republican Party (United States)}};" |
+|Rep
+|
+|
+|
+|-
+|[[Massachusetts Senate's Cape and Islands district|Cape and Islands]]
+| {{Shading PVI|D|27.6}}
+|[[Julian Cyr]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 1st Essex district|1st Essex]]
+| {{Shading PVI|D|9.8}}
+|[[Pavel Payano]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 2nd Essex district|2nd Essex]]
+| {{Shading PVI|D|23.0}}
+|[[Joan Lovely]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 3rd Essex district|3rd Essex]]
+| {{Shading PVI|D|18.7}}
+|[[Brendan Crighton]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 1st Essex and Middlesex district|1st Essex and Middlesex]]
+| {{Shading PVI|D|22.6}}
+|[[Bruce Tarr]]
+| style="background:{{party color|Republican Party (United States)}};" |
+|Rep
+|
+|
+|
+|-
+|[[Massachusetts Senate's 2nd Essex and Middlesex district|2nd Essex and Middlesex]]
+| {{Shading PVI|D|14.4}}
+|[[Barry Finegold]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's Hampden district|Hampden]]
+| {{Shading PVI|D|29.3}}
+|[[Adam Gomez]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 1st Hampden and Hampshire district|Hampden, Hampshire and Worcester]]
+| {{Shading PVI|D|8.0}}
+|[[Jacob Oliveira]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 2nd Hampden and Hampshire district|Hampden and Hampshire]]
+| {{Shading PVI|D|9.0}}
+|[[John Velis]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's Hampshire, Franklin and Worcester district|Hampshire, Franklin and Worcester]]
+| {{Shading PVI|D|42.0}}
+|[[Jo Comerford]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 1st Middlesex district|1st Middlesex]]
+| {{Shading PVI|D|11.0}}
+|[[Vanna Howard]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 2nd Middlesex district|2nd Middlesex]]
+| {{Shading PVI|D|61.7}}
+|[[Patricia Jehlen]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 3rd Middlesex district|3rd Middlesex]]
+| {{Shading PVI|D|42.8}}
+|[[Michael J. Barrett|Michael Barrett]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 4th Middlesex district|4th Middlesex]]
+| {{Shading PVI|D|32.2}}
+|[[Cindy Friedman]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 5th Middlesex district|5th Middlesex]]
+| {{Shading PVI|D|31.8}}
+|[[Jason Lewis (Massachusetts politician)|Jason Lewis]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 1st Middlesex and Norfolk district|Norfolk and Middlesex]]
+| {{Shading PVI|D|61.9}}
+|[[Cynthia Creem]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 2nd Middlesex and Norfolk district|Middlesex and Norfolk]]
+| {{Shading PVI|D|40.0}}
+|[[Karen Spilka]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's Middlesex and Suffolk district|Middlesex and Suffolk]]
+| {{Shading PVI|D|55.7}}
+|[[Sal DiDomenico]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's Middlesex and Worcester district|Middlesex and Worcester]]
+| {{Shading PVI|D|40.8}}
+|[[Jamie Eldridge|James Eldridge]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's Norfolk, Bristol and Plymouth district|Norfolk, Plymouth and Bristol]]
+| {{Shading PVI|D|20.2}}
+|[[William Driscoll]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's Norfolk, Bristol and Middlesex district|Norfolk, Worcester and Middlesex]]
+| {{Shading PVI|D|23.3}}
+|[[Becca Rausch|Rebecca Rausch]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's Norfolk and Plymouth district|Norfolk and Plymouth]]
+| {{Shading PVI|D|13.9}}
+|[[John F. Keenan (politician)|John Keenan]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's Norfolk and Suffolk district|Norfolk and Suffolk]]
+| {{Shading PVI|D|34.4}}
+|[[Mike Rush|Michael Rush]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's Plymouth and Barnstable district|Plymouth and Barnstable]]
+| {{Shading PVI|D|10.5}}
+|[[Dylan Fernandes]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's Plymouth and Norfolk district|1st Plymouth and Norfolk]]
+| {{Shading PVI|D|18.5}}
+|[[Patrick O'Connor (Massachusetts politician)|Patrick O'Connor]]
+| style="background:{{party color|Republican Party (United States)}};" |
+|Rep
+|
+|
+|
+|-
+|[[Massachusetts Senate's 2nd Plymouth and Bristol district|2nd Plymouth and Norfolk]]
+| {{Shading PVI|D|22.2}}
+|[[Michael Brady (politician)|Michael Brady]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 1st Suffolk district|1st Suffolk]]
+| {{Shading PVI|D|48.5}}
+|[[Nick Collins (politician)|Nicholas Collins]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 2nd Suffolk district|2nd Suffolk]]
+| {{Shading PVI|D|74.0}}
+|[[Liz Miranda]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 3rd Suffolk district|3rd Suffolk]]
+| {{Shading PVI|D|34.1}}
+|[[Lydia Edwards]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 2nd Suffolk and Middlesex district|Suffolk and Middlesex]]
+| {{Shading PVI|D|61.6}}
+|[[William Brownsberger]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 1st Worcester district|1st Worcester]]
+| {{Shading PVI|D|29.5}}
+|[[Robyn Kennedy]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's 2nd Worcester district|2nd Worcester]]
+| {{Shading PVI|D|19.9}}
+|[[Michael O. Moore|Michael Moore]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's Worcester, Hampden, Hampshire and Middlesex district|Worcester and Hampshire]]
+| {{Shading PVI|D|0.3}}
+|[[Peter Durant]]
+| style="background:{{party color|Republican Party (United States)}};" |
+|Rep
+|
+|
+|
+|-
+|[[Massachusetts Senate's Worcester and Middlesex district|Worcester and Middlesex]]
+| {{Shading PVI|D|15.3}}
+|[[John J. Cronin|John Cronin]]
+| style="background:{{party color|Democratic Party (United States)}};" |
+|Dem
+|
+|
+|
+|-
+|[[Massachusetts Senate's Worcester and Norfolk district|Worcester and Hampden]]
+| {{Shading PVI|R|4.7}}
+|[[Ryan Fattman]]
+| style="background:{{party color|Republican Party (United States)}};" |
+|Rep
+|
+|
+|
+|}
+
+== Detailed results ==
+Candidate lists and election results according to the [[Secretary of the Commonwealth of Massachusetts]].<ref name=":6">{{Cite web |title=2026 Democratic State Primary Candidates |url=https://www.sec.state.ma.us/divisions/elections/research-and-statistics/dem-state-primary-candidates2026.htm |access-date=2026-06-08 |website=www.sec.state.ma.us}}</ref><ref name=":7">{{Cite web |title=2026 Republican State Primary Candidates |url=https://www.sec.state.ma.us/divisions/elections/research-and-statistics/rep-state-primary-candidates2026.htm |access-date=2026-06-08 |website=www.sec.state.ma.us}}</ref><ref>{{Cite web |title=Election Results Archive |url=https://electionstats.state.ma.us/elections/search/year_from:2026/year_to:2026/office_id:9 |access-date=October 1, 2026 |website=[[Massachusetts Secretary of the Commonwealth]]}}</ref>
+
+{| id=toc class=toc summary=Contents
+| align=center |
+[[#Berkshire, Hampden, Franklin and Hampshire|Berkshire, Hampden, Franklin and Hampshire]] • [[#Bristol and Norfolk|Bristol and Norfolk]] • [[#1st Bristol and Plymouth|1st Bristol and Plymouth]] • [[#2nd Bristol and Plymouth|2nd Bristol and Plymouth]] • [[#3rd Bristol and Plymouth|3rd Bristol and Plymouth]] • [[#Cape and Islands|Cape and Islands]] • [[#1st Essex|1st Essex]] • [[#2nd Essex|2nd Essex]] • [[#3rd Essex|3rd Essex]] • [[#1st Essex and Middlesex|1st Essex and Middlesex]] • [[#2nd Essex and Middlesex|2nd Essex and Middlesex]] • [[#Hampden|Hampden]] • [[#Hampden, Hampshire and Worcester|Hampden, Hampshire and Worcester]] • [[#Hampden and Hampshire|Hampden and Hampshire]] • [[#Hampshire, Franklin and Worcester|Hampshire, Franklin and Worcester]] • [[#1st Middlesex|1st Middlesex]] • [[#2nd Middlesex|2nd Middlesex]] • [[#3rd Middlesex|3rd Middlesex]] • [[#4th Middlesex|4th Middlesex]] • [[#5th Middlesex|5th Middlesex]] • [[#Norfolk and Middlesex|Norfolk and Middlesex]] • [[#Middlesex and Norfolk|Middlesex and Norfolk]] • [[#Middlesex and Suffolk|Middlesex and Suffolk]] • [[#Middlesex and Worcester|Middlesex and Worcester]] • [[#Norfolk, Plymouth and Bristol|Norfolk, Plymouth and Bristol]] • [[#Norfolk, Worcester and Middlesex|Norfolk, Worcester and Middlesex]] • [[#Norfolk and Plymouth|Norfolk and Plymouth]] • [[#Norfolk and Suffolk|Norfolk and Suffolk]] • [[#Plymouth and Barnstable|Plymouth and Barnstable]] • [[#1st Plymouth and Norfolk|1st Plymouth and Norfolk]] • [[#2nd Plymouth and Norfolk|2nd Plymouth and Norfolk]] • [[#1st Suffolk|1st Suffolk]] • [[#2nd Suffolk|2nd Suffolk]] • [[#3rd Suffolk|3rd Suffolk]] • [[#Suffolk and Middlesex|Suffolk and Middlesex]] • [[#1st Worcester|1st Worcester]] • [[#2nd Worcester|2nd Worcester]] • [[#Worcester and Hampshire|Worcester and Hampshire]] • [[#Worcester and Middlesex|Worcester and Middlesex]] • [[#Worcester and Hampden|Worcester and Hampden]]__NOTOC__
+|}
+
+=== Berkshire, Hampden, Franklin and Hampshire ===
+Incumbent Democrat [[Paul Mark]] is running for re-election. No candidates filed to run in the Republican primary, though one ran a write-in campaign.
+
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Paul Mark]] (incumbent)
+| votes = 23514
+| percentage = {{percentage|23514|{{sum|23514|122}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 122
+| percentage = {{percentage|122|{{sum|23514|122}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|23514|122}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Gabriel Greenspan (write-in)
+| votes = 81
+| percentage = {{percentage|81|{{sum|81|124}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 124
+| percentage = {{percentage|124|{{sum|81|124}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|81|124}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== Bristol and Norfolk ===
+Incumbent Democrat [[Paul Feeney]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Paul Feeney]] (incumbent)
+| votes = 17955
+| percentage = {{percentage|17955|{{sum|17955|35}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 35
+| percentage = {{percentage|35|{{sum|17955|35}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|17955|35}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== 1st Bristol and Plymouth ===
+Incumbent Democrat [[Michael Rodrigues (politician)|Michael Rodrigues]] is running for re-election. He will face Gabriel "Boomer" Amaral, the winner of the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Michael Rodrigues (politician)|Michael Rodrigues]] (incumbent)
+| votes = 11929
+| percentage = {{percentage|11929|{{sum|11929|23}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 23
+| percentage = {{percentage|23|{{sum|11929|23}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|11929|23}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Gabriel "Boomer" Amaral
+| votes = 3573
+| percentage = {{percentage|3573|{{sum|3573|3488|19}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Manny Silva
+| votes = 3488
+| percentage = {{percentage|3488|{{sum|3573|3488|19}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 19
+| percentage = {{percentage|19|{{sum|3573|3488|19}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|3573|3488|19}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== 2nd Bristol and Plymouth ===
+Incumbent Democrat [[Mark Montigny]] is running for re-election and was unopposed in the Democratic primary. Robert McConnell ran unopposed for the Republican nomination.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Mark Montigny]] (incumbent)
+| votes = 12866
+| percentage = {{percentage|12866|{{sum|12866|89}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 89
+| percentage = {{percentage|89|{{sum|12866|89}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|12866|89}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Robert McConnell
+| votes = 6210
+| percentage = {{percentage|6210|{{sum|6210|61}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 61
+| percentage = {{percentage|61|{{sum|6210|61}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|6210|61}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== 3rd Bristol and Plymouth ===
+Incumbent Republican [[Kelly Dooner]] is running for re-election. No candidates filed to run in the Democratic primary.
+{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Kelly Dooner]] (incumbent)
+| votes = 8437
+| percentage = {{percentage|8437|{{sum|8437|21}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 21
+| percentage = {{percentage|21|{{sum|8437|21}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|8437|21}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== Cape and Islands ===
+Incumbent Democrat [[Julian Cyr]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Julian Cyr]] (incumbent)
+| votes = 27905
+| percentage = {{percentage|27905|{{sum|27905|120}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 120
+| percentage = {{percentage|120|{{sum|27905|120}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = 
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== 1st Essex ===
+Incumbent Democrat [[Pavel Payano]] is running for re-election. No candidates filed to run in the Republican primary, though one write-in candidate filed.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Pavel Payano]] (incumbent)
+| votes = 7447
+| percentage = {{percentage|7447|{{sum|7447|148}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 148
+| percentage = {{percentage|148|{{sum|7447|148}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|7447|148}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Fraylin S. Angelina (write-in)
+| votes = 76
+| percentage = {{percentage|76|{{sum|76|497}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 497
+| percentage = {{percentage|497|{{sum|76|497}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|76|497}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== 2nd Essex ===
+Incumbent Democrat [[Joan Lovely]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Joan Lovely]] (incumbent)
+| votes = 23628
+| percentage = {{percentage|23628|{{sum|23826|92}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 92
+| percentage = {{percentage|92|{{sum|23826|92}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|23826|92}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== 3rd Essex ===
+Incumbent Democrat [[Brendan Crighton]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Brendan Crighton]] (incumbent)
+| votes = 16630
+| percentage = {{percentage|16630|{{sum|16630|63}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 63
+| percentage = {{percentage|63|{{sum|16630|63}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|16630|63}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== 1st Essex and Middlesex ===
+Incumbent Republican [[Bruce Tarr]] is running for re-election. No candidates filed to run in the Democratic primary.
+{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Bruce Tarr]] (incumbent)
+| votes = 9995
+| percentage = {{percentage|9995|{{sum|9995|64}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 64
+| percentage = {{percentage|64|{{sum|9995|64}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|9995|64}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== 2nd Essex and Middlesex ===
+Incumbent Democrat [[Barry Finegold]] is running for re-election and was unopposed in the Democratic primary. Ted Semesnyei ran unopposed for the Republican nomination.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Barry Finegold]] (incumbent)
+| votes = 21178
+| percentage = {{percentage|21178|{{sum|21178|74}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 74
+| percentage = {{percentage|74|{{sum|21178|74}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|21178|74}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Ted Semesnyei
+| votes = 6909
+| percentage = {{percentage|6909|{{sum|6909|62}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 62
+| percentage = {{percentage|62|{{sum|6909|62}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|6909|62}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== Hampden ===
+Incumbent Democrat [[Adam Gomez]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Adam Gomez]] (incumbent)
+| votes = 10739
+| percentage = {{percentage|10739|{{sum|10739|122}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 122
+| percentage = {{percentage|122|{{sum|10739|122}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|10739|122}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== Hampden, Hampshire and Worcester ===
+Incumbent Democrat [[Jacob Oliveira]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Jacob Oliveira]] (incumbent)
+| votes = 21217
+| percentage = {{percentage|21217|{{sum|21217|83}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 83
+| percentage = {{percentage|83|{{sum|21217|83}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|21217|83}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== Hampden and Hampshire ===
+Incumbent Democrat [[John Velis]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[John Velis]] (incumbent)
+| votes = 16684
+| percentage = {{percentage|16684|{{sum|16684|83}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 83
+| percentage = {{percentage|83|{{sum|16684|83}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|16684|83}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== Hampden, Franklin and Worcester ===
+Incumbent Democrat [[Jo Comerford]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Jo Comerford]] (incumbent)
+| votes = 23570
+| percentage = {{percentage|23570|{{sum|23570|53}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 53
+| percentage = {{percentage|53|{{sum|23570|53}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|23570|53}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== 1st Middlesex ===
+Incumbent Democrat [[Vanna Howard]] is running for re-election after previously winning a special election to succeed deceased representative [[Edward J. Kennedy]]. She was unopposed in the Democratic primary. Sam Meas ran unopposed for the Republican nomination. 
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Vanna Howard]] (incumbent)
+| votes = 12604
+| percentage = {{percentage|12604|{{sum|12604|143}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 143
+| percentage = {{percentage|143|{{sum|12604|143}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|12604|143}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Sam Meas
+| votes = 4000
+| percentage = {{percentage|4000|{{sum|4000|37}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 37
+| percentage = {{percentage|37|{{sum|4000|37}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|4000|37}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== 2nd Middlesex ===
+Incumbent [[Patricia D. Jehlen]] is retiring.<ref name=":0" /> The district covers [[Medford, Massachusetts|Medford]], [[Somerville, Massachusetts|Somerville]], [[Winchester, Massachusetts|Winchester]], and parts of northwest [[Cambridge, Massachusetts|Cambridge]]. Five candidates qualified for the Democratic primary, which was won by [[Erika Uyterhoeven]]. No candidates filed to run in the Republican primary.
+
+==== Democratic primary ====
+
+===== Candidates =====
+
+====== Nominee ======
+* [[Erika Uyterhoeven]], state representative from the [[Massachusetts House of Representatives' 27th Middlesex district|27th Middlesex district]] (2021–present)<ref>{{Cite news |last=Glickman |first=Julian |date=March 5, 2026 |title=State Rep. Erika Uyterhoeven announces state Senate campaign at Medford/Tufts station |url=https://www.tuftsdaily.com/article/2026/03/state-rep-erika-uyterhoeven-announces-state-senate-campaign-at-medfordtufts-station |access-date=March 13, 2026 |work=[[The Tufts Daily]]}}</ref>
+
+====== Eliminated in primary ======
+* Burhan Azeem, [[Cambridge, Massachusetts|Cambridge]] city councilor and vice mayor<ref>{{Cite web |title=Vice Mayor Burhan Azeem |url=https://www.cambridgema.gov/Departments/citycouncil/members/burhanazeem |access-date=2026-06-08 |website=www.cambridgema.gov |language=en}}</ref>
+* [[Christine Barber]], state representative from the [[Massachusetts House of Representatives' 34th Middlesex district|34th Middlesex district]] (2015–present)<ref>{{Cite web |title=State Representative Christine Barber, Somerville Democrat, to seek state Senate seat - The Boston Globe |url=https://www.bostonglobe.com/2026/01/12/metro/christine-barber-somerville-democrat/ |access-date=2026-01-14 |website=BostonGlobe.com |language=en-US}}</ref>
+* Tom Hopcroft, [[Winchester, Massachusetts|Winchester]] school committee member and climate entrepreneur<ref>{{Cite web |last=Wise |first=Sydney |date=2026-01-08 |title=Second candidate seeks Jehlen's seat |url=https://www.cambridgeday.com/2026/01/08/second-candidate-seeks-jehlens-seat/ |access-date=2026-01-14 |website=Cambridge Day |language=en-US}}</ref>
+* Matt McLaughlin, [[Somerville, Massachusetts|Somerville]] city councilor from Ward 1<ref name=":0" />
+
+====== Declined ======
+* [[Patricia D. Jehlen]], incumbent state senator (2005–present)<ref name=":0" />
+
+===== Results =====
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Erika Uyterhoeven]]
+| votes = 12546
+| percentage = {{percentage|12546|{{sum|12546|10340|6201|4218|666|38}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Christine Barber]]
+| votes = 10340
+| percentage = {{percentage|10340|{{sum|12546|10340|6201|4218|666|38}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Burhan Azeem
+| votes = 6201
+| percentage = {{percentage|6201|{{sum|12546|10340|6201|4218|666|38}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Matt McLaughlin
+| votes = 4218
+| percentage = {{percentage|4218|{{sum|12546|10340|6201|4218|666|38}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Tom Hopcroft
+| votes = 666
+| percentage = {{percentage|666|{{sum|12546|10340|6201|4218|666|38}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 38
+| percentage = {{percentage|38|{{sum|12546|10340|6201|4218|666|38}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|12546|10340|6201|4218|666|38}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== 3rd Middlesex ===
+Incumbent Democrat [[Michael J. Barrett]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Michael J. Barrett]] (incumbent)
+| votes = 22343
+| percentage = {{percentage|22343|{{sum|22343|60}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 60
+| percentage = {{percentage|60|{{sum|22343|60}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|22343|60}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== 4th Middlesex ===
+Incumbent Democrat [[Cindy Friedman]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Cindy Friedman]] (incumbent)
+| votes = 23319
+| percentage = {{percentage|23319|{{sum|23319|59}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 59
+| percentage = {{percentage|59|{{sum|23319|59}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|22343|60}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== 5th Middlesex ===
+Incumbent [[Jason Lewis (Massachusetts politician)|Jason Lewis]] is retiring.<ref name=":1">{{Cite news |last=Putnam |first=Ellen |date=February 25, 2026 |title=State Senate: Lewis Will Retire, Lipper-Garabedian Will Run |url=https://themelrosemessenger.org/articles/2026/02/lewis2.html |access-date=March 8, 2026 |work=The Melrose Messenger}}</ref> The district covers [[Melrose, Massachusetts|Melrose]], [[Malden, Massachusetts|Malden]], [[Reading, Massachusetts|Reading]], [[Stoneham, Massachusetts|Stoneham]], [[Wakefield, Massachusetts|Wakefield]], and [[Winchester, Massachusetts|Winchester]]. [[Kate Lipper-Garabedian]] won the Democratic primary, which three candidates qualified for. No candidates filed to run in the Republican primary.
+
+==== Democratic primary ====
+
+===== Candidates =====
+
+====== Nominee ======
+* [[Kate Lipper-Garabedian]], state representative from the [[Massachusetts House of Representatives' 32nd Middlesex district|32nd Middlesex district]] (2020–present)<ref name=":1" />
+
+====== Eliminated in primary ======
+* Carey McDonald, [[Malden, Massachusetts|Malden]] city councilor-at-large<ref>{{Cite web |title=Staff Directory • Carey McDonald |url=https://www.cityofmalden.org/directory.aspx?EID=247 |access-date=2026-06-08 |website=www.cityofmalden.org}}</ref>
+* Ryan O'Malley, [[Malden, Massachusetts|Malden]] city councilor from Ward 4<ref>{{Cite web |title=Staff Directory • Ryan O'Malley |url=https://www.cityofmalden.org/directory.aspx?EID=145 |access-date=2026-06-08 |website=www.cityofmalden.org}}</ref>
+
+====== Declined ======
+* [[Jason Lewis (Massachusetts politician)|Jason Lewis]], incumbent state senator (2014–present)<ref name=":1" />
+* [[Steven Ultrino|Steve Ultrino]], state representative from the [[Massachusetts House of Representatives' 33rd Middlesex district|33rd Middlesex district]] (2015–present)<ref name=":2" />
+* [[Michael S. Day|Michael Day]], state representative from the [[Massachusetts House of Representatives' 31st Middlesex district|31st Middlesex district]] (2015–present)<ref name=":2" />
+
+===== Endorsements =====
+{{Endorsements box
+|title=Kate Lipper-Garabedian
+|list=
+;State senators
+*[[Jason Lewis (Massachusetts politician)|Jason Lewis]], incumbent state senator (2014–present)<ref>{{cite web |last1=Lewis |first1=Jason |title=Sen. Jason Lewis endorses Kate Lipper-Garabedian for 5th Middlesex Senate seat |url=https://winchesternews.org/20260826_sen-jason-lewis-endorses-kate-lipper-garabedian-for-5th-middlesex-senate-seat/ |website=Winchester News |access-date=August 25, 2026 |date=August 25, 2026}}</ref>
+}}
+{{Endorsements box
+|title=Carey McDonald
+|list=
+;Organizations
+*Massachusetts [[Working Families Party]]<ref name=WFP>{{cite web|url=https://workingfamilies.org/2026/06/massachusetts-working-families-party-endorses-eight-working-class-champions-for-state-legislature/|title=Massachusetts Working Families Party Endorses Eight Working Class Champions for State Legislature|date=June 11, 2026}}</ref>
+}}
+
+===== Results =====
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Kate Lipper-Garabedian]]
+| votes = 15890
+| percentage = {{percentage|15890|{{sum|15890|5825|3319|98}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Carey McDonald
+| votes = 5825
+| percentage = {{percentage|5825|{{sum|15890|5825|3319|98}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Ryan O'Malley
+| votes = 3319
+| percentage = {{percentage|3319|{{sum|15890|5825|3319|98}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 98
+| percentage = {{percentage|98|{{sum|15890|5825|3319|98}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|15890|5825|3319|98}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== Norfolk and Middlesex ===
+Incumbent Democrat [[Cynthia Stone Creem]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Cynthia Stone Creem]] (incumbent)
+| votes = 24439
+| percentage = {{percentage|24439|{{sum|24439|170}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 170
+| percentage = {{percentage|170|{{sum|24439|170}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|24439|170}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== Middlesex and Norfolk ===
+Incumbent Democrat [[Karen Spilka]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Karen Spilka]] (incumbent)
+| votes = 21480
+| percentage = {{percentage|21480|{{sum|21480|94}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 94
+| percentage = {{percentage|94|{{sum|21480|94}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|21480|94}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== Middlesex and Suffolk ===
+Incumbent Democrat [[Sal DiDomenico]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Sal DiDomenico]] (incumbent)
+| votes = 14079
+| percentage = {{percentage|14079|{{sum|14079|99}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 99
+| percentage = {{percentage|99|{{sum|14079|99}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|14079|99}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== Middlesex and Worcester ===
+Incumbent Democrat [[Jamie Eldridge]] is running for re-election and was unopposed in the Democratic primary. Tim Shea ran unopposed for the Republican nomination.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Jamie Eldridge]] (incumbent)
+| votes = 23038
+| percentage = {{percentage|23038|{{sum|23038|63}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 63
+| percentage = {{percentage|63|{{sum|23038|63}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|23038|63}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Tim Shea
+| votes = 4515
+| percentage = {{percentage|4515|{{sum|4515|34}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 34
+| percentage = {{percentage|34|{{sum|4515|34}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|4515|34}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== Norfolk, Plymouth and Bristol ===
+Incumbent Democrat [[William Driscoll]] is running for re-election and defeated Tony King and Michael Zullas in the Democratic primary. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[William Driscoll]] (incumbent)
+| votes = 12787
+| percentage = {{percentage|12787|{{sum|12787|5331|2316|128}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Michael Zullas
+| votes = 5331
+| percentage = {{percentage|5331|{{sum|12787|5331|2316|128}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Tony King
+| votes = 2316
+| percentage = {{percentage|2316|{{sum|12787|5331|2316|128}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 128
+| percentage = {{percentage|128|{{sum|12787|5331|2316|128}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|12787|5331|2316|128}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== Norfolk, Worcester and Middlesex ===
+Incumbent Democrat [[Becca Rausch]] is running for re-election. No candidates filed to run in the Republican primary, though one write-in candidate registered.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Becca Rausch]] (incumbent)
+| votes = 20531
+| percentage = {{percentage|20531|{{sum|20531|120}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 120
+| percentage = {{percentage|120|{{sum|20531|120}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|20531|120}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Charles Francis Bailey, III (write-in)
+| votes = 231
+| percentage = {{percentage|231|{{sum|231|426}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 426
+| percentage = {{percentage|426|{{sum|231|426}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|231|426}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== Norfolk and Plymouth ===
+Incumbent Democrat [[John F. Keenan (politician)|John F. Keenan]] is running for re-election. No candidates filed to run in the Republican primary.{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[John F. Keenan (politician)|John F. Keenan]] (incumbent)
+| votes = 16218
+| percentage = {{percentage|16218|{{sum|16218|127}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 127
+| percentage = {{percentage|127|{{sum|16218|127}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|16218|127}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== Norfolk and Suffolk===
+Incumbent Democrat [[Mike Rush]] ran for re-election but was defeated by Persis Yu in the Democratic primary. No candidates filed to run in the Republican primary.{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Persis S. Yu
+| votes = 15730
+| percentage = {{percentage|15730|{{sum|15730|15103|38}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Mike Rush]] (incumbent)
+| votes = 15103
+| percentage = {{percentage|15103|{{sum|15730|15103|38}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 38
+| percentage = {{percentage|38|{{sum|15730|15103|38}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|15730|15103|38}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== Plymouth and Barnstable ===
+Incumbent Democrat [[Dylan Fernandes]] is running for re-election and was unopposed in the Democratic primary. Kari MacRae ran unopposed for the Republican nomination.{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Dylan Fernandes]] (incumbent)
+| votes = 25206
+| percentage = {{percentage|25206|{{sum|25206|41}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 41
+| percentage = {{percentage|41|{{sum|25206|41}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|25206|41}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = Kari MacRae
+| votes = 10967
+| percentage = {{percentage|10967|{{sum|10967|96}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 96
+| percentage = {{percentage|96|{{sum|10967|96}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|10967|96}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== 1st Plymouth and Norfolk ===
+Incumbent Republican [[Patrick O'Connor (Massachusetts politician)|Patrick O'Connor]] is running for re-election. No candidates filed to run in the Democratic primary.
+{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Patrick O'Connor (Massachusetts politician)|Patrick O'Connor]] (incumbent)
+| votes = 9876
+| percentage = {{percentage|9876|{{sum|9876|13}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 13
+| percentage = {{percentage|13|{{sum|9876|13}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|9876|13}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== 2nd Plymouth and Norfolk ===
+Incumbent Democrat [[Michael Brady (politician)|Michael Brady]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Michael Brady (politician)|Michael Brady]] (incumbent)
+| votes = 12007
+| percentage = {{percentage|12007|{{sum|12007|30}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 30
+| percentage = {{percentage|30|{{sum|12007|30}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|12007|30}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== 1st Suffolk ===
+Incumbent Democrat [[Nick Collins (politician)|Nick Collins]] is running for re-election. He faced a primary challenge in part due to his conflicts with [[Boston]] Mayor [[Michelle Wu]] over property taxes. Collins was renominated in the Democratic primary. The district covers [[South Boston|South Boston]]. No candidates filed to run in the Republican primary.
+
+==== Democratic primary ====
+
+===== Candidates =====
+
+====== Declared ======
+* [[Nick Collins (politician)|Nick Collins]], incumbent state senator<ref>{{Cite news |last=Dumcius |first=Gintautas |date=November 12, 2025 |title=Payback time? |url=https://massterlist.com/2025/11/12/payback-time/ |access-date=March 11, 2026 |work=MASSterList}}</ref>
+* Latoya Gayle, community activist<ref name=":5">{{Cite news |last=Dumcius |first=Gintautas |date=March 10, 2026 |title=Liberal versus super-liberal |url=https://massterlist.com/2026/03/10/liberal-versus-super-liberal/ |access-date=March 11, 2026 |work=MASSterList}}</ref>
+* Juwan Skeens, candidate for this seat in [[2024 Massachusetts Senate election|2024]]<ref name=Griswold/><ref name="6/3 MASSterList">{{cite news |last1=Dumcius |first1=Gintautas |title=Who's a real Republican? PAC paints Shortsleeve as ‘one of them’ |url=https://massterlist.com/p/who-s-a-real-republican-pac-paints-shortsleeve-as-one-of-them |access-date=June 3, 2026 |work=MASSterList |date=June 3, 2026}}</ref>
+
+===== Endorsements =====
+{{Endorsements box|title=Nick Collins (incumbent)|list=;Statewide officials
+*[[Maura Healey]], [[governor of Massachusetts]] (2023–present)<ref>{{cite news |last1=Garrity |first1=Kelly |title=Beacon Hill’s biggest defender may be Healey |url=https://www.bostonglobe.com/2026/08/05/newsletters/maura-healey-endorsements-democrats-legislature-the-scrum/ |access-date=October 1, 2026 |work=[[The Boston Globe]] |date=August 5, 2026}}</ref>
+}}
+{{Endorsements box|title=Latoya Gayle|list=;Local officials
+*[[Michelle Wu]], [[mayor of Boston]] (2022–present)<ref name=Griswold>{{Cite news |first=Niki |last=Griswold |title=Escalating their feud, Wu endorses state Senator Nick Collins’ primary challenger |url=https://www.bostonglobe.com/2026/06/03/metro/wu-endorses-gayle-collins-state-senate/ |work=[[The Boston Globe]] |date=June 3, 2026 |access-date=June 3, 2026}}</ref>
+;Unions
+*[[AFSCME]] Council 93<ref name="6/3 MASSterList"/>
+*[[SEIU 32BJ]]<ref name="6/3 MASSterList"/>
+;Political parties
+*[[Working Families Party]]<ref name="6/12 scrum">{{cite news |last1=Garrity |first1=Kelly |title=What’s the deal with rent control? That’s hard to say. |url=https://www.bostonglobe.com/2026/06/12/newsletters/rent-control-ballot-question-the-scrum/ |access-date=June 12, 2026 |work=[[The Boston Globe]] |date=June 12, 2026}}</ref>
+}}{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Nick Collins (politician)|Nick Collins]] (incumbent)
+| votes = 11276
+| percentage = {{percentage|11276|{{sum|11276|9105|506|45}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Latoya Gayle
+| votes = 9105
+| percentage = {{percentage|9105|{{sum|11276|9105|506|45}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Juwan Skeens
+| votes = 506
+| percentage = {{percentage|506|{{sum|11276|9105|506|45}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 45
+| percentage = {{percentage|45|{{sum|11276|9105|506|45}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|11276|9105|506|45}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+=== 2nd Suffolk ===
+Incumbent Democrat [[Liz Miranda]] is running for re-election. No candidates filed to run in the Republican primary.
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Liz Miranda]] (incumbent)
+| votes = 16034
+| percentage = {{percentage|16034|{{sum|16034|132}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 132
+| percentage = {{percentage|132|{{sum|16034|132}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|16034|132}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== 3rd Suffolk ===
+Incumbent Democrat [[Lydia Edwards]] is running for re-election. No candidates filed to run in the Republican primary.{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Lydia Edwards]] (incumbent)
+| votes = 12420
+| percentage = {{percentage|12420|{{sum|12420|181}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 181
+| percentage = {{percentage|181|{{sum|12420|181}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|12420|181}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== Suffolk and Middlesex ===
+Incumbent Democrat [[Will Brownsberger|William Brownsberger]] is running for reelection. He faced a primary challenge in part due to his conflicts with [[Boston]] Mayor [[Michelle Wu]] over property taxes.<ref name=":4">{{Cite web |last=Platoff |first=Emma |title=Daniel Lander, senior aide to Mayor Michelle Wu, will challenge state Senator William Brownsberger |url=https://www.bostonglobe.com/2025/12/15/metro/wu-aide-challenge-state-senate/ |access-date=2026-03-10 |website=[[Boston Globe]] |language=en-US}}</ref> Brownsberger was narrowly renominated in the Democratic primary. No candidates filed to run in the Republican primary.
+
+==== Democratic primary ====
+
+===== Candidates =====
+
+====== Declared ======
+* [[Will Brownsberger|William Brownsberger]], incumbent state senator<ref>{{Cite web |title=Brownsberger Leans on Decades-Long Track Record in Eighth Bid for State Senate |url=https://www.thecrimson.com/article/2026/3/2/brownsberger-reelection-profile/ |access-date=2026-03-10 |website=[[Harvard Crimson]]}}</ref>
+* Daniel Lander, former senior aide to Boston mayor Michelle Wu<ref name=":4" />
+
+===== Endorsements =====
+{{Endorsements box
+|title=William Brownsberger
+|list=
+;Statewide officials
+*[[Maura Healey]], [[governor of Massachusetts]] (2023–present)<ref>{{Cite web|url=https://massterlist.com/p/speed-bump-for-waymo|title=Speed bump for Waymo|last1=Adams|first1=Ella|last2=Dumcius|first2=Gintautas|date=March 27, 2026|access-date=March 27, 2026|website=MASSterList}}</ref>
+}}
+
+{{Endorsements box
+|title=Daniel Lander
+|list=
+;U.S. senators
+*[[Elizabeth Warren]], [[Massachusetts]] (2013-present)<ref>{{Cite web|url=https://www.thecrimson.com/article/2026/6/18/warren-endorses-lander/|title=Elizabeth Warren Endorses Daniel Lander’s Challenge to Incumbent Brownsberger|last=Boehmer|first=Shawn|date=June 18, 2026|access-date=June 18, 2026|website=The Harvard Crimson}}</ref>
+;Local officials
+*[[Michelle Wu]], [[mayor of Boston]] (2022–present)<ref>{{cite news |last1=Gross |first1=Samantha J. |title=Wu backs former aide in primary challenge against veteran Democrat, directly targeting state Senate leadership |url=https://www.bostonglobe.com/2026/06/22/metro/wu-lander-endorsement-brownsberger-state-senate-race/ |access-date=June 22, 2026 |url-access=subscription |work=[[The Boston Globe]] |date=June 22, 2026}}</ref>
+*[[Marc McGovern]], city councillor and former mayor of [[Cambridge, MA|Cambridge]]<ref>{{Cite web|url=https://www.thecrimson.com/article/2026/6/11/cambridge-endorsements-lander-brownsberger/|title=Cambridge Officials Split Endorsements in Lander-Brownsberger State Senate Race|last=Boehmer|first=Shawn|date=June 11, 2026|access-date=June 18, 2026|website=The Harvard Crimson}}</ref>
+;Labor unions
+*[[International Brotherhood of Electrical Workers]] Local 2222<ref>{{Cite web|url=https://massterlist.com/2026/03/12/taking-a-pass-on-gas/|title=Taking a pass on gas|last=Dumcius|first=Gintautas|date=March 12, 2026|access-date=March 12, 2026|website=MASSterList}}</ref>
+;Political parties
+*[[Working Families Party]]<ref name="6/12 scrum"/>}}{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Will Brownsberger|William Brownsberger]] (incumbent)
+| votes = 12293
+| percentage = {{percentage|12293|{{sum|12293|12258|18}}|2|pad=yes}}
+}}
+{{Election box candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Daniel Lander
+| votes = 12258
+| percentage = {{percentage|12258|{{sum|12293|12258|18}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 18
+| percentage = {{percentage|18|{{sum|12293|12258|18}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|12293|12258|18}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== 1st Worcester ===
+Incumbent Democrat [[Robyn Kennedy]] is running for re-election. No candidates filed to run in the Republican primary.{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Robyn Kennedy]] (incumbent)
+| votes = 13064
+| percentage = {{percentage|13064|{{sum|13064|88}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 88
+| percentage = {{percentage|88|{{sum|13064|88}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|13064|88}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== 2nd Worcester ===
+Incumbent Democrat [[Michael O. Moore]] is running for re-election. No candidates filed to run in the Republican primary.{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[Michael O. Moore]] (incumbent)
+| votes = 13038
+| percentage = {{percentage|13038|{{sum|13038|32}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 32
+| percentage = {{percentage|32|{{sum|13038|32}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|13038|32}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== Worcester and Hampshire===
+Incumbent Republican [[Peter Durant]] is running for re-election and was unopposed in the Republican primary. Shannon Teabo ran unopposed for the Democratic nomination.
+{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Peter Durant]] (incumbent)
+| votes = 9381
+| percentage = {{percentage|9381|{{sum|9381|55}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 55
+| percentage = {{percentage|55|{{sum|9381|55}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|9381|55}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = Shannon Teabo
+| votes = 14881
+| percentage = {{percentage|14881|{{sum|14881|38}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 38
+| percentage = {{percentage|38|{{sum|14881|38}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|14881|38}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== Worcester and Middlesex ===
+Incumbent Democrat [[John Cronin (Massachusetts politician)|John Cronin]] is running for re-election. No candidates filed to run in the Republican primary.{{Election box begin no change
+|title = Democratic primary
+}}
+{{Election box winning candidate with party link no change
+| party = Democratic Party (United States)
+| candidate = [[John Cronin (Massachusetts politician)|John Cronin]] (incumbent)
+| votes = 14955
+| percentage = {{percentage|14955|{{sum|14955|60}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 60
+| percentage = {{percentage|60|{{sum|14955|60}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|14955|60}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+
+=== Worcester and Hampden===
+Incumbent Republican [[Ryan Fattman]] is running for re-election. No candidates filed to run in the Democratic primary.{{Election box begin no change
+|title = Republican primary
+}}
+{{Election box winning candidate with party link no change
+| party = Republican Party (United States)
+| candidate = [[Ryan Fattman]] (incumbent)
+| votes = 8870
+| percentage = {{percentage|8870|{{sum|8870|31}}|2|pad=yes}}
+}}
+{{Election box write-in with party link no change
+| votes = 31
+| percentage = {{percentage|31|{{sum|8870|31}}|2|pad=yes}}
+}}
+{{Election box total no change
+| votes = {{sum|8870|31}}
+| percentage = 100.00%
+}}
+{{Election box end}}
+== See also ==
+
+* [[2027-28 Massachusetts legislature]]
+* [[2026 United States elections]]
+* [[2026 United States Senate election in Massachusetts]]
+* [[2026 United States House of Representatives elections in Massachusetts]]
+* [[2026 Massachusetts gubernatorial election]]
+* [[2026 Massachusetts Attorney General election]]
+* [[2026 Massachusetts Treasurer and Receiver-General election]]
+* [[2026 Massachusetts State Auditor election]]
+* [[2026 Massachusetts House of Representatives election]]
+* [[2023–2024 Massachusetts legislature|2023-24 Massachusetts legislature]]
+* [[2025–2026 Massachusetts legislature|2025-26 Massachusetts legislature]]
+
+== Notes ==
+<references group="lower-alpha" responsive="1"></references>
+
+== References ==
+{{Reflist}}
+
+== External links ==
+{{2026 United States elections}}
+
+[[Category:2026 Massachusetts elections|House]]
+[[Category:2026 state legislature elections in the United States|Massachusetts House]]
+[[Category:Massachusetts Senate elections]]
+[[Category:Long stubs with short prose]]
+
+{{Massachusetts-election-stub}}

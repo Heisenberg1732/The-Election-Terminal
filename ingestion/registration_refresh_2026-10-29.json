@@ -1,0 +1,425 @@
+{
+  "checked_at": "2026-10-30T02:38:14.712862+00:00",
+  "applied": [
+    {
+      "table": "county_voter_registration",
+      "updated_rows": 1830,
+      "csv_only_synced_nh_rows": 243
+    },
+    {
+      "table": "alaska_house_district_voter_registration",
+      "updated_rows": 40,
+      "csv_only_synced_nh_rows": 0
+    }
+  ],
+  "states": [
+    {
+      "state": "FL",
+      "rows": 67,
+      "as_of_date": "2026-09-30",
+      "source_url": "https://dos.fl.gov/elections/data-statistics/voter-registration-statistics/voter-registration-reports/voter-registration-by-county-and-party/",
+      "basis": "ACTIVE registration as of September 30, 2026.",
+      "registered_voters": 13672122,
+      "dem_registered_voters": 4133397,
+      "rep_registered_voters": 5678755
+    },
+    {
+      "state": "CA",
+      "rows": 58,
+      "as_of_date": "2026-09-04",
+      "source_url": "https://elections.cdn.sos.ca.gov/ror/60day-gen-2026/county.xlsx",
+      "basis": "September 4, 2026 (60-day general-election report); no later report linked as of October 29.",
+      "registered_voters": 23164977,
+      "dem_registered_voters": 10405618,
+      "rep_registered_voters": 5747193
+    },
+    {
+      "state": "CT",
+      "rows": 169,
+      "as_of_date": "2026-10-19",
+      "source_url": "https://portal.ct.gov/-/media/sots/electionservices/registration-and_enrollment_statistics/2026/registration-enrollment-statistics-11032026-general-election.pdf",
+      "basis": "Active plus inactive registration, matching the existing map denominator; report explicitly dated October 19, 2026.",
+      "registered_voters": 2489950,
+      "dem_registered_voters": 881528,
+      "rep_registered_voters": 522904
+    },
+    {
+      "state": "MD",
+      "rows": 24,
+      "as_of_date": "2026-09-30",
+      "source_url": "https://elections.maryland.gov/pdf/vrar/2026/MSR-2026_09.pdf",
+      "basis": "TOTAL ACTIVE REGISTRATION from September 2026 monthly activity report; date denotes reporting month end, not download date.",
+      "registered_voters": 4333854,
+      "dem_registered_voters": 2228877,
+      "rep_registered_voters": 1014219
+    },
+    {
+      "state": "NE",
+      "rows": 93,
+      "as_of_date": "2026-10-01",
+      "source_url": "https://sos.nebraska.gov/sites/default/files/doc/elections/vrstats/2026VR/Statewide-October-2026.pdf",
+      "basis": "Official statewide county report processed October 1, 2026.",
+      "registered_voters": 1260889,
+      "dem_registered_voters": 329163,
+      "rep_registered_voters": 619645
+    },
+    {
+      "state": "NJ",
+      "rows": 21,
+      "as_of_date": "2026-10-01",
+      "source_url": "https://www.nj.gov/state/elections/assets/pdf/svrs-reports/2026/2026-10-voter-registration-by-county.pdf",
+      "basis": "Official voter registration statistics as of October 1, 2026.",
+      "registered_voters": 6725177,
+      "dem_registered_voters": 2572254,
+      "rep_registered_voters": 1686614
+    },
+    {
+      "state": "DC",
+      "rows": 8,
+      "as_of_date": "2026-09-30",
+      "source_url": "https://www.dcboe.org/getContentAsset/a743f9d8-0f69-4f70-bb69-489990d81cce/5ebbd046-860b-4ee1-81c8-43d0e3bc446e/Data-Statistics-Report-9_2026.pdf?language=en",
+      "basis": "September 30, 2026 ACTIVE registration by ward; inactive voters excluded.",
+      "registered_voters": 453471,
+      "dem_registered_voters": 346060,
+      "rep_registered_voters": 22482
+    },
+    {
+      "state": "SD",
+      "rows": 66,
+      "as_of_date": "2026-10-29",
+      "source_url": "https://vip.sdsos.gov/VoterRegistrationsByCounty.aspx",
+      "basis": "Official CURRENT ACTIVE county totals retrieved October 29, 2026. Publisher supplies no snapshot timestamp; date is observation date for the live table, not a publisher-certified historical cutoff. Inactive electors excluded. All county rows reconcile internally; publisher statewide footer has 121 additional Other electors not allocated to any county. County values retained exactly, without redistributing that discrepancy.",
+      "registered_voters": 628461,
+      "dem_registered_voters": 135279,
+      "rep_registered_voters": 331790
+    },
+    {
+      "state": "WV",
+      "rows": 55,
+      "as_of_date": "2026-10-13",
+      "source_url": "https://sos.wv.gov/media/804/download?inline",
+      "basis": "2026 General Election voters registered by October 13 deadline; published October 18, 2026.",
+      "registered_voters": 1210297,
+      "dem_registered_voters": 326697,
+      "rep_registered_voters": 527532
+    },
+    {
+      "state": "WY",
+      "rows": 23,
+      "as_of_date": "2026-10-01",
+      "source_url": "https://sos.wyo.gov/Elections/Docs/VRStats/2026/26OctVR_Stats.pdf",
+      "basis": "Official Wyoming voter registration county summary dated October 1, 2026.",
+      "registered_voters": 279421,
+      "dem_registered_voters": 30926,
+      "rep_registered_voters": 218431
+    },
+    {
+      "state": "OK",
+      "rows": 77,
+      "as_of_date": "2026-09-30",
+      "source_url": "https://oklahoma.gov/content/dam/ok/en/elections/voter-registration-statistics/2026-vr-statistics/2026-09-30_vrstats-county.pdf",
+      "basis": "Month-ending September 30, 2026 registration by county.",
+      "registered_voters": 2446625,
+      "dem_registered_voters": 621901,
+      "rep_registered_voters": 1303140
+    },
+    {
+      "state": "OR",
+      "rows": 36,
+      "as_of_date": "2026-10-09",
+      "source_url": "https://data.oregon.gov/resource/8h6y-5uec.json?$where=date%3D%272026-10-09T00%3A00%3A00.000%27&$limit=10000",
+      "basis": "Official Oregon Elections Division open-data dataset 8h6y-5uec, behind county chart nnmk-ymgu. Publisher explicitly dates records October 9, 2026; max(date) verified. Unique legislative/congressional district splits summed by county and party. Counts independently match all 36 counties and statewide party totals in October monthly PDF.",
+      "registered_voters": 3103265,
+      "dem_registered_voters": 988951,
+      "rep_registered_voters": 737559
+    },
+    {
+      "state": "PA",
+      "rows": 67,
+      "as_of_date": "2026-10-26",
+      "source_url": "https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/voting-and-election-statistics/currentvotestats.xlsx",
+      "basis": "Department of State Information as of October 26, 2026; county total includes active and inactive electors.",
+      "registered_voters": 9052367,
+      "dem_registered_voters": 3887220,
+      "rep_registered_voters": 3639496
+    },
+    {
+      "state": "KS",
+      "rows": 105,
+      "as_of_date": "2026-10-01",
+      "source_url": "https://sos.ks.gov/elections/vr-statistics/2026/10-2026-Voter-Registration-Numbers-by-County.xlsx",
+      "basis": "Official By County workbook; every row dated October 1, 2026.",
+      "registered_voters": 2027520,
+      "dem_registered_voters": 521669,
+      "rep_registered_voters": 901822
+    },
+    {
+      "state": "KY",
+      "rows": 120,
+      "as_of_date": "2026-09-30",
+      "source_url": "https://elect.ky.gov/Resources/Documents/voterstats-November%20General%202026.xls",
+      "basis": "Latest linked General Election workbook. Companion PDF labels figures September 2026 although index labels release October 9; date conservatively denotes September reporting month end, not election day.",
+      "registered_voters": 3393480,
+      "dem_registered_voters": 1375839,
+      "rep_registered_voters": 1627854
+    },
+    {
+      "state": "DE",
+      "rows": 3,
+      "as_of_date": "2026-10-01",
+      "source_url": "https://elections.delaware.gov/voter/registrationtotals/pdfs/vrt_PP20261001.csv",
+      "basis": "October 1, 2026 official county-by-party export; all published party and no-party categories included.",
+      "registered_voters": 809886,
+      "dem_registered_voters": 332771,
+      "rep_registered_voters": 199647
+    },
+    {
+      "state": "NC",
+      "rows": 100,
+      "as_of_date": "2026-10-24",
+      "source_url": "https://vt.ncsbe.gov/RegStat/Results?date=2026-10-24",
+      "basis": "NCSBE weekly aggregate registration statistics for October 24, 2026; all published affiliation categories reconciled to county totals.",
+      "registered_voters": 7888353,
+      "dem_registered_voters": 2336176,
+      "rep_registered_voters": 2330303
+    },
+    {
+      "state": "UT",
+      "rows": 29,
+      "as_of_date": "2026-10-26",
+      "source_url": "https://vote.utah.gov/wp-content/uploads/2026/10/10.26.2026-Active-Voters-by-County-and-Party.pdf",
+      "basis": "ACTIVE voters by county and party, October 26, 2026; total sums all eight published affiliation categories.",
+      "registered_voters": 1786661,
+      "dem_registered_voters": 255388,
+      "rep_registered_voters": 912507
+    },
+    {
+      "state": "LA",
+      "rows": 64,
+      "as_of_date": "2026-10-01",
+      "source_url": "https://electionstatistics.sos.la.gov/Data/Registration_Statistics/statewide/2026_1001_sta_comb.pdf",
+      "basis": "Registrations through October 1, 2026, Status Both (active plus inactive); official parish totals, not precinct or demographic sums.",
+      "registered_voters": 2978143,
+      "dem_registered_voters": 1060252,
+      "rep_registered_voters": 1067827
+    },
+    {
+      "state": "MA",
+      "rows": 351,
+      "as_of_date": "2026-10-24",
+      "source_url": "https://www.sec.state.ma.us/divisions/elections/research-and-statistics/hub-content/2026-state-reg.xlsx",
+      "basis": "November 2026 State Election enrollment workbook. October 24 is the verified registration deadline used to identify this report period (https://www.mass.gov/info-details/protecting-your-right-to-vote); workbook does not print an exact extraction timestamp. Publisher states enrollment reports are issued after each statewide registration deadline. Includes all published registered voters and affiliation categories.",
+      "registered_voters": 5230765,
+      "dem_registered_voters": 1264176,
+      "rep_registered_voters": 409186
+    },
+    {
+      "state": "CO",
+      "rows": 64,
+      "as_of_date": "2026-10-01",
+      "source_url": "https://www.sos.state.co.us/pubs/elections/VoterRegNumbers/2026/SeptemberStatistics2026.xlsx",
+      "basis": "As of 00:30 October 1, 2026. Grand Total includes active, inactive AND pre-registered electors, preserving the existing map basis. Party totals sum the same three statuses; underage preregistrants are not an estimate of eligible election-day voters.",
+      "registered_voters": 4718365,
+      "dem_registered_voters": 1112008,
+      "rep_registered_voters": 998658
+    },
+    {
+      "state": "NM",
+      "rows": 33,
+      "as_of_date": "2026-09-30",
+      "source_url": "https://klvg4oyd4j.execute-api.us-west-2.amazonaws.com/prod/PublicFiles/ee3072ab0d43456cb15a51f7d82c77a2/af5e7546-8132-4199-aa40-d743699f71d3/Statewide_09-30-2026.pdf",
+      "basis": "Official Statewide by County registration report, explicitly as of September 30, 2026. Retrieved from public document widget linked by New Mexico Secretary of State; no voter-level data used.",
+      "registered_voters": 1458715,
+      "dem_registered_voters": 576918,
+      "rep_registered_voters": 445215
+    },
+    {
+      "state": "ID",
+      "rows": 44,
+      "as_of_date": "2026-10-01",
+      "source_url": "https://archive.voteidaho.gov/data/voter-registrations/202610_CountyTotals.csv",
+      "basis": "Official October 2026 county totals CSV used by VoteIdaho.gov dashboard; page explicitly says Last updated October 1, 2026. All five affiliation categories reconcile to each county total.",
+      "registered_voters": 1038941,
+      "dem_registered_voters": 123932,
+      "rep_registered_voters": 649080
+    },
+    {
+      "state": "RI",
+      "rows": 39,
+      "as_of_date": "2026-10-01",
+      "source_url": "https://datahub.sos.ri.gov/RegisteredVoter.aspx",
+      "basis": "Official October 2026 public Department of State Power BI dataset. Counts as of the FIRST day of month, per dashboard. All statuses (active, inactive and pending), preserving existing map denominator; aggregate municipal party query retains publisher duplicate-removal filters and reconciles to all-status statewide dashboard total 795,564.",
+      "registered_voters": 795564,
+      "dem_registered_voters": 272255,
+      "rep_registered_voters": 112061
+    },
+    {
+      "state": "IA",
+      "rows": 99,
+      "as_of_date": "2026-10-01",
+      "source_url": "https://sos.iowa.gov/elections/pdf/VRStatsArchive/2026/CoOct26.pdf",
+      "basis": "Official October 1, 2026 county report; active plus inactive, matching existing map basis. Printed active and inactive subtotals reconciled separately.",
+      "registered_voters": 2166066,
+      "dem_registered_voters": 621442,
+      "rep_registered_voters": 791327
+    },
+    {
+      "state": "AZ",
+      "rows": 15,
+      "as_of_date": "2026-10-05",
+      "source_url": "https://apps.azsos.gov/election/VoterReg/2026/State-Voter-Registration-November-2026.pdf",
+      "basis": "GE 2026 registration period, active plus inactive, matching existing map basis. October 5 denotes the official general-election registration deadline (https://azsos.gov/elections/election-information/2026-election-info), not the November 3 future election date. Active and inactive county sums independently reconcile to published statewide totals.",
+      "registered_voters": 5065056,
+      "dem_registered_voters": 1415405,
+      "rep_registered_voters": 1723184
+    }
+  ],
+  "alaska": {
+    "rows": 40,
+    "as_of_date": "2026-10-03",
+    "source_url": "https://www.elections.alaska.gov/statistics/2026/OCT/VOTERS%20BY%20PARTY%20AND%20PRECINCT.htm"
+  },
+  "backup": "tmp\\registration_refresh\\backup_20261030T023813Z",
+  "source_files_sha256": {
+    "AK.html": "07607b0fbd07da150917d59871d4b10976328d2f5952c99de657192888575afd",
+    "AK_index.html": "6776ce5a5c3cf941d093ebe109fafaa8afbfd10cabc80ff1d522a79cf3649c6c",
+    "AZ.csv": "6f22f06427ea72e6b5dc013de31f1cf782830c778a595d527ba36de8d38180e2",
+    "CA.pdf": "33a0dce3edd7d1db59b80b022b2b5d7b3ce3ad5acf34ac30244ac1e2c71eccea",
+    "CA.xlsx": "b14d6bcb965b226e7a25b831e01309b0e115f00c5b2ba6506a9a9c9739c7831f",
+    "CA_detail.html": "df8c580b13d64fc86d43a3d85c9494edb34ff26aa4b5b20b5da0b800f8e53d59",
+    "CA_index.html": "fa036bdc6f8135ab3b3f1e265491382f34cf4799323df6e6b3644b659f4a9e11",
+    "CO.xlsx": "b72948cdc824446e0beb030931514c859cbde9854db87b2bf08d4f1eece2c574",
+    "CO_browser.html": "cb6e3532b3b9b1373cbaf9f904f225ba896419b8133bb65e11e72f7aa59d89f3",
+    "CT.pdf": "2e4d8e75fac512763044e2229efbf10024a9d0ccff9f8ba1e6ccd820dd17746c",
+    "CT_index.html": "2dcb19f539675e440eea9adb65af9c7689673206dcf51fbf1866a444a04fbde5",
+    "DC.pdf": "01bb45649cd0c342cfce466b5870754fdef04ba8e7b1f1fff0db8c8ff972b929",
+    "DC_detail.html": "f3fa33bf660ff9fca80f2720f4e1eab8a56358c10a5aee5d3a146ba1e059d0b9",
+    "DE.csv": "25b9fa8f834289a75a43acc986124ee095f780ba61264fe4d1594e09f2605927",
+    "DE_detail.html": "d1bfc9e89eec7e1f47ca87f30a12c3cbc8ca5c4e64773e9debab3e070295f54f",
+    "FL_index.html": "ba4e5b5b6d5160cdbae0423bc129d51dee153fbeab42f3c26cb10d99a03a526e",
+    "IA_browser.html": "6f06bffe3f92409c28db2864b131ffb3d5068b32c40b20ae1db5c9060ca1a280",
+    "ID.csv": "c807b75dc4dce0d947984ad701e8042ff547774dc13863c09e62c387a5bdbea2",
+    "ID_county.html": "9f66167b2f02f56510ff7b2f6196f4aaa5157fb23c012bc5200cbdf38dd0e35f",
+    "ID_detail.html": "0988402b4c1ed0e1f7d085b9af250dcb2509987943039d1abb24a84a41a3d812",
+    "ID_embed.html": "ad96796bfb8968cbc849277b96b1aecf16b3ec099ec83659a5683b8f9c96a9fd",
+    "ID_index.html": "afa6ac8c76fadd14344932ea6c42566b6b83804b5dbba635e5cae88352866206",
+    "ID_party.html": "a68e1f6a0607ee18b80f756f2cd2426582ddd83292dbaf4b663e82c49a145dd0",
+    "KS.xlsx": "8c048f8d236b679d1e8e49be8cdc3c7f2ddc8d32e13a23daee72501efd700e52",
+    "KS_detail.html": "6ca5fbda75a744e64863267d5f239668b2f5ea7acab6bf73db13e28dc990aa29",
+    "KS_index.html": "54dc6338497b9dd14379d7b3ad64cc7a656f68f6fa9a442667c0b25f3b619b4a",
+    "KS_new.html": "67924898dc3e7a2536a2c31d5a80bf37aa16baa9d6b1f0d2358025d29bceec1e",
+    "KY.pdf": "08c60506f58aacca2bdb8fa65805e36807e5b96123ca4c250101e98c4f987a67",
+    "KY.xls": "0f6e214009174f2ce5156f626a2c4c734e03fd6b6a0614c3fc9e5615fe491cf4",
+    "KY_index.html": "14ff984f90f6311a7d6884c1fc604b12f8ef2f12a8e90a28e3f241953dcfa17b",
+    "LA.pdf": "21cdaf96741da7a2ccc010c4af57a5852a652477803d911388213f6a821d2aa2",
+    "LA_detail.html": "8ca132a359356a195059617f34ab9a3288a7d55617644504800b3cee4012780f",
+    "MA.xlsx": "d26e9c4e7b7540e845d2b47e46c1a69237ffde59a1e54b8caf9fb88bef16a754",
+    "MA_browser.html": "effa0f6dcb7e7854cbeb38e5d0f1ba20a67a348b3b73e4e708800f695526a400",
+    "MA_detail.html": "b489a130bef67a6cf3433a0e2ce46fc5980eee8e3158a4e6950b2d1225fa414e",
+    "MA_index.html": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+    "MD.pdf": "5fdc37db25d6fe6d30a67bee5a4de063f7082e977d8ec35e80f4aa390110b54e",
+    "MD_index.html": "7ee1fe3d7a55e3993675f0a3d31844d215a85cd51032c3b7e1675aec3db08244",
+    "NC.html": "ed89f404b73436868dd4e34c5187d63eb07d13013adad7d437d00eaded96f423",
+    "NC_detail.html": "59edc35bd4b3da107418a7f6248641ffd7075e3ffebb0e99f390831967ef5f62",
+    "NC_index.html": "c3f64c372e38d09c3894b97178ca7d65f6992911477e8877cf6b7d41c54a918d",
+    "NE.pdf": "d3ed22c047eb00b0cfd52bb85221da8f01feecc4a0132a26ca77083f07102d99",
+    "NE_index.html": "6170c5f924d228af3bb649e3d18e435b6d451af581858b894fe5e09d70a9e676",
+    "NH_browser.html": "57fa569ee6453187b2f615e1382a3f20bd95cc4377833e87337cf2d4c28037f8",
+    "NJ.pdf": "4dfb1e177b3603103ac1d2cdc8c5e69b42f76410ccd795329acb9f22d6d187e0",
+    "NJ_index.html": "7d94562cb524d637d1626448b02873c919d3ed76d0e946c613005bf33463057f",
+    "NM_county.pdf": "fc13cc58bf5ff4e966b08a595d22f14702e77d635f0464141764404043d42374",
+    "NM_detail.html": "6f87281c0a4873ade76aeda44b46e3d0972d8c58a29774b5fe9c52fe08086aed",
+    "NM_index.html": "4b7dbdb3a84d19c27e7ce1aac999899761c95aaa8786e24c9490a52b6debaa28",
+    "NM_statewide.pdf": "9e8642b92b948f7fcaaa6104fe1ba40fc2298a4e6069118852d73b89d70fd067",
+    "NV_detail.html": "0ee2c7842c6e809c3f3b1abf770fe19ec139aee4594ea8e8484618ddc470d5bb",
+    "NV_index.html": "d02032286070b4dd9d8fbd985a7bdca8af8edf52b89ff177db3bfcb2c8a9c43d",
+    "NY_browser.html": "ba83546d83a2445914b8fef429ea02b94cb5705284289a9b39f2abaae34fb16b",
+    "OK.pdf": "cb69e13b72bc25033ef5f07def3828a52c87ed91e2552ac7f87f3a73edf1f17d",
+    "OK_detail.html": "984e2e0d476d4c6242473c3148ed84df7481bd361e86eceb659d390f1e78d677",
+    "OK_index.html": "8b94eec1d5702599e506b0adce211957ae9d6c8009d10eb61bb7df371d066d8d",
+    "OR.pdf": "d9d3b2a11ec0f1bb4c4c6f9b27a95d347d430288a6424124728550c51765b214",
+    "OR_index.html": "09babeee57395a486a92d8ae7ad2732012f5166fa08a00f33fa0cd07e30f7216",
+    "PA.xlsx": "ad46499b9ede56119e0dc1379cf48cb638dc7833c0601f5dfd5d2be6be7a059b",
+    "PA_index.html": "6deab791802557116e88624d3ee119ec99438097206bd40bce6588fe54aaee6b",
+    "RI.csv": "d48a3c7eb38fa00e97ae36f915050725993288c584c51dd84502468c7f7be15b",
+    "RI_index.html": "ebd0d05374aa8cb5aab361dab52602043c04ecac74f88aa64eca8f5e2d1e7d2c",
+    "SD.pdf": "630c34796b5a5fefd51ff7c27ed4f60c0caba3d965b477e11249a765b7968f1b",
+    "SD_counties.html": "279c65559a4806a591b4b9bc4f7de790fe37da103ec9aeb5999dbe5c3fef9972",
+    "SD_detail.html": "cac8252af11fb03ef2eb86220bda3e3445f5a26fcc413fef58ea9b6b6a7fffc2",
+    "SD_index.html": "bb08b6e92032804116d08a91b039e1acbdfa4ef09afed201427953aa1c79c72b",
+    "SD_live.html": "8bcc9f028d2fbda3520c81921b916a54fb62940dd199ff6447b4ecc77f22e725",
+    "UT.pdf": "92a077ef86b6f21ab77a4f56f0846fbeb8f8d7a52e8b9c1ec19a48eef6b5c52c",
+    "UT_index.html": "31d3a1fd7539f0fb4c95e4b22d7f84791847c02004070f88b00f723bb98148a5",
+    "WV.pdf": "56d77de8ad3130b87c8fc20b092352c6864933a6aa04079e1a60cf52a5d4d48d",
+    "WV_new.html": "8e756d847acf28b316dd47353bebfcd211097fb6414c2c3d66a0eb54406fd4a9",
+    "WY.pdf": "823dfaab899d6a2f8b0074486d7c381b583a15c7ac7f93d3077b4c72375da9fb",
+    "WY_index.html": "b891be846f03251599ba730b1e36cb294aea7bee9c1dac7b453f4abf5344100a",
+    "OR_latest.json": "25b177f6ad5c0c827aa645ecf0596d1f6c2d8de5cebd84a97074efc0a1124677",
+    "OR_open_metadata.json": "bec79dfc1b17628940ce1030a3762b538120e2cd4e3c7428fea1b4e13458c147",
+    "RI_all_status.json": "6a8273ec0d57f85256a1f7b5d062d1212e8f591daee63093cea85fc6dd6d9b1e",
+    "RI_queries.json": "ad2868071e704adc7413913da81348d37565f52bc3ed321c13c8b304807cfcc4",
+    "IA_web.txt": "b38c20fc7b542f5e9d19f4afc766792e300583173b33048b3091f0bd23b56066",
+    "AZ_inactive_web.txt": "cf86750a140e89a30c45edc445151b8934ddadac5aa8d7cae959a26be0ade634",
+    "web_pdf_extracts.txt": "d290b1b240af77b5b280ab1f5f6e5a70b1a5d0dc731c50bbd2f8a2f0aab96f4d",
+    "verified_updates.json": "96fda39ca1cbe4aca8cea507dd3c23725c9ba622fa6df793ec741f85a166fdf7",
+    "LA_stats.html": "e0d1523379fc30ce1a3eabfd898230c252bece3aae9772458c3acbfc6b4aca84",
+    "ME_detail.html": "948b67a14bad9a9d6cf20cfe6cbdde36aa30207e1a024e741d30dfe8633804de"
+  },
+  "nh_seed_persistence": {
+    "rows": 243,
+    "as_of_date": "2026-09-18",
+    "newer_report_verified": false,
+    "notes": "Existing database figures from automatic updater, last successfully checked 2026-10-26, now also persisted to seed CSV. No database count changes. Twelve existing zero-population placeholders retain their 2020 date."
+  },
+  "validation": {
+    "registration_tests_passed": 18,
+    "map_registration_test_passed": 1,
+    "sqlite_quick_check": "ok",
+    "changed_county_rows": 1830,
+    "changed_alaska_district_rows": 40,
+    "unchanged_other_county_rows": 2749,
+    "nh_existing_rows_added_to_seed_csv": 243,
+    "live_api_states_checked": [
+      "AK",
+      "CT",
+      "FL",
+      "PA",
+      "RI"
+    ]
+  },
+  "unrefreshed": [
+    {
+      "state": "ME",
+      "status": "latest linked report date unchanged",
+      "as_of_date": "2026-03-07",
+      "source_url": "https://www3.maine.gov/sos/elections-voting/voter-data",
+      "notes": "Official page still links March 7 active/inactive reports. Existing mapped coverage is 489 of 529 geographic units; no invented values for remaining units."
+    },
+    {
+      "state": "NY",
+      "status": "latest linked report date unchanged",
+      "as_of_date": "2026-02-20",
+      "source_url": "https://elections.ny.gov/enrollment-county"
+    },
+    {
+      "state": "NH",
+      "status": "newer report could not be verified: publisher access denied",
+      "as_of_date": "2026-09-18",
+      "source_url": "https://www.sos.nh.gov/party-registration-history-1970-2026",
+      "notes": "Automatic updater last successfully checked 2026-10-26. Existing 243 town records persisted to seed CSV; no date inflation. Twelve older zero-population placeholders remain separately dated 2020."
+    },
+    {
+      "state": "NV",
+      "status": "newer county-by-party report inaccessible: publisher security page",
+      "as_of_date": "2026-08-01",
+      "source_url": "https://www.nvsos.gov/sos/elections/voters/voter-registration-statistics/2026-statistics"
+    },
+    {
+      "state": "OH",
+      "status": "no newly verified complete county party-affiliation snapshot: official statewide voter-file index returns 403",
+      "as_of_date": "mixed total dates May-August 2026; party-affiliation counts from August 8 export per existing provenance",
+      "source_url": "https://www6.ohiosos.gov/ords/f?p=VOTERFTP:STWD",
+      "notes": "Party affiliation is primary-ballot-history status, not a registration checkbox; no substitution with primary turnout or proportional estimates."
+    }
+  ]
+}

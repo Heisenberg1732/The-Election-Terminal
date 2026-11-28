@@ -1,0 +1,1479 @@
+<!-- title: 2026 South Carolina House of Representatives election -->
+{{Short description|none}}
+{{for|related races|2026 United States state legislative elections}}
+{{Distinguish|2026 United States House of Representatives elections in South Carolina}}
+{{Use American English|date=June 2026}}
+{{Use mdy dates|date=March 2024}}
+{{Infobox election
+| election_name = 2026 South Carolina House of Representatives election
+| country = South Carolina
+| type = legislative
+| ongoing = yes
+| election_date = November 3, 2026
+| previous_election = 2024 South Carolina House of Representatives election
+| previous_year = 2024
+| next_election = 2028 South Carolina House of Representatives election
+| next_year = 2028
+| seats_for_election = All 124 seats in the [[South Carolina House of Representatives]]
+| majority_seats = 62
+| image1 = Murrell Smith (cropped 2).png
+| leader1 = [[Murrell Smith]]
+| party1 = Republican Party (United States)
+| leader_since1 = May 12, 2022
+| leaders_seat1 = 67th
+| last_election1 = '''88'''
+| image2 = 3x4.svg
+| leader2 = [[Todd Rutherford]]
+| party2 = Democratic Party (United States)
+| leader_since2 = January 8, 2013
+| leaders_seat2 = 74th
+| last_election2 = 36
+| map_image = File:2026 South Carolina House of Representatives election retirements.svg
+| map_size = 300px
+| map_caption = {{legend0|#F48882|Republican incumbent}} {{legend0|#CA0120|Retiring Republican}}<br />{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#0671B0|Retiring Democrat}}
+| title = [[Speaker of the South Carolina House of Representatives|Speaker]]
+| before_election = [[Murrell Smith]]
+| before_party = [[South Carolina Republican Party|Republican]]
+| seats_before1 = '''89'''{{efn|name=CA|[[Lucas Atkinson]] switched parties.}}
+| seats_before2 = 35
+}}
+
+{{Elections in South Carolina sidebar}}
+The '''2026 South Carolina House of Representatives election''' will be held on November 3, 2026, alongside  the other [[2026 United States elections]].<ref>{{Cite web |last=Booker |first=Brakkton |date=2025-07-29 |title=The 2026 midterms are officially underway |url=https://www.politico.com/newsletters/the-recast/2025/07/29/2026-elections-battleground-senate-candidates-00481526 |access-date=2025-08-07 |website=POLITICO |language=en}}</ref> Voters will elect members of the [[South Carolina House of Representatives]] in all 124 of the [[U.S. state]] of [[South Carolina]]'s legislative districts to serve a two-year term.<ref>{{Cite web |title=South Carolina House of Representatives elections, 2026 |url=https://ballotpedia.org/South_Carolina_House_of_Representatives_elections,_2026 |access-date=2025-08-10 |website=Ballotpedia |language=en}}</ref> The primary elections will take place on June 9, and in races where no candidate receives over 50% in a primary, runoff elections will take place on June 23.<ref>{{Cite web|date=May 9, 2025|title=2026 State Primary Election Dates|url=https://www.ncsl.org/elections-and-campaigns/2026-state-primary-election-dates|website=NCSL|access-date=5 August 2025}}</ref>
+
+Democrats filed for all 124 House districts, the first time in decades that the party contested all seats in the House.<ref>{{Cite web |last=Carter |first=Tatiana |date=2026-03-30 |title=For the first time, SC Democrats run in every state and federal race |url=https://wlos.com/news/local/for-the-first-time-sc-democrats-run-in-every-state-and-federal-race-jermaine-johnson-todd-rutherford-christale-spain-south-carolina-democratic-party-governors-race |access-date=2026-03-31 |website=WLOS |language=en}}</ref>
+
+==Retirements==
+The following incumbent representatives did not file for re-election in 2026:
+===Republicans===
+#[[#District 4|District 4]]: [[Davey Hiott]]
+#[[#District 86|District 86]]: [[Bill Taylor (South Carolina politician)|Bill Taylor]]
+#[[#District 96|District 96]]: [[Ryan McCabe]]
+#[[#District 99|District 99]]: [[Mark Smith (South Carolina politician)|Mark Smith]] is running for [[2026_United_States_House_of_Representatives_elections_in_South_Carolina#District_1|South Carolina's 1st congressional district]].
+
+===Democrats===
+#[[#District 52|District 52]]: [[Jermaine Johnson (politician)|Jermaine Johnson]] is [[2026 South Carolina gubernatorial election|running for governor]].
+#[[#District 115|District 115]]: [[Spencer Wetmore]]
+
+==Predictions==
+{| class="wikitable" style="text-align:center"
+!Source
+!Ranking
+!As of
+|-
+| align=left | [[Sabato's Crystal Ball]]<ref>{{cite web |last1=Jacobson |first1=Louis |title=Handicapping The 2026 State Legislative Map: A First Look |url=https://centerforpolitics.org/crystalball/handicapping-the-2026-state-legislative-map-a-first-look/ |website=Sabato's Crystal Ball |access-date=January 22, 2026 |date=January 22, 2026}}</ref>
+|{{USRaceRating|Safe|R}}
+| January 22, 2026
+|-
+| align=left | [[State Navigate]]<ref>{{Cite web |title=2025 South Carolina Forecasts |url=https://projects.statenavigate.com/25-26/states/sc/forecast |access-date=2026-09-03 |website=projects.statenavigate.com |language=en}}</ref>
+|{{USRaceRating|Likely|R}}
+| August 27, 2026
+|}
+
+
+== Summary by district ==
+{| class="sortable wikitable" style="font-size:95%;line-height:14px;"
+! District !! |{{Abbr|2024 Pres.|2024 Presidential election margin}}<ref>{{cite web |title=South Carolina - State Navigate |url=https://statenavigate.org/south-carolina/ |website=State Navigate |access-date=17 November 2025}}</ref> !! Incumbent !! colspan="2" | Party !! Elected !! colspan="2" | Outcome
+|-
+| 1
+| {{Shading PVI|R |59.2}}
+| {{sortname|Bill|Whitmire}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 2
+| {{Shading PVI|R |44.2}}
+| {{sortname|Adam Lewis|Duncan|link=Adam Lewis Duncan}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 3
+| {{Shading PVI|R |26.9}}
+| {{sortname|Phillip|Bowers}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 4
+| {{Shading PVI|R |69.0}}
+| {{sortname|Davey|Hiott}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 5
+| {{Shading PVI|R |48.4}}
+| {{sortname|Neal|Collins|link=Neal Collins (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 6
+| {{Shading PVI|R |47.5}}
+| {{sortname|April|Cromer}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 7
+| {{Shading PVI|R |52.4}}
+| {{sortname|Lee|Gilreath}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 8
+| {{Shading PVI|R |41.5}}
+| {{sortname|Don|Chapman}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 9
+| {{Shading PVI|R |42.0}}
+| {{sortname|Blake|Sanders}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 10
+| {{Shading PVI|R |47.2}}
+| {{sortname|Thomas|Beach|link=Thomas Beach (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 11
+| {{Shading PVI|R |48.8}}
+| {{sortname|Craig A.|Gagnon|link=Craig A. Gagnon}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 12
+| {{Shading PVI|R |3.7}}
+| {{sortname|Daniel|Gibson|link=Daniel Gibson (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 13
+| {{Shading PVI|R |46.5}}
+| {{sortname|John R.|McCravy III|link=John R. McCravy III}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 14
+| {{Shading PVI|R |40.0}}
+| {{sortname|Luke Samuel|Rankin|link=Luke Samuel Rankin}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 15
+| {{Shading PVI|D |14.8}}
+| {{sortname|JA|Moore|link=JA Moore (politician)}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 16
+| {{Shading PVI|R |32.9}}
+| {{sortname|Mark N.|Willis|link=Mark N. Willis}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 17
+| {{Shading PVI|R |53.7}}
+| {{sortname|Mike|Burns|link=Mike Burns (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 18
+| {{Shading PVI|R |46.2}}
+| {{sortname|Alan|Morgan|link=Alan Morgan (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 19
+| {{Shading PVI|R |18.6}}
+| {{sortname|Patrick|Haddon}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 20
+| {{Shading PVI|R |33.1}}
+| {{sortname|Stephen|Frank}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 21
+| {{Shading PVI|R |28.9}}
+| {{sortname|Bobby|Cox|link=Bobby Cox (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 22
+| {{Shading PVI|R |13.1}}
+| {{sortname|Paul|Wickensimer}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 23
+| {{Shading PVI|D |21.3}}
+| {{sortname|Chandra|Dillard}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 24
+| {{Shading PVI|R |8.9}}
+| {{sortname|Bruce W.|Bannister|link=Bruce W. Bannister}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 25
+| {{Shading PVI|D |17.1}}
+| {{sortname|Wendell K.|Jones|link=Wendell K. Jones}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 26
+| {{Shading PVI|R |17.8}}
+| {{sortname|David|Martin|link=David Martin (South Carolina politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 27
+| {{Shading PVI|R |15.8}}
+| {{sortname|David|Vaughan|link=David Vaughan (South Carolina politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 28
+| {{Shading PVI|R |26.1}}
+| {{sortname|Chris|Huff}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 29
+| {{Shading PVI|R |50.6}}
+| {{sortname|Dennis|Moss}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 30
+| {{Shading PVI|R |55.9}}
+| {{sortname|Brian|Lawson}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 31
+| {{Shading PVI|D |34.6}}
+| {{sortname|Rosalyn|Henderson-Myers}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 32
+| {{Shading PVI|R |24.4}}
+| {{sortname|Scott|Montgomery|link=Scott Montgomery (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 33
+| {{Shading PVI|R |37.8}}
+| {{sortname|Travis|Moore|link=Travis Moore (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 34
+| {{Shading PVI|R |25.2}}
+| {{sortname|Sarita|Edgerton}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 35
+| {{Shading PVI|R |35.7}}
+| {{sortname|Bill|Chumley}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 36
+| {{Shading PVI|R |37.0}}
+| {{sortname|Rob|Harris|link=Rob Harris (South Carolina politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 37
+| {{Shading PVI|R |35.9}}
+| {{sortname|Steven Wayne|Long|link=Steven Wayne Long}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 38
+| {{Shading PVI|R |63.1}}
+| {{sortname|Josiah|Magnuson}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 39
+| {{Shading PVI|R |53.2}}
+| {{sortname|Cal|Forrest}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 40
+| {{Shading PVI|R |37.0}}
+| {{sortname|Joe|White|link=Joe White (South Carolina politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 41
+| {{Shading PVI|D |14.1}}
+| {{sortname|Annie|McDaniel}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 42
+| {{Shading PVI|R |31.1}}
+| {{sortname|Doug|Gilliam}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 43
+| {{Shading PVI|R |34.0}}
+| {{sortname|Randy|Ligon}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 44
+| {{Shading PVI|R |16.9}}
+| {{sortname|Mike|Neese}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 45
+| {{Shading PVI|R |23.5}}
+| {{sortname|Brandon|Newton}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 46
+| {{Shading PVI|R |9.6}}
+| {{sortname|Heath|Sessions}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 47
+| {{Shading PVI|R |43.7}}
+| {{sortname|Tommy|Pope|link=Tommy Pope (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 48
+| {{Shading PVI|R |23.8}}
+| {{sortname|Brandon|Guffey}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 49
+| {{Shading PVI|D |22.9}}
+| {{sortname|John Richard C.|King|link=John Richard C. King}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 50
+| {{Shading PVI|D |5.2}}
+| {{sortname|Keishan|Scott}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 51
+| {{Shading PVI|D |26.4}}
+| {{sortname|J. David|Weeks|link=J. David Weeks}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 52
+| {{Shading PVI|D |19.1}}
+| {{sortname|Jermaine|Johnson|link=Jermaine Johnson (politician)}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 53
+| {{Shading PVI|R |43.5}}
+| {{sortname|Richie|Yow}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 54
+| {{Shading PVI|D |1.2}}
+| {{sortname|Jason S.|Luck}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 55
+| {{Shading PVI|R |1.7}}
+| {{sortname|Jackie E.|Hayes|link=Jackie E. Hayes}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 56
+| {{Shading PVI|R |36.8}}
+| {{sortname|Tim|McGinnis}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 57
+| {{Shading PVI|R |9.4}}
+| {{sortname|Lucas|Atkinson}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 58
+| {{Shading PVI|R |42.9}}
+| {{sortname|Jeff|Johnson|link=Jeff Johnson (South Carolina politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 59
+| {{Shading PVI|D |13.0}}
+| {{sortname|Terry|Alexander|link=Terry Alexander (politician)}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 60
+| {{Shading PVI|R |29.1}}
+| {{sortname|Phillip|Lowe}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 61
+| {{Shading PVI|R |32.3}}
+| {{sortname|Carla|Schuessler}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 62
+| {{Shading PVI|D |3.5}}
+| {{sortname|Robert Q.|Williams|link=Robert Q. Williams}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 63
+| {{Shading PVI|R |21.1}}
+| {{sortname|Jay|Jordan|link=Jay Jordan (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 64
+| {{Shading PVI|R |7.3}}
+| {{sortname|Fawn|Pedalino}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 65
+| {{Shading PVI|R |44.8}}
+| {{sortname|Cody|Mitchell}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 66
+| {{Shading PVI|R |13.1}}
+| {{sortname|Jackie|Terribile}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 67
+| {{Shading PVI|R |19.4}}
+| {{sortname|G. Murrell|Smith Jr.|link=G. Murrell Smith Jr.}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 68
+| {{Shading PVI|R |38.1}}
+| {{sortname|Heather Ammons|Crawford|link=Heather Ammons Crawford}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 69
+| {{Shading PVI|R |27.8}}
+| {{sortname|Chris|Wooten}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 70
+| {{Shading PVI|D |11.1}}
+| {{sortname|Robert|Reese}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 71
+| {{Shading PVI|R |21.9}}
+| {{sortname|Nathan|Ballentine}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 72
+| {{Shading PVI|D |41.6}}
+| {{sortname|Seth|Rose}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 73
+| {{Shading PVI|D |49.0}}
+| {{sortname|Christopher R.|Hart|link=Christopher R. Hart}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 74
+| {{Shading PVI|D |60.8}}
+| {{sortname|Todd|Rutherford}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 75
+| {{Shading PVI|D |7.4}}
+| {{sortname|Heather|Bauer}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 76
+| {{Shading PVI|D |60.2}}
+| {{sortname|Leon|Howard|link=Leon Howard (South Carolina politician)}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 77
+| {{Shading PVI|D |44.6}}
+| {{sortname|Kambrell|Garvin}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 78
+| {{Shading PVI|D |23.9}}
+| {{sortname|Beth|Bernstein}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 79
+| {{Shading PVI|D |49.9}}
+| {{sortname|Hamilton R.|Grant|link=Hamilton R. Grant}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 80
+| {{Shading PVI|R |18.6}}
+| {{sortname|Katherine D.|Landing|link=Katherine D. Landing}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 81
+| {{Shading PVI|R |26.2}}
+| {{sortname|Charles|Hartz}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 82
+| {{Shading PVI|R |2.0}}
+| {{sortname|Bill|Clyburn}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 83
+| {{Shading PVI|R |37.3}}
+| {{sortname|Bill|Hixon}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 84
+| {{Shading PVI|R |31.4}}
+| {{sortname|Melissa Lackey|Oremus|link=Melissa Lackey Oremus}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 85
+| {{Shading PVI|R |22.0}}
+| {{sortname|Jay|Kilmartin}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 86
+| {{Shading PVI|R |34.8}}
+| {{sortname|Bill|Taylor|link=Bill Taylor (South Carolina politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 87
+| {{Shading PVI|R |45.5}}
+| {{sortname|Paula Rawl|Calhoon|link=Paula Rawl Calhoon}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 88
+| {{Shading PVI|R |35.3}}
+| Vacant
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 89
+| {{Shading PVI|R |11.8}}
+| {{sortname|Micah|Caskey}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 90
+| {{Shading PVI|D |12.4}}
+| {{sortname|Justin|Bamberg}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 91
+| {{Shading PVI|R |1.4}}
+| {{sortname|Lonnie|Hosey}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 92
+| {{Shading PVI|R |12.0}}
+| {{sortname|Brandon|Cox|link=Brandon Cox (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 93
+| {{Shading PVI|D |2.9}}
+| {{sortname|Jerry|Govan Jr.|link=Jerry Govan Jr.}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 94
+| {{Shading PVI|R |17.0}}
+| {{sortname|Gil|Gatch}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 95
+| {{Shading PVI|D |30.6}}
+| {{sortname|Gilda|Cobb-Hunter}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 96
+| {{Shading PVI|R |40.9}}
+| {{sortname|Ryan|McCabe}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 97
+| {{Shading PVI|R |30.0}}
+| {{sortname|Robby|Robbins}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 98
+| {{Shading PVI|R |7.2}}
+| {{sortname|Greg|Ford|link=Greg Ford (South Carolina politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 99
+| {{Shading PVI|R |23.2}}
+| {{sortname|Mark|Smith|link=Mark Smith (South Carolina politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 100
+| {{Shading PVI|R |22.3}}
+| {{sortname|Sylleste|Davis}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 101
+| {{Shading PVI|D |15.3}}
+| {{sortname|Roger K.|Kirby|link=Roger K. Kirby}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 102
+| {{Shading PVI|R |5.7}}
+| {{sortname|Harriet|Holman}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 103
+| {{Shading PVI|D |3.5}}
+| {{sortname|Carl|Anderson|link=Carl Anderson (South Carolina politician)}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 104
+| {{Shading PVI|R |39.4}}
+| {{sortname|William|Bailey|link=William Bailey (South Carolina politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 105
+| {{Shading PVI|R |43.7}}
+| {{sortname|Kevin|Hardee}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 106
+| {{Shading PVI|R |40.7}}
+| {{sortname|Val|Guest Jr.|link=Thomas Val Guest}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 107
+| {{Shading PVI|R |28.0}}
+| {{sortname|Case|Brittain}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 108
+| {{Shading PVI|R |30.9}}
+| {{sortname|Lee|Hewitt}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 109
+| {{Shading PVI|D |28.6}}
+| {{sortname|Tiffany|Spann-Wilder}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 110
+| {{Shading PVI|R |2.5}}
+| {{sortname|Tom|Hartnett Jr.}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 111
+| {{Shading PVI|D |48.4}}
+| {{sortname|Wendell|Gilliard}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 112
+| {{Shading PVI|R |12.4}}
+| {{sortname|Joe|Bustos}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 113
+| {{Shading PVI|D |39.0}}
+| {{sortname|Courtney|Waters}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+| 
+|
+|
+|-
+| 114
+| {{Shading PVI|R |15.8}}
+| {{sortname|Gary|Brewer|link=Gary Brewer (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 115
+| {{Shading PVI|D |3.5}}
+| {{sortname|Spencer|Wetmore}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 116
+| {{Shading PVI|R |0.6}}
+| {{sortname|James|Teeple}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 117
+| {{Shading PVI|R |19.9}}
+| {{sortname|Jordan|Pace}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 118
+| {{Shading PVI|R |20.1}}
+| {{sortname|Bill|Herbkersman}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 119
+| {{Shading PVI|D |8.4}}
+| {{sortname|Leon|Stavrinakis}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 120
+| {{Shading PVI|R |23.4}}
+| {{sortname|Weston J.|Newton}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 121
+| {{Shading PVI|D |16.5}}
+| {{sortname|Michael F.|Rivers Sr.}}
+| style="background:{{party color|Democratic Party (United States)}};"|
+| [[South Carolina Democratic Party|Dem]]
+|
+|
+|
+|-
+| 122
+| {{Shading PVI|R |4.2}}
+| {{sortname|Bill|Hager|link=Bill Hager (South Carolina politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 123
+| {{Shading PVI|R |12.3}}
+| {{sortname|Jeff|Bradley|link=Jeff Bradley (politician)}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+| 124
+| {{Shading PVI|R |16.6}}
+| {{sortname|Shannon|Erickson}}
+| style="background:{{party color|Republican Party (United States)}};"|
+| [[South Carolina Republican Party|Rep]]
+|
+|
+|
+|-
+|}
+
+==Results==
+
+=== Results summary ===
+{| class="wikitable" style="font-size:100%; text-align:right;"
+|+Summary of the November 3, 2026 South Carolina House of Representatives election results<ref>{{Cite web |title=Candidate Listing |url=https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596 |archive-url=https://web.archive.org/web/20260318112227/https://vrems.scvotes.sc.gov/Candidate/CandidateSearch?electionId=22596 |archive-date=2026-03-18 |access-date=2026-03-31 |website=vrems.scvotes.sc.gov |language=en-US}}</ref>
+| colspan="15" align="center" |
+|-
+! colspan="2" |Party
+!Candidates
+!Votes
+!%
+!Seats
+!+/–
+!%
+|-
+| style="background:{{party color|South Carolina Republican Party}};" |
+| align="left" |[[South Carolina Republican Party]]
+|106
+|
+|%
+|
+|
+|%
+|-
+| style="background:{{party color|South Carolina Democratic Party}};" |
+| align="left" |[[South Carolina Democratic Party]]
+|124
+|
+|%
+|
+|
+|%
+|-
+|style="background:{{party color|Libertarian Party (United States)}};" |
+| align="left" |[[Libertarian Party of South Carolina]]
+|6
+|
+|%
+|
+|
+|%
+|-
+|
+| align="left" |[[United Citizens Party]]
+|3
+|
+|%
+|
+|
+|%
+|-
+|
+| align="left" |[[South Carolina Workers Party]]
+|2
+|
+|%
+|
+|
+|%
+|- style="font-weight:bold"
+| colspan="2" align="left" |Total
+|241
+|
+|100.00%
+|124
+|–
+|}
+
+==Primary election summary==
+Primary results sourced from the [[South Carolina Election Commission]] Web site. Results are unofficial with all counties fully reported.<ref>{{cite web |title=2026 Statewide Primaries June 9, 2026 |url=https://www.enr-scvotes.org/SC/126294/web.345435/#/summary |website=South Carolina State Election Commission |access-date=10 June 2026}}</ref>
+
+===Republican primaries===
+{{Table alignment}}
+{| class="wikitable sortable defaultcenter"
+! rowspan="3" | District
+! colspan=3 | Nominee
+! colspan=6 | Runners-up
+! colspan=3 | Total
+|-
+! colspan=3 style="background-color:{{party color|Republican Party (US)}}" |
+! colspan=6 style="background-color:#FF9955" |
+! colspan=3 style="background-color:#000000" |
+|-
+! Candidate
+! Votes
+! %
+! Candidate
+! Votes
+! %
+! Candidate
+! Votes
+! %
+! Votes
+! {{abbr|Maj.|Majority}}
+! {{abbr|Mrg.|Margin}}
+|- 
+|- 
+| 1st || '''[[Bill Whitmire]] (incumbent)''' || '''3,919''' || '''59.83%''' || Craig A. Diem || 2,631 || 40.17% || — || — || — || 6,550 || 1,288 || 19.66%
+|- 
+| 3rd || '''[[Phillip Bowers]] (incumbent)''' || '''2,048''' || '''65.18%''' || Joe Burgett || 1,094 || 34.82% || — || — || — || 3,142 || 954 || 30.36%
+|- 
+| 5th || '''[[Neal Collins (politician)|Neal Collins]] (incumbent)''' || '''2,974''' || '''55.90%''' || Brandy Tarleton || 2,346 || 44.10% || — || — || — || 5,320 || 628 || 11.80%
+|- 
+| 6th || '''[[April Cromer]] (incumbent)''' || '''3,806''' || '''57.35%''' || Kyle White || 2,830 || 42.65% || — || — || — || 6,636 || 976 || 14.71%
+|- 
+| 8th || '''[[Don Chapman]] (incumbent)''' || '''2,440''' || '''44.98%''' || '''Sherry Hodges''' || '''2,307''' || '''42.53%''' || Patrick Orr || 678 || 12.50% || 5,425 || 133 || 2.45%
+|-
+| 8th (runoff) || '''[[Don Chapman]] (incumbent)''' || '''2,279''' || '''54.47%''' || Sherry Hodges || 1,905 || 45.53%  || — || — || — || 4,184 || 274 || 8.94%
+|- 
+| 10th || '''[[Thomas Beach (politician)|Thomas Beach]] (incumbent)''' || '''3,208''' || '''68.68%''' || Stewart Watson || 1,463 || 31.32% || — || — || — || 4,671 || 1,745 || 37.36%
+|- 
+| 11th || '''[[Craig A. Gagnon]] (incumbent)''' || '''3,395''' || '''74.55%''' || Jesse Turner || 1,159 || 25.45% || — || — || — || 4,554 || 2,236 || 49.10%
+|- 
+| 13th || '''[[John R. McCravy III]] (incumbent)''' || '''4,520''' || '''83.44%''' || John D. Jefferson || 897 || 16.56% || — || — || — || 5,417 || 3,623 || 66.88%
+|- 
+| 14th || '''[[Rick Shealy]]''' || '''3,089''' || '''60.11%''' || [[Luke Samuel Rankin]] (incumbent) || 2,050 || 39.89% || — || — || — || 5,139 || 1,039 || 20.22%
+|- 
+| 21st || '''[[Dianne Mitchell]]''' || '''3,886''' || '''73.47%''' || Heather Currie || 1,403 || 26.53% || — || — || — || 5,289 || 2,483 || 46.95%
+|- 
+| 22nd || '''[[Paul Wickensimer]] (incumbent)''' || '''3,808''' || '''77.07%''' || Randolph Chuck Rhode Jr || 1,133 || 22.93% || — || — || — || 4,941 || 2,675 || 54.14%
+|- 
+| 26th || '''[[David Martin (South Carolina politician)|David Martin]] (incumbent)''' || '''2,419''' || '''53.90%''' || Elizabeth Enns || 2,069 || 46.10% || — || — || — || 4,488 || 350 || 7.80%
+|- 
+| 33rd || '''[[Travis Moore (politician)|Travis Moore]] (incumbent)''' || '''3,289''' || '''66.69%''' || Abe Harris || 1,643 || 33.31% || — || — || — || 4,932 || 1,646 || 33.37%
+|- 
+| 36th || '''[[Rob Harris (South Carolina politician)|Rob Harris]] (incumbent)''' || '''1,796''' || '''50.49%''' || Adam Crisp || 1,761 || 49.51% || — || — || — || 3,557 || 35 || 0.98%
+|- 
+| 38th || '''[[Josiah Magnuson]] (incumbent)''' || '''4,455''' || '''80.56%''' || Charlianne Wyatt Nestlen || 1,075 || 19.44% || — || — || — || 5,530 || 3,380 || 61.12%
+|- 
+| 39th || '''[[Cal Forrest]] (incumbent)''' || '''4,343''' || '''77.73%''' || Katie Hall || 858 || 15.36% || Fred Taylor || 386 || 6.91% || 5,587 || 3,485 || 62.38%
+|- 
+| 40th || '''[[Joe White (South Carolina politician)|Joe White]] (incumbent)''' || '''3,728''' || '''79.47%''' || Johnathan Ammons || 963 || 20.53% || — || — || — || 4,691 || 2,765 || 58.94%
+|- 
+| 44th || '''[[Mike Neese]] (incumbent)''' || '''2,410''' || '''51.47%''' || Tripp McCoy || 2,272 || 48.53% || — || — || — || 4,682 || 138 || 2.95%
+|- 
+| 45th || '''[[Brandon Newton]] (incumbent)''' || '''2,301''' || '''56.23%''' || Russell Brazell || 1,791 || 43.77% || — || — || — || 4,092 || 510 || 12.46%
+|- 
+| 65th || '''[[Cody Mitchell]] (incumbent)''' || '''3,211''' || '''73.26%''' || Barbara Arthur || 1,172 || 26.74% || — || — || — || 4,383 || 2,039 || 46.52%
+|- 
+| 69th || '''[[Chris Wooten]] (incumbent)''' || '''2,907''' || '''56.51%''' || John Allen || 2,237 || 43.49% || — || — || — || 5,144 || 670 || 13.02%
+|- 
+| 86th || '''Tommy Paradise''' || '''2,569''' || '''74.40%''' || Kim Ray || 884 || 25.60% || — || — || — || 3,453 || 1,685 || 48.80%
+|- 
+| 88th || '''John Lastinger''' || '''2,299''' || '''63.54%''' || Brian Duncan || 1,319 || 36.46% || — || — || — || 3,618 || 980 || 27.09%
+|- 
+| 91st || '''Daniel Alexander''' || '''1,949''' || '''80.30%''' || Tyler Morgan || 478 || 19.70% || — || — || — || 2,427 || 1,471 || 60.61%
+|- 
+| 96th || '''Hunter Hackett''' || '''1,426''' || '''48.24%''' || '''Scotty Whetstone''' || '''964''' || '''32.61%''' || Perry Finch || 566 || 19.15% || 2,956 || 462 || 15.63%
+|- 
+| 96th (runoff) || '''Hunter Hackett''' || '''1,525''' || '''67.30%''' || Scotty Whetstone || 741 || 32.70% || — || — || — || 2,266 || 359 || 34.60%
+|-
+| 99th || '''Jarrod Brooks''' || '''1,740''' || '''43.67%''' || '''Kristy Gore''' || '''1,148''' || '''28.82%''' || ''2 others''{{efn|Shawn Pinkston: 638 votes, 16.01%; David Herndon: 458 votes, 11.50%}} || ''1,096'' || ''27.51%'' || 3,984 || 592 || 14.86%
+|- 
+| 99th (runoff) || '''Jarrod Brooks''' || '''1,913''' || '''64.61%''' || Kristy Gore || 1,048 || 35.39% || — || — || — || 2,961 || 359 || 29.22%
+|-
+| 112th || '''[[Joe Bustos]] (incumbent)''' || '''2,652''' || '''57.11%''' || Woody Sprouse || 1,396 || 30.06% || Brian Zuckerberg || 596 || 12.83% || 4,644 || 1,256 || 27.05%
+|- 
+| 115th || '''Johnnie Garmon''' || '''2,048''' || '''54.80%''' || Carlton Walker || 1,689 || 45.20% || — || — || — || 3,737 || 359 || 9.61%
+|}
+
+===Democratic primaries===
+{{Table alignment}}
+{| class="wikitable sortable defaultcenter"
+! rowspan="3" | District
+! colspan=3 | Nominee
+! colspan=6 | Runners-up
+! colspan=3 | Total
+|-
+! colspan=3 style="background-color:{{party color|Democratic Party (US)}}" |
+! colspan=6 style="background-color:#51C2C2" |
+! colspan=3 style="background-color:#000000" |
+|-
+! Candidate
+! Votes
+! %
+! Candidate
+! Votes
+! %
+! Candidate
+! Votes
+! %
+! Votes
+! {{abbr|Maj.|Majority}}
+! {{abbr|Mrg.|Margin}}
+|- 
+| 1st || '''Jasmine Williams''' || '''924''' || '''66.96%''' || Juni Lynch || 456 || 33.04% || — || — || — || 1,380 || 468 || 33.91%
+|- 
+| 24th || '''Caroline Avinger''' || '''2,651''' || '''81.05%''' || Justin Sanders || 620 || 18.95% || — || — || — || 3,271 || 2,031 || 62.09%
+|- 
+| 25th || '''[[Wendell K. Jones]] (incumbent)''' || '''2,279''' || '''54.48%''' || Derrick L. Quarles || 1,904 || 45.52% || — || — || — || 4,183 || 375 || 8.96%
+|- 
+| 31st || '''[[Rosalyn Henderson-Myers]] (incumbent)''' || '''1,558''' || '''51.95%''' || Mo Abusaft || 1,441 || 48.05% || — || — || — || 2,999 || 117 || 3.90%
+|- 
+| 47th || '''Justin Bennett''' || '''835''' || '''58.15%''' || Peter Martinez || 601 || 41.85% || — || — || — || 1,436 || 234 || 16.30%
+|- 
+| 49th || '''[[John Richard C. King]] (incumbent)''' || '''3,196''' || '''80.95%''' || Perry Sutton || 752 || 19.05% || — || — || — || 3,948 || 2,444 || 61.90%
+|- 
+| 51st || '''[[J. David Weeks]] (incumbent)''' || '''3,333''' || '''79.87%''' || Melissa J. Weeks Richardson || 840 || 20.13% || — || — || — || 4,173 || 2,493 || 59.74%
+|- 
+| 52nd || '''Malcolm Taylor''' || '''3,909''' || '''61.74%''' || Lawrence Moore || 1,516 || 23.95% || Patrick L. Tate || 906 || 14.31% || 6,331 || 2,393 || 37.80%
+|- 
+| 54th || '''[[Jason S. Luck]] (incumbent)''' || '''2,102''' || '''55.67%''' || Betty Jo Quick || 1,674 || 44.33% || — || — || — || 3,776 || 428 || 11.33%
+|- 
+| 60th || '''Adrian Peguese Carter''' || '''1,673''' || '''57.85%''' || Melissa OShea || 1,219 || 42.15% || — || — || — || 2,892 || 454 || 15.70%
+|- 
+| 61st || '''Carol Goodman''' || '''956''' || '''66.76%''' || Pete Bember || 476 || 33.24% || — || — || — || 1,432 || 480 || 33.52%
+|- 
+| 63rd || '''Kory Haskins''' || '''1,709''' || '''67.90%''' || Sloan Hilton || 808 || 32.10% || — || — || — || 2,517 || 901 || 35.80%
+|- 
+| 64th || '''Michele Demery''' || '''2,874''' || '''65.89%''' || Jack Spann || 1,488 || 34.11% || — || — || — || 4,362 || 1,386 || 31.77%
+|- 
+| 70th || '''[[Robert Reese]] (incumbent)''' || '''2,860''' || '''50.15%''' || Noah Barker || 1,525 || 26.74% || Eve Carlin || 1,318 || 23.11% || 5,703 || 1,335 || 23.41%
+|- 
+| 73rd || '''[[Chris R. Hart]] (incumbent)''' || '''3,930''' || '''76.15%''' || Cam George || 1,231 || 23.85% || — || — || — || 5,161 || 2,699 || 52.30%
+|- 
+| 79th || '''[[Hamilton R. Grant]] (incumbent)''' || '''5,526''' || '''71.91%''' || Anthony Stovall || 2,159 || 28.09% || — || — || — || 7,685 || 3,367 || 43.81%
+|- 
+| 86th || '''Malcolm Green''' || '''1,417''' || '''72.63%''' || Stuart Epting || 534 || 27.37% || — || — || — || 1,951 || 883 || 45.26%
+|- 
+| 94th || '''Sally Hebert''' || '''1,464''' || '''57.50%''' || Collin Holloway || 564 || 22.15% || Bryan Sharper || 518 || 20.35% || 2,546 || 900 || 35.35%
+|- 
+| 99th || '''Samuel Price''' || '''1,269''' || '''59.75%''' || Jacob Goddard || 855 || 40.25% || — || — || — || 2,124 || 414 || 19.49%
+|- 
+| 101st || '''[[Roger K. Kirby]] (incumbent)''' || '''3,389''' || '''60.91%''' || Martin Cunningham || 1,584 || 28.47% || Cheryl O. Lane || 591 || 10.62% || 5,564 || 1,805 || 32.44%
+|- 
+| 102nd || '''Montez Aiken''' || '''2,155''' || '''55.48%''' || Katie McCravy || 1,729 || 44.52% || — || — || — || 3,884 || 426 || 10.97%
+|- 
+| 103rd || '''[[Carl Anderson (South Carolina politician)|Carl Anderson]] (incumbent)''' || '''3,106''' || '''70.40%''' || Wendell M. Padgett || 1,306 || 29.60% || — || — || — || 4,412 || 1,800 || 40.80%
+|- 
+| 116th || '''Clay Middleton''' || '''3,246''' || '''67.48%''' || Radia Baxter || 941 || 19.56% || David Bell || 623 || 12.95% || 4,810 || 2,305 || 47.92%
+|- 
+| 121st || '''Shannon N. DeLoach''' || '''2,159''' || '''53.71%''' || [[Michael F. Rivers Sr.]] (incumbent) || 1,861 || 46.29% || — || — || — || 4,020 || 298 || 7.41%
+|- 
+| 122nd || '''Korey Williams''' || '''3,855''' || '''70.21%''' || Maja Moore || 1,636 || 29.79% || — || — || — || 5,491 || 2,219 || 40.41%
+|- 
+| 123rd || '''Ann C. Shippy''' || '''2,223''' || '''69.40%''' || Willie P. Aiken || 980 || 30.60% || — || — || — || 3,203 || 1,243 || 38.81% 
+|}
+
+==General election summary==
+{{Table alignment}}
+{| class="wikitable sortable defaultcenter"
+! rowspan="3" | District
+! colspan=3 | Republican
+! colspan=3 | Democratic
+! colspan=3 | Libertarian
+! colspan=3 | Total
+|-
+! colspan=3 style="background-color:{{party color|Republican Party (US)}}" |
+! colspan=3 style="background-color:{{party color|Democratic Party (US)}}" |
+! colspan=3 style="background-color:{{party color|Libertarian Party (US)}}" |
+! colspan=3 style="background-color:#000000" |
+|-
+! Candidate
+! Votes
+! %
+! Candidate
+! Votes
+! %
+! Candidate
+! Votes
+! %
+! Votes
+! {{abbr|Maj.|Majority}}
+! {{abbr|Mrg.|Margin}}
+|- 
+| 1st || [[Bill Whitmire]] (incumbent) || || % || Jasmine Williams || || % || — || — || — || || || %
+|- 
+| 2nd || [[Adam Lewis Duncan]] (incumbent) || || % || Candace Schutt || || % || Chris Des Marais ||  || % || || || %
+|}
+
+== References ==
+
+==Notes==
+{{notelist}}
+
+== References ==
+{{Reflist}}{{2026 United States elections}}
+
+[[Category:2026 South Carolina elections]]
+[[Category:2026 state legislature elections in the United States|South Carolina House]]
+[[Category:South Carolina House of Representatives elections]]
+[[Category:Long stubs with short prose]]
+
+{{South Carolina-election-stub}}
