@@ -66,9 +66,12 @@ def test_sa_results_match_boundaries(res, districts, seats):
         assert sum(c["votes"] for c in d["candidates"]) == d["formal"]
 
 
-def test_vic_is_scheduled_with_2022_baseline_only():
+def test_vic_current_results_keep_2022_baseline_and_match_boundaries():
     r, g = load("australia_vic_election_results.json"), load("australia_vic_districts.geojson")
-    assert r["election"]["date"] == "2026-11-28" and r["election"]["status"] == "SCHEDULED" and not r["election"]["final"]
-    assert r["districts"] == {}  # no 2026 result exists yet
+    assert r["election"]["date"] == "2026-11-28"
+    assert r["election"]["status"] in {"SCHEDULED", "COUNTING", "FINAL"}
+    assert set(r["districts"]).issubset({f["id"] for f in g["features"]})
+    for district in r["districts"].values():
+        assert sum(c["votes"] for c in district["candidates"]) == district["formal"]
     assert len(g["features"]) == 88 == len(r["previous"]["districts"]) == sum(r["previous"]["seats"].values())
     assert set(r["previous"]["districts"]) == {f["id"] for f in g["features"]}

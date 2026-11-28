@@ -1,6 +1,6 @@
 """Client and parsers for the Victorian Electoral Commission (VEC) website, used
 for the Victorian Legislative Assembly election of Saturday November 28, 2026
-(upcoming) and the 2022 election as its baseline.
+and the 2022 election as its baseline.
 
 Source pages (read, not guessed):
   https://www.vec.vic.gov.au/electoral-boundaries/state-districts
@@ -16,15 +16,19 @@ supplementary election after a candidate's death, so its result is read from
 and labelled as that.
 
 The VEC offers an approval-only XML feed; this client uses its public website.
-As audited on 20 November, the public results index still has no 2026 results
-link. The live parsers are replay-tested on 2022 pages, not yet verified against
-published 2026 returns. Rehearsal figures must never be published as votes.
+The published 2026 pages use /results/2026-results/district-election-page,
+case-sensitive district links and reversed Party/Candidate preferred-count
+columns. Both 2022 and real 2026 pages are replay-tested. Rehearsal figures
+must never be published as votes.
 """
 from __future__ import annotations
 
 import html
 import re
 import time
+import threading
+from datetime import datetime
+from zoneinfo import ZoneInfo
 from urllib.parse import urljoin, urlsplit
 
 import requests
@@ -39,6 +43,7 @@ DISTRICTS_PAGE = f"{BASE}/electoral-boundaries/state-districts"
 RESULT_PAGE = BASE + "/results/state-election-results/2022-state-election-results/results-by-district/{slug}-district-results"
 NARRACAN_SUPPLEMENTARY = BASE + "/results/state-election-results/state-by-elections-timeline/narracan-district-supplementary-election-results"
 PAUSE_SECONDS = 0.2
+_sessions = threading.local()
 
 
 def slug(name: str) -> str:
@@ -50,7 +55,9 @@ def _text(cell: str) -> str:
 
 
 def fetch(url: str) -> str:
-    response = requests.get(url, headers=HEADERS, timeout=(4, 12))
+    if not hasattr(_sessions, 'http'):
+        _sessions.http = requests.Session()
+    response = _sessions.http.get(url, headers=HEADERS, timeout=(4, 12))
     response.raise_for_status()
     if ('/2026-state-election' in url or '/2026-results' in url) and (
         urlsplit(response.url).hostname not in HOSTS
@@ -120,7 +127,9 @@ def find_2026_results_url(index_html: str) -> str | None:
         if (parts.scheme == 'https' and parts.hostname in HOSTS and parts.port in (None,443)
                 and not parts.username and not parts.password and re.fullmatch(
             r'/results/(?:state-election-results/2026-state-election(?:-results)?|2026-results(?:/district-election-page)?)/?', parts.path)):
-            return BASE + parts.path.rstrip('/')
+            path = parts.path.rstrip('/')
+            if path == '/results/2026-results': path += '/district-election-page'
+            return BASE + path
     return None
 
 
@@ -139,6 +148,20 @@ def district_links(page_html: str, results_url: str) -> dict[str, str]:
         if match:
             out[slug(match[1])] = BASE + p.path
     return out
+
+
+def verify_district_identity(page_html: str, name: str) -> None:
+    heading = BeautifulSoup(page_html, 'html.parser').find('h1')
+    text = heading.get_text(' ', strip=True) if heading else ''
+    if slug(re.sub(r'\s+district\s+results\s*$', '', text, flags=re.I)) != slug(name):
+        raise ValueError('VEC result page belongs to another district')
+
+
+def source_timestamp(page_html: str) -> str | None:
+    text = BeautifulSoup(page_html, 'html.parser').get_text(' ', strip=True)
+    match = re.search(r'Last updated:\s*([A-Za-z]+, \d{1,2} [A-Za-z]+ 2026 \d{2}:\d{2}:\d{2})', text)
+    if not match: return None
+    return datetime.strptime(match[1], '%A, %d %B %Y %H:%M:%S').replace(tzinfo=ZoneInfo('Australia/Melbourne')).isoformat()
 
 
 def district_url(results_url: str, name: str) -> str:
@@ -172,7 +195,7 @@ def parse_region_page_live(page_html: str) -> dict:
     # The 2026 Council publishes group totals (ATL + BTL), not individual
     # candidates. Do not mistake a group's first preferences for elected seats.
     for rows in _tables(page_html):
-        if rows and len(rows[0]) >= 6 and rows[0][:2] == ['Group', 'Name']:
+        if rows and len(rows[0]) >= 6 and rows[0][1] == 'Group Name':
             _reject_rehearsal(soup)
             groups=[]
             for r in rows[1:]:

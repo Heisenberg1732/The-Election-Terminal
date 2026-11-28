@@ -1,0 +1,285 @@
+"""Publish the project on this laptop to the live website (theelectionterminal.com). Run it only when the owner asks to publish.
+
+    .venv\\Scripts\\python.exe scripts\\publish.py --dry-run          what would change (changes nothing on the website)
+    .venv\\Scripts\\python.exe scripts\\publish.py -m "what changed"  check, send to the server, restart if needed, then save to GitHub
+
+Steps: quick checks (code compiles, the program imports, security tests and changed tests pass, no keys in what goes to GitHub) -> the server is sent
+what changed (scripts/server/publish_server.py has the rules: live data on the server is never overwritten, the database never touched) -> the server
+checks the website is healthy and puts the old files back if not -> commit and push main to GitHub.
+Options: --only PATH (publish part; no GitHub), --overwrite PATH (replace a file both sides changed), --restart, --no-github, --skip-checks.
+"""
+from __future__ import annotations
+
+import argparse
+import collections
+import io
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+import tarfile
+import tempfile
+import time
+import urllib.request
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts" / "server"))
+import publish_server as rules  # noqa: E402
+
+HOST = "ovh-terminal"                                  # ~/.ssh/config on this laptop
+REMOTE = "C:/ElectionTerminal/publish"
+REMOTE_PYTHON = r"C:\ElectionTerminal\.venv\Scripts\python.exe"
+SITE = "https://theelectionterminal.com/"
+SECRET_PATTERNS = {
+    "private key": rb"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----", "GitHub token": rb"\b(?:ghp|gho|ghs)_[A-Za-z0-9]{36}\b|\bgithub_pat_[A-Za-z0-9_]{60,}",
+    "Anthropic/OpenAI key": rb"\bsk-(?:ant-api|proj-)[A-Za-z0-9_\-]{30,}", "AWS key": rb"\bAKIA[0-9A-Z]{16}\b", "Google API key": rb"\bAIza[0-9A-Za-z_\-]{35}\b",
+}
+
+
+class Stop(Exception):
+    pass
+
+
+def say(text: str = "") -> None:
+    print(text, flush=True)
+
+
+def run(command, timeout=600, **kwargs) -> subprocess.CompletedProcess:
+    return subprocess.run(command, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout, **kwargs)
+
+
+def git(*args) -> str:
+    result = run(["git", "-c", "core.quotepath=false", *args])
+    if result.returncode != 0:
+        raise Stop(f"git {args[0]} failed: {result.stderr.strip()[-600:]}")
+    return result.stdout
+
+
+def pending_files() -> list[str]:
+    """Files that differ from the last commit (new, changed), as GitHub would receive them."""
+    new = git("ls-files", "-z", "--others", "--exclude-standard").split("\0")
+    changed = git("diff", "--name-only", "-z", "HEAD").split("\0")
+    return sorted({name for name in new + changed if name and (ROOT / name).is_file()})
+
+
+# ---------------------------------------------------------------------------------------------------------------------------------------------------------
+def checks(only: list[str]) -> None:
+    say("Checking...")
+    pending = pending_files()
+    for top in ("app", "ingestion", "scripts"):
+        for path in (ROOT / top).rglob("*.py"):
+            if "ak_raw" in path.parts or "__pycache__" in path.parts:
+                continue
+            try:
+                compile(path.read_bytes(), str(path), "exec")
+            except SyntaxError as exc:
+                raise Stop(f"Python error in {path.relative_to(ROOT)} line {exc.lineno}: {exc.msg}")
+    node = shutil.which("node")
+    if node:
+        for path in sorted((ROOT / "app" / "static" / "js").glob("*.js")):
+            result = run([node, "--check", str(path)], timeout=60)
+            if result.returncode != 0:
+                raise Stop(f"JavaScript error in {path.name}:\n{result.stderr.strip()[:800]}")
+    say("  code compiles" if node else "  Python compiles (node not found: JavaScript not checked)")
+    result = run([sys.executable, "-c", "import app.main"], timeout=180)
+    if result.returncode != 0:
+        raise Stop("the program does not import:\n" + result.stderr.strip()[-1500:])
+    say("  program imports")
+    tests = ["tests/test_security.py"] + [f for f in pending if re.fullmatch(r"tests/(?:[^/]+/)*test_[^/]+\.py", f) and not f.startswith("tests/browser/") and f != "tests/test_security.py"]
+    result = run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", *tests], timeout=900)
+    if result.returncode != 0:
+        raise Stop("tests failed:\n" + "\n".join(result.stdout.strip().splitlines()[-25:]))
+    say(f"  tests pass ({len(tests)} file(s): security and anything changed; not the full suite)")
+    secrets = []
+    for env in ROOT.glob(".env*"):
+        for line in env.read_text(encoding="utf-8", errors="replace").splitlines():
+            key, found, value = line.partition("=")
+            if found and len(value.strip()) >= 12 and re.search(r"KEY|TOKEN|SECRET|PASSWORD|DATABASE_URL", key, re.I):
+                secrets.append((key.strip(), value.strip().strip("\"'").encode()))
+    for name in pending:
+        path = ROOT / name
+        if path.stat().st_size > 90 * 1024 * 1024:
+            raise Stop(f"{name} is too large for GitHub; add it to .gitignore")
+        data = path.read_bytes()
+        found = [f"the value of {key}" for key, value in secrets if value in data] + [label for label, rx in SECRET_PATTERNS.items() if re.search(rx, data)]
+        if found:
+            raise Stop(f"possible secret in {name}: {', '.join(found)}")
+    say(f"  no keys found in {len(pending)} changed file(s)")
+    if rules.PIP_FILES & set(pending):
+        result = run([sys.executable, "scripts/osv_scan.py", "constraints.txt"], timeout=300)
+        if result.returncode != 0 or "0 with unresolved advisories" not in result.stdout:
+            raise Stop("package security check:\n" + result.stdout.strip()[-1500:])
+        say("  packages have no unresolved advisories")
+
+
+# ---------------------------------------------------------------------------------------------------------------------------------------------------------
+def inventory(only: list[str]) -> dict:
+    hasher = rules.Hasher(ROOT, ROOT / "scripts" / "logs" / "publish_cache.json")
+    files = {}
+
+    def take(path: Path):
+        name = path.relative_to(ROOT).as_posix()
+        if rules.allowed(name) and (not only or any(name == o or name.startswith(o.rstrip("/") + "/") for o in only)):
+            files[name] = None if rules.is_data(name) else hasher(name)
+
+    for path in ROOT.iterdir():
+        if path.is_file():
+            take(path)
+    for top in (*rules.CODE_TOPS, "data"):
+        for folder, dirs, names in os.walk(ROOT / top):
+            dirs[:] = [d for d in dirs if d not in rules.SKIP_DIRS and not (Path(folder, d).relative_to(ROOT).as_posix() + "/").startswith(rules.SKIP_PREFIXES)]
+            for name in names:
+                take(Path(folder, name))
+    hasher.save()
+    return {"files": files}
+
+
+def ssh(command: str, timeout=900) -> str:
+    result = run(["ssh", "-o", "BatchMode=yes", "-o", "ConnectTimeout=25", "-o", "ServerAliveInterval=15", HOST, command], timeout=timeout)
+    if "PUBLISH-RESULT" not in result.stdout and result.returncode != 0:
+        noise = re.compile(r"post-quantum|store now|openssh\.com/pq|CLIXML|^<Objs")
+        errors = "\n".join(line for line in (result.stderr + result.stdout).splitlines() if not noise.search(line))
+        raise Stop("the server did not accept the command (is it reachable?):\n" + errors[-1200:])
+    return result.stdout
+
+
+def send(local: Path, remote_name: str) -> None:
+    result = run(["scp", "-q", "-o", "BatchMode=yes", "-o", "ConnectTimeout=25", str(local), f"{HOST}:{REMOTE}/{remote_name}"], timeout=1800)
+    if result.returncode != 0:
+        raise Stop("copying to the server failed: " + result.stderr.strip()[-600:])
+
+
+def helper(arguments: str, timeout: int = 900) -> dict:
+    out = ssh(f"{REMOTE_PYTHON} -I C:\\ElectionTerminal\\publish\\publish_server.py {arguments}", timeout=timeout)
+    for line in out.splitlines():
+        if line.startswith("PUBLISH-RESULT "):
+            return json.loads(line.split(" ", 1)[1])
+    raise Stop("the server gave no result:\n" + out[-1200:])
+
+
+def apply_on_server(force_restart: bool) -> dict:
+    """Apply the uploaded package. If the connection is lost on the way, the server finishes anyway and leaves its answer in a file: wait for that."""
+    number = int(time.time())
+    try:
+        return helper(f"apply C:\\ElectionTerminal\\publish\\inbox\\package.tar.gz --id {number}" + (" --restart" if force_restart else ""), timeout=600)
+    except (Stop, subprocess.TimeoutExpired):
+        say("  connection lost; asking the server what happened...")
+    deadline = time.time() + 600
+    while time.time() < deadline:
+        time.sleep(10)
+        try:
+            out = ssh(f"Get-Content -Raw C:\\ElectionTerminal\\publish\\result-{number}.json -ErrorAction Stop", timeout=60)
+            return json.loads(out[out.index("{"):])
+        except (Stop, ValueError, subprocess.TimeoutExpired):
+            continue
+    raise Stop("the server has not reported a result. Check the website, then run a dry run to see what is still to be sent.")
+
+
+def describe(plan: dict) -> None:
+    sending, deleting = sorted(plan["send"]), sorted(plan["delete"])
+    say(f"\nTo send: {len(sending)} file(s). To remove: {len(deleting)}. Kept as the server has them: {plan['kept']}.")
+    groups = collections.Counter("/".join(p.split("/")[:3]) if p.startswith(("app/static/", "data/")) else p.split("/")[0] for p in sending)
+    for group, count in groups.most_common(15):
+        say(f"  {count:5d}  {group}")
+    code = [p for p in sending if rules.deletable(p)]
+    for path in code[:60]:
+        say(f"    send   {path}")
+    if len(code) > 60:
+        say(f"    ... and {len(code) - 60} more program files")
+    for path in deleting[:30]:
+        say(f"    remove {path}")
+    if plan["conflicts"]:
+        say(f"Changed on BOTH the laptop and the server, so the server's copy stays ({len(plan['conflicts'])}):")
+        for path in plan["conflicts"][:15]:
+            say(f"    {path}")
+    say("Restart needed: " + ("yes (about half a minute offline)" if plan["restart"] else "no"))
+
+
+def save_to_github(message: str) -> None:
+    git("add", "-A")
+    if run(["git", "diff", "--cached", "--quiet"]).returncode != 0:
+        git("commit", "-q", "-m", message)
+    git("push", "-q", "origin", "main")
+    say("GitHub: saved (main)")
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description="Publish this project to theelectionterminal.com")
+    parser.add_argument("-m", "--message", default="")
+    parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--only", action="append", default=[])
+    parser.add_argument("--overwrite", action="append", default=[])
+    parser.add_argument("--restart", action="store_true")
+    parser.add_argument("--no-github", action="store_true")
+    parser.add_argument("--skip-checks", action="store_true")
+    options = parser.parse_args()
+    github = not (options.no_github or options.only or options.dry_run)
+    only = [o.replace("\\", "/") for o in options.only]
+    try:
+        if github and git("branch", "--show-current").strip() != "main":
+            raise Stop("this project is not on the main branch")
+        if not (options.dry_run or options.skip_checks):
+            checks(only)
+        say("Comparing with the server...")
+        listing = inventory(only)
+        listing.update(only=only, overwrite=[o.replace("\\", "/") for o in options.overwrite])
+        ssh("New-Item -ItemType Directory -Force -Path C:\\ElectionTerminal\\publish\\inbox | Out-Null")
+        with tempfile.TemporaryDirectory() as scratch:
+            work = Path(scratch)
+            send(ROOT / "scripts" / "server" / "publish_server.py", "publish_server.py")
+            (work / "inventory.json").write_text(json.dumps(listing), encoding="utf-8")
+            send(work / "inventory.json", "inbox/inventory.json")
+            plan = helper("plan C:\\ElectionTerminal\\publish\\inbox\\inventory.json")
+            describe(plan)
+            if options.dry_run:
+                say("\nDry run: nothing was changed.")
+                return 0
+            if plan["send"] or plan["delete"] or options.restart:
+                package = work / "package.tar.gz"
+                with tarfile.open(package, "w:gz", compresslevel=1, format=tarfile.PAX_FORMAT) as tar:
+                    body = json.dumps(plan).encode("utf-8")
+                    info = tarfile.TarInfo("plan.json")
+                    info.size = len(body)
+                    tar.addfile(info, io.BytesIO(body))
+                    hasher = rules.Hasher(ROOT)
+                    for path, entry in plan["send"].items():
+                        info = tar.gettarinfo(str(ROOT / path), arcname="files/" + path)
+                        data = (ROOT / path).read_bytes()
+                        if entry["sha"] and hasher(path) != entry["sha"]:
+                            raise Stop(f"{path} changed while publishing. Wait until the edits are finished, then publish again.")
+                        info.size = len(data)
+                        tar.addfile(info, io.BytesIO(data))
+                say(f"\nSending {package.stat().st_size / 1048576:.1f} MB...")
+                send(package, "inbox/package.tar.gz")
+                result = apply_on_server(options.restart)
+                if not result["ok"]:
+                    raise Stop(f"NOT published: {result['message']}. {result.get('rolled_back', '')}")
+                say(f"Server: {result['sent']} sent, {result['deleted']} removed, {'restarted' if result['restarted'] else 'no restart'}; website healthy")
+                for path in result["skipped"][:10]:
+                    say(f"  skipped (the server rewrote it meanwhile): {path}")
+            else:
+                say("\nThe server already has everything.")
+        try:
+            request = urllib.request.Request(SITE, headers={"User-Agent": "Mozilla/5.0 (publish check)"})
+            with urllib.request.urlopen(request, timeout=60) as response:
+                say(f"{SITE} answers: {response.status}")
+        except OSError as exc:
+            say(f"WARNING: {SITE} did not answer from this laptop: {exc}")
+        if github:
+            save_to_github(options.message or f"Publish {datetime.now():%Y-%m-%d %H:%M}")
+        say("\nPublished.")
+        return 0
+    except Stop as problem:
+        say(f"\nSTOPPED: {problem}")
+        return 1
+    except subprocess.TimeoutExpired as exc:
+        say(f"\nSTOPPED: a step took too long ({exc.cmd[0]}).")
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())

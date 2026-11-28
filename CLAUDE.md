@@ -309,6 +309,19 @@ The rules new work must keep; `tests/test_security.py` enforces most of them.
 - **A request parameter never becomes part of a file name** without a strict pattern (`^[0-9]{4}$` for a district id).
 - **Before a deploy**: `python scripts/osv_scan.py constraints.txt` reports 0 advisories; secrets go in the host's secret store, never in `fly.toml`.
 
+## Publishing to the live website (theelectionterminal.com)
+The site runs a separate copy on the owner's Windows server; editing files here changes nothing online until it is published.
+- **Publish only when the owner says to publish.** Never publish on your own, after an edit, or while an edit (yours or another tool's) is
+  unfinished: publish sends every finished and unfinished change in the folder.
+- Preview, then publish:
+  `.venv\Scripts\python.exe scripts\publish.py --dry-run`, then `.venv\Scripts\python.exe scripts\publish.py -m "what changed"`.
+  It runs quick checks (compile, import, security and changed tests -- not the full suite), sends what changed, restarts if program code changed,
+  puts the old files back if the site is unhealthy, then commits and pushes `main` to the private GitHub repository. `--only PATH` publishes part.
+- **Live data belongs to the server.** `data/` is only ever added to, the database is never touched, and a data file both sides changed keeps the
+  server's copy (`--overwrite PATH` only if the owner asks). A database change made here has to be run again on the server.
+- It needs the network and the login key in `~/.ssh` (`ssh ovh-terminal`); a sandboxed tool must ask to run it outside the sandbox.
+- Server settings kept in `scripts/server/` (web server, start script, environment, backups) are applied by hand on the server, not by publish.
+
 ## Portraits for new elections
 Candidate/leader photos go through `python -m ingestion.portrait_tool` (discover -> publish, review the result visually, `unpublish` on any defect). A portrait is a transparent
 cutout (512x256 canvas) so the party colour shows behind it; never hotlink or store an opaque thumbnail. Country builders resolve photos with `portrait_manifest.canonical_for(name)`

@@ -1,5 +1,8 @@
 # ruff: noqa: F811
 """Victoria uses the shared parliamentary summary through every count stage."""
+import json
+from pathlib import Path
+
 from tests.browser.test_map_control_transitions import readonly_server  # noqa: F401
 from tests.browser.test_metternich import browser  # noqa: F401
 
@@ -10,6 +13,11 @@ def test_victoria_has_a_compact_summary_and_keeps_map_controls_and_live_results(
         page = context.new_page()
         errors = []
         page.on("pageerror", lambda error: errors.append(str(error)))
+        scheduled = json.loads((Path(__file__).resolve().parents[2]/'app/static/data/australia_vic_election_results.json').read_text(encoding='utf-8'))
+        scheduled['districts']={}
+        for key in ['firstPrefs','formal','seats','projectedSeats','council']: scheduled.pop(key,None)
+        scheduled['election'].update(status='SCHEDULED',final=False,declaredSeats=0)
+        page.route('**/static/data/australia_vic_election_results.json*', lambda route: route.fulfill(json=scheduled))
         page.goto(readonly_server + "/", wait_until="domcontentloaded")
         page.wait_for_function('showingWorld && worldLayer.selectAll("path").size()>100')
         page.evaluate("enterAustraliaFromWorld()")
