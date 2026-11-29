@@ -2906,7 +2906,6 @@ body.us-2027-mode .polls-nav-link, body.us-2027-mode #nav-dropdown-polls { displ
 .app-layout.country-mode.spain-mode.spain-election-selected .color-mode-toggle { display: flex; }
 .app-layout.country-mode.spain-mode.spain-election-selected #color-mode-toggle [data-mode="VOTES_LEFT"] { display: inline-block; }
 .spain-seat-count { font-size: 0.75rem; color: #666; margin: -0.2rem 0 0.4rem; }
-.spain-party-name { display: block; font-size: 0.7rem; color: #666; font-weight: 400; }
 .app-layout.country-mode.spain-mode.spain-election-selected #spain-province-detail-panel { display: block; }
 .app-layout.country-mode.spain-mode.spain-election-selected #spain-candidate-list { display: block; }
 .app-layout.country-mode.spain-mode.spain-election-selected .spain-overseas-panel { display: block; }
