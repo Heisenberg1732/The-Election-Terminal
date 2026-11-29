@@ -17,7 +17,7 @@ import re
 
 import requests
 
-from app.services import spain_client
+from app.services import spain_client, spain_projection
 from ingestion.atomic_write import atomic_write_json
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -109,10 +109,13 @@ def unit(row, *, candidate=False):
     votes = sum(p['votes'] for p in entries)
     if progress == 0 and (votes or any(p['seats'] for p in entries)):
         raise ValueError('Votes or seats with zero counting progress')
+    # Votes still to be counted: the source's own pending figure where it publishes one (the Congress province map), nothing left once the count is complete, otherwise unknown.
+    pending = row.get('votos_pendientes')
+    left = number(pending) if pending is not None else (0 if progress >= 100 else None)
     return {'candidates' if candidate else 'parties': entries,
             'votes': votes, 'reportedSeats': sum(p['seats'] for p in entries),
             'pctCounted': progress, 'reportingBasis': 'source_scrutiny',
-            'certified': False, 'votesLeft': None}
+            'certified': False, 'votesLeft': left}
 
 
 def collect(fetcher=fetch_json):
@@ -149,6 +152,10 @@ def collect(fetcher=fetch_json):
         if z['escanos_total'] != allocations[ident]['seats']:
             raise ValueError('Spain provincial seats differ from the convocation decree')
         provinces[ident] = {**unit(z), 'sourceName': z['nombre']}
+        if z.get('id_autonomia') is not None:
+            provinces[ident]['community'] = str(z['id_autonomia'])
+    if all(row['votesLeft'] is not None for row in provinces.values()):
+        national['congreso']['votesLeft'] = sum(row['votesLeft'] for row in provinces.values())
     # Exact source-published island codes; mainland codes are INE provinces.
     islands = {71:'SEN-ES532',72:'SEN-ES533',73:'SEN-ES531',74:'SEN-ES531-FORMENTERA',
                351:'SEN-ES705',352:'SEN-ES708',353:'SEN-ES704',384:'SEN-ES709',
@@ -167,6 +174,26 @@ def collect(fetcher=fetch_json):
             raise ValueError('Spain Senate seat allocation mismatch')
     return {'national':national,'provinces':provinces,'senateBindings':bindings,
             'sourceUrls':addresses}
+
+
+def add_seat_chances(provinces):
+    """Each province's chance, per list, of holding a first, second, ... seat in the final count (spain_projection.seat_chances), where enough of it is counted."""
+    chances = spain_projection.seat_chances(provinces)
+    for ident, row in provinces.items():
+        if ident in chances:
+            row['seatChances'] = chances[ident]
+        else:
+            row.pop('seatChances', None)
+
+
+def add_win_chances(constituencies):
+    """Each Senate candidate's chance of winning a seat (spain_projection.senate_chances), where enough of the constituency is counted."""
+    chances = spain_projection.senate_chances(constituencies)
+    for ident, row in constituencies.items():
+        if ident in chances:
+            row['winChances'] = chances[ident]
+        else:
+            row.pop('winChances', None)
 
 
 def refresh(now=None, *, fetcher=fetch_json):
@@ -223,9 +250,16 @@ def refresh(now=None, *, fetcher=fetch_json):
             if row and row['votes']:
                 old = data['senate']['constituencies'][ident].get('sourceUpdatedAt')
                 if old and stamp(row['sourceUpdatedAt']) < stamp(old):
-                    raise ValueError('Senate constituency batch is older than the stored return')
+                    # The publisher's caches can hand back an earlier copy of one constituency: keep the newer return already stored, without holding back everything else.
+                    failures[ident] = 'Senate constituency batch is older than the stored return'
+                    continue
                 data['senate']['constituencies'][ident].update(row)
     health['failedSenateConstituencies'] = failures
+    try:
+        add_seat_chances(data['congress']['provinces'])
+        add_win_chances(data['senate']['constituencies'])
+    except Exception as exc:                      # a modelling fault must never hold back the official count
+        health['seatChanceError'] = str(exc)[:300]
     changed = data != previous
     health['status'] = 'counting' if any(data[k].get('votes') or data[k].get('reportedSeats') for k in ('congress','senate')) else 'waiting_for_results'
     if changed:

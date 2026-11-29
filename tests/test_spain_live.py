@@ -87,7 +87,8 @@ def test_live_congress_and_senate_seats_publish_without_certifying(feeds):
     assert data['meta']['status']=='COUNTING'
     assert data['congress']['votes']==1000
     madrid=next(p for p in data['congress']['provinces'].values() if p['name']=='Madrid')
-    assert madrid['votes']==1000 and not madrid['certified'] and madrid['votesLeft'] is None
+    zone=next(z for z in feeds[live.url('congreso','mapa')]['mapa']['zonas'] if z['id_provincia']==28)
+    assert madrid['votes']==1000 and not madrid['certified'] and madrid['votesLeft']==zone['votos_pendientes']   # the source's own pending figure
     assert data['senate']['reportedSeats']==3
     assert not data['senate']['certified']
     before=live.OUT.read_bytes()

@@ -310,10 +310,12 @@ The rules new work must keep; `tests/test_security.py` enforces most of them.
 - **Before a deploy**: `python scripts/osv_scan.py constraints.txt` reports 0 advisories; secrets go in the host's secret store, never in `fly.toml`.
 
 ## Phones and tablets
-Both orientations are supported (there is no "rotate your device" screen). Rules live in `app/static/css/mobile.css` (loaded last) and
-`app/static/js/mobile.js`; they apply only to windows 700px wide or narrower and to touch screens up to 1366px, so the desktop layout is unaffected.
-Upright: map on top, both sidebars below it, one scrolling page. Sideways: three columns with narrower sidebars. A new panel, toggle or floating
-map widget must fit these (`tests/browser/test_mobile_layout.py`); nothing may make the page wider than the screen.
+Used **sideways only** (owner's decision): held upright, a "rotate your device" screen covers the program (`.orientation-lock-overlay`, `base.html` /
+`style.css`). Rules live in `app/static/css/mobile.css` (loaded last) and `app/static/js/mobile.js`; they apply only where the primary pointer is a
+finger (screens up to 1366px), so a desktop window is unaffected. Three columns with narrower sidebars. **Nothing floats over the map**: the map's box
+is shrunk, and the back button, drawing tools (tablets only), keys and zoom buttons sit in a strip to its right, the seat-balance bar (kept small) and
+swing controls in a strip above it. A new key or floating control must be added to those rules; a new inset box or seat table must be placed clear of
+the country on these screens. `tests/browser/test_mobile_layout.py` checks it; nothing may make the page wider than the screen.
 
 ## Publishing to the live website (theelectionterminal.com)
 The site runs a separate copy on the owner's Windows server. **Changes here go live by themselves** (owner's decision, 2026-11-28): a scheduled
