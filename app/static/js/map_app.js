@@ -10147,10 +10147,6 @@ registerWorldYearCountry(2027, "SLV", {
 // ---------------------------------------------------------------------
 
 const SPAIN_FLAG_HTML = `<img src="/static/images/flags/spain.svg" alt="" class="tooltip-flag-icon">`;
-// Same plain "upcoming" orange every other not-yet-happened country/
-// state uses (STATUS_COLORS.UPCOMING) -- this election hasn't happened
-// yet, same real status as any other upcoming country.
-const SPAIN_ACCENT_ORANGE = STATUS_COLORS.UPCOMING;
 const SPAIN_ELECTION_DATE = "November 29, 2026";
 
 let spainResults = null;
@@ -10999,7 +10995,7 @@ function fetchAlbertaReferendum(force = false) {
 
 const CANADA_FLAG_HTML = `<img src="/static/images/flags/canada.svg" alt="" class="tooltip-flag-icon">`;
 // Same flat "upcoming" accent every not-yet-happened election in this
-// app uses (see BRAZIL_ACCENT_ORANGE/SPAIN_ACCENT_ORANGE's own identical
+// app uses (see BRAZIL_ACCENT_ORANGE's own identical
 // reuse of this constant) -- Alberta's real referendum hasn't happened
 // yet, so it gets this, never a fabricated result color.
 const CANADA_REFERENDUM_ACCENT = STATUS_COLORS.UPCOMING;
@@ -28896,9 +28892,8 @@ function renderWorld(geojson, lakesGeojson) {
       // happened yet -- flat STATUS_COLORS.UPCOMING, same convention as
       // every other not-yet-happened country/state in this app.
       if (d.id === "NZL") return PERU_ACCENT_GREEN;                                   // results are coming in: the same green as every country with results
-      // Spain's real, announced 2026 general election (29 November 2026)
-      // hasn't happened yet either -- same plain "upcoming" orange.
-      if (d.id === "ESP") return SPAIN_ACCENT_ORANGE;
+      // Spain's 29 November 2026 general election: results are coming in -- the same green as every country with results.
+      if (d.id === "ESP") return PERU_ACCENT_GREEN;
       // Canada -- real mixed status (BC/Quebec decided, Alberta's
       // referendum still upcoming), see canadaWorldMapColor's own comment.
       if (d.id === "CAN") return bcResults ? canadaWorldMapColor() : STATUS_COLORS.NO_DATA;
