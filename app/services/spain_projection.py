@@ -33,6 +33,8 @@ def projection_units(provinces: Mapping[str, Mapping], community_of: Mapping[str
     units = []
     for key, p in provinces.items():
         magnitude, counted, total, parties = p.get("seatMagnitude"), p.get("countedUnits"), p.get("totalUnits"), p.get("parties")
+        if (counted is None or not total) and p.get("pctCounted") is not None:        # the public feed gives the share counted, to a tenth here
+            counted, total = round(p["pctCounted"] * 10), 1000
         if not magnitude or counted is None or not total or not parties:
             return None
         votes = {party["name"]: int(party["votes"]) for party in parties if party.get("votes") is not None}
@@ -106,9 +108,7 @@ def project_congress(provinces: Mapping[str, Mapping], *, community_of: Mapping[
         draws = [{u.key: {k: float(v) for k, v in u.counted.items()} for u in units}]
     else:
         draws = vote_projection.sample_unit_votes(units, samples=samples, seed=seed)
-    tallies: dict[str, list[int]] = {}
-    majority_hits: dict[str, int] = {}
-    most_hits: dict[str, int] = {}
+    allotted = []
     for draw in draws:
         totals: dict[str, int] = {}
         for key, votes in draw.items():
@@ -116,21 +116,78 @@ def project_congress(provinces: Mapping[str, Mapping], *, community_of: Mapping[
             for party, n in seat_projection.allocate(votes, valid, seats=magnitude[key], threshold=THRESHOLD).items():
                 totals[party] = totals.get(party, 0) + n
         for party in {k for votes in draw.values() for k in votes}:
-            tallies.setdefault(party, []).append(totals.get(party, 0))
+            totals.setdefault(party, 0)
+        allotted.append(totals)
+    return {"final": final, "total": TOTAL_SEATS, "majority": MAJORITY, "thresholdPct": THRESHOLD * 100, "lists": _summaries(allotted, MAJORITY)}
+
+
+def _summaries(allotted: Sequence[Mapping[str, int]], majority: int) -> dict:
+    """{party: {seats, low, high, chanceMajority, chanceMost}} over the drawn final seat totals."""
+    tallies: dict[str, list[int]] = {}
+    majority_hits: dict[str, int] = {}
+    most_hits: dict[str, int] = {}
+    for totals in allotted:
         for party, n in totals.items():
-            if n >= MAJORITY:
+            tallies.setdefault(party, []).append(n)
+            if n >= majority:
                 majority_hits[party] = majority_hits.get(party, 0) + 1
         top = max(totals.values(), default=0)
         leaders = [party for party, n in totals.items() if n == top and top > 0]
         if len(leaders) == 1:                                       # a tie for the most seats is nobody's "most"
             most_hits[leaders[0]] = most_hits.get(leaders[0], 0) + 1
+    # Projected seats are the average over the draws, rounded so that they add up to the seats being filled (each party's own median need not).
+    means = {party: sum(counts) / len(allotted) for party, counts in tallies.items()}
+    projected = {party: int(mean) for party, mean in means.items()}
+    spare = round(sum(means.values())) - sum(projected.values())
+    for party in sorted(means, key=lambda p: (projected[p] - means[p], p))[:spare]:
+        projected[party] += 1
     lists = {}
     for party, counts in tallies.items():
         lists[party] = {
-            "seats": _percentile(counts, 0.5), "low": _percentile(counts, 0.05), "high": _percentile(counts, 0.95),
-            "chanceMajority": round(majority_hits.get(party, 0) / len(draws), 3), "chanceMost": round(most_hits.get(party, 0) / len(draws), 3),
+            "seats": projected[party], "low": min(projected[party], _percentile(counts, 0.05)), "high": max(projected[party], _percentile(counts, 0.95)),
+            "chanceMajority": round(majority_hits.get(party, 0) / len(allotted), 3), "chanceMost": round(most_hits.get(party, 0) / len(allotted), 3),
         }
-    return {"final": final, "total": TOTAL_SEATS, "majority": MAJORITY, "thresholdPct": THRESHOLD * 100, "lists": lists}
+    return lists
+
+
+# The Senate's elected seats; its chamber-wide figures count the ERC and EH Bildu alliance once, whichever way round a regional list prints the names.
+SENATE_SEATS = 209
+SENATE_MAJORITY = 105
+SENATE_NAMES = {"EH BILDU-ERC": "ERC-EH BILDU"}
+
+
+def project_senate(constituencies: Mapping[str, Mapping], *, samples: int = 400, seed: int = 2026) -> dict | None:
+    """Each party's elected senators when every constituency is counted: the final candidate votes are drawn constituency by constituency (as in the Congress), the most-voted candidates take
+    the seats, and seats are totalled by party. A constituency with nothing reported is not guessed: its seats are left out and counted in `unreportedSeats`."""
+    units, seats, party_of, unreported = [], {}, {}, 0
+    for key, c in constituencies.items():
+        rows = sorted((r for r in c.get("candidates") or [] if r.get("votes") is not None), key=lambda r: -r["votes"])
+        pct = c.get("pctCounted")
+        if not c.get("seats"):
+            return None
+        if not pct or not sum(r["votes"] for r in rows):
+            unreported += int(c["seats"])
+            continue
+        counted, ranks = {}, {}
+        for row in rows:
+            party = SENATE_NAMES.get(row["abbrev"], row["abbrev"])
+            ranks[party] = ranks.get(party, 0) + 1
+            slot = f"{party}#{ranks[party]}"                         # a party's first, second, third candidate: shared names keep the draws quick
+            counted[slot], party_of[slot] = int(row["votes"]), party
+        units.append(vote_projection.ProjectionUnit(key, "ES", counted, round(pct * 10), 1000))
+        seats[key] = int(c["seats"])
+    if not units:
+        return None
+    final = not unreported and all(u.done >= u.total for u in units)
+    draws = [{u.key: dict(u.counted) for u in units}] if all(u.done >= u.total for u in units) else vote_projection.sample_unit_votes(units, samples=samples, seed=seed)
+    allotted = []
+    for draw in draws:
+        totals = {party: 0 for party in set(party_of.values())}
+        for key, votes in draw.items():
+            for slot in sorted(votes, key=votes.get, reverse=True)[:seats[key]]:
+                totals[party_of[slot]] += 1
+        allotted.append(totals)
+    return {"final": final, "total": SENATE_SEATS, "majority": SENATE_MAJORITY, "unreportedSeats": unreported, "lists": _summaries(allotted, SENATE_MAJORITY)}
 
 
 def largest_party_call(block: dict | None, *, too_early: bool = False, previous: Mapping | None = None) -> dict | None:
