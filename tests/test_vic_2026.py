@@ -60,6 +60,7 @@ def test_abc_only_imports_explicit_calls_not_modelled_votes_or_likely_seats():
     d=abc_data(); expected={vec.slug(r['name']) for r in d['results']['electorates']}
     calls=abc.parse(abc_page(d),expected,live.POLL_CLOSE)
     assert len(calls)==58 and calls['ashwood']['partyId']=='LIB'
+    assert calls['ashwood']['candidateName']=='Theo Zographos'
     assert 'albert-park' not in calls and 'mill-park' not in calls
     assert all('votes' not in c and c['status']=='PROJECTED' for c in calls.values())
     assert abc.parse(abc_page({'desktop':d,'mobile':d}),expected,live.POLL_CLOSE)==calls

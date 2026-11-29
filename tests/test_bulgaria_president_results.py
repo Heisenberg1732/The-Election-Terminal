@@ -187,6 +187,63 @@ def _runoff_pages(votes=None, none=10, processed=100):
     return {name: text for name in ["index", *cik.MMC_IDS, cik.ABROAD_PAGE]}
 
 
+def _certified_pages(handed_in: int = 12_717, national: dict[int, int] | None = None) -> dict[str, str]:
+    """The layout the CIK switched to after certifying: no data-time header anywhere; the national page carries the commission's protocol. The 31
+    constituencies and the vote abroad have 40/50 votes and 10 for nobody each, so the national figures are 32 times those."""
+    body = lambda votes, none: _page(votes, none).split("\n", 1)[1]                                      # noqa: E731 -- the page without its header
+    pages = {name: body({4: 40, 25: 50}, 10) for name in [*cik.MMC_IDS, cik.ABROAD_PAGE]}
+    protocol = f"\nА. Брой на бюлетините\t6\xa0058\xa0500\nБ. Брой на СИК\t12\xa0717\nВ. Брой на СИК, предали протокол\t{handed_in}"
+    pages["index"] = body(national or {4: 1_280, 25: 1_600}, 320) + protocol
+    return pages
+
+
+def test_certified_pages_without_a_header_are_read_as_complete(tmp_path, monkeypatch):
+    monkeypatch.setattr(batch_log, "STATE_DIR", tmp_path)
+    first = {"stage": "final", "advancing": [4, 25]}
+    block = builder.build(None, _certified_pages(), {"round1": first})["round2"]
+    assert block["stage"] == "final" and block["reportingPct"] == 100 and block["winner"] == 25 and block["votesLeft"] == 0
+    assert block["totalValid"] == 3_200 and block["constituencies"]["01"]["totalValid"] == 100 and block["abroad"]["reportingPct"] == 100
+    assert block["asOf"] == ""                                                                          # the page states no time and none is invented
+
+
+def test_certified_pages_keep_the_saved_data_time_only_for_the_same_figures(tmp_path, monkeypatch):
+    monkeypatch.setattr(batch_log, "STATE_DIR", tmp_path)
+    first = {"stage": "final", "advancing": [4, 25]}
+    saved = builder.build(None, _certified_pages(), {"round1": first})["round2"]
+    saved = {**saved, "asOf": "09:15 02.11.2026"}
+    again = builder.build(None, _certified_pages(), {"round1": first, "round2": saved})["round2"]
+    assert again["asOf"] == "09:15 02.11.2026"
+    corrected = {**saved, "candidates": [{**c, "votes": c["votes"] + 1} for c in saved["candidates"]]}
+    assert builder.build(None, _certified_pages(), {"round1": first, "round2": corrected})["round2"]["asOf"] == ""
+
+
+def test_certified_pages_are_refused_unless_complete_and_consistent():
+    with pytest.raises(cik.CikFormatError, match="12716 of 12717"):
+        cik.final_pages(_certified_pages(handed_in=12_716), round_number=2)
+    with pytest.raises(cik.CikFormatError, match="do not add up"):
+        cik.final_pages(_certified_pages(national={4: 1_281, 25: 1_600}), round_number=2)
+    pages = _certified_pages()
+    pages["index"] = pages["index"].split("\nА. ")[0]                                                   # no protocol: nothing says the count is over
+    with pytest.raises(cik.CikFormatError, match="neither"):
+        cik.final_pages(pages, round_number=2)
+    with pytest.raises(cik.CikFormatError):
+        cik.parse_page(_certified_pages()["01"], round_number=2)                                        # one such page alone proves nothing
+    counting = _runoff_pages()
+    assert cik.final_pages(counting, round_number=2) is counting                                        # pages with the header are left as they are
+
+
+def test_certified_html_normalizes_with_its_protocol_lines_and_other_pages_are_refused():
+    row = lambda number, names, votes, pct: f"<tr><td>{number}</td><td>{names}</td><td>{votes}</td><td>{pct}</td></tr>"     # noqa: E731
+    html = ("<h4>втори тур</h4><table class='table-results'>" + row(4, "Двойка А<br>ИК А", "40", "40.000%") + row(25, "Двойка Б<br>ИК Б", "50", "50.000%")
+            + row("-", "Не подкрепям никого", "10", "10.000%") + "</table><table><tr><td>Б. Брой на СИК</td><td>12&nbsp;717</td></tr>"
+            "<tr><td>В. Брой на СИК, предали протокол</td><td>12&nbsp;717</td></tr></table>")
+    text = cik.results_html_text(html)
+    assert "Б. Брой на СИК\t12\xa0717" in text and "В. Брой на СИК, предали протокол\t12\xa0717" in text
+    assert cik.parse_page("FINAL RESULTS\n" + text, round_number=2).total_valid == 100
+    with pytest.raises(cik.CikFormatError):
+        cik.results_html_text("<title>Един момент...</title><p>Проверка</p>")                            # the site's browser check, not results
+
+
 def test_runoff_uses_plurality_and_does_not_treat_none_as_a_candidate(tmp_path, monkeypatch):
     monkeypatch.setattr(batch_log, "STATE_DIR", tmp_path)
     pages = _runoff_pages({4: 40, 25: 45}, none=15)

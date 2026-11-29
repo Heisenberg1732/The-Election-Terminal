@@ -3,8 +3,8 @@ app/static/data/australia_vic_election_results.json while (and after) the count 
 
 The published 2026 district and Council links are discovered on the public VEC
 site. First preferences and preferred votes remain distinct. Group totals in the
-Council never become elected STV candidates. Explicit ABC SAFE calls populate
-separate provisional projections; official winners still require VEC declarations.
+Council never become elected STV candidates. Independent preference-count maths
+supplies provisional projections; official winners still require VEC declarations.
 The 2022 baseline stays separate. Last-good counts survive source failures.
 The public indexes are checked each cycle; unchanged complete index generations
 reuse district/region counts instead of downloading all 96 pages again.
@@ -22,8 +22,8 @@ from concurrent.futures import ThreadPoolExecutor
 from zoneinfo import ZoneInfo
 
 from app.services import vec_client as vec
-from app.services import abc_vic_client as abc
 from app.services import vic_vote_estimate
+from app.services import vic_projection
 from ingestion import australia_parties as parties
 from ingestion.atomic_write import atomic_write_json
 
@@ -189,17 +189,6 @@ def refresh(now=None) -> bool:
             final=len(regions)==8 and all(r['declared'] for r in regions.values()))
     if not districts and not regions:
         return False
-    # A broadcaster's explicit projection is not an official VEC declaration.
-    # Missing/unmatched candidate data cannot acquire a projected seat.
-    try:
-        calls = abc.fetch_calls({e['id'] for e in data['districtList']}, POLL_CLOSE)
-        for rid, district in districts.items():
-            district.pop('projection', None)
-            call = calls.get(rid)
-            if call and call['partyId'] in {c['partyId'] for c in district['candidates']}:
-                district['projection'] = call
-    except Exception:
-        logger.warning('ABC projections unavailable; keeping previous projections and VEC votes')
     declared = [d for d in districts.values() if d["declared"]]
     seats = Counter(d["winner"]["partyId"] for d in declared)
     first: Counter = Counter()
@@ -221,12 +210,11 @@ def refresh(now=None) -> bool:
     data.update({
         "parties": party_info, "districts": districts, "seats": dict(seats.most_common()),
         "firstPrefs": [{"partyId": p, "votes": v, "pct": round(v / total * 100, 2)} for p, v in first.most_common()], "formal": total,
-        "projectedSeats": dict(Counter((d.get('winner') or d.get('projection'))['partyId']
-            for d in districts.values() if d.get('winner') or d.get('projection'))),
     })
     if council:data['council']=council
     apply_portraits(data)
     vic_vote_estimate.apply(data)
+    vic_projection.apply(data)
     comparable = json.loads(before)
     if {**data, 'election': {**data['election'], 'lastRetrieved': comparable['election'].get('lastRetrieved')}} == comparable:
         return False

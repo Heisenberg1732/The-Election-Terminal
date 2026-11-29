@@ -12542,11 +12542,15 @@ function ausStateStatusColor(code) {
   const cur = australiaElectionCache[code];
   if (!cur) return NO_RESULT_COLOR;
   const e = cur.results.election;
+  if (worldYear === 2026 && code === "VIC" && ausIsLive(cur.results)) return PERU_ACCENT_GREEN;
   if (e.final) return PERU_ACCENT_GREEN;
   return ausIsLive(cur.results) ? MIXED_STATUS_WORLD_MAP_COLOR : STATUS_COLORS.UPCOMING;
 }
 function australiaWorldMapColor() {
-  const done = AUSTRALIA_ELECTION_STATES.map((c) => australiaElectionCache[c] && australiaElectionCache[c].results.election.final);
+  const done = AUSTRALIA_ELECTION_STATES.map((c) => {
+    const res = australiaElectionCache[c]?.results;
+    return res && (res.election.final || (worldYear === 2026 && ausIsLive(res)));
+  });
   if (done.length && done.every(Boolean)) return PERU_ACCENT_GREEN;
   return MIXED_STATUS_WORLD_MAP_COLOR;
 }
@@ -12589,8 +12593,12 @@ function ausCountProgressHtml(res, id = null, tooltipMode = false) {
   const pct = Math.floor(est.pctCounted * 10) / 10;
   if (tooltipMode) return `<div class="tooltip-votes-left" title="${note}">${est.estimated ? "~" : ""}${est.remainingVotes.toLocaleString("en-US")} votes left</div>`
     + reportingBarHtml(pct / 100, { tooltip: true })
-    + `<div class="tooltip-reporting">${pct}% Expected Vote In &middot; ${est.countedVotes.toLocaleString("en-US")} votes counted</div>`;
-  return `<div class="aus-vote-progress" title="${note}">${expectedVoteInHtml(est.pctCounted / 100, est.remainingVotes)}<div class="expected-votes-counted">${est.countedVotes.toLocaleString("en-US")} Votes Counted</div></div>`;
+    + `<div class="tooltip-reporting">${pct}% Expected Vote In</div>`;
+  return `<div class="aus-vote-progress" title="${note}">${expectedVoteInHtml(est.pctCounted / 100, est.remainingVotes)}</div>`;
+}
+function ausCandidateCalled(d, c) {
+  const winner = d.calledWinner || d.winner;
+  return Boolean(winner && winner.name === c.name && winner.partyId === c.partyId);
 }
 function ausShade(hex, margin) {
   const base = hexToRgb(hex);
@@ -12613,7 +12621,9 @@ function ausDistrictColor(props) {
     return est ? votesLeftCountShade(est.remainingVotes, ausVotesLeftCap()) : NO_RESULT_COLOR;
   }
   if (!d) return ausIsLive(cur.results) ? NO_RESULT_COLOR : STATUS_COLORS.UPCOMING;
+  if (australiaCode === "VIC" && !d.winner && !d.projection && !d.finalCount?.candidates?.length) return NO_RESULT_COLOR;
   const lead = d.winner || d.projection || d.leader;
+  if (australiaCode === "VIC" && (d.calledWinner || d.winner)) return ausShade(ausParty(cur.results, lead.partyId).color, 1);
   return ausShade(ausParty(cur.results, lead.partyId).color, ausMargin(d));
 }
 
@@ -12653,8 +12663,9 @@ function australiaStateTooltip(props) {
 function ausCandidateRowsHtml(res, d, { isLeader }) {
   return d.candidates.map((c) => {
     const col = ausParty(res, c.partyId).color;
-    return ausRowHtml(col, candidateLabelWithParty(c.name, c.party), `${c.pct != null ? c.pct.toFixed(2) + "% — " : ""}${c.votes.toLocaleString()}`, {
-      photo: c.photo, share: c.pct != null ? c.pct / 100 : null, isLeader: isLeader && c.elected, badgeText: isLeader && c.elected ? "ELECTED" : "",
+    const called = ausCandidateCalled(d, c);
+    return ausRowHtml(col, candidateLabelWithParty(c.name, australiaCode === "VIC" ? c.partyId : c.party), `${c.pct != null ? c.pct.toFixed(2) + "% — " : ""}${c.votes.toLocaleString()}`, {
+      photo: c.photo, share: c.pct != null ? c.pct / 100 : null, isLeader: isLeader && called, badgeText: isLeader && called ? (australiaCode === "VIC" ? "WINNER" : "ELECTED") : "",
     });
   }).join("");
 }
@@ -12670,13 +12681,23 @@ function ausRowHtml(color, label, rightText, { photo = null, share = null, isLea
 
 function australiaDistrictTooltip(props) {
   const cur = australiaCurrent();
+  if (australiaCode === "VIC" && cur) {
+    const res = cur.results, d = ausLive(res, props.id);
+    const preferred = d?.finalCount?.candidates || [];
+    const rows = preferred.length ? preferred.map(c => {
+      const color = ausParty(res, c.partyId).color;
+      const badge = ausCandidateCalled(d,c) ? `<span class="badge badge-winner" style="background:${color};color:${contrastTextColor(hexToRgb(color))}">WINNER</span>` : "";
+      return `<div class="tooltip-candidate">${partyColorPhotoHtml(c.photo,color)}${escapeHtmlAttr(c.name)} (${escapeHtmlAttr(c.partyId)}) ${badge}: ${c.votes.toLocaleString()} — ${c.pct.toFixed(2)}%</div>`;
+    }).join("") : '<div class="tooltip-more">Preferred results unavailable</div>';
+    return `<strong>${escapeHtmlAttr(props.name)}</strong>${rows}${ausCountProgressHtml(res,props.id,true)}`;
+  }
   const head = `<strong>${props.name}</strong><div class="tooltip-more">${AUSTRALIA_STATE_NAMES[australiaCode]}</div>`;
   if (!cur) return head;
   const res = cur.results;
   const d = ausLive(res, props.id);
   if (d) {
     const rows = d.candidates.slice(0, 3).map((c) =>
-      `<div class="tooltip-candidate">${partyColorPhotoHtml(c.photo, ausParty(res, c.partyId).color)}${c.name}${c.elected ? " ✓" : ""}: ${c.votes.toLocaleString()} — ${c.pct.toFixed(2)}%</div>`).join("");
+      `<div class="tooltip-candidate">${partyColorPhotoHtml(c.photo, ausParty(res, c.partyId).color)}${c.name}${ausCandidateCalled(d,c) ? (australiaCode === "VIC" ? ` <span class="badge badge-winner" style="background:${ausParty(res,c.partyId).color};color:${contrastTextColor(hexToRgb(ausParty(res,c.partyId).color))}">WINNER</span>` : " ✓") : ""}: ${c.votes.toLocaleString()} — ${c.pct.toFixed(2)}%</div>`).join("");
     const more = d.candidates.length > 3 ? `<div class="tooltip-more">+${d.candidates.length - 3} more candidate(s)</div>` : "";
     const f = d.finalCount && d.finalCount.candidates;
     const fin = f && f.length > 1 ? `<div class="tooltip-margin">After preferences: ${f[0].name} ${f[0].pct.toFixed(2)}% – ${f[1].name} ${f[1].pct.toFixed(2)}%</div>` : "";
@@ -12704,20 +12725,31 @@ function showAustraliaDistrictDetail(id) {
     el.innerHTML = `<h4>${name}</h4><p class="hint">No votes counted yet</p>${ausCountProgressHtml(res, id)}`;
     return;
   }
+  if (australiaCode === "VIC") {
+    const preferred = d.finalCount?.candidates || [];
+    const preferredRows = preferred.length ? ausCandidateRowsHtml(res,{...d,candidates:preferred},{isLeader:true}) : '<p class="hint">Preferred results unavailable</p>';
+    el.innerHTML = `<h4>${escapeHtmlAttr(name)}</h4>${callStateBadgeHtml(d.callCharacterization?.state)}
+      <section data-preference-stage="preferred"><h5>After preferences</h5><div class="candidate-list-scroll">${preferredRows}</div></section>
+      <section data-preference-stage="first"><h5>First preferences</h5><div class="candidate-list-scroll">${ausCandidateRowsHtml(res,d,{isLeader:true})}</div></section>
+      ${ausCountProgressHtml(res,id)}`;
+    return;
+  }
   if (d) {
     const f = d.finalCount && d.finalCount.candidates;
-    const fin = f && f.length ? `<p class="hint"><strong>After preferences</strong> (${d.finalCount.total.toLocaleString()} votes)</p>${f.map((c) => {
+    const fin = f && f.length ? `<p class="hint"><strong>After preferences</strong>${australiaCode === "VIC" ? "" : ` (${d.finalCount.total.toLocaleString()} votes)`}</p>${f.map((c) => {
       const col = ausParty(res, c.partyId).color;
-      return ausRowHtml(col, candidateLabelWithParty(c.name, c.party), `${c.pct != null ? c.pct.toFixed(2) + "% — " : ""}${c.votes.toLocaleString()}`, { photo: c.photo, share: c.pct != null ? c.pct / 100 : null, isLeader: c.elected, badgeText: c.elected ? "ELECTED" : "" });
+      const called = ausCandidateCalled(d, c);
+      return ausRowHtml(col, candidateLabelWithParty(c.name, c.party), `${c.pct != null ? c.pct.toFixed(2) + "% — " : ""}${c.votes.toLocaleString()}`, { photo: c.photo, share: c.pct != null ? c.pct / 100 : null, isLeader: called, badgeText: called ? (australiaCode === "VIC" ? "WINNER" : "ELECTED") : "" });
     }).join("")}` : "";
     el.innerHTML = `
       <h4>${name}</h4>
+      ${callStateBadgeHtml(d.callCharacterization?.state)}
       <p class="hint">${AUSTRALIA_STATE_NAMES[australiaCode]} &middot; ${res.election.name} &middot; ${ausStatusText(res)}</p>
       <p class="hint">${d.winner ? `Decided on ${d.decidedOn}.` : d.projection ? `Projected: ${ausParty(res, d.projection.partyId).name} (ABC News)` : `Count in progress — ${d.leader.name} (${d.leader.party}) leading; no winner declared yet.`}</p>
       <p class="hint"><strong>First preferences</strong> (share of formal votes)</p>
       <div class="candidate-list-scroll">${ausCandidateRowsHtml(res, d, { isLeader: true })}</div>
       ${fin}
-      <p class="hint">${d.formal.toLocaleString()} formal votes${d.enrolment ? ` &middot; ${d.enrolment.toLocaleString()} enrolled voters` : ""}</p>
+      ${australiaCode === "VIC" ? "" : `<p class="hint">${d.formal.toLocaleString()} formal votes${d.enrolment ? ` &middot; ${d.enrolment.toLocaleString()} enrolled voters` : ""}</p>`}
       ${ausCountProgressHtml(res, id) || (australiaCode === "VIC" ? "" : reportingBarHtml(d.winner ? 1 : null))}<div class="reporting">${d.winner ? "Winner declared" : "Count in progress"} &middot; Source: ${src}</div>`;
     return;
   }
@@ -12743,7 +12775,8 @@ function renderAustraliaSidebar() {
     pct: firstPrefs.get(id)?.pct ?? null,
   })).filter(p => !hasResults || (p.votes || 0) > 0 || (p.seats || 0) > 0).sort((a, b) => (b.seats ?? previousSeats[b.id] ?? 0) - (a.seats ?? previousSeats[a.id] ?? 0)
     || (b.votes || 0) - (a.votes || 0) || a.name.localeCompare(b.name));
-  const largest = e.final ? parliamentLargestParty(parties) : null;
+  const ownProjection = australiaCode === "VIC" ? res.nationalProjection : null;
+  const largest = ownProjection?.largestParty ? parties.find(p=>p.id===ownProjection.largestParty) : e.final ? parliamentLargestParty(parties) : null;
   const rows = parties.map((party) => {
     if (!hasResults) return legislativePartyRowHtml({ ...party, abbr: party.id });
     const color = party.color || NO_RESULT_COLOR;
@@ -12761,11 +12794,17 @@ function renderAustraliaSidebar() {
     });
   }).join("");
   const heading = hasResults ? "State Results" : parties.some((p) => p.leader) ? "Party Leaders" : "Parties";
+  const government = ownProjection?.government;
+  const governmentParty = government?.bloc === "COALITION" ? "LIB" : government?.bloc;
+  const governmentColor = government ? ausParty(res,governmentParty).color : null;
+  const ownStatus = ownProjection?.state === "PROJECTED"
+    ? `<span class="badge parliament-projection-status">Projected</span>${government ? `<span class="badge badge-winner" style="background:${governmentColor};color:${contrastTextColor(hexToRgb(governmentColor))}">${government.bloc === "COALITION" ? "COALITION " : ""}${government.type.toUpperCase()}</span>` : ""}`
+    : hasResults && australiaCode === "VIC" ? callStateBadgeHtml("too_early") : "";
   const status = hasResults
     ? (ausCountProgressHtml(res) || (australiaCode === "VIC" ? "" : parliamentStatusLineHtml({ status: e.final ? "FINAL" : e.status, pctReporting: e.pctReporting })))
-      + (!e.final && projectedCount > (e.declaredSeats || 0) ? `<div class="reporting">${projectedCount} of ${e.seats} seats projected &middot; <a href="https://www.abc.net.au/news/elections/vic/2026/results" target="_blank" rel="noopener">ABC News</a></div>` : !e.final && Number.isInteger(e.declaredSeats) ? `<div class="reporting">${e.declaredSeats} of ${e.seats} seats declared</div>` : "")
+      + (australiaCode === "VIC" ? "" : !e.final && Number.isInteger(e.declaredSeats) ? `<div class="reporting">${e.declaredSeats} of ${e.seats} seats declared</div>` : "")
     : countedBarHtml(0, `0% counted &middot; ${formatRaceDate(e.date)}`);
-  el.innerHTML = `<h3>${heading}</h3><div class="candidate-list-scroll">${rows}</div>${status}`;
+  el.innerHTML = `<h3>${heading}</h3>${ownStatus}<div class="candidate-list-scroll">${rows}</div>${status}`;
 }
 
 

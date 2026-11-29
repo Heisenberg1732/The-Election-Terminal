@@ -53,7 +53,10 @@ def parse(page: str, expected: set[str], poll_close: datetime) -> dict:
         if stamp.tzinfo is None or stamp < poll_close: raise ValueError('ABC stale/rehearsal call')
         party = r['leadingCandidate']['party']['code']
         if party not in PARTIES: continue
-        calls[slug(r['name'])] = {'partyId': party, 'source': 'ABC News',
+        names = {c['name'].strip() for c in r.get('swingDial', [])
+                 if c.get('party', {}).get('code') == party and c.get('name', '').strip() not in {'', '-'}}
+        candidate_name = next(iter(names)) if len(names) == 1 else None
+        calls[slug(r['name'])] = {'partyId': party, 'candidateName': candidate_name, 'source': 'ABC News',
             'sourceUrl': URL, 'sourceUpdated': stamp.isoformat(), 'status': 'PROJECTED'}
     return calls
 

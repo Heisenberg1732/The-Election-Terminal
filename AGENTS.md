@@ -2,11 +2,18 @@
 
 Read `CLAUDE.md` in this folder in full before making changes: its instructions apply to every coding assistant, not only Claude.
 
-## Publishing (when the owner says "publish")
-Follow "Publishing to the live website" in `CLAUDE.md`:
+## Your changes go live automatically
+A scheduled task publishes this project to theelectionterminal.com about a minute after files stop changing (it waits while an assistant task is in
+progress, but still mark your work). So, for every task that edits files:
 
-1. `.venv\Scripts\python.exe scripts\publish.py --dry-run` and check the list: make sure nothing in it is unfinished.
-2. `.venv\Scripts\python.exe scripts\publish.py -m "what changed"`
-3. Report the result as printed. If it stops, report why; do not skip checks or overwrite server files unless the owner asks.
+1. **Before your first edit:** `.venv\Scripts\python.exe scripts\auto_publish.py busy assistant`
+2. Make the change and test it. Never leave the program half-changed or broken.
+3. **When finished and tested:** `.venv\Scripts\python.exe scripts\auto_publish.py done assistant`
+4. If you stop with the work unfinished, or the owner wants to review first: `.venv\Scripts\python.exe scripts\auto_publish.py pause`, and say so.
+   (`resume` turns it on again.)
 
-Publishing needs network access and the owner's SSH key, so ask to run it outside the sandbox. Never publish unless asked.
+A "busy" mark expires after 45 minutes: run the `busy` command again during longer work.
+
+## Publishing by hand (only if the owner asks to publish right now)
+Follow "Publishing to the live website" in `CLAUDE.md`: `scripts\publish.py --dry-run`, then `scripts\publish.py -m "what changed"`.
+It needs network access and the owner's SSH key, so ask to run it outside the sandbox. Do not skip checks or overwrite server files unless asked.

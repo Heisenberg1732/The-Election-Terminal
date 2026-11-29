@@ -28,6 +28,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts" / "server"))
+sys.path.insert(0, str(ROOT / "scripts"))
+import auto_publish  # noqa: E402
 import publish_server as rules  # noqa: E402
 
 HOST = "ovh-terminal"                                  # ~/.ssh/config on this laptop
@@ -48,8 +50,8 @@ def say(text: str = "") -> None:
     print(text, flush=True)
 
 
-def run(command, timeout=600, **kwargs) -> subprocess.CompletedProcess:
-    return subprocess.run(command, cwd=ROOT, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=timeout, **kwargs)
+def run(command, timeout=600) -> subprocess.CompletedProcess:
+    return auto_publish.run_bounded(command, timeout, cwd=ROOT)
 
 
 def git(*args) -> str:
@@ -90,7 +92,14 @@ def checks(only: list[str]) -> None:
         raise Stop("the program does not import:\n" + result.stderr.strip()[-1500:])
     say("  program imports")
     tests = ["tests/test_security.py"] + [f for f in pending if re.fullmatch(r"tests/(?:[^/]+/)*test_[^/]+\.py", f) and not f.startswith("tests/browser/") and f != "tests/test_security.py"]
-    result = run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", *tests], timeout=900)
+    for attempt in (1, 2):                       # a test that stalls once (a timing flaw, a busy laptop) gets one more run
+        try:
+            result = run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", "-o", "faulthandler_timeout=240", *tests], timeout=300)
+            break
+        except subprocess.TimeoutExpired:
+            if attempt == 2:
+                raise Stop("the tests did not finish within 5 minutes, twice: " + " ".join(tests))
+            say("  the tests stalled; running them once more")
     if result.returncode != 0:
         raise Stop("tests failed:\n" + "\n".join(result.stdout.strip().splitlines()[-25:]))
     say(f"  tests pass ({len(tests)} file(s): security and anything changed; not the full suite)")
@@ -219,9 +228,21 @@ def main() -> int:
     options = parser.parse_args()
     github = not (options.no_github or options.only or options.dry_run)
     only = [o.replace("\\", "/") for o in options.only]
+    lock = ROOT / "scripts" / "logs" / "publish.lock"
+    held = False
     try:
         if github and git("branch", "--show-current").strip() != "main":
             raise Stop("this project is not on the main branch")
+        if not options.dry_run:                              # one publish at a time from this laptop (by hand and automatic)
+            lock.parent.mkdir(parents=True, exist_ok=True)
+            if lock.exists() and time.time() - lock.stat().st_mtime > 30 * 60:
+                lock.unlink(missing_ok=True)
+            try:
+                os.close(os.open(lock, os.O_CREAT | os.O_EXCL | os.O_WRONLY))
+                held = True
+            except FileExistsError:
+                raise Stop("another publish is already running")
+        started_from = None if (options.dry_run or only) else auto_publish.fingerprint()
         if not (options.dry_run or options.skip_checks):
             checks(only)
         say("Comparing with the server...")
@@ -271,6 +292,8 @@ def main() -> int:
             say(f"WARNING: {SITE} did not answer from this laptop: {exc}")
         if github:
             save_to_github(options.message or f"Publish {datetime.now():%Y-%m-%d %H:%M}")
+        if started_from:
+            auto_publish.record_published(started_from)
         say("\nPublished.")
         return 0
     except Stop as problem:
@@ -279,6 +302,9 @@ def main() -> int:
     except subprocess.TimeoutExpired as exc:
         say(f"\nSTOPPED: a step took too long ({exc.cmd[0]}).")
         return 1
+    finally:
+        if held:
+            lock.unlink(missing_ok=True)
 
 
 if __name__ == "__main__":
