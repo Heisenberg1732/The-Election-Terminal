@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import re
 import threading
+import time
 from pathlib import Path
 
 import pytest
@@ -704,6 +705,15 @@ def _relay_app():
 LONG_ROOM = "ABCDEFGHJKLMNPQRSTUVWX23"
 
 
+def _joined(routes_remote, room: str, members: int = 2):
+    """Each test socket is served on its own thread: a connection can be open a moment before the relay has put it in the room, and a message sent in that
+    moment has no one to reach (the test would then wait for it forever)."""
+    deadline = time.monotonic() + 15
+    while len(routes_remote.manager.rooms.get(room, {})) < members:
+        assert time.monotonic() < deadline, f"the relay never held {members} members in {room}"
+        time.sleep(0.01)
+
+
 def test_a_visitor_cannot_use_the_relay_to_move_bulk_data(monkeypatch):
     app, routes_remote = _relay_app()
     monkeypatch.setattr(routes_remote, "_public_bytes", security.RateLimiter(rate=1.0, burst=3000.0))
@@ -711,6 +721,7 @@ def test_a_visitor_cannot_use_the_relay_to_move_bulk_data(monkeypatch):
     small = {"type": "navigate", "path": "/state/24"}
     large = {"type": "dom-sync", "regions": {"map": "x" * 5000}}                     # a valid frame, larger than what is left of this visitor's budget
     with visitor.websocket_connect(f"/ws/remote/{LONG_ROOM}/display") as display, visitor.websocket_connect(f"/ws/remote/{LONG_ROOM}/control") as control:
+        _joined(routes_remote, LONG_ROOM)
         control.send_text(json.dumps(small))
         assert display.receive_json() == small
         control.send_text(json.dumps(large))                                         # dropped: never relayed
@@ -720,6 +731,7 @@ def test_a_visitor_cannot_use_the_relay_to_move_bulk_data(monkeypatch):
     # The owner's own devices have no such budget: the same large frame goes through.
     home = _visitor(app, "192.168.1.23", "192.168.1.10:8000")
     with home.websocket_connect("/ws/remote/HOME01/display") as display, home.websocket_connect("/ws/remote/HOME01/control") as control:
+        _joined(routes_remote, "HOME01")
         control.send_text(json.dumps(large))
         assert display.receive_json() == large
 

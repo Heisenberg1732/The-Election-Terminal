@@ -362,6 +362,9 @@ def calls_for_round(national: cik.PageResult, pages: dict[str, str], previous: d
 
 def build_round(fetched: Fetched | dict[str, str], roster: dict[int, dict], names: dict[str, str], previous: dict | None, *, round_number: int = 1) -> dict:
     pages = fetched.pages if isinstance(fetched, Fetched) else fetched
+    pages = cik.final_pages(pages, round_number=round_number, previous=previous)
+    if isinstance(fetched, Fetched):
+        fetched.pages = pages                                  # unit_blocks() reads them from here
     national = cik.parse_page(pages["index"], round_number=round_number)
     if set(national.candidates) - set(roster):
         raise cik.CikFormatError("unknown presidential candidate numbers")

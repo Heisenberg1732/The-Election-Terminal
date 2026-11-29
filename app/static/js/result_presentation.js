@@ -133,7 +133,8 @@
     if (country === "denmark" && totalSeats) {
       totalSeats += (denmarkFaroeFolketingResults?.totalSeats || 0) + (denmarkGreenlandFolketingResults?.totalSeats || 0);
     }
-    return { country, final, totalSeats, upcoming: !!event, byElections: id === "uk-candidate-list", coalition: country === "israel" && israelCoalitionViewOn() };
+    return { country, final, totalSeats, upcoming: !!event, byElections: id === "uk-candidate-list", coalition: country === "israel" && israelCoalitionViewOn(),
+      victoriaProjection: country === "australia" && australiaCode === "VIC" ? (australiaCurrent()?.results?.nationalProjection || {state:"TOO_EARLY"}) : null };
   }
 
   function setStatus(panel, label, state) {
@@ -184,6 +185,13 @@
   function updatePanel(panel) {
     const info = context(panel);
     if (!info) return;
+    if (info.victoriaProjection) {
+      // Victoria renders its own mathematical seat/government assessment. Never
+      // replace it with a generic pending status or infer finality from green.
+      panel.dataset.parliamentProjection = info.victoriaProjection.state;
+      if (info.victoriaProjection.state !== "PROJECTED") panel.querySelector(":scope > .parliament-projection-status")?.remove();
+      return;
+    }
     if (info.byElections) {
       const races = Object.values(UK_BYELECTIONS);
       const called = races.filter(race => race.declared || !race.pending).length;

@@ -48,7 +48,7 @@ def test_live_victoria_votes_portraits_and_shading(browser, readonly_server):
         page.screenshot(path=str(out/'live_victoria.png'))
         page.evaluate('backToAustraliaStates()')
         page.wait_for_function('australiaView==="states"')
-        assert page.evaluate('ausStateStatusColor("VIC")===MIXED_STATUS_WORLD_MAP_COLOR')
+        assert page.evaluate('ausStateStatusColor("VIC")===PERU_ACCENT_GREEN')
         assert not errors
     finally:
         context.close()

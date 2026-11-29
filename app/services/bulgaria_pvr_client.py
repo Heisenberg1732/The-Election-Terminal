@@ -25,6 +25,13 @@ _CANDIDATE = re.compile(r"^(\d{1,2})\t([^\n]+)\n([^\t\n]*)\t([\d\s ]+)\t([\d.]+
 _NONE = re.compile(r"^-\t" + NONE_LABEL + r"\s*\n\t([\d\s ]+)\t([\d.]+)%", re.M)
 
 
+_FINAL_MARK = "FINAL RESULTS"                      # not the CIK's wording: written by final_pages() above a page of the certified layout
+_FINAL = re.compile(r"\A" + _FINAL_MARK + r"(?: as of ([^\n]*))?$", re.M)
+# The national protocol's lines B and V: polling-station commissions, and how many handed in their protocol.
+_STATIONS = re.compile(r"^Б\.\s*Брой на СИК[ \t]+(\d[\d \xa0]*)$", re.M)
+_STATIONS_REPORTED = re.compile(r"^В\.\s*Брой на СИК, предали протокол[ \t]+(\d[\d \xa0]*)$", re.M)
+
+
 class CikFormatError(ValueError):
     """The page is not the layout the parser was written for; nothing is guessed from it."""
 
@@ -48,7 +55,8 @@ def _int(text: str) -> int:
 
 def parse_page(text: str, *, round_number: int = 1) -> PageResult:
     header = _HEADER.search(text)
-    if not header:
+    final = None if header else _FINAL.match(text)
+    if not header and not final:
         raise CikFormatError("no data-time / processed-protocols header")
     rows = list(_CANDIDATE.finditer(text))
     candidates = {int(m.group(1)): (m.group(3).strip(), _int(m.group(4)), float(m.group(5))) for m in rows}
@@ -56,7 +64,38 @@ def parse_page(text: str, *, round_number: int = 1) -> PageResult:
     expected = len(candidates) == 2 if round_number == 2 else len(candidates) >= 5
     if not expected or not none or len(rows) != len(candidates):
         raise CikFormatError(f"only {len(candidates)} candidate rows and {'a' if none else 'no'} none-of-the-above row parsed")
-    return PageResult(f"{header.group(1)} {header.group(2)}", float(header.group(3)), candidates, _int(none.group(1)), float(none.group(2)))
+    as_of, processed = (f"{header.group(1)} {header.group(2)}", float(header.group(3))) if header else ((final.group(1) or "").strip(), 100.0)
+    return PageResult(as_of, processed, candidates, _int(none.group(1)), float(none.group(2)))
+
+
+def final_pages(pages: dict[str, str], *, round_number: int = 1, previous: dict | None = None) -> dict[str, str]:
+    """Once the count is certified the CIK drops the data-time / processed-share header from every page and prints the commission's protocol on the
+    national one. Pages in that layout are marked as complete -- only if the protocol says every polling-station commission handed in its own AND the 31
+    constituencies plus the vote abroad add up to the national figures; otherwise nothing is accepted. Pages that carry the header are returned as given.
+
+    The final pages state no data time, so the one saved with the same figures (`previous`, a published round) is kept; with different figures it is
+    left empty rather than guessed."""
+    index = pages["index"]
+    if _HEADER.search(index) or _FINAL.match(index):
+        return pages
+    listed, reported = _STATIONS.search(index), _STATIONS_REPORTED.search(index)
+    if not listed or not reported:
+        raise CikFormatError("the national page has neither a processed-protocols header nor the final protocol")
+    stations, handed_in = _int(listed.group(1)), _int(reported.group(1))
+    if stations <= 0 or handed_in != stations:
+        raise CikFormatError(f"final-layout page, but {handed_in} of {stations} polling-station commissions are in")
+    marked = {name: f"{_FINAL_MARK}\n{text}" for name, text in pages.items()}
+    parsed = {name: parse_page(marked[name], round_number=round_number) for name in ["index", *MMC_IDS, ABROAD_PAGE]}
+    national, parts = parsed.pop("index"), list(parsed.values())
+    if any(set(p.candidates) != set(national.candidates) for p in parts) \
+            or any(sum(p.candidates[n][1] for p in parts) != votes for n, (_, votes, _) in national.candidates.items()) \
+            or sum(p.none_votes for p in parts) != national.none_votes:
+        raise CikFormatError("final-layout pages: the constituencies and the vote abroad do not add up to the national result")
+    saved = previous or {}
+    same = {c.get("number"): c.get("votes") for c in saved.get("candidates") or []} == {n: votes for n, (_, votes, _) in national.candidates.items()} \
+        and (saved.get("none") or {}).get("votes") == national.none_votes
+    as_of = saved.get("asOf") or "" if same else ""
+    return {name: f"{_FINAL_MARK} as of {as_of}\n{text}" for name, text in pages.items()}
 
 
 def discover_runoff_base(root_html: str) -> str | None:
@@ -81,19 +120,23 @@ def results_html_text(html: str) -> str:
     soup = BeautifulSoup(html, "html.parser")
     body = soup.get_text(" ", strip=True)
     header = _HEADER.search(body)
-    if not header:
-        raise CikFormatError("official HTML has no processed-protocol header")
-    lines = [header.group(0)]
+    lines = [header.group(0)] if header else []                 # the certified layout has none: see final_pages()
+    candidate_rows = 0
     for row in soup.select("tr"):
         cells = row.find_all("td", recursive=False)
+        if len(cells) == 2 and cells[0].get_text(" ", strip=True).startswith(("Б. Брой на СИК", "В. Брой на СИК")):
+            lines.append(f"{cells[0].get_text(' ', strip=True)}\t{cells[1].get_text(strip=True)}")
         if len(cells) != 4:
             continue
         number, votes, pct = cells[0].get_text(strip=True), cells[2].get_text(strip=True), cells[3].get_text(strip=True)
         names = list(cells[1].stripped_strings)
         if number.isdigit() and len(names) >= 2:
+            candidate_rows += 1
             lines.append(f"{number}\t{names[0]}\n{' '.join(names[1:])}\t{votes}\t{pct}")
         elif number == "-" and cells[1].get_text(" ", strip=True) == NONE_LABEL:
             lines.append(f"-\t{NONE_LABEL}\n\t{votes}\t{pct}")
+    if not header and not candidate_rows:
+        raise CikFormatError("official HTML has neither a processed-protocols header nor a results table")
     return "\n".join(lines)
 
 

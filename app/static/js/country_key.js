@@ -81,7 +81,7 @@
       : fromList(partiesOf(nzResults && nzResults.partyVote), "name")),
     australia: () => {
       const cur = typeof australiaCurrent === "function" ? australiaCurrent() : null;
-      if (!cur) return [{ label: "Results decided", color: PERU_ACCENT_GREEN }]; // plain state map: SA decided, VIC upcoming
+      if (!cur) return [{ label: "Results available", color: PERU_ACCENT_GREEN }];
       if (australiaCode === "VIC" && countyColorMode === "VOTES_LEFT") return [{
         label: "Estimated votes still to count in each district", cap: ausVotesLeftCap(),
         color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count",

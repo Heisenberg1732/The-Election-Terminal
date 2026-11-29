@@ -26,7 +26,8 @@ def test_victoria_progress_shading_hover_tree_and_live_batch(browser,readonly_se
         assert progress.locator('.reporting-bar-fill').evaluate('el=>parseFloat(el.style.width)')>0
         assert 'Expected Vote In' in progress.inner_text()
         assert 'Votes Estimated Remaining' in progress.inner_text()
-        assert 'Votes Counted' in progress.inner_text()
+        assert 'Votes Counted' not in progress.inner_text()
+        assert progress.locator('.expected-votes-counted').count()==0
         page.wait_for_function('!document.querySelector(".map-view-ghost,.map-navigation-mask")')
         toggle=page.locator('#color-mode-toggle button[data-mode="VOTES_LEFT"]')
         assert toggle.is_visible()

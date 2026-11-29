@@ -17,13 +17,12 @@ AFTER_CLOSE = datetime(2026,11,28,20,tzinfo=ZoneInfo('Australia/Melbourne'))
 @pytest.fixture(autouse=True)
 def isolated_health(tmp_path, monkeypatch):
     monkeypatch.setattr(live, 'HEALTH', tmp_path/'health.json')
-    monkeypatch.setattr(live.abc, 'fetch_calls', lambda *args: {})
 
 
 def empty_results():
     data=json.loads(DATA.read_text(encoding='utf-8'))
     data['districts']={}
-    for key in ['seats','firstPrefs','formal','council','projectedSeats','voteEstimate','districtVoteEstimates']: data.pop(key,None)
+    for key in ['seats','firstPrefs','formal','council','projectedSeats','voteEstimate','districtVoteEstimates','nationalProjection']: data.pop(key,None)
     data['election'].update(status='SCHEDULED',final=False,declaredSeats=0)
     for key in ['resultsUrl','indexSourceUpdated','sourceUpdated','lastRetrieved']:
         data['election'].pop(key,None)

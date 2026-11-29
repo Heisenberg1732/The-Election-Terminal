@@ -15,7 +15,7 @@ def test_victoria_has_a_compact_summary_and_keeps_map_controls_and_live_results(
         page.on("pageerror", lambda error: errors.append(str(error)))
         scheduled = json.loads((Path(__file__).resolve().parents[2]/'app/static/data/australia_vic_election_results.json').read_text(encoding='utf-8'))
         scheduled['districts']={}
-        for key in ['firstPrefs','formal','seats','projectedSeats','council','voteEstimate','districtVoteEstimates']: scheduled.pop(key,None)
+        for key in ['firstPrefs','formal','seats','projectedSeats','council','voteEstimate','districtVoteEstimates','nationalProjection']: scheduled.pop(key,None)
         scheduled['election'].update(status='SCHEDULED',final=False,declaredSeats=0)
         page.route('**/static/data/australia_vic_election_results.json*', lambda route: route.fulfill(json=scheduled))
         page.goto(readonly_server + "/", wait_until="domcontentloaded")
@@ -63,7 +63,7 @@ def test_victoria_has_a_compact_summary_and_keeps_map_controls_and_live_results(
         }''')
         assert summary.locator(".parl-votes").count() > 0
         assert summary.locator(".seat-change, .winner").count() == 0
-        assert "1 of 88 seats declared" in summary.inner_text()
+        assert "too early to call" in summary.inner_text().casefold()
         assert detail.locator(".candidate-row").count() > 0
         assert summary.locator("[data-australia-district]").count() == 0
 

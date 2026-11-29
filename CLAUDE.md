@@ -310,10 +310,14 @@ The rules new work must keep; `tests/test_security.py` enforces most of them.
 - **Before a deploy**: `python scripts/osv_scan.py constraints.txt` reports 0 advisories; secrets go in the host's secret store, never in `fly.toml`.
 
 ## Publishing to the live website (theelectionterminal.com)
-The site runs a separate copy on the owner's Windows server; editing files here changes nothing online until it is published.
-- **Publish only when the owner says to publish.** Never publish on your own, after an edit, or while an edit (yours or another tool's) is
-  unfinished: publish sends every finished and unfinished change in the folder.
-- Preview, then publish:
+The site runs a separate copy on the owner's Windows server. **Changes here go live by themselves** (owner's decision, 2026-11-28): a scheduled
+task runs `scripts/auto_publish.py` every minute and publishes once program files have stayed unchanged for 1 minute and no assistant is working
+(Claude Code's hooks, `busy` markers, or an assistant task in progress).
+- **Assume anything you save will be public within minutes of your finishing.** Never end a turn leaving the program half-changed or broken. If you
+  must stop partway, or the owner wants to look first, pause it: `.venv\Scripts\python.exe scripts\auto_publish.py pause` (and `resume` when
+  done), and tell the owner. Claude Code marks itself busy through hooks in `.claude/settings.local.json`; other tools use `busy`/`done` (AGENTS.md).
+- `scripts\auto_publish.py status` says what it is doing; its log is `scripts/logs/auto_publish.log`.
+- To publish at once when the owner asks, preview then publish by hand:
   `.venv\Scripts\python.exe scripts\publish.py --dry-run`, then `.venv\Scripts\python.exe scripts\publish.py -m "what changed"`.
   It runs quick checks (compile, import, security and changed tests -- not the full suite), sends what changed, restarts if program code changed,
   puts the old files back if the site is unhealthy, then commits and pushes `main` to the private GitHub repository. `--only PATH` publishes part.
