@@ -10237,17 +10237,26 @@ function spainPartyTitle(party, row) {
 }
 // `previous`: the 2023 seats to compare with (the chamber's, or one constituency's). In a constituency (`constituency` true) every party holding a seat is a WINNER.
 function spainLiveRows(block, previous = null, constituency = false) {
-  const rows = block?.parties || [];
-  return rows.map(row => {
+  const rows = [...(block?.parties || [])];
+  // The chamber-wide list shows the projection (app/services/spain_projection.py): each party's projected seats, with the range the count could still move them through, and -- once the call
+  // is made -- the party projected to finish with the most seats, and whether that is a majority.
+  const projected = constituency ? null : block?.seatProjection;
+  if (projected) rows.sort((a, b) => (projected.lists?.[b.abbrev]?.seats ?? b.seats ?? 0) - (projected.lists?.[a.abbrev]?.seats ?? a.seats ?? 0) || (b.votes || 0) - (a.votes || 0));
+  const called = !constituency && block?.projection?.state === "PROJECTED" ? block.projection.candidate : null;
+  return rows.map(source => {
+    const outlook = projected?.lists?.[source.abbrev];
+    const row = outlook ? { ...source, seats: outlook.seats } : source;
     const p = spainPartyPresentation(row), color = p.color || NO_RESULT_COLOR, rgb = hexToRgb(color);
     const title = spainPartyTitle(p, row);
     const party = constituency && p.leader && p.name ? `<span class="spain-party-name">${escapeHtmlAttr(p.name.replace(/\s*\([^()]*\)$/, ""))}</span>` : "";
     const won = constituency && row.seats > 0;
-    const seats = row.seats == null ? "" : `${block.pctCounted >= 100 ? "" : "~"}${parliamentSeatsPhrase(row.seats)}`;
+    const range = outlook && !projected.final && outlook.low !== outlook.high ? ` (${outlook.low}–${outlook.high})` : "";
+    const seats = row.seats == null ? "" : `${(outlook ? projected.final : block.pctCounted >= 100) ? "" : "~"}${parliamentSeatsPhrase(row.seats)}${range}`;
+    const largest = called === row.abbrev ? `<span class="badge badge-winner" style="background:${color};color:${contrastTextColor(rgb)}">LARGEST PARTY</span>${governmentTypeBadgeHtml(seatGovernmentKind(outlook, projected), color)}` : "";
     return parliamentPartyRowHtml({ color, photoHtml: partyColorPhotoHtml(p.photo, color),
-      label: escapeHtmlAttr(title) + (won ? spainWinnerBadge(color) : "") + party, votes: row.votes, pct: row.votePct,
+      label: escapeHtmlAttr(title) + (won ? spainWinnerBadge(color) : "") + largest + party, votes: row.votes, pct: row.votePct,
       seatsText: seats, changeHtml: spainSeatChangeHtml(row, previous), share: row.votePct / 100,
-      rowClass: won ? " winner" : "", rowStyle: won ? ` style="--winner-bg: rgba(${rgb.join(",")}, 0.15); --winner-border: rgba(${rgb.join(",")}, 0.55);"` : "" });
+      rowClass: won || largest ? " winner" : "", rowStyle: won || largest ? ` style="--winner-bg: rgba(${rgb.join(",")}, 0.15); --winner-border: rgba(${rgb.join(",")}, 0.55);"` : "" });
   }).join("");
 }
 // Votes still to be counted: the source's own pending figure (Congress), otherwise estimated from the share counted so far (Senate, whose feed gives none).
@@ -10782,7 +10791,7 @@ function renderSpainNationalSummary() {
     const target = document.getElementById("spain-candidate-list");
     if (target) {
       const polling = target.querySelector("#spain-polling-block");
-      target.innerHTML = `<h3>${spainOffice === "SENATE" ? "Senate" : "Congress"}</h3><div class="candidate-list-scroll">${spainLiveRows(liveBlock, spainPreviousSeats?.[spainOffice === "SENATE" ? "senate" : "congress"].national)}</div>${spainProgressHtml(liveBlock)}`;
+      target.innerHTML = `<h3>${spainOffice === "SENATE" ? "Senate" : "Congress"}</h3>${callStateBadgeHtml(liveBlock.callCharacterization?.state)}<div class="candidate-list-scroll">${spainLiveRows(liveBlock, spainPreviousSeats?.[spainOffice === "SENATE" ? "senate" : "congress"].national)}</div>${spainProgressHtml(liveBlock)}`;
       if (spainOffice === "CONGRESS") {
         const block = polling || document.createElement("div");
         block.id = "spain-polling-block"; block.className = "country-polling-block";

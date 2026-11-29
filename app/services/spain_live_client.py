@@ -17,6 +17,7 @@ import re
 
 import requests
 
+from app.services import call_characterization as characterization
 from app.services import spain_client, spain_projection
 from ingestion.atomic_write import atomic_write_json
 
@@ -196,6 +197,38 @@ def add_win_chances(constituencies):
             row.pop('winChances', None)
 
 
+def add_projections(data, previous):
+    """Each chamber's projected seats (`seatProjection`), the call for the party finishing with the most seats (`projection`, made at 99.5% once the count is past "too early") and the
+    "Too Early / Too Close to Call" label (`callCharacterization`), from the same rules as every other country."""
+    for key, project, units in (('congress', spain_projection.project_congress, 'provinces'), ('senate', spain_projection.project_senate, 'constituencies')):
+        chamber = data[key]
+        rows = chamber[units]
+        earlier = previous.get(key, {})
+        if 'seatProjection' in chamber and earlier.get(units) == rows and earlier.get('pctCounted') == chamber.get('pctCounted'):
+            continue                                              # nothing new has been counted: the standing projection stands (and costs nothing to keep)
+        if key == 'congress':
+            block = project(rows, community_of={ident: str(row.get('community') or 'ES') for ident, row in rows.items()})
+        else:
+            block = project(rows)
+        if block is None:
+            for field in ('seatProjection', 'projection', 'callCharacterization'):
+                chamber.pop(field, None)
+            continue
+        counted = sum((party.get('votes') or 0) for row in rows.values() for party in row.get('parties' if key == 'congress' else 'candidates') or [])
+        fraction = chamber['pctCounted'] / 100 if chamber.get('pctCounted') is not None else None
+        common = dict(live=counted > 0, is_final=block['final'], counted_votes=counted, fraction_counted=fraction, batches=None, contenders=len(block['lists']))
+        early = characterization.characterize(called=False, **common)
+        call = spain_projection.largest_party_call(block, too_early=bool(early and early.state == characterization.TOO_EARLY), previous=previous.get(key, {}).get('projection'))
+        unreported = block.get('unreportedSeats') or 0
+        if call and call['state'] == 'PROJECTED' and unreported:                # seats with nothing reported could still not close the gap
+            ranked = sorted(block['lists'].values(), key=lambda entry: -entry['seats'])
+            if len(ranked) > 1 and ranked[0]['low'] <= ranked[1]['high'] + unreported:
+                call = {**call, 'state': 'UNCALLED', 'candidate': None}
+        chamber['seatProjection'] = block
+        chamber['projection'] = call
+        chamber['callCharacterization'] = characterization.as_json(characterization.characterize(called=bool(call and call['state'] == 'PROJECTED'), **common))
+
+
 def refresh(now=None, *, fetcher=fetch_json):
     now = now or datetime.now(timezone.utc)
     snapshot = collect(fetcher)
@@ -258,6 +291,7 @@ def refresh(now=None, *, fetcher=fetch_json):
     try:
         add_seat_chances(data['congress']['provinces'])
         add_win_chances(data['senate']['constituencies'])
+        add_projections(data, previous)
     except Exception as exc:                      # a modelling fault must never hold back the official count
         health['seatChanceError'] = str(exc)[:300]
     changed = data != previous

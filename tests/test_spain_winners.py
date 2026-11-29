@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 
-from app.services import spain_projection
+from app.services import spain_live_client, spain_projection
 
 DATA = Path(__file__).resolve().parents[1] / "app" / "static" / "data"
 
@@ -27,6 +27,19 @@ def test_senators_are_projected_only_when_clear_and_enough_is_counted():
         return {"seats": 1, "pctCounted": pct, "candidates": [{"candidateId": "a", "votes": 70_000}, {"candidateId": "b", "votes": 30_000}]}
     assert spain_projection.senate_chances({"early": seat(10), "done": seat(100)}) == {}
     assert spain_projection.senate_chances({"s": seat(60)})["s"]["a"] >= 0.995
+
+
+def test_the_live_feed_carries_a_projection_and_a_call():
+    congress = {"pctCounted": 90.0, "provinces": {"p": {"seatMagnitude": 5, "pctCounted": 90.0, "parties": [{"id": "1", "name": "A", "votes": 60_000}, {"id": "2", "name": "B", "votes": 25_000}]}}}
+    senate = {"pctCounted": 30.0, "constituencies": {
+        "x": {"seats": 4, "pctCounted": 30.0, "candidates": [{"candidateId": f"{p}{i}", "abbrev": p, "votes": v - i} for p, v in (("A", 5_000), ("B", 3_000)) for i in range(3)]},
+        "y": {"seats": 1, "pctCounted": None, "candidates": []}}}
+    data = {"congress": congress, "senate": senate}
+    spain_live_client.add_projections(data, {})
+    assert data["congress"]["projection"]["state"] == "PROJECTED" and data["congress"]["projection"]["candidate"] == "A"
+    assert data["congress"]["seatProjection"]["lists"]["A"]["seats"] == 4 and data["congress"]["callCharacterization"] is None
+    assert data["senate"]["seatProjection"]["unreportedSeats"] == 1 and data["senate"]["seatProjection"]["lists"]["A"]["seats"] == 3
+    assert data["senate"]["projection"]["state"] == "UNCALLED" and data["senate"]["callCharacterization"]["state"] == "too_early"
 
 
 def test_every_province_has_lists_long_enough_to_fill_its_seats():
