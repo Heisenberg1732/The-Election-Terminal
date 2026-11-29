@@ -12660,8 +12660,13 @@ function australiaStateTooltip(props) {
   return `${head}<div class="tooltip-more">${e.name} — ${status}</div><div class="tooltip-more">Click to explore</div>`;
 }
 
+// Display rank follows the current count, independently of seat projections or
+// source order. Copy arrays before sorting so refreshes keep the original data.
+function ausVoteOrder(a, b) {
+  return (b.pct ?? -1) - (a.pct ?? -1) || (b.votes ?? -1) - (a.votes ?? -1);
+}
 function ausCandidateRowsHtml(res, d, { isLeader }) {
-  return d.candidates.map((c) => {
+  return [...d.candidates].sort(ausVoteOrder).map((c) => {
     const col = ausParty(res, c.partyId).color;
     const called = ausCandidateCalled(d, c);
     return ausRowHtml(col, candidateLabelWithParty(c.name, australiaCode === "VIC" ? c.partyId : c.party), `${c.pct != null ? c.pct.toFixed(2) + "% — " : ""}${c.votes.toLocaleString()}`, {
@@ -12683,7 +12688,7 @@ function australiaDistrictTooltip(props) {
   const cur = australiaCurrent();
   if (australiaCode === "VIC" && cur) {
     const res = cur.results, d = ausLive(res, props.id);
-    const preferred = d?.finalCount?.candidates || [];
+    const preferred = [...(d?.finalCount?.candidates || [])].sort(ausVoteOrder);
     const rows = preferred.length ? preferred.map(c => {
       const color = ausParty(res, c.partyId).color;
       const badge = ausCandidateCalled(d,c) ? `<span class="badge badge-winner" style="background:${color};color:${contrastTextColor(hexToRgb(color))}">WINNER</span>` : "";
@@ -12773,8 +12778,10 @@ function renderAustraliaSidebar() {
     seats: hasResults && seatCounts ? seatCounts[id] || 0 : null,
     votes: firstPrefs.get(id)?.votes ?? null,
     pct: firstPrefs.get(id)?.pct ?? null,
-  })).filter(p => !hasResults || (p.votes || 0) > 0 || (p.seats || 0) > 0).sort((a, b) => (b.seats ?? previousSeats[b.id] ?? 0) - (a.seats ?? previousSeats[a.id] ?? 0)
-    || (b.votes || 0) - (a.votes || 0) || a.name.localeCompare(b.name));
+  })).filter(p => !hasResults || (p.votes || 0) > 0 || (p.seats || 0) > 0).sort((a, b) =>
+    (australiaCode === "VIC" && hasResults ? ausVoteOrder(a, b)
+      : (b.seats ?? previousSeats[b.id] ?? 0) - (a.seats ?? previousSeats[a.id] ?? 0) || (b.votes || 0) - (a.votes || 0))
+    || a.name.localeCompare(b.name));
   const ownProjection = australiaCode === "VIC" ? res.nationalProjection : null;
   const largest = ownProjection?.largestParty ? parties.find(p=>p.id===ownProjection.largestParty) : e.final ? parliamentLargestParty(parties) : null;
   const rows = parties.map((party) => {
