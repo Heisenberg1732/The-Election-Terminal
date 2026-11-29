@@ -309,6 +309,12 @@ The rules new work must keep; `tests/test_security.py` enforces most of them.
 - **A request parameter never becomes part of a file name** without a strict pattern (`^[0-9]{4}$` for a district id).
 - **Before a deploy**: `python scripts/osv_scan.py constraints.txt` reports 0 advisories; secrets go in the host's secret store, never in `fly.toml`.
 
+## Phones and tablets
+Both orientations are supported (there is no "rotate your device" screen). Rules live in `app/static/css/mobile.css` (loaded last) and
+`app/static/js/mobile.js`; they apply only to windows 700px wide or narrower and to touch screens up to 1366px, so the desktop layout is unaffected.
+Upright: map on top, both sidebars below it, one scrolling page. Sideways: three columns with narrower sidebars. A new panel, toggle or floating
+map widget must fit these (`tests/browser/test_mobile_layout.py`); nothing may make the page wider than the screen.
+
 ## Publishing to the live website (theelectionterminal.com)
 The site runs a separate copy on the owner's Windows server. **Changes here go live by themselves** (owner's decision, 2026-11-28): a scheduled
 task runs `scripts/auto_publish.py`, which publishes once program files have stayed unchanged for 10 seconds and no assistant is working (Claude

@@ -29729,8 +29729,11 @@ function syncDcInset() {
   if (!box.width) return;
   const cx = box.x + box.width / 2;
   const cy = box.y + box.height / 2;
-  const ix = cx + 100;
-  const iy = cy + 18;
+  // On a narrow (phone) map the usual spot is off the right edge: the inset then sits at the edge, below the District.
+  const rightmost = dims().width - DC_INSET_SIZE / 2 - 4;
+  const crowded = cx + 100 > rightmost;
+  const ix = crowded ? rightmost : cx + 100;
+  const iy = crowded ? cy + DC_INSET_SIZE : cy + 18;
   let g = nationalLayer.select("g.dc-inset");
   if (g.empty()) {
     g = nationalLayer.append("g").attr("class", "dc-inset");
@@ -38678,7 +38681,16 @@ function rerenderCurrentView() {
   if (cached) renderCounties(cached);
 }
 
-window.addEventListener("resize", rerenderCurrentView);
+// On a touch screen the browser's own toolbars slide in and out as the page is used, firing "resize" with the width unchanged and the height barely different; redrawing for that
+// would throw away the viewer's zoom. A turn of the device or a real change of size still redraws.
+let lastResizeShape = [window.innerWidth, window.innerHeight];
+window.addEventListener("resize", () => {
+  const shape = [window.innerWidth, window.innerHeight];
+  const toolbarOnly = window.matchMedia("(pointer: coarse)").matches && shape[0] === lastResizeShape[0] && Math.abs(shape[1] - lastResizeShape[1]) < 140;
+  if (toolbarOnly) return;
+  lastResizeShape = shape;
+  rerenderCurrentView();
+});
 
 // While a country with background-built results is on screen, its results are re-read on a cadence and the view is repainted only if they changed (A10).
 // The cadence is FRESHNESS_POLL_MS (a test can shorten it); a hidden tab does nothing and checks again as soon as it is shown.

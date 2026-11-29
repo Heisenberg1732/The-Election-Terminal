@@ -19,24 +19,10 @@
   {% if metternich_enabled() %}<link rel="stylesheet" href="/static/css/metternich.css?v={{ static_version('css/metternich.css') }}" />{% endif %}
   <link rel="stylesheet" href="/static/css/swing_maps.css?v={{ static_version('css/swing_maps.css') }}" />
   {% block extra_head %}{% endblock %}
+  <!-- Phones and tablets; last, so it overrides the desktop sizes above on small and touch screens only. -->
+  <link rel="stylesheet" href="/static/css/mobile.css?v={{ static_version('css/mobile.css') }}" />
 </head>
 <body{% if metternich_enabled() and poll_country is defined and poll_country %} data-metternich-country="{{ poll_country }}"{% endif %}>
-  <!-- Touch-primary devices only (see style.css's own (pointer: coarse)
-       media query, the same real signal remote_sync.js's own
-       isTouchPrimaryDevice uses elsewhere) -- a full-screen block, not
-       just a suggestion, while such a device is in portrait. Pure CSS: no
-       JS needed, the browser re-evaluates the media query (and so shows/
-       hides this) the instant the device actually rotates. -->
-  <div class="orientation-lock-overlay" id="orientation-lock-overlay">
-    <div class="orientation-lock-message">
-      <svg class="orientation-lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <rect x="4" y="2" width="16" height="20" rx="2"></rect>
-        <line x1="4" y1="6" x2="20" y2="6"></line>
-        <line x1="4" y1="18" x2="20" y2="18"></line>
-      </svg>
-      <p>Rotate your device to landscape to use The Election Terminal.</p>
-    </div>
-  </div>
   <header class="topbar" id="topbar">
     <!-- The logo: the wordmark in JetBrains Mono, then a trend line. The line is ONE path (so its corners are true joins), every segment climbs or falls at the
          same 50 degrees, and the arrowhead sits exactly on the last segment's axis. It is drawn from baseline to ascender height, so it scales with the text.
@@ -444,6 +430,7 @@
   <script src="/static/js/remote_sync.js?v={{ static_version('js/remote_sync.js') }}"></script>
   <script src="/static/js/declutter.js?v={{ static_version('js/declutter.js') }}"></script>
   <script src="/static/js/polling_refresh.js?v={{ static_version('js/polling_refresh.js') }}" defer></script>
+  <script src="/static/js/mobile.js?v={{ static_version('js/mobile.js') }}"></script>
   {% if metternich_enabled() %}<script src="/static/js/metternich.js?v={{ static_version('js/metternich.js') }}" defer></script>{% endif %}
 </body>
 </html>
