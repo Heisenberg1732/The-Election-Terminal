@@ -10172,9 +10172,40 @@ fetchSpainResults();
 
 let spainSelectedResult = null;
 let spainDetailDrawn = "";
+// The Senate elects people, but its pages read like the Congress's: one row per party, its candidates' votes added together (the usual way Spain's Senate results are tabled; a voter may
+// mark several candidates) and the seats its candidates hold. The chamber-wide seats are the source's; its votes are the constituencies' added up.
+const spainSenatePartyBlocks = new WeakMap();
+function spainSenateByParty(source, national) {
+  if (spainSenatePartyBlocks.has(source)) return spainSenatePartyBlocks.get(source);
+  const parties = new Map();
+  let total = 0;
+  for (const constituency of national ? Object.values(source.constituencies || {}) : [source]) {
+    for (const row of constituency.candidates || []) {
+      // The chamber-wide seats count the ERC and EH Bildu alliance once; two of its regional lists print the names the other way round.
+      const code = national && row.abbrev === "EH BILDU-ERC" ? "ERC-EH BILDU" : row.abbrev;
+      const party = parties.get(code) || { id: row.id, abbrev: code, name: code, sourceName: code === row.abbrev ? row.sourceName : code, votes: 0, seats: 0 };
+      party.votes += row.votes || 0;
+      if (!national) party.seats += row.seats || 0;
+      total += row.votes || 0;
+      parties.set(code, party);
+    }
+  }
+  if (national) {
+    for (const row of source.parties || []) {
+      const party = parties.get(row.abbrev) || { ...row, votes: 0 };
+      party.seats = row.seats;
+      parties.set(row.abbrev, party);
+    }
+  }
+  const rows = [...parties.values()].map(p => ({ ...p, votePct: total ? 100 * p.votes / total : 0 })).sort((a, b) => b.votes - a.votes || b.seats - a.seats);
+  const block = { ...source, parties: rows, votes: total, seatMagnitude: national ? source.electedSeatsTotal : source.seats };
+  spainSenatePartyBlocks.set(source, block);
+  return block;
+}
 function spainResultBlock(id = null, senate = spainOffice === "SENATE") {
   const chamber = spainResults && spainResults[senate ? "senate" : "congress"];
-  return id ? chamber?.[senate ? "constituencies" : "provinces"]?.[id] : chamber;
+  const block = id ? chamber?.[senate ? "constituencies" : "provinces"]?.[id] : chamber;
+  return senate && block ? spainSenateByParty(block, !id) : block;
 }
 function spainPartyPresentation(row) {
   const fold = value => String(value || "").toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
@@ -10205,21 +10236,21 @@ fetchSpainPreviousSeats().then((data) => { if (data && activeCountryMap === "spa
 function spainSeatChangeHtml(row, previous) {
   return row.seats != null && previous && Object.hasOwn(previous, row.abbrev) ? parliamentChangeSinceLast(row.seats, previous[row.abbrev]) : "";
 }
-// `previous`: the 2023 seats to compare with (the chamber's, or one Congress province's). In a constituency (`constituency` true) every list or senator holding a seat is a WINNER.
-function spainLiveRows(block, candidate = false, previous = null, constituency = false) {
-  const rows = [...(block?.[candidate ? "candidates" : "parties"] || [])];
-  // The chamber-wide Senate figures carry seats but no votes (voters pick individual senators): list by seats, and show no vote figures rather than zeros.
-  const seatsOnly = !candidate && rows.some(row => row.seats > 0) && rows.every(row => !row.votes);
-  if (seatsOnly) rows.sort((a, b) => b.seats - a.seats);
+function spainPartyTitle(party, row) {
+  return `${party.leader || (party.name || row.abbrev).replace(/\s*\([^()]*\)$/, "")} (${row.abbrev})`;
+}
+// `previous`: the 2023 seats to compare with (the chamber's, or one constituency's). In a constituency (`constituency` true) every party holding a seat is a WINNER.
+function spainLiveRows(block, previous = null, constituency = false) {
+  const rows = block?.parties || [];
   return rows.map(row => {
     const p = spainPartyPresentation(row), color = p.color || NO_RESULT_COLOR, rgb = hexToRgb(color);
-    const title = candidate ? `${row.name} (${row.abbrev})` : `${p.leader || p.name || row.abbrev} (${row.abbrev})`;
-    const party = constituency && !candidate && p.leader && p.name ? `<span class="spain-party-name">${escapeHtmlAttr(p.name.replace(/\s*\([^()]*\)$/, ""))}</span>` : "";
+    const title = spainPartyTitle(p, row);
+    const party = constituency && p.leader && p.name ? `<span class="spain-party-name">${escapeHtmlAttr(p.name.replace(/\s*\([^()]*\)$/, ""))}</span>` : "";
     const won = constituency && row.seats > 0;
     const seats = row.seats == null ? "" : `${block.pctCounted >= 100 ? "" : "~"}${parliamentSeatsPhrase(row.seats)}`;
-    return parliamentPartyRowHtml({ color, photoHtml: partyColorPhotoHtml(candidate ? null : p.photo, color),
-      label: escapeHtmlAttr(title) + (won ? spainWinnerBadge(color) : "") + party, votes: seatsOnly ? null : row.votes, pct: seatsOnly ? null : row.votePct,
-      seatsText: candidate ? "" : seats, changeHtml: candidate ? "" : spainSeatChangeHtml(row, previous), share: row.votePct / 100,
+    return parliamentPartyRowHtml({ color, photoHtml: partyColorPhotoHtml(p.photo, color),
+      label: escapeHtmlAttr(title) + (won ? spainWinnerBadge(color) : "") + party, votes: row.votes, pct: row.votePct,
+      seatsText: seats, changeHtml: spainSeatChangeHtml(row, previous), share: row.votePct / 100,
       rowClass: won ? " winner" : "", rowStyle: won ? ` style="--winner-bg: rgba(${rgb.join(",")}, 0.15); --winner-border: rgba(${rgb.join(",")}, 0.55);"` : "" });
   }).join("");
 }
@@ -10256,23 +10287,20 @@ function spainResultColor(props, senate = spainOffice === "SENATE") {
     return left == null ? NO_RESULT_COLOR : votesLeftCountShade(left, spainVotesLeftCap(senate));
   }
   if (!spainHasReturns(block)) return NO_RESULT_COLOR;
-  const rows = [...(block[senate ? "candidates" : "parties"] || [])].sort((a,b) => b.votes-a.votes);
+  const rows = [...(block.parties || [])].sort((a,b) => b.votes-a.votes);
   if (!rows.length || !rows[0].votes || (rows[1] && rows[0].votes === rows[1].votes)) return NO_RESULT_COLOR;
   const color = spainPartyPresentation(rows[0]).color || NO_RESULT_COLOR;
   if (countyColorMode === "RAW") return color;
-  // Party Strength: the leading party's share minus the next party's (in the Senate, the next candidate from another party -- a party's own candidates sit side by side).
-  const next = senate ? rows.find(r => r.abbrev !== rows[0].abbrev) : rows[1];
-  return marginTintCss(hexToRgb(color), Math.max(0, rows[0].votePct-(next?.votePct || 0))/100);
+  return marginTintCss(hexToRgb(color), Math.max(0, rows[0].votePct-(rows[1]?.votePct || 0))/100);
 }
 function spainLiveTooltip(props, senate) {
   const block = spainResultBlock(props.id, senate);
   if (!spainHasReturns(block)) return null;
-  // The three most-voted lists (in the Senate, people), with the seats each takes here; whoever holds a seat is a winner.
-  const rows = (block[senate ? "candidates" : "parties"] || []).slice(0, 3).map(r => {
+  // The three most-voted parties, with the seats each takes here; whoever holds a seat is a winner.
+  const rows = (block.parties || []).slice(0, 3).map(r => {
     const p = spainPartyPresentation(r), color = p.color || NO_RESULT_COLOR;
-    const title = senate ? `${r.name} (${r.abbrev})` : `${p.leader || p.name || r.abbrev} (${r.abbrev})`;
-    const seats = senate ? "" : ` · ${block.pctCounted >= 100 ? "" : "~"}${parliamentSeatsPhrase(r.seats || 0)}`;
-    return `<div class="tooltip-candidate">${partyColorPhotoHtml(senate ? null : p.photo, color)}${escapeHtmlAttr(title)}${r.seats > 0 ? spainWinnerBadge(color) : ""}: ${r.votes.toLocaleString("en-US")} - ${r.votePct.toFixed(2)}%${seats}</div>`;
+    const seats = `${block.pctCounted >= 100 ? "" : "~"}${parliamentSeatsPhrase(r.seats || 0)}`;
+    return `<div class="tooltip-candidate">${partyColorPhotoHtml(p.photo, color)}${escapeHtmlAttr(spainPartyTitle(p, r))}${r.seats > 0 ? spainWinnerBadge(color) : ""}: ${r.votes.toLocaleString("en-US")} - ${r.votePct.toFixed(2)}% · ${seats}</div>`;
   }).join("");
   const seats = senate ? props.seats : block.seatMagnitude;
   return `<strong>${escapeHtmlAttr(props.name)}</strong>${seats ? `<div class="tooltip-more">${seats} seat${seats === 1 ? "" : "s"}</div>` : ""}${rows}${spainTooltipProgressHtml(block)}`;
@@ -10282,8 +10310,8 @@ function showSpainLiveDetail(props, senate) {
   const block = spainResultBlock(props.id, senate), el = document.getElementById("spain-province-detail");
   if (!el || !spainHasReturns(block)) return false;
   const seats = senate ? props.seats : block.seatMagnitude;
-  const note = seats ? `<div class="spain-seat-count">${seats} seat${seats === 1 ? "" : "s"}</div>` : "";
-  const rows = spainLiveRows(block, senate, senate ? null : spainPreviousSeats?.congress.provinces[props.id], true);
+  const note = seats ? `<div class="spain-seat-count">${seats} seat${seats === 1 ? "" : "s"}${senate ? " · a party's votes add up its candidates' votes" : ""}</div>` : "";
+  const rows = spainLiveRows(block, spainPreviousSeats?.[senate ? "senate" : "congress"].provinces?.[props.id], true);
   const html = `<h4>${escapeHtmlAttr(props.name)}</h4>${note}<div class="candidate-list-scroll">${rows}</div>${spainProgressHtml(block)}`;
   // The 30-second refresh redraws only when something changed, and keeps the reader's place in a long ballot.
   if (spainDetailDrawn !== html || !el.querySelector(".candidate-row")) {
@@ -10758,7 +10786,7 @@ function renderSpainNationalSummary() {
     const target = document.getElementById("spain-candidate-list");
     if (target) {
       const polling = target.querySelector("#spain-polling-block");
-      target.innerHTML = `<h3>${spainOffice === "SENATE" ? "Senate" : "Congress"}</h3><div class="candidate-list-scroll">${spainLiveRows(liveBlock, false, spainPreviousSeats?.[spainOffice === "SENATE" ? "senate" : "congress"].national)}</div>${spainProgressHtml(liveBlock)}`;
+      target.innerHTML = `<h3>${spainOffice === "SENATE" ? "Senate" : "Congress"}</h3><div class="candidate-list-scroll">${spainLiveRows(liveBlock, spainPreviousSeats?.[spainOffice === "SENATE" ? "senate" : "congress"].national)}</div>${spainProgressHtml(liveBlock)}`;
       if (spainOffice === "CONGRESS") {
         const block = polling || document.createElement("div");
         block.id = "spain-polling-block"; block.className = "country-polling-block";

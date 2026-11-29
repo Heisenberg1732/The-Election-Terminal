@@ -5,7 +5,9 @@ Keyed by the list names the results feed (RTVE) publishes, so an alliance that c
   - The 2023 Sumar alliance is split by the member breakdown published with the 2026 lists: Compromís and Podemos now stand on their own, so their 2023 seats go to their own rows and the
     Broad Front is compared with the rest. A province where Sumar won seats cannot be split that way from this table, so those three rows have no province comparison there (never guessed).
   - Navarre: UPN and PP now stand together (UPN-PP), so both 2023 seats are that list's; the PP row excludes them.
-  - Senate (national only): the "previous result" of each 2026 candidacy, with the islands' 2023 senators ("15th Senate of Spain") moved to the island lists that now stand separately.
+  - Senate constituencies: the 2023 senators by constituency ("15th Senate of Spain"), under this year's list names (the Socialists' seats go to the Senate of Progress alliance except in
+    Catalonia, the Canaries, Mallorca and Menorca); Ibiza and Formentera, one constituency then, are not compared.
+  - Senate, chamber-wide: the "previous result" of each 2026 candidacy, with the islands' 2023 senators ("15th Senate of Spain") moved to the island lists that now stand separately.
 A list with no 2023 comparison is left out of the file, and the page shows no arrow for it. Every total is checked against the chamber's elected seats before anything is written.
 
 Usage: python -m ingestion.build_spain_previous_seats
@@ -128,7 +130,74 @@ def island_senators(senate_page: str) -> dict[str, int]:
     return result
 
 
-def build(pages: dict[str, str], provinces: dict) -> dict:
+# Every list name a Senate constituency's rows can carry: one that won nothing there in 2023 is compared with none.
+SENATE_LISTS = ("PP", "SDP", "PSOE", "VOX", "ERC-EH BILDU", "EH BILDU-ERC", "JUNTS", "PNV", "UPN-PP", "ASG", "AHI", "CCA", "PSOE - MÉS", "PSOE - MÉS MENORCA")
+CATALONIA = ("barcelona", "girona", "lleida", "tarragona")
+CANARIES = ("elhierro", "fuerteventura", "grancanaria", "lagomera", "lapalma", "lanzarote", "tenerife")
+PLAIN = {"PP": "PP", "Vox": "VOX", "Junts": "JUNTS", "PNV": "PNV", "EAJ/PNV": "PNV", "ASG": "ASG", "AHI": "AHI", "UPN": "UPN-PP"}
+
+
+def senate_by_constituency(senate_page: str) -> dict[str, dict[str, int]]:
+    """{constituency: {2023 list: senators}} from the members table: each senator's row belongs to the list named in it, or to the list cell still spanning it."""
+    result: dict[str, dict[str, int]] = {}
+    for table in re.finditer(r"\{\|[^\n]*\n(?:\|-\n)?!\s*Constituency.*?\n\|\}", senate_page, re.S):
+        name, left, current = None, 0, None
+        for row in re.split(r"\n\|-[^\n]*", table.group(0)):
+            found = re.search(r"\[\[[^\]|]+ \(Senate constituency\)\|([^\]]+)\]\]", row)
+            if found:
+                name = found.group(1)                              # (a list cell can span several islands, so what is left of it carries over)
+                result[name] = {}
+            if name is None or not re.search(r"\n\|(?:\{\{Ill|\[\[)(?![^\n]*''')", row):
+                continue                                                   # a header row: no senator in it
+            if left:
+                left -= 1
+            else:
+                cell = next((line for line in row.split("\n") if line.startswith("|") and "'''" in line), None)
+                if cell is None:
+                    raise ValueError(f"No list for a senator in {name}")
+                label = re.search(r"'''(.*?)'''", cell).group(1)
+                current = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", label)
+                left = int((re.search(r'rowspan="(\d+)"', cell) or [0, 1])[1]) - 1
+            result[name][current] = result[name].get(current, 0) + 1
+    return result
+
+
+def senate_provinces(senate_page: str, constituencies: dict) -> dict[str, dict[str, int]]:
+    """The 2023 seats of each of this year's Senate constituencies, keyed by this year's list names. Ibiza and Formentera, one constituency in 2023, are left out (not comparable)."""
+    table = senate_by_constituency(senate_page)
+    elected = sum(sum(seats.values()) for seats in table.values())
+    if elected != 208:
+        raise ValueError(f"The 2023 senators add up to {elected}, not 208")
+    by_name = {}
+    for ident, row in constituencies.items():
+        for part in row["name"].split("/"):
+            by_name[fold(part)] = ident
+    result = {}
+    for name, seats in table.items():
+        key = fold(name)
+        if key == "ibizaformentera":
+            continue
+        ident = by_name.get(NAMES.get(key, key)) or by_name.get(key)
+        if not ident or ident in result:
+            raise ValueError(f"2023 Senate constituency {name} does not match one of this year's")
+        row = {code: 0 for code in SENATE_LISTS}
+        for label, count in seats.items():
+            if label in ("PSOE", "PSC"):
+                code = ("PSOE" if key in CATALONIA + CANARIES else "PSOE - MÉS" if key == "mallorca" else "PSOE - MÉS MENORCA" if key == "menorca" else "SDP")
+            elif label in ("ERC", "EH Bildu", "IPLI"):
+                code = "ERC-EH BILDU" if key in CATALONIA else "EH BILDU-ERC"
+            else:
+                code = PLAIN.get(label)
+            if code is None:
+                raise ValueError(f"2023 Senate list {label} in {name} has no counterpart")
+            row[code] += count
+        if NAMES.get(key, key) == "navarra":
+            row["UPN-PP"] += row.pop("PP")
+        result[ident] = row
+    return result
+
+
+def build(pages: dict[str, str], provinces: dict, constituencies: dict) -> dict:
     table = constituency_seats(pages[PAGES[0]])
     election = pages[PAGES[1]]
     totals = {code: sum(row[code] for row in table.values()) for _, code in COLUMNS}
@@ -176,7 +245,7 @@ def build(pages: dict[str, str], provinces: dict) -> dict:
     return {
         "election": "23 July 2023", "sources": ["https://en.wikipedia.org/wiki/" + title.replace(" ", "_") for title in PAGES],
         "fetched": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "congress": {"national": congress, "provinces": result_provinces}, "senate": {"national": senate},
+        "congress": {"national": congress, "provinces": result_provinces}, "senate": {"national": senate, "provinces": senate_provinces(pages[PAGES[2]], constituencies)},
     }
 
 
@@ -184,8 +253,8 @@ def main() -> None:
     pages = {title: fetch_wikitext(title) for title in PAGES}
     if not all(pages.values()):
         raise SystemExit("A source page could not be read")
-    provinces = json.loads((DATA / "spain_election_results.json").read_text(encoding="utf-8"))["congress"]["provinces"]
-    data = build(pages, provinces)
+    results = json.loads((DATA / "spain_election_results.json").read_text(encoding="utf-8"))
+    data = build(pages, results["congress"]["provinces"], results["senate"]["constituencies"])
     atomic_write_json(OUT, data)
     print("Congress", data["congress"]["national"])
     print("Senate", data["senate"]["national"])

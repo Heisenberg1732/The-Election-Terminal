@@ -25,3 +25,15 @@ def test_every_province_is_compared_and_lists_that_changed_shape_are_not_guessed
     assert navarre["UPN-PP"] == 2 and "PP" not in navarre
     madrid = next(previous[i] for i, p in provinces.items() if p["name"] == "Madrid")
     assert "F. AMPLIO" not in madrid and "PODEMOS" not in madrid      # Sumar's Madrid seats cannot be divided between this year's lists
+
+
+def test_senate_constituencies_are_compared_under_this_years_list_names():
+    previous = load("spain_previous_seats.json")["senate"]["provinces"]
+    constituencies = load("spain_election_results.json")["senate"]["constituencies"]
+    named = {row["name"]: previous.get(ident) for ident, row in constituencies.items()}
+    assert named["Madrid"]["PP"] == 3 and named["Madrid"]["SDP"] == 1
+    assert named["Barcelona"]["PSOE"] == 3 and named["Barcelona"]["ERC-EH BILDU"] == 1
+    assert named["Navarra"]["UPN-PP"] == 1 and named["Navarra"]["SDP"] == 3 and "PP" not in named["Navarra"]
+    assert named["Formentera"] is None
+    for ident, seats in previous.items():
+        assert sum(seats.values()) == constituencies[ident]["seats"], constituencies[ident]["name"]
