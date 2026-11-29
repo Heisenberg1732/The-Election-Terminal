@@ -311,8 +311,9 @@ The rules new work must keep; `tests/test_security.py` enforces most of them.
 
 ## Publishing to the live website (theelectionterminal.com)
 The site runs a separate copy on the owner's Windows server. **Changes here go live by themselves** (owner's decision, 2026-11-28): a scheduled
-task runs `scripts/auto_publish.py` every minute and publishes once program files have stayed unchanged for 1 minute and no assistant is working
-(Claude Code's hooks, `busy` markers, or an assistant task in progress).
+task runs `scripts/auto_publish.py`, which publishes once program files have stayed unchanged for 10 seconds and no assistant is working (Claude
+Code's hooks, `busy` markers, or an assistant task in progress). The owner wants changes live about a minute after the work ends: keep new tests that a
+publish runs (changed files under `tests/`, outside `tests/browser/`) quick -- a few seconds each file.
 - **Assume anything you save will be public within minutes of your finishing.** Never end a turn leaving the program half-changed or broken. If you
   must stop partway, or the owner wants to look first, pause it: `.venv\Scripts\python.exe scripts\auto_publish.py pause` (and `resume` when
   done), and tell the owner. Claude Code marks itself busy through hooks in `.claude/settings.local.json`; other tools use `busy`/`done` (AGENTS.md).

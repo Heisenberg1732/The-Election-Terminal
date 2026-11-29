@@ -169,7 +169,7 @@ def windows_health(root: Path, restarted: bool) -> bool:
             return False
         time.sleep(3)
     if restarted:
-        time.sleep(20)
+        time.sleep(10)
     return _answers() and (stops.stat().st_size if stops.exists() else 0) == before
 
 

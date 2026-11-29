@@ -3,8 +3,9 @@
 Read `CLAUDE.md` in this folder in full before making changes: its instructions apply to every coding assistant, not only Claude.
 
 ## Your changes go live automatically
-A scheduled task publishes this project to theelectionterminal.com about a minute after files stop changing (it waits while an assistant task is in
-progress, but still mark your work). So, for every task that edits files:
+A scheduled task publishes this project to theelectionterminal.com within about a minute of your work ending (it waits while an assistant task is in
+progress, but still mark your work, and run `done` as soon as you finish: the publish waits for it). Keep test files under `tests/` quick.
+So, for every task that edits files:
 
 1. **Before your first edit:** `.venv\Scripts\python.exe scripts\auto_publish.py busy assistant`
 2. Make the change and test it. Never leave the program half-changed or broken.
