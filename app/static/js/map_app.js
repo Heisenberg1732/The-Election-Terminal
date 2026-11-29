@@ -10238,7 +10238,7 @@ function spainPartyTitle(party, row) {
 // `previous`: the 2023 seats to compare with (the chamber's, or one constituency's). In a constituency (`constituency` true) every party holding a seat is a WINNER.
 function spainLiveRows(block, previous = null, constituency = false) {
   const rows = [...(block?.parties || [])];
-  // The chamber-wide list shows the projection (app/services/spain_projection.py): each party's projected seats, with the range the count could still move them through, and -- once the call
+  // The chamber-wide list shows the projection (app/services/spain_projection.py): each party's projected seats, and -- once the call
   // is made -- the party projected to finish with the most seats, and whether that is a majority.
   const projected = constituency ? null : block?.seatProjection;
   if (projected) rows.sort((a, b) => (projected.lists?.[b.abbrev]?.seats ?? b.seats ?? 0) - (projected.lists?.[a.abbrev]?.seats ?? a.seats ?? 0) || (b.votes || 0) - (a.votes || 0));
@@ -10250,8 +10250,7 @@ function spainLiveRows(block, previous = null, constituency = false) {
     const title = spainPartyTitle(p, row);
     const party = constituency && p.leader && p.name ? `<span class="spain-party-name">${escapeHtmlAttr(p.name.replace(/\s*\([^()]*\)$/, ""))}</span>` : "";
     const won = constituency && row.seats > 0;
-    const range = outlook && !projected.final && outlook.low !== outlook.high ? ` (${outlook.low}–${outlook.high})` : "";
-    const seats = row.seats == null ? "" : `${(outlook ? projected.final : block.pctCounted >= 100) ? "" : "~"}${parliamentSeatsPhrase(row.seats)}${range}`;
+    const seats = row.seats == null ? "" : `${(outlook ? projected.final : block.pctCounted >= 100) ? "" : "~"}${parliamentSeatsPhrase(row.seats)}`;
     const largest = called === row.abbrev ? `<span class="badge badge-winner" style="background:${color};color:${contrastTextColor(rgb)}">LARGEST PARTY</span>${governmentTypeBadgeHtml(seatGovernmentKind(outlook, projected), color)}` : "";
     return parliamentPartyRowHtml({ color, photoHtml: partyColorPhotoHtml(p.photo, color),
       label: escapeHtmlAttr(title) + (won ? spainWinnerBadge(color) : "") + largest + party, votes: row.votes, pct: row.votePct,
