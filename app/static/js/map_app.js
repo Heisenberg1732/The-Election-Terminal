@@ -12762,6 +12762,40 @@ function showAustraliaDistrictDetail(id) {
 }
 
 
+function vicSeatChanges(res) {
+  const previous = res.previous?.seats || {};
+  const previousDistricts = res.previous?.districts || {};
+  const fullBaseline = Object.values(previous).reduce((sum, n) => sum + n, 0) === res.election.seats;
+  const changes = new Map();
+  const seats = res.election.final ? res.seats : res.projectedSeats;
+  for (const [id, party] of Object.entries(res.parties)) {
+    // An absent entry means zero only in a complete baseline, or when the
+    // source explicitly identifies a new party. Missing history is unknown.
+    if (Number.isInteger(previous[id]) || fullBaseline || party.newParty === true) {
+      changes.set(id, res.election.final ? (seats?.[id] || 0) - (previous[id] || 0) : 0);
+    }
+  }
+  if (res.election.final) return changes;
+  for (const [id, district] of Object.entries(res.districts || {})) {
+    const winner = district.calledWinner || district.winner;
+    if (!winner) continue;
+    const before = previousDistricts[id]?.winner?.partyId;
+    const after = winner.partyId;
+    if (!before) {
+      // A verified zero-seat/new party gains every seat it wins, even when
+      // the old district winner is missing. Otherwise omit the comparison.
+      if (changes.has(after) && (previous[after] === 0 || (fullBaseline && !(after in previous)) || res.parties[after]?.newParty === true)) {
+        changes.set(after, changes.get(after) + 1);
+      } else changes.delete(after);
+      continue;
+    }
+    if (before === after) continue;
+    if (changes.has(after)) changes.set(after, changes.get(after) + 1);
+    if (changes.has(before)) changes.set(before, changes.get(before) - 1);
+  }
+  return changes;
+}
+
 function renderAustraliaSidebar() {
   const el = document.getElementById("australia-candidate-list");
   const cur = australiaCurrent();
@@ -12771,6 +12805,7 @@ function renderAustraliaSidebar() {
   const hasResults = ausIsLive(res) || e.final;
   const firstPrefs = new Map((res.firstPrefs || []).map((p) => [p.partyId, p]));
   const previousSeats = res.previous?.seats || {};
+  const seatChanges = australiaCode === "VIC" && hasResults ? vicSeatChanges(res) : null;
   const seatCounts = res.projectedSeats && Object.keys(res.projectedSeats).length ? res.projectedSeats : res.seats;
   const projectedCount = Object.values(res.projectedSeats || {}).reduce((sum, n) => sum + n, 0);
   const parties = Object.entries(res.parties).map(([id, party]) => ({
@@ -12778,7 +12813,7 @@ function renderAustraliaSidebar() {
     seats: hasResults && seatCounts ? seatCounts[id] || 0 : null,
     votes: firstPrefs.get(id)?.votes ?? null,
     pct: firstPrefs.get(id)?.pct ?? null,
-  })).filter(p => !hasResults || (p.votes || 0) > 0 || (p.seats || 0) > 0).sort((a, b) =>
+  })).filter(p => !hasResults || (p.votes || 0) > 0 || (p.seats || 0) > 0 || seatChanges?.get(p.id)).sort((a, b) =>
     (australiaCode === "VIC" && hasResults ? ausVoteOrder(a, b)
       : (b.seats ?? previousSeats[b.id] ?? 0) - (a.seats ?? previousSeats[a.id] ?? 0) || (b.votes || 0) - (a.votes || 0))
     || a.name.localeCompare(b.name));
@@ -12797,7 +12832,9 @@ function renderAustraliaSidebar() {
       rowStyle: isLargest ? ` style="--winner-bg: rgba(${rgb.join(",")}, 0.15); --winner-border: rgba(${rgb.join(",")}, 0.55);"` : "",
       votes: party.votes, pct: party.pct,
       seatsText: party.seats == null ? "" : `${!e.final && projectedCount > (e.declaredSeats || 0) ? "~" : ""}${parliamentSeatsPhrase(party.seats)}`,
-      changeHtml: e.final && res.previous?.seats ? parliamentChangeSinceLast(party.seats, previousSeats[party.id]) : "",
+      changeHtml: seatChanges
+        ? (seatChanges.get(party.id) === 0 && party.seats === 0 ? "" : parliamentSeatChangeHtml({ seatChange: seatChanges.get(party.id) }, "line"))
+        : e.final && res.previous?.seats ? parliamentChangeSinceLast(party.seats, previousSeats[party.id]) : "",
     });
   }).join("");
   const heading = hasResults ? "State Results" : parties.some((p) => p.leader) ? "Party Leaders" : "Parties";
