@@ -1,8 +1,8 @@
-// Phones and tablets (layout rules: static/css/mobile.css). Does nothing in a desktop-sized window.
+// Phones and tablets, used sideways (layout rules: static/css/mobile.css). Does nothing in a desktop window.
 // 1. The top bar can wrap onto a second row on a narrow screen: the page below is offset by its real height, not the desktop's fixed one.
-// 2. When the map's box changes size without a window resize (the top bar re-wrapping, a sidebar layout appearing), the map is redrawn to fit.
+// 2. When the map's box changes size without a window resize (a sidebar layout or the seat-balance strip appearing), the map is redrawn to fit.
 (function () {
-  const compact = window.matchMedia("(max-width: 700px), (max-width: 1366px) and (pointer: coarse)");
+  const compact = window.matchMedia("(max-width: 1366px) and (pointer: coarse)");
   const topbar = document.getElementById("topbar");
   if (!topbar || typeof ResizeObserver !== "function") return;
   const root = document.documentElement;
@@ -50,8 +50,27 @@
   }
   new ResizeObserver(() => { clearTimeout(timer); timer = setTimeout(fitMap, 450); }).observe(map);
 
-  // 3. Held upright, a county's (or region's) own results are below the map: when a tap on the map fills them in, scroll just far enough that they show.
-  const stacked = window.matchMedia("(max-width: 700px), (max-width: 1100px) and (pointer: coarse) and (orientation: portrait)");
+  // 3. Inset boxes and seat tables (#map-widget-layer) ride on a desktop-sized map, which has room around the country. Here they would cover it, so they
+  //    go to the foot of the left sidebar instead (laid out by "#compact-widgets" in mobile.css), and go back if the window stops being a small one.
+  const layer = document.getElementById("map-widget-layer");
+  const sidebar = document.getElementById("race-selector");
+  if (layer && sidebar) {
+    const tray = document.createElement("div");
+    tray.id = "compact-widgets";
+    const placeWidgets = () => {
+      if (compact.matches) {
+        tray.append(...layer.children);
+        sidebar.appendChild(tray);
+      } else if (tray.isConnected) {
+        layer.append(...tray.children);
+        tray.remove();
+      }
+    };
+    compact.addEventListener("change", placeWidgets);
+    placeWidgets();
+  }
+
+  // 4. A county's (or region's) own results are lower down in the left sidebar: when a tap on the map fills them in, scroll the sidebar so they show.
   const detailPanels = () => [...document.querySelectorAll('#race-selector [id$="-detail-panel"]')];
   const shownText = (panel) => (panel.offsetParent ? panel.textContent.trim() : "");
   map.addEventListener("click", (event) => {
@@ -60,11 +79,8 @@
     setTimeout(() => {
       const filled = detailPanels().find((panel) => shownText(panel).length > 20 && shownText(panel) !== before.get(panel));
       if (!filled) return;
-      // Upright, the page scrolls; sideways, the left sidebar does.
-      const scroller = document.querySelector(stacked.matches ? "main" : "#race-selector");
       const top = filled.getBoundingClientRect().top;
-      const target = stacked.matches ? window.innerHeight * 0.45 : scroller.getBoundingClientRect().top + 8;
-      if (top > window.innerHeight * 0.6) scroller.scrollBy({ top: top - target, behavior: "smooth" });
+      if (top > window.innerHeight * 0.6) sidebar.scrollBy({ top: top - sidebar.getBoundingClientRect().top - 8, behavior: "smooth" });
     }, 900);
   }, true);
 })();

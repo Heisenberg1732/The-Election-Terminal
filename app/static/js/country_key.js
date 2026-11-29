@@ -113,7 +113,9 @@
       // Votes Left: shades of yellow by the estimated vote still to come from the sections TSE has not totalised (see brazilStateColor).
       ? [{ label: "Votes still to count in each state (approx.)", cap: brazilVotesLeftCap(), color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count" }]
       : fromColorMap(BRAZIL_PARTY_COLORS)),
-    spain: () => partiesOf(spainResults && spainResults[spainOffice === "SENATE" ? "senate" : "congress"]).map(p => ({label: p.abbrev, color: spainPartyPresentation(p).color || NO_RESULT_COLOR})),
+    spain: () => countyColorMode === "VOTES_LEFT"
+      ? [{ label: "Votes still to count in each constituency (approx.)", cap: spainVotesLeftCap(), color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count" }]
+      : partiesOf(spainResults && spainResults[spainOffice === "SENATE" ? "senate" : "congress"]).map(p => ({label: p.abbrev, color: spainPartyPresentation(p).color || NO_RESULT_COLOR})),
     iceland: () => [{ label: "Yes", color: PARTY_COLORS.YES }, { label: "No", color: PARTY_COLORS.NO }],
     // Upcoming elections (no votes yet, every shape "election not held yet"): the colours listed are the ones results will
     // use, so the key is already right when they start to arrive.

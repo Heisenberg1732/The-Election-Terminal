@@ -10171,6 +10171,7 @@ function fetchSpainResults(force = false) {
 fetchSpainResults();
 
 let spainSelectedResult = null;
+let spainDetailDrawn = "";
 function spainResultBlock(id = null, senate = spainOffice === "SENATE") {
   const chamber = spainResults && spainResults[senate ? "senate" : "congress"];
   return id ? chamber?.[senate ? "constituencies" : "provinces"]?.[id] : chamber;
@@ -10179,46 +10180,120 @@ function spainPartyPresentation(row) {
   const fold = value => String(value || "").toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
   const aliases = new Set([fold(row.abbrev), fold(row.sourceName)]);
   const choices = [...(spainCandidacies?.candidacies || []), ...(spainOutgoing?.parties || [])];
-  return choices.find(p => aliases.has(fold(p.abbrev)) || aliases.has(fold(p.name))) ||
-    { name: row.sourceName || row.abbrev, abbrev: row.abbrev, color: NO_RESULT_COLOR };
+  const matches = choices.filter(p => aliases.has(fold(p.abbrev)) || aliases.has(fold(p.name)));
+  const found = matches[0] || { name: row.sourceName || row.abbrev, abbrev: row.abbrev, color: NO_RESULT_COLOR };
+  // The candidacy table leaves some lists grey: take the colour another entry gives that party, or that of the party leading the joint list.
+  const coloured = (list) => list.find(p => p.color && p.color !== NO_RESULT_COLOR && p.color.toUpperCase() !== "#9AA0A6");
+  const stand = fold({ "UPN-PP": "UPN", "SDP": "PSOE", "PNV": "EAJ/PNV", "F. AMPLIO": "FA", "EH BILDU-ERC": "EH Bildu", "PSOE - MÉS": "PSOE", "PSOE - ARA EIVISSA": "PSOE" }[row.abbrev]);
+  const colour = coloured(matches) || (stand && coloured(choices.filter(p => fold(p.abbrev) === stand)));
+  return colour && colour !== found ? { ...found, color: colour.color } : found;
 }
 function spainHasReturns(block) {
   return !!block && ((block.votes || 0) > 0 || (block.reportedSeats || 0) > 0);
 }
-function spainLiveRows(block, candidate = false) {
-  return (block?.[candidate ? "candidates" : "parties"] || []).map(row => {
-    const p = spainPartyPresentation(row), color = p.color || NO_RESULT_COLOR;
-    const label = candidate ? `${row.name} (${row.abbrev})` : `${p.leader || p.name || row.abbrev} (${row.abbrev})`;
+// Seats each list held after the 23 July 2023 election, keyed as the results feed names the lists (ingestion/build_spain_previous_seats.py). A list with no
+// comparable 2023 figure is not in it, and then no gain or loss is shown for it.
+let spainPreviousSeats = null;
+function fetchSpainPreviousSeats() {
+  if (spainPreviousSeats) return Promise.resolve(spainPreviousSeats);
+  return fetch(staticDataUrl("spain_previous_seats.json"))
+    .then((r) => { if (!r.ok) throw new Error("Spain 2023 seats unavailable"); return r.json(); })
+    .then((data) => (spainPreviousSeats = data))
+    .catch(() => null);
+}
+fetchSpainPreviousSeats().then((data) => { if (data && activeCountryMap === "spain") repaintSpainResults(); });
+function spainSeatChangeHtml(row, previous) {
+  return row.seats != null && previous && Object.hasOwn(previous, row.abbrev) ? parliamentChangeSinceLast(row.seats, previous[row.abbrev]) : "";
+}
+// `previous`: the 2023 seats to compare with (the chamber's, or one Congress province's). In a constituency (`constituency` true) every list or senator holding a seat is a WINNER.
+function spainLiveRows(block, candidate = false, previous = null, constituency = false) {
+  const rows = [...(block?.[candidate ? "candidates" : "parties"] || [])];
+  // The chamber-wide Senate figures carry seats but no votes (voters pick individual senators): list by seats, and show no vote figures rather than zeros.
+  const seatsOnly = !candidate && rows.some(row => row.seats > 0) && rows.every(row => !row.votes);
+  if (seatsOnly) rows.sort((a, b) => b.seats - a.seats);
+  return rows.map(row => {
+    const p = spainPartyPresentation(row), color = p.color || NO_RESULT_COLOR, rgb = hexToRgb(color);
+    const title = candidate ? `${row.name} (${row.abbrev})` : `${p.leader || p.name || row.abbrev} (${row.abbrev})`;
+    const party = constituency && !candidate && p.leader && p.name ? `<span class="spain-party-name">${escapeHtmlAttr(p.name.replace(/\s*\([^()]*\)$/, ""))}</span>` : "";
+    const won = constituency && row.seats > 0;
+    const seats = row.seats == null ? "" : `${block.pctCounted >= 100 ? "" : "~"}${parliamentSeatsPhrase(row.seats)}`;
     return parliamentPartyRowHtml({ color, photoHtml: partyColorPhotoHtml(candidate ? null : p.photo, color),
-      label: escapeHtmlAttr(label), votes: row.votes, pct: row.votePct,
-      seatsText: !candidate && row.seats != null ? `~${row.seats} seats` : "", share: row.votePct / 100 });
+      label: escapeHtmlAttr(title) + (won ? spainWinnerBadge(color) : "") + party, votes: seatsOnly ? null : row.votes, pct: seatsOnly ? null : row.votePct,
+      seatsText: candidate ? "" : seats, changeHtml: candidate ? "" : spainSeatChangeHtml(row, previous), share: row.votePct / 100,
+      rowClass: won ? " winner" : "", rowStyle: won ? ` style="--winner-bg: rgba(${rgb.join(",")}, 0.15); --winner-border: rgba(${rgb.join(",")}, 0.55);"` : "" });
   }).join("");
 }
+// Votes still to be counted: the source's own pending figure (Congress), otherwise estimated from the share counted so far (Senate, whose feed gives none).
+function spainVotesLeft(block) {
+  if (!block || block.pctCounted == null) return null;
+  if (block.votesLeft != null) return block.votesLeft;
+  if (block.pctCounted >= 100) return 0;
+  return block.pctCounted > 0 && block.votes > 0 ? Math.round(block.votes * (100 - block.pctCounted) / block.pctCounted) : null;
+}
+function spainVotesLeftCap(senate = spainOffice === "SENATE") {
+  const chamber = spainResults && spainResults[senate ? "senate" : "congress"];
+  return Math.max(0, ...Object.values((senate ? chamber?.constituencies : chamber?.provinces) || {}).map(b => (b.votes || 0) + (spainVotesLeft(b) || 0)));
+}
 function spainProgressHtml(block) {
-  return block?.pctCounted == null ? "" : countedBarHtml(block.pctCounted / 100,
-    `${block.pctCounted.toLocaleString("en-US", {maximumFractionDigits: 2})}% counted`);
+  if (block?.pctCounted == null) return "";
+  const left = spainVotesLeft(block);
+  return `${expectedVoteInHtml(block.pctCounted / 100, left)}`;
+}
+function spainTooltipProgressHtml(block) {
+  if (block?.pctCounted == null) return "";
+  const pct = block.pctCounted, left = spainVotesLeft(block);
+  const text = pct >= 100 ? "100" : (Math.floor(pct * 10) / 10).toFixed(1);
+  return (left == null ? "" : `<div class="tooltip-votes-left">~${left.toLocaleString("en-US")} votes left</div>`)
+    + `${reportingBarHtml(pct / 100, { tooltip: true })}<div class="tooltip-reporting">${text}% Expected Vote In</div>`;
+}
+function spainWinnerBadge(color) {
+  return ` <span class="badge badge-winner" style="background:${color};color:${contrastTextColor(hexToRgb(color))}">WINNER</span>`;
 }
 function spainResultColor(props, senate = spainOffice === "SENATE") {
   const block = spainResultBlock(props.id, senate);
-  if (!spainHasReturns(block) || countyColorMode === "VOTES_LEFT") return NO_RESULT_COLOR;
+  if (countyColorMode === "VOTES_LEFT") {
+    const left = spainVotesLeft(block);
+    return left == null ? NO_RESULT_COLOR : votesLeftCountShade(left, spainVotesLeftCap(senate));
+  }
+  if (!spainHasReturns(block)) return NO_RESULT_COLOR;
   const rows = [...(block[senate ? "candidates" : "parties"] || [])].sort((a,b) => b.votes-a.votes);
   if (!rows.length || !rows[0].votes || (rows[1] && rows[0].votes === rows[1].votes)) return NO_RESULT_COLOR;
   const color = spainPartyPresentation(rows[0]).color || NO_RESULT_COLOR;
   if (countyColorMode === "RAW") return color;
-  return marginTintCss(hexToRgb(color), Math.max(0, rows[0].votePct-(rows[1]?.votePct || 0))/100);
+  // Party Strength: the leading party's share minus the next party's (in the Senate, the next candidate from another party -- a party's own candidates sit side by side).
+  const next = senate ? rows.find(r => r.abbrev !== rows[0].abbrev) : rows[1];
+  return marginTintCss(hexToRgb(color), Math.max(0, rows[0].votePct-(next?.votePct || 0))/100);
 }
 function spainLiveTooltip(props, senate) {
   const block = spainResultBlock(props.id, senate);
   if (!spainHasReturns(block)) return null;
-  const rows = (block[senate ? "candidates" : "parties"] || []).slice(0,3).map(r =>
-    `${escapeHtmlAttr(senate ? r.name : r.abbrev)}: ${r.votes.toLocaleString("en-US")} — ${r.votePct.toFixed(2)}%`).join("<br>");
-  return `<strong>${escapeHtmlAttr(props.name)}</strong><br>${rows}${spainProgressHtml(block)}`;
+  // The three most-voted lists (in the Senate, people), with the seats each takes here; whoever holds a seat is a winner.
+  const rows = (block[senate ? "candidates" : "parties"] || []).slice(0, 3).map(r => {
+    const p = spainPartyPresentation(r), color = p.color || NO_RESULT_COLOR;
+    const title = senate ? `${r.name} (${r.abbrev})` : `${p.leader || p.name || r.abbrev} (${r.abbrev})`;
+    const seats = senate ? "" : ` · ${block.pctCounted >= 100 ? "" : "~"}${parliamentSeatsPhrase(r.seats || 0)}`;
+    return `<div class="tooltip-candidate">${partyColorPhotoHtml(senate ? null : p.photo, color)}${escapeHtmlAttr(title)}${r.seats > 0 ? spainWinnerBadge(color) : ""}: ${r.votes.toLocaleString("en-US")} - ${r.votePct.toFixed(2)}%${seats}</div>`;
+  }).join("");
+  const seats = senate ? props.seats : block.seatMagnitude;
+  return `<strong>${escapeHtmlAttr(props.name)}</strong>${seats ? `<div class="tooltip-more">${seats} seat${seats === 1 ? "" : "s"}</div>` : ""}${rows}${spainTooltipProgressHtml(block)}`;
 }
 function showSpainLiveDetail(props, senate) {
   spainSelectedResult = {props, senate};
   const block = spainResultBlock(props.id, senate), el = document.getElementById("spain-province-detail");
   if (!el || !spainHasReturns(block)) return false;
-  el.innerHTML = `<h4>${escapeHtmlAttr(props.name)}</h4><div class="candidate-list-scroll">${spainLiveRows(block,senate)}</div>${spainProgressHtml(block)}`;
+  const seats = senate ? props.seats : block.seatMagnitude;
+  const note = seats ? `<div class="spain-seat-count">${seats} seat${seats === 1 ? "" : "s"}</div>` : "";
+  const rows = spainLiveRows(block, senate, senate ? null : spainPreviousSeats?.congress.provinces[props.id], true);
+  const html = `<h4>${escapeHtmlAttr(props.name)}</h4>${note}<div class="candidate-list-scroll">${rows}</div>${spainProgressHtml(block)}`;
+  // The 30-second refresh redraws only when something changed, and keeps the reader's place in a long ballot.
+  if (spainDetailDrawn !== html || !el.querySelector(".candidate-row")) {
+    const sidebar = document.getElementById("race-selector");
+    const place = el.dataset.province === String(props.id) && sidebar ? sidebar.scrollTop : null;
+    el.innerHTML = html;
+    el.dataset.province = props.id;
+    spainDetailDrawn = html;
+    if (place != null) sidebar.scrollTop = place;
+  }
   return true;
 }
 function repaintSpainResults() {
@@ -10683,7 +10758,7 @@ function renderSpainNationalSummary() {
     const target = document.getElementById("spain-candidate-list");
     if (target) {
       const polling = target.querySelector("#spain-polling-block");
-      target.innerHTML = `<h3>${spainOffice === "SENATE" ? "Senate" : "Congress"}</h3><div class="candidate-list-scroll">${spainLiveRows(liveBlock)}</div>${spainProgressHtml(liveBlock)}`;
+      target.innerHTML = `<h3>${spainOffice === "SENATE" ? "Senate" : "Congress"}</h3><div class="candidate-list-scroll">${spainLiveRows(liveBlock, false, spainPreviousSeats?.[spainOffice === "SENATE" ? "senate" : "congress"].national)}</div>${spainProgressHtml(liveBlock)}`;
       if (spainOffice === "CONGRESS") {
         const block = polling || document.createElement("div");
         block.id = "spain-polling-block"; block.className = "country-polling-block";
@@ -10743,6 +10818,7 @@ function enterSpainFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "spain";
+  document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === countyColorMode));
   appLayout.classList.add("country-mode");
   appLayout.classList.add("spain-mode");
   appLayout.classList.add("spain-election-selected");
@@ -35365,7 +35441,9 @@ document.querySelectorAll("#color-mode-toggle button").forEach((btn) => {
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.remove("active"));
     btn.classList.add("active");
     countyColorMode = btn.dataset.mode;
-    if (mode === "country" && activeCountryMap === "colombia") {
+    if (mode === "country" && activeCountryMap === "spain") {
+      repaintSpainResults();
+    } else if (mode === "country" && activeCountryMap === "colombia") {
       if (colombiaGeojson) renderColombiaCountry(colombiaGeojson);
     } else if (mode === "country" && activeCountryMap === "uk") {
       // Senedd's own top (national) map, shown via #uk-office-toggle's third

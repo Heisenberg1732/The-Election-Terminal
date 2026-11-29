@@ -42,6 +42,57 @@ def projection_units(provinces: Mapping[str, Mapping], community_of: Mapping[str
     return units
 
 
+MINIMUM_COUNTED_PCT = 25.0      # below this a province's count is too early to say who is elected there
+
+
+def seat_chances(provinces: Mapping[str, Mapping], *, samples: int = 400, seed: int = 2026) -> dict[str, dict[str, list[float]]]:
+    """{province: {party id: [chance of at least 1 seat, at least 2, ...]}} for every province with at least MINIMUM_COUNTED_PCT counted. Spain's lists are closed, so a list's chance of
+    holding an n-th seat is its n-th candidate's chance of being elected. The final counts are drawn as in project_congress (uncounted vote valued from the province's own count pooled with its
+    autonomous community's, with shifts shared across provinces); a fully counted province is exact. The error sizes are the shared model's conservative defaults, not fitted to past elections."""
+    units, magnitude = [], {}
+    for key, p in provinces.items():
+        votes = {str(row["id"]): int(row["votes"]) for row in p.get("parties") or [] if row.get("votes") is not None}
+        pct = p.get("pctCounted")
+        if not p.get("seatMagnitude") or not pct or not sum(votes.values()):
+            continue
+        units.append(vote_projection.ProjectionUnit(key, str(p.get("community") or "ES"), votes, max(1, round(pct * 10)), 1000))
+        magnitude[key] = int(p["seatMagnitude"])
+    reported = [u.key for u in units if (provinces[u.key].get("pctCounted") or 0) >= MINIMUM_COUNTED_PCT]
+    if not reported:
+        return {}
+    exact = {u.key: u.counted for u in units if u.done >= u.total}
+    draws = [{u.key: dict(u.counted) for u in units}] if len(exact) == len(units) else vote_projection.sample_unit_votes(units, samples=samples, seed=seed)
+    held: dict[str, dict[str, list[int]]] = {key: {} for key in reported}
+    for draw in draws:
+        for key in reported:
+            votes = exact.get(key) or draw[key]
+            blank = int(provinces[key].get("blankBallots") or 0)
+            for party, seats in seat_projection.allocate(votes, sum(votes.values()) + blank, seats=magnitude[key], threshold=THRESHOLD).items():
+                tally = held[key].setdefault(party, [])
+                tally.extend([0] * (seats - len(tally)))
+                for index in range(seats):
+                    tally[index] += 1
+    return {key: {party: [round(n / len(draws), 3) for n in tally] for party, tally in parties.items() if tally} for key, parties in held.items()}
+
+
+def senate_chances(constituencies: Mapping[str, Mapping], *, samples: int = 400, seed: int = 2026) -> dict[str, dict[str, float]]:
+    """{constituency: {candidate id: chance of finishing among the seats}} for the Senate, where candidates are voted for by name and the most-voted win. Only constituencies with at least
+    MINIMUM_COUNTED_PCT counted and still counting (a finished count needs no model). Same draws and the same conservative error sizes as the Congress."""
+    result = {}
+    for key, c in constituencies.items():
+        votes = {str(row["candidateId"]): int(row["votes"]) for row in c.get("candidates") or [] if row.get("votes") is not None}
+        seats, pct = c.get("seats"), c.get("pctCounted")
+        if not seats or pct is None or not MINIMUM_COUNTED_PCT <= pct < 100 or not sum(votes.values()):
+            continue
+        draws = vote_projection.sample_unit_votes([vote_projection.ProjectionUnit(key, "ES", votes, round(pct * 10), 1000)], samples=samples, seed=seed)
+        held = {candidate: 0 for candidate in votes}
+        for draw in draws:
+            for candidate in sorted(draw[key], key=draw[key].get, reverse=True)[:int(seats)]:
+                held[candidate] += 1
+        result[key] = {candidate: round(n / len(draws), 3) for candidate, n in held.items() if n}
+    return result
+
+
 def project_congress(provinces: Mapping[str, Mapping], *, community_of: Mapping[str, str] | None = None, samples: int = 400, seed: int = 2026) -> dict | None:
     """{"final", "lists": {party: {seats, low, high, chanceMajority, chanceMost}}} for the whole Congress, or None when the projection cannot be made. Final (every mesa in every province
     counted) is the exact D'Hondt allocation of the counted votes, with no range."""
