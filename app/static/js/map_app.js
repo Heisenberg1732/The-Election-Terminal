@@ -10248,12 +10248,11 @@ function spainLiveRows(block, previous = null, constituency = false) {
     const row = outlook ? { ...source, seats: outlook.seats } : source;
     const p = spainPartyPresentation(row), color = p.color || NO_RESULT_COLOR, rgb = hexToRgb(color);
     const title = spainPartyTitle(p, row);
-    const party = constituency && p.leader && p.name ? `<span class="spain-party-name">${escapeHtmlAttr(p.name.replace(/\s*\([^()]*\)$/, ""))}</span>` : "";
     const won = constituency && row.seats > 0;
     const seats = row.seats == null ? "" : `${(outlook ? projected.final : block.pctCounted >= 100) ? "" : "~"}${parliamentSeatsPhrase(row.seats)}`;
     const largest = called === row.abbrev ? `<span class="badge badge-winner" style="background:${color};color:${contrastTextColor(rgb)}">LARGEST PARTY</span>${governmentTypeBadgeHtml(seatGovernmentKind(outlook, projected), color)}` : "";
     return parliamentPartyRowHtml({ color, photoHtml: partyColorPhotoHtml(p.photo, color),
-      label: escapeHtmlAttr(title) + (won ? spainWinnerBadge(color) : "") + largest + party, votes: row.votes, pct: row.votePct,
+      label: escapeHtmlAttr(title) + (won ? spainWinnerBadge(color) : "") + largest, votes: row.votes, pct: row.votePct,
       seatsText: seats, changeHtml: spainSeatChangeHtml(row, previous), share: row.votePct / 100,
       rowClass: won || largest ? " winner" : "", rowStyle: won || largest ? ` style="--winner-bg: rgba(${rgb.join(",")}, 0.15); --winner-border: rgba(${rgb.join(",")}, 0.55);"` : "" });
   }).join("");
