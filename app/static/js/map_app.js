@@ -12833,7 +12833,7 @@ function renderAustraliaSidebar() {
       votes: party.votes, pct: party.pct,
       seatsText: party.seats == null ? "" : `${!e.final && projectedCount > (e.declaredSeats || 0) ? "~" : ""}${parliamentSeatsPhrase(party.seats)}`,
       changeHtml: seatChanges
-        ? (seatChanges.get(party.id) === 0 && party.seats === 0 ? "" : parliamentSeatChangeHtml({ seatChange: seatChanges.get(party.id) }, "line"))
+        ? parliamentSeatChangeHtml({ seatChange: seatChanges.get(party.id) }, "line")
         : e.final && res.previous?.seats ? parliamentChangeSinceLast(party.seats, previousSeats[party.id]) : "",
     });
   }).join("");

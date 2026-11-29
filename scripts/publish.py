@@ -3,9 +3,10 @@
     .venv\\Scripts\\python.exe scripts\\publish.py --dry-run          what would change (changes nothing on the website)
     .venv\\Scripts\\python.exe scripts\\publish.py -m "what changed"  check, send to the server, restart if needed, then save to GitHub
 
-Steps: quick checks (code compiles, the program imports, security tests and changed tests pass, no keys in what goes to GitHub) -> the server is sent
-what changed (scripts/server/publish_server.py has the rules: live data on the server is never overwritten, the database never touched) -> the server
-checks the website is healthy and puts the old files back if not -> commit and push main to GitHub.
+Steps: the server is sent what changed (scripts/server/publish_server.py has the rules: live data on the server is never overwritten, the database
+never touched) while the quick checks run beside it (changed code compiles, the program imports, security tests and changed tests pass, no keys in
+what goes to GitHub) -> only when all checks pass does the server put the files in place -> it checks the website is healthy and puts the old files
+back if not -> commit and push main to GitHub.
 Options: --only PATH (publish part; no GitHub), --overwrite PATH (replace a file both sides changed), --restart, --no-github, --skip-checks.
 """
 from __future__ import annotations
@@ -23,6 +24,7 @@ import tarfile
 import tempfile
 import time
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime
 from pathlib import Path
 
@@ -69,40 +71,49 @@ def pending_files() -> list[str]:
 
 
 # ---------------------------------------------------------------------------------------------------------------------------------------------------------
-def checks(only: list[str]) -> None:
-    say("Checking...")
-    pending = pending_files()
-    for top in ("app", "ingestion", "scripts"):
-        for path in (ROOT / top).rglob("*.py"):
-            if "ak_raw" in path.parts or "__pycache__" in path.parts:
-                continue
+def check_code(pending: list[str]) -> str:
+    """Changed program files parse (files unchanged since the last publish were checked then)."""
+    changed = [f for f in pending if f.startswith(("app/", "ingestion/", "scripts/")) and "ak_raw/" not in f]
+    for name in changed:
+        if name.endswith(".py"):
             try:
-                compile(path.read_bytes(), str(path), "exec")
+                compile((ROOT / name).read_bytes(), name, "exec")
             except SyntaxError as exc:
-                raise Stop(f"Python error in {path.relative_to(ROOT)} line {exc.lineno}: {exc.msg}")
+                raise Stop(f"Python error in {name} line {exc.lineno}: {exc.msg}")
     node = shutil.which("node")
-    if node:
-        for path in sorted((ROOT / "app" / "static" / "js").glob("*.js")):
-            result = run([node, "--check", str(path)], timeout=60)
+    if not node:
+        return "changed Python compiles (node not found: JavaScript not checked)"
+    for name in changed:
+        if name.startswith("app/static/js/") and name.endswith(".js"):
+            result = run([node, "--check", str(ROOT / name)], timeout=60)
             if result.returncode != 0:
-                raise Stop(f"JavaScript error in {path.name}:\n{result.stderr.strip()[:800]}")
-    say("  code compiles" if node else "  Python compiles (node not found: JavaScript not checked)")
+                raise Stop(f"JavaScript error in {name}:\n{result.stderr.strip()[:800]}")
+    return "changed code compiles"
+
+
+def check_import() -> str:
     result = run([sys.executable, "-c", "import app.main"], timeout=180)
     if result.returncode != 0:
         raise Stop("the program does not import:\n" + result.stderr.strip()[-1500:])
-    say("  program imports")
+    return "program imports"
+
+
+def check_tests(pending: list[str]) -> str:
     tests = ["tests/test_security.py"] + [f for f in pending if re.fullmatch(r"tests/(?:[^/]+/)*test_[^/]+\.py", f) and not f.startswith("tests/browser/") and f != "tests/test_security.py"]
     for attempt in (1, 2):                       # a test that stalls once (a timing flaw, a busy laptop) gets one more run
         try:
-            result = run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", "-o", "faulthandler_timeout=240", *tests], timeout=300)
+            result = run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", "-o", "faulthandler_timeout=150", *tests], timeout=180)
             break
         except subprocess.TimeoutExpired:
             if attempt == 2:
-                raise Stop("the tests did not finish within 5 minutes, twice: " + " ".join(tests))
+                raise Stop("the tests did not finish within 3 minutes, twice: " + " ".join(tests))
             say("  the tests stalled; running them once more")
     if result.returncode != 0:
         raise Stop("tests failed:\n" + "\n".join(result.stdout.strip().splitlines()[-25:]))
-    say(f"  tests pass ({len(tests)} file(s): security and anything changed; not the full suite)")
+    return f"tests pass ({len(tests)} file(s): security and anything changed; not the full suite)"
+
+
+def check_secrets(pending: list[str]) -> str:
     secrets = []
     for env in ROOT.glob(".env*"):
         for line in env.read_text(encoding="utf-8", errors="replace").splitlines():
@@ -117,12 +128,27 @@ def checks(only: list[str]) -> None:
         found = [f"the value of {key}" for key, value in secrets if value in data] + [label for label, rx in SECRET_PATTERNS.items() if re.search(rx, data)]
         if found:
             raise Stop(f"possible secret in {name}: {', '.join(found)}")
-    say(f"  no keys found in {len(pending)} changed file(s)")
+    return f"no keys found in {len(pending)} changed file(s)"
+
+
+def check_packages() -> str:
+    result = run([sys.executable, "scripts/osv_scan.py", "constraints.txt"], timeout=300)
+    if result.returncode != 0 or "0 with unresolved advisories" not in result.stdout:
+        raise Stop("package security check:\n" + result.stdout.strip()[-1500:])
+    return "packages have no unresolved advisories"
+
+
+def checks() -> None:
+    """All the checks, side by side; the first failure stops the publish."""
+    started = time.time()
+    say("Checking...")
+    pending = pending_files()
+    jobs = [lambda: check_code(pending), check_import, lambda: check_tests(pending), lambda: check_secrets(pending)]
     if rules.PIP_FILES & set(pending):
-        result = run([sys.executable, "scripts/osv_scan.py", "constraints.txt"], timeout=300)
-        if result.returncode != 0 or "0 with unresolved advisories" not in result.stdout:
-            raise Stop("package security check:\n" + result.stdout.strip()[-1500:])
-        say("  packages have no unresolved advisories")
+        jobs.append(check_packages)
+    with ThreadPoolExecutor(len(jobs)) as pool:
+        for done in as_completed([pool.submit(job) for job in jobs]):
+            say(f"  [{time.time() - started:4.0f} s] {done.result()}")
 
 
 # ---------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -156,8 +182,13 @@ def ssh(command: str, timeout=900) -> str:
     return result.stdout
 
 
-def send(local: Path, remote_name: str) -> None:
-    result = run(["scp", "-q", "-o", "BatchMode=yes", "-o", "ConnectTimeout=25", str(local), f"{HOST}:{REMOTE}/{remote_name}"], timeout=1800)
+def send(*sources: Path) -> None:
+    """Copy files into the server's publish folder over one connection (the folder is made the first time)."""
+    command = ["scp", "-q", "-o", "BatchMode=yes", "-o", "ConnectTimeout=25", *map(str, sources), f"{HOST}:{REMOTE}/"]
+    result = run(command, timeout=1800)
+    if result.returncode != 0:
+        ssh("New-Item -ItemType Directory -Force -Path C:\\ElectionTerminal\\publish | Out-Null")
+        result = run(command, timeout=1800)
     if result.returncode != 0:
         raise Stop("copying to the server failed: " + result.stderr.strip()[-600:])
 
@@ -174,7 +205,7 @@ def apply_on_server(force_restart: bool) -> dict:
     """Apply the uploaded package. If the connection is lost on the way, the server finishes anyway and leaves its answer in a file: wait for that."""
     number = int(time.time())
     try:
-        return helper(f"apply C:\\ElectionTerminal\\publish\\inbox\\package.tar.gz --id {number}" + (" --restart" if force_restart else ""), timeout=600)
+        return helper(f"apply C:\\ElectionTerminal\\publish\\package.tar.gz --id {number}" + (" --restart" if force_restart else ""), timeout=600)
     except (Stop, subprocess.TimeoutExpired):
         say("  connection lost; asking the server what happened...")
     deadline = time.time() + 600
@@ -230,6 +261,8 @@ def main() -> int:
     only = [o.replace("\\", "/") for o in options.only]
     lock = ROOT / "scripts" / "logs" / "publish.lock"
     held = False
+    started = time.time()
+    background = ThreadPoolExecutor(1)
     try:
         if github and git("branch", "--show-current").strip() != "main":
             raise Stop("this project is not on the main branch")
@@ -243,18 +276,16 @@ def main() -> int:
             except FileExistsError:
                 raise Stop("another publish is already running")
         started_from = None if (options.dry_run or only) else auto_publish.fingerprint()
-        if not (options.dry_run or options.skip_checks):
-            checks(only)
-        say("Comparing with the server...")
         listing = inventory(only)
         listing.update(only=only, overwrite=[o.replace("\\", "/") for o in options.overwrite])
-        ssh("New-Item -ItemType Directory -Force -Path C:\\ElectionTerminal\\publish\\inbox | Out-Null")
+        # The checks run while the files are compared and uploaded; the server is told to use them only after every check has passed.
+        checking = None if (options.dry_run or options.skip_checks) else background.submit(checks)
+        say("Comparing with the server...")
         with tempfile.TemporaryDirectory() as scratch:
             work = Path(scratch)
-            send(ROOT / "scripts" / "server" / "publish_server.py", "publish_server.py")
             (work / "inventory.json").write_text(json.dumps(listing), encoding="utf-8")
-            send(work / "inventory.json", "inbox/inventory.json")
-            plan = helper("plan C:\\ElectionTerminal\\publish\\inbox\\inventory.json")
+            send(ROOT / "scripts" / "server" / "publish_server.py", work / "inventory.json")
+            plan = helper("plan C:\\ElectionTerminal\\publish\\inventory.json")
             describe(plan)
             if options.dry_run:
                 say("\nDry run: nothing was changed.")
@@ -274,15 +305,23 @@ def main() -> int:
                             raise Stop(f"{path} changed while publishing. Wait until the edits are finished, then publish again.")
                         info.size = len(data)
                         tar.addfile(info, io.BytesIO(data))
-                say(f"\nSending {package.stat().st_size / 1048576:.1f} MB...")
-                send(package, "inbox/package.tar.gz")
+                say(f"\n[{time.time() - started:4.0f} s] sending {package.stat().st_size / 1048576:.1f} MB...")
+                send(package)
+                if checking:
+                    checking.result()                  # raises here if a check failed: nothing has been changed on the server
+                for path, entry in plan["send"].items():
+                    if entry["sha"] and rules.Hasher(ROOT)(path) != entry["sha"]:
+                        raise Stop(f"{path} changed while publishing. Wait until the edits are finished, then publish again.")
                 result = apply_on_server(options.restart)
                 if not result["ok"]:
                     raise Stop(f"NOT published: {result['message']}. {result.get('rolled_back', '')}")
                 say(f"Server: {result['sent']} sent, {result['deleted']} removed, {'restarted' if result['restarted'] else 'no restart'}; website healthy")
+                say(f"[{time.time() - started:4.0f} s] live on the website")
                 for path in result["skipped"][:10]:
                     say(f"  skipped (the server rewrote it meanwhile): {path}")
             else:
+                if checking:
+                    checking.result()
                 say("\nThe server already has everything.")
         try:
             request = urllib.request.Request(SITE, headers={"User-Agent": "Mozilla/5.0 (publish check)"})
@@ -294,6 +333,7 @@ def main() -> int:
             save_to_github(options.message or f"Publish {datetime.now():%Y-%m-%d %H:%M}")
         if started_from:
             auto_publish.record_published(started_from)
+        say(f"[{time.time() - started:4.0f} s] finished")
         say("\nPublished.")
         return 0
     except Stop as problem:
@@ -303,6 +343,7 @@ def main() -> int:
         say(f"\nSTOPPED: a step took too long ({exc.cmd[0]}).")
         return 1
     finally:
+        background.shutdown(wait=True)                 # never leave checks running behind a finished publish
         if held:
             lock.unlink(missing_ok=True)
 

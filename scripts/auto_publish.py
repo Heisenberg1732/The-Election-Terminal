@@ -1,4 +1,5 @@
-"""Publishes program changes to the live website by itself. A scheduled task runs "run" once a minute (scripts/register_auto_publish.ps1).
+"""Publishes program changes to the live website by itself. A scheduled task starts "run" every minute (scripts/register_auto_publish.ps1); it then
+looks every few seconds until the next start, so work is picked up moments after it finishes.
 
 It publishes (scripts/publish.py, with all its checks and the server's automatic restore) only when
   * program files differ in content from what was last published,
@@ -33,7 +34,9 @@ BUSY = LOGS / "agent_busy"
 STATE = LOGS / "auto_publish_state.json"
 PAUSE = LOGS / "publish_pause"
 LOG = LOGS / "auto_publish.log"
-QUIET_SECONDS = 60
+QUIET_SECONDS = 10                    # after the files stop changing and no assistant is at work
+LOOK_EVERY_SECONDS = 4
+LOOK_FOR_SECONDS = 55                 # one run of the scheduled task; the next one takes over (and picks up edits to this file)
 BUSY_STALE_SECONDS = 45 * 60          # an assistant that stopped without saying so no longer blocks after this
 ASSISTANT_SESSIONS = Path.home() / ".assistant" / "sessions"
 ASSISTANT_CACHE = LOGS / "assistant_activity.json"
@@ -73,6 +76,33 @@ def fingerprint(root: Path = ROOT, cache: Path | None = None) -> str:
         total.update(f"{path}\0{hasher(path)}\n".encode("utf-8"))
     hasher.save()
     return total.hexdigest()
+
+
+def quick_look(root: Path = ROOT) -> int:
+    """Names, sizes and times of every file that could be a trigger: a few hundredths of a second. Only when it changes is the content read again."""
+    seen = []
+
+    def walk(folder, suffixes):
+        try:
+            entries = os.scandir(folder)
+        except FileNotFoundError:
+            return
+        with entries:
+            for entry in entries:
+                if entry.is_dir(follow_symlinks=False):
+                    if entry.name not in rules.SKIP_DIRS and entry.name != "logs":
+                        walk(entry.path, suffixes)
+                elif os.path.splitext(entry.name)[1].lower() in suffixes:
+                    stat = entry.stat()
+                    seen.append((entry.path, stat.st_size, stat.st_mtime_ns))
+
+    for top, suffixes in TRIGGER_ROOTS.items():
+        walk(os.path.join(root, top), suffixes)
+    for name in TRIGGER_FILES:
+        if (root / name).is_file():
+            stat = (root / name).stat()
+            seen.append((name, stat.st_size, stat.st_mtime_ns))
+    return hash(tuple(sorted(seen)))
 
 
 def read_state() -> dict:
@@ -241,13 +271,18 @@ def changed_summary() -> str:
     return ", ".join(names[:4]) + (f" and {len(names) - 4} more" if len(names) > 4 else "")
 
 
-def run_once() -> str:
+def run_once(memo: dict) -> str:
+    """One look; publishes if it is time. `memo` carries the last content fingerprint from look to look."""
     now = time.time()
-    current = fingerprint()
+    look = quick_look()
+    if memo.get("look") != look:
+        memo.update(look=look, current=fingerprint())
+    current = memo["current"]
     action, state = decide(now, current, read_state(), assistants_at_work(now), PAUSE.exists())
     write_state(state)
     if action != "publish":
         return action
+    began = time.time()
     summary = changed_summary()
     log(f"publishing: {summary}")
     environment = dict(os.environ, PYTHONIOENCODING="utf-8", GIT_TERMINAL_PROMPT="0", GCM_INTERACTIVE="never")
@@ -259,7 +294,7 @@ def run_once() -> str:
         output, code = result.stdout + result.stderr, result.returncode
     except subprocess.TimeoutExpired:
         output, code = "STOPPED: publishing took too long", 1
-    log("publish output:\n" + output.rstrip())
+    log(f"publish output (took {time.time() - began:.0f} s):\n" + output.rstrip())
     if code == 0:
         record_published(current)             # what was there when this publish began: anything edited since is published next
         notify("Website updated", summary)
@@ -298,8 +333,10 @@ def main(argv) -> int:
         PAUSE.unlink(missing_ok=True)
         print("Automatic publishing is on.")
     elif command == "run":
+        memo, until = {}, time.monotonic() + LOOK_FOR_SECONDS
         try:
-            run_once()
+            while run_once(memo) not in ("published", "failed") and time.monotonic() < until:
+                time.sleep(LOOK_EVERY_SECONDS)
         except Exception as exc:                  # a scheduled task has nowhere else to say it
             log(f"ERROR {type(exc).__name__}: {exc}")
             return 1

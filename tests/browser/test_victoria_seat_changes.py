@@ -33,6 +33,12 @@ def test_live_seat_changes_and_new_party_gains(browser, readonly_server):
         def row_for(party):
             return summary.locator('.candidate-row').filter(has_text=f'({party})')
 
+        # Zero-seat parties still get an explicit neutral change, including
+        # parties with substantial votes but no constituency calls yet.
+        for row in summary.locator('.candidate-row').all():
+            assert row.locator('.seat-change').count() == 1
+        if not data.get('projectedSeats', {}).get('ONP'):
+            expect(row_for('ONP').locator('.seat-change.flat')).to_have_text('±0 seats')
         for party, change in expected.items():
             arrow = row_for(party).locator('.seat-change')
             assert arrow.count() == 1
