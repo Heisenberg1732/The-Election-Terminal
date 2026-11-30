@@ -573,8 +573,10 @@ main { height: 100%; overflow-y: auto; }
    fills whatever shape ITS OWN #map actually is -- this rule lets the
    already-matching viewBox's default preserveAspectRatio scale/letterbox
    it correctly instead. */
-.app-svg { display: block; cursor: grab; width: 100%; height: 100%; }
-.app-svg:active { cursor: grabbing; }
+.app-svg { display: block; cursor: default; width: 100%; height: 100%; }
+/* The Mouse tool: an ordinary arrow everywhere on the map -- no grab hand over the background or while dragging it, and no pointing hand over shapes, tiles or the inset boxes and seat tables
+   that ride on the map. (A drawing tool covers the map with its own canvas and cursor.) */
+.app-svg *, #map-widget-layer, #map-widget-layer * { cursor: default !important; }
 
 /* Anchored to #map's own left/right edges (not the sidebar's), so each
    button tracks the actual left/right-sidebar boundary regardless of
