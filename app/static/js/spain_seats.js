@@ -1,13 +1,18 @@
 // Spain: one dot per seat over every constituency, in the party's colour, so the split of each multi-member constituency can be read straight off the map (Congress and Senate).
 // The seats are the count's own (the same figures as the constituency's hover and card), grouped by party, largest first; a seat not yet allocated is a hollow dot. The dots are part of the map:
 // they pan and zoom with it, and never take a hover or click from the shape underneath. Blocks that would overlap are nudged apart, with a thin line back to a constituency they leave.
-// Zooming in enlarges the constituencies much faster than the dots, so the shape underneath a crowded one (Madrid, Barcelona) comes into view.
+// Zooming in enlarges the constituencies much faster than the dots, so the shape underneath comes into view. A crowded constituency -- many seats (Madrid, Barcelona) or small and packed
+// together (the Basque provinces) -- also shrinks its dots as soon as the zoom starts, keeping its name readable.
 // Loaded after map_app.js, whose Spain layer and helpers it uses.
 
 // The last drawing of the main map, so a live refresh can redraw the dots on it.
 let spainSeatMap = null;                 // { features, path, width, height, left, right, d }
 const SPAIN_SEAT_ZOOM_GROWTH = 0.25;     // a dot's size on screen grows as zoom ^ this, while the map grows as the zoom itself
 const SPAIN_SEAT_READABLE_PX = 7;        // dots that start smaller than this (a small screen) first grow with the map until they reach it
+const SPAIN_SEAT_CROWDED_SHARE = 0.3;    // a block filling more than this of its constituency's width x height is crowded
+const SPAIN_SEAT_CROWDED_SHRINK = 0.65;  // ... and its dots are this much of the others' once zoomed, but never under SPAIN_SEAT_CROWDED_PX
+const SPAIN_SEAT_CROWDED_PX = 5.5;
+const SPAIN_SEAT_NAME_PX = 8;            // a crowded constituency's name stays at least this tall when zoomed
 
 // Room on the left of the map for the drawing tools, so no constituency (or its dots) sits under them. On a phone or tablet the tools are beside the map and none is needed.
 function spainMapLeft(pad) {
@@ -89,27 +94,37 @@ function spainSeparateBlocks(blocks, bounds) {
   }
 }
 
-// The middle of a constituency's largest piece (an island group's own middle can be open sea).
-function spainSeatAnchor(feature, path) {
+// A constituency's largest piece, and its middle (an island group's own middle can be open sea).
+function spainSeatPiece(feature, path) {
   const geometry = feature.geometry;
-  if (geometry.type !== "MultiPolygon") return path.centroid(feature);
+  if (geometry.type !== "MultiPolygon") return feature;
   const pieces = geometry.coordinates.map((coordinates) => ({ type: "Feature", geometry: { type: "Polygon", coordinates } }));
-  return path.centroid(pieces.reduce((best, piece) => (path.area(piece) > path.area(best) ? piece : best)));
+  return pieces.reduce((best, piece) => (path.area(piece) > path.area(best) ? piece : best));
+}
+function spainSeatAnchor(feature, path) {
+  return path.centroid(spainSeatPiece(feature, path));
 }
 
 // A block's size at zoom `k`, as a share of its size on the map as drawn (1 = growing with the map).
-function spainSeatScale(k, d) {
+function spainSeatScale(k, d, crowded) {
   if (k <= 1) return 1;
-  return Math.min(d * k, Math.max(d * k ** SPAIN_SEAT_ZOOM_GROWTH, SPAIN_SEAT_READABLE_PX)) / (d * k);
+  let dot = Math.min(d * k, Math.max(d * k ** SPAIN_SEAT_ZOOM_GROWTH, SPAIN_SEAT_READABLE_PX));            // a dot's size on screen
+  if (crowded) {
+    const small = Math.min(d * k, Math.max(dot * SPAIN_SEAT_CROWDED_SHRINK, SPAIN_SEAT_CROWDED_PX));
+    dot += (small - dot) * Math.min(1, (k - 1) / 0.5);                                                  // eased in over the first half step of zoom
+  }
+  return dot / (d * k);
 }
 
 // Sizes the blocks for the zoom (called as the map zooms). A block that was nudged off its constituency draws back towards it as it shrinks.
 function placeSpainSeatDots(k) {
   if (!spainSeatMap?.d) return;
-  const scale = spainSeatScale(k, spainSeatMap.d);
+  const font = spainSeatMap.d * 1.18;
   spainLayer.selectAll("g.spain-seat-block").each(function (b) {
+    const scale = spainSeatScale(k, spainSeatMap.d, b.crowded);
     const x = b.ax + (b.x - b.ax) * scale, y = b.ay + (b.y - b.ay) * scale;
     const g = d3.select(this);
+    g.select("text.spain-seat-name").style("font-size", `${b.crowded && k > 1 ? Math.max(font, SPAIN_SEAT_NAME_PX / (scale * k)) : font}px`);
     g.select("line.spain-seat-leader").attr("x2", x).attr("y2", y);
     g.select("g.spain-seat-body").attr("transform", `translate(${x},${y}) scale(${scale})`);
   });
@@ -134,7 +149,10 @@ function drawSpainSeatDots(features, path, width, height, left, right) {
     const name = named ? feature.properties.name : "";
     const [ax, ay] = spainSeatAnchor(feature, path);
     const labelHeight = name ? font * 1.15 : 0;
-    return { id: feature.id, feature, colours, grid, name, labelHeight, ax, ay, x: ax, y: ay, w: Math.max(grid.width, name.length * font * 0.62), h: grid.height + labelHeight };
+    const [[x0, y0], [x1, y1]] = path.bounds(spainSeatPiece(feature, path));
+    const w = Math.max(grid.width, name.length * font * 0.62), h = grid.height + labelHeight;
+    const crowded = w * h > SPAIN_SEAT_CROWDED_SHARE * (x1 - x0) * (y1 - y0);
+    return { id: feature.id, feature, colours, grid, name, labelHeight, crowded, ax, ay, x: ax, y: ay, w, h };
   }).filter(Boolean);
   spainSeparateBlocks(blocks, { left: left > 40 ? left - 8 : 4, top: 4, right, bottom: height - 4 });
   const layer = spainLayer.selectAll("g.spain-seat-layer").data([0]).join("g").attr("class", "spain-seat-layer");
@@ -153,8 +171,7 @@ function drawSpainSeatDots(features, path, width, height, left, right) {
     const moved = Math.abs(b.x - b.ax) > b.w / 2 + d || Math.abs(b.y - b.ay) > b.h / 2 + d;
     g.select("line.spain-seat-leader").style("display", moved ? null : "none").attr("x1", b.ax).attr("y1", b.ay);
     const body = g.select("g.spain-seat-body");
-    body.select("text.spain-seat-name").style("display", b.name ? null : "none").style("font-size", `${font}px`)
-      .attr("y", -b.h / 2 + font * 0.85).text(b.name);
+    body.select("text.spain-seat-name").style("display", b.name ? null : "none").attr("y", -b.h / 2 + font * 0.85).text(b.name);
     const grid = body.select("g.spain-seat-grid").attr("transform", `translate(0,${b.labelHeight / 2})`);
     spainDrawDots(grid, b.colours, b.grid.points, d);
   });
