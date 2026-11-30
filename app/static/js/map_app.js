@@ -1289,6 +1289,8 @@ const nzLayer = zoomLayer.append("g").attr("class", "nz-layer").style("display",
 // split Spanish law requires) is not built yet -- see spain-office-toggle
 // in map.html, deliberately disabled rather than silently missing.
 const spainLayer = zoomLayer.append("g").attr("class", "spain-layer").style("display", "none");
+// Taiwan's counties and cities (static/js/taiwan.js).
+const taiwanLayer = zoomLayer.append("g").attr("class", "taiwan-layer").style("display", "none");
 // Canada's own real 13-province/territory map -- entered by clicking
 // Canada on the world map (see enterCanadaFromWorld). Three real
 // provinces' own real elections layer on top of this plain shell, all
@@ -29306,6 +29308,9 @@ function backToWorldMap() {
     australiaLayer.style("display", "none");
     nzLayer.style("display", "none");
     spainLayer.style("display", "none");
+    taiwanLayer.style("display", "none");
+    appLayout.classList.remove("taiwan-mode", "taiwan-election-selected");
+    document.getElementById("taiwan-topbar-label")?.classList.add("hidden");
     canadaLayer.style("display", "none");
     canadaRidingLayer.style("display", "none");
     appLayout.classList.remove("country-mode");
@@ -35471,7 +35476,9 @@ document.querySelectorAll("#color-mode-toggle button").forEach((btn) => {
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.remove("active"));
     btn.classList.add("active");
     countyColorMode = btn.dataset.mode;
-    if (mode === "country" && activeCountryMap === "spain") {
+    if (mode === "country" && activeCountryMap === "taiwan") {
+      repaintTaiwan();
+    } else if (mode === "country" && activeCountryMap === "spain") {
       repaintSpainResults();
     } else if (mode === "country" && activeCountryMap === "colombia") {
       if (colombiaGeojson) renderColombiaCountry(colombiaGeojson);
@@ -37702,7 +37709,7 @@ function countryViewCurrent(key) {
 // Maps with inset maps whose default view and every election view share one layout: choosing an election only changes the shading, so nothing may move,
 // zoom or cross-fade (map_transitions.js fades the colours instead). A country added with insets draws its default view from its results renderer
 // (see renderPortugalSilhouette) and is listed here.
-const FIXED_LAYOUT_COUNTRY_MAPS = new Set(["peru", "colombia", "brazil", "portugal", "costarica", "elsalvador", "estonia", "bulgaria", "spain", "algeria", "denmark", "japan"]);
+const FIXED_LAYOUT_COUNTRY_MAPS = new Set(["peru", "colombia", "brazil", "portugal", "costarica", "elsalvador", "estonia", "bulgaria", "spain", "algeria", "denmark", "japan", "taiwan"]);
 function electionChoiceKeepsMap() {
   return !showingWorld && mode === "country" && FIXED_LAYOUT_COUNTRY_MAPS.has(activeCountryMap);
 }
@@ -38700,7 +38707,9 @@ function rerenderCurrentView() {
       }
       return;
     }
-    if (activeCountryMap === "spain") {
+    if (activeCountryMap === "taiwan") {
+      renderTaiwanCounties();
+    } else if (activeCountryMap === "spain") {
       if (spainView === "constituency" && currentSpainDrill) {
         fetchSpainMunicipalities(currentSpainDrill.provinceCode).then((geojson) => renderSpainMunicipalities(geojson));
       } else if (spainOffice === "SENATE") {

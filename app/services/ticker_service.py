@@ -381,7 +381,7 @@ COUNTRY_SCOPE_NAMES = {
     "uk": "United Kingdom", "hungary": "Hungary", "thailand": "Thailand", "nepal": "Nepal", "malta": "Malta",
     "denmark": "Denmark", "faroe": "Faroe Islands", "japan": "Japan", "barbados": "Barbados", "sweden": "Sweden",
     "russia": "Russia", "morocco": "Morocco", "algeria": "Algeria", "antigua": "Antigua and Barbuda",
-    "kazakhstan": "Kazakhstan", "israel": "Israel", "nz": "New Zealand", "germany": "Germany", "spain": "Spain",
+    "kazakhstan": "Kazakhstan", "israel": "Israel", "nz": "New Zealand", "germany": "Germany", "spain": "Spain", "taiwan": "Taiwan",
     "portugal": "Portugal", "iceland": "Iceland", "peru": "Peru", "colombia": "Colombia", "costarica": "Costa Rica",
     "brazil": "Brazil", "canada": "Canada", "serbia": "Serbia", "australia": "Australia", "france": "France", "italy": "Italy", "elsalvador": "El Salvador",
     "latvia": "Latvia", "bulgaria": "Bulgaria", "poland": "Poland", "slovakia": "Slovakia", "andorra": "Andorra", "slovenia": "Slovenia", "estonia": "Estonia", "mongolia": "Mongolia", "mexico": "Mexico", "uae": "United Arab Emirates", "greece": "Greece", "montenegro": "Montenegro", "fiji": "Fiji", "png": "Papua New Guinea", "angola": "Angola", "lesotho": "Lesotho", "finland": "Finland", "burundi": "Burundi", "libya": "Libya", "kenya": "Kenya", "argentina": "Argentina", "guatemala": "Guatemala", "palestine": "Palestine", "kyrgyzstan": "Kyrgyzstan", "timor": "Timor-Leste", "switzerland": "Switzerland",
