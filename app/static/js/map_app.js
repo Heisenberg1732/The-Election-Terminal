@@ -10207,6 +10207,8 @@ function spainResultBlock(id = null, senate = spainOffice === "SENATE") {
   const block = id ? chamber?.[senate ? "constituencies" : "provinces"]?.[id] : chamber;
   return senate && block ? spainSenateByParty(block, !id) : block;
 }
+// Seat holders the candidacy table leaves grey or almost white (a seat dot of that colour reads as an empty seat): Wikipedia's colour for each party or alliance.
+const SPAIN_PARTY_COLOURS = { "COMP-FV": "#E84D00", AA: "#24C87E", ASG: "#B61414", AHI: "#29AA4D", "PSOE-SUMAR": "#EF1C27" };
 function spainPartyPresentation(row) {
   const fold = value => String(value || "").toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
   const aliases = new Set([fold(row.abbrev), fold(row.sourceName)]);
@@ -10217,6 +10219,7 @@ function spainPartyPresentation(row) {
   const coloured = (list) => list.find(p => p.color && p.color !== NO_RESULT_COLOR && p.color.toUpperCase() !== "#9AA0A6");
   const stand = fold({ "UPN-PP": "UPN", "SDP": "PSOE", "PNV": "EAJ/PNV", "F. AMPLIO": "FA", "EH BILDU-ERC": "EH Bildu", "PSOE - MÉS": "PSOE", "PSOE - ARA EIVISSA": "PSOE" }[row.abbrev]);
   const colour = coloured(matches) || (stand && coloured(choices.filter(p => fold(p.abbrev) === stand)));
+  if (Object.hasOwn(SPAIN_PARTY_COLOURS, row.abbrev)) return { ...found, color: SPAIN_PARTY_COLOURS[row.abbrev] };
   return colour && colour !== found ? { ...found, color: colour.color } : found;
 }
 function spainHasReturns(block) {
@@ -10339,6 +10342,7 @@ function repaintSpainResults() {
     sel.attr("fill", d => d?.properties ? spainResultColor(d.properties) :
       spainResultColor({id:inset.id}, false));
   }
+  repaintSpainSeatDots(SPAIN_INSET_REGIONS.map((r) => r.svgId));
   renderSpainNationalSummary();
   if (spainSelectedResult && spainSelectedResult.senate === (spainOffice === "SENATE"))
     showSpainLiveDetail(spainSelectedResult.props, spainSelectedResult.senate);
@@ -10448,8 +10452,9 @@ function renderSpainProvinces(geojson) {
   // Extra right-side clearance so mainland Spain can never overlap
   // .spain-overseas-panel pinned to #map's top-right corner -- same
   // reasoning as Colombia's/Peru's own rightPad.
-  const rightPad = Math.max(pad, 170);
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - rightPad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
+  const rightPad = spainMapRight(pad);
+  const leftPad = spainMapLeft(pad);
+  const projection = d3.geoMercator().fitExtent([[leftPad, pad], [width - rightPad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
   const path = d3.geoPath(projection);
   // Unscoped "path" selector (not ".spain-province-path") for this join
   // -- same real, established-correct convention every other country's
@@ -10479,6 +10484,7 @@ function renderSpainProvinces(geojson) {
       enterSpainConstituency(d);
     });
   paths.exit().remove();
+  drawSpainSeatDots(mainFeatures, path, width, height, leftPad, width - rightPad);
   renderSpainInsets(geojson);
 }
 
@@ -10505,6 +10511,7 @@ function renderSpainRegionInset(svgId, regionId, geojson) {
     .attr("class", "spain-inset-path")
     .attr("d", path(feature))
     .attr("fill", spainResultColor(feature.properties, false));
+  drawSpainInsetSeatDots(svgSel, [feature], path);
 }
 
 function renderSpainInsets(geojson) {
@@ -10610,8 +10617,9 @@ function renderSpainSenate(geojson) {
   const insetGroups = new Set(SPAIN_INSET_REGIONS.map((r) => r.id));
   const mainFeatures = geojson.features.filter((f) => !insetGroups.has(f.properties.provinceId));
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const rightPad = Math.max(pad, 170);
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - rightPad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
+  const rightPad = spainMapRight(pad);
+  const leftPad = spainMapLeft(pad);
+  const projection = d3.geoMercator().fitExtent([[leftPad, pad], [width - rightPad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
   const path = d3.geoPath(projection);
   const paths = spainLayer.selectAll("path").data(mainFeatures, (d) => d.id);
   paths
@@ -10634,6 +10642,7 @@ function renderSpainSenate(geojson) {
     })
     .on("click", (event, d) => enterSpainConstituency(d));
   paths.exit().remove();
+  drawSpainSeatDots(mainFeatures, path, width, height, leftPad, width - rightPad);
   SPAIN_INSET_REGIONS.forEach((r) => renderSpainSenateInset(r.svgId, r.id, geojson));
 }
 
@@ -10672,6 +10681,7 @@ function renderSpainSenateInset(svgId, groupId, geojson) {
       event.stopPropagation();
       enterSpainConstituency(d);
     });
+  drawSpainInsetSeatDots(svgSel, features, path);
 }
 
 function switchSpainOffice() {
@@ -10727,6 +10737,7 @@ function spainDrillFeatures(geojson) {
 }
 
 function renderSpainMunicipalities(geojson) {
+  clearSpainSeatDots();
   const features = spainDrillFeatures(geojson);
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
