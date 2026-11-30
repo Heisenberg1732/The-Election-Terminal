@@ -38445,7 +38445,12 @@ function rerenderCurrentView() {
       return;
     }
     if (activeCountryMap === "uk") {
-      if (ukView === "constituency-detail" && currentUkConstituencyId) {
+      // The Senedd and the Scottish Parliament are drawn on their own layers: without these two branches a resize (or opening a sidebar) drew the plain UK outline over them.
+      if (appLayout.classList.contains("senedd-election-selected")) {
+        if (seneddConstituenciesGeojson) renderSeneddConstituencies(seneddConstituenciesGeojson);
+      } else if (appLayout.classList.contains("scotland-election-selected")) {
+        renderScotlandTopMap();
+      } else if (ukView === "constituency-detail" && currentUkConstituencyId) {
         renderUkConstituencyDetail(currentUkConstituencyId);
       } else if (appLayout.classList.contains("uk-byelection-selected")) {
         if (ukGeojson) renderUkConstituencies(ukGeojson);
