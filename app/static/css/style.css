@@ -873,6 +873,12 @@ main { height: 100%; overflow-y: auto; }
 .nz-electorate-path:hover { opacity: 0.85; }
 .spain-province-path:hover, .taiwan-county-path:hover, .taiwan-township-path:hover { opacity: 0.85; }
 .spain-municipality-path { stroke-width: 0.4px; }
+/* Spain's seat dots (static/js/spain_seats.js): part of the map, never in the way of a hover or click on the constituency underneath. */
+.spain-seat-layer { pointer-events: none; }
+.spain-seat-dot { stroke: #111; stroke-width: 0.7px; }
+.spain-seat-open { stroke-dasharray: 2 1.5; fill-opacity: 0.75; }
+.spain-seat-name { text-anchor: middle; font-weight: 700; fill: #111; stroke: rgba(255, 255, 255, 0.85); stroke-width: 2.6px; stroke-linejoin: round; paint-order: stroke; }
+.spain-seat-leader { stroke: #111; stroke-width: 0.8px; }
 .canada-province-path:hover { opacity: 0.85; }
 .canada-riding-path:hover { opacity: 0.85; }
 /* Japan's own constituency/block borders -- higher-contrast than every
