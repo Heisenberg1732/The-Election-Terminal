@@ -88,7 +88,7 @@
   #map > .back-to-world-btn { top: 4px; font-size: 0.68rem; line-height: 1.25; padding: 0.35rem 0.3rem; white-space: normal; }
   #map > .map-tools-panel { top: 2.9rem; }
   #map > .national-legend-panel, #map > .map-legends-stack, #map > .peru-legend, #map > .swing-key {
-    top: calc(2.9rem + 146px) !important; bottom: auto !important; max-height: calc(100% - 2.9rem - 146px - 5.2rem); overflow-y: auto; overscroll-behavior: contain; font-size: 0.68rem;
+    top: calc(2.9rem + 180px) !important; bottom: auto !important; max-height: calc(100% - 2.9rem - 180px - 5.2rem); overflow-y: auto; overscroll-behavior: contain; font-size: 0.68rem;
   }
   #map:has(> .map-tools-panel.collapsed) > :is(.national-legend-panel, .map-legends-stack, .peru-legend, .swing-key) { top: 5.4rem !important; max-height: calc(100% - 5.4rem - 5.2rem); }
   .app-layout.swing-map-mode > #map > .swing-key { top: 2.9rem !important; max-height: calc(100% - 2.9rem - 5.2rem); }
@@ -101,7 +101,7 @@
   #map .national-legend-note { font-size: 0.6rem; max-width: 100%; }
   #map > :is(.national-legend-panel, .map-legends-stack, .peru-legend, .swing-key) * { min-width: 0; overflow-wrap: anywhere; }
   /* Where two keys are up at once (Germany's state map), the second takes the lower part of the strip. */
-  #map:has(> #national-legend-panel:not(.hidden) ~ #country-key-panel:not(.hidden)) > #national-legend-panel { max-height: calc(100% - 2.9rem - 146px - 10.4rem) !important; }
+  #map:has(> #national-legend-panel:not(.hidden) ~ #country-key-panel:not(.hidden)) > #national-legend-panel { max-height: calc(100% - 2.9rem - 180px - 10.4rem) !important; }
   #map > #national-legend-panel:not(.hidden) ~ #country-key-panel:not(.hidden) { top: auto !important; bottom: 5.2rem !important; max-height: 4.8rem !important; }
   #map .margin-legend-panel, #map .cities-legend { max-width: 100% !important; font-size: inherit; }
   #map > .map-legends-stack { gap: 0.3rem; }

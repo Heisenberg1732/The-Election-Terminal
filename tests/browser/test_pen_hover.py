@@ -40,6 +40,25 @@ def test_stylus_hover_without_enter_shows_preview_and_does_not_edit_ink(browser,
         context.close()
 
 
+def test_one_tool_is_always_selected_and_only_the_mouse_button_returns_to_the_mouse(browser, server):
+    context = browser.new_context(viewport={"width": 1440, "height": 1000})
+    page = context.new_page()
+    try:
+        page.goto(server + "/?office=MARGIN_MAP", wait_until="domcontentloaded")
+        page.wait_for_function('nationalLayer.selectAll("path").size()>0')
+        selected = """()=>[[...document.querySelectorAll('.map-tool-btn.active, .map-tool-btn[aria-pressed="true"]')].map(b=>b.id),
+          document.getElementById('pen-canvas').classList.contains('active')]"""
+        assert page.evaluate(selected) == [["mouse-tool-btn"], False]
+        for tool in ("pen", "pen", "laser", "eraser", "eraser"):
+            page.locator(f"#{tool}-tool-btn").click()
+            assert page.evaluate(selected) == [[f"{tool}-tool-btn"], True]
+        page.locator("#mouse-tool-btn").click()
+        assert page.evaluate(selected) == [["mouse-tool-btn"], False]
+        assert page.evaluate("currentPenTool") is None
+    finally:
+        context.close()
+
+
 def test_stylus_hover_broadcasts_both_directions_without_losing_fullscreen(browser, server):
     dc = browser.new_context(viewport={"width": 1440, "height": 1000})
     cc = browser.new_context(viewport={"width": 1024, "height": 768}, has_touch=True, is_mobile=True)

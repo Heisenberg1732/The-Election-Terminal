@@ -1631,10 +1631,9 @@ const eraserToolBtn = document.getElementById("eraser-tool-btn");
 const penClearBtn = document.getElementById("pen-clear-btn");
 const penCursorDotEl = document.getElementById("pen-cursor-dot");
 const penCtx = penCanvasEl ? penCanvasEl.getContext("2d") : null;
-// Pen and Eraser are mutually exclusive -- null means neither is active
-// (canvas passes clicks through to the map underneath, same as before
-// this tool existed at all).
-let currentPenTool = null; // null | "pen" | "eraser"
+// Exactly one tool is always selected. null is the Mouse tool (the default): the canvas passes every click, hover and drag through to the
+// map underneath. The drawing tools hold the pointer until the Mouse button is clicked again.
+let currentPenTool = null; // null (mouse) | "pen" | "eraser" | "laser"
 let penDrawing = false;
 
 // Every real completed/in-progress pen stroke, as its own real ordered
@@ -1668,7 +1667,8 @@ const ERASER_HIT_WIDTH = 24;
 const ERASER_HIT_RADIUS = ERASER_HIT_WIDTH / 2 + PEN_LINE_WIDTH / 2;
 
 const laserToolBtn = document.getElementById("laser-tool-btn");
-const PEN_TOOL_BUTTONS = { pen: penToolBtn, eraser: eraserToolBtn, laser: laserToolBtn };
+const mouseToolBtn = document.getElementById("mouse-tool-btn");
+const PEN_TOOL_BUTTONS = { mouse: mouseToolBtn, pen: penToolBtn, eraser: eraserToolBtn, laser: laserToolBtn };
 
 // Laser pointer: a red dot that follows the pointer (no click needed) and leaves a short glowing trail that fades in under a second. It writes nothing into penStrokes, so it never
 // leaves a mark, is never erased, and is gone the moment the tool is switched off. Same screen-space canvas as the pen.
@@ -1944,17 +1944,16 @@ function hidePenCursor() {
 window.addEventListener("blur",hidePenCursor);
 document.addEventListener("visibilitychange",()=>{if(document.hidden)hidePenCursor();});
 
-// Pen and Eraser share one on/off lifecycle: clicking the already-active
-// tool's own button turns it off (back to "clicks pass through to the
-// map"), clicking the OTHER tool's button switches straight to it --
-// never both active together, same as any other single-selection tool
-// palette.
+// A single-selection palette: clicking a tool selects it, and clicking the selected one again changes nothing. Only the Mouse button gives the
+// pointer back to the map.
 function setActiveTool(tool) {
-  currentPenTool = currentPenTool === tool ? null : tool;
+  currentPenTool = tool === "mouse" ? null : tool;
   penCanvasEl.classList.toggle("active", currentPenTool !== null);
+  penDrawing = false;
+  eraserLastX = eraserLastY = null;
   for (const [name, btn] of Object.entries(PEN_TOOL_BUTTONS)) {
     if (!btn) continue;
-    const active = currentPenTool === name;
+    const active = name === (currentPenTool || "mouse");
     btn.classList.toggle("active", active);
     btn.setAttribute("aria-pressed", String(active));
   }
@@ -1967,11 +1966,12 @@ function setActiveTool(tool) {
     if (hadTrail) redrawPenCanvas();
   }
   // The palette only makes sense while actually drawing -- hidden for
-  // Eraser (nothing to color) and when neither tool is active.
+  // every tool but the pen.
   if (penColorRowEl) penColorRowEl.classList.toggle("hidden", currentPenTool !== "pen");
 }
 
 if (penCanvasEl && penCtx) {
+  if (mouseToolBtn) mouseToolBtn.addEventListener("click", () => setActiveTool("mouse"));
   if (penToolBtn) penToolBtn.addEventListener("click", () => setActiveTool("pen"));
   if (eraserToolBtn) eraserToolBtn.addEventListener("click", () => setActiveTool("eraser"));
   if (laserToolBtn) laserToolBtn.addEventListener("click", () => setActiveTool("laser"));
