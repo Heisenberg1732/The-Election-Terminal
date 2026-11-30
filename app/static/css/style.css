@@ -763,6 +763,7 @@ main { height: 100%; overflow-y: auto; }
 .australia-district-path,
 .nz-electorate-path,
 .taiwan-county-path,
+.taiwan-township-path,
 .spain-province-path,
 .canada-province-path {
   stroke: rgba(0, 0, 0, 0.5); stroke-width: 0.75px; vector-effect: non-scaling-stroke;
@@ -868,7 +869,7 @@ main { height: 100%; overflow-y: auto; }
 .serbia-kosovo-outline { fill: none; stroke: #1a1a2e; stroke-width: 1.8px; stroke-dasharray: 6 4; vector-effect: non-scaling-stroke; pointer-events: none; }
 .serbia-municipality-path.serbia-no-unit-path { cursor: default; }
 .nz-electorate-path:hover { opacity: 0.85; }
-.spain-province-path:hover, .taiwan-county-path:hover { opacity: 0.85; }
+.spain-province-path:hover, .taiwan-county-path:hover, .taiwan-township-path:hover { opacity: 0.85; }
 .spain-municipality-path { stroke-width: 0.4px; }
 .canada-province-path:hover { opacity: 0.85; }
 .canada-riding-path:hover { opacity: 0.85; }
@@ -2911,6 +2912,10 @@ body.us-2027-mode .polls-nav-link, body.us-2027-mode #nav-dropdown-polls { displ
 .app-layout.country-mode.taiwan-mode.taiwan-election-selected #taiwan-county-detail-panel { display: block; }
 .app-layout.country-mode.taiwan-mode.taiwan-election-selected #taiwan-candidate-list { display: block; }
 .taiwan-office { font-size: 0.75rem; color: #666; margin: -0.2rem 0 0.4rem; }
+/* Inside one county: its townships can be multiselected, and drawn as a map or a Tree Map. */
+.app-layout.country-mode.taiwan-mode.taiwan-constituency-selected #county-select-mode-toggle,
+.app-layout.country-mode.taiwan-mode.taiwan-constituency-selected #map-type-toggle { display: flex; }
+.app-layout.country-mode.taiwan-mode.taiwan-constituency-selected #county-select-mode-hotkeys { display: block; }
 /* Spain: Shade by (Party Strength / Flat / Votes Left), and the constituency card. */
 .app-layout.country-mode.spain-mode.spain-election-selected .color-mode-toggle { display: flex; }
 .app-layout.country-mode.spain-mode.spain-election-selected #color-mode-toggle [data-mode="VOTES_LEFT"] { display: inline-block; }
@@ -3497,6 +3502,7 @@ body.us-2027-mode .polls-nav-link, body.us-2027-mode #nav-dropdown-polls { displ
 .iceland-constituency-path.selected,
 .russia-subject-path.selected,
 .sweden-precinct-path.selected,
+.taiwan-township-path.selected,
 .nz-electorate-path.selected,
 .population-tile.selected .population-tile-fill {
   stroke: #1a1a2e;

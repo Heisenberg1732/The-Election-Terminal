@@ -9,7 +9,8 @@ Sources, all read live:
   - Party leaders: each party's Wikipedia infobox.
 
 The count is complete (every polling station is in the sheets); certification by the Commission was still to come when this was written, and recounts can change figures -- run again then.
-There is no live feed to poll: this is a finished count. Township/district rows exist in the sheets but are not drawn (the map is by county and city).
+There is no live feed to poll: this is a finished count. The sheets' township and city-district rows go to app/static/data/taiwan_township_results.json (the map's second level), each
+matched to its boundary by county and Chinese name.
 
 Usage: python -m ingestion.build_taiwan_local_results [downloaded-all.zip]
 """
@@ -31,6 +32,7 @@ from ingestion.atomic_write import atomic_write_json
 from ingestion.load_wikipedia_polls import fetch_wikitext
 
 OUT = Path(__file__).resolve().parents[1] / "app" / "static" / "data" / "taiwan_local_results.json"
+TOWNS_OUT = OUT.parent / "taiwan_township_results.json"
 HEADERS = {"User-Agent": "TheElectionTerminal/1.0 (public election results)"}
 DOWNLOAD = "https://vote.cec.gov.tw/home/assets/all.zip"
 SITE = "https://vote.cec.gov.tw/2026-local/zh-TW/indexP.html"
@@ -79,8 +81,13 @@ def read_sheet(book: bytes) -> dict:
         candidate["votes"] = total(districts, index)
         if candidate["votes"] != total(stations, index):
             raise ValueError(f"District and polling-station totals differ for {candidate['nameZh']}")
-    result = {"candidates": candidates, "valid": total(districts, column["有效票數"]), "invalid": total(districts, column["無效票數"]), "electorate": total(districts, column["選舉人"]),
-              "stations": len(stations)}
+    townships = [{"nameZh": str(row[0]).strip(), "votes": [number(row[3 + i]) for i in range(len(candidates))], "valid": number(row[column["有效票數"]]), "invalid": number(row[column["無效票數"]]),
+                  "electorate": number(row[column["選舉人"]])} for row in districts]
+    for township in townships:
+        if sum(township["votes"]) != township["valid"]:
+            raise ValueError(f"Candidate votes do not add up to the valid votes in {township['nameZh']}")
+    result = {"candidates": candidates, "townships": townships, "valid": total(districts, column["有效票數"]), "invalid": total(districts, column["無效票數"]),
+              "electorate": total(districts, column["選舉人"]), "stations": len(stations)}
     if result["valid"] != sum(c["votes"] for c in candidates):
         raise ValueError("Candidate votes do not add up to the sheet's valid votes")
     return result
@@ -225,6 +232,30 @@ def build(sheets: dict, tables: dict, previous: dict, party_leaders: dict, count
     }
 
 
+def build_townships(sheets: dict, data: dict, shapes: list) -> dict:
+    """{county code: [township results]}, candidates in that township's own vote order, each row matched to one boundary."""
+    plain_name = lambda text: text.replace("台", "臺")
+    by_name = {(f["properties"]["county"], plain_name(f["properties"]["nameZh"])): f for f in shapes}
+    counties, used = {}, set()
+    for code, sheet in sorted(sheets.items()):
+        by_zh = {c["nameZh"]: c for c in data["counties"][code]["candidates"]}
+        order = [by_zh[c["nameZh"]] for c in sheet["candidates"]]
+        rows = []
+        for township in sheet["townships"]:
+            feature = by_name.get((code, plain_name(township["nameZh"])))
+            if not feature or feature["id"] in used or not township["valid"]:
+                raise ValueError(f"Township {township['nameZh']} in {code} does not match one boundary")
+            used.add(feature["id"])
+            candidates = [{"name": c["name"], "party": c["party"], "color": c["color"], "votes": votes, "votePct": round(100 * votes / township["valid"], 2)} for c, votes in zip(order, township["votes"])]
+            rows.append({"id": feature["id"], "name": feature["properties"]["name"], "nameZh": township["nameZh"], "votes": township["valid"], "invalidVotes": township["invalid"],
+                         "electorate": township["electorate"], "turnoutPct": round(100 * (township["valid"] + township["invalid"]) / township["electorate"], 2),
+                         "pctCounted": 100, "votesLeft": 0, "candidates": sorted(candidates, key=lambda c: -c["votes"])})
+        counties[code] = rows
+    if len(used) != len(shapes):
+        raise ValueError(f"{len(shapes) - len(used)} townships have no result")
+    return {"meta": data["meta"], "counties": counties}
+
+
 def main(argv: list[str]) -> None:
     def get(address):
         response = requests.get(address, headers=HEADERS, timeout=90)
@@ -239,8 +270,12 @@ def main(argv: list[str]) -> None:
         content = response.content
     boundaries = json.loads((OUT.parent / "taiwan_counties.geojson").read_text(encoding="utf-8"))
     county_names = {f["id"]: f["properties"]["name"] for f in boundaries["features"]}
-    data = build(read_download(content), english_results(fetch_wikitext(PAGE)), previous_winners(get), leaders(), county_names, datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    sheets = read_download(content)
+    data = build(sheets, english_results(fetch_wikitext(PAGE)), previous_winners(get), leaders(), county_names, datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    townships = build_townships(sheets, data, json.loads((OUT.parent / "taiwan_townships.geojson").read_text(encoding="utf-8"))["features"])
     atomic_write_json(OUT, data)
+    atomic_write_json(TOWNS_OUT, townships)
+    print(f"{sum(len(rows) for rows in townships['counties'].values())} townships and districts")
     for p in data["parties"]:
         if p["seats"] or p["previousSeats"]:
             print(f"{p['code']:4} {p.get('leader', ''):18} seats {p['seats']:2} (2022: {p['previousSeats']:2}) votes {p['votes']:>10,} {p['votePct']}%")

@@ -31,6 +31,18 @@ def test_party_totals_are_the_counties_added_up_and_both_elections_fill_22_offic
         assert party["votes"] == sum(c["votes"] for c in rows) and party["seats"] == sum(c["winner"] for c in rows), code
 
 
+def test_townships_cover_every_county_and_add_up_to_it():
+    results = load("taiwan_local_results.json")["counties"]
+    townships = load("taiwan_township_results.json")["counties"]
+    shapes = {f["id"]: f["properties"]["county"] for f in load("taiwan_townships.geojson")["features"]}
+    assert set(townships) == set(results) and sum(len(rows) for rows in townships.values()) == len(shapes) == 368
+    for code, rows in townships.items():
+        assert all(shapes[row["id"]] == code for row in rows)
+        for candidate in results[code]["candidates"]:
+            assert candidate["votes"] == sum(c["votes"] for row in rows for c in row["candidates"] if c["name"] == candidate["name"]), (code, candidate["name"])
+        assert results[code]["votes"] == sum(row["votes"] for row in rows)
+
+
 def test_english_names_match_by_votes_and_by_party_only_when_unambiguous():
     sheet = {"candidates": [{"partyZh": "民主進步黨", "votes": 10}, {"partyZh": "中國國民黨", "votes": 7}]}
     tables = {"Somewhere County": [("A", "Democratic Progressive Party", 10), ("B", "Kuomintang", 7)]}

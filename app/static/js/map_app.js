@@ -518,6 +518,7 @@ function countyNoun(stateFips, { plural = false, capitalize = false } = {}) {
     // Sweden's 29 valkretsar -- see swedenPrecinctsLayer's own section
     // header comment.
     : mode === "country" && activeCountryMap === "sweden" ? { singular: "precinct", plural: "precincts" }
+    : mode === "country" && activeCountryMap === "taiwan" ? taiwanSubdivisionNoun()
     // Real Israeli term for these real 6 geographic units (Machozot) --
     // see app/services/israel_client.py's own module docstring.
     : mode === "country" && activeCountryMap === "israel" ? { singular: "district", plural: "districts" }
@@ -1291,6 +1292,7 @@ const nzLayer = zoomLayer.append("g").attr("class", "nz-layer").style("display",
 const spainLayer = zoomLayer.append("g").attr("class", "spain-layer").style("display", "none");
 // Taiwan's counties and cities (static/js/taiwan.js).
 const taiwanLayer = zoomLayer.append("g").attr("class", "taiwan-layer").style("display", "none");
+const taiwanTownshipLayer = zoomLayer.append("g").attr("class", "taiwan-township-layer").style("display", "none");          // one county's townships and districts
 // Canada's own real 13-province/territory map -- entered by clicking
 // Canada on the world map (see enterCanadaFromWorld). Three real
 // provinces' own real elections layer on top of this plain shell, all
@@ -29309,7 +29311,9 @@ function backToWorldMap() {
     nzLayer.style("display", "none");
     spainLayer.style("display", "none");
     taiwanLayer.style("display", "none");
-    appLayout.classList.remove("taiwan-mode", "taiwan-election-selected");
+    taiwanTownshipLayer.style("display", "none").selectAll("*").remove();
+    clearConstituencySummary("taiwan");
+    appLayout.classList.remove("taiwan-mode", "taiwan-election-selected", "taiwan-constituency-selected");
     document.getElementById("taiwan-topbar-label")?.classList.add("hidden");
     canadaLayer.style("display", "none");
     canadaRidingLayer.style("display", "none");
@@ -33914,6 +33918,11 @@ function applySelectedCountyHighlight() {
     canadaRidingLayer.selectAll("path.canada-riding-path").classed("selected", (d) => selectedCountyFips.has(d.properties.id));
     populationTileLayer.selectAll("g.population-tile").classed("selected", (d) => selectedCountyFips.has(d.data.id));
   }
+  // Taiwan's townships and districts inside one county (static/js/taiwan.js), as shapes or Tree Map tiles
+  if (appLayout.classList.contains("taiwan-constituency-selected")) {
+    taiwanTownshipLayer.selectAll("path.taiwan-township-path").classed("selected", (d) => selectedCountyFips.has(d.id));
+    populationTileLayer.selectAll("g.population-tile").classed("selected", (d) => selectedCountyFips.has(d.data.id));
+  }
   // Peru's own departments share this exact selection mechanism (see
   // renderPeruCountry) -- selectedCountyFips holds a department's real
   // geojson `id` (e.g. "PE-PUN") here instead of a US county fips, but
@@ -34123,6 +34132,11 @@ function renderMultiselectSummary() {
 
   if (!selected.length) {
     multiselectTotalsEl.innerHTML = `<p class="hint">Click ${nounPlural} on the map to add them.</p>`;
+    return;
+  }
+
+  if (mode === "country" && activeCountryMap === "taiwan") {
+    multiselectTotalsEl.innerHTML = taiwanMultiselectHtml(selected);          // (its own party colours and rows)
     return;
   }
 
@@ -35727,6 +35741,8 @@ document.querySelectorAll("#map-type-toggle button").forEach((btn) => {
       renderJapanTopMap();
     } else if (mode === "country" && activeCountryMap === "sweden" && swedenView === "valkretsar") {
       if (swedenGeojson) renderSwedenValkretsar(swedenGeojson);
+    } else if (mode === "country" && activeCountryMap === "taiwan" && taiwanView === "county") {
+      renderTaiwanTownships();
     } else {
       rerenderCurrentCountyView();
     }
@@ -37663,6 +37679,10 @@ backButton.addEventListener("click", () => {
     backToSpainTopMap();
     return;
   }
+  if (mode === "country" && activeCountryMap === "taiwan" && taiwanView === "county") {
+    backToTaiwanCounties();
+    return;
+  }
   if (mode === "country" && activeCountryMap === "latvia" && latviaView === "constituency-detail") {
     backToLatviaConstituencyMap();
     return;
@@ -38708,7 +38728,7 @@ function rerenderCurrentView() {
       return;
     }
     if (activeCountryMap === "taiwan") {
-      renderTaiwanCounties();
+      renderTaiwanMap();
     } else if (activeCountryMap === "spain") {
       if (spainView === "constituency" && currentSpainDrill) {
         fetchSpainMunicipalities(currentSpainDrill.provinceCode).then((geojson) => renderSpainMunicipalities(geojson));
