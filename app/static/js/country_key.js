@@ -114,8 +114,8 @@
       ? [{ label: "Votes still to count in each state (approx.)", cap: brazilVotesLeftCap(), color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count" }]
       : fromColorMap(BRAZIL_PARTY_COLORS)),
     taiwan: () => countyColorMode === "VOTES_LEFT"
-      ? [{ label: "Votes still to count in each county or city (approx.)", cap: taiwanVotesLeftCap(), color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count" }]
-      : (taiwanResults?.parties || []).filter((p) => p.seats > 0).map((p) => ({ label: p.code === "IND" ? "Independent" : p.code, color: p.color })),
+      ? [{ label: `Votes still to count in each ${taiwanView === "county" ? taiwanSubdivisionNoun().singular : "county or city"} (approx.)`, cap: taiwanVotesLeftCap(), color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count" }]
+      : taiwanKeyParties().map((p) => ({ label: p.code === "IND" ? "Independent" : p.code, color: p.color })),
     spain: () => countyColorMode === "VOTES_LEFT"
       ? [{ label: "Votes still to count in each constituency (approx.)", cap: spainVotesLeftCap(), color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count" }]
       : partiesOf(spainResults && spainResults[spainOffice === "SENATE" ? "senate" : "congress"]).map(p => ({label: p.abbrev, color: spainPartyPresentation(p).color || NO_RESULT_COLOR})),
