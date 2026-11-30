@@ -107,8 +107,14 @@ function taiwanTownshipTooltipHtml(id) {
   return township ? taiwanUnitTooltipHtml(township, `${county.name} — ${taiwanOfficeName(county)} vote`) : "<strong>Taiwan</strong><br>Result unavailable";
 }
 
-// The open county's own result, on the right where the national summary was: every candidate; the winner's party shows the mayoralty it holds there and the change from 2022, and the party
-// that held it before and lost it shows the loss.
+// A mayoralty that changed party since 2022 gets the U.S. results' "+FLIP" pill beside the winner label, in a deeper shade of the winner's colour. (An independent succeeding an independent is not
+// a change of party.)
+function taiwanFlipBadge(county, winner) {
+  if (county.previousWinnerParty === winner.party) return "";
+  return ` <span class="badge badge-flip" style="background:${d3.color(winner.color).darker(1.2).formatHex()};color:#fff">+FLIP</span>`;
+}
+
+// The open county's own result, on the right where the national summary was: every candidate, the winner with the mayoralty it holds there and, if it changed party, the flip.
 function taiwanCountyHeading(county) {
   return `${county.name} Results`;
 }
@@ -116,16 +122,12 @@ function renderTaiwanCountySummary() {
   const el = document.getElementById("taiwan-candidate-list");
   const county = taiwanCounty(taiwanCountyCode);
   if (!el || !county) return;
-  const winner = county.candidates.find((c) => c.winner);
-  const loser = county.previousWinnerParty !== winner?.party && county.previousWinnerParty !== "IND" ? county.candidates.find((c) => c.party === county.previousWinnerParty) : null;
   const rows = county.candidates.map((c) => {
     const rgb = hexToRgb(c.color);
-    const held = c.party === county.previousWinnerParty && (c.winner || c === loser);
-    const seats = c.winner || c === loser;
     return parliamentPartyRowHtml({
-      color: c.color, photoHtml: partyColorPhotoHtml(null, c.color), label: escapeHtmlAttr(taiwanCandidateTitle(c)) + (c.winner ? taiwanWinnerBadge(c.color) : ""),
-      votes: c.votes, pct: c.votePct, seatsText: seats ? parliamentSeatsPhrase(c.winner ? 1 : 0) : "",
-      changeHtml: seats ? parliamentSeatChangeHtml({ seatChange: (c.winner ? 1 : 0) - (held ? 1 : 0) }, "line") : "", share: c.votePct / 100,
+      color: c.color, photoHtml: partyColorPhotoHtml(null, c.color),
+      label: escapeHtmlAttr(taiwanCandidateTitle(c)) + (c.winner ? ` <span class="taiwan-badges">${taiwanWinnerBadge(c.color)}${taiwanFlipBadge(county, c)}</span>` : ""),
+      votes: c.votes, pct: c.votePct, seatsText: c.winner ? parliamentSeatsPhrase(1) : "", share: c.votePct / 100,
       rowClass: c.winner ? " winner" : "", rowStyle: c.winner ? ` style="--winner-bg: rgba(${rgb.join(",")}, 0.15); --winner-border: rgba(${rgb.join(",")}, 0.55);"` : "",
     });
   }).join("");

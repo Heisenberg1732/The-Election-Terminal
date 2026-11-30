@@ -2912,6 +2912,7 @@ body.us-2027-mode .polls-nav-link, body.us-2027-mode #nav-dropdown-polls { displ
 .app-layout.country-mode.taiwan-mode.taiwan-election-selected #taiwan-county-detail-panel { display: block; }
 .app-layout.country-mode.taiwan-mode.taiwan-election-selected #taiwan-candidate-list { display: block; }
 .taiwan-office { font-size: 0.75rem; color: #666; margin: -0.2rem 0 0.4rem; }
+.taiwan-badges { white-space: nowrap; }                 /* "WINNER" and "+FLIP" stay together */
 /* Inside one county: its townships can be multiselected, and drawn as a map or a Tree Map. */
 .app-layout.country-mode.taiwan-mode.taiwan-constituency-selected #county-select-mode-toggle,
 .app-layout.country-mode.taiwan-mode.taiwan-constituency-selected #map-type-toggle { display: flex; }
