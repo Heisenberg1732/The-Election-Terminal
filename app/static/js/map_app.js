@@ -1549,6 +1549,7 @@ const zoomBehavior = d3.zoom()
     zoomLayer.attr("transform", event.transform);
     if (populationTileLayer.style("display") !== "none") applyTileZoom(event.transform);
     updateCityMarkers(event.transform);
+    if (activeCountryMap === "spain" && typeof placeSpainSeatDots === "function") placeSpainSeatDots(event.transform.k);
     if (showingWorld) {
       setWorldCountryDetail(event.transform.k >= WORLD_DETAIL_ZOOM_THRESHOLD ? "detailed" : "simple");
     }

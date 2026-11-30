@@ -1,10 +1,13 @@
 // Spain: one dot per seat over every constituency, in the party's colour, so the split of each multi-member constituency can be read straight off the map (Congress and Senate).
 // The seats are the count's own (the same figures as the constituency's hover and card), grouped by party, largest first; a seat not yet allocated is a hollow dot. The dots are part of the map:
 // they pan and zoom with it, and never take a hover or click from the shape underneath. Blocks that would overlap are nudged apart, with a thin line back to a constituency they leave.
+// Zooming in enlarges the constituencies much faster than the dots, so the shape underneath a crowded one (Madrid, Barcelona) comes into view.
 // Loaded after map_app.js, whose Spain layer and helpers it uses.
 
 // The last drawing of the main map, so a live refresh can redraw the dots on it.
-let spainSeatMap = null;                 // { features, path, width, height, left, right }
+let spainSeatMap = null;                 // { features, path, width, height, left, right, d }
+const SPAIN_SEAT_ZOOM_GROWTH = 0.25;     // a dot's size on screen grows as zoom ^ this, while the map grows as the zoom itself
+const SPAIN_SEAT_READABLE_PX = 7;        // dots that start smaller than this (a small screen) first grow with the map until they reach it
 
 // Room on the left of the map for the drawing tools, so no constituency (or its dots) sits under them. On a phone or tablet the tools are beside the map and none is needed.
 function spainMapLeft(pad) {
@@ -94,6 +97,24 @@ function spainSeatAnchor(feature, path) {
   return path.centroid(pieces.reduce((best, piece) => (path.area(piece) > path.area(best) ? piece : best)));
 }
 
+// A block's size at zoom `k`, as a share of its size on the map as drawn (1 = growing with the map).
+function spainSeatScale(k, d) {
+  if (k <= 1) return 1;
+  return Math.min(d * k, Math.max(d * k ** SPAIN_SEAT_ZOOM_GROWTH, SPAIN_SEAT_READABLE_PX)) / (d * k);
+}
+
+// Sizes the blocks for the zoom (called as the map zooms). A block that was nudged off its constituency draws back towards it as it shrinks.
+function placeSpainSeatDots(k) {
+  if (!spainSeatMap?.d) return;
+  const scale = spainSeatScale(k, spainSeatMap.d);
+  spainLayer.selectAll("g.spain-seat-block").each(function (b) {
+    const x = b.ax + (b.x - b.ax) * scale, y = b.ay + (b.y - b.ay) * scale;
+    const g = d3.select(this);
+    g.select("line.spain-seat-leader").attr("x2", x).attr("y2", y);
+    g.select("g.spain-seat-body").attr("transform", `translate(${x},${y}) scale(${scale})`);
+  });
+}
+
 function clearSpainSeatDots() {
   spainSeatMap = null;
   spainLayer.selectAll("g.spain-seat-layer").remove();
@@ -101,9 +122,9 @@ function clearSpainSeatDots() {
 
 // The dots and names on the main map. Called by the Congress and Senate renderers with what they just drew.
 function drawSpainSeatDots(features, path, width, height, left, right) {
-  spainSeatMap = { features, path, width, height, left, right };
   const senate = spainOffice === "SENATE";
   const d = Math.max(2, Math.min(11, Math.min(right - left, height * 1.25) * 0.0112));          // (on a small map: zoom in to read them)
+  spainSeatMap = { features, path, width, height, left, right, d };
   const named = right - left > 380;                // a phone has no room for the names
   const font = d * 1.18;
   const blocks = features.map((feature) => {
@@ -130,13 +151,14 @@ function drawSpainSeatDots(features, path, width, height, left, right) {
     const g = d3.select(this);
     // A line only where the block no longer sits on its constituency's middle.
     const moved = Math.abs(b.x - b.ax) > b.w / 2 + d || Math.abs(b.y - b.ay) > b.h / 2 + d;
-    g.select("line.spain-seat-leader").style("display", moved ? null : "none").attr("x1", b.ax).attr("y1", b.ay).attr("x2", b.x).attr("y2", b.y);
-    const body = g.select("g.spain-seat-body").attr("transform", `translate(${b.x},${b.y})`);
+    g.select("line.spain-seat-leader").style("display", moved ? null : "none").attr("x1", b.ax).attr("y1", b.ay);
+    const body = g.select("g.spain-seat-body");
     body.select("text.spain-seat-name").style("display", b.name ? null : "none").style("font-size", `${font}px`)
       .attr("y", -b.h / 2 + font * 0.85).text(b.name);
     const grid = body.select("g.spain-seat-grid").attr("transform", `translate(0,${b.labelHeight / 2})`);
     spainDrawDots(grid, b.colours, b.grid.points, d);
   });
+  placeSpainSeatDots(d3.zoomTransform(svg.node()).k);
 }
 
 // The inset boxes (Ceuta, Melilla and the two Canary Islands provinces; in the Senate, one constituency per island). Each shape carries its own seats.
