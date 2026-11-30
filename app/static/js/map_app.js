@@ -12817,7 +12817,7 @@ function australiaDistrictTooltip(props) {
     const more = d.candidates.length > 3 ? `<div class="tooltip-more">+${d.candidates.length - 3} more candidate(s)</div>` : "";
     const f = d.finalCount && d.finalCount.candidates;
     const fin = f && f.length > 1 ? `<div class="tooltip-margin">After preferences: ${f[0].name} ${f[0].pct.toFixed(2)}% – ${f[1].name} ${f[1].pct.toFixed(2)}%</div>` : "";
-    const state = d.winner ? (res.election.final ? "final" : "winner declared") : d.projection ? `ABC projects ${ausParty(res, d.projection.partyId).name}` : `Count in progress — ${d.leader.name} leading`;
+    const state = d.winner ? (res.election.final ? "final" : "winner declared") : d.projection ? `ABC calls it for ${ausParty(res, d.projection.partyId).name}` : `Count in progress — ${d.leader.name} leading`;
     return `${head}<div class="tooltip-more">First preferences — ${state}</div>${rows}${more}${fin}${ausCountProgressHtml(res, props.id, true)}`;
   }
   const prev = ausPrevious(res, props.id);
@@ -12861,7 +12861,7 @@ function showAustraliaDistrictDetail(id) {
       <h4>${name}</h4>
       ${callStateBadgeHtml(d.callCharacterization?.state)}
       <p class="hint">${AUSTRALIA_STATE_NAMES[australiaCode]} &middot; ${res.election.name} &middot; ${ausStatusText(res)}</p>
-      <p class="hint">${d.winner ? `Decided on ${d.decidedOn}.` : d.projection ? `Projected: ${ausParty(res, d.projection.partyId).name} (ABC News)` : `Count in progress — ${d.leader.name} (${d.leader.party}) leading; no winner declared yet.`}</p>
+      <p class="hint">${d.winner ? `Decided on ${d.decidedOn}.` : d.projection ? `Called for ${ausParty(res, d.projection.partyId).name} (ABC News)` : `Count in progress — ${d.leader.name} (${d.leader.party}) leading; no winner declared yet.`}</p>
       <p class="hint"><strong>First preferences</strong> (share of formal votes)</p>
       <div class="candidate-list-scroll">${ausCandidateRowsHtml(res, d, { isLeader: true })}</div>
       ${fin}
@@ -12953,7 +12953,7 @@ function renderAustraliaSidebar() {
   const governmentParty = government?.bloc === "COALITION" ? "LIB" : government?.bloc;
   const governmentColor = government ? ausParty(res,governmentParty).color : null;
   const ownStatus = ownProjection?.state === "PROJECTED"
-    ? `<span class="badge parliament-projection-status">Projected</span>${government ? `<span class="badge badge-winner" style="background:${governmentColor};color:${contrastTextColor(hexToRgb(governmentColor))}">${government.bloc === "COALITION" ? "COALITION " : ""}${government.type.toUpperCase()}</span>` : ""}`
+    ? (government ? `<span class="badge badge-winner" style="background:${governmentColor};color:${contrastTextColor(hexToRgb(governmentColor))}">${government.bloc === "COALITION" ? "COALITION " : ""}${government.type.toUpperCase()}</span>` : "")
     : hasResults && australiaCode === "VIC" ? callStateBadgeHtml("too_early") : "";
   const status = hasResults
     ? (ausCountProgressHtml(res) || (australiaCode === "VIC" ? "" : parliamentStatusLineHtml({ status: e.final ? "FINAL" : e.status, pctReporting: e.pctReporting })))
@@ -27396,7 +27396,7 @@ function israelCoalitionRowHtml(entry, votes, pct, withLists) {
     rowStyle = ` style="--winner-bg: rgba(${rgb.join(",")}, 0.15); --winner-border: rgba(${rgb.join(",")}, 0.55);"`;
     const chance = entry.seats ? entry.seats.chanceMajority : null;
     const kind = chance == null ? null : chance >= 0.995 ? "majority" : chance <= 0.005 ? "minority" : null;
-    badge = `<span class="badge badge-winner" style="background:${color};color:${contrastTextColor(rgb)}">${israelIsDecided() ? "LARGEST BLOC" : "PROJECTED LARGEST BLOC"}</span>${governmentTypeBadgeHtml(kind, color)}`;
+    badge = `<span class="badge badge-winner" style="background:${color};color:${contrastTextColor(rgb)}">LARGEST BLOC</span>${governmentTypeBadgeHtml(kind, color)}`;
   }
   return countryPartyRowHtml({ color, photoHtml, label, badge, rowClass, rowStyle, rightText: `${votes.toLocaleString()} — ${pct.toFixed(2)}%`, note: withLists && entry.lists ? escapeHtmlAttr(entry.lists.join(", ")) : "", share: pct / 100, extra: withLists ? israelCoalitionSeatsHtml(entry) : "" });
 }
@@ -30128,7 +30128,7 @@ function countyColor(feature) {
 let currentRaceFlip = null;
 let currentRaceHold = null;      // the party family that held the seat, while the race on screen is a hold (set with currentRaceFlip)
 
-function candidateBadges(c, { showResult = true, blanketPrimary = false, blanketTopNLocked = false } = {}) {
+function candidateBadges(c, { showResult = true, blanketPrimary = false } = {}) {
   const badges = [];
   if (c.incumbent) badges.push('<span class="badge badge-incumbent">INC</span>');
   if (showResult) {
@@ -30159,7 +30159,7 @@ function candidateBadges(c, { showResult = true, blanketPrimary = false, blanket
       const text = contrastTextColor(rgb);
       // A ballot measure has no candidates: the winning side's badge says whether the measure passed (Yes won) or failed (No won).
       const measureSide = currentOfficeType === "BALLOT_MEASURE" ? (/^(yes|for|approve)$/i.test(c.name) || c.party === "YES" ? "pass" : /^(no|against|reject)$/i.test(c.name) || c.party === "NO" ? "fail" : null) : null;   // the ballot's own wording (For/Against, Approve/Reject) or Yes/No
-      const label = measureSide ? (c.winner ? (measureSide === "pass" ? "PASSED" : "FAILED") : (measureSide === "pass" ? "PROJECTED TO PASS" : "PROJECTED TO FAIL")) : "WINNER";
+      const label = measureSide ? (measureSide === "pass" ? "PASSED" : "FAILED") : "WINNER";
       badges.push(`<span class="badge badge-winner" style="background:${bg};color:${text}">${label}</span>`);
       // A FLIP: the seat changed party -- a plain "+FLIP" beside the winner label, in the deeper shade the map uses for it.
       if (c.winner && currentRaceFlip && !measureSide) {
@@ -30188,24 +30188,9 @@ function candidateBadges(c, { showResult = true, blanketPrimary = false, blanket
       // carry the same real "declared the whole election over" risk an
       // incorrect WINNER call would.
       //
-      // A majority-runoff state's guaranteed top-two always says "ADVANCES
-      // TO RUNOFF" -- a real runoff still follows either way, so there's
-      // nothing further to distinguish. A blanket primary is different:
-      // this candidate's OWN spot can individually clinch well before the
-      // real fight for the group's remaining spot(s) resolves (see
-      // top_n_clinched_indices's own docstring) -- user-directed standing
-      // rule (2026-08-22): only once blanketTopNLocked (the ENTIRE top-N
-      // group simultaneously locked, see routes_map.py's own
-      // blanket_top_n_locked) does this say the unhedged "ADVANCES TO
-      // GENERAL" -- same wording a real sourced advancement gets. Until
-      // then, an individually-safe candidate still says "PROJECTED TO
-      // ADVANCE", since the group they'd be advancing alongside isn't
-      // fully settled yet.
-      const label = !blanketPrimary
-        ? "ADVANCES TO RUNOFF"
-        : blanketTopNLocked
-          ? "ADVANCES TO GENERAL"
-          : "PROJECTED TO ADVANCE";
+      // A majority-runoff state's guaranteed top two "ADVANCES TO RUNOFF"; in a blanket primary a candidate whose own spot is safe "ADVANCES TO GENERAL". No "Projected" wording is shown anywhere
+      // (owner's request).
+      const label = blanketPrimary ? "ADVANCES TO GENERAL" : "ADVANCES TO RUNOFF";
       badges.push(`<span class="badge badge-advanced">${label}</span>`);
     }
   }
@@ -33336,7 +33321,7 @@ function candidateRelevanceCompare(a, b, secondaryDiff) {
   return photoDiff !== 0 ? photoDiff : secondaryDiff;
 }
 
-function candidateRowsHtml(candidates, { showResult = true, blanketPrimary = false, blanketTopNLocked = false, countyLevel = false, uncontested: uncontestedOverride = null } = {}) {
+function candidateRowsHtml(candidates, { showResult = true, blanketPrimary = false, countyLevel = false, uncontested: uncontestedOverride = null } = {}) {
   // A single candidate isn't a vote-share result to report — just note the
   // race is uncontested, rather than showing an empty/placeholder value.
   // Not at the county level, though (see formatVoteLine) — the "uncontested"
@@ -33380,7 +33365,7 @@ function candidateRowsHtml(candidates, { showResult = true, blanketPrimary = fal
       // The margin line goes inside the leading row (the one with the most counted votes), under its vote bar.
       const margin = leadMargin && !leadShown && c.votes === leaderVotes ? leadMargin : "";
       if (margin) leadShown = true;
-      return `<div class="candidate-row${rowClass}"${rowStyle} data-lrm-key="${escapeHtmlAttr(`${c.name}|${c.party || ""}`)}"><span>${photo}${c.name}${partyLabel}${candidateBadges(c, { showResult, blanketPrimary, blanketTopNLocked })}</span><div class="candidate-row-votes">${formatVoteLine(c, uncontested)}</div>${candidateVoteBarHtml(c)}${margin}</div>`;
+      return `<div class="candidate-row${rowClass}"${rowStyle} data-lrm-key="${escapeHtmlAttr(`${c.name}|${c.party || ""}`)}"><span>${photo}${c.name}${partyLabel}${candidateBadges(c, { showResult, blanketPrimary })}</span><div class="candidate-row-votes">${formatVoteLine(c, uncontested)}</div>${candidateVoteBarHtml(c)}${margin}</div>`;
     })
     .join("");
   // Beyond the top 3, the rest of a race's roster (a 16-candidate blanket
@@ -34857,7 +34842,7 @@ function renderRaceSummaryBody(data) {
     return;
   }
 
-  const rowOpts = { blanketPrimary: !!data.is_blanket_primary, blanketTopNLocked: !!data.blanket_top_n_locked };
+  const rowOpts = { blanketPrimary: !!data.is_blanket_primary };
   summaryOut().innerHTML = `
     ${modeledScenarioBadgeHtml(data)}
     ${measureHeaderHtml(data) || `<h3>${resultsHeading}</h3>`}

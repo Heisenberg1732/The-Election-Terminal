@@ -205,15 +205,17 @@
       rows.forEach(row => clearOutcome(row, false, false, true));
       const called = rows.some(row => [...row.querySelectorAll(".badge-winner")].some(el => /LARGEST|PROJECTED/i.test(el.textContent)));
       const votes = rows.some(row => row.querySelector("[data-lrm-votes]") || /\d.*%/.test(row.textContent));
-      if (called && !info.upcoming) setStatus(panel, "Projected", "PROJECTED");
-      else setStatus(panel, info.upcoming || !votes ? "Awaiting results" : "Projection pending", info.upcoming || !votes ? "UPCOMING" : "PENDING");
+      // No "Projected" / "Projection pending" label (owner's request): the state is still recorded on the panel, and only "Awaiting results" is written.
+      if (called && !info.upcoming) setStatus(panel, "", "PROJECTED");
+      else if (info.upcoming || !votes) setStatus(panel, "Awaiting results", "UPCOMING");
+      else setStatus(panel, "", "PENDING");
       return;
     }
     const known = seats.reduce((sum, count) => sum + (count || 0), 0);
     const total = info.totalSeats || (seats.every(count => count != null) ? known : null);
     if (!total || known > total) {
       rows.forEach(row => clearOutcome(row));
-      setStatus(panel, "Projection pending", "PENDING");
+      setStatus(panel, "", "PENDING");
       return;
     }
     const ranked = rows.map((row, index) => ({ row, seats: seats[index] ?? 0 })).sort((a, b) => b.seats - a.seats);
@@ -227,7 +229,7 @@
         setStatus(panel, "", "TIED");
       } else {
         rows.forEach(row => clearOutcome(row));
-        setStatus(panel, "Projection pending", "PENDING");
+        setStatus(panel, "", "PENDING");
       }
       return;
     }
