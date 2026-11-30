@@ -252,7 +252,8 @@ standard as the US implementation:
   `addGovernmentLabelsToLists` in `map_app.js`; Serbia draws its own from the seat projection (`governmentTypeBadgeHtml`). A new parliamentary list must show "N seats" in or right after each
   party's row for the pass to find it.
 - **Multi-member constituencies show their seats on the map**: a parliamentary election whose constituencies elect several members draws one dot per seat over each (party colour; hollow while
-  unallocated), shrinking as the map zooms until every dot is inside its own borders, then growing with the map. Add the map to `SEAT_DOT_MAPS` in `app/static/js/seat_dots.js` (the shared
+  unallocated), shrinking as the map zooms until every dot is inside its own borders, then growing with the map. No constituency's dots may cover another's at any zoom
+  (crowded ones are set beside their place with a thin line back to it). Add the map to `SEAT_DOT_MAPS` in `app/static/js/seat_dots.js` (the shared
   legislative map needs only `geography.electoral` and a `seats` figure per unit). Single-member and nationwide-list maps have none.
 - **Every map has a Map Key**: each country map (and each election stage of it)
   must show the "Map Key" panel explaining its fills. Add the country's provider

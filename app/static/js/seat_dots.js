@@ -1,6 +1,7 @@
 // Seat dots: on every parliamentary election map with multi-member constituencies, one dot per seat over each constituency, in the party's colour, so the split can be read straight off the map.
 // A seat not (yet) allocated is a hollow dot, so an election still to come shows how many seats each constituency elects. The dots are part of the map: they pan and zoom with it and never
-// take a hover or click from the shape underneath. On the full map, blocks that would overlap are nudged apart, with a thin line back to their constituency.
+// take a hover or click from the shape underneath. No block ever covers another, at any zoom: one that would is set beside it, with a thin line back to its constituency (and in a tight
+// cluster, without its name or a little smaller).
 // Zooming in, the dots grow more slowly than the map until the "clear point": the zoom at which every block fits inside its own constituency, touching no border -- its own or a neighbour's.
 // From there on the dots stop shrinking and grow with the map, so they stay readable and the borders stay clear. A tiny constituency with many seats (a capital city) needs far more zoom than
 // the rest: its dots stay at the smallest readable size until they fit, so it reaches its own clear point as early as that allows.
@@ -25,6 +26,7 @@ const SeatDots = (() => {
   const ZOOM_GROWTH = 0.25;     // until its clear point a dot's size on screen grows as zoom ^ this, while the map grows as the zoom itself
   const READABLE_PX = 7;        // dots that start smaller than this (a small screen) first grow with the map until they reach it
   const OUTLIER = 0.45;         // a constituency that only fits below this share of the drawn size does not set the clear point for all the others (it is "tiny")
+  const ZOOM_STEP = 1.08;       // blocks are laid out afresh every time the zoom grows by this much (and at every clear point)
 
   // ---------------- which maps, which shapes, which seats ----------------
 
@@ -264,7 +266,7 @@ const SeatDots = (() => {
   // How far each point of a shape is from its border (0 outside it), sampled on a fine grid. `spots` are the places inside where a block could be centred.
   function fieldOf(outline, box) {
     const { x: x0, y: y0 } = box;
-    const res = Math.min(8, 240 / Math.max(box.width, box.height, 1));
+    const res = Math.min(40, 240 / Math.max(box.width, box.height, 1));          // (fine enough for a city district and its inlets)
     const w = Math.ceil(box.width * res) + 4, h = Math.ceil(box.height * res) + 4;
     const canvas = document.createElement("canvas");
     canvas.width = w;
@@ -394,65 +396,212 @@ const SeatDots = (() => {
     [block.sx, block.sy] = best || block.field.spots[0] || block.middle;
   }
 
-  // Pushes overlapping blocks apart on the full map while each is drawn back towards its own constituency.
-  function separate(blocks, bounds) {
-    const gap = 1.5;
-    for (let round = 0; round < 260; round++) {
-      const spring = round < 200 ? 0.025 : 0;
-      for (const b of blocks) {
-        b.x += (b.ax - b.x) * spring;
-        b.y += (b.ay - b.y) * spring;
-      }
-      for (let i = 0; i < blocks.length; i++) {
-        for (let j = i + 1; j < blocks.length; j++) {
-          const a = blocks[i], b = blocks[j];
-          const overX = (a.w + b.w) / 2 + gap - Math.abs(a.x - b.x);
-          const overY = (a.h + b.h) / 2 + gap - Math.abs(a.y - b.y);
-          if (overX <= 0 || overY <= 0) continue;
-          const share = b.w * b.h / (a.w * a.h + b.w * b.h);             // the smaller block gives way more
-          if (overX < overY) {
-            const way = a.x <= b.x ? -1 : 1;
-            a.x += way * overX * share;
-            b.x -= way * overX * (1 - share);
-          } else {
-            const way = a.y <= b.y ? -1 : 1;
-            a.y += way * overY * share;
-            b.y -= way * overY * (1 - share);
-          }
-        }
-      }
-      for (const b of blocks) {
-        b.x = Math.max(bounds.left + b.w / 2, Math.min(bounds.right - b.w / 2, b.x));
-        b.y = Math.max(bounds.top + b.h / 2, Math.min(bounds.bottom - b.h / 2, b.y));
+  // ---------------- keeping blocks off each other ----------------
+
+  // The room a block takes with its dots centred at (x, y) and drawn at `scale`: its dots, and its name above them. Rectangles are [left, top, right, bottom].
+  function footprint(block, x, y, scale, named) {
+    const halfW = (block.grid.width / 2) * scale + 0.35 * scale, halfH = (block.grid.height / 2) * scale + 0.35 * scale;
+    const rects = [[x - halfW, y - halfH, x + halfW, y + halfH]];
+    if (named && block.name) {
+      const half = (block.nameWidth / 2) * scale, bottom = y - halfH;
+      rects.push([x - half, bottom - block.labelHeight * scale, x + half, bottom]);
+    }
+    return rects;
+  }
+
+  // What is already taken, found quickly by place.
+  function takenSpace() {
+    const cells = new Map(), size = 24;
+    const each = ([x0, y0, x1, y1], visit) => {
+      for (let i = Math.floor(x0 / size); i <= Math.floor(x1 / size); i++) for (let j = Math.floor(y0 / size); j <= Math.floor(y1 / size); j++) if (visit(`${i},${j}`)) return true;
+      return false;
+    };
+    return {
+      add(rects) {
+        for (const rect of rects) each(rect, (key) => { if (!cells.has(key)) cells.set(key, []); cells.get(key).push(rect); });
+      },
+      hit(rects) {
+        return rects.some((r) => each(r, (key) => (cells.get(key) || []).some((o) => r[0] < o[2] && r[2] > o[0] && r[1] < o[3] && r[3] > o[1])));
+      },
+    };
+  }
+
+  const within = (rects, bounds) => rects.every(([x0, y0, x1, y1]) => x0 >= bounds[0] && y0 >= bounds[1] && x1 <= bounds[2] && y1 <= bounds[3]);
+
+  // The free place nearest to where the block belongs, searched outwards ring by ring; null if there is none within `reach`.
+  function nearestFree(block, scale, named, taken, bounds, reach) {
+    const step = Math.max(0.5, Math.min(block.grid.width, block.grid.height) * scale * 0.22);
+    for (let r = 0; r <= reach; r += step) {
+      const around = r ? Math.ceil((2 * Math.PI * r) / step) : 1;
+      for (let i = 0; i < around; i++) {
+        const angle = Math.PI / 2 + (2 * Math.PI * i) / around;
+        const x = block.sx + r * Math.cos(angle), y = block.sy + r * Math.sin(angle);
+        const rects = footprint(block, x, y, scale, named);
+        if (within(rects, bounds) && !taken.hit(rects)) return { x, y, away: r, rects };
       }
     }
+    return null;
+  }
+
+  // Where every block of one container (the map, a framed inset, a box on the page) goes at zoom `level`: Map(block -> { x, y, shrink, named }). A block past its clear point sits inside its
+  // own constituency, where nothing else can be; the others are placed round them, the most seats first (a capital keeps the nearest room), each as close to home as there is space.
+  function arrange(blocks, level, bounds, obstacles, before) {
+    const taken = takenSpace();
+    taken.add(obstacles);
+    const result = new Map();
+    // (one whose own place is under a box or the tools is set aside like any other)
+    const clear = blocks.filter((b) => level >= b.clearZoom - 1e-6 && !taken.hit(footprint(b, b.sx, b.sy, b.freeze, false)));
+    for (const b of clear) taken.add(footprint(b, b.sx, b.sy, b.freeze, false));
+    for (const b of clear) {
+      const rects = footprint(b, b.sx, b.sy, b.freeze, true);
+      const named = !!b.name && !taken.hit(rects.slice(1));
+      if (named) taken.add(rects.slice(1));
+      result.set(b, { x: b.sx, y: b.sy, shrink: 1, named });
+    }
+    const waiting = blocks.filter((b) => !result.has(b)).sort((a, b) => b.colours.length - a.colours.length || b.fit - a.fit);
+    const reach = Math.hypot(bounds[2] - bounds[0], bounds[3] - bounds[1]);
+    for (const b of waiting) {
+      const size = Math.max(b.freeze, (b.tiny ? tinyScaleAt : scaleAt)(level, drawn.d));
+      let spot = null, shrink = 1, named = false;
+      for (; !spot && shrink > 0.2; shrink *= 0.86) {
+        const scale = size * shrink;
+        const bare = nearestFree(b, scale, false, taken, bounds, reach);
+        if (!bare) continue;
+        // Keep the name unless it would send the block noticeably further from home.
+        const full = b.name ? nearestFree(b, scale, true, taken, bounds, bare.away + (b.grid.height * scale + 6) * 1.5) : null;
+        spot = full || bare;
+        named = !!full;
+        // Stay where it was a moment ago if that is still free and not much further away: blocks should not hop about as the map zooms.
+        const old = before?.get(b);
+        if (old) {
+          const away = Math.hypot(old.x - b.sx, old.y - b.sy);
+          const rects = footprint(b, old.x, old.y, scale, named);
+          if (away <= spot.away * 1.35 + 3 && within(rects, bounds) && !taken.hit(rects)) spot = { x: old.x, y: old.y, away, rects };
+        }
+        break;
+      }
+      if (!spot) spot = { x: b.sx, y: b.sy, rects: footprint(b, b.sx, b.sy, size * shrink, false) };
+      taken.add(spot.rects);
+      result.set(b, { x: spot.x, y: spot.y, shrink, named });
+    }
+    return result;
+  }
+
+  // The zoom level whose layout serves zoom `k`: the step at or below it, or a clear point in between. Sizes only shrink (against the map) as the zoom grows, so a layout stays free of
+  // overlaps until the next level.
+  function levelFor(k) {
+    if (k <= 1.0001) return 1;
+    let level = ZOOM_STEP ** Math.floor(Math.log(k) / Math.log(ZOOM_STEP) + 1e-9);
+    for (const point of drawn.clearPoints) if (point <= k + 1e-6 && point > level) level = point;
+    return Math.min(level, drawn.clearPoints[drawn.clearPoints.length - 1] || 1);          // beyond the last clear point nothing moves again
+  }
+
+  function layoutAt(level) {
+    let layout = drawn.layouts.get(level);
+    if (!layout) {
+      const earlier = [...drawn.layouts.keys()].filter((key) => key < level).sort((a, b) => b - a)[0];
+      const before = earlier === undefined ? null : drawn.layouts.get(earlier);
+      layout = new Map();
+      for (const group of drawn.groups) {
+        const obstacles = level <= 1.0001 ? [...group.obstacles, ...group.screen] : group.obstacles;
+        const bounds = level <= 1.0001 ? group.near : group.far;
+        for (const [block, where] of arrange(group.blocks, level, bounds, obstacles, before)) layout.set(block, where);
+      }
+      drawn.layouts.set(level, layout);
+    }
+    return layout;
   }
 
   // ---------------- drawing ----------------
 
   let drawn = null;             // { signature, blocks, layers, d, common }
 
-  // A block at zoom `k`: its scale (never below the one it fits at) and the middle of its dots, on the way from its full-map place to its fitted one.
-  function at(block, k) {
-    if (block.kind === "box") return { scale: 1, t: 1, x: block.sx, y: block.sy };
-    const scale = Math.max(block.tiny ? tinyScaleAt(k, drawn.d) : scaleAt(k, drawn.d), block.freeze);
-    const t = block.clearZoom <= 1.001 ? 1 : Math.max(0, Math.min(1, (k - 1) / (block.clearZoom - 1)));
-    const fromY = block.y + block.labelHeight / 2;
-    return { scale, t, x: block.x + (block.sx - block.x) * t, y: fromY + (block.sy - fromY) * t };
-  }
-
   // Sizes and places every block for the zoom (called as the map zooms).
-  function place(k) {
+  function place(zoom) {
     if (!drawn) return;
     for (const block of drawn.blocks) {
-      const here = at(block, block.root.closest("#map") ? k : 1);             // (a box moved to the sidebar does not zoom)
-      const top = here.y - (block.labelHeight / 2) * here.scale;                // the middle of the block, name included
-      block.body.setAttribute("transform", `translate(${here.x},${top}) scale(${here.scale})`);
+      const k = block.root.closest("#map") ? zoom : 1;             // (a box moved to the sidebar does not zoom)
+      let x = block.sx, y = block.sy, scale = 1, named = false;
+      if (block.kind !== "box") {
+        const where = layoutAt(levelFor(k)).get(block);
+        ({ x, y, named } = where);
+        scale = Math.max((block.tiny ? tinyScaleAt : scaleAt)(k, drawn.d), block.freeze) * where.shrink;
+      }
+      const top = y - (block.labelHeight / 2) * scale;                // the middle of the block, name included
+      block.body.setAttribute("transform", `translate(${x},${top}) scale(${scale})`);
+      if (block.label) block.label.style.display = named ? "" : "none";
       if (!block.leader) continue;
-      const moved = here.t < 1 && (Math.abs(here.x - block.sx) > block.w / 2 + drawn.d || Math.abs(top - block.sy) > block.h / 2 + drawn.d);
+      const moved = Math.hypot(x - block.sx, y - block.sy) > (Math.min(block.grid.width, block.grid.height) / 2) * scale + 2 / k;
       block.leader.style.display = moved ? "" : "none";
-      for (const [name, value] of [["x1", block.sx], ["y1", block.sy], ["x2", here.x], ["y2", top]]) block.leader.setAttribute(name, value);
+      for (const [name, value] of [["x1", block.sx], ["y1", block.sy], ["x2", x], ["y2", y]]) block.leader.setAttribute(name, value);
     }
+  }
+
+  // A constituency partly covered by a box riding on the map (Morocco's national seats) takes its dots to a part of itself that is still in view, where there is one.
+  function clearOfBoxes(groups) {
+    for (const group of groups) {
+      if (!group.obstacles.length) continue;
+      const boxes = takenSpace();
+      boxes.add(group.obstacles);
+      for (const b of group.blocks) {
+        if (!boxes.hit(footprint(b, b.sx, b.sy, b.freeze, false))) continue;
+        let best = null, nearest = Infinity;
+        for (const [x, y] of b.field.spots) {
+          const away = (x - b.sx) ** 2 + (y - b.sy) ** 2;
+          if (away >= nearest || !dotsFit(b.field, b.grid, b.d, b.freeze, x, y) || boxes.hit(footprint(b, x, y, b.freeze, false))) continue;
+          nearest = away;
+          best = [x, y];
+        }
+        if (best) [b.sx, b.sy] = best;
+      }
+    }
+    return groups;
+  }
+
+  // Blocks sharing one space, with that space's limits: the map itself, a framed inset on it, or a box on the page.
+  function groupsOf(blocks, width, height) {
+    const transform = d3.zoomTransform(svg.node());
+    const origin = svg.node().getBoundingClientRect();
+    // An element's place in the map's own coordinates: things fixed to the screen as they lie on the unzoomed map, things riding on the map as they lie on it.
+    const onMap = (element, rides) => {
+      const r = element.getBoundingClientRect();
+      if (!r.width || !r.height) return null;
+      const point = ([x, y]) => (rides ? [(x - origin.left - transform.x) / transform.k, (y - origin.top - transform.y) / transform.k] : [x - origin.left, y - origin.top]);
+      return [...point([r.left, r.top]), ...point([r.right, r.bottom])];
+    };
+    const frames = [...document.querySelectorAll("#map svg.app-svg g.baked-inset")].filter((g) => g.getClientRects().length).map((g) => ({ g, frame: g.querySelector("rect.baked-inset-frame") }));
+    const groups = new Map();
+    for (const block of blocks) {
+      if (block.kind === "box") continue;
+      const frame = block.frame;
+      const key = frame || block.root;
+      if (!groups.has(key)) groups.set(key, { blocks: [], frame, root: block.root, kind: block.kind });
+      groups.get(key).blocks.push(block);
+    }
+    return [...groups.values()].map((group) => {
+      if (group.frame) {
+        const b = group.frame.getBBox();
+        const bounds = [b.x - 1, b.y - 1, b.x + b.width + 1, b.y + b.height + 12];
+        return { blocks: group.blocks, near: bounds, far: bounds, obstacles: [], screen: [] };
+      }
+      if (group.kind === "inset") {
+        const v = group.root.viewBox.baseVal;
+        const bounds = [v.x, v.y, v.x + v.width, v.y + v.height];
+        return { blocks: group.blocks, near: bounds, far: bounds, obstacles: [], screen: [] };
+      }
+      // The map: keep off the inset frames and the boxes riding on it, and (unzoomed) off the tools, key and buttons lying over it.
+      const obstacles = [
+        ...frames.map((f) => f.frame && f.frame.getBBox()).filter(Boolean).map((b) => [b.x, b.y, b.x + b.width, b.y + b.height]),
+        ...[...document.querySelectorAll("#map-widget-layer > *")].map((e) => onMap(e, true)).filter(Boolean),
+        ...blocks.filter((b) => b.kind === "box" && b.root === group.root).map((b) => footprint(b, b.sx, b.sy, 1, false)[0]),
+      ];
+      const screen = [...document.querySelectorAll("#map > .map-tools-panel, #map > #country-key-panel, #map > #national-legend-panel, #map > #zoom-control, #map > .back-to-world-btn")]
+        .map((e) => onMap(e, false)).filter(Boolean);
+      const xs = group.blocks.flatMap((b) => [b.shape.x, b.shape.x + b.shape.width]), ys = group.blocks.flatMap((b) => [b.shape.y, b.shape.y + b.shape.height]);
+      const x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+      const wide = Math.max(x1 - x0, y1 - y0) * 0.35;
+      return { blocks: group.blocks, near: [2, 2, width - 2, height - 2], far: [Math.min(2, x0 - wide), Math.min(2, y0 - wide), Math.max(width - 2, x1 + wide), Math.max(height - 2, y1 + wide)], obstacles, screen };
+    });
   }
 
   function clear() {
@@ -489,7 +638,8 @@ const SeatDots = (() => {
       const viewWidth = unit.root.viewBox?.baseVal?.width;
       const d = unit.d || (viewWidth && unit.root.clientWidth ? Math.max(3, dot * viewWidth / unit.root.clientWidth) : dot);
       const name = unit.kind === "map" && named ? unit.name || "" : "";
-      const block = { kind: unit.kind, root: unit.root, colours: unit.colours, d, name, labelHeight: name ? font * 1.15 : 0, nameWidth: name.length * font * 0.62 };
+      const framed = unit.kind === "map" ? unit.node.closest("g.baked-inset")?.querySelector("rect.baked-inset-frame") || null : null;
+      const block = { kind: unit.kind, root: unit.root, frame: framed, colours: unit.colours, d, name, labelHeight: name ? font * 1.15 : 0, nameWidth: name.length * font * 0.62 };
       if (unit.kind === "box") {
         block.grid = grid(unit.colours.length, d);
         block.sx = box.x + box.width / 2;
@@ -505,40 +655,24 @@ const SeatDots = (() => {
       block.h = block.grid.height + block.labelHeight;
       blocks.push(block);
     }
-    const onMap = blocks.filter((b) => b.kind === "map");
-    const common = Math.min(1, ...onMap.filter((b) => b.fit >= OUTLIER).map((b) => b.fit));
+    const common = Math.min(1, ...blocks.filter((b) => b.kind === "map" && b.fit >= OUTLIER).map((b) => b.fit));
+    for (const b of blocks) if (b.kind !== "box") settle(b, common, dot);
+    const layers = new Map(), lines = new Map();
     for (const b of blocks) {
-      if (b.kind === "box") continue;
-      settle(b, common, dot);
-      b.ax = b.x = b.sx;
-      b.ay = b.y = b.sy - b.labelHeight / 2;
-      if (b.kind === "inset") {                // kept inside its box on the full map
-        const view = b.root.viewBox.baseVal;
-        const within = (value, size, from, room) => Math.max(from + size / 2 + 1, Math.min(from + room - size / 2 - 1, value));
-        b.x = within(b.middle[0], b.grid.width, view.x, view.width);
-        b.y = within(b.middle[1], b.grid.height, view.y, view.height);
+      if (!layers.has(b.root)) {
+        layers.set(b.root, element(b.root, "g", "seat-dots-layer"));
+        lines.set(b.root, element(layers.get(b.root), "g", "seat-dots-leaders"));          // every line lies under every block
       }
-    }
-    if (onMap.length) {
-      // The room blocks may be nudged into: the country's own extent and a little beyond, inside the map.
-      const x0 = Math.min(...onMap.map((b) => b.shape.x)), x1 = Math.max(...onMap.map((b) => b.shape.x + b.shape.width));
-      const y0 = Math.min(...onMap.map((b) => b.shape.y)), y1 = Math.max(...onMap.map((b) => b.shape.y + b.shape.height));
-      // A long narrow country lends its blocks the room beside it (and a wide flat one above and below), so they need not pile up.
-      const spareX = Math.max((x1 - x0) * 0.06, (y1 - y0 - (x1 - x0)) / 2), spareY = Math.max((y1 - y0) * 0.04, ((x1 - x0) * 0.7 - (y1 - y0)) / 2);
-      separate(onMap, { left: Math.max(4, x0 - spareX), top: Math.max(4, y0 - spareY), right: Math.min(width - 4, x1 + spareX), bottom: Math.min(height - 4, y1 + spareY) });
-    }
-    const layers = new Map();
-    for (const b of blocks) {
-      if (!layers.has(b.root)) layers.set(b.root, element(b.root, "g", "seat-dots-layer"));
       const group = element(layers.get(b.root), "g", "seat-dots-block");
       group.dataset.name = b.name;
-      b.leader = b.kind === "map" ? element(group, "line", "seat-dots-leader") : null;
+      b.leader = b.kind === "box" ? null : element(lines.get(b.root), "line", "seat-dots-leader");
       b.body = element(group, "g", "seat-dots-body");
+      b.label = null;
       if (b.name) {
-        const label = element(b.body, "text", "seat-dots-name");
-        label.style.fontSize = `${font}px`;
-        label.setAttribute("y", -b.h / 2 + font * 0.85);
-        label.textContent = b.name;
+        b.label = element(b.body, "text", "seat-dots-name");
+        b.label.style.fontSize = `${font}px`;
+        b.label.setAttribute("y", -b.h / 2 + font * 0.85);
+        b.label.textContent = b.name;
       }
       const holder = element(b.body, "g", "seat-dots-grid");
       holder.setAttribute("transform", `translate(0,${b.labelHeight / 2})`);
@@ -551,7 +685,9 @@ const SeatDots = (() => {
       });
       b.group = group;
     }
-    drawn = { signature, blocks, layers: [...layers.values()], d: dot, common };
+    drawn = { signature, blocks, layers: [...layers.values()], d: dot, common, layouts: new Map(), groups: [],
+      clearPoints: [...new Set(blocks.filter((b) => b.kind !== "box" && b.clearZoom > 1.0001).map((b) => b.clearZoom))].sort((a, b) => a - b) };
+    drawn.groups = clearOfBoxes(groupsOf(blocks, width, height));
     place(d3.zoomTransform(svg.node()).k);
   }
 
@@ -576,6 +712,17 @@ const SeatDots = (() => {
   if (sidebar) watcher.observe(sidebar, { subtree: true, childList: true, attributes: true, attributeFilter: ["d", "viewBox"] });         // (phones and tablets keep the inset boxes there)
   watcher.observe(appLayout, { attributes: true, attributeFilter: ["class"] });
   zoomBehavior.on("zoom.seatdots", (event) => place(event.transform.k));
+  // The key, tools and inset boxes can settle a moment after the shapes: the full map is laid out again once they have.
+  let settling = null;
+  new MutationObserver(() => {
+    clearTimeout(settling);
+    settling = setTimeout(() => {
+      if (!drawn) return;
+      drawn.groups = clearOfBoxes(groupsOf(drawn.blocks, dims().width, dims().height));
+      drawn.layouts.clear();
+      place(d3.zoomTransform(svg.node()).k);
+    }, 450);
+  }).observe(document.getElementById("map"), { subtree: true, attributes: true, attributeFilter: ["class", "hidden"], childList: false });
 
   return {
     draw, schedule,
