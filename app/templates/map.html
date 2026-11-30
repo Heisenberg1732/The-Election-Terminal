@@ -350,6 +350,12 @@
       <div class="county-detail-panel" id="israel-region-detail-panel">
         <div id="israel-region-detail"></div>
       </div>
+      <div class="office-type-toggle" id="taiwan-office-toggle">
+        <button type="button" data-office="MAYOR" class="active">Mayors &amp; Magistrates</button>
+      </div>
+      <div class="county-detail-panel" id="taiwan-county-detail-panel">
+        <div id="taiwan-county-detail"></div>
+      </div>
       <div class="office-type-toggle" id="spain-office-toggle">
         <button data-office="CONGRESS" class="active" type="button">Congress</button>
         <button data-office="SENATE" type="button">Senate</button>
@@ -783,6 +789,7 @@
       <div id="australia-candidate-list" class="peru-candidate-list"></div>
       <div id="nz-party-vote-summary" class="peru-candidate-list"></div>
       <div id="spain-candidate-list" class="peru-candidate-list"></div>
+      <div id="taiwan-candidate-list" class="peru-candidate-list"></div>
       <div id="county-panel-content">
       <div id="race-summary"><p class="hint">Select a race to see results.</p></div>
       <div id="polling-summary"></div>
@@ -993,6 +1000,8 @@
       "bulgaria_cities.json": "{{ static_version('data/bulgaria_cities.json') }}",
       "spain_country.geojson": "{{ static_version('data/spain_country.geojson') }}",
       "spain_election_results.json": "{{ static_version('data/spain_election_results.json') }}",
+      "taiwan_local_results.json": "{{ static_version('data/taiwan_local_results.json') }}",
+      "taiwan_counties.geojson": "{{ static_version('data/taiwan_counties.geojson') }}",
       "canada_provinces.geojson": "{{ static_version('data/canada_provinces.geojson') }}",
       "bc_ridings.geojson": "{{ static_version('data/bc_ridings.geojson') }}",
       "bc_election_results.json": "{{ static_version('data/bc_election_results.json') }}",
@@ -1043,6 +1052,7 @@
   <script src="/static/js/local_results_card.js?v={{ static_version('js/local_results_card.js') }}"></script>
   <script src="/static/js/result_presentation.js?v={{ static_version('js/result_presentation.js') }}"></script>
   <script src="/static/js/swing_maps.js?v={{ static_version('js/swing_maps.js') }}"></script>
+  <script src="/static/js/taiwan.js?v={{ static_version('js/taiwan.js') }}"></script>
   <script src="/static/js/country_key.js?v={{ static_version('js/country_key.js') }}"></script>
   <script src="/static/js/map_transitions.js?v={{ static_version('js/map_transitions.js') }}"></script>
   {% if metternich_enabled() %}<script src="/static/js/metternich_navigation.js?v={{ static_version('js/metternich_navigation.js') }}"></script>{% endif %}
