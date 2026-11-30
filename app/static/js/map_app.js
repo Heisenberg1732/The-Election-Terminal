@@ -1549,7 +1549,6 @@ const zoomBehavior = d3.zoom()
     zoomLayer.attr("transform", event.transform);
     if (populationTileLayer.style("display") !== "none") applyTileZoom(event.transform);
     updateCityMarkers(event.transform);
-    if (activeCountryMap === "spain" && typeof placeSpainSeatDots === "function") placeSpainSeatDots(event.transform.k);
     if (showingWorld) {
       setWorldCountryDetail(event.transform.k >= WORLD_DETAIL_ZOOM_THRESHOLD ? "detailed" : "simple");
     }
@@ -10343,7 +10342,6 @@ function repaintSpainResults() {
     sel.attr("fill", d => d?.properties ? spainResultColor(d.properties) :
       spainResultColor({id:inset.id}, false));
   }
-  repaintSpainSeatDots(SPAIN_INSET_REGIONS.map((r) => r.svgId));
   renderSpainNationalSummary();
   if (spainSelectedResult && spainSelectedResult.senate === (spainOffice === "SENATE"))
     showSpainLiveDetail(spainSelectedResult.props, spainSelectedResult.senate);
@@ -10485,7 +10483,6 @@ function renderSpainProvinces(geojson) {
       enterSpainConstituency(d);
     });
   paths.exit().remove();
-  drawSpainSeatDots(mainFeatures, path, width, height, leftPad, width - rightPad);
   renderSpainInsets(geojson);
 }
 
@@ -10512,7 +10509,6 @@ function renderSpainRegionInset(svgId, regionId, geojson) {
     .attr("class", "spain-inset-path")
     .attr("d", path(feature))
     .attr("fill", spainResultColor(feature.properties, false));
-  drawSpainInsetSeatDots(svgSel, [feature], path);
 }
 
 function renderSpainInsets(geojson) {
@@ -10643,7 +10639,6 @@ function renderSpainSenate(geojson) {
     })
     .on("click", (event, d) => enterSpainConstituency(d));
   paths.exit().remove();
-  drawSpainSeatDots(mainFeatures, path, width, height, leftPad, width - rightPad);
   SPAIN_INSET_REGIONS.forEach((r) => renderSpainSenateInset(r.svgId, r.id, geojson));
 }
 
@@ -10682,7 +10677,6 @@ function renderSpainSenateInset(svgId, groupId, geojson) {
       event.stopPropagation();
       enterSpainConstituency(d);
     });
-  drawSpainInsetSeatDots(svgSel, features, path);
 }
 
 function switchSpainOffice() {
@@ -10738,7 +10732,6 @@ function spainDrillFeatures(geojson) {
 }
 
 function renderSpainMunicipalities(geojson) {
-  clearSpainSeatDots();
   const features = spainDrillFeatures(geojson);
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
