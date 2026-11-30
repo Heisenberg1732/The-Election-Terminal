@@ -5786,6 +5786,12 @@ function renderScotlandTopMap() {
   }
 }
 
+// Whether one of the UK's elections (its class on the layout) is still the one on screen. Its data can arrive after the viewer has switched to another election or left the UK, and a late
+// answer must then draw nothing.
+function ukElectionShowing(className) {
+  return countryViewCurrent("uk") && appLayout.classList.contains(className);
+}
+
 function scotlandFitFeatures(features) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
@@ -5805,8 +5811,10 @@ function scotlandFitFeatures(features) {
 // confirmed winner (this is an already-decided, 7 May 2026 election), so
 // this should only ever show for a genuine, disclosed research gap.
 function renderScotlandConstituencies(geojson) {
+  if (!ukElectionShowing("scotland-election-selected")) return;
   const path = scotlandFitFeatures(geojson.features);
   fetchScotlandConstituencyResults().then((results) => {
+    if (!ukElectionShowing("scotland-election-selected") || scotlandGranularity !== "CONSTITUENCIES") return;
     const paths = scotlandLayer.selectAll("path").data(geojson.features, (d) => d.id);
     paths
       .enter()
@@ -5839,8 +5847,10 @@ function renderScotlandConstituencies(geojson) {
 // maps in this app, this one tilts by margin even before drilling into
 // any one region's own detail.
 function renderScotlandRegions(geojson) {
+  if (!ukElectionShowing("scotland-election-selected")) return;
   const path = scotlandFitFeatures(geojson.features);
   fetchScotlandRegionResults().then((results) => {
+    if (!ukElectionShowing("scotland-election-selected") || scotlandGranularity !== "REGIONS") return;
     const paths = scotlandLayer.selectAll("path").data(geojson.features, (d) => d.id);
     paths
       .enter()
@@ -6185,6 +6195,7 @@ let seneddView = "top";
 let currentSeneddConstituencyId = null;
 
 function renderSeneddConstituencies(geojson) {
+  if (!ukElectionShowing("senedd-election-selected")) return;
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
@@ -6198,6 +6209,7 @@ function renderSeneddConstituencies(geojson) {
   const path = d3.geoPath(projection);
 
   fetchSeneddResults().then((results) => {
+    if (!ukElectionShowing("senedd-election-selected")) return;
     const paths = seneddLayer.selectAll("path").data(geojson.features, (d) => d.id);
     paths
       .enter()
@@ -37870,7 +37882,7 @@ document.querySelectorAll('#uk-office-toggle button[data-office="PARLIAMENTARY_B
     currentSeneddConstituencyId = null;
     renderUkPartyLeadersSummary();
     fetchUkGeojson().then((geojson) => {
-      if (!countryViewCurrent("uk")) return;
+      if (!ukElectionShowing("uk-byelection-selected")) return;
       renderUkConstituencies(geojson);
     });
   });
@@ -37901,7 +37913,7 @@ document.querySelectorAll('#uk-office-toggle button[data-office="SCOTTISH_PARLIA
     seneddView = "top";
     currentSeneddConstituencyId = null;
     Promise.all([fetchScotlandConstituenciesGeojson(), fetchScotlandRegionResults()]).then(() => {
-      if (!countryViewCurrent("uk")) return;
+      if (!ukElectionShowing("scotland-election-selected")) return;
       renderScotlandTopMap();
       renderScotlandNationalSummary();
     });
@@ -37930,7 +37942,7 @@ document.querySelectorAll('#uk-office-toggle button[data-office="SENEDD"]').forE
     appLayout.classList.add("senedd-election-selected");
     seneddView = "top";
     Promise.all([fetchSeneddConstituenciesGeojson(), fetchSeneddResults()]).then(([geojson]) => {
-      if (!countryViewCurrent("uk")) return;
+      if (!ukElectionShowing("senedd-election-selected")) return;
       renderSeneddConstituencies(geojson);
       renderSeneddNationalSummary();
     });
