@@ -49,7 +49,7 @@ JS_CONSTANTS = [
     ("SENEDD_ELECTION_DATE", "Wales", "uk.svg", "Senedd Election"),
     ("BRAZIL_ELECTION_DATE", "Brazil", "brazil.svg", "Presidential Election, First Round"),
     ("ELSALVADOR_ELECTION_DATE", "El Salvador", "elsalvador.svg", "Presidential and Legislative Elections"),
-    ("SPAIN_ELECTION_DATE", "Spain", "spain.svg", "General Election"),
+    ("SPAIN_ELECTION_DATE", "Spain", "spain.svg?v=2", "General Election"),
     ("HUNGARY_ELECTION_DATE", "Hungary", "hungary.svg", "Parliamentary Election"),
     ("THAILAND_ELECTION_DATE", "Thailand", "thailand.svg", "General Election"),
     ("NEPAL_ELECTION_DATE", "Nepal", "nepal.svg", "House of Representatives Election"),
