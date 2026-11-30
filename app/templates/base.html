@@ -217,7 +217,7 @@
       <span>Taiwan — Local Elections</span>
     </div>
     <div class="uk-topbar-label hidden" id="spain-topbar-label">
-      <img src="/static/images/flags/spain.svg" alt="" class="uk-flag-icon">
+      <img src="/static/images/flags/spain.svg?v=2" alt="" class="uk-flag-icon">
       <span>Spain — General Election</span>
     </div>
     <div class="uk-topbar-label hidden" id="canada-topbar-label">
@@ -230,7 +230,7 @@
                          'SRB': ('serbia', 'Serbia'), 'AUS': ('australia', 'Australia'), 'EST': ('estonia', 'Estonia'), 'FIN': ('finland', 'Finland'), 'MEX': ('mexico', 'Mexico')} %}
     {% if poll_country is defined and poll_country in poll_flags %}
     <div class="uk-topbar-label" id="poll-country-topbar-label">
-      <img src="/static/images/flags/{{ poll_flags[poll_country][0] }}.svg" alt="" class="uk-flag-icon">
+      <img src="/static/images/flags/{{ poll_flags[poll_country][0] }}.svg{% if poll_country == 'ESP' %}?v=2{% endif %}" alt="" class="uk-flag-icon">
       <span>{{ poll_flags[poll_country][1] }}</span>
     </div>
     {% elif request.url.path.startswith('/polls') %}

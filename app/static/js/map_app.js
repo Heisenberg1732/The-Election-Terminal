@@ -10150,7 +10150,7 @@ registerWorldYearCountry(2027, "SLV", {
 // updater. Historical comparisons and pre-election zeros are never live votes.
 // ---------------------------------------------------------------------
 
-const SPAIN_FLAG_HTML = `<img src="/static/images/flags/spain.svg" alt="" class="tooltip-flag-icon">`;
+const SPAIN_FLAG_HTML = `<img src="/static/images/flags/spain.svg?v=2" alt="" class="tooltip-flag-icon">`;
 const SPAIN_ELECTION_DATE = "November 29, 2026";
 
 let spainResults = null;
