@@ -852,8 +852,8 @@ function drawTrendChart(container, series, points, opts) {
         const perWeek = f.slope * 7 * 100;
         const trend = Math.abs(perWeek) < 0.05 ? "flat" : `${perWeek > 0 ? "+" : "\u2212"}${Math.abs(perWeek).toFixed(2)} pts/week`;
         const swatch = `<span class="color-swatch" style="background:${s.color}"></span>`;
-        const projected = day > reg.lastDay ? " (projected)" : day < reg.firstDay ? " (before first poll)" : "";
-        return `<div>${swatch}${pollEsc(s.label)}: ${tooltipValueLabel(f.value)}${projected} <span class="hint">trend ${trend}</span></div>`;
+        const outside = day < reg.firstDay ? " (before first poll)" : "";          // past the last poll the line is dashed
+        return `<div>${swatch}${pollEsc(s.label)}: ${tooltipValueLabel(f.value)}${outside} <span class="hint">trend ${trend}</span></div>`;
       })
       .join("");
     return `<strong>${fmt(asOfDate)}</strong><div class="tooltip-more">Regression fit</div>${rows}`;

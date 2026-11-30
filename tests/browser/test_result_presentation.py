@@ -66,7 +66,7 @@ def test_outcome_badges_follow_corrections_ties_and_live_status(result_page):
       document.querySelector('#russia-candidate-list .candidate-row').insertAdjacentHTML('beforeend','<span>60.0% — 600</span>');
     }''')
     page.wait_for_function('document.querySelector("#russia-candidate-list").dataset.parliamentProjection === "PENDING"')
-    assert panel.locator(".parliament-projection-status").inner_text() == "Projection pending"
+    assert panel.locator(".parliament-projection-status").count() == 0          # no "Projected" / "Projection pending" label
     assert panel.locator(".badge-winner").count() == 0
     page.evaluate('''() => {
       document.querySelector('#russia-candidate-list .candidate-row > span').insertAdjacentHTML('beforeend',
