@@ -168,8 +168,10 @@ requirements.txt
   full-resolution TIGER/Line geometry to the browser.
 - **U.S. cycles beyond 2026** (2027, 2028): same tables, one election year per request (`X-Election-Year`, `app/db.py`). One `Office` row carries every cycle's
   races, so (a) a rule that walks `office.races` must stay in one year (`race_calling_service.same_cycle_races`), (b) 2026 facts on the row (key race,
-  Senate class, background note, previous party) apply to 2026 only, and (c) a 2028+ general race lists declared candidates, never an uncontested winner,
-  until 60 days out (`ballot_unsettled`). 2028 data: `python -m ingestion.build_us_2028`, then the loaders it names (and again on the server).
+  Senate class, background note, previous party) apply to 2026 only, and (c) a 2028 race (primary or general) lists declared candidates, never an
+  uncontested winner, until 60 days out (`ballot_unsettled`). 2028 primaries: `ingestion/primary_dates_2028.csv` (one dated, sourced row per state; edit it
+  when a state moves its date). 2028 data: `python -m ingestion.build_us_2028`, the loaders it names, then `--prune` (candidates no longer listed) and
+  `--photos` -- and all of it again on the server.
 - **No fabricated data**: If a data source is unavailable, show "data unavailable"
   in the UI rather than generating placeholder numbers.
 
@@ -318,12 +320,16 @@ The rules new work must keep; `tests/test_security.py` enforces most of them.
 - **Before a deploy**: `python scripts/osv_scan.py constraints.txt` reports 0 advisories; secrets go in the host's secret store, never in `fly.toml`.
 
 ## Phones and tablets
-Used **sideways only** (owner's decision): held upright, a "rotate your device" screen covers the program (`.orientation-lock-overlay`, `base.html` /
-`style.css`). **Sideways they show the computer's own layout, scaled to the screen** (owner's decision, 2026-11-30). The viewport script in `base.html`
-lays the page out as a small computer window and the browser shrinks it: at least 1040 x 520 on a phone (about 0.75 scale), 1200 x 760 on a tablet, never
-enlarged on a big tablet. The owner then found the first, 1440-wide version too small and asked for **the sweet spot between function and looks**: do not
-shrink further. The only sizing rules allowed are in the `(pointer: coarse) and (max-height: 640px)` block of `style.css` (phones: narrower sidebars,
-one-line top bar, smaller boxes over the map); nothing may move or hide. `tests/browser/test_mobile_layout.py` checks it.
+Usable **both upright and sideways** (owner's decision, 2026-12-01; the earlier "rotate your device" screen is gone). The viewport script in `base.html`
+lays the page out larger than the screen and the browser shrinks it.
+**Sideways they show the computer's own layout, scaled to the screen** (owner's decision, 2026-11-30): at least 1040 x 520 on a phone (about 0.75 scale),
+1200 x 760 on a tablet, never enlarged on a big tablet. The owner then found the first, 1440-wide version too small and asked for **the sweet spot between
+function and looks**: do not shrink further. The only sideways sizing rules allowed are in the `(pointer: coarse) and (max-height: 640px)` block of
+`style.css` (phones: narrower sidebars, one-line top bar, smaller boxes over the map); nothing may move or hide.
+**Upright** (600 wide on a phone, at least 900 on a tablet): the map on top, the two sidebars side by side under it, each scrolling by itself, the top bar
+free to wrap, the drawing tools in a row. Rules: the "phones and tablets held upright" block of `style.css`; behaviour: `static/js/portrait.js`. A new box
+placed over the map needs a place there too. Whole-map fits go through `fitClearOfControls` (`map_app.js`) so the zoom buttons and keys stay off the
+country on every screen. `tests/browser/test_mobile_layout.py` checks it.
 
 ## Publishing to the live website (theelectionterminal.com)
 The site runs a separate copy on the owner's Windows server. **Changes here go live by themselves** (owner's decision, 2026-11-28): a scheduled

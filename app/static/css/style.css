@@ -4501,40 +4501,6 @@ body.us-2028-mode .polls-nav-link, body.us-2028-mode #nav-dropdown-polls { displ
 .trend-legend-item { display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.7rem; color: #555; }
 .trend-legend-icon { flex: 0 0 auto; overflow: visible; }
 
-/* ---------- phone/tablet: landscape-only ---------- */
-/* (pointer: coarse) is this device's PRIMARY pointer being touch, not
-   just a touchscreen being present -- same real signal remote_sync.js's
-   own isTouchPrimaryDevice uses (a touchscreen laptop, whose primary
-   pointer is still its trackpad, correctly stays exempt from this). */
-.orientation-lock-overlay {
-  display: none;
-  position: fixed;
-  inset: 0;
-  z-index: 99999;
-  background: #1a1a2e;
-  color: #fff;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 2rem;
-}
-@media (pointer: coarse) and (orientation: portrait) {
-  .orientation-lock-overlay { display: flex; }
-}
-.orientation-lock-message { max-width: 320px; }
-.orientation-lock-message p { font-size: 1rem; line-height: 1.5; margin: 0; }
-.orientation-lock-icon {
-  width: 56px;
-  height: 56px;
-  margin-bottom: 1.2rem;
-  animation: orientation-lock-rotate-hint 1.8s ease-in-out infinite;
-}
-@keyframes orientation-lock-rotate-hint {
-  0%, 15% { transform: rotate(0deg); }
-  50%, 65% { transform: rotate(90deg); }
-  100% { transform: rotate(90deg); }
-}
-
 /* ---------- phones and tablets: the computer's layout, scaled ---------- */
 /* base.html lays the page out as a small computer window and the browser shrinks the whole of it, so every part stays where it is on a computer. A tablet
    needs nothing more than how a finger behaves. */
@@ -4566,6 +4532,44 @@ body.us-2028-mode .polls-nav-link, body.us-2028-mode #nav-dropdown-polls { displ
   #map-widget-layer > .spain-overseas-panel { zoom: 0.64; top: 5.4rem; }
   #map > #national-legend-panel { max-width: 12rem; }
   #national-legend-panel .national-legend-row { white-space: normal; }
+}
+
+/* ---------- phones and tablets held upright ---------- */
+/* The map takes the top of the screen and the two sidebars sit side by side under it, each scrolling by itself (portrait.js says which of them the view has).
+   The top bar may run onto a second row, and the drawing tools lie in a row so that they take height, which an upright map has, rather than width. */
+@media (pointer: coarse) and (orientation: portrait) {
+  .topbar { flex-wrap: wrap; row-gap: 0.35rem; column-gap: 0.45rem; padding: 0.5rem 0.7rem; }
+  .topbar .brand { font-size: 1rem; margin-right: 0; }
+  .topbar .nav-dropdown-trigger, .topbar .polls-nav-link, .topbar [class$="-topbar-label"] { white-space: nowrap; }
+  .topbar .state-name { flex: 0 1 auto; max-width: 100%; }
+
+  .app-layout, .app-layout.state-mode, .app-layout.country-mode, .app-layout.margin-map-mode { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important; grid-template-rows: minmax(0, 1fr); }
+  .app-layout > #map { grid-column: 1 / -1; grid-row: 1; min-height: 0; }
+  .app-layout.upright-left, .app-layout.upright-right { grid-template-rows: minmax(0, 57fr) minmax(0, 43fr); }
+  .app-layout > .race-selector, .app-layout > .county-panel { grid-row: 2; min-height: 0; padding: 0.7rem; border-top: 1px solid #d5d9e0; overflow-y: auto; overscroll-behavior: contain; }
+  .app-layout > .race-selector { grid-column: 1; }
+  .app-layout > .county-panel { grid-column: 2; }
+  .app-layout.upright-left:not(.upright-right) > .race-selector, .app-layout.upright-right:not(.upright-left) > .county-panel { grid-column: 1 / -1; }
+  #map > .sidebar-toggle { display: none; }
+  .color-mode-toggle, .county-select-mode-toggle, .county-panel [class$="-mode-toggle"], .county-panel [class$="-map-toggle"], .county-panel [id$="-map-toggle"] { flex-wrap: wrap; }
+
+  #map > .map-tools-panel { top: 4.2rem; display: flex; align-items: center; gap: 0.5rem; }
+  #map > .map-tools-panel .map-tools-header { margin: 0; flex-direction: column; gap: 0.2rem; }
+  #map > .map-tools-panel .map-tools-buttons { flex-direction: row; flex-wrap: wrap; gap: 0.3rem; }
+  #map > .map-tools-panel.collapsed .map-tools-buttons { display: none; }
+  .app-layout.state-mode > #map > .map-tools-panel, .app-layout.margin-map-mode > #map > .map-tools-panel { top: 0.5rem; }
+  /* An upright map has empty room under the country, not beside it: the keys go to the bottom. */
+  .app-layout.state-mode > #map > .map-legends-stack { top: auto; bottom: 0.6rem; left: 0.6rem; right: auto; flex-direction: row; align-items: flex-end; max-width: calc(100% - 13.5rem); flex-wrap: wrap; }
+  #map > .national-legend-panel:not(#country-key-panel) { top: auto !important; bottom: 7.5rem !important; right: 0.6rem !important; left: auto !important; transform: none !important; }      /* above the zoom buttons */
+  #map > .zoom-control, #map > .map-legends-stack, #map > .national-legend-panel, #map > .us-chamber-balance-dock, #map > #state-legislature-balance-bar { zoom: 0.85; }
+  #map > .us-chamber-balance-dock, #map > #state-legislature-balance-bar { top: 9.4rem; max-width: 94%; }
+  #map-widget-layer > .spain-overseas-panel { zoom: 0.62; top: 7rem; }
+  #map-widget-layer > .denmark-overseas-panel { top: 8.5rem; }      /* below the row of tools */
+  #sweden-leveling-seats-panel, #germany-partylist-seats-panel, #morocco-partylist-seats-panel, #malta-gender-corrective-seats-panel { zoom: 0.6; }
+
+  .faq-page, .polls-page, .poll-grading-page, .race-polling-page { margin-left: auto; margin-right: auto; padding-left: 0.75rem; padding-right: 0.75rem; max-width: 100%; box-sizing: border-box; }
+  .race-polling-table-wrap, .poll-table-wrap { overflow-x: auto; max-width: 100%; }
+  .polls-filter-bar { flex-wrap: wrap; gap: 0.6rem; }
 }
 
 /* Country map key (see country_key.js): same panel look as the world Map

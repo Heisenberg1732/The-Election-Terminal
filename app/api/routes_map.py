@@ -4791,7 +4791,7 @@ def _has_pending_sibling_primary(race: Race) -> bool:
     primary is actually decided, so a GENERAL race can show only one real
     Candidate row for a purely temporary reason (the OTHER party's primary
     is still LIVE/UPCOMING), not because it's genuinely uncontested."""
-    if race_calling_service.ballot_unsettled(race):        # a later cycle's list of declared candidates is not a ballot yet
+    if race_calling_service.ballot_unsettled(race):        # a list of declared candidates is not a ballot yet (nobody on it is unopposed)
         return True
     return race.election_type == ElectionType.GENERAL and any(
         r.election_type == ElectionType.PRIMARY and r.status != RaceStatus.CALLED

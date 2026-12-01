@@ -1476,8 +1476,10 @@ function mapControlBoxes(frame) {
   const zoom = document.getElementById("zoom-control")?.getBoundingClientRect();
   if (zoom?.width) add(zoom);
   else if (mode !== "national") add({ left: frame.right - 16 - ZOOM_CONTROL_SIZE[0], top: frame.bottom - 16 - ZOOM_CONTROL_SIZE[1], right: frame.right - 16, bottom: frame.bottom - 16 });
-  // A phone's map is short, and a key takes much of its height: the keys that are up are cleared too.
-  if (window.matchMedia("(pointer: coarse) and (max-height: 640px)").matches) document.querySelectorAll("#map > .map-legends-stack, #map > #national-legend-panel, #map > #country-key-panel").forEach((key) => {
+  // A phone's map is short (and an upright one narrow), and a key takes much of it: the keys that are up are cleared too.
+  const keys = window.matchMedia("(pointer: coarse) and (max-height: 640px), (pointer: coarse) and (orientation: portrait)").matches ? "#map > .map-legends-stack, #map > #national-legend-panel, #map > #country-key-panel"
+    : mode === "state" ? "#map > .map-legends-stack" : "";      // a state's own keys sit in its top-right corner on every screen
+  if (keys) document.querySelectorAll(keys).forEach((key) => {
     const box = key.getBoundingClientRect();
     if (box.width) add(box);
   });
@@ -1507,27 +1509,62 @@ function coveredControl(projection, drawn, boxes, width, height) {
   }) || null;
 }
 // projection.fitExtent(extent, object), except that a whole-map fit which would leave part of the country under the tools or the zoom buttons is made again in the room
-// beside them (or above / below them), whichever keeps the country largest. A map that is clear of them, an inset's own small fit and the world map are untouched.
+// beside them (or above / below them), whichever keeps the country large and near the middle; it is then slid back towards the middle as far as it can go. A map that
+// is clear of them, an inset's own small fit and the world map are untouched.
 function fitClearOfControls(projection, extent, object, drawn = object) {
   projection.fitExtent(extent, object);
   const node = svg.node(), width = node.clientWidth, height = node.clientHeight;
   let [[x0, y0], [x1, y1]] = extent;
   if (showingWorld || !width || !height || x1 - x0 < width * 0.55 || y1 - y0 < height * 0.55) return projection;
   const controls = mapControlBoxes(node.getBoundingClientRect());
-  for (let pass = 0; pass < controls.length * 2; pass++) {      // making room for one box can bring the country under another
+  const middle = () => { const [[a, b], [c, d]] = d3.geoPath(projection).bounds(object); return [(a + c) / 2, (b + d) / 2]; };
+  const home = middle();      // where the plain fit put the country
+  // Every way of making room (beside or above / below each box in the way), judged by how large and how central it leaves the country.
+  let best = null;
+  const fit = (room) => projection.fitExtent([[room[0], room[1]], [room[2], room[3]]], object);
+  const explore = (room, depth) => {
+    fit(room);
     const box = coveredControl(projection, drawn, controls, width, height);
-    if (!box) break;
-    const sideways = (box.left + box.right) / 2 < width / 2 ? [Math.max(x0, box.right), y0, x1, y1] : [x0, y0, Math.min(x1, box.left), y1];
-    const upright = (box.top + box.bottom) / 2 < height / 2 ? [x0, Math.max(y0, box.bottom), x1, y1] : [x0, y0, x1, Math.min(y1, box.top)];
-    const options = [sideways, upright].filter(([a, b, c, d]) => c - a > width * 0.35 && d - b > height * 0.35)
-      .map((room) => ({ room, scale: projection.fitExtent([[room[0], room[1]], [room[2], room[3]]], object).scale() }))
-      .sort((a, b) => b.scale - a.scale);
-    if (options.length) [x0, y0, x1, y1] = options[0].room;
-    projection.fitExtent([[x0, y0], [x1, y1]], object);
-    if (!options.length) break;
-  }
+    if (!box) {
+      slideTowards(projection, object, drawn, home, controls, width, height);
+      const [x, y] = middle();
+      // large, and little off-centre (too high or low shows more than off to one side)
+      const worth = projection.scale() * Math.max(0.2, 1 - (2.5 * Math.hypot((x - home[0]) / 2, y - home[1])) / Math.min(width, height));
+      if (!best || worth > best.worth) best = { room, worth, translate: projection.translate() };
+      return;
+    }
+    if (depth >= controls.length) return;
+    const [a, b, c, d] = room;
+    const sideways = (box.left + box.right) / 2 < width / 2 ? [Math.max(a, box.right), b, c, d] : [a, b, Math.min(c, box.left), d];
+    const upright = (box.top + box.bottom) / 2 < height / 2 ? [a, Math.max(b, box.bottom), c, d] : [a, b, c, Math.min(d, box.top)];
+    [sideways, upright].filter((r) => r[2] - r[0] > width * 0.35 && r[3] - r[1] > height * 0.35).forEach((r) => explore(r, depth + 1));
+  };
+  explore([x0, y0, x1, y1], 0);
+  fit(best ? best.room : [x0, y0, x1, y1]);
+  if (best) projection.translate(best.translate);
   settleCornerPanelsSoon(projection, object, width, height);
   return projection;
+}
+// Moves a fitted country back towards `home` (first up or down, then across) as far as it can go without coming under a control.
+function slideTowards(projection, object, drawn, home, controls, width, height) {
+  for (const axis of [1, 0]) {
+    const [[a, b], [c, d]] = d3.geoPath(projection).bounds(object);
+    const gap = home[axis] - (axis ? (b + d) / 2 : (a + c) / 2);
+    if (Math.abs(gap) < 2) continue;
+    const start = projection.translate();
+    const at = (share) => projection.translate(axis ? [start[0], start[1] + gap * share] : [start[0] + gap * share, start[1]]);
+    if (coveredControl(projection, drawn, controls, width, height)) continue;      // not clear to begin with: leave it
+    let clear = 0, blocked = 1;
+    at(1);
+    if (!coveredControl(projection, drawn, controls, width, height)) continue;
+    for (let i = 0; i < 6; i++) {
+      const half = (clear + blocked) / 2;
+      at(half);
+      if (coveredControl(projection, drawn, controls, width, height)) blocked = half;
+      else clear = half;
+    }
+    at(clear);
+  }
 }
 // The boxes the stylesheet pins to a corner of the map. Where one would lie over the country (a short or narrow map), it is moved to clear room and sized to fit it.
 const CORNER_PANELS = ["sweden-leveling-seats-panel", "morocco-partylist-seats-panel", "germany-partylist-seats-panel", "malta-gender-corrective-seats-panel", "japan-okinawa-inset"];
@@ -34923,14 +34960,20 @@ function renderRaceSummary(data) {
 }
 
 function renderRaceSummaryBody(data) {
-  // 2028: no primary has been held or scheduled here, so a race lists whoever has declared (none of them is a nominee).
+  // 2028: nothing has been voted on yet, so a race lists whoever has declared. A general election with primaries ahead of it lists nobody until nominees exist.
   const declaredOnly = usElectionYear === 2028 && (!data.available || data.no_votes_yet);
   if (declaredOnly) {
     const people = data.candidates || [];
+    const loaded = (racesCache[currentStateFips] || []).concat(...Object.values(districtRacesCache));
+    const race = loaded.find((r) => r.id === selectedRaceId);
+    const isPrimary = !!race && race.election_type === "PRIMARY";
+    const primariesAhead = !!race && !isPrimary && loaded.some((r) => r.election_type === "PRIMARY" && r.office_type === race.office_type && r.district === race.district);
+    const day = race ? new Date(`${race.election_date}T12:00:00`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : "";
+    const nobody = primariesAhead ? "The nominees will be chosen in the primaries (see the Primary tab)." : "No candidates have declared for this race yet.";
     summaryOut().innerHTML = `
-      <h3>Declared Candidates</h3>
-      ${people.length ? candidateRowsHtml(people, { showResult: false, uncontested: false }) : '<p class="hint">No candidates have declared for this race yet.</p>'}
-      <div class="reporting">Election Day: November 7, 2028.${people.length ? " Primaries are still to come." : ""}</div>
+      <h3>${primariesAhead ? "General Election" : "Declared Candidates"}</h3>
+      ${people.length ? candidateRowsHtml(people, { showResult: false, uncontested: false }) : `<p class="hint">${nobody}</p>`}
+      <div class="reporting">${isPrimary ? "Primary Election" : "Election Day"}${day ? `: ${day}` : ""}.</div>
     `;
     return;
   }
@@ -36928,6 +36971,8 @@ function renderHouseRaceList(races) {
   const listOffice = currentNationalOfficeType;
   const generation = stateViewGeneration;
   districtRacesCache[`${currentStateFips}:${currentDistrictFips}:${currentNationalOfficeType}`] = races;
+  // A later cycle offers the Primary switch only where this district has a primary.
+  if (usElectionYear > 2026 && houseElectionToggleEl) houseElectionToggleEl.style.display = races.some((r) => r.election_type === "PRIMARY") ? "" : "none";
   if (topbarKeyRaceBadge) {
     topbarKeyRaceBadge.style.display = races.some((r) => r.is_key_race) ? "inline-block" : "none";
   }
@@ -37154,7 +37199,7 @@ function showDistrictCounties(fips, districtFips, districtName, viaAtLarge, cook
   districtListEl.innerHTML = "";
   if (houseElectionToggleEl) {
     // Louisiana's 2026 U.S. House races are one open election on 3 November (a runoff follows if nobody wins a majority): there is no party primary to switch to.
-    houseElectionToggleEl.style.display = houseHasNoPrimary(fips) || usElectionYear > 2026 ? "none" : "";      // no later cycle has a House primary loaded
+    houseElectionToggleEl.style.display = houseHasNoPrimary(fips) || usElectionYear === 2027 ? "none" : "";      // (2027 has no House races)
     houseElectionToggleEl.querySelectorAll("button").forEach((b) => b.classList.toggle("active", b.dataset.type === "GENERAL"));
   }
 

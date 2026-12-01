@@ -1,0 +1,52 @@
+state_abbr,election_date,system,source_url,rule,checked
+AL,2028-03-07,PARTISAN,https://sos.alabama.gov/sites/default/files/2026-11/Alabama%20Election%20Chart%202026-2036%2011.17.2026.pdf,Secretary of State election chart: 2028 primary 7 March (first Tuesday in March in a presidential-primary year).,2026-12-01
+AK,2028-08-15,TOP_FOUR,https://www.akleg.gov/basis/statutes.asp?media=print&secStart=15.25.020&secEnd=15.25.020,Third Tuesday in August of every even-numbered year (AS 15.25.020).,2026-12-01
+AZ,2028-07-18,PARTISAN,https://www.azleg.gov/ars/16/00201.htm,Second to last Tuesday in July (A.R.S. 16-201).,2026-12-01
+AR,2028-03-07,PARTISAN,https://arkleg.state.ar.us/Home/FTPDocument?path=%2FACTS%2F2025R%2FPublic%2FACT405.pdf,First Tuesday after the first Monday in March in presidential years (2025 Act 405).,2026-12-01
+CA,2028-03-07,TOP_TWO,https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=ELEC&sectionNum=1201,First Tuesday after the first Monday in March in presidential years (Elec. Code 1201).,2026-12-01
+CO,2028-06-27,PARTISAN,https://colorado.public.law/statutes/crs_1-4-101,Last Tuesday of June in even-numbered years (C.R.S. 1-4-101).,2026-12-01
+CT,2028-08-08,PARTISAN,https://www.cga.ct.gov/current/pub/chap_153.htm,Second Tuesday in August (Conn. Gen. Stat. ch. 153).,2026-12-01
+DE,2028-09-12,PARTISAN,https://delcode.delaware.gov/title15/c031/sc01/index.html,Second Tuesday after the first Monday in September (15 Del. C. ch. 31).,2026-12-01
+DC,2028-06-06,PARTISAN,https://code.dccouncil.gov/us/dc/council/code/sections/1-1001.10,First Tuesday in June in a presidential election year (D.C. Code 1-1001.10).,2026-12-01
+FL,2028-08-22,PARTISAN,https://www.flsenate.gov/Laws/Statutes/2026/100.061,Tuesday 11 weeks before the general election (Fla. Stat. 100.061).,2026-12-01
+GA,2028-05-23,PARTISAN,https://georgiacommons.org/code/21-2-150,Tuesday of the 24th week before the November general election (O.C.G.A. 21-2-150).,2026-12-01
+HI,2028-08-12,PARTISAN,https://www.capitol.hawaii.gov/hrscurrent/Vol01_Ch0001-0042F/HRS0012/HRS_0012-0002.htm,Second Saturday of August (HRS 12-2).,2026-12-01
+ID,2028-05-16,PARTISAN,https://legislature.idaho.gov/statutesrules/idstat/Title34/T34CH6/SECT34-601,Third Tuesday in May (Idaho Code 34-601).,2026-12-01
+IL,2028-03-21,PARTISAN,https://ilga.gov/documents/legislation/ilcs/documents/001000050K2A-1.1.htm,Third Tuesday in March (10 ILCS 5/2A-1.1).,2026-12-01
+IN,2028-05-02,PARTISAN,https://codes.findlaw.com/in/title-3-elections/in-code-sect-3-10-1-3/,First Tuesday after the first Monday in May (Ind. Code 3-10-1-3).,2026-12-01
+IA,2028-06-06,PARTISAN,https://www.legis.iowa.gov/docs/code/2026/43.7.pdf,First Tuesday after the first Monday in June (Iowa Code 43.7).,2026-12-01
+KS,2028-08-01,PARTISAN,https://ksrevisor.gov/statutes/chapters/ch25/025_002_0003.html,First Tuesday of August (K.S.A. 25-203).,2026-12-01
+KY,2028-05-16,PARTISAN,https://apps.legislature.ky.gov/law/statutes/statute.aspx?id=51687,First Tuesday after the third Monday in May (KRS statute).,2026-12-01
+LA,2028-03-25,PARTISAN,https://sos.la.gov/media/lppk0ch5/elections-calendar-2028.pdf,Spring party primary on the last Saturday in March (Secretary of State 2028 calendar; La. R.S. 18).,2026-12-01
+ME,2028-06-13,PARTISAN,https://legislature.maine.gov/statutes/21-A/title21-Asec339.html,Second Tuesday of June (21-A M.R.S. 339).,2026-12-01
+MD,2028-04-25,PARTISAN,https://mgaleg.maryland.gov/mgawebsite/laws/StatuteText?article=gel&section=8-201,Fourth Tuesday in April in presidential years (Elec. Law 8-201).,2026-12-01
+MA,2028-09-19,PARTISAN,https://malegislature.gov/Laws/GeneralLaws/PartI/TitleVIII/Chapter53/Section28,"Statutory default: seventh Tuesday before the state election (G.L. c.53 s.28). The legislature or Secretary has moved it earlier before.",2026-12-01
+MI,2028-08-08,PARTISAN,https://www.legislature.mi.gov/Laws/MCL?objectName=mcl-168-534,Tuesday after the first Monday in August (MCL 168.534).,2026-12-01
+MN,2028-08-08,PARTISAN,https://www.revisor.mn.gov/statutes/cite/204D.03,Second Tuesday in August (Minn. Stat. 204D.03).,2026-12-01
+MS,2028-03-14,PARTISAN,https://codes.findlaw.com/ms/title-23-elections/ms-code-sect-23-15-1083,Second Tuesday in March for congressional primaries in a presidential year (Miss. Code 23-15-1083).,2026-12-01
+MO,2028-08-08,PARTISAN,https://revisor.mo.gov/main/OneSection.aspx?section=115.121,First Tuesday after the first Monday in August (RSMo 115.121).,2026-12-01
+MT,2028-06-06,PARTISAN,https://archive.legmt.gov/bills/mca/title_0130/chapter_0010/part_0010/section_0070/0130-0010-0010-0070.html,First Tuesday after the first Monday in June (MCA 13-1-107).,2026-12-01
+NE,2028-05-09,PARTISAN,https://nebraskalegislature.gov/laws/statutes.php?statute=32-401,First Tuesday after the second Monday in May (Neb. Rev. Stat. 32-401).,2026-12-01
+NV,2028-06-13,PARTISAN,https://www.leg.state.nv.us/NRS/NRS-293.html,Second Tuesday in June (NRS 293).,2026-12-01
+NH,2028-06-13,PARTISAN,https://gc.nh.gov/rsa/html/LXIII/653/653-8.htm,Second Tuesday in June from 2028 (RSA 653:8).,2026-12-01
+NJ,2028-06-06,PARTISAN,https://nj.gov/state/dos-statutes-elections-19-20-29.shtml,Tuesday after the first Monday in June (N.J.S.A. Title 19).,2026-12-01
+NM,2028-06-06,PARTISAN,https://codes.findlaw.com/nm/chapter-1-elections/nm-st-sect-1-8-11/,First Tuesday after the first Monday in June (NMSA 1-8-11).,2026-12-01
+NY,2028-06-27,PARTISAN,https://www.nysenate.gov/legislation/laws/ELN/8-100,Fourth Tuesday in June (Elec. Law 8-100).,2026-12-01
+NC,2028-03-07,PARTISAN,https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_163/GS_163-1.html,Tuesday after the first Monday in March (G.S. 163-1).,2026-12-01
+ND,2028-06-13,PARTISAN,https://ndlegis.gov/cencode/t16-1c11.pdf,Second Tuesday in June (N.D.C.C. 16.1-11).,2026-12-01
+OH,2028-03-21,PARTISAN,https://codes.ohio.gov/ohio-revised-code/section-3501.01,Third Tuesday after the first Monday in March in presidential-primary years (R.C. 3501.01).,2026-12-01
+OK,2028-06-20,PARTISAN,https://oklegislature.gov/OK_Statutes/CompleteTitles/os26.pdf,Third Tuesday in June (26 O.S.). A proposed top-two system is before the state Supreme Court.,2026-12-01
+OR,2028-05-16,PARTISAN,https://www.oregonlegislature.gov/bills_laws/ors/ors254.html,Third Tuesday in May (ORS 254).,2026-12-01
+PA,2028-04-25,PARTISAN,https://www.palegis.us/statutes/unconsolidated/law-information/view-statute?txtType=PDF&SessYr=1937&ActNum=0320.&SessInd=0,Fourth Tuesday of April in a presidential year (Election Code of 1937).,2026-12-01
+RI,2028-09-12,PARTISAN,https://webserver.rilegislature.gov/Statutes/TITLE17/17-15/17-15-1.htm,Eighth Tuesday before the state election (R.I. Gen. Laws 17-15-1).,2026-12-01
+SC,2028-06-13,PARTISAN,https://www.scstatehouse.gov/code/t07c013.php,Second Tuesday in June (S.C. Code 7-13-40).,2026-12-01
+SD,2028-06-06,PARTISAN,https://sdlegislature.gov/api/Statutes/12-2-1.html,First Tuesday after the first Monday in June (SDCL 12-2-1).,2026-12-01
+TN,2028-08-03,PARTISAN,https://codes.findlaw.com/tn/title-2-elections/tn-code-sect-2-1-104/,Regular August election: first Thursday in August (Tenn. Code 2-1-104).,2026-12-01
+TX,2028-03-07,PARTISAN,https://tcss.legis.texas.gov/resources/EL/htm/EL.41.htm,First Tuesday in March (Elec. Code 41).,2026-12-01
+UT,2028-06-27,PARTISAN,https://le.utah.gov/xcode/Title20A/Chapter1/C20A-1-P2_1800010118000101.pdf,Fourth Tuesday of June (Utah Code 20A-1).,2026-12-01
+VT,2028-08-08,PARTISAN,https://legislature.vermont.gov/statutes/section/17/049/02351,Second Tuesday in August (17 V.S.A. 2351).,2026-12-01
+VA,2028-06-20,PARTISAN,https://law.lis.virginia.gov/vacode/title24.2/chapter5/section24.2-515/,Third Tuesday in June (Code of Va. 24.2-515).,2026-12-01
+WA,2028-08-01,TOP_TWO,https://app.leg.wa.gov/RCW/default.aspx?cite=29A.04.311,First Tuesday of August (RCW 29A.04.311).,2026-12-01
+WV,2028-05-09,PARTISAN,https://sos.wv.gov/media/467/download?inline=,Second Tuesday in May (Secretary of State calendar citing W. Va. Code 3-5-1).,2026-12-01
+WI,2028-08-08,PARTISAN,https://docs.legis.wisconsin.gov/document/statutes/5.02(12s),Second Tuesday in August (Wis. Stat. 5.02).,2026-12-01
+WY,2028-08-22,PARTISAN,https://sos.wyo.gov/Forms/Publications/ElectionCode.pdf,First Tuesday after the third Monday in August (Wyo. Election Code).,2026-12-01
