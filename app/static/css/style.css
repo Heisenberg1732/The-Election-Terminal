@@ -4532,12 +4532,36 @@ body.us-2027-mode .polls-nav-link, body.us-2027-mode #nav-dropdown-polls { displ
 }
 
 /* ---------- phones and tablets: the computer's layout, scaled ---------- */
-/* base.html lays the page out as a computer window and the browser shrinks the whole of it, so nothing here may rearrange or resize any part of the
-   program for a small screen. These rules only concern how a finger behaves. */
+/* base.html lays the page out as a small computer window and the browser shrinks the whole of it, so every part stays where it is on a computer. A tablet
+   needs nothing more than how a finger behaves. */
 @media (pointer: coarse) {
   html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }      /* a browser enlarging text on its own would break the proportions */
   body { overscroll-behavior: none; }
   .app-svg { touch-action: none; }      /* a finger on the map moves and zooms the map; elsewhere two fingers zoom the page */
+  /* A very long race name is cut short rather than pushing the top bar's buttons off the screen. */
+  .topbar .state-name { min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .topbar [id$="-pvi"] { white-space: nowrap; }
+}
+/* A phone's window is much shorter than a computer's. So that the map keeps the share of the screen it has on a computer, the sidebars are narrower, the top
+   bar stays on one line, and the boxes over the map (tools, keys, zoom buttons, balance bar, insets) are drawn a little smaller. Nothing moves or hides. */
+@media (pointer: coarse) and (max-height: 640px) {
+  .app-layout { --left-col-width: 200px; --right-col-width: 250px; }
+  .race-selector, .county-panel { padding: 0.6rem; font-size: 0.9rem; }
+  .color-mode-toggle, .county-select-mode-toggle, .county-panel [class$="-mode-toggle"], .county-panel [class$="-map-toggle"], .county-panel [id$="-map-toggle"] { flex-wrap: wrap; }
+  .county-panel button { padding-left: 0.4rem; padding-right: 0.4rem; font-size: 0.74rem; }
+  .topbar { gap: 0.4rem; padding-left: 0.6rem; padding-right: 0.6rem; }
+  .topbar .brand { font-size: 0.95rem; margin-right: 0; }
+  .topbar .state-name, .topbar [class$="-topbar-label"], .topbar .nav-dropdown-trigger, .topbar .polls-nav-link { white-space: nowrap; }
+  .topbar .nav-dropdown-trigger, .topbar .polls-nav-link { font-size: 0.74rem; padding-left: 0.45rem; padding-right: 0.45rem; }
+  #map > .map-tools-panel, #map > .zoom-control, #map > .back-to-world-btn, #map > .national-legend-panel, #map > .map-legends-stack, #map > .peru-legend,
+  #map > .swing-key, #map > .swing-controls, #map > .us-chamber-balance-dock, #map > #state-legislature-balance-bar, #map-widget-layer > .japan-okinawa-inset { zoom: 0.78; }
+  /* Seat tables pinned to a corner. (The others -- Thailand, Nepal, Denmark, Russia, New Zealand, Algeria -- are placed and sized to the room by map_app.js.) */
+  #sweden-leveling-seats-panel, #germany-partylist-seats-panel, #morocco-partylist-seats-panel, #malta-gender-corrective-seats-panel { zoom: 0.55; }
+  /* Drawn smaller, a box's distance from the top shrinks with it: these start lower so that they stay below the sidebar arrow buttons. */
+  #map > .map-tools-panel, #map > .map-legends-stack { top: 4.45rem; }
+  #map-widget-layer > .spain-overseas-panel { zoom: 0.64; top: 5.4rem; }
+  #map > #national-legend-panel { max-width: 12rem; }
+  #national-legend-panel .national-legend-row { white-space: normal; }
 }
 
 /* Country map key (see country_key.js): same panel look as the world Map

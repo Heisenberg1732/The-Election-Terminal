@@ -1,5 +1,6 @@
-"""Phones and tablets (the viewport script in templates/base.html): used sideways only; sideways they show the computer's own layout, scaled to the screen,
-so every part keeps the computer's size and place relative to the rest. A computer's window is untouched."""
+"""Phones and tablets (the viewport script in templates/base.html): used sideways only; sideways they show the computer's own layout, scaled to the screen.
+A tablet draws exactly what a computer window of that size draws; a phone, whose window is shorter, keeps the arrangement with narrower sidebars and smaller
+boxes so text and buttons stay readable. A computer's window is untouched."""
 from pathlib import Path
 
 import pytest
@@ -63,23 +64,39 @@ def test_held_upright_the_program_asks_to_be_turned(browser, server, width, heig
     assert box["width"] >= width and box["height"] >= height
     page.set_viewport_size({"width": height, "height": width})
     assert not overlay.is_visible()
-    page.wait_for_function("innerWidth >= 1440", timeout=15000)
+    page.wait_for_function("innerWidth >= 1040", timeout=15000)
     context.close()
 
 
-@pytest.mark.parametrize("width, height", [(667, 375), (844, 390), (1180, 820)])
-def test_sideways_it_is_the_computer_layout_scaled_to_the_screen(browser, server, width, height):
+@pytest.mark.parametrize("width, height", [(1024, 768), (1180, 820)])
+def test_a_tablet_shows_the_computer_layout_scaled_to_the_screen(browser, server, width, height):
     mobile = shapes(browser, server, width, height)
     laid_out_width, laid_out_height = mobile[0]["screen"]
-    assert laid_out_width >= 1440 and laid_out_height >= 860
+    assert 1200 <= laid_out_width and width / laid_out_width >= 0.84, "text and buttons are shrunk too far"
     assert abs(laid_out_width / laid_out_height - width / height) < 0.01, "the layout does not have the screen's shape"
     computer = shapes(browser, server, laid_out_width, laid_out_height, touch=False)
-    for phone, desk in zip(mobile, computer):
-        assert phone["rotate"] == "none" and phone["page"] <= phone["screen"][0], "the page is wider than the screen"
-        assert phone["font"] == desk["font"]
-        assert ".map-tools-panel" in phone["boxes"] and phone["boxes"].keys() == desk["boxes"].keys()
+    for tablet, desk in zip(mobile, computer):
+        assert tablet["rotate"] == "none" and tablet["page"] <= tablet["screen"][0], "the page is wider than the screen"
+        assert tablet["font"] == desk["font"]
+        assert ".map-tools-panel" in tablet["boxes"] and tablet["boxes"].keys() == desk["boxes"].keys()
         for name, box in desk["boxes"].items():
-            assert all(abs(a - b) <= 2 for a, b in zip(phone["boxes"][name], box)), f"{name} differs from the computer's: {phone['boxes'][name]} / {box}"
+            assert all(abs(a - b) <= 2 for a, b in zip(tablet["boxes"][name], box)), f"{name} differs from the computer's: {tablet['boxes'][name]} / {box}"
+
+
+@pytest.mark.parametrize("width, height", [(667, 375), (844, 390), (932, 430)])
+def test_a_phone_keeps_the_computer_arrangement_at_a_readable_size(browser, server, width, height):
+    national, state = shapes(browser, server, width, height)
+    laid_out_width, laid_out_height = national["screen"]
+    assert width / laid_out_width >= 0.6, "text and buttons are shrunk too far"
+    assert abs(laid_out_width / laid_out_height - width / height) < 0.01
+    for shape in (national, state):
+        assert shape["rotate"] == "none" and shape["page"] <= shape["screen"][0], "the page is wider than the screen"
+        assert ".map-tools-panel" in shape["boxes"], "the drawing tools are missing"
+        assert shape["boxes"]["#topbar"][3] <= 60, "the top bar wrapped onto a second line"
+    left, middle, right = (state["boxes"][name] for name in ("#race-selector", "#map", "#county-panel"))
+    assert left[2] == 200 and right[2] == 250 and middle[2] / laid_out_width >= 0.55, "the map lost its share of the screen"
+    tools, zoom = state["boxes"][".map-tools-panel"], state["boxes"]["#zoom-control"]
+    assert tools[1] + tools[3] < zoom[1] or tools[0] + tools[2] < zoom[0], "the tools and zoom buttons collide"
 
 
 def test_a_desktop_window_keeps_its_own_layout(browser, server):

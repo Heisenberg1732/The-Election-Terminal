@@ -19,7 +19,10 @@ function spainMapLeft(pad) {
 }
 // Room on the right for the inset boxes, while they are on the map.
 function spainMapRight(pad) {
-  return document.getElementById("spain-overseas-panel")?.closest("#map") ? Math.max(pad, 170) : pad;
+  const panel = document.getElementById("spain-overseas-panel");
+  if (!panel?.closest("#map")) return pad;
+  const box = panel.getBoundingClientRect(), map = (document.getElementById("map") || mapEl).getBoundingClientRect();
+  return Math.max(pad, box.width && box.left > map.left + map.width / 2 ? map.right - box.left + 8 : 170);      // measured when it can be: the boxes are smaller on a phone
 }
 
 const SeatDots = (() => {
@@ -260,7 +263,7 @@ const SeatDots = (() => {
     const rooms = units.filter((u) => u.kind === "map").map((u) => measure(u.node.getAttribute("d"), u.node.getBBox()).area / u.colours.length).sort((a, b) => a - b);
     if (!rooms.length) return screen;
     const crowded = Math.sqrt(0.2 * rooms[Math.floor(rooms.length / 2)]) / 1.12;             // from the typical constituency's area per seat
-    return Math.max(Math.min(screen, width > 520 ? 4.5 : 2), Math.min(screen, crowded));
+    return Math.max(Math.min(screen, width > 520 && height > 520 ? 4.5 : 2), Math.min(screen, crowded));      // a phone's map is short: its dots may be smaller
   }
 
   // How far each point of a shape is from its border (0 outside it), sampled on a fine grid. `spots` are the places inside where a block could be centred.
@@ -591,7 +594,7 @@ const SeatDots = (() => {
       }
       // The map: keep off the inset frames and the boxes riding on it, and (unzoomed) off the tools, key and buttons lying over it.
       const obstacles = [
-        ...frames.map((f) => f.frame && f.frame.getBBox()).filter(Boolean).map((b) => [b.x, b.y, b.x + b.width, b.y + b.height]),
+        ...frames.map((f) => f.frame && f.frame.getBBox()).filter(Boolean).map((b) => [b.x - 1, b.y - 1, b.x + b.width + 1, b.y + b.height + 12]),      // (the room an inset's own blocks may use)
         ...[...document.querySelectorAll("#map-widget-layer > *")].map((e) => onMap(e, true)).filter(Boolean),
         ...blocks.filter((b) => b.kind === "box" && b.root === group.root).map((b) => footprint(b, b.sx, b.sy, 1, false)[0]),
       ];
