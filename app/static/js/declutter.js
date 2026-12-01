@@ -60,6 +60,7 @@ const REPORTING_STATUS_RE = /\d+(\.\d+)?\s*%|\bseats? declared\b/i;
       line.classList.remove(HIDDEN);
       if (!beside) el.before(line);
       withBar(line, pct);
+      line.setAttribute("data-dcdone", "1");      // its votes-left line is this one: the finished-count pass below must not add a second
     });
     root.querySelectorAll(".reporting:not([data-dcdone])").forEach((el) => {
       if (el.closest(".map-tooltip, .tooltip-reporting")) return;
