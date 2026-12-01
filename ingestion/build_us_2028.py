@@ -15,11 +15,17 @@ Sources (English Wikipedia, fetched each time this is run; nothing about who is 
   House     "2028 United States House of Representatives elections": every state's district table (and the District of Columbia delegate), with declared
             candidates. The district lines are the ones already loaded (those used in 2026); Maryland and New York have new maps pending as of this build,
             which would need loading when enacted.
-  Date      Tuesday 7 November 2028 (2 U.S.C. 7; the articles give the same date). No 2028 primary is scheduled here: only people who have declared are
-            listed, on the general-election race, and the 2028 map labels them "Declared candidates".
-  Poll close  each state's 2026 general-election close time (ingestion/election_calendar.csv), assumed unchanged until states publish 2028 calendars.
+  Date      Tuesday 7 November 2028 (2 U.S.C. 7; the articles give the same date).
+  Primaries ingestion/primary_dates_2028.csv: each state's 2028 nomination primary, with the statute or election-office page it was checked against and the
+            system (PARTISAN: a Democratic and a Republican primary; TOP_TWO / TOP_FOUR: one primary with every candidate). Only a state listed there gets
+            primary races. People who have declared are put on their primary; the general election lists nobody until nominees exist. A state not listed, and a
+            special election (its primary is set when the vacancy occurs), keeps its declared candidates on the general race.
+  Poll close  each state's 2026 general-election close time (ingestion/election_calendar.csv), assumed unchanged, and the same for its primary, until states
+            publish 2028 calendars.
 
 Candidate portraits already approved for the same person in the same state are carried over with:  python -m ingestion.build_us_2028 --photos
+The loaders only add rows. To take out 2028 candidates the files no longer list on a race (someone moved to a primary, or removed from the article):
+python -m ingestion.build_us_2028 --prune
 
 Usage: python -m ingestion.build_us_2028
 """
@@ -44,6 +50,9 @@ HOUSE_PAGE = "2028 United States House of Representatives elections"
 RACES_CSV = ROOT / "ingestion" / "races_candidates_2028.csv"
 CALENDAR_CSV = ROOT / "ingestion" / "election_calendar_2028.csv"
 SENATE_JSON = ROOT / "app" / "static" / "data" / "us_senate_2028.json"
+PRIMARY_CSV = ROOT / "ingestion" / "primary_dates_2028.csv"
+PRIMARY_PARTIES = ("DEM", "REP")
+SYSTEMS = ("PARTISAN", "TOP_TWO", "TOP_FOUR")
 PARTY_CODES = {"democratic": "DEM", "republican": "REP", "independent": "IND", "libertarian": "LIB", "green": "GRN"}
 HEADING = re.compile(r"^(=+)\s*(.+?)\s*\1\s*$", re.M)
 LINK = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
@@ -202,15 +211,54 @@ def house_races(abbrs: set[str]) -> list[dict]:
     return list(out.values())
 
 
-def calendar_rows(abbrs: set[str]) -> list[list[str]]:
+def primaries() -> dict[str, dict]:
+    """{state abbr: its row of primary_dates_2028.csv}. Every row names the page its date was checked against."""
+    with open(PRIMARY_CSV, newline="", encoding="utf-8") as f:
+        found = {r["state_abbr"]: r for r in csv.DictReader(f)}
+    for abbr, row in found.items():
+        day = date.fromisoformat(row["election_date"])
+        if day.year != 2028 or day.isoformat() >= ELECTION_DAY or row["system"] not in SYSTEMS or not row["source_url"].startswith("https://"):
+            raise RuntimeError(f"{abbr}: unusable primary row {row}")
+    return found
+
+
+def race_rows(race: dict, office: str, primary: dict | None, district: str = "", special: bool = False) -> list[list[str]]:
+    """The CSV rows of one seat: its general election, and its primaries where the state's date is known."""
+    out = []
+
+    def add(election_type: str, party: str, day: str, people: list[tuple[str, str]]) -> None:
+        base = [race["state"], office, district, election_type, party, day, "false"]
+        if not people:
+            out.append(base + ["", "", "", "", race["source"], str(special).lower()])
+        for name, candidate_party in people:
+            out.append(base + [name, candidate_party, str(same_person(name, race.get("incumbent"))).lower(), "false", race["source"], str(special).lower()])
+
+    if primary is None or special:
+        add("GENERAL", "", ELECTION_DAY, race["candidates"])
+        return out
+    if primary["system"] == "PARTISAN":
+        for party in PRIMARY_PARTIES:
+            add("PRIMARY", party, primary["election_date"], [c for c in race["candidates"] if c[1] == party])
+        add("GENERAL", "", ELECTION_DAY, [c for c in race["candidates"] if c[1] not in PRIMARY_PARTIES])      # no primary of theirs is listed here
+    else:
+        add("PRIMARY", "", primary["election_date"], race["candidates"])
+        add("GENERAL", "", ELECTION_DAY, [])
+    return out
+
+
+def calendar_rows(abbrs: set[str], primary_days: dict[str, str]) -> list[list[str]]:
     with open(ROOT / "ingestion" / "election_calendar.csv", newline="", encoding="utf-8") as f:
-        general = [r for r in csv.DictReader(f) if r["election_date"] == "2026-11-03" and r["state_abbr"] in abbrs]
-    missing = abbrs - {r["state_abbr"] for r in general}
-    if missing:
-        raise RuntimeError(f"no 2026 general poll-close time for {sorted(missing)}")
-    note = "2026 general-election close time (ingestion/election_calendar.csv), assumed unchanged for 2028 until the state publishes its 2028 calendar."
-    return [[r["state_abbr"], ELECTION_DAY, r["local_close_time"], r["timezone"], r.get("region_label") or "", note, r.get("source_url") or "",
-             r.get("reports_progressively") or "false"] for r in general]
+        known = [r for r in csv.DictReader(f) if r["state_abbr"] in abbrs and r["election_date"] == "2026-11-03"]
+    out = []
+    for abbr in sorted(abbrs):
+        general = [r for r in known if r["state_abbr"] == abbr]
+        if not general:
+            raise RuntimeError(f"no 2026 general poll-close time for {abbr}")
+        for day in [primary_days[abbr], ELECTION_DAY] if abbr in primary_days else [ELECTION_DAY]:
+            note = ("2026 general-election close time (ingestion/election_calendar.csv), assumed unchanged for 2028"
+                    + (" and the same for the primary" if day != ELECTION_DAY else "") + ", until the state publishes its 2028 calendar.")
+            out += [[abbr, day, r["local_close_time"], r["timezone"], r.get("region_label") or "", note, r.get("source_url") or "", r.get("reports_progressively") or "false"] for r in general]
+    return out
 
 
 def build() -> None:
@@ -230,22 +278,14 @@ def build() -> None:
     if not 33 <= len(regular) <= 34 or len({r["state"] for r in regular}) != len(regular) or len(voting) != 435 or not 9 <= len(governors) <= 14:
         raise RuntimeError(f"unexpected counts (Senate {len(regular)} + {len(senate) - len(regular)} special, House {len(voting)}, governors {len(governors)}); keeping the existing files")
 
+    dates = primaries()
     rows = []
-
-    def add(race: dict, office: str, district: str = "", special: bool = False) -> None:
-        base = [race["state"], office, district, "GENERAL", "", ELECTION_DAY, "false"]
-        if not race["candidates"]:
-            rows.append(base + ["", "", "", "", race["source"], str(special).lower()])
-        for name, party in race["candidates"]:
-            incumbent = same_person(name, race.get("incumbent"))
-            rows.append(base + [name, party, str(incumbent).lower(), "false", race["source"], str(special).lower()])
-
     for race in sorted(senate, key=lambda r: r["state"]):
-        add(race, "SENATE", special=race["special"])
+        rows += race_rows(race, "SENATE", dates.get(race["state"]), special=race["special"])
     for race in sorted(governors, key=lambda r: r["state"]):
-        add(race, "GOVERNOR")
+        rows += race_rows(race, "GOVERNOR", dates.get(race["state"]))
     for race in sorted(house, key=lambda r: (r["state"], r["district"])):
-        add(race, "HOUSE", race["district"])
+        rows += race_rows(race, "HOUSE", dates.get(race["state"]), race["district"])
     with open(RACES_CSV, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["state_abbr", "office_type", "district", "election_type", "party", "election_date", "is_runoff", "candidate_name", "candidate_party",
@@ -254,12 +294,45 @@ def build() -> None:
     with open(CALENDAR_CSV, "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["state_abbr", "election_date", "local_close_time", "timezone", "region_label", "notes", "source_url", "reports_progressively"])
-        w.writerows(calendar_rows({r["state"] for r in senate + governors + house}))
+        up = {r["state"] for r in senate + governors + house}
+        w.writerows(calendar_rows(up, {abbr: row["election_date"] for abbr, row in dates.items() if abbr in up}))
     atomic_write_json(SENATE_JSON, {"year": 2028, "states": {r["state"]: {"class": r["class"], "special": r["special"], "source_url": r["source"]} for r in senate}})
     print(f"Senate {len(regular)} + {len(senate) - len(regular)} special; governors {len(governors)}; House {len(voting)} + {len(house) - len(voting)} delegate")
     for race in senate + governors + house:
         if race["candidates"]:
             print("  ", race["state"], race.get("district") or ("special" if race.get("special") else "Senate" if "class" in race else "governor"), race["candidates"])
+
+
+def prune() -> None:
+    """Removes 2028 candidates the CSV no longer lists on their race. Only rows nothing hangs on (no results, no polls) are removed."""
+    from app.db import SessionLocal
+    from app.models.election import Candidate, PollResponse, Race, ResultSnapshot
+
+    with open(RACES_CSV, newline="", encoding="utf-8") as f:
+        listed = {(r["state_abbr"], r["office_type"], r["district"], r["election_type"], r["party"], r["election_date"], r["candidate_name"]) for r in csv.DictReader(f) if r["candidate_name"]}
+    db = SessionLocal()
+    db.info["election_year"] = 2028
+    stale = {}
+    for candidate in db.query(Candidate).join(Race).all():
+        race = candidate.race
+        key = (race.office.state.abbr, race.office.type.value, race.office.district or "", race.election_type.value, race.party or "", race.election_date.isoformat(), candidate.name)
+        if key not in listed:
+            stale[candidate] = key
+    # (results are looked up by race, which is indexed; the results table is very large)
+    voted = {i for (i,) in db.query(ResultSnapshot.candidate_id).filter(ResultSnapshot.race_id.in_([c.race_id for c in stale])).distinct()} if stale else set()
+    polled = {i for (i,) in db.query(PollResponse.candidate_id).filter(PollResponse.candidate_id.in_([c.id for c in stale])).distinct()} if stale else set()
+    removed = []
+    for candidate, key in stale.items():
+        if candidate.id in voted or candidate.id in polled:
+            print("kept (has results or polls):", key)
+            continue
+        removed.append((candidate.id, key))
+    if removed:      # deleted in one statement: removing them one by one would make the ORM read each one's results by candidate, a scan of the whole table
+        db.query(Candidate).filter(Candidate.id.in_([i for i, _key in removed])).delete(synchronize_session=False)
+    removed = [key for _id, key in removed]
+    db.commit()
+    db.close()
+    print(f"removed {len(removed)} candidate rows no longer listed: {removed}")
 
 
 def attach_photos() -> None:
@@ -291,4 +364,4 @@ def attach_photos() -> None:
 
 
 if __name__ == "__main__":
-    attach_photos() if "--photos" in sys.argv[1:] else build()
+    {"--photos": attach_photos, "--prune": prune}.get(next(iter(sys.argv[1:]), ""), build)()

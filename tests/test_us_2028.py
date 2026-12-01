@@ -3,7 +3,9 @@ open on the 2028 world map."""
 import csv
 import json
 from collections import Counter
+from datetime import date
 from pathlib import Path
+from types import SimpleNamespace
 
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
@@ -11,7 +13,8 @@ from sqlalchemy.orm import sessionmaker
 from app.api.routes_map import _key_race, _senate_cycle, senate_info
 from app.db import Base
 from app.models.election import Office, OfficeType, State
-from ingestion.build_us_2028 import declared, same_person, sortname, table_candidates
+from app.services.race_calling_service import ballot_unsettled
+from ingestion.build_us_2028 import declared, primaries, same_person, sortname, table_candidates
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -28,9 +31,9 @@ def test_the_2028_files_cover_each_chamber_once_with_sources():
     assert len([r for r in races if r[1] == "GOVERNOR"]) == 11
     house = [r for r in races if r[1] == "HOUSE"]
     assert len([r for r in house if r[0] != "DC"]) == 435 and [r[2] for r in house if r[0] == "DC"] == ["98"]
-    assert {(r["election_type"], r["election_date"]) for r in rows()} == {("GENERAL", "2028-11-07")}      # no primary is scheduled here
+    assert {r["election_date"] for r in rows() if r["election_type"] == "GENERAL"} == {"2028-11-07"}
     assert all(r["source_url"].startswith("https://") for r in rows())
-    names = Counter((r["state_abbr"], r["office_type"], r["district"], r["candidate_name"]) for r in rows() if r["candidate_name"])
+    names = Counter((r["state_abbr"], r["office_type"], r["district"], r["candidate_name"]) for r in rows() if r["candidate_name"])      # nobody twice for a seat
     assert max(names.values()) == 1
     classes = json.loads((ROOT / "app" / "static" / "data" / "us_senate_2028.json").read_text(encoding="utf-8"))["states"]
     assert set(classes) == {r[0] for r in senate} and all(classes[r[0]]["special"] == (r[3] == "true") for r in senate)
@@ -40,7 +43,48 @@ def test_every_2028_state_has_a_poll_close_time_in_local_time():
     with open(ROOT / "ingestion" / "election_calendar_2028.csv", encoding="utf-8") as f:
         calendar = list(csv.DictReader(f))
     assert {r["state_abbr"] for r in rows()} <= {c["state_abbr"] for c in calendar}
-    assert all(c["election_date"] == "2028-11-07" and len(c["local_close_time"]) == 5 and "/" in c["timezone"] for c in calendar)
+    assert all(len(c["local_close_time"]) == 5 and "/" in c["timezone"] for c in calendar)
+    days = {(c["state_abbr"], c["election_date"]) for c in calendar}
+    assert {(r["state_abbr"], r["election_date"]) for r in rows()} <= days          # every race day, primaries included, has a close time
+    assert {r["state_abbr"] for r in rows()} <= {state for state, day in days if day == "2028-11-07"}
+
+
+def test_each_state_has_a_dated_and_sourced_2028_primary():
+    found = primaries()
+    assert len(found) == 51 and {a for a, r in found.items() if r["system"] != "PARTISAN"} == {"AK", "CA", "WA"}
+    for abbr, row in found.items():
+        day = date.fromisoformat(row["election_date"])
+        weekday = {"HI": 5, "LA": 5, "TN": 3}.get(abbr, 1)          # Saturdays in Hawaii and Louisiana, a Thursday in Tennessee, otherwise Tuesdays
+        assert day.weekday() == weekday and date(2028, 3, 1) <= day <= date(2028, 9, 30), (abbr, day)
+        assert row["source_url"].startswith("https://") and row["rule"] and row["checked"]
+
+
+def test_2028_seats_have_primaries_like_2026():
+    found = primaries()
+    seats = {}
+    for r in rows():
+        seats.setdefault((r["state_abbr"], r["office_type"], r["district"], r["is_special"]), []).append(r)
+    without = []
+    for (abbr, _, _, special), seat in seats.items():
+        general = [r for r in seat if r["election_type"] == "GENERAL"]
+        early = [r for r in seat if r["election_type"] == "PRIMARY"]
+        assert general
+        if not early:
+            without.append((abbr, special))
+            continue
+        assert {r["election_date"] for r in early} == {found[abbr]["election_date"]}
+        parties = {r["party"] for r in early}
+        assert parties == ({"DEM", "REP"} if found[abbr]["system"] == "PARTISAN" else {""})
+        assert all(r["candidate_party"] == r["party"] for r in early if r["party"] and r["candidate_name"])
+        assert all(r["candidate_party"] not in parties for r in general if r["candidate_name"])          # no nominee before the primary
+    assert without == [("TN", "true")]          # a special election's primary is set when the vacancy occurs
+
+
+def test_a_declared_list_is_never_an_uncontested_seat():
+    race = SimpleNamespace(election_date=date(2028, 3, 7))
+    assert ballot_unsettled(race, today=date(2026, 12, 1))
+    assert not ballot_unsettled(race, today=date(2028, 2, 1))
+    assert not ballot_unsettled(SimpleNamespace(election_date=date(2026, 3, 3)), today=date(2025, 12, 1))
 
 
 def test_source_rows_are_read_as_declared_people_only():

@@ -4,28 +4,34 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1" id="viewport-meta">
   <script nonce="{{ csp_nonce(request) }}">
-    // Phones and tablets show the computer's own layout, scaled to the screen: the page is laid out as a small computer window and the browser shrinks the whole of it, so the
-    // map, insets, keys and buttons keep their places and proportions. A phone's window is smaller than a tablet's, so its text and buttons stay large enough to read and tap.
-    // A computer's browser ignores the viewport setting.
+    // Phones and tablets are shown a page laid out larger than their screen, which the browser shrinks to fit. Sideways it is the computer's own layout (map,
+    // sidebars, insets, keys and buttons in their places), a smaller window on a phone than on a tablet so text and buttons stay large enough to read and tap.
+    // Upright, the map is on top and the two sidebars below it (style.css). A computer's browser ignores the viewport setting.
     (function () {
       var meta = document.getElementById("viewport-meta");
       if (!meta || !window.matchMedia || !matchMedia("(pointer: coarse)").matches) return;
-      var longSide = Math.max(screen.width, screen.height), phone = Math.min(screen.width, screen.height) < 600;
-      var DESIGN_WIDTH = phone ? 1040 : 1200, DESIGN_HEIGHT = phone ? 520 : 760;
-      var applied = 0;                 // the width the page is laid out at (0: the device's own)
+      var longSide = Math.max(screen.width, screen.height), shortSide = Math.min(screen.width, screen.height), phone = shortSide < 600;
+      var DESIGN_WIDTH = phone ? 1040 : 1200, DESIGN_HEIGHT = phone ? 520 : 760, UPRIGHT_WIDTH = phone ? 600 : Math.max(900, shortSide);
+      var applied = 0, upright = null;                 // the width the page is laid out at (0: the device's own)
+      function typing() { return document.activeElement && /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName); }
       function fit() {
         var wide = window.innerWidth, tall = window.innerHeight;
-        if (!wide || !tall) return;
-        if (matchMedia("(orientation: portrait)").matches) {      // only the "rotate your device" screen is seen, at its own size
-          if (applied) { applied = 0; meta.setAttribute("content", "width=device-width, initial-scale=1"); }
-          return;
+        if (!wide || !tall || (applied && typing())) return;      // an on-screen keyboard must not resize the whole program
+        var nowUpright = matchMedia("(orientation: portrait)").matches;
+        if (nowUpright !== upright) { upright = nowUpright; applied = 0; }
+        var width;
+        if (upright) {
+          width = UPRIGHT_WIDTH;
+        } else {
+          if (longSide >= DESIGN_WIDTH && wide >= DESIGN_WIDTH && tall >= DESIGN_HEIGHT && !applied) {      // a touch screen with room for it already
+            meta.setAttribute("content", "width=device-width, initial-scale=1");
+            return;
+          }
+          // The shape of the screen decides the width, which scaling does not change. A tablet is never enlarged past its own size.
+          width = Math.max(DESIGN_WIDTH, Math.ceil(DESIGN_HEIGHT * wide / tall), phone ? 0 : longSide);
+          if (applied && width < applied * 1.12 && width > applied * 0.82) return;      // nor must the browser's toolbars sliding
         }
-        if (longSide >= DESIGN_WIDTH && wide >= DESIGN_WIDTH && tall >= DESIGN_HEIGHT && !applied) return;      // a touch screen with room for it already
-        var typing = document.activeElement && /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName);
-        // The shape of the screen decides the width, which scaling does not change. A tablet is never enlarged past its own size.
-        var width = Math.max(DESIGN_WIDTH, Math.ceil(DESIGN_HEIGHT * wide / tall), phone ? 0 : longSide);
-        // An on-screen keyboard or the browser's own toolbars sliding must not resize the whole program.
-        if (applied && (typing || (width < applied * 1.12 && width > applied * 0.82))) return;
+        if (width === applied) return;
         applied = width;
         meta.setAttribute("content", "width=" + width);
       }
@@ -52,22 +58,6 @@
   {% block extra_head %}{% endblock %}
 </head>
 <body{% if metternich_enabled() and poll_country is defined and poll_country %} data-metternich-country="{{ poll_country }}"{% endif %}>
-  <!-- Touch-primary devices only (see style.css's own (pointer: coarse)
-       media query, the same real signal remote_sync.js's own
-       isTouchPrimaryDevice uses elsewhere) -- a full-screen block, not
-       just a suggestion, while such a device is in portrait. Pure CSS: no
-       JS needed, the browser re-evaluates the media query (and so shows/
-       hides this) the instant the device actually rotates. -->
-  <div class="orientation-lock-overlay" id="orientation-lock-overlay">
-    <div class="orientation-lock-message">
-      <svg class="orientation-lock-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <rect x="4" y="2" width="16" height="20" rx="2"></rect>
-        <line x1="4" y1="6" x2="20" y2="6"></line>
-        <line x1="4" y1="18" x2="20" y2="18"></line>
-      </svg>
-      <p>Rotate your device to landscape to use The Election Terminal.</p>
-    </div>
-  </div>
   <header class="topbar" id="topbar">
     <!-- The logo: the wordmark in JetBrains Mono, then a trend line. The line is ONE path (so its corners are true joins), every segment climbs or falls at the
          same 50 degrees, and the arrowhead sits exactly on the last segment's axis. It is drawn from baseline to ascender height, so it scales with the text.
@@ -480,6 +470,7 @@
   <script src="/static/js/remote_sync.js?v={{ static_version('js/remote_sync.js') }}"></script>
   <script src="/static/js/declutter.js?v={{ static_version('js/declutter.js') }}"></script>
   <script src="/static/js/polling_refresh.js?v={{ static_version('js/polling_refresh.js') }}" defer></script>
+  <script src="/static/js/portrait.js?v={{ static_version('js/portrait.js') }}"></script>
   {% if metternich_enabled() %}<script src="/static/js/metternich.js?v={{ static_version('js/metternich.js') }}" defer></script>{% endif %}
 </body>
 </html>

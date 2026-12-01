@@ -44,9 +44,9 @@ from app.models.election import (
 )
 from app.services import alaska_client, blanket_primary_states, runoff_states, turnout_service
 
-# A cycle from 2028 on puts whoever has declared on the general-election race until nominations are in. Until this close to election day, such a race with one
-# name on it is a list still being filled, never an uncontested seat. (A primary with one filed name is unopposed from the moment filing closes, as before.)
-DECLARED_ONLY_FROM_YEAR = 2028
+# The cycles whose races list whoever has declared (loaded long before filing closes). Until this close to its election, such a race with one name on it is a
+# list still being filled, never an uncontested seat. (Elsewhere a primary with one filed name is unopposed from the moment filing closes, as before.)
+DECLARED_ONLY_YEARS = frozenset({2028})
 BALLOT_SETTLED_BEFORE_ELECTION = timedelta(days=60)
 
 
@@ -56,9 +56,7 @@ def _election_year(race: Race) -> int | None:
 
 
 def ballot_unsettled(race: Race, today: date | None = None) -> bool:
-    year = _election_year(race)
-    return (year is not None and year >= DECLARED_ONLY_FROM_YEAR and race.election_type == ElectionType.GENERAL
-            and race.election_date - (today or date.today()) > BALLOT_SETTLED_BEFORE_ELECTION)
+    return _election_year(race) in DECLARED_ONLY_YEARS and race.election_date - (today or date.today()) > BALLOT_SETTLED_BEFORE_ELECTION
 
 
 def same_cycle_races(race: Race) -> list[Race]:
