@@ -10,8 +10,10 @@ def test_every_country_election_button_checks_the_view_is_still_current_before_p
     handlers = list(HANDLER.finditer(JS))
     assert len(handlers) >= 25              # 26 until Vietnam was removed from the system (2026-11-18)
     for m in handlers:
-        if ".then(" in m.group("body"):
-            assert f'countryViewCurrent("{m.group("key")}")' in m.group("body"), m.group("key")
+        key, body = m.group("key"), m.group("body")
+        if ".then(" in body:
+            # The U.K.'s buttons ask ukElectionShowing, which checks countryViewCurrent("uk") and that this election is still the one chosen.
+            assert f'countryViewCurrent("{key}")' in body or (key == "uk" and "ukElectionShowing(" in body), key
 
 
 def test_country_layers_are_never_left_visible_while_inactive():

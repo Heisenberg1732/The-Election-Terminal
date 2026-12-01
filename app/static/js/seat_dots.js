@@ -11,13 +11,13 @@
 
 // ---- Spain's map leaves room beside it (used by its renderers in map_app.js) ----
 
-// Room on the left of the map for the drawing tools, so no constituency (or its dots) sits under them. On a phone or tablet the tools are beside the map and none is needed.
+// Room on the left of the map for the drawing tools, so no constituency (or its dots) sits under them.
 function spainMapLeft(pad) {
   const panel = document.getElementById("map-tools-panel")?.getBoundingClientRect();
   const map = (document.getElementById("map") || mapEl).getBoundingClientRect();
   return panel?.width && panel.left >= map.left && panel.right < map.left + map.width / 2 ? Math.max(pad, panel.right - map.left + 8) : pad;
 }
-// Room on the right for the inset boxes, while they are on the map (on a phone or tablet they are in the left sidebar).
+// Room on the right for the inset boxes, while they are on the map.
 function spainMapRight(pad) {
   return document.getElementById("spain-overseas-panel")?.closest("#map") ? Math.max(pad, 170) : pad;
 }

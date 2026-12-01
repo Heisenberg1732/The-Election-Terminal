@@ -1460,6 +1460,67 @@ const zoomControlEl = document.getElementById("zoom-control");
 const recenterBtn = document.getElementById("recenter-btn");
 const zoomInBtn = document.getElementById("zoom-in-btn");
 const zoomOutBtn = document.getElementById("zoom-out-btn");
+
+// ---------- a map never lies under the drawing tools, the zoom buttons or its key ----------
+const CONTROL_CLEARANCE = 6;
+const ZOOM_CONTROL_SIZE = [166, 84];      // for a map fitted before its zoom buttons are shown
+const COUNTRY_KEY_CORNER = [190, 56];     // a country map's key at its smallest, in the bottom-left corner (drawn after the map, and taller for some elections)
+let controlCoverCanvas = null;
+// The drawing tools, the zoom buttons and a country map's key corner, as boxes in the map's own coordinates.
+function mapControlBoxes(frame) {
+  const boxes = [];
+  const add = (r) => boxes.push({ left: r.left - frame.left - CONTROL_CLEARANCE, top: r.top - frame.top - CONTROL_CLEARANCE, right: r.right - frame.left + CONTROL_CLEARANCE, bottom: r.bottom - frame.top + CONTROL_CLEARANCE });
+  const tools = document.getElementById("map-tools-panel")?.getBoundingClientRect();
+  if (tools?.width) add(tools);
+  const zoom = document.getElementById("zoom-control")?.getBoundingClientRect();
+  if (zoom?.width) add(zoom);
+  else if (mode !== "national") add({ left: frame.right - 16 - ZOOM_CONTROL_SIZE[0], top: frame.bottom - 16 - ZOOM_CONTROL_SIZE[1], right: frame.right - 16, bottom: frame.bottom - 16 });
+  if (mode === "country") add({ left: frame.left + 12, top: frame.bottom - 12 - COUNTRY_KEY_CORNER[1], right: frame.left + 12 + COUNTRY_KEY_CORNER[0], bottom: frame.bottom - 12 });
+  return boxes;
+}
+// The first of `boxes` that part of the drawn country would lie under (drawn small on a canvas and looked at), or null.
+function coveredControl(projection, drawn, boxes, width, height) {
+  const scale = 0.25;
+  controlCoverCanvas = controlCoverCanvas || document.createElement("canvas");
+  controlCoverCanvas.width = Math.ceil(width * scale);
+  controlCoverCanvas.height = Math.ceil(height * scale);
+  const context = controlCoverCanvas.getContext("2d", { willReadFrequently: true });
+  context.setTransform(scale, 0, 0, scale, 0, 0);
+  context.beginPath();
+  d3.geoPath(projection, context)(drawn);
+  context.fill();
+  return boxes.find((box) => {
+    const x = Math.max(0, Math.floor(box.left * scale)), y = Math.max(0, Math.floor(box.top * scale));
+    const w = Math.min(controlCoverCanvas.width, Math.ceil(box.right * scale)) - x, h = Math.min(controlCoverCanvas.height, Math.ceil(box.bottom * scale)) - y;
+    if (w <= 0 || h <= 0) return false;
+    const pixels = context.getImageData(x, y, w, h).data;
+    let covered = 0;
+    for (let i = 3; i < pixels.length; i += 4) if (pixels[i] > 96) covered++;
+    return covered > 3;
+  }) || null;
+}
+// projection.fitExtent(extent, object), except that a whole-map fit which would leave part of the country under the tools or the zoom buttons is made again in the room
+// beside them (or above / below them), whichever keeps the country largest. A map that is clear of them, an inset's own small fit and the world map are untouched.
+function fitClearOfControls(projection, extent, object, drawn = object) {
+  projection.fitExtent(extent, object);
+  const node = svg.node(), width = node.clientWidth, height = node.clientHeight;
+  let [[x0, y0], [x1, y1]] = extent;
+  if (showingWorld || !width || !height || x1 - x0 < width * 0.55 || y1 - y0 < height * 0.55) return projection;
+  const controls = mapControlBoxes(node.getBoundingClientRect());
+  for (let pass = 0; pass < controls.length; pass++) {
+    const box = coveredControl(projection, drawn, controls, width, height);
+    if (!box) break;
+    const sideways = (box.left + box.right) / 2 < width / 2 ? [Math.max(x0, box.right), y0, x1, y1] : [x0, y0, Math.min(x1, box.left), y1];
+    const upright = (box.top + box.bottom) / 2 < height / 2 ? [x0, Math.max(y0, box.bottom), x1, y1] : [x0, y0, x1, Math.min(y1, box.top)];
+    const options = [sideways, upright].filter(([a, b, c, d]) => c - a > width * 0.35 && d - b > height * 0.35)
+      .map((room) => ({ room, scale: projection.fitExtent([[room[0], room[1]], [room[2], room[3]]], object).scale() }))
+      .sort((a, b) => b.scale - a.scale);
+    if (options.length) [x0, y0, x1, y1] = options[0].room;
+    projection.fitExtent([[x0, y0], [x1, y1]], object);
+    if (!options.length) break;
+  }
+  return projection;
+}
 const MIN_SCALE = 1;
 const MAX_SCALE = 32;
 const zoomMotionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -1865,7 +1926,8 @@ function eraseStrokesNear(x, y, fromX = x, fromY = y) {
 
 function resizePenCanvas() {
   if (!penCanvasEl || !penCtx) return;
-  const dpr = window.devicePixelRatio || 1;
+  // Ink is kept at the screen's real pixels. A phone shows the whole layout shrunk, so a canvas at devicePixelRatio would be far larger than it can show (and larger than some phones allow).
+  const dpr = Math.max(1, (window.devicePixelRatio || 1) * Math.min(1, window.visualViewport?.scale || 1));
   const { width, height } = dims();
   penCanvasEl.width = Math.max(1, Math.round(width * dpr));
   penCanvasEl.height = Math.max(1, Math.round(height * dpr));
@@ -3463,7 +3525,7 @@ function renderBakedInsets(layer, boxes, specs) {
     merged.select("text").attr("x", (d) => d.box.x + 2).attr("y", (d) => d.box.y + d.box.h + 11).text((d) => d.spec.label);
     merged.each(function (d) {
       const { spec, box, features } = d;
-      const projection = d3.geoMercator().fitExtent(
+      const projection = fitClearOfControls(d3.geoMercator(), 
         [[box.x + 3, box.y + 3], [box.x + box.w - 3, box.y + box.h - 3]], { type: "FeatureCollection", features });
       const path = d3.geoPath(projection);
       const shapes = d3.select(this).select("g.baked-inset-shapes").selectAll("path").data(features, (f, i) => (f.id != null ? f.id : i));
@@ -3786,7 +3848,7 @@ function renderPeruCountry(geojson) {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   // The overseas-vote inset is part of the map (see renderBakedInsets), so Peru is fit into the room left of it.
   const insetColumn = bakedInsetLayout(width, height, pad, [BAKED_OVERSEAS_ASPECT]);
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [insetColumn.mapRight, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [insetColumn.mapRight, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   const paths = peruLayer.selectChildren("path").data(geojson.features, (d) => d.id);
@@ -4297,7 +4359,7 @@ function renderColombiaCountry(geojson) {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   // Overseas and San Andrés are part of the map (see renderBakedInsets): the mainland is fit into the room left of them.
   const insetColumn = bakedInsetLayout(width, height, pad, [BAKED_OVERSEAS_ASPECT, BAKED_REGION_ASPECT]);
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [insetColumn.mapRight, height - pad]], { type: "FeatureCollection", features: mainFeatures });
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [insetColumn.mapRight, height - pad]], { type: "FeatureCollection", features: mainFeatures });
   const path = d3.geoPath(projection);
 
   const paths = colombiaLayer.selectChildren("path").data(mainFeatures, (d) => d.id);
@@ -5094,7 +5156,7 @@ function renderUkConstituencies(geojson) {
   ukLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   const paths = ukLayer.selectAll("path").data(geojson.features, (d) => d.id);
@@ -5176,7 +5238,7 @@ function renderUkConstituencyDetail(constituencyId) {
     if (!feature) return;
     const byElection = UK_BYELECTIONS[constituencyId];
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
 
     const paths = ukLayer.selectAll("path").data([feature], (d) => d.id);
@@ -5272,7 +5334,7 @@ function renderUkSilhouette() {
     const feature = geojson.features.find((f) => f.id === "GBR");
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = ukLayer.selectAll("path").data([feature], (d) => d.id);
     paths
@@ -5801,7 +5863,7 @@ function scotlandFitFeatures(features) {
   scotlandLayer.style("display", null);
   scotlandLayer.interrupt().attr("transform", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features });
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features });
   return d3.geoPath(projection);
 }
 
@@ -6205,7 +6267,7 @@ function renderSeneddConstituencies(geojson) {
   seneddLayer.style("display", null);
   seneddLayer.interrupt().attr("transform", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   fetchSeneddResults().then((results) => {
@@ -6850,7 +6912,7 @@ function renderBrazilStates(geojson) {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   // The overseas-vote inset is part of the map (see renderBakedInsets), so Brazil is fit into the room left of it.
   const insetColumn = bakedInsetLayout(width, height, pad, [BAKED_OVERSEAS_ASPECT]);
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [insetColumn.mapRight, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [insetColumn.mapRight, height - pad]], geojson);
   const path = d3.geoPath(projection);
   renderCountryTimezoneLines("brazil", projection, "brazil", brazilLayer);
   const paths = brazilLayer.selectChildren("path").data(geojson.features, (d) => d.id);
@@ -7078,14 +7140,14 @@ function renderFranceDepartments(geojson) {
     const row = f.id === LEFT_OF_FIRST ? 0 : column.indexOf(f);
     return { x: f.id === LEFT_OF_FIRST ? insetX - boxSize - boxGap : insetX, y: pad + row * (boxSize + labelRoom + boxGap) };
   };
-  const projection = d3.geoMercator().fitExtent(
+  const projection = fitClearOfControls(d3.geoMercator(), 
     [[pad, pad], [insetX - boxSize - boxGap - pad, height - pad]], { type: "FeatureCollection", features: metro });
   const metroPath = d3.geoPath(projection);
   const pathById = new Map();
   metro.forEach((f) => pathById.set(f.id, metroPath));
   overseas.forEach((f) => {
     const { x, y } = slot(f);
-    pathById.set(f.id, d3.geoPath(d3.geoMercator().fitExtent([[x + 3, y + 3], [x + boxSize - 3, y + boxSize - 3]], f)));
+    pathById.set(f.id, d3.geoPath(fitClearOfControls(d3.geoMercator(), [[x + 3, y + 3], [x + boxSize - 3, y + boxSize - 3]], f)));
   });
 
   const paths = franceLayer.selectChildren("path").data(geojson.features, (d) => d.id);
@@ -7265,7 +7327,7 @@ function renderItalyConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.properties.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = italyLayer.selectChildren("path").data([feature], (d) => d.id);
     paths.enter().append("path").attr("class", "italy-constituency-path").merge(paths)
@@ -7311,7 +7373,7 @@ function renderItalyConstituencies(geojson) {
   italyLayer.interrupt().attr("transform", null);
   italyLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = italyLayer.selectChildren("path").data(geojson.features, (d) => d.id);
   paths
@@ -7477,7 +7539,7 @@ function renderPolandConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.properties.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = polandLayer.selectChildren("path").data([feature], (d) => d.id);
     paths.enter().append("path").attr("class", "poland-constituency-path").merge(paths)
@@ -7523,7 +7585,7 @@ function renderPolandConstituencies(geojson) {
   polandLayer.interrupt().attr("transform", null);
   polandLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = polandLayer.selectChildren("path").data(geojson.features, (d) => d.id);
   paths
@@ -7686,7 +7748,7 @@ function renderEstoniaConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.properties.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = estoniaLayer.selectChildren("path").data([feature], (d) => d.id);
     paths.enter().append("path").attr("class", "estonia-constituency-path").merge(paths)
@@ -7732,7 +7794,7 @@ function renderEstoniaConstituencies(geojson) {
   estoniaLayer.interrupt().attr("transform", null);
   estoniaLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = estoniaLayer.selectChildren("path").data(geojson.features, (d) => d.id);
   paths
@@ -7904,7 +7966,7 @@ function renderSlovakiaConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.properties.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = slovakiaLayer.selectChildren("path").data([feature], (d) => d.id);
     paths.enter().append("path").attr("class", "slovakia-constituency-path").merge(paths)
@@ -7950,7 +8012,7 @@ function renderSlovakiaConstituencies(geojson) {
   slovakiaLayer.interrupt().attr("transform", null);
   slovakiaLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = slovakiaLayer.selectChildren("path").data(geojson.features, (d) => d.id);
   paths
@@ -8113,7 +8175,7 @@ function renderAndorraConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.properties.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = andorraLayer.selectChildren("path").data([feature], (d) => d.id);
     paths.enter().append("path").attr("class", "andorra-constituency-path").merge(paths)
@@ -8159,7 +8221,7 @@ function renderAndorraConstituencies(geojson) {
   andorraLayer.interrupt().attr("transform", null);
   andorraLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = andorraLayer.selectChildren("path").data(geojson.features, (d) => d.id);
   paths
@@ -8310,7 +8372,7 @@ function renderSloveniaConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.properties.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = sloveniaLayer.selectChildren("path").data([feature], (d) => d.id);
     paths.enter().append("path").attr("class", "slovenia-constituency-path").merge(paths)
@@ -8356,7 +8418,7 @@ function renderSloveniaConstituencies(geojson) {
   sloveniaLayer.interrupt().attr("transform", null);
   sloveniaLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = sloveniaLayer.selectChildren("path").data(geojson.features, (d) => d.id);
   paths
@@ -8513,7 +8575,7 @@ function renderMongoliaConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.properties.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = mongoliaLayer.selectChildren("path").data([feature], (d) => d.id);
     paths.enter().append("path").attr("class", "mongolia-constituency-path").merge(paths)
@@ -8559,7 +8621,7 @@ function renderMongoliaConstituencies(geojson) {
   mongoliaLayer.interrupt().attr("transform", null);
   mongoliaLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = mongoliaLayer.selectChildren("path").data(geojson.features, (d) => d.id);
   paths
@@ -8736,7 +8798,7 @@ function renderLegislativeUnits(ev, geojson) {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   let projection = d3.geoMercator();
   if (ev.projectionRotate) projection = projection.rotate(ev.projectionRotate);     // Fiji straddles the 180th meridian
-  projection = projection.fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  projection = fitClearOfControls(projection, [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = legislativeLayer.selectChildren("path").data(geojson.features, (d) => d.id);
   paths
@@ -8940,7 +9002,7 @@ function renderPresidentialUnits(ev, geojson) {
   presidentialLayer.interrupt().attr("transform", null);
   presidentialLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = presidentialLayer.selectChildren("path").data(geojson.features, (d) => d.id);
   paths
@@ -9125,7 +9187,7 @@ function renderCombinedUnits(ev, geojson) {
   combinedLayer.interrupt().attr("transform", null);
   combinedLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = combinedLayer.selectChildren("path").data(geojson.features, (d) => d.id);
   paths
@@ -9318,7 +9380,7 @@ function renderNationalShell(iso3, geojson) {
   nationalShellLayer.interrupt().attr("transform", null);
   nationalShellLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = nationalShellLayer.selectChildren("path").data(geojson.features, (d, i) => (d.id != null ? d.id : (d.properties && (d.properties.fips || d.properties.name)) || i));
   paths
@@ -9659,7 +9721,7 @@ function renderSwitzerlandConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.properties.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = switzerlandLayer.selectChildren("path").data([feature], (d) => d.id);
     paths.enter().append("path").attr("class", "switzerland-constituency-path").merge(paths)
@@ -9725,7 +9787,7 @@ function renderSwitzerlandConstituencies(geojson) {
   switzerlandLayer.interrupt().attr("transform", null);
   switzerlandLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = switzerlandLayer.selectChildren("path").data(geojson.features, (d) => d.id);
   paths
@@ -9899,7 +9961,7 @@ function renderElsalvadorDepartments(geojson) {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   // The overseas inset (the new 6-seat overseas constituency) is part of the map, so the country is fit into the room left of it.
   const insetColumn = bakedInsetLayout(width, height, pad, [BAKED_OVERSEAS_ASPECT]);
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [insetColumn.mapRight, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [insetColumn.mapRight, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = elsalvadorLayer.selectChildren("path").data(geojson.features, (d) => d.id);
   paths
@@ -9950,7 +10012,7 @@ function renderElsalvadorDepartmentView(departmentId) {
     const feature = geojson.features.find((f) => f.id === departmentId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = elsalvadorLayer.selectChildren("path").data([feature], (d) => d.id);
     paths.enter().append("path").attr("class", "elsalvador-department-path").merge(paths)
@@ -10465,7 +10527,7 @@ function renderSpainProvinces(geojson) {
   // reasoning as Colombia's/Peru's own rightPad.
   const rightPad = spainMapRight(pad);
   const leftPad = spainMapLeft(pad);
-  const projection = d3.geoMercator().fitExtent([[leftPad, pad], [width - rightPad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
+  const projection = fitClearOfControls(d3.geoMercator(), [[leftPad, pad], [width - rightPad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
   const path = d3.geoPath(projection);
   // Unscoped "path" selector (not ".spain-province-path") for this join
   // -- same real, established-correct convention every other country's
@@ -10514,7 +10576,7 @@ function renderSpainRegionInset(svgId, regionId, geojson) {
   const pad = 5;
   const svgSel = d3.select(svgEl).attr("viewBox", `0 0 ${width} ${height}`);
   svgSel.selectAll("*").remove();
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
   const path = d3.geoPath(projection);
   svgSel
     .append("path")
@@ -10628,7 +10690,7 @@ function renderSpainSenate(geojson) {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   const rightPad = spainMapRight(pad);
   const leftPad = spainMapLeft(pad);
-  const projection = d3.geoMercator().fitExtent([[leftPad, pad], [width - rightPad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
+  const projection = fitClearOfControls(d3.geoMercator(), [[leftPad, pad], [width - rightPad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
   const path = d3.geoPath(projection);
   const paths = spainLayer.selectAll("path").data(mainFeatures, (d) => d.id);
   paths
@@ -10665,7 +10727,7 @@ function renderSpainSenateInset(svgId, groupId, geojson) {
   const svgSel = d3.select(svgEl).attr("viewBox", `0 0 ${width} ${height}`);
   svgSel.selectAll("*").remove();
   if (!features.length) return;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features });
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features });
   const path = d3.geoPath(projection);
   svgSel
     .selectAll("path")
@@ -10750,7 +10812,7 @@ function renderSpainMunicipalities(geojson) {
   updateZoomExtents(width, height);
   spainLayer.interrupt().attr("transform", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features });
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features });
   const path = d3.geoPath(projection);
   const paths = spainLayer.selectAll("path").data(features, (d) => d.id);
   paths
@@ -11360,7 +11422,7 @@ function renderCanadaProvinces(geojson) {
   canadaLayer.style("display", null);
   canadaLayer.interrupt().attr("transform", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   // Unscoped "path" selector for this join -- same real, established-
   // correct convention every other country's own national choropleth
@@ -11421,7 +11483,7 @@ function renderBcRidings(geojson) {
   canadaRidingLayer.style("display", null);
   canadaRidingLayer.interrupt().attr("transform", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   renderCountryTimezoneLines("canada_bc", projection, "canada", canadaRidingLayer);
   const paths = canadaRidingLayer.selectAll("path").data(geojson.features, (d) => d.id);
@@ -11461,7 +11523,7 @@ function renderQuebecRidings(geojson) {
   canadaRidingLayer.style("display", null);
   canadaRidingLayer.interrupt().attr("transform", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   renderCountryTimezoneLines("canada_quebec", projection, "canada", canadaRidingLayer);
   const paths = canadaRidingLayer.selectAll("path").data(geojson.features, (d) => d.id);
@@ -11704,7 +11766,7 @@ function renderAlbertaRidings(geojson) {
   canadaRidingLayer.style("display", null);
   canadaRidingLayer.interrupt().attr("transform", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = canadaRidingLayer.selectAll("path").data(geojson.features, (d) => d.id);
   paths
@@ -12330,7 +12392,7 @@ function renderSerbiaMunicipalities(fullGeojson) {
   serbiaLayer.style("display", null);
   serbiaLayer.interrupt().attr("transform", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   const paths = serbiaLayer.selectChildren("path").data(geojson.features, (d) => d.id);
   // Kosovo and Metohija's border with Serbia: its outline, dashed, drawn above the municipalities
@@ -13015,7 +13077,7 @@ function renderAustralia() {
   const mainland = { type: "FeatureCollection", features: australiaStatesGeojson.features.filter((f) => !f.properties.offshore) };
   const cur = election ? australiaCurrent() : null;
   const fit = cur ? cur.geojson : mainland;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], fit);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], fit);
   const path = d3.geoPath(projection);
   const features = cur ? cur.geojson.features : mainland.features;
   const cls = cur ? "australia-district-path" : "australia-state-path";
@@ -13643,7 +13705,7 @@ function renderHungarySilhouette() {
     const feature = geojson.features.find((f) => f.id === "HUN");
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = hungaryLayer.selectAll("path").data([feature], (d) => d.id);
     paths
@@ -13708,7 +13770,7 @@ function renderHungaryConstituencies(geojson) {
   hungaryLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   const paths = hungaryLayer.selectAll("path").data(geojson.features, (d) => d.id);
@@ -13768,7 +13830,7 @@ function renderHungaryConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * HUNGARY_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
 
     const paths = hungaryLayer.selectAll("path").data([feature], (d) => d.id);
@@ -14255,7 +14317,7 @@ function renderThailandSilhouette() {
     const feature = geojson.features.find((f) => f.id === "THA");
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = thailandLayer.selectAll("path").data([feature], (d) => d.id);
     paths
@@ -14356,7 +14418,7 @@ function renderThailandConstituencies(geojson) {
   thailandLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   Promise.all([fetchThailandResults(), fetchThailandParties()]).then(([results]) => {
@@ -14417,7 +14479,7 @@ function renderThailandConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * THAILAND_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
 
     const paths = thailandLayer.selectAll("path").data([feature], (d) => d.id);
@@ -14821,7 +14883,7 @@ function renderNepalSilhouette() {
     const feature = geojson.features.find((f) => f.id === "NPL");
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = nepalLayer.selectAll("path").data([feature], (d) => d.id);
     paths
@@ -14883,7 +14945,7 @@ function renderNepalConstituencies(geojson) {
   nepalLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   fetchNepalResults().then((results) => {
@@ -14942,7 +15004,7 @@ function renderNepalConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * NEPAL_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
 
     const paths = nepalLayer.selectAll("path").data([feature], (d) => d.id);
@@ -15308,7 +15370,7 @@ function renderGermanyStates(geojson) {
   germanyLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   const paths = germanyLayer.selectAll("path").data(geojson.features, (d) => d.properties.id);
@@ -15759,7 +15821,7 @@ function renderGermanyConstituencies(geojson) {
   germanyLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   const paths = germanyLayer.selectAll("path").data(geojson.features, (d) => d.properties.id);
@@ -16290,7 +16352,7 @@ function renderMaltaSilhouette() {
     const feature = geojson.features.find((f) => f.id === "MLT");
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = maltaLayer.selectAll("path").data([feature], (d) => d.id);
     paths
@@ -16355,7 +16417,7 @@ function renderMaltaDistricts(geojson) {
   maltaLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   Promise.all([fetchMaltaResults()]).then(([results]) => {
@@ -16411,7 +16473,7 @@ function renderMaltaDistrictDetail(districtId) {
     const feature = geojson.features.find((f) => f.id === districtId);
     if (!feature) return;
     const pad = Math.min(width, height) * MALTA_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
 
     const paths = maltaLayer.selectAll("path").data([feature], (d) => d.id);
@@ -17067,7 +17129,7 @@ function renderDenmarkDistricts(geojson) {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   // Bornholm lies far east of the rest of Denmark, so it gets its own inset (below) and the main map is fit to the rest.
   const mainFeatures = geojson.features.filter((f) => f.id !== DENMARK_BORNHOLM_ID);
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
   const path = d3.geoPath(projection);
 
   Promise.all([fetchDenmarkResults()]).then(([results]) => {
@@ -17124,7 +17186,7 @@ function renderDenmarkBornholmInset(geojson, results) {
   const height = 88;
   const pad = 4;
   const inset = d3.select(svgEl).attr("viewBox", `0 0 ${width} ${height}`);
-  const path = d3.geoPath(d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature));
+  const path = d3.geoPath(fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature));
   const paths = inset.selectAll("path").data([feature], (d) => d.id);
   paths.enter().append("path").attr("class", "denmark-district-path").merge(paths)
     .attr("d", path)
@@ -17202,7 +17264,7 @@ function renderDenmarkDistrictDetail(districtId) {
     const feature = geojson.features.find((f) => f.id === districtId);
     if (!feature) return;
     const pad = Math.min(width, height) * DENMARK_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
 
     const paths = denmarkLayer.selectAll("path").data([feature], (d) => d.id);
@@ -17673,7 +17735,7 @@ function renderDenmarkOverseasDetail(territoryId) {
     const feature = geojson.features.find((f) => f.id === territoryId);
     if (!feature) return;
     const pad = Math.min(width, height) * DENMARK_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const isGreenland = territoryId === "GRL";
 
@@ -17844,7 +17906,7 @@ function renderDenmarkOverseasInset(svgId, countryId, data) {
     const svg = d3.select(svgEl).attr("viewBox", `0 0 ${width} ${height}`);
     svg.selectAll("*").remove();
     const pad = 4;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     svg
       .append("path")
@@ -18320,7 +18382,7 @@ function renderFaroeSilhouette() {
     const feature = geojson.features.find((f) => f.id === "FRO");
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = faroeLayer.selectAll("path").data([feature], (d) => d.id);
     paths
@@ -18380,7 +18442,7 @@ function renderFaroeRegions(geojson) {
   faroeLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   Promise.all([fetchFaroeResults()]).then(([results]) => {
@@ -18437,7 +18499,7 @@ function renderFaroeRegionDetail(regionId) {
     const feature = geojson.features.find((f) => f.id === regionId);
     if (!feature) return;
     const pad = Math.min(width, height) * FAROE_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
 
     const paths = faroeLayer.selectAll("path").data([feature], (d) => d.id);
@@ -19108,7 +19170,7 @@ function renderJapanConstituencies(geojson) {
   japanLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
   const path = d3.geoPath(projection);
 
   fetchJapanConstituencyResults().then((results) => {
@@ -19152,7 +19214,7 @@ function renderJapanPrBlocks(geojson) {
 
   const mainFeatures = geojson.features.filter((f) => !f.properties.insetOnly);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
   const path = d3.geoPath(projection);
 
   fetchJapanPrBlockResults().then((results) => {
@@ -19260,7 +19322,7 @@ function renderJapanOkinawaInset() {
     };
 
     Promise.all([fetchJapanOkinawaMainIslandGeojson(), fetchJapanConstituencyResults()]).then(([geojson, results]) => {
-      const projection = d3.geoMercator().fitExtent([[mainPad, mainPad], [mainWidth - mainPad, mainHeight - mainPad]], geojson);
+      const projection = fitClearOfControls(d3.geoMercator(), [[mainPad, mainPad], [mainWidth - mainPad, mainHeight - mainPad]], geojson);
       const path = d3.geoPath(projection);
       const paths = svgSel.selectAll("path").data(geojson.features, (d) => d.properties.id);
       wireJapanOkinawaPaths(
@@ -19273,7 +19335,7 @@ function renderJapanOkinawaInset() {
     });
 
     Promise.all([fetchJapanOkinawaOutlyingIslandsGeojson(), fetchJapanConstituencyResults()]).then(([geojson, results]) => {
-      const projection = d3.geoMercator().fitExtent([[outlyingPad, outlyingPad], [outlyingWidth - outlyingPad, outlyingHeight - outlyingPad]], geojson);
+      const projection = fitClearOfControls(d3.geoMercator(), [[outlyingPad, outlyingPad], [outlyingWidth - outlyingPad, outlyingHeight - outlyingPad]], geojson);
       const path = d3.geoPath(projection);
       const paths = outlyingSvgSel.selectAll("path").data(geojson.features, (d) => d.properties.id);
       wireJapanOkinawaPaths(
@@ -19297,7 +19359,7 @@ function renderJapanOkinawaInset() {
     Promise.all([fetchJapanPrBlocksOverviewGeojson(), fetchJapanPrBlockResults()]).then(([geojson, results]) => {
       const feature = geojson.features.find((f) => f.properties.insetOnly);
       if (!feature) return;
-      const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+      const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
       const path = d3.geoPath(projection);
       const paths = svgSel.selectAll("path").data([feature], (d) => d.properties.id);
       wireJapanOkinawaPaths(
@@ -19327,7 +19389,7 @@ function renderJapanConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.properties.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * JAPAN_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
 
     const paths = japanLayer.selectAll("path").data([feature], (d) => d.properties.id);
@@ -19373,7 +19435,7 @@ function renderJapanBlockDetail(blockId) {
     const feature = geojson.features.find((f) => f.properties.id === blockId);
     if (!feature) return;
     const pad = Math.min(width, height) * JAPAN_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const blockResult = results[feature.properties.name];
 
@@ -19713,7 +19775,7 @@ function renderIcelandSilhouette() {
     const feature = geojson.features.find((f) => f.id === "ISL");
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = icelandLayer.selectAll("path").data([feature], (d) => d.id);
     paths
@@ -19740,7 +19802,7 @@ function renderIcelandConstituencies(geojson) {
   icelandLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   fetchIcelandResults().then((results) => {
@@ -19830,7 +19892,7 @@ function renderIcelandConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.properties.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * ICELAND_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
 
     const paths = icelandLayer.selectAll("path").data([feature], (d) => d.properties.id);
@@ -20316,7 +20378,7 @@ function renderPortugalCountry(geojson) {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   // Overseas, the Azores and Madeira are part of the map (see renderBakedInsets): the mainland is fit into the room left of them.
   const insetColumn = bakedInsetLayout(width, height, pad, [BAKED_OVERSEAS_ASPECT, BAKED_REGION_ASPECT, BAKED_REGION_ASPECT]);
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [insetColumn.mapRight, height - pad]], { type: "FeatureCollection", features: mainFeatures });
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [insetColumn.mapRight, height - pad]], { type: "FeatureCollection", features: mainFeatures });
   const path = d3.geoPath(projection);
 
   const paths = portugalLayer.selectChildren("path").data(mainFeatures, (d) => d.id);
@@ -20815,7 +20877,7 @@ function renderCostaRicaCountry(geojson) {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   // Overseas and Isla del Coco are part of the map (see renderBakedInsets): Costa Rica is fit into the room left of them.
   const insetColumn = bakedInsetLayout(width, height, pad, [BAKED_OVERSEAS_ASPECT, BAKED_REGION_ASPECT]);
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [insetColumn.mapRight, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [insetColumn.mapRight, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   const paths = costaRicaLayer.selectChildren("path").data(geojson.features, (d) => d.id);
@@ -21223,7 +21285,7 @@ function renderBarbadosSilhouette() {
     const feature = geojson.features.find((f) => f.id === "BRB");
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = barbadosLayer.selectAll("path").data([feature], (d) => d.id);
     paths
@@ -21289,7 +21351,7 @@ function renderBarbadosConstituencies(geojson) {
   barbadosLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   const paths = barbadosLayer.selectAll("path").data(geojson.features, (d) => d.id);
@@ -21362,7 +21424,7 @@ function renderBarbadosConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * BARBADOS_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
 
     const paths = barbadosLayer.selectAll("path").data([feature], (d) => d.id);
@@ -21978,7 +22040,7 @@ function renderSwedenSilhouette() {
     const feature = geojson.features.find((f) => f.id === "SWE");
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = swedenLayer.selectAll("path").data([feature], (d) => d.id);
     paths
@@ -22053,7 +22115,7 @@ function renderSwedenValkretsar(geojson) {
   swedenLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   Promise.all([fetchSwedenResults()]).then(([results]) => {
@@ -22343,7 +22405,7 @@ function renderSwedenValkretsDetail(valkretsId) {
     if (!feature) return;
     const entry = results.valkretsar[valkretsId];
     const pad = Math.min(width, height) * SWEDEN_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
 
     // Unscoped "path" -- same fix/reasoning as renderSwedenValkretsar's
@@ -22847,7 +22909,7 @@ function renderRussiaSilhouette() {
     // +/-180 deg; rotating the seam to ~169 deg W (the real, narrow gap
     // between Chukotka and Alaska) keeps it contiguous with the rest of
     // Russia instead of splitting off onto the map's opposite edge.
-    const projection = d3.geoMercator().rotate([-11, 0]).fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator().rotate([-11, 0]), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection).digits(1);
     renderCountryTimezoneLines("russia", projection, "russia", russiaLayer);
     const paths = russiaLayer.selectChildren("path").data([feature], (d) => d.id);
@@ -22872,7 +22934,7 @@ function renderRussiaRegions(geojson) {
   russiaLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().rotate([-11, 0]).fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator().rotate([-11, 0]), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
   renderCountryTimezoneLines("russia", projection, "russia", russiaLayer);                  // drawn with THIS view's projection, along the region borders it draws
 
@@ -22955,7 +23017,7 @@ function renderRussiaRegionDetail(regionId) {
     if (!feature) return;
     const regionEntry = results.regions[regionId];
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().rotate([-11, 0]).fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator().rotate([-11, 0]), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     clearCountryTimezoneLines();
     const paths = russiaLayer.selectChildren("path").data([feature], (d) => d.id);
@@ -23218,7 +23280,7 @@ function renderRussiaDistricts() {
     // Every district is drawn where it really is -- Kaliningrad Oblast included, west of the rest of Russia.
     const mainFeatures = geojson.features;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().rotate([-11, 0]).fitExtent([[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
+    const projection = fitClearOfControls(d3.geoMercator().rotate([-11, 0]), [[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features: mainFeatures });
     const path = d3.geoPath(projection).digits(1);
     renderCountryTimezoneLines("russia_districts", projection, "russia", russiaLayer);
     const bindDistrict = (selection) => selection
@@ -23455,7 +23517,7 @@ function renderRussiaDistrictDetail(districtNumber) {
     const constituency = russiaConstituencyByNumber(results, districtNumber);
     if (!feature || !constituency) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().rotate([-11, 0]).fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator().rotate([-11, 0]), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     clearCountryTimezoneLines();
     const paths = russiaLayer.selectChildren("path").data([feature], (d) => d.properties.number);
@@ -23864,7 +23926,7 @@ function renderMoroccoSilhouette() {
     const feature = geojson.features.find((f) => f.id === "MAR");
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = moroccoLayer.selectChildren("path").data([feature], (d) => d.id);
     paths
@@ -23887,7 +23949,7 @@ function renderMoroccoRegions(geojson) {
   moroccoLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   const paths = moroccoLayer.selectChildren("path").data(geojson.features, (d) => d.id);
@@ -24094,7 +24156,7 @@ function renderMoroccoRegionDetail(regionId) {
     const feature = geojson.features.find((f) => f.id === regionId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     renderMoroccoConstituencyPolygons(feature, path);
     const paths = moroccoLayer.selectChildren("path.morocco-region-path").data([feature], (d) => d.id);
@@ -24543,7 +24605,7 @@ function renderAlgeriaWilayas(geojson) {
   algeriaLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   const paths = algeriaLayer.selectChildren("path").data(geojson.features, (d) => d.id);
@@ -24596,7 +24658,7 @@ function renderAlgeriaWilayaDetail(wilayaId) {
     const feature = geojson.features.find((f) => f.id === wilayaId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = algeriaLayer.selectChildren("path").data([feature], (d) => d.id);
     paths
@@ -25079,7 +25141,7 @@ function renderAntiguaSilhouette() {
     const feature = geojson.features.find((f) => f.id === "ATG");
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = antiguaLayer.selectChildren("path").data([feature], (d) => d.id);
     paths
@@ -25135,7 +25197,7 @@ function renderAntiguaConstituencies(geojson) {
   antiguaLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   const paths = antiguaLayer.selectChildren("path").data(geojson.features, (d) => d.id);
@@ -25179,7 +25241,7 @@ function renderAntiguaConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = antiguaLayer.selectChildren("path").data([feature], (d) => d.id);
     paths
@@ -25517,7 +25579,7 @@ function renderKazakhstanSilhouette() {
     const feature = geojson.features.find((f) => f.id === "KAZ");
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = kazakhstanLayer.selectChildren("path").data([feature], (d) => d.id);
     paths
@@ -25573,7 +25635,7 @@ function renderKazakhstanRegions(geojson) {
   kazakhstanLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   const paths = kazakhstanLayer.selectChildren("path").data(geojson.features, (d) => d.id);
@@ -25617,7 +25679,7 @@ function renderKazakhstanShapeDetail(shapeId) {
     const feature = geojson.features.find((f) => f.id === shapeId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = kazakhstanLayer.selectChildren("path").data([feature], (d) => d.id);
     paths
@@ -26152,7 +26214,7 @@ function renderLatviaConstituencies(geojson) {
     latviaLayer.interrupt().attr("transform", null);
 
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
     const path = d3.geoPath(projection);
     const paths = latviaLayer.selectChildren("path").data(geojson.features, (d) => d.id);
     paths
@@ -26255,7 +26317,7 @@ function renderLatviaConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * LATVIA_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
 
     const paths = latviaLayer.selectAll("path").data([feature], (d) => d.id);
@@ -26995,7 +27057,7 @@ function renderBulgariaConstituencies(geojson) {
     // One frame for both elections: the assembly has no Abroad inset, but the country sits where it does on the presidential map.
     const overseasColumn = bakedInsetLayout(width, height, pad, [BAKED_OVERSEAS_ASPECT]);
     const insetColumn = bulgariaIsAssembly() ? null : overseasColumn;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [overseasColumn.mapRight, height - pad]], geojson);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [overseasColumn.mapRight, height - pad]], geojson);
     const path = d3.geoPath(projection);
     if (bulgariaIsAssembly() || !bulgariaCities) {
       citiesLayer.style("display", "none");
@@ -27083,7 +27145,7 @@ function renderBulgariaConstituencyDetail(constituencyId) {
     const feature = geojson.features.find((f) => f.id === constituencyId);
     if (!feature) return;
     const pad = Math.min(width, height) * BULGARIA_DETAIL_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
 
     const paths = bulgariaLayer.selectAll("path").data([feature], (d) => d.id);
@@ -27527,7 +27589,7 @@ function renderIsraelSilhouette() {
     const feature = geojson.features.find((f) => f.id === "ISR");
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], feature);
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
     const path = d3.geoPath(projection);
     const paths = israelLayer.selectChildren("path").data([feature], (d) => d.id);
     paths
@@ -27703,7 +27765,7 @@ function renderIsraelRegions(geojson) {
   israelLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], geojson);
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
 
   const paths = israelLayer.selectChildren("path").data(geojson.features, (d) => d.id);
@@ -28204,7 +28266,7 @@ function renderNzElectorateMap(geojson) {
   nzLayer.interrupt().attr("transform", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], nzMainlandExtentFeature(geojson));
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], nzMainlandExtentFeature(geojson));
   const path = d3.geoPath(projection);
 
   const paths = nzLayer.selectChildren("path").data(geojson.features, (d) => d.id);
@@ -28295,7 +28357,7 @@ function renderNzCountrySilhouette() {
     }
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = d3.geoMercator().fitExtent([[pad, pad], [width - pad, height - pad]], nzMainlandExtentFeature({ features: [feature] }));
+    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], nzMainlandExtentFeature({ features: [feature] }));
     const path = d3.geoPath(projection);
     const paths = nzLayer.selectChildren("path").data([feature], (d) => d.id);
     paths
@@ -29948,7 +30010,7 @@ function renderNational() {
   const natPadTop = activeConfig ? Math.max(natPad, chamberBalanceBarReservedTopPad(activeConfig)) : natPad;
   if (activeConfig) activeConfig.reservedPad = natPadTop;
   const { projection, path } = mapProjectionLayout("national", nationalGeojson.features, `${width}:${height}:${natPad}:${natPadTop}`,
-    () => geoMercatorUsa().fitExtent([[natPad, natPadTop], [width - natPad, height - natPad]], nationalGeojson));
+    () => fitClearOfControls(geoMercatorUsa(), [[natPad, natPadTop], [width - natPad, height - natPad]], nationalGeojson));
 
   const paths = nationalLayer.selectAll("path").data(nationalGeojson.features, (d) => d.properties.fips);
 
@@ -30445,12 +30507,12 @@ const HAWAII_MAIN_ISLANDS_BBOX = {
 function fitStateProjection(geojson, extent) {
   const projection = d3.geoMercator();
   if (currentStateFips === "02") {
-    return projection.rotate(ALASKA_ROTATE).fitExtent(extent, geojson);
+    return fitClearOfControls(projection.rotate(ALASKA_ROTATE), extent, geojson);
   }
   if (currentStateFips === "15") {
-    return projection.fitExtent(extent, HAWAII_MAIN_ISLANDS_BBOX);
+    return fitClearOfControls(projection, extent, HAWAII_MAIN_ISLANDS_BBOX, geojson);
   }
-  return projection.fitExtent(extent, geojson);
+  return fitClearOfControls(projection, extent, geojson);
 }
 
 // ---------- city pins (top 10 most populous places + capital per state,
