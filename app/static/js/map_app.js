@@ -33241,8 +33241,8 @@ function candidateLabelWithParty(name, party) {
 }
 
 
-// The shared parliamentary party row, for every election whose results are in. Top: the party's leader and abbreviation. Then votes (left) and vote share (right); then the seats it holds in the new
-// legislature (left) and the change from the last election (right); then a bar for its share of the seats. Missing vote figures use dashes.
+// The shared parliamentary party row, for every election whose results are in. Top: the party's leader and abbreviation. Then the seats it holds in the new legislature (left) and the change from the
+// last election (right); then votes (left) and vote share (right) -- the markup lists votes first and style.css shows the seats line above it; then a bar for its share of the seats. Missing vote figures use dashes.
 function parliamentPartyRowHtml({ color, photoHtml, label, badge = "", rowClass = "", rowStyle = "", attrs = "", votes = null, pct = null, seatsText = "", changeHtml = "", share = null, extra = "" }) {
   const votesLine = votes != null || pct != null || seatsText
     ? parliamentVoteLineHtml(votes, pct) : "";

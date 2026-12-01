@@ -3320,8 +3320,13 @@ body.us-2028-mode .polls-nav-link, body.us-2028-mode #nav-dropdown-polls { displ
   border-radius: 4px;
   margin: 0.3rem 0 0.7rem;
 }
-/* The shared parliamentary party row (parliamentPartyRowHtml): votes (left) and share (right) on one line, seats (left) and the change since the last election (right) on the next. */
+/* The shared parliamentary party row (parliamentPartyRowHtml): seats (left) and the change since the last election (right) on one line, votes (left) and share (right) under it (an experiment of
+   the owner's, 2026-12-02, in every parliamentary view -- national, constituency and multi-member). Only the display order changes, through `order`: the markup keeps votes first. */
 .candidate-row > span.parl-votes { flex: 1 0 100% !important; margin-left: 0 !important; white-space: normal !important; }
+.candidate-row:has(> .parl-votes):has(> :is(.parl-seats, .seat-line)) > :not(:first-child) { order: 4; }
+.candidate-row:has(> .parl-votes):has(> :is(.parl-seats, .seat-line)) > :is(.parl-seats, .seat-line) { order: 1; }
+.candidate-row:has(> .parl-votes):has(> :is(.parl-seats, .seat-line)) > .parl-votes { order: 2; }
+.candidate-row:has(> .parl-votes):has(> :is(.parl-seats, .seat-line)) > .candidate-row-bar { order: 3; }
 .parl-line { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; width: 100%; }
 .candidate-row-votes.parl-seats { color: #1a1a2e; flex: 1 1 100%; }
 .candidate-row-votes.parl-seats .hint { color: #888; font-weight: normal; }

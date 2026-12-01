@@ -204,7 +204,7 @@ standard as the US implementation:
   region-to-member-constituency navigation. See `PARLIAMENTARY_SUBDIVISION_AUDIT.md`.
 - **A constituency that opens a smaller map keeps its results on the RIGHT**: when a parliamentary constituency click opens child results (municipalities, nomination districts, precincts --
   Denmark, Greenland, Sweden, Latvia, Bulgaria's assembly, Hungary's reconciled seats), the constituency's own results replace the national results in the right sidebar, laid out the same
-  way (leader photo and `Leader (ABBR)`, votes and share, seats won). The left card stays empty until a child is selected, and then holds only that child's results. Register the right-hand
+  way (leader photo and `Leader (ABBR)`, seats won, votes and share). The left card stays empty until a child is selected, and then holds only that child's results. Register the right-hand
   list with `showConstituencySummary(prefix, heading, render)` in `map_app.js` (clear it with `clearConstituencySummary` on back/enter); `moveResultsToLeftCard` then moves only child
   results left and redraws the constituency summary on the right, and `result_presentation.js` draws no projection/government labels on it. Leaf seats without a child map still use the left card.
 - **One count-progress block for every election, the U.S. included**: the green bar, then `X% Expected Vote In`, then under it `N Votes Estimated Remaining` (`0` once final; omitted, never
