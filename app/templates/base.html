@@ -4,12 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1" id="viewport-meta">
   <script nonce="{{ csp_nonce(request) }}">
-    // Phones and tablets show the computer's own layout, scaled to the screen: the page is laid out as a computer window at least 1440 wide and 860 tall, and the browser
-    // shrinks the whole of it, so the map, insets, keys and buttons keep the computer's proportions. A computer's browser ignores the viewport setting.
+    // Phones and tablets show the computer's own layout, scaled to the screen: the page is laid out as a small computer window and the browser shrinks the whole of it, so the
+    // map, insets, keys and buttons keep their places and proportions. A phone's window is smaller than a tablet's, so its text and buttons stay large enough to read and tap.
+    // A computer's browser ignores the viewport setting.
     (function () {
-      var DESIGN_WIDTH = 1440, DESIGN_HEIGHT = 860;
       var meta = document.getElementById("viewport-meta");
       if (!meta || !window.matchMedia || !matchMedia("(pointer: coarse)").matches) return;
+      var longSide = Math.max(screen.width, screen.height), phone = Math.min(screen.width, screen.height) < 600;
+      var DESIGN_WIDTH = phone ? 1040 : 1200, DESIGN_HEIGHT = phone ? 520 : 760;
       var applied = 0;                 // the width the page is laid out at (0: the device's own)
       function fit() {
         var wide = window.innerWidth, tall = window.innerHeight;
@@ -18,9 +20,10 @@
           if (applied) { applied = 0; meta.setAttribute("content", "width=device-width, initial-scale=1"); }
           return;
         }
-        if (Math.max(screen.width, screen.height) >= DESIGN_WIDTH && wide >= DESIGN_WIDTH && tall >= DESIGN_HEIGHT && !applied) return;      // a touch screen as big as a computer's
+        if (longSide >= DESIGN_WIDTH && wide >= DESIGN_WIDTH && tall >= DESIGN_HEIGHT && !applied) return;      // a touch screen with room for it already
         var typing = document.activeElement && /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName);
-        var width = Math.max(DESIGN_WIDTH, Math.ceil(DESIGN_HEIGHT * wide / tall));      // the shape of the screen decides it, which scaling does not change
+        // The shape of the screen decides the width, which scaling does not change. A tablet is never enlarged past its own size.
+        var width = Math.max(DESIGN_WIDTH, Math.ceil(DESIGN_HEIGHT * wide / tall), phone ? 0 : longSide);
         // An on-screen keyboard or the browser's own toolbars sliding must not resize the whole program.
         if (applied && (typing || (width < applied * 1.12 && width > applied * 0.82))) return;
         applied = width;

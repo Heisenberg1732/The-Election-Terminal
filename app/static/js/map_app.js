@@ -1464,9 +1464,9 @@ const zoomOutBtn = document.getElementById("zoom-out-btn");
 // ---------- a map never lies under the drawing tools, the zoom buttons or its key ----------
 const CONTROL_CLEARANCE = 6;
 const ZOOM_CONTROL_SIZE = [166, 84];      // for a map fitted before its zoom buttons are shown
-const COUNTRY_KEY_CORNER = [190, 56];     // a country map's key at its smallest, in the bottom-left corner (drawn after the map, and taller for some elections)
+const COUNTRY_KEY_CORNER = [195, 105];    // a country map's key in the bottom-left corner (drawn after the map, so its corner is kept clear whether it is up yet or not)
 let controlCoverCanvas = null;
-// The drawing tools, the zoom buttons and a country map's key corner, as boxes in the map's own coordinates.
+// The drawing tools, the zoom buttons and a country map's key corner (on a phone, the keys themselves), as boxes in the map's own coordinates.
 function mapControlBoxes(frame) {
   const boxes = [];
   const add = (r) => boxes.push({ left: r.left - frame.left - CONTROL_CLEARANCE, top: r.top - frame.top - CONTROL_CLEARANCE, right: r.right - frame.left + CONTROL_CLEARANCE, bottom: r.bottom - frame.top + CONTROL_CLEARANCE });
@@ -1475,6 +1475,11 @@ function mapControlBoxes(frame) {
   const zoom = document.getElementById("zoom-control")?.getBoundingClientRect();
   if (zoom?.width) add(zoom);
   else if (mode !== "national") add({ left: frame.right - 16 - ZOOM_CONTROL_SIZE[0], top: frame.bottom - 16 - ZOOM_CONTROL_SIZE[1], right: frame.right - 16, bottom: frame.bottom - 16 });
+  // A phone's map is short, and a key takes much of its height: the keys that are up are cleared too.
+  if (window.matchMedia("(pointer: coarse) and (max-height: 640px)").matches) document.querySelectorAll("#map > .map-legends-stack, #map > #national-legend-panel, #map > #country-key-panel").forEach((key) => {
+    const box = key.getBoundingClientRect();
+    if (box.width) add(box);
+  });
   if (mode === "country") add({ left: frame.left + 12, top: frame.bottom - 12 - COUNTRY_KEY_CORNER[1], right: frame.left + 12 + COUNTRY_KEY_CORNER[0], bottom: frame.bottom - 12 });
   return boxes;
 }
@@ -1490,8 +1495,9 @@ function coveredControl(projection, drawn, boxes, width, height) {
   d3.geoPath(projection, context)(drawn);
   context.fill();
   return boxes.find((box) => {
-    const x = Math.max(0, Math.floor(box.left * scale)), y = Math.max(0, Math.floor(box.top * scale));
-    const w = Math.min(controlCoverCanvas.width, Math.ceil(box.right * scale)) - x, h = Math.min(controlCoverCanvas.height, Math.ceil(box.bottom * scale)) - y;
+    // only the small pixels wholly inside the box: a country fitted right up to its edge is clear of it (the box already includes some clearance)
+    const x = Math.max(0, Math.ceil(box.left * scale)), y = Math.max(0, Math.ceil(box.top * scale));
+    const w = Math.min(controlCoverCanvas.width, Math.floor(box.right * scale)) - x, h = Math.min(controlCoverCanvas.height, Math.floor(box.bottom * scale)) - y;
     if (w <= 0 || h <= 0) return false;
     const pixels = context.getImageData(x, y, w, h).data;
     let covered = 0;
@@ -1507,7 +1513,7 @@ function fitClearOfControls(projection, extent, object, drawn = object) {
   let [[x0, y0], [x1, y1]] = extent;
   if (showingWorld || !width || !height || x1 - x0 < width * 0.55 || y1 - y0 < height * 0.55) return projection;
   const controls = mapControlBoxes(node.getBoundingClientRect());
-  for (let pass = 0; pass < controls.length; pass++) {
+  for (let pass = 0; pass < controls.length * 2; pass++) {      // making room for one box can bring the country under another
     const box = coveredControl(projection, drawn, controls, width, height);
     if (!box) break;
     const sideways = (box.left + box.right) / 2 < width / 2 ? [Math.max(x0, box.right), y0, x1, y1] : [x0, y0, Math.min(x1, box.left), y1];
@@ -1519,7 +1525,32 @@ function fitClearOfControls(projection, extent, object, drawn = object) {
     projection.fitExtent([[x0, y0], [x1, y1]], object);
     if (!options.length) break;
   }
+  settleCornerPanelsSoon(projection, object, width, height);
   return projection;
+}
+// The boxes the stylesheet pins to a corner of the map. Where one would lie over the country (a short or narrow map), it is moved to clear room and sized to fit it.
+const CORNER_PANELS = ["sweden-leveling-seats-panel", "morocco-partylist-seats-panel", "germany-partylist-seats-panel", "malta-gender-corrective-seats-panel", "japan-okinawa-inset"];
+let cornerPanelTimers = [];
+function settleCornerPanelsSoon(projection, object, width, height) {
+  cornerPanelTimers.forEach(clearTimeout);
+  const features = object.features || [object], view = String(activeCountryMap);
+  // twice: the box's own contents arrive after the map is drawn
+  cornerPanelTimers = [700, 2600].map((delay) => setTimeout(() => {
+    if (String(activeCountryMap) === view) CORNER_PANELS.forEach((id) => settleCornerPanel(id, projection, features, width, height));
+  }, delay));
+}
+function settleCornerPanel(panelId, projection, features, width, height) {
+  const panel = document.getElementById(panelId);
+  if (!panel) return;
+  ["left", "top", "right", "transform", "transformOrigin", "zoom"].forEach((property) => { panel.style[property] = ""; });      // back to its corner
+  if (!panel.offsetWidth || d3.zoomTransform(svg.node()).k > 1.001) return;
+  const frame = svg.node().getBoundingClientRect(), box = panel.getBoundingClientRect();
+  const area = { left: box.left - frame.left, top: box.top - frame.top, right: box.right - frame.left, bottom: box.bottom - frame.top };
+  const under = [...document.querySelectorAll("#map > .map-tools-panel, #map > #zoom-control, #map > .sidebar-toggle")].map((element) => element.getBoundingClientRect())
+    .some((r) => r.width && r.left < box.right && r.right > box.left && r.top < box.bottom && r.bottom > box.top);
+  if (!under && area.bottom <= height && !coveredControl(projection, { type: "FeatureCollection", features }, [area], width, height)) return;
+  panel.style.zoom = "1";      // placed and sized here instead
+  placeWidgetClearOfCountry(panelId, projection, features, width, height);
 }
 const MIN_SCALE = 1;
 const MAX_SCALE = 32;
@@ -23417,6 +23448,7 @@ function placeWidgetClearOfCountry(panelId, projection, features, width, height,
     else { const r = el.getBoundingClientRect(); blockers.push({ x: r.left - mapRect.left, y: r.top - mapRect.top, w: r.width, h: r.height }); }
   };
   otherWidgetIds.forEach((id) => addBlocker(document.getElementById(id), true));
+  if (mode === "country") blockers.push({ x: 12, y: height - 12 - COUNTRY_KEY_CORNER[1], w: COUNTRY_KEY_CORNER[0], h: COUNTRY_KEY_CORNER[1] });      // the key may not be up yet
   [".map-tools-panel", "#country-key-panel", "#map-legends-stack", "#national-legend-panel", "#zoom-control", "#sidebar-toggle-left", "#sidebar-toggle-right"].forEach((sel) => addBlocker(document.querySelector(sel), false));
   const margin = 8;
   const hitsBlocker = (x, y, w, h) => blockers.some((b) => x < b.x + b.w + margin && x + w + margin > b.x && y < b.y + b.h + margin && y + h + margin > b.y);
