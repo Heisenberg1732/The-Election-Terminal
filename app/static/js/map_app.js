@@ -30075,7 +30075,8 @@ function syncDcInset() {
 new MutationObserver(syncDcInset).observe(nationalLayer.node(), { subtree: true, childList: true, attributes: true, attributeFilter: ["fill", "d"] });
 
 function renderNational() {
-  if (mode !== "national" || showingWorld || activeCountryMap) return;
+  // A resize can arrive before the state shapes do (an upright phone settling its layout): the load draws the map when they land.
+  if (mode !== "national" || showingWorld || activeCountryMap || !nationalGeojson) return;
   nationalLayer.attr('data-office', currentNationalOfficeType);
   updateNationalLegend();
   const activeConfig = usElectionYear === 2026 ? CHAMBER_BALANCE_CONFIGS[currentNationalOfficeType] : null;
