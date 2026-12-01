@@ -1390,7 +1390,7 @@ main { height: 100%; overflow-y: auto; }
    in renderJapanOkinawaInset), with #japan-okinawa-outlying-svg hidden. */
 .japan-okinawa-inset {
   position: absolute;
-  left: 0.75rem;
+  left: 9rem;      /* clear of the drawing tools */
   top: 4.5rem;
   display: flex;
   flex-direction: column;
@@ -4531,35 +4531,13 @@ body.us-2027-mode .polls-nav-link, body.us-2027-mode #nav-dropdown-polls { displ
   100% { transform: rotate(90deg); }
 }
 
-/* ---------- phone landscape: compact topbar ---------- */
-/* Scoped to touch-primary + short viewport height (a phone held
-   landscape is short and wide -- roughly 320-430px tall depending on
-   model/browser-chrome -- quite different from a tablet's own much
-   taller landscape, which already has plenty of room and needs none of
-   this). Trims the topbar's own padding/gaps/font size so its many
-   items (brand, flags, Year/Election Maps/Data dropdowns, Polls, the
-   remote broadcasting controls) fit one row on a narrow phone screen
-   without the app's own fixed-height body padding (see body's own
-   padding-top) leaving too little room for the actual map underneath. */
-@media (pointer: coarse) and (orientation: landscape) and (max-height: 480px) {
-  /* Redefines the SAME two variables body's padding-top and .ticker-bar's
-     own top/height already read from -- both stay correctly in sync with
-     the shorter topbar automatically, rather than needing their own
-     separate hardcoded overrides here that could drift out of agreement
-     with each other. */
-  :root {
-    --topbar-height: 2.4rem;
-    --ticker-height: 1.6rem;
-  }
-  .topbar {
-    padding: 0.3rem 0.6rem;
-    gap: 0.35rem;
-    font-size: 0.85em;
-    flex-wrap: nowrap;
-    overflow-x: auto;
-  }
-  .map-tools-panel { padding: 0.35rem 0.45rem; }
-  .map-tool-btn { padding: 0.25rem 0.4rem; font-size: 0.72rem; }
+/* ---------- phones and tablets: the computer's layout, scaled ---------- */
+/* base.html lays the page out as a computer window and the browser shrinks the whole of it, so nothing here may rearrange or resize any part of the
+   program for a small screen. These rules only concern how a finger behaves. */
+@media (pointer: coarse) {
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }      /* a browser enlarging text on its own would break the proportions */
+  body { overscroll-behavior: none; }
+  .app-svg { touch-action: none; }      /* a finger on the map moves and zooms the map; elsewhere two fingers zoom the page */
 }
 
 /* Country map key (see country_key.js): same panel look as the world Map

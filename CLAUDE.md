@@ -315,11 +315,11 @@ The rules new work must keep; `tests/test_security.py` enforces most of them.
 
 ## Phones and tablets
 Used **sideways only** (owner's decision): held upright, a "rotate your device" screen covers the program (`.orientation-lock-overlay`, `base.html` /
-`style.css`). Rules live in `app/static/css/mobile.css` (loaded last) and `app/static/js/mobile.js`; they apply only where the primary pointer is a
-finger (screens up to 1366px), so a desktop window is unaffected. Three columns with narrower sidebars. **Nothing floats over the map**: the map's box
-is shrunk, and the back button, drawing tools (tablets only), keys and zoom buttons sit in a strip to its right, the seat-balance bar (kept small) and
-swing controls in a strip above it. A new key or floating control must be added to those rules; a new inset box or seat table must be placed clear of
-the country on these screens. `tests/browser/test_mobile_layout.py` checks it; nothing may make the page wider than the screen.
+`style.css`). **Sideways they show the computer's own layout, scaled to the screen** (owner's decision, 2026-11-30, replacing a separate small-screen
+layout that overlapped): the proportions of the map, insets, keys and buttons must be the computer's. The viewport script in `base.html` lays the page
+out as a window at least 1440 x 860 and the browser shrinks all of it. So **no phone or tablet rule may move, resize or hide any part of the program**
+(the only `(pointer: coarse)` rules are about how a finger behaves); fix an overlap in the layout itself, which fixes it everywhere.
+`tests/browser/test_mobile_layout.py` checks that a phone and a computer window of that size draw the same boxes.
 
 ## Publishing to the live website (theelectionterminal.com)
 The site runs a separate copy on the owner's Windows server. **Changes here go live by themselves** (owner's decision, 2026-11-28): a scheduled

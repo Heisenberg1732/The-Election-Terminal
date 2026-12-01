@@ -194,7 +194,7 @@ function renderTaiwanCounties() {
   const specs = TAIWAN_INSET_COUNTIES.map((inset) => bakedRegionSpec(inset.label, "taiwan-county-path", taiwanGeojson.features.filter((f) => f.id === inset.code),
     (f) => taiwanCountyColor(f.id), (f) => taiwanTooltipHtml(f.id), (f) => enterTaiwanCounty(f.id)));
   const insets = bakedInsetLayout(width, height, pad, specs.map((s) => s.aspect));
-  const projection = d3.geoMercator().fitExtent([[pad, pad], [insets.mapRight, height - pad]], { type: "FeatureCollection", features: main });
+  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [insets.mapRight, height - pad]], { type: "FeatureCollection", features: main });
   const path = d3.geoPath(projection);
   const paths = taiwanLayer.selectChildren("path").data(main, (d) => d.id);
   paths
@@ -258,7 +258,7 @@ function renderTaiwanTownships() {
     const specs = features.filter((f) => TAIWAN_INSET_TOWNSHIPS[f.id]).map((feature) => bakedRegionSpec(TAIWAN_INSET_TOWNSHIPS[feature.id], "taiwan-township-path", [feature],
       (f) => taiwanUnitColor(taiwanTownship(f.id)), (f) => taiwanTownshipTooltipHtml(f.id), (f) => showTaiwanTownshipDetail(f.id)));
     const insets = bakedInsetLayout(width, height, pad, specs.map((s) => s.aspect));
-    const path = d3.geoPath(d3.geoMercator().fitExtent([[pad, pad], [insets.mapRight, height - pad]], { type: "FeatureCollection", features: main }));
+    const path = d3.geoPath(fitClearOfControls(d3.geoMercator(), [[pad, pad], [insets.mapRight, height - pad]], { type: "FeatureCollection", features: main }));
     const paths = taiwanTownshipLayer.selectChildren("path").data(main, (d) => d.id);
     paths
       .enter()
