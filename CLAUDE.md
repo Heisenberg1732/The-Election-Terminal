@@ -166,6 +166,10 @@ requirements.txt
 - **Accessibility/perf**: Simplify county geometries (Douglas-Peucker or Census's
   500k/5m cartographic boundary files) so the map stays responsive; don't ship
   full-resolution TIGER/Line geometry to the browser.
+- **U.S. cycles beyond 2026** (2027, 2028): same tables, one election year per request (`X-Election-Year`, `app/db.py`). One `Office` row carries every cycle's
+  races, so (a) a rule that walks `office.races` must stay in one year (`race_calling_service.same_cycle_races`), (b) 2026 facts on the row (key race,
+  Senate class, background note, previous party) apply to 2026 only, and (c) a 2028+ general race lists declared candidates, never an uncontested winner,
+  until 60 days out (`ballot_unsettled`). 2028 data: `python -m ingestion.build_us_2028`, then the loaders it names (and again on the server).
 - **No fabricated data**: If a data source is unavailable, show "data unavailable"
   in the UI rather than generating placeholder numbers.
 

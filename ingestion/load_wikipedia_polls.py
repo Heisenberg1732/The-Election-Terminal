@@ -106,6 +106,7 @@ from sqlalchemy import and_, or_
 from app.db import SessionLocal, init_db
 from app.models.election import Candidate, ElectionType, Office, OfficeType, Poll, PollResponse, Race, State
 from app.services import polling_review_queue
+from app.services.race_calling_service import same_cycle_races
 from app.services.survey_identity import SAME, UNCERTAIN, SurveyRecord, aliases_from_rules, review_item
 from app.services.survey_identity import decide as decide_survey
 from ingestion.load_civicapi import STATE_NAMES
@@ -573,7 +574,7 @@ def _is_blanket_house_special(race: Race) -> bool:
     """
     if race.election_type == ElectionType.PRIMARY:
         return race.party is None
-    return any(r.election_type == ElectionType.PRIMARY and r.party is None for r in race.office.races)
+    return any(r.election_type == ElectionType.PRIMARY and r.party is None for r in same_cycle_races(race))
 
 
 def section_path_for_race(race: Race, is_flat: bool) -> list[str] | None:

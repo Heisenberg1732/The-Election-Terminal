@@ -90,7 +90,7 @@ DEFAULT_CASES = """
 
 def test_home_default_becomes_2027_at_local_midnight_on_1_january_2027():
     out = run_node(DEFAULT_CASES)
-    assert out == {"before": 2026, "midnight": 2027, "later": 2027, "farLater": 2027, "earlier": 2026}
+    assert out == {"before": 2026, "midnight": 2027, "later": 2027, "farLater": 2028, "earlier": 2026}      # 2028 takes over on its own 1 January
 
 
 def test_after_new_year_the_bare_home_url_is_2027_and_2026_stays_reachable():

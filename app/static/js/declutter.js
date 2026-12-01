@@ -17,7 +17,7 @@
 // A source / as-of / "count in progress" line with no figure is still hidden.
 const REPORTING_STATUS_RE = /\d+(\.\d+)?\s*%|\bseats? declared\b/i;
 
-  const is2027 = () => { try { return (mode === "country" ? worldYear : usElectionYear) === 2027; } catch (e) { return false; } };
+  const is2027 = () => { try { return (mode === "country" ? worldYear : usElectionYear) >= 2027; } catch (e) { return false; } };      // 2027 and later: no votes to count yet
 
   function keepParagraph(text) {
     if (!text) return true;                                        // empty: nothing to hide

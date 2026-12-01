@@ -1,4 +1,4 @@
-// World-map year selector (2026 / 2027).
+// World-map year selector (2026 / 2027 / 2028).
 //
 // 2026 is the application's existing election context. 2027 is deliberately an EMPTY shell: the same
 // styled world geography (outlines, borders, water, zoom/pan) with no election colors, results, schedules,
@@ -18,6 +18,7 @@
 const WORLD_YEARS = {
   2026: { electionContext: true },   // the existing world/country election behavior
   2027: { electionContext: false },  // geography only: no election data has been added
+  2028: { electionContext: false },  // only the United States is open (Senate, House and governor races)
 };
 // The existing election context: every country except those registered for a later year lives here, and a bare
 // view link (/?office=SENATE, /state/..) belongs to it. Independent of which year the HOME screen opens on.
@@ -141,7 +142,12 @@ function syncWorldYearMenu() {
   const shownYear = onWorld ? worldYear : national ? national.year : worldYear;
   const trigger = menu.querySelector(".nav-dropdown-trigger");
   if (trigger) trigger.firstChild.textContent = onWorld || national ? `Year: ${shownYear} ` : "Year ";
-  menu.querySelectorAll("[data-world-year]").forEach((a) => a.classList.toggle("active", Number(a.dataset.worldYear) === shownYear));
+  menu.querySelectorAll("[data-world-year]").forEach((a) => {
+    const year = Number(a.dataset.worldYear);
+    a.classList.toggle("active", year === shownYear);
+    // On a country's national map only the years that country has are offered (2028 is the United States only).
+    a.classList.toggle("hidden", !!national && year > 2027 && national.iso !== "USA");
+  });
   // Election Maps / Data Maps / Polls lead into 2026 election views: not offered in the empty 2027 shell.
   const emptyShell = onWorld && !worldElectionContextAvailable();
   ["national-office-toggle", "nav-dropdown-dataviz"].forEach((id) => {

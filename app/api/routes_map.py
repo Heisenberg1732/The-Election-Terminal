@@ -255,7 +255,7 @@ def _state_summaries(
         # Editorial "marquee race" flag (see ingestion/key_races.csv) — true
         # if any office contributing to this summary is flagged, so with an
         # office_type filter applied this reflects specifically that office.
-        is_key_race = any(r.office.is_key_race for r in races)
+        is_key_race = any(_key_race(db, r.office) for r in races)
         poll_closes = poll_closes_by_state.get(state.fips, [])
         overall, next_close, next_close_election_date = calendar_service.overall_status_toward_seat(
             races, poll_closes, now
@@ -568,6 +568,45 @@ def _office_label(office: Office) -> str:
     return label
 
 
+# The marquee "key race" flag, a Senate seat's class and special-election note, and the party that held a seat are facts about the races of 2026, kept on the
+# Office row (one row per state and office, shared by every cycle). A later cycle must not inherit them; its Senate classes come from its own data file.
+OFFICE_FACTS_YEAR = 2026
+LATER_SENATE_FILES = {2028: "us_senate_2028.json"}     # ingestion/build_us_2028.py
+_later_senate_cache: dict[int, tuple[int, dict]] = {}
+
+
+def _cycle_year(db: Session) -> int:
+    return db.info.get("election_year", OFFICE_FACTS_YEAR)
+
+
+def _key_race(db: Session, office: Office | None) -> bool:
+    return bool(office is not None and office.is_key_race and _cycle_year(db) <= OFFICE_FACTS_YEAR)
+
+
+def _later_senate(year: int) -> dict:
+    """{state abbr: {class, special, source_url}} of a later cycle's Senate races ({} for a year without a file)."""
+    name = LATER_SENATE_FILES.get(year)
+    if not name:
+        return {}
+    path = Path(__file__).resolve().parent.parent / "static" / "data" / name
+    try:
+        stamp = path.stat().st_mtime_ns
+        if _later_senate_cache.get(year, (None, None))[0] != stamp:
+            _later_senate_cache[year] = (stamp, json.loads(path.read_text(encoding="utf-8"))["states"])
+        return _later_senate_cache[year][1]
+    except (OSError, ValueError, KeyError):
+        logger.exception("Senate classes for %s are unavailable", year)
+        return {}
+
+
+def _senate_cycle(db: Session, office: Office) -> tuple[str | None, bool]:
+    """(class, is a special election) of this office's race in the cycle being shown."""
+    if _cycle_year(db) <= OFFICE_FACTS_YEAR:
+        return office.senate_class, bool(office.is_special_election)
+    seat = _later_senate(_cycle_year(db)).get(office.state.abbr) if office.type == OfficeType.SENATE else None
+    return (seat["class"], bool(seat["special"])) if seat else (None, False)
+
+
 def senate_election_title(office: Office, year: int = 2026) -> str | None:
     """"2026 Virginia Class II Senate Election" / "2026 Ohio Class III Special
     Senate Election" -- None for a non-Senate office or one with no class loaded."""
@@ -580,7 +619,16 @@ def senate_election_title(office: Office, year: int = 2026) -> str | None:
 @router.get("/api/senate-info")
 def senate_info(db: Session = Depends(get_db)):
     """Per-state Senate class / special-election flag / sourced background note
-    (ingestion/senate_classes.csv), keyed by state FIPS."""
+    (ingestion/senate_classes.csv), keyed by state FIPS. A later cycle answers with its own seats (its data file; no 2026 background note)."""
+    year = _cycle_year(db)
+    if year > OFFICE_FACTS_YEAR:
+        seats = _later_senate(year)
+        return {
+            s.fips: {"class": seats[s.abbr]["class"], "special": seats[s.abbr]["special"],
+                     "title": f"{year} {s.name} Class {seats[s.abbr]['class']} {'Special ' if seats[s.abbr]['special'] else ''}Senate Election",
+                     "background": None, "source_url": seats[s.abbr].get("source_url")}
+            for s in db.query(State).all() if s.abbr in seats
+        }
     offices = (
         db.query(Office)
         .options(joinedload(Office.state))
@@ -1501,9 +1549,9 @@ def state_races(
             "party": r.party,
             "is_runoff": r.is_runoff,
             "is_special": r.is_special,
-            "senate_class": r.office.senate_class,
-            "is_special_election": r.office.is_special_election,
-            "is_key_race": r.office.is_key_race,
+            "senate_class": _senate_cycle(db, r.office)[0],
+            "is_special_election": _senate_cycle(db, r.office)[1],
+            "is_key_race": _key_race(db, r.office),
             "election_date": r.election_date.isoformat(),
             "status": calendar_service.effective_status(r, poll_closes, now).value,
             "next_poll_close_et": next_close.isoformat() if next_close else None,
@@ -2782,7 +2830,7 @@ def _district_status_props(db: Session, fips: str, rows, office_type: OfficeType
         out[district.fips] = {
             "status": status,
             "next_poll_close_et": next_close.isoformat() if next_close else None,
-            "is_key_race": bool(office and office.is_key_race),
+            "is_key_race": _key_race(db, office),
             "poll_close_split": calendar_service.split_disclosure(next_close_election_date, district_poll_closes),
         }
         general = election_night_summary.displayed_general(races)
@@ -2926,9 +2974,9 @@ def district_races(
             "party": r.party,
             "is_runoff": r.is_runoff,
             "is_special": r.is_special,
-            "senate_class": r.office.senate_class,
-            "is_special_election": r.office.is_special_election,
-            "is_key_race": r.office.is_key_race,
+            "senate_class": _senate_cycle(db, r.office)[0],
+            "is_special_election": _senate_cycle(db, r.office)[1],
+            "is_key_race": _key_race(db, r.office),
             "election_date": r.election_date.isoformat(),
             "status": calendar_service.effective_status(r, district_poll_closes, now).value,
             "next_poll_close_et": next_close.isoformat() if next_close else None,
@@ -3022,7 +3070,7 @@ def state_house_districts_geojson(fips: str, db: Session = Depends(get_db)):
                 "status": status,
                 **({"pct_reporting": pct_reporting, "reporting_basis": "precincts"} if pct_reporting is not None else {}),
                 "next_poll_close_et": next_close.isoformat() if next_close else None,
-                "is_key_race": bool(office and office.is_key_race),
+                "is_key_race": _key_race(db, office),
                 "poll_close_split": calendar_service.split_disclosure(next_close_election_date, poll_closes),
                 **({"election_result": election_result} if election_result is not None else {}),
             },
@@ -3071,9 +3119,9 @@ def state_house_district_races(fips: str, district_number: str, db: Session = De
             "party": r.party,
             "is_runoff": r.is_runoff,
             "is_special": r.is_special,
-            "senate_class": r.office.senate_class,
-            "is_special_election": r.office.is_special_election,
-            "is_key_race": r.office.is_key_race,
+            "senate_class": _senate_cycle(db, r.office)[0],
+            "is_special_election": _senate_cycle(db, r.office)[1],
+            "is_key_race": _key_race(db, r.office),
             "election_date": r.election_date.isoformat(),
             "status": calendar_service.effective_status(r, poll_closes, now).value,
             "next_poll_close_et": next_close.isoformat() if next_close else None,
@@ -4743,9 +4791,11 @@ def _has_pending_sibling_primary(race: Race) -> bool:
     primary is actually decided, so a GENERAL race can show only one real
     Candidate row for a purely temporary reason (the OTHER party's primary
     is still LIVE/UPCOMING), not because it's genuinely uncontested."""
+    if race_calling_service.ballot_unsettled(race):        # a later cycle's list of declared candidates is not a ballot yet
+        return True
     return race.election_type == ElectionType.GENERAL and any(
         r.election_type == ElectionType.PRIMARY and r.status != RaceStatus.CALLED
-        for r in race.office.races
+        for r in race_calling_service.same_cycle_races(race)
     )
 
 
@@ -4778,7 +4828,7 @@ def _with_flip_info(handler):
             return payload
         db = kwargs.get("db")
         race = db.get(Race, kwargs.get("race_id")) if db is not None else None
-        previous = getattr(race.office, "previous_party", None) if race is not None else None
+        previous = getattr(race.office, "previous_party", None) if race is not None and race.election_date.year <= OFFICE_FACTS_YEAR else None
         previous = election_night_summary.party_family(previous) if previous else None
         winners = [c for c in payload["candidates"] if c.get("winner")]
         winner_family = election_night_summary.party_family(winners[0].get("party")) if len(winners) == 1 else None

@@ -2868,6 +2868,10 @@ body.us-2027-mode #national-office-toggle [data-office]:not([data-office="GOVERN
 body:not(.us-2027-mode) #national-office-toggle [data-office="SENATE_SPECIAL"],
 body.us-2027-mode #nav-dropdown-dataviz,
 body.us-2027-mode .polls-nav-link, body.us-2027-mode #nav-dropdown-polls { display: none; }
+/* The 2028 U.S. map offers Senate, House and Governor, and no data or poll tools of the 2026 cycle. */
+body.us-2028-mode #national-office-toggle [data-office]:not([data-office="SENATE"]):not([data-office="HOUSE"]):not([data-office="GOVERNOR"]),
+body.us-2028-mode #nav-dropdown-dataviz,
+body.us-2028-mode .polls-nav-link, body.us-2028-mode #nav-dropdown-polls { display: none; }
 #combined-round-toggle button:disabled { opacity: 0.45; cursor: not-allowed; }
 #presidential-round-toggle button:disabled { opacity: 0.45; cursor: not-allowed; }
 .presidential-timeline { margin: 0.2rem 0 0.4rem 1.1rem; padding: 0; }
