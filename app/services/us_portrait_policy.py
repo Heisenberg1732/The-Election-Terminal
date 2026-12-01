@@ -12,8 +12,9 @@ from ingestion import portrait_manifest as pm
 
 PLACEHOLDER = "/static/images/portraits/placeholder.svg"
 OFFICES = frozenset({"SENATE", "SENATE_SPECIAL", "HOUSE", "HOUSE_SPECIAL", "GOVERNOR"})
+# "Copyrighted free use" is Wikimedia Commons' tag for a work whose holder lets anyone use it for any purpose (e.g. the Iowa General Assembly's official portraits, on a permission ticket).
 LICENSES = frozenset({"Public domain", "CC0", "CC BY 2.0", "CC BY-SA 2.0",
-                      "CC BY 3.0", "CC BY-SA 3.0", "CC BY 4.0", "CC BY-SA 4.0"})
+                      "CC BY 3.0", "CC BY-SA 3.0", "CC BY 4.0", "CC BY-SA 4.0", "Copyrighted free use"})
 
 
 def owner_selected_source(source: dict, rights: dict) -> bool:
