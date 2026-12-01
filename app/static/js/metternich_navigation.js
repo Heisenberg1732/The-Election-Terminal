@@ -83,7 +83,7 @@
     if (changingView) returnToWorld(year);
     else if (sleg.active) slegLeave();
     setUsElectionYear(year); // resets year-scoped U.S. caches and API header
-    let kind = q.get("office") || (year === 2027 ? US_2027_OFFICE : US_2026_OFFICE);
+    let kind = q.get("office") || US_CYCLE_OFFICE[year] || US_2026_OFFICE;
     const raceId = q.get("race") ? Number(q.get("race")) : null;
     if (fips && raceId && kind !== "STATE_LEGISLATIVE") {
       const races = await fetchAndCacheRaces(fips);
@@ -95,6 +95,7 @@
     office(kind);
     if (showingWorld) {
       if (year === 2027) enterUnitedStates2027({push:false});
+      else if (year === 2028) enterUnitedStates2028({push:false});
       else enterUnitedStatesFromWorld();
       office(kind);
     }

@@ -32,7 +32,7 @@ idea).
 from __future__ import annotations
 
 import time
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 
 import httpx
 from sqlalchemy import func,select,or_,case
@@ -43,6 +43,27 @@ from app.models.election import (
     CallBasis, Candidate, ElectionType, Office, OfficeType, Race, RaceStatus, ResultSnapshot,
 )
 from app.services import alaska_client, blanket_primary_states, runoff_states, turnout_service
+
+# A cycle from 2028 on puts whoever has declared on the general-election race until nominations are in. Until this close to election day, such a race with one
+# name on it is a list still being filled, never an uncontested seat. (A primary with one filed name is unopposed from the moment filing closes, as before.)
+DECLARED_ONLY_FROM_YEAR = 2028
+BALLOT_SETTLED_BEFORE_ELECTION = timedelta(days=60)
+
+
+def _election_year(race: Race) -> int | None:
+    day = getattr(race, "election_date", None)
+    return day.year if day else None
+
+
+def ballot_unsettled(race: Race, today: date | None = None) -> bool:
+    year = _election_year(race)
+    return (year is not None and year >= DECLARED_ONLY_FROM_YEAR and race.election_type == ElectionType.GENERAL
+            and race.election_date - (today or date.today()) > BALLOT_SETTLED_BEFORE_ELECTION)
+
+
+def same_cycle_races(race: Race) -> list[Race]:
+    """The office's races of the same election year. One Office row carries every cycle's races, and the relationship loads them all."""
+    return [r for r in race.office.races if _election_year(r) == _election_year(race)]
 
 # Never call a race before at least this fraction of precincts have
 # reported. Early-reporting precincts are not a random sample of the whole
@@ -775,7 +796,7 @@ def call_uncontested_legislative_races(db: Session) -> list[Race]:
         active = current_candidates(race)
         if not active or len(active) > (race.office.seats or 1):
             continue
-        if any(r.election_type == ElectionType.PRIMARY and r.status != RaceStatus.CALLED for r in race.office.races):
+        if ballot_unsettled(race) or any(r.election_type == ElectionType.PRIMARY and r.status != RaceStatus.CALLED for r in same_cycle_races(race)):
             continue
         db.flush()
         rows = statewide_latest_snapshots(db, race.id)
@@ -859,6 +880,8 @@ def reconcile_status_from_sourced_results(db: Session, race: Race) -> tuple[Race
     # waiting on an election day that can't actually change its outcome.
     from app.services.georgia_results import active_candidates as current_candidates
     active_candidates = current_candidates(race)
+    if len(active_candidates) == 1 and ballot_unsettled(race):
+        return None
     if len(active_candidates) == 1:
         # A GENERAL race showing only one candidate can be a real, permanent
         # fact (the other major party fielded nobody at all) OR just a
@@ -880,7 +903,7 @@ def reconcile_status_from_sourced_results(db: Session, race: Race) -> tuple[Race
         # candidate at that point is a genuine, real uncontested general.
         if race.election_type == ElectionType.GENERAL:
             pending_sibling_primaries = [
-                r for r in race.office.races
+                r for r in same_cycle_races(race)
                 if r.election_type == ElectionType.PRIMARY and r.status != RaceStatus.CALLED
             ]
             if pending_sibling_primaries:

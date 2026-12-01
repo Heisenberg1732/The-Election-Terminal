@@ -512,7 +512,7 @@ def add_us_sections(sheet: Sheet, db: Session) -> None:
                row_number() over (partition by candidate_id order by timestamp desc, id desc) rn
         from result_snapshots where county_fips is null
       ) sn on sn.candidate_id=c.id and sn.rn=1
-      where o.type not in ('HYPOTHETICAL_MARGIN')
+      where o.type not in ('HYPOTHETICAL_MARGIN') and r.election_date < '2027-01-01'
       order by s.name, o.type, o.district, r.election_type, r.party, r.election_date, coalesce(sn.votes,0) desc, c.name""")
     by_state = defaultdict(list)
     for r in races:
@@ -541,6 +541,7 @@ def add_us_sections(sheet: Sheet, db: Session) -> None:
              group_concat(c.name || ' (' || coalesce(c.party,'') || '): ' || printf('%.2f', pr.pct*100) || '%', '; ')
       from polls p join races r on r.id=p.race_id join offices o on o.id=r.office_id join states s on s.fips=o.state_fips
       left join poll_responses pr on pr.poll_id=p.id left join candidates c on c.id=pr.candidate_id
+      where r.election_date < '2027-01-01'
       group by p.id order by s.name, o.type, o.district, r.election_type, p.field_end_date desc""")
     sheet.note("Every poll the app holds for a race. 'Results' lists each candidate's share. Polls are third-party polls collected from public sources (the link in the last column).")
     sheet.table(TableSpec("Race polls", ["State", "Office", "Dist.", "Type", "Party", "Pollster", "Field end", "Sample", "Population", "Results", "Source"],

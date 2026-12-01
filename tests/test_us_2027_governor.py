@@ -62,7 +62,7 @@ def test_national_governor_map_per_year():
 
 def test_front_end_wiring():
     js = (ROOT / "app" / "static" / "js" / "map_app.js").read_text(encoding="utf-8")
-    assert 'headers.set("X-Election-Year", "2027")' in js and "function enterUnitedStates2027" in js
+    assert 'headers.set("X-Election-Year", String(usElectionYear))' in js and "function enterUnitedStates2027" in js
     assert 'const US_2027_OFFICE = "GOVERNOR"' in js and 'registerWorldYearCountry(NATIONAL_SHELL_YEAR, "USA"' in js
     css = (ROOT / "app" / "static" / "css" / "style.css").read_text(encoding="utf-8")
     assert 'body.us-2027-mode #national-office-toggle [data-office]:not([data-office="GOVERNOR"])' in css

@@ -102,7 +102,8 @@ def _registered_country_years(source_path: str, modified_ns: int):
     # Reuse the bespoke maps' literal year registrations alongside the JSON
     # manifests. Cache by source version: do not rescan the large map on commands.
     source = Path(source_path).read_text(encoding="utf-8")
-    return [(code, int(year)) for year, code in re.findall(r'registerWorldYearCountry\(\s*(20\d{2})\s*,\s*["\']([A-Z]{3})["\']', source)]
+    found = re.findall(r'registerWorldYearCountry\(\s*(20\d{2})\s*,\s*["\']([A-Z]{3})["\']', source)
+    return [(code, int(year)) for year, code in found if code != "USA"]      # the U.S. keeps 2026 as the year a request without one means; 2027 and 2028 are further cycles
 
 
 def countries():
@@ -153,7 +154,7 @@ def countries():
     for code, entry in result.items():
         # These existing national overviews have both a 2026 map and a 2027
         # map/shell; other countries keep their own registered election year.
-        entry["years"] = [2026, 2027] if code in ("USA", "CAN", "GBR", "DEU", "AUS") else [entry["year"]]
+        entry["years"] = [2026, 2027, 2028] if code == "USA" else [2026, 2027] if code in ("CAN", "GBR", "DEU", "AUS") else [entry["year"]]
     return result
 
 
@@ -182,7 +183,7 @@ def resolve(text: str, db: Session, *, year=2026, state_fips=None, office_type=N
     raw = re.sub(WAKE_PREFIX, "", text.strip(), flags=re.I)
     q = normalized(raw)
     q = re.sub(r"\btwo thousand and twenty\b", "two thousand twenty", q)
-    for phrase, y in [("twenty twenty six", "2026"), ("twenty twenty seven", "2027"), ("two thousand twenty six", "2026"), ("two thousand twenty seven", "2027")]:
+    for phrase, y in [("twenty twenty six", "2026"), ("twenty twenty seven", "2027"), ("twenty twenty eight", "2028"), ("two thousand twenty six", "2026"), ("two thousand twenty seven", "2027"), ("two thousand twenty eight", "2028")]:
         q = q.replace(phrase, y)
     found_year = re.search(r"\b(20\d{2})\b", q)
     year = int(found_year[1]) if found_year else year
@@ -221,8 +222,8 @@ def resolve(text: str, db: Session, *, year=2026, state_fips=None, office_type=N
         label = re.sub(r"^(?:click|press) (?:the )?", "", raw, flags=re.I)
         label = re.sub(r" button$", "", label, flags=re.I)
         return reply("Certainly.", dict(kind="control", control="visible_button", value=label))
-    if year not in (2026, 2027):
-        return reply("The available election map years are 2026 and 2027. Which would you like?")
+    if year not in (2026, 2027, 2028):
+        return reply("The available election map years are 2026, 2027 and 2028. Which would you like?")
     if contains(q, "world map"):
         return nav("/?" + urlencode(dict(year=year)), "Showing the world map.")
     if contains(q, "faq"):
