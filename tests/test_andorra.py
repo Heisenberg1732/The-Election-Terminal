@@ -4,6 +4,7 @@ from pathlib import Path
 
 from shapely.geometry import shape
 
+from ingestion import portrait_manifest
 from ingestion.build_andorra_parties import infobox_params, links
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -38,6 +39,17 @@ def test_parties_have_leaders_and_condensed_names():
     by_abbr = {p["abbr"]: p for p in PARTIES["parties"]}
     assert by_abbr["DA+CC"]["leader"] == "Xavier Espot" and "Concord" in by_abbr                # no "(political party)" tail
     assert all(p["leader"] for p in PARTIES["parties"])
+
+
+def test_a_refresh_never_downloads_over_a_photo_with_an_approved_cutout(tmp_path):
+    photos = tmp_path / "images" / "andorra_candidates"
+    photos.mkdir(parents=True)
+    (photos / "jane_roe.jpg").write_bytes(b"reviewed source")
+    prefix = "/static/images/andorra_candidates"
+    manifest = {"assets": {f"{prefix}/jane_roe_cut.png": {"status": "approved"}}, "upgrades": {f"{prefix}/jane_roe.jpg": f"{prefix}/jane_roe_cut.png"}}
+    assert portrait_manifest.approved_for(photos, "jane_roe", prefix, manifest, tmp_path) == f"{prefix}/jane_roe_cut.png"
+    manifest["assets"][f"{prefix}/jane_roe_cut.png"]["status"] = "rolled_back"
+    assert portrait_manifest.approved_for(photos, "jane_roe", prefix, manifest, tmp_path) is None
 
 
 def test_andorra_is_wired_into_the_app():

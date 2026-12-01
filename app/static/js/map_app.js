@@ -28363,8 +28363,8 @@ function nzElectorateTooltipHtml(name) {
     const pct=e.reportingPct;
     const status=e.called&&e.winner?"":nzElectorateStatusText(e);
     const left=nzElectorateVotesLeft(e);
-    const leftLine=left==null?"":`<div class="tooltip-votes-left">~${left.toLocaleString("en-US")} votes left</div>`;
-    return `<strong>${escapeHtmlAttr(name)}</strong>${rows}${leftLine}${reportingBarHtml(pct==null?0:pct/100,{tooltip:true})}<div class="tooltip-reporting">${pct==null?"Reporting progress unavailable":`${pct.toFixed(2)}% of voting places counted`}</div>${status?`<div class="tooltip-more">${escapeHtmlAttr(status)}</div>`:""}`;
+    const leftLine=left==null?"":`<div class="tooltip-votes-left">${e.isFinal?"":"~"}${left.toLocaleString("en-US")} votes left</div>`;
+    return `<strong>${escapeHtmlAttr(name)}</strong>${rows}${leftLine}${reportingBarHtml(pct==null?0:pct/100,{tooltip:true})}<div class="tooltip-reporting">${pct==null?"Reporting progress unavailable":`${pct.toFixed(2)}% of voting places counted`}${e.isFinal?" &middot; official result":""}</div>${status?`<div class="tooltip-more">${escapeHtmlAttr(status)}</div>`:""}`;
   }
   const r=e?.previousResult;
   const type=e?.electorateType==="MAORI"?"Māori electorate":"General electorate";
@@ -28757,7 +28757,8 @@ function nzElectorateStatusHtml(e) {
 function nzElectorateExpectedHtml(e) {
   const share = nzElectorateShareLeft(e), left = nzElectorateVotesLeft(e);
   if (share == null || left == null) return "";
-  return `<div class="expected-votes-left"><strong>${((1 - share) * 100).toFixed(2)}% of expected vote counted</strong> &middot; ~${left.toLocaleString("en-US")} votes left (estimate)</div>`;
+  const counted = `<strong>${((1 - share) * 100).toFixed(2)}% of expected vote counted</strong> &middot; `;
+  return `<div class="expected-votes-left">${counted}${e.isFinal ? "0 votes left" : `~${left.toLocaleString("en-US")} votes left (estimate)`}</div>`;
 }
 function nzElectorateListHtml(electorate) {
   const hasVotes = electorate.available && electorate.candidates.some((c) => c.votes != null);
@@ -28765,7 +28766,7 @@ function nzElectorateListHtml(electorate) {
   const rows = ordered.map((c) => nzCandidateRowHtml(c, electorate)).join("");
   const pct = electorate.available ? electorate.reportingPct : null;
   const progress = electorate.available
-    ? `${reportingBarHtml(pct == null ? 0 : pct / 100)}<div class="expected-votes-left"><strong>${pct == null ? "Reporting progress unavailable" : `${pct.toFixed(2)}% of voting places counted`}</strong>${electorate.stale ? " &middot; last received results" : ""}</div>${nzElectorateExpectedHtml(electorate)}`
+    ? `${reportingBarHtml(pct == null ? 0 : pct / 100)}<div class="expected-votes-left"><strong>${pct == null ? "Reporting progress unavailable" : `${pct.toFixed(2)}% of voting places counted`}</strong>${electorate.stale ? " &middot; last received results" : electorate.isFinal ? " &middot; official result" : ""}</div>${nzElectorateExpectedHtml(electorate)}`
     : "";
   return `
     <h3>${escapeHtmlAttr(electorate.name)}</h3>

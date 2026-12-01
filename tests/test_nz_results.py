@@ -20,6 +20,7 @@ from app.services.nz_results import merge
 
 FIX=Path(__file__).parent/'fixtures/nz_results'
 NOW=datetime(2026,11,7,7,tzinfo=timezone.utc)
+LATER=datetime(2026,11,28,tzinfo=timezone.utc)
 
 
 @pytest.fixture
@@ -114,6 +115,42 @@ def test_api_merge_preserves_polls_photos_and_real_vote_denominators(meta):
     assert all(c['votes'] is None for e in merged['electorates'] if e['sourceId']!='1' for c in e['candidates'])
     # No ordinary-vote model can call an MMP government or bound special votes.
     assert merged['projection'] is None or not merged['projection']['eligibleForCall']
+
+
+def official_national(meta,finals=71):
+    root=ET.fromstring(national_xml(100,'2026-11-27T00:00:00'))
+    root.find('./statistics/percent_voting_places_counted').text='100.0'
+    root.find('./statistics/total_voting_places_counted').text='10'
+    root.find('./statistics/total_electorates_final').text=str(finals)
+    p=root.find('./partystatus/party')
+    p.find('party_seats').text='48';p.find('candidate_seats').text='72';p.find('total_seats').text='120'
+    return source.national(ET.tostring(root),meta,LATER)
+
+
+def official_local(meta,votes=100):
+    root=ET.fromstring(local_xml(meta,votes=votes,stamp='2026-11-27T00:00:00'))
+    root.find('./statistics/percent_voting_places_counted').text='100.0'
+    root.find('./statistics/total_voting_places_counted').text='10'
+    total=root.find('./statistics/total_voting_places')
+    if total is not None:total.text='10'
+    return source.electorate(ET.tostring(root),'1',meta,LATER)
+
+
+def test_the_official_count_is_final_and_decides_its_seats(meta):
+    assert source.BASE.endswith('/electionresults_2026/xml/')
+    data=live(meta);data['national']=official_national(meta);data['electorates']={'1':official_local(meta,votes=1)}
+    merged=merge(json.loads((FIX/'presentation.json').read_text()),data,now=LATER)
+    assert merged['isFinal'] and merged['specialVotesComplete'] and not merged['seatsProvisional'] and merged['feedStatus']=='Official results'
+    assert not merged['stale'] and not merged['isLive'] and not (merged['callCharacterization'] or {}).get('state')      # long after retrieval: still current
+    assert merged['voteEstimate']['remainingVotes']==0 and merged['voteEstimate']['countedPct']==100 and merged['projection'] is None
+    e=next(e for e in merged['electorates'] if e['sourceId']=='1')
+    assert e['isFinal'] and e['called'] and not e['stale'] and e['winner']['party']==e['leadingParty']       # one vote decides it
+
+
+def test_an_unfinished_or_preliminary_count_is_never_final(meta,monkeypatch):
+    assert not official_national(meta,finals=70)['isFinal']
+    monkeypatch.setattr(source,'BASE','https://electionresults.govt.nz/electionresults_2026_preliminary/xml/')
+    assert not official_national(meta)['isFinal'] and not official_local(meta)['isFinal']
 
 
 def test_source_allocation_is_provisional_and_not_dhondt(meta):

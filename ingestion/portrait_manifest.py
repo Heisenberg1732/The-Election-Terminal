@@ -139,10 +139,16 @@ def approved_for(photo_dir: Path, slug: str, url_prefix: str, manifest: dict | N
     """The public path of this person's APPROVED portrait in `photo_dir`, if there is one (<slug>.png first, then any other extension), else None. A builder calls this before downloading a thumbnail:
     when it returns a path the builder keeps it and skips the download."""
     manifest = manifest if manifest is not None else load()
-    for ext in (".png", ".webp", ".jpg", ".jpeg"):
-        candidate = photo_dir / f"{slug}{ext}"
+    candidates = [photo_dir / f"{slug}{ext}" for ext in (".png", ".webp", ".jpg", ".jpeg")]
+    for candidate in candidates:
         if candidate.exists() and is_protected(candidate, manifest, static):
             return f"{url_prefix}/{candidate.name}"
+    # A saved photo that an approved cutout was made from (the manifest's `upgrades`) is kept too: downloading the person's current picture over it
+    # would replace the reviewed source with whatever the article shows today.
+    for candidate in candidates:
+        replacement = manifest.get("upgrades", {}).get(f"{url_prefix}/{candidate.name}")
+        if replacement and manifest["assets"].get(replacement, {}).get("status") in APPROVED_STATUSES:
+            return replacement
     return None
 
 

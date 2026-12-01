@@ -75,7 +75,7 @@
       }
       return fromList(partiesOf(bulgariaResults), "name");
     },
-    nz: () => (countyColorMode === "VOTES_LEFT"
+    nz: () => (countyColorMode === "VOTES_LEFT" && nzResults && nzResults.isFinal ? [{ label: "All votes counted", color: votesLeftShade(0) }] : countyColorMode === "VOTES_LEFT"
       // Votes Left: shades of yellow by the share of each electorate's voting places still to report (see nzElectorateColor).
       ? [{ label: "Estimated votes still to count in each electorate (mostly special votes)", cap: nzVotesLeftCap(), color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count" }]
       : fromList(partiesOf(nzResults && nzResults.partyVote), "name")),

@@ -11,9 +11,10 @@ from xml.etree import ElementTree as ET
 from zoneinfo import ZoneInfo
 import re
 
-# The election-night media host was retired after the preliminary count. The
-# year-scoped official results archive continues to publish the same public XML.
-BASE = "https://electionresults.govt.nz/electionresults_2026_preliminary/xml/"
+# The Commission's official results (declared 27 November 2026, special votes included). The election-night count lived in a separate
+# "_preliminary" directory with the same document shapes; it was withdrawn when the official results were published.
+BASE = "https://electionresults.govt.nz/electionresults_2026/xml/"
+OFFICIAL_DIRECTORY = "/electionresults_2026/"          # only this directory's counts may be called final
 CLOSE = datetime(2026, 11, 7, 6, tzinfo=timezone.utc)
 NZ = ZoneInfo("Pacific/Auckland")
 ELECTORATE_ALIASES = {"Mt Albert": "Mount Albert", "Mt Maunganui": "Mount Maunganui", "Mt Roskill": "Mount Roskill"}
@@ -107,6 +108,11 @@ def progress(root):
         reportingBasis="voting_places", specialVotesComplete=False)
 
 
+def official_count_complete(votes, counted):
+    """This document's count is the whole result: published in the official directory, with votes in it and every voting place counted."""
+    return OFFICIAL_DIRECTORY in BASE and votes > 0 and counted['reportingPct'] == 100
+
+
 def _validate_live_time(stamp, votes, now):
     if votes > 0 and (now < CLOSE or stamp < CLOSE):
         raise ValueError("Pre-close/stale positive counts cannot be published")
@@ -134,10 +140,14 @@ def national(content, meta, now):
     reported_turnout=float(reported_turnout) if reported_turnout is not None else None
     if reported_turnout is not None and not 0<=reported_turnout<=100:
         raise ValueError('Invalid source turnout percentage')
+    counted = progress(root)
+    final = bool(allocation and official_count_complete(total, counted)
+                 and integer(root, './statistics/total_electorates_final', optional=True) == len(meta['electorates']))
+    counted['specialVotesComplete'] = final
     return dict(sourceUpdated=stamp.isoformat(), totalVotes=total, parties=parties, available=total > 0,
         countedBallots=integer(root, './statistics/total_votes_cast', optional=True),
         reportedTurnoutPct=reported_turnout,
-        allocationAvailable=bool(total > 0 and allocation), isFinal=False, **progress(root))
+        allocationAvailable=bool(total > 0 and allocation), isFinal=final, **counted)
 
 
 def election_statistics(content, now):
@@ -171,5 +181,8 @@ def electorate(content, key, meta, now):
     if set(parties) != {pid for pid,p in meta['parties'].items() if p['registered']}:
         raise ValueError("Incomplete electorate party-vote roster")
     _validate_live_time(stamp, max(sum(candidates.values()),sum(parties.values())), now)
+    counted = progress(root)
+    final = root.get('final') == 'true' and official_count_complete(sum(candidates.values()), counted)
+    counted['specialVotesComplete'] = final
     return dict(id=key, sourceUpdated=stamp.isoformat(), candidateVotes=candidates, partyVotes=parties,
-        available=sum(candidates.values()) > 0, sourceFinal=root.get('final') == 'true', isFinal=False, **progress(root))
+        available=sum(candidates.values()) > 0, sourceFinal=root.get('final') == 'true', isFinal=final, **counted)

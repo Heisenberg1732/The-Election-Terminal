@@ -56,18 +56,19 @@ def merge(base, live, *, now=None):
     meta=live['metadata'];national=live.get('national',{})
     stamp=live.get('lastSuccess')
     stale_after=900 if national.get('reportingPct')==100 else 180
-    stale=not stamp or (now-datetime.fromisoformat(stamp)).total_seconds()>stale_after
     available=bool(national.get('available'))
-    result.update(available=available,isLive=available and not stale,isFinal=False,source=live['source'],
+    final=available and bool(national.get('isFinal'))              # the official result, special votes included: it does not go stale
+    stale=not final and (not stamp or (now-datetime.fromisoformat(stamp)).total_seconds()>stale_after)
+    result.update(available=available,isLive=available and not stale and not final,isFinal=final,source=live['source'],
         sourceUpdated=national.get('sourceUpdated'),lastRetrieved=stamp,stale=stale,
         coverage=live.get('coverage',{}),sourceErrors=live.get('errors',{}),revision=live.get('revision'),
-        feedStatus='Preliminary results' if available else 'Awaiting first official results',
+        feedStatus='Official results' if final else 'Preliminary results' if available else 'Awaiting first official results',
         reportingPct=national.get('reportingPct'),reportingBasis='voting_places',
         totalVotes=national.get('totalVotes') if available else None,
         hasLocalResults=any(e.get('available') for e in live.get('electorates',{}).values()),
-        specialVotesComplete=False,seatsProvisional=True)
+        specialVotesComplete=final,seatsProvisional=not final)
     reference=read_json(DATA/'nz_vote_estimate_reference.json',{})
-    result['voteEstimate']=estimate(national.get('totalVotes'),live.get('statistics'),reference,national=national)
+    result['voteEstimate']=estimate(national.get('totalVotes'),live.get('statistics'),reference,national=national,is_final=final)
     old_parties={}
     for p in result['partyVote']['parties']:      # a party listed twice by the polling-table builder: keep the row that carries its colour, never let a bare duplicate replace it
         if p['name'] not in old_parties or (p.get('color') and not old_parties[p['name']].get('color')):
@@ -114,14 +115,20 @@ def merge(base, live, *, now=None):
             row['votePct']=100*row['votes']/total if row['votes'] is not None and total else None
             candidates.append(row)
         candidates.sort(key=lambda c:-(c['votes'] or 0))
+        done=total>0 and bool(local.get('isFinal'))
         e.update(sourceId=eid,candidates=candidates,available=total>0,totalVotes=total or None,
-            reportingPct=local.get('reportingPct'),reportingBasis='voting_places',isFinal=False,
-            sourceUpdated=local.get('sourceUpdated'),stale=eid in live.get('errors',{}) or stale)
-        e['leadingParty']=candidates[0]['party'] if total and len(candidates)>1 and candidates[0]['votes']>candidates[1]['votes'] else None
+            reportingPct=local.get('reportingPct'),reportingBasis='voting_places',isFinal=done,
+            sourceUpdated=local.get('sourceUpdated'),stale=not done and (eid in live.get('errors',{}) or stale))
+        leads=bool(total and len(candidates)>1 and candidates[0]['votes']>candidates[1]['votes'])
+        e['leadingParty']=candidates[0]['party'] if leads else None
         pct=local.get('reportingPct')
         fraction=pct/100 if pct is not None else None
-        e['called'],e['winner']=electorate_call(candidates,total,fraction)
-        e['callCharacterization']=as_json(characterize(live=total>0 and not e['stale'],called=e['called'],
+        if done:                    # the official count decides the seat, however close (a judicial recount would arrive as a new official count)
+            e['called']=leads
+            e['winner']=dict(name=candidates[0]['name'],party=candidates[0]['party'],sourceId=candidates[0].get('sourceId')) if leads else None
+        else:
+            e['called'],e['winner']=electorate_call(candidates,total,fraction)
+        e['callCharacterization']=as_json(characterize(live=total>0 and not done and not e['stale'],called=e['called'],
             counted_votes=total,fraction_counted=fraction,contenders=len(candidates)))
         rows.append(e)
         if local.get('placesTotal') and local.get('placesCounted') is not None:
@@ -135,7 +142,7 @@ def merge(base, live, *, now=None):
         fraction_counted=estimate_pct/100 if estimate_pct is not None else None,batches=live.get('batches'),contenders=len(party_rows)))
     # Preserve the shared model interface, but do NOT convert a plurality of
     # party votes into an MMP government call or ignore unknown special votes.
-    model=project(units,{pid:p['votes'] for pid,p in national.get('parties',{}).items()}) if available and units else None
+    model=project(units,{pid:p['votes'] for pid,p in national.get('parties',{}).items()}) if available and units and not final else None
     result['projection']=dict(ordinaryVoteModel=model.to_json(),eligibleForCall=False,
         reason='Party-vote plurality is not a governing majority; uncounted special votes are not bounded.',
         uncertainty='Conservative default model errors, not fitted to NZ election replays.') if model else None
