@@ -47,6 +47,16 @@ def district_path(state_fips: str, district_geoid: str) -> Path:
     return OUT_DIR / f"{state_fips}_{district_geoid}.json"
 
 
+def split_type(name: str, full: str) -> tuple[str, str | None]:
+    """(kind, display name or None) of a Census subdivision. The Census writes most names "<name> <type>" ("Blairsville Precinct") but numbered ones "<type> <number>" ("Precinct 4", "Township 3"
+    with NAME "4"): the type is then the part before the name, and the full label is the display name."""
+    if full.startswith(name):
+        return (full[len(name):].strip() or "municipality").lower(), None
+    if full.endswith(name):
+        return full[:-len(name)].strip().lower() or "municipality", full
+    return "municipality", full
+
+
 def _subdivisions(state_fips: str) -> gpd.GeoDataFrame:
     """The state's municipalities with display names, county names and simplified geometry."""
     gdf = lb.load_county_subdivisions(state_fips)
@@ -60,9 +70,9 @@ def _subdivisions(state_fips: str) -> gpd.GeoDataFrame:
     county_names = dict(zip(counties["GEOID"], counties["NAME"]))
     gdf["county_fips"] = gdf["STATEFP"] + gdf["COUNTYFP"]
     gdf["county_name"] = gdf["county_fips"].map(county_names).fillna("")
-    kind = gdf.apply(lambda r: (r["NAMELSAD"][len(r["NAME"]):].strip() or "municipality"), axis=1)
-    gdf["kind"] = kind.str.lower()
-    gdf["display"] = [f"{n} {k.title()}".strip() if k and k != "municipality" else n for n, k in zip(gdf["NAME"], gdf["kind"])]
+    split = [split_type(n, f) for n, f in zip(gdf["NAME"], gdf["NAMELSAD"])]
+    gdf["kind"] = [k for k, _ in split]
+    gdf["display"] = [full if full else (f"{n} {k.title()}".strip() if k and k != "municipality" else n) for (k, full), n in zip(split, gdf["NAME"])]
     shared = gdf["display"].value_counts()
     gdf["name"] = [f"{d} ({c} County)" if shared[d] > 1 and c else d for d, c in zip(gdf["display"], gdf["county_name"])]
     gdf["geometry"] = simplify_coverage(gdf.geometry, SIMPLIFY_DEG, grid=GRID)
