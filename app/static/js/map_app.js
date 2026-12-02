@@ -30249,10 +30249,29 @@ const TERRITORY_FIPS = new Set(TERRITORY_INSETS.map((t) => t[2]));
 // uninhabited northern chain are real parts of the territory but would shrink it to specks; they fall outside the box and are clipped there).
 const TERRITORY_FOCUS = { PRI: [-67.4, 17.85, -65.2, 18.55], GUM: [144.6, 13.2, 145.0, 13.7], VIR: [-65.1, 17.65, -64.55, 18.45], ASM: [-170.9, -14.42, -170.55, -14.22], MNP: [145.1, 14.1, 145.9, 15.35] };
 const TERRITORY_SHORT_NAMES = { PRI: "P. Rico", GUM: "Guam", VIR: "USVI", ASM: "Am. Samoa", MNP: "N. Mariana" };      // for the narrow boxes of a phone held upright
-// The boxes' size follows the map's width; the map is fitted above the row they make (renderNational reserves its height), so no state is ever under one.
+// The boxes sit in the empty top right corner of the map and never take room from it: the lower 48, Alaska and Hawaii are drawn exactly as on every other national map.
 function territoryBox(width) {
-  const boxW = Math.max(62, Math.min(104, width * 0.085));
+  const boxW = Math.max(62, Math.min(92, width * 0.064));
   return { boxW, boxH: boxW * 0.96, gap: 8 };
+}
+// Where the boxes go: a block anchored at the top right, as wide as fits without covering any state (tried five across first, then fewer): [{x, y}] per box, left to right and top to bottom.
+function territoryLayout(count, width, pad) {
+  const { boxW, boxH, gap } = territoryBox(width);
+  const states = nationalLayer.selectAll("path.state-path:not(.territory-inset-path):not(.dc-inset-path)").nodes().map((node) => node.getBBox()).filter((b) => b.width && b.height);
+  const place = (columns) => {
+    const rows = Math.ceil(count / columns), placed = [];
+    for (let index = 0; index < count; index += 1) {
+      const row = Math.floor(index / columns), inRow = Math.min(columns, count - row * columns), column = index - row * columns;
+      placed.push({ x: width - pad - (inRow - column) * boxW - (inRow - 1 - column) * gap, y: pad + row * (boxH + gap) });
+    }
+    return placed;
+  };
+  const clear = (placed) => placed.every((b) => states.every((s) => b.x + boxW + 4 < s.x || b.x - 4 > s.x + s.width || b.y + boxH + 4 < s.y || b.y - 4 > s.y + s.height));
+  for (let columns = count; columns >= 1; columns -= 1) {
+    const placed = place(columns);
+    if (clear(placed)) return placed;
+  }
+  return place(count);
 }
 // The territories' own outlines, loaded once.
 let territoryGeojson = null, territoryLoading = null;
@@ -30303,13 +30322,8 @@ function territoryList() {
   if (!statuses) return null;
   return TERRITORY_INSETS.filter(([, , fips]) => statuses[fips] && statuses[fips].status !== "NO_DATA").map(([iso, name, fips]) => [iso, name, fips, { ...statuses[fips], fips, name }]);
 }
-function territoryReserve(width) {
-  if (!territoriesWanted()) return 0;
-  if (territoryMode() === "governor") {
-    const list = territoryList();
-    if (!list || !list.length) return 0;
-  }
-  return territoryBox(width).boxH + 10;
+function territoryReserve() {
+  return 0;                                         // the boxes take no room from the map (see territoryBox)
 }
 function syncTerritoryInsets() {
   const wanted = territoriesWanted();
@@ -30329,7 +30343,7 @@ function syncTerritoryInsets() {
   }
   const { width, height } = dims();
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const { boxW, boxH, gap } = territoryBox(width);
+  const { boxW, boxH } = territoryBox(width);
   const kind = territoryMode();
   const key = `${width}x${height}:${currentNationalOfficeType}:${usElectionYear}:${list.map((t) => `${t[2]}=${kind === "governor" ? JSON.stringify(t[3].election_result || t[3].status) : ""}`).join(",")}`;
   if (!g.empty() && g.attr("data-key") === key && g.selectAll("path.territory-inset-path").size() === list.length) {
@@ -30338,12 +30352,11 @@ function syncTerritoryInsets() {
   }
   nationalLayer.selectAll("g.territory-insets").remove();
   g = nationalLayer.append("g").attr("class", "territory-insets").attr("data-key", key);
-  const right = width - pad;
+  const layout = territoryLayout(list.length, width, pad);
   list.forEach(([iso, name, fips, props], index) => {
     const feature = territoryGeojson.features.find((f) => f.id === iso);
     if (!feature) return;
-    const x = right - (list.length - index) * boxW - (list.length - 1 - index) * gap;
-    const y = height - pad - boxH;
+    const { x, y } = layout[index];
     g.append("rect").attr("class", "territory-inset-box").attr("x", x).attr("y", y).attr("width", boxW).attr("height", boxH).attr("pointer-events", "none");
     const focus = TERRITORY_FOCUS[iso];
     const projection = d3.geoMercator().fitExtent([[x + 6, y + 6], [x + boxW - 6, y + boxH - 17]], focus ? { type: "MultiPoint", coordinates: [[focus[0], focus[1]], [focus[2], focus[3]]] } : feature);
@@ -30417,7 +30430,7 @@ function renderNational() {
   const natPad = Math.min(width, height) * MAP_PADDING_RATIO;
   const natPadTop = activeConfig ? Math.max(natPad, chamberBalanceBarReservedTopPad(activeConfig)) : natPad;
   if (activeConfig) activeConfig.reservedPad = natPadTop;
-  const natPadBottom = natPad + territoryReserve(width);          // the primaries' territory boxes sit in a row under the map
+  const natPadBottom = natPad;                                    // (the territory boxes sit in the top right corner and take no room from the map)
   const natPadRight = natPad + electoralReserve(width);           // the electoral-vote map's two district tables stand to its right
   const { projection, path } = mapProjectionLayout("national", nationalGeojson.features, `${width}:${height}:${natPad}:${natPadTop}:${natPadBottom}:${natPadRight}`,
     () => fitClearOfControls(geoMercatorUsa(), [[natPad, natPadTop], [width - natPadRight, height - natPadBottom]], nationalGeojson));
