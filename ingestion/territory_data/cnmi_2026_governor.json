@@ -1,0 +1,154 @@
+{
+ "source": "https://votecnmi.gov.mp/general-election-2026.php",
+ "island_of_district": {
+  "ED1A": "Saipan",
+  "ED1B": "Saipan",
+  "ED1C": "Saipan",
+  "ED2": "Saipan",
+  "ED3A": "Saipan",
+  "ED3B": "Saipan",
+  "ED4A": "Saipan",
+  "ED4B": "Saipan",
+  "ED4C": "Saipan",
+  "ED5": "Saipan",
+  "ED6": "Tinian",
+  "ED7": "Rota"
+ },
+ "photos": {
+  "Blas Jonathan Tenorio Attao /Edmund Sablan Villagomez": "https://www.votecnmi.gov.mp/downloads/images/electionresults/Governor-Lt.Governor/attao-villagomez-gov.png",
+  "Ralph DLG Torres /Ben Mendiola Jones Jr.": "https://www.votecnmi.gov.mp/downloads/images/electionresults/Governor-Lt.Governor/torres-jones2.png",
+  "Lawrence Fejeran Camacho/Edith E. Deleon Guerrero": "https://www.votecnmi.gov.mp/downloads/images/electionresults/Governor-Lt.Governor/camacho-dl-guerrero.png"
+ },
+ "general": {
+  "date": "2026-11-03",
+  "status": "Certified November 6, 2026",
+  "candidates": [
+   {
+    "ticket": "Blas Jonathan Tenorio Attao",
+    "running_mate": "Edmund Sablan Villagomez",
+    "party": "Independent",
+    "rank": 2,
+    "total": 5043,
+    "districts": {
+     "ED1A": 126,
+     "ED1B": 388,
+     "ED1C": 213,
+     "ED2": 159,
+     "ED3A": 152,
+     "ED3B": 380,
+     "ED4A": 163,
+     "ED4B": 98,
+     "ED4C": 66,
+     "ED4D": null,
+     "ED5": 418,
+     "ED6": 32,
+     "ED7": 94
+    },
+    "early_voting": 2415,
+    "absentee": 339
+   },
+   {
+    "ticket": "Ralph DLG Torres",
+    "running_mate": "Ben Mendiola Jones Jr.",
+    "party": "Republican",
+    "rank": null,
+    "total": 6437,
+    "districts": {
+     "ED1A": 129,
+     "ED1B": 367,
+     "ED1C": 203,
+     "ED2": 175,
+     "ED3A": 144,
+     "ED3B": 260,
+     "ED4A": 152,
+     "ED4B": 87,
+     "ED4C": 68,
+     "ED4D": null,
+     "ED5": 433,
+     "ED6": 192,
+     "ED7": 202
+    },
+    "early_voting": 3611,
+    "absentee": 414
+   },
+   {
+    "ticket": "Lawrence Fejeran Camacho",
+    "running_mate": "Edith E. Deleon Guerrero",
+    "party": "Independent",
+    "rank": 3,
+    "total": 1537,
+    "districts": {
+     "ED1A": 42,
+     "ED1B": 137,
+     "ED1C": 51,
+     "ED2": 61,
+     "ED3A": 21,
+     "ED3B": 121,
+     "ED4A": 23,
+     "ED4B": 87,
+     "ED4C": 17,
+     "ED4D": null,
+     "ED5": 121,
+     "ED6": 13,
+     "ED7": 20
+    },
+    "early_voting": 690,
+    "absentee": 133
+   }
+  ]
+ },
+ "runoff": {
+  "date": "2026-11-20",
+  "status": "UNOFFICIAL -- Awaiting ABS ballots due by December 4",
+  "candidates": [
+   {
+    "ticket": "Blas Jonathan Tenorio Attao",
+    "running_mate": "Edmund Sablan Villagomez",
+    "party": "Independent",
+    "rank": 2,
+    "total": 5609,
+    "districts": {
+     "ED1A": 120,
+     "ED1B": 410,
+     "ED1C": 215,
+     "ED2": 212,
+     "ED3A": 157,
+     "ED3B": 439,
+     "ED4A": 179,
+     "ED4B": 160,
+     "ED4C": 69,
+     "ED4D": null,
+     "ED5": 467,
+     "ED6": 30,
+     "ED7": 98
+    },
+    "early_voting": 2990,
+    "absentee": 63
+   },
+   {
+    "ticket": "Ralph DLG Torres",
+    "running_mate": "Ben Mendiola Jones Jr.",
+    "party": "Republican",
+    "rank": 1,
+    "total": 6352,
+    "districts": {
+     "ED1A": 125,
+     "ED1B": 349,
+     "ED1C": 201,
+     "ED2": 177,
+     "ED3A": 122,
+     "ED3B": 250,
+     "ED4A": 146,
+     "ED4B": 104,
+     "ED4C": 55,
+     "ED4D": null,
+     "ED5": 426,
+     "ED6": 145,
+     "ED7": 216
+    },
+    "early_voting": 3933,
+    "absentee": 103
+   }
+  ]
+ }
+}

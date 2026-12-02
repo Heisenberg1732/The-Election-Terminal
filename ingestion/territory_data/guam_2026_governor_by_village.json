@@ -1,0 +1,475 @@
+{
+ "source": "Guam Election Commission, official results (gec.guam.gov)",
+ "elections": {
+  "primary": {
+   "page": "https://gec.guam.gov/2026-primary-election-official-results/",
+   "statewide": {
+    "REP": {
+     "ADA/CALVO": 5179,
+     "BLAS/OKADA": 3367,
+     "Write-In Totals": 13,
+     "_total": 8559
+    },
+    "DEM": {
+     "TERLAJE/PEREZ": 6446,
+     "TENORIO/MUNA-BARNES": 5994,
+     "SAN AGUSTIN/SAN NICOLAS": 1050,
+     "Write-In Totals": 9,
+     "_total": 13499
+    }
+   },
+   "villages": {
+    "AGANA HEIGHTS": {
+     "REP": {
+      "ADA/CALVO": 192,
+      "BLAS/OKADA": 118,
+      "Write-In Totals": 1,
+      "_total": 311
+     },
+     "DEM": {
+      "TERLAJE/PEREZ": 263,
+      "TENORIO/MUNA-BARNES": 233,
+      "SAN AGUSTIN/SAN NICOLAS": 42,
+      "Write-In Totals": 0,
+      "_total": 538
+     }
+    },
+    "ASSAN-MA'INA": {
+     "REP": {
+      "ADA/CALVO": 89,
+      "BLAS/OKADA": 58,
+      "Write-In Totals": 0,
+      "_total": 147
+     },
+     "DEM": {
+      "TERLAJE/PEREZ": 153,
+      "TENORIO/MUNA-BARNES": 132,
+      "SAN AGUSTIN/SAN NICOLAS": 10,
+      "Write-In Totals": 0,
+      "_total": 295
+     }
+    },
+    "BARRIGADA": {
+     "REP": {
+      "ADA/CALVO": 360,
+      "BLAS/OKADA": 322,
+      "Write-In Totals": 1,
+      "_total": 683
+     },
+     "DEM": {
+      "TERLAJE/PEREZ": 479,
+      "TENORIO/MUNA-BARNES": 465,
+      "SAN AGUSTIN/SAN NICOLAS": 82,
+      "Write-In Totals": 1,
+      "_total": 1027
+     }
+    },
+    "CHALAN PAGO/ORDOT": {
+     "REP": {
+      "ADA/CALVO": 342,
+      "BLAS/OKADA": 210,
+      "Write-In Totals": 1,
+      "_total": 553
+     },
+     "DEM": {
+      "TERLAJE/PEREZ": 416,
+      "TENORIO/MUNA-BARNES": 385,
+      "SAN AGUSTIN/SAN NICOLAS": 40,
+      "Write-In Totals": 0,
+      "_total": 841
+     }
+    },
+    "DEDEDO": {
+     "REP": {
+      "ADA/CALVO": 1082,
+      "BLAS/OKADA": 604,
+      "Write-In Totals": 3,
+      "_total": 1689
+     },
+     "DEM": {
+      "TERLAJE/PEREZ": 1161,
+      "TENORIO/MUNA-BARNES": 877,
+      "SAN AGUSTIN/SAN NICOLAS": 270,
+      "Write-In Totals": 0,
+      "_total": 2308
+     }
+    },
+    "HAGAT": {
+     "REP": {
+      "ADA/CALVO": 223,
+      "BLAS/OKADA": 141,
+      "Write-In Totals": 0,
+      "_total": 364
+     },
+     "DEM": {
+      "TERLAJE/PEREZ": 231,
+      "TENORIO/MUNA-BARNES": 189,
+      "SAN AGUSTIN/SAN NICOLAS": 49,
+      "Write-In Totals": 0,
+      "_total": 469
+     }
+    },
+    "HAGATNA": {
+     "REP": {
+      "BLAS/OKADA": 47,
+      "ADA/CALVO": 39,
+      "Write-In Totals": 0,
+      "_total": 86
+     },
+     "DEM": {
+      "TENORIO/MUNA-BARNES": 56,
+      "TERLAJE/PEREZ": 50,
+      "SAN AGUSTIN/SAN NICOLAS": 10,
+      "Write-In Totals": 0,
+      "_total": 116
+     }
+    },
+    "HUMATAK": {
+     "REP": {
+      "ADA/CALVO": 57,
+      "BLAS/OKADA": 9,
+      "Write-In Totals": 0,
+      "_total": 66
+     },
+     "DEM": {
+      "TENORIO/MUNA-BARNES": 131,
+      "TERLAJE/PEREZ": 35,
+      "SAN AGUSTIN/SAN NICOLAS": 7,
+      "Write-In Totals": 0,
+      "_total": 173
+     }
+    },
+    "INALAHAN": {
+     "REP": {
+      "ADA/CALVO": 153,
+      "BLAS/OKADA": 65,
+      "Write-In Totals": 2,
+      "_total": 220
+     },
+     "DEM": {
+      "TENORIO/MUNA-BARNES": 260,
+      "TERLAJE/PEREZ": 191,
+      "SAN AGUSTIN/SAN NICOLAS": 22,
+      "Write-In Totals": 0,
+      "_total": 473
+     }
+    },
+    "MALESSO'": {
+     "REP": {
+      "ADA/CALVO": 67,
+      "BLAS/OKADA": 32,
+      "Write-In Totals": 0,
+      "_total": 99
+     },
+     "DEM": {
+      "TENORIO/MUNA-BARNES": 195,
+      "TERLAJE/PEREZ": 173,
+      "SAN AGUSTIN/SAN NICOLAS": 15,
+      "Write-In Totals": 0,
+      "_total": 383
+     }
+    },
+    "MANGILAO": {
+     "REP": {
+      "ADA/CALVO": 401,
+      "BLAS/OKADA": 359,
+      "Write-In Totals": 0,
+      "_total": 760
+     },
+     "DEM": {
+      "TERLAJE/PEREZ": 660,
+      "TENORIO/MUNA-BARNES": 503,
+      "SAN AGUSTIN/SAN NICOLAS": 58,
+      "Write-In Totals": 1,
+      "_total": 1222
+     }
+    },
+    "MONGMONG/TOTO/MAITE": {
+     "REP": {
+      "ADA/CALVO": 243,
+      "BLAS/OKADA": 159,
+      "Write-In Totals": 0,
+      "_total": 402
+     },
+     "DEM": {
+      "TENORIO/MUNA-BARNES": 284,
+      "TERLAJE/PEREZ": 256,
+      "SAN AGUSTIN/SAN NICOLAS": 33,
+      "Write-In Totals": 1,
+      "_total": 574
+     }
+    },
+    "PITI": {
+     "REP": {
+      "ADA/CALVO": 116,
+      "BLAS/OKADA": 64,
+      "Write-In Totals": 0,
+      "_total": 180
+     },
+     "DEM": {
+      "TERLAJE/PEREZ": 117,
+      "TENORIO/MUNA-BARNES": 85,
+      "SAN AGUSTIN/SAN NICOLAS": 17,
+      "Write-In Totals": 0,
+      "_total": 219
+     }
+    },
+    "SANTA RITA-SUMAI": {
+     "REP": {
+      "BLAS/OKADA": 167,
+      "ADA/CALVO": 146,
+      "Write-In Totals": 0,
+      "_total": 313
+     },
+     "DEM": {
+      "TENORIO/MUNA-BARNES": 281,
+      "TERLAJE/PEREZ": 236,
+      "SAN AGUSTIN/SAN NICOLAS": 50,
+      "Write-In Totals": 2,
+      "_total": 569
+     }
+    },
+    "SINAJANA": {
+     "REP": {
+      "ADA/CALVO": 219,
+      "BLAS/OKADA": 95,
+      "Write-In Totals": 1,
+      "_total": 315
+     },
+     "DEM": {
+      "TENORIO/MUNA-BARNES": 275,
+      "TERLAJE/PEREZ": 238,
+      "SAN AGUSTIN/SAN NICOLAS": 23,
+      "Write-In Totals": 0,
+      "_total": 536
+     }
+    },
+    "TALO'FO'FO'": {
+     "REP": {
+      "ADA/CALVO": 161,
+      "BLAS/OKADA": 122,
+      "Write-In Totals": 1,
+      "_total": 284
+     },
+     "DEM": {
+      "TENORIO/MUNA-BARNES": 339,
+      "TERLAJE/PEREZ": 241,
+      "SAN AGUSTIN/SAN NICOLAS": 25,
+      "Write-In Totals": 0,
+      "_total": 605
+     }
+    },
+    "TAMUNING": {
+     "REP": {
+      "ADA/CALVO": 515,
+      "BLAS/OKADA": 279,
+      "Write-In Totals": 3,
+      "_total": 797
+     },
+     "DEM": {
+      "TENORIO/MUNA-BARNES": 408,
+      "TERLAJE/PEREZ": 376,
+      "SAN AGUSTIN/SAN NICOLAS": 66,
+      "Write-In Totals": 1,
+      "_total": 851
+     }
+    },
+    "YIGO": {
+     "REP": {
+      "ADA/CALVO": 508,
+      "BLAS/OKADA": 325,
+      "Write-In Totals": 0,
+      "_total": 833
+     },
+     "DEM": {
+      "TERLAJE/PEREZ": 645,
+      "TENORIO/MUNA-BARNES": 475,
+      "SAN AGUSTIN/SAN NICOLAS": 187,
+      "Write-In Totals": 3,
+      "_total": 1310
+     }
+    },
+    "YONA": {
+     "REP": {
+      "ADA/CALVO": 266,
+      "BLAS/OKADA": 191,
+      "Write-In Totals": 0,
+      "_total": 457
+     },
+     "DEM": {
+      "TERLAJE/PEREZ": 525,
+      "TENORIO/MUNA-BARNES": 421,
+      "SAN AGUSTIN/SAN NICOLAS": 44,
+      "Write-In Totals": 0,
+      "_total": 990
+     }
+    }
+   }
+  },
+  "general": {
+   "page": "https://gec.guam.gov/2026-general-election-official-results/",
+   "statewide": {
+    "GENERAL": {
+     "ADA/CALVO": 16098,
+     "TERLAJE/PEREZ": 15048,
+     "Write-In Totals": 125,
+     "_total": 31271
+    }
+   },
+   "villages": {
+    "AGANA HEIGHTS": {
+     "GENERAL": {
+      "ADA/CALVO": 524,
+      "TERLAJE/PEREZ": 475,
+      "Write-In Totals": 9,
+      "_total": 1008
+     }
+    },
+    "ASSAN-MA'INA": {
+     "GENERAL": {
+      "TERLAJE/PEREZ": 295,
+      "ADA/CALVO": 268,
+      "Write-In Totals": 3,
+      "_total": 566
+     }
+    },
+    "BARRIGADA": {
+     "GENERAL": {
+      "ADA/CALVO": 1218,
+      "TERLAJE/PEREZ": 1087,
+      "Write-In Totals": 14,
+      "_total": 2319
+     }
+    },
+    "CHALAN PAGO/ORDOT": {
+     "GENERAL": {
+      "ADA/CALVO": 924,
+      "TERLAJE/PEREZ": 856,
+      "Write-In Totals": 6,
+      "_total": 1786
+     }
+    },
+    "DEDEDO": {
+     "GENERAL": {
+      "ADA/CALVO": 3587,
+      "TERLAJE/PEREZ": 3163,
+      "Write-In Totals": 12,
+      "_total": 6762
+     }
+    },
+    "HÅGAT": {
+     "GENERAL": {
+      "ADA/CALVO": 635,
+      "TERLAJE/PEREZ": 532,
+      "Write-In Totals": 2,
+      "_total": 1169
+     }
+    },
+    "HAGÅTÑA": {
+     "GENERAL": {
+      "TERLAJE/PEREZ": 125,
+      "ADA/CALVO": 115,
+      "Write-In Totals": 0,
+      "_total": 240
+     }
+    },
+    "HUMÅTAK": {
+     "GENERAL": {
+      "ADA/CALVO": 182,
+      "TERLAJE/PEREZ": 87,
+      "Write-In Totals": 0,
+      "_total": 269
+     }
+    },
+    "INALÅHAN": {
+     "GENERAL": {
+      "ADA/CALVO": 466,
+      "TERLAJE/PEREZ": 464,
+      "Write-In Totals": 1,
+      "_total": 931
+     }
+    },
+    "MALESSO'": {
+     "GENERAL": {
+      "TERLAJE/PEREZ": 366,
+      "ADA/CALVO": 214,
+      "Write-In Totals": 3,
+      "_total": 583
+     }
+    },
+    "MANGILAO": {
+     "GENERAL": {
+      "TERLAJE/PEREZ": 1414,
+      "ADA/CALVO": 1411,
+      "Write-In Totals": 11,
+      "_total": 2836
+     }
+    },
+    "MONGMONG/TOTO/MAITE": {
+     "GENERAL": {
+      "ADA/CALVO": 738,
+      "TERLAJE/PEREZ": 560,
+      "Write-In Totals": 4,
+      "_total": 1302
+     }
+    },
+    "PITI": {
+     "GENERAL": {
+      "ADA/CALVO": 288,
+      "TERLAJE/PEREZ": 222,
+      "Write-In Totals": 5,
+      "_total": 515
+     }
+    },
+    "SÅNTA RITA-SUMAI": {
+     "GENERAL": {
+      "TERLAJE/PEREZ": 569,
+      "ADA/CALVO": 536,
+      "Write-In Totals": 6,
+      "_total": 1111
+     }
+    },
+    "SINAJANA": {
+     "GENERAL": {
+      "ADA/CALVO": 528,
+      "TERLAJE/PEREZ": 513,
+      "Write-In Totals": 5,
+      "_total": 1046
+     }
+    },
+    "TALO'FO'FO'": {
+     "GENERAL": {
+      "TERLAJE/PEREZ": 586,
+      "ADA/CALVO": 470,
+      "Write-In Totals": 11,
+      "_total": 1067
+     }
+    },
+    "TAMUNING": {
+     "GENERAL": {
+      "ADA/CALVO": 1476,
+      "TERLAJE/PEREZ": 1045,
+      "Write-In Totals": 18,
+      "_total": 2539
+     }
+    },
+    "YIGO": {
+     "GENERAL": {
+      "ADA/CALVO": 1743,
+      "TERLAJE/PEREZ": 1640,
+      "Write-In Totals": 10,
+      "_total": 3393
+     }
+    },
+    "YONA": {
+     "GENERAL": {
+      "TERLAJE/PEREZ": 1049,
+      "ADA/CALVO": 775,
+      "Write-In Totals": 5,
+      "_total": 1829
+     }
+    }
+   }
+  }
+ }
+}

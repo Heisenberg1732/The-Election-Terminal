@@ -1,4 +1,4 @@
-"""The sidebar's Year buttons: which seats can be switched between years (/api/state/{fips}/seat-years), and the 2028 presidential maps' wiring."""
+"""The sidebar's Year menu: which seats can be switched between years (/api/state/{fips}/seat-years), and the 2028 presidential maps' wiring."""
 from datetime import date
 from pathlib import Path
 
@@ -79,6 +79,6 @@ def test_front_end_wiring():
     assert js.count("territories: true") == 2 and js.count("territories: false") == 1                # the two primaries have territory boxes, the general election does not
     assert "syncSeatYearToggle" in js
     html = (ROOT / "app" / "templates" / "map.html").read_text(encoding="utf-8")
-    assert 'id="seat-year-toggle"' in html and "js/seat_year.js" in html
+    assert 'id="nav-dropdown-seat-year"' in html and 'id="seat-year-toggle"' not in html and "js/seat_year.js" in html
     years = (ROOT / "app" / "static" / "js" / "seat_year.js").read_text(encoding="utf-8")
     assert '"2026 Regular" : "2026"' in years and '"2026 Special"' in years and "label: \"2028\"" in years

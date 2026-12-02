@@ -173,10 +173,21 @@ requirements.txt
   when a state moves its date). 2028 data: `python -m ingestion.build_us_2028`, the loaders it names, then `--prune` (candidates no longer listed) and
   `--photos` -- and all of it again on the server.
   The 2028 U.S. map names the usual menu "Other Election Maps" and adds "Presidential Election Maps" (General Election, Democratic Primary, Republican Primary: `PRESIDENTIAL_MAPS`
-  in `map_app.js`): plain maps with nothing to open -- every state and a District box (as the Governor map), and for the two primaries a row of territory boxes under the map
-  (`syncTerritoryInsets`, outlines from the world map's own geometry). The sidebar's **Year** buttons (`static/js/seat_year.js`, `/api/state/{fips}/seat-years`) switch a seat between
-  years: every House district (2026 / 2028; a district that also held a 2026 special election reads 2026 Regular / 2026 Special / 2028) and the Senate seats that were special in
-  2026 and are up in 2028 (Ohio, Florida: 2026 Special / 2028). Other states' 2026 and 2028 Senate races are different seats and get no buttons.
+  in `map_app.js`): plain maps with nothing to open. The **general election is an electoral-vote map** (`syncElectoralMap`; `data/electoral_votes_2028.json`, the 2020-census allocation, 538;
+  `ingestion/build_presidential_electoral_votes.py`): grey states labelled abbreviation over electors, a column of boxes in the Atlantic for VT NH MA RI CT NJ DE MD DC (HI's box under its islands),
+  Maine's and Nebraska's districts outlined (`pres_split_districts.geojson`) with their ME-AL/ME-01/ME-02 and NE-AL/NE-01/NE-02/NE-03 tables top right; no party counters. The two primaries
+  show every state, a District box and a row of territory boxes.
+  **Territories** are drawn as real islands (Census 1:500,000, `us_territories.geojson`, `ingestion/build_us_territories.py`; each box is fitted to the inhabited islands, `TERRITORY_FOCUS`).
+  On the **Governor maps only the territories that elect a governor that cycle** are drawn and are treated exactly like states -- coloured by the same status rules, hoverable, clickable into the
+  ordinary state view of their subdivisions (2026: Guam, U.S. Virgin Islands, Northern Mariana Islands; 2028: Puerto Rico, American Samoa; the statuses endpoint says which: a territory with no
+  governor race that year reads NO_DATA). They are real `State`/`County` rows (FIPS 66, 78, 69, 72, 60); the Census-based national geometry still excludes them. Data: `ingestion/extract_guam_2026_governor`,
+  `extract_usvi_2026_governor`, `extract_cnmi_2026_governor` read each election office's own official files into `ingestion/territory_data/*.json`; `ingestion/load_territory_governors.py` loads them
+  (idempotent; **run it again on the server after a publish**). Honest limits: the Virgin Islands publish by district only (St. Croix; St. Thomas-St. John), the Marianas count early and absentee
+  ballots for the whole Commonwealth (island figures are election-day votes; the Northern Islands are not drawn), the Marianas' 20 Nov runoff is unofficial until absentee ballots close 4 Dec
+  (basis `progress_unknown`: no "% in" figure is shown). Re-run the extractors and loader to refresh.
+  The **Year** menu (`static/js/seat_year.js`, `/api/state/{fips}/seat-years`) is a top-bar dropdown beside the state / district title ("Year: 2028 ▾", `#nav-dropdown-seat-year`, the same look as
+  the world map's Year menu) that switches a seat between years: every House district (2026 / 2028; a district that also held a 2026 special election reads 2026 Regular / 2026 Special / 2028) and
+  the Senate seats that were special in 2026 and are up in 2028 (Ohio, Florida: 2026 Special / 2028). Other states' 2026 and 2028 Senate races are different seats and get no menu.
 - **No fabricated data**: If a data source is unavailable, show "data unavailable"
   in the UI rather than generating placeholder numbers.
 

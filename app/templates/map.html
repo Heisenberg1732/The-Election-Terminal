@@ -39,6 +39,11 @@
   <span class="state-name" id="topbar-state-name">{% if state_name %}{{ state_name }}{% endif %}</span>
   <span class="key-race-badge" id="topbar-key-race-badge" style="display:none;">★ KEY RACE</span>
   <span class="district-pvi-badge" id="topbar-district-pvi" style="display:none;"></span>
+  {# The seat's other elections (seat_year.js): "Year: 2028 ▾", the same menu as the world map's Year menu, shown only on a seat that is up in more than one year. #}
+  <div class="nav-dropdown hidden" id="nav-dropdown-seat-year">
+    <button type="button" class="nav-dropdown-trigger"><span id="seat-year-label">Year</span> <span class="nav-dropdown-caret">&#9662;</span></button>
+    <div class="nav-dropdown-menu" id="seat-year-buttons"></div>
+  </div>
 {% endblock %}
 {% block content %}
   <div class="app-layout" id="app-layout">
@@ -386,10 +391,6 @@
           <button data-office="BALLOT_MEASURE" type="button">Ballot Measures</button>
           <button data-office="STATE_HOUSE" type="button">State House</button>
         </div>
-      </div>
-      <div class="seat-year-toggle hidden" id="seat-year-toggle">
-        <h2>Year</h2>
-        <div class="election-type-toggle" id="seat-year-buttons"></div>
       </div>
       <div id="election-sidebar">
         <h2>Races</h2>
@@ -826,6 +827,9 @@
     // change its URL, so a browser that already cached the old copy can go
     // on serving it indefinitely regardless of the server-side fix.
     window.STATIC_DATA_VERSIONS = {
+      "us_territories.geojson": "{{ static_version('data/us_territories.geojson') }}",
+      "electoral_votes_2028.json": "{{ static_version('data/electoral_votes_2028.json') }}",
+      "pres_split_districts.geojson": "{{ static_version('data/pres_split_districts.geojson') }}",
       "world_countries.geojson": "{{ static_version('data/world_countries.geojson') }}",
       "world_lakes.geojson": "{{ static_version('data/world_lakes.geojson') }}",
       "world_countries_detailed.geojson": "{{ static_version('data/world_countries_detailed.geojson') }}",

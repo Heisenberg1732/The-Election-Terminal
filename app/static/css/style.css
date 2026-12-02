@@ -2879,10 +2879,21 @@ body.us-2028-mode .nav-label-2028 { display: inline; }
 body.us-2028-mode #nav-dropdown-presidential { display: block; }
 /* The presidential maps are plain maps (nothing to open): states and territories do not look clickable. */
 #map g[data-office^="PRES_"] .state-path { cursor: default; }
-/* The sidebar's Year buttons (seat_year.js): above the races of a seat that is up in more than one year. Same look as the General / Primary buttons. */
-.seat-year-toggle { margin-bottom: 0.4rem; }
-.seat-year-toggle.hidden { display: none; }
-.seat-year-toggle h2 { margin-bottom: 0.4rem; }
+/* The top bar's seat Year menu (seat_year.js): beside the state / district title, for a seat that is up in more than one year. Same look as the world map's Year menu. */
+#nav-dropdown-seat-year.hidden { display: none; }
+#nav-dropdown-seat-year { margin-left: 0.5rem; }
+/* The 2028 presidential general-election map is an electoral-vote map (map_app.js, syncElectoralMap): state abbreviations over electors, a column of boxes for the small states,
+   Maine's and Nebraska's districts outlined with their own tables. Nothing is decided yet, so every shape is grey. */
+.ev-label { text-anchor: middle; fill: #1f2328; pointer-events: none; font-family: inherit; }
+.ev-label-abbr { font-weight: 700; }
+.ev-label-votes { font-weight: 500; }
+.ev-map .ev-district { stroke: #4b5057; stroke-width: 1px; vector-effect: non-scaling-stroke; cursor: default; }
+.ev-box-rect, .ev-row-rect { stroke: #8a8f98; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.ev-box-line { stroke: #6b7078; stroke-width: 1px; vector-effect: non-scaling-stroke; pointer-events: none; }
+.ev-box-dot { fill: #6b7078; pointer-events: none; }
+.ev-row-label { fill: #1f2328; font-weight: 600; pointer-events: none; }
+.ev-row-votes { fill: #1f2328; font-weight: 700; text-anchor: end; pointer-events: none; }
+.ev-box, .ev-row { cursor: default; }
 /* The territories drawn beside the primaries' map (presidential_maps: a box each, like the District of Columbia's). */
 .territory-inset-box { fill: rgba(255, 255, 255, 0.55); stroke: #8a8f98; stroke-width: 1px; vector-effect: non-scaling-stroke; }
 .territory-inset-label { font-size: 9px; fill: #333; pointer-events: none; text-anchor: middle; }

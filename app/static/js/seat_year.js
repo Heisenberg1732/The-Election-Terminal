@@ -1,13 +1,14 @@
-// The sidebar's Year buttons: above the elections of a seat that is up in more than one year, switch to that seat's election of another year.
+// The top bar's Year menu ("Year: 2028 ▾", beside the state / district title, the same dropdown as the world map's): for the elections of a seat that is up in more than one year, switch to that seat's election of another year.
 //   Senate  -- only a seat whose 2026 election was a special election and which is up again in 2028 (Ohio and Florida): "2026 Special" / "2028".
 //   House   -- every district: "2026" / "2028"; a district that also held a special election in 2026 reads "2026 Regular" / "2026 Special" / "2028".
 // The data (which seats, which districts held a special) comes from /api/state/{fips}/seat-years; the choice re-enters the same state, office and district for the other cycle
 // through the map's own entry points (setUsElectionYear, enterStateView, enterHouseView), exactly as a click through the national map would.
 (function () {
   "use strict";
-  const toggle = document.getElementById("seat-year-toggle");
+  const toggle = document.getElementById("nav-dropdown-seat-year");
   const holder = document.getElementById("seat-year-buttons");
-  if (!toggle || !holder) return;
+  const label = document.getElementById("seat-year-label");
+  if (!toggle || !holder || !label) return;
   const answers = new Map();                        // state FIPS -> Promise of its seat-years answer
   let token = 0;
 
@@ -49,6 +50,7 @@
   function hide() {
     if (!toggle.classList.contains("hidden")) toggle.classList.add("hidden");
     if (holder.childElementCount) holder.replaceChildren();
+    toggle.classList.remove("open");
   }
 
   async function sync() {
@@ -61,15 +63,20 @@
     const options = optionsFor(ctx, data);
     if (options.length < 2) { hide(); return; }
     holder.replaceChildren(...options.map((option) => {
-      const button = document.createElement("button");
-      button.type = "button";
-      button.textContent = option.label;
-      button.dataset.year = String(option.year);
-      button.dataset.special = option.special ? "1" : "0";
-      button.classList.toggle("active", option.active);
-      button.addEventListener("click", () => { if (!option.active) switchSeat(ctx, option); });
-      return button;
+      const item = document.createElement("a");
+      item.href = "#";
+      item.textContent = option.label;
+      item.dataset.year = String(option.year);
+      item.dataset.special = option.special ? "1" : "0";
+      item.classList.toggle("active", option.active);
+      item.addEventListener("click", (event) => {
+        event.preventDefault();
+        toggle.classList.remove("open");
+        if (!option.active) switchSeat(ctx, option);
+      });
+      return item;
     }));
+    label.textContent = `Year: ${(options.find((o) => o.active) || options[0]).label}`;
     toggle.classList.remove("hidden");
   }
 
