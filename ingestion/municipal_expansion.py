@@ -33,7 +33,8 @@ CACHE = ROOT / 'data/municipal_expansion_sources'
 AUDIT = ROOT / 'output/audits/municipal_shading_2026-11-17'
 PA_URL = 'https://www.pa.gov/content/dam/copapwp-pagov/en/dos/resources/voting-and-elections/bulk-data/2026-general-primary/er/electionreturns_2026_primary_precinctreturns.txt'
 NY_INDEX = 'https://www.monroecounty.gov/elections-results'
-TYPE_WORDS = {'township', 'town', 'city', 'borough', 'village', 'charter', 'municipality'}
+# 'precinct' is a type word for Illinois counties whose Census county subdivisions are election precincts ("Blairsville Precinct"): the clerk's "BLAIRSVILLE 4" belongs to that one.
+TYPE_WORDS = {'township', 'town', 'city', 'borough', 'village', 'charter', 'municipality', 'precinct'}
 PA_TYPES = {'2': 'city', '4': 'township', '5': 'town', '6': 'borough'}
 PA_OFFICES = {'GOV': OfficeType.GOVERNOR, 'LTG': OfficeType.LIEUTENANT_GOVERNOR,
               'USC': OfficeType.HOUSE, 'STS': OfficeType.STATE_LEG_UPPER, 'STH': OfficeType.STATE_LEG_LOWER}
@@ -102,7 +103,9 @@ class MunicipalityIndex:
                     re.sub(r'\s+\d+[a-z]?(?:\s+\d+[a-z]?)*$', '', text),
                     re.sub(r'\s+\d+[a-z]?\s+(?:ld|sd|ad|cd)\s+\d+$', '', text),
                     re.sub(r'\s+\d+(?:st|nd|rd|th)\s+(?:ward|district|precinct).*$', '', text),
-                    re.split(r'\s+(?:x|w|d|p|ward|district|precinct)\s+', text, maxsplit=1)[0]}
+                    re.split(r'\s+(?:x|w|d|p|ward|district|precinct)\s+', text, maxsplit=1)[0],
+                    # "Algonquin ALG 24": the township, its three-letter code, the precinct number.
+                    re.sub(r'\s+[a-z]{2,4}\s+\d+[a-z]?$', '', text)}
         variants |= {' '.join(t for t in v.split() if t not in TYPE_WORDS) for v in list(variants)}
         flat = {v.replace(' ', '') for v in variants}
         hits = {gid for gid, bare, k in self.items[county] if bare.replace(' ', '') in flat}
@@ -295,6 +298,10 @@ def monroe_scope(filename):
         return {'CD': OfficeType.HOUSE, 'SD': OfficeType.STATE_LEG_UPPER, 'AD': OfficeType.STATE_LEG_LOWER}[m[1].upper()], m[2]
     if re.search(r'Comptroller', text, re.I):
         return OfficeType.OTHER_STATEWIDE, 'comptroller'
+    # The primary workbooks are named by the office as the board prints it: "Representative in Congress - 25th Dist", "State Senator - 54th Dist", "Member of Assembly - 130th Dist".
+    m = re.search(r'(Representative in Congress|State Senator|Member of Assembly) - (\d+)(?:st|nd|rd|th) Dist\.?$', text, re.I)
+    if m:
+        return {'representative in congress': OfficeType.HOUSE, 'state senator': OfficeType.STATE_LEG_UPPER, 'member of assembly': OfficeType.STATE_LEG_LOWER}[m[1].lower()], m[2]
     return None
 
 
