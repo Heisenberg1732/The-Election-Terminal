@@ -1,7 +1,7 @@
 """The 2028 presidential maps and the sidebar Year buttons in a real browser."""
 from tests.browser.test_metternich import browser as browser  # noqa: F401
 
-YEARS = "[...document.querySelectorAll('#seat-year-buttons button')].map((b) => b.textContent.trim() + (b.classList.contains('active') ? '*' : ''))"
+YEARS = "[...document.querySelectorAll('#seat-year-buttons a')].map((b) => b.textContent.trim() + (b.classList.contains('active') ? '*' : ''))"
 NATIONAL = "document.querySelectorAll('#map svg path.state-path').length > 40"
 
 
@@ -17,7 +17,7 @@ def open_map(browser, server, url, width=1440, height=860):
 
 
 def pick(page, label):
-    page.evaluate("(label) => [...document.querySelectorAll('#seat-year-buttons button')].find((b) => b.textContent === label).click()", label)
+    page.evaluate("(label) => [...document.querySelectorAll('#seat-year-buttons a')].find((b) => b.textContent === label).click()", label)
     page.wait_for_timeout(8000)
 
 
@@ -32,7 +32,15 @@ def test_presidential_maps_are_plain_maps_with_a_dc_box_and_territories_in_the_p
             page.evaluate(f"document.querySelector('#nav-dropdown-presidential [data-office={office}]').click()")
             page.wait_for_timeout(2500)
             assert page.evaluate("document.querySelectorAll('#map path.state-path:not(.dc-inset-path):not(.territory-inset-path)').length") == 51
-            assert page.evaluate("getComputedStyle(document.querySelector('g.dc-inset')).display") != "none"
+            if office == "PRES_GENERAL":
+                page.wait_for_function("document.querySelectorAll('g.ev-map .ev-box').length === 10", timeout=30000)
+                assert page.evaluate("document.querySelector('g.dc-inset') ? getComputedStyle(document.querySelector('g.dc-inset')).display : 'none'") == "none"           # the District has a box in the electoral-vote column
+                assert page.evaluate("[...document.querySelectorAll('g.ev-map .ev-box')].map((b) => b.textContent.replace(/\s+/g, ' ').trim())") == ["VT3", "NH4", "MA11", "RI4", "CT7", "NJ14", "DE3", "MD10", "DC3", "HI4"]
+                assert page.evaluate("document.querySelectorAll('g.ev-map .ev-row').length") == 7 and page.evaluate("document.querySelectorAll('g.ev-map .ev-district').length") == 5
+                assert page.evaluate("document.querySelectorAll('g.ev-map .ev-labels text').length") == 41
+            else:
+                assert page.evaluate("getComputedStyle(document.querySelector('g.dc-inset')).display") != "none"
+                assert page.evaluate("document.querySelectorAll('g.ev-map').length") == 0
             shown = page.evaluate("document.querySelector('g.territory-insets') && getComputedStyle(document.querySelector('g.territory-insets')).display !== 'none' ? document.querySelectorAll('g.territory-insets path').length : 0")
             assert shown == territories
             page.evaluate("document.querySelector('#map path.state-path').dispatchEvent(new MouseEvent('click', {bubbles: true}))")
@@ -59,6 +67,8 @@ def test_the_senate_seats_that_were_special_in_2026_switch_between_2026_and_2028
         page.evaluate("enterStateView('39', 'Ohio', 'SENATE')")
         page.wait_for_timeout(5000)
         assert page.evaluate(YEARS) == ["2026 Special*", "2028"]
+        assert page.evaluate("document.getElementById('seat-year-label').textContent") == "Year: 2026 Special"
+        assert page.evaluate("document.getElementById('nav-dropdown-seat-year').parentElement.id") == "topbar"      # in the top bar, beside the title
         pick(page, "2028")
         assert page.evaluate("usElectionYear") == 2028 and page.evaluate(YEARS) == ["2026 Special", "2028*"]
         assert "2028 Ohio Class III Senate Election" in page.evaluate("document.getElementById('topbar-state-name').textContent")
@@ -98,7 +108,7 @@ def test_house_districts_switch_years_and_name_a_special_election_beside_the_reg
         assert page.evaluate("usElectionYear") == 2026 and page.evaluate("currentNationalOfficeType") == "HOUSE"
         page.evaluate("zoomOutToNational()")
         page.wait_for_timeout(2500)
-        assert page.evaluate("document.getElementById('seat-year-toggle').classList.contains('hidden')")
+        assert page.evaluate("document.getElementById('nav-dropdown-seat-year').classList.contains('hidden')")
         assert not errors
     finally:
         context.close()

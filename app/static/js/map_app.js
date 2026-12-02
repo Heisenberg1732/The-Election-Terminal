@@ -2715,10 +2715,11 @@ function setTopbarState(fips, name, office = null, extra = null) {
     else if (!text && extra) text = extra;
     topbarStateName.textContent = text;
   }
-  if (typeof syncSeatYearToggle === "function") queueMicrotask(syncSeatYearToggle);      // the sidebar's Year buttons follow the state, office and district on screen
+  if (typeof syncSeatYearToggle === "function") queueMicrotask(syncSeatYearToggle);      // the top bar's Year menu follows the state, office and district on screen
 }
 
 function statusColor(feature) {
+  if (currentNationalOfficeType === "PRES_GENERAL") return ELECTORAL_FILL;      // the electoral-vote map: every state grey until there is a result
   if (isPresidentialMap()) return STATUS_COLORS.UPCOMING;           // 2028: every state and the District hold the election, none has a result yet
   if (currentNationalOfficeType === "STATE_LEGISLATIVE") return slegStatusColor(feature);
   // Margin Maps has no single office backing the national view (no race to
@@ -3002,7 +3003,7 @@ function positionUsNationalLegend() {
   if (!key || !key.classList.contains('us-national-legend') || key.classList.contains('hidden')
       || mode !== 'national' || showingWorld || activeCountryMap) return;
   const map = document.getElementById('map').getBoundingClientRect();
-  const obstacles = nationalLayer.selectAll('path.state-path').nodes()
+  const obstacles = nationalLayer.selectAll('path.state-path, g.ev-box, g.ev-tables').nodes()
     .map(node => node.getBoundingClientRect()).filter(rect => rect.width && rect.height);
   const gap = 8;
   const place = () => {
@@ -3080,6 +3081,7 @@ function pollCloseSplitHtml(props) {
 }
 
 function nationalTooltipHtml(props) {
+  if (currentNationalOfficeType === "PRES_GENERAL") return electoralTooltipHtml(props);
   if (isPresidentialMap()) {
     const when = currentNationalOfficeType === "PRES_GENERAL" ? "<br>Tuesday, November 7, 2028" : "";
     return `<strong>${props.name}</strong><br>${PRESIDENTIAL_MAPS[currentNationalOfficeType].tooltip}${when}`;
@@ -30044,7 +30046,7 @@ const GMU = {
 // DC itself. Re-applied whenever any view repaints the states.
 const DC_INSET_SIZE = 46;
 // Not drawn on the House, Senate and House (Special) national maps; every other national map has it.
-const DC_INSET_HIDDEN_ON = new Set(["HOUSE", "SENATE", "HOUSE_SPECIAL"]);
+const DC_INSET_HIDDEN_ON = new Set(["HOUSE", "SENATE", "HOUSE_SPECIAL", "PRES_GENERAL"]);       // (the electoral-vote map gives the District a box in its column)
 function syncDcInset() {
   if (DC_INSET_HIDDEN_ON.has(currentNationalOfficeType)) {
     nationalLayer.select("g.dc-inset").style("display", "none");
@@ -30092,20 +30094,222 @@ function syncDcInset() {
   });
 }
 
-// The presidential PRIMARY maps (both parties) also draw the territories that hold contests, each in a box of its own along the bottom right: a real outline from the world map's own
-// geometry, enlarged to fill its box, with a caption. Like the District's inset, a copy of nothing on the map: hovering one tells what it is. Re-applied whenever the states repaint.
-const TERRITORY_INSETS = [["PRI", "Puerto Rico"], ["GUM", "Guam"], ["VIR", "U.S. Virgin Islands"], ["ASM", "American Samoa"], ["MNP", "Northern Mariana Islands"]];
+// ---- The 2028 presidential GENERAL-election map: an electoral-vote map. Every state carries its abbreviation and electors (data/electoral_votes_2028.json, the National Archives'
+// 2020-census allocation); the small states of the Northeast and the District stand in a column of boxes in the Atlantic with a line back to each; Hawaii has a box under its islands;
+// Maine's and Nebraska's districts are outlined (they cast an elector each) and their statewide-and-district electors are listed in two tables at the top right. No counters, no
+// result colours: nothing has been decided. Drawn by syncElectoralMap at the end of renderNational, from the same projection as the states.
+const ELECTORAL_FILL = "#d9d9d9";
+const ELECTORAL_BOXED = ["VT", "NH", "MA", "RI", "CT", "NJ", "DE", "MD", "DC"];                        // top to bottom in the column
+const ELECTORAL_ANCHORS = { VT: [-72.7, 44.0], NH: [-71.6, 43.7], MA: [-72.1, 42.3], RI: [-71.5, 41.7], CT: [-72.7, 41.6], NJ: [-74.5, 40.2], DE: [-75.5, 39.0], MD: [-76.9, 39.0], DC: [-77.02, 38.9] };
+// Where a label sits when the middle of the biggest piece is a poor place (a peninsula, a notch, a state wider on one side).
+const ELECTORAL_LABEL_AT = { FL: [-81.9, 28.1], LA: [-92.4, 31.0], MI: [-84.7, 43.4], NY: [-75.6, 42.9], VA: [-79.1, 37.6], WV: [-80.6, 38.7], ID: [-114.6, 44.6], KY: [-85.8, 37.4], TX: [-99.3, 31.5], CA: [-119.7, 37.2], AK: [-152, 64.0], ME: [-69.1, 45.3], NE: [-99.9, 41.5], OK: [-97.6, 35.5], MN: [-94.4, 46.0], WI: [-90.0, 44.6], IL: [-89.2, 40.0] };
+let electoralData = null, electoralDistricts = null, electoralLoading = null;
+function electoralWanted() {
+  return mode === "national" && !showingWorld && !activeCountryMap && currentNationalOfficeType === "PRES_GENERAL";
+}
+function electoralVotesFor(fips) {
+  return electoralData && electoralData.states && electoralData.states[fips] ? electoralData.states[fips].votes : null;
+}
+function loadElectoralMap() {
+  if (!electoralLoading) {
+    const read = (name) => fetch(staticDataUrl(name)).then((response) => { if (!response.ok) throw new Error(`${name} ${response.status}`); return response.json(); });
+    electoralLoading = Promise.all([read("electoral_votes_2028.json"), read("pres_split_districts.geojson")])
+      .then(([votes, districts]) => { electoralData = votes; electoralDistricts = districts; })
+      .catch((error) => { electoralLoading = null; throw error; });
+  }
+  return electoralLoading;
+}
+function electoralReserve(width) {            // the two district tables stand to the right of the map
+  return electoralWanted() ? electoralTableWidth(width) + 14 : 0;
+}
+function electoralTableWidth(width) {
+  return Math.max(70, Math.min(96, width * 0.065));
+}
+function electoralTooltipHtml(props) {
+  if (props.electoralUnit) {
+    const unit = props.electoralUnit;
+    return `<strong>${unit.name}</strong><br>${unit.votes} electoral vote${unit.votes === 1 ? "" : "s"}<br>${PRESIDENTIAL_MAPS.PRES_GENERAL.tooltip}<br>Tuesday, November 7, 2028`;
+  }
+  const votes = electoralVotesFor(props.fips);
+  const split = electoralData && electoralData.split && electoralData.split.some((u) => u.state === props.fips);
+  const detail = votes == null ? "" : `<br>${votes} electoral votes${split ? " (2 statewide, 1 for each congressional district)" : ""}`;
+  return `<strong>${props.name}</strong>${detail}<br>${PRESIDENTIAL_MAPS.PRES_GENERAL.tooltip}<br>Tuesday, November 7, 2028`;
+}
+function electoralShowTip(event, html) {
+  tooltip.style.display = "block";
+  tooltip.style.left = `${event.pageX + 12}px`;
+  tooltip.style.top = `${event.pageY + 12}px`;
+  tooltip.innerHTML = html;
+}
+function syncElectoralMap(projection, path, width, height, pad, padTop) {
+  if (!electoralWanted()) {
+    nationalLayer.selectAll("g.ev-map").remove();
+    return;
+  }
+  if (!electoralData || !electoralDistricts) {
+    loadElectoralMap().then(() => { if (electoralWanted()) renderNational(); }).catch(() => {});
+    return;                                   // nothing is drawn that has not been read (no invented electors)
+  }
+  const key = `${width}x${height}:${pad}:${padTop}:${projection.scale().toFixed(2)}:${projection.translate().map((v) => v.toFixed(1)).join(",")}`;
+  let g = nationalLayer.select("g.ev-map");
+  if (!g.empty() && g.attr("data-key") === key) return;
+  nationalLayer.selectAll("g.ev-map").remove();
+  g = nationalLayer.append("g").attr("class", "ev-map").attr("data-key", key);
+  const geo = d3.geoPath(projection);
+  const features = new Map(nationalGeojson.features.map((f) => [f.properties.fips, f]));
+  const abbrOf = (fips) => (electoralData.states[fips] || {}).abbr;
+  const fs = Math.max(8, Math.min(13, width / 110));
+  const tip = (html) => (event) => electoralShowTip(event, html);
+  const hide = () => { tooltip.style.display = "none"; };
+  // Maine's and Nebraska's districts: outlines over the state's own fill, each hoverable.
+  const districts = g.append("g").attr("class", "ev-districts");
+  electoralDistricts.features.forEach((feature) => {
+    const unit = electoralData.split.find((u) => u.id === feature.id);
+    if (!unit) return;
+    districts.append("path").datum(feature).attr("class", "ev-map-path ev-district").attr("d", path(feature)).attr("fill", ELECTORAL_FILL)
+      .on("mousemove", (event) => electoralShowTip(event, electoralTooltipHtml({ electoralUnit: unit }))).on("mouseleave", hide);
+  });
+  // A label in each state that is not boxed: its abbreviation over its electors.
+  const labels = g.append("g").attr("class", "ev-labels");
+  features.forEach((feature, fips) => {
+    const abbr = abbrOf(fips);
+    const votes = electoralVotesFor(fips);
+    if (!abbr || votes == null || ELECTORAL_BOXED.includes(abbr) || abbr === "HI") return;
+    let point = ELECTORAL_LABEL_AT[abbr] ? projection(ELECTORAL_LABEL_AT[abbr]) : null;
+    if (!point) {
+      let best = null, bestArea = -1;
+      const polygons = feature.geometry.type === "MultiPolygon" ? feature.geometry.coordinates : [feature.geometry.coordinates];
+      polygons.forEach((coordinates) => {
+        const polygon = { type: "Polygon", coordinates };
+        const area = d3.geoArea(polygon);
+        if (area > bestArea) { bestArea = area; best = polygon; }
+      });
+      point = best ? geo.centroid(best) : null;
+    }
+    if (!point || !isFinite(point[0]) || !isFinite(point[1])) return;
+    const text = labels.append("text").attr("class", "ev-label").attr("x", point[0]).attr("y", point[1] - fs * 0.1);
+    text.append("tspan").attr("class", "ev-label-abbr").attr("x", point[0]).attr("font-size", fs).text(abbr);
+    text.append("tspan").attr("class", "ev-label-votes").attr("x", point[0]).attr("dy", fs * 1.05).attr("font-size", fs).text(votes);
+  });
+  // The column of boxes for the small states: east of Cape Cod, from the latitude of Massachusetts down, each joined to its state by a line.
+  const boxW = Math.max(34, Math.min(48, width * 0.03)), boxH = boxW * 0.78, gap = Math.max(4, boxW * 0.12);
+  const colX = Math.max(projection([-69.6, 41.8])[0], projection([-70.0, 43.4])[0]) + 18;
+  const colTop = projection([-69.6, 42.4])[1];
+  const boxes = g.append("g").attr("class", "ev-boxes");
+  const addBox = (abbr, x, y, anchor) => {
+    const fips = Object.keys(electoralData.states).find((k) => electoralData.states[k].abbr === abbr);
+    const feature = features.get(fips);
+    if (!feature) return;
+    const entry = boxes.append("g").attr("class", "ev-box").datum(feature);
+    if (anchor) {
+      const at = projection(anchor);
+      entry.append("line").attr("class", "ev-box-line").attr("x1", x).attr("y1", y + boxH / 2).attr("x2", at[0]).attr("y2", at[1]);
+      entry.append("circle").attr("class", "ev-box-dot").attr("cx", at[0]).attr("cy", at[1]).attr("r", 1.8);
+    }
+    entry.append("rect").attr("class", "ev-box-rect").attr("x", x).attr("y", y).attr("width", boxW).attr("height", boxH).attr("fill", ELECTORAL_FILL);
+    entry.append("text").attr("class", "ev-label ev-label-abbr").attr("x", x + boxW / 2).attr("y", y + boxH * 0.42).attr("font-size", fs * 0.95).text(abbr);
+    entry.append("text").attr("class", "ev-label ev-label-votes").attr("x", x + boxW / 2).attr("y", y + boxH * 0.85).attr("font-size", fs * 0.95).text(electoralVotesFor(fips));
+    entry.on("mousemove", (event) => electoralShowTip(event, electoralTooltipHtml(feature.properties))).on("mouseleave", hide);
+  };
+  ELECTORAL_BOXED.forEach((abbr, index) => addBox(abbr, colX, colTop + index * (boxH + gap), ELECTORAL_ANCHORS[abbr]));
+  // Hawaii's islands are too small to carry a label: its box sits under them.
+  const hiFips = Object.keys(electoralData.states).find((k) => electoralData.states[k].abbr === "HI");
+  if (features.get(hiFips)) {
+    const b = geo.bounds(features.get(hiFips));
+    addBox("HI", (b[0][0] + b[1][0]) / 2 - boxW / 2, Math.min(b[1][1] + 6, height - pad - boxH), null);
+  }
+  // The two tables of Maine's and Nebraska's electors, top right: statewide first, then each district.
+  const tableW = electoralTableWidth(width), rowH = Math.max(16, Math.min(21, fs * 1.6));
+  let y = padTop;
+  const x = width - pad - tableW;
+  const tables = g.append("g").attr("class", "ev-tables");
+  ["NE", "ME"].forEach((abbr) => {
+    electoralData.split.filter((u) => u.id.startsWith(`${abbr}-`)).forEach((unit) => {
+      const row = tables.append("g").attr("class", "ev-row");
+      row.append("rect").attr("class", "ev-row-rect").attr("x", x).attr("y", y).attr("width", tableW).attr("height", rowH).attr("fill", ELECTORAL_FILL);
+      row.append("text").attr("class", "ev-row-label").attr("x", x + 6).attr("y", y + rowH * 0.7).attr("font-size", fs * 0.92).text(unit.label);
+      row.append("text").attr("class", "ev-row-votes").attr("x", x + tableW - 6).attr("y", y + rowH * 0.7).attr("font-size", fs * 0.92).text(unit.votes);
+      row.on("mousemove", (event) => electoralShowTip(event, electoralTooltipHtml({ electoralUnit: unit }))).on("mouseleave", hide);
+      y += rowH;
+    });
+    y += rowH * 0.6;
+  });
+}
+
+// Territories drawn beside the national map, each in a box of its own along the bottom right: a real island outline (Census 1:500,000, every island; ingestion/build_us_territories.py)
+// enlarged to fill its box, with a caption. Two uses:
+//   * the presidential PRIMARY maps: all five territories, plain boxes like the District's inset (hovering one tells what it is);
+//   * the GOVERNOR maps: only the territories that elect a governor that cycle (2026: Guam, the Virgin Islands, the Northern Marianas; 2028: Puerto Rico, American Samoa -- the statuses
+//     endpoint says which, because a territory with no governor race that year reads NO_DATA), treated exactly like states: coloured by the same status rules, hover tooltip, click opens
+//     the territory's own subdivisions (villages, districts, municipalities) in the ordinary state view.
+// Re-applied whenever the states repaint.
+const TERRITORY_INSETS = [["PRI", "Puerto Rico", "72"], ["GUM", "Guam", "66"], ["VIR", "U.S. Virgin Islands", "78"], ["ASM", "American Samoa", "60"], ["MNP", "Northern Mariana Islands", "69"]];
+const TERRITORY_FIPS = new Set(TERRITORY_INSETS.map((t) => t[2]));
+// The part of each territory a box is fitted to ([west, south, east, north]): the inhabited islands, so they fill the box (American Samoa's box is Tutuila, where nearly all its people live; Manu'a, the atolls and the Northern Marianas'
+// uninhabited northern chain are real parts of the territory but would shrink it to specks; they fall outside the box and are clipped there).
+const TERRITORY_FOCUS = { PRI: [-67.4, 17.85, -65.2, 18.55], GUM: [144.6, 13.2, 145.0, 13.7], VIR: [-65.1, 17.65, -64.55, 18.45], ASM: [-170.9, -14.42, -170.55, -14.22], MNP: [145.1, 14.1, 145.9, 15.35] };
 const TERRITORY_SHORT_NAMES = { PRI: "P. Rico", GUM: "Guam", VIR: "USVI", ASM: "Am. Samoa", MNP: "N. Mariana" };      // for the narrow boxes of a phone held upright
 // The boxes' size follows the map's width; the map is fitted above the row they make (renderNational reserves its height), so no state is ever under one.
 function territoryBox(width) {
   const boxW = Math.max(62, Math.min(104, width * 0.085));
-  return { boxW, boxH: boxW * 0.82, gap: 8 };
+  return { boxW, boxH: boxW * 0.96, gap: 8 };
+}
+// The territories' own outlines, loaded once.
+let territoryGeojson = null, territoryLoading = null;
+function loadTerritories() {
+  if (!territoryLoading) {
+    territoryLoading = fetch(staticDataUrl("us_territories.geojson")).then((response) => { if (!response.ok) throw new Error(`territories ${response.status}`); return response.json(); })
+      .then((data) => { territoryGeojson = data; })
+      .catch((error) => { territoryLoading = null; throw error; });
+  }
+  return territoryLoading;
+}
+// The Governor maps' territory statuses (the statuses endpoint covers territories as well as states), kept per election cycle and refreshed with the national statuses.
+const territoryStatusByYear = {};
+let territoryStatusLoading = null;
+function loadTerritoryStatuses() {
+  const year = usElectionYear;
+  if (!territoryStatusLoading || territoryStatusLoading.year !== year) {
+    const promise = fetch("/api/states/statuses.json?office_type=GOVERNOR", { cache: "no-store" }).then((response) => { if (!response.ok) throw new Error(`territory statuses ${response.status}`); return response.json(); })
+      .then((body) => { updateTerritoryStatuses(body.statuses, year); })
+      .catch((error) => { territoryStatusLoading = null; throw error; });
+    territoryStatusLoading = { year, promise };
+  }
+  return territoryStatusLoading.promise;
+}
+function updateTerritoryStatuses(statuses, year = usElectionYear) {
+  if (!statuses) return;
+  const next = {};
+  TERRITORY_INSETS.forEach(([, , fips]) => { if (statuses[fips]) next[fips] = statuses[fips]; });
+  if (JSON.stringify(next) === JSON.stringify(territoryStatusByYear[year])) return;
+  territoryStatusByYear[year] = next;
+  if (year === usElectionYear && territoriesWanted()) syncTerritoryInsets();
+}
+function territoryMode() {
+  if (mode !== "national" || showingWorld || activeCountryMap) return null;
+  if (isPresidentialMap()) return PRESIDENTIAL_MAPS[currentNationalOfficeType].territories ? "primary" : null;
+  if (currentNationalOfficeType === "GOVERNOR" && (usElectionYear === 2026 || usElectionYear === 2028)) return "governor";
+  return null;
 }
 function territoriesWanted() {
-  return mode === "national" && !showingWorld && !activeCountryMap && isPresidentialMap() && PRESIDENTIAL_MAPS[currentNationalOfficeType].territories && !!worldGeojson;
+  return territoryMode() !== null;
+}
+// The territories to draw now: [iso, name, fips, properties]. Null while the Governor map's statuses are still on their way.
+function territoryList() {
+  const kind = territoryMode();
+  if (kind === "primary") return TERRITORY_INSETS.map(([iso, name, fips]) => [iso, name, fips, { name }]);
+  if (kind !== "governor") return [];
+  const statuses = territoryStatusByYear[usElectionYear];
+  if (!statuses) return null;
+  return TERRITORY_INSETS.filter(([, , fips]) => statuses[fips] && statuses[fips].status !== "NO_DATA").map(([iso, name, fips]) => [iso, name, fips, { ...statuses[fips], fips, name }]);
 }
 function territoryReserve(width) {
-  return territoriesWanted() ? territoryBox(width).boxH + 10 : 0;
+  if (!territoriesWanted()) return 0;
+  if (territoryMode() === "governor") {
+    const list = territoryList();
+    if (!list || !list.length) return 0;
+  }
+  return territoryBox(width).boxH + 10;
 }
 function syncTerritoryInsets() {
   const wanted = territoriesWanted();
@@ -30114,33 +30318,49 @@ function syncTerritoryInsets() {
     g.style("display", "none");
     return;
   }
+  if (!territoryGeojson) {
+    loadTerritories().then(() => { if (territoriesWanted()) syncTerritoryInsets(); }).catch(() => {});
+    return;
+  }
+  const list = territoryList();
+  if (list === null) {
+    loadTerritoryStatuses().then(() => { if (territoriesWanted()) renderNational(); }).catch(() => {});
+    return;
+  }
   const { width, height } = dims();
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   const { boxW, boxH, gap } = territoryBox(width);
-  const key = `${width}x${height}:${currentNationalOfficeType}`;
-  if (!g.empty() && g.attr("data-key") === key && g.selectAll("path.territory-inset-path").size() === TERRITORY_INSETS.length) {
+  const kind = territoryMode();
+  const key = `${width}x${height}:${currentNationalOfficeType}:${usElectionYear}:${list.map((t) => `${t[2]}=${kind === "governor" ? JSON.stringify(t[3].election_result || t[3].status) : ""}`).join(",")}`;
+  if (!g.empty() && g.attr("data-key") === key && g.selectAll("path.territory-inset-path").size() === list.length) {
     g.style("display", null);
     return;
   }
   nationalLayer.selectAll("g.territory-insets").remove();
   g = nationalLayer.append("g").attr("class", "territory-insets").attr("data-key", key);
-  const fill = STATUS_COLORS.UPCOMING;
   const right = width - pad;
-  TERRITORY_INSETS.forEach(([iso, name], index) => {
-    const feature = worldGeojson.features.find((f) => f.id === iso || (f.properties && f.properties.iso3 === iso));
+  list.forEach(([iso, name, fips, props], index) => {
+    const feature = territoryGeojson.features.find((f) => f.id === iso);
     if (!feature) return;
-    const x = right - (TERRITORY_INSETS.length - index) * boxW - (TERRITORY_INSETS.length - 1 - index) * gap;
+    const x = right - (list.length - index) * boxW - (list.length - 1 - index) * gap;
     const y = height - pad - boxH;
     g.append("rect").attr("class", "territory-inset-box").attr("x", x).attr("y", y).attr("width", boxW).attr("height", boxH).attr("pointer-events", "none");
-    const projection = d3.geoMercator().fitExtent([[x + 6, y + 6], [x + boxW - 6, y + boxH - 17]], feature);
-    g.append("path").datum(feature).attr("class", "state-path territory-inset-path").attr("d", d3.geoPath(projection)).attr("fill", fill)
+    const focus = TERRITORY_FOCUS[iso];
+    const projection = d3.geoMercator().fitExtent([[x + 6, y + 6], [x + boxW - 6, y + boxH - 17]], focus ? { type: "MultiPoint", coordinates: [[focus[0], focus[1]], [focus[2], focus[3]]] } : feature);
+    g.append("clipPath").attr("id", `territory-clip-${iso}`).append("rect").attr("x", x + 1).attr("y", y + 1).attr("width", boxW - 2).attr("height", boxH - 14);
+    // For a Governor map the shape is a state in every respect: the territory's own status properties are its datum (fips, name, election result), filled by the same rules.
+    const datum = kind === "governor" ? { type: "Feature", geometry: feature.geometry, properties: props } : feature;
+    const path = g.append("path").datum(datum).attr("class", "state-path territory-inset-path").attr("d", d3.geoPath(projection)).attr("clip-path", `url(#territory-clip-${iso})`)
+      .attr("fill", kind === "governor" ? statusColor(datum) : STATUS_COLORS.UPCOMING)
       .on("mousemove", (event) => {
         tooltip.style.display = "block";
         tooltip.style.left = `${event.pageX + 12}px`;
         tooltip.style.top = `${event.pageY + 12}px`;
-        tooltip.innerHTML = nationalTooltipHtml({ name });
+        tooltip.innerHTML = nationalTooltipHtml(kind === "governor" ? props : { name });
+        if (kind === "governor") updateCountdownTimer(props);
       })
-      .on("mouseleave", () => { tooltip.style.display = "none"; });
+      .on("mouseleave", () => { tooltip.style.display = "none"; if (kind === "governor") stopCountdownTimer(); });
+    if (kind === "governor") path.classed("key-race-outline", !!electionNightKeyOutline(datum)).on("click", () => zoomIntoState(fips, name));
     g.append("text").attr("class", "territory-inset-label").attr("x", x + boxW / 2).attr("y", y + boxH - 5).text(boxW < 84 ? TERRITORY_SHORT_NAMES[iso] : boxW < 100 ? name.replace("Northern Mariana Islands", "N. Mariana Is.").replace("U.S. Virgin Islands", "U.S. Virgin Is.") : name.replace("Northern Mariana Islands", "N. Mariana Islands"));
   });
 }
@@ -30198,10 +30418,11 @@ function renderNational() {
   const natPadTop = activeConfig ? Math.max(natPad, chamberBalanceBarReservedTopPad(activeConfig)) : natPad;
   if (activeConfig) activeConfig.reservedPad = natPadTop;
   const natPadBottom = natPad + territoryReserve(width);          // the primaries' territory boxes sit in a row under the map
-  const { projection, path } = mapProjectionLayout("national", nationalGeojson.features, `${width}:${height}:${natPad}:${natPadTop}:${natPadBottom}`,
-    () => fitClearOfControls(geoMercatorUsa(), [[natPad, natPadTop], [width - natPad, height - natPadBottom]], nationalGeojson));
+  const natPadRight = natPad + electoralReserve(width);           // the electoral-vote map's two district tables stand to its right
+  const { projection, path } = mapProjectionLayout("national", nationalGeojson.features, `${width}:${height}:${natPad}:${natPadTop}:${natPadBottom}:${natPadRight}`,
+    () => fitClearOfControls(geoMercatorUsa(), [[natPad, natPadTop], [width - natPadRight, height - natPadBottom]], nationalGeojson));
 
-  const paths = nationalLayer.selectAll("path:not(.territory-inset-path)").data(nationalGeojson.features, (d) => d.properties.fips);       // (the territory insets are not states)
+  const paths = nationalLayer.selectAll("path:not(.territory-inset-path):not(.ev-map-path)").data(nationalGeojson.features, (d) => d.properties.fips);       // (the territory insets are not states)
 
   paths
     .enter()
@@ -30304,6 +30525,7 @@ function renderNational() {
   nationalLayer.attr("transform", null);
   // The DC inset is updated by its existing observer before this frame.
   syncTerritoryInsets();
+  syncElectoralMap(projection, path, width, height, natPad, natPadTop);
   requestAnimationFrame(positionUsNationalLegend);
 }
 
@@ -36301,7 +36523,7 @@ function zoomIntoState(fips, name) {
   // case), and let the state view's own from-scratch projection (fit to
   // that state's real county geometry, not the national inset) take over
   // cleanly with a plain fade instead.
-  if (!node || fips === "02" || fips === "15") {
+  if (!node || fips === "02" || fips === "15" || TERRITORY_FIPS.has(fips)) {
     finish();
     return;
   }
@@ -39411,6 +39633,7 @@ function refreshNationalStatuses(officeType, key) {
     })
     .then((body) => {
       if (electionNightViewKey() !== key || !body || !body.statuses) return;      // another view since: never repaint it with this one's data
+      if (officeType === "GOVERNOR") updateTerritoryStatuses(body.statuses);       // the territories on the Governor map follow the same live statuses
       const loaded = nationalGeojsonCache[officeType];
       if (!loaded) return;
       if (!mergeStatusProps(loaded.features, body.statuses)) return;              // unchanged: no motion

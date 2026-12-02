@@ -1799,7 +1799,7 @@ def state_counties_geojson(
                     "leading_party": leader.candidate.party,
                     "leading_vote_pct": leader.vote_pct,
                     "margin": margin,
-                    "pct_reporting": leader.pct_reporting,
+                    "pct_reporting": _reported_fraction(leader.reporting_basis, leader.pct_reporting),
                     "is_final": leader.is_final,
                     "candidates": _sorted_candidates(latest, advanced_names, is_blanket, photo_urls=photo_urls),
                     "votes_left": county_votes_left,
@@ -4160,6 +4160,15 @@ def _race_level_expected_votes_left(
     return None, 1.0
 
 
+# A snapshot basis for results whose source gives vote counts but no figure for how much of the vote they are (the Northern Marianas' unofficial runoff: late absentee ballots still
+# to arrive, number unknown). The progress figure is then omitted from the payload, never shown as 0%.
+PROGRESS_UNKNOWN_BASIS = "progress_unknown"
+
+
+def _reported_fraction(basis: str | None, value: float | None) -> float | None:
+    return None if basis == PROGRESS_UNKNOWN_BASIS else value
+
+
 def _source_fields(most_recent: ResultSnapshot) -> dict:
     """The provenance fields the 2026-general consistency contract adds to
     every statewide payload (improvements.txt plan, section 2a/2e):
@@ -4556,7 +4565,7 @@ def _round_summary(
 
     return {
         "available": True,
-        "pct_reporting": pct_reporting,
+        "pct_reporting": _reported_fraction(most_recent.reporting_basis, pct_reporting),
         "is_final": is_final,
         "expected_votes_left": expected_votes_left,
         "timestamp": most_recent.timestamp.isoformat(),

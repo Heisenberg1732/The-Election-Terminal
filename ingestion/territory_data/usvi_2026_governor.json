@@ -1,0 +1,68 @@
+{
+ "source": "Elections System of the Virgin Islands (vivote.gov)",
+ "primary": {
+  "districts": {
+   "STX": {
+    "Stacey Plaskett": 2845,
+    "Tregenza Roach": 1289,
+    "Donna Frett-Gregory": 843,
+    "Write-in": 19
+   },
+   "STT-STJ": {
+    "Tregenza Roach": 1923,
+    "Stacey Plaskett": 1897,
+    "Donna Frett-Gregory": 1258,
+    "Write-in": 26
+   }
+  },
+  "reports": {
+   "STX": "https://vivote.gov/wp-content/uploads/2026/08/STX-Detailed-District-Summary.pdf",
+   "STT-STJ": "https://vivote.gov/wp-content/uploads/2026/08/STT-STJ-Detailed-District-Summary.pdf"
+  }
+ },
+ "general": {
+  "districts": {
+   "STX": {
+    "Stacey Plaskett": 6829,
+    "Oakland Benta": 1129,
+    "Warren Mosler": 1032,
+    "Adlah Donastorg Jr.": 614,
+    "Gustav James": 375,
+    "Write-in": 64
+   },
+   "STT-STJ": {
+    "Stacey Plaskett": 5598,
+    "Adlah Donastorg Jr.": 1959,
+    "Oakland Benta": 1239,
+    "Warren Mosler": 322,
+    "Gustav James": 301,
+    "Write-in": 271
+   }
+  },
+  "certified_territory": {
+   "Stacey Plaskett": 12427,
+   "Adlah Donastorg Jr.": 2574,
+   "Oakland Benta": 2368,
+   "Warren Mosler": 1354,
+   "Gustav James": 677,
+   "Write-in": 335
+  },
+  "unallocated_provisional": {
+   "Adlah Donastorg Jr.": 1,
+   "Gustav James": 1
+  },
+  "reports": {
+   "STX": [
+    "https://vivote.gov/wp-content/uploads/2026/11/STX-ELECTION-DAY.pdf",
+    "https://vivote.gov/wp-content/uploads/2026/11/STX-Early-Voting.pdf",
+    "https://vivote.gov/wp-content/uploads/2026/11/STX-Absentee-3.pdf"
+   ],
+   "STT-STJ": [
+    "https://vivote.gov/wp-content/uploads/2026/11/STTJ-ELECTION-DAY.pdf",
+    "https://vivote.gov/wp-content/uploads/2026/11/STT-STJ-Early-Voting-1.pdf",
+    "https://vivote.gov/wp-content/uploads/2026/11/STT-STJ-Absentee-3.pdf"
+   ]
+  },
+  "certification": "https://vivote.gov/wp-content/uploads/2026/11/Detailed-Territorial-.pdf"
+ }
+}
