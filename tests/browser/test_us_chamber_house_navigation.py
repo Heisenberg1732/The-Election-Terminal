@@ -50,7 +50,7 @@ def test_chambers_crossfade_return_without_waiting_and_do_not_overlap(browser_pa
                 key=document.getElementById('national-legend-panel').getBoundingClientRect();
           const {width,height}=dims(), pad=Math.min(width,height)*MAP_PADDING_RATIO;
           const top=Math.max(pad,chamberBalanceBarReservedTopPad(CHAMBER_BALANCE_CONFIGS.HOUSE));
-          const originalPath=d3.geoPath(geoMercatorUsa().fitExtent([[pad,top],[width-pad,height-pad]],nationalGeojson));
+          const originalPath=d3.geoPath(fitClearOfControls(geoMercatorUsa(),[[pad,top],[width-pad,height-pad]],nationalGeojson));      // the fit that keeps the zoom buttons and keys off the country
           const nodes=nationalLayer.selectAll('path.state-path:not(.dc-inset-path)').nodes();
           return {map:{top:map.top,right:map.right},bar:{bottom:bar.bottom},key:{left:key.left,top:key.top,bottom:key.bottom},
             originalProjection:nodes.every(node=>node.getAttribute('d')===originalPath(node.__data__)),

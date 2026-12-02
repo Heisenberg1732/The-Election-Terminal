@@ -172,6 +172,11 @@ requirements.txt
   uncontested winner, until 60 days out (`ballot_unsettled`). 2028 primaries: `ingestion/primary_dates_2028.csv` (one dated, sourced row per state; edit it
   when a state moves its date). 2028 data: `python -m ingestion.build_us_2028`, the loaders it names, then `--prune` (candidates no longer listed) and
   `--photos` -- and all of it again on the server.
+  The 2028 U.S. map names the usual menu "Other Election Maps" and adds "Presidential Election Maps" (General Election, Democratic Primary, Republican Primary: `PRESIDENTIAL_MAPS`
+  in `map_app.js`): plain maps with nothing to open -- every state and a District box (as the Governor map), and for the two primaries a row of territory boxes under the map
+  (`syncTerritoryInsets`, outlines from the world map's own geometry). The sidebar's **Year** buttons (`static/js/seat_year.js`, `/api/state/{fips}/seat-years`) switch a seat between
+  years: every House district (2026 / 2028; a district that also held a 2026 special election reads 2026 Regular / 2026 Special / 2028) and the Senate seats that were special in
+  2026 and are up in 2028 (Ohio, Florida: 2026 Special / 2028). Other states' 2026 and 2028 Senate races are different seats and get no buttons.
 - **No fabricated data**: If a data source is unavailable, show "data unavailable"
   in the UI rather than generating placeholder numbers.
 

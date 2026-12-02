@@ -2868,10 +2868,24 @@ body.us-2027-mode #national-office-toggle [data-office]:not([data-office="GOVERN
 body:not(.us-2027-mode) #national-office-toggle [data-office="SENATE_SPECIAL"],
 body.us-2027-mode #nav-dropdown-dataviz,
 body.us-2027-mode .polls-nav-link, body.us-2027-mode #nav-dropdown-polls { display: none; }
-/* The 2028 U.S. map offers Senate, House and Governor, and no data or poll tools of the 2026 cycle. */
-body.us-2028-mode #national-office-toggle [data-office]:not([data-office="SENATE"]):not([data-office="HOUSE"]):not([data-office="GOVERNOR"]),
+/* The 2028 U.S. map offers Senate, House and Governor (under "Other Election Maps") and the three presidential maps, and no data or poll tools of the 2026 cycle. */
+body.us-2028-mode #national-office-toggle [data-office]:not([data-office="SENATE"]):not([data-office="HOUSE"]):not([data-office="GOVERNOR"]):not([data-office^="PRES_"]),
 body.us-2028-mode #nav-dropdown-dataviz,
 body.us-2028-mode .polls-nav-link, body.us-2028-mode #nav-dropdown-polls { display: none; }
+.nav-label-2028 { display: none; }
+body.us-2028-mode .nav-label-usual { display: none; }
+body.us-2028-mode .nav-label-2028 { display: inline; }
+#nav-dropdown-presidential { display: none; }
+body.us-2028-mode #nav-dropdown-presidential { display: block; }
+/* The presidential maps are plain maps (nothing to open): states and territories do not look clickable. */
+#map g[data-office^="PRES_"] .state-path { cursor: default; }
+/* The sidebar's Year buttons (seat_year.js): above the races of a seat that is up in more than one year. Same look as the General / Primary buttons. */
+.seat-year-toggle { margin-bottom: 0.4rem; }
+.seat-year-toggle.hidden { display: none; }
+.seat-year-toggle h2 { margin-bottom: 0.4rem; }
+/* The territories drawn beside the primaries' map (presidential_maps: a box each, like the District of Columbia's). */
+.territory-inset-box { fill: rgba(255, 255, 255, 0.55); stroke: #8a8f98; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.territory-inset-label { font-size: 9px; fill: #333; pointer-events: none; text-anchor: middle; }
 #combined-round-toggle button:disabled { opacity: 0.45; cursor: not-allowed; }
 #presidential-round-toggle button:disabled { opacity: 0.45; cursor: not-allowed; }
 .presidential-timeline { margin: 0.2rem 0 0.4rem 1.1rem; padding: 0; }

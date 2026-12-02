@@ -269,8 +269,9 @@
       </div>
     </div>
     <div class="national-office-toggle" id="national-office-toggle">
+      {# The 2028 U.S. map names this menu "Other Election Maps": the presidential maps have a menu of their own beside it (shown in 2028 only; see style.css). #}
       <div class="nav-dropdown" id="nav-dropdown-election">
-        <button type="button" class="nav-dropdown-trigger">Election Maps <span class="nav-dropdown-caret">&#9662;</span></button>
+        <button type="button" class="nav-dropdown-trigger"><span class="nav-label-usual">Election Maps</span><span class="nav-label-2028">Other Election Maps</span> <span class="nav-dropdown-caret">&#9662;</span></button>
         <div class="nav-dropdown-menu">
           {# On a non-US country's polling pages the menu lists only that
              country's own elections (each lands on its map via ?country=). #}
@@ -310,6 +311,14 @@
         </div>
       </div>
       {% if not poll_country %}
+      <div class="nav-dropdown" id="nav-dropdown-presidential">
+        <button type="button" class="nav-dropdown-trigger">Presidential Election Maps <span class="nav-dropdown-caret">&#9662;</span></button>
+        <div class="nav-dropdown-menu">
+          <a href="/?country=USA&year=2028&view=PRES_GENERAL" data-office="PRES_GENERAL">General Election</a>
+          <a href="/?country=USA&year=2028&view=PRES_DEM_PRIMARY" data-office="PRES_DEM_PRIMARY">Democratic Primary</a>
+          <a href="/?country=USA&year=2028&view=PRES_REP_PRIMARY" data-office="PRES_REP_PRIMARY">Republican Primary</a>
+        </div>
+      </div>
       <div class="nav-dropdown" id="nav-dropdown-dataviz">
         <button type="button" class="nav-dropdown-trigger">Data Maps & Tools <span class="nav-dropdown-caret">&#9662;</span></button>
         <div class="nav-dropdown-menu">

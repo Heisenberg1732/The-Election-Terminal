@@ -2597,7 +2597,18 @@ function hideBanner() {
 
 // ---------- national view ----------
 
+// The 2028 presidential maps (the "Presidential Election Maps" menu): plain maps of the states -- and, for the two primaries, the territories -- with nothing to open.
+const PRESIDENTIAL_MAPS = {
+  PRES_GENERAL: { label: "General Election", tooltip: "2028 presidential general election", territories: false },
+  PRES_DEM_PRIMARY: { label: "Democratic Primary", tooltip: "2028 Democratic presidential primary", territories: true },
+  PRES_REP_PRIMARY: { label: "Republican Primary", tooltip: "2028 Republican presidential primary", territories: true },
+};
+function isPresidentialMap(officeType = currentNationalOfficeType) {
+  return Object.prototype.hasOwnProperty.call(PRESIDENTIAL_MAPS, officeType);
+}
+
 function officeTypeLabel(officeType = currentNationalOfficeType) {
+  if (isPresidentialMap(officeType)) return `Presidential ${PRESIDENTIAL_MAPS[officeType].label}`;
   if (officeType === "SENATE") return "Senate";
   if (officeType === "GOVERNOR") return "Governor";
   if (officeType === "LIEUTENANT_GOVERNOR") return "Lieutenant Governor";
@@ -2704,9 +2715,11 @@ function setTopbarState(fips, name, office = null, extra = null) {
     else if (!text && extra) text = extra;
     topbarStateName.textContent = text;
   }
+  if (typeof syncSeatYearToggle === "function") queueMicrotask(syncSeatYearToggle);      // the sidebar's Year buttons follow the state, office and district on screen
 }
 
 function statusColor(feature) {
+  if (isPresidentialMap()) return STATUS_COLORS.UPCOMING;           // 2028: every state and the District hold the election, none has a result yet
   if (currentNationalOfficeType === "STATE_LEGISLATIVE") return slegStatusColor(feature);
   // Margin Maps has no single office backing the national view (no race to
   // derive a status/key-race verdict from) — every state gets the same
@@ -2764,6 +2777,7 @@ function statusColor(feature) {
 // -- they're a different kind of map with their own separate meaning, not
 // a "state status" the way every other office type's fill is).
 function nationalStatusLabel(feature) {
+  if (isPresidentialMap()) return currentNationalOfficeType === "PRES_GENERAL" ? "2028 presidential election" : PRESIDENTIAL_MAPS[currentNationalOfficeType].tooltip.replace(/^2028 /, "");
   const electionNightLabel = window.ElectionNightDisplay && window.ElectionNightDisplay.fillLabel(feature.properties.election_result, PARTY_COLORS);
   if (electionNightLabel) return electionNightLabel;
   if (feature.properties.is_key_race && !isHouseOfficeType(currentNationalOfficeType)) return "Key state";
@@ -3066,6 +3080,10 @@ function pollCloseSplitHtml(props) {
 }
 
 function nationalTooltipHtml(props) {
+  if (isPresidentialMap()) {
+    const when = currentNationalOfficeType === "PRES_GENERAL" ? "<br>Tuesday, November 7, 2028" : "";
+    return `<strong>${props.name}</strong><br>${PRESIDENTIAL_MAPS[currentNationalOfficeType].tooltip}${when}`;
+  }
   if (currentNationalOfficeType === "SWING_MAP") return `<strong>${props.name}</strong><br>Click to view 2024 → 2026 county swings`;
   if (currentNationalOfficeType === "STATE_LEGISLATIVE") return slegTooltipHtml(props);
   if (currentNationalOfficeType === "MARGIN_MAP") {
@@ -3180,7 +3198,7 @@ function fetchNationalGeojson(officeType = currentNationalOfficeType) {
   // (no Senate/House/Governor race to scope the request to) — just the
   // plain state boundaries, since statusColor()/the click handler ignore
   // every per-state race property for these modes anyway.
-  const url = (officeType === "MARGIN_MAP" || officeType === "SWING_MAP" || officeType === "VOTER_REGISTRATION" || officeType === "EARLY_VOTE" || officeType === "DEMOGRAPHIC_MAP")
+  const url = (officeType === "MARGIN_MAP" || officeType === "SWING_MAP" || officeType === "VOTER_REGISTRATION" || officeType === "EARLY_VOTE" || officeType === "DEMOGRAPHIC_MAP" || isPresidentialMap(officeType))
     ? "/api/states.geojson"
     : (officeType === "STATE_LEGISLATIVE" ? "/api/states.geojson" : `/api/states.geojson?office_type=${officeType}`);
   const readJson = target => fetch(target).then(response => {
@@ -9607,7 +9625,7 @@ function enterUnitedStates2027({ push = true, office = US_2027_OFFICE } = {}) {
 function enterUnitedStates2028({ push = true, office = US_2028_OFFICE } = {}) {
   worldYear = 2028;
   setUsElectionYear(2028);
-  if (["SENATE", "HOUSE", "GOVERNOR"].includes(office)) {
+  if (["SENATE", "HOUSE", "GOVERNOR", ...Object.keys(PRESIDENTIAL_MAPS)].includes(office)) {
     currentNationalOfficeType = office;
     document.querySelectorAll("#national-office-toggle [data-office]").forEach((b) => b.classList.toggle("active", b.dataset.office === office));
     syncNavDropdownActive();
@@ -30073,7 +30091,60 @@ function syncDcInset() {
     if (v !== null && clone.getAttribute(a) !== v) clone.setAttribute(a, v);
   });
 }
-new MutationObserver(syncDcInset).observe(nationalLayer.node(), { subtree: true, childList: true, attributes: true, attributeFilter: ["fill", "d"] });
+
+// The presidential PRIMARY maps (both parties) also draw the territories that hold contests, each in a box of its own along the bottom right: a real outline from the world map's own
+// geometry, enlarged to fill its box, with a caption. Like the District's inset, a copy of nothing on the map: hovering one tells what it is. Re-applied whenever the states repaint.
+const TERRITORY_INSETS = [["PRI", "Puerto Rico"], ["GUM", "Guam"], ["VIR", "U.S. Virgin Islands"], ["ASM", "American Samoa"], ["MNP", "Northern Mariana Islands"]];
+const TERRITORY_SHORT_NAMES = { PRI: "P. Rico", GUM: "Guam", VIR: "USVI", ASM: "Am. Samoa", MNP: "N. Mariana" };      // for the narrow boxes of a phone held upright
+// The boxes' size follows the map's width; the map is fitted above the row they make (renderNational reserves its height), so no state is ever under one.
+function territoryBox(width) {
+  const boxW = Math.max(62, Math.min(104, width * 0.085));
+  return { boxW, boxH: boxW * 0.82, gap: 8 };
+}
+function territoriesWanted() {
+  return mode === "national" && !showingWorld && !activeCountryMap && isPresidentialMap() && PRESIDENTIAL_MAPS[currentNationalOfficeType].territories && !!worldGeojson;
+}
+function territoryReserve(width) {
+  return territoriesWanted() ? territoryBox(width).boxH + 10 : 0;
+}
+function syncTerritoryInsets() {
+  const wanted = territoriesWanted();
+  let g = nationalLayer.select("g.territory-insets");
+  if (!wanted) {
+    g.style("display", "none");
+    return;
+  }
+  const { width, height } = dims();
+  const pad = Math.min(width, height) * MAP_PADDING_RATIO;
+  const { boxW, boxH, gap } = territoryBox(width);
+  const key = `${width}x${height}:${currentNationalOfficeType}`;
+  if (!g.empty() && g.attr("data-key") === key && g.selectAll("path.territory-inset-path").size() === TERRITORY_INSETS.length) {
+    g.style("display", null);
+    return;
+  }
+  nationalLayer.selectAll("g.territory-insets").remove();
+  g = nationalLayer.append("g").attr("class", "territory-insets").attr("data-key", key);
+  const fill = STATUS_COLORS.UPCOMING;
+  const right = width - pad;
+  TERRITORY_INSETS.forEach(([iso, name], index) => {
+    const feature = worldGeojson.features.find((f) => f.id === iso || (f.properties && f.properties.iso3 === iso));
+    if (!feature) return;
+    const x = right - (TERRITORY_INSETS.length - index) * boxW - (TERRITORY_INSETS.length - 1 - index) * gap;
+    const y = height - pad - boxH;
+    g.append("rect").attr("class", "territory-inset-box").attr("x", x).attr("y", y).attr("width", boxW).attr("height", boxH).attr("pointer-events", "none");
+    const projection = d3.geoMercator().fitExtent([[x + 6, y + 6], [x + boxW - 6, y + boxH - 17]], feature);
+    g.append("path").datum(feature).attr("class", "state-path territory-inset-path").attr("d", d3.geoPath(projection)).attr("fill", fill)
+      .on("mousemove", (event) => {
+        tooltip.style.display = "block";
+        tooltip.style.left = `${event.pageX + 12}px`;
+        tooltip.style.top = `${event.pageY + 12}px`;
+        tooltip.innerHTML = nationalTooltipHtml({ name });
+      })
+      .on("mouseleave", () => { tooltip.style.display = "none"; });
+    g.append("text").attr("class", "territory-inset-label").attr("x", x + boxW / 2).attr("y", y + boxH - 5).text(boxW < 84 ? TERRITORY_SHORT_NAMES[iso] : boxW < 100 ? name.replace("Northern Mariana Islands", "N. Mariana Is.").replace("U.S. Virgin Islands", "U.S. Virgin Is.") : name.replace("Northern Mariana Islands", "N. Mariana Islands"));
+  });
+}
+new MutationObserver(() => { syncDcInset(); syncTerritoryInsets(); }).observe(nationalLayer.node(), { subtree: true, childList: true, attributes: true, attributeFilter: ["fill", "d"] });
 
 function renderNational() {
   // A resize can arrive before the state shapes do (an upright phone settling its layout): the load draws the map when they land.
@@ -30126,17 +30197,18 @@ function renderNational() {
   const natPad = Math.min(width, height) * MAP_PADDING_RATIO;
   const natPadTop = activeConfig ? Math.max(natPad, chamberBalanceBarReservedTopPad(activeConfig)) : natPad;
   if (activeConfig) activeConfig.reservedPad = natPadTop;
-  const { projection, path } = mapProjectionLayout("national", nationalGeojson.features, `${width}:${height}:${natPad}:${natPadTop}`,
-    () => fitClearOfControls(geoMercatorUsa(), [[natPad, natPadTop], [width - natPad, height - natPad]], nationalGeojson));
+  const natPadBottom = natPad + territoryReserve(width);          // the primaries' territory boxes sit in a row under the map
+  const { projection, path } = mapProjectionLayout("national", nationalGeojson.features, `${width}:${height}:${natPad}:${natPadTop}:${natPadBottom}`,
+    () => fitClearOfControls(geoMercatorUsa(), [[natPad, natPadTop], [width - natPad, height - natPadBottom]], nationalGeojson));
 
-  const paths = nationalLayer.selectAll("path").data(nationalGeojson.features, (d) => d.properties.fips);
+  const paths = nationalLayer.selectAll("path:not(.territory-inset-path)").data(nationalGeojson.features, (d) => d.properties.fips);       // (the territory insets are not states)
 
   paths
     .enter()
     .append("path")
     .attr("class", "state-path")
     .merge(paths)
-    .on("pointerenter.navigation", (event, d) => warmNavigationState(d.properties.fips))
+    .on("pointerenter.navigation", (event, d) => { if (!isPresidentialMap()) warmNavigationState(d.properties.fips); })
     .classed("state-path-inset", (d) => d.properties.fips === "02" || d.properties.fips === "15")
     .classed("key-race-outline", d => currentNationalOfficeType !== "SWING_MAP" && electionNightKeyOutline(d))
     .attr("d", path)
@@ -30176,6 +30248,7 @@ function renderNational() {
       stopCountdownTimer();
     })
     .on("click", (event, d) => {
+      if (isPresidentialMap()) return;                                  // the presidential maps are only maps
       if (currentNationalOfficeType === "STATE_LEGISLATIVE") {
         slegNationalClick(d.properties);
         return;
@@ -30230,6 +30303,7 @@ function renderNational() {
   paths.exit().remove();
   nationalLayer.attr("transform", null);
   // The DC inset is updated by its existing observer before this frame.
+  syncTerritoryInsets();
   requestAnimationFrame(positionUsNationalLegend);
 }
 
@@ -35287,7 +35361,7 @@ const STATEWIDE_OFFICE_FALLBACK_ORDER = ["SENATE", "SENATE_SPECIAL", "GOVERNOR",
 // off if it's later shown something it *can* display) — zoomOutToNational
 // falls back to Senate rather than trying to render an office the national
 // toggle doesn't offer.
-const NATIONAL_OFFICE_TYPES = ["SENATE", "SENATE_SPECIAL", "HOUSE", "HOUSE_SPECIAL", "GOVERNOR", "MARGIN_MAP", "SWING_MAP", "VOTER_REGISTRATION", "EARLY_VOTE", "DEMOGRAPHIC_MAP", "STATE_LEGISLATIVE"];
+const NATIONAL_OFFICE_TYPES = ["SENATE", "SENATE_SPECIAL", "HOUSE", "HOUSE_SPECIAL", "GOVERNOR", "MARGIN_MAP", "SWING_MAP", "VOTER_REGISTRATION", "EARLY_VOTE", "DEMOGRAPHIC_MAP", "STATE_LEGISLATIVE", ...Object.keys(PRESIDENTIAL_MAPS)];
 
 function updateOfficeToggleAvailability(races) {
   const available = new Set(races.map((r) => r.office_type));
