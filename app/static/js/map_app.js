@@ -5917,7 +5917,7 @@ function renderScotlandNationalSummary() {
   const largest = parliamentLargestParty(totals.parties, (p) => p.totalSeats);
   const rows = totals.parties.map((p) => scotlandPartyRowHtml(p, p === largest)).join("");
   const reportingLine = `${reportingBarHtml(1)}<div class="reporting">100% reporting — FINAL</div>`;
-  el.innerHTML = `<h3>National Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
+  el.innerHTML = `<h3>Nationwide Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
 }
 
 // "CONSTITUENCIES" (the 73-seat FPTP map) | "REGIONS" (the 8-region
@@ -6342,7 +6342,7 @@ function renderSeneddNationalSummary() {
   const largest = parliamentLargestParty(totals.parties);
   const rows = totals.parties.map((p) => seneddPartyRowHtmlNational(p, p === largest)).join("");
   const reportingLine = `${reportingBarHtml(1)}<div class="reporting">100% reporting — FINAL</div>`;
-  el.innerHTML = `<h3>National Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
+  el.innerHTML = `<h3>Nationwide Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
 }
 
 // "top" | "constituency-detail" -- same role as scotlandView, just with
@@ -6711,7 +6711,7 @@ function renderBrazilCandidateList(options = {}) {
   const rows = keys.map(brazilCandidateRowHtml).join("");
   const rowsHtml = keys.length > 3 ? `<div class="candidate-list-scroll">${rows}</div>` : rows;
   el.innerHTML = `
-    <h3>Presidential Candidates</h3>
+    <h3>Nationwide Results</h3>
     ${rowsHtml}
     <div id="brazil-polling-block" class="country-polling-block"></div>
   `;
@@ -7186,7 +7186,7 @@ function fetchFranceCandidates() {
   return fetch(staticDataUrl("france_candidates.json"))
     .then((r) => r.json())
     .then((d) => {
-      franceCandidatesData = d.candidates || [];
+      franceCandidatesData = verifiedBallotData("france_candidates.json", d).candidates || [];
       return franceCandidatesData;
     })
     .catch(() => []);
@@ -7299,14 +7299,14 @@ function franceCandidateRowHtml(c) {
 function renderFranceCandidateList() {
   const el = document.getElementById("france-candidate-list");
   if (!el) return;
-  el.innerHTML = `<h3>Presidential Candidates</h3><p class="hint">Loading…</p>`;
+  el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
   fetchFranceCandidates().then((candidates) => {
     if (mode !== "country" || activeCountryMap !== "france") return;
     const colors = Object.fromEntries(candidates.map((c) => [c.name, c.color]));
     const rows = candidates.map(franceCandidateRowHtml).join("");
     el.innerHTML = `
-      <h3>Presidential Candidates</h3>
-      ${candidates.length ? `<div class="candidate-list-scroll">${rows}</div>` : `<p class="hint">Candidate list unavailable.</p>`}
+      <h3>Nationwide Results</h3>
+      ${candidates.length ? `<div class="candidate-list-scroll">${rows}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
       <div id="france-polling-block" class="country-polling-block"></div>
     `;
     loadCountryPollingBlock("france-polling-block", "/api/france/polling/round1", "/polls/france/round1", "Polling Average", (c) => colors[c.name] || NO_RESULT_COLOR);
@@ -7376,7 +7376,30 @@ const ITALY_ELECTION_NOTE = "date not yet set — due no later than December 22,
 
 function fetchStaticJsonCached(file, cache) {
   if (cache.value) return Promise.resolve(cache.value);
-  return fetch(staticDataUrl(file)).then((r) => r.json()).then((d) => { cache.value = d; return d; });
+  return fetch(staticDataUrl(file)).then((r) => r.json()).then((d) => { cache.value = verifiedBallotData(file,d); return cache.value; });
+}
+function verifiedBallotData(file, data) {
+  let policy = window.BALLOT_ROSTER_POLICY?.files?.[file];
+  if (!policy) {
+    const futureFiles = ["france_candidates.json","italy_parties.json","poland_parties.json","estonia_parties.json","slovakia_parties.json","andorra_parties.json","slovenia_candidates.json","mongolia_candidates.json","switzerland_parties.json","elsalvador_candidates.json","elsalvador_parties.json","us_2027_candidates.json"];
+    for (const [manifest,prefix,suffix] of [[window.LEGISLATIVE_MANIFEST,"leg_","_parties.json"],[window.PRESIDENTIAL_MANIFEST,"pres_","_candidates.json"],[window.COMBINED_MANIFEST,"com_","_president_candidates.json"]]) {
+      for (const event of manifest?.events || []) if (event.worldYear === 2027) futureFiles.push(prefix+event.key+suffix);
+    }
+    if (!futureFiles.includes(file)) return data;
+    policy = {decisions:[]}; // A missing review file must never admit speculative names.
+  }
+  const field = Array.isArray(data.candidates) ? "candidates" : "parties";
+  const fold = name => String(name || "").normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+  const decisions = (Array.isArray(policy.decisions) ? policy.decisions : []).filter(d => d && d.status === "accepted" && d.year === 2027
+    && d.electionKey === policy.electionKey && d.entityType === policy.entityType
+    && d.authority && d.decisionId && /^https:\/\//.test(d.sourceUrl || "") && d.verifiedOn);
+  const rows = (data[field] || []).flatMap(row => {
+    const decision = decisions.find(d => fold(d.name) === fold(row.name) || (d.id && d.id === row.id));
+    return decision ? [{...row, ballotDecision: decision}] : [];
+  }).sort((a,b) => (a.ballotDecision.displayOrder ?? 1000)-(b.ballotDecision.displayOrder ?? 1000)
+    || Number(/independent|non.partisan/i.test(a.affiliation || a.party || a.name || ""))-Number(/independent|non.partisan/i.test(b.affiliation || b.party || b.name || ""))
+    || (b.outgoingSeats || 0)-(a.outgoingSeats || 0));
+  return {...data, [field]: rows, ballotStatus: rows.length ? "confirmed" : "awaiting_official_ballot"};
 }
 const italyConstituenciesCache = {};
 const italyPartiesCache = {};
@@ -7511,7 +7534,7 @@ function italyPartyRowHtml(p) {
 function renderItalyCandidateList() {
   const el = document.getElementById("italy-candidate-list");
   if (!el) return;
-  el.innerHTML = `<h3>Party Leaders</h3><p class="hint">Loading…</p>`;
+  el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
   Promise.all([
     fetchStaticJsonCached("italy_parties.json", italyPartiesCache).catch(() => ({ parties: [] })),
     fetch(staticDataUrl("italy_polls.json")).then((r) => r.json()).catch(() => null),
@@ -7521,8 +7544,8 @@ function renderItalyCandidateList() {
     const polled = polls && polls.averaged ? polls.averaged.map((a) => byAbbr[a.party]).filter(Boolean) : (partiesData.parties || []);
     const colors = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p.color]));
     el.innerHTML = `
-      <h3>Party Leaders</h3>
-      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(italyPartyRowHtml).join("")}</div>` : `<p class="hint">Party list unavailable.</p>`}
+      <h3>Nationwide Results</h3>
+      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(italyPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
       <div id="italy-polling-block" class="country-polling-block"></div>
     `;
     loadCountryPollingBlock("italy-polling-block", "/api/italy/polling", "/polls/italy", "Polling Average", (c) => colors[c.name] || c.color || NO_RESULT_COLOR);
@@ -7720,7 +7743,7 @@ function polandPartyRowHtml(p) {
 function renderPolandCandidateList() {
   const el = document.getElementById("poland-candidate-list");
   if (!el) return;
-  el.innerHTML = `<h3>Party Leaders</h3><p class="hint">Loading…</p>`;
+  el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
   Promise.all([
     fetchStaticJsonCached("poland_parties.json", polandPartiesCache).catch(() => ({ parties: [] })),
     fetch(staticDataUrl("poland_polls.json")).then((r) => r.json()).catch(() => null),
@@ -7730,8 +7753,8 @@ function renderPolandCandidateList() {
     const polled = polls && polls.averaged ? polls.averaged.map((a) => byAbbr[a.party]).filter(Boolean) : (partiesData.parties || []);
     const colors = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p.color]));
     el.innerHTML = `
-      <h3>Party Leaders</h3>
-      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(polandPartyRowHtml).join("")}</div>` : `<p class="hint">Party list unavailable.</p>`}
+      <h3>Nationwide Results</h3>
+      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(polandPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
       <div id="poland-polling-block" class="country-polling-block"></div>
     `;
     loadCountryPollingBlock("poland-polling-block", "/api/poland/polling", "/polls/poland", "Polling Average", (c) => colors[c.name] || c.color || NO_RESULT_COLOR);
@@ -7939,7 +7962,7 @@ function estoniaPartyRowHtml(p) {
 function renderEstoniaCandidateList() {
   const el = document.getElementById("estonia-candidate-list");
   if (!el) return;
-  el.innerHTML = `<h3>Party Leaders</h3><p class="hint">Loading…</p>`;
+  el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
   Promise.all([
     fetchStaticJsonCached("estonia_parties.json", estoniaPartiesCache).catch(() => ({ parties: [] })),
     fetch(staticDataUrl("estonia_polls.json")).then((r) => r.json()).catch(() => null),
@@ -7949,8 +7972,8 @@ function renderEstoniaCandidateList() {
     const polled = polls && polls.averaged ? polls.averaged.map((a) => byAbbr[a.party]).filter(Boolean) : (partiesData.parties || []);
     const colors = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p.color]));
     el.innerHTML = `
-      <h3>Party Leaders</h3>
-      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(estoniaPartyRowHtml).join("")}</div>` : `<p class="hint">Party list unavailable.</p>`}
+      <h3>Nationwide Results</h3>
+      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(estoniaPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
       <div id="estonia-polling-block" class="country-polling-block"></div>
     `;
     loadCountryPollingBlock("estonia-polling-block", "/api/estonia/polling", "/polls/estonia", "Polling Average", (c) => colors[c.name] || c.color || NO_RESULT_COLOR);
@@ -8147,7 +8170,7 @@ function slovakiaPartyRowHtml(p) {
 function renderSlovakiaCandidateList() {
   const el = document.getElementById("slovakia-candidate-list");
   if (!el) return;
-  el.innerHTML = `<h3>Party Leaders</h3><p class="hint">Loading…</p>`;
+  el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
   Promise.all([
     fetchStaticJsonCached("slovakia_parties.json", slovakiaPartiesCache).catch(() => ({ parties: [] })),
     fetch(staticDataUrl("slovakia_polls.json")).then((r) => r.json()).catch(() => null),
@@ -8157,8 +8180,8 @@ function renderSlovakiaCandidateList() {
     const polled = polls && polls.averaged ? polls.averaged.map((a) => byAbbr[a.party]).filter(Boolean) : (partiesData.parties || []);
     const colors = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p.color]));
     el.innerHTML = `
-      <h3>Party Leaders</h3>
-      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(slovakiaPartyRowHtml).join("")}</div>` : `<p class="hint">Party list unavailable.</p>`}
+      <h3>Nationwide Results</h3>
+      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(slovakiaPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
       <div id="slovakia-polling-block" class="country-polling-block"></div>
     `;
     loadCountryPollingBlock("slovakia-polling-block", "/api/slovakia/polling", "/polls/slovakia", "Polling Average", (c) => colors[c.name] || c.color || NO_RESULT_COLOR);
@@ -8356,13 +8379,13 @@ function andorraPartyRowHtml(p) {
 function renderAndorraCandidateList() {
   const el = document.getElementById("andorra-candidate-list");
   if (!el) return;
-  el.innerHTML = `<h3>Party Leaders</h3><p class="hint">Loading…</p>`;
+  el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
   fetchStaticJsonCached("andorra_parties.json", andorraPartiesCache).catch(() => ({ parties: [] })).then((partiesData) => {
     if (mode !== "country" || activeCountryMap !== "andorra") return;
     const parties = partiesData.parties || [];
     el.innerHTML = `
-      <h3>Party Leaders</h3>
-      ${parties.length ? `<div class="candidate-list-scroll">${parties.map(andorraPartyRowHtml).join("")}</div>` : `<p class="hint">Party list unavailable.</p>`}
+      <h3>Nationwide Results</h3>
+      ${parties.length ? `<div class="candidate-list-scroll">${parties.map(andorraPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
     `;
   });
 }
@@ -8558,13 +8581,13 @@ function sloveniaCandidateRowHtml(c) {
 function renderSloveniaCandidateList() {
   const el = document.getElementById("slovenia-candidate-list");
   if (!el) return;
-  el.innerHTML = `<h3>Presidential Candidates</h3><p class="hint">Loading…</p>`;
+  el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
   fetchStaticJsonCached("slovenia_candidates.json", sloveniaCandidatesCache).catch(() => ({ candidates: [] })).then((data) => {
     if (mode !== "country" || activeCountryMap !== "slovenia") return;
     const candidates = data.candidates || [];
     el.innerHTML = `
-      <h3>Presidential Candidates</h3>
-      ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(sloveniaCandidateRowHtml).join("")}</div>` : `<p class="hint">Candidate list unavailable.</p>`}
+      <h3>Nationwide Results</h3>
+      ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(sloveniaCandidateRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
     `;
   });
 }
@@ -8761,13 +8784,13 @@ function mongoliaCandidateRowHtml(c) {
 function renderMongoliaCandidateList() {
   const el = document.getElementById("mongolia-candidate-list");
   if (!el) return;
-  el.innerHTML = `<h3>Presidential Candidates</h3><p class="hint">Loading…</p>`;
+  el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
   fetchStaticJsonCached("mongolia_candidates.json", mongoliaCandidatesCache).catch(() => ({ candidates: [] })).then((data) => {
     if (mode !== "country" || activeCountryMap !== "mongolia") return;
     const candidates = data.candidates || [];
     el.innerHTML = `
-      <h3>Presidential Candidates</h3>
-      ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(mongoliaCandidateRowHtml).join("")}</div>` : `<p class="hint">Candidate list unavailable.</p>`}
+      <h3>Nationwide Results</h3>
+      ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(mongoliaCandidateRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
     `;
   });
 }
@@ -8947,16 +8970,16 @@ function renderLegislativeSidebar(ev) {
   const el = document.getElementById("legislative-candidate-list");
   if (!el) return;
   if (ev.noParties) {
-    el.innerHTML = `<h3>${ev.parent ? "Legislative Assembly" : "Council Membership"}</h3>${legislativeTierPanelHtml(ev)}${ev.geography.note && ev.parent ? `<p class="hint">${ev.geography.note}</p>` : ""}`;
+    el.innerHTML = '<h3>Nationwide Results</h3><p class="hint">Official ballot not confirmed.</p>';
     return;
   }
-  el.innerHTML = `<h3>Party Leaders</h3><p class="hint">Loading…</p>`;
+  el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
   fetchStaticJsonCached(`leg_${ev.key}_parties.json`, legCache(`parties:${ev.key}`)).catch(() => ({ parties: [] })).then((data) => {
     if (mode !== "country" || activeCountryMap !== ev.key) return;
     const parties = data.parties || [];
     el.innerHTML = `
-      <h3>Party Leaders</h3>
-      ${parties.length ? `<div class="candidate-list-scroll">${parties.map(legislativePartyRowHtml).join("")}</div>` : `<p class="hint">Party list unavailable.</p>`}
+      <h3>Nationwide Results</h3>
+      ${parties.length ? `<div class="candidate-list-scroll">${parties.map(legislativePartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
       ${countedBarHtml(0, `No votes counted yet — ${ev.dateNote}`)}
       ${ev.polls ? `<div id="legislative-polling-block" class="country-polling-block"></div>` : ""}
     `;
@@ -9143,15 +9166,15 @@ function presidentialCandidateRowHtml(c) {
 function renderPresidentialSidebar(ev) {
   const el = document.getElementById("presidential-candidate-list");
   if (!el) return;
-  el.innerHTML = `<h3>Presidential Candidates</h3><p class="hint">Loading…</p>`;
+  el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
   fetchStaticJsonCached(`pres_${ev.key}_candidates.json`, presCache(`candidates:${ev.key}`)).catch(() => ({ candidates: [] })).then((data) => {
     if (mode !== "country" || activeCountryMap !== ev.key) return;
     const candidates = data.candidates || [];
     el.innerHTML = `
-      <h3>Presidential Candidates</h3>
+      <h3>Nationwide Results</h3>
       ${candidates.length
         ? `<div class="candidate-list-scroll">${candidates.map(presidentialCandidateRowHtml).join("")}</div>`
-        : `<p class="hint">No candidate has been named by a source yet.</p>`}
+        : `<p class="hint">Official ballot not confirmed.</p>`}
       ${countedBarHtml(0, `No votes counted yet — ${presidentialDateNote(ev)}`)}
     `;
   });
@@ -9314,14 +9337,14 @@ function renderCombinedSidebar(ev) {
   const generation = combinedGeneration;
   const office = combinedOfficeOf(ev);
   const stale = () => generation !== combinedGeneration || mode !== "country" || activeCountryMap !== ev.key;
-  el.innerHTML = `<h3>Presidential Candidates</h3><p class="hint">Loading…</p>`;
+  el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
   const file = office.candidates ? `com_${ev.key}_president_candidates.json` : null;
   (file ? fetchStaticJsonCached(file, combCache(`candidates:${ev.key}`)).catch(() => ({ candidates: [] })) : Promise.resolve({ candidates: [] })).then((data) => {
     if (stale()) return;
     const candidates = data.candidates || [];
     el.innerHTML = `
-      <h3>Presidential Candidates</h3>
-      ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(presidentialCandidateRowHtml).join("")}</div>` : `<p class="hint">No candidate has been named by a source yet.</p>`}
+      <h3>Nationwide Results</h3>
+      ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(presidentialCandidateRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
       ${countedBarHtml(0, `No votes counted yet — ${office.dateNote}`)}
       <p class="hint">Overseas voters: ${office.overseas}</p>
     `;
@@ -9961,13 +9984,13 @@ function switzerlandPartyRowHtml(p) {
 function renderSwitzerlandCandidateList() {
   const el = document.getElementById("switzerland-candidate-list");
   if (!el) return;
-  el.innerHTML = `<h3>Party Leaders</h3><p class="hint">Loading…</p>`;
+  el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
   fetchStaticJsonCached("switzerland_parties.json", switzerlandPartiesCache).catch(() => ({ parties: [] })).then((partiesData) => {
     if (mode !== "country" || activeCountryMap !== "switzerland") return;
     const parties = partiesData.parties || [];
     el.innerHTML = `
-      <h3>Party Leaders</h3>
-      ${parties.length ? `<div class="candidate-list-scroll">${parties.map(switzerlandPartyRowHtml).join("")}</div>` : `<p class="hint">Party list unavailable.</p>`}
+      <h3>Nationwide Results</h3>
+      ${parties.length ? `<div class="candidate-list-scroll">${parties.map(switzerlandPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
     `;
   });
 }
@@ -10241,11 +10264,11 @@ function renderElsalvadorSidebar() {
       const g = elsalvadorDepartmentsGeojson;
       const total = g ? g.features.reduce((n, f) => n + (f.properties.seats || 0), 0) + ((g.overseas && g.overseas.seats) || 0) : null;
       body = `
-        ${polled.length ? `<div class="candidate-list-scroll">${polled.map(elsalvadorPartyRowHtml).join("")}</div>` : `<p class="hint">Party list unavailable.</p>`}`;
+        ${polled.length ? `<div class="candidate-list-scroll">${polled.map(elsalvadorPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}`;
     } else {
       const candidates = candData.candidates || [];
       body = `
-        ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(elsalvadorCandidateRowHtml).join("")}</div>` : `<p class="hint">Candidate list unavailable.</p>`}`;
+        ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(elsalvadorCandidateRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}`;
     }
     el.innerHTML = `<h3>${title}</h3>${body}<div id="elsalvador-polling-block" class="country-polling-block"></div>`;
     loadCountryPollingBlock("elsalvador-polling-block", `/api/elsalvador/polling/${legislative ? "legislative" : "president"}`,
@@ -11042,8 +11065,8 @@ function renderSpainNationalSummary() {
     const out = spainOutgoing;
     const rows = out ? out.parties.map((p) => spainPartyRowHtml(p, out.totalSeats)).join("") : "";
     el.innerHTML = `
-      <h3>Party Leaders</h3>
-      ${out ? `<div class="candidate-list-scroll">${rows}</div>` : '<p class="hint">Party list unavailable.</p>'}
+      <h3>Nationwide Results</h3>
+      ${out ? `<div class="candidate-list-scroll">${rows}</div>` : '<p class="hint">Official ballot not confirmed.</p>'}
       ${countedBarHtml(0, `No votes counted yet — Election Day: ${SPAIN_ELECTION_DATE}`)}
       <div id="spain-polling-block" class="country-polling-block"></div>
     `;
@@ -13138,8 +13161,7 @@ function renderAustraliaSidebar() {
     votes: firstPrefs.get(id)?.votes ?? null,
     pct: firstPrefs.get(id)?.pct ?? null,
   })).filter(p => !hasResults || (p.votes || 0) > 0 || (p.seats || 0) > 0 || seatChanges?.get(p.id)).sort((a, b) =>
-    (australiaCode === "VIC" && hasResults ? ausVoteOrder(a, b)
-      : (b.seats ?? previousSeats[b.id] ?? 0) - (a.seats ?? previousSeats[a.id] ?? 0) || (b.votes || 0) - (a.votes || 0))
+    (b.seats ?? previousSeats[b.id] ?? 0) - (a.seats ?? previousSeats[a.id] ?? 0) || (b.votes || 0) - (a.votes || 0)
     || a.name.localeCompare(b.name));
   const ownProjection = australiaCode === "VIC" ? res.nationalProjection : null;
   const largest = ownProjection?.largestParty ? parties.find(p=>p.id===ownProjection.largestParty) : e.final ? parliamentLargestParty(parties) : null;
@@ -13686,7 +13708,7 @@ function renderHungaryNationalSummary() {
   if (!el) return;
   const rows = HUNGARY_PARTY_ORDER.map(hungaryPartyRowHtml).join("");
   const reportingLine = `${reportingBarHtml(1)}<div class="reporting">100% reporting — FINAL</div>`;
-  el.innerHTML = `<h3>National Results</h3>${rows}${reportingLine}`;
+  el.innerHTML = `<h3>Nationwide Results</h3>${rows}${reportingLine}`;
 }
 
 // Right-sidebar "Constituency Results" panel -- every real candidate (see
@@ -14437,7 +14459,7 @@ function renderThailandNationalSummary() {
   if (!el || !thailandNationalResults) return;
   const rows = thailandNationalResults.parties.map(thailandPartyRowHtml).join("");
   const reportingLine = parliamentStatusLineHtml(thailandNationalResults);
-  el.innerHTML = `<h3>National Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
+  el.innerHTML = `<h3>Nationwide Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
 }
 
 function renderThailandSilhouette() {
@@ -14966,7 +14988,7 @@ function renderNepalNationalSummary() {
   if (!el || !nepalNationalResults) return;
   const rows = nepalNationalResults.parties.map(nepalPartyRowHtml).join("");
   const reportingLine = parliamentStatusLineHtml(nepalNationalResults);
-  el.innerHTML = `<h3>National Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
+  el.innerHTML = `<h3>Nationwide Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
 }
 
 // 110-dot grid for the real nationwide PR seats -- same
@@ -16472,7 +16494,7 @@ function renderMaltaNationalSummary() {
     .map((p) => maltaPartyNationalRowHtml(p, p === largest))
     .join("");
   const reportingLine = parliamentStatusLineHtml(maltaNationalResults);
-  el.innerHTML = `<h3>National Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
+  el.innerHTML = `<h3>Nationwide Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
 }
 
 function renderMaltaSilhouette() {
@@ -17197,7 +17219,7 @@ function renderDenmarkNationalSummary() {
     .map((p) => denmarkPartyNationalRowHtml(p, p === largest))
     .join("");
   const reportingLine = parliamentStatusLineHtml(denmarkNationalResults);
-  el.innerHTML = `<h3>National Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
+  el.innerHTML = `<h3>Nationwide Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
 }
 
 function renderDenmarkSilhouette() {
@@ -18502,7 +18524,7 @@ function renderFaroeNationalSummary() {
     .map((p) => faroePartyNationalRowHtml(p, p === largest))
     .join("");
   const reportingLine = parliamentStatusLineHtml(faroeNationalResults);
-  el.innerHTML = `<h3>National Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
+  el.innerHTML = `<h3>Nationwide Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
 }
 
 function renderFaroeSilhouette() {
@@ -19198,7 +19220,7 @@ function renderJapanNationalSummary() {
   if (!el || !japanNationalResults) return;
   const rows = japanNationalResults.parties.map(japanPartyRowHtml).join("");
   const reportingLine = parliamentStatusLineHtml(japanNationalResults);
-  el.innerHTML = `<h3>National Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
+  el.innerHTML = `<h3>Nationwide Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
 }
 
 function renderJapanSilhouette() {
@@ -19890,7 +19912,7 @@ function renderIcelandNationalSummary() {
   const yesRow = icelandResultRowHtml("Yes", "YES", n.yesVotes, n.yesPct, n.result === "YES");
   const noRow = icelandResultRowHtml("No", "NO", n.noVotes, n.noPct, n.result === "NO");
   el.innerHTML = `
-    <h3>National Results</h3>
+    <h3>Nationwide Results</h3>
     <p class="hint">"${n.question}"</p>
     <p class="hint">2026 Icelandic EU Membership Negotiations Referendum &middot; Held ${ICELAND_ELECTION_DATE}</p>
     ${yesRow}${noRow}
@@ -21380,7 +21402,7 @@ function renderBarbadosNationalSummary() {
   if (!el) return;
   const rows = BARBADOS_PARTY_ORDER.map(barbadosPartyRowHtml).join("");
   const reportingLine = `${reportingBarHtml(1)}<div class="reporting">100% reporting — FINAL</div>`;
-  el.innerHTML = `<h3>National Results</h3>${rows}${reportingLine}`;
+  el.innerHTML = `<h3>Nationwide Results</h3>${rows}${reportingLine}`;
 }
 
 let barbadosGeojson = null;
@@ -23979,7 +24001,7 @@ const MOROCCO_FLAG_HTML = `<img src="/static/images/flags/morocco.svg" alt="" cl
 // happen -- all 12 real regions are parsed, see build_morocco_election_
 // results.py's own build_region_results_json) -- the real per-region
 // fill is moroccoRegionColor below, using each real region's own real
-// leading party (by real total seats, see that same builder). Before
+// leading party (by reported regional-list votes). Before
 // 2026-10-07 this was a flat STATUS_COLORS.UPCOMING fill for every
 // region regardless of mode (no real per-region breakdown existed yet
 // anywhere this app could find -- see morocco_client.py's own module
@@ -23999,15 +24021,28 @@ function moroccoRegionResult(regionId) {
 }
 function moroccoRegionColor(regionId) {
   const result = moroccoRegionResult(regionId);
-  if (!result || !result.leadingParty) return MOROCCO_REGION_UPCOMING_COLOR;
-  const party = result.parties.find((p) => p.name === result.leadingParty);
-  return (party && party.color) || MOROCCO_PARTY_FALLBACK_COLOR;
+  // Regional-list ballots are a separate count from local-list ballots.
+  return parliamentaryVoteColor(result?.parties || [], "regionalVotes");
+}
+function parliamentaryVoteColor(parties, votesKey = "votes") {
+  if (countyColorMode === "VOTES_LEFT") return NO_RESULT_COLOR;
+  // Missing entries stay unknown; shade the reported vote, as during a live
+  // count. An unreported minor list must not erase every reported party.
+  const ranked = parties.filter(p => Number.isFinite(p[votesKey]) && p[votesKey] >= 0).sort((a,b) => b[votesKey]-a[votesKey]);
+  if (!ranked.length) return NO_RESULT_COLOR;
+  const total = ranked.reduce((sum,p) => sum+p[votesKey],0);
+  if (!total || ranked[0][votesKey] === (ranked[1]?.[votesKey] ?? -1)) return NO_RESULT_COLOR;
+  const color = ranked[0].color || NO_RESULT_COLOR;
+  return countyColorMode === "RAW" ? color : marginTintCss(hexToRgb(color), (ranked[0][votesKey]-(ranked[1]?.[votesKey] || 0))/total);
 }
 // Same two-<span> .candidate-row shape as every other country's own
 // candidate row in this app.
-function moroccoRegionPartyRowHtml(p) {
-  const seats = p.totalSeats != null ? `${p.totalSeats} seat(s)` : "—";
-  return `<div class="candidate-row"><span>${p.name} (${p.abbrev})</span><span>${seats}</span></div>`;
+function moroccoRegionPartyRowHtml(p, totalVotes = null) {
+  const party = moroccoResults?.parties.find(party => party.abbrev === p.abbrev) || p;
+  return parliamentPartyRowHtml({color:p.color, photoHtml:partyLeaderPhotosHtml(party,p.color),
+    label:candidateLabelWithParty(party.leader || p.name,p.abbrev), votes:p.regionalVotes,
+    pct:totalVotes > 0 && p.regionalVotes != null ? 100*p.regionalVotes/totalVotes : null,
+    seatsText:p.totalSeats != null ? parliamentSeatsPhrase(p.totalSeats) : ""});
 }
 
 let moroccoResults = null;
@@ -24076,6 +24111,8 @@ function renderMoroccoSilhouette() {
 }
 
 function renderMoroccoRegions(geojson) {
+  moroccoLayer.selectAll(".seat-dots-layer").remove();
+  moroccoLayer.selectAll("path.morocco-constituency-path, defs").remove();
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
@@ -24104,10 +24141,10 @@ function renderMoroccoRegions(geojson) {
       const props = d.properties;
       const result = moroccoRegionResult(d.id);
       const resultHtml = result && result.parties.length
-        ? result.parties.slice(0, 3).map(moroccoRegionPartyRowHtml).join("") +
+        ? result.parties.slice(0, 3).map(p => moroccoRegionPartyRowHtml(p, result.parties.reduce((sum, party) => sum + (party.regionalVotes || 0), 0))).join("") +
           (result.parties.length > 3 ? `<div class="tooltip-more">+${result.parties.length - 3} more</div>` : "")
         : `<div class="tooltip-candidate">No real result available</div>`;
-      tooltip.innerHTML = `<strong>${props.name}</strong><div class="tooltip-candidate">Capital: ${props.capital}</div>${resultHtml}<div class="tooltip-more">Click for region info</div>`;
+      tooltip.innerHTML = `<strong>${props.name}</strong>${resultHtml}`;
     })
     .on("mouseleave", () => {
       tooltip.style.display = "none";
@@ -24116,40 +24153,22 @@ function renderMoroccoRegions(geojson) {
       zoomIntoMoroccoRegion(d.id);
     });
   paths.exit().remove();
+  moroccoPanelPlacement = {projection, features: geojson.features, width, height};
+  placeMoroccoSeatsPanel();
 }
 
 function zoomIntoMoroccoRegion(regionId) {
   if (mode !== "country" || activeCountryMap !== "morocco" || moroccoView !== "regions") return;
-  resetZoom();
-  const node = moroccoLayer.selectAll("path.morocco-region-path").filter((d) => d.id === regionId).node();
-  if (!node) {
-    enterMoroccoRegionDetail(regionId);
-    return;
-  }
-  const { width, height } = dims();
-  const bbox = node.getBBox();
-  const padding = 0.85;
-  const scale = Math.min(10, Math.min((width * padding) / bbox.width, (height * padding) / bbox.height));
-  const tx = width / 2 - scale * (bbox.x + bbox.width / 2);
-  const ty = height / 2 - scale * (bbox.y + bbox.height / 2);
-
-  moroccoLayer.selectAll("path.morocco-region-path")
-    .transition()
-    .duration(ZOOM_DURATION)
-    .attr("opacity", (d) => (d.id === regionId ? 1 : 0));
-
-  moroccoLayer
-    .transition()
-    .duration(ZOOM_DURATION)
-    .attr("transform", `translate(${tx},${ty}) scale(${scale})`)
-    .on("end", () => enterMoroccoRegionDetail(regionId));
+  moroccoLayer.selectAll("*").interrupt();
+  moroccoLayer.interrupt().attr("transform", null);
+  return enterMoroccoRegionDetail(regionId);
 }
 
 // The 92 local-list constituencies (305 of the 395 seats), drawn on real
 // province/prefecture boundaries. 65 constituencies have a polygon of their
 // own; the other 27 share one of 10 prefecture/province polygons (e.g.
-// Casablanca's 8), so a polygon's fill is the party with the most local
-// seats across all constituencies it hosts and its tooltip/side panel list
+// Casablanca's 8), so a polygon's fill follows the local vote margin
+// across all constituencies it hosts and its tooltip/side panel list
 // each constituency separately. See ingestion/morocco_constituencies.py.
 let moroccoConstituencyGeojson = null;
 function fetchMoroccoConstituencyGeojson() {
@@ -24170,48 +24189,41 @@ function moroccoPolygonConstituencies(props) {
 }
 
 function moroccoPolygonColor(props) {
-  // Party with the most local-list seats across the polygon's
-  // constituencies; seat ties (common with 3-seat lists, 1-1-1) are broken
-  // by votes, same ranking as the region-level leader. Grey only if seats
-  // AND votes are both level.
+  // The local-list vote margin, aggregating only constituencies actually
+  // hosted by this polygon. Parties winning no seats still count as votes.
   const constituencies = moroccoPolygonConstituencies(props);
   const byParty = new Map();
   constituencies.forEach((c) => {
     c.parties.forEach((p) => {
-      if (!p.seats) return;
       const entry = byParty.get(p.name) || { color: p.color, seats: 0, votes: 0 };
       entry.seats += p.seats;
-      entry.votes += p.votes || 0;
+      entry.votes = entry.votes == null || p.votes == null ? null : entry.votes + p.votes;
       byParty.set(p.name, entry);
     });
   });
-  const ranked = [...byParty.values()].sort((a, b) => b.seats - a.seats || b.votes - a.votes);
-  if (!ranked.length) return MOROCCO_REGION_UPCOMING_COLOR;
-  if (ranked.length > 1 && ranked[0].seats === ranked[1].seats && ranked[0].votes === ranked[1].votes) {
-    return MOROCCO_CONSTITUENCY_TIED_COLOR;
-  }
-  return ranked[0].color || MOROCCO_PARTY_FALLBACK_COLOR;
+  return parliamentaryVoteColor([...byParty.values()]);
 }
 
-function moroccoConstituencyPartyRowHtml(p) {
-  const votes = p.votes != null ? `${p.votes.toLocaleString()} votes` : "";
-  const seats = p.seats ? `${p.seats} seat${p.seats === 1 ? "" : "s"}` : "no seat";
-  return `<div class="candidate-row"><span><span class="candidate-photo" style="background:${p.color}; display:inline-block;"></span>${p.name} (${p.abbrev})</span><span>${seats}${votes ? ` &middot; ${votes}` : ""}</span></div>`;
+function moroccoConstituencyPartyRowHtml(p, totalVotes = null) {
+  const party = moroccoResults?.parties.find(party => party.abbrev === p.abbrev) || p;
+  return parliamentPartyRowHtml({color:p.color, photoHtml:partyLeaderPhotosHtml(party,p.color),
+    label:candidateLabelWithParty(party.leader || p.name,p.abbrev), votes:p.votes,
+    pct:totalVotes > 0 && p.votes != null ? 100*p.votes/totalVotes : null,
+    seatsText:p.seats != null ? parliamentSeatsPhrase(p.seats) : ""});
 }
 
 function moroccoConstituencyTooltipHtml(props) {
   const constituencies = moroccoPolygonConstituencies(props);
   if (!constituencies.length) return `<strong>${props.name}</strong><div class="tooltip-candidate">No result available</div>`;
   const blocks = constituencies.slice(0, 3).map((c) => {
-    const shown = c.parties.filter((p) => p.seats).slice(0, 3);
+    const shown = c.parties.slice().sort((a,b) => b.seats-a.seats).slice(0, 3);
     const rows = shown
-      .map((p) => `<div class="tooltip-candidate"><span class="candidate-photo" style="background:${p.color}; display:inline-block;"></span>${p.abbrev}: ${p.seats} seat${p.seats === 1 ? "" : "s"}${p.votes != null ? ` — ${p.votes.toLocaleString()} votes` : ""}</div>`)
+      .map(p => moroccoConstituencyPartyRowHtml(p,c.totalVotes))
       .join("");
-    const turnout = c.turnoutPct != null ? `<div class="hint">Turnout: ${c.turnoutPct.toFixed(2)}%</div>` : "";
-    return `<strong>${c.name}</strong> <span class="hint">(${c.seats} seats)</span>${rows}${turnout}`;
+    return `<strong>${c.name}</strong> <span class="hint">(${c.seats} seats)</span>${rows}`;
   });
   const more = constituencies.length > 3 ? `<div class="tooltip-more">+${constituencies.length - 3} more constituencies</div>` : "";
-  return `${blocks.join("<br>")}${more}<div class="tooltip-more">Click for constituency results</div>`;
+  return `${blocks.join("<br>")}${more}`;
 }
 
 function renderMoroccoConstituencyInfo(props, regionFeature) {
@@ -24220,7 +24232,7 @@ function renderMoroccoConstituencyInfo(props, regionFeature) {
   const constituencies = moroccoPolygonConstituencies(props);
   const sections = constituencies
     .map((c) => {
-      const rows = c.parties.map(moroccoConstituencyPartyRowHtml).join("");
+      const rows = c.parties.slice().sort((a,b) => b.seats-a.seats).map(p => moroccoConstituencyPartyRowHtml(p,c.totalVotes)).join("");
       const turnout = c.turnoutPct != null ? `Turnout ${c.turnoutPct.toFixed(2)}%` : "";
       const total = c.totalVotes ? `${c.totalVotes.toLocaleString()} votes counted` : "";
       return `<h4>${c.name} <span class="hint">(${c.seats} local-list seats)</span></h4>
@@ -24249,10 +24261,13 @@ function renderMoroccoConstituencyInfo(props, regionFeature) {
 
 function renderMoroccoConstituencyPolygons(regionFeature, regionPath) {
   fetchMoroccoConstituencyGeojson().then((geojson) => {
-    if (moroccoView !== "region-detail" || currentMoroccoRegionId !== regionFeature.id) return;
+    if (!countryViewCurrent("morocco") || moroccoView !== "region-detail" || currentMoroccoRegionId !== regionFeature.id) return;
     const features = geojson.features.filter((f) => f.properties.regionId === regionFeature.id);
     if (!features.length) return;
     moroccoLayer.selectAll("path.morocco-constituency-path").remove();
+    moroccoLayer.selectAll("defs").remove();
+    moroccoLayer.append("defs").append("clipPath").attr("id", "morocco-region-clip")
+      .append("path").attr("d", regionPath(regionFeature));
     // The region outline becomes a neutral backdrop under the constituency
     // polygons (any hairline gap between them shows grey, not a party colour).
     moroccoLayer.selectAll("path.morocco-region-path").attr("fill", NO_RESULT_COLOR);
@@ -24262,6 +24277,7 @@ function renderMoroccoConstituencyPolygons(regionFeature, regionPath) {
       .enter()
       .append("path")
       .attr("class", "morocco-constituency-path")
+      .attr("clip-path", "url(#morocco-region-clip)")
       .attr("d", regionPath)
       .attr("fill", (d) => moroccoPolygonColor(d.properties))
       .on("mousemove", (event, d) => {
@@ -24280,6 +24296,9 @@ function renderMoroccoConstituencyPolygons(regionFeature, regionPath) {
 }
 
 function renderMoroccoRegionDetail(regionId) {
+  // Discard dots anchored to the previous projection before changing paths.
+  // The shared seat renderer redraws them against the new constituency paths.
+  moroccoLayer.selectAll(".seat-dots-layer").remove();
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
@@ -24288,6 +24307,7 @@ function renderMoroccoRegionDetail(regionId) {
   moroccoLayer.interrupt().attr("transform", null);
 
   fetchMoroccoGeojson().then((geojson) => {
+    if (!countryViewCurrent("morocco") || moroccoView !== "region-detail" || currentMoroccoRegionId !== regionId) return;
     const feature = geojson.features.find((f) => f.id === regionId);
     if (!feature) return;
     const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -24308,7 +24328,7 @@ function renderMoroccoRegionDetail(regionId) {
         tooltip.style.display = "block";
         tooltip.style.left = `${event.pageX + 12}px`;
         tooltip.style.top = `${event.pageY + 12}px`;
-        tooltip.innerHTML = `<strong>${feature.properties.name}</strong><div class="tooltip-candidate">Capital: ${feature.properties.capital}</div>`;
+        tooltip.innerHTML = `<strong>${feature.properties.name}</strong>`;
       })
       .on("mouseleave", () => {
         tooltip.style.display = "none";
@@ -24336,17 +24356,12 @@ function renderMoroccoRegionInfo(feature) {
   const el = document.getElementById("morocco-candidate-list");
   if (!el) return;
   const props = feature.properties;
-  const population = props.population != null ? props.population.toLocaleString() : "—";
   const result = moroccoRegionResult(feature.id);
   const resultHtml = result && result.parties.length
-    ? `<div class="candidate-list-scroll">${result.parties.map(moroccoRegionPartyRowHtml).join("")}</div>`
+    ? `<div class="candidate-list-scroll">${result.parties.slice().sort((a,b) => b.totalSeats-a.totalSeats).map(p => moroccoRegionPartyRowHtml(p,result.parties.reduce((sum,p)=>sum+(p.regionalVotes || 0),0))).join("")}</div>`
     : `<p class="hint">No real result available for this region yet.</p>`;
   el.innerHTML = `
     <h3>${props.name}</h3>
-    <div class="candidate-row"><span>Capital</span><span>${props.capital}</span></div>
-    <div class="candidate-row"><span>Population (2014 census)</span><span>${population}</span></div>
-    <p class="hint">This region's own real total seats (regional women-only list + local constituency seats combined):</p>
-    <p class="hint">Click a constituency on the map for its local-list result.</p>
     ${resultHtml}
     <p class="hint"><a href="#" id="morocco-back-to-summary-link">Back to national summary</a></p>
   `;
@@ -24360,7 +24375,10 @@ function renderMoroccoRegionInfo(feature) {
 }
 
 function enterMoroccoRegionDetail(regionId) {
+  moroccoView = "region-detail";
+  currentMoroccoRegionId = regionId;
   fetchMoroccoGeojson().then((geojson) => {
+    if (!countryViewCurrent("morocco") || moroccoView !== "region-detail" || currentMoroccoRegionId !== regionId) return;
     const feature = geojson.features.find((f) => f.id === regionId);
     if (!feature) return;
     moroccoView = "region-detail";
@@ -24370,7 +24388,7 @@ function enterMoroccoRegionDetail(regionId) {
     hideCountryResultsPanel();
     tooltip.style.display = "none";
     renderMoroccoRegionDetailPanel(feature);
-    renderMoroccoRegionInfo(feature);
+    showConstituencySummary("morocco", feature.properties.name, () => renderMoroccoRegionInfo(feature));
     resetCountySelectMode();
     renderMoroccoRegionDetail(regionId);
   });
@@ -24433,66 +24451,35 @@ function moroccoPartyRowHtml(party, isLeader, totalRegionalVotes = null) {
 function renderMoroccoNationalSummary() {
   const el = document.getElementById("morocco-candidate-list");
   if (!el || !moroccoResults) return;
-  const parties = moroccoResults.parties;
+  const parties = moroccoResults.parties.slice().sort((a,b) => (b.totalSeats ?? -1)-(a.totalSeats ?? -1));
   const anyDeclared = parties.some((p) => p.totalSeats != null);
   const totalRegionalVotes = parties.reduce((sum, party) => sum + (party.regionalVotes || 0), 0);
-  // Real parties with a real current leader/2021 seat (the top 11, see
-  // ingestion's own PARTY_2021_RESULTS) shown first and in full; the
-  // other real 17 parties (new/small 2026 formations with no real 2021
-  // presence) listed more compactly below rather than given the same
-  // full treatment -- same real "known incumbents vs. everyone else"
-  // tiering this app already uses elsewhere (e.g. Russia's own national
-  // summary).
-  const known = parties.filter((p) => p.lastElection2021 || p.leader);
-  const other = parties.filter((p) => !p.lastElection2021 && !p.leader);
-  const leader = anyDeclared
-    ? known.reduce((best, p) => ((p.totalSeats || 0) > (best.totalSeats || 0) ? p : best), known[0])
-    : null;
-  const knownRows = known.map((p) => moroccoPartyRowHtml(p, p === leader, totalRegionalVotes)).join("");
-  // Minor parties use the same regional ballot and vote denominator.
-  const otherRows = other
-    .map((p) => {
-      if (!anyDeclared || p.totalSeats == null) return `<div class="candidate-row"><span>${p.abbrev}</span><span></span></div>`;
-      return moroccoPartyRowHtml(p, false, totalRegionalVotes);
-    })
-    .join("");
-  const cand = moroccoResults.candidacy2026;
+  const leader = anyDeclared ? parliamentLargestParty(parties, p => p.totalSeats) : null;
+  const rows = parties.map(p => moroccoPartyRowHtml(p, p === leader, totalRegionalVotes)).join("");
   el.innerHTML = `
-    <h3>National Summary</h3>
-    <div class="candidate-list-scroll">${knownRows}${otherRows}</div>
-    <p class="hint">${cand.totalParties} real parties &middot; ${cand.totalLists.toLocaleString()} real candidate lists &middot; ${cand.totalCandidates.toLocaleString()} real candidates (${cand.femaleCandidates.toLocaleString()}, ${cand.femalePct.toFixed(2)}%, women) &middot; ${moroccoResults.electorate ? moroccoResults.electorate.toLocaleString() + " registered voters" : ""}</p>
+    <h3>Nationwide Results</h3>
+    <div class="candidate-list-scroll">${rows}</div>
   `;
 }
 
-// That real party's own real total seats once declared (see
-// ingestion/build_morocco_election_results.py's own module docstring),
-// one dot per real seat colored by that party's own real color -- same
-// national-seat-panel/corner-seat-panel dot-grid convention as Denmark/
-// Malta/Thailand/Nepal/Germany/Sweden's own equivalents (see that CSS
-// class's own comment in style.css). Pre-election (no party has a real
-// totalSeats yet), shows each real party's own real 2021 baseline seat
-// count instead of an empty grid -- same "current/outgoing composition"
-// fallback as renderGermanyPartylistSeats, since Morocco's own real 2021
-// election used the same real two-tier (local + regional women-only
-// list) electoral system this app is already tracking for 2026.
+// The 90 regional-list seats, distinct from the 305 local constituency
+// seats on the map. Never fill this tier with all 395 seats or old results.
 function renderMoroccoPartylistSeats() {
   const el = document.getElementById("morocco-partylist-seats-grid");
   if (!el || !moroccoResults) return;
   el.innerHTML = "";
   const legendEl = document.getElementById("morocco-partylist-seats-legend");
-  const parties = moroccoResults.parties;
-  const anyDeclared = parties.some((p) => p.totalSeats != null);
+  const parties = moroccoResults.parties.slice().sort((a,b) => (b.regionalSeats || 0)-(a.regionalSeats || 0));
+  const anyDeclared = parties.some((p) => p.regionalSeats != null);
   const seatsFor = (party) => {
-    if (party.totalSeats != null) return party.totalSeats;
-    if (anyDeclared) return 0;
-    return party.lastElection2021 ? party.lastElection2021.seats : 0;
+    return party.regionalSeats ?? 0;
   };
   parties.forEach((party) => {
     const seats = seatsFor(party);
     const color = party.color || MOROCCO_PARTY_FALLBACK_COLOR;
     const label = anyDeclared
       ? `${seats} seat${seats === 1 ? "" : "s"}`
-      : `${seats} 2021 seat${seats === 1 ? "" : "s"}`;
+      : "Allocation unavailable";
     for (let i = 0; i < seats; i++) {
       const dot = document.createElement("div");
       dot.className = "national-seat-dot";
@@ -24518,6 +24505,12 @@ function renderMoroccoPartylistSeats() {
       }))
     );
   }
+  placeMoroccoSeatsPanel();
+}
+
+let moroccoPanelPlacement = null;
+function placeMoroccoSeatsPanel() {
+  if (moroccoView === "regions") placeSeatsPanelBestFit("morocco-partylist-seats-panel", "morocco-partylist-seats-grid", moroccoPanelPlacement, [10,15,20,25], {preferRight:true});
 }
 
 function renderMoroccoTopMap() {
@@ -24536,6 +24529,7 @@ function renderMoroccoTopSidebar() {
 }
 
 function backToMoroccoRegionMap() {
+  clearConstituencySummary("morocco");
   moroccoView = "regions";
   currentMoroccoRegionId = null;
   appLayout.classList.remove("morocco-region-selected");
@@ -24553,6 +24547,7 @@ let moroccoView = "regions"; // "regions" | "region-detail"
 let currentMoroccoRegionId = null;
 
 function enterMoroccoFromWorld() {
+  clearConstituencySummary("morocco");
   prepareCountryMapEntry();
   resetZoom();
   hideCountryResultsPanel();
@@ -24702,12 +24697,9 @@ function algeriaSeatMargin(c) {
 
 function algeriaWilayaColor(wilayaId) {
   const c = algeriaConstituencyForWilaya(wilayaId);
-  if (!c || !c.partySeats.length) return NO_RESULT_COLOR;
-  const margin = algeriaSeatMargin(c);
-  if (margin === 0) return ALGERIA_DIASPORA_TIED_COLOR;
-  const base = hexToRgb(c.partySeats[0].color || ALGERIA_DEFAULT_COLOR);
-  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  // Seats alone do not establish a vote leader. Keep units with no party-vote
+  // breakdown neutral; their real elected seats remain on the map and card.
+  return parliamentaryVoteColor(c?.partyVotes || c?.partySeats || []);
 }
 
 function algeriaPartySeatRowsHtml(c, limit) {
@@ -24850,8 +24842,7 @@ function algeriaConstituencyHtml(c) {
     <div class="candidate-row"><span>Invalid or blank</span><span>${fmt(invalid)}</span></div>`;
   return `
     <div class="candidate-list-scroll">${rows}</div>
-    ${voteRows}
-    <p class="hint">Votes for each party's list in this constituency are not published in a form this app can read; the seats each party won are shown instead.</p>
+    <p class="hint">Party vote totals unavailable</p>
     <details><summary class="hint">Elected deputies</summary>${names}</details>
   `;
 }
@@ -24918,14 +24909,16 @@ function algeriaPartyRowHtml(party, isLeader) {
   return parliamentPartyRowHtml({
     color, photoHtml: swatchHtml, label: leaderLine ? `${leaderLine} (${party.abbrev})` : party.abbrev, badge, rowClass: isLeader ? " winner" : "", rowStyle,
     votes: party.votes != null ? party.votes : null, pct: party.pct != null ? party.pct : null, seatsText: seatsLine,
-    changeHtml: parliamentChangeSinceLast(party.seats, change == null ? null : party.seats - change), share: null,
+    changeHtml: Number.isInteger(party.lastElection2021Seats)
+      ? parliamentChangeSinceLast(party.seats, party.lastElection2021Seats)
+      : parliamentSeatChangeHtml({seatChange:change}, "line"), share: null,
   });
 }
 
 function renderAlgeriaNationalSummary() {
   const el = document.getElementById("algeria-candidate-list");
   if (!el || !algeriaResults) return;
-  const parties = algeriaResults.parties;
+  const parties = algeriaResults.parties.slice().sort((a,b) => b.seats-a.seats);
   const leader = parties.reduce((best, p) => (p.seats > best.seats ? p : best), parties[0]);
   const rows = parties.map((p) => algeriaPartyRowHtml(p, p === leader)).join("");
   const turnout = algeriaResults.turnoutPct != null ? `${algeriaResults.turnoutPct.toFixed(2)}% turnout` : "";
@@ -24936,11 +24929,8 @@ function renderAlgeriaNationalSummary() {
         .join("")}</details>`
     : "";
   el.innerHTML = `
-    <h3>National Summary</h3>
+    <h3>Nationwide Results</h3>
     <div class="candidate-list-scroll">${rows}</div>
-    <p class="hint">${algeriaResults.electorate ? algeriaResults.electorate.toLocaleString() + " registered voters" : ""}</p>
-    <p class="hint">Each wilaya is shaded by the party with the most seats in its constituency; darker means a bigger lead, grey means the top seat count is tied.</p>
-    ${newWilayaBlock}
   `;
 }
 
@@ -24966,16 +24956,7 @@ const ALGERIA_DIASPORA_TIED_COLOR = "#9aa0a6";
 let selectedAlgeriaDiasporaId = null;
 
 function algeriaDiasporaZoneColor(zone) {
-  const seatsByParty = new Map();
-  zone.deputies.forEach((d) => {
-    const entry = seatsByParty.get(d.abbrev) || { color: d.color, seats: 0 };
-    entry.seats += 1;
-    seatsByParty.set(d.abbrev, entry);
-  });
-  const ranked = [...seatsByParty.values()].sort((a, b) => b.seats - a.seats);
-  if (!ranked.length) return NO_RESULT_COLOR;
-  if (ranked.length > 1 && ranked[0].seats === ranked[1].seats) return ALGERIA_DIASPORA_TIED_COLOR;
-  return ranked[0].color || ALGERIA_DEFAULT_COLOR;
+  return parliamentaryVoteColor(zone.partyVotes || []);
 }
 
 function algeriaDiasporaTooltipHtml(zone) {
@@ -25530,7 +25511,7 @@ function renderAntiguaNationalSummary() {
   const antiguaTotalVotes = parties.reduce((s, p) => s + (p.votes || 0), 0);
   const partyRows = parties.map((p) => antiguaPartyRowHtml(p, p === leader, antiguaTotalVotes)).join("");
   el.innerHTML = `
-    <h3>National Summary</h3>
+    <h3>Nationwide Results</h3>
     <div class="candidate-list-scroll">${partyRows}</div>
     <p class="hint">${antiguaResults.electorate ? antiguaResults.electorate.toLocaleString() + " registered voters" : ""}</p>
     <p class="hint">Click a constituency on the map for its own local detail.</p>
@@ -25982,7 +25963,7 @@ function renderKazakhstanNationalSummary() {
   const kazTotalVotes = parties.reduce((s, p) => s + (p.votes || 0), 0);
   const partyRows = parties.map((p) => kazakhstanPartyRowHtml(p, p === leader && p.seats > 0, kazTotalVotes)).join("");
   el.innerHTML = `
-    <h3>National Summary</h3>
+    <h3>Nationwide Results</h3>
     <div class="candidate-list-scroll">${partyRows}</div>
     <p class="hint">${kazakhstanResults.electorate ? kazakhstanResults.electorate.toLocaleString() + " registered voters" : ""}</p>
     <p class="hint">Click a region on the map for its own local detail.</p>
@@ -26263,7 +26244,7 @@ function renderLatviaNationalSummary() {
     })
     .join("");
   el.innerHTML = `
-    <h3>National Results</h3>
+    <h3>Nationwide Results</h3>
     <div class="candidate-list-scroll">${rows}</div>
     ${countedBarHtml(1, `100% reporting — FINAL (${r.precincts.counted.toLocaleString()} of ${r.precincts.total.toLocaleString()} polling stations)`)}
     <p class="hint">Turnout ${r.turnout.percentage.toFixed(2)}% (${r.turnout.ballotsCast.toLocaleString()} of ${r.turnout.registeredVoters.toLocaleString()} registered voters). Click a constituency for its municipalities.</p>
@@ -26787,7 +26768,7 @@ function renderBulgariaNationalSummary() {
     .join("");
   const n = r.national;
   el.innerHTML = `
-    <h3>National Results</h3>
+    <h3>Nationwide Results</h3>
     <div class="candidate-list-scroll">${rows}</div>
     ${countedBarHtml(1, "100% reporting — FINAL")}
     <p class="hint">${n.nota.toLocaleString()} voters chose "I don't support anyone". Turnout in Bulgaria ${((n.votedInBulgaria / n.registeredInBulgaria) * 100).toFixed(2)}% (voters by signature among the ${n.registeredInBulgaria.toLocaleString()} electors on the lists).</p>
@@ -26887,7 +26868,7 @@ function bulgariaCandidateRowHtml(c, avgPct) {
 function renderBulgariaPresidentSidebar() {
   const el = document.getElementById("bulgaria-candidate-list");
   if (!el) return;
-  el.innerHTML = `<h3>Presidential Candidates</h3><p class="hint">Loading…</p>`;
+  el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
   Promise.all([
     fetchBulgariaCandidates().catch(() => ({ candidates: [] })),
     fetch(staticDataUrl("bulgaria_polls.json")).then((r) => r.json()).catch(() => null),
@@ -26899,8 +26880,8 @@ function renderBulgariaPresidentSidebar() {
     const ranked = candidates.slice().sort((a, b) => (avg[b.name] ?? -1) - (avg[a.name] ?? -1) || a.number - b.number);
     const colors = Object.fromEntries(candidates.map((c) => [c.name, c.color]));
     el.innerHTML = `
-      <h3>Presidential Candidates</h3>
-      ${candidates.length ? `<div class="candidate-list-scroll">${ranked.map((c) => bulgariaCandidateRowHtml(c, avg[c.name])).join("")}</div>` : `<p class="hint">Candidate list unavailable.</p>`}
+      <h3>Nationwide Results</h3>
+      ${candidates.length ? `<div class="candidate-list-scroll">${ranked.map((c) => bulgariaCandidateRowHtml(c, avg[c.name])).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
       <div id="bulgaria-polling-block" class="country-polling-block"></div>`;
     loadCountryPollingBlock("bulgaria-polling-block", "/api/bulgaria/polling/president", "/polls/bulgaria/president", "Polling Average",
       (c) => colors[c.name] || c.color || NO_RESULT_COLOR);
@@ -28126,7 +28107,7 @@ function renderIsraelNationalSummary() {
         ? ""
         : countedBarHtml(0, "No votes counted yet — Election Day: October 27, 2026");
   el.innerHTML = `
-    <h3>National Summary</h3>
+    <h3>Nationwide Results</h3>
     ${isPreElection ? "" : israelViewToggleHtml()}
     ${callStateBadgeHtml(israelResults.callCharacterization && israelResults.callCharacterization.state)}
     <div class="candidate-list-scroll">${partyRows}</div>
@@ -28601,11 +28582,13 @@ function renderNzPartyVoteSummary() {
   const polling=document.getElementById("nz-polling-block");
   const el = document.getElementById("nz-party-vote-summary");
   if (!el || !nzResults) return;
-  const parties = nzResults.partyVote.parties.slice().sort((a,b)=>nzResults.available?(b.votes || 0)-(a.votes || 0):(b.seatsBefore || 0)-(a.seatsBefore || 0));
+  const parties = nzResults.partyVote.parties.slice().sort((a,b)=>nzResults.available
+    ? (b.seats ?? -1)-(a.seats ?? -1) || (b.votes || 0)-(a.votes || 0)
+    : (b.seatsBefore || 0)-(a.seatsBefore || 0));
   const rows = parties.map(nzPartyRowHtml).join("");
   el.innerHTML = `
     ${callStateBadgeHtml(nzResults.callCharacterization?.state)}
-    <h3>Party Vote</h3>
+    <h3>Nationwide Results</h3>
     <div class="candidate-list-scroll">${rows}</div>
     ${nzReportingHtml(nzResults)}
     <div id="nz-polling-block" class="country-polling-block"></div>
@@ -33553,6 +33536,8 @@ function candidateLabelWithParty(name, party) {
 // The shared parliamentary party row, for every election whose results are in. Top: the party's leader and abbreviation. Then the seats it holds in the new legislature (left) and the change from the
 // last election (right); then votes (left) and vote share (right) -- the markup lists votes first and style.css shows the seats line above it; then a bar for its share of the seats. Missing vote figures use dashes.
 function parliamentPartyRowHtml({ color, photoHtml, label, badge = "", rowClass = "", rowStyle = "", attrs = "", votes = null, pct = null, seatsText = "", changeHtml = "", share = null, extra = "" }) {
+  const seatCount = String(seatsText).match(/(?:~\s*)?(\d[\d,]*)\s+seats?\b/i);
+  if (seatCount) attrs += ` data-result-seats="${Number(seatCount[1].replace(/,/g, ""))}"`;
   const votesLine = votes != null || pct != null || seatsText
     ? parliamentVoteLineHtml(votes, pct) : "";
   const seatsLine = seatsText || changeHtml ? `<span class="parl-line"><span>${seatsText}</span><span>${changeHtml}</span></span>` : "";
@@ -33827,6 +33812,9 @@ function candidateRelevanceCompare(a, b, secondaryDiff) {
 }
 
 function candidateRowsHtml(candidates, { showResult = true, blanketPrimary = false, countyLevel = false, uncontested: uncontestedOverride = null } = {}) {
+  if (Number(usElectionYear) === 2027 && !candidates.some(c => c.votes > 0)) {
+    candidates = verifiedBallotData("us_2027_candidates.json", {candidates}).candidates;
+  }
   // A single candidate isn't a vote-share result to report — just note the
   // race is uncontested, rather than showing an empty/placeholder value.
   // Not at the county level, though (see formatVoteLine) — the "uncontested"

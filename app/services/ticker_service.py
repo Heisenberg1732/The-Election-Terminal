@@ -54,10 +54,10 @@ from app.models.election import (
 from app.services import calendar_service, polling_service, race_calling_service
 from app.services.snapshot_selection import authoritative_snapshots
 
-HEADLINE_LOOKBACK_DAYS = 30
+HEADLINE_LOOKBACK_DAYS = 7
 HEADLINE_LIMIT = 8
 WORLD_HEADLINE_LIMIT = 36
-WORLD_HEADLINE_LOOKBACK_DAYS = 60
+WORLD_HEADLINE_LOOKBACK_DAYS = 7
 WORLD_US_HEADLINE_CAP = 3
 KEY_RACE_OFFICE_TYPES = (OfficeType.SENATE, OfficeType.HOUSE, OfficeType.GOVERNOR)
 KEY_RACE_RESULT_DAYS = 14                # how long after election day a battleground race's result stays on the ticker
@@ -303,7 +303,7 @@ def _headline_items(
     query = db.query(Headline).filter(Headline.published_at >= cutoff)
     if countries is not None:
         query = query.filter(Headline.country.in_(countries))
-    headlines = query.order_by(Headline.published_at.desc()).limit(limit).all()
+    headlines = _current_headlines(query.order_by(Headline.published_at.desc()).all(), now_et, countries)[:limit]
     return [
         {
             "id": f"headline-{h.id}",
@@ -338,12 +338,12 @@ def build_world_ticker_items(db: Session, now_utc: datetime) -> list[dict[str, A
     """
     now_et = now_utc.astimezone(calendar_service.EASTERN)
     cutoff = now_et.date() - timedelta(days=WORLD_HEADLINE_LOOKBACK_DAYS)
-    rows = (
+    rows = _current_headlines((
         db.query(Headline)
         .filter(Headline.published_at >= cutoff)
         .order_by(Headline.published_at.desc(), Headline.id.desc())
         .all()
-    )
+    ), now_et)
     by_country: dict[str, list[Headline]] = {}
     for h in rows:
         by_country.setdefault(h.country, []).append(h)
@@ -387,7 +387,12 @@ COUNTRY_SCOPE_NAMES = {
     "latvia": "Latvia", "bulgaria": "Bulgaria", "poland": "Poland", "slovakia": "Slovakia", "andorra": "Andorra", "slovenia": "Slovenia", "estonia": "Estonia", "mongolia": "Mongolia", "mexico": "Mexico", "uae": "United Arab Emirates", "greece": "Greece", "montenegro": "Montenegro", "fiji": "Fiji", "png": "Papua New Guinea", "angola": "Angola", "lesotho": "Lesotho", "finland": "Finland", "burundi": "Burundi", "libya": "Libya", "kenya": "Kenya", "argentina": "Argentina", "guatemala": "Guatemala", "palestine": "Palestine", "kyrgyzstan": "Kyrgyzstan", "timor": "Timor-Leste", "switzerland": "Switzerland",
 }
 COUNTRY_HEADLINE_LIMIT = 20
-COUNTRY_HEADLINE_LOOKBACK_DAYS = 365
+COUNTRY_HEADLINE_LOOKBACK_DAYS = 7
+COUNTRY_SCOPE_NAMES.update({
+    'southsudan': 'South Sudan', 'uk_ni': 'United Kingdom',
+    'canada_manitoba': 'Canada', 'canada_alberta': 'Canada',
+    'canada_pei': 'Canada', 'canada_nwt': 'Canada',
+})
 
 
 def build_country_ticker_items(db: Session, now_utc: datetime, country_key: str) -> list[dict[str, Any]]:
@@ -402,14 +407,29 @@ def build_country_ticker_items(db: Session, now_utc: datetime, country_key: str)
         return []
     now_et = now_utc.astimezone(calendar_service.EASTERN)
     cutoff = now_et.date() - timedelta(days=COUNTRY_HEADLINE_LOOKBACK_DAYS)
-    rows = (
+    rows = _current_headlines((
         db.query(Headline)
         .filter(Headline.country == country, Headline.published_at >= cutoff)
         .order_by(Headline.published_at.desc(), Headline.id.desc())
-        .limit(COUNTRY_HEADLINE_LIMIT)
         .all()
-    )
+    ), now_et, [country])[:COUNTRY_HEADLINE_LIMIT]
     return [
         {"id": f"headline-{h.id}", "kind": "headline", "is_key": False, "interrupt": False, "text": h.headline}
         for h in rows
     ]
+
+
+def _current_headlines(rows, now, countries=None):
+    from app.services import election_news
+    retired = election_news.retired_urls()
+    candidates = election_news.read_rows(now) + list(rows)
+    seen, result = set(), []
+    for row in sorted(candidates, key=lambda h: h.published_at, reverse=True):
+        if countries is not None and row.country not in countries:
+            continue
+        key = (row.country, row.source_url)
+        if key in seen or row.source_url in retired or not election_news.fresh(row.headline, row.published_at, now):
+            continue
+        seen.add(key)
+        result.append(row)
+    return result

@@ -81,7 +81,7 @@ def test_world_ticker_spreads_across_countries_and_caps_us():
 
     now = datetime(2026, 10, 13, 12, 0, tzinfo=timezone.utc)
     rows = [(f"US story {i}", date(2026, 10, 12 - i % 3), "United States") for i in range(10)]
-    rows += [("Sweden vote count", date(2026, 9, 20), "Sweden"), ("Brazil runoff set", date(2026, 10, 5), "Brazil")]
+    rows += [("Sweden vote count", date(2026, 10, 12), "Sweden"), ("Brazil runoff set", date(2026, 10, 12), "Brazil")]
     items = ticker_service.build_world_ticker_items(_world_db(rows), now)
     texts = [i["text"] for i in items]
     assert sum(t.startswith("US story") for t in texts) == ticker_service.WORLD_US_HEADLINE_CAP
@@ -97,7 +97,7 @@ def test_world_ticker_tags_foreign_headlines_without_their_country():
 
     now = datetime(2026, 10, 13, 12, 0, tzinfo=timezone.utc)
     rows = [("Would anyone like to be the prime minister?", date(2026, 10, 7), "New Zealand"),
-            ("Sweden's talks end with no result", date(2026, 9, 28), "Sweden")]
+            ("Sweden's talks end with no result", date(2026, 10, 12), "Sweden")]
     texts = [i["text"] for i in ticker_service.build_world_ticker_items(_world_db(rows), now)]
     assert "New Zealand: Would anyone like to be the prime minister?" in texts
     assert "Sweden's talks end with no result" in texts  # already names the country
@@ -110,7 +110,7 @@ def test_country_ticker_has_only_that_countrys_headlines():
 
     now = datetime(2026, 10, 13, 12, 0, tzinfo=timezone.utc)
     rows = [
-        ("Sweden talks end", date(2026, 9, 28), "Sweden"),
+        ("Sweden talks end", date(2026, 10, 12), "Sweden"),
         ("Older Sweden story", date(2026, 8, 1), "Sweden"),
         ("Brazil runoff set", date(2026, 10, 5), "Brazil"),
         ("US Senate poll", date(2026, 10, 10), "United States"),
@@ -118,5 +118,5 @@ def test_country_ticker_has_only_that_countrys_headlines():
     ]
     db = _world_db(rows)
     texts = [i["text"] for i in ticker_service.build_country_ticker_items(db, now, "sweden")]
-    assert texts == ["Sweden talks end", "Older Sweden story"]  # newest first, in the window, no other country
+    assert texts == ["Sweden talks end"]  # Old stories expire instead of filling gaps.
     assert ticker_service.build_country_ticker_items(db, now, "atlantis") == []

@@ -67,15 +67,16 @@ def test_live_seat_changes_and_new_party_gains(browser, readonly_server):
         fixture['parties']['NEW'] = {}
         assert page.evaluate('(res)=>Object.fromEntries(vicSeatChanges(res))', fixture) == {}
 
-        # A new live batch gives a previously zero-seat party its first seat.
+        # A new live batch adds a seat (the source snapshot may already have calls).
         rid = next(rid for rid, district in data['districts'].items()
                    if not district.get('calledWinner') and not district.get('winner')
                    and data['previous']['districts'][rid]['winner']['partyId'] == 'ALP'
                    and any(c['partyId'] == 'ONP' for c in district['candidates']))
         data['districts'][rid]['calledWinner'] = next(c for c in data['districts'][rid]['candidates'] if c['partyId'] == 'ONP')
-        data['projectedSeats']['ONP'] = 1
+        data['projectedSeats']['ONP'] = data['projectedSeats'].get('ONP', 0) + 1
         page.evaluate('refreshAustraliaLive("VIC")')
-        expect(row_for('ONP').locator('.seat-change.up')).to_have_text('▲ +1 seat')
+        gained = expected['ONP'] + 1
+        expect(row_for('ONP').locator('.seat-change.up')).to_have_text(f'▲ +{gained} seat' + ('s' if gained != 1 else ''))
         # Native live-result number animations finish after refresh resolves.
         expect(row_for('ALP').locator('.seat-change.down')).to_have_text(f'▼ {abs(expected["ALP"] - 1)} seats')
         assert not errors

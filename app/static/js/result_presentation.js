@@ -10,6 +10,40 @@
   const pending = new Set();
   let scheduled = false;
 
+  function nationalHeading(panel) {
+    if (mode !== "country" || !panel.closest("#county-panel")) return;
+    const summary = typeof constituencySummaries === "object" ? constituencySummaries[activeCountryMap] : null;
+    if (summary) return; // Preserve the selected constituency's name.
+    let heading = panel.querySelector(":scope > h3");
+    if (!heading && primaryRows(panel).length) {
+      heading = document.createElement("h3");
+      panel.prepend(heading);
+    }
+    if (heading && heading.textContent !== "Nationwide Results") heading.textContent = "Nationwide Results";
+  }
+
+  function orderBySeats(panel) {
+    const info = context(panel);
+    const parliamentary = mode === "country" && (legislativeEventFor(activeCountryMap) || parliamentaryCountries.has(activeCountryMap));
+    if ((!info && !parliamentary) || info?.byElections) return;
+    const groups = new Map();
+    for (const row of primaryRows(panel)) {
+      const text = row.cloneNode(true);
+      text.querySelectorAll(".seat-change, .badge, .lead-margin").forEach(el => el.remove());
+      const match = text.textContent.match(/(?:~\s*)?(\d[\d,]*)\s+seats?\b/i);
+      const seats = row.dataset.resultSeats != null ? Number(row.dataset.resultSeats) : match ? Number(match[1].replace(/,/g, "")) : null;
+      const group = groups.get(row.parentElement) || [];
+      group.push({row, seats: seats != null && Number.isFinite(seats) ? seats : null}); groups.set(row.parentElement, group);
+    }
+    for (const group of groups.values()) {
+      const sorted = group.slice().sort((a,b) => (b.seats ?? -1)-(a.seats ?? -1));
+      if (sorted.every((entry,i) => entry === group[i])) continue;
+      // Keep headings, progress bars and sibling sections in their own slots.
+      const slots = group.map(({row}) => { const slot=document.createComment("result-row"); row.before(slot); return slot; });
+      sorted.forEach(({row},i) => slots[i].replaceWith(row));
+    }
+  }
+
   function primaryRows(panel) {
     return [...panel.querySelectorAll(".candidate-row")].filter(row =>
       row.parentElement === panel || (row.parentElement.classList.contains("candidate-list-scroll") && row.parentElement.parentElement === panel));
@@ -37,6 +71,14 @@
       identity.prepend(image);
     }
     for (const image of root.querySelectorAll("img.candidate-photo")) {
+      const old = (image.getAttribute("src") || "").split("?")[0];
+      const identity = image.closest(".candidate-row")?.firstElementChild;
+      const name = identity ? [...identity.childNodes].filter(n => n.nodeType === Node.TEXT_NODE).map(n => n.textContent).join(" ").split("(")[0].trim() : "";
+      const approved = window.PORTRAIT_DISPLAY?.names?.[name] || window.PORTRAIT_DISPLAY?.upgrades?.[old];
+      if (approved && approved !== old) image.src = approved;
+      // Legacy renderers used per-image dimensions/crops. All portraits now use
+      // the same circle and centered crop; party backgrounds remain source-led.
+      for (const prop of ["width","height","minWidth","maxWidth","objectFit","objectPosition","border","borderRadius"]) image.style[prop] = "";
       if (!image.getAttribute("src") || (image.complete && !image.naturalWidth)) usePlaceholder(image);
     }
   }
@@ -52,6 +94,7 @@
     if (appLayout.matches(".early-vote-mode, .voter-registration-mode, .demographic-map-mode")) return;
     for (const hint of root.querySelectorAll(".hint, .candidate-row-subtitle")) {
       if (hint.matches("summary") || hint.querySelector("button, input, select")) continue;
+      if (hint.matches(".parl-seats, .parl-votes") || hint.closest(".parl-seats, .parl-votes")) continue;
       const text = hint.textContent.trim();
       if (!text) continue;
       if (hint.querySelector(".candidate-row, .reporting-bar")) continue;
@@ -81,6 +124,11 @@
         continue;
       }
       if (hint.classList.contains("candidate-row-subtitle") && !/\d|unavailable|pending/i.test(text)) hint.remove();
+      else if (hint.matches(".candidate-row-votes.hint") && !hint.querySelector(".seat-change")
+          && !/\d[\d,]*(?:\.\d+)?\s*(?:%|votes?\b|seats?\b)|unavailable|pending|unknown/i.test(text)) hint.remove();
+      else if (hint.matches("p.hint") && !hint.querySelector(".seat-change")
+          && !/^(?:loading|awaiting|official ballot|no (?:votes|results|official|confirmed)|.*unavailable)/i.test(text)
+          && !hint.querySelector("a[href^='#']")) hint.remove();
     }
     for (const change of root.querySelectorAll(".seat-change")) {
       if (/^New/i.test(change.textContent.trim()) && !/\d/.test(change.textContent)) change.remove();
@@ -261,6 +309,8 @@
         if (!panel.isConnected) continue;
         compactMetadata(panel);
         ensurePortraits(panel);
+        orderBySeats(panel);
+        nationalHeading(panel);
         updatePanel(panel);
       }
     });

@@ -4278,6 +4278,8 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
   margin-right: 0.4rem;
   vertical-align: middle;
   object-fit: cover;
+  object-position: 50% 50%;
+  flex-shrink: 0;
   /* Overridden inline per photo to that candidate's own map color (see
      candidatePhotoStyleAttr/partyColorPhotoHtml in map_app.js) -- shows
      through around/behind the person for a photo with its own background

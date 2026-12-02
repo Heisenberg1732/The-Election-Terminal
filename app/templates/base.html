@@ -445,6 +445,7 @@
     {% block content %}{% endblock %}
   </main>
   {% if metternich_enabled() %}{% include 'metternich.html' %}{% endif %}
+  <script nonce="{{ csp_nonce(request) }}">window.PORTRAIT_DISPLAY = {{ portrait_display() | tojson }};</script>
   {% block scripts %}{% endblock %}
   {# A non-US country's polling pages carry that country's own ticker (its
      election/political news and local time(s)), never the US one. #}

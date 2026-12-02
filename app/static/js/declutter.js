@@ -21,6 +21,7 @@ const REPORTING_STATUS_RE = /\d+(\.\d+)?\s*%|\bseats? declared\b/i;
 
   function keepParagraph(text) {
     if (!text) return true;                                        // empty: nothing to hide
+    if (/^Official ballot not confirmed/i.test(text)) return true;
     if (/^["“”‘’']/.test(text)) return true;                       // a ballot question quoted verbatim
     if (/^back to\b/i.test(text) || text.startsWith("⚠")) return true;
     if (PLAIN_STATUS_RE.test(text)) return true;
