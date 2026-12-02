@@ -7,6 +7,7 @@ Candidates with no usable portrait stay on the "no photo" silhouette.
 
   python -m ingestion.territory_portraits stage      # download + cut out + write previews to data/territory_portraits/stage
   python -m ingestion.territory_portraits publish    # copy the approved ones into app/static/images/portraits/territories, point the candidates at them, add their credits
+  python -m ingestion.territory_portraits apply      # only the last two steps (what the server runs after a publish: the picture files travel with the code)
 """
 from __future__ import annotations
 
@@ -48,7 +49,8 @@ SOURCES = {
 # and the candidates with no portrait anywhere official (Frett-Gregory, Donastorg, Benta, Mosler's is a 2012 video still, James).
 MODELS = {"Therese Terlaje": "isnet-general-use", "Josh Tenorio": "isnet-general-use"}      # the default human-segmentation model left a stray piece of background on these two
 CROPS = {"Lawrence Camacho": (0, 0, 262, 420)}      # the commission's picture holds the ticket's two people; this keeps the candidate (left)
-APPROVED: set[str] = set()          # filled after the staged cutouts have been looked at (see the review notes in the module docstring)
+# Looked at, 2026-12-02: each is a posed portrait (official, studio or campaign headshot) with a clean cutout.
+APPROVED: set[str] = {"Vicente Ada", "Therese Terlaje", "Josh Tenorio", "Stacey Plaskett", "Tregenza Roach", "Ralph Torres", "Lawrence Camacho"}
 
 
 def slug(name: str) -> str:
@@ -69,17 +71,20 @@ def download(file_name: str) -> bytes:
 
 
 def drop_specks(canvas):
-    """Remove pieces of background the cutout left floating apart from the person: any connected piece under 5% of the biggest one."""
+    """Remove pieces of background the cutout left floating apart from the person: connected pieces under 5% of the biggest, found on the solid part (alpha > 100) and then
+    on the faint part (alpha > 16, kept only where it touches the solid core within 2 px)."""
     import numpy as np
+    from PIL import Image
     from scipy import ndimage
     rgba = np.array(canvas)
-    labels, count = ndimage.label(rgba[..., 3] > 16)
-    if count < 2:
+    alpha = rgba[..., 3]
+    labels, count = ndimage.label(alpha > 100)
+    if count == 0:
         return canvas
     sizes = ndimage.sum(np.ones_like(labels), labels, index=range(1, count + 1))
-    keep = {i + 1 for i, size in enumerate(sizes) if size >= 0.05 * max(sizes)}
-    rgba[..., 3] = np.where(np.isin(labels, list(keep)), rgba[..., 3], 0)
-    from PIL import Image
+    core = np.isin(labels, [i + 1 for i, size in enumerate(sizes) if size >= 0.05 * max(sizes)])
+    near = ndimage.binary_dilation(core, iterations=2)
+    rgba[..., 3] = np.where(near, alpha, 0)
     return Image.fromarray(rgba, "RGBA")
 
 
@@ -110,17 +115,25 @@ def stage(only: list[str] | None = None) -> None:
 
 
 def publish() -> None:
+    """Copy the approved staged cutouts into the static portrait folder, then apply them (below)."""
     STATIC.mkdir(parents=True, exist_ok=True)
+    for name in sorted(APPROVED):
+        staged = WORK / "stage" / f"{slug(name)}.png"
+        if not staged.exists():
+            raise SystemExit(f"{name}: not staged")
+        (STATIC / f"{slug(name)}.png").write_bytes(staged.read_bytes())
+    apply()
+
+
+def apply() -> None:
+    """Point the territory candidates at the published portraits and add their credits. Needs only the files in app/static (so it also runs on the server after a publish)."""
     credits = json.loads(CREDITS.read_text(encoding="utf-8"))
     have = {c["id"] for c in credits["credits"]}
     db = sqlite3.connect(DB, timeout=60)
     for name in sorted(APPROVED):
         file_name, state, author, licence, licence_url, page = SOURCES[name]
-        staged = WORK / "stage" / f"{slug(name)}.png"
-        if not staged.exists():
-            raise SystemExit(f"{name}: not staged")
-        target = STATIC / f"{slug(name)}.png"
-        target.write_bytes(staged.read_bytes())
+        if not (STATIC / f"{slug(name)}.png").exists():
+            raise SystemExit(f"{name}: portrait file missing in {STATIC}")
         url = f"/static/images/portraits/territories/{slug(name)}.png"
         rows = db.execute("update candidates set photo_url=? where name=? and race_id in (select r.id from races r join offices o on o.id=r.office_id join states s on s.fips=o.state_fips where s.abbr=?)", (url, name, state)).rowcount
         credit_id = f"USA-{state}-Governor-{slug(name)}"
@@ -135,7 +148,7 @@ def publish() -> None:
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument("command", choices=["stage", "publish"])
+    parser.add_argument("command", choices=["stage", "publish", "apply"])
     parser.add_argument("names", nargs="*")
     args = parser.parse_args()
-    stage(args.names) if args.command == "stage" else publish()
+    {"stage": lambda: stage(args.names), "publish": publish, "apply": apply}[args.command]()
