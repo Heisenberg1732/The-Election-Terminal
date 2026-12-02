@@ -138,6 +138,21 @@ def _legislative_manifest() -> dict:
 
 
 templates.env.globals["legislative_manifest"] = _legislative_manifest
+from app.services.roster_policy import load_policy as _ballot_roster_policy
+templates.env.globals["ballot_roster_policy"] = _ballot_roster_policy
+
+def _portrait_display():
+    from ingestion.portrait_manifest import load, _canonical_by_name
+    manifest = load()
+    try:
+        overrides = json.loads((_STATIC_DIR.parent.parent / 'ingestion/portrait_display_overrides.json').read_text(encoding='utf-8'))
+        if not isinstance(overrides, dict):
+            overrides = {}
+    except (OSError, ValueError):
+        overrides = {}
+    return {'upgrades': {**overrides, **manifest.get('upgrades', {})}, 'names': _canonical_by_name(manifest)}
+
+templates.env.globals['portrait_display'] = _portrait_display
 
 
 

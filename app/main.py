@@ -55,6 +55,7 @@ from app.services.israel_cec_downloads import run_forever as run_israel_cec_down
 from app.services.serbia_presidential_updater import run_forever as run_serbia_presidential_forever
 from app.services.vic_updater import run_forever as run_vic_forever
 from app.services.spain_results_updater import run_forever as run_spain_results_forever
+from app.services.election_news import run_forever as run_election_news_forever
 from app.services.upcoming_election_watch import run_forever as run_upcoming_election_watch
 from app.services.datasheet_updater import run_forever as run_datasheet_forever
 from app.services.alberta_referendum_updater import run_forever as run_alberta_referendum_forever
@@ -228,6 +229,7 @@ async def lifespan(app: FastAPI):
     # Victoria's November 28, 2026 state election: VEC results once published.
     jobs.spawn_loop("vic", lambda: run_vic_forever(routes_live.manager.broadcast))
     jobs.spawn_loop("spain_results", lambda: run_spain_results_forever(routes_live.manager.broadcast))
+    jobs.spawn_loop("election_news", lambda: run_election_news_forever())
     jobs.spawn_loop("upcoming_election_sources", run_upcoming_election_watch)
     # The Datasheet PDF linked from the FAQ page.
     jobs.spawn_loop("datasheet", lambda: run_datasheet_forever())

@@ -51,8 +51,8 @@ def test_outcome_badges_follow_corrections_ties_and_live_status(result_page):
       const rows=document.querySelectorAll('#russia-candidate-list .candidate-row');
       rows[0].lastElementChild.textContent='100 seats'; rows[1].lastElementChild.textContent='350 seats';
     }''')
-    page.wait_for_function('document.querySelectorAll("#russia-candidate-list .candidate-row")[1].querySelector(".parliament-outcome-badge")')
-    assert panel.locator(".candidate-row").first.locator(".badge-winner").count() == 0
+    page.wait_for_function('document.querySelector("#russia-candidate-list .candidate-row")?.textContent.includes("Party B") && document.querySelector("#russia-candidate-list .candidate-row .parliament-outcome-badge")')
+    assert panel.locator(".candidate-row").last.locator(".badge-winner").count() == 0
     page.evaluate('''() => {
       for(const row of document.querySelectorAll('#russia-candidate-list .candidate-row')) row.lastElementChild.textContent='225 seats';
     }''')

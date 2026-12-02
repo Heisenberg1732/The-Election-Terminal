@@ -303,7 +303,7 @@
     });
     if (hasUpcoming) rows.push(rowHtml(STATUS_COLORS.UPCOMING, "Election not held yet / no results"));
     if (hasTied) rows.push(rowHtml(TIED_GREY, "Tied for most seats"));
-    if (hasNone) rows.push(rowHtml(NO_RESULT_COLOR, "No result available"));
+    if (hasNone) rows.push(rowHtml(NO_RESULT_COLOR, activeCountryMap === "algeria" ? "Party vote totals unavailable" : "No result available"));
     if (!rows.length) return panel.classList.add("hidden");
     // Russia: the annexed Ukrainian regions are drawn with a dashed border (disputed territory).
     if (country === "russia" && [...document.querySelectorAll(".russia-annexed-path")].some((p) => p.getClientRects().length)) {

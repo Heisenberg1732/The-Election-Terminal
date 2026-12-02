@@ -1,4 +1,4 @@
-"""Vote-ranked Victoria lists reorder on a live batch, not on seat totals."""
+"""Constituency votes reorder live; the legislature is ranked by seats."""
 import copy
 import json
 from pathlib import Path
@@ -39,7 +39,7 @@ def test_vote_order_survives_source_order_and_live_lead_changes(browser, readonl
                 labels = page.locator(f'#australia-region-detail [data-preference-stage="{stage}"] .candidate-row > span:first-child').all_text_contents()
                 assert len(labels) == len(expected)
                 assert all(candidate['name'] in label for candidate, label in zip(expected, labels))
-            parties = sorted(data['firstPrefs'], key=lambda p: (p['pct'], p['votes']), reverse=True)
+            parties = sorted(data['firstPrefs'], key=lambda p: (data['projectedSeats'].get(p['partyId'], 0), p['votes']), reverse=True)
             labels = page.locator('#australia-candidate-list .candidate-row > span:first-child').all_text_contents()
             # Parties without votes may remain at the bottom when seats are known.
             assert all(f"({party['partyId']})" in label for party, label in zip(parties, labels))
