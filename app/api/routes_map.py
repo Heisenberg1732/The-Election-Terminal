@@ -647,6 +647,34 @@ def senate_info(db: Session = Depends(get_db)):
     }
 
 
+@router.get("/api/state/{fips}/seat-years")
+def seat_years(fips: str, db: Session = Depends(get_db)):
+    """The years a state's seats can be switched between by the sidebar's Year buttons (answered the same whichever cycle the map shows).
+
+    senate: [{year, special, label}] only for a seat whose 2026 election was a special election and which is up again in 2028 (Ohio and Florida: the same Class III seat), else null --
+    the 2026 and 2028 Senate races of every other state are different seats. house.specials: the districts (state FIPS + 2-digit district, as the district map names them) that held a
+    special election in 2026 besides their regular one; every House district is up in both 2026 and 2028."""
+    if not re.fullmatch(r"[0-9]{2}", fips):
+        raise HTTPException(status_code=404, detail="Unknown state")
+    from sqlalchemy import text
+
+    state = db.query(State).filter(State.fips == fips).first()
+    if state is None:
+        raise HTTPException(status_code=404, detail="Unknown state")
+    senate = None
+    later = _later_senate(2028).get(state.abbr)
+    row = db.execute(text(
+        "select o.senate_class from offices o where o.state_fips = :fips and o.type = 'SENATE' and o.is_special_election = 1 and o.senate_class is not null "
+        "and exists (select 1 from races r where r.office_id = o.id and r.election_date >= '2026-01-01' and r.election_date < '2027-01-01') "
+        "and exists (select 1 from races r where r.office_id = o.id and r.election_date >= '2028-01-01' and r.election_date < '2029-01-01')"), {"fips": fips}).first()
+    if row and later and later.get("class") == row[0] and not later.get("special"):
+        senate = [{"year": 2026, "special": True, "label": "2026 Special"}, {"year": 2028, "special": False, "label": "2028"}]
+    specials = sorted({f"{fips}{str(d).zfill(2)}" for (d,) in db.execute(text(
+        "select o.district from offices o where o.state_fips = :fips and o.type = 'HOUSE_SPECIAL' and o.district is not null "
+        "and exists (select 1 from races r where r.office_id = o.id and r.election_date >= '2026-01-01' and r.election_date < '2027-01-01')"), {"fips": fips})})
+    return {"senate": senate, "house": {"specials": specials}}
+
+
 _ELECTION_TYPE_ORDER = ["Primary", "General"]
 _OFFICE_GROUP_ORDER = [
     "Senate", "House", "House (Special)", "Governor",

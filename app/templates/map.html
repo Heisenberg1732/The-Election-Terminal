@@ -387,6 +387,10 @@
           <button data-office="STATE_HOUSE" type="button">State House</button>
         </div>
       </div>
+      <div class="seat-year-toggle hidden" id="seat-year-toggle">
+        <h2>Year</h2>
+        <div class="election-type-toggle" id="seat-year-buttons"></div>
+      </div>
       <div id="election-sidebar">
         <h2>Races</h2>
         <div class="election-type-toggle" id="election-type-toggle">
@@ -1060,6 +1064,7 @@
   <script src="/static/js/swing_maps.js?v={{ static_version('js/swing_maps.js') }}"></script>
   <script src="/static/js/taiwan.js?v={{ static_version('js/taiwan.js') }}"></script>
   <script src="/static/js/seat_dots.js?v={{ static_version('js/seat_dots.js') }}"></script>
+  <script src="/static/js/seat_year.js?v={{ static_version('js/seat_year.js') }}"></script>
   <script src="/static/js/country_key.js?v={{ static_version('js/country_key.js') }}"></script>
   <script src="/static/js/map_transitions.js?v={{ static_version('js/map_transitions.js') }}"></script>
   {% if metternich_enabled() %}<script src="/static/js/metternich_navigation.js?v={{ static_version('js/metternich_navigation.js') }}"></script>{% endif %}
