@@ -127,6 +127,14 @@ def contest_rows(contest: dict, areas: dict[str, str], unplaced: set[str]) -> tu
     return dict(sums), outside
 
 
+def counted_share(contest: dict, kind: str) -> float:
+    """How much of a county contest is counted. The files' "precincts reporting" figure stays short in some counties after the count is complete (Dickinson reads 0 of 12 with every precinct counted), so
+    it is used only for a November contest that still has a precinct line without votes; the June primary was canvassed that month."""
+    if kind == "PRIMARY" or not contest["of"] or all(sum(votes) for _, votes in contest["precincts"]):
+        return 1.0
+    return min(1.0, contest["reported"] / contest["of"])
+
+
 def county_rows(races: list[Race], kind: str, county: str, data: dict, areas: dict, rank, report: dict) -> list[dict]:
     labels = areas["labels"][kind][county]
     unplaced = set(areas["unplaced"].get(kind, {}).get(county, []))
@@ -152,7 +160,7 @@ def county_rows(races: list[Race], kind: str, county: str, data: dict, areas: di
             report["unmatched_choices"][f"race {race.id} {contest['title']}"] = unmatched
         for index, candidate in mapping.items():
             report["county_totals"][(race.id, county, candidate.id)] = contest["totals"][index]
-        pct = contest["reported"] / contest["of"] if contest["of"] else 1.0
+        pct = counted_share(contest, kind)
         name = f"{SOURCE}, {county.replace('_', ' ')} County"
         if sum(outside):
             name += f" (without {sum(outside)} votes on lines with no precinct area)"
@@ -164,7 +172,7 @@ def county_rows(races: list[Race], kind: str, county: str, data: dict, areas: di
                 report["left_out"].append(f"{county} {contest['title']} {area}")
                 continue
             for index, candidate in mapping.items():
-                rows.append({"race_id": race.id, "geoid": area, "candidate_id": candidate.id, "votes": votes[index], "total_votes": sum(votes), "pct_reporting": f"{min(1.0, pct):.4f}",
+                rows.append({"race_id": race.id, "geoid": area, "candidate_id": candidate.id, "votes": votes[index], "total_votes": sum(votes), "pct_reporting": f"{pct:.4f}",
                              "is_final": "false", "source_name": name, "source_url": data["url"]})
     return rows
 
