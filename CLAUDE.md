@@ -195,6 +195,11 @@ requirements.txt
   seats get their own "N undecided" label under the sliver (`syncUndecidedCallout`).
   **Polls**: `/polls` is 2026; `/polls?year=2027` and `?year=2028` are those cycles' pages (Year menu in the top bar; polls appear there once loaded for those races). **Poll Grading is one
   cumulative page for every year -- never split it.** 2028 incumbents' portraits: `ingestion/us_2028_incumbent_portraits.py` (`apply` on the server).
+- **Iowa's municipal map is "city / township areas"** (`app/geo/iowa_municipal_boundaries.py`): Iowa counts by precinct and most rural precincts mix a town with townships, so a unit is the smallest
+  group of whole precincts that keeps cities and townships whole -- nothing is split or apportioned. Which precincts and result lines make each area is `ingestion/iowa_municipal_areas.json` (rebuild:
+  `python -m ingestion.build_iowa_municipal_areas`, which verifies precinct names against the township-office ballots and holds the corrections to the official files' own naming errors; then
+  `python -m app.geo.municipal_boundaries 19`). Results: the Secretary of State's precinct files, `python -m ingestion.iowa_municipal --apply` (loads a county contest only if the areas add up to the
+  county total exactly; safe to re-run; **run it on the server too**; `--refresh` after the canvass). District views drop thin overlaps from Census district outlines (`without_neighbour_overlaps`).
 - **Keep whole-map fits cheap**: `fitClearOfControls` projects a country once and answers every further question by scaling that drawing (`projectedShape`); re-projecting borders inside its
   search froze the page ~10 s per national map. State outlines fetched again are given the first copy's geometry (`keepStateOutlines`) so fitted layouts are reused.
 - **No fabricated data**: If a data source is unavailable, show "data unavailable"

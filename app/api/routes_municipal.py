@@ -62,8 +62,9 @@ def municipal_collection(db, fips, collection, race, *, district_scope=False, in
     # population table. Size its tiles with observed contest votes, not a
     # population total that still includes a separately drawn city/village.
     vote_weights=district_scope or fips=='39'
-    shown_names = municipal_service.display_names(collection["features"])
-    for feature in collection["features"]:
+    drawn = municipal_service.without_neighbour_overlaps(fips, collection["features"], set(snapshots)) if district_scope else collection["features"]
+    shown_names = municipal_service.display_names(drawn)
+    for feature in drawn:
         geoid = feature['properties']['fips']
         pop_row = population.get('units', {}).get(geoid, {})
         pop = pop_row.get('population')

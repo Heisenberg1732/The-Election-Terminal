@@ -1,4 +1,4 @@
-"""The "Subdivision by: County | Municipality" control: offered on NJ/PA/IL/NY/MI/AR only, switches a state map and a House district map to municipalities and back."""
+"""The "Subdivision by: County | Municipality" control: offered on the municipal-map states only, switches a state map and a House district map to municipalities and back."""
 import json
 import urllib.request
 
