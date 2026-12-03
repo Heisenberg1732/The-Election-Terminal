@@ -4,6 +4,15 @@ from ingestion import portrait_tool
 from ingestion.international_portraits import require_country_review
 
 
+def test_campaign_salute_photo_is_not_mistaken_for_a_signature_image():
+    from ingestion.portrait_sources import score
+    photo={'title':'File:Candidate portrait.jpg','description':'Candidate giving his signature campaign salute',
+           'width':1000,'height':1400,'mime':'image/jpeg','license':'CC0'}
+    assert score(photo)['acceptable']
+    assert not score({**photo,'title':'File:Candidate signature.png','description':'Handwritten signature'})['acceptable']
+    assert not score({**photo,'license':'All rights reserved'})['acceptable']
+
+
 def test_namesake_in_another_country_needs_explicit_identity_review():
     import pytest
     row={'qid':'Q123','expectedCountryItem':'Q792','verifiedCitizenships':['Q30']}

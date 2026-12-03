@@ -828,7 +828,7 @@
   // Small panels publish within one frame. Structural map replacements still
   // settle briefly; animation attributes use a separate, tiny frame channel.
   // Never serialize the entire map for each frame of a pan or shading change.
-  const DOM_SYNC_DEBOUNCE_MS = 80;
+  const DOM_SYNC_DEBOUNCE_MS = 16;
   let domObserver = null;
   let domSyncDebounceTimer = null, mapSyncDebounceTimer = null;
   let mapRevision = 0, sentMapRevision = null, receivedMapRevision = null;
@@ -837,7 +837,6 @@
   let emptyMapLayers = new WeakSet();
   const MAP_UI_NODE_IDS = new Set(['map-widget-layer','us-senate-balance-bar','us-house-balance-bar',
     'back-to-world-btn','national-legend-panel','zoom-control','pen-clear-btn','country-key-panel','margin-legend-panel']);
-  const MAP_NODE_SELECTOR = 'svg,svg *,' + Array.from(MAP_UI_NODE_IDS,id=>'#'+id).join(',');
   const pendingMapAttributes = new Map();
   let mapAttributeTimer = null;
   const MAP_NUMERIC_ATTRS = new Set(["opacity", "fill-opacity", "stroke-opacity", "stroke-width", "width", "height"]);
@@ -962,8 +961,9 @@
         domSyncDebounceTimer=null;
         broadcastDomSync(false,false);
       },16);
-      if (structuralMap) {
-        clearTimeout(mapSyncDebounceTimer);
+      if (structuralMap && mapSyncDebounceTimer === null) {
+        // Bound the wait from the first change. A continuous redraw must
+        // not postpone delivery until the map has been quiet for 80 ms.
         mapSyncDebounceTimer=setTimeout(() => {mapSyncDebounceTimer=null;broadcastDomSync();},DOM_SYNC_DEBOUNCE_MS);
       }
     });
@@ -978,37 +978,45 @@
   // snapshot string that never mentions either (so applyMapSnapshot on
   // the receiving end has nothing of theirs to accidentally overwrite).
   function mapSnapshotHtml(mapEl) {
-    const clone = mapEl.cloneNode(true);
-    if (window.ElectionNightDisplay) window.ElectionNightDisplay.canonicalize(clone);   // a seat total still counting is sent at its accepted value, never a half-counted number
-    const canvas = clone.querySelector("#pen-canvas");
-    const cursor = clone.querySelector("#pen-cursor-dot");
-    if (canvas) canvas.remove();
-    if (cursor) cursor.remove();
-    const liveNodes=Array.from(mapEl.querySelectorAll(MAP_NODE_SELECTOR));
-    const cloneNodes=Array.from(clone.querySelectorAll(MAP_NODE_SELECTOR));
     widgetTransformOrigin = mapEl.querySelector('#map-widget-layer')?.style.transformOrigin || '';
     mapNodeIds=new WeakMap();
     emptyMapLayers=new WeakSet();
     pendingMapAttributes.clear();
-    liveNodes.forEach((el,index)=>{
-      if (index > 50000 || !cloneNodes[index]) return;
-      mapNodeIds.set(el,index);
-      if (el instanceof SVGElement && el.tagName.toLowerCase()==='g' && !el.childElementCount) emptyMapLayers.add(el);
-      cloneNodes[index].setAttribute("data-remote-node",String(index));
-    });
-    // Previously every view carried every hidden world's/country's polygon
-    // through the socket and sanitizer again. Keep the empty layer shells
-    // (so element paths stay stable) and send their geometry when shown.
-    // A display change is structural and already schedules a fresh snapshot.
-    const referenced = new Set(Array.from(clone.querySelectorAll('use'))
+    // Retain definitions referenced by <use>, even under a hidden group.
+    const referenced = new Set(Array.from(mapEl.querySelectorAll('use'))
       .map(el => el.getAttribute('href') || el.getAttribute('xlink:href'))
       .filter(href => href?.startsWith('#')).map(href => href.slice(1)));
-    for (const el of clone.querySelectorAll('svg g')) {
-      if (el.style.display !== 'none' && el.getAttribute('display') !== 'none') continue;
-      if (el.closest('defs,symbol,clipPath,mask,pattern,marker')) continue;
-      if (referenced.has(el.id) || Array.from(el.querySelectorAll('[id]')).some(n=>referenced.has(n.id))) continue;
-      el.replaceChildren();
+    const needed = new Set();
+    for (const id of referenced) {
+      let el = document.getElementById(id);
+      if (!el || !mapEl.contains(el)) continue;
+      while (el && el !== mapEl) { needed.add(el); el = el.parentElement; }
     }
+    let index = 0;
+    function copyNode(el, definition = false) {
+      if (el.nodeType !== Node.ELEMENT_NODE) return el.cloneNode(true);
+      if (el.id === 'pen-canvas' || el.id === 'pen-cursor-dot') return null;
+      const clone = el.cloneNode(false);
+      if (el instanceof SVGElement || MAP_UI_NODE_IDS.has(el.id)) {
+        if (index <= 50000) {
+          mapNodeIds.set(el,index);
+          clone.setAttribute('data-remote-node',String(index++));
+        }
+        if (el instanceof SVGElement && el.localName === 'g' && !el.childElementCount) emptyMapLayers.add(el);
+      }
+      definition ||= ['defs','symbol','clipPath','mask','pattern','marker'].includes(el.localName);
+      // Skip hidden geometry BEFORE cloning it. Previously a warmed-up
+      // browser cloned and indexed all other countries, then discarded them.
+      if (el instanceof SVGElement && el.localName === 'g' && !definition && !needed.has(el)
+          && (el.style.display === 'none' || el.getAttribute('display') === 'none')) return clone;
+      for (const child of el.childNodes) {
+        const copy = copyNode(child,definition);
+        if (copy) clone.appendChild(copy);
+      }
+      return clone;
+    }
+    const clone = copyNode(mapEl);
+    if (window.ElectionNightDisplay) window.ElectionNightDisplay.canonicalize(clone);
     return clone.innerHTML;
   }
 

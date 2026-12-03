@@ -423,6 +423,163 @@
       ],
       "approvedDerivativeSha256": "c5abe5b72a3bca143bb3fca56c26db415b314b9767025b47362f3a48dcbeb85e",
       "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones."
+    },
+    {
+      "qid": "Q235137",
+      "names": [
+        "Keiko Fujimori"
+      ],
+      "country": "PER",
+      "file": "File:Presidenta Keiko Fujimori.jpg",
+      "sourceSha256": "d0455e224f84f3ffc571b371268f3d721ace6309828a0a379413d23d7a0bf0dc",
+      "crop": [
+        25,
+        20,
+        790,
+        980
+      ],
+      "previousPaths": [
+        "/static/images/peru_candidates/fujimori_cut.png"
+      ],
+      "expectedCountryItem": "Q419",
+      "reviewedCountryEvidence": "Verified Q235137 against the named politician in the PER election roster and the official publisher photograph caption. The reviewed real photograph shows the same person as that government/campaign source; no namesake substitution.",
+      "evidence": "Q235137 identifies Keiko Fujimori, matching the PER election roster. The source caption and official government, WIPO or campaign publisher identify the same person; the real photo was visually checked before cropping.",
+      "approvedDerivativeSha256": "7dd9bbdb331734695e60ecac0cfc37daa695b390ba55d6678dc00d148165892a",
+      "visualReview": "Reviewed the source and 96/48/40 pixel party-colour circle previews: complete head and chin, suitable face scale, centred head, clean transparent background. Real photographic pixels only; no generated or relit features."
+    },
+    {
+      "qid": "Q82594926",
+      "names": [
+        "Roberto Sánchez",
+        "Roberto Sánchez Palomino"
+      ],
+      "country": "PER",
+      "file": "File:Roberto Sánchez Palomino 2022.jpg",
+      "sourceSha256": "0886a5983670114b2b26760bf7da90636b62d642f5e5890d12e34756cd6112c8",
+      "crop": [
+        0,
+        35,
+        492,
+        595
+      ],
+      "previousPaths": [
+        "/static/images/peru_candidates/sanchez_cut.png"
+      ],
+      "expectedCountryItem": "Q419",
+      "reviewedCountryEvidence": "Verified Q82594926 against the named politician in the PER election roster and the official publisher photograph caption. The reviewed real photograph shows the same person as that government/campaign source; no namesake substitution.",
+      "evidence": "Q82594926 identifies Roberto Sánchez, matching the PER election roster. The source caption and official government, WIPO or campaign publisher identify the same person; the real photo was visually checked before cropping.",
+      "reviewedAlphaPolygons": [
+        [
+          [
+            100,
+            247
+          ],
+          [
+            136,
+            247
+          ],
+          [
+            139,
+            265
+          ],
+          [
+            141,
+            280
+          ],
+          [
+            151,
+            300
+          ],
+          [
+            100,
+            310
+          ]
+        ],
+        [
+          [
+            330,
+            55
+          ],
+          [
+            330,
+            65
+          ],
+          [
+            334,
+            75
+          ],
+          [
+            337,
+            85
+          ],
+          [
+            339,
+            95
+          ],
+          [
+            345,
+            106
+          ],
+          [
+            375,
+            106
+          ],
+          [
+            375,
+            55
+          ]
+        ]
+      ],
+      "approvedDerivativeSha256": "e9a2cdb0067bdd5770908bd7a0c3321a250dbce9e5ce58fc20cfb1a55d98ec9e",
+      "visualReview": "Reviewed the source and 96/48/40 pixel party-colour circle previews: complete head and chin, suitable face scale, centred head, clean transparent background. Real photographic pixels only; no generated or relit features."
+    },
+    {
+      "qid": "Q99884320",
+      "names": [
+        "Rafael López Aliaga",
+        "Rafael López-Aliaga"
+      ],
+      "country": "PER",
+      "file": "File:Rafael López-Aliaga, alcalde metropolitano de Lima.jpg",
+      "sourceSha256": "0e5bc5b87d71e67f8169b2c7519f0a8ed33a3b852ba63943ea0f4a67524d047d",
+      "crop": [
+        420,
+        30,
+        650,
+        260
+      ],
+      "previousPaths": [
+        "/static/images/peru_candidates/lopez_aliaga_cut.png"
+      ],
+      "expectedCountryItem": "Q419",
+      "reviewedCountryEvidence": "Verified Q99884320 against the named politician in the PER election roster and the official publisher photograph caption. The reviewed real photograph shows the same person as that government/campaign source; no namesake substitution.",
+      "evidence": "Q99884320 identifies Rafael López Aliaga, matching the PER election roster. The source caption and official government, WIPO or campaign publisher identify the same person; the real photo was visually checked before cropping.",
+      "sourceRenditionEvidence": "Reviewed the Ministry of Defence original Flickr photo https://www.flickr.com/photos/ministeriodedefensaperu/53256645650/ . The Commons file is a crop of this same licensed photograph; the downloaded 1024-pixel original-publisher rendition is cropped to the central subject only.",
+      "approvedDerivativeSha256": "6c0ecb9119713ba625d959532c9204c2303cc9c50345cedde8d540b4c7ff6608",
+      "visualReview": "Reviewed the source and 96/48/40 pixel party-colour circle previews: complete head and chin, suitable face scale, centred head, clean transparent background. Real photographic pixels only; no generated or relit features."
+    },
+    {
+      "qid": "Q137204778",
+      "names": [
+        "Abelardo de la Espriella"
+      ],
+      "country": "COL",
+      "file": "File:Abelardo de la Espriella Defensores de la Patria.jpg",
+      "sourceSha256": "5b6935c6ba9a774566a812379340e2e961c975fe7fdcd5455c8476f908f9daed",
+      "crop": [
+        540,
+        780,
+        2320,
+        2530
+      ],
+      "previousPaths": [
+        "/static/images/colombia_candidates/espriella_cut.png"
+      ],
+      "expectedCountryItem": "Q739",
+      "reviewedCountryEvidence": "Verified Q137204778 against the named politician in the COL election roster and the official publisher photograph caption. The reviewed real photograph shows the same person as that government/campaign source; no namesake substitution.",
+      "evidence": "Q137204778 identifies Abelardo de la Espriella, matching the COL election roster. The source caption and official government, WIPO or campaign publisher identify the same person; the real photo was visually checked before cropping. Campaign CC0 permission is confirmed by Commons VRT ticket 2026070610010498. User explicitly accepts this saluting pose.",
+      "approvedDerivativeSha256": "ea61b9e3b9e36bb37e8792b41b79827c195977e09da2fa577f30a82bfc70deda",
+      "visualReview": "Reviewed the source and 96/48/40 pixel party-colour circle previews: complete head and chin, suitable face scale, centred head, clean transparent background. Real photographic pixels only; no generated or relit features. The saluting pose is explicitly accepted by the user."
     }
   ]
 }
