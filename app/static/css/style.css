@@ -2732,29 +2732,14 @@ main { height: 100%; overflow-y: auto; }
 .app-layout.country-mode.russia-mode.russia-election-selected:not(.russia-region-selected) #russia-partylist-seats-panel { display: block; }
 .app-layout.country-mode.russia-mode.russia-election-selected #russia-region-detail-panel { display: block; }
 .app-layout.country-mode.russia-mode.russia-election-selected #russia-candidate-list { display: block; }
-/* Morocco's real 2026 general election -- national + real 12-region
-   level only, one single map view (no granularity toggle -- unlike
-   Russia, no real per-local-constituency boundary source was even
-   attempted here; see ingestion/build_morocco_election_results.py's
-   own module docstring for the real, confirmed reasons). A region's
-   own real fill is neutral/flat -- no real per-region party result
-   exists anywhere to choropleth by (same module's own docstring). */
+/* Morocco's independent regional-list and local-list ballots use the same
+   left-sidebar election controls. The 90-seat regional inset belongs only
+   to the regional map; local constituencies account for 305 separate seats. */
 .app-layout.country-mode.morocco-mode #morocco-office-toggle { display: flex; }
 .app-layout.country-mode.morocco-mode.morocco-election-selected #morocco-region-detail-panel { display: block; }
 .app-layout.country-mode.morocco-mode.morocco-election-selected #morocco-candidate-list { display: block; }
-/* #morocco-partylist-seats-panel -- that real party's own real 395-seat
-   House of Representatives total (declared post-election) or real 2021
-   baseline composition (pre-election), one dot per real seat colored by
-   that party's own real color -- same real national-seat-panel/corner-
-   seat-panel dot-grid convention as Denmark/Malta/Thailand/Nepal/
-   Germany/Sweden's own equivalents (see .national-seat-panel's own
-   comment near the top of this file). Same "national-summary level
-   only" gate as Sweden's own #sweden-leveling-seats-panel -- hidden
-   again once drilled into one specific region, since this is a real
-   NATIONAL total, not something that changes per region shown (no real
-   per-region result exists at all -- see ingestion/build_morocco_
-   election_results.py's own module docstring). */
 .app-layout.country-mode.morocco-mode.morocco-election-selected:not(.morocco-region-selected) #morocco-partylist-seats-panel { display: block; }
+.app-layout.country-mode.morocco-mode.morocco-election-selected.morocco-local-list-selected #morocco-partylist-seats-panel { display: none; }
 /* Algeria's real 2026 People's National Assembly election -- already
    complete/certified (held 2 July 2026), unlike Morocco's own still-
    upcoming one, so shown as a plain final result, no "Scheduled for"

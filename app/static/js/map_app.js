@@ -23992,7 +23992,7 @@ function moroccoRegionPartyRowHtml(p, totalVotes = null) {
   return parliamentPartyRowHtml({color:p.color, photoHtml:partyLeaderPhotosHtml(party,p.color),
     label:candidateLabelWithParty(party.leader || p.name,p.abbrev), votes:p.regionalVotes,
     pct:totalVotes > 0 && p.regionalVotes != null ? 100*p.regionalVotes/totalVotes : null,
-    seatsText:p.totalSeats != null ? parliamentSeatsPhrase(p.totalSeats) : ""});
+    seatsText:p.regionalSeats != null ? parliamentSeatsPhrase(p.regionalSeats) : ""});
 }
 
 let moroccoResults = null;
@@ -24078,6 +24078,8 @@ function renderMoroccoRegions(geojson) {
     .append("path")
     .attr("class", "morocco-region-path")
     .merge(paths)
+    .attr("class", "morocco-region-path")
+    .attr("clip-path", null)
     .interrupt()
     .attr("d", path)
     .attr("fill", (d) => moroccoRegionColor(d.id))
@@ -24173,7 +24175,7 @@ function moroccoConstituencyTooltipHtml(props) {
   return `${blocks.join("<br>")}${more}`;
 }
 
-function renderMoroccoConstituencyInfo(props, regionFeature) {
+function renderMoroccoConstituencyInfo(props, regionFeature = null) {
   const el = document.getElementById("morocco-candidate-list");
   if (!el) return;
   const constituencies = moroccoPolygonConstituencies(props);
@@ -24195,7 +24197,7 @@ function renderMoroccoConstituencyInfo(props, regionFeature) {
     ${shared}
     ${sections || `<p class="hint">No result available.</p>`}
     <p class="hint">Local-list seats only; the region's women-only regional-list seats are decided region-wide.</p>
-    <p class="hint"><a href="#" id="morocco-back-to-region-link">Back to ${regionFeature.properties.name}</a></p>
+    ${regionFeature ? `<p class="hint"><a href="#" id="morocco-back-to-region-link">Back to ${regionFeature.properties.name}</a></p>` : ""}
   `;
   const backLink = document.getElementById("morocco-back-to-region-link");
   if (backLink) {
@@ -24305,40 +24307,56 @@ function renderMoroccoRegionInfo(feature) {
   const props = feature.properties;
   const result = moroccoRegionResult(feature.id);
   const resultHtml = result && result.parties.length
-    ? `<div class="candidate-list-scroll">${result.parties.slice().sort((a,b) => b.totalSeats-a.totalSeats).map(p => moroccoRegionPartyRowHtml(p,result.parties.reduce((sum,p)=>sum+(p.regionalVotes || 0),0))).join("")}</div>`
+    ? `<div class="candidate-list-scroll">${result.parties.slice().sort((a,b) => b.regionalSeats-a.regionalSeats).map(p => moroccoRegionPartyRowHtml(p,result.parties.reduce((sum,p)=>sum+(p.regionalVotes || 0),0))).join("")}</div>`
     : `<p class="hint">No real result available for this region yet.</p>`;
   el.innerHTML = `
     <h3>${props.name}</h3>
     ${resultHtml}
-    <p class="hint"><a href="#" id="morocco-back-to-summary-link">Back to national summary</a></p>
   `;
-  const backLink = document.getElementById("morocco-back-to-summary-link");
-  if (backLink) {
-    backLink.addEventListener("click", (event) => {
-      event.preventDefault();
-      renderMoroccoNationalSummary();
-    });
-  }
 }
 
 function enterMoroccoRegionDetail(regionId) {
-  moroccoView = "region-detail";
-  currentMoroccoRegionId = regionId;
-  fetchMoroccoGeojson().then((geojson) => {
-    if (!countryViewCurrent("morocco") || moroccoView !== "region-detail" || currentMoroccoRegionId !== regionId) return;
-    const feature = geojson.features.find((f) => f.id === regionId);
-    if (!feature) return;
-    moroccoView = "region-detail";
-    currentMoroccoRegionId = regionId;
-    appLayout.classList.add("morocco-region-selected");
-    setBackButtonLabel("National Map");
-    hideCountryResultsPanel();
-    tooltip.style.display = "none";
+  // These are parallel ballots, not parent and child results. A region
+  // selects its regional-list card without changing the national map.
+  return selectParliamentaryLeaf("morocco", regionId, () => fetchMoroccoGeojson(), geojson => {
+    if (moroccoTier !== "REGIONAL") return false;
+    const feature = geojson.features.find(f => f.id === regionId);
+    if (!feature) return false;
     renderMoroccoRegionDetailPanel(feature);
-    showConstituencySummary("morocco", feature.properties.name, () => renderMoroccoRegionInfo(feature));
-    resetCountySelectMode();
-    renderMoroccoRegionDetail(regionId);
+    renderMoroccoRegionInfo(feature);
   });
+}
+
+function selectMoroccoLocalConstituency(feature) {
+  return selectParliamentaryLeaf("morocco", feature.id, () => feature.properties, props => {
+    if (moroccoTier !== "LOCAL") return false;
+    document.getElementById("morocco-region-detail").innerHTML = `<h4>${props.name}</h4>`;
+    renderMoroccoConstituencyInfo(props);
+  });
+}
+
+function renderMoroccoLocalMap(geojson, regions) {
+  moroccoLayer.selectAll(".seat-dots-layer, defs").remove();
+  const {width,height} = dims();
+  svg.attr("width",width).attr("height",height).attr("viewBox",`0 0 ${width} ${height}`);
+  updateZoomExtents(width,height);
+  if (zoomControlEl) zoomControlEl.classList.remove("hidden");
+  moroccoLayer.style("display",null).interrupt().attr("transform",null);
+  const pad = Math.min(width,height)*MAP_PADDING_RATIO;
+  // Identical country extent to the regional ballot: preserve the camera
+  // and fit both nationwide maps into the same space.
+  const projection = fitClearOfControls(d3.geoMercator(),[[pad,pad],[width-pad,height-pad]],regions);
+  const path = d3.geoPath(projection);
+  const paths = moroccoLayer.selectChildren("path").data(geojson.features,d => d.id);
+  paths.exit().remove();
+  paths.enter().append("path").merge(paths).interrupt()
+    .attr("class","morocco-constituency-path").attr("clip-path",null)
+    .attr("d",path).attr("fill",d => moroccoPolygonColor(d.properties)).attr("opacity",1)
+    .on("mousemove",(event,d) => {
+      tooltip.style.display="block";tooltip.style.left=`${event.pageX+12}px`;tooltip.style.top=`${event.pageY+12}px`;
+      tooltip.innerHTML=moroccoConstituencyTooltipHtml(d.properties);
+    }).on("mouseleave",() => {tooltip.style.display="none";})
+    .on("click",(_event,d) => selectMoroccoLocalConstituency(d));
 }
 
 // One real party's own row in the national summary -- real leader name
@@ -24348,7 +24366,7 @@ function enterMoroccoRegionDetail(regionId) {
 // ingestion/build_morocco_election_results.py's own module docstring
 // for what those mean). Pre-election, votes/seats are all real null,
 // shown as "TBD" rather than a fabricated placeholder number.
-function moroccoPartyRowHtml(party, isLeader, totalRegionalVotes = null) {
+function moroccoPartyRowHtml(party, isLeader, totalVotes = null) {
   const color = party.color || MOROCCO_PARTY_FALLBACK_COLOR;
   const rgb = hexToRgb(color);
   let rowStyle = "";
@@ -24386,10 +24404,11 @@ function moroccoPartyRowHtml(party, isLeader, totalRegionalVotes = null) {
     <div class="hint" style="margin: -0.35rem 0 0.7rem;">${baselineLine}${tierLine ? ` &middot; ${tierLine}` : ""}</div>
   `;
   }
-  const regionalVotes = party.regionalVotes != null ? party.regionalVotes : null;
+  const voteKey = moroccoTier === "LOCAL" ? "localVotes" : "regionalVotes";
+  const votes = party[voteKey] != null ? party[voteKey] : null;
   return parliamentPartyRowHtml({
     color, photoHtml: swatchHtml, label: leaderLine ? `${leaderLine} (${party.abbrev})` : party.abbrev, badge, rowClass: isLeader ? " winner" : "", rowStyle,
-    votes: regionalVotes, pct: regionalVotes != null && totalRegionalVotes > 0 ? 100 * regionalVotes / totalRegionalVotes : null,
+    votes, pct: votes != null && totalVotes > 0 ? 100 * votes / totalVotes : null,
     seatsText: parliamentSeatsPhrase(party.totalSeats),
     changeHtml: parliamentChangeSinceLast(party.totalSeats, baseline ? baseline.seats : null), share: null,
   });
@@ -24400,9 +24419,10 @@ function renderMoroccoNationalSummary() {
   if (!el || !moroccoResults) return;
   const parties = moroccoResults.parties.slice().sort((a,b) => (b.totalSeats ?? -1)-(a.totalSeats ?? -1));
   const anyDeclared = parties.some((p) => p.totalSeats != null);
-  const totalRegionalVotes = parties.reduce((sum, party) => sum + (party.regionalVotes || 0), 0);
+  const voteKey = moroccoTier === "LOCAL" ? "localVotes" : "regionalVotes";
+  const totalVotes = parties.reduce((sum, party) => sum + (party[voteKey] || 0), 0);
   const leader = anyDeclared ? parliamentLargestParty(parties, p => p.totalSeats) : null;
-  const rows = parties.map(p => moroccoPartyRowHtml(p, p === leader, totalRegionalVotes)).join("");
+  const rows = parties.map(p => moroccoPartyRowHtml(p, p === leader, totalVotes)).join("");
   el.innerHTML = `
     <h3>Nationwide Results</h3>
     <div class="candidate-list-scroll">${rows}</div>
@@ -24465,11 +24485,18 @@ function renderMoroccoTopMap() {
   // so the very first render already reflects it rather than a flat
   // fallback that only corrects itself on a later re-render (same
   // reasoning as enterBrazilFromWorld's own identical Promise.all).
-  Promise.all([fetchMoroccoGeojson(), fetchMoroccoResults()]).then(([geojson]) => renderMoroccoRegions(geojson));
+  const generation = ++moroccoMapGeneration, tier = moroccoTier;
+  return Promise.all([fetchMoroccoGeojson(),fetchMoroccoResults(),
+    tier === "LOCAL" ? fetchMoroccoConstituencyGeojson() : Promise.resolve(null)]).then(([regions,_results,locals]) => {
+    if (!countryViewCurrent("morocco") || moroccoTier !== tier || generation !== moroccoMapGeneration) return;
+    if (tier === "LOCAL") renderMoroccoLocalMap(locals,regions);
+    else renderMoroccoRegions(regions);
+  });
 }
 
 function renderMoroccoTopSidebar() {
-  fetchMoroccoResults().then(() => {
+  return fetchMoroccoResults().then(() => {
+    if (!countryViewCurrent("morocco") || !appLayout.classList.contains("morocco-election-selected")) return;
     renderMoroccoNationalSummary();
     renderMoroccoPartylistSeats();
   });
@@ -24477,7 +24504,7 @@ function renderMoroccoTopSidebar() {
 
 function backToMoroccoRegionMap() {
   clearConstituencySummary("morocco");
-  moroccoView = "regions";
+  moroccoView = moroccoTier === "LOCAL" ? "constituencies" : "regions";
   currentMoroccoRegionId = null;
   appLayout.classList.remove("morocco-region-selected");
   setBackButtonLabel("World Map");
@@ -24490,8 +24517,32 @@ function backToMoroccoRegionMap() {
   renderMoroccoTopSidebar();
 }
 
-let moroccoView = "regions"; // "regions" | "region-detail"
+let moroccoTier = "REGIONAL";
+let moroccoMapGeneration = 0;
+let moroccoView = "regions"; // "regions" | "constituencies" (legacy region-detail callers retained)
 let currentMoroccoRegionId = null;
+
+function setMoroccoTier(tier) {
+  if (!countryViewCurrent("morocco") || !["REGIONAL","LOCAL"].includes(tier)) return;
+  clearParliamentaryLeafSelection();
+  clearConstituencySummary("morocco");
+  moroccoTier=tier;
+  moroccoView=tier === "LOCAL" ? "constituencies" : "regions";
+  currentMoroccoRegionId=null;
+  appLayout.classList.add("morocco-election-selected");
+  appLayout.classList.remove("morocco-region-selected");
+  appLayout.classList.toggle("morocco-local-list-selected",tier === "LOCAL");
+  document.querySelectorAll("#morocco-office-toggle button").forEach(button => {
+    const active=button.dataset.granularity === tier;
+    button.classList.toggle("active",active);button.setAttribute("aria-pressed",String(active));
+  });
+  document.getElementById("morocco-region-detail").innerHTML="";
+  setBackButtonLabel("World Map");hideCountryResultsPanel();tooltip.style.display="none";
+  resetCountySelectMode();
+  const map=renderMoroccoTopMap();
+  renderMoroccoTopSidebar();
+  return map;
+}
 
 function enterMoroccoFromWorld() {
   clearConstituencySummary("morocco");
@@ -24528,9 +24579,12 @@ function enterMoroccoFromWorld() {
   appLayout.classList.remove("russia-mode");
   appLayout.classList.remove("morocco-election-selected");
   appLayout.classList.remove("morocco-region-selected");
+  appLayout.classList.remove("morocco-local-list-selected");
+  moroccoTier = "REGIONAL";
+  ++moroccoMapGeneration;
   moroccoView = "regions";
   currentMoroccoRegionId = null;
-  document.querySelectorAll("#morocco-office-toggle button").forEach((b) => b.classList.remove("active"));
+  document.querySelectorAll("#morocco-office-toggle button").forEach((b) => { b.classList.remove("active"); b.setAttribute("aria-pressed","false"); });
   setBackButtonLabel("World Map");
   const moroccoRegionDetailEl = document.getElementById("morocco-region-detail");
   if (moroccoRegionDetailEl) moroccoRegionDetailEl.innerHTML = "";
@@ -38520,10 +38574,7 @@ document.querySelectorAll('#russia-office-toggle button[data-office="HOUSE"]').f
 
 document.querySelectorAll('#morocco-office-toggle button[data-office="HOUSE"]').forEach((btn) => {
   btn.addEventListener("click", () => {
-    btn.classList.add("active");
-    appLayout.classList.add("morocco-election-selected");
-    renderMoroccoTopMap();
-    renderMoroccoTopSidebar();
+    setMoroccoTier(btn.dataset.granularity);
   });
 });
 
