@@ -1225,6 +1225,12 @@ class _MultiModelSession:
         self._current = model
         return self
 
+    def execute(self, statement, params=None):
+        """The indexed current-row selection (app/services/snapshot_selection.py): the canned county rows."""
+        from types import SimpleNamespace
+        rows = self._rows_by_model.get(ResultSnapshot, [])
+        return SimpleNamespace(scalars=lambda: SimpleNamespace(all=lambda: rows))
+
     def filter(self, *args, **kwargs):
         return self
 

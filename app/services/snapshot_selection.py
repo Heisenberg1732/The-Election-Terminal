@@ -6,7 +6,7 @@ only the immutable, parameterized SQL structure is reused.
 """
 from functools import lru_cache
 
-from sqlalchemy import bindparam, case, func, literal_column, select
+from sqlalchemy import bindparam, case, func, literal_column, null, select, union_all
 
 
 def authority_order(snapshot):
@@ -21,14 +21,42 @@ def authority_order(snapshot):
     )
 
 
+def _places(snapshot, filters):
+    """The race's reporting places (None is the statewide total), found by seeking from one to the next in the (race, place) index. Listing them with
+    DISTINCT read every history row, which took seconds for a race with a long count."""
+    first = select(func.min(snapshot.county_fips)).where(*filters).scalar_subquery()
+    walk = select(first.label('county_fips')).cte('reporting_places', recursive=True)
+    following = (select(func.min(snapshot.county_fips)).where(*filters, snapshot.county_fips > walk.c.county_fips)
+                 .correlate(walk).scalar_subquery())
+    walk = walk.union_all(select(following).where(walk.c.county_fips.isnot(None)))
+    return union_all(select(null().label('county_fips')),
+                     select(walk.c.county_fips).where(walk.c.county_fips.isnot(None))).subquery()
+
+
+def _keys(snapshot, filters, places):
+    """The (place, candidate) pairs with any row, walked the same way: one index seek per pair instead of one read per history row."""
+    def candidate(source, *after):
+        return (select(func.min(snapshot.candidate_id))
+                .where(*filters, snapshot.county_fips.is_not_distinct_from(source.c.county_fips), *after)
+                .correlate(source).scalar_subquery().label('candidate_id'))
+    walk = select(places.c.county_fips, candidate(places)).cte('reporting_pairs', recursive=True)
+    following = select(func.min(snapshot.candidate_id)).where(
+        *filters, snapshot.county_fips.is_not_distinct_from(walk.c.county_fips),
+        snapshot.candidate_id > walk.c.candidate_id).correlate(walk).scalar_subquery()
+    walk = walk.union_all(select(walk.c.county_fips, following).where(walk.c.candidate_id.isnot(None)))
+    return select(walk.c.county_fips, walk.c.candidate_id).where(walk.c.candidate_id.isnot(None)).subquery()
+
+
 def _statement(snapshot, statewide, provider_filter=None):
     filters = [snapshot.race_id == bindparam('authority_race_id')]
     if statewide:
         filters.append(snapshot.county_fips.is_(None))
+        places = select(null().label('county_fips')).subquery()
     if provider_filter is not None:
         filters.append(provider_filter)
-    keys = (select(snapshot.county_fips, snapshot.candidate_id)
-            .where(*filters).distinct().subquery())
+    if not statewide:
+        places = _places(snapshot, filters)
+    keys = _keys(snapshot, filters, places)
     tip = (select(snapshot.id).where(
         *filters,
         snapshot.county_fips.is_not_distinct_from(keys.c.county_fips),

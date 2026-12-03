@@ -20,7 +20,7 @@ import time as monotonic_time
 from datetime import datetime, timedelta, timezone
 from typing import Awaitable, Callable
 
-from sqlalchemy import or_, and_, true
+from sqlalchemy import or_, and_, event, func, true
 from sqlalchemy.orm import Session, joinedload
 
 from app.models.election import (
@@ -200,15 +200,14 @@ def _covered_county_fips(db: Session, race_id: int) -> set[str]:
     already counted it "covered" and this app never re-fetched the real
     number that was sitting there the whole time.
     """
-    rows = (
-        db.query(ResultSnapshot)
-        .filter(ResultSnapshot.race_id == race_id, ResultSnapshot.county_fips.isnot(None))
-        .order_by(ResultSnapshot.timestamp.desc())
-        .all()
-    )
-    latest_by_county: dict[str, ResultSnapshot] = {}
-    for row in rows:
-        latest_by_county.setdefault(row.county_fips, row)
+    local = (ResultSnapshot.race_id == race_id, ResultSnapshot.county_fips.isnot(None))
+    newest = (db.query(ResultSnapshot.county_fips.label("fips"), func.max(ResultSnapshot.timestamp).label("at"))
+              .filter(*local).group_by(ResultSnapshot.county_fips).subquery())
+    # Only each county's newest rows are read: a long count keeps hundreds of thousands of older ones.
+    rows = (db.query(ResultSnapshot.county_fips, ResultSnapshot.is_final, ResultSnapshot.pct_reporting, ResultSnapshot.reporting_basis)
+            .join(newest, (ResultSnapshot.county_fips == newest.c.fips) & (ResultSnapshot.timestamp == newest.c.at))
+            .filter(*local).order_by(ResultSnapshot.id).all())
+    latest_by_county = {row.county_fips: row for row in rows}
     return {
         fips for fips, row in latest_by_county.items()
         if row.is_final or ((row.pct_reporting or 0.0) >= 1.0 and row.reporting_basis not in {"counties_reporting", "source_progress"})
@@ -378,6 +377,48 @@ def _georgia_general_requires_runoff(race: Race, records: list) -> bool:
     return bool(votes and sum(votes)>0 and max(votes)<=sum(votes)/2)
 
 
+# A count watched by two sources: comparing only with the row currently shown re-inserted the other source's unchanged figures on every poll, for ever (one
+# Connecticut race passed a million rows and its results took half a minute to load). So each source's last committed figures are remembered as well.
+AGGREGATOR_SOURCES = ("nbc_general", "fox_general", "npr_general", "civicapi")
+SENT_MEMORY_LIMIT = 400_000
+_sent_by_source: dict[tuple, tuple] = {}
+
+
+@event.listens_for(Session, "after_commit")
+def _remember_sent(session) -> None:
+    sent = session.info.pop("sent_by_source", None)
+    if sent:
+        if len(_sent_by_source) > SENT_MEMORY_LIMIT:
+            _sent_by_source.clear()          # forgetting only costs one extra row per source
+        _sent_by_source.update(sent)
+
+
+@event.listens_for(Session, "after_rollback")
+def _forget_sent(session) -> None:
+    session.info.pop("sent_by_source", None)
+
+
+def _authority(row) -> tuple:
+    """How much of snapshot_selection.authority_order comes before the timestamp."""
+    counted = row.pct_reporting if row.pct_reporting is not None and row.reporting_basis != "source_progress" else -1.0
+    return (row.votes is not None, bool(row.is_final), counted)
+
+
+def _figures(row) -> tuple:
+    return (row.votes, row.vote_pct, row.pct_reporting, bool(row.is_final), row.reporting_basis)
+
+
+def _adds_nothing(prior, rec, source: str | None, already_sent: bool) -> bool:
+    """True when this source has already sent exactly these figures and another source's row is the one shown: writing them again is not news. The one
+    repeat that is written: an official source taking the display back from a news-feed aggregator that disagrees with it at the same completeness."""
+    if not already_sent or _authority(rec) > _authority(prior):
+        return False
+    if _authority(rec) < _authority(prior) or _figures(rec) == _figures(prior):
+        return True
+    aggregator = lambda name: (name or "").startswith(AGGREGATOR_SOURCES)
+    return not (aggregator(prior.source_provider) and not aggregator(source))
+
+
 def _write_matched_snapshots(
     db: Session, race: Race, records: list, log_context: str
 ) -> tuple[list, bool]:
@@ -477,6 +518,13 @@ def _write_matched_snapshots(
             and getattr(prior, "source_provider", None) == getattr(rec, "source_provider", None)
         ):
             continue
+        source = getattr(rec, "source_provider", None)
+        winner = (candidate.id == retained_winner_id) if retained_winner_id is not None and rec.county_fips is None else None
+        key = (id(db.get_bind()), race.id, source, rec.county_fips, candidate.id)
+        sending = (*_figures(rec), winner)
+        if prior is not None and _adds_nothing(prior, rec, source, _sent_by_source.get(key) == sending):
+            continue
+        db.info.setdefault("sent_by_source", {})[key] = sending
         # Monotonicity guard (see improvements.txt plan section 5e): a real
         # count can legitimately go DOWN (a county re-tabulates, a batch is
         # pulled back), so a decrease is still written -- but it's loud:
@@ -500,11 +548,11 @@ def _write_matched_snapshots(
             is_final=rec.is_final,
             reporting_basis=rec.reporting_basis,
             source_published_at=rec.source_published_at,
-            source_provider=getattr(rec, "source_provider", None),
+            source_provider=source,
             # A call is an accepted decision, independent of the next batch's
             # counting progress. Don't lose its winner when unchanged totals
             # are replaced by a fresher snapshot.
-            winner=(candidate.id == retained_winner_id) if retained_winner_id is not None and rec.county_fips is None else None,
+            winner=winner,
         ))
         wrote_any = True
     if wrote_any:
