@@ -1,0 +1,31 @@
+"""Reviewed replacements stay consistent across names and legacy references."""
+from app.services.portrait_display import resolve, PLACEHOLDER
+from ingestion import portrait_tool
+
+
+def test_rejected_pose_and_upgrade_chains_resolve_without_oscillation():
+    old='/static/images/old.png';new='/static/images/new.png'
+    manifest={'assets':{old:{'status':'approved'}},'people':{'Q1':{'names':['Person'],'canonical':old}},'upgrades':{}}
+    review={'replacementQueue':[{'path':old,'decision':'replace'}]}
+    result=resolve(manifest,{},review)
+    assert result['names']['Person']==PLACEHOLDER
+    assert result['upgrades'][old]==PLACEHOLDER
+    manifest['upgrades']={old:new,new:'/static/images/final.png'}
+    result=resolve(manifest,{},review)
+    assert result['names']['Person']=='/static/images/final.png'
+    assert result['upgrades'][old]=='/static/images/final.png'
+    manifest['upgrades']={old:new,new:old}
+    assert resolve(manifest,{},review)['names']['Person']==PLACEHOLDER
+
+
+def test_explicit_official_portrait_can_differ_from_wikidata_p18(monkeypatch):
+    info={'title':'File:Reviewed official portrait.jpg','width':2000,'height':2500,
+          'mime':'image/jpeg','license':'CC BY 4.0','description':'Official portrait'}
+    monkeypatch.setattr(portrait_tool.portrait_sources,'commons_info',lambda titles:{info['title']:info})
+    monkeypatch.setattr(portrait_tool.portrait_sources,'shortlist',lambda qid:(_ for _ in ()).throw(AssertionError('Must use the reviewed file')))
+    monkeypatch.setattr(portrait_tool.portrait_sources,'download',lambda url:(_ for _ in ()).throw(RuntimeError('reached verified download')))
+    import pytest
+    with pytest.raises(RuntimeError,match='reached verified download'):
+        portrait_tool.publish_person(qid='Q123',names=['Person'],country='TEST',
+            evidence='Verified official portrait source caption identifies this person.',
+            file_title=info['title'],dry_run=True)

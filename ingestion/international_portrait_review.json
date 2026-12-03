@@ -1,0 +1,1617 @@
+{
+  "reviewedOn": "2026-12-02",
+  "examinedLegacyAssets": 1169,
+  "replacementQueue": [
+    {
+      "path": "/static/images/andorra_candidates/xavier_espot_cut.png",
+      "index": 1,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Democrats for Andorra + Committed Citizens",
+      "file": "andorra_parties.json",
+      "nameLeads": [
+        "Xavier Espot"
+      ]
+    },
+    {
+      "path": "/static/images/barbados_candidates/symmonds_cut.png",
+      "index": 9,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Kerrie Symmonds",
+      "file": "barbados_results.json",
+      "nameLeads": [
+        "Kerrie Symmonds"
+      ]
+    },
+    {
+      "path": "/static/images/barbados_candidates/thorne_cut.png",
+      "index": 10,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Ralph Thorne"
+      ]
+    },
+    {
+      "path": "/static/images/barbados_candidates/trotman_cut.png",
+      "index": 11,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Tyra Trotman",
+      "file": "barbados_results.json",
+      "nameLeads": [
+        "Tyra Trotman"
+      ]
+    },
+    {
+      "path": "/static/images/brazil_candidates/renan_cut.png",
+      "index": 15,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Renan Santos"
+      ]
+    },
+    {
+      "path": "/static/images/brazil_candidates/zema_cut.png",
+      "index": 16,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Romeu Zema"
+      ]
+    },
+    {
+      "path": "/static/images/bulgaria_candidates/aleksandar_tomov_cut.png",
+      "index": 17,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Aleksandar Tomov",
+      "file": "bulgaria_candidates.json",
+      "nameLeads": [
+        "Aleksandar Tomov"
+      ]
+    },
+    {
+      "path": "/static/images/bulgaria_candidates/boyko_borisov_cut.png",
+      "index": 20,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "GERB–SDS",
+      "file": "bulgaria_results.json",
+      "nameLeads": [
+        "Boyko Borisov"
+      ]
+    },
+    {
+      "path": "/static/images/bulgaria_candidates/delyan_peevski_cut.png",
+      "index": 21,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Movement for Rights and Freedoms",
+      "file": "bulgaria_results.json",
+      "nameLeads": [
+        "Delyan Peevski"
+      ]
+    },
+    {
+      "path": "/static/images/bulgaria_candidates/petar_moskov_cut.png",
+      "index": 25,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Petar Moskov",
+      "file": "bulgaria_results.json",
+      "nameLeads": [
+        "Petar Moskov",
+        "Petar Moskov & Vili Lilkov"
+      ]
+    },
+    {
+      "path": "/static/images/bulgaria_candidates/svetoslav_vitkov_cut.png",
+      "index": 27,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "People's Voice",
+      "file": "bulgaria_results.json",
+      "nameLeads": [
+        "Svetoslav Vitkov"
+      ]
+    },
+    {
+      "path": "/static/images/canada_leaders/rustad.png",
+      "index": 37,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "John Rustad"
+      ]
+    },
+    {
+      "path": "/static/images/colombia_candidates/cepeda_cut.png",
+      "index": 39,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Iván Cepeda"
+      ]
+    },
+    {
+      "path": "/static/images/colombia_candidates/espriella_cut.png",
+      "index": 40,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Abelardo de la Espriella"
+      ]
+    },
+    {
+      "path": "/static/images/colombia_candidates/fajardo_cut.png",
+      "index": 41,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Sergio Fajardo"
+      ]
+    },
+    {
+      "path": "/static/images/colombia_candidates/valencia_cut.png",
+      "index": 42,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Paloma Valencia"
+      ]
+    },
+    {
+      "path": "/static/images/com_argentina_president_candidates/axel_kicillof_cut.png",
+      "index": 43,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Axel Kicillof",
+      "file": "com_argentina_president_candidates.json",
+      "nameLeads": [
+        "Axel Kicillof"
+      ]
+    },
+    {
+      "path": "/static/images/com_argentina_president_candidates/esteban_bullrich_cut.png",
+      "index": 44,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Esteban Bullrich",
+      "file": "com_argentina_president_candidates.json",
+      "nameLeads": [
+        "Esteban Bullrich"
+      ]
+    },
+    {
+      "path": "/static/images/com_argentina_president_candidates/hernan_lacunza_cut.png",
+      "index": 45,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Hernán Lacunza",
+      "file": "com_argentina_president_candidates.json",
+      "nameLeads": [
+        "Hernán Lacunza"
+      ]
+    },
+    {
+      "path": "/static/images/com_argentina_president_candidates/juan_grabois_cut.png",
+      "index": 47,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Juan Grabois",
+      "file": "com_argentina_president_candidates.json",
+      "nameLeads": [
+        "Juan Grabois"
+      ]
+    },
+    {
+      "path": "/static/images/com_argentina_president_candidates/sergio_unac_cut.png",
+      "index": 48,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Sergio Uñac",
+      "file": "com_argentina_president_candidates.json",
+      "nameLeads": [
+        "Sergio Uñac"
+      ]
+    },
+    {
+      "path": "/static/images/costarica_candidates/ramos_cut.png",
+      "index": 60,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Álvaro Ramos Chaves"
+      ]
+    },
+    {
+      "path": "/static/images/denmark_candidates/leader_alternativet.png",
+      "index": 62,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Franciska Rosenkilde",
+      "file": "denmark_national_results.json",
+      "nameLeads": [
+        "Franciska Rosenkilde"
+      ]
+    },
+    {
+      "path": "/static/images/denmark_candidates/leader_borgernes_parti.png",
+      "index": 63,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Lars Boje Mathiesen",
+      "file": "denmark_national_results.json",
+      "nameLeads": [
+        "Lars Boje Mathiesen"
+      ]
+    },
+    {
+      "path": "/static/images/denmark_candidates/leader_danmarksdemokraterne.png",
+      "index": 64,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Inger Støjberg",
+      "file": "denmark_national_results.json",
+      "nameLeads": [
+        "Inger Støjberg"
+      ]
+    },
+    {
+      "path": "/static/images/denmark_candidates/leader_enhedslisten.png",
+      "index": 66,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Pelle Dragsted",
+      "file": "denmark_national_results.json",
+      "nameLeads": [
+        "Pelle Dragsted"
+      ]
+    },
+    {
+      "path": "/static/images/denmark_candidates/leader_liberal_alliance.png",
+      "index": 68,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Alex Vanopslagh",
+      "file": "denmark_national_results.json",
+      "nameLeads": [
+        "Alex Vanopslagh"
+      ]
+    },
+    {
+      "path": "/static/images/denmark_candidates/leader_moderaterne.png",
+      "index": 69,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Lars Løkke Rasmussen",
+      "file": "denmark_national_results.json",
+      "nameLeads": [
+        "Lars Løkke Rasmussen"
+      ]
+    },
+    {
+      "path": "/static/images/denmark_candidates/leader_radikale_venstre.png",
+      "index": 70,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Martin Lidegaard",
+      "file": "denmark_national_results.json",
+      "nameLeads": [
+        "Martin Lidegaard"
+      ]
+    },
+    {
+      "path": "/static/images/denmark_candidates/leader_sf.png",
+      "index": 71,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Pia Olsen Dyhr",
+      "file": "denmark_national_results.json",
+      "nameLeads": [
+        "Pia Olsen Dyhr"
+      ]
+    },
+    {
+      "path": "/static/images/denmark_candidates/leader_socialdemokratiet.png",
+      "index": 72,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Mette Frederiksen",
+      "file": "denmark_national_results.json",
+      "nameLeads": [
+        "Mette Frederiksen"
+      ]
+    },
+    {
+      "path": "/static/images/denmark_candidates/leader_venstre.png",
+      "index": 73,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Troels Lund Poulsen",
+      "file": "denmark_national_results.json",
+      "nameLeads": [
+        "Troels Lund Poulsen"
+      ]
+    },
+    {
+      "path": "/static/images/elsalvador_candidates/alirio_garcia_flamenco_cut.png",
+      "index": 74,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Alirio García Flamenco",
+      "file": "elsalvador_candidates.json",
+      "nameLeads": [
+        "Alirio García Flamenco"
+      ]
+    },
+    {
+      "path": "/static/images/elsalvador_candidates/manuel_flores_cut.png",
+      "index": 75,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Manuel Flores",
+      "file": "elsalvador_polls.json",
+      "nameLeads": [
+        "Manuel Flores"
+      ]
+    },
+    {
+      "path": "/static/images/elsalvador_candidates/reinaldo_carballo_cut.png",
+      "index": 77,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Reinaldo Carballo",
+      "file": "elsalvador_polls.json",
+      "nameLeads": [
+        "Reinaldo Carballo"
+      ]
+    },
+    {
+      "path": "/static/images/elsalvador_candidates/rigoberto_soto_cut.png",
+      "index": 78,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Solidary Force",
+      "file": "elsalvador_parties.json",
+      "nameLeads": [
+        "Rigoberto Soto"
+      ]
+    },
+    {
+      "path": "/static/images/estonia_candidates/lauri_laanemets_cut.png",
+      "index": 81,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Lauri Läänemets",
+      "file": "estonia_polls.json",
+      "nameLeads": [
+        "Lauri Läänemets"
+      ]
+    },
+    {
+      "path": "/static/images/estonia_candidates/mihhail_kolvart_cut.png",
+      "index": 84,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Mihhail Kõlvart",
+      "file": "estonia_polls.json",
+      "nameLeads": [
+        "Mihhail Kõlvart"
+      ]
+    },
+    {
+      "path": "/static/images/estonia_candidates/urmas_reinsalu_cut.png",
+      "index": 86,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Urmas Reinsalu",
+      "file": "estonia_polls.json",
+      "nameLeads": [
+        "Urmas Reinsalu"
+      ]
+    },
+    {
+      "path": "/static/images/faroe_candidates/leader_javnadarflokkurin.png",
+      "index": 88,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Aksel V. Johannesen",
+      "file": "faroe_national_results.json",
+      "nameLeads": [
+        "Aksel V. Johannesen"
+      ]
+    },
+    {
+      "path": "/static/images/faroe_candidates/leader_tjodveldi.png",
+      "index": 91,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Sirið Stenberg",
+      "file": "faroe_national_results.json",
+      "nameLeads": [
+        "Sirið Stenberg"
+      ]
+    },
+    {
+      "path": "/static/images/france_candidates/dominique_de_villepin.jpg",
+      "index": 95,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Dominique de Villepin",
+      "file": "france_candidates.json",
+      "nameLeads": [
+        "Dominique de Villepin"
+      ]
+    },
+    {
+      "path": "/static/images/france_candidates/fabien_roussel_cut.png",
+      "index": 98,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Fabien Roussel",
+      "file": "france_candidates.json",
+      "nameLeads": [
+        "Fabien Roussel"
+      ]
+    },
+    {
+      "path": "/static/images/france_candidates/florian_philippot_cut.png",
+      "index": 99,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Florian Philippot",
+      "file": "france_candidates.json",
+      "nameLeads": [
+        "Florian Philippot"
+      ]
+    },
+    {
+      "path": "/static/images/france_candidates/francis_lalanne_cut.png",
+      "index": 100,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Francis Lalanne",
+      "file": "france_candidates.json",
+      "nameLeads": [
+        "Francis Lalanne"
+      ]
+    },
+    {
+      "path": "/static/images/france_candidates/karim_bouamrane_cut.png",
+      "index": 105,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Karim Bouamrane",
+      "file": "france_candidates.json",
+      "nameLeads": [
+        "Karim Bouamrane"
+      ]
+    },
+    {
+      "path": "/static/images/france_candidates/marine_le_pen_cut.png",
+      "index": 106,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Marine Le Pen",
+      "file": "france_candidates.json",
+      "nameLeads": [
+        "Marine Le Pen"
+      ]
+    },
+    {
+      "path": "/static/images/france_candidates/marine_tondelier_cut.png",
+      "index": 107,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Marine Tondelier",
+      "file": "france_candidates.json",
+      "nameLeads": [
+        "Marine Tondelier"
+      ]
+    },
+    {
+      "path": "/static/images/france_candidates/natacha_polony.jpg",
+      "index": 108,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Natacha Polony",
+      "file": "france_candidates.json",
+      "nameLeads": [
+        "Natacha Polony"
+      ]
+    },
+    {
+      "path": "/static/images/france_candidates/teddy_riner.jpg",
+      "index": 112,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Teddy Riner",
+      "file": "france_candidates.json",
+      "nameLeads": [
+        "Teddy Riner"
+      ]
+    },
+    {
+      "path": "/static/images/israel_candidates/aryeh_deri_cut.png",
+      "index": 116,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Aryeh Deri",
+      "file": "israel_polls.json",
+      "nameLeads": [
+        "Aryeh Deri"
+      ]
+    },
+    {
+      "path": "/static/images/israel_candidates/itamar_ben_gvir_cut.png",
+      "index": 118,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Itamar Ben-Gvir",
+      "file": "israel_polls.json",
+      "nameLeads": [
+        "Itamar Ben-Gvir"
+      ]
+    },
+    {
+      "path": "/static/images/israel_candidates/mansour_abbas_cut.png",
+      "index": 119,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Mansour Abbas",
+      "file": "israel_polls.json",
+      "nameLeads": [
+        "Mansour Abbas"
+      ]
+    },
+    {
+      "path": "/static/images/israel_candidates/yoaz_hendel_cut.png",
+      "index": 120,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Yoaz Hendel",
+      "file": "israel_polls.json",
+      "nameLeads": [
+        "Yoaz Hendel"
+      ]
+    },
+    {
+      "path": "/static/images/israel_candidates/yousef_jabareen_cut.png",
+      "index": 121,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Yousef Jabareen",
+      "file": "israel_polls.json",
+      "nameLeads": [
+        "Yousef Jabareen"
+      ]
+    },
+    {
+      "path": "/static/images/italy_candidates/angelo_bonelli_cut.png",
+      "index": 122,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Angelo Bonelli & Nicola Fratoianni",
+      "file": "italy_polls.json",
+      "nameLeads": [
+        "Angelo Bonelli",
+        "Angelo Bonelli & Nicola Fratoianni"
+      ]
+    },
+    {
+      "path": "/static/images/italy_candidates/carlo_calenda_cut.png",
+      "index": 124,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Carlo Calenda",
+      "file": "italy_polls.json",
+      "nameLeads": [
+        "Carlo Calenda"
+      ]
+    },
+    {
+      "path": "/static/images/italy_candidates/cateno_de_luca_cut.png",
+      "index": 125,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Cateno De Luca",
+      "file": "italy_polls.json",
+      "nameLeads": [
+        "Cateno De Luca"
+      ]
+    },
+    {
+      "path": "/static/images/italy_candidates/elly_schlein_cut.png",
+      "index": 126,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Elly Schlein",
+      "file": "italy_polls.json",
+      "nameLeads": [
+        "Elly Schlein"
+      ]
+    },
+    {
+      "path": "/static/images/italy_candidates/giuseppe_conte_cut.png",
+      "index": 128,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Giuseppe Conte",
+      "file": "italy_polls.json",
+      "nameLeads": [
+        "Giuseppe Conte"
+      ]
+    },
+    {
+      "path": "/static/images/italy_candidates/matteo_renzi_cut.png",
+      "index": 130,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Matteo Renzi",
+      "file": "italy_polls.json",
+      "nameLeads": [
+        "Matteo Renzi"
+      ]
+    },
+    {
+      "path": "/static/images/italy_candidates/matteo_salvini_cut.png",
+      "index": 131,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Matteo Salvini",
+      "file": "italy_polls.json",
+      "nameLeads": [
+        "Matteo Salvini"
+      ]
+    },
+    {
+      "path": "/static/images/italy_candidates/riccardo_magi_cut.png",
+      "index": 134,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Riccardo Magi",
+      "file": "italy_polls.json",
+      "nameLeads": [
+        "Riccardo Magi"
+      ]
+    },
+    {
+      "path": "/static/images/latvia_candidates/ainars_slesers_cut.png",
+      "index": 136,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Latvia First",
+      "file": "latvia_results.json",
+      "nameLeads": [
+        "Ainārs Šlesers"
+      ]
+    },
+    {
+      "path": "/static/images/latvia_candidates/alvis_hermanis_cut.png",
+      "index": 138,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "We Change the Rules",
+      "file": "latvia_results.json",
+      "nameLeads": [
+        "Alvis Hermanis"
+      ]
+    },
+    {
+      "path": "/static/images/latvia_candidates/andris_suvajevs_cut.png",
+      "index": 140,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "The Progressives",
+      "file": "latvia_results.json",
+      "nameLeads": [
+        "Andris Šuvajevs"
+      ]
+    },
+    {
+      "path": "/static/images/latvia_candidates/arvils_aseradens_cut.png",
+      "index": 141,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "New Unity",
+      "file": "latvia_results.json",
+      "nameLeads": [
+        "Arvils Ašeradens"
+      ]
+    },
+    {
+      "path": "/static/images/leg_canada_pei_leaders/rob_lantz_cut.png",
+      "index": 152,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Progressive Conservative Party of Prince Edward Island",
+      "file": "leg_canada_pei_parties.json",
+      "nameLeads": [
+        "Rob Lantz"
+      ]
+    },
+    {
+      "path": "/static/images/leg_fiji_leaders/aseri_radrodro_cut.png",
+      "index": 153,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Social Democratic Liberal Party",
+      "file": "leg_fiji_parties.json",
+      "nameLeads": [
+        "Aseri Radrodro"
+      ]
+    },
+    {
+      "path": "/static/images/leg_fiji_leaders/inia_seruiratu_cut.png",
+      "index": 155,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "People First Party",
+      "file": "leg_fiji_parties.json",
+      "nameLeads": [
+        "Inia Seruiratu"
+      ]
+    },
+    {
+      "path": "/static/images/leg_finland_leaders/minja_koskela_cut.png",
+      "index": 161,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Minja Koskela",
+      "file": "leg_finland_polls.json",
+      "nameLeads": [
+        "Minja Koskela"
+      ]
+    },
+    {
+      "path": "/static/images/leg_finland_leaders/sofia_virta_cut.png",
+      "index": 165,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Sofia Virta",
+      "file": "leg_finland_polls.json",
+      "nameLeads": [
+        "Sofia Virta"
+      ]
+    },
+    {
+      "path": "/static/images/leg_greece_leaders/dimitris_koutsoumpas_cut.png",
+      "index": 166,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Communist Party of Greece",
+      "file": "leg_greece_parties.json",
+      "nameLeads": [
+        "Dimitris Koutsoumpas"
+      ]
+    },
+    {
+      "path": "/static/images/leg_greece_leaders/dimitris_natsios_cut.png",
+      "index": 167,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Democratic Patriotic Popular Movement \"Niki\"",
+      "file": "leg_greece_parties.json",
+      "nameLeads": [
+        "Dimitris Natsios"
+      ]
+    },
+    {
+      "path": "/static/images/leg_greece_leaders/ilias_kasidiaris.jpg",
+      "index": 169,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Alliance of Greeks",
+      "file": "leg_greece_parties.json",
+      "nameLeads": [
+        "Ilias Kasidiaris"
+      ]
+    },
+    {
+      "path": "/static/images/leg_greece_leaders/vasilis_stigkas_cut.png",
+      "index": 175,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Spartans",
+      "file": "leg_greece_parties.json",
+      "nameLeads": [
+        "Vasilis Stigkas"
+      ]
+    },
+    {
+      "path": "/static/images/leg_lesotho_leaders/mothetjoa_metsing_cut.png",
+      "index": 177,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Lesotho Congress for Democracy",
+      "file": "leg_lesotho_parties.json",
+      "nameLeads": [
+        "Mothetjoa Metsing"
+      ]
+    },
+    {
+      "path": "/static/images/leg_lesotho_leaders/nkaku_kabi_cut.png",
+      "index": 178,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "All Basotho Convention",
+      "file": "leg_lesotho_parties.json",
+      "nameLeads": [
+        "Nkaku Kabi"
+      ]
+    },
+    {
+      "path": "/static/images/leg_montenegro_leaders/vladimir_jokovic_cut.png",
+      "index": 191,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Socialist People's Party",
+      "file": "leg_montenegro_parties.json",
+      "nameLeads": [
+        "Vladimir Joković"
+      ]
+    },
+    {
+      "path": "/static/images/leg_png_leaders/julius_chan_cut.png",
+      "index": 197,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "People's Progress Party",
+      "file": "leg_png_parties.json",
+      "nameLeads": [
+        "Julius Chan"
+      ]
+    },
+    {
+      "path": "/static/images/leg_png_leaders/kerenga_kua_cut.png",
+      "index": 198,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "National Party",
+      "file": "leg_png_parties.json",
+      "nameLeads": [
+        "Kerenga Kua"
+      ]
+    },
+    {
+      "path": "/static/images/leg_png_leaders/puka_temu_cut.png",
+      "index": 201,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Our Development Party",
+      "file": "leg_png_parties.json",
+      "nameLeads": [
+        "Puka Temu"
+      ]
+    },
+    {
+      "path": "/static/images/nepal_candidates/leader_independent.png",
+      "index": 215,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Independent",
+      "file": "nepal_national_results.json",
+      "nameLeads": [
+        "Mahabir Pun"
+      ]
+    },
+    {
+      "path": "/static/images/nepal_candidates/leader_nc.png",
+      "index": 216,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Nepali Congress",
+      "file": "nepal_national_results.json",
+      "nameLeads": [
+        "Gagan Thapa"
+      ]
+    },
+    {
+      "path": "/static/images/nepal_candidates/leader_rpp.png",
+      "index": 217,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Rastriya Prajatantra Party",
+      "file": "nepal_national_results.json",
+      "nameLeads": [
+        "Rajendra Prasad Lingden"
+      ]
+    },
+    {
+      "path": "/static/images/nepal_candidates/leader_rsp.png",
+      "index": 218,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Rastriya Swatantra Party",
+      "file": "nepal_national_results.json",
+      "nameLeads": [
+        "Rabi Lamichhane"
+      ]
+    },
+    {
+      "path": "/static/images/nepal_candidates/leader_ssp.png",
+      "index": 219,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Shram Sanskriti Party",
+      "file": "nepal_national_results.json",
+      "nameLeads": [
+        "Harka Sampang"
+      ]
+    },
+    {
+      "path": "/static/images/nepal_candidates/leader_uml.png",
+      "index": 220,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "CPN (UML)",
+      "file": "nepal_national_results.json",
+      "nameLeads": [
+        "K. P. Sharma Oli"
+      ]
+    },
+    {
+      "path": "/static/images/nz_candidates/winston_peters_cut.png",
+      "index": 221,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "NZ First",
+      "file": "nz_election_results.json",
+      "nameLeads": [
+        "Winston Peters"
+      ]
+    },
+    {
+      "path": "/static/images/peru_candidates/belmont_cut.png",
+      "index": 223,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Ricardo Belmont"
+      ]
+    },
+    {
+      "path": "/static/images/peru_candidates/lopez_aliaga_cut.png",
+      "index": 225,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Rafael López Aliaga"
+      ]
+    },
+    {
+      "path": "/static/images/peru_candidates/lopez_chau_cut.png",
+      "index": 226,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Alfonso López-Chau"
+      ]
+    },
+    {
+      "path": "/static/images/peru_candidates/sanchez_cut.png",
+      "index": 228,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Roberto Sánchez"
+      ]
+    },
+    {
+      "path": "/static/images/poland_candidates/adrian_zandberg_cut.png",
+      "index": 229,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Adrian Zandberg",
+      "file": "poland_parties.json",
+      "nameLeads": [
+        "Adrian Zandberg"
+      ]
+    },
+    {
+      "path": "/static/images/poland_candidates/aleksandra_owca_cut.png",
+      "index": 230,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Aleksandra Owca & Adrian Zandberg",
+      "file": "poland_polls.json",
+      "nameLeads": [
+        "Aleksandra Owca",
+        "Aleksandra Owca & Adrian Zandberg"
+      ]
+    },
+    {
+      "path": "/static/images/poland_candidates/grzegorz_braun_cut.png",
+      "index": 232,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Grzegorz Braun",
+      "file": "poland_polls.json",
+      "nameLeads": [
+        "Grzegorz Braun"
+      ]
+    },
+    {
+      "path": "/static/images/poland_candidates/krzysztof_bosak_cut.png",
+      "index": 233,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Krzysztof Bosak",
+      "file": "poland_parties.json",
+      "nameLeads": [
+        "Krzysztof Bosak"
+      ]
+    },
+    {
+      "path": "/static/images/poland_candidates/sawomir_mentzen_cut.png",
+      "index": 236,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Sławomir Mentzen & Krzysztof Bosak",
+      "file": "poland_polls.json",
+      "nameLeads": [
+        "Sławomir Mentzen",
+        "Sławomir Mentzen & Krzysztof Bosak"
+      ]
+    },
+    {
+      "path": "/static/images/poland_candidates/wadysaw_kosiniak_kamysz_cut.png",
+      "index": 237,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Władysław Kosiniak-Kamysz",
+      "file": "poland_polls.json",
+      "nameLeads": [
+        "Władysław Kosiniak-Kamysz"
+      ]
+    },
+    {
+      "path": "/static/images/poland_candidates/wodzimierz_czarzasty_cut.png",
+      "index": 238,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Włodzimierz Czarzasty & Robert Biedroń",
+      "file": "poland_polls.json",
+      "nameLeads": [
+        "Włodzimierz Czarzasty",
+        "Włodzimierz Czarzasty & Robert Biedroń"
+      ]
+    },
+    {
+      "path": "/static/images/portugal_candidates/marques_mendes_cut.png",
+      "index": 242,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Luís Marques Mendes"
+      ]
+    },
+    {
+      "path": "/static/images/portugal_candidates/pestana_cut.png",
+      "index": 244,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "André Pestana da Silva"
+      ]
+    },
+    {
+      "path": "/static/images/portugal_candidates/pinto_cut.png",
+      "index": 245,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Jorge Pinto"
+      ]
+    },
+    {
+      "path": "/static/images/portugal_candidates/vieira_cut.png",
+      "index": 248,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": null,
+      "file": "map_app.js",
+      "nameLeads": [
+        "Manuel João Vieira"
+      ]
+    },
+    {
+      "path": "/static/images/pres_southsudan_candidates/peter_mayen_majongdit.jpg",
+      "index": 251,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Peter Mayen Majongdit",
+      "file": "pres_southsudan_candidates.json",
+      "nameLeads": [
+        "Peter Mayen Majongdit"
+      ]
+    },
+    {
+      "path": "/static/images/pres_timor_candidates/armanda_berta_dos_santos_cut.png",
+      "index": 253,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Armanda Berta dos Santos",
+      "file": "pres_timor_candidates.json",
+      "nameLeads": [
+        "Armanda Berta dos Santos"
+      ]
+    },
+    {
+      "path": "/static/images/scotland_candidates/winner_Marie_McNair.png",
+      "index": 310,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Marie McNair",
+      "file": "scotland_parliament_constituency_results.json",
+      "nameLeads": [
+        "Marie McNair"
+      ]
+    },
+    {
+      "path": "/static/images/serbia_candidates/rasim_ljajic_cut.png",
+      "index": 341,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Rasim Ljajić – Humane (SDP–CDP)",
+      "file": "serbia_election_results.json",
+      "nameLeads": [
+        "Rasim Ljajić"
+      ]
+    },
+    {
+      "path": "/static/images/serbia_candidates/slobodan_nikolic_cut.png",
+      "index": 342,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Russian Party – Serbia into BRICS – Slobodan Nikolić",
+      "file": "serbia_election_results.json",
+      "nameLeads": [
+        "Slobodan Nikolić"
+      ]
+    },
+    {
+      "path": "/static/images/serbia_candidates/vladimir_gajic_cut.png",
+      "index": 344,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Vladimir Gajić – Alternative for Serbia – People's Party, Rebellion–True Serbia",
+      "file": "serbia_election_results.json",
+      "nameLeads": [
+        "Vladimir Gajić"
+      ]
+    },
+    {
+      "path": "/static/images/slovakia_candidates/matus_sutaj_estok_cut.png",
+      "index": 351,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Matúš Šutaj Eštok",
+      "file": "slovakia_polls.json",
+      "nameLeads": [
+        "Matúš Šutaj Eštok"
+      ]
+    },
+    {
+      "path": "/static/images/slovakia_candidates/michal_simecka_cut.png",
+      "index": 352,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Michal Šimečka",
+      "file": "slovakia_polls.json",
+      "nameLeads": [
+        "Michal Šimečka"
+      ]
+    },
+    {
+      "path": "/static/images/spain_candidates/aitor_esteban_cut.png",
+      "index": 358,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Aitor Esteban",
+      "file": "spain_polls.json",
+      "nameLeads": [
+        "Aitor Esteban"
+      ]
+    },
+    {
+      "path": "/static/images/spain_candidates/jose_ignacio_garcia_cut.png",
+      "index": 366,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "José Ignacio García",
+      "file": "spain_polls.json",
+      "nameLeads": [
+        "José Ignacio García"
+      ]
+    },
+    {
+      "path": "/static/images/spain_candidates/santiago_abascal_cut.png",
+      "index": 369,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Vox",
+      "file": "spain_outgoing.json",
+      "nameLeads": [
+        "Santiago Abascal"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140252.png",
+      "index": 428,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Adrián Hegyi",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Adrián Hegyi"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140347.png",
+      "index": 505,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Nikoletta Jeckel",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Nikoletta Jeckel"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140434.png",
+      "index": 562,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Krisztina Kartnik",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Krisztina Kartnik"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140659.png",
+      "index": 762,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Balázs Trentin",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Balázs Trentin"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140832.png",
+      "index": 912,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Szilveszter Németh",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Szilveszter Németh"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140873.png",
+      "index": 945,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "János Paszicsnyek",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "János Paszicsnyek"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140876.png",
+      "index": 948,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Attila Türk",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Attila Türk"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140912.png",
+      "index": 975,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Rea Bagi",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Rea Bagi"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140914.png",
+      "index": 976,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Bettina Fodor",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Bettina Fodor"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140927.png",
+      "index": 983,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Richárd Szin",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Richárd Szin"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140948.png",
+      "index": 994,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Márton Bagyura",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Márton Bagyura"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140962.png",
+      "index": 1001,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Szabrina Abdallah-Magdy",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Szabrina Abdallah-Magdy"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140964.png",
+      "index": 1003,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Ferenc Pintér",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Ferenc Pintér"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140973.png",
+      "index": 1006,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Bertold Bokányi",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Bertold Bokányi"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140974.png",
+      "index": 1007,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "György Gór-Nagy",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "György Gór-Nagy"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/140995.png",
+      "index": 1016,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Norbert Gerencsér",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Norbert Gerencsér"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/141061.png",
+      "index": 1022,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Sándor Máté",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Sándor Máté"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/141071.png",
+      "index": 1023,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Veronika Juhász",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Veronika Juhász"
+      ]
+    },
+    {
+      "path": "/static/images/hungary_candidates/141160.png",
+      "index": 1026,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Milán Lajos",
+      "file": "hungary_results.json",
+      "nameLeads": [
+        "Milán Lajos"
+      ]
+    },
+    {
+      "path": "/static/images/japan_candidates/leader_genyu_kawamura.png",
+      "index": 1035,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Takashi Kawamura",
+      "file": "japan_national_results.json",
+      "nameLeads": [
+        "Takashi Kawamura"
+      ]
+    },
+    {
+      "path": "/static/images/japan_candidates/leader_jcp.png",
+      "index": 1036,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Japanese Communist Party",
+      "file": "japan_national_results.json",
+      "nameLeads": [
+        "Tomoko Tamura"
+      ]
+    },
+    {
+      "path": "/static/images/japan_candidates/leader_mirai.png",
+      "index": 1040,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Team Mirai",
+      "file": "japan_national_results.json",
+      "nameLeads": [
+        "Takahiro Anno"
+      ]
+    },
+    {
+      "path": "/static/images/japan_candidates/leader_reiwa.png",
+      "index": 1041,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Reiwa Shinsengumi",
+      "file": "japan_national_results.json",
+      "nameLeads": [
+        "Taro Yamamoto"
+      ]
+    },
+    {
+      "path": "/static/images/japan_candidates/winner_Hideko_Nishioka.png",
+      "index": 1068,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Hideko Nishioka",
+      "file": "japan_constituency_results.json",
+      "nameLeads": [
+        "Hideko Nishioka"
+      ]
+    },
+    {
+      "path": "/static/images/japan_candidates/winner_Junya_Ogawa.png",
+      "index": 1083,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Junya Ogawa",
+      "file": "japan_constituency_results.json",
+      "nameLeads": [
+        "Junya Ogawa"
+      ]
+    },
+    {
+      "path": "/static/images/japan_candidates/winner_Kenta_Izumi.png",
+      "index": 1095,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Kenta Izumi",
+      "file": "japan_constituency_results.json",
+      "nameLeads": [
+        "Kenta Izumi"
+      ]
+    },
+    {
+      "path": "/static/images/japan_candidates/winner_Ryohei_Iwatani.png",
+      "index": 1109,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Ryohei Iwatani",
+      "file": "japan_constituency_results.json",
+      "nameLeads": [
+        "Ryohei Iwatani"
+      ]
+    },
+    {
+      "path": "/static/images/japan_candidates/winner_Satoshi_Asano.png",
+      "index": 1114,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Satoshi Asano",
+      "file": "japan_constituency_results.json",
+      "nameLeads": [
+        "Satoshi Asano"
+      ]
+    },
+    {
+      "path": "/static/images/japan_candidates/winner_Satoshi_Umemura.png",
+      "index": 1116,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Satoshi Umemura",
+      "file": "japan_constituency_results.json",
+      "nameLeads": [
+        "Satoshi Umemura"
+      ]
+    },
+    {
+      "path": "/static/images/japan_candidates/winner_Seiji_Maehara.png",
+      "index": 1118,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Seiji Maehara",
+      "file": "japan_constituency_results.json",
+      "nameLeads": [
+        "Seiji Maehara"
+      ]
+    },
+    {
+      "path": "/static/images/japan_candidates/winner_Shintaro_Watanabe.png",
+      "index": 1127,
+      "decision": "replace",
+      "reason": "Pose, obstruction, background residue, lighting or non-portrait composition does not meet the reviewed frontal portrait standard.",
+      "name": "Shintaro Watanabe",
+      "file": "japan_constituency_results.json",
+      "nameLeads": [
+        "Shintaro Watanabe"
+      ]
+    }
+  ]
+}

@@ -2697,7 +2697,7 @@ main { height: 100%; overflow-y: auto; }
    breakdown (see renderSwedenSeatsPanel in map_app.js), shown alongside
    the vote-based #sweden-candidate-list at both the national-summary
    and drilled-into-valkrets level. */
-.app-layout.country-mode.sweden-mode.sweden-election-selected #sweden-seats-panel { display: block; }
+.app-layout.country-mode.sweden-mode.sweden-election-selected #sweden-seats-panel:empty { display: none; }
 /* #sweden-leveling-seats-panel -- a SEPARATE insert, same real
    national-seat-panel/corner-seat-panel dot-grid convention as Denmark's
    own #denmark-leveling-seats-panel (tillaegsmandater are the same real
@@ -3020,6 +3020,8 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 /* New Zealand: Shade by (Candidate Strength / Flat / Votes Left) on the electorate map; votes left is the share of an electorate's voting places still to report. */
 .app-layout.country-mode.nz-mode .color-mode-toggle { display: flex; }
 .app-layout.country-mode.nz-mode #color-mode-toggle [data-mode="VOTES_LEFT"] { display: inline-block; }
+/* Parliamentary maps share the same shading controls at every level. */
+.app-layout.country-mode.parliamentary-shading .color-mode-toggle { display: flex; }
 .app-layout.state-mode #county-select-mode-hotkeys,
 .app-layout.country-mode.peru-mode.peru-race-selected #county-select-mode-hotkeys,
 .app-layout.country-mode.colombia-mode.colombia-race-selected #county-select-mode-hotkeys,

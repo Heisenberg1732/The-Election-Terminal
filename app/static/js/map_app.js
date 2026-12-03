@@ -842,6 +842,11 @@ function syncColorModeLabels() {
     if (margin.textContent !== label) margin.textContent = label;
   }
   if (raw && raw.textContent !== "Flat") raw.textContent = "Flat";
+  const parliamentary = mode === "country" && colorModeStrengthLabel() === "Party Strength";
+  const selected = [...appLayout.classList].some(c => /(?:election|race)-selected$/.test(c))
+    || ["nz", "canada", "germany"].includes(activeCountryMap);
+  const show = parliamentary && selected;
+  if (appLayout.classList.contains("parliamentary-shading") !== show) appLayout.classList.toggle("parliamentary-shading", show);
 }
 new MutationObserver(syncColorModeLabels).observe(appLayout, { attributes: true, attributeFilter: ["class"] });
 document.addEventListener("click", () => setTimeout(syncColorModeLabels, 0), true);   // office/election buttons that change the kind without touching a class (Serbia, El Salvador)
@@ -5750,8 +5755,7 @@ function scotlandConstituencyMargin(entry) {
 }
 
 function scotlandConstituencyColor(entry) {
-  if (!entry) return NO_RESULT_COLOR;
-  return `rgb(${hexToRgb(scotlandPartyColor(entry.winner.party)).join(",")})`;
+  return scotlandConstituencyDetailColor(entry);
 }
 
 function scotlandConstituencyDetailColor(entry) {
@@ -13588,10 +13592,11 @@ function hungaryMargin(entry) {
 // constituency is simply shaded solid with its real mandate winner's party
 // color, at every zoom level, regardless of the RAW/MARGIN toggle.
 function hungaryConstituencyColor(entry) {
+  if (!entry) return NO_RESULT_COLOR;
   const winner = entry.candidates.find((c) => c.winner);
   if (!winner) return NO_RESULT_COLOR;
   const base = hexToRgb(HUNGARY_PARTY_COLORS[winner.party] || HUNGARY_DEFAULT_PARTY_COLOR);
-  return `rgb(${base.join(",")})`;
+  return countyColorMode === "RAW" ? `rgb(${base.join(",")})` : marginTintCss(base, hungaryMargin(entry));
 }
 
 // Winner-minus-runner-up for a municipality entry, same units as
@@ -14339,10 +14344,7 @@ function thailandMargin(entry) {
 // national level, same as hungaryConstituencyColor: every constituency is
 // simply shaded solid with its real winner's party color.
 function thailandConstituencyColor(entry) {
-  const winner = entry.candidates.find((c) => c.winner);
-  if (!winner) return NO_RESULT_COLOR;
-  const base = hexToRgb(thailandPartyColor(winner.party));
-  return `rgb(${base.join(",")})`;
+  return entry ? thailandConstituencyDetailColor(entry) : NO_RESULT_COLOR;
 }
 
 // Same "% Margin" vs. "Raw" model as ukConstituencyColor -- used only once
@@ -16363,10 +16365,7 @@ function maltaMargin(entry) {
 // (entry.parties is pre-sorted by votes, so the real seat-leader is
 // whichever party has the highest seat count, first-by-votes on a tie).
 function maltaDistrictColor(entry) {
-  if (!entry || !entry.parties.length) return NO_RESULT_COLOR;
-  const leader = entry.parties.reduce((best, p) => (p.seats > best.seats ? p : best), entry.parties[0]);
-  const base = hexToRgb(leader.color || MALTA_DEFAULT_PARTY_COLOR);
-  return `rgb(${base.join(",")})`;
+  return maltaDistrictDetailColor(entry);
 }
 
 // Same "% Margin" vs. "Raw" model as thailandConstituencyDetailColor --
@@ -16945,10 +16944,7 @@ function denmarkMargin(entry) {
 // Flat "who got the most votes here" color -- entry.parties[0] is the
 // real vote leader (pre-sorted).
 function denmarkDistrictColor(entry) {
-  if (!entry || !entry.parties.length) return NO_RESULT_COLOR;
-  const leader = entry.parties[0];
-  const base = hexToRgb(denmarkPartyColor(leader.party));
-  return `rgb(${base.join(",")})`;
+  return denmarkDistrictDetailColor(entry);
 }
 
 // Same "% Margin" vs. "Raw" model as maltaDistrictDetailColor -- used
@@ -18409,10 +18405,7 @@ function faroeMargin(entry) {
 // (see section header comment), so vote share is the only real
 // per-region signal to color by.
 function faroeRegionColor(entry) {
-  if (!entry || !entry.parties.length) return NO_RESULT_COLOR;
-  const leader = entry.parties[0];
-  const base = hexToRgb(leader.color || FAROE_DEFAULT_PARTY_COLOR);
-  return `rgb(${base.join(",")})`;
+  return faroeRegionDetailColor(entry);
 }
 
 // Same "% Margin" vs. "Raw" model as denmarkDistrictDetailColor -- used
@@ -19017,8 +19010,7 @@ function japanConstituencyMargin(entry) {
 // Flat winner color -- no margin tint at the national 289-constituency
 // level, same as thailandConstituencyColor/hungaryConstituencyColor.
 function japanConstituencyColor(entry) {
-  if (!entry) return NO_RESULT_COLOR;
-  return `rgb(${hexToRgb(japanPartyColor(entry.winner.party)).join(",")})`;
+  return japanConstituencyDetailColor(entry);
 }
 
 // Same "% Margin" vs. "Raw" model as thailandConstituencyDetailColor --
@@ -19109,9 +19101,7 @@ function japanBlockPlurality(blockResult) {
 }
 
 function japanBlockColor(blockResult) {
-  const top = japanBlockPlurality(blockResult);
-  if (!top) return NO_RESULT_COLOR;
-  return `rgb(${hexToRgb(japanPartyColor(top.code)).join(",")})`;
+  return japanBlockDetailColor(blockResult);
 }
 
 // Real percentage-point gap between the top two parties' own real
@@ -21313,10 +21303,7 @@ function barbadosMargin(entry) {
 // barbadosConstituencyTooltipHtml) -- only the map's own fill color is
 // flat here.
 function barbadosConstituencyColor(entry) {
-  const winner = entry.candidates.find((c) => c.winner);
-  if (!winner) return NO_RESULT_COLOR;
-  const base = hexToRgb(BARBADOS_PARTY_COLORS[winner.party] || BARBADOS_DEFAULT_PARTY_COLOR);
-  return `rgb(${base.join(",")})`;
+  return entry ? barbadosConstituencyDetailColor(entry) : NO_RESULT_COLOR;
 }
 
 // Same "% Margin" vs. "Raw" model as every other country's own detail-
@@ -21768,7 +21755,8 @@ function swedenPartyColor(party) {
 }
 
 function swedenPartyPhotoHtml(party) {
-  return `<img class="candidate-photo" src="${NO_PHOTO_AVATAR_URL}" alt="" loading="lazy" style="background: ${swedenPartyColor(party)};">`;
+  const leaders = (swedenPartyLeader(party) || "").split(" & ");
+  return leaders.map(name => partyColorPhotoHtml(window.PORTRAIT_DISPLAY?.names?.[name],swedenPartyColor(party))).join("");
 }
 
 // Real reporting fraction + a real "N of M precincts counted" line --
@@ -21878,16 +21866,7 @@ function swedenSeatMargin(entry) {
 // this valkrets's own seat data genuinely isn't populated yet (should
 // be rare); NO_RESULT_COLOR only if there's no real data at all yet.
 function swedenValkretsColor(entry) {
-  const leader = swedenSeatLeader(entry);
-  if (leader) {
-    const base = hexToRgb(swedenPartyColor(leader));
-    const margin = swedenSeatMargin(entry) ?? 0;
-    return marginTintCss(base, margin);
-  }
-  if (entry && entry.parties && entry.parties.length) {
-    return `rgb(${hexToRgb(swedenPartyColor(entry.parties[0])).join(",")})`;
-  }
-  return NO_RESULT_COLOR;
+  return swedenValkretsDetailColor(entry);
 }
 
 // Same "% Margin" vs. "Raw" model as denmarkDistrictDetailColor -- only
@@ -22023,13 +22002,9 @@ function swedenSeatRowHtml(seat, isLeader, { showLeader = false } = {}) {
 function renderSwedenSeatsPanel(seats, { headerNote = "", showLeader = false } = {}) {
   const el = document.getElementById("sweden-seats-panel");
   if (!el) return;
-  if (!seats || !seats.length) {
-    el.innerHTML = `<h3>Riksdag Seats (${swedenCertLabel()})</h3><p class="hint">No seat data available yet.</p>`;
-    return;
-  }
-  const leader = seats[0];
-  const rows = seats.map((s) => swedenSeatRowHtml(s, s === leader, { showLeader })).join("");
-  el.innerHTML = `<h3>Riksdag Seats (${swedenCertLabel()})</h3>${headerNote}<div class="candidate-list-scroll">${rows}</div>`;
+  // Votes, seats and changes already share one party row in the main list.
+  // Keep this legacy entry point for refresh callers without a duplicate list.
+  el.replaceChildren();
 }
 
 // Real nationwide preliminary composition of Sweden's 39 real
@@ -22112,7 +22087,7 @@ function renderSwedenNationalSummary() {
   const leader = parties[0];
   const rows = parties.map((p) => swedenPartyNationalRowHtml(p, p === leader)).join("");
   const meta = swedenResults.meta;
-  el.innerHTML = `<h3>National Results (Votes)</h3>${rows}${swedenReportingHtml(meta.antalValdistriktRaknade, meta.antalValdistriktSomSkaRaknas)}`;
+  el.innerHTML = `<h3>Nationwide Results</h3>${rows}${swedenReportingHtml(meta.antalValdistriktRaknade, meta.antalValdistriktSomSkaRaknas)}`;
 
   const totals = swedenResults.national;
   const headerNote = `<p class="hint">${totals.totalFastaMandat} fixed + ${totals.totalUtjamningsMandat} leveling = ${totals.totalMandat} real Riksdag seats. ${swedenIsCertified() ? "Official final count (slutlig)." : "Preliminary; not certified final."}</p>`;
@@ -23221,9 +23196,9 @@ function russiaCandidateRowHtml(cand) {
   let rowClass = "";
   let rowStyle = "";
   let badge = "";
-  const photoHtml = `<span class="candidate-photo" style="background:${color}; display:inline-block;"></span>`;
-  const voteLine = cand.votes != null && cand.pct != null
-    ? `${cand.pct.toFixed(2)}% — ${cand.votes.toLocaleString()}`
+  const photoHtml = partyColorPhotoHtml(window.PORTRAIT_DISPLAY?.names?.[cand.name],color);
+  const voteLine = cand.votes != null
+    ? `${cand.votes.toLocaleString()}${cand.pct != null ? ` — ${cand.pct.toFixed(2)}%` : ""}`
     : "";
   if (cand.winner) {
     rowClass = " winner";
@@ -23393,16 +23368,18 @@ function renderRussiaAnnexedRegions(path, results) {
 }
 
 function russiaDistrictColor(constituency) {
+  if (constituency?.candidates.some(c => Number.isFinite(c.votes))) return parliamentaryVoteColor(constituency.candidates);
   const winner = russiaConstituencyWinner(constituency);
-  return winner ? winner.color : NO_RESULT_COLOR;
+  return countyColorMode === "RAW" && winner ? winner.color : NO_RESULT_COLOR;
 }
 
 function russiaDistrictTooltipHtml(constituency) {
+  if (!constituency) return `<div class="tooltip-candidate">Results unavailable</div>`;
   const winner = russiaConstituencyWinner(constituency);
-  const statusLine = winner
-    ? `${winner.votes != null ? "Leading" : "Elected"}: ${winner.name} (${winner.party})`
-    : `${constituency.candidates.length} candidate${constituency.candidates.length === 1 ? "" : "s"} — district result not available`;
-  return `<strong>${constituency.region}</strong><div class="tooltip-candidate">District No. ${constituency.number} (${constituency.name})</div><div class="tooltip-candidate">${statusLine}</div>`;
+  const rows = constituency.candidates.slice().sort((a,b) => (b.votes ?? -1)-(a.votes ?? -1))
+    .map(c => russiaCandidateRowHtml({...c,winner:c===winner})).join("");
+  const unknown = constituency.candidates.some(c => Number.isFinite(c.votes)) ? "" : `<div class="tooltip-more">Vote totals unavailable</div>`;
+  return `<strong>${constituency.name}</strong><div class="candidate-list-scroll">${rows}</div>${unknown}`;
 }
 
 // Russia's own per-district map -- 189 of the 225 real districts have a
@@ -23872,21 +23849,7 @@ function russiaPartyRowHtml(party) {
 function renderRussiaNationalSummary() {
   const el = document.getElementById("russia-candidate-list");
   if (!el || !russiaResults) return;
-  const disputedCount = russiaResults.disputedTerritoryConstituencies.length;
-  const disputedNote = disputedCount
-    ? `<p><a href="#" id="russia-disputed-link">Disputed area candidates</a></p>`
-    : "";
-  el.innerHTML = `
-    ${russiaSeatTotalsHtml()}
-    ${disputedNote}
-  `;
-  const disputedLink = document.getElementById("russia-disputed-link");
-  if (disputedLink) {
-    disputedLink.addEventListener("click", (event) => {
-      event.preventDefault();
-      renderRussiaDisputedTerritoryList();
-    });
-  }
+  el.innerHTML = russiaSeatTotalsHtml();
 }
 
 function renderRussiaDisputedTerritoryList(regionName = null) {
@@ -25230,8 +25193,8 @@ function antiguaConstituencyWinner(constituencyId) {
 }
 
 function antiguaConstituencyColor(constituencyId) {
-  const winner = antiguaConstituencyWinner(constituencyId);
-  return (winner && winner.party && winner.party.color) || NO_RESULT_COLOR;
+  const c = antiguaResults?.constituencies.find(c => c.id === constituencyId);
+  return parliamentaryVoteColor(Object.entries(c?.votes || {}).map(([code,votes]) => ({votes,color:antiguaPartyByCode(code)?.color})));
 }
 
 function antiguaConstituencyTooltipHtml(feature) {
@@ -25665,8 +25628,7 @@ function kazakhstanPartyByCode(code) {
 function kazakhstanShapeColor(shapeId) {
   if (!kazakhstanResults) return NO_RESULT_COLOR;
   const shape = kazakhstanResults.shapes.find((s) => s.id === shapeId);
-  const party = shape && kazakhstanPartyByCode(shape.leadingParty);
-  return (party && party.color) || NO_RESULT_COLOR;
+  return parliamentaryVoteColor(Object.entries(shape?.votes || {}).map(([code,votes]) => ({votes,color:kazakhstanPartyByCode(code)?.color})));
 }
 
 function kazakhstanShapeTooltipHtml(feature) {
@@ -26141,7 +26103,7 @@ function latviaConstituencyColor(entry) {
   const leader = first ? latviaParty(first.listNumber) : null;
   if (!leader) return NO_RESULT_COLOR;
   const base = hexToRgb(leader.color || LATVIA_DEFAULT_PARTY_COLOR);
-  return marginTintCss(base, latviaSeatMargin(entry));
+  return countyColorMode === "RAW" ? `rgb(${base.join(",")})` : marginTintCss(base, latviaSeatMargin(entry));
 }
 
 function latviaMunicipalityColor(entry) {
@@ -35985,120 +35947,8 @@ document.querySelectorAll("#color-mode-toggle button").forEach((btn) => {
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.remove("active"));
     btn.classList.add("active");
     countyColorMode = btn.dataset.mode;
-    if (mode === "country" && activeCountryMap === "taiwan") {
-      repaintTaiwan();
-    } else if (mode === "country" && activeCountryMap === "spain") {
-      repaintSpainResults();
-    } else if (mode === "country" && activeCountryMap === "colombia") {
-      if (colombiaGeojson) renderColombiaCountry(colombiaGeojson);
-    } else if (mode === "country" && activeCountryMap === "uk") {
-      // Senedd's own top (national) map, shown via #uk-office-toggle's third
-      // button -- checked first since seneddLayer's display style is the
-      // one reliable signal that Senedd (not by-elections or Scotland) is
-      // the currently-active UK sub-view (see enterSeneddFromWorld/
-      // backToWorldMap, which are the only places that toggle it).
-      if (seneddLayer.style("display") !== "none" && seneddView === "top") {
-        if (seneddConstituenciesGeojson) renderSeneddConstituencies(seneddConstituenciesGeojson);
-      } else if (currentUkConstituencyId) {
-        renderUkConstituencyDetail(currentUkConstituencyId);
-      }
-    } else if (mode === "country" && activeCountryMap === "hungary") {
-      if (currentHungaryConstituencyId) renderHungaryConstituencyDetail(currentHungaryConstituencyId);
-    } else if (mode === "country" && activeCountryMap === "latvia") {
-      if (currentLatviaConstituencyId) renderLatviaConstituencyDetail(currentLatviaConstituencyId);
-    } else if (mode === "country" && activeCountryMap === "bulgaria") {
-      if (currentBulgariaConstituencyId) renderBulgariaConstituencyDetail(currentBulgariaConstituencyId);
-      else if (bulgariaView === "constituencies") renderBulgariaTopMap();
-    } else if (mode === "country" && activeCountryMap === "thailand") {
-      if (currentThailandConstituencyId) renderThailandConstituencyDetail(currentThailandConstituencyId);
-    } else if (mode === "country" && activeCountryMap === "malta") {
-      if (currentMaltaDistrictId) renderMaltaDistrictDetail(currentMaltaDistrictId);
-    } else if (mode === "country" && activeCountryMap === "denmark") {
-      // Real storkredse and the Faroe Islands'/Greenland's own overseas-
-      // territory detail are rendered by two different functions (see
-      // DENMARK_OVERSEAS_TERRITORY_IDS) -- dispatching this to the wrong
-      // one silently no-ops (Greenland's own id is never found in
-      // Denmark-proper's storkreds geojson), which is exactly what
-      // happened here before Greenland's own real kommune layer made the
-      // Raw/Margin toggle's effect actually visible while drilled in.
-      if (currentDenmarkDistrictId && DENMARK_OVERSEAS_TERRITORY_IDS.includes(currentDenmarkDistrictId)) {
-        renderDenmarkOverseasDetail(currentDenmarkDistrictId);
-      } else if (currentDenmarkDistrictId) {
-        renderDenmarkDistrictDetail(currentDenmarkDistrictId);
-      }
-    } else if (mode === "country" && activeCountryMap === "faroe") {
-      if (currentFaroeRegionId) renderFaroeRegionDetail(currentFaroeRegionId);
-    } else if (mode === "country" && activeCountryMap === "japan") {
-      if (japanView === "constituency-detail" && currentJapanConstituencyId) renderJapanConstituencyDetail(currentJapanConstituencyId);
-      else if (japanView === "block-detail" && currentJapanBlockId) renderJapanBlockDetail(currentJapanBlockId);
-    } else if (mode === "country" && activeCountryMap === "iceland") {
-      if (currentIcelandConstituencyId) renderIcelandConstituencyDetail(currentIcelandConstituencyId);
-      else if (icelandGeojson) renderIcelandConstituencies(icelandGeojson);
-    } else if (mode === "country" && activeCountryMap === "germany") {
-      if (germanyView === "constituencies" && currentGermanyStateId && germanyConstituencyGeojsonCache[currentGermanyStateId]) {
-        renderGermanyConstituencies(germanyConstituencyGeojsonCache[currentGermanyStateId]);
-      }
-    } else if (mode === "country" && activeCountryMap === "canada") {
-      if (canadaView === "riding-detail" && currentCanadaProvinceId === "british_columbia" && bcRidingsGeojson) {
-        renderBcRidings(bcRidingsGeojson);
-      } else if (canadaView === "riding-detail" && currentCanadaProvinceId === "quebec" && quebecRidingsGeojson) {
-        renderQuebecRidings(quebecRidingsGeojson);
-      } else if (canadaView === "riding-detail" && currentCanadaProvinceId === "alberta" && albertaRidingsGeojson) {
-        renderAlbertaRidings(albertaRidingsGeojson);
-      }
-    } else if (mode === "country" && activeCountryMap === "portugal") {
-      if (portugalGeojson) renderPortugalCountry(portugalGeojson);
-    } else if (mode === "country" && activeCountryMap === "barbados") {
-      if (currentBarbadosConstituencyId) renderBarbadosConstituencyDetail(currentBarbadosConstituencyId);
-      else if (barbadosGeojson) renderBarbadosConstituencies(barbadosGeojson);
-    } else if (mode === "country" && activeCountryMap === "costarica") {
-      if (costaRicaGeojson) renderCostaRicaCountry(costaRicaGeojson);
-    } else if (mode === "country" && activeCountryMap === "nepal") {
-      if (currentNepalConstituencyId) renderNepalConstituencyDetail(currentNepalConstituencyId);
-    } else if (mode === "country" && activeCountryMap === "serbia") {
-      if (serbiaGeojson) renderSerbiaMunicipalities(serbiaGeojson);
-    } else if (mode === "country" && activeCountryMap === "france") {
-      if (franceDepartmentsGeojson) renderFranceDepartments(franceDepartmentsGeojson);
-    } else if (mode === "country" && activeCountryMap === "italy") {
-      if (italyConstituenciesGeojson) renderItalyConstituencies(italyConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "poland") {
-      if (polandConstituenciesGeojson) renderPolandConstituencies(polandConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "slovakia") {
-      if (slovakiaConstituenciesGeojson) renderSlovakiaConstituencies(slovakiaConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "andorra") {
-      if (andorraConstituenciesGeojson) renderAndorraConstituencies(andorraConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "switzerland") {
-      if (switzerlandConstituenciesGeojson) renderSwitzerlandConstituencies(switzerlandConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "slovenia") {
-      if (sloveniaConstituenciesGeojson) renderSloveniaConstituencies(sloveniaConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "estonia") {
-      if (estoniaConstituenciesGeojson) renderEstoniaConstituencies(estoniaConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "mongolia") {
-      if (mongoliaConstituenciesGeojson) renderMongoliaConstituencies(mongoliaConstituenciesGeojson);
-    } else if (mode === "country" && legislativeEventFor(activeCountryMap)) {
-      if (legislativeGeojson) renderLegislativeUnits(legislativeEventFor(activeCountryMap), legislativeGeojson);
-    } else if (mode === "country" && presidentialEventFor(activeCountryMap)) {
-      if (presidentialGeojson) renderPresidentialUnits(presidentialEventFor(activeCountryMap), presidentialGeojson);
-    } else if (mode === "country" && combinedEventFor(activeCountryMap)) {
-      if (combinedGeojson) renderCombinedUnits(combinedEventFor(activeCountryMap), combinedGeojson);
-    } else if (mode === "country" && nationalShellActive()) {
-      if (nationalShellGeojson) renderNationalShell(nationalShellActive()[0], nationalShellGeojson);
-    } else if (mode === "country" && activeCountryMap === "elsalvador") {
-      renderElsalvadorMap();
-    } else if (mode === "country" && activeCountryMap === "australia") {
-      renderAustralia();
-    } else if (mode === "country" && activeCountryMap === "israel" && israelGeojson) {
-      renderIsraelRegions(israelGeojson);
-    } else if (mode === "country" && activeCountryMap === "brazil") {
-      if (brazilGeojson) renderBrazilStates(brazilGeojson);
-    } else if (mode === "country" && activeCountryMap === "nz") {
-      nzLayer.selectAll("path.nz-electorate-path").attr("fill", (d) => nzElectorateColor(d.properties.name));
-      updateShadeKey();
-    } else if (mode === "country") {
-      if (peruGeojson) renderPeruCountry(peruGeojson);
-    } else {
-      rerenderCurrentCountyView();
-    }
+    if (mode === "country") rerenderCurrentView(true);
+    else rerenderCurrentCountyView();
   });
 });
 
@@ -38923,9 +38773,9 @@ function enterHouseViaHistory(fips, districtFips) {
 // below and the sidebar-collapse toggles (see setSidebarCollapsed), since
 // collapsing a sidebar changes #map's width exactly the same way a browser
 // resize does, just without a native "resize" event to react to.
-function rerenderCurrentView() {
+function rerenderCurrentView(preserveZoom = false) {
   if (window.SwingMaps?.active) { window.SwingMaps.render(); return; }
-  resetZoom();
+  if (preserveZoom !== true) resetZoom();
   if (mode === "country") {
     if (activeCountryMap === "colombia") {
       if (appLayout.classList.contains("colombia-race-selected")) {
