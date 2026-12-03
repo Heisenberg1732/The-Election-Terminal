@@ -35872,16 +35872,33 @@ function renderRaceList(races) {
 const racesRequests = new Map();
 function fetchAndCacheRaces(fips) {
   if (racesCache[fips]) return Promise.resolve(racesCache[fips]);
-  if (racesRequests.has(fips)) return racesRequests.get(fips);
+  const year = usElectionYear;
+  const key = `${year}:${fips}`;                    // a list still arriving for another cycle's map is never reused
+  if (racesRequests.has(key)) return racesRequests.get(key);
   const request = fetch(`/api/state/${fips}/races`)
     .then((r) => { if (!r.ok) throw new Error(`Race list unavailable (${r.status})`); return r.json(); })
     .then((races) => {
       if (!Array.isArray(races)) throw new Error('Invalid race list');
-      racesCache[fips] = races;
+      if (year === usElectionYear) racesCache[fips] = races;
       return races;
-    }).finally(() => racesRequests.delete(fips));
-  racesRequests.set(fips, request);
+    }).finally(() => racesRequests.delete(key));
+  racesRequests.set(key, request);
   return request;
+}
+
+// Said in words while the list is on its way: an empty box under the General / Primary buttons reads as "this election has no results".
+function showRaceListLoading() {
+  const item = document.createElement("li");
+  item.className = "empty-hint";
+  item.textContent = "Loading elections…";
+  raceListEl.replaceChildren(item);
+}
+
+// Draws the current state's list from what is already here; when it has not arrived yet, waits for it instead of drawing an empty one.
+function refreshRaceList(fips) {
+  if (racesCache[fips]) { renderRaceList(racesCache[fips]); return; }
+  showRaceListLoading();
+  loadRaces(fips);
 }
 
 function loadRaces(fips) {
@@ -35922,7 +35939,7 @@ document.querySelectorAll("#election-sidebar .election-type-toggle button").forE
     selectedRaceIsBlanketPrimary = false; selectedRaceHasSamePartyMatchup = false;
     resetCandidateColorMap();
     if (currentStateFips) {
-      renderRaceList(racesCache[currentStateFips] || []);
+      refreshRaceList(currentStateFips);
       loadCounties(currentStateFips, null);
       raceSummaryEl.innerHTML = '<p class="hint">Select a race to see results.</p>';
       if (pollingSummaryEl) pollingSummaryEl.innerHTML = "";
@@ -35999,7 +36016,7 @@ function switchStateOfficeType(newType) {
   selectedRaceElectionType = null;
   selectedRaceIsBlanketPrimary = false; selectedRaceHasSamePartyMatchup = false;
   resetCandidateColorMap();
-  renderRaceList(racesCache[fips] || []);
+  refreshRaceList(fips);                            // after the generation bump above, so a list still loading is asked for again
   loadCounties(fips, null);
   raceSummaryEl.innerHTML = '<p class="hint">Select a race to see results.</p>';
       if (pollingSummaryEl) pollingSummaryEl.innerHTML = "";
@@ -36524,7 +36541,14 @@ function zoomIntoState(fips, name) {
 }
 
 let stateViewGeneration = 0;
+// A congressional or statewide view reached straight from the State Legislature view (a ticker or calendar link, a menu, a mirrored display) must leave it
+// first: while it still reads as open, the new view's race list and districts are never drawn and the sidebar shows only its buttons.
+function leaveStateLegislativeView() {
+  if (typeof sleg !== "undefined" && sleg.active) slegLeave();
+}
+
 function enterStateView(fips, name, initialOfficeType = "SENATE") {
+  leaveStateLegislativeView();
   const generation = ++stateViewGeneration;
   ++houseViewRequest;
   clearUsCityOverlays();
@@ -36541,7 +36565,7 @@ function enterStateView(fips, name, initialOfficeType = "SENATE") {
   mode = "state";
   updateBackToWorldBtnVisibility();
   currentStateFips = fips;
-  raceListEl.replaceChildren(); // a slow new list must never leave another state's races clickable
+  showRaceListLoading(); // a slow new list must never leave another state's races clickable
   selectedRaceId = null;
   selectedRaceElectionType = null;
   selectedRaceIsBlanketPrimary = false; selectedRaceHasSamePartyMatchup = false;
@@ -37398,7 +37422,15 @@ if (houseElectionToggleEl) {
       selectedRaceIsBlanketPrimary = false; selectedRaceHasSamePartyMatchup = false;
       resetCandidateColorMap();
       if (currentStateFips && currentDistrictFips) {
-        renderHouseRaceList(districtRacesCache[`${currentStateFips}:${currentDistrictFips}:${currentNationalOfficeType}`] || []);
+        const known = districtRacesCache[`${currentStateFips}:${currentDistrictFips}:${currentNationalOfficeType}`];
+        if (known || sleg.active) renderHouseRaceList(known || []);
+        else {                                          // still on its way: say so, rather than "no races"
+          const waiting = document.createElement("li");
+          waiting.className = "empty-hint";
+          waiting.textContent = "Loading elections…";
+          districtListEl.replaceChildren(waiting);
+          loadHouseRaces(currentStateFips, currentDistrictFips);
+        }
         loadDistrictCounties(currentStateFips, currentDistrictFips, null);
         raceSummaryEl.innerHTML = '<p class="hint">Select a race to see results.</p>';
       if (pollingSummaryEl) pollingSummaryEl.innerHTML = "";
@@ -37562,6 +37594,7 @@ function backToDistrictList() {
 // ends up on screen).
 let houseViewRequest = 0;
 function enterHouseView(fips, name, districtFipsOverride = null) {
+  leaveStateLegislativeView();
   const request = ++houseViewRequest;
   ++stateViewGeneration;
   clearUsCityOverlays();

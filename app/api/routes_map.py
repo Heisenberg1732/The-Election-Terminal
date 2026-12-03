@@ -3246,14 +3246,8 @@ def district_counties_geojson(
 
     # Same N+1 fix as state_counties_geojson above — one query for the whole
     # race instead of one per county in the district.
-    snapshots_by_county: dict[str, list[ResultSnapshot]] = {}
-    if race is not None:
-        for s in (
-            db.query(ResultSnapshot)
-            .filter(ResultSnapshot.race_id == race.id, ResultSnapshot.county_fips.isnot(None))
-            .all()
-        ):
-            snapshots_by_county.setdefault(s.county_fips, []).append(s)
+    # The current row per county and candidate only: a long count keeps hundreds of thousands of history rows, and loading them all took half a minute.
+    snapshots_by_county: dict[str, list[ResultSnapshot]] = race_calling_service.best_snapshots_by_county(db, race.id) if race is not None else {}
     advanced_names = _runoff_advanced_names(db, race) if race is not None else None
     is_blanket = _is_blanket_primary(race)
     # See state_counties_geojson's identical computation/comment: once the
@@ -3286,11 +3280,7 @@ def district_counties_geojson(
     # implying county-level precision that was never sourced.
     district_wide_props: dict | None = None
     if race is not None and not snapshots_by_county:
-        district_snaps = (
-            db.query(ResultSnapshot)
-            .filter(ResultSnapshot.race_id == race.id, ResultSnapshot.county_fips.is_(None))
-            .all()
-        )
+        district_snaps = race_calling_service.statewide_latest_snapshots(db, race.id)
         if district_snaps:
             # See state_counties_geojson's identical comment -- most
             # authoritative snapshot per candidate, not simply latest by
@@ -4044,17 +4034,9 @@ def _ap_style_county_states(db: Session, race: Race) -> list[ap_style_call_servi
         return None
     rep_id, dem_id = rep_candidates[0].id, dem_candidates[0].id
 
-    snapshots = (
-        db.query(ResultSnapshot)
-        .filter(ResultSnapshot.race_id == race.id, ResultSnapshot.county_fips.isnot(None))
-        .all()
-    )
-    if not snapshots:
+    by_county = race_calling_service.best_snapshots_by_county(db, race.id)
+    if not by_county:
         return None
-
-    by_county: dict[str, list[ResultSnapshot]] = {}
-    for s in snapshots:
-        by_county.setdefault(s.county_fips, []).append(s)
 
     counties = []
     for county_fips, county_snaps in by_county.items():
@@ -4740,12 +4722,7 @@ def _synthesize_statewide_from_counties(db: Session, race: Race) -> list[ResultS
     its own existing "no votes yet"/ballot-preview handling in that case,
     same as before this existed.
     """
-    rows = (
-        db.query(ResultSnapshot)
-        .filter(ResultSnapshot.race_id == race.id, ResultSnapshot.county_fips.isnot(None))
-        .order_by(ResultSnapshot.timestamp.desc())
-        .all()
-    )
+    rows = [row for county in race_calling_service.best_snapshots_by_county(db, race.id).values() for row in county]
     if not rows:
         return []
 

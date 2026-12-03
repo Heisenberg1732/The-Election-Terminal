@@ -171,7 +171,8 @@ def choices(db, fips):
     if race_ids:
         for rid, party in db.query(Candidate.race_id, Candidate.party).filter(Candidate.race_id.in_(race_ids), Candidate.withdrawn.is_(False)):
             parties[rid].add(party_side(party))
-        local = {r[0] for r in db.query(ResultSnapshot.race_id).filter(ResultSnapshot.race_id.in_(race_ids), ResultSnapshot.county_fips.isnot(None), ResultSnapshot.votes.isnot(None)).distinct()}
+        local = {r[0] for r in db.query(Race.id).filter(Race.id.in_(race_ids), db.query(ResultSnapshot.id).filter(
+            ResultSnapshot.race_id == Race.id, ResultSnapshot.county_fips.isnot(None), ResultSnapshot.votes.isnot(None)).exists())}
     else:
         local = set()
     rows = [dict(id=r.id, label=race_label(r), office=r.office.type.value, has_local_results=r.id in local, major_party_contest={"DEM", "REP"}.issubset(parties[r.id])) for r in races]

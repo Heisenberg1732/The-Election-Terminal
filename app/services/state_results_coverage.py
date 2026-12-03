@@ -12,7 +12,7 @@ from __future__ import annotations
 
 from sqlalchemy.orm import Session
 
-from app.models.election import ClarityElection, EnhancedVotingElection, ResultSnapshot
+from app.models.election import ClarityElection, EnhancedVotingElection, Race, ResultSnapshot
 
 # Providers whose coverage is driven by a config table rather than a fixed
 # state set (STATE_FIPS_COVERAGE is None on them).
@@ -79,10 +79,6 @@ def live_state(effective_status: str, state_fips: str, covered: set[str], has_sn
 def race_ids_with_snapshots(db: Session, race_ids: list[int]) -> set[int]:
     if not race_ids:
         return set()
-    rows = (
-        db.query(ResultSnapshot.race_id)
-        .filter(ResultSnapshot.race_id.in_(race_ids))
-        .distinct()
-        .all()
-    )
+    # One index seek per race: DISTINCT walked every history row (several seconds for Georgia's race list).
+    rows = db.query(Race.id).filter(Race.id.in_(race_ids), db.query(ResultSnapshot.id).filter(ResultSnapshot.race_id == Race.id).exists()).all()
     return {r[0] for r in rows}
