@@ -2852,11 +2852,11 @@ body.us-2027-mode #national-office-toggle [data-office]:not([data-office="GOVERN
 /* The special U.S. Senate election is a 2027 contest (Minnesota): its menu entry exists only on the 2027 map. */
 body:not(.us-2027-mode) #national-office-toggle [data-office="SENATE_SPECIAL"],
 body.us-2027-mode #nav-dropdown-dataviz,
-body.us-2027-mode .polls-nav-link, body.us-2027-mode #nav-dropdown-polls { display: none; }
+body.us-2027-mode .polls-nav-link { display: none; }
 /* The 2028 U.S. map offers Senate, House and Governor (under "Other Election Maps") and the three presidential maps, and no data or poll tools of the 2026 cycle. */
 body.us-2028-mode #national-office-toggle [data-office]:not([data-office="SENATE"]):not([data-office="HOUSE"]):not([data-office="GOVERNOR"]):not([data-office^="PRES_"]),
 body.us-2028-mode #nav-dropdown-dataviz,
-body.us-2028-mode .polls-nav-link, body.us-2028-mode #nav-dropdown-polls { display: none; }
+body.us-2028-mode .polls-nav-link { display: none; }
 .nav-label-2028 { display: none; }
 body.us-2028-mode .nav-label-usual { display: none; }
 body.us-2028-mode .nav-label-2028 { display: inline; }
@@ -3711,6 +3711,25 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 }
 /* The state legislative chamber bar belongs to the chamber map only: it follows the layout's own chamber-level flag, so no navigation path can leave it showing over a district or another view. */
 .app-layout:not(.sleg-chamber-level) #state-legislature-balance-bar { display: none; }
+/* The label under an undecided sliver too thin to hold its number (syncUndecidedCallout). */
+.senate-balance-segments > [data-edn-seg="unresolved"].is-thin { min-width: 5px; color: transparent !important; overflow: hidden; background: #9aa0a8 !important; }
+.senate-balance-callout {
+  position: absolute;
+  bottom: -0.45rem;
+  transform: translateX(-12px);
+  padding: 0 0.45rem;
+  border-radius: 999px;
+  background: #1a1a2e;
+  color: #fff;
+  font-size: 0.66rem;
+  font-weight: 700;
+  line-height: 1.5;
+  white-space: nowrap;
+  z-index: 2;
+}
+.senate-balance-callout::before { content: ""; position: absolute; left: 8px; top: -4px; border-left: 4px solid transparent; border-right: 4px solid transparent; border-bottom: 4px solid #1a1a2e; }
+.senate-balance-callout.runs-left { transform: translateX(calc(-100% + 12px)); }
+.senate-balance-callout.runs-left::before { left: auto; right: 8px; }
 /* Each party's own real seat total sits directly beside its own real
    bar segment (left of the blue end, right of the red end) rather than
    up in the title row -- the track itself takes whatever width is left

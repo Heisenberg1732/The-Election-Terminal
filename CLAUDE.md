@@ -188,6 +188,15 @@ requirements.txt
   The **Year** menu (`static/js/seat_year.js`, `/api/state/{fips}/seat-years`) is a top-bar dropdown beside the state / district title ("Year: 2028 ▾", `#nav-dropdown-seat-year`, the same look as
   the world map's Year menu) that switches a seat between years: every House district (2026 / 2028; a district that also held a 2026 special election reads 2026 Regular / 2026 Special / 2028) and
   the Senate seats that were special in 2026 and are up in 2028 (Ohio, Florida: 2026 Special / 2028). Other states' 2026 and 2028 Senate races are different seats and get no menu.
+  **Territory boxes stand in the empty top-right of the national map and never take room from it** (owner, 2026-12-02): the lower 48, Alaska and Hawaii are drawn as on every other map
+  (`territoryLayout` keeps the boxes clear of states, shrinking or sliding left). Territory tree maps are sized by registered voters (`extract_territory_registration`) and city pins follow the
+  states' ten-plus-capital rule from `extract_territory_places` (USVI/Marianas towns without a stated 2020 figure are left out); both load through `load_territory_governors`.
+  **Seat bars**: the 2028 Senate and House maps have the 2026 maps' bar (`ingestion/build_us_balance_2028.py`: seats each party keeps without an election, the 2028 ballot in grey). A few undecided
+  seats get their own "N undecided" label under the sliver (`syncUndecidedCallout`).
+  **Polls**: `/polls` is 2026; `/polls?year=2027` and `?year=2028` are those cycles' pages (Year menu in the top bar; polls appear there once loaded for those races). **Poll Grading is one
+  cumulative page for every year -- never split it.** 2028 incumbents' portraits: `ingestion/us_2028_incumbent_portraits.py` (`apply` on the server).
+- **Keep whole-map fits cheap**: `fitClearOfControls` projects a country once and answers every further question by scaling that drawing (`projectedShape`); re-projecting borders inside its
+  search froze the page ~10 s per national map. State outlines fetched again are given the first copy's geometry (`keepStateOutlines`) so fitted layouts are reused.
 - **No fabricated data**: If a data source is unavailable, show "data unavailable"
   in the UI rather than generating placeholder numbers.
 

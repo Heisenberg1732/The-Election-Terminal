@@ -352,6 +352,17 @@
         </div>
       </div>
     </div>
+    {# The U.S. polls page of each cycle (Poll Grading is cumulative, one page for all years, and stays in the Polls menu). #}
+    {% if request.url.path == '/polls' and poll_year %}
+    <div class="nav-dropdown" id="nav-dropdown-poll-year">
+      <button type="button" class="nav-dropdown-trigger">Year: {{ poll_year }} <span class="nav-dropdown-caret">&#9662;</span></button>
+      <div class="nav-dropdown-menu">
+        {% for y in (2026, 2027, 2028) %}
+        <a href="{% if y == 2026 %}/polls{% else %}/polls?year={{ y }}{% endif %}"{% if y == poll_year %} class="active"{% endif %}>{{ y }}</a>
+        {% endfor %}
+      </div>
+    </div>
+    {% endif %}
     <!-- Polls. U.S. only gets the dropdown (Election Polls / Poll Grading). Every other country keeps the ORIGINAL single "Polls" button exactly as before, pointing at that
          country's own polling (map_app.js rewrites its href per country; /polls?country=ISO3 and /polls/<country>/... pages render it directly via poll_country).
          Which of the two shows is decided by the map (setWorldNavVisible / each country's entry) and, on the server-rendered polling pages, by poll_country below. -->
@@ -360,7 +371,7 @@
     <div class="nav-dropdown{% if request.url.path.startswith('/polls') %} active{% endif %}{% if non_us_polls %} hidden{% endif %}" id="nav-dropdown-polls">
       <button type="button" class="nav-dropdown-trigger">Polls <span class="nav-dropdown-caret">&#9662;</span></button>
       <div class="nav-dropdown-menu">
-        <a class="polls-election-link{% if request.url.path == '/polls' %} active{% endif %}" href="/polls">Election Polls</a>
+        <a class="polls-election-link{% if request.url.path == '/polls' %} active{% endif %}" href="{% if poll_year and poll_year != 2026 %}/polls?year={{ poll_year }}{% else %}/polls{% endif %}">Election Polls</a>
         <a class="poll-grading-nav-link{% if request.url.path.startswith('/polls/grading') %} active{% endif %}" href="/polls/grading">Poll Grading</a>
       </div>
     </div>

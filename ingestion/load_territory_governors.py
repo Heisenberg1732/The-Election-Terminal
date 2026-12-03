@@ -30,7 +30,7 @@ import geopandas as gpd
 
 from app.db import SessionLocal
 from app.models.election import (
-    Candidate, CallBasis, County, ElectionType, Office, OfficeType, PollClose, Race, RaceStatus, ResultSnapshot, State,
+    Candidate, CallBasis, County, CountyVoterRegistration, ElectionType, Office, OfficeType, Place, PollClose, Race, RaceStatus, ResultSnapshot, State,
 )
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -293,6 +293,34 @@ def load_2028(db) -> None:
     poll_close(db, "60", date(2028, 11, 7), time(18, 0), "Pacific/Pago_Pago", "American Samoa polls 6:00 a.m.-6:00 p.m. SST (The Green Papers' American Samoa page, 'reportedly').")
 
 
+# ---- the tree map's sizes and the map's city pins ----------------------------------------------------------------------------------------------------------------------------------
+
+def load_registration(db) -> None:
+    """Registered voters per subdivision (extract_territory_registration): the tree map sizes its tiles by them, as for U.S. counties."""
+    data = read("registered_voters.json")
+    figures = [(guam_village(v), n, data["guam"]) for v, n in data["guam"]["villages"].items()]
+    figures += [(USVI_DISTRICTS[d], n, data["usvi"]) for d, n in data["usvi"]["districts"].items()]
+    figures += [(CNMI_ISLANDS[i], n, data["cnmi"]) for i, n in data["cnmi"]["islands"].items()]
+    for fips, voters, block in figures:
+        row = db.get(CountyVoterRegistration, fips)
+        if row is None:
+            row = CountyVoterRegistration(county_fips=fips)
+            db.add(row)
+        row.registered_voters, row.as_of_date, row.source_url = voters, date.fromisoformat(block["as_of"]), block["source"]
+
+
+def load_places(db) -> None:
+    """The city pins (extract_territory_places): the U.S. rule of a state's most populous places and its capital. The ids are this loader's own (the places are not in the Census file the
+    states' pins come from): the territory's FIPS, a 'T', and the place's rank in the file."""
+    data = read("places.json")
+    for state_fips, places in data["places"].items():
+        db.query(Place).filter(Place.state_fips == state_fips).delete()
+        capital = data["capitals"].get(state_fips)
+        for index, place in enumerate(places):
+            db.add(Place(fips=f"{state_fips}T{index:04d}", state_fips=state_fips, name=place["name"], lat=place["lat"], lon=place["lon"], population=place["population"],
+                         is_capital=place["name"] == capital))
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--dry-run", action="store_true")
@@ -305,6 +333,8 @@ def main() -> None:
         load_usvi(db)
         load_cnmi(db)
         load_2028(db)
+        load_registration(db)
+        load_places(db)
         if args.dry_run:
             db.rollback()
             print("dry run: rolled back")
