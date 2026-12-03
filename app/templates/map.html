@@ -16,7 +16,7 @@
       {{ navigation_preloads() | tojson }}.forEach(function (href) {
         var link = document.createElement("link");
         link.rel = "preload"; link.href = href; link.as = "fetch"; link.type = "application/json"; link.crossOrigin = "anonymous";
-        link.setAttribute("fetchpriority", "high");
+        link.setAttribute("fetchpriority", "low");      // behind the page's own scripts and the map on screen: at high priority these ~13 MB held up the first drawing
         document.head.appendChild(link);
       });
     })();
