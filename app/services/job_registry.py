@@ -17,8 +17,11 @@ from __future__ import annotations
 import asyncio
 import contextvars
 import logging
+import sys
 import threading
 import time
+import traceback
+from collections import deque
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from typing import Any, Awaitable, Callable
@@ -30,6 +33,10 @@ RESTART_BACKOFF_CAP = 300.0
 HEALTHY_RUN_SECONDS = 60.0                  # a loop that ran this long before failing starts its backoff over
 THREAD_DRAIN_SECONDS = 15.0                 # how long shutdown waits for in-flight worker threads
 LAG_PROBE_SECONDS = 0.5
+STALL_SECONDS = 0.75                        # the event loop this late is a stall every visitor feels: the watchdog records what each thread was doing
+STALL_REPORT_GAP_SECONDS = 20.0             # at most one logged report this often (the kept list still counts every stall)
+STALL_REPORTS_KEPT = 20
+STALL_STACK_DEPTH = 8
 STALE_GRACE_SECONDS = 60.0                  # a beat may be this late (beyond twice the announced interval) before the job is called stale
 
 
@@ -63,6 +70,11 @@ class JobRegistry:
         self.loop_lag_max = 0.0
         self.loop_lag_last = 0.0
         self.unfinished_threads: list[str] = []
+        self.stalls: deque[dict] = deque(maxlen=STALL_REPORTS_KEPT)
+        self.stall_count = 0
+        self._loop_beat: float | None = None
+        self._loop_thread: int | None = None
+        self._watchdog: threading.Thread | None = None
 
     # ---- lifecycle -----------------------------------------------------------------------------------------------------------------------------------------
     def reset(self) -> None:
@@ -70,6 +82,8 @@ class JobRegistry:
         self.jobs.clear()
         self.loop_lag_max = self.loop_lag_last = 0.0
         self.unfinished_threads = []
+        self.stalls.clear()
+        self.stall_count = 0
 
     def _register(self, name: str, kind: str) -> JobState:
         if name in self.jobs and self.jobs[name].task is not None and not self.jobs[name].task.done():
@@ -189,15 +203,62 @@ class JobRegistry:
 
     # ---- event-loop lag ------------------------------------------------------------------------------------------------------------------------------------
     async def _lag_probe(self) -> None:
-        while True:
-            before = time.monotonic()
-            await asyncio.sleep(LAG_PROBE_SECONDS)
-            lag = max(0.0, time.monotonic() - before - LAG_PROBE_SECONDS)
-            self.loop_lag_last = lag
-            self.loop_lag_max = max(self.loop_lag_max, lag)
+        self._loop_thread = threading.get_ident()
+        try:
+            while True:
+                before = self._loop_beat = time.monotonic()
+                await asyncio.sleep(LAG_PROBE_SECONDS)
+                lag = max(0.0, time.monotonic() - before - LAG_PROBE_SECONDS)
+                self.loop_lag_last = lag
+                self.loop_lag_max = max(self.loop_lag_max, lag)
+        finally:
+            self._loop_beat = None                              # stopped: the watchdog thread ends instead of reporting a stall that is a shutdown
 
     def start_lag_probe(self) -> asyncio.Task:
-        return self.spawn_loop("event_loop_lag_probe", self._lag_probe)
+        task = self.spawn_loop("event_loop_lag_probe", self._lag_probe)
+        if self._watchdog is None or not self._watchdog.is_alive():
+            self._watchdog = threading.Thread(target=self._watch_loop, name="event-loop-watchdog", daemon=True)
+            self._watchdog.start()
+        return task
+
+    def _watch_loop(self) -> None:
+        """A thread beside the event loop: when the probe's beat is overdue, record where every thread is, which is what says WHAT held the loop up."""
+        seen, reported, started = None, 0.0, False
+        deadline = time.monotonic() + 30
+        while True:
+            time.sleep(0.2)
+            beat = self._loop_beat
+            if beat is None:
+                if started or time.monotonic() > deadline:
+                    return
+                continue
+            started = True
+            late = time.monotonic() - beat - LAG_PROBE_SECONDS
+            if late < STALL_SECONDS or beat == seen:
+                continue
+            seen = beat
+            self.stall_count += 1
+            report = {"at": _now().isoformat(), "late_seconds": round(late, 2), "threads": self._thread_stacks()}
+            self.stalls.append(report)
+            if time.monotonic() - reported >= STALL_REPORT_GAP_SECONDS:
+                reported = time.monotonic()
+                detail = chr(10).join(f"  [{name}] " + " <- ".join(frames) for name, frames in report["threads"].items())
+                logger.warning("Event loop stalled for %.1fs (stall %d): %s", late, self.stall_count, detail)
+
+    def _thread_stacks(self) -> dict[str, list[str]]:
+        """The innermost frames of the loop's thread and of every other thread doing something (an idle pool worker says nothing)."""
+        names = {t.ident: t.name for t in threading.enumerate()}
+        out: dict[str, list[str]] = {}
+        for ident, frame in sys._current_frames().items():
+            if ident == threading.get_ident():
+                continue
+            frames = [f"{f.filename.replace(chr(92), '/').rsplit('/', 2)[-2]}/{f.filename.replace(chr(92), '/').rsplit('/', 1)[-1]}:{f.lineno} {f.name}"
+                      for f in reversed(traceback.extract_stack(frame, limit=STALL_STACK_DEPTH))]
+            if ident == self._loop_thread:
+                out["event loop"] = frames
+            elif frames and not frames[0].rsplit(" ", 1)[-1] in ("wait", "_worker", "select", "_wait_for_tstate_lock"):
+                out[f"{names.get(ident, 'thread')} {ident}"] = frames
+        return out
 
     # ---- shutdown ------------------------------------------------------------------------------------------------------------------------------------------
     async def shutdown(self, thread_timeout: float = THREAD_DRAIN_SECONDS) -> list[str]:
@@ -257,6 +318,7 @@ class JobRegistry:
             "threads_in_flight": in_flight,
             "unfinished_threads_at_last_shutdown": self.unfinished_threads,
             "event_loop_lag_seconds": {"last": round(self.loop_lag_last, 4), "max": round(self.loop_lag_max, 4)},
+            "event_loop_stalls": {"count": self.stall_count, "recent": list(self.stalls)},
             "note": "A job without reports_cycles is known to be running, not to have refreshed its data recently.",
             "jobs": jobs,
         }
