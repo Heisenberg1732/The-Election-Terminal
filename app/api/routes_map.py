@@ -1037,6 +1037,21 @@ def datasheet_pdf_file(download: int = 0):
     )
 
 
+US_POLL_YEARS = (2026, 2027, 2028)       # the U.S. polls pages, one per cycle (the Year menu on the page); Poll Grading is one cumulative database and is not split by year
+
+
+def _poll_year(request: Request) -> int:
+    year = request.query_params.get("year")
+    return int(year) if year in {str(y) for y in US_POLL_YEARS} else US_POLL_YEARS[0]
+
+
+def _calendar_poll_groups(db: Session, year: int) -> list[str]:
+    """The contests on a later cycle's calendar, as the polls page names them -- what a poll could be added for. The presidential election of 2028 has no race rows yet."""
+    offices = db.query(Office).join(Race, Race.office_id == Office.id).distinct().all()
+    labels = sorted({_poll_office_group(office) for office in offices}, key=_office_group_sort_key)
+    return (["President"] if year == 2028 else []) + labels
+
+
 @router.get("/polls")
 def polls_page(request: Request, db: Session = Depends(get_db)):
     """A flat, map-free list of every race this app has real polling data
@@ -1069,6 +1084,8 @@ def polls_page(request: Request, db: Session = Depends(get_db)):
             request, "polls.html",
             {"sections": sections, "filter_states": [], "filter_offices": [], "poll_country": country},
         )
+    year = _poll_year(request)
+    db.info["election_year"] = year                      # every race below is read in that cycle only
     race_ids = [row[0] for row in db.query(Poll.race_id).distinct().all()]
     races = (
         db.query(Race)
@@ -1137,7 +1154,8 @@ def polls_page(request: Request, db: Session = Depends(get_db)):
         })
     entries.sort(key=lambda e: (e["state_name"], e["office_label"]))
 
-    has_generic_ballot = db.query(GenericBallotPoll).first() is not None
+    # The generic ballot and the topic series are 2026's national polls: a later cycle's page shows only polls of its own races.
+    has_generic_ballot = year == US_POLL_YEARS[0] and db.query(GenericBallotPoll).first() is not None
     generic_ballot_top = polling_service.average_generic_ballot(db) if has_generic_ballot else None
     generic_ballot_candidates = generic_ballot_top["averaged"][:2] if generic_ballot_top else []
 
@@ -1165,7 +1183,7 @@ def polls_page(request: Request, db: Session = Depends(get_db)):
             "entries": None,
             "single_card": {"href": "/polls/generic-ballot", "title": "Generic Congressional Ballot", "candidates": generic_ballot_candidates},
         })
-    for topic, label in TOPIC_LABELS.items():
+    for topic, label in (TOPIC_LABELS.items() if year == US_POLL_YEARS[0] else ()):
         result = polling_service.average_topic_poll(db, topic)
         if result is None:
             continue
@@ -1191,7 +1209,8 @@ def polls_page(request: Request, db: Session = Depends(get_db)):
     )
 
     return templates.TemplateResponse(
-        request, "polls.html", {"sections": sections, "filter_states": filter_states, "filter_offices": filter_offices}
+        request, "polls.html", {"sections": sections, "filter_states": filter_states, "filter_offices": filter_offices, "poll_year": year,
+                                "calendar_groups": [] if sections or year == US_POLL_YEARS[0] else _calendar_poll_groups(db, year)}
     )
 
 
@@ -3410,7 +3429,7 @@ def state_places(
         places = db.query(Place).filter(Place.state_fips == fips).all()
 
     selected = select_top_places(places, limit)
-    clustered = city_cluster_service.cluster_places([_place_dict(p) for p in selected])
+    clustered = city_cluster_service.cluster_places([_place_dict(p) for p in selected], city_cluster_service.TERRITORY_CLUSTER_RADIUS_KM.get(fips, city_cluster_service.CLUSTER_RADIUS_KM))
     return clustered
 
 

@@ -26,6 +26,8 @@ import math
 # Francisco-Oakland at 71km, which would also pull in several
 # genuinely-separate pairs in the 60-70km range).
 CLUSTER_RADIUS_KM = 60.0
+# The territories drawn with city pins are a few tens of kilometres across: at the states' radius nearly every town would fold into one pin. Each uses a radius to its own size.
+TERRITORY_CLUSTER_RADIUS_KM = {"66": 1.5, "69": 1.5, "78": 3.0}
 
 
 def haversine_km(lat1: float, lon1: float, lat2: float, lon2: float) -> float:

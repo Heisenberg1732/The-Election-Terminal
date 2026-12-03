@@ -829,6 +829,8 @@
     // change its URL, so a browser that already cached the old copy can go
     // on serving it indefinitely regardless of the server-side fix.
     window.STATIC_DATA_VERSIONS = {
+      "us_senate_balance_2028.json": "{{ static_version('data/us_senate_balance_2028.json') }}",
+      "us_house_balance_2028.json": "{{ static_version('data/us_house_balance_2028.json') }}",
       "us_territories.geojson": "{{ static_version('data/us_territories.geojson') }}",
       "electoral_votes_2028.json": "{{ static_version('data/electoral_votes_2028.json') }}",
       "pres_split_districts.geojson": "{{ static_version('data/pres_split_districts.geojson') }}",

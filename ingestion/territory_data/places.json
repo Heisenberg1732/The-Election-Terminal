@@ -1,0 +1,190 @@
+{
+ "capitals": {
+  "66": "Hagåtña",
+  "78": "Charlotte Amalie",
+  "69": "Capitol Hill"
+ },
+ "places": {
+  "66": [
+   {
+    "name": "Agana Heights",
+    "lat": 13.46632,
+    "lon": 144.74707,
+    "population": 3673,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Hagåtña",
+    "lat": 13.47317,
+    "lon": 144.75269,
+    "population": 943,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Sånta Rita-Sumai",
+    "lat": 13.40232,
+    "lon": 144.6877,
+    "population": 6470,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Sinajana",
+    "lat": 13.45943,
+    "lon": 144.76193,
+    "population": 2611,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Humåtak",
+    "lat": 13.30888,
+    "lon": 144.66852,
+    "population": 647,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Piti",
+    "lat": 13.44105,
+    "lon": 144.68854,
+    "population": 1585,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Mongmong-Toto-Maite",
+    "lat": 13.47132,
+    "lon": 144.77116,
+    "population": 6380,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Malesso'",
+    "lat": 13.26691,
+    "lon": 144.6883,
+    "population": 1604,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Mangilao",
+    "lat": 13.46298,
+    "lon": 144.84101,
+    "population": 13476,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Talo'fo'fo",
+    "lat": 13.3357,
+    "lon": 144.71872,
+    "population": 3550,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Chalan Pago-Ordot",
+    "lat": 13.44103,
+    "lon": 144.76677,
+    "population": 7064,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Dededo",
+    "lat": 13.57591,
+    "lon": 144.85185,
+    "population": 44908,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Inalåhan",
+    "lat": 13.293,
+    "lon": 144.72798,
+    "population": 2317,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Yigo",
+    "lat": 13.57067,
+    "lon": 144.91023,
+    "population": 19339,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Barrigada",
+    "lat": 13.47738,
+    "lon": 144.80645,
+    "population": 7956,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Asan",
+    "lat": 13.45731,
+    "lon": 144.72359,
+    "population": 2011,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Yona",
+    "lat": 13.40617,
+    "lon": 144.74581,
+    "population": 6298,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Hågat",
+    "lat": 13.36353,
+    "lon": 144.66937,
+    "population": 4515,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   },
+   {
+    "name": "Tamuning",
+    "lat": 13.51293,
+    "lon": 144.81078,
+    "population": 18489,
+    "source": "https://en.wikipedia.org/wiki/Villages_of_Guam"
+   }
+  ],
+  "78": [
+   {
+    "name": "Charlotte Amalie",
+    "lat": 18.35,
+    "lon": -64.95,
+    "population": 8194,
+    "source": "https://en.wikipedia.org/wiki/Charlotte_Amalie%2C_U.S._Virgin_Islands"
+   },
+   {
+    "name": "Christiansted",
+    "lat": 17.75,
+    "lon": -64.75,
+    "population": 1866,
+    "source": "https://en.wikipedia.org/wiki/Christiansted%2C_U.S._Virgin_Islands"
+   },
+   {
+    "name": "Cruz Bay",
+    "lat": 18.33134,
+    "lon": -64.79375,
+    "population": 2772,
+    "source": "https://en.wikipedia.org/wiki/Cruz_Bay%2C_U.S._Virgin_Islands"
+   }
+  ],
+  "69": [
+   {
+    "name": "Capitol Hill",
+    "lat": 15.2,
+    "lon": 145.75194,
+    "population": 979,
+    "source": "https://en.wikipedia.org/wiki/Capitol_Hill%2C_Saipan"
+   },
+   {
+    "name": "Kagman",
+    "lat": 15.16667,
+    "lon": 145.77861,
+    "population": 4230,
+    "source": "https://en.wikipedia.org/wiki/Kagman"
+   },
+   {
+    "name": "Koblerville",
+    "lat": 15.12056,
+    "lon": 145.70639,
+    "population": 2470,
+    "source": "https://en.wikipedia.org/wiki/Koblerville"
+   }
+  ]
+ }
+}

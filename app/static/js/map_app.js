@@ -1491,6 +1491,36 @@ function mapControlBoxes(frame) {
   if (mode === "country") add({ left: frame.left + 12, top: frame.bottom - 12 - COUNTRY_KEY_CORNER[1], right: frame.left + 12 + COUNTRY_KEY_CORNER[0], bottom: frame.bottom - 12 });
   return boxes;
 }
+// A fit only ever changes a projection's size and place, and every projection here is linear in both (d3's own and the U.S. composite alike). So a country is projected ONCE, and every
+// further question about a candidate fit -- how big is it there, does it lie under a control -- is answered by scaling and shifting that one drawing instead of projecting every border
+// again (which made one national-map fit take about nine seconds).
+const projectedShapes = new WeakMap();           // object -> the drawing, and the size and place it was made at
+function projectedShape(projection, object) {
+  let entry = projectedShapes.get(object);
+  if (!entry || entry.projection !== projection) {
+    const outline = new Path2D();
+    d3.geoPath(projection, outline)(object);
+    entry = { projection, scale: projection.scale(), translate: projection.translate().slice(), outline, bounds: d3.geoPath(projection).bounds(object) };
+    projectedShapes.set(object, entry);
+  }
+  const ratio = projection.scale() / entry.scale, at = projection.translate();
+  return { entry, ratio, dx: at[0] - ratio * entry.translate[0], dy: at[1] - ratio * entry.translate[1] };
+}
+function shapeBounds(projection, object) {
+  const { entry, ratio, dx, dy } = projectedShape(projection, object);
+  const [[a, b], [c, d]] = entry.bounds;
+  return [[a * ratio + dx, b * ratio + dy], [c * ratio + dx, d * ratio + dy]];
+}
+// projection.fitExtent(extent, object), worked out from the stored drawing's bounds.
+function fitShape(projection, extent, object) {
+  const [[a, b], [c, d]] = shapeBounds(projection, object);
+  const scale = projection.scale(), at = projection.translate();
+  const unit = [(a - at[0]) / scale, (b - at[1]) / scale, (c - at[0]) / scale, (d - at[1]) / scale];       // the bounds at scale 1, translate 0
+  const w = extent[1][0] - extent[0][0], h = extent[1][1] - extent[0][1];
+  const k = Math.min(w / (unit[2] - unit[0]), h / (unit[3] - unit[1]));
+  if (!Number.isFinite(k) || k <= 0) return projection.fitExtent(extent, object);
+  return projection.scale(k).translate([extent[0][0] + (w - k * (unit[0] + unit[2])) / 2, extent[0][1] + (h - k * (unit[1] + unit[3])) / 2]);
+}
 // The first of `boxes` that part of the drawn country would lie under (drawn small on a canvas and looked at), or null.
 function coveredControl(projection, drawn, boxes, width, height) {
   const scale = 0.25;
@@ -1498,10 +1528,9 @@ function coveredControl(projection, drawn, boxes, width, height) {
   controlCoverCanvas.width = Math.ceil(width * scale);
   controlCoverCanvas.height = Math.ceil(height * scale);
   const context = controlCoverCanvas.getContext("2d", { willReadFrequently: true });
-  context.setTransform(scale, 0, 0, scale, 0, 0);
-  context.beginPath();
-  d3.geoPath(projection, context)(drawn);
-  context.fill();
+  const { entry, ratio, dx, dy } = projectedShape(projection, drawn);
+  context.setTransform(scale * ratio, 0, 0, scale * ratio, scale * dx, scale * dy);
+  context.fill(entry.outline);
   return boxes.find((box) => {
     // only the small pixels wholly inside the box: a country fitted right up to its edge is clear of it (the box already includes some clearance)
     const x = Math.max(0, Math.ceil(box.left * scale)), y = Math.max(0, Math.ceil(box.top * scale));
@@ -1522,12 +1551,18 @@ function fitClearOfControls(projection, extent, object, drawn = object) {
   let [[x0, y0], [x1, y1]] = extent;
   if (showingWorld || !width || !height || x1 - x0 < width * 0.55 || y1 - y0 < height * 0.55) return projection;
   const controls = mapControlBoxes(node.getBoundingClientRect());
-  const middle = () => { const [[a, b], [c, d]] = d3.geoPath(projection).bounds(object); return [(a + c) / 2, (b + d) / 2]; };
+  projectedShapes.delete(object);          // drawn afresh for this fit (a projection may have been turned since an earlier one)
+  projectedShapes.delete(drawn);
+  const middle = () => { const [[a, b], [c, d]] = shapeBounds(projection, object); return [(a + c) / 2, (b + d) / 2]; };
   const home = middle();      // where the plain fit put the country
   // Every way of making room (beside or above / below each box in the way), judged by how large and how central it leaves the country.
   let best = null;
-  const fit = (room) => projection.fitExtent([[room[0], room[1]], [room[2], room[3]]], object);
+  const fit = (room) => fitShape(projection, [[room[0], room[1]], [room[2], room[3]]], object);
+  const explored = new Set();              // different orders of stepping round the controls reach the same room: look at each once
   const explore = (room, depth) => {
+    const seen = room.map((v) => Math.round(v)).join(",");
+    if (explored.has(seen)) return;
+    explored.add(seen);
     fit(room);
     const box = coveredControl(projection, drawn, controls, width, height);
     if (!box) {
@@ -1553,7 +1588,7 @@ function fitClearOfControls(projection, extent, object, drawn = object) {
 // Moves a fitted country back towards `home` (first up or down, then across) as far as it can go without coming under a control.
 function slideTowards(projection, object, drawn, home, controls, width, height) {
   for (const axis of [1, 0]) {
-    const [[a, b], [c, d]] = d3.geoPath(projection).bounds(object);
+    const [[a, b], [c, d]] = shapeBounds(projection, object);
     const gap = home[axis] - (axis ? (b + d) / 2 : (a + c) / 2);
     if (Math.abs(gap) < 2) continue;
     const start = projection.translate();
@@ -3191,6 +3226,19 @@ function updateCountdownTimer(props) {
 
 const nationalGeojsonRequests = new Map();
 let nationalDataGeneration = 0;
+// The states' outlines never change while the page is open, but every office and every cycle fetches them again: each new copy is given the first copy's geometry, so a map already
+// fitted and drawn for those shapes (mapProjectionLayout) is used again instead of being worked out afresh.
+const usStateOutlines = new Map();            // state FIPS -> the geometry first received
+function keepStateOutlines(data) {
+  for (const feature of (data && data.features) || []) {
+    const fips = feature.properties && feature.properties.fips;
+    if (!fips || !feature.geometry) continue;
+    const first = usStateOutlines.get(fips);
+    if (!first) usStateOutlines.set(fips, feature.geometry);
+    else if (first.type === feature.geometry.type && first.coordinates.length === feature.geometry.coordinates.length) feature.geometry = first;
+  }
+  return data;
+}
 function fetchNationalGeojson(officeType = currentNationalOfficeType) {
   const generation = nationalDataGeneration;
   const adopt = data => {
@@ -3228,6 +3276,7 @@ function fetchNationalGeojson(officeType = currentNationalOfficeType) {
     }).catch(() => readJson(url)) : readJson(url))
     // State Legislative Elections: plain state boundaries plus each state's legislative coverage
     // (state_legislative.js / routes_state_legislative.py).
+    .then(keepStateOutlines)
     .then((data) => (officeType === "STATE_LEGISLATIVE" ? slegDecorateNational(data) : data))
     .then((data) => {
       if (generation === nationalDataGeneration) nationalGeojsonCache[officeType] = data;
@@ -9638,6 +9687,7 @@ function resetUsYearCaches() {
 // Switch which cycle the U.S. map shows: the request header, the caches that were filled for the other year, the default office and the menus (2027 offers
 // Governor only, and no data/poll tools of other cycles).
 function setUsElectionYear(year) {
+  document.querySelectorAll("a.polls-election-link").forEach((a) => { a.href = year === 2027 || year === 2028 ? `/polls?year=${year}` : "/polls"; });      // each cycle has its own polls page
   const marked = [2027, 2028].every((y) => document.body.classList.contains(`us-${y}-mode`) === (year === y));
   if (usElectionYear === year && marked) return;
   const changed = usElectionYear !== year;
@@ -29778,18 +29828,31 @@ const CHAMBER_BALANCE_CONFIGS = {
     reservedPad: -1,
   },
 };
+// The same two bars over the 2028 maps: the seats each party keeps without an election, and the seats on the 2028 ballot in grey (ingestion/build_us_balance_2028.py). They draw into the
+// same two bar elements; each cycle has its own figures and call counts.
+Object.values(CHAMBER_BALANCE_CONFIGS).forEach((config) => { config.year = 2026; });
+const CHAMBER_BALANCE_CONFIGS_2028 = {
+  SENATE: { ...CHAMBER_BALANCE_CONFIGS.SENATE, year: 2028, dataUrl: "us_senate_balance_2028.json" },
+  HOUSE: { ...CHAMBER_BALANCE_CONFIGS.HOUSE, year: 2028, dataUrl: "us_house_balance_2028.json" },
+};
+function chamberBalanceSet(year = usElectionYear) {
+  return year === 2026 ? CHAMBER_BALANCE_CONFIGS : year === 2028 ? CHAMBER_BALANCE_CONFIGS_2028 : {};
+}
+function chamberBalanceConfig(officeType = currentNationalOfficeType) {
+  return chamberBalanceSet()[officeType] || null;
+}
 
 function syncUsChamberBalanceVisibility() {
   const dock = document.getElementById('us-chamber-balance-dock');
-  const active = mode === 'national' && !showingWorld && !activeCountryMap && usElectionYear === 2026      // (their seat figures are the 2026 chambers')
-    ? CHAMBER_BALANCE_CONFIGS[currentNationalOfficeType] : null;
+  const active = mode === 'national' && !showingWorld && !activeCountryMap ? chamberBalanceConfig() : null;
   if (dock) {
     dock.classList.toggle('hidden', !active);
     dock.dataset.office = active ? active.officeType : '';
   }
   Object.values(CHAMBER_BALANCE_CONFIGS).forEach(config => {
-    config.barEl.classList.toggle('hidden', config !== active);
-    config.barEl.setAttribute('aria-hidden', String(config !== active));
+    const shown = !!active && config.barEl === active.barEl;
+    config.barEl.classList.toggle('hidden', !shown);
+    config.barEl.setAttribute('aria-hidden', String(!shown));
   });
   if (dock && active) {
     const height = Math.max(parseFloat(getComputedStyle(dock).minHeight) || 0,
@@ -29870,6 +29933,7 @@ function renderChamberBalanceBar(config) {
     // not un-hide this bar out from under that later view.
     if (requestSeq !== config.requestSeq || mode !== "national" || currentNationalOfficeType !== config.officeType) return;
     const motion = window.ElectionNightDisplay;
+    if (config.barEl.dataset.cycle !== String(config.year)) config.lastRevision = null;      // the bar last showed the other cycle: draw it anew, without motion
     const baseline = config.lastRevision == null;
     const stamp = `${callCounts.revision}|${callCounts.calledDem}|${callCounts.calledRep}|${callCounts.calledOther}`;
     if (!baseline && stamp === config.lastRevision) return;                  // an unchanged update draws nothing and moves nothing
@@ -29886,9 +29950,11 @@ function renderChamberBalanceBar(config) {
       motion.settle(config.barEl);
     }
     config.lastRevision = stamp;
+    config.barEl.dataset.cycle = String(config.year);
+    syncUndecidedCallout(config, view, balance.totalSeats);
     // Real explanatory context, kept as a hover tooltip on the bar's
     // own container (no visible title label above either bar).
-    config.barEl.title = `${balance.seatsUp} of ${balance.totalSeats} seats up in 2026 · ${balance.majoritySeats} needed for a majority · the grey block is the real seats up for election this cycle`;
+    config.barEl.title = `${balance.seatsUp} of ${balance.totalSeats} seats up in ${config.year} · ${balance.majoritySeats} needed for a majority · the grey block is the real seats up for election this cycle`;
     syncUsChamberBalanceVisibility();
   };
   // Restore accepted counts synchronously; a refresh never blanks the bar.
@@ -29896,6 +29962,28 @@ function renderChamberBalanceBar(config) {
   return Promise.all([fetchChamberBalance(config), fetchChamberCallCounts(config, requestSeq)])
     .then(([balance, counts]) => paint(balance, counts))
     .catch(error => console.warn('Chamber refresh unavailable; retaining accepted counts', error));
+}
+
+// A handful of undecided seats (a count still running, a runoff still to come) makes a grey sliver too thin to carry its number: the number then stands in its own label just under the
+// sliver, where neither the bar nor the majority marks hide it.
+function syncUndecidedCallout(config, view, totalSeats) {
+  const track = config.segmentsEl && config.segmentsEl.parentElement;
+  if (!track) return;
+  let note = track.querySelector(".senate-balance-callout");
+  const thin = view.unresolved > 0 && view.unresolved / totalSeats < 0.06;
+  const segment = config.segmentsEl.querySelector('[data-edn-seg="unresolved"]');
+  if (segment) segment.classList.toggle("is-thin", thin);
+  if (!thin) { if (note) note.remove(); return; }
+  if (!note) {
+    note = document.createElement("div");
+    note.className = "senate-balance-callout";
+    track.appendChild(note);
+  }
+  const at = ((view.demSecured + view.unresolved / 2) / totalSeats) * 100;
+  note.style.left = `${at}%`;                                   // its pointer stands under the sliver; the label runs away from the majority mark in the middle
+  note.classList.toggle("runs-left", at < 50);
+  note.textContent = `${view.unresolved} undecided`;
+  note.title = `${view.unresolved} seat${view.unresolved === 1 ? "" : "s"} not yet decided: still being counted, or awaiting a runoff`;
 }
 
 // Real, measured (never guessed) reserved space at the top of the US
@@ -30228,24 +30316,29 @@ function territoryBox(width) {
   const boxW = Math.max(62, Math.min(92, width * 0.064));
   return { boxW, boxH: boxW * 0.96, gap: 8 };
 }
-// Where the boxes go: a block anchored at the top right, as wide as fits without covering any state (tried five across first, then fewer): [{x, y}] per box, left to right and top to bottom.
+// Where the boxes go: a block along the top of the map, as far to the right as it can stand without covering any state or the District's inset -- full size first, a little smaller if the
+// northeast leaves no room; as many across as fit. Returns {boxW, boxH, places: [{x, y}]}.
 function territoryLayout(count, width, pad) {
-  const { boxW, boxH, gap } = territoryBox(width);
-  const states = nationalLayer.selectAll("path.state-path:not(.territory-inset-path):not(.dc-inset-path)").nodes().map((node) => node.getBBox()).filter((b) => b.width && b.height);
-  const place = (columns) => {
-    const rows = Math.ceil(count / columns), placed = [];
+  const base = territoryBox(width);
+  const taken = nationalLayer.selectAll("path.state-path:not(.territory-inset-path):not(.dc-inset-path), g.dc-inset rect").nodes().map((node) => node.getBBox()).filter((b) => b.width && b.height);
+  const block = (scale, columns, offset) => {
+    const boxW = base.boxW * scale, boxH = base.boxH * scale, places = [];
     for (let index = 0; index < count; index += 1) {
       const row = Math.floor(index / columns), inRow = Math.min(columns, count - row * columns), column = index - row * columns;
-      placed.push({ x: width - pad - (inRow - column) * boxW - (inRow - 1 - column) * gap, y: pad + row * (boxH + gap) });
+      places.push({ x: width - pad - offset - (inRow - column) * boxW - (inRow - 1 - column) * base.gap, y: pad + row * (boxH + base.gap) });
     }
-    return placed;
+    return { boxW, boxH, places };
   };
-  const clear = (placed) => placed.every((b) => states.every((s) => b.x + boxW + 4 < s.x || b.x - 4 > s.x + s.width || b.y + boxH + 4 < s.y || b.y - 4 > s.y + s.height));
-  for (let columns = count; columns >= 1; columns -= 1) {
-    const placed = place(columns);
-    if (clear(placed)) return placed;
+  const clear = ({ boxW, boxH, places }) => places.every((b) => taken.every((s) => b.x + boxW + 4 < s.x || b.x - 4 > s.x + s.width || b.y + boxH + 4 < s.y || b.y - 4 > s.y + s.height));
+  for (const scale of [1, 0.86, 0.74, 0.64]) {
+    for (let offset = 0; offset <= width * 0.45; offset += 12) {
+      for (let columns = count; columns >= Math.min(count, 2); columns -= 1) {
+        const candidate = block(scale, columns, offset);
+        if (candidate.places.every((b) => b.x >= pad) && clear(candidate)) return candidate;
+      }
+    }
   }
-  return place(count);
+  return block(0.64, count, 0);
 }
 // The territories' own outlines, loaded once.
 let territoryGeojson = null, territoryLoading = null;
@@ -30317,20 +30410,19 @@ function syncTerritoryInsets() {
   }
   const { width, height } = dims();
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const { boxW, boxH } = territoryBox(width);
   const kind = territoryMode();
-  const key = `${width}x${height}:${currentNationalOfficeType}:${usElectionYear}:${list.map((t) => `${t[2]}=${kind === "governor" ? JSON.stringify(t[3].election_result || t[3].status) : ""}`).join(",")}`;
+  const key = `${width}x${height}:${nationalLayer.attr("data-fit")}:${currentNationalOfficeType}:${usElectionYear}:${list.map((t) => `${t[2]}=${kind === "governor" ? JSON.stringify(t[3].election_result || t[3].status) : ""}`).join(",")}`;
   if (!g.empty() && g.attr("data-key") === key && g.selectAll("path.territory-inset-path").size() === list.length) {
     g.style("display", null);
     return;
   }
   nationalLayer.selectAll("g.territory-insets").remove();
   g = nationalLayer.append("g").attr("class", "territory-insets").attr("data-key", key);
-  const layout = territoryLayout(list.length, width, pad);
+  const { boxW, boxH, places } = territoryLayout(list.length, width, pad);
   list.forEach(([iso, name, fips, props], index) => {
     const feature = territoryGeojson.features.find((f) => f.id === iso);
     if (!feature) return;
-    const { x, y } = layout[index];
+    const { x, y } = places[index];
     g.append("rect").attr("class", "territory-inset-box").attr("x", x).attr("y", y).attr("width", boxW).attr("height", boxH).attr("pointer-events", "none");
     const focus = TERRITORY_FOCUS[iso];
     const projection = d3.geoMercator().fitExtent([[x + 6, y + 6], [x + boxW - 6, y + boxH - 17]], focus ? { type: "MultiPoint", coordinates: [[focus[0], focus[1]], [focus[2], focus[3]]] } : feature);
@@ -30358,10 +30450,10 @@ function renderNational() {
   if (mode !== "national" || showingWorld || activeCountryMap || !nationalGeojson) return;
   nationalLayer.attr('data-office', currentNationalOfficeType);
   updateNationalLegend();
-  const activeConfig = usElectionYear === 2026 ? CHAMBER_BALANCE_CONFIGS[currentNationalOfficeType] : null;
+  const activeConfig = chamberBalanceConfig();
   syncUsChamberBalanceVisibility();
   // Prime the other chamber too, so its first selection has accepted counts.
-  Object.values(CHAMBER_BALANCE_CONFIGS).forEach(config => {
+  Object.values(chamberBalanceSet()).forEach(config => {
     if (config.countsPrimed) return;
     config.countsPrimed = true;
     config.requestSeq = config.requestSeq || 0;
@@ -30371,7 +30463,7 @@ function renderNational() {
   // just switched to, if any) still needs hiding here -- renderChamber
   // BalanceBar only ever hides/shows the ONE config it's called with.
   Object.values(CHAMBER_BALANCE_CONFIGS).forEach((config) => {
-    if (config !== activeConfig) config.barEl && config.barEl.classList.add("hidden");
+    if (!activeConfig || config.barEl !== activeConfig.barEl) config.barEl && config.barEl.classList.add("hidden");
   });
   const barPromise = activeConfig ? renderChamberBalanceBar(activeConfig) : null;
   // Real self-correcting re-layout: on a bar's first-ever reveal (cold
@@ -30511,6 +30603,8 @@ function renderNational() {
   paths.exit().remove();
   nationalLayer.attr("transform", null);
   // The DC inset is updated by its existing observer before this frame.
+  nationalLayer.attr("data-fit", `${projection.scale().toFixed(2)},${projection.translate().map((v) => v.toFixed(1)).join(",")}`);
+  syncDcInset();
   syncTerritoryInsets();
   syncElectoralMap(projection, path, width, height, natPad, natPadTop);
   requestAnimationFrame(positionUsNationalLegend);
@@ -36236,7 +36330,7 @@ document.querySelectorAll("#national-office-toggle [data-office]").forEach((btn)
     syncNavDropdownActive();
     currentNationalOfficeType = btn.dataset.office;
     syncUsChamberBalanceVisibility();
-    if (mode === 'national' && CHAMBER_BALANCE_CONFIGS[currentNationalOfficeType]) renderChamberBalanceBar(CHAMBER_BALANCE_CONFIGS[currentNationalOfficeType]);
+    if (mode === 'national' && chamberBalanceConfig()) renderChamberBalanceBar(chamberBalanceConfig());
     // Same gap as enterStateView's own Senate<->Governor toggle fix
     // (2026-09-19, see its own comment) but at the national scope: this
     // switch never touched the URL, so a remote-control session (see
@@ -39464,7 +39558,7 @@ function runElectionNightRefresh() {
   const tasks = [];
   if (view.mode === "national") {
     if (view.officeType === "SENATE" || view.officeType === "GOVERNOR") tasks.push(refreshNationalStatuses(view.officeType, key));
-    const config = CHAMBER_BALANCE_CONFIGS[view.officeType];
+    const config = chamberBalanceConfig(view.officeType);
     if (config) tasks.push(renderChamberBalanceBar(config));
   } else if (view.districtOverview) {
     tasks.push(refreshDistrictStatuses(view.stateFips, view.officeType, key));

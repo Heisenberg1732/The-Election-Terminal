@@ -1,9 +1,9 @@
 {% extends "base.html" %}
-{% block title %}Polls — 2026 Midterms{% endblock %}
+{% block title %}{% if poll_year and poll_year != 2026 %}{{ poll_year }} Polls{% else %}Polls — 2026 Midterms{% endif %}{% endblock %}
 {% block content %}
   <div class="polls-page">
-    <h1>Races With Polling Data</h1>
-    <p class="hint">Every race this app currently has real, sourced polling data for. Shown here: the two candidates currently leading in that race's own polls. Click a race to see its actual results and full polling.</p>
+    <h1>{% if poll_year and poll_year != 2026 %}{{ poll_year }} Polls{% else %}Races With Polling Data{% endif %}</h1>
+    <p class="hint">Every {% if poll_year and poll_year != 2026 %}{{ poll_year }} {% endif %}race this app currently has real, sourced polling data for. Shown here: the two candidates currently leading in that race's own polls. Click a race to see its actual results and full polling.</p>
 
     {% if filter_states or filter_offices %}
     <div class="polls-filter-bar" id="polls-filter-bar">
@@ -80,7 +80,18 @@
       </div>
     {% endfor %}
 
-    {% if not sections %}
+    {% if not sections and calendar_groups %}
+      <p class="hint">No {{ poll_year }} polls have been added yet.</p>
+      <div class="polls-section">
+        <h2 class="polls-section-heading">On the {{ poll_year }} calendar</h2>
+        {% for group in calendar_groups %}
+          <div class="polls-office-group" data-calendar-group="{{ group }}">
+            <h3 class="polls-group-heading">{{ group }}</h3>
+            <p class="hint">No polls yet.</p>
+          </div>
+        {% endfor %}
+      </div>
+    {% elif not sections %}
       <p class="hint">No races have polling data loaded yet.</p>
     {% endif %}
   </div>

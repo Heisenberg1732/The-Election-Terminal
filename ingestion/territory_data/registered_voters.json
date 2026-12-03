@@ -1,0 +1,44 @@
+{
+ "guam": {
+  "as_of": "2026-11-03",
+  "source": "https://gec.guam.gov/2026-general-election-official-results/",
+  "villages": {
+   "AGANA HEIGHTS": 1576,
+   "ASSAN-MA'INA": 899,
+   "BARRIGADA": 4056,
+   "CHALAN PAGO/ORDOT": 2932,
+   "DEDEDO": 14689,
+   "HÅGAT": 2104,
+   "HAGÅTÑA": 393,
+   "HUMÅTAK": 450,
+   "INALÅHAN": 1457,
+   "MALESSO'": 939,
+   "MANGILAO": 5303,
+   "MONGMONG/TOTO/MAITE": 2326,
+   "PITI": 856,
+   "SÅNTA RITA-SUMAI": 1928,
+   "SINAJANA": 1683,
+   "TALO'FO'FO'": 1839,
+   "TAMUNING": 5576,
+   "YIGO": 7119,
+   "YONA": 3053
+  }
+ },
+ "usvi": {
+  "as_of": "2026-11-25",
+  "source": "https://vivote.gov/wp-content/uploads/2026/11/Active-Voters-Statistics-as-November-25-2026.pdf",
+  "districts": {
+   "STX": 16195,
+   "STT-STJ": 16602
+  }
+ },
+ "cnmi": {
+  "as_of": "2026-09-18",
+  "source": "https://votecnmi.gov.mp/voter/voter-reg-stats.php",
+  "islands": {
+   "Tinian": 1462,
+   "Rota": 1627,
+   "Saipan": 15251
+  }
+ }
+}

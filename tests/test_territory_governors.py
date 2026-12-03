@@ -116,3 +116,17 @@ def test_front_end_draws_territories_on_the_governor_maps():
     assert "TERRITORY_FIPS.has(fips)" in js and "statuses[fips].status !== \"NO_DATA\"" in js
     for abbr in ("gu", "vi", "mp", "pr", "as"):
         assert (ROOT / "app" / "static" / "images" / "flags" / "states" / f"{abbr}.svg").exists()
+
+
+def test_registered_voters_and_city_pins_cover_the_2026_territories(db):
+    registration, places = read("registered_voters.json"), read("places.json")
+    assert sum(registration["guam"]["villages"].values()) == 59178 and set(registration["usvi"]["districts"]) == {"STX", "STT-STJ"}
+    assert set(registration["cnmi"]["islands"]) == {"Saipan", "Tinian", "Rota"}
+    loader.load_states(db)
+    loader.load_registration(db)
+    loader.load_places(db)
+    db.commit()
+    from app.models.election import CountyVoterRegistration, Place
+    assert db.query(CountyVoterRegistration).count() == 19 + 2 + 3
+    guam = db.query(Place).filter_by(state_fips="66").all()
+    assert len(guam) == 19 and [p.name for p in guam if p.is_capital] == ["Hagåtña"]
