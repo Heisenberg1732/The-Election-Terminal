@@ -30,9 +30,15 @@ CREDITS_PATH = ROOT / "app" / "static" / "data" / "portrait_credits.json"
 def publish_person(*, qid: str, names: list[str], country: str, evidence: str, file_title: str | None = None, dry_run: bool = False, previous_path: str | None = None,
                    segmenter: portrait_pipeline.Segmenter | None = None, portrait_dir: Path = PORTRAIT_DIR, manifest_path: Path = portrait_manifest.MANIFEST_PATH) -> dict:
     """Discovers (or takes) the source file, runs the pipeline into a temp directory, and publishes the canonical derivative. Returns a report dict; raises ValueError when something must stay in review."""
-    candidates = [c for c in portrait_sources.shortlist(qid) if c["assessment"]["acceptable"]]
     if file_title:
-        candidates = [c for c in candidates if c["title"] == file_title]
+        # An explicitly reviewed official portrait need not be Wikidata's P18
+        # (which often points at a candid event photograph). Keep the same
+        # identity, licence, resolution and visual-review gates.
+        infos = portrait_sources.commons_info([file_title])
+        candidates = [{**info, "assessment": portrait_sources.score(info)} for info in infos.values()]
+    else:
+        candidates = portrait_sources.shortlist(qid)
+    candidates = [c for c in candidates if c["assessment"]["acceptable"]]
     if not candidates:
         raise ValueError("no acceptable, freely licensed Commons file for this item" + (f" matching {file_title!r}" if file_title else ""))
     chosen = candidates[0]
