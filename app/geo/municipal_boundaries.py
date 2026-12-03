@@ -1,4 +1,4 @@
-"""Municipal boundaries for the "Subdivision by: Municipality" map (NJ, PA, IL, NY, MI, AR, OH).
+"""Municipal boundaries for the "Subdivision by: Municipality" map (NJ, PA, IL, NY, MI, AR, OH, IA).
 
 A municipality here is a Census county subdivision (cb_*_cousub_500k, the same source the New England town maps use): a township, city, town, borough or village that is its own governing unit
 -- 564 in New Jersey, 2,572 in Pennsylvania, 1,694 in Illinois, 1,014 in New York, 1,540 in Michigan, 1,095 in Arkansas (where they are townships). Built once into compact GeoJSON files under
@@ -7,6 +7,9 @@ data/municipal_geo/ (one per state, plus one per congressional district, clipped
 Ohio uses Census city/county parts and independent villages, with the remaining
 township reporting areas partitioned to avoid overlapping those municipalities.
 Other Ohio villages remain inside their township when not reported separately.
+
+Iowa uses areas of whole official precincts that keep cities and townships whole (app/geo/iowa_municipal_boundaries.py): where a precinct holds a town and several townships, those are one
+area, named for all of them, because their votes are only ever counted together.
 
     python -m app.geo.municipal_boundaries            # every subdivision-enabled state and its districts
     python -m app.geo.municipal_boundaries 34 42      # just these states
@@ -28,6 +31,7 @@ from app.geo.display_geometry import simplify_coverage
 MUNICIPAL_STATES: dict[str, tuple[str, str]] = {
     "05": ("Arkansas", "township"),
     "17": ("Illinois", "township"),
+    "19": ("Iowa", "city / township area"),
     "26": ("Michigan", "township / city"),
     "34": ("New Jersey", "municipality"),
     "36": ("New York", "town / city"),
@@ -59,6 +63,11 @@ def split_type(name: str, full: str) -> tuple[str, str | None]:
 
 def _subdivisions(state_fips: str) -> gpd.GeoDataFrame:
     """The state's municipalities with display names, county names and simplified geometry."""
+    if state_fips == "19":                                                                    # precinct-built areas that already carry their names
+        from app.geo.iowa_municipal_boundaries import reporting_units
+        areas = reporting_units()
+        areas["geometry"] = simplify_coverage(areas.geometry, SIMPLIFY_DEG, grid=GRID)
+        return areas[~areas.geometry.is_empty]
     gdf = lb.load_county_subdivisions(state_fips)
     gdf = gdf[(gdf["ALAND"] > 0) & (gdf["COUSUBFP"] != "00000")].copy()          # water-only and "county subdivisions not defined" rows are not places
     counties = lb.load_counties(state_fips=state_fips)

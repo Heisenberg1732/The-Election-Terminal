@@ -99,7 +99,7 @@ def client(db):
 
 def test_only_the_six_states_are_offered_the_municipal_map(client):
     states = client.get("/api/subdivisions").json()["states"]
-    assert set(states) == {"05", "17", "26", "34", "36", "39", "42"} and states["34"]["name"] == "New Jersey"
+    assert set(states) == {"05", "17", "19", "26", "34", "36", "39", "42"} and states["34"]["name"] == "New Jersey"
     assert states['39']['name']=='Ohio'
     assert all(state['kinds'] == ['MUNICIPALITY'] for state in states.values())
     assert client.get("/api/state/12/municipalities.geojson").status_code == 404
