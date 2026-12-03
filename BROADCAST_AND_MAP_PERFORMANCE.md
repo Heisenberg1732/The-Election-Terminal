@@ -92,3 +92,20 @@ End-to-end tablet latency still includes Wi-Fi, any VPN relay, browser rendering
 and display refresh. A guaranteed couple of milliseconds is not realistic on
 all connections. The fixes remove measured application delays; the 24 ms result
 is a local two-browser measurement, not a measurement from the physical tablet.
+
+
+## Website broadcast and international navigation follow-up ? December 3, 2026
+
+Confirmed and fixed:
+
+- Structural map changes previously restarted an 80 ms quiet-period timer. They now publish after a bounded 16 ms wait, coalescing changes and retaining socket backpressure. Continuous redraws no longer postpone the first display update until the redraw stops.
+- The snapshot sender previously deep-cloned and indexed every warmed-up country's hidden SVG geometry before discarding it. It now prunes those subtrees before cloning, preserves referenced SVG definitions, and retains matching node IDs for subsequent small updates. Hidden geometry is transmitted when revealed.
+- 58 static geography loaders now share concurrent downloads and JSON parsing. Each map retains its existing completed cache; live election result requests are not cached by this helper.
+- Shared baked-inset requests have request and surviving-geometry guards. Clearing an inset, entering a child map, choosing a newer view or leaving the country prevents a late response from restoring old boxes.
+- Delayed corner-placement passes no longer clear placement styles before checking whether the inset is hidden or the map is zoomed in.
+
+Measured on this laptop, with actual same-origin WebSockets and two local Chrome contexts: final continuous structural-redraw probe recorded a median of 409 ms and maximum of 448 ms to painted display (15 samples). Warm country entry/exit including handoff animation: Peru 485/298 ms; Denmark 556/294 ms; Spain 859/306 ms; Morocco 656/309 ms. A separate laptop-to-live-site WebSocket ping/pong probe measured 38.7 ms median and 42.7 ms maximum (8 samples). These are different measurements; the ping is not full tablet-to-display latency, and the local browser measurements do not establish physical-tablet/WAN performance. No before/after speedup ratio is claimed for this run.
+
+Validation: 194 security/protocol/portrait checks and 9 final broadcast/navigation checks passed. Existing hover/scroll and six other fixed-layout country checks also passed. Algeria's test was corrected to allow neutral Party Strength where real local party votes are unavailable, then passed separately. JavaScript syntax and whitespace checks passed. OSV checked 84 pinned packages with zero unresolved advisories. A broader initial browser run stalled and was terminated; it is not counted as a passing suite. The subsequent tests used the isolated server with collectors disabled and did not modify election data.
+
+Evidence: `output/audits/broadcast_international_2026-12-02/` contains raw measurements, JUnit reports, screenshots and `review.json`. Refresh both paired browsers after deployment. Existing styles, fullscreen behavior, ink, hover, scrolling, source vote figures and public pairing protections are preserved. Cold source requests and actual network/device contention can still exceed one second.

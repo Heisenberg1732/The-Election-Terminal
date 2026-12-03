@@ -99,3 +99,29 @@ def test_spain_uses_reviewed_frontal_portraits(browser, readonly_server):
         page.screenshot(path=str(out/'spain_portraits.png'))
     finally:
         page.close()
+
+
+def test_peru_and_colombia_requested_portraits_have_reviewed_headroom(browser, readonly_server):
+    page=browser.new_page(viewport={'width':1440,'height':1000},reduced_motion='reduce')
+    try:
+        page.goto(readonly_server,wait_until='domcontentloaded')
+        page.wait_for_function('typeof enterPeruFromWorld==="function"')
+        page.evaluate('enterPeruFromWorld()')
+        page.locator('#peru-office-toggle button').first.click()
+        for key in ['Fujimori','Sanchez','Lopez Aliaga']:
+            name=page.evaluate('(key)=>PERU_CANDIDATES[key].fullName',key)
+            photo=page.locator('#peru-candidate-list .candidate-row').filter(has_text=name).first.locator('img.candidate-photo').first
+            expected=page.evaluate('(name)=>window.PORTRAIT_DISPLAY.names[name]',name)
+            assert '-studio-' in expected
+            expect(photo).to_have_attribute('src',expected)
+            assert photo.evaluate('async img=>{await img.decode();return img.naturalWidth===512 && img.naturalHeight===256}')
+        page.screenshot(path='output/audits/broadcast_international_2026-12-02/peru_portraits.png')
+        page.evaluate('enterColombiaFromWorld()')
+        page.locator('#colombia-office-toggle button').first.click()
+        photo=page.locator('#colombia-candidate-list .candidate-row').filter(has_text='Abelardo de la Espriella').first.locator('img.candidate-photo').first
+        expected=page.evaluate('window.PORTRAIT_DISPLAY.names["Abelardo de la Espriella"]')
+        expect(photo).to_have_attribute('src',expected)
+        assert photo.evaluate('async img=>{await img.decode();return img.naturalWidth===512 && img.naturalHeight===256}')
+        page.screenshot(path='output/audits/broadcast_international_2026-12-02/colombia_portrait.png')
+    finally:
+        page.close()

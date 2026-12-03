@@ -173,6 +173,9 @@ def score(info: dict) -> dict:
     else:
         points += 3
     hint_text = f"{info.get('title', '')} {info.get('description', '')}"
+    # A person's characteristic salute is a photographic pose, not a scan
+    # of a handwritten signature. Keep rejecting actual signature assets.
+    hint_text = re.sub(r"\bsignature campaign salute\b", "campaign salute", hint_text, flags=re.I)
     if BAD_HINTS.search(hint_text):
         acceptable, reasons = False, reasons + ["file name/description suggests a logo, group, event or illustration"]
     if width and height and height < width * 0.7:

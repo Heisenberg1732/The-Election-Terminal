@@ -1584,9 +1584,10 @@ function settleCornerPanelsSoon(projection, object, width, height) {
 }
 function settleCornerPanel(panelId, projection, features, width, height) {
   const panel = document.getElementById(panelId);
-  if (!panel) return;
+  // Late layout passes must not reset a correctly positioned inset while
+  // the user is zoomed in, or while that panel belongs to a hidden view.
+  if (!panel || !panel.offsetWidth || d3.zoomTransform(svg.node()).k > 1.001) return;
   ["left", "top", "right", "transform", "transformOrigin", "zoom"].forEach((property) => { panel.style[property] = ""; });      // back to its corner
-  if (!panel.offsetWidth || d3.zoomTransform(svg.node()).k > 1.001) return;
   const frame = svg.node().getBoundingClientRect(), box = panel.getBoundingClientRect();
   const area = { left: box.left - frame.left, top: box.top - frame.top, right: box.right - frame.left, bottom: box.bottom - frame.top };
   const under = [...document.querySelectorAll("#map > .map-tools-panel, #map > #zoom-control, #map > .sidebar-toggle")].map((element) => element.getBoundingClientRect())
@@ -3314,8 +3315,7 @@ function versionedStaticUrl(relPath) {
 
 function fetchWorldGeojson() {
   if (worldGeojson) return Promise.resolve(worldGeojson);
-  return fetch(staticDataUrl("world_countries.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("world_countries.geojson")
     .then((g) => {
       worldGeojson = g;
       return g;
@@ -3331,8 +3331,7 @@ function fetchWorldGeojson() {
 // ocean, never a separately-styled feature.
 function fetchWorldLakesGeojson() {
   if (worldLakesGeojson) return Promise.resolve(worldLakesGeojson);
-  return fetch(staticDataUrl("world_lakes.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("world_lakes.geojson")
     .then((g) => {
       worldLakesGeojson = g;
       return g;
@@ -3350,8 +3349,7 @@ function fetchWorldLakesGeojson() {
 // where the user's own zoom/pan already put it.
 function fetchWorldDetailedGeojson() {
   if (worldDetailedGeojson) return Promise.resolve(worldDetailedGeojson);
-  return fetch(staticDataUrl("world_countries_detailed.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("world_countries_detailed.geojson")
     .then((g) => {
       worldDetailedGeojson = g;
       return g;
@@ -3604,13 +3602,24 @@ function bakedRegionSpec(label, pathClass, features, fillFn, tooltipHtml, onSele
   };
 }
 
+const bakedInsetDraws = new WeakMap();
 function clearBakedInsets(layer) {
+  bakedInsetDraws.delete(layer.node());
   layer.selectChildren("g.baked-inset-layer").remove();
 }
 
 function renderBakedInsets(layer, boxes, specs) {
   if (!specs.length) return clearBakedInsets(layer);
+  const node = layer.node(), ticket = {};
+  const country = activeCountryMap;
+  const shape = layer.select('path').node(), geometry = shape?.getAttribute('d');
+  bakedInsetDraws.set(node,ticket);
   Promise.all(specs.map((s) => s.loadFeatures())).then((featureSets) => {
+    // The shared world outline can arrive after a detail view has removed
+    // the national inset, or after a newer election/resize placed new boxes.
+    // Only the request for this exact surviving map may paint.
+    if (bakedInsetDraws.get(node) !== ticket || !countryViewCurrent(country)
+        || layer.select('path').node() !== shape || shape?.getAttribute('d') !== geometry) return;
     const group = layer.selectChildren("g.baked-inset-layer").data([0]).join("g").attr("class", "baked-inset-layer");
     const items = specs.map((spec, i) => ({ spec, box: boxes[i], features: featureSets[i] }));
     const sel = group.selectAll("g.baked-inset").data(items, (d) => d.spec.key);
@@ -3649,6 +3658,9 @@ function renderBakedInsets(layer, boxes, specs) {
     });
     merged.filter((d) => d.spec.kind === "overseas").classed("selected", (d) => selectedCountyFips.has(d.spec.fips));
     group.raise();
+  }).catch(error => {
+    // Keep the usable main map when an optional inset source fails.
+    if (bakedInsetDraws.get(node) === ticket) console.warn('Map inset unavailable',error);
   });
 }
 
@@ -3739,10 +3751,25 @@ let peruGeojson = null;
 // "ROUND1" | "ROUND2" -- which of Peru's two rounds #peru-round-toggle and
 // the department choropleth (see renderPeruCountry) currently show.
 let peruRound = "ROUND1";
+// Geometry alone is immutable during this page session. Share concurrent
+// requests/JSON parsing; each country's existing completed cache still owns
+// retention. Results requests never use this pool and remain live.
+const countryGeometryRequests = new Map();
+function fetchCountryGeometry(file) {
+  const url = staticDataUrl(file);
+  if (!countryGeometryRequests.has(url)) {
+    const request = fetch(url, {priority: 'high'})
+      .then(response => {
+        if (!response.ok) throw new Error(`Country geometry unavailable (${response.status})`);
+        return response.json();
+      }).finally(() => countryGeometryRequests.delete(url));
+    countryGeometryRequests.set(url,request);
+  }
+  return countryGeometryRequests.get(url);
+}
 function fetchPeruGeojson() {
   if (peruGeojson) return Promise.resolve(peruGeojson);
-  return fetch(staticDataUrl("peru_regions.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("peru_regions.geojson")
     .then((geojson) => {
       peruGeojson = geojson;
       return geojson;
@@ -4280,8 +4307,7 @@ let colombiaGeojson = null;
 let colombiaRound = "ROUND1";
 function fetchColombiaGeojson() {
   if (colombiaGeojson) return Promise.resolve(colombiaGeojson);
-  return fetch(staticDataUrl("colombia_departments.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("colombia_departments.geojson")
     .then((geojson) => {
       colombiaGeojson = geojson;
       return geojson;
@@ -5213,8 +5239,7 @@ function renderUkCandidateList(byElection) {
 let ukGeojson = null;
 function fetchUkGeojson() {
   if (ukGeojson) return Promise.resolve(ukGeojson);
-  return fetch(staticDataUrl("uk_constituencies.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("uk_constituencies.geojson")
     .then((geojson) => {
       ukGeojson = geojson;
       return geojson;
@@ -5623,8 +5648,7 @@ function scotlandPartyName(code) {
 let scotlandConstituenciesGeojson = null;
 function fetchScotlandConstituenciesGeojson() {
   if (scotlandConstituenciesGeojson) return Promise.resolve(scotlandConstituenciesGeojson);
-  return fetch(staticDataUrl("scotland_parliament_constituencies.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("scotland_parliament_constituencies.geojson")
     .then((geojson) => {
       scotlandConstituenciesGeojson = geojson;
       return geojson;
@@ -5634,8 +5658,7 @@ function fetchScotlandConstituenciesGeojson() {
 let scotlandRegionsGeojson = null;
 function fetchScotlandRegionsGeojson() {
   if (scotlandRegionsGeojson) return Promise.resolve(scotlandRegionsGeojson);
-  return fetch(staticDataUrl("scotland_parliament_regions.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("scotland_parliament_regions.geojson")
     .then((geojson) => {
       scotlandRegionsGeojson = geojson;
       return geojson;
@@ -6182,8 +6205,7 @@ function seneddPartyColor(code) {
 let seneddConstituenciesGeojson = null;
 function fetchSeneddConstituenciesGeojson() {
   if (seneddConstituenciesGeojson) return Promise.resolve(seneddConstituenciesGeojson);
-  return fetch(staticDataUrl("senedd_constituencies.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("senedd_constituencies.geojson")
     .then((geojson) => {
       seneddConstituenciesGeojson = geojson;
       return geojson;
@@ -6747,8 +6769,7 @@ function loadBrazilRoundPolling() {
 let brazilGeojson = null;
 function fetchBrazilGeojson() {
   if (brazilGeojson) return Promise.resolve(brazilGeojson);
-  return fetch(staticDataUrl("brazil_states.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("brazil_states.geojson")
     .then((geojson) => {
       brazilGeojson = geojson;
       return geojson;
@@ -7164,8 +7185,7 @@ const FRANCE_ELECTION_DATES = { round1: "April 18, 2027", round2: "May 2, 2027" 
 let franceDepartmentsGeojson = null;
 function fetchFranceDepartmentsGeojson() {
   if (franceDepartmentsGeojson) return Promise.resolve(franceDepartmentsGeojson);
-  return fetch(staticDataUrl("france_departments.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("france_departments.geojson")
     .then((g) => {
       franceDepartmentsGeojson = g;
       return g;
@@ -10617,8 +10637,7 @@ function spainPartyRowHtml(party, totalSeats) {
 let spainProvincesGeojson = null;
 function fetchSpainProvincesGeojson() {
   if (spainProvincesGeojson) return Promise.resolve(spainProvincesGeojson);
-  return fetch(staticDataUrl("spain_provinces.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("spain_provinces.geojson")
     .then((geojson) => {
       spainProvincesGeojson = geojson;
       return geojson;
@@ -10787,8 +10806,7 @@ let spainOffice = "CONGRESS"; // "CONGRESS" | "SENATE"
 let spainSenateGeojson = null;
 function fetchSpainSenateGeojson() {
   if (spainSenateGeojson) return Promise.resolve(spainSenateGeojson);
-  return fetch(staticDataUrl("spain_senate_constituencies.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("spain_senate_constituencies.geojson")
     .then((geojson) => {
       spainSenateGeojson = geojson;
       return geojson;
@@ -11166,8 +11184,7 @@ let canadaMapType = "GENERAL";
 let canadaProvincesGeojson = null;
 function fetchCanadaProvincesGeojson() {
   if (canadaProvincesGeojson) return Promise.resolve(canadaProvincesGeojson);
-  return fetch(staticDataUrl("canada_provinces.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("canada_provinces.geojson")
     .then((geojson) => {
       canadaProvincesGeojson = geojson;
       return geojson;
@@ -11177,8 +11194,7 @@ function fetchCanadaProvincesGeojson() {
 let bcRidingsGeojson = null;
 function fetchBcRidingsGeojson() {
   if (bcRidingsGeojson) return Promise.resolve(bcRidingsGeojson);
-  return fetch(staticDataUrl("bc_ridings.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("bc_ridings.geojson")
     .then((geojson) => {
       bcRidingsGeojson = geojson;
       return geojson;
@@ -11213,8 +11229,7 @@ function fetchBcResults(force = false) {
 let quebecRidingsGeojson = null;
 function fetchQuebecRidingsGeojson() {
   if (quebecRidingsGeojson) return Promise.resolve(quebecRidingsGeojson);
-  return fetch(staticDataUrl("quebec_ridings.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("quebec_ridings.geojson")
     .then((geojson) => {
       quebecRidingsGeojson = geojson;
       return geojson;
@@ -11899,8 +11914,7 @@ function recolorAlbertaRidings() {
 let albertaRidingsGeojson = null;
 function fetchAlbertaRidingsGeojson() {
   if (albertaRidingsGeojson) return Promise.resolve(albertaRidingsGeojson);
-  return fetch(staticDataUrl("alberta_ridings.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("alberta_ridings.geojson")
     .then((geojson) => {
       albertaRidingsGeojson = geojson;
       return geojson;
@@ -12305,8 +12319,7 @@ function fetchSerbiaPresident(force = false) {
 let serbiaGeojson = null;
 function fetchSerbiaGeojson() {
   if (serbiaGeojson) return Promise.resolve(serbiaGeojson);
-  return fetch(staticDataUrl("serbia_municipalities.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("serbia_municipalities.geojson")
     .then((geojson) => {
       serbiaGeojson = geojson;
       return geojson;
@@ -12833,7 +12846,7 @@ let australiaDistrictId = null;
 
 function fetchAustraliaStatesGeojson() {
   if (australiaStatesGeojson) return Promise.resolve(australiaStatesGeojson);
-  return fetch(staticDataUrl("australia_states.geojson")).then((r) => r.json()).then((g) => (australiaStatesGeojson = g));
+  return fetchCountryGeometry("australia_states.geojson").then((g) => (australiaStatesGeojson = g));
 }
 // The world map and the Australia states map only need each election's RESULTS (status colour, name); the district boundaries (hundreds of KB per state) are fetched
 // when an election is actually opened (fetchAustraliaElection), not at page load (CODEBASE_AUDIT.md A21).
@@ -13801,8 +13814,7 @@ function renderHungaryConstituencyDetailPanel(name, { childMap = false } = {}) {
 let hungaryGeojson = null;
 function fetchHungaryGeojson() {
   if (hungaryGeojson) return Promise.resolve(hungaryGeojson);
-  return fetch(staticDataUrl("hungary_constituencies.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("hungary_constituencies.geojson")
     .then((geojson) => {
       hungaryGeojson = geojson;
       return geojson;
@@ -13832,8 +13844,7 @@ function fetchHungaryResults() {
 let hungaryMunicipalities = null;
 function fetchHungaryMunicipalities() {
   if (hungaryMunicipalities) return Promise.resolve(hungaryMunicipalities);
-  return fetch(staticDataUrl("hungary_municipalities.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("hungary_municipalities.geojson")
     .then((geojson) => {
       hungaryMunicipalities = geojson;
       return geojson;
@@ -14300,8 +14311,7 @@ function fetchThailandNationalResults() {
 let thailandGeojson = null;
 function fetchThailandGeojson() {
   if (thailandGeojson) return Promise.resolve(thailandGeojson);
-  return fetch(staticDataUrl("thailand_constituencies.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("thailand_constituencies.geojson")
     .then((geojson) => {
       thailandGeojson = geojson;
       return geojson;
@@ -14851,8 +14861,7 @@ function fetchNepalNationalResults() {
 let nepalGeojson = null;
 function fetchNepalGeojson() {
   if (nepalGeojson) return Promise.resolve(nepalGeojson);
-  return fetch(staticDataUrl("nepal_constituencies.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("nepal_constituencies.geojson")
     .then((geojson) => {
       nepalGeojson = geojson;
       return geojson;
@@ -15501,8 +15510,7 @@ function setGermanyTopbarState(stateId) {
 
 function fetchGermanyGeojson() {
   if (germanyGeojson) return Promise.resolve(germanyGeojson);
-  return fetch(staticDataUrl("germany_states.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("germany_states.geojson")
     .then((geojson) => {
       germanyGeojson = geojson;
       return geojson;
@@ -16293,8 +16301,7 @@ function worldMaltaTooltipHtml() {
 let maltaGeojson = null;
 function fetchMaltaGeojson() {
   if (maltaGeojson) return Promise.resolve(maltaGeojson);
-  return fetch(staticDataUrl("malta_districts.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("malta_districts.geojson")
     .then((geojson) => {
       maltaGeojson = geojson;
       return geojson;
@@ -16873,8 +16880,7 @@ function worldDenmarkTooltipHtml() {
 let denmarkGeojson = null;
 function fetchDenmarkGeojson() {
   if (denmarkGeojson) return Promise.resolve(denmarkGeojson);
-  return fetch(staticDataUrl("denmark_districts.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("denmark_districts.geojson")
     .then((geojson) => {
       denmarkGeojson = geojson;
       return geojson;
@@ -17084,8 +17090,7 @@ function renderDenmarkOpstillingskredsCandidateList(kode) {
 let denmarkOpstillingskredse = null;
 function fetchDenmarkOpstillingskredse() {
   if (denmarkOpstillingskredse) return Promise.resolve(denmarkOpstillingskredse);
-  return fetch(staticDataUrl("denmark_opstillingskredse.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("denmark_opstillingskredse.geojson")
     .then((geojson) => {
       denmarkOpstillingskredse = geojson;
       return geojson;
@@ -17846,8 +17851,7 @@ function folketingTerritoryPartyRowHtml(party) {
 let greenlandKommuneGeojson = null;
 function fetchGreenlandKommuneGeojson() {
   if (greenlandKommuneGeojson) return Promise.resolve(greenlandKommuneGeojson);
-  return fetch(staticDataUrl("greenland_kommuner.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("greenland_kommuner.geojson")
     .then((geojson) => {
       greenlandKommuneGeojson = geojson;
       return geojson;
@@ -18320,8 +18324,7 @@ function worldFaroeTooltipHtml() {
 let faroeGeojson = null;
 function fetchFaroeGeojson() {
   if (faroeGeojson) return Promise.resolve(faroeGeojson);
-  return fetch(staticDataUrl("faroe_regions.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("faroe_regions.geojson")
     .then((geojson) => {
       faroeGeojson = geojson;
       return geojson;
@@ -18873,8 +18876,7 @@ function japanPartyName(code) {
 let japanConstituenciesGeojson = null;
 function fetchJapanConstituenciesGeojson() {
   if (japanConstituenciesGeojson) return Promise.resolve(japanConstituenciesGeojson);
-  return fetch(staticDataUrl("japan_constituencies.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("japan_constituencies.geojson")
     .then((geojson) => {
       japanConstituenciesGeojson = geojson;
       return geojson;
@@ -18898,8 +18900,7 @@ function fetchJapanConstituencyResults() {
 let japanPrBlocksGeojson = null;
 function fetchJapanPrBlocksGeojson() {
   if (japanPrBlocksGeojson) return Promise.resolve(japanPrBlocksGeojson);
-  return fetch(staticDataUrl("japan_pr_blocks.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("japan_pr_blocks.geojson")
     .then((geojson) => {
       japanPrBlocksGeojson = geojson;
       return geojson;
@@ -18922,8 +18923,7 @@ function fetchJapanPrBlocksGeojson() {
 let japanPrBlocksOverviewGeojson = null;
 function fetchJapanPrBlocksOverviewGeojson() {
   if (japanPrBlocksOverviewGeojson) return Promise.resolve(japanPrBlocksOverviewGeojson);
-  return fetch(staticDataUrl("japan_pr_blocks_overview.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("japan_pr_blocks_overview.geojson")
     .then((geojson) => {
       japanPrBlocksOverviewGeojson = geojson;
       return geojson;
@@ -18945,8 +18945,7 @@ function fetchJapanPrBlocksOverviewGeojson() {
 let japanOkinawaMainIslandGeojson = null;
 function fetchJapanOkinawaMainIslandGeojson() {
   if (japanOkinawaMainIslandGeojson) return Promise.resolve(japanOkinawaMainIslandGeojson);
-  return fetch(staticDataUrl("japan_okinawa_main_island.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("japan_okinawa_main_island.geojson")
     .then((geojson) => {
       japanOkinawaMainIslandGeojson = geojson;
       return geojson;
@@ -18956,8 +18955,7 @@ function fetchJapanOkinawaMainIslandGeojson() {
 let japanOkinawaOutlyingIslandsGeojson = null;
 function fetchJapanOkinawaOutlyingIslandsGeojson() {
   if (japanOkinawaOutlyingIslandsGeojson) return Promise.resolve(japanOkinawaOutlyingIslandsGeojson);
-  return fetch(staticDataUrl("japan_okinawa_outlying_islands.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("japan_okinawa_outlying_islands.geojson")
     .then((geojson) => {
       japanOkinawaOutlyingIslandsGeojson = geojson;
       return geojson;
@@ -19761,8 +19759,7 @@ function worldIcelandTooltipHtml() {
 let icelandGeojson = null;
 function fetchIcelandGeojson() {
   if (icelandGeojson) return Promise.resolve(icelandGeojson);
-  return fetch(staticDataUrl("iceland_constituencies.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("iceland_constituencies.geojson")
     .then((geojson) => {
       icelandGeojson = geojson;
       return geojson;
@@ -20340,8 +20337,7 @@ let portugalGeojson = null;
 let portugalRound = "ROUND1";
 function fetchPortugalGeojson() {
   if (portugalGeojson) return Promise.resolve(portugalGeojson);
-  return fetch(staticDataUrl("portugal_regions.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("portugal_regions.geojson")
     .then((geojson) => {
       portugalGeojson = geojson;
       return geojson;
@@ -20875,8 +20871,7 @@ function renderCostaRicaCandidateList() {
 let costaRicaGeojson = null;
 function fetchCostaRicaGeojson() {
   if (costaRicaGeojson) return Promise.resolve(costaRicaGeojson);
-  return fetch(staticDataUrl("costarica_provinces.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("costarica_provinces.geojson")
     .then((geojson) => {
       costaRicaGeojson = geojson;
       return geojson;
@@ -21083,8 +21078,7 @@ function renderCostaRicaCountry(geojson) {
 let costaRicaIslaDelCocoGeojson = null;
 function fetchCostaRicaIslaDelCocoGeojson() {
   if (costaRicaIslaDelCocoGeojson) return Promise.resolve(costaRicaIslaDelCocoGeojson);
-  return fetch(staticDataUrl("costarica_isladelcoco.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("costarica_isladelcoco.geojson")
     .then((geojson) => {
       costaRicaIslaDelCocoGeojson = geojson;
       return geojson;
@@ -21396,8 +21390,7 @@ function renderBarbadosNationalSummary() {
 let barbadosGeojson = null;
 function fetchBarbadosGeojson() {
   if (barbadosGeojson) return Promise.resolve(barbadosGeojson);
-  return fetch(staticDataUrl("barbados_constituencies.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("barbados_constituencies.geojson")
     .then((geojson) => {
       barbadosGeojson = geojson;
       return geojson;
@@ -22099,8 +22092,7 @@ function renderSwedenNationalSummary() {
 let swedenGeojson = null;
 function fetchSwedenGeojson() {
   if (swedenGeojson) return Promise.resolve(swedenGeojson);
-  return fetch(staticDataUrl("sweden_districts.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("sweden_districts.geojson")
     .then((geojson) => {
       swedenGeojson = geojson;
       return geojson;
@@ -22153,8 +22145,7 @@ fetchSwedenResults();
 let swedenCountryGeojson = null;
 function fetchSwedenCountryGeojson() {
   if (swedenCountryGeojson) return Promise.resolve(swedenCountryGeojson);
-  return fetch(staticDataUrl("sweden_country.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("sweden_country.geojson")
     .then((geojson) => {
       swedenCountryGeojson = geojson;
       return geojson;
@@ -22377,8 +22368,7 @@ let currentSwedenValkretsId = null;
 let swedenPrecinctsGeojson = null;
 function fetchSwedenPrecinctsGeojson() {
   if (swedenPrecinctsGeojson) return Promise.resolve(swedenPrecinctsGeojson);
-  return fetch(staticDataUrl("sweden_precincts.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("sweden_precincts.geojson")
     .then((geojson) => {
       swedenPrecinctsGeojson = geojson;
       return geojson;
@@ -22817,8 +22807,7 @@ fetchRussiaResults();
 let russiaGeojson = null;
 function fetchRussiaGeojson() {
   if (russiaGeojson) return Promise.resolve(russiaGeojson);
-  return fetch(staticDataUrl("russia_regions.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("russia_regions.geojson")
     .then((geojson) => {
       russiaGeojson = geojson;
       return geojson;
@@ -22835,8 +22824,7 @@ function fetchRussiaGeojson() {
 let russiaDistrictsGeojson = null;
 function fetchRussiaDistrictsGeojson() {
   if (russiaDistrictsGeojson) return Promise.resolve(russiaDistrictsGeojson);
-  return fetch(staticDataUrl("russia_districts.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("russia_districts.geojson")
     .then((geojson) => {
       russiaDistrictsGeojson = geojson;
       return geojson;
@@ -22849,8 +22837,7 @@ function fetchRussiaDistrictsGeojson() {
 let russiaAnnexedGeojson = null;
 function fetchRussiaAnnexedGeojson() {
   if (russiaAnnexedGeojson) return Promise.resolve(russiaAnnexedGeojson);
-  return fetch(staticDataUrl("russia_annexed_regions.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("russia_annexed_regions.geojson")
     .then((geojson) => {
       russiaAnnexedGeojson = geojson;
       return geojson;
@@ -22959,8 +22946,7 @@ function russiaRegionTooltipHtml(regionEntry, name) {
 let russiaCountryGeojson = null;
 function fetchRussiaCountryGeojson() {
   if (russiaCountryGeojson) return Promise.resolve(russiaCountryGeojson);
-  return fetch(staticDataUrl("russia_country.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("russia_country.geojson")
     .then((geojson) => {
       russiaCountryGeojson = geojson;
       return geojson;
@@ -24023,8 +24009,7 @@ fetchMoroccoResults();
 let moroccoGeojson = null;
 function fetchMoroccoGeojson() {
   if (moroccoGeojson) return Promise.resolve(moroccoGeojson);
-  return fetch(staticDataUrl("morocco_regions.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("morocco_regions.geojson")
     .then((geojson) => {
       moroccoGeojson = geojson;
       return geojson;
@@ -24041,8 +24026,7 @@ function fetchMoroccoGeojson() {
 let moroccoCountryGeojson = null;
 function fetchMoroccoCountryGeojson() {
   if (moroccoCountryGeojson) return Promise.resolve(moroccoCountryGeojson);
-  return fetch(staticDataUrl("morocco_country.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("morocco_country.geojson")
     .then((geojson) => {
       moroccoCountryGeojson = geojson;
       return geojson;
@@ -24137,8 +24121,7 @@ function zoomIntoMoroccoRegion(regionId) {
 let moroccoConstituencyGeojson = null;
 function fetchMoroccoConstituencyGeojson() {
   if (moroccoConstituencyGeojson) return Promise.resolve(moroccoConstituencyGeojson);
-  return fetch(staticDataUrl("morocco_constituencies.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("morocco_constituencies.geojson")
     .then((geojson) => {
       moroccoConstituencyGeojson = geojson;
       return geojson;
@@ -24603,8 +24586,7 @@ fetchAlgeriaResults();
 let algeriaGeojson = null;
 function fetchAlgeriaGeojson() {
   if (algeriaGeojson) return Promise.resolve(algeriaGeojson);
-  return fetch(staticDataUrl("algeria_wilayas.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("algeria_wilayas.geojson")
     .then((geojson) => {
       algeriaGeojson = geojson;
       return geojson;
@@ -24621,8 +24603,7 @@ function fetchAlgeriaGeojson() {
 let algeriaCountryGeojson = null;
 function fetchAlgeriaCountryGeojson() {
   if (algeriaCountryGeojson) return Promise.resolve(algeriaCountryGeojson);
-  return fetch(staticDataUrl("algeria_country.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("algeria_country.geojson")
     .then((geojson) => {
       algeriaCountryGeojson = geojson;
       return geojson;
@@ -24966,8 +24947,7 @@ function updateAlgeriaDiasporaSelection() {
 let franceRegionsGeojson = null;
 function fetchFranceRegionsGeojson() {
   if (franceRegionsGeojson) return Promise.resolve(franceRegionsGeojson);
-  return fetch(staticDataUrl("france_regions.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("france_regions.geojson")
     .then((g) => {
       franceRegionsGeojson = g;
       return g;
@@ -25156,8 +25136,7 @@ fetchAntiguaResults();
 let antiguaGeojson = null;
 function fetchAntiguaGeojson() {
   if (antiguaGeojson) return Promise.resolve(antiguaGeojson);
-  return fetch(staticDataUrl("antigua_constituencies.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("antigua_constituencies.geojson")
     .then((geojson) => {
       antiguaGeojson = geojson;
       return geojson;
@@ -25167,8 +25146,7 @@ function fetchAntiguaGeojson() {
 let antiguaCountryGeojson = null;
 function fetchAntiguaCountryGeojson() {
   if (antiguaCountryGeojson) return Promise.resolve(antiguaCountryGeojson);
-  return fetch(staticDataUrl("antigua_country.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("antigua_country.geojson")
     .then((geojson) => {
       antiguaCountryGeojson = geojson;
       return geojson;
@@ -25598,8 +25576,7 @@ fetchKazakhstanResults();
 let kazakhstanGeojson = null;
 function fetchKazakhstanGeojson() {
   if (kazakhstanGeojson) return Promise.resolve(kazakhstanGeojson);
-  return fetch(staticDataUrl("kazakhstan_regions.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("kazakhstan_regions.geojson")
     .then((geojson) => {
       kazakhstanGeojson = geojson;
       return geojson;
@@ -25609,8 +25586,7 @@ function fetchKazakhstanGeojson() {
 let kazakhstanCountryGeojson = null;
 function fetchKazakhstanCountryGeojson() {
   if (kazakhstanCountryGeojson) return Promise.resolve(kazakhstanCountryGeojson);
-  return fetch(staticDataUrl("kazakhstan_country.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("kazakhstan_country.geojson")
     .then((geojson) => {
       kazakhstanCountryGeojson = geojson;
       return geojson;
@@ -27474,8 +27450,7 @@ fetchIsraelResults();
 let israelGeojson = null;
 function fetchIsraelGeojson() {
   if (israelGeojson) return Promise.resolve(israelGeojson);
-  return fetch(staticDataUrl("israel_regions.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("israel_regions.geojson")
     .then((geojson) => {
       israelGeojson = geojson;
       return geojson;
@@ -27485,8 +27460,7 @@ function fetchIsraelGeojson() {
 let israelCountryGeojson = null;
 function fetchIsraelCountryGeojson() {
   if (israelCountryGeojson) return Promise.resolve(israelCountryGeojson);
-  return fetch(staticDataUrl("israel_country.geojson"))
-    .then((r) => r.json())
+  return fetchCountryGeometry("israel_country.geojson")
     .then((geojson) => {
       israelCountryGeojson = geojson;
       return geojson;

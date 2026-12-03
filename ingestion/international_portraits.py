@@ -132,15 +132,43 @@ def prepare():
         if digest(source)!=row['sourceSha256']:
             raise ValueError('Reviewed source changed: '+row['qid'])
         override=tuple(row['crop']) if row.get('crop') else None
+        exclusions=row.get('reviewedAlphaExclusions',[])
+        polygons=row.get('reviewedAlphaPolygons',[])
+        recipe=pp.recipe_key(row['sourceSha256'],override,segmenter.model)
+        if exclusions or polygons:
+            recipe=hashlib.sha256((recipe+json.dumps([exclusions,polygons],sort_keys=True)).encode()).hexdigest()
         prior=previous.get(row['qid'],{})
         output=WORK/'prepared'/f"{row['qid']}.png"
-        if prior.get('recipe_key')==pp.recipe_key(row['sourceSha256'],override,segmenter.model) and output.exists() and digest(output)==prior.get('sha256'):
+        if prior.get('recipe_key')==recipe and output.exists() and digest(output)==prior.get('sha256'):
             reports.append(prior)
             continue
         result=pp.process(source.read_bytes(),segmenter=segmenter,override=override,stage=WORK/'prepared',name=row['qid'])
+        if (exclusions or polygons) and result.image is not None:
+            # Explicitly reviewed background remnants only: alter alpha,
+            # never synthesize or repaint any part of the person's face.
+            from PIL import ImageDraw
+            box=result.metrics['subject_box'];x0,y0,x1,y1=box
+            scale=min(pp.CANVAS[1]*pp.HEAD_FRACTION/(y1-y0),pp.CANVAS[0]*.9/(x1-x0))
+            w,h=round((x1-x0)*scale),round((y1-y0)*scale)
+            left,top=(pp.CANVAS[0]-w)//2,pp.CANVAS[1]-h
+            alpha=result.image.getchannel('A');draw=ImageDraw.Draw(alpha)
+            for rect in exclusions:
+                if len(rect)!=4 or rect[2]<=rect[0] or rect[3]<=rect[1]:
+                    raise ValueError('Invalid reviewed alpha exclusion')
+                draw.rectangle((round(left+(rect[0]-x0)*scale),round(top+(rect[1]-y0)*scale),
+                                round(left+(rect[2]-x0)*scale),round(top+(rect[3]-y0)*scale)),fill=0)
+            for polygon in polygons:
+                if len(polygon)<3 or any(len(point)!=2 for point in polygon):
+                    raise ValueError('Invalid reviewed alpha polygon')
+                draw.polygon([(round(left+(x-x0)*scale),round(top+(y-y0)*scale)) for x,y in polygon],fill=0)
+            result.image.putalpha(alpha)
+            result.image.save(output,format='PNG',optimize=True)
+            pp.contact_sheet(result.image).save(WORK/'prepared'/f"{row['qid']}_preview.png")
+            result.metrics['reviewed_alpha_exclusions']=exclusions
+            result.metrics['reviewed_alpha_polygons']=polygons
         report={'qid':row['qid'],'names':row['names'],'country':row['country'],
                 'verdict':result.verdict,'issues':result.issues,'metrics':result.metrics,
-                'approval':approval,'recipe_key':result.recipe_key,'source_sha256':result.source_sha256}
+                'approval':approval,'recipe_key':recipe,'source_sha256':result.source_sha256}
         if result.image is not None:
             path=WORK/'prepared'/f"{row['qid']}.png"
             report['sha256']=digest(path)

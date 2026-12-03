@@ -58,4 +58,8 @@ def test_choosing_the_election_moves_nothing(page, enter, key, cls, office):
     chosen = page.evaluate(PLACES, cls)
     assert chosen["shapes"] == default["shapes"] and chosen["boxes"] == default["boxes"], "the map moved"
     assert chosen["insets"] == default["insets"] and (default["insets"] or key == "none"), "an inset map moved or is missing from the default view"
-    assert not chosen["neutral"] and not chosen["inert"], "no results after choosing the election"
+    assert not chosen["inert"], "results remain unselectable after choosing the election"
+    # Algeria has seat allocations but no verified local party vote totals:
+    # Party Strength must stay neutral instead of fabricating vote margins.
+    if key != "algeria":
+        assert not chosen["neutral"], "no results after choosing the election"
