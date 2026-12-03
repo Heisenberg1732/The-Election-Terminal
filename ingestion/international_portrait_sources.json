@@ -15,7 +15,11 @@
         "/static/images/spain_candidates/pedro_sanchez_cut.png"
       ],
       "approvedDerivativeSha256": "2c0856328b568783dfb5d587b18ee61b011e6d6c176ffe8195ab477fd4a0e255",
-      "visualReview": "Reviewed full head/chin and centered photographic framing. Transparent cutout; no generated features or changed lighting."
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones.",
+      "verifiedCitizenships": [
+        "Q29"
+      ],
+      "expectedCountryItem": "Q29"
     },
     {
       "qid": "Q2457783",
@@ -37,7 +41,11 @@
         1350
       ],
       "approvedDerivativeSha256": "b3ff466942abc2a8b9a632d5ef05aa2c3751f8e8ed5a6be6bd61f339566de002",
-      "visualReview": "Reviewed full head/chin and centered photographic framing. Transparent cutout; no generated features or changed lighting."
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones.",
+      "verifiedCitizenships": [
+        "Q29"
+      ],
+      "expectedCountryItem": "Q29"
     },
     {
       "qid": "Q18238235",
@@ -50,7 +58,11 @@
       "sourceSha256": "3fae485b2cb95dde3eebb8bd1997f66465751f2d240a4eca35ec353e65e1feaf",
       "previousPaths": [],
       "approvedDerivativeSha256": "f422e4fe769792677e6dbc157efe8590c3772b3038756229736b0f6c27483fd2",
-      "visualReview": "Reviewed full head/chin and centered photographic framing. Transparent cutout; no generated features or changed lighting."
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones.",
+      "verifiedCitizenships": [
+        "Q34"
+      ],
+      "expectedCountryItem": "Q34"
     },
     {
       "qid": "Q1780398",
@@ -63,7 +75,11 @@
       "sourceSha256": "afb1b3e41beb3ba4a9e026d258efda966912f6b99eec0f7a922b4294ad434b75",
       "previousPaths": [],
       "approvedDerivativeSha256": "311ec4916d5a910ec1a327912b81686e98bf596271b12ff0379de8acf4c3d113",
-      "visualReview": "Reviewed full head/chin and centered photographic framing. Transparent cutout; no generated features or changed lighting."
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones.",
+      "verifiedCitizenships": [
+        "Q34"
+      ],
+      "expectedCountryItem": "Q34"
     },
     {
       "qid": "Q4974920",
@@ -76,7 +92,11 @@
       "sourceSha256": "700bae89c6ee66d20c730daf89a3f2b33e1779b83bd4b4b48f44bdec5187c0eb",
       "previousPaths": [],
       "approvedDerivativeSha256": "35367029a2620cc0589e16cce1c2747558872e72ce53015ce8550d338d8512b3",
-      "visualReview": "Reviewed full head/chin and centered photographic framing. Transparent cutout; no generated features or changed lighting."
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones.",
+      "verifiedCitizenships": [
+        "Q34"
+      ],
+      "expectedCountryItem": "Q34"
     },
     {
       "qid": "Q123516132",
@@ -89,7 +109,11 @@
       "sourceSha256": "f96fbfbb00c060fe06a66544122fe9e96af665044048ce5f62c968fea98ee235",
       "previousPaths": [],
       "approvedDerivativeSha256": "d4c54dac24a0c70ba893f63159331d0e0cca437be78d9312887bf1ecc28b3053",
-      "visualReview": "Reviewed full head/chin and centered photographic framing. Transparent cutout; no generated features or changed lighting."
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones.",
+      "verifiedCitizenships": [
+        "Q34"
+      ],
+      "expectedCountryItem": "Q34"
     },
     {
       "qid": "Q20735856",
@@ -104,28 +128,11 @@
         "/static/images/com_argentina_president_candidates/sergio_unac_cut.png"
       ],
       "approvedDerivativeSha256": "d50568ce5b04e7a05e0a4bc3058fae03a19b46a96e48788f0465fd7340fb42dc",
-      "visualReview": "Reviewed full head/chin and centered photographic framing. Transparent cutout; no generated features or changed lighting."
-    },
-    {
-      "qid": "Q12403861",
-      "names": [
-        "Itamar Ben-Gvir"
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones.",
+      "verifiedCitizenships": [
+        "Q414"
       ],
-      "country": "ISR",
-      "file": "File:Itamar Ben Gvir 3 (cropped).jpg",
-      "evidence": "Wikidata Q12403861 identifies Itamar Ben-Gvir, matching the election roster and Commons image caption. The licensed source was visually reviewed as a frontal posed portrait with balanced light and no face obstruction.",
-      "sourceSha256": "0587696746d53bce8e5bbbd491e2cd230523f57c6215d10d4042e80051255237",
-      "previousPaths": [
-        "/static/images/israel_candidates/itamar_ben_gvir_cut.png"
-      ],
-      "crop": [
-        0,
-        0,
-        630,
-        900
-      ],
-      "approvedDerivativeSha256": "c5abe5b72a3bca143bb3fca56c26db415b314b9767025b47362f3a48dcbeb85e",
-      "visualReview": "Reviewed full head/chin and centered photographic framing. Transparent cutout; no generated features or changed lighting."
+      "expectedCountryItem": "Q414"
     },
     {
       "qid": "Q62394296",
@@ -140,7 +147,12 @@
         "/static/images/israel_candidates/mansour_abbas_cut.png"
       ],
       "approvedDerivativeSha256": "a6b0ef347b4eca4d9a00a3a972b5ac69e2a4bd63981b6894546c67dcfc1e6579",
-      "visualReview": "Reviewed full head/chin and centered photographic framing. Transparent cutout; no generated features or changed lighting."
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones.",
+      "verifiedCitizenships": [
+        "Q801",
+        "Q219060"
+      ],
+      "expectedCountryItem": "Q801"
     },
     {
       "qid": "Q19628276",
@@ -161,7 +173,11 @@
         740
       ],
       "approvedDerivativeSha256": "e83159f89166ce7b301e30923785d9f0b2b7c04c3aa2c84ff3f71f9e38c06374",
-      "visualReview": "Reviewed full head/chin and centered photographic framing. Transparent cutout; no generated features or changed lighting."
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones.",
+      "verifiedCitizenships": [
+        "Q801"
+      ],
+      "expectedCountryItem": "Q801"
     },
     {
       "qid": "Q16975892",
@@ -182,7 +198,13 @@
         660
       ],
       "approvedDerivativeSha256": "4e3a77b0a63a91c6232c70d896f28cea71bb9ddb619ef968df504e033c5cda78",
-      "visualReview": "Reviewed full head/chin and centered photographic framing. Transparent cutout; no generated features or changed lighting."
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones.",
+      "verifiedCitizenships": [
+        "Q38",
+        "Q30",
+        "Q39"
+      ],
+      "expectedCountryItem": "Q38"
     },
     {
       "qid": "Q24018140",
@@ -201,7 +223,206 @@
         1050
       ],
       "approvedDerivativeSha256": "6c719c448234cd9cc27930380ae379aca3a9baf876ddd5d20de820bf1316920f",
-      "visualReview": "Reviewed full head/chin and centered photographic framing. Transparent cutout; no generated features or changed lighting."
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones.",
+      "verifiedCitizenships": [
+        "Q34"
+      ],
+      "expectedCountryItem": "Q34"
+    },
+    {
+      "qid": "Q115493492",
+      "names": [
+        "Andris Šuvajevs"
+      ],
+      "country": "LVA",
+      "file": "File:Saeimas Budžeta un finanšu (nodokļu) komisijas rīkota konference “Viedā izaugsme- Ilgtspējīgs valsts budžets digitālajā laikmetā”.jpg",
+      "evidence": "Wikidata Q115493492 describes Andris Šuvajevs, matching the LVA election roster. The Commons caption and named source identify the person. The actual photograph was visually checked for a frontal posed portrait, balanced light and an unobstructed face; licence metadata permits a cropped cutout.",
+      "sourceSha256": "1d2405f1b42171d19542a9daa7b9e7d9ee28815f692c14a137adef31f3e76d06",
+      "previousPaths": [
+        "/static/images/latvia_candidates/andris_suvajevs_cut.png"
+      ],
+      "verifiedCitizenships": [
+        "Q211"
+      ],
+      "expectedCountryItem": "Q211",
+      "approvedDerivativeSha256": "02758478d89adcf0fb6bb0d1b09c2644745e8c5bb41d4c671fd53088c3056fd8",
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones."
+    },
+    {
+      "qid": "Q21157896",
+      "names": [
+        "Adrian Zandberg"
+      ],
+      "country": "POL",
+      "file": "File:Adrian Zandberg Sejm 2020.jpg",
+      "evidence": "Wikidata Q21157896 describes Adrian Zandberg, matching the POL election roster. The Commons caption and named source identify the person. The actual photograph was visually checked for a frontal posed portrait, balanced light and an unobstructed face; licence metadata permits a cropped cutout.",
+      "sourceSha256": "3738d3aa5b0061f6e43590d1d17f6705a65a8c0916bebaf970e37b43af5ce5fc",
+      "previousPaths": [
+        "/static/images/poland_candidates/adrian_zandberg_cut.png"
+      ],
+      "verifiedCitizenships": [
+        "Q36"
+      ],
+      "expectedCountryItem": "Q36",
+      "crop": [
+        0,
+        0,
+        500,
+        664
+      ],
+      "approvedDerivativeSha256": "1413987bac4d4065796349abd97ea26a70cb6b9d4e72b518ecbc2bb5bce39397",
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones."
+    },
+    {
+      "qid": "Q64686653",
+      "names": [
+        "Sławomir Mentzen"
+      ],
+      "country": "POL",
+      "file": "File:Sławomir Mentzen Sejm 2022.jpg",
+      "evidence": "Wikidata Q64686653 describes Sławomir Mentzen, matching the POL election roster. The Commons caption and named source identify the person. The actual photograph was visually checked for a frontal posed portrait, balanced light and an unobstructed face; licence metadata permits a cropped cutout.",
+      "sourceSha256": "7574f726ed3576f1e6ef12856318ac879426210e56aebe42d1af56956192d5ef",
+      "previousPaths": [
+        "/static/images/poland_candidates/sawomir_mentzen_cut.png"
+      ],
+      "verifiedCitizenships": [
+        "Q36"
+      ],
+      "expectedCountryItem": "Q36",
+      "crop": [
+        0,
+        0,
+        500,
+        588
+      ],
+      "approvedDerivativeSha256": "5e4d01b215a36e99db5f2cd2783bd2a034ca184302276104ffd80f8c12cf8ac7",
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones."
+    },
+    {
+      "qid": "Q1374797",
+      "names": [
+        "Władysław Kosiniak-Kamysz"
+      ],
+      "country": "POL",
+      "file": "File:Władysław Kosiniak-Kamysz 2025 (cropped).jpg",
+      "evidence": "Wikidata Q1374797 describes Władysław Kosiniak-Kamysz, matching the POL election roster. The Commons caption and named source identify the person. The actual photograph was visually checked for a frontal posed portrait, balanced light and an unobstructed face; licence metadata permits a cropped cutout.",
+      "sourceSha256": "8dc2fb98e916d4889860c1d6cde9ebc5ce3da85c6dcf568b1722e88321ebf64b",
+      "previousPaths": [
+        "/static/images/poland_candidates/wadysaw_kosiniak_kamysz_cut.png"
+      ],
+      "verifiedCitizenships": [
+        "Q36"
+      ],
+      "expectedCountryItem": "Q36",
+      "crop": [
+        0,
+        0,
+        500,
+        667
+      ],
+      "approvedDerivativeSha256": "f1fab312ab8f08cf25a12b592599f1bf88a4a7bd655d8f0026a7ca7bccf1316a",
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones."
+    },
+    {
+      "qid": "Q33638236",
+      "names": [
+        "Armanda Berta dos Santos"
+      ],
+      "country": "TLS",
+      "file": "File:Armanda Berta dos Santos 2018.jpg",
+      "evidence": "Wikidata Q33638236 describes Armanda Berta dos Santos, matching the TLS election roster. The Commons caption and named source identify the person. The actual photograph was visually checked for a frontal posed portrait, balanced light and an unobstructed face; licence metadata permits a cropped cutout.",
+      "sourceSha256": "78f866e7eb666fd08505acd74524c40f5b788a45a104cff0438d46311dd2e619",
+      "previousPaths": [
+        "/static/images/pres_timor_candidates/armanda_berta_dos_santos_cut.png"
+      ],
+      "verifiedCitizenships": [
+        "Q574"
+      ],
+      "expectedCountryItem": "Q574",
+      "crop": [
+        100,
+        95,
+        460,
+        500
+      ],
+      "approvedDerivativeSha256": "13ffc4d6de9ced7c9041c05d9815050ea7cb7068bb43f07a423ab08087c9a6ea",
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones."
+    },
+    {
+      "qid": "Q524949",
+      "names": [
+        "Iván Cepeda"
+      ],
+      "country": "COL",
+      "file": "File:Iván Cepeda Castro.jpg",
+      "evidence": "Wikidata Q524949 describes Iván Cepeda, matching the COL election roster. The Commons caption and named source identify the person. The actual photograph was visually checked for a frontal posed portrait, balanced light and an unobstructed face; licence metadata permits a cropped cutout.",
+      "sourceSha256": "f9d20fd6ac2b04678c9e441b9862cd2b28e776091f10bcaeadfd89fb5614c76c",
+      "previousPaths": [
+        "/static/images/colombia_candidates/cepeda_cut.png"
+      ],
+      "verifiedCitizenships": [
+        "Q739"
+      ],
+      "expectedCountryItem": "Q739",
+      "crop": [
+        0,
+        0,
+        500,
+        666
+      ],
+      "approvedDerivativeSha256": "74c6f794cdd71f9e763e686d28a4a6d794936ba643a43859d5bd738bdd724e60",
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones."
+    },
+    {
+      "qid": "Q125103492",
+      "names": [
+        "Jorge Pinto"
+      ],
+      "country": "PRT",
+      "file": "File:Jorge Pinto, campanha LIVRE Legislativas 2022.png",
+      "evidence": "Wikidata Q125103492 describes Jorge Pinto, matching the PRT election roster. The Commons caption and named source identify the person. The actual photograph was visually checked for a frontal posed portrait, balanced light and an unobstructed face; licence metadata permits a cropped cutout.",
+      "sourceSha256": "e4b920f3a9ff65f0c38cd9d01f049eb56bfb9a9e3cac6d19315c0118d442497a",
+      "previousPaths": [
+        "/static/images/portugal_candidates/pinto_cut.png"
+      ],
+      "verifiedCitizenships": [
+        "Q45"
+      ],
+      "expectedCountryItem": "Q45",
+      "crop": [
+        65,
+        10,
+        435,
+        400
+      ],
+      "approvedDerivativeSha256": "6353324829d7196c578e086e3c5f45a0837af12c009c26beb6622714db8eb45f",
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones."
+    },
+    {
+      "qid": "Q12403861",
+      "names": [
+        "Itamar Ben-Gvir"
+      ],
+      "country": "ISR",
+      "file": "File:Itamar Ben Gvir 3 (cropped).jpg",
+      "evidence": "Wikidata Q12403861 identifies Itamar Ben-Gvir, the Israeli party leader named in the program. The Hebrew Commons caption identifies Itamar Ben-Gvir in 2022; the named photographer and image were visually reviewed.",
+      "expectedCountryItem": "Q801",
+      "verifiedCitizenships": [
+        "Q219060"
+      ],
+      "reviewedCountryEvidence": "Manual identity review: Wikidata Q12403861 describes Israel minister Itamar Ben-Gvir; the Commons portrait caption names the same person in Hebrew. The contradictory citizenship statement is not used to identify a different same-name politician.",
+      "sourceSha256": "0587696746d53bce8e5bbbd491e2cd230523f57c6215d10d4042e80051255237",
+      "crop": [
+        0,
+        0,
+        630,
+        900
+      ],
+      "previousPaths": [
+        "/static/images/israel_candidates/itamar_ben_gvir_cut.png"
+      ],
+      "approvedDerivativeSha256": "c5abe5b72a3bca143bb3fca56c26db415b314b9767025b47362f3a48dcbeb85e",
+      "visualReview": "Final derivative reviewed: complete head and chin, frontal portrait, balanced photographic lighting, no generated features, clean transparent backdrop and no flags or microphones."
     }
   ]
 }

@@ -93,7 +93,8 @@ def test_spain_uses_reviewed_frontal_portraits(browser, readonly_server):
             expected=page.evaluate('(name)=>window.PORTRAIT_DISPLAY.names[name]',name)
             assert '-studio-' in expected
             expect(photo).to_have_attribute('src',expected)
-            assert photo.evaluate('img=>img.complete && img.naturalWidth===512 && img.naturalHeight===256')
+            assert photo.evaluate('async img=>{await img.decode();return img.naturalWidth===512 && img.naturalHeight===256}')
+        expect(rows.filter(has_text='Santiago Abascal').first.locator('img.candidate-photo').first).to_have_attribute('src','/static/images/portraits/placeholder.svg')
         out=Path('output/audits/international_portraits_2026-12-02');out.mkdir(parents=True,exist_ok=True)
         page.screenshot(path=str(out/'spain_portraits.png'))
     finally:

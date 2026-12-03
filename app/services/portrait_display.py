@@ -16,11 +16,30 @@ def read(path):
         return {}
 
 
-def resolve(manifest, overrides, review):
-    rejected={r['path']:PLACEHOLDER for r in review.get('replacementQueue',[]) if r.get('decision')=='replace' and isinstance(r.get('path'),str)}
-    # A reviewed replacement supersedes the old photo's rejection. Framing
-    # alone never upgrades a rejected pose (the staging job excludes it).
-    upgrades={**rejected,**overrides,**manifest.get('upgrades',{})}
+def resolve(manifest, overrides, review, sources=None):
+    approved={}
+    for row in (sources or {}).get('portraits',[]):
+        path=manifest.get('people',{}).get(row.get('qid'),{}).get('canonical')
+        asset=manifest.get('assets',{}).get(path,{})
+        if path and asset.get('status')=='approved' and row.get('approvedDerivativeSha256')==asset.get('sha256'):
+            for old in row.get('previousPaths',[]):
+                approved[old]=path
+    targets=set(approved.values())
+    rejected={}
+    # Old background-removal upgrades may still point at the same rejected
+    # candid photo. Follow and hold those derivatives too; only a separately
+    # reviewed replacement is allowed to release the source.
+    for row in review.get('replacementQueue',[]):
+        if row.get('decision')!='replace':
+            continue
+        path=row.get('path');seen=set()
+        while isinstance(path,str) and path not in seen and path not in targets:
+            seen.add(path)
+            if path in approved:
+                break
+            rejected[path]=PLACEHOLDER
+            path=manifest.get('upgrades',{}).get(path)
+    upgrades={**manifest.get('upgrades',{}),**overrides,**rejected,**approved}
     def final(path):
         seen=set()
         while path in upgrades and upgrades[path]!=path:
@@ -34,4 +53,5 @@ def resolve(manifest, overrides, review):
 
 
 def display():
-    return resolve(load(),read(ROOT/'ingestion/portrait_display_overrides.json'),read(ROOT/'ingestion/international_portrait_review.json'))
+    return resolve(load(),read(ROOT/'ingestion/portrait_display_overrides.json'),
+                   read(ROOT/'ingestion/international_portrait_review.json'),read(ROOT/'ingestion/international_portrait_sources.json'))

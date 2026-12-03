@@ -1612,6 +1612,16 @@
       "nameLeads": [
         "Shintaro Watanabe"
       ]
+    },
+    {
+      "path": "/static/images/portraits/Q11703587.png",
+      "decision": "replace",
+      "reason": "Visually reviewed the existing real CC0 campaign photo: head and gaze angled away from camera; retain the standard person icon until a suitable frontal portrait is verified.",
+      "name": "Santiago Abascal",
+      "file": "portrait_manifest.json",
+      "nameLeads": [
+        "Santiago Abascal"
+      ]
     }
   ]
 }
