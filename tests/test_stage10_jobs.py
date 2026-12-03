@@ -162,6 +162,26 @@ async def test_event_loop_lag_is_measured(monkeypatch):
     await reg.shutdown()
 
 
+def _holds_up_the_loop():
+    time.sleep(0.6)
+
+
+async def test_a_stalled_loop_records_what_held_it_up(monkeypatch):
+    monkeypatch.setattr(job_registry, "LAG_PROBE_SECONDS", 0.02)
+    monkeypatch.setattr(job_registry, "STALL_SECONDS", 0.2)
+    reg = JobRegistry()
+    reg.start_lag_probe()
+    await asyncio.sleep(0.3)
+    _holds_up_the_loop()                                                # block the loop on purpose
+    await asyncio.sleep(0.1)
+    stalls = reg.snapshot()["event_loop_stalls"]
+    assert stalls["count"] == 1
+    assert any("_holds_up_the_loop" in frame for frame in stalls["recent"][0]["threads"]["event loop"])
+    await reg.shutdown()
+    reg._watchdog.join(2.0)
+    assert not reg._watchdog.is_alive()
+
+
 async def test_the_live_poller_survives_a_failed_cycle_and_reports_it(monkeypatch):
     """A429/timeout inside a cycle must not stop the loop, and the health document must show both the error and, after, the recovery."""
     from app.services import live_updater
