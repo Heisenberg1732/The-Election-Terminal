@@ -1,6 +1,15 @@
 """Reviewed replacements stay consistent across names and legacy references."""
 from app.services.portrait_display import resolve, PLACEHOLDER
 from ingestion import portrait_tool
+from ingestion.international_portraits import require_country_review
+
+
+def test_namesake_in_another_country_needs_explicit_identity_review():
+    import pytest
+    row={'qid':'Q123','expectedCountryItem':'Q792','verifiedCitizenships':['Q30']}
+    with pytest.raises(ValueError,match='Country/identity review required'):
+        require_country_review(row)
+    require_country_review({**row,'verifiedCitizenships':['Q792']})
 
 
 def test_rejected_pose_and_upgrade_chains_resolve_without_oscillation():
@@ -12,8 +21,16 @@ def test_rejected_pose_and_upgrade_chains_resolve_without_oscillation():
     assert result['upgrades'][old]==PLACEHOLDER
     manifest['upgrades']={old:new,new:'/static/images/final.png'}
     result=resolve(manifest,{},review)
-    assert result['names']['Person']=='/static/images/final.png'
-    assert result['upgrades'][old]=='/static/images/final.png'
+    assert result['names']['Person']==PLACEHOLDER
+    assert result['upgrades'][old]==PLACEHOLDER
+    final='/static/images/final.png'
+    manifest['people']['Q1']['canonical']=final
+    manifest['assets'][final]={'status':'approved','sha256':'reviewed'}
+    approved={'portraits':[{'qid':'Q1','approvedDerivativeSha256':'reviewed','previousPaths':[old]}]}
+    result=resolve(manifest,{},review,approved)
+    assert result['names']['Person']==final
+    assert result['upgrades'][old]==final
+    manifest['people']['Q1']['canonical']=old
     manifest['upgrades']={old:new,new:old}
     assert resolve(manifest,{},review)['names']['Person']==PLACEHOLDER
 

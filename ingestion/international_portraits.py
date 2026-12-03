@@ -24,6 +24,17 @@ POLICY = ROOT / 'ingestion/international_portrait_sources.json'
 WORK = ROOT / 'output/international_portrait_review'
 
 
+def require_country_review(row):
+    """A same-name foreign politician is not an identity match.
+
+    Wikidata citizenship can be incomplete or contested; a written manual
+    identity review may instead document the verified office/source match.
+    """
+    if row.get('expectedCountryItem') not in row.get('verifiedCitizenships',[]):
+        if len(row.get('reviewedCountryEvidence','').strip())<60:
+            raise ValueError('Country/identity review required: '+row['qid'])
+
+
 def discover():
     """Research leads only; none of these files are automatically approved."""
     policy=json.loads((ROOT/'ingestion/international_portrait_review.json').read_text(encoding='utf-8'))
@@ -108,6 +119,7 @@ def prepare():
     previous={r['qid']:r for r in json.loads(previous_path.read_text(encoding='utf-8'))} if previous_path.exists() else {}
     reports=[]
     for row in policy['portraits']:
+        require_country_review(row)
         info=metadata.get(row['file'])
         if not info:
             raise ValueError('Source metadata unavailable: '+row['file'])
@@ -146,6 +158,7 @@ def publish():
         path=WORK/'prepared'/f"{row['qid']}.png"
         if not row.get('approvedDerivativeSha256'):
             continue
+        require_country_review(row)
         if report.get('approval',{}).get('source',{}).get('title')!=row['file']:
             raise ValueError('Reviewed source metadata changed: '+row['qid'])
         if report.get('verdict')!='ok' or digest(path)!=row['approvedDerivativeSha256'] or report.get('sha256')!=digest(path):

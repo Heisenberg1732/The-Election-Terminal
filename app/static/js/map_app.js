@@ -14889,6 +14889,7 @@ function nepalCandidatePhotoHtml(cand) {
 // otherwise be visually identical anyway.
 function nepalConstituencyColor(entry) {
   if (!entry) return NO_RESULT_COLOR;
+  if (countyColorMode !== "RAW") return NO_RESULT_COLOR; // winner-only data has no measurable vote margin
   const winner = entry.candidates.find((c) => c.winner);
   if (!winner) return NO_RESULT_COLOR;
   const base = hexToRgb(nepalPartyColor(winner.party));
