@@ -9,6 +9,7 @@ from app.geo.municipal_boundaries import state_path
 from app.models.election import OfficeType
 from app.services import municipal_service
 from ingestion import iowa_municipal as iowa
+from ingestion import iowa_primary_official as official
 
 
 def test_titles_name_the_office_district_and_primary_party():
@@ -18,6 +19,14 @@ def test_titles_name_the_office_district_and_primary_party():
     assert iowa.parse_title("United States Representative District 3") == (OfficeType.HOUSE, "03", None)
     assert iowa.parse_title("Constitutional Amendment 1") == (OfficeType.BALLOT_MEASURE, "Amendment 1", None)
     assert iowa.parse_title("County Sheriff") is None
+
+
+def test_a_short_reporting_flag_does_not_make_a_fully_counted_county_look_partial():
+    counted = {"reported": 0, "of": 2, "precincts": [("A", [5, 4]), ("B", [3, 2])]}
+    waiting = {"reported": 1, "of": 2, "precincts": [("A", [5, 4]), ("B", [0, 0])]}
+    assert iowa.counted_share(counted, "GENERAL") == 1.0
+    assert iowa.counted_share(waiting, "GENERAL") == 0.5
+    assert iowa.counted_share(waiting, "PRIMARY") == 1.0
 
 
 def _candidate(number, name):
@@ -74,3 +83,15 @@ def test_a_district_view_drops_only_thin_overlaps_of_areas_that_did_not_vote_in_
     assert [f["properties"]["fips"] for f in kept] == ["voted", "large"]
     assert municipal_service.without_neighbour_overlaps("19", pieces, set()) == pieces       # nothing is known before results
     assert municipal_service.without_neighbour_overlaps("34", pieces, {"voted"}) == pieces
+
+
+def test_primary_corrections_change_only_differing_figures_and_never_move_a_marked_winner():
+    def row(candidate, votes, winner=None):
+        return SimpleNamespace(candidate_id=candidate, votes=votes, winner=winner, advanced=None)
+
+    stale = {1: row(1, 51, winner=True), 2: row(2, 18)}
+    changes = official.corrections(stale, {1: 153, 2: 53}, 207, True)
+    assert [(r.candidate_id, votes, share) for r, votes, share in changes] == [(1, 153, 0.7391), (2, 53, 0.256)]
+    assert official.corrections({1: row(1, 153), 2: row(2, 53)}, {1: 153, 2: 53}, 207, True) == []
+    assert official.corrections(stale, {1: 40, 2: 60}, 100, True) is None
+    assert len(official.corrections(stale, {1: 40, 2: 60}, 100, False)) == 2          # a county the race's winner did not carry

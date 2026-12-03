@@ -199,7 +199,8 @@ requirements.txt
   group of whole precincts that keeps cities and townships whole -- nothing is split or apportioned. Which precincts and result lines make each area is `ingestion/iowa_municipal_areas.json` (rebuild:
   `python -m ingestion.build_iowa_municipal_areas`, which verifies precinct names against the township-office ballots and holds the corrections to the official files' own naming errors; then
   `python -m app.geo.municipal_boundaries 19`). Results: the Secretary of State's precinct files, `python -m ingestion.iowa_municipal --apply` (loads a county contest only if the areas add up to the
-  county total exactly; safe to re-run; **run it on the server too**; `--refresh` after the canvass). District views drop thin overlaps from Census district outlines (`without_neighbour_overlaps`).
+  county total exactly; safe to re-run; **run it on the server too**; `--refresh` after the canvass). District views drop thin overlaps from Census district outlines (`without_neighbour_overlaps`). The June primary's county and race figures were
+  corrected to the same files with `python -m ingestion.iowa_primary_official --apply` (election-night pulls had left them short or wrong).
 - **Keep whole-map fits cheap**: `fitClearOfControls` projects a country once and answers every further question by scaling that drawing (`projectedShape`); re-projecting borders inside its
   search froze the page ~10 s per national map. State outlines fetched again are given the first copy's geometry (`keepStateOutlines`) so fitted layouts are reused.
 - **No fabricated data**: If a data source is unavailable, show "data unavailable"
