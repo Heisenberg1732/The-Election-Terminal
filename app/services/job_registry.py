@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import asyncio
 import contextvars
+import gc
 import logging
 import sys
 import threading
@@ -37,6 +38,9 @@ STALL_SECONDS = 0.75                        # the event loop this late is a stal
 STALL_REPORT_GAP_SECONDS = 20.0             # at most one logged report this often (the kept list still counts every stall)
 STALL_REPORTS_KEPT = 20
 STALL_STACK_DEPTH = 8
+LONG_CLEANUP_SECONDS = 0.25                 # a memory cleanup pass this long is felt by every visitor: counted, and the latest ones kept
+# Python's own thresholds suit a small program. This one allocates in large bursts (a poll cycle reads tens of thousands of rows).
+CLEANUP_THRESHOLDS = (20000, 20, 100)
 _IDLE_FRAMES = ("wait", "_worker", "select", "_wait_for_tstate_lock", "_poll", "get", "accept")   # an innermost frame of these is a thread with nothing to do
 STALL_LOOP_STACK_DEPTH = 40               # the loop's own stack is kept deeper: the line of this program that blocked it is far down under a library call
 STALE_GRACE_SECONDS = 60.0                  # a beat may be this late (beyond twice the announced interval) before the job is called stale
@@ -77,6 +81,12 @@ class JobRegistry:
         self._loop_beat: float | None = None
         self._loop_thread: int | None = None
         self._watchdog: threading.Thread | None = None
+        self.cleanup_passes = [0, 0, 0]                          # Python's memory cleanup, by generation: it stops every thread while it runs
+        self.cleanup_seconds = [0.0, 0.0, 0.0]
+        self.cleanup_longest = [0.0, 0.0, 0.0]
+        self.long_cleanups: deque[dict] = deque(maxlen=STALL_REPORTS_KEPT)
+        self.set_aside_objects = 0
+        self._cleanup_began = 0.0
 
     # ---- lifecycle -----------------------------------------------------------------------------------------------------------------------------------------
     def reset(self) -> None:
@@ -216,7 +226,29 @@ class JobRegistry:
         finally:
             self._loop_beat = None                              # stopped: the watchdog thread ends instead of reporting a stall that is a shutdown
 
+    def _time_cleanup(self, phase: str, info: dict) -> None:
+        if phase == "start":
+            self._cleanup_began = time.perf_counter()
+            return
+        took, generation = time.perf_counter() - self._cleanup_began, info.get("generation", 2)
+        self.cleanup_passes[generation] += 1
+        self.cleanup_seconds[generation] += took
+        self.cleanup_longest[generation] = max(self.cleanup_longest[generation], took)
+        if took >= LONG_CLEANUP_SECONDS:
+            self.long_cleanups.append({"at": _now().isoformat(), "seconds": round(took, 2), "generation": generation})
+
+    def set_long_lived_objects_aside(self) -> int:
+        """Once the map data is cached, leave it out of later memory cleanups. Measured on the server: over a gigabyte of boundaries and rosters that never
+        become garbage was being searched again every few seconds, and nothing could answer meanwhile."""
+        gc.collect()
+        gc.freeze()
+        gc.set_threshold(*CLEANUP_THRESHOLDS)
+        self.set_aside_objects = gc.get_freeze_count()
+        return self.set_aside_objects
+
     def start_lag_probe(self) -> asyncio.Task:
+        if self._time_cleanup not in gc.callbacks:
+            gc.callbacks.append(self._time_cleanup)
         task = self.spawn_loop("event_loop_lag_probe", self._lag_probe)
         if self._watchdog is None or not self._watchdog.is_alive():
             self._watchdog = threading.Thread(target=self._watch_loop, name="event-loop-watchdog", daemon=True)
@@ -290,6 +322,8 @@ class JobRegistry:
     async def shutdown(self, thread_timeout: float = THREAD_DRAIN_SECONDS) -> list[str]:
         """Cancel every job, wait for the tasks, then wait (bounded) for tracked worker threads so a restart cannot overlap an old writer. Returns the names of
         threads that were still running at the deadline (also kept in `unfinished_threads` and logged)."""
+        if self._time_cleanup in gc.callbacks:
+            gc.callbacks.remove(self._time_cleanup)
         tasks = [s.task for s in self.jobs.values() if s.task is not None]
         for task in tasks:
             task.cancel()
@@ -345,6 +379,9 @@ class JobRegistry:
             "unfinished_threads_at_last_shutdown": self.unfinished_threads,
             "event_loop_lag_seconds": {"last": round(self.loop_lag_last, 4), "max": round(self.loop_lag_max, 4)},
             "event_loop_stalls": {"count": self.stall_count, "recent": list(self.stalls)},
+            "memory_cleanup": {"passes": list(self.cleanup_passes), "seconds": [round(v, 2) for v in self.cleanup_seconds],
+                               "longest_seconds": [round(v, 3) for v in self.cleanup_longest], "long_passes": list(self.long_cleanups),
+                               "objects_set_aside": self.set_aside_objects},
             "note": "A job without reports_cycles is known to be running, not to have refreshed its data recently.",
             "jobs": jobs,
         }
