@@ -73,6 +73,17 @@ STARTUP_QUIET_SECONDS = 40.0            # after a restart, this long for the fir
 STARTUP_SPACING_SECONDS = 4.0           # and then one at a time: thirty of them starting together stalled every request for seconds
 
 
+MEMORY_SETTLE_AFTER_SECONDS = (240.0, 1200.0)   # after the collectors have started, and again once visitors have filled the map caches
+
+
+async def _settle_memory() -> None:
+    waited = 0.0
+    for at in MEMORY_SETTLE_AFTER_SECONDS:
+        await asyncio.sleep(at - waited)
+        waited = at
+        logger.info("%d long-lived objects set aside from memory cleanup", jobs.set_long_lived_objects_aside())
+
+
 def _spawn_in_turn(turn: int, name: str, factory) -> None:
     """A collector whose last answer is already on disk: it starts `turn` places into the queue after a restart instead of all at once with the others."""
     async def later():
@@ -127,6 +138,7 @@ async def lifespan(app: FastAPI):
     # later anyway. Reference kept so it isn't garbage-collected mid-flight;
     # nothing needs to await or cancel it.
     jobs.start_lag_probe()
+    jobs.spawn_once("settle_memory", _settle_memory)
     jobs.spawn_once("geometry_warmup", lambda: jobs.to_thread("geometry_warmup", routes_map.state_geometries))
     # Catches up (a) any race whose Race.status never got updated because
     # no configured live provider covers it, despite already having real,

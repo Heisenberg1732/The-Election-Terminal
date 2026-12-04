@@ -182,6 +182,24 @@ async def test_a_stalled_loop_records_what_held_it_up(monkeypatch):
     assert not reg._watchdog.is_alive()
 
 
+async def test_memory_cleanup_is_timed_and_long_lived_data_is_set_aside(monkeypatch):
+    import gc
+
+    monkeypatch.setattr(job_registry, "LONG_CLEANUP_SECONDS", 0.0)
+    thresholds = gc.get_threshold()
+    reg = JobRegistry()
+    reg.start_lag_probe()
+    try:
+        assert reg.set_long_lived_objects_aside() > 0
+        cleanup = reg.snapshot()["memory_cleanup"]
+        assert cleanup["passes"][2] >= 1 and cleanup["long_passes"] and cleanup["objects_set_aside"] > 0
+    finally:
+        gc.unfreeze()
+        gc.set_threshold(*thresholds)
+        await reg.shutdown()
+    assert reg._time_cleanup not in gc.callbacks
+
+
 async def test_the_live_poller_survives_a_failed_cycle_and_reports_it(monkeypatch):
     """A429/timeout inside a cycle must not stop the loop, and the health document must show both the error and, after, the recovery."""
     from app.services import live_updater
