@@ -30,6 +30,16 @@ SOURCE = "Washington Secretary of State"
 BACKUP_DIR = Path(__file__).resolve().parent.parent / "output" / "fix_backups"
 
 
+async def breakdown(client: httpx.AsyncClient, item: str) -> dict | None:
+    """The service now and then answers 404 for a contest it lists, so ask a few times before giving up."""
+    for attempt in range(4):
+        try:
+            return await voting.fetch_ballot_item_detail(client, BASE, ELECTION, item)
+        except httpx.HTTPError:
+            await asyncio.sleep(2 * (attempt + 1))
+    return None
+
+
 async def official(races: list[Race]) -> dict[int, tuple[dict, dict]]:
     """{race id: ({candidate name: votes}, {county name letters: {candidate name: votes}})}"""
     found = {}
@@ -46,7 +56,10 @@ async def official(races: list[Race]) -> dict[int, tuple[dict, dict]]:
                 print(f"race {race.id}: the state service is missing a county for this district; left alone")
                 continue
             statewide = {r.name: r.votes for r in voting.contest_to_results(contest)}
-            detail = await voting.fetch_ballot_item_detail(client, BASE, ELECTION, contest.get("id") or contest.get("ballotItemId"))
+            detail = await breakdown(client, contest.get("id") or contest.get("ballotItemId"))
+            if detail is None:
+                print(f"race {race.id}: the state service did not return the county breakdown; left alone (run again later)")
+                continue
             counties = {letters(place.locality_name.removesuffix(" County").removesuffix(" COUNTY")):
                         {r.name: r.votes for r in place.choices} for place in voting.breakdown_to_localities(detail)}
             found[race.id] = (statewide, counties)
