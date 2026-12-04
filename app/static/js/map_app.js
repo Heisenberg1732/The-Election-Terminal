@@ -36748,7 +36748,8 @@ function countryLayerOwnerCheck(layerClass) {
   return (k) => k === prefix;
 }
 function enforceCountryLayerOwnership(layerEl) {
-  const owns = countryLayerOwnerCheck(layerEl.getAttribute("class") || "");
+  // The layer's own name only: a layer fading in also carries "map-fade-in", and read as part of the name that hid a state's county map on arrival.
+  const owns = countryLayerOwnerCheck([...layerEl.classList].find((name) => name.endsWith("-layer")) || "");
   if (!owns || layerEl.style.display === "none") return;
   const active = mode === "country" && !showingWorld && activeCountryMap ? activeCountryMap : null;
   if (!active || !owns(active)) layerEl.style.display = "none";
