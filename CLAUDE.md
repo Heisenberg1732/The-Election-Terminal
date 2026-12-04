@@ -200,6 +200,8 @@ requirements.txt
 - **"3D Margin Map" is an experiment on Texas statewide races** (`static/js/margin_3d.js`, a third Map Type): each county's own shape raised to the winning margin in percentage points, coloured
   exactly like the geographic map. Extend it by adding state FIPS codes to `STATES` there (owner's plan: Texas, then tweaks, then the U.S. and other countries). The view is two attributes of
   `#margin3d` (`data-scene`, `data-camera`), so a broadcast display draws its own canvas; three.js is self-hosted in `static/vendor/three/` and loaded only when the view is opened.
+  Hovering (mouse, pen) or tapping (finger) a county shows the flat map's own county card. Keep movement smooth: the whole state is three merged buffers (tops, walls, outlines -- never one mesh per
+  county), every redraw goes through one animation frame, and a mirroring display glides between the controller's camera positions.
 - **Result history keeps no idle repeats**: the writer skips rows a source has already sent; `python -m ingestion.compact_result_history --apply` removes older repeats without changing any shown
   figure (back the database up first; then `--vacuum`).
 - **Never run `ANALYZE` or `PRAGMA optimize` on the election database**: the statistics it writes (`sqlite_stat1`) turned the national map's 0.05 s status query into 4.5 s (35 s on the live site,
