@@ -58,12 +58,15 @@
 
   const cameraText = () => [camera.azimuth, camera.polar, camera.zoom, camera.x, camera.z].map((n) => Number(n.toFixed(4))).join(",");
 
-  function readCamera(text) {
+  function parseCamera(text) {
     const parts = String(text || "").split(",").map(Number);
-    if (parts.length !== 5 || !parts.every(Number.isFinite)) return false;
-    [camera.azimuth, camera.polar, camera.zoom, camera.x, camera.z] = parts;
-    return true;
+    if (parts.length !== 5 || !parts.every(Number.isFinite)) return null;
+    const [azimuth, polar, zoom, x, z] = parts;
+    return { azimuth, polar, zoom, x, z };
   }
+
+  const clampZoom = (zoom) => Math.max(0.12, Math.min(2.5, zoom));
+  const clampTo = (value, half) => Math.max(-half, Math.min(half, value));
 
   // ---------- entry points used by map_app.js ----------
 
@@ -81,6 +84,7 @@
       localHost.id = "margin3d";
       localHost.className = "margin3d-host";
       localHost.setAttribute("data-camera", cameraText());
+      localHost.addEventListener("wheel", wheelZoom, { capture: true, passive: false });      // ahead of the controls' own, stepwise zoom
       const note = document.createElement("div");
       note.className = "margin3d-note";
       note.textContent = "Pillar height: winning margin. Drag to turn and tilt, scroll or pinch to zoom, right-drag or two fingers to move.";
@@ -90,6 +94,7 @@
       else map.prepend(localHost);
     }
     layout()?.classList.add("margin3d-on");           // mirrored, so a broadcast display drops the city key too
+    cardFor = null;                                   // the figures may have changed under the pointer
     const scene = describe(features);
     if (localHost.getAttribute("data-scene") !== scene) localHost.setAttribute("data-scene", scene);
     draw();
@@ -100,7 +105,7 @@
     layout()?.classList.remove("margin3d-on");
     localHost.remove();
     localHost = null;
-    tooltip.style.display = "none";
+    hideCard();
   }
 
   function sync(features) {
@@ -144,8 +149,7 @@
   }
 
   function createView(THREE, OrbitControls) {
-    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
     renderer.domElement.className = "margin3d-canvas";
     const scene = new THREE.Scene();
     scene.add(new THREE.AmbientLight(0xffffff, 1.15));
@@ -154,22 +158,20 @@
     scene.add(sun);
     const eye = new THREE.PerspectiveCamera(FOV, 1, 5, 30000);
     const controls = new OrbitControls(eye, renderer.domElement);
-    controls.enableDamping = false;
+    controls.enableDamping = true;                    // the model glides to a stop instead of halting with the pointer
+    controls.dampingFactor = 0.2;
     controls.screenSpacePanning = false;
     controls.maxPolarAngle = 1.42;                    // never under the map
     controls.zoomToCursor = true;
-    const made = { THREE, renderer, scene, eye, controls, state: null, pillars: new Map(), sceneText: null, extent: { radius: PLANE / 2, halfX: PLANE / 2, halfZ: PLANE / 2 }, host: null, applying: false, hovered: null };
+    const made = { THREE, renderer, scene, eye, controls, state: null, model: null, pillars: new Map(), sceneText: null, extent: { halfX: PLANE / 2, halfZ: PLANE / 2 }, host: null,
+      applying: false, hovered: null, held: false, settling: false, goal: null, goalTime: 70, moved: false, redraw: false, lastFrame: 0 };
 
+    controls.addEventListener("start", () => { made.goal = null; made.held = true; made.settling = true; wake(); });
+    controls.addEventListener("end", () => { made.held = false; });
     controls.addEventListener("change", () => {
       if (made.applying || made.host !== localHost || !localHost) return;
-      const offset = eye.position.clone().sub(controls.target);
-      camera.azimuth = controls.getAzimuthalAngle();
-      camera.polar = controls.getPolarAngle();
-      camera.zoom = offset.length() / fitDistance();
-      camera.x = Math.max(-made.extent.halfX, Math.min(made.extent.halfX, controls.target.x));
-      camera.z = Math.max(-made.extent.halfZ, Math.min(made.extent.halfZ, controls.target.z));
-      localHost.setAttribute("data-camera", cameraText());
-      paint();
+      made.moved = true;
+      wake();
     });
     wirePointer(made);
     new ResizeObserver(() => { if (made.host) { resize(); place(); paint(); } }).observe(renderer.domElement);
@@ -188,6 +190,9 @@
     const box = view.host.getBoundingClientRect();
     const width = Math.max(1, view.host.clientWidth || box.width);
     const height = Math.max(1, view.host.clientHeight || box.height);
+    // Sharp on the glass, never more: a tablet shrinks the page, and beyond about four million pixels each frame starts to lag.
+    const sharp = (window.devicePixelRatio || 1) * Math.min(window.visualViewport?.scale || 1, 1);
+    view.renderer.setPixelRatio(Math.max(1, Math.min(sharp, 2, Math.sqrt(4e6 / (width * height)))));
     view.renderer.setSize(width, height, false);
     view.eye.aspect = width / height;
     view.eye.updateProjectionMatrix();
@@ -196,6 +201,8 @@
   function place() {
     const { eye, controls } = view;
     view.applying = true;
+    controls.enableDamping = false;
+    controls.update();                                // spends any glide left over, so that it cannot nudge the new viewpoint
     const distance = fitDistance() * camera.zoom;
     controls.minDistance = fitDistance() * 0.12;
     controls.maxDistance = fitDistance() * 2.5;
@@ -206,29 +213,91 @@
       camera.z + distance * Math.sin(camera.polar) * Math.cos(camera.azimuth),
     );
     controls.update();
+    controls.enableDamping = true;
+    eye.updateMatrixWorld();
     view.applying = false;
   }
 
-  let paintQueued = false;
+  // ---------- motion: everything that moves or redraws goes through one animation frame ----------
+
+  let looping = false;
+  function wake() {
+    if (looping) return;
+    looping = true;
+    requestAnimationFrame(frame);
+  }
+
   function paint() {
-    if (paintQueued) return;
-    paintQueued = true;
-    requestAnimationFrame(() => {
-      paintQueued = false;
-      if (view?.host?.isConnected) view.renderer.render(view.scene, view.eye);
-    });
+    if (!view) return;
+    view.redraw = true;
+    wake();
+  }
+
+  function glideTo(goal, time) {
+    view.goal = goal;
+    view.goalTime = time;
+    view.settling = false;
+    wake();
+  }
+
+  // One step of the way to view.goal, turning the short way round.
+  function glide(elapsed) {
+    const goal = view.goal;
+    const share = 1 - Math.exp(-elapsed / view.goalTime);
+    const turn = Math.atan2(Math.sin(goal.azimuth - camera.azimuth), Math.cos(goal.azimuth - camera.azimuth));
+    const left = Math.max(Math.abs(turn), Math.abs(goal.polar - camera.polar), Math.abs(goal.zoom - camera.zoom), Math.abs(goal.x - camera.x) / 500, Math.abs(goal.z - camera.z) / 500);
+    if (left < 0.002) {
+      Object.assign(camera, goal);
+      view.goal = null;
+    } else {
+      camera.azimuth += turn * share;
+      for (const key of ["polar", "zoom", "x", "z"]) camera[key] += (goal[key] - camera[key]) * share;
+    }
+    place();
+    if (view.host === localHost) localHost.setAttribute("data-camera", cameraText());
+    view.redraw = true;
+  }
+
+  function frame(now) {
+    if (!view?.host?.isConnected) { looping = false; return; }
+    const elapsed = view.lastFrame ? Math.min(64, Math.max(1, now - view.lastFrame)) : 16;
+    view.lastFrame = now;
+    if (view.goal) glide(elapsed);
+    else if (view.settling && view.host === localHost) {
+      const stillMoving = view.controls.update();
+      if (!stillMoving && !view.held) view.settling = false;
+    }
+    if (view.moved && view.host === localHost) {        // the pointer or the glide moved the camera: record where it is now
+      camera.azimuth = view.controls.getAzimuthalAngle();
+      camera.polar = view.controls.getPolarAngle();
+      camera.zoom = view.eye.position.distanceTo(view.controls.target) / fitDistance();
+      camera.x = clampTo(view.controls.target.x, view.extent.halfX);
+      camera.z = clampTo(view.controls.target.z, view.extent.halfZ);
+      localHost.setAttribute("data-camera", cameraText());
+      view.redraw = true;
+    }
+    view.moved = false;
+    if (view.redraw) {
+      view.redraw = false;
+      view.renderer.render(view.scene, view.eye);
+    }
+    if (view.goal || view.settling) requestAnimationFrame(frame);
+    else { looping = false; view.lastFrame = 0; }
   }
 
   const ringsOf = (geometry) => (geometry.type === "Polygon" ? [geometry.coordinates] : geometry.type === "MultiPolygon" ? geometry.coordinates : []);
 
+  // The whole state is three shared buffers (tops, walls, outlines), so a frame is three draw calls however many counties there are; each county knows its stretch of each.
   // One county per step, so the model can be made ahead of the first click without holding up the page.
   function* pillarSteps(fips, features) {
     const { THREE, scene, pillars } = view;
-    for (const pillar of pillars.values()) {
-      scene.remove(pillar.group);
-      pillar.group.traverse((node) => node.geometry?.dispose());
-      pillar.top.dispose(); pillar.side.dispose(); pillar.line.dispose();
+    for (const object of view.model ? [view.model.top, view.model.side, view.model.line] : []) {
+      scene.remove(object);
+      object.geometry.dispose();
+      object.material.dispose();
     }
+    view.model = null;
+    view.hovered = null;
     pillars.clear();
     const mercator = d3.geoMercator().scale(1000).translate([0, 0]);
     const projected = features.map((f) => ringsOf(f.geometry).map((polygon) => polygon.map((ring) => ring.map((point) => mercator(point)))));
@@ -239,12 +308,11 @@
     const scale = PLANE / Math.max(maxX - minX, maxY - minY);
     const cx = (minX + maxX) / 2, cy = (minY + maxY) / 2;
     view.extent = { halfX: ((maxX - minX) * scale) / 2, halfZ: ((maxY - minY) * scale) / 2 };
+    const tops = [], walls = [], normals = [], lines = [];                // flat x, y, z lists, one unit high
+    const made = [];
     for (const [index, feature] of features.entries()) {
-      const id = String(feature.properties.fips);
-      const top = new THREE.MeshBasicMaterial({ toneMapped: false });
-      const side = new THREE.MeshLambertMaterial({ toneMapped: false });
-      const line = new THREE.LineBasicMaterial({ color: 0xffffff, transparent: true, opacity: 0.75 });
-      const group = new THREE.Group();
+      const county = { color: "#d9d9d9", selected: 0, height: FLAT_HEIGHT, minX: Infinity, minZ: Infinity, maxX: -Infinity, maxZ: -Infinity,
+        top: [tops.length / 3, 0], wall: [walls.length / 3, 0], line: [lines.length / 3, 0] };
       for (const polygon of projected[index]) {
         const rings = polygon.map((ring) => ring.map(([x, y]) => new THREE.Vector2((x - cx) * scale, -(y - cy) * scale)));
         if (rings[0].length < 3) continue;
@@ -252,17 +320,57 @@
         for (const hole of rings.slice(1)) shape.holes.push(new THREE.Path(hole));
         const solid = new THREE.ExtrudeGeometry(shape, { depth: 1, bevelEnabled: false });
         solid.rotateX(-Math.PI / 2);                  // the county outline lies on the ground, the extrusion points up
-        const mesh = new THREE.Mesh(solid, [top, side]);
-        mesh.userData.fips = id;
-        group.add(mesh);
+        const at = solid.attributes.position.array, normal = solid.attributes.normal.array;
+        for (const group of solid.groups) {
+          for (let v = group.start; v < group.start + group.count; v += 3) {
+            const triangle = at.subarray(v * 3, v * 3 + 9);
+            if (group.materialIndex === 0) {          // the two caps: only the upper one is ever seen
+              if (triangle[1] > 0.5 && triangle[4] > 0.5 && triangle[7] > 0.5) tops.push(...triangle);
+            } else {
+              walls.push(...triangle);
+              normals.push(...normal.subarray(v * 3, v * 3 + 9));
+            }
+          }
+        }
+        solid.dispose();
         for (const ring of rings) {
-          const outline = new THREE.BufferGeometry().setFromPoints(ring.map((p) => new THREE.Vector3(p.x, 1.002, -p.y)));
-          group.add(new THREE.LineLoop(outline, line));
+          ring.forEach((a, i) => {
+            const b = ring[(i + 1) % ring.length];
+            lines.push(a.x, 1, -a.y, b.x, 1, -b.y);
+            county.minX = Math.min(county.minX, a.x); county.maxX = Math.max(county.maxX, a.x);
+            county.minZ = Math.min(county.minZ, -a.y); county.maxZ = Math.max(county.maxZ, -a.y);
+          });
         }
       }
-      scene.add(group);
-      pillars.set(id, { group, top, side, line, color: "#d9d9d9", selected: 0 });
+      county.top[1] = tops.length / 3 - county.top[0];
+      county.wall[1] = walls.length / 3 - county.wall[0];
+      county.line[1] = lines.length / 3 - county.line[0];
+      made.push([String(feature.properties.fips), county]);
       yield;
+    }
+    const buffer = (positions, colorSize) => {
+      const geometry = new THREE.BufferGeometry();
+      geometry.setAttribute("position", new THREE.Float32BufferAttribute(positions, 3));
+      geometry.setAttribute("color", new THREE.Float32BufferAttribute(new Float32Array((positions.length / 3) * colorSize).fill(1), colorSize));
+      return geometry;
+    };
+    const wallGeometry = buffer(walls, 3);
+    wallGeometry.setAttribute("normal", new THREE.Float32BufferAttribute(normals, 3));
+    const model = {
+      top: new THREE.Mesh(buffer(tops, 3), new THREE.MeshBasicMaterial({ vertexColors: true, toneMapped: false })),
+      side: new THREE.Mesh(wallGeometry, new THREE.MeshLambertMaterial({ vertexColors: true, toneMapped: false })),
+      line: new THREE.LineSegments(buffer(lines, 4), new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, toneMapped: false })),
+      wallUp: Uint8Array.from({ length: walls.length / 3 }, (_, v) => (walls[v * 3 + 1] > 0.5 ? 1 : 0)),       // which wall corners are at the top
+    };
+    for (const object of [model.top, model.side, model.line]) {
+      object.frustumCulled = false;                   // heights change after the fact
+      scene.add(object);
+    }
+    view.model = model;
+    for (const [id, county] of made) {
+      pillars.set(id, county);
+      raise(county, FLAT_HEIGHT);
+      tint(county, false);
     }
     view.state = fips;
   }
@@ -282,23 +390,39 @@
     return true;
   }
 
-  function tint(pillar, hovered) {
-    const color = new view.THREE.Color().setStyle(pillar.color);
+  const each = ([start, count], task) => { for (let v = start; v < start + count; v += 1) task(v); };
+
+  function raise(county, height) {
+    const { top, side, line, wallUp } = view.model;
+    county.height = height;
+    const tops = top.geometry.attributes.position, walls = side.geometry.attributes.position, lines = line.geometry.attributes.position;
+    each(county.top, (v) => tops.setY(v, height));
+    each(county.wall, (v) => walls.setY(v, wallUp[v] ? height : 0));
+    each(county.line, (v) => lines.setY(v, height + 0.35));
+    tops.needsUpdate = walls.needsUpdate = lines.needsUpdate = true;
+  }
+
+  function tint(county, hovered) {
+    const { top, side, line } = view.model;
+    const color = new view.THREE.Color().setStyle(county.color);
     if (hovered) color.lerp(new view.THREE.Color(0xffffff), 0.28);
-    pillar.top.color.copy(color);
-    pillar.side.color.copy(color);
-    pillar.line.color.set(pillar.selected ? 0xffc400 : 0xffffff);
-    pillar.line.opacity = pillar.selected ? 1 : 0.75;
+    const edge = new view.THREE.Color(county.selected ? 0xffc400 : 0xffffff);
+    const opacity = county.selected ? 1 : 0.75;
+    const tops = top.geometry.attributes.color, walls = side.geometry.attributes.color, lines = line.geometry.attributes.color;
+    each(county.top, (v) => tops.setXYZ(v, color.r, color.g, color.b));
+    each(county.wall, (v) => walls.setXYZ(v, color.r, color.g, color.b));
+    each(county.line, (v) => lines.setXYZW(v, edge.r, edge.g, edge.b, opacity));
+    tops.needsUpdate = walls.needsUpdate = lines.needsUpdate = true;
   }
 
   function applyScene(description) {
     for (const [fips, [color, height, selected]] of Object.entries(description.counties)) {
-      const pillar = view.pillars.get(fips);
-      if (!pillar) continue;
-      pillar.color = String(color);
-      pillar.selected = selected;
-      pillar.group.scale.y = Math.max(1, Number(height) || 1);
-      tint(pillar, view.hovered === fips);
+      const county = view.pillars.get(fips);
+      if (!county) continue;
+      county.color = String(color);
+      county.selected = selected;
+      raise(county, Math.max(1, Number(height) || 1));
+      tint(county, view.hovered === fips);
     }
   }
 
@@ -327,7 +451,7 @@
         resize();
       }
       if (view.state !== description.state) { startBuild(description.state, features); buildUntil(Infinity); view.sceneText = null; }
-      if (host !== localHost) readCamera(host.getAttribute("data-camera"));
+      if (host !== localHost) { Object.assign(camera, parseCamera(host.getAttribute("data-camera"))); view.goal = null; }
       const text = host.getAttribute("data-scene");
       if (view.sceneText !== text) { applyScene(description); view.sceneText = text; }
       place();
@@ -343,27 +467,50 @@
     }
   }
 
-  // Attribute changes of a mirrored element arrive one frame at a time while the controller turns the model.
+  // A mirrored display gets the controller's viewpoint a frame at a time over the network, unevenly spaced: it glides between them.
   let hostObserver = null;
   function watchHost(host) {
     hostObserver?.disconnect();
     hostObserver = new MutationObserver(() => {
       if (host === localHost) return;
-      if (readCamera(host.getAttribute("data-camera")) && view.sceneText === host.getAttribute("data-scene")) { place(); paint(); }
-      else draw();
+      if (view.sceneText !== host.getAttribute("data-scene")) { draw(); return; }
+      const goal = parseCamera(host.getAttribute("data-camera"));
+      if (goal) glideTo(goal, 35);
     });
     hostObserver.observe(host, { attributes: true, attributeFilter: ["data-scene", "data-camera"] });
   }
 
   // ---------- pointer ----------
 
-  function countyAt(made, event) {
+  function rayFrom(made, event) {
     const box = made.renderer.domElement.getBoundingClientRect();
     const point = new made.THREE.Vector2(((event.clientX - box.left) / box.width) * 2 - 1, -((event.clientY - box.top) / box.height) * 2 + 1);
-    const ray = new made.THREE.Raycaster();
-    ray.setFromCamera(point, made.eye);
-    const hit = ray.intersectObjects(made.scene.children, true).find((h) => h.object.isMesh);
-    return hit ? hit.object.userData.fips : null;
+    const caster = new made.THREE.Raycaster();
+    caster.setFromCamera(point, made.eye);
+    return caster.ray;
+  }
+
+  // The nearest county under the pointer. Only counties whose surrounding box the line of sight crosses are examined, so this stays quick on every pointer move.
+  function countyAt(made, event) {
+    if (!made.model) return null;
+    const { THREE } = made;
+    const ray = rayFrom(made, event);
+    const box = new THREE.Box3(), a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3(), hit = new THREE.Vector3();
+    let found = null, nearest = Infinity;
+    for (const [fips, county] of made.pillars) {
+      box.min.set(county.minX, 0, county.minZ);
+      box.max.set(county.maxX, county.height, county.maxZ);
+      if (!ray.intersectsBox(box)) continue;
+      for (const [mesh, [start, count]] of [[made.model.top, county.top], [made.model.side, county.wall]]) {
+        const at = mesh.geometry.attributes.position;
+        for (let v = start; v < start + count; v += 3) {
+          if (!ray.intersectTriangle(a.fromBufferAttribute(at, v), b.fromBufferAttribute(at, v + 1), c.fromBufferAttribute(at, v + 2), false, hit)) continue;
+          const distance = hit.distanceToSquared(ray.origin);
+          if (distance < nearest) { nearest = distance; found = fips; }
+        }
+      }
+    }
+    return found;
   }
 
   function hover(made, fips) {
@@ -376,10 +523,42 @@
     paint();
   }
 
+  // The same card as on the flat map. Its contents are rebuilt only when the county changes; otherwise it just follows the pointer.
+  let cardFor = null;
+  let cardSize = [0, 0];
+  let tapCard = false;
+  function showCard(fips, pageX, pageY) {
+    const props = propsByFips.get(fips);
+    hoveredCountyFips = props ? fips : null;
+    if (!props) { hideCard(); return; }
+    if (cardFor !== fips || tooltip.style.display === "none") {
+      tooltip.style.left = `${scrollX}px`;            // measured with room around it, or a card near the right edge reads narrower than it is
+      tooltip.style.top = `${scrollY}px`;
+      tooltip.style.display = "block";
+      tooltip.innerHTML = countyTooltipHtml(props);
+      cardSize = [tooltip.offsetWidth, tooltip.offsetHeight];
+      cardFor = fips;
+    }
+    const fit = (at, scrolled, room, size) => Math.max(scrolled + 8, Math.min(at + 12, scrolled + room - size - 8));       // always wholly on screen
+    tooltip.style.left = `${fit(pageX, scrollX, innerWidth, cardSize[0])}px`;
+    tooltip.style.top = `${fit(pageY, scrollY, innerHeight, cardSize[1])}px`;
+  }
+
+  function hideCard() {
+    cardFor = null;
+    tapCard = false;
+    tooltip.style.display = "none";
+  }
+
   function wirePointer(made) {
     const canvas = made.renderer.domElement;
     let down = null;
-    canvas.addEventListener("pointerdown", (event) => { down = event.isPrimary ? { x: event.clientX, y: event.clientY, button: event.button } : null; tooltip.style.display = "none"; });
+    let waiting = null;                               // the newest hover position, looked at once per frame however fast a mouse or pen reports
+    canvas.addEventListener("pointerdown", (event) => {
+      down = event.isPrimary ? { x: event.clientX, y: event.clientY, button: event.button } : null;
+      waiting = null;
+      hideCard();
+    });
     canvas.addEventListener("pointerup", (event) => {
       const start = down;
       down = null;
@@ -390,41 +569,73 @@
       if (countySelectMode === "multi") toggleCountySelection(fips);
       else showCountyDetail(fips, props.name, props);
       if (localHost) show(lastFeatures);
+      if (event.pointerType !== "touch") return;
+      // A finger cannot hover: as on the flat map, a tap also brings up the card. After the browser's own end-of-touch events, which would dismiss it.
+      const { clientX, clientY, pageX, pageY } = event;
+      setTimeout(() => {
+        canvas.dispatchEvent(new MouseEvent("mousemove", { bubbles: true, view: window, clientX, clientY }));      // places the card on a broadcast display
+        showCard(fips, pageX, pageY);
+        tapCard = true;
+        hover(made, fips);
+      }, 30);
     });
     canvas.addEventListener("pointermove", (event) => {
-      if (event.pointerType === "touch" || event.buttons) { tooltip.style.display = "none"; return; }
-      const fips = countyAt(made, event);
-      hover(made, fips);
-      const props = propsByFips.get(fips);
-      hoveredCountyFips = props ? fips : null;
-      if (!props) { tooltip.style.display = "none"; return; }
-      tooltip.style.display = "block";
-      tooltip.style.left = `${event.pageX + 12}px`;
-      tooltip.style.top = `${event.pageY + 12}px`;
-      tooltip.innerHTML = countyTooltipHtml(props);
+      if (event.pointerType === "touch" || event.buttons) { if (event.buttons) { waiting = null; hideCard(); } return; }
+      const first = !waiting;
+      waiting = { clientX: event.clientX, clientY: event.clientY, pageX: event.pageX, pageY: event.pageY };
+      if (!first) return;
+      requestAnimationFrame(() => {
+        const at = waiting;
+        waiting = null;
+        if (!at || !canvas.isConnected) return;
+        const fips = countyAt(made, at);
+        hover(made, fips);
+        showCard(fips, at.pageX, at.pageY);
+      });
     });
-    canvas.addEventListener("pointerleave", () => { hover(made, null); hoveredCountyFips = null; tooltip.style.display = "none"; });
-    canvas.addEventListener("wheel", (event) => event.stopPropagation(), { passive: true });
+    canvas.addEventListener("pointerleave", (event) => {
+      if (event.pointerType === "touch") return;
+      waiting = null;
+      hover(made, null);
+      hoveredCountyFips = null;
+      hideCard();
+    });
+    document.addEventListener("pointerdown", (event) => { if (tapCard && event.target !== canvas) { hideCard(); hover(made, null); } }, true);
     canvas.addEventListener("dblclick", (event) => event.stopPropagation());
+  }
+
+  // Wheel and trackpad: a smooth zoom toward the point under the pointer.
+  function wheelZoom(event) {
+    if (!view || view.host !== localHost) return;
+    event.preventDefault();
+    event.stopPropagation();
+    const pixels = event.deltaY * (event.deltaMode === 1 ? 33 : 1) * (event.ctrlKey ? 5 : 1);      // a trackpad pinch arrives as small ctrl+wheel steps
+    const from = view.goal || camera;
+    const zoom = clampZoom(from.zoom * Math.exp(Math.max(-300, Math.min(300, pixels)) * 0.0016));
+    const goal = { ...from, zoom };
+    const ray = rayFrom(view, event);
+    if (ray.direction.y < -0.01) {
+      const point = ray.at((40 - ray.origin.y) / ray.direction.y, new view.THREE.Vector3());
+      const share = zoom / from.zoom;
+      goal.x = clampTo(point.x + (from.x - point.x) * share, view.extent.halfX);
+      goal.z = clampTo(point.z + (from.z - point.z) * share, view.extent.halfZ);
+    }
+    hideCard();
+    glideTo(goal, 70);
   }
 
   // ---------- the map's own zoom buttons ----------
 
   function zoomBy(factor) {
     if (!localHost || !view) return false;
-    camera.zoom = Math.max(0.12, Math.min(2.5, camera.zoom / factor));
-    localHost.setAttribute("data-camera", cameraText());
-    place();
-    paint();
+    const from = view.goal || camera;
+    glideTo({ ...from, zoom: clampZoom(from.zoom / factor) }, 70);
     return true;
   }
 
   function reset() {
     if (!localHost || !view) return false;
-    Object.assign(camera, HOME);
-    localHost.setAttribute("data-camera", cameraText());
-    place();
-    paint();
+    glideTo({ ...HOME }, 90);
     return true;
   }
 
@@ -476,6 +687,7 @@
     } catch (_) { /* the page's own scripts are not ready */ }
     if (!localHost) return;
     if (!wanted) { hide(); return; }
+    if (looping) return;                              // not while the model is moving: this reads every county
     if (localHost.isConnected && describe(lastFeatures) !== localHost.getAttribute("data-scene")) show(lastFeatures);      // selection hotkeys change no map data
   }
 
