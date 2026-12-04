@@ -24,13 +24,8 @@ REFRESH_INTERVAL = timedelta(hours=12)
 async def run_forever() -> None:
     while True:
         try:
-            # Same sync-fetch-inside-an-async-loop convention already used
-            # by israel_updater.py/kazakhstan's own build step (both built
-            # on the same synchronous fetch_wikitext) -- briefly blocking
-            # the event loop for one real HTTP round-trip every 12 real
-            # hours is an accepted tradeoff already made elsewhere in this
-            # app, not something newly introduced here.
-            build_and_write()
+            # A worker thread: its synchronous fetch, made on the event loop, held up every visitor's request for as long as it took.
+            await asyncio.to_thread(build_and_write)
         except Exception:
             logger.exception("US Senate balance refresh failed")
         await asyncio.sleep(REFRESH_INTERVAL.total_seconds())

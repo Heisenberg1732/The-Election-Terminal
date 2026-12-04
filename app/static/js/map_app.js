@@ -1471,7 +1471,9 @@ const zoomOutBtn = document.getElementById("zoom-out-btn");
 const CONTROL_CLEARANCE = 6;
 const ZOOM_CONTROL_SIZE = [166, 84];      // for a map fitted before its zoom buttons are shown
 const COUNTRY_KEY_CORNER = [195, 105];    // a country map's key in the bottom-left corner (drawn after the map, so its corner is kept clear whether it is up yet or not)
-let controlCoverCanvas = null;
+const COVER_MASK_CELLS = 640;             // the longer side of the grid a drawn country is looked at in, to ask what lies under a control
+const COVER_MIN_AREA = 48;                // square pixels of country under a box before it counts as covered
+const FIT_DRAWING_SCALE = 4000;           // the size a country is first drawn at to be measured (every later size is that drawing scaled)
 // The drawing tools, the zoom buttons and a country map's key corner (on a phone, the keys themselves), as boxes in the map's own coordinates.
 function mapControlBoxes(frame) {
   const boxes = [];
@@ -1498,9 +1500,21 @@ const projectedShapes = new WeakMap();           // object -> the drawing, and t
 function projectedShape(projection, object) {
   let entry = projectedShapes.get(object);
   if (!entry || entry.projection !== projection) {
-    const outline = new Path2D();
-    d3.geoPath(projection, outline)(object);
-    entry = { projection, scale: projection.scale(), translate: projection.translate().slice(), outline, bounds: d3.geoPath(projection).bounds(object) };
+    const outline = new Path2D(), bounds = [[Infinity, Infinity], [-Infinity, -Infinity]];
+    const reach = (x, y) => {
+      if (x < bounds[0][0]) bounds[0][0] = x;
+      if (y < bounds[0][1]) bounds[0][1] = y;
+      if (x > bounds[1][0]) bounds[1][0] = x;
+      if (y > bounds[1][1]) bounds[1][1] = y;
+    };
+    // one projection of the borders gives both the drawing and how far it reaches
+    d3.geoPath(projection, {
+      moveTo: (x, y) => { reach(x, y); outline.moveTo(x, y); },
+      lineTo: (x, y) => { reach(x, y); outline.lineTo(x, y); },
+      arc: (x, y, r, from, to) => outline.arc(x, y, r, from, to),
+      closePath: () => outline.closePath(),
+    })(object);
+    entry = { projection, scale: projection.scale(), translate: projection.translate().slice(), outline, bounds, cover: null };
     projectedShapes.set(object, entry);
   }
   const ratio = projection.scale() / entry.scale, at = projection.translate();
@@ -1521,38 +1535,60 @@ function fitShape(projection, extent, object) {
   if (!Number.isFinite(k) || k <= 0) return projection.fitExtent(extent, object);
   return projection.scale(k).translate([extent[0][0] + (w - k * (unit[0] + unit[2])) / 2, extent[0][1] + (h - k * (unit[1] + unit[3])) / 2]);
 }
-// The first of `boxes` that part of the drawn country would lie under (drawn small on a canvas and looked at), or null.
-function coveredControl(projection, drawn, boxes, width, height) {
-  const scale = 0.25;
-  controlCoverCanvas = controlCoverCanvas || document.createElement("canvas");
-  controlCoverCanvas.width = Math.ceil(width * scale);
-  controlCoverCanvas.height = Math.ceil(height * scale);
-  const context = controlCoverCanvas.getContext("2d", { willReadFrequently: true });
-  const { entry, ratio, dx, dy } = projectedShape(projection, drawn);
-  context.setTransform(scale * ratio, 0, 0, scale * ratio, scale * dx, scale * dy);
+// The drawing painted once onto a grid and added up row by row and column by column, so "how much of the country is inside this box" is four look-ups, however often it is asked.
+// (Painting and reading the pixels back for every candidate fit held a tablet for seconds on a state with many counties.)
+function coverGrid(entry) {
+  if (entry.cover) return entry.cover;
+  const [[a, b], [c, d]] = entry.bounds;
+  const cell = COVER_MASK_CELLS / Math.max(c - a, d - b, 1e-9);       // grid cells per pixel of the drawing
+  const width = Math.ceil((c - a) * cell) + 2, height = Math.ceil((d - b) * cell) + 2;
+  if (!Number.isFinite(width) || !Number.isFinite(height)) return null;
+  const canvas = document.createElement("canvas");
+  canvas.width = width;
+  canvas.height = height;
+  const context = canvas.getContext("2d", { willReadFrequently: true });
+  context.setTransform(cell, 0, 0, cell, 1 - a * cell, 1 - b * cell);
   context.fill(entry.outline);
+  const pixels = context.getImageData(0, 0, width, height).data;
+  const sums = new Uint32Array((width + 1) * (height + 1));
+  for (let y = 0; y < height; y++) {
+    let row = 0;
+    for (let x = 0; x < width; x++) {
+      if (pixels[(y * width + x) * 4 + 3] > 96) row++;
+      sums[(y + 1) * (width + 1) + x + 1] = sums[y * (width + 1) + x + 1] + row;
+    }
+  }
+  entry.cover = { cell, left: a, top: b, width, height, sums };
+  return entry.cover;
+}
+// The first of `boxes` that part of the drawn country would lie under, or null.
+function coveredControl(projection, drawn, boxes, width, height) {
+  const { entry, ratio, dx, dy } = projectedShape(projection, drawn);
+  const grid = coverGrid(entry);
+  if (!grid) return null;
+  const column = (x) => ((x - dx) / ratio - grid.left) * grid.cell + 1, line = (y) => ((y - dy) / ratio - grid.top) * grid.cell + 1;
+  const pixelsPerCell = (ratio / grid.cell) ** 2;
   return boxes.find((box) => {
-    // only the small pixels wholly inside the box: a country fitted right up to its edge is clear of it (the box already includes some clearance)
-    const x = Math.max(0, Math.ceil(box.left * scale)), y = Math.max(0, Math.ceil(box.top * scale));
-    const w = Math.min(controlCoverCanvas.width, Math.floor(box.right * scale)) - x, h = Math.min(controlCoverCanvas.height, Math.floor(box.bottom * scale)) - y;
-    if (w <= 0 || h <= 0) return false;
-    const pixels = context.getImageData(x, y, w, h).data;
-    let covered = 0;
-    for (let i = 3; i < pixels.length; i += 4) if (pixels[i] > 96) covered++;
-    return covered > 3;
+    // a country fitted right up to a box's edge is clear of it (the box already includes some clearance)
+    const x0 = Math.max(0, Math.ceil(column(Math.max(0, box.left)))), y0 = Math.max(0, Math.ceil(line(Math.max(0, box.top))));
+    const x1 = Math.min(grid.width, Math.floor(column(Math.min(width, box.right)))), y1 = Math.min(grid.height, Math.floor(line(Math.min(height, box.bottom))));
+    if (x1 <= x0 || y1 <= y0) return false;
+    const row = grid.width + 1;
+    const covered = grid.sums[y1 * row + x1] - grid.sums[y0 * row + x1] - grid.sums[y1 * row + x0] + grid.sums[y0 * row + x0];
+    return covered * pixelsPerCell > COVER_MIN_AREA;
   }) || null;
 }
 // projection.fitExtent(extent, object), except that a whole-map fit which would leave part of the country under the tools or the zoom buttons is made again in the room
 // beside them (or above / below them), whichever keeps the country large and near the middle; it is then slid back towards the middle as far as it can go. A map that
 // is clear of them, an inset's own small fit and the world map are untouched.
 function fitClearOfControls(projection, extent, object, drawn = object) {
-  projection.fitExtent(extent, object);
   const node = svg.node(), width = node.clientWidth, height = node.clientHeight;
   let [[x0, y0], [x1, y1]] = extent;
-  if (showingWorld || !width || !height || x1 - x0 < width * 0.55 || y1 - y0 < height * 0.55) return projection;
-  const controls = mapControlBoxes(node.getBoundingClientRect());
+  if (showingWorld || !width || !height || x1 - x0 < width * 0.55 || y1 - y0 < height * 0.55) return projection.fitExtent(extent, object);
   projectedShapes.delete(object);          // drawn afresh for this fit (a projection may have been turned since an earlier one)
   projectedShapes.delete(drawn);
+  fitShape(projection.scale(FIT_DRAWING_SCALE), extent, object);      // the plain fit, from the one drawing the questions below are asked of
+  const controls = mapControlBoxes(node.getBoundingClientRect());
   const middle = () => { const [[a, b], [c, d]] = shapeBounds(projection, object); return [(a + c) / 2, (b + d) / 2]; };
   const home = middle();      // where the plain fit put the country
   // Every way of making room (beside or above / below each box in the way), judged by how large and how central it leaves the country.
@@ -28983,8 +29019,9 @@ function subdivisionProjection(context, geojson, width, height, pad) {
 function mapProjectionLayout(key, features, signature, makeProjection) {
   const cacheKey = `${key}:${signature}`;
   const previous = mapProjectionLayouts.get(cacheKey);
-  if (previous && previous.signature === signature && previous.geometry.length === features.length
-    && features.every((feature, i) => feature.geometry === previous.geometry[i])) return previous;
+  // Same borders in any order: a results answer lists the counties in its own order, and projecting them all again for that took a tablet most of a second.
+  if (previous && previous.signature === signature && previous.count === features.length
+    && features.every(feature => previous.geometry.has(feature.geometry))) return previous;
   const projection = makeProjection();
   const generator = d3.geoPath(projection);
   const paths = new WeakMap();
@@ -28993,7 +29030,7 @@ function mapProjectionLayout(key, features, signature, makeProjection) {
     if (!paths.has(feature.geometry)) paths.set(feature.geometry, generator(feature));
     return paths.get(feature.geometry);
   };
-  const layout = { signature, geometry: features.map(feature => feature.geometry), projection, path };
+  const layout = { signature, geometry: new Set(features.map(feature => feature.geometry)), count: features.length, projection, path };
   mapProjectionLayouts.set(cacheKey, layout);
   while (mapProjectionLayouts.size > 16) mapProjectionLayouts.delete(mapProjectionLayouts.keys().next().value);
   return layout;
@@ -30998,8 +31035,18 @@ const HAWAII_MAIN_ISLANDS_BBOX = {
 // — a plain fitExtent on Alaska's or Hawaii's true county geometry badly
 // under-scales both, for the two different real geographic reasons
 // explained above. Every other state fits normally, unchanged.
+// Sets each shape's outline only where it differs: setting an unchanged one again still makes the browser read it and lay the map out again.
+function drawBorders(selection, path) {
+  selection.each(function (d) {
+    const shape = path(d);
+    if (!shape) this.removeAttribute("d");
+    else if (this.getAttribute("d") !== shape) this.setAttribute("d", shape);
+  });
+}
+
 function fitStateProjection(geojson, extent) {
-  const projection = d3.geoMercator();
+  // No great-circle resampling: between a county border's own close-set points it adds nothing to the drawing, and costs about a quarter of the time.
+  const projection = d3.geoMercator().precision(0);
   if (currentStateFips === "02") {
     return fitClearOfControls(projection.rotate(ALASKA_ROTATE), extent, geojson);
   }
@@ -32015,7 +32062,7 @@ function renderCounties(geojson, fips = currentStateFips) {
     .append("path")
     .attr("class", "county-path")
     .merge(paths)
-    .attr("d", path)
+    .call(drawBorders, path)
     .attr("fill", countyColor)
     .classed("selected", (d) => selectedCountyFips.has(d.properties.fips))
     .on("mousemove", (event, d) => {
@@ -32326,7 +32373,7 @@ function renderVoterRegistrationCounties(geojson, mode = voterRegistrationMode, 
     .append("path")
     .attr("class", "county-path")
     .merge(paths)
-    .attr("d", path)
+    .call(drawBorders, path)
     .attr("fill", colorFor)
     .classed("selected", (d) => selectedCountyFips.has(d.properties.fips))
     .on("mousemove", showTooltip)
@@ -32760,7 +32807,7 @@ function renderEarlyVoteCounties(geojson, mode = earlyVoteMode, fips = currentSt
     .append("path")
     .attr("class", "county-path")
     .merge(paths)
-    .attr("d", path)
+    .call(drawBorders, path)
     .attr("fill", colorFor)
     .classed("selected", (d) => selectedCountyFips.has(d.properties.fips))
     .on("mousemove", showTooltip)
@@ -33241,7 +33288,7 @@ function renderDemographicCounties(geojson, category = demographicCategory, subc
     .append("path")
     .attr("class", "county-path")
     .merge(paths)
-    .attr("d", path)
+    .call(drawBorders, path)
     .attr("fill", colorFor)
     .classed("selected", (d) => selectedCountyFips.has(d.properties.fips))
     .on("mousemove", showTooltip)
@@ -37118,7 +37165,7 @@ function renderDistrictCounties(geojson, fips = currentStateFips, districtFips =
     .append("path")
     .attr("class", "county-path")
     .merge(paths)
-    .attr("d", path)
+    .call(drawBorders, path)
     .attr("fill", countyColor)
     .classed("selected", (d) => selectedCountyFips.has(d.properties.fips))
     .on("mousemove", (event, d) => {

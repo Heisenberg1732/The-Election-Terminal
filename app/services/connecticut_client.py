@@ -150,7 +150,9 @@ def pct_reporting_for_office(office_precincts: dict, office_id: str) -> float:
 
 
 def _parse_vote_entries(entries: list[dict], candidate_ids: dict, pct_reporting: float) -> list[CTChoiceResult]:
-    results = []
+    """One result per candidate. Connecticut lets several parties nominate the same person, and the feed then lists them once per party line
+    (each with its own candidate id), so a candidate's total is the sum of those lines."""
+    totals: dict[str, list[float]] = {}  # name -> [votes, share]
     for entry in entries:
         for cand_id, tally in entry.items():
             cand = candidate_ids.get(cand_id)
@@ -163,10 +165,11 @@ def _parse_vote_entries(entries: list[dict], candidate_ids: dict, pct_reporting:
                 vote_pct = float(pct_text) / 100.0 if pct_text else 0.0
             except ValueError:
                 vote_pct = 0.0
-            results.append(CTChoiceResult(
-                name=cand["NM"], votes=votes, vote_pct=vote_pct, pct_reporting=pct_reporting,
-            ))
-    return results
+            total = totals.setdefault(cand["NM"], [0, 0.0])
+            total[0] += votes
+            total[1] += vote_pct
+    return [CTChoiceResult(name=name, votes=int(votes), vote_pct=min(share, 1.0), pct_reporting=pct_reporting)
+            for name, (votes, share) in totals.items()]
 
 
 def statewide_results(

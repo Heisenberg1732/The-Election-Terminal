@@ -82,6 +82,8 @@ if __name__ == '__main__':
     config = uvicorn.Config(create_app(parsed.parent, lambda: setattr(server, 'should_exit', True)),
                             host='0.0.0.0', port=int(os.environ.get('REMOTE_RELAY_PORT', '8001')),
                             log_level='warning', proxy_headers=False, ws_max_size=8*1024*1024,
+                            # The controller and the display are on this network: squeezing every 1 MB map snapshot cost more than sending it.
+                            ws_per_message_deflate=False,
                             timeout_graceful_shutdown=2)
     server = uvicorn.Server(config)
     server.run()
