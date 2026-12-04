@@ -73,7 +73,7 @@ STARTUP_QUIET_SECONDS = 40.0            # after a restart, this long for the fir
 STARTUP_SPACING_SECONDS = 4.0           # and then one at a time: thirty of them starting together stalled every request for seconds
 
 
-MEMORY_SETTLE_AFTER_SECONDS = (240.0, 1200.0)   # after the collectors have started, and again once visitors have filled the map caches
+MEMORY_SETTLE_AFTER_SECONDS = (75.0, 240.0, 1200.0)   # after the collectors have started, and again once visitors have filled the map caches
 
 
 async def _settle_memory() -> None:
