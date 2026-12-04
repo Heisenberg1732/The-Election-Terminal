@@ -1804,14 +1804,14 @@ function updateWorldZoomExtents(width, height) {
 }
 
 if (zoomInBtn) {
-  zoomInBtn.addEventListener("click", () => { if (!window.Margin3D?.zoomBy(1.3)) smoothZoomBy(1.3); });
+  zoomInBtn.addEventListener("click", () => { if (!window.Population3D?.zoomBy(1.3)) smoothZoomBy(1.3); });
 }
 if (zoomOutBtn) {
-  zoomOutBtn.addEventListener("click", () => { if (!window.Margin3D?.zoomBy(1 / 1.3)) smoothZoomBy(1 / 1.3); });
+  zoomOutBtn.addEventListener("click", () => { if (!window.Population3D?.zoomBy(1 / 1.3)) smoothZoomBy(1 / 1.3); });
 }
 if (recenterBtn) {
   recenterBtn.addEventListener("click", () => {
-    if (window.Margin3D?.reset()) return;
+    if (window.Population3D?.reset()) return;
     cancelSmoothZoom();
     if (zoomMotionPreference.matches) resetZoom();
     else svg.transition("interactive-zoom").duration(220).ease(d3.easeCubicOut).call(zoomBehavior.transform, d3.zoomIdentity);
@@ -30870,7 +30870,7 @@ function reportingBarHtml(pctReporting, { tooltip = false } = {}) {
 }
 
 function countyTooltipHtml(props) {
-  const populationLine = mapType === "TREE" ? populationTileSizingTooltip(props) : "";
+  const populationLine = mapType === "TREE" || mapType === "POPULATION3D" ? populationTileSizingTooltip(props) : "";
   if (!props.has_results) {
     const estimate = props.votes_left_estimated && props.votes_left != null
       ? `<div class="tooltip-votes-left">~${props.votes_left.toLocaleString("en-US")} votes left (estimated, none counted yet)</div>` : "";
@@ -31526,6 +31526,7 @@ function updateCityMarkers(transform) {
 // "no data" tooltip note instead of its normal choropleth color.
 const voterRegByFips = {}; // county fips -> real registered_voters (or null if no real data)
 const voterRegFetchedForState = new Set();
+const voterRegAsOf = {}; // state fips -> the date its source gives for those counts
 let populationTreeRequestSeq = 0;
 
 function populationTileWeight(props) {
@@ -31550,6 +31551,7 @@ function ensureVoterRegForCartogram(fips) {
     .then((geojson) => {
       for (const f of geojson.features || []) {
         voterRegByFips[f.properties.fips] = f.properties.has_data ? f.properties.registered_voters : null;
+        if (f.properties.as_of_date && !(voterRegAsOf[fips] > f.properties.as_of_date)) voterRegAsOf[fips] = f.properties.as_of_date;
       }
       voterRegFetchedForState.add(fips);
     })
@@ -32031,7 +32033,7 @@ function updatePopulationViewVisibility(features, width, height) {
     // View is left, since nothing else in a plain re-render would.
     citiesLayer.style("display", null);
   }
-  window.Margin3D?.sync(features);                  // the 3D Margin Map (margin_3d.js) lies over the geographic map while chosen
+  window.Population3D?.sync(features);                  // the 3D Population Map (population_3d.js) lies over the geographic map while chosen
 }
 
 // `fips` defaults to currentStateFips for callers that only ever run once

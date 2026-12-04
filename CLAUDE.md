@@ -197,9 +197,9 @@ requirements.txt
   cumulative page for every year -- never split it.** 2028 incumbents' portraits: `ingestion/us_2028_incumbent_portraits.py` (`apply` on the server).
 - **Iowa has no municipal map** (removed 2026-12-03 at the owner's request). The June 2026 primary's county and race figures are corrected from the Secretary of State's precinct files with
   `python -m ingestion.iowa_primary_official --apply` (election-night pulls had left them short or wrong; safe to re-run).
-- **"3D Margin Map" is an experiment on Texas statewide races** (`static/js/margin_3d.js`, a third Map Type): each county's own shape raised to the winning margin in percentage points, coloured
-  exactly like the geographic map. Extend it by adding state FIPS codes to `STATES` there (owner's plan: Texas, then tweaks, then the U.S. and other countries). The view is two attributes of
-  `#margin3d` (`data-scene`, `data-camera`), so a broadcast display draws its own canvas; three.js is self-hosted in `static/vendor/three/` and loaded only when the view is opened.
+- **"3D Population Map" is an experiment on Texas statewide races** (`static/js/population_3d.js`, a third Map Type): each county's own shape raised in true proportion to its registered voters (the Tree
+  Map's figures; it replaced a winning-margin version on 2026-12-04), coloured exactly like the geographic map. Extend it by adding state FIPS codes to `STATES` there (owner's plan: Texas, then tweaks, then the U.S. and other countries). The view is two attributes of
+  `#population3d` (`data-scene`, `data-camera`), so a broadcast display draws its own canvas; three.js is self-hosted in `static/vendor/three/` and loaded only when the view is opened.
   Hovering (mouse, pen) or tapping (finger) a county shows the flat map's own county card. Keep movement smooth: the whole state is three merged buffers (tops, walls, outlines -- never one mesh per
   county), every redraw goes through one animation frame, and a mirroring display glides between the controller's camera positions.
 - **Result history keeps no idle repeats**: the writer skips rows a source has already sent; `python -m ingestion.compact_result_history --apply` removes older repeats without changing any shown
