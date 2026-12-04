@@ -183,7 +183,7 @@ MAP_NUMERIC_ATTRS = frozenset({"opacity", "fill-opacity", "stroke-opacity", "str
 
 
 def valid_map_attribute(name, value):
-    if name not in MAP_NUMERIC_ATTRS | {"transform", "fill", "stroke", "class", "display", "viewBox"}:
+    if name not in MAP_NUMERIC_ATTRS | {"transform", "fill", "stroke", "class", "display", "viewBox", "data-camera"}:
         return False
     if value is None:
         return True
@@ -195,6 +195,8 @@ def valid_map_attribute(name, value):
         return value in ('none', 'block', 'inline', 'inline-block', 'flex', 'grid')
     if name == 'viewBox':
         return bool(re.fullmatch(r'[-+0-9.eE]+(?:[ ,]+[-+0-9.eE]+){3}', value))
+    if name == 'data-camera':                       # the 3D margin map's viewpoint: five numbers
+        return bool(re.fullmatch(r'[-+0-9.eE]+(?:,[-+0-9.eE]+){4}', value))
     if name in MAP_NUMERIC_ATTRS:
         return bool(re.fullmatch(r"[-+0-9.eE]+", value))
     if name == "transform":

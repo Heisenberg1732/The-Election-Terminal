@@ -195,12 +195,13 @@ requirements.txt
   seats get their own "N undecided" label under the sliver (`syncUndecidedCallout`).
   **Polls**: `/polls` is 2026; `/polls?year=2027` and `?year=2028` are those cycles' pages (Year menu in the top bar; polls appear there once loaded for those races). **Poll Grading is one
   cumulative page for every year -- never split it.** 2028 incumbents' portraits: `ingestion/us_2028_incumbent_portraits.py` (`apply` on the server).
-- **Iowa's municipal map is "city / township areas"** (`app/geo/iowa_municipal_boundaries.py`): Iowa counts by precinct and most rural precincts mix a town with townships, so a unit is the smallest
-  group of whole precincts that keeps cities and townships whole -- nothing is split or apportioned. Which precincts and result lines make each area is `ingestion/iowa_municipal_areas.json` (rebuild:
-  `python -m ingestion.build_iowa_municipal_areas`, which verifies precinct names against the township-office ballots and holds the corrections to the official files' own naming errors; then
-  `python -m app.geo.municipal_boundaries 19`). Results: the Secretary of State's precinct files, `python -m ingestion.iowa_municipal --apply` (loads a county contest only if the areas add up to the
-  county total exactly; safe to re-run; **run it on the server too**; `--refresh` after the canvass). District views drop thin overlaps from Census district outlines (`without_neighbour_overlaps`). The June primary's county and race figures were
-  corrected to the same files with `python -m ingestion.iowa_primary_official --apply` (election-night pulls had left them short or wrong).
+- **Iowa has no municipal map** (removed 2026-12-03 at the owner's request). The June 2026 primary's county and race figures are corrected from the Secretary of State's precinct files with
+  `python -m ingestion.iowa_primary_official --apply` (election-night pulls had left them short or wrong; safe to re-run).
+- **"3D Margin Map" is an experiment on Texas statewide races** (`static/js/margin_3d.js`, a third Map Type): each county's own shape raised to the winning margin in percentage points, coloured
+  exactly like the geographic map. Extend it by adding state FIPS codes to `STATES` there (owner's plan: Texas, then tweaks, then the U.S. and other countries). The view is two attributes of
+  `#margin3d` (`data-scene`, `data-camera`), so a broadcast display draws its own canvas; three.js is self-hosted in `static/vendor/three/` and loaded only when the view is opened.
+- **Result history keeps no idle repeats**: the writer skips rows a source has already sent; `python -m ingestion.compact_result_history --apply` removes older repeats without changing any shown
+  figure (back the database up first; `--vacuum` needs the site stopped).
 - **Keep whole-map fits cheap**: `fitClearOfControls` projects a country once and answers every further question by scaling that drawing (`projectedShape`); re-projecting borders inside its
   search froze the page ~10 s per national map. State outlines fetched again are given the first copy's geometry (`keepStateOutlines`) so fitted layouts are reused.
 - **No fabricated data**: If a data source is unavailable, show "data unavailable"

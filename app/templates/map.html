@@ -746,6 +746,7 @@
         <span class="county-select-mode-label">Map Type</span>
         <button data-map-type="GEOGRAPHIC" class="active" type="button">Geographic Map</button>
         <button data-map-type="TREE" type="button">Tree Map</button>
+        <button data-map-type="MARGIN3D" type="button">3D Margin Map</button>
       </div>
       <div class="county-select-mode-toggle" id="subdivision-toggle">
         <span class="county-select-mode-label">Subdivision by</span>
@@ -1074,6 +1075,7 @@
   <script src="/static/js/seat_dots.js?v={{ static_version('js/seat_dots.js') }}"></script>
   <script src="/static/js/seat_year.js?v={{ static_version('js/seat_year.js') }}"></script>
   <script src="/static/js/country_key.js?v={{ static_version('js/country_key.js') }}"></script>
+  <script src="/static/js/margin_3d.js?v={{ static_version('js/margin_3d.js') }}"></script>
   <script src="/static/js/map_transitions.js?v={{ static_version('js/map_transitions.js') }}"></script>
   {% if metternich_enabled() %}<script src="/static/js/metternich_navigation.js?v={{ static_version('js/metternich_navigation.js') }}"></script>{% endif %}
 {% endblock %}

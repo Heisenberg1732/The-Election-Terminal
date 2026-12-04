@@ -156,28 +156,6 @@ def clipped_geometry(state_fips: str, polygon: dict) -> dict:
     return _drop_small_parts(_clip(str(path), path.stat().st_mtime_ns, json.dumps(polygon, separators=(',', ':'))))
 
 
-# Iowa's areas are official precinct shapes while district outlines are the Census's, so a district view also catches thin overlaps of neighbouring areas that cast no vote in it. An Iowa area that is
-# really in a district has that contest's rows (its precincts voted in it), so a piece without rows that is only a small part of its area is such an overlap and is not drawn.
-ROWS_PLACE_THE_UNITS = {"19"}
-NEIGHBOUR_SHARE = 0.15
-
-
-@lru_cache(maxsize=2)
-def _unit_areas(path: str, mtime_ns: int) -> dict[str, float]:
-    from shapely.geometry import shape
-    return {f['properties']['fips']: shape(f['geometry']).area for f in _read(path, mtime_ns)['features']}
-
-
-def without_neighbour_overlaps(state_fips: str, features: list[dict], reported: set[str]) -> list[dict]:
-    """A district view's features minus the neighbouring slivers (only where ROWS_PLACE_THE_UNITS applies, and only for a contest that has results)."""
-    if state_fips not in ROWS_PLACE_THE_UNITS or not reported:
-        return features
-    from shapely.geometry import shape
-    path = state_path(state_fips)
-    whole = _unit_areas(str(path), path.stat().st_mtime_ns)
-    return [f for f in features if f['properties']['fips'] in reported or shape(f['geometry']).area >= NEIGHBOUR_SHARE * whole.get(f['properties']['fips'], 0)]
-
-
 def best_by_municipality(db: Session, race_id: int) -> dict[str, list[MunicipalSnapshot]]:
     """Use one complete latest source batch per municipality, without mixing old candidate IDs."""
     # Select each municipality's source-batch tip in SQL. Historical batches

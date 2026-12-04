@@ -17,13 +17,86 @@ from datetime import date
 
 from sqlalchemy.orm import joinedload
 
-from app.models.election import County, Office, Race, ResultSnapshot
+from app.models.election import County, Office, OfficeType, Race, ResultSnapshot
 from app.services import race_calling_service
 from ingestion import iowa_clarity
-from ingestion import iowa_municipal as iowa
+from ingestion.clarity_municipal import is_write_in, norm, surname
 
 LOG = iowa_clarity.ROOT / "data" / "iowa_primary_corrections.json"
 PROVIDER = "IowaSecretaryOfState"
+STATEWIDE = {"United States Senator": OfficeType.SENATE, "Governor and Lt. Governor": OfficeType.GOVERNOR, "Governor": OfficeType.GOVERNOR, "Secretary of State": OfficeType.SECRETARY_OF_STATE,
+             "Attorney General": OfficeType.ATTORNEY_GENERAL}
+DISTRICTED = {"United States Representative": (OfficeType.HOUSE, 2), "State Senator": (OfficeType.STATE_LEG_UPPER, 3), "State Representative": (OfficeType.STATE_LEG_LOWER, 3)}
+TITLED = {"Auditor of State": "Iowa State Auditor", "Treasurer of State": "Iowa State Treasurer", "Secretary of Agriculture": "Iowa Secretary of Agriculture"}
+
+
+def parse_title(title: str) -> tuple[OfficeType, str | None, str | None] | None:
+    """(office type, district or office title, primary party) of a Secretary of State contest title, or None for an office the app does not carry."""
+    party = None
+    suffix = re.search(r"\s+-\s+(Rep|Dem)\.$", title)
+    if suffix:
+        party, title = suffix.group(1).upper(), title[:suffix.start()]
+    if title in STATEWIDE:
+        return STATEWIDE[title], None, party
+    district = re.fullmatch(r"(United States Representative|State Senator|State Representative) District (\d+)", title)
+    if district:
+        office, width = DISTRICTED[district.group(1)]
+        return office, district.group(2).zfill(width), party
+    if title in TITLED:
+        return OfficeType.OTHER_STATEWIDE, TITLED[title], party
+    judge = re.fullmatch(r"Court of Appeals Judge - (.+)", title)
+    if judge:
+        return OfficeType.OTHER_STATEWIDE, f"Iowa Court of Appeals - {judge.group(1)} Retention", party
+    amendment = re.fullmatch(r"Constitutional (Amendment \d+)", title)
+    if amendment:
+        return OfficeType.BALLOT_MEASURE, amendment.group(1), party
+    return None
+
+
+def race_for(races: list[Race], title: str, kind: str) -> Race | None:
+    parsed = parse_title(title)
+    if parsed is None:
+        return None
+    office, detail, party = parsed
+    if (party is not None) != (kind == "PRIMARY"):
+        return None
+    found = []
+    for race in races:
+        if race.office.type != office or race.election_type.value != kind:
+            continue
+        if office == OfficeType.OTHER_STATEWIDE:
+            if race.office.title != detail:
+                continue
+        elif detail is not None and race.office.district != detail:
+            continue
+        if party and (race.party or "").upper()[:3] != party:
+            continue
+        found.append(race)
+    if len(found) > 1:
+        raise ValueError(f"{title!r}: {len(found)} races fit")
+    return found[0] if found else None
+
+
+def candidates_for(race: Race, choices: list[str], rank) -> dict[int, object]:
+    """choice index -> candidate. Among duplicate rows for one person, `rank` picks the one the county results use."""
+    active = [c for c in race.candidates if not c.withdrawn or race.election_type.value == "PRIMARY"]
+    mapping: dict[int, object] = {}
+    for index, choice in enumerate(choices):
+        if race.office.type == OfficeType.GOVERNOR:
+            choice = re.split(r"\s+and\s+", choice)[0]                                       # "Governor and Lt. Governor" tickets are named for the candidate for governor
+        if is_write_in(choice):
+            hits = [c for c in active if is_write_in(c.name)]
+        elif norm(choice) in {"yes", "no"}:
+            hits = [c for c in active if norm(c.name) == norm(choice)]
+        else:
+            hits = [c for c in active if not is_write_in(c.name) and surname(c.name) == surname(choice)]
+            if len({norm(c.name).split()[0] for c in hits}) > 1:                       # two people of one surname: the first name decides
+                hits = [c for c in hits if norm(c.name).split()[0] == norm(choice).split()[0]]
+        if hits:
+            mapping[index] = max(hits, key=rank)
+    if len({c.id for c in mapping.values()}) != len(mapping):
+        raise ValueError(f"race {race.id}: two choices match one candidate ({choices})")
+    return mapping
 
 
 def _slug(name: str) -> str:
@@ -36,10 +109,10 @@ def official_figures(races: list[Race], data: dict[str, dict], counties: dict[st
     for county, payload in data.items():
         fips = counties[_slug(county)]
         for contest in iowa_clarity.contests(payload):
-            race = iowa.race_for(races, contest["title"], "PRIMARY")
+            race = race_for(races, contest["title"], "PRIMARY")
             if race is None:
                 continue
-            mapping = iowa.candidates_for(race, contest["choices"], rank)
+            mapping = candidates_for(race, contest["choices"], rank)
             votes = {candidate.id: contest["totals"][index] for index, candidate in mapping.items()}
             total = sum(contest["totals"])
             by_place = figures.setdefault(race.id, {})
