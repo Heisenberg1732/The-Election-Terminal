@@ -23,6 +23,7 @@
   let localHost = null;                              // the element this browser created itself (a controller or an ordinary visitor)
   let propsByFips = new Map();
   const shapes = new Map();                          // state fips -> county features with geometry
+  let build = null;                                  // {fips, steps} while a state's pillars are being made
   const camera = { ...HOME };
 
   const layout = () => document.querySelector(".app-layout");
@@ -104,6 +105,7 @@
 
   function sync(features) {
     syncButton();
+    if (eligible() && features.every((f) => f.geometry)) shapes.set(currentStateFips, features);      // what warm() builds from
     if (mapType === "MARGIN3D" && eligible()) show(features);
     else hide();
   }
@@ -219,7 +221,8 @@
 
   const ringsOf = (geometry) => (geometry.type === "Polygon" ? [geometry.coordinates] : geometry.type === "MultiPolygon" ? geometry.coordinates : []);
 
-  function buildPillars(fips, features) {
+  // One county per step, so the model can be made ahead of the first click without holding up the page.
+  function* pillarSteps(fips, features) {
     const { THREE, scene, pillars } = view;
     for (const pillar of pillars.values()) {
       scene.remove(pillar.group);
@@ -236,7 +239,7 @@
     const scale = PLANE / Math.max(maxX - minX, maxY - minY);
     const cx = (minX + maxX) / 2, cy = (minY + maxY) / 2;
     view.extent = { halfX: ((maxX - minX) * scale) / 2, halfZ: ((maxY - minY) * scale) / 2 };
-    features.forEach((feature, index) => {
+    for (const [index, feature] of features.entries()) {
       const id = String(feature.properties.fips);
       const top = new THREE.MeshBasicMaterial({ toneMapped: false });
       const side = new THREE.MeshLambertMaterial({ toneMapped: false });
@@ -259,8 +262,24 @@
       }
       scene.add(group);
       pillars.set(id, { group, top, side, line, color: "#d9d9d9", selected: 0 });
-    });
+      yield;
+    }
     view.state = fips;
+  }
+
+  function startBuild(fips, features) {
+    if (build?.fips === fips || view.state === fips) return;
+    view.state = null;
+    build = { fips, steps: pillarSteps(fips, features) };
+  }
+
+  // Carries the build on until `deadline`; true once nothing is left to make.
+  function buildUntil(deadline) {
+    while (build) {
+      if (build.steps.next().done) build = null;
+      else if (performance.now() >= deadline) return false;
+    }
+    return true;
   }
 
   function tint(pillar, hovered) {
@@ -307,7 +326,7 @@
         watchHost(host);
         resize();
       }
-      if (view.state !== description.state) { buildPillars(description.state, features); view.sceneText = null; }
+      if (view.state !== description.state) { startBuild(description.state, features); buildUntil(Infinity); view.sceneText = null; }
       if (host !== localHost) readCamera(host.getAttribute("data-camera"));
       const text = host.getAttribute("data-scene");
       if (view.sceneText !== text) { applyScene(description); view.sceneText = text; }
@@ -411,8 +430,41 @@
 
   // ---------- keeping up with the page ----------
 
+  // Once the button is offered, get ready for the first click while the page is idle: fetch three.js, make the pillars a few counties at a time and draw them once unseen.
+  // A broadcast display does the same, or it would start only after the controller's click.
+  const later = (task) => (window.requestIdleCallback ? requestIdleCallback(task, { timeout: 1500 }) : setTimeout(task, 200));
+
+  let warmed = false;
+  function warm() {
+    if (warmed || !layout()?.classList.contains("has-margin3d")) return;
+    const own = eligible();
+    const fips = own ? currentStateFips : STATES.size === 1 ? [...STATES][0] : null;       // a display cannot tell which state while only one is offered
+    if (own && !shapes.has(fips)) return;                                                  // the page's own shapes arrive with its map
+    warmed = true;
+    later(async () => {
+      try {
+        const { THREE, OrbitControls } = await loadLibraries();
+        if (!fips) return;
+        const features = await countyShapes(fips);
+        if (view?.host) return;                                                            // already opened
+        if (!view) view = createView(THREE, OrbitControls);
+        startBuild(fips, features);
+        prepare();
+      } catch (_) { /* the click itself tries again and says so if it cannot */ }
+    });
+  }
+
+  function prepare() {
+    if (!view || view.host) return;
+    if (!buildUntil(performance.now() + 12)) { later(prepare); return; }
+    view.eye.position.set(0, 2200, 1);                 // everything in sight, so every shader and shape reaches the graphics card now
+    view.eye.lookAt(0, 0, 0);
+    view.renderer.render(view.scene, view.eye);
+  }
+
   function keepUp() {
     syncButton();
+    warm();
     let wanted = false;
     try {
       // Leaving the state ends the 3D view; another view of the same state (a House district, say) only sets it aside.
