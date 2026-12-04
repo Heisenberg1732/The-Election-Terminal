@@ -6,7 +6,7 @@ Each race's shown figures are compared before and after, and the run stops at th
 
     python -m ingestion.compact_result_history                     # count, change nothing
     python -m ingestion.compact_result_history --apply             # delete, in small batches (back the database up first)
-    python -m ingestion.compact_result_history --vacuum            # then give the space back (nothing else may have the database open)
+    python -m ingestion.compact_result_history --vacuum            # then give the space back (writes wait meanwhile; without a write-ahead log, stop the site first)
 """
 from __future__ import annotations
 
@@ -91,10 +91,11 @@ def compact(apply: bool) -> int:
 def vacuum() -> None:
     path = engine.url.database
     engine.dispose()
-    con = sqlite3.connect(path, timeout=30, isolation_level=None)
+    con = sqlite3.connect(path, timeout=120, isolation_level=None)
     try:
         con.execute("VACUUM")
         con.execute("PRAGMA optimize")
+        con.execute("PRAGMA wal_checkpoint(TRUNCATE)")      # a write-ahead log (the server) holds the rewritten file until this
         print("integrity:", con.execute("PRAGMA quick_check").fetchone()[0])
     finally:
         con.close()
