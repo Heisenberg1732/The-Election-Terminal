@@ -200,7 +200,7 @@ requirements.txt
 - **"3D Population Map" is an experiment on Texas statewide races** (`static/js/population_3d.js`, a third Map Type): each county's own shape raised in true proportion to its registered voters (the Tree
   Map's figures; it replaced a winning-margin version on 2026-12-04), coloured exactly like the geographic map. Extend it by adding state FIPS codes to `STATES` there (owner's plan: Texas, then tweaks, then the U.S. and other countries). The view is two attributes of
   `#population3d` (`data-scene`, `data-camera`), so a broadcast display draws its own canvas; three.js is self-hosted in `static/vendor/three/` and loaded only when the view is opened.
-  Hovering (mouse, pen) or tapping (finger) a county shows the flat map's own county card. Keep movement smooth: the whole state is three merged buffers (tops, walls, outlines -- never one mesh per
+  The flat map's city pins stand on their county's pillar (`layoutPins`), with the same Map Key; the default view is framed clear of the keys, tools and buttons over the map (`homeView`). Hovering (mouse, pen) or tapping (finger) a county shows the flat map's own county card. Keep movement smooth: the whole state is three merged buffers (tops, walls, outlines -- never one mesh per
   county), every redraw goes through one animation frame, and a mirroring display glides between the controller's camera positions.
 - **Result history keeps no idle repeats**: the writer skips rows a source has already sent; `python -m ingestion.compact_result_history --apply` removes older repeats without changing any shown
   figure (back the database up first; then `--vacuum`).

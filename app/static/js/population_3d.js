@@ -56,7 +56,19 @@
       const fips = String(feature.properties.fips);
       counties[fips] = [countyColor(feature), Math.round(pillarHeight(feature.properties, most) * 10) / 10, selectedCountyFips.has(fips) ? 1 : 0];
     }
-    return JSON.stringify({ state: currentStateFips, counties });
+    const cities = cityList.state === currentStateFips
+      ? cityList.places.map((p) => [p.lon, p.lat, p.name, p.is_capital ? 1 : 0, p.population, p.cluster_rep ? 1 : 0]) : [];
+    return JSON.stringify({ state: currentStateFips, counties, cities });
+  }
+
+  // The same cities the flat map shows (more of them once a sidebar is folded away).
+  let cityList = { key: null, state: null, places: [] };
+  let cityAsked = 0;
+  function loadCityList(fips) {
+    const limit = desiredCityLimit("state");
+    const key = `${fips}:${limit || ""}`;
+    if (cityList.key === key) return Promise.resolve(false);
+    return fetchStatePlaces(fips, limit).then((places) => { cityList = { key, state: fips, places }; return true; }).catch(() => false);
   }
 
   const cameraText = () => [camera.azimuth, camera.polar, camera.zoom, camera.x, camera.z].map((n) => Number(n.toFixed(4))).join(",");
@@ -128,10 +140,10 @@
     if (eligible() && features.every((f) => f.geometry)) shapes.set(currentStateFips, features);      // what warm() builds from
     if (!(mapType === "POPULATION3D" && eligible())) { hide(); return; }
     const state = currentStateFips;
-    if (voterRegFetchedForState.has(state)) { show(features); return; }
-    ensureVoterRegForCartogram(state).then(() => {   // a failed request still draws the map, and says the figures are unavailable
-      if (wantedFeatures === features && mapType === "POPULATION3D" && eligible() && currentStateFips === state) show(features);
-    });
+    const stillWanted = () => wantedFeatures === features && mapType === "POPULATION3D" && eligible() && currentStateFips === state;
+    if (voterRegFetchedForState.has(state)) show(features);
+    else ensureVoterRegForCartogram(state).then(() => { if (stillWanted()) show(features); });      // a failed request still draws the map, and says the figures are unavailable
+    loadCityList(state).then((fresh) => { if (fresh && stillWanted() && localHost) show(lastFeatures); });
   }
 
   // Written only when this page's own answer changes: a broadcast display, whose own page is elsewhere, keeps the class it mirrors from its controller.
@@ -189,11 +201,12 @@
     controls.addEventListener("end", () => { made.held = false; });
     controls.addEventListener("change", () => {
       if (made.applying || made.host !== localHost || !localHost) return;
+      atHome = false;
       made.moved = true;
       wake();
     });
     wirePointer(made);
-    new ResizeObserver(() => { if (made.host) { resize(); place(); paint(); } }).observe(renderer.domElement);
+    new ResizeObserver(() => { if (made.host) { resize(); standAtHome(); place(); paint(); } }).observe(renderer.domElement);
     return made;
   }
 
@@ -235,6 +248,57 @@
     controls.enableDamping = true;
     eye.updateMatrixWorld();
     view.applying = false;
+  }
+
+  // ---------- the home viewpoint ----------
+  // The whole state with its towers and pins in clear space: neither off the canvas nor under the keys, tools and buttons that lie over the map. It holds until the visitor moves the map.
+  let atHome = true;
+  const OVERLAYS = "#map-legends-stack > *, #map-tools-panel, #zoom-control, .population3d-note";
+  const SHIFTS = [0, -30, -60, -90, -120].flatMap((across) => [0, 25, 50, -25].map((down) => [across, down]))      // pixels the state is moved on screen, smallest moves first
+    .sort((a, b) => Math.hypot(...a) - Math.hypot(...b));
+
+  function homeView() {
+    if (!view?.model || !view.host) return { ...HOME };
+    const frame = view.host.getBoundingClientRect();
+    const width = view.host.clientWidth || frame.width, height = view.host.clientHeight || frame.height;
+    const covered = [...document.querySelectorAll(OVERLAYS)].map((element) => element.getBoundingClientRect()).filter((r) => r.width && r.height)
+      .map((r) => [r.left - frame.left - 4, r.top - frame.top - 4, r.right - frame.left + 4, r.bottom - frame.top + 4]);
+    // what has to stay clear: [x, y, z, pixels to the left, above and to the right]
+    const needed = [];
+    for (const county of view.pillars.values()) for (const [outline] of county.polygons) {
+      const step = Math.max(1, Math.floor(outline.length / 8));
+      for (let i = 0; i < outline.length; i += step) needed.push([outline[i][0], county.height, outline[i][1], 0, 0, 0]);
+    }
+    for (const pin of view.pins?.list || []) if (pin.always) needed.push([pin.x, pin.county ? pin.county.height : FLAT_HEIGHT, pin.z, 8, PIN.stem + 9, pin.label.width + 6]);
+    const point = new view.THREE.Vector3();
+    const clear = () => needed.every(([x, y, z, left, above, right]) => {
+      point.set(x, y, z).project(view.eye);
+      const sx = ((point.x + 1) / 2) * width, sy = ((1 - point.y) / 2) * height;
+      const box = [sx - left, sy - above, sx + right, sy];
+      return box[0] >= 2 && box[1] >= 2 && box[2] <= width - 2 && box[3] <= height - 2
+        && !covered.some((c) => box[0] < c[2] && box[2] > c[0] && box[1] < c[3] && box[3] > c[1]);
+    });
+    const before = { ...camera };
+    let found = null;
+    for (let zoom = 1; !found && zoom <= 1.71; zoom += 0.05) {
+      const perPixel = (2 * Math.tan((FOV * Math.PI) / 360) * fitDistance() * zoom) / height;
+      for (const [across, down] of SHIFTS) {
+        Object.assign(camera, HOME, { zoom, x: HOME.x - across * perPixel, z: HOME.z - (down * perPixel) / Math.cos(HOME.polar) });
+        place();
+        view.eye.updateMatrixWorld();
+        if (clear()) { found = { ...camera }; break; }
+      }
+    }
+    Object.assign(camera, before);
+    place();
+    return found || { ...HOME, zoom: 1.15 };
+  }
+
+  function standAtHome() {
+    if (!atHome || !view?.model || view.host !== localHost || !localHost) return;
+    Object.assign(camera, homeView());
+    view.goal = null;
+    localHost.setAttribute("data-camera", cameraText());
   }
 
   // ---------- motion: everything that moves or redraws goes through one animation frame ----------
@@ -298,6 +362,7 @@
     view.moved = false;
     if (view.redraw) {
       view.redraw = false;
+      layoutPins();
       view.renderer.render(view.scene, view.eye);
     }
     if (view.goal || view.settling) requestAnimationFrame(frame);
@@ -317,6 +382,7 @@
     }
     view.model = null;
     view.hovered = null;
+    clearPins();
     pillars.clear();
     const mercator = d3.geoMercator().scale(1000).translate([0, 0]);
     const projected = features.map((f) => ringsOf(f.geometry).map((polygon) => polygon.map((ring) => ring.map((point) => mercator(point)))));
@@ -327,11 +393,12 @@
     const scale = PLANE / Math.max(maxX - minX, maxY - minY);
     const cx = (minX + maxX) / 2, cy = (minY + maxY) / 2;
     view.extent = { halfX: ((maxX - minX) * scale) / 2, halfZ: ((maxY - minY) * scale) / 2 };
+    view.toModel = (lon, lat) => { const [x, y] = mercator([lon, lat]); return [(x - cx) * scale, (y - cy) * scale]; };
     const tops = [], walls = [], normals = [], lines = [];                // flat x, y, z lists, one unit high
     const made = [];
     for (const [index, feature] of features.entries()) {
       const county = { color: "#d9d9d9", selected: 0, height: FLAT_HEIGHT, minX: Infinity, minZ: Infinity, maxX: -Infinity, maxZ: -Infinity,
-        top: [tops.length / 3, 0], wall: [walls.length / 3, 0], line: [lines.length / 3, 0] };
+        top: [tops.length / 3, 0], wall: [walls.length / 3, 0], line: [lines.length / 3, 0], polygons: [] };
       for (const polygon of projected[index]) {
         const rings = polygon.map((ring) => ring.map(([x, y]) => new THREE.Vector2((x - cx) * scale, -(y - cy) * scale)));
         if (rings[0].length < 3) continue;
@@ -352,6 +419,7 @@
           }
         }
         solid.dispose();
+        county.polygons.push(rings.map((ring) => ring.map((v) => [v.x, -v.y])));      // on the ground, for placing the city pins
         for (const ring of rings) {
           ring.forEach((a, i) => {
             const b = ring[(i + 1) % ring.length];
@@ -443,6 +511,162 @@
       raise(county, Math.max(1, Number(height) || 1));
       tint(county, view.hovered === fips);
     }
+    const cities = JSON.stringify(description.cities || []);
+    if (view.citiesText !== cities) {
+      buildPins(description.cities || []);
+      view.citiesText = cities;
+    }
+  }
+
+  // ---------- city pins ----------
+  // The flat map's cities (the same list from the same address), each standing on its county's pillar: a white stem and a lit ball in the flat map's colours, with the name beside it. Pins keep one
+  // size on screen at any zoom, and one behind a taller county shows through faintly. As on the flat map, a metro area's other cities appear on zooming in, and a city whose name has no free place waits.
+
+  const PIN = { stem: 16, thick: 1.1, ball: 4.2, capital: 5.6, rim: 1.4, text: 11 };      // screen pixels
+  const REVEAL_ZOOM = 1 / 2.5;
+
+  function cityLabel(THREE, name, capital) {
+    const sharp = 3;
+    const canvas = document.createElement("canvas");
+    const context = canvas.getContext("2d");
+    const font = `${capital ? 700 : 600} ${PIN.text}px ${getComputedStyle(document.body).fontFamily}`;
+    context.font = font;
+    const width = Math.ceil(context.measureText(name).width) + 8, height = PIN.text + 7;
+    canvas.width = width * sharp;
+    canvas.height = height * sharp;
+    context.scale(sharp, sharp);
+    context.font = font;
+    context.textBaseline = "middle";
+    context.lineJoin = "round";
+    context.strokeStyle = "#ffffff";
+    context.lineWidth = 3.5;
+    context.strokeText(name, 4, height / 2);
+    context.fillStyle = "#1a1a2e";
+    context.fillText(name, 4, height / 2);
+    const texture = new THREE.CanvasTexture(canvas);
+    texture.colorSpace = THREE.SRGBColorSpace;
+    texture.generateMipmaps = false;
+    texture.minFilter = THREE.LinearFilter;
+    const sprite = new THREE.Sprite(new THREE.SpriteMaterial({ map: texture, transparent: true, depthTest: false, depthWrite: false, toneMapped: false }));
+    sprite.renderOrder = 20;
+    sprite.frustumCulled = false;
+    return { sprite, width, height };
+  }
+
+  function countyUnder(x, z) {
+    let nearest = null, best = Infinity;
+    for (const county of view.pillars.values()) {
+      if (x >= county.minX && x <= county.maxX && z >= county.minZ && z <= county.maxZ
+        && county.polygons.some(([outer, ...holes]) => d3.polygonContains(outer, [x, z]) && !holes.some((hole) => d3.polygonContains(hole, [x, z])))) return county;
+      const distance = Math.hypot(x - (county.minX + county.maxX) / 2, z - (county.minZ + county.maxZ) / 2);
+      if (distance < best) { best = distance; nearest = county; }
+    }
+    return nearest;                                   // a harbour front just off a simplified coastline
+  }
+
+  function clearPins() {
+    const pins = view.pins;
+    view.pins = null;
+    view.citiesText = null;
+    if (!pins) return;
+    for (const mesh of pins.parts) {
+      view.scene.remove(mesh);
+      mesh.geometry.dispose();
+      mesh.material.dispose();
+      mesh.dispose();
+    }
+    for (const { label } of pins.list) {
+      view.scene.remove(label.sprite);
+      label.sprite.material.map.dispose();
+      label.sprite.material.dispose();
+    }
+  }
+
+  function buildPins(cities) {
+    clearPins();
+    if (!cities.length) return;
+    const { THREE, scene } = view;
+    const list = cities.map(([lon, lat, name, capital, population, always]) => {
+      const [x, z] = view.toModel(Number(lon), Number(lat));
+      return { x, z, capital: Boolean(capital), population, always: Boolean(always), county: countyUnder(x, z), label: cityLabel(THREE, String(name), capital) };
+    });
+    list.sort((a, b) => (b.capital - a.capital) || (b.population - a.population));        // the capital, then by size: who gets room for a name first
+    const stem = new THREE.CylinderGeometry(1, 1, 1, 8).translate(0, 0.5, 0);
+    const ball = new THREE.SphereGeometry(1, 20, 14);
+    // Each part twice: faint and drawn through everything, then solid where nothing stands in front.
+    const part = (geometry, order, ghost, Material, options) => {
+      const mesh = new THREE.InstancedMesh(geometry, new Material({ transparent: true, opacity: ghost ? 0.4 : 1, depthTest: !ghost, depthWrite: !ghost, toneMapped: false, ...options }), list.length);
+      mesh.renderOrder = order;
+      mesh.frustumCulled = false;
+      scene.add(mesh);
+      return mesh;
+    };
+    const white = { color: 0xffffff }, rim = { color: 0xffffff, side: THREE.BackSide };
+    const parts = [true, false].flatMap((ghost) => {
+      const order = ghost ? 9 : 12;
+      return [part(stem, order, ghost, THREE.MeshBasicMaterial, white), part(ball, order + 1, ghost, THREE.MeshBasicMaterial, rim), part(ball, order + 2, ghost, THREE.MeshLambertMaterial, {})];
+    });
+    list.forEach((pin, i) => {
+      const color = new THREE.Color(pin.capital ? 0xb2182b : 0x1a1a2e);
+      parts[2].setColorAt(i, color);
+      parts[5].setColorAt(i, color);
+      scene.add(pin.label.sprite);
+    });
+    view.pins = { list, parts };
+  }
+
+  // Run before every drawing: sizes the pins for this viewpoint and finds each name a free place.
+  function layoutPins() {
+    const pins = view.pins;
+    if (!pins || !view.host) return;
+    const { THREE, eye } = view;
+    const width = view.host.clientWidth || 1, height = view.host.clientHeight || 1;
+    eye.updateMatrixWorld();
+    const perDistance = (2 * Math.tan((FOV * Math.PI) / 360)) / height;     // model units to one screen pixel, for each unit of distance
+    const closeUp = camera.zoom <= REVEAL_ZOOM;
+    const names = [], dots = [];
+    const hits = (box, taken) => taken.some((other) => box[0] < other[2] && box[2] > other[0] && box[1] < other[3] && box[3] > other[1]);
+    const matrix = new THREE.Matrix4(), upright = new THREE.Quaternion(), at = new THREE.Vector3(), size = new THREE.Vector3(), point = new THREE.Vector3();
+    const set = (index, i, x, y, z, sx, sy, sz) => {
+      matrix.compose(at.set(x, y, z), upright, size.set(sx, sy, sz));
+      pins.parts[index].setMatrixAt(i, matrix);
+      pins.parts[index + 3].setMatrixAt(i, matrix);
+    };
+    pins.list.forEach((pin, i) => {
+      const base = pin.county ? pin.county.height : FLAT_HEIGHT;
+      const unit = Math.max(1, -point.set(pin.x, base, pin.z).applyMatrix4(eye.matrixWorldInverse).z) * perDistance;
+      const top = base + PIN.stem * unit;
+      const reach = Math.max(1, -point.set(pin.x, top, pin.z).applyMatrix4(eye.matrixWorldInverse).z) * perDistance;
+      point.set(pin.x, top, pin.z).project(eye);
+      const sx = ((point.x + 1) / 2) * width, sy = ((1 - point.y) / 2) * height;
+      const radius = pin.capital ? PIN.capital : PIN.ball;
+      const outer = radius + PIN.rim;
+      const { sprite, width: w, height: h } = pin.label;
+      let place = null;
+      if ((pin.always || closeUp) && point.z < 1 && sx > -20 && sx < width + 20 && sy > -20 && sy < height + 20) {
+        const dot = [sx - outer, sy - outer, sx + outer, sy + outer];
+        if (!hits(dot, names)) {
+          place = [[outer, -h / 2], [-outer - w, -h / 2], [-w / 2, -outer - h], [outer - 2, -outer - h + 3], [2 - outer - w, -outer - h + 3], [-w / 2, outer]]
+            .find(([dx, dy]) => { const box = [sx + dx, sy + dy, sx + dx + w, sy + dy + h]; return !hits(box, names) && !hits(box, dots); }) || null;
+          if (place) {
+            dots.push(dot);
+            names.push([sx + place[0], sy + place[1], sx + place[0] + w, sy + place[1] + h]);
+          }
+        }
+      }
+      sprite.visible = Boolean(place);
+      if (!place) {
+        for (const index of [0, 1, 2]) set(index, i, 0, 0, 0, 0, 0, 0);
+        return;
+      }
+      sprite.position.set(pin.x, top, pin.z);
+      sprite.scale.set(w * reach, h * reach, 1);
+      sprite.center.set(-place[0] / w, (place[1] + h) / h);
+      set(0, i, pin.x, base, pin.z, PIN.thick * unit, top - base, PIN.thick * unit);
+      set(1, i, pin.x, top, pin.z, outer * reach, outer * reach, outer * reach);
+      set(2, i, pin.x, top, pin.z, radius * reach, radius * reach, radius * reach);
+    });
+    for (const mesh of pins.parts) mesh.instanceMatrix.needsUpdate = true;
   }
 
   let drawing = false;
@@ -459,6 +683,9 @@
       const { THREE, OrbitControls } = await loadLibraries();
       const features = await countyShapes(description.state);
       if (!host.isConnected) { drawAgain = true; return; }
+      // The description may have changed during that wait (the cities arriving, say): what is drawn and what is recorded as drawn must be the same text.
+      const text = host.getAttribute("data-scene");
+      try { description = JSON.parse(text); } catch (_) { return; }
       if (!view) view = createView(THREE, OrbitControls);
       const moved = view.host !== host || view.renderer.domElement.parentElement !== host;
       if (moved) {
@@ -471,8 +698,9 @@
       }
       if (view.state !== description.state) { startBuild(description.state, features); buildUntil(Infinity); view.sceneText = null; }
       if (host !== localHost) { Object.assign(camera, parseCamera(host.getAttribute("data-camera"))); view.goal = null; }
-      const text = host.getAttribute("data-scene");
-      if (view.sceneText !== text) { applyScene(description); view.sceneText = text; }
+      const changed = view.sceneText !== text;
+      if (changed) { applyScene(description); view.sceneText = text; }
+      if (changed || moved) standAtHome();
       place();
       paint();
     } catch (error) {
@@ -640,6 +868,7 @@
       goal.z = clampTo(point.z + (from.z - point.z) * share, view.extent.halfZ);
     }
     hideCard();
+    atHome = false;
     glideTo(goal, 70);
   }
 
@@ -648,13 +877,15 @@
   function zoomBy(factor) {
     if (!localHost || !view) return false;
     const from = view.goal || camera;
+    atHome = false;
     glideTo({ ...from, zoom: clampZoom(from.zoom / factor) }, 70);
     return true;
   }
 
   function reset() {
     if (!localHost || !view) return false;
-    glideTo({ ...HOME }, 90);
+    atHome = true;
+    glideTo(homeView(), 90);
     return true;
   }
 
@@ -671,7 +902,7 @@
     const fips = own ? currentStateFips : STATES.size === 1 ? [...STATES][0] : null;       // a display cannot tell which state while only one is offered
     if (own && !shapes.has(fips)) return;                                                  // the page's own shapes arrive with its map
     warmed = true;
-    if (own) ensureVoterRegForCartogram(fips);
+    if (own) { ensureVoterRegForCartogram(fips); loadCityList(fips); }
     later(async () => {
       try {
         const { THREE, OrbitControls } = await loadLibraries();
@@ -708,6 +939,7 @@
     if (!localHost) return;
     if (!wanted) { hide(); return; }
     if (looping) return;                              // not while the model is moving: this reads every county
+    if (Date.now() - cityAsked > 2000) { cityAsked = Date.now(); loadCityList(currentStateFips); }      // a request cancelled while the page settled is made again
     if (localHost.isConnected && describe(lastFeatures) !== localHost.getAttribute("data-scene")) show(lastFeatures);      // selection hotkeys change no map data
   }
 
