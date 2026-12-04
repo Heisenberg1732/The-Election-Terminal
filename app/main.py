@@ -4,6 +4,7 @@ Run with: uvicorn app.main:app --reload
 """
 from __future__ import annotations
 
+import asyncio
 import logging
 from contextlib import asynccontextmanager
 from pathlib import Path
@@ -66,6 +67,19 @@ from app.services.voter_registration_updater import run_forever as run_voter_reg
 
 logger = logging.getLogger(__name__)
 BASE_DIR = Path(__file__).resolve().parent
+
+
+STARTUP_QUIET_SECONDS = 40.0            # after a restart, this long for the first visitors before the slower collectors begin
+STARTUP_SPACING_SECONDS = 4.0           # and then one at a time: thirty of them starting together stalled every request for seconds
+
+
+def _spawn_in_turn(turn: int, name: str, factory) -> None:
+    """A collector whose last answer is already on disk: it starts `turn` places into the queue after a restart instead of all at once with the others."""
+    async def later():
+        await asyncio.sleep(STARTUP_QUIET_SECONDS + turn * STARTUP_SPACING_SECONDS)
+        await factory()
+
+    jobs.spawn_loop(name, later)
 
 
 def _call_uncontested_legislative_seats() -> None:
@@ -134,27 +148,27 @@ async def lifespan(app: FastAPI):
     # own docstring) -- same self-rescheduling background-task pattern as
     # the live-results poller just above, running independently of it on
     # its own much coarser, per-state real cadence.
-    jobs.spawn_loop("voter_registration", lambda: run_voter_registration_forever(SessionLocal))
+    _spawn_in_turn(24, "voter_registration", lambda: run_voter_registration_forever(SessionLocal))
     # ONE source-aware polling collector (app/services/polling_scheduler.py) for the U.S. Wikipedia sweep and every country's polling: it checks each source's Wikipedia page revisions, rebuilds only
     # what moved (plus a daily reconciliation), keeps persistent per-source checkpoints, runs everything in tracked worker threads, and nudges open pages over the websocket when new polls publish.
     # It replaces the separate U.S. daily loop and the Brazil / Israel / France / Italy / Poland / Estonia / Finland-Mexico / Slovakia / El Salvador / Bulgaria / Spain / Serbia / Victoria / New Zealand
     # polling loops (their updater modules stay as the reference for each builder's cadence history).
     polling_scheduler.on_change = lambda revisions: routes_live.manager.broadcast({"type": "polling_revision", **revisions})
-    jobs.spawn_loop("polling_scheduler", polling_scheduler.run_forever)
-    jobs.spawn_loop("michigan_municipal", lambda: run_michigan_municipal_forever(routes_live.manager.broadcast))
-    jobs.spawn_loop("nz_results", lambda: run_nz_results_forever(routes_live.manager.broadcast))
+    _spawn_in_turn(20, "polling_scheduler", polling_scheduler.run_forever)
+    _spawn_in_turn(11, "michigan_municipal", lambda: run_michigan_municipal_forever(routes_live.manager.broadcast))
+    _spawn_in_turn(3, "nz_results", lambda: run_nz_results_forever(routes_live.manager.broadcast))
     # Alaska's ranked-choice tabulation: polls the Division of Elections for its RCV Detailed Report and loads it when posted (see ak_rcv_updater).
-    jobs.spawn_loop("ak_rcv", lambda: run_ak_rcv_forever(routes_live.manager.broadcast))
+    _spawn_in_turn(12, "ak_rcv", lambda: run_ak_rcv_forever(routes_live.manager.broadcast))
     # January 1, 2027 historical grading; persistent catch-up/retries and a shared
     # lock also allow the Windows task to run safely while the server is closed.
-    jobs.spawn_loop("poll_score_refresh", lambda: run_poll_score_refresh_forever(SessionLocal))
+    _spawn_in_turn(31, "poll_score_refresh", lambda: run_poll_score_refresh_forever(SessionLocal))
     # Recurring Sweden live-results refresh (see sweden_updater's own
     # docstring) -- same self-rescheduling background-task pattern, but
     # DB-free: Sweden's real 2026 election data lives entirely in static
     # app/static/data/sweden_*.json/geojson files (see
     # ingestion/build_sweden_results.py), not the DB this file's other
     # background loops all read/write.
-    jobs.spawn_loop("sweden", lambda: run_sweden_forever())
+    _spawn_in_turn(15, "sweden", lambda: run_sweden_forever())
     # Recurring Holborn and St Pancras by-election refresh (see
     # uk_holborn_stpancras_updater's own docstring) -- same self-
     # rescheduling, DB-free background-task pattern as Sweden's above,
@@ -163,28 +177,28 @@ async def lifespan(app: FastAPI):
     # (see ingestion/build_uk_holborn_stpancras_result.py), matching every
     # other UK by-election this app tracks (UK_BYELECTIONS in map_app.js),
     # not the DB this file's other background loops read/write.
-    jobs.spawn_loop("uk_holborn_stpancras", lambda: run_uk_holborn_stpancras_forever())
+    _spawn_in_turn(18, "uk_holborn_stpancras", lambda: run_uk_holborn_stpancras_forever())
     # Recurring Russian State Duma election refresh (see
     # russia_duma_updater's own docstring) -- same self-rescheduling,
     # DB-free background-task pattern as Sweden's/Holborn and St
     # Pancras' above: this election's data lives entirely in static
     # app/static/data/russia_duma_results.json/russia_regions.geojson
     # files (see ingestion/build_russia_duma_results.py), not the DB.
-    jobs.spawn_loop("russia_duma", lambda: run_russia_duma_forever())
+    _spawn_in_turn(16, "russia_duma", lambda: run_russia_duma_forever())
     # Recurring Moroccan general election refresh (see morocco_updater's
     # own docstring) -- same self-rescheduling, DB-free background-task
     # pattern as Russia's/Sweden's/Holborn and St Pancras' above: this
     # election's data lives entirely in static app/static/data/morocco_
     # election_results.json/morocco_regions.geojson files (see
     # ingestion/build_morocco_election_results.py), not the DB.
-    jobs.spawn_loop("morocco", lambda: run_morocco_forever())
+    _spawn_in_turn(17, "morocco", lambda: run_morocco_forever())
     # Recurring Israeli Knesset election refresh (see israel_updater's
     # own docstring) -- same self-rescheduling, DB-free background-task
     # pattern as Morocco's/Russia's/Sweden's/Holborn and St Pancras'
     # above: this election's data lives entirely in static app/static/
     # data/israel_election_results.json/israel_regions.geojson files
     # (see ingestion/build_israel_election_results.py), not the DB.
-    jobs.spawn_loop("israel", lambda: run_israel_forever())
+    _spawn_in_turn(1, "israel", lambda: run_israel_forever())
     # Recurring Brazilian presidential election vote-count refresh (see
     # brazil_results_updater's own docstring) -- same self-rescheduling,
     # DB-free background-task pattern as Israel's/Morocco's/Russia's/
@@ -193,52 +207,52 @@ async def lifespan(app: FastAPI):
     # build_brazil_results.py), not the DB. Distinct from brazil_polls_
     # task below, which only ever covers PRE-election polling, never the
     # real vote count itself.
-    jobs.spawn_loop("brazil_results", lambda: run_brazil_results_forever())
+    _spawn_in_turn(0, "brazil_results", lambda: run_brazil_results_forever())
     # Recurring, deliberately slow (12h) refresh of the real, current
     # pre-2026 US Senate balance-of-power context (see us_senate_balance_
     # updater's own docstring) -- backs the "seats up for grabs" bar on
     # the US Senate national map only, not the DB this file's other
     # background loops read/write.
-    jobs.spawn_loop("us_senate_balance", lambda: run_us_senate_balance_forever())
+    _spawn_in_turn(22, "us_senate_balance", lambda: run_us_senate_balance_forever())
     # Same real slow-refresh convention as the Senate one above, for the
     # US House national map's own "seats up for grabs" bar.
-    jobs.spawn_loop("us_house_balance", lambda: run_us_house_balance_forever())
+    _spawn_in_turn(23, "us_house_balance", lambda: run_us_house_balance_forever())
     # Andorra's 2027 General Council election: the parties and leaders (andorra_parties_updater.py).
-    jobs.spawn_loop("andorra_parties", lambda: run_andorra_parties_forever())
+    _spawn_in_turn(26, "andorra_parties", lambda: run_andorra_parties_forever())
     # Slovenia's next presidential election: the declared candidates (slovenia_candidates_updater.py).
-    jobs.spawn_loop("slovenia_candidates", lambda: run_slovenia_candidates_forever())
+    _spawn_in_turn(27, "slovenia_candidates", lambda: run_slovenia_candidates_forever())
     # Mongolia's next presidential election: the people listed as interested (mongolia_candidates_updater.py).
-    jobs.spawn_loop("mongolia_candidates", lambda: run_mongolia_candidates_forever())
+    _spawn_in_turn(28, "mongolia_candidates", lambda: run_mongolia_candidates_forever())
     # Switzerland's 2027 federal election: the parties and leaders (switzerland_parties_updater.py).
-    jobs.spawn_loop("switzerland_parties", lambda: run_switzerland_parties_forever())
+    _spawn_in_turn(29, "switzerland_parties", lambda: run_switzerland_parties_forever())
     # Its official results (bulgaria_president_results_updater.py): the CIK count, then the runoff.
-    jobs.spawn_loop("bulgaria_president_results", lambda: run_bulgaria_president_results_forever())
+    _spawn_in_turn(8, "bulgaria_president_results", lambda: run_bulgaria_president_results_forever())
     # Live results for BC's October 24 general election and Alberta's October 19
     # referendum (see each updater's docstring for the cadence).
-    jobs.spawn_loop("bc_live", lambda: run_bc_live_forever())
+    _spawn_in_turn(9, "bc_live", lambda: run_bc_live_forever())
     # Early Voting Map (Data Maps & Tools): 2026 early-vote counts from civicAPI (early_vote_updater.py).
-    jobs.spawn_loop("early_vote", lambda: run_early_vote_forever())
-    jobs.spawn_loop("alberta_referendum", lambda: run_alberta_referendum_forever())
+    _spawn_in_turn(14, "early_vote", lambda: run_early_vote_forever())
+    _spawn_in_turn(10, "alberta_referendum", lambda: run_alberta_referendum_forever())
     # Serbia's October 25 parliamentary election: RIK results and polling.
-    jobs.spawn_loop("serbia", lambda: run_serbia_forever())
+    _spawn_in_turn(6, "serbia", lambda: run_serbia_forever())
     # Re-checks the 50 states' November general-election results sources until the first polls open (us_source_watch.py).
-    jobs.spawn_loop("us_source_watch", lambda: run_us_source_watch_forever())
+    _spawn_in_turn(21, "us_source_watch", lambda: run_us_source_watch_forever())
     # Israel's official CEC CSV exports saved from the browser's Downloads folder (israel_cec_downloads.py).
-    jobs.spawn_loop("israel_cec_downloads", lambda: run_israel_cec_downloads_forever())
-    jobs.spawn_loop("serbia_presidential", lambda: run_serbia_presidential_forever())
+    _spawn_in_turn(2, "israel_cec_downloads", lambda: run_israel_cec_downloads_forever())
+    _spawn_in_turn(7, "serbia_presidential", lambda: run_serbia_presidential_forever())
     # Victoria's November 28, 2026 state election: VEC results once published.
-    jobs.spawn_loop("vic", lambda: run_vic_forever(routes_live.manager.broadcast))
-    jobs.spawn_loop("spain_results", lambda: run_spain_results_forever(routes_live.manager.broadcast))
-    jobs.spawn_loop("election_news", lambda: run_election_news_forever())
-    jobs.spawn_loop("upcoming_election_sources", run_upcoming_election_watch)
+    _spawn_in_turn(4, "vic", lambda: run_vic_forever(routes_live.manager.broadcast))
+    _spawn_in_turn(5, "spain_results", lambda: run_spain_results_forever(routes_live.manager.broadcast))
+    _spawn_in_turn(19, "election_news", lambda: run_election_news_forever())
+    _spawn_in_turn(25, "upcoming_election_sources", run_upcoming_election_watch)
     # The Datasheet PDF linked from the FAQ page.
-    jobs.spawn_loop("datasheet", lambda: run_datasheet_forever())
+    _spawn_in_turn(30, "datasheet", lambda: run_datasheet_forever())
     # Recurring refresh of California's/Washington's own live "extended
     # ballot count" stats (see ballot_stats_updater's own docstring) -- same
     # self-rescheduling background-task pattern as every other loop above,
     # moved off the results-request critical path these two synchronous,
     # 15s-timeout fetches used to sit on directly.
-    jobs.spawn_loop("ballot_stats", lambda: run_ballot_stats_forever())
+    _spawn_in_turn(13, "ballot_stats", lambda: run_ballot_stats_forever())
     try:
         yield
     finally:

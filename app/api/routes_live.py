@@ -148,6 +148,14 @@ def job_health():
     return snapshot
 
 
+@router.get("/api/ops/profile", dependencies=[Depends(require_ops_access)])
+def thread_profile(seconds: float = 10.0):
+    """Which lines the program's threads are busy on, sampled for up to 30 seconds (job_registry.sample)."""
+    from app.services.job_registry import jobs
+
+    return jobs.sample(min(max(seconds, 1.0), 30.0))
+
+
 @router.get("/api/ops/us-general", dependencies=[Depends(require_ops_access)])
 def us_general_health():
     """Pre-count validation, bounded detail queue, quarantines and retry health."""

@@ -21,7 +21,7 @@ import sys
 import threading
 import time
 import traceback
-from collections import deque
+from collections import Counter, deque
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
 from typing import Any, Awaitable, Callable
@@ -37,6 +37,8 @@ STALL_SECONDS = 0.75                        # the event loop this late is a stal
 STALL_REPORT_GAP_SECONDS = 20.0             # at most one logged report this often (the kept list still counts every stall)
 STALL_REPORTS_KEPT = 20
 STALL_STACK_DEPTH = 8
+_IDLE_FRAMES = ("wait", "_worker", "select", "_wait_for_tstate_lock", "_poll", "get", "accept")   # an innermost frame of these is a thread with nothing to do
+STALL_LOOP_STACK_DEPTH = 40               # the loop's own stack is kept deeper: the line of this program that blocked it is far down under a library call
 STALE_GRACE_SECONDS = 60.0                  # a beat may be this late (beyond twice the announced interval) before the job is called stale
 
 
@@ -252,13 +254,37 @@ class JobRegistry:
         for ident, frame in sys._current_frames().items():
             if ident == threading.get_ident():
                 continue
+            depth = STALL_LOOP_STACK_DEPTH if ident == self._loop_thread else STALL_STACK_DEPTH
             frames = [f"{f.filename.replace(chr(92), '/').rsplit('/', 2)[-2]}/{f.filename.replace(chr(92), '/').rsplit('/', 1)[-1]}:{f.lineno} {f.name}"
-                      for f in reversed(traceback.extract_stack(frame, limit=STALL_STACK_DEPTH))]
+                      for f in reversed(traceback.extract_stack(frame, limit=depth))]
             if ident == self._loop_thread:
                 out["event loop"] = frames
             elif frames and not frames[0].rsplit(" ", 1)[-1] in ("wait", "_worker", "select", "_wait_for_tstate_lock"):
                 out[f"{names.get(ident, 'thread')} {ident}"] = frames
         return out
+
+    def sample(self, seconds: float, per_second: int = 40) -> dict:
+        """Where the program's threads are spending their time, sampled for a few seconds: the innermost line of each busy thread, and which lines of this
+        program were somewhere on its stack. A busy thread holds up every request, because Python runs one of them at a time."""
+        own, ours, here = Counter(), Counter(), threading.get_ident()
+        ticks, busy, end = 0, 0, time.monotonic() + seconds
+        while time.monotonic() < end:
+            ticks += 1
+            for ident, frame in sys._current_frames().items():
+                if ident == here or frame.f_code.co_name in _IDLE_FRAMES:
+                    continue
+                busy += 1
+                seen = set()
+                for index, (at, line) in enumerate(traceback.walk_stack(frame)):
+                    path = at.f_code.co_filename.replace(chr(92), "/")
+                    where = f"{'/'.join(path.rsplit('/', 2)[-2:])}:{line} {at.f_code.co_name}"
+                    if index == 0:
+                        own[where] += 1
+                    if ("/app/" in path or "/ingestion/" in path) and "site-packages" not in path and where not in seen:
+                        seen.add(where)
+                        ours[where] += 1
+            time.sleep(1.0 / per_second)
+        return {"samples": ticks, "busy_threads_per_sample": round(busy / max(ticks, 1), 2), "innermost": own.most_common(30), "this_program": ours.most_common(60)}
 
     # ---- shutdown ------------------------------------------------------------------------------------------------------------------------------------------
     async def shutdown(self, thread_timeout: float = THREAD_DRAIN_SECONDS) -> list[str]:

@@ -54,7 +54,8 @@ REM devices -- your tablet over Tailscale/LAN, not just this PC itself.
 REM Still only reachable by devices that can actually route to this PC
 REM (your Tailscale network, or your home WiFi) -- never the open internet,
 REM since nothing here forwards the port through your router.
-start "2026 Midterms Election Map Server" cmd /k ""%PYTHON_EXE%" -m uvicorn app.main:app --host 0.0.0.0 --port 8000"
+REM WebSocket compression is off: between devices on your own network, squeezing each broadcast map picture cost more time than sending it.
+start "2026 Midterms Election Map Server" cmd /k ""%PYTHON_EXE%" -m uvicorn app.main:app --host 0.0.0.0 --port 8000 --ws-per-message-deflate false"
 
 REM Real startup time varies a lot — right after a fresh reboot, or when the
 REM database has gone idle and needs to wake back up, it can take 30+

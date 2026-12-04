@@ -23,7 +23,7 @@ REFRESH_INTERVAL = timedelta(hours=12)
 async def run_forever() -> None:
     while True:
         try:
-            build_and_write()
+            await asyncio.to_thread(build_and_write)      # off the event loop: its synchronous fetch would hold up every request
         except Exception:
             logger.exception("US House balance refresh failed")
         await asyncio.sleep(REFRESH_INTERVAL.total_seconds())
