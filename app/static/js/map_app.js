@@ -716,7 +716,7 @@ function parliamentStatusLineHtml(meta) {
 
 // A parliamentary constituency only changes the map when a real child-result
 // layer is connected. Leaf seats use the existing left card, retaining the
-// overview, its zoom, shading, insets and tree-map tiles. See the subdivision audit.
+// overview, its zoom, shading and insets. See the subdivision audit.
 let parliamentaryLeafGeneration = 0;
 let parliamentaryLeafSelection = null;
 
@@ -790,7 +790,7 @@ function parliamentaryCandidateChildrenReconcile(parent, children) {
 // clicks take the same path. Ordinary pan/zoom and shading controls retain cards.
 document.addEventListener("click", event => {
   const target = event.target instanceof Element ? event.target : null;
-  if (target?.closest('#map path, #map .population-tile, [id$="-office-toggle"] button, [id$="-map-toggle"] button')) {
+  if (target?.closest('#map path, [id$="-office-toggle"] button, [id$="-map-toggle"] button')) {
     ++parliamentaryLeafGeneration;
   }
   if (target?.closest('[id$="-office-toggle"] button, [id$="-map-toggle"] button')) clearParliamentaryLeafSelection();
@@ -1113,19 +1113,6 @@ const mixedStatusWorldStripePattern = svg.select("defs").append("pattern")
 mixedStatusWorldStripePattern.append("rect").attr("width", 10).attr("height", 10).attr("fill", SPECIAL_HOUSE_PROGRESS_GREEN);
 mixedStatusWorldStripePattern.append("rect").attr("width", 5).attr("height", 10).attr("fill", STATUS_COLORS.UPCOMING);
 const MIXED_STATUS_WORLD_MAP_STRIPES = "url(#mixed-status-world-map-stripes)";
-// Population View's own "no real registered-voter data for this county"
-// fill (see .county-circle.no-data in style.css) -- a real, visually
-// distinct hatch so a small circle reads as "no data," never as "real,
-// genuinely tiny population" (NO_VOTER_DATA_COLOR's own pale solid fill,
-// used by the actual Voter Registration Map, would look too similar to a
-// real small-population circle here to make that distinction clearly).
-const cartogramNoDataPattern = svg.select("defs").append("pattern")
-  .attr("id", "cartogram-no-data-hatch")
-  .attr("width", 6).attr("height", 6)
-  .attr("patternUnits", "userSpaceOnUse")
-  .attr("patternTransform", "rotate(45)");
-cartogramNoDataPattern.append("rect").attr("width", 6).attr("height", 6).attr("fill", NO_VOTER_DATA_COLOR);
-cartogramNoDataPattern.append("rect").attr("width", 3).attr("height", 6).attr("fill", "#cccccc");
 // Reuses the same already-established, already-accessible-contrast green
 // used above rather than introducing a new untested hex -- shown here as a
 // flat fill (no striping), so it's never visually confused with the
@@ -1431,26 +1418,6 @@ const japanLayer = zoomLayer.append("g").attr("class", "japan-layer").style("dis
 const icelandLayer = zoomLayer.append("g").attr("class", "iceland-layer").style("display", "none");
 const nationalLayer = zoomLayer.append("g").attr("class", "national-layer").style("display", "none");
 const countyLayer = zoomLayer.append("g").attr("class", "county-layer").style("display", "none");
-// Population View's own proportional tile grid map (see the "Population
-// View" section far below, near renderPopulationTileMap) -- a SIBLING of
-// zoomLayer, not a child of it, since tile position/size has no
-// relationship to the map's own geography, pan, or zoom transform at all
-// (unlike every other layer here); it always fills the current viewport
-// on its own terms instead of panning/zooming along with the real map.
-const populationTileLayer = svg.append("g").attr("class", "population-tile-layer").style("display", "none");
-// Previously held Population View's own per-party group chrome (a
-// border frame + header bar/label drawn around each DEM/REP/OTHER
-// region) -- removed at the user's own request (2026-10-06: "get rid of
-// those borders that list the election... redundant and very
-// unnecessary"), which reclaimed that header/border margin for the
-// tiles themselves instead (see renderPopulationTileMap's own inner
-// rect comment). Kept as a real, empty, always-hidden layer rather than
-// deleted outright, since its own show/hide toggle still sits alongside
-// populationTileLayer's at every one of this file's many view-transition
-// cleanup sites -- removing it would mean touching every one of those
-// instead of just leaving an inert empty <g> with nothing ever drawn
-// into it.
-const populationGroupLayer = svg.append("g").attr("class", "population-group-layer").style("display", "none");
 // The real line(s) where a split-timezone state's regions meet (see
 // loadTimezoneBoundary below / app/geo/timezone_boundary.py) — drawn on
 // top of the county fills so it stays visible over any choropleth color,
@@ -1754,7 +1721,6 @@ const zoomBehavior = d3.zoom()
   })
   .on("zoom", (event) => {
     zoomLayer.attr("transform", event.transform);
-    if (populationTileLayer.style("display") !== "none") applyTileZoom(event.transform);
     updateCityMarkers(event.transform);
     if (showingWorld) {
       setWorldCountryDetail(event.transform.k >= WORLD_DETAIL_ZOOM_THRESHOLD ? "detailed" : "simple");
@@ -2610,7 +2576,6 @@ let currentOfficeType = "SENATE"; // "SENATE" | "GOVERNOR" | "LIEUTENANT_GOVERNO
 // flat-list race). This flag is authoritative regardless of path.
 let currentRaceIsHouseType = false;
 let countyColorMode = "MARGIN"; // "MARGIN" | "RAW" | "VOTES_LEFT" — how a county's fill color is computed, see countyColor
-let mapType = "GEOGRAPHIC"; // "GEOGRAPHIC" | "TREE" — whether the state view renders the normal county map or the registered-voter treemap (see renderPopulationTileMap); orthogonal to countyColorMode, which still controls tile shading in TREE mode
 let candidateColorMap = {}; // candidate name -> hex color, rebuilt per race selection
 let candidateColorFamilyCounts = { REP: 0, DEM: 0, OTHER: 0 }; // next shade index to hand out, per party family
 // Identifies which contest the current colors belong to (office + party,
@@ -4031,30 +3996,6 @@ function renderPeruCountry(geojson) {
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
 
-  if (mapType === "TREE") {
-    peruLayer.style("display", "none");
-    if (peruLegendEl) peruLegendEl.style.display = "none";
-    citiesLayer.style("display", "none");
-    // Round 1's own listed-candidate sum has a real, confirmed "others_pct"
-    // gap (e.g. Puno: listed candidates sum to just 65.6%), so it can't be
-    // used as a real Tier 2 weight by itself -- but each department's own
-    // real round1.total_votes (the English Wikipedia results table's own
-    // real, independently-published Turnout figure, not inferred from any
-    // percentage -- see ingestion's own peru_regions.geojson merge,
-    // confirmed internally consistent: Amazonas's own listed-candidate sum
-    // + blank + invalid exactly equals its own Turnout) covers that gap
-    // with a real, complete per-department total, so Round 1 now gets a
-    // real Tier 2 weight too, same as Round 2's own real, complete
-    // 2-candidate sum (fujimori_votes/sanchez_votes, no gap).
-    renderRegionalPresidentialTreeMap(
-      geojson.features, width, height, peruDeptColor, peruDeptTooltipHtml, showPeruDepartmentDetail,
-      peruRound === "ROUND2" ? (props) => regionalPresidentialDeptVotes(peruDeptCandidates(props)) : (props) => props.round1.total_votes
-    );
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
-
   peruLayer.style("display", null);
   if (peruLegendEl) peruLegendEl.style.display = "none";
 
@@ -4192,8 +4133,6 @@ function enterPeruFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "peru";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   // Same left/right sidebar columns as a US state (see .app-layout.country-mode
   // in style.css); #race-selector-content/#county-panel-content (the
   // US-specific race/office/county widgets) swap out for Peru's own
@@ -4540,29 +4479,6 @@ function renderColombiaCountry(geojson) {
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
 
-  if (mapType === "TREE") {
-    colombiaLayer.style("display", "none");
-    citiesLayer.style("display", "none");
-    // Round 1's own listed-candidate sum has a real, confirmed "others_pct"
-    // gap (e.g. Antioquia: listed candidates + others_pct only reach
-    // 98.1%), so it can't be used as a real Tier 2 weight by itself -- but
-    // each department's own real round1.total_votes (the English Wikipedia
-    // results table's own real per-department vote counts for EVERY
-    // column, including Others and Invalid/Blank, summed -- see
-    // ingestion's own colombia_departments.geojson merge; no hidden bucket
-    // at all here, unlike Peru's own equivalent table) covers that gap
-    // with a real, complete per-department total, so Round 1 now gets a
-    // real Tier 2 weight too, same as Round 2's own real, complete
-    // 2-candidate sum (espriella_votes/cepeda_votes, no gap).
-    renderRegionalPresidentialTreeMap(
-      geojson.features, width, height, colombiaDeptColor, colombiaDeptTooltipHtml, showColombiaDepartmentDetail,
-      colombiaRound === "ROUND2" ? (props) => regionalPresidentialDeptVotes(colombiaDeptCandidates(props)) : (props) => props.round1.total_votes
-    );
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
-
   colombiaLayer.style("display", null);
 
   const insetIds = COLOMBIA_INSET_REGIONS.map((r) => r.id);
@@ -4655,8 +4571,6 @@ function enterColombiaFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "colombia";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.remove("germany-mode");
   appLayout.classList.add("colombia-mode");
@@ -7085,7 +6999,7 @@ const BRAZIL_CITIES = [
 // own module docstring for the real, TSE-cited per-state source this
 // now comes from), flat/neutral before that real data exists or for a
 // state the source doesn't cover. Same Shade-by (countyColorMode)/
-// multiselect (countySelectMode)/Tree Map (mapType) support as Peru/
+// multiselect (countySelectMode) support as Peru/
 // Colombia/Portugal's own top-level department maps -- user-reported gap
 // (2026-10-06): these had never been wired up for Brazil, unlike every
 // other presidential-map country.
@@ -7093,25 +7007,6 @@ function renderBrazilStates(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
-
-  if (mapType === "TREE") {
-    brazilLayer.style("display", "none");
-    citiesLayer.style("display", "none");
-    // Every real state's own candidate list sums to ~100% (confirmed
-    // 2026-10-06: no hidden "others" bucket across all 27 states + DF, same
-    // check as Portugal/Costa Rica's own round1), so this gets a real Tier
-    // 2 weight -- real total votes cast per state.
-    renderRegionalPresidentialTreeMap(
-      geojson.features, width, height, brazilStateColor, brazilStateTooltipHtml, showBrazilStateDetail,
-      (props) => {
-        const result = brazilStateResult(props);
-        return result && result.candidates ? regionalPresidentialDeptVotes(result.candidates) : null;
-      }
-    );
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   brazilLayer.interrupt().attr("transform", null);
   brazilLayer.style("display", null);
@@ -7212,8 +7107,6 @@ function enterBrazilFromWorld() {
   appLayout.classList.add("brazil-race-selected");
   document.querySelectorAll("#brazil-office-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.office === "PRESIDENT"));
   setBackButtonLabel("World Map");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   // Same single/multiselect system as a US state (see countySelectMode/
   // #county-select-mode-toggle) -- lands on Single every fresh entry, same
   // as every US state-entry transition already does.
@@ -7326,8 +7219,6 @@ function renderFranceDepartments(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   franceLayer.interrupt().attr("transform", null);
   franceLayer.style("display", null);
 
@@ -7439,8 +7330,6 @@ function enterFranceFromWorld() {
   activeCountryMap = "france";
   appLayout.classList.add("country-mode");
   appLayout.classList.add("france-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -7596,8 +7485,6 @@ function renderItalyConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   italyLayer.interrupt().attr("transform", null);
   italyLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -7678,8 +7565,6 @@ function enterItalyFromWorld() {
   activeCountryMap = "italy";
   appLayout.classList.add("country-mode");
   appLayout.classList.add("italy-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -7808,8 +7693,6 @@ function renderPolandConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   polandLayer.interrupt().attr("transform", null);
   polandLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -7887,8 +7770,6 @@ function enterPolandFromWorld() {
   activeCountryMap = "poland";
   appLayout.classList.add("country-mode");
   appLayout.classList.add("poland-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -8017,8 +7898,6 @@ function renderEstoniaConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   estoniaLayer.interrupt().attr("transform", null);
   estoniaLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -8106,8 +7985,6 @@ function enterEstoniaFromWorld() {
   activeCountryMap = "estonia";
   appLayout.classList.add("country-mode");
   appLayout.classList.add("estonia-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -8235,8 +8112,6 @@ function renderSlovakiaConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   slovakiaLayer.interrupt().attr("transform", null);
   slovakiaLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -8314,8 +8189,6 @@ function enterSlovakiaFromWorld() {
   activeCountryMap = "slovakia";
   appLayout.classList.add("country-mode");
   appLayout.classList.add("slovakia-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -8444,8 +8317,6 @@ function renderAndorraConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   andorraLayer.interrupt().attr("transform", null);
   andorraLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -8516,8 +8387,6 @@ function enterAndorraFromWorld() {
   activeCountryMap = "andorra";
   appLayout.classList.add("country-mode");
   appLayout.classList.add("andorra-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -8641,8 +8510,6 @@ function renderSloveniaConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   sloveniaLayer.interrupt().attr("transform", null);
   sloveniaLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -8718,8 +8585,6 @@ function enterSloveniaFromWorld() {
   activeCountryMap = "slovenia";
   appLayout.classList.add("country-mode");
   appLayout.classList.add("slovenia-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -8844,8 +8709,6 @@ function renderMongoliaConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   mongoliaLayer.interrupt().attr("transform", null);
   mongoliaLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -8921,8 +8784,6 @@ function enterMongoliaFromWorld() {
   activeCountryMap = "mongolia";
   appLayout.classList.add("country-mode");
   appLayout.classList.add("mongolia-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -9019,8 +8880,6 @@ function renderLegislativeUnits(ev, geojson) {
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   legislativeLayer.interrupt().attr("transform", null);
   legislativeLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -9120,8 +8979,6 @@ function enterLegislativeShell(key) {
   activeCountryMap = key;
   appLayout.classList.add("country-mode");
   appLayout.classList.add("legislative-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -9225,8 +9082,6 @@ function renderPresidentialUnits(ev, geojson) {
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   presidentialLayer.interrupt().attr("transform", null);
   presidentialLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -9323,8 +9178,6 @@ function enterPresidentialShell(key) {
   activeCountryMap = key;
   appLayout.classList.add("country-mode");
   appLayout.classList.add("presidential-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -9410,8 +9263,6 @@ function renderCombinedUnits(ev, geojson) {
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   combinedLayer.interrupt().attr("transform", null);
   combinedLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -9510,8 +9361,6 @@ function enterCombinedShell(key) {
   activeCountryMap = key;
   appLayout.classList.add("country-mode");
   appLayout.classList.add("combined-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -9603,8 +9452,6 @@ function renderNationalShell(iso3, geojson) {
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   nationalShellLayer.interrupt().attr("transform", null);
   nationalShellLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -9671,7 +9518,6 @@ function enterNationalShell(iso3, { push = true } = {}) {
   activeCountryMap = shell.key;
   appLayout.classList.add("country-mode");
   appLayout.classList.add("national-shell-mode");
-  mapType = "GEOGRAPHIC";
   setBackButtonLabel("World Map");
   resetCountySelectMode();
   setWorldNavVisible(false);
@@ -10050,8 +9896,6 @@ function renderSwitzerlandConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   switzerlandLayer.interrupt().attr("transform", null);
   switzerlandLayer.style("display", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -10122,8 +9966,6 @@ function enterSwitzerlandFromWorld() {
   activeCountryMap = "switzerland";
   appLayout.classList.add("country-mode");
   appLayout.classList.add("switzerland-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -10220,8 +10062,6 @@ function renderElsalvadorDepartments(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   citiesLayer.selectAll("*").remove();
   citiesLayer.style("display", "none");
   elsalvadorLayer.interrupt().attr("transform", null);
@@ -10418,8 +10258,6 @@ function enterElsalvadorFromWorld() {
   activeCountryMap = "elsalvador";
   appLayout.classList.add("country-mode");
   appLayout.classList.add("elsalvador-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -11739,9 +11577,6 @@ function renderBcRidings(geojson) {
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
 
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
-
   canadaLayer.style("display", "none");
   canadaRidingLayer.style("display", null);
   canadaRidingLayer.interrupt().attr("transform", null);
@@ -11778,9 +11613,6 @@ function renderQuebecRidings(geojson) {
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   canadaLayer.style("display", "none");
   canadaRidingLayer.style("display", null);
@@ -11990,11 +11822,7 @@ function syncAlbertaMultiselectFeatures() {
   renderMultiselectSummary();
 }
 function recolorAlbertaRidings() {
-  if (mapType === "TREE" && albertaRidingsGeojson) {
-    renderAlbertaRidings(albertaRidingsGeojson);   // tile areas depend on the question's vote counts, so the tiles are rebuilt
-  } else {
-    canadaRidingLayer.selectAll("path.canada-riding-path").attr("fill", (d) => albertaDivisionColor(d.properties));
-  }
+  canadaRidingLayer.selectAll("path.canada-riding-path").attr("fill", (d) => albertaDivisionColor(d.properties));
   syncAlbertaMultiselectFeatures();
 }
 
@@ -12016,14 +11844,6 @@ function renderAlbertaRidings(geojson) {
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
 
   canadaLayer.style("display", "none");
-  if (mapType === "TREE") {
-    canadaRidingLayer.style("display", "none");
-    renderAlbertaTreeMap(geojson, width, height);
-    syncAlbertaMultiselectFeatures();
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   canadaRidingLayer.style("display", null);
   canadaRidingLayer.interrupt().attr("transform", null);
@@ -12058,28 +11878,6 @@ function renderAlbertaRidings(geojson) {
     });
   paths.exit().remove();
   syncAlbertaMultiselectFeatures();
-}
-
-// Tree Map: one tile per electoral division, area = valid votes counted so far on the selected question (partial while the count is in
-// progress, so areas change as results arrive); colour exactly as the geographic map (current Shade by). A division with no votes counted has no
-// area to draw and is left out, as the caption says. With no question selected there are no counts at all, so the tiles are equal-sized.
-function renderAlbertaTreeMap(geojson, width, height) {
-  const withCounts = geojson.features.map((f) => ({ f, r: albertaDivisionResult(f.properties) }));
-  const weighted = albertaSelectedQuestion != null;
-  const shown = weighted ? withCounts.filter(({ r }) => r && r.yes + r.no > 0) : withCounts;
-  const units = shown.map(({ f, r }) => ({
-    id: f.properties.id,
-    name: f.properties.name,
-    weight: weighted ? r.yes + r.no : 1,
-    fillColor: albertaDivisionColor(f.properties),
-    tooltipHtml: albertaDivisionTooltipHtml(f.properties),
-    onClick: () => { if (countySelectMode === "multi") toggleCountySelection(f.properties.id); },
-  }));
-  const omitted = withCounts.length - shown.length;
-  renderGenericTreeMap(units, width, height, weighted
-    ? `Tile area: valid votes counted so far on this question (partial)${omitted ? `; ${omitted} division${omitted === 1 ? "" : "s"} with none counted not shown` : ""}`
-    : "Equal-size tiles; select a question to size them by votes counted.");
-  populationTileLayer.selectAll("g.population-tile").classed("selected", (d) => selectedCountyFips.has(d.data.id));
 }
 
 function enterCanadaProvinceRidings(id) {
@@ -12129,10 +11927,6 @@ function backToCanadaProvinces() {
   if (appLayout.classList.contains("alberta-referendum-selected")) {
     // leaving Alberta's referendum: drop its tiles, selection and shading choices
     appLayout.classList.remove("alberta-referendum-selected");
-    clearPopulationTileMap();
-    populationTileLayer.style("display", "none");
-    mapType = "GEOGRAPHIC";
-    document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
     resetCountySelectMode();
@@ -12178,8 +11972,6 @@ function showAlbertaReferendumDetail() {
   appLayout.classList.add("canada-province-selected");
   // Shade by / Map Selection Mode / Map Type apply to Alberta's division map: always arrive in Single, Geographic, % Margin.
   appLayout.classList.add("alberta-referendum-selected");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   countyColorMode = "MARGIN";
   document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
   currentCanadaProvinceId = "alberta";
@@ -12459,12 +12251,6 @@ function serbiaMunicipalityLive(id) {
 function serbiaMunicipalityPrevious(id) {
   return serbiaResults && serbiaResults.previous && serbiaResults.previous.municipalities ? serbiaResults.previous.municipalities[id] || null : null;
 }
-// The National Assembly election's December 2023 result per municipality: the
-// real count of voters, used to size Tree Map tiles for any election.
-function serbiaVotersBaseline(id) {
-  const prev = serbiaAssembly && serbiaAssembly.previous && serbiaAssembly.previous.municipalities && serbiaAssembly.previous.municipalities[id];
-  return prev ? prev.voted : null;
-}
 // Lists with votes in a record, most votes first: [{number, votes, pct}]
 function serbiaRankedLists(rec) {
   return Object.entries(rec.lists)
@@ -12621,13 +12407,6 @@ const SERBIA_CITIES = [
   { fips: "RS-NPZ", name: "Novi Pazar", lat: 43.13777778, lon: 20.51611111, population: 106720, is_capital: false, cluster_rep: true },
 ];
 
-function serbiaMunicipalityWeight(props) {
-  const rec = serbiaMunicipalityLive(props.id);
-  if (rec) return rec.voted;
-  const prev = serbiaMunicipalityPrevious(props.id);
-  return prev ? prev.voted : serbiaVotersBaseline(props.id);
-}
-
 function renderSerbiaMunicipalities(fullGeojson) {
   // the Kosovo outline feature is a border-only line drawn below, not a municipality
   const geojson = { type: "FeatureCollection", features: fullGeojson.features.filter((f) => !f.properties.outline) };
@@ -12636,19 +12415,6 @@ function renderSerbiaMunicipalities(fullGeojson) {
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-  if (mapType === "TREE") {
-    serbiaLayer.style("display", "none");
-    citiesLayer.style("display", "none");
-    // Tiles are sized by the real number of voters who voted (the 2023 count
-    // until this election's count reaches a municipality).
-    renderRegionalPresidentialTreeMap(
-      geojson.features, width, height, serbiaMunicipalityColor, serbiaMunicipalityTooltipHtml, showSerbiaMunicipalityDetail,
-      serbiaMunicipalityWeight
-    );
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   citiesLayer.style("display", "none");
   serbiaLayer.style("display", null);
   serbiaLayer.interrupt().attr("transform", null);
@@ -12813,9 +12579,7 @@ function enterSerbiaFromWorld() {
   activeCountryMap = "serbia";
   appLayout.classList.add("country-mode");
   appLayout.classList.add("serbia-mode");
-  mapType = "GEOGRAPHIC";
   serbiaOffice = "ASSEMBLY";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -13302,19 +13066,6 @@ function renderAustraliaSidebar() {
 }
 
 
-function ausTreeUnits(cur) {
-  const res = cur.results;
-  return cur.geojson.features.map((f) => {
-    const live = ausLive(res, f.id);
-    const prev = ausPrevious(res, f.id);
-    const weight = live ? live.enrolment || live.formal : prev ? prev.formal : null;
-    return {
-      id: f.id, name: f.properties.name, weight, fillColor: ausDistrictColor(f.properties),
-      tooltipHtml: australiaDistrictTooltip(f.properties), onClick: () => showAustraliaDistrictDetail(f.id),
-    };
-  }).filter((u) => u.weight > 0);
-}
-
 function renderAustralia() {
   if (!australiaStatesGeojson) return;
   const election = australiaView === "election" && australiaCurrent();
@@ -13323,14 +13074,6 @@ function renderAustralia() {
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
   citiesLayer.style("display", "none");
-  if (election && mapType === "TREE") {
-    australiaLayer.style("display", "none");
-    const cur = australiaCurrent();
-    renderGenericTreeMap(ausTreeUnits(cur), width, height, cur.results.election.final ? "Tile area: enrolled voters" : "Tile area: 2022 formal votes");
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   australiaLayer.style("display", null);
   australiaLayer.interrupt().attr("transform", null);
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -13379,8 +13122,6 @@ function enterAustraliaElection(code) {
       document.querySelectorAll("#color-mode-toggle button").forEach(b => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
     }
     australiaDistrictId = null;
-    mapType = "GEOGRAPHIC";
-    document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
     resetZoom();
     appLayout.classList.add("australia-election-selected");
     setBackButtonLabel("Australia");
@@ -13401,7 +13142,6 @@ function backToAustraliaStates() {
   australiaCode = null;
   australiaDistrictId = null;
   tooltip.style.display = "none";
-  mapType = "GEOGRAPHIC";
   appLayout.classList.remove("australia-election-selected");
   appLayout.classList.remove("australia-victoria-selected");
   resetZoom();
@@ -13429,11 +13169,9 @@ function enterAustraliaFromWorld() {
   appLayout.classList.add("country-mode");
   appLayout.classList.add("australia-mode");
   appLayout.classList.remove("australia-election-selected");
-  mapType = "GEOGRAPHIC";
   australiaView = "states";
   australiaCode = null;
   australiaDistrictId = null;
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -13983,47 +13721,11 @@ function renderHungarySilhouette() {
 // header comment), so every one gets a real margin-tinted winner-party
 // colour, never a NO_RESULT_COLOR fallback the way UK's own 645 non-by-
 // election constituencies do.
-// Real total votes per constituency (Tier 2 weight) -- hungary_results.json
-// has no stored total field, but every real constituency's own candidate
-// list sums to ~100% (confirmed 2026-10-04: no hidden "others" bucket), so
-// this sum is a genuinely complete total.
-function hungaryConstituencyTotalVotes(entry) {
-  if (!entry || !entry.candidates || !entry.candidates.length) return 0;
-  return entry.candidates.reduce((sum, c) => sum + (c.votes || 0), 0);
-}
-
-function renderHungaryTreeMap(geojson, results, width, height) {
-  const units = geojson.features
-    .filter((f) => results[f.id])
-    .map((f) => {
-      const entry = results[f.id];
-      return {
-        id: f.id,
-        name: f.properties.name,
-        weight: hungaryConstituencyTotalVotes(entry),
-        fillColor: hungaryConstituencyColor(entry),
-        tooltipHtml: hungaryConstituencyTooltipHtml(entry, f.properties.name),
-        onClick: () => enterHungaryConstituencyDetail(f.id),
-      };
-    });
-  renderGenericTreeMap(units, width, height, "Tile area: real total constituency votes cast");
-}
-
 function renderHungaryConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-
-  if (mapType === "TREE") {
-    hungaryLayer.style("display", "none");
-    Promise.all([fetchHungaryResults()]).then(([results]) => {
-      renderHungaryTreeMap(geojson, results, width, height);
-    });
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   hungaryLayer.style("display", null);
   hungaryLayer.interrupt().attr("transform", null);
@@ -14185,12 +13887,6 @@ function enterHungaryConstituencyDetail(constituencyId) {
     hungaryView = "constituency-detail";
     currentHungaryConstituencyId = constituencyId;
     appLayout.classList.add("hungary-constituency-selected");
-    // A single constituency's own municipality drill-down is a different
-    // geography Tree Map doesn't cover (see renderHungaryTreeMap's own
-    // scope) -- hidden here regardless of mapType's own remembered value.
-    populationTileLayer.style("display", "none");
-    populationGroupLayer.style("display", "none");
-    clearPopulationTileMap();
     setBackButtonLabel("National Map");
     hideCountryResultsPanel();
     tooltip.style.display = "none";
@@ -14244,8 +13940,6 @@ function enterHungaryFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "hungary";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.remove("germany-mode");
   appLayout.classList.add("hungary-mode");
@@ -14586,31 +14280,6 @@ function renderThailandSilhouette() {
   });
 }
 
-// Thailand's real 400-constituency choropleth -- every constituency has a
-// real, sourced winner, so every one gets a real margin-tinted (or flat,
-// under Raw) winner-party color, never a NO_RESULT_COLOR fallback. Same
-// single/multiselect wiring as a US state's own counties (see
-// countySelectMode/toggleCountySelection/thailandAsCountyFeature).
-// Real stored total-votes-cast field per constituency (Tier 2 weight) --
-// thailand_results.json's own `totalVotes`, a directly stored real figure
-// (not summed/inferred here).
-function renderThailandTreeMap(geojson, results, width, height) {
-  const units = geojson.features
-    .filter((f) => results[f.id])
-    .map((f) => {
-      const entry = results[f.id];
-      return {
-        id: f.id,
-        name: f.properties.name,
-        weight: entry.totalVotes || 0,
-        fillColor: thailandConstituencyColor(entry),
-        tooltipHtml: thailandConstituencyTooltipHtml(entry, f.properties.name),
-        onClick: () => enterThailandConstituencyDetail(f.id),
-      };
-    });
-  renderGenericTreeMap(units, width, height, "Tile area: real total votes cast");
-}
-
 // A party-list seat table that rides on the map like Russia's State Duma table: it lives in #map-widget-layer (so it pans and zooms with the map), sits clear of the country, the Tools panel,
 // the key and the zoom buttons, and shrinks to fit the free space. The country is never resized for it. The table's width follows its number of dots per row; each row length is tried in the
 // dry run and the one that lets the table take the largest size wins (more room means a longer, shorter table, bigger).
@@ -14631,14 +14300,6 @@ function placeSeatsPanelBestFit(panelId, gridId, placement, columnOptions, optio
   placeWidgetClearOfCountry(panelId, placement.projection, placement.features, placement.width, placement.height, [], options);
 }
 
-// Back to the panel's stylesheet position (the Tree Map has no country shapes to keep clear of).
-function resetSeatsPanelPlacement(panelId, gridId) {
-  const panel = document.getElementById(panelId);
-  const grid = document.getElementById(gridId);
-  if (panel) ["left", "top", "right", "width", "transform", "transformOrigin"].forEach((p) => { panel.style[p] = ""; });
-  if (grid) grid.style.gridTemplateColumns = "";
-}
-
 let thailandPanelPlacement = null;
 const THAILAND_SEAT_COLUMNS = [10, 20, 25, 34, 50];
 function placeThailandSeatsPanel() {
@@ -14656,18 +14317,6 @@ function renderThailandConstituencies(geojson) {
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-
-  if (mapType === "TREE") {
-    thailandLayer.style("display", "none");
-    thailandPanelPlacement = null;
-    resetSeatsPanelPlacement("thailand-partylist-seats-panel", "thailand-partylist-seats-grid");
-    Promise.all([fetchThailandResults()]).then(([results]) => {
-      renderThailandTreeMap(geojson, results, width, height);
-    });
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   thailandLayer.style("display", null);
   thailandLayer.interrupt().attr("transform", null);
@@ -14814,8 +14463,6 @@ function enterThailandFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "thailand";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.remove("germany-mode");
   appLayout.classList.add("thailand-mode");
@@ -15152,49 +14799,11 @@ function renderNepalSilhouette() {
   });
 }
 
-// Nepal's real 165-constituency choropleth -- every constituency has a
-// real, sourced winner, so every one gets a real flat winner-party
-// color, never a NO_RESULT_COLOR fallback. Same single/multiselect
-// wiring as every other country's own constituency map.
-// Nepal's own real data is a winner-only roster (name/party, no real vote
-// counts at all -- confirmed 2026-10-04) -- Tier 3 (equal-size tiles,
-// honestly captioned), same as Peru/Colombia's own Round 1 (both have a
-// confirmed real "others_pct" gap -- see renderRegionalPresidentialTreeMap's
-// own call sites).
-function renderNepalTreeMap(geojson, results, width, height) {
-  const units = geojson.features
-    .filter((f) => results[f.id])
-    .map((f) => {
-      const entry = results[f.id];
-      return {
-        id: f.id,
-        name: f.properties.name,
-        weight: 1,
-        fillColor: nepalConstituencyColor(entry),
-        tooltipHtml: nepalConstituencyTooltipHtml(entry, f.properties.name),
-        onClick: () => enterNepalConstituencyDetail(f.id),
-      };
-    });
-  renderGenericTreeMap(units, width, height, "Equal-size tiles; no comparable local counts available");
-}
-
 function renderNepalConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-
-  if (mapType === "TREE") {
-    nepalLayer.style("display", "none");
-    nepalPanelPlacement = null;
-    resetSeatsPanelPlacement("nepal-partylist-seats-panel", "nepal-partylist-seats-grid");
-    fetchNepalResults().then((results) => {
-      renderNepalTreeMap(geojson, results, width, height);
-    });
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   nepalLayer.style("display", null);
   nepalLayer.interrupt().attr("transform", null);
@@ -15339,8 +14948,6 @@ function enterNepalFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "nepal";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.remove("germany-mode");
   appLayout.classList.add("nepal-mode");
@@ -15716,8 +15323,7 @@ function germanyConstituencyRawColor(props) {
 // Dispatches on the shared countyColorMode ("MARGIN" | "RAW" -- "VOTES_LEFT"
 // is hidden outright for every country-mode map, Germany included, via the
 // generic .app-layout.country-mode #color-mode-toggle CSS rule, so that
-// value never actually reaches here in practice; Tree Map's own mapType
-// global is reset to "GEOGRAPHIC" on entry, see enterGermanyStateConstituencies).
+// value never actually reaches here in practice).
 // A constituency with real candidates but no real result yet (see
 // germanyConstituencyHasRealResult) always renders the same flat
 // "upcoming" yellow regardless of mode -- same real color the 16-state
@@ -16035,41 +15641,11 @@ function renderGermanyConstituencyCandidateList(props) {
   `;
 }
 
-// Real total valid first-votes per constituency (Tier 2 weight, see this
-// app's own Worldwide Tree Map plan) -- germanyConstituencyTotalVotes's
-// own real candidate-vote sum, valid here because each constituency's own
-// real candidate list already sums to 100% (confirmed 2026-10-04: no
-// hidden "others" bucket the way Peru/Colombia's own Round 1 has, so this
-// sum is a genuinely complete total, not an undercount).
-// A constituency with no real result yet (germanyConstituencyHasRealResult
-// false) is excluded rather than given a fabricated weight.
-function renderGermanyConstituencyTreeMap(geojson, width, height) {
-  const units = geojson.features
-    .filter((f) => germanyConstituencyHasRealResult(f.properties))
-    .map((f) => ({
-      id: f.properties.id,
-      name: f.properties.name,
-      weight: germanyConstituencyTotalVotes(f.properties.candidates) || 0,
-      fillColor: germanyConstituencyFillColor(f.properties),
-      tooltipHtml: germanyConstituencyTooltipHtml(f.properties),
-      onClick: () => renderGermanyConstituencyCandidateList(f.properties),
-    }));
-  renderGenericTreeMap(units, width, height, "Tile area: real total constituency votes cast");
-}
-
 function renderGermanyConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-
-  if (mapType === "TREE") {
-    germanyLayer.style("display", "none");
-    renderGermanyConstituencyTreeMap(geojson, width, height);
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   germanyLayer.style("display", null);
   germanyLayer.interrupt().attr("transform", null);
@@ -16153,13 +15729,6 @@ function enterGermanyStateConstituencies(stateId) {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
   }
-  // mapType is deliberately NOT reset here (unlike countyColorMode above)
-  // -- Germany's own constituency view now supports Tree Map same as every
-  // other state's, and switching between two German states' own
-  // constituency views should preserve the user's chosen layout, exactly
-  // like switching between two US states already does. The real reset
-  // point for a genuinely fresh Germany visit is enterGermanyFromWorld
-  // (the plain 16-state list), not every individual state click.
   // A fresh state entry always starts with no constituency selected on
   // the left yet -- never a previous state's own stale detail left over.
   const germanyConstituencyDetailEl = document.getElementById("germany-constituency-detail");
@@ -16188,15 +15757,6 @@ function backToGermanyStates() {
   currentGermanyStateId = null;
   document.title = "2026 Midterms — Germany";
   tooltip.style.display = "none";
-  // The plain 16-state map has no Tree Map of its own (each state is a
-  // navigational step to its own real constituencies, not itself the
-  // comparable multi-unit result set Tree Map tiles -- see
-  // renderGermanyConstituencyTreeMap, which only ever applies ONE level
-  // deeper). mapType itself is left untouched so going back INTO a state
-  // still remembers the user's own last choice there.
-  populationTileLayer.style("display", "none");
-  populationGroupLayer.style("display", "none");
-  clearPopulationTileMap();
   appLayout.classList.add("germany-states-view");
   const germanyCandidateListEl = document.getElementById("germany-candidate-list");
   if (germanyCandidateListEl) germanyCandidateListEl.innerHTML = "";
@@ -16244,8 +15804,6 @@ function enterGermanyFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "germany";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.add("germany-mode");
   appLayout.classList.remove("peru-mode");
@@ -16616,33 +16174,6 @@ function renderMaltaSilhouette() {
   });
 }
 
-// Real per-district electorate (Tier 1 weight, see this app's own
-// Worldwide Tree Map plan) -- malta_results.json's own `electorate` field,
-// confirmed present for all 13 real districts (2026-10-04 data audit).
-// Reuses maltaDistrictColor/maltaDistrictTooltipHtml wholesale, so a tile
-// shows exactly the same color/tooltip the geographic choropleth already
-// would for that district -- never a second, separately-computed value.
-// Clicking enters district detail directly (no bounding-box zoom -- a
-// tile has no real geographic shape for that animation to zoom from/to,
-// see this app's own plan's "a tile click cannot use geographic
-// bounding-box zoom" rule).
-function renderMaltaTreeMap(geojson, results, width, height) {
-  const units = geojson.features
-    .filter((f) => results[f.id] && results[f.id].electorate)
-    .map((f) => {
-      const entry = results[f.id];
-      return {
-        id: f.id,
-        name: f.properties.name,
-        weight: entry.electorate,
-        fillColor: maltaDistrictColor(entry),
-        tooltipHtml: maltaDistrictTooltipHtml(entry, f.properties.name),
-        onClick: () => enterMaltaDistrictDetail(f.id),
-      };
-    });
-  renderGenericTreeMap(units, width, height, "Tile area: registered voters (electorate)");
-}
-
 // Malta's real 13-district choropleth -- every district has a real,
 // sourced seat leader, so every one gets a real flat color, never a
 // NO_RESULT_COLOR fallback. No shade-by/multiselect at this national level
@@ -16652,16 +16183,6 @@ function renderMaltaDistricts(geojson) {
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-
-  if (mapType === "TREE") {
-    maltaLayer.style("display", "none");
-    Promise.all([fetchMaltaResults()]).then(([results]) => {
-      renderMaltaTreeMap(geojson, results, width, height);
-    });
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   maltaLayer.style("display", null);
   maltaLayer.interrupt().attr("transform", null);
@@ -16803,13 +16324,6 @@ function enterMaltaFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "malta";
-  // A fresh arrival from the world map always starts Geographic -- see
-  // this app's own Worldwide Tree Map plan ("Preserve Tree across
-  // compatible country/round/drill-down changes" governs staying WITHIN
-  // Malta, not carrying a US state's or a different country's own last
-  // mapType choice into this one).
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.remove("germany-mode");
   appLayout.classList.add("malta-mode");
@@ -17320,33 +16834,6 @@ function renderDenmarkSilhouette() {
   });
 }
 
-// Real per-storkreds electorate (Tier 1 weight, see this app's own
-// Worldwide Tree Map plan) -- denmark_results.json's own `electorate`
-// field, confirmed present for all 10 real storkredse (2026-10-04 data
-// audit; the FRO/GRL overseas entries have no key in that file at all, so
-// the filter below naturally excludes them rather than forcing a
-// fabricated weight onto them). Reuses denmarkDistrictColor/
-// denmarkDistrictTooltipHtml wholesale -- see renderMaltaTreeMap's
-// identical reasoning. Denmark's own OPSTILLINGSKREDS (92-district)
-// drill-down is a separate, deliberately NOT-yet-covered level -- see
-// improvements.txt's own note on why this pilot stops at storkreds.
-function renderDenmarkTreeMap(geojson, results, width, height) {
-  const units = geojson.features
-    .filter((f) => results[f.id] && results[f.id].electorate)
-    .map((f) => {
-      const entry = results[f.id];
-      return {
-        id: f.id,
-        name: f.properties.name,
-        weight: entry.electorate,
-        fillColor: denmarkDistrictColor(entry),
-        tooltipHtml: denmarkDistrictTooltipHtml(entry, f.properties.name),
-        onClick: () => enterDenmarkDistrictDetail(f.id),
-      };
-    });
-  renderGenericTreeMap(units, width, height, "Tile area: registered voters (electorate)");
-}
-
 // Denmark's real 10-storkreds choropleth -- every storkreds has a real,
 // sourced vote leader, so every one gets a real flat color, never a
 // NO_RESULT_COLOR fallback. No shade-by/multiselect at this national
@@ -17357,16 +16844,6 @@ function renderDenmarkDistricts(geojson) {
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-
-  if (mapType === "TREE") {
-    denmarkLayer.style("display", "none");
-    Promise.all([fetchDenmarkResults()]).then(([results]) => {
-      renderDenmarkTreeMap(geojson, results, width, height);
-    });
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   denmarkLayer.style("display", null);
   denmarkLayer.interrupt().attr("transform", null);
@@ -17591,11 +17068,6 @@ function enterDenmarkDistrictDetail(districtId) {
     denmarkView = "district-detail";
     currentDenmarkDistrictId = districtId;
     appLayout.classList.add("denmark-district-selected");
-    // A single storkreds has no real sub-units for Tree Map to tile --
-    // see renderMaltaTreeMap's identical comment on enterMaltaDistrictDetail.
-    populationTileLayer.style("display", "none");
-    populationGroupLayer.style("display", "none");
-    clearPopulationTileMap();
     setBackButtonLabel("National Map");
     hideCountryResultsPanel();
     tooltip.style.display = "none";
@@ -17653,8 +17125,6 @@ function enterDenmarkFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "denmark";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.remove("germany-mode");
   appLayout.classList.add("denmark-mode");
@@ -18636,28 +18106,6 @@ function renderFaroeSilhouette() {
   });
 }
 
-// Real per-region electorate (Tier 1 weight, see this app's own
-// Worldwide Tree Map plan) -- faroe_results.json's own `electorate` field,
-// confirmed present for all 6 real regions (2026-10-04 data audit).
-// Reuses faroeRegionColor/faroeRegionTooltipHtml wholesale -- see
-// renderMaltaTreeMap's identical reasoning.
-function renderFaroeTreeMap(geojson, results, width, height) {
-  const units = geojson.features
-    .filter((f) => results[f.id] && results[f.id].electorate)
-    .map((f) => {
-      const entry = results[f.id];
-      return {
-        id: f.id,
-        name: f.properties.name,
-        weight: entry.electorate,
-        fillColor: faroeRegionColor(entry),
-        tooltipHtml: faroeRegionTooltipHtml(entry, f.properties.name),
-        onClick: () => enterFaroeRegionDetail(f.id),
-      };
-    });
-  renderGenericTreeMap(units, width, height, "Tile area: registered voters (electorate)");
-}
-
 // The Faroe Islands' real 6-sysla choropleth -- every region has a
 // real, sourced vote leader, so every one gets a real flat color, never
 // a NO_RESULT_COLOR fallback. No shade-by/multiselect at this national
@@ -18667,16 +18115,6 @@ function renderFaroeRegions(geojson) {
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-
-  if (mapType === "TREE") {
-    faroeLayer.style("display", "none");
-    Promise.all([fetchFaroeResults()]).then(([results]) => {
-      renderFaroeTreeMap(geojson, results, width, height);
-    });
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   faroeLayer.style("display", null);
   faroeLayer.interrupt().attr("transform", null);
@@ -18818,8 +18256,6 @@ function enterFaroeFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "faroe";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.remove("germany-mode");
   appLayout.classList.add("faroe-mode");
@@ -19348,28 +18784,6 @@ function renderJapanTopMap() {
 // its own corner inset (see renderJapanOkinawaInset).
 const JAPAN_OKINAWA_PREFECTURE_CODE = 47;
 
-// Japan's own real constituency data is a winner-only roster (name/party/
-// margin, no real vote counts at all -- confirmed 2026-10-04) -- Tier 3
-// (equal-size tiles, honestly captioned), same as Peru/Nepal. Okinawa is
-// excluded the same way the geographic map's own mainFeatures already is
-// (it gets its own separate inset, never double-counted).
-function renderJapanConstituencyTreeMap(mainFeatures, results, width, height) {
-  const units = mainFeatures
-    .filter((f) => results[f.properties.id])
-    .map((f) => {
-      const entry = results[f.properties.id];
-      return {
-        id: f.properties.id,
-        name: f.properties.name,
-        weight: 1,
-        fillColor: japanConstituencyColor(entry),
-        tooltipHtml: japanConstituencyTooltipHtml(entry, f.properties.name),
-        onClick: () => enterJapanConstituencyDetail(f.properties.id),
-      };
-    });
-  renderGenericTreeMap(units, width, height, "Equal-size tiles; no comparable local counts available");
-}
-
 function renderJapanConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
@@ -19377,26 +18791,6 @@ function renderJapanConstituencies(geojson) {
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
 
   const mainFeatures = geojson.features.filter((f) => f.properties.prefectureCode !== JAPAN_OKINAWA_PREFECTURE_CODE);
-
-  if (mapType === "TREE") {
-    japanLayer.style("display", "none");
-    // The Okinawa inset is a fixed, separately-positioned HTML element
-    // (#japan-okinawa-svg), not part of japanLayer -- hidden here since
-    // Tree Map has no geographic inset concept at all. Okinawa's own
-    // constituencies are correspondingly left out of the tile set itself
-    // (same exclusion the mainFeatures filter above already applies) --
-    // a real, disclosed gap, not a fabricated inclusion.
-    const okinawaSvgEl = document.getElementById("japan-okinawa-svg");
-    const okinawaOutlyingSvgEl = document.getElementById("japan-okinawa-outlying-svg");
-    if (okinawaSvgEl) okinawaSvgEl.style.display = "none";
-    if (okinawaOutlyingSvgEl) okinawaOutlyingSvgEl.style.display = "none";
-    fetchJapanConstituencyResults().then((results) => {
-      renderJapanConstituencyTreeMap(mainFeatures, results, width, height);
-    });
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   japanLayer.style("display", null);
   japanLayer.interrupt().attr("transform", null);
@@ -19525,10 +18919,6 @@ function renderJapanOkinawaInset() {
   const svgEl = document.getElementById("japan-okinawa-svg");
   const outlyingSvgEl = document.getElementById("japan-okinawa-outlying-svg");
   if (!svgEl || !outlyingSvgEl) return;
-  // Undoes renderJapanConstituencies' own Tree Map branch, which hides
-  // these two inline (no CSS rule owns their display otherwise) -- this
-  // function is always what redraws them for the geographic view, so
-  // restoring here guarantees they're never left stuck hidden.
   svgEl.style.display = "";
   outlyingSvgEl.style.display = "";
 
@@ -19756,8 +19146,6 @@ function enterJapanFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "japan";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.remove("germany-mode");
   appLayout.classList.add("japan-mode");
@@ -20585,21 +19973,6 @@ function renderPortugalCountry(geojson) {
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
 
-  if (mapType === "TREE") {
-    portugalLayer.style("display", "none");
-    citiesLayer.style("display", "none");
-    // Unlike Peru/Colombia, Portugal's own candidate list sums to ~100% in
-    // BOTH rounds (confirmed 2026-10-06: no hidden "others" bucket in
-    // round1 either), so both get a real Tier 2 weight.
-    renderRegionalPresidentialTreeMap(
-      geojson.features, width, height, portugalDeptColor, portugalDeptTooltipHtml, showPortugalDepartmentDetail,
-      (props) => regionalPresidentialDeptVotes(portugalDeptCandidates(props))
-    );
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
-
   portugalLayer.style("display", null);
 
   const insetIds = PORTUGAL_INSET_REGIONS.map((r) => r.id);
@@ -20693,8 +20066,6 @@ function enterPortugalFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "portugal";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.remove("germany-mode");
   appLayout.classList.add("portugal-mode");
@@ -21086,21 +20457,6 @@ function renderCostaRicaCountry(geojson) {
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
 
-  if (mapType === "TREE") {
-    costaRicaLayer.style("display", "none");
-    citiesLayer.style("display", "none");
-    // Costa Rica has no round2/runoff concept, and round1's own candidate
-    // list sums to ~100% across all 20 candidates (confirmed 2026-10-06: no
-    // hidden "others" bucket), so it gets a real Tier 2 weight.
-    renderRegionalPresidentialTreeMap(
-      geojson.features, width, height, costaRicaDeptColor, costaRicaDeptTooltipHtml, showCostaRicaDepartmentDetail,
-      (props) => regionalPresidentialDeptVotes(costaRicaDeptCandidates(props))
-    );
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
-
   costaRicaLayer.style("display", null);
 
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
@@ -21209,8 +20565,6 @@ function enterCostaRicaFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "costarica";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.remove("germany-mode");
   appLayout.classList.add("costarica-mode");
@@ -21531,45 +20885,11 @@ function renderBarbadosSilhouette() {
 // the same "no multiselect at all" convention as Brazil's own
 // renderBrazilStates (no countySelectMode branching, no selectedCountyFips
 // styling, no lastCountyFeatures/renderMultiselectSummary call).
-// Real total votes per constituency (Tier 2 weight) -- barbados_results.json
-// has no stored total field, but every real constituency's own candidate
-// list sums to ~100% (confirmed 2026-10-04), so summing is a genuinely
-// complete total.
-function barbadosConstituencyTotalVotes(entry) {
-  if (!entry || !entry.candidates || !entry.candidates.length) return 0;
-  return entry.candidates.reduce((sum, c) => sum + (c.votes || 0), 0);
-}
-
-function renderBarbadosTreeMap(geojson, width, height) {
-  const units = geojson.features
-    .filter((f) => barbadosResults[f.id])
-    .map((f) => {
-      const entry = barbadosResults[f.id];
-      return {
-        id: f.id,
-        name: f.properties.name,
-        weight: barbadosConstituencyTotalVotes(entry),
-        fillColor: barbadosConstituencyColor(entry),
-        tooltipHtml: barbadosConstituencyTooltipHtml(entry, f.properties.name),
-        onClick: () => enterBarbadosConstituencyDetail(f.id),
-      };
-    });
-  renderGenericTreeMap(units, width, height, "Tile area: real total constituency votes cast");
-}
-
 function renderBarbadosConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-
-  if (mapType === "TREE") {
-    barbadosLayer.style("display", "none");
-    renderBarbadosTreeMap(geojson, width, height);
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   barbadosLayer.style("display", null);
   barbadosLayer.interrupt().attr("transform", null);
@@ -21721,8 +21041,6 @@ function enterBarbadosFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "barbados";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.remove("germany-mode");
   appLayout.classList.add("barbados-mode");
@@ -22282,44 +21600,11 @@ function renderSwedenSilhouette() {
 // real paths.
 const SWEDEN_MIN_HIT_DIAMETER = 22;
 
-// Real stored total-votes field per valkrets (Tier 2 weight) --
-// sweden_results.json's own valkretsar[id].totalVotes, a directly stored
-// real figure (not summed/inferred here). Sweden's own finer PRECINCT
-// level (6,312 units, real registeredVoters -- Tier 1) is deliberately
-// NOT covered by this pass -- a much larger unit count the Worldwide Tree
-// Map plan itself flags as needing its own performance check first.
-function renderSwedenValkretsTreeMap(geojson, valkretsar, width, height) {
-  const units = geojson.features
-    .filter((f) => valkretsar[f.id])
-    .map((f) => {
-      const entry = valkretsar[f.id];
-      return {
-        id: f.id,
-        name: f.properties.name,
-        weight: entry.totalVotes || 0,
-        fillColor: swedenValkretsColor(entry),
-        tooltipHtml: swedenValkretsTooltipHtml(entry, f.properties.name),
-        onClick: () => enterSwedenValkretsDetail(f.id),
-      };
-    });
-  renderGenericTreeMap(units, width, height, "Tile area: real total votes cast");
-}
-
 function renderSwedenValkretsar(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-
-  if (mapType === "TREE") {
-    swedenLayer.style("display", "none");
-    Promise.all([fetchSwedenResults()]).then(([results]) => {
-      renderSwedenValkretsTreeMap(geojson, results.valkretsar, width, height);
-    });
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   swedenLayer.style("display", null);
   swedenLayer.interrupt().attr("transform", null);
@@ -22696,9 +21981,6 @@ function enterSwedenValkretsDetail(valkretsId) {
     swedenView = "valkrets-detail";
     currentSwedenValkretsId = valkretsId;
     appLayout.classList.add("sweden-constituency-selected");
-    populationTileLayer.style("display", "none");
-    populationGroupLayer.style("display", "none");
-    clearPopulationTileMap();
     setBackButtonLabel("National Map");
     hideCountryResultsPanel();
     tooltip.style.display = "none";
@@ -22748,8 +22030,6 @@ function enterSwedenFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "sweden";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.add("sweden-mode");
   appLayout.classList.remove("peru-mode");
@@ -25354,43 +24634,11 @@ function renderAntiguaSilhouette() {
   });
 }
 
-// Real total votes per constituency (Tier 2 weight) -- antiguaResults.
-// constituencies's own real `votes` dict, the same sum
-// antiguaConstituencyWinner already trusts as the real denominator for its
-// own winner pct.
-function renderAntiguaTreeMap(geojson, width, height) {
-  if (!antiguaResults) return;
-  const units = geojson.features
-    .map((f) => {
-      const c = antiguaResults.constituencies.find((row) => row.id === f.id);
-      if (!c) return null;
-      const weight = Object.values(c.votes || {}).reduce((a, b) => a + b, 0);
-      return {
-        id: f.id,
-        name: f.properties.name,
-        weight,
-        fillColor: antiguaConstituencyColor(f.id),
-        tooltipHtml: antiguaConstituencyTooltipHtml(f),
-        onClick: () => enterAntiguaConstituencyDetail(f.id),
-      };
-    })
-    .filter(Boolean);
-  renderGenericTreeMap(units, width, height, "Tile area: real total votes cast");
-}
-
 function renderAntiguaConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-
-  if (mapType === "TREE") {
-    antiguaLayer.style("display", "none");
-    renderAntiguaTreeMap(geojson, width, height);
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   antiguaLayer.style("display", null);
   antiguaLayer.interrupt().attr("transform", null);
@@ -25638,8 +24886,6 @@ function enterAntiguaFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "antigua";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.add("antigua-mode");
   appLayout.classList.remove("peru-mode");
@@ -25789,43 +25035,11 @@ function renderKazakhstanSilhouette() {
   });
 }
 
-// Real total votes per shape (Tier 2 weight) -- kazakhstanResults.shapes's
-// own real `votes` dict (one real shape per real division, see
-// kazakhstanShapeColor's own comment), the same sum kazakhstanShapeTooltipHtml
-// already trusts as the real denominator for its own leading-party pct.
-function renderKazakhstanTreeMap(geojson, width, height) {
-  if (!kazakhstanResults) return;
-  const units = geojson.features
-    .map((f) => {
-      const shape = kazakhstanResults.shapes.find((s) => s.id === f.id);
-      if (!shape) return null;
-      const weight = Object.values(shape.votes || {}).reduce((a, b) => a + b, 0);
-      return {
-        id: f.id,
-        name: f.properties.name,
-        weight,
-        fillColor: kazakhstanShapeColor(f.id),
-        tooltipHtml: kazakhstanShapeTooltipHtml(f),
-        onClick: () => enterKazakhstanShapeDetail(f.id),
-      };
-    })
-    .filter(Boolean);
-  renderGenericTreeMap(units, width, height, "Tile area: real total votes cast");
-}
-
 function renderKazakhstanRegions(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-
-  if (mapType === "TREE") {
-    kazakhstanLayer.style("display", "none");
-    renderKazakhstanTreeMap(geojson, width, height);
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
 
   kazakhstanLayer.style("display", null);
   kazakhstanLayer.interrupt().attr("transform", null);
@@ -26091,8 +25305,6 @@ function enterKazakhstanFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "kazakhstan";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.add("kazakhstan-mode");
   appLayout.classList.remove("peru-mode");
@@ -26472,39 +25684,12 @@ function zoomIntoLatviaConstituency(constituencyId) {
     .on("end", () => enterLatviaConstituencyDetail(constituencyId));
 }
 
-// Tree Map inside a constituency: one tile per municipality, area = ballots cast there; same colours, tooltips and click as the map.
-function renderLatviaMunicipalityTreeMap(constituencyId, width, height) {
-  Promise.all([fetchLatviaMunicipalities(), fetchLatviaResults()]).then(([muniGeojson, results]) => {
-    if (mode !== "country" || activeCountryMap !== "latvia" || currentLatviaConstituencyId !== constituencyId || mapType !== "TREE") return;
-    const features = muniGeojson.features.filter((f) => f.properties.constituency_id === constituencyId && results.municipalities[f.id]);
-    const units = features.map((f) => ({
-      id: f.id,
-      name: f.properties.name,
-      weight: results.municipalities[f.id].ballotsCast,
-      fillColor: latviaMunicipalityColor(results.municipalities[f.id]),
-      tooltipHtml: latviaEntryTooltipHtml(results.municipalities[f.id], f.properties.name),
-      onClick: () => renderLatviaConstituencyDetailPanel(results.constituencies[constituencyId].name, f.id),
-    }));
-    lastCountyFeatures = features.map((f) => latviaMunicipalityAsCountyFeature(f));
-    renderGenericTreeMap(units, width, height, "");   // no sizing caption on Latvia's tree map
-    renderMultiselectSummary();
-  });
-}
-
 // One constituency, its municipalities drawn on top of its flat fill using the same projection so they line up exactly.
 function renderLatviaConstituencyDetail(constituencyId) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-  if (mapType === "TREE") {
-    latviaLayer.style("display", "none");
-    latviaMunicipalityLayer.style("display", "none");
-    renderLatviaMunicipalityTreeMap(constituencyId, width, height);
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   latviaLayer.style("display", null);
   latviaLayer.interrupt().attr("transform", null);
   latviaMunicipalityLayer.style("display", null);
@@ -26576,8 +25761,6 @@ function enterLatviaConstituencyDetail(constituencyId) {
     latviaView = "constituency-detail";
     currentLatviaConstituencyId = constituencyId;
     appLayout.classList.add("latvia-constituency-selected");
-    mapType = "GEOGRAPHIC";
-    document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
     setBackButtonLabel("National Map");
     hideCountryResultsPanel();
     tooltip.style.display = "none";
@@ -26595,8 +25778,6 @@ function enterLatviaConstituencyDetail(constituencyId) {
 
 function backToLatviaConstituencyMap() {
   clearConstituencySummary("latvia");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   latviaView = "constituencies";
   currentLatviaConstituencyId = null;
   appLayout.classList.remove("latvia-constituency-selected");
@@ -26623,8 +25804,6 @@ function enterLatviaFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "latvia";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.add("latvia-mode");
   appLayout.classList.remove("latvia-constituency-selected");
@@ -27211,22 +26390,6 @@ function renderBulgariaSidebar() {
 
 // ---- maps ----
 
-// Tile area: electors on the lists in each constituency.
-function renderBulgariaTreeMap(geojson, width, height) {
-  if (!bulgariaResults) return;
-  const units = geojson.features
-    .filter((f) => bulgariaResults.constituencies[f.id])
-    .map((f) => ({
-      id: f.id,
-      name: bulgariaResults.constituencies[f.id].name,
-      weight: bulgariaIsAssembly() ? bulgariaResults.constituencies[f.id].registered : (bulgariaPresidentEntry(f.id) ? bulgariaPresidentEntry(f.id).totalValid : null),
-      fillColor: bulgariaMapFill(f.id),
-      tooltipHtml: bulgariaConstituencyTooltipHtml(f),
-      onClick: () => (bulgariaIsAssembly() ? enterBulgariaConstituencyDetail(f.id) : showBulgariaPresidentDetail(f.id, bulgariaResults.constituencies[f.id].name + " Constituency")),
-    }));
-  renderGenericTreeMap(units, width, height, bulgariaIsAssembly() ? "Tile area: electors on the lists" : "Tile area: valid votes cast");
-}
-
 function renderBulgariaConstituencies(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
@@ -27237,14 +26400,6 @@ function renderBulgariaConstituencies(geojson) {
 
   fetchBulgariaResults().then(() => {
     if (mode !== "country" || activeCountryMap !== "bulgaria" || bulgariaView !== "constituencies") return;
-    if (mapType === "TREE") {
-      bulgariaLayer.style("display", "none");
-      citiesLayer.style("display", "none");
-      renderBulgariaTreeMap(geojson, width, height);
-      return;
-    }
-    clearPopulationTileMap();
-    populationTileLayer.style("display", "none");
     bulgariaLayer.style("display", null);
     bulgariaLayer.interrupt().attr("transform", null);
 
@@ -27406,9 +26561,6 @@ function enterBulgariaConstituencyDetail(constituencyId) {
     bulgariaView = "constituency-detail";
     currentBulgariaConstituencyId = constituencyId;
     appLayout.classList.add("bulgaria-constituency-selected");
-    populationTileLayer.style("display", "none");
-    populationGroupLayer.style("display", "none");
-    clearPopulationTileMap();
     setBackButtonLabel("National Map");
     hideCountryResultsPanel();
     tooltip.style.display = "none";
@@ -27471,8 +26623,6 @@ function enterBulgariaFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "bulgaria";
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   appLayout.classList.add("country-mode");
   appLayout.classList.add("bulgaria-mode");
   appLayout.classList.remove("bulgaria-constituency-selected");
@@ -27915,46 +27065,11 @@ const ISRAEL_CITIES = [
   { fips: "IL-HLN", name: "Holon", lat: 32.01666667, lon: 34.76666667, population: 191829, is_capital: false, cluster_rep: true },
 ];
 
-// Tree Map of the Knesset election's electoral districts: tile area is each
-// district's real total votes once results exist; before that every district
-// is the same size and the caption says so (no counts are invented).
-function renderIsraelTreeMap(geojson, width, height) {
-  const counted = geojson.features.every((f) => {
-    const d = israelDistrictByShapeId(f.id);
-    return d && d.totalVotes > 0;
-  });
-  const units = geojson.features.map((f) => ({
-    id: f.id,
-    name: f.properties.name,
-    weight: counted ? israelDistrictByShapeId(f.id).totalVotes : 1,
-    fillColor: israelDistrictColor(f.id),
-    tooltipHtml: israelDistrictTooltipHtml(f),
-    onClick: () => showIsraelDistrictDetail(israelDistrictAsCountyFeature(f).properties),
-  }));
-  renderGenericTreeMap(
-    units, width, height,
-    counted ? "Tile area: real total votes cast" : "Equal-size tiles; no votes counted yet"
-  );
-  // Track the hovered district in this view too: refreshIsraelView updates a
-  // stationary tooltip when a new batch replaces the tile data underneath it.
-  populationTileLayer.selectAll("g.population-tile")
-    .on("mousemove.israel-live", (event, d) => { hoveredCountyFips = d.data.id; })
-    .on("mouseleave.israel-live", () => { hoveredCountyFips = null; });
-}
-
 function renderIsraelRegions(geojson) {
   const { width, height } = dims();
   svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
   updateZoomExtents(width, height);
   if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-  if (mapType === "TREE") {
-    israelLayer.style("display", "none");
-    citiesLayer.style("display", "none");
-    renderIsraelTreeMap(geojson, width, height);
-    return;
-  }
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   israelLayer.style("display", null);
   israelLayer.interrupt().attr("transform", null);
 
@@ -28009,7 +27124,7 @@ function renderIsraelRegions(geojson) {
   if (!israelCitiesList) {
     // The first draw shows the ten largest; the register's larger list (ingestion/build_israel_cities.py) replaces it as soon as it loads, and the label layer adds names as the map is zoomed.
     fetchIsraelCities().then((list) => {
-      if (list && activeCountryMap === "israel" && mapType !== "TREE") renderCities(list, projection);
+      if (list && activeCountryMap === "israel") renderCities(list, projection);
     });
   }
 }
@@ -28215,10 +27330,6 @@ function refreshIsraelView() {
   if (israelGeojson) {
     lastCountyFeatures = israelGeojson.features.map(israelDistrictAsCountyFeature);
     renderMultiselectSummary();
-    if (mapType === "TREE") {
-      const { width, height } = dims();
-      renderIsraelTreeMap(israelGeojson, width, height);
-    }
     const hovered = israelGeojson.features.find((f) => f.id === hoveredCountyFips);
     if (hovered && tooltip.style.display !== "none") tooltip.innerHTML = israelDistrictTooltipHtml(hovered);
     const detail = document.getElementById("israel-region-detail");
@@ -28263,8 +27374,6 @@ function enterIsraelFromWorld() {
   activeCountryMap = "israel";
   appLayout.classList.add("country-mode");
   appLayout.classList.add("israel-mode");
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
   countyColorMode = "MARGIN";
   document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
   appLayout.classList.remove("peru-mode");
@@ -29510,23 +28619,11 @@ function backToWorldMap() {
     if (topbarDistrictPvi) topbarDistrictPvi.style.display = "none";
     countyLayer.style("display", "none");
     citiesLayer.style("display", "none");
-    // Same real Population View cleanup zoomOutToNational's own tail
-    // does -- see that function's own comment for the gap this closes
-    // (a stale county tile grid left floating on screen otherwise).
-    populationTileLayer.style("display", "none");
-    populationGroupLayer.style("display", "none");
-    clearPopulationTileMap();
     timezoneBoundaryLayer.style("display", "none");
   }
   if (mode === "country") {
     mode = "national";
     activeCountryMap = null;
-    // Same real Tree Map cleanup the US state-mode branch above does --
-    // a stale Denmark/Faroe/Malta tile grid left floating on screen
-    // otherwise (see renderGenericTreeMap's own header comment).
-    populationTileLayer.style("display", "none");
-    populationGroupLayer.style("display", "none");
-    clearPopulationTileMap();
     // Real "top 10 cities + national capital" pins (see PERU_CITIES/
     // COLOMBIA_CITIES/BRAZIL_CITIES/PORTUGAL_CITIES/COSTARICA_CITIES) --
     // shown by each of those five countries' own renderXCountry, hidden
@@ -30870,11 +29967,10 @@ function reportingBarHtml(pctReporting, { tooltip = false } = {}) {
 }
 
 function countyTooltipHtml(props) {
-  const populationLine = mapType === "TREE" || mapType === "POPULATION3D" ? populationTileSizingTooltip(props) : "";
   if (!props.has_results) {
     const estimate = props.votes_left_estimated && props.votes_left != null
       ? `<div class="tooltip-votes-left">~${props.votes_left.toLocaleString("en-US")} votes left (estimated, none counted yet)</div>` : "";
-    return `<strong>${props.name}</strong><br>No results reported for this ${countyNoun(currentStateFips)}${estimate}${populationLine}`;
+    return `<strong>${props.name}</strong><br>No results reported for this ${countyNoun(currentStateFips)}${estimate}`;
   }
   const all = props.candidates || [];
   // No "uncontested" label at county granularity — see formatVoteLine.
@@ -30939,11 +30035,6 @@ function countyTooltipHtml(props) {
   const districtWideNote = props.district_wide_only
     ? `<div class="tooltip-district-wide">District-wide result — county-level breakdown not available</div>`
     : "";
-  // Only surfaced while Tree Map is active -- the real figure this
-  // county's own tile is sized from (see renderPopulationTileMap),
-  // otherwise just extra clutter in the default margin/raw tooltip. A real,
-  // disclosed gap (no CountyVoterRegistration row for this county) reads as
-  // "No registered-voter data sourced," never a fabricated/estimated count.
   // Only ever populated for a Margin Map hypothetical scenario (see
   // margin_scenario_service.py's module docstring) -- this county's own
   // real share of the two levers (additional turnout, converted registered
@@ -30990,7 +30081,7 @@ function countyTooltipHtml(props) {
     }
     marginScenarioLine = `<div class="tooltip-margin-scenario">${parts.join("<br>")}</div>`;
   }
-  return `<strong>${props.name}</strong>${districtWideNote}${rows}${moreLine}${marginLine}${votesLeftLine}${populationLine}${marginScenarioLine}${reportingLine}${expectedVoteCountedLine}`;
+  return `<strong>${props.name}</strong>${districtWideNote}${rows}${moreLine}${marginLine}${votesLeftLine}${marginScenarioLine}${reportingLine}${expectedVoteCountedLine}`;
 }
 
 // Alaska's counties straddle the antimeridian — the Aleutian Islands run
@@ -31220,11 +30311,7 @@ function renderTimezoneBoundary(geojson, projection) {
   const features = geojson.features || [];
   if (mode !== "state" || showingWorld) return;                      // the state view this was fetched for has already been left
   timezoneLineOwner = { mode: "state", key: currentStateFips, host: null };
-  // Tree Map's tile grid has no real geography for this line to sit on top
-  // of (same reasoning as the House statewide overview's own identical
-  // hiding of this layer) -- forced hidden regardless of whether this
-  // state genuinely has a split-timezone boundary.
-  timezoneBoundaryLayer.style("display", features.length && mapType !== "TREE" ? null : "none");
+  timezoneBoundaryLayer.style("display", features.length ? null : "none");
 
   const path = d3.geoPath(projection);
   const paths = timezoneBoundaryLayer.selectAll("path.timezone-boundary-line").data(features);
@@ -31249,14 +30336,14 @@ function renderTimezoneBoundary(geojson, projection) {
 // it. See those functions' own comments on why they now await this promise.
 let cityRequestGeneration = 0;
 function cityViewKey() {
-  return [mode, activeCountryMap, currentStateFips, currentDistrictFips, houseView, currentNationalOfficeType, mapType].join(":");
+  return [mode, activeCountryMap, currentStateFips, currentDistrictFips, houseView, currentNationalOfficeType].join(":");
 }
 function loadCities(fips, projection) {
   const request = ++cityRequestGeneration;
   const view = cityViewKey();
   return fetchStatePlaces(fips, desiredCityLimit("state")).then((places) => {
     if (request === cityRequestGeneration && view === cityViewKey()
-      && mode === "state" && currentStateFips === fips && mapType !== "TREE") {
+      && mode === "state" && currentStateFips === fips) {
       citiesLayer.interrupt().attr('opacity', 1).style('display', null);
       renderCities(places, projection);
     }
@@ -31278,27 +30365,23 @@ function loadDistrictsOverviewCities(fips, projection) {
   const request = ++cityRequestGeneration;
   const view = cityViewKey();
   citiesLayer.interrupt().attr("opacity", 1);
-  if (mapType !== "TREE") citiesLayer.style("display", null);
+  citiesLayer.style("display", null);
   return fetchDistrictsOverviewPlaces(fips, currentNationalOfficeType).then((places) => {
     if (request === cityRequestGeneration && view === cityViewKey()
-      && mode === "state" && currentStateFips === fips && houseView === "districts" && mapType !== "TREE") renderCities(places, projection);
+      && mode === "state" && currentStateFips === fips && houseView === "districts") renderCities(places, projection);
   }).catch(optionalMapOverlayError);
 }
 
 function loadDistrictCities(fips, districtFips, projection) {
   const request = ++cityRequestGeneration;
   const view = cityViewKey();
-  // A city pin's real geographic position has no meaning on top of Tree
-  // Map's tile grid -- same reasoning as updatePopulationViewVisibility's
-  // own hide, which this would otherwise immediately undo (this always
-  // runs right after it, from renderDistrictCounties).
-  if (mapType !== "TREE") citiesLayer.style("display", null);
+  citiesLayer.style("display", null);
   const placesRequest = houseViaAtLarge && !sleg.active
     ? fetchStatePlaces(fips, 10)
     : fetchDistrictPlaces(fips, districtFips, currentNationalOfficeType, sleg.active ? desiredCityLimit("district") : 5);
   return placesRequest.then((places) => {
     if (request === cityRequestGeneration && view === cityViewKey()
-      && mode === "state" && currentStateFips === fips && currentDistrictFips === districtFips && mapType !== "TREE") {
+      && mode === "state" && currentStateFips === fips && currentDistrictFips === districtFips) {
       citiesLayer.interrupt().attr('opacity', 1).style('display', null);
       renderCities(places, projection);
     }
@@ -31494,57 +30577,13 @@ function updateCityMarkers(transform) {
   });
 }
 
-// ---------- Population View (proportional tile grid map) ----------
-//
-// Real county-level registered-voter counts (see CountyVoterRegistration/
-// the existing Voter Registration Map's own endpoint) redrawn as a real
-// proportional tile grid map: every county becomes one rectangular tile,
-// packed into the available space with NO relationship to its true
-// geographic shape or position, sized so its own on-screen AREA is
-// proportional to its real registered-voter count, and labeled with its
-// own name. This is the standard, real "treemap" algorithm (D3's own
-// d3.treemap layout, using the established "squarified" tiling method) --
-// distinct from every prior Population View design this app tried (a
-// Dorling circle cartogram, an Olson non-contiguous cartogram scaling
-// each county's true shape in place, a Dougenik contiguous "rubber sheet"
-// cartogram warping true county borders), all of which kept some real
-// geographic shape; a tile grid map deliberately discards geography
-// entirely in favor of maximally legible, cleanly proportioned rectangles
-// that can each carry a name label directly.
-//
-// Rendered on its own overlay layer (populationTileLayer, a SIBLING of
-// zoomLayer -- see its own declaration comment above) rather than
-// touching the real .county-path elements at all, so every other Shade-by
-// mode's rendering stays completely untouched by Population View's
-// existence.
-//
-// A county with no real sourced registered-voter figure (see
-// CountyVoterRegistration's own disclosed-gap convention -- ~8% of US
-// counties as of this writing) still gets a real, visible tile -- sized
-// as the smallest tile among counties that DO have real data, never a
-// fabricated figure of its own -- and is drawn with a hatch fill plus a
-// "no data" tooltip note instead of its normal choropleth color.
+// ---------- registered voters, by county ----------
+// The height of the 3D Population Map's pillars on U.S. county maps (static/js/population_3d.js), from the same endpoint as the Voter Registration Map.
 const voterRegByFips = {}; // county fips -> real registered_voters (or null if no real data)
 const voterRegFetchedForState = new Set();
 const voterRegAsOf = {}; // state fips -> the date its source gives for those counts
-let populationTreeRequestSeq = 0;
 
-function populationTileWeight(props) {
-  const value = (props.unit_type === "municipality" || props.unit_type === "precinct") ? props.treemap_weight : props.registered_voters;
-  return typeof value === "number" && Number.isFinite(value) && value > 0 ? value : null;
-}
-
-function populationTileSizingTooltip(props) {
-  const weight = populationTileWeight(props);
-  if (props.unit_type === "municipality" || props.unit_type === "precinct") {
-    const label = props.treemap_weight_basis === "votes_reported" ? `votes reported for displayed candidates in this ${props.unit_type === "precinct" ? "contest" : props.treemap_weight_scope || "district"}` : `population (${props.population_year || "year unavailable"}, Census ${props.population_kind === "census_count" ? "count" : "estimate"})`;
-    if (props.treemap_weight === 0) return `<div class="tooltip-population">0 ${label}; minimum-size tile</div>`;
-    return `<div class="tooltip-population">${weight == null ? "Sizing data unavailable; minimum-size tile" : `${weight.toLocaleString("en-US")} ${label}`}</div>`;
-  }
-  return `<div class="tooltip-population">${weight == null ? `No registered-voter data sourced for this ${countyNoun(currentStateFips)}` : `${weight.toLocaleString("en-US")} registered voters`}</div>`;
-}
-
-function ensureVoterRegForCartogram(fips) {
+function ensureVoterRegistration(fips) {
   if (voterRegFetchedForState.has(fips)) return Promise.resolve();
   return fetch(`/api/state/${fips}/voter-registration.geojson?mode=general`)
     .then((r) => r.json())
@@ -31556,19 +30595,11 @@ function ensureVoterRegForCartogram(fips) {
       voterRegFetchedForState.add(fips);
     })
     .catch(() => {
-      // A real fetch failure (network blip) shouldn't wedge Population View
-      // forever -- leave voterRegFetchedForState untouched so the next
-      // render attempt retries instead of silently caching "no data" for
-      // every county in the state.
+      // A network blip leaves the state unfetched, so that the next look tries again rather than remembering "no data".
     });
 }
 
-// Real per-county registered-voter counts merged onto lastCountyFeatures'
-// own properties (Alaska's own district-level turnout fetch -- see
-// attachAlaskaDistrictTurnout -- may have already set this from a more
-// specific, real source; never overwritten here) so countyTooltipHtml's
-// existing rendering can show the same real figure each tile's own size
-// is drawn from, not a second, separately-fetched number.
+// Puts the registered-voter counts on county features (a figure a more specific source already put there is kept).
 function mergeVoterRegIntoFeatures(features) {
   for (const f of features) {
     if (f.properties.unit_type === "municipality" || f.properties.unit_type === "precinct") continue;
@@ -31579,461 +30610,10 @@ function mergeVoterRegIntoFeatures(features) {
   }
 }
 
-// Resolves ANY valid CSS color string (hex, named, rgb()) to its real
-// [r,g,b] triple via the browser's own color parser, rather than
-// re-deriving countyColor's own internal party/margin math a second time
-// here -- getComputedStyle always normalizes a valid color to
-// "rgb(r, g, b)" regardless of the original string's format.
-const _colorParseEl = document.createElement("div");
-_colorParseEl.style.cssText = "position:absolute; opacity:0; pointer-events:none;";
-document.body.appendChild(_colorParseEl);
-function parseCssColorToRgb(colorStr) {
-  _colorParseEl.style.color = colorStr;
-  const m = getComputedStyle(_colorParseEl).color.match(/rgba?\((\d+),\s*(\d+),\s*(\d+)/);
-  return m ? [Number(m[1]), Number(m[2]), Number(m[3])] : [217, 217, 217];
-}
-
-function attachPopulationTileMouseHandlers(selection) {
-  selection
-    .on("mousemove", (event, d) => {
-      hoveredCountyFips = d.data.properties.fips;
-      tooltip.style.display = "block";
-      tooltip.style.left = `${event.pageX + 12}px`;
-      tooltip.style.top = `${event.pageY + 12}px`;
-      tooltip.innerHTML = countyTooltipHtml(d.data.properties);
-    })
-    .on("mouseleave", () => {
-      hoveredCountyFips = null;
-      tooltip.style.display = "none";
-    })
-    .on("click", (event, d) => {
-      if (countySelectMode === "multi") {
-        toggleCountySelection(d.data.properties.fips);
-        return;
-      }
-      showCountyDetail(d.data.properties.fips, d.data.properties.name, d.data.properties);
-    });
-}
-
-// A tile too short for even one line of label text hides its label
-// outright -- the real name is still always available via the same
-// tooltip every other view already uses on hover. Width is no longer a
-// fixed threshold -- see populationTileLabelFits, which measures each
-// county's own real name against its own real tile width instead, so a
-// short name ("Erie") still gets shown in a tile too narrow for a long
-// one ("Miami-Dade") rather than every tile under one blanket cutoff.
-//
-// The height threshold itself is REAL, MEASURED vertical space (not a
-// guessed round number) -- a hidden sample .population-tile-label
-// rendered once at module load (same technique as parseCssColorToRgb's
-// own _colorParseEl below) at the label's own real x=4/y=14/
-// dominant-baseline:hanging position, text "Mg" (a real worst-case
-// ascender+descender pair, same real cap-height/descender combination
-// any actual county name could contain). Confirmed live: the label's
-// own clip-path is sized to exactly the tile's own height, and the real
-// rendered text bottom edge sits well below y=14 itself (~26px for this
-// exact font/size) -- a fixed "16" threshold let a label's own
-// descenders/lower half render past that clip boundary and get cut off
-// for any tile shorter than this real measured value, confirmed live as
-// the exact bug this closes.
-const _populationLabelMeasureSvg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
-_populationLabelMeasureSvg.style.cssText = "position:absolute; opacity:0; pointer-events:none; width:0; height:0; overflow:hidden;";
-document.body.appendChild(_populationLabelMeasureSvg);
-const _populationLabelSampleText = document.createElementNS("http://www.w3.org/2000/svg", "text");
-_populationLabelSampleText.setAttribute("class", "population-tile-label");
-_populationLabelSampleText.setAttribute("x", 4);
-_populationLabelSampleText.setAttribute("y", 14);
-_populationLabelSampleText.style.display = ""; // override the class's own default display:none-when-hidden state, if any, so getBBox reads real dimensions
-_populationLabelSampleText.textContent = "Mg";
-_populationLabelMeasureSvg.appendChild(_populationLabelSampleText);
-const POPULATION_TILE_LABEL_BOTTOM_PAD = 3; // real breathing room below the real measured text bottom
-const POPULATION_TILE_LABEL_MIN_HEIGHT = (() => {
-  const bbox = _populationLabelSampleText.getBBox();
-  return Math.ceil(bbox.y + bbox.height) + POPULATION_TILE_LABEL_BOTTOM_PAD;
-})();
-
-// Real text-measurement canvas (never attached to the page) -- same font
-// as .population-tile-label (see style.css) -- reused across every tile
-// instead of creating a new canvas per call.
-const _populationLabelMeasureCtx = document.createElement("canvas").getContext("2d");
-_populationLabelMeasureCtx.font = "600 11px \"JetBrains Mono\", ui-monospace, \"SF Mono\", Consolas, monospace";
-const POPULATION_TILE_LABEL_PAD = 4; // matches the label's own x=4 inset, same gap kept on the right
-
-// Only a tile wide enough to fit this county's own FULL real name (never
-// a truncated/clipped fragment) at the label's own real font shows a
-// label at all -- a tile too narrow for its own name renders blank
-// instead, per explicit request, rather than a clipped "Presque Isl..."
-// nobody could actually read.
-function populationTileLabelFits(name, tileWidth, tileHeight) {
-  if (tileHeight < POPULATION_TILE_LABEL_MIN_HEIGHT) return false;
-  const textWidth = _populationLabelMeasureCtx.measureText(name).width;
-  return textWidth + POPULATION_TILE_LABEL_PAD * 2 <= tileWidth;
-}
-
-// Deliberately bigger than MAP_PADDING_RATIO (0.05) -- see
-// renderPopulationTileMap's own comment on why Population View keeps a
-// visibly smaller, more contained footprint than the full viewport
-// rather than the thinner margin the geographic map uses.
-const POPULATION_VIEW_PADDING_RATIO = 0.14;
-
-// Population View is one group of tiles ordered by size (see populationGroupKey): the winning party is the tile's colour, never its place in the layout.
-const POPULATION_GROUP_GAP = 4; // real gap between adjacent group regions, so neighboring columns never visually merge into one
-
-function populationGroupKey(feature) {
-  // One unified group for every county, always: the Tree Map is ordered by size (registered voters), largest tile top-left working down to the smallest, whichever party won each county.
-  // It used to split into DEM / REP / OTHER columns by each county's leading party (except on a blanket primary), which grouped tiles by who won instead of by size. The winner shows in the
-  // tile's own fill, nowhere else.
-  return "ALL";
-}
-
-function renderPopulationTileMap(features, width, height) {
-  nationalLayer.style("display", "none");
-  mergeVoterRegIntoFeatures(features);
-
-  // Same inset IDEA the geographic map itself uses (see renderCounties'
-  // own fitStateProjection pad, MAP_PADDING_RATIO) but a deliberately
-  // much larger real margin -- a bare county tile grid reads as cramped/
-  // overwhelming at full size the way a real geographic map (whose own
-  // shapes already vary in visual density) doesn't, so Population View
-  // keeps its own larger POPULATION_VIEW_PADDING_RATIO instead of
-  // reusing the map's own smaller one.
-  const pad = Math.min(width, height) * POPULATION_VIEW_PADDING_RATIO;
-  const paddedWidth = Math.max(0, width - pad * 2);
-  const paddedHeight = Math.max(0, height - pad * 2);
-  tileLayerPad = pad;
-  populationGroupLayer.attr("transform", `translate(${pad},${pad})`);
-
-  const known = features.map((f) => populationTileWeight(f.properties)).filter((n) => n != null);
-  const minKnownVoters = known.length ? Math.min(...known) : 1;
-  const valueOf = (f) => f.properties ? (populationTileWeight(f.properties) ?? minKnownVoters) : 0;
-
-  // Real per-group feature lists (see populationGroupKey) -- only a
-  // group that actually has at least one real county in it gets a
-  // region at all, same "never a fabricated blank placeholder" rule as
-  // everywhere else in this app.
-  const byGroup = { ALL: [], DEM: [], REP: [], OTHER: [] };
-  features.forEach((f) => byGroup[populationGroupKey(f)].push(f));
-  // populationGroupKey returns "ALL" for every feature on a blanket
-  // primary, or always one of DEM/REP/OTHER otherwise -- never a mix --
-  // so this naturally resolves to just ["ALL"] (one unified region) or
-  // just the DEM/REP/OTHER subset actually present, never more than one
-  // of the two shapes at once.
-  const groupOrder = ["ALL", "DEM", "REP", "OTHER"].filter((key) => byGroup[key].length > 0);
-  const groupTotal = (key) => byGroup[key].reduce((sum, f) => sum + valueOf(f), 0);
-  const grandTotal = groupOrder.reduce((sum, key) => sum + groupTotal(key), 0);
-
-  // Real top-level SLICE: each group's own real column width is
-  // proportional to its own real registered-voter total, laid out left
-  // to right in a fixed, predictable DEM / REP / OTHER order (rather
-  // than squarifying the top level too, which could place them
-  // unpredictably and make the same party land in a different spot on
-  // every re-render) -- this is what produces the reference layout's own
-  // clean side-by-side party regions, each one internally squarified by
-  // its own independent d3.treemap() call below.
-  let xCursor = 0;
-  const leaves = [];
-  groupOrder.forEach((key, i) => {
-    const share = grandTotal > 0 ? groupTotal(key) / grandTotal : 1 / groupOrder.length;
-    const gap = i < groupOrder.length - 1 ? POPULATION_GROUP_GAP : 0;
-    const colWidth = Math.max(0, share * paddedWidth - gap);
-    const rect = { x0: xCursor, y0: 0, x1: xCursor + colWidth, y1: paddedHeight };
-    xCursor += colWidth + gap;
-
-    // No header bar / labeled border reserved here anymore (user-
-    // requested removal, 2026-10-06 -- "redundant and very unnecessary"
-    // given the race/party is already shown elsewhere in the sidebar) --
-    // each group's own real tiles now fill its ENTIRE rect, same real
-    // overall Tree Map footprint as before, just with that reclaimed
-    // header/border margin now going to the tiles themselves instead of
-    // sitting empty as chrome.
-    const innerX0 = rect.x0;
-    const innerY0 = rect.y0;
-    const innerWidth = Math.max(0, rect.x1 - rect.x0);
-    const innerHeight = Math.max(0, rect.y1 - rect.y0);
-
-    // d3.hierarchy's own .data on each leaf is the REAL feature object
-    // itself (unmodified) -- so countyColor/countyTooltipHtml/showCountyDetail
-    // all keep working completely unchanged against d.data.properties.
-    // Sorted largest-value-first (descending) before layout -- d3's own
-    // squarify algorithm places children in the order given, so this is
-    // what puts each group's own biggest real county in its top-left
-    // corner, working down to its smallest in the bottom-right, matching
-    // the reference layout instead of an arbitrary/alphabetical order.
-    const groupRoot = d3
-      .hierarchy({ children: byGroup[key] })
-      .sum(valueOf)
-      .sort((a, b) => b.value - a.value);
-    d3.treemap().size([innerWidth, innerHeight]).paddingInner(2).round(true)(groupRoot);
-    groupRoot.leaves().forEach((leaf) => {
-      leaf.x0 += innerX0;
-      leaf.x1 += innerX0;
-      leaf.y0 += innerY0;
-      leaf.y1 += innerY0;
-    });
-    leaves.push(...groupRoot.leaves());
-  });
-
-  const tiles = populationTileLayer.selectAll("g.population-tile").data(leaves, (d) => d.data.properties.fips);
-
-  const entered = tiles.enter().append("g").attr("class", "population-tile");
-  entered.append("clipPath").attr("id", (d) => `population-tile-clip-${d.data.properties.fips}`).append("rect");
-  entered.append("rect").attr("class", "population-tile-fill");
-  entered.append("text").attr("class", "population-tile-label");
-
-  const merged = entered.merge(tiles);
-  attachPopulationTileMouseHandlers(merged);
-
-  merged
-    .classed("no-data-population", (d) => populationTileWeight(d.data.properties) == null)
-    .classed("selected", (d) => selectedCountyFips.has(d.data.properties.fips))
-    .attr("transform", (d) => `translate(${d.x0},${d.y0})`);
-
-  merged
-    .select("clipPath rect")
-    .attr("width", (d) => Math.max(0, d.x1 - d.x0))
-    .attr("height", (d) => Math.max(0, d.y1 - d.y0));
-
-  merged
-    .select("rect.population-tile-fill")
-    .attr("width", (d) => Math.max(0, d.x1 - d.x0))
-    .attr("height", (d) => Math.max(0, d.y1 - d.y0))
-    .attr("fill", (d) => countyColor(d.data));
-
-  merged
-    .select("text.population-tile-label")
-    .attr("clip-path", (d) => `url(#population-tile-clip-${d.data.properties.fips})`)
-    .attr("x", 4)
-    .attr("y", 14)
-    .style("fill", (d) => contrastTextColor(parseCssColorToRgb(countyColor(d.data))))
-    .text((d) => d.data.properties.name);
-
-  tiles.exit().remove();
-  applyTileZoom();
-  renderMultiselectSummary();
-}
-
-// Zoom/pan for every Tree Map (US counties and each country's generic one):
-// the tile layer isn't inside zoomLayer, so the shared d3 zoom transform is
-// applied to it here. Tiles scale with the zoom; their names are re-fitted at
-// the zoomed size and drawn at a constant on-screen font size, so smaller
-// tiles reveal their names as the user zooms in.
-let tileLayerPad = 0;
-function applyTileZoom(t = d3.zoomTransform(svg.node())) {
-  populationTileLayer.attr("transform", `translate(${t.x},${t.y}) scale(${t.k}) translate(${tileLayerPad},${tileLayerPad})`);
-  const k = t.k;
-  populationTileLayer.selectAll("g.population-tile").each(function (d) {
-    const name = d.data.properties ? d.data.properties.name : d.data.name;
-    const label = d3.select(this).select("text.population-tile-label");
-    const fits = populationTileLabelFits(name, (d.x1 - d.x0) * k, (d.y1 - d.y0) * k);
-    label.style("display", fits ? null : "none").style("font-size", `${11 / k}px`).attr("x", 4 / k).attr("y", 14 / k);
-  });
-  populationTileLayer.selectAll("text.generic-tree-caption").style("font-size", `${12 / k}px`);
-}
-
-function clearPopulationTileMap() {
-  populationTreeRequestSeq++;
-  populationTileLayer.selectAll("g.population-tile").remove();
-  populationTileLayer.selectAll("text.generic-tree-caption").remove();
-}
-
-// ---------- generic single-group tree map (international Map Type adapters) ----------
-//
-// Shared by Denmark's/Faroe's/Malta's own national Tree Map view (see each
-// country's own renderXTreeMap wrapper, called from renderXDistricts/
-// renderXRegions) -- see this app's own "Worldwide Geographic Map / Tree
-// Map Selection" plan (improvements.txt, 2026-10-03) for the full design
-// this implements a first pilot of. Deliberately simpler than
-// renderPopulationTileMap's own US-specific DEM/REP/OTHER three-column
-// split: none of these multi-party systems maps onto a two-party split,
-// and the plan's own explicit fallback for "no reliable grouping
-// information" is a single neutral group -- so this is one flat treemap,
-// no group chrome/columns. Reuses populationTileLayer and the exact same
-// .population-tile/-fill/-label CSS classes the US treemap already uses
-// (generic tile styling -- cursor, hover, stroke, label font -- nothing
-// US-specific baked into any of it), and clearPopulationTileMap's
-// existing cleanup, so a stale US-mode tile (or a stale tile from a
-// DIFFERENT country's own last Tree Map visit) never lingers underneath.
-//
-// `units`: [{id, name, weight, fillColor, tooltipHtml, onClick}] -- one
-// per real geographic unit, built by the calling country's own wrapper
-// from data this app already has (never fetched or fabricated here).
-// `weight` must be a real, disclosed existing count; `captionText` must
-// name the exact field backing it (see each wrapper's own comment on
-// which policy tier applies) -- rendered on screen, not just in a code
-// comment, per the plan's own "on-screen sizing caption" requirement.
-function renderGenericTreeMap(units, width, height, captionText) {
-  clearPopulationTileMap();
-  populationGroupLayer.style("display", "none"); // no DEM/REP/OTHER-style column chrome for a single-group layout
-
-  const pad = Math.min(width, height) * POPULATION_VIEW_PADDING_RATIO;
-  const paddedWidth = Math.max(0, width - pad * 2);
-  const paddedHeight = Math.max(0, height - pad * 2);
-  tileLayerPad = pad;
-
-  // Sorted largest-first before layout, same reasoning as
-  // renderPopulationTileMap's own identical sort -- d3's squarify
-  // algorithm places children in the order given, so this is what puts
-  // the biggest real unit in the top-left corner working down to the
-  // smallest, rather than an arbitrary/unstable order across re-renders.
-  const root = d3
-    .hierarchy({ children: units })
-    .sum((d) => d.weight)
-    .sort((a, b) => b.value - a.value);
-  d3.treemap().size([paddedWidth, paddedHeight]).paddingInner(2).round(true)(root);
-
-  const tiles = populationTileLayer.selectAll("g.population-tile").data(root.leaves(), (d) => d.data.id);
-  const entered = tiles.enter().append("g").attr("class", "population-tile");
-  entered.append("clipPath").attr("id", (d) => `generic-tile-clip-${d.data.id}`).append("rect");
-  entered.append("rect").attr("class", "population-tile-fill");
-  entered.append("text").attr("class", "population-tile-label");
-
-  const merged = entered.merge(tiles);
-  merged
-    .attr("transform", (d) => `translate(${d.x0},${d.y0})`)
-    .on("mousemove", (event, d) => {
-      tooltip.style.display = "block";
-      tooltip.style.left = `${event.pageX + 12}px`;
-      tooltip.style.top = `${event.pageY + 12}px`;
-      tooltip.innerHTML = d.data.tooltipHtml;
-    })
-    .on("mouseleave", () => {
-      tooltip.style.display = "none";
-    })
-    .on("click", (event, d) => {
-      if (d.data.onClick) d.data.onClick();
-    });
-
-  merged
-    .select("clipPath rect")
-    .attr("width", (d) => Math.max(0, d.x1 - d.x0))
-    .attr("height", (d) => Math.max(0, d.y1 - d.y0));
-
-  merged
-    .select("rect.population-tile-fill")
-    .attr("width", (d) => Math.max(0, d.x1 - d.x0))
-    .attr("height", (d) => Math.max(0, d.y1 - d.y0))
-    .attr("fill", (d) => d.data.fillColor);
-
-  merged
-    .select("text.population-tile-label")
-    .attr("clip-path", (d) => `url(#generic-tile-clip-${d.data.id})`)
-    .attr("x", 4)
-    .attr("y", 14)
-    .style("fill", (d) => contrastTextColor(parseCssColorToRgb(d.data.fillColor)))
-    .text((d) => d.data.name);
-
-  tiles.exit().remove();
-
-  // Required sizing-metric disclosure (see this function's own header
-  // comment) -- a plain SVG text element above the tiles, consistent with
-  // this view already living entirely inside the SVG rather than a new
-  // HTML/template element.
-  const caption = populationTileLayer.selectAll("text.generic-tree-caption").data([captionText]);
-  caption
-    .enter()
-    .append("text")
-    .attr("class", "generic-tree-caption")
-    .merge(caption)
-    .attr("x", 0)
-    .attr("y", -8)
-    .text((d) => d);
-
-  populationTileLayer.style("display", null);
-  applyTileZoom();
-}
-
-// Shared by every "single-round, departments-shown-directly-nationally"
-// presidential/general-election country -- Peru, Colombia, Portugal,
-// Costa Rica (see this app's own Worldwide Tree Map plan's own grouping
-// of these four). Each stores real round-specific candidate/winner data
-// directly in every department's own GeoJSON feature.properties. Peru's
-// and Colombia's own real candidate lists each end in an "others_pct"
-// bucket never broken into individual real votes (confirmed by reading
-// peru_regions.geojson/colombia_departments.geojson directly), so simply
-// summing the LISTED candidates would UNDERCOUNT the real total -- but a
-// real, complete per-department total exists for both anyway, just not
-// from summing that list: Peru's own round1.total_votes is the English
-// Wikipedia results table's own real, independently-published Turnout
-// figure (confirmed internally consistent against the listed-candidate +
-// blank + invalid sum); Colombia's own round1.total_votes is a real sum
-// of ALL SIX of that table's own real vote columns (Others and Invalid/
-// Blank both carry real counts there, not just a percentage) -- neither
-// is inferred from a bare percentage (this app's own explicit rule still
-// holds; see each real source's own comment on its merge script for how
-// it was confirmed real and complete). `onClickFn` is each country's own
-// existing showXDepartmentDetail -- these countries have no deeper per-
-// department drill-down view to transition into (confirmed:
-// showPeruDepartmentDetail only ever updates the sidebar panel, never the
-// map itself), so a tile click reuses it directly and the Tree Map stays
-// on screen, exactly like clicking a geographic department shape already
-// does.
-// Real total votes across a department/province's own candidate list (Tier
-// 2 weight) -- only genuinely complete where the caller has confirmed there's
-// no hidden "others" bucket undercounting the true total (see each call
-// site's own comment for which rounds qualify).
-function regionalPresidentialDeptVotes(candidates) {
-  return candidates.reduce((sum, c) => sum + (c.votes || 0), 0);
-}
-
-// `weightFn`, when passed, returns each unit's real total votes cast
-// (Tier 2) -- when omitted, every tile falls back to equal size (Tier 3)
-// with an honest caption rather than sizing off an undercounted sum. Every
-// round of every one of these four countries now has a real Tier 2 weight
-// (see each call site's own comment for its own real source).
-function renderRegionalPresidentialTreeMap(features, width, height, colorFn, tooltipFn, onClickFn, weightFn) {
-  const units = features.map((f) => ({
-    id: f.id,
-    name: f.properties.name,
-    weight: weightFn ? weightFn(f.properties) : 1,
-    fillColor: colorFn(f.properties),
-    tooltipHtml: tooltipFn(f.properties),
-    onClick: () => onClickFn(f.properties),
-  }));
-  const captionText = weightFn
-    ? "Tile area: real total votes cast"
-    : "Equal-size tiles; no comparable local counts available";
-  renderGenericTreeMap(units, width, height, captionText);
-}
-
-// Shows (or hides) the Tree Map (the registered-voter tile grid, formerly
-// "Population View"), matching whichever the #map-type-toggle says is
-// active -- called from every place that already re-renders counties on a
-// Shade-by change (see rerenderCurrentCountyView) plus the two real
-// per-view render functions themselves (renderCounties/
-// renderDistrictCounties), so a state/district switch never leaves a stale
-// tile map from the previous view sitting on the new one, AND so a
-// Shade-by click while already in Tree Map mode re-renders the tiles with
-// the new countyColorMode (countyColor is what actually picks each tile's
-// fill -- see renderPopulationTileMap -- mapType only gates whether the
-// tile grid or the normal county map is shown).
-function updatePopulationViewVisibility(features, width, height) {
-  const seq = ++populationTreeRequestSeq;
-  const state = currentStateFips;
-  const subdivision = subdivisionMode;
-  if (mapType === "TREE") {
-    countyLayer.style("display", "none");
-    citiesLayer.style("display", "none"); // a city pin's real geographic position has no meaning on top of a tile grid
-    populationTileLayer.style("display", null);
-    populationGroupLayer.style("display", null);
-    if (features.some((f) => f.properties.unit_type === "municipality" || f.properties.unit_type === "precinct")) {
-      renderPopulationTileMap(features, width, height);
-    } else {
-      ensureVoterRegForCartogram(state).then(() => {
-        if (seq === populationTreeRequestSeq && mapType === "TREE" && currentStateFips === state && subdivisionMode === subdivision) renderPopulationTileMap(features, width, height);
-      });
-    }
-  } else {
-    populationTileLayer.style("display", "none");
-    populationGroupLayer.style("display", "none");
-    clearPopulationTileMap();
-    countyLayer.style("display", null);
-    // loadCities/renderCities deliberately never touch citiesLayer's own
-    // display (see loadCities's own comment) -- restoring it here is what
-    // undoes updatePopulationViewVisibility's own hide above once Population
-    // View is left, since nothing else in a plain re-render would.
-    citiesLayer.style("display", null);
-  }
-  window.Population3D?.sync(features);                  // the 3D Population Map (population_3d.js) lies over the geographic map while chosen
+// Every county and district render ends here: the shapes and their city pins are on screen (the 3D Population Map reads them from the page).
+function showCountyGeography() {
+  countyLayer.style("display", null);
+  citiesLayer.style("display", null);     // loadCities/renderCities never touch the layer's own display
 }
 
 // `fips` defaults to currentStateFips for callers that only ever run once
@@ -32057,7 +30637,7 @@ function renderCounties(geojson, fips = currentStateFips) {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   const { projection, path } = mapProjectionLayout(`counties:${fips}:${subdivisionKind(fips) ? subdivisionKind(fips).toLowerCase() : 'county'}`, geojson.features, `${width}:${height}:${pad}`,
     () => subdivisionProjection(`state:${fips}`, geojson, width, height, pad));
-  updatePopulationViewVisibility(geojson.features, width, height);
+  showCountyGeography();
 
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
 
@@ -32065,6 +30645,7 @@ function renderCounties(geojson, fips = currentStateFips) {
     .enter()
     .append("path")
     .attr("class", "county-path")
+    .attr("data-population-view", "1")      // had a Tree Map: offers the 3D Population Map
     .merge(paths)
     .call(drawBorders, path)
     .attr("fill", countyColor)
@@ -32376,6 +30957,7 @@ function renderVoterRegistrationCounties(geojson, mode = voterRegistrationMode, 
     .enter()
     .append("path")
     .attr("class", "county-path")
+    .attr("data-population-view", null)
     .merge(paths)
     .call(drawBorders, path)
     .attr("fill", colorFor)
@@ -32779,23 +31361,7 @@ function renderEarlyVoteCounties(geojson, mode = earlyVoteMode, fips = currentSt
   earlyVoteHasCountyGender = (geojson.features || []).some((f) => f.properties.gender_cast);
   earlyVoteGreenShare = buildEarlyVoteGreenShare(geojson.features || []);
   const colorFor = earlyVoteColor;
-  // Tree Map: tiles sized by the early ballots cast in each county (the shading follows Shade by, same as the map).
-  if (mapType === "TREE") {
-    countyLayer.style("display", "none");
-    citiesLayer.style("display", "none");
-    populationTileLayer.style("display", null);
-    renderRegionalPresidentialTreeMap(
-      (geojson.features || []).map((f) => ({ id: f.properties.fips, properties: f.properties })),
-      width, height, (props) => earlyVoteColor({ properties: props }), earlyVoteTooltipHtml, () => {}, (props) => (props.cast ? props.cast.total : 0),
-    );
-    populationTileLayer.selectAll("text.generic-tree-caption").text("Tile area: early ballots cast");
-  } else {
-    populationTileLayer.style("display", "none");
-    populationGroupLayer.style("display", "none");
-    clearPopulationTileMap();
-    countyLayer.style("display", null);
-    citiesLayer.style("display", null);
-  }
+  showCountyGeography();
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
 
   const showTooltip = (event, d) => {
@@ -32810,6 +31376,7 @@ function renderEarlyVoteCounties(geojson, mode = earlyVoteMode, fips = currentSt
     .enter()
     .append("path")
     .attr("class", "county-path")
+    .attr("data-population-view", "1")      // had a Tree Map: offers the 3D Population Map
     .merge(paths)
     .call(drawBorders, path)
     .attr("fill", colorFor)
@@ -33085,12 +31652,10 @@ function enterEarlyVoteView(fips, name) {
 
   // A freshly entered state starts on % Margin / Geographic Map, split by party.
   countyColorMode = "MARGIN";
-  mapType = "GEOGRAPHIC";
   earlyVoteView = "party";
   earlyVoteCardProps = null;
   document.querySelectorAll("#early-vote-view-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.evView === "party"));
   document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
 
   appLayout.classList.add("state-mode");
   appLayout.classList.remove("voter-registration-mode");
@@ -33291,6 +31856,7 @@ function renderDemographicCounties(geojson, category = demographicCategory, subc
     .enter()
     .append("path")
     .attr("class", "county-path")
+    .attr("data-population-view", null)
     .merge(paths)
     .call(drawBorders, path)
     .attr("fill", colorFor)
@@ -34527,15 +33093,13 @@ function extendCandidateColorMapFromCounties(geojson) {
 function applySelectedCountyHighlight() {
   countyLayer.selectAll("path.county-path")
     .classed("selected", (d) => selectedCountyFips.has(d.properties.fips));
-  // Alberta's referendum divisions (geographic paths or Tree Map tiles)
+  // Alberta's referendum divisions
   if (appLayout.classList.contains("alberta-referendum-selected")) {
     canadaRidingLayer.selectAll("path.canada-riding-path").classed("selected", (d) => selectedCountyFips.has(d.properties.id));
-    populationTileLayer.selectAll("g.population-tile").classed("selected", (d) => selectedCountyFips.has(d.data.id));
   }
-  // Taiwan's townships and districts inside one county (static/js/taiwan.js), as shapes or Tree Map tiles
+  // Taiwan's townships and districts inside one county (static/js/taiwan.js)
   if (appLayout.classList.contains("taiwan-constituency-selected")) {
     taiwanTownshipLayer.selectAll("path.taiwan-township-path").classed("selected", (d) => selectedCountyFips.has(d.id));
-    populationTileLayer.selectAll("g.population-tile").classed("selected", (d) => selectedCountyFips.has(d.data.id));
   }
   // Peru's own departments share this exact selection mechanism (see
   // renderPeruCountry) -- selectedCountyFips holds a department's real
@@ -36143,14 +34707,6 @@ document.querySelectorAll("#color-mode-toggle button").forEach((btn) => {
   });
 });
 
-// #map-type-toggle shows for a plain US state view and for Denmark's/
-// Faroe's/Malta's own national (undrilled) view -- see each one's own CSS
-// show-rule. Branches the same way rerenderCurrentView's own resize
-// dispatcher does for those three (re-render their already-cached
-// national geojson, which internally branches on mapType -- see
-// renderMaltaDistricts/renderDenmarkDistricts/renderFaroeRegions), and
-// falls back to rerenderCurrentCountyView (whose own cache lookup calls
-// updatePopulationViewVisibility) for the plain US case.
 // "Subdivision by: County | Municipality" -- shown (CSS .has-subdivisions) only on the states /api/subdivisions lists.
 function syncSubdivisionControl(fips) {
   const legislative = typeof sleg !== "undefined" && sleg.active;
@@ -36166,8 +34722,8 @@ function syncSubdivisionControl(fips) {
   if (legislative && sleg.districtId && houseSidebarHintEl) {
     const feature = sleg.geojson?.features.find(f => f.id === sleg.districtId);
     if (feature) houseSidebarHintEl.textContent = shown === "MUNICIPALITY"
-      ? `Viewing ${feature.properties.name}. Tree Map sizes each municipality by reported votes in this race.`
-      : `Viewing ${feature.properties.name}. Tree Map sizes each county piece by its county-wide registered voters (the district's own share is not sourced).`;
+      ? `Viewing ${feature.properties.name} by municipality.`
+      : `Viewing ${feature.properties.name} by county piece.`;
   }
 }
 document.querySelectorAll("#subdivision-toggle button").forEach((btn) => {
@@ -36194,96 +34750,6 @@ fetch("/api/subdivisions")
     if (mode === "state") syncSubdivisionControl(currentStateFips);
   })
   .catch(() => {});
-
-document.querySelectorAll("#map-type-toggle button").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.remove("active"));
-    btn.classList.add("active");
-    mapType = btn.dataset.mapType;
-    if (window.SwingMaps?.active) { window.SwingMaps.setView(mapType); return; }
-    resetZoom();
-    if (mode === "country" && activeCountryMap === "canada" && canadaView === "riding-detail" && currentCanadaProvinceId === "alberta") {
-      if (albertaRidingsGeojson) renderAlbertaRidings(albertaRidingsGeojson);
-    } else if (mode === "country" && activeCountryMap === "malta" && maltaView === "districts") {
-      if (maltaGeojson) renderMaltaDistricts(maltaGeojson);
-    } else if (mode === "country" && activeCountryMap === "denmark" && denmarkView === "districts") {
-      if (denmarkGeojson) renderDenmarkDistricts(denmarkGeojson);
-    } else if (mode === "country" && activeCountryMap === "faroe" && faroeView === "regions") {
-      if (faroeGeojson) renderFaroeRegions(faroeGeojson);
-    } else if (mode === "country" && activeCountryMap === "peru") {
-      if (peruGeojson) renderPeruCountry(peruGeojson);
-    } else if (mode === "country" && activeCountryMap === "colombia") {
-      if (colombiaGeojson) renderColombiaCountry(colombiaGeojson);
-    } else if (mode === "country" && activeCountryMap === "portugal") {
-      if (portugalGeojson) renderPortugalCountry(portugalGeojson);
-    } else if (mode === "country" && activeCountryMap === "costarica") {
-      if (costaRicaGeojson) renderCostaRicaCountry(costaRicaGeojson);
-    } else if (mode === "country" && activeCountryMap === "serbia") {
-      if (serbiaGeojson) renderSerbiaMunicipalities(serbiaGeojson);
-    } else if (mode === "country" && activeCountryMap === "france") {
-      if (franceDepartmentsGeojson) renderFranceDepartments(franceDepartmentsGeojson);
-    } else if (mode === "country" && activeCountryMap === "italy") {
-      if (italyConstituenciesGeojson) renderItalyConstituencies(italyConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "poland") {
-      if (polandConstituenciesGeojson) renderPolandConstituencies(polandConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "slovakia") {
-      if (slovakiaConstituenciesGeojson) renderSlovakiaConstituencies(slovakiaConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "andorra") {
-      if (andorraConstituenciesGeojson) renderAndorraConstituencies(andorraConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "switzerland") {
-      if (switzerlandConstituenciesGeojson) renderSwitzerlandConstituencies(switzerlandConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "slovenia") {
-      if (sloveniaConstituenciesGeojson) renderSloveniaConstituencies(sloveniaConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "estonia") {
-      if (estoniaConstituenciesGeojson) renderEstoniaConstituencies(estoniaConstituenciesGeojson);
-    } else if (mode === "country" && activeCountryMap === "mongolia") {
-      if (mongoliaConstituenciesGeojson) renderMongoliaConstituencies(mongoliaConstituenciesGeojson);
-    } else if (mode === "country" && legislativeEventFor(activeCountryMap)) {
-      if (legislativeGeojson) renderLegislativeUnits(legislativeEventFor(activeCountryMap), legislativeGeojson);
-    } else if (mode === "country" && presidentialEventFor(activeCountryMap)) {
-      if (presidentialGeojson) renderPresidentialUnits(presidentialEventFor(activeCountryMap), presidentialGeojson);
-    } else if (mode === "country" && combinedEventFor(activeCountryMap)) {
-      if (combinedGeojson) renderCombinedUnits(combinedEventFor(activeCountryMap), combinedGeojson);
-    } else if (mode === "country" && nationalShellActive()) {
-      if (nationalShellGeojson) renderNationalShell(nationalShellActive()[0], nationalShellGeojson);
-    } else if (mode === "country" && activeCountryMap === "elsalvador") {
-      renderElsalvadorMap();
-    } else if (mode === "country" && activeCountryMap === "australia") {
-      renderAustralia();
-    } else if (mode === "country" && activeCountryMap === "israel" && israelGeojson) {
-      renderIsraelRegions(israelGeojson);
-    } else if (mode === "country" && activeCountryMap === "brazil") {
-      if (brazilGeojson) renderBrazilStates(brazilGeojson);
-    } else if (mode === "country" && activeCountryMap === "germany" && germanyView === "constituencies" && currentGermanyStateId) {
-      const cached = germanyConstituencyGeojsonCache[currentGermanyStateId];
-      if (cached) renderGermanyConstituencies(cached);
-    } else if (mode === "country" && activeCountryMap === "hungary" && hungaryView === "constituencies") {
-      if (hungaryGeojson) renderHungaryConstituencies(hungaryGeojson);
-    } else if (mode === "country" && activeCountryMap === "thailand" && thailandView === "constituencies") {
-      if (thailandGeojson) renderThailandConstituencies(thailandGeojson);
-    } else if (mode === "country" && activeCountryMap === "nepal" && nepalView === "constituencies") {
-      if (nepalGeojson) renderNepalConstituencies(nepalGeojson);
-    } else if (mode === "country" && activeCountryMap === "barbados" && barbadosView === "constituencies") {
-      if (barbadosGeojson) renderBarbadosConstituencies(barbadosGeojson);
-    } else if (mode === "country" && activeCountryMap === "kazakhstan" && kazakhstanView === "regions") {
-      renderKazakhstanTopMap();
-    } else if (mode === "country" && activeCountryMap === "latvia" && latviaView === "constituency-detail" && currentLatviaConstituencyId) {
-      renderLatviaConstituencyDetail(currentLatviaConstituencyId);
-    } else if (mode === "country" && activeCountryMap === "bulgaria" && bulgariaView === "constituencies") {
-      renderBulgariaTopMap();
-    } else if (mode === "country" && activeCountryMap === "antigua" && antiguaView === "constituencies") {
-      renderAntiguaTopMap();
-    } else if (mode === "country" && activeCountryMap === "japan" && japanGranularity === "CONSTITUENCIES" && japanView === "top") {
-      renderJapanTopMap();
-    } else if (mode === "country" && activeCountryMap === "sweden" && swedenView === "valkretsar") {
-      if (swedenGeojson) renderSwedenValkretsar(swedenGeojson);
-    } else if (mode === "country" && activeCountryMap === "taiwan" && taiwanView === "county") {
-      renderTaiwanTownships();
-    } else {
-      rerenderCurrentCountyView();
-    }
-  });
-});
 
 const nationalOfficeToggleEl = document.getElementById("national-office-toggle");
 // "Election Maps" (Senate/House/Governor), "Data Maps & Tools" (margin
@@ -36692,17 +35158,11 @@ function enterMarginMapView(fips, name) {
   // "Votes Left" isn't offered for Margin Maps (see style.css -- no live
   // vote count to shade by here) -- land on a mode that IS, rather than
   // leaving the toggle showing no active button if it was left active from
-  // a prior view. Tree Map is reset too -- #map-type-toggle lives inside
-  // #county-panel, which margin-map-mode hides outright (no registered-
-  // voter cartogram for a hypothetical scenario), but the underlying
-  // mapType global would otherwise still silently carry over into the next
-  // plain state view entered from here.
+  // a prior view.
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
   }
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
 
   appLayout.classList.add("state-mode");
   appLayout.classList.add("margin-map-mode");
@@ -36979,9 +35439,6 @@ function zoomOutToNational() {
   // already drawn national map and refresh its data independently below.
   countyLayer.interrupt().style("display", "none").attr("opacity", 0);
   citiesLayer.interrupt().style("display", "none").attr("opacity", 0);
-  populationTileLayer.style("display", "none");
-  populationGroupLayer.style("display", "none");
-  clearPopulationTileMap();
   timezoneBoundaryLayer.style("display", "none");
   nationalLayer.interrupt().style("display", null).attr("transform", null);
   nationalLayer.selectAll("path").interrupt().attr("opacity", 1);
@@ -37004,19 +35461,6 @@ function zoomOutToNational() {
     citiesLayer.transition().duration(FADE_DURATION).attr("opacity", 0).on("end", () => {
       if (generation === stateViewGeneration && mode === "national") citiesLayer.style("display", "none");
     });
-    // A real, confirmed gap this closes: Population View (see
-    // updatePopulationViewVisibility) lives on its own two layers,
-    // SIBLINGS of countyLayer rather than children of it, so hiding
-    // countyLayer/citiesLayer above never touched them -- leaving a
-    // stale county tile grid floating on screen over the national map
-    // after backing all the way out of a state that was left in
-    // Population View. clearPopulationTileMap also removes the actual
-    // tile/group elements, not just hides them, so re-entering a state
-    // later doesn't briefly flash the PREVIOUS state's own stale tiles
-    // before the new ones render.
-    populationTileLayer.style("display", "none");
-    populationGroupLayer.style("display", "none");
-    clearPopulationTileMap();
     timezoneBoundaryLayer.style("display", "none");
     nationalLayer.selectAll("path").transition().duration(ZOOM_DURATION).attr("opacity", 1);
     nationalLayer.transition().duration(ZOOM_DURATION).attr("transform", null);
@@ -37160,7 +35604,7 @@ function renderDistrictCounties(geojson, fips = currentStateFips, districtFips =
   const context = sleg.active ? `legislative:${fips}:${sleg.chamber}:${districtFips}` : `district:${fips}:${currentNationalOfficeType}:${districtFips}`;
   const projection = subdivisionProjection(context, geojson, width, height, pad);
   const path = d3.geoPath(projection);
-  updatePopulationViewVisibility(geojson.features, width, height);
+  showCountyGeography();
 
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
 
@@ -37168,6 +35612,7 @@ function renderDistrictCounties(geojson, fips = currentStateFips, districtFips =
     .enter()
     .append("path")
     .attr("class", "county-path")
+    .attr("data-population-view", "1")      // had a Tree Map: offers the 3D Population Map
     .merge(paths)
     .call(drawBorders, path)
     .attr("fill", countyColor)
@@ -37722,7 +36167,7 @@ function enterHouseView(fips, name, districtFipsOverride = null) {
   return fetchDistricts(fips, officeType).then((geojson) => {
     if (!stillCurrent() || (houseView !== null && houseView !== 'districts') || currentDistrictFips) return;
     nationalLayer.style("display", "none");
-    countyLayer.transition().duration(FADE_DURATION).attr("opacity", 1);
+    countyLayer.interrupt().attr("opacity", 1);     // at once: a fade begun here could be cancelled unstarted, leaving an at-large state's map blank
 
     const features = geojson.features || [];
     const overrideMatch = districtFipsOverride

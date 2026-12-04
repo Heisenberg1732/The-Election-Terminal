@@ -230,5 +230,5 @@ def test_alberta_map_controls_are_wired():
     root = Path(__file__).resolve().parents[1]
     js = (root / "app/static/js/map_app.js").read_text(encoding="utf-8")
     css = (root / "app/static/css/style.css").read_text(encoding="utf-8")
-    assert "renderAlbertaTreeMap" in js and "albertaDivisionOutstandingShare" in js and "syncAlbertaMultiselectFeatures" in js
+    assert "renderAlbertaRidings" in js and "albertaDivisionOutstandingShare" in js and "syncAlbertaMultiselectFeatures" in js
     assert "alberta-referendum-selected" in css and 'alberta-referendum-selected #color-mode-toggle [data-mode="VOTES_LEFT"]' in css

@@ -171,7 +171,7 @@ def test_legislative_municipalities_use_district_votes_and_clipped_shapes(client
     p = features[0]['properties']
     assert p['fips'] == NEWARK and p['leading_party'] == 'DEM'
     assert [c['votes'] for c in p['candidates']] == [12, 8]
-    assert p['treemap_weight'] == 20 and p['treemap_weight_basis'] == 'votes_reported'
+    assert not p['population_describes_shape']                       # a clipped portion is not the whole town
     assert shape(polygon).covers(shape(features[0]['geometry']))
     assert client.get(url + '&race_id=1').status_code == 404
     assert client.get(url + '&race_id=999').status_code == 404

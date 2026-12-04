@@ -668,38 +668,6 @@ main { height: 100%; overflow-y: auto; }
    1px white border swallows the Aleutians and the other small islands, so theirs is thinner. */
 .state-path.state-path-inset { stroke-width: 0.3px; }
 .state-path:hover, .county-path:hover { opacity: 0.8; }
-/* Population View's own proportional tile grid map (see
-   populationTileLayer/renderPopulationTileMap in map_app.js) -- a
-   completely separate overlay layer, not a transform on .county-path
-   itself, so it's styled independently here. */
-.population-tile { cursor: pointer; transition: opacity 0.1s ease; }
-.population-tile:hover { opacity: 0.85; }
-.population-tile-fill { stroke: rgba(0, 0, 0, 0.45); stroke-width: 1px; vector-effect: non-scaling-stroke; }
-/* A real county with no sourced registered-voter figure
-   (CountyVoterRegistration's own disclosed gap) still gets a real tile
-   (sized as the smallest among counties that DO have data) but with a
-   hatch pattern instead of its normal choropleth fill, so it reads as
-   "no data," never as "counted as zero population." Same convention (and
-   the same hatch pattern) every prior Population View design used. */
-.population-tile.no-data-population .population-tile-fill { fill: url(#cartogram-no-data-hatch) !important; stroke: rgba(0, 0, 0, 0.3); }
-.population-tile-label {
-  font-size: 11px;
-  font-weight: 600;
-  pointer-events: none;
-  dominant-baseline: hanging;
-}
-/* Required sizing-metric disclosure for a generic (non-US) Tree Map --
-   see map_app.js's renderGenericTreeMap. Sits just above the tile grid
-   (negative y, within populationTileLayer's own padded transform) so it
-   never overlaps a tile. pointer-events: none -- purely informational,
-   never steals a hover/click meant for the tile underneath it. */
-.generic-tree-caption {
-  pointer-events: none;
-  font-size: 12px;
-  font-weight: 600;
-  fill: #555;
-  dominant-baseline: text-after-edge;
-}
 /* World map landing screen -- every country is a plain, non-interactive
    gray shape except the United States (see map_app.js's renderWorld),
    which alone gets the pointer cursor/hover feedback and a real tooltip.
@@ -2606,7 +2574,7 @@ main { height: 100%; overflow-y: auto; }
 .app-layout.country-mode.japan-mode:not(.japan-election-selected) .japan-okinawa-inset { display: block; }
 .app-layout.country-mode.algeria-mode:not(.algeria-election-selected) .algeria-overseas-panel { display: block; }
 /* Brazil's real October 4, 2026 first-round results are already in (see
-   renderBrazilStates' own real per-state shading/Tree Map) -- there's no
+   renderBrazilStates' own real per-state shading) -- there's no
    separate "silhouette vs revealed" map state the way Peru/Colombia have
    before their own first round, just a single click to reveal the
    national summary panel (see the #brazil-office-toggle click handler in
@@ -2800,11 +2768,11 @@ main { height: 100%; overflow-y: auto; }
 .app-layout.country-mode.serbia-mode #serbia-office-toggle { display: flex; }
 .app-layout.country-mode.serbia-mode.serbia-election-selected #serbia-region-detail-panel { display: block; }
 .app-layout.country-mode.serbia-mode.serbia-election-selected #serbia-candidate-list { display: block; }
-/* France -- 2027 presidential election (upcoming: no votes yet, so no shading/Tree Map/multiselect). */
+/* France -- 2027 presidential election (upcoming: no votes yet, so no shading/multiselect). */
 .app-layout.country-mode.france-mode #france-office-toggle { display: flex; }
 .app-layout.country-mode.france-mode.france-election-selected #france-region-detail-panel { display: block; }
 .app-layout.country-mode.france-mode.france-election-selected #france-candidate-list { display: block; }
-/* Italy -- next general election (upcoming: no votes yet, so no shading/Tree Map/multiselect). */
+/* Italy -- next general election (upcoming: no votes yet, so no shading/multiselect). */
 .app-layout.country-mode.italy-mode #italy-office-toggle { display: flex; }
 .app-layout.country-mode.italy-mode.italy-election-selected #italy-constituency-detail-panel { display: block; }
 .app-layout.country-mode.italy-mode.italy-election-selected #italy-candidate-list { display: block; }
@@ -2885,7 +2853,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 #combined-round-toggle button:disabled { opacity: 0.45; cursor: not-allowed; }
 #presidential-round-toggle button:disabled { opacity: 0.45; cursor: not-allowed; }
 .presidential-timeline { margin: 0.2rem 0 0.4rem 1.1rem; padding: 0; }
-/* El Salvador -- 2027 presidential + legislative elections (upcoming: no votes yet, so no shading/Tree Map/multiselect). */
+/* El Salvador -- 2027 presidential + legislative elections (upcoming: no votes yet, so no shading/multiselect). */
 .app-layout.country-mode.elsalvador-mode #elsalvador-office-toggle { display: flex; }
 .app-layout.country-mode.elsalvador-mode.elsalvador-election-selected #elsalvador-department-detail-panel { display: block; }
 .app-layout.country-mode.elsalvador-mode.elsalvador-election-selected #elsalvador-candidate-list { display: block; }
@@ -2936,9 +2904,8 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .app-layout.country-mode.taiwan-mode.taiwan-election-selected #taiwan-candidate-list { display: block; }
 .taiwan-office { font-size: 0.75rem; color: #666; margin: -0.2rem 0 0.4rem; }
 .taiwan-badges { white-space: nowrap; }                 /* "WINNER" and "+FLIP" stay together */
-/* Inside one county: its townships can be multiselected, and drawn as a map or a Tree Map. */
-.app-layout.country-mode.taiwan-mode.taiwan-constituency-selected #county-select-mode-toggle,
-.app-layout.country-mode.taiwan-mode.taiwan-constituency-selected #map-type-toggle { display: flex; }
+/* Inside one county: its townships can be multiselected. */
+.app-layout.country-mode.taiwan-mode.taiwan-constituency-selected #county-select-mode-toggle { display: flex; }
 .app-layout.country-mode.taiwan-mode.taiwan-constituency-selected #county-select-mode-hotkeys { display: block; }
 /* Spain: Shade by (Party Strength / Flat / Votes Left), and the constituency card. */
 .app-layout.country-mode.spain-mode.spain-election-selected .color-mode-toggle { display: flex; }
@@ -2998,9 +2965,8 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .app-layout.country-mode.iceland-mode.iceland-election-selected #county-select-mode-toggle,
 .app-layout.country-mode.sweden-mode.sweden-constituency-selected #county-select-mode-toggle,
 .app-layout.country-mode.israel-mode.israel-election-selected #county-select-mode-toggle { display: flex; }
-/* Israel: Shade by (% Margin / Raw / Votes Left) and Map Type (Tree Map), like any other election map with divisions to shade and tile. */
-.app-layout.country-mode.israel-mode.israel-election-selected .color-mode-toggle,
-.app-layout.country-mode.israel-mode.israel-election-selected #map-type-toggle { display: flex; }
+/* Israel: Shade by (% Margin / Raw / Votes Left), like any other election map with divisions to shade. */
+.app-layout.country-mode.israel-mode.israel-election-selected .color-mode-toggle { display: flex; }
 .app-layout.country-mode.israel-mode.israel-election-selected #color-mode-toggle [data-mode="VOTES_LEFT"] { display: inline-block; }
 /* New Zealand: Shade by (Candidate Strength / Flat / Votes Left) on the electorate map; votes left is the share of an electorate's voting places still to report. */
 .app-layout.country-mode.nz-mode .color-mode-toggle { display: flex; }
@@ -3025,38 +2991,6 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .app-layout.country-mode.iceland-mode.iceland-election-selected #county-select-mode-hotkeys,
 .app-layout.country-mode.sweden-mode.sweden-constituency-selected #county-select-mode-hotkeys,
 .app-layout.country-mode.israel-mode.israel-election-selected #county-select-mode-hotkeys { display: block; }
-/* Map Type (Geographic Map / Tree Map) is a US-state feature, PLUS every
-   international election whose own render function now actually supports
-   it (see this app's own Worldwide Tree Map plan, improvements.txt, and
-   each renderXCountry/renderXDistricts' own mapType branch in map_app.js).
-   Deliberately still narrower than #county-select-mode-toggle's own much
-   broader country-mode visibility list just above: only a country listed
-   here has a tree-map renderer at all; everywhere else the toggle would
-   be visible but inert. Scoped to each country's own national, undrilled
-   view (:not(...-selected)) wherever that country ALSO has a deeper
-   single-unit detail view with no sub-units of its own to tile -- same
-   reasoning as #county-select-mode-toggle's own opposite-direction
-   scoping just above (that one shows only ONCE drilled in; this one shows
-   only BEFORE that). A single-level country (Peru/Colombia/Portugal/
-   Costa Rica/Brazil -- no deeper drill view that changes the map itself,
-   just a sidebar update) needs no :not() exclusion at all. */
-.app-layout.state-mode #map-type-toggle,
-.app-layout.country-mode.peru-mode.peru-race-selected #map-type-toggle,
-.app-layout.country-mode.colombia-mode.colombia-race-selected #map-type-toggle,
-.app-layout.country-mode.portugal-mode.portugal-race-selected #map-type-toggle,
-.app-layout.country-mode.costarica-mode.costarica-race-selected #map-type-toggle,
-.app-layout.country-mode.australia-mode.australia-election-selected #map-type-toggle,
-.app-layout.country-mode.serbia-mode.serbia-election-selected #map-type-toggle,
-.app-layout.country-mode.brazil-mode.brazil-race-selected #map-type-toggle,
-.app-layout.country-mode.bulgaria-mode.bulgaria-president:not(.bulgaria-constituency-selected) #map-type-toggle,
-/* Japan has two real, parallel ballot granularities (constituencies vs.
-   PR blocks, see #japan-map-toggle/japanGranularity) sharing the same
-   .japan-election-selected flag -- Tree Map only covers constituencies
-   (see renderJapanConstituencyTreeMap), so this also requires the
-   .japan-constituencies-granularity class, or the toggle would show
-   while inert on the PR-block view too. */
-/* Tree Map is not offered on any national parliamentary map; Latvia offers it inside a constituency (one tile per municipality). */
-.app-layout.country-mode.latvia-mode.latvia-constituency-selected #map-type-toggle { display: flex; }
 /* No live vote count to draw down for Peru (unlike a US race that's still
    being counted -- see renderPeruCountry), so "Votes Left" isn't a
    meaningful shade-by option for it. */
@@ -3080,10 +3014,9 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .app-layout.country-mode.alberta-referendum-selected #color-mode-toggle [data-mode="VOTES_LEFT"] {
   display: inline-block;
 }
-/* Alberta's referendum: Shade by, Map Selection Mode and Map Type, like any other election map with divisions to select and tile. */
+/* Alberta's referendum: Shade by and Map Selection Mode, like any other election map with divisions to select. */
 .app-layout.country-mode.canada-mode.alberta-referendum-selected .color-mode-toggle,
-.app-layout.country-mode.canada-mode.alberta-referendum-selected #county-select-mode-toggle,
-.app-layout.country-mode.canada-mode.alberta-referendum-selected #map-type-toggle { display: flex; }
+.app-layout.country-mode.canada-mode.alberta-referendum-selected #county-select-mode-toggle { display: flex; }
 .app-layout.country-mode.canada-mode.alberta-referendum-selected #county-select-mode-hotkeys { display: block; }
 /* Margin Maps model a historical/hypothetical scenario (see
    ingestion/compute_margin_scenarios.py), never a live vote count --
@@ -3534,8 +3467,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .russia-subject-path.selected,
 .sweden-precinct-path.selected,
 .taiwan-township-path.selected,
-.nz-electorate-path.selected,
-.population-tile.selected .population-tile-fill {
+.nz-electorate-path.selected {
   stroke: #1a1a2e;
   stroke-width: 3.5px;
   filter: drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1.5px #fff);
@@ -3874,15 +3806,32 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 }
 .county-select-mode-toggle button.active { background: #1a1a2e; color: #fff; border-color: #1a1a2e; }
 
-/* "3D Population Map" (population_3d.js): a third Map Type, offered where the page has .has-population3d (Texas statewide races). Its element covers the flat map and lies
-   under the zoom buttons, keys and drawing tools. */
+/* "Map Type: Geographic Map | 3D Population Map" (population_3d.js): the switch shows exactly where it showed when the second choice was the Tree Map. */
 #map-type-toggle { flex-wrap: wrap; }
 .app-layout:not(.has-population3d) #map-type-toggle [data-map-type="POPULATION3D"] { display: none; }
+.app-layout.state-mode #map-type-toggle,
+.app-layout.country-mode.taiwan-mode.taiwan-constituency-selected #map-type-toggle,
+.app-layout.country-mode.israel-mode.israel-election-selected #map-type-toggle,
+.app-layout.country-mode.peru-mode.peru-race-selected #map-type-toggle,
+.app-layout.country-mode.colombia-mode.colombia-race-selected #map-type-toggle,
+.app-layout.country-mode.portugal-mode.portugal-race-selected #map-type-toggle,
+.app-layout.country-mode.costarica-mode.costarica-race-selected #map-type-toggle,
+.app-layout.country-mode.australia-mode.australia-election-selected #map-type-toggle,
+.app-layout.country-mode.serbia-mode.serbia-election-selected #map-type-toggle,
+.app-layout.country-mode.brazil-mode.brazil-race-selected #map-type-toggle,
+.app-layout.country-mode.bulgaria-mode.bulgaria-president:not(.bulgaria-constituency-selected) #map-type-toggle,
+.app-layout.country-mode.latvia-mode.latvia-constituency-selected #map-type-toggle,
+.app-layout.country-mode.canada-mode.alberta-referendum-selected #map-type-toggle { display: flex; }
+.app-layout.state-mode:not(.has-population3d) #map-type-toggle { display: none; }         /* a state view that never had a Tree Map: no switch at all */
 .population3d-host { position: absolute; inset: 0; z-index: 5; overflow: hidden; background: #eef1f5; touch-action: none; }
 .population3d-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
 .population3d-canvas:active { cursor: grabbing; }
-.population3d-note { position: absolute; left: 0.8rem; bottom: 0.6rem; max-width: min(17rem, 40%); font-size: 0.72rem; line-height: 1.4; color: #4a5160; pointer-events: none; }
+.population3d-note { position: absolute; top: 0.5rem; left: 50%; transform: translateX(-50%); width: max-content; max-width: min(30rem, 52%); padding: 0.25rem 0.55rem;
+  border-radius: 4px; background: rgba(255, 255, 255, 0.86); text-align: center; font-size: 0.68rem; line-height: 1.4; color: #4a5160; pointer-events: none; }
+.swing-map-mode .population3d-note { top: 5.2rem; }                                          /* the Swing Map's own bar takes the top */
 #map:has(> .population3d-host) > svg.app-svg { visibility: hidden; }
+/* Overseas and island insets are part of the model; their flat frames step aside. */
+#map:has(> .population3d-host) #map-widget-layer :is(.japan-okinawa-inset, .spain-overseas-panel, .denmark-overseas-panel, .algeria-overseas-panel) { visibility: hidden; }
 
 /* "Subdivision by: County | Municipality" -- offered only on NJ, PA, IL, NY, MI and AR (JS sets .has-subdivisions from /api/subdivisions) and only on a U.S. state map. */
 #subdivision-toggle { display: none; flex-wrap: wrap; }

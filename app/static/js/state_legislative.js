@@ -658,7 +658,7 @@ function slegSelectDistrict(id, { push = true, raceId = null } = {}) {
   districtListEl.innerHTML = "";
   if (houseSidebarHintEl) {
     houseSidebarHintEl.style.display = "";
-    houseSidebarHintEl.textContent = `Viewing ${feature.properties.name}. Tree Map sizes each county piece by its county-wide registered voters (the district's own share is not sourced).`;
+    houseSidebarHintEl.textContent = `Viewing ${feature.properties.name}.`;
   }
   const toggle = document.getElementById("house-election-type-toggle");
   if (toggle) {
@@ -721,7 +721,7 @@ function slegSelectFirstRace(raceId = null) {
 // Multi-member districts say how many seats the contests fill (the top finishers ALL advance / win).
 function slegNoteSeats(seats, districtName) {
   if (seats > 1 && houseSidebarHintEl) {
-    houseSidebarHintEl.textContent = `Viewing ${districtName} — elects ${seats} members: in a primary the top ${seats} advance, in the general all ${seats} win. Tree Map sizes each county piece by its county-wide registered voters (the district's own share is not sourced).`;
+    houseSidebarHintEl.textContent = `Viewing ${districtName} — elects ${seats} members: in a primary the top ${seats} advance, in the general all ${seats} win.`;
   }
 }
 

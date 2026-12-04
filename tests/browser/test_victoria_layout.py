@@ -42,12 +42,12 @@ def test_victoria_has_a_compact_summary_and_keeps_map_controls_and_live_results(
         assert detail.locator("h4").inner_text()
         assert "No votes counted yet" in detail.inner_text()
         assert detail.locator(".candidate-row").count() == 0
-        page.locator('#map-type-toggle button[data-map-type="TREE"]').click()
-        page.wait_for_function('mapType==="TREE" && populationTileLayer.selectAll("rect").size()>50')
+        page.locator('#map-type-toggle button[data-map-type="POPULATION3D"]').click()
+        page.wait_for_function('Object.keys(JSON.parse(document.getElementById("population3d")?.getAttribute("data-scene")||"{}").units||{}).length===88', timeout=60000)
         page.locator('#color-mode-toggle button[data-mode="RAW"]').click()
         assert page.evaluate('countyColorMode==="RAW"')
         page.locator('#map-type-toggle button[data-map-type="GEOGRAPHIC"]').click()
-        page.wait_for_function('mapType==="GEOGRAPHIC" && getComputedStyle(australiaLayer.node()).display!=="none"')
+        page.wait_for_function('!document.getElementById("population3d") && getComputedStyle(australiaLayer.node()).display!=="none"')
 
         # Browser-only snapshots exercise later count stages with the existing
         # sourced baseline. Production data files are never written by this test.

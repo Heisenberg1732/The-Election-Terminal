@@ -85,50 +85,58 @@ def enter_israel(page):
     page.evaluate('window.motionCalls=[]')
 
 
-def test_shading_interpolates_on_geography_and_recreated_treemap_tiles(browser_page):
+def pillars(page):
+    """How many areas the 3D Population Map is standing up (0: the flat map is showing)."""
+    return page.evaluate('Object.keys(JSON.parse(document.getElementById("population3d")?.getAttribute("data-scene") || "{}").units || {}).length')
+
+
+def map_type(page, value):
+    page.locator(f'#map-type-toggle button[data-map-type="{value}"]').click()
+
+
+def wait_for_pillars(page, least=1):
+    page.wait_for_function('n => Object.keys(JSON.parse(document.getElementById("population3d")?.getAttribute("data-scene") || "{}").units || {}).length >= n',
+                           arg=least, timeout=60000)
+
+
+def test_shading_interpolates_on_geography(browser_page):
     page = browser_page
     enter_israel(page)
-    for view in ('GEOGRAPHIC', 'TREE'):
-        if view == 'TREE':
-            page.locator('#map-type-toggle button[data-map-type="TREE"]').click()
-            page.wait_for_timeout(650)
-        selector = 'path.israel-region-path' if view == 'GEOGRAPHIC' else 'rect.population-tile-fill'
-        for mode in ('RAW', 'VOTES_LEFT', 'MARGIN'):
-            page.evaluate('window.motionCalls=[]')
-            page.locator(f'#color-mode-toggle button[data-mode="{mode}"]').click()
-            page.wait_for_function("motionCalls.some(c=>c.frames[0].fill)")
-            assert page.evaluate('motionCalls.filter(c=>c.frames[0].fill).every(c=>c.options.duration===600)')
-            page.wait_for_timeout(750)
-            assert page.evaluate('''selector => [...document.querySelectorAll(selector)].every(el =>
-              d3.color(getComputedStyle(el).fill).formatHex()===d3.color(el.getAttribute('fill')).formatHex())''', selector)
+    selector = 'path.israel-region-path'
+    for mode in ('RAW', 'VOTES_LEFT', 'MARGIN'):
+        page.evaluate('window.motionCalls=[]')
+        page.locator(f'#color-mode-toggle button[data-mode="{mode}"]').click()
+        page.wait_for_function("motionCalls.some(c=>c.frames[0].fill)")
+        assert page.evaluate('motionCalls.filter(c=>c.frames[0].fill).every(c=>c.options.duration===600)')
+        page.wait_for_timeout(750)
+        assert page.evaluate('''selector => [...document.querySelectorAll(selector)].every(el =>
+          d3.color(getComputedStyle(el).fill).formatHex()===d3.color(el.getAttribute('fill')).formatHex())''', selector)
     assert not page.errors
 
 
-def test_map_switch_crossfades_both_directions_and_rapid_clicks_leave_no_overlay(browser_page):
+def test_map_type_switch_keeps_the_detail_card_and_rapid_clicks_settle(browser_page):
     page = browser_page
     enter_israel(page)
-    # Keep a real detail card open; transitions must not replace its contents.
+    # Keep a real detail card open; switching the map type must not replace its contents.
     page.locator('path.israel-region-path').first.dispatch_event('click')
     selected = page.locator('#israel-region-detail').get_attribute('data-israel-district-id')
-    for view in ('TREE', 'GEOGRAPHIC'):
-        page.locator(f'#map-type-toggle button[data-map-type="{view}"]').click()
-        assert page.locator('svg.map-view-ghost').count() == 1
-        assert page.evaluate("document.querySelector('#map .map-view-ghost')===null")
-        assert page.locator('svg.map-view-ghost').get_attribute('aria-hidden') == 'true'
-        assert page.evaluate("getComputedStyle(document.querySelector('.map-view-ghost')).pointerEvents==='none'")
-        assert page.locator('#israel-region-detail').get_attribute('data-israel-district-id') == selected
-        page.wait_for_timeout(650)
-        assert page.locator('.map-view-ghost').count() == 0
+    areas = page.locator('path.israel-region-path').count()
+    map_type(page, 'POPULATION3D')
+    wait_for_pillars(page, areas)
+    assert page.locator('#israel-region-detail').get_attribute('data-israel-district-id') == selected
+    map_type(page, 'GEOGRAPHIC')
+    assert pillars(page) == 0
     page.evaluate('''() => {
-      for(const view of ['TREE','GEOGRAPHIC','TREE','GEOGRAPHIC','TREE'])
+      for(const view of ['POPULATION3D','GEOGRAPHIC','POPULATION3D','GEOGRAPHIC','POPULATION3D'])
         document.querySelector(`#map-type-toggle button[data-map-type="${view}"]`).click();
       for(const mode of ['RAW','VOTES_LEFT','MARGIN'])
         document.querySelector(`#color-mode-toggle button[data-mode="${mode}"]`).click();
     }''')
+    wait_for_pillars(page, areas)
     page.wait_for_timeout(1400)
-    assert page.evaluate("mapType==='TREE' && countyColorMode==='MARGIN'")
+    assert page.evaluate("Population3D.chosen && countyColorMode==='MARGIN'")
+    assert page.locator('#population3d').count() == 1
     assert page.locator('.map-view-ghost').count() == 0
-    assert page.locator('rect.population-tile-fill').count() > 0
     assert page.evaluate("document.querySelectorAll('[id^=map-transition-]').length===0")
     assert not page.errors
 
@@ -138,25 +146,24 @@ def test_reduced_motion_applies_controls_without_animation(browser_page):
     enter_israel(page)
     page.emulate_media(reduced_motion='reduce')
     page.locator('#color-mode-toggle button[data-mode="RAW"]').click()
-    page.locator('#map-type-toggle button[data-map-type="TREE"]').click()
-    page.wait_for_timeout(100)
-    assert page.evaluate("mapType==='TREE' && countyColorMode==='RAW'")
+    map_type(page, 'POPULATION3D')
+    wait_for_pillars(page)
+    assert page.evaluate("Population3D.chosen && countyColorMode==='RAW'")
     assert page.evaluate('motionCalls.length===0')
     assert page.locator('.map-view-ghost').count() == 0
     assert not page.errors
 
 
-def test_shared_controls_animate_a_second_country_without_country_specific_hooks(browser_page):
+def test_second_country_stands_up_in_3d(browser_page):
     page = browser_page
     page.evaluate('enterPeruFromWorld()')
     page.locator('#peru-office-toggle button[data-office="PRESIDENT"]').click()
     page.locator('.peru-layer path').first.wait_for(state='visible', timeout=30000)
     page.wait_for_timeout(600)
-    page.locator('#map-type-toggle button[data-map-type="TREE"]').click()
-    assert page.locator('.map-view-ghost').count() == 1
-    page.wait_for_timeout(650)
-    assert page.locator('rect.population-tile-fill').count() > 0
-    assert page.evaluate("mapType==='TREE'")
+    map_type(page, 'POPULATION3D')
+    wait_for_pillars(page, 20)
+    page.evaluate('backToWorldMap()')
+    page.wait_for_function('!document.getElementById("population3d") && !Population3D.chosen')
     assert not page.errors
 
 
@@ -174,15 +181,14 @@ def test_us_state_switch_preserves_fullscreen_and_pen_canvas(browser_page):
     page.wait_for_function('!!document.fullscreenElement')
     page.wait_for_timeout(250)  # native fullscreen resize cancels old animation snapshots
     page.evaluate('window.savedPenCanvas=document.getElementById("pen-canvas"); window.savedMapSvg=svg.node()')
-    page.locator('#map-type-toggle button[data-map-type="TREE"]').click()
-    assert page.locator('.map-view-ghost').count() == 1
-    page.wait_for_timeout(650)
-    assert page.evaluate("mapType==='TREE' && !!document.fullscreenElement")
+    map_type(page, 'POPULATION3D')
+    wait_for_pillars(page, 83)
+    assert page.evaluate("!!document.fullscreenElement")
     assert page.evaluate('document.getElementById("pen-canvas")===savedPenCanvas && svg.node()===savedMapSvg')
-    assert page.locator('rect.population-tile-fill').count() > 0
     page.evaluate('switchStateOfficeType("GOVERNOR")')
     page.wait_for_function("currentOfficeType==='GOVERNOR'")
     page.wait_for_timeout(900)
+    wait_for_pillars(page, 83)
     assert page.locator('.map-view-ghost').count() == 0
     assert page.evaluate('document.getElementById("pen-canvas")===savedPenCanvas && svg.node()===savedMapSvg && !!document.fullscreenElement')
     assert not page.errors

@@ -154,7 +154,7 @@ def valid_assistant_action(action):
     control,value=action.get('control'),action.get('value')
     if control=='zoom':return value in ('in','out','reset')
     if control=='shade':return value in ('MARGIN','RAW','VOTES_LEFT')
-    if control=='map_type':return value in ('TREE','GEOGRAPHIC')
+    if control=='map_type':return value in ('POPULATION3D','GEOGRAPHIC')
     if control=='back':return value is None
     return control=='visible_button' and isinstance(value,str) and 0<len(value)<=120
 

@@ -137,9 +137,10 @@
         if (!["RAW","MARGIN","VOTES_LEFT"].includes(action.value)) return false;
         return click(`#color-mode-toggle button[data-mode="${action.value}"]`);
       case "map_type":
-        if (!["GEOGRAPHIC","TREE"].includes(action.value)) return false;
-        if (window.SwingMaps?.active) return window.SwingMaps.setView(action.value);
-        return click(`#map-type-toggle button[data-map-type="${action.value}"]`);
+        if (!["GEOGRAPHIC","POPULATION3D"].includes(action.value)) return false;
+        // asked of the 3D map itself: its buttons sit in the right sidebar on some maps and in the Tools box on others
+        if (!document.querySelector(".app-layout.has-population3d")) throw new Error("That control is not available in the current view.");
+        window.Population3D.choose(action.value === "POPULATION3D"); return true;
       default: return false;
     }
   }

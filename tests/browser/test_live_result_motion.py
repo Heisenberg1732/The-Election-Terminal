@@ -330,7 +330,7 @@ def test_party_only_israeli_districts_work_through_click_hover_multiselect_ties_
             districtCoverage: { assignedShare: 0.86, source: 'official CEC export, manually imported', asOf: '2026-10-28T01:00:00Z' }, blocColors: {}, blocLabels: {} };
           countyColorMode = 'RAW';
           document.body.insertAdjacentHTML('beforeend', '<div id="israel-region-detail"></div>');
-          const feature = israelDistrictAsCountyFeature(a);                              // the multiselect / treemap adapter: must not read votesByBloc
+          const feature = israelDistrictAsCountyFeature(a);                              // the multiselect adapter: must not read votesByBloc
           showIsraelDistrictDetail({ fips: a.id, name: 'District A' });
           return { colors: [israelDistrictColor(a.id), israelDistrictColor(b.id), israelDistrictColor(c.id)], candidates: feature.properties.candidates.map((x) => x.name), has: feature.properties.has_results,
             tie: israelDistrictTooltipHtml({ id: b.id, properties: { name: 'B' } }), detail: document.getElementById('israel-region-detail').innerText, noResults: israelDistrictAsCountyFeature(c).properties.has_results };

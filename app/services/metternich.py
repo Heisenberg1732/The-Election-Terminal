@@ -24,7 +24,7 @@ DATA = Path(__file__).resolve().parents[1] / "static/data"
 WAKE_PREFIX = r"^\s*(?:(?:hey|hello|ok(?:ay)?)[\s,]+)?(?:m[ae]tt?[\s-]*er[\s-]*ni(?:ch|ck|c|k)|assistant)\b[\s,.:;!?-]*"
 HELP = (
     "I can open election results, polls, poll grades, country maps, state legislative districts, "
-    "early voting, registration and margin maps. I can also change map shading, switch to a treemap, "
+    "early voting, registration and margin maps. I can also change map shading, switch to the 3D population map, "
     "zoom, open the calendar and operate visible buttons. Try: show the 2026 Senate results for South Carolina."
     " I can also answer general questions and discuss previous results after you connect your Anthropic API account."
 )
@@ -203,7 +203,7 @@ def resolve(text: str, db: Session, *, year=2026, state_fips=None, office_type=N
         (r"\bzoom in\b", "zoom", "in"),
         (r"\bzoom out\b", "zoom", "out"),
         (r"\breset (?:the )?(?:zoom|view)\b", "zoom", "reset"),
-        (r"\b(?:tree ?map)\b", "map_type", "TREE"),
+        (r"\b(?:3 ?d|three[ -]?d(?:imensional)?)(?: population)? map\b|\bpopulation map\b", "map_type", "POPULATION3D"),
         (r"\bgeographic(?:al)? map\b", "map_type", "GEOGRAPHIC"),
         (r"\b(?:shade|colour|color)(?: (?:it|the map))? (?:by )?(?:flat|solid)\b", "shade", "RAW"),
         (r"\b(?:shade|colour|color).*votes (?:left|remaining)\b", "shade", "VOTES_LEFT"),

@@ -61,22 +61,21 @@ def test_map_uses_municipal_population_without_labelling_it_registration(client,
     monkeypatch.setattr(municipal_service, "population", lambda state: {"year": 2025, "sourceUrl": "https://www2.census.gov/", "units": {NEWARK: {"population": 300000, "year": 2025}}})
     features = client.get("/api/state/34/municipalities.geojson").json()["features"]
     p = next(f["properties"] for f in features if f["properties"]["fips"] == NEWARK)
-    assert p["treemap_weight"] == 300000 and p["treemap_weight_basis"] == "population"
+    assert p["population_estimate"] == 300000 and p["population_describes_shape"]
     assert p["population_year"] == 2025 and p["unit_type"] == "municipality"
     assert "registered_voters" not in p and not p["has_results"]
     missing = next(f["properties"] for f in features if f["properties"]["fips"] == MONTCLAIR)
-    assert missing["treemap_weight"] is None
+    assert missing["population_estimate"] is None
 
 
-def test_house_portions_use_actual_district_votes_not_whole_town_population(client, db, monkeypatch):
+def test_house_portions_do_not_claim_the_whole_town_population(client, db, monkeypatch):
     loader.load_rows(db, both(NEWARK, alpha=600, beta=400))
     monkeypatch.setattr(municipal_service, "population", lambda state: {"year": 2025, "units": {NEWARK: {"population": 300000}}})
     original = municipal_service.geometry("34")
     monkeypatch.setattr(municipal_service, "geometry", lambda fips, district=None: original)
     data = client.get("/api/state/34/municipalities.geojson?race_id=1&district=3401").json()
     p = next(f["properties"] for f in data["features"] if f["properties"]["fips"] == NEWARK)
-    assert p["treemap_weight"] == 1000 and p["treemap_weight_basis"] == "votes_reported"
-    assert p["population_estimate"] == 300000
+    assert p["population_estimate"] == 300000 and not p["population_describes_shape"]
 
 
 def test_downloaded_population_has_no_fake_votes_and_matches_actual_boundary_ids():

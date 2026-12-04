@@ -49,8 +49,7 @@ def precinct_collection(db: Session, collection: dict, race: Race | None, *, inc
     photo_urls = {}
     with_results = 0
     for feature in collection["features"]:
-        props = {**feature["properties"], "has_results": False, "unit_type": "precinct",
-                 "treemap_weight": None, "treemap_weight_basis": "votes_reported", "treemap_weight_source": None}
+        props = {**feature["properties"], "has_results": False, "unit_type": "precinct"}
         rows = snapshots.get(props["fips"])
         if rows:
             latest = sorted(rows, key=lambda s: s.vote_pct if s.vote_pct is not None else -1.0, reverse=True)
@@ -68,7 +67,6 @@ def precinct_collection(db: Session, collection: dict, race: Race | None, *, inc
                 "is_final": leader.is_final,
                 "candidates": routes_map._sorted_candidates(latest, advanced_names, is_blanket, photo_urls=photo_urls),
                 "votes_left": 0 if race_is_final else routes_map._precinct_ratio_votes_left(latest, leader.is_final, leader.pct_reporting),
-                "treemap_weight": sum(s.votes or 0 for s in latest),
             })
             with_results += bool(has_started)
         features.append({"type": "Feature", "geometry": feature["geometry"] if include_geometry else None, "properties": props})
