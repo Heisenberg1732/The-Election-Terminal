@@ -203,6 +203,18 @@
 
   const countyView = () => { try { return mode === "state" && Boolean(currentStateFips); } catch (_) { return false; } };
 
+  // Whether a layer of the map belongs to the view on screen. Another map's layer can still be drawn for a moment (or be left behind) while the visitor moves between
+  // countries; its areas must never stand up with these ones. A state view's areas are in the county layer (the Swing Map has its own); a country's layers carry its name.
+  function ownLayer(layer) {
+    const classes = layout()?.classList;
+    if (!classes) return false;
+    if (classes.contains("swing-map-mode")) return layer.classList.contains("swing-map-layer");
+    if (classes.contains("state-mode")) return layer.classList.contains("county-layer");
+    let country = null;
+    try { country = activeCountryMap; } catch (_) { /* no country maps on this page */ }
+    return Boolean(country) && [...layer.classList].some((name) => name.startsWith(`${country}-`));
+  }
+
   // Everything the flat map is showing that has an outline and a place on the earth.
   function readAreas() {
     const root = zoomRoot();
@@ -220,6 +232,7 @@
       while (layer.parentElement && layer.parentElement !== root && layer.parentElement.id !== "map-widget-layer") layer = layer.parentElement;
       const layerName = layer.getAttribute("class") || layer.id || "";
       if (NOT_AREAS.test(layerName) || path.closest("defs, clipPath, mask, pattern")) continue;
+      if (layer.parentElement === root && !ownLayer(layer)) continue;
       if (!path.checkVisibility()) continue;
       const style = getComputedStyle(path);
       if (style.fill === "none") continue;
@@ -343,12 +356,7 @@
 
   // One reading of the flat map: what to draw, how tall, and the words that go with it. null: nothing to draw yet.
   function read() {
-    let list = readAreas();
-    // In a state's own view only the county layer's areas stand up: after a click on the national map, that state's national outline is still drawn underneath.
-    if (countyView()) {
-      const own = list.filter((a) => a.layer.classList.contains("county-layer"));
-      if (own.length > 1) list = own;
-    }
+    const list = readAreas();
     if (list.filter((a) => !a.abroad).length < 2) return null;
     const framed = frameOf(list);
     const found = figures(framed.areas);
@@ -366,7 +374,15 @@
       units[area.id] = [area.color, Math.round(height * 10) / 10, area.selected];
       shapes = (shapes + Math.imul(area.hash, Number(area.id) * 2 + 1)) >>> 0;
     });
-    return JSON.stringify({ shapes: `${list.length}:${shapes}`, frame: frame.map((n) => Math.round(n * 10) / 10), units, cities: readCities() });
+    return JSON.stringify({ shapes: `${list.length}:${shapes}`, frame: frame.map((n) => Math.round(n * 10) / 10), flat: flatPlace(frame), units, cities: readCities() });
+  }
+
+  // Where the flat map has that frame on screen, as shares of #map's width and height: the 3D map opens in the same place.
+  function flatPlace([a, b, c, d]) {
+    const matrix = zoomRoot()?.getScreenCTM(), box = mapElement()?.getBoundingClientRect();
+    if (!matrix || !box?.width || !box.height) return null;
+    return [(matrix.a * a + matrix.e - box.left) / box.width, (matrix.d * b + matrix.f - box.top) / box.height,
+      (matrix.a * c + matrix.e - box.left) / box.width, (matrix.d * d + matrix.f - box.top) / box.height].map((n) => Math.round(n * 1000) / 1000);
   }
 
   // ---------- the two attributes, and keeping them true ----------
@@ -543,7 +559,7 @@
     return { azimuth, polar, zoom, x, z };
   }
 
-  const clampZoom = (zoom) => Math.max(0.06, Math.min(2.5, zoom));
+  const clampZoom = (zoom) => Math.max(0.06, Math.min(6, zoom));      // a flat map that fills little of its box stands far off
   const clampTo = (value, half) => Math.max(-half, Math.min(half, value));
 
   function place() {
@@ -553,7 +569,7 @@
     controls.update();                                // spends any glide left over, so that it cannot nudge the new viewpoint
     const distance = fitDistance() * camera.zoom;
     controls.minDistance = fitDistance() * 0.06;
-    controls.maxDistance = fitDistance() * 2.5;
+    controls.maxDistance = fitDistance() * 6;
     controls.target.set(camera.x, 20, camera.z);
     eye.position.set(
       camera.x + distance * Math.sin(camera.polar) * Math.sin(camera.azimuth),
@@ -567,61 +583,70 @@
   }
 
   // ---------- the home viewpoint ----------
-  // The whole map with its towers and pins in clear space: neither off the canvas nor under the keys, tools and buttons that lie over the map. It holds until the visitor moves the map.
+  // Where the flat map stands: the ground under the pillars gets the same centre and width on screen as the flat map's shapes, so that switching between the two moves
+  // nothing. Only where a tall pillar or a city pin would leave the top of the map is the model drawn a little smaller, about that same centre. It holds until the
+  // visitor moves the map.
   let atHome = true;
-  const OVERLAYS = "#map-legends-stack > *, #map-tools-panel, #zoom-control, .population3d-note, #country-key-panel, #national-legend-panel, #us-chamber-balance-dock, #state-legislature-balance-bar, "
-    + "#swing-controls, #swing-key, #peru-legend, #map-widget-layer [id$='-seats-panel'], #map-widget-layer .national-seat-panel";
-  const SHIFTS = [0, -30, -60, -90, -120, 40].flatMap((across) => [0, 25, 50, -25, -50].map((down) => [across, down]))      // pixels the map is moved on screen, smallest moves first
-    .sort((a, b) => Math.hypot(...a) - Math.hypot(...b));
+  const SMALLEST = 0.7;                              // of the flat map's size
+
+  // The corners of the ground the model covers: whatever the viewpoint, no other point reaches further on screen.
+  function groundHull() {
+    if (view.hull?.of === view.model) return view.hull.points;
+    const ground = [];
+    for (const unit of view.pillars.values()) {
+      for (const [outline] of unit.polygons) for (const [x, z] of outline) ground.push([clampTo(x, view.extent.halfX), clampTo(z, view.extent.halfZ)]);
+    }
+    view.hull = { of: view.model, points: d3.polygonHull(ground) || ground };
+    return view.hull.points;
+  }
 
   function homeView() {
     if (!view?.model || !view.host) return { ...HOME };
-    const frame = view.host.getBoundingClientRect();
-    const width = view.host.clientWidth || frame.width, height = view.host.clientHeight || frame.height;
-    const covered = [...document.querySelectorAll(OVERLAYS)].filter((e) => e.checkVisibility()).map((element) => element.getBoundingClientRect())
-      .filter((r) => r.width && r.height && r.width * r.height < width * height * 0.4)
-      .map((r) => [r.left - frame.left - 4, r.top - frame.top - 4, r.right - frame.left + 4, r.bottom - frame.top + 4]);
-    // what has to stay clear: [x, y, z, pixels to the left, above and to the right]
-    const needed = [];
-    const every = Math.max(1, Math.ceil(view.pillars.size / 400));
-    let index = 0;
+    let flat = null;
+    try { flat = JSON.parse(view.sceneText || "{}").flat; } catch (_) { /* no description yet */ }
+    if (!flat) return { ...HOME };
+    const width = view.host.clientWidth || 1, height = view.host.clientHeight || 1;
+    const [left, top, right, bottom] = [flat[0] * width, flat[1] * height, flat[2] * width, flat[3] * height];
+    if (!(right - left > 1 && bottom - top > 1)) return { ...HOME };
+    const ground = groundHull();
+    // what stands up from the ground: [x, y, z, pixels needed above it]
+    const standing = [];
     for (const unit of view.pillars.values()) {
-      index += 1;
-      const [outline] = unit.polygons[0] || [];
-      if (!outline) continue;
-      if (index % every && unit.height < FULL_HEIGHT / 8) continue;
-      const step = Math.max(1, Math.floor(outline.length / 8));
-      for (let i = 0; i < outline.length; i += step) needed.push([outline[i][0], unit.height, outline[i][1], 0, 0, 0]);
+      if (unit.height < FULL_HEIGHT / 10) continue;
+      for (const [outline] of unit.polygons) for (let i = 0, step = Math.max(1, Math.floor(outline.length / 12)); i < outline.length; i += step) standing.push([outline[i][0], unit.height, outline[i][1], 0]);
     }
-    for (const pin of view.pins?.list || []) if (pin.always) needed.push([pin.x, pin.unit ? pin.unit.height : FLAT_HEIGHT, pin.z, 8, PIN.stem + 9, pin.label.width + 6]);
+    for (const pin of view.pins?.list || []) if (pin.always) standing.push([pin.x, pin.unit ? pin.unit.height : FLAT_HEIGHT, pin.z, PIN.stem + 9]);
+    const frame = view.host.getBoundingClientRect(), note = view.host.querySelector(".population3d-note")?.getBoundingClientRect();
+    // in sight: below the top of the map, and not behind the note that lies along it
+    const clear = ([sx, sy]) => sy >= 2 && !(note?.height && sx > note.left - frame.left && sx < note.right - frame.left && sy < note.bottom - frame.top && note.top - frame.top < height / 2);
     const point = new view.THREE.Vector3();
-    // how many of those points are hidden or off the canvas from the present viewpoint
-    const spoiled = (enough) => {
-      let bad = 0;
-      for (const [x, y, z, left, above, right] of needed) {
-        point.set(x, y, z).project(view.eye);
-        const sx = ((point.x + 1) / 2) * width, sy = ((1 - point.y) / 2) * height;
-        const box = [sx - left, sy - above, sx + right, sy];
-        if (box[0] < 2 || box[1] < 2 || box[2] > width - 2 || box[3] > height - 2 || covered.some((c) => box[0] < c[2] && box[2] > c[0] && box[1] < c[3] && box[3] > c[1])) {
-          bad += 1;
-          if (bad > enough) break;
-        }
-      }
-      return bad;
-    };
+    const onScreen = (x, y, z) => { point.set(x, y, z).project(view.eye); return [((point.x + 1) / 2) * width, ((1 - point.y) / 2) * height]; };
     const before = { ...camera };
-    let found = null;
-    for (let zoom = 0.9; !found && zoom <= 1.76; zoom += 0.07) {
-      const perPixel = (2 * Math.tan((FOV * Math.PI) / 360) * fitDistance() * zoom) / height;
-      for (const [across, down] of SHIFTS) {
-        Object.assign(camera, HOME, { zoom, x: HOME.x - across * perPixel, z: HOME.z - (down * perPixel) / Math.cos(HOME.polar) });
+    Object.assign(camera, HOME);
+    // moves and sizes the viewpoint until the ground has the flat map's centre on screen, at this share of its size
+    const fit = (share) => {
+      for (let round = 0; round < 8; round += 1) {
         place();
-        if (!spoiled(0)) { found = { ...camera }; break; }
+        let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity;
+        for (const [x, z] of ground) {
+          const [sx, sy] = onScreen(x, FLAT_HEIGHT, z);
+          a = Math.min(a, sx); b = Math.min(b, sy); c = Math.max(c, sx); d = Math.max(d, sy);
+        }
+        const perPixel = (2 * Math.tan((FOV * Math.PI) / 360) * fitDistance() * camera.zoom) / height;
+        camera.x += ((a + c - left - right) / 2) * perPixel;
+        camera.z += (((b + d - top - bottom) / 2) * perPixel) / Math.cos(camera.polar);
+        camera.zoom = clampZoom(camera.zoom * (Math.max((c - a) / (right - left), (d - b) / (bottom - top)) / share));
       }
+      place();
+    };
+    for (let share = 1; share >= SMALLEST; share -= 0.03) {
+      fit(share);
+      if (standing.every(([x, y, z, above]) => { const [sx, sy] = onScreen(x, y, z); return clear([sx, sy - above]); })) break;
     }
+    const found = { ...camera };
     Object.assign(camera, before);
     place();
-    return found || { ...HOME, zoom: 1.2 };
+    return found;
   }
 
   function standAtHome() {
@@ -684,8 +709,8 @@
       camera.azimuth = view.controls.getAzimuthalAngle();
       camera.polar = view.controls.getPolarAngle();
       camera.zoom = view.eye.position.distanceTo(view.controls.target) / fitDistance();
-      camera.x = clampTo(view.controls.target.x, view.extent.halfX);
-      camera.z = clampTo(view.controls.target.z, view.extent.halfZ);
+      camera.x = clampTo(view.controls.target.x, view.extent.halfX + PLANE);
+      camera.z = clampTo(view.controls.target.z, view.extent.halfZ + PLANE);
       localHost.setAttribute("data-camera", cameraText());
       view.redraw = true;
     }
@@ -1204,8 +1229,8 @@
     if (ray.direction.y < -0.01) {
       const at = ray.at((20 - ray.origin.y) / ray.direction.y, new view.THREE.Vector3());
       const share = zoom / from.zoom;
-      goal.x = clampTo(at.x + (from.x - at.x) * share, view.extent.halfX);
-      goal.z = clampTo(at.z + (from.z - at.z) * share, view.extent.halfZ);
+      goal.x = clampTo(at.x + (from.x - at.x) * share, view.extent.halfX + PLANE);
+      goal.z = clampTo(at.z + (from.z - at.z) * share, view.extent.halfZ + PLANE);
     }
     leave(event);
     atHome = false;
@@ -1267,7 +1292,7 @@
         offerDirty = true;
         break;
       }
-    }).observe(map, { childList: true, subtree: true, attributes: true, attributeFilter: ["d", "fill", "style", "class", "display", "transform"] });
+    }).observe(map, { childList: true, subtree: true, attributes: true, attributeFilter: ["d", "fill", "style", "class", "display", "transform", "opacity"] });
     // A mirrored display receives the element from its controller; draw whenever one appears.
     new MutationObserver(() => {
       const host = currentHost();
