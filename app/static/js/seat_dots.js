@@ -197,7 +197,7 @@ const SeatDots = (() => {
 
   // The constituencies on screen now, or null where this map has none to show.
   function currentUnits() {
-    if (typeof mode === "undefined" || mode !== "country" || showingWorld || !activeCountryMap || mapType === "TREE" || appLayout.classList.contains("scenario-active")) return null;
+    if (typeof mode === "undefined" || mode !== "country" || showingWorld || !activeCountryMap || appLayout.classList.contains("scenario-active")) return null;
     const event = legislativeEventFor(activeCountryMap);
     let units = null;
     try {

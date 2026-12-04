@@ -1,7 +1,7 @@
 // Taiwan: the 28 November 2026 local elections -- the 22 mayor and county magistrate races, one per county/city (ingestion/build_taiwan_local_results.py: the Central Election Commission's
 // polling-station sheets; build_taiwan_boundaries.py: the Interior Ministry's county and township boundaries). The map shades each county by who won it (Party Strength / Flat / Votes Left),
 // a hover shows the three leading candidates and the count, and the right sidebar reads like a parliamentary result -- each party's leader, the mayoralties it won and the change from 2022.
-// Clicking a county works like a Swedish constituency: its townships and city districts open (map or Tree Map), the county's own candidates take the right sidebar, and a clicked township's
+// Clicking a county works like a Swedish constituency: its townships and city districts open, the county's own candidates take the right sidebar, and a clicked township's
 // results go to the left card. Kinmen and Lienchiang (Matsu), off the Chinese coast, are drawn in inset boxes on the national map.
 // Loaded after map_app.js, whose layers, helpers and shared election panels it uses.
 
@@ -230,7 +230,7 @@ function showTaiwanTownshipHover(event, id) {
   tooltip.innerHTML = taiwanTownshipTooltipHtml(id);
 }
 
-// One county's townships and city districts: shapes, or (Tree Map) tiles sized by the votes cast in each.
+// One county's townships and city districts.
 function renderTaiwanTownships() {
   if (!taiwanTownshipShapes || mode !== "country" || activeCountryMap !== "taiwan" || taiwanView !== "county") return;
   const { width, height } = dims();
@@ -241,45 +241,28 @@ function renderTaiwanTownships() {
     const township = taiwanTownship(f.id);
     return { properties: { fips: f.id, name: f.properties.name, has_results: !!township, candidates: township ? township.candidates : [] } };
   });
-  if (mapType === "TREE") {
-    taiwanTownshipLayer.style("display", "none");
-    renderGenericTreeMap(taiwanTownshipRows().map((t) => ({
-      id: t.id, name: t.name, weight: t.votes, fillColor: taiwanUnitColor(t), tooltipHtml: taiwanTownshipTooltipHtml(t.id), onClick: () => selectTaiwanTownship(t.id),
-    })), width, height, "");                    // no sizing caption, as on Latvia's: it would sit under the drawing tools
-    populationTileLayer.selectAll("g.population-tile")
-      .on("mouseenter.taiwan", (event, d) => { hoveredCountyFips = d.data.id; })
-      .on("mouseleave.taiwan", () => { hoveredCountyFips = null; });
-  } else {
-    clearPopulationTileMap();
-    populationTileLayer.style("display", "none");
-    taiwanTownshipLayer.style("display", null);
-    const pad = Math.min(width, height) * TAIWAN_DETAIL_PADDING_RATIO;
-    const main = features.filter((f) => !TAIWAN_INSET_TOWNSHIPS[f.id]);
-    const specs = features.filter((f) => TAIWAN_INSET_TOWNSHIPS[f.id]).map((feature) => bakedRegionSpec(TAIWAN_INSET_TOWNSHIPS[feature.id], "taiwan-township-path", [feature],
-      (f) => taiwanUnitColor(taiwanTownship(f.id)), (f) => taiwanTownshipTooltipHtml(f.id), (f) => showTaiwanTownshipDetail(f.id)));
-    const insets = bakedInsetLayout(width, height, pad, specs.map((s) => s.aspect));
-    const path = d3.geoPath(fitClearOfControls(d3.geoMercator(), [[pad, pad], [insets.mapRight, height - pad]], { type: "FeatureCollection", features: main }));
-    const paths = taiwanTownshipLayer.selectChildren("path").data(main, (d) => d.id);
-    paths
-      .enter()
-      .append("path")
-      .attr("class", "taiwan-township-path")
-      .merge(paths)
-      .attr("d", path)
-      .attr("fill", (d) => taiwanUnitColor(taiwanTownship(d.id)))
-      .on("mousemove", (event, d) => showTaiwanTownshipHover(event, d.id))
-      .on("mouseleave", () => { hoveredCountyFips = null; tooltip.style.display = "none"; })
-      .on("click", (event, d) => selectTaiwanTownship(d.id));
-    paths.exit().remove();
-    renderBakedInsets(taiwanTownshipLayer, insets.boxes, specs);
-  }
+  taiwanTownshipLayer.style("display", null);
+  const pad = Math.min(width, height) * TAIWAN_DETAIL_PADDING_RATIO;
+  const main = features.filter((f) => !TAIWAN_INSET_TOWNSHIPS[f.id]);
+  const specs = features.filter((f) => TAIWAN_INSET_TOWNSHIPS[f.id]).map((feature) => bakedRegionSpec(TAIWAN_INSET_TOWNSHIPS[feature.id], "taiwan-township-path", [feature],
+    (f) => taiwanUnitColor(taiwanTownship(f.id)), (f) => taiwanTownshipTooltipHtml(f.id), (f) => showTaiwanTownshipDetail(f.id)));
+  const insets = bakedInsetLayout(width, height, pad, specs.map((s) => s.aspect));
+  const path = d3.geoPath(fitClearOfControls(d3.geoMercator(), [[pad, pad], [insets.mapRight, height - pad]], { type: "FeatureCollection", features: main }));
+  const paths = taiwanTownshipLayer.selectChildren("path").data(main, (d) => d.id);
+  paths
+    .enter()
+    .append("path")
+    .attr("class", "taiwan-township-path")
+    .merge(paths)
+    .attr("d", path)
+    .attr("fill", (d) => taiwanUnitColor(taiwanTownship(d.id)))
+    .on("mousemove", (event, d) => showTaiwanTownshipHover(event, d.id))
+    .on("mouseleave", () => { hoveredCountyFips = null; tooltip.style.display = "none"; })
+    .on("click", (event, d) => selectTaiwanTownship(d.id));
+  paths.exit().remove();
+  renderBakedInsets(taiwanTownshipLayer, insets.boxes, specs);
   applySelectedCountyHighlight();
   renderMultiselectSummary();
-}
-
-function setTaiwanGeographicMapType() {
-  mapType = "GEOGRAPHIC";
-  document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
 }
 
 function openTaiwanCounty(code) {
@@ -289,7 +272,6 @@ function openTaiwanCounty(code) {
     taiwanCountyCode = code;
     taiwanTownshipSelected = null;
     appLayout.classList.add("taiwan-constituency-selected");
-    setTaiwanGeographicMapType();
     taiwanLayer.interrupt().attr("transform", null).style("display", "none");
     clearBakedInsets(taiwanLayer);
     taiwanTownshipLayer.selectAll("*").remove();
@@ -335,7 +317,6 @@ function backToTaiwanCounties() {
   taiwanCountyCode = null;
   taiwanTownshipSelected = null;
   appLayout.classList.remove("taiwan-constituency-selected");
-  setTaiwanGeographicMapType();
   setBackButtonLabel("World Map");
   hideCountryResultsPanel();
   tooltip.style.display = "none";
@@ -343,8 +324,6 @@ function backToTaiwanCounties() {
   if (detail) detail.innerHTML = "";
   resetZoom();
   taiwanTownshipLayer.style("display", "none").selectAll("*").remove();
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   resetCountySelectMode();
   repaintTaiwan();
 }
@@ -382,9 +361,6 @@ function enterTaiwanFromWorld() {
   if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
   mode = "country";
   activeCountryMap = "taiwan";
-  setTaiwanGeographicMapType();
-  clearPopulationTileMap();
-  populationTileLayer.style("display", "none");
   taiwanTownshipLayer.style("display", "none").selectAll("*").remove();
   document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === countyColorMode));
   appLayout.classList.add("country-mode", "taiwan-mode", "taiwan-election-selected");

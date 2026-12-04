@@ -216,9 +216,9 @@ def test_ohio_api_uses_reported_votes_for_tiles_and_leaves_gaps_neutral(tmp_path
         assert response.status_code == 200
         result = response.json()
         counted, gap = [f["properties"] for f in result["features"]]
-        assert counted["treemap_weight"] == 100 and counted["treemap_weight_basis"] == "votes_reported"
+        assert not counted["population_describes_shape"]
         assert counted["has_results"] and not gap["has_results"]
-        assert gap["treemap_weight"] is None and "candidates" not in gap
+        assert "candidates" not in gap
         assert result["municipal_coverage"]["with_results"] == 1
     finally:
         session.close()

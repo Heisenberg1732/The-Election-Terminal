@@ -56,7 +56,7 @@ def snapshot():
         "sources": {"civicapi": True, "cecSourceInfo": {"method": "civicapi"}}}
 
 
-@pytest.mark.parametrize("view", ["GEOGRAPHIC", "TREE"])
+@pytest.mark.parametrize("view", ["GEOGRAPHIC", "POPULATION3D"])
 def test_new_batch_updates_shading_stationary_hover_and_selected_details(readonly_server, view):
     from playwright.sync_api import sync_playwright
 
@@ -75,12 +75,12 @@ def test_new_batch_updates_shading_stationary_hover_and_selected_details(readonl
             page.wait_for_function("typeof enterIsraelFromWorld==='function' && israelResults && israelResults.sources.civicapi")
             page.evaluate("() => { enterIsraelFromWorld(); countyColorMode='RAW'; }")
             page.locator("path.israel-region-path").first.wait_for(state="visible")
-            if view == "TREE":
-                page.locator('#map-type-toggle button[data-map-type="TREE"]').click()
-                target = page.locator("g.population-tile").first
-            else:
-                page.locator("#zoom-in-btn").click()
-                target = page.locator("path.israel-region-path").first
+            page.locator("#zoom-in-btn").click()
+            page.wait_for_timeout(300)
+            if view == "POPULATION3D":                  # the flat shapes stay underneath and keep answering
+                page.locator(f'#map-type-toggle button[data-map-type="{view}"]').click()
+                page.wait_for_function("document.querySelector('#population3d')?.getAttribute('data-scene')", timeout=30000)
+            target = page.locator("path.israel-region-path").first
             # Dispatching here leaves the pointer stationary across subsequent
             # fetches, catching tooltips that update only on another mouse move.
             target.dispatch_event("mousemove", {"pageX": 700, "pageY": 400})
@@ -105,9 +105,13 @@ def test_new_batch_updates_shading_stationary_hover_and_selected_details(readonl
             page.wait_for_function("tooltip.textContent.includes('240') && tooltip.textContent.includes('2 reporting regions')", timeout=10000)
             page.wait_for_function("document.getElementById('israel-region-detail').textContent.includes('240')")
             page.wait_for_function("""({id,view}) => {
-                const fill = view==='TREE'
-                  ? populationTileLayer.selectAll('g.population-tile').filter(d=>d.data.id===id).select('rect.population-tile-fill').attr('fill')
-                  : israelLayer.selectChildren('path').filter(d=>d.id===id).attr('fill');
+                const shape = israelLayer.selectChildren('path').filter(d=>d.id===id);
+                let fill = shape.attr('fill');
+                if (view==='POPULATION3D') {            // the pillar standing for that shape has taken the colour too
+                  const unit = JSON.parse(document.querySelector('#population3d').getAttribute('data-scene')).units[shape.attr('data-p3d')];
+                  if (!unit) return false;
+                  fill = unit[0];
+                }
                 return d3.color(fill).formatHex().toLowerCase()==='#c8102e';
             }""", arg={"id": selected, "view": view})  # allow the existing 600ms colour transition
             assert page.evaluate("zoomLayer.attr('transform')") == transform

@@ -7,7 +7,7 @@ from tests.browser.test_map_control_transitions import readonly_server  # noqa: 
 from tests.browser.test_metternich import browser  # noqa: F401
 
 
-def test_victoria_progress_shading_hover_tree_and_live_batch(browser,readonly_server):
+def test_victoria_progress_shading_hover_3d_and_live_batch(browser,readonly_server):
     data=json.loads(Path('app/static/data/australia_vic_election_results.json').read_text(encoding='utf-8'))
     apply(data)
     context=browser.new_context(viewport={'width':1440,'height':1000})
@@ -54,10 +54,10 @@ def test_victoria_progress_shading_hover_tree_and_live_batch(browser,readonly_se
           .every(n=>n.scrollWidth<=n.clientWidth+1)''')
         out=Path('output/audits/victoria_votes_left_2026-11-28');out.mkdir(parents=True,exist_ok=True)
         page.screenshot(path=str(out/'votes_left_geographic.png'))
-        page.locator('#map-type-toggle button[data-map-type="TREE"]').click()
-        page.wait_for_function('mapType==="TREE" && populationTileLayer.selectAll("rect").size()>50')
-        assert page.evaluate('ausTreeUnits(australiaCurrent()).every(u=>u.tooltipHtml.includes("votes left"))')
-        page.screenshot(path=str(out/'votes_left_tree.png'))
+        page.locator('#map-type-toggle button[data-map-type="POPULATION3D"]').click()
+        page.wait_for_function('Object.keys(JSON.parse(document.getElementById("population3d")?.getAttribute("data-scene")||"{}").units||{}).length===88', timeout=60000)
+        page.wait_for_timeout(600)
+        page.screenshot(path=str(out/'votes_left_3d.png'))
         page.locator('#map-type-toggle button[data-map-type="GEOGRAPHIC"]').click()
         old=data['voteEstimate']['remainingVotes']
         data['districts']['albert-park']['formal']+=50

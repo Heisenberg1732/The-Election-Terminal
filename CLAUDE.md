@@ -189,7 +189,7 @@ requirements.txt
   the world map's Year menu) that switches a seat between years: every House district (2026 / 2028; a district that also held a 2026 special election reads 2026 Regular / 2026 Special / 2028) and
   the Senate seats that were special in 2026 and are up in 2028 (Ohio, Florida: 2026 Special / 2028). Other states' 2026 and 2028 Senate races are different seats and get no menu.
   **Territory boxes stand in the empty top-right of the national map and never take room from it** (owner, 2026-12-02): the lower 48, Alaska and Hawaii are drawn as on every other map
-  (`territoryLayout` keeps the boxes clear of states, shrinking or sliding left). Territory tree maps are sized by registered voters (`extract_territory_registration`) and city pins follow the
+  (`territoryLayout` keeps the boxes clear of states, shrinking or sliding left). Territories' registered voters come from `extract_territory_registration` and city pins follow the
   states' ten-plus-capital rule from `extract_territory_places` (USVI/Marianas towns without a stated 2020 figure are left out); both load through `load_territory_governors`.
   **Seat bars**: the 2028 Senate and House maps have the 2026 maps' bar (`ingestion/build_us_balance_2028.py`: seats each party keeps without an election, the 2028 ballot in grey). A few undecided
   seats get their own "N undecided" label under the sliver (`syncUndecidedCallout`).
@@ -197,11 +197,24 @@ requirements.txt
   cumulative page for every year -- never split it.** 2028 incumbents' portraits: `ingestion/us_2028_incumbent_portraits.py` (`apply` on the server).
 - **Iowa has no municipal map** (removed 2026-12-03 at the owner's request). The June 2026 primary's county and race figures are corrected from the Secretary of State's precinct files with
   `python -m ingestion.iowa_primary_official --apply` (election-night pulls had left them short or wrong; safe to re-run).
-- **"3D Population Map" is an experiment on Texas statewide races** (`static/js/population_3d.js`, a third Map Type): each county's own shape raised in true proportion to its registered voters (the Tree
-  Map's figures; it replaced a winning-margin version on 2026-12-04), coloured exactly like the geographic map. Extend it by adding state FIPS codes to `STATES` there (owner's plan: Texas, then tweaks, then the U.S. and other countries). The view is two attributes of
-  `#population3d` (`data-scene`, `data-camera`), so a broadcast display draws its own canvas; three.js is self-hosted in `static/vendor/three/` and loaded only when the view is opened.
-  The flat map's city pins stand on their county's pillar (`layoutPins`), with the same Map Key; the default view is framed clear of the keys, tools and buttons over the map (`homeView`). Hovering (mouse, pen) or tapping (finger) a county shows the flat map's own county card. Keep movement smooth: the whole state is three merged buffers (tops, walls, outlines -- never one mesh per
-  county), every redraw goes through one animation frame, and a mirroring display glides between the controller's camera positions.
+- **"3D Population Map" replaced the Tree Map, only where a Tree Map existed** (`static/js/population_3d.js`; owner, 2026-12-04: a map that never had a
+  Tree Map gets no 3D map; do not bring the Tree Map back). Offered on: a U.S. state's county, town, precinct, district-county and early-vote views, the
+  Swing Maps, and the Peru, Colombia, Portugal, Costa Rica, Brazil, Australia, Serbia, Israel, Bulgaria presidential, Latvia constituency, Taiwan
+  constituency and Alberta referendum maps (`hadTreeMap` in the script; the switch rules in `style.css`). Each area's own outline raised in true proportion to its
+  population, coloured exactly like the geographic map. It reads whatever the flat D3 map draws (any path in `svg.app-svg > g.zoom-layer` or
+  `#map-widget-layer svg` whose datum holds a Polygon/MultiPolygon), so a new map needs no code of its own, only figures. The choice is the Map Type
+  toggle in the sidebar (the Swing Maps have it in their own top bar).
+  Heights: U.S. county maps use registered voters when every county on the map has them; U.S. town maps use each town's Census population when the
+  shape is the whole town (`population_describes_shape`); every other map uses estimated residents from the European Commission's GHS-POP 2025 grid
+  (`app/static/data/population/pop_<x>_<y>.json`, one file per 10-degree cell, keyed by the shape's longitude/latitude box). One map never mixes
+  sources; an area without a figure is flat and the page says how many there are.
+  **After adding a map or changing boundaries**: `python -m ingestion.collect_map_areas WORK/areas --base <running site>`, then
+  `python -m ingestion.build_map_population --grid WORK/pop.f32 --areas WORK/areas` (the first run also needs `--tif`; needs numpy).
+  The flat map stays underneath, hidden, and answers hover, taps and drill-down; its city pins stand on their area's pillar (`layoutPins`); the
+  default view is framed clear of the keys, tools and buttons over the map (`homeView`). The view is two attributes of `#population3d`
+  (`data-scene`, `data-camera`), so a broadcast display draws its own canvas; three.js is self-hosted in `static/vendor/three/` and loaded only when
+  the view is opened. Keep movement smooth: the whole map is three merged buffers (tops, walls, outlines -- never one mesh per area), every redraw
+  goes through one animation frame, and a mirroring display glides between the controller's camera positions.
 - **Result history keeps no idle repeats**: the writer skips rows a source has already sent; `python -m ingestion.compact_result_history --apply` removes older repeats without changing any shown
   figure (back the database up first; then `--vacuum`).
 - **Never run `ANALYZE` or `PRAGMA optimize` on the election database**: the statistics it writes (`sqlite_stat1`) turned the national map's 0.05 s status query into 4.5 s (35 s on the live site,

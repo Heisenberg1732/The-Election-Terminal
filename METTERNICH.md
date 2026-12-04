@@ -22,7 +22,7 @@ Examples:
 - “Matter Nick, pull up the polling for the 2026 Spanish elections.” opens Spain's existing polling table directly (`/polls/spain`). “Spain,” “Spanish” and “España” select Spain even after using a different country or U.S. state; this navigation does not need an AI API account.
 - “Metternich, show Texas state House district 15.”
 - “Metternich, shade by flat.”
-- “Metternich, switch to treemap.”
+- “Metternich, switch to the 3D population map.”
 - “Metternich, zoom in.”
 - “Metternich, open the calendar.”
 - “Metternich, help.”

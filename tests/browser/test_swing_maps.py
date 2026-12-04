@@ -48,20 +48,28 @@ def test_neutral_national_then_county_arrows_and_hover(page):
     assert "pp toward" in page.locator(".map-tooltip").inner_text()
 
 
-def test_general_treemap_back_and_history_without_race_selection(page):
+PILLARS = 'Object.keys(JSON.parse(document.getElementById("population3d")?.getAttribute("data-scene") || "{}").units || {}).length'
+
+
+def test_general_back_and_history_without_race_selection(page):
     texas(page)
-    page.locator('[data-swing-view="TREE"]').click()
-    page.wait_for_function('document.querySelector("rect.swing-shape")')
-    assert page.locator("rect.swing-shape").count() == 254
     assert page.locator("#swing-race").count() == 0
-    assert "swingView=TREE" in page.url
     page.locator("#swing-back").click()
     page.wait_for_function('!SwingMaps.active && mode === "national"')
     page.wait_for_function('document.querySelectorAll(".swing-shape").length === 0')
     assert not page.locator("#swing-key").is_visible()
     page.go_back()
     page.wait_for_function('SwingMaps.active && document.getElementById("swing-status").textContent.includes("254/254")')
-    assert page.locator("rect.swing-shape").count() == 254
+    assert page.locator("path.swing-shape").count() == 254
+
+
+def test_swing_map_stands_up_in_3d(page):
+    texas(page)
+    page.locator('#swing-controls [data-swing-view="POPULATION3D"]').click()
+    page.wait_for_function(PILLARS + " === 254", timeout=60000)
+    page.locator('#swing-controls [data-swing-view="GEOGRAPHIC"]').click()
+    page.wait_for_function('!document.getElementById("population3d")')
+    assert page.locator("path.swing-shape").first.is_visible()
 
 
 def test_bookmark_township_and_alaska_geometry_and_resize(page, server):
@@ -127,8 +135,6 @@ def test_house_only_state_has_one_general_trend_with_labeled_indicators(page, se
     }""")
     assert "House indicator" in page.locator(".map-tooltip").inner_text()
     assert "not an exact local election result" in page.locator(".map-tooltip").inner_text()
-    page.locator('[data-swing-view="TREE"]').click()
-    page.wait_for_function('document.querySelector("rect.swing-shape")')
     assert "swingRace" not in page.url
 
 
@@ -152,11 +158,11 @@ def test_broadcast_mirrors_swing_controls_and_hover_without_leaving_fullscreen(b
         display.wait_for_function("!!document.fullscreenElement")
         controller.evaluate('MetternichNavigation.navigate("/state/48?office=SWING_MAP&year=2026")')
         display.wait_for_function('document.querySelectorAll(".swing-shape").length === 254', timeout=60000)
-        display.locator('[data-swing-view="TREE"]').click()
-        display.wait_for_function('document.querySelector("rect.swing-shape")', timeout=30000)
-        display.locator('[data-swing-view="GEOGRAPHIC"]').click()
-        controller.wait_for_function('document.querySelector("path.swing-shape")', timeout=30000)
-        display.wait_for_function('document.querySelector("path.swing-shape")', timeout=30000)
+        controller.wait_for_function('document.querySelectorAll("path.swing-shape").length === 254', timeout=60000)
+        controller.evaluate("Population3D.choose(true)")
+        display.wait_for_function(PILLARS + " === 254", timeout=60000)
+        controller.evaluate("Population3D.choose(false)")
+        display.wait_for_function('!document.getElementById("population3d")', timeout=30000)
         assert display.locator("#swing-controls select").count() == 0
         display.locator(".swing-shape").first.dispatch_event("pointermove", {"pageX": 200, "pageY": 300})
         assert "2024 President" in display.locator(".map-tooltip").inner_text()

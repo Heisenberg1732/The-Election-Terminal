@@ -1,4 +1,4 @@
-// Shared map presentation: navigation fades, geographic/treemap crossfades,
+// Shared map presentation: navigation fades
 // and fill interpolation when shading or election choices redraw the map.
 // Existing renderers still set every final colour, shape, handler and zoom;
 // this layer only animates their presentation, including asynchronous draws.
@@ -16,7 +16,6 @@
   const lastHidden = new WeakMap();
   const COLOR_MS = 600; // Matches refreshIsraelView's party/coalition colour interpolation.
   const ELECTION_COLOR_MS = 240;
-  const VIEW_MS = 220;
   const NAVIGATION_MS = 220;
   const HANDOFF_MS = 80;
   const MAX_NAVIGATION_HOLD_MS = 750;
@@ -190,23 +189,6 @@
     return copy;
   }
 
-  function viewChange(svg) {
-    cancelEffects();
-    const ticket = sequence;
-    ghost = snapshot(svg, ticket);
-    if (!ghost) return;
-    queueMicrotask(() => {
-      if (ticket !== sequence || !ghost) return;
-      animate(ghost, [{ opacity: 1, transform: "scale(1)" }, { opacity: 0, transform: "scale(1.012)" }], VIEW_MS);
-      animate(svg, [{ transform: "scale(0.988)" }, { transform: "scale(1)" }], VIEW_MS);
-      viewTimer = setTimeout(() => {
-        if (ticket !== sequence) return;
-        ghost.remove();
-        ghost = null;
-      }, VIEW_MS);
-    });
-  }
-
   // A lightweight signature of painted map layers, not helper overlays. This
   // detects a same-layer constituency redraw as well as switching countries.
   // Only inspect visible layers and one path per layer; do not walk hidden maps.
@@ -215,7 +197,7 @@
     for (const layer of zoomLayerEl.children) {
       if (layer.tagName.toLowerCase() !== "g" || layer.style.display === "none") continue;
       const cls = layer.getAttribute("class") || "";
-      if (SKIP.test(cls) && !/population-tile/i.test(cls)) continue;
+      if (SKIP.test(cls)) continue;
       const style = getComputedStyle(layer);
       if (style.display === "none" || style.visibility === "hidden") continue;
       // Usually the first path is enough. Do not allocate a list of every
@@ -543,7 +525,7 @@
   document.addEventListener("click", (event) => {
     const shape = event.target.closest && event.target.closest("#map svg.app-svg path, #map svg.app-svg rect");
     clickedShape = shape || null;
-    const button = event.target.closest && event.target.closest("#color-mode-toggle button, #map-type-toggle button, #subdivision-toggle button");
+    const button = event.target.closest && event.target.closest("#color-mode-toggle button, #subdivision-toggle button");
     const electionChoice = event.target.closest && event.target.closest("#race-selector, #map svg.app-svg, button[data-office], #national-office-toggle [data-office], .election-type-toggle button");
     if (!button && !electionChoice) {
       cancelEffects();
@@ -571,8 +553,7 @@
     // Geometry entry points own their entire gesture, including the old D3
     // zoom's asynchronous enter callback. Do not cancel them to shade a click.
     if (!button && shape) return;
-    if (button && button.closest("#map-type-toggle")) viewChange(svg);
-    else shadeChange(svg, !button);
+    shadeChange(svg, !button);
   }, true);
   document.addEventListener("change", (event) => {
     if (!event.target.closest("#race-selector select")) return;

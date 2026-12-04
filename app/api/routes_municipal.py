@@ -58,25 +58,19 @@ def municipal_collection(db, fips, collection, race, *, district_scope=False, in
     features = []
     photo_urls = {}
     with_results = 0
-    # Ohio's BOE reporting areas partition Census MCDs differently from the
-    # population table. Size its tiles with observed contest votes, not a
-    # population total that still includes a separately drawn city/village.
-    vote_weights=district_scope or fips=='39'
+    # A whole municipality's population describes its shape. A district's clipped portion does not, nor do Ohio's BOE reporting areas, which divide
+    # Census county subdivisions differently from the population table.
+    whole_towns = not (district_scope or fips=='39')
     shown_names = municipal_service.display_names(collection["features"])
     for feature in collection["features"]:
         geoid = feature['properties']['fips']
         pop_row = population.get('units', {}).get(geoid, {})
         pop = pop_row.get('population')
-        # Full-town population is not an estimate of its clipped House portion.
-        # District views instead size by observed votes within that contest.
         props = {**feature["properties"], "name": shown_names[geoid], "has_results": False,
                  'unit_type': 'municipality', 'population_estimate': pop,
                  'population_year': pop_row.get('year',population.get('year')),
                  'population_kind': pop_row.get('kind','estimate'),
-                 'treemap_weight': None if vote_weights else pop,
-                 'treemap_weight_basis': 'votes_reported' if vote_weights else 'population',
-                 'treemap_weight_scope': 'contest' if fips=='39' else 'district',
-                 'treemap_weight_source': pop_row.get('sourceUrl',population.get('sourceUrl')) if not vote_weights else None}
+                 'population_describes_shape': whole_towns}
         rows = snapshots.get(props["fips"])
         if rows:
             latest = sorted(rows, key=lambda s: s.votes or 0, reverse=True)
@@ -96,10 +90,6 @@ def municipal_collection(db, fips, collection, race, *, district_scope=False, in
                 "votes_left": 0 if race_is_final else routes_map._precinct_ratio_votes_left(latest, leader.is_final, leader.pct_reporting),
             })
             with_results += bool(has_started)
-            if vote_weights:
-                # Shares can include write-ins not represented by candidate rows;
-                # do not infer their integer tally by reversing rounded shares.
-                props['treemap_weight'] = sum(s.votes or 0 for s in latest)
         features.append({"type": "Feature", "geometry": feature["geometry"] if include_geometry else None, "properties": props})
 
     return JSONResponse({
