@@ -1,6 +1,6 @@
 """Precinct boundaries for the "Subdivision by: County | Precinct" map.
 
-Offered for every state that does NOT already have the municipal subdivision map (app/geo/municipal_boundaries.py: NJ, PA, IL, NY, MI, AR, IA) or a town-level map of its own (CT, VT): there the municipality is
+Offered for every state that does NOT already have the municipal subdivision map (app/geo/municipal_boundaries.py: NJ, PA, IL, NY, MI, AR) or a town-level map of its own (CT, VT): there the municipality is
 the same kind of small local unit, so a precinct layer would be redundant.
 
 The geometry is the Census Bureau's 2020 voting districts (TIGER/Line 2020 PL "VTD" files -- the precinct layer every state submitted for the 2020 redistricting data, the only complete official
@@ -32,7 +32,7 @@ VTD_URL = "https://www2.census.gov/geo/tiger/TIGER2020PL/LAYER/VTD/2020/tl_2020_
 # fips -> state name. Every state/DC with a Census VTD file, minus the municipal-map states and the town-map states -- except Arkansas, which the user asked to have precincts as well as its municipal map.
 PRECINCT_STATES: dict[str, str] = {
     "01": "Alabama", "02": "Alaska", "05": "Arkansas", "04": "Arizona", "08": "Colorado", "10": "Delaware", "11": "District of Columbia", "12": "Florida", "13": "Georgia", "16": "Idaho", "18": "Indiana",
-    "20": "Kansas", "21": "Kentucky", "22": "Louisiana", "23": "Maine", "24": "Maryland", "25": "Massachusetts", "27": "Minnesota", "28": "Mississippi", "29": "Missouri",
+    "19": "Iowa", "20": "Kansas", "21": "Kentucky", "22": "Louisiana", "23": "Maine", "24": "Maryland", "25": "Massachusetts", "27": "Minnesota", "28": "Mississippi", "29": "Missouri",
     "30": "Montana", "31": "Nebraska", "32": "Nevada", "33": "New Hampshire", "35": "New Mexico", "37": "North Carolina", "38": "North Dakota", "39": "Ohio", "40": "Oklahoma",
     "44": "Rhode Island", "45": "South Carolina", "46": "South Dakota", "47": "Tennessee", "48": "Texas", "49": "Utah", "51": "Virginia", "53": "Washington", "54": "West Virginia",
     "55": "Wisconsin", "56": "Wyoming",

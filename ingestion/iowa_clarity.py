@@ -1,4 +1,4 @@
-"""Iowa Secretary of State's official precinct results (electionresults.iowa.gov, one Clarity site per county), read and cached. Used by the Iowa municipal builder and importer."""
+"""Iowa Secretary of State's official precinct results (electionresults.iowa.gov, one Clarity site per county), read and cached. Used by ingestion/iowa_primary_official.py."""
 from __future__ import annotations
 
 import json
@@ -9,7 +9,7 @@ from pathlib import Path
 import httpx
 
 ROOT = Path(__file__).resolve().parents[1]
-CACHE = ROOT / "data" / "iowa_municipal_sources"
+CACHE = ROOT / "data" / "iowa_sos_sources"
 BASE = "https://electionresults.iowa.gov/IA"
 ELECTIONS = {"GENERAL": "127077", "PRIMARY": "126082"}          # 3 November 2026, 2 June 2026
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36"}

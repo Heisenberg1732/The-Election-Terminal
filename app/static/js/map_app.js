@@ -1804,13 +1804,14 @@ function updateWorldZoomExtents(width, height) {
 }
 
 if (zoomInBtn) {
-  zoomInBtn.addEventListener("click", () => smoothZoomBy(1.3));
+  zoomInBtn.addEventListener("click", () => { if (!window.Margin3D?.zoomBy(1.3)) smoothZoomBy(1.3); });
 }
 if (zoomOutBtn) {
-  zoomOutBtn.addEventListener("click", () => smoothZoomBy(1 / 1.3));
+  zoomOutBtn.addEventListener("click", () => { if (!window.Margin3D?.zoomBy(1 / 1.3)) smoothZoomBy(1 / 1.3); });
 }
 if (recenterBtn) {
   recenterBtn.addEventListener("click", () => {
+    if (window.Margin3D?.reset()) return;
     cancelSmoothZoom();
     if (zoomMotionPreference.matches) resetZoom();
     else svg.transition("interactive-zoom").duration(220).ease(d3.easeCubicOut).call(zoomBehavior.transform, d3.zoomIdentity);
@@ -2464,7 +2465,7 @@ document.addEventListener('click', event => {
   const office = event.target.closest && event.target.closest('#national-office-toggle [data-office]');
   if (office) warmNavigationOffice(office.dataset.office);
 }, true);
-// "Subdivision by": COUNTY (the default) or MUNICIPALITY, offered only for the states /api/subdivisions lists (NJ, PA, IL, NY, MI, OH, AR, IA). The municipal map is the same map with a different
+// "Subdivision by": COUNTY (the default) or MUNICIPALITY, offered only for the states /api/subdivisions lists (NJ, PA, IL, NY, MI, OH, AR). The municipal map is the same map with a different
 // unit: /api/state/{fips}/municipalities.geojson returns features with the county features' own properties, so shading, tooltips, the key and the detail panel need no second code path.
 let subdivisionMode = "COUNTY";
 let subdivisionStates = {}; // fips -> {name, label}
@@ -32030,6 +32031,7 @@ function updatePopulationViewVisibility(features, width, height) {
     // View is left, since nothing else in a plain re-render would.
     citiesLayer.style("display", null);
   }
+  window.Margin3D?.sync(features);                  // the 3D Margin Map (margin_3d.js) lies over the geographic map while chosen
 }
 
 // `fips` defaults to currentStateFips for callers that only ever run once

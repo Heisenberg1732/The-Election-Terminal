@@ -404,7 +404,7 @@ app.add_middleware(security.SecurityMiddleware)
 
 app.mount("/static", StaticFiles(directory=str(BASE_DIR / "static")), name="static")
 app.include_router(routes_poll_grading.router)    # BEFORE routes_map: '/polls/grading' must not be captured by '/polls/{race_id}'
-app.include_router(routes_municipal.router)       # County | Municipality subdivision map (NJ, PA, IL, NY, MI, OH, AR, IA)
+app.include_router(routes_municipal.router)       # County | Municipality subdivision map (NJ, PA, IL, NY, MI, OH, AR)
 app.include_router(routes_map.router)
 app.include_router(routes_nz_places.router)
 app.include_router(routes_calendar.router)

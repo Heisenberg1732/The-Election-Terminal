@@ -3874,6 +3874,17 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 }
 .county-select-mode-toggle button.active { background: #1a1a2e; color: #fff; border-color: #1a1a2e; }
 
+/* "3D Margin Map" (margin_3d.js): a third Map Type, offered where the page has .has-margin3d (Texas statewide races). Its element covers the flat map and lies
+   under the zoom buttons, keys and drawing tools. */
+#map-type-toggle { flex-wrap: wrap; }
+.app-layout:not(.has-margin3d) #map-type-toggle [data-map-type="MARGIN3D"] { display: none; }
+.margin3d-host { position: absolute; inset: 0; z-index: 5; overflow: hidden; background: #eef1f5; touch-action: none; }
+.margin3d-canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block; cursor: grab; touch-action: none; }
+.margin3d-canvas:active { cursor: grabbing; }
+.margin3d-note { position: absolute; left: 0.8rem; bottom: 0.6rem; max-width: min(17rem, 40%); font-size: 0.72rem; line-height: 1.4; color: #4a5160; pointer-events: none; }
+#map:has(> .margin3d-host) > svg.app-svg { visibility: hidden; }
+.app-layout.margin3d-on #cities-legend { display: none !important; }      /* the model has no city pins */
+
 /* "Subdivision by: County | Municipality" -- offered only on NJ, PA, IL, NY, MI and AR (JS sets .has-subdivisions from /api/subdivisions) and only on a U.S. state map. */
 #subdivision-toggle { display: none; flex-wrap: wrap; }
 #subdivision-toggle .county-select-mode-label { flex-basis: 100%; }
@@ -4589,7 +4600,8 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
   .app-layout > .county-panel { grid-column: 2; }
   .app-layout.upright-left:not(.upright-right) > .race-selector, .app-layout.upright-right:not(.upright-left) > .county-panel { grid-column: 1 / -1; }
   #map > .sidebar-toggle { display: none; }
-  .color-mode-toggle, .county-select-mode-toggle, .county-panel [class$="-mode-toggle"], .county-panel [class$="-map-toggle"], .county-panel [id$="-map-toggle"] { flex-wrap: wrap; }
+  .margin3d-note { top: 5.2rem; bottom: auto; max-width: 13rem; }                      /* the Shade Key takes the bottom-left corner here */
+  .color-mode-toggle, .county-select-mode-toggle,.county-panel [class$="-mode-toggle"], .county-panel [class$="-map-toggle"], .county-panel [id$="-map-toggle"] { flex-wrap: wrap; }
 
   #map > .map-tools-panel { top: 4.2rem; display: flex; align-items: center; gap: 0.5rem; }
   #map > .map-tools-panel .map-tools-header { margin: 0; flex-direction: column; gap: 0.2rem; }
