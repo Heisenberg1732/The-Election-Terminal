@@ -1,6 +1,6 @@
-// "3D Margin Map" -- a third Map Type beside Geographic and Tree Map (an experiment, offered only on Texas statewide races for now). Every county is a pillar whose
-// base is the county's own shape, coloured exactly like the geographic map (countyColor) and as tall as the winner's margin in percentage points. The model can be
-// turned, tilted, moved and zoomed.
+// "3D Population Map" -- a third Map Type beside Geographic and Tree Map (an experiment, offered only on Texas statewide races for now). Every county is a pillar whose
+// base is the county's own shape, coloured exactly like the geographic map (countyColor), so it shows how the county voted, and as tall as its number of registered
+// voters (the figures that size the Tree Map). The model can be turned, tilted, moved and zoomed.
 //
 // The whole view is described by two attributes of one element inside #map: data-scene (colour, height and selection per county) and data-camera. The controller
 // writes them and draws from them; a broadcast display receives the same element through the ordinary page mirroring and draws from the same attributes with its own
@@ -11,8 +11,8 @@
   const STATES = new Set(["48"]);                    // Texas first; add FIPS codes here to extend
   const OFFICES = new Set(["SENATE", "SENATE_SPECIAL", "GOVERNOR", "LIEUTENANT_GOVERNOR", "ATTORNEY_GENERAL", "SECRETARY_OF_STATE", "OTHER_STATEWIDE", "BALLOT_MEASURE"]);
   const PLANE = 1000;                                // the state's longer side, in model units
-  const FULL_HEIGHT = 220;                           // a 100-point margin
-  const FLAT_HEIGHT = 3;                             // a tie, or no figure
+  const FULL_HEIGHT = 380;                           // the state's most populous county; every other pillar is in true proportion to it
+  const FLAT_HEIGHT = 3;                             // the thickness every county has, with or without a figure
   const FOV = 32;
   const HOME = { azimuth: 0, polar: 0.76, zoom: 1, x: 0, z: 60 };      // looking from the south, aimed a little low so the whole state sits in view
   const THREE_URL = "/static/vendor/three/three.module.min.js";
@@ -28,7 +28,7 @@
 
   const layout = () => document.querySelector(".app-layout");
   const mapElement = () => document.getElementById("map");
-  const currentHost = () => document.getElementById("margin3d");
+  const currentHost = () => document.getElementById("population3d");
 
   function eligible() {
     try {
@@ -42,16 +42,19 @@
 
   // ---------- the scene description ----------
 
-  function pillarHeight(props) {
-    if (!props.has_results || !Number.isFinite(props.margin)) return FLAT_HEIGHT;
-    return FLAT_HEIGHT + Math.min(Math.max(props.margin, 0), 1) * FULL_HEIGHT;
+  const votersOf = (props) => (Number.isFinite(props.registered_voters) && props.registered_voters > 0 ? props.registered_voters : null);
+
+  function pillarHeight(props, most) {
+    const voters = votersOf(props);
+    return voters == null ? FLAT_HEIGHT : FLAT_HEIGHT + (voters / most) * FULL_HEIGHT;
   }
 
   function describe(features) {
+    const most = Math.max(1, ...features.map((f) => votersOf(f.properties) || 0));
     const counties = {};
     for (const feature of features) {
       const fips = String(feature.properties.fips);
-      counties[fips] = [countyColor(feature), Math.round(pillarHeight(feature.properties) * 10) / 10, selectedCountyFips.has(fips) ? 1 : 0];
+      counties[fips] = [countyColor(feature), Math.round(pillarHeight(feature.properties, most) * 10) / 10, selectedCountyFips.has(fips) ? 1 : 0];
     }
     return JSON.stringify({ state: currentStateFips, counties });
   }
@@ -71,29 +74,40 @@
   // ---------- entry points used by map_app.js ----------
 
   let lastFeatures = [];
+  let wantedFeatures = null;                         // the newest map handed over, for when the voter figures arrive after it
+
+  function noteText() {
+    if (!voterRegFetchedForState.has(currentStateFips)) return "Registered-voter figures are unavailable right now, so the counties are flat.";
+    const asOf = voterRegAsOf[currentStateFips];
+    const when = asOf ? ` (${new Date(`${asOf}T12:00:00`).toLocaleDateString("en-US", { month: "long", year: "numeric" })})` : "";
+    return `Pillar height: registered voters${when}. Drag to turn and tilt, scroll or pinch to zoom, right-drag or two fingers to move.`;
+  }
 
   function show(features) {
     const map = mapElement();
     if (!map) return;
     lastFeatures = features;
+    mergeVoterRegIntoFeatures(features);
     propsByFips = new Map(features.map((f) => [String(f.properties.fips), f.properties]));
     if (features.every((f) => f.geometry)) shapes.set(currentStateFips, features);
     if (!localHost || !localHost.isConnected) {
       currentHost()?.remove();
       localHost = document.createElement("div");
-      localHost.id = "margin3d";
-      localHost.className = "margin3d-host";
+      localHost.id = "population3d";
+      localHost.className = "population3d-host";
       localHost.setAttribute("data-camera", cameraText());
       localHost.addEventListener("wheel", wheelZoom, { capture: true, passive: false });      // ahead of the controls' own, stepwise zoom
       const note = document.createElement("div");
-      note.className = "margin3d-note";
-      note.textContent = "Pillar height: winning margin. Drag to turn and tilt, scroll or pinch to zoom, right-drag or two fingers to move.";
+      note.className = "population3d-note";
       localHost.appendChild(note);
       const svgElement = map.querySelector("svg.app-svg");
       if (svgElement) svgElement.after(localHost);
       else map.prepend(localHost);
     }
-    layout()?.classList.add("margin3d-on");           // mirrored, so a broadcast display drops the city key too
+    const note = localHost.querySelector(".population3d-note");
+    const text = noteText();
+    if (note && note.textContent !== text) note.textContent = text;
+    layout()?.classList.add("population3d-on");       // mirrored, so a broadcast display drops the city key too
     cardFor = null;                                   // the figures may have changed under the pointer
     const scene = describe(features);
     if (localHost.getAttribute("data-scene") !== scene) localHost.setAttribute("data-scene", scene);
@@ -102,7 +116,7 @@
 
   function hide() {
     if (!localHost) return;
-    layout()?.classList.remove("margin3d-on");
+    layout()?.classList.remove("population3d-on");
     localHost.remove();
     localHost = null;
     hideCard();
@@ -110,9 +124,14 @@
 
   function sync(features) {
     syncButton();
+    wantedFeatures = features;
     if (eligible() && features.every((f) => f.geometry)) shapes.set(currentStateFips, features);      // what warm() builds from
-    if (mapType === "MARGIN3D" && eligible()) show(features);
-    else hide();
+    if (!(mapType === "POPULATION3D" && eligible())) { hide(); return; }
+    const state = currentStateFips;
+    if (voterRegFetchedForState.has(state)) { show(features); return; }
+    ensureVoterRegForCartogram(state).then(() => {   // a failed request still draws the map, and says the figures are unavailable
+      if (wantedFeatures === features && mapType === "POPULATION3D" && eligible() && currentStateFips === state) show(features);
+    });
   }
 
   // Written only when this page's own answer changes: a broadcast display, whose own page is elsewhere, keeps the class it mirrors from its controller.
@@ -121,7 +140,7 @@
     const now = eligible();
     if (now === offered || !layout()) return;
     offered = now;
-    layout().classList.toggle("has-margin3d", now);
+    layout().classList.toggle("has-population3d", now);
   }
 
   // ---------- drawing ----------
@@ -150,7 +169,7 @@
 
   function createView(THREE, OrbitControls) {
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
-    renderer.domElement.className = "margin3d-canvas";
+    renderer.domElement.className = "population3d-canvas";
     const scene = new THREE.Scene();
     scene.add(new THREE.AmbientLight(0xffffff, 1.15));
     const sun = new THREE.DirectionalLight(0xffffff, 1.55);
@@ -457,9 +476,9 @@
       place();
       paint();
     } catch (error) {
-      console.error("3D margin map failed", error);
+      console.error("3D population map failed", error);
       const host = currentHost();
-      const note = host?.querySelector(".margin3d-note");
+      const note = host?.querySelector(".population3d-note");
       if (note) note.textContent = "The 3D map could not be drawn on this device. Choose Geographic Map instead.";
     } finally {
       drawing = false;
@@ -647,11 +666,12 @@
 
   let warmed = false;
   function warm() {
-    if (warmed || !layout()?.classList.contains("has-margin3d")) return;
+    if (warmed || !layout()?.classList.contains("has-population3d")) return;
     const own = eligible();
     const fips = own ? currentStateFips : STATES.size === 1 ? [...STATES][0] : null;       // a display cannot tell which state while only one is offered
     if (own && !shapes.has(fips)) return;                                                  // the page's own shapes arrive with its map
     warmed = true;
+    if (own) ensureVoterRegForCartogram(fips);
     later(async () => {
       try {
         const { THREE, OrbitControls } = await loadLibraries();
@@ -679,11 +699,11 @@
     let wanted = false;
     try {
       // Leaving the state ends the 3D view; another view of the same state (a House district, say) only sets it aside.
-      if (mapType === "MARGIN3D" && !(mode === "state" && STATES.has(currentStateFips))) {
+      if (mapType === "POPULATION3D" && !(mode === "state" && STATES.has(currentStateFips))) {
         mapType = "GEOGRAPHIC";
         document.querySelectorAll("#map-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mapType === "GEOGRAPHIC"));
       }
-      wanted = mapType === "MARGIN3D" && eligible();
+      wanted = mapType === "POPULATION3D" && eligible();
     } catch (_) { /* the page's own scripts are not ready */ }
     if (!localHost) return;
     if (!wanted) { hide(); return; }
@@ -702,6 +722,6 @@
     setInterval(keepUp, 300);
   }
 
-  window.Margin3D = { sync, zoomBy, reset, eligible, get active() { return Boolean(localHost); } };
+  window.Population3D = { sync, zoomBy, reset, eligible, get active() { return Boolean(localHost); } };
   start();
 })();

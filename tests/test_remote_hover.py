@@ -43,7 +43,7 @@ def test_hover_is_passive_and_controller_only():
     ('display', 'none', True), ('display', 'url(https://foreign.test)', False),
     ('viewBox', '0 0 1024 768', True), ('viewBox', '0 0 1 1 2', False),
     ('width', '1024', True), ('width', 'expression(evil())', False),
-    # the 3D Margin Map's viewpoint: five numbers and nothing else
+    # the 3D Population Map's viewpoint: five numbers and nothing else
     ('data-camera', '-1.5774,1.2858,1,0,60', True), ('data-camera', '1,2,3', False), ('data-camera', '1,2,3,4,url(x)', False),
 ])
 def test_small_layout_attributes_remain_bounded(attribute, value, valid):

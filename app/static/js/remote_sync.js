@@ -836,7 +836,7 @@
   let widgetTransformOrigin = '';
   let emptyMapLayers = new WeakSet();
   const MAP_UI_NODE_IDS = new Set(['map-widget-layer','us-senate-balance-bar','us-house-balance-bar',
-    'back-to-world-btn','national-legend-panel','zoom-control','pen-clear-btn','country-key-panel','margin-legend-panel','margin3d']);
+    'back-to-world-btn','national-legend-panel','zoom-control','pen-clear-btn','country-key-panel','margin-legend-panel','population3d']);
   const pendingMapAttributes = new Map();
   let mapAttributeTimer = null;
   const MAP_NUMERIC_ATTRS = new Set(["opacity", "fill-opacity", "stroke-opacity", "stroke-width", "width", "height"]);
@@ -847,7 +847,7 @@
     if (name === 'class') return /^[A-Za-z0-9_ -]*$/.test(value);
     if (name === 'display') return /^(none|block|inline|inline-block|flex|grid)$/.test(value);
     if (name === 'viewBox') return /^[-+0-9.eE]+(?:[ ,]+[-+0-9.eE]+){3}$/.test(value);
-    if (name === 'data-camera') return /^[-+0-9.eE]+(?:,[-+0-9.eE]+){4}$/.test(value);   // the 3D map's viewpoint (margin_3d.js)
+    if (name === 'data-camera') return /^[-+0-9.eE]+(?:,[-+0-9.eE]+){4}$/.test(value);   // the 3D map's viewpoint (population_3d.js)
     if (MAP_NUMERIC_ATTRS.has(name)) return /^[-+0-9.eE]+$/.test(value);
     if (name === "transform") return value === "" || /^(?:(?:matrix|translate|scale|rotate|skewX|skewY)\([-+0-9., eE]+\)\s*)+$/.test(value);
     return /^(?:#[0-9a-fA-F]{3,8}|none|transparent|currentColor|(?:rgb|rgba|hsl|hsla)\([-+0-9.,%\s]+\))$/.test(value);
@@ -909,7 +909,7 @@
         // D3 routinely reapplies unchanged paths/classes during live refreshes.
         // Such mutations need neither an attribute message nor an SVG clone.
         if (rec.type === 'attributes' && rec.oldValue === target?.getAttribute(rec.attributeName)) continue;
-        if (target?.closest("#pen-cursor-dot,#pen-canvas,.margin3d-canvas")) continue;
+        if (target?.closest("#pen-cursor-dot,#pen-canvas,.population3d-canvas")) continue;
         if (rec.type === "characterData" && rec.target.parentElement?.hasAttribute("data-edn-count")) continue;
         const map = document.getElementById(MAP_REGION_ID);
         const inMap = map && (target === map || map.contains(target));
@@ -996,7 +996,7 @@
     let index = 0;
     function copyNode(el, definition = false) {
       if (el.nodeType !== Node.ELEMENT_NODE) return el.cloneNode(true);
-      if (el.id === 'pen-canvas' || el.id === 'pen-cursor-dot' || el.classList.contains('margin3d-canvas')) return null;   // each screen draws its own canvases
+      if (el.id === 'pen-canvas' || el.id === 'pen-cursor-dot' || el.classList.contains('population3d-canvas')) return null;   // each screen draws its own canvases
       const clone = el.cloneNode(false);
       if (el instanceof SVGElement || MAP_UI_NODE_IDS.has(el.id)) {
         if (index <= 50000) {
