@@ -94,7 +94,7 @@ def vacuum() -> None:
     con = sqlite3.connect(path, timeout=120, isolation_level=None)
     try:
         con.execute("VACUUM")
-        con.execute("PRAGMA optimize")
+        # No ANALYZE / PRAGMA optimize here or anywhere on this database: with query statistics SQLite picks plans that made the national map's queries 80 times slower.
         con.execute("PRAGMA wal_checkpoint(TRUNCATE)")      # a write-ahead log (the server) holds the rewritten file until this
         print("integrity:", con.execute("PRAGMA quick_check").fetchone()[0])
     finally:
