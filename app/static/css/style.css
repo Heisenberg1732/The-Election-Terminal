@@ -3883,7 +3883,6 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .population3d-canvas:active { cursor: grabbing; }
 .population3d-note { position: absolute; left: 0.8rem; bottom: 0.6rem; max-width: min(17rem, 40%); font-size: 0.72rem; line-height: 1.4; color: #4a5160; pointer-events: none; }
 #map:has(> .population3d-host) > svg.app-svg { visibility: hidden; }
-.app-layout.population3d-on #cities-legend { display: none !important; }      /* the model has no city pins */
 
 /* "Subdivision by: County | Municipality" -- offered only on NJ, PA, IL, NY, MI and AR (JS sets .has-subdivisions from /api/subdivisions) and only on a U.S. state map. */
 #subdivision-toggle { display: none; flex-wrap: wrap; }
