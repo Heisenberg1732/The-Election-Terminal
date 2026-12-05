@@ -2,6 +2,7 @@
 
 python -m ingestion.municipal_expansion --dataset pa-primary [--apply]
 python -m ingestion.municipal_expansion --dataset ny-monroe [--apply]
+python -m ingestion.municipal_expansion --dataset ny-city [--apply]     (New York City boroughs, certified general returns)
 python -m ingestion.municipal_expansion --dataset il-primary [--apply]
 
 Dry-run is the default. Sources, exclusions and arithmetic are written to output.
@@ -685,14 +686,137 @@ def clarity_expansion(db, state='NJ'):
     return output, report
 
 
+NYC_PAGE = 'https://vote.nyc/page/election-results-summary'
+NYC_BOROUGHS = {'001': ('New York', '36061'), '002': ('Bronx', '36005'), '003': ('Kings', '36047'),
+                '004': ('Queens', '36081'), '005': ('Richmond', '36085')}
+NYC_OFFICES = {'005': (OfficeType.GOVERNOR, None), '006': (OfficeType.OTHER_STATEWIDE, 'comptroller'),
+               '007': (OfficeType.ATTORNEY_GENERAL, None), '016': (OfficeType.HOUSE, True),
+               '017': (OfficeType.STATE_LEG_UPPER, True), '019': (OfficeType.STATE_LEG_LOWER, True)}
+NYC_HEADINGS = ['AD', 'ED', 'County', 'EDAD Status', 'Event', 'Party/Independent Body', 'Office/Position Title',
+                'District Key', 'VoteFor', 'Unit Name', 'Tally']
+# Ballots by method: counts of ballots cast, never of any candidate's votes.
+NYC_BALLOT_COUNTS = {'Public Counter', 'Manually Counted Emergency', 'Absentee / Military', 'Federal', 'Affidavit',
+                     'Emergency'}
+
+
+def nyc_ed_totals(text, borough):
+    """One borough's election-district CSV, summed per ballot line. Every row repeats the eleven headings before its values."""
+    lines = Counter()
+    seen = set()
+    for row in csv.reader(io.StringIO(text)):
+        if len(row) != 22 or row[:11] != NYC_HEADINGS:
+            raise ValueError('Unexpected New York City election-district layout')
+        value = dict(zip(NYC_HEADINGS, row[11:]))
+        if value['Event'] != 'General Election 2026 - 11/03/2026' or value['County'] != borough:
+            raise ValueError('File belongs to another election or borough')
+        key = (value['AD'], value['ED'], value['Unit Name'])
+        if key in seen:
+            raise ValueError(f'Duplicate New York City reporting line {key}')
+        seen.add(key)
+        label = ' '.join(value['Unit Name'].split())
+        if label in NYC_BALLOT_COUNTS:
+            continue
+        if label != 'Scattered' and not re.fullmatch(r'.+\([^()]+\)', label):
+            raise ValueError(f'Unrecognised New York City line {label!r}')
+        lines[label] += vote_integer(value['Tally'])
+    if not lines:
+        raise ValueError('No candidate lines in the New York City file')
+    return lines
+
+
+def nyc_certified_total(text, borough):
+    """The borough's total votes for the contest, from the Board's statement and return "for Certification"."""
+    totals = set()
+    for row in csv.reader(io.StringIO(text)):
+        cells = [c for c in row if c.strip()]
+        if not any('for Certification' in c for c in cells):
+            raise ValueError('Not a certification statement')
+        for i, cell in enumerate(cells):
+            # A long total section runs over several pages; only its last page prints "Total Votes".
+            if cell.startswith('Total for ') and cell.endswith(f' - {borough} County') and 'Total Votes' in cells[i:]:
+                totals.add(vote_integer(cells[cells.index('Total Votes', i) + 1]))
+    if len(totals) != 1:
+        raise ValueError(f'No single certified total for {borough}')
+    return totals.pop()
+
+
+def ny_city(db):
+    """New York City's certified November returns: each borough is one municipality, summed over its election districts."""
+    import html
+    import time
+    from urllib.parse import quote
+    from ingestion.municipal_county_import import candidate_columns
+    directory = CACHE / 'nyc_general_2026'
+    directory.mkdir(parents=True, exist_ok=True)
+    index = MunicipalityIndex('36')
+    matcher = RaceMatcher(db, '36', date(2026, 11, 3))
+    report = {'dataset': 'ny-city', 'source_url': NYC_PAGE, 'contests': [], 'unmatched_races': [], 'rejected': []}
+    output = []
+    with httpx.Client(timeout=60, follow_redirects=True, headers={'User-Agent': 'Mozilla/5.0'}) as client:
+        page = client.get(NYC_PAGE)
+        page.raise_for_status()
+        links = [html.unescape(link) for link in re.findall(r'href="([^"]*/20261103General Election/[^"]+ EDLevel\.csv)"', page.text)]
+
+        def read(link):
+            path = directory / link.rsplit('/', 1)[1]
+            if not path.exists():
+                response = client.get('https://vote.nyc' + quote(link))
+                response.raise_for_status()
+                if response.content.lstrip()[:1] == b'<':
+                    raise ValueError('Expected a CSV, not an HTML page')
+                staged = path.with_suffix('.tmp')
+                staged.write_bytes(response.content)
+                staged.replace(path)
+                time.sleep(0.2)
+            return path.read_text(encoding='utf-8-sig')
+
+        for link in sorted(set(links)):
+            filename = link.rsplit('/', 1)[1]
+            if filename[:3] not in NYC_BOROUGHS or filename[3:6] not in NYC_OFFICES:
+                continue
+            borough, county = NYC_BOROUGHS[filename[:3]]
+            office, district = NYC_OFFICES[filename[3:6]]
+            if district is True:
+                district = str(int(filename[6:11]))
+            try:
+                lines = nyc_ed_totals(read(link), borough)
+                certified = nyc_certified_total(read(link.replace(' EDLevel.csv', ' Recap.csv')), borough)
+                if sum(lines.values()) != certified:
+                    raise ValueError(f'Election districts sum to {sum(lines.values())}, the certified total is {certified}')
+            except (httpx.HTTPError, ValueError) as exc:
+                report['rejected'].append({'file': filename, 'reason': str(exc)[:250]})
+                continue
+            labels = list(lines)
+            choices = [{'name': re.sub(r'\s*\([^()]+\)$', '', label), 'write_in': label == 'Scattered'} for label in labels]
+            race, columns = candidate_columns(matcher, (office, district), 'GENERAL', choices)
+            if not race:
+                report['unmatched_races'].append({'file': filename, 'lines': labels})
+                continue
+            geoid = index.items[county][0][0]
+            if len(index.items[county]) != 1:
+                raise ValueError(f'{borough} is expected to be one municipality')
+            votes = {cid: sum(lines[labels[i]] for i in indices) for cid, indices in columns.items()}
+            if certified - sum(votes.values()) > max(votes.values()):
+                report['rejected'].append({'file': filename, 'reason': 'Most votes are for choices this race does not list'})
+                continue
+            for cid, value in votes.items():
+                output.append({'race_id': race.id, 'candidate_id': cid, 'geoid': geoid, 'votes': value,
+                               'total_votes': certified, 'pct_reporting': 1, 'is_final': False,
+                               'source_name': f'NYC Board of Elections 2026 general certified returns ({borough})',
+                               'source_url': NYC_PAGE})
+            report['contests'].append({'file': filename, 'race_id': race.id, 'borough': borough, 'total_votes': certified,
+                                       'candidate_votes': votes})
+    return output, report
+
+
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--dataset', choices=['pa-primary', 'ny-monroe', 'il-primary', 'nj-clarity', 'il-clarity'], required=True)
+    parser.add_argument('--dataset', choices=['pa-primary', 'ny-monroe', 'ny-city', 'il-primary', 'nj-clarity', 'il-clarity'], required=True)
     parser.add_argument('--apply', action='store_true')
     args = parser.parse_args(argv)
     from app.db import SessionLocal
     with SessionLocal() as db:
-        rows, report = {'pa-primary': pa_primary, 'ny-monroe': ny_monroe, 'il-primary': il_primary,
+        rows, report = {'pa-primary': pa_primary, 'ny-monroe': ny_monroe, 'ny-city': ny_city, 'il-primary': il_primary,
                         'nj-clarity': lambda d: clarity_expansion(d, 'NJ'),
                         'il-clarity': lambda d: clarity_expansion(d, 'IL')}[args.dataset](db)
         report['generated_at'] = datetime.now(timezone.utc).isoformat()
