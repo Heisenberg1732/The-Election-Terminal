@@ -31,3 +31,11 @@ def test_pages_describe_themselves_for_search_and_link_previews():
         assert tag in head, tag
     icon = client.get("/favicon.ico")
     assert icon.status_code == 200 and icon.content[:4] == b"\x00\x00\x01\x00"
+
+
+def test_views_inside_the_home_page_are_not_listed_by_search_engines():
+    client = TestClient(app)
+    home = client.get("/").text.split("</head>")[0]
+    assert '<link rel="canonical" href="https://theelectionterminal.com/">' in home and "noindex" not in home
+    view = client.get("/?country=GMB").text.split("</head>")[0]
+    assert '<meta name="robots" content="noindex, follow">' in view and 'rel="canonical"' not in view
