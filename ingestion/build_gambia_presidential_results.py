@@ -1,8 +1,9 @@
 """Builds app/static/data/gambia_presidential_results.json for The Gambia's presidential election of Saturday 5 December 2026: one round, most votes wins.
 
 Before polls close (17:00 GMT) the file holds the candidates, every constituency's registered voters and the 4 December 2021 result for comparison. After
-that the count is read from The Standard's results file (app/services/gambia_standard_client.py) and from The Alkamba Times' results desk
-(app/services/gambia_alkamba_client.py): a constituency takes The Standard's figures where it has them and the desk's otherwise. It is summed to
+that the count is read from The Standard's results file (app/services/gambia_standard_client.py; on the server, the copy the owner's laptop carries to it,
+app/services/gambia_relay.py) and from The Alkamba Times' results desk (app/services/gambia_alkamba_client.py): a constituency takes whichever says more (a
+whole result over a partial one, the larger of two partial counts), and The Standard's where both are whole. It is summed to
 constituencies, the seven administrative areas and the country. A count stamped before polls close is ignored, and a failed or emptied read never blanks
 results already held.
 
@@ -30,6 +31,7 @@ from pathlib import Path
 
 from app.services import call_characterization as characterization
 from app.services import gambia_alkamba_client as alkamba
+from app.services import gambia_relay
 from app.services import gambia_standard_client as standard
 from app.services import vote_projection
 from ingestion import batch_log, portrait_manifest
@@ -211,12 +213,13 @@ def build(feed: standard.Feed | None, previous: dict, baseline: dict, registered
             "pollingCentres": live.polling_centres if live else kept.get("pollingCentres"),
             "status": "awaiting", "updatedAt": None, "votes": None, "total": 0, "partial": False, "note": None,
         }
-        if usable:
-            count = usable.constituencies[key]
-            if count.votes:
-                row.update(status=count.status, updatedAt=count.updated_at, votes=count.votes, total=sum(count.votes.values()), publisher=count.publisher,
-                           partial=count.partial, note=count.note)
-        if not row["votes"] and closed and kept.get("votes") and (not usable or kept.get("publisher") not in [name for name, _page in publishers]):
+        count = usable.constituencies[key] if usable else None
+        # figures already held from a source that was not read this time stay, unless what was read says at least as much
+        unread = closed and bool(kept.get("votes")) and (not usable or kept.get("publisher") not in [name for name, _page in publishers])
+        if count and count.votes and not (unread and rank(kept["votes"], kept.get("partial", False)) > rank(count.votes, count.partial)):
+            row.update(status=count.status, updatedAt=count.updated_at, votes=count.votes, total=sum(count.votes.values()), publisher=count.publisher,
+                       partial=count.partial, note=count.note)
+        elif unread:
             row.update(status=kept["status"], updatedAt=kept.get("updatedAt"), votes=kept["votes"], total=kept["total"], publisher=kept.get("publisher"),
                        partial=kept.get("partial", False), note=kept.get("note"))
         row["id"] = key
@@ -251,18 +254,24 @@ def build(feed: standard.Feed | None, previous: dict, baseline: dict, registered
     }
 
 
+def rank(votes: dict | None, partial: bool) -> tuple[int, int]:
+    """How much a constituency's figures say: a whole result over a partial one over nothing, and the larger of two partial counts."""
+    if not votes:
+        return 0, 0
+    return (1, sum(votes.values())) if partial else (2, 0)
+
+
 def merge(first: standard.Feed | None, second: standard.Feed | None) -> standard.Feed | None:
     """One count from the two readings. For each constituency a whole result outranks a partial one and a partial one nothing; between two partial counts the
     larger; between two whole results the first source's."""
     if not first or not second:
         return first or second
 
-    def rank(row: standard.ConstituencyCount) -> tuple[int, int]:
-        if not row.votes:
-            return 0, 0
-        return (1, sum(row.votes.values())) if row.partial else (2, 0)
-
-    constituencies = {key: max((row, second.constituencies[key]), key=rank) for key, row in first.constituencies.items()}
+    constituencies = {key: max((row, second.constituencies[key]), key=lambda c: rank(c.votes, c.partial)) for key, row in first.constituencies.items()}
+    differ = sorted(key for key, row in first.constituencies.items()
+                    if row.votes and not row.partial and (other := second.constituencies[key]).votes and not other.partial and other.votes != row.votes)
+    if differ:
+        logger.warning("The sources give different whole results for %s; %s is shown", ", ".join(differ), first.publishers[0][0])
     stamps = [s for s in (first.last_result_at, second.last_result_at) if s]
     return standard.Feed(first.generated_at, max(stamps, default=None), constituencies,
                          sorted(k for k in {*first.withheld, *second.withheld} if not constituencies[k].votes), first.publishers + second.publishers)
@@ -287,7 +296,7 @@ def read_alkamba(registered: dict[str, tuple[int, int | None]]) -> standard.Feed
 
 
 def read_feed(previous: dict) -> standard.Feed | None:
-    first = read_standard()
+    first = read_standard() or gambia_relay.read(candidate_ids={c["id"] for c in roster.CANDIDATES}, constituency_ids=set(AREA_OF), now=datetime.now(timezone.utc))
     if first:
         registered = {key: (row.registered, row.polling_centres) for key, row in first.constituencies.items()}
     else:

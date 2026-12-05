@@ -1,9 +1,11 @@
 """The Gambia's 2026 presidential election: the live count's checks and the rules that call it. No network: the feed is built here in The Standard's shape."""
+import json
 from datetime import timedelta
 
 import pytest
 
 from app.services import gambia_alkamba_client as alkamba
+from app.services import gambia_relay as relay
 from app.services import gambia_standard_client as standard
 from app.services.gambia_presidential_updater import next_wait
 from ingestion import build_gambia_presidential_results as build
@@ -147,6 +149,28 @@ def test_a_refusal_is_accepted_and_not_repeated(monkeypatch):
         with pytest.raises(standard.Refused):
             standard.fetch(Session())
     assert len(calls) == 1
+
+
+def test_the_relayed_copy_is_checked_and_expires(tmp_path):
+    feed = parsed(payload(reported=("bakau",), note="Partial: 1 of 20 polling centres"))
+    path = tmp_path / "gambia_relay.json"
+    path.write_text(json.dumps(relay.to_json(feed, AFTER)), encoding="utf-8")
+    ids = dict(candidate_ids=CANDIDATES, constituency_ids=set(AREA_OF))
+    assert relay.read(now=AFTER, path=path, **ids).constituencies == feed.constituencies
+    assert relay.read(now=AFTER + relay.MAX_AGE + timedelta(seconds=1), path=path, **ids) is None
+    bad = relay.to_json(feed, AFTER)
+    bad["constituencies"]["bakau"]["votes"]["adama-barrow"] = REGISTERED * 2
+    path.write_text(json.dumps(bad), encoding="utf-8")
+    assert relay.read(now=AFTER, path=path, **ids) is None
+
+
+def test_figures_from_a_source_not_read_give_way_only_to_better_ones(tmp_path):
+    whole = build.build(parsed(payload(reported=("bakau",))), {}, baseline(), {}, AFTER, state_dir=tmp_path)
+    smaller = desk(desk_row(state="counting", barrow=100, darboe=10))                       # the first source's copy has expired: only the desk is read
+    kept = build.build(smaller, whole, baseline(), {}, AFTER, state_dir=tmp_path)["constituencies"]["bakau"]
+    assert kept["total"] == 10_000 and not kept["partial"]
+    better = build.build(desk(desk_row()), whole, baseline(), {}, AFTER, state_dir=tmp_path)["constituencies"]["bakau"]
+    assert better["votes"]["adama-barrow"] == 6_000
 
 
 def test_the_updater_wakes_when_polls_close():
