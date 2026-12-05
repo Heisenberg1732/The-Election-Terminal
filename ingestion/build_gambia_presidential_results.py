@@ -52,6 +52,7 @@ EXTRA_UNIT_SD = 0.15             # Gambian constituencies differ sharply from th
 MAJOR_AREA_SHARE = 0.10
 HEARD_SHARE = 0.05               # of an area's electorate: partial counts amounting to less do not yet say how the area is voting
 MAX_PARTIAL = 0.95               # a partial count is never taken to be further on than this
+TURNOUT_SHARE = 0.05             # of the national register: until finished constituencies cover this much, turnout is taken from 2021, not from them
 CONTEST = "gambia_presidential"
 SOURCES = [
     "https://iec.gm/",
@@ -101,8 +102,9 @@ def previous_election(baseline: dict) -> dict:
 def measure(rows: list[dict], baseline: dict) -> None:
     """Gives every constituency `fraction` (how much of its expected vote is in) and `votesLeft` (None while nothing anywhere is in)."""
     whole = [r for r in rows if r["votes"] and not r["partial"] and r["registered"]]
-    if whole:
-        turnout = min(1.0, sum(r["total"] for r in whole) / sum(r["registered"] for r in whole))
+    sampled = sum(r["registered"] for r in whole)
+    if whole and sampled >= TURNOUT_SHARE * sum(r["registered"] for r in rows):
+        turnout = min(1.0, sum(r["total"] for r in whole) / sampled)
     else:
         last = baseline["constituencies"].values()
         turnout = sum(r["cast"] for r in last) / sum(r["electorate"] for r in last)
