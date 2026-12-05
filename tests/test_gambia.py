@@ -67,8 +67,16 @@ def test_one_constituency_is_too_early_to_call(tmp_path):
     national = out["national"]
     assert out["status"] == "COUNTING" and national["reporting"] == 1 and national["winner"] is None
     assert national["callCharacterization"]["state"] == build.characterization.TOO_EARLY
-    assert national["expectedFraction"] == pytest.approx(1 / 53, abs=1e-4) and national["votesLeft"] == 52 * 10_000
+    last = baseline()["constituencies"].values()
+    turnout_2021 = sum(r["cast"] for r in last) / sum(r["electorate"] for r in last)
+    # one small constituency says nothing about national turnout: the 2021 figure is used for what is still to come
+    assert national["expectedFraction"] == pytest.approx(1 / 53, abs=1e-4) and national["votesLeft"] == 52 * round(REGISTERED * turnout_2021)
     assert national["mostOutstanding"] == 52 * REGISTERED
+
+
+def test_turnout_is_taken_from_this_count_once_enough_of_it_is_finished(tmp_path):
+    national = built(payload(reported=sorted(AREA_OF)[:5]), tmp_path)["national"]
+    assert national["votesLeft"] == 48 * 10_000
 
 
 def test_a_partial_count_is_never_a_finished_constituency(tmp_path):
