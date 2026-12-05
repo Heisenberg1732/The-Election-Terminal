@@ -357,6 +357,12 @@
       <div class="county-detail-panel" id="israel-region-detail-panel">
         <div id="israel-region-detail"></div>
       </div>
+      <div class="office-type-toggle" id="gambia-office-toggle">
+        <button type="button" data-office="PRESIDENT" class="active">President</button>
+      </div>
+      <div class="county-detail-panel" id="gambia-region-detail-panel">
+        <div id="gambia-region-detail"></div>
+      </div>
       <div class="office-type-toggle" id="taiwan-office-toggle">
         <button type="button" data-office="MAYOR" class="active">Mayors &amp; Magistrates</button>
       </div>
@@ -806,6 +812,7 @@
       <div id="nz-party-vote-summary" class="peru-candidate-list"></div>
       <div id="spain-candidate-list" class="peru-candidate-list"></div>
       <div id="taiwan-candidate-list" class="peru-candidate-list"></div>
+      <div id="gambia-candidate-list" class="peru-candidate-list"></div>
       <div id="county-panel-content">
       <div id="race-summary"><p class="hint">Select a race to see results.</p></div>
       <div id="polling-summary"></div>
@@ -1023,6 +1030,8 @@
       "bulgaria_cities.json": "{{ static_version('data/bulgaria_cities.json') }}",
       "spain_country.geojson": "{{ static_version('data/spain_country.geojson') }}",
       "spain_election_results.json": "{{ static_version('data/spain_election_results.json') }}",
+      "gambia_areas.geojson": "{{ static_version('data/gambia_areas.geojson') }}",
+      "gambia_constituencies.geojson": "{{ static_version('data/gambia_constituencies.geojson') }}",
       "taiwan_local_results.json": "{{ static_version('data/taiwan_local_results.json') }}",
       "taiwan_counties.geojson": "{{ static_version('data/taiwan_counties.geojson') }}",
       "taiwan_township_results.json": "{{ static_version('data/taiwan_township_results.json') }}",
@@ -1077,6 +1086,7 @@
   <script src="/static/js/local_results_card.js?v={{ static_version('js/local_results_card.js') }}"></script>
   <script src="/static/js/result_presentation.js?v={{ static_version('js/result_presentation.js') }}"></script>
   <script src="/static/js/swing_maps.js?v={{ static_version('js/swing_maps.js') }}"></script>
+  <script src="/static/js/gambia.js?v={{ static_version('js/gambia.js') }}"></script>
   <script src="/static/js/taiwan.js?v={{ static_version('js/taiwan.js') }}"></script>
   <script src="/static/js/seat_dots.js?v={{ static_version('js/seat_dots.js') }}"></script>
   <script src="/static/js/seat_year.js?v={{ static_version('js/seat_year.js') }}"></script>

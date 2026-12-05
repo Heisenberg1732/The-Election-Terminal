@@ -11,9 +11,18 @@
    "is_license_or_source_note": false
   },
   {
+   "path": ".sweden_precinct_results.json.l7_sya8m.tmp",
+   "bytes": 8475436,
+   "sha256": "f2e11abe7186df794c241b901ab25a69850d1781d6d758de92f7462a72140770",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "alberta_referendum.json",
-   "bytes": 108548,
-   "sha256": "947499ebc4318ef18cf236112d674b9c8a9d7e51239012921803a86b78b08ba6",
+   "bytes": 108375,
+   "sha256": "949225b33a045d2a8635bbcd6592f9ed2918090c33ce8db38be44e09ac264ec4",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_alberta_referendum.py",
@@ -204,8 +213,8 @@
   },
   {
    "path": "australia_polls.json",
-   "bytes": 21863,
-   "sha256": "e12ff8da669865509c7e463989568a5f919c4e95ca88b0e9f6dd04cbf979dd14",
+   "bytes": 25450,
+   "sha256": "e315462f460a494987414f48bed74e2a884b18820ab4c7831daaf8671e37c1b0",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_australia_polls.py",
@@ -291,8 +300,8 @@
   },
   {
    "path": "australia_vic_election_results.json",
-   "bytes": 142166,
-   "sha256": "f62da870483ce4b0e7d048d4398530aa2ea0d2ad3f9ec45510d7a38de67c9f5f",
+   "bytes": 493754,
+   "sha256": "8ba96ceb1051d3d190feabe919cb4b6c0e3d2d55e826b4fb87988b2b4ab903d2",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_australia_state_districts.py",
@@ -307,6 +316,32 @@
     "ingestion/build_vic_election_results.py",
     "ingestion/build_vic_live_results.py",
     "app/services/datasheet_pdf.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "australia_vic_people.json",
+   "bytes": 1831,
+   "sha256": "53ec9e6abb2aa10a16013e824ff994fa2707e3f0297575a7a1d42620089697d1",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/build_vic_live_results.py"
+   ],
+   "likely_builders": [
+    "ingestion/build_vic_live_results.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "australia_vic_turnout_baseline.json",
+   "bytes": 21698,
+   "sha256": "10eb1edfc6ff3631b1dd38a276f69e4f0536eb585c440c95af484dbba8e3f902",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "app/services/vic_vote_estimate.py"
+   ],
+   "likely_builders": [
+    "app/services/vic_vote_estimate.py"
    ],
    "is_license_or_source_note": false
   },
@@ -339,8 +374,8 @@
   },
   {
    "path": "bc_election_2026.json",
-   "bytes": 65061,
-   "sha256": "3d4d03e5c643c33c82e9bedb8d9f2b5812d00ee1c9499a385fd88b2e20f9f9d9",
+   "bytes": 57657,
+   "sha256": "c7b6e0e7e14b037064c8180595fe52758a45a26943dcaa7a1634e17aba540a96",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_bc_live_results.py",
@@ -394,7 +429,7 @@
   {
    "path": "brazil_election_results.json",
    "bytes": 48311,
-   "sha256": "c5786b2ebecafdba31550fd522dd75c157434fbd93eaff8d75796b1d70523e4b",
+   "sha256": "518d14892c6ebf8288c932bdc82380fbf16cc2afebaf448eb062ae0aea5a125a",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_brazil_results.py",
@@ -539,8 +574,8 @@
   },
   {
    "path": "bulgaria_president_results.json",
-   "bytes": 711705,
-   "sha256": "ffe13af508a7d40e5298fa98d21ec1408038ee87119008a663c3f9d9aa7eea4a",
+   "bytes": 711384,
+   "sha256": "bf1b4256015214c818d58ae2b57b0aeb46b9823ccd39799d7b017482173afca8",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_bulgaria_president_results.py",
@@ -847,7 +882,7 @@
   {
    "path": "early_vote.json",
    "bytes": 596496,
-   "sha256": "fd39a3666d1c312c41a5a8fb9baceb08874468695a272417064b93852293c950",
+   "sha256": "cf38199f22a29f599c4bd7055ae4e3eb6b14ae390e9ddd6586171ac2d3b22b12",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_early_vote.py",
@@ -879,7 +914,7 @@
   {
    "path": "early_vote_county_parties.json",
    "bytes": 38712,
-   "sha256": "d1174ab217e1fdf94f7541657df7aad22865675d4ecbd72d66deef72027ca3f3",
+   "sha256": "672dcb85b3e42d3b021601a14c06b364226423830d4f50c287e2a524e75c6d54",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_county_early_vote_parties.py",
@@ -895,8 +930,8 @@
   },
   {
    "path": "early_vote_nbc.json",
-   "bytes": 62956,
-   "sha256": "40eac79042ef95093b25f5b3b53ad6e16b9f7e09f17af62f1700d6bf580d16b2",
+   "bytes": 62986,
+   "sha256": "585c2bd049c96d2838eb5efab1527b9ed6365fdc168a18da2853a1b112d3c265",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_early_vote_nbc.py",
@@ -912,8 +947,8 @@
   },
   {
    "path": "early_vote_official_fl.json",
-   "bytes": 20716,
-   "sha256": "862682c52897366e60aa85e1ff2849a2255fa8fa7006337ce9b471ee977128c8",
+   "bytes": 20712,
+   "sha256": "5470cbb768f668de35a6417e0aa43ed9f9206b9d6cb55449949c89a6a29ba715",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/official_fl_early_vote.py",
@@ -930,7 +965,7 @@
   {
    "path": "early_vote_official_nc.json",
    "bytes": 26588,
-   "sha256": "6808a713d197173dd91b614cefa4951d4bfbd1616e88f065b1b240f98155b957",
+   "sha256": "f612db96bee9dedb13fac164fa6785111c56006643175d66143aab546eafa419",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/official_nc_early_vote.py",
@@ -947,7 +982,7 @@
   {
    "path": "early_vote_pdi.json",
    "bytes": 5549,
-   "sha256": "d8b54950dc0406498de8908b09af8ea79aeb048a1c642b061ff7641ad3c79783",
+   "sha256": "eeba32468232777b4d83ca29efb06d15ea2883ebe3b8eeb250121a6b4d7a326a",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_pdi_early_vote.py",
@@ -964,7 +999,7 @@
   {
    "path": "early_vote_texas_history.json",
    "bytes": 3757,
-   "sha256": "35c2202ce3e6af81a768a65e976b947e483177fba93eedcfeade8125e4d3aa50",
+   "sha256": "8659e9ed6494a4caa6351fb7fc4bbd2c73d77e797518d52ca888a44011c95f6f",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_texas_full_primary_history.py",
@@ -975,6 +1010,21 @@
     "ingestion/build_texas_full_primary_history.py",
     "app/services/early_vote_collector.py",
     "app/services/early_vote_service.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "election_backgrounds.json",
+   "bytes": 192531,
+   "sha256": "9b9abae4f6374052e0d08a3e580743a9c572bb2d877cfa28580a4e9337380323",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_election_backgrounds.py",
+    "app/templates/map.html",
+    "app/static/js/election_background.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_election_backgrounds.py"
    ],
    "is_license_or_source_note": false
   },
@@ -992,9 +1042,24 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "electoral_votes_2028.json",
+   "bytes": 3663,
+   "sha256": "767f770ef26545692550d80c87b1cddc4a3f4c24a79adf1efbf7d1b4c07fa458",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_presidential_electoral_votes.py",
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_presidential_electoral_votes.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "elsalvador_candidates.json",
-   "bytes": 1053,
-   "sha256": "a7a9697bda3a4b3956819c0a19254d586c4958f63e621171d52aba16b1f90e6b",
+   "bytes": 1052,
+   "sha256": "42f0dc1b9e1443d3235e835292a436898338b202a7756c978348593a12817f0f",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_elsalvador_candidates.py",
@@ -1096,8 +1161,8 @@
   },
   {
    "path": "estonia_parties.json",
-   "bytes": 2589,
-   "sha256": "1da76e982b0d8b864c038184f5fc01c50ed0ff5d83527c4249691e0f8afbf01f",
+   "bytes": 2581,
+   "sha256": "6f12e1f602cf8f9e0ffa25223ed28ba3bf7a3285b77e208a324bbf93fbaad819",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_estonia_parties.py",
@@ -1115,8 +1180,8 @@
   },
   {
    "path": "estonia_polls.json",
-   "bytes": 18524,
-   "sha256": "efe91bba5d04862f0123a7a83725303779b8299a86d138c0bf9751ee9c2b8446",
+   "bytes": 20124,
+   "sha256": "31c9bf669d7b3e3ab2de511e06e57151fa79236870be8c4fa0f32f2c6993bb27",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_estonia_polls.py",
@@ -1172,8 +1237,8 @@
   },
   {
    "path": "france_candidates.json",
-   "bytes": 4290,
-   "sha256": "f9a3409650cade8a3f800cc9839619b689aae94255b48e5af32097d2f204be53",
+   "bytes": 4169,
+   "sha256": "95ac58d26696c6a91f6aa07a40627d2a79d11644a11def0683af7d71402b45c8",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_france_candidates.py",
@@ -1223,8 +1288,8 @@
   },
   {
    "path": "france_polls.json",
-   "bytes": 136226,
-   "sha256": "03bd018b97b93991ccd25a53be0fa06d56ad35d7ee0dc5861bcc93db44736933",
+   "bytes": 151234,
+   "sha256": "791afe1627faf36a108cac7052010def78e913af9c30d3904b0fe874cb17a270",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_france_polls.py",
@@ -1258,6 +1323,74 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "gambia_areas.geojson",
+   "bytes": 88922,
+   "sha256": "a6d415fe08c83b7a2b4d51ddca6d12b5ede8de2a66457f15c899cfabdf9890f5",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_gambia_geography.py",
+    "app/templates/map.html",
+    "app/static/js/gambia.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_gambia_geography.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "gambia_constituencies.geojson",
+   "bytes": 156796,
+   "sha256": "310b3018c428e898d9beb98a9873bf9506b1898cf0ba789ad08154d65ef13ff9",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_gambia_geography.py",
+    "ingestion/build_gambia_presidential_results.py",
+    "app/templates/map.html",
+    "app/static/js/gambia.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_gambia_geography.py",
+    "ingestion/build_gambia_presidential_results.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "gambia_polls.json",
+   "bytes": 1935,
+   "sha256": "134c8f5163fdbc07d496f2f12389798292f404a460240d8deca1be1d71c3b0c8",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/build_gambia_polls.py",
+    "ingestion/pollster_label_inventory.py",
+    "app/api/routes_map.py",
+    "app/services/datasheet_pdf.py"
+   ],
+   "likely_builders": [
+    "ingestion/build_gambia_polls.py",
+    "ingestion/pollster_label_inventory.py",
+    "app/services/datasheet_pdf.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "gambia_presidential_results.json",
+   "bytes": 24280,
+   "sha256": "c2857b4047237a07d02a37cb14e91a6cdf90b733d726016e95b58a2f3d187b7c",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/build_gambia_presidential_results.py",
+    "app/services/election_calendar_service.py",
+    "app/services/gambia_presidential_updater.py",
+    "app/static/js/gambia.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_gambia_presidential_results.py",
+    "app/services/election_calendar_service.py",
+    "app/services/gambia_presidential_updater.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "germany_baden_wurttemberg_constituencies.geojson",
    "bytes": 1152721,
    "sha256": "b68c72eb57a10a084fde77b67a3f5d11ee6cad8da2dc4af0ca6ca89caae23c24",
@@ -1274,8 +1407,8 @@
   },
   {
    "path": "germany_berlin_constituencies.geojson",
-   "bytes": 2112307,
-   "sha256": "35499a92bd644c3058b2f8af73f7d1415ae0eada1c72824e510da6d49abf1625",
+   "bytes": 2112234,
+   "sha256": "99cf98c4defdc10617ad9ebec04bc3a3c239c0d346d74245df80575b32eadde6",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/scrape_germany_landtag_results.py",
@@ -1289,8 +1422,8 @@
   },
   {
    "path": "germany_mecklenburg_vorpommern_constituencies.geojson",
-   "bytes": 1011036,
-   "sha256": "f4d77251c970d88df44c750d88ec31ab0aae391307b4745aff969df136bf499f",
+   "bytes": 1011064,
+   "sha256": "dfd0b6f6266e3dd0399a5ced5f4d142a80205208eae6e445f17ed6ab0f371b4b",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/scrape_germany_landtag_results.py",
@@ -1319,8 +1452,8 @@
   },
   {
    "path": "germany_sachsen_anhalt_constituencies.geojson",
-   "bytes": 3328154,
-   "sha256": "cb90eca2631b62129ed2f1b12a3443c0aef90fe31c5a61e79f2437f01b1dbb68",
+   "bytes": 3328676,
+   "sha256": "ab136eb49ba94985076a951c8ab9ecb8fa0300a300361e5cf51654d52a207688",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/scrape_germany_landtag_results.py",
@@ -1498,8 +1631,8 @@
   },
   {
    "path": "israel_election_results.json",
-   "bytes": 17437,
-   "sha256": "e56f9a56600b429ac1a96d52bbb006dd2c852016fb683dc78f6373dfb5cf76e3",
+   "bytes": 17433,
+   "sha256": "06eb7b29b631926983b6e120c03a504889f7194ba72583da67963d53483cedc5",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_israel_election_results.py",
@@ -1519,8 +1652,8 @@
   },
   {
    "path": "israel_polls.json",
-   "bytes": 43369,
-   "sha256": "f5a69db1835d6ce9f5c130bd96e922c23044a378a9b2a9d303e8c4467b5cf5a8",
+   "bytes": 43385,
+   "sha256": "f1202a5e9e2b9a33814f7dd0c1b1c2984ae8a33979343461b6f66a5228c0f8b4",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_israel_election_results.py",
@@ -1595,8 +1728,8 @@
   },
   {
    "path": "italy_polls.json",
-   "bytes": 84751,
-   "sha256": "94510041670d076c8f6c797403deab776b943011563857ae73d666ae84d31f24",
+   "bytes": 88858,
+   "sha256": "9a366a757b4b08b1879439be76039de2d3e7422a307b62eda2f87b4d02166be2",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_italy_polls.py",
@@ -1929,8 +2062,8 @@
   },
   {
    "path": "leg_finland_parties.json",
-   "bytes": 2218,
-   "sha256": "3a4bca76735059a6f0588fdaa171dfd39618b74601d63fad7c82bc86599eb7a1",
+   "bytes": 2253,
+   "sha256": "f790ef8b01504ea1705344d1675b0ae5c7833c082bdc9dd9016ae075cb628eac",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -1938,8 +2071,8 @@
   },
   {
    "path": "leg_finland_polls.json",
-   "bytes": 6777,
-   "sha256": "f21110d41744632c9b76c2323be40bfa2dcd6fe4b926be4a980778c116356b97",
+   "bytes": 7039,
+   "sha256": "ecbc6dc733f69e57d31eef003a004392e419284326cd0938b673a5b5e2114695",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/polling_sources.py",
@@ -1966,8 +2099,8 @@
   },
   {
    "path": "leg_greece_parties.json",
-   "bytes": 3185,
-   "sha256": "025d35982accb8d9ecd3c450d0d358c81a8d22790e3261accf900c557d9e8b9c",
+   "bytes": 3292,
+   "sha256": "c5f93d26c4e42d9276b1baa9cb0c5d865d1b92024c422406166a156a2a0cb10f",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -2011,8 +2144,8 @@
   },
   {
    "path": "leg_mexico_polls.json",
-   "bytes": 6618,
-   "sha256": "c0150d9d41262566ef3142ebd1f0165e8e2622db898b49d9e3a792b60165ff3e",
+   "bytes": 6834,
+   "sha256": "1c6a681cefaef98ae8d97ac05f9d274c4899b11c7c9f716bbaf9cd852f0c4a42",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/polling_sources.py",
@@ -2035,8 +2168,8 @@
   },
   {
    "path": "leg_montenegro_parties.json",
-   "bytes": 2893,
-   "sha256": "852f33eab3e271300322308bc4338f06a140a016ad10ce8bd200e56ba37015e4",
+   "bytes": 2954,
+   "sha256": "8ba45ecca91d9396cdf31885018dc51e51260e1e9d041f3b387362a0b6bae680",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -12181,8 +12314,8 @@
   },
   {
    "path": "navigation/manifest.json",
-   "bytes": 70356,
-   "sha256": "d3c10e866e745641ffd876a175512ce68f53c080e86e5013f6b01954f5f107f6",
+   "bytes": 72438,
+   "sha256": "6605009710e55a9b8d52055a752620bc7e30cd38edc941badb9524e8b3fc2493",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_combined_manifest.py",
@@ -12198,6 +12331,24 @@
     "ingestion/build_legislature_units.py",
     "ingestion/build_presidential_manifest.py"
    ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_05.1483fde4ebe4015b.geojson",
+   "bytes": 1768352,
+   "sha256": "1483fde4ebe4015b7225d65079544b4467ba0b80ff594aa63b23dca7b507cf6d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_05.1483fde4ebe4015b.geojson.gz",
+   "bytes": 531155,
+   "sha256": "8053d2ec67ef349590d6b3f9332b27ac42e3f3eef622df914fce079e1215fbd9",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
    "is_license_or_source_note": false
   },
   {
@@ -12267,6 +12418,42 @@
    "path": "navigation/municipal_05_0501.552cd5634b981695.geojson.gz",
    "bytes": 160748,
    "sha256": "51c0f7ce16d0c1a2f771b6c74572df9920516f0afb6f726107d7e731e78f3a7d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_05_0501.f56fa632db8d370e.geojson",
+   "bytes": 686675,
+   "sha256": "f56fa632db8d370e48ebe21428c4c4849d17f485fa030023f940683e811a7b6b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_05_0501.f56fa632db8d370e.geojson.gz",
+   "bytes": 200308,
+   "sha256": "b1f668aa4e436c8a8e0b8d0b0a65abbbeb9e4e4357a3d792b34fa8a37e89750c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_05_0502.047f9553fa499cdd.geojson",
+   "bytes": 228212,
+   "sha256": "047f9553fa499cdd14f8918ccd7b33f4be87f9bebff62d97f32a6c6a450d98fe",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_05_0502.047f9553fa499cdd.geojson.gz",
+   "bytes": 61975,
+   "sha256": "88fc79a71ad898df5c091ec47419ec923a299fbed0131678b5487fce53c7e9e7",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -12345,6 +12532,24 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "navigation/municipal_05_0503.c5b9707d4ebfa029.geojson",
+   "bytes": 140214,
+   "sha256": "c5b9707d4ebfa029862c463c6dce8e047168861b6bf4f8b0902475c617c5bf13",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_05_0503.c5b9707d4ebfa029.geojson.gz",
+   "bytes": 36087,
+   "sha256": "aa3464a73adaf8c3acea3361a3dd870b259912b2acd97ec6de1eca996dd69b50",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "navigation/municipal_05_0504.6b7e34a15e41ce10.geojson",
    "bytes": 653890,
    "sha256": "6b7e34a15e41ce10b7b10a44b03f689f1648d17cf8469eb5aaa8a6ecd8f62679",
@@ -12381,6 +12586,24 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "navigation/municipal_05_0504.87dec924ac3e3d04.geojson",
+   "bytes": 774156,
+   "sha256": "87dec924ac3e3d0484ca73edc472b7465a0b9d8c89fcb410e5a70e4a93d2c404",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_05_0504.87dec924ac3e3d04.geojson.gz",
+   "bytes": 229705,
+   "sha256": "06eaed650d8a8e8573ff996d0b2eec21cb3a89b53c00af9d42702d014daa503c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "navigation/municipal_17.6690fc4db5c4bc05.geojson",
    "bytes": 976909,
    "sha256": "6690fc4db5c4bc05adf3158af626a553c0e87b476eae77541af8d44dde0a9052",
@@ -12393,6 +12616,24 @@
    "path": "navigation/municipal_17.6690fc4db5c4bc05.geojson.gz",
    "bytes": 255559,
    "sha256": "a964e8fdaf3dbbc1d5101cc8a51aa92f9324c770b6b15f48a29b5bbae66e471d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17.c3c9d9c6e3c25944.geojson",
+   "bytes": 1429377,
+   "sha256": "c3c9d9c6e3c259441dff8e91e491c804a5746623c5647d9f704381644136200e",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17.c3c9d9c6e3c25944.geojson.gz",
+   "bytes": 400611,
+   "sha256": "5a6086f5968540d4f213b13376d1172d5c94a790bf5f340d44c790bd8b1fbc60",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -12435,6 +12676,24 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "navigation/municipal_17_1701.656a44a5d358742e.geojson",
+   "bytes": 31452,
+   "sha256": "656a44a5d358742ecf76ad8cf85e36d99b1f8eec73e190ed949148bde7cf2bad",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1701.656a44a5d358742e.geojson.gz",
+   "bytes": 8310,
+   "sha256": "9f5946ae4765ccc7c25c07796e37cec2d1ccd1c617597a93ba98d82eb7ac6008",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "navigation/municipal_17_1702.b7531d1c99124fee.geojson",
    "bytes": 95518,
    "sha256": "b7531d1c99124fee594dbf3e3a6b104397f128e125685d898cc34ec63242e3a0",
@@ -12471,6 +12730,24 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "navigation/municipal_17_1702.de8fb2cf4cdf2412.geojson",
+   "bytes": 78454,
+   "sha256": "de8fb2cf4cdf2412023d30f1915288d61e6e61b06dada58296bdca82bce770d0",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1702.de8fb2cf4cdf2412.geojson.gz",
+   "bytes": 16464,
+   "sha256": "1c0ed5bdc4dbcf50e57cb60ba981a2f565526534cceab07161a9858320cd4862",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "navigation/municipal_17_1703.71228fff9c697140.geojson",
    "bytes": 63833,
    "sha256": "71228fff9c697140a350e04eeb79d745b5732f97d014489d868b736d1f2754ce",
@@ -12483,6 +12760,42 @@
    "path": "navigation/municipal_17_1703.71228fff9c697140.geojson.gz",
    "bytes": 16963,
    "sha256": "7cf333203ca1732a1a65727648d4b4909323989407ae46354b4aaae2deb506d3",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1703.d8c66bfff7f0b898.geojson",
+   "bytes": 24825,
+   "sha256": "d8c66bfff7f0b898e74959f8a2fdc84507b7e083b62ae4650681aa8fcdb056dc",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1703.d8c66bfff7f0b898.geojson.gz",
+   "bytes": 6724,
+   "sha256": "bfaa4724df7a39ec624fce754deb1ad22bfe1167142b030e7ee9bc48ec116d15",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1704.7ae74fbf7b0b5a9a.geojson",
+   "bytes": 13823,
+   "sha256": "7ae74fbf7b0b5a9a6facd99a897289170c2f95e82314cc4239a05c29b410bb49",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1704.7ae74fbf7b0b5a9a.geojson.gz",
+   "bytes": 3830,
+   "sha256": "f018329268c25d030df78550e556a467a74e461a7c3df4a562a4e05c2cb8d6fa",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -12507,6 +12820,24 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "navigation/municipal_17_1705.28f84090f749e7d6.geojson",
+   "bytes": 23255,
+   "sha256": "28f84090f749e7d6655eb34f2c9a887a7d3492324d50ef0c217bfb15d47a04c3",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1705.28f84090f749e7d6.geojson.gz",
+   "bytes": 6492,
+   "sha256": "f26f8da1980ee982081d9583fd416e8f0ffd731cd951094b8460b17ec569febf",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "navigation/municipal_17_1705.fd3739f570c2ae90.geojson",
    "bytes": 67738,
    "sha256": "fd3739f570c2ae90020ef2ed09598036f17a748c6d10fd32a4b9e421919edb5b",
@@ -12519,6 +12850,24 @@
    "path": "navigation/municipal_17_1705.fd3739f570c2ae90.geojson.gz",
    "bytes": 17447,
    "sha256": "fa9898529b546266543a8e6696addb72c5036905d87065234533c3abc8c806a9",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1706.30333a76d8eecfc4.geojson",
+   "bytes": 20845,
+   "sha256": "30333a76d8eecfc49a7ea17c8b66eadcb355e5b797a486c1e12c43397fc79c88",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1706.30333a76d8eecfc4.geojson.gz",
+   "bytes": 5570,
+   "sha256": "0a7d00455ccda4801e12c927f25e895087042d4d2fd036ff99d4169c169f4dc3",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -12579,6 +12928,24 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "navigation/municipal_17_1707.7a84039bffe68168.geojson",
+   "bytes": 13137,
+   "sha256": "7a84039bffe68168ca4f17be256651834b17fd98d4f934bd569ec34bd2065450",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1707.7a84039bffe68168.geojson.gz",
+   "bytes": 3766,
+   "sha256": "29c3e8be1f2ad77bd63ece9cad2e6f4166ba9d74f5e3b4714279bb7edc6dbd54",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "navigation/municipal_17_1708.6658ab02b4bd1d9e.geojson",
    "bytes": 68030,
    "sha256": "6658ab02b4bd1d9ecf0b06e67237c8f14622f0157bd10e57b369c2e0f4586f23",
@@ -12597,6 +12964,24 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "navigation/municipal_17_1708.7d04128677948000.geojson",
+   "bytes": 27675,
+   "sha256": "7d04128677948000cdfda915e8ef42c98c42bc51775d09e29e04b9f38aff14b3",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1708.7d04128677948000.geojson.gz",
+   "bytes": 7351,
+   "sha256": "a3d08d569f82b8caba30d1f25558b3cc82571d8a8a9598cd9155c1f3910d0f78",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "navigation/municipal_17_1709.128886b99e3fa7be.geojson",
    "bytes": 50900,
    "sha256": "128886b99e3fa7be711a0756f24283599497a32f418f191bb7c68ce4cf630097",
@@ -12609,6 +12994,24 @@
    "path": "navigation/municipal_17_1709.128886b99e3fa7be.geojson.gz",
    "bytes": 13450,
    "sha256": "7de3f43c3b705fa72646261172cf3b0f4686bc2c52385794091dc047a6939907",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1709.2974d02053ae57c3.geojson",
+   "bytes": 21154,
+   "sha256": "2974d02053ae57c3c7447f6044a3477bd7f716e65daeb85184e45bda9ba0592d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1709.2974d02053ae57c3.geojson.gz",
+   "bytes": 5852,
+   "sha256": "623fd3b75a9f8c5fee230e9af3d051117d4e6884cf79f4d15723ab59de0343ca",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -12651,6 +13054,42 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "navigation/municipal_17_1710.c6c27e88276e5766.geojson",
+   "bytes": 28896,
+   "sha256": "c6c27e88276e576602529f6c6cd59740a777dcf0d44af0c416aa0d8f108ab570",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1710.c6c27e88276e5766.geojson.gz",
+   "bytes": 7164,
+   "sha256": "d0789e72d40aa1e42949eb8db11947d745b6541f6aee566df0c437e4e780159d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1711.1567fa90cd82a01b.geojson",
+   "bytes": 39917,
+   "sha256": "1567fa90cd82a01be9596f26e5a46dace26f446c476a9dffa1432ca73846be6c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1711.1567fa90cd82a01b.geojson.gz",
+   "bytes": 10036,
+   "sha256": "aa7b9404ea1023aa7c0985feae040468199dd401b5a20a08677a4d23083c11d9",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "navigation/municipal_17_1711.8fb2801ace72f486.geojson",
    "bytes": 83883,
    "sha256": "8fb2801ace72f48685c36634b718fd225cf50fc1fea55d29085205a9b9703164",
@@ -12687,6 +13126,24 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "navigation/municipal_17_1712.3cdd79258c94f8fc.geojson",
+   "bytes": 448735,
+   "sha256": "3cdd79258c94f8fc6fe1557c6fd09c1983862392031db7fad25b50add82b490b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1712.3cdd79258c94f8fc.geojson.gz",
+   "bytes": 96361,
+   "sha256": "8849256d5e43e06a9b386bde05a9729b38636688bd56d0ff4cd506b8211e08ea",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "navigation/municipal_17_1712.f131b91a3f62400a.geojson",
    "bytes": 412370,
    "sha256": "f131b91a3f62400a5c36a53f0419fd610b9e894733fd8586f22dac3861763f77",
@@ -12699,6 +13156,24 @@
    "path": "navigation/municipal_17_1712.f131b91a3f62400a.geojson.gz",
    "bytes": 91685,
    "sha256": "3fef36f58830d1d45acb59222b395583bd94ad65d6c8ca483405c6488b31f570",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1713.1399ee72e7a06063.geojson",
+   "bytes": 135913,
+   "sha256": "1399ee72e7a060636ea26afc54df7acb2c1d58480ad8f0fe541fb70a114db270",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1713.1399ee72e7a06063.geojson.gz",
+   "bytes": 31827,
+   "sha256": "7b543f7e6b006c2478d39752d906eba17a0d17d0da7f63381d8e18175285147d",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -12777,6 +13252,24 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "navigation/municipal_17_1714.928c2b6a94fe84fb.geojson",
+   "bytes": 58679,
+   "sha256": "928c2b6a94fe84fba0772eb73b4a3fa681896279389e074969cf040dfc48196b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1714.928c2b6a94fe84fb.geojson.gz",
+   "bytes": 12778,
+   "sha256": "ad5fb4e1ba1c61aa8c8de3a8dbb6bfd7c5917b47161e49b11bf615be7bcd3b91",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "navigation/municipal_17_1715.3810e1c411534d2d.geojson",
    "bytes": 455554,
    "sha256": "3810e1c411534d2d6499b858e54dbe43743482a7dd6c0dbb9468ef89dc6fb724",
@@ -12789,6 +13282,24 @@
    "path": "navigation/municipal_17_1715.3810e1c411534d2d.geojson.gz",
    "bytes": 93702,
    "sha256": "3c106107e568da1b8e3cae6447933ba6ff3ddfd780fd67fb7227a49471d12e47",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1715.80a6b86c776dabab.geojson",
+   "bytes": 412344,
+   "sha256": "80a6b86c776dababff66b5c0fc2ea7fbcef4f4ec61e63c8ffdf62b1d09f2f9ac",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1715.80a6b86c776dabab.geojson.gz",
+   "bytes": 86423,
+   "sha256": "13b1661afd656a4ac02398580d02f49257bd6dc75176dc40ae4d1c19e3c2057e",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -12843,6 +13354,42 @@
    "path": "navigation/municipal_17_1716.71150e00db42e8d7.geojson.gz",
    "bytes": 60887,
    "sha256": "5404d25791ce0a4738ba6c006a2bed5fd0716e99f59e4c05176d5685cbe5f323",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1716.a69bd96f5ebc95ef.geojson",
+   "bytes": 199518,
+   "sha256": "a69bd96f5ebc95ef1afdae9f67ad3bf4958ef1be59c9e86a313e5cbf2896a7f9",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1716.a69bd96f5ebc95ef.geojson.gz",
+   "bytes": 48986,
+   "sha256": "638f5222307df801763976382e82ecc63af81583a650c7acd0c5451a14a19e1a",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1717.46a754fe5e50b98e.geojson",
+   "bytes": 161793,
+   "sha256": "46a754fe5e50b98e17bd6d05722ca8b8db747e18db0110147802255ca50477a4",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_17_1717.46a754fe5e50b98e.geojson.gz",
+   "bytes": 36451,
+   "sha256": "658bdcfd9f9a00beb45dd0ec0d068672409cd9f6a27e3f23caad8ee2864cf598",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -14577,6 +15124,294 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "navigation/municipal_39.ad84919118f31597.geojson",
+   "bytes": 2173316,
+   "sha256": "ad84919118f3159751c4fe4e73b659d0f5f995336583840ae4e675f7959ba3ce",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39.ad84919118f31597.geojson.gz",
+   "bytes": 629855,
+   "sha256": "665b4152d0383a87cec1e8e260d474470ce0e5a6b9128328ba7950f813711848",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3901.95095db1ab562862.geojson",
+   "bytes": 220730,
+   "sha256": "95095db1ab562862235622b5a0c1d018f8ceb553f5ffaa6fb7d9623c458d280a",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3901.95095db1ab562862.geojson.gz",
+   "bytes": 54151,
+   "sha256": "f167704ac924d733095398aa94d3d02cf927cfe9b39a1967806cd20819807726",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3902.0f559e853bd02467.geojson",
+   "bytes": 491974,
+   "sha256": "0f559e853bd024677faf8547e11a0c26ac0a5a021eeff22ffb2e97e58b64b5eb",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3902.0f559e853bd02467.geojson.gz",
+   "bytes": 118679,
+   "sha256": "bf3b679df0360c84fc7b6542e3358778da3d03514160f13a5d04f885dda2a875",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3903.44cf5a0a38ff0bcc.geojson",
+   "bytes": 85310,
+   "sha256": "44cf5a0a38ff0bcc66b302cf76dfd7d8b24b3de9aac029f0c50135a5e10a7a79",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3903.44cf5a0a38ff0bcc.geojson.gz",
+   "bytes": 22713,
+   "sha256": "00f8c835ad8391972716246a9275be3de235ffc4de8d2e8c432301b24e223b4b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3904.9dde1842ec897347.geojson",
+   "bytes": 325523,
+   "sha256": "9dde1842ec897347e449f44e1f8dd2eb940b6902ed5445a1aba4378c6471fcbe",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3904.9dde1842ec897347.geojson.gz",
+   "bytes": 72892,
+   "sha256": "be7af4905409874782f49c76357e65a3a8340cf30673b3e0143f0646d7792152",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3905.b740d8de6f37f703.geojson",
+   "bytes": 292750,
+   "sha256": "b740d8de6f37f7036f37791db29a9f66e2e530207cdcc56e568f0b4f64eb8a8d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3905.b740d8de6f37f703.geojson.gz",
+   "bytes": 63629,
+   "sha256": "38a82df36e3b4f295ef052c08b257b477988ca33fe2bf3a02606f7df83262589",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3906.8524b50d0fb460e0.geojson",
+   "bytes": 300861,
+   "sha256": "8524b50d0fb460e06c54b91f5f61316a94d73ab7162f752d4e89f0f2f4e6a3dd",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3906.8524b50d0fb460e0.geojson.gz",
+   "bytes": 77967,
+   "sha256": "bb29ff2fda1b167ca572de4d0666f58554ace708436a4e45c15cc98437ce8270",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3907.6354f809cb60bc2d.geojson",
+   "bytes": 172583,
+   "sha256": "6354f809cb60bc2dc3bae905247958196337b0036614deacd0968ec68224e73f",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3907.6354f809cb60bc2d.geojson.gz",
+   "bytes": 41702,
+   "sha256": "a366ec936bd5c0c45294341daa40e324814f176f89833fbc8d2bf820ba816018",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3908.35c898874492b147.geojson",
+   "bytes": 212309,
+   "sha256": "35c898874492b14722ef84e55100041a208404f0c195ac2ddfd57e81ceeea088",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3908.35c898874492b147.geojson.gz",
+   "bytes": 48833,
+   "sha256": "236e56972fb9ee12814b2b5b547ab46934440c395127dd0dbb69e17a831cafe7",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3909.30881012abe01a7f.geojson",
+   "bytes": 201714,
+   "sha256": "30881012abe01a7f11b4a49199aa5468f5657c0a0022a03a790dcffdaac87ae5",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3909.30881012abe01a7f.geojson.gz",
+   "bytes": 44273,
+   "sha256": "d9093656cbbd977f1c7e0ef4c901fc3220097fb653d5d0708458590669ae267c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3910.215ae08b382f79e5.geojson",
+   "bytes": 154335,
+   "sha256": "215ae08b382f79e5ad779ec9612338b4358c45140d60c87d8f7414685ff5a8c7",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3910.215ae08b382f79e5.geojson.gz",
+   "bytes": 36237,
+   "sha256": "5e4b63e7ce21a406f3096c81889c835f7e9615d9ab4264aadaa4fc5b4a0cbe76",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3911.0ed479fa02e0ec93.geojson",
+   "bytes": 63257,
+   "sha256": "0ed479fa02e0ec93cb290195cc1c3b136c0bf7db50d0e5fde3f48a57e95c4520",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3911.0ed479fa02e0ec93.geojson.gz",
+   "bytes": 13980,
+   "sha256": "3c961d9f7cc3b7954716ebe33768de158b42b96bcceb805c0ac2066a666b8038",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3912.288c1dc9bfe78c89.geojson",
+   "bytes": 324205,
+   "sha256": "288c1dc9bfe78c890a816704fad6beab1c47c963fc9f786e417fd9a9ba34fe27",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3912.288c1dc9bfe78c89.geojson.gz",
+   "bytes": 73555,
+   "sha256": "70ec574c67c5e61f8d960c6eaec58f26470889f26ab5092709efded8154ac220",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3913.32494f668e9687a5.geojson",
+   "bytes": 117029,
+   "sha256": "32494f668e9687a5ec193799af90a8bcd8c13d9bf21bce36bdb07e84ddf52aaa",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3913.32494f668e9687a5.geojson.gz",
+   "bytes": 27708,
+   "sha256": "c0b2cd25513ec157bdf53f8bde3ec77985f2523867b1904515ba41b853adfa1e",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3914.012cc4dde6a3efe2.geojson",
+   "bytes": 193227,
+   "sha256": "012cc4dde6a3efe2a13d26db20397fe6442818b83b090321ab50e38c85bdd80e",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3914.012cc4dde6a3efe2.geojson.gz",
+   "bytes": 40464,
+   "sha256": "f46c865a443af86c47e551559225e2f1c74d341191db6d583c74089f1c0e3c45",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3915.16df9c71d7c0e968.geojson",
+   "bytes": 352515,
+   "sha256": "16df9c71d7c0e968480e4f56098e157f8d0ce99873afc01b9856602aebc6b470",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "navigation/municipal_39_3915.16df9c71d7c0e968.geojson.gz",
+   "bytes": 87888,
+   "sha256": "bd8fe52bdde71070c334a55157cf4717198e87faa416473324a101f1e649993e",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "navigation/municipal_42.004e073760a9b627.geojson",
    "bytes": 1943877,
    "sha256": "004e073760a9b627868ba896eb10b8021771ba6c2cbf269da68d4248c541a0ea",
@@ -15249,8 +16084,8 @@
   },
   {
    "path": "nz_election_results.json",
-   "bytes": 106184,
-   "sha256": "78b6482f3c73bbb844dfdb9e566f667ef63554cbd28581848dd9d99027b36349",
+   "bytes": 108400,
+   "sha256": "217ad627c2a199b8ec40f99526b377155cb810cd8153c18a3a49bc669b8e07cc",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_nz_election_results.py",
@@ -15287,8 +16122,8 @@
   },
   {
    "path": "nz_live_results.json",
-   "bytes": 132515,
-   "sha256": "5c91a6b2771a60dadaf015907c7eaaf0fb0dec569bfc257fafa424539c8157ac",
+   "bytes": 132636,
+   "sha256": "7bf5f43e8c86c89fcf6196dbd56ed92ae4be3bc47dbc12beb5a201a7a12ee821",
    "template_version_listed": false,
    "mentioned_by": [
     "app/api/routes_nz_places.py",
@@ -15301,8 +16136,8 @@
   },
   {
    "path": "nz_vote_estimate_reference.json",
-   "bytes": 575,
-   "sha256": "3f70c07aded362cdd7841e50f34dca55a3ecdc5183a7103fdfce5874142baf61",
+   "bytes": 1036,
+   "sha256": "87d88b186b34d5048edb07b89854917d57fcfbfe8454f5c16af7dcdc516ea904",
    "template_version_listed": false,
    "mentioned_by": [
     "app/services/nz_results.py"
@@ -15346,8 +16181,8 @@
   },
   {
    "path": "poland_parties.json",
-   "bytes": 2744,
-   "sha256": "c114ec1f39cb44031fbf2f1784519fd8034fe26765b14ef4773a9f2fb8ccbecd",
+   "bytes": 2811,
+   "sha256": "f14347a0d6954c57ac43a9d64b8c36f5481762857e37d2eed274a4b69c2b1161",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_poland_parties.py",
@@ -15365,8 +16200,8 @@
   },
   {
    "path": "poland_polls.json",
-   "bytes": 40626,
-   "sha256": "94b11e3e2402ce7f9705db95ab1e1ae42299dfe1a8821b164f3deaecb5e778fc",
+   "bytes": 42127,
+   "sha256": "2c68606cf1a59490b8e2a6551f4e90362deb42cdff8e49654013f83027bf36d4",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_poland_polls.py",
@@ -15385,17 +16220,2282 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "population/pop_-10_1.json",
+   "bytes": 1166,
+   "sha256": "c80e45f46dbe1ad9006583e00fd74acab65c0e1c02c59ba92269c9c3164b920d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-10_2.json",
+   "bytes": 173907,
+   "sha256": "4f4607b2fa6ba062229c25449a414aa2f3e10fe4ab8739c71e15c892bd210c67",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-10_3.json",
+   "bytes": 1158398,
+   "sha256": "e8945e7581d154b41a75ce152d35c31130e4d7b134c6fadbc10db08e31add6f8",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-10_4.json",
+   "bytes": 529212,
+   "sha256": "b85b40a894be08ce106f0bf5869ab36e0cf944128e3eaf44dfe2249214a14be4",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-10_5.json",
+   "bytes": 605,
+   "sha256": "3faa506a1a07e901679baa9a0e9abaf55d0685825933ea19d53f3adc3ce24877",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-10_6.json",
+   "bytes": 129,
+   "sha256": "79c27e954ed37bb3c62cf92201a818e7146b7cd642517703e24c395efd9a0ea5",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-11_1.json",
+   "bytes": 206,
+   "sha256": "cae6afb6f8523d6ec2d27d960260180366f6040b32235ee278ed292cf4e0ea3b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-11_2.json",
+   "bytes": 3051,
+   "sha256": "faa5e7e74c2dcda7b2588978578b32c1017fb071c13231de0edf0b74aaa56550",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-11_3.json",
+   "bytes": 277152,
+   "sha256": "117f996f051c6c4ca6e15945e17fd746bd8bce9ed9979c383588744751d21b95",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-11_4.json",
+   "bytes": 106045,
+   "sha256": "fc6b29610349e03cbb995c34c840357800cd733e3caee930acfbc4ced6140e45",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-11_5.json",
+   "bytes": 207,
+   "sha256": "e685448ec85d94b5df3a3f191b9127a2dda501d6a5247538c11ce1b1523092b6",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-11_6.json",
+   "bytes": 41,
+   "sha256": "43c45b7d6b889bc70fd675feb058645ef92403036072808ddd9d5f5115b03ef6",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-12_2.json",
+   "bytes": 88,
+   "sha256": "fc915a8b845a86c690018e6d6b9d0737fcc8e0094b7c75832b3a01e4e4721362",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-12_3.json",
+   "bytes": 187097,
+   "sha256": "1434c88e5ffa53579912fb154d38dac3be840a6be3fa6b8028b131ea5d853001",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-12_4.json",
+   "bytes": 227353,
+   "sha256": "969483a6025b07baa0fc4c4c95d9ad31341a799a74531642f35186c7986f3094",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-12_5.json",
+   "bytes": 4790,
+   "sha256": "197312feff978e1244546d8c6ed8ce553918f3f098f7250be7c0a07851282c20",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-12_6.json",
+   "bytes": 575,
+   "sha256": "62339a2cbe79c214b3b3baaa172329df4b09a2c130d691c569b6c5674889f0d3",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-13_-3.json",
+   "bytes": 80,
+   "sha256": "4785eb03db0fd40d774bdb0b5e72c2d471b49d49c4b01af67f43ee49eb03f355",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-13_3.json",
+   "bytes": 13162,
+   "sha256": "f10a667d6e99f59ed9d4e457255e3e6942d23229699e8fd1ed4f9c467b0e7146",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-13_4.json",
+   "bytes": 264526,
+   "sha256": "2858fbc4db73f6d0f44d58b2046a777413bc57e7aa776bfe00168e609afcb88e",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-13_5.json",
+   "bytes": 631,
+   "sha256": "cbf8ad40e346304d334408472b040e0bdd2c3609a8f1e3439843be5a51ffaad9",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-13_6.json",
+   "bytes": 120,
+   "sha256": "833068e250c80db3a27002dc86a2acd85525c8815f752f679145279d094e11f7",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-13_7.json",
+   "bytes": 41,
+   "sha256": "f5c6035183a144dee7870161a9137e8d8381bba3880abd82d9f727bfd02f3653",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-14_5.json",
+   "bytes": 3256,
+   "sha256": "2c5223665d141e45f7f53a95f0d73a9a56575fa7cb3ac7c5b2fc60ae8fcb2f23",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-14_6.json",
+   "bytes": 165,
+   "sha256": "1859037e185e707b735ea907c20995374b4086150c606df44d15aa26216677ac",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-15_-2.json",
+   "bytes": 88,
+   "sha256": "3c25dc1519e077703ae4e6b7fed048465181f259d4a87a8f0c5f630ec9a2759b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-15_5.json",
+   "bytes": 207,
+   "sha256": "3ed25755c5a5c409b966944ee93d7b2806acb822b0297c305519c056906a5216",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-15_6.json",
+   "bytes": 13458,
+   "sha256": "cc1b03739fb15f7e451120325ec46f8cd5cd2647cc24ec10eb508c54226a956a",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-16_-3.json",
+   "bytes": 86,
+   "sha256": "146534950c0d137e77149a9a6acb4f23ce890f001292c46a8c455c44df7822fa",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-16_0.json",
+   "bytes": 78,
+   "sha256": "cf7b8881821d75f6826827c3f4b81a575eccdaa6e7053d97d6dbc10385b9c368",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-16_1.json",
+   "bytes": 1010,
+   "sha256": "2f2527516e7815c7b8c83e6e9a6dd1894da892b06ad255e0fdd2c2db82377a3e",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-16_2.json",
+   "bytes": 4537,
+   "sha256": "7191a6ab3e9892970aa1f95ac28931f8cb58a20cbea20e653c8c1570b259042d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-16_5.json",
+   "bytes": 1701,
+   "sha256": "bd279d4842f4957c89ddce575ba6d8192b82e279f9ddb954b543c4742a190d46",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-16_6.json",
+   "bytes": 3148,
+   "sha256": "24c3081abc1a5f8ba9f8304989e941830715c45f42962f55f013764d8adf3dcf",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-16_7.json",
+   "bytes": 162,
+   "sha256": "d40161ef3cb2b07cc512886f1cd06e105e1c226a1653741e93cda5e5c90b76b0",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-17_-2.json",
+   "bytes": 214,
+   "sha256": "dc2e4105ff82fc192bbe400e0cce178a308f2a4e2426c6b5203cbf5b564be37c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-17_0.json",
+   "bytes": 72,
+   "sha256": "ffcc48747ba7dfd14ec8565876aa8a322146b892e5f41025a162c90373e91d01",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-17_2.json",
+   "bytes": 172,
+   "sha256": "37a2417044f0d89f558dff0a5d9b8cd60bb7a15bb1457e6579f1435698a21300",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-17_5.json",
+   "bytes": 608,
+   "sha256": "2936041154927d2b8867f79ffd7b7d6047f30a61b28884ea57dc591581631c8c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-17_6.json",
+   "bytes": 3019,
+   "sha256": "3b9c562f9430c40390a2214340198bad261bc665fbe13961bbb8ca2986395d0b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-18_-2.json",
+   "bytes": 480,
+   "sha256": "549b2971a67a312e4a91b807274c7060a6f82c6ea37d7dec2d3d1d4dfb608658",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-18_-3.json",
+   "bytes": 88,
+   "sha256": "c88cfd6e345a5cb848c91ea035a2205b96c0b9d360870bf480edc3bcf58cf574",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-18_5.json",
+   "bytes": 40,
+   "sha256": "678d048bcaed49e13b3f6cddade190ed86d276c826841ced3f48c9115488aa89",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-18_6.json",
+   "bytes": 40,
+   "sha256": "7e96c38d8035b09863fcf36d42e0e2449ea761fb9d9e46eccffb5faa51168543",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-1_-2.json",
+   "bytes": 38,
+   "sha256": "7c876c73f8bf1e7e71315064509c7d3033d86b226f098d2bf0bcb57dfae169fe",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-1_-5.json",
+   "bytes": 88,
+   "sha256": "4db127cf3115f623d8e956e84c3114b329c095cffdda3799703f42b0194d530b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-1_0.json",
+   "bytes": 196,
+   "sha256": "2b2fc698ca6d9b058b91252ac6576de42aa237cecd5fb918b2f626ac75308624",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-1_1.json",
+   "bytes": 207,
+   "sha256": "a319ebbfc57c806547bc3fc8ef43a290b4bffab874ae9d99db029a746ccfc469",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-1_2.json",
+   "bytes": 474,
+   "sha256": "fa3b127adc7cede70cb9c71010755f561ada2086bf34f9c8b43a781626e5f0d0",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-1_3.json",
+   "bytes": 79582,
+   "sha256": "dc055d41d3277180ab30ae0d417ec1534a7055769531702a1dd795c0b0312713",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-1_4.json",
+   "bytes": 178685,
+   "sha256": "49deb0f9dd6d26e79e8459d61ca8a84d45e2b78981e9a1cd4d05618e0bd8e4f5",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-1_5.json",
+   "bytes": 26511,
+   "sha256": "638df8feec6e7cf62e638a8ed2339399bff2d50c3c23f949abb886220d4f2753",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-1_6.json",
+   "bytes": 383,
+   "sha256": "93179cf9af37ccede942d8ca27a1d790e568a6ec29d97aa7b4d2db88db24ed3c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-2_-3.json",
+   "bytes": 39,
+   "sha256": "d51c7b2d463483899481e984002c1d75815cd6beef066e17793023b8065ecd90",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-2_0.json",
+   "bytes": 81,
+   "sha256": "da3982172661922c6682a896521991083779b5851deea94d1b0e3932e6ab2b82",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-2_1.json",
+   "bytes": 212,
+   "sha256": "d750111623fafe136e5c26568e21ae9529cad63ef65b33d5849736c017cbffe2",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-2_2.json",
+   "bytes": 4361,
+   "sha256": "2ed920b2caab1690a45ea1d779ca3edc2caa6e453b8e165001786b0f4ab46cf0",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-2_3.json",
+   "bytes": 123,
+   "sha256": "9c4851296d8d3544ea427b5b0d743b166c62484a2b5c26fc9af56217bc8d84a2",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-2_6.json",
+   "bytes": 162,
+   "sha256": "3eda08cee7e449319325173d3ebb3cb010d30e3dddb97629f322b747752edbc8",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-3_1.json",
+   "bytes": 82,
+   "sha256": "a5b66102fa3ab505d6a8b015a175c42d96ee08ac7a4064c3e19bb49c83dd8d77",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-3_3.json",
+   "bytes": 41,
+   "sha256": "0d71dc181296e0def9a496b1d6bdbcb47e1a5c2a3c3ad202f2fde00ed98371e4",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-3_6.json",
+   "bytes": 122,
+   "sha256": "3fdd2ddafbd8bc248bfce824df998f93a43b8c0e5326b9df3103dc98312a466c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-4_-1.json",
+   "bytes": 212,
+   "sha256": "15ab2349c90a56831003bef7ffd706323eea4a5763b7e20d9480ea83143f497d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-4_-2.json",
+   "bytes": 43,
+   "sha256": "df51a32b6f0eb5c6e517fa45fef8ecdfee62a5f58cdd9bcda3ff96062a772ca2",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-4_-6.json",
+   "bytes": 76,
+   "sha256": "6829e5050f0954b5a44bb61da8cd8d10d56e48213a72f54c7fa5cf10fb55fc5f",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-4_3.json",
+   "bytes": 82,
+   "sha256": "7e6d4743f7c59b7fba1a052de16cffcc58e0f2b0c7d4c698131128f48aa2c3c8",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-4_6.json",
+   "bytes": 39,
+   "sha256": "6282b1c9b4c94c55d26b4766dea118620d0ca278e21a1b54fa2af79f20c7dfe5",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-5_-1.json",
+   "bytes": 129,
+   "sha256": "7434dce7366d9750cb77da142acbae6829348f28dc62d70d880d414e1d39fc77",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-5_-2.json",
+   "bytes": 221,
+   "sha256": "65654197e40cdc65c58f61073f18de24a3a0a0d5d7426c2a35201baa104fbfe2",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-5_-3.json",
+   "bytes": 90,
+   "sha256": "ce14520f817276d602455135d2255500fadc18b7e41c680b3df02951e727159d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-5_6.json",
+   "bytes": 115,
+   "sha256": "3f694835ffc73c67376200888c585adb816ae7492b204b903568bd1e95be515a",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-5_7.json",
+   "bytes": 40,
+   "sha256": "dc6baad5058fffbcae341c761a15a81867f852ae813d96b39091af6e928180aa",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-6_-1.json",
+   "bytes": 41,
+   "sha256": "770fd73b889a6741b868f1a457f1b4c8bfe331e05dc91df5f76615668e8947f2",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-6_-2.json",
+   "bytes": 131,
+   "sha256": "0878427db45810fa5c64f66ca696770053f69e0695db4a17450402de14c50b11",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-6_-3.json",
+   "bytes": 308,
+   "sha256": "9e7004b00df215d55041b81df6dddc17bd25826adb625c4a16367a1e88b06396",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-6_-4.json",
+   "bytes": 258,
+   "sha256": "dc335d638de4a5c0cd1e15c2ab778df9f73a44e418a788198fb63bb887c45a34",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-6_-6.json",
+   "bytes": 82,
+   "sha256": "1f3ca3628b500aec65a53a99f80df6a0d53a40dbda8b141b4e9d0b5f454a17d6",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-6_0.json",
+   "bytes": 196,
+   "sha256": "445628d2abd81a994201bfcb6da9c08dbd5e1e95d670bff13c6348d6afeb80a0",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-6_1.json",
+   "bytes": 1259,
+   "sha256": "fe63c43d5beb8defb88a6885f7526e835a707f4e62acfa833e70dc8bf40bb4ba",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-6_4.json",
+   "bytes": 77,
+   "sha256": "8ec66b7d5a3c8fb14694a8dd2594f4ce2cf4854cd5a7026db21195235e60b514",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-6_7.json",
+   "bytes": 39,
+   "sha256": "5896f2f8017ae5e96714ad79f0b90efc25839a85f06cb97eba7eaa630b853de2",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-7_-1.json",
+   "bytes": 41,
+   "sha256": "fb72d1e713c083e933e5a5bfbe672f027f8a5dde8be222beb1a001445b64a3e1",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-7_-2.json",
+   "bytes": 218,
+   "sha256": "a27a72be7b37f07a4bdd6dcf703e356503049528aaf753f30ac7a8762607f292",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-7_-3.json",
+   "bytes": 305,
+   "sha256": "2de5c8dc6642c28279aa0f0e65c05cb0e9bf8917a0f63f9f310a13dde346e126",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-7_-4.json",
+   "bytes": 437,
+   "sha256": "01131c0168f63c44fe032f8bc42a2fb9d8082376b79d4d8fa888d88dd8bd401d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-7_-5.json",
+   "bytes": 86,
+   "sha256": "0c3a3835b4868c070484ba1f6912a7be7de6362571c9813beffae64f1e4edfce",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-7_-6.json",
+   "bytes": 42,
+   "sha256": "22245fc04d49ef3180fafbb3d8c89a52c84e0af84f8c9db55e5665fa17fce95a",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-7_0.json",
+   "bytes": 200,
+   "sha256": "d93404b535f9fe10648345e6677a8b28f94d0c6fee51fb794b11af69b7d5bafe",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-7_1.json",
+   "bytes": 6794,
+   "sha256": "7eca0fc2eb2b3edaa548e2d47cb068c17b9a6932b5a6f518ae6a27e66e6b0035",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-7_3.json",
+   "bytes": 80,
+   "sha256": "648d190be1a6805ab70ad1c1edcdd3ea273cf2df3e73ffe9533878259cfd1933",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-7_4.json",
+   "bytes": 41245,
+   "sha256": "66d848891af796755ad0619c4cbe75c21655d3d93b6b7e4ff9645fd980aebcf4",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-7_5.json",
+   "bytes": 123,
+   "sha256": "81e9dc325853501956a39a091ea869382f53b31d43c11baeadb1edb46d5c1c46",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-8_-1.json",
+   "bytes": 503,
+   "sha256": "d78c5de0d6eaf95e7caac77f4165ded8f395fa9a20682d4eeddfcd08c561a4cc",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-8_-2.json",
+   "bytes": 606,
+   "sha256": "3a347e05f7b281e5f0d3c061b64ed10ffd2c82b9081bbfc2a4bcd6c0a0d80f19",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-8_-4.json",
+   "bytes": 45,
+   "sha256": "b668514977c12c7cd93a351963a122870020f4c26b95d7b212eddf7cdf7b675b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-8_-5.json",
+   "bytes": 76,
+   "sha256": "3039d9e2d8953cad3cd328c77c25ccf70f5bf4ecdd678c8da7e5fe58d092cff4",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-8_0.json",
+   "bytes": 1076,
+   "sha256": "29b509be55c2ab63a186f7af744a5ccefdcb45363b283d08c44f6594d5d21e49",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-8_1.json",
+   "bytes": 420,
+   "sha256": "dc994f6607f100506293f1fb4735a511cf0ec4f607e560db1281f57e5e7173ae",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-8_2.json",
+   "bytes": 203,
+   "sha256": "a9b7119db16d3b51424a068506e9f9a25feb8da2d5128e4a7101f4b71dcc6467",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-8_3.json",
+   "bytes": 388347,
+   "sha256": "a19a5a2efd600f78df9c5ed9105eb669a0556cddbe354e50348fe685e36aad54",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-8_4.json",
+   "bytes": 772030,
+   "sha256": "295a4cce8e297049fb991e7613dfa66b2e82ec867d41c743dc0343ceadc52b6c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-8_5.json",
+   "bytes": 120,
+   "sha256": "c2dcdf66768cded919fe065763e85c591ea80fb4e256dd3843f045384ed583bc",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-9_-1.json",
+   "bytes": 125,
+   "sha256": "69faef1cd091494374ac9d52dfb402cf81d8b9f915295222b3de71eb114c5fc4",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-9_-4.json",
+   "bytes": 46,
+   "sha256": "df9aa6ab1430d491fa8da5c6786b648433011d3e3bcfd8356172274dd32ad40f",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-9_0.json",
+   "bytes": 276,
+   "sha256": "474bb32433c5b966294aea8b83bf50b99010acc1a2f859b12fffe228c42829f5",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-9_1.json",
+   "bytes": 1520,
+   "sha256": "9f3f8237b8fa030b2615108245f9f48498a6ccdeca97ee0ac5e6d28ac1c1672e",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-9_2.json",
+   "bytes": 251728,
+   "sha256": "7c6938ecceecc49942ab85821530cc3f8921d269f5f1a7050f02960943bd0731",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-9_3.json",
+   "bytes": 1172130,
+   "sha256": "33d028f17da826afe5f87ab92d05909e26ef396af9f77f56d8010ce275747557",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_-9_4.json",
+   "bytes": 918168,
+   "sha256": "cd2b7ad5d2501f92307a7367171eafe6e9619fc9751932d38c4db938d6306e9e",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_0_-2.json",
+   "bytes": 131,
+   "sha256": "0d7116ded9aade810802195de5b287a9de89f64bf0f7eba1a3bc4aca25404879",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_0_-5.json",
+   "bytes": 135,
+   "sha256": "0317b154c832a8d49e63b0d4643ddb859ac516170ba5c80d1accc966ff9c35bf",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_0_-8.json",
+   "bytes": 78,
+   "sha256": "6551358be612bd40bcc1ffbd2f4bcf596e0bc514b50b5800f50dac86a0f8ca95",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_0_0.json",
+   "bytes": 297,
+   "sha256": "71b4ff6e4233aa78417a5dba07658db9dcc079af400ea4b7425fe02f15664574",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_0_1.json",
+   "bytes": 40,
+   "sha256": "df29c5ac30389d1b50f49d33e2146ebe13721f2cfedc353c1525a2a315190da6",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_0_2.json",
+   "bytes": 307,
+   "sha256": "79bc4515cf68d7a3a5fe9174a962c3227a85177af92ebabbe52ed5cd943f2358",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_0_3.json",
+   "bytes": 4779,
+   "sha256": "15c938459a7ac1aea2083c7de1997e6586a1c2132e730af789f5810bf3ca7432",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_0_4.json",
+   "bytes": 121987,
+   "sha256": "72b90b4c05984d04896799d652caedb415be0c27f8c2b314a7c229ce5746abcb",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_0_5.json",
+   "bytes": 5596,
+   "sha256": "f16dc5dcf5ea800c304ff63223fcf73dbb2fbb4c06df854f39be64a22b44905f",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_0_6.json",
+   "bytes": 132,
+   "sha256": "6529eb855a3e685d7e60ab5407448bcf749ddecbc099a8cf5d8762af2f68961d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_10_-2.json",
+   "bytes": 79,
+   "sha256": "bbac045fccf16225b142f1cd0fee21b9872ac00d428ebc3593cf1434a5d8639e",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_10_0.json",
+   "bytes": 1169,
+   "sha256": "6abacf0c0b74191e43d531d467389dafb1c1dbf85b91b8ee94dfebcecccc61b7",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_10_1.json",
+   "bytes": 12682,
+   "sha256": "ce38f20c78b93b9bc62a02fa68409f696e93630f5cf4dc7691b68465400571cd",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_10_2.json",
+   "bytes": 40,
+   "sha256": "82552626ad26f91747a8cfb1418f5c13317ce42458526f98a8b0965a1143eb61",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_10_3.json",
+   "bytes": 88,
+   "sha256": "258db5676aa7ed3acfe595ba90f9ee4bff2a1026cb0b5140dba1afc6595147e1",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_10_4.json",
+   "bytes": 567,
+   "sha256": "b7dca60c74c66b2aa5762c6fc811839733ec41464b28c9522382600d85bdfa9a",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_10_5.json",
+   "bytes": 1760,
+   "sha256": "5a7c2e898c052d1c5ddc1c11749561f2568d261b8bd5e24b2ab70561b6bcae12",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_10_6.json",
+   "bytes": 82,
+   "sha256": "7eb9ce832135c1b591f279923774a46ea6a6dce9c7405115b060f88674177ccf",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_11_-1.json",
+   "bytes": 86,
+   "sha256": "891ab959ac3c615a14fccef5a7392c52908e739e2788a3969400e91627d7ffa7",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_11_-2.json",
+   "bytes": 42,
+   "sha256": "c63b792d8473ee1567273e2e10f50051ebaabef4f9a59e2686b027d30c01fe94",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_11_-4.json",
+   "bytes": 645,
+   "sha256": "5d020f4c45a698dce5ac1c4c32b592151a125ae827d6a65d59a1ad8a3005d0b7",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_11_0.json",
+   "bytes": 78,
+   "sha256": "3c2584f515173f008126b8d37cb50f874082afe03202d87b58487fa660cf65f2",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_11_1.json",
+   "bytes": 36,
+   "sha256": "b58297a26665cecce0ec28ee157e1515df8690255f3ce91475b33836051e8aa8",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_11_2.json",
+   "bytes": 792,
+   "sha256": "9338204ddb911208083e25ca348f2724e49647de7c89cc4d1817be12b5bec128",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_11_4.json",
+   "bytes": 120,
+   "sha256": "e9fe4b0fff84c33de54aa3c485eea873588eb14a1c4225f62761d942bac095ab",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_11_5.json",
+   "bytes": 121,
+   "sha256": "68077254b7a2727bf0d4de9be67ec336d3c317767b39ea43c10bfc06ded80c46",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_12_-1.json",
+   "bytes": 648,
+   "sha256": "2f8e9a53ee24d33b06b9240cad773fff5d24ef813a5da93a1a136535ad609c4a",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_12_-2.json",
+   "bytes": 38,
+   "sha256": "fa922f738527aabcae4b2067dde119ebf2e83dbe0ee464b68b0df5e126034b5d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_12_-3.json",
+   "bytes": 130,
+   "sha256": "fd1993d608c70f27fbdac030b01e26d87615d127b277bd78567b460ea0a94894",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_12_1.json",
+   "bytes": 86,
+   "sha256": "36f9355308a8c7616d4d8cd72a2de10ccd3d34a9ae91ad38b7fb24e4bccd2269",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_12_2.json",
+   "bytes": 16112,
+   "sha256": "bbf13ab57f3f09f8647aafbaeb48afc1974288c6cb534b5ab168de5931301aef",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_12_3.json",
+   "bytes": 250,
+   "sha256": "00400d71d03d1f61b08c14ffe9da35ff0003289af8898ec24cfe320133377617",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_12_4.json",
+   "bytes": 86,
+   "sha256": "3c5be7ab6dd9fa64bb0de5bc77cf726936b64a51c50b80b1235216d15eee72f5",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_12_5.json",
+   "bytes": 41,
+   "sha256": "4b93b779f15cd572ad4726f6a962ae42514fb4d65f35a3fb86d07419e27c4761",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_13_-2.json",
+   "bytes": 86,
+   "sha256": "22432bab6157b901fdceab492215f5c176785f5ace4dca05da8e29bf9911c630",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_13_-3.json",
+   "bytes": 87,
+   "sha256": "4695a15e997003265b99f501e6c7481364bafef027de51d180339f7d2e75d844",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_13_-4.json",
+   "bytes": 2576,
+   "sha256": "6a72a960e549222280aed843f7ddbf84d7fe8a0af09238e32e2b755da2599a8a",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_13_0.json",
+   "bytes": 74,
+   "sha256": "90270c5c8e52784db235d6afa1a03b0894be684ee066c9e85f366659d36cc244",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_13_3.json",
+   "bytes": 10102,
+   "sha256": "f4e4308156ccc907c15601756d02dec47b94d9a2988877b3c77b0fa91ef8070c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_13_4.json",
+   "bytes": 1892,
+   "sha256": "51e0a3f9fab1fa4b642fa53a432069f33e69cea5a011f75703934a51b290e414",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_13_5.json",
+   "bytes": 403,
+   "sha256": "f1e7f821ad76713d9cd315c51f0a2f252105b78af072968ed23b3144b3a47a40",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_13_6.json",
+   "bytes": 41,
+   "sha256": "8aee49bc7feacebffafd9aa1e043e6050a63c2c173362866f64d4d92344f06f7",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_14_-1.json",
+   "bytes": 783,
+   "sha256": "2373e8bce03623d18de3058350ab65840f6aab952365776c6bbcd060bda0094e",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_14_-2.json",
+   "bytes": 171,
+   "sha256": "c52bcb250dd8db1dcc3e10306d84d4b20328a059c1b9f5591aecf3ca61770c1a",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_14_-3.json",
+   "bytes": 172,
+   "sha256": "f2d49ea36210691d8b6d65e112d57f6db0b910469c84440ed21f969cf4f8125b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_14_-4.json",
+   "bytes": 6026,
+   "sha256": "ebc1aaea02424f8c4b5b1f6ce09a3483b80024f6a62856d054ec8990271fc9ce",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_14_-5.json",
+   "bytes": 258,
+   "sha256": "e5810b273caae5d4063233e2dec9c67f95c1d299b930cc77d50e1fe2eb6909a6",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_14_1.json",
+   "bytes": 1262,
+   "sha256": "efa130bfc135b734b698ff6590ca3ee147a6b3b6be32722935a746f181c410c5",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_14_3.json",
+   "bytes": 1479,
+   "sha256": "c7c3e1648f64be54fceb05124efc21ca84ae9dbb5b20883dcc68374e199481b3",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_14_4.json",
+   "bytes": 698,
+   "sha256": "160d60df9a09e1db93d864edf52423096c3f713f0b0e00b393e624a9a18893dd",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_14_5.json",
+   "bytes": 81,
+   "sha256": "e3f4dcf254e04d7b9f067364fabd1a350097a86e9fd39d7a91cbd6364c5870b7",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_14_6.json",
+   "bytes": 39,
+   "sha256": "d52bfa940cf026196c0772817180072b86d3e41a040b561832d524bff314fe54",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_15_-1.json",
+   "bytes": 206,
+   "sha256": "4f1bc8b421ab042804055d67fb779c2f63fbbea3c38824574443a2d866b281a6",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_15_-3.json",
+   "bytes": 1161,
+   "sha256": "a5bd008e96018d539752f48092eef28dbbf2343cd239aa03327bd62a1a4938cf",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_15_-4.json",
+   "bytes": 1850,
+   "sha256": "8f98fc47beb9ad14b6144b250c4f29b0dbe1c40a1a1821c4cf23e2450a7f2127",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_15_0.json",
+   "bytes": 76,
+   "sha256": "e74234aa9e5c3715230267413e5ba4a7133e4ce17e273e660f9b66554914c685",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_15_6.json",
+   "bytes": 41,
+   "sha256": "c8cb65682aa2fd44d0452214f9dac05efd0c38165e128cb43bcede6da8ed35cc",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_16_-1.json",
+   "bytes": 162,
+   "sha256": "95375dbb3939051bb45a3b15d7fb433c2123c57857e3e523e2df8fe5b5c49907",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_16_-2.json",
+   "bytes": 86,
+   "sha256": "bb1b8a4bda59d022fcd12a0d688226b306a1fb8f8ae08389cae0029c7ba15ad5",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_16_-3.json",
+   "bytes": 167,
+   "sha256": "e8a60a1c9f6f816ff88c002ab68f243fa7031fad6f71267c9e7416963c00e2a5",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_16_-5.json",
+   "bytes": 168,
+   "sha256": "b672d98ef735af8452cb146e713c4149956466f313c46276e8e8222e2adb370b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_16_5.json",
+   "bytes": 41,
+   "sha256": "0f773b175e0df8895ed3d6197fe8c53156a1eceb4d5df732bb98acc745813844",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_17_-1.json",
+   "bytes": 76,
+   "sha256": "84fd41826f17516fa50d83d5cef8ff368482e517656da296cc180501371883a3",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_17_-2.json",
+   "bytes": 126,
+   "sha256": "2373eb79f7f70c14ad9116786eb8100b64cb2fc283fd1619984095d9ca741800",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_17_-4.json",
+   "bytes": 1939,
+   "sha256": "483cf96df80cf960164efe98110ac6d8248eb15039635f4e75b1bc4bc2589d78",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_17_-5.json",
+   "bytes": 798,
+   "sha256": "7112e7bb88a3f1496f827fc452fe1e4b1b88087bb5df11924937e578f4b0abf0",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_17_0.json",
+   "bytes": 72,
+   "sha256": "52f128a6b105215c3951a82ef9f0874c9bfc14b2760616c6ef11f7ced0feb3f6",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_17_6.json",
+   "bytes": 40,
+   "sha256": "60281b46508014154cba33db571ae0f5a5ef983ebaba0dca0a5f8a21ce39cf68",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_1_-1.json",
+   "bytes": 515,
+   "sha256": "ec7a454a838dae6c4acd059b229e1f81f1d3429a2ca14d91b5733fe225bbbd85",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_1_-2.json",
+   "bytes": 417,
+   "sha256": "fa987921d19939e844c9df9cf6fb8f91e23755a7f335761c7a1eff4ce08f6e21",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_1_-3.json",
+   "bytes": 84,
+   "sha256": "b57a4ddcf7e585608f979ea7a2a9f8c39b2de4eeab1de7ef86bc26b95c73ec1c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_1_0.json",
+   "bytes": 39,
+   "sha256": "344e24cc6d6c17f34867b020d3cba6407b2d8d46f3ccf28cac253a9e436a53f3",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_1_1.json",
+   "bytes": 121,
+   "sha256": "f8e8fd340709af17d6efaa32b905d56c8b31be8877d31a30b93970f2095dad3c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_1_2.json",
+   "bytes": 305,
+   "sha256": "ba50bc17c4bda9e0f6a3aa4c6a78fa4592d7486949fe29a8028c39cfdedc5ebe",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_1_3.json",
+   "bytes": 1585,
+   "sha256": "7e85aeed9d48d445a7c5c62595e84b872b6af6deaccffb702eb6604fd7b85d4c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_1_4.json",
+   "bytes": 100151,
+   "sha256": "37a14e055242fd92db002e6eaf83c648d19166984148a54e38c5d7939925f7cc",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_1_5.json",
+   "bytes": 217016,
+   "sha256": "63ec267ba1b5cb0810404f14c949aa2ecf236448e69b4fae70df5c49ea4ba80d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_1_6.json",
+   "bytes": 26926,
+   "sha256": "cc6dd745e8ef49346f29528db9683d394c2be46c8cbaa62bb2a1f57c27b1406b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_2_-1.json",
+   "bytes": 759,
+   "sha256": "4419be335698060824258a9c3632b64f3545d8ccc356a2347c863bbe9e637ff6",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_2_-2.json",
+   "bytes": 170,
+   "sha256": "078f09286a616f18d8eaff5c575c1f3a572576df8d5b051d272d3b1bcc92cd31",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_2_-3.json",
+   "bytes": 453,
+   "sha256": "53bb5d910e6e4663242a97a1101d266492de90221822fff4dba15147db152a10",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_2_-4.json",
+   "bytes": 168,
+   "sha256": "09c9945c28436828db2e8985f59c13c49e8fd27661cdfa1ff5f49dcbf5d8b891",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_2_0.json",
+   "bytes": 265,
+   "sha256": "8c7ec0c6f2936f009092ef97dbc8285938315753a7bc31e606ade0f93ddee2c4",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_2_2.json",
+   "bytes": 77,
+   "sha256": "436aff0b7d922dce1129088f4829d7da863654b656f53e9eb7ccb58f3e837a60",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_2_3.json",
+   "bytes": 626,
+   "sha256": "2cb11f2f6600343cf3560382414e7c05965b0a84d0dc334f90b8a701cd9d27cf",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_2_4.json",
+   "bytes": 54857,
+   "sha256": "4df2e35a093d12eee5579189a68237cf49c6c672f2551656a972f4c854e91fd8",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_2_5.json",
+   "bytes": 4267,
+   "sha256": "7302f0e43a4c05cd53c73f2806b2dbde2ec67f1b56d7d29c91e8ce8cc8b392a8",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_2_6.json",
+   "bytes": 11184,
+   "sha256": "c479661b927948abad0004c2747d8243a819570d903abb07a5a853ab98cc0cbd",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_3_-1.json",
+   "bytes": 1460,
+   "sha256": "097c4a690954d91bef3a1e0f9e5a6653120dea9b8b0576f14fcdff8a2ae1bcb0",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_3_-2.json",
+   "bytes": 210,
+   "sha256": "dcfd9ba51d50b6fb028007f5025b761be17a92cf5334233c9f4c453909067a70",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_3_-3.json",
+   "bytes": 84,
+   "sha256": "0aea3d52e24951cc719097d939518f1b02360cf31e97dc89b18577a258e2e94b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_3_0.json",
+   "bytes": 995,
+   "sha256": "a956d5c88f352d06df1c70e75109ad7995e4d4b0fb27756e9af6ae9b8238cf24",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_3_1.json",
+   "bytes": 155,
+   "sha256": "4c4e35ea7566812eae8eb8192e5496127b6ebd08ce4016cab5e61445bdbafc56",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_3_2.json",
+   "bytes": 118,
+   "sha256": "5df892ee2bcc1d7d9e3b3303cd7b714065ae791e99931e9b81489dd4558e1e63",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_3_3.json",
+   "bytes": 1573,
+   "sha256": "aea7cb541ccb9a85c682f376b6f94550feadb69ffaa6be109ec42da5f684a253",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_3_4.json",
+   "bytes": 2555,
+   "sha256": "9eb9ba1d9e0e5af967cda90c563339679c390db08999ce5b763ec7e6ebf247ab",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_3_5.json",
+   "bytes": 19319,
+   "sha256": "0bc5e9a1d007915fb1434bdf49ee9e3c23f53525fd4b107386dd06bc24d60fe6",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_3_6.json",
+   "bytes": 1256,
+   "sha256": "e7dd320823874701ef25d34ffe5774793ed4c4c32e5c085b5b1cfb5ceaea4a0a",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_4_-1.json",
+   "bytes": 78,
+   "sha256": "a67f4030234a7cd52b0f93fea5538575b0a71757e536bc8c9515b3177f1890c0",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_4_-2.json",
+   "bytes": 209,
+   "sha256": "6bde405f95d40475547316eecc722e74a8804db690a8616fa155e9bba626c7d1",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_4_0.json",
+   "bytes": 239,
+   "sha256": "37443dfef4b8969e666b8e2842e1d87257c3df5e60796937d1225dd115ee28f9",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_4_1.json",
+   "bytes": 162,
+   "sha256": "f43f9cd978e2c748d2bbc5ca4dc3c51611d64cad37da17d23933d01ccb6dd677",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_4_2.json",
+   "bytes": 81,
+   "sha256": "0739f9485a6029a62d37a704a10360e8233178ce5240a6d9a6bde4e84c17a7a3",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_4_3.json",
+   "bytes": 82,
+   "sha256": "b005b44d0b8646084dbaf4f6435d14b4a2bbaea305b6d0d8f9bda63ab696d761",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_4_4.json",
+   "bytes": 7603,
+   "sha256": "6008e576843586b3f6ccf10fa2cc5e9b5568cd7e5ed210a74d553e4680f9cdfd",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_4_5.json",
+   "bytes": 12395,
+   "sha256": "ac0ffe2f589c774529c21678ee19b398b7381cc4892dadc9ca747b6259d9bd77",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_4_6.json",
+   "bytes": 1215,
+   "sha256": "74ca4100dd472f4f97d398f8c8b18974d73ba1e756d555ab318761bd147e43ac",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_4_7.json",
+   "bytes": 77,
+   "sha256": "29a39e7b8d9560b118a8afbc3ac5d758b556b671ea25f06466ebbeb0d26870cb",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_5_-1.json",
+   "bytes": 76,
+   "sha256": "f4ab67d6bdf574a3087ea3bb040f367d9d0348658dcbfe5b1a19d45e7e6319af",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_5_-3.json",
+   "bytes": 83,
+   "sha256": "9b72ff56e54ccf4711e0ff61808aa304457953acf307e02cfce794d6e147ad74",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_5_2.json",
+   "bytes": 554,
+   "sha256": "a9ffc964053efb78d4a310a744ec64859206f986aa3a7f6eb1b248e3a3268619",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_5_3.json",
+   "bytes": 122,
+   "sha256": "ba3cc1ea5a987e959287f5cca03b79cdf9c1a0358f37064e90dbe94ea4bfd2d8",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_5_4.json",
+   "bytes": 156,
+   "sha256": "194091764603c78c1c128b74b0cad1888c8bce07f1098f64b0216f35e79e3ee7",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_5_5.json",
+   "bytes": 12172,
+   "sha256": "2f242dd05133a65d5b2b964f655d45efe147c1783c8c859f9a14d8c59bded20d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_5_6.json",
+   "bytes": 229,
+   "sha256": "4599130776813164496b89e25385d718249a3170191d63513df77aad831a1c4b",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_5_7.json",
+   "bytes": 115,
+   "sha256": "32b7fac736c25953c9c4e981ebd2884fd796a95018baaa228bf82994c8da9341",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_6_-3.json",
+   "bytes": 42,
+   "sha256": "b38417c137ef8d6578fd43ca3eb5ab7cb33712c58e722007eda80fcbf6292a5f",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_6_-5.json",
+   "bytes": 72,
+   "sha256": "d065bfc15d1ed1768289ae647f65ff4d08ca5f5372e106b03d8bb075ace02524",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_6_3.json",
+   "bytes": 124,
+   "sha256": "1adf4ee4e015a01cb807a332f46eba0c27f061b9252f18833d032fad1d9741a1",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_6_4.json",
+   "bytes": 281,
+   "sha256": "9a5a6c24336880e29b5d2a0d105bb74d98b76bfe73a76424f2d6f18993ee8955",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_6_5.json",
+   "bytes": 4655,
+   "sha256": "09dc43d76bc09307edaab7356dc7bba6f0283ead44cf7146e08ba4d56c142b6f",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_6_6.json",
+   "bytes": 458,
+   "sha256": "ea050f513ac7ddf25630bdb12954b08bddb2b768a8a3e8e762cec73c196c9164",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_6_7.json",
+   "bytes": 37,
+   "sha256": "b9e10731f8c9a658f35173376455ce1387c00929b1d287f1aeeea9983d722227",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_7_-1.json",
+   "bytes": 68,
+   "sha256": "94d89d109b55550106d089954693d3eeac19e54a65489cdf53d238a540b19810",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_7_-6.json",
+   "bytes": 72,
+   "sha256": "50fbc493c0794773d0c655e0d421eff5fb708467892bc0ede85e8e74a585229c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_7_0.json",
+   "bytes": 37,
+   "sha256": "656bbc8b394942237149ffec5a409ca0f69331e92efd6b3955abe8db1226f74d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_7_3.json",
+   "bytes": 156,
+   "sha256": "dcf7d1010199da80ffe97ac78c5bf67b299228a3b3b976b0284617610d7483c6",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_7_4.json",
+   "bytes": 632,
+   "sha256": "6ed62cf7e9a1553b3f6ba4e4e3ae536d60c1e167e84624d10bad20147f931b8c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_7_5.json",
+   "bytes": 2902,
+   "sha256": "fcdadb208b6cb65275c3b61d5c92ee4cededa8cd59d3d4bbd7eac8f4e420ca63",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_7_6.json",
+   "bytes": 500,
+   "sha256": "fa588cef7dc2409e0b09e6341caed0da722d104cd70161713dfdaa227f8f02e9",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_8_0.json",
+   "bytes": 78,
+   "sha256": "2a6a481f91ede55c925580cd7ed0ed164329f424737717c56b32af81b5763528",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_8_2.json",
+   "bytes": 6424,
+   "sha256": "b5e4cca9dc498447d4479f7dfa36315bd01cd082bd4642093496950c08fa240d",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_8_3.json",
+   "bytes": 77,
+   "sha256": "7cf7515aed2893f0cd78d9f48d03c66350dc15abb92fe8160bba0ef0c8aababc",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_8_4.json",
+   "bytes": 116,
+   "sha256": "4a280a03d71acf0def00ae792f7c7b86de92d5d731f939c7b55026a968038ffc",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_8_5.json",
+   "bytes": 5148,
+   "sha256": "c59629810b57c6e2dc64381206c6520e7a5e1445cde30ab56f65a9737a3ba82a",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_8_6.json",
+   "bytes": 114,
+   "sha256": "4fa812447bfb1a8624b77a2cc12726b9ae1f84eaa38a98f38aadc99be1b8aa5c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_9_0.json",
+   "bytes": 1156,
+   "sha256": "0c001bacc2a0ff80af4fdcce3750cfd132f09fc6f3960ae851dabac5b14f752c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_9_1.json",
+   "bytes": 2756,
+   "sha256": "2da47c28b9acbd5a416d1ce73d9ab51e88b414a0284a0b8d6dd6a5db1717bfcb",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_9_2.json",
+   "bytes": 203,
+   "sha256": "35bb7fdc507e86d506aa3bbf338d523a548c7bf7f3f02f822565c5ce722997f8",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_9_4.json",
+   "bytes": 191,
+   "sha256": "a4221887ad5ae5b02ae0fbf245bedf2045ebbfc22d4c6492081c7278d3b20090",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_9_5.json",
+   "bytes": 2289,
+   "sha256": "e55faa2673947615a277f4fc043306159a462bc0eea6302c949d71c2243dd20c",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "population/pop_9_6.json",
+   "bytes": 120,
+   "sha256": "50ec27e240956677dffb773beac4048fd5fdf5f46eead37d3941b835d0ec05f0",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "portrait_credits.json",
-   "bytes": 35651,
-   "sha256": "ba2d1abb432f64295d5c9c0279da3eea0de512639b09761b504b8c122d2f7014",
+   "bytes": 629060,
+   "sha256": "6c27df4533a39e199fb613a1199cb0ca41744741344474d2104b44a02516dc1b",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/atomic_write.py",
-    "ingestion/portrait_tool.py"
+    "ingestion/portrait_tool.py",
+    "ingestion/territory_portraits.py",
+    "ingestion/us_2028_incumbent_portraits.py",
+    "ingestion/us_portrait_review.py",
+    "ingestion/us_studio_portraits.py"
    ],
    "likely_builders": [
     "ingestion/atomic_write.py",
-    "ingestion/portrait_tool.py"
+    "ingestion/portrait_tool.py",
+    "ingestion/territory_portraits.py",
+    "ingestion/us_2028_incumbent_portraits.py"
    ],
    "is_license_or_source_note": false
   },
@@ -15493,6 +18593,21 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "pres_split_districts.geojson",
+   "bytes": 50723,
+   "sha256": "30f87ab64cfc47cc873dc339fda5bdc652b27c6afd1681224a3f74f552fbfee1",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_presidential_electoral_votes.py",
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_presidential_electoral_votes.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "pres_timor_candidates.json",
    "bytes": 1707,
    "sha256": "d8b32540ab38457312a303d6513093ead05703293f224aba97570d2ed41879bf",
@@ -15540,8 +18655,8 @@
   },
   {
    "path": "quebec_election_results.json",
-   "bytes": 97077,
-   "sha256": "d7734ce8006ecc9830e1a7f7e12060f598f64559dfd7aef29428db6e1ef0e854",
+   "bytes": 97420,
+   "sha256": "55f98b8a0902f6a310a075f39a9ec689bc190a88919f5e846398a77ad32684ec",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_quebec_election_results.py",
@@ -15629,8 +18744,8 @@
   },
   {
    "path": "russia_duma_results.json",
-   "bytes": 368270,
-   "sha256": "be0a3bf5a273b3c8e264f16b009aab5bdaf688b9296495406f99897bf7ea6642",
+   "bytes": 368568,
+   "sha256": "817bad4ae35c42cf5f5558e4c489392390fe1ebaece2c729bd91f06e666788d4",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_russia_duma_results.py",
@@ -16639,10 +19754,12 @@
    "sha256": "ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
    "template_version_listed": false,
    "mentioned_by": [
-    "ingestion/build_kazakhstan_election_results.py"
+    "ingestion/build_kazakhstan_election_results.py",
+    "ingestion/build_taiwan_local_results.py"
    ],
    "likely_builders": [
-    "ingestion/build_kazakhstan_election_results.py"
+    "ingestion/build_kazakhstan_election_results.py",
+    "ingestion/build_taiwan_local_results.py"
    ],
    "is_license_or_source_note": false
   },
@@ -16894,8 +20011,12 @@
    "bytes": 42,
    "sha256": "ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
    "template_version_listed": false,
-   "mentioned_by": [],
-   "likely_builders": [],
+   "mentioned_by": [
+    "app/services/roster_policy.py"
+   ],
+   "likely_builders": [
+    "app/services/roster_policy.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -16903,8 +20024,19 @@
    "bytes": 42,
    "sha256": "ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
    "template_version_listed": false,
-   "mentioned_by": [],
-   "likely_builders": [],
+   "mentioned_by": [
+    "ingestion/build_presidential_electoral_votes.py",
+    "ingestion/build_us_2028.py",
+    "ingestion/build_us_balance_2028.py",
+    "app/api/routes_map.py",
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_presidential_electoral_votes.py",
+    "ingestion/build_us_2028.py",
+    "ingestion/build_us_balance_2028.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -17210,18 +20342,18 @@
    "sha256": "f635598bbc38c42c95dc953cfcc408a02f5a1aed3070942f631940916f7d05c6",
    "template_version_listed": false,
    "mentioned_by": [
+    "ingestion/arkansas_township_results.py",
     "ingestion/build_arkansas_precinct_results.py",
     "ingestion/build_bc_live_results.py",
     "ingestion/build_spain_election_results.py",
     "ingestion/load_louisiana_runoffs.py",
-    "ingestion/load_previous_party.py",
-    "ingestion/municipal_county_clarity.py"
+    "ingestion/load_previous_party.py"
    ],
    "likely_builders": [
+    "ingestion/arkansas_township_results.py",
     "ingestion/build_arkansas_precinct_results.py",
     "ingestion/build_bc_live_results.py",
-    "ingestion/build_spain_election_results.py",
-    "ingestion/load_louisiana_runoffs.py"
+    "ingestion/build_spain_election_results.py"
    ],
    "is_license_or_source_note": false
   },
@@ -17320,8 +20452,12 @@
    "bytes": 55777,
    "sha256": "f7d90044a8999f78325183efb3ae4959eb3a20c6e58681f1576b14218768363d",
    "template_version_listed": false,
-   "mentioned_by": [],
-   "likely_builders": [],
+   "mentioned_by": [
+    "app/services/roster_policy.py"
+   ],
+   "likely_builders": [
+    "app/services/roster_policy.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -17419,8 +20555,19 @@
    "bytes": 46702,
    "sha256": "c72676380ea0eeef6773722e37dd2506514d84e02686a434082569fe3d5dced4",
    "template_version_listed": false,
-   "mentioned_by": [],
-   "likely_builders": [],
+   "mentioned_by": [
+    "ingestion/build_presidential_electoral_votes.py",
+    "ingestion/build_us_2028.py",
+    "ingestion/build_us_balance_2028.py",
+    "app/api/routes_map.py",
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_presidential_electoral_votes.py",
+    "ingestion/build_us_2028.py",
+    "ingestion/build_us_balance_2028.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -17715,14 +20862,12 @@
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_serbia_election_results.py",
-    "ingestion/build_serbia_presidential_results.py",
     "app/services/election_calendar_service.py",
     "app/services/serbia_updater.py",
     "app/static/js/map_app.js"
    ],
    "likely_builders": [
     "ingestion/build_serbia_election_results.py",
-    "ingestion/build_serbia_presidential_results.py",
     "app/services/election_calendar_service.py",
     "app/services/serbia_updater.py"
    ],
@@ -17751,14 +20896,35 @@
    "mentioned_by": [
     "ingestion/build_australia_polls.py",
     "ingestion/build_serbia_polls.py",
+    "ingestion/build_serbia_presidential_polls.py",
+    "ingestion/polling_sources.py",
+    "ingestion/pollster_label_inventory.py",
+    "app/api/routes_map.py"
+   ],
+   "likely_builders": [
+    "ingestion/build_australia_polls.py",
+    "ingestion/build_serbia_polls.py",
+    "ingestion/build_serbia_presidential_polls.py",
+    "ingestion/polling_sources.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "serbia_presidential_polls.json",
+   "bytes": 648,
+   "sha256": "e2cf7efc1f82f8d22983bba274ee491e108e7cdc8bed3cb82e673c0322df18d7",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/build_gambia_polls.py",
+    "ingestion/build_serbia_presidential_polls.py",
     "ingestion/polling_sources.py",
     "ingestion/pollster_label_inventory.py",
     "app/api/routes_map.py",
     "app/services/datasheet_pdf.py"
    ],
    "likely_builders": [
-    "ingestion/build_australia_polls.py",
-    "ingestion/build_serbia_polls.py",
+    "ingestion/build_gambia_polls.py",
+    "ingestion/build_serbia_presidential_polls.py",
     "ingestion/polling_sources.py",
     "ingestion/pollster_label_inventory.py"
    ],
@@ -17766,8 +20932,8 @@
   },
   {
    "path": "serbia_presidential_results.json",
-   "bytes": 212,
-   "sha256": "c3bfafd6dd9e7c9a5549f381d5f7d0c53c31684179d656cc63ed9d71724a13cb",
+   "bytes": 3898,
+   "sha256": "bc738ec5d36815c24214037a25a49c3a3e203c2abc291a992bf8bd2c825fe17a",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_serbia_presidential_results.py",
@@ -17804,7 +20970,7 @@
   {
    "path": "slovakia_polls.json",
    "bytes": 50819,
-   "sha256": "47e9bace1b88090e2cb7c1dc72de65344787a5694b0a93537da639a05a0af7d3",
+   "sha256": "227d206f8204c12e46dc74ef87c8eb9e68bd0293d8395a7fe5806ca71acb761d",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_slovakia_polls.py",
@@ -17900,15 +21066,30 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "spain_candidate_lists.json",
+   "bytes": 153980,
+   "sha256": "905c89f686c48a30109baf1215f56657f7fad6ef798f3aaa5255d9afe2ec4239",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/build_spain_candidate_lists.py"
+   ],
+   "likely_builders": [
+    "ingestion/build_spain_candidate_lists.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "spain_congress_magnitudes_2026.json",
    "bytes": 5909,
    "sha256": "9504534582c162abc9a5076c6d6c32c4c859fc2105b226cd83a32f3b1cd6bf90",
    "template_version_listed": false,
    "mentioned_by": [
-    "ingestion/build_spain_election_results.py"
+    "ingestion/build_spain_election_results.py",
+    "app/services/spain_live_client.py"
    ],
    "likely_builders": [
-    "ingestion/build_spain_election_results.py"
+    "ingestion/build_spain_election_results.py",
+    "app/services/spain_live_client.py"
    ],
    "is_license_or_source_note": false
   },
@@ -17928,18 +21109,22 @@
   },
   {
    "path": "spain_election_results.json",
-   "bytes": 36119,
-   "sha256": "a8dfc233ecd2a42f0713471ffae25ae6088b9d3376d226ea25c4c605f6db0683",
+   "bytes": 294206,
+   "sha256": "b6712c99a89a5d37c6b450391c98228171f08758946d6b4a9ef654a3159cd5e6",
    "template_version_listed": true,
    "mentioned_by": [
+    "ingestion/build_spain_candidate_lists.py",
     "ingestion/build_spain_election_results.py",
+    "ingestion/build_spain_previous_seats.py",
+    "app/services/spain_live_client.py",
     "app/services/spain_projection.py",
-    "app/templates/map.html",
-    "app/static/js/map_app.js"
+    "app/templates/map.html"
    ],
    "likely_builders": [
+    "ingestion/build_spain_candidate_lists.py",
     "ingestion/build_spain_election_results.py",
-    "app/services/spain_projection.py"
+    "ingestion/build_spain_previous_seats.py",
+    "app/services/spain_live_client.py"
    ],
    "is_license_or_source_note": false
   },
@@ -17999,8 +21184,8 @@
   },
   {
    "path": "spain_municipalities/07.geojson",
-   "bytes": 56678,
-   "sha256": "526f1400a45b6b6acc6762bf6cca811fae374cd3e1bf0429cdc64d5f14281945",
+   "bytes": 62574,
+   "sha256": "bebbd3cf756fb3a42a4e4ccfe78be9134f107b117a44765f6b5d2ccf6d3b128f",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -18436,8 +21621,8 @@
   },
   {
    "path": "spain_polls.json",
-   "bytes": 72629,
-   "sha256": "c19413b3b58a9f1d31eb6c46039437ba931b7522df0642f422fb864573bb14e8",
+   "bytes": 87187,
+   "sha256": "ac410c10550761e5ede6bd843c8436877c716a42ee9ac8564539c7d6e76bf4b7",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_estonia_polls.py",
@@ -18456,6 +21641,21 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "spain_previous_seats.json",
+   "bytes": 20414,
+   "sha256": "e43d5222e01ff5be96d6ee7a3cf54ddfdf4c813dc14f9701b33536e63e120ffb",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_spain_previous_seats.py",
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_spain_previous_seats.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "spain_provinces.geojson",
    "bytes": 1478796,
    "sha256": "e80ac8b7c1b2cde9775b62e161b84099c30dcb98401d738554a6f468280e4083",
@@ -18465,8 +21665,8 @@
     "ingestion/build_spain_election_results.py",
     "ingestion/build_spain_municipalities.py",
     "ingestion/build_spain_senate_boundaries.py",
-    "app/templates/map.html",
-    "app/static/js/map_app.js"
+    "app/services/spain_live_client.py",
+    "app/templates/map.html"
    ],
    "likely_builders": [
     "ingestion/build_spain_boundaries.py",
@@ -18478,20 +21678,22 @@
   },
   {
    "path": "spain_senate_constituencies.geojson",
-   "bytes": 1483707,
-   "sha256": "76c4d77802aa27eb62bb98256817aa2b647294490019bce919b0f79d2c445511",
+   "bytes": 1455822,
+   "sha256": "83dd98da4fb7b57476394ee3e44d66cf251d4efa42b2ecce11cd04c5f3d7e6c0",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_spain_election_results.py",
     "ingestion/build_spain_municipalities.py",
     "ingestion/build_spain_senate_boundaries.py",
+    "app/services/spain_live_client.py",
     "app/templates/map.html",
     "app/static/js/map_app.js"
    ],
    "likely_builders": [
     "ingestion/build_spain_election_results.py",
     "ingestion/build_spain_municipalities.py",
-    "ingestion/build_spain_senate_boundaries.py"
+    "ingestion/build_spain_senate_boundaries.py",
+    "app/services/spain_live_client.py"
    ],
    "is_license_or_source_note": false
   },
@@ -18871,6 +22073,70 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "taiwan_counties.geojson",
+   "bytes": 133484,
+   "sha256": "39f6211c9adbe7134eab753a85c4c785319fc4f66fe0b9098b73878298172b36",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_taiwan_boundaries.py",
+    "ingestion/build_taiwan_local_results.py",
+    "app/templates/map.html",
+    "app/static/js/taiwan.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_taiwan_boundaries.py",
+    "ingestion/build_taiwan_local_results.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "taiwan_local_results.json",
+   "bytes": 21057,
+   "sha256": "a44b7d800101066063f53132dec99722a59cfa1ca8d23cf7cd6c4ffb4cd554fe",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_taiwan_local_results.py",
+    "app/templates/map.html",
+    "app/static/js/taiwan.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_taiwan_local_results.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "taiwan_township_results.json",
+   "bytes": 197182,
+   "sha256": "475bfcdf2245eea61b2f5b74f60218def8d5b9ac70bce988acf82bc3bb7bdcec",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_taiwan_local_results.py",
+    "app/templates/map.html",
+    "app/static/js/taiwan.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_taiwan_local_results.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "taiwan_townships.geojson",
+   "bytes": 967236,
+   "sha256": "299e04b6295e723c5673a571239fbe5dab5d6306d8acf16f60067c6b61d5269f",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_taiwan_boundaries.py",
+    "ingestion/build_taiwan_local_results.py",
+    "app/templates/map.html",
+    "app/static/js/taiwan.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_taiwan_boundaries.py",
+    "ingestion/build_taiwan_local_results.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "thailand_constituencies.geojson",
    "bytes": 3731055,
    "sha256": "f05b566c614d503026a19387cecfc0d37f908082718f68d67edbba15dc42be80",
@@ -19016,17 +22282,46 @@
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_state_legislature_balance.py",
+    "ingestion/build_us_balance_2028.py",
     "ingestion/build_us_house_balance.py",
     "ingestion/build_us_senate_balance.py",
     "app/api/routes_map.py",
-    "app/services/datasheet_pdf.py",
-    "app/services/us_house_balance_updater.py"
+    "app/services/datasheet_pdf.py"
    ],
    "likely_builders": [
     "ingestion/build_state_legislature_balance.py",
+    "ingestion/build_us_balance_2028.py",
     "ingestion/build_us_house_balance.py",
-    "ingestion/build_us_senate_balance.py",
-    "app/services/datasheet_pdf.py"
+    "ingestion/build_us_senate_balance.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "us_house_balance_2028.json",
+   "bytes": 183,
+   "sha256": "f2bc3cccb2fdc61581889942789912d68bf221edb503a47182610ae703611a14",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_us_balance_2028.py",
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_us_balance_2028.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "us_senate_2028.json",
+   "bytes": 4504,
+   "sha256": "2e509063c9585e1411ebfad4803e10c4c18f6aa5935043a2d495f51e7d319eb1",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/build_us_2028.py",
+    "app/api/routes_map.py"
+   ],
+   "likely_builders": [
+    "ingestion/build_us_2028.py"
    ],
    "is_license_or_source_note": false
   },
@@ -19037,17 +22332,47 @@
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_state_legislature_balance.py",
+    "ingestion/build_us_balance_2028.py",
     "ingestion/build_us_house_balance.py",
     "ingestion/build_us_senate_balance.py",
     "app/api/routes_map.py",
-    "app/services/datasheet_pdf.py",
-    "app/services/us_senate_balance_updater.py"
+    "app/services/datasheet_pdf.py"
    ],
    "likely_builders": [
     "ingestion/build_state_legislature_balance.py",
+    "ingestion/build_us_balance_2028.py",
     "ingestion/build_us_house_balance.py",
-    "ingestion/build_us_senate_balance.py",
-    "app/services/datasheet_pdf.py"
+    "ingestion/build_us_senate_balance.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "us_senate_balance_2028.json",
+   "bytes": 407,
+   "sha256": "a2013ab7a0e0af5a152f1a93888da4d9a549eeb8a9bdba914fb464021e341001",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_us_balance_2028.py",
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_us_balance_2028.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "us_territories.geojson",
+   "bytes": 49627,
+   "sha256": "fb726d7f86f6fdbd1c3f1ba86e563aaba34c6fa0ef83926ef7ba57429f4cf3d3",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_us_territories.py",
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_us_territories.py"
    ],
    "is_license_or_source_note": false
   },
@@ -19102,6 +22427,7 @@
  "template_files_missing": [],
  "no_code_mentions": [
   ".sweden_precinct_results.json.87jkpu1r.tmp",
+  ".sweden_precinct_results.json.l7_sya8m.tmp",
   "com_argentina_units.geojson",
   "com_guatemala_units.geojson",
   "com_kenya_units.geojson",
@@ -20223,6 +23549,8 @@
   "navigation/legislature_bundle.3eb8f646f21ade5a.json.gz",
   "navigation/legislature_bundle.8fbc203e5c2b6855.json",
   "navigation/legislature_bundle.8fbc203e5c2b6855.json.gz",
+  "navigation/municipal_05.1483fde4ebe4015b.geojson",
+  "navigation/municipal_05.1483fde4ebe4015b.geojson.gz",
   "navigation/municipal_05.904567dd935c3702.geojson",
   "navigation/municipal_05.904567dd935c3702.geojson.gz",
   "navigation/municipal_05.f24e6049ab1d1b24.geojson",
@@ -20231,6 +23559,10 @@
   "navigation/municipal_05_0501.171fde49c3b538d1.geojson.gz",
   "navigation/municipal_05_0501.552cd5634b981695.geojson",
   "navigation/municipal_05_0501.552cd5634b981695.geojson.gz",
+  "navigation/municipal_05_0501.f56fa632db8d370e.geojson",
+  "navigation/municipal_05_0501.f56fa632db8d370e.geojson.gz",
+  "navigation/municipal_05_0502.047f9553fa499cdd.geojson",
+  "navigation/municipal_05_0502.047f9553fa499cdd.geojson.gz",
   "navigation/municipal_05_0502.423c28c73f9c5400.geojson",
   "navigation/municipal_05_0502.423c28c73f9c5400.geojson.gz",
   "navigation/municipal_05_0502.48e622df7b2b7a33.geojson",
@@ -20239,46 +23571,78 @@
   "navigation/municipal_05_0503.104e225d6981ec5e.geojson.gz",
   "navigation/municipal_05_0503.760b047971f16e7a.geojson",
   "navigation/municipal_05_0503.760b047971f16e7a.geojson.gz",
+  "navigation/municipal_05_0503.c5b9707d4ebfa029.geojson",
+  "navigation/municipal_05_0503.c5b9707d4ebfa029.geojson.gz",
   "navigation/municipal_05_0504.6b7e34a15e41ce10.geojson",
   "navigation/municipal_05_0504.6b7e34a15e41ce10.geojson.gz",
   "navigation/municipal_05_0504.7b56cd905e47a4c8.geojson",
   "navigation/municipal_05_0504.7b56cd905e47a4c8.geojson.gz",
+  "navigation/municipal_05_0504.87dec924ac3e3d04.geojson",
+  "navigation/municipal_05_0504.87dec924ac3e3d04.geojson.gz",
   "navigation/municipal_17.6690fc4db5c4bc05.geojson",
   "navigation/municipal_17.6690fc4db5c4bc05.geojson.gz",
+  "navigation/municipal_17.c3c9d9c6e3c25944.geojson",
+  "navigation/municipal_17.c3c9d9c6e3c25944.geojson.gz",
   "navigation/municipal_17.c4d190ca6d74ae3d.geojson",
   "navigation/municipal_17.c4d190ca6d74ae3d.geojson.gz",
   "navigation/municipal_17_1701.106d5a97db7937a9.geojson",
   "navigation/municipal_17_1701.106d5a97db7937a9.geojson.gz",
+  "navigation/municipal_17_1701.656a44a5d358742e.geojson",
+  "navigation/municipal_17_1701.656a44a5d358742e.geojson.gz",
   "navigation/municipal_17_1702.b7531d1c99124fee.geojson",
   "navigation/municipal_17_1702.b7531d1c99124fee.geojson.gz",
   "navigation/municipal_17_1702.ce30abf2dd6addda.geojson",
   "navigation/municipal_17_1702.ce30abf2dd6addda.geojson.gz",
+  "navigation/municipal_17_1702.de8fb2cf4cdf2412.geojson",
+  "navigation/municipal_17_1702.de8fb2cf4cdf2412.geojson.gz",
   "navigation/municipal_17_1703.71228fff9c697140.geojson",
   "navigation/municipal_17_1703.71228fff9c697140.geojson.gz",
+  "navigation/municipal_17_1703.d8c66bfff7f0b898.geojson",
+  "navigation/municipal_17_1703.d8c66bfff7f0b898.geojson.gz",
+  "navigation/municipal_17_1704.7ae74fbf7b0b5a9a.geojson",
+  "navigation/municipal_17_1704.7ae74fbf7b0b5a9a.geojson.gz",
   "navigation/municipal_17_1704.d818908e15e625eb.geojson",
   "navigation/municipal_17_1704.d818908e15e625eb.geojson.gz",
+  "navigation/municipal_17_1705.28f84090f749e7d6.geojson",
+  "navigation/municipal_17_1705.28f84090f749e7d6.geojson.gz",
   "navigation/municipal_17_1705.fd3739f570c2ae90.geojson",
   "navigation/municipal_17_1705.fd3739f570c2ae90.geojson.gz",
+  "navigation/municipal_17_1706.30333a76d8eecfc4.geojson",
+  "navigation/municipal_17_1706.30333a76d8eecfc4.geojson.gz",
   "navigation/municipal_17_1706.3d2c5526f8a69e16.geojson",
   "navigation/municipal_17_1706.3d2c5526f8a69e16.geojson.gz",
   "navigation/municipal_17_1706.e91a6cd30b5e4c71.geojson",
   "navigation/municipal_17_1706.e91a6cd30b5e4c71.geojson.gz",
   "navigation/municipal_17_1707.420e3d6bfb4bb719.geojson",
   "navigation/municipal_17_1707.420e3d6bfb4bb719.geojson.gz",
+  "navigation/municipal_17_1707.7a84039bffe68168.geojson",
+  "navigation/municipal_17_1707.7a84039bffe68168.geojson.gz",
   "navigation/municipal_17_1708.6658ab02b4bd1d9e.geojson",
   "navigation/municipal_17_1708.6658ab02b4bd1d9e.geojson.gz",
+  "navigation/municipal_17_1708.7d04128677948000.geojson",
+  "navigation/municipal_17_1708.7d04128677948000.geojson.gz",
   "navigation/municipal_17_1709.128886b99e3fa7be.geojson",
   "navigation/municipal_17_1709.128886b99e3fa7be.geojson.gz",
+  "navigation/municipal_17_1709.2974d02053ae57c3.geojson",
+  "navigation/municipal_17_1709.2974d02053ae57c3.geojson.gz",
   "navigation/municipal_17_1710.39e9db856fdb6ddd.geojson",
   "navigation/municipal_17_1710.39e9db856fdb6ddd.geojson.gz",
   "navigation/municipal_17_1710.7cacfda4b3dfb8a4.geojson",
   "navigation/municipal_17_1710.7cacfda4b3dfb8a4.geojson.gz",
+  "navigation/municipal_17_1710.c6c27e88276e5766.geojson",
+  "navigation/municipal_17_1710.c6c27e88276e5766.geojson.gz",
+  "navigation/municipal_17_1711.1567fa90cd82a01b.geojson",
+  "navigation/municipal_17_1711.1567fa90cd82a01b.geojson.gz",
   "navigation/municipal_17_1711.8fb2801ace72f486.geojson",
   "navigation/municipal_17_1711.8fb2801ace72f486.geojson.gz",
   "navigation/municipal_17_1712.04b5d21a4c7d6478.geojson",
   "navigation/municipal_17_1712.04b5d21a4c7d6478.geojson.gz",
+  "navigation/municipal_17_1712.3cdd79258c94f8fc.geojson",
+  "navigation/municipal_17_1712.3cdd79258c94f8fc.geojson.gz",
   "navigation/municipal_17_1712.f131b91a3f62400a.geojson",
   "navigation/municipal_17_1712.f131b91a3f62400a.geojson.gz",
+  "navigation/municipal_17_1713.1399ee72e7a06063.geojson",
+  "navigation/municipal_17_1713.1399ee72e7a06063.geojson.gz",
   "navigation/municipal_17_1713.aa6a0c34ffafb02d.geojson",
   "navigation/municipal_17_1713.aa6a0c34ffafb02d.geojson.gz",
   "navigation/municipal_17_1713.cb6c87a15c2b9d2f.geojson",
@@ -20287,14 +23651,22 @@
   "navigation/municipal_17_1714.1cc81111013c5c9f.geojson.gz",
   "navigation/municipal_17_1714.77779345d73fef88.geojson",
   "navigation/municipal_17_1714.77779345d73fef88.geojson.gz",
+  "navigation/municipal_17_1714.928c2b6a94fe84fb.geojson",
+  "navigation/municipal_17_1714.928c2b6a94fe84fb.geojson.gz",
   "navigation/municipal_17_1715.3810e1c411534d2d.geojson",
   "navigation/municipal_17_1715.3810e1c411534d2d.geojson.gz",
+  "navigation/municipal_17_1715.80a6b86c776dabab.geojson",
+  "navigation/municipal_17_1715.80a6b86c776dabab.geojson.gz",
   "navigation/municipal_17_1715.c99665e976b6120b.geojson",
   "navigation/municipal_17_1715.c99665e976b6120b.geojson.gz",
   "navigation/municipal_17_1716.3c92dda905dba1bd.geojson",
   "navigation/municipal_17_1716.3c92dda905dba1bd.geojson.gz",
   "navigation/municipal_17_1716.71150e00db42e8d7.geojson",
   "navigation/municipal_17_1716.71150e00db42e8d7.geojson.gz",
+  "navigation/municipal_17_1716.a69bd96f5ebc95ef.geojson",
+  "navigation/municipal_17_1716.a69bd96f5ebc95ef.geojson.gz",
+  "navigation/municipal_17_1717.46a754fe5e50b98e.geojson",
+  "navigation/municipal_17_1717.46a754fe5e50b98e.geojson.gz",
   "navigation/municipal_17_1717.746fdf851425c346.geojson",
   "navigation/municipal_17_1717.746fdf851425c346.geojson.gz",
   "navigation/municipal_17_1717.d70258903e86f340.geojson",
@@ -20487,6 +23859,38 @@
   "navigation/municipal_36_3626.bed813e5b37f2994.geojson.gz",
   "navigation/municipal_36_3626.fcbd2eef628a9d61.geojson",
   "navigation/municipal_36_3626.fcbd2eef628a9d61.geojson.gz",
+  "navigation/municipal_39.ad84919118f31597.geojson",
+  "navigation/municipal_39.ad84919118f31597.geojson.gz",
+  "navigation/municipal_39_3901.95095db1ab562862.geojson",
+  "navigation/municipal_39_3901.95095db1ab562862.geojson.gz",
+  "navigation/municipal_39_3902.0f559e853bd02467.geojson",
+  "navigation/municipal_39_3902.0f559e853bd02467.geojson.gz",
+  "navigation/municipal_39_3903.44cf5a0a38ff0bcc.geojson",
+  "navigation/municipal_39_3903.44cf5a0a38ff0bcc.geojson.gz",
+  "navigation/municipal_39_3904.9dde1842ec897347.geojson",
+  "navigation/municipal_39_3904.9dde1842ec897347.geojson.gz",
+  "navigation/municipal_39_3905.b740d8de6f37f703.geojson",
+  "navigation/municipal_39_3905.b740d8de6f37f703.geojson.gz",
+  "navigation/municipal_39_3906.8524b50d0fb460e0.geojson",
+  "navigation/municipal_39_3906.8524b50d0fb460e0.geojson.gz",
+  "navigation/municipal_39_3907.6354f809cb60bc2d.geojson",
+  "navigation/municipal_39_3907.6354f809cb60bc2d.geojson.gz",
+  "navigation/municipal_39_3908.35c898874492b147.geojson",
+  "navigation/municipal_39_3908.35c898874492b147.geojson.gz",
+  "navigation/municipal_39_3909.30881012abe01a7f.geojson",
+  "navigation/municipal_39_3909.30881012abe01a7f.geojson.gz",
+  "navigation/municipal_39_3910.215ae08b382f79e5.geojson",
+  "navigation/municipal_39_3910.215ae08b382f79e5.geojson.gz",
+  "navigation/municipal_39_3911.0ed479fa02e0ec93.geojson",
+  "navigation/municipal_39_3911.0ed479fa02e0ec93.geojson.gz",
+  "navigation/municipal_39_3912.288c1dc9bfe78c89.geojson",
+  "navigation/municipal_39_3912.288c1dc9bfe78c89.geojson.gz",
+  "navigation/municipal_39_3913.32494f668e9687a5.geojson",
+  "navigation/municipal_39_3913.32494f668e9687a5.geojson.gz",
+  "navigation/municipal_39_3914.012cc4dde6a3efe2.geojson",
+  "navigation/municipal_39_3914.012cc4dde6a3efe2.geojson.gz",
+  "navigation/municipal_39_3915.16df9c71d7c0e968.geojson",
+  "navigation/municipal_39_3915.16df9c71d7c0e968.geojson.gz",
   "navigation/municipal_42.004e073760a9b627.geojson",
   "navigation/municipal_42.004e073760a9b627.geojson.gz",
   "navigation/municipal_42.5dbb142fcf9ef645.geojson",
@@ -20555,6 +23959,257 @@
   "navigation/municipal_42_4217.1cbba6b6fb952fea.geojson.gz",
   "navigation/municipal_42_4217.ca7b95a53774ccce.geojson",
   "navigation/municipal_42_4217.ca7b95a53774ccce.geojson.gz",
+  "population/pop_-10_1.json",
+  "population/pop_-10_2.json",
+  "population/pop_-10_3.json",
+  "population/pop_-10_4.json",
+  "population/pop_-10_5.json",
+  "population/pop_-10_6.json",
+  "population/pop_-11_1.json",
+  "population/pop_-11_2.json",
+  "population/pop_-11_3.json",
+  "population/pop_-11_4.json",
+  "population/pop_-11_5.json",
+  "population/pop_-11_6.json",
+  "population/pop_-12_2.json",
+  "population/pop_-12_3.json",
+  "population/pop_-12_4.json",
+  "population/pop_-12_5.json",
+  "population/pop_-12_6.json",
+  "population/pop_-13_-3.json",
+  "population/pop_-13_3.json",
+  "population/pop_-13_4.json",
+  "population/pop_-13_5.json",
+  "population/pop_-13_6.json",
+  "population/pop_-13_7.json",
+  "population/pop_-14_5.json",
+  "population/pop_-14_6.json",
+  "population/pop_-15_-2.json",
+  "population/pop_-15_5.json",
+  "population/pop_-15_6.json",
+  "population/pop_-16_-3.json",
+  "population/pop_-16_0.json",
+  "population/pop_-16_1.json",
+  "population/pop_-16_2.json",
+  "population/pop_-16_5.json",
+  "population/pop_-16_6.json",
+  "population/pop_-16_7.json",
+  "population/pop_-17_-2.json",
+  "population/pop_-17_0.json",
+  "population/pop_-17_2.json",
+  "population/pop_-17_5.json",
+  "population/pop_-17_6.json",
+  "population/pop_-18_-2.json",
+  "population/pop_-18_-3.json",
+  "population/pop_-18_5.json",
+  "population/pop_-18_6.json",
+  "population/pop_-1_-2.json",
+  "population/pop_-1_-5.json",
+  "population/pop_-1_0.json",
+  "population/pop_-1_1.json",
+  "population/pop_-1_2.json",
+  "population/pop_-1_3.json",
+  "population/pop_-1_4.json",
+  "population/pop_-1_5.json",
+  "population/pop_-1_6.json",
+  "population/pop_-2_-3.json",
+  "population/pop_-2_0.json",
+  "population/pop_-2_1.json",
+  "population/pop_-2_2.json",
+  "population/pop_-2_3.json",
+  "population/pop_-2_6.json",
+  "population/pop_-3_1.json",
+  "population/pop_-3_3.json",
+  "population/pop_-3_6.json",
+  "population/pop_-4_-1.json",
+  "population/pop_-4_-2.json",
+  "population/pop_-4_-6.json",
+  "population/pop_-4_3.json",
+  "population/pop_-4_6.json",
+  "population/pop_-5_-1.json",
+  "population/pop_-5_-2.json",
+  "population/pop_-5_-3.json",
+  "population/pop_-5_6.json",
+  "population/pop_-5_7.json",
+  "population/pop_-6_-1.json",
+  "population/pop_-6_-2.json",
+  "population/pop_-6_-3.json",
+  "population/pop_-6_-4.json",
+  "population/pop_-6_-6.json",
+  "population/pop_-6_0.json",
+  "population/pop_-6_1.json",
+  "population/pop_-6_4.json",
+  "population/pop_-6_7.json",
+  "population/pop_-7_-1.json",
+  "population/pop_-7_-2.json",
+  "population/pop_-7_-3.json",
+  "population/pop_-7_-4.json",
+  "population/pop_-7_-5.json",
+  "population/pop_-7_-6.json",
+  "population/pop_-7_0.json",
+  "population/pop_-7_1.json",
+  "population/pop_-7_3.json",
+  "population/pop_-7_4.json",
+  "population/pop_-7_5.json",
+  "population/pop_-8_-1.json",
+  "population/pop_-8_-2.json",
+  "population/pop_-8_-4.json",
+  "population/pop_-8_-5.json",
+  "population/pop_-8_0.json",
+  "population/pop_-8_1.json",
+  "population/pop_-8_2.json",
+  "population/pop_-8_3.json",
+  "population/pop_-8_4.json",
+  "population/pop_-8_5.json",
+  "population/pop_-9_-1.json",
+  "population/pop_-9_-4.json",
+  "population/pop_-9_0.json",
+  "population/pop_-9_1.json",
+  "population/pop_-9_2.json",
+  "population/pop_-9_3.json",
+  "population/pop_-9_4.json",
+  "population/pop_0_-2.json",
+  "population/pop_0_-5.json",
+  "population/pop_0_-8.json",
+  "population/pop_0_0.json",
+  "population/pop_0_1.json",
+  "population/pop_0_2.json",
+  "population/pop_0_3.json",
+  "population/pop_0_4.json",
+  "population/pop_0_5.json",
+  "population/pop_0_6.json",
+  "population/pop_10_-2.json",
+  "population/pop_10_0.json",
+  "population/pop_10_1.json",
+  "population/pop_10_2.json",
+  "population/pop_10_3.json",
+  "population/pop_10_4.json",
+  "population/pop_10_5.json",
+  "population/pop_10_6.json",
+  "population/pop_11_-1.json",
+  "population/pop_11_-2.json",
+  "population/pop_11_-4.json",
+  "population/pop_11_0.json",
+  "population/pop_11_1.json",
+  "population/pop_11_2.json",
+  "population/pop_11_4.json",
+  "population/pop_11_5.json",
+  "population/pop_12_-1.json",
+  "population/pop_12_-2.json",
+  "population/pop_12_-3.json",
+  "population/pop_12_1.json",
+  "population/pop_12_2.json",
+  "population/pop_12_3.json",
+  "population/pop_12_4.json",
+  "population/pop_12_5.json",
+  "population/pop_13_-2.json",
+  "population/pop_13_-3.json",
+  "population/pop_13_-4.json",
+  "population/pop_13_0.json",
+  "population/pop_13_3.json",
+  "population/pop_13_4.json",
+  "population/pop_13_5.json",
+  "population/pop_13_6.json",
+  "population/pop_14_-1.json",
+  "population/pop_14_-2.json",
+  "population/pop_14_-3.json",
+  "population/pop_14_-4.json",
+  "population/pop_14_-5.json",
+  "population/pop_14_1.json",
+  "population/pop_14_3.json",
+  "population/pop_14_4.json",
+  "population/pop_14_5.json",
+  "population/pop_14_6.json",
+  "population/pop_15_-1.json",
+  "population/pop_15_-3.json",
+  "population/pop_15_-4.json",
+  "population/pop_15_0.json",
+  "population/pop_15_6.json",
+  "population/pop_16_-1.json",
+  "population/pop_16_-2.json",
+  "population/pop_16_-3.json",
+  "population/pop_16_-5.json",
+  "population/pop_16_5.json",
+  "population/pop_17_-1.json",
+  "population/pop_17_-2.json",
+  "population/pop_17_-4.json",
+  "population/pop_17_-5.json",
+  "population/pop_17_0.json",
+  "population/pop_17_6.json",
+  "population/pop_1_-1.json",
+  "population/pop_1_-2.json",
+  "population/pop_1_-3.json",
+  "population/pop_1_0.json",
+  "population/pop_1_1.json",
+  "population/pop_1_2.json",
+  "population/pop_1_3.json",
+  "population/pop_1_4.json",
+  "population/pop_1_5.json",
+  "population/pop_1_6.json",
+  "population/pop_2_-1.json",
+  "population/pop_2_-2.json",
+  "population/pop_2_-3.json",
+  "population/pop_2_-4.json",
+  "population/pop_2_0.json",
+  "population/pop_2_2.json",
+  "population/pop_2_3.json",
+  "population/pop_2_4.json",
+  "population/pop_2_5.json",
+  "population/pop_2_6.json",
+  "population/pop_3_-1.json",
+  "population/pop_3_-2.json",
+  "population/pop_3_-3.json",
+  "population/pop_3_0.json",
+  "population/pop_3_1.json",
+  "population/pop_3_2.json",
+  "population/pop_3_3.json",
+  "population/pop_3_4.json",
+  "population/pop_3_5.json",
+  "population/pop_3_6.json",
+  "population/pop_4_-1.json",
+  "population/pop_4_-2.json",
+  "population/pop_4_0.json",
+  "population/pop_4_1.json",
+  "population/pop_4_2.json",
+  "population/pop_4_3.json",
+  "population/pop_4_4.json",
+  "population/pop_4_5.json",
+  "population/pop_4_6.json",
+  "population/pop_4_7.json",
+  "population/pop_5_-1.json",
+  "population/pop_5_-3.json",
+  "population/pop_5_2.json",
+  "population/pop_5_3.json",
+  "population/pop_5_4.json",
+  "population/pop_5_5.json",
+  "population/pop_5_6.json",
+  "population/pop_5_7.json",
+  "population/pop_6_-3.json",
+  "population/pop_6_-5.json",
+  "population/pop_6_3.json",
+  "population/pop_6_4.json",
+  "population/pop_6_5.json",
+  "population/pop_6_6.json",
+  "population/pop_6_7.json",
+  "population/pop_7_-1.json",
+  "population/pop_7_-6.json",
+  "population/pop_7_0.json",
+  "population/pop_7_3.json",
+  "population/pop_7_4.json",
+  "population/pop_7_5.json",
+  "population/pop_7_6.json",
+  "population/pop_8_0.json",
+  "population/pop_8_2.json",
+  "population/pop_8_3.json",
+  "population/pop_8_4.json",
+  "population/pop_8_5.json",
+  "population/pop_8_6.json",
+  "population/pop_9_0.json",
+  "population/pop_9_1.json",
+  "population/pop_9_2.json",
+  "population/pop_9_4.json",
+  "population/pop_9_5.json",
+  "population/pop_9_6.json",
   "pres_burundi_candidates.json",
   "pres_burundi_cities.json",
   "pres_burundi_units.geojson",
@@ -20700,8 +24355,6 @@
   "russia_subdivisions/223.json",
   "russia_subdivisions/224.json",
   "russia_subdivisions/225.json",
-  "russia_subdivisions/27.json",
-  "russia_subdivisions/28.json",
   "russia_subdivisions/29.json",
   "russia_subdivisions/3.json",
   "russia_subdivisions/30.json",
@@ -20745,7 +24398,6 @@
   "russia_subdivisions/67.json",
   "russia_subdivisions/68.json",
   "russia_subdivisions/69.json",
-  "russia_subdivisions/7.json",
   "russia_subdivisions/70.json",
   "russia_subdivisions/71.json",
   "russia_subdivisions/72.json",
@@ -20756,7 +24408,6 @@
   "russia_subdivisions/77.json",
   "russia_subdivisions/78.json",
   "russia_subdivisions/79.json",
-  "russia_subdivisions/8.json",
   "russia_subdivisions/80.json",
   "russia_subdivisions/81.json",
   "russia_subdivisions/82.json",
@@ -20856,6 +24507,7 @@
  ],
  "not_named_literally_by_a_builder": [
   ".sweden_precinct_results.json.87jkpu1r.tmp",
+  ".sweden_precinct_results.json.l7_sya8m.tmp",
   "barbados_constituencies.geojson",
   "com_argentina_units.geojson",
   "com_guatemala_units.geojson",
@@ -22004,6 +25656,8 @@
   "navigation/legislature_bundle.3eb8f646f21ade5a.json.gz",
   "navigation/legislature_bundle.8fbc203e5c2b6855.json",
   "navigation/legislature_bundle.8fbc203e5c2b6855.json.gz",
+  "navigation/municipal_05.1483fde4ebe4015b.geojson",
+  "navigation/municipal_05.1483fde4ebe4015b.geojson.gz",
   "navigation/municipal_05.904567dd935c3702.geojson",
   "navigation/municipal_05.904567dd935c3702.geojson.gz",
   "navigation/municipal_05.f24e6049ab1d1b24.geojson",
@@ -22012,6 +25666,10 @@
   "navigation/municipal_05_0501.171fde49c3b538d1.geojson.gz",
   "navigation/municipal_05_0501.552cd5634b981695.geojson",
   "navigation/municipal_05_0501.552cd5634b981695.geojson.gz",
+  "navigation/municipal_05_0501.f56fa632db8d370e.geojson",
+  "navigation/municipal_05_0501.f56fa632db8d370e.geojson.gz",
+  "navigation/municipal_05_0502.047f9553fa499cdd.geojson",
+  "navigation/municipal_05_0502.047f9553fa499cdd.geojson.gz",
   "navigation/municipal_05_0502.423c28c73f9c5400.geojson",
   "navigation/municipal_05_0502.423c28c73f9c5400.geojson.gz",
   "navigation/municipal_05_0502.48e622df7b2b7a33.geojson",
@@ -22020,46 +25678,78 @@
   "navigation/municipal_05_0503.104e225d6981ec5e.geojson.gz",
   "navigation/municipal_05_0503.760b047971f16e7a.geojson",
   "navigation/municipal_05_0503.760b047971f16e7a.geojson.gz",
+  "navigation/municipal_05_0503.c5b9707d4ebfa029.geojson",
+  "navigation/municipal_05_0503.c5b9707d4ebfa029.geojson.gz",
   "navigation/municipal_05_0504.6b7e34a15e41ce10.geojson",
   "navigation/municipal_05_0504.6b7e34a15e41ce10.geojson.gz",
   "navigation/municipal_05_0504.7b56cd905e47a4c8.geojson",
   "navigation/municipal_05_0504.7b56cd905e47a4c8.geojson.gz",
+  "navigation/municipal_05_0504.87dec924ac3e3d04.geojson",
+  "navigation/municipal_05_0504.87dec924ac3e3d04.geojson.gz",
   "navigation/municipal_17.6690fc4db5c4bc05.geojson",
   "navigation/municipal_17.6690fc4db5c4bc05.geojson.gz",
+  "navigation/municipal_17.c3c9d9c6e3c25944.geojson",
+  "navigation/municipal_17.c3c9d9c6e3c25944.geojson.gz",
   "navigation/municipal_17.c4d190ca6d74ae3d.geojson",
   "navigation/municipal_17.c4d190ca6d74ae3d.geojson.gz",
   "navigation/municipal_17_1701.106d5a97db7937a9.geojson",
   "navigation/municipal_17_1701.106d5a97db7937a9.geojson.gz",
+  "navigation/municipal_17_1701.656a44a5d358742e.geojson",
+  "navigation/municipal_17_1701.656a44a5d358742e.geojson.gz",
   "navigation/municipal_17_1702.b7531d1c99124fee.geojson",
   "navigation/municipal_17_1702.b7531d1c99124fee.geojson.gz",
   "navigation/municipal_17_1702.ce30abf2dd6addda.geojson",
   "navigation/municipal_17_1702.ce30abf2dd6addda.geojson.gz",
+  "navigation/municipal_17_1702.de8fb2cf4cdf2412.geojson",
+  "navigation/municipal_17_1702.de8fb2cf4cdf2412.geojson.gz",
   "navigation/municipal_17_1703.71228fff9c697140.geojson",
   "navigation/municipal_17_1703.71228fff9c697140.geojson.gz",
+  "navigation/municipal_17_1703.d8c66bfff7f0b898.geojson",
+  "navigation/municipal_17_1703.d8c66bfff7f0b898.geojson.gz",
+  "navigation/municipal_17_1704.7ae74fbf7b0b5a9a.geojson",
+  "navigation/municipal_17_1704.7ae74fbf7b0b5a9a.geojson.gz",
   "navigation/municipal_17_1704.d818908e15e625eb.geojson",
   "navigation/municipal_17_1704.d818908e15e625eb.geojson.gz",
+  "navigation/municipal_17_1705.28f84090f749e7d6.geojson",
+  "navigation/municipal_17_1705.28f84090f749e7d6.geojson.gz",
   "navigation/municipal_17_1705.fd3739f570c2ae90.geojson",
   "navigation/municipal_17_1705.fd3739f570c2ae90.geojson.gz",
+  "navigation/municipal_17_1706.30333a76d8eecfc4.geojson",
+  "navigation/municipal_17_1706.30333a76d8eecfc4.geojson.gz",
   "navigation/municipal_17_1706.3d2c5526f8a69e16.geojson",
   "navigation/municipal_17_1706.3d2c5526f8a69e16.geojson.gz",
   "navigation/municipal_17_1706.e91a6cd30b5e4c71.geojson",
   "navigation/municipal_17_1706.e91a6cd30b5e4c71.geojson.gz",
   "navigation/municipal_17_1707.420e3d6bfb4bb719.geojson",
   "navigation/municipal_17_1707.420e3d6bfb4bb719.geojson.gz",
+  "navigation/municipal_17_1707.7a84039bffe68168.geojson",
+  "navigation/municipal_17_1707.7a84039bffe68168.geojson.gz",
   "navigation/municipal_17_1708.6658ab02b4bd1d9e.geojson",
   "navigation/municipal_17_1708.6658ab02b4bd1d9e.geojson.gz",
+  "navigation/municipal_17_1708.7d04128677948000.geojson",
+  "navigation/municipal_17_1708.7d04128677948000.geojson.gz",
   "navigation/municipal_17_1709.128886b99e3fa7be.geojson",
   "navigation/municipal_17_1709.128886b99e3fa7be.geojson.gz",
+  "navigation/municipal_17_1709.2974d02053ae57c3.geojson",
+  "navigation/municipal_17_1709.2974d02053ae57c3.geojson.gz",
   "navigation/municipal_17_1710.39e9db856fdb6ddd.geojson",
   "navigation/municipal_17_1710.39e9db856fdb6ddd.geojson.gz",
   "navigation/municipal_17_1710.7cacfda4b3dfb8a4.geojson",
   "navigation/municipal_17_1710.7cacfda4b3dfb8a4.geojson.gz",
+  "navigation/municipal_17_1710.c6c27e88276e5766.geojson",
+  "navigation/municipal_17_1710.c6c27e88276e5766.geojson.gz",
+  "navigation/municipal_17_1711.1567fa90cd82a01b.geojson",
+  "navigation/municipal_17_1711.1567fa90cd82a01b.geojson.gz",
   "navigation/municipal_17_1711.8fb2801ace72f486.geojson",
   "navigation/municipal_17_1711.8fb2801ace72f486.geojson.gz",
   "navigation/municipal_17_1712.04b5d21a4c7d6478.geojson",
   "navigation/municipal_17_1712.04b5d21a4c7d6478.geojson.gz",
+  "navigation/municipal_17_1712.3cdd79258c94f8fc.geojson",
+  "navigation/municipal_17_1712.3cdd79258c94f8fc.geojson.gz",
   "navigation/municipal_17_1712.f131b91a3f62400a.geojson",
   "navigation/municipal_17_1712.f131b91a3f62400a.geojson.gz",
+  "navigation/municipal_17_1713.1399ee72e7a06063.geojson",
+  "navigation/municipal_17_1713.1399ee72e7a06063.geojson.gz",
   "navigation/municipal_17_1713.aa6a0c34ffafb02d.geojson",
   "navigation/municipal_17_1713.aa6a0c34ffafb02d.geojson.gz",
   "navigation/municipal_17_1713.cb6c87a15c2b9d2f.geojson",
@@ -22068,14 +25758,22 @@
   "navigation/municipal_17_1714.1cc81111013c5c9f.geojson.gz",
   "navigation/municipal_17_1714.77779345d73fef88.geojson",
   "navigation/municipal_17_1714.77779345d73fef88.geojson.gz",
+  "navigation/municipal_17_1714.928c2b6a94fe84fb.geojson",
+  "navigation/municipal_17_1714.928c2b6a94fe84fb.geojson.gz",
   "navigation/municipal_17_1715.3810e1c411534d2d.geojson",
   "navigation/municipal_17_1715.3810e1c411534d2d.geojson.gz",
+  "navigation/municipal_17_1715.80a6b86c776dabab.geojson",
+  "navigation/municipal_17_1715.80a6b86c776dabab.geojson.gz",
   "navigation/municipal_17_1715.c99665e976b6120b.geojson",
   "navigation/municipal_17_1715.c99665e976b6120b.geojson.gz",
   "navigation/municipal_17_1716.3c92dda905dba1bd.geojson",
   "navigation/municipal_17_1716.3c92dda905dba1bd.geojson.gz",
   "navigation/municipal_17_1716.71150e00db42e8d7.geojson",
   "navigation/municipal_17_1716.71150e00db42e8d7.geojson.gz",
+  "navigation/municipal_17_1716.a69bd96f5ebc95ef.geojson",
+  "navigation/municipal_17_1716.a69bd96f5ebc95ef.geojson.gz",
+  "navigation/municipal_17_1717.46a754fe5e50b98e.geojson",
+  "navigation/municipal_17_1717.46a754fe5e50b98e.geojson.gz",
   "navigation/municipal_17_1717.746fdf851425c346.geojson",
   "navigation/municipal_17_1717.746fdf851425c346.geojson.gz",
   "navigation/municipal_17_1717.d70258903e86f340.geojson",
@@ -22268,6 +25966,38 @@
   "navigation/municipal_36_3626.bed813e5b37f2994.geojson.gz",
   "navigation/municipal_36_3626.fcbd2eef628a9d61.geojson",
   "navigation/municipal_36_3626.fcbd2eef628a9d61.geojson.gz",
+  "navigation/municipal_39.ad84919118f31597.geojson",
+  "navigation/municipal_39.ad84919118f31597.geojson.gz",
+  "navigation/municipal_39_3901.95095db1ab562862.geojson",
+  "navigation/municipal_39_3901.95095db1ab562862.geojson.gz",
+  "navigation/municipal_39_3902.0f559e853bd02467.geojson",
+  "navigation/municipal_39_3902.0f559e853bd02467.geojson.gz",
+  "navigation/municipal_39_3903.44cf5a0a38ff0bcc.geojson",
+  "navigation/municipal_39_3903.44cf5a0a38ff0bcc.geojson.gz",
+  "navigation/municipal_39_3904.9dde1842ec897347.geojson",
+  "navigation/municipal_39_3904.9dde1842ec897347.geojson.gz",
+  "navigation/municipal_39_3905.b740d8de6f37f703.geojson",
+  "navigation/municipal_39_3905.b740d8de6f37f703.geojson.gz",
+  "navigation/municipal_39_3906.8524b50d0fb460e0.geojson",
+  "navigation/municipal_39_3906.8524b50d0fb460e0.geojson.gz",
+  "navigation/municipal_39_3907.6354f809cb60bc2d.geojson",
+  "navigation/municipal_39_3907.6354f809cb60bc2d.geojson.gz",
+  "navigation/municipal_39_3908.35c898874492b147.geojson",
+  "navigation/municipal_39_3908.35c898874492b147.geojson.gz",
+  "navigation/municipal_39_3909.30881012abe01a7f.geojson",
+  "navigation/municipal_39_3909.30881012abe01a7f.geojson.gz",
+  "navigation/municipal_39_3910.215ae08b382f79e5.geojson",
+  "navigation/municipal_39_3910.215ae08b382f79e5.geojson.gz",
+  "navigation/municipal_39_3911.0ed479fa02e0ec93.geojson",
+  "navigation/municipal_39_3911.0ed479fa02e0ec93.geojson.gz",
+  "navigation/municipal_39_3912.288c1dc9bfe78c89.geojson",
+  "navigation/municipal_39_3912.288c1dc9bfe78c89.geojson.gz",
+  "navigation/municipal_39_3913.32494f668e9687a5.geojson",
+  "navigation/municipal_39_3913.32494f668e9687a5.geojson.gz",
+  "navigation/municipal_39_3914.012cc4dde6a3efe2.geojson",
+  "navigation/municipal_39_3914.012cc4dde6a3efe2.geojson.gz",
+  "navigation/municipal_39_3915.16df9c71d7c0e968.geojson",
+  "navigation/municipal_39_3915.16df9c71d7c0e968.geojson.gz",
   "navigation/municipal_42.004e073760a9b627.geojson",
   "navigation/municipal_42.004e073760a9b627.geojson.gz",
   "navigation/municipal_42.5dbb142fcf9ef645.geojson",
@@ -22338,6 +26068,257 @@
   "navigation/municipal_42_4217.ca7b95a53774ccce.geojson.gz",
   "nepal_constituencies.geojson",
   "nepal_national_results.json",
+  "population/pop_-10_1.json",
+  "population/pop_-10_2.json",
+  "population/pop_-10_3.json",
+  "population/pop_-10_4.json",
+  "population/pop_-10_5.json",
+  "population/pop_-10_6.json",
+  "population/pop_-11_1.json",
+  "population/pop_-11_2.json",
+  "population/pop_-11_3.json",
+  "population/pop_-11_4.json",
+  "population/pop_-11_5.json",
+  "population/pop_-11_6.json",
+  "population/pop_-12_2.json",
+  "population/pop_-12_3.json",
+  "population/pop_-12_4.json",
+  "population/pop_-12_5.json",
+  "population/pop_-12_6.json",
+  "population/pop_-13_-3.json",
+  "population/pop_-13_3.json",
+  "population/pop_-13_4.json",
+  "population/pop_-13_5.json",
+  "population/pop_-13_6.json",
+  "population/pop_-13_7.json",
+  "population/pop_-14_5.json",
+  "population/pop_-14_6.json",
+  "population/pop_-15_-2.json",
+  "population/pop_-15_5.json",
+  "population/pop_-15_6.json",
+  "population/pop_-16_-3.json",
+  "population/pop_-16_0.json",
+  "population/pop_-16_1.json",
+  "population/pop_-16_2.json",
+  "population/pop_-16_5.json",
+  "population/pop_-16_6.json",
+  "population/pop_-16_7.json",
+  "population/pop_-17_-2.json",
+  "population/pop_-17_0.json",
+  "population/pop_-17_2.json",
+  "population/pop_-17_5.json",
+  "population/pop_-17_6.json",
+  "population/pop_-18_-2.json",
+  "population/pop_-18_-3.json",
+  "population/pop_-18_5.json",
+  "population/pop_-18_6.json",
+  "population/pop_-1_-2.json",
+  "population/pop_-1_-5.json",
+  "population/pop_-1_0.json",
+  "population/pop_-1_1.json",
+  "population/pop_-1_2.json",
+  "population/pop_-1_3.json",
+  "population/pop_-1_4.json",
+  "population/pop_-1_5.json",
+  "population/pop_-1_6.json",
+  "population/pop_-2_-3.json",
+  "population/pop_-2_0.json",
+  "population/pop_-2_1.json",
+  "population/pop_-2_2.json",
+  "population/pop_-2_3.json",
+  "population/pop_-2_6.json",
+  "population/pop_-3_1.json",
+  "population/pop_-3_3.json",
+  "population/pop_-3_6.json",
+  "population/pop_-4_-1.json",
+  "population/pop_-4_-2.json",
+  "population/pop_-4_-6.json",
+  "population/pop_-4_3.json",
+  "population/pop_-4_6.json",
+  "population/pop_-5_-1.json",
+  "population/pop_-5_-2.json",
+  "population/pop_-5_-3.json",
+  "population/pop_-5_6.json",
+  "population/pop_-5_7.json",
+  "population/pop_-6_-1.json",
+  "population/pop_-6_-2.json",
+  "population/pop_-6_-3.json",
+  "population/pop_-6_-4.json",
+  "population/pop_-6_-6.json",
+  "population/pop_-6_0.json",
+  "population/pop_-6_1.json",
+  "population/pop_-6_4.json",
+  "population/pop_-6_7.json",
+  "population/pop_-7_-1.json",
+  "population/pop_-7_-2.json",
+  "population/pop_-7_-3.json",
+  "population/pop_-7_-4.json",
+  "population/pop_-7_-5.json",
+  "population/pop_-7_-6.json",
+  "population/pop_-7_0.json",
+  "population/pop_-7_1.json",
+  "population/pop_-7_3.json",
+  "population/pop_-7_4.json",
+  "population/pop_-7_5.json",
+  "population/pop_-8_-1.json",
+  "population/pop_-8_-2.json",
+  "population/pop_-8_-4.json",
+  "population/pop_-8_-5.json",
+  "population/pop_-8_0.json",
+  "population/pop_-8_1.json",
+  "population/pop_-8_2.json",
+  "population/pop_-8_3.json",
+  "population/pop_-8_4.json",
+  "population/pop_-8_5.json",
+  "population/pop_-9_-1.json",
+  "population/pop_-9_-4.json",
+  "population/pop_-9_0.json",
+  "population/pop_-9_1.json",
+  "population/pop_-9_2.json",
+  "population/pop_-9_3.json",
+  "population/pop_-9_4.json",
+  "population/pop_0_-2.json",
+  "population/pop_0_-5.json",
+  "population/pop_0_-8.json",
+  "population/pop_0_0.json",
+  "population/pop_0_1.json",
+  "population/pop_0_2.json",
+  "population/pop_0_3.json",
+  "population/pop_0_4.json",
+  "population/pop_0_5.json",
+  "population/pop_0_6.json",
+  "population/pop_10_-2.json",
+  "population/pop_10_0.json",
+  "population/pop_10_1.json",
+  "population/pop_10_2.json",
+  "population/pop_10_3.json",
+  "population/pop_10_4.json",
+  "population/pop_10_5.json",
+  "population/pop_10_6.json",
+  "population/pop_11_-1.json",
+  "population/pop_11_-2.json",
+  "population/pop_11_-4.json",
+  "population/pop_11_0.json",
+  "population/pop_11_1.json",
+  "population/pop_11_2.json",
+  "population/pop_11_4.json",
+  "population/pop_11_5.json",
+  "population/pop_12_-1.json",
+  "population/pop_12_-2.json",
+  "population/pop_12_-3.json",
+  "population/pop_12_1.json",
+  "population/pop_12_2.json",
+  "population/pop_12_3.json",
+  "population/pop_12_4.json",
+  "population/pop_12_5.json",
+  "population/pop_13_-2.json",
+  "population/pop_13_-3.json",
+  "population/pop_13_-4.json",
+  "population/pop_13_0.json",
+  "population/pop_13_3.json",
+  "population/pop_13_4.json",
+  "population/pop_13_5.json",
+  "population/pop_13_6.json",
+  "population/pop_14_-1.json",
+  "population/pop_14_-2.json",
+  "population/pop_14_-3.json",
+  "population/pop_14_-4.json",
+  "population/pop_14_-5.json",
+  "population/pop_14_1.json",
+  "population/pop_14_3.json",
+  "population/pop_14_4.json",
+  "population/pop_14_5.json",
+  "population/pop_14_6.json",
+  "population/pop_15_-1.json",
+  "population/pop_15_-3.json",
+  "population/pop_15_-4.json",
+  "population/pop_15_0.json",
+  "population/pop_15_6.json",
+  "population/pop_16_-1.json",
+  "population/pop_16_-2.json",
+  "population/pop_16_-3.json",
+  "population/pop_16_-5.json",
+  "population/pop_16_5.json",
+  "population/pop_17_-1.json",
+  "population/pop_17_-2.json",
+  "population/pop_17_-4.json",
+  "population/pop_17_-5.json",
+  "population/pop_17_0.json",
+  "population/pop_17_6.json",
+  "population/pop_1_-1.json",
+  "population/pop_1_-2.json",
+  "population/pop_1_-3.json",
+  "population/pop_1_0.json",
+  "population/pop_1_1.json",
+  "population/pop_1_2.json",
+  "population/pop_1_3.json",
+  "population/pop_1_4.json",
+  "population/pop_1_5.json",
+  "population/pop_1_6.json",
+  "population/pop_2_-1.json",
+  "population/pop_2_-2.json",
+  "population/pop_2_-3.json",
+  "population/pop_2_-4.json",
+  "population/pop_2_0.json",
+  "population/pop_2_2.json",
+  "population/pop_2_3.json",
+  "population/pop_2_4.json",
+  "population/pop_2_5.json",
+  "population/pop_2_6.json",
+  "population/pop_3_-1.json",
+  "population/pop_3_-2.json",
+  "population/pop_3_-3.json",
+  "population/pop_3_0.json",
+  "population/pop_3_1.json",
+  "population/pop_3_2.json",
+  "population/pop_3_3.json",
+  "population/pop_3_4.json",
+  "population/pop_3_5.json",
+  "population/pop_3_6.json",
+  "population/pop_4_-1.json",
+  "population/pop_4_-2.json",
+  "population/pop_4_0.json",
+  "population/pop_4_1.json",
+  "population/pop_4_2.json",
+  "population/pop_4_3.json",
+  "population/pop_4_4.json",
+  "population/pop_4_5.json",
+  "population/pop_4_6.json",
+  "population/pop_4_7.json",
+  "population/pop_5_-1.json",
+  "population/pop_5_-3.json",
+  "population/pop_5_2.json",
+  "population/pop_5_3.json",
+  "population/pop_5_4.json",
+  "population/pop_5_5.json",
+  "population/pop_5_6.json",
+  "population/pop_5_7.json",
+  "population/pop_6_-3.json",
+  "population/pop_6_-5.json",
+  "population/pop_6_3.json",
+  "population/pop_6_4.json",
+  "population/pop_6_5.json",
+  "population/pop_6_6.json",
+  "population/pop_6_7.json",
+  "population/pop_7_-1.json",
+  "population/pop_7_-6.json",
+  "population/pop_7_0.json",
+  "population/pop_7_3.json",
+  "population/pop_7_4.json",
+  "population/pop_7_5.json",
+  "population/pop_7_6.json",
+  "population/pop_8_0.json",
+  "population/pop_8_2.json",
+  "population/pop_8_3.json",
+  "population/pop_8_4.json",
+  "population/pop_8_5.json",
+  "population/pop_8_6.json",
+  "population/pop_9_0.json",
+  "population/pop_9_1.json",
+  "population/pop_9_2.json",
+  "population/pop_9_4.json",
+  "population/pop_9_5.json",
+  "population/pop_9_6.json",
   "portugal_regions.geojson",
   "pres_burundi_candidates.json",
   "pres_burundi_cities.json",
@@ -22484,8 +26465,6 @@
   "russia_subdivisions/223.json",
   "russia_subdivisions/224.json",
   "russia_subdivisions/225.json",
-  "russia_subdivisions/27.json",
-  "russia_subdivisions/28.json",
   "russia_subdivisions/29.json",
   "russia_subdivisions/3.json",
   "russia_subdivisions/30.json",
@@ -22529,7 +26508,6 @@
   "russia_subdivisions/67.json",
   "russia_subdivisions/68.json",
   "russia_subdivisions/69.json",
-  "russia_subdivisions/7.json",
   "russia_subdivisions/70.json",
   "russia_subdivisions/71.json",
   "russia_subdivisions/72.json",
@@ -22540,7 +26518,6 @@
   "russia_subdivisions/77.json",
   "russia_subdivisions/78.json",
   "russia_subdivisions/79.json",
-  "russia_subdivisions/8.json",
   "russia_subdivisions/80.json",
   "russia_subdivisions/81.json",
   "russia_subdivisions/82.json",
@@ -22649,7 +26626,7 @@
   "world_lakes.geojson"
  ],
  "totals": {
-  "files": 1963,
-  "bytes": 482092415
+  "files": 2313,
+  "bytes": 517188232
  }
 }

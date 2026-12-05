@@ -383,7 +383,7 @@ COUNTRY_OF = [
     ("brazil_", "Brazil"), ("denmark_", "Denmark"), ("faroe_", "Denmark — Faroe Islands"), ("greenland_", "Denmark — Greenland"),
     ("hungary_", "Hungary"), ("iceland_", "Iceland"), ("israel_", "Israel"), ("japan_", "Japan"), ("kazakhstan_", "Kazakhstan"),
     ("malta_", "Malta"), ("morocco_", "Morocco"), ("nepal_", "Nepal"), ("nz_", "New Zealand"), ("russia_", "Russia"),
-    ("scotland_", "United Kingdom"), ("senedd_", "United Kingdom"), ("uk_", "United Kingdom"), ("serbia_", "Serbia"),
+    ("scotland_", "United Kingdom"), ("senedd_", "United Kingdom"), ("uk_", "United Kingdom"), ("serbia_", "Serbia"), ("gambia_", "The Gambia"),
     ("spain_", "Spain"), ("sweden_", "Sweden"), ("thailand_", "Thailand"),
 ]
 SOURCE_NOTES = {
@@ -395,6 +395,7 @@ SOURCE_NOTES = {
     "spain_polls.json": "English Wikipedia, \"Opinion polling for the 2026 Spanish general election\" (each poll's own source is linked on that page).",
     "serbia_polls.json": "English Wikipedia, \"Opinion polling for the 2026 Serbian parliamentary election\".",
     "serbia_presidential_polls.json": "Pollsters' releases as reported (NSPM via bne IntelliNews) and English Wikipedia, \"2026 Serbian presidential election\".",
+    "gambia_polls.json": "Gambia Participates' and CepRass's releases, as published by the pollster or reported by The Standard.",
     "israel_polls.json": "English Wikipedia, \"Opinion polling for the 2026 Israeli legislative election\".",
     "brazil_polls.json": "English Wikipedia, opinion polling for the 2026 Brazilian presidential election (first and second round).",
     "spain_outgoing.json": "English Wikipedia, \"2026 Spanish general election\" (Outgoing parliament table), citing the Congress of Deputies' own composition page.",

@@ -121,7 +121,7 @@ def test_the_registry_is_well_formed():
 
 
 def test_every_country_map_names_its_election():
-    app = (JS / "map_app.js").read_text(encoding="utf-8") + (JS / "taiwan.js").read_text(encoding="utf-8")
+    app = "".join(p.read_text(encoding="utf-8") for p in sorted(JS.glob("*.js")))     # a country map may live in its own file
     script = (JS / "certified_results.js").read_text(encoding="utf-8")
     maps = set(re.findall(r'activeCountryMap = "([a-z]+)"', app))
     named = set(re.findall(r"^    ([a-z]+): \(\) =>", script, re.M))

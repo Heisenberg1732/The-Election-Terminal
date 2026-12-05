@@ -35,6 +35,7 @@ RESULT_FILES = [
     ("antigua_election_results.json", "Antigua and Barbuda", "antigua.svg", "House of Representatives Election"),
     ("brazil_election_results.json", "Brazil", "brazil.svg", "Presidential Election, First Round"),
     ("bulgaria_president_results.json", "Bulgaria", "bulgaria.svg", "Presidential Election, First Round"),
+    ("gambia_presidential_results.json", "The Gambia", "gambia.svg", "Presidential Election"),
     ("israel_election_results.json", "Israel", "israel.svg", "Knesset Election"),
     ("kazakhstan_election_results.json", "Kazakhstan", "kazakhstan.svg", "Kurultai Election"),
     ("morocco_election_results.json", "Morocco", "morocco.svg", "House of Representatives Election"),
@@ -77,7 +78,7 @@ JS_DATE_OBJECTS = [
 COUNTRY_ISO3 = {
     "Israel": "ISR", "Brazil": "BRA", "Bulgaria": "BGR", "Serbia": "SRB", "Algeria": "DZA", "Antigua and Barbuda": "ATG", "Kazakhstan": "KAZ", "Morocco": "MAR", "New Zealand": "NZL",
     "Scotland": "GBR", "Wales": "GBR", "El Salvador": "SLV", "Spain": "ESP", "Hungary": "HUN", "Thailand": "THA", "Nepal": "NPL", "Malta": "MLT", "Denmark": "DNK", "Faroe Islands": "FRO", "Japan": "JPN",
-    "Iceland": "ISL", "Barbados": "BRB", "Sweden": "SWE", "France": "FRA", "United States": "USA",
+    "Iceland": "ISL", "Barbados": "BRB", "The Gambia": "GMB", "Sweden": "SWE", "France": "FRA", "United States": "USA",
 }
 
 

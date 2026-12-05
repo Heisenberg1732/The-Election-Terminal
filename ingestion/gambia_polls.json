@@ -1,0 +1,29 @@
+{
+ "note": "Published surveys of voting intention for the 5 December 2026 presidential election, only the figures each release gave. Gambia Participates' August 2025 report is not here: its much-quoted 31 / 18 / 12 figures answer who respondents thought would win, not how they would vote.",
+ "polls": [
+  {
+   "pollster": "Gambia Participates",
+   "fieldDate": "2026-11-04",
+   "fieldDateRaw": "20 October – 4 November 2026",
+   "sampleSize": 1861,
+   "candidatePct": {"Adama Barrow": 28, "Ousainou Darboe": 25, "Talib Ahmed Bensouda": 24},
+   "sourceUrl": "https://standard.gm/another-poll-says-barrow-likely-to-win-election/"
+  },
+  {
+   "pollster": "CepRass",
+   "fieldDate": "2026-11-01",
+   "fieldDateRaw": "17 October – 1 November 2026",
+   "sampleSize": 1180,
+   "candidatePct": {"Adama Barrow": 37.9, "Ousainou Darboe": 24.2, "Talib Ahmed Bensouda": 11.3, "Lamin J. Darbo": 1.8},
+   "sourceUrl": "https://standard.gm/poll-says-barrow-on-course-to-win-third-term/"
+  },
+  {
+   "pollster": "Gambia Participates",
+   "fieldDate": "2026-08-10",
+   "fieldDateRaw": "27 July – 10 August 2026",
+   "sampleSize": 1556,
+   "candidatePct": {"Adama Barrow": 32, "Ousainou Darboe": 25, "Talib Ahmed Bensouda": 19},
+   "sourceUrl": "https://www.gambiaparticipates.org/media/publications/Gambia_Participates_2026_Presidential_Election_Opinion_Poll_Round_2_FINAL_Report.pdf"
+  }
+ ]
+}

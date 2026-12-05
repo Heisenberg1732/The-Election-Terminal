@@ -988,6 +988,18 @@ def _brazil_israel_polls_sections(country: str) -> list[dict]:
             }]}]})
         return sections
 
+    if country == "GMB":
+        data = _load_static_json("gambia_polls.json")
+        if data is None or not data.get("polls"):
+            return []
+        averaged = data.get("averaged", [])
+        return [{"election_type": "Presidential", "office_groups": [{"office_group": "President", "entries": [{
+            "state_name": "The Gambia", "office_label": "President", "party": None, "election_date": date(2026, 12, 5),
+            "top_candidates": [{"name": a["party"], "photo_url": a.get("photo")} for a in averaged[:2]],
+            "other_candidates": [a["party"] for a in averaged[2:]],
+            "href": "/polls/gambia",
+        }]}]}]
+
     if country == "AUS":
         data = _load_static_json("australia_polls.json")
         if data is None or not data.get("polls"):
@@ -1488,6 +1500,20 @@ def serbia_president_polling_page(request: Request):
             "page_title": "Serbia — President", "is_generic_ballot": False,
             "state_fips": None, "race_id": None, "topic": None,
             "poll_country": "SRB", "country_api_url": "/api/serbia/polling/president", "back_href": "/polls?country=SRB",
+        },
+    )
+
+
+@router.get("/polls/gambia")
+def gambia_polling_page(request: Request):
+    """Same shell as serbia_president_polling_page above, for The Gambia's presidential election of 5 December 2026."""
+    return templates.TemplateResponse(
+        request,
+        "race_polling.html",
+        {
+            "page_title": "The Gambia — President", "is_generic_ballot": False,
+            "state_fips": None, "race_id": None, "topic": None,
+            "poll_country": "GMB", "country_api_url": "/api/gambia/polling", "back_href": "/polls?country=GMB",
         },
     )
 
@@ -6110,6 +6136,38 @@ def serbia_president_polling():
         ],
         "election_type": "GENERAL",
         "election_date": "2026-12-27",
+        "is_blanket_primary": False,
+        "polls": [
+            {"pollster": p["pollster"], "field_end_date": p["fieldDate"], "sample_size": p["sampleSize"],
+             "population": None, "source_url": p["sourceUrl"], "house_effect_party": None, "house_effect_pts": None,
+             "responses": {k: pct / 100 for k, pct in p["partyPct"].items()}}
+            for p in polls
+        ],
+    }
+
+
+@router.get("/api/gambia/polling")
+@_with_poll_margins
+def gambia_polling():
+    """Real, sourced polling for The Gambia's presidential election of 5 December 2026 -- see ingestion/build_gambia_polls.py. Same response shape as
+    serbia_president_polling above."""
+    data = _load_static_json("gambia_polls.json")
+    if data is None or not data.get("polls"):
+        return {"available": False, "reason": "no qualifying polling found"}
+    polls = sorted(data["polls"], key=lambda p: p["fieldDate"], reverse=True)
+    return {
+        "available": True,
+        "n_polls": (data.get("averageWindow") or {}).get("nPolls", len(polls)),
+        "total_polls": len(polls),
+        "latest_field_end_date": polls[0]["fieldDate"],
+        "summary_note": data.get("note"),
+        "candidates": [
+            {"name": a["party"], "party": None, "photo_url": a.get("photo"), "color": a.get("color"),
+             "avg_pct": a["avgPct"] / 100, "n_polls": a["pollCount"]}
+            for a in data["averaged"]
+        ],
+        "election_type": "GENERAL",
+        "election_date": "2026-12-05",
         "is_blanket_primary": False,
         "polls": [
             {"pollster": p["pollster"], "field_end_date": p["fieldDate"], "sample_size": p["sampleSize"],
