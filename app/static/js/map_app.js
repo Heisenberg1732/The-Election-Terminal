@@ -33927,15 +33927,14 @@ function callStateBadgeHtml(state) {
 }
 
 // Why this Senate seat is on the 2026 ballot (retirement, vacancy, appointment),
-// from ingestion/senate_classes.csv with its source -- only for Senate races.
+// from ingestion/senate_classes.csv -- only for Senate races. No link (owner, 2026-12-05); the source stays in the data.
 function senateBackgroundHtml() {
   if (currentOfficeType !== "SENATE") return "";
   const info = senateInfoByFips[currentStateFips];
   if (!info) return "";
   const kind = info.special ? "Special election" : "Regular election";
   const note = info.background ? ` ${info.background}` : "";
-  const src = info.background && info.source_url ? ` <a href="${info.source_url}" target="_blank" rel="noopener">Source</a>` : "";
-  return `<p class="hint senate-background"><strong>Class ${info.class} &middot; ${kind}.</strong>${note}${src}</p>`;
+  return `<p class="hint senate-background"><strong>Class ${info.class} &middot; ${kind}.</strong>${note}</p>`;
 }
 
 function escapeHtmlAttr(text) {

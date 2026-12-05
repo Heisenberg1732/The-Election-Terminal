@@ -1,5 +1,6 @@
 // "Background": a short note above an election's results -- what the contest is about and what is weighing on voters. Closed until the reader opens it.
-// The notes are app/static/data/election_backgrounds.json (ingestion/election_backgrounds/*.json, built by ingestion.build_election_backgrounds), each with its sources.
+// The notes are app/static/data/election_backgrounds.json (ingestion/election_backgrounds/*.json, built by ingestion.build_election_backgrounds). They carry no links (owner, 2026-12-05);
+// what each was written from stays in its ingestion file.
 // Like certified_results.js, this works from what is on screen, so a map needs no code of its own beyond naming its election in COUNTRY_BACKGROUNDS (a test fails when a country map has
 // no entry). A view with no note shows nothing. Loaded after map_app.js and relies on its globals.
 (function () {
@@ -59,16 +60,28 @@
   const US_TOOL_MAPS = new Set(["SWING_MAP", "MARGIN_MAP", "VOTER_REGISTRATION", "EARLY_VOTE", "DEMOGRAPHIC_MAP"]);
   const US_OFFICES = { STATE_HOUSE: "STATE_LEGISLATURE", STATE_LEGISLATIVE: "STATE_LEGISLATURE", LIEUTENANT_GOVERNOR: "STATEWIDE", ATTORNEY_GENERAL: "STATEWIDE", SECRETARY_OF_STATE: "STATEWIDE", OTHER_STATEWIDE: "STATEWIDE" };
 
-  // The notes that fit a U.S. view, the closest first: this state's contest, else the same contest nationally.
+  const inLegislature = () => typeof sleg !== "undefined" && sleg.active;
+
+  // Is the list of contests on screen a primary one? A state has three General / Primary switches: the statewide list's, and the one a House district or a legislative district opens.
+  function onPrimary() {
+    if (mode !== "state") return false;
+    if (inLegislature()) return !!sleg.districtId && currentHouseElectionType === "PRIMARY";
+    if (houseView || stateHouseView) return (houseView === "district-counties" || stateHouseView === "district-detail") && currentHouseElectionType === "PRIMARY";
+    return currentElectionType === "PRIMARY";
+  }
+
+  // The notes that fit a U.S. view, the closest first: this state's contest, else the same contest nationally. A primary has notes of its own and never reads the general election's.
   function usKeys() {
     if (US_TOOL_MAPS.has(currentNationalOfficeType)) return [];
     const year = typeof usElectionYear !== "undefined" ? usElectionYear : 2026;
     let office = currentNationalOfficeType;
-    if (mode === "state") office = houseView ? "HOUSE" : stateHouseView ? "STATE_HOUSE" : currentOfficeType;
-    office = US_OFFICES[office] || office;
-    const offices = office.endsWith("_SPECIAL") ? [office, office.replace("_SPECIAL", "")] : [office];       // a special election without a note of its own reads as the regular one
-    const local = mode === "state" && currentStateFips ? offices.map((o) => `US-${year}-${o}-${currentStateFips}`) : [];
-    return local.concat(offices.map((o) => `US-${year}-${o}`));
+    if (mode === "state") office = inLegislature() ? "STATE_LEGISLATURE" : houseView ? "HOUSE" : stateHouseView ? "STATE_HOUSE" : currentOfficeType;
+    const primary = onPrimary();
+    // A special election without a note of its own reads as the regular one, and an office without one reads as its group (statewide offices, the legislature).
+    const offices = [...new Set([office, office.replace("_SPECIAL", ""), US_OFFICES[office.replace("_SPECIAL", "")] || office.replace("_SPECIAL", "")])];
+    const named = offices.map((o) => (primary ? `${o}_PRIMARY` : o));
+    const local = mode === "state" && currentStateFips ? named.map((o) => `US-${year}-${o}-${currentStateFips}`) : [];
+    return local.concat(named.map((o) => `US-${year}-${o}`));
   }
 
   function viewKeys() {
@@ -115,16 +128,7 @@
       entry.issues.forEach((issue) => list.appendChild(element("li", "", issue)));
       parts.push(element("p", "election-background-heading", "Key issues"), list);
     }
-    const sources = element("p", "election-background-sources", `As of ${entry.asOf}. Sources: `);
-    entry.sources.filter((s) => /^https?:\/\//.test(s.url)).forEach((source, i) => {
-      const link = element("a", "", source.label);
-      link.href = source.url;
-      link.target = "_blank";
-      link.rel = "noopener";
-      if (i) sources.append(", ");
-      sources.appendChild(link);
-    });
-    parts.push(sources);
+    parts.push(element("p", "election-background-date", `As of ${entry.asOf}.`));
     body.replaceChildren(...parts);
   }
 
