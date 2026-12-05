@@ -65,7 +65,7 @@ function gambiaPollsCloseText() {
 }
 function gambiaStatusText() {
   if (!gambiaPollsClosed()) return `Polls close ${gambiaPollsCloseText()}`;
-  return "Polls have closed. Waiting for the first constituency declaration.";
+  return "Awaiting the first constituency declaration. Polls have closed.";
 }
 
 // [{candidate, votes, pct}] with votes, most first.
