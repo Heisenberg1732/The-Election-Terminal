@@ -394,6 +394,7 @@ SOURCE_NOTES = {
     "australia_polls.json": "English Wikipedia, \"Opinion polling for the 2026 Victorian state election\" (primary-vote tables; each poll's own source is linked on that page).",
     "spain_polls.json": "English Wikipedia, \"Opinion polling for the 2026 Spanish general election\" (each poll's own source is linked on that page).",
     "serbia_polls.json": "English Wikipedia, \"Opinion polling for the 2026 Serbian parliamentary election\".",
+    "serbia_presidential_polls.json": "Pollsters' releases as reported (NSPM via bne IntelliNews) and English Wikipedia, \"2026 Serbian presidential election\".",
     "israel_polls.json": "English Wikipedia, \"Opinion polling for the 2026 Israeli legislative election\".",
     "brazil_polls.json": "English Wikipedia, opinion polling for the 2026 Brazilian presidential election (first and second round).",
     "spain_outgoing.json": "English Wikipedia, \"2026 Spanish general election\" (Outgoing parliament table), citing the Congress of Deputies' own composition page.",

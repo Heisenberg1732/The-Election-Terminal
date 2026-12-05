@@ -1,0 +1,14 @@
+{
+ "note": "Surveys of the 27 December 2026 presidential election released by a pollster and not (yet) in Wikipedia's article. Only figures the pollster actually gave; add a row with the page that reports it.",
+ "polls": [
+  {
+   "pollster": "NSPM",
+   "fieldDate": "2026-11-30",
+   "fieldDateRaw": "ended 30 November 2026",
+   "sampleSize": null,
+   "candidatePct": {"Radomir Saičić": 65.0},
+   "sourceUrl": "https://www.intellinews.com/serbia-s-student-list-enjoys-strong-support-ahead-of-presidential-election-poll-shows-489892/",
+   "note": "NSPM's 30 November survey: only Radomir Saičić's figure (about 65%) has been published; no sample size or other candidates' figures were released."
+  }
+ ]
+}

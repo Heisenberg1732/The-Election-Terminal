@@ -1,0 +1,421 @@
+{
+ "note": "Elections whose results are certified, checked by hand. U.S. primaries and specials before usPrimariesBefore are certified: a general ballot cannot be printed before its primaries are. A U.S. row with offices lists only the offices confirmed. Rows without a source are elections certified long ago, entered by authority name. app/services/certification.py adds what its daily check finds to data/certification_status.json; add a row here only after seeing the confirmation.",
+ "checkedOn": "2026-12-04",
+ "usPrimariesBefore": "2026-11-03",
+ "us": [
+  {
+   "state": "AL",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-24",
+   "source": "https://www.sos.alabama.gov/sites/default/files/election-2026/2026StateCertificationofGeneralElectionResults-Canvassing.pdf"
+  },
+  {
+   "state": "AZ",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-24",
+   "source": "https://azsos.gov/news/1092"
+  },
+  {
+   "state": "CO",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-28",
+   "source": "https://www.coloradosos.gov/pubs/newsRoom/pressReleases/2026/PR20261127GeneralCertified.html"
+  },
+  {
+   "state": "CT",
+   "date": "2026-11-03",
+   "offices": [
+    "HOUSE",
+    "HOUSE_SPECIAL"
+   ],
+   "certifiedOn": "2026-11-26",
+   "source": "https://portal.ct.gov/sots/press-releases/2026-press-releases/connecticut-completes-official-canvass-of-2026-general-election-results"
+  },
+  {
+   "state": "IA",
+   "date": "2026-11-03",
+   "offices": [
+    "HOUSE",
+    "HOUSE_SPECIAL",
+    "SENATE",
+    "SENATE_SPECIAL"
+   ],
+   "certifiedOn": "2026-11-25",
+   "source": "https://sos.iowa.gov/news-resources/iowa-state-board-canvassers-certifies-2026-midterm-election-results"
+  },
+  {
+   "state": "ID",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-25",
+   "source": "https://press.sos.idaho.gov/press-release/2026-results-certified-and-audit-report/"
+  },
+  {
+   "state": "IL",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-12-05",
+   "source": "https://www.elections.il.gov/NewDocDisplay.aspx?%2fM0cs48zOKUVo8NHFkkNhVwyxu6isYxmIQBUuKl3cnXZ14OCwk8xSlTDqHmM4r1%2fs4vCJdp%2fBAULh0fhhOvNcSt47rI6tS516aophYfHZssuBq504fjCaH7Qo8AZ6QIwzjQceGe5KYMMX0WuNjg3p0o%2bkr%2bzbtYS"
+  },
+  {
+   "state": "KS",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-12-02",
+   "source": "https://sos.ks.gov/media/press-releases/2026/12-01-26-state-board-of-canvassers-certify-2026-general-election-results.html"
+  },
+  {
+   "state": "ME",
+   "date": "2026-11-03",
+   "offices": [
+    "HOUSE",
+    "HOUSE_SPECIAL",
+    "SENATE",
+    "SENATE_SPECIAL"
+   ],
+   "certifiedOn": "2026-11-24",
+   "source": "https://www.maine.gov/sos/news/official-results-november-2026-general-election"
+  },
+  {
+   "state": "MI",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-24",
+   "source": "https://www.michigan.gov/sos/resources/news/2026/11/23/michigan-board-of-state-canvassers-certifies-record-breaking-2026-general-election"
+  },
+  {
+   "state": "MN",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-20",
+   "source": "https://officialdocuments.sos.mn.gov/Document/Details/160996"
+  },
+  {
+   "state": "NC",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-25",
+   "source": "https://www.ncsbe.gov/news/press-releases/2026/11/24/state-board-unanimously-certifies-midterm-elections"
+  },
+  {
+   "state": "ND",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-18",
+   "source": "https://www.sos.nd.gov/news/state-canvassing-board-certifies-2026-general-election-results"
+  },
+  {
+   "state": "NM",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-25",
+   "source": "https://www.sos.nm.gov/2026/11/24/state-canvassing-board-certifies-2026-general-election-results/"
+  },
+  {
+   "state": "OK",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-11",
+   "source": "https://oklahoma.gov/content/dam/ok/en/elections/election-results/2026-election-results/20261103-reporting-issues-review.pdf"
+  },
+  {
+   "state": "SC",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-12",
+   "source": "https://scvotes.gov/wp-content/uploads/2026/11/11.11.2026-SBC-Minutes_Approved.pdf"
+  },
+  {
+   "state": "SD",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-11",
+   "source": "https://sdsos.gov/elections-voting/upcoming-elections/general-information/2026%20Election%20Assets/General/2026GeneralElectionStateCanvassandCertificate.pdf"
+  },
+  {
+   "state": "UT",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-24",
+   "source": "https://vote.utah.gov/wp-content/uploads/2026/11/2026-General-Election-State-Canvass-Certification.pdf"
+  },
+  {
+   "state": "WI",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-12-01",
+   "source": "https://elections.wi.gov/election-result/november-3-2026-general-election-results"
+  },
+  {
+   "state": "WY",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-11",
+   "source": "https://sos.wyo.gov/Elections/Docs/2026/Results/General/2026_General_State_Canvassing_Board_Minutes.pdf"
+  },
+  {
+   "state": "GA",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-20",
+   "source": "https://roughdraftatlanta.com/2026/11/21/raffensperger-certifies-georgia-election-results/"
+  },
+  {
+   "state": "FL",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-17",
+   "source": "https://www.wgcu.org/elections/2026-11-17/supervisor-of-elections-in-southwest-florida-counties-certify-general-election-results-and-complete-post-election-audits"
+  },
+  {
+   "state": "NE",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-30",
+   "source": "https://www.wowt.com/2026/12/01/nebraska-officials-certify-2026-general-election-4-1-vote/"
+  },
+  {
+   "state": "GU",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-19",
+   "source": "https://gec.guam.gov/2026-general-election-official-results/"
+  },
+  {
+   "state": "VI",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-13",
+   "source": "https://vivote.gov/wp-content/uploads/2026/11/Detailed-Territorial-.pdf"
+  },
+  {
+   "state": "MP",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-06",
+   "source": "https://votecnmi.gov.mp/general-election-2026.php"
+  }
+ ],
+ "countries": [
+  {
+   "key": "GBR:2024-07-04",
+   "authority": "Returning officers (declared results)"
+  },
+  {
+   "key": "CAN:2025-04-28",
+   "authority": "Elections Canada"
+  },
+  {
+   "key": "AUS:2025-05-03",
+   "authority": "Australian Electoral Commission"
+  },
+  {
+   "key": "PRT:2026-01-18",
+   "authority": "National Elections Commission of Portugal"
+  },
+  {
+   "key": "CRI:2026-02-01",
+   "authority": "Supreme Electoral Tribunal of Costa Rica"
+  },
+  {
+   "key": "PRT:2026-02-08",
+   "authority": "National Elections Commission of Portugal"
+  },
+  {
+   "key": "JPN:2026-02-08",
+   "authority": "Ministry of Internal Affairs and Communications, Japan"
+  },
+  {
+   "key": "THA:2026-02-08",
+   "authority": "Election Commission of Thailand"
+  },
+  {
+   "key": "BRB:2026-02-11",
+   "authority": "Electoral and Boundaries Commission, Barbados"
+  },
+  {
+   "key": "NPL:2026-03-05",
+   "authority": "Election Commission of Nepal"
+  },
+  {
+   "key": "DEU:2026-03-08",
+   "authority": "State Returning Officer, Baden-Württemberg"
+  },
+  {
+   "key": "AUS:2026-03-21",
+   "authority": "Electoral Commission of South Australia",
+   "source": "https://result.ecsa.sa.gov.au/"
+  },
+  {
+   "key": "DEU:2026-03-22",
+   "authority": "State Returning Officer, Rhineland-Palatinate (final result)",
+   "source": "https://www.wahlen.rlp.de/fileadmin/wahlen.rlp.de/dokumente-wahlen/ltw/Ergebnisdateien/2026/Endgueltiges_Ergebnis_LW_2026_Wahlkreise.xlsx"
+  },
+  {
+   "key": "SVN:2026-03-22",
+   "authority": "State Election Commission of Slovenia"
+  },
+  {
+   "key": "DNK:2026-03-24",
+   "authority": "Statistics Denmark / Folketing's election committee"
+  },
+  {
+   "key": "FRO:2026-03-26",
+   "authority": "Election authorities of the Faroe Islands"
+  },
+  {
+   "key": "HUN:2026-04-12",
+   "authority": "National Election Office of Hungary"
+  },
+  {
+   "key": "PER:2026-04-12",
+   "authority": "National Jury of Elections, Peru"
+  },
+  {
+   "key": "BGR:2026-04-19",
+   "authority": "Central Election Commission of Bulgaria",
+   "source": "https://results.cik.bg/pe202604/rezultati/index.html"
+  },
+  {
+   "key": "ATG:2026-04-30",
+   "authority": "Antigua and Barbuda Electoral Commission"
+  },
+  {
+   "key": "GBR:2026-05-07",
+   "authority": "Returning officers (declared results)"
+  },
+  {
+   "key": "MLT:2026-05-30",
+   "authority": "Electoral Commission of Malta"
+  },
+  {
+   "key": "COL:2026-05-31",
+   "authority": "National Electoral Council, Colombia"
+  },
+  {
+   "key": "PER:2026-06-07",
+   "authority": "National Jury of Elections, Peru"
+  },
+  {
+   "key": "COL:2026-06-21",
+   "authority": "National Electoral Council, Colombia"
+  },
+  {
+   "key": "DZA:2026-07-02",
+   "authority": "Constitutional Court of Algeria"
+  },
+  {
+   "key": "KAZ:2026-08-23",
+   "authority": "Central Election Commission of Kazakhstan",
+   "certifiedOn": "2026-08-25",
+   "source": "https://www.election.gov.kz/rus/news/acts/index.php?ID=10584"
+  },
+  {
+   "key": "ISL:2026-08-29",
+   "authority": "National Electoral Commission of Iceland",
+   "certifiedOn": "2026-09-22",
+   "source": "https://island.is/s/landskjorstjorn/frett/landskjorstjorn-tilkynnir-nidurstodu-thjodaratkvaedagreidslu"
+  },
+  {
+   "key": "DEU:2026-09-06",
+   "authority": "State Returning Officer, Saxony-Anhalt",
+   "source": "https://wahlergebnisse.sachsen-anhalt.de/wahlen/lt26/erg_wkr.html"
+  },
+  {
+   "key": "SWE:2026-09-13",
+   "authority": "Swedish Election Authority (final count)",
+   "certifiedOn": "2026-09-19",
+   "source": "https://resultat.val.se/data/resultat/val2026/RD_S.json"
+  },
+  {
+   "key": "RUS:2026-09-20",
+   "authority": "Central Election Commission of Russia",
+   "certifiedOn": "2026-09-25",
+   "source": "https://rg.ru/2026/09/26/postanovlenie-dok.html"
+  },
+  {
+   "key": "DEU:2026-09-20",
+   "authority": "State Returning Officers, Berlin and Mecklenburg-Vorpommern (final results)",
+   "certifiedOn": "2026-10-12",
+   "source": "https://berlin.de/wahlen/pressemitteilungen/2026/pressemitteilung.1723954.php"
+  },
+  {
+   "key": "MAR:2026-09-23",
+   "authority": "Moroccan Ministry of the Interior (final results)",
+   "certifiedOn": "2026-09-25",
+   "source": "https://www.maroc.ma/en/news/2026-elections-final-results-perfectly-match-previously-announced-preliminary-results-interior"
+  },
+  {
+   "key": "LVA:2026-10-03",
+   "authority": "Central Election Commission of Latvia",
+   "certifiedOn": "2026-10-16",
+   "source": "https://www.cvk.lv/jaunums/cvk-apstiprina-15-saeimas-velesanu-rezultatus"
+  },
+  {
+   "key": "BRA:2026-10-04",
+   "authority": "Superior Electoral Court (TSE)",
+   "certifiedOn": "2026-10-24",
+   "source": "https://resultados.tse.jus.br/oficial/ele2026/6259/dados/br/br-c0006-e006259-e.json"
+  },
+  {
+   "key": "CAN:2026-10-05",
+   "authority": "Élections Québec (with the judicial recounts)",
+   "source": "https://www.quebec.ca/en/news/actualites/detail/2026-provincial-elections-results-of-the-judicial-recount-in-the-electoral-division-of-vachon-72768"
+  },
+  {
+   "key": "CAN:2026-10-19",
+   "authority": "Elections Alberta (official results)",
+   "certifiedOn": "2026-10-29",
+   "source": "https://www.elections.ab.ca/elections/referendum/referendum-results/"
+  },
+  {
+   "key": "CAN:2026-10-24",
+   "authority": "Elections BC (final count and judicial recounts)",
+   "certifiedOn": "2026-11-09",
+   "source": "https://elections.bc.ca/news/final-results-for-the-2026-provincial-general-election-now-available/"
+  },
+  {
+   "key": "SRB:2026-10-25",
+   "authority": "Republic Electoral Commission of Serbia",
+   "certifiedOn": "2026-11-05",
+   "source": "https://www.rik.parlament.gov.rs/vest/822434/75-sednica-republicke-izborne-komisije.php"
+  },
+  {
+   "key": "BRA:2026-10-25",
+   "authority": "Superior Electoral Court (TSE)",
+   "source": "https://resultados.tse.jus.br/oficial/ele2026/6260/dados/br/"
+  },
+  {
+   "key": "BGR:2026-10-25",
+   "authority": "Central Election Commission of Bulgaria",
+   "source": "https://results.cik.bg/pvr202610/tur1/rezultati/index.html"
+  },
+  {
+   "key": "ISR:2026-10-27",
+   "authority": "Central Elections Committee",
+   "certifiedOn": "2026-11-04",
+   "source": "https://www.timesofisrael.com/liveblog_entry/central-elections-committee-publishes-final-election-results-knesset-to-be-sworn-in-nov-10/"
+  },
+  {
+   "key": "BGR:2026-11-01",
+   "authority": "Central Election Commission of Bulgaria",
+   "certifiedOn": "2026-11-03",
+   "source": "https://bntnews.bg/news/central-election-commission-announces-final-results-of-the-presidential-elections-declares-iliana-iotova-and-kiril-valch-1420427news.html"
+  },
+  {
+   "key": "NZL:2026-11-07",
+   "authority": "Electoral Commission New Zealand (official results)",
+   "certifiedOn": "2026-11-27",
+   "source": "https://elections.nz/media-and-news/2026/2026-general-election-official-results"
+  },
+  {
+   "key": "TWN:2026-11-28",
+   "authority": "Central Election Commission (winners announced; Yunlin recount pending)",
+   "certifiedOn": "2026-12-04",
+   "source": "https://www.cna.com.tw/news/aipl/202612040238.aspx"
+  }
+ ]
+}

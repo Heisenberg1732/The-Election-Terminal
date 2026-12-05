@@ -1,0 +1,295 @@
+"""Which elections have CERTIFIED results, and the check that finds out.
+
+A certified election has no count left to show, so the maps drop the "Votes Left" shading and the count-progress blocks for it
+(static/js/certified_results.js, which still keeps any block saying an area is not fully counted).
+
+Two places hold the answer:
+  * ingestion/certified_elections.json -- confirmations checked by hand, each with the page that shows it. U.S. primaries and specials held before
+    `usPrimariesBefore` are certified by that one line (a general ballot cannot be printed before its primaries are certified).
+  * data/certification_status.json -- what the running check has found since (it belongs to the server, like everything in data/).
+
+The check (certification_updater.py runs `check_pass` every hour): an election is first looked up FIRST_CHECK_AFTER its date, then every
+RECHECK until its certification is found, then never again. The watch list is not typed anywhere: it is every U.S. race date in the database
+(all election years) and every dated election in the calendar catalogue, so an election added later is watched without touching this file.
+The lookup is the Global Election Index (electionindex.org, CC BY 4.0), which records a final result only once it has seen the authority's own
+publication; a U.S. state may be confirmed office by office. A country the index does not cover stays unconfirmed until a row is added by hand
+or a results builder that reads an official declaration calls `record_certification`. Nothing is assumed from the passage of time.
+"""
+from __future__ import annotations
+
+import json
+import logging
+import time
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+import requests
+from sqlalchemy import select, update
+from sqlalchemy.orm import Session
+
+from app.db import DATA_DIR
+from app.models.election import Office, Race, State
+from app.services import election_calendar_service
+from ingestion.atomic_write import atomic_write_json
+
+logger = logging.getLogger(__name__)
+
+ROOT = Path(__file__).resolve().parents[2]
+REGISTRY_PATH = ROOT / "ingestion" / "certified_elections.json"
+STATUS_PATH = DATA_DIR / "certification_status.json"
+
+FIRST_CHECK_AFTER = timedelta(days=30)
+RECHECK = timedelta(hours=24)
+INDEX = "https://electionindex.org/v1/elections"
+USER_AGENT = "election-terminal-sync/1.0"
+REQUEST_SPACING_SECONDS = 3.0
+MAX_REQUESTS_PER_PASS = 90
+WATCH_FROM = date(2026, 1, 1)
+
+# The index's race ids -> this program's office types.
+INDEX_OFFICES = {"house": ("HOUSE", "HOUSE_SPECIAL"), "senate": ("SENATE", "SENATE_SPECIAL"), "governor": ("GOVERNOR", "LIEUTENANT_GOVERNOR")}
+
+# The index asks by two-letter country code; the program's catalogue holds three-letter ones.
+ISO2 = {
+    "AND": "AD", "ARG": "AR", "ARM": "AM", "AUS": "AU", "AUT": "AT", "ATG": "AG", "BDI": "BI", "BGR": "BG", "BLZ": "BZ", "BOL": "BO", "BRA": "BR", "BRB": "BB",
+    "CAF": "CF", "CAN": "CA", "CHE": "CH", "CHL": "CL", "CMR": "CM", "COG": "CG", "COL": "CO", "CPV": "CV", "CRI": "CR", "CYP": "CY", "CZE": "CZ", "DEU": "DE",
+    "DNK": "DK", "DOM": "DO", "DZA": "DZ", "ECU": "EC", "ESP": "ES", "EST": "EE", "FIN": "FI", "FJI": "FJ", "FRA": "FR", "FRO": "FO", "FSM": "FM", "GAB": "GA",
+    "GBR": "GB", "GEO": "GE", "GHA": "GH", "GMB": "GM", "GRC": "GR", "GRD": "GD", "GRL": "GL", "GTM": "GT", "GUY": "GY", "HND": "HN", "HRV": "HR", "HTI": "HT",
+    "HUN": "HU", "IDN": "ID", "IND": "IN", "IRL": "IE", "ISL": "IS", "ISR": "IL", "ITA": "IT", "JAM": "JM", "JOR": "JO", "JPN": "JP", "KAZ": "KZ", "KEN": "KE",
+    "KGZ": "KG", "KIR": "KI", "KOR": "KR", "LBN": "LB", "LBR": "LR", "LBY": "LY", "LCA": "LC", "LIE": "LI", "LSO": "LS", "LTU": "LT", "LUX": "LU", "LVA": "LV",
+    "MAR": "MA", "MCO": "MC", "MDA": "MD", "MDG": "MG", "MEX": "MX", "MHL": "MH", "MKD": "MK", "MLT": "MT", "MNE": "ME", "MNG": "MN", "MOZ": "MZ", "MRT": "MR",
+    "MUS": "MU", "MWI": "MW", "MYS": "MY", "NAM": "NA", "NGA": "NG", "NIC": "NI", "NLD": "NL", "NOR": "NO", "NPL": "NP", "NRU": "NR", "NZL": "NZ", "PAK": "PK",
+    "PAN": "PA", "PER": "PE", "PHL": "PH", "PLW": "PW", "PNG": "PG", "POL": "PL", "PRT": "PT", "PRY": "PY", "PSE": "PS", "ROU": "RO", "RUS": "RU", "RWA": "RW",
+    "SEN": "SN", "SLB": "SB", "SLE": "SL", "SLV": "SV", "SMR": "SM", "SRB": "RS", "SSD": "SS", "SVK": "SK", "SVN": "SI", "SWE": "SE", "THA": "TH", "TON": "TO",
+    "TUN": "TN", "TUR": "TR", "TUV": "TV", "TWN": "TW", "TZA": "TZ", "UGA": "UG", "UKR": "UA", "URY": "UY", "UZB": "UZ", "VEN": "VE", "VUT": "VU", "WSM": "WS",
+    "XKX": "XK", "ZAF": "ZA", "ZMB": "ZM", "ZWE": "ZW",
+}
+
+
+class RateLimited(Exception):
+    pass
+
+
+def _read(path: Path) -> dict:
+    try:
+        return json.loads(Path(path).read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        return {}
+    except ValueError:
+        logger.exception("%s could not be read", path)
+        return {}
+
+
+def load_registry(path: Path | None = None) -> dict:
+    return _read(path or REGISTRY_PATH)
+
+
+def load_status(path: Path | None = None) -> dict:
+    status = _read(path or STATUS_PATH)
+    status.setdefault("checks", {})
+    status.setdefault("certified", {})
+    return status
+
+
+def country_keys(registry: dict, status: dict) -> set[str]:
+    """"ISO3:YYYY-MM-DD" for every non-U.S. election confirmed certified."""
+    found = {key for key in status.get("certified", {}) if not key.startswith("US-")}
+    return {row["key"] for row in registry.get("countries", [])} | found
+
+
+def us_certifications(registry: dict, status: dict) -> dict[tuple[str, str], frozenset[str] | None]:
+    """{(state, date): office types confirmed, or None for every office}."""
+    rows = [(row["state"], row["date"], row.get("offices")) for row in registry.get("us", [])]
+    rows += [(key[3:5], key[6:], found.get("offices")) for key, found in status.get("certified", {}).items() if key.startswith("US-")]
+    out: dict[tuple[str, str], frozenset[str] | None] = {}
+    for state, day, offices in rows:
+        key = (state, day)
+        if offices is None or (key in out and out[key] is None):
+            out[key] = None
+        else:
+            out[key] = (out.get(key) or frozenset()) | frozenset(offices)
+    return out
+
+
+def us_covers(registry: dict, certified: dict, state: str, day: date, office: str) -> bool:
+    before = registry.get("usPrimariesBefore")
+    if before and day < date.fromisoformat(before):
+        return True
+    key = (state, day.isoformat())
+    return key in certified and (certified[key] is None or office in certified[key])
+
+
+def _us_races(db: Session, *conditions):
+    query = select(Race.id, State.abbr, Race.election_date, Office.type, Race.election_type).join(Office, Race.office_id == Office.id).join(State, Office.state_fips == State.fips)
+    return db.execute(query.where(*conditions)).all()
+
+
+def state_view(db: Session, fips: str, registry: dict, status: dict) -> dict:
+    """What the U.S. map needs for one state: its certified races, the offices certified for the general, and whether its primaries are."""
+    certified = us_certifications(registry, status)
+    rows = _us_races(db, State.fips == fips)
+    ids = sorted(race_id for race_id, state, day, office, _ in rows if us_covers(registry, certified, state, day, office.value))
+    general = {office.value for _, state, day, office, kind in rows if kind.value == "GENERAL" and day.isoformat() == "2026-11-03" and us_covers(registry, certified, state, day, office.value)}
+    primaries = [(state, day, office.value) for _, state, day, office, kind in rows if kind.value == "PRIMARY" and day.year == 2026]
+    return {"raceIds": ids, "offices": sorted(general), "primaries": bool(primaries) and all(us_covers(registry, certified, s, d, o) for s, d, o in primaries)}
+
+
+def national_offices(db: Session, registry: dict, status: dict) -> list[str]:
+    """The offices whose 3 November 2026 general is certified in every state that holds it."""
+    certified = us_certifications(registry, status)
+    by_office: dict[str, bool] = {}
+    for _, state, day, office, kind in _us_races(db, Race.election_date == date(2026, 11, 3)):
+        if kind.value == "GENERAL":
+            by_office[office.value] = by_office.get(office.value, True) and us_covers(registry, certified, state, day, office.value)
+    return sorted(office for office, done in by_office.items() if done)
+
+
+def watch_list(db: Session, registry: dict) -> list[dict]:
+    """Every election that should end up certified: U.S. (state, date) pairs from the database, other countries from the calendar catalogue."""
+    before = date.fromisoformat(registry["usPrimariesBefore"]) if registry.get("usPrimariesBefore") else WATCH_FROM
+    query = (select(State.abbr, Race.election_date, Office.type).join(Office, Race.office_id == Office.id).join(State, Office.state_fips == State.fips)
+             .where(Race.election_date >= before).distinct().execution_options(all_election_years=True))
+    us: dict[tuple[str, date], set[str]] = {}
+    for state, day, office in db.execute(query).all():
+        us.setdefault((state, day), set()).add(office.value)
+    items = [{"key": f"US-{state}:{day.isoformat()}", "iso2": "US", "date": day, "state": state, "offices": offices} for (state, day), offices in us.items()]
+    countries: dict[str, dict] = {}
+    for event in election_calendar_service.catalogue(db)["events"]:
+        iso3, day = event.get("iso3"), date.fromisoformat(event["date"])
+        if iso3 and iso3 != "USA" and day >= WATCH_FROM:
+            countries[f"{iso3}:{event['date']}"] = {"key": f"{iso3}:{event['date']}", "iso2": ISO2.get(iso3), "date": day}
+    return sorted(items + list(countries.values()), key=lambda item: (item["date"], item["key"]))
+
+
+def is_done(item: dict, registry: dict, status: dict) -> bool:
+    if "state" not in item:
+        return item["key"] in country_keys(registry, status)
+    certified = us_certifications(registry, status)
+    return all(us_covers(registry, certified, item["state"], item["date"], office) for office in item["offices"])
+
+
+def is_due(item: dict, status: dict, now: datetime) -> bool:
+    """First FIRST_CHECK_AFTER the election, then every RECHECK."""
+    if now.date() < item["date"] + FIRST_CHECK_AFTER:
+        return False
+    last = status.get("checks", {}).get(item["key"], {}).get("lastChecked")
+    return last is None or now - datetime.fromisoformat(last) >= RECHECK
+
+
+def fetch_index(url: str, params: dict | None = None) -> dict:
+    response = requests.get(url, params=params, headers={"User-Agent": USER_AGENT}, timeout=30)
+    if response.status_code == 429:
+        raise RateLimited()
+    response.raise_for_status()
+    return response.json()
+
+
+def _observed(record: dict) -> tuple[list[str], list[str], dict | None]:
+    """(all race ids, those whose final result the index has seen, the latest such observation)."""
+    races = record.get("races") or []
+    seen = [r for r in races if (r.get("final_observed") or {}).get("at")]
+    latest = max((r["final_observed"] for r in seen), key=lambda o: o["at"], default=None)
+    return [r["id"] for r in races], [r["id"] for r in seen], latest
+
+
+def judge(item: dict, records: list[dict]) -> dict | None:
+    """The certification these index records show for the item, or None. A country needs every race of every record; a state may be confirmed office by office."""
+    if not records:
+        return None
+    parts = [_observed(r) for r in records]
+    complete = all(everything and len(seen) == len(everything) for everything, seen, _ in parts)
+    latest = max((o for _, _, o in parts if o), key=lambda o: o["at"], default=None)
+    if latest is None:
+        return None
+    found = {"certifiedOn": latest["at"][:10], "source": latest.get("source"), "via": "Global Election Index (electionindex.org)"}
+    if "state" not in item:
+        return found if complete else None
+    if complete:
+        return {**found, "offices": None}
+    offices = sorted({office for _, seen, _ in parts for race in seen for office in INDEX_OFFICES.get(race, ())})
+    return {**found, "offices": offices} if offices else None
+
+
+def _matches(item: dict, listed: list[dict]) -> list[dict]:
+    same_day = [e for e in listed if e.get("date") == item["date"].isoformat()]
+    if "state" in item:
+        return [e for e in same_day if e.get("subdivision") == f"US-{item['state']}"]
+    national = [e for e in same_day if e.get("level") == "national"]
+    return national or same_day
+
+
+def reopen_final_checks(db: Session, state: str, day: date, certified_on: date, offices: list[str] | None) -> int:
+    """A race whose one-time final check ran before the certification gets one more, so the map holds the certified figures (live_updater picks it up)."""
+    races = db.execute(
+        select(Race.id, Office.type).join(Office, Race.office_id == Office.id).join(State, Office.state_fips == State.fips)
+        .where(State.abbr == state, Race.election_date == day, Race.final_check_completed_at < datetime.combine(certified_on, datetime.min.time()))
+        .execution_options(all_election_years=True)
+    ).all()
+    ids = [race_id for race_id, office in races if offices is None or office.value in offices]
+    if ids:
+        db.execute(update(Race).where(Race.id.in_(ids)).values(final_check_completed_at=None).execution_options(synchronize_session=False))
+        db.commit()
+    return len(ids)
+
+
+def check_pass(db: Session, now: datetime | None = None, *, fetch=fetch_index, pause=time.sleep, registry: dict | None = None, status_path: Path | None = None) -> list[str]:
+    """Looks up every election that is due. Returns the keys newly found certified (or certified for more offices)."""
+    now = now or datetime.now(timezone.utc)
+    registry = load_registry() if registry is None else registry
+    status_path = status_path or STATUS_PATH
+    status = load_status(status_path)
+    due = [item for item in watch_list(db, registry) if not is_done(item, registry, status) and is_due(item, status, now)]
+    due.sort(key=lambda item: status["checks"].get(item["key"], {}).get("lastChecked") or "")      # the longest unchecked first, so a long list is worked through
+    requests_made, lists, found_keys = 0, {}, []
+
+    def ask(url: str, params: dict | None = None) -> dict:
+        nonlocal requests_made
+        if requests_made >= MAX_REQUESTS_PER_PASS:
+            raise RateLimited()
+        if requests_made:
+            pause(REQUEST_SPACING_SECONDS)
+        requests_made += 1
+        return fetch(url, params)
+
+    for item in due:
+        try:
+            records = []
+            if item["iso2"]:
+                group = (item["iso2"], item["date"].isoformat())
+                if group not in lists:
+                    lists[group] = ask(INDEX, {"country": group[0], "from": group[1], "to": group[1]}).get("data") or []
+                records = [ask(f"{INDEX}/{entry['id']}").get("data") or {} for entry in _matches(item, lists[group])]
+        except RateLimited:
+            break                                       # the rest wait for the next hour, still unmarked
+        except (requests.RequestException, ValueError, KeyError):
+            logger.warning("Certification of %s could not be looked up; trying again next pass", item["key"], exc_info=True)
+            continue
+        check = status["checks"].setdefault(item["key"], {"attempts": 0})
+        check.update(lastChecked=now.isoformat(timespec="seconds"), attempts=check["attempts"] + 1, listed=len(records))
+        found = judge(item, records)
+        if found is None:
+            continue
+        previous = status["certified"].get(item["key"])
+        if previous and previous.get("offices") == found.get("offices"):
+            continue
+        status["certified"][item["key"]] = {**found, "foundAt": now.isoformat(timespec="seconds")}
+        found_keys.append(item["key"])
+        logger.info("Certified results found for %s (%s)", item["key"], found.get("source"))
+        if "state" in item:
+            reopened = reopen_final_checks(db, item["state"], item["date"], date.fromisoformat(found["certifiedOn"]), found.get("offices"))
+            if reopened:
+                logger.info("%s: %d races will be read once more for their certified figures", item["key"], reopened)
+    if due:
+        status_path.parent.mkdir(parents=True, exist_ok=True)
+        atomic_write_json(status_path, status)
+    return found_keys
+
+
+def record_certification(key: str, certified_on: str, source: str, *, status_path: Path | None = None) -> None:
+    """For a results builder that reads the authority's own declaration: note it ("ISO3:YYYY-MM-DD") so the check stops."""
+    status_path = status_path or STATUS_PATH
+    status = load_status(status_path)
+    if key not in status["certified"]:
+        status["certified"][key] = {"certifiedOn": certified_on, "source": source, "foundAt": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+        status_path.parent.mkdir(parents=True, exist_ok=True)
+        atomic_write_json(status_path, status)

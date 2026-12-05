@@ -971,18 +971,22 @@ def _brazil_israel_polls_sections(country: str) -> list[dict]:
         return [{"election_type": "Legislative", "office_groups": [{"office_group": "General Election", "entries": entries}]}]
 
     if country == "SRB":
-        data = _load_static_json("serbia_polls.json")
-        if data is None or not data.get("polls"):
-            return []
-        averaged = data.get("averaged", [])
-        entries = [{
-            "state_name": "Serbia", "office_label": "National Assembly",
-            "party": None, "election_date": date(2026, 10, 25),
-            "top_candidates": [{"name": a["party"], "photo_url": a.get("photo")} for a in averaged[:2]],
-            "other_candidates": [a["party"] for a in averaged[2:]],
-            "href": "/polls/serbia",
-        }]
-        return [{"election_type": "Legislative", "office_groups": [{"office_group": "Parliamentary Election", "entries": entries}]}]
+        sections = []
+        for filename, election_type, group, office, day, href in (
+            ("serbia_presidential_polls.json", "Presidential", "President", "President", date(2026, 12, 27), "/polls/serbia/president"),
+            ("serbia_polls.json", "Legislative", "Parliamentary Election", "National Assembly", date(2026, 10, 25), "/polls/serbia"),
+        ):
+            data = _load_static_json(filename)
+            if data is None or not data.get("polls"):
+                continue
+            averaged = data.get("averaged", [])
+            sections.append({"election_type": election_type, "office_groups": [{"office_group": group, "entries": [{
+                "state_name": "Serbia", "office_label": office, "party": None, "election_date": day,
+                "top_candidates": [{"name": a["party"], "photo_url": a.get("photo")} for a in averaged[:2]],
+                "other_candidates": [a["party"] for a in averaged[2:]],
+                "href": href,
+            }]}]})
+        return sections
 
     if country == "AUS":
         data = _load_static_json("australia_polls.json")
@@ -1470,6 +1474,20 @@ def serbia_polling_page(request: Request):
             "page_title": "Serbia — Parliamentary Election", "is_generic_ballot": False,
             "state_fips": None, "race_id": None, "topic": None,
             "poll_country": "SRB", "country_api_url": "/api/serbia/polling", "back_href": "/polls?country=SRB",
+        },
+    )
+
+
+@router.get("/polls/serbia/president")
+def serbia_president_polling_page(request: Request):
+    """Same shell as serbia_polling_page above, for the presidential election of 27 December 2026."""
+    return templates.TemplateResponse(
+        request,
+        "race_polling.html",
+        {
+            "page_title": "Serbia — President", "is_generic_ballot": False,
+            "state_fips": None, "race_id": None, "topic": None,
+            "poll_country": "SRB", "country_api_url": "/api/serbia/polling/president", "back_href": "/polls?country=SRB",
         },
     )
 
@@ -6064,6 +6082,39 @@ def serbia_polling():
                 "house_effect_pts": None,
                 "responses": {k: pct / 100 for k, pct in p["partyPct"].items()},
             }
+            for p in polls
+        ],
+    }
+
+
+@router.get("/api/serbia/polling/president")
+@_with_poll_margins
+def serbia_president_polling():
+    """Real, sourced polling for Serbia's presidential election of 27 December 2026 -- see
+    ingestion/build_serbia_presidential_polls.py. Same response shape as serbia_polling above. A survey that
+    published only some candidates' figures is shown with only those."""
+    data = _load_static_json("serbia_presidential_polls.json")
+    if data is None or not data.get("polls"):
+        return {"available": False, "reason": "no qualifying polling found"}
+    polls = sorted((p for p in data["polls"] if p.get("fieldDate")), key=lambda p: p["fieldDate"], reverse=True)
+    return {
+        "available": True,
+        "n_polls": (data.get("averageWindow") or {}).get("nPolls", len(polls)),
+        "total_polls": len(polls),
+        "latest_field_end_date": polls[0]["fieldDate"] if polls else None,
+        "summary_note": data.get("note"),
+        "candidates": [
+            {"name": a["party"], "party": None, "photo_url": a.get("photo"), "color": a.get("color"),
+             "avg_pct": a["avgPct"] / 100, "n_polls": a["pollCount"]}
+            for a in data["averaged"]
+        ],
+        "election_type": "GENERAL",
+        "election_date": "2026-12-27",
+        "is_blanket_primary": False,
+        "polls": [
+            {"pollster": p["pollster"], "field_end_date": p["fieldDate"], "sample_size": p["sampleSize"],
+             "population": None, "source_url": p["sourceUrl"], "house_effect_party": None, "house_effect_pts": None,
+             "responses": {k: pct / 100 for k, pct in p["partyPct"].items()}}
             for p in polls
         ],
     }

@@ -76,9 +76,11 @@ def parse_question_page(html: str) -> QuestionResult | None:
         if head is None:
             continue
         headers = [_clean(c.get_text(" ")).lower() for c in head.find_all(["th", "td"])]
-        if "yes" not in headers or "no" not in headers:
+        # Question 10 is a choice between two options, not Yes/No: Option 1 sits where Yes does and Option 2 where No does
+        pair = next((p for p in (("yes", "no"), ("option 1", "option 2")) if p[0] in headers and p[1] in headers), None)
+        if pair is None:
             continue
-        yes_idx, no_idx = headers.index("yes"), headers.index("no")
+        yes_idx, no_idx = headers.index(pair[0]), headers.index(pair[1])
         total = None
         divisions: list[Division] = []
         for tr in table.find_all("tr")[1:]:
@@ -91,8 +93,10 @@ def parse_question_page(html: str) -> QuestionResult | None:
                 yes_cell, no_cell = cells[yes_idx - offset], cells[no_idx - offset]
                 label_cells = cells[: max(0, yes_idx - offset)]
             else:
-                yes_cell, no_cell = cells[yes_idx], cells[no_idx]
-                label_cells = cells[:yes_idx]
+                # a division row can have one cell more than the header row (its heading spans the number and the name): align from the right
+                extra = len(cells) - len(headers)
+                yes_cell, no_cell = cells[yes_idx + extra], cells[no_idx + extra]
+                label_cells = cells[: yes_idx + extra]
             yes, no = _first_int(yes_cell), _first_int(no_cell)
             if yes is None or no is None:
                 continue

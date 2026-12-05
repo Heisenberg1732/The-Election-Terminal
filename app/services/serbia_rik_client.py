@@ -32,9 +32,11 @@ is read from the row's own count_number.
 """
 from __future__ import annotations
 
+import html as html_lib
 import re
 import time
 from dataclasses import dataclass, field
+from urllib.parse import quote
 
 import requests
 
@@ -120,6 +122,31 @@ def parse_results(payload: dict) -> Results:
     )
 
 
+@dataclass
+class Decision:
+    title: str  # as published, Cyrillic
+    published: int  # Unix time
+    by_republic_commission: bool
+    url: str | None
+
+
+def parse_decisions(payload: dict) -> list[Decision]:
+    """The JSON a /get-additional-documents call answers with -> decisions."""
+    out = []
+    for row in payload.get("records") or []:
+        links = row.get("extfiles_link") or ""
+        links = links if isinstance(links, str) else " ".join(links)
+        href = re.search(r'href="([^"]+)"', links)
+        title = html_lib.unescape(re.sub(r"<[^>]+>", " ", row.get("document_name") or ""))
+        out.append(Decision(
+            title=re.sub(r"\s+", " ", title).strip(),
+            published=_num(row.get("datetime")),
+            by_republic_commission=(row.get("document_bearer") or "").strip() == "Републичка изборна комисија",
+            url=BASE + quote(href.group(1), safe="/%()") if href else None,
+        ))
+    return out
+
+
 def parse_units(html: str, region: int) -> list[Unit]:
     return [
         Unit(id=int(value), name=re.sub(r"\s+", " ", name).strip(), region=region)
@@ -163,6 +190,23 @@ class RikClient:
                 if "Председ" in name:
                     found[round_id] = (election_type, name)
         return found
+
+    def decisions(self, round_id: int, election_type: int, since: int = 0, max_pages: int = 400) -> list[Decision]:
+        """The decisions the commissions have published for one election, newest first, back to `since` (a Unix time).
+        This is RIK's own documents service, the one behind its "Изборна документа" pages: ten decisions a page."""
+        out: list[Decision] = []
+        for page in range(1, max_pages + 1):
+            resp = self.session.get(BASE + "/get-additional-documents", headers=HEADERS, timeout=60, params={
+                "page": page, "filters[document-type]": 1, "filters[election-round]": round_id, "filters[municipality-id]": "",
+                "filters[election_station]": 0, "filters[additional-document]": 0, "order": 0, "sort": 0, "election_type": election_type,
+            })
+            resp.raise_for_status()
+            time.sleep(self.pause)
+            found = parse_decisions(resp.json())
+            out.extend(d for d in found if d.published >= since)
+            if not found or all(d.published < since for d in found):
+                return out
+        raise RuntimeError(f"more than {max_pages} pages of RIK decisions since {since}")
 
     def find_round(self, year: int) -> int | None:
         """The event id of the parliamentary election held in `year`."""
