@@ -1,6 +1,6 @@
 """The live count of The Gambia's presidential election, from the results file The Standard (standard.gm) publishes for its own election page: every one of
-the 53 constituencies with its registered voters, its state (awaiting / provisional / declared) and, once reported, each candidate's votes, as announced at
-the Independent Electoral Commission's constituency declarations. The Commission is the authority; it has no machine-readable feed of its own.
+the 53 constituencies with its registered voters, its state (awaiting / provisional / declared) and, once reported, each candidate's votes. A provisional row
+whose note begins "Partial" covers only some of the constituency's polling centres; the rest are whole constituency results. The Commission is the authority; it has no machine-readable feed of its own.
 
 Real county-equivalent data: yes -- the feed is by constituency, and the constituencies group into the seven administrative areas.
 
@@ -37,6 +37,8 @@ class ConstituencyCount:
     updated_at: str | None
     votes: dict[str, int] | None         # None until the constituency has reported
     publisher: str = ""
+    partial: bool = False                # only some of the constituency's polling centres or streams are in
+    note: str | None = None              # the source's own words about how much a partial count covers
 
 
 @dataclass(frozen=True)
@@ -101,6 +103,8 @@ def parse(payload: dict, *, candidate_ids: set[str], constituency_ids: set[str])
                 withheld.append(key)
             elif total > 0:
                 votes = counted
+        note = str(row.get("note") or "").strip()
+        partial = bool(votes) and status != "declared" and note.lower().startswith("partial")
         out[key] = ConstituencyCount(key, registered, row.get("polling_centres"), status if votes else "awaiting", row.get("updated_at") if votes else None, votes,
-                                     PUBLISHER[0])
+                                     PUBLISHER[0], partial, note[:160] if partial else None)
     return Feed(payload.get("generated_at"), payload.get("last_result_at"), out, sorted(withheld), (PUBLISHER,))

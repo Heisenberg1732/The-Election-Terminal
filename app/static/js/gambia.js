@@ -74,11 +74,9 @@ function gambiaRanked(unit) {
   return Object.entries(unit.votes).map(([id, votes]) => ({ candidate: gambiaCandidate(id), votes, pct: (100 * votes) / unit.total }))
     .filter((e) => e.candidate && e.votes > 0).sort((a, b) => b.votes - a.votes);
 }
-// A constituency's estimated votes still to come: none once it has reported; otherwise its registered voters at the turnout seen so far (null before any report).
+// A constituency's estimated votes still to come, as the builder worked it out: 0 once whole, null before anything anywhere is in.
 function gambiaConstituencyVotesLeft(c) {
-  if (c.votes) return 0;
-  const nat = gambiaResults.national;
-  return nat.registeredReporting ? Math.round((c.registered * nat.total) / nat.registeredReporting) : null;
+  return c.votesLeft ?? null;
 }
 function gambiaAreaConstituencies(area = gambiaAreaId) {
   return Object.entries(gambiaResults?.constituencies || {}).filter(([, c]) => c.area === area).map(([id, c]) => ({ id, ...c }));
@@ -152,8 +150,8 @@ function gambiaPreviousHtml(record) {
   return `<div class="gambia-previous"><div class="gambia-office">${escapeHtmlAttr(previous.label)} presidential result</div>${rows}</div>`;
 }
 function gambiaReportedLine(unit) {
-  const provisional = unit.provisional ? ` · ${unit.provisional} provisional` : "";
-  return `<div class="gambia-office">${unit.reporting} of ${unit.constituencies} constituencies reported${provisional}</div>`;
+  const partial = unit.partial ? ` · ${unit.partial} partial` : "";
+  return `<div class="gambia-office">${unit.reporting} of ${unit.constituencies} constituencies reporting${partial}</div>`;
 }
 function gambiaCountHtml(unit) {
   if (!unit.reporting) return countedBarHtml(0, "No votes counted yet");
@@ -184,17 +182,19 @@ function gambiaAreaTooltipHtml(id) {
   if (!area) return "<strong>The Gambia</strong><br>Result unavailable";
   return gambiaUnitTooltipHtml(area.name, "Administrative area — President", area, {
     fraction: area.expectedFraction, left: area.votesLeft, previous: gambiaResults.previous.areas[id],
-    footer: `<div class="tooltip-more">${area.reporting} of ${area.constituencies} constituencies reported</div>`,
+    footer: `<div class="tooltip-more">${area.reporting} of ${area.constituencies} constituencies reporting</div>`,
   });
 }
 function gambiaConstituencyStateText(c) {
+  if (c.partial) return c.note || "Partial count";
   return c.status === "declared" ? "Declared result" : c.status === "provisional" ? "Provisional result" : "No result declared yet";
 }
 function gambiaConstituencyTooltipHtml(id) {
   const c = gambiaResults?.constituencies[id];
   if (!c) return "<strong>The Gambia</strong><br>Result unavailable";
   return gambiaUnitTooltipHtml(c.name, `${gambiaResults.areas[c.area].name} — constituency`, c, {
-    fraction: 1, left: 0, previous: gambiaResults.previous.constituencies[id], footer: `<div class="tooltip-more">${gambiaConstituencyStateText(c)}</div>`,
+    fraction: c.fraction, left: c.votesLeft, previous: gambiaResults.previous.constituencies[id],
+    footer: `<div class="tooltip-more">${escapeHtmlAttr(gambiaConstituencyStateText(c))}</div>`,
   });
 }
 
@@ -236,7 +236,7 @@ function showGambiaConstituencyDetail(id) {
   gambiaSelected = id;
   const centres = c.pollingCentres ? ` · ${c.pollingCentres} polling centre${c.pollingCentres === 1 ? "" : "s"}` : "";
   const body = c.votes
-    ? `<div class="candidate-list-scroll">${gambiaResultRowsHtml(c)}</div>${expectedVoteInHtml(1, 0)}<div class="gambia-office">${gambiaConstituencyStateText(c)}</div>`
+    ? `<div class="candidate-list-scroll">${gambiaResultRowsHtml(c)}</div>${expectedVoteInHtml(c.fraction, c.votesLeft)}<div class="gambia-office">${escapeHtmlAttr(gambiaConstituencyStateText(c))}</div>`
     : `<p class="hint">${escapeHtmlAttr(gambiaPollsClosed() ? "No result has been declared here yet." : gambiaStatusText())}</p>`
       + `<div class="candidate-list-scroll">${gambiaPreviousHtml(gambiaResults.previous.constituencies[id])}</div>`;
   el.innerHTML = `<h4>${escapeHtmlAttr(c.name)}</h4><div class="gambia-office">${c.registered.toLocaleString("en-US")} registered voters${centres}</div>${body}`;
