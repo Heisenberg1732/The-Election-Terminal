@@ -566,6 +566,7 @@
         </div>
         <div id="national-legend-body" class="national-legend-body"></div>
       </div>
+      <details id="election-background-map" class="election-background election-background-on-map" hidden><summary>Background</summary><div class="election-background-body"></div></details>
       <div class="map-tools-panel" id="map-tools-panel">
         <div class="map-tools-header">
           <span>Tools</span>
@@ -753,6 +754,10 @@
         <button data-subdivision="MUNICIPALITY" type="button">Municipality</button>
       </div>
       <p class="county-select-mode-hotkeys" id="county-select-mode-hotkeys">Multiselect hotkeys: <kbd>F</kbd> add hovered county &middot; <kbd>D</kbd> remove hovered county &middot; <kbd>R</kbd> clear selection</p>
+      <details id="election-background" class="election-background" hidden>
+        <summary>Background</summary>
+        <div id="election-background-body" class="election-background-body"></div>
+      </details>
       <div id="peru-candidate-list" class="peru-candidate-list"></div>
       <div id="colombia-candidate-list" class="peru-candidate-list"></div>
       <div id="portugal-candidate-list" class="peru-candidate-list"></div>
@@ -829,6 +834,7 @@
     // change its URL, so a browser that already cached the old copy can go
     // on serving it indefinitely regardless of the server-side fix.
     window.STATIC_DATA_VERSIONS = {
+      "election_backgrounds.json": "{{ static_version('data/election_backgrounds.json') }}",
       "us_senate_balance_2028.json": "{{ static_version('data/us_senate_balance_2028.json') }}",
       "us_house_balance_2028.json": "{{ static_version('data/us_house_balance_2028.json') }}",
       "us_territories.geojson": "{{ static_version('data/us_territories.geojson') }}",
@@ -1076,6 +1082,7 @@
   <script src="/static/js/country_key.js?v={{ static_version('js/country_key.js') }}"></script>
   <script src="/static/js/population_3d.js?v={{ static_version('js/population_3d.js') }}"></script>
   <script src="/static/js/certified_results.js?v={{ static_version('js/certified_results.js') }}"></script>
+  <script src="/static/js/election_background.js?v={{ static_version('js/election_background.js') }}"></script>
   <script src="/static/js/map_transitions.js?v={{ static_version('js/map_transitions.js') }}"></script>
   {% if metternich_enabled() %}<script src="/static/js/metternich_navigation.js?v={{ static_version('js/metternich_navigation.js') }}"></script>{% endif %}
 {% endblock %}

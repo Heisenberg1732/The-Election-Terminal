@@ -325,6 +325,10 @@ standard as the US implementation:
   candidates whose colours the map uses; upcoming elections included, so the key is
   right when results arrive). `tests/test_country_map_keys.py` fails when an
   `activeCountryMap` has no provider.
+- **Every election has a Background note** (owner, 2026-12-05): a closed "▸ Background" bar above the results -- over the map, under the tools, where a map has no results sidebar -- with a
+  short, even-handed account of the contest going in and its key issues (`static/js/election_background.js`). A new country map names its note in `COUNTRY_BACKGROUNDS` (a test fails
+  otherwise); write the note in `ingestion/election_backgrounds/*.json` from sources it names (only what they say; an empty issue list is fine), then
+  `python -m ingestion.build_election_backgrounds`. Notes are dated and hand-kept: nothing refreshes them.
 - **Presidential-election insets are part of the map**: overseas-vote boxes and far-flung
   regions (San Andres, Azores, Madeira, Isla del Coco, ...) are drawn *inside* the
   country's zoom layer as captioned dashed frames, France-style, via `bakedInsetLayout` /

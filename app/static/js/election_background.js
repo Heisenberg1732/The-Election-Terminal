@@ -1,0 +1,162 @@
+// "Background": a short note above an election's results -- what the contest is about and what is weighing on voters. Closed until the reader opens it.
+// The notes are app/static/data/election_backgrounds.json (ingestion/election_backgrounds/*.json, built by ingestion.build_election_backgrounds), each with its sources.
+// Like certified_results.js, this works from what is on screen, so a map needs no code of its own beyond naming its election in COUNTRY_BACKGROUNDS (a test fails when a country map has
+// no entry). A view with no note shows nothing. Loaded after map_app.js and relies on its globals.
+(function () {
+  "use strict";
+  if (!document.getElementById("election-background")) return;
+
+  const classed = (name) => typeof appLayout !== "undefined" && appLayout.classList.contains(name);
+  const GERMAN_STATES = { DE1: "DEU-BW-2026", DEB: "DEU-RP-2026", DEE: "DEU-ST-2026", DE3: "DEU-BE-2026", DE8: "DEU-MV-2026" };
+  const CANADA_PROVINCES = { british_columbia: "CAN-BC-2026", quebec: "CAN-QC-2026", alberta: "CAN-AB-2026" };
+
+  // activeCountryMap -> the note of the election on screen. null: no election to describe.
+  const COUNTRY_BACKGROUNDS = {
+    algeria: () => "DZA-2026",
+    andorra: () => "AND-next",
+    antigua: () => "ATG-2026",
+    australia: () => (australiaView !== "election" ? "AUS-2026" : `AUS-${australiaCode}-2026`),
+    barbados: () => "BRB-2026",
+    brazil: () => "BRA-2026",
+    bulgaria: () => (bulgariaIsAssembly() ? "BGR-2026-assembly" : "BGR-2026-president"),
+    canada: () => CANADA_PROVINCES[currentCanadaProvinceId] || (canadaMapType === "REFERENDUM" ? "CAN-AB-2026" : "CAN-2026"),
+    colombia: () => "COL-2026",
+    costarica: () => "CRI-2026",
+    denmark: () => "DNK-2026",
+    elsalvador: () => "SLV-2027",
+    estonia: () => "EST-next",
+    faroe: () => "FRO-2026",
+    france: () => "FRA-2027",
+    germany: () => (germanyView === "constituencies" && GERMAN_STATES[currentGermanyStateId]) || "DEU-2026",
+    hungary: () => "HUN-2026",
+    iceland: () => "ISL-2026",
+    israel: () => "ISR-2026",
+    italy: () => "ITA-next",
+    japan: () => "JPN-2026",
+    kazakhstan: () => "KAZ-2026",
+    latvia: () => "LVA-2026",
+    malta: () => "MLT-2026",
+    mongolia: () => "MNG-next",
+    morocco: () => "MAR-2026",
+    nepal: () => "NPL-2026",
+    nz: () => "NZL-2026",
+    peru: () => "PER-2026",
+    poland: () => "POL-next",
+    portugal: () => "PRT-2026",
+    russia: () => "RUS-2026",
+    serbia: () => (serbiaOffice === "PRESIDENT" ? "SRB-2026-president" : "SRB-2026-assembly"),
+    slovakia: () => "SVK-next",
+    slovenia: () => "SVN-next",
+    spain: () => "ESP-2026",
+    sweden: () => "SWE-2026",
+    switzerland: () => "CHE-next",
+    taiwan: () => "TWN-2026",
+    thailand: () => "THA-2026",
+    uk: () => (classed("uk-byelection-selected") ? "GBR-byelections" : classed("scotland-election-selected") ? "GBR-SCT-2026" : classed("senedd-election-selected") ? "GBR-WLS-2026" : "GBR-2024"),
+  };
+
+  // Maps that are tools rather than an election.
+  const US_TOOL_MAPS = new Set(["SWING_MAP", "MARGIN_MAP", "VOTER_REGISTRATION", "EARLY_VOTE", "DEMOGRAPHIC_MAP"]);
+  const US_OFFICES = { STATE_HOUSE: "STATE_LEGISLATURE", STATE_LEGISLATIVE: "STATE_LEGISLATURE", LIEUTENANT_GOVERNOR: "STATEWIDE", ATTORNEY_GENERAL: "STATEWIDE", SECRETARY_OF_STATE: "STATEWIDE", OTHER_STATEWIDE: "STATEWIDE" };
+
+  // The notes that fit a U.S. view, the closest first: this state's contest, else the same contest nationally.
+  function usKeys() {
+    if (US_TOOL_MAPS.has(currentNationalOfficeType)) return [];
+    const year = typeof usElectionYear !== "undefined" ? usElectionYear : 2026;
+    let office = currentNationalOfficeType;
+    if (mode === "state") office = houseView ? "HOUSE" : stateHouseView ? "STATE_HOUSE" : currentOfficeType;
+    office = US_OFFICES[office] || office;
+    const offices = office.endsWith("_SPECIAL") ? [office, office.replace("_SPECIAL", "")] : [office];       // a special election without a note of its own reads as the regular one
+    const local = mode === "state" && currentStateFips ? offices.map((o) => `US-${year}-${o}-${currentStateFips}`) : [];
+    return local.concat(offices.map((o) => `US-${year}-${o}`));
+  }
+
+  function viewKeys() {
+    try {
+      if (showingWorld || window.SwingMaps?.active || classed("national-shell-mode")) return [];
+      if (mode !== "country") return usKeys();
+      if (!activeCountryMap) return [];
+      // The upcoming-election maps (2027 on) are named by their own manifest entry.
+      if (classed("legislative-mode") || classed("presidential-mode") || classed("combined-mode")) {
+        const event = classed("legislative-mode") ? legislativeEventFor(activeCountryMap) : presidentialEventFor(activeCountryMap) || combinedEventFor(activeCountryMap);
+        return event ? [`EV-${event.key}`] : [];
+      }
+      const own = COUNTRY_BACKGROUNDS[activeCountryMap];
+      return own ? [own()].filter(Boolean) : [];
+    } catch (e) {
+      return [];                               // a view this script cannot place shows no note
+    }
+  }
+
+  let entries = null;
+  let asked = false;
+
+  function load() {
+    if (asked) return;
+    asked = true;
+    fetch(staticDataUrl("election_backgrounds.json"))
+      .then((response) => (response.ok ? response.json() : null))
+      .then((data) => { if (data) { entries = data.entries; schedule(); } else asked = false; })
+      .catch(() => { asked = false; });
+  }
+
+  function element(tag, className, text) {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text) node.textContent = text;
+    return node;
+  }
+
+  // Built node by node from text: nothing in the file is ever read as markup.
+  function fill(body, entry) {
+    const parts = [element("h4", "election-background-title", entry.title), element("p", "", entry.summary)];
+    if (entry.issues?.length) {
+      const list = element("ul", "");
+      entry.issues.forEach((issue) => list.appendChild(element("li", "", issue)));
+      parts.push(element("p", "election-background-heading", "Key issues"), list);
+    }
+    const sources = element("p", "election-background-sources", `As of ${entry.asOf}. Sources: `);
+    entry.sources.filter((s) => /^https?:\/\//.test(s.url)).forEach((source, i) => {
+      const link = element("a", "", source.label);
+      link.href = source.url;
+      link.target = "_blank";
+      link.rel = "noopener";
+      if (i) sources.append(", ");
+      sources.appendChild(link);
+    });
+    parts.push(sources);
+    body.replaceChildren(...parts);
+  }
+
+  function show() {
+    // A broadcast display shows the controller's copy of these boxes, open or closed as they are there.
+    if (window.remoteSyncIsDisplay?.()) return;
+    const inPanel = document.getElementById("election-background");
+    const onMap = document.getElementById("election-background-map");
+    const panel = document.getElementById("county-panel");
+    if (!inPanel || !onMap || !panel) return;
+    const keys = viewKeys();
+    if (keys.length && !entries) load();
+    const key = entries && keys.find((k) => entries[k]);
+    // A view with no results sidebar of its own carries the note on the map instead; a sidebar the reader folded away stays folded away.
+    const sidebar = getComputedStyle(panel).display !== "none" || classed("sidebar-right-collapsed");
+    const used = key ? (sidebar ? inPanel : onMap) : null;
+    [inPanel, onMap].forEach((box) => { if (box.hidden !== (box !== used)) box.hidden = box !== used; });
+    if (!used || used.dataset.key === key) return;
+    used.dataset.key = key;
+    used.open = false;                         // another election starts closed
+    fill(used.querySelector(".election-background-body"), entries[key]);
+  }
+
+  let waiting = false;
+  function schedule() {
+    if (waiting) return;
+    waiting = true;
+    requestAnimationFrame(() => { waiting = false; show(); });
+  }
+
+  window.electionBackground = { refresh: schedule, keys: viewKeys };
+  new MutationObserver(schedule).observe(document.documentElement, { childList: true, subtree: true });
+  new MutationObserver(schedule).observe(document.getElementById("app-layout"), { attributes: true, attributeFilter: ["class"] });
+  schedule();
+})();
