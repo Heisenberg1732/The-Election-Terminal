@@ -328,7 +328,10 @@ standard as the US implementation:
 - **Every election has a Background note** (owner, 2026-12-05): a closed "▸ Background" bar above the results -- over the map, under the tools, where a map has no results sidebar -- with a
   short, even-handed account of the contest going in and its key issues (`static/js/election_background.js`). A new country map names its note in `COUNTRY_BACKGROUNDS` (a test fails
   otherwise); write the note in `ingestion/election_backgrounds/*.json` from sources it names (only what they say; an empty issue list is fine), then
-  `python -m ingestion.build_election_backgrounds`. Notes are dated and hand-kept: nothing refreshes them.
+  `python -m ingestion.build_election_backgrounds`. **The notes show no links** (owner, 2026-12-05): the sources stay in the ingestion files and are not published.
+  **Every U.S. primary has its own note** about the primary, never the general election's (keys end `_PRIMARY`; owner, 2026-12-05): 2026 Senate, governor, House and special primaries
+  and 2027 are hand-written; 2026 statewide offices and legislatures and all 2028 primaries are drafted from the database by `python -m ingestion.draft_primary_backgrounds --as-of DATE`
+  (re-run it, then build, when primary dates or candidate lists change). Notes are dated snapshots: nothing refreshes them.
 - **Presidential-election insets are part of the map**: overseas-vote boxes and far-flung
   regions (San Andres, Azores, Madeira, Isla del Coco, ...) are drawn *inside* the
   country's zoom layer as captioned dashed frames, France-style, via `bakedInsetLayout` /

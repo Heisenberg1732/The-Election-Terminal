@@ -3328,7 +3328,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .election-background-body li { margin-bottom: 0.2rem; }
 .county-panel .election-background-body h4 { margin: 0 0 0.35rem; font-size: 0.82rem; text-transform: none; letter-spacing: 0; color: #222; }
 .election-background-body .election-background-heading { margin-bottom: 0.2rem; font-weight: 600; }
-.election-background-body .election-background-sources { margin: 0; font-size: 0.72rem; color: #777; }
+.election-background-body .election-background-date { margin: 0; font-size: 0.72rem; color: #777; }
 /* National maps with no results sidebar: the same closed bar, over the map under the drawing tools. It never resizes the map; opened, it scrolls inside itself. */
 #map > .election-background-on-map { position: absolute; left: 0.75rem; top: 15.5rem; z-index: 1450; margin: 0; border: 0; border-radius: 8px; background: rgba(255, 255, 255, 0.96);
   box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25); max-width: calc(100% - 1.5rem); text-align: left; cursor: auto; }

@@ -53,6 +53,34 @@ def test_united_states_contests_have_notes():
     assert missing == []
 
 
+def test_united_states_primaries_have_their_own_notes():
+    notes = published()
+    senate = "AK AL AR CO DE FL GA IA ID IL KS KY LA MA ME MI MN MS MT NC NE NH NJ NM OH OK OR RI SC SD TN TX VA WV WY".split()
+    governor = "AK AL AR AZ CA CO CT DC FL GA GU HI IA ID IL KS MA MD ME MI MN NE NH NM NV NY OH OK OR PA RI SC SD TN TX VI VT WI WY".split()
+    house = "AK AL AR AZ CA CO CT DE FL GA HI IA ID IL IN KS KY LA MA MD ME MI MN MO MS MT NC ND NE NH NJ NM NV NY OH OK OR PA RI SC SD TN TX UT VA VT WA WI WV WY".split()
+    for office, states in (("SENATE", senate), ("GOVERNOR", governor), ("HOUSE", house)):
+        assert [s for s in states if f"US-2026-{office}_PRIMARY-{FIPS[s]}" not in notes] == [], office
+    national = [f"US-2026-{o}_PRIMARY" for o in ("SENATE", "HOUSE", "GOVERNOR", "STATEWIDE", "STATE_LEGISLATURE")]
+    national += ["US-2027-GOVERNOR_PRIMARY", "US-2028-SENATE_PRIMARY", "US-2028-HOUSE_PRIMARY", "US-2028-GOVERNOR_PRIMARY"]
+    assert [k for k in national if k not in notes] == []
+    # The offices and cycles drafted from the database (ingestion.draft_primary_backgrounds).
+    for key in ("US-2026-ATTORNEY_GENERAL_PRIMARY-48", "US-2026-SECRETARY_OF_STATE_PRIMARY-04", "US-2026-STATE_LEGISLATURE_PRIMARY-02", "US-2026-HOUSE_SPECIAL_PRIMARY-34",
+                "US-2027-GOVERNOR_PRIMARY-21", "US-2028-SENATE_PRIMARY-06", "US-2028-HOUSE_PRIMARY-11", "US-2028-GOVERNOR_PRIMARY-37"):
+        assert key in notes, key
+
+
+def test_a_primary_view_asks_only_for_primary_notes():
+    assert 'named = offices.map((o) => (primary ? `${o}_PRIMARY` : o));' in SCRIPT
+    assert "currentElectionType" in SCRIPT and "currentHouseElectionType" in SCRIPT          # the statewide list's switch and the district lists' switch
+
+
+def test_notes_carry_no_links():
+    for key, note in published().items():
+        assert set(note) == {"title", "summary", "issues", "asOf"}, key
+    assert not re.search(r"https?://|www\.", json.dumps(published()))
+    assert "createElement(\"a\"" not in SCRIPT and '"a",' not in SCRIPT and ".href" not in SCRIPT
+
+
 def test_notes_are_plain_text_and_closed_by_default():
     assert not re.search(r"<[a-z/!]", json.dumps(published()))
     page = (ROOT / "app" / "templates" / "map.html").read_text(encoding="utf-8")
