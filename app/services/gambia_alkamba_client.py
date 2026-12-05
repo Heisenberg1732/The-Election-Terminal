@@ -2,8 +2,8 @@
 constituency results of 5 December 2026 as they are announced and serves them to its own election page. It is read because The Standard
 (app/services/gambia_standard_client.py) refuses requests from the live site's server.
 
-Real county-equivalent data: yes -- one row per constituency. A row still `counting` (only some of its polling stations in) is not used: this map's figures are
-whole constituency results. The desk's rows are `provisional` here until it marks the whole count `complete`.
+Real county-equivalent data: yes -- one row per constituency. A row still `counting` (some of its polling stations in) is a partial count, marked as one. The
+desk's rows are `provisional` here until it marks the whole count `complete`.
 
 Requests carry a generic client name only; the desk's own preview route is never touched.
 """
@@ -56,18 +56,25 @@ def parse(document: dict, ballot: list, *, registered: dict[str, tuple[int, int 
     if showing not in SHOWING or showing == "paused":
         raise ValueError(f"the desk is not showing results: {showing!r}")
     columns = vote_columns(ballot)
-    latest: dict[str, tuple[datetime, str, dict]] = {}
+    latest: dict[str, tuple[tuple[bool, datetime], str, dict, str | None]] = {}      # ((whole, entered), time as sent, votes, partial note)
     for row in (document.get("rows") or []) if showing != "closed" else []:
         key = str(row.get("constituency") or "").strip().lower().replace(" ", "-")
         if key not in registered:
             raise ValueError(f"a constituency this map does not have: {row.get('constituency')!r}")
-        if row.get("state") != "declared":
+        state = row.get("state")
+        note = None
+        if state == "counting":
+            stations_in, stations = standard._count(row.get("stations_in")), standard._count(row.get("stations_total"))
+            if not 1 <= stations_in < stations:
+                continue
+            note = f"Partial: {stations_in} of {stations} polling stations"
+        elif state != "declared":
             continue
         votes = {candidate: standard._count(row.get(column) or 0) for column, candidate in columns.items()}
         stamp = str(row.get("at"))
-        at = datetime.fromisoformat(stamp.replace("Z", "+00:00"))
-        if sum(votes.values()) > 0 and (key not in latest or at > latest[key][0]):
-            latest[key] = (at, stamp, votes)
+        rank = (note is None, datetime.fromisoformat(stamp.replace("Z", "+00:00")))      # a whole result outranks any partial one, then the latest entered
+        if sum(votes.values()) > 0 and (key not in latest or rank > latest[key][0]):
+            latest[key] = (rank, stamp, votes, note)
     status = "declared" if showing == "complete" else "provisional"
     out: dict[str, standard.ConstituencyCount] = {}
     withheld: list[str] = []
@@ -77,7 +84,8 @@ def parse(document: dict, ballot: list, *, registered: dict[str, tuple[int, int 
             logger.warning("The Alkamba Times' figures for %s exceed its registered voters; withheld", key)
             withheld.append(key)
             found = None
-        out[key] = standard.ConstituencyCount(key, voters, centres, status if found else "awaiting", found[1] if found else None, found[2] if found else None,
-                                              PUBLISHER[0])
-    newest = max((found for key, found in latest.items() if key not in withheld), default=None, key=lambda found: found[0])
+        note = found[3] if found else None
+        out[key] = standard.ConstituencyCount(key, voters, centres, ("provisional" if note else status) if found else "awaiting", found[1] if found else None,
+                                              found[2] if found else None, PUBLISHER[0], bool(note), note)
+    newest = max((found for key, found in latest.items() if key not in withheld), default=None, key=lambda found: found[0][1])
     return standard.Feed(document.get("generated_at"), newest[1] if newest else None, out, sorted(withheld), (PUBLISHER,))

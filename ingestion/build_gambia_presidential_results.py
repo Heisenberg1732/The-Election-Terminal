@@ -13,8 +13,10 @@ How the winner is decided (any one is enough):
     area holding a tenth or more of the electorate has reported at least one constituency. The model's error widths are conservative defaults, not fitted to
     past Gambian elections.
 
-"Expected vote in" is the share of registered voters living in the constituencies that have reported; the votes still to come are those voters at the turnout
-seen so far.
+A constituency is either whole or partial (only some of its polling centres in). "Expected vote in" counts a whole constituency's registered voters and, of a
+partial one, the share its votes so far are of the votes expected there; expected votes are registered voters at the turnout of the whole constituencies in so
+far (the 2021 national turnout until one is). A partial count is never treated as finished: for the arithmetic, every registered voter there who is not yet
+in its figures may still be.
 
 Usage:
   python -m ingestion.build_gambia_presidential_results
@@ -46,6 +48,8 @@ COUNT_WINDOW = timedelta(days=3)
 BLOCK = 500                      # registered voters per "station" the projection treats as one unit of vote still to come
 EXTRA_UNIT_SD = 0.15             # Gambian constituencies differ sharply from their neighbours: wider than the default for a vote not yet reported
 MAJOR_AREA_SHARE = 0.10
+HEARD_SHARE = 0.05               # of an area's electorate: partial counts amounting to less do not yet say how the area is voting
+MAX_PARTIAL = 0.95               # a partial count is never taken to be further on than this
 CONTEST = "gambia_presidential"
 SOURCES = [
     "https://iec.gm/",
@@ -92,6 +96,25 @@ def previous_election(baseline: dict) -> dict:
     }
 
 
+def measure(rows: list[dict], baseline: dict) -> None:
+    """Gives every constituency `fraction` (how much of its expected vote is in) and `votesLeft` (None while nothing anywhere is in)."""
+    whole = [r for r in rows if r["votes"] and not r["partial"] and r["registered"]]
+    if whole:
+        turnout = min(1.0, sum(r["total"] for r in whole) / sum(r["registered"] for r in whole))
+    else:
+        last = baseline["constituencies"].values()
+        turnout = sum(r["cast"] for r in last) / sum(r["electorate"] for r in last)
+    started = any(r["votes"] for r in rows)
+    for r in rows:
+        if not r["votes"]:
+            r["fraction"] = 0.0
+        elif not r["partial"]:
+            r["fraction"] = 1.0
+        else:
+            r["fraction"] = round(min(MAX_PARTIAL, r["total"] / (r["registered"] * turnout)), 4) if r["registered"] else 0.0
+        r["votesLeft"] = round(r["registered"] * (1 - r["fraction"]) * turnout) if started else None
+
+
 def aggregate(units: list[dict]) -> dict:
     """The summed count of some constituencies, with how much of their electorate it covers."""
     ids = [c["id"] for c in roster.CANDIDATES]
@@ -99,16 +122,14 @@ def aggregate(units: list[dict]) -> dict:
     votes = {c: sum(u["votes"].get(c, 0) for u in reporting) for c in ids}
     total = sum(votes.values())
     registered = sum(u["registered"] for u in units)
-    covered = sum(u["registered"] for u in reporting)
-    if not reporting:
-        left = None
-    else:
-        left = round((registered - covered) * total / covered) if covered else None
+    covered = sum(u["registered"] * u["fraction"] for u in units)
+    most_outstanding = sum(0 if u["votes"] and not u["partial"] else max(0, u["registered"] - u["total"]) for u in units)
     return {
-        "votes": votes, "total": total, "constituencies": len(units), "reporting": len(reporting),
+        "votes": votes, "total": total, "constituencies": len(units), "reporting": len(reporting), "partial": sum(1 for u in reporting if u["partial"]),
         "provisional": sum(1 for u in reporting if u["status"] == "provisional"), "declared": sum(1 for u in reporting if u["status"] == "declared"),
-        "registered": registered, "registeredReporting": covered,
-        "expectedFraction": round(covered / registered, 4) if registered else None, "votesLeft": left,
+        "registered": registered, "registeredReporting": round(covered), "mostOutstanding": most_outstanding,
+        "expectedFraction": round(covered / registered, 4) if registered else None,
+        "votesLeft": sum(u["votesLeft"] for u in units) if reporting else None,
     }
 
 
@@ -123,22 +144,25 @@ def call(national: dict, constituencies: dict, previous_projection: dict | None,
         return national
     ranked = sorted(national["votes"].values(), reverse=True)
     lead = ranked[0] - ranked[1]
-    outstanding = national["registered"] - national["registeredReporting"]
+    outstanding = national["mostOutstanding"]                       # every voter not yet in a figure, partial constituencies included
     all_declared = national["declared"] == national["constituencies"]
     batches = batch_log.record_batch(CONTEST, f"{national['reporting']}:{national['total']}", state_dir=state_dir)
     fraction = national["expectedFraction"]
     common = dict(live=True, is_final=all_declared, counted_votes=national["total"], fraction_counted=fraction, batches=batches, contenders=len(national["votes"]))
 
-    units = [
-        vote_projection.ProjectionUnit(key, c["area"], c["votes"] or {}, max(1, round(c["registered"] / BLOCK)) if c["votes"] else 0, max(1, round(c["registered"] / BLOCK)))
-        for key, c in constituencies.items()
-    ]
+    units = []
+    for key, c in constituencies.items():
+        done = max(1, round(c["registered"] * c["fraction"] / BLOCK)) if c["votes"] else 0
+        units.append(vote_projection.ProjectionUnit(key, c["area"], c["votes"] or {}, done, max(done + (1 if c["partial"] else 0), round(c["registered"] / BLOCK), 1)))
     weight: dict[str, int] = {}
+    covered: dict[str, float] = {}
     heard: set[str] = set()
     for c in constituencies.values():
         weight[c["area"]] = weight.get(c["area"], 0) + c["registered"]
-        if c["votes"]:
+        covered[c["area"]] = covered.get(c["area"], 0) + c["registered"] * c["fraction"]
+        if c["votes"] and not c["partial"]:
             heard.add(c["area"])
+    heard |= {a for a, n in weight.items() if covered[a] >= HEARD_SHARE * n > 0}
     unheard = [a for a, n in weight.items() if n >= MAJOR_AREA_SHARE * national["registered"] and a not in heard]
     early = characterization.characterize(called=False, **common)
     projection = vote_projection.decide(
@@ -185,17 +209,20 @@ def build(feed: standard.Feed | None, previous: dict, baseline: dict, registered
             "name": names.get(key, key.replace("-", " ").title()), "area": AREA_OF[key],
             "registered": live.registered if live else kept.get("registered", 0),
             "pollingCentres": live.polling_centres if live else kept.get("pollingCentres"),
-            "status": "awaiting", "updatedAt": None, "votes": None, "total": 0,
+            "status": "awaiting", "updatedAt": None, "votes": None, "total": 0, "partial": False, "note": None,
         }
         if usable:
             count = usable.constituencies[key]
             if count.votes:
-                row.update(status=count.status, updatedAt=count.updated_at, votes=count.votes, total=sum(count.votes.values()), publisher=count.publisher)
+                row.update(status=count.status, updatedAt=count.updated_at, votes=count.votes, total=sum(count.votes.values()), publisher=count.publisher,
+                           partial=count.partial, note=count.note)
         if not row["votes"] and closed and kept.get("votes") and (not usable or kept.get("publisher") not in [name for name, _page in publishers]):
-            row.update(status=kept["status"], updatedAt=kept.get("updatedAt"), votes=kept["votes"], total=kept["total"], publisher=kept.get("publisher"))
+            row.update(status=kept["status"], updatedAt=kept.get("updatedAt"), votes=kept["votes"], total=kept["total"], publisher=kept.get("publisher"),
+                       partial=kept.get("partial", False), note=kept.get("note"))
         row["id"] = key
         constituencies[key] = row
 
+    measure(list(constituencies.values()), baseline)
     national = aggregate(list(constituencies.values()))
     areas = {}
     for area, label in roster.AREAS.items():
@@ -225,10 +252,17 @@ def build(feed: standard.Feed | None, previous: dict, baseline: dict, registered
 
 
 def merge(first: standard.Feed | None, second: standard.Feed | None) -> standard.Feed | None:
-    """One count from the two readings: a constituency takes the first source's figures where it has them, otherwise the second's."""
+    """One count from the two readings. For each constituency a whole result outranks a partial one and a partial one nothing; between two partial counts the
+    larger; between two whole results the first source's."""
     if not first or not second:
         return first or second
-    constituencies = {key: row if row.votes or not second.constituencies[key].votes else second.constituencies[key] for key, row in first.constituencies.items()}
+
+    def rank(row: standard.ConstituencyCount) -> tuple[int, int]:
+        if not row.votes:
+            return 0, 0
+        return (1, sum(row.votes.values())) if row.partial else (2, 0)
+
+    constituencies = {key: max((row, second.constituencies[key]), key=rank) for key, row in first.constituencies.items()}
     stamps = [s for s in (first.last_result_at, second.last_result_at) if s]
     return standard.Feed(first.generated_at, max(stamps, default=None), constituencies,
                          sorted(k for k in {*first.withheld, *second.withheld} if not constituencies[k].votes), first.publishers + second.publishers)

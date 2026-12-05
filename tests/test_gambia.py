@@ -14,13 +14,13 @@ REGISTERED = 20_000
 AFTER = build.POLLS_CLOSE + timedelta(hours=6)
 
 
-def payload(reported=(), status="provisional", leader=("adama-barrow", 7_000), second=("ousainu-darboe", 3_000), election="gm-presidential-2026"):
+def payload(reported=(), status="provisional", leader=("adama-barrow", 7_000), second=("ousainu-darboe", 3_000), election="gm-presidential-2026", note=None):
     rows = []
     for key in sorted(AREA_OF):
         counted = key in reported
         votes = {leader[0]: leader[1], second[0]: second[1]} if counted else None
         rows.append({"id": key, "registered": REGISTERED, "polling_centres": 20, "status": status if counted else "awaiting", "updated_at": "2026-12-05T22:00:00Z" if counted else None,
-                     "votes": votes, "total": sum(votes.values()) if votes else None})
+                     "votes": votes, "total": sum(votes.values()) if votes else None, "note": note if counted else None})
     return {"election": {"id": election}, "generated_at": "2026-12-05T22:00:00Z", "last_result_at": "2026-12-05T22:00:00Z" if reported else None, "constituencies": rows}
 
 
@@ -66,6 +66,17 @@ def test_one_constituency_is_too_early_to_call(tmp_path):
     assert out["status"] == "COUNTING" and national["reporting"] == 1 and national["winner"] is None
     assert national["callCharacterization"]["state"] == build.characterization.TOO_EARLY
     assert national["expectedFraction"] == pytest.approx(1 / 53, abs=1e-4) and national["votesLeft"] == 52 * 10_000
+    assert national["mostOutstanding"] == 52 * REGISTERED
+
+
+def test_a_partial_count_is_never_a_finished_constituency(tmp_path):
+    # one polling centre in every constituency, Barrow far ahead: nothing may be called, because nearly every vote is still to come
+    out = built(payload(reported=sorted(AREA_OF), leader=("adama-barrow", 450), second=("ousainu-darboe", 50), note="Partial: 1 of 20 polling centres"), tmp_path)
+    national = out["national"]
+    assert national["reporting"] == national["partial"] == 53 and national["winner"] is None and out["status"] == "COUNTING"
+    assert national["expectedFraction"] < 0.05 and national["mostOutstanding"] == 53 * (REGISTERED - 500)
+    row = out["constituencies"]["bakau"]
+    assert row["partial"] and row["note"].startswith("Partial") and 0 < row["fraction"] < 0.05 and row["votesLeft"] > 16_000
 
 
 def test_an_emptied_feed_keeps_the_last_count(tmp_path):
@@ -98,10 +109,12 @@ def desk_row(name="BAKAU", state="declared", barrow=6_000, darboe=4_000):
     return {"constituency": name, "state": state, "at": "2026-12-05T21:30:00Z", "v_7": barrow, "v_6": darboe, "stations_in": 1, "stations_total": 9}
 
 
-def test_the_second_source_reads_whole_constituencies_only():
+def test_the_second_source_marks_partial_counts():
     feed = desk(desk_row(), desk_row("FONI BINTANG", state="counting"), desk_row("JESHWANG", barrow=REGISTERED, darboe=1))
     assert feed.constituencies["bakau"].votes["adama-barrow"] == 6_000 and feed.constituencies["bakau"].votes["ousainu-darboe"] == 4_000
-    assert feed.constituencies["bakau"].status == "provisional" and not feed.constituencies["foni-bintang"].votes and feed.withheld == ["jeshwang"]
+    assert feed.constituencies["bakau"].status == "provisional" and not feed.constituencies["bakau"].partial and feed.withheld == ["jeshwang"]
+    counting = feed.constituencies["foni-bintang"]
+    assert counting.partial and counting.note == "Partial: 1 of 9 polling stations" and counting.votes
     assert desk(desk_row(), showing="complete").constituencies["bakau"].status == "declared"
     assert not any(c.votes for c in desk(showing="closed").constituencies.values())
     for bad in (lambda: desk(showing="paused"), lambda: desk(desk_row("ATLANTIS")), lambda: alkamba.parse({"showing": "closed"}, BALLOT[:-1], registered={})):
