@@ -98,6 +98,58 @@ def test_results_report_reads_wrapped_names_and_checks_the_total():
         reports.parse_results_report([REPORT.split("Cast Votes")[0]], "Hamilton")
 
 
+BUCKS = """Statement of Votes Cast by Geography Page: 1 of 1
+Jurisdiction Wide, Gen Elec 11/26 Final, Nov 03, 2026 2026-11-13
+2 precincts reported out of 2 total
+Choice Votes Vote % ED MI PR
+Precinct Bedminster Twp East
+GOVERNOR AND LIEUTENANT GOVERNOR (Vote for 1)
+Josh Shapiro/Austin Davis 10 62.50% 6 4 0
+Stacy Garrity/Jason Richey 6 37.50% 5 1 0
+Total 16 100.00% 11 5 0
+Precinct Bedminster Twp West
+GOVERNOR AND LIEUTENANT GOVERNOR (Vote for 1)
+Josh Shapiro/Austin Davis 3 75.00% 2 1 0
+Stacy Garrity/Jason Richey 1 25.00% 1 0 0
+Total 4 100.00% 3 1 0
+All Precincts
+GOVERNOR AND LIEUTENANT GOVERNOR (Vote for 1)
+Josh Shapiro/Austin Davis 13 65.00% 8 5 0
+Total 20 100.00% 14 6 0
+"""
+
+
+def test_statement_by_geography_leaves_the_county_totals_out():
+    contest, = reports.parse_geography([BUCKS], "Bucks")
+    assert contest["totals"] == [13, 7]
+    with pytest.raises(ValueError, match="every precinct reporting"):
+        reports.parse_geography([BUCKS.replace("2 precincts reported out of 2", "1 precincts reported out of 2")], "Bucks")
+
+
+def grid(total_row=(15, 7, 22)):
+    def line(x, y, text, sideways=False):
+        return (x, y, x + 20, y + 8, sideways, text)
+
+    page = [line(20, 47, "Governor and Lieutenant Governor (Vote for 1)"), line(20, 126, "Precinct"),
+            (150, 70, 158, 135, True, "JOSH SHAPIRO"), (160, 70, 168, 135, True, "AND AUSTIN DAVIS (DEM)"),
+            (220, 70, 228, 135, True, "STACY GARRITY (REP)"), (290, 70, 298, 135, True, "Total Votes")]
+    # A long name wraps onto two lines with the figures beside the first of them.
+    for tops, words, values in [((170,), ("Ambler 1",), (10, 4, 14)), ((185, 196), ("Upper Providence Mont", "Clare"), (5, 3, 8)),
+                                ((215,), ("Montgomery County - Total",), total_row)]:
+        page += [line(20, y, word) for y, word in zip(tops, words)]
+        page += [line(x, tops[0], str(v)) for x, v in zip((160, 220, 290), values)]
+    return [[line(310, 37, "Statement of Votes Cast"), line(20, 50, "General Election"), line(20, 60, "Montgomery County"), line(20, 70, "November 03, 2026")], page]
+
+
+def test_a_grid_report_is_checked_against_the_county_total():
+    contest, = reports.parse_matrix(grid(), "Montgomery")
+    assert [c["name"] for c in contest["choices"]] == ["JOSH SHAPIRO", "STACY GARRITY"]
+    assert [l for l, _ in contest["precincts"]] == ["Ambler 1", "Upper Providence Mont Clare"]
+    assert contest["totals"] == [15, 7]
+    with pytest.raises(ValueError, match="do not add up to the county total"):
+        reports.parse_matrix(grid(total_row=(16, 7, 23)), "Montgomery")
+
+
 def line(unit, tally):
     values = ["1", "2", "Bronx", "IN PLAY", "General Election 2026 - 11/03/2026", "", "Governor", "x", "1", unit, tally]
     out = io.StringIO()

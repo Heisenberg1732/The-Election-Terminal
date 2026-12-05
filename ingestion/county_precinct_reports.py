@@ -141,7 +141,7 @@ def parse_electionware(pages, county):
                 title = None
             elif line.startswith(("Write-In:", "Not Assigned", "Overvotes", "Undervotes", "Contest Totals")):
                 continue
-            elif (precinct, title) in written or (i + 1 < len(lines) and re.match(r"^Vote [Ff]or", lines[i + 1])):
+            elif (precinct, title) in written or (i + 1 < len(lines) and re.match(r"^Vote [Ff]or\b", lines[i + 1])):
                 # The write-in total ends the candidates. Some counties print no "Total Votes Cast", so the next contest's title comes straight after.
                 continue
             elif re.search(r"\d$|%$", line):
@@ -272,10 +272,158 @@ def parse_results_report(pages, county, wrapped_names=False):
     return assemble({key: [tuple(row) for row in rows] for key, rows in found.items()})
 
 
+def parse_geography(pages, county):
+    """"Statement of Votes Cast by Geography": precincts follow one another down the pages, each choice "Name votes pct% by-method..."."""
+    first = pages[0] if pages else ""
+    if "Statement of Votes Cast by Geography" not in first or "Nov 03, 2026" not in first or "Gen" not in first:
+        raise ValueError("Unexpected election date or stage")
+    reporting = re.search(r"(\d+) precincts reported out of (\d+) total", first)
+    if not reporting or reporting[1] != reporting[2]:
+        raise ValueError("The report does not show every precinct reporting")
+    found, closed, labels, precinct, title = {}, set(), set(), None, None
+    for text in pages:
+        lines = [" ".join(line.split()) for line in text.splitlines() if line.strip()]
+        start = next((i for i, line in enumerate(lines) if line.startswith("Choice Votes Vote %")), None)
+        if start is None:
+            raise ValueError("A page does not carry the expected column heading")
+        for line in lines[start + 1:]:
+            place = re.match(r"^Precinct (.+)$", line)
+            contest = re.match(r"^(.+?) \(Vote for \d+\)$", line)
+            if line == "All Precincts":                                              # the county's own totals follow the last precinct
+                precinct, title = None, None
+            elif place:
+                precinct, title = place[1], None
+                labels.add(precinct)
+            elif contest:
+                title = contest[1] if precinct and pennsylvania_scope(contest[1]) else None
+                if title:
+                    if (precinct, title) in closed:
+                        raise ValueError(f"{title} is printed twice for {precinct}")
+                    found.setdefault((precinct, title), [])
+            elif title:
+                row = re.match(r"^(.+?) ([\d,]+) [\d.]+%((?: [\d,]+)+)$", line)
+                if not row:
+                    continue
+                votes = int(row[2].replace(",", ""))
+                if sum(int(v.replace(",", "")) for v in row[3].split()) != votes:
+                    raise ValueError(f"Voting methods do not add up to the total: {line!r}")
+                if row[1] == "Total":
+                    listed = sum(r[3] for r in found[(precinct, title)])
+                    if listed != votes:
+                        raise ValueError(f"{precinct}, {title}: choices add up to {listed}, the report prints {votes}")
+                    closed.add((precinct, title))
+                    title = None
+                else:
+                    found[(precinct, title)].append((row[1], "", row[1].lower().startswith("write-in"), votes))
+    if len(labels) != int(reporting[1]):
+        raise ValueError(f"Read {len(labels)} precincts, the report counts {reporting[1]}")
+    if set(found) - closed:
+        raise ValueError(f"A contest's total was not found: {sorted(set(found) - closed)[0]}")
+    return assemble(found)
+
+
+def text_positions(data):
+    """Each page as [(x0, y0, x1, y1, sideways, text)], for reports whose column headings are printed sideways."""
+    import pymupdf
+    pages = []
+    with pymupdf.open(stream=data, filetype="pdf") as book:
+        for page in book:
+            lines = []
+            for block in page.get_text("dict")["blocks"]:
+                for line in block.get("lines", []):
+                    text = " ".join("".join(span["text"] for span in line["spans"]).split())
+                    if text:
+                        lines.append((*line["bbox"], round(line["dir"][0]) != 1, text))
+            pages.append(lines)
+    return pages
+
+
+def parse_matrix(pages, county):
+    """A "Statement of Votes Cast" grid: precincts down the side, one column per choice, a contest running over several pages.
+
+    Every row must fill every column of its page, and its choices and write-ins must add up to the "Total Votes" column.
+    """
+    first = " ".join(line[5] for line in pages[0]) if pages else ""
+    if "November 03, 2026" not in first or "General Election" not in first or f"{county} County" not in first:
+        raise ValueError("Unexpected county, election date or stage")
+    tables, printed, title = {}, {}, None
+    for page in pages:
+        titles = [m[1].strip() for line in page if not line[4] and line[1] < 110 and (m := re.match(r"^(.+?) \(Vote for ?\d+\)", line[5]))]
+        if len(titles) > 1:
+            raise ValueError(f"Two contests begin on one page: {titles}")
+        if titles:
+            title = titles[0] if pennsylvania_scope(titles[0]) else None
+        if title is None:
+            continue
+        # A page may hold two grids side by side, each starting with its own "Precinct" column.
+        grids = sorted((line[0], line[1]) for line in page if not line[4] and line[5] == "Precinct")
+        for (left, top), right in zip(grids, [x for x, _ in grids[1:]] + [float("inf")]):
+            inside = [line for line in page if left - 3 <= line[0] < right - 3]
+            columns, edge = [], None
+            for x0, _, x1, _, _, text in sorted((line for line in inside if line[4]), key=lambda line: line[0]):
+                if edge is None or x0 - edge > 8:                        # the lines of one heading stand close together
+                    columns.append(text)
+                else:
+                    columns[-1] += " " + text
+                edge = x1
+            if not columns:
+                continue
+            table = tables.setdefault(title, {})
+            names = []
+            for line in sorted((l for l in inside if not l[4] and l[0] < left + 10 and l[1] > top + 5), key=lambda l: l[1]):
+                if names and line[1] - names[-1][1][-1] < 13:           # a long precinct name wraps; its figures sit between the two lines
+                    names[-1][0].append(line[5])
+                    names[-1][1].append(line[1])
+                else:
+                    names.append(([line[5]], [line[1]]))
+            for words, tops in names:
+                label = " ".join(words)
+                total = label == f"{county} County - Total"
+                if not total and re.search(r"\bCounty\b|\bTotal\b|^Page\b|^Cumulative$", label):
+                    continue
+                cells = sorted((line for line in inside if not line[4] and line[0] > left + 80 and min(tops) - 4 < line[1] < max(tops) + 4), key=lambda line: line[0])
+                if len(cells) != len(columns):
+                    raise ValueError(f"{title}, {label}: {len(cells)} figures under {len(columns)} headings")
+                row = (printed.setdefault(title, {}) if total else table.setdefault(label, {}))
+                for column, cell in zip(columns, cells):
+                    if not NUMBER.match(cell[5]):
+                        raise ValueError(f"{title}, {label}: a figure is withheld or unreadable ({cell[5]!r})")
+                    value = int(cell[5].replace(",", ""))
+                    if row.setdefault(column, value) != value:
+                        raise ValueError(f"{title}, {label}: two different figures for {column}")
+    found = {}
+    for title, table in tables.items():
+        everything = {column for row in table.values() for column in row}
+        short = [column for column in everything if column not in printed.get(title, {}) or sum(row.get(column, 0) for row in table.values()) != printed[title][column]]
+        if short:                                                             # the county's own total row proves that no precinct was missed
+            raise ValueError(f"{title}: the precincts do not add up to the county total for {sorted(short)[0]}")
+        for label, row in table.items():
+            if set(row) != everything or "Total Votes" not in row:
+                raise ValueError(f"{title}, {label}: columns are missing")
+            choices = []
+            for column, votes in row.items():
+                # The report's "Total Votes" leaves its unresolved write-ins out.
+                if column in ("Times Cast", "Registered Voters", "Total Votes", "Unresolved Write-In"):
+                    continue
+                named = re.match(r"^(.+?) \(([A-Z/]+)\)$", column)
+                if named:
+                    choices.append((named[1].split(" AND ")[0], named[2], False, votes))
+                else:
+                    choices.append((column, "", True, votes))
+            listed = sum(c[3] for c in choices)
+            if listed != row["Total Votes"]:
+                raise ValueError(f"{label}, {title}: choices add up to {listed}, the report prints {row['Total Votes']}")
+            found[(label, title)] = choices
+    if not found:
+        raise ValueError("No state or federal contest found")
+    return assemble(found)
+
+
 def spelled_out(label):
     """A report's own abbreviations written as the Census writes them ("N Annville Twp 2" -> "North Annville Township 2")."""
-    label = re.sub(r",\s*(?:Precinct|Pct).*$|\s*-\s*(?:ABS|SF)$", "", label)                    # precinct number, absentee or federal-only ballots
+    label = re.sub(r",\s*(?:Precinct|Pct)\b.*$|\s*-\s*(?:ABS|SF)$", "", label)                    # precinct number, absentee or federal-only ballots
     label = re.sub(r"\s*#\s*\d+$", "", label)                                                    # "Indian Lake #1"
+    label = re.sub(r"\s+\d+-\d+$", "", label)                                                      # ward and precinct ("Lansdale 1-1")
     label = label.split("_")[0]                                                                  # "Municipality_polling place"
     label = re.sub(r"^(?:\d{2,}[A-Z]?(?:-\d+)?|\d+) +(?=[A-Za-z])", "", label)                    # the report's own precinct number in front
     label = re.sub(r"\s+[A-Z]\s+\d+$", "", label)                                                # district letter and number ("PETERS A 1")
@@ -373,6 +521,8 @@ def read_pages(source):
         staged.write_bytes(response.content)
         staged.replace(path)
         note.write_text(source["url"], encoding="utf-8")
+    if source["layout"] == "matrix":
+        return text_positions(path.read_bytes())
     import pdfplumber
     with pdfplumber.open(io.BytesIO(path.read_bytes())) as book:
         pages = []
@@ -387,6 +537,10 @@ def parse(source, pages):
         return parse_electionware(pages, source["county"])
     if source["layout"] == "lycoming":
         return parse_lycoming(pages)
+    if source["layout"] == "geography":
+        return parse_geography(pages, source["county"])
+    if source["layout"] == "matrix":
+        return parse_matrix(pages, source["county"])
     if source["layout"] == "results-report":
         return parse_results_report(pages, source["county"], source.get("wrapped_names", False))
     raise ValueError(f'Unknown layout {source["layout"]}')
