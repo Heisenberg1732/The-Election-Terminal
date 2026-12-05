@@ -195,6 +195,9 @@ requirements.txt
   seats get their own "N undecided" label under the sliver (`syncUndecidedCallout`).
   **Polls**: `/polls` is 2026; `/polls?year=2027` and `?year=2028` are those cycles' pages (Year menu in the top bar; polls appear there once loaded for those races). **Poll Grading is one
   cumulative page for every year -- never split it.** 2028 incumbents' portraits: `ingestion/us_2028_incumbent_portraits.py` (`apply` on the server).
+- **Municipal results from county precinct reports**: `ingestion/county_precinct_reports.json` (one row per county) read by `python -m ingestion.county_precinct_reports [--county FIPS]
+  [--apply]`. A report is stored only if its sums hold and its Governor vote agrees with the county result already held; a precinct name the matcher cannot place needs a `precincts` entry
+  with its evidence. New York City: `python -m ingestion.municipal_expansion --dataset ny-city`. Loads change the database: **run them again on the server** (or copy the new rows across).
 - **Iowa has no municipal map** (removed 2026-12-03 at the owner's request). The June 2026 primary's county and race figures are corrected from the Secretary of State's precinct files with
   `python -m ingestion.iowa_primary_official --apply` (election-night pulls had left them short or wrong; safe to re-run).
 - **"3D Population Map" replaced the Tree Map, only where a Tree Map existed** (`static/js/population_3d.js`; owner, 2026-12-04: a map that never had a
@@ -210,8 +213,9 @@ requirements.txt
   sources; an area without a figure is flat and the page says how many there are.
   **After adding a map or changing boundaries**: `python -m ingestion.collect_map_areas WORK/areas --base <running site>`, then
   `python -m ingestion.build_map_population --grid WORK/pop.f32 --areas WORK/areas` (the first run also needs `--tif`; needs numpy).
-  The flat map stays underneath, hidden, and answers hover, taps and drill-down; its city pins stand on their area's pillar (`layoutPins`); the
-  default view is framed clear of the keys, tools and buttons over the map (`homeView`). The view is two attributes of `#population3d`
+  The flat map stays underneath, hidden, and answers hover, taps and drill-down; its city pins stand on their area's pillar (`layoutPins`). It opens
+  where the flat map sits (owner, 2026-12-04): same centre and width on screen, drawn smaller about that centre only when a tall pillar would leave the top
+  (`homeView`). Only the layers of the map on screen stand up (`ownLayer`), so maps never pile on each other when switching countries. The view is two attributes of `#population3d`
   (`data-scene`, `data-camera`), so a broadcast display draws its own canvas; three.js is self-hosted in `static/vendor/three/` and loaded only when
   the view is opened. Keep movement smooth: the whole map is three merged buffers (tops, walls, outlines -- never one mesh per area), every redraw
   goes through one animation frame, and a mirroring display glides between the controller's camera positions.
