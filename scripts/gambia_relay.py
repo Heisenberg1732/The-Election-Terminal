@@ -45,6 +45,9 @@ def main() -> int:
     parser.add_argument("--once", action="store_true")
     once = parser.parse_args().once
     STOP.unlink(missing_ok=True)
+    if sys.platform == "win32":                                    # keep the laptop from idling to sleep while this runs (closing the lid still does)
+        import ctypes
+        ctypes.windll.kernel32.SetThreadExecutionState(0x80000000 | 0x00000001)
     print(f"stop file: {STOP}", flush=True)
     sent, sent_at = None, 0.0
     while True:
