@@ -12226,11 +12226,16 @@ function serbiaAssemblyDecided() {
   const n = serbiaAssembly && serbiaAssembly.national;
   return Boolean(n && n.stationsTotal > 0 && n.stationsProcessed >= n.stationsTotal);
 }
+// A president is chosen only once every station is counted and somebody has more than half of the votes cast; otherwise a runoff is still to come.
+function serbiaPresidentDecided() {
+  const n = serbiaPresidentData && serbiaPresidentData.round && serbiaPresidentData.round.national;
+  if (!n || !(n.stationsTotal > 0) || n.stationsProcessed < n.stationsTotal) return false;
+  return Object.values(n.lists).some((l) => l.votes * 2 > n.voted);
+}
+// World map: striped while one of the year's two elections (Assembly, President) is decided and the other is not, green once both are.
 function serbiaWorldMapColor() {
   if (!serbiaAssembly || Date.now() < serbiaElectionDayStart().getTime()) return STATUS_COLORS.UPCOMING;
-  const count = serbiaPresidentData && serbiaPresidentData.round && serbiaPresidentData.round.national;
-  if (count && count.stationsProcessed < count.stationsTotal) return MIXED_STATUS_WORLD_MAP_COLOR; // the presidential count is coming in
-  return serbiaAssemblyDecided() ? PERU_ACCENT_GREEN : MIXED_STATUS_WORLD_MAP_COLOR;
+  return serbiaAssemblyDecided() && serbiaPresidentDecided() ? PERU_ACCENT_GREEN : MIXED_STATUS_WORLD_MAP_COLOR;
 }
 function serbiaListByNumber(n) {
   return serbiaResults ? serbiaResults.lists.find((l) => l.number === Number(n)) || null : null;
