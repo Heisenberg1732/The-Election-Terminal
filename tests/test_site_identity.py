@@ -1,0 +1,33 @@
+"""What search engines and shared links show for the site: base.html's head and the logo pictures in static/images/app."""
+import struct
+from pathlib import Path
+
+from fastapi.testclient import TestClient
+
+from app.main import app
+
+APP = Path(__file__).resolve().parents[1] / "app"
+
+
+def png_size(name: str) -> tuple[int, int]:
+    data = (APP / "static" / "images" / "app" / name).read_bytes()
+    assert data[:8] == b"\x89PNG\r\n\x1a\n"
+    return struct.unpack(">II", data[16:24])
+
+
+def test_pictures_are_square_and_large_enough():
+    assert png_size("share.png") == (1200, 1200)
+    for name, side in (("apple-touch-icon.png", 180), ("icon-192.png", 192), ("icon-512.png", 512)):
+        assert png_size(name) == (side, side)
+
+
+def test_pages_describe_themselves_for_search_and_link_previews():
+    client = TestClient(app)
+    page = client.get("/faq").text
+    head = page.split("</head>")[0]
+    for tag in ('<meta name="description" content="Interactive election maps', '<meta property="og:description"', '<meta property="og:title"',
+                '<meta property="og:image" content="https://theelectionterminal.com/static/images/app/share.png', '<link rel="canonical" href="https://theelectionterminal.com/faq">',
+                '<link rel="icon" href="/favicon.ico"'):
+        assert tag in head, tag
+    icon = client.get("/favicon.ico")
+    assert icon.status_code == 200 and icon.content[:4] == b"\x00\x00\x01\x00"

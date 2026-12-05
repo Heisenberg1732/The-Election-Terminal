@@ -264,7 +264,8 @@ standard as the US implementation:
   invented, when the source gives no figure). U.S. panels draw it with `expectedVoteInHtml` in `map_app.js`; every other map is normalized by `declutter.js`, which also adds the bar where a map
   had none. 2027 elections are excluded from the bar.
 - **Certified elections show no count progress** (owner, 2026-12-04): once an election's results are certified, its maps have no "Votes Left" shading and no progress bar / "X% Expected Vote In" /
-  votes-remaining lines, hover boxes included (`static/js/certified_results.js`; a block saying its own area is under 99.5% counted is still shown, so partial figures never look complete).
+  votes-remaining lines, hover boxes included (`static/js/certified_results.js`). Certified U.S. races lose them even where the figures held stop short of the full count (owner,
+  2026-12-05); in other countries a block saying its own area is under 99.5% counted is still shown.
   Certification is a fact, never assumed from time passed: hand-checked rows in `ingestion/certified_elections.json`, plus what `app/services/certification.py` finds -- every election is looked up
   30 days after it and then daily until found (Global Election Index; `data/certification_status.json`; a builder that reads an official declaration calls `record_certification`).
   A new country map names its election in `COUNTRY_ELECTIONS` (a test fails otherwise); when certified figures differ from election night's, load them.
@@ -413,6 +414,10 @@ publish runs (changed files under `tests/`, outside `tests/browser/`) quick -- a
   server's copy (`--overwrite PATH` only if the owner asks). A database change made here has to be run again on the server.
 - It needs the network and the login key in `~/.ssh` (`ssh ovh-terminal`); a sandboxed tool must ask to run it outside the sandbox.
 - Server settings kept in `scripts/server/` (web server, start script, environment, backups) are applied by hand on the server, not by publish.
+
+## Search results and shared links
+The title, description and picture shown by search engines, Discord and other link previews are in the head of `base.html`; the icons and `share.png` in
+`static/images/app/` are all the logo's trend line (`favicon.svg`) on navy (owner, 2026-12-05). `/favicon.ico` is served by `main.py`.
 
 ## Portraits for new elections
 Candidate/leader photos go through `python -m ingestion.portrait_tool` (discover -> publish, review the result visually, `unpublish` on any defect). A portrait is a transparent

@@ -407,6 +407,13 @@ async def _cache_static_assets(request: Request, call_next):
 app.add_middleware(security.SecurityMiddleware)
 
 app.mount("/static", StaticFiles(directory=str(BASE_DIR / "static")), name="static")
+
+
+@app.api_route("/favicon.ico", methods=["GET", "HEAD"], include_in_schema=False)
+async def favicon() -> FileResponse:
+    """Browsers, search engines and chat apps ask for this address without being told to."""
+    return FileResponse(BASE_DIR / "static" / "images" / "app" / "favicon.ico", media_type="image/x-icon", headers={"Cache-Control": "public, max-age=86400"})
+
 app.include_router(routes_poll_grading.router)    # BEFORE routes_map: '/polls/grading' must not be captured by '/polls/{race_id}'
 app.include_router(routes_municipal.router)       # County | Municipality subdivision map (NJ, PA, IL, NY, MI, OH, AR)
 app.include_router(routes_map.router)

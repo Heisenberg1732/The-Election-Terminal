@@ -127,3 +127,10 @@ def test_every_country_map_names_its_election():
     named = set(re.findall(r"^    ([a-z]+): \(\) =>", script, re.M))
     assert len(maps) >= 30
     assert maps - named == set(), f"country maps with no election in certified_results.js: {sorted(maps - named)}"
+
+
+def test_certified_united_states_views_show_no_count_progress():
+    script = (JS / "certified_results.js").read_text(encoding="utf-8")
+    assert "if (unitedStates || !incomplete(elements))" in script            # every block goes in the U.S.; elsewhere a partial one stays
+    assert 'sleg.chamber === "upper" ? "STATE_LEG_UPPER" : "STATE_LEG_LOWER"' in script
+
