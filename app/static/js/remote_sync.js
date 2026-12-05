@@ -732,6 +732,8 @@
   // sent right now, the same way every real pushState/replaceState call
   // below already triggers this as a side effect.
   window.broadcastRemoteSyncPath = broadcastCurrentPath;
+  // True on a screen that is showing a controller's copy of the page: scripts that write into mirrored panels leave them alone there.
+  window.remoteSyncIsDisplay = () => activeRemoteRole === "display" && !displayPaused;
 
   // Every navigation in this whole app goes through history.pushState/
   // replaceState (see map_app.js's own many pushState call sites) -- wrapped

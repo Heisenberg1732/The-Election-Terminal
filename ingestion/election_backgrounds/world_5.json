@@ -1,0 +1,33 @@
+{
+"asOf": "2026-12-05",
+"entries": {
+"EV-timor": {"title": "Timor-Leste: 2027 presidential election",
+ "summary": "Expected in March 2027 for a five-year term. President José Ramos-Horta, who won a second non-consecutive term in 2022, has said he is considering running again, and several others have announced.",
+ "issues": ["Whether the constitution's term limit allows Ramos-Horta a third term", "The balance between the major parties"],
+ "wiki": ["2027 East Timorese presidential election"]},
+"EV-southsudan": {"title": "South Sudan: 2027 general election",
+ "summary": "Due on 11 February 2027, this would be the first national election since independence. It has been postponed six times, from an original 2015 deadline.",
+ "issues": ["Whether the vote goes ahead after repeated delays", "The legacy of the civil war and the peace agreements", "Weak state institutions and President Salva Kiir's hold on power", "The rivalry between Kiir and Riek Machar"],
+ "wiki": ["2027 South Sudanese general election"]},
+"EV-libya": {"title": "Libya: next presidential election",
+ "summary": "In June 2026 the heads of Libya's rival institutions agreed to hold presidential and parliamentary elections by 17 February 2027. Earlier dates in 2018 and 2021 were abandoned.",
+ "issues": ["Whether the rival authorities deliver the vote", "Agreement on the legal framework", "Armed conflict and divided government"],
+ "wiki": ["Next Libyan presidential election"]},
+"EV-kenya": {"title": "Kenya: 2027 general election",
+ "summary": "Set for 10 August 2027 for president, parliament and county offices. President William Ruto will seek a second term against a still fragmented opposition.",
+ "issues": ["Cost of living, taxation and unemployment", "Corruption and police accountability", "Youth activism since the 2024 Finance Bill protests", "Trust in electoral preparations"],
+ "wiki": ["2027 Kenyan general election"]},
+"EV-argentina": {"title": "Argentina: 2027 general election",
+ "summary": "Set for 24 October 2027 for president, Congress and most provincial governors. President Javier Milei is running for a second term.",
+ "issues": ["Judgement on Milei's government"],
+ "wiki": ["2027 Argentine general election"]},
+"EV-guatemala": {"title": "Guatemala: 2027 general election",
+ "summary": "Due in June 2027 for president, all 160 seats in Congress and local governments, with a presidential runoff in August if needed. President Bernardo Arévalo cannot run again.",
+ "issues": ["The succession to Arévalo", "Proposed reforms of the electoral law"],
+ "wiki": ["2027 Guatemalan general election"]},
+"EV-palestine": {"title": "Palestine: 2027 presidential election",
+ "summary": "President Mahmoud Abbas decreed in October 2026 that the election be held on 11 September 2027. There has been no presidential election since 2005; a 2021 vote was postponed indefinitely.",
+ "issues": ["Whether the vote is actually held", "Divisions between Fatah and Hamas", "The legitimacy of long-unelected institutions"],
+ "wiki": ["2027 Palestinian presidential election"]}
+}
+}
