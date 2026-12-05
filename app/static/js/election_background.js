@@ -51,6 +51,7 @@
     spain: () => "ESP-2026",
     sweden: () => "SWE-2026",
     switzerland: () => "CHE-next",
+    gambia: () => "GMB-2026",
     taiwan: () => "TWN-2026",
     thailand: () => "THA-2026",
     uk: () => (classed("uk-byelection-selected") ? "GBR-byelections" : classed("scotland-election-selected") ? "GBR-SCT-2026" : classed("senedd-election-selected") ? "GBR-WLS-2026" : "GBR-2024"),

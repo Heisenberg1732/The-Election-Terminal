@@ -40,6 +40,7 @@
     estonia: () => null,
     faroe: () => "FRO:2026-03-26",
     france: () => latest("FRA:2027-04-18", "FRA:2027-05-02"),
+    gambia: () => "GMB:2026-12-05",
     germany: () => (germanyView === "constituencies" && GERMANY_STATE_ELECTION_DATES_2026[currentGermanyStateId] ? `DEU:${GERMANY_STATE_ELECTION_DATES_2026[currentGermanyStateId]}` : "DEU:2026-09-20"),
     hungary: () => "HUN:2026-04-12",
     iceland: () => "ISL:2026-08-29",

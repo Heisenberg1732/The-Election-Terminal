@@ -6,7 +6,7 @@ JS = Path(__file__).resolve().parents[1] / "app" / "static" / "js"
 
 
 def test_every_country_map_has_a_key_provider():
-    app = (JS / "map_app.js").read_text(encoding="utf-8")
+    app = "".join(p.read_text(encoding="utf-8") for p in sorted(JS.glob("*.js")))     # a country map may live in its own file
     key = (JS / "country_key.js").read_text(encoding="utf-8")
     maps = set(re.findall(r'activeCountryMap = "([a-z]+)"', app))
     providers = set(re.findall(r"^    ([a-z]+): \(\) =>", key, re.M))

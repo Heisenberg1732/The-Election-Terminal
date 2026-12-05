@@ -56,6 +56,7 @@ from app.services.serbia_updater import run_forever as run_serbia_forever
 from app.services.us_source_watch import run_forever as run_us_source_watch_forever
 from app.services.israel_cec_downloads import run_forever as run_israel_cec_downloads_forever
 from app.services.serbia_presidential_updater import run_forever as run_serbia_presidential_forever
+from app.services.gambia_presidential_updater import run_forever as run_gambia_presidential_forever
 from app.services.vic_updater import run_forever as run_vic_forever
 from app.services.spain_results_updater import run_forever as run_spain_results_forever
 from app.services.election_news import run_forever as run_election_news_forever
@@ -254,6 +255,8 @@ async def lifespan(app: FastAPI):
     # Israel's official CEC CSV exports saved from the browser's Downloads folder (israel_cec_downloads.py).
     _spawn_in_turn(2, "israel_cec_downloads", lambda: run_israel_cec_downloads_forever())
     _spawn_in_turn(7, "serbia_presidential", lambda: run_serbia_presidential_forever())
+    # The Gambia's December 5 presidential election: constituency declarations read from The Standard's results file.
+    _spawn_in_turn(33, "gambia_presidential", lambda: run_gambia_presidential_forever())
     # Victoria's November 28, 2026 state election: VEC results once published.
     _spawn_in_turn(4, "vic", lambda: run_vic_forever(routes_live.manager.broadcast))
     _spawn_in_turn(5, "spain_results", lambda: run_spain_results_forever(routes_live.manager.broadcast))

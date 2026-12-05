@@ -21,8 +21,8 @@ def test_published_file_matches_its_sources():
 
 def test_every_country_map_names_a_background():
     maps = set()
-    for name in ("map_app.js", "taiwan.js"):
-        maps |= set(re.findall(r'activeCountryMap = "([a-z]+)"', (JS / name).read_text(encoding="utf-8")))
+    for path in JS.glob("*.js"):                                  # a country map may live in its own file
+        maps |= set(re.findall(r'activeCountryMap = "([a-z]+)"', path.read_text(encoding="utf-8")))
     named = set(re.findall(r"^    ([a-z]+): \(\) =>", SCRIPT, re.M))
     assert maps - named == set(), f"country maps without a Background entry: {sorted(maps - named)}"
 

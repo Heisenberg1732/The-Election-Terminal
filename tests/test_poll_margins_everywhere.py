@@ -13,7 +13,7 @@ client = TestClient(app)
 COUNTRY_ENDPOINTS = [
     "/api/brazil/polling/round1", "/api/france/polling/round1", "/api/israel/polling", "/api/spain/polling", "/api/bulgaria/polling/president",
     "/api/elsalvador/polling/president", "/api/elsalvador/polling/legislative", "/api/italy/polling", "/api/poland/polling", "/api/estonia/polling",
-    "/api/slovakia/polling", "/api/serbia/polling", "/api/australia/polling", "/api/nz/polling", "/api/legislature/finland/polling", "/api/legislature/mexico/polling",
+    "/api/slovakia/polling", "/api/serbia/polling", "/api/gambia/polling", "/api/australia/polling", "/api/nz/polling", "/api/legislature/finland/polling", "/api/legislature/mexico/polling",
 ]
 
 

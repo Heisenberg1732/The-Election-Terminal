@@ -520,6 +520,7 @@ function countyNoun(stateFips, { plural = false, capitalize = false } = {}) {
     // header comment.
     : mode === "country" && activeCountryMap === "sweden" ? { singular: "precinct", plural: "precincts" }
     : mode === "country" && activeCountryMap === "taiwan" ? taiwanSubdivisionNoun()
+    : mode === "country" && activeCountryMap === "gambia" ? { singular: "constituency", plural: "constituencies" }
     // Real Israeli term for these real 6 geographic units (Machozot) --
     // see app/services/israel_client.py's own module docstring.
     : mode === "country" && activeCountryMap === "israel" ? { singular: "district", plural: "districts" }
@@ -819,7 +820,7 @@ const appLayout = document.getElementById("app-layout");
 
 // Shade by: the first button (data-mode MARGIN) is "Candidate Strength" on a candidate election (president, senator, governor, a referendum's options, ...) and "Party Strength" where parties are
 // what is shaded (a parliamentary / party-list election, state legislative control, the party split of early ballots); the second (RAW) is "Flat" everywhere. The mode values themselves are unchanged.
-const CANDIDATE_ONLY_COUNTRY_MAPS = new Set(["peru", "colombia", "portugal", "costarica", "brazil", "france"]);   // presidential elections
+const CANDIDATE_ONLY_COUNTRY_MAPS = new Set(["peru", "colombia", "portugal", "costarica", "brazil", "france", "gambia"]);   // presidential elections
 function colorModeStrengthLabel() {
   if (mode === "country") {
     const key = activeCountryMap;
@@ -1286,6 +1287,9 @@ const spainLayer = zoomLayer.append("g").attr("class", "spain-layer").style("dis
 // Taiwan's counties and cities (static/js/taiwan.js).
 const taiwanLayer = zoomLayer.append("g").attr("class", "taiwan-layer").style("display", "none");
 const taiwanTownshipLayer = zoomLayer.append("g").attr("class", "taiwan-township-layer").style("display", "none");          // one county's townships and districts
+// The Gambia's administrative areas, and one area's constituencies (static/js/gambia.js).
+const gambiaLayer = zoomLayer.append("g").attr("class", "gambia-layer").style("display", "none");
+const gambiaConstituencyLayer = zoomLayer.append("g").attr("class", "gambia-constituency-layer").style("display", "none");
 // Canada's own real 13-province/territory map -- entered by clicking
 // Canada on the world map (see enterCanadaFromWorld). Three real
 // provinces' own real elections layer on top of this plain shell, all
@@ -28717,6 +28721,11 @@ function backToWorldMap() {
     clearConstituencySummary("taiwan");
     appLayout.classList.remove("taiwan-mode", "taiwan-election-selected", "taiwan-constituency-selected");
     document.getElementById("taiwan-topbar-label")?.classList.add("hidden");
+    gambiaLayer.style("display", "none");
+    gambiaConstituencyLayer.style("display", "none").selectAll("*").remove();
+    clearConstituencySummary("gambia");
+    appLayout.classList.remove("gambia-mode", "gambia-election-selected", "gambia-constituency-selected");
+    document.getElementById("gambia-topbar-label")?.classList.add("hidden");
     canadaLayer.style("display", "none");
     canadaRidingLayer.style("display", "none");
     appLayout.classList.remove("country-mode");
@@ -33125,6 +33134,10 @@ function applySelectedCountyHighlight() {
   if (appLayout.classList.contains("alberta-referendum-selected")) {
     canadaRidingLayer.selectAll("path.canada-riding-path").classed("selected", (d) => selectedCountyFips.has(d.properties.id));
   }
+  // The Gambia's constituencies inside one area (static/js/gambia.js)
+  if (appLayout.classList.contains("gambia-constituency-selected")) {
+    gambiaConstituencyLayer.selectAll("path.gambia-constituency-path").classed("selected", (d) => selectedCountyFips.has(d.id));
+  }
   // Taiwan's townships and districts inside one county (static/js/taiwan.js)
   if (appLayout.classList.contains("taiwan-constituency-selected")) {
     taiwanTownshipLayer.selectAll("path.taiwan-township-path").classed("selected", (d) => selectedCountyFips.has(d.id));
@@ -33338,6 +33351,11 @@ function renderMultiselectSummary() {
 
   if (!selected.length) {
     multiselectTotalsEl.innerHTML = `<p class="hint">Click ${nounPlural} on the map to add them.</p>`;
+    return;
+  }
+
+  if (mode === "country" && activeCountryMap === "gambia") {
+    multiselectTotalsEl.innerHTML = gambiaMultiselectHtml(selected);
     return;
   }
 
@@ -36710,6 +36728,10 @@ backButton.addEventListener("click", () => {
     backToTaiwanCounties();
     return;
   }
+  if (mode === "country" && activeCountryMap === "gambia" && gambiaView === "area") {
+    backToGambiaAreas();
+    return;
+  }
   if (mode === "country" && activeCountryMap === "latvia" && latviaView === "constituency-detail") {
     backToLatviaConstituencyMap();
     return;
@@ -36756,7 +36778,7 @@ function countryViewCurrent(key) {
 // Maps with inset maps whose default view and every election view share one layout: choosing an election only changes the shading, so nothing may move,
 // zoom or cross-fade (map_transitions.js fades the colours instead). A country added with insets draws its default view from its results renderer
 // (see renderPortugalSilhouette) and is listed here.
-const FIXED_LAYOUT_COUNTRY_MAPS = new Set(["peru", "colombia", "brazil", "portugal", "costarica", "elsalvador", "estonia", "bulgaria", "spain", "algeria", "denmark", "japan", "taiwan"]);
+const FIXED_LAYOUT_COUNTRY_MAPS = new Set(["peru", "colombia", "brazil", "portugal", "costarica", "elsalvador", "estonia", "bulgaria", "spain", "algeria", "denmark", "japan", "taiwan", "gambia"]);
 function electionChoiceKeepsMap() {
   return !showingWorld && mode === "country" && FIXED_LAYOUT_COUNTRY_MAPS.has(activeCountryMap);
 }
@@ -37757,6 +37779,10 @@ function rerenderCurrentView(preserveZoom = false) {
       }
       return;
     }
+    if (activeCountryMap === "gambia") {
+      renderGambiaMap();
+      return;
+    }
     if (activeCountryMap === "taiwan") {
       renderTaiwanMap();
     } else if (activeCountryMap === "spain") {
@@ -38415,6 +38441,7 @@ if (skipWorldMap) {
       LEGISLATIVE_EVENTS.filter((ev) => !ev.parent).forEach((ev) => { enterByCode[ev.iso3] = () => enterLegislativeShell(ev.key); });
       PRESIDENTIAL_EVENTS.forEach((ev) => { enterByCode[ev.iso3] = () => enterPresidentialShell(ev.key); });
       COMBINED_EVENTS.forEach((ev) => { enterByCode[ev.iso3] = () => enterCombinedShell(ev.key); });
+      Object.entries(WORLD_2026_SHELLS).forEach(([iso3, shell]) => { enterByCode[iso3] = enterByCode[iso3] || shell.enter; });
       const requestedCountry = new URLSearchParams(window.location.search).get("country");
       if (requestedCountry === "USA" && worldYear === NATIONAL_SHELL_YEAR) {
         // The 2027 U.S. map's second view, the special Senate election (a link or a mirrored display lands here with &view=SENATE_SPECIAL).

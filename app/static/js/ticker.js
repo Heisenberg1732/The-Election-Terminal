@@ -70,6 +70,7 @@
     germany: [["Germany", "Europe/Berlin"]],
     spain: [["Madrid", "Europe/Madrid"], ["Canary Islands", "Atlantic/Canary"]],
     taiwan: [["Taipei", "Asia/Taipei"]],
+    gambia: [["Banjul", "Africa/Banjul"]],
     portugal: [["Lisbon", "Europe/Lisbon"], ["Azores", "Atlantic/Azores"]],
     iceland: [["Iceland", "Atlantic/Reykjavik"]],
     peru: [["Peru", "America/Lima"]],
