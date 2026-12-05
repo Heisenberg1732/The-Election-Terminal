@@ -1,6 +1,7 @@
 // An election with CERTIFIED results has no count left to show: its maps lose the "Votes Left" shading and the count-progress blocks (the green bar, "X% Expected Vote In",
 // "N Votes Estimated Remaining", and the same lines in hover boxes). Which elections are certified comes from the server (/api/certification, app/services/certification.py).
-// A block saying its own area is NOT fully counted is always left on screen: certification of an election never turns figures this map holds only in part into complete ones.
+// U.S. certified races lose every such block, even where the figures held here stop short of the full count (owner, 2026-12-05). In other countries a block saying its own
+// area is NOT fully counted is left on screen, so figures held only in part do not look complete.
 // It works on whatever the page renders, so no map needs code of its own beyond naming its election in COUNTRY_ELECTIONS (a test fails when a country map has no entry).
 // Loaded after map_app.js and relies on its globals.
 (function () {
@@ -103,6 +104,7 @@
     if (!currentStateFips) return false;
     const state = usState(String(currentStateFips));
     if (!state) return false;
+    if (typeof sleg !== "undefined" && sleg.active && !sleg.districtId) return state.offices.has(sleg.chamber === "upper" ? "STATE_LEG_UPPER" : "STATE_LEG_LOWER");
     if (houseView === "districts") return currentHouseElectionType === "PRIMARY" ? state.primaries : state.offices.has(currentNationalOfficeType);
     if (stateHouseView === "districts") return state.offices.has("STATE_HOUSE");
     return selectedRaceId != null && state.raceIds.has(Number(selectedRaceId));
@@ -163,8 +165,9 @@
         if (!boxes.has(box)) boxes.set(box, []);
         boxes.get(box).push(el);
       });
+      const unitedStates = mode !== "country";
       boxes.forEach((elements, box) => {
-        if (!incomplete(elements)) elements.forEach((el) => hide.add(el));
+        if (unitedStates || !incomplete(elements)) elements.forEach((el) => hide.add(el));
         else if (!box.closest(".map-tooltip") && box.getClientRects().length) panelIncomplete = true;
       });
     }

@@ -46,9 +46,29 @@
   <meta name="mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-title" content="Election Terminal">
-  <link rel="apple-touch-icon" href="/static/images/app/apple-touch-icon.png">
+  <link rel="apple-touch-icon" href="/static/images/app/apple-touch-icon.png?v={{ static_version('images/app/apple-touch-icon.png') }}">
   <title>{% block title %}The Election Terminal{% endblock %}</title>
+  <!-- The icon in browser tabs and beside search results: the logo's trend line. Search engines want a square PNG or .ico of at least 48 pixels beside the SVG. -->
+  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/static/images/app/icon-192.png?v={{ static_version('images/app/icon-192.png') }}" sizes="192x192" type="image/png">
   <link rel="icon" href="/static/images/app/favicon.svg?v={{ static_version('images/app/favicon.svg') }}" type="image/svg+xml">
+  <!-- What a search result and a shared link (Discord, messages, social sites) show: a title, this description and the square trend-line picture. Link
+       previews need whole addresses, so the public one is written here. -->
+  {% set site_url = "https://theelectionterminal.com" %}
+  {% set site_description = "Interactive election maps and results from the United States and around the world. Follow Senate, House and governor races county by county, explore elections in dozens of countries, and dig into polls, pollster grades, early voting and swing maps." %}
+  <meta name="description" content="{{ site_description }}">
+  <link rel="canonical" href="{{ site_url }}{{ request.url.path }}">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="The Election Terminal">
+  <meta property="og:title" content="{{ self.title() }}">
+  <meta property="og:description" content="{{ site_description }}">
+  <meta property="og:image" content="{{ site_url }}/static/images/app/share.png?v={{ static_version('images/app/share.png') }}">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="1200">
+  <meta property="og:image:alt" content="The Election Terminal logo: a rising trend line">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json" nonce="{{ csp_nonce(request) }}">{"@context": "https://schema.org", "@type": "WebSite", "name": "The Election Terminal", "url": "{{ site_url }}/"}</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
