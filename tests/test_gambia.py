@@ -3,6 +3,7 @@ from datetime import timedelta
 
 import pytest
 
+from app.services import gambia_alkamba_client as alkamba
 from app.services import gambia_standard_client as standard
 from app.services.gambia_presidential_updater import next_wait
 from ingestion import build_gambia_presidential_results as build
@@ -83,6 +84,56 @@ def test_a_lead_nobody_can_overtake_wins(tmp_path):
 def test_all_declared_is_final(tmp_path):
     out = built(payload(reported=sorted(AREA_OF), status="declared"), tmp_path)
     assert out["status"] == "FINAL" and out["national"]["winner"]["basis"] == "declared" and out["national"]["votesLeft"] == 0
+
+
+BALLOT = [{"order": 1, "name": "Modou Lamin Sima", "status": "Withdrawn"}, *({"order": n, "name": name, "status": "Standing"} for n, name in
+          zip((2, 4, 5, 6, 7, 8, 9), alkamba.THEIR_NAMES))]
+
+
+def desk(*rows, showing="showing"):
+    return alkamba.parse({"showing": showing, "rows": list(rows), "generated_at": "2026-12-05T22:00:00Z"}, BALLOT, registered={k: (REGISTERED, 20) for k in AREA_OF})
+
+
+def desk_row(name="BAKAU", state="declared", barrow=6_000, darboe=4_000):
+    return {"constituency": name, "state": state, "at": "2026-12-05T21:30:00Z", "v_7": barrow, "v_6": darboe, "stations_in": 1, "stations_total": 9}
+
+
+def test_the_second_source_reads_whole_constituencies_only():
+    feed = desk(desk_row(), desk_row("FONI BINTANG", state="counting"), desk_row("JESHWANG", barrow=REGISTERED, darboe=1))
+    assert feed.constituencies["bakau"].votes["adama-barrow"] == 6_000 and feed.constituencies["bakau"].votes["ousainu-darboe"] == 4_000
+    assert feed.constituencies["bakau"].status == "provisional" and not feed.constituencies["foni-bintang"].votes and feed.withheld == ["jeshwang"]
+    assert desk(desk_row(), showing="complete").constituencies["bakau"].status == "declared"
+    assert not any(c.votes for c in desk(showing="closed").constituencies.values())
+    for bad in (lambda: desk(showing="paused"), lambda: desk(desk_row("ATLANTIS")), lambda: alkamba.parse({"showing": "closed"}, BALLOT[:-1], registered={})):
+        with pytest.raises(ValueError):
+            bad()
+
+
+def test_the_two_sources_fill_each_other_in_and_neither_blanks_the_other(tmp_path):
+    first = parsed(payload(reported=("jeshwang",)))
+    both = build.merge(first, desk(desk_row(), desk_row("JESHWANG", barrow=1)))
+    assert both.constituencies["jeshwang"].votes["adama-barrow"] == 7_000 and both.constituencies["bakau"].votes
+    held = build.build(both, {}, baseline(), {}, AFTER, state_dir=tmp_path)
+    assert held["national"]["reporting"] == 2 and "The Standard" in held["source"] and "Alkamba" in held["source"]
+    only_first = build.build(first, held, baseline(), {}, AFTER, state_dir=tmp_path)               # the desk could not be read: its constituency stays
+    assert only_first["national"]["reporting"] == 2
+    withdrawn = build.build(build.merge(first, desk()), only_first, baseline(), {}, AFTER, state_dir=tmp_path)     # the desk was read and took its row down
+    assert withdrawn["national"]["reporting"] == 1
+
+
+def test_a_refusal_is_accepted_and_not_repeated(monkeypatch):
+    calls = []
+
+    class Session:
+        def get(self, *args, **kwargs):
+            calls.append(1)
+            return type("Answer", (), {"status_code": 403})()
+
+    monkeypatch.setattr(standard, "_refused_until", 0.0)
+    for _ in range(3):
+        with pytest.raises(standard.Refused):
+            standard.fetch(Session())
+    assert len(calls) == 1
 
 
 def test_the_updater_wakes_when_polls_close():

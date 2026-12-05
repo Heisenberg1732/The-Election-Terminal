@@ -1,5 +1,5 @@
 // The Gambia: the presidential election of 5 December 2026, one round, most votes wins (ingestion/build_gambia_presidential_results.py: the constituency
-// declarations as The Standard publishes them, and the Electoral Commission's own 2021 sheet). The national map shades each of the seven administrative
+// declarations as The Standard and The Alkamba Times publish them, and the Electoral Commission's own 2021 sheet). The national map shades each of the seven administrative
 // areas by who leads it (Candidate Strength / Flat / Votes Left), with Greater Banjul repeated larger in an inset box. Clicking an area opens its
 // constituencies: the area's own result takes the right sidebar and a clicked constituency's goes to the left card.
 // Loaded after map_app.js, whose layers, helpers and shared election panels it uses.
