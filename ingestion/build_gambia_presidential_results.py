@@ -1,8 +1,10 @@
 """Builds app/static/data/gambia_presidential_results.json for The Gambia's presidential election of Saturday 5 December 2026: one round, most votes wins.
 
 Before polls close (17:00 GMT) the file holds the candidates, every constituency's registered voters and the 4 December 2021 result for comparison. After
-that the count is read from The Standard's results file (app/services/gambia_standard_client.py) and summed to constituencies, the seven administrative areas
-and the country. A count stamped before polls close is ignored, and a failed or emptied fetch never blanks results already held.
+that the count is read from The Standard's results file (app/services/gambia_standard_client.py) and from The Alkamba Times' results desk
+(app/services/gambia_alkamba_client.py): a constituency takes The Standard's figures where it has them and the desk's otherwise. It is summed to
+constituencies, the seven administrative areas and the country. A count stamped before polls close is ignored, and a failed or emptied read never blanks
+results already held.
 
 How the winner is decided (any one is enough):
   * every constituency has been declared;
@@ -25,6 +27,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from app.services import call_characterization as characterization
+from app.services import gambia_alkamba_client as alkamba
 from app.services import gambia_standard_client as standard
 from app.services import vote_projection
 from ingestion import batch_log, portrait_manifest
@@ -47,6 +50,7 @@ CONTEST = "gambia_presidential"
 SOURCES = [
     "https://iec.gm/",
     standard.PAGE_URL,
+    alkamba.PAGE_URL,
     BASELINE_SOURCE,
 ]
 
@@ -166,6 +170,7 @@ def build(feed: standard.Feed | None, previous: dict, baseline: dict, registered
     names = constituency_names() if names is None else names
     closed = now >= POLLS_CLOSE
     held = previous.get("constituencies") or {}
+    publishers = list(feed.publishers) if feed else []
     held_reporting = (previous.get("national") or {}).get("reporting", 0)
     usable = feed if feed and closed else None
     if usable and held_reporting and not any(c.votes for c in usable.constituencies.values()):
@@ -185,9 +190,9 @@ def build(feed: standard.Feed | None, previous: dict, baseline: dict, registered
         if usable:
             count = usable.constituencies[key]
             if count.votes:
-                row.update(status=count.status, updatedAt=count.updated_at, votes=count.votes, total=sum(count.votes.values()))
-        elif closed and kept.get("votes"):
-            row.update(status=kept["status"], updatedAt=kept.get("updatedAt"), votes=kept["votes"], total=kept["total"])
+                row.update(status=count.status, updatedAt=count.updated_at, votes=count.votes, total=sum(count.votes.values()), publisher=count.publisher)
+        if not row["votes"] and closed and kept.get("votes") and (not usable or kept.get("publisher") not in [name for name, _page in publishers]):
+            row.update(status=kept["status"], updatedAt=kept.get("updatedAt"), votes=kept["votes"], total=kept["total"], publisher=kept.get("publisher"))
         row["id"] = key
         constituencies[key] = row
 
@@ -200,14 +205,16 @@ def build(feed: standard.Feed | None, previous: dict, baseline: dict, registered
     for row in constituencies.values():
         del row["id"]
     status = "SCHEDULED" if not national["reporting"] else "FINAL" if national["declared"] == national["constituencies"] else "COUNTING"
+    used = [(name, page) for name, page in (standard.PUBLISHER, alkamba.PUBLISHER) if any(r.get("publisher") == name for r in constituencies.values())]
+    credit = used or publishers or [standard.PUBLISHER, alkamba.PUBLISHER]
     return {
         "status": status,
         "electionDate": roster.ELECTION_DATE,
         "pollsClose": roster.POLLS_CLOSE,
-        "source": "Constituency results as declared to the Independent Electoral Commission, read from The Standard (standard.gm)",
-        "sourceUrl": standard.PAGE_URL,
+        "source": "Constituency results as declared to the Independent Electoral Commission, read from " + " and ".join(name for name, _page in credit),
+        "sourceUrl": credit[0][1],
         "sources": SOURCES,
-        "updatedAt": (usable.last_result_at if usable else previous.get("updatedAt")) if national["reporting"] else None,
+        "updatedAt": ((usable.last_result_at if usable else None) or previous.get("updatedAt")) if national["reporting"] else None,
         "withheld": usable.withheld if usable else [],
         "candidates": candidate_rows(),
         "national": national,
@@ -217,12 +224,42 @@ def build(feed: standard.Feed | None, previous: dict, baseline: dict, registered
     }
 
 
-def read_feed() -> standard.Feed | None:
+def merge(first: standard.Feed | None, second: standard.Feed | None) -> standard.Feed | None:
+    """One count from the two readings: a constituency takes the first source's figures where it has them, otherwise the second's."""
+    if not first or not second:
+        return first or second
+    constituencies = {key: row if row.votes or not second.constituencies[key].votes else second.constituencies[key] for key, row in first.constituencies.items()}
+    stamps = [s for s in (first.last_result_at, second.last_result_at) if s]
+    return standard.Feed(first.generated_at, max(stamps, default=None), constituencies,
+                         sorted(k for k in {*first.withheld, *second.withheld} if not constituencies[k].votes), first.publishers + second.publishers)
+
+
+def read_standard() -> standard.Feed | None:
     try:
         return standard.parse(standard.fetch(), candidate_ids={c["id"] for c in roster.CANDIDATES}, constituency_ids=set(AREA_OF))
+    except standard.Refused as refusal:
+        logger.info("%s", refusal)
     except Exception:
-        logger.warning("The Standard's results file could not be read; keeping what is held", exc_info=True)
-        return None
+        logger.warning("The Standard's results file could not be read", exc_info=True)
+    return None
+
+
+def read_alkamba(registered: dict[str, tuple[int, int | None]]) -> standard.Feed | None:
+    try:
+        return alkamba.parse(*alkamba.fetch(), registered=registered)
+    except Exception:
+        logger.warning("The Alkamba Times' results desk could not be read", exc_info=True)
+    return None
+
+
+def read_feed(previous: dict) -> standard.Feed | None:
+    first = read_standard()
+    if first:
+        registered = {key: (row.registered, row.polling_centres) for key, row in first.constituencies.items()}
+    else:
+        registered = {key: (row.get("registered", 0), row.get("pollingCentres")) for key, row in (previous.get("constituencies") or {}).items()}
+    second = read_alkamba(registered) if set(registered) == set(AREA_OF) else None
+    return merge(first, second)
 
 
 def counting_window(now: datetime) -> bool:
@@ -233,7 +270,7 @@ def main() -> bool:
     """Write the file. Returns True while the count is in progress (the updater then reads every minute)."""
     now = datetime.now(timezone.utc)
     previous = load_json(OUT_PATH)
-    feed = read_feed()
+    feed = read_feed(previous)
     if feed is None and not previous:
         raise RuntimeError("no results file could be read and none is held yet")
     data = build(feed, previous, load_json(BASELINE_PATH), {}, now)

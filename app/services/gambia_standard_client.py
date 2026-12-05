@@ -5,7 +5,8 @@ the Independent Electoral Commission's constituency declarations. The Commission
 Real county-equivalent data: yes -- the feed is by constituency, and the constituencies group into the seven administrative areas.
 
 The site's robots.txt allows this path (it disallows /api/, which is never used). Requests carry a generic client name only. The candidate photos in the feed
-are the newspaper's own and are not used.
+are the newspaper's own and are not used. The site refuses (403) some networks, the live site's server among them: a refusal is accepted, not worked around
+-- it is not asked again for REFUSAL_PAUSE, and the count comes from the second source (app/services/gambia_alkamba_client.py).
 """
 from __future__ import annotations
 
@@ -21,6 +22,9 @@ FEED_URL = "https://standard.gm/wp-content/uploads/standard-elections/results.js
 PAGE_URL = "https://standard.gm/"
 ELECTION_ID = "gm-presidential-2026"
 HEADERS = {"User-Agent": "election-map-builder/1.0"}
+PUBLISHER = ("The Standard (standard.gm)", PAGE_URL)
+REFUSAL_PAUSE = 6 * 3600
+_refused_until = 0.0
 STATES = ("awaiting", "provisional", "declared")
 
 
@@ -32,6 +36,7 @@ class ConstituencyCount:
     status: str                          # awaiting | provisional | declared
     updated_at: str | None
     votes: dict[str, int] | None         # None until the constituency has reported
+    publisher: str = ""
 
 
 @dataclass(frozen=True)
@@ -40,11 +45,22 @@ class Feed:
     last_result_at: str | None
     constituencies: dict[str, ConstituencyCount]
     withheld: list[str] = field(default_factory=list)      # constituencies whose published figures do not add up
+    publishers: tuple[tuple[str, str], ...] = ()           # (name, page) of who was read
+
+
+class Refused(RuntimeError):
+    """The site said no to this network."""
 
 
 def fetch(session: requests.Session | None = None) -> dict:
     """The raw file. The query value changes every 15 seconds, as the newspaper's own page asks for it, so a cache never serves an old count."""
+    global _refused_until
+    if time.time() < _refused_until:
+        raise Refused("The Standard refused this network; not asking again yet")
     response = (session or requests).get(FEED_URL, params={"v": int(time.time() // 15)}, headers=HEADERS, timeout=30)
+    if response.status_code in (401, 403, 429, 451):
+        _refused_until = time.time() + REFUSAL_PAUSE
+        raise Refused(f"The Standard answered {response.status_code}")
     response.raise_for_status()
     return response.json()
 
@@ -85,5 +101,6 @@ def parse(payload: dict, *, candidate_ids: set[str], constituency_ids: set[str])
                 withheld.append(key)
             elif total > 0:
                 votes = counted
-        out[key] = ConstituencyCount(key, registered, row.get("polling_centres"), status if votes else "awaiting", row.get("updated_at") if votes else None, votes)
-    return Feed(payload.get("generated_at"), payload.get("last_result_at"), out, sorted(withheld))
+        out[key] = ConstituencyCount(key, registered, row.get("polling_centres"), status if votes else "awaiting", row.get("updated_at") if votes else None, votes,
+                                     PUBLISHER[0])
+    return Feed(payload.get("generated_at"), payload.get("last_result_at"), out, sorted(withheld), (PUBLISHER,))
