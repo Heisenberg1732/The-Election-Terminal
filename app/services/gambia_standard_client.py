@@ -6,7 +6,8 @@ Real county-equivalent data: yes -- the feed is by constituency, and the constit
 
 The site's robots.txt allows this path (it disallows /api/, which is never used). Requests carry a generic client name only. The candidate photos in the feed
 are the newspaper's own and are not used. The site refuses (403) some networks, the live site's server among them: a refusal is accepted, not worked around
--- it is not asked again for REFUSAL_PAUSE, and the count comes from the second source (app/services/gambia_alkamba_client.py).
+-- the server does not ask again for REFUSAL_PAUSE. It reads the second source (app/services/gambia_alkamba_client.py) and, on the owner's instruction, a copy
+of this file carried to it from the owner's laptop (app/services/gambia_relay.py).
 """
 from __future__ import annotations
 
