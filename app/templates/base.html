@@ -57,7 +57,13 @@
   {% set site_url = "https://theelectionterminal.com" %}
   {% set site_description = "Interactive election maps and results from the United States and around the world. Follow Senate, House and governor races county by county, explore elections in dozens of countries, and dig into polls, pollster grades, early voting and swing maps." %}
   <meta name="description" content="{{ site_description }}">
+  {% if request.url.path == "/" and request.url.query %}
+  <!-- The home page with something after "?" is a view inside the app, not a page of its own: search engines are asked to leave it out (one such address
+       had appeared in Google titled with the drawing tools' button names). -->
+  <meta name="robots" content="noindex, follow">
+  {% else %}
   <link rel="canonical" href="{{ site_url }}{{ request.url.path }}">
+  {% endif %}
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="The Election Terminal">
   <meta property="og:title" content="{{ self.title() }}">
