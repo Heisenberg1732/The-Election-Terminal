@@ -230,6 +230,10 @@ requirements.txt
 
 ## Multi-Country Expansion — the US Map is the Reference Standard
 
+**Adding or copying a presidential or parliamentary election**: use the `presidential-election` / `parliamentary-election` skills (`~/.claude/skills/`), copy a named
+existing election, and before calling it done answer every line of `python scripts/election_parity.py NEW ISO3 "Name" --like REF ISO3 "Name"` and compare the
+pictures from `python scripts/election_view_check.py ISO3 --like ISO3 --out WORK`.
+
 This project now covers more than the US (e.g. Peru's regional/department-level
 results are already wired into the world map landing screen). **The US map's
 existing build is the baseline every other country's map is expected to match** —
