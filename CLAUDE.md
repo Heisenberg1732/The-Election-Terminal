@@ -263,6 +263,11 @@ standard as the US implementation:
 - **One count-progress block for every election, the U.S. included**: the green bar, then `X% Expected Vote In`, then under it `N Votes Estimated Remaining` (`0` once final; omitted, never
   invented, when the source gives no figure). U.S. panels draw it with `expectedVoteInHtml` in `map_app.js`; every other map is normalized by `declutter.js`, which also adds the bar where a map
   had none. 2027 elections are excluded from the bar.
+- **Certified elections show no count progress** (owner, 2026-12-04): once an election's results are certified, its maps have no "Votes Left" shading and no progress bar / "X% Expected Vote In" /
+  votes-remaining lines, hover boxes included (`static/js/certified_results.js`; a block saying its own area is under 99.5% counted is still shown, so partial figures never look complete).
+  Certification is a fact, never assumed from time passed: hand-checked rows in `ingestion/certified_elections.json`, plus what `app/services/certification.py` finds -- every election is looked up
+  30 days after it and then daily until found (Global Election Index; `data/certification_status.json`; a builder that reads an official declaration calls `record_certification`).
+  A new country map names its election in `COUNTRY_ELECTIONS` (a test fails otherwise); when certified figures differ from election night's, load them.
 - **Local result cards use the U.S. county layout for every election**: portrait
   and full name/party, votes and share on the next line, the existing map-color
   vote bar, then source reporting/remaining-vote information. The shared

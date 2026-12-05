@@ -12155,7 +12155,12 @@ function serbiaPresidentView() {
     office: "PRESIDENT",
     status: d.status,
     electionDate: d.electionDate,
-    lists: r.lists || [],
+    // before polling day the candidates (approved by the commission, or only announced); during the count RIK's own numbered rows
+    lists: r.lists && r.lists.length ? r.lists : d.candidates || [],
+    ballotFinal: Boolean(d.ballotFinal),
+    finalListDate: d.finalListDate || null,
+    nominationDeadline: d.nominationDeadline || null,
+    unknownApproved: ((d.ballot && d.ballot.unknown) || []).length,
     previous: null,
     national: r.national || null,
     municipalities: r.municipalities || {},
@@ -12181,6 +12186,8 @@ function fetchSerbiaResults(force = false) {
     });
 }
 fetchSerbiaResults();
+// the presidential file too, so the world map's tooltip can name its date
+setTimeout(() => fetchSerbiaPresident().then(() => worldRecolor("SRB", serbiaWorldMapColor())).catch(() => {}), 0);
 function fetchSerbiaPresident(force = false) {
   if (serbiaPresidentData && !force) {
     serbiaApplyOffice();
@@ -12221,6 +12228,8 @@ function serbiaAssemblyDecided() {
 }
 function serbiaWorldMapColor() {
   if (!serbiaAssembly || Date.now() < serbiaElectionDayStart().getTime()) return STATUS_COLORS.UPCOMING;
+  const count = serbiaPresidentData && serbiaPresidentData.round && serbiaPresidentData.round.national;
+  if (count && count.stationsProcessed < count.stationsTotal) return MIXED_STATUS_WORLD_MAP_COLOR; // the presidential count is coming in
   return serbiaAssemblyDecided() ? PERU_ACCENT_GREEN : MIXED_STATUS_WORLD_MAP_COLOR;
 }
 function serbiaListByNumber(n) {
@@ -12231,6 +12240,7 @@ function serbiaListColor(n) {
   return (l && l.color) || NO_RESULT_COLOR;
 }
 function serbiaListLabel(l) {
+  if (l.partyShort) return `${l.short} (${l.partyShort})`; // a presidential candidate: the name, then what they stand for
   return l.leader ? `${l.leader} (${l.short})` : l.short;
 }
 function worldSerbiaTooltipHtml() {
@@ -12332,7 +12342,7 @@ function serbiaMunicipalityTooltipHtml(props) {
 }
 
 // One list's row, shared with Israel/New Zealand: photo, name, share, bar.
-function serbiaListRowHtml(l, votes, pct, { isLeader = false, note = "", extra = "", badgeText = "LEADING", badgeExtra = "", parliamentary = false } = {}) {
+function serbiaListRowHtml(l, votes, pct, { isLeader = false, note = l.partyShort ? l.party || "" : "", extra = "", badgeText = "LEADING", badgeExtra = "", parliamentary = false } = {}) {
   const color = l.color || NO_RESULT_COLOR;
   const rgb = hexToRgb(color);
   const rowStyle = isLeader ? ` style="--winner-bg: rgba(${rgb.join(",")}, 0.15); --winner-border: rgba(${rgb.join(",")}, 0.55);"` : "";
@@ -12526,23 +12536,34 @@ function serbiaSummaryCounted(nat, live) {
   return live ? serbiaReportingHtml(nat) : countedBarHtml(0, "No votes counted yet");
 }
 
+// Before the count: who is on the ballot (the commission's own proclamations), then who has only announced.
+function serbiaBallotHtml(r) {
+  const approved = r.lists.filter((l) => l.ballot === "APPROVED");
+  const announced = r.lists.filter((l) => l.ballot !== "APPROVED");
+  const row = (l) => serbiaListRowHtml(l, null, null, { note: l.approvedOn ? `${l.party} · Approved ${formatRaceDate(l.approvedOn)}` : l.party || "" });
+  const group = (title, rows) => (rows.length ? `<h4>${title}</h4>${rows.map(row).join("")}` : "");
+  const notes = [];
+  if (!r.ballotFinal && r.finalListDate) notes.push(`Candidates have until ${formatRaceDate(r.nominationDeadline)} to file 10,000 signatures. The Election Commission publishes the final list by ${formatRaceDate(r.finalListDate)}.`);
+  if (r.unknownApproved) notes.push(`The Election Commission has approved ${r.unknownApproved} more candidate${r.unknownApproved === 1 ? "" : "s"} not yet added here.`);
+  if (!r.lists.length) return `<p class="hint">Candidates not proclaimed yet.</p>`;
+  return `<div class="serbia-ballot">${group("On the ballot", approved)}${group("Announced, not yet approved", announced)}</div>${notes.map((n) => `<p class="hint">${n}</p>`).join("")}`;
+}
+
 function renderSerbiaPresidentSummary() {
   const el = document.getElementById("serbia-candidate-list");
   if (!el || !serbiaResults) return;
   const r = serbiaResults;
   const nat = r.national;
   const live = serbiaIsLive();
-  const rows = r.lists.length ? serbiaSummaryRows(r.lists, nat || { lists: {} }, live) : "";
-  const candidates = rows
-    ? `<div class="candidate-list-scroll">${rows}</div>`
-    : `<p class="hint">Candidates not proclaimed yet.</p>`;
   el.innerHTML = `
     <h3>President of the Republic</h3>
+    <h4>Election day: ${formatRaceDate(r.electionDate)}</h4>
     ${live ? callStateBadgeHtml(nat.callCharacterization && nat.callCharacterization.state) : ""}
-    ${candidates}
+    ${live ? `<div class="candidate-list-scroll">${serbiaSummaryRows(r.lists, nat, live)}</div>` : serbiaBallotHtml(r)}
     ${serbiaSummaryCounted(nat, live)}
-    <div class="country-polling-block"><h3>Polling Average</h3><p class="hint">No public polling available yet.</p></div>
+    <div id="serbia-president-polling-block" class="country-polling-block"></div>
   `;
+  loadCountryPollingBlock("serbia-president-polling-block", "/api/serbia/polling/president", "/polls/serbia/president", "Polling Average", (c) => c.color || NO_RESULT_COLOR);
 }
 
 function renderSerbiaNationalSummary() {
@@ -12612,7 +12633,9 @@ function enterSerbiaFromWorld() {
 setInterval(() => {
   if (mode !== "country" || activeCountryMap !== "serbia") return;
   if (serbiaOffice === "PRESIDENT") {
+    const shown = JSON.stringify(serbiaPresidentData);
     fetchSerbiaPresident(true).then(() => {
+      if (JSON.stringify(serbiaPresidentData) === shown) return; // nothing new: leave the sidebar (and its polling) alone
       if (serbiaGeojson) renderSerbiaMunicipalities(serbiaGeojson);
       renderSerbiaNationalSummary();
     });
@@ -33673,6 +33696,7 @@ function loadCountryPollingBlock(targetId, apiUrl, viewMoreUrl, title, colorFor,
         <div class="poll-bar-list">${rows}</div>
         <div class="reporting">Average of ${data.n_polls} poll${data.n_polls === 1 ? "" : "s"} — latest field date ${formatRaceDate(data.latest_field_end_date)}.</div>
       `;
+      if (data.summary_note) el.appendChild(Object.assign(document.createElement("p"), { className: "hint", textContent: data.summary_note }));
     })
     .catch(() => {
       if (refresh && el.querySelector(".poll-bar-list")) return;          // a failed refresh never blanks what is already shown

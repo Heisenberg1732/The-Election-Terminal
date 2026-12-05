@@ -18,15 +18,21 @@ Wikipedia-template-sourced QUEBEC_PARTY_COLORS supplies those at render
 time (see Template:Canadian party colour/colour on English Wikipedia,
 section "QUEBEC", confirmed live 2026-10-06).
 
+Two ridings were recounted by the Court of Quebec after election night's tally; their certified figures (Elections Quebec's own releases) are in
+OFFICIAL_RECOUNTS and replace the feed's. `--apply-recounts` applies them to the file already built, without reading the feed again.
+
 Usage:
-  python -m ingestion.build_quebec_election_results
+  python -m ingestion.build_quebec_election_results [--apply-recounts]
 """
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
 
 import requests
+
+from ingestion.atomic_write import atomic_write_json
 
 RESULTS_URL = "https://donnees.electionsquebec.qc.ca/production/provincial/resultats/resultats.json"
 ELECTION_DATE = "2026-10-05"
@@ -45,6 +51,54 @@ EXPECTED_RIDING_COUNT = 127
 # Christine Fréchette, CAQ's 2026 ballot name after a 2026 leadership
 # change -- is the same real party that ran simply as "CAQ" in 2022).
 QUEBEC_2022_SEATS = {"ÉCF-CAQ": 90, "PLQ/QLP": 21, "QS": 11, "PQ": 3, "PCOQ": 0}
+
+
+# Judicial recounts, valid votes "following the judicial recount", from Elections Quebec's releases of 21 and 22 October 2026. Vachon changed hands.
+OFFICIAL_RECOUNTS = {
+    "Vachon": {
+        "source": "https://www.quebec.ca/en/news/actualites/detail/2026-provincial-elections-results-of-the-judicial-recount-in-the-electoral-division-of-vachon-72768",
+        "votes": {"Stephan Fogaing": 10023, "Affine Lwalalika": 10020, "Ian Lafrenière": 7607, "Martine Boucher": 4721, "Magdouda Oudjit": 3800, "Martine Lajoie": 260},
+    },
+    "Champlain": {
+        "source": "https://www.quebec.ca/nouvelles/actualites/details/elections-provinciales-de-2026-resultat-du-depouillement-judiciaire-dans-la-circonscription-de-champlain-72778",
+        "votes": {"Adriana Szalontai": 12690, "René Branchaud": 12504, "Marie-Eve Myrand": 7395, "Annie Pronovost": 6511, "Katherine Heckersbruch": 2906,
+                  "Martine Ouellet": 979, "Lionel Bonhomet": 221, "Christine Dion": 151},
+    },
+}
+
+
+def apply_recounts(data: dict) -> dict:
+    """Puts the recounted ridings' certified figures into `data` and moves the province-wide votes and seats by the difference. Safe to run twice.
+    A riding whose candidates are not exactly the release's is left alone and reported: a figure never lands on the wrong person."""
+    parties = {p["party"]: p for p in data["nationalParties"]}
+    for name, recount in OFFICIAL_RECOUNTS.items():
+        riding = next((r for r in data["ridings"].values() if r["name"] == name), None)
+        if riding is None or {c["name"] for c in riding["candidates"]} != set(recount["votes"]):
+            raise RuntimeError(f"{name}: the file's candidates do not match the recount release")
+        won_before = riding["leadingParty"]
+        total = sum(recount["votes"].values())
+        for cand in riding["candidates"]:
+            votes = recount["votes"][cand["name"]]
+            parties[cand["party"]]["votes"] += votes - cand["votes"]
+            cand["votes"], cand["votePct"] = votes, round(votes / total * 100, 2)
+        riding["candidates"].sort(key=lambda c: -c["votes"])
+        first, second = riding["candidates"][0], riding["candidates"][1]
+        riding.update(leadingCandidate=first["name"], leadingParty=first["party"], margin=round(first["votePct"] - second["votePct"], 2),
+                      totalValidVotes=total, isFinal=True, recountSource=recount["source"])
+        if first["party"] != won_before:
+            for code, step in ((won_before, -1), (first["party"], 1)):
+                parties[code]["seats"] += step
+                if parties[code]["seatChange"] is not None:
+                    parties[code]["seatChange"] += step
+    valid = sum(p["votes"] for p in data["nationalParties"])
+    for p in data["nationalParties"]:
+        p["votePct"] = round(p["votes"] / valid * 100, 2)
+    return data
+
+
+def apply_to_file() -> None:
+    atomic_write_json(OUT_PATH, apply_recounts(json.loads(OUT_PATH.read_text(encoding="utf-8"))))
+    print(f"Applied the judicial recounts to {OUT_PATH.name}")
 
 
 def build_and_write_all() -> None:
@@ -123,10 +177,9 @@ def build_and_write_all() -> None:
     }
 
     STATIC_DATA_DIR.mkdir(parents=True, exist_ok=True)
-    with open(OUT_PATH, "w", encoding="utf-8") as f:
-        json.dump(results_json, f, ensure_ascii=False)
+    atomic_write_json(OUT_PATH, apply_recounts(results_json))
     print(f"Wrote {OUT_PATH} ({len(ridings_out)} ridings)")
 
 
 if __name__ == "__main__":
-    build_and_write_all()
+    apply_to_file() if "--apply-recounts" in sys.argv else build_and_write_all()

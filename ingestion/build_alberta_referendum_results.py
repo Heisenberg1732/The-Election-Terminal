@@ -17,6 +17,7 @@ A finalized file (`"finalized": true`, written by --finalize) is never refreshed
 
 Usage:
   python -m ingestion.build_alberta_referendum_results             # refresh unless finalized
+  python -m ingestion.build_alberta_referendum_results --certified # replace a frozen file with the official results
   python -m ingestion.build_alberta_referendum_results --finalize  # one last fetch, then freeze the file as the final result
 """
 from __future__ import annotations
@@ -107,6 +108,44 @@ def finalize(data: dict) -> dict:
     return data
 
 
+CERTIFIED_NOTE = ("Held October 19, 2026. Official results published by Elections Alberta (29 October, updated 6 November). The 5 non-constitutional questions are non-binding on "
+                  "the government. Question 10 asks Albertans to choose between remaining a province of Canada and having the government begin the legal process toward a binding "
+                  "separation referendum; its results are listed as Remain and Referendum, not Yes and No.")
+
+
+def apply_certified(data: dict, official: dict[int, client.QuestionResult | None]) -> dict:
+    """Every question replaced by Elections Alberta's official result (officialresults.elections.ab.ca). All ten questions must be there, each with all 87 electoral
+    divisions adding up to the page's own total: anything less leaves nothing changed."""
+    for q in data["questions"]:
+        result = official.get(q["number"])
+        if result is None or len(result.divisions) != 87 or (sum(d.yes for d in result.divisions), sum(d.no for d in result.divisions)) != (result.yes, result.no):
+            raise RuntimeError(f"Question {q['number']}: no complete official result")
+    for q in data["questions"]:
+        before = q.get("results") or {}
+        fresh = result_json(official[q["number"]])
+        fresh["official"] = True      # the official results site; its pages do not repeat the word
+        # every voting area is in the official count; the number of areas is the one the unofficial feed listed
+        for key, division in fresh["divisions"].items():
+            total = ((before.get("divisions") or {}).get(key) or {}).get("totalPolls")
+            division["pollsReporting"] = division["totalPolls"] = total
+        fresh["pollsReporting"] = fresh["totalPolls"] = before.get("totalPolls")
+        if before.get("options"):
+            fresh["options"] = before["options"]
+        q["results"] = fresh
+    data.update(status="COMPLETE", finalized=True, note=CERTIFIED_NOTE, pollsReporting=data.get("totalPolls"), resultsSourceUrl=client.BASE_URL,
+                resultsAsOf=datetime.now(timezone.utc).isoformat(timespec="seconds"))
+    return data
+
+
+def certify() -> bool:
+    with open(PATH, encoding="utf-8") as f:
+        data = json.load(f)
+    session = requests.Session()
+    atomic_write_json(PATH, apply_certified(data, {q["number"]: client.fetch_question(q["number"], session) for q in data["questions"]}))
+    print("Wrote Elections Alberta's official referendum results")
+    return True
+
+
 def main(finalize_now: bool = False) -> bool:
     """Write the file with whatever results exist: the official pages first (once published, October 29), otherwise Elections Alberta's
     unofficial results site. Returns whether any question had results. With finalize_now, freezes the file afterwards (see finalize)."""
@@ -149,4 +188,4 @@ def main(finalize_now: bool = False) -> bool:
 if __name__ == "__main__":
     import sys
 
-    main(finalize_now="--finalize" in sys.argv)
+    certify() if "--certified" in sys.argv else main(finalize_now="--finalize" in sys.argv)

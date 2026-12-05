@@ -23,6 +23,7 @@ result (each riding's leader becomes its winner) without waiting for the final c
 Usage:
   python -m ingestion.build_bc_live_results             # refresh unless finalized
   python -m ingestion.build_bc_live_results --finalize  # one last fetch, then freeze the file as the final result
+  python -m ingestion.build_bc_live_results --certified # replace a frozen file with Elections BC's completed final count and the judicial recounts
 """
 from __future__ import annotations
 
@@ -129,7 +130,7 @@ def build_results(page: client.BcPage, source_url: str, baseline: dict) -> dict:
         "asOf": page.as_of,
         "pctBoxesReporting": page.pct_boxes_reporting,
         "turnoutPct": page.turnout_pct,
-        "totalValidVotes": page.total_valid_votes,
+        "totalValidVotes": page.total_valid_votes if page.total_valid_votes is not None else sum(r["totalValidVotes"] for r in ridings_out.values()),
         "registeredVoters": page.registered_voters,
         "stages": {"initialCount": page.initial_count, "finalCount": page.final_count},
         "ridingsReporting": len(ridings_out),
@@ -138,6 +139,46 @@ def build_results(page: client.BcPage, source_url: str, baseline: dict) -> dict:
         "seatsWithChange": seats_with_change,
         "ridings": ridings_out,
     }
+
+
+# The two ridings the Supreme Court of British Columbia recounted after the final count (Elections BC, "Ladysmith-Oceanside and Kelowna Centre Judicial Recounts
+# Complete", November 2026). The results page itself still shows the pre-recount figures.
+RECOUNT_SOURCE = "https://elections.bc.ca/news/ladysmith-oceanside-and-kelowna-centre-judicial-recounts-complete"
+OFFICIAL_RECOUNTS = {
+    "Ladysmith-Oceanside": {"Stephanie Higginson": 14352, "Kris McNichol": 14305, "Charlene Smylie": 3617},
+    "Kelowna Centre": {"Bill Desrosiers": 938, "Kristina Loewen": 11690, "Loyal Wooldridge": 11644},
+}
+CERTIFIED_NOTE = ("Held October 24, 2026. Elections BC's completed final count ({as_of}), with the judicial recounts of Kelowna Centre and Ladysmith-Oceanside.")
+
+
+def apply_recounts(data: dict) -> dict:
+    """Puts the recounted ridings' figures into `data`. A riding whose candidates are not exactly the announcement's is an error: a figure never lands on the wrong person."""
+    for name, votes in OFFICIAL_RECOUNTS.items():
+        riding = next((r for r in data["ridings"].values() if r["name"] == name), None)
+        if riding is None or {c["name"] for c in riding["candidates"]} != set(votes):
+            raise RuntimeError(f"{name}: the page's candidates do not match the recount announcement")
+        if riding["leadingCandidate"] != max(votes, key=votes.get):
+            raise RuntimeError(f"{name}: the recount's winner differs from the final count's; check the seat totals by hand")
+        previous_total = riding["totalValidVotes"]
+        total = sum(votes.values())
+        for cand in riding["candidates"]:
+            cand["votes"], cand["votePct"] = votes[cand["name"]], round(votes[cand["name"]] / total * 100, 2)
+        riding["candidates"].sort(key=lambda c: -c["votes"])
+        riding.update(totalValidVotes=total, margin=round(riding["candidates"][0]["votePct"] - riding["candidates"][1]["votePct"], 2), recountSource=RECOUNT_SOURCE)
+        data["totalValidVotes"] += total - previous_total
+    return data
+
+
+def certify(data: dict) -> dict:
+    """The completed final count plus the recounts, frozen. Refuses anything short of a complete final count."""
+    if not data["isFinal"]:
+        raise RuntimeError("Elections BC's final count is not complete on this page")
+    apply_recounts(data)
+    for riding in data["ridings"].values():
+        riding["pctReporting"] = 100.0      # the final count is complete in every electoral district; its page lists no ballot-box progress
+    data["finalized"] = True
+    data["finalNote"] = CERTIFIED_NOTE.format(as_of=data.get("asOf"))
+    return data
 
 
 FINAL_NOTE = ("Held October 24, 2026. These are the final results as recorded by this app: Elections BC's initial count at {pct}% of ballot boxes, frozen as of {as_of}. "
@@ -156,17 +197,17 @@ def finalize(data: dict) -> dict:
     return data
 
 
-def main(finalize_now: bool = False) -> bool:
+def main(finalize_now: bool = False, certified: bool = False) -> bool:
     """Fetch and write the live results. Returns False if there is nothing to
     write yet (no results page found, or no riding rows on it) or the file is finalized."""
-    if OUT_PATH.exists():
+    if OUT_PATH.exists() and not certified:
         try:
             if json.loads(OUT_PATH.read_text(encoding="utf-8")).get("finalized"):
                 print("BC results are finalized; leaving the file as it is")
                 return False
         except (OSError, ValueError):
             pass
-    url = client.discover_candidate_url()
+    url = json.loads(OUT_PATH.read_text(encoding="utf-8"))["sourceUrl"] if certified else client.discover_candidate_url()
     if not url:
         print("No 2026 Elections BC results page found yet")
         return False
@@ -175,7 +216,9 @@ def main(finalize_now: bool = False) -> bool:
         print(f"Results page {url} has no riding rows yet")
         return False
     data = build_results(page, url, load_baseline())
-    if finalize_now:
+    if certified:
+        certify(data)
+    elif finalize_now:
         finalize(data)
     atomic_write_json(OUT_PATH, data)
     print(f"Wrote {OUT_PATH.name} ({data['ridingsReporting']} ridings, seats={data['seats']}, as of {data['asOf']})")
@@ -183,4 +226,4 @@ def main(finalize_now: bool = False) -> bool:
 
 
 if __name__ == "__main__":
-    main(finalize_now="--finalize" in sys.argv)
+    main(finalize_now="--finalize" in sys.argv, certified="--certified" in sys.argv)

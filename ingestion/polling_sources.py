@@ -81,6 +81,8 @@ SOURCES: tuple[PollingSource, ...] = (
                   _titles("app.services.israel_polling_client", "PAGE_TITLE"), ("israel_polls.json",), ("/api/israel/polling",), (date(2026, 10, 27),)),
     PollingSource("serbia", "SRB", "Serbia -- parliamentary election", "list vote share", "ingestion.build_serbia_polls:main",
                   _titles("app.services.serbia_polling_client", "PAGE_TITLE"), ("serbia_polls.json",), ("/api/serbia/polling",), (date(2026, 10, 25),)),
+    PollingSource("serbia_president", "SRB", "Serbia -- presidential election", "first-round candidate vote share", "ingestion.build_serbia_presidential_polls:main",
+                  _titles("app.services.serbia_presidential_polling_client", "PAGE_TITLE"), ("serbia_presidential_polls.json",), ("/api/serbia/polling/president",), (date(2026, 12, 27),)),
     PollingSource("spain", "ESP", "Spain -- general election", "party vote share", "ingestion.build_spain_polls:main",
                   _titles("app.services.spain_polling_client", "PAGE_TITLE"), ("spain_polls.json",), ("/api/spain/polling",), (date(2026, 11, 29),)),
     PollingSource("bulgaria", "BGR", "Bulgaria -- presidential election", "first-round candidate head-to-head table", "ingestion.build_bulgaria_president:main",

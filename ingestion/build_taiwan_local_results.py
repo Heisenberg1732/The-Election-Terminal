@@ -8,7 +8,8 @@ Sources, all read live:
   - 2022, for the change in each party's mayoralties: the Commission's election database (db.cec.gov.tw), the 26 November 2022 races and Chiayi City's re-run on 18 December 2022.
   - Party leaders: each party's Wikipedia infobox.
 
-The count is complete (every polling station is in the sheets); certification by the Commission was still to come when this was written, and recounts can change figures -- run again then.
+The count is complete (every polling station is in the sheets). The Commission announced the official winners on 4 December 2026; a court recount of Yunlin County's race (173 votes) can
+still change figures -- run again then.
 There is no live feed to poll: this is a finished count. The sheets' township and city-district rows go to app/static/data/taiwan_township_results.json (the map's second level), each
 matched to its boundary by county and Chinese name.
 
@@ -225,7 +226,7 @@ def build(sheets: dict, tables: dict, previous: dict, party_leaders: dict, count
         raise ValueError("The mayoralties do not add up to 22")
     return {
         "meta": {"election": "Taiwan local elections: mayors and county magistrates", "electionDate": "2026-11-28", "status": "COUNTED",
-                 "note": "Every polling station is counted; the Central Election Commission's certification was still to come when these figures were read.",
+                 "note": "Every polling station is counted. The Central Election Commission announced the official winners on 4 December 2026; a court recount of Yunlin County's race (173 votes) can still change figures.",
                  "sources": [SITE, DOWNLOAD, f"{DATABASE}/list/ELC_C2.json", "https://en.wikipedia.org/wiki/" + PAGE.replace(" ", "_")], "fetchedAt": fetched},
         "totalSeats": 22, "votes": total, "pctCounted": 100, "votesLeft": 0,
         "parties": sorted(parties.values(), key=lambda p: (-p["seats"], -p["votes"])), "counties": counties,

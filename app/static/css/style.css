@@ -4782,6 +4782,8 @@ body.canada-2027-mode #nav-dropdown-canada-election a[data-canada-map-type="REFE
    candidate's percentage. Nothing here changes layout (the label is absolutely positioned and ignores pointer events); reduced motion turns every movement off. */
 .candidate-row-bar-fill,
 .reporting-bar-fill { transition: width 800ms ease-out; }
+/* A certified election's count-progress blocks and its Votes Left shading button (certified_results.js). */
+.certified-hide { display: none !important; }
 .candidate-row.lrm-host, .candidate-row-full.lrm-host { position: relative; }
 .lrm-badge {
   position: absolute; right: 0; top: -0.55rem; z-index: 2; pointer-events: none;
