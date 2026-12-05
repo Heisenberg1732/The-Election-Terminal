@@ -7,6 +7,7 @@ import pytest
 from app.services import gambia_alkamba_client as alkamba
 from app.services import gambia_relay as relay
 from app.services import gambia_standard_client as standard
+from app.services import polymarket_service as polymarket
 from app.services.gambia_presidential_updater import next_wait
 from ingestion import build_gambia_presidential_results as build
 from ingestion.build_gambia_baseline_2021 import AREA_OF
@@ -100,6 +101,24 @@ def test_a_lead_nobody_can_overtake_wins(tmp_path):
     reported = sorted(AREA_OF)[:45]
     national = built(payload(reported=reported, leader=("adama-barrow", 9_000), second=("ousainu-darboe", 1_000)), tmp_path)["national"]
     assert national["winner"] == {"candidate": "adama-barrow", "basis": "unreachable"} and national["callCharacterization"] is None
+
+
+def test_the_polls_page_odds_list_only_open_markets_of_candidates_on_the_ballot(monkeypatch):
+    def market(title, yes, closed=False):
+        return {"groupItemTitle": title, "outcomes": '["Yes", "No"]', "outcomePrices": f'["{yes}", "{1 - yes}"]', "volumeNum": 10, "closed": closed}
+
+    event = {"markets": [market("Ousainou Darboe", 0.4), market("Adama Barrow", 0.5), market("Mama Kandeh", 0.01), market("Talib Ahmed Bensouda", 0.02, closed=True)]}
+
+    class Response:
+        def raise_for_status(self):
+            pass
+
+        def json(self):
+            return event
+
+    monkeypatch.setattr(polymarket.httpx, "get", lambda *a, **k: Response())
+    odds = polymarket.fetch_gambia_odds()["odds"]
+    assert [(o["candidate_name"], o["probability"]) for o in odds] == [("Adama Barrow", 0.5), ("Ousainou Darboe", 0.4)]
 
 
 def test_all_declared_is_final(tmp_path):

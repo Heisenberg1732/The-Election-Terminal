@@ -29,6 +29,11 @@ def button(page, text):
     return page.locator("button:visible, a:visible", has_text=text)
 
 
+def serve(body: bytes):
+    """A route handler with one parameter: Playwright hands a second one (the request) to any handler that can take it, which would replace a default."""
+    return lambda route: route.fulfill(status=200, content_type="application/json", body=body)
+
+
 def run(browser, base: str, iso3: str, out: Path, fakes: dict[str, bytes], office: str | None = None) -> list[str]:
     errors: list[str] = []
 
@@ -38,7 +43,7 @@ def run(browser, base: str, iso3: str, out: Path, fakes: dict[str, bytes], offic
         page.on("pageerror", lambda e: errors.append(str(e)))
         page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
         for name, body in fakes.items():
-            page.route(f"**/{name}*", lambda route, body=body: route.fulfill(status=200, content_type="application/json", body=body))
+            page.route(f"**/{name}*", serve(body))
         page.goto(f"{base}/?country={iso3}", wait_until="domcontentloaded")
         page.wait_for_function(f"({PATHS})().length > 0", timeout=90000)
         page.wait_for_timeout(3500)

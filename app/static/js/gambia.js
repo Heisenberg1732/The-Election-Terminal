@@ -1,5 +1,6 @@
 // The Gambia: the presidential election of 5 December 2026, one round, most votes wins (ingestion/build_gambia_presidential_results.py: the constituency
-// declarations as The Standard and The Alkamba Times publish them, and the Electoral Commission's own 2021 sheet). The national map shades each of the seven administrative
+// declarations as The Standard and The Alkamba Times publish them, and the Electoral Commission's own 2021 sheet). Built like Brazil's presidential map: the same rows,
+// ballots, hover boxes and single / multiple selection. The national map shades each of the seven administrative
 // areas by who leads it (Candidate Strength / Flat / Votes Left), with Greater Banjul repeated larger in an inset box. Clicking an area opens its
 // constituencies: the area's own result takes the right sidebar and a clicked constituency's goes to the left card.
 // Loaded after map_app.js, whose layers, helpers and shared election panels it uses.
@@ -68,11 +69,11 @@ function gambiaStatusText() {
   return "Awaiting the first constituency declaration. Polls have closed.";
 }
 
-// [{candidate, votes, pct}] with votes, most first.
+// [{candidate, votes, pct}] for the whole ballot of a place with a count, most first.
 function gambiaRanked(unit) {
   if (!unit || !unit.votes || !unit.total) return [];
   return Object.entries(unit.votes).map(([id, votes]) => ({ candidate: gambiaCandidate(id), votes, pct: (100 * votes) / unit.total }))
-    .filter((e) => e.candidate && e.votes > 0).sort((a, b) => b.votes - a.votes);
+    .filter((e) => e.candidate).sort((a, b) => b.votes - a.votes);
 }
 // A constituency's estimated votes still to come, as the builder worked it out: 0 once whole, null before anything anywhere is in.
 function gambiaConstituencyVotesLeft(c) {
@@ -111,30 +112,22 @@ function gambiaKeyCandidates() {
 function gambiaCandidateLabel(c) {
   return `${c.name} (${c.partyShort})`;
 }
-function gambiaWinnerBadge(color, text = "WINNER") {
-  return ` <span class="badge badge-winner" style="background:${color};color:${contrastTextColor(hexToRgb(color))}">${text}</span>`;
+function gambiaWinnerBadge(color) {
+  return `<span class="badge badge-winner" style="background:${color};color:${contrastTextColor(hexToRgb(color))}">WINNER</span>`;
 }
-function gambiaRowHtml(c, votes, pct, { badge = "", highlight = false, extra = "", note = null } = {}) {
+// One row, the same markup as Brazil's (brazilResultRowHtml): portrait, name (party), votes and share, the bar in the candidate's colour; only a winner is highlighted.
+function gambiaRowHtml(c, votes, pct, { won = false, margin = "" } = {}) {
   const rgb = hexToRgb(c.color);
-  return countryPartyRowHtml({
-    color: c.color, photoHtml: partyColorPhotoHtml(c.photo, c.color), label: escapeHtmlAttr(gambiaCandidateLabel(c)), badge,
-    rightText: votes == null ? "" : `${pct.toFixed(2)}% — ${votes.toLocaleString("en-US")}`,
-    note: note ?? escapeHtmlAttr(`${c.party || ""}${c.incumbent ? " · Incumbent" : ""}`),
-    share: pct == null ? null : pct / 100,
-    rowClass: highlight ? " winner" : "",
-    rowStyle: highlight ? ` style="--winner-bg: rgba(${rgb.join(",")}, 0.15); --winner-border: rgba(${rgb.join(",")}, 0.55);"` : "",
-    extra,
-  });
+  const incumbent = c.incumbent ? '<span class="badge badge-incumbent">INC</span>' : "";
+  const highlight = won ? ` style="--winner-bg: rgba(${rgb.join(", ")}, 0.15); --winner-border: rgba(${rgb.join(", ")}, 0.55);"` : "";
+  const figures = votes == null ? "—" : `${votes.toLocaleString("en-US")} — ${pct.toFixed(2)}%`;
+  return `<div class="candidate-row${won ? " winner" : ""}"${highlight} data-bar-color="${c.color}"><span>${partyColorPhotoHtml(c.photo, c.color)}${escapeHtmlAttr(gambiaCandidateLabel(c))}${incumbent}${won ? gambiaWinnerBadge(c.color) : ""}</span><span>${figures}</span>${margin}</div>`;
 }
-// A unit's candidates, the leader carrying the "Leads by" margin. `winner` marks the national winner; without one the row in front is "leading" only nationally.
-function gambiaResultRowsHtml(unit, { winner = null, leadingBadge = false } = {}) {
+// A unit's whole ballot, the leader carrying the "Leads by" margin. `winner` marks the national winner.
+function gambiaResultRowsHtml(unit, { winner = null } = {}) {
   const ranked = gambiaRanked(unit);
   const margin = leadMarginHtml(ranked.map((e) => e.votes));
-  return ranked.map((e, i) => {
-    const won = winner === e.candidate.id;
-    const badge = won ? gambiaWinnerBadge(e.candidate.color) : !winner && leadingBadge && i === 0 ? gambiaWinnerBadge(e.candidate.color, "LEADING") : "";
-    return gambiaRowHtml(e.candidate, e.votes, e.pct, { badge, highlight: winner ? won : i === 0, extra: i === 0 ? margin : "" });
-  }).join("");
+  return ranked.map((e, i) => gambiaRowHtml(e.candidate, e.votes, e.pct, { won: winner === e.candidate.id, margin: i === 0 ? margin : "" })).join("");
 }
 function gambiaBallotRowsHtml() {
   return gambiaResults.candidates.map((c) => gambiaRowHtml(c, null, null)).join("");
@@ -145,7 +138,7 @@ function gambiaPreviousHtml(record) {
   if (!record || !record.total) return "";
   const rows = Object.entries(record.votes).sort((a, b) => b[1] - a[1]).filter(([, votes]) => votes > 0).map(([id, votes]) => {
     const c = previous.candidates.find((p) => p.id === id);
-    return gambiaRowHtml({ ...c, party: "" }, votes, (100 * votes) / record.total, { note: "" });
+    return gambiaRowHtml(c, votes, (100 * votes) / record.total);
   }).join("");
   return `<div class="gambia-previous"><div class="gambia-office">${escapeHtmlAttr(previous.label)} presidential result</div>${rows}</div>`;
 }
@@ -154,7 +147,7 @@ function gambiaReportedLine(unit) {
   return `<div class="gambia-office">${unit.reporting} of ${unit.constituencies} constituencies reporting${partial}</div>`;
 }
 function gambiaCountHtml(unit) {
-  if (!unit.reporting) return countedBarHtml(0, "No votes counted yet");
+  if (!unit.reporting) return countedBarHtml(0, `No votes counted yet — Election Day: ${formatRaceDate(gambiaResults.electionDate)}`);
   return expectedVoteInHtml(unit.expectedFraction, unit.votesLeft) + gambiaReportedLine(unit);
 }
 
@@ -173,7 +166,7 @@ function gambiaUnitTooltipHtml(name, subtitle, unit, { fraction, left, footer = 
   const rest = ranked.length - 3;
   const margin = ranked.length > 1
     ? `<div class="tooltip-margin">Margin: ${(ranked[0].pct - ranked[1].pct).toFixed(2)} pts</div><div class="tooltip-margin">Leads by ${(ranked[0].votes - ranked[1].votes).toLocaleString("en-US")} votes</div>` : "";
-  return `${head}${rows}${rest > 0 ? `<div class="tooltip-more">+${rest} more</div>` : ""}${margin}`
+  return `${head}${rows}${rest > 0 ? `<div class="tooltip-more">+${rest} more candidate(s)</div>` : ""}${margin}`
     + (left == null ? "" : `<div class="tooltip-votes-left">~${left.toLocaleString("en-US")} votes left</div>`)
     + `${reportingBarHtml(fraction, { tooltip: true })}<div class="tooltip-reporting">${Math.floor(fraction * 1000 + 1e-9) / 10}% Expected Vote In</div>${footer}`;
 }
@@ -204,8 +197,8 @@ function renderGambiaSummary() {
   if (!el || !gambiaResults) return;
   const nat = gambiaResults.national;
   const live = gambiaIsLive();
-  const rows = live ? gambiaResultRowsHtml(nat, { winner: gambiaWinner(), leadingBadge: true }) : gambiaBallotRowsHtml();
-  el.innerHTML = `<h3>President of The Gambia</h3><h4>Election day: ${formatRaceDate(gambiaResults.electionDate)}</h4>`
+  const rows = live ? gambiaResultRowsHtml(nat, { winner: gambiaWinner() }) : gambiaBallotRowsHtml();
+  el.innerHTML = `<h3>Nationwide Results</h3>`
     + (live ? callStateBadgeHtml(nat.callCharacterization && nat.callCharacterization.state) : `<p class="hint">${escapeHtmlAttr(gambiaStatusText())}</p>`)
     + `<div class="candidate-list-scroll">${rows}</div>${gambiaCountHtml(nat)}`
     + `<p class="hint">${escapeHtmlAttr(gambiaResults.source)}.</p>`
@@ -223,7 +216,7 @@ function renderGambiaAreaSummary() {
   if (!el || !area) return;
   const body = area.reporting
     ? `<div class="candidate-list-scroll">${gambiaResultRowsHtml(area)}</div>${gambiaCountHtml(area)}`
-    : `<p class="hint">${escapeHtmlAttr(gambiaPollsClosed() ? "No constituency in this area has declared yet." : gambiaStatusText())}</p>`
+    : `<p class="hint">${escapeHtmlAttr(gambiaPollsClosed() ? "No results declared in this area yet." : gambiaStatusText())}</p>`
       + `<div class="candidate-list-scroll">${gambiaBallotRowsHtml()}${gambiaPreviousHtml(gambiaResults.previous.areas[gambiaAreaId])}</div>${gambiaCountHtml(area)}`;
   el.innerHTML = `<h3>${escapeHtmlAttr(gambiaAreaHeading(gambiaAreaId))}</h3><div class="gambia-office">President · ${area.registered.toLocaleString("en-US")} registered voters</div>${body}`;
 }
@@ -237,17 +230,18 @@ function showGambiaConstituencyDetail(id) {
   const centres = c.pollingCentres ? ` · ${c.pollingCentres} polling centre${c.pollingCentres === 1 ? "" : "s"}` : "";
   const body = c.votes
     ? `<div class="candidate-list-scroll">${gambiaResultRowsHtml(c)}</div>${expectedVoteInHtml(c.fraction, c.votesLeft)}<div class="gambia-office">${escapeHtmlAttr(gambiaConstituencyStateText(c))}</div>`
-    : `<p class="hint">${escapeHtmlAttr(gambiaPollsClosed() ? "No result has been declared here yet." : gambiaStatusText())}</p>`
+    : `<p class="hint">${escapeHtmlAttr(gambiaPollsClosed() ? "No results declared here yet." : gambiaStatusText())}</p>`
       + `<div class="candidate-list-scroll">${gambiaPreviousHtml(gambiaResults.previous.constituencies[id])}</div>`;
   el.innerHTML = `<h4>${escapeHtmlAttr(c.name)}</h4><div class="gambia-office">${c.registered.toLocaleString("en-US")} registered voters${centres}</div>${body}`;
 }
-// Multiselect: the candidates' votes added up over the chosen constituencies.
+// Multiselect: the candidates' votes added up over the chosen areas (nationally) or constituencies (inside an area).
 function gambiaMultiselectHtml(selected) {
   const totals = {};
   selected.forEach((f) => Object.entries(f.properties.votes || {}).forEach(([id, votes]) => { totals[id] = (totals[id] || 0) + votes; }));
   const unit = { votes: totals, total: Object.values(totals).reduce((a, b) => a + b, 0) };
-  const title = `Combined Results — ${selected.length} ${selected.length === 1 ? "constituency" : "constituencies"}`;
-  const rows = unit.total ? gambiaResultRowsHtml(unit) : `<p class="hint">No result has been declared in the selection yet.</p>`;
+  const noun = countyNoun(null, { plural: selected.length !== 1 });
+  const title = `Combined Results — ${selected.length} ${noun}`;
+  const rows = unit.total ? gambiaResultRowsHtml(unit) : `<p class="hint">No results declared in the selection yet.</p>`;
   return `<div class="multiselect-results-card"><h4>${title}</h4><div class="candidate-list-scroll">${rows}</div></div>`;
 }
 
@@ -277,6 +271,20 @@ function gambiaFrame() {
   return { width, height };
 }
 
+// A map unit in the shape the shared multiselect reads.
+function gambiaAsCountyFeature(feature, unit) {
+  return {
+    properties: {
+      fips: feature.id, name: feature.properties.name, has_results: Boolean(unit?.total), votes: unit?.total ? unit.votes : null,
+      candidates: gambiaRanked(unit).map((e) => ({ name: e.candidate.name, party: e.candidate.partyShort, votes: e.votes, photo_url: e.candidate.photo })),
+    },
+  };
+}
+function selectGambiaArea(id) {
+  if (countySelectMode === "multi") toggleCountySelection(id);
+  else enterGambiaArea(id);
+}
+
 function renderGambiaAreas() {
   if (!gambiaAreaShapes || !gambiaResults || mode !== "country" || activeCountryMap !== "gambia") return;
   const { width, height } = gambiaFrame();
@@ -286,11 +294,14 @@ function renderGambiaAreas() {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   const specs = [bakedRegionSpec(GAMBIA_INSET.label, "gambia-area-path", features.filter((f) => GAMBIA_INSET.areas.includes(f.id)),
     (f) => gambiaUnitColor(gambiaResults.areas[f.id]), (f) => gambiaAreaTooltipHtml(f.id), (f) => enterGambiaArea(f.id))];
+  lastCountyFeatures = features.map((f) => gambiaAsCountyFeature(f, gambiaResults.areas[f.id]));
   const insets = bakedInsetLayout(width, height, pad, specs.map((s) => s.aspect));
   const projection = fitClearOfControls(d3.geoMercator(), [[Math.max(pad, GAMBIA_CITY_LABEL_ROOM), pad], [insets.mapRight, height - pad]], gambiaAreaShapes);
-  gambiaPaths(gambiaLayer, features, "gambia-area-path", (id) => gambiaUnitColor(gambiaResults.areas[id]), gambiaAreaTooltipHtml, enterGambiaArea)
+  gambiaPaths(gambiaLayer, features, "gambia-area-path", (id) => gambiaUnitColor(gambiaResults.areas[id]), gambiaAreaTooltipHtml, selectGambiaArea)
     .attr("d", d3.geoPath(projection));
   renderBakedInsets(gambiaLayer, insets.boxes, specs);
+  applySelectedCountyHighlight();
+  renderMultiselectSummary();
   citiesLayer.style("display", null);
   renderCities(GAMBIA_CITIES, projection);
 }
@@ -304,15 +315,7 @@ function renderGambiaConstituencies() {
   if (!gambiaConstituencyShapes || !gambiaResults || mode !== "country" || activeCountryMap !== "gambia" || gambiaView !== "area") return;
   const { width, height } = gambiaFrame();
   const features = gambiaConstituencyShapes.features.filter((f) => f.properties.area === gambiaAreaId);
-  lastCountyFeatures = features.map((f) => {
-    const c = gambiaResults.constituencies[f.id];
-    return {
-      properties: {
-        fips: f.id, name: f.properties.name, has_results: Boolean(c?.votes), votes: c?.votes || null,
-        candidates: gambiaRanked(c).map((e) => ({ name: e.candidate.name, party: e.candidate.partyShort, votes: e.votes, photo_url: e.candidate.photo })),
-      },
-    };
-  });
+  lastCountyFeatures = features.map((f) => gambiaAsCountyFeature(f, gambiaResults.constituencies[f.id]));
   gambiaConstituencyLayer.style("display", null);
   const pad = Math.min(width, height) * GAMBIA_DETAIL_PADDING_RATIO;
   const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], { type: "FeatureCollection", features });

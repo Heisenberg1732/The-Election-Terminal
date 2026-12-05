@@ -2910,14 +2910,14 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 /* Inside one county: its townships can be multiselected. */
 .app-layout.country-mode.taiwan-mode.taiwan-constituency-selected #county-select-mode-toggle { display: flex; }
 .app-layout.country-mode.taiwan-mode.taiwan-constituency-selected #county-select-mode-hotkeys { display: block; }
-/* The Gambia: the 2026 presidential election (static/js/gambia.js). Inside one area its constituencies can be multiselected. */
+/* The Gambia: the 2026 presidential election (static/js/gambia.js). Areas, and one area's constituencies, can be multiselected. */
 .app-layout.country-mode.gambia-mode #gambia-office-toggle { display: flex; }
 .app-layout.country-mode.gambia-mode.gambia-election-selected .color-mode-toggle { display: flex; }
 .app-layout.country-mode.gambia-mode.gambia-election-selected #color-mode-toggle [data-mode="VOTES_LEFT"] { display: inline-block; }
 .app-layout.country-mode.gambia-mode.gambia-election-selected #gambia-region-detail-panel { display: block; }
 .app-layout.country-mode.gambia-mode.gambia-election-selected #gambia-candidate-list { display: block; }
-.app-layout.country-mode.gambia-mode.gambia-constituency-selected #county-select-mode-toggle { display: flex; }
-.app-layout.country-mode.gambia-mode.gambia-constituency-selected #county-select-mode-hotkeys { display: block; }
+.app-layout.country-mode.gambia-mode.gambia-election-selected #county-select-mode-toggle { display: flex; }
+.app-layout.country-mode.gambia-mode.gambia-election-selected #county-select-mode-hotkeys { display: block; }
 .gambia-office { font-size: 0.75rem; color: #666; margin: -0.2rem 0 0.4rem; }
 .gambia-previous { margin-top: 0.6rem; }
 #gambia-region-detail .expected-votes-left { font-size: 0.75rem; color: #888; font-style: italic; margin-top: 0.15rem; }
@@ -3504,6 +3504,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .sweden-precinct-path.selected,
 .taiwan-township-path.selected,
 .gambia-constituency-path.selected,
+.gambia-area-path.selected,
 .nz-electorate-path.selected {
   stroke: #1a1a2e;
   stroke-width: 3.5px;
@@ -4072,8 +4073,8 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 #australia-candidate-list .candidate-row,
 #australia-region-detail .candidate-row,
 #spain-candidate-list .candidate-row,
-#serbia-candidate-list .candidate-row, #gambia-candidate-list .candidate-row,
-#serbia-region-detail .candidate-row, #gambia-region-detail .candidate-row,
+#serbia-candidate-list .candidate-row,
+#serbia-region-detail .candidate-row,
 #bulgaria-constituency-detail .candidate-row,
 #france-candidate-list .candidate-row,
 #slovenia-candidate-list .candidate-row,
@@ -4099,8 +4100,8 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 #spain-candidate-list .candidate-row > span:last-of-type,
 #australia-candidate-list .candidate-row > span:last-of-type,
 #australia-region-detail .candidate-row > span:last-of-type,
-#serbia-candidate-list .candidate-row > span:last-of-type, #gambia-candidate-list .candidate-row > span:last-of-type,
-#serbia-region-detail .candidate-row > span:last-of-type, #gambia-region-detail .candidate-row > span:last-of-type,
+#serbia-candidate-list .candidate-row > span:last-of-type,
+#serbia-region-detail .candidate-row > span:last-of-type,
 #bulgaria-constituency-detail .candidate-row > span:last-of-type,
 #france-candidate-list .candidate-row > span:last-of-type,
 #slovenia-candidate-list .candidate-row > span:last-of-type,
@@ -4118,7 +4119,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 #australia-candidate-list .candidate-row.winner,
 #australia-region-detail .candidate-row.winner,
 #serbia-candidate-list .candidate-row.winner, #gambia-candidate-list .candidate-row.winner,
-#serbia-region-detail .candidate-row.winner, #gambia-region-detail .candidate-row.winner {
+#serbia-region-detail .candidate-row.winner {
   background: var(--winner-bg, rgba(6, 214, 160, 0.12));
   border-bottom-color: var(--winner-border, rgba(6, 214, 160, 0.4));
   font-weight: 600;
