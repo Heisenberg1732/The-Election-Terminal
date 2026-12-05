@@ -1514,6 +1514,7 @@ def gambia_polling_page(request: Request):
             "page_title": "The Gambia — President", "is_generic_ballot": False,
             "state_fips": None, "race_id": None, "topic": None,
             "poll_country": "GMB", "country_api_url": "/api/gambia/polling", "back_href": "/polls?country=GMB",
+            "polymarket_api_url": "/api/gambia/polymarket-odds", "polymarket_history_url": "/api/gambia/polymarket-odds-history",
         },
     )
 
@@ -5683,6 +5684,17 @@ def france_polymarket_odds():
 @router.get("/api/france/polymarket-odds-history")
 def france_polymarket_odds_history():
     return _POLYMARKET_HISTORY_CACHE.get("france", polymarket_service.fetch_france_odds_history) or {"available": False}
+
+
+@router.get("/api/gambia/polymarket-odds")
+def gambia_polymarket_odds():
+    """Live Polymarket odds for The Gambia's presidential election (polymarket_service.fetch_gambia_odds)."""
+    return _POLYMARKET_ODDS_CACHE.get("gambia", polymarket_service.fetch_gambia_odds) or {"available": False}
+
+
+@router.get("/api/gambia/polymarket-odds-history")
+def gambia_polymarket_odds_history():
+    return _POLYMARKET_HISTORY_CACHE.get("gambia", polymarket_service.fetch_gambia_odds_history) or {"available": False}
 
 
 @router.get("/api/brazil/polymarket-odds")

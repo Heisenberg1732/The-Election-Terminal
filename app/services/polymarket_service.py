@@ -336,11 +336,11 @@ BRAZIL_MARKETS = {
 }
 
 
-def _brazil_live_markets() -> list[tuple[str, tuple, dict, float]]:
-    """(title, info, market, Yes-probability) for each finalist's still-open
-    market, or [] if Polymarket is unreachable."""
+def _fixed_live_markets(event_id: str, listed: dict) -> list[tuple[str, tuple, dict, float]]:
+    """(title, info, market, Yes-probability) for each listed candidate's
+    still-open market, or [] if Polymarket is unreachable."""
     try:
-        resp = httpx.get(f"{GAMMA_BASE_URL}/events/{BRAZIL_EVENT_ID}", timeout=8.0)
+        resp = httpx.get(f"{GAMMA_BASE_URL}/events/{event_id}", timeout=8.0)
         resp.raise_for_status()
         event = resp.json()
     except httpx.HTTPError:
@@ -348,7 +348,7 @@ def _brazil_live_markets() -> list[tuple[str, tuple, dict, float]]:
     out = []
     for market in event.get("markets") or []:
         title = (market.get("groupItemTitle") or "").strip()
-        info = BRAZIL_MARKETS.get(title)
+        info = listed.get(title)
         if info is None or market.get("closed"):
             continue
         outcomes = parse_json_field(market.get("outcomes"))
@@ -367,7 +367,17 @@ def fetch_brazil_odds() -> dict | None:
     """Live Polymarket odds that each finalist wins Brazil's 2026 presidency,
     fetched fresh on every call like the US odds. None when unreachable or no
     finalist market is open -- never a guessed number."""
-    markets = _brazil_live_markets()
+    return _fixed_odds(BRAZIL_EVENT_ID, BRAZIL_EVENT_SLUG, BRAZIL_MARKETS)
+
+
+def fetch_brazil_odds_history(start_date: str = "2026-01-01") -> dict | None:
+    """Daily Polymarket price history for each finalist, for the odds-over-time
+    chart (same CLOB source as fetch_odds_history_for_race)."""
+    return _fixed_odds_history(BRAZIL_EVENT_ID, BRAZIL_EVENT_SLUG, BRAZIL_MARKETS, "2026-10-25", start_date)
+
+
+def _fixed_odds(event_id: str, event_slug: str, listed: dict) -> dict | None:
+    markets = _fixed_live_markets(event_id, listed)
     if not markets:
         return None
     odds = [
@@ -383,16 +393,14 @@ def fetch_brazil_odds() -> dict | None:
     odds.sort(key=lambda o: -o["probability"])
     return {
         "available": True,
-        "event_slug": BRAZIL_EVENT_SLUG,
-        "event_url": f"https://polymarket.com/event/{BRAZIL_EVENT_SLUG}",
+        "event_slug": event_slug,
+        "event_url": f"https://polymarket.com/event/{event_slug}",
         "odds": odds,
     }
 
 
-def fetch_brazil_odds_history(start_date: str = "2026-01-01") -> dict | None:
-    """Daily Polymarket price history for each finalist, for the odds-over-time
-    chart (same CLOB source as fetch_odds_history_for_race)."""
-    markets = _brazil_live_markets()
+def _fixed_odds_history(event_id: str, event_slug: str, listed: dict, election_date: str, start_date: str) -> dict | None:
+    markets = _fixed_live_markets(event_id, listed)
     if not markets:
         return None
     start_ts = int(datetime.strptime(start_date, "%Y-%m-%d").replace(tzinfo=timezone.utc).timestamp())
@@ -425,12 +433,35 @@ def fetch_brazil_odds_history(start_date: str = "2026-01-01") -> dict | None:
         return None
     return {
         "available": True,
-        "event_slug": BRAZIL_EVENT_SLUG,
-        "event_url": f"https://polymarket.com/event/{BRAZIL_EVENT_SLUG}",
-        "election_date": "2026-10-25",
+        "event_slug": event_slug,
+        "event_url": f"https://polymarket.com/event/{event_slug}",
+        "election_date": election_date,
         "series": series,
         "points": [{"date": d, "values": points_by_date[d]} for d in sorted(points_by_date)],
     }
+
+
+# ---- The Gambia's presidential election of 5 December 2026 (no Race rows either) ----
+
+GAMBIA_EVENT_ID = "990168"
+GAMBIA_EVENT_SLUG = "gambia-presidential-election-winner"
+# The candidates on the final ballot that the event has a market for (its other markets are people who did not stand).
+GAMBIA_MARKET_TITLES = ("Adama Barrow", "Ousainou Darboe", "Talib Ahmed Bensouda")
+
+
+def _gambia_markets() -> dict[str, tuple]:
+    from ingestion import gambia_candidates as roster
+    from ingestion import portrait_manifest
+
+    return {c["name"]: (c["name"], c["party"], portrait_manifest.canonical_for(c["name"])) for c in roster.CANDIDATES if c["name"] in GAMBIA_MARKET_TITLES}
+
+
+def fetch_gambia_odds() -> dict | None:
+    return _fixed_odds(GAMBIA_EVENT_ID, GAMBIA_EVENT_SLUG, _gambia_markets())
+
+
+def fetch_gambia_odds_history(start_date: str = "2026-01-01") -> dict | None:
+    return _fixed_odds_history(GAMBIA_EVENT_ID, GAMBIA_EVENT_SLUG, _gambia_markets(), "2026-12-05", start_date)
 
 
 # ---- France's 2027 presidential election (no Race rows, so no PolymarketMapping) ----

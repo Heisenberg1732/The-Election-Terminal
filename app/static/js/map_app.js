@@ -520,7 +520,7 @@ function countyNoun(stateFips, { plural = false, capitalize = false } = {}) {
     // header comment.
     : mode === "country" && activeCountryMap === "sweden" ? { singular: "precinct", plural: "precincts" }
     : mode === "country" && activeCountryMap === "taiwan" ? taiwanSubdivisionNoun()
-    : mode === "country" && activeCountryMap === "gambia" ? { singular: "constituency", plural: "constituencies" }
+    : mode === "country" && activeCountryMap === "gambia" ? (gambiaView === "area" ? { singular: "constituency", plural: "constituencies" } : { singular: "area", plural: "areas" })
     // Real Israeli term for these real 6 geographic units (Machozot) --
     // see app/services/israel_client.py's own module docstring.
     : mode === "country" && activeCountryMap === "israel" ? { singular: "district", plural: "districts" }
@@ -33134,7 +33134,8 @@ function applySelectedCountyHighlight() {
   if (appLayout.classList.contains("alberta-referendum-selected")) {
     canadaRidingLayer.selectAll("path.canada-riding-path").classed("selected", (d) => selectedCountyFips.has(d.properties.id));
   }
-  // The Gambia's constituencies inside one area (static/js/gambia.js)
+  // The Gambia's areas (the Greater Banjul inset's shapes included), and one area's constituencies (static/js/gambia.js)
+  gambiaLayer.selectAll("path.gambia-area-path").classed("selected", (d) => selectedCountyFips.has(d?.id));
   if (appLayout.classList.contains("gambia-constituency-selected")) {
     gambiaConstituencyLayer.selectAll("path.gambia-constituency-path").classed("selected", (d) => selectedCountyFips.has(d.id));
   }

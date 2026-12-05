@@ -48,7 +48,7 @@ COUNTRY_ALIASES = {
     "FRA": ["french"], "JPN": ["japanese"], "DNK": ["danish"],
     "ISR": ["israeli"], "BRA": ["brazilian"], "PER": ["peruvian"],
     "COL": ["colombian"], "MEX": ["mexican"], "BGR": ["bulgarian"],
-    "ESP": ["spanish", "espana"],
+    "ESP": ["spanish", "espana"], "GMB": ["gambian", "gambia"],
 }
 NUMBERS = {
     w: str(i)
