@@ -129,7 +129,6 @@
       entry.issues.forEach((issue) => list.appendChild(element("li", "", issue)));
       parts.push(element("p", "election-background-heading", "Key issues"), list);
     }
-    parts.push(element("p", "election-background-date", `As of ${entry.asOf}.`));
     body.replaceChildren(...parts);
   }
 

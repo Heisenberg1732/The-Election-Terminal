@@ -88,3 +88,12 @@ def test_notes_are_plain_text_and_closed_by_default():
     assert len(boxes) == 2                    # one above the results sidebar, one for maps that have no sidebar
     assert all(" open" not in box and " hidden" in box for box in boxes)
     assert "innerHTML" not in SCRIPT
+
+
+def test_the_background_box_shows_no_as_of_date_and_the_3d_hover_says_only_no_results():
+    """Owner, 2026-12-06: no "As of" line under a background note; an area without results reads just its name and "No results" on the 3D map."""
+    from pathlib import Path
+    app = Path(__file__).resolve().parents[1] / "app" / "static" / "js"
+    assert "As of" not in (app / "election_background.js").read_text(encoding="utf-8")
+    three = (app / "population_3d.js").read_text(encoding="utf-8")
+    assert "const NO_RESULTS" in three and 'bare.append("No results")' in three

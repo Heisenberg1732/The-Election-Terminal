@@ -1125,6 +1125,7 @@
     paint();
   }
 
+  const NO_RESULTS = /\bno (election )?results\b|\bno votes\b|\bresults? (are |is )?(not available|unavailable)\b/i;
   // The flat map's hover card, once it has filled itself in, also says how many people the pillar stands for.
   function addFigure(id) {
     let card;
@@ -1132,6 +1133,18 @@
     if (!card || card.style.display === "none" || !current) return;
     const index = current.areas.findIndex((a) => a.id === id);
     if (index < 0 || current.areas[index].abroad) return;
+    // An area with no election results shows its name and "No results" and nothing else -- no population figure, no estimated votes left (owner, 2026-12-06).
+    if (NO_RESULTS.test(card.textContent || "") && !card.querySelector(".p3d-none")) {
+      const heading = card.querySelector("strong, h4, .tooltip-name");
+      const name = (heading?.textContent || "").trim();
+      const bare = document.createElement("div");
+      bare.className = "p3d-none";
+      if (name) { const strong = document.createElement("strong"); strong.textContent = name; bare.append(strong, document.createElement("br")); }
+      bare.append("No results");
+      card.replaceChildren(bare);
+      return;
+    }
+    if (card.querySelector(".p3d-none")) return;
     const value = current.values[index];
     const words = current.kind === "voters" ? "registered voters" : current.kind === "towns" ? "population (Census)" : "estimated residents";
     const text = value == null ? "No population figure for this area" : `${value.toLocaleString("en-US")} ${words}`;
