@@ -228,6 +228,11 @@ requirements.txt
   the vote still to count, or a landslide; 14 days after the election at the latest for the estimate rule), run every legislative cycle by `live_updater` and at start-up.
   Candidate photographs for legislators: `python -m ingestion.legislator_portraits plan|fetch|publish` (official legislature photographs from the Open States roster, matched on state, chamber,
   district and name; challengers have no source) then `python -m ingestion.official_portrait apply` (district-aware; **run on the server too**).
+  **Filling district holes from each state's own results site** (owner, 2026-12-06): `python -m ingestion.official_state_legislative KY|VT|OR|ME|ND|AL|TN|SC|UT [--apply]` (dry run by default; `Contest`
+  rows -> the shared writer, which only touches races not already CALLED, writes the state's votes, flags winners from the state's own flags or a complete count with a margin over 0.2% of the vote per seat,
+  and reports conflicts). **Changes the database: run it again on the server** (check the source answers there first). Sources that refuse automated clients -- NY, NH, NV, MO (Cloudflare / Imperva /
+  403), OK -- are NOT worked around; NH's NHPR page is AP-licensed data, not used. Not yet wired: CT, CO, HI, IA, OH, WY, AZ, AK. `load_state_legislative_races --open-only` refills Wikipedia boxes
+  without overwriting races already CALLED (the Wikipedia cache is not published: copy the files to the server first).
 - **Prediction-market odds are Kalshi's** (owner, 2026-12-06; Polymarket is gone). `app/services/kalshi_service.py` asks Kalshi's public trade API (no key) live for every U.S. Senate / Governor
   race that has polls (or had odds): `ingestion/match_kalshi_markets.py [--commit]` stores the event pointer in `kalshi_mappings` (**changes the database: run it again on the server after a publish**);
   Brazil, The Gambia and France use fixed events (`KXBRPRES-26`, `KXTHEGAMBIAPRES-26`, `KXFRENCHPRES-27`). Events Kalshi settled before its live-data cutoff are read from its `/historical` endpoints
