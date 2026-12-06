@@ -33134,7 +33134,7 @@ function applySelectedCountyHighlight() {
   if (appLayout.classList.contains("alberta-referendum-selected")) {
     canadaRidingLayer.selectAll("path.canada-riding-path").classed("selected", (d) => selectedCountyFips.has(d.properties.id));
   }
-  // The Gambia's areas (the Greater Banjul inset's shapes included), and one area's constituencies (static/js/gambia.js)
+  // The Gambia's areas, and one area's constituencies (static/js/gambia.js)
   gambiaLayer.selectAll("path.gambia-area-path").classed("selected", (d) => selectedCountyFips.has(d?.id));
   if (appLayout.classList.contains("gambia-constituency-selected")) {
     gambiaConstituencyLayer.selectAll("path.gambia-constituency-path").classed("selected", (d) => selectedCountyFips.has(d.id));

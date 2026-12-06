@@ -1,12 +1,11 @@
 // The Gambia: the presidential election of 5 December 2026, one round, most votes wins (ingestion/build_gambia_presidential_results.py: the constituency
 // declarations as The Standard and The Alkamba Times publish them, and the Electoral Commission's own 2021 sheet). Built like Brazil's presidential map: the same rows,
 // ballots, hover boxes and single / multiple selection. The national map shades each of the seven administrative
-// areas by who leads it (Candidate Strength / Flat / Votes Left), with Greater Banjul repeated larger in an inset box. Clicking an area opens its
+// areas by who leads it (Candidate Strength / Flat / Votes Left), Banjul and Kanifing (Greater Banjul) in their own places on the map. Clicking an area opens its
 // constituencies: the area's own result takes the right sidebar and a clicked constituency's goes to the left card.
 // Loaded after map_app.js, whose layers, helpers and shared election panels it uses.
 
 const GAMBIA_FLAG_HTML = `<img src="/static/images/flags/gambia.svg" alt="" class="tooltip-flag-icon">`;
-const GAMBIA_INSET = { label: "Greater Banjul", areas: ["banjul", "kanifing"] };
 const GAMBIA_DETAIL_PADDING_RATIO = 0.08;
 const GAMBIA_CITY_LABEL_ROOM = 72;          // the country reaches its western edge with Serekunda and Gunjur, whose names sit to the left of their pins
 // The capital and the larger towns; positions from each town's English Wikipedia article.
@@ -142,13 +141,9 @@ function gambiaPreviousHtml(record) {
   }).join("");
   return `<div class="gambia-previous"><div class="gambia-office">${escapeHtmlAttr(previous.label)} presidential result</div>${rows}</div>`;
 }
-function gambiaReportedLine(unit) {
-  const partial = unit.partial ? ` · ${unit.partial} partial` : "";
-  return `<div class="gambia-office">${unit.reporting} of ${unit.constituencies} constituencies reporting${partial}</div>`;
-}
 function gambiaCountHtml(unit) {
   if (!unit.reporting) return countedBarHtml(0, `No votes counted yet — Election Day: ${formatRaceDate(gambiaResults.electionDate)}`);
-  return expectedVoteInHtml(unit.expectedFraction, unit.votesLeft) + gambiaReportedLine(unit);
+  return expectedVoteInHtml(unit.expectedFraction, unit.votesLeft);
 }
 
 function gambiaUnitTooltipHtml(name, subtitle, unit, { fraction, left, footer = "", previous = null } = {}) {
@@ -175,7 +170,6 @@ function gambiaAreaTooltipHtml(id) {
   if (!area) return "<strong>The Gambia</strong><br>Result unavailable";
   return gambiaUnitTooltipHtml(area.name, "Administrative area — President", area, {
     fraction: area.expectedFraction, left: area.votesLeft, previous: gambiaResults.previous.areas[id],
-    footer: `<div class="tooltip-more">${area.reporting} of ${area.constituencies} constituencies reporting</div>`,
   });
 }
 function gambiaConstituencyStateText(c) {
@@ -292,14 +286,10 @@ function renderGambiaAreas() {
   gambiaLayer.interrupt().attr("transform", null);
   const features = gambiaAreaShapes.features;
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const specs = [bakedRegionSpec(GAMBIA_INSET.label, "gambia-area-path", features.filter((f) => GAMBIA_INSET.areas.includes(f.id)),
-    (f) => gambiaUnitColor(gambiaResults.areas[f.id]), (f) => gambiaAreaTooltipHtml(f.id), (f) => enterGambiaArea(f.id))];
   lastCountyFeatures = features.map((f) => gambiaAsCountyFeature(f, gambiaResults.areas[f.id]));
-  const insets = bakedInsetLayout(width, height, pad, specs.map((s) => s.aspect));
-  const projection = fitClearOfControls(d3.geoMercator(), [[Math.max(pad, GAMBIA_CITY_LABEL_ROOM), pad], [insets.mapRight, height - pad]], gambiaAreaShapes);
+  const projection = fitClearOfControls(d3.geoMercator(), [[Math.max(pad, GAMBIA_CITY_LABEL_ROOM), pad], [width - pad, height - pad]], gambiaAreaShapes);
   gambiaPaths(gambiaLayer, features, "gambia-area-path", (id) => gambiaUnitColor(gambiaResults.areas[id]), gambiaAreaTooltipHtml, selectGambiaArea)
     .attr("d", d3.geoPath(projection));
-  renderBakedInsets(gambiaLayer, insets.boxes, specs);
   applySelectedCountyHighlight();
   renderMultiselectSummary();
   citiesLayer.style("display", null);
@@ -335,7 +325,6 @@ function openGambiaArea(id) {
   gambiaSelected = null;
   appLayout.classList.add("gambia-constituency-selected");
   gambiaLayer.interrupt().attr("transform", null).style("display", "none");
-  clearBakedInsets(gambiaLayer);
   gambiaConstituencyLayer.selectAll("*").remove();
   setBackButtonLabel("National Map");
   hideCountryResultsPanel();
@@ -366,7 +355,6 @@ function enterGambiaArea(id) {
   const ty = height / 2 - scale * (bbox.y + bbox.height / 2);
   citiesLayer.style("display", "none");
   gambiaLayer.selectChildren("path").transition().duration(ZOOM_DURATION).attr("opacity", (d) => (d.id === id ? 1 : 0));
-  gambiaLayer.selectChildren("g.baked-inset-layer").transition().duration(ZOOM_DURATION).attr("opacity", 0);
   gambiaLayer.transition().duration(ZOOM_DURATION).attr("transform", `translate(${tx},${ty}) scale(${scale})`).on("end", () => openGambiaArea(id));
 }
 
@@ -456,7 +444,7 @@ registerWorld2026Shell("GMB", {
   tooltipHtml: () => {
     const winner = gambiaCandidate(gambiaWinner());
     const state = winner ? `Winner: ${escapeHtmlAttr(gambiaCandidateLabel(winner))}`
-      : gambiaIsLive() ? `Counting: ${gambiaResults.national.reporting} of ${gambiaResults.national.constituencies} constituencies` : "";
+      : gambiaIsLive() ? "Counting" : "";
     return `<strong>${GAMBIA_FLAG_HTML}The Gambia</strong><br>Presidential Election: December 5, 2026${state ? `<br>${state}` : ""}<br><br>Click for details`;
   },
 });
