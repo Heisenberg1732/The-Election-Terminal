@@ -373,6 +373,25 @@ def test_content_security_policy():
     assert "connect-src 'self';" in security.content_security_policy("N", "bad host") + ";"
 
 
+def test_google_tag_manager_only_on_the_public_site(monkeypatch):
+    monkeypatch.delenv("ANALYTICS_CONTAINER_ID", raising=False)
+    monkeypatch.setenv("ELECTION_TERMINAL_PUBLIC", "0")
+    assert security.analytics_container() is None                                # the owner's computer and the tests load nothing from Google
+    monkeypatch.setenv("ELECTION_TERMINAL_PUBLIC", "1")
+    assert security.analytics_container() == "GTM-MZR78WDF"
+    monkeypatch.setenv("ANALYTICS_CONTAINER_ID", "")
+    assert security.analytics_container() is None                                # switched off
+    monkeypatch.setenv("ANALYTICS_CONTAINER_ID", 'GTM-AB12"><script>')
+    assert security.analytics_container() is None                                # an id is never markup
+    plain = security.content_security_policy("N", "example.org")
+    assert "googletagmanager" not in plain and "google-analytics" not in plain
+    policy = security.content_security_policy("NONCE123", "example.org", analytics=True)
+    directives = dict(part.strip().split(" ", 1) for part in policy.split(";"))
+    assert directives["script-src"] == "'self' 'nonce-NONCE123' https://www.googletagmanager.com"
+    assert "'unsafe-inline'" not in directives["script-src"] and "*" not in directives["script-src"]
+    assert "https://www.google-analytics.com" in directives["connect-src"]
+
+
 def test_host_allow_list():
     assert security.host_allowed("anything.example", [])
     allowed = ["electionterminal.example", "*.electionterminal.example"]

@@ -538,17 +538,36 @@ def csp_mode() -> str:
     return mode if mode in ("enforce", "report", "off") else "enforce"
 
 
-def content_security_policy(nonce: str, host: str | None) -> str:
+GTM_CONTAINER_ID = "GTM-MZR78WDF"                       # the owner's Google Tag Manager container (2026-12-06)
+_GTM_ID_RE = re.compile(r"^GTM-[A-Z0-9]{4,12}$")
+GTM_SCRIPT_HOST = "https://www.googletagmanager.com"
+GTM_CONNECT_HOSTS = ("https://www.googletagmanager.com", "https://www.google-analytics.com", "https://*.google-analytics.com",
+                     "https://*.analytics.google.com", "https://*.googletagmanager.com", "https://stats.g.doubleclick.net")
+
+
+def analytics_container() -> str | None:
+    """The Google Tag Manager container to load, or None. Only the public website measures visitors: the owner's own computer, a local copy and the tests
+    load nothing from Google. `ANALYTICS_CONTAINER_ID` replaces the id (empty turns it off)."""
+    if not public_mode():
+        return None
+    value = os.environ.get("ANALYTICS_CONTAINER_ID", GTM_CONTAINER_ID).strip().upper()
+    return value if _GTM_ID_RE.match(value) else None
+
+
+def content_security_policy(nonce: str, host: str | None, analytics: bool = False) -> str:
     """The policy for one HTML response. Scripts run only from this site or with this response's nonce, so markup injected into the page (a scraped name,
-    a mirrored broadcast frame) cannot run code; inline event handlers and `javascript:` links do not run at all."""
+    a mirrored broadcast frame) cannot run code; inline event handlers and `javascript:` links do not run at all. `analytics` (public site only) also lets
+    the page load Google Tag Manager's own script and send its measurements to Google."""
     connect = ["'self'"]
     match = _HOST_RE.match(host or "")
     if match:
         # The page's own WebSockets (and the broadcast relay, same host on another port).
         connect += [f"ws://{match.group(1)}:*", f"wss://{match.group(1)}:*"]
+    if analytics:
+        connect += GTM_CONNECT_HOSTS
     directives = [
         "default-src 'self'",
-        f"script-src 'self' 'nonce-{nonce}'",
+        f"script-src 'self' 'nonce-{nonce}'" + (f" {GTM_SCRIPT_HOST}" if analytics else ""),
         "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
         "font-src 'self' data: https://fonts.gstatic.com",
         "img-src 'self' data: blob: https:",
@@ -737,7 +756,7 @@ class SecurityMiddleware:
                     add(b"strict-transport-security", "max-age=31536000")
                 if mode != "off" and (content_type.startswith(b"text/html") or content_type.startswith(b"image/svg+xml")):
                     name = b"content-security-policy" if mode == "enforce" else b"content-security-policy-report-only"
-                    add(name, content_security_policy(nonce, host))
+                    add(name, content_security_policy(nonce, host, analytics=analytics_container() is not None))
                 message = {**message, "headers": headers}
             await send(message)
 

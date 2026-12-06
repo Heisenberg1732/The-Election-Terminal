@@ -388,6 +388,8 @@ The rules new work must keep; `tests/test_security.py` enforces most of them.
   broadcast rooms or shows the server's workings. On a public site (`security.public_mode()`) nobody is trusted; `/api/ops/*` needs `OPS_TOKEN`.
 - **An endpoint that calls an outside service or does heavy work** is added to `security.COSTLY_PATH_RE` and answers through `security.upstream_cache`.
 - **A request parameter never becomes part of a file name** without a strict pattern (`^[0-9]{4}$` for a district id).
+- **Google Tag Manager (GTM-MZR78WDF) loads on the public site only** (`security.analytics_container()`; owner, 2026-12-06): `base.html` adds the nonce'd loader and the CSP lets `www.googletagmanager.com`
+  and Google's measurement hosts through only then. EEA/UK/Swiss visitors default to consent denied (no banner exists yet). `ANALYTICS_CONTAINER_ID` replaces or (empty) disables it.
 - **Before a deploy**: `python scripts/osv_scan.py constraints.txt` reports 0 advisories; secrets go in the host's secret store, never in `fly.toml`.
 
 ## Phones and tablets
