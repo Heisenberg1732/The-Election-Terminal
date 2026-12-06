@@ -444,13 +444,8 @@ def legislature_statuses(
     return JSONResponse({"districts": props, "meta": meta}, headers={"Cache-Control": "no-cache"})
 
 
-@router.get("/api/state/{fips}/legislature/{chamber}/call-counts")
-def legislature_call_counts(fips: str, chamber: str, db: Session = Depends(get_db)):
-    """Backs the chamber map's "seats up for grabs" bar -- the state counterpart of /api/us/chamber-call-counts: how many of this chamber's November 2026 seats have been called for each
-    party, fresh from the DB on every request. A seat is awarded only by an accepted call (Race.status CALLED with winner-flagged snapshots); a multi-member race awards one seat per
-    winner and any seat it has not yet awarded stays unresolved. Never a lead, never guessed."""
-    s = _state_entry(fips)
-    c = _chamber_entry(s, chamber)
+def _called_seats(db: Session, fips: str, c: dict) -> tuple[dict[str, int], int, list]:
+    """(seats awarded by an accepted call per party family, seats on the ballot, [(race id, seats awarded)]) for one chamber's November 2026 general election."""
     offices = _all_offices(db, fips, c["key"])
     races = []
     if offices:
@@ -469,16 +464,115 @@ def legislature_call_counts(fips: str, chamber: str, db: Session = Depends(get_d
         if not awarded:                                                # an uncontested seat with no result row to carry a winner flag: the ballot names the winner
             active = georgia_results.active_candidates(race)
             if active and len(active) <= (race.office.seats or 1):
-                awarded = [party_family(c.party) for c in active]
+                awarded = [party_family(x.party) for x in active]
         for fam in awarded:
             counts[fam] = counts.get(fam, 0) + 1
         keys.append((race.id, len(awarded)))
+    return counts, total, keys
+
+
+@router.get("/api/state/{fips}/legislature/{chamber}/call-counts")
+def legislature_call_counts(fips: str, chamber: str, db: Session = Depends(get_db)):
+    """Backs the chamber map's "seats up for grabs" bar -- the state counterpart of /api/us/chamber-call-counts: how many of this chamber's November 2026 seats have been called for each
+    party, fresh from the DB on every request. A seat is awarded only by an accepted call (Race.status CALLED with winner-flagged snapshots); a multi-member race awards one seat per
+    winner and any seat it has not yet awarded stays unresolved. Never a lead, never guessed."""
+    s = _state_entry(fips)
+    c = _chamber_entry(s, chamber)
+    counts, total, keys = _called_seats(db, fips, c)
     awarded_total = sum(counts.values())
     return JSONResponse({
         "totalRaces": total, "calledDem": counts["DEM"], "calledRep": counts["REP"], "calledOther": counts["OTHER"],
         "uncalled": max(0, total - awarded_total),
         "revision": hashlib.sha1(repr((counts, sorted(keys))).encode()).hexdigest()[:12],
     }, headers={"Cache-Control": "no-cache"})
+
+
+# ---- control of each state's legislature (the national map's colours) ------------------------------------------------------------------------------------------
+
+_CONTROL_TTL_SECONDS = 20
+_control_cache: dict = {"at": 0.0, "body": None}
+
+
+def _data_json(name: str) -> dict:
+    try:
+        return json.loads((Path(__file__).resolve().parent.parent / "static" / "data" / name).read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+
+
+def majority_party(dem: int, rep: int, majority: int) -> str:
+    """DEM / REP when that party alone holds a majority of the seats, else NONE (a tie, or no party with a majority)."""
+    return "DEM" if dem >= majority else "REP" if rep >= majority else "NONE"
+
+
+def chamber_control(base: dict, balance: dict | None, called: dict[str, int] | None) -> dict:
+    """Control of one chamber before the election and after it.
+
+    before: the party holding a majority going in (`base`: state_legislature_control.json). after: a chamber with no seat up keeps it; otherwise a party has it once the seats it
+    holds that were NOT up plus the seats awarded to it by accepted calls reach a majority (`decided`); when every seat is awarded and nobody has a majority it is `NONE`; until then
+    the chamber is undecided and `after` is None. `flipped` is set only for a decided change between the two major parties."""
+    if base.get("nonpartisan"):
+        return {"before": "NONPARTISAN", "after": "NONPARTISAN", "decided": True, "flipped": False}
+    majority = base["majoritySeats"]
+    before = majority_party(base["democratic"], base["republican"], majority)
+    if not balance or not balance.get("seatsUp"):
+        return {"before": before, "after": before, "decided": True, "flipped": False, "seatsUp": 0}
+    called = called or {"DEM": 0, "REP": 0, "OTHER": 0}
+    dem = balance["democratic"]["notUp"] + called.get("DEM", 0)
+    rep = balance["republican"]["notUp"] + called.get("REP", 0)
+    awarded = sum(called.values())
+    uncalled = max(0, balance["seatsUp"] - awarded)
+    after = majority_party(dem, rep, majority) if (dem >= majority or rep >= majority) else ("NONE" if uncalled == 0 else None)
+    flipped = after in ("DEM", "REP") and before in ("DEM", "REP") and after != before
+    return {"before": before, "after": after, "decided": after is not None, "flipped": flipped, "seatsUp": balance["seatsUp"], "calledDem": called.get("DEM", 0),
+            "calledRep": called.get("REP", 0), "calledOther": called.get("OTHER", 0), "uncalled": uncalled, "securedDem": dem, "securedRep": rep}
+
+
+def state_control(chambers: list[dict]) -> dict:
+    """The state's colour on the national map: control of every partisan chamber together (DEM = every chamber Democratic, REP = every one Republican, SPLIT = anything else).
+    A chamber still undecided counts as it was before the election and sets `pending`. `flip` is the party that took control of the whole legislature by flipping a chamber."""
+    partisan = [c for c in chambers if c["before"] != "NONPARTISAN"]
+    if not partisan:
+        return {"control": "NONPARTISAN", "pending": False, "flip": None, "flipped_chambers": []}
+    effective = [c["after"] if c["decided"] else c["before"] for c in partisan]
+    control = effective[0] if len(set(effective)) == 1 and effective[0] in ("DEM", "REP") else "SPLIT"
+    flipped = [c["key"] for c in partisan if c["flipped"]]
+    flip = control if control in ("DEM", "REP") and any(c["flipped"] and c["after"] == control for c in partisan) else None
+    return {"control": control, "pending": any(not c["decided"] for c in partisan), "flip": flip, "flipped_chambers": flipped}
+
+
+def legislature_control_payload(db: Session) -> dict:
+    manifest = _manifest()
+    base = _data_json("state_legislature_control.json")
+    balance = _data_json("state_legislature_balance.json")
+    states = []
+    for s in manifest["states"]:
+        chambers = []
+        for c in s["chambers"]:
+            key = f"{s['fips']}_{c['key']}"
+            if c["key"] not in ("upper", "lower") or key not in base:
+                continue
+            bal = balance.get(key)
+            counts = None
+            if bal and bal.get("seatsUp"):
+                counts, _total, _keys = _called_seats(db, s["fips"], c)
+            info = chamber_control(base[key], bal, counts)
+            chambers.append({"key": c["key"], "name": c["name"], "totalSeats": base[key]["totalSeats"], "majoritySeats": base[key]["majoritySeats"],
+                             **({"beforeSeats": {"DEM": base[key]["democratic"], "REP": base[key]["republican"], "OTHER": base[key]["other"]}} if not base[key].get("nonpartisan") else {}),
+                             **info})
+        states.append({"fips": s["fips"], "abbr": s["abbr"], "chambers": chambers, **state_control(chambers)})
+    return {"year": manifest["year"], "states": states}
+
+
+@router.get("/api/state-legislative/control")
+def state_legislative_control(db: Session = Depends(get_db)):
+    """Who controls each state's legislature -- before the 2026 election and, as seats are called, after it -- for the State Legislative national map's colours
+    (blue / red / purple, with the deeper shade and a FLIP label where control changed hands). Every figure comes from the sourced baseline plus accepted calls."""
+    import time
+    now = time.monotonic()
+    if _control_cache["body"] is None or now - _control_cache["at"] > _CONTROL_TTL_SECONDS:
+        _control_cache.update(at=now, body=legislature_control_payload(db))
+    return JSONResponse(_control_cache["body"], headers={"Cache-Control": "no-cache"})
 
 
 @router.get("/api/state/{fips}/legislature/{chamber}/districts.geojson")

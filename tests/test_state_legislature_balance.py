@@ -20,7 +20,8 @@ def test_baseline_is_not_empty_and_skips_the_nonpartisan_legislature():
 @pytest.mark.parametrize("key", sorted(BALANCE))
 def test_every_chamber_baseline_reconciles(key):
     b, c = BALANCE[key], MANIFEST[key]
-    assert (b["totalSeats"], b["seatsUp"]) == (c["seats_total"], c["seats_up"])
+    assert b["totalSeats"] == c["seats_total"]
+    assert 0 <= b["seatsUp"] - c["seats_up"] <= 4         # NCSL's count leaves out a special election held on the same ballot (Colorado, Florida, Wyoming, West Virginia, ...)
     parties = [b["democratic"], b["republican"], b["other"]]
     assert sum(p["before"] for p in parties) == b["totalSeats"]
     assert sum(p["up"] for p in parties) == b["seatsUp"]
@@ -48,3 +49,8 @@ def test_district_statuses_carry_election_results_for_the_general():
     districts = TestClient(app).get("/api/state/26/legislature/upper/statuses.json").json()["districts"]
     results = [d["election_result"] for d in districts.values() if d.get("election_result")]
     assert results and all(r["election_type"] == "GENERAL" and r["phase"] in {"upcoming", "awaiting", "live", "called", "mixed"} for r in results)
+
+
+def test_every_chamber_with_a_seat_up_has_a_baseline():
+    missing = [key for key, c in MANIFEST.items() if c["seats_up"] and key.split("_")[1] in ("upper", "lower") and not key.startswith("31_") and key not in BALANCE]
+    assert not missing, f"no seat bar for {missing}"

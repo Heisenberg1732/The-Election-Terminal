@@ -91,29 +91,44 @@ def publish(*, pid: str, names: list[str], state: str | None, image: Path, sourc
     return {**report, "path": static_path}
 
 
+def _district_key(district) -> str:
+    from app.services.wikipedia_legislative import norm_district_id
+    return norm_district_id(re.sub(r"^0+(?=[A-Za-z])", "", str(district or "")))
+
+
 def apply_links(dry_run: bool = False, db_path: Path = DB_PATH) -> int:
-    """Points the candidate rows of each recorded person (same name, same state) at their portrait. Returns how many rows changed."""
+    """Points the candidate rows of each recorded person (same name, same state; and, for a state legislator, the same chamber and district) at their portrait. Returns how many rows changed."""
     db = sqlite3.connect(db_path)
     changed = 0
+    by_state: dict[str, list] = {}
     try:
+        journal = _load(JOURNAL_PATH, {})
         for link in load_links():
             if not (PORTRAIT_DIR / Path(link["path"]).name).exists():
                 print(f"skip {link['name']}: portrait file missing")
                 continue
-            rows = db.execute(
-                "select c.id, c.name, c.photo_url from candidates c join races r on r.id = c.race_id join offices o on o.id = r.office_id join states s on s.fips = o.state_fips where s.abbr = ?",
-                (link["state"],)).fetchall()
-            hits = [(cid, photo) for cid, name, photo in rows if fold(name) == fold(link["name"]) and photo != link["path"]]
-            ids = [cid for cid, _ in hits]
-            if ids and not dry_run:
-                db.executemany("update candidates set photo_url = ? where id = ?", [(link["path"], cid) for cid in ids])
-                journal = _load(JOURNAL_PATH, {})
+            if link["state"] not in by_state:
+                by_state[link["state"]] = db.execute(
+                    "select c.id, c.name, c.photo_url, o.type, o.district from candidates c join races r on r.id = c.race_id join offices o on o.id = r.office_id join states s on s.fips = o.state_fips where s.abbr = ?",
+                    (link["state"],)).fetchall()
+            hits = []
+            for cid, name, photo, otype, district in by_state[link["state"]]:
+                if fold(name) != fold(link["name"]) or photo == link["path"]:
+                    continue
+                if link.get("district") is not None:                      # a state legislator: only the candidate of this chamber and district
+                    chamber = "upper" if otype == "STATE_LEG_UPPER" else "lower" if otype in ("STATE_LEG_LOWER", "STATE_HOUSE") else None
+                    if chamber != link.get("chamber") or _district_key(district) != _district_key(link["district"]):
+                        continue
+                hits.append((cid, photo))
+            if hits and not dry_run:
+                db.executemany("update candidates set photo_url = ? where id = ?", [(link["path"], cid) for cid, _ in hits])
                 for cid, old in hits:
                     journal.setdefault(str(cid), old)                       # the photo the row had before the first link (for a revert)
-                atomic_write_json(JOURNAL_PATH, journal)
-            changed += len(ids)
-            print(f"{link['name']} ({link['state']}): {len(ids)} row(s)")
+            changed += len(hits)
+            if hits and not link["pid"].startswith("usleg-"):
+                print(f"{link['name']} ({link['state']}): {len(hits)} row(s)")
         if not dry_run:
+            atomic_write_json(JOURNAL_PATH, journal)
             db.commit()
     finally:
         db.close()

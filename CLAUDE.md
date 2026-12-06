@@ -219,6 +219,15 @@ requirements.txt
   (`data-scene`, `data-camera`), so a broadcast display draws its own canvas; three.js is self-hosted in `static/vendor/three/` and loaded only when
   the view is opened. Keep movement smooth: the whole map is three merged buffers (tops, walls, outlines -- never one mesh per area), every redraw
   goes through one animation frame, and a mirroring display glides between the controller's camera positions.
+- **State legislative maps** (owner, 2026-12-06): the national state-legislative map colours each legislature by **control** (blue = Democrats hold every chamber, red = Republicans, purple = split;
+  darker blue/red = the whole legislature flipped; lighter = not decided yet), from `/api/state-legislative/control` (`routes_state_legislative.legislature_control_payload`; baselines in
+  `state_legislature_balance.json` / `state_legislature_control.json`, built by `python -m ingestion.build_state_legislature_balance PEOPLE_DIR` from the Open States people repository --
+  every partisan chamber has a seat bar). A seat's flip is `Office.previous_party` (`python -m ingestion.legislative_previous_party build|apply`; **`apply` changes the database: run it again on the
+  server**), shown with the same dark shading and "+FLIP" label as every other office. Hawaii's and Oklahoma's Senate districts with no election box come from `ingestion/load_summary_table_chambers.py`
+  (winner only, no vote counts; run it on the server too). **Plainly decided multi-seat and single-seat races are called by `race_calling_service.call_clear_legislative_races`** (a lead larger than
+  the vote still to count, or a landslide; 14 days after the election at the latest for the estimate rule), run every legislative cycle by `live_updater` and at start-up.
+  Candidate photographs for legislators: `python -m ingestion.legislator_portraits plan|fetch|publish` (official legislature photographs from the Open States roster, matched on state, chamber,
+  district and name; challengers have no source) then `python -m ingestion.official_portrait apply` (district-aware; **run on the server too**).
 - **Result history keeps no idle repeats**: the writer skips rows a source has already sent; `python -m ingestion.compact_result_history --apply` removes older repeats without changing any shown
   figure (back the database up first; then `--vacuum`).
 - **Never run `ANALYZE` or `PRAGMA optimize` on the election database**: the statistics it writes (`sqlite_stat1`) turned the national map's 0.05 s status query into 4.5 s (35 s on the live site,
