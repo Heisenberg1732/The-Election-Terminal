@@ -2311,15 +2311,15 @@ main { height: 100%; overflow-y: auto; }
 #latvia-office-toggle, #latvia-constituency-detail-panel, #latvia-candidate-list,
 #bulgaria-office-toggle, #bulgaria-round-toggle, #bulgaria-constituency-detail-panel, #bulgaria-candidate-list,
 #serbia-office-toggle, #serbia-region-detail-panel, #serbia-candidate-list,
-#france-office-toggle, #france-region-detail-panel, #france-candidate-list,
+#france-office-toggle, #france-round-toggle, #france-region-detail-panel, #france-candidate-list,
 #italy-office-toggle, #italy-constituency-detail-panel, #italy-candidate-list,
 #poland-office-toggle, #poland-constituency-detail-panel, #poland-candidate-list,
 #slovakia-office-toggle, #slovakia-constituency-detail-panel, #slovakia-candidate-list,
 #andorra-office-toggle, #andorra-constituency-detail-panel, #andorra-candidate-list,
 #switzerland-office-toggle, #switzerland-constituency-detail-panel, #switzerland-candidate-list,
-#slovenia-office-toggle, #slovenia-constituency-detail-panel, #slovenia-candidate-list,
+#slovenia-office-toggle, #slovenia-round-toggle, #slovenia-constituency-detail-panel, #slovenia-candidate-list,
 #estonia-office-toggle, #estonia-constituency-detail-panel, #estonia-candidate-list,
-#mongolia-office-toggle, #mongolia-constituency-detail-panel, #mongolia-candidate-list,
+#mongolia-office-toggle, #mongolia-round-toggle, #mongolia-constituency-detail-panel, #mongolia-candidate-list,
 #legislative-office-toggle, #legislative-detail-panel, #legislative-candidate-list,
 #uk27-office-toggle,
 #presidential-office-toggle, #presidential-round-toggle, #presidential-detail-panel, #presidential-candidate-list,
@@ -2855,6 +2855,14 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .territory-inset-label { font-size: 9px; fill: #333; pointer-events: none; text-anchor: middle; }
 #combined-round-toggle button:disabled { opacity: 0.45; cursor: not-allowed; }
 #presidential-round-toggle button:disabled { opacity: 0.45; cursor: not-allowed; }
+/* The upcoming elections (static/js/upcoming_elections.js): Shade by, Single / Multiselect and the round buttons every election map has, before any vote. */
+.app-layout.country-mode.upcoming-election-mode .color-mode-toggle,
+.app-layout.country-mode.upcoming-election-mode #county-select-mode-toggle { display: flex; }
+.app-layout.country-mode.upcoming-election-mode #county-select-mode-hotkeys { display: block; }
+.app-layout.country-mode.upcoming-election-mode[data-upcoming="france"] #france-round-toggle,
+.app-layout.country-mode.upcoming-election-mode[data-upcoming="slovenia"] #slovenia-round-toggle,
+.app-layout.country-mode.upcoming-election-mode[data-upcoming="mongolia"] #mongolia-round-toggle { display: flex; }
+#france-round-toggle button:disabled, #slovenia-round-toggle button:disabled, #mongolia-round-toggle button:disabled { opacity: 0.45; cursor: not-allowed; }
 .presidential-timeline { margin: 0.2rem 0 0.4rem 1.1rem; padding: 0; }
 /* El Salvador -- 2027 presidential + legislative elections (upcoming: no votes yet, so no shading/multiselect). */
 .app-layout.country-mode.elsalvador-mode #elsalvador-office-toggle { display: flex; }
@@ -3505,6 +3513,10 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .taiwan-township-path.selected,
 .gambia-constituency-path.selected,
 .gambia-area-path.selected,
+.presidential-unit-path.selected, .combined-unit-path.selected, .legislative-unit-path.selected,
+.france-department-path.selected, .italy-constituency-path.selected, .poland-constituency-path.selected, .estonia-constituency-path.selected,
+.slovakia-constituency-path.selected, .andorra-constituency-path.selected, .slovenia-constituency-path.selected, .mongolia-constituency-path.selected,
+.switzerland-constituency-path.selected,
 .nz-electorate-path.selected {
   stroke: #1a1a2e;
   stroke-width: 3.5px;
