@@ -17,7 +17,7 @@ def png_size(name: str) -> tuple[int, int]:
 
 def test_pictures_are_square_and_large_enough():
     assert png_size("share.png") == (1200, 1200)
-    for name, side in (("apple-touch-icon.png", 180), ("icon-192.png", 192), ("icon-512.png", 512)):
+    for name, side in (("favicon-48.png", 48), ("favicon-96.png", 96), ("apple-touch-icon.png", 180), ("icon-192.png", 192), ("icon-512.png", 512)):
         assert png_size(name) == (side, side)
 
 

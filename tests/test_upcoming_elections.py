@@ -45,6 +45,11 @@ def test_two_round_presidential_maps_have_round_buttons_that_start_hidden():
         assert f'[data-upcoming="{key}"] #{key}-round-toggle' in STYLE
 
 
+def test_no_upcoming_election_shows_a_runoff_button():
+    assert 'upcoming-election-mode button[data-round="RUNOFF"] { display: none !important; }' in STYLE
+    assert "RUNOFF" not in SCRIPT
+
+
 def test_presidential_maps_are_shaded_by_candidate_not_party():
     candidate_maps = re.search(r"const CANDIDATE_ONLY_COUNTRY_MAPS = new Set\(\[([^\]]*)\]", MAP_APP).group(1)
     for key in ("france", "slovenia", "mongolia"):
