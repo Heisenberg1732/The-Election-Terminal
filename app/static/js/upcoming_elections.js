@@ -5,8 +5,8 @@
 //   * Shade by (Candidate Strength on a presidential map, Party Strength on a parliamentary one, Flat) -- the same buttons as every other election map;
 //   * Map Selection Mode Single / Multiselect with its F / D / R hotkeys and a Combined Results card in the left panel. Before any vote the card says so and
 //     adds what the map's own units really carry (the seats of a parliamentary unit), never an invented figure;
-//   * the First Round / Runoff buttons on the two-round presidential maps that had none (France, Slovenia, Mongolia). The runoff stays disabled -- with the reason
-//     as its tooltip -- until a first round has produced finalists, as on the generic presidential shell.
+//   * the First Round button on the two-round presidential maps that had none (France, Slovenia, Mongolia). There is no Runoff button on any upcoming map (owner,
+//     2026-12-05): style.css hides it, and it is shown only once a runoff is actually called and necessary.
 // Loaded after map_app.js, whose layers, state and helpers it uses. A new upcoming map needs only an entry in UPCOMING_BESPOKE below (or a manifest event).
 
 // The maps drawn by their own code: unit path selector, what a unit is called, and the round dates/notes of a two-round presidential election.
@@ -108,13 +108,7 @@ function syncUpcomingRoundToggle(key) {
   const rounds = UPCOMING_BESPOKE[key]?.rounds?.();
   if (!toggle || !rounds) return;
   const first = toggle.querySelector('button[data-round="ROUND1"]');
-  const runoff = toggle.querySelector('button[data-round="RUNOFF"]');
   if (first) { first.classList.add("active"); first.title = rounds.first || ""; }
-  if (runoff) {
-    runoff.disabled = true;
-    runoff.classList.remove("active");
-    runoff.title = `${rounds.runoff ? `${rounds.runoff}. ` : ""}The runoff opens only once the first round shows no candidate has won.`;
-  }
 }
 
 // ---- keep the layout classes in step with the map on screen ----

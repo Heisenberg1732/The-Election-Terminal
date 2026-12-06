@@ -2862,6 +2862,8 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .app-layout.country-mode.upcoming-election-mode[data-upcoming="france"] #france-round-toggle,
 .app-layout.country-mode.upcoming-election-mode[data-upcoming="slovenia"] #slovenia-round-toggle,
 .app-layout.country-mode.upcoming-election-mode[data-upcoming="mongolia"] #mongolia-round-toggle { display: flex; }
+/* No Runoff button on any upcoming election (owner, 2026-12-05): it appears only once a runoff is actually called and necessary. */
+.app-layout.upcoming-election-mode button[data-round="RUNOFF"] { display: none !important; }
 #france-round-toggle button:disabled, #slovenia-round-toggle button:disabled, #mongolia-round-toggle button:disabled { opacity: 0.45; cursor: not-allowed; }
 .presidential-timeline { margin: 0.2rem 0 0.4rem 1.1rem; padding: 0; }
 /* El Salvador -- 2027 presidential + legislative elections (upcoming: no votes yet, so no shading/multiselect). */

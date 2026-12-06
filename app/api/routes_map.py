@@ -397,7 +397,7 @@ def _attach_election_results(db: Session, summaries: dict[str, dict], races_by_s
             summaries[fips]["election_result"] = combined
 
 
-@router.get("/")
+@router.api_route("/", methods=["GET", "HEAD"])
 def index(request: Request):
     return templates.TemplateResponse(
         request, "map.html", {"initial_state_fips": None, "state_name": None}
