@@ -119,10 +119,12 @@ def _best(contests: list[Contest]) -> Contest:
     return max(contests, key=lambda c: (sum(1 for x in c.candidates if x.votes), len(c.candidates)))
 
 
-def load_contest(db, office: Office, contest: Contest, when: date, nonpartisan: bool, today: date, seats: int = 1) -> tuple[bool, bool]:
-    """Write one contest. Returns (has_results, called)."""
+def load_contest(db, office: Office, contest: Contest, when: date, nonpartisan: bool, today: date, seats: int = 1, open_only: bool = False) -> tuple[bool, bool]:
+    """Write one contest. Returns (has_results, called). `open_only`: a race the database already holds as CALLED is left exactly as it is."""
     kind = ElectionType.GENERAL if contest.kind == "GENERAL" else ElectionType.PRIMARY
     race = _get_race(db, office, kind, when, contest.party if kind == ElectionType.PRIMARY else None, contest.kind == "RUNOFF")
+    if open_only and race.status == RaceStatus.CALLED:
+        return False, False
     by_name = {c.name: c for c in db.query(Candidate).filter(Candidate.race_id == race.id).all()}
     rows = []
     for c in contest.candidates:
@@ -227,6 +229,7 @@ def main() -> None:
     ap.add_argument("--chambers", default="", help="comma list like 24_upper,26_lower (default: all)")
     ap.add_argument("--cache-dir", default=str(ROOT / "ingestion" / "wikipedia_cache"))
     ap.add_argument("--dry-run", action="store_true")
+    ap.add_argument("--open-only", action="store_true", help="leave every race the database already holds as CALLED untouched (a re-run to fill holes, not to rewrite results)")
     ap.add_argument("--reset", action="store_true", help="first delete every previously loaded state legislative office/race/candidate/result")
     args = ap.parse_args()
     wanted = {c for c in args.chambers.split(",") if c}
@@ -292,7 +295,7 @@ def main() -> None:
                     office = _get_office(db, s["fips"], office_type, did)
                     seats = seats_by_district.get(did, 1)
                     office.seats = seats if seats > 1 else None
-                    has_results, called = load_contest(db, office, contest, when, ch["key"] == "legislature", today, seats)
+                    has_results, called = load_contest(db, office, contest, when, ch["key"] == "legislature", today, seats, args.open_only)
                     n_contests += 1
                     n_results += has_results
                     n_called += called
