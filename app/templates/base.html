@@ -3,6 +3,20 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1" id="viewport-meta">
+  {% set gtm_id = analytics_container() %}
+  {% if gtm_id %}
+  <!-- Google Tag Manager: public website only (security.analytics_container). Visitors in the EEA, UK and Switzerland are measured only after they consent. -->
+  <script nonce="{{ csp_nonce(request) }}">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied", analytics_storage: "denied", wait_for_update: 500,
+      region: ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"] });
+    gtag("consent", "default", { ad_storage: "denied", ad_user_data: "denied", ad_personalization: "denied" });
+    gtag("js", new Date());
+    dataLayer.push({ "gtm.start": new Date().getTime(), event: "gtm.js" });
+  </script>
+  <script async src="https://www.googletagmanager.com/gtm.js?id={{ gtm_id }}" nonce="{{ csp_nonce(request) }}"></script>
+  {% endif %}
   <script nonce="{{ csp_nonce(request) }}">
     // Phones and tablets are shown a page laid out larger than their screen, which the browser shrinks to fit. Sideways it is the computer's own layout (map,
     // sidebars, insets, keys and buttons in their places), a smaller window on a phone than on a tablet so text and buttons stay large enough to read and tap.

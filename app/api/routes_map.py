@@ -101,6 +101,8 @@ templates.env.globals["metternich_enabled"] = metternich_enabled
 templates.env.globals['remote_relay_port'] = broadcast_relay.page_port
 # The page's own inline <script> blocks carry this response's Content-Security-Policy nonce (security.SecurityMiddleware); injected markup cannot.
 templates.env.globals['csp_nonce'] = security.csp_nonce
+# The Google Tag Manager container id on the public website only (None on the owner's computer and in tests): base.html loads nothing without it.
+templates.env.globals['analytics_container'] = security.analytics_container
 # True when this visitor is not on the owner's own computer or network: their broadcast rooms then use long unguessable codes (routes_remote.py).
 templates.env.globals['remote_strong_codes'] = lambda request: not security.is_trusted_network(request.scope)
 
