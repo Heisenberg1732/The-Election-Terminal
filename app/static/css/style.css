@@ -4534,8 +4534,8 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 
 .race-polling-trend { margin-top: 0.5rem; }
 
-.race-polling-polymarket { max-width: 480px; }
-.race-polling-polymarket .reporting { font-size: 0.75rem; color: #888; margin-top: 0.4rem; }
+.race-polling-kalshi { max-width: 480px; }
+.race-polling-kalshi .reporting { font-size: 0.75rem; color: #888; margin-top: 0.4rem; }
 
 .trend-title { font-weight: 700; font-size: 0.8rem; color: #222; text-align: center; margin-bottom: 0.4rem; }
 .trend-grid line { stroke: #eee; stroke-width: 1; }

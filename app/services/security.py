@@ -600,8 +600,8 @@ def register_static_types() -> None:
 # ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
 # Endpoints that call an outside service, start heavy work or send a very large file: a much smaller allowance per visitor.
-COSTLY_PATH_RE = re.compile(r"^/api/state/[^/]+/race/\d+/(?:fundraising|polymarket-odds|polymarket-odds-history)$"
-                            r"|^/api/(?:france|brazil|gambia)/polymarket-odds(?:-history)?$"
+COSTLY_PATH_RE = re.compile(r"^/api/state/[^/]+/race/\d+/(?:fundraising|kalshi-odds|kalshi-odds-history)$"
+                            r"|^/api/(?:france|brazil|gambia)/kalshi-odds(?:-history)?$"
                             r"|^/api/metternich/|^/api/remote/join-info$|^/datasheet\.pdf$|^/api/nz/electorate/")
 BODY_METHODS = {"POST", "PUT", "PATCH", "DELETE"}
 # Paths with their own, larger, validated body limit.

@@ -22,11 +22,11 @@
     <h2 class="race-polling-section-heading">Polling Over Time</h2>
     <div id="race-polling-trend" class="race-polling-trend"></div>
 
-    {% if (not is_generic_ballot and not topic and not country_api_url) or polymarket_api_url %}
-    <div id="race-polling-polymarket-section">
-      <h2 class="race-polling-section-heading">Polymarket Odds</h2>
-      <div id="race-polling-polymarket" class="race-polling-polymarket hint">Loading Polymarket odds…</div>
-      <div id="race-polling-polymarket-trend" class="race-polling-trend"></div>
+    {% if (not is_generic_ballot and not topic and not country_api_url) or kalshi_api_url %}
+    <div id="race-polling-kalshi-section">
+      <h2 class="race-polling-section-heading">Kalshi Odds</h2>
+      <div id="race-polling-kalshi" class="race-polling-kalshi hint">Loading Kalshi odds…</div>
+      <div id="race-polling-kalshi-trend" class="race-polling-trend"></div>
     </div>
     {% endif %}
   </div>
@@ -39,8 +39,8 @@
       raceId: {{ race_id | tojson }},
       topic: {{ topic | tojson }},
       countryApiUrl: {{ country_api_url | default(none) | tojson }},
-      polymarketUrl: {{ polymarket_api_url | default(none) | tojson }},
-      polymarketHistoryUrl: {{ polymarket_history_url | default(none) | tojson }},
+      kalshiUrl: {{ kalshi_api_url | default(none) | tojson }},
+      kalshiHistoryUrl: {{ kalshi_history_url | default(none) | tojson }},
       pageTitle: {{ page_title | tojson }},
     };
   </script>

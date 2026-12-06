@@ -69,7 +69,7 @@ from app.services import security
 from app.services import (
     alaska_client, ap_style_call_service, blanket_primary_states, calendar_service, california_client, early_vote_service,
     call_characterization, city_cluster_service, election_night_summary, fec_service, margin_scenario_service, nbc_call_service, polling_service,
-    polymarket_service, race_calling_service, runoff_states, state_results_coverage, turnout_service,
+    kalshi_service, race_calling_service, runoff_states, state_results_coverage, turnout_service,
     washington_client,
 )
 from app.services.chamber_call_counts import chamber_call_counts
@@ -1283,7 +1283,7 @@ def brazil_polling_round1_page(request: Request):
             "page_title": "Brazil — President (Round 1)", "is_generic_ballot": False,
             "state_fips": None, "race_id": None, "topic": None,
             "poll_country": "BRA", "country_api_url": "/api/brazil/polling/round1", "back_href": "/polls?country=BRA",
-            "polymarket_api_url": "/api/brazil/polymarket-odds", "polymarket_history_url": "/api/brazil/polymarket-odds-history",
+            "kalshi_api_url": "/api/brazil/kalshi-odds", "kalshi_history_url": "/api/brazil/kalshi-odds-history",
         },
     )
 
@@ -1304,7 +1304,7 @@ def brazil_polling_round2_page(request: Request, opponent: str):
             "page_title": f"Brazil — President (Round 2: Lula vs. {opponent_name})", "is_generic_ballot": False,
             "state_fips": None, "race_id": None, "topic": None,
             "poll_country": "BRA", "country_api_url": f"/api/brazil/polling/round2/{opponent}", "back_href": "/polls?country=BRA",
-            "polymarket_api_url": "/api/brazil/polymarket-odds", "polymarket_history_url": "/api/brazil/polymarket-odds-history",
+            "kalshi_api_url": "/api/brazil/kalshi-odds", "kalshi_history_url": "/api/brazil/kalshi-odds-history",
         },
     )
 
@@ -1319,7 +1319,7 @@ def france_polling_round1_page(request: Request):
             "page_title": "France — President (Round 1)", "is_generic_ballot": False,
             "state_fips": None, "race_id": None, "topic": None,
             "poll_country": "FRA", "country_api_url": "/api/france/polling/round1", "back_href": "/polls?country=FRA",
-            "polymarket_api_url": "/api/france/polymarket-odds", "polymarket_history_url": "/api/france/polymarket-odds-history",
+            "kalshi_api_url": "/api/france/kalshi-odds", "kalshi_history_url": "/api/france/kalshi-odds-history",
         },
     )
 
@@ -1516,7 +1516,7 @@ def gambia_polling_page(request: Request):
             "page_title": "The Gambia — President", "is_generic_ballot": False,
             "state_fips": None, "race_id": None, "topic": None,
             "poll_country": "GMB", "country_api_url": "/api/gambia/polling", "back_href": "/polls?country=GMB",
-            "polymarket_api_url": "/api/gambia/polymarket-odds", "polymarket_history_url": "/api/gambia/polymarket-odds-history",
+            "kalshi_api_url": "/api/gambia/kalshi-odds", "kalshi_history_url": "/api/gambia/kalshi-odds-history",
         },
     )
 
@@ -5310,39 +5310,39 @@ def race_polling(fips: str, race_id: int, db: Session = Depends(get_db)):
 # On a public website these three sources are asked at most once per race per interval however many visitors open the page: one visitor's request used to be
 # one (or several) outside requests, so a crowd -- or one script -- could exhaust the FEC key's hourly allowance or get the server's address blocked. A
 # desktop launch keeps asking on every refresh, as before (security.upstream_cache is inert there).
-_POLYMARKET_ODDS_CACHE = security.upstream_cache(20.0)
-_POLYMARKET_HISTORY_CACHE = security.upstream_cache(300.0)
+_KALSHI_ODDS_CACHE = security.upstream_cache(20.0)
+_KALSHI_HISTORY_CACHE = security.upstream_cache(300.0)
 _FEC_CACHE = security.upstream_cache(1800.0)
 
 
-@router.get("/api/state/{fips}/race/{race_id}/polymarket-odds")
-def race_polymarket_odds(fips: str, race_id: int, db: Session = Depends(get_db)):
-    """Live Polymarket win-probability odds for a race (see
-    app/services/polymarket_service.py) -- fetched fresh from Polymarket on
-    every call, never cached, so this always reflects Polymarket's current
+@router.get("/api/state/{fips}/race/{race_id}/kalshi-odds")
+def race_kalshi_odds(fips: str, race_id: int, db: Session = Depends(get_db)):
+    """Live Kalshi win-probability odds for a race (see
+    app/services/kalshi_service.py) -- fetched fresh from Kalshi on
+    every call, never cached, so this always reflects Kalshi's current
     price whenever the polling page is opened or refreshed.
     """
     race = db.get(Race, race_id)
     if race is None:
         raise HTTPException(status_code=404, detail="Unknown race")
 
-    result = _POLYMARKET_ODDS_CACHE.get(("race", race.id), lambda: polymarket_service.fetch_odds_for_race(db, race))
+    result = _KALSHI_ODDS_CACHE.get(("race", race.id), lambda: kalshi_service.fetch_odds_for_race(db, race))
     if result is None:
         return {"available": False}
     return result
 
 
-@router.get("/api/state/{fips}/race/{race_id}/polymarket-odds-history")
-def race_polymarket_odds_history(fips: str, race_id: int, db: Session = Depends(get_db)):
-    """Historical Polymarket price series for a race's "Polymarket Odds Over
-    Time" chart (see app/services/polymarket_service.py) -- fetched fresh
-    from Polymarket's public CLOB API on every call.
+@router.get("/api/state/{fips}/race/{race_id}/kalshi-odds-history")
+def race_kalshi_odds_history(fips: str, race_id: int, db: Session = Depends(get_db)):
+    """Historical Kalshi price series for a race's "Kalshi Odds Over
+    Time" chart (see app/services/kalshi_service.py) -- fetched fresh
+    from Kalshi's public candlestick API on every call.
     """
     race = db.get(Race, race_id)
     if race is None:
         raise HTTPException(status_code=404, detail="Unknown race")
 
-    result = _POLYMARKET_HISTORY_CACHE.get(("race", race.id), lambda: polymarket_service.fetch_odds_history_for_race(db, race))
+    result = _KALSHI_HISTORY_CACHE.get(("race", race.id), lambda: kalshi_service.fetch_odds_history_for_race(db, race))
     if result is None:
         return {"available": False}
     return result
@@ -5449,11 +5449,11 @@ BRAZIL_CANDIDATE_PARTIES = {
 BRAZIL_ELECTION_DATE = {"round1": "2026-10-04", "round2": "2026-10-25"}
 # The same photos the Brazil map uses (BRAZIL_CANDIDATES in map_app.js).
 BRAZIL_CANDIDATE_PHOTOS = {
-    "Lula": "/static/images/brazil_candidates/lula.jpg",
-    "Bolsonaro": "/static/images/brazil_candidates/flavio.jpg",
-    "Caiado": "/static/images/brazil_candidates/caiado.jpg",
-    "Zema": "/static/images/brazil_candidates/zema.jpg",
-    "Santos": "/static/images/brazil_candidates/renan.jpg",
+    "Lula": "/static/images/brazil_candidates/lula_cut.png",
+    "Bolsonaro": "/static/images/brazil_candidates/flavio_cut.png",
+    "Caiado": "/static/images/brazil_candidates/caiado_cut.png",
+    "Zema": "/static/images/brazil_candidates/zema_cut.png",
+    "Santos": "/static/images/brazil_candidates/renan_cut.png",
 }
 
 
@@ -5678,37 +5678,37 @@ def france_polling_round1():
     return _france_polling_response(fr.get("polls", []), fr.get("averaged", []), "round1", fr.get("averageWindow"))
 
 
-@router.get("/api/france/polymarket-odds")
-def france_polymarket_odds():
-    return _POLYMARKET_ODDS_CACHE.get("france", polymarket_service.fetch_france_odds) or {"available": False}
+@router.get("/api/france/kalshi-odds")
+def france_kalshi_odds():
+    return _KALSHI_ODDS_CACHE.get("france", kalshi_service.fetch_france_odds) or {"available": False}
 
 
-@router.get("/api/france/polymarket-odds-history")
-def france_polymarket_odds_history():
-    return _POLYMARKET_HISTORY_CACHE.get("france", polymarket_service.fetch_france_odds_history) or {"available": False}
+@router.get("/api/france/kalshi-odds-history")
+def france_kalshi_odds_history():
+    return _KALSHI_HISTORY_CACHE.get("france", kalshi_service.fetch_france_odds_history) or {"available": False}
 
 
-@router.get("/api/gambia/polymarket-odds")
-def gambia_polymarket_odds():
-    """Live Polymarket odds for The Gambia's presidential election (polymarket_service.fetch_gambia_odds)."""
-    return _POLYMARKET_ODDS_CACHE.get("gambia", polymarket_service.fetch_gambia_odds) or {"available": False}
+@router.get("/api/gambia/kalshi-odds")
+def gambia_kalshi_odds():
+    """Live Kalshi odds for The Gambia's presidential election (kalshi_service.fetch_gambia_odds)."""
+    return _KALSHI_ODDS_CACHE.get("gambia", kalshi_service.fetch_gambia_odds) or {"available": False}
 
 
-@router.get("/api/gambia/polymarket-odds-history")
-def gambia_polymarket_odds_history():
-    return _POLYMARKET_HISTORY_CACHE.get("gambia", polymarket_service.fetch_gambia_odds_history) or {"available": False}
+@router.get("/api/gambia/kalshi-odds-history")
+def gambia_kalshi_odds_history():
+    return _KALSHI_HISTORY_CACHE.get("gambia", kalshi_service.fetch_gambia_odds_history) or {"available": False}
 
 
-@router.get("/api/brazil/polymarket-odds")
-def brazil_polymarket_odds():
-    """Live Polymarket odds for the two finalists (see
-    polymarket_service.fetch_brazil_odds)."""
-    return _POLYMARKET_ODDS_CACHE.get("brazil", polymarket_service.fetch_brazil_odds) or {"available": False}
+@router.get("/api/brazil/kalshi-odds")
+def brazil_kalshi_odds():
+    """Live Kalshi odds for the two finalists (see
+    kalshi_service.fetch_brazil_odds)."""
+    return _KALSHI_ODDS_CACHE.get("brazil", kalshi_service.fetch_brazil_odds) or {"available": False}
 
 
-@router.get("/api/brazil/polymarket-odds-history")
-def brazil_polymarket_odds_history():
-    return _POLYMARKET_HISTORY_CACHE.get("brazil", polymarket_service.fetch_brazil_odds_history) or {"available": False}
+@router.get("/api/brazil/kalshi-odds-history")
+def brazil_kalshi_odds_history():
+    return _KALSHI_HISTORY_CACHE.get("brazil", kalshi_service.fetch_brazil_odds_history) or {"available": False}
 
 
 def _israel_seat_polling(data: dict) -> dict:

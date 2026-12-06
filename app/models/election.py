@@ -861,23 +861,18 @@ class Race(Base):
     polls: Mapped[list["Poll"]] = relationship(back_populates="race")
 
 
-class PolymarketMapping(Base):
-    """Which Polymarket event corresponds to one of this app's races --
-    just the stable pointer (see ingestion/match_polymarket_markets.py for
-    how it's found: Polymarket's public search API + per-candidate name
-    matching, kept only when every major candidate matches with real
-    trading volume behind it). The actual odds are never stored here or
-    anywhere else -- app/services/polymarket_service.py fetches Polymarket
-    live on every request, matching each returned candidate sub-market back
-    to a real Candidate row by name at that same moment, so a page refresh
-    always shows Polymarket's current price, never a stale snapshot.
+class KalshiMapping(Base):
+    """Which Kalshi event corresponds to one of this app's races -- just the stable pointer (ingestion/match_kalshi_markets.py finds it
+    from Kalshi's public API: a series ticker per office/state, then per-candidate name matching, kept only when real, traded markets
+    match this race's actual candidates). The odds are never stored: app/services/kalshi_service.py asks Kalshi live on every request
+    and matches each returned market back to a real Candidate row by name at that moment.
     """
 
-    __tablename__ = "polymarket_mappings"
+    __tablename__ = "kalshi_mappings"
 
     race_id: Mapped[int] = mapped_column(ForeignKey("races.id"), primary_key=True)
-    event_id: Mapped[str] = mapped_column(String, nullable=False)
-    event_slug: Mapped[str] = mapped_column(String, nullable=False)
+    event_ticker: Mapped[str] = mapped_column(String, nullable=False)
+    series_ticker: Mapped[str] = mapped_column(String, nullable=False)
     matched_at: Mapped[datetime] = mapped_column(DateTime, nullable=False)
 
     race: Mapped["Race"] = relationship()
@@ -918,7 +913,7 @@ class FecCandidateMapping(Base):
     fetches OpenFEC live on every request, so a page refresh always shows
     the candidate's most recently filed totals, never a stale snapshot.
 
-    Keyed by Candidate (not Race, unlike PolymarketMapping) since a
+    Keyed by Candidate (not Race, unlike KalshiMapping) since a
     candidate's FEC identity doesn't depend on which of this app's races
     they're attached to -- one real person, one FEC candidate_id.
     """

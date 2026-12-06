@@ -1245,14 +1245,14 @@
     "ingestion/build_france_polls.py",
     "app/api/routes_map.py",
     "app/services/france_polls_updater.py",
-    "app/services/polymarket_service.py",
+    "app/services/kalshi_service.py",
     "app/templates/map.html"
    ],
    "likely_builders": [
     "ingestion/build_france_candidates.py",
     "ingestion/build_france_polls.py",
     "app/services/france_polls_updater.py",
-    "app/services/polymarket_service.py"
+    "app/services/kalshi_service.py"
    ],
    "is_license_or_source_note": false
   },
