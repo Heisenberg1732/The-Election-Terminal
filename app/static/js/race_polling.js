@@ -110,7 +110,7 @@ const config = window.RACE_POLLING_CONFIG;
 // Israel -- see routes_map.py's polls_page own country branch) points
 // straight at its own real, static-JSON-backed API endpoint instead of
 // the state/race-keyed one below; countryApiUrl set is also this page's
-// one signal to skip the Polymarket section/"View on Map" link further
+// one signal to skip the Kalshi section/"View on Map" link further
 // down, neither of which has any real equivalent for these.
 const apiUrl = config.countryApiUrl
   || (config.isGenericBallot
@@ -123,22 +123,22 @@ const statusEl = document.getElementById("race-polling-status");
 const barsEl = document.getElementById("race-polling-bars");
 const tableWrapEl = document.getElementById("race-polling-table-wrap");
 const trendEl = document.getElementById("race-polling-trend");
-const polymarketEl = document.getElementById("race-polling-polymarket");
-const polymarketTrendEl = document.getElementById("race-polling-polymarket-trend");
+const kalshiEl = document.getElementById("race-polling-kalshi");
+const kalshiTrendEl = document.getElementById("race-polling-kalshi-trend");
 
 // Fired in parallel with the polling fetch below (independent data source,
 // no reason to wait on one before starting the other) -- only for a real
 // candidate race, never the generic ballot or a topic poll, since neither
-// of those has a matching Polymarket market. Joined with the polling
+// of those has a matching Kalshi market. Joined with the polling
 // response's colorByName once both resolve, so a candidate reads as the
 // same color in both sections.
-const polymarketPromise = polymarketEl
-  ? fetch(config.polymarketUrl || `/api/state/${config.stateFips}/race/${config.raceId}/polymarket-odds`)
+const kalshiPromise = kalshiEl
+  ? fetch(config.kalshiUrl || `/api/state/${config.stateFips}/race/${config.raceId}/kalshi-odds`)
       .then((r) => r.json())
       .catch(() => ({ available: false }))
   : null;
-const polymarketHistoryPromise = polymarketTrendEl
-  ? fetch(config.polymarketHistoryUrl || `/api/state/${config.stateFips}/race/${config.raceId}/polymarket-odds-history`)
+const kalshiHistoryPromise = kalshiTrendEl
+  ? fetch(config.kalshiHistoryUrl || `/api/state/${config.stateFips}/race/${config.raceId}/kalshi-odds-history`)
       .then((r) => r.json())
       .catch(() => ({ available: false }))
   : null;
@@ -153,8 +153,8 @@ function loadRacePolling(refresh) {
     if (!data.available) {
       if (refresh) return;                                                // keep what is shown over a transient empty answer
       statusEl.textContent = "No public polling available for this race yet.";
-      if (polymarketPromise) polymarketPromise.then((pm) => renderPolymarket(pm, {}));
-      if (polymarketHistoryPromise) polymarketHistoryPromise.then((pm) => renderPolymarketTrend(pm, {}));
+      if (kalshiPromise) kalshiPromise.then((pm) => renderKalshi(pm, {}));
+      if (kalshiHistoryPromise) kalshiHistoryPromise.then((pm) => renderKalshiTrend(pm, {}));
       return;
     }
     if (statusEl.isConnected) statusEl.remove();
@@ -194,8 +194,8 @@ function loadRacePolling(refresh) {
     renderBars(data, colorByName);
     renderTable(data, colorByName);
     renderTrend(data, colorByName);
-    if (polymarketPromise) polymarketPromise.then((pm) => renderPolymarket(pm, colorByName));
-    if (polymarketHistoryPromise) polymarketHistoryPromise.then((pm) => renderPolymarketTrend(pm, colorByName));
+    if (kalshiPromise) kalshiPromise.then((pm) => renderKalshi(pm, colorByName));
+    if (kalshiHistoryPromise) kalshiHistoryPromise.then((pm) => renderKalshiTrend(pm, colorByName));
   })
   .catch(() => {
     if (!refresh) statusEl.textContent = "Could not load polling data.";  // a failed refresh never blanks the page
@@ -208,18 +208,31 @@ window.addEventListener("polling:changed", (evt) => {
   if (prefixes.some((prefix) => apiUrl.startsWith(prefix))) loadRacePolling(true);
 });
 
-// ---------- Polymarket odds (live -- fetched fresh on every page load,
-// never cached, so this always reflects Polymarket's current price) ----------
+// ---------- Kalshi odds (live -- fetched fresh on every page load,
+// never cached, so this always reflects Kalshi's current price) ----------
 
-function renderPolymarket(pm, colorByName) {
-  if (!polymarketEl) return;
+function renderKalshi(pm, colorByName) {
+  if (!kalshiEl) return;
   if (!pm || !pm.available || !pm.odds || !pm.odds.length) {
-    polymarketEl.textContent = "No Polymarket market found for this race.";
+    kalshiEl.textContent = "No Kalshi market found for this race.";
     return;
   }
+  // A candidate no poll covers is coloured the way the polling bars colour them (party colour in a general election, the party's shades in a primary), never by list position.
+  const shadeCounts = { DEM: 0, REP: 0 };
   const rows = pm.odds.map((o, i) => {
     const pct = o.probability * 100;
-    const color = colorByName[o.candidate_name] || PALETTE[i % PALETTE.length];
+    const family = partyColorFamily(o.party);
+    let color = colorByName[o.candidate_name];
+    if (!color) {
+      if (pm.election_type === "PRIMARY" && (family === "DEM" || family === "REP")) {
+        const shades = family === "DEM" ? DEM_SHADES : REP_SHADES;
+        color = shades[shadeCounts[family]++ % shades.length];
+      } else if (pm.election_type === "GENERAL" && PARTY_HEX[family]) {
+        color = PARTY_HEX[family];
+      } else {
+        color = PALETTE[i % PALETTE.length];
+      }
+    }
     const partyLabel = abbreviateParty(o.party);
     const photo = candidatePhotoHtml(o, color);
     return `
@@ -232,17 +245,17 @@ function renderPolymarket(pm, colorByName) {
       </div>
     `;
   }).join("");
-  polymarketEl.classList.remove("hint");
-  polymarketEl.innerHTML = `
+  kalshiEl.classList.remove("hint");
+  kalshiEl.innerHTML = `
     ${rows}
-    <div class="reporting">Live odds from ${pollSafeUrl(pm.event_url) ? `<a href="${pollSafeUrl(pm.event_url)}" target="_blank" rel="noopener noreferrer">Polymarket</a>` : "Polymarket"} — refreshed on every page load.</div>
+    <div class="reporting">Live odds from ${pollSafeUrl(pm.event_url) ? `<a href="${pollSafeUrl(pm.event_url)}" target="_blank" rel="noopener noreferrer">Kalshi</a>` : "Kalshi"} — refreshed on every page load.</div>
   `;
 }
 
-function renderPolymarketTrend(pm, colorByName) {
-  if (!polymarketTrendEl) return;
+function renderKalshiTrend(pm, colorByName) {
+  if (!kalshiTrendEl) return;
   if (!pm || !pm.available || !pm.points || pm.points.length < 2) {
-    polymarketTrendEl.innerHTML = '<p class="hint">Not enough Polymarket price history yet for a trend line.</p>';
+    kalshiTrendEl.innerHTML = '<p class="hint">Not enough Kalshi price history yet for a trend line.</p>';
     return;
   }
   const series = pm.series.map((s, i) => ({
@@ -250,8 +263,8 @@ function renderPolymarketTrend(pm, colorByName) {
     label: s.name,
     color: colorByName[s.name] || PARTY_HEX[partyColorFamily(s.party)] || PALETTE[i % PALETTE.length],
   }));
-  drawTrendChart(polymarketTrendEl, series, pm.points, {
-    title: `${config.pageTitle} — Polymarket`,
+  drawTrendChart(kalshiTrendEl, series, pm.points, {
+    title: `${config.pageTitle} — Kalshi`,
     electionDateIso: pm.election_date,
     yAxisLabel: "Implied Win Probability",
     tooltipValueLabel: (v) => `${(v * 100).toFixed(2)}%`,
@@ -700,8 +713,8 @@ function localLinearFit(xs, ys, x0) {
 }
 
 // Generic date/value line chart -- built for the polling trend above, and
-// reused as-is by renderPolymarketTrend below (see race_polling.js's
-// Polymarket section) so both charts share one hover/tooltip/axis
+// reused as-is by renderKalshiTrend below (see race_polling.js's
+// Kalshi section) so both charts share one hover/tooltip/axis
 // implementation rather than two near-identical copies of the same D3 code.
 // `series`: [{key, label, color}]. `points`: [{date: "YYYY-MM-DD", values: {key: 0..1}}].
 function drawTrendChart(container, series, points, opts) {

@@ -44,7 +44,7 @@ import httpx
 from app.db import SessionLocal, init_db
 from app.models.election import ElectionType, FecCandidateMapping, Office, OfficeType, Race, State
 from app.services.fec_service import FEC_CYCLE, api_key
-from app.services.polymarket_service import last_name, party_family
+from app.services.kalshi_service import last_name, party_family
 
 FEC_BASE_URL = "https://api.open.fec.gov/v1"
 

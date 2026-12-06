@@ -29,23 +29,14 @@ def test_year_less_field_dates_take_their_range_end_in_2026():
     assert parse_field_date("not a date") is None
 
 
-def test_brazil_polymarket_only_lists_open_finalist_markets(monkeypatch):
-    from app.services import polymarket_service
+def test_brazil_kalshi_lists_only_the_finalists_with_the_map_pictures(monkeypatch):
+    from app.services import kalshi_service
 
-    def market(title, yes, closed):
-        return {"groupItemTitle": title, "closed": closed, "outcomes": '["Yes","No"]', "outcomePrices": f'["{yes}","{1 - yes}"]', "volumeNum": 10}
+    def market(title, yes, result=""):
+        return {"ticker": "K-" + title[:3], "yes_sub_title": title, "status": "finalized", "result": result, "volume_fp": "10", "last_price_dollars": str(yes)}
 
-    event = {"markets": [market("Luiz Inácio Lula da Silva", 0.145, False), market("Flávio Bolsonaro", 0.8595, False),
-                         market("Jair Bolsonaro", 0.0, True), market("Ronaldo Caiado", 0.0, True)]}
-
-    class FakeResp:
-        def raise_for_status(self):
-            pass
-
-        def json(self):
-            return event
-
-    monkeypatch.setattr(polymarket_service.httpx, "get", lambda *a, **k: FakeResp())
-    odds = polymarket_service.fetch_brazil_odds()
-    assert [o["candidate_name"] for o in odds["odds"]] == ["Flávio Bolsonaro", "Luiz Inácio Lula da Silva"]
-    assert odds["odds"][0]["photo_url"].endswith("flavio.jpg") and odds["odds"][1]["photo_url"].endswith("lula.jpg")
+    markets = [market("Luiz Inácio Lula da Silva", 0.996, "yes"), market("Flávio Bolsonaro", 0.004, "no"), market("Jair Bolsonaro", 0.001, "no"), market("Ronaldo Caiado", 0.0, "no")]
+    monkeypatch.setattr(kalshi_service, "_get", lambda *a, **k: {"event": {"event_ticker": "KXBRPRES-26", "series_ticker": "KXBRPRES"}, "markets": markets})
+    odds = kalshi_service.fetch_brazil_odds()
+    assert [o["candidate_name"] for o in odds["odds"]] == ["Luiz Inácio Lula da Silva", "Flávio Bolsonaro"]
+    assert odds["odds"][0]["photo_url"].endswith("lula_cut.png") and odds["odds"][1]["photo_url"].endswith("flavio_cut.png")

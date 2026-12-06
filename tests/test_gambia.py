@@ -7,7 +7,7 @@ import pytest
 from app.services import gambia_alkamba_client as alkamba
 from app.services import gambia_relay as relay
 from app.services import gambia_standard_client as standard
-from app.services import polymarket_service as polymarket
+from app.services import kalshi_service as kalshi
 from app.services.gambia_presidential_updater import next_wait
 from ingestion import build_gambia_presidential_results as build
 from ingestion.build_gambia_baseline_2021 import AREA_OF
@@ -103,21 +103,14 @@ def test_a_lead_nobody_can_overtake_wins(tmp_path):
     assert national["winner"] == {"candidate": "adama-barrow", "basis": "unreachable"} and national["callCharacterization"] is None
 
 
-def test_the_polls_page_odds_list_only_open_markets_of_candidates_on_the_ballot(monkeypatch):
-    def market(title, yes, closed=False):
-        return {"groupItemTitle": title, "outcomes": '["Yes", "No"]', "outcomePrices": f'["{yes}", "{1 - yes}"]', "volumeNum": 10, "closed": closed}
+def test_the_polls_page_odds_list_only_candidates_on_the_ballot(monkeypatch):
+    def market(title, price):
+        return {"ticker": "K-" + title[:3], "yes_sub_title": title, "status": "active", "volume_fp": "10", "yes_bid_dollars": str(price), "yes_ask_dollars": str(price),
+                "last_price_dollars": str(price)}
 
-    event = {"markets": [market("Ousainou Darboe", 0.4), market("Adama Barrow", 0.5), market("Mama Kandeh", 0.01), market("Talib Ahmed Bensouda", 0.02, closed=True)]}
-
-    class Response:
-        def raise_for_status(self):
-            pass
-
-        def json(self):
-            return event
-
-    monkeypatch.setattr(polymarket.httpx, "get", lambda *a, **k: Response())
-    odds = polymarket.fetch_gambia_odds()["odds"]
+    markets = [market("Ousainou Darboe", 0.4), market("Adama Barrow", 0.5), market("Somebody Notstanding", 0.02)]
+    monkeypatch.setattr(kalshi, "_get", lambda *a, **k: {"event": {"event_ticker": "KXTHEGAMBIAPRES-26", "series_ticker": "KXTHEGAMBIAPRES"}, "markets": markets})
+    odds = kalshi.fetch_gambia_odds()["odds"]
     assert [(o["candidate_name"], o["probability"]) for o in odds] == [("Adama Barrow", 0.5), ("Ousainou Darboe", 0.4)]
 
 
