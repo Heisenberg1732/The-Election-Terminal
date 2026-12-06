@@ -146,16 +146,10 @@ function gambiaCountHtml(unit) {
   return expectedVoteInHtml(unit.expectedFraction, unit.votesLeft);
 }
 
-function gambiaUnitTooltipHtml(name, subtitle, unit, { fraction, left, footer = "", previous = null } = {}) {
-  const head = `<strong>${escapeHtmlAttr(name)}</strong><div class="tooltip-more">${escapeHtmlAttr(subtitle)}</div>`;
+function gambiaUnitTooltipHtml(name, subtitle, unit, { fraction, left, footer = "" } = {}) {
+  const head = `<strong>${escapeHtmlAttr(name)}</strong>${subtitle ? `<div class="tooltip-more">${escapeHtmlAttr(subtitle)}</div>` : ""}`;
   const ranked = gambiaRanked(unit);
-  if (!ranked.length) {
-    const last = previous && previous.total ? Object.entries(previous.votes).sort((a, b) => b[1] - a[1])[0] : null;
-    const was = last ? gambiaResults.previous.candidates.find((p) => p.id === last[0]) : null;
-    return `${head}<div class="tooltip-candidate">${gambiaPollsClosed() ? "No result declared yet" : gambiaStatusText()}</div>`
-      + `<div class="tooltip-more">${unit.registered.toLocaleString("en-US")} registered voters</div>`
-      + (was ? `<div class="tooltip-more">2021: ${escapeHtmlAttr(gambiaCandidateLabel(was))} ${((100 * last[1]) / previous.total).toFixed(1)}%</div>` : "");
-  }
+  if (!ranked.length) return `${head}<div class="tooltip-candidate">No results are in</div>`;
   const rows = ranked.slice(0, 3).map((e) =>
     `<div class="tooltip-candidate">${partyColorPhotoHtml(e.candidate.photo, e.candidate.color)}${escapeHtmlAttr(gambiaCandidateLabel(e.candidate))}: ${e.votes.toLocaleString("en-US")} - ${e.pct.toFixed(2)}%</div>`).join("");
   const rest = ranked.length - 3;
@@ -168,8 +162,8 @@ function gambiaUnitTooltipHtml(name, subtitle, unit, { fraction, left, footer = 
 function gambiaAreaTooltipHtml(id) {
   const area = gambiaResults?.areas[id];
   if (!area) return "<strong>The Gambia</strong><br>Result unavailable";
-  return gambiaUnitTooltipHtml(area.name, "Administrative area — President", area, {
-    fraction: area.expectedFraction, left: area.votesLeft, previous: gambiaResults.previous.areas[id],
+  return gambiaUnitTooltipHtml(area.name, "", area, {
+    fraction: area.expectedFraction, left: area.votesLeft,
   });
 }
 function gambiaConstituencyStateText(c) {
@@ -180,7 +174,7 @@ function gambiaConstituencyTooltipHtml(id) {
   const c = gambiaResults?.constituencies[id];
   if (!c) return "<strong>The Gambia</strong><br>Result unavailable";
   return gambiaUnitTooltipHtml(c.name, `${gambiaResults.areas[c.area].name} — constituency`, c, {
-    fraction: c.fraction, left: c.votesLeft, previous: gambiaResults.previous.constituencies[id],
+    fraction: c.fraction, left: c.votesLeft,
     footer: `<div class="tooltip-more">${escapeHtmlAttr(gambiaConstituencyStateText(c))}</div>`,
   });
 }
