@@ -12553,17 +12553,14 @@ function serbiaSummaryCounted(nat, live) {
   return live ? serbiaReportingHtml(nat) : countedBarHtml(0, "No votes counted yet");
 }
 
-// Before the count: who is on the ballot (the commission's own proclamations), then who has only announced.
+// Before the count: who is on the ballot -- only the candidates the commission has proclaimed (owner, 2026-12-06); announced runs are not listed.
 function serbiaBallotHtml(r) {
   const approved = r.lists.filter((l) => l.ballot === "APPROVED");
-  const announced = r.lists.filter((l) => l.ballot !== "APPROVED");
-  const row = (l) => serbiaListRowHtml(l, null, null, { note: l.approvedOn ? `${l.party} · Approved ${formatRaceDate(l.approvedOn)}` : l.party || "" });
-  const group = (title, rows) => (rows.length ? `<h4>${title}</h4>${rows.map(row).join("")}` : "");
+  const row = (l) => serbiaListRowHtml(l, null, null, { note: l.party || "" });
   const notes = [];
   if (!r.ballotFinal && r.finalListDate) notes.push(`Candidates have until ${formatRaceDate(r.nominationDeadline)} to file 10,000 signatures. The Election Commission publishes the final list by ${formatRaceDate(r.finalListDate)}.`);
-  if (r.unknownApproved) notes.push(`The Election Commission has approved ${r.unknownApproved} more candidate${r.unknownApproved === 1 ? "" : "s"} not yet added here.`);
-  if (!r.lists.length) return `<p class="hint">Candidates not proclaimed yet.</p>`;
-  return `<div class="serbia-ballot">${group("On the ballot", approved)}${group("Announced, not yet approved", announced)}</div>${notes.map((n) => `<p class="hint">${n}</p>`).join("")}`;
+  if (!approved.length) return `<p class="hint">No candidates proclaimed yet.</p>${notes.map((n) => `<p class="hint">${n}</p>`).join("")}`;
+  return `<div class="serbia-ballot"><h4>On the ballot</h4>${approved.map(row).join("")}</div>${notes.map((n) => `<p class="hint">${n}</p>`).join("")}`;
 }
 
 function renderSerbiaPresidentSummary() {
