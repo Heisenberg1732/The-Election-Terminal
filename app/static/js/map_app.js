@@ -526,6 +526,8 @@ function countyNoun(stateFips, { plural = false, capitalize = false } = {}) {
     : mode === "country" && activeCountryMap === "israel" ? { singular: "district", plural: "districts" }
     : mode === "country" && activeCountryMap === "serbia" ? { singular: "municipality", plural: "municipalities" }
     : mode === "country" && activeCountryMap === "canada" && currentCanadaProvinceId === "alberta" ? { singular: "electoral division", plural: "electoral divisions" }
+    // The upcoming elections (static/js/upcoming_elections.js): what their own map units are
+    : mode === "country" && typeof upcomingNoun === "function" && upcomingNoun() ? upcomingNoun()
     : mode === "country" ? { singular: "department", plural: "departments" }
     : mode === "state" && subdivisionIsMunicipal(stateFips) ? { singular: "municipality", plural: "municipalities" }
     : COUNTY_NOUN_OVERRIDES[stateFips];
@@ -820,11 +822,12 @@ const appLayout = document.getElementById("app-layout");
 
 // Shade by: the first button (data-mode MARGIN) is "Candidate Strength" on a candidate election (president, senator, governor, a referendum's options, ...) and "Party Strength" where parties are
 // what is shaded (a parliamentary / party-list election, state legislative control, the party split of early ballots); the second (RAW) is "Flat" everywhere. The mode values themselves are unchanged.
-const CANDIDATE_ONLY_COUNTRY_MAPS = new Set(["peru", "colombia", "portugal", "costarica", "brazil", "france", "gambia"]);   // presidential elections
+const CANDIDATE_ONLY_COUNTRY_MAPS = new Set(["peru", "colombia", "portugal", "costarica", "brazil", "france", "gambia", "slovenia", "mongolia"]);   // presidential elections
 function colorModeStrengthLabel() {
   if (mode === "country") {
     const key = activeCountryMap;
     if (typeof presidentialEventFor === "function" && presidentialEventFor(key)) return "Candidate Strength";
+    if (typeof combinedEventFor === "function" && combinedEventFor(key)) return "Candidate Strength";     // the combined elections show their presidential office
     if (CANDIDATE_ONLY_COUNTRY_MAPS.has(key)) return "Candidate Strength";
     if (key === "serbia") return serbiaOffice === "PRESIDENT" ? "Candidate Strength" : "Party Strength";
     if (key === "elsalvador") return elsalvadorOffice === "PRESIDENT" ? "Candidate Strength" : "Party Strength";
@@ -8211,7 +8214,7 @@ function enterSlovakiaFromWorld() {
   }
   if (navDropdownElectionEl) navDropdownElectionEl.classList.add("hidden");
   if (slovakiaTopbarLabelEl) slovakiaTopbarLabelEl.classList.remove("hidden");
-  document.title = "Polish Parliamentary Election — Slovakia";
+  document.title = "Slovak Parliamentary Election — Slovakia";
   document.querySelectorAll("#slovakia-office-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.office === "PARLIAMENT"));
   appLayout.classList.add("slovakia-election-selected");
   fetchSlovakiaConstituenciesGeojson().then((geojson) => {
@@ -9316,13 +9319,18 @@ function renderCombinedSidebar(ev) {
   });
 }
 
-// Presidential office only for now (the legislative offices were removed and will be revisited): the office toggle stays hidden, the round buttons show,
-// and Runoff is disabled until the first round produces finalists.
+// Presidential office only for now (the legislative offices were removed and will be revisited): the office toggle shows just the presidential button
+// (selected on entry, like Brazil's President), the round buttons show, and Runoff is disabled until the first round produces finalists.
 function syncCombinedControls(ev) {
   const roundToggle = document.getElementById("combined-round-toggle");
   const officeToggle = document.getElementById("combined-office-toggle");
   const chamberToggle = document.getElementById("combined-chamber-toggle");
-  if (officeToggle) officeToggle.style.display = "none";
+  if (officeToggle) {
+    officeToggle.style.display = "flex";
+    officeToggle.querySelectorAll("button").forEach((b) => { b.style.display = b.dataset.office === "PRESIDENT" ? "" : "none"; b.classList.toggle("active", b.dataset.office === "PRESIDENT"); });
+    const presidentBtn = officeToggle.querySelector('button[data-office="PRESIDENT"]');
+    if (presidentBtn) presidentBtn.textContent = combinedOfficeOf(ev, "PRESIDENT").title;
+  }
   if (chamberToggle) chamberToggle.style.display = "none";
   if (roundToggle) {
     roundToggle.style.display = "flex";
@@ -9378,10 +9386,10 @@ function enterCombinedShell(key) {
     const img = combinedTopbarLabelEl.querySelector("img");
     const text = combinedTopbarLabelEl.querySelector("span");
     if (img) img.src = `/static/images/flags/${ev.flag}`;
-    if (text) text.textContent = ev.country;
+    if (text) text.textContent = `${ev.country} — ${combinedOfficeOf(ev, "PRESIDENT").title}`;      // named like every other presidential map
     combinedTopbarLabelEl.classList.remove("hidden");
   }
-  document.title = `${ev.country} Elections`;
+  document.title = `${ev.country} ${combinedOfficeOf(ev, "PRESIDENT").title}`;
   combinedOffice = "PRESIDENT";
   combinedRound = "ROUND1";
   appLayout.classList.add("combined-election-selected");
@@ -33134,6 +33142,8 @@ function applySelectedCountyHighlight() {
   if (appLayout.classList.contains("alberta-referendum-selected")) {
     canadaRidingLayer.selectAll("path.canada-riding-path").classed("selected", (d) => selectedCountyFips.has(d.properties.id));
   }
+  // The upcoming elections' units (static/js/upcoming_elections.js)
+  if (typeof upcomingHighlightSelection === "function") upcomingHighlightSelection();
   // The Gambia's areas, and one area's constituencies (static/js/gambia.js)
   gambiaLayer.selectAll("path.gambia-area-path").classed("selected", (d) => selectedCountyFips.has(d?.id));
   if (appLayout.classList.contains("gambia-constituency-selected")) {
@@ -33346,12 +33356,18 @@ function renderMultiselectSummary() {
     multiselectSummaryTitleEl.textContent = `Selected ${countyNoun(currentStateFips, { plural: true, capitalize: true })}`;
   }
 
+  if (typeof upcomingActive === "function" && upcomingActive()) lastCountyFeatures = upcomingFeatures();      // an upcoming election's units, read from the map on screen
   const selected = lastCountyFeatures.filter((f) => selectedCountyFips.has(f.properties.fips));
   const nounSingular = countyNoun(currentStateFips);
   const nounPlural = countyNoun(currentStateFips, { plural: true });
 
   if (!selected.length) {
     multiselectTotalsEl.innerHTML = `<p class="hint">Click ${nounPlural} on the map to add them.</p>`;
+    return;
+  }
+
+  if (typeof upcomingActive === "function" && upcomingActive()) {
+    multiselectTotalsEl.innerHTML = upcomingMultiselectHtml(selected);
     return;
   }
 
