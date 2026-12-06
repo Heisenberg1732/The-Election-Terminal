@@ -158,6 +158,20 @@ def _flat(data: bytes) -> bytes:
     return buf.getvalue()
 
 
+def _save_all(manifest, links, state_file: Path, done: dict) -> None:
+    """Writes the manifest, the link records and the progress file; Windows can refuse a file replace for a moment while another program reads the file, so each write is retried."""
+    for write in (lambda: portrait_manifest.save(manifest), lambda: atomic_write_json(op.LINKS_PATH, sorted(links, key=lambda l: (l["state"], l["name"]))),
+                  lambda: atomic_write_json(state_file, done)):
+        for attempt in range(8):
+            try:
+                write()
+                break
+            except PermissionError:
+                if attempt == 7:
+                    raise
+                time.sleep(3)
+
+
 def publish(work: Path, limit: int | None) -> None:
     entries = json.loads((work / "plan.json").read_text(encoding="utf-8"))
     images = work / "images"
@@ -215,13 +229,9 @@ def publish(work: Path, limit: int | None) -> None:
             link_pids.add(pid)
         done[pid] = "ok"
         if tried % 50 == 0:
-            portrait_manifest.save(manifest)
-            atomic_write_json(op.LINKS_PATH, sorted(links, key=lambda l: (l["state"], l["name"])))
-            atomic_write_json(state_file, done)
+            _save_all(manifest, links, state_file, done)
             print(f"{tried} processed ({sum(1 for v in done.values() if v == 'ok')} published) {time.time() - t0:.0f}s", flush=True)
-    portrait_manifest.save(manifest)
-    atomic_write_json(op.LINKS_PATH, sorted(links, key=lambda l: (l["state"], l["name"])))
-    atomic_write_json(state_file, done)
+    _save_all(manifest, links, state_file, done)
     reasons: dict[str, int] = defaultdict(int)
     for v in done.values():
         reasons[v.split(":")[0][:40]] += 1

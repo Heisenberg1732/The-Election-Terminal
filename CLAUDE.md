@@ -228,6 +228,12 @@ requirements.txt
   the vote still to count, or a landslide; 14 days after the election at the latest for the estimate rule), run every legislative cycle by `live_updater` and at start-up.
   Candidate photographs for legislators: `python -m ingestion.legislator_portraits plan|fetch|publish` (official legislature photographs from the Open States roster, matched on state, chamber,
   district and name; challengers have no source) then `python -m ingestion.official_portrait apply` (district-aware; **run on the server too**).
+- **Prediction-market odds are Kalshi's** (owner, 2026-12-06; Polymarket is gone). `app/services/kalshi_service.py` asks Kalshi's public trade API (no key) live for every U.S. Senate / Governor
+  race that has polls (or had odds): `ingestion/match_kalshi_markets.py [--commit]` stores the event pointer in `kalshi_mappings` (**changes the database: run it again on the server after a publish**);
+  Brazil, The Gambia and France use fixed events (`KXBRPRES-26`, `KXTHEGAMBIAPRES-26`, `KXFRENCHPRES-27`). Events Kalshi settled before its live-data cutoff are read from its `/historical` endpoints
+  (markets and candlesticks). A price is the middle of the best bid and ask (the last trade when they are far apart); a settled market shows 100% / 0%. **Odds show the same picture as results and polls**:
+  Kalshi sends none, so U.S. candidates use `Candidate.photo_url`, Brazil the `*_cut.png` cutouts the map uses (the polls API uses them too), Gambia `portrait_manifest.canonical_for`, France
+  `france_candidates.json`; a candidate no poll covers is coloured by `race_polling.js` the way the polling bars are. Do not add markets Polymarket never had.
 - **Result history keeps no idle repeats**: the writer skips rows a source has already sent; `python -m ingestion.compact_result_history --apply` removes older repeats without changing any shown
   figure (back the database up first; then `--vacuum`).
 - **Never run `ANALYZE` or `PRAGMA optimize` on the election database**: the statistics it writes (`sqlite_stat1`) turned the national map's 0.05 s status query into 4.5 s (35 s on the live site,

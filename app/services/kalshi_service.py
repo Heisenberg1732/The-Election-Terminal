@@ -318,6 +318,8 @@ def _history_payload(event: dict, listed: list[tuple[str, str | None, str]], ele
                 continue
             series.append({"name": name, "party": party})
             for day, probability in history:
+                if day < start_date:
+                    continue
                 points_by_date.setdefault(day, {})[name] = probability
     if not series or len(points_by_date) < 2:
         return None
