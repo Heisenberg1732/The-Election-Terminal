@@ -5,8 +5,8 @@ Two different things, never mixed:
     decision proclaiming the candidate. That is read from RIK's own decisions
     feed (app/services/serbia_rik_client.py, `decisions`), never typed in here.
   * ANNOUNCED -- the person has declared a candidacy but RIK has not proclaimed
-    it. Shown as announced, and dropped once the commission's final list is due
-    (FINAL_LIST_DATE) if they were never proclaimed.
+    it. NOT shown (owner, 2026-12-06): the page lists only proclaimed candidates,
+    so it matches the real ballot; a person appears the day RIK proclaims them.
 
 This table only says who each person is: the name to show, what they stand for,
 a map colour and how RIK writes the name (`match`: the first letters of the first

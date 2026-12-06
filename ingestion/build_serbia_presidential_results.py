@@ -49,6 +49,7 @@ SOURCES = [
     "https://en.wikipedia.org/wiki/2026_Serbian_presidential_election",
     "https://electionindex.org/election/serbia-presidential-2026",
 ]
+UNKNOWN_NUMBER_BASE = 900  # ballot numbers for a proclaimed candidate the table has no entry for (RIK numbers the real ballot itself)
 PROCLAMATION = re.compile(r"О ПРОГЛАШЕЊУ (.+?) ЗА КАНДИДАТА ЗА ПРЕДСЕДНИКА РЕПУБЛИКЕ")
 
 PALETTE = ["#1f77b4", "#d62728", "#2ca02c", "#ff7f0e", "#9467bd", "#8c564b", "#e377c2", "#17becf", "#bcbd22", "#7f7f7f"]
@@ -105,16 +106,21 @@ def read_ballot(client: rik.RikClient, round_id: int, election_type: int, previo
 
 
 def candidates_from(ballot: dict) -> tuple[list[dict], bool]:
-    """(the candidates to show, whether this is the commission's final list). Approved candidates first, in the order
-    they were approved; then the announced ones by surname. The announced ones go once RIK has been read after the
-    day its final list was due."""
+    """(the candidates to show, whether this is the commission's final list). Only candidates the commission has
+    proclaimed are listed (owner, 2026-12-06): in the order they were approved, then any proclaimed person the table
+    does not know yet, named as RIK's decision writes it. Someone who has only announced a run is not on the list;
+    they appear the day RIK proclaims them. The list is final once RIK has been read after the day its final list
+    was due."""
     approvals = ballot.get("approvals") or {}
     checked = (ballot.get("checkedAt") or "")[:10]
     final = bool(approvals) and checked > roster.FINAL_LIST_DATE
-    rows = [candidate_row(c, c["id"], approval=approvals.get(str(c["id"]))) for c in roster.CANDIDATES]
-    approved = sorted((r for r in rows if r["ballot"] == "APPROVED"), key=lambda r: (r["approvedOn"] or "", r["number"]))
-    announced = [] if final else sorted((r for r in rows if r["ballot"] == "ANNOUNCED"), key=lambda r: r["name"].split()[-1])
-    return approved + announced, final
+    rows = [candidate_row(c, c["id"], approval=approvals[str(c["id"])]) for c in roster.CANDIDATES if str(c["id"]) in approvals]
+    for index, unknown in enumerate(ballot.get("unknown") or []):
+        match = PROCLAMATION.search(roster.cyrillic_key(unknown.get("title", "")))
+        row = candidate_row(None, UNKNOWN_NUMBER_BASE + index, match[1] if match else unknown.get("title", ""))
+        row.update(approvedOn=unknown.get("date"), approvalUrl=unknown.get("url"))
+        rows.append(row)
+    return sorted(rows, key=lambda r: (r["approvedOn"] or "", r["number"])), final
 
 
 def result_lists(results: rik.Results, ballot: dict) -> list[dict]:

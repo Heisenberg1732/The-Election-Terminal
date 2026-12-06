@@ -201,7 +201,7 @@ def test_only_a_proclamation_by_the_republic_commission_puts_a_candidate_on_the_
     assert data["status"] == "SCHEDULED" and data["electionDate"] == "2026-12-27" and data["round"]["national"] is None
     assert [c["name"] for c in data["candidates"] if c["ballot"] == "APPROVED"] == ["Radomir Saičić"]
     assert data["candidates"][0]["approvedOn"] == "2026-12-02" and data["candidates"][0]["approvalUrl"]
-    assert "Ivica Dačić" in [c["name"] for c in data["candidates"] if c["ballot"] == "ANNOUNCED"] and not data["ballotFinal"]
+    assert [c["name"] for c in data["candidates"]] == ["Radomir Saičić"] and not data["ballotFinal"]  # an announced run is not listed
 
 
 def test_the_ballot_read_so_far_is_kept_and_the_announced_go_once_the_final_list_is_due():
@@ -209,8 +209,10 @@ def test_the_ballot_read_so_far_is_kept_and_the_announced_go_once_the_final_list
     later = pres.build(_FakeRik([_decision("РЕШЕЊЕ О ПРОГЛАШЕЊУ ЗОРАНЕ МИХАЈЛОВИЋ ЗА КАНДИДАТА ЗА ПРЕДСЕДНИКА РЕПУБЛИКЕ", day=7),
                                  _decision("РЕШЕЊЕ О ПРОГЛАШЕЊУ НЕПОЗНАТЕ ОСОБЕ ЗА КАНДИДАТА ЗА ПРЕДСЕДНИКА РЕПУБЛИКЕ", day=8)]),
                        previous=first, now=datetime(2026, 12, 12, 9, tzinfo=pres.BELGRADE))
-    assert later["ballotFinal"] and [c["name"] for c in later["candidates"]] == ["Radomir Saičić", "Zorana Mihajlović"]
+    assert later["ballotFinal"] and [c["name"] for c in later["candidates"]][:2] == ["Radomir Saičić", "Zorana Mihajlović"]
     assert len(later["ballot"]["unknown"]) == 1
+    # a proclaimed person the table does not know is listed too, named as RIK writes the decision
+    assert len(later["candidates"]) == 3 and later["candidates"][2]["ballot"] == "APPROVED" and later["candidates"][2]["number"] >= pres.UNKNOWN_NUMBER_BASE
 
 
 def test_a_failed_read_of_the_decisions_changes_nothing():
