@@ -19,7 +19,7 @@ import argparse
 import json
 import re
 import sys
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
 from datetime import date, datetime, timezone
 from pathlib import Path
 
@@ -586,8 +586,16 @@ def main(argv=None) -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("state", choices=sorted(FETCHERS))
     ap.add_argument("--apply", action="store_true")
+    ap.add_argument("--save", metavar="FILE", help="write the fetched contests to a JSON file (for a source that refuses the server)")
+    ap.add_argument("--load", metavar="FILE", help="read contests from a --save file instead of fetching")
     args = ap.parse_args(argv)
-    contests = FETCHERS[args.state]()
+    if args.load:
+        contests = [Contest(c["chamber"], c["district"], [Cand(**x) for x in c["candidates"]], c["complete"], c["seats"], c["declared"])
+                    for c in json.loads(Path(args.load).read_text(encoding="utf-8"))]
+    else:
+        contests = FETCHERS[args.state]()
+    if args.save:
+        Path(args.save).write_text(json.dumps([asdict(c) for c in contests]), encoding="utf-8")
     with SessionLocal() as db:
         stats = apply_contests(db, args.state, contests, f"official:{args.state}", dry_run=not args.apply)
     for key, value in stats.items():
