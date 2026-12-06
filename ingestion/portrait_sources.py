@@ -152,7 +152,7 @@ def commons_info(titles: Iterable[str], **kw) -> dict[str, dict]:
 
 
 # ---- scoring ---------------------------------------------------------------------------------------------------------------------------------------------------------
-def score(info: dict) -> dict:
+def score(info: dict, min_long_edge: int | None = None) -> dict:
     """{score, reasons, acceptable}: a candidate file's suitability as a portrait source. `acceptable` is necessary, not sufficient: a person still verifies identity and composition."""
     reasons: list[str] = []
     acceptable = True
@@ -161,7 +161,7 @@ def score(info: dict) -> dict:
     points = 0.0
     if info.get("mime") not in ("image/jpeg", "image/png", "image/webp"):
         acceptable, reasons = False, reasons + [f"MIME {info.get('mime')} is not a photograph format"]
-    if long_edge < MIN_LONG_EDGE:
+    if long_edge < (min_long_edge or MIN_LONG_EDGE):
         acceptable, reasons = False, reasons + [f"only {width}x{height}"]
     else:
         points += min(long_edge, 3000) / 3000 * 3
@@ -211,13 +211,13 @@ def queue_for_review(person: str, country: str, qid: str | None, candidates: lis
     return data["entries"][key]
 
 
-def accept(candidate: dict, *, qid: str, identity_evidence: str) -> dict:
+def accept(candidate: dict, *, qid: str, identity_evidence: str, min_long_edge: int | None = None) -> dict:
     """Validates that a chosen candidate may be published: Wikidata id, written identity evidence, an acceptable licence. Returns the provenance/rights records for the manifest; raises ValueError otherwise."""
     if not re.fullmatch(r"Q\d+", qid or ""):
         raise ValueError("a verified Wikidata id (Q...) is required")
     if len((identity_evidence or "").strip()) < 20:
         raise ValueError("written identity evidence is required (how was this person confirmed in this file?)")
-    assessment = candidate.get("assessment") or score(candidate)
+    assessment = score(candidate, min_long_edge) if min_long_edge else (candidate.get("assessment") or score(candidate))
     if not assessment["acceptable"]:
         raise ValueError("candidate is not acceptable: " + "; ".join(assessment["reasons"]))
     source = {k: candidate.get(k) for k in ("title", "url", "file_page", "width", "height", "mime", "sha1", "author", "date")}
