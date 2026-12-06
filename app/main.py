@@ -100,6 +100,7 @@ def _call_uncontested_legislative_seats() -> None:
     """The status sweep skips state legislative races; their uncontested seats are decided here (race_calling_service.call_uncontested_legislative_races), and again every legislative cycle."""
     with SessionLocal() as db:
         race_calling_service.call_uncontested_legislative_races(db)
+        race_calling_service.call_clear_legislative_races(db, force=True)
 
 
 async def _startup_catchup_sweep() -> None:

@@ -18,6 +18,25 @@ const SLEG_COLORS = {
   NOT_UP: "#ececec",      // a real seat, but no regular election this cycle
   UNKNOWN: "#cfd8e3",     // chamber is staggered; which districts are up isn't sourced yet
 };
+// The national map colours each state by who controls its legislature (GENERAL view): every chamber Democratic = blue, every chamber Republican = red, anything else = purple (split);
+// a state that changed hands is the deeper shade (the same shades the district maps use for a flipped seat). A state whose control is not yet decided keeps the colour it had going
+// in, in a lighter tint -- the tooltip says so. Nothing here is computed in the browser: /api/state-legislative/control (routes_state_legislative.py) decides.
+const SLEG_CONTROL_COLORS = { DEM: "#2166ac", REP: "#b2182b", SPLIT: "#7e57a8", NONPARTISAN: "#c9c3b4" };
+const SLEG_CONTROL_NAMES = { DEM: "Democratic", REP: "Republican", NONE: "no party", NONPARTISAN: "Nonpartisan" };
+const SLEG_CONTROL_TTL_MS = 20000;
+function slegControl() {
+  return slegCached("control", "/api/state-legislative/control", SLEG_CONTROL_TTL_MS)
+    .then((body) => new Map((body.states || []).map((s) => [s.fips, s])))
+    .catch(() => new Map());
+}
+function slegControlColor(ctl) {
+  if (!ctl) return null;
+  const night = window.ElectionNightDisplay;
+  if (ctl.flip && night && night.flipShade) return night.flipShade(ctl.flip);
+  const base = SLEG_CONTROL_COLORS[ctl.control];
+  if (!base) return null;
+  return ctl.pending && ctl.control !== "NONPARTISAN" && night && night.lightTint ? night.lightTint(base) : base;
+}
 const SLEG_STATUS_TEXT = {
   LOADING: "Election data loading",
   SCHEDULED: "On the ballot", UPCOMING: "On the ballot — upcoming", LIVE: "Results coming in", CALLED: "Declared",
@@ -92,13 +111,14 @@ function slegDecorateNational(data) {
         sleg.statesCache[type] = p;
         return p;
       });
-  return load.then((payload) => {
+  const control = type === "GENERAL" ? slegControl() : Promise.resolve(new Map());
+  return Promise.all([load, control]).then(([payload, controlByFips]) => {
     const byFips = new Map(payload.states.map((s) => [s.fips, s]));
     return {
       ...data,
       features: data.features.map((f) => {
         const s = byFips.get(f.properties.fips);
-        return { ...f, properties: { ...f.properties, sleg: s || null } };
+        return { ...f, properties: { ...f.properties, sleg: s || null, sleg_control: controlByFips.get(f.properties.fips) || null } };
       }),
     };
   });
@@ -109,7 +129,9 @@ function slegIsActive(props) {
 }
 
 function slegStatusColor(feature) {
-  return slegIsActive(feature.properties) ? SLEG_COLORS.SCHEDULED : STATUS_COLORS.NO_DATA;
+  if (!slegIsActive(feature.properties)) return STATUS_COLORS.NO_DATA;
+  const byControl = sleg.electionType === "GENERAL" ? slegControlColor(feature.properties.sleg_control) : null;
+  return byControl || SLEG_COLORS.SCHEDULED;
 }
 
 function slegFormatDate(iso) {
@@ -125,10 +147,36 @@ function slegTooltipHtml(props) {
   }
   const kind = sleg.electionType === "PRIMARY" ? "Primary" : "General election";
   const dates = s.election_dates.map(slegFormatDate).join(", ");
+  const ctl = sleg.electionType === "GENERAL" ? props.sleg_control : null;
+  const byKey = new Map(((ctl && ctl.chambers) || []).map((c) => [c.key, c]));
   const rows = s.chambers
-    .map((c) => `<div class="tooltip-candidate">${c.name}: ${c.seats_up} of ${c.seats_total} seats</div>`)
+    .map((c) => `<div class="tooltip-candidate">${c.name}: ${c.seats_up} of ${c.seats_total} seats${slegChamberControlText(byKey.get(c.key))}</div>`)
     .join("");
-  return `<strong>${props.name}</strong><br>${kind}${dates ? ` — ${dates}` : ""}${rows}<div class="tooltip-more">Click to open the legislative map</div>`;
+  return `<strong>${props.name}</strong><br>${slegControlHeadline(ctl)}${kind}${dates ? ` — ${dates}` : ""}${rows}<div class="tooltip-more">Click to open the legislative map</div>`;
+}
+
+function slegFlipBadge(family) {
+  const night = window.ElectionNightDisplay;
+  const color = (night && night.flipShade && night.flipShade(family)) || "#555";
+  return `<span class="badge badge-flip" style="background:${color};color:#fff">FLIP</span>`;
+}
+
+// " — Republican control (hold)" / " — Democratic control FLIP" / " — Republican control going in, not decided yet" for one chamber of /api/state-legislative/control.
+function slegChamberControlText(c) {
+  if (!c || c.before === "NONPARTISAN") return "";
+  if (!c.decided) return ` — ${SLEG_CONTROL_NAMES[c.before] || "no party"} control going in, not decided yet`;
+  if (c.flipped) return ` — ${SLEG_CONTROL_NAMES[c.after]} control ${slegFlipBadge(c.after)}`;
+  if (c.after === "NONE") return " — no party has a majority";
+  return ` — ${SLEG_CONTROL_NAMES[c.after]} control`;
+}
+
+function slegControlHeadline(ctl) {
+  if (!ctl) return "";
+  if (ctl.control === "NONPARTISAN") return "<div class=\"tooltip-more\">Nonpartisan legislature</div>";
+  const label = ctl.control === "SPLIT" ? "Split control of the legislature" : `${SLEG_CONTROL_NAMES[ctl.control]} control of the legislature`;
+  const flip = ctl.flip ? ` ${slegFlipBadge(ctl.flip)}` : "";
+  const note = ctl.pending ? "<div class=\"tooltip-more\">Not decided yet — shown as it stood before the election</div>" : "";
+  return `<div class="tooltip-result-call"><strong>${label}</strong>${flip}</div>${note}`;
 }
 
 function slegNationalClick(props) {
@@ -143,10 +191,21 @@ function slegNationalClick(props) {
 
 function slegUpdateLegend() {
   nationalLegendPanelEl.classList.remove("hidden");
-  nationalLegendBodyEl.innerHTML = [
+  const night = window.ElectionNightDisplay;
+  const byControl = sleg.electionType === "GENERAL";
+  nationalLegendBodyEl.innerHTML = (byControl ? [
+    [SLEG_CONTROL_COLORS.DEM, "Democratic control"],
+    [SLEG_CONTROL_COLORS.REP, "Republican control"],
+    [SLEG_CONTROL_COLORS.SPLIT, "Split control"],
+    [(night && night.flipShade && night.flipShade("DEM")) || SLEG_CONTROL_COLORS.DEM, "Democratic flip"],
+    [(night && night.flipShade && night.flipShade("REP")) || SLEG_CONTROL_COLORS.REP, "Republican flip"],
+    [night && night.lightTint ? night.lightTint(SLEG_CONTROL_COLORS.SPLIT) : SLEG_CONTROL_COLORS.SPLIT, "Lighter: not decided yet"],
+    [SLEG_CONTROL_COLORS.NONPARTISAN, "Nonpartisan"],
+    [STATUS_COLORS.NO_DATA, "No legislative elections"],
+  ] : [
     [SLEG_COLORS.SCHEDULED, "Legislative elections in this selection"],
     [STATUS_COLORS.NO_DATA, "No legislative elections in this selection"],
-  ]
+  ])
     .map(([color, label]) => `<div class="national-legend-row"><span class="national-legend-swatch" style="background:${color};"></span>${label}</div>`)
     .join("");
 }
@@ -408,6 +467,9 @@ function enterStateLegislative(fips, name, opts = {}) {
       if (generation !== sleg.generation) return;
       sleg.chambers = payload.chambers;
       slegRenderChamberSwitch();
+      slegControl().then((byFips) => {                                   // a chamber that changed hands carries a FLIP label on its button
+        if (sleg.active && sleg.fips === fips && byFips.get(fips)) slegRenderChamberSwitch(byFips.get(fips));
+      });
       const wanted = opts.chamber && payload.chambers.find((c) => c.key === opts.chamber && c.up_this_cycle);
       const fallback = payload.chambers.find((c) => c.up_this_cycle);
       const first = wanted || fallback;
@@ -423,12 +485,15 @@ function enterStateLegislative(fips, name, opts = {}) {
     });
 }
 
-function slegRenderChamberSwitch() {
+function slegRenderChamberSwitch(controlState = null) {
   const extra = slegSidebarExtra();
   const single = sleg.chambers.length === 1;
+  const byKey = new Map(((controlState && controlState.chambers) || []).map((c) => [c.key, c]));
   const buttons = sleg.chambers
     .map((c) => {
-      const seats = c.up_this_cycle ? `${c.seats_up} of ${c.seats_total} seats up` : "No regular election this cycle";
+      const held = byKey.get(c.key);
+      const control = held && held.flipped ? ` · ${SLEG_CONTROL_NAMES[held.after]} control ${slegFlipBadge(held.after)}` : "";
+      const seats = (c.up_this_cycle ? `${c.seats_up} of ${c.seats_total} seats up` : "No regular election this cycle") + control;
       const desc = single ? c.descriptor : c.descriptor;
       return `<button type="button" data-sleg-chamber="${c.key}" ${c.up_this_cycle ? "" : "disabled"}
         title="${c.up_this_cycle ? "" : `No regular ${c.name} election in ${SLEG_YEAR}`}">${c.name}

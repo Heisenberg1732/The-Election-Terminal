@@ -1094,6 +1094,8 @@ async def poll_cycle(session_factory, provider: ResultsProvider, broadcast: Broa
 async def _call_uncontested_legislative(db: Session, broadcast: BroadcastFn) -> None:
     """Calls state legislative seats nobody is running against (see race_calling_service.call_uncontested_legislative_races) and tells open pages, like any other call."""
     called = await asyncio.to_thread(race_calling_service.call_uncontested_legislative_races, db)
+    # Plainly decided contests whose feed has gone quiet (race_calling_service.call_clear_legislative_races; it throttles itself).
+    called = [*called, *await asyncio.to_thread(race_calling_service.call_clear_legislative_races, db)]
     for race in called:
         await broadcast({"type": "race_update", "race_id": race.id, "status": race.status.value,
                          "call_basis": race.call_basis.value if race.call_basis else None, **_race_context(race)})

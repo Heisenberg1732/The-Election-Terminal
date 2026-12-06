@@ -43,7 +43,7 @@ from app.services.wikipedia_legislative import Contest, norm_district_id, parse_
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "app" / "static" / "data" / "legislative"
 GENERAL_DATE = date(2026, 11, 3)
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact xboxpro2500@gmail.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}                      # a generic client name: no personal contact detail goes to Wikipedia
 LOWER_NAMES = {
     "CA": ["State Assembly", "Assembly"], "NV": ["Assembly"], "NY": ["State Assembly", "Assembly"],
     "WI": ["State Assembly", "Assembly"], "MD": ["House of Delegates"], "WV": ["House of Delegates"],

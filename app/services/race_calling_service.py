@@ -810,6 +810,95 @@ def call_uncontested_legislative_races(db: Session) -> list[Race]:
     return called
 
 
+# A state legislative general whose count is long over, whose feed has stopped moving, and whose leader(s) cannot be caught is called from the arithmetic. These are the
+# thresholds (owner's request, 2026-12-06: "several races clearly and obviously need to be called"); they are deliberately wide, never a close race.
+LEGISLATIVE_CLEAR_MIN_AGE = timedelta(days=14)           # counting windows (late mail, curing) are over in every state by then
+LEGISLATIVE_CLEAR_MIN_QUIET = timedelta(days=3)          # the feed's tally has not changed for this long
+LEGISLATIVE_CLEAR_ESTIMATE_FLOOR = 0.30                  # a feed's "share counted" estimate below this is not trusted at all
+LEGISLATIVE_CLEAR_ESTIMATE_MARGIN = 1.25                 # the gap must beat the feed's own estimate of the vote still out by this factor
+LEGISLATIVE_CLEAR_MIN_SHARE = 0.30                       # with no usable estimate: the gap must be this share of the vote cast per seat
+LEGISLATIVE_CLEAR_CLOSE_SHARE = 0.02                     # below this the gap is recount territory: never "obvious", whatever the feed's estimate says
+
+
+def _as_utc(moment: datetime | None) -> datetime | None:
+    if moment is None:
+        return None
+    return moment if moment.tzinfo else moment.replace(tzinfo=timezone.utc)
+
+
+def legislative_clear_winners(rows: list[ResultSnapshot], seats: int, election_date: date, now: datetime) -> list[int] | None:
+    """The candidate ids that have won `seats` seats of a stale, long-finished legislative count by an unmistakable gap, or None when it is not that clear.
+
+    Two independent ways to be unmistakable (either one, and only once the election is LEGISLATIVE_CLEAR_MIN_AGE old and the tally has been still for LEGISLATIVE_CLEAR_MIN_QUIET):
+      1. the feed's own estimate of the share counted is usable (>= LEGISLATIVE_CLEAR_ESTIMATE_FLOOR), the gap between the last winner and the first loser is not within recount
+         range (LEGISLATIVE_CLEAR_CLOSE_SHARE of the vote per seat) and exceeds the vote the feed itself says is still out, with a safety factor -- the trailing candidate could not catch up;
+      2. whatever the estimate says, the gap is at least LEGISLATIVE_CLEAR_MIN_SHARE of the vote cast per seat (a landslide).
+    A write-in line never takes a seat. Nothing here fabricates a number: every figure is a stored, sourced row."""
+    counted = [r for r in rows if r.votes is not None]
+    if not counted or seats < 1:
+        return None
+    if _as_utc(datetime.combine(election_date, datetime.min.time())) + LEGISLATIVE_CLEAR_MIN_AGE > now:
+        return None
+    stamped = [_as_utc(r.timestamp) for r in counted if r.timestamp is not None]
+    if stamped and now - max(stamped) < LEGISLATIVE_CLEAR_MIN_QUIET:
+        return None
+    real = [r for r in counted if (r.candidate.name or "").strip().lower() not in ("write-in", "write-ins", "scattering", "scattered")] if all(r.candidate is not None for r in counted) else counted
+    real.sort(key=lambda r: r.votes, reverse=True)
+    if len(real) <= seats or real[seats - 1].votes <= 0:
+        return None
+    gap = real[seats - 1].votes - real[seats].votes
+    total = sum(r.votes for r in counted)
+    if gap <= 0 or total <= 0:
+        return None
+    progress = [r.pct_reporting for r in counted if r.pct_reporting is not None]
+    share = min(progress) if progress else None
+    gap_share = gap / (total / seats)
+    by_estimate = bool(share is not None and share >= LEGISLATIVE_CLEAR_ESTIMATE_FLOOR and gap_share >= LEGISLATIVE_CLEAR_CLOSE_SHARE
+                       and gap > estimated_outstanding_votes(total, min(share, 0.999)) * LEGISLATIVE_CLEAR_ESTIMATE_MARGIN)
+    landslide = gap_share >= LEGISLATIVE_CLEAR_MIN_SHARE
+    if not (by_estimate or landslide):
+        return None
+    return [r.candidate_id for r in real[:seats]]
+
+
+_LAST_CLEAR_SWEEP: list = [None]
+LEGISLATIVE_CLEAR_SWEEP_EVERY = timedelta(minutes=10)
+
+
+def call_clear_legislative_races(db: Session, now: datetime | None = None, force: bool = False) -> list[Race]:
+    """Calls the state legislative general-election races that are plainly decided (see legislative_clear_winners), flags their winners on the statewide rows so the seat bar and map
+    count them, and returns the races called. Cheap enough to run every legislative cycle: it does the work at most every LEGISLATIVE_CLEAR_SWEEP_EVERY unless `force`."""
+    now = now or datetime.now(timezone.utc)
+    last = _LAST_CLEAR_SWEEP[0]
+    if not force and last is not None and now - last < LEGISLATIVE_CLEAR_SWEEP_EVERY:
+        return []
+    _LAST_CLEAR_SWEEP[0] = now
+    cutoff = (now - LEGISLATIVE_CLEAR_MIN_AGE).date()
+    races = (
+        db.query(Race).join(Office, Race.office_id == Office.id)
+        .options(joinedload(Race.office), joinedload(Race.candidates))
+        .filter(Office.type.in_(STATE_LEGISLATIVE_OFFICE_TYPES), Race.election_type == ElectionType.GENERAL, Race.status == RaceStatus.LIVE, Race.election_date <= cutoff)
+        .all()
+    )
+    called = []
+    for race in races:
+        if ballot_unsettled(race) or any(r.election_type == ElectionType.PRIMARY and r.status != RaceStatus.CALLED for r in same_cycle_races(race)):
+            continue
+        rows = statewide_latest_snapshots(db, race.id)
+        winners = legislative_clear_winners(rows, race.office.seats or 1, race.election_date, now)
+        if not winners:
+            continue
+        for row in rows:
+            row.winner = row.candidate_id in winners
+        race.status = RaceStatus.CALLED
+        race.call_basis = CallBasis.MATH_CLINCHED
+        race.called_at = now
+        called.append(race)
+    if called:
+        db.commit()
+    return called
+
+
 def reconcile_status_from_sourced_results(db: Session, race: Race) -> tuple[RaceStatus, CallBasis | None] | None:
     """Brings Race.status/call_basis in line with statewide ResultSnapshot
     data that's ALREADY sitting in the DB, for a race whose status never

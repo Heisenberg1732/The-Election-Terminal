@@ -5,67 +5,126 @@
 <!-- "none" is preferred when the title is already sufficiently detailed; see [[WP:SDNONE]] -->
 
 {{Infobox election
-| election_name      = 2026 Hawaii Senate election
-| country            = Hawaii
-| type               = legislative
-| ongoing            = yes
-| previous_election  = 2024 Hawaii Senate election
-| previous_year      = 2024
-| next_election      = 2028 Hawaii Senate election
-| next_year          = 2028
-| seats_for_election = 13 of the 25 seats in the [[Hawaii Senate]]
-| majority_seats     = 13
-| election_date      = November 3, 2026
-
-| 1blank             = Seats up
-| 2blank             = Seats won
-
-| image1             = File:Ron Kouchi.jpg
-| image_size = 160x160px 
-| leader1            = [[Ron Kouchi]]
-| party1             = Democratic Party (United States)
-| leaders_seat1      = 8–[[Lihue, Hawaii|Lihue]]
-| leader_since1      = May 5, 2015
-| seats_before1      = 22
-| seats_needed1      = {{steady}}
-| 1data1             = 12
-| last_election1     = 68.8%, 12 seats{{efn|Of districts last up in 2022}}
-| popular_vote1      = 
-| percentage1        = 
-| swing1             =
-
-| image2             = File:Senator_Awa_Visits_Marine_Corps_Base_Hawaii_(8)_(cropped).jpg
-| leader2            = [[Brenton Awa]]
-| party2             = Republican Party (United States)
-| leaders_seat2      = 23–[[Kahaluʻu, Hawaii|Kahaluʻu]]
-| leader_since2      = November 8, 2024
-| seats_before2      = 3
-| seats_needed2      = {{increase}} 10
-| 1data2             = 1
-| last_election2     = 29.2%, 1 seat
-| popular_vote2      = 
-| percentage2        = 
-| swing2             = 
-| map_image          = 2026 Hawaii State Senate Election incumbents.svg
-| map_size           = 310px
-| map_caption        = '''Incumbents:'''<br />{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#F48882|Republican incumbent}}<br/>{{legend0|#D3D3D3|No election}}
+| election_name = 2026 Hawaii Senate election
+| country = Hawaii
+| type = legislative
+| ongoing = no
+| previous_election = 2024 Hawaii Senate election
+| previous_year = 2024
+| next_election = 2028 Hawaii Senate election
+| next_year = 2028
+| seats_for_election = 15 of the 25 seats in the [[Hawaii Senate]]
+| majority_seats = 13
+| election_date = November 3, 2026
+| 1blank = Seats up
+| 2blank = Seats won
+| image1 = File:Ron Kouchi.jpg
+| image_size = 160x160px
+| leader1 = [[Ron Kouchi]]
+| party1 = Democratic Party (United States)
+| leaders_seat1 = 8–[[Lihue, Hawaii|Lihue]]
+| leader_since1 = May 5, 2015
+| seats_needed1 = {{steady}}
+| 1data1 = 12
+| last_election1 = 68.8%, 12 seats{{efn|Of districts last up in 2022}}
+| popular_vote1 = '''56,638'''
+| percentage1 = '''66.76%'''
+| swing1 = 
+| image2 = File:Senator_Awa_Visits_Marine_Corps_Base_Hawaii_(8)_(cropped).jpg
+| leader2 = [[Brenton Awa]]
+| party2 = Republican Party (United States)
+| leaders_seat2 = 23–[[Kahaluʻu, Hawaii|Kahaluʻu]]
+| leader_since2 = November 8, 2024
+| seats_needed2 = {{increase}} 10
+| 1data2 = 1
+| last_election2 = 29.2%, 1 seat
+| popular_vote2 = 24,991
+| percentage2 = 29.46%
+| swing2 = 
+| map_image = 2026 Hawaii State Senate Election incumbents.svg
+| map_size = 310px
+| map_caption = '''Incumbents:'''<br />{{legend0|#92C5DE|Democratic incumbent}} {{legend0|#F48882|Republican incumbent}}<br/>{{legend0|#D3D3D3|No election}}
 | title = [[List of presidents of the Hawaii Senate|President]]
 | before_election = [[Ron Kouchi]]
 | before_party = [[Hawaii Democratic Party|Democratic]]
 | after_election = 
 | after_party = 
+| seats1 = '''22'''
+| seats2 = 3
+| seat_change1 = {{steady}}
+| seat_change2 = {{steady}}
 }}
 {{Elections in Hawaii sidebar}}
 
-The '''2026 Hawaii Senate election''' is scheduled to be held on Tuesday, November 3, 2026, to elect 13 of 25 representatives to serve four-year terms in the [[Hawaii Senate]]. [[Partisan primaries]] will take place on August 8, 2026.<ref>{{cite web |title=Contest Schedule |url=https://elections.hawaii.gov/voting/contest-schedule/ |website=State of Hawaii Office of Elections |access-date=30 May 2025}}</ref> [[Hawaii Democratic Party|Democrats]] currently hold a veto-proof [[supermajority]] in the chamber.
+The '''2026 Hawaii Senate election''' was held on Tuesday, November 3, 2026, to elect 13 of 25 representatives to serve four-year terms in the [[Hawaii Senate]]. [[Partisan primaries]] took place on August 8, 2026.<ref>{{cite web |title=Contest Schedule |url=https://elections.hawaii.gov/voting/contest-schedule/ |website=State of Hawaii Office of Elections |access-date=30 May 2025}}</ref> [[Hawaii Democratic Party|Democrats]] currently hold a veto-proof [[supermajority]] in the chamber.
 
-State senators in [[Hawaii]] represent an average of 58,405 residents as of the [[2020 United States census]].<ref>{{cite web |title=Population represented by state legislators |url=https://ballotpedia.org/Population_represented_by_state_legislators |website=Ballotpedia |access-date=30 May 2025}}</ref> If a primary or general election in a district sees only one candidate file, no election will be held. Four general elections in 2024 were canceled due to lack of competition.
+State senators in [[Hawaii]] represent an average of 58,405 residents as of the [[2020 United States census]].<ref>{{cite web |title=Population represented by state legislators |url=https://ballotpedia.org/Population_represented_by_state_legislators |website=Ballotpedia |access-date=30 May 2025}}</ref> If a primary or general election in a district sees only one candidate file, no election will be held. Nine general elections in 2026 were canceled due to lack of competition.
 
 ==Summary==
 
+=== Overall ===
+{| class="wikitable"
+! colspan="2" rowspan="3" |Party
+! rowspan="3" |Candidates
+! colspan="2" |Votes
+! colspan="3" rowspan="2" |Seats
+|-
+! rowspan="2" |#
+! rowspan="2" |%
+|-
+!Before
+!Won
+!+/–
+|-
+! style="background-color:{{party color|Democratic Party (US)}}" |<br />
+|[[Democratic Party of Hawaii|'''Democratic''']]
+| align="right" |15
+| align="right" |56,638
+| align="right" |66.76%
+| align="right" |'''22'''
+| align="right" |'''22'''
+| align="right" |{{Steady}}
+|-
+! style="background-color:{{party color|Republican Party (US)}}" |<br />
+|[[Hawaii Republican Party|Republican]]
+| align="right" |5
+| align="right" |24,991
+| align="right" |29.46%
+| align="right" |3
+| align="right" |3
+| align="right" |{{Steady}}
+|-
+! style="background-color:{{party color|Libertarian Party (US)}}" |
+|[[Libertarian Party (United States)|Libertarian]]
+| align="right" |1
+| align="right" |2,897
+| align="right" |3.41%
+| align="right" |0
+| align="right" |0
+| align="right" |{{Steady}}
+|-
+! style="background-color:{{party color|Independent (US)}}" |
+|[[Independent politician|Independent]]
+| align="right" |1
+| align="right" |312
+| align="right" |0.37%
+| align="right" |0
+| align="right" |0
+| align="right" |{{Steady}}
+|-
+| colspan="2" |Total
+| align="right" |'''22'''
+| align="right" |'''84,838'''
+| align="right" |'''100.0%'''
+| align="right" |'''25'''
+| align="right" |'''25'''
+|
+|}
+
 ===By district===
-†: Incumbent not running for reelection.
-‡: Special election.
+*†: Incumbent not running for reelection.
+*‡: Special election.
+Unofficial results from the [[Associated Press]].<ref>{{cite web|url=https://apnews.com/projects/elections-2026/united-states-results/hawaii-results/|title=Hawaii election results|access-date=November 4, 2026|website=[[Associated Press]]}}</ref>
 {| class="sortable wikitable" style="font-size:95%;line-height:14px;"
 ! District
 ! class="unsortable"|[[Incumbent]]
@@ -77,91 +136,121 @@ State senators in [[Hawaii]] represent an average of 58,405 residents as of the 
 | [[Joy San Buenaventura]]
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| [[Joy San Buenaventura]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 | 5th
 | [[Troy Hashimoto]]
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| [[Troy Hashimoto]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 | 8th
 | [[Ron Kouchi]]
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| [[Ron Kouchi]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 | 9th
 | [[Stanley Chang]]
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| [[Stanley Chang]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 | 10th
 | [[Les Ihara Jr.]]
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| ''[[Jackson Sayama]]''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 | 11th
 | [[Carol Fukunaga]]
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| [[Carol Fukunaga]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 | 13th
 | [[Karl Rhoads]]†
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| ''[[Tricia Nakamatsu]]''
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 | 14th
 | [[Donna Mercado Kim]]
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| [[Donna Mercado Kim]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 | 15th
 | [[Glenn Wakai]]
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| [[Glenn Wakai]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 | 17th
 | [[Donovan Dela Cruz]]
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| [[Donovan Dela Cruz]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 | 18th
 | [[Danielle Bass]]‡
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| [[Danielle Bass]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 | 19th
 | [[Rachele Lamosao]]‡
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| [[Rachele Lamosao]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 | 20th
 | [[Kurt Fevella]]
 | style="background:{{party color|Republican Party (United States)}};"|
 | Rep
-| colspan=3 | ''TBD''
+| ''[[Bob McDermott]]''
+| style="background:{{party color|Republican Party (United States)}};"|
+| Rep
 |-
 | 21st
 | [[Mike Gabbard]]
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| [[Mike Gabbard]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 | 25th
 | [[Chris Lee (Hawaii politician)|Chris Lee]]
 | style="background:{{party color|Democratic Party (United States)}};"|
 | Dem
-| colspan=3 | ''TBD''
+| [[Chris Lee (Hawaii politician)|Chris Lee]]
+| style="background:{{party color|Democratic Party (United States)}};"|
+| Dem
 |-
 |}
 
@@ -179,8 +268,6 @@ State senators in [[Hawaii]] represent an average of 58,405 residents as of the 
 |{{USRaceRating|Safe|D}}
 | October 14, 2026
 |}
-
-
 ==Background==
 {| class="sortable wikitable"
 |-
@@ -241,12 +328,13 @@ State senators in [[Hawaii]] represent an average of 58,405 residents as of the 
 
 == Retiring incumbents ==
 === Democrats ===
-# District 13: [[Karl Rhoads]] is retiring.<ref name=":0" />
+# District 13: [[Karl Rhoads]] retired.<ref name=":0" />
 # District 18: [[Michelle Kidani]] retired on June 30, 2026; [[Danielle Bass]] was appointed in August 2026 to serve the rest of her term.<ref>{{Cite web |last=Honolulu |first=Michael Tsai |title=State Sen. Michelle Kidani retires from Senate |url=https://spectrumlocalnews.com/hi/hawaii/news/2026/06/22/kidani-retires-from-senate |access-date=2026-08-17 |website=spectrumlocalnews.com |language=en}}</ref>
 
 == Incumbents defeated ==
 === In Primary Election ===
 # District 10: [[Les Ihara Jr.]] lost renomination to [[Jackson Sayama]].<ref>{{Cite web |last=Staff |first=H. N. N. |date=2026-08-10 |title=Longtime state Sen. Les Ihara Jr. concedes District 10 seat to Jackson Sayama |url=https://www.hawaiinewsnow.com/2026/08/10/longtime-state-sen-les-ihara-jr-concedes-district-10-seat-jackson-sayama/ |access-date=2026-08-17 |website=www.hawaiinewsnow.com |language=en}}</ref>
+# District 20: [[Kurt Fevella]] lost renomination to [[Bob McDermott]].<ref>{{Cite web |last=Ladao |first=Mark |date=2026-09-18 |title=Supreme Court rejects Fevella's challenge to tiebreaking loss for ʻEwa Beach seat |url=https://www.hawaiipublicradio.org/local-news/2026-09-18/supreme-court-rejects-fevellas-challenge-to-tiebreaking-loss-for-ewa-beach-seat |access-date=2026-10-22 |website=Hawai'i Public Radio |language=en}}</ref>
 
 == Detailed results ==
 {| id=toc class=toc summary=Contents
@@ -467,7 +555,7 @@ Incumbent Democrat [[Carol Fukunaga]] was elected in 2022 with 75.31% of the vot
 | type = presidential
 | ongoing = yes
 | image1 = 
-| nominee1 = Tricia Kwai Lin Nakamatsu
+| nominee1 = [[Tricia Kwai Lin Nakamatsu]]
 | party1 = Democratic Party (United States)
 | popular_vote1 = 
 | percentage1 = 
@@ -484,14 +572,14 @@ Incumbent Democrat [[Carol Fukunaga]] was elected in 2022 with 75.31% of the vot
 | posttitle = 
 | before_election = [[Karl Rhoads]]
 | before_party = Democratic Party (Hawaii)
-| after_election = 
-| after_party = 
+| after_election = [[Tricia Kwai Lin Nakamatsu]]
+| after_party = Democratic Party (Hawaii)
 }}
 Incumbent Democrat [[Karl Rhoads]] was re-elected in 2022 with 64.36% of the vote. He is retiring.<ref name=":0">{{cite web |title=The Sunshine Blog: This Longtime Hawaiʻi Senator Is Calling It Quits |url=https://www.civilbeat.org/2025/11/the-sunshine-blog-this-longtime-hawaii-senator-is-calling-it-quits/ |publisher=[[Honolulu Civil Beat]] |access-date=6 November 2025 |date=2 November 2025}}</ref>
 
 ====Democratic primary====
 =====Nominee=====
-*Tricia Kwai Lin Nakamatsu<ref name="CandidateReport"/>
+*[[Tricia Kwai Lin Nakamatsu]], deputy attorney general<ref name="CandidateReport"/>
 =====Eliminated=====
 *[[Lei Ahu Isa]], former at-large member of the [[Office of Hawaiian Affairs]] (2014–2022) and former state representative (1996–2002)<ref name="CandidateReport" />
 *Jordan K. Nakamura<ref name="CandidateReport"/>
@@ -710,7 +798,8 @@ Incumbent Democrat [[Rachele Lamosao]] was appointed effective January 2026 afte
 | after_election = 
 | after_party = 
 }}
-Incumbent Republican [[Kurt Fevella]] was re-elected in 2022 unopposed. He is running for re-election. McDermott was selected as the Republican nominee following a tie breaking drawing.<ref name="Fevella">{{Cite web |last=Gomes |first=Andrew |date=2026-08-16 |title=2 incumbent Hawaii lawmakers lose to challengers in primary tie-breakers |url=https://www.staradvertiser.com/2026/08/15/breaking-news/2-incumbent-hawaii-lawmakers-lose-to-challengers-in-tie-breakers/ |access-date=2026-08-16 |website=Honolulu Star-Advertiser |language=en}}</ref>
+Incumbent Republican [[Kurt Fevella]] was re-elected in 2022 unopposed. In the 2026 primary, Bob McDermott was selected as the Republican nominee following a tie breaking drawing.<ref name="Fevella">{{Cite web |last=Gomes |first=Andrew |date=2026-08-16 |title=2 incumbent Hawaii lawmakers lose to challengers in primary tie-breakers |url=https://www.staradvertiser.com/2026/08/15/breaking-news/2-incumbent-hawaii-lawmakers-lose-to-challengers-in-tie-breakers/ |access-date=2026-08-16 |website=Honolulu Star-Advertiser |language=en}}</ref> Fevella challenged the results, which the Hawaii Supreme Court then rejected because the challenge was filed after an August 24 deadline.<ref>{{cite news |url=https://www.hawaiipublicradio.org/local-news/2026-09-18/supreme-court-rejects-fevellas-challenge-to-tiebreaking-loss-for-ewa-beach-seat |title= Supreme Court rejects Fevella's challenge to tiebreaking loss for ʻEwa Beach seat |date=September 18, 2026 |work=Hawaii Public Radio |first=Mark |last=Ladao |access-date=November 20, 2026}}</ref>
+
 ====Republican primary====
 '''Nominee'''
 
@@ -793,6 +882,6 @@ Incumbent Democrat [[Chris Lee (Hawaii politician)|Chris Lee]] was re-elected in
 {{2026 United States elections}}
 {{Elections in Hawaii footer}}
 
-[[Category:2026 Hawaii elections|Senate]]
+[[Category:2026 elections in Hawaii|Senate]]
 [[Category:Hawaii Senate elections]]
 [[Category:2026 state legislature elections in the United States|Hawaii Senate election]]
