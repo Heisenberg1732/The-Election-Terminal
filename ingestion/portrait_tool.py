@@ -27,7 +27,7 @@ PORTRAIT_DIR = ROOT / "app" / "static" / "images" / "portraits"
 CREDITS_PATH = ROOT / "app" / "static" / "data" / "portrait_credits.json"
 
 
-def publish_person(*, qid: str, names: list[str], country: str, evidence: str, file_title: str | None = None, dry_run: bool = False, previous_path: str | None = None,
+def publish_person(*, qid: str, names: list[str], country: str, evidence: str, file_title: str | None = None, dry_run: bool = False, previous_path: str | None = None, min_long_edge: int | None = None, override: tuple[int, int, int, int] | None = None,
                    segmenter: portrait_pipeline.Segmenter | None = None, portrait_dir: Path = PORTRAIT_DIR, manifest_path: Path = portrait_manifest.MANIFEST_PATH) -> dict:
     """Discovers (or takes) the source file, runs the pipeline into a temp directory, and publishes the canonical derivative. Returns a report dict; raises ValueError when something must stay in review."""
     if file_title:
@@ -35,18 +35,18 @@ def publish_person(*, qid: str, names: list[str], country: str, evidence: str, f
         # (which often points at a candid event photograph). Keep the same
         # identity, licence, resolution and visual-review gates.
         infos = portrait_sources.commons_info([file_title])
-        candidates = [{**info, "assessment": portrait_sources.score(info)} for info in infos.values()]
+        candidates = [{**info, "assessment": portrait_sources.score(info, min_long_edge)} for info in infos.values()]
     else:
         candidates = portrait_sources.shortlist(qid)
     candidates = [c for c in candidates if c["assessment"]["acceptable"]]
     if not candidates:
         raise ValueError("no acceptable, freely licensed Commons file for this item" + (f" matching {file_title!r}" if file_title else ""))
     chosen = candidates[0]
-    approval = portrait_sources.accept(chosen, qid=qid, identity_evidence=evidence)
+    approval = portrait_sources.accept(chosen, qid=qid, identity_evidence=evidence, min_long_edge=min_long_edge)
     data = portrait_sources.download(portrait_sources.thumb_url(chosen["title"]))
     segmenter = segmenter or portrait_pipeline.Segmenter()
     with tempfile.TemporaryDirectory() as tmp:
-        result = portrait_pipeline.process(data, segmenter=segmenter, stage=Path(tmp), name=qid)
+        result = portrait_pipeline.process(data, segmenter=segmenter, stage=Path(tmp), name=qid, override=override, **({"min_long_edge": min_long_edge} if min_long_edge else {}))
         if result.verdict != "ok" or result.image is None:
             raise ValueError(f"pipeline verdict {result.verdict}: {'; '.join(result.issues)}")
         report = {"qid": qid, "source": chosen["title"], "license": chosen["license"], "verdict": result.verdict, "notes": result.issues, "recipe_key": result.recipe_key}
@@ -135,6 +135,8 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--evidence", required=True)
     p.add_argument("--file")
     p.add_argument("--dry-run", action="store_true")
+    p.add_argument("--override", help="reviewed head-and-shoulders crop box in source pixels: x0,y0,x1,y1 (for a wide or seated photograph)")
+    p.add_argument("--min-edge", type=int, help="accept a smaller reviewed file (long edge in pixels); the only free photo of some candidates is small")
     args = parser.parse_args(argv)
     if args.cmd == "inventory":
         portrait_inventory.main()
@@ -163,7 +165,7 @@ def main(argv: list[str] | None = None) -> int:
     elif args.cmd == "unpublish":
         print(json.dumps(unpublish_person(args.qid, args.reason), ensure_ascii=False))
     elif args.cmd == "publish":
-        report = publish_person(qid=args.qid, names=args.name, country=args.country, evidence=args.evidence, file_title=args.file, dry_run=args.dry_run)
+        report = publish_person(qid=args.qid, names=args.name, country=args.country, evidence=args.evidence, file_title=args.file, dry_run=args.dry_run, min_long_edge=args.min_edge, override=tuple(int(v) for v in args.override.split(",")) if args.override else None)
         print(json.dumps(report, ensure_ascii=False))
     return 0
 
