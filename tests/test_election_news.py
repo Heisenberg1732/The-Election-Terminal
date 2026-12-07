@@ -51,6 +51,8 @@ def test_feed_needs_country_politics_real_date_and_publisher_link():
 
 def test_stories_go_only_to_the_country_they_are_about():
     assert news.countries_for(BBC_US, 'US Senate passes budget', '') == ['United States']
+    assert news.countries_for(BBC_US, 'Schumer will not run as Democrats regroup', '') == ['United States']
+    assert news.countries_for(BBC_US, 'Carney bill passes parliament', '') == []
     assert news.countries_for(BBC, 'Qatar praises Trump government', '') == []
     assert news.countries_for(BBC_US, 'US military says jet was shot down', '') == []              # not U.S. domestic politics
     assert news.countries_for(local('Switzerland'), 'How easy is it to pay with a 1,000-franc bill?', '') == []
@@ -65,6 +67,13 @@ def test_stories_go_only_to_the_country_they_are_about():
     sweden = next(s for s in SOURCES if s.kind == 'tag' and s.countries == ('Sweden',))
     assert news.countries_for(sweden, 'Activist expelled by court', 'A hearing in Lyon.') == []
     assert news.countries_for(sweden, 'Government falls', 'Sweden faces new talks.') == ['Sweden']
+
+
+def test_the_us_ticker_leaves_out_opinion_polls_but_not_voting_news():
+    for text in ('New poll shows tight Senate race', 'Pollster sees swing', 'Early polling favours governor'):
+        assert ticker_service._POLL_STORY.search(text), text
+    for text in ('Voters head to the polls in Louisiana', 'Polls close at 8 p.m.', 'Judge keeps polling places open', 'Pollution bill passes House'):
+        assert not ticker_service._POLL_STORY.search(text), text
 
 
 def test_every_country_with_a_ticker_has_its_own_source_and_words():
