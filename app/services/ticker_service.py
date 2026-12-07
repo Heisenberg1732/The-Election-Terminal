@@ -51,7 +51,7 @@ from app.models.election import (
     RaceStatus,
     ResultSnapshot,
 )
-from app.services import calendar_service, polling_service, race_calling_service
+from app.services import calendar_service, polling_service, race_calling_service, story_grouping
 from app.services.snapshot_selection import authoritative_snapshots
 
 HEADLINE_LOOKBACK_DAYS = 7
@@ -289,7 +289,7 @@ def _election_day_and_polls_closed_items(db: Session, now_et: datetime) -> tuple
 
 
 def _headline_items(
-    db: Session, now_et: datetime, *, countries: list[str] | None = None, limit: int = HEADLINE_LIMIT,
+    db: Session, now_et: datetime, *, countries: list[str] | None = None, limit: int = HEADLINE_LIMIT, skip: re.Pattern | None = None,
 ) -> list[dict]:
     """Real, cited headlines (see Headline's own docstring — hand-curated,
     never a live feed) within the lookback window, newest first.
@@ -304,7 +304,9 @@ def _headline_items(
     query = db.query(Headline).filter(Headline.published_at >= cutoff)
     if countries is not None:
         query = query.filter(Headline.country.in_(countries))
-    headlines = _varied(_current_headlines(query.order_by(Headline.published_at.desc()).all(), now_et, countries), limit)
+    rows = _current_headlines(query.order_by(Headline.published_at.desc()).all(), now_et, countries)
+    rows = [row for row in rows if not (skip and skip.search(row.headline))]          # before grouping, so a skipped report cannot speak for a story
+    headlines = _balanced(_one_per_story(rows, now_et), limit)
     return [
         {
             "id": f"headline-{h.id}",
@@ -321,7 +323,7 @@ def build_ticker_items(db: Session, now_utc: datetime) -> list[dict[str, Any]]:
     now_et = now_utc.astimezone(calendar_service.EASTERN)
     results = _result_items(db, now_et)
     election_today, polls_closed = _election_day_and_polls_closed_items(db, now_et)
-    headlines = [h for h in _headline_items(db, now_et, countries=["United States"], limit=HEADLINE_LIMIT * 3) if not _POLL_STORY.search(h["text"])][:HEADLINE_LIMIT]
+    headlines = _headline_items(db, now_et, countries=["United States"], limit=HEADLINE_LIMIT, skip=_POLL_STORY)
     return _order_items(results, polls_closed, election_today, headlines)
 
 
@@ -347,10 +349,13 @@ def build_world_ticker_items(db: Session, now_utc: datetime) -> list[dict[str, A
     ), now_et)
     by_country: dict[str, list[Headline]] = {}
     shown: set[str] = set()
+    reports = []
     for h in rows:
-        if h.source_url not in shown:                  # one story naming two countries is shown once
+        if h.source_url not in shown:                  # one report naming two countries is counted once
             shown.add(h.source_url)
-            by_country.setdefault(h.country, []).append(h)
+            reports.append(h)
+    for h in _one_per_story(reports, now_et):          # and so is one story told by several publishers, whichever countries it names
+        by_country.setdefault(h.country, []).append(h)
     us = by_country.get("United States")
     if us is not None:
         by_country["United States"] = us[:WORLD_US_HEADLINE_CAP]
@@ -403,11 +408,11 @@ COUNTRY_SCOPE_NAMES.update({
 def build_country_ticker_items(db: Session, now_utc: datetime, country_key: str) -> list[dict[str, Any]]:
     """The ticker for one non-US country's own map: only headlines about that
     country (election news and the political news shaping its elections),
-    newest first, and never any other country's -- the US included. A country
-    with fewer than COUNTRY_MIN_HEADLINES current stories is topped up with its
-    newest older ones (up to election_news.ARCHIVE_DAYS), each shown with its
-    date so it is never read as today's. An unknown key returns nothing rather
-    than falling back to another scope."""
+    one per story, newest first, and never any other country's -- the US
+    included. A country with fewer than COUNTRY_MIN_HEADLINES current stories is
+    topped up with its newest older ones (up to election_news.ARCHIVE_DAYS), each
+    shown with its date so it is never read as today's. An unknown key returns
+    nothing rather than falling back to another scope."""
     from app.services import election_news
 
     country = COUNTRY_SCOPE_NAMES.get(country_key)
@@ -421,15 +426,16 @@ def build_country_ticker_items(db: Session, now_utc: datetime, country_key: str)
         .order_by(Headline.published_at.desc(), Headline.id.desc())
         .all()
     ), now_et, [country], archive=True)
-    current = [h for h in rows if election_news.fresh(h.headline, _published_moment(h), now_et)]
-    chosen = _varied(current, COUNTRY_HEADLINE_LIMIT)
+
+    def current(h):
+        return election_news.fresh(h.headline, _published_moment(h), now_et)
+
+    stories = _one_per_story(rows, now_et, preferred=current)
+    chosen = _balanced([h for h in stories if current(h)], COUNTRY_HEADLINE_LIMIT)
     texts = [h.headline for h in chosen]
-    if len(chosen) < COUNTRY_MIN_HEADLINES:
-        older = [h for h in rows if h not in current]
-        for h in _varied(chosen + older, COUNTRY_MIN_HEADLINES):
-            if h not in chosen:
-                chosen.append(h)
-                texts.append(f"{h.published_at:%b} {h.published_at.day} · {h.headline}")
+    for h in [h for h in stories if not current(h)][:max(0, COUNTRY_MIN_HEADLINES - len(chosen))]:
+        chosen.append(h)
+        texts.append(f"{h.published_at:%b} {h.published_at.day} · {h.headline}")
     return [
         {"id": f"headline-{h.id}", "kind": "headline", "is_key": False, "interrupt": False, "text": text}
         for h, text in zip(chosen, texts)
@@ -440,22 +446,21 @@ def _published_moment(row):
     return getattr(row, "moment", None) or row.published_at          # a hand-curated row carries a date only
 
 
-def _same_story(words: set[str], others: list[set[str]]) -> bool:
-    return any(words and other and len(words & other) / len(words | other) > 0.6 for other in others)
+def _one_per_story(rows: list, now_et: datetime, *, preferred=None) -> list:
+    """One headline for each story (see story_grouping), however many publishers reported it."""
+    from app.services import election_news
+
+    return story_grouping.one_per_story(rows, election_news.read_rows(now_et), preferred)
 
 
-def _varied(rows: list, limit: int) -> list:
-    """The newest `limit` stories, without the same story twice and without one publisher filling the bar while others have news."""
-    picked, held_back, seen_words, per_source = [], [], [], {}
-    for row in rows:
-        words = {w for w in re.findall(r"\w+", row.headline.lower()) if len(w) > 3}
-        if _same_story(words, seen_words):
-            continue
-        seen_words.append(words)
+def _balanced(stories: list, limit: int) -> list:
+    """The newest `limit` stories, without one publisher filling the bar while others have news."""
+    picked, held_back, per_source = [], [], {}
+    for row in stories:
         per_source[row.source_name] = per_source.get(row.source_name, 0) + 1
         (picked if per_source[row.source_name] <= HEADLINES_PER_PUBLISHER else held_back).append(row)
     chosen = (picked + held_back)[:limit]
-    return [row for row in rows if row in chosen]                      # back in newest-first order
+    return [row for row in stories if row in chosen]                   # back in newest-first order
 
 
 def _current_headlines(rows, now, countries=None, *, archive=False):

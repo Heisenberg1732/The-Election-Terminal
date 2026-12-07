@@ -163,16 +163,11 @@ function syncWorldYearMenu() {
   if (electionMaps) electionMaps.classList.toggle("world-empty-hide", onWorld);
 }
 
-// Keep the ticker neutral in the empty shell: no 2026 election headlines relabeled as 2027.
-function worldYearTickerScope() {
-  return worldElectionContextAvailable() ? "world" : "world-empty";
-}
-
 function worldYearApply(refreshTicker = true) {
   if (!worldViewActive()) return;
   resetZoom();
   if (typeof worldGeojson !== "undefined" && worldGeojson) renderWorld(worldGeojson, worldLakesGeojson);
-  window.tickerScope = worldYearTickerScope();
+  window.tickerScope = "world";                     // today's world news in every year
   window.tickerCountry = "";
   if (refreshTicker && window.refreshTicker) window.refreshTicker();
   syncWorldYearMenu();

@@ -10,7 +10,7 @@ from fastapi import APIRouter, Depends, Query
 from sqlalchemy.orm import Session
 
 from app.db import get_db
-from app.services import ticker_service
+from app.services import calendar_service, ticker_service
 
 router = APIRouter()
 
@@ -30,15 +30,16 @@ def ticker(scope: str = Query(default="us"), country: str = Query(default=""), d
     — see ticker_service.build_world_ticker_items. Anything other than the
     literal "world" is treated as the default US scope, never an error, so
     an old cached page/client that never learned about scope still works.
+
+    The ticker is today's news whichever year's map is open: the year the page
+    is showing (X-Election-Year) is set aside for the calendar year now.
     """
     now = datetime.now(timezone.utc)
+    db.info["election_year"] = now.astimezone(calendar_service.EASTERN).year
     if scope == "country":
         return {"items": ticker_service.build_country_ticker_items(db, now, country)}
     if scope == "world":
         if not _world["built"] or time.monotonic() - _world["built"] > WORLD_CACHE_SECONDS:
             _world.update(items=ticker_service.build_world_ticker_items(db, now), built=time.monotonic())
         return {"items": _world["items"]}
-    if db.info.get("election_year", 2026) >= 2027:
-        # The 2027 U.S. map: the curated headlines and polls of this ticker are all 2026-cycle, so none is shown against 2027 (the page then falls back to its clocks).
-        return {"items": []}
     return {"items": ticker_service.build_ticker_items(db, now)}
