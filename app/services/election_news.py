@@ -80,7 +80,7 @@ OFF_TOPIC = re.compile(
 # Round-ups, live blogs and columns: they go stale at once or are not news.
 NOT_A_STORY = re.compile(
     r'^(?:observances|morning|evening|daily|weekly|today in|news in|live|watch|listen|opinion|editorial|letters?|photos?|how to|how easy|when to)\b|'
-    r'\b(?:as it happened|digest|briefing|newsletter|in pictures|podcast|crossword|quiz|what we know today|celebrates)\b|\breview [–-]|[–-] video$', re.I)
+    r'\b(?:as it happened|digest|briefing|newsletter|in pictures|podcast|crossword|quiz|what we know today|celebrates)\b|\breview [–-]|[–-] (?:video|cartoon)$', re.I)
 # Phrases that contain a country's word but are about somewhere else.
 _NOT_THE_COUNTRY = {
     'Mexico': re.compile(r'New Mexico|Gulf of Mexico'),
@@ -136,19 +136,21 @@ def _political(title, summary, language):
 
 def countries_for(source, title, summary):
     """Which countries' tickers a story belongs on (see news_sources.py for the three kinds of feed)."""
-    if len(title) > MAX_TITLE or OFF_TOPIC.search(title) or NOT_A_STORY.search(title) or not _political(title, summary, source.language):
+    if len(title) > MAX_TITLE or OFF_TOPIC.search(title) or NOT_A_STORY.search(title):
         return []
     if source.publisher == 'The Guardian' and ' | ' in title:           # a signed column
         return []
+    political = _political(title, summary, source.language)
+    us_politics = bool(US_POLITICS.search(title))          # "Trump", "Democrats" or "the House" is politics on a U.S. story, and only there
+    if not political and not us_politics:
+        return []
     if source.kind == 'world':
-        found = [country for country in ALIASES if mentions(title, country) and (country != 'United States' or country in source.countries)]
+        found = [country for country in ALIASES if country != 'United States' and mentions(title, country)]
     else:
         country = source.countries[0]
         named = mentions(title + '. ' + summary, country)
         found = [country] if named or (source.kind == 'local' and not _about_somewhere_else(title, country)) else []
-    if not US_POLITICS.search(title):
-        found = [country for country in found if country != 'United States']
-    return found
+    return [country for country in found if (us_politics if country == 'United States' else political)]
 
 
 def retired_urls():

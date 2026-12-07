@@ -61,7 +61,8 @@ WORLD_HEADLINE_LOOKBACK_DAYS = 7
 WORLD_US_HEADLINE_CAP = 3
 KEY_RACE_OFFICE_TYPES = (OfficeType.SENATE, OfficeType.HOUSE, OfficeType.GOVERNOR)
 KEY_RACE_RESULT_DAYS = 14                # how long after election day a battleground race's result stays on the ticker
-_POLL_STORY = re.compile(r"poll(?:s|ing|ster|sters)?", re.IGNORECASE)
+# Opinion polls, not "head to the polls" or polling places and closing times, which are about voting.
+_POLL_STORY = re.compile(r"(?<!to the )\bpoll(?:s|ing|ster|sters)?\b(?! (?:places?|stations?|sites?|workers?|open|clos))", re.IGNORECASE)
 
 
 def _in_live_window(election_date: date, now_et: datetime) -> bool:

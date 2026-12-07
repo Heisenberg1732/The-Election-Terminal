@@ -5,8 +5,8 @@ refuse the server or disallow automated clients are left out, not worked around 
 Bangkok Post, The National and others by refusing the server). Only headline text is shown; each stored story keeps its publisher and link.
 
 Three kinds of feed:
-  world  -- covers many countries: a story belongs to each country its HEADLINE names. (U.S. politics is taken only from a feed that lists
-            the United States: every world feed mentions the U.S. daily, mostly in passing.)
+  world  -- covers many countries: a story belongs to each country its HEADLINE names. (Never the United States: every world feed mentions
+            it daily, mostly in passing, so U.S. politics comes from the U.S. feeds only.)
   tag    -- a publisher's page about one country: the headline or summary must name that country (such pages carry passing mentions).
   local  -- reports from inside one country: every story is that country's unless the headline is about somewhere else.
 """
@@ -32,8 +32,8 @@ def _source(publisher: str, url: str, kind: str, *countries: str, hosts: tuple[s
 _BBC = ("www.bbc.co.uk", "www.bbc.com", "bbc.com")
 
 
-def _bbc(path: str, *countries: str) -> Source:
-    return _source("BBC", f"https://feeds.bbci.co.uk/news/{path}/rss.xml", "world", *countries, hosts=_BBC)
+def _bbc(path: str, kind: str = "world", *countries: str) -> Source:
+    return _source("BBC", f"https://feeds.bbci.co.uk/news/{path}/rss.xml", kind, *countries, hosts=_BBC)
 
 
 def _guardian(path: str, kind: str = "world", *countries: str) -> Source:
@@ -65,7 +65,7 @@ _ALLAFRICA = {"algeria": "Algeria", "angola": "Angola", "burundi": "Burundi", "g
 SOURCES: tuple[Source, ...] = (
     # Wide coverage
     _bbc("world"), _bbc("world/africa"), _bbc("world/europe"), _bbc("world/asia"), _bbc("world/latin_america"), _bbc("world/middle_east"),
-    _bbc("world/us_and_canada", "United States"), _bbc("northern_ireland/northern_ireland_politics"),
+    _bbc("world/us_and_canada", "local", "United States"), _bbc("northern_ireland/northern_ireland_politics"),
     _guardian("world"),
     _source("Al Jazeera", "https://www.aljazeera.com/xml/rss/all.xml", "world", hosts=("www.aljazeera.com", "aljazeera.com")),
     _source("DW", "https://rss.dw.com/rdf/rss-en-all", "world", hosts=("www.dw.com",)),
