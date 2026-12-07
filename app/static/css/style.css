@@ -44,6 +44,7 @@ body { padding-top: calc(var(--topbar-height) + var(--ticker-height)); }
   right: 0;
   z-index: 3000;
 }
+.topbar-contents { display: contents; }   /* only there to carry data-nosnippet (base.html) */
 .topbar .brand { margin-right: 0.4rem; }
 /* Pushes #remote-toggle-btn + #remote-status + #fullscreen-btn to the
    topbar's far right edge, in that order -- margin-left: auto on a flex

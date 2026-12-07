@@ -101,6 +101,9 @@
 </head>
 <body{% if metternich_enabled() and poll_country is defined and poll_country %} data-metternich-country="{{ poll_country }}"{% endif %}>
   <header class="topbar" id="topbar">
+    <!-- data-nosnippet (search engines honour it on div, span and section only): a search result describes the page with the description above, not with the
+         top bar's country names and menu entries. The wrapper is "display: contents", so the bar is laid out as if it were not there. -->
+    <div class="topbar-contents" data-nosnippet>
     <!-- The logo: the wordmark in JetBrains Mono, then a trend line. The line is ONE path (so its corners are true joins), every segment climbs or falls at the
          same 50 degrees, and the arrowhead sits exactly on the last segment's axis. It is drawn from baseline to ascender height, so it scales with the text.
          After it, a command-prompt cursor that blinks (style.css). -->
@@ -497,8 +500,10 @@
         </svg>
       </button>
     </div>
+    </div>
   </header>
-  <div id="ticker-bar" class="ticker-bar">
+  <!-- The news ticker's headlines are not this site's description either. -->
+  <div id="ticker-bar" class="ticker-bar" data-nosnippet>
     <div id="ticker-track" class="ticker-track"></div>
   </div>
   <main>
