@@ -369,6 +369,12 @@
       <div class="county-detail-panel" id="israel-region-detail-panel">
         <div id="israel-region-detail"></div>
       </div>
+      <div class="office-type-toggle" id="angola-office-toggle">
+        <button type="button" data-office="ASSEMBLY" class="active">General Election</button>
+      </div>
+      <div class="county-detail-panel" id="angola-province-detail-panel">
+        <div id="angola-province-detail"></div>
+      </div>
       <div class="office-type-toggle" id="gambia-office-toggle">
         <button type="button" data-office="PRESIDENT" class="active">President</button>
       </div>
@@ -738,6 +744,17 @@
         <div class="national-seat-grid" id="russia-partylist-seats-grid"></div>
         <div class="national-seat-legend" id="russia-partylist-seats-legend"></div>
       </div>
+      <div class="national-seat-panel corner-seat-panel" id="angola-national-seats-panel">
+        <div class="national-seat-panel-title">National Seats</div>
+        <div class="national-seat-grid" id="angola-national-seats-grid"></div>
+        <div class="national-seat-legend" id="angola-national-seats-legend"></div>
+      </div>
+      <div class="angola-overseas-panel" id="angola-abroad-panel">
+        <div class="angola-inset-box" id="angola-abroad-box">
+          <svg id="angola-abroad-svg"></svg>
+          <div class="inset-box-label">Abroad</div>
+        </div>
+      </div>
       <div class="national-seat-panel corner-seat-panel" id="nz-partylist-panel">
         <div class="national-seat-panel-title">Party-List Seats</div>
         <div class="national-seat-grid" id="nz-partylist-grid"></div>
@@ -824,6 +841,7 @@
       <div id="nz-party-vote-summary" class="peru-candidate-list"></div>
       <div id="spain-candidate-list" class="peru-candidate-list"></div>
       <div id="taiwan-candidate-list" class="peru-candidate-list"></div>
+      <div id="angola-candidate-list" class="peru-candidate-list"></div>
       <div id="gambia-candidate-list" class="peru-candidate-list"></div>
       <div id="county-panel-content">
       <div id="race-summary"><p class="hint">Select a race to see results.</p></div>
@@ -1042,6 +1060,7 @@
       "bulgaria_cities.json": "{{ static_version('data/bulgaria_cities.json') }}",
       "spain_country.geojson": "{{ static_version('data/spain_country.geojson') }}",
       "spain_election_results.json": "{{ static_version('data/spain_election_results.json') }}",
+      "angola_provinces.geojson": "{{ static_version('data/angola_provinces.geojson') }}",
       "gambia_areas.geojson": "{{ static_version('data/gambia_areas.geojson') }}",
       "gambia_constituencies.geojson": "{{ static_version('data/gambia_constituencies.geojson') }}",
       "taiwan_local_results.json": "{{ static_version('data/taiwan_local_results.json') }}",
@@ -1094,6 +1113,8 @@
   <script src="/static/js/country_data.js?v={{ static_version('js/country_data.js') }}"></script>
   <script src="/static/js/live_result_motion.js?v={{ static_version('js/live_result_motion.js') }}"></script>
   <script src="/static/js/election_night_display.js?v={{ static_version('js/election_night_display.js') }}"></script>
+  <!-- before map_app.js: Angola exists only in 2027, so it must be registered before the opening link is read -->
+  <script src="/static/js/angola.js?v={{ static_version('js/angola.js') }}"></script>
   <script src="/static/js/map_app.js?v={{ static_version('js/map_app.js') }}"></script>
   <script src="/static/js/local_results_card.js?v={{ static_version('js/local_results_card.js') }}"></script>
   <script src="/static/js/result_presentation.js?v={{ static_version('js/result_presentation.js') }}"></script>

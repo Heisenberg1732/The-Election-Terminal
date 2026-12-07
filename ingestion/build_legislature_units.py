@@ -38,7 +38,6 @@ CONFIG = {
     "montenegro": dict(iso2="ME", iso3="MNE", level="6", expect=25, kind="Municipality", drop=[" Municipality", " Capital City"], simplify=0.002),
     "fiji": dict(iso2="FJ", iso3="FJI", level="4", expect=5, kind="Division", simplify=0.004),
     "png": dict(iso2="PG", iso3="PNG", level="4", expect=22, kind="Province", simplify=0.01),
-    "angola": dict(iso2="AO", iso3="AGO", level="4", expect=19, kind="Province", drop=[" Province"], simplify=0.01),
     "lesotho": dict(iso2="LS", iso3="LSO", level="5", expect=10, kind="District", drop=[" District"], simplify=0.004),
     # Upcoming PRESIDENTIAL elections (same builder, files named pres_<key>_units.geojson)
     "burundi": dict(prefix="pres", iso2="BI", iso3="BDI", level="4", expect=18, kind="Former province", drop=[" Province"], simplify=0.004, post="burundi"),

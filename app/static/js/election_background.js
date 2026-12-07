@@ -15,6 +15,7 @@
   const COUNTRY_BACKGROUNDS = {
     algeria: () => "DZA-2026",
     andorra: () => "AND-next",
+    angola: () => "AGO-2027",
     antigua: () => "ATG-2026",
     australia: () => (australiaView !== "election" ? "AUS-2026" : `AUS-${australiaCode}-2026`),
     barbados: () => "BRB-2026",

@@ -27,6 +27,7 @@
   const COUNTRY_ELECTIONS = {
     algeria: () => "DZA:2026-07-02",
     andorra: () => null,
+    angola: () => (typeof angolaResults !== "undefined" && angolaResults?.electionDate ? `AGO:${angolaResults.electionDate}` : null),
     antigua: () => "ATG:2026-04-30",
     australia: () => (australiaView !== "election" ? "AUS:2025-05-03" : australiaCode === "VIC" ? "AUS:2026-11-28" : "AUS:2026-03-21"),
     barbados: () => "BRB:2026-02-11",

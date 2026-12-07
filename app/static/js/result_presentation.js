@@ -5,7 +5,7 @@
   const parliamentaryCountries = new Set([
     "hungary", "thailand", "nepal", "malta", "denmark", "faroe", "japan", "barbados", "sweden",
     "russia", "morocco", "algeria", "antigua", "kazakhstan", "latvia", "israel", "nz", "bulgaria", "serbia",
-    "uk", "spain", "elsalvador", "italy", "poland", "estonia", "slovakia", "andorra", "switzerland", "germany", "canada", "australia",
+    "uk", "spain", "angola", "elsalvador", "italy", "poland", "estonia", "slovakia", "andorra", "switzerland", "germany", "canada", "australia",
   ]);
   const pending = new Set();
   let scheduled = false;
@@ -163,6 +163,7 @@
       israel: () => israelResults, serbia: () => serbiaResults, bulgaria: () => bulgariaResults,
       sweden: () => swedenResults, canada: () => currentCanadaProvinceId === "british_columbia" ? bcResults : quebecResults,
       australia: () => australiaCurrent()?.results?.election,
+      angola: () => ({ status: angolaResults?.meta.status, totalSeats: angolaResults?.seats.total }),
     };
     const data = sources[country]?.() || {};
     const reporting = [...panel.querySelectorAll(":scope > .reporting, :scope > .nz-live-reporting, :scope > .nz-live-reporting .reporting")].map(el => el.textContent).join(" ");

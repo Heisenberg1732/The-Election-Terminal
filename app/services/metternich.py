@@ -48,7 +48,7 @@ COUNTRY_ALIASES = {
     "FRA": ["french"], "JPN": ["japanese"], "DNK": ["danish"],
     "ISR": ["israeli"], "BRA": ["brazilian"], "PER": ["peruvian"],
     "COL": ["colombian"], "MEX": ["mexican"], "BGR": ["bulgarian"],
-    "ESP": ["spanish", "espana"], "GMB": ["gambian", "gambia"],
+    "ESP": ["spanish", "espana"], "GMB": ["gambian", "gambia"], "AGO": ["angolan"],
 }
 NUMBERS = {
     w: str(i)
@@ -97,7 +97,7 @@ def nav(path, message):
     return reply(message, dict(kind="navigate", path=path))
 
 
-@lru_cache(maxsize=1)
+@lru_cache(maxsize=4)
 def _registered_country_years(source_path: str, modified_ns: int):
     # Reuse the bespoke maps' literal year registrations alongside the JSON
     # manifests. Cache by source version: do not rescan the large map on commands.
@@ -144,13 +144,14 @@ def countries():
                 result[code]["year"] = int(y)
     except OSError:
         pass
-    source = DATA.parent / "js/map_app.js"
-    try:
-        for code, year in _registered_country_years(str(source), source.stat().st_mtime_ns):
-            if code in result:
-                result[code]["year"] = year
-    except OSError:
-        pass
+    for script in ("map_app.js", "angola.js"):          # the scripts that register a country in a later world year
+        source = DATA.parent / "js" / script
+        try:
+            for code, year in _registered_country_years(str(source), source.stat().st_mtime_ns):
+                if code in result:
+                    result[code]["year"] = year
+        except OSError:
+            pass
     for code, entry in result.items():
         # These existing national overviews have both a 2026 map and a 2027
         # map/shell; other countries keep their own registered election year.

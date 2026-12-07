@@ -71,6 +71,14 @@ const SeatDots = (() => {
   }
 
   const SEAT_DOT_MAPS = {
+    angola() {
+      if (!selected("angola-election-selected") || !angolaResults) return null;
+      return unitsOn(angolaLayer.node(), shapes(angolaLayer.node(), "path.angola-province-path"), (d) => {
+        const block = angolaResults.provinces[d.id];
+        const parties = angolaHasReturns(block) ? block.parties.map((p) => [angolaParty(p.id).color, p.seats]) : [];
+        return { colours: seatColours(parties, d.properties.seats), name: d.properties.name };
+      });
+    },
     spain() {
       const senate = spainOffice === "SENATE";
       const read = (props) => ({ colours: spainSeatColours(props, senate), name: props.name });

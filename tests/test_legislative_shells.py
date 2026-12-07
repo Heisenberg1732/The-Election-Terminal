@@ -11,10 +11,10 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "app" / "static" / "data"
 MANIFEST = json.loads((DATA / "legislative_manifest.json").read_text(encoding="utf-8"))
 EVENTS = {e["key"]: e for e in MANIFEST["events"] if not e.get("parent")}        # the Canadian provincial elections (parent "CAN") are tested in test_canada_2027.py
-UNIT_COUNTS = {"mexico": 32, "uae": 7, "greece": 13, "montenegro": 25, "fiji": 5, "png": 22, "angola": 19, "lesotho": 10, "finland": 13}
+UNIT_COUNTS = {"mexico": 32, "uae": 7, "greece": 13, "montenegro": 25, "fiji": 5, "png": 22, "lesotho": 10, "finland": 13}
 
 
-def test_manifest_has_the_nine_events_with_honest_date_status():
+def test_manifest_has_the_eight_events_with_honest_date_status():
     assert set(EVENTS) == set(UNIT_COUNTS)
     for e in EVENTS.values():
         assert e["dateStatus"] in {"confirmed", "deadline", "window", "expected"}
@@ -117,6 +117,6 @@ def test_legislative_shell_is_wired_without_presidential_or_results_wording():
     seg = js[js.index("const LEGISLATIVE_EVENTS"): js.index("// Upcoming presidential elections from the 2027 presidential plan")]
     assert "registerWorldYearCountry(ev.worldYear" in seg and "enterLegislativeShell" in seg
     assert "National Results" not in seg and "PRESIDENT" not in seg and "WINNER" not in seg
-    assert "<h3>Party Leaders</h3>" in seg and "worldCountryEntryAllowed(ev.iso3)" in seg
+    assert "<h3>Nationwide Results</h3>" in seg and "worldCountryEntryAllowed(ev.iso3)" in seg
     html = (ROOT / "app" / "templates" / "map.html").read_text(encoding="utf-8")
     assert "legislative-candidate-list" in html and "LEGISLATIVE_MANIFEST" in html

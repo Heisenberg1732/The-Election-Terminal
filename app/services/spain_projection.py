@@ -150,6 +150,9 @@ def _summaries(allotted: Sequence[Mapping[str, int]], majority: int) -> dict:
     return lists
 
 
+seat_summaries = _summaries              # also Angola's assembly (angola_projection)
+
+
 # The Senate's elected seats; its chamber-wide figures count the ERC and EH Bildu alliance once, whichever way round a regional list prints the names.
 SENATE_SEATS = 209
 SENATE_MAJORITY = 105

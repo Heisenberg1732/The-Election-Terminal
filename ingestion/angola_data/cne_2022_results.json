@@ -1,0 +1,6191 @@
+{
+ "source": "Comissão Nacional Eleitoral de Angola, results site of the 24 August 2022 general election (resultados2022eleicoesgerais.cne.ao), as archived by the Internet Archive",
+ "sourceUrl": "https://web.archive.org/web/20220907195430/https://resultados2022eleicoesgerais.cne.ao/",
+ "note": "Each entry is the site's own pageProps.scope, with its field names, reduced to the figures. 'nac' is the National Assembly count.",
+ "scopes": [
+  {
+   "index": 0,
+   "scope": {
+    "id": {
+     "scopeId": "00000000000000000000000b",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Angola",
+    "codigo": "1",
+    "level": 1,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 130,
+    "cargosTotales": 220,
+    "census": 14399391,
+    "numStation": 26488,
+    "pollingCensus": {
+     "pre": 14152338,
+     "nac": 14399391
+    },
+    "pollingNumStation": {
+     "pre": 26094,
+     "nac": 26094
+    },
+    "votosTotales": {
+     "pre": 6454109,
+     "nac": 6454109
+    },
+    "votosPartidos": {
+     "pre": 6264176,
+     "nac": 6272104
+    },
+    "votosBlancos": {
+     "pre": 107746,
+     "nac": 107746
+    },
+    "votosNulos": {
+     "pre": 68583,
+     "nac": 74259
+    },
+    "participation": {
+     "pre": 45.6,
+     "nac": 44.82
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 3205065,
+       "nac": 3209429
+      },
+      "percVotos": {
+       "pre": 51.16,
+       "nac": 51.17
+      },
+      "cargos": {
+       "pre": 57,
+       "nac": 57
+      },
+      "cargosCirculo": {
+       "pre": 67,
+       "nac": 67
+      },
+      "cargosTotales": {
+       "pre": 124,
+       "nac": 124
+      },
+      "ant": {
+       "votos": 4164157,
+       "cargos": 70,
+       "cargosCirculo": 80,
+       "cargosTotales": 150,
+       "perc": 61.07
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 2753849,
+       "nac": 2756786
+      },
+      "percVotos": {
+       "pre": 43.96,
+       "nac": 43.95
+      },
+      "cargos": {
+       "pre": 33,
+       "nac": 33
+      },
+      "cargosCirculo": {
+       "pre": 57,
+       "nac": 57
+      },
+      "cargosTotales": {
+       "pre": 90,
+       "nac": 90
+      },
+      "ant": {
+       "votos": 1818903,
+       "cargos": 16,
+       "cargosCirculo": 35,
+       "cargosTotales": 51,
+       "perc": 26.67
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 71203,
+       "nac": 71351
+      },
+      "percVotos": {
+       "pre": 1.13,
+       "nac": 1.14
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 92222,
+       "cargos": 0,
+       "cargosCirculo": 2,
+       "cargosTotales": 2,
+       "perc": 1.35
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 66169,
+       "nac": 66337
+      },
+      "percVotos": {
+       "pre": 1.05,
+       "nac": 1.06
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 63658,
+       "cargos": 0,
+       "cargosCirculo": 1,
+       "cargosTotales": 1,
+       "perc": 0.93
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 63632,
+       "nac": 63749
+      },
+      "percVotos": {
+       "pre": 1.01,
+       "nac": 1.02
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 47373,
+       "nac": 47446
+      },
+      "percVotos": {
+       "pre": 0.75,
+       "nac": 0.76
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 643961,
+       "cargos": 4,
+       "cargosCirculo": 12,
+       "cargosTotales": 16,
+       "perc": 9.44
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 30072,
+       "nac": 30139
+      },
+      "percVotos": {
+       "pre": 0.48,
+       "nac": 0.48
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 34976,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.51
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 26813,
+       "nac": 26867
+      },
+      "percVotos": {
+       "pre": 0.42,
+       "nac": 0.42
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 1,
+   "scope": {
+    "id": {
+     "scopeId": "00000000000000000000002a",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Bengo",
+    "codigo": "04",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 260470,
+    "numStation": 526,
+    "pollingCensus": {
+     "pre": 260072,
+     "nac": 260470
+    },
+    "pollingNumStation": {
+     "pre": 525,
+     "nac": 525
+    },
+    "votosTotales": {
+     "pre": 119806,
+     "nac": 119806
+    },
+    "votosPartidos": {
+     "pre": 115734,
+     "nac": 115944
+    },
+    "votosBlancos": {
+     "pre": 2441,
+     "nac": 2441
+    },
+    "votosNulos": {
+     "pre": 1361,
+     "nac": 1421
+    },
+    "participation": {
+     "pre": 46.06,
+     "nac": 45.99
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 64142,
+       "nac": 64278
+      },
+      "percVotos": {
+       "pre": 55.42,
+       "nac": 55.43
+      },
+      "cargos": {
+       "pre": 3,
+       "nac": 3
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 3,
+       "nac": 3
+      },
+      "ant": {
+       "votos": 68614,
+       "cargos": 4,
+       "cargosCirculo": 0,
+       "cargosTotales": 4,
+       "perc": 66.9
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 45347,
+       "nac": 45407
+      },
+      "percVotos": {
+       "pre": 39.18,
+       "nac": 39.16
+      },
+      "cargos": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 25317,
+       "cargos": 1,
+       "cargosCirculo": 0,
+       "cargosTotales": 1,
+       "perc": 24.68
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 1980,
+       "nac": 1982
+      },
+      "percVotos": {
+       "pre": 1.71,
+       "nac": 1.7
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1271,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.23
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 1213,
+       "nac": 1214
+      },
+      "percVotos": {
+       "pre": 1.04,
+       "nac": 1.04
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 1073,
+       "nac": 1077
+      },
+      "percVotos": {
+       "pre": 0.92,
+       "nac": 0.92
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 5752,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 5.6
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 979,
+       "nac": 984
+      },
+      "percVotos": {
+       "pre": 0.84,
+       "nac": 0.84
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 963,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.93
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 664,
+       "nac": 666
+      },
+      "percVotos": {
+       "pre": 0.57,
+       "nac": 0.57
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 639,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.62
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 336,
+       "nac": 336
+      },
+      "percVotos": {
+       "pre": 0.29,
+       "nac": 0.28
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 2,
+   "scope": {
+    "id": {
+     "scopeId": "00000000000000000000008e",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Benguela",
+    "codigo": "14",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 1201071,
+    "numStation": 2117,
+    "pollingCensus": {
+     "pre": 1198716,
+     "nac": 1201071
+    },
+    "pollingNumStation": {
+     "pre": 2112,
+     "nac": 2112
+    },
+    "votosTotales": {
+     "pre": 591910,
+     "nac": 591910
+    },
+    "votosPartidos": {
+     "pre": 577601,
+     "nac": 577927
+    },
+    "votosBlancos": {
+     "pre": 9164,
+     "nac": 9164
+    },
+    "votosNulos": {
+     "pre": 4461,
+     "nac": 4819
+    },
+    "participation": {
+     "pre": 49.37,
+     "nac": 49.28
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 314918,
+       "nac": 315086
+      },
+      "percVotos": {
+       "pre": 54.52,
+       "nac": 54.52
+      },
+      "cargos": {
+       "pre": 3,
+       "nac": 3
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 3,
+       "nac": 3
+      },
+      "ant": {
+       "votos": 388319,
+       "cargos": 4,
+       "cargosCirculo": 0,
+       "cargosTotales": 4,
+       "perc": 61.47
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 243590,
+       "nac": 243721
+      },
+      "percVotos": {
+       "pre": 42.17,
+       "nac": 42.17
+      },
+      "cargos": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 174530,
+       "cargos": 1,
+       "cargosCirculo": 0,
+       "cargosTotales": 1,
+       "perc": 27.63
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 5822,
+       "nac": 5825
+      },
+      "percVotos": {
+       "pre": 1,
+       "nac": 1
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 3631,
+       "nac": 3639
+      },
+      "percVotos": {
+       "pre": 0.62,
+       "nac": 0.62
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 4026,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.63
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 3619,
+       "nac": 3626
+      },
+      "percVotos": {
+       "pre": 0.62,
+       "nac": 0.62
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 5740,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.9
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 2790,
+       "nac": 2795
+      },
+      "percVotos": {
+       "pre": 0.48,
+       "nac": 0.48
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 1664,
+       "nac": 1665
+      },
+      "percVotos": {
+       "pre": 0.28,
+       "nac": 0.28
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 56297,
+       "cargos": 1,
+       "cargosCirculo": 0,
+       "cargosTotales": 1,
+       "perc": 8.91
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 1567,
+       "nac": 1570
+      },
+      "percVotos": {
+       "pre": 0.27,
+       "nac": 0.27
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 2712,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.42
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 3,
+   "scope": {
+    "id": {
+     "scopeId": "00000000000000000000007a",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Bié",
+    "codigo": "12",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 783684,
+    "numStation": 1492,
+    "pollingCensus": {
+     "pre": 781734,
+     "nac": 783684
+    },
+    "pollingNumStation": {
+     "pre": 1487,
+     "nac": 1487
+    },
+    "votosTotales": {
+     "pre": 390800,
+     "nac": 390800
+    },
+    "votosPartidos": {
+     "pre": 376134,
+     "nac": 376583
+    },
+    "votosBlancos": {
+     "pre": 9225,
+     "nac": 9225
+    },
+    "votosNulos": {
+     "pre": 4234,
+     "nac": 4992
+    },
+    "participation": {
+     "pre": 49.99,
+     "nac": 49.86
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 227821,
+       "nac": 228089
+      },
+      "percVotos": {
+       "pre": 60.56,
+       "nac": 60.56
+      },
+      "cargos": {
+       "pre": 3,
+       "nac": 3
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 3,
+       "nac": 3
+      },
+      "ant": {
+       "votos": 224071,
+       "cargos": 3,
+       "cargosCirculo": 0,
+       "cargosTotales": 3,
+       "perc": 57.26
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 132481,
+       "nac": 132623
+      },
+      "percVotos": {
+       "pre": 35.22,
+       "nac": 35.21
+      },
+      "cargos": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 149507,
+       "cargos": 2,
+       "cargosCirculo": 0,
+       "cargosTotales": 2,
+       "perc": 38.2
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 4341,
+       "nac": 4347
+      },
+      "percVotos": {
+       "pre": 1.15,
+       "nac": 1.15
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 3439,
+       "nac": 3448
+      },
+      "percVotos": {
+       "pre": 0.91,
+       "nac": 0.91
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 4340,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.1
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 3101,
+       "nac": 3110
+      },
+      "percVotos": {
+       "pre": 0.82,
+       "nac": 0.82
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 3567,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.91
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 2237,
+       "nac": 2245
+      },
+      "percVotos": {
+       "pre": 0.59,
+       "nac": 0.59
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 1592,
+       "nac": 1597
+      },
+      "percVotos": {
+       "pre": 0.42,
+       "nac": 0.42
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 2543,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.64
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 1122,
+       "nac": 1124
+      },
+      "percVotos": {
+       "pre": 0.29,
+       "nac": 0.29
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 7281,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.86
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 4,
+   "scope": {
+    "id": {
+     "scopeId": "00000000000000000000000c",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Cabinda",
+    "codigo": "01",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 367378,
+    "numStation": 630,
+    "pollingCensus": {
+     "pre": 357745,
+     "nac": 367378
+    },
+    "pollingNumStation": {
+     "pre": 616,
+     "nac": 616
+    },
+    "votosTotales": {
+     "pre": 168859,
+     "nac": 168859
+    },
+    "votosPartidos": {
+     "pre": 166089,
+     "nac": 166440
+    },
+    "votosBlancos": {
+     "pre": 1087,
+     "nac": 1087
+    },
+    "votosNulos": {
+     "pre": 1332,
+     "nac": 1332
+    },
+    "participation": {
+     "pre": 47.2,
+     "nac": 45.96
+    },
+    "partidos": [
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 114059,
+       "nac": 114300
+      },
+      "percVotos": {
+       "pre": 68.67,
+       "nac": 68.67
+      },
+      "cargos": {
+       "pre": 4,
+       "nac": 4
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 4,
+       "nac": 4
+      },
+      "ant": {
+       "votos": 43429,
+       "cargos": 1,
+       "cargosCirculo": 0,
+       "cargosTotales": 1,
+       "perc": 28.15
+      }
+     },
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 43594,
+       "nac": 43669
+      },
+      "percVotos": {
+       "pre": 26.24,
+       "nac": 26.23
+      },
+      "cargos": {
+       "pre": 1,
+       "nac": 1
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 1,
+       "nac": 1
+      },
+      "ant": {
+       "votos": 61628,
+       "cargos": 2,
+       "cargosCirculo": 0,
+       "cargosTotales": 2,
+       "perc": 39.95
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 1874,
+       "nac": 1880
+      },
+      "percVotos": {
+       "pre": 1.12,
+       "nac": 1.12
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 44969,
+       "cargos": 2,
+       "cargosCirculo": 0,
+       "cargosTotales": 2,
+       "perc": 29.15
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 1811,
+       "nac": 1817
+      },
+      "percVotos": {
+       "pre": 1.09,
+       "nac": 1.09
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1624,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.05
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 1654,
+       "nac": 1662
+      },
+      "percVotos": {
+       "pre": 0.99,
+       "nac": 0.99
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1400,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.9
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 1533,
+       "nac": 1541
+      },
+      "percVotos": {
+       "pre": 0.92,
+       "nac": 0.92
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 942,
+       "nac": 947
+      },
+      "percVotos": {
+       "pre": 0.56,
+       "nac": 0.56
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1209,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.78
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 622,
+       "nac": 624
+      },
+      "percVotos": {
+       "pre": 0.37,
+       "nac": 0.37
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 5,
+   "scope": {
+    "id": {
+     "scopeId": "0000000000000000000003e0",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Consulados",
+    "codigo": "99",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 0,
+    "census": 22560,
+    "numStation": 45,
+    "pollingCensus": {
+     "pre": 22560,
+     "nac": 22560
+    },
+    "pollingNumStation": {
+     "pre": 45,
+     "nac": 45
+    },
+    "votosTotales": {
+     "pre": 11445,
+     "nac": 11445
+    },
+    "votosPartidos": {
+     "pre": 11107,
+     "nac": 11110
+    },
+    "votosBlancos": {
+     "pre": 135,
+     "nac": 135
+    },
+    "votosNulos": {
+     "pre": 198,
+     "nac": 200
+    },
+    "participation": {
+     "pre": 50.73,
+     "nac": 50.73
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 5613,
+       "nac": 5614
+      },
+      "percVotos": {
+       "pre": 50.53,
+       "nac": 50.53
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 5201,
+       "nac": 5203
+      },
+      "percVotos": {
+       "pre": 46.82,
+       "nac": 46.83
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 85,
+       "nac": 85
+      },
+      "percVotos": {
+       "pre": 0.76,
+       "nac": 0.76
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 69,
+       "nac": 69
+      },
+      "percVotos": {
+       "pre": 0.62,
+       "nac": 0.62
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 66,
+       "nac": 66
+      },
+      "percVotos": {
+       "pre": 0.59,
+       "nac": 0.59
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 34,
+       "nac": 34
+      },
+      "percVotos": {
+       "pre": 0.3,
+       "nac": 0.3
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 21,
+       "nac": 21
+      },
+      "percVotos": {
+       "pre": 0.18,
+       "nac": 0.18
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 18,
+       "nac": 18
+      },
+      "percVotos": {
+       "pre": 0.16,
+       "nac": 0.16
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 6,
+   "scope": {
+    "id": {
+     "scopeId": "0000000000000000000000b6",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Cuando Cubango",
+    "codigo": "18",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 292520,
+    "numStation": 662,
+    "pollingCensus": {
+     "pre": 292520,
+     "nac": 292520
+    },
+    "pollingNumStation": {
+     "pre": 662,
+     "nac": 662
+    },
+    "votosTotales": {
+     "pre": 122592,
+     "nac": 122592
+    },
+    "votosPartidos": {
+     "pre": 118050,
+     "nac": 118179
+    },
+    "votosBlancos": {
+     "pre": 2952,
+     "nac": 2952
+    },
+    "votosNulos": {
+     "pre": 1366,
+     "nac": 1461
+    },
+    "participation": {
+     "pre": 41.9,
+     "nac": 41.9
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 81304,
+       "nac": 81399
+      },
+      "percVotos": {
+       "pre": 68.87,
+       "nac": 68.87
+      },
+      "cargos": {
+       "pre": 4,
+       "nac": 4
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 4,
+       "nac": 4
+      },
+      "ant": {
+       "votos": 81339,
+       "cargos": 4,
+       "cargosCirculo": 0,
+       "cargosTotales": 4,
+       "perc": 73.1
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 31804,
+       "nac": 31832
+      },
+      "percVotos": {
+       "pre": 26.94,
+       "nac": 26.93
+      },
+      "cargos": {
+       "pre": 1,
+       "nac": 1
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 1,
+       "nac": 1
+      },
+      "ant": {
+       "votos": 23953,
+       "cargos": 1,
+       "cargosCirculo": 0,
+       "cargosTotales": 1,
+       "perc": 21.52
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 1082,
+       "nac": 1084
+      },
+      "percVotos": {
+       "pre": 0.91,
+       "nac": 0.91
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 1011,
+       "nac": 1013
+      },
+      "percVotos": {
+       "pre": 0.85,
+       "nac": 0.85
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1308,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.17
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 848,
+       "nac": 849
+      },
+      "percVotos": {
+       "pre": 0.71,
+       "nac": 0.71
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 832,
+       "nac": 833
+      },
+      "percVotos": {
+       "pre": 0.7,
+       "nac": 0.7
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 998,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.89
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 794,
+       "nac": 794
+      },
+      "percVotos": {
+       "pre": 0.67,
+       "nac": 0.67
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 3191,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 2.86
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 375,
+       "nac": 375
+      },
+      "percVotos": {
+       "pre": 0.31,
+       "nac": 0.31
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 479,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.43
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 7,
+   "scope": {
+    "id": {
+     "scopeId": "00000000000000000000003e",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Cuanza-Norte",
+    "codigo": "06",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 249917,
+    "numStation": 523,
+    "pollingCensus": {
+     "pre": 249917,
+     "nac": 249917
+    },
+    "pollingNumStation": {
+     "pre": 523,
+     "nac": 523
+    },
+    "votosTotales": {
+     "pre": 121366,
+     "nac": 121366
+    },
+    "votosPartidos": {
+     "pre": 117009,
+     "nac": 117204
+    },
+    "votosBlancos": {
+     "pre": 3053,
+     "nac": 3053
+    },
+    "votosNulos": {
+     "pre": 1081,
+     "nac": 1109
+    },
+    "participation": {
+     "pre": 48.56,
+     "nac": 48.56
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 70993,
+       "nac": 71145
+      },
+      "percVotos": {
+       "pre": 60.67,
+       "nac": 60.7
+      },
+      "cargos": {
+       "pre": 3,
+       "nac": 3
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 3,
+       "nac": 3
+      },
+      "ant": {
+       "votos": 91199,
+       "cargos": 5,
+       "cargosCirculo": 0,
+       "cargosTotales": 5,
+       "perc": 77.54
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 38004,
+       "nac": 38026
+      },
+      "percVotos": {
+       "pre": 32.47,
+       "nac": 32.44
+      },
+      "cargos": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 9311,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 7.91
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 1950,
+       "nac": 1956
+      },
+      "percVotos": {
+       "pre": 1.66,
+       "nac": 1.66
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 2245,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.9
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 1522,
+       "nac": 1526
+      },
+      "percVotos": {
+       "pre": 1.3,
+       "nac": 1.3
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 12351,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 10.5
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 1486,
+       "nac": 1489
+      },
+      "percVotos": {
+       "pre": 1.26,
+       "nac": 1.27
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 1356,
+       "nac": 1358
+      },
+      "percVotos": {
+       "pre": 1.15,
+       "nac": 1.15
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1840,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.56
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 929,
+       "nac": 930
+      },
+      "percVotos": {
+       "pre": 0.79,
+       "nac": 0.79
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 769,
+       "nac": 774
+      },
+      "percVotos": {
+       "pre": 0.65,
+       "nac": 0.66
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 668,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.56
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 8,
+   "scope": {
+    "id": {
+     "scopeId": "000000000000000000000048",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Cuanza-Sul",
+    "codigo": "07",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 747139,
+    "numStation": 1436,
+    "pollingCensus": {
+     "pre": 747139,
+     "nac": 747139
+    },
+    "pollingNumStation": {
+     "pre": 1436,
+     "nac": 1436
+    },
+    "votosTotales": {
+     "pre": 365859,
+     "nac": 365859
+    },
+    "votosPartidos": {
+     "pre": 343380,
+     "nac": 343914
+    },
+    "votosBlancos": {
+     "pre": 11869,
+     "nac": 11869
+    },
+    "votosNulos": {
+     "pre": 9836,
+     "nac": 10076
+    },
+    "participation": {
+     "pre": 48.96,
+     "nac": 48.96
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 233419,
+       "nac": 233835
+      },
+      "percVotos": {
+       "pre": 67.97,
+       "nac": 67.99
+      },
+      "cargos": {
+       "pre": 4,
+       "nac": 4
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 4,
+       "nac": 4
+      },
+      "ant": {
+       "votos": 308834,
+       "cargos": 5,
+       "cargosCirculo": 0,
+       "cargosTotales": 5,
+       "perc": 76.24
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 93171,
+       "nac": 93253
+      },
+      "percVotos": {
+       "pre": 27.13,
+       "nac": 27.11
+      },
+      "cargos": {
+       "pre": 1,
+       "nac": 1
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 1,
+       "nac": 1
+      },
+      "ant": {
+       "votos": 59844,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 14.77
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 4799,
+       "nac": 4806
+      },
+      "percVotos": {
+       "pre": 1.39,
+       "nac": 1.39
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 3376,
+       "nac": 3383
+      },
+      "percVotos": {
+       "pre": 0.98,
+       "nac": 0.98
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 4889,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.2
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 3190,
+       "nac": 3201
+      },
+      "percVotos": {
+       "pre": 0.92,
+       "nac": 0.93
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 5162,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.27
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 2390,
+       "nac": 2394
+      },
+      "percVotos": {
+       "pre": 0.69,
+       "nac": 0.69
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 24024,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 5.93
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 1990,
+       "nac": 1995
+      },
+      "percVotos": {
+       "pre": 0.57,
+       "nac": 0.58
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 1045,
+       "nac": 1047
+      },
+      "percVotos": {
+       "pre": 0.3,
+       "nac": 0.3
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 2279,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.56
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 9,
+   "scope": {
+    "id": {
+     "scopeId": "0000000000000000000000ac",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Cunene",
+    "codigo": "17",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 430899,
+    "numStation": 925,
+    "pollingCensus": {
+     "pre": 430802,
+     "nac": 430899
+    },
+    "pollingNumStation": {
+     "pre": 924,
+     "nac": 924
+    },
+    "votosTotales": {
+     "pre": 149734,
+     "nac": 149734
+    },
+    "votosPartidos": {
+     "pre": 146156,
+     "nac": 146363
+    },
+    "votosBlancos": {
+     "pre": 2183,
+     "nac": 2183
+    },
+    "votosNulos": {
+     "pre": 1139,
+     "nac": 1188
+    },
+    "participation": {
+     "pre": 34.75,
+     "nac": 34.74
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 121150,
+       "nac": 121327
+      },
+      "percVotos": {
+       "pre": 82.89,
+       "nac": 82.89
+      },
+      "cargos": {
+       "pre": 5,
+       "nac": 5
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 5,
+       "nac": 5
+      },
+      "ant": {
+       "votos": 156064,
+       "cargos": 5,
+       "cargosCirculo": 0,
+       "cargosTotales": 5,
+       "perc": 89.05
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 20959,
+       "nac": 20974
+      },
+      "percVotos": {
+       "pre": 14.34,
+       "nac": 14.33
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 9468,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 5.4
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 974,
+       "nac": 977
+      },
+      "percVotos": {
+       "pre": 0.66,
+       "nac": 0.66
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 841,
+       "nac": 844
+      },
+      "percVotos": {
+       "pre": 0.57,
+       "nac": 0.57
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 6617,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 3.77
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 813,
+       "nac": 818
+      },
+      "percVotos": {
+       "pre": 0.55,
+       "nac": 0.55
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1469,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.83
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 758,
+       "nac": 760
+      },
+      "percVotos": {
+       "pre": 0.51,
+       "nac": 0.51
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1047,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.59
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 354,
+       "nac": 355
+      },
+      "percVotos": {
+       "pre": 0.24,
+       "nac": 0.24
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 574,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.32
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 307,
+       "nac": 308
+      },
+      "percVotos": {
+       "pre": 0.21,
+       "nac": 0.21
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 10,
+   "scope": {
+    "id": {
+     "scopeId": "000000000000000000000084",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Huambo",
+    "codigo": "13",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 1103685,
+    "numStation": 1973,
+    "pollingCensus": {
+     "pre": 1103685,
+     "nac": 1103685
+    },
+    "pollingNumStation": {
+     "pre": 1973,
+     "nac": 1973
+    },
+    "votosTotales": {
+     "pre": 561326,
+     "nac": 561326
+    },
+    "votosPartidos": {
+     "pre": 542578,
+     "nac": 543227
+    },
+    "votosBlancos": {
+     "pre": 12454,
+     "nac": 12454
+    },
+    "votosNulos": {
+     "pre": 5262,
+     "nac": 5645
+    },
+    "participation": {
+     "pre": 50.85,
+     "nac": 50.85
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 308355,
+       "nac": 308731
+      },
+      "percVotos": {
+       "pre": 56.83,
+       "nac": 56.83
+      },
+      "cargos": {
+       "pre": 3,
+       "nac": 3
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 3,
+       "nac": 3
+      },
+      "ant": {
+       "votos": 347800,
+       "cargos": 3,
+       "cargosCirculo": 0,
+       "cargosTotales": 3,
+       "perc": 58.21
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 212254,
+       "nac": 212465
+      },
+      "percVotos": {
+       "pre": 39.11,
+       "nac": 39.11
+      },
+      "cargos": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 213860,
+       "cargos": 2,
+       "cargosCirculo": 0,
+       "cargosTotales": 2,
+       "perc": 35.79
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 4815,
+       "nac": 4833
+      },
+      "percVotos": {
+       "pre": 0.88,
+       "nac": 0.88
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 4689,
+       "nac": 4704
+      },
+      "percVotos": {
+       "pre": 0.86,
+       "nac": 0.86
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 7426,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.24
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 3934,
+       "nac": 3948
+      },
+      "percVotos": {
+       "pre": 0.72,
+       "nac": 0.72
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 4769,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.79
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 3308,
+       "nac": 3313
+      },
+      "percVotos": {
+       "pre": 0.6,
+       "nac": 0.6
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 3125,
+       "nac": 3132
+      },
+      "percVotos": {
+       "pre": 0.57,
+       "nac": 0.57
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 3084,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.51
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 2098,
+       "nac": 2101
+      },
+      "percVotos": {
+       "pre": 0.38,
+       "nac": 0.38
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 20520,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 3.43
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 11,
+   "scope": {
+    "id": {
+     "scopeId": "0000000000000000000000a2",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Huíla",
+    "codigo": "16",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 1235527,
+    "numStation": 2429,
+    "pollingCensus": {
+     "pre": 1234225,
+     "nac": 1235527
+    },
+    "pollingNumStation": {
+     "pre": 2427,
+     "nac": 2427
+    },
+    "votosTotales": {
+     "pre": 492847,
+     "nac": 492847
+    },
+    "votosPartidos": {
+     "pre": 474732,
+     "nac": 475607
+    },
+    "votosBlancos": {
+     "pre": 11809,
+     "nac": 11809
+    },
+    "votosNulos": {
+     "pre": 5259,
+     "nac": 5431
+    },
+    "participation": {
+     "pre": 39.93,
+     "nac": 39.88
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 329039,
+       "nac": 329751
+      },
+      "percVotos": {
+       "pre": 69.31,
+       "nac": 69.33
+      },
+      "cargos": {
+       "pre": 4,
+       "nac": 4
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 4,
+       "nac": 4
+      },
+      "ant": {
+       "votos": 453735,
+       "cargos": 5,
+       "cargosCirculo": 0,
+       "cargosTotales": 5,
+       "perc": 76.45
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 128382,
+       "nac": 128501
+      },
+      "percVotos": {
+       "pre": 27.04,
+       "nac": 27.01
+      },
+      "cargos": {
+       "pre": 1,
+       "nac": 1
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 1,
+       "nac": 1
+      },
+      "ant": {
+       "votos": 73362,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 12.36
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 4372,
+       "nac": 4376
+      },
+      "percVotos": {
+       "pre": 0.92,
+       "nac": 0.92
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 3830,
+       "nac": 3843
+      },
+      "percVotos": {
+       "pre": 0.8,
+       "nac": 0.8
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 7651,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.28
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 3054,
+       "nac": 3069
+      },
+      "percVotos": {
+       "pre": 0.64,
+       "nac": 0.64
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 5986,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 2670,
+       "nac": 2672
+      },
+      "percVotos": {
+       "pre": 0.56,
+       "nac": 0.56
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 49502,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 8.34
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 1728,
+       "nac": 1731
+      },
+      "percVotos": {
+       "pre": 0.36,
+       "nac": 0.36
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 3194,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.53
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 1657,
+       "nac": 1664
+      },
+      "percVotos": {
+       "pre": 0.34,
+       "nac": 0.34
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 12,
+   "scope": {
+    "id": {
+     "scopeId": "000000000000000000000034",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Luanda",
+    "codigo": "05",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 4670797,
+    "numStation": 7223,
+    "pollingCensus": {
+     "pre": 4443310,
+     "nac": 4670797
+    },
+    "pollingNumStation": {
+     "pre": 6879,
+     "nac": 6879
+    },
+    "votosTotales": {
+     "pre": 2030031,
+     "nac": 2030031
+    },
+    "votosPartidos": {
+     "pre": 1995783,
+     "nac": 1997914
+    },
+    "votosBlancos": {
+     "pre": 11350,
+     "nac": 11350
+    },
+    "votosNulos": {
+     "pre": 18385,
+     "nac": 20767
+    },
+    "participation": {
+     "pre": 45.68,
+     "nac": 43.46
+    },
+    "partidos": [
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 1242608,
+       "nac": 1243894
+      },
+      "percVotos": {
+       "pre": 62.26,
+       "nac": 62.25
+      },
+      "cargos": {
+       "pre": 3,
+       "nac": 3
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 3,
+       "nac": 3
+      },
+      "ant": {
+       "votos": 759858,
+       "cargos": 2,
+       "cargosCirculo": 0,
+       "cargosTotales": 2,
+       "perc": 35.43
+      }
+     },
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 671133,
+       "nac": 671861
+      },
+      "percVotos": {
+       "pre": 33.62,
+       "nac": 33.62
+      },
+      "cargos": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 1033852,
+       "cargos": 3,
+       "cargosCirculo": 0,
+       "cargosTotales": 3,
+       "perc": 48.2
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 20063,
+       "nac": 20089
+      },
+      "percVotos": {
+       "pre": 1,
+       "nac": 1
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 19631,
+       "nac": 19646
+      },
+      "percVotos": {
+       "pre": 0.98,
+       "nac": 0.98
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 313378,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 14.61
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 17665,
+       "nac": 17699
+      },
+      "percVotos": {
+       "pre": 0.88,
+       "nac": 0.88
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 16389,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.76
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 10516,
+       "nac": 10543
+      },
+      "percVotos": {
+       "pre": 0.52,
+       "nac": 0.52
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 12886,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.6
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 8486,
+       "nac": 8499
+      },
+      "percVotos": {
+       "pre": 0.42,
+       "nac": 0.42
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 8241,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.38
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 5681,
+       "nac": 5683
+      },
+      "percVotos": {
+       "pre": 0.28,
+       "nac": 0.28
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 13,
+   "scope": {
+    "id": {
+     "scopeId": "00000000000000000000005c",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Lunda-Norte",
+    "codigo": "09",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 532281,
+    "numStation": 1169,
+    "pollingCensus": {
+     "pre": 531888,
+     "nac": 532281
+    },
+    "pollingNumStation": {
+     "pre": 1165,
+     "nac": 1165
+    },
+    "votosTotales": {
+     "pre": 188434,
+     "nac": 188434
+    },
+    "votosPartidos": {
+     "pre": 180773,
+     "nac": 180773
+    },
+    "votosBlancos": {
+     "pre": 4755,
+     "nac": 4755
+    },
+    "votosNulos": {
+     "pre": 2367,
+     "nac": 2906
+    },
+    "participation": {
+     "pre": 35.42,
+     "nac": 35.4
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 102232,
+       "nac": 102232
+      },
+      "percVotos": {
+       "pre": 56.55,
+       "nac": 56.55
+      },
+      "cargos": {
+       "pre": 3,
+       "nac": 3
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 3,
+       "nac": 3
+      },
+      "ant": {
+       "votos": 143740,
+       "cargos": 4,
+       "cargosCirculo": 0,
+       "cargosTotales": 4,
+       "perc": 66.72
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 60374,
+       "nac": 60374
+      },
+      "percVotos": {
+       "pre": 33.39,
+       "nac": 33.39
+      },
+      "cargos": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 49285,
+       "cargos": 1,
+       "cargosCirculo": 0,
+       "cargosTotales": 1,
+       "perc": 22.87
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 9910,
+       "nac": 9910
+      },
+      "percVotos": {
+       "pre": 5.48,
+       "nac": 5.48
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 11110,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 5.15
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 2384,
+       "nac": 2384
+      },
+      "percVotos": {
+       "pre": 1.31,
+       "nac": 1.31
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 2258,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.04
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 1693,
+       "nac": 1693
+      },
+      "percVotos": {
+       "pre": 0.93,
+       "nac": 0.93
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 1591,
+       "nac": 1591
+      },
+      "percVotos": {
+       "pre": 0.88,
+       "nac": 0.88
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 7360,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 3.41
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 1483,
+       "nac": 1483
+      },
+      "percVotos": {
+       "pre": 0.82,
+       "nac": 0.82
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1662,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.77
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 1106,
+       "nac": 1106
+      },
+      "percVotos": {
+       "pre": 0.61,
+       "nac": 0.61
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 14,
+   "scope": {
+    "id": {
+     "scopeId": "000000000000000000000066",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Lunda-Sul",
+    "codigo": "10",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 276896,
+    "numStation": 570,
+    "pollingCensus": {
+     "pre": 276896,
+     "nac": 276896
+    },
+    "pollingNumStation": {
+     "pre": 570,
+     "nac": 570
+    },
+    "votosTotales": {
+     "pre": 127214,
+     "nac": 127214
+    },
+    "votosPartidos": {
+     "pre": 123336,
+     "nac": 123582
+    },
+    "votosBlancos": {
+     "pre": 1716,
+     "nac": 1716
+    },
+    "votosNulos": {
+     "pre": 1848,
+     "nac": 1916
+    },
+    "participation": {
+     "pre": 45.94,
+     "nac": 45.94
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 64771,
+       "nac": 64898
+      },
+      "percVotos": {
+       "pre": 52.51,
+       "nac": 52.51
+      },
+      "cargos": {
+       "pre": 3,
+       "nac": 3
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 3,
+       "nac": 3
+      },
+      "ant": {
+       "votos": 58208,
+       "cargos": 3,
+       "cargosCirculo": 0,
+       "cargosTotales": 3,
+       "perc": 46.02
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 42519,
+       "nac": 42611
+      },
+      "percVotos": {
+       "pre": 34.47,
+       "nac": 34.47
+      },
+      "cargos": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 51846,
+       "cargos": 2,
+       "cargosCirculo": 0,
+       "cargosTotales": 2,
+       "perc": 40.99
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 13042,
+       "nac": 13060
+      },
+      "percVotos": {
+       "pre": 10.57,
+       "nac": 10.56
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 12145,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 9.6
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 706,
+       "nac": 711
+      },
+      "percVotos": {
+       "pre": 0.57,
+       "nac": 0.57
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1007,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.79
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 684,
+       "nac": 685
+      },
+      "percVotos": {
+       "pre": 0.55,
+       "nac": 0.55
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 639,
+       "nac": 642
+      },
+      "percVotos": {
+       "pre": 0.51,
+       "nac": 0.51
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 590,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.46
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 605,
+       "nac": 605
+      },
+      "percVotos": {
+       "pre": 0.49,
+       "nac": 0.48
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 2663,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 2.1
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 370,
+       "nac": 370
+      },
+      "percVotos": {
+       "pre": 0.29,
+       "nac": 0.29
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 15,
+   "scope": {
+    "id": {
+     "scopeId": "000000000000000000000052",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Malanje",
+    "codigo": "08",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 509646,
+    "numStation": 1056,
+    "pollingCensus": {
+     "pre": 508837,
+     "nac": 509646
+    },
+    "pollingNumStation": {
+     "pre": 1052,
+     "nac": 1052
+    },
+    "votosTotales": {
+     "pre": 204074,
+     "nac": 204074
+    },
+    "votosPartidos": {
+     "pre": 194839,
+     "nac": 195221
+    },
+    "votosBlancos": {
+     "pre": 6441,
+     "nac": 6441
+    },
+    "votosNulos": {
+     "pre": 2280,
+     "nac": 2412
+    },
+    "participation": {
+     "pre": 40.1,
+     "nac": 40.04
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 119392,
+       "nac": 119669
+      },
+      "percVotos": {
+       "pre": 61.27,
+       "nac": 61.29
+      },
+      "cargos": {
+       "pre": 3,
+       "nac": 3
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 3,
+       "nac": 3
+      },
+      "ant": {
+       "votos": 163672,
+       "cargos": 5,
+       "cargosCirculo": 0,
+       "cargosTotales": 5,
+       "perc": 76.53
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 64016,
+       "nac": 64093
+      },
+      "percVotos": {
+       "pre": 32.85,
+       "nac": 32.83
+      },
+      "cargos": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 23071,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 10.78
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 2826,
+       "nac": 2830
+      },
+      "percVotos": {
+       "pre": 1.45,
+       "nac": 1.44
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 4157,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.94
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 2473,
+       "nac": 2485
+      },
+      "percVotos": {
+       "pre": 1.26,
+       "nac": 1.27
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 1978,
+       "nac": 1983
+      },
+      "percVotos": {
+       "pre": 1.01,
+       "nac": 1.01
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 2734,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.27
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 1911,
+       "nac": 1916
+      },
+      "percVotos": {
+       "pre": 0.98,
+       "nac": 0.98
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 18994,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 8.88
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 1509,
+       "nac": 1509
+      },
+      "percVotos": {
+       "pre": 0.77,
+       "nac": 0.77
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1233,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.57
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 734,
+       "nac": 736
+      },
+      "percVotos": {
+       "pre": 0.37,
+       "nac": 0.37
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 16,
+   "scope": {
+    "id": {
+     "scopeId": "000000000000000000000070",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Moxico",
+    "codigo": "11",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 416122,
+    "numStation": 938,
+    "pollingCensus": {
+     "pre": 414951,
+     "nac": 416122
+    },
+    "pollingNumStation": {
+     "pre": 929,
+     "nac": 929
+    },
+    "votosTotales": {
+     "pre": 181310,
+     "nac": 181310
+    },
+    "votosPartidos": {
+     "pre": 176249,
+     "nac": 176414
+    },
+    "votosBlancos": {
+     "pre": 3445,
+     "nac": 3445
+    },
+    "votosNulos": {
+     "pre": 1316,
+     "nac": 1451
+    },
+    "participation": {
+     "pre": 43.69,
+     "nac": 43.57
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 118575,
+       "nac": 118694
+      },
+      "percVotos": {
+       "pre": 67.27,
+       "nac": 67.28
+      },
+      "cargos": {
+       "pre": 4,
+       "nac": 4
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 4,
+       "nac": 4
+      },
+      "ant": {
+       "votos": 148058,
+       "cargos": 4,
+       "cargosCirculo": 0,
+       "cargosTotales": 4,
+       "perc": 74.1
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 48237,
+       "nac": 48275
+      },
+      "percVotos": {
+       "pre": 27.36,
+       "nac": 27.36
+      },
+      "cargos": {
+       "pre": 1,
+       "nac": 1
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 1,
+       "nac": 1
+      },
+      "ant": {
+       "votos": 38510,
+       "cargos": 1,
+       "cargosCirculo": 0,
+       "cargosTotales": 1,
+       "perc": 19.27
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 3409,
+       "nac": 3411
+      },
+      "percVotos": {
+       "pre": 1.93,
+       "nac": 1.93
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 5515,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 2.76
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 1682,
+       "nac": 1683
+      },
+      "percVotos": {
+       "pre": 0.95,
+       "nac": 0.95
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1457,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.72
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 1440,
+       "nac": 1442
+      },
+      "percVotos": {
+       "pre": 0.81,
+       "nac": 0.81
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 1316,
+       "nac": 1318
+      },
+      "percVotos": {
+       "pre": 0.74,
+       "nac": 0.74
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 5463,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 2.73
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 816,
+       "nac": 816
+      },
+      "percVotos": {
+       "pre": 0.46,
+       "nac": 0.46
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 774,
+       "nac": 775
+      },
+      "percVotos": {
+       "pre": 0.43,
+       "nac": 0.43
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 801,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.4
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 17,
+   "scope": {
+    "id": {
+     "scopeId": "000000000000000000000098",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Namibe",
+    "codigo": "15",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 264588,
+    "numStation": 538,
+    "pollingCensus": {
+     "pre": 263957,
+     "nac": 264588
+    },
+    "pollingNumStation": {
+     "pre": 537,
+     "nac": 537
+    },
+    "votosTotales": {
+     "pre": 126311,
+     "nac": 126311
+    },
+    "votosPartidos": {
+     "pre": 123124,
+     "nac": 123243
+    },
+    "votosBlancos": {
+     "pre": 2104,
+     "nac": 2104
+    },
+    "votosNulos": {
+     "pre": 964,
+     "nac": 964
+    },
+    "participation": {
+     "pre": 47.85,
+     "nac": 47.73
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 80798,
+       "nac": 80881
+      },
+      "percVotos": {
+       "pre": 65.62,
+       "nac": 65.62
+      },
+      "cargos": {
+       "pre": 4,
+       "nac": 4
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 4,
+       "nac": 4
+      },
+      "ant": {
+       "votos": 89218,
+       "cargos": 4,
+       "cargosCirculo": 0,
+       "cargosTotales": 4,
+       "perc": 76.48
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 37726,
+       "nac": 37744
+      },
+      "percVotos": {
+       "pre": 30.64,
+       "nac": 30.62
+      },
+      "cargos": {
+       "pre": 1,
+       "nac": 1
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 1,
+       "nac": 1
+      },
+      "ant": {
+       "votos": 6487,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 5.56
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 880,
+       "nac": 885
+      },
+      "percVotos": {
+       "pre": 0.71,
+       "nac": 0.71
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 841,
+       "nac": 845
+      },
+      "percVotos": {
+       "pre": 0.68,
+       "nac": 0.68
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1249,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.07
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 841,
+       "nac": 844
+      },
+      "percVotos": {
+       "pre": 0.68,
+       "nac": 0.68
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 18198,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 15.6
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 767,
+       "nac": 770
+      },
+      "percVotos": {
+       "pre": 0.62,
+       "nac": 0.62
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 636,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.54
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 720,
+       "nac": 721
+      },
+      "percVotos": {
+       "pre": 0.58,
+       "nac": 0.58
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 857,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.73
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 551,
+       "nac": 553
+      },
+      "percVotos": {
+       "pre": 0.44,
+       "nac": 0.44
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 18,
+   "scope": {
+    "id": {
+     "scopeId": "000000000000000000000020",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Uíge",
+    "codigo": "03",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 712430,
+    "numStation": 1670,
+    "pollingCensus": {
+     "pre": 711603,
+     "nac": 712430
+    },
+    "pollingNumStation": {
+     "pre": 1666,
+     "nac": 1666
+    },
+    "votosTotales": {
+     "pre": 355390,
+     "nac": 355390
+    },
+    "votosPartidos": {
+     "pre": 340462,
+     "nac": 341148
+    },
+    "votosBlancos": {
+     "pre": 9924,
+     "nac": 9924
+    },
+    "votosNulos": {
+     "pre": 4163,
+     "nac": 4318
+    },
+    "participation": {
+     "pre": 49.94,
+     "nac": 49.88
+    },
+    "partidos": [
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 196669,
+       "nac": 197029
+      },
+      "percVotos": {
+       "pre": 57.76,
+       "nac": 57.75
+      },
+      "cargos": {
+       "pre": 3,
+       "nac": 3
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 3,
+       "nac": 3
+      },
+      "ant": {
+       "votos": 278787,
+       "cargos": 4,
+       "cargosCirculo": 0,
+       "cargosTotales": 4,
+       "perc": 71.36
+      }
+     },
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 119588,
+       "nac": 119825
+      },
+      "percVotos": {
+       "pre": 35.12,
+       "nac": 35.12
+      },
+      "cargos": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 72322,
+       "cargos": 1,
+       "cargosCirculo": 0,
+       "cargosTotales": 1,
+       "perc": 18.51
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 6444,
+       "nac": 6471
+      },
+      "percVotos": {
+       "pre": 1.89,
+       "nac": 1.89
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 6461,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.65
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 4727,
+       "nac": 4740
+      },
+      "percVotos": {
+       "pre": 1.38,
+       "nac": 1.38
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 6006,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.53
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 4421,
+       "nac": 4433
+      },
+      "percVotos": {
+       "pre": 1.29,
+       "nac": 1.29
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 3588,
+       "nac": 3599
+      },
+      "percVotos": {
+       "pre": 1.05,
+       "nac": 1.05
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 23938,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 6.12
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 3244,
+       "nac": 3258
+      },
+      "percVotos": {
+       "pre": 0.95,
+       "nac": 0.95
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 3130,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.8
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 1781,
+       "nac": 1793
+      },
+      "percVotos": {
+       "pre": 0.52,
+       "nac": 0.52
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     }
+    ]
+   }
+  },
+  {
+   "index": 19,
+   "scope": {
+    "id": {
+     "scopeId": "000000000000000000000016",
+     "eleccionId": 1,
+     "envio": 345
+    },
+    "name": "Zaire",
+    "codigo": "02",
+    "level": 2,
+    "date": "2022-08-28T21:58:30",
+    "cargosCirculo": 0,
+    "cargosTotales": 5,
+    "census": 321781,
+    "numStation": 566,
+    "pollingCensus": {
+     "pre": 321781,
+     "nac": 321781
+    },
+    "pollingNumStation": {
+     "pre": 566,
+     "nac": 566
+    },
+    "votosTotales": {
+     "pre": 144801,
+     "nac": 144801
+    },
+    "votosPartidos": {
+     "pre": 141040,
+     "nac": 141311
+    },
+    "votosBlancos": {
+     "pre": 1639,
+     "nac": 1639
+    },
+    "votosNulos": {
+     "pre": 1731,
+     "nac": 1851
+    },
+    "participation": {
+     "pre": 44.99,
+     "nac": 44.99
+    },
+    "partidos": [
+     {
+      "code": "3",
+      "name": "UNITA",
+      "siglas": "UNITA",
+      "color": "#5FBE00",
+      "votos": {
+       "pre": 73529,
+       "nac": 73665
+      },
+      "percVotos": {
+       "pre": 52.13,
+       "nac": 52.12
+      },
+      "cargos": {
+       "pre": 3,
+       "nac": 3
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 3,
+       "nac": 3
+      },
+      "ant": {
+       "votos": 34943,
+       "cargos": 1,
+       "cargosCirculo": 0,
+       "cargosTotales": 1,
+       "perc": 26.74
+      }
+     },
+     {
+      "code": "8",
+      "name": "MPLA",
+      "siglas": "MPLA",
+      "color": "#D31816",
+      "votos": {
+       "pre": 51147,
+       "nac": 51241
+      },
+      "percVotos": {
+       "pre": 36.26,
+       "nac": 36.26
+      },
+      "cargos": {
+       "pre": 2,
+       "nac": 2
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 2,
+       "nac": 2
+      },
+      "ant": {
+       "votos": 67019,
+       "cargos": 3,
+       "cargosCirculo": 0,
+       "cargosTotales": 3,
+       "perc": 51.29
+      }
+     },
+     {
+      "code": "4",
+      "name": "Frente Nacional de Libertação de Angola",
+      "siglas": "FNLA",
+      "color": "#F3E439",
+      "votos": {
+       "pre": 10251,
+       "nac": 10274
+      },
+      "percVotos": {
+       "pre": 7.26,
+       "nac": 7.27
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 2297,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.75
+      }
+     },
+     {
+      "code": "5",
+      "name": "Convergência AMPLA de Salvação de Angola – Coligação Eleitoral",
+      "siglas": "CASA-CE",
+      "color": "#538AC1",
+      "votos": {
+       "pre": 1776,
+       "nac": 1784
+      },
+      "percVotos": {
+       "pre": 1.25,
+       "nac": 1.26
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 23463,
+       "cargos": 1,
+       "cargosCirculo": 0,
+       "cargosTotales": 1,
+       "perc": 17.95
+      }
+     },
+     {
+      "code": "1",
+      "name": "Partido Humanista de Angola",
+      "siglas": "PHA",
+      "color": "#9A1818",
+      "votos": {
+       "pre": 1456,
+       "nac": 1460
+      },
+      "percVotos": {
+       "pre": 1.03,
+       "nac": 1.03
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     },
+     {
+      "code": "7",
+      "name": "Partido de Renovação Social",
+      "siglas": "PRS",
+      "color": "#00852F",
+      "votos": {
+       "pre": 1177,
+       "nac": 1182
+      },
+      "percVotos": {
+       "pre": 0.83,
+       "nac": 0.83
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1631,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 1.24
+      }
+     },
+     {
+      "code": "6",
+      "name": "Aliança Patriótica Nacional",
+      "siglas": "APN",
+      "color": "#E5A42F",
+      "votos": {
+       "pre": 988,
+       "nac": 988
+      },
+      "percVotos": {
+       "pre": 0.7,
+       "nac": 0.69
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 1302,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0.99
+      }
+     },
+     {
+      "code": "2",
+      "name": "Partido Nacionalista para a Justiça em Angola",
+      "siglas": "P-NJANGO",
+      "color": "#067874",
+      "votos": {
+       "pre": 716,
+       "nac": 717
+      },
+      "percVotos": {
+       "pre": 0.5,
+       "nac": 0.5
+      },
+      "cargos": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosCirculo": {
+       "pre": 0,
+       "nac": 0
+      },
+      "cargosTotales": {
+       "pre": 0,
+       "nac": 0
+      },
+      "ant": {
+       "votos": 0,
+       "cargos": 0,
+       "cargosCirculo": 0,
+       "cargosTotales": 0,
+       "perc": 0
+      }
+     }
+    ]
+   }
+  }
+ ]
+}

@@ -519,6 +519,7 @@ function countyNoun(stateFips, { plural = false, capitalize = false } = {}) {
     // Sweden's 29 valkretsar -- see swedenPrecinctsLayer's own section
     // header comment.
     : mode === "country" && activeCountryMap === "sweden" ? { singular: "precinct", plural: "precincts" }
+    : mode === "country" && activeCountryMap === "angola" ? { singular: "province", plural: "provinces" }
     : mode === "country" && activeCountryMap === "taiwan" ? taiwanSubdivisionNoun()
     : mode === "country" && activeCountryMap === "gambia" ? (gambiaView === "area" ? { singular: "constituency", plural: "constituencies" } : { singular: "area", plural: "areas" })
     // Real Israeli term for these real 6 geographic units (Machozot) --
@@ -1290,6 +1291,8 @@ const spainLayer = zoomLayer.append("g").attr("class", "spain-layer").style("dis
 // Taiwan's counties and cities (static/js/taiwan.js).
 const taiwanLayer = zoomLayer.append("g").attr("class", "taiwan-layer").style("display", "none");
 const taiwanTownshipLayer = zoomLayer.append("g").attr("class", "taiwan-township-layer").style("display", "none");          // one county's townships and districts
+// Angola's 21 provincial constituencies (static/js/angola.js).
+const angolaLayer = zoomLayer.append("g").attr("class", "angola-layer").style("display", "none");
 // The Gambia's administrative areas, and one area's constituencies (static/js/gambia.js).
 const gambiaLayer = zoomLayer.append("g").attr("class", "gambia-layer").style("display", "none");
 const gambiaConstituencyLayer = zoomLayer.append("g").attr("class", "gambia-constituency-layer").style("display", "none");
@@ -28727,6 +28730,9 @@ function backToWorldMap() {
     clearConstituencySummary("taiwan");
     appLayout.classList.remove("taiwan-mode", "taiwan-election-selected", "taiwan-constituency-selected");
     document.getElementById("taiwan-topbar-label")?.classList.add("hidden");
+    angolaLayer.style("display", "none");
+    appLayout.classList.remove("angola-mode", "angola-election-selected");
+    document.getElementById("angola-topbar-label")?.classList.add("hidden");
     gambiaLayer.style("display", "none");
     gambiaConstituencyLayer.style("display", "none").selectAll("*").remove();
     clearConstituencySummary("gambia");
@@ -36793,7 +36799,7 @@ function countryViewCurrent(key) {
 // Maps with inset maps whose default view and every election view share one layout: choosing an election only changes the shading, so nothing may move,
 // zoom or cross-fade (map_transitions.js fades the colours instead). A country added with insets draws its default view from its results renderer
 // (see renderPortugalSilhouette) and is listed here.
-const FIXED_LAYOUT_COUNTRY_MAPS = new Set(["peru", "colombia", "brazil", "portugal", "costarica", "elsalvador", "estonia", "bulgaria", "spain", "algeria", "denmark", "japan", "taiwan", "gambia"]);
+const FIXED_LAYOUT_COUNTRY_MAPS = new Set(["peru", "colombia", "brazil", "portugal", "costarica", "elsalvador", "estonia", "bulgaria", "spain", "algeria", "denmark", "japan", "taiwan", "gambia", "angola"]);
 function electionChoiceKeepsMap() {
   return !showingWorld && mode === "country" && FIXED_LAYOUT_COUNTRY_MAPS.has(activeCountryMap);
 }
@@ -37794,6 +37800,10 @@ function rerenderCurrentView(preserveZoom = false) {
       }
       return;
     }
+    if (activeCountryMap === "angola") {
+      renderAngolaMap();
+      return;
+    }
     if (activeCountryMap === "gambia") {
       renderGambiaMap();
       return;
@@ -38453,6 +38463,7 @@ if (skipWorldMap) {
         USA: enterUnitedStatesFromWorld, GBR: enterUkFromWorld, DEU: enterGermanyFromWorld, PER: enterPeruFromWorld, COL: enterColombiaFromWorld, PRT: enterPortugalFromWorld, CRI: enterCostaRicaFromWorld,
         HUN: enterHungaryFromWorld, THA: enterThailandFromWorld, NPL: enterNepalFromWorld, MLT: enterMaltaFromWorld, DNK: enterDenmarkFromWorld, FRO: enterFaroeFromWorld, JPN: enterJapanFromWorld,
         ISL: enterIcelandFromWorld, SWE: enterSwedenFromWorld, RUS: enterRussiaFromWorld, MAR: enterMoroccoFromWorld, DZA: enterAlgeriaFromWorld, ATG: enterAntiguaFromWorld, KAZ: enterKazakhstanFromWorld, BRB: enterBarbadosFromWorld };
+      if (typeof enterAngolaFromWorld === "function") enterByCode.AGO = enterAngolaFromWorld;           // static/js/angola.js
       LEGISLATIVE_EVENTS.filter((ev) => !ev.parent).forEach((ev) => { enterByCode[ev.iso3] = () => enterLegislativeShell(ev.key); });
       PRESIDENTIAL_EVENTS.forEach((ev) => { enterByCode[ev.iso3] = () => enterPresidentialShell(ev.key); });
       COMBINED_EVENTS.forEach((ev) => { enterByCode[ev.iso3] = () => enterCombinedShell(ev.key); });

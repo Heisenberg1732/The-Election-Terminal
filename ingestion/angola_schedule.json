@@ -1,0 +1,9 @@
+{
+  "_comment": "Angola's 2027 general election. Nothing here is guessed: the President convokes it by decree up to 90 days before the mandate ends (Lei 36/11, art. 3), so there is no date yet. When it is decreed, set electionDate (YYYY-MM-DD) and pollsClose; when the CNE opens its results site, set resultsBase to that site's address. Hours are the law's (arts. 103 and 105).",
+  "electionDate": null,
+  "dateNote": "date not yet set — due August 2027",
+  "pollsOpen": "07:00",
+  "pollsClose": "17:00",
+  "timezone": "Africa/Luanda",
+  "resultsBase": null
+}
