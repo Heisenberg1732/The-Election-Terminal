@@ -241,6 +241,10 @@ requirements.txt
   `france_candidates.json`; a candidate no poll covers is coloured by `race_polling.js` the way the polling bars are. Do not add markets Polymarket never had.
 - **Result history keeps no idle repeats**: the writer skips rows a source has already sent; `python -m ingestion.compact_result_history --apply` removes older repeats without changing any shown
   figure (back the database up first; then `--vacuum`).
+- **News ticker** (owner, 2026-12-06: every country has current political news about itself): feeds and each country's words are in `app/services/news_sources.py`, filtering and expiry in
+  `election_news.py` (refreshed every 30 minutes into `data/election_news.json`), selection in `ticker_service.py`. Results stories live 48 hours, others 7 days; a country with fewer than 3 gets
+  older ones (up to 30 days) shown with their date; once a country has voted, earlier stories drop. **A new country needs a source and `ALIASES` there** (a test fails otherwise). Add only feeds that
+  answer the live server and whose robots.txt permits them. Andorra, Burundi and Guatemala include local-language headlines.
 - **Never run `ANALYZE` or `PRAGMA optimize` on the election database**: the statistics it writes (`sqlite_stat1`) turned the national map's 0.05 s status query into 4.5 s (35 s on the live site,
   2026-12-04). If the site is suddenly slow after database work, check for that table and drop it.
 - **Keep whole-map fits cheap**: `fitClearOfControls` projects a country once and answers every further question by scaling that drawing (`projectedShape`); re-projecting borders inside its

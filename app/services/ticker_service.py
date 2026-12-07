@@ -303,7 +303,7 @@ def _headline_items(
     query = db.query(Headline).filter(Headline.published_at >= cutoff)
     if countries is not None:
         query = query.filter(Headline.country.in_(countries))
-    headlines = _current_headlines(query.order_by(Headline.published_at.desc()).all(), now_et, countries)[:limit]
+    headlines = _varied(_current_headlines(query.order_by(Headline.published_at.desc()).all(), now_et, countries), limit)
     return [
         {
             "id": f"headline-{h.id}",
@@ -345,8 +345,11 @@ def build_world_ticker_items(db: Session, now_utc: datetime) -> list[dict[str, A
         .all()
     ), now_et)
     by_country: dict[str, list[Headline]] = {}
+    shown: set[str] = set()
     for h in rows:
-        by_country.setdefault(h.country, []).append(h)
+        if h.source_url not in shown:                  # one story naming two countries is shown once
+            shown.add(h.source_url)
+            by_country.setdefault(h.country, []).append(h)
     us = by_country.get("United States")
     if us is not None:
         by_country["United States"] = us[:WORLD_US_HEADLINE_CAP]
@@ -386,8 +389,9 @@ COUNTRY_SCOPE_NAMES = {
     "brazil": "Brazil", "canada": "Canada", "serbia": "Serbia", "australia": "Australia", "france": "France", "italy": "Italy", "elsalvador": "El Salvador",
     "latvia": "Latvia", "bulgaria": "Bulgaria", "poland": "Poland", "slovakia": "Slovakia", "andorra": "Andorra", "slovenia": "Slovenia", "estonia": "Estonia", "mongolia": "Mongolia", "mexico": "Mexico", "uae": "United Arab Emirates", "greece": "Greece", "montenegro": "Montenegro", "fiji": "Fiji", "png": "Papua New Guinea", "angola": "Angola", "lesotho": "Lesotho", "finland": "Finland", "burundi": "Burundi", "libya": "Libya", "kenya": "Kenya", "argentina": "Argentina", "guatemala": "Guatemala", "palestine": "Palestine", "kyrgyzstan": "Kyrgyzstan", "timor": "Timor-Leste", "switzerland": "Switzerland",
 }
-COUNTRY_HEADLINE_LIMIT = 20
-COUNTRY_HEADLINE_LOOKBACK_DAYS = 7
+COUNTRY_HEADLINE_LIMIT = 15
+COUNTRY_MIN_HEADLINES = 3                # below this, older dated stories top the country up
+HEADLINES_PER_PUBLISHER = 6
 COUNTRY_SCOPE_NAMES.update({
     'southsudan': 'South Sudan', 'uk_ni': 'United Kingdom',
     'canada_manitoba': 'Canada', 'canada_alberta': 'Canada',
@@ -398,37 +402,76 @@ COUNTRY_SCOPE_NAMES.update({
 def build_country_ticker_items(db: Session, now_utc: datetime, country_key: str) -> list[dict[str, Any]]:
     """The ticker for one non-US country's own map: only headlines about that
     country (election news and the political news shaping its elections),
-    newest first, and never any other country's -- the US included. A
-    longer lookback than the world ticker's, since a single country has far
-    fewer stories than the whole map. An unknown key returns nothing rather
+    newest first, and never any other country's -- the US included. A country
+    with fewer than COUNTRY_MIN_HEADLINES current stories is topped up with its
+    newest older ones (up to election_news.ARCHIVE_DAYS), each shown with its
+    date so it is never read as today's. An unknown key returns nothing rather
     than falling back to another scope."""
+    from app.services import election_news
+
     country = COUNTRY_SCOPE_NAMES.get(country_key)
     if country is None:
         return []
     now_et = now_utc.astimezone(calendar_service.EASTERN)
-    cutoff = now_et.date() - timedelta(days=COUNTRY_HEADLINE_LOOKBACK_DAYS)
+    cutoff = now_et.date() - timedelta(days=election_news.ARCHIVE_DAYS)
     rows = _current_headlines((
         db.query(Headline)
         .filter(Headline.country == country, Headline.published_at >= cutoff)
         .order_by(Headline.published_at.desc(), Headline.id.desc())
         .all()
-    ), now_et, [country])[:COUNTRY_HEADLINE_LIMIT]
+    ), now_et, [country], archive=True)
+    current = [h for h in rows if election_news.fresh(h.headline, _published_moment(h), now_et)]
+    chosen = _varied(current, COUNTRY_HEADLINE_LIMIT)
+    texts = [h.headline for h in chosen]
+    if len(chosen) < COUNTRY_MIN_HEADLINES:
+        older = [h for h in rows if h not in current]
+        for h in _varied(chosen + older, COUNTRY_MIN_HEADLINES):
+            if h not in chosen:
+                chosen.append(h)
+                texts.append(f"{h.published_at:%b} {h.published_at.day} · {h.headline}")
     return [
-        {"id": f"headline-{h.id}", "kind": "headline", "is_key": False, "interrupt": False, "text": h.headline}
-        for h in rows
+        {"id": f"headline-{h.id}", "kind": "headline", "is_key": False, "interrupt": False, "text": text}
+        for h, text in zip(chosen, texts)
     ]
 
 
-def _current_headlines(rows, now, countries=None):
+def _published_moment(row):
+    return getattr(row, "moment", None) or row.published_at          # a hand-curated row carries a date only
+
+
+def _same_story(words: set[str], others: list[set[str]]) -> bool:
+    return any(words and other and len(words & other) / len(words | other) > 0.6 for other in others)
+
+
+def _varied(rows: list, limit: int) -> list:
+    """The newest `limit` stories, without the same story twice and without one publisher filling the bar while others have news."""
+    picked, held_back, seen_words, per_source = [], [], [], {}
+    for row in rows:
+        words = {w for w in re.findall(r"\w+", row.headline.lower()) if len(w) > 3}
+        if _same_story(words, seen_words):
+            continue
+        seen_words.append(words)
+        per_source[row.source_name] = per_source.get(row.source_name, 0) + 1
+        (picked if per_source[row.source_name] <= HEADLINES_PER_PUBLISHER else held_back).append(row)
+    chosen = (picked + held_back)[:limit]
+    return [row for row in rows if row in chosen]                      # back in newest-first order
+
+
+def _current_headlines(rows, now, countries=None, *, archive=False):
+    """Hand-curated and feed headlines still young enough to show, newest first (`archive`: also the older ones a thin country may use)."""
     from app.services import election_news
+
     retired = election_news.retired_urls()
-    candidates = election_news.read_rows(now) + list(rows)
+    young_enough = election_news.usable if archive else election_news.fresh
+    candidates = election_news.read_rows(now, countries) + list(rows)
     seen, result = set(), []
-    for row in sorted(candidates, key=lambda h: h.published_at, reverse=True):
+    for row in sorted(candidates, key=lambda h: (h.published_at, election_news._moment(_published_moment(h))), reverse=True):
         if countries is not None and row.country not in countries:
             continue
         key = (row.country, row.source_url)
-        if key in seen or row.source_url in retired or not election_news.fresh(row.headline, row.published_at, now):
+        if key in seen or row.source_url in retired or not young_enough(row.headline, _published_moment(row), now):
+            continue
+        if election_news.overtaken_by_election(row.country, row.published_at, now.date()):
             continue
         seen.add(key)
         result.append(row)
