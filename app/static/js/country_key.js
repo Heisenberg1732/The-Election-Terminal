@@ -113,6 +113,9 @@
       // Votes Left: shades of yellow by the estimated vote still to come from the sections TSE has not totalised (see brazilStateColor).
       ? [{ label: "Votes still to count in each state (approx.)", cap: brazilVotesLeftCap(), color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count" }]
       : fromColorMap(BRAZIL_PARTY_COLORS)),
+    angola: () => countyColorMode === "VOTES_LEFT"
+      ? [{ label: "Votes still to count in each province (estimated)", cap: angolaVotesLeftCap(), color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count" }]
+      : angolaKeyParties().map((p) => ({ label: p.leader ? `${p.leader} (${p.abbr})` : `${p.name} (${p.abbr})`, color: p.color })),
     gambia: () => countyColorMode === "VOTES_LEFT"
       ? [{ label: `Votes still to count in each ${gambiaView === "area" ? "constituency" : "area"} (estimated)`, cap: gambiaVotesLeftCap(), color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count" }]
       : gambiaKeyCandidates().map((c) => ({ label: `${c.name} (${c.partyShort})`, color: c.color })),

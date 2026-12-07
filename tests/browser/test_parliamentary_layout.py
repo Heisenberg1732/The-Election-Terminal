@@ -29,6 +29,7 @@ CASES += [
     ("Spain Senate", "enterSpainFromWorld()", '#spain-office-toggle button[data-office="SENATE"]', "#spain-candidate-list", 2026),
     ("El Salvador assembly", "enterElsalvadorFromWorld()", '#elsalvador-office-toggle button[data-office="LEGISLATIVE"]', "#elsalvador-candidate-list", 2027),
 ]
+CASES.append(("Angola", "enterAngolaFromWorld()", None, "#angola-candidate-list", 2027))
 for country in ("Italy", "Poland", "Estonia", "Slovakia", "Andorra", "Switzerland"):
     prefix = country.lower()
     CASES.append((country, f"enter{country}FromWorld()", None, f"#{prefix}-candidate-list", 2027))
@@ -65,6 +66,18 @@ MAP_GEOMETRY = '''() => ({
 })'''
 
 
+def angola_final_count():
+    import tempfile
+    from datetime import timedelta
+
+    from tests import test_angola as angola
+
+    data = angola._skeleton()
+    with tempfile.TemporaryDirectory() as state:
+        assert angola.build.apply_count(data, angola._count(), angola.SCHEDULE, angola.CLOSE + timedelta(hours=9), state_dir=Path(state))
+    return json.dumps(data)
+
+
 @pytest.fixture(scope="module")
 def parliament_context(browser):
     context = browser.new_context(viewport={"width": 1440, "height": 1000})
@@ -79,6 +92,9 @@ def test_parliamentary_summary_stays_on_the_right_after_map_selection(parliament
         page = parliament_context.new_page()
         errors = []
         page.on("pageerror", lambda error: errors.append(str(error)))
+        if name == "Angola":                          # no admitted ballot yet: a made-up final count, so there are rows to check
+            body = angola_final_count()
+            page.route("**/angola_election_results.json*", lambda route: route.fulfill(status=200, content_type="application/json", body=body))
         page.goto(readonly_server + f"/?year={year}", wait_until="domcontentloaded")
         page.wait_for_function('showingWorld && worldLayer.selectAll("path").size()>100')
         page.evaluate("async()=>{" + entry + ";}")

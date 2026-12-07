@@ -9,6 +9,7 @@ JS = (ROOT / "app" / "static" / "js" / "map_app.js").read_text(encoding="utf-8")
 INSET_SVGS = [
     "spain-ceuta-svg", "spain-melilla-svg", "spain-laspalmas-svg", "spain-santacruz-svg",
     "denmark-faroe-svg", "denmark-greenland-svg",
+    "angola-abroad-svg",
 ]
 
 
@@ -55,7 +56,8 @@ def test_parliamentary_insets_and_seat_lists_ride_on_the_map():
     for wid in ("spain-overseas-panel", "algeria-overseas-panel", "denmark-overseas-panel",
                 "japan-okinawa-inset", "malta-gender-corrective-seats-panel", "thailand-partylist-seats-panel",
                 "nepal-partylist-seats-panel", "germany-partylist-seats-panel", "sweden-leveling-seats-panel",
-                "morocco-partylist-seats-panel", "russia-partylist-seats-panel", "nz-partylist-panel"):
+                "morocco-partylist-seats-panel", "russia-partylist-seats-panel", "nz-partylist-panel",
+                "angola-national-seats-panel", "angola-abroad-panel"):
         assert f'id="{wid}"' in layer, wid
     assert "mapWidgetLayerEl.style.transform" in JS
     assert "map-zoomed .spain-overseas-panel" not in css and "map-zoomed #thailand-partylist-seats-panel" not in css

@@ -32,6 +32,7 @@ MIN_YEAR, MAX_YEAR = 2000, 2100
 # Country result files that carry an election date (and, for Israel, the scheduled close): (file, country, flag, title).
 RESULT_FILES = [
     ("algeria_election_results.json", "Algeria", "algeria.svg", "People's National Assembly Election"),
+    ("angola_election_results.json", "Angola", "angola.svg", "General Election"),
     ("antigua_election_results.json", "Antigua and Barbuda", "antigua.svg", "House of Representatives Election"),
     ("brazil_election_results.json", "Brazil", "brazil.svg", "Presidential Election, First Round"),
     ("bulgaria_president_results.json", "Bulgaria", "bulgaria.svg", "Presidential Election, First Round"),
@@ -76,7 +77,7 @@ JS_DATE_OBJECTS = [
 ]
 # The country (ISO3) whose map a calendar entry leads to, by the name used above (a province or state leads to its country's map).
 COUNTRY_ISO3 = {
-    "Israel": "ISR", "Brazil": "BRA", "Bulgaria": "BGR", "Serbia": "SRB", "Algeria": "DZA", "Antigua and Barbuda": "ATG", "Kazakhstan": "KAZ", "Morocco": "MAR", "New Zealand": "NZL",
+    "Angola": "AGO", "Israel": "ISR", "Brazil": "BRA", "Bulgaria": "BGR", "Serbia": "SRB", "Algeria": "DZA", "Antigua and Barbuda": "ATG", "Kazakhstan": "KAZ", "Morocco": "MAR", "New Zealand": "NZL",
     "Scotland": "GBR", "Wales": "GBR", "El Salvador": "SLV", "Spain": "ESP", "Hungary": "HUN", "Thailand": "THA", "Nepal": "NPL", "Malta": "MLT", "Denmark": "DNK", "Faroe Islands": "FRO", "Japan": "JPN",
     "Iceland": "ISL", "Barbados": "BRB", "The Gambia": "GMB", "Sweden": "SWE", "France": "FRA", "United States": "USA",
 }
@@ -170,6 +171,14 @@ def _manifest_events() -> tuple[list[dict], list[dict]]:
     for event in (_read_json(DATA / "combined_manifest.json") or {}).get("events", []):
         for office in event.get("offices", []):
             add(event.get("country"), event.get("flag"), office.get("title") or "Election", office.get("date"), office.get("dateStatus"), office.get("dateNote"), f"comb-{event.get('key')}-{office.get('title')}", event.get("iso3"))
+    # A result file for an election with no date yet is listed with the other undated elections, with its own note.
+    for file, country, flag, title in RESULT_FILES:
+        data = _read_json(DATA / file)
+        if isinstance(data, dict) and data.get("dateNote") and not (data.get("electionDate") or data.get("date")):
+            add(country, flag, title, None, "expected", data["dateNote"], f"file-{file}", COUNTRY_ISO3.get(country))
+            due = re.search(r"20\d{2}", data["dateNote"])              # its map opens in the year it is due
+            if due:
+                undated[-1]["linkYear"] = int(due.group())
     return dated, undated
 
 
@@ -303,7 +312,8 @@ def _with_links(events: list[dict]) -> list[dict]:
     for event in events:
         iso3 = _iso3_for(event)
         event["iso3"] = iso3
-        year = int(event["date"][:4]) if event.get("date") else None
+        due = event.pop("linkYear", None)
+        year = int(event["date"][:4]) if event.get("date") else due
         event["link"] = None if not iso3 else (f"/?country={iso3}&year={year}" if year and year >= 2027 else f"/?country={iso3}")
     return events
 

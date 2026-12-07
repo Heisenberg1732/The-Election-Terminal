@@ -51,7 +51,7 @@ INDEX_OFFICES = {"house": ("HOUSE", "HOUSE_SPECIAL"), "senate": ("SENATE", "SENA
 
 # The index asks by two-letter country code; the program's catalogue holds three-letter ones.
 ISO2 = {
-    "AND": "AD", "ARG": "AR", "ARM": "AM", "AUS": "AU", "AUT": "AT", "ATG": "AG", "BDI": "BI", "BGR": "BG", "BLZ": "BZ", "BOL": "BO", "BRA": "BR", "BRB": "BB",
+    "AGO": "AO", "AND": "AD", "ARG": "AR", "ARM": "AM", "AUS": "AU", "AUT": "AT", "ATG": "AG", "BDI": "BI", "BGR": "BG", "BLZ": "BZ", "BOL": "BO", "BRA": "BR", "BRB": "BB",
     "CAF": "CF", "CAN": "CA", "CHE": "CH", "CHL": "CL", "CMR": "CM", "COG": "CG", "COL": "CO", "CPV": "CV", "CRI": "CR", "CYP": "CY", "CZE": "CZ", "DEU": "DE",
     "DNK": "DK", "DOM": "DO", "DZA": "DZ", "ECU": "EC", "ESP": "ES", "EST": "EE", "FIN": "FI", "FJI": "FJ", "FRA": "FR", "FRO": "FO", "FSM": "FM", "GAB": "GA",
     "GBR": "GB", "GEO": "GE", "GHA": "GH", "GMB": "GM", "GRC": "GR", "GRD": "GD", "GRL": "GL", "GTM": "GT", "GUY": "GY", "HND": "HN", "HRV": "HR", "HTI": "HT",

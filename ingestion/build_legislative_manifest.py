@@ -1,5 +1,5 @@
 """Builds app/static/data/legislative_manifest.json: the source-backed election manifest for the upcoming national legislative elections added from the
-2027 parliamentary plan (Mexico, UAE, Greece, Montenegro, Fiji, Papua New Guinea, Angola, Lesotho, Finland).
+2027 parliamentary plan (Mexico, UAE, Greece, Montenegro, Fiji, Papua New Guinea, Lesotho, Finland; Angola now has its own map).
 
 Each event records country, chamber, event id, year, date and DATE STATUS (confirmed / deadline / window / expected -- a date is never invented to enable a
 country), seats contested, geography (what the map's units really are -- reference/navigation units vs. seat-allocating districts), the seat TIERS (every
@@ -168,20 +168,6 @@ def build() -> dict:
             seatNote="Open and Regional seats are overlapping parliamentary seat categories in one chamber, counted once each; there is no party list.",
             outgoingLabel="Outgoing Parliament",
             sources=["https://www.pngec.gov.pg/", "https://en.wikipedia.org/wiki/Next_Papua_New_Guinean_general_election"]),
-        event(
-            key="angola", iso3="AGO", country="Angola", flag="angola.svg", chamber="National Assembly", title="National Assembly Election",
-            eventId="ao-2027-assembly", year=2027, dateStatus="expected", date=None, dateNote="date not yet set — expected in 2027",
-            seatsContested=220, totalMembership=220, timezone="Africa/Luanda", clock="Luanda",
-            geography=dict(label="Provinces", kind="Province", electoral=False, source="OpenStreetMap admin_level 4 (ODbL), clipped to the land outline",
-                           note="OpenStreetMap shows 19 provinces; Angola now has 21, so two are missing from this geography. Seat allocation by province is not verified."),
-            unitSeats=None,
-            tiers=[dict(name="National constituency seats", seats=130, mechanism="closed party lists, one national constituency (historical allocation)", scope="national",
-                        status="not yet elected"),
-                   dict(name="Provincial constituency seats", seats=90, mechanism="closed party lists by province (historical allocation)", scope="provinces",
-                        status="not yet elected")],
-            seatNote="The same ballot feeds both components; national votes are not doubled. The 130 + 90 split is the historical allocation, not verified for 2027.",
-            outgoingLabel="Outgoing National Assembly", noPresidential=True,
-            sources=["https://www.cne.ao/", "https://en.wikipedia.org/wiki/2027_Angolan_general_election"]),
         event(
             key="lesotho", iso3="LSO", country="Lesotho", flag="lesotho.svg", chamber="National Assembly", title="National Assembly Election",
             eventId="ls-2027-assembly", year=2027, dateStatus="deadline", date=None, dateNote="date not yet set — due by October 2027",

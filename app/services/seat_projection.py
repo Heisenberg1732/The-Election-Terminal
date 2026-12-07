@@ -91,6 +91,40 @@ def bader_ofer(
     return {k: n for k, n in won.items() if n}
 
 
+def angola_province(votes: Mapping[str, float], *, seats: int = 5) -> dict[str, int]:
+    """One Angolan provincial constituency (Lei 36/11, art. 27(2)): D'Hondt with divisors 1 to 5, no threshold. Where the last seat falls between equal quotients of different lists it goes
+    to the list with fewer votes not yet turned into seats -- the votes of that list's quotient being weighed against the seats it already holds. Reproduces all 18 provinces' real 2022
+    seats from their real votes."""
+    held = {key: 0 for key, v in votes.items() if v > 0}
+    for _ in range(seats):
+        if not held:
+            break
+        quotient = max(votes[k] / (held[k] + 1) for k in held)
+        tied = [k for k in held if votes[k] / (held[k] + 1) == quotient]
+        pick = min(tied, key=lambda k: (votes[k] - held[k] * quotient, k))
+        held[pick] += 1
+    return {k: n for k, n in held.items() if n}
+
+
+def angola_national(votes: Mapping[str, float], *, seats: int = 130) -> dict[str, int]:
+    """Angola's 130-seat national constituency (Lei 36/11, art. 27(3)-(4)): the quotient is every valid vote (abroad included) over 130; each list gets a seat per full quotient, and the seats
+    left over go in order of the largest remainder, but only among lists that have already elected a deputy. Read as "a seat from the full quotient": this reproduces the real 2022 national
+    seats (MPLA 67, UNITA 57, PRS 2, FNLA 2, PHA 2)."""
+    valid = sum(v for v in votes.values() if v > 0)
+    if valid <= 0:
+        return {}
+    quota = valid / seats
+    held = {k: int(v // quota) for k, v in votes.items() if v >= quota}
+    order = sorted(held, key=lambda k: (-(votes[k] - held[k] * quota), -votes[k], k))
+    spare = seats - sum(held.values())
+    index = 0
+    while spare > 0 and order:
+        held[order[index % len(order)]] += 1
+        index += 1
+        spare -= 1
+    return held
+
+
 def _percentile(sorted_values: Sequence[int], q: float) -> int:
     return sorted_values[min(len(sorted_values) - 1, max(0, int(round(q * (len(sorted_values) - 1)))))]
 

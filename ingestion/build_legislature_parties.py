@@ -26,7 +26,6 @@ ARTICLES = {
     "montenegro": "Next Montenegrin parliamentary election",
     "fiji": "Next Fijian general election",
     "png": "Next Papua New Guinean general election",
-    "angola": "2027 Angolan general election",
     "lesotho": "Next Lesotho general election",
     "finland": "2027 Finnish parliamentary election",
 }

@@ -34,7 +34,7 @@ def serve(body: bytes):
     return lambda route: route.fulfill(status=200, content_type="application/json", body=body)
 
 
-def run(browser, base: str, iso3: str, out: Path, fakes: dict[str, bytes], office: str | None = None) -> list[str]:
+def run(browser, base: str, iso3: str, out: Path, fakes: dict[str, bytes], office: str | None = None, year: int | None = None) -> list[str]:
     errors: list[str] = []
 
     def open_page(**options):
@@ -44,7 +44,7 @@ def run(browser, base: str, iso3: str, out: Path, fakes: dict[str, bytes], offic
         page.on("console", lambda m: errors.append(m.text) if m.type == "error" else None)
         for name, body in fakes.items():
             page.route(f"**/{name}*", serve(body))
-        page.goto(f"{base}/?country={iso3}", wait_until="domcontentloaded")
+        page.goto(f"{base}/?country={iso3}" + (f"&year={year}" if year else ""), wait_until="domcontentloaded")
         page.wait_for_function(f"({PATHS})().length > 0", timeout=90000)
         page.wait_for_timeout(3500)
         if office:                                               # a country with several elections: pick the one being compared
@@ -119,6 +119,7 @@ def main() -> int:
     parser.add_argument("iso3")
     parser.add_argument("--like", help="ISO3 of the election being copied")
     parser.add_argument("--like-office", help="the office button to press on the reference first, e.g. PRESIDENT")
+    parser.add_argument("--year", type=int, help="the world-map year of an election after this one, e.g. 2027 (for the first country only)")
     parser.add_argument("--out", required=True)
     parser.add_argument("--base", default="http://127.0.0.1:8765")
     parser.add_argument("--fake", action="append", default=[], metavar="DATAFILE=PATH")
@@ -133,7 +134,7 @@ def main() -> int:
     with sync_playwright() as play:
         browser = play.chromium.launch(executable_path=CHROME, headless=True)
         for iso3 in filter(None, (args.iso3, args.like)):
-            errors = run(browser, args.base, iso3, out, fakes, args.like_office if iso3 == args.like else None)
+            errors = run(browser, args.base, iso3, out, fakes, args.like_office if iso3 == args.like else None, args.year if iso3 == args.iso3 else None)
             print(f"[{iso3}] page errors: {errors[:6] or 'none'}")
         browser.close()
     print(f"\nPictures in {out.resolve()}: compare each {args.iso3}_* with its counterpart.")

@@ -43,6 +43,11 @@ def test_canada_maps_have_no_long_unsubdivided_parallel_edges(name):
     assert _long_parallel_edges(gj["features"]) == []
 
 
+def test_angola_provinces_have_no_long_unsubdivided_parallel_edges():
+    gj = json.loads((DATA / "angola_provinces.geojson").read_text(encoding="utf-8"))
+    assert _long_parallel_edges(gj["features"]) == []
+
+
 def test_the_49th_parallel_is_identical_on_both_sides_of_the_world_border():
     gj = json.loads((DATA / "world_countries.geojson").read_text(encoding="utf-8"))
     by_id = {f["id"]: f for f in gj["features"]}
