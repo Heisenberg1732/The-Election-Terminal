@@ -128,7 +128,7 @@
     if (window.tickerScope === "country" && COUNTRY_CLOCKS[window.tickerCountry]) {
       return zonesText(COUNTRY_CLOCKS[window.tickerCountry], now);
     }
-    if (window.tickerScope === "world" || window.tickerScope === "world-empty") {
+    if (window.tickerScope === "world") {
       return WORLD_CLOCK_CITIES.map(([city, tz]) => formatCityTime(city, tz, now, false)).join("   ·   ");
     }
     return zonesText(US_CLOCKS, now);
@@ -218,15 +218,6 @@
   }
 
   function fetchTicker(onNewCalledItem) {
-    // The empty 2027 world shell has no election headlines to show (and 2026 ones must not be relabeled 2027):
-    // just the shared ticker shell with the live clock.
-    if (window.tickerScope === "world-empty") {
-      if (lastIds === null || lastIds.length) {
-        lastIds = [];
-        renderItems([]);
-      }
-      return;
-    }
     fetch(currentTickerUrl())
       .then((r) => r.json())
       .then((data) => {

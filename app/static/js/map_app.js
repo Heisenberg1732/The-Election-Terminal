@@ -9426,10 +9426,10 @@ let nationalShellGeneration = 0;                  // bumped on every enter/exit/
 let nationalShellGeojson = null;
 
 const NATIONAL_SHELLS = {
-  CAN: { key: "shell2027can", name: "Canada", flag: "canada.svg", unit: "Province or territory", pathClass: "canada-province-path", hasData: (d) => !!canada2027EventFor(d.id), hasDataClass: "canada-province-has-data", load: () => fetchCanadaProvincesGeojson() },
-  GBR: { key: "shell2027gbr", name: "United Kingdom", flag: "uk.svg", unit: "Country", pathClass: "uk-country-silhouette", load: () => fetchWorldDetailedGeojson().then((g) => ({ type: "FeatureCollection", features: g.features.filter((f) => f.id === "GBR").map((f) => ({ ...f, properties: { ...(f.properties || {}), name: "United Kingdom" } })) })) },
-  DEU: { key: "shell2027deu", name: "Germany", flag: "germany.svg", unit: "Land", pathClass: "germany-state-path", load: () => fetchGermanyGeojson() },
-  AUS: { key: "shell2027aus", name: "Australia", flag: "australia.svg", unit: "State or territory", pathClass: "australia-state-path", load: () => fetchAustraliaStatesGeojson() },
+  CAN: { key: "shell2027can", name: "Canada", flag: "canada.svg", unit: "Province or territory", pathClass: "canada-province-path", hasData: (d) => !!canada2027EventFor(d.id), hasDataClass: "canada-province-has-data", ticker: "canada", load: () => fetchCanadaProvincesGeojson() },
+  GBR: { key: "shell2027gbr", name: "United Kingdom", flag: "uk.svg", unit: "Country", pathClass: "uk-country-silhouette", ticker: "uk", load: () => fetchWorldDetailedGeojson().then((g) => ({ type: "FeatureCollection", features: g.features.filter((f) => f.id === "GBR").map((f) => ({ ...f, properties: { ...(f.properties || {}), name: "United Kingdom" } })) })) },
+  DEU: { key: "shell2027deu", name: "Germany", flag: "germany.svg", unit: "Land", pathClass: "germany-state-path", ticker: "germany", load: () => fetchGermanyGeojson() },
+  AUS: { key: "shell2027aus", name: "Australia", flag: "australia.svg", unit: "State or territory", pathClass: "australia-state-path", ticker: "australia", load: () => fetchAustraliaStatesGeojson() },
 };
 
 // [iso3, shell] of the national shell on screen, else null.
@@ -9547,8 +9547,8 @@ function enterNationalShell(iso3, { push = true } = {}) {
     nationalShellTopbarLabelEl.classList.remove("hidden");
   }
   document.title = shell.name;
-  window.tickerScope = "world-empty";               // no 2026 headline is relabeled as 2027
-  window.tickerCountry = "";
+  window.tickerScope = "country";                   // today's news about the country, whatever year its map shows
+  window.tickerCountry = shell.ticker;
   if (window.refreshTicker) window.refreshTicker();
   if (push) window.history.pushState({ nationalShell: iso3 }, "", `/?country=${iso3}&year=${NATIONAL_SHELL_YEAR}`);
   if (window.broadcastRemoteSyncPath) window.broadcastRemoteSyncPath();
@@ -9606,7 +9606,7 @@ function enterUnitedStates2027({ push = true, office = US_2027_OFFICE } = {}) {
   }
   enterUnitedStatesFromWorld();
   document.title = "United States";
-  window.tickerScope = "world-empty";               // the ticker carries no 2026 headline on the 2027 map
+  window.tickerScope = "us";                        // today's news, whatever year the map shows
   window.tickerCountry = "";
   if (window.refreshTicker) window.refreshTicker();
   if (push) window.history.pushState({ usYear: 2027 }, "", `/?country=USA&year=2027${office === "SENATE_SPECIAL" ? "&view=SENATE_SPECIAL" : ""}`);
@@ -9626,7 +9626,7 @@ function enterUnitedStates2028({ push = true, office = US_2028_OFFICE } = {}) {
   }
   enterUnitedStatesFromWorld();
   document.title = "United States";
-  window.tickerScope = "world-empty";               // the ticker carries no 2026 headline on the 2028 map
+  window.tickerScope = "us";                        // today's news, whatever year the map shows
   window.tickerCountry = "";
   if (window.refreshTicker) window.refreshTicker();
   if (push) window.history.pushState({ usYear: 2028 }, "", usCyclePath(2028, currentNationalOfficeType));
@@ -28465,9 +28465,10 @@ function setWorldNavVisible(visible) {
     window.tickerCountry = "";
   } else if (!showingWorld && mode === "country" && activeCountryMap) {
     window.tickerScope = "country";
-    window.tickerCountry = activeCountryMap;
+    const shell = Object.values(NATIONAL_SHELLS).find((s) => s.key === activeCountryMap);   // a later year's map of a country
+    window.tickerCountry = shell ? shell.ticker : activeCountryMap;
   } else {
-    window.tickerScope = worldYearTickerScope();
+    window.tickerScope = "world";
     window.tickerCountry = "";
   }
   if (window.refreshTicker) window.refreshTicker();
@@ -38465,7 +38466,7 @@ if (skipWorldMap) {
       else if (requestedCountry && NATIONAL_SHELLS[requestedCountry] && worldYear === NATIONAL_SHELL_YEAR) enterNationalShell(requestedCountry, { push: false });
       else if (requestedCountry && enterByCode[requestedCountry] && worldCountryEntryAllowed(requestedCountry)) enterByCode[requestedCountry]();
       syncWorldYearMenu();
-      window.tickerScope = showingWorld ? worldYearTickerScope() : window.tickerScope;
+      window.tickerScope = showingWorld ? "world" : window.tickerScope;
     })
     .catch((err) => showBanner((err && err.detail) || "Could not load world map data."));
   // The US tooltip (worldUsTooltipHtml) reads usElectionSummary live on

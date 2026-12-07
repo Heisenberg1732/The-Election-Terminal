@@ -245,6 +245,9 @@ requirements.txt
   `election_news.py` (refreshed every 30 minutes into `data/election_news.json`), selection in `ticker_service.py`. Results stories live 48 hours, others 7 days; a country with fewer than 3 gets
   older ones (up to 30 days) shown with their date; once a country has voted, earlier stories drop. **A new country needs a source and `ALIASES` there** (a test fails otherwise). Add only feeds that
   answer the live server and whose robots.txt permits them. Andorra, Burundi and Guatemala include local-language headlines.
+  **One headline per story** (owner, 2026-12-06): `app/services/story_grouping.py` groups reports of the same event on every ticker and shows one publisher's own headline for it (never a
+  composed or rewritten one: no AI is used). When two repeats slip through or two different stories are merged, fix the rule there and add the headlines to `tests/test_story_grouping.py`.
+  **Every year's map shows today's news**: `/api/ticker` ignores `X-Election-Year`, and a later year's national map uses its country's ticker (`ticker` in `NATIONAL_SHELLS`).
 - **Never run `ANALYZE` or `PRAGMA optimize` on the election database**: the statistics it writes (`sqlite_stat1`) turned the national map's 0.05 s status query into 4.5 s (35 s on the live site,
   2026-12-04). If the site is suddenly slow after database work, check for that table and drop it.
 - **Keep whole-map fits cheap**: `fitClearOfControls` projects a country once and answers every further question by scaling that drawing (`projectedShape`); re-projecting borders inside its
