@@ -7,10 +7,11 @@ from __future__ import annotations
 import asyncio
 import logging
 from contextlib import asynccontextmanager
+from datetime import date
 from pathlib import Path
 
 from fastapi import FastAPI, Request
-from fastapi.responses import FileResponse, Response
+from fastapi.responses import FileResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 
 from app.services import data_generations, security, static_freshness
@@ -417,6 +418,25 @@ app.mount("/static", StaticFiles(directory=str(BASE_DIR / "static")), name="stat
 async def favicon() -> FileResponse:
     """Browsers, search engines and chat apps ask for this address without being told to."""
     return FileResponse(BASE_DIR / "static" / "images" / "app" / "favicon.ico", media_type="image/x-icon", headers={"Cache-Control": "public, max-age=86400"})
+
+# The pages a search engine should list; everything else is a view inside one of them.
+SEARCH_PAGES = ("/", "/polls", "/faq")
+
+
+@app.api_route("/robots.txt", methods=["GET", "HEAD"], include_in_schema=False)
+async def robots() -> PlainTextResponse:
+    lines = ("User-agent: *", "Allow: /", "", "Sitemap: https://theelectionterminal.com/sitemap.xml", "")
+    return PlainTextResponse("\n".join(lines), headers={"Cache-Control": "public, max-age=86400"})
+
+
+@app.api_route("/sitemap.xml", methods=["GET", "HEAD"], include_in_schema=False)
+async def sitemap() -> Response:
+    """Tells search engines which pages there are and when the pages' own markup last changed, so a changed title, icon or description is read again."""
+    changed = date.fromtimestamp(max((BASE_DIR / "templates" / name).stat().st_mtime for name in ("base.html", "map.html"))).isoformat()
+    urls = "".join(f"<url><loc>https://theelectionterminal.com{path}</loc><lastmod>{changed}</lastmod></url>" for path in SEARCH_PAGES)
+    return Response(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>',
+                    media_type="application/xml", headers={"Cache-Control": "public, max-age=86400"})
+
 
 app.include_router(routes_poll_grading.router)    # BEFORE routes_map: '/polls/grading' must not be captured by '/polls/{race_id}'
 app.include_router(routes_municipal.router)       # County | Municipality subdivision map (NJ, PA, IL, NY, MI, OH, AR)

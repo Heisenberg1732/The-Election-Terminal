@@ -41,6 +41,31 @@ def test_menus_and_headlines_cannot_become_the_search_snippet():
     assert '<div class="app-layout" id="app-layout" data-nosnippet>' in home
 
 
+def test_a_search_result_pointing_inside_the_app_opens_the_current_home_page():
+    client = TestClient(app)
+
+    def visit(path, referer=None):
+        return client.get(path, headers={"referer": referer} if referer else {}, follow_redirects=False)
+
+    for referer in ("https://www.google.com/", "https://www.google.co.uk/", "https://duckduckgo.com/", "android-app://com.google.android.googlequicksearchbox/"):
+        answer = visit("/?year=2027", referer)
+        assert (answer.status_code, answer.headers["location"]) == (302, "/"), referer
+    assert visit("/?country=USA&year=2027&utm_source=x", "https://www.bing.com/").headers["location"] == "/?utm_source=x"
+    # The app's own links, shared links, bookmarks, the plain home page and ordinary tracking tags stay where they are.
+    for path, referer in (("/?year=2027", None), ("/?year=2027", "https://theelectionterminal.com/"), ("/?year=2027", "https://notgoogle.example/"),
+                          ("/", "https://www.google.com/"), ("/?gclid=abc", "https://www.google.com/")):
+        assert visit(path, referer).status_code == 200, (path, referer)
+
+
+def test_search_engines_are_told_which_pages_there_are():
+    client = TestClient(app)
+    assert "Sitemap: https://theelectionterminal.com/sitemap.xml" in client.get("/robots.txt").text
+    sitemap = client.get("/sitemap.xml").text
+    for path in ("/", "/polls", "/faq"):
+        assert f"<loc>https://theelectionterminal.com{path}</loc>" in sitemap
+        assert client.get(path).status_code == 200
+
+
 def test_views_inside_the_home_page_are_not_listed_by_search_engines():
     client = TestClient(app)
     home = client.get("/").text.split("</head>")[0]
