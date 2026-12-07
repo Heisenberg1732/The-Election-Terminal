@@ -8,9 +8,11 @@ import re
 import time
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
+from urllib.parse import urlencode, urlsplit
 
 import httpx
 from fastapi import APIRouter, Depends, HTTPException, Query
+from fastapi.responses import RedirectResponse
 from app.geo.display_geometry import GeometryJSONResponse as JSONResponse
 from fastapi.templating import Jinja2Templates
 from sqlalchemy import case, func
@@ -399,8 +401,33 @@ def _attach_election_results(db: Session, summaries: dict[str, dict], races_by_s
             summaries[fips]["election_result"] = combined
 
 
+# Where search engines send people from (the Google app on Android names itself instead of a web address).
+_SEARCH_ENGINE_HOST = re.compile(r"^(?:[a-z0-9-]+\.)*(?:google|bing|duckduckgo|yahoo|ecosia)\.[a-z]{2,3}(?:\.[a-z]{2})?$|^com\.google\.android\.")
+_TRACKING_PARAM = re.compile(r"^(?:utm_\w+|gclid|gbraid|wbraid|dclid|msclkid|fbclid|srsltid)$")
+
+
+def _search_visitor_home(request: Request) -> str | None:
+    """Where to send someone who clicked a search result that points inside the app ("/?year=2027"), or None.
+
+    Those views are kept out of search results (base.html), but a search engine that listed one earlier goes on linking to it until it reads the site again,
+    and its visitors would start on another year's map. Only they are moved: shared links, bookmarks and the app's own menus carry no search referrer."""
+    if not any(not _TRACKING_PARAM.match(name) for name in request.query_params):
+        return None
+    try:
+        host = urlsplit(request.headers.get("referer", "")).hostname or ""
+    except ValueError:
+        return None
+    if not _SEARCH_ENGINE_HOST.match(host):
+        return None
+    kept = [(name, value) for name, value in request.query_params.multi_items() if _TRACKING_PARAM.match(name)]
+    return "/" + ("?" + urlencode(kept) if kept else "")
+
+
 @router.api_route("/", methods=["GET", "HEAD"])
 def index(request: Request):
+    home = _search_visitor_home(request)
+    if home:
+        return RedirectResponse(home, status_code=302, headers={"Cache-Control": "no-store", "Vary": "Referer"})
     return templates.TemplateResponse(
         request, "map.html", {"initial_state_fips": None, "state_name": None}
     )

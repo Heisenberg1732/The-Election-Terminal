@@ -451,7 +451,9 @@ publish runs (changed files under `tests/`, outside `tests/browser/`) quick -- a
 
 ## Search results and shared links
 The title, description and picture shown by search engines, Discord and other link previews are in the head of `base.html`; the icons and `share.png` in
-`static/images/app/` are all the logo's trend line (`favicon.svg`) on navy (owner, 2026-12-05). `/favicon.ico` is served by `main.py`.
+`static/images/app/` are all the logo's trend line (`favicon.svg`) on navy (owner, 2026-12-05). `/favicon.ico`, `/robots.txt` and `/sitemap.xml` are served by `main.py`.
+Views inside the home page (`/?...`) are `noindex`, their menus and headlines are `data-nosnippet`, and a visitor a search engine sends to one is moved to `/` (`routes_map._search_visitor_home`;
+owner, 2026-12-06: Google had listed a 2027 view). A search listing changes only when the engine reads the site again, so check what the live pages serve before changing them again.
 
 ## Portraits for new elections
 Candidate/leader photos go through `python -m ingestion.portrait_tool` (discover -> publish, review the result visually, `unpublish` on any defect). A portrait is a transparent
