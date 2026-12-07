@@ -1018,9 +1018,9 @@ function addListPhotosToTooltip(root) {
 }
 (function () {
   const native = Object.getOwnPropertyDescriptor(Element.prototype, "innerHTML");
-  let positionFrame = null;
+  let positionQueued = false;
   function keepInsideViewport() {
-    positionFrame = null;
+    positionQueued = false;
     if (tooltip.style.display === "none") return;
     const rect = tooltip.getBoundingClientRect();
     const gap = 8;
@@ -1038,7 +1038,9 @@ function addListPhotosToTooltip(root) {
       native.set.call(this, html);
       try { limitTooltipRows(this); } catch (err) { console.warn("tooltip row limit skipped", err); }
       try { addListPhotosToTooltip(this); } catch (err) { console.warn("tooltip photos skipped", err); }
-      if (positionFrame == null) positionFrame = requestAnimationFrame(keepInsideViewport);
+      // A microtask, not an animation frame: it runs once the caller has placed the card and before the frame is painted. A frame asked for from inside another frame
+      // (the 3D map passes hover on that way) would come one frame late, showing the card off screen first, which adds a scrollbar and makes the whole map flicker.
+      if (!positionQueued) { positionQueued = true; queueMicrotask(keepInsideViewport); }
     },
   });
 })();

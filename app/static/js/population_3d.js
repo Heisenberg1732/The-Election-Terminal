@@ -426,7 +426,8 @@
       return;
     }
     ensureHost();
-    layout()?.classList.add("population3d-on");
+    // Only when absent: adding a class that is already there still counts as a change to the observer below, which would read the whole map again, for ever.
+    if (layout() && !layout().classList.contains("population3d-on")) layout().classList.add("population3d-on");
     if (reading.waiting) { say("Loading population figures…"); return; }
     current = reading;
     areas = new Map(reading.areas.map((a) => [a.id, a]));
@@ -526,7 +527,7 @@
       wake();
     });
     wirePointer(made);
-    new ResizeObserver(() => { if (made.host) { resize(); standAtHome(); place(); paint(); } }).observe(renderer.domElement);
+    new ResizeObserver(() => { if (made.host) { resize(); standAtHome(); place(); paintNow(); } }).observe(renderer.domElement);      // resizing empties the canvas: fill it before it is shown
     return made;
   }
 
@@ -669,6 +670,14 @@
     if (!view) return;
     view.redraw = true;
     wake();
+  }
+
+  // Draws at once, for a change that must be on screen in the very frame that is being put together.
+  function paintNow() {
+    if (!view?.host?.isConnected) return;
+    view.redraw = false;
+    layoutPins();
+    view.renderer.render(view.scene, view.eye);
   }
 
   function glideTo(goal, time) {
@@ -1133,8 +1142,10 @@
     if (!card || card.style.display === "none" || !current) return;
     const index = current.areas.findIndex((a) => a.id === id);
     if (index < 0 || current.areas[index].abroad) return;
+    // Read tag by tag: textContent would run the name into the words ("FayetteNo results"), and the card would not be recognised.
+    const plain = card.innerHTML.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ");
     // An area with no election results shows its name and "No results" and nothing else -- no population figure, no estimated votes left (owner, 2026-12-06).
-    if (NO_RESULTS.test(card.textContent || "") && !card.querySelector(".p3d-none")) {
+    if (NO_RESULTS.test(plain) && !card.querySelector(".tooltip-candidate") && !card.querySelector(".p3d-none")) {
       const heading = card.querySelector("strong, h4, .tooltip-name");
       const name = (heading?.textContent || "").trim();
       const bare = document.createElement("div");
@@ -1214,8 +1225,10 @@
         waiting = null;
         if (!at || !canvas.isConnected) return;
         const id = areaAt(made, at);
+        const changed = made.hovered !== id;
         highlight(made, id);
         point(areas.get(id)?.element || null, at);
+        if (changed && made === view) paintNow();       // the new highlight and the new card appear in the same frame
       });
     });
     canvas.addEventListener("pointerleave", (event) => {
@@ -1311,7 +1324,9 @@
       const host = currentHost();
       if (host && host !== localHost && (!view || view.host !== host || view.renderer.domElement.parentElement !== host)) draw();
     }).observe(map, { childList: true });
+    map.addEventListener("transitionend", markDirty);      // a fade or colour change made by CSS alters no attribute: look again once it has finished
     const appLayoutElement = layout();
+    appLayoutElement?.addEventListener("transitionend", (event) => { if (event.target === appLayoutElement) markDirty(); });
     if (appLayoutElement) new MutationObserver(() => { offerDirty = true; markDirty(); }).observe(appLayoutElement, { attributes: true, attributeFilter: ["class"] });
     document.getElementById("map-type-toggle")?.addEventListener("click", (event) => {
       const button = event.target.closest("button[data-map-type]");
