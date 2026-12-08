@@ -54,7 +54,8 @@ def greece_constituency_seats() -> tuple[int, int]:
     return len(rows), sum(int(r) for r in rows)
 
 
-POLLED = ("finland", "mexico")        # events whose Wikipedia article has a polling page (app/services/legislature_polling_client.py)
+# events whose Wikipedia article has voting-intention polls (app/services/legislature_polling_client.py)
+POLLED = ("finland", "mexico", "greece", "montenegro", "uk_ni", "canada_alberta", "canada_manitoba", "canada_pei")
 
 
 def event(**kw) -> dict:

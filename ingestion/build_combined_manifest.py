@@ -53,7 +53,7 @@ def build() -> dict:
             sources=["https://hnec.ly/", "https://en.wikipedia.org/wiki/Next_Libyan_parliamentary_election", "https://en.wikipedia.org/wiki/Next_Libyan_presidential_election"],
             note="Historical 2021 candidate lists and results belong to a cancelled event and are not used."),
         dict(
-            key="kenya", iso3="KEN", country="Kenya", flag="kenya.svg", timezone="Africa/Nairobi", clock="Nairobi", worldYear=2027,
+            key="kenya", polls=True, iso3="KEN", country="Kenya", flag="kenya.svg", timezone="Africa/Nairobi", clock="Nairobi", worldYear=2027,
             geography=dict(label="Counties", kind="County", electoral=False, source="OpenStreetMap admin_level 4 relations with ISO 3166-2 codes (ODbL)",
                            note="The 47 counties serve the presidential county-spread condition, county women representatives and Senate seats; National Assembly constituencies are not mapped."),
             offices=[
@@ -68,7 +68,7 @@ def build() -> dict:
             sources=["https://www.iebc.or.ke/", "https://en.wikipedia.org/wiki/2027_Kenyan_general_election"],
             note="County governors and county assemblies are outside this task."),
         dict(
-            key="argentina", iso3="ARG", country="Argentina", flag="argentina.svg", timezone="America/Argentina/Buenos_Aires", clock="Buenos Aires", worldYear=2027,
+            key="argentina", polls=True, iso3="ARG", country="Argentina", flag="argentina.svg", timezone="America/Argentina/Buenos_Aires", clock="Buenos Aires", worldYear=2027,
             geography=dict(label="Provinces", kind="Province", electoral=True, source="OpenStreetMap admin_level 4 relations with ISO 3166-2 codes (ODbL)",
                            note="The 23 provinces and the Autonomous City of Buenos Aires are the national electoral districts."),
             offices=[
@@ -82,7 +82,7 @@ def build() -> dict:
             sources=["https://www.argentina.gob.ar/dine", "https://en.wikipedia.org/wiki/2027_Argentine_general_election"],
             note="Provincial executive and legislative contests and PARLASUR are not included."),
         dict(
-            key="guatemala", iso3="GTM", country="Guatemala", flag="guatemala.svg", timezone="America/Guatemala", clock="Guatemala City", worldYear=2027,
+            key="guatemala", polls=True, iso3="GTM", country="Guatemala", flag="guatemala.svg", timezone="America/Guatemala", clock="Guatemala City", worldYear=2027,
             geography=dict(label="Departments", kind="Department", electoral=True, source="OpenStreetMap admin_level 4 relations with ISO 3166-2 codes (ODbL)",
                            note="Distrito Central and the rest of Guatemala department are separate district-list districts; they are drawn here as one department."),
             offices=[
@@ -95,7 +95,7 @@ def build() -> dict:
             sources=["https://www.tse.org.gt/", "https://en.wikipedia.org/wiki/2027_Guatemalan_general_election"],
             note="Municipal and PARLACEN contests in the same TSE files are not included."),
         dict(
-            key="palestine", iso3="PSE", country="Palestine", flag="palestine.svg", timezone="Asia/Hebron", clock="Ramallah", worldYear=2027,
+            key="palestine", polls=True, iso3="PSE", country="Palestine", flag="palestine.svg", timezone="Asia/Hebron", clock="Ramallah", worldYear=2027,
             geography=dict(label="Governorates", kind="Governorate", electoral=False, source="geoBoundaries gbOpen PSE ADM2 (reference geometry only)",
                            note="Reference geography only: governorate returns, if published, are breakdowns of a national result, not local MP races."),
             offices=[

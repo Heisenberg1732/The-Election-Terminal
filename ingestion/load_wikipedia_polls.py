@@ -192,7 +192,7 @@ def _ordinal(n: int) -> str:
     return f"{n}{suffix}"
 
 
-def resolve_page_title(office_type: OfficeType, state_name: str, district: str | None = None) -> tuple[str, bool] | None:
+def resolve_page_title(office_type: OfficeType, state_name: str, district: str | None = None, year: int = 2026) -> tuple[str, bool] | None:
     """Returns (title, is_flat). is_flat=True means the page has no
     "District N" heading wrapper -- always true for Senate/Governor (one
     race, one page); for House, true only for an at-large state (Vermont,
@@ -206,22 +206,22 @@ def resolve_page_title(office_type: OfficeType, state_name: str, district: str |
     district, so there's no "District N" wrapper to walk through.
     """
     if office_type == OfficeType.SENATE:
-        title = _try_titles([f"2026 United States Senate election in {state_name}"])
+        title = _try_titles([f"{year} United States Senate election in {state_name}"])
         return (title, True) if title else None
     if office_type == OfficeType.HOUSE:
-        title = _try_titles([f"2026 United States House of Representatives elections in {state_name}"])
+        title = _try_titles([f"{year} United States House of Representatives elections in {state_name}"])
         if title:
             return title, False
-        title = _try_titles([f"2026 United States House of Representatives election in {state_name}"])
+        title = _try_titles([f"{year} United States House of Representatives election in {state_name}"])
         return (title, True) if title else None
     if office_type == OfficeType.HOUSE_SPECIAL:
         if not district or not district.lstrip("0"):  # "00"/"0"/None -- no real at-large HOUSE_SPECIAL seen yet
             return None
         title = _try_titles([
-            f"2026 {state_name}'s {_ordinal(int(district))} congressional district special election"
+            f"{year} {state_name}'s {_ordinal(int(district))} congressional district special election"
         ])
         return (title, True) if title else None
-    title = _try_titles([f"2026 {state_name} gubernatorial election"])
+    title = _try_titles([f"{year} {state_name} gubernatorial election"])
     return (title, True) if title else None
 
 
@@ -254,13 +254,13 @@ def _fetch_wikitext_once(title: str) -> tuple[str | None, bool]:
     return text, True
 
 
-def _resolve_once(office_type: OfficeType, state_name: str, district: str | None) -> tuple[tuple[str, bool] | None, bool]:
-    key = (office_type, state_name, district if office_type == OfficeType.HOUSE_SPECIAL else None)
+def _resolve_once(office_type: OfficeType, state_name: str, district: str | None, year: int = 2026) -> tuple[tuple[str, bool] | None, bool]:
+    key = (office_type, state_name, district if office_type == OfficeType.HOUSE_SPECIAL else None, year)
     if key in _TITLE_CACHE:
         return _TITLE_CACHE[key], False
     if _TITLE_MISSES is not None and key in _TITLE_MISSES:
         return None, False
-    resolved = resolve_page_title(office_type, state_name, district)
+    resolved = resolve_page_title(office_type, state_name, district, year)
     if resolved is None:
         if _TITLE_MISSES is not None:
             _TITLE_MISSES.add(key)
@@ -622,7 +622,7 @@ def section_path_for_race(race: Race, is_flat: bool) -> list[str] | None:
 def process_race(db, race: Race, state_abbr: str, dry_run: bool) -> dict:
     stats = {"inserted": 0, "skipped_dup": 0, "skipped_no_match": 0, "status": None}
     state_name = STATE_NAMES[state_abbr]
-    resolved, resolve_fetched = _resolve_once(race.office.type, state_name, race.office.district)
+    resolved, resolve_fetched = _resolve_once(race.office.type, state_name, race.office.district, race.election_date.year if race.office.type != OfficeType.HOUSE_SPECIAL else 2026)
     stats["fetched"] = resolve_fetched
     if resolved is None:
         stats["status"] = "no wikipedia page found"
@@ -752,8 +752,11 @@ def main(state_filter: list[str] | None, office_filter: list[str] | None, dry_ru
         query = (
             db.query(Race)
             .join(Office)
+            .execution_options(all_election_years=True)          # the year filter below replaces the request scope
             .filter(
                 Office.type.in_(offices),
+                # 2026: every office asked for. Later cycles: Senate and governor races only (their own year's article), where early polls are published.
+                or_(Race.election_date < date(2027, 1, 1), Office.type.in_((OfficeType.SENATE, OfficeType.GOVERNOR))),
                 or_(
                     Race.election_type == ElectionType.GENERAL,
                     and_(Office.type == OfficeType.GOVERNOR, Race.election_type == ElectionType.PRIMARY, Race.party.isnot(None)),

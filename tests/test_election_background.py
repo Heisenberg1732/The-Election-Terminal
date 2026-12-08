@@ -76,18 +76,24 @@ def test_a_primary_view_asks_only_for_primary_notes():
 
 def test_notes_carry_no_links():
     for key, note in published().items():
-        assert set(note) == {"title", "summary", "issues", "asOf"}, key
+        assert set(note) == {"title", "summary", "asOf"}, key
     assert not re.search(r"https?://|www\.", json.dumps(published()))
     assert "createElement(\"a\"" not in SCRIPT and '"a",' not in SCRIPT and ".href" not in SCRIPT
 
 
-def test_notes_are_plain_text_and_closed_by_default():
+def test_notes_are_plain_text_and_shown_without_a_click():
+    """Owner, 2026-12-07: as NBC News introduces a race -- visible, a few sentences, no bullet list."""
     assert not re.search(r"<[a-z/!]", json.dumps(published()))
     page = (ROOT / "app" / "templates" / "map.html").read_text(encoding="utf-8")
-    boxes = re.findall(r'<details id="election-background[^>]*>', page)
-    assert len(boxes) == 2                    # one above the results sidebar, one for maps that have no sidebar
-    assert all(" open" not in box and " hidden" in box for box in boxes)
+    assert re.search(r'<section id="election-background"[^>]* hidden', page)                    # above the results sidebar: nothing to open
+    assert re.search(r'<details id="election-background-map"[^>]* hidden>', page)               # over a map with no sidebar: the headline, opened on a click so the country stays uncovered
     assert "innerHTML" not in SCRIPT
+
+
+def test_notes_read_as_a_short_standfirst():
+    for key, note in published().items():
+        assert len(note["summary"]) <= 420, key
+        assert note["summary"].endswith((".", "?")), key
 
 
 def test_the_background_box_shows_no_as_of_date_and_the_3d_hover_says_only_no_results():

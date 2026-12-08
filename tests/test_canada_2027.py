@@ -31,7 +31,8 @@ def test_riding_files(key, count):
 def test_party_seats_add_up_to_the_sitting_assembly(key, total):
     data = json.loads((DATA / f"leg_{key}_parties.json").read_text(encoding="utf-8"))
     assert sum(p["outgoingSeats"] for p in data["parties"]) + data["vacant"] == (27 if key == "canada_pei" else total)
-    assert all(p["leader"] or p["name"] == "Independent" for p in data["parties"])
+    vacant_leadership = {"Progressive Tory Party of Alberta", "Wildrose Independence Party of Alberta", "Republican Party of Alberta"}   # no leader at 2026-12-07
+    assert all(p["leader"] or p["name"] in vacant_leadership | {"Independent"} for p in data["parties"])
     feats = json.loads((DATA / f"leg_{key}_units.geojson").read_text(encoding="utf-8"))["features"]
     assert sum(1 for f in feats if not f["properties"]["incumbent"]) == data["vacant"]
 

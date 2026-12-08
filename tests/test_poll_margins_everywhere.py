@@ -14,6 +14,9 @@ COUNTRY_ENDPOINTS = [
     "/api/brazil/polling/round1", "/api/france/polling/round1", "/api/israel/polling", "/api/spain/polling", "/api/bulgaria/polling/president",
     "/api/elsalvador/polling/president", "/api/elsalvador/polling/legislative", "/api/italy/polling", "/api/poland/polling", "/api/estonia/polling",
     "/api/slovakia/polling", "/api/serbia/polling", "/api/gambia/polling", "/api/australia/polling", "/api/nz/polling", "/api/legislature/finland/polling", "/api/legislature/mexico/polling",
+    "/api/legislature/greece/polling", "/api/legislature/montenegro/polling", "/api/legislature/uk_ni/polling", "/api/legislature/canada_alberta/polling",
+    "/api/legislature/canada_manitoba/polling", "/api/legislature/canada_pei/polling",
+    "/api/president/argentina/polling", "/api/president/kenya/polling", "/api/president/guatemala/polling", "/api/president/palestine/polling",
 ]
 
 

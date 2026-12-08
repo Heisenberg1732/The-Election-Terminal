@@ -78,17 +78,24 @@ def candidates(con: sqlite3.Connection, race_id: int) -> list[tuple[str, bool]]:
     return people
 
 
+PLURALS = {"DEM": "Democrats", "REP": "Republicans"}
+
+
 def field(con: sqlite3.Connection, race_id: int, party: str | None) -> str:
+    """One side of a primary, in a sentence: who stood, the incumbent named as one."""
     people = candidates(con, race_id)
     if not people or (party and party not in PARTIES):
         return ""
     shown = sorted(people[:4], key=lambda p: (not p[1], surname(p[0])))
     names = [f"incumbent {name}" if incumbent else name for name, incumbent in shown]
     if len(people) == 1:
-        text = f"The {PARTIES[party]} ballot listed {names[0]}." if party else f"The ballot listed {names[0]}."
-    else:
-        text = f"{PARTIES[party] + ' candidates' if party else 'Candidates of all parties on one ballot'} included {listed(names)}."
-    return text
+        return f"{names[0][0].upper()}{names[0][1:]} was the only {PARTIES[party]} candidate." if party else f"{names[0][0].upper()}{names[0][1:]} was the only candidate."
+    among = listed(names) if len(people) <= 4 else ", ".join(names) + " and others"
+    return f"{PLURALS[party]} chose among {among}." if party else f"Candidates of all parties shared one ballot, among them {listed(names)}."
+
+
+# The standfirst names the primary's rules only where they change what the ballot looks like (owner, 2026-12-07: short, NBC-style notes).
+SHARED_BALLOT = ("AK", "CA", "WA")
 
 
 def system_sentence(con: sqlite3.Connection, abbr: str) -> str:
@@ -96,7 +103,7 @@ def system_sentence(con: sqlite3.Connection, abbr: str) -> str:
     return (STATE_SYSTEMS.get(abbr) or SYSTEMS.get(row[0], "")) if row else ""
 
 
-def fitted(sentences: list[str], limit: int = 560) -> str:
+def fitted(sentences: list[str], limit: int = 420) -> str:
     """The sentences in order, leaving off whole ones that no longer fit."""
     out = ""
     for sentence in (s for s in sentences if s):
@@ -134,7 +141,7 @@ def notes_2026(con: sqlite3.Connection) -> dict:
         first_round = [r for r in held if not r["runoff"]]
         if office == "OTHER_STATEWIDE":
             posts = sorted({r["title"].removeprefix(state).strip() or r["title"] for r in held})
-            sentences = [when_sentence(f"{state} held primaries for other statewide offices", held)]
+            sentences = [when_sentence(f"{state} chose nominees for other statewide offices", held)]
             if len(posts) == 1:
                 sentences.append(f"The office on the ballot was {posts[0]}.")
                 sentences += [field(con, r["id"], r["party"]) for r in sorted(first_round, key=lambda r: (r["party"] or "", r["day"]))]
@@ -143,22 +150,22 @@ def notes_2026(con: sqlite3.Connection) -> dict:
                 people = sorted({name for r in first_round for name, incumbent in candidates(con, r["id"]) if incumbent}, key=surname)
                 if people:
                     sentences.append(f"Incumbents on the ballot included {listed(people[:4])}.")
-            sentences.append(system_sentence(con, abbr))
         else:
             sentences = [when_sentence(f"{state} held its {OFFICES[office]} primary", held)]
             sentences += [field(con, r["id"], r["party"]) for r in sorted(first_round, key=lambda r: (r["party"] or "", r["day"]))]
-            sentences.append(system_sentence(con, abbr))
+            if abbr in SHARED_BALLOT:
+                sentences.append(system_sentence(con, abbr))
         label = "other statewide office primaries" if office == "OTHER_STATEWIDE" else f"{OFFICES[office]} primary"
-        entries[f"US-2026-{office}_PRIMARY-{abbr}"] = {"title": f"{state}: 2026 {label}", "summary": fitted(sentences), "issues": [], "basis": BASIS}
+        entries[f"US-2026-{office}_PRIMARY-{abbr}"] = {"title": f"{state}: 2026 {label}", "summary": fitted(sentences), "basis": BASIS}
     for (abbr, state), held in sorted(legislature.items()):
         chambers = {r["office"] for r in held}
         if abbr == "NE":
             seats, system = "the one-house Legislature", "The Legislature is nonpartisan, so its candidates share one primary ballot."
         else:
             seats = "both chambers" if {"STATE_LEG_UPPER"} < chambers else "the upper chamber" if chambers == {"STATE_LEG_UPPER"} else "the lower chamber"
-            system = system_sentence(con, abbr)
-        sentences = [when_sentence(f"{state} held legislative primaries", held), f"The contests listed here are for {seats}; open a district to see its own.", system]
-        entries[f"US-2026-STATE_LEGISLATURE_PRIMARY-{abbr}"] = {"title": f"{state}: 2026 legislative primaries", "summary": fitted(sentences), "issues": [], "basis": BASIS}
+            system = system_sentence(con, abbr) if abbr in SHARED_BALLOT else ""
+        sentences = [when_sentence(f"{state} picked its nominees for {seats}", held), system, "Open a district to see its own contest."]
+        entries[f"US-2026-STATE_LEGISLATURE_PRIMARY-{abbr}"] = {"title": f"{state}: 2026 legislative primaries", "summary": fitted(sentences), "basis": BASIS}
     return entries
 
 
@@ -176,9 +183,10 @@ def notes_2028(con: sqlite3.Connection) -> dict:
         if abbr == "DC":
             place, race = "the District of Columbia", "its U.S. House delegate" if office == "HOUSE" else race
         when = date.fromisoformat(row["election_date"])
-        summary = (f"In {place}, the 2028 primary for {race} is set for {when.day} {when.strftime('%B %Y')}." + SYSTEMS_2028.get(row["system"], "")
-                   + " Candidates are listed as they declare, so the field is not settled, and the date would change if the state moved its primary.")
-        entries[f"US-2028-{office}_PRIMARY-{abbr}"] = {"title": f"{state}: 2028 {label} primary", "summary": summary, "issues": [],
+        chooser = place[0].upper() + place[1:]
+        summary = (f"{chooser} is set to pick its 2028 nominees for {race} on {when.day} {when.strftime('%B %Y')}." + SYSTEMS_2028.get(row["system"], "")
+                   + " The field is still forming, with candidates listed as they declare.")
+        entries[f"US-2028-{office}_PRIMARY-{abbr}"] = {"title": f"{state}: 2028 {label} primary", "summary": summary,
                                                        "links": [["Primary date: state law or election calendar", row["source_url"]]], "asOf": row["checked"]}
     return entries
 

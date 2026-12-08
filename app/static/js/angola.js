@@ -167,7 +167,7 @@ function angolaBallotRowsHtml() {
     const p = angolaParty(row.id);
     return countryPartyRowHtml({
       color: p.color, photoHtml: partyColorPhotoHtml(p.photo, p.color), label: escapeHtmlAttr(angolaPartyTitle(p)),
-      note: p.leader ? escapeHtmlAttr(p.name) : "",
+      note: p.leader ? escapeHtmlAttr(p.name) : "", noteClass: " party-full-name",
     });
   }).join("");
 }

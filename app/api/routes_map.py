@@ -176,10 +176,19 @@ templates.env.globals["combined_manifest"] = _combined_manifest
 
 
 def _polled_legislature(iso3_or_key: str) -> dict | None:
-    """The manifest event (with polling) whose ISO3 code or key matches, else None."""
+    """The manifest event (with polling) whose key matches, or whose ISO3 code does for a national election (a province's is reached by its key only)."""
     wanted = (iso3_or_key or "").lower()
     for ev in _legislative_manifest().get("events", []):
-        if ev.get("polls") and wanted in (ev["iso3"].lower(), ev["key"]):
+        if ev.get("polls") and (wanted == ev["key"] or (wanted == ev["iso3"].lower() and not ev.get("parent"))):
+            return ev
+    return None
+
+
+def _polled_president(iso3_or_key: str) -> dict | None:
+    """The combined-manifest event (with presidential polling) whose key or ISO3 code matches, else None."""
+    wanted = (iso3_or_key or "").lower()
+    for ev in _combined_manifest().get("events", []):
+        if ev.get("polls") and wanted in (ev["key"], ev["iso3"].lower()):
             return ev
     return None
 
@@ -924,6 +933,21 @@ def _brazil_israel_polls_sections(country: str) -> list[dict]:
         }]
         return [{"election_type": "Legislative", "office_groups": [{"office_group": "Parliamentary Election", "entries": entries}]}]
 
+    president = _polled_president(country) if country else None
+    if president is not None:
+        data = _load_static_json(f"com_{president['key']}_polls.json")
+        if data is None or not data.get("polls"):
+            return []
+        averaged = data.get("averaged", [])
+        entries = [{
+            "state_name": president["country"], "office_label": "Presidential Election",
+            "party": None, "election_date": None,
+            "top_candidates": [{"name": a["party"], "photo_url": a.get("photo")} for a in averaged[:2]],
+            "other_candidates": [a["party"] for a in averaged[2:]],
+            "href": f"/polls/president/{president['key']}",
+        }]
+        return [{"election_type": "Presidential", "office_groups": [{"office_group": "Presidential Election", "entries": entries}]}]
+
     leg = _polled_legislature(country) if country else None
     if leg is not None:
         data = _load_static_json(f"leg_{leg['key']}_polls.json")
@@ -1125,9 +1149,10 @@ def polls_page(request: Request, db: Session = Depends(get_db)):
     country = request.query_params.get("country")
     if country and country != "US":
         sections = _brazil_israel_polls_sections(country)
+        leg = _polled_legislature(country)
         return templates.TemplateResponse(
             request, "polls.html",
-            {"sections": sections, "filter_states": [], "filter_offices": [], "poll_country": country},
+            {"sections": sections, "filter_states": [], "filter_offices": [], "poll_country": leg["iso3"] if leg else country},
         )
     year = _poll_year(request)
     db.info["election_year"] = year                      # every race below is read in that cycle only
@@ -1474,7 +1499,7 @@ def estonia_polling_page(request: Request):
 
 @router.get("/polls/legislature/{key}")
 def legislature_polling_page(request: Request, key: str):
-    """Polling page for an upcoming national legislative election with Wikipedia polling (Finland, Mexico) -- see /api/legislature/{key}/polling."""
+    """Polling page for an upcoming legislative election with Wikipedia polling (legislature_polling_client.PAGES) -- see /api/legislature/{key}/polling."""
     leg = _polled_legislature(key)
     if leg is None:
         raise HTTPException(status_code=404, detail="No polling for this election")
@@ -1485,6 +1510,23 @@ def legislature_polling_page(request: Request, key: str):
             "page_title": f"{leg['country']} — {leg['title']}", "is_generic_ballot": False,
             "state_fips": None, "race_id": None, "topic": None,
             "poll_country": leg["iso3"], "country_api_url": f"/api/legislature/{leg['key']}/polling", "back_href": f"/?country={leg['iso3']}&year={leg['worldYear']}",
+        },
+    )
+
+
+@router.get("/polls/president/{key}")
+def upcoming_president_polling_page(request: Request, key: str):
+    """Polling page for an upcoming presidential race with a Wikipedia poll table -- see /api/president/{key}/polling."""
+    ev = _polled_president(key)
+    if ev is None:
+        raise HTTPException(status_code=404, detail="No polling for this election")
+    return templates.TemplateResponse(
+        request,
+        "race_polling.html",
+        {
+            "page_title": f"{ev['country']} — Presidential Election", "is_generic_ballot": False,
+            "state_fips": None, "race_id": None, "topic": None,
+            "poll_country": ev["iso3"], "country_api_url": f"/api/president/{ev['key']}/polling", "back_href": f"/?country={ev['iso3']}&year={ev['worldYear']}",
         },
     )
 
@@ -5974,10 +6016,22 @@ def italy_polling():
 @router.get("/api/legislature/{key}/polling")
 @_with_poll_margins
 def legislature_polling(key: str):
-    """Real, sourced vote-intention polling for an upcoming national legislative election (Finland, Mexico) -- see ingestion/build_legislature_polls.py.
+    """Real, sourced vote-intention polling for an upcoming legislative election -- see ingestion/build_legislature_polls.py.
     Same response shape as poland_polling below: each party stands in for a "candidate". The average covers the last 30 days before the newest poll."""
     leg = _polled_legislature(key)
-    data = _load_static_json(f"leg_{leg['key']}_polls.json") if leg else None
+    return _upcoming_polling_response(_load_static_json(f"leg_{leg['key']}_polls.json") if leg else None)
+
+
+@router.get("/api/president/{key}/polling")
+@_with_poll_margins
+def upcoming_president_polling(key: str):
+    """Sourced voting-intention polls of the people named for an upcoming presidential race -- see ingestion/build_upcoming_president_polls.py.
+    The average covers the last 60 days before the newest poll. A name here is not a confirmed candidate."""
+    ev = _polled_president(key)
+    return _upcoming_polling_response(_load_static_json(f"com_{ev['key']}_polls.json") if ev else None)
+
+
+def _upcoming_polling_response(data: dict | None) -> dict:
     if data is None or not data.get("polls"):
         return {"available": False, "reason": "no qualifying polling found"}
     candidates = [

@@ -23,6 +23,9 @@ ALIASES = ROOT / "ingestion" / "pollster_aliases.json"
 STATIC_COUNTRY = {
     "australia_polls.json": "AUS", "brazil_polls.json": "BRA", "bulgaria_polls.json": "BGR", "elsalvador_polls.json": "SLV", "estonia_polls.json": "EST",
     "france_polls.json": "FRA", "gambia_polls.json": "GMB", "israel_polls.json": "ISR", "italy_polls.json": "ITA", "leg_finland_polls.json": "FIN", "leg_mexico_polls.json": "MEX",
+    "leg_greece_polls.json": "GRC", "leg_montenegro_polls.json": "MNE", "leg_uk_ni_polls.json": "GBR", "leg_canada_alberta_polls.json": "CAN",
+    "leg_canada_manitoba_polls.json": "CAN", "leg_canada_pei_polls.json": "CAN",
+    "com_argentina_polls.json": "ARG", "com_kenya_polls.json": "KEN", "com_guatemala_polls.json": "GTM", "com_palestine_polls.json": "PSE",
     "poland_polls.json": "POL", "serbia_polls.json": "SRB", "serbia_presidential_polls.json": "SRB", "slovakia_polls.json": "SVK", "spain_polls.json": "ESP",
 }
 

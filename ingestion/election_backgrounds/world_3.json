@@ -3,118 +3,64 @@
  "entries": {
   "PER-2026": {
    "title": "Peru: 2026 general election",
-   "summary": "After years of political instability, Peruvians chose a president and a new two-chamber Congress, the first with a Senate since 1990. The presidential race went to a runoff between Keiko Fujimori of Popular Force and Roberto Sánchez of Together for Peru.",
-   "issues": [
-    "Security: a steep rise in extortion and homicides",
-    "Corruption",
-    "Political instability and repeated clashes between presidents and Congress"
-   ],
+   "summary": "After years of political instability, Peruvians chose a president and a two-chamber Congress, with a Senate for the first time since 1990. Keiko Fujimori of Popular Force and Roberto Sánchez of Together for Peru reached the runoff, with extortion, homicides and corruption foremost.",
    "wiki": [
     "2026 Peruvian general election"
    ]
   },
   "POL-next": {
    "title": "Poland: next parliamentary election",
-   "summary": "Due by 11 November 2027. Prime Minister Donald Tusk's coalition, formed after 2023, faces a right that is splitting: Law and Justice (PiS) has slipped, the far-right Confederation has grown, and Mateusz Morawiecki's group broke from PiS in 2026.",
-   "issues": [
-    "Fragmentation and rivalry on the right",
-    "The political shift after Karol Nawrocki's 2025 presidential win",
-    "The record of the Tusk coalition"
-   ],
+   "summary": "Due by 11 November 2027. Prime Minister Donald Tusk's coalition faces a right that is splitting: Law and Justice has slipped, the far-right Confederation has grown, and Mateusz Morawiecki's group broke away in 2026, a year after Karol Nawrocki won the presidency.",
    "wiki": [
     "Next Polish parliamentary election"
    ]
   },
   "PRT-2026": {
    "title": "Portugal: 2026 presidential election",
-   "summary": "President Marcelo Rebelo de Sousa was term-limited. Eleven candidates were certified; the race went to a runoff between former Socialist leader António José Seguro and Chega leader André Ventura.",
-   "issues": [
-    "Healthcare",
-    "Immigration and proposed labour law changes",
-    "Use of presidential powers, including dissolving parliament, and constitutional reform",
-    "Ukraine, NATO and relations with the United States",
-    "Political stability and candidates' transparency"
-   ],
+   "summary": "With President Marcelo Rebelo de Sousa term-limited, eleven candidates ran and former Socialist leader António José Seguro met Chega leader André Ventura in a runoff. Healthcare, immigration, labour law and how a president should use the power to dissolve parliament were at issue.",
    "wiki": [
     "2026 Portuguese presidential election"
    ]
   },
   "RUS-2026": {
    "title": "Russia: 2026 State Duma election",
-   "summary": "United Russia defended a supermajority in the first Duma election since the full-scale invasion of Ukraine, held on a redrawn constituency map and also staged in occupied Ukrainian territory and Transnistria.",
-   "issues": [
-    "The war in Ukraine, including strikes during voting",
-    "Limits on opposition: the anti-war Yabloko party was barred from the party-list ballot",
-    "Voting in occupied territories, which Ukraine and others reject"
-   ],
+   "summary": "United Russia defended a supermajority in the first Duma election since the full-scale invasion of Ukraine. The anti-war Yabloko party was barred from the party-list ballot, and voting was also staged in occupied Ukrainian territory, which Ukraine and others reject.",
    "wiki": [
     "2026 Russian legislative election"
    ]
   },
   "SRB-2026-assembly": {
    "title": "Serbia: 2026 parliamentary election",
-   "summary": "This early election pitted the Student List, which grew out of the anti-corruption protest movement, against the Serbian Progressive Party, in power since 2012. Aleksandar Vučić resigned the presidency to lead the SNS list.",
-   "issues": [
-    "Government accountability and corruption",
-    "Rule of law, media freedom and violence against opponents",
-    "Education, healthcare and the environment",
-    "Relations with the European Union",
-    "Government claims that the student movement was foreign-funded"
-   ],
+   "summary": "The Student List, born of the anti-corruption protest movement, took on the Serbian Progressive Party, in power since 2012, in an early election. Aleksandar Vučić resigned the presidency to lead the SNS list, as corruption, media freedom and the rule of law dominated.",
    "wiki": [
     "2026 Serbian parliamentary election"
    ]
   },
   "SRB-2026-president": {
    "title": "Serbia: 2026 presidential election",
-   "summary": "The 27 December vote is early because Aleksandar Vučić resigned in September to run for prime minister, and was unable to seek a third term. The Student List, which won the October parliamentary election, backs academician Radomir Saičić.",
-   "issues": [
-    "Whether the new parliamentary majority also takes the presidency",
-    "The anti-corruption agenda of the student movement that began in November 2024",
-    "The legacy of the Progressive Party's years in power"
-   ],
+   "summary": "The 27 December vote is early because Aleksandar Vučić, unable to seek a third term, resigned to run for prime minister. The Student List, winner of October's parliamentary election, backs academician Radomir Saičić, putting the question of whether it will take the presidency too.",
    "wiki": [
     "2026 Serbian presidential election"
-   ]
+   ],
+   "watch": true
   },
   "ESP-2026": {
    "title": "Spain: 2026 general election",
-   "summary": "Prime Minister Pedro Sánchez's PSOE–Sumar government, which had relied on Junts in exchange for an amnesty law, faced the People's Party and Vox for the Congress and most of the Senate.",
-   "issues": [
-    "Cost of living and affordable housing despite economic growth",
-    "Corruption probes touching the government",
-    "The Catalan amnesty and dependence on regional parties",
-    "Handling of the Valencia floods and wildfires",
-    "War in Ukraine, Gaza, the Iran war and U.S. relations"
-   ],
+   "summary": "Prime Minister Pedro Sánchez's PSOE–Sumar government, which had relied on Junts in return for a Catalan amnesty, faced the People's Party and Vox for the Congress and most of the Senate. Housing costs, corruption probes and the handling of floods and wildfires weighed on it.",
    "wiki": [
     "2026 Spanish general election"
    ]
   },
   "SWE-2026": {
    "title": "Sweden: 2026 general election",
-   "summary": "Ulf Kristersson's minority government of the Moderates, Christian Democrats and Liberals, backed by the Sweden Democrats under the Tidö Agreement, faced an opposition led by Magdalena Andersson's Social Democrats. It was the first election since joining NATO.",
-   "issues": [
-    "Healthcare, education and elderly care",
-    "Law and order",
-    "Immigration and integration",
-    "Economy, jobs and taxes",
-    "Climate and energy policy"
-   ],
+   "summary": "Prime Minister Ulf Kristersson's minority government, backed by the Sweden Democrats under the Tidö Agreement, faced an opposition led by Magdalena Andersson's Social Democrats. It was the first election since joining NATO, with welfare, law and order and immigration at the fore.",
    "wiki": [
     "2026 Swedish general election"
    ]
   },
   "GBR-2024": {
    "title": "United Kingdom: 2024 general election",
-   "summary": "Rishi Sunak's Conservatives, in power for 14 years and damaged by Partygate and repeated leadership turmoil, faced Keir Starmer's Labour, which had moved toward the centre and led the polls since late 2021. Reform UK, the Liberal Democrats and Greens also competed strongly.",
-   "issues": [
-    "The economy and cost of living",
-    "Healthcare and education",
-    "Immigration",
-    "Housing, energy, infrastructure and the environment",
-    "Standards in public office"
-   ],
+   "summary": "Rishi Sunak's Conservatives, in power for 14 years and damaged by Partygate and leadership turmoil, faced Keir Starmer's Labour, which had led the polls since late 2021. Reform UK, the Liberal Democrats and Greens competed strongly as voters weighed living costs, health and immigration.",
    "wiki": [
     "2024 United Kingdom general election"
    ]

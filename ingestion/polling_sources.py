@@ -69,6 +69,10 @@ def _titles(module: str, *names: str) -> Callable[[], tuple[str, ...]]:
     return load
 
 
+def _upcoming_president_titles() -> tuple[str, ...]:
+    return tuple(page for page, _heading in importlib.import_module("app.services.upcoming_president_polling_client").PAGES.values())
+
+
 def _legislature_titles() -> tuple[str, ...]:
     return tuple(importlib.import_module("app.services.legislature_polling_client").PAGES.values())
 
@@ -112,9 +116,14 @@ SOURCES: tuple[PollingSource, ...] = (
     PollingSource("elsalvador", "SLV", "El Salvador -- 2027 elections", "president, legislative and municipal party polling", "ingestion.build_elsalvador_polls:main",
                   _titles("app.services.elsalvador_polling_client", "PAGE_TITLE"), ("elsalvador_polls.json",), ("/api/elsalvador/polling",), (date(2027, 2, 28),),
                   roster=("ingestion.build_elsalvador_candidates:main", "ingestion.build_elsalvador_parties:main")),
-    PollingSource("legislature", "FIN/MEX", "Finland and Mexico -- legislative elections", "party vote share (one shared builder, two pages)", "ingestion.build_legislature_polls:main",
-                  _legislature_titles, ("leg_finland_polls.json", "leg_mexico_polls.json"), ("/api/legislature/",), (),
+    PollingSource("legislature", "FIN/MEX/GRC/MNE/GBR/CAN", "Upcoming legislative elections (Finland, Mexico, Greece, Montenegro, Northern Ireland, three Canadian provinces)",
+                  "party vote share (one shared builder, one page each)", "ingestion.build_legislature_polls:main", _legislature_titles,
+                  tuple(f"leg_{k}_polls.json" for k in ("finland", "mexico", "greece", "montenegro", "uk_ni", "canada_alberta", "canada_manitoba", "canada_pei")),
+                  ("/api/legislature/",), (),
                   roster=("ingestion.build_legislature_parties:main_all",)),
+    PollingSource("upcoming_president", "ARG/KEN/GTM/PSE", "Upcoming presidential races (Argentina, Kenya, Guatemala, Palestine)",
+                  "named people's share (one shared builder, one page each)", "ingestion.build_upcoming_president_polls:main", _upcoming_president_titles,
+                  tuple(f"com_{k}_polls.json" for k in ("argentina", "kenya", "guatemala", "palestine")), ("/api/president/",), (),),
 )
 
 BY_KEY = {source.key: source for source in SOURCES}

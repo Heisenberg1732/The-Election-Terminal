@@ -14,6 +14,7 @@ import re
 import sys
 from pathlib import Path
 
+from ingestion import expected_parties_2027
 from ingestion.atomic_write import atomic_write_json
 from ingestion.build_italy_parties import NEUTRAL, article_texts, leader_photos, party_colors, party_name
 
@@ -187,7 +188,7 @@ def build(key: str) -> None:
         from app.services import legislature_polling_client as polling
         if key in polling.PAGES:
             poll_text = polling.fetch_wikitext(polling.PAGES[key])
-            poll_abbr = polling.party_targets(poll_text) if poll_text else {}
+            poll_abbr = polling.party_targets(poll_text, key) if poll_text else {}
     except Exception:
         poll_abbr = {}
     for p in parties:
@@ -210,6 +211,7 @@ def build(key: str) -> None:
             "photo": photos.get(p["leaderTitle"]) if p["leaderTitle"] else None,
             "outgoingSeats": p["outgoingSeats"],
         })
+    rows = expected_parties_2027.corrected(out_name, rows)          # hand-checked fixes the article does not carry yet
     atomic_write_json(DATA / out_name, {
         "sourceUrl": "https://en.wikipedia.org/wiki/" + title.replace(" ", "_"), "sourceTitle": title,
         "seatsForElection": plain(seats_for) if seats_for else None, "parties": rows})

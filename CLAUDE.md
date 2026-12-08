@@ -203,7 +203,7 @@ requirements.txt
 - **"3D Population Map" replaced the Tree Map, only where a Tree Map existed** (`static/js/population_3d.js`; owner, 2026-12-04: a map that never had a
   Tree Map gets no 3D map; do not bring the Tree Map back). Offered on: a U.S. state's county, town, precinct, district-county and early-vote views, the
   Swing Maps, and the Peru, Colombia, Portugal, Costa Rica, Brazil, Australia, Serbia, Israel, Bulgaria presidential, Latvia constituency, Taiwan
-  constituency and Alberta referendum maps (`hadTreeMap` in the script; the switch rules in `style.css`). Each area's own outline raised in true proportion to its
+  constituency and Alberta referendum maps (`hadTreeMap` in the script; the switch rules in `style.css`), and on The Gambia's presidential map (owner, 2026-12-07). Each area's own outline raised in true proportion to its
   population, coloured exactly like the geographic map. It reads whatever the flat D3 map draws (any path in `svg.app-svg > g.zoom-layer` or
   `#map-widget-layer svg` whose datum holds a Polygon/MultiPolygon), so a new map needs no code of its own, only figures. The choice is the Map Type
   toggle in the sidebar (the Swing Maps have it in their own top bar).
@@ -331,6 +331,14 @@ standard as the US implementation:
   secondary line. Fall back to `Party Name (ABBR)` only when no leader is known.
   Never show the bare full party name or a separate "Leader: X" line instead. This
   applies to every parliamentary election added from now on.
+- **Upcoming parliamentary elections list the parties** (owner, 2026-12-07): every party expected to field candidates, as `Leader (ABBR)` with the full name underneath, and **never the seats any party
+  holds now**. `showExpectedParties` in `ingestion/ballot_rosters_2027.json` turns it on (presidential and candidate lists still wait for the authority's ballot); parties come from the election article,
+  hand-checked corrections from `ingestion/expected_parties_2027.json` (`python -m ingestion.expected_parties_2027` after rebuilding a party file). Once a ballot is published, record the decisions
+  and remove the flag.
+- **Polls for upcoming elections** (owner, 2026-12-07: fill the gaps): only voting-intention tables, never a day assumed for a month-only date. Legislative: `app/services/legislature_polling_client.py`
+  (`PAGES`; header-driven `LAYOUTS` for new ones) + `ingestion/build_legislature_polls.py`, `"polls": true` in the manifest. Presidential (Argentina, Kenya, Guatemala, Palestine):
+  `upcoming_president_polling_client.py` + `build_upcoming_president_polls.py` (names polled before ballots are settled, so a name is not a confirmed candidate). Both refresh through
+  `ingestion/polling_sources.py`. The U.S. loader (`load_wikipedia_polls`) also reads 2027/2028 Senate and governor races from that year's article.
 - **Live counts say "Too Early to Call" or "Too Close to Call"**: whenever live results are coming in and the contest is not yet called, the results panel shows one of those two
   pills (`callStateBadgeHtml` in `map_app.js`), decided by the single shared rule in `app/services/call_characterization.py` -- *too early* = too little of the expected vote
   counted, or too few separate vote batches to see how it is breaking; *too close* = plenty counted from several batches, yet the system's own calling rules cannot call it.
@@ -358,13 +366,16 @@ standard as the US implementation:
   candidates whose colours the map uses; upcoming elections included, so the key is
   right when results arrive). `tests/test_country_map_keys.py` fails when an
   `activeCountryMap` has no provider.
-- **Every election has a Background note** (owner, 2026-12-05): a closed "▸ Background" bar above the results -- over the map, under the tools, where a map has no results sidebar -- with a
-  short, even-handed account of the contest going in and its key issues (`static/js/election_background.js`). A new country map names its note in `COUNTRY_BACKGROUNDS` (a test fails
-  otherwise); write the note in `ingestion/election_backgrounds/*.json` from sources it names (only what they say; an empty issue list is fine), then
-  `python -m ingestion.build_election_backgrounds`. **The notes show no links** (owner, 2026-12-05): the sources stay in the ingestion files and are not published.
+- **Every election has a Background note, written the way NBC News introduces a race** (owner, 2026-12-07): a headline and two or three plain sentences (at most 420 characters, no bullet list,
+  no "key issues") on who is running and what they are, why the office is in play and what is at stake. In a results sidebar it is always shown above the figures; where a map has no sidebar the headline
+  is a line over the map, under the tools, that opens on a click (`static/js/election_background.js`). A new country map names its note in `COUNTRY_BACKGROUNDS` (a test fails
+  otherwise); write the note in `ingestion/election_backgrounds/*.json` from sources it names (only what they say), then `python -m ingestion.build_election_backgrounds`. **The notes show no links** (owner, 2026-12-05): the sources stay in the ingestion files and are not published.
   **Every U.S. primary has its own note** about the primary, never the general election's (keys end `_PRIMARY`; owner, 2026-12-05): 2026 Senate, governor, House and special primaries
   and 2027 are hand-written; 2026 statewide offices and legislatures and all 2028 primaries are drafted from the database by `python -m ingestion.draft_primary_backgrounds --as-of DATE`
-  (re-run it, then build, when primary dates or candidate lists change). Notes are dated snapshots: nothing refreshes them.
+  (re-run it, then build, when primary dates or candidate lists change). Notes are dated snapshots.
+  **Keeping upcoming notes current cheaply** (owner, 2026-12-07): `python -m ingestion.watch_election_backgrounds` (free; no AI) compares each upcoming note's Wikipedia openings with what was there
+  last time and lists only the changed ones in `output/background_watch/queue.md`. Asked to refresh the backgrounds: run it, rewrite **only** the queued notes (check the new facts), set their `asOf`,
+  build, then run it again with `--reviewed KEY...`. A 2026 election still ahead needs `"watch": true` on its entry.
 - **Presidential-election insets are part of the map**: overseas-vote boxes and far-flung
   regions (San Andres, Azores, Madeira, Isla del Coco, ...) are drawn *inside* the
   country's zoom layer as captioned dashed frames, France-style, via `bakedInsetLayout` /

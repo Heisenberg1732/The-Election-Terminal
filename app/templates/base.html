@@ -300,7 +300,8 @@
     {% set poll_flags = {'BRA': ('brazil', 'Brazil'), 'FRA': ('france', 'France'), 'SLV': ('elsalvador', 'El Salvador'), 'BGR': ('bulgaria', 'Bulgaria'), 'SVK': ('slovakia', 'Slovakia'),
                          'POL': ('poland', 'Poland'), 'ITA': ('italy', 'Italy'), 'ISR': ('israel', 'Israel'), 'NZL': ('new_zealand', 'New Zealand'), 'ESP': ('spain', 'Spain'),
                          'SRB': ('serbia', 'Serbia'), 'AUS': ('australia', 'Australia'), 'EST': ('estonia', 'Estonia'), 'FIN': ('finland', 'Finland'), 'MEX': ('mexico', 'Mexico'),
-                         'GMB': ('gambia', 'The Gambia')} %}
+                         'GMB': ('gambia', 'The Gambia'), 'GRC': ('greece', 'Greece'), 'MNE': ('montenegro', 'Montenegro'), 'GBR': ('uk', 'United Kingdom'),
+                         'CAN': ('canada', 'Canada'), 'ARG': ('argentina', 'Argentina'), 'KEN': ('kenya', 'Kenya'), 'GTM': ('guatemala', 'Guatemala'), 'PSE': ('palestine', 'Palestine')} %}
     {% if poll_country is defined and poll_country in poll_flags %}
     <div class="uk-topbar-label" id="poll-country-topbar-label">
       <img src="/static/images/flags/{{ poll_flags[poll_country][0] }}.svg{% if poll_country == 'ESP' %}?v=2{% endif %}" alt="" class="uk-flag-icon">
@@ -355,6 +356,14 @@
           <a href="/?country=GMB">Presidential Election</a>
           {% elif poll_country == 'AUS' %}
           <a href="/?country=AUS">State Elections</a>
+          {% elif poll_country in ('FIN', 'MEX', 'GRC', 'MNE') %}
+          <a href="/?country={{ poll_country }}&year=2027">Parliamentary Election</a>
+          {% elif poll_country in ('ARG', 'KEN', 'GTM', 'PSE') %}
+          <a href="/?country={{ poll_country }}&year=2027">Presidential Election</a>
+          {% elif poll_country == 'GBR' %}
+          <a href="/?country=GBR&year=2027">Assembly Election</a>
+          {% elif poll_country == 'CAN' %}
+          <a href="/?country=CAN&year=2027">Provincial Elections</a>
           {% else %}
           <a href="/?office=SENATE" data-office="SENATE">Senate</a>
           <a href="/?office=HOUSE" data-office="HOUSE">House</a>
