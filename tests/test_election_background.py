@@ -81,12 +81,13 @@ def test_notes_carry_no_links():
     assert "createElement(\"a\"" not in SCRIPT and '"a",' not in SCRIPT and ".href" not in SCRIPT
 
 
-def test_notes_are_plain_text_and_shown_without_a_click():
-    """Owner, 2026-12-07: as NBC News introduces a race -- visible, a few sentences, no bullet list."""
+def test_notes_are_plain_text_behind_a_closed_summary_line():
+    """Owner, 2026-12-05 and 2026-12-07: a "Summary" line with an arrow, closed until the reader opens it."""
     assert not re.search(r"<[a-z/!]", json.dumps(published()))
     page = (ROOT / "app" / "templates" / "map.html").read_text(encoding="utf-8")
-    assert re.search(r'<section id="election-background"[^>]* hidden', page)                    # above the results sidebar: nothing to open
-    assert re.search(r'<details id="election-background-map"[^>]* hidden>', page)               # over a map with no sidebar: the headline, opened on a click so the country stays uncovered
+    for box in ("election-background", "election-background-map"):                              # in the results sidebar, and over a map with none
+        assert re.search(rf'<details id="{box}"[^>]* hidden>\s*<summary>Summary</summary>', page), box
+    assert "used.open = false" in SCRIPT and "used.open = true" not in SCRIPT
     assert "innerHTML" not in SCRIPT
 
 
@@ -96,10 +97,12 @@ def test_notes_read_as_a_short_standfirst():
         assert note["summary"].endswith((".", "?")), key
 
 
-def test_the_background_box_shows_no_as_of_date_and_the_3d_hover_says_only_no_results():
-    """Owner, 2026-12-06: no "As of" line under a background note; an area without results reads just its name and "No results" on the 3D map."""
-    from pathlib import Path
-    app = Path(__file__).resolve().parents[1] / "app" / "static" / "js"
-    assert "As of" not in (app / "election_background.js").read_text(encoding="utf-8")
-    three = (app / "population_3d.js").read_text(encoding="utf-8")
-    assert "const NO_RESULTS" in three and 'bare.append("No results")' in three
+def test_the_background_box_shows_no_as_of_date():
+    """Owner, 2026-12-06: no "As of" line under a background note."""
+    assert "As of" not in SCRIPT
+
+
+def test_the_3d_map_hover_card_is_the_flat_maps_own():
+    """Owner, 2026-12-07: the geographic and 3D maps say exactly the same thing on hover; nothing is rewritten or added."""
+    three = (ROOT / "app" / "static" / "js" / "population_3d.js").read_text(encoding="utf-8")
+    assert "No results" not in three and "tooltip.innerHTML" not in three and "card.append" not in three and "p3d-figure" not in three

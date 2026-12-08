@@ -1,6 +1,5 @@
-// The standfirst above an election's results, as NBC News introduces a race (owner, 2026-12-07): a headline and two or three plain sentences saying who is running, why the office is in
-// play and what is at stake. In a results sidebar it is always shown, with no bullet list. Where a map has no sidebar, the headline is a line over the map and the sentences open under it:
-// an open box there would cover part of the country.
+// The note above an election's results, written as NBC News introduces a race: a headline and two or three plain sentences saying who is running, why the office is in play and what is
+// at stake. It is behind a "Summary" line with an arrow, closed until the reader opens it (owner, 2026-12-05 and 2026-12-07), in a results sidebar and, where a map has none, over the map.
 // The notes are app/static/data/election_backgrounds.json (ingestion/election_backgrounds/*.json, built by ingestion.build_election_backgrounds). They carry no links (owner, 2026-12-05);
 // what each was written from stays in its ingestion file.
 // Like certified_results.js, this works from what is on screen, so a map needs no code of its own beyond naming its election in COUNTRY_BACKGROUNDS (a test fails when a country map has
@@ -107,8 +106,6 @@
 
   let entries = null;
   let asked = false;
-  let opened = false;
-  document.getElementById("election-background-map")?.querySelector("summary")?.addEventListener("click", (event) => { opened = !event.currentTarget.parentElement.open; });
 
   function load() {
     if (asked) return;
@@ -126,13 +123,9 @@
     return node;
   }
 
-  // Built node by node from text: nothing in the file is ever read as markup. Over a map the headline is the line that opens the box, so it is not written twice.
+  // Built node by node from text: nothing in the file is ever read as markup.
   function fill(box, entry) {
-    const heading = box.querySelector("summary");
-    if (heading && heading.textContent !== entry.title) heading.textContent = entry.title;
-    const parts = [element("p", "", entry.summary)];
-    if (!heading) parts.unshift(element("h4", "election-background-title", entry.title));
-    box.querySelector(".election-background-body").replaceChildren(...parts);
+    box.querySelector(".election-background-body").replaceChildren(element("h4", "election-background-title", entry.title), element("p", "", entry.summary));
   }
 
   function show() {
@@ -149,9 +142,10 @@
     const sidebar = getComputedStyle(panel).display !== "none" || classed("sidebar-right-collapsed");
     const used = key ? (sidebar ? inPanel : onMap) : null;
     [inPanel, onMap].forEach((box) => { if (box.hidden !== (box !== used)) box.hidden = box !== used; });
+    if (!keys.length) [inPanel, onMap].forEach((box) => { delete box.dataset.key; });      // left the election: coming back finds it closed
     if (!used || used.dataset.key === key) return;
     used.dataset.key = key;
-    if (used === onMap) used.open = opened;    // opened by the reader: it stays open for the next election too
+    used.open = false;                         // another election starts closed
     fill(used, entries[key]);
   }
 

@@ -203,7 +203,9 @@ requirements.txt
 - **"3D Population Map" replaced the Tree Map, only where a Tree Map existed** (`static/js/population_3d.js`; owner, 2026-12-04: a map that never had a
   Tree Map gets no 3D map; do not bring the Tree Map back). Offered on: a U.S. state's county, town, precinct, district-county and early-vote views, the
   Swing Maps, and the Peru, Colombia, Portugal, Costa Rica, Brazil, Australia, Serbia, Israel, Bulgaria presidential, Latvia constituency, Taiwan
-  constituency and Alberta referendum maps (`hadTreeMap` in the script; the switch rules in `style.css`), and on The Gambia's presidential map (owner, 2026-12-07). Each area's own outline raised in true proportion to its
+  constituency and Alberta referendum maps (`hadTreeMap` in the script; the switch rules in `style.css`), and on The Gambia's presidential map (owner, 2026-12-07). The owner then added the parliamentary maps
+  that open into constituencies or smaller areas (2026-12-07): Hungary, Sweden, Denmark, Latvia (national view too), Bulgaria's assembly, the German state-election constituency maps and the British Columbia and
+  Quebec riding maps. **The 3D hover card is the flat map's own, word for word** (owner, 2026-12-07): nothing is added or reworded in 3D. Each area's own outline raised in true proportion to its
   population, coloured exactly like the geographic map. It reads whatever the flat D3 map draws (any path in `svg.app-svg > g.zoom-layer` or
   `#map-widget-layer svg` whose datum holds a Polygon/MultiPolygon), so a new map needs no code of its own, only figures. The choice is the Map Type
   toggle in the sidebar (the Swing Maps have it in their own top bar).
@@ -331,6 +333,7 @@ standard as the US implementation:
   secondary line. Fall back to `Party Name (ABBR)` only when no leader is known.
   Never show the bare full party name or a separate "Leader: X" line instead. This
   applies to every parliamentary election added from now on.
+- **No confirmed ballot, no list and no notice** (owner, 2026-12-07): the nationwide results of an upcoming election whose ballot is not confirmed are left empty -- never an "Official ballot not confirmed" line.
 - **Upcoming parliamentary elections list the parties** (owner, 2026-12-07): every party expected to field candidates, as `Leader (ABBR)` with the full name underneath, and **never the seats any party
   holds now**. `showExpectedParties` in `ingestion/ballot_rosters_2027.json` turns it on (presidential and candidate lists still wait for the authority's ballot); parties come from the election article,
   hand-checked corrections from `ingestion/expected_parties_2027.json` (`python -m ingestion.expected_parties_2027` after rebuilding a party file). Once a ballot is published, record the decisions
@@ -367,8 +370,8 @@ standard as the US implementation:
   right when results arrive). `tests/test_country_map_keys.py` fails when an
   `activeCountryMap` has no provider.
 - **Every election has a Background note, written the way NBC News introduces a race** (owner, 2026-12-07): a headline and two or three plain sentences (at most 420 characters, no bullet list,
-  no "key issues") on who is running and what they are, why the office is in play and what is at stake. In a results sidebar it is always shown above the figures; where a map has no sidebar the headline
-  is a line over the map, under the tools, that opens on a click (`static/js/election_background.js`). A new country map names its note in `COUNTRY_BACKGROUNDS` (a test fails
+  no "key issues") on who is running and what they are, why the office is in play and what is at stake. **The note sits behind a "Summary ▸" line, closed by default** (owner, 2026-12-07: out of the way until asked for), above the
+  figures in a results sidebar and over the map, under the tools, where a map has no sidebar (`static/js/election_background.js`). A new country map names its note in `COUNTRY_BACKGROUNDS` (a test fails
   otherwise); write the note in `ingestion/election_backgrounds/*.json` from sources it names (only what they say), then `python -m ingestion.build_election_backgrounds`. **The notes show no links** (owner, 2026-12-05): the sources stay in the ingestion files and are not published.
   **Every U.S. primary has its own note** about the primary, never the general election's (keys end `_PRIMARY`; owner, 2026-12-05): 2026 Senate, governor, House and special primaries
   and 2027 are hand-written; 2026 statewide offices and legislatures and all 2028 primaries are drafted from the database by `python -m ingestion.draft_primary_backgrounds --as-of DATE`
