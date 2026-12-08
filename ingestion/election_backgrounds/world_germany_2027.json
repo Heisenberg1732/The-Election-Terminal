@@ -1,0 +1,41 @@
+{
+  "asOf": "2026-12-08",
+  "entries": {
+    "DEU-2027": {
+      "title": "Germany: 2027 state elections",
+      "summary": "Five states choose new parliaments in 2027: Schleswig-Holstein and Saarland on April 18, North Rhine-Westphalia, the country's most populous state, on April 25, Bremen on May 30 and Lower Saxony on September 26. In each, the sitting head of government is defending the office.",
+      "wiki": ["2027 Schleswig-Holstein state election", "2027 Saarland state election", "2027 North Rhine-Westphalia state election", "2027 Bremen state election", "Next Lower Saxony state election", "North Rhine-Westphalia"],
+      "basis": "Bundeswahlleiterin election dates; ingestion/germany_2027_parties.json"
+    },
+    "DEU-SH-2027": {
+      "title": "Schleswig-Holstein: Günther seeks another term",
+      "summary": "Minister-President Daniel Günther of the CDU, who governs with the Greens, defends a 2022 landslide that left his party one seat short of a majority. His challengers include Aminata Touré of the Greens and Ulf Kämpfer of the Social Democrats; the Alternative for Germany, shut out in 2022, is trying to return.",
+      "wiki": ["2022 Schleswig-Holstein state election", "2027 Schleswig-Holstein state election"],
+      "basis": "ingestion/germany_2027_parties.json"
+    },
+    "DEU-SL-2027": {
+      "title": "Saarland: Can Rehlinger's SPD govern alone again?",
+      "summary": "Minister-President Anke Rehlinger of the Social Democrats seeks another term after a 2022 majority that let the party govern alone for the first time since 1999. Stephan Toscani leads the Christian Democrats, who fell to a record low that year; the Greens, Free Democrats and Left all missed the 5% threshold.",
+      "wiki": ["2022 Saarland state election", "2027 Saarland state election"],
+      "basis": "ingestion/germany_2027_parties.json"
+    },
+    "DEU-NW-2027": {
+      "title": "North Rhine-Westphalia: Wüst defends Germany's biggest state",
+      "summary": "Minister-President Hendrik Wüst of the CDU, who has governed with the Greens since 2022, leads his party into the election in Germany's most populous state. Jochen Ott heads the Social Democrats' bid to win it back, Mona Neubaur leads the Greens and Martin Vincentz the Alternative for Germany.",
+      "wiki": ["2022 North Rhine-Westphalia state election", "2027 North Rhine-Westphalia state election"],
+      "basis": "ingestion/germany_2027_parties.json"
+    },
+    "DEU-HB-2027": {
+      "title": "Bremen: Bovenschulte's three-party senate on the ballot",
+      "summary": "Mayor Andreas Bovenschulte of the Social Democrats seeks to keep a coalition with the Greens and the Left that was renewed in 2023. Wiebke Winter leads the Christian Democrats, who finished second then. The Alternative for Germany was kept off that ballot by an internal party dispute.",
+      "wiki": ["2023 Bremen state election", "2027 Bremen state election"],
+      "basis": "ingestion/germany_2027_parties.json"
+    },
+    "DEU-NI-2027": {
+      "title": "Lower Saxony: Lies faces voters for the first time as premier",
+      "summary": "Minister-President Olaf Lies of the Social Democrats took over from Stephan Weil in May 2025 and leads a coalition with the Greens. Sebastian Lechner heads the Christian Democrats' challenge. The state has redrawn its constituencies for this election, raising their number from 87 to 90.",
+      "wiki": ["Olaf Lies", "2022 Lower Saxony state election", "Next Lower Saxony state election"],
+      "basis": "ingestion/germany_2027_parties.json"
+    }
+  }
+}

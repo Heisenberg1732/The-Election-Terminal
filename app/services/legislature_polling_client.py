@@ -12,6 +12,9 @@ Greece, Montenegro, the Northern Ireland Assembly, Alberta, Manitoba and Prince 
 differently from one another, so their columns are found from the header words (date, pollster, sample) and the party links (`parse_header_driven`).
 Only the section named in LAYOUTS is read (Greece's "Scenario polls", with parties that did not yet exist, are outside it). Polls without a fieldwork
 day (Fiji's single published poll gives only a month) are not used.
+
+The five German state elections of 2027 (confirmed live on 2026-12-08) are read the same way, stopping before the "Minister-President polling" tables,
+which ask about people, not parties.
 """
 from __future__ import annotations
 
@@ -21,6 +24,7 @@ from datetime import date
 
 from app.services.estonia_polling_client import header_parties, parse_field_end
 from app.services.france_polling_client import _firm, _sample, parse_grid
+from app.services.german_state_elections import STATES as GERMAN_STATES, key_of as german_state_key
 from app.services.italy_polling_client import _num, _tables
 from ingestion.load_wikipedia_polls import clean_cell, fetch_wikitext
 
@@ -59,6 +63,10 @@ LAYOUTS = {
         "Prince Edward Island Liberal Party": "Liberal Party of Prince Edward Island",
         "Prince Edward Island New Democratic Party": "New Democratic Party of Prince Edward Island", "Island Party of Prince Edward Island": "Island Party"}},
 }
+for _state in GERMAN_STATES:
+    PAGES[german_state_key(_state)] = _state["article"]
+    LAYOUTS[german_state_key(_state)] = {"section": r"Opinion poll(?:s|ing)", "before": r"Minister-President",
+                                         "names": {"South Schleswig Voters' Association": "South Schleswig Voter Federation"}}
 FIRST_DATE = date(2026, 1, 1)
 _MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
@@ -158,6 +166,13 @@ def _section_text(wikitext: str, heading: str, deepest: int = 4) -> str:
     return wikitext[m.end(): m.end() + nxt.start()] if nxt else wikitext[m.end():]
 
 
+def _layout_text(wikitext: str, key: str) -> str:
+    """The voting-intention section named in LAYOUTS, up to the sub-heading that layout stops before."""
+    text = _section_text(wikitext, LAYOUTS[key]["section"])
+    stop = LAYOUTS[key].get("before")
+    return re.split(rf"^=+\s*{stop}", text, maxsplit=1, flags=re.M)[0] if stop else text
+
+
 def _party_link(cell: str) -> tuple[str, str] | None:
     m = re.search(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]", cell)
     if not m or m.group(1).startswith(("List of", "Cross-community vote", "File:")) or re.search(r"general election|referendum", m.group(1), re.I):
@@ -213,7 +228,7 @@ def parse_header_driven(wikitext: str, key: str, today: date | None = None) -> l
     today = today or date.today()
     out: list[LegislaturePoll] = []
     seen: set[tuple[str, date]] = set()
-    for table in _tables(_section_text(wikitext, LAYOUTS[key]["section"])):
+    for table in _tables(_layout_text(wikitext, key)):
         grid = parse_grid(table)
         cols = table_columns(grid)
         if cols["date"] is None or cols["firm"] is None or len(cols["parties"]) < 2:
@@ -253,7 +268,7 @@ def party_targets(wikitext: str, key: str | None = None) -> dict[str, str]:
     """{article title: header abbreviation} over the polling tables."""
     found: dict[str, str] = {}
     if key in LAYOUTS:
-        for table in _tables(_section_text(wikitext, LAYOUTS[key]["section"])):
+        for table in _tables(_layout_text(wikitext, key)):
             cols = table_columns(parse_grid(table))
             for title, abbr in [*cols["links"], *(label for _members, label in cols["groups"])]:
                 found.setdefault(title, abbr)

@@ -74,6 +74,9 @@ JS_DATE_OBJECTS = [
     ("GERMANY_STATE_ELECTION_DATES_2026", {"DE1": ("Baden-Württemberg, Germany", "german_states/baden_wurttemberg.svg", "State Election"), "DEB": ("Rhineland-Palatinate, Germany", "german_states/rheinland_pfalz.svg", "State Election"),
                                            "DEE": ("Saxony-Anhalt, Germany", "german_states/sachsen_anhalt.svg", "State Election"), "DE3": ("Berlin, Germany", "german_states/berlin.svg", "State Election"),
                                            "DE8": ("Mecklenburg-Vorpommern, Germany", "german_states/mecklenburg_vorpommern.svg", "State Election")}),
+    ("GERMANY_STATE_ELECTION_DATES_2027", {"DEF": ("Schleswig-Holstein, Germany", "german_states/schleswig_holstein.svg", "State Election"), "DEC": ("Saarland, Germany", "german_states/saarland.svg", "State Election"),
+                                           "DEA": ("North Rhine-Westphalia, Germany", "german_states/nordrhein_westfalen.svg", "State Election"), "DE5": ("Bremen, Germany", "german_states/bremen.svg", "State Election"),
+                                           "DE9": ("Lower Saxony, Germany", "german_states/niedersachsen.svg", "State Election")}),
 ]
 # The country (ISO3) whose map a calendar entry leads to, by the name used above (a province or state leads to its country's map).
 COUNTRY_ISO3 = {

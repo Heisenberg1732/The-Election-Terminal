@@ -2999,7 +2999,8 @@ function updateNationalLegend() {
         }
       }
       const key = `status:${status}`;
-      if (!seenDE.has(key)) seenDE.set(key, { color: GERMANY_STATUS_COLORS[status], label: GERMANY_STATUS_LABELS[status] });
+      const label = status === "NO_DATA" ? `No ${germanyYear} election` : GERMANY_STATUS_LABELS[status];
+      if (!seenDE.has(key)) seenDE.set(key, { color: GERMANY_STATUS_COLORS[status], label });
     }
     if (!seenDE.size) {
       nationalLegendPanelEl.classList.add("hidden");
@@ -9419,8 +9420,8 @@ COMBINED_EVENTS.forEach((ev) => {
 });
 
 // ---------------------------------------------------------------------
-// 2027 NATIONAL MAP SHELLS -- Canada, United States, United Kingdom, Germany, Australia. GEOGRAPHY ONLY: each opens its own national map (provinces and
-// territories / states / constituencies / Laender / states and territories) in neutral colours with names, and says "2027 — no election data added yet". No
+// 2027 NATIONAL MAP SHELLS -- Canada, United Kingdom, Australia. GEOGRAPHY ONLY: each opens its own national map (provinces and
+// territories / constituencies / states and territories) in neutral colours with names, and says "2027 — no election data added yet". No
 // election data, schedule, candidate, result, seat or poll is requested or shown, and no click leads into a 2026 election screen: these shells do not call the
 // 2026 entry/election functions at all, only the existing geometry assets (the U.S. uses a geometry-only endpoint, not the race-summary states.geojson).
 // Reachable two ways, both the same shell: world map -> 2027 -> the country, and the Year menu on the country's own 2026 national overview (which this
@@ -9436,7 +9437,6 @@ let nationalShellGeojson = null;
 const NATIONAL_SHELLS = {
   CAN: { key: "shell2027can", name: "Canada", flag: "canada.svg", unit: "Province or territory", pathClass: "canada-province-path", hasData: (d) => !!canada2027EventFor(d.id), hasDataClass: "canada-province-has-data", ticker: "canada", load: () => fetchCanadaProvincesGeojson() },
   GBR: { key: "shell2027gbr", name: "United Kingdom", flag: "uk.svg", unit: "Country", pathClass: "uk-country-silhouette", ticker: "uk", load: () => fetchWorldDetailedGeojson().then((g) => ({ type: "FeatureCollection", features: g.features.filter((f) => f.id === "GBR").map((f) => ({ ...f, properties: { ...(f.properties || {}), name: "United Kingdom" } })) })) },
-  DEU: { key: "shell2027deu", name: "Germany", flag: "germany.svg", unit: "Land", pathClass: "germany-state-path", ticker: "germany", load: () => fetchGermanyGeojson() },
   AUS: { key: "shell2027aus", name: "Australia", flag: "australia.svg", unit: "State or territory", pathClass: "australia-state-path", ticker: "australia", load: () => fetchAustraliaStatesGeojson() },
 };
 
@@ -9694,7 +9694,7 @@ function nationalYearView() {
   if (mode !== "country") return null;
   const cls = (c) => appLayout.classList.contains(c);
   if (activeCountryMap === "canada" && canadaView === "provinces" && !cls("canada-province-selected")) return { iso: "CAN", year: 2026 };
-  if (activeCountryMap === "germany" && germanyView === "states") return { iso: "DEU", year: 2026 };
+  if (activeCountryMap === "germany" && germanyView === "states") return { iso: "DEU", year: germanyYear };
   if (activeCountryMap === "australia" && australiaView === "states") return { iso: "AUS", year: 2026 };
   if (activeCountryMap === "uk" && ukView === "constituencies" && !currentUkConstituencyId
       && !cls("uk-byelection-selected") && !cls("scotland-election-selected") && !cls("senedd-election-selected")) return { iso: "GBR", year: 2026 };
@@ -9725,6 +9725,17 @@ function switchNationalYear(year) {
     syncWorldYearMenu();
     return;
   }
+  if (view.iso === "DEU") {
+    // Germany switches between its two real maps (the 2026 and the 2027 state elections), not to a shell.
+    backToWorldMap();
+    if (year === NATIONAL_SHELL_YEAR) { enterGermany2027(); return; }
+    worldYear = BASE_WORLD_YEAR;
+    window.history.pushState({ worldYear: BASE_WORLD_YEAR }, "", worldYearPath(BASE_WORLD_YEAR));
+    enterGermanyFromWorld();
+    if (window.broadcastRemoteSyncPath) window.broadcastRemoteSyncPath();
+    syncWorldYearMenu();
+    return;
+  }
   if (year === NATIONAL_SHELL_YEAR) {
     worldYear = NATIONAL_SHELL_YEAR;
     backToWorldMap();                                   // the central cleanup of the 2026 country view and its layers
@@ -9747,7 +9758,14 @@ window.addEventListener("popstate", () => {
   const iso = params.get("country");
   const year = Number(params.get("year"));
   const active = nationalShellActive();
-  if (active && !(iso === active[0] && year === NATIONAL_SHELL_YEAR)) {
+  if (germany2027Open() && !(iso === "DEU" && year === NATIONAL_SHELL_YEAR)) {
+    backToWorldMap();
+    if (!showingWorld) backToWorldMap();                // from inside a state the first step only returns to the 16-state map
+    worldYear = worldYearFromLocation().year;
+    if (typeof worldYearApply === "function") worldYearApply();
+  } else if (!active && showingWorld && iso === "DEU" && year === NATIONAL_SHELL_YEAR) {
+    enterGermany2027({ push: false });
+  } else if (active && !(iso === active[0] && year === NATIONAL_SHELL_YEAR)) {
     backToWorldMap();
     worldYear = worldYearFromLocation().year;
     if (typeof worldYearApply === "function") worldYearApply();
@@ -9769,7 +9787,15 @@ Object.entries(NATIONAL_SHELLS).forEach(([iso3, shell]) => {
     },
   });
 });
-// The U.S. is the one 2027 country with elections to show: its three governorships (see the U.S. 2027 block above).
+// Germany: five state elections, on the same map as 2026.
+registerWorldYearCountry(NATIONAL_SHELL_YEAR, "DEU", {
+  shell: true,                                       // Germany keeps its 2026 map as well
+  color: STATUS_COLORS.UPCOMING,
+  enter: () => enterGermany2027(),
+  tooltipHtml: () => `<strong>${GERMANY_FLAG_HTML}Germany</strong>${Object.entries(GERMANY_STATE_ELECTION_DATES_2027)
+    .map(([id, date]) => `<div class="tooltip-more">${GERMANY_STATE_ELECTION_DATA[id].stateName} — ${germanyDateText(date)}</div>`).join("")}`,
+});
+// The U.S.: its three governorships (see the U.S. 2027 block above).
 registerWorldYearCountry(NATIONAL_SHELL_YEAR, "USA", {
   shell: true,
   color: STATUS_COLORS.UPCOMING,
@@ -15071,6 +15097,30 @@ const GERMANY_STATE_ELECTION_DATES_2026 = {
   DE8: "2026-09-20", // Mecklenburg-Vorpommern
 };
 
+// The five state elections of 2027 (the Federal Returning Officer's calendar;
+// the same list as app/services/german_state_elections.py).
+const GERMANY_STATE_ELECTION_DATES_2027 = {
+  DEF: "2027-04-18", // Schleswig-Holstein
+  DEC: "2027-04-18", // Saarland
+  DEA: "2027-04-25", // Nordrhein-Westfalen
+  DE5: "2027-05-30", // Bremen
+  DE9: "2027-09-26", // Niedersachsen
+};
+
+// Which year's state elections the Germany map is showing. One map, one set of
+// renderers; only the dates and the state files differ between the years.
+let germanyYear = 2026;
+const germanyDatesFor = (year) => (year === 2027 ? GERMANY_STATE_ELECTION_DATES_2027 : GERMANY_STATE_ELECTION_DATES_2026);
+const germanyDateText = (dateStr) => new Date(`${dateStr}T12:00:00`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
+
+// A 2027 state with no result: before its election day nothing is counted; after it, results are simply not here.
+function germanyNoResultLine(stateId) {
+  const dateStr = germanyDatesFor(germanyYear)[stateId];
+  return germanyStateStatus(stateId) === "UPCOMING"
+    ? `No votes counted yet — Election Day: ${germanyDateText(dateStr)}`
+    : `No results available yet — Election Day was ${germanyDateText(dateStr)}`;
+}
+
 // Same real "NO_DATA/UPCOMING/PAST" status concept the US national map's
 // own statusColor()/STATUS_COLORS already use -- computed from the real
 // election date vs. right now, never from whether this app happens to
@@ -15078,8 +15128,8 @@ const GERMANY_STATE_ELECTION_DATES_2026 = {
 // "upcoming vs. past" is a real-world date fact, not a data-availability
 // one -- a state whose election already happened but isn't scraped yet,
 // e.g. Rheinland-Pfalz, must still show as decided, not upcoming).
-function germanyStateStatus(stateId) {
-  const dateStr = GERMANY_STATE_ELECTION_DATES_2026[stateId];
+function germanyStateStatus(stateId, year = germanyYear) {
+  const dateStr = germanyDatesFor(year)[stateId];
   if (!dateStr) return "NO_DATA";
   const electionDayEnd = new Date(`${dateStr}T23:59:59`);
   return Date.now() >= electionDayEnd.getTime() ? "PAST" : "UPCOMING";
@@ -15096,7 +15146,7 @@ function germanyStateStatus(stateId) {
 // last of the 5 states' own real election day ends, not whenever a
 // human next happens to run the scraper for it.
 function germanyAllStatesDecided() {
-  return Object.keys(GERMANY_STATE_ELECTION_DATES_2026).every((id) => germanyStateStatus(id) === "PAST");
+  return Object.keys(GERMANY_STATE_ELECTION_DATES_2026).every((id) => germanyStateStatus(id, 2026) === "PAST");
 }
 
 // World-map choropleth fill for Germany's country shape -- see
@@ -15148,7 +15198,7 @@ function germanyStateColor(stateId) {
 // already cached (e.g. the user already drilled into it this session).
 function prefetchGermanyDecidedStateColors() {
   const pending = Object.keys(GERMANY_STATE_ELECTION_DATA).filter(
-    (stateId) => germanyStateStatus(stateId) === "PAST" && !germanyConstituencyGeojsonCache[stateId]
+    (stateId) => germanyStateConfig(stateId) && germanyStateStatus(stateId) === "PAST" && !germanyConstituencyGeojsonCache[stateId]
   );
   if (!pending.length) return;
   Promise.all(pending.map((stateId) => fetchGermanyConstituencyGeojson(stateId))).then(() => {
@@ -15163,7 +15213,7 @@ function prefetchGermanyDecidedStateColors() {
 }
 
 const GERMANY_STATUS_LABELS = {
-  NO_DATA: "No 2026 election",
+  NO_DATA: "No election this year",
   UPCOMING: "Election still to come",
   PAST: "Election decided",
 };
@@ -15218,7 +15268,42 @@ const GERMANY_STATE_ELECTION_DATA = {
     stateName: "Berlin",
     flagUrl: "images/flags/german_states/berlin.svg",
   },
+  // 2027 (see ingestion/build_germany_2027.py). pollKey: this state's polling page and average.
+  DEF: {
+    geojsonFile: "germany_schleswig_holstein_constituencies.geojson",
+    stateName: "Schleswig-Holstein",
+    flagUrl: "images/flags/german_states/schleswig_holstein.svg",
+    pollKey: "germany_schleswig_holstein",
+  },
+  DEC: {
+    geojsonFile: "germany_saarland_constituencies.geojson",
+    stateName: "Saarland",
+    flagUrl: "images/flags/german_states/saarland.svg",
+    pollKey: "germany_saarland",
+  },
+  DEA: {
+    geojsonFile: "germany_nordrhein_westfalen_constituencies.geojson",
+    stateName: "Nordrhein-Westfalen",
+    flagUrl: "images/flags/german_states/nordrhein_westfalen.svg",
+    pollKey: "germany_nordrhein_westfalen",
+  },
+  DE5: {
+    geojsonFile: "germany_bremen_constituencies.geojson",
+    stateName: "Bremen",
+    chamber: "Bürgerschaft",
+    flagUrl: "images/flags/german_states/bremen.svg",
+    pollKey: "germany_bremen",
+  },
+  DE9: {
+    geojsonFile: "germany_niedersachsen_constituencies.geojson",
+    stateName: "Niedersachsen",
+    flagUrl: "images/flags/german_states/niedersachsen.svg",
+    pollKey: "germany_niedersachsen",
+  },
 };
+
+// A state opens only in the year it votes.
+const germanyStateConfig = (stateId) => (germanyDatesFor(germanyYear)[stateId] ? GERMANY_STATE_ELECTION_DATA[stateId] || null : null);
 
 // Sets the shared #topbar-state-flag/#topbar-state-name elements (the
 // same ones the US map's own setTopbarState uses) to a German state's
@@ -15240,7 +15325,7 @@ function setGermanyTopbarState(stateId) {
     }
   }
   if (topbarStateName) {
-    topbarStateName.textContent = config ? `${ELECTION_YEAR} ${config.stateName} Landtag Election` : "";
+    topbarStateName.textContent = config ? `${germanyYear} ${config.stateName} ${config.chamber || "Landtag"} Election` : "";
   }
 }
 
@@ -15286,35 +15371,36 @@ function renderGermanyStates(geojson) {
     .attr("d", path)
     .attr("fill", (d) => germanyStateColor(d.properties.id))
     .attr("opacity", 1)
-    .classed("germany-state-has-data", (d) => !!GERMANY_STATE_ELECTION_DATA[d.properties.id])
+    .classed("germany-state-has-data", (d) => !!germanyStateConfig(d.properties.id))
     .on("mousemove", (event, d) => {
-      const config = GERMANY_STATE_ELECTION_DATA[d.properties.id];
+      const config = germanyStateConfig(d.properties.id);
       const status = germanyStateStatus(d.properties.id);
       tooltip.style.display = "block";
       tooltip.style.left = `${event.pageX + 12}px`;
       tooltip.style.top = `${event.pageY + 12}px`;
+      const vote = `${germanyYear} ${config && config.chamber ? "Bürgerschaftswahl" : "Landtagswahl"}`;
       let line;
-      if (config) line = "Click to see its real 2026 Landtagswahl constituencies";
-      else if (status === "UPCOMING") line = `2026 Landtagswahl: ${GERMANY_STATE_ELECTION_DATES_2026[d.properties.id]}`;
-      else if (status === "PAST") line = "2026 Landtagswahl decided — constituency results not yet added";
-      else line = "No 2026 Landtag election";
+      if (config && germanyYear === 2027) line = `${vote}: ${germanyDateText(germanyDatesFor(germanyYear)[d.properties.id])}<br>Click to see its parties and constituencies`;
+      else if (config) line = "Click to see its real 2026 Landtagswahl constituencies";
+      else if (status === "UPCOMING") line = `${germanyYear} Landtagswahl: ${germanyDatesFor(germanyYear)[d.properties.id]}`;
+      else if (status === "PAST") line = `${germanyYear} Landtagswahl decided — constituency results not yet added`;
+      else line = `No ${germanyYear} Landtag election`;
       tooltip.innerHTML = `<strong>${d.properties.name}</strong><br>${line}`;
     })
     .on("mouseleave", () => {
       tooltip.style.display = "none";
     })
     .on("click", (event, d) => {
-      const config = GERMANY_STATE_ELECTION_DATA[d.properties.id];
-      if (config) {
+      if (germanyStateConfig(d.properties.id)) {
         enterGermanyStateConstituencies(d.properties.id);
         return;
       }
       const status = germanyStateStatus(d.properties.id);
       const message = status === "UPCOMING"
-        ? `${d.properties.name}'s 2026 Landtagswahl is still to come (${GERMANY_STATE_ELECTION_DATES_2026[d.properties.id]}).`
+        ? `${d.properties.name}'s ${germanyYear} Landtagswahl is still to come (${germanyDatesFor(germanyYear)[d.properties.id]}).`
         : status === "PAST"
-        ? `${d.properties.name}'s 2026 Landtagswahl has been decided, but its constituency results haven't been added yet.`
-        : `${d.properties.name} has no 2026 Landtag election.`;
+        ? `${d.properties.name}'s ${germanyYear} Landtagswahl has been decided, but its constituency results haven't been added yet.`
+        : `${d.properties.name} has no ${germanyYear} Landtag election.`;
       showBanner(message);
       clearTimeout(noDataBannerTimeout);
       noDataBannerTimeout = setTimeout(hideBanner, 2500);
@@ -15405,6 +15491,9 @@ function germanyConstituencyTotalVotes(candidates) {
 // identically styled inside the same shared #tooltip element.
 function germanyConstituencyTooltipHtml(props) {
   const candidates = props.candidates;
+  if (germanyYear === 2027 && (!candidates || !candidates.length)) {
+    return `<strong>${props.name}</strong><br>${germanyNoResultLine(currentGermanyStateId)}`;
+  }
   if (!candidates || !candidates.length) {
     return `<strong>${props.name}</strong><br>No real 2026 result found for this constituency`;
   }
@@ -15471,7 +15560,7 @@ function germanyPartyRowHtml(party, isWinner) {
   const label = party.leader ? `${party.leader} (${party.party_abbrev})` : `${party.party} (${party.party_abbrev})`;
   if (party.seats == null) {
     return legislativePartyRowHtml({ name: party.party, abbr: party.party_abbrev,
-      leader: party.leader, photo: party.photo, color });
+      leader: party.leader, photo: party.photo, coLeaders: party.coLeaders, color });
   }
   return parliamentPartyRowHtml({
     color, photoHtml, label, badge, rowClass: isWinner ? " winner" : "", rowStyle,
@@ -15530,7 +15619,17 @@ function renderGermanyStateSummary(stateId) {
   const reportingHtml = decided
     ? `${reportingBarHtml(1)}<div class="reporting">100% reporting — FINAL</div>`
     : "";
-  el.innerHTML = `<h3>${heading}</h3><div class="candidate-list-scroll">${rows}</div>${reportingHtml}`;
+  // 2027: who is standing, when the vote is, and the polls -- nothing about the outgoing Landtag.
+  const config = GERMANY_STATE_ELECTION_DATA[stateId];
+  const upcomingHtml = !decided && germanyYear === 2027
+    ? `<p class="hint">${germanyNoResultLine(stateId)}</p><div id="germany-polling-block" class="country-polling-block"></div>`
+    : "";
+  el.innerHTML = `<h3>${heading}</h3><div class="candidate-list-scroll">${rows}</div>${reportingHtml}${upcomingHtml}`;
+  if (upcomingHtml) {
+    const colors = Object.fromEntries(summary.parties.map((p) => [p.party_abbrev, p.color]));
+    loadCountryPollingBlock("germany-polling-block", `/api/legislature/${config.pollKey}/polling`, `/polls/legislature/${config.pollKey}`, "Polling Average",
+      (c) => colors[c.name] || c.color || NO_RESULT_COLOR);
+  }
 }
 
 // That state's own real total seats, one dot per real seat colored by
@@ -15544,7 +15643,10 @@ function renderGermanyPartylistSeats(stateId) {
   const legendEl = document.getElementById("germany-partylist-seats-legend");
   const geojson = germanyConstituencyGeojsonCache[stateId];
   const summary = geojson && geojson.properties && geojson.properties.statewide_results;
-  if (!summary || !summary.parties) {
+  const panel = document.getElementById("germany-partylist-seats-panel");
+  const upcoming = germanyYear === 2027 && !germanyStatewideResultsDecided(summary);
+  if (panel) panel.classList.toggle("hidden", upcoming);
+  if (upcoming || !summary || !summary.parties) {
     if (legendEl) legendEl.innerHTML = "";
     return;
   }
@@ -15656,7 +15758,8 @@ function renderGermanyConstituencyCandidateList(props) {
   if (!el) return;
   const candidates = props.candidates;
   if (!candidates || !candidates.length) {
-    el.innerHTML = `<h4>${props.name}</h4><p class="hint">No real 2026 result found for this constituency.</p>`;
+    const missing = germanyYear === 2027 ? germanyNoResultLine(currentGermanyStateId) : "No real 2026 result found for this constituency.";
+    el.innerHTML = `<h4>${props.name}</h4><p class="hint">${missing}</p>`;
     return;
   }
   const rows = candidates.map(germanyCandidateRowHtml).join("");
@@ -15750,7 +15853,7 @@ function enterGermanyStateConstituencies(stateId) {
   germanyView = "constituencies";
   currentGermanyStateId = stateId;
   const config = GERMANY_STATE_ELECTION_DATA[stateId];
-  document.title = `2026 Midterms — ${config.stateName}`;
+  document.title = germanyYear === 2027 ? config.stateName : `2026 Midterms — ${config.stateName}`;
   tooltip.style.display = "none";
   appLayout.classList.remove("germany-states-view");
   setBackButtonLabel("Germany");
@@ -15797,7 +15900,7 @@ function enterGermanyStateConstituencies(stateId) {
 function backToGermanyStates() {
   germanyView = "states";
   currentGermanyStateId = null;
-  document.title = "2026 Midterms — Germany";
+  document.title = germanyYear === 2027 ? "Germany" : "2026 Midterms — Germany";
   tooltip.style.display = "none";
   appLayout.classList.add("germany-states-view");
   const germanyCandidateListEl = document.getElementById("germany-candidate-list");
@@ -15827,7 +15930,8 @@ function backToGermanyStates() {
   });
 }
 
-function enterGermanyFromWorld() {
+function enterGermanyFromWorld({ year = 2026 } = {}) {
+  germanyYear = year;
   prepareCountryMapEntry();
   resetZoom();
   hideCountryResultsPanel();
@@ -15876,7 +15980,7 @@ function enterGermanyFromWorld() {
   // touch Germany's own separate navDropdownElectionEl toggle above.
   if (nationalDatavizToggleEl) nationalDatavizToggleEl.classList.add("hidden");
   if (germanyTopbarLabelEl) germanyTopbarLabelEl.classList.remove("hidden");
-  document.title = "2026 Midterms — Germany";
+  document.title = germanyYear === 2027 ? "Germany" : "2026 Midterms — Germany";
   // Defensive reset -- a fresh entry always lands on the plain 16-state
   // map, never a previous visit's drilled-into constituency view.
   germanyView = "states";
@@ -15908,6 +16012,16 @@ function enterGermanyFromWorld() {
     prefetchGermanyDecidedStateColors();
   });
 }
+
+// Germany 2027: the same map for the five state elections of that year (world map -> 2027 -> Germany, the Year menu, or /?country=DEU&year=2027).
+function enterGermany2027({ push = true } = {}) {
+  worldYear = 2027;
+  enterGermanyFromWorld({ year: 2027 });
+  if (push) window.history.pushState({ germanyYear: 2027 }, "", "/?country=DEU&year=2027");
+  if (window.broadcastRemoteSyncPath) window.broadcastRemoteSyncPath();
+  syncWorldYearMenu();
+}
+const germany2027Open = () => mode === "country" && activeCountryMap === "germany" && germanyYear === 2027;
 
 // ---------------------------------------------------------------------
 // Malta -- 2026 general election (30 May 2026, real and already decided:
@@ -28609,6 +28723,7 @@ window.remoteSyncLogicalPath = function () {
   // The world year is part of the logical view identity, so a mirrored display lands on the same year's shell.
   if (showingWorld) return worldYearPath();
   if (nationalShellActive()) return `/?country=${nationalShellActive()[0]}&year=${NATIONAL_SHELL_YEAR}`;
+  if (germany2027Open() && germanyView === "states") return `/?country=DEU&year=${NATIONAL_SHELL_YEAR}`;
   if (mode === "national" && !currentStateFips) return usElectionYear > 2026 ? usCyclePath(usElectionYear, currentNationalOfficeType) : `/?office=${currentNationalOfficeType}`;
   return null;
 };
@@ -38476,6 +38591,7 @@ if (skipWorldMap) {
         enterUnitedStates2027({ push: false, office: new URLSearchParams(window.location.search).get("view") === "SENATE_SPECIAL" ? "SENATE_SPECIAL" : US_2027_OFFICE });
       }
       else if (requestedCountry === "USA" && worldYear === 2028) enterUnitedStates2028({ push: false, office: new URLSearchParams(window.location.search).get("view") || US_2028_OFFICE });
+      else if (requestedCountry === "DEU" && worldYear === NATIONAL_SHELL_YEAR) enterGermany2027({ push: false });
       else if (requestedCountry && NATIONAL_SHELLS[requestedCountry] && worldYear === NATIONAL_SHELL_YEAR) enterNationalShell(requestedCountry, { push: false });
       else if (requestedCountry && enterByCode[requestedCountry] && worldCountryEntryAllowed(requestedCountry)) enterByCode[requestedCountry]();
       syncWorldYearMenu();
