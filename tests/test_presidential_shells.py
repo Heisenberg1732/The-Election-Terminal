@@ -80,10 +80,10 @@ def test_presidential_shell_is_wired_without_parliamentary_or_result_wording():
     assert "presidential-round-toggle" in html and "PRESIDENTIAL_MANIFEST" in html
 
 
-def test_south_sudan_is_a_2026_election_with_the_commission_date_and_no_invented_candidates():
+def test_south_sudan_is_a_2027_election_with_the_commission_date_and_no_invented_candidates():
     ss = EVENTS["southsudan"]
-    assert ss["worldYear"] == 2026 and ss["rounds"][0]["date"] == "2026-12-22" and ss["rounds"][1]["dateStatus"] == "if required"
+    assert ss["worldYear"] == 2027 and ss["rounds"][0]["date"] == "2027-02-11" and ss["rounds"][1]["dateStatus"] == "if required"
     cands = json.loads((DATA / "pres_southsudan_candidates.json").read_text(encoding="utf-8"))["candidates"]
     assert {c["name"] for c in cands} >= {"Salva Kiir", "Bol Gai Deng"} and all(c["status"] == "announced candidacy" for c in cands)    # the NEC has published no list
-    js = (ROOT / "app" / "static" / "js" / "map_app.js").read_text(encoding="utf-8")
-    assert "WORLD_2026_SHELLS[d.id]" in js
+    ballot = json.loads((ROOT / "ingestion" / "ballot_rosters_2027.json").read_text(encoding="utf-8"))["files"]["pres_southsudan_candidates.json"]
+    assert ballot["decisions"] == []                                   # announced names wait for the commission's list, as in every 2027 presidential race

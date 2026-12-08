@@ -1,5 +1,5 @@
 """Builds app/static/data/presidential_manifest.json: the source-backed manifest of the upcoming presidential elections added from the 2027 presidential plan
-(Burundi, Kyrgyzstan, Timor-Leste).
+(Burundi, Kyrgyzstan, Timor-Leste, South Sudan).
 
 Each event records country, event id, year, per-ROUND schedule with its date STATUS (a date is never invented; a runoff is only "if required"), poll hours where a
 source gives them, the verified-or-not election rules (threshold / denominator / authority), the timeline, geography (what the map's units really are and what they
@@ -94,11 +94,11 @@ def build() -> dict:
             status="schedule expected; candidates announced, none approved",
             sources=["https://en.wikipedia.org/wiki/2027_East_Timorese_presidential_election", "https://timor-leste.gov.tl/?lang=en&p=52291&print=1"]),
         event(
-            key="southsudan", iso3="SSD", country="South Sudan", flag="south-sudan.svg", title="Presidential Election", eventId="ss-2026-president",
-            office="President", termYears=5, timezone="Africa/Juba", clock="Juba", worldYear=2026,
+            key="southsudan", iso3="SSD", country="South Sudan", flag="south-sudan.svg", title="Presidential Election", eventId="ss-2027-president", retrieved="2026-12-07",
+            office="President", termYears=5, timezone="Africa/Juba", clock="Juba",
             rounds=[
-                dict(id="ROUND1", label="First Round", date="2026-12-22", dateStatus="confirmed", dateNote="scheduled December 22, 2026",
-                     note="Announced by the National Elections Commission on June 22, 2026, after the transitional period was extended to December 2026"),
+                dict(id="ROUND1", label="First Round", date="2027-02-11", dateStatus="confirmed", dateNote="scheduled February 11, 2027",
+                     note="Moved from December 22, 2026 by the National Elections Commission's revised timetable of November 14, 2026"),
                 dict(id="RUNOFF", label="Runoff", date=None, dateStatus="if required", dateNote="within 60 days, only if no candidate wins over half of valid votes",
                      note="Between the two candidates with the most votes (National Elections Act, as cited)"),
             ],
@@ -106,14 +106,14 @@ def build() -> dict:
             rules=dict(threshold="a candidate needs over half of the valid votes cast; otherwise a second round within 60 days between the top two",
                        denominator="valid votes cast",
                        authority="National Elections Commission (NEC)"),
-            timeline=["Election day: December 22, 2026", "Candidate nominations, campaign period and results dates: not yet published"],
+            timeline=["Candidate nominations: December 14–20, 2026", "Final candidate list: January 18–21, 2027", "Election day: February 11, 2027"],
             geography=dict(label="States", kind="State", electoral=False, source="geoBoundaries gbOpen SSD ADM1 (reference geometry)",
                            note="The 10 states are navigation units; the administrative areas of Abyei, Ruweng and Greater Pibor are not drawn separately, and no result geography is published."),
             resultSources=["NEC https://www.nec.gov.ss/ (results portal not verified)"],
             status="scheduled; the NEC has not published a candidate list",
-            sources=["https://www.eyeradio.org/nec-announces-december-22-as-south-sudans-general-election-date/",
-                     "https://www.sudanspost.com/nec-declares-december-22-2026-as-south-sudans-election-date/",
-                     "https://en.wikipedia.org/wiki/2026_South_Sudanese_general_election"]),
+            sources=["https://www.aa.com.tr/en/africa/south-sudan-s-long-awaited-elections-delayed-again-as-nec-sets-feb-11-2027-poll-date/4125040",
+                     "https://africa.dailynewsegypt.com/south-sudan-postpones-1st-general-election-to-february-2027/",
+                     "https://en.wikipedia.org/wiki/2027_South_Sudanese_general_election"]),
     ]
     return {"generated": RETRIEVED, "events": events}
 
