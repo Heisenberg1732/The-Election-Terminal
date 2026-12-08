@@ -4,10 +4,10 @@
 //
 // Heights: U.S. county maps use the states' registered-voter totals when every county has one, and U.S. town maps the Census population of each town; every other map
 // uses estimated residents (GHS-POP 2025, European Commission; app/static/data/population/, built by ingestion/build_map_population.py). One map never mixes them.
-// An area without a figure, and an inset showing votes from abroad, stays flat. The hover card of an area also states its figure.
+// An area without a figure, and an inset showing votes from abroad, stays flat.
 //
 // The flat map stays underneath, hidden. Hovering or clicking a pillar is passed to the flat map's own shape, so cards, selection and drill-down behave as they do
-// there; when the flat map then draws something else, the pillars follow.
+// there; when the flat map then draws something else, the pillars follow. The hover card is the flat map's own, word for word: nothing is added to it here (owner, 2026-12-07).
 //
 // Broadcast: the controller describes its view in two attributes of one element inside #map (data-scene: which shapes, their colour and height; data-camera) and
 // marks each shape it uses with data-p3d. A display receives both through the ordinary page mirroring and draws the same shapes with its own canvas (the canvas is
@@ -467,8 +467,8 @@
     document.querySelectorAll("#map-type-toggle button").forEach((b) => { const on = b.dataset.mapType === wanted; if (b.classList.contains("active") !== on) b.classList.toggle("active", on); });
     document.querySelectorAll("[data-swing-view]").forEach((b) => { const on = b.dataset.swingView === wanted; if (b.classList.contains("active") !== on) b.classList.toggle("active", on); });
   }
-  // The 3D Population Map stands where the Tree Map stood, and nowhere else: a U.S. state's own county, town, precinct and early-vote views (their renderers mark the areas
-  // data-population-view), the Swing Maps, and the country views whose Map Type switch style.css shows.
+  // Where it is offered: where the Tree Map stood, and the parliamentary maps that open into constituencies (owner, 2026-12-07). A U.S. state's own county, town, precinct and
+  // early-vote views (their renderers mark the areas data-population-view), the Swing Maps, and the country views whose Map Type switch style.css shows.
   function hadTreeMap() {
     const classes = layout()?.classList;
     if (!classes) return false;
@@ -1134,40 +1134,6 @@
     paint();
   }
 
-  const NO_RESULTS = /\bno (election )?results\b|\bno votes\b|\bresults? (are |is )?(not available|unavailable)\b/i;
-  // The flat map's hover card, once it has filled itself in, also says how many people the pillar stands for.
-  function addFigure(id) {
-    let card;
-    try { card = tooltip; } catch (_) { return; }
-    if (!card || card.style.display === "none" || !current) return;
-    const index = current.areas.findIndex((a) => a.id === id);
-    if (index < 0 || current.areas[index].abroad) return;
-    // Read tag by tag: textContent would run the name into the words ("FayetteNo results"), and the card would not be recognised.
-    const plain = card.innerHTML.replace(/<[^>]*>/g, " ").replace(/\s+/g, " ");
-    // An area with no election results shows its name and "No results" and nothing else -- no population figure, no estimated votes left (owner, 2026-12-06).
-    if (NO_RESULTS.test(plain) && !card.querySelector(".tooltip-candidate") && !card.querySelector(".p3d-none")) {
-      const heading = card.querySelector("strong, h4, .tooltip-name");
-      const name = (heading?.textContent || "").trim();
-      const bare = document.createElement("div");
-      bare.className = "p3d-none";
-      if (name) { const strong = document.createElement("strong"); strong.textContent = name; bare.append(strong, document.createElement("br")); }
-      bare.append("No results");
-      card.replaceChildren(bare);
-      return;
-    }
-    if (card.querySelector(".p3d-none")) return;
-    const value = current.values[index];
-    const words = current.kind === "voters" ? "registered voters" : current.kind === "towns" ? "population (Census)" : "estimated residents";
-    const text = value == null ? "No population figure for this area" : `${value.toLocaleString("en-US")} ${words}`;
-    let line = card.querySelector(".p3d-figure");
-    if (!line) {
-      line = document.createElement("div");
-      line.className = "tooltip-population p3d-figure";
-      card.appendChild(line);
-    }
-    if (line.textContent !== text) line.textContent = text;
-  }
-
   // Pointer events handed to the flat map's own shape, so that its card, selection and drill-down answer as they would there.
   let touched = null;                                 // the flat shape the pointer is "on"
   function send(element, type, at, bubbles = true) {
@@ -1181,7 +1147,7 @@
       touched = element;
       if (element) { send(element, "pointerover", at); send(element, "pointerenter", at, false); send(element, "mouseover", at); send(element, "mouseenter", at, false); }
     }
-    if (element) { send(element, "pointermove", at); send(element, "mousemove", at); addFigure(idOf(element)); }
+    if (element) { send(element, "pointermove", at); send(element, "mousemove", at); }
   }
   function leave(at = { clientX: 0, clientY: 0 }) {
     const element = touched;

@@ -7319,7 +7319,7 @@ function renderFranceCandidateList() {
     const rows = candidates.map(franceCandidateRowHtml).join("");
     el.innerHTML = `
       <h3>Nationwide Results</h3>
-      ${candidates.length ? `<div class="candidate-list-scroll">${rows}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
+      ${candidates.length ? `<div class="candidate-list-scroll">${rows}</div>` : ""}
       <div id="france-polling-block" class="country-polling-block"></div>
     `;
     loadCountryPollingBlock("france-polling-block", "/api/france/polling/round1", "/polls/france/round1", "Polling Average", (c) => colors[c.name] || NO_RESULT_COLOR);
@@ -7563,7 +7563,7 @@ function renderItalyCandidateList() {
     const colors = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p.color]));
     el.innerHTML = `
       <h3>Nationwide Results</h3>
-      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(italyPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
+      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(italyPartyRowHtml).join("")}</div>` : ""}
       <div id="italy-polling-block" class="country-polling-block"></div>
     `;
     loadCountryPollingBlock("italy-polling-block", "/api/italy/polling", "/polls/italy", "Polling Average", (c) => colors[c.name] || c.color || NO_RESULT_COLOR);
@@ -7764,7 +7764,7 @@ function renderPolandCandidateList() {
     const colors = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p.color]));
     el.innerHTML = `
       <h3>Nationwide Results</h3>
-      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(polandPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
+      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(polandPartyRowHtml).join("")}</div>` : ""}
       <div id="poland-polling-block" class="country-polling-block"></div>
     `;
     loadCountryPollingBlock("poland-polling-block", "/api/poland/polling", "/polls/poland", "Polling Average", (c) => colors[c.name] || c.color || NO_RESULT_COLOR);
@@ -7975,7 +7975,7 @@ function renderEstoniaCandidateList() {
     const colors = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p.color]));
     el.innerHTML = `
       <h3>Nationwide Results</h3>
-      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(estoniaPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
+      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(estoniaPartyRowHtml).join("")}</div>` : ""}
       <div id="estonia-polling-block" class="country-polling-block"></div>
     `;
     loadCountryPollingBlock("estonia-polling-block", "/api/estonia/polling", "/polls/estonia", "Polling Average", (c) => colors[c.name] || c.color || NO_RESULT_COLOR);
@@ -8175,7 +8175,7 @@ function renderSlovakiaCandidateList() {
     const colors = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p.color]));
     el.innerHTML = `
       <h3>Nationwide Results</h3>
-      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(slovakiaPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
+      ${polled.length ? `<div class="candidate-list-scroll">${polled.map(slovakiaPartyRowHtml).join("")}</div>` : ""}
       <div id="slovakia-polling-block" class="country-polling-block"></div>
     `;
     loadCountryPollingBlock("slovakia-polling-block", "/api/slovakia/polling", "/polls/slovakia", "Polling Average", (c) => colors[c.name] || c.color || NO_RESULT_COLOR);
@@ -8372,7 +8372,7 @@ function renderAndorraCandidateList() {
     const parties = partiesData.parties || [];
     el.innerHTML = `
       <h3>Nationwide Results</h3>
-      ${parties.length ? `<div class="candidate-list-scroll">${parties.map(andorraPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
+      ${parties.length ? `<div class="candidate-list-scroll">${parties.map(andorraPartyRowHtml).join("")}</div>` : ""}
     `;
   });
 }
@@ -8570,7 +8570,7 @@ function renderSloveniaCandidateList() {
     const candidates = data.candidates || [];
     el.innerHTML = `
       <h3>Nationwide Results</h3>
-      ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(sloveniaCandidateRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
+      ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(sloveniaCandidateRowHtml).join("")}</div>` : ""}
     `;
   });
 }
@@ -8769,7 +8769,7 @@ function renderMongoliaCandidateList() {
     const candidates = data.candidates || [];
     el.innerHTML = `
       <h3>Nationwide Results</h3>
-      ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(mongoliaCandidateRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
+      ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(mongoliaCandidateRowHtml).join("")}</div>` : ""}
     `;
   });
 }
@@ -8946,7 +8946,7 @@ function renderLegislativeSidebar(ev) {
   const el = document.getElementById("legislative-candidate-list");
   if (!el) return;
   if (ev.noParties) {
-    el.innerHTML = '<h3>Nationwide Results</h3><p class="hint">Official ballot not confirmed.</p>';
+    el.innerHTML = '<h3>Nationwide Results</h3>';
     return;
   }
   el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
@@ -8955,7 +8955,7 @@ function renderLegislativeSidebar(ev) {
     const parties = data.parties || [];
     el.innerHTML = `
       <h3>Nationwide Results</h3>
-      ${parties.length ? `<div class="candidate-list-scroll">${parties.map(legislativePartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
+      ${parties.length ? `<div class="candidate-list-scroll">${parties.map(legislativePartyRowHtml).join("")}</div>` : ""}
       ${countedBarHtml(0, `No votes counted yet — ${ev.dateNote}`)}
       ${ev.polls ? `<div id="legislative-polling-block" class="country-polling-block"></div>` : ""}
     `;
@@ -9146,7 +9146,7 @@ function renderPresidentialSidebar(ev) {
       <h3>Nationwide Results</h3>
       ${candidates.length
         ? `<div class="candidate-list-scroll">${candidates.map(presidentialCandidateRowHtml).join("")}</div>`
-        : `<p class="hint">Official ballot not confirmed.</p>`}
+        : ""}
       ${countedBarHtml(0, `No votes counted yet — ${presidentialDateNote(ev)}`)}
     `;
   });
@@ -9312,7 +9312,7 @@ function renderCombinedSidebar(ev) {
     const candidates = data.candidates || [];
     el.innerHTML = `
       <h3>Nationwide Results</h3>
-      ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(presidentialCandidateRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
+      ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(presidentialCandidateRowHtml).join("")}</div>` : ""}
       ${countedBarHtml(0, `No votes counted yet — ${office.dateNote}`)}
       <p class="hint">Overseas voters: ${office.overseas}</p>
       ${ev.polls ? `<div id="combined-polling-block" class="country-polling-block"></div>` : ""}
@@ -9962,7 +9962,7 @@ function renderSwitzerlandCandidateList() {
     const parties = partiesData.parties || [];
     el.innerHTML = `
       <h3>Nationwide Results</h3>
-      ${parties.length ? `<div class="candidate-list-scroll">${parties.map(switzerlandPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
+      ${parties.length ? `<div class="candidate-list-scroll">${parties.map(switzerlandPartyRowHtml).join("")}</div>` : ""}
     `;
   });
 }
@@ -10232,11 +10232,11 @@ function renderElsalvadorSidebar() {
       const g = elsalvadorDepartmentsGeojson;
       const total = g ? g.features.reduce((n, f) => n + (f.properties.seats || 0), 0) + ((g.overseas && g.overseas.seats) || 0) : null;
       body = `
-        ${polled.length ? `<div class="candidate-list-scroll">${polled.map(elsalvadorPartyRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}`;
+        ${polled.length ? `<div class="candidate-list-scroll">${polled.map(elsalvadorPartyRowHtml).join("")}</div>` : ""}`;
     } else {
       const candidates = candData.candidates || [];
       body = `
-        ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(elsalvadorCandidateRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}`;
+        ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(elsalvadorCandidateRowHtml).join("")}</div>` : ""}`;
     }
     el.innerHTML = `<h3>${title}</h3>${body}<div id="elsalvador-polling-block" class="country-polling-block"></div>`;
     loadCountryPollingBlock("elsalvador-polling-block", `/api/elsalvador/polling/${legislative ? "legislative" : "president"}`,
@@ -11030,7 +11030,7 @@ function renderSpainNationalSummary() {
     const rows = out ? out.parties.map((p) => spainPartyRowHtml(p, out.totalSeats)).join("") : "";
     el.innerHTML = `
       <h3>Nationwide Results</h3>
-      ${out ? `<div class="candidate-list-scroll">${rows}</div>` : '<p class="hint">Official ballot not confirmed.</p>'}
+      ${out ? `<div class="candidate-list-scroll">${rows}</div>` : ""}
       ${countedBarHtml(0, `No votes counted yet — Election Day: ${SPAIN_ELECTION_DATE}`)}
       <div id="spain-polling-block" class="country-polling-block"></div>
     `;
@@ -26182,7 +26182,7 @@ function renderBulgariaPresidentSidebar() {
     const colors = Object.fromEntries(candidates.map((c) => [c.name, c.color]));
     el.innerHTML = `
       <h3>Nationwide Results</h3>
-      ${candidates.length ? `<div class="candidate-list-scroll">${ranked.map((c) => bulgariaCandidateRowHtml(c, avg[c.name])).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
+      ${candidates.length ? `<div class="candidate-list-scroll">${ranked.map((c) => bulgariaCandidateRowHtml(c, avg[c.name])).join("")}</div>` : ""}
       <div id="bulgaria-polling-block" class="country-polling-block"></div>`;
     loadCountryPollingBlock("bulgaria-polling-block", "/api/bulgaria/polling/president", "/polls/bulgaria/president", "Polling Average",
       (c) => colors[c.name] || c.color || NO_RESULT_COLOR);

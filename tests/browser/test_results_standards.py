@@ -49,7 +49,7 @@ def test_future_lists_admit_only_reviewed_official_ballots(browser, readonly_ser
         page.wait_for_function('showingWorld && worldLayer.selectAll("path").size()>100')
         page.evaluate('enterFranceFromWorld()')
         expect(page.locator('#france-candidate-list > h3')).to_have_text('Nationwide Results')
-        expect(page.locator('#france-candidate-list')).to_contain_text('Official ballot not confirmed')
+        expect(page.locator('#france-candidate-list')).not_to_contain_text('Official ballot not confirmed')
         assert page.locator('#france-candidate-list .candidate-row').count() == 0
         page.evaluate('enterElsalvadorFromWorld()')
         expect(page.locator('#elsalvador-candidate-list > h3')).to_have_text('Nationwide Results')

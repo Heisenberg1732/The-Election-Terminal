@@ -237,7 +237,7 @@ function renderAngolaSummary() {
   }
   const rows = angolaBallotRowsHtml();
   el.innerHTML = `<h3>Nationwide Results</h3>${facts}`
-    + (rows ? `<p class="hint">${escapeHtmlAttr(angolaStatusText())}</p><div class="candidate-list-scroll">${rows}</div>` : `<p class="hint">Official ballot not confirmed.</p>`)
+    + (rows ? `<p class="hint">${escapeHtmlAttr(angolaStatusText())}</p><div class="candidate-list-scroll">${rows}</div>` : "")
     + countedBarHtml(0, `No votes counted yet — Election Day: ${escapeHtmlAttr(angolaDateText())}`);
 }
 
