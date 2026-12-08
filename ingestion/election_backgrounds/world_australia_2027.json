@@ -1,0 +1,17 @@
+{
+  "asOf": "2026-12-08",
+  "entries": {
+    "AUS-2027": {
+      "title": "Australia: New South Wales votes in 2027",
+      "summary": "New South Wales, the most populous state, is the one Australian state or territory holding a general election in 2027. Premier Chris Minns's Labor government goes to the polls on March 13 seeking a second four-year term.",
+      "wiki": ["2027 New South Wales state election", "New South Wales"],
+      "basis": "ingestion/australia_nsw_2027_parties.json"
+    },
+    "AUS-NSW-2027": {
+      "title": "New South Wales: Minns seeks a second term",
+      "summary": "Premier Chris Minns leads a Labor minority government into the March 13 election for all 93 seats of the Legislative Assembly. The Liberal–National Coalition under Kellie Sloane is the main challenger, with One Nation, the Greens, the Shooters, Fishers and Farmers and independents also in the race.",
+      "wiki": ["2027 New South Wales state election"],
+      "basis": "ingestion/australia_nsw_2027_parties.json"
+    }
+  }
+}

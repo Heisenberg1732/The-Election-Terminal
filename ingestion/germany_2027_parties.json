@@ -28,9 +28,9 @@
       {"party": "SPD", "leaders": ["Ulf Kämpfer"], "source": "https://www.spd-schleswig-holstein.de/"},
       {"party": "FDP", "leaders": ["Christopher Vogt"], "source": "https://newstime.joyn.de/themen/landtagswahlen/fdp-stellt-weichen-fuer2027-und-setzt-auf-neuen-aufbruch-kubicki-vogt-138497"},
       {"party": "SSW", "leaders": ["Christian Dirschauer"], "source": "https://bundestagswahl-2029.com/landtagswahlen/schleswig-holstein-2027/"},
-      {"party": "AfD", "leaders": [], "source": "https://taz.de/Landtagswahl-in-Schleswig-Holstein/!6230855/"},
+      {"party": "AfD", "leaders": ["Nicole Baer"], "source": "https://sueddeutsche.de/politik/landtagswahl-2027-nicole-baer-ist-afd-spitzenkandidatin-im-norden-dpa.urn-newsml-dpa-com-20090101-261121-930-31245"},
       {"party": "Linke", "leaders": ["Johanna Klitzschmüller", "Finn Luca Frey"], "source": "https://taz.de/Spitzenkandidatin-der-Nord-Linken/!6213024/"},
-      {"party": "BSW", "leaders": [], "source": "https://en.wikipedia.org/wiki/2027_Schleswig-Holstein_state_election"}
+      {"party": "BSW", "leaders": ["Simon Neubauer"], "source": "https://sh.bsw-vg.de/landesparteitag-gemeinsam-verantwortung-uebernehmen-und-zukunft-gestalten/"}
     ],
     "nordrhein_westfalen": [
       {"party": "CDU", "leaders": ["Hendrik Wüst"], "source": "https://www.ruhrnachrichten.de/service/landtagswahl-2027-nrw-termine-25-april-ablauf-wahlalter-stimmzettel-briefwahl-parteien-kandidaten-w1264888-2002277751/"},
@@ -39,7 +39,7 @@
       {"party": "FDP", "leaders": ["Henning Höne"], "source": "https://www.fdp.de/hoene-fuehrt-fdp-nrw-den-landtagswahlkampf"},
       {"party": "AfD", "leaders": ["Martin Vincentz"], "source": "https://afd.nrw/aktuelles/2026/07/listenkandidaten-der-afd-nrw-zur-landtagswahl-2027/"},
       {"party": "Linke", "leaders": ["Alexandra Mehdi", "Sebastian Merkens"], "source": "https://www.dielinke-nrw.de/start/aktuell/detail/news/landtagswahl-2027-die-linke-nrw-nominiert-alexandra-mehdi-und-sebastian-merkens-als-spitzenduo/"},
-      {"party": "BSW", "leaders": [], "source": "https://en.wikipedia.org/wiki/2027_North_Rhine-Westphalia_state_election"}
+      {"party": "BSW", "leaders": ["Oliver Kayser", "Neval Yildirim"], "source": "https://bsw-vg.nrw/bsw-nordrhein-westfalen-stellt-landesliste-auf-und-beschliesst-wahlprogramm"}
     ],
     "niedersachsen": [
       {"party": "SPD", "leaders": ["Olaf Lies"], "source": "https://de.wikipedia.org/wiki/Wahl_zum_20._Nieders%C3%A4chsischen_Landtag"},

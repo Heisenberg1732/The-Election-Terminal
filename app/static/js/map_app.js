@@ -6740,7 +6740,6 @@ function renderBrazilCandidateList(options = {}) {
     el.innerHTML = `
       <h3>Presidential Runoff — Round 2</h3>
       ${finalists.map(brazilCandidateRowHtml).join("")}
-      ${countedBarHtml(0, `No votes counted yet — Election Day: ${BRAZIL_ROUND2_DATE}`)}
       <div id="brazil-polling-block" class="country-polling-block"></div>
     `;
     loadBrazilRoundPolling();
@@ -7211,7 +7210,6 @@ function fetchFranceCandidates() {
 function franceDepartmentTooltipHtml(props) {
   return `
     <strong>${FRANCE_FLAG_HTML}${props.name}</strong> (${props.id})
-    <div class="tooltip-more">No votes cast yet — first round ${FRANCE_ELECTION_DATES.round1}</div>
   `;
 }
 
@@ -7221,8 +7219,6 @@ function showFranceDepartmentDetail(props) {
   el.innerHTML = `
     <h3>${props.name}</h3>
     <p class="hint">Department ${props.id}${props.overseas ? " (overseas)" : ""}.</p>
-    <p class="hint">No votes cast yet. First round: ${FRANCE_ELECTION_DATES.round1}; runoff (if needed): ${FRANCE_ELECTION_DATES.round2}.
-    Department results will appear here once published.</p>
   `;
 }
 
@@ -7425,7 +7421,7 @@ let italyConstituenciesGeojson = null;
 function italyConstituencyTooltipHtml(props) {
   return `
     <strong>${ITALY_FLAG_HTML}${props.name}</strong>
-    <div class="tooltip-more">Chamber constituency · No votes cast yet — ${ITALY_ELECTION_NOTE}</div>
+    <div class="tooltip-more">Chamber constituency</div>
   `;
 }
 
@@ -7440,8 +7436,6 @@ function showItalyConstituencyDetail(props) {
   el.innerHTML = `
     <h4>${props.name}</h4>
     <p class="hint">${props.region} &middot; Chamber single-member constituency &middot; population ${Number(props.population).toLocaleString()} (2011 census)</p>
-    <p class="hint">General Election &middot; ${ITALY_ELECTION_NOTE}</p>
-    <p class="hint">No votes cast yet</p>
   `;
 }
 
@@ -7545,8 +7539,6 @@ function italyPartyRowHtml(p) {
     // Leader with the party's abbreviation in parentheses (the shared parliamentary-election convention).
     label: p.leader ? `${p.leader} (${p.abbr})` : `${p.name} (${p.abbr})`,
     rightText: "",
-    note: p.leader ? p.name : "",
-    noteClass: " party-full-name",
     share: null,
   });
 }
@@ -7638,7 +7630,7 @@ let polandConstituenciesGeojson = null;
 function polandConstituencyTooltipHtml(props) {
   return `
     <strong>${POLAND_FLAG_HTML}${props.name}</strong>
-    <div class="tooltip-more">Sejm constituency · ${props.seats} seats · No votes cast yet — ${POLAND_ELECTION_NOTE}</div>
+    <div class="tooltip-more">Sejm constituency · ${props.seats} seats</div>
   `;
 }
 
@@ -7653,8 +7645,6 @@ function showPolandConstituencyDetail(props) {
   el.innerHTML = `
     <h4>${props.name}</h4>
     <p class="hint">${props.voivodeship} &middot; ${props.seats} seats</p>
-    <p class="hint">Parliamentary Election (Sejm &amp; Senate) &middot; ${POLAND_ELECTION_NOTE}</p>
-    <p class="hint">No votes cast yet</p>
   `;
 }
 
@@ -7839,7 +7829,7 @@ let estoniaConstituenciesGeojson = null;
 function estoniaConstituencyTooltipHtml(props) {
   return `
     <strong>${ESTONIA_FLAG_HTML}${props.name}</strong>
-    <div class="tooltip-more">${props.area} · ${props.seats} seats · No votes cast yet — ${ESTONIA_ELECTION_NOTE}</div>
+    <div class="tooltip-more">${props.area} · ${props.seats} seats</div>
   `;
 }
 
@@ -7854,7 +7844,6 @@ function showEstoniaConstituencyDetail(props) {
   el.innerHTML = `
     <h4>${props.name}</h4>
     <p class="hint">${props.area} &middot; ${props.seats} of the Riigikogu's 101 seats</p>
-    <p class="hint">No votes cast yet &middot; ${ESTONIA_ELECTION_NOTE}</p>
   `;
 }
 
@@ -8050,7 +8039,7 @@ let slovakiaConstituenciesGeojson = null;
 function slovakiaConstituencyTooltipHtml(props) {
   return `
     <strong>${SLOVAKIA_FLAG_HTML}${props.name}</strong>
-    <div class="tooltip-more">Region · 150 seats elected nationwide · No votes cast yet — ${SLOVAKIA_ELECTION_NOTE}</div>
+    <div class="tooltip-more">Region · 150 seats elected nationwide</div>
   `;
 }
 
@@ -8064,8 +8053,6 @@ function showSlovakiaConstituencyDetail(props) {
   if (!el) return;
   el.innerHTML = `
     <h4>${props.name}</h4>
-    <p class="hint">Parliamentary Election (National Council) &middot; ${SLOVAKIA_ELECTION_NOTE}</p>
-    <p class="hint">No votes cast yet</p>
   `;
 }
 
@@ -8250,7 +8237,7 @@ let andorraConstituenciesGeojson = null;
 function andorraConstituencyTooltipHtml(props) {
   return `
     <strong>${ANDORRA_FLAG_HTML}${props.name}</strong>
-    <div class="tooltip-more">Parish · ${props.seats} seats · No votes cast yet — ${ANDORRA_ELECTION_NOTE}</div>
+    <div class="tooltip-more">Parish · ${props.seats} seats</div>
   `;
 }
 
@@ -8265,8 +8252,6 @@ function showAndorraConstituencyDetail(props) {
   el.innerHTML = `
     <h4>${props.name} Parish</h4>
     <p class="hint">${props.seats} seats</p>
-    <p class="hint">General Council Election &middot; ${ANDORRA_ELECTION_NOTE}</p>
-    <p class="hint">No votes cast yet</p>
   `;
 }
 
@@ -8442,7 +8427,7 @@ let sloveniaConstituenciesGeojson = null;
 function sloveniaConstituencyTooltipHtml(props) {
   return `
     <strong>${SLOVENIA_FLAG_HTML}${props.name}</strong>
-    <div class="tooltip-more">Municipality · No votes cast yet — ${SLOVENIA_ELECTION_NOTE}</div>
+    <div class="tooltip-more">Municipality</div>
   `;
 }
 
@@ -8457,7 +8442,6 @@ function showSloveniaConstituencyDetail(props) {
   el.innerHTML = `
     <h3>${props.name}</h3>
     <p class="hint">Municipality ${props.id}.</p>
-    <p class="hint">No votes cast yet &middot; ${SLOVENIA_ELECTION_NOTE}</p>
   `;
 }
 
@@ -8641,7 +8625,7 @@ let mongoliaConstituenciesGeojson = null;
 function mongoliaConstituencyTooltipHtml(props) {
   return `
     <strong>${MONGOLIA_FLAG_HTML}${props.name}</strong>
-    <div class="tooltip-more">Aimag · No votes cast yet — ${MONGOLIA_ELECTION_NOTE}</div>
+    <div class="tooltip-more">Aimag</div>
   `;
 }
 
@@ -8656,7 +8640,6 @@ function showMongoliaConstituencyDetail(props) {
   el.innerHTML = `
     <h3>${props.name}</h3>
     <p class="hint">Aimag ${props.id}.</p>
-    <p class="hint">No votes cast yet &middot; ${MONGOLIA_ELECTION_NOTE}</p>
   `;
 }
 
@@ -8826,7 +8809,7 @@ registerWorldYearCountry(2027, "MNG", {
 // Finland). ONE generic shell driven by the source-backed manifest (app/static/data/legislative_manifest.json, built by
 // ingestion/build_legislative_manifest.py and injected as window.LEGISLATIVE_MANIFEST): each event says what is elected, its date STATUS (a date is
 // never invented), its seat TIERS and what the map's units really are. No votes exist yet, so every unit reads "no votes cast yet"; the right sidebar
-// follows the Japan/Denmark hierarchy (party rows `Leader (ABBR)` with portraits, the party's full name underneath, seats) but is headed
+// follows the Japan/Denmark hierarchy (party rows `Leader (ABBR)` with portraits, seats) but is headed
 // "Outgoing Parliament"/"Party Leaders" -- never "National Results" -- and carries a seat-component panel (every tier, contested vs. total membership).
 // Registered per event for its world year only (world_year.js); no presidential control, round or result exists in any of these views.
 // ---------------------------------------------------------------------
@@ -8848,23 +8831,12 @@ function legislativeUnitSeats(ev, props) {
   return ev.unitSeats && ev.unitSeats[props.name] != null ? ev.unitSeats[props.name] : null;
 }
 function legislativeUnitSeatsText(ev, props) {
-  if (ev.unitsColoured || ev.showMembers) return "";            // one member per riding: "1 seats" says nothing
   const n = legislativeUnitSeats(ev, props);
-  return n == null ? "" : `${n} ${ev.unitSeatsLabel || "seats"}`;
+  return n == null ? "" : `${n} ${ev.unitSeatsLabel || (n === 1 ? "seat" : "seats")}`;
 }
-function legislativeSittingMemberText(ev, props) {
-  if (!ev.unitsColoured && !ev.showMembers) return "";
-  if (props.members) return `Sitting ${props.members.length === 5 ? "MLAs" : "members"}: ${props.members.map((m) => `${m.name} (${m.party})`).join(", ")}`;
-  return props.incumbent ? `Sitting member: ${props.incumbent}${props.party && props.party !== "Non-partisan" ? ` (${props.party})` : ""}` : "Seat vacant";
-}
+// Nothing about the outgoing parliament is shown on a unit: who sits for it now says nothing about the election to come (owner, 2026-12-08).
 function legislativeUnitTooltipHtml(ev, props) {
-  if (props.members && ev.unitsColoured) {
-    // A multi-member constituency lists each sitting member on a line of its own.
-    return `<strong>${legislativeFlagHtml(ev)}${props.name}</strong><div class="tooltip-more">${props.kind} · ${props.members.length} sitting members</div>`
-      + props.members.map((m) => `<div class="tooltip-more">${m.name} (${m.party})</div>`).join("")
-      + `<div class="tooltip-more">No votes cast yet — ${ev.dateNote}</div>`;
-  }
-  const bits = [props.kind || ev.geography.kind, legislativeSittingMemberText(ev, props), legislativeUnitSeatsText(ev, props), `No votes cast yet — ${ev.dateNote}`].filter(Boolean);
+  const bits = [props.kind || ev.geography.kind, legislativeUnitSeatsText(ev, props)].filter(Boolean);
   return `<strong>${legislativeFlagHtml(ev)}${props.name}</strong><div class="tooltip-more">${bits.join(" · ")}</div>`;
 }
 
@@ -8876,8 +8848,6 @@ function showLegislativeUnitDetail(ev, props) {
   el.innerHTML = `
     <h3>${props.name}</h3>
     ${seats ? `<p class="hint">${seats}</p>` : ""}
-    ${legislativeSittingMemberText(ev, props) ? `<p class="hint">${legislativeSittingMemberText(ev, props)}</p>` : ""}
-    <p class="hint">No votes cast yet &middot; ${ev.dateNote}</p>
   `;
 }
 
@@ -8903,8 +8873,8 @@ function renderLegislativeUnits(ev, geojson) {
     .interrupt()
     .attr("opacity", 1)
     .attr("d", path)
-    // No votes anywhere yet: every unit is plainly "election upcoming" -- or, for a province, the party of its sitting member.
-    .attr("fill", (d) => (ev.unitsColoured ? (d.properties.color || NO_RESULT_COLOR) : STATUS_COLORS.UPCOMING))
+    // No votes anywhere yet: every unit is plainly "election upcoming".
+    .attr("fill", STATUS_COLORS.UPCOMING)
     .on("mousemove", (event, d) => {
       tooltip.style.display = "block";
       tooltip.style.left = `${event.pageX + 12}px`;
@@ -8918,7 +8888,7 @@ function renderLegislativeUnits(ev, geojson) {
   citiesLayer.style("display", "none");
 }
 
-// One party row, as japanPartyRowHtml/denmarkPartyNationalRowHtml lay it out: portrait(s), "Leader (ABBR)", the party's full name underneath, and the
+// One party row, as japanPartyRowHtml/denmarkPartyNationalRowHtml lay it out: portrait(s), "Leader (ABBR)" (never the party's full name underneath), and the
 // seats it holds in the OUTGOING parliament (null when the article gives none -- never zero).
 function legislativePartyRowHtml(p) {
   const color = p.color || NO_RESULT_COLOR;
@@ -8930,8 +8900,8 @@ function legislativePartyRowHtml(p) {
     photoHtml: partyLeaderPhotosHtml(p, color),
     label,
     rightText: "",
-    note: p.leader && p.abbr && p.abbr !== p.name ? `${p.name}${p.leaderNote ? ` · ${p.leaderNote}` : ""}` : "",     // without an abbreviation the label already carries the full name
-    noteClass: " party-full-name",     // part of the row's format: result_presentation.js keeps it
+    note: p.leaderNote || "",          // e.g. "interim leader"; the party's full name is not shown (owner, 2026-12-08)
+    noteClass: " leader-note",
     share: null,
   });
 }
@@ -8957,7 +8927,6 @@ function renderLegislativeSidebar(ev) {
     el.innerHTML = `
       <h3>Nationwide Results</h3>
       ${parties.length ? `<div class="candidate-list-scroll">${parties.map(legislativePartyRowHtml).join("")}</div>` : ""}
-      ${countedBarHtml(0, `No votes counted yet — ${ev.dateNote}`)}
       ${ev.polls ? `<div id="legislative-polling-block" class="country-polling-block"></div>` : ""}
     `;
     if (ev.polls) {
@@ -9066,21 +9035,18 @@ function presidentialDateNote(ev, id = "ROUND1") {
   return r ? r.dateNote : "date not yet set";
 }
 function presidentialUnitTooltipHtml(ev, props) {
-  const r = presidentialRoundOf(ev, presidentialRound);
   const local = props.nameLocal ? ` <span class="tooltip-more">${props.nameLocal}</span>` : "";
-  return `<strong>${presidentialFlagHtml(ev)}${props.name}</strong>${local}<div class="tooltip-more">${props.note || props.kind || ev.geography.kind} · No votes cast yet — ${r ? r.label : "First Round"} ${r ? r.dateNote : ""}</div>`;
+  return `<strong>${presidentialFlagHtml(ev)}${props.name}</strong>${local}<div class="tooltip-more">${props.note || props.kind || ev.geography.kind}</div>`;
 }
 
 // A click shows the region in the left panel (no zoomed view). Reference units say they are navigation units, not result geography.
 function showPresidentialUnitDetail(ev, props) {
   const el = document.getElementById("presidential-detail");
   if (!el) return;
-  const r = presidentialRoundOf(ev, presidentialRound);
   el.innerHTML = `
     <h3>${props.name}</h3>
     ${props.nameLocal ? `<p class="hint">${props.nameLocal}</p>` : ""}
     ${props.note ? `<p class="hint">${props.note}</p>` : ""}
-    <p class="hint">No votes cast yet &middot; ${r ? r.label + ": " + r.dateNote : ev.status}</p>
   `;
 }
 
@@ -9148,7 +9114,6 @@ function renderPresidentialSidebar(ev) {
       ${candidates.length
         ? `<div class="candidate-list-scroll">${candidates.map(presidentialCandidateRowHtml).join("")}</div>`
         : ""}
-      ${countedBarHtml(0, `No votes counted yet — ${presidentialDateNote(ev)}`)}
     `;
   });
 }
@@ -9254,14 +9219,13 @@ function combinedFlagHtml(ev) {
   return `<img src="/static/images/flags/${ev.flag}" alt="" class="tooltip-flag-icon">`;
 }
 function combinedUnitTooltipHtml(ev, props) {
-  return `<strong>${combinedFlagHtml(ev)}${props.name}</strong><div class="tooltip-more">${props.kind || ev.geography.kind} · No votes cast yet — ${combinedDateNote(ev)}</div>`;
+  return `<strong>${combinedFlagHtml(ev)}${props.name}</strong><div class="tooltip-more">${props.kind || ev.geography.kind}</div>`;
 }
 function showCombinedUnitDetail(ev, props) {
   const el = document.getElementById("combined-detail");
   if (!el) return;
   el.innerHTML = `
     <h3>${props.name}</h3>
-    <p class="hint">No votes cast yet &middot; ${combinedDateNote(ev)}</p>
   `;
 }
 
@@ -9314,7 +9278,6 @@ function renderCombinedSidebar(ev) {
     el.innerHTML = `
       <h3>Nationwide Results</h3>
       ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(presidentialCandidateRowHtml).join("")}</div>` : ""}
-      ${countedBarHtml(0, `No votes counted yet — ${office.dateNote}`)}
       <p class="hint">Overseas voters: ${office.overseas}</p>
       ${ev.polls ? `<div id="combined-polling-block" class="country-polling-block"></div>` : ""}
     `;
@@ -9437,7 +9400,6 @@ let nationalShellGeojson = null;
 const NATIONAL_SHELLS = {
   CAN: { key: "shell2027can", name: "Canada", flag: "canada.svg", unit: "Province or territory", pathClass: "canada-province-path", hasData: (d) => !!canada2027EventFor(d.id), hasDataClass: "canada-province-has-data", ticker: "canada", load: () => fetchCanadaProvincesGeojson() },
   GBR: { key: "shell2027gbr", name: "United Kingdom", flag: "uk.svg", unit: "Country", pathClass: "uk-country-silhouette", ticker: "uk", load: () => fetchWorldDetailedGeojson().then((g) => ({ type: "FeatureCollection", features: g.features.filter((f) => f.id === "GBR").map((f) => ({ ...f, properties: { ...(f.properties || {}), name: "United Kingdom" } })) })) },
-  AUS: { key: "shell2027aus", name: "Australia", flag: "australia.svg", unit: "State or territory", pathClass: "australia-state-path", ticker: "australia", load: () => fetchAustraliaStatesGeojson() },
 };
 
 // [iso3, shell] of the national shell on screen, else null.
@@ -9695,7 +9657,7 @@ function nationalYearView() {
   const cls = (c) => appLayout.classList.contains(c);
   if (activeCountryMap === "canada" && canadaView === "provinces" && !cls("canada-province-selected")) return { iso: "CAN", year: 2026 };
   if (activeCountryMap === "germany" && germanyView === "states") return { iso: "DEU", year: germanyYear };
-  if (activeCountryMap === "australia" && australiaView === "states") return { iso: "AUS", year: 2026 };
+  if (activeCountryMap === "australia" && australiaView === "states") return { iso: "AUS", year: australiaYear };
   if (activeCountryMap === "uk" && ukView === "constituencies" && !currentUkConstituencyId
       && !cls("uk-byelection-selected") && !cls("scotland-election-selected") && !cls("senedd-election-selected")) return { iso: "GBR", year: 2026 };
   return null;
@@ -9736,6 +9698,17 @@ function switchNationalYear(year) {
     syncWorldYearMenu();
     return;
   }
+  if (view.iso === "AUS") {
+    // Australia likewise: the 2026 state elections and New South Wales's 2027 election are both real maps.
+    backToWorldMap();
+    if (year === NATIONAL_SHELL_YEAR) { enterAustralia2027(); return; }
+    worldYear = BASE_WORLD_YEAR;
+    window.history.pushState({ worldYear: BASE_WORLD_YEAR }, "", worldYearPath(BASE_WORLD_YEAR));
+    enterAustraliaFromWorld();
+    if (window.broadcastRemoteSyncPath) window.broadcastRemoteSyncPath();
+    syncWorldYearMenu();
+    return;
+  }
   if (year === NATIONAL_SHELL_YEAR) {
     worldYear = NATIONAL_SHELL_YEAR;
     backToWorldMap();                                   // the central cleanup of the 2026 country view and its layers
@@ -9765,6 +9738,13 @@ window.addEventListener("popstate", () => {
     if (typeof worldYearApply === "function") worldYearApply();
   } else if (!active && showingWorld && iso === "DEU" && year === NATIONAL_SHELL_YEAR) {
     enterGermany2027({ push: false });
+  } else if (australia2027Open() && !(iso === "AUS" && year === NATIONAL_SHELL_YEAR)) {
+    backToWorldMap();
+    if (!showingWorld) backToWorldMap();                // from inside New South Wales the first step only returns to the state map
+    worldYear = worldYearFromLocation().year;
+    if (typeof worldYearApply === "function") worldYearApply();
+  } else if (!active && showingWorld && iso === "AUS" && year === NATIONAL_SHELL_YEAR) {
+    enterAustralia2027({ push: false });
   } else if (active && !(iso === active[0] && year === NATIONAL_SHELL_YEAR)) {
     backToWorldMap();
     worldYear = worldYearFromLocation().year;
@@ -9786,6 +9766,13 @@ Object.entries(NATIONAL_SHELLS).forEach(([iso3, shell]) => {
       return `<strong>${nationalShellFlagHtml(shell)}${shell.name}</strong>${lines.map((l) => `<div class="tooltip-more">${l}</div>`).join("")}`;
     },
   });
+});
+// Australia: New South Wales's state election, on the same map as 2026's.
+registerWorldYearCountry(NATIONAL_SHELL_YEAR, "AUS", {
+  shell: true,                                       // Australia keeps its 2026 map as well
+  color: STATUS_COLORS.UPCOMING,
+  enter: () => enterAustralia2027(),
+  tooltipHtml: () => `<strong>${AUSTRALIA_FLAG_HTML}Australia</strong><div class="tooltip-more">New South Wales — ${formatRaceDate(AUSTRALIA_STATE_ELECTION_DATES_2027.NSW)}</div>`,
 });
 // Germany: five state elections, on the same map as 2026.
 registerWorldYearCountry(NATIONAL_SHELL_YEAR, "DEU", {
@@ -9828,7 +9815,7 @@ let switzerlandConstituenciesGeojson = null;
 function switzerlandConstituencyTooltipHtml(props) {
   return `
     <strong>${SWITZERLAND_FLAG_HTML}${props.name}</strong>
-    <div class="tooltip-more">Canton · ${props.seats} National Council seats · ${props.councilOfStates} Council of States · No votes cast yet — ${SWITZERLAND_ELECTION_NOTE}</div>
+    <div class="tooltip-more">Canton · ${props.seats} National Council seats · ${props.councilOfStates} Council of States</div>
   `;
 }
 
@@ -9854,13 +9841,11 @@ function showSwitzerlandConstituencyDetail(props, municipalityName = null) {
   const el = document.getElementById("switzerland-constituency-detail");
   if (!el) return;
   const municipality = municipalityName
-    ? `<h5 class="subdivision-heading">${municipalityName}</h5><p class="hint">Municipality of ${props.name} &middot; no votes cast yet &mdash; ${SWITZERLAND_ELECTION_NOTE}</p>`
+    ? `<h5 class="subdivision-heading">${municipalityName}</h5><p class="hint">Municipality of ${props.name}</p>`
     : "";
   el.innerHTML = `
     <h4>${props.name} Canton</h4>
     <p class="hint">${props.seats} National Council seats &middot; ${props.councilOfStates} Council of States</p>
-    <p class="hint">Federal Election &middot; ${SWITZERLAND_ELECTION_NOTE}</p>
-    <p class="hint">No votes cast yet</p>
     ${municipality}
   `;
 }
@@ -9907,7 +9892,7 @@ function renderSwitzerlandConstituencyDetail(constituencyId) {
           tooltip.style.display = "block";
           tooltip.style.left = `${event.pageX + 12}px`;
           tooltip.style.top = `${event.pageY + 12}px`;
-          tooltip.innerHTML = `<strong>${d.properties.name}</strong><div class="tooltip-more">Municipality · No votes cast yet — ${SWITZERLAND_ELECTION_NOTE}</div>`;
+          tooltip.innerHTML = `<strong>${d.properties.name}</strong><div class="tooltip-more">Municipality</div>`;
         })
         .on("mouseleave", () => { tooltip.style.display = "none"; })
         .on("click", (event, d) => showSwitzerlandConstituencyDetail(feature.properties, d.properties.name));
@@ -10070,9 +10055,7 @@ function elsalvadorSeatsText(props) {
 }
 
 function elsalvadorTooltipHtml(props) {
-  const line = elsalvadorOffice === "LEGISLATIVE"
-    ? `${elsalvadorSeatsText(props)} · No votes cast yet — ${ELSALVADOR_ELECTION_DATE}`
-    : `Presidential election — no votes cast yet — ${ELSALVADOR_ELECTION_DATE}`;
+  const line = elsalvadorOffice === "LEGISLATIVE" ? elsalvadorSeatsText(props) : "Presidential election";
   return `<strong>${ELSALVADOR_FLAG_HTML}${props.name}</strong><div class="tooltip-more">${line}</div>`;
 }
 
@@ -10083,8 +10066,6 @@ function showElsalvadorDepartmentDetail(props) {
   el.innerHTML = `
     <h4>${props.name}</h4>
     <p class="hint">${props.overseas ? "Salvadorans abroad (new for 2027)" : "Department"}${legislative ? ` &middot; ${elsalvadorSeatsText(props)} (D'Hondt)` : ""}</p>
-    <p class="hint">${legislative ? "Legislative Assembly" : "Presidential"} election &middot; ${ELSALVADOR_ELECTION_DATE}</p>
-    <p class="hint">No votes cast yet. Results will appear here once published.</p>
   `;
 }
 
@@ -10229,8 +10210,6 @@ function elsalvadorPartyRowHtml(p) {
     // UK convention: the leader with the party's abbreviation in parentheses (the party's full name when no leader is known).
     label: p.leader ? `${p.leader} (${p.abbr})` : `${p.name} (${p.abbr})`,
     rightText: "",
-    note: p.leader ? p.name : "",
-    noteClass: " party-full-name",
     share: null,
   });
 }
@@ -10622,7 +10601,7 @@ function worldSpainTooltipHtml() {
 
 function spainProvinceTooltipHtml(props) {
   const live = spainLiveTooltip(props, false); if (live) return live;
-  return `<strong>${props.name}</strong><br>No results yet — Election Day: ${SPAIN_ELECTION_DATE}.`;
+  return `<strong>${props.name}</strong>`;
 }
 
 // Same honest "no data" fallback as showBrazilStateDetail -- every one
@@ -10636,7 +10615,6 @@ function showSpainProvinceDetail(props) {
   if (!el) return;
   el.innerHTML = `
     <h4>${props.name}</h4>
-    <p class="hint">No results yet — Election Day: ${SPAIN_ELECTION_DATE}.</p>
   `;
 }
 
@@ -10812,7 +10790,7 @@ function spainCandidacyRowHtml(c) {
 
 function spainSenateTooltipHtml(props) {
   const live = spainLiveTooltip(props, true); if (live) return live;
-  return `<strong>${props.name}</strong><br>${props.seats} senator${props.seats === 1 ? "" : "s"}<br>No results yet — Election Day: ${SPAIN_ELECTION_DATE}`;
+  return `<strong>${props.name}</strong><br>${props.seats} senator${props.seats === 1 ? "" : "s"}`;
 }
 
 function showSpainSenateDetail(props) {
@@ -10823,7 +10801,6 @@ function showSpainSenateDetail(props) {
   el.innerHTML = `
     <h4>${props.name}</h4>
     <p class="hint">${props.seats} senator${props.seats === 1 ? "" : "s"} elected. Each voter marks up to ${marks} name${marks === 1 ? "" : "s"}; the ${props.seats === 1 ? "candidate" : props.seats + " candidates"} with the most votes win.</p>
-    <p class="hint">No results yet — Election Day: ${SPAIN_ELECTION_DATE}.</p>
   `;
 }
 
@@ -10934,7 +10911,7 @@ function fetchSpainMunicipalities(provinceCode) {
 
 function spainMunicipalityTooltipHtml(props) {
   const pop = props.population != null ? `<br>Population ${props.population.toLocaleString("en-US")}` : "";
-  return `<strong>${props.name}</strong>${pop}<br>No results yet — Election Day: ${SPAIN_ELECTION_DATE}`;
+  return `<strong>${props.name}</strong>${pop}`;
 }
 
 function showSpainMunicipalityDetail(props) {
@@ -10943,7 +10920,6 @@ function showSpainMunicipalityDetail(props) {
   el.innerHTML = `
     <h4>${props.name}</h4>
     ${props.population != null ? `<p class="hint">Population ${props.population.toLocaleString("en-US")}</p>` : ""}
-    <p class="hint">No results yet — Election Day: ${SPAIN_ELECTION_DATE}.</p>
   `;
 }
 
@@ -11038,7 +11014,6 @@ function renderSpainNationalSummary() {
         <h3>Senate — Parties and Alliances</h3>
         ${rows ? `<div class="candidate-list-scroll">${rows}</div>` : '<p class="hint">Candidacies unavailable.</p>'}
         <p class="hint">209 senators are directly elected in 60 constituencies: 4 per mainland province, 3 each for Mallorca, Gran Canaria and Tenerife, 2 each for Ceuta and Melilla, and 1 for every other island.</p>
-        ${countedBarHtml(0, `No votes counted yet — Election Day: ${SPAIN_ELECTION_DATE}`)}
       `;
     };
     draw();
@@ -11057,7 +11032,6 @@ function renderSpainNationalSummary() {
     el.innerHTML = `
       <h3>Nationwide Results</h3>
       ${out ? `<div class="candidate-list-scroll">${rows}</div>` : ""}
-      ${countedBarHtml(0, `No votes counted yet — Election Day: ${SPAIN_ELECTION_DATE}`)}
       <div id="spain-polling-block" class="country-polling-block"></div>
     `;
     loadCountryPollingBlock("spain-polling-block", "/api/spain/polling", "/polls/spain", "Polling Average", (c) => c.color || NO_RESULT_COLOR);
@@ -12581,7 +12555,7 @@ function serbiaSummaryRows(lists, nat, live) {
 }
 
 function serbiaSummaryCounted(nat, live) {
-  return live ? serbiaReportingHtml(nat) : countedBarHtml(0, "No votes counted yet");
+  return live ? serbiaReportingHtml(nat) : "";
 }
 
 // Before the count: who is on the ballot -- only the candidates the commission has proclaimed (owner, 2026-12-06); announced runs are not listed.
@@ -12731,9 +12705,16 @@ document.querySelectorAll("#serbia-office-toggle button").forEach((btn) => {
 // ---------------------------------------------------------------------
 
 const AUSTRALIA_FLAG_HTML = `<img src="/static/images/flags/australia.svg" alt="" class="tooltip-flag-icon">`;
-const AUSTRALIA_ELECTION_STATES = ["SA", "VIC"];
-const AUSTRALIA_STATE_NAMES = { SA: "South Australia", VIC: "Victoria" };
-const AUSTRALIA_STATE_FLAGS = { SA: "/static/images/flags/australia_states/south_australia.svg", VIC: "/static/images/flags/australia_states/victoria.svg" };
+// One set of renderers for both years: `australiaYear` says which state elections the map is showing.
+const AUSTRALIA_STATES_BY_YEAR = { 2026: ["SA", "VIC"], 2027: ["NSW"] };
+const AUSTRALIA_STATE_NAMES = { NSW: "New South Wales", SA: "South Australia", VIC: "Victoria" };
+const AUSTRALIA_STATE_FLAGS = { NSW: "/static/images/flags/australia_states/new_south_wales.svg", SA: "/static/images/flags/australia_states/south_australia.svg", VIC: "/static/images/flags/australia_states/victoria.svg" };
+let australiaYear = 2026;
+// The election calendar reads this list too.
+const AUSTRALIA_STATE_ELECTION_DATES_2027 = {
+  NSW: "2027-03-13",
+};
+const australiaElectionStates = () => AUSTRALIA_STATES_BY_YEAR[australiaYear];
 
 // The topbar label: Australia's flag and name on the state map; once a state's election
 // is open, that state's flag and the election's name ("2026 Victoria Legislative Assembly Election").
@@ -12744,14 +12725,17 @@ function setAustraliaTopbarLabel(code) {
   if (code && australiaElectionCache[code]) {
     img.src = AUSTRALIA_STATE_FLAGS[code];
     img.alt = `Flag of ${AUSTRALIA_STATE_NAMES[code]}`;
-    text.textContent = `${ELECTION_YEAR} ${AUSTRALIA_STATE_NAMES[code]} ${australiaElectionCache[code].results.election.chamber} Election`;
+    text.textContent = `${australiaYear} ${AUSTRALIA_STATE_NAMES[code]} ${australiaElectionCache[code].results.election.chamber} Election`;
   } else {
     img.src = "/static/images/flags/australia.svg";
     img.alt = "";
     text.textContent = "Australia";
   }
+  // the selected district's name stands in for this label (see the observer at the end of this file); this is what it goes back to
+  australiaTopbarLabelEl.dataset.countryName = text.textContent;
 }
 const AUSTRALIA_FILES = {
+  NSW: { results: "australia_nsw_election_results.json", districts: "australia_nsw_districts.geojson" },
   SA: { results: "australia_sa_election_results.json", districts: "australia_sa_districts.geojson" },
   VIC: { results: "australia_vic_election_results.json", districts: "australia_vic_districts.geojson" },
 };
@@ -12760,7 +12744,7 @@ const australiaElectionCache = {}; // code -> { results, geojson }
 const australiaResultsPending = {};
 const australiaResultsChecked = {};
 let australiaView = "states"; // "states" | "election"
-let australiaCode = null; // "SA" | "VIC" while australiaView === "election"
+let australiaCode = null; // "NSW" | "SA" | "VIC" while australiaView === "election"
 let australiaDistrictId = null;
 
 function fetchAustraliaStatesGeojson() {
@@ -12798,7 +12782,7 @@ function fetchAustraliaElection(code, force = false) {
   });
 }
 // loaded up front so the world map can show Australia's status colour
-AUSTRALIA_ELECTION_STATES.forEach((c) => fetchAustraliaResults(c).catch(() => {}));
+AUSTRALIA_STATES_BY_YEAR[2026].forEach((c) => fetchAustraliaResults(c).catch(() => {}));
 function australiaCurrent() {
   return australiaCode ? australiaElectionCache[australiaCode] || null : null;
 }
@@ -12816,7 +12800,7 @@ function refreshAustraliaLive(code = "VIC") {
   }).catch(() => {}); // keep the last good view during a transient failure
 }
 setInterval(() => {
-  if (!document.hidden && mode === "country" && activeCountryMap === "australia") refreshAustraliaLive();
+  if (!document.hidden && mode === "country" && activeCountryMap === "australia") refreshAustraliaLive(australiaYear === 2027 ? "NSW" : "VIC");
 }, 60000);
 
 // Same status colours as the rest of the map: green once an election's results are
@@ -12830,7 +12814,7 @@ function ausStateStatusColor(code) {
   return ausIsLive(cur.results) ? MIXED_STATUS_WORLD_MAP_COLOR : STATUS_COLORS.UPCOMING;
 }
 function australiaWorldMapColor() {
-  const done = AUSTRALIA_ELECTION_STATES.map((c) => {
+  const done = AUSTRALIA_STATES_BY_YEAR[2026].map((c) => {
     const res = australiaElectionCache[c]?.results;
     return res && (res.election.final || (worldYear === 2026 && ausIsLive(res)));
   });
@@ -12925,6 +12909,8 @@ function ausPollCloseInstant(election) {
 function ausPollCloseEt(election) {
   return ausPollCloseInstant(election).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
 }
+// Votes can only be in, or missing, once polls have closed; before that a district or the summary says nothing about the count.
+const ausPollsClosed = (res) => ausIsLive(res) || res.election.final || Date.now() >= ausPollCloseInstant(res.election).getTime();
 function ausStatusText(res) {
   const e = res.election;
   if (e.final) return `Final results — ${formatRaceDate(e.date)}`;
@@ -12935,11 +12921,11 @@ function ausStatusText(res) {
 function australiaStateTooltip(props) {
   const code = props.id;
   const head = `<strong>${props.name}</strong>`;
-  if (!AUSTRALIA_ELECTION_STATES.includes(code)) return head;
+  if (!australiaElectionStates().includes(code)) return head;
   const cur = australiaElectionCache[code];
   if (!cur) return `${head}<div class="tooltip-more">State election</div><div class="tooltip-more">Click to explore</div>`;
   const e = cur.results.election;
-  const status = e.final ? "Final results" : ausIsLive(cur.results) ? "Votes being counted" : ausStatusText(cur.results);
+  const status = e.final ? "Final results" : ausIsLive(cur.results) ? "Votes being counted" : ausPollsClosed(cur.results) ? "Awaiting results" : formatRaceDate(e.date);
   return `${head}<div class="tooltip-more">${e.name} — ${status}</div><div class="tooltip-more">Click to explore</div>`;
 }
 
@@ -12993,6 +12979,7 @@ function australiaDistrictTooltip(props) {
     return `${head}<div class="tooltip-more">First preferences — ${state}</div>${rows}${more}${fin}${ausCountProgressHtml(res, props.id, true)}`;
   }
   const prev = ausPrevious(res, props.id);
+  if (!ausPollsClosed(res)) return head;
   const status = ausIsLive(res) ? "No votes counted here yet" : ausStatusText(res);
   const line = prev ? `<div class="tooltip-more">${prev.election}: ${prev.winner.name} (${partyShortLabel(prev.winner.party)})</div>` : "";
   return `${head}<div class="tooltip-candidate">${status}</div>${line}${ausCountProgressHtml(res, props.id, true)}`;
@@ -13010,7 +12997,7 @@ function showAustraliaDistrictDetail(id) {
   const d = ausLive(res, id);
   const src = `<a href="${res.election.source}" target="_blank" rel="noopener">${res.election.sourceName}</a>`;
   if (!d) {
-    el.innerHTML = `<h4>${name}</h4><p class="hint">No votes counted yet</p>${ausCountProgressHtml(res, id)}`;
+    el.innerHTML = `<h4>${name}</h4>${ausPollsClosed(res) ? '<p class="hint">No votes counted yet</p>' : ""}${ausCountProgressHtml(res, id)}`;
     return;
   }
   if (australiaCode === "VIC") {
@@ -13096,13 +13083,15 @@ function renderAustraliaSidebar() {
     seats: hasResults && seatCounts ? seatCounts[id] || 0 : null,
     votes: firstPrefs.get(id)?.votes ?? null,
     pct: firstPrefs.get(id)?.pct ?? null,
-  })).filter(p => !hasResults || (p.votes || 0) > 0 || (p.seats || 0) > 0 || seatChanges?.get(p.id)).sort((a, b) =>
+  })).filter(p => !hasResults || (p.votes || 0) > 0 || (p.seats || 0) > 0 || seatChanges?.get(p.id));
+  // With no result and no earlier one to rank by (New South Wales), the parties keep the order their file lists them in.
+  if (hasResults || res.previous) parties.sort((a, b) =>
     (b.seats ?? previousSeats[b.id] ?? 0) - (a.seats ?? previousSeats[a.id] ?? 0) || (b.votes || 0) - (a.votes || 0)
     || a.name.localeCompare(b.name));
   const ownProjection = australiaCode === "VIC" ? res.nationalProjection : null;
   const largest = ownProjection?.largestParty ? parties.find(p=>p.id===ownProjection.largestParty) : e.final ? parliamentLargestParty(parties) : null;
   const rows = parties.map((party) => {
-    if (!hasResults) return legislativePartyRowHtml({ ...party, abbr: party.id });
+    if (!hasResults) return legislativePartyRowHtml({ ...party, abbr: party.abbr ?? party.id });
     const color = party.color || NO_RESULT_COLOR;
     const rgb = hexToRgb(color);
     const isLargest = party === largest;
@@ -13129,10 +13118,21 @@ function renderAustraliaSidebar() {
   const status = hasResults
     ? (ausCountProgressHtml(res) || (australiaCode === "VIC" ? "" : parliamentStatusLineHtml({ status: e.final ? "FINAL" : e.status, pctReporting: e.pctReporting })))
       + (australiaCode === "VIC" ? "" : !e.final && Number.isInteger(e.declaredSeats) ? `<div class="reporting">${e.declaredSeats} of ${e.seats} seats declared</div>` : "")
-    : countedBarHtml(0, `0% counted &middot; ${formatRaceDate(e.date)}`);
+    : ausPollsClosed(res) ? countedBarHtml(0, `0% counted &middot; ${formatRaceDate(e.date)}`) : "";
   el.innerHTML = `<h3>${heading}</h3>${ownStatus}<div class="candidate-list-scroll">${rows}</div>${status}`;
 }
 
+
+// Lord Howe Island (part of a New South Wales district) lies 600 km out to sea: it is drawn, but the state is not shrunk to make room for it.
+const australiaFitShapes = new WeakMap();
+function withoutRemoteIslands(collection) {
+  if (!australiaFitShapes.has(collection)) {
+    const near = (polygon) => polygon[0][0][0] < 155;
+    australiaFitShapes.set(collection, { type: "FeatureCollection", features: collection.features.map((f) => (
+      f.geometry.type !== "MultiPolygon" || f.geometry.coordinates.every(near) ? f : { ...f, geometry: { type: "MultiPolygon", coordinates: f.geometry.coordinates.filter(near) } })) });
+  }
+  return australiaFitShapes.get(collection);
+}
 
 function renderAustralia() {
   if (!australiaStatesGeojson) return;
@@ -13147,7 +13147,7 @@ function renderAustralia() {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   const mainland = { type: "FeatureCollection", features: australiaStatesGeojson.features.filter((f) => !f.properties.offshore) };
   const cur = election ? australiaCurrent() : null;
-  const fit = cur ? cur.geojson : mainland;
+  const fit = cur ? withoutRemoteIslands(cur.geojson) : mainland;
   const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], fit);
   const path = d3.geoPath(projection);
   const features = cur ? cur.geojson.features : mainland.features;
@@ -13157,10 +13157,10 @@ function renderAustralia() {
   paths.enter().append("path").attr("class", cls).merge(paths)
     .interrupt()
     .attr("d", path)
-    .attr("fill", (d) => (cur ? ausDistrictColor(d.properties) : AUSTRALIA_ELECTION_STATES.includes(d.properties.id) ? ausStateStatusColor(d.properties.id) : NO_RESULT_COLOR))
+    .attr("fill", (d) => (cur ? ausDistrictColor(d.properties) : australiaElectionStates().includes(d.properties.id) ? ausStateStatusColor(d.properties.id) : NO_RESULT_COLOR))
     .attr("opacity", 1)
     .classed("selected", (d) => Boolean(cur) && d.id === australiaDistrictId)
-    .classed("australia-clickable", (d) => !cur && AUSTRALIA_ELECTION_STATES.includes(d.properties.id))
+    .classed("australia-clickable", (d) => !cur && australiaElectionStates().includes(d.properties.id))
     .on("mousemove", (event, d) => {
       tooltip.style.display = "block";
       tooltip.style.left = `${event.pageX + 12}px`;
@@ -13172,7 +13172,7 @@ function renderAustralia() {
     })
     .on("click", (event, d) => {
       if (cur) showAustraliaDistrictDetail(d.id);
-      else if (AUSTRALIA_ELECTION_STATES.includes(d.properties.id)) enterAustraliaElection(d.properties.id);
+      else if (australiaElectionStates().includes(d.properties.id)) enterAustraliaElection(d.properties.id);
     });
   paths.exit().remove();
   lastCountyFeatures = [];
@@ -13195,7 +13195,7 @@ function enterAustraliaElection(code) {
     setBackButtonLabel("Australia");
     updateBackToWorldBtnVisibility();
     setAustraliaTopbarLabel(code);
-    document.title = `2026 Midterms — Australia — ${AUSTRALIA_STATE_NAMES[code]}`;
+    document.title = australiaYear === 2027 ? `Australia — ${AUSTRALIA_STATE_NAMES[code]}` : `2026 Midterms — Australia — ${AUSTRALIA_STATE_NAMES[code]}`;
     const toggle = document.getElementById("australia-office-toggle");
     if (toggle) toggle.innerHTML = `<button class="active" type="button">${australiaCurrent().results.election.chamber}</button>`;
     const detailEl = document.getElementById("australia-region-detail");
@@ -13216,13 +13216,14 @@ function backToAustraliaStates() {
   setBackButtonLabel("World Map");
   updateBackToWorldBtnVisibility();
   setAustraliaTopbarLabel(null);
-  document.title = "2026 Midterms — Australia";
+  document.title = australiaYear === 2027 ? "Australia" : "2026 Midterms — Australia";
   const detailEl = document.getElementById("australia-region-detail");
   if (detailEl) detailEl.innerHTML = "";
   renderAustralia();
 }
 
-function enterAustraliaFromWorld() {
+function enterAustraliaFromWorld({ year = 2026 } = {}) {
+  australiaYear = year === 2027 ? 2027 : 2026;
   prepareCountryMapEntry();
   resetZoom();
   hideCountryResultsPanel();
@@ -13251,22 +13252,33 @@ function enterAustraliaFromWorld() {
   if (listEl) listEl.innerHTML = "";
   resetCountySelectMode();
   setWorldNavVisible(false);
-  // Polls: the Victorian state election's polling (/polls?country=AUS)
+  // Polls: the year's state-election polling (Victoria in 2026, New South Wales in 2027)
   if (pollsNavLinkEl) {
     setPollsNavVisible(true);
-    pollsNavLinkEl.href = "/polls?country=AUS";
+    pollsNavLinkEl.href = australiaYear === 2027 ? "/polls?country=australia_nsw" : "/polls?country=AUS";
   }
   if (navDropdownElectionEl) navDropdownElectionEl.classList.add("hidden");
   setAustraliaTopbarLabel(null);
   if (australiaTopbarLabelEl) australiaTopbarLabelEl.classList.remove("hidden");
-  document.title = "2026 Midterms — Australia";
+  document.title = australiaYear === 2027 ? "Australia" : "2026 Midterms — Australia";
   updateBackToWorldBtnVisibility();
-  // the two elections' files colour and name their states on the plain map
-  Promise.all([fetchAustraliaStatesGeojson(), ...AUSTRALIA_ELECTION_STATES.map((c) => fetchAustraliaResults(c))]).then(() => {
+  // each election's file colours and names its state on the plain map
+  Promise.all([fetchAustraliaStatesGeojson(), ...australiaElectionStates().map((c) => fetchAustraliaResults(c))]).then(() => {
     if (activeCountryMap !== "australia" || australiaView !== "states") return;
     renderAustralia();
+    updateNationalLegend();
   });
 }
+
+// Australia 2027: the same map for New South Wales (world map -> 2027 -> Australia, the Year menu, or /?country=AUS&year=2027).
+function enterAustralia2027({ push = true } = {}) {
+  worldYear = 2027;
+  enterAustraliaFromWorld({ year: 2027 });
+  if (push) window.history.pushState({ australiaYear: 2027 }, "", "/?country=AUS&year=2027");
+  if (window.broadcastRemoteSyncPath) window.broadcastRemoteSyncPath();
+  syncWorldYearMenu();
+}
+const australia2027Open = () => mode === "country" && activeCountryMap === "australia" && australiaYear === 2027;
 
 // While BC's results are coming in (election night and the final count), re-read
 // them every minute and redraw whichever BC view is open.
@@ -15113,11 +15125,11 @@ let germanyYear = 2026;
 const germanyDatesFor = (year) => (year === 2027 ? GERMANY_STATE_ELECTION_DATES_2027 : GERMANY_STATE_ELECTION_DATES_2026);
 const germanyDateText = (dateStr) => new Date(`${dateStr}T12:00:00`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" });
 
-// A 2027 state with no result: before its election day nothing is counted; after it, results are simply not here.
+// A 2027 state with no result says nothing before its election day; after it, that results are simply not here.
 function germanyNoResultLine(stateId) {
   const dateStr = germanyDatesFor(germanyYear)[stateId];
   return germanyStateStatus(stateId) === "UPCOMING"
-    ? `No votes counted yet — Election Day: ${germanyDateText(dateStr)}`
+    ? ""
     : `No results available yet — Election Day was ${germanyDateText(dateStr)}`;
 }
 
@@ -15176,13 +15188,16 @@ const GERMANY_STATUS_COLORS = {
 function germanyStateWinnerParty(stateId) {
   const geojson = germanyConstituencyGeojsonCache[stateId];
   const summary = geojson && geojson.properties && geojson.properties.statewide_results;
+  // While a count is going on, only a party the projection has called (see build_saarland_results.py).
+  if (germanyStatewideCounting(summary)) return summary.parties.find((p) => p.party_abbrev === summary.largestParty) || null;
   if (!germanyStatewideResultsDecided(summary)) return null;
   return summary.parties[0];
 }
 
 function germanyStateColor(stateId) {
   const status = germanyStateStatus(stateId);
-  if (status === "PAST") {
+  const counted = germanyConstituencyGeojsonCache[stateId]?.properties?.statewide_results?.status;
+  if (status === "PAST" || (status === "UPCOMING" && counted)) {
     const winner = germanyStateWinnerParty(stateId);
     if (winner && winner.color) return winner.color;
   }
@@ -15198,7 +15213,8 @@ function germanyStateColor(stateId) {
 // already cached (e.g. the user already drilled into it this session).
 function prefetchGermanyDecidedStateColors() {
   const pending = Object.keys(GERMANY_STATE_ELECTION_DATA).filter(
-    (stateId) => germanyStateConfig(stateId) && germanyStateStatus(stateId) === "PAST" && !germanyConstituencyGeojsonCache[stateId]
+    (stateId) => germanyStateConfig(stateId) && (germanyStateStatus(stateId) === "PAST" || (germanyStateConfig(stateId).resultsFile && germanyElectionDayReached(stateId)))
+      && !germanyConstituencyGeojsonCache[stateId]
   );
   if (!pending.length) return;
   Promise.all(pending.map((stateId) => fetchGermanyConstituencyGeojson(stateId))).then(() => {
@@ -15280,6 +15296,7 @@ const GERMANY_STATE_ELECTION_DATA = {
     stateName: "Saarland",
     flagUrl: "images/flags/german_states/saarland.svg",
     pollKey: "germany_saarland",
+    resultsFile: "germany_saarland_results.json",
   },
   DEA: {
     geojsonFile: "germany_nordrhein_westfalen_constituencies.geojson",
@@ -15341,13 +15358,75 @@ function fetchGermanyGeojson() {
 function fetchGermanyConstituencyGeojson(stateId) {
   if (germanyConstituencyGeojsonCache[stateId]) return Promise.resolve(germanyConstituencyGeojsonCache[stateId]);
   const config = GERMANY_STATE_ELECTION_DATA[stateId];
-  return fetch(staticDataUrl(config.geojsonFile))
-    .then((r) => r.json())
-    .then((geojson) => {
+  return Promise.all([fetch(staticDataUrl(config.geojsonFile)).then((r) => r.json()), fetchGermanyResults(stateId)])
+    .then(([geojson, results]) => {
+      applyGermanyResults(geojson, results);
       germanyConstituencyGeojsonCache[stateId] = geojson;
       return geojson;
     });
 }
+
+// A state with a results file of its own (Saarland 2027, ingestion/build_saarland_results.py): its count is laid over the same constituency shapes and
+// statewide list the 2026 states carry their results in. Its districts are decided by party lists only.
+function fetchGermanyResults(stateId) {
+  const file = GERMANY_STATE_ELECTION_DATA[stateId]?.resultsFile;
+  if (!file) return Promise.resolve(null);
+  return fetch(staticDataUrl(file), { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+}
+
+// True when the figures on `geojson` changed.
+function applyGermanyResults(geojson, results) {
+  if (!results || !results.statewide || results.status === "SCHEDULED") return false;
+  const stamp = JSON.stringify([results.status, results.statewide, results.districts]);
+  if (geojson.properties.resultsStamp === stamp) return false;
+  geojson.properties.resultsStamp = stamp;
+  geojson.properties.statewide_results = { ...results.statewide, status: results.status };
+  geojson.features.forEach((feature) => {
+    const area = results.districts[String(feature.properties.id)];
+    if (!area) return;
+    Object.assign(feature.properties, { party_list: area.party_list, pctCounted: area.pctCounted, votesLeft: area.votesLeft, counting: results.status === "COUNTING" });
+  });
+  return true;
+}
+
+const germanyElectionDayReached = (stateId) => {
+  const date = germanyDatesFor(germanyYear)[stateId];
+  return !!date && Date.now() >= new Date(`${date}T00:00:00`).getTime();
+};
+
+// A district with votes for party lists and no direct candidates.
+const germanyPartyOnlyCount = (props) => !props.candidates?.length && !!props.party_list?.[0]?.votes;
+
+// The constituency whose results are on the left, so a refresh can redraw them in place.
+let germanySelectedConstituencyId = null;
+
+// From election day until the count is final, the figures are read again every 30 seconds while the Germany map is open.
+setInterval(() => {
+  if (mode !== "country" || activeCountryMap !== "germany") return;
+  Object.keys(GERMANY_STATE_ELECTION_DATA).forEach((stateId) => {
+    const geojson = germanyConstituencyGeojsonCache[stateId];
+    if (!GERMANY_STATE_ELECTION_DATA[stateId].resultsFile || !geojson || !germanyElectionDayReached(stateId)) return;
+    if (geojson.properties.statewide_results?.status === "FINAL") return;
+    fetchGermanyResults(stateId).then((results) => {
+      if (!applyGermanyResults(geojson, results) || mode !== "country" || activeCountryMap !== "germany") return;
+      if (germanyView === "states") {
+        if (germanyGeojson) renderGermanyStates(germanyGeojson);
+        return;
+      }
+      if (currentGermanyStateId !== stateId) return;
+      renderGermanyConstituencies(geojson);
+      renderGermanyStateSummary(stateId);
+      renderGermanyPartylistSeats(stateId);
+      const selected = geojson.features.find((f) => f.properties.id === germanySelectedConstituencyId);
+      if (!selected) return;
+      const list = document.querySelector("#germany-constituency-detail .candidate-list-scroll");
+      const scrolled = list ? list.scrollTop : 0;
+      renderGermanyConstituencyCandidateList(selected.properties);
+      const redrawn = document.querySelector("#germany-constituency-detail .candidate-list-scroll");
+      if (redrawn) redrawn.scrollTop = scrolled;
+    });
+  });
+}, 30000);
 
 function renderGermanyStates(geojson) {
   const { width, height } = dims();
@@ -15380,7 +15459,8 @@ function renderGermanyStates(geojson) {
       tooltip.style.top = `${event.pageY + 12}px`;
       const vote = `${germanyYear} ${config && config.chamber ? "Bürgerschaftswahl" : "Landtagswahl"}`;
       let line;
-      if (config && germanyYear === 2027) line = `${vote}: ${germanyDateText(germanyDatesFor(germanyYear)[d.properties.id])}<br>Click to see its parties and constituencies`;
+      if (config && germanyConstituencyGeojsonCache[d.properties.id]?.properties.statewide_results?.status) line = `${vote}<br>Click to see its results`;
+      else if (config && germanyYear === 2027) line = `${vote}: ${germanyDateText(germanyDatesFor(germanyYear)[d.properties.id])}<br>Click to see its parties and constituencies`;
       else if (config) line = "Click to see its real 2026 Landtagswahl constituencies";
       else if (status === "UPCOMING") line = `${germanyYear} Landtagswahl: ${germanyDatesFor(germanyYear)[d.properties.id]}`;
       else if (status === "PAST") line = `${germanyYear} Landtagswahl decided — constituency results not yet added`;
@@ -15458,6 +15538,11 @@ function germanyConstituencyRawColor(props) {
 // map itself already uses for this exact state (see germanyStateColor),
 // never a shaded/raw color that would imply a result that doesn't exist.
 function germanyConstituencyFillColor(props) {
+  // Party lists only: the leading list, shaded by its margin like every other constituency here.
+  if (germanyPartyOnlyCount(props)) {
+    const lists = { candidates: props.party_list };
+    return countyColorMode === "RAW" ? germanyConstituencyRawColor(lists) : germanyConstituencyColor(lists);
+  }
   if (!germanyConstituencyHasRealResult(props)) return STATUS_COLORS.UPCOMING;
   return countyColorMode === "RAW" ? germanyConstituencyRawColor(props) : germanyConstituencyColor(props);
 }
@@ -15468,6 +15553,7 @@ function germanyConstituencyFillColor(props) {
 // this flags that specific case so renderGermanyConstituencies can give it
 // a border that actually shows up (see .germany-cdu-raw-winner in style.css).
 function germanyConstituencyIsCduRawWinner(props) {
+  if (germanyPartyOnlyCount(props)) return props.party_list[0].party_abbrev === "CDU";
   if (!germanyConstituencyHasRealResult(props)) return false;
   const candidates = props.candidates;
   return !!(candidates && candidates.length && candidates[0].party_abbrev === "CDU");
@@ -15489,10 +15575,28 @@ function germanyConstituencyTotalVotes(candidates) {
 // (winner's own pct minus the runner-up's), reusing the exact same
 // .tooltip-candidate/.tooltip-more/.tooltip-margin classes so it renders
 // identically styled inside the same shared #tooltip element.
+function germanyPartyOnlyTooltipHtml(props) {
+  const parties = props.party_list;
+  const total = parties.reduce((sum, p) => sum + p.votes, 0);
+  const rows = parties.slice(0, 3)
+    .map((p) => `<div class="tooltip-candidate">${germanyCandidatePhotoHtml(p.color)}${p.party_abbrev}: ${(p.pct * 100).toFixed(2)}% — ${p.votes.toLocaleString()}</div>`)
+    .join("");
+  const more = parties.length > 3 ? `<div class="tooltip-more">+${parties.length - 3} more parties</div>` : "";
+  const margin = parties[1] ? `Margin: ${((parties[0].pct - parties[1].pct) * 100).toFixed(2)} pts — ` : "";
+  let progress = `${reportingBarHtml(1, { tooltip: true })}<div class="tooltip-reporting">100% reporting — FINAL</div>`;
+  if (props.counting) {
+    progress = props.pctCounted == null ? "" : `${reportingBarHtml(props.pctCounted, { tooltip: true })}<div class="tooltip-reporting">${(Math.floor(props.pctCounted * 1000) / 10).toFixed(1)}% Expected Vote In</div>`
+      + (props.votesLeft == null ? "" : `<div class="tooltip-reporting">${props.votesLeft.toLocaleString("en-US")} Votes Estimated Remaining</div>`);
+  }
+  return `<strong>${props.name}</strong>${rows}${more}<div class="tooltip-margin">${margin}${total.toLocaleString()} votes</div>${progress}`;
+}
+
 function germanyConstituencyTooltipHtml(props) {
   const candidates = props.candidates;
+  if (germanyPartyOnlyCount(props)) return germanyPartyOnlyTooltipHtml(props);
   if (germanyYear === 2027 && (!candidates || !candidates.length)) {
-    return `<strong>${props.name}</strong><br>${germanyNoResultLine(currentGermanyStateId)}`;
+    const line = germanyNoResultLine(currentGermanyStateId);
+    return `<strong>${props.name}</strong>${line ? `<br>${line}` : ""}`;
   }
   if (!candidates || !candidates.length) {
     return `<strong>${props.name}</strong><br>No real 2026 result found for this constituency`;
@@ -15537,7 +15641,7 @@ function germanyConstituencyTooltipHtml(props) {
 // Wittig", show as-is -- a real tie, same "never guess a single leader
 // out of a real tie" convention as Thailand/Nepal's own non-top-N
 // parties).
-function germanyPartyRowHtml(party, isWinner) {
+function germanyPartyRowHtml(party, isWinner, counting = false) {
   const color = party.color || NO_RESULT_COLOR;
   const rgb = hexToRgb(color);
   let rowStyle = "";
@@ -15557,7 +15661,7 @@ function germanyPartyRowHtml(party, isWinner) {
   // parse_statewide_results/_resolve_photo_url/partyColorPhotoHtml) -- a
   // plain, solid swatch of this party's own real color otherwise.
   const photoHtml = partyColorPhotoHtml(party.photo, color);
-  const label = party.leader ? `${party.leader} (${party.party_abbrev})` : `${party.party} (${party.party_abbrev})`;
+  const label = party.leader ? `${party.leader} (${party.party_abbrev})` : party.party === party.party_abbrev ? party.party : `${party.party} (${party.party_abbrev})`;
   if (party.seats == null) {
     return legislativePartyRowHtml({ name: party.party, abbr: party.party_abbrev,
       leader: party.leader, photo: party.photo, coLeaders: party.coLeaders, color });
@@ -15565,7 +15669,8 @@ function germanyPartyRowHtml(party, isWinner) {
   return parliamentPartyRowHtml({
     color, photoHtml, label, badge, rowClass: isWinner ? " winner" : "", rowStyle,
     votes: party.votes != null ? party.votes : null, pct: party.pct != null ? party.pct * 100 : null,
-    seatsText: parliamentSeatsPhrase(party.seats), changeHtml: parliamentSeatChangeHtml({ seatChange: party.seat_change }, "line"),
+    // Seats worked out from an unfinished count carry "~".
+    seatsText: `${counting && party.seats ? "~" : ""}${parliamentSeatsPhrase(party.seats)}`, changeHtml: parliamentSeatChangeHtml({ seatChange: party.seat_change }, "line"),
     share: null,
   });
 }
@@ -15578,7 +15683,11 @@ function germanyPartyRowHtml(party, isWinner) {
 // "Statewide Results" (implying this election is actually decided) or
 // the honest "not yet decided" framing instead.
 function germanyStatewideResultsDecided(summary) {
-  return !!(summary && summary.parties && summary.parties.some((p) => p.seats != null));
+  return !!(summary && summary.status !== "COUNTING" && summary.parties && summary.parties.some((p) => p.seats != null));
+}
+
+function germanyStatewideCounting(summary) {
+  return !!summary && summary.status === "COUNTING";
 }
 
 // Shown by default once inside one state's own real constituencies (see
@@ -15601,11 +15710,14 @@ function renderGermanyStateSummary(stateId) {
   // parse_statewide_results), but the top one hasn't actually won
   // anything in THIS election.
   const decided = germanyStatewideResultsDecided(summary);
-  const largest = decided ? parliamentLargestParty(summary.parties) : null;
+  const counting = germanyStatewideCounting(summary);
+  let largest = decided ? parliamentLargestParty(summary.parties) : null;
+  if (counting) largest = summary.parties.find((p) => p.party_abbrev === summary.largestParty) || null;
   const rows = summary.parties
-    .map((party) => germanyPartyRowHtml(party, party === largest))
+    .map((party) => germanyPartyRowHtml(party, party === largest, counting))
     .join("");
-  const heading = decided ? "Statewide Results" : "Party Leaders";
+  const heading = decided || counting ? "Statewide Results" : "Party Leaders";
+  const callHtml = counting ? callStateBadgeHtml(summary.callCharacterization?.state) : "";
   // Same real vote-count progress bar every US race's own sidebar shows
   // (see reportingBarHtml) -- every German state this app currently has
   // real per-constituency data for is itself a real, certified/complete
@@ -15618,13 +15730,13 @@ function renderGermanyStateSummary(stateId) {
   // for at all.
   const reportingHtml = decided
     ? `${reportingBarHtml(1)}<div class="reporting">100% reporting — FINAL</div>`
-    : "";
+    : counting ? expectedVoteInHtml(summary.pctCounted, summary.votesLeft) : "";
   // 2027: who is standing, when the vote is, and the polls -- nothing about the outgoing Landtag.
   const config = GERMANY_STATE_ELECTION_DATA[stateId];
-  const upcomingHtml = !decided && germanyYear === 2027
-    ? `<p class="hint">${germanyNoResultLine(stateId)}</p><div id="germany-polling-block" class="country-polling-block"></div>`
+  const upcomingHtml = !decided && !counting && germanyYear === 2027
+    ? `${germanyNoResultLine(stateId) ? `<p class="hint">${germanyNoResultLine(stateId)}</p>` : ""}<div id="germany-polling-block" class="country-polling-block"></div>`
     : "";
-  el.innerHTML = `<h3>${heading}</h3><div class="candidate-list-scroll">${rows}</div>${reportingHtml}${upcomingHtml}`;
+  el.innerHTML = `<h3>${heading}</h3>${callHtml}<div class="candidate-list-scroll">${rows}</div>${reportingHtml}${upcomingHtml}`;
   if (upcomingHtml) {
     const colors = Object.fromEntries(summary.parties.map((p) => [p.party_abbrev, p.color]));
     loadCountryPollingBlock("germany-polling-block", `/api/legislature/${config.pollKey}/polling`, `/polls/legislature/${config.pollKey}`, "Polling Average",
@@ -15644,7 +15756,8 @@ function renderGermanyPartylistSeats(stateId) {
   const geojson = germanyConstituencyGeojsonCache[stateId];
   const summary = geojson && geojson.properties && geojson.properties.statewide_results;
   const panel = document.getElementById("germany-partylist-seats-panel");
-  const upcoming = germanyYear === 2027 && !germanyStatewideResultsDecided(summary);
+  const counting = germanyStatewideCounting(summary);
+  const upcoming = germanyYear === 2027 && !counting && !germanyStatewideResultsDecided(summary);
   if (panel) panel.classList.toggle("hidden", upcoming);
   if (upcoming || !summary || !summary.parties) {
     if (legendEl) legendEl.innerHTML = "";
@@ -15656,7 +15769,7 @@ function renderGermanyPartylistSeats(stateId) {
     // state with no real 2026 result yet still shows its real current/
     // outgoing Landtag composition here rather than an empty grid.
     const seats = party.seats != null ? party.seats : party.seats_before;
-    const label = decided ? `${seats} seat${seats === 1 ? "" : "s"}` : `${seats} current seat${seats === 1 ? "" : "s"}`;
+    const label = decided ? parliamentSeatsPhrase(seats) : counting ? `~${parliamentSeatsPhrase(seats)}` : `${seats} current seat${seats === 1 ? "" : "s"}`;
     for (let i = 0; i < (seats || 0); i++) {
       const dot = document.createElement("div");
       dot.className = "national-seat-dot";
@@ -15757,9 +15870,16 @@ function renderGermanyConstituencyCandidateList(props) {
   const el = document.getElementById("germany-constituency-detail");
   if (!el) return;
   const candidates = props.candidates;
+  germanySelectedConstituencyId = props.id;
+  if (germanyPartyOnlyCount(props)) {
+    const progress = props.counting ? expectedVoteInHtml(props.pctCounted, props.votesLeft) : `${reportingBarHtml(1)}<div class="reporting">100% reporting — FINAL</div>`;
+    el.innerHTML = `<h4>${props.name}</h4>`
+      + `<div class="candidate-list-scroll">${props.party_list.map(germanyPartyListRowHtml).join("")}</div>${progress}`;
+    return;
+  }
   if (!candidates || !candidates.length) {
     const missing = germanyYear === 2027 ? germanyNoResultLine(currentGermanyStateId) : "No real 2026 result found for this constituency.";
-    el.innerHTML = `<h4>${props.name}</h4><p class="hint">${missing}</p>`;
+    el.innerHTML = `<h4>${props.name}</h4>${missing ? `<p class="hint">${missing}</p>` : ""}`;
     return;
   }
   const rows = candidates.map(germanyCandidateRowHtml).join("");
@@ -15852,6 +15972,7 @@ function renderGermanyConstituencies(geojson) {
 function enterGermanyStateConstituencies(stateId) {
   germanyView = "constituencies";
   currentGermanyStateId = stateId;
+  germanySelectedConstituencyId = null;
   const config = GERMANY_STATE_ELECTION_DATA[stateId];
   document.title = germanyYear === 2027 ? config.stateName : `2026 Midterms — ${config.stateName}`;
   tooltip.style.display = "none";
@@ -26477,7 +26598,6 @@ function renderBulgariaPresidentResultsSidebar() {
     el.innerHTML = `
       <h3>${title}</h3>
       ${rows ? `<div class="candidate-list-scroll">${rows}</div>` : '<p class="hint">The two candidates are known once the first round is settled.</p>'}
-      ${countedBarHtml(0, `No votes counted yet — Round 2: ${BULGARIA_RUNOFF_DATE}`)}
       ${bulgariaPresidentPollingBlockHtml()}`;
   } else {
     renderBulgariaPresidentSidebar();
@@ -27454,7 +27574,7 @@ function renderIsraelNationalSummary() {
       ? countedBarHtml(turnout.votesCast / turnout.eligibleVoters, `Turnout so far: ${((turnout.votesCast / turnout.eligibleVoters) * 100).toFixed(2)}% of eligible voters (${turnout.votesCast.toLocaleString()} votes cast) — not the share of votes counted`)
       : israelResults.isLive
         ? ""
-        : countedBarHtml(0, "No votes counted yet — Election Day: October 27, 2026");
+        : "";
   el.innerHTML = `
     <h3>Nationwide Results</h3>
     ${isPreElection ? "" : israelViewToggleHtml()}
@@ -28724,6 +28844,7 @@ window.remoteSyncLogicalPath = function () {
   if (showingWorld) return worldYearPath();
   if (nationalShellActive()) return `/?country=${nationalShellActive()[0]}&year=${NATIONAL_SHELL_YEAR}`;
   if (germany2027Open() && germanyView === "states") return `/?country=DEU&year=${NATIONAL_SHELL_YEAR}`;
+  if (australia2027Open() && australiaView === "states") return `/?country=AUS&year=${NATIONAL_SHELL_YEAR}`;
   if (mode === "national" && !currentStateFips) return usElectionYear > 2026 ? usCyclePath(usElectionYear, currentNationalOfficeType) : `/?office=${currentNationalOfficeType}`;
   return null;
 };
@@ -34188,9 +34309,7 @@ function renderRaceSummaryBody(data) {
     // already closed, so the status line has to say which situation this is.
     const statusLine = data.polls_closed
       ? "Polls have closed — a live results feed hasn't reported any votes for this race yet."
-      : selectedRaceElectionType === "PRIMARY"
-      ? "No votes cast yet — candidate list may change before Election Day."
-      : "No votes cast yet — nominees based on primary results and may change before Election Day.";
+      : "";
     summaryOut().innerHTML = `
       ${modeledScenarioBadgeHtml(data)}
       ${measureHeaderHtml(data) || `<h3>${ballotLabel}</h3>`}
@@ -38592,6 +38711,7 @@ if (skipWorldMap) {
       }
       else if (requestedCountry === "USA" && worldYear === 2028) enterUnitedStates2028({ push: false, office: new URLSearchParams(window.location.search).get("view") || US_2028_OFFICE });
       else if (requestedCountry === "DEU" && worldYear === NATIONAL_SHELL_YEAR) enterGermany2027({ push: false });
+      else if (requestedCountry === "AUS" && worldYear === NATIONAL_SHELL_YEAR) enterAustralia2027({ push: false });
       else if (requestedCountry && NATIONAL_SHELLS[requestedCountry] && worldYear === NATIONAL_SHELL_YEAR) enterNationalShell(requestedCountry, { push: false });
       else if (requestedCountry && enterByCode[requestedCountry] && worldCountryEntryAllowed(requestedCountry)) enterByCode[requestedCountry]();
       syncWorldYearMenu();

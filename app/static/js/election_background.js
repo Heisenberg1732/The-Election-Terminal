@@ -19,7 +19,7 @@
     andorra: () => "AND-next",
     angola: () => "AGO-2027",
     antigua: () => "ATG-2026",
-    australia: () => (australiaView !== "election" ? "AUS-2026" : `AUS-${australiaCode}-2026`),
+    australia: () => (australiaView !== "election" ? `AUS-${australiaYear}` : `AUS-${australiaCode}-${australiaYear}`),
     barbados: () => "BRB-2026",
     brazil: () => "BRA-2026",
     bulgaria: () => (bulgariaIsAssembly() ? "BGR-2026-assembly" : "BGR-2026-president"),

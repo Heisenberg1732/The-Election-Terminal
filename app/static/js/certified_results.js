@@ -29,7 +29,7 @@
     andorra: () => null,
     angola: () => (typeof angolaResults !== "undefined" && angolaResults?.electionDate ? `AGO:${angolaResults.electionDate}` : null),
     antigua: () => "ATG:2026-04-30",
-    australia: () => (australiaView !== "election" ? "AUS:2025-05-03" : australiaCode === "VIC" ? "AUS:2026-11-28" : "AUS:2026-03-21"),
+    australia: () => (australiaYear === 2027 ? "AUS:2027-03-13" : australiaView !== "election" ? "AUS:2025-05-03" : australiaCode === "VIC" ? "AUS:2026-11-28" : "AUS:2026-03-21"),
     barbados: () => "BRB:2026-02-11",
     brazil: () => (brazilRound === "ROUND1" ? "BRA:2026-10-04" : "BRA:2026-10-25"),
     bulgaria: () => (bulgariaIsAssembly() ? "BGR:2026-04-19" : bulgariaRound === "ROUND1" ? "BGR:2026-10-25" : "BGR:2026-11-01"),

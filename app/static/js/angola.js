@@ -57,12 +57,9 @@ function angolaIsFinal() {
 function angolaPollsClosed() {
   return Boolean(angolaResults?.pollsClose) && Date.now() >= Date.parse(angolaResults.pollsClose);
 }
-// Times are held with their zone (Luanda is UTC+1) and shown in Eastern Time.
+// Nothing is said before the polls close.
 function angolaStatusText() {
-  if (!angolaResults.pollsClose) return `No votes cast yet — ${angolaResults.dateNote}`;
-  if (angolaPollsClosed()) return "Awaiting the first results. Polls have closed.";
-  const close = new Date(angolaResults.pollsClose).toLocaleString("en-US", { timeZone: "America/New_York", month: "short", day: "numeric", hour: "numeric", minute: "2-digit", timeZoneName: "short" });
-  return `Awaiting Election Day — polls close ${close}`;
+  return angolaPollsClosed() ? "Awaiting the first results. Polls have closed." : "";
 }
 function angolaDateText() {
   return angolaResults.electionDate ? formatRaceDate(angolaResults.electionDate) : angolaResults.dateNote;
@@ -167,7 +164,6 @@ function angolaBallotRowsHtml() {
     const p = angolaParty(row.id);
     return countryPartyRowHtml({
       color: p.color, photoHtml: partyColorPhotoHtml(p.photo, p.color), label: escapeHtmlAttr(angolaPartyTitle(p)),
-      note: p.leader ? escapeHtmlAttr(p.name) : "", noteClass: " party-full-name",
     });
   }).join("");
 }
@@ -193,7 +189,7 @@ function angolaTooltipHtml(id) {
   const block = angolaBlock(id);
   if (!block) return "<strong>Angola</strong><br>Result unavailable";
   const head = `<strong>${escapeHtmlAttr(angolaPlaceName(id))}</strong><div class="tooltip-more">${escapeHtmlAttr(angolaSeatNote(id))}</div>`;
-  if (!angolaHasReturns(block)) return `${head}<div class="tooltip-candidate">${angolaPollsClosed() ? "No results are in" : "No votes cast yet"}</div>`;
+  if (!angolaHasReturns(block)) return `${head}<div class="tooltip-candidate">${angolaPollsClosed() ? "No results are in" : ""}</div>`;
   const rows = block.parties.slice(0, 3).map((r) => {
     const p = angolaParty(r.id), won = id !== ANGOLA_ABROAD && r.seats > 0;
     const seats = id === ANGOLA_ABROAD ? "" : ` · ${angolaSeatsText(r.seats, block.pctCounted >= 100)}`;
@@ -237,8 +233,7 @@ function renderAngolaSummary() {
   }
   const rows = angolaBallotRowsHtml();
   el.innerHTML = `<h3>Nationwide Results</h3>${facts}`
-    + (rows ? `<p class="hint">${escapeHtmlAttr(angolaStatusText())}</p><div class="candidate-list-scroll">${rows}</div>` : "")
-    + countedBarHtml(0, `No votes counted yet — Election Day: ${escapeHtmlAttr(angolaDateText())}`);
+    + (rows ? `${angolaStatusText() ? `<p class="hint">${escapeHtmlAttr(angolaStatusText())}</p>` : ""}<div class="candidate-list-scroll">${rows}</div>` : "");
 }
 
 // ---------------- the boxes on the map ----------------

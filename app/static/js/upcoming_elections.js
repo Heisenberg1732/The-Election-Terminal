@@ -75,7 +75,7 @@ function upcomingMultiselectHtml(selected) {
   const seatLine = seats.every((n) => n != null) && seats.length
     ? `<div class="multiselect-total-number">${seats.reduce((a, b) => a + b, 0)}</div><p class="multiselect-total-label">seats in the selected ${noun}</p>` : "";
   const names = selected.map((f) => escapeHtmlAttr(f.properties.name)).join(", ");
-  return `<div class="multiselect-results-card"><h4>Combined Results — ${selected.length} ${noun}</h4>${seatLine}<p class="hint">No votes cast yet.</p><div class="multiselect-total-label">${names}</div></div>`;
+  return `<div class="multiselect-results-card"><h4>Combined Results — ${selected.length} ${noun}</h4>${seatLine}<div class="multiselect-total-label">${names}</div></div>`;
 }
 
 // ---- the same Single / Multiselect behaviour as every other map: a click adds or removes the unit (the map's own click handler never runs) ----

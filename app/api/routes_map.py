@@ -100,6 +100,7 @@ def _static_version(rel_path: str) -> str:
 templates.env.globals["static_version"] = _static_version
 from app.services.features import metternich_enabled
 from app.services.german_state_elections import polling_events as german_state_polling_events
+from app.services.nsw_state_election import polling_events as nsw_polling_events
 templates.env.globals["metternich_enabled"] = metternich_enabled
 templates.env.globals['remote_relay_port'] = broadcast_relay.page_port
 # The page's own inline <script> blocks carry this response's Content-Security-Policy nonce (security.SecurityMiddleware); injected markup cannot.
@@ -179,7 +180,7 @@ templates.env.globals["combined_manifest"] = _combined_manifest
 def _polled_legislature(iso3_or_key: str) -> dict | None:
     """The manifest event (with polling) whose key matches, or whose ISO3 code does for a national election (a province's is reached by its key only)."""
     wanted = (iso3_or_key or "").lower()
-    for ev in [*_legislative_manifest().get("events", []), *german_state_polling_events()]:       # the 2027 German states have their own files, not the manifest
+    for ev in [*_legislative_manifest().get("events", []), *german_state_polling_events(), *nsw_polling_events()]:   # the 2027 German states and New South Wales have their own files
         if ev.get("polls") and (wanted == ev["key"] or (wanted == ev["iso3"].lower() and not ev.get("parent"))):
             return ev
     return None

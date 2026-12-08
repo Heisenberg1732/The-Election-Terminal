@@ -11,7 +11,7 @@ from app.services.german_state_elections import STATES, key_of, polling_events
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "app" / "static" / "data"
 JS = (ROOT / "app" / "static" / "js" / "map_app.js").read_text(encoding="utf-8")
-AREAS = {"schleswig_holstein": 35, "saarland": 3, "nordrhein_westfalen": 128, "bremen": 2, "niedersachsen": 1}
+AREAS = {"schleswig_holstein": 35, "saarland": 3, "nordrhein_westfalen": 128, "bremen": 2, "niedersachsen": 90}
 
 
 def load(name: str) -> dict:

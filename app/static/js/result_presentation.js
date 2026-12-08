@@ -19,7 +19,10 @@
       heading = document.createElement("h3");
       panel.prepend(heading);
     }
-    if (heading && heading.textContent !== "Nationwide Results") heading.textContent = "Nationwide Results";
+    // A state's own page is headed for the state, never "Nationwide" (owner, 2026-12-08).
+    const stateView = (activeCountryMap === "germany" && germanyView === "constituencies") || (activeCountryMap === "australia" && australiaView === "election");
+    const text = stateView ? "Statewide Results" : "Nationwide Results";
+    if (heading && heading.textContent !== text) heading.textContent = text;
   }
 
   function orderBySeats(panel) {
@@ -95,7 +98,7 @@
     for (const hint of root.querySelectorAll(".hint, .candidate-row-subtitle")) {
       if (hint.matches("summary") || hint.querySelector("button, input, select")) continue;
       if (hint.matches(".parl-seats, .parl-votes") || hint.closest(".parl-seats, .parl-votes")) continue;
-      if (hint.matches(".party-full-name")) continue;      // an upcoming party list: "Leader (ABBR)" with the party's full name underneath
+      if (hint.matches(".leader-note")) continue;          // e.g. "interim leader" under the leader's name
       const text = hint.textContent.trim();
       if (!text) continue;
       if (hint.querySelector(".candidate-row, .reporting-bar")) continue;
@@ -165,6 +168,11 @@
       sweden: () => swedenResults, canada: () => currentCanadaProvinceId === "british_columbia" ? bcResults : quebecResults,
       australia: () => australiaCurrent()?.results?.election,
       angola: () => ({ status: angolaResults?.meta.status, totalSeats: angolaResults?.seats.total }),
+      // A German state's own page: decided once its seats are final (never while a count is going on).
+      germany: () => {
+        const summary = germanyConstituencyGeojsonCache[currentGermanyStateId]?.properties?.statewide_results;
+        return germanyStatewideResultsDecided(summary) ? { status: "FINAL", totalSeats: summary.total_seats } : {};
+      },
     };
     const data = sources[country]?.() || {};
     const reporting = [...panel.querySelectorAll(":scope > .reporting, :scope > .nz-live-reporting, :scope > .nz-live-reporting .reporting")].map(el => el.textContent).join(" ");

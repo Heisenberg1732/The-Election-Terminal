@@ -77,6 +77,7 @@ JS_DATE_OBJECTS = [
     ("GERMANY_STATE_ELECTION_DATES_2027", {"DEF": ("Schleswig-Holstein, Germany", "german_states/schleswig_holstein.svg", "State Election"), "DEC": ("Saarland, Germany", "german_states/saarland.svg", "State Election"),
                                            "DEA": ("North Rhine-Westphalia, Germany", "german_states/nordrhein_westfalen.svg", "State Election"), "DE5": ("Bremen, Germany", "german_states/bremen.svg", "State Election"),
                                            "DE9": ("Lower Saxony, Germany", "german_states/niedersachsen.svg", "State Election")}),
+    ("AUSTRALIA_STATE_ELECTION_DATES_2027", {"NSW": ("New South Wales, Australia", "australia_states/new_south_wales.svg", "State Election")}),
 ]
 # The country (ISO3) whose map a calendar entry leads to, by the name used above (a province or state leads to its country's map).
 COUNTRY_ISO3 = {
@@ -306,6 +307,8 @@ def _iso3_for(event: dict) -> str | None:
         return "CAN"
     if event["country"].endswith(", Germany"):
         return "DEU"
+    if event["country"].endswith(", Australia"):
+        return "AUS"
     return event.get("iso3") or COUNTRY_ISO3.get(base) or COUNTRY_ISO3.get(event["country"])
 
 

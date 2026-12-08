@@ -26,6 +26,7 @@ from app.services.estonia_polling_client import header_parties, parse_field_end
 from app.services.france_polling_client import _firm, _sample, parse_grid
 from app.services.german_state_elections import STATES as GERMAN_STATES, key_of as german_state_key
 from app.services.italy_polling_client import _num, _tables
+from app.services.nsw_state_election import KEY as NSW_KEY, POLLS_ARTICLE as NSW_POLLS_ARTICLE
 from ingestion.load_wikipedia_polls import clean_cell, fetch_wikitext
 
 PAGES = {
@@ -67,6 +68,8 @@ for _state in GERMAN_STATES:
     PAGES[german_state_key(_state)] = _state["article"]
     LAYOUTS[german_state_key(_state)] = {"section": r"Opinion poll(?:s|ing)", "before": r"Minister-President",
                                          "names": {"South Schleswig Voters' Association": "South Schleswig Voter Federation"}}
+PAGES[NSW_KEY] = NSW_POLLS_ARTICLE
+LAYOUTS[NSW_KEY] = {"section": r"Voting intention", "before": r"Legislative Council", "names": {}}
 FIRST_DATE = date(2026, 1, 1)
 _MONTHS = {m: i for i, m in enumerate(["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"], 1)}
 
@@ -201,7 +204,7 @@ def table_columns(grid: list[tuple[bool, list[str]]]) -> dict:
             out["date"] = col
         elif out["sample"] is None and "sample" in words:
             out["sample"] = col
-        elif link and not re.search(r"\b(?:other|lead|client|source)", words):
+        elif link and not re.search(r"\b(?:other|lead|client|source)|\b2pp\b|two.party", words):
             out["parties"][col] = link
             out["links"] += [found for c in labels if (found := _party_link(c))]
     if head:

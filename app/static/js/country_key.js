@@ -81,7 +81,7 @@
       : fromList(partiesOf(nzResults && nzResults.partyVote), "name")),
     australia: () => {
       const cur = typeof australiaCurrent === "function" ? australiaCurrent() : null;
-      if (!cur) return [{ label: "Results available", color: PERU_ACCENT_GREEN }];
+      if (!cur) return australiaYear === 2027 ? [{ label: "Election to come", color: STATUS_COLORS.UPCOMING }] : [{ label: "Results available", color: PERU_ACCENT_GREEN }];
       if (australiaCode === "VIC" && countyColorMode === "VOTES_LEFT") return [{
         label: "Estimated votes still to count in each district", cap: ausVotesLeftCap(),
         color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count",
@@ -152,7 +152,8 @@
       // Germany's constituency shapes carry their own winner (colour + party).
       const seen = new Map();
       svg.node().querySelectorAll("path").forEach((p) => {
-        const c = p.__data__ && p.__data__.properties && p.__data__.properties.candidates && p.__data__.properties.candidates[0];
+        const props = p.__data__ && p.__data__.properties;
+        const c = props && (props.candidates?.[0] || (props.party_list?.[0]?.votes ? props.party_list[0] : null));
         if (c && c.color && !seen.has(c.color)) seen.set(c.color, c.party_abbrev || c.party || c.color);
       });
       return [...seen].map(([color, label]) => ({ label, color }));

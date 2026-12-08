@@ -256,6 +256,7 @@
    }
   },
   "leg_canada_manitoba_parties.json": {
+   "update": {"Communist Party of Canada – Manitoba": {"was": {"abbr": null}, "now": {"abbr": "Communist"}}},
    "source": "https://en.wikipedia.org/wiki/2027_Manitoba_general_election",
    "add": [
     {
@@ -278,7 +279,7 @@
     },
     {
      "name": "Communist Party of Canada – Manitoba",
-     "abbr": null,
+     "abbr": "Communist",
      "article": null,
      "color": "#B22222",
      "leader": "Cam Scott",

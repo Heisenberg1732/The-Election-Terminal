@@ -61,6 +61,7 @@ from app.services.gambia_presidential_updater import run_forever as run_gambia_p
 from app.services.vic_updater import run_forever as run_vic_forever
 from app.services.spain_results_updater import run_forever as run_spain_results_forever
 from app.services.angola_results_updater import run_forever as run_angola_results_forever
+from app.services.saarland_results_updater import run_forever as run_saarland_results_forever
 from app.services.election_news import run_forever as run_election_news_forever
 from app.services.upcoming_election_watch import run_forever as run_upcoming_election_watch
 from app.services.datasheet_updater import run_forever as run_datasheet_forever
@@ -262,6 +263,8 @@ async def lifespan(app: FastAPI):
     _spawn_in_turn(33, "gambia_presidential", lambda: run_gambia_presidential_forever())
     # Angola's 2027 general election: idle until it is decreed, then the CNE's count (angola_results_updater.py).
     _spawn_in_turn(34, "angola_results", lambda: run_angola_results_forever(routes_live.manager.broadcast))
+    # Saarland, 18 April 2027: asks the returning officer's file from poll close (saarland_results_updater.py).
+    _spawn_in_turn(35, "germany_saarland", lambda: run_saarland_results_forever(routes_live.manager.broadcast))
     # Victoria's November 28, 2026 state election: VEC results once published.
     _spawn_in_turn(4, "vic", lambda: run_vic_forever(routes_live.manager.broadcast))
     _spawn_in_turn(5, "spain_results", lambda: run_spain_results_forever(routes_live.manager.broadcast))
