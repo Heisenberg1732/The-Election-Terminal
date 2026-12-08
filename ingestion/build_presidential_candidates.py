@@ -117,9 +117,9 @@ def guatemala() -> list[dict]:
 
 
 def southsudan() -> list[dict]:
-    """English Wikipedia's "2026 South Sudanese general election", "Announced" presidential candidates: a party heading bullet then the person under it.
+    """English Wikipedia's "2027 South Sudanese general election", "Announced" presidential candidates: a party heading bullet then the person under it.
     These are announced candidacies; the National Elections Commission has not published a list of nominated candidates."""
-    body = section(fetch_wikitext("2026 South Sudanese general election") or "", "Announced")
+    body = section(fetch_wikitext("2027 South Sudanese general election") or "", "Announced")
     out, party = [], None
     for line in body.splitlines():
         head = re.match(r"^\*\s*'''(.+?)'''", line)
@@ -134,7 +134,7 @@ def southsudan() -> list[dict]:
         name = (m.group(2) or m.group(1)).strip() if m else plain(text).split(",")[0].strip()
         note = plain(text.split(",", 1)[1]) if "," in text else ""
         out.append({"name": name, "title": m.group(1).strip() if m else None, "affiliation": party,
-                    "status": "announced candidacy", "note": note, "source": "https://en.wikipedia.org/wiki/2026_South_Sudanese_general_election"})
+                    "status": "announced candidacy", "note": note, "source": "https://en.wikipedia.org/wiki/2027_South_Sudanese_general_election"})
     return out
 
 

@@ -47,7 +47,7 @@ SOURCES = {
         "urls": ["https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=ElectionDates.htm"],
     },
     "southsudan": {
-        "date": "2026-12-22",
+        "date": "2027-02-11",
         "adapter": "Missing NEC production results protocol and polling hours",
         "urls": ["https://nec.gov.ss/", "https://nec.gov.ss/frequently-asked-questions/", "https://nec.gov.ss/press-statement-on-false-reports-about-voter-registration/"],
     },
