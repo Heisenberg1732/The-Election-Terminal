@@ -245,6 +245,8 @@
     const country = typeof mode !== "undefined" && mode === "country" ? activeCountryMap : null;
     const provider = country && COUNTRY_KEY_PROVIDERS[country];
     if (!provider) return panel.classList.add("hidden");
+    // Germany's 16-state map has its own key (updateNationalLegend); a second one here only repeated it.
+    if (country === "germany" && germanyView === "states") return panel.classList.add("hidden");
     let candidates;
     try {
       candidates = provider();

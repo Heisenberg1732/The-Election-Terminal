@@ -1,4 +1,4 @@
-"""2027 national map shells (Canada, United States, UK, Germany, Australia): geography only, reachable from the world map and the Year menu."""
+"""2027 national map shells (Canada, UK, Australia): geography only, reachable from the world map and the Year menu. The U.S. and Germany have real 2027 maps."""
 from pathlib import Path
 
 
@@ -12,9 +12,9 @@ def shell_block() -> str:
     return JS[JS.index("const NATIONAL_SHELL_YEAR"): JS.index("// Switzerland -- the federal election")]
 
 
-def test_five_countries_register_for_2027_as_shells_that_keep_their_2026_home():
+def test_countries_register_for_2027_as_shells_that_keep_their_2026_home():
     seg = shell_block()
-    for iso in ("CAN", "GBR", "DEU", "AUS"):
+    for iso in ("CAN", "GBR", "AUS"):
         assert f"{iso}: {{ key:" in seg
     assert "registerWorldYearCountry(NATIONAL_SHELL_YEAR, iso3" in seg and "shell: true" in seg
     assert "!WORLD_YEAR_COUNTRIES[y][iso3].shell" in WORLD_YEAR             # a shell is never the country's only home year
@@ -63,6 +63,6 @@ def test_titles_are_the_country_name_without_a_year_and_late_world_render_is_dro
 
 def test_shell_paths_reuse_each_countrys_2026_classes_and_framing():
     seg = shell_block()
-    for cls in ("canada-province-path", "germany-state-path", "australia-state-path", "uk-country-silhouette"):
+    for cls in ("canada-province-path", "australia-state-path", "uk-country-silhouette"):
         assert f'pathClass: "{cls}"' in seg
     assert '.attr("class", shell.pathClass)' in seg

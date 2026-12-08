@@ -9,7 +9,8 @@
   if (!document.getElementById("election-background")) return;
 
   const classed = (name) => typeof appLayout !== "undefined" && appLayout.classList.contains(name);
-  const GERMAN_STATES = { DE1: "DEU-BW-2026", DEB: "DEU-RP-2026", DEE: "DEU-ST-2026", DE3: "DEU-BE-2026", DE8: "DEU-MV-2026" };
+  const GERMAN_STATES = { DE1: "DEU-BW-2026", DEB: "DEU-RP-2026", DEE: "DEU-ST-2026", DE3: "DEU-BE-2026", DE8: "DEU-MV-2026",
+    DEF: "DEU-SH-2027", DEC: "DEU-SL-2027", DEA: "DEU-NW-2027", DE5: "DEU-HB-2027", DE9: "DEU-NI-2027" };
   const CANADA_PROVINCES = { british_columbia: "CAN-BC-2026", quebec: "CAN-QC-2026", alberta: "CAN-AB-2026" };
 
   // activeCountryMap -> the note of the election on screen. null: no election to describe.
@@ -30,7 +31,7 @@
     estonia: () => "EST-next",
     faroe: () => "FRO-2026",
     france: () => "FRA-2027",
-    germany: () => (germanyView === "constituencies" && GERMAN_STATES[currentGermanyStateId]) || "DEU-2026",
+    germany: () => (germanyView === "constituencies" && GERMAN_STATES[currentGermanyStateId]) || `DEU-${germanyYear}`,
     hungary: () => "HUN-2026",
     iceland: () => "ISL-2026",
     israel: () => "ISR-2026",

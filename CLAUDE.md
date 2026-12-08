@@ -342,6 +342,10 @@ standard as the US implementation:
   (`PAGES`; header-driven `LAYOUTS` for new ones) + `ingestion/build_legislature_polls.py`, `"polls": true` in the manifest. Presidential (Argentina, Kenya, Guatemala, Palestine):
   `upcoming_president_polling_client.py` + `build_upcoming_president_polls.py` (names polled before ballots are settled, so a name is not a confirmed candidate). Both refresh through
   `ingestion/polling_sources.py`. The U.S. loader (`load_wikipedia_polls`) also reads 2027/2028 Senate and governor races from that year's article.
+- **Germany 2027 is the 2026 German map run for 2027** (owner, 2026-12-08: shown just like 2026): one set of renderers with `germanyYear`; dates in `GERMANY_STATE_ELECTION_DATES_2027` and
+  `app/services/german_state_elections.py`; parties and lead candidates (hand-checked, sourced) in `ingestion/germany_2027_parties.json`; then `python -m ingestion.build_germany_2027 --work DIR` and
+  `python -m ingestion.build_legislature_polls germany_saarland ...`. **Lower Saxony is one outline until the state publishes its new 90-constituency boundaries** (do not use the 2022 ones).
+  No results source is wired yet: wire one before 18 April 2027.
 - **Live counts say "Too Early to Call" or "Too Close to Call"**: whenever live results are coming in and the contest is not yet called, the results panel shows one of those two
   pills (`callStateBadgeHtml` in `map_app.js`), decided by the single shared rule in `app/services/call_characterization.py` -- *too early* = too little of the expected vote
   counted, or too few separate vote batches to see how it is breaking; *too close* = plenty counted from several batches, yet the system's own calling rules cannot call it.

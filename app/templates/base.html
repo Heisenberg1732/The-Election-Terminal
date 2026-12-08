@@ -301,7 +301,7 @@
                          'POL': ('poland', 'Poland'), 'ITA': ('italy', 'Italy'), 'ISR': ('israel', 'Israel'), 'NZL': ('new_zealand', 'New Zealand'), 'ESP': ('spain', 'Spain'),
                          'SRB': ('serbia', 'Serbia'), 'AUS': ('australia', 'Australia'), 'EST': ('estonia', 'Estonia'), 'FIN': ('finland', 'Finland'), 'MEX': ('mexico', 'Mexico'),
                          'GMB': ('gambia', 'The Gambia'), 'GRC': ('greece', 'Greece'), 'MNE': ('montenegro', 'Montenegro'), 'GBR': ('uk', 'United Kingdom'),
-                         'CAN': ('canada', 'Canada'), 'ARG': ('argentina', 'Argentina'), 'KEN': ('kenya', 'Kenya'), 'GTM': ('guatemala', 'Guatemala'), 'PSE': ('palestine', 'Palestine')} %}
+                         'CAN': ('canada', 'Canada'), 'ARG': ('argentina', 'Argentina'), 'KEN': ('kenya', 'Kenya'), 'GTM': ('guatemala', 'Guatemala'), 'PSE': ('palestine', 'Palestine'), 'DEU': ('germany', 'Germany')} %}
     {% if poll_country is defined and poll_country in poll_flags %}
     <div class="uk-topbar-label" id="poll-country-topbar-label">
       <img src="/static/images/flags/{{ poll_flags[poll_country][0] }}.svg{% if poll_country == 'ESP' %}?v=2{% endif %}" alt="" class="uk-flag-icon">
@@ -364,6 +364,8 @@
           <a href="/?country=GBR&year=2027">Assembly Election</a>
           {% elif poll_country == 'CAN' %}
           <a href="/?country=CAN&year=2027">Provincial Elections</a>
+          {% elif poll_country == 'DEU' %}
+          <a href="/?country=DEU&year=2027">State Elections</a>
           {% else %}
           <a href="/?office=SENATE" data-office="SENATE">Senate</a>
           <a href="/?office=HOUSE" data-office="HOUSE">House</a>
@@ -527,7 +529,7 @@
   {% block scripts %}{% endblock %}
   {# A non-US country's polling pages carry that country's own ticker (its
      election/political news and local time(s)), never the US one. #}
-  {% set poll_ticker_key = {'BRA': 'brazil', 'FRA': 'france', 'ITA': 'italy', 'POL': 'poland', 'EST': 'estonia', 'FIN': 'finland', 'MEX': 'mexico', 'SVK': 'slovakia', 'SLV': 'elsalvador', 'BGR': 'bulgaria', 'ISR': 'israel', 'NZL': 'nz', 'ESP': 'spain', 'SRB': 'serbia', 'AUS': 'australia', 'GMB': 'gambia'}.get(poll_country) if poll_country else none %}
+  {% set poll_ticker_key = {'BRA': 'brazil', 'FRA': 'france', 'ITA': 'italy', 'POL': 'poland', 'EST': 'estonia', 'FIN': 'finland', 'MEX': 'mexico', 'SVK': 'slovakia', 'SLV': 'elsalvador', 'BGR': 'bulgaria', 'ISR': 'israel', 'NZL': 'nz', 'ESP': 'spain', 'SRB': 'serbia', 'AUS': 'australia', 'GMB': 'gambia', 'DEU': 'germany'}.get(poll_country) if poll_country else none %}
   {% if poll_ticker_key %}
   <script nonce="{{ csp_nonce(request) }}">window.tickerScope = "country"; window.tickerCountry = {{ poll_ticker_key | tojson }};</script>
   {% endif %}

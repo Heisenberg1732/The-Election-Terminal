@@ -397,6 +397,7 @@ body:has(#app-layout.state-mode) .polls-nav-link, body:has(#app-layout.state-mod
 #nav-dropdown-canada-election.hidden { display: none; }
 /* World-map-only Year menu (world_year.js shows it only while the actual world map is on screen). */
 #nav-dropdown-year.hidden { display: none; }
+#nav-dropdown-year a.hidden { display: none; }        /* a year this country has no map for */
 .peru-topbar-label,
 .colombia-topbar-label,
 .uk-topbar-label { display: flex; align-items: center; gap: 0.4rem; color: #fff; font-weight: 600; }
@@ -2249,6 +2250,10 @@ main { height: 100%; overflow-y: auto; }
    Nepal's own equivalents (see .national-seat-panel's own comment). */
 .app-layout.germany-mode:not(.germany-states-view) #germany-partylist-seats-panel {
   display: block;
+}
+/* An election still to come has no seats to draw. */
+.app-layout.germany-mode:not(.germany-states-view) #germany-partylist-seats-panel.hidden {
+  display: none;
 }
 /* Germany-specific override of the shared .national-seat-grid -- Berlin
    and Mecklenburg-Vorpommern's own real total seats (158 and 71 with

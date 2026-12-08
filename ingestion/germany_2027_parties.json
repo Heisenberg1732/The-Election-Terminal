@@ -1,0 +1,64 @@
+{
+  "checked": "2026-12-08",
+  "note": "Parties named in each state's opinion polling, in the order of the last election's vote, each with the person it has put forward to lead the 2027 campaign. A party with no lead candidate announced (or one still disputed) has none and is shown by its own name. No seat counts: an election still to come lists who is standing, not who sits now.",
+  "partyNames": {
+    "CDU": {"name": "Christian Democratic Union of Germany", "color": "#000000"},
+    "SPD": {"name": "Social Democratic Party of Germany", "color": "#E3000F"},
+    "Grüne": {"name": "Alliance 90/The Greens", "color": "#64A12D"},
+    "FDP": {"name": "Free Democratic Party (Germany)", "color": "#FFED00"},
+    "AfD": {"name": "Alternative for Germany", "color": "#009EE0"},
+    "Linke": {"name": "The Left (Germany)", "color": "#BE3075"},
+    "BSW": {"name": "Bündnis Sahra Wagenknecht", "color": "#7D1354"},
+    "SSW": {"name": "South Schleswig Voter Federation", "color": "#003C8F"},
+    "BD": {"name": "Bündnis Deutschland", "color": "#E72D71"}
+  },
+  "states": {
+    "saarland": [
+      {"party": "SPD", "leaders": ["Anke Rehlinger"], "source": "https://en.wikipedia.org/wiki/2027_Saarland_state_election"},
+      {"party": "CDU", "leaders": ["Stephan Toscani"], "source": "https://en.wikipedia.org/wiki/2027_Saarland_state_election"},
+      {"party": "AfD", "leaders": ["Carsten Becker"], "source": "https://en.wikipedia.org/wiki/2027_Saarland_state_election"},
+      {"party": "FDP", "leaders": ["Jorgo Chatzimarkakis"], "source": "https://www.saarnews.com/politik/high-noon-bei-den-saar-liberalen-fdp-geht-gespalten-in-den-saar-wahlkampf/"},
+      {"party": "Grüne", "leaders": ["Anna Lahoda"], "source": "https://de.wikipedia.org/wiki/Wahl_zum_18._Landtag_des_Saarlandes"},
+      {"party": "Linke", "leaders": ["Florian Spaniol"], "source": "https://www.saarnews.com/die-linke-im-wahlkreis-neunkirchen-florian-spaniol-zum-spitzenkandidaten-fuer-die-landtagswahl-2027-gekuert/"},
+      {"party": "BSW", "leaders": ["Sascha Sprötge", "Peter Schorn"], "source": "https://sl.bsw-vg.de/bsw-saarland-stellt-sich-neu-auf-neuer-landesvorstand-und-landesliste-fuer-die-landtagswahl-2027-gewaehlt/"}
+    ],
+    "schleswig_holstein": [
+      {"party": "CDU", "leaders": ["Daniel Günther"], "source": "https://www.cdu-sh.de/artikel/daniel-guenther-zum-spitzenkandidaten-gewaehlt-liste-beschlossen"},
+      {"party": "Grüne", "leaders": ["Aminata Touré"], "source": "https://taz.de/Landtagswahl-Schleswig-Holstein-2027-Aminata-Toure-laeutet-Wahlkampf-ein/!6182248/"},
+      {"party": "SPD", "leaders": ["Ulf Kämpfer"], "source": "https://www.spd-schleswig-holstein.de/"},
+      {"party": "FDP", "leaders": ["Christopher Vogt"], "source": "https://newstime.joyn.de/themen/landtagswahlen/fdp-stellt-weichen-fuer2027-und-setzt-auf-neuen-aufbruch-kubicki-vogt-138497"},
+      {"party": "SSW", "leaders": ["Christian Dirschauer"], "source": "https://bundestagswahl-2029.com/landtagswahlen/schleswig-holstein-2027/"},
+      {"party": "AfD", "leaders": [], "source": "https://taz.de/Landtagswahl-in-Schleswig-Holstein/!6230855/"},
+      {"party": "Linke", "leaders": ["Johanna Klitzschmüller", "Finn Luca Frey"], "source": "https://taz.de/Spitzenkandidatin-der-Nord-Linken/!6213024/"},
+      {"party": "BSW", "leaders": [], "source": "https://en.wikipedia.org/wiki/2027_Schleswig-Holstein_state_election"}
+    ],
+    "nordrhein_westfalen": [
+      {"party": "CDU", "leaders": ["Hendrik Wüst"], "source": "https://www.ruhrnachrichten.de/service/landtagswahl-2027-nrw-termine-25-april-ablauf-wahlalter-stimmzettel-briefwahl-parteien-kandidaten-w1264888-2002277751/"},
+      {"party": "SPD", "leaders": ["Jochen Ott"], "source": "https://www.nrwspd.de/2026/06/13/unsere-landesliste-fuer-die-landtagswahl-2027/"},
+      {"party": "Grüne", "leaders": ["Mona Neubaur"], "source": "https://www.nw.de/nachrichten/zwischen_weser_und_rhein/24461782_NRW-Wahl-2027-Gruene-setzen-erneut-auf-Zugpferd-Neubaur.html"},
+      {"party": "FDP", "leaders": ["Henning Höne"], "source": "https://www.fdp.de/hoene-fuehrt-fdp-nrw-den-landtagswahlkampf"},
+      {"party": "AfD", "leaders": ["Martin Vincentz"], "source": "https://afd.nrw/aktuelles/2026/07/listenkandidaten-der-afd-nrw-zur-landtagswahl-2027/"},
+      {"party": "Linke", "leaders": ["Alexandra Mehdi", "Sebastian Merkens"], "source": "https://www.dielinke-nrw.de/start/aktuell/detail/news/landtagswahl-2027-die-linke-nrw-nominiert-alexandra-mehdi-und-sebastian-merkens-als-spitzenduo/"},
+      {"party": "BSW", "leaders": [], "source": "https://en.wikipedia.org/wiki/2027_North_Rhine-Westphalia_state_election"}
+    ],
+    "niedersachsen": [
+      {"party": "SPD", "leaders": ["Olaf Lies"], "source": "https://de.wikipedia.org/wiki/Wahl_zum_20._Nieders%C3%A4chsischen_Landtag"},
+      {"party": "CDU", "leaders": ["Sebastian Lechner"], "source": "https://cdu-niedersachsen.de/cdu-niedersachsen-nominiert-sebastian-lechner-zum-spitzenkandidaten-fuer-die-landtagswahl-2027/"},
+      {"party": "Grüne", "leaders": ["Julia Hamburg"], "source": "https://de.wikipedia.org/wiki/Wahl_zum_20._Nieders%C3%A4chsischen_Landtag"},
+      {"party": "AfD", "leaders": ["Klaus Wichmann"], "source": "https://de.wikipedia.org/wiki/Wahl_zum_20._Nieders%C3%A4chsischen_Landtag"},
+      {"party": "FDP", "leaders": ["Gero Hocker"], "source": "https://www.fdp-nds.de/"},
+      {"party": "Linke", "leaders": [], "source": "https://en.wikipedia.org/wiki/2027_Lower_Saxony_state_election"},
+      {"party": "BSW", "leaders": [], "source": "https://en.wikipedia.org/wiki/2027_Lower_Saxony_state_election"}
+    ],
+    "bremen": [
+      {"party": "SPD", "leaders": ["Andreas Bovenschulte"], "source": "https://www.weser-kurier.de/bremen/politik/sonderparteitag-bovenschulte-fuehrt-bremer-spd-in-die-wahl-2027-doc87nymx4kq1311bikiau1"},
+      {"party": "CDU", "leaders": ["Wiebke Winter"], "source": "https://www.weser-kurier.de/thema/buergerschaftswahl/"},
+      {"party": "Grüne", "leaders": ["Henrike Müller", "Björn Fecker"], "source": "https://www.butenunbinnen.de/nachrichten/gruene-bremen-liste-bremen-wahl-100.html"},
+      {"party": "Linke", "leaders": ["Sofia Leonidakis"], "source": "https://www.weser-kurier.de/bremen/politik/listenparteitag-bremer-linke-formiert-sich-fuer-die-buergerschaftswahl-doc87r5s2fszdsijx8535y"},
+      {"party": "BD", "leaders": [], "source": "https://en.wikipedia.org/wiki/2027_Bremen_state_election"},
+      {"party": "FDP", "leaders": ["Thore Schäck"], "source": "https://www.butenunbinnen.de/videos/bremen-fdp-wahl-spitzenkandidaten-100.html"},
+      {"party": "AfD", "leaders": ["Sergej Minich"], "source": "https://www.weser-kurier.de/bremen/politik/bremer-afd-minich-soll-bremer-afd-zurueck-in-die-buergerschaft-fuehren-doc8762kcmr89j137po890q"},
+      {"party": "BSW", "leaders": [], "source": "https://en.wikipedia.org/wiki/2027_Bremen_state_election"}
+    ]
+  }
+}
