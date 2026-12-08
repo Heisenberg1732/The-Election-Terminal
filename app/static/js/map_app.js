@@ -7400,6 +7400,10 @@ function verifiedBallotData(file, data) {
     policy = {decisions:[]}; // A missing review file must never admit speculative names.
   }
   const field = Array.isArray(data.candidates) ? "candidates" : "parties";
+  // A parliamentary election (owner, 2026-12-07): every party expected to field candidates is listed, with its leader, before any official ballot. Never the seats it holds now.
+  if (policy.showExpectedParties && field === "parties") {
+    return {...data, parties: (data.parties || []).filter((row) => !/^independents?$/i.test(row.name || "")), ballotStatus: "expected"};
+  }
   const fold = name => String(name || "").normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
   const decisions = (Array.isArray(policy.decisions) ? policy.decisions : []).filter(d => d && d.status === "accepted" && d.year === 2027
     && d.electionKey === policy.electionKey && d.entityType === policy.entityType
@@ -7528,6 +7532,11 @@ function renderItalyConstituencies(geojson) {
   citiesLayer.style("display", "none");
 }
 
+function partiesPolledFirst(parties, averaged) {
+  const rank = new Map((averaged || []).map((a, i) => [a.party, i]));
+  return [...(parties || [])].sort((a, b) => (rank.get(a.abbr) ?? 1000) - (rank.get(b.abbr) ?? 1000));
+}
+
 function italyPartyRowHtml(p) {
   return countryPartyRowHtml({
     color: p.color || NO_RESULT_COLOR,
@@ -7536,6 +7545,7 @@ function italyPartyRowHtml(p) {
     label: p.leader ? `${p.leader} (${p.abbr})` : `${p.name} (${p.abbr})`,
     rightText: "",
     note: p.leader ? p.name : "",
+    noteClass: " party-full-name",
     share: null,
   });
 }
@@ -7549,8 +7559,7 @@ function renderItalyCandidateList() {
     fetch(staticDataUrl("italy_polls.json")).then((r) => r.json()).catch(() => null),
   ]).then(([partiesData, polls]) => {
     if (mode !== "country" || activeCountryMap !== "italy") return;
-    const byAbbr = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p]));
-    const polled = polls && polls.averaged ? polls.averaged.map((a) => byAbbr[a.party]).filter(Boolean) : (partiesData.parties || []);
+    const polled = partiesPolledFirst(partiesData.parties, polls && polls.averaged);
     const colors = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p.color]));
     el.innerHTML = `
       <h3>Nationwide Results</h3>
@@ -7739,10 +7748,7 @@ function renderPolandConstituencies(geojson) {
 // One party's row: leader photo + "Leader (ABBR)" (the layout of japanPartyRowHtml, minus the vote figure there is not yet). Polling is a
 // separate section below, never mixed in here.
 function polandPartyRowHtml(p) {
-  const color = p.color || NO_RESULT_COLOR;
-  const label = p.leader ? `${p.leader} (${p.abbr})` : `${p.name} (${p.abbr})`;
-  const photoHtml = partyLeaderPhotosHtml(p, color);
-  return `<div class="candidate-row"><span>${photoHtml}${label}</span></div>`;
+  return legislativePartyRowHtml(p);
 }
 
 function renderPolandCandidateList() {
@@ -7754,8 +7760,7 @@ function renderPolandCandidateList() {
     fetch(staticDataUrl("poland_polls.json")).then((r) => r.json()).catch(() => null),
   ]).then(([partiesData, polls]) => {
     if (mode !== "country" || activeCountryMap !== "poland") return;
-    const byAbbr = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p]));
-    const polled = polls && polls.averaged ? polls.averaged.map((a) => byAbbr[a.party]).filter(Boolean) : (partiesData.parties || []);
+    const polled = partiesPolledFirst(partiesData.parties, polls && polls.averaged);
     const colors = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p.color]));
     el.innerHTML = `
       <h3>Nationwide Results</h3>
@@ -7954,10 +7959,7 @@ function renderEstoniaConstituencies(geojson) {
 // One party's row: leader photo + "Leader (ABBR)" (the layout of japanPartyRowHtml, minus the vote figure there is not yet). Polling is a
 // separate section below, never mixed in here.
 function estoniaPartyRowHtml(p) {
-  const color = p.color || NO_RESULT_COLOR;
-  const label = p.leader ? `${p.leader} (${p.abbr})` : `${p.name} (${p.abbr})`;
-  const photoHtml = partyLeaderPhotosHtml(p, color);
-  return `<div class="candidate-row"><span>${photoHtml}${label}</span></div>`;
+  return legislativePartyRowHtml(p);
 }
 
 function renderEstoniaCandidateList() {
@@ -7969,8 +7971,7 @@ function renderEstoniaCandidateList() {
     fetch(staticDataUrl("estonia_polls.json")).then((r) => r.json()).catch(() => null),
   ]).then(([partiesData, polls]) => {
     if (mode !== "country" || activeCountryMap !== "estonia") return;
-    const byAbbr = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p]));
-    const polled = polls && polls.averaged ? polls.averaged.map((a) => byAbbr[a.party]).filter(Boolean) : (partiesData.parties || []);
+    const polled = partiesPolledFirst(partiesData.parties, polls && polls.averaged);
     const colors = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p.color]));
     el.innerHTML = `
       <h3>Nationwide Results</h3>
@@ -8158,10 +8159,7 @@ function renderSlovakiaConstituencies(geojson) {
 // One party's row: leader photo + "Leader (ABBR)" (the layout of japanPartyRowHtml, minus the vote figure there is not yet). Polling is a
 // separate section below, never mixed in here.
 function slovakiaPartyRowHtml(p) {
-  const color = p.color || NO_RESULT_COLOR;
-  const label = p.leader ? `${p.leader} (${p.abbr})` : `${p.name} (${p.abbr})`;
-  const photoHtml = partyLeaderPhotosHtml(p, color);
-  return `<div class="candidate-row"><span>${photoHtml}${label}</span></div>`;
+  return legislativePartyRowHtml(p);
 }
 
 function renderSlovakiaCandidateList() {
@@ -8173,8 +8171,7 @@ function renderSlovakiaCandidateList() {
     fetch(staticDataUrl("slovakia_polls.json")).then((r) => r.json()).catch(() => null),
   ]).then(([partiesData, polls]) => {
     if (mode !== "country" || activeCountryMap !== "slovakia") return;
-    const byAbbr = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p]));
-    const polled = polls && polls.averaged ? polls.averaged.map((a) => byAbbr[a.party]).filter(Boolean) : (partiesData.parties || []);
+    const polled = partiesPolledFirst(partiesData.parties, polls && polls.averaged);
     const colors = Object.fromEntries((partiesData.parties || []).map((p) => [p.abbr, p.color]));
     el.innerHTML = `
       <h3>Nationwide Results</h3>
@@ -8363,10 +8360,7 @@ function renderAndorraConstituencies(geojson) {
 // One party's row: leader photo + "Leader (ABBR)" (the layout of japanPartyRowHtml, minus the vote figure there is not yet). Polling is a
 // separate section below, never mixed in here.
 function andorraPartyRowHtml(p) {
-  const color = p.color || NO_RESULT_COLOR;
-  const label = p.leader ? `${p.leader} (${p.abbr})` : `${p.name} (${p.abbr})`;
-  const photoHtml = partyLeaderPhotosHtml(p, color);
-  return `<div class="candidate-row"><span>${photoHtml}${label}</span></div>`;
+  return legislativePartyRowHtml(p);
 }
 
 function renderAndorraCandidateList() {
@@ -8935,7 +8929,8 @@ function legislativePartyRowHtml(p) {
     photoHtml: partyLeaderPhotosHtml(p, color),
     label,
     rightText: "",
-    note: p.leader && p.abbr ? `${p.name}${p.leaderNote ? ` · ${p.leaderNote}` : ""}` : "",     // without an abbreviation the label already carries the full name
+    note: p.leader && p.abbr && p.abbr !== p.name ? `${p.name}${p.leaderNote ? ` · ${p.leaderNote}` : ""}` : "",     // without an abbreviation the label already carries the full name
+    noteClass: " party-full-name",     // part of the row's format: result_presentation.js keeps it
     share: null,
   });
 }
@@ -9003,7 +8998,7 @@ function enterLegislativeShell(key) {
   if (pollsNavLinkEl) {
     if (ev.polls) {
       setPollsNavVisible(true);
-      pollsNavLinkEl.href = `/polls?country=${ev.iso3}`;
+      pollsNavLinkEl.href = `/polls?country=${ev.parent ? ev.key : ev.iso3}`;
     } else {
       setPollsNavVisible(false);
     }
@@ -9320,7 +9315,12 @@ function renderCombinedSidebar(ev) {
       ${candidates.length ? `<div class="candidate-list-scroll">${candidates.map(presidentialCandidateRowHtml).join("")}</div>` : `<p class="hint">Official ballot not confirmed.</p>`}
       ${countedBarHtml(0, `No votes counted yet — ${office.dateNote}`)}
       <p class="hint">Overseas voters: ${office.overseas}</p>
+      ${ev.polls ? `<div id="combined-polling-block" class="country-polling-block"></div>` : ""}
     `;
+    if (ev.polls) {
+      loadCountryPollingBlock("combined-polling-block", `/api/president/${ev.key}/polling`, `/polls/president/${ev.key}`, "Polling Average",
+        (c) => c.color || NO_RESULT_COLOR);
+    }
   });
 }
 
@@ -9385,7 +9385,10 @@ function enterCombinedShell(key) {
   setBackButtonLabel("World Map");
   resetCountySelectMode();
   setWorldNavVisible(false);
-  if (pollsNavLinkEl) setPollsNavVisible(false);
+  if (pollsNavLinkEl) {
+    setPollsNavVisible(!!ev.polls);
+    if (ev.polls) pollsNavLinkEl.href = `/polls?country=${ev.iso3}`;
+  }
   if (navDropdownElectionEl) navDropdownElectionEl.classList.add("hidden");
   if (combinedTopbarLabelEl) {
     const img = combinedTopbarLabelEl.querySelector("img");
@@ -9947,10 +9950,7 @@ function renderSwitzerlandConstituencies(geojson) {
 // One party's row: leader photo + "Leader (ABBR)" (the layout of japanPartyRowHtml, minus the vote figure there is not yet). Polling is a
 // separate section below, never mixed in here.
 function switzerlandPartyRowHtml(p) {
-  const color = p.color || NO_RESULT_COLOR;
-  const label = p.leader ? `${p.leader} (${p.abbr})` : `${p.name} (${p.abbr})`;
-  const photoHtml = partyLeaderPhotosHtml(p, color);
-  return `<div class="candidate-row"><span>${photoHtml}${label}</span></div>`;
+  return legislativePartyRowHtml(p);
 }
 
 function renderSwitzerlandCandidateList() {
@@ -10204,6 +10204,7 @@ function elsalvadorPartyRowHtml(p) {
     label: p.leader ? `${p.leader} (${p.abbr})` : `${p.name} (${p.abbr})`,
     rightText: "",
     note: p.leader ? p.name : "",
+    noteClass: " party-full-name",
     share: null,
   });
 }
@@ -10227,8 +10228,7 @@ function renderElsalvadorSidebar() {
     let body;
     if (legislative) {
       const set = polls && polls.legislative;
-      const byAbbr = Object.fromEntries(parties.map((p) => [p.abbr, p]));
-      const polled = set && set.averaged ? set.averaged.map((a) => byAbbr[a.party]).filter(Boolean) : parties;
+      const polled = partiesPolledFirst(parties, set && set.averaged);
       const g = elsalvadorDepartmentsGeojson;
       const total = g ? g.features.reduce((n, f) => n + (f.properties.seats || 0), 0) + ((g.overseas && g.overseas.seats) || 0) : null;
       body = `

@@ -1,9 +1,12 @@
 {
-"asOf": "2026-12-05",
-"entries": {
-"EV-uae": {"title": "United Arab Emirates: Federal National Council election",
- "summary": "The next vote is due in October 2027. Half of the 40-member advisory council is elected indirectly by an electoral college of selected citizens; the other half is appointed by the rulers of the seven emirates.",
- "issues": ["The limited electorate and an opaque process for choosing who may vote or stand", "The council's advisory role"],
- "wiki": ["Federal National Council"]}
-}
+ "asOf": "2026-12-05",
+ "entries": {
+  "EV-uae": {
+   "title": "United Arab Emirates: Federal National Council election",
+   "summary": "The next vote is due in October 2027 for half of the 40-member Federal National Council, an advisory body. An electoral college of selected citizens chooses those members, and the rulers of the seven emirates appoint the rest.",
+   "wiki": [
+    "Federal National Council"
+   ]
+  }
+ }
 }

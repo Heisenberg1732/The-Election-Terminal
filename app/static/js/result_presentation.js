@@ -95,6 +95,7 @@
     for (const hint of root.querySelectorAll(".hint, .candidate-row-subtitle")) {
       if (hint.matches("summary") || hint.querySelector("button, input, select")) continue;
       if (hint.matches(".parl-seats, .parl-votes") || hint.closest(".parl-seats, .parl-votes")) continue;
+      if (hint.matches(".party-full-name")) continue;      // an upcoming party list: "Leader (ABBR)" with the party's full name underneath
       const text = hint.textContent.trim();
       if (!text) continue;
       if (hint.querySelector(".candidate-row, .reporting-bar")) continue;

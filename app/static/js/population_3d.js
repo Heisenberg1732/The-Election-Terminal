@@ -618,8 +618,8 @@
     }
     for (const pin of view.pins?.list || []) if (pin.always) standing.push([pin.x, pin.unit ? pin.unit.height : FLAT_HEIGHT, pin.z, PIN.stem + 9]);
     const frame = view.host.getBoundingClientRect(), note = view.host.querySelector(".population3d-note")?.getBoundingClientRect();
-    // in sight: below the top of the map, and not behind the note that lies along it
-    const clear = ([sx, sy]) => sy >= 2 && !(note?.height && sx > note.left - frame.left && sx < note.right - frame.left && sy < note.bottom - frame.top && note.top - frame.top < height / 2);
+    // in sight: below the top of the map, inside its sides (as far as the flat map itself is), and not behind the note that lies along the top
+    const clear = ([sx, sy]) => sy >= 2 && sx >= Math.min(2, left) && sx <= Math.max(width - 2, right) && !(note?.height && sx > note.left - frame.left && sx < note.right - frame.left && sy < note.bottom - frame.top && note.top - frame.top < height / 2);
     const point = new view.THREE.Vector3();
     const onScreen = (x, y, z) => { point.set(x, y, z).project(view.eye); return [((point.x + 1) / 2) * width, ((1 - point.y) / 2) * height]; };
     const before = { ...camera };

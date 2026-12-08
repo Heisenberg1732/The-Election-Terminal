@@ -1,0 +1,345 @@
+{
+ "checkedOn": "2026-12-07",
+ "note": "Corrections to the 2027 party files (app/static/data) where the election article's headline list was short or out of date. `was` is the stale value being replaced: once the source says something else, its own value stands. The legislature party rebuild applies these itself; python -m ingestion.expected_parties_2027 applies them to the files by hand.",
+ "files": {
+  "leg_greece_parties.json": {
+   "source": "https://en.wikipedia.org/wiki/2027_Greek_parliamentary_election",
+   "update": {
+    "Alliance of Greeks": {
+     "was": {
+      "leader": "Ilias Kasidiaris"
+     },
+     "now": {
+      "leader": "Giannis Dimitrokallis",
+      "photo": null,
+      "color": "#1C2971"
+     }
+    },
+    "Coalition of the Radical Left – Progressive Alliance": {
+     "was": {
+      "abbr": "ΣΥΡΙΖΑ"
+     },
+     "now": {
+      "abbr": "SYRIZA"
+     }
+    }
+   },
+   "add": [
+    {
+     "name": "Greek Left Alliance",
+     "abbr": "ELAS",
+     "article": null,
+     "color": "#a40044",
+     "leader": "Alexis Tsipras",
+     "photo": "/static/images/portraits/Q312015.png"
+    },
+    {
+     "name": "Hope for Democracy",
+     "abbr": "ELPIDA",
+     "article": null,
+     "color": "#E0B959",
+     "leader": "Maria Karystianou",
+     "photo": "/static/images/portraits/Q132745047.png"
+    },
+    {
+     "name": "MeRA25",
+     "abbr": "MeRA25",
+     "article": null,
+     "color": "#EF3F24",
+     "leader": "Yanis Varoufakis",
+     "photo": "/static/images/portraits/Q40688.png"
+    },
+    {
+     "name": "Voice of Reason",
+     "abbr": null,
+     "article": null,
+     "color": "#020C6A",
+     "leader": "Afroditi Latinopoulou",
+     "photo": null
+    }
+   ]
+  },
+  "leg_fiji_parties.json": {
+   "source": "https://en.wikipedia.org/wiki/Next_Fijian_general_election",
+   "add": [
+    {
+     "name": "Unity Fiji",
+     "abbr": null,
+     "article": null,
+     "color": "#20B2AA",
+     "leader": "Savenaca Narube",
+     "photo": null
+    },
+    {
+     "name": "Fiji Labour Party",
+     "abbr": "FLP",
+     "article": null,
+     "color": "#FF0000",
+     "leader": "Mahendra Chaudhry",
+     "photo": "/static/images/portraits/Q558880.png"
+    },
+    {
+     "name": "We Unite Fiji Party",
+     "abbr": null,
+     "article": null,
+     "color": "#7E277C",
+     "leader": "Ruveni Nadalo",
+     "photo": null
+    },
+    {
+     "name": "All Peoples Party",
+     "abbr": null,
+     "article": null,
+     "color": "#808080",
+     "leader": "Abel Camillo",
+     "photo": null
+    },
+    {
+     "name": "NextGen Alliance Party",
+     "abbr": null,
+     "article": null,
+     "color": "#F26F08",
+     "leader": "Apisai Moce",
+     "photo": null
+    },
+    {
+     "name": "One Nation",
+     "abbr": null,
+     "article": null,
+     "color": "#429EFC",
+     "leader": "Tupou Draunidalo",
+     "photo": null
+    },
+    {
+     "name": "Liberation of Fiji Party",
+     "abbr": null,
+     "article": null,
+     "color": "#F7AE0F",
+     "leader": "Manoa Malani & Veronica Malani",
+     "photo": null
+    }
+   ]
+  },
+  "leg_canada_pei_parties.json": {
+   "source": "https://en.wikipedia.org/wiki/2027_Prince_Edward_Island_general_election",
+   "update": {
+    "Liberal Party of Prince Edward Island": {
+     "was": {
+      "leader": "Hal Perry"
+     },
+     "now": {
+      "leader": "Dan Kutcher",
+      "photo": null,
+      "leaderNote": null
+     }
+    }
+   },
+   "add": [
+    {
+     "name": "New Democratic Party of Prince Edward Island",
+     "abbr": "NDP",
+     "article": null,
+     "color": "#FF9900",
+     "leader": "Thomas Burleigh",
+     "photo": null,
+     "outgoingSeats": 0
+    },
+    {
+     "name": "Island Party",
+     "abbr": "Island",
+     "article": null,
+     "color": "#532618",
+     "leader": "Mike McCormick",
+     "photo": null,
+     "outgoingSeats": 0
+    }
+   ]
+  },
+  "leg_canada_alberta_parties.json": {
+   "source": "https://en.wikipedia.org/wiki/Peter_Guthrie_(politician)",
+   "update": {
+    "Progressive Tory Party of Alberta": {
+     "was": {
+      "leader": "Peter Guthrie"
+     },
+     "now": {
+      "leader": null,
+      "photo": null,
+      "leaderNote": null
+     }
+    }
+   },
+   "add": [
+    {
+     "name": "Alberta Liberal Party",
+     "abbr": "Liberal",
+     "article": null,
+     "color": "#EA6D6A",
+     "leader": "John Roggeveen",
+     "photo": null,
+     "outgoingSeats": 0
+    },
+    {
+     "name": "Green Party of Alberta",
+     "abbr": "Green",
+     "article": null,
+     "color": "#22BB00",
+     "leader": "James Anderson",
+     "photo": null,
+     "outgoingSeats": 0
+    },
+    {
+     "name": "Wildrose Loyalty Coalition",
+     "abbr": "WLC",
+     "article": null,
+     "color": "#E578CB",
+     "leader": "Paul Hinman",
+     "photo": null,
+     "outgoingSeats": 0
+    },
+    {
+     "name": "Wildrose Independence Party of Alberta",
+     "abbr": "WIP",
+     "article": null,
+     "color": "#0057A0",
+     "leader": null,
+     "photo": null,
+     "outgoingSeats": 0
+    },
+    {
+     "name": "Republican Party of Alberta",
+     "abbr": "RPA",
+     "article": null,
+     "color": "#EE1100",
+     "leader": null,
+     "photo": null,
+     "outgoingSeats": 0
+    }
+   ]
+  },
+  "leg_png_parties.json": {
+   "source": "https://en.wikipedia.org/wiki/People's_Progress_Party",
+   "update": {
+    "People's Progress Party": {
+     "was": {
+      "leader": "Julius Chan"
+     },
+     "now": {
+      "leader": "Douglas Tomuriesa",
+      "photo": null
+     }
+    }
+   }
+  },
+  "leg_finland_parties.json": {
+   "source": "https://en.wikipedia.org/wiki/2027_Finnish_parliamentary_election",
+   "update": {
+    "Social Democratic Party of Finland,Social Democrats of Finland,Demars": {
+     "was": {},
+     "now": {
+      "name": "Social Democratic Party of Finland"
+     }
+    }
+   }
+  },
+  "leg_lesotho_parties.json": {
+   "source": "https://en.wikipedia.org/wiki/Basotho_National_Party",
+   "update": {
+    "Basotho National Party": {
+     "was": {
+      "abbr": "BCP"
+     },
+     "now": {
+      "abbr": "BNP"
+     }
+    }
+   }
+  },
+  "leg_canada_manitoba_parties.json": {
+   "source": "https://en.wikipedia.org/wiki/2027_Manitoba_general_election",
+   "add": [
+    {
+     "name": "Keystone Party of Manitoba",
+     "abbr": "Keystone",
+     "article": null,
+     "color": "#5E419B",
+     "leader": "Kevin Friesen",
+     "photo": null,
+     "outgoingSeats": 0
+    },
+    {
+     "name": "Green Party of Manitoba",
+     "abbr": "Green",
+     "article": null,
+     "color": "#3D9B35",
+     "leader": "Janine Gibson",
+     "photo": null,
+     "outgoingSeats": 0
+    },
+    {
+     "name": "Communist Party of Canada – Manitoba",
+     "abbr": null,
+     "article": null,
+     "color": "#B22222",
+     "leader": "Cam Scott",
+     "photo": null,
+     "outgoingSeats": 0
+    }
+   ]
+  },
+  "leg_uk_ni_parties.json": {
+   "source": "https://en.wikipedia.org/wiki/Next_Northern_Ireland_Assembly_election",
+   "add": [
+    {
+     "name": "Green Party Northern Ireland",
+     "abbr": "Green",
+     "article": null,
+     "color": "#8DC63F",
+     "leader": "Mal O'Hara",
+     "photo": null,
+     "outgoingSeats": 0
+    },
+    {
+     "name": "Aontú",
+     "abbr": "Aontú",
+     "article": null,
+     "color": "#44532A",
+     "leader": "Peadar Tóibín",
+     "photo": null,
+     "outgoingSeats": 0
+    }
+   ]
+  },
+  "leg_montenegro_parties.json": {
+   "source": "https://en.wikipedia.org/wiki/2027_Montenegrin_parliamentary_election",
+   "update": {
+    "Europe Now! Movement": {
+     "was": {
+      "abbr": "PES—DCG—UDSH"
+     },
+     "now": {
+      "abbr": "PES"
+     }
+    }
+   },
+   "add": [
+    {
+     "name": "Democratic Montenegro",
+     "abbr": "DCG",
+     "article": null,
+     "color": "#E21A22",
+     "leader": "Aleksa Bečić",
+     "photo": null
+    },
+    {
+     "name": "Social Democratic Party of Montenegro",
+     "abbr": "SDP",
+     "article": null,
+     "color": "#E90007",
+     "leader": "Ivan Vujović",
+     "photo": null
+    }
+   ]
+  }
+ }
+}

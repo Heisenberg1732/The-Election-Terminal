@@ -1,8 +1,11 @@
-"""Builds app/static/data/election_backgrounds.json: the short "Background" note shown above an election's results (app/static/js/election_background.js).
+"""Builds app/static/data/election_backgrounds.json: the short standfirst shown above an election's results (app/static/js/election_background.js).
+
+Style (owner, 2026-12-07: as NBC News introduces a race): a headline and two or three plain sentences, always visible, no bullet lists and no label. Say who is running and what they are
+(title, party, what they did before), why the office is in play (incumbent seeking another term and how they last won; retiring, term-limited), and what is at stake or weighing on voters.
 
 The notes are in ingestion/election_backgrounds/*.json, each with what it was written from; nothing here fetches or generates text. They are written by hand, except
 us_primaries_calendar.json, which ingestion.draft_primary_backgrounds drafts from facts in the database. A file holds {"asOf": "YYYY-MM-DD", "entries": {key: {"title", "summary",
-"issues": [...], "wiki": [English Wikipedia article titles], "links": [[label, url]], "basis": "what else it rests on"}}}. At least one of wiki, links or basis is required; none of the
+"wiki": [English Wikipedia article titles], "links": [[label, url]], "basis": "what else it rests on"}}}. At least one of wiki, links or basis is required; none of the
 three is published (the notes on the site carry no links: owner, 2026-12-05). Keys are the ones election_background.js asks for; a U.S. state's note is written with its postal code
 (US-2026-SENATE-GA, US-2026-SENATE_PRIMARY-GA) and published under its FIPS code, which is what the map holds. A primary view asks only for _PRIMARY keys.
 
@@ -23,9 +26,7 @@ from ingestion.atomic_write import atomic_write_json
 SOURCE_DIR = Path(__file__).resolve().parent / "election_backgrounds"
 OUT_PATH = Path(__file__).resolve().parents[1] / "app" / "static" / "data" / "election_backgrounds.json"
 
-MAX_SUMMARY = 560
-MAX_ISSUES = 5
-MAX_ISSUE = 170
+MAX_SUMMARY = 420          # two or three sentences
 
 FIPS = dict(zip(
     "AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY AS GU MP PR VI".split(),
@@ -40,15 +41,15 @@ def published_key(key: str) -> str:
 
 
 def note(key: str, entry: dict, as_of: str) -> dict:
-    title, summary, issues = entry["title"].strip(), entry["summary"].strip(), [i.strip() for i in entry.get("issues", [])]
+    title, summary = entry["title"].strip(), entry["summary"].strip()
     links = [url for _label, url in entry.get("links", [])]
     if not title or not summary or len(summary) > MAX_SUMMARY:
         raise ValueError(f"{key}: needs a title and a summary of at most {MAX_SUMMARY} characters (has {len(summary)})")
-    if len(issues) > MAX_ISSUES or any(not i or len(i) > MAX_ISSUE for i in issues):
-        raise ValueError(f"{key}: at most {MAX_ISSUES} issues of at most {MAX_ISSUE} characters each")
+    if entry.get("issues"):
+        raise ValueError(f"{key}: no bullet lists -- work what matters into the sentences")
     if not (entry.get("wiki") or links or entry.get("basis")) or not all(url.startswith("https://") for url in links):
         raise ValueError(f"{key}: needs to say what it was written from (wiki, https links or basis)")
-    return {"title": title, "summary": summary, "issues": issues, "asOf": entry.get("asOf", as_of)}
+    return {"title": title, "summary": summary, "asOf": entry.get("asOf", as_of)}
 
 
 def build(source_dir: Path = SOURCE_DIR) -> dict:

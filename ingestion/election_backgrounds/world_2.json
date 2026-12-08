@@ -1,53 +1,89 @@
 {
-"asOf": "2026-12-05",
-"entries": {
-"DEU-MV-2026": {"title": "Mecklenburg-Vorpommern: 2026 state election",
- "summary": "Minister-President Manuela Schwesig's SPD, governing with The Left, defended a state it has led since 1998 against a surging AfD, two weeks after the AfD's strong showing in Saxony-Anhalt.",
- "issues": ["Stopping or enabling the AfD's rise", "The federal government crisis under Chancellor Friedrich Merz", "Internal security, migration, education and energy policy"],
- "wiki": ["2026 Mecklenburg-Vorpommern state election"]},
-"HUN-2026": {"title": "Hungary: 2026 parliamentary election",
- "summary": "Prime Minister Viktor Orbán's Fidesz–KDNP, in power for 16 years, faced its strongest challenge from Péter Magyar, a former Fidesz member leading the centre-right Tisza Party.",
- "issues": ["Ending or extending the Orbán era", "Relations with Ukraine and the Druzhba oil pipeline dispute", "Allegations that the government compromised national sovereignty", "Safety and pollution scandals at the Samsung SDI battery plant in Göd"],
- "wiki": ["2026 Hungarian parliamentary election"]},
-"ISL-2026": {"title": "Iceland: 2026 referendum on EU membership talks",
- "summary": "Icelanders voted on whether to resume negotiations to join the European Union, suspended since 2013. The coalition formed after the 2024 election had promised the referendum.",
- "issues": ["Control of fisheries", "Sovereignty and the existing European Economic Area arrangement", "The economy, the króna, the euro and the cost of living", "Security in the North Atlantic, including the Greenland crisis"],
- "wiki": ["2026 Icelandic European Union membership negotiations referendum"]},
-"ISR-2026": {"title": "Israel: 2026 Knesset election",
- "summary": "The first Knesset to serve a full term since 1988 ended after mass protests over judicial reform, the 7 October attacks, the Gaza war and coalition crises. Prime Minister Benjamin Netanyahu's bloc faced a change bloc that included new parties led by Gadi Eisenkot and Naftali Bennett.",
- "issues": ["National security, including Hamas and Hezbollah", "A state commission of inquiry into 7 October", "Military conscription of Haredi men", "Cost of living and crime", "A constitution and prime-ministerial term limits"],
- "wiki": ["2026 Israeli legislative election"]},
-"ITA-next": {"title": "Italy: next general election",
- "summary": "An election is due by 22 December 2027. Prime Minister Giorgia Meloni of Brothers of Italy, whose cabinet became the longest-serving in post-war Italy in 2026, is seeking a second term.",
- "issues": ["Immigration, law and order, and public protest laws", "Constitutional reform", "The government's conservative record on social issues"],
- "wiki": ["2027 Italian general election"]},
-"JPN-2026": {"title": "Japan: 2026 House of Representatives election",
- "summary": "Prime Minister Sanae Takaichi called a snap election about four months into office, seeking a majority and a mandate after Komeito left the LDP's coalition. Komeito merged with the Constitutional Democrats into the new Centrist Reform Alliance.",
- "issues": ["A referendum on Takaichi's leadership", "Spending, tax cuts and the consumption tax on food", "Defence and a new security strategy", "The LDP slush fund scandal and political donation rules", "Foreign purchases of housing and land"],
- "wiki": ["2026 Japanese general election"]},
-"KAZ-2026": {"title": "Kazakhstan: 2026 Kurultai election",
- "summary": "The first election to the 145-seat Kurultai, the single chamber created by the 2026 constitution to replace the two-house parliament, returned to party-list proportional representation. Seven parties competed.",
- "issues": ["Living standards, inflation and utility costs", "Taxation", "Governance under the new constitution", "Environment, water and public health"],
- "wiki": ["2026 Kazakh legislative election"]},
-"MLT-2026": {"title": "Malta: 2026 general election",
- "summary": "Prime Minister Robert Abela's Labour Party, in government since 2013, sought a fourth consecutive term in a snap vote against the Nationalist Party under new leader Alex Borg.",
- "issues": ["Cost of living, purchasing power and the economy", "Immigration and housing", "The early election, called after the Manoel Island deal and amid the war in Iran"],
- "wiki": ["2026 Maltese general election"]},
-"MNG-next": {"title": "Mongolia: 2027 presidential election",
- "summary": "The vote was brought forward to 25 February 2027 after President Ukhnaagiin Khürelsükh resigned in November 2026 over a corruption allegation that has not been proven. The parliamentary speaker succeeded him in the interim.",
- "issues": ["The corruption allegations behind the first voluntary presidential resignation", "Who succeeds Khürelsükh"],
- "wiki": ["2027 Mongolian presidential election"]},
-"MAR-2026": {"title": "Morocco: 2026 House of Representatives election",
- "summary": "The RNI-led government of Aziz Akhannouch, in coalition with PAM and Istiqlal since 2021, faced voters for the 395-seat house. The king appoints the prime minister from the party winning the most seats.",
- "issues": ["Youth-led protests of September and October 2025", "Jobs, housing and public services", "Drawing younger voters to the polls"],
- "wiki": ["2026 Moroccan general election"]},
-"NPL-2026": {"title": "Nepal: 2026 general election",
- "summary": "This early election followed youth protests in September 2025 that brought down Prime Minister K. P. Sharma Oli. The Rastriya Swatantra Party, with Balen Shah as its candidate for prime minister, challenged the established parties.",
- "issues": ["Corruption and nepotism among the political elite", "Youth unemployment, a stagnant economy and emigration", "Good governance, administrative reform and term limits"],
- "wiki": ["2026 Nepalese general election"]},
-"NZL-2026": {"title": "New Zealand: 2026 general election",
- "summary": "Prime Minister Christopher Luxon's National Party, governing with ACT and New Zealand First, sought a second term against Labour under Chris Hipkins, the Greens, Te Pāti Māori and others.",
- "issues": ["Cost of living, petrol prices and the economy", "Healthcare and housing", "Jobs, poverty and crime", "Treaty of Waitangi, the Waitangi Tribunal and the Māori electorates", "Immigration"],
- "wiki": ["2026 New Zealand general election"]}
-}
+ "asOf": "2026-12-05",
+ "entries": {
+  "DEU-MV-2026": {
+   "title": "Mecklenburg-Vorpommern: 2026 state election",
+   "summary": "Minister-President Manuela Schwesig's SPD, governing with The Left, defended a state it has led since 1998 against a surging AfD, two weeks after that party's strong showing in Saxony-Anhalt. The vote was also a test of Chancellor Friedrich Merz's troubled federal government.",
+   "wiki": [
+    "2026 Mecklenburg-Vorpommern state election"
+   ]
+  },
+  "HUN-2026": {
+   "title": "Hungary: 2026 parliamentary election",
+   "summary": "Prime Minister Viktor Orbán, in power for 16 years, faced his strongest challenge from Péter Magyar, a former Fidesz member leading the centre-right Tisza Party. Relations with Ukraine, charges that national sovereignty had been compromised and a battery plant pollution scandal fed the fight.",
+   "wiki": [
+    "2026 Hungarian parliamentary election"
+   ]
+  },
+  "ISL-2026": {
+   "title": "Iceland: 2026 referendum on EU membership talks",
+   "summary": "Icelanders voted on whether to resume talks to join the European Union, suspended since 2013, in a referendum promised by the coalition formed after the 2024 election. Control of fisheries, sovereignty, the króna and security in the North Atlantic divided the two sides.",
+   "wiki": [
+    "2026 Icelandic European Union membership negotiations referendum"
+   ]
+  },
+  "ISR-2026": {
+   "title": "Israel: 2026 Knesset election",
+   "summary": "Prime Minister Benjamin Netanyahu's bloc faced a change bloc including new parties led by Gadi Eisenkot and Naftali Bennett. The first full-term Knesset since 1988 ended after judicial reform protests, the 7 October attacks and the Gaza war, with Haredi conscription still unresolved.",
+   "wiki": [
+    "2026 Israeli legislative election"
+   ]
+  },
+  "ITA-next": {
+   "title": "Italy: next general election",
+   "summary": "An election is due by 22 December 2027. Prime Minister Giorgia Meloni of Brothers of Italy, whose cabinet became the longest-serving in post-war Italy in 2026, is seeking a second term on a record that includes tough lines on immigration and public order and plans for constitutional reform.",
+   "wiki": [
+    "2027 Italian general election"
+   ]
+  },
+  "JPN-2026": {
+   "title": "Japan: 2026 House of Representatives election",
+   "summary": "Prime Minister Sanae Takaichi called a snap election about four months into office, seeking a majority after Komeito left her coalition and joined the Constitutional Democrats in a new Centrist Reform Alliance. Tax cuts, defence and the LDP's slush fund scandal loomed over the vote.",
+   "wiki": [
+    "2026 Japanese general election"
+   ]
+  },
+  "KAZ-2026": {
+   "title": "Kazakhstan: 2026 Kurultai election",
+   "summary": "Seven parties competed in the first election to the 145-seat Kurultai, the single chamber that replaced the two-house parliament under the 2026 constitution. All seats were filled from party lists, with inflation, utility costs and taxes on voters' minds.",
+   "wiki": [
+    "2026 Kazakh legislative election"
+   ]
+  },
+  "MLT-2026": {
+   "title": "Malta: 2026 general election",
+   "summary": "Prime Minister Robert Abela's Labour, in government since 2013, sought a fourth straight term in a snap vote against a Nationalist Party under new leader Alex Borg. The cost of living, immigration, housing and the early call itself were at issue.",
+   "wiki": [
+    "2026 Maltese general election"
+   ]
+  },
+  "MNG-next": {
+   "title": "Mongolia: 2027 presidential election",
+   "summary": "The vote was brought forward to 25 February 2027 after President Ukhnaagiin Khürelsükh resigned in November 2026 over a corruption allegation that has not been proven, the first voluntary presidential resignation. The parliamentary speaker took over in the interim.",
+   "wiki": [
+    "2027 Mongolian presidential election"
+   ]
+  },
+  "MAR-2026": {
+   "title": "Morocco: 2026 House of Representatives election",
+   "summary": "Aziz Akhannouch's RNI, governing with PAM and Istiqlal since 2021, faced voters for the 395-seat house a year after youth-led protests over jobs, housing and public services. The king appoints the prime minister from whichever party wins the most seats.",
+   "wiki": [
+    "2026 Moroccan general election"
+   ]
+  },
+  "NPL-2026": {
+   "title": "Nepal: 2026 general election",
+   "summary": "This early election followed youth protests that brought down Prime Minister K. P. Sharma Oli in September 2025. The Rastriya Swatantra Party, with Balen Shah as its candidate for prime minister, challenged the established parties over corruption, unemployment and emigration.",
+   "wiki": [
+    "2026 Nepalese general election"
+   ]
+  },
+  "NZL-2026": {
+   "title": "New Zealand: 2026 general election",
+   "summary": "Prime Minister Christopher Luxon's National, governing with ACT and New Zealand First, sought a second term against Chris Hipkins' Labour, the Greens, Te Pāti Māori and others. The cost of living, healthcare, housing and Treaty of Waitangi questions dominated.",
+   "wiki": [
+    "2026 New Zealand general election"
+   ]
+  }
+ }
 }

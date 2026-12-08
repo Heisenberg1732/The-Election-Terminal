@@ -1,44 +1,278 @@
 {
-"asOf": "2026-12-05",
-"entries": {
- "US-2026-GOVERNOR_PRIMARY-AK": {"title": "Alaska: 2026 governor primary", "summary": "Mike Dunleavy was term-limited, and 17 candidates shared one all-party ballot on 18 August, with the top four advancing to a ranked-choice general election. The field included Dave Bronson, Bernadette Wilson, Treg Taylor, Click Bishop and Adam Crum.", "issues": ["A crowded field in which candidates struggled to stand apart", "The all-candidate, top-four primary"], "wiki": ["2026 Alaska gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-AL": {"title": "Alabama: 2026 governor primary", "summary": "Kay Ivey was term-limited. On 19 May, Senator Tommy Tuberville faced Ken McFeeters and Will Santivasci for the Republican nomination, and former Senator Doug Jones faced several Democrats including Will Boyd and Yolanda Flowers.", "issues": ["Succession to an open governorship", "A possible rematch of the 2020 Senate race between Tuberville and Jones"], "wiki": ["2026 Alabama gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-AR": {"title": "Arkansas: 2026 governor primary", "summary": "On 3 March, Republican Governor Sarah Huckabee Sanders sought a second term, and Democrats chose between Fredrick Love and businesswoman Supha Xayprasith-Mays.", "issues": [], "wiki": ["2026 Arkansas gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-AZ": {"title": "Arizona: 2026 governor primary", "summary": "On 21 July, Democratic Governor Katie Hobbs sought renomination, while Republicans chose among Representatives Andy Biggs and David Schweikert, Ken Miceli and Scott Neely. Karrin Taylor Robson had withdrawn. Candidates ran with lieutenant governor running mates for the first time.", "issues": ["Which Republican could best challenge Hobbs", "The new joint ticket with a lieutenant governor"], "wiki": ["2026 Arizona gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-CA": {"title": "California: 2026 governor primary", "summary": "With Gavin Newsom barred from a third term, 61 candidates of all parties were on the 2 June ballot, from which only the top two would advance. The field included Xavier Becerra, Steve Hilton, former Representative Katie Porter and San Jose Mayor Matt Mahan.", "issues": ["A very large field under the top-two system"], "wiki": ["2026 California gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-CO": {"title": "Colorado: 2026 governor primary", "summary": "Jared Polis was term-limited. On 30 June, Democrats chose between Attorney General Phil Weiser and Senator Michael Bennet. Republicans chose among Victor Marx, Scott Bottoms and Barbara Kirkmeyer, and both of Marx's rivals said they would not endorse Marx.", "issues": ["Two prominent Democrats competing for an open governorship", "Divisions among Republicans over Marx"], "wiki": ["2026 Colorado gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-CT": {"title": "Connecticut: 2026 governor primary", "summary": "On 11 August, Governor Ned Lamont, seeking a third term, was challenged by state representative Josh Elliott, who argued the state needed more progressive leadership. State senator Ryan Fazio was the Republican nominee.", "issues": ["A progressive challenge to the governor", "Whether Lamont should serve a third term"], "wiki": ["2026 Connecticut gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-DC": {"title": "Washington, D.C.: 2026 mayoral primary", "summary": "Mayor Muriel Bowser did not seek a fourth term, opening the 16 June primary that usually settles District races. Democrats included Councilmember Janeese Lewis George, Kenyan McDuffie, Yaida Ford and Gary Goodweather.", "issues": ["Succession after three Bowser terms"], "wiki": ["2026 Washington, D.C., mayoral election"]},
- "US-2026-GOVERNOR_PRIMARY-FL": {"title": "Florida: 2026 governor primary", "summary": "Ron DeSantis was term-limited. On 18 August, Republicans chose among a large field including Representative Byron Donalds, Lieutenant Governor Jay Collins, former House Speaker Paul Renner and James Fishback. Democrats included former Representative David Jolly.", "issues": ["Who would succeed DeSantis", "Casey DeSantis's decision not to run"], "wiki": ["2026 Florida gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-GA": {"title": "Georgia: 2026 governor primary", "summary": "Brian Kemp was term-limited. Republicans voted on 19 May and again in a 16 June runoff between Lieutenant Governor Burt Jones, endorsed by Trump, and healthcare executive Rick Jackson, who spent heavily from a personal fortune; Brad Raffensperger and Chris Carr also ran. Democrats included Keisha Lance Bottoms, Geoff Duncan, Jason Esteves and Mike Thurmond.", "issues": ["Closeness to Trump versus ties to Kemp", "Heavy personal spending by Jackson", "A crowded Democratic field that included a former Republican lieutenant governor"], "wiki": ["2026 Georgia gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-GU": {"title": "Guam: 2026 governor primary", "summary": "Lou Leon Guerrero was term-limited. On 1 August, Democrats chose among tickets headed by Therese Terlaje, Joe San Agustin and Josh Tenorio, and Republicans between Vicente Ada and Frank Blas Jr.", "issues": ["Succession to an open governorship"], "wiki": ["2026 Guamanian gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-HI": {"title": "Hawaii: 2026 governor primary", "summary": "On 8 August, Democratic Governor Josh Green sought a second term against several primary challengers, and Republicans chose between businessman Gary Cordery and Ken Fujiyama.", "issues": [], "wiki": ["2026 Hawaii gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-IA": {"title": "Iowa: 2026 governor primary", "summary": "Kim Reynolds did not run again. On 2 June, Representative Randy Feenstra, endorsed by Trump and seen as the front-runner, faced Zach Lahn, Eddie Andrews, Brad Sherman and Adam Steen. Rob Sand was the only Democrat on the ballot.", "issues": ["A crowded Republican race for an open governorship", "The weight of Trump's endorsement", "Democrats' hopes of winning the office"], "wiki": ["2026 Iowa gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-ID": {"title": "Idaho: 2026 governor primary", "summary": "On 19 May, Republican Governor Brad Little sought a third term against several challengers, and Democrats chose among Terri Pickens, Maxine Durand, Jill Kirkham and Chanelle Torrez.", "issues": [], "wiki": ["2026 Idaho gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-IL": {"title": "Illinois: 2026 governor primary", "summary": "On 17 March, Democratic Governor JB Pritzker sought a third term, with a new running mate, Christian Mitchell. Republicans chose among Darren Bailey, the 2022 nominee, Ted Dabrowski, Rick Heidner and others.", "issues": ["Which Republican would challenge Pritzker"], "wiki": ["2026 Illinois gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-KS": {"title": "Kansas: 2026 governor primary", "summary": "Laura Kelly was term-limited. On 4 August, Democrats chose among state senators Cindy Holscher and Ethan Corson and Overland Park's Curt Skoog, and Republicans picked from a crowded field that included Senate President Ty Masterson.", "issues": ["Whether Democrats could hold the office after Kelly", "A large Republican field"], "wiki": ["2026 Kansas gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-MA": {"title": "Massachusetts: 2026 governor primary", "summary": "On 1 September, Democratic Governor Maura Healey was unopposed for renomination. Republicans chose between businessmen Mike Minogue and Brian Shortsleeve.", "issues": [], "wiki": ["2026 Massachusetts gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-MD": {"title": "Maryland: 2026 governor primary", "summary": "On 23 June, Democratic Governor Wes Moore faced a lightly known challenger. Republicans had a large field that included Dan Cox, the 2022 nominee, and campaigned against Moore's economic record; former Governor Larry Hogan stayed out.", "issues": ["Taxes and the governor's handling of the economy", "Higher vehicle registration fees", "Hogan's decision not to run"], "wiki": ["2026 Maryland gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-ME": {"title": "Maine: 2026 governor primary", "summary": "Janet Mills was term-limited. The 9 June ranked-choice primaries drew a close five-way Democratic race among Nirav Shah, Hannah Pingree, Troy Jackson, Shenna Bellows and Angus King III, three of whom asked supporters to rank one another. Republicans included Bobby Charles, Jonathan Bush, Garrett Mason and Ben Midgley.", "issues": ["A late alliance among three Democrats", "Republican opposition to ranked-choice voting"], "wiki": ["2026 Maine gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-MI": {"title": "Michigan: 2026 governor primary", "summary": "Gretchen Whitmer was term-limited. On 4 August, Secretary of State Jocelyn Benson faced Chris Swanson for the Democratic nomination. Representative John James faced businessman Perry Johnson for the Republican one after several rivals withdrew and endorsed James.", "issues": ["Succession to an open governorship", "Consolidation in the Republican field"], "wiki": ["2026 Michigan gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-MN": {"title": "Minnesota: 2026 governor primary", "summary": "Tim Walz dropped a third-term bid in January after a fraud scandal in state-funded social services. On 11 August, Senator Amy Klobuchar faced minor Democratic-Farmer-Labor opposition, while Republicans chose among House Speaker Lisa Demuth, Mike Lindell, endorsed by Trump, and Kendall Qualls, endorsed by the state party.", "issues": ["Fraud in state social-service programmes", "Competing presidential and state party endorsements"], "wiki": ["2026 Minnesota gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-NE": {"title": "Nebraska: 2026 governor primary", "summary": "On 12 May, Republican Governor Jim Pillen sought a second term against several challengers, and Democrats chose between former state senator Lynne Walz and Larry Marvin.", "issues": [], "wiki": ["2026 Nebraska gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-NH": {"title": "New Hampshire: 2026 governor primary", "summary": "On 8 September, Republican Governor Kelly Ayotte sought a second two-year term against two challengers. Cinde Warmington sought the Democratic nomination.", "issues": [], "wiki": ["2026 New Hampshire gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-NM": {"title": "New Mexico: 2026 governor primary", "summary": "Michelle Lujan Grisham was term-limited. On 2 June, Democrats chose between former Interior Secretary Deb Haaland and Bernalillo County District Attorney Sam Bregman, and Republicans among Gregg Hull, Doug Turner and Duke Rodriguez.", "issues": ["Succession to an open governorship"], "wiki": ["2026 New Mexico gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-NV": {"title": "Nevada: 2026 governor primary", "summary": "On 9 June, Republican Governor Joe Lombardo sought renomination against several challengers, and Attorney General Aaron Ford headed a Democratic field of several.", "issues": ["Which Democrat would challenge Lombardo"], "wiki": ["2026 Nevada gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-NY": {"title": "New York: 2026 governor primary", "summary": "Governor Kathy Hochul was once seen as open to a primary challenge, but Lieutenant Governor Antonio Delgado ended a bid in February after Hochul gained the party's backing and endorsements from Zohran Mamdani and Alexandria Ocasio-Cortez. For Republicans, Bruce Blakeman had Trump's endorsement after Elise Stefanik withdrew. Primary day was 23 June.", "issues": ["Hochul's approval and record", "The collapse of the challenges before primary day"], "wiki": ["2026 New York gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-OH": {"title": "Ohio: 2026 governor primary", "summary": "Mike DeWine was term-limited. On 5 May, Vivek Ramaswamy faced limited Republican opposition from Casey Putsch, and Amy Acton was unopposed for the Democratic nomination.", "issues": ["Succession to an open governorship"], "wiki": ["2026 Ohio gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-OK": {"title": "Oklahoma: 2026 governor primary", "summary": "Kevin Stitt was term-limited. Republicans voted on 16 June, with an August runoff, in a large field that included Attorney General Gentner Drummond, Mike Mazzei, Charles McCall and Chip Keating. Democrats chose among Cyndi Munson, Arya Azma and Connie Johnson.", "issues": ["A crowded Republican race decided in a runoff"], "wiki": ["2026 Oklahoma gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-OR": {"title": "Oregon: 2026 governor primary", "summary": "On 19 May, Democratic Governor Tina Kotek sought a second term against several challengers. Christine Drazan, the 2022 nominee, was in a large Republican field that included Ed Diehl, Danielle Bethell and Chris Dudley.", "issues": ["Which Republican would take on Kotek"], "wiki": ["2026 Oregon gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-PA": {"title": "Pennsylvania: 2026 governor primary", "summary": "On 19 May, Democratic Governor Josh Shapiro sought a second term and state Treasurer Stacy Garrity sought the Republican nomination. State senator Doug Mastriano, the 2022 nominee, did not run.", "issues": [], "wiki": ["2026 Pennsylvania gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-RI": {"title": "Rhode Island: 2026 governor primary", "summary": "Governor Dan McKee faced a competitive 9 September Democratic primary against Helena Foulkes, a former CVS executive, driven less by ideology than by the governor's unpopularity. Republicans chose between Aaron Guckian and Elaine Pelino.", "issues": ["Anger over the long closure of the Washington Bridge", "McKee's low approval"], "wiki": ["2026 Rhode Island gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-SC": {"title": "South Carolina: 2026 governor primary", "summary": "Henry McMaster was term-limited. Republicans voted on 9 June, with a 23 June runoff, in a field including Lieutenant Governor Pamela Evette, Attorney General Alan Wilson, Representatives Nancy Mace and Ralph Norman and Rom Reddy. Democrats chose among Jermaine Johnson, Billy Webster and Mullins McLeod.", "issues": ["Trump's endorsements, first of Evette and later of both runoff candidates", "A crowded race for an open governorship"], "wiki": ["2026 South Carolina gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-SD": {"title": "South Dakota: 2026 governor primary", "summary": "Governor Larry Rhoden, who took office when Kristi Noem left for the cabinet, sought a first full term on 2 June against Toby Doeden, House Speaker Jon Hansen and Representative Dusty Johnson. With no one reaching 35%, a runoff followed on 28 July. Democrat Dan Ahlers also ran.", "issues": ["A four-way Republican contest", "The state's first runoff for governor"], "wiki": ["2026 South Dakota gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-TN": {"title": "Tennessee: 2026 governor primary", "summary": "Bill Lee was term-limited. On 6 August, Senator Marsha Blackburn faced Representative John Rose and Monty Fritts for the Republican nomination, and Democrats chose among several candidates including Jerri Green.", "issues": ["Succession to an open governorship"], "wiki": ["2026 Tennessee gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-TX": {"title": "Texas: 2026 governor primary", "summary": "On 3 March, Republican Governor Greg Abbott, seeking a record fourth term, faced several challengers. Democrats' field included state representative Gina Hinojosa and former Representative Chris Bell.", "issues": ["Abbott's bid for a fourth term"], "wiki": ["2026 Texas gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-VI": {"title": "U.S. Virgin Islands: 2026 governor primary", "summary": "Albert Bryan was term-limited. On 1 August, three Democratic tickets competed, headed by Delegate Stacey Plaskett, Lieutenant Governor Tregenza Roach and former legislator Donna Frett-Gregory.", "issues": ["Succession to an open governorship"], "wiki": ["2026 United States Virgin Islands gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-VT": {"title": "Vermont: 2026 governor primary", "summary": "On 11 August, Republican Governor Phil Scott sought another two-year term, and Democrats chose between economist Amanda Janoo and Aly Richards.", "issues": [], "wiki": ["2026 Vermont gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-WI": {"title": "Wisconsin: 2026 governor primary", "summary": "Tony Evers did not run again. The 11 August Democratic race was turbulent: Lieutenant Governor Sara Rodriguez quit in July, Milwaukee County Executive David Crowley re-entered with establishment support, and the contest became a showdown with state representative Francesca Hong, a democratic socialist. Representative Tom Tiffany, endorsed by Trump, was the leading Republican.", "issues": ["Establishment and left-wing directions for Democrats", "A late reshuffle of the Democratic field"], "wiki": ["2026 Wisconsin gubernatorial election"]},
- "US-2026-GOVERNOR_PRIMARY-WY": {"title": "Wyoming: 2026 governor primary", "summary": "Mark Gordon was term-limited. On 18 August, Republicans chose among Eric Barlow, state Superintendent Megan Degenfelder, Brent Bien and others, and Kenneth Casner sought the Democratic nomination.", "issues": ["Succession to an open governorship"], "wiki": ["2026 Wyoming gubernatorial election"]}
-}
+ "asOf": "2026-12-05",
+ "entries": {
+  "US-2026-GOVERNOR_PRIMARY-AK": {
+   "title": "Alaska: 2026 governor primary",
+   "summary": "Mike Dunleavy was term-limited, and 17 candidates shared one all-party ballot on 18 August, with the top four advancing to a ranked-choice general election. The field included Dave Bronson, Bernadette Wilson, Treg Taylor, Click Bishop and Adam Crum.",
+   "wiki": [
+    "2026 Alaska gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-AL": {
+   "title": "Alabama: 2026 governor primary",
+   "summary": "Kay Ivey was term-limited. On 19 May, Senator Tommy Tuberville faced Ken McFeeters and Will Santivasci for the Republican nomination, and former Senator Doug Jones faced several Democrats including Will Boyd and Yolanda Flowers.",
+   "wiki": [
+    "2026 Alabama gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-AR": {
+   "title": "Arkansas: 2026 governor primary",
+   "summary": "On 3 March, Republican Governor Sarah Huckabee Sanders sought a second term, and Democrats chose between Fredrick Love and businesswoman Supha Xayprasith-Mays.",
+   "wiki": [
+    "2026 Arkansas gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-AZ": {
+   "title": "Arizona: 2026 governor primary",
+   "summary": "On 21 July, Democratic Governor Katie Hobbs sought renomination, while Republicans chose among Representatives Andy Biggs and David Schweikert, Ken Miceli and Scott Neely. Karrin Taylor Robson had withdrawn. Candidates ran with lieutenant governor running mates for the first time.",
+   "wiki": [
+    "2026 Arizona gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-CA": {
+   "title": "California: 2026 governor primary",
+   "summary": "With Gavin Newsom barred from a third term, 61 candidates of all parties were on the 2 June ballot, from which only the top two would advance. The field included Xavier Becerra, Steve Hilton, former Representative Katie Porter and San Jose Mayor Matt Mahan.",
+   "wiki": [
+    "2026 California gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-CO": {
+   "title": "Colorado: 2026 governor primary",
+   "summary": "Jared Polis was term-limited. On 30 June, Democrats chose between Attorney General Phil Weiser and Senator Michael Bennet. Republicans chose among Victor Marx, Scott Bottoms and Barbara Kirkmeyer, and both of Marx's rivals said they would not endorse Marx.",
+   "wiki": [
+    "2026 Colorado gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-CT": {
+   "title": "Connecticut: 2026 governor primary",
+   "summary": "On 11 August, Governor Ned Lamont, seeking a third term, was challenged by state representative Josh Elliott, who argued the state needed more progressive leadership. State senator Ryan Fazio was the Republican nominee.",
+   "wiki": [
+    "2026 Connecticut gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-DC": {
+   "title": "Washington, D.C.: 2026 mayoral primary",
+   "summary": "Mayor Muriel Bowser did not seek a fourth term, opening the 16 June primary that usually settles District races. Democrats included Councilmember Janeese Lewis George, Kenyan McDuffie, Yaida Ford and Gary Goodweather.",
+   "wiki": [
+    "2026 Washington, D.C., mayoral election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-FL": {
+   "title": "Florida: 2026 governor primary",
+   "summary": "Ron DeSantis was term-limited. On 18 August, Republicans chose among a large field including Representative Byron Donalds, Lieutenant Governor Jay Collins, former House Speaker Paul Renner and James Fishback. Democrats included former Representative David Jolly.",
+   "wiki": [
+    "2026 Florida gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-GA": {
+   "title": "Georgia: 2026 governor primary",
+   "summary": "Brian Kemp was term-limited. Republicans voted on 19 May and again in a 16 June runoff between Lieutenant Governor Burt Jones, endorsed by Trump, and healthcare executive Rick Jackson, who spent heavily from a personal fortune; Brad Raffensperger and Chris Carr also ran. Democrats included Keisha Lance Bottoms, Geoff Duncan, Jason Esteves and Mike Thurmond.",
+   "wiki": [
+    "2026 Georgia gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-GU": {
+   "title": "Guam: 2026 governor primary",
+   "summary": "Lou Leon Guerrero was term-limited. On 1 August, Democrats chose among tickets headed by Therese Terlaje, Joe San Agustin and Josh Tenorio, and Republicans between Vicente Ada and Frank Blas Jr.",
+   "wiki": [
+    "2026 Guamanian gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-HI": {
+   "title": "Hawaii: 2026 governor primary",
+   "summary": "On 8 August, Democratic Governor Josh Green sought a second term against several primary challengers, and Republicans chose between businessman Gary Cordery and Ken Fujiyama.",
+   "wiki": [
+    "2026 Hawaii gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-IA": {
+   "title": "Iowa: 2026 governor primary",
+   "summary": "Kim Reynolds did not run again. On 2 June, Representative Randy Feenstra, endorsed by Trump and seen as the front-runner, faced Zach Lahn, Eddie Andrews, Brad Sherman and Adam Steen. Rob Sand was the only Democrat on the ballot.",
+   "wiki": [
+    "2026 Iowa gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-ID": {
+   "title": "Idaho: 2026 governor primary",
+   "summary": "On 19 May, Republican Governor Brad Little sought a third term against several challengers, and Democrats chose among Terri Pickens, Maxine Durand, Jill Kirkham and Chanelle Torrez.",
+   "wiki": [
+    "2026 Idaho gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-IL": {
+   "title": "Illinois: 2026 governor primary",
+   "summary": "On 17 March, Democratic Governor JB Pritzker sought a third term, with a new running mate, Christian Mitchell. Republicans chose among Darren Bailey, the 2022 nominee, Ted Dabrowski, Rick Heidner and others.",
+   "wiki": [
+    "2026 Illinois gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-KS": {
+   "title": "Kansas: 2026 governor primary",
+   "summary": "Laura Kelly was term-limited. On 4 August, Democrats chose among state senators Cindy Holscher and Ethan Corson and Overland Park's Curt Skoog, and Republicans picked from a crowded field that included Senate President Ty Masterson.",
+   "wiki": [
+    "2026 Kansas gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-MA": {
+   "title": "Massachusetts: 2026 governor primary",
+   "summary": "On 1 September, Democratic Governor Maura Healey was unopposed for renomination. Republicans chose between businessmen Mike Minogue and Brian Shortsleeve.",
+   "wiki": [
+    "2026 Massachusetts gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-MD": {
+   "title": "Maryland: 2026 governor primary",
+   "summary": "On 23 June, Democratic Governor Wes Moore faced a lightly known challenger. Republicans had a large field that included Dan Cox, the 2022 nominee, and campaigned against Moore's economic record; former Governor Larry Hogan stayed out.",
+   "wiki": [
+    "2026 Maryland gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-ME": {
+   "title": "Maine: 2026 governor primary",
+   "summary": "Janet Mills was term-limited. The 9 June ranked-choice primaries drew a close five-way Democratic race among Nirav Shah, Hannah Pingree, Troy Jackson, Shenna Bellows and Angus King III, three of whom asked supporters to rank one another. Republicans included Bobby Charles, Jonathan Bush, Garrett Mason and Ben Midgley.",
+   "wiki": [
+    "2026 Maine gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-MI": {
+   "title": "Michigan: 2026 governor primary",
+   "summary": "Gretchen Whitmer was term-limited. On 4 August, Secretary of State Jocelyn Benson faced Chris Swanson for the Democratic nomination. Representative John James faced businessman Perry Johnson for the Republican one after several rivals withdrew and endorsed James.",
+   "wiki": [
+    "2026 Michigan gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-MN": {
+   "title": "Minnesota: 2026 governor primary",
+   "summary": "Tim Walz dropped a third-term bid in January after a fraud scandal in state-funded social services. On 11 August, Senator Amy Klobuchar faced minor Democratic-Farmer-Labor opposition, while Republicans chose among House Speaker Lisa Demuth, Mike Lindell, endorsed by Trump, and Kendall Qualls, endorsed by the state party.",
+   "wiki": [
+    "2026 Minnesota gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-NE": {
+   "title": "Nebraska: 2026 governor primary",
+   "summary": "On 12 May, Republican Governor Jim Pillen sought a second term against several challengers, and Democrats chose between former state senator Lynne Walz and Larry Marvin.",
+   "wiki": [
+    "2026 Nebraska gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-NH": {
+   "title": "New Hampshire: 2026 governor primary",
+   "summary": "On 8 September, Republican Governor Kelly Ayotte sought a second two-year term against two challengers. Cinde Warmington sought the Democratic nomination.",
+   "wiki": [
+    "2026 New Hampshire gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-NM": {
+   "title": "New Mexico: 2026 governor primary",
+   "summary": "Michelle Lujan Grisham was term-limited. On 2 June, Democrats chose between former Interior Secretary Deb Haaland and Bernalillo County District Attorney Sam Bregman, and Republicans among Gregg Hull, Doug Turner and Duke Rodriguez.",
+   "wiki": [
+    "2026 New Mexico gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-NV": {
+   "title": "Nevada: 2026 governor primary",
+   "summary": "On 9 June, Republican Governor Joe Lombardo sought renomination against several challengers, and Attorney General Aaron Ford headed a Democratic field of several.",
+   "wiki": [
+    "2026 Nevada gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-NY": {
+   "title": "New York: 2026 governor primary",
+   "summary": "Governor Kathy Hochul was once seen as open to a primary challenge, but Lieutenant Governor Antonio Delgado ended a bid in February after Hochul gained the party's backing and endorsements from Zohran Mamdani and Alexandria Ocasio-Cortez. For Republicans, Bruce Blakeman had Trump's endorsement after Elise Stefanik withdrew. Primary day was 23 June.",
+   "wiki": [
+    "2026 New York gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-OH": {
+   "title": "Ohio: 2026 governor primary",
+   "summary": "Mike DeWine was term-limited. On 5 May, Vivek Ramaswamy faced limited Republican opposition from Casey Putsch, and Amy Acton was unopposed for the Democratic nomination.",
+   "wiki": [
+    "2026 Ohio gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-OK": {
+   "title": "Oklahoma: 2026 governor primary",
+   "summary": "Kevin Stitt was term-limited. Republicans voted on 16 June, with an August runoff, in a large field that included Attorney General Gentner Drummond, Mike Mazzei, Charles McCall and Chip Keating. Democrats chose among Cyndi Munson, Arya Azma and Connie Johnson.",
+   "wiki": [
+    "2026 Oklahoma gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-OR": {
+   "title": "Oregon: 2026 governor primary",
+   "summary": "On 19 May, Democratic Governor Tina Kotek sought a second term against several challengers. Christine Drazan, the 2022 nominee, was in a large Republican field that included Ed Diehl, Danielle Bethell and Chris Dudley.",
+   "wiki": [
+    "2026 Oregon gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-PA": {
+   "title": "Pennsylvania: 2026 governor primary",
+   "summary": "On 19 May, Democratic Governor Josh Shapiro sought a second term and state Treasurer Stacy Garrity sought the Republican nomination. State senator Doug Mastriano, the 2022 nominee, did not run.",
+   "wiki": [
+    "2026 Pennsylvania gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-RI": {
+   "title": "Rhode Island: 2026 governor primary",
+   "summary": "Governor Dan McKee, weighed down by low approval and anger over the long Washington Bridge closure, faced former CVS executive Helena Foulkes in the 9 September Democratic primary. Republicans chose between Aaron Guckian and Elaine Pelino.",
+   "wiki": [
+    "2026 Rhode Island gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-SC": {
+   "title": "South Carolina: 2026 governor primary",
+   "summary": "Henry McMaster was term-limited. Republicans voted on 9 June, with a 23 June runoff, in a field including Lieutenant Governor Pamela Evette, Attorney General Alan Wilson, Representatives Nancy Mace and Ralph Norman and Rom Reddy. Democrats chose among Jermaine Johnson, Billy Webster and Mullins McLeod.",
+   "wiki": [
+    "2026 South Carolina gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-SD": {
+   "title": "South Dakota: 2026 governor primary",
+   "summary": "Governor Larry Rhoden, who took office when Kristi Noem left for the cabinet, sought a first full term on 2 June against Toby Doeden, House Speaker Jon Hansen and Representative Dusty Johnson. With no one reaching 35%, a runoff followed on 28 July. Democrat Dan Ahlers also ran.",
+   "wiki": [
+    "2026 South Dakota gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-TN": {
+   "title": "Tennessee: 2026 governor primary",
+   "summary": "Bill Lee was term-limited. On 6 August, Senator Marsha Blackburn faced Representative John Rose and Monty Fritts for the Republican nomination, and Democrats chose among several candidates including Jerri Green.",
+   "wiki": [
+    "2026 Tennessee gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-TX": {
+   "title": "Texas: 2026 governor primary",
+   "summary": "On 3 March, Republican Governor Greg Abbott, seeking a record fourth term, faced several challengers. Democrats' field included state representative Gina Hinojosa and former Representative Chris Bell.",
+   "wiki": [
+    "2026 Texas gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-VI": {
+   "title": "U.S. Virgin Islands: 2026 governor primary",
+   "summary": "Albert Bryan was term-limited. On 1 August, three Democratic tickets competed, headed by Delegate Stacey Plaskett, Lieutenant Governor Tregenza Roach and former legislator Donna Frett-Gregory.",
+   "wiki": [
+    "2026 United States Virgin Islands gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-VT": {
+   "title": "Vermont: 2026 governor primary",
+   "summary": "On 11 August, Republican Governor Phil Scott sought another two-year term, and Democrats chose between economist Amanda Janoo and Aly Richards.",
+   "wiki": [
+    "2026 Vermont gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-WI": {
+   "title": "Wisconsin: 2026 governor primary",
+   "summary": "Tony Evers did not run again. The 11 August Democratic race was turbulent: Lieutenant Governor Sara Rodriguez quit in July, Milwaukee County Executive David Crowley re-entered with establishment support, and the contest became a showdown with state representative Francesca Hong, a democratic socialist. Representative Tom Tiffany, endorsed by Trump, was the leading Republican.",
+   "wiki": [
+    "2026 Wisconsin gubernatorial election"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY-WY": {
+   "title": "Wyoming: 2026 governor primary",
+   "summary": "Mark Gordon was term-limited. On 18 August, Republicans chose among Eric Barlow, state Superintendent Megan Degenfelder, Brent Bien and others, and Kenneth Casner sought the Democratic nomination.",
+   "wiki": [
+    "2026 Wyoming gubernatorial election"
+   ]
+  }
+ }
 }

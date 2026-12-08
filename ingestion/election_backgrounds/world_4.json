@@ -1,116 +1,206 @@
 {
-"asOf": "2026-12-05",
-"entries": {
-"AND-next": {"title": "Andorra: next parliamentary election",
- "summary": "Due by 5 June 2027 for the 28-seat General Council, split between parish lists and a national list. The Democrats for Andorra–Committed Citizens coalition won a majority in 2023; Prime Minister Xavier Espot is barred by the two-term limit.",
- "issues": ["Who succeeds Espot as head of government"],
- "wiki": ["2027 Andorran parliamentary election"]},
-"CHE-next": {"title": "Switzerland: 2027 federal election",
- "summary": "Scheduled for 24 October 2027, when all 200 members of the National Council and the 46 members of the Council of States are to be chosen.",
- "issues": [],
- "wiki": ["2027 Swiss federal election"]},
-"LVA-2026": {"title": "Latvia: 2026 Saeima election",
- "summary": "All 100 seats were filled by open-list proportional representation in five constituencies, with a 5% national threshold, at the end of the term of the Saeima elected in 2022. Turnout was the lowest in Latvia's history.",
- "issues": [],
- "wiki": ["2026 Latvian parliamentary election"]},
-"SVK-next": {"title": "Slovakia: next parliamentary election",
- "summary": "Due by 25 September 2027. Prime Minister Robert Fico's government, formed after 2023, has been through an assassination attempt on Fico, large protests and fierce disputes over its reforms.",
- "issues": ["Changes to the judiciary and criminal code, including effects on corruption cases", "Government control over public media and pressure on broadcasters", "A doctors' strike and healthcare", "Constitutional amendments and concerns about democratic backsliding"],
- "wiki": ["2027 Slovak parliamentary election"]},
-"SVN-next": {"title": "Slovenia: next presidential election",
- "summary": "Due by October 2027 under a two-round system, with a runoff between the top two if no one wins a majority. Candidates have begun declaring and others are being speculated about.",
- "issues": [],
- "wiki": ["2027 Slovenian presidential election"]},
-"TWN-2026": {"title": "Taiwan: 2026 local elections",
- "summary": "County magistrates, city mayors, councils and township offices were on the ballot two years after the DPP's Lai Ching-te won the presidency but the DPP lost its legislative majority. The vote followed the DPP's heavy local defeat of 2022.",
- "issues": ["Conflict between the DPP government and the opposition-led legislature", "Cooperation between the Kuomintang and Taiwan People's Party", "Election security", "Local government performance"],
- "wiki": ["2026 Taiwanese local elections"]},
-"THA-2026": {"title": "Thailand: 2026 general election",
- "summary": "A snap House election followed a turbulent term of three coalition governments, in which courts removed two Pheu Thai prime ministers. Anutin Charnvirakul of Bhumjaithai dissolved the House in December 2025. A referendum on replacing the 2017 constitution was held the same day.",
- "issues": ["Whether to replace the 2017 constitution", "The role of the courts and the Senate in choosing and removing governments", "The standing of the People's Party, Bhumjaithai and Pheu Thai"],
- "wiki": ["2026 Thai general election"]},
-"DEU-2026": {"title": "Germany: 2026 state elections",
- "summary": "Five states voted in 2026: Baden-Württemberg and Rhineland-Palatinate in March, Saxony-Anhalt on 6 September, and Berlin and Mecklenburg-Vorpommern on 20 September. They were widely watched as tests of the federal government and the rise of the AfD.",
- "issues": ["The AfD's growth and other parties' refusal to govern with it", "Judgement on Chancellor Friedrich Merz's federal government", "Migration, the economy and housing"],
- "wiki": ["2026 Baden-Württemberg state election", "2026 Saxony-Anhalt state election", "2026 Mecklenburg-Vorpommern state election"]},
-"GBR-SCT-2026": {"title": "Scotland: 2026 Scottish Parliament election",
- "summary": "The SNP, in government since 2007 and led by John Swinney after the departures of Nicola Sturgeon and Humza Yousaf, sought a fifth term. Scottish Labour, the Conservatives, Greens, Liberal Democrats and a rising Reform UK challenged.",
- "issues": ["Economy and cost of living", "Health and social care", "Immigration", "Energy and housing", "Scottish independence"],
- "wiki": ["2026 Scottish Parliament election"]},
-"GBR-WLS-2026": {"title": "Wales: 2026 Senedd election",
- "summary": "The first election to an enlarged 96-member Senedd under fully proportional voting. Welsh Labour, in power since devolution and shaken by leadership turmoil, faced strong challenges from Plaid Cymru and Reform UK.",
- "issues": ["Economy and cost of living", "Health and social care", "Immigration, although it is not a devolved power", "The record of Welsh Labour and of the UK Labour government"],
- "wiki": ["2026 Senedd election"]},
-"GBR-byelections": {"title": "Holborn and St Pancras: 2026 by-election",
- "summary": "Held on 8 October 2026 after former Prime Minister Sir Keir Starmer, who was replaced in office by Andy Burnham, left the Commons. The Greens, third here in 2024 and strong in the 2026 Camden council vote, were expected to target Labour's seat.",
- "issues": ["Labour's hold on an inner London seat after the change of prime minister", "The challenge from the Greens and local left-wing candidates"],
- "wiki": ["2026 Holborn and St Pancras by-election"]},
-"EV-mexico": {"title": "Mexico: 2027 Chamber of Deputies election",
- "summary": "All 500 deputies are due to be elected on 6 June 2027 for the 2027–2030 legislature, alongside state elections.",
- "issues": [],
- "wiki": ["2027 Mexican legislative election"]},
-"EV-greece": {"title": "Greece: 2027 parliamentary election",
- "summary": "Due by 25 July 2027 for the 300-seat parliament. Prime Minister Kyriakos Mitsotakis's New Democracy won an outright majority in 2023, when Syriza lost heavily and several small parties entered.",
- "issues": ["The Tempi train crash and the movement seeking justice for its victims", "A scandal pursued by the European Public Prosecutor that forced ministers to resign", "The government's majority record"],
- "wiki": ["2027 Greek parliamentary election"]},
-"EV-montenegro": {"title": "Montenegro: 2027 parliamentary election",
- "summary": "Due by 30 June 2027. The 2023 vote, held after successive governments collapsed, put the Europe Now Movement first, and Milojko Spajić formed a coalition government.",
- "issues": ["Stability of coalition government after years of deadlock"],
- "wiki": ["2027 Montenegrin parliamentary election"]},
-"EV-fiji": {"title": "Fiji: next general election",
- "summary": "Due by 6 February 2027 for 55 seats. Prime Minister Sitiveni Rabuka's coalition ended Frank Bainimarama's 16 years in power in 2022; the deregistered FijiFirst has since split into successor parties.",
- "issues": ["Ethnic tensions", "National debt and a struggling economy", "Poverty", "The government's drive to replace the 2013 constitution"],
- "wiki": ["Next Fijian general election"]},
-"EV-png": {"title": "Papua New Guinea: next general election",
- "summary": "Due in or before 2027 for the National Parliament, elected from single-member seats with preferential voting. James Marape's Pangu Pati won the most seats in 2022 without a majority.",
- "issues": ["Crime, employment and poverty", "Bougainville's path to independence after its 2019 referendum"],
- "wiki": ["Next Papua New Guinean general election"]},
-"AGO-2027": {"title": "Angola: 2027 general election", "asOf": "2026-12-07",
- "summary": "Due in August 2027; no date has been decreed. One ballot elects the National Assembly, 130 seats nationally and five in each of 21 provinces, and the head of the list with the most votes becomes President. In 2022 the MPLA, in power since 1975, won with 51% to UNITA's 44%, down from 61% in 2017.",
- "issues": ["The Assembly grows from 220 to 235 seats after the country was redivided from 18 provinces into 21.",
-  "President João Lourenço, who leads the MPLA, cannot be elected again, and the party has not named its candidate.",
-  "UNITA, led by Adalberto Costa Júnior, plans a Patriotic Front alliance that includes the Democratic Bloc.",
-  "A 2025 amendment to the election law requires the electoral commission to publish results by municipality.",
-  "The FNLA's leadership is disputed after rival congresses in 2026, and the Constitutional Court is to decide."],
- "wiki": ["2027 Angolan general election", "2022 Angolan general election"],
- "links": [["Lei Orgânica 3/25", "https://angolex.com/paginas/leis/alteracao-da-lei-organica-sobre-as-eleicoes-gerais-3a-25a.html"],
-  ["DW", "https://www.dw.com/pt-002/frente-patri%C3%B3tica-registada-e-potenciada-para-vit%C3%B3ria-eleitoral-em-2027/a-76331635"],
-  ["Novo Jornal", "https://novojornal.co.ao/politica/detalhe/carlito-roberto-filho-do-fundador-da-fnla-eleito-presidente-do-partido-75771.html"]]},
-"EV-lesotho": {"title": "Lesotho: next general election",
- "summary": "Due by October 2027 for the 120-member National Assembly: 80 constituency seats and 40 national levelling seats under mixed-member proportional representation.",
- "issues": [],
- "wiki": ["Next Lesotho general election"]},
-"EV-finland": {"title": "Finland: 2027 parliamentary election",
- "summary": "Set for 18 April 2027 for the 200-seat Eduskunta, elected by open-list proportional representation. It will be the first parliamentary election since Finland joined NATO in 2023.",
- "issues": [],
- "wiki": ["2027 Finnish parliamentary election"]},
-"EV-canada_manitoba": {"title": "Manitoba: 2027 general election",
- "summary": "Due on or before 5 October 2027 to elect the 57 members of the Legislative Assembly, first elected under the fixed-date law after the 2023 election.",
- "issues": [],
- "wiki": ["2027 Manitoba general election"]},
-"EV-canada_alberta": {"title": "Alberta: 2027 general election",
- "summary": "Fixed for 18 October 2027, though it may be called earlier. Premier Danielle Smith's United Conservative Party will seek a third term, possibly on new boundaries with 89 ridings instead of 87.",
- "issues": ["The government's record under Smith", "New electoral boundaries", "Debate over Alberta's place in Canada after the 2026 referendum"],
- "wiki": ["2027 Alberta general election", "2026 Alberta independence referendum"]},
-"EV-canada_pei": {"title": "Prince Edward Island: 2027 general election",
- "summary": "Tentatively fixed for 4 October 2027, and may be called earlier, to elect the province's next General Assembly.",
- "issues": [],
- "wiki": ["2027 Prince Edward Island general election"]},
-"EV-canada_nwt": {"title": "Northwest Territories: 2027 general election",
- "summary": "Scheduled for 5 October 2027, when the Assembly grows from 19 to 22 members. It runs by consensus government: members sit as independents, without parties.",
- "issues": [],
- "wiki": ["2027 Northwest Territories general election"]},
-"EV-uk_ni": {"title": "Northern Ireland: 2027 Assembly election",
- "summary": "Due on or before 6 May 2027 for all 90 seats. Power-sharing was stalled after 2022 while the DUP refused to take part, and resumed in 2024 with Sinn Féin's Michelle O'Neill as First Minister.",
- "issues": ["Post-Brexit trading arrangements", "Stability of the power-sharing institutions"],
- "wiki": ["2027 Northern Ireland Assembly election"]},
-"EV-burundi": {"title": "Burundi: 2027 presidential election",
- "summary": "Expected on 3 May 2027 for a seven-year term, with a runoff if no one wins a majority. President Évariste Ndayishimiye of the CNDD-FDD and Agathon Rwasa are among declared candidates.",
- "issues": [],
- "wiki": ["2027 Burundian presidential election"]},
-"EV-kyrgyzstan": {"title": "Kyrgyzstan: 2027 presidential election",
- "summary": "Set for 27 January 2027. President Sadyr Japarov is seeking a second term after a 2026 constitutional ruling counted the mandate begun in 2021 as a first term, under a constitution that greatly strengthened the presidency.",
- "issues": ["Japarov's eligibility to run again", "The balance of power under the presidential system adopted in 2021"],
- "wiki": ["2027 Kyrgyz presidential election"]}
-}
+ "asOf": "2026-12-05",
+ "entries": {
+  "AND-next": {
+   "title": "Andorra: next parliamentary election",
+   "summary": "Due by 5 June 2027 for the 28-seat General Council, split between parish lists and a national list. The Democrats for Andorra–Committed Citizens coalition won a majority in 2023, but Prime Minister Xavier Espot is barred by the two-term limit, opening the succession.",
+   "wiki": [
+    "2027 Andorran parliamentary election"
+   ]
+  },
+  "CHE-next": {
+   "title": "Switzerland: 2027 federal election",
+   "summary": "Scheduled for 24 October 2027, when all 200 members of the National Council and the 46 members of the Council of States are to be chosen.",
+   "wiki": [
+    "2027 Swiss federal election"
+   ]
+  },
+  "LVA-2026": {
+   "title": "Latvia: 2026 Saeima election",
+   "summary": "All 100 seats were filled by open-list proportional representation in five constituencies, with a 5% national threshold, at the end of the term of the Saeima elected in 2022. Turnout was the lowest in Latvia's history.",
+   "wiki": [
+    "2026 Latvian parliamentary election"
+   ]
+  },
+  "SVK-next": {
+   "title": "Slovakia: next parliamentary election",
+   "summary": "Due by 25 September 2027. Prime Minister Robert Fico's government has been through an assassination attempt on him, large protests and fierce disputes over changes to the justice system and public media, which critics see as democratic backsliding.",
+   "wiki": [
+    "2027 Slovak parliamentary election"
+   ]
+  },
+  "SVN-next": {
+   "title": "Slovenia: next presidential election",
+   "summary": "Due by October 2027 under a two-round system, with a runoff between the top two if no one wins a majority. Candidates have begun declaring and others are being speculated about.",
+   "wiki": [
+    "2027 Slovenian presidential election"
+   ]
+  },
+  "TWN-2026": {
+   "title": "Taiwan: 2026 local elections",
+   "summary": "Mayors, magistrates, councils and township offices were on the ballot two years after the DPP's Lai Ching-te won the presidency as his party lost its legislative majority. After a heavy local defeat in 2022, the DPP faced a Kuomintang and Taiwan People's Party working together.",
+   "wiki": [
+    "2026 Taiwanese local elections"
+   ]
+  },
+  "THA-2026": {
+   "title": "Thailand: 2026 general election",
+   "summary": "Anutin Charnvirakul of Bhumjaithai dissolved the House after a term of three coalition governments, in which courts removed two Pheu Thai prime ministers. His party, Pheu Thai and the People's Party competed as voters also decided whether to replace the 2017 constitution.",
+   "wiki": [
+    "2026 Thai general election"
+   ]
+  },
+  "DEU-2026": {
+   "title": "Germany: 2026 state elections",
+   "summary": "Five states voted in 2026: Baden-Württemberg and Rhineland-Palatinate in March, then Saxony-Anhalt, Berlin and Mecklenburg-Vorpommern in September. All were watched as tests of Chancellor Friedrich Merz's government and of how far the AfD, shunned by other parties, could rise.",
+   "wiki": [
+    "2026 Baden-Württemberg state election",
+    "2026 Saxony-Anhalt state election",
+    "2026 Mecklenburg-Vorpommern state election"
+   ]
+  },
+  "GBR-SCT-2026": {
+   "title": "Scotland: 2026 Scottish Parliament election",
+   "summary": "The SNP, in government since 2007 and now led by John Swinney, sought a fifth term against Scottish Labour, the Conservatives, Greens, Liberal Democrats and a rising Reform UK. Living costs, health, immigration and independence were at issue.",
+   "wiki": [
+    "2026 Scottish Parliament election"
+   ]
+  },
+  "GBR-WLS-2026": {
+   "title": "Wales: 2026 Senedd election",
+   "summary": "Welsh Labour, in power since devolution and shaken by leadership turmoil, faced strong challenges from Plaid Cymru and Reform UK. It was the first election to an enlarged 96-member Senedd under fully proportional voting.",
+   "wiki": [
+    "2026 Senedd election"
+   ]
+  },
+  "GBR-byelections": {
+   "title": "Holborn and St Pancras: 2026 by-election",
+   "summary": "The 8 October 2026 vote was set off when former Prime Minister Sir Keir Starmer, replaced in office by Andy Burnham, left the Commons. The Greens, third here in 2024 and strong in that year's Camden council vote, were expected to target Labour's inner London seat.",
+   "wiki": [
+    "2026 Holborn and St Pancras by-election"
+   ]
+  },
+  "EV-mexico": {
+   "title": "Mexico: 2027 Chamber of Deputies election",
+   "summary": "All 500 deputies are due to be elected on 6 June 2027 for the 2027–2030 legislature, alongside state elections.",
+   "wiki": [
+    "2027 Mexican legislative election"
+   ]
+  },
+  "EV-greece": {
+   "title": "Greece: 2027 parliamentary election",
+   "summary": "Due by 25 July 2027. Prime Minister Kyriakos Mitsotakis's New Democracy, which won an outright majority in 2023 as Syriza collapsed, defends a record shadowed by the Tempi train crash and a European prosecutor's scandal that forced ministers to resign.",
+   "wiki": [
+    "2027 Greek parliamentary election"
+   ]
+  },
+  "EV-montenegro": {
+   "title": "Montenegro: 2027 parliamentary election",
+   "summary": "Due by 30 June 2027. Europe Now topped the 2023 vote after successive governments collapsed, and Milojko Spajić formed a coalition whose staying power follows years of deadlock.",
+   "wiki": [
+    "2027 Montenegrin parliamentary election"
+   ]
+  },
+  "EV-fiji": {
+   "title": "Fiji: next general election",
+   "summary": "Due by 6 February 2027 for 55 seats. Prime Minister Sitiveni Rabuka, whose coalition ended Frank Bainimarama's 16 years in power, faces voters amid debt, poverty and ethnic tensions, as the deregistered FijiFirst's successors regroup and his government seeks to replace the 2013 constitution.",
+   "wiki": [
+    "Next Fijian general election"
+   ]
+  },
+  "EV-png": {
+   "title": "Papua New Guinea: next general election",
+   "summary": "Due in or before 2027, with single-member seats filled by preferential voting. James Marape's Pangu Pati won the most seats in 2022 without a majority. Crime, jobs, poverty and Bougainville's path to independence are pressing questions.",
+   "wiki": [
+    "Next Papua New Guinean general election"
+   ]
+  },
+  "AGO-2027": {
+   "title": "Angola: 2027 general election",
+   "asOf": "2026-12-07",
+   "summary": "The MPLA, in power since 1975, slipped to 51% in 2022 against UNITA's 44% and now needs a new standard-bearer, because President João Lourenço cannot run again. UNITA's Adalberto Costa Júnior plans a broader alliance for the August 2027 vote, which has yet to be given a date.",
+   "wiki": [
+    "2027 Angolan general election",
+    "2022 Angolan general election"
+   ],
+   "links": [
+    [
+     "Lei Orgânica 3/25",
+     "https://angolex.com/paginas/leis/alteracao-da-lei-organica-sobre-as-eleicoes-gerais-3a-25a.html"
+    ],
+    [
+     "DW",
+     "https://www.dw.com/pt-002/frente-patri%C3%B3tica-registada-e-potenciada-para-vit%C3%B3ria-eleitoral-em-2027/a-76331635"
+    ],
+    [
+     "Novo Jornal",
+     "https://novojornal.co.ao/politica/detalhe/carlito-roberto-filho-do-fundador-da-fnla-eleito-presidente-do-partido-75771.html"
+    ]
+   ]
+  },
+  "EV-lesotho": {
+   "title": "Lesotho: next general election",
+   "summary": "Due by October 2027 for the 120-member National Assembly: 80 constituency seats and 40 national levelling seats under mixed-member proportional representation.",
+   "wiki": [
+    "Next Lesotho general election"
+   ]
+  },
+  "EV-finland": {
+   "title": "Finland: 2027 parliamentary election",
+   "summary": "Set for 18 April 2027 for the 200-seat Eduskunta, elected by open-list proportional representation. It will be the first parliamentary election since Finland joined NATO in 2023.",
+   "wiki": [
+    "2027 Finnish parliamentary election"
+   ]
+  },
+  "EV-canada_manitoba": {
+   "title": "Manitoba: 2027 general election",
+   "summary": "Due on or before 5 October 2027 to elect the 57 members of the Legislative Assembly, first elected under the fixed-date law after the 2023 election.",
+   "wiki": [
+    "2027 Manitoba general election"
+   ]
+  },
+  "EV-canada_alberta": {
+   "title": "Alberta: 2027 general election",
+   "summary": "Fixed for 18 October 2027, though it may come earlier. Premier Danielle Smith's United Conservatives seek a third term, possibly on new boundaries with 89 ridings, after a 2026 referendum put Alberta's place in Canada at the centre of its politics.",
+   "wiki": [
+    "2027 Alberta general election",
+    "2026 Alberta independence referendum"
+   ]
+  },
+  "EV-canada_pei": {
+   "title": "Prince Edward Island: 2027 general election",
+   "summary": "Tentatively fixed for 4 October 2027, and may be called earlier, to elect the province's next General Assembly.",
+   "wiki": [
+    "2027 Prince Edward Island general election"
+   ]
+  },
+  "EV-canada_nwt": {
+   "title": "Northwest Territories: 2027 general election",
+   "summary": "Scheduled for 5 October 2027, when the Assembly grows from 19 to 22 members. It runs by consensus government: members sit as independents, without parties.",
+   "wiki": [
+    "2027 Northwest Territories general election"
+   ]
+  },
+  "EV-uk_ni": {
+   "title": "Northern Ireland: 2027 Assembly election",
+   "summary": "Due on or before 6 May 2027 for all 90 seats. Power-sharing stalled after 2022 while the DUP refused to take part, then resumed in 2024 with Sinn Féin's Michelle O'Neill as First Minister. Post-Brexit trade rules and the stability of the institutions remain live.",
+   "wiki": [
+    "2027 Northern Ireland Assembly election"
+   ]
+  },
+  "EV-burundi": {
+   "title": "Burundi: 2027 presidential election",
+   "summary": "Expected on 3 May 2027 for a seven-year term, with a runoff if no one wins a majority. President Évariste Ndayishimiye of the CNDD-FDD and Agathon Rwasa are among declared candidates.",
+   "wiki": [
+    "2027 Burundian presidential election"
+   ]
+  },
+  "EV-kyrgyzstan": {
+   "title": "Kyrgyzstan: 2027 presidential election",
+   "summary": "President Sadyr Japarov is seeking a second term on 27 January 2027, after a 2026 constitutional ruling counted the mandate he began in 2021 as his first. He governs under a constitution that greatly strengthened the presidency.",
+   "wiki": [
+    "2027 Kyrgyz presidential election"
+   ]
+  }
+ }
 }

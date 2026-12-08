@@ -1,145 +1,250 @@
 {
-"asOf": "2026-12-05",
-"entries": {
-"US-2026-SENATE-AK": {"title": "Alaska: 2026 Senate election",
- "summary": "Republican Senator Dan S. Sullivan sought a third term against former Representative Mary Peltola in a top-four, ranked-choice contest. A second candidate named Dan Sullivan was also on the ballot after a court fight.",
- "issues": ["Control of the Senate", "President Trump's popularity and the 2026 Iran war", "Voter confusion over two candidates with the same name", "Heavy outside spending"],
- "wiki": ["2026 United States Senate election in Alaska"]},
-"US-2026-SENATE-AL": {"title": "Alabama: 2026 Senate election",
- "summary": "The seat was open because Senator Tommy Tuberville ran for governor. Republican Representative Barry Moore and Democratic attorney Everett Wess each won a June runoff to reach November.",
- "issues": [],
- "wiki": ["2026 United States Senate election in Alabama"]},
-"US-2026-SENATE-AR": {"title": "Arkansas: 2026 Senate election",
- "summary": "Republican Senator Tom Cotton sought a third term against Democratic farmer Hallie Shoffner, after both won their March primaries comfortably.",
- "issues": [],
- "wiki": ["2026 United States Senate election in Arkansas"]},
-"US-2026-SENATE-CO": {"title": "Colorado: 2026 Senate election",
- "summary": "Democratic Senator John Hickenlooper, who held off a primary challenge, sought a second term against Republican state Senator Mark Baisley in a state that has moved firmly toward the Democrats.",
- "issues": [],
- "wiki": ["2026 United States Senate election in Colorado"]},
-"US-2026-SENATE-DE": {"title": "Delaware: 2026 Senate election",
- "summary": "Democratic Senator Chris Coons sought a third full term against Republican former state Senator Michael Katz, who had earlier served as a Democrat. Both won September primaries easily.",
- "issues": [],
- "wiki": ["2026 United States Senate election in Delaware"]},
-"US-2026-SENATE-FL": {"title": "Florida: 2026 Senate special election",
- "summary": "Republican Ashley Moody, appointed when Marco Rubio became secretary of state, ran to finish the term against Democratic state Representative Angie Nixon, who upset the better-funded Alex Vindman in the primary.",
- "issues": ["Nixon's platform of universal health care, free child care and a rent freeze", "A property tax cut amendment on the same ballot"],
- "wiki": ["2026 United States Senate special election in Florida"]},
-"US-2026-SENATE-GA": {"title": "Georgia: 2026 Senate election",
- "summary": "Democratic Senator Jon Ossoff sought a second term in a swing state President Trump carried in 2024, against Representative Mike Collins, who won a Republican runoff with Trump's endorsement.",
- "issues": ["A Democratic-held seat in a closely divided state"],
- "wiki": ["2026 United States Senate election in Georgia"]},
-"US-2026-SENATE-IA": {"title": "Iowa: 2026 Senate election",
- "summary": "Republican Senator Joni Ernst did not run again, leaving an open race between Representative Ashley Hinson and Democratic state Representative Josh Turek in a state that has trended Republican.",
- "issues": ["Cost of living and inflation", "Tariffs and agriculture", "Health care costs and cuts to Medicaid and food aid", "AI data centers"],
- "wiki": ["2026 United States Senate election in Iowa"]},
-"US-2026-SENATE-ID": {"title": "Idaho: 2026 Senate election",
- "summary": "Republican Senator Jim Risch sought a fourth term in a strongly Republican state. The Democratic nominee withdrew in July after party leaders turned to independent former state Representative Todd Achilles.",
- "issues": ["Whether an independent could consolidate opposition to Risch"],
- "wiki": ["2026 United States Senate election in Idaho"]},
-"US-2026-SENATE-IL": {"title": "Illinois: 2026 Senate election",
- "summary": "Senator Dick Durbin's retirement opened the seat. Lieutenant Governor Juliana Stratton, backed by Governor JB Pritzker, won a crowded Democratic primary and faced Republican former state party chair Don Tracy.",
- "issues": ["Immigration enforcement, which drew sharp exchanges during the campaign"],
- "wiki": ["2026 United States Senate election in Illinois"]},
-"US-2026-SENATE-KS": {"title": "Kansas: 2026 Senate election",
- "summary": "Republican Senator Roger Marshall sought a second term against Democratic pastor Adam Hamilton in a state that had not sent a Democrat to the Senate since 1932.",
- "issues": ["Gas prices, inflation and affordability", "Tariffs", "Immigration raids in the state", "The Iran war and policy toward Russia and Ukraine"],
- "wiki": ["2026 United States Senate election in Kansas"]},
-"US-2026-SENATE-KY": {"title": "Kentucky: 2026 Senate election",
- "summary": "Mitch McConnell's retirement left an open seat. Representative Andy Barr, endorsed by President Trump, faced Democrat Charles Booker in a state that had not elected a Democratic senator since 1992.",
- "issues": ["The succession to McConnell"],
- "wiki": ["2026 United States Senate election in Kentucky"]},
-"US-2026-SENATE-LA": {"title": "Louisiana: 2026 Senate election",
- "summary": "Senator Bill Cassidy, who voted to convict President Trump in 2021, lost renomination. Trump-endorsed Representative Julia Letlow faced Democrat Jamie Davis, after the state returned to party primaries.",
- "issues": ["The 2026 Iran war, which Davis criticised", "AI data centers, on which Davis sought a moratorium"],
- "wiki": ["2026 United States Senate election in Louisiana"]},
-"US-2026-SENATE-MA": {"title": "Massachusetts: 2026 Senate election",
- "summary": "Democratic Senator Ed Markey, who defeated Representative Seth Moulton in the September primary, sought another full term against Republican attorney John Deaton.",
- "issues": [],
- "wiki": ["2026 United States Senate election in Massachusetts"]},
-"US-2026-SENATE-ME": {"title": "Maine: 2026 Senate election",
- "summary": "Republican Senator Susan Collins sought a sixth term in a state President Trump lost. Democratic primary winner Graham Platner withdrew in July amid allegations and controversy, and a convention chose Troy Jackson.",
- "issues": ["Control of the Senate and Collins's voting record", "AI data centers", "Health care and cost of living", "Abortion rights", "Immigration enforcement"],
- "wiki": ["2026 United States Senate election in Maine"]},
-"US-2026-SENATE-MI": {"title": "Michigan: 2026 Senate election",
- "summary": "Democratic Senator Gary Peters did not run again, opening a seat in a swing state President Trump carried in 2024. Abdul El-Sayed won a hard-fought primary and faced Republican Mike Rogers.",
- "issues": ["Immigration", "Health care", "Foreign policy, including military aid to Israel", "Cost of living", "Corporate and outside money in campaigns"],
- "wiki": ["2026 United States Senate election in Michigan"]},
-"US-2026-SENATE-MN": {"title": "Minnesota: 2026 Senate election",
- "summary": "Democratic Senator Tina Smith did not run again. Lieutenant Governor Peggy Flanagan won a primary seen as a test between the party's progressive and moderate wings, and faced Republican Michele Tafoya.",
- "issues": ["Federal immigration enforcement, including the killing of Renée Good by an ICE agent", "The direction of the Democratic Party", "Corporate and lobby donations"],
- "wiki": ["2026 United States Senate election in Minnesota"]},
-"US-2026-SENATE-MS": {"title": "Mississippi: 2026 Senate election",
- "summary": "Republican Senator Cindy Hyde-Smith sought a second full term against Democratic district attorney Scott Colom in a race forecast as safely Republican.",
- "issues": ["Rising costs"],
- "wiki": ["2026 United States Senate election in Mississippi"]},
-"US-2026-SENATE-MT": {"title": "Montana: 2026 Senate election",
- "summary": "Senator Steve Daines withdrew minutes before the filing deadline and backed Kurt Alme. Alme faced independent Seth Bodnar, supported by former Senator Jon Tester, and Democrat Alani Bankhead.",
- "issues": ["A split opposition and calls for the Democrat to step aside", "The manner of Daines's exit", "Changes to Medicaid access"],
- "wiki": ["2026 United States Senate election in Montana"]},
-"US-2026-SENATE-NC": {"title": "North Carolina: 2026 Senate election",
- "summary": "Republican Senator Thom Tillis dropped out after opposing the One Big Beautiful Bill Act. Former Democratic Governor Roy Cooper faced former Republican party chair Michael Whatley for the open seat.",
- "issues": ["Crime and public safety, a focus of heavy outside advertising", "A rare open Senate seat in a swing state"],
- "wiki": ["2026 United States Senate election in North Carolina"]},
-"US-2026-SENATE-NE": {"title": "Nebraska: 2026 Senate election",
- "summary": "Republican Senator Pete Ricketts sought a first full term against independent former union leader Dan Osborn. The Democratic primary winner withdrew to back Osborn.",
- "issues": ["Cost of living and inflation", "AI data centers", "Income inequality", "Farm bankruptcies and investor purchases of farmland"],
- "wiki": ["2026 United States Senate election in Nebraska"]},
-"US-2026-SENATE-NH": {"title": "New Hampshire: 2026 Senate election",
- "summary": "Democratic Senator Jeanne Shaheen's retirement opened the seat. Representative Chris Pappas faced Republican former Senator John Sununu, whom Shaheen had unseated in 2008.",
- "issues": [],
- "wiki": ["2026 United States Senate election in New Hampshire"]},
-"US-2026-SENATE-NJ": {"title": "New Jersey: 2026 Senate election",
- "summary": "Democratic Senator Cory Booker, unopposed in the primary, sought another term against Republican former Tabernacle deputy mayor Justin Murphy.",
- "issues": [],
- "wiki": ["2026 United States Senate election in New Jersey"]},
-"US-2026-SENATE-NM": {"title": "New Mexico: 2026 Senate election",
- "summary": "Democratic Senator Ben Ray Luján sought a second term. No Republican qualified for the primary ballot, and Larry Marker was nominated as a write-in.",
- "issues": [],
- "wiki": ["2026 United States Senate election in New Mexico"]},
-"US-2026-SENATE-OH": {"title": "Ohio: 2026 Senate special election",
- "summary": "Republican Jon Husted, appointed when JD Vance became vice president, ran to finish the term against former Democratic Senator Sherrod Brown, who lost Ohio's other seat in 2024.",
- "issues": ["AI data centers and who should approve them", "A Republican-trending state as a Democratic target"],
- "wiki": ["2026 United States Senate special election in Ohio"]},
-"US-2026-SENATE-OK": {"title": "Oklahoma: 2026 Senate election",
- "summary": "The seat was open: Alan Armstrong, appointed after Markwayne Mullin became homeland security secretary, could not seek a full term. Trump-endorsed Representative Kevin Hern faced Democrat N'Kiyla Jasmine Thomas.",
- "issues": [],
- "wiki": ["2026 United States Senate election in Oklahoma"]},
-"US-2026-SENATE-OR": {"title": "Oregon: 2026 Senate election",
- "summary": "Democratic Senator Jeff Merkley sought a fourth term against Republican state Senator David Brock Smith.",
- "issues": [],
- "wiki": ["2026 United States Senate election in Oregon"]},
-"US-2026-SENATE-RI": {"title": "Rhode Island: 2026 Senate election",
- "summary": "Democratic Senator Jack Reed sought a sixth term against Republican Raymond McKay.",
- "issues": [],
- "wiki": ["2026 United States Senate election in Rhode Island"]},
-"US-2026-SENATE-SC": {"title": "South Carolina: 2026 Senate election",
- "summary": "Senator Lindsey Graham won the Republican primary but died in July. Darline Graham, the senator's sister, was appointed to the seat, won a special primary with President Trump's support, and faced Democratic pediatrician Annie Andrews.",
- "issues": ["Cost of living and the economy", "Foreign wars", "The candidates' experience"],
- "wiki": ["2026 United States Senate election in South Carolina"]},
-"US-2026-SENATE-SD": {"title": "South Dakota: 2026 Senate election",
- "summary": "Republican Senator Mike Rounds sought a third term. The Democratic nominee withdrew in August, leaving independent Brian Bengs, the party's 2022 candidate, as the main challenger.",
- "issues": ["Affordability", "Rounds's support for President Trump"],
- "wiki": ["2026 United States Senate election in South Dakota"]},
-"US-2026-SENATE-TN": {"title": "Tennessee: 2026 Senate election",
- "summary": "Republican Senator Bill Hagerty sought a second term in a rematch of 2020 with Democratic activist Marquita Bradshaw.",
- "issues": [],
- "wiki": ["2026 United States Senate election in Tennessee"]},
-"US-2026-SENATE-TX": {"title": "Texas: 2026 Senate election",
- "summary": "Attorney General Ken Paxton unseated Senator John Cornyn in a bitter Republican runoff, with a late Trump endorsement, and faced Democratic state Representative James Talarico in a record-spending race.",
- "issues": ["Paxton's record and legal troubles, including a 2023 impeachment that ended in acquittal", "Cultural issues, gender and religion", "Whether Democrats could win statewide for the first time since 1994"],
- "wiki": ["2026 United States Senate election in Texas"]},
-"US-2026-SENATE-VA": {"title": "Virginia: 2026 Senate election",
- "summary": "Democratic Senator Mark Warner sought a fourth term against Republican Bert Mizusawa, a retired Army general. Two proposed debates were cancelled.",
- "issues": [],
- "wiki": ["2026 United States Senate election in Virginia"]},
-"US-2026-SENATE-WV": {"title": "West Virginia: 2026 Senate election",
- "summary": "Republican Senator Shelley Moore Capito sought a third term against Democratic former Morgantown councilmember Rachel Fetty Anderson.",
- "issues": [],
- "wiki": ["2026 United States Senate election in West Virginia"]},
-"US-2026-SENATE-WY": {"title": "Wyoming: 2026 Senate election",
- "summary": "Republican Senator Cynthia Lummis did not run again. Representative Harriet Hageman faced Democratic former state Representative James W. Byrd for the open seat.",
- "issues": [],
- "wiki": ["2026 United States Senate election in Wyoming"]}
-}
+ "asOf": "2026-12-05",
+ "entries": {
+  "US-2026-SENATE-AK": {
+   "title": "Alaska: 2026 Senate election",
+   "summary": "Republican Senator Dan S. Sullivan sought a third term against former Representative Mary Peltola in a top-four, ranked-choice contest that drew heavy outside spending. A second candidate named Dan Sullivan was also on the ballot after a court fight.",
+   "wiki": [
+    "2026 United States Senate election in Alaska"
+   ]
+  },
+  "US-2026-SENATE-AL": {
+   "title": "Alabama: 2026 Senate election",
+   "summary": "The seat was open because Senator Tommy Tuberville ran for governor. Republican Representative Barry Moore and Democratic attorney Everett Wess each won a June runoff to reach November.",
+   "wiki": [
+    "2026 United States Senate election in Alabama"
+   ]
+  },
+  "US-2026-SENATE-AR": {
+   "title": "Arkansas: 2026 Senate election",
+   "summary": "Republican Senator Tom Cotton sought a third term against Democratic farmer Hallie Shoffner, after both won their March primaries comfortably.",
+   "wiki": [
+    "2026 United States Senate election in Arkansas"
+   ]
+  },
+  "US-2026-SENATE-CO": {
+   "title": "Colorado: 2026 Senate election",
+   "summary": "Democratic Senator John Hickenlooper, who held off a primary challenge, sought a second term against Republican state Senator Mark Baisley in a state that has moved firmly toward the Democrats.",
+   "wiki": [
+    "2026 United States Senate election in Colorado"
+   ]
+  },
+  "US-2026-SENATE-DE": {
+   "title": "Delaware: 2026 Senate election",
+   "summary": "Democratic Senator Chris Coons sought a third full term against Republican former state Senator Michael Katz, who had earlier served as a Democrat. Both won September primaries easily.",
+   "wiki": [
+    "2026 United States Senate election in Delaware"
+   ]
+  },
+  "US-2026-SENATE-FL": {
+   "title": "Florida: 2026 Senate special election",
+   "summary": "Republican Ashley Moody, appointed when Marco Rubio became secretary of state, ran to finish the term. Democratic state Representative Angie Nixon, who upset the better-funded Alex Vindman, campaigned on universal health care, free child care and a rent freeze.",
+   "wiki": [
+    "2026 United States Senate special election in Florida"
+   ]
+  },
+  "US-2026-SENATE-GA": {
+   "title": "Georgia: 2026 Senate election",
+   "summary": "Democratic Senator Jon Ossoff sought a second term in a swing state President Trump carried in 2024. Representative Mike Collins, who won a Republican runoff with Trump's endorsement, was out to flip the seat.",
+   "wiki": [
+    "2026 United States Senate election in Georgia"
+   ]
+  },
+  "US-2026-SENATE-IA": {
+   "title": "Iowa: 2026 Senate election",
+   "summary": "Republican Senator Joni Ernst's decision not to run opened a race between Representative Ashley Hinson and Democratic state Representative Josh Turek in a state that has trended Republican. Living costs, tariffs and farming, health care cuts and AI data centers were at issue.",
+   "wiki": [
+    "2026 United States Senate election in Iowa"
+   ]
+  },
+  "US-2026-SENATE-ID": {
+   "title": "Idaho: 2026 Senate election",
+   "summary": "Republican Senator Jim Risch sought a fourth term in a strongly Republican state. The Democratic nominee withdrew in July as party leaders turned to independent former state Representative Todd Achilles, testing whether he could unite the opposition.",
+   "wiki": [
+    "2026 United States Senate election in Idaho"
+   ]
+  },
+  "US-2026-SENATE-IL": {
+   "title": "Illinois: 2026 Senate election",
+   "summary": "Senator Dick Durbin's retirement opened the seat. Lieutenant Governor Juliana Stratton, backed by Governor JB Pritzker, won a crowded Democratic primary and faced Republican former state party chair Don Tracy, with immigration enforcement drawing sharp exchanges.",
+   "wiki": [
+    "2026 United States Senate election in Illinois"
+   ]
+  },
+  "US-2026-SENATE-KS": {
+   "title": "Kansas: 2026 Senate election",
+   "summary": "Republican Senator Roger Marshall sought a second term against Democratic pastor Adam Hamilton in a state that had not sent a Democrat to the Senate since 1932. Gas prices, tariffs, immigration raids and the Iran war tested that record.",
+   "wiki": [
+    "2026 United States Senate election in Kansas"
+   ]
+  },
+  "US-2026-SENATE-KY": {
+   "title": "Kentucky: 2026 Senate election",
+   "summary": "Mitch McConnell's retirement left an open seat. Representative Andy Barr, endorsed by President Trump, faced Democrat Charles Booker in a state that had not elected a Democratic senator since 1992.",
+   "wiki": [
+    "2026 United States Senate election in Kentucky"
+   ]
+  },
+  "US-2026-SENATE-LA": {
+   "title": "Louisiana: 2026 Senate election",
+   "summary": "Senator Bill Cassidy, who voted to convict President Trump in 2021, lost renomination. Trump-endorsed Representative Julia Letlow faced Democrat Jamie Davis, a critic of the Iran war who sought a moratorium on AI data centers.",
+   "wiki": [
+    "2026 United States Senate election in Louisiana"
+   ]
+  },
+  "US-2026-SENATE-MA": {
+   "title": "Massachusetts: 2026 Senate election",
+   "summary": "Democratic Senator Ed Markey, who defeated Representative Seth Moulton in the September primary, sought another full term against Republican attorney John Deaton.",
+   "wiki": [
+    "2026 United States Senate election in Massachusetts"
+   ]
+  },
+  "US-2026-SENATE-ME": {
+   "title": "Maine: 2026 Senate election",
+   "summary": "Republican Senator Susan Collins sought a sixth term in a state President Trump lost, with Senate control in play. Democrats chose Troy Jackson at a convention after primary winner Graham Platner withdrew amid allegations and controversy.",
+   "wiki": [
+    "2026 United States Senate election in Maine"
+   ]
+  },
+  "US-2026-SENATE-MI": {
+   "title": "Michigan: 2026 Senate election",
+   "summary": "Democratic Senator Gary Peters' exit opened a seat in a swing state President Trump carried in 2024. Abdul El-Sayed, winner of a hard-fought primary, faced Republican Mike Rogers, with immigration, health care, aid to Israel and campaign money dividing them.",
+   "wiki": [
+    "2026 United States Senate election in Michigan"
+   ]
+  },
+  "US-2026-SENATE-MN": {
+   "title": "Minnesota: 2026 Senate election",
+   "summary": "Lieutenant Governor Peggy Flanagan won a primary seen as a test between Democrats' progressive and moderate wings and faced Republican Michele Tafoya for retiring Senator Tina Smith's seat. Federal immigration enforcement, including an ICE agent's killing of Renée Good, loomed large.",
+   "wiki": [
+    "2026 United States Senate election in Minnesota"
+   ]
+  },
+  "US-2026-SENATE-MS": {
+   "title": "Mississippi: 2026 Senate election",
+   "summary": "Republican Senator Cindy Hyde-Smith sought a second full term against Democratic district attorney Scott Colom in a race forecast as safely Republican, with rising costs on voters' minds.",
+   "wiki": [
+    "2026 United States Senate election in Mississippi"
+   ]
+  },
+  "US-2026-SENATE-MT": {
+   "title": "Montana: 2026 Senate election",
+   "summary": "Senator Steve Daines withdrew minutes before the filing deadline and backed Kurt Alme, drawing criticism. Alme faced independent Seth Bodnar, supported by former Senator Jon Tester, and Democrat Alani Bankhead, whose presence split the opposition.",
+   "wiki": [
+    "2026 United States Senate election in Montana"
+   ]
+  },
+  "US-2026-SENATE-NC": {
+   "title": "North Carolina: 2026 Senate election",
+   "summary": "Former Democratic Governor Roy Cooper faced former state Republican chair Michael Whatley for a rare open swing-state seat, after Senator Thom Tillis dropped out having opposed the One Big Beautiful Bill Act. Crime was a focus of heavy outside advertising.",
+   "wiki": [
+    "2026 United States Senate election in North Carolina"
+   ]
+  },
+  "US-2026-SENATE-NE": {
+   "title": "Nebraska: 2026 Senate election",
+   "summary": "Republican Senator Pete Ricketts sought a first full term against Dan Osborn, an independent and former union leader whom the Democratic primary winner withdrew to support. Living costs, AI data centers and pressures on farmers were at issue.",
+   "wiki": [
+    "2026 United States Senate election in Nebraska"
+   ]
+  },
+  "US-2026-SENATE-NH": {
+   "title": "New Hampshire: 2026 Senate election",
+   "summary": "Democratic Senator Jeanne Shaheen's retirement opened the seat. Representative Chris Pappas faced Republican former Senator John Sununu, whom Shaheen had unseated in 2008.",
+   "wiki": [
+    "2026 United States Senate election in New Hampshire"
+   ]
+  },
+  "US-2026-SENATE-NJ": {
+   "title": "New Jersey: 2026 Senate election",
+   "summary": "Democratic Senator Cory Booker, unopposed in the primary, sought another term against Republican former Tabernacle deputy mayor Justin Murphy.",
+   "wiki": [
+    "2026 United States Senate election in New Jersey"
+   ]
+  },
+  "US-2026-SENATE-NM": {
+   "title": "New Mexico: 2026 Senate election",
+   "summary": "Democratic Senator Ben Ray Luján sought a second term. No Republican qualified for the primary ballot, and Larry Marker was nominated as a write-in.",
+   "wiki": [
+    "2026 United States Senate election in New Mexico"
+   ]
+  },
+  "US-2026-SENATE-OH": {
+   "title": "Ohio: 2026 Senate special election",
+   "summary": "Republican Jon Husted, appointed when JD Vance became vice president, ran to finish the term against former Senator Sherrod Brown, who lost Ohio's other seat in 2024. Democrats targeted the Republican-trending state, where who approves AI data centers became an issue.",
+   "wiki": [
+    "2026 United States Senate special election in Ohio"
+   ]
+  },
+  "US-2026-SENATE-OK": {
+   "title": "Oklahoma: 2026 Senate election",
+   "summary": "The seat was open: Alan Armstrong, appointed after Markwayne Mullin became homeland security secretary, could not seek a full term. Trump-endorsed Representative Kevin Hern faced Democrat N'Kiyla Jasmine Thomas.",
+   "wiki": [
+    "2026 United States Senate election in Oklahoma"
+   ]
+  },
+  "US-2026-SENATE-OR": {
+   "title": "Oregon: 2026 Senate election",
+   "summary": "Democratic Senator Jeff Merkley sought a fourth term against Republican state Senator David Brock Smith.",
+   "wiki": [
+    "2026 United States Senate election in Oregon"
+   ]
+  },
+  "US-2026-SENATE-RI": {
+   "title": "Rhode Island: 2026 Senate election",
+   "summary": "Democratic Senator Jack Reed sought a sixth term against Republican Raymond McKay.",
+   "wiki": [
+    "2026 United States Senate election in Rhode Island"
+   ]
+  },
+  "US-2026-SENATE-SC": {
+   "title": "South Carolina: 2026 Senate election",
+   "summary": "Darline Graham was appointed to the seat after the senator's sibling, Lindsey Graham, died in July, then won a special primary with President Trump's support. Democratic pediatrician Annie Andrews challenged on living costs, foreign wars and experience.",
+   "wiki": [
+    "2026 United States Senate election in South Carolina"
+   ]
+  },
+  "US-2026-SENATE-SD": {
+   "title": "South Dakota: 2026 Senate election",
+   "summary": "Republican Senator Mike Rounds sought a third term with the Democratic nominee gone since August. Independent Brian Bengs, the Democrats' 2022 candidate, was the main challenger, focusing on affordability and Rounds' support for President Trump.",
+   "wiki": [
+    "2026 United States Senate election in South Dakota"
+   ]
+  },
+  "US-2026-SENATE-TN": {
+   "title": "Tennessee: 2026 Senate election",
+   "summary": "Republican Senator Bill Hagerty sought a second term in a rematch of 2020 with Democratic activist Marquita Bradshaw.",
+   "wiki": [
+    "2026 United States Senate election in Tennessee"
+   ]
+  },
+  "US-2026-SENATE-TX": {
+   "title": "Texas: 2026 Senate election",
+   "summary": "Attorney General Ken Paxton, who unseated Senator John Cornyn with a late Trump endorsement, faced Democratic state Representative James Talarico in a record-spending race. Paxton's legal troubles shadowed it as Democrats sought their first statewide win since 1994.",
+   "wiki": [
+    "2026 United States Senate election in Texas"
+   ]
+  },
+  "US-2026-SENATE-VA": {
+   "title": "Virginia: 2026 Senate election",
+   "summary": "Democratic Senator Mark Warner sought a fourth term against Republican Bert Mizusawa, a retired Army general. Two proposed debates were cancelled.",
+   "wiki": [
+    "2026 United States Senate election in Virginia"
+   ]
+  },
+  "US-2026-SENATE-WV": {
+   "title": "West Virginia: 2026 Senate election",
+   "summary": "Republican Senator Shelley Moore Capito sought a third term against Democratic former Morgantown councilmember Rachel Fetty Anderson.",
+   "wiki": [
+    "2026 United States Senate election in West Virginia"
+   ]
+  },
+  "US-2026-SENATE-WY": {
+   "title": "Wyoming: 2026 Senate election",
+   "summary": "Republican Senator Cynthia Lummis did not run again. Representative Harriet Hageman faced Democratic former state Representative James W. Byrd for the open seat.",
+   "wiki": [
+    "2026 United States Senate election in Wyoming"
+   ]
+  }
+ }
 }

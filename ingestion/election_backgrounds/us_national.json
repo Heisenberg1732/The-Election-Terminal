@@ -1,61 +1,107 @@
 {
-"asOf": "2026-12-05",
-"entries": {
-"US-2026-SENATE": {"title": "2026 U.S. Senate elections",
- "summary": "The 33 Class 2 seats were on the ballot with special elections in Florida and Ohio, in the midterm of President Donald Trump's second term. Republicans defended a majority, led for the first time in two decades by someone other than Mitch McConnell.",
- "issues": ["Control of the Senate", "Cost of living, inflation and tariffs", "Immigration enforcement and ICE", "The 2026 Iran war", "The spread of AI data centers"],
- "wiki": ["2026 United States Senate elections", "2026 United States Senate election in Kansas", "2026 United States Senate election in Maine"]},
-"US-2026-HOUSE": {"title": "2026 U.S. House elections",
- "summary": "All 435 districts were on the ballot in the midterm of President Donald Trump's second term. Several states redrew their maps mid-decade, starting with Texas at Trump's urging, and a Supreme Court ruling in April 2026 reshaped others in the South.",
- "issues": ["Control of the House", "Mid-decade redistricting by both parties", "Louisiana v. Callais and the Voting Rights Act", "Judgement on the Trump administration"],
- "wiki": ["2026 United States House of Representatives elections"]},
-"US-2026-GOVERNOR": {"title": "2026 governors' elections",
- "summary": "Governorships were on the ballot in 36 states and three territories, with the state seats split evenly at 18 Republican and 18 Democratic going in. Many incumbents were term-limited, leaving open races.",
- "issues": ["Cost of living and affordability", "Public education and taxes", "The spread of AI data centers", "Open seats left by term limits"],
- "wiki": ["2026 United States gubernatorial elections", "2026 Texas gubernatorial election", "2026 Pennsylvania gubernatorial election"]},
-"US-2026-STATEWIDE": {"title": "2026 statewide offices",
- "summary": "Alongside governors, states elected other executive officers, including attorneys general in 30 states, two territories and the District of Columbia.",
- "issues": [],
- "wiki": ["2026 United States attorney general elections"]},
-"US-2026-STATE_LEGISLATURE": {"title": "2026 state legislative elections",
- "summary": "Seats were up in 88 chambers across 46 states. Republicans went in controlling 57 chambers to the Democrats' 39, and Democrats recruited far more candidates than in recent cycles.",
- "issues": ["Control of chambers that draw congressional maps", "The aftermath of Louisiana v. Callais", "Affordability", "The spread of AI data centers"],
- "wiki": ["2026 United States state legislative elections"]},
-"US-2026-BALLOT_MEASURE": {"title": "2026 ballot measures",
- "summary": "Voters in many states decided questions placed on the ballot by legislatures or by citizen petition, each with its own subject and campaign.",
- "issues": ["Voter identification was among the recurring subjects"],
- "wiki": ["2026 United States ballot measures"]},
-"US-2027-GOVERNOR": {"title": "2027 governors' elections",
- "summary": "Regular elections are scheduled in Louisiana on 9 October 2027 and in Kentucky and Mississippi on 2 November 2027; all three last chose governors in 2023. Vacancies elsewhere could add special elections.",
- "issues": [],
- "wiki": ["2027 United States gubernatorial elections"]},
-"US-2027-SENATE": {"title": "Minnesota: 2027 U.S. Senate special election",
- "summary": "Set for 2 November 2027, with primaries on 10 August, to finish the term of Amy Klobuchar, who is leaving the Senate to become governor. Republicans have not won a Senate election in Minnesota since 2002.",
- "issues": [],
- "wiki": ["2027 United States Senate special election in Minnesota"]},
-"US-2028-PRES_GENERAL": {"title": "2028 presidential election",
- "summary": "Scheduled for 7 November 2028. President Donald Trump cannot run for a third term, so neither major party will have a sitting president on the ticket. Republicans returned to power in January 2025 after an election shaped by inflation and the border.",
- "issues": ["An open race for the presidency", "Judgement on the second Trump administration"],
- "wiki": ["2028 United States presidential election"]},
-"US-2028-PRES_DEM_PRIMARY": {"title": "2028 Democratic presidential primaries",
- "summary": "Democrats will choose convention delegates through primaries and caucuses in all 50 states, the District of Columbia, five territories and among Democrats Abroad.",
- "issues": ["An open contest to lead the party"],
- "wiki": ["2028 Democratic Party presidential primaries"]},
-"US-2028-PRES_REP_PRIMARY": {"title": "2028 Republican presidential primaries",
- "summary": "Republicans will choose convention delegates in all 50 states, the District of Columbia and five territories. No dates have been set. President Donald Trump is barred from being elected to a third term.",
- "issues": ["The succession to Trump"],
- "wiki": ["2028 Republican Party presidential primaries"]},
-"US-2028-SENATE": {"title": "2028 U.S. Senate elections",
- "summary": "Scheduled for 7 November 2028: the 34 Class III seats, last filled in 2022, and a special election in Tennessee. Winners' six-year terms cover the whole of the next presidency.",
- "issues": ["Control of the Senate under the next president"],
- "wiki": ["2028 United States Senate elections"]},
-"US-2028-HOUSE": {"title": "2028 U.S. House elections",
- "summary": "All 435 districts, plus six non-voting delegate seats, will be on the ballot on 7 November 2028 alongside the presidency. Several states are weighing or pursuing new maps before then.",
- "issues": ["Another round of mid-decade redistricting"],
- "wiki": ["2028 United States House of Representatives elections"]},
-"US-2028-GOVERNOR": {"title": "2028 governors' elections",
- "summary": "Scheduled for 7 November 2028 in Delaware, Indiana, Missouri, Montana, North Carolina, North Dakota, Utah, Washington, West Virginia, New Hampshire and Vermont. The last two elect governors every two years.",
- "issues": [],
- "wiki": ["2028 United States gubernatorial elections"]}
-}
+ "asOf": "2026-12-05",
+ "entries": {
+  "US-2026-SENATE": {
+   "title": "2026 U.S. Senate elections",
+   "summary": "Republicans defended their Senate majority in the midterm of President Donald Trump's second term, with the 33 Class 2 seats and special elections in Florida and Ohio on the ballot. Living costs and tariffs, immigration enforcement, the Iran war and AI data centers ran through the fight for control.",
+   "wiki": [
+    "2026 United States Senate elections",
+    "2026 United States Senate election in Kansas",
+    "2026 United States Senate election in Maine"
+   ]
+  },
+  "US-2026-HOUSE": {
+   "title": "2026 U.S. House elections",
+   "summary": "Control of the House was on the line across all 435 districts in the midterm of President Donald Trump's second term. Both parties fought on maps redrawn mid-decade, starting with Texas at Trump's urging, while an April 2026 Supreme Court ruling on the Voting Rights Act reshaped others in the South.",
+   "wiki": [
+    "2026 United States House of Representatives elections"
+   ]
+  },
+  "US-2026-GOVERNOR": {
+   "title": "2026 governors' elections",
+   "summary": "Thirty-six states and three territories picked governors, with the state races split evenly between 18 Republican-held and 18 Democratic-held offices. Term limits left many seats open, and affordability, schools, taxes and the spread of AI data centers featured widely.",
+   "wiki": [
+    "2026 United States gubernatorial elections",
+    "2026 Texas gubernatorial election",
+    "2026 Pennsylvania gubernatorial election"
+   ]
+  },
+  "US-2026-STATEWIDE": {
+   "title": "2026 statewide offices",
+   "summary": "Alongside governors, states elected other executive officers, including attorneys general in 30 states, two territories and the District of Columbia.",
+   "wiki": [
+    "2026 United States attorney general elections"
+   ]
+  },
+  "US-2026-STATE_LEGISLATURE": {
+   "title": "2026 state legislative elections",
+   "summary": "Republicans went in controlling 57 chambers to the Democrats' 39, with seats up in 88 chambers across 46 states. Democrats recruited far more candidates than in recent cycles, with the power to draw congressional maps among the prizes.",
+   "wiki": [
+    "2026 United States state legislative elections"
+   ]
+  },
+  "US-2026-BALLOT_MEASURE": {
+   "title": "2026 ballot measures",
+   "summary": "Voters in many states decided questions placed on the ballot by legislatures or by citizen petition, each with its own campaign. Voter identification was among the recurring subjects.",
+   "wiki": [
+    "2026 United States ballot measures"
+   ]
+  },
+  "US-2027-GOVERNOR": {
+   "title": "2027 governors' elections",
+   "summary": "Regular elections are scheduled in Louisiana on 9 October 2027 and in Kentucky and Mississippi on 2 November 2027; all three last chose governors in 2023. Vacancies elsewhere could add special elections.",
+   "wiki": [
+    "2027 United States gubernatorial elections"
+   ]
+  },
+  "US-2027-SENATE": {
+   "title": "Minnesota: 2027 U.S. Senate special election",
+   "summary": "Set for 2 November 2027, with primaries on 10 August, to finish the term of Amy Klobuchar, who is leaving the Senate to become governor. Republicans have not won a Senate election in Minnesota since 2002.",
+   "wiki": [
+    "2027 United States Senate special election in Minnesota"
+   ]
+  },
+  "US-2028-PRES_GENERAL": {
+   "title": "2028 presidential election",
+   "summary": "The presidency will be open on 7 November 2028, because President Donald Trump cannot run for a third term. Republicans returned to power in January 2025 after an election shaped by inflation and the border, and the vote will pass judgement on that second Trump administration.",
+   "wiki": [
+    "2028 United States presidential election"
+   ]
+  },
+  "US-2028-PRES_DEM_PRIMARY": {
+   "title": "2028 Democratic presidential primaries",
+   "summary": "Democrats have an open contest to lead the party. Delegates to the convention will be chosen through primaries and caucuses in all 50 states, the District of Columbia, five territories and among Democrats Abroad.",
+   "wiki": [
+    "2028 Democratic Party presidential primaries"
+   ]
+  },
+  "US-2028-PRES_REP_PRIMARY": {
+   "title": "2028 Republican presidential primaries",
+   "summary": "President Donald Trump is barred from being elected to a third term, opening the succession. Republicans will choose convention delegates in all 50 states, the District of Columbia and five territories; no dates have been set.",
+   "wiki": [
+    "2028 Republican Party presidential primaries"
+   ]
+  },
+  "US-2028-SENATE": {
+   "title": "2028 U.S. Senate elections",
+   "summary": "Control of the Senate under the next president is at stake on 7 November 2028, when the 34 Class III seats and a special election in Tennessee are on the ballot. The winners' six-year terms span the whole presidency.",
+   "wiki": [
+    "2028 United States Senate elections"
+   ]
+  },
+  "US-2028-HOUSE": {
+   "title": "2028 U.S. House elections",
+   "summary": "All 435 districts and six non-voting delegate seats will be on the ballot on 7 November 2028 alongside the presidency. Several states are weighing or pursuing another round of new maps before then.",
+   "wiki": [
+    "2028 United States House of Representatives elections"
+   ]
+  },
+  "US-2028-GOVERNOR": {
+   "title": "2028 governors' elections",
+   "summary": "Scheduled for 7 November 2028 in Delaware, Indiana, Missouri, Montana, North Carolina, North Dakota, Utah, Washington, West Virginia, New Hampshire and Vermont. The last two elect governors every two years.",
+   "wiki": [
+    "2028 United States gubernatorial elections"
+   ]
+  }
+ }
 }

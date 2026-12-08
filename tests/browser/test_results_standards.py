@@ -82,9 +82,11 @@ def test_future_lists_admit_only_reviewed_official_ballots(browser, readonly_ser
           return counts;
         }''')
         assert len(counts) >= 30
+        # Parliamentary party lists show every party expected to run (owner, 2026-12-07); candidate lists still wait for the authority.
+        expected = set(page.evaluate('Object.entries(window.BALLOT_ROSTER_POLICY.files).filter(([,p]) => p.showExpectedParties).map(([f]) => f)'))
         assert counts['elsalvador_candidates.json'] == 1
-        assert counts['elsalvador_parties.json'] == 1
-        assert all(n == 0 for file,n in counts.items() if not file.startswith('elsalvador_'))
+        assert counts['elsalvador_parties.json'] > 1 and counts['leg_greece_parties.json'] > 1
+        assert all(n == 0 for file,n in counts.items() if file not in expected and file != 'elsalvador_candidates.json')
     finally:
         page.close()
 

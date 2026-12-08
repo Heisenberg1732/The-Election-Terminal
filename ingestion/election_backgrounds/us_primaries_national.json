@@ -1,16 +1,83 @@
 {
-"asOf": "2026-12-05",
-"entries": {
-"US-2026-SENATE_PRIMARY": {"title": "2026 Senate primaries", "summary": "Each state set its own date for choosing Senate candidates, from early March to mid-September, with runoffs in some states where no one won a majority. A few states put candidates of every party on a shared ballot.", "issues": [], "wiki": ["2026 United States Senate elections"]},
-"US-2026-HOUSE_PRIMARY": {"title": "2026 U.S. House primaries", "summary": "House primaries ran from March to September on each state's own calendar. Several states redrew their maps in the middle of the decade, and some moved or repeated primaries as a result; California, Washington and Alaska use shared all-party ballots.", "issues": ["Mid-decade redistricting"], "wiki": ["2026 United States House of Representatives elections"]},
-"US-2026-GOVERNOR_PRIMARY": {"title": "2026 governor primaries", "summary": "States and territories chose their candidates for governor on their own calendars from March to September, some with runoffs where no one reached the required share.", "issues": [], "wiki": ["2026 United States gubernatorial elections"]},
-"US-2026-STATEWIDE_PRIMARY": {"title": "2026 statewide office primaries", "summary": "Candidates for attorney general, secretary of state, lieutenant governor and other statewide offices were chosen on each state's primary calendar, sometimes by convention instead of a primary.", "issues": [], "wiki": ["2026 United States attorney general elections"]},
-"US-2026-STATE_LEGISLATURE_PRIMARY": {"title": "2026 state legislative primaries", "summary": "Legislative candidates were chosen district by district on each state's own primary calendar. Open a district to see the contests held here.", "issues": [], "wiki": ["2026 United States state legislative elections"]},
-"US-2027-GOVERNOR_PRIMARY": {"title": "2027 governor primaries", "summary": "Kentucky holds party primaries on 18 May 2027 and Mississippi on 3 August 2027, ahead of the 2 November general elections.", "issues": [], "wiki": ["2027 Kentucky gubernatorial election", "2027 Mississippi gubernatorial election"]},
-"US-2027-GOVERNOR_PRIMARY-KY": {"title": "Kentucky: 2027 governor primary", "summary": "Andy Beshear is term-limited, and primaries are due on 18 May 2027. Democrats declared so far include Lieutenant Governor Jacqueline Coleman and former adviser Rocky Adkins; Republicans include Representative James Comer, Rick Hardin, Brett St. Amand and Charles Martin. The field can still change.", "issues": ["Succession to the only Democratic governorship on the 2027 ballot"], "wiki": ["2027 Kentucky gubernatorial election"]},
-"US-2027-GOVERNOR_PRIMARY-MS": {"title": "Mississippi: 2027 governor primary", "summary": "Tate Reeves is term-limited. Primaries are due on 3 August 2027, with a possible runoff on 31 August. Republicans declared so far are Attorney General Lynn Fitch, Agriculture Commissioner Andy Gipson, former House Speaker Philip Gunn and State Auditor Shad White; Democrats include Ivana Williams and Priscilla Williams-Till.", "issues": ["Succession to an open governorship", "Democrats' hopes of building on their 2026 results"], "wiki": ["2027 Mississippi gubernatorial election"]},
-"US-2028-SENATE_PRIMARY": {"title": "2028 Senate primaries", "summary": "Each state sets its own date for choosing 2028 Senate candidates, from March to September. Candidates are listed as they declare, and the fields are not settled.", "issues": [], "wiki": ["2028 United States Senate elections"]},
-"US-2028-HOUSE_PRIMARY": {"title": "2028 U.S. House primaries", "summary": "Each state sets its own date for choosing 2028 House candidates, from March to September. Fields are not settled, and some district maps may change before then.", "issues": ["Another round of mid-decade redistricting"], "wiki": ["2028 United States House of Representatives elections"]},
-"US-2028-GOVERNOR_PRIMARY": {"title": "2028 governor primaries", "summary": "The states electing governors in 2028 each set their own primary date. Candidates are listed as they declare, and the fields are not settled.", "issues": [], "wiki": ["2028 United States gubernatorial elections"]}
-}
+ "asOf": "2026-12-05",
+ "entries": {
+  "US-2026-SENATE_PRIMARY": {
+   "title": "2026 Senate primaries",
+   "summary": "Each state set its own date for choosing Senate candidates, from early March to mid-September, with runoffs in some states where no one won a majority. A few states put candidates of every party on a shared ballot.",
+   "wiki": [
+    "2026 United States Senate elections"
+   ]
+  },
+  "US-2026-HOUSE_PRIMARY": {
+   "title": "2026 U.S. House primaries",
+   "summary": "House primaries ran from March to September on each state's calendar. Mid-decade redistricting led some states to move or repeat theirs, and California, Washington and Alaska use all-party ballots.",
+   "wiki": [
+    "2026 United States House of Representatives elections"
+   ]
+  },
+  "US-2026-GOVERNOR_PRIMARY": {
+   "title": "2026 governor primaries",
+   "summary": "States and territories chose their candidates for governor on their own calendars from March to September, some with runoffs where no one reached the required share.",
+   "wiki": [
+    "2026 United States gubernatorial elections"
+   ]
+  },
+  "US-2026-STATEWIDE_PRIMARY": {
+   "title": "2026 statewide office primaries",
+   "summary": "Candidates for attorney general, secretary of state, lieutenant governor and other statewide offices were chosen on each state's primary calendar, sometimes by convention instead of a primary.",
+   "wiki": [
+    "2026 United States attorney general elections"
+   ]
+  },
+  "US-2026-STATE_LEGISLATURE_PRIMARY": {
+   "title": "2026 state legislative primaries",
+   "summary": "Legislative candidates were chosen district by district on each state's own primary calendar. Open a district to see the contests held here.",
+   "wiki": [
+    "2026 United States state legislative elections"
+   ]
+  },
+  "US-2027-GOVERNOR_PRIMARY": {
+   "title": "2027 governor primaries",
+   "summary": "Kentucky holds party primaries on 18 May 2027 and Mississippi on 3 August 2027, ahead of the 2 November general elections.",
+   "wiki": [
+    "2027 Kentucky gubernatorial election",
+    "2027 Mississippi gubernatorial election"
+   ]
+  },
+  "US-2027-GOVERNOR_PRIMARY-KY": {
+   "title": "Kentucky: 2027 governor primary",
+   "summary": "Democratic Governor Andy Beshear is term-limited, opening the only Democratic governorship on the 2027 ballot. Lieutenant Governor Jacqueline Coleman and Rocky Adkins are among Democrats declared for the 18 May primary; Representative James Comer is among Republicans.",
+   "wiki": [
+    "2027 Kentucky gubernatorial election"
+   ]
+  },
+  "US-2027-GOVERNOR_PRIMARY-MS": {
+   "title": "Mississippi: 2027 governor primary",
+   "summary": "Governor Tate Reeves is term-limited. Attorney General Lynn Fitch, Agriculture Commissioner Andy Gipson, former Speaker Philip Gunn and Auditor Shad White are in the Republican race for the 3 August 2027 primary, while Democrats hope to build on 2026.",
+   "wiki": [
+    "2027 Mississippi gubernatorial election"
+   ]
+  },
+  "US-2028-SENATE_PRIMARY": {
+   "title": "2028 Senate primaries",
+   "summary": "Each state sets its own date for choosing 2028 Senate candidates, from March to September. Candidates are listed as they declare, and the fields are not settled.",
+   "wiki": [
+    "2028 United States Senate elections"
+   ]
+  },
+  "US-2028-HOUSE_PRIMARY": {
+   "title": "2028 U.S. House primaries",
+   "summary": "Each state sets its own date for choosing 2028 House candidates, from March to September. Fields are not settled, and another round of redistricting may change some maps first.",
+   "wiki": [
+    "2028 United States House of Representatives elections"
+   ]
+  },
+  "US-2028-GOVERNOR_PRIMARY": {
+   "title": "2028 governor primaries",
+   "summary": "The states electing governors in 2028 each set their own primary date. Candidates are listed as they declare, and the fields are not settled.",
+   "wiki": [
+    "2028 United States gubernatorial elections"
+   ]
+  }
+ }
 }

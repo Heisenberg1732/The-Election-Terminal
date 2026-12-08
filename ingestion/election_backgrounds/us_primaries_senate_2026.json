@@ -1,40 +1,250 @@
 {
-"asOf": "2026-12-05",
-"entries": {
- "US-2026-SENATE_PRIMARY-AK": {"title": "Alaska: 2026 Senate primary", "summary": "Every candidate of every party shared one ballot on 18 August, with the top four going on to November. Republican Senator Dan Sullivan and former Democratic Representative Mary Peltola headed a field that also included a second Dan Sullivan, a former teacher.", "issues": ["The all-candidate, top-four primary", "A candidate sharing the senator's name, which drew spoiler allegations and a court fight"], "wiki": ["2026 United States Senate election in Alaska"]},
- "US-2026-SENATE_PRIMARY-AL": {"title": "Alabama: 2026 Senate primary", "summary": "With Senator Tommy Tuberville running for governor, both parties held open-seat primaries on 19 May, with runoffs on 16 June. The Republican field included Representative Barry Moore, Attorney General Steve Marshall and businessman Jared Hudson; Democrats' included Everett Wess and Dakarai Larriett.", "issues": ["Succession to an open seat", "Runoffs for any race without a majority"], "wiki": ["2026 United States Senate election in Alabama"]},
- "US-2026-SENATE_PRIMARY-AR": {"title": "Arkansas: 2026 Senate primary", "summary": "Primaries were held on 3 March. Republican Senator Tom Cotton faced two challengers, Jeb Little and Micah Ashby, and Democrats chose between farmer Hallie Shoffner and Ethan Dunbar.", "issues": [], "wiki": ["2026 United States Senate election in Arkansas"]},
- "US-2026-SENATE_PRIMARY-CO": {"title": "Colorado: 2026 Senate primary", "summary": "On 30 June, Democratic Senator John Hickenlooper was challenged by state senator Julie Gonzales. State senator Mark Baisley was the only Republican to win the 30% needed at the party's state assembly, and so was unopposed in the primary.", "issues": ["A challenge to a sitting Democratic senator", "The state assembly route onto the primary ballot"], "wiki": ["2026 United States Senate election in Colorado"]},
- "US-2026-SENATE_PRIMARY-DE": {"title": "Delaware: 2026 Senate primary", "summary": "Delaware voted late, on 15 September. Democratic Senator Chris Coons faced three challengers, and Republicans chose between former state senator Michael Katz and John Shulli.", "issues": [], "wiki": ["2026 United States Senate election in Delaware"]},
- "US-2026-SENATE_PRIMARY-FL": {"title": "Florida: 2026 Senate special primary", "summary": "Primaries on 18 August chose nominees for the rest of the term Marco Rubio left to become secretary of state. Appointed Republican Senator Ashley Moody faced little opposition. Democrats chose between state representative Angie Nixon and former National Security Council official Alexander Vindman, who was seen as the front-runner and had a large fundraising lead.", "issues": ["The Democratic contest between a well-funded newcomer and a state legislator"], "wiki": ["2026 United States Senate special election in Florida"]},
- "US-2026-SENATE_PRIMARY-GA": {"title": "Georgia: 2026 Senate primary", "summary": "Democratic Senator Jon Ossoff was unopposed on 19 May. Republicans seeking to challenge Ossoff included Representatives Mike Collins and Buddy Carter and former football coach Derek Dooley, who had Governor Brian Kemp's backing, and the top two met in a 16 June runoff.", "issues": ["Which Republican could best take on Ossoff", "Rival endorsements in the Republican race"], "wiki": ["2026 United States Senate election in Georgia"]},
- "US-2026-SENATE_PRIMARY-IA": {"title": "Iowa: 2026 Senate primary", "summary": "Republican Senator Joni Ernst did not run again. On 2 June, Representative Ashley Hinson faced Jim Carlin for the Republican nomination, and Democrats chose between state representative Josh Turek, a Paralympic gold medallist, and state senator Zach Wahls, a former minority leader.", "issues": ["Succession to an open seat"], "wiki": ["2026 United States Senate election in Iowa"]},
- "US-2026-SENATE_PRIMARY-ID": {"title": "Idaho: 2026 Senate primary", "summary": "On 19 May, Republican Senator Jim Risch faced three challengers, including Joe Evans. Democrats had a contest among David Roth, Nickolas Bonds and Brad Moore; Roth later left the race, and two independents, Todd Achilles and Natalie Fleming, also sought the seat.", "issues": ["A long-serving senator's bid for renomination", "Whether Democrats or independents would lead the challenge"], "wiki": ["2026 United States Senate election in Idaho"]},
- "US-2026-SENATE_PRIMARY-IL": {"title": "Illinois: 2026 Senate primary", "summary": "Dick Durbin's retirement opened the seat for the 17 March primaries. The Democratic race was chiefly among Lieutenant Governor Juliana Stratton, backed by Governor JB Pritzker, and Representatives Raja Krishnamoorthi and Robin Kelly. Don Tracy was among several Republicans.", "issues": ["Sharp exchanges over ties to Immigration and Customs Enforcement", "Money: Krishnamoorthi's fundraising lead, wealthy backers and corporate PAC donations", "The reach of the governor's influence"], "wiki": ["2026 United States Senate election in Illinois"]},
- "US-2026-SENATE_PRIMARY-KS": {"title": "Kansas: 2026 Senate primary", "summary": "On 4 August, Republican Senator Roger Marshall faced one challenger, Arch Naramore. Democrats had a crowded field that included pastor Adam Hamilton and Christy Davis, after Governor Laura Kelly, Representative Sharice Davids and state senator Cindy Holscher passed on the race.", "issues": ["A crowded contest to take on Marshall"], "wiki": ["2026 United States Senate election in Kansas"]},
- "US-2026-SENATE_PRIMARY-KY": {"title": "Kentucky: 2026 Senate primary", "summary": "Mitch McConnell did not run again, drawing large fields on 19 May. Republicans included Representative Andy Barr and former Attorney General Daniel Cameron, while businessman Nate Morris withdrew and endorsed Barr. Democrats included Charles Booker and Amy McGrath, both earlier Senate nominees.", "issues": ["Who would succeed McConnell", "Governor Andy Beshear's decision not to run"], "wiki": ["2026 United States Senate election in Kentucky"]},
- "US-2026-SENATE_PRIMARY-LA": {"title": "Louisiana: 2026 Senate primary", "summary": "For this race Louisiana replaced its all-candidate ballot with party primaries on 16 May and runoffs on 27 June. Republican Senator Bill Cassidy, who voted to convict Donald Trump at the second impeachment trial, was challenged by Representative Julia Letlow, endorsed by Trump, and state treasurer John Fleming. Democrats included Jamie Davis, Gary Crockett and Nick Albares.", "issues": ["Cassidy's impeachment vote and loyalty to Trump", "The new party-primary system"], "wiki": ["2026 United States Senate election in Louisiana"]},
- "US-2026-SENATE_PRIMARY-MA": {"title": "Massachusetts: 2026 Senate primary", "summary": "On 1 September, Democratic Senator Ed Markey was challenged by Representative Seth Moulton. Republican John Deaton, the 2024 nominee, was unopposed.", "issues": ["A challenge to a sitting senator from within the party"], "wiki": ["2026 United States Senate election in Massachusetts"]},
- "US-2026-SENATE_PRIMARY-ME": {"title": "Maine: 2026 Senate primary", "summary": "Ranked-choice primaries were held on 9 June. Susan Collins was the only Republican to qualify. Democrats' race matched Graham Platner, a progressive harbor master backed by Bernie Sanders, with Governor Janet Mills, recruited by Senate leaders; Mills suspended the campaign on 30 April. The primary winner later quit, and a July convention named a replacement.", "issues": ["Progressive insurgent against the party establishment", "Controversies over Platner's past remarks and conduct", "Who could beat Collins"], "wiki": ["2026 United States Senate election in Maine"]},
- "US-2026-SENATE_PRIMARY-MI": {"title": "Michigan: 2026 Senate primary", "summary": "Gary Peters's retirement set up the 4 August primaries. Democrats chose between Representative Haley Stevens and former Wayne County health director Abdul El-Sayed; state senator Mallory McMorrow withdrew in July. Mike Rogers, the 2024 nominee, was the only Republican on the ballot.", "issues": ["Moderate and progressive directions for Democrats", "Whether to keep Chuck Schumer as Senate Democratic leader", "The auto industry and the state's economic future"], "wiki": ["2026 United States Senate election in Michigan"]},
- "US-2026-SENATE_PRIMARY-MN": {"title": "Minnesota: 2026 Senate primary", "summary": "Tina Smith did not run again. The 11 August Democratic-Farmer-Labor contest between Lieutenant Governor Peggy Flanagan and Representative Angie Craig was widely read as progressive against moderate, while Republicans had a crowded field that included Michele Tafoya.", "issues": ["Immigration enforcement, after an ICE agent killed Renée Good", "Corporate PAC money and support from the pro-Israel lobby group AIPAC", "The two wings of the Democratic Party"], "wiki": ["2026 United States Senate election in Minnesota"]},
- "US-2026-SENATE_PRIMARY-MS": {"title": "Mississippi: 2026 Senate primary", "summary": "On 10 March, Republican Senator Cindy Hyde-Smith faced Sarah Adlakha, and Democrats chose among district attorney Scott Colom, Albert Littell and Priscilla Williams-Till.", "issues": [], "wiki": ["2026 United States Senate election in Mississippi"]},
- "US-2026-SENATE_PRIMARY-MT": {"title": "Montana: 2026 Senate primary", "summary": "Senator Steve Daines withdrew minutes before the March filing deadline and endorsed Kurt Alme, who had just filed. On 2 June, Alme faced two other Republicans; five Democrats ran, including Alani Bankhead, former legislator Reilly Neill and Michael Black Wolf. Seth Bodnar, just departed from the University of Montana, started an independent campaign.", "issues": ["The last-minute Republican candidate swap, criticized in both parties", "An independent bid supported by former Senator Jon Tester"], "wiki": ["2026 United States Senate election in Montana"]},
- "US-2026-SENATE_PRIMARY-NC": {"title": "North Carolina: 2026 Senate primary", "summary": "Thom Tillis dropped a re-election bid after voting against the One Big Beautiful Bill Act. On 3 March, former Republican National Committee chair Michael Whatley headed a Republican field that included Don Brown and Michele Morrow; former Governor Roy Cooper was the leading Democrat, with former Representative Wiley Nickel stepping aside to back Cooper.", "issues": ["The open seat and Tillis's break with the president", "Consolidation behind Cooper"], "wiki": ["2026 United States Senate election in North Carolina"]},
- "US-2026-SENATE_PRIMARY-NE": {"title": "Nebraska: 2026 Senate primary", "summary": "On 12 May, Republican Senator Pete Ricketts, appointed in 2023 and elected in 2024 to finish a term, faced minor opposition. In the Democratic race, Cindy Burbank ran with party support against William Forbes and afterwards stepped aside in favour of independent Dan Osborn.", "issues": ["Whether Democrats should field a nominee alongside an independent challenger"], "wiki": ["2026 United States Senate election in Nebraska"]},
- "US-2026-SENATE_PRIMARY-NH": {"title": "New Hampshire: 2026 Senate primary", "summary": "Jeanne Shaheen did not seek a fourth term. On 8 September, Representative Chris Pappas, endorsed by Shaheen, faced several Democrats including Karishma Manzur. The Republican race included former Senator John Sununu and former Massachusetts Senator Scott Brown.", "issues": ["Succession to an open seat", "Two former senators in the Republican contest"], "wiki": ["2026 United States Senate election in New Hampshire"]},
- "US-2026-SENATE_PRIMARY-NJ": {"title": "New Jersey: 2026 Senate primary", "summary": "On 2 June, Democratic Senator Cory Booker had no primary opponent. Republicans chose among Justin Murphy, Richard Tabor, Alex Zdan and Robert Lebovics.", "issues": [], "wiki": ["2026 United States Senate election in New Jersey"]},
- "US-2026-SENATE_PRIMARY-NM": {"title": "New Mexico: 2026 Senate primary", "summary": "On 2 June, Democratic Senator Ben Ray Luján faced one challenger, Matt Dodson. No Republican made the printed ballot after the only filer was disqualified, so Larry Marker sought the nomination as a write-in candidate.", "issues": ["Republicans' write-in route to a nominee"], "wiki": ["2026 United States Senate election in New Mexico"]},
- "US-2026-SENATE_PRIMARY-OH": {"title": "Ohio: 2026 Senate special primary", "summary": "Primaries on 5 May chose nominees for the rest of the term JD Vance left to become vice president. Appointed Republican Senator Jon Husted was unopposed, and former Senator Sherrod Brown faced Ron Kincaid for the Democratic nomination.", "issues": ["Brown's attempt to return to the Senate"], "wiki": ["2026 United States Senate special election in Ohio"]},
- "US-2026-SENATE_PRIMARY-OK": {"title": "Oklahoma: 2026 Senate primary", "summary": "Markwayne Mullin left the seat to become homeland security secretary, and state law barred the appointee, Alan Armstrong, from seeking a full term. Primaries were held on 16 June, with an August runoff for Democrats. Representative Kevin Hern was among several Republicans; Democrats included N'Kiyla Jasmine Thomas and Jim Priest.", "issues": ["Succession to an open seat"], "wiki": ["2026 United States Senate election in Oklahoma"]},
- "US-2026-SENATE_PRIMARY-OR": {"title": "Oregon: 2026 Senate primary", "summary": "On 19 May, Democratic Senator Jeff Merkley faced minimal opposition. Republicans had a large field that included state senator David Brock Smith, Brent Barker and Russ McAlmond.", "issues": [], "wiki": ["2026 United States Senate election in Oregon"]},
- "US-2026-SENATE_PRIMARY-RI": {"title": "Rhode Island: 2026 Senate primary", "summary": "On 9 September, Democratic Senator Jack Reed was challenged by Connor Burbridge and Luis Daniel Muñoz. Republican Raymond McKay was unopposed.", "issues": [], "wiki": ["2026 United States Senate election in Rhode Island"]},
- "US-2026-SENATE_PRIMARY-SC": {"title": "South Carolina: 2026 Senate primary", "summary": "Senator Lindsey Graham won the 9 June Republican primary but died on 11 July, forcing a special primary on 11 August and a 25 August runoff. Darline Graham, the late senator's sister, appointed to the seat and backed by President Trump, ran against a field including Representative Ralph Norman. The June Democratic field included pediatrician Annie Andrews.", "issues": ["An unusually compressed three-week special primary", "Who would take Graham's place on the ballot"], "wiki": ["2026 United States Senate election in South Carolina"]},
- "US-2026-SENATE_PRIMARY-SD": {"title": "South Dakota: 2026 Senate primary", "summary": "On 2 June, Republican Senator Mike Rounds faced Justin McNeal. The only Democrat, former state trooper Julian Beaudion, campaigned on bipartisanship and affordability, then withdrew in August amid pressure to give independent Brian Bengs a better chance.", "issues": ["Affordability", "Rounds's support for President Trump", "Whether Democrats should defer to an independent"], "wiki": ["2026 United States Senate election in South Dakota"]},
- "US-2026-SENATE_PRIMARY-TN": {"title": "Tennessee: 2026 Senate primary", "summary": "Primaries were held on 6 August. Republican Senator Bill Hagerty sought a second term, and Democrats chose among five candidates, including Marquita Bradshaw, the 2020 nominee.", "issues": [], "wiki": ["2026 United States Senate election in Tennessee"]},
- "US-2026-SENATE_PRIMARY-TX": {"title": "Texas: 2026 Senate primary", "summary": "Senator John Cornyn was challenged by Attorney General Ken Paxton in a 3 March primary and a 26 May runoff, seen as a fight between the Republican establishment and its hardline wing; Trump endorsed Paxton a week before the runoff. Democrats chose between state representative James Talarico and Representative Jasmine Crockett.", "issues": ["Cornyn's record on Ukraine aid, the DREAM Act and the gun law passed after Uvalde", "Paxton's legal troubles and 2023 impeachment and acquittal", "For Democrats, campaign style and electability", "The weight of Trump's endorsement"], "wiki": ["2026 United States Senate election in Texas"]},
- "US-2026-SENATE_PRIMARY-VA": {"title": "Virginia: 2026 Senate primary", "summary": "On 4 August, Democratic Senator Mark Warner was unopposed. Republicans chose among Army general Bert Mizusawa, Kim Farington and David Williams.", "issues": [], "wiki": ["2026 United States Senate election in Virginia"]},
- "US-2026-SENATE_PRIMARY-WV": {"title": "West Virginia: 2026 Senate primary", "summary": "On 12 May, Republican Senator Shelley Moore Capito faced challengers including state senator Tom Willis. Democrats had five candidates, among them Rachel Fetty Anderson, Jeff Kessler and Zach Shrewsbury.", "issues": ["A challenge to a sitting senator from within the party"], "wiki": ["2026 United States Senate election in West Virginia"]},
- "US-2026-SENATE_PRIMARY-WY": {"title": "Wyoming: 2026 Senate primary", "summary": "Cynthia Lummis did not run again. On 18 August, Representative Harriet Hageman faced former Kirby mayor Sam Mead and others for the Republican nomination, and Democrats chose between James Byrd and Billy Benavidez.", "issues": ["Succession to an open seat"], "wiki": ["2026 United States Senate election in Wyoming"]}
-}
+ "asOf": "2026-12-05",
+ "entries": {
+  "US-2026-SENATE_PRIMARY-AK": {
+   "title": "Alaska: 2026 Senate primary",
+   "summary": "Every candidate shared one ballot on 18 August, with the top four advancing. Republican Senator Dan Sullivan and former Democratic Representative Mary Peltola headed a field that also included a second Dan Sullivan, a former teacher, whose candidacy drew spoiler allegations and a court fight.",
+   "wiki": [
+    "2026 United States Senate election in Alaska"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-AL": {
+   "title": "Alabama: 2026 Senate primary",
+   "summary": "With Senator Tommy Tuberville running for governor, both parties held open-seat primaries on 19 May, with runoffs on 16 June. The Republican field included Representative Barry Moore, Attorney General Steve Marshall and businessman Jared Hudson; Democrats' included Everett Wess and Dakarai Larriett.",
+   "wiki": [
+    "2026 United States Senate election in Alabama"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-AR": {
+   "title": "Arkansas: 2026 Senate primary",
+   "summary": "Primaries were held on 3 March. Republican Senator Tom Cotton faced two challengers, Jeb Little and Micah Ashby, and Democrats chose between farmer Hallie Shoffner and Ethan Dunbar.",
+   "wiki": [
+    "2026 United States Senate election in Arkansas"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-CO": {
+   "title": "Colorado: 2026 Senate primary",
+   "summary": "On 30 June, Democratic Senator John Hickenlooper was challenged by state senator Julie Gonzales. State senator Mark Baisley was the only Republican to win the 30% needed at the party's state assembly, and so was unopposed in the primary.",
+   "wiki": [
+    "2026 United States Senate election in Colorado"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-DE": {
+   "title": "Delaware: 2026 Senate primary",
+   "summary": "Delaware voted late, on 15 September. Democratic Senator Chris Coons faced three challengers, and Republicans chose between former state senator Michael Katz and John Shulli.",
+   "wiki": [
+    "2026 United States Senate election in Delaware"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-FL": {
+   "title": "Florida: 2026 Senate special primary",
+   "summary": "Primaries on 18 August chose nominees for the rest of the term Marco Rubio left to become secretary of state. Appointed Republican Senator Ashley Moody faced little opposition. Democrats chose between state representative Angie Nixon and former National Security Council official Alexander Vindman, who was seen as the front-runner and had a large fundraising lead.",
+   "wiki": [
+    "2026 United States Senate special election in Florida"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-GA": {
+   "title": "Georgia: 2026 Senate primary",
+   "summary": "Democratic Senator Jon Ossoff was unopposed on 19 May. Republicans seeking to challenge Ossoff included Representatives Mike Collins and Buddy Carter and former football coach Derek Dooley, who had Governor Brian Kemp's backing, and the top two met in a 16 June runoff.",
+   "wiki": [
+    "2026 United States Senate election in Georgia"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-IA": {
+   "title": "Iowa: 2026 Senate primary",
+   "summary": "Republican Senator Joni Ernst did not run again. On 2 June, Representative Ashley Hinson faced Jim Carlin for the Republican nomination, and Democrats chose between state representative Josh Turek, a Paralympic gold medallist, and state senator Zach Wahls, a former minority leader.",
+   "wiki": [
+    "2026 United States Senate election in Iowa"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-ID": {
+   "title": "Idaho: 2026 Senate primary",
+   "summary": "On 19 May, Republican Senator Jim Risch faced three challengers, including Joe Evans. Democrats had a contest among David Roth, Nickolas Bonds and Brad Moore; Roth later left the race, and two independents, Todd Achilles and Natalie Fleming, also sought the seat.",
+   "wiki": [
+    "2026 United States Senate election in Idaho"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-IL": {
+   "title": "Illinois: 2026 Senate primary",
+   "summary": "Dick Durbin's retirement opened the seat for the 17 March primaries. Lieutenant Governor Juliana Stratton, backed by Governor JB Pritzker, and Representatives Raja Krishnamoorthi and Robin Kelly led the Democratic race, which turned sharp over immigration enforcement ties and campaign money.",
+   "wiki": [
+    "2026 United States Senate election in Illinois"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-KS": {
+   "title": "Kansas: 2026 Senate primary",
+   "summary": "On 4 August, Republican Senator Roger Marshall faced one challenger, Arch Naramore. Democrats had a crowded field that included pastor Adam Hamilton and Christy Davis, after Governor Laura Kelly, Representative Sharice Davids and state senator Cindy Holscher passed on the race.",
+   "wiki": [
+    "2026 United States Senate election in Kansas"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-KY": {
+   "title": "Kentucky: 2026 Senate primary",
+   "summary": "Mitch McConnell did not run again, drawing large fields on 19 May. Republicans included Representative Andy Barr and former Attorney General Daniel Cameron, while businessman Nate Morris withdrew and endorsed Barr. Democrats included Charles Booker and Amy McGrath, both earlier Senate nominees.",
+   "wiki": [
+    "2026 United States Senate election in Kentucky"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-LA": {
+   "title": "Louisiana: 2026 Senate primary",
+   "summary": "For this race Louisiana replaced its all-candidate ballot with party primaries on 16 May and runoffs on 27 June. Republican Senator Bill Cassidy, who voted to convict Donald Trump at the second impeachment trial, was challenged by Representative Julia Letlow, endorsed by Trump, and state treasurer John Fleming. Democrats included Jamie Davis, Gary Crockett and Nick Albares.",
+   "wiki": [
+    "2026 United States Senate election in Louisiana"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-MA": {
+   "title": "Massachusetts: 2026 Senate primary",
+   "summary": "On 1 September, Democratic Senator Ed Markey was challenged by Representative Seth Moulton. Republican John Deaton, the 2024 nominee, was unopposed.",
+   "wiki": [
+    "2026 United States Senate election in Massachusetts"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-ME": {
+   "title": "Maine: 2026 Senate primary",
+   "summary": "Ranked-choice primaries were held on 9 June. Susan Collins was the only Republican to qualify. Democrats' race matched Graham Platner, a progressive harbor master backed by Bernie Sanders, with Governor Janet Mills, recruited by Senate leaders; Mills suspended the campaign on 30 April. The primary winner later quit, and a July convention named a replacement.",
+   "wiki": [
+    "2026 United States Senate election in Maine"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-MI": {
+   "title": "Michigan: 2026 Senate primary",
+   "summary": "Gary Peters's retirement set up the 4 August primaries. Democrats chose between Representative Haley Stevens and former Wayne County health director Abdul El-Sayed in a test of moderate and progressive directions; Mike Rogers was the only Republican on the ballot.",
+   "wiki": [
+    "2026 United States Senate election in Michigan"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-MN": {
+   "title": "Minnesota: 2026 Senate primary",
+   "summary": "Lieutenant Governor Peggy Flanagan and Representative Angie Craig met in an 11 August contest widely read as progressive against moderate, with immigration enforcement and PAC money at issue. Republicans had a crowded field for retiring Senator Tina Smith's seat, including Michele Tafoya.",
+   "wiki": [
+    "2026 United States Senate election in Minnesota"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-MS": {
+   "title": "Mississippi: 2026 Senate primary",
+   "summary": "On 10 March, Republican Senator Cindy Hyde-Smith faced Sarah Adlakha, and Democrats chose among district attorney Scott Colom, Albert Littell and Priscilla Williams-Till.",
+   "wiki": [
+    "2026 United States Senate election in Mississippi"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-MT": {
+   "title": "Montana: 2026 Senate primary",
+   "summary": "Senator Steve Daines withdrew minutes before the filing deadline and endorsed Kurt Alme, who had just filed, a swap criticised in both parties. Democrats had five candidates on 2 June, and Seth Bodnar began an independent bid.",
+   "wiki": [
+    "2026 United States Senate election in Montana"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-NC": {
+   "title": "North Carolina: 2026 Senate primary",
+   "summary": "Thom Tillis dropped a re-election bid after voting against the One Big Beautiful Bill Act. On 3 March, former Republican National Committee chair Michael Whatley headed a Republican field that included Don Brown and Michele Morrow; former Governor Roy Cooper was the leading Democrat, with former Representative Wiley Nickel stepping aside to back Cooper.",
+   "wiki": [
+    "2026 United States Senate election in North Carolina"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-NE": {
+   "title": "Nebraska: 2026 Senate primary",
+   "summary": "On 12 May, Republican Senator Pete Ricketts, appointed in 2023 and elected in 2024 to finish a term, faced minor opposition. In the Democratic race, Cindy Burbank ran with party support against William Forbes and afterwards stepped aside in favour of independent Dan Osborn.",
+   "wiki": [
+    "2026 United States Senate election in Nebraska"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-NH": {
+   "title": "New Hampshire: 2026 Senate primary",
+   "summary": "Jeanne Shaheen did not seek a fourth term. On 8 September, Representative Chris Pappas, endorsed by Shaheen, faced several Democrats including Karishma Manzur. The Republican race included former Senator John Sununu and former Massachusetts Senator Scott Brown.",
+   "wiki": [
+    "2026 United States Senate election in New Hampshire"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-NJ": {
+   "title": "New Jersey: 2026 Senate primary",
+   "summary": "On 2 June, Democratic Senator Cory Booker had no primary opponent. Republicans chose among Justin Murphy, Richard Tabor, Alex Zdan and Robert Lebovics.",
+   "wiki": [
+    "2026 United States Senate election in New Jersey"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-NM": {
+   "title": "New Mexico: 2026 Senate primary",
+   "summary": "On 2 June, Democratic Senator Ben Ray Luján faced one challenger, Matt Dodson. No Republican made the printed ballot after the only filer was disqualified, so Larry Marker sought the nomination as a write-in candidate.",
+   "wiki": [
+    "2026 United States Senate election in New Mexico"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-OH": {
+   "title": "Ohio: 2026 Senate special primary",
+   "summary": "Primaries on 5 May chose nominees for the rest of the term JD Vance left to become vice president. Appointed Republican Senator Jon Husted was unopposed, and former Senator Sherrod Brown faced Ron Kincaid for the Democratic nomination.",
+   "wiki": [
+    "2026 United States Senate special election in Ohio"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-OK": {
+   "title": "Oklahoma: 2026 Senate primary",
+   "summary": "Markwayne Mullin left the seat to become homeland security secretary, and state law barred the appointee, Alan Armstrong, from seeking a full term. Primaries were held on 16 June, with an August runoff for Democrats. Representative Kevin Hern was among several Republicans; Democrats included N'Kiyla Jasmine Thomas and Jim Priest.",
+   "wiki": [
+    "2026 United States Senate election in Oklahoma"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-OR": {
+   "title": "Oregon: 2026 Senate primary",
+   "summary": "On 19 May, Democratic Senator Jeff Merkley faced minimal opposition. Republicans had a large field that included state senator David Brock Smith, Brent Barker and Russ McAlmond.",
+   "wiki": [
+    "2026 United States Senate election in Oregon"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-RI": {
+   "title": "Rhode Island: 2026 Senate primary",
+   "summary": "On 9 September, Democratic Senator Jack Reed was challenged by Connor Burbridge and Luis Daniel Muñoz. Republican Raymond McKay was unopposed.",
+   "wiki": [
+    "2026 United States Senate election in Rhode Island"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-SC": {
+   "title": "South Carolina: 2026 Senate primary",
+   "summary": "Senator Lindsey Graham won the 9 June Republican primary but died on 11 July, forcing a special primary on 11 August and a 25 August runoff. Darline Graham, the late senator's sister, appointed to the seat and backed by President Trump, ran against a field including Representative Ralph Norman. The June Democratic field included pediatrician Annie Andrews.",
+   "wiki": [
+    "2026 United States Senate election in South Carolina"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-SD": {
+   "title": "South Dakota: 2026 Senate primary",
+   "summary": "On 2 June, Republican Senator Mike Rounds faced Justin McNeal. The only Democrat, former state trooper Julian Beaudion, campaigned on bipartisanship and affordability, then withdrew in August amid pressure to give independent Brian Bengs a better chance.",
+   "wiki": [
+    "2026 United States Senate election in South Dakota"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-TN": {
+   "title": "Tennessee: 2026 Senate primary",
+   "summary": "Primaries were held on 6 August. Republican Senator Bill Hagerty sought a second term, and Democrats chose among five candidates, including Marquita Bradshaw, the 2020 nominee.",
+   "wiki": [
+    "2026 United States Senate election in Tennessee"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-TX": {
+   "title": "Texas: 2026 Senate primary",
+   "summary": "Attorney General Ken Paxton challenged Senator John Cornyn in a fight between the Republican establishment and its hardline wing, with Trump endorsing Paxton a week before the 26 May runoff. Democrats chose between state representative James Talarico and Representative Jasmine Crockett.",
+   "wiki": [
+    "2026 United States Senate election in Texas"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-VA": {
+   "title": "Virginia: 2026 Senate primary",
+   "summary": "On 4 August, Democratic Senator Mark Warner was unopposed. Republicans chose among Army general Bert Mizusawa, Kim Farington and David Williams.",
+   "wiki": [
+    "2026 United States Senate election in Virginia"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-WV": {
+   "title": "West Virginia: 2026 Senate primary",
+   "summary": "On 12 May, Republican Senator Shelley Moore Capito faced challengers including state senator Tom Willis. Democrats had five candidates, among them Rachel Fetty Anderson, Jeff Kessler and Zach Shrewsbury.",
+   "wiki": [
+    "2026 United States Senate election in West Virginia"
+   ]
+  },
+  "US-2026-SENATE_PRIMARY-WY": {
+   "title": "Wyoming: 2026 Senate primary",
+   "summary": "Cynthia Lummis did not run again. On 18 August, Representative Harriet Hageman faced former Kirby mayor Sam Mead and others for the Republican nomination, and Democrats chose between James Byrd and Billy Benavidez.",
+   "wiki": [
+    "2026 United States Senate election in Wyoming"
+   ]
+  }
+ }
 }
