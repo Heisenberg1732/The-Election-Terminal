@@ -329,23 +329,30 @@ standard as the US implementation:
   (legislative / party-list) election lists parties in a sidebar, label each row
   `Leader Name (ABBR)` -- the party leader followed by the party's abbreviation or
   commonly used condensed name in parentheses (e.g. `Keir Starmer (Labour)`,
-  `Nayib Bukele (NI)`), with the leader's photo, and the party's full name as the
-  secondary line. Fall back to `Party Name (ABBR)` only when no leader is known.
+  `Nayib Bukele (NI)`), with the leader's photo. **No full party name is printed
+  under the row** (owner, 2026-12-08: unnecessary information); a short note such as
+  "interim leader" may be. Fall back to `Party Name (ABBR)` only when no leader is known.
   Never show the bare full party name or a separate "Leader: X" line instead. This
   applies to every parliamentary election added from now on.
 - **No confirmed ballot, no list and no notice** (owner, 2026-12-07): the nationwide results of an upcoming election whose ballot is not confirmed are left empty -- never an "Official ballot not confirmed" line.
-- **Upcoming parliamentary elections list the parties** (owner, 2026-12-07): every party expected to field candidates, as `Leader (ABBR)` with the full name underneath, and **never the seats any party
+- **Upcoming parliamentary elections list the parties** (owner, 2026-12-07): every party expected to field candidates, as `Leader (ABBR)`, and **never the seats any party
   holds now**. `showExpectedParties` in `ingestion/ballot_rosters_2027.json` turns it on (presidential and candidate lists still wait for the authority's ballot); parties come from the election article,
   hand-checked corrections from `ingestion/expected_parties_2027.json` (`python -m ingestion.expected_parties_2027` after rebuilding a party file). Once a ballot is published, record the decisions
   and remove the flag.
+- **An election still to come shows no waiting text and nothing from the last one** (owner, 2026-12-08): no "No votes cast / counted yet" or Election Day line on a map, panel or card before polls
+  close (world-map hover boxes and the calendar keep the date); every constituency is the upcoming orange (`STATUS_COLORS.UPCOMING`), never coloured by the sitting member or the previous result.
 - **Polls for upcoming elections** (owner, 2026-12-07: fill the gaps): only voting-intention tables, never a day assumed for a month-only date. Legislative: `app/services/legislature_polling_client.py`
   (`PAGES`; header-driven `LAYOUTS` for new ones) + `ingestion/build_legislature_polls.py`, `"polls": true` in the manifest. Presidential (Argentina, Kenya, Guatemala, Palestine):
   `upcoming_president_polling_client.py` + `build_upcoming_president_polls.py` (names polled before ballots are settled, so a name is not a confirmed candidate). Both refresh through
   `ingestion/polling_sources.py`. The U.S. loader (`load_wikipedia_polls`) also reads 2027/2028 Senate and governor races from that year's article.
 - **Germany 2027 is the 2026 German map run for 2027** (owner, 2026-12-08: shown just like 2026): one set of renderers with `germanyYear`; dates in `GERMANY_STATE_ELECTION_DATES_2027` and
   `app/services/german_state_elections.py`; parties and lead candidates (hand-checked, sourced) in `ingestion/germany_2027_parties.json`; then `python -m ingestion.build_germany_2027 --work DIR` and
-  `python -m ingestion.build_legislature_polls germany_saarland ...`. **Lower Saxony is one outline until the state publishes its new 90-constituency boundaries** (do not use the 2022 ones).
-  No results source is wired yet: wire one before 18 April 2027.
+  `python -m ingestion.build_legislature_polls germany_saarland ...`. **Lower Saxony's 90 constituencies** are put together from the units the election law names
+  (`germany_niedersachsen_wahlkreise_2027.json` + `niedersachsen_wahlkreise.py`: BKG VG250, Oldenburg's own layer, OpenStreetMap city districts); replace them when the state publishes its own files,
+  and never use the 2022 division. **Saarland has its results feed** (`app/services/saarland_client.py`, `build_saarland_results.py`, updater in `main.py`); the other four states have none yet
+  (Schleswig-Holstein and NRW vote 18 and 25 April 2027).
+- **Australia 2027 is New South Wales** (13 March), on the Australia map with `australiaYear`: `python -m ingestion.build_nsw_2027 --work DIR` (government district boundaries; parties and leaders in
+  `australia_nsw_2027_parties.json`), polls with `build_legislature_polls australia_nsw`. No candidates (nominations not open) and no results feed yet: wire one before election night.
 - **Live counts say "Too Early to Call" or "Too Close to Call"**: whenever live results are coming in and the contest is not yet called, the results panel shows one of those two
   pills (`callStateBadgeHtml` in `map_app.js`), decided by the single shared rule in `app/services/call_characterization.py` -- *too early* = too little of the expected vote
   counted, or too few separate vote batches to see how it is breaking; *too close* = plenty counted from several batches, yet the system's own calling rules cannot call it.

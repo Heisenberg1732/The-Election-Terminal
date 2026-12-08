@@ -9,7 +9,8 @@ Boundaries, each the state's own or the same Eurostat source germany_states.geoj
     Neunkirchen: Neunkirchen, St. Wendel and Saarpfalz), joined from Eurostat GISCO NUTS-3.
   * Bremen -- its two electoral areas are the cities of Bremen and Bremerhaven (Eurostat GISCO NUTS-3).
   * Niedersachsen -- the Landtag redrew the state into 90 constituencies in March 2026 and no official boundary files for them have been published
-    (checked 2026-12-08), so the state is drawn as one outline. Add the real constituencies when the state publishes them; do not use the 2022 ones.
+    (checked 2026-12-08), so they are put together from the units the election law names (niedersachsen_wahlkreise.py). Replace them with the state's
+    own files when it publishes them; do not use the 2022 ones.
 
 Parties and lead candidates come from germany_2027_parties.json (hand-checked, each with its source); portraits only from the portrait manifest.
 
@@ -29,7 +30,7 @@ from shapely.geometry import MultiPolygon, Polygon
 from shapely.geometry.polygon import orient
 
 from app.services.german_state_elections import STATES, YEAR, key_of
-from ingestion import portrait_manifest
+from ingestion import niedersachsen_wahlkreise, portrait_manifest
 from ingestion.atomic_write import atomic_write_json
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -49,7 +50,7 @@ ATTRIBUTION = {
     "schleswig_holstein": "© Statistisches Amt für Hamburg und Schleswig-Holstein",
     "saarland": "© EuroGeographics (Eurostat GISCO)",
     "bremen": "© EuroGeographics (Eurostat GISCO)",
-    "niedersachsen": "© EuroGeographics (Eurostat GISCO)",
+    "niedersachsen": "© GeoBasis-DE / BKG (dl-de/by-2-0); Stadt Oldenburg; © OpenStreetMap contributors (ODbL)",
 }
 
 
@@ -107,11 +108,9 @@ def geometry_for(slug: str, work: Path) -> gpd.GeoDataFrame:
         nuts = gpd.read_file(io.BytesIO(_download(NUTS3_URL, work / "nuts3.geojson")))
         frame = _from_districts(nuts, SAARLAND_DISTRICTS if slug == "saarland" else BREMEN_AREAS)
         expected, tolerance = (3, 40) if slug == "saarland" else (2, 20)
-    else:                                              # Niedersachsen: the state's own outline, from the national map's file
-        states = gpd.read_file(DATA / "germany_states.geojson")
-        frame = states[states["id"] == "DE9"][["geometry"]].assign(number=1, name="Niedersachsen")
-        frame = frame.set_crs(4326, allow_override=True)
-        expected, tolerance = 1, 0
+    else:                                              # Niedersachsen: assembled from the law's own list of units
+        frame = niedersachsen_wahlkreise.constituencies(work)
+        expected, tolerance = 90, 60
     if len(frame) != expected:
         raise SystemExit(f"{slug}: expected {expected} areas, found {len(frame)}")
     frame = frame[["number", "name", "geometry"]].assign(number=lambda f: f["number"].astype(int), name=lambda f: f["name"].str.strip())
@@ -147,7 +146,6 @@ def build(work: Path) -> None:
             "type": "FeatureCollection",
             "properties": {
                 "source_attribution": ATTRIBUTION[slug], "election_date": state["date"], "election_year": YEAR,
-                "boundaries_pending": slug == "niedersachsen",
                 # The 2026 files' own shape, so the same sidebar reads it. Nothing is counted: every figure is null.
                 "statewide_results": {"total_seats": None, "majority_seats": None, "parties": [{
                     "party": p["name"], "party_abbrev": p["abbr"], "color": p["color"], "leader": p["leader"], "photo": p["photo"],

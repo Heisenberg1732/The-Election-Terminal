@@ -1,0 +1,32 @@
+{
+  "checked": "2026-12-08",
+  "note": "The parties registered with the NSW Electoral Commission, as listed in the election's article, with their leaders in New South Wales. Nominations have not opened, so this is not a candidate list. 'abbr' is given only where the party has a commonly used short name.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/2027_New_South_Wales_state_election",
+    "https://en.wikipedia.org/wiki/New_South_Wales_National_Party",
+    "https://en.wikipedia.org/wiki/One_Nation_New_South_Wales",
+    "https://theguardian.com/australia-news/2026/aug/28/mike-newman-one-nation-nsw-leader-election-cessnock-candidate-ntnwfb"
+  ],
+  "parties": [
+    {"id": "ALP", "name": "Labor", "color": "#E13940", "leader": "Chris Minns", "article": "New South Wales Labor Party"},
+    {"id": "LIB", "name": "Liberal", "color": "#1C4F9C", "leader": "Kellie Sloane", "article": "Liberal–National Coalition (New South Wales)"},
+    {"id": "NAT", "name": "Nationals", "color": "#4C9A3D", "leader": "Gurmesh Singh", "article": "New South Wales National Party"},
+    {"id": "ONP", "name": "One Nation", "color": "#F36F21", "leader": "Mike Newman", "article": "One Nation New South Wales"},
+    {"id": "GRN", "name": "Greens", "color": "#10A34A", "article": "New South Wales Greens"},
+    {"id": "SFF", "name": "Shooters, Fishers and Farmers", "color": "#8A6D1D"},
+    {"id": "LCP", "name": "Legalise Cannabis", "color": "#2F8F83"},
+    {"id": "LBT", "name": "Libertarians", "color": "#E8A200", "abbr": ""},
+    {"id": "AJP", "name": "Animal Justice", "color": "#E0A020"},
+    {"id": "CHR", "name": "Australian Christians", "color": "#9AA0A6", "abbr": ""},
+    {"id": "CIT", "name": "Citizens Party", "color": "#9AA0A6", "abbr": ""},
+    {"id": "FFP", "name": "Family First", "color": "#7A1F5C", "abbr": ""},
+    {"id": "HEART", "name": "HEART Party", "color": "#9AA0A6", "abbr": ""},
+    {"id": "JOSH", "name": "Josh for NSW", "color": "#9AA0A6", "abbr": ""},
+    {"id": "PEP", "name": "Public Education Party", "color": "#9AA0A6", "abbr": ""},
+    {"id": "RUR", "name": "The Rural Party", "color": "#9AA0A6", "abbr": ""},
+    {"id": "SBP", "name": "Small Business Party", "color": "#9AA0A6", "abbr": ""},
+    {"id": "SAL", "name": "Socialist Alliance", "color": "#B5171E", "abbr": ""},
+    {"id": "SAP", "name": "Sustainable Australia", "color": "#9AA0A6", "abbr": ""},
+    {"id": "SOC", "name": "NSW Socialists", "color": "#B5171E", "abbr": ""}
+  ]
+}
