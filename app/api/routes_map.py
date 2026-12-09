@@ -74,6 +74,7 @@ from app.services import (
     kalshi_service, race_calling_service, runoff_states, state_results_coverage, turnout_service,
     washington_client,
 )
+from app.services.nsw_state_election import polling_events as nsw_polling_events
 from app.services.chamber_call_counts import chamber_call_counts
 from app.services.broadcast_relay import relay as broadcast_relay
 
@@ -100,7 +101,6 @@ def _static_version(rel_path: str) -> str:
 templates.env.globals["static_version"] = _static_version
 from app.services.features import metternich_enabled
 from app.services.german_state_elections import polling_events as german_state_polling_events
-from app.services.nsw_state_election import polling_events as nsw_polling_events
 templates.env.globals["metternich_enabled"] = metternich_enabled
 templates.env.globals['remote_relay_port'] = broadcast_relay.page_port
 # The page's own inline <script> blocks carry this response's Content-Security-Policy nonce (security.SecurityMiddleware); injected markup cannot.

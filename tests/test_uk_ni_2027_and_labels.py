@@ -24,9 +24,8 @@ def test_uk_2027_keeps_both_sidebars_and_opens_the_assembly_from_a_button():
 
 
 def test_2026_election_borders_are_not_bold_on_the_2027_maps():
-    line = {k: next(l for l in JS.split("\n") if l.lstrip().startswith(f"{k}: {{ key: \"shell2027")) for k in ("CAN", "DEU")}
-    assert "canada2027EventFor" in line["CAN"] and "hasData" in line["CAN"]            # bold only where a 2027 election exists
-    assert "hasData" not in line["DEU"] and "GERMANY_STATE_ELECTION_DATA" not in line["DEU"]
+    line = next(l for l in JS.split("\n") if l.lstrip().startswith("CAN: { key: \"shell2027"))      # Germany has a real 2027 map, not a shell
+    assert "canada2027EventFor" in line and "hasData" in line                          # bold only where a 2027 election exists
 
 
 def test_candidate_labels_are_name_then_party_abbreviation():
