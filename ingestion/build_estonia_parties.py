@@ -25,7 +25,7 @@ OUT = ROOT / "app" / "static" / "data" / "estonia_parties.json"
 PHOTO_DIR = ROOT / "app" / "static" / "images" / "estonia_candidates"
 LEADER_FIELDS = ("leader", "chairman", "chairperson", "leader1_name", "leader2_name", "president")
 API = "https://en.wikipedia.org/w/api.php"
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact 311897474+Heisenberg1732@users.noreply.github.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 LEADER_TEMPLATE = "{{Political party data|chairperson}}"
 
 

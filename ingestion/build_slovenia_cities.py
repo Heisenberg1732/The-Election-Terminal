@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "app" / "static" / "data" / "slovenia_cities.json"
 PAGE_TITLE = "List of cities and towns in Slovenia"
 API = "https://en.wikipedia.org/w/api.php"
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact 311897474+Heisenberg1732@users.noreply.github.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 TOP_N = 10
 
 

@@ -55,7 +55,7 @@ _GUARDIAN_TAGS = {
     "malta": "Malta", "mexico": "Mexico", "mongolia": "Mongolia", "montenegro": "Montenegro", "morocco": "Morocco", "nepal": "Nepal",
     "newzealand": "New Zealand", "palestinian-territories": "Palestine", "papua-new-guinea": "Papua New Guinea", "peru": "Peru",
     "poland": "Poland", "portugal": "Portugal", "russia": "Russia", "serbia": "Serbia", "slovakia": "Slovakia", "slovenia": "Slovenia",
-    "south-sudan": "South Sudan", "spain": "Spain", "sweden": "Sweden", "switzerland": "Switzerland", "taiwan": "Taiwan",
+    "south-korea": "South Korea", "south-sudan": "South Sudan", "spain": "Spain", "sweden": "Sweden", "switzerland": "Switzerland", "taiwan": "Taiwan",
     "thailand": "Thailand", "timor-leste": "Timor-Leste", "united-arab-emirates": "United Arab Emirates",
 }
 
@@ -130,6 +130,8 @@ SOURCES: tuple[Source, ...] = (
     _source("The Slovak Spectator", "https://spectator.sme.sk/rss", "local", "Slovakia"),
     _source("TASR", "https://newsnow.tasr.sk/rss/", "local", "Slovakia"),
     _source("Government of Slovenia", "https://www.gov.si/en/news/rss", "local", "Slovenia"),
+    _source("Yonhap News Agency", "https://en.yna.co.kr/RSS/news.xml", "local", "South Korea", hosts=("en.yna.co.kr",)),
+    _source("The Korea Herald", "https://www.koreaherald.com/rss/newsAll", "local", "South Korea", hosts=("www.koreaherald.com", "koreaherald.com")),
     _source("Radio Tamazuj", "https://www.radiotamazuj.org/en/feed", "local", "South Sudan"),
     _the_local("es", "Spain"),
     _the_local("se", "Sweden"),
@@ -200,6 +202,7 @@ ALIASES: dict[str, tuple[str, ...]] = {
     "Spain": ("Spain", "Spanish", "Madrid", "Catalonia", "Sánchez"),
     "Sweden": ("Sweden", "Swedish", "Swedes", "Stockholm", "Riksdag"),
     "Switzerland": ("Switzerland", "Swiss", "Bern"),
+    "South Korea": ("South Korea", "South Korean", "Seoul", "Yoon Suk Yeol", "Lee Jae Myung", "Lee Jae-myung"),
     "Taiwan": ("Taiwan", "Taiwanese", "Taipei"),
     "Thailand": ("Thailand", "Thai", "Thais", "Bangkok"),
     "The Gambia": ("Gambia", "Gambian", "Gambians", "Banjul"),

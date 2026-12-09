@@ -21,6 +21,7 @@ from ingestion.build_italy_parties import NEUTRAL, article_texts, leader_photos,
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "app" / "static" / "data"
 
+CUTOUTS_ONLY = {"south_korea"}          # leader photos only from approved cutouts (portrait_tool); no opaque thumbnail is stored
 ARTICLES = {
     "mexico": "2027 Mexican legislative election",
     "greece": "Next Greek legislative election",
@@ -29,6 +30,7 @@ ARTICLES = {
     "png": "Next Papua New Guinean general election",
     "lesotho": "Next Lesotho general election",
     "finland": "2027 Finnish parliamentary election",
+    "south_korea": "Next South Korean legislative election",
 }
 LINK = re.compile(r"\[\[([^\]|]+)(?:\|([^\]]+))?\]\]")
 
@@ -169,7 +171,7 @@ def build(key: str) -> None:
     texts = article_texts(articles)
     colors = party_colors(articles)
     leaders = {p["leaderTitle"]: p["leaderName"] for p in parties if p["leaderTitle"]}
-    photos = leader_photos(leaders, photo_dir=ROOT / "app" / "static" / "images" / f"leg_{photo_key}_leaders", url_prefix=f"/static/images/leg_{photo_key}_leaders") if leaders else {}
+    photos = leader_photos(leaders, photo_dir=ROOT / "app" / "static" / "images" / f"leg_{photo_key}_leaders", url_prefix=f"/static/images/leg_{photo_key}_leaders", download=key not in CUTOUTS_ONLY) if leaders else {}
     rows = []
     field_abbr = {p["article"]: abbreviation_of(texts.get(p["article"], ""), lead_ok=False) for p in parties}
     lead_abbr = {p["article"]: abbreviation_of(texts.get(p["article"], "")) for p in parties}

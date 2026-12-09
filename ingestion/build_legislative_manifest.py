@@ -1,5 +1,5 @@
 """Builds app/static/data/legislative_manifest.json: the source-backed election manifest for the upcoming national legislative elections added from the
-2027 parliamentary plan (Mexico, UAE, Greece, Montenegro, Fiji, Papua New Guinea, Lesotho, Finland; Angola now has its own map).
+2027 parliamentary plan (Mexico, UAE, Greece, Montenegro, Fiji, Papua New Guinea, Lesotho, Finland; Angola now has its own map) plus South Korea's 2028 National Assembly election.
 
 Each event records country, chamber, event id, year, date and DATE STATUS (confirmed / deadline / window / expected -- a date is never invented to enable a
 country), seats contested, geography (what the map's units really are -- reference/navigation units vs. seat-allocating districts), the seat TIERS (every
@@ -54,8 +54,25 @@ def greece_constituency_seats() -> tuple[int, int]:
     return len(rows), sum(int(r) for r in rows)
 
 
+SOUTH_KOREA_UNIT_NAMES = {"Sejong City": "Sejong", "Jeju Island": "Jeju"}
+
+
+def south_korea_constituencies_by_province() -> dict[str, int]:
+    """{province or metropolitan city: single-member constituencies} counted from the tables of Wikipedia's "List of constituencies of the National Assembly
+    of South Korea" (the 2024 districting; 254 in all). Each heading's own "(N)" must equal the rows counted under it."""
+    text = fetch_wikitext("List of constituencies of the National Assembly of South Korea") or ""
+    out = {}
+    for m in re.finditer(r"^=== (.+?) \((\d+)\) ===\s*$(.*?)(?=^==|\Z)", text, re.M | re.S):
+        name = re.sub(r"\[\[(?:[^\]|]*\|)?([^\]]*)\]\]", r"\1", m.group(1)).strip()
+        rows = len(re.findall(r"^\|-\s*\n\|(?!\})", m.group(3), re.M))
+        if rows != int(m.group(2)):
+            raise RuntimeError(f"South Korea: {name} heading says {m.group(2)} constituencies, {rows} rows counted")
+        out[SOUTH_KOREA_UNIT_NAMES.get(name, name)] = rows
+    return out
+
+
 # events whose Wikipedia article has voting-intention polls (app/services/legislature_polling_client.py)
-POLLED = ("finland", "mexico", "greece", "montenegro", "uk_ni", "canada_alberta", "canada_manitoba", "canada_pei")
+POLLED = ("finland", "mexico", "greece", "montenegro", "uk_ni", "canada_alberta", "canada_manitoba", "canada_pei", "south_korea")
 
 
 def event(**kw) -> dict:
@@ -84,6 +101,9 @@ def build() -> dict:
     mx = mexico_districts_by_state()
     ls = lesotho_constituencies_by_district()
     gr_n, gr_seats = greece_constituency_seats()
+    kr = south_korea_constituencies_by_province()
+    if sum(kr.values()) != 254 or len(kr) != 17:
+        raise RuntimeError(f"South Korea constituencies: {kr}")
     if sum(mx.values()) != 300:
         raise RuntimeError(f"Mexico districts: {len(mx)} states, {sum(mx.values())} districts")
     if sum(ls.values()) != 80:
@@ -195,6 +215,24 @@ def build() -> dict:
             seatNote="No national list or leveling tier exists: the national party totals are the sum of the district allocations. Aland's seat is part of the 200.",
             outgoingLabel="Outgoing Parliament",
             sources=["https://vaalit.fi/en/parliamentary-elections", "https://vaalit.fi/en/electoral-districts", "https://en.wikipedia.org/wiki/2027_Finnish_parliamentary_election"]),
+        event(
+            key="south_korea", iso3="KOR", country="South Korea", flag="south-korea.svg", chamber="National Assembly", title="National Assembly Election",
+            eventId="kr-2028-assembly", year=2028, worldYear=2028, retrieved="2026-12-09", dateStatus="deadline", date=None, dateNote="no later than April 12, 2028",
+            seatsContested=300, totalMembership=300, timezone="Asia/Seoul", clock="Seoul",
+            geography=dict(label="Provinces and metropolitan cities", kind="Province or metropolitan city", electoral=False,
+                           source="geoBoundaries gbOpen ADM1 (CC BY 4.0), the 17 first-level units",
+                           note="The 17 provinces and metropolitan cities are navigation units, each showing how many of the 254 single-member constituencies the 2024 districting places in it "
+                                "(counted from Wikipedia's constituency list). The constituencies themselves are not mapped: no boundary file for them was fetched, and the National Assembly "
+                                "redraws them before the 2028 election."),
+            unitSeats=kr, unitSeatsLabel="single-member constituencies (2024 districting)",
+            tiers=[dict(name="Constituency seats", seats=254, mechanism="first past the post (one member per constituency)", scope="254 constituencies in 17 provinces and metropolitan cities",
+                        status="not yet elected"),
+                   dict(name="Proportional representation seats", seats=46, mechanism="nationwide party lists (largest remainder method)", scope="national",
+                        status="not yet elected")],
+            seatNote="The way the 46 list seats are tied to the constituency result (the 2024 election used parallel voting after the 2020 semi-linked system) is not verified for the 2028 election; the 2028 constituencies are not yet drawn.",
+            outgoingLabel="Outgoing National Assembly",
+            sources=["https://en.wikipedia.org/wiki/Next_South_Korean_legislative_election", "https://en.wikipedia.org/wiki/List_of_constituencies_of_the_National_Assembly_of_South_Korea",
+                     "https://www.nec.go.kr/site/eng/main.do"]),
         # --- 2027 Canadian provincial / territorial general elections: opened from the 2027 Canada map (parent "CAN"), not from the world map ---
         event(
             key="canada_manitoba", iso3="CAN", parent="CAN", provinceId="manitoba", country="Manitoba", flag="canada_provinces/manitoba.svg",

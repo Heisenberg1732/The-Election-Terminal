@@ -7423,7 +7423,7 @@ function fetchStaticJsonCached(file, cache) {
 }
 // Every upcoming election lists what Wikipedia shows (owner, 2026-12-08): all declared candidates, or every party with its leader. An upcoming party list has
 // no "Independent" row (it is not a party and has no leader); every other file, results of elections already held included, is left exactly as it is.
-const EXPECTED_PARTY_FILES = /^((italy|poland|estonia|slovakia|andorra|switzerland|elsalvador)_parties|leg_(mexico|greece|montenegro|fiji|png|lesotho|finland|uk_ni|canada_\w+)_parties|angola_election_results)\.json$/;
+const EXPECTED_PARTY_FILES = /^((italy|poland|estonia|slovakia|andorra|switzerland|elsalvador)_parties|leg_(mexico|greece|montenegro|fiji|png|lesotho|finland|south_korea|uk_ni|canada_\w+)_parties|angola_election_results)\.json$/;
 function listedBallotData(file, data) {
   if (!EXPECTED_PARTY_FILES.test(file) || !Array.isArray(data?.parties)) return data;
   return { ...data, parties: data.parties.filter((row) => !/^independents?$/i.test(row.name || "")) };
