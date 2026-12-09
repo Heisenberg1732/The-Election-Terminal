@@ -124,6 +124,49 @@ def _about_somewhere_else(title, country):
     return bool(_words(elsewhere).search(title)) or any(mentions(title, other) for other in ALIASES if other != country)
 
 
+# Who a headline is about. A headline that names places is about the one it leads with (and those joined to it: "Nepal, Japan discuss ...",
+# "Latvia and Canada to team up ...") or about where the thing happens ("... deal in Hungary"). One that merely mentions a country later on
+# ("Zelenskyy urges pressure on Russia", "Pentagon official meets Japanese counterpart") belongs to the country it leads with, not to this one.
+_JOINED = re.compile(r'^\s*(?:,|&|\+|/|-|–|—|and|vs\.?|,\s*and)\s*$', re.I)
+_HAPPENS_IN = re.compile(r'(?<!\w)(?:in|at|inside|across|within|throughout|into)\s+(?:the\s+)?$', re.I)
+
+
+@lru_cache(maxsize=20000)
+def _places(title, skip_georgia):
+    """Every place a headline names, left to right, as (start, end, country or None for a place with no ticker). Longest name wins an overlap."""
+    found = []
+    for country, names in ALIASES.items():
+        mask = _NOT_THE_COUNTRY.get(country)
+        text = mask.sub(lambda m: ' ' * len(m.group(0)), title) if mask else title
+        found.extend((m.start(), m.end(), country) for m in _words(names).finditer(text))
+    elsewhere = tuple(w for w in ELSEWHERE if not (skip_georgia and w == 'Georgia'))
+    found.extend((m.start(), m.end(), None) for m in _words(elsewhere).finditer(title))
+    found.sort(key=lambda span: (span[0], span[0] - span[1]))
+    places, reached = [], 0
+    for span in found:
+        if span[0] >= reached:
+            places.append(span)
+            reached = span[1]
+    return tuple(places)
+
+
+@lru_cache(maxsize=40000)
+def about(title, country):
+    """False when the headline is led by another country's affairs and this country is only mentioned along the way.
+    A headline that names no place at all is left to the feed's own rules (a domestic outlet's "Parliament passes budget")."""
+    places = _places(title, country == 'United States')
+    if not places:
+        return True
+    leading = [places[0]]
+    for place in places[1:]:
+        if _JOINED.match(title[leading[-1][1]:place[0]]):
+            leading.append(place)
+        else:
+            break
+    return any(who == country and (place in leading or _HAPPENS_IN.search(title[:start]))
+               for place in places for start, _end, who in [place])
+
+
 def _political(title, summary, language):
     title, summary = NOT_POLITICAL_USE.sub(' ', title), NOT_POLITICAL_USE.sub(' ', summary)
     if language != 'en':
@@ -150,7 +193,7 @@ def countries_for(source, title, summary):
         country = source.countries[0]
         named = mentions(title + '. ' + summary, country)
         found = [country] if named or (source.kind == 'local' and not _about_somewhere_else(title, country)) else []
-    return [country for country in found if (us_politics if country == 'United States' else political)]
+    return [country for country in found if (us_politics if country == 'United States' else political) and about(title, country)]
 
 
 def retired_urls():
@@ -245,7 +288,8 @@ def _stored_rows():
 def read_rows(now, countries=None):
     retired = retired_urls()
     return [row for row in _stored_rows()
-            if (countries is None or row.country in countries) and row.source_url not in retired and usable(row.headline, row.moment, now)]
+            if (countries is None or row.country in countries) and row.source_url not in retired and usable(row.headline, row.moment, now)
+            and about(row.headline, row.country)]          # also stories stored before this rule: a foreign story never reaches a ticker
 
 
 _election_days = {'read': 0.0, 'dates': {}}

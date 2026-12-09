@@ -26,7 +26,7 @@ from app.services.news_sources import ALIASES, ELSEWHERE
 
 # Aliases that are people, not places: they do identify a story.
 _PEOPLE = {"Milei", "Lula", "Bukele", "Macron", "Le Pen", "Orbán", "Orban", "Netanyahu", "Meloni", "Tokayev", "Ruto", "Sheinbaum", "Tusk", "Putin",
-           "Vučić", "Vucic", "Fico", "Sánchez", "Merz", "Trump"}
+           "Vučić", "Vucic", "Fico", "Sánchez", "Merz", "Trump", "Eisenkot", "Albanese", "Burnham"}
 
 _STOP = set("""
 a an and are as at be been being before but by can could did do does for from had has have he her his how in into is it its may might more most new
