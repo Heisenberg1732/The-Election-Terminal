@@ -247,6 +247,9 @@ requirements.txt
   `election_news.py` (refreshed every 30 minutes into `data/election_news.json`), selection in `ticker_service.py`. Results stories live 48 hours, others 7 days; a country with fewer than 3 gets
   older ones (up to 30 days) shown with their date; once a country has voted, earlier stories drop. **A new country needs a source and `ALIASES` there** (a test fails otherwise). Add only feeds that
   answer the live server and whose robots.txt permits them. Andorra, Burundi and Guatemala include local-language headlines.
+  **A country's ticker holds only news about that country** (owner, 2026-12-09): `election_news.about` -- a headline that names places belongs to the country it leads with (or one joined to it,
+  "Nepal, Japan ...", or where it happens, "... in Hungary"), never to one only mentioned later ("Zelenskyy urges pressure on Russia" is not Russia's). It is checked when a story is read, so stories stored
+  earlier and hand-curated ones are held to it too. When a foreign story still gets through, add its place or leader to `ALIASES` / `ELSEWHERE` (and a person to `story_grouping._PEOPLE`) and a case to `tests/test_election_news.py`.
   **One headline per story** (owner, 2026-12-06): `app/services/story_grouping.py` groups reports of the same event on every ticker and shows one publisher's own headline for it (never a
   composed or rewritten one: no AI is used). When two repeats slip through or two different stories are merged, fix the rule there and add the headlines to `tests/test_story_grouping.py`.
   **Every year's map shows today's news**: `/api/ticker` ignores `X-Election-Year`, and a later year's national map uses its country's ticker (`ticker` in `NATIONAL_SHELLS`).

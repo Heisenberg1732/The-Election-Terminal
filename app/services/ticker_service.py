@@ -477,7 +477,7 @@ def _current_headlines(rows, now, countries=None, *, archive=False):
         key = (row.country, row.source_url)
         if key in seen or row.source_url in retired or not young_enough(row.headline, _published_moment(row), now):
             continue
-        if election_news.overtaken_by_election(row.country, row.published_at, now.date()):
+        if election_news.overtaken_by_election(row.country, row.published_at, now.date()) or not election_news.about(row.headline, row.country):
             continue
         seen.add(key)
         result.append(row)

@@ -62,7 +62,8 @@ def test_stories_go_only_to_the_country_they_are_about():
     latvia = local('Latvia')
     assert news.countries_for(latvia, 'Saeima approves budget', '') == ['Latvia']
     assert news.countries_for(latvia, 'China parliament meets', '') == []                  # foreign news in a local outlet
-    assert news.countries_for(latvia, 'China envoy visits parliament', 'He was received in Riga.') == ['Latvia']
+    assert news.countries_for(latvia, 'China envoy visits parliament', 'He was received in Riga.') == []         # led by another country's affairs
+    assert news.countries_for(latvia, 'Saeima to consider tougher sanctions on Russia', '') == ['Latvia']
     assert news.countries_for(latvia, 'Basketball federation elects president', '') == []
     sweden = next(s for s in SOURCES if s.kind == 'tag' and s.countries == ('Sweden',))
     assert news.countries_for(sweden, 'Activist expelled by court', 'A hearing in Lyon.') == []
@@ -136,3 +137,46 @@ def test_stories_from_before_an_election_are_dropped_once_it_is_held(monkeypatch
     monkeypatch.setattr(news, 'election_dates', lambda: {'Latvia': {date(2026, 11, 28)}})
     db = _db([('Voters weigh the parties', date(2026, 11, 27)), ('President invites winner to form cabinet', date(2026, 11, 30))])
     assert [i['text'] for i in ticker_service.build_country_ticker_items(db, NOW, 'latvia')] == ['President invites winner to form cabinet']
+
+
+def test_a_headline_led_by_another_countrys_affairs_is_not_this_countrys_news():
+    about = news.about
+    assert not about('Zelenskyy urges pressure on Russia after Trump threatens funding cut', 'Russia')
+    assert not about('UK to provide more Storm Shadow missiles to Ukraine', 'Russia')
+    assert not about('Seven-day countdown for Israel’s parliament to vote on Eisenkot government', 'United States')
+    assert not about('Venezuela opposition figure returns from exile', 'Spain')
+    assert not about('India wants to be a chip powerhouse', 'Taiwan')
+    assert not about('Eisenkot seeking to broaden support for minority government', 'Taiwan')
+    assert not about('Trump threatens troops and Ukraine aid cuts if government shuts down', 'Japan')
+    assert not about('Number of youth mobility scheme places in UK for each EU country revealed', 'Bulgaria')
+    assert not about('Moscow Protests Japan’s Plan to Deploy Hypersonic Missiles', 'Japan')
+
+
+def test_a_headline_about_this_country_stays_even_when_others_are_named():
+    about = news.about
+    assert about('Hungary names Russia as aggressor in Ukraine war', 'Hungary')              # led by Hungary
+    assert about('Latvia and Canada to team up on military sports infrastructure', 'Canada')  # joined
+    assert about('Nepal, Japan discuss cooperation to improve public education', 'Japan')
+    assert about('Chinese automotive supplier cancels deal in Hungary', 'Hungary')            # where it happens
+    assert about('Ukraine: Zelenskyy to meet with UK’s Andy Burnham in London', 'United Kingdom')
+    assert about('Parliament passes the budget', 'Estonia')                                   # names no place: the outlet decides
+    assert about('Taiwan’s Thailand envoy named vice foreign minister', 'Taiwan')
+    assert not about('Taiwan’s Thailand envoy named vice foreign minister', 'Thailand')
+    assert about('South Sudan candidate wants to pay nomination fee in cows', 'South Sudan')  # not "Sudan"
+    assert about('Trump aide emailed Fed officials', 'United States')
+
+
+def test_stories_stored_before_the_rule_are_checked_when_read(tmp_path, monkeypatch):
+    import json
+    from datetime import datetime, timezone
+    now = datetime.now(timezone.utc)
+    items = [{'country': 'Spain', 'title': 'Venezuela opposition figure returns from exile', 'url': 'https://x.test/1', 'publisher': 'P',
+              'publishedAt': now.isoformat(), 'feed': 'f'},
+             {'country': 'Spain', 'title': 'Spanish government passes budget', 'url': 'https://x.test/2', 'publisher': 'P',
+              'publishedAt': now.isoformat(), 'feed': 'f'}]
+    cache = tmp_path / 'news.json'
+    cache.write_text(json.dumps({'items': items}), encoding='utf-8')
+    monkeypatch.setattr(news, 'CACHE', cache)
+    monkeypatch.setattr(news, '_cache_read', {'key': None, 'rows': []})
+    monkeypatch.setattr(news, 'retired_urls', lambda: set())
+    assert [row.headline for row in news.read_rows(now)] == ['Spanish government passes budget']
