@@ -56,7 +56,7 @@ def test_stories_go_only_to_the_country_they_are_about():
     assert news.countries_for(BBC, 'Qatar praises Trump government', '') == []
     assert news.countries_for(BBC_US, 'US military says jet was shot down', '') == []              # not U.S. domestic politics
     assert news.countries_for(local('Switzerland'), 'How easy is it to pay with a 1,000-franc bill?', '') == []
-    assert news.countries_for(local('Guatemala'), 'El Congreso aprueba el presupuesto', '') == ['Guatemala']
+    assert news.countries_for(local('Latvia'), 'El Congreso aprueba el presupuesto de Latvia', '') == []              # not in English
     assert news.countries_for(BBC, 'Minister tells us to wait', '') == []                 # "us" is not the US
     assert news.countries_for(BBC, 'New Mexico governor signs bill', '') == []
     latvia = local('Latvia')
@@ -180,3 +180,16 @@ def test_stories_stored_before_the_rule_are_checked_when_read(tmp_path, monkeypa
     monkeypatch.setattr(news, '_cache_read', {'key': None, 'rows': []})
     monkeypatch.setattr(news, 'retired_urls', lambda: set())
     assert [row.headline for row in news.read_rows(now)] == ['Spanish government passes budget']
+
+
+def test_only_english_headlines_are_shown():
+    from app.services.election_news import is_english
+
+    assert is_english("Seven-day countdown for Israel's parliament to vote on Eisenkot government")
+    assert is_english("Eisenkot, Netanyahu, Lapid")                                    # names only
+    assert not is_english("Guatemala refuerza su blindaje financiero ante el lavado de dinero")
+    assert not is_english("El Govern defensa els protocols d’Afers Socials")
+    assert not is_english("Le Burundi à Lagos")
+    assert not is_english("Президент подписал закон")
+    assert not any(source.language != "en" for source in SOURCES)                      # no feed in another language is read
+
