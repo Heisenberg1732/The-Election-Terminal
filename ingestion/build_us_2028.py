@@ -18,8 +18,10 @@ Sources (English Wikipedia, fetched each time this is run; nothing about who is 
   Date      Tuesday 7 November 2028 (2 U.S.C. 7; the articles give the same date).
   Primaries ingestion/primary_dates_2028.csv: each state's 2028 nomination primary, with the statute or election-office page it was checked against and the
             system (PARTISAN: a Democratic and a Republican primary; TOP_TWO / TOP_FOUR: one primary with every candidate). Only a state listed there gets
-            primary races. People who have declared are put on their primary; the general election lists nobody until nominees exist. A state not listed, and a
-            special election (its primary is set when the vacancy occurs), keeps its declared candidates on the general race.
+            primary races. People who have declared are put on their primary; the general election lists nobody until nominees exist. A state not listed keeps its
+            declared candidates on the general race. A special election is treated the same way only where ingestion/special_primaries_2028.csv says (with the statute)
+            that its nominations are made at the state's regular primary (Tennessee); other specials set their primary when the vacancy occurs, and so keep
+            their declared candidates on the general race.
   Poll close  each state's 2026 general-election close time (ingestion/election_calendar.csv), assumed unchanged, and the same for its primary, until states
             publish 2028 calendars.
 
@@ -51,6 +53,7 @@ RACES_CSV = ROOT / "ingestion" / "races_candidates_2028.csv"
 CALENDAR_CSV = ROOT / "ingestion" / "election_calendar_2028.csv"
 SENATE_JSON = ROOT / "app" / "static" / "data" / "us_senate_2028.json"
 PRIMARY_CSV = ROOT / "ingestion" / "primary_dates_2028.csv"
+SPECIAL_PRIMARY_CSV = ROOT / "ingestion" / "special_primaries_2028.csv"
 PRIMARY_PARTIES = ("DEM", "REP")
 SYSTEMS = ("PARTISAN", "TOP_TWO", "TOP_FOUR")
 PARTY_CODES = {"democratic": "DEM", "republican": "REP", "independent": "IND", "libertarian": "LIB", "green": "GRN"}
@@ -222,6 +225,16 @@ def primaries() -> dict[str, dict]:
     return found
 
 
+def special_primaries() -> set[str]:
+    """States whose 2028 special Senate election is nominated at the regular primary, each with the statute that says so."""
+    with open(SPECIAL_PRIMARY_CSV, newline="", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    for row in rows:
+        if not row["source_url"].startswith("https://") or not row["rule"].strip():
+            raise RuntimeError(f"{row['state_abbr']}: unusable special-primary row {row}")
+    return {row["state_abbr"] for row in rows}
+
+
 def race_rows(race: dict, office: str, primary: dict | None, district: str = "", special: bool = False) -> list[list[str]]:
     """The CSV rows of one seat: its general election, and its primaries where the state's date is known."""
     out = []
@@ -233,7 +246,7 @@ def race_rows(race: dict, office: str, primary: dict | None, district: str = "",
         for name, candidate_party in people:
             out.append(base + [name, candidate_party, str(same_person(name, race.get("incumbent"))).lower(), "false", race["source"], str(special).lower()])
 
-    if primary is None or special:
+    if primary is None:
         add("GENERAL", "", ELECTION_DAY, race["candidates"])
         return out
     if primary["system"] == "PARTISAN":
@@ -279,9 +292,11 @@ def build() -> None:
         raise RuntimeError(f"unexpected counts (Senate {len(regular)} + {len(senate) - len(regular)} special, House {len(voting)}, governors {len(governors)}); keeping the existing files")
 
     dates = primaries()
+    regular_primary_specials = special_primaries()
     rows = []
     for race in sorted(senate, key=lambda r: r["state"]):
-        rows += race_rows(race, "SENATE", dates.get(race["state"]), special=race["special"])
+        has_primary = not race["special"] or race["state"] in regular_primary_specials
+        rows += race_rows(race, "SENATE", dates.get(race["state"]) if has_primary else None, special=race["special"])
     for race in sorted(governors, key=lambda r: r["state"]):
         rows += race_rows(race, "GOVERNOR", dates.get(race["state"]))
     for race in sorted(house, key=lambda r: (r["state"], r["district"])):
