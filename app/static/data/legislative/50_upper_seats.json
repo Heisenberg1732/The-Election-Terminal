@@ -1,0 +1,21 @@
+{
+  "source": "https://legislature.vermont.gov/statutes/section/17/033/01881",
+  "districts": {
+    "ADD": 2,
+    "BEN": 2,
+    "CAL": 1,
+    "CHC": 3,
+    "CHN": 1,
+    "CHS": 3,
+    "ESX": 1,
+    "FRA": 2,
+    "GRI": 1,
+    "LAM": 1,
+    "ORA": 1,
+    "ORL": 1,
+    "RUT": 3,
+    "WAS": 3,
+    "WDH": 2,
+    "WSR": 3
+  }
+}

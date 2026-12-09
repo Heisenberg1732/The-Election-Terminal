@@ -1,0 +1,1094 @@
+{
+  "S16000171": {
+    "name": "Cumbernauld and Kilsyth",
+    "winner": {
+      "name": "Jamie Hepburn",
+      "party": "SNP",
+      "votes": 13787,
+      "photo": "/static/images/scotland_candidates/winner_Jamie_Hepburn.png"
+    },
+    "runnerup": {
+      "name": "James McPhilemy",
+      "party": "LAB"
+    },
+    "margin": 7315,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000156": {
+    "name": "Airdrie",
+    "winner": {
+      "name": "Neil Gray",
+      "party": "SNP",
+      "votes": 10711,
+      "photo": "/static/images/scotland_candidates/winner_Neil_Gray.png"
+    },
+    "runnerup": {
+      "name": "Graham Simpson",
+      "party": "LD"
+    },
+    "margin": 4890,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000223": {
+    "name": "Uddingston and Bellshill",
+    "winner": {
+      "name": "Steven Bonnar",
+      "party": "SNP",
+      "votes": 11966,
+      "photo": "/static/images/scotland_candidates/winner_Steven_Bonnar.png"
+    },
+    "runnerup": {
+      "name": "Mark Griffin",
+      "party": "LAB"
+    },
+    "margin": 3134,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000210": {
+    "name": "Motherwell and Wishaw",
+    "winner": {
+      "name": "Clare Adamson",
+      "party": "SNP",
+      "votes": 11962,
+      "photo": "/static/images/scotland_candidates/winner_Clare_Adamson.png"
+    },
+    "runnerup": {
+      "name": "Ayeshah Khan",
+      "party": "LAB"
+    },
+    "margin": 5515,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000169": {
+    "name": "Coatbridge and Chryston",
+    "winner": {
+      "name": "Fulton MacGregor",
+      "party": "SNP",
+      "votes": 14458,
+      "photo": "/static/images/scotland_candidates/winner_Fulton_MacGregor.png"
+    },
+    "runnerup": {
+      "name": "Kieron Higgins",
+      "party": "LAB"
+    },
+    "margin": 6776,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000191": {
+    "name": "Falkirk West",
+    "winner": {
+      "name": "Gary Bouse",
+      "party": "SNP",
+      "votes": 14896,
+      "photo": "/static/images/scotland_candidates/winner_Gary_Bouse.png"
+    },
+    "runnerup": {
+      "name": "Paul Godzik",
+      "party": "LAB"
+    },
+    "margin": 7037,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000179": {
+    "name": "East Kilbride",
+    "winner": {
+      "name": "Collette Stevenson",
+      "party": "SNP",
+      "votes": 14339,
+      "photo": "/static/images/scotland_candidates/winner_Collette_Stevenson.png"
+    },
+    "runnerup": {
+      "name": "Joe Fagan",
+      "party": "LAB"
+    },
+    "margin": 4944,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000157": {
+    "name": "Almond Valley",
+    "winner": {
+      "name": "Angela Constance",
+      "party": "SNP",
+      "votes": 16944,
+      "photo": "/static/images/scotland_candidates/winner_Angela_Constance.png"
+    },
+    "runnerup": {
+      "name": "Jordan Stokoe",
+      "party": "LAB"
+    },
+    "margin": 8909,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000188": {
+    "name": "Edinburgh Southern",
+    "winner": {
+      "name": "Daniel Johnson",
+      "party": "LAB",
+      "votes": 16963,
+      "photo": "/static/images/scotland_candidates/winner_Daniel_Johnson.png"
+    },
+    "runnerup": {
+      "name": "Deidre Brock",
+      "party": "SNP"
+    },
+    "margin": 4963
+  },
+  "S16000182": {
+    "name": "Edinburgh Central",
+    "winner": {
+      "name": "Lorna Slater",
+      "party": "GRN",
+      "votes": 12680,
+      "photo": "/static/images/scotland_candidates/winner_Lorna_Slater.png"
+    },
+    "runnerup": {
+      "name": "James Dalgleish",
+      "party": "LAB"
+    },
+    "margin": 4582
+  },
+  "S16000221": {
+    "name": "Stirling",
+    "winner": {
+      "name": "Alyn Smith",
+      "party": "SNP",
+      "votes": 13608,
+      "photo": "/static/images/scotland_candidates/winner_Alyn_Smith.png"
+    },
+    "runnerup": {
+      "name": "Kainde Manji",
+      "party": "LAB"
+    },
+    "margin": 8484,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000155": {
+    "name": "Aberdeenshire West",
+    "winner": {
+      "name": "Alexander Burnett",
+      "party": "CON",
+      "votes": 15897,
+      "photo": "/static/images/scotland_candidates/winner_Alexander_Burnett.png"
+    },
+    "runnerup": {
+      "name": "Fatima Joji",
+      "party": "SNP"
+    },
+    "margin": 5784
+  },
+  "S16000151": {
+    "name": "Aberdeen Central",
+    "winner": {
+      "name": "Jack Middleton",
+      "party": "SNP",
+      "votes": 11974,
+      "photo": "/static/images/scotland_candidates/winner_Jack_Middleton.png"
+    },
+    "runnerup": {
+      "name": "Jenny Laing",
+      "party": "LAB"
+    },
+    "margin": 6972
+  },
+  "S16000168": {
+    "name": "Clydesdale",
+    "winner": {
+      "name": "Màiri McAllan",
+      "party": "SNP",
+      "votes": 13006,
+      "photo": "/static/images/scotland_candidates/winner_M_iri_McAllan.png"
+    },
+    "runnerup": {
+      "name": "Lynsey Hamilton",
+      "party": "LAB"
+    },
+    "margin": 4388,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000204": {
+    "name": "Kilmarnock and Irvine Valley",
+    "winner": {
+      "name": "Alan Brown",
+      "party": "SNP",
+      "votes": 11919,
+      "photo": "/static/images/scotland_candidates/winner_Alan_Brown.png"
+    },
+    "runnerup": {
+      "name": "Ewan McPhee",
+      "party": "LAB"
+    },
+    "margin": 4461,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000222": {
+    "name": "Strathkelvin and Bearsden",
+    "winner": {
+      "name": "Adam Harley",
+      "party": "LD",
+      "votes": 15697,
+      "photo": "/static/images/scotland_candidates/winner_Adam_Harley.png"
+    },
+    "runnerup": {
+      "name": "Denis Johnston",
+      "party": "SNP"
+    },
+    "margin": 2572,
+    "previousParty": "SNP",
+    "status": "Liberal Democrat gain from SNP"
+  },
+  "S16000181": {
+    "name": "Eastwood",
+    "winner": {
+      "name": "Kirsten Oswald",
+      "party": "SNP",
+      "votes": 12722,
+      "photo": "/static/images/scotland_candidates/winner_Kirsten_Oswald.png"
+    },
+    "runnerup": {
+      "name": "Jackson Carlaw",
+      "party": "CON"
+    },
+    "margin": 732,
+    "previousParty": "CON",
+    "status": "SNP gain from Conservative"
+  },
+  "S16000167": {
+    "name": "Clydebank and Milngavie",
+    "winner": {
+      "name": "Marie McNair",
+      "party": "SNP",
+      "votes": 12126,
+      "photo": "/static/images/scotland_candidates/winner_Marie_McNair.png"
+    },
+    "runnerup": {
+      "name": "Callum McNally",
+      "party": "LAB"
+    },
+    "margin": 4197,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000213": {
+    "name": "Paisley",
+    "winner": {
+      "name": "George Adam",
+      "party": "SNP",
+      "votes": 13164,
+      "photo": "/static/images/scotland_candidates/winner_George_Adam.png"
+    },
+    "runnerup": {
+      "name": "Neil Bibby",
+      "party": "LAB"
+    },
+    "margin": 3028,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000201": {
+    "name": "Hamilton, Larkhall and Stonehouse",
+    "winner": {
+      "name": "Alex Kerr",
+      "party": "SNP",
+      "votes": 11825
+    },
+    "runnerup": {
+      "name": "Davy Russell",
+      "party": "LAB"
+    },
+    "margin": 2705,
+    "previousParty": "LAB",
+    "status": "SNP gain from Labour"
+  },
+  "S16000194": {
+    "name": "Glasgow Anniesland",
+    "winner": {
+      "name": "Colm Merrick",
+      "party": "SNP",
+      "votes": 13281,
+      "photo": "/static/images/scotland_candidates/winner_Colm_Merrick.png"
+    },
+    "runnerup": {
+      "name": "Eunis Jassemi",
+      "party": "LAB"
+    },
+    "margin": 4119
+  },
+  "S16000190": {
+    "name": "Falkirk East and Linlithgow",
+    "winner": {
+      "name": "Martyn Day",
+      "party": "SNP",
+      "votes": 14465,
+      "photo": "/static/images/scotland_candidates/winner_Martyn_Day.png"
+    },
+    "runnerup": {
+      "name": "Siobhan Paterson",
+      "party": "LAB"
+    },
+    "margin": 5435,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000203": {
+    "name": "Inverness and Nairn",
+    "winner": {
+      "name": "Emma Roddick",
+      "party": "SNP",
+      "votes": 11162,
+      "photo": "/static/images/scotland_candidates/winner_Emma_Roddick.png"
+    },
+    "runnerup": {
+      "name": "Neil Alexander",
+      "party": "LD"
+    },
+    "margin": 427
+  },
+  "S16000184": {
+    "name": "Edinburgh North Eastern and Leith",
+    "winner": {
+      "name": "Ben Macpherson",
+      "party": "SNP",
+      "votes": 13630,
+      "photo": "/static/images/scotland_candidates/winner_Ben_Macpherson.png"
+    },
+    "runnerup": {
+      "name": "Kate Nevens",
+      "party": "LD"
+    },
+    "margin": 3071
+  },
+  "S16000183": {
+    "name": "Edinburgh Eastern, Musselburgh and Tranent",
+    "winner": {
+      "name": "Kate Campbell",
+      "party": "SNP",
+      "votes": 14083,
+      "photo": "/static/images/scotland_candidates/winner_Kate_Campbell.png"
+    },
+    "runnerup": {
+      "name": "Katherine Sangster",
+      "party": "LAB"
+    },
+    "margin": 4986
+  },
+  "S16000178": {
+    "name": "Dunfermline",
+    "winner": {
+      "name": "Shirley-Anne Somerville",
+      "party": "SNP",
+      "votes": 14206,
+      "photo": "/static/images/scotland_candidates/winner_Shirley_Anne_Somerville.png"
+    },
+    "runnerup": {
+      "name": "Joe Long",
+      "party": "LAB"
+    },
+    "margin": 5437,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000166": {
+    "name": "Clackmannanshire and Dunblane",
+    "winner": {
+      "name": "Keith Brown",
+      "party": "SNP",
+      "votes": 12222,
+      "photo": "/static/images/scotland_candidates/winner_Keith_Brown.png"
+    },
+    "runnerup": {
+      "name": "Suzanne Grahame",
+      "party": "LAB"
+    },
+    "margin": 4264,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000215": {
+    "name": "Perthshire South and Kinross-shire",
+    "winner": {
+      "name": "Jim Fairlie",
+      "party": "SNP",
+      "votes": 14707,
+      "photo": "/static/images/scotland_candidates/winner_Jim_Fairlie.png"
+    },
+    "runnerup": {
+      "name": "Luke Thomson",
+      "party": "LAB"
+    },
+    "margin": 12108,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000214": {
+    "name": "Perthshire North",
+    "winner": {
+      "name": "John Swinney",
+      "party": "SNP",
+      "votes": 16414,
+      "photo": "/static/images/scotland_candidates/winner_John_Swinney.png"
+    },
+    "runnerup": {
+      "name": "Angela Bailey",
+      "party": "LAB"
+    },
+    "margin": 14174,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000206": {
+    "name": "Mid Fife and Glenrothes",
+    "winner": {
+      "name": "Jenny Gilruth",
+      "party": "SNP",
+      "votes": 12461,
+      "photo": "/static/images/scotland_candidates/winner_Jenny_Gilruth.png"
+    },
+    "runnerup": {
+      "name": "Afifa Khanam",
+      "party": "LAB"
+    },
+    "margin": 8491,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000159": {
+    "name": "Angus South",
+    "winner": {
+      "name": "Lloyd Melville",
+      "party": "SNP",
+      "votes": 13289,
+      "photo": "/static/images/scotland_candidates/winner_Lloyd_Melville.png"
+    },
+    "runnerup": {
+      "name": "Angus MacMillan Douglas",
+      "party": "CON"
+    },
+    "margin": 6608
+  },
+  "S16000153": {
+    "name": "Aberdeen Donside",
+    "winner": {
+      "name": "Jackie Dunbar",
+      "party": "SNP",
+      "votes": 11760,
+      "photo": "/static/images/scotland_candidates/winner_Jackie_Dunbar.png"
+    },
+    "runnerup": {
+      "name": "Claudia Leith",
+      "party": "LD"
+    },
+    "margin": 4731
+  },
+  "S16000177": {
+    "name": "Dundee City West",
+    "winner": {
+      "name": "Heather Anderson",
+      "party": "SNP",
+      "votes": 12722,
+      "photo": "/static/images/scotland_candidates/winner_Heather_Anderson.png"
+    },
+    "runnerup": {
+      "name": "Michael Marra",
+      "party": "LAB"
+    },
+    "margin": 6357
+  },
+  "S16000176": {
+    "name": "Dundee City East",
+    "winner": {
+      "name": "Stephen Gethins",
+      "party": "SNP",
+      "votes": 12969,
+      "photo": "/static/images/scotland_candidates/winner_Stephen_Gethins.png"
+    },
+    "runnerup": {
+      "name": "Mark Simpson",
+      "party": "LD"
+    },
+    "margin": 8834
+  },
+  "S16000189": {
+    "name": "Ettrick, Roxburgh and Berwickshire",
+    "winner": {
+      "name": "Rachael Hamilton",
+      "party": "CON",
+      "votes": 13483,
+      "photo": "/static/images/scotland_candidates/winner_Rachael_Hamilton.png"
+    },
+    "runnerup": {
+      "name": "John Redpath",
+      "party": "SNP"
+    },
+    "margin": 5277,
+    "previousParty": "CON",
+    "status": "Conservative hold"
+  },
+  "S16000175": {
+    "name": "Dumfriesshire",
+    "winner": {
+      "name": "Craig Hoy",
+      "party": "CON",
+      "votes": 11370,
+      "photo": "/static/images/scotland_candidates/winner_Craig_Hoy.png"
+    },
+    "runnerup": {
+      "name": "Stephen Thompson",
+      "party": "SNP"
+    },
+    "margin": 1108,
+    "previousParty": "CON",
+    "status": "Conservative hold"
+  },
+  "S16000208": {
+    "name": "Midlothian South, Tweeddale and Lauderdale",
+    "winner": {
+      "name": "Calum Kerr",
+      "party": "SNP",
+      "votes": 14091
+    },
+    "runnerup": {
+      "name": "Daniel Coleman",
+      "party": "LAB"
+    },
+    "margin": 9477,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000174": {
+    "name": "Dumbarton",
+    "winner": {
+      "name": "Jackie Baillie",
+      "party": "LAB",
+      "votes": 12747,
+      "photo": "/static/images/scotland_candidates/winner_Jackie_Baillie.png"
+    },
+    "runnerup": {
+      "name": "Sophie Traynor",
+      "party": "SNP"
+    },
+    "margin": 1786,
+    "previousParty": "LAB",
+    "status": "Labour hold"
+  },
+  "S16000173": {
+    "name": "Cunninghame South",
+    "winner": {
+      "name": "Patricia Gibson",
+      "party": "SNP",
+      "votes": 11375,
+      "photo": "/static/images/scotland_candidates/winner_Patricia_Gibson.png"
+    },
+    "runnerup": {
+      "name": "Matthew McLean",
+      "party": "LD"
+    },
+    "margin": 4326,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000202": {
+    "name": "Inverclyde",
+    "winner": {
+      "name": "Stuart McMillan",
+      "party": "SNP",
+      "votes": 14193,
+      "photo": "/static/images/scotland_candidates/winner_Stuart_McMillan.png"
+    },
+    "runnerup": {
+      "name": "Francesca Brennan",
+      "party": "LAB"
+    },
+    "margin": 5317,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000193": {
+    "name": "Galloway and West Dumfries",
+    "winner": {
+      "name": "Finlay Carson",
+      "party": "CON",
+      "votes": 11502,
+      "photo": "/static/images/scotland_candidates/winner_Finlay_Carson.png"
+    },
+    "runnerup": {
+      "name": "Emma Harper",
+      "party": "SNP"
+    },
+    "margin": 1599,
+    "previousParty": "CON",
+    "status": "Conservative hold"
+  },
+  "S16000180": {
+    "name": "East Lothian Coast and Lammermuirs",
+    "winner": {
+      "name": "Paul McLennan",
+      "party": "SNP",
+      "votes": 11677,
+      "photo": "/static/images/scotland_candidates/winner_Paul_McLennan.png"
+    },
+    "runnerup": {
+      "name": "Martin Whitfield",
+      "party": "LAB"
+    },
+    "margin": 418
+  },
+  "S16000192": {
+    "name": "Fife North East",
+    "winner": {
+      "name": "Willie Rennie",
+      "party": "LD",
+      "votes": 21350,
+      "photo": "/static/images/scotland_candidates/winner_Willie_Rennie.png"
+    },
+    "runnerup": {
+      "name": "John Beare",
+      "party": "SNP"
+    },
+    "margin": 13474,
+    "previousParty": "LD",
+    "status": "Liberal Democrat hold"
+  },
+  "S16000207": {
+    "name": "Midlothian North",
+    "winner": {
+      "name": "Colin Beattie",
+      "party": "SNP",
+      "votes": 11250,
+      "photo": "/static/images/scotland_candidates/winner_Colin_Beattie.png"
+    },
+    "runnerup": {
+      "name": "Caitlin Stott",
+      "party": "LAB"
+    },
+    "margin": 2496
+  },
+  "S16000220": {
+    "name": "Skye, Lochaber and Badenoch",
+    "winner": {
+      "name": "Andrew Baxter",
+      "party": "LD",
+      "votes": 15223,
+      "photo": "/static/images/scotland_candidates/winner_Andrew_Baxter.png"
+    },
+    "runnerup": {
+      "name": "Eilidh Munro",
+      "party": "SNP"
+    },
+    "margin": 950,
+    "previousParty": "SNP",
+    "status": "Liberal Democrat gain from SNP"
+  },
+  "S16000185": {
+    "name": "Edinburgh North Western",
+    "winner": {
+      "name": "Alex Cole-Hamilton",
+      "party": "LD",
+      "votes": 22959,
+      "photo": "/static/images/scotland_candidates/winner_Alex_Cole_Hamilton.png"
+    },
+    "runnerup": {
+      "name": "Lyn Jardine",
+      "party": "SNP"
+    },
+    "margin": 13016,
+    "previousParty": "LD",
+    "status": "Liberal Democrat hold"
+  },
+  "S16000154": {
+    "name": "Aberdeenshire East",
+    "winner": {
+      "name": "Gillian Martin",
+      "party": "SNP",
+      "votes": 11624,
+      "photo": "/static/images/scotland_candidates/winner_Gillian_Martin.png"
+    },
+    "runnerup": {
+      "name": "Douglas Lumsden",
+      "party": "CON"
+    },
+    "margin": 943
+  },
+  "S16000170": {
+    "name": "Cowdenbeath",
+    "winner": {
+      "name": "David Barratt",
+      "party": "SNP",
+      "votes": 11994,
+      "photo": "/static/images/scotland_candidates/winner_David_Barratt.png"
+    },
+    "runnerup": {
+      "name": "Fiona Sword",
+      "party": "LAB"
+    },
+    "margin": 5687,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000162": {
+    "name": "Banffshire and Buchan Coast",
+    "winner": {
+      "name": "Karen Adam",
+      "party": "SNP",
+      "votes": 10374,
+      "photo": "/static/images/scotland_candidates/winner_Karen_Adam.png"
+    },
+    "runnerup": {
+      "name": "Conrad Ritchie",
+      "party": "LD"
+    },
+    "margin": 364
+  },
+  "S16000219": {
+    "name": "Shetland Islands",
+    "winner": {
+      "name": "Hannah Mary Goodlad",
+      "party": "SNP",
+      "votes": 5453,
+      "photo": "/static/images/scotland_candidates/winner_Hannah_Mary_Goodlad.png"
+    },
+    "runnerup": {
+      "name": "Emma Macdonald",
+      "party": "GRN"
+    },
+    "margin": 1517
+  },
+  "S16000165": {
+    "name": "Carrick, Cumnock and Doon Valley",
+    "winner": {
+      "name": "Katie Hagmann",
+      "party": "SNP",
+      "votes": 9610,
+      "photo": "/static/images/scotland_candidates/winner_Katie_Hagmann.png"
+    },
+    "runnerup": {
+      "name": "Carol Mochan",
+      "party": "LAB"
+    },
+    "margin": 2939,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000205": {
+    "name": "Kirkcaldy",
+    "winner": {
+      "name": "David Torrance",
+      "party": "SNP",
+      "votes": 12230,
+      "photo": "/static/images/scotland_candidates/winner_David_Torrance.png"
+    },
+    "runnerup": {
+      "name": "Claire Baker",
+      "party": "LAB"
+    },
+    "margin": 4747,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000172": {
+    "name": "Cunninghame North",
+    "winner": {
+      "name": "Kenneth Gibson",
+      "party": "SNP",
+      "votes": 11814,
+      "photo": "/static/images/scotland_candidates/winner_Kenneth_Gibson.png"
+    },
+    "runnerup": {
+      "name": "Mike Mann",
+      "party": "LD"
+    },
+    "margin": 6410,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000209": {
+    "name": "Moray",
+    "winner": {
+      "name": "Laura Mitchell",
+      "party": "SNP",
+      "votes": 12646,
+      "photo": "/static/images/scotland_candidates/winner_Laura_Mitchell.png"
+    },
+    "runnerup": {
+      "name": "Tim Eagle",
+      "party": "CON"
+    },
+    "margin": 2683
+  },
+  "S16000164": {
+    "name": "Caithness, Sutherland and Ross",
+    "winner": {
+      "name": "David Green",
+      "party": "LD",
+      "votes": 14666
+    },
+    "runnerup": {
+      "name": "Maree Todd",
+      "party": "SNP"
+    },
+    "margin": 5092
+  },
+  "S16000152": {
+    "name": "Aberdeen Deeside and North Kincardine",
+    "winner": {
+      "name": "Stephen Flynn",
+      "party": "SNP",
+      "votes": 11788,
+      "photo": "/static/images/scotland_candidates/winner_Stephen_Flynn.png"
+    },
+    "runnerup": {
+      "name": "Liam Kerr",
+      "party": "CON"
+    },
+    "margin": 1244
+  },
+  "S16000160": {
+    "name": "Argyll and Bute",
+    "winner": {
+      "name": "Jenni Minto",
+      "party": "SNP",
+      "votes": 11019,
+      "photo": "/static/images/scotland_candidates/winner_Jenni_Minto.png"
+    },
+    "runnerup": {
+      "name": "Alan Reid",
+      "party": "LD"
+    },
+    "margin": 2551
+  },
+  "S16000212": {
+    "name": "Orkney Islands",
+    "winner": {
+      "name": "Liam McArthur",
+      "party": "LD",
+      "votes": 7221
+    },
+    "runnerup": {
+      "name": "Robert Leslie",
+      "party": "SNP"
+    },
+    "margin": 5560
+  },
+  "S16000161": {
+    "name": "Ayr",
+    "winner": {
+      "name": "Siobhian Brown",
+      "party": "SNP",
+      "votes": 12848,
+      "photo": "/static/images/scotland_candidates/winner_Siobhian_Brown.png"
+    },
+    "runnerup": {
+      "name": "Sharon Dowey",
+      "party": "CON"
+    },
+    "margin": 4400,
+    "previousParty": "SNP",
+    "status": "SNP hold"
+  },
+  "S16000158": {
+    "name": "Angus North and Mearns",
+    "winner": {
+      "name": "Dawn Black",
+      "party": "SNP",
+      "votes": 11308,
+      "photo": "/static/images/scotland_candidates/winner_Dawn_Black.png"
+    },
+    "runnerup": {
+      "name": "Tracey Smith",
+      "party": "CON"
+    },
+    "margin": 3250
+  },
+  "S16000211": {
+    "name": "Na h-Eileanan an Iar",
+    "winner": {
+      "name": "Donald MacKinnon",
+      "party": "LAB",
+      "votes": 4665,
+      "photo": "/static/images/scotland_candidates/winner_Donald_MacKinnon.png"
+    },
+    "runnerup": {
+      "name": "Alasdair Allan",
+      "party": "SNP"
+    },
+    "margin": 154,
+    "previousParty": "SNP",
+    "status": "Labour gain from SNP"
+  },
+  "S16000218": {
+    "name": "Rutherglen and Cambuslang",
+    "winner": {
+      "name": "Clare Haughey",
+      "party": "SNP",
+      "votes": 14969,
+      "photo": "/static/images/scotland_candidates/winner_Clare_Haughey.png"
+    },
+    "runnerup": {
+      "name": "Monica Lennon",
+      "party": "LAB"
+    },
+    "margin": 5844
+  },
+  "S16000200": {
+    "name": "Glasgow Southside",
+    "winner": {
+      "name": "Holly Bruce",
+      "party": "GRN",
+      "votes": 14048
+    },
+    "runnerup": {
+      "name": "Kaukab Stewart",
+      "party": "SNP"
+    },
+    "margin": 3101
+  },
+  "S16000195": {
+    "name": "Glasgow Baillieston and Shettleston",
+    "winner": {
+      "name": "David Linden",
+      "party": "SNP",
+      "votes": 12075,
+      "photo": "/static/images/scotland_candidates/winner_David_Linden.png"
+    },
+    "runnerup": {
+      "name": "Pauline McNeill",
+      "party": "LAB"
+    },
+    "margin": 6190
+  },
+  "S16000199": {
+    "name": "Glasgow Kelvin and Maryhill",
+    "winner": {
+      "name": "Bob Doris",
+      "party": "SNP",
+      "votes": 11174
+    },
+    "runnerup": {
+      "name": "Iris Duane",
+      "party": "GRN"
+    },
+    "margin": 2171
+  },
+  "S16000163": {
+    "name": "Bathgate",
+    "winner": {
+      "name": "Pauline Stafford",
+      "party": "SNP",
+      "votes": 13594,
+      "photo": "/static/images/scotland_candidates/winner_Pauline_Stafford.png"
+    },
+    "runnerup": {
+      "name": "Jenny Young",
+      "party": "LAB"
+    },
+    "margin": 5587
+  },
+  "S16000186": {
+    "name": "Edinburgh Northern",
+    "winner": {
+      "name": "Sanne Dijkstra-Downie",
+      "party": "LD",
+      "votes": 12972,
+      "photo": "/static/images/scotland_candidates/winner_Sanne_Dijkstra_Downie.png"
+    },
+    "runnerup": {
+      "name": "Euan Hyslop",
+      "party": "SNP"
+    },
+    "margin": 2493
+  },
+  "S16000187": {
+    "name": "Edinburgh South Western",
+    "winner": {
+      "name": "Simita Kumar",
+      "party": "SNP",
+      "votes": 11727,
+      "photo": "/static/images/scotland_candidates/winner_Simita_Kumar.png"
+    },
+    "runnerup": {
+      "name": "Catriona Munro",
+      "party": "LAB"
+    },
+    "margin": 3289
+  },
+  "S16000196": {
+    "name": "Glasgow Cathcart and Pollok",
+    "winner": {
+      "name": "Zen Ghani",
+      "party": "SNP",
+      "votes": 14270,
+      "photo": "/static/images/scotland_candidates/winner_Zen_Ghani.png"
+    },
+    "runnerup": {
+      "name": "Anas Sarwar",
+      "party": "LAB"
+    },
+    "margin": 5163
+  },
+  "S16000197": {
+    "name": "Glasgow Central",
+    "winner": {
+      "name": "Alison Thewliss",
+      "party": "SNP",
+      "votes": 15085,
+      "photo": "/static/images/scotland_candidates/winner_Alison_Thewliss.png"
+    },
+    "runnerup": {
+      "name": "Vonnie Sandlan",
+      "party": "LAB"
+    },
+    "margin": 9991
+  },
+  "S16000198": {
+    "name": "Glasgow Easterhouse and Springburn",
+    "winner": {
+      "name": "Ivan McKee",
+      "party": "SNP",
+      "votes": 11926,
+      "photo": "/static/images/scotland_candidates/winner_Ivan_McKee.png"
+    },
+    "runnerup": {
+      "name": "Paul Sweeney",
+      "party": "LAB"
+    },
+    "margin": 5154
+  },
+  "S16000216": {
+    "name": "Renfrewshire North and Cardonald",
+    "winner": {
+      "name": "Michelle Campbell",
+      "party": "SNP",
+      "votes": 14300,
+      "photo": "/static/images/scotland_candidates/winner_Michelle_Campbell.png"
+    },
+    "runnerup": {
+      "name": "Mike McKirdy",
+      "party": "LAB"
+    },
+    "margin": 4876
+  },
+  "S16000217": {
+    "name": "Renfrewshire West and Levern Valley",
+    "winner": {
+      "name": "Tom Arthur",
+      "party": "SNP",
+      "votes": 13819,
+      "photo": "/static/images/scotland_candidates/winner_Tom_Arthur.png"
+    },
+    "runnerup": {
+      "name": "Paul O'Kane",
+      "party": "LAB"
+    },
+    "margin": 3271
+  }
+}

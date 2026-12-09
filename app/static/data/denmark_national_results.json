@@ -1,0 +1,152 @@
+{
+  "totalSeats": 175,
+  "status": "FINAL",
+  "pctReporting": 100,
+  "parties": [
+    {
+      "letter": "A",
+      "party": "Socialdemokratiet",
+      "color": "#E3001B",
+      "leader": "Mette Frederiksen",
+      "photo": "/static/images/denmark_candidates/leader_socialdemokratiet.png",
+      "seats": 38,
+      "pct": 21.85,
+      "lastElectionSeats": 50,
+      "seatChange": -12,
+      "levelingSeats": 1
+    },
+    {
+      "letter": "F",
+      "party": "SF - Socialistisk Folkeparti",
+      "color": "#E2007A",
+      "leader": "Pia Olsen Dyhr",
+      "photo": "/static/images/denmark_candidates/leader_sf.png",
+      "seats": 20,
+      "pct": 11.59,
+      "lastElectionSeats": 15,
+      "seatChange": 5,
+      "levelingSeats": 2
+    },
+    {
+      "letter": "V",
+      "party": "Venstre, Danmarks Liberale Parti",
+      "color": "#00396B",
+      "leader": "Troels Lund Poulsen",
+      "photo": "/static/images/denmark_candidates/leader_venstre.png",
+      "seats": 18,
+      "pct": 10.14,
+      "lastElectionSeats": 23,
+      "seatChange": -5,
+      "levelingSeats": 3
+    },
+    {
+      "letter": "I",
+      "party": "Liberal Alliance",
+      "color": "#00B1B0",
+      "leader": "Alex Vanopslagh",
+      "photo": "/static/images/denmark_candidates/leader_liberal_alliance.png",
+      "seats": 16,
+      "pct": 9.37,
+      "lastElectionSeats": 14,
+      "seatChange": 2,
+      "levelingSeats": 4
+    },
+    {
+      "letter": "O",
+      "party": "Dansk Folkeparti",
+      "color": "#F5D300",
+      "leader": "Morten Messerschmidt",
+      "photo": "/static/images/denmark_candidates/leader_dansk_folkeparti.png",
+      "seats": 16,
+      "pct": 9.1,
+      "lastElectionSeats": 5,
+      "seatChange": 11,
+      "levelingSeats": 4
+    },
+    {
+      "letter": "M",
+      "party": "Moderaterne",
+      "color": "#1B3F94",
+      "leader": "Lars Løkke Rasmussen",
+      "photo": "/static/images/denmark_candidates/leader_moderaterne.png",
+      "seats": 14,
+      "pct": 7.68,
+      "lastElectionSeats": 16,
+      "seatChange": -2,
+      "levelingSeats": 4
+    },
+    {
+      "letter": "C",
+      "party": "Det Konservative Folkeparti",
+      "color": "#009045",
+      "leader": "Mona Juul",
+      "photo": "/static/images/denmark_candidates/leader_konservative.png",
+      "seats": 13,
+      "pct": 7.59,
+      "lastElectionSeats": 10,
+      "seatChange": 3,
+      "levelingSeats": 2
+    },
+    {
+      "letter": "Ø",
+      "party": "Enhedslisten - De Rød-Grønne",
+      "color": "#9E1B32",
+      "leader": "Pelle Dragsted",
+      "photo": "/static/images/denmark_candidates/leader_enhedslisten.png",
+      "seats": 11,
+      "pct": 6.34,
+      "lastElectionSeats": 9,
+      "seatChange": 2,
+      "levelingSeats": 4
+    },
+    {
+      "letter": "B",
+      "party": "Radikale Venstre",
+      "color": "#B5107C",
+      "leader": "Martin Lidegaard",
+      "photo": "/static/images/denmark_candidates/leader_radikale_venstre.png",
+      "seats": 10,
+      "pct": 5.82,
+      "lastElectionSeats": 7,
+      "seatChange": 3,
+      "levelingSeats": 5
+    },
+    {
+      "letter": "Æ",
+      "party": "Danmarksdemokraterne - Inger Støjberg",
+      "color": "#6EC9E0",
+      "leader": "Inger Støjberg",
+      "photo": "/static/images/denmark_candidates/leader_danmarksdemokraterne.png",
+      "seats": 10,
+      "pct": 5.75,
+      "lastElectionSeats": 14,
+      "seatChange": -4,
+      "levelingSeats": 3
+    },
+    {
+      "letter": "Å",
+      "party": "Alternativet",
+      "color": "#8DC63F",
+      "leader": "Franciska Rosenkilde",
+      "photo": "/static/images/denmark_candidates/leader_alternativet.png",
+      "seats": 5,
+      "pct": 2.58,
+      "lastElectionSeats": 6,
+      "seatChange": -1,
+      "levelingSeats": 4
+    },
+    {
+      "letter": "H",
+      "party": "Borgernes Parti - Lars Boje Mathiesen",
+      "color": "#787878",
+      "leader": "Lars Boje Mathiesen",
+      "photo": "/static/images/denmark_candidates/leader_borgernes_parti.png",
+      "seats": 4,
+      "pct": 2.13,
+      "lastElectionSeats": null,
+      "seatChange": null,
+      "newParty": true,
+      "levelingSeats": 4
+    }
+  ]
+}

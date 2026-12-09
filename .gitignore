@@ -3,6 +3,9 @@ __pycache__/
 .pytest_cache/
 .venv/
 data/
+# ...but the map's generated data files are part of the program (the pages load them); only their half-written temp files stay out
+!app/static/data/
+app/static/data/.*.tmp
 scripts/logs/
 scripts/.last_boot_check
 *.log

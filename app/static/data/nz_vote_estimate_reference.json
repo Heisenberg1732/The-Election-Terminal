@@ -1,0 +1,20 @@
+{
+  "currentElectionEstimate": {
+    "electionDate": "2026-11-07",
+    "ordinaryBallots": 2432403,
+    "estimatedSpecialBallots": 399365,
+    "estimatedTotalBallots": 2831768,
+    "sourceUrl": "https://elections.nz/media-and-news/2026/2026-general-election-preliminary-results",
+    "publishedDate": "2026-11-07",
+    "verifiedDate": "2026-11-20",
+    "scope": "All ballots, including informal votes; special ballots are an estimate, not a certified total."
+  },
+  "referenceYear": 2023,
+  "validPartyVotes": 2851211,
+  "registeredElectors": 3688292,
+  "includesOrdinaryAndSpecialVotes": true,
+  "sourceUrl": "https://archive.electionresults.govt.nz/electionresults_2023/statistics/party-votes-and-turnout-by-electorate.html",
+  "sourceRow": "Combined Totals, valid total (c), electors on master roll (j)",
+  "verifiedDate": "2026-11-07",
+  "method": "Apply the 2023 valid-party-vote-per-registered-elector rate to the current official registered-elector count. This is an application estimate, not an Electoral Commission forecast."
+}

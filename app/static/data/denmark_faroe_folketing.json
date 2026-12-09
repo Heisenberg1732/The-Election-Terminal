@@ -1,0 +1,61 @@
+{
+  "name": "Faroe Islands",
+  "totalSeats": 2,
+  "parties": [
+    {
+      "party": "Social Democratic Party",
+      "color": "#E2231A",
+      "leader": "Aksel V. Johannesen",
+      "photo": "/static/images/faroe_candidates/leader_javnadarflokkurin.png",
+      "seats": 1,
+      "votes": 13088,
+      "pct": 44.91,
+      "lastElectionSeats": 1,
+      "seatChange": 0
+    },
+    {
+      "party": "Union Party",
+      "color": "#0D2C54",
+      "leader": "Bárður á Steig Nielsen",
+      "photo": "/static/images/faroe_candidates/leader_sambandsflokkurin.png",
+      "seats": 1,
+      "votes": 7342,
+      "pct": 25.19,
+      "lastElectionSeats": 1,
+      "seatChange": 0
+    },
+    {
+      "party": "People's Party",
+      "color": "#3CB043",
+      "leader": "Beinir Johannesen",
+      "photo": null,
+      "seats": 0,
+      "votes": 4383,
+      "pct": 15.04,
+      "lastElectionSeats": 0,
+      "seatChange": 0
+    },
+    {
+      "party": "Republic",
+      "color": "#1B5E20",
+      "leader": "Sirið Stenberg",
+      "photo": null,
+      "seats": 0,
+      "votes": 3891,
+      "pct": 13.35,
+      "lastElectionSeats": 0,
+      "seatChange": 0
+    },
+    {
+      "party": "Centre Party",
+      "color": "#4A90D9",
+      "leader": "Steffan Klein Poulsen",
+      "photo": null,
+      "seats": 0,
+      "votes": 437,
+      "pct": 1.50,
+      "lastElectionSeats": 0,
+      "seatChange": 0
+    }
+  ]
+}
