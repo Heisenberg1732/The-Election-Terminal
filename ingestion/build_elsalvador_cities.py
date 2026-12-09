@@ -22,7 +22,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "app" / "static" / "data" / "elsalvador_cities.json"
 PAGE_TITLE = "List of cities in El Salvador"
 API = "https://en.wikipedia.org/w/api.php"
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact xboxpro2500@gmail.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 TOP_N = 10
 
 

@@ -29,7 +29,7 @@ from ingestion.build_bulgaria_geometry import clockwise, relation_polygon
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "app" / "static" / "data" / "switzerland_cantons.geojson"
 CACHE = ROOT / "data" / "ch_osm" / "cantons.json"
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact xboxpro2500@gmail.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 QUERY = '[out:json][timeout:600];area["ISO3166-1"="CH"]["admin_level"="2"]->.ch;rel(area.ch)["boundary"="administrative"]["admin_level"="4"];out geom;'
 SEATS_PDF = "https://cms.news.admin.ch/fileservice/sdweb-docs-prod-nsbcch-files/files/2025/08/27/0aa79283-cf20-4567-bf61-0183b0bb4734.pdf"
 HALF_CANTONS = {"CH-OW", "CH-NW", "CH-BS", "CH-BL", "CH-AR", "CH-AI"}

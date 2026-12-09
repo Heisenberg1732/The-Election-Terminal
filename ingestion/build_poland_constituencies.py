@@ -30,7 +30,7 @@ from ingestion.build_bulgaria_geometry import clockwise, relation_polygon
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "app" / "static" / "data" / "poland_constituencies.geojson"
 CACHE = ROOT / "data" / "pl_osm"
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact xboxpro2500@gmail.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 OVERPASS = "https://overpass-api.de/api/interpreter"
 POWIAT_QUERY = '[out:json][timeout:1200];area["ISO3166-1"="PL"]["admin_level"="2"]->.pl;rel(area.pl)["boundary"="administrative"]["admin_level"="6"];out geom;'
 VOIV_QUERY = '[out:json][timeout:600];area["ISO3166-1"="PL"]["admin_level"="2"]->.pl;rel(area.pl)["boundary"="administrative"]["admin_level"="4"];out geom;'

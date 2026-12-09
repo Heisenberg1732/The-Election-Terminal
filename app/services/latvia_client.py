@@ -36,7 +36,7 @@ ABBR_2022 = {"S!": "ST!", "P": "PRO"}
 WIKIPEDIA_URL = "https://en.wikipedia.org/wiki/2026_Latvian_parliamentary_election"
 CONSTITUENCIES = ("riga", "vidzeme", "latgale", "kurzeme", "zemgale")
 ABROAD_UNIT_CODE = "0200"   # "Ārvalstis": voters abroad, counted in the Rīga constituency
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact xboxpro2500@gmail.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 
 
 def fetch_json(path: str) -> dict:

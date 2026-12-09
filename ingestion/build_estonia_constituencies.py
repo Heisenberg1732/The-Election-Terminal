@@ -31,7 +31,7 @@ from ingestion.load_wikipedia_polls import fetch_wikitext
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "app" / "static" / "data" / "estonia_constituencies.geojson"
 CACHE = ROOT / "data" / "ee_osm" / "units.json"
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact xboxpro2500@gmail.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 PAGE_TITLE = "Electoral districts of Estonia"
 TALLINN_DISTRICTS = ["Haabersti", "Põhja-Tallinn", "Kristiine", "Kesklinn", "Lasnamäe", "Pirita", "Mustamäe", "Nõmme"]
 OSM_DISTRICT_NAME = {"Põhja-Tallinn": "Põhja-Tallinna linnaosa", "Kesklinn": "Kesklinna linnaosa"}   # the others are "<name> linnaosa"

@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "app" / "static" / "data" / "italy_parties.json"
 PHOTO_DIR = ROOT / "app" / "static" / "images" / "italy_candidates"
 API = "https://en.wikipedia.org/w/api.php"
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact xboxpro2500@gmail.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 NEUTRAL = "#8a8f98"
 
 
@@ -120,9 +120,10 @@ def co_leaders(leaders: list[tuple[str | None, str]], photos: dict[str, str | No
 
 
 def leader_photos(leaders: dict[str, str], photo_dir: Path = PHOTO_DIR,
-                  url_prefix: str = "/static/images/italy_candidates") -> dict[str, str | None]:
+                  url_prefix: str = "/static/images/italy_candidates", download: bool = True) -> dict[str, str | None]:
     """{leader page title: local /static path}: one pageimages request for all, then the image downloads.
-    photo_dir/url_prefix let other countries' builders (e.g. El Salvador) reuse this."""
+    photo_dir/url_prefix let other countries' builders (e.g. El Salvador) reuse this. download=False keeps only approved portraits (cutouts from portrait_tool):
+    no opaque thumbnail is fetched or stored."""
     out = _api({"action": "query", "prop": "pageimages", "piprop": "thumbnail", "pithumbsize": 300, "redirects": 1,
                 "titles": "|".join(leaders)})
     q = out.get("query") or {}
@@ -141,7 +142,7 @@ def leader_photos(leaders: dict[str, str], photo_dir: Path = PHOTO_DIR,
         if approved:
             result[title] = approved
             continue
-        if src:
+        if src and download:
             img = requests.get(src, headers=HEADERS, timeout=60)
             if img.status_code == 200 and img.content:
                 path = photo_dir / f"{slug(name)}.jpg"

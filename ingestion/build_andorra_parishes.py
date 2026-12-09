@@ -23,7 +23,7 @@ from ingestion.build_bulgaria_geometry import clockwise, relation_polygon
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "app" / "static" / "data" / "andorra_parishes.geojson"
 CACHE = ROOT / "data" / "ad_osm" / "parishes.json"
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact xboxpro2500@gmail.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 QUERY = '[out:json][timeout:300];area["ISO3166-1"="AD"]["admin_level"="2"]->.ad;rel(area.ad)["boundary"="administrative"]["admin_level"="7"];out geom;'
 QUERY_8 = QUERY.replace('"7"', '"8"')
 SEATS_PER_PARISH = 2

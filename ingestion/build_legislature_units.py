@@ -27,7 +27,7 @@ from ingestion.build_bulgaria_geometry import clockwise, relation_polygon
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "app" / "static" / "data"
 CACHE = ROOT / "data" / "leg_osm"
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact xboxpro2500@gmail.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 OVERPASS = "https://overpass-api.de/api/interpreter"
 
 # key -> ISO 3166-1 alpha-2 (Overpass), alpha-3 (geoBoundaries), admin_level, expected count, kind label, name suffixes to drop, simplify tolerance (deg)
@@ -39,6 +39,8 @@ CONFIG = {
     "fiji": dict(iso2="FJ", iso3="FJI", level="4", expect=5, kind="Division", simplify=0.004),
     "png": dict(iso2="PG", iso3="PNG", level="4", expect=22, kind="Province", simplify=0.01),
     "lesotho": dict(iso2="LS", iso3="LSO", level="5", expect=10, kind="District", drop=[" District"], simplify=0.004),
+    # South Korea 2028: the 17 first-level units (8 provinces, 6 metropolitan cities, Seoul, Sejong, Jeju) from geoBoundaries gbOpen ADM1
+    "south_korea": dict(iso3="KOR", expect=17, kind="Province or metropolitan city", simplify=0.003, source="geoboundaries", adm="ADM1"),
     # Upcoming PRESIDENTIAL elections (same builder, files named pres_<key>_units.geojson)
     "burundi": dict(prefix="pres", iso2="BI", iso3="BDI", level="4", expect=18, kind="Former province", drop=[" Province"], simplify=0.004, post="burundi"),
     "kyrgyzstan": dict(prefix="pres", iso2="KG", iso3="KGZ", level="4", expect=9, kind="Oblast", drop=[" Region"], simplify=0.01, post="kyrgyzstan"),

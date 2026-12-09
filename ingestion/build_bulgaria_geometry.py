@@ -31,7 +31,7 @@ from ingestion.atomic_write import atomic_write_json
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "app" / "static" / "data"
 OVERPASS = "https://overpass-api.de/api/interpreter"
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact xboxpro2500@gmail.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 SOFIA_QUERY = '[out:json][timeout:180];rel["boundary"="administrative"]["admin_level"="6"](42.5,23.1,42.9,23.6);out geom;'
 MUNI_QUERY = '[out:json][timeout:900];area["ISO3166-1"="BG"]["admin_level"="2"]->.bg;rel(area.bg)["boundary"="administrative"]["admin_level"="5"];out geom;'
 SIMPLIFY = 0.0008   # degrees (~80 m)

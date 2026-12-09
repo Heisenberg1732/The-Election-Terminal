@@ -28,7 +28,7 @@ OUT = ROOT / "app" / "static" / "data" / "france_candidates.json"
 PHOTO_DIR = ROOT / "app" / "static" / "images" / "france_candidates"
 PAGE = "2027 French presidential election"
 SOURCE_URL = "https://en.wikipedia.org/wiki/2027_French_presidential_election"
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact xboxpro2500@gmail.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 
 # Display colours per party group named by the article's headings (a presentation choice, not election data).
 PARTY_COLORS = {

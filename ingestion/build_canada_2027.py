@@ -37,7 +37,7 @@ from ingestion.build_italy_parties import NEUTRAL, _api, leader_photos
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "app" / "static" / "data"
 WORK = ROOT / "data" / "canada27"
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact xboxpro2500@gmail.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 REPRESENT = "https://represent.opennorth.ca/representatives/{set}/?limit=200"
 INDEPENDENT_COLOR = "#c3c7cd"       # not the key's "tied" grey
 # Wikipedia's {{Canadian party colour|<jurisdiction>|<party>}} (the template every Canadian election article uses): the colour code each party is looked up by

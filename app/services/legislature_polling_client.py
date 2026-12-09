@@ -38,6 +38,7 @@ PAGES = {
     "canada_alberta": "2027 Alberta general election",
     "canada_manitoba": "2027 Manitoba general election",
     "canada_pei": "2027 Prince Edward Island general election",
+    "south_korea": "Opinion polling for the next South Korean legislative election",
 }
 SECTION_YEARS = (2026, 2027)
 
@@ -60,6 +61,7 @@ LAYOUTS = {
     "canada_manitoba": {"section": r"Opinion polling", "names": {
         "Manitoba New Democratic Party": "New Democratic Party of Manitoba", "Keystone Party of Manitoba": "Keystone Party of Manitoba",
         "Green Party of Manitoba": "Green Party of Manitoba"}},
+    "south_korea": {"section": r"2026", "names": {}},          # the year's table under "== 2026 ==": party columns are DPK, PPP, RKP, RP, PP, BIP, SDP
     "canada_pei": {"section": r"Opinion polling", "names": {
         "Prince Edward Island Liberal Party": "Liberal Party of Prince Edward Island",
         "Prince Edward Island New Democratic Party": "New Democratic Party of Prince Edward Island", "Island Party of Prince Edward Island": "Island Party"}},

@@ -1,4 +1,4 @@
-"""The nine upcoming national legislative elections of the 2027 plan: the source-backed manifest, geometry/party files, polling parsers and app wiring."""
+"""The upcoming national legislative elections of the 2027 plan (and South Korea's 2028 National Assembly election): the source-backed manifest, geometry/party files, polling parsers and app wiring."""
 import json
 from pathlib import Path
 
@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / "app" / "static" / "data"
 MANIFEST = json.loads((DATA / "legislative_manifest.json").read_text(encoding="utf-8"))
 EVENTS = {e["key"]: e for e in MANIFEST["events"] if not e.get("parent")}        # the Canadian provincial elections (parent "CAN") are tested in test_canada_2027.py
-UNIT_COUNTS = {"mexico": 32, "uae": 7, "greece": 13, "montenegro": 25, "fiji": 5, "png": 22, "lesotho": 10, "finland": 13}
+UNIT_COUNTS = {"mexico": 32, "uae": 7, "greece": 13, "montenegro": 25, "fiji": 5, "png": 22, "lesotho": 10, "finland": 13, "south_korea": 17}
 
 
 def test_manifest_has_the_eight_events_with_honest_date_status():
@@ -22,6 +22,9 @@ def test_manifest_has_the_eight_events_with_honest_date_status():
         assert e["tiers"] and e["sources"] and e["geography"]["note"]
     assert EVENTS["mexico"]["date"] == "2027-06-06" and EVENTS["finland"]["date"] == "2027-04-18"
     assert EVENTS["fiji"]["yearStatus"] == "unverified"
+    kr = EVENTS["south_korea"]
+    assert kr["year"] == kr["worldYear"] == 2028 and kr["date"] is None and kr["dateStatus"] == "deadline"      # the law gives a deadline, never a day we invented
+    assert [t["seats"] for t in kr["tiers"]] == [254, 46] and kr["polls"] is True
 
 
 def test_tier_seats_reconcile_where_known():
@@ -33,6 +36,7 @@ def test_tier_seats_reconcile_where_known():
     assert sum(t["seats"] for t in uae["tiers"]) == uae["totalMembership"] == 40 and uae["seatsContested"] == 20
     assert sum(uae["unitSeats"].values()) == 20                                    # elected seats by emirate
     assert sum(EVENTS["mexico"]["unitSeats"].values()) == 300 and sum(EVENTS["lesotho"]["unitSeats"].values()) == 80
+    assert sum(EVENTS["south_korea"]["unitSeats"].values()) == 254                   # the 2024 districting; the 46 list seats are national
 
 
 @pytest.mark.parametrize("key,count", UNIT_COUNTS.items())

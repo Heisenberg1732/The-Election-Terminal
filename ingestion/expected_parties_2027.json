@@ -242,6 +242,19 @@
     }
    }
   },
+  "leg_south_korea_parties.json": {
+   "source": "https://en.wikipedia.org/wiki/Reform_Party_(South_Korea)",
+   "update": {
+    "Reform Party": {
+     "was": {
+      "leader": "Lee Ki-in (ERC)"
+     },
+     "now": {
+      "leader": "Lee Ki-in"
+     }
+    }
+   }
+  },
   "leg_lesotho_parties.json": {
    "source": "https://en.wikipedia.org/wiki/Basotho_National_Party",
    "update": {

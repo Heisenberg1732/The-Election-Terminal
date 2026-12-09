@@ -23,7 +23,7 @@ from ingestion.build_bulgaria_geometry import clockwise, relation_polygon
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "app" / "static" / "data" / "slovenia_municipalities.geojson"
 CACHE = ROOT / "data" / "si_osm" / "municipalities.json"
-HEADERS = {"User-Agent": "ElectionTerminal/1.0 (research; contact xboxpro2500@gmail.com)"}
+HEADERS = {"User-Agent": "election-map-builder/1.0"}
 QUERY = '[out:json][timeout:600];area["ISO3166-1"="SI"]["admin_level"="2"]->.si;rel(area.si)["boundary"="administrative"]["admin_level"="8"];out geom;'
 SIMPLIFY = 0.0012
 GRID = 1e-4
