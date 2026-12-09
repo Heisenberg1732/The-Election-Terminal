@@ -492,3 +492,6 @@ owner, 2026-12-06: Google had listed a 2027 view). A search listing changes only
 Candidate/leader photos go through `python -m ingestion.portrait_tool` (discover -> publish, review the result visually, `unpublish` on any defect). A portrait is a transparent
 cutout (512x256 canvas) so the party colour shows behind it; never hotlink or store an opaque thumbnail. Country builders resolve photos with `portrait_manifest.canonical_for(name)`
 and must not overwrite manifest-approved files. Identity must be verified against a Wikidata id; only freely licensed Commons files are used; credits live in `portrait_credits.json`.
+**Framing is by the head** (owner, 2026-12-09: no large torso beside a small head): `portrait_pipeline.head_and_shoulders_box` finds the face with OpenCV's frontal-face *detector* (location only, never identity)
+and cuts the figure so the head is about half of it; `python -m ingestion.portrait_framing survey|reframe [--apply]` finds and tightens loose existing cutouts (backup in `data/portrait_framing_backup`; a file with no
+face found is left alone). After reframing, refresh the manifest hashes (`portrait_manifest` assets) or `tests/test_portraits.py` fails. Only posed photos are used: a candidate whose only free photo is mid-speech keeps the placeholder.

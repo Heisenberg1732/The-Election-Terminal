@@ -25,7 +25,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageOps
 
-RECIPE_VERSION = "portrait-v1"
+RECIPE_VERSION = "portrait-v2"          # v2 (2026-12-09): the head, found by a face detector, sets the framing, so no portrait shows a large torso beside a small head
 CANVAS = (512, 256)
 SAFE = 256                                  # the central square the circular display shows
 MAX_BYTES = 40 * 1024 * 1024
@@ -154,7 +154,22 @@ def head_and_shoulders_box(image: Image.Image, override: tuple[int, int, int, in
     limit = int(width * SHOULDER_ASPECT)
     if (y1 - y0) > limit * 1.25:                                  # a body or long torso: keep the head and shoulders only
         y1 = y0 + limit
-    return x0, y0, x1, y1
+    return _by_head((x0, y0, x1, y1), image)
+
+
+def _by_head(box: tuple[int, int, int, int], image: Image.Image) -> tuple[int, int, int, int]:
+    """Cuts the box down so the head is about half the framed figure's height and centres it on the head (owner, 2026-12-09: no large torso beside a small head). Where no face is found the box stays as it was."""
+    from ingestion import portrait_framing
+
+    geom = portrait_framing.geometry(image)
+    if geom is None or not geom.found_face or geom.share >= portrait_framing.LOOSE_BELOW:
+        return box
+    x0, y0, x1, y1 = box
+    keep = int(round(geom.head_h / portrait_framing.HEAD_SHARE))
+    new_y1 = min(y1, geom.top + keep)
+    half = int(round(keep * CANVAS[0] / (CANVAS[1] * HEAD_FRACTION) * 0.45))
+    cx = int(round(geom.head_cx))
+    return max(x0, cx - half), y0, min(x1, cx + half), new_y1
 
 
 def defringe(image: Image.Image, radius: int = 3) -> Image.Image:
