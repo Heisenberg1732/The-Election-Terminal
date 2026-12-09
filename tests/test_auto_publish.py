@@ -85,38 +85,6 @@ def test_only_program_content_counts(tmp_path):
     assert auto.fingerprint(tmp_path, cache) != first
 
 
-def test_a_assistant_task_blocks_from_its_start_to_its_finish(tmp_path, monkeypatch):
-    monkeypatch.setattr(auto, "ASSISTANT_CHUNK", 64)                                       # many small reads, so lines cross their edges
-    session = tmp_path / "sessions" / "2026" / "rollout.jsonl"
-    session.parent.mkdir(parents=True)
-    cache = tmp_path / "cache.json"
-    event = lambda kind: json.dumps({"timestamp": "t", "type": "event_msg", "payload": {"type": kind}}) + "\n"           # noqa: E731
-    talk = json.dumps({"timestamp": "t", "type": "response_item", "payload": {"type": "message", "text": '"type":"event_msg" task_complete ' * 9}}) + "\n"
-
-    def working():
-        return auto.assistant_working(session.stat().st_mtime + 1, tmp_path / "sessions", cache)
-
-    def add(text):
-        with open(session, "a", encoding="utf-8", newline="") as handle:
-            handle.write(text)
-
-    add(event("task_complete") + talk + event("task_started") + talk * 4)
-    assert working()                                                                    # a first look finds the start far back
-    add(talk)
-    assert working()                                                                    # talk that mentions the words changes nothing
-    add(event("task_complete")[:20])
-    assert working()                                                                    # a half-written line waits
-    add(event("task_complete")[20:])
-    assert not working()
-    add(event("task_started") + talk)
-    assert working()
-    add(event("turn_aborted"))
-    assert not working()
-    add(event("task_started"))
-    assert not auto.assistant_working(session.stat().st_mtime + auto.BUSY_STALE_SECONDS + 1, tmp_path / "sessions", cache)   # long silent: not blocking
-    assert not auto.assistant_working(0, tmp_path / "absent", cache)
-
-
 def test_a_stalled_step_is_stopped_together_with_what_it_started():
     started = time.monotonic()
     nested = "import subprocess, sys, time; subprocess.Popen([sys.executable, '-c', 'import time; time.sleep(60)']); time.sleep(60)"
