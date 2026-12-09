@@ -7,6 +7,7 @@ a sliver of shoulders) is left as it is.
 
     python -m ingestion.portrait_framing survey [DIR ...]        # head share of every portrait, the loosest first (read only)
     python -m ingestion.portrait_framing reframe [--apply] DIR ...   # rewrite the loose ones in place (dry run without --apply); backs the old files up first
+    python -m ingestion.portrait_framing centre [--apply] DIR ...    # slide each portrait sideways so its face is on the centre line (nothing is resized)
 """
 from __future__ import annotations
 
@@ -120,6 +121,24 @@ def reframe(image: Image.Image, geom: Geometry | None = None) -> Image.Image | N
     return canvas
 
 
+def centre(image: Image.Image, geom: Geometry | None = None, tolerance: int = 3) -> Image.Image | None:
+    """The portrait slid sideways so the face is on the canvas's vertical centre line (owner, 2026-12-09: every face centred). Nothing is resized; the slide stops short rather than push the
+    figure off the canvas. None when the face is already within `tolerance` pixels of the centre or no face was found."""
+    image = image.convert("RGBA")
+    geom = geom or geometry(image)
+    if geom is None or not geom.found_face:
+        return None
+    shift = int(round(image.width / 2 - geom.head_cx))
+    solid = np.where((np.asarray(image.getchannel("A")) > ALPHA).any(axis=0))[0]
+    if len(solid):
+        shift = max(-int(solid[0]), min(shift, image.width - 1 - int(solid[-1])))     # keep every solid column on the canvas
+    if abs(shift) <= tolerance:
+        return None
+    out = Image.new("RGBA", image.size, (0, 0, 0, 0))
+    out.alpha_composite(image, (shift, 0)) if shift >= 0 else out.alpha_composite(image.crop((-shift, 0, image.width, image.height)), (0, 0))
+    return out
+
+
 def _files(dirs: list[str]) -> list[Path]:
     out = []
     for d in dirs:
@@ -141,13 +160,37 @@ def survey(dirs: list[str]) -> list[tuple[float, Path]]:
     return sorted(rows)
 
 
+def centre_all(dirs: list[str], apply: bool, backup_dir: str) -> None:
+    changed = []
+    for f in _files(dirs):
+        try:
+            out = centre(Image.open(f))
+        except Exception as exc:                       # noqa: BLE001 - a file that cannot be read is reported, not fatal
+            print("unreadable", f, exc, file=sys.stderr)
+            continue
+        if out is None:
+            continue
+        changed.append(str(f))
+        if apply:
+            backup = Path(backup_dir) / f
+            backup.parent.mkdir(parents=True, exist_ok=True)
+            if not backup.exists():
+                shutil.copyfile(f, backup)
+            out.save(f, format="PNG", optimize=True)
+    print(f"{'centred' if apply else 'would centre'} {len(changed)} portraits")
+    if apply:
+        (Path(backup_dir) / "centred.json").write_text(json.dumps(changed, indent=1), encoding="utf-8")
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
-    parser.add_argument("command", choices=["survey", "reframe"])
+    parser.add_argument("command", choices=["survey", "reframe", "centre"])
     parser.add_argument("dirs", nargs="*", default=["app/static/images/portraits"])
     parser.add_argument("--apply", action="store_true")
     parser.add_argument("--backup", default="data/portrait_framing_backup")
     args = parser.parse_args()
+    if args.command == "centre":
+        return centre_all(args.dirs, args.apply, args.backup)
     rows = survey(args.dirs)
     loose = [(s, f) for s, f in rows if s < LOOSE_BELOW]
     print(f"{len(rows)} portraits, {len(loose)} loose (head under {LOOSE_BELOW:.0%} of the figure)")

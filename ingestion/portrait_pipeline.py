@@ -284,6 +284,9 @@ def process(data: bytes, *, segmenter: Segmenter | None = None, override: tuple[
     if box is None:
         return Result("needs_review", issues=issues + ["no subject found after segmentation"], metrics=metrics, source_sha256=sha, recipe_key=key)
     canvas = frame(defringe(cut), box)
+    from ingestion import portrait_framing
+
+    canvas = portrait_framing.centre(canvas) or canvas                    # the face on the centre line, as the circular display is centred on it (owner, 2026-12-09)
     issues += validate_framing(canvas)
     metrics.update({"width": canvas.width, "height": canvas.height, "subject_box": list(box)})
     verdict = "ok" if not [i for i in issues if not i.startswith("source long edge")] else "needs_review"
