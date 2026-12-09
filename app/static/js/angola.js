@@ -39,9 +39,9 @@ function angolaParty(id) {
 function angolaPartyTitle(p) {
   return `${p.leader || p.name} (${p.abbr})`;
 }
-// Lists named before the count only once the electoral authority has admitted them (ingestion/ballot_rosters_2027.json).
+// The parties expected on the ballot before the count (every one Wikipedia shows, with its leader).
 function angolaBallot() {
-  return verifiedBallotData("angola_election_results.json", { parties: angolaResults?.parties || [] }).parties;
+  return listedBallotData("angola_election_results.json", { parties: angolaResults?.parties || [] }).parties;
 }
 function angolaBlock(id = null) {
   if (!angolaResults) return null;

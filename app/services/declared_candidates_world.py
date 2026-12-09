@@ -47,7 +47,7 @@ WORLD = (
     WorldList("com_guatemala_president_candidates.json", "2027 Guatemalan general election"),
     WorldList("com_kenya_president_candidates.json", "2027 Kenyan general election"),
     WorldList("com_libya_president_candidates.json", "Next Libyan presidential election"),
-    WorldList("com_palestine_president_candidates.json", "2027 Palestinian general election", under=r"president"),
+    WorldList("com_palestine_president_candidates.json", "2027 Palestinian presidential election"),
 )
 
 
@@ -70,7 +70,9 @@ def _linked(value: str) -> tuple[str | None, str]:
 
 def elsalvador_nominees(text: str) -> list[dict]:
     """The article's infobox: each nominated ticket (candidateN, partyN, running_mateN)."""
-    fields = dict(re.findall(r"^\|\s*(\w+)\s*=[ \t]*([^\n]*)$", dc.clean(text), re.M))
+    fields: dict[str, str] = {}
+    for key, value in re.findall(r"^\|\s*(\w+)\s*=[ \t]*([^\n]*)$", dc.clean(text), re.M):
+        fields.setdefault(key, value)                    # the infobox comes first; results tables further down reuse the names
     out = []
     for i in range(1, 20):
         title, name = _linked(fields.get(f"candidate{i}", ""))
@@ -97,7 +99,7 @@ def fresh_rows(entry: WorldList, text: str) -> list[dict]:
             others = heading.casefold() == "others"
             rows.append({"name": person.name, "wikiTitle": person.article, "party": "Independent / other" if others else party_of_heading(heading, party)})
         elif entry.shape == "mongolia":
-            rows.append({"name": person.name, "party": party, "note": person.note})
+            rows.append({"name": person.name, "party": party})
         elif entry.shape == "slovenia":
             rows.append({"name": person.name, "experience": person.note or None})
         else:

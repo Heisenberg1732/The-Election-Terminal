@@ -186,6 +186,5 @@ def test_the_parties_have_the_fields_the_page_reads():
             assert (ROOT / "app" / party["photo"].lstrip("/")).is_file(), party["photo"]
 
 
-def test_no_list_is_named_before_the_commission_admits_it():
-    rosters = json.loads((ROOT / "ingestion" / "ballot_rosters_2027.json").read_text(encoding="utf-8"))
-    assert "angola_election_results.json" in json.dumps(rosters)
+def test_the_expected_parties_are_listed_before_the_count():
+    assert "listedBallotData(\"angola_election_results.json\"" in (ROOT / "app" / "static" / "js" / "angola.js").read_text(encoding="utf-8")

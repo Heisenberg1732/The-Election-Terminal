@@ -843,6 +843,7 @@
       <div id="taiwan-candidate-list" class="peru-candidate-list"></div>
       <div id="angola-candidate-list" class="peru-candidate-list"></div>
       <div id="gambia-candidate-list" class="peru-candidate-list"></div>
+      <div id="us-president-list" class="peru-candidate-list"></div>
       <div id="county-panel-content">
       <div id="race-summary"><p class="hint">Select a race to see results.</p></div>
       <div id="polling-summary"></div>
@@ -859,8 +860,7 @@
 {% block scripts %}
   <script nonce="{{ csp_nonce(request) }}">window.INITIAL_STATE_FIPS = {{ initial_state_fips | tojson }};</script>
   <script nonce="{{ csp_nonce(request) }}">window.LEGISLATIVE_MANIFEST = {{ legislative_manifest() | tojson }};</script>
-  <script nonce="{{ csp_nonce(request) }}">window.BALLOT_ROSTER_POLICY = {{ ballot_roster_policy() | tojson }};</script>
-  <script nonce="{{ csp_nonce(request) }}">window.PRESIDENTIAL_MANIFEST = {{ presidential_manifest() | tojson }};</script>
+    <script nonce="{{ csp_nonce(request) }}">window.PRESIDENTIAL_MANIFEST = {{ presidential_manifest() | tojson }};</script>
   <script nonce="{{ csp_nonce(request) }}">window.COMBINED_MANIFEST = {{ combined_manifest() | tojson }};</script>
   <script nonce="{{ csp_nonce(request) }}">
     // Cache-busting query values for the static GeoJSON data files map_app.js
@@ -964,6 +964,7 @@
       {% endfor %}
       "mongolia_aimags.geojson": "{{ static_version('data/mongolia_aimags.geojson') }}",
       "mongolia_candidates.json": "{{ static_version('data/mongolia_candidates.json') }}",
+      "us_president_2028_candidates.json": "{{ static_version('data/us_president_2028_candidates.json') }}",
       "mongolia_cities.json": "{{ static_version('data/mongolia_cities.json') }}",
       "estonia_constituencies.geojson": "{{ static_version('data/estonia_constituencies.geojson') }}",
       "estonia_parties.json": "{{ static_version('data/estonia_parties.json') }}",

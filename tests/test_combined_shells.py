@@ -32,12 +32,11 @@ def test_units(key, count):
     assert len(feats) == count and len({f["id"] for f in feats}) == count
 
 
-def test_candidate_files_are_sourced_people_with_their_real_status():
-    for key in ("argentina", "guatemala"):
-        cands = json.loads((DATA / f"com_{key}_president_candidates.json").read_text(encoding="utf-8"))["candidates"]
-        assert cands and all(c["status"] and c["source"].startswith("https://") and "<ref" not in c["note"] for c in cands)
-    gt = json.loads((DATA / "com_guatemala_president_candidates.json").read_text(encoding="utf-8"))["candidates"]
-    assert all("no candidacy registered" in c["status"] for c in gt)                       # pre-candidates are not registered candidates
+def test_candidate_files_are_sourced_declared_people():
+    for key in ("argentina", "guatemala", "kenya", "libya", "palestine"):
+        held = json.loads((DATA / f"com_{key}_president_candidates.json").read_text(encoding="utf-8"))
+        assert held["basis"] == "declared" and held["sourceUrl"].startswith("https://")       # people who only expressed interest are not listed
+        assert all(c["status"] and c["source"].startswith("https://") and "<ref" not in c["note"] for c in held["candidates"])
 
 
 def test_legislative_module_extracts_one_chamber_from_a_nested_infobox():
