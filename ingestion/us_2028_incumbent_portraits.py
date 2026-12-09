@@ -20,6 +20,7 @@ from pathlib import Path
 import yaml
 
 from ingestion import portrait_pipeline as pp
+from ingestion.atomic_write import atomic_write_json
 from ingestion.territory_portraits import download, drop_specks
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -34,11 +35,17 @@ PERMISSIONS = "https://github.com/unitedstates/images#public-domain"
 # name in the database -> (state, Bioguide id)
 MEMBERS = {
     "Richard Blumenthal": ("CT", "B001277"), "John Kennedy": ("LA", "K000393"), "Ted Budd": ("NC", "B001305"), "Ron Wyden": ("OR", "W000779"), "Tim Scott": ("SC", "S001184"),
-    "John Thune": ("SD", "T000250"), "Patty Murray": ("WA", "M001111"), "Mike Braun": ("IN", "B001310"),
+    "Patty Murray": ("WA", "M001111"), "Mike Braun": ("IN", "B001310"),
 }
 # name in the database -> (state, Commons file, author, licence)
-OTHER: dict[str, tuple[str, str, str, str]] = {"Mike Kehoe": ("MO", "Mike_Kehoe_2025_(cropped).jpg", "State of Missouri", "CC0")}
-MODELS = {"Ted Budd": "isnet-general-use"}      # the default model left a piece of the wall on his hair
+OTHER: dict[str, tuple[str, str, str, str]] = {
+    "Mike Kehoe": ("MO", "Mike_Kehoe_2025_(cropped).jpg", "State of Missouri", "CC0"),
+    # Thune: the Bioguide photograph is an old close-up with no shoulders; this is his 2020 official portrait (U.S. Senate Photographic Studio, public domain).
+    "John Thune": ("SD", "John_Thune_117th_Congress_portrait.jpg", "U.S. Senate Photographic Studio", "Public domain"),
+}
+MODELS = {"Ted Budd": "isnet-general-use", "John Thune": "isnet-general-use"}      # the default model left a piece of the wall on Budd's hair and a patch of flag beside Thune
+# Reviewed head-and-shoulders frames (left, top, right, bottom as fractions of the source), so the head fills about as much of the canvas as the other senators' portraits.
+FRAMES = {"Ted Budd": (10 / 450, 85 / 550, 440 / 450, 395 / 550), "John Thune": (0.0, 130 / 2400, 1608 / 1920, 1820 / 2400)}
 # Looked at, 2026-12-03: posed official portraits with clean cutouts. Only these are copied and applied.
 APPROVED: set[str] = {"Richard Blumenthal", "John Kennedy", "Ted Budd", "Ron Wyden", "Tim Scott", "John Thune", "Patty Murray", "Mike Braun", "Mike Kehoe"}
 
@@ -76,7 +83,13 @@ def stage(only: list[str] | None = None) -> None:
         if not path.exists():
             path.write_bytes(download(source))
             time.sleep(1)
-        result = pp.process(path.read_bytes(), segmenter=pp.Segmenter(MODELS.get(name, pp.DEFAULT_MODEL)), stage=WORK / "stage", name=slug(name), min_long_edge=300)
+        data = path.read_bytes()
+        override = None
+        if name in FRAMES:
+            width, height = pp.decode(data)[0].size
+            left, top, right, bottom = FRAMES[name]
+            override = (round(left * width), round(top * height), round(right * width), round(bottom * height))
+        result = pp.process(data, segmenter=pp.Segmenter(MODELS.get(name, pp.DEFAULT_MODEL)), override=override, stage=WORK / "stage", name=slug(name), min_long_edge=300)
         if result.image is not None:
             cleaned = drop_specks(result.image)
             cleaned.save(WORK / "stage" / f"{slug(name)}.png", format="PNG", optimize=True)
@@ -93,7 +106,6 @@ def publish() -> None:
 
 def apply() -> None:
     credits = json.loads(CREDITS.read_text(encoding="utf-8"))
-    have = {c["id"] for c in credits["credits"]}
     db = sqlite3.connect(DB, timeout=60)
     for name in sorted(APPROVED):
         if not (STATIC / f"{slug(name)}.png").exists():
@@ -104,7 +116,8 @@ def apply() -> None:
                              and race_id in (select r.id from races r join offices o on o.id=r.office_id join states s on s.fips=o.state_fips where s.abbr=? and r.election_date>='2027-01-01')""",
                           (url, name, state)).rowcount
         credit_id = f"USA-{state}-2028-{slug(name)}"
-        if credit_id not in have:
+        if True:                                  # rewritten every time: a portrait whose source changed (Thune) must not keep the old credit
+            credits["credits"] = [c for c in credits["credits"] if c["id"] != credit_id]
             if name in MEMBERS:
                 entry = {"author": "U.S. Congress / Government Publishing Office (collection)", "license": "Public domain", "license_url": PERMISSIONS,
                          "source_page": f"https://bioguide.congress.gov/search/bio/{MEMBERS[name][1]}"}
@@ -116,7 +129,7 @@ def apply() -> None:
         print(f"{name}: {rows} candidate rows -> {url}")
     db.commit()
     db.close()
-    CREDITS.write_text(json.dumps(credits, ensure_ascii=False, indent=1), encoding="utf-8")
+    atomic_write_json(CREDITS, credits)
 
 
 if __name__ == "__main__":
