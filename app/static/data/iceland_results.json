@@ -1,0 +1,62 @@
+{
+ "IS-SW": {
+  "name": "Southwest",
+  "yesVotes": 31780,
+  "yesPct": 47.0,
+  "noVotes": 35903,
+  "noPct": 53.0,
+  "totalVotes": 67683,
+  "result": "NO"
+ },
+ "IS-NW": {
+  "name": "Northwest",
+  "yesVotes": 7060,
+  "yesPct": 37.1,
+  "noVotes": 11953,
+  "noPct": 62.9,
+  "totalVotes": 19013,
+  "result": "NO"
+ },
+ "IS-NE": {
+  "name": "Northeast",
+  "yesVotes": 10022,
+  "yesPct": 38.8,
+  "noVotes": 15822,
+  "noPct": 61.2,
+  "totalVotes": 25844,
+  "result": "NO"
+ },
+ "IS-S": {
+  "name": "South",
+  "yesVotes": 13473,
+  "yesPct": 39.5,
+  "noVotes": 20597,
+  "noPct": 60.5,
+  "totalVotes": 34070,
+  "result": "NO"
+ },
+ "IS-RVK": {
+  "name": "Reykjavík",
+  "yesVotes": 42964,
+  "yesPct": 56.0,
+  "noVotes": 33765,
+  "noPct": 44.0,
+  "totalVotes": 76729,
+  "result": "YES",
+  "combinedNote": "Reykjavík North and South are real, separate constituencies, but the electoral boundary between them has no published geometry -- it is redrawn by street centerline before every election (Kosningalög 112/2021, Art. 8) and only ever published as a text description, never a boundary file. Shown here as one combined shape.",
+  "halves": {
+   "Reykjavík North": {
+    "yesVotes": 22226,
+    "yesPct": 57.5,
+    "noVotes": 16448,
+    "noPct": 42.5
+   },
+   "Reykjavík South": {
+    "yesVotes": 20738,
+    "yesPct": 54.5,
+    "noVotes": 17317,
+    "noPct": 45.5
+   }
+  }
+ }
+}

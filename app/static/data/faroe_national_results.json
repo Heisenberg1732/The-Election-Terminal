@@ -1,0 +1,91 @@
+{
+  "totalSeats": 33,
+  "status": "FINAL",
+  "pctReporting": 100,
+  "parties": [
+    {
+      "letter": "A",
+      "party": "Fólkaflokkurin",
+      "color": "#2B4C9B",
+      "leader": "Beinir Johannesen",
+      "photo": null,
+      "seats": 9,
+      "votes": 9451,
+      "pct": 26.75,
+      "lastElectionSeats": 6,
+      "seatChange": 3
+    },
+    {
+      "letter": "B",
+      "party": "Sambandsflokkurin",
+      "color": "#0D2C54",
+      "leader": "Bárður á Steig Nielsen",
+      "photo": "/static/images/faroe_candidates/leader_sambandsflokkurin.png",
+      "seats": 7,
+      "votes": 7600,
+      "pct": 21.51,
+      "lastElectionSeats": 7,
+      "seatChange": 0
+    },
+    {
+      "letter": "C",
+      "party": "Javnaðarflokkurin",
+      "color": "#E2231A",
+      "leader": "Aksel V. Johannesen",
+      "photo": "/static/images/faroe_candidates/leader_javnadarflokkurin.png",
+      "seats": 6,
+      "votes": 6672,
+      "pct": 18.88,
+      "lastElectionSeats": 9,
+      "seatChange": -3
+    },
+    {
+      "letter": "E",
+      "party": "Tjóðveldi",
+      "color": "#2E8B57",
+      "leader": "Sirið Stenberg",
+      "photo": "/static/images/faroe_candidates/leader_tjodveldi.png",
+      "seats": 6,
+      "votes": 6143,
+      "pct": 17.39,
+      "lastElectionSeats": 6,
+      "seatChange": 0
+    },
+    {
+      "letter": "F",
+      "party": "Framsókn",
+      "color": "#F5821F",
+      "leader": "Ruth Vang",
+      "photo": "/static/images/faroe_candidates/leader_framsokn.png",
+      "seats": 2,
+      "votes": 2319,
+      "pct": 6.56,
+      "lastElectionSeats": 3,
+      "seatChange": -1
+    },
+    {
+      "letter": "H",
+      "party": "Miðflokkurin",
+      "color": "#F4C430",
+      "leader": "Jenis av Rana",
+      "photo": "/static/images/faroe_candidates/leader_midflokkurin.png",
+      "seats": 2,
+      "votes": 1866,
+      "pct": 5.28,
+      "lastElectionSeats": 2,
+      "seatChange": 0
+    },
+    {
+      "letter": "D",
+      "party": "Sjálvstýri",
+      "color": "#6B3FA0",
+      "leader": "Sámal Petur í Grund",
+      "photo": null,
+      "seats": 1,
+      "votes": 1284,
+      "pct": 3.63,
+      "lastElectionSeats": 0,
+      "seatChange": 1
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "totalSeats": 79,
+  "status": "FINAL",
+  "pctReporting": 100,
+  "parties": [
+    {
+      "party": "Labour Party",
+      "color": "#c40000",
+      "votes": 158444,
+      "districtSeats": 36,
+      "genderCorrectiveSeats": 6,
+      "totalSeats": 42,
+      "pct": 51.77,
+      "leader": "Robert Abela",
+      "photo": "/static/images/malta_candidates/leader_labour.png",
+      "seatChange": -2
+    },
+    {
+      "party": "Nationalist Party",
+      "color": "#0078c1",
+      "votes": 136723,
+      "districtSeats": 31,
+      "genderCorrectiveSeats": 6,
+      "totalSeats": 37,
+      "pct": 44.68,
+      "leader": "Alex Borg",
+      "photo": "/static/images/malta_candidates/leader_nationalist.png",
+      "seatChange": 2
+    },
+    {
+      "party": "AD+PD",
+      "color": "#7ab648",
+      "votes": 3996,
+      "districtSeats": 0,
+      "genderCorrectiveSeats": 0,
+      "totalSeats": 0,
+      "pct": 1.31,
+      "leader": null,
+      "photo": null,
+      "seatChange": null
+    },
+    {
+      "party": "Momentum",
+      "color": "#1BA99E",
+      "votes": 4700,
+      "districtSeats": 0,
+      "genderCorrectiveSeats": 0,
+      "totalSeats": 0,
+      "pct": 1.54,
+      "leader": null,
+      "photo": null,
+      "seatChange": null
+    },
+    {
+      "party": "Aħwa Maltin",
+      "color": "#C00",
+      "votes": 1845,
+      "districtSeats": 0,
+      "genderCorrectiveSeats": 0,
+      "totalSeats": 0,
+      "pct": 0.6,
+      "leader": null,
+      "photo": null,
+      "seatChange": null
+    },
+    {
+      "party": "Imperium Europa",
+      "color": "#4a4a4a",
+      "votes": 167,
+      "districtSeats": 0,
+      "genderCorrectiveSeats": 0,
+      "totalSeats": 0,
+      "pct": 0.05,
+      "leader": null,
+      "photo": null,
+      "seatChange": null
+    },
+    {
+      "party": "Independent",
+      "color": "#888888",
+      "votes": 161,
+      "districtSeats": 0,
+      "genderCorrectiveSeats": 0,
+      "totalSeats": 0,
+      "pct": 0.05,
+      "leader": null,
+      "photo": null,
+      "seatChange": null
+    }
+  ]
+}

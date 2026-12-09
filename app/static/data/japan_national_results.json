@@ -1,0 +1,188 @@
+{
+ "totalSeats": 465,
+ "status": "FINAL",
+ "pctReporting": 100,
+ "majoritySeats": 233,
+ "parties": [
+  {
+   "code": "LDP",
+   "name": "Liberal Democratic Party",
+   "color": "#D7003A",
+   "leader": "Sanae Takaichi",
+   "photo": "/static/images/japan_candidates/leader_ldp.png",
+   "seats": 316,
+   "constituencySeats": 249,
+   "partylistSeats": 67,
+   "partyListVotes": 21026139,
+   "partyListPct": 36.72,
+   "constituencyVotes": 27710493,
+   "constituencyPct": 49.09,
+   "seatChange": 125
+  },
+  {
+   "code": "CRA",
+   "name": "Centrist Reform Alliance",
+   "color": "#0073BD",
+   "leader": "Yoshihiko Noda & Tetsuo Saito",
+   "photo": null,
+   "seats": 49,
+   "constituencySeats": 7,
+   "partylistSeats": 42,
+   "partyListVotes": 10438831,
+   "partyListPct": 18.23,
+   "constituencyVotes": 12209686,
+   "constituencyPct": 21.63,
+   "seatChange": -123,
+   "coLeaders": [
+    {
+     "name": "Yoshihiko Noda",
+     "photo": "/static/images/japan_candidates/leader_cra_noda.png"
+    },
+    {
+     "name": "Tetsuo Saito",
+     "photo": "/static/images/japan_candidates/leader_cra_saito.png"
+    }
+   ]
+  },
+  {
+   "code": "JIP",
+   "name": "Japan Innovation Party",
+   "color": "#B8CE43",
+   "leader": "Hirofumi Yoshimura & Fumitake Fujita",
+   "photo": null,
+   "seats": 36,
+   "constituencySeats": 20,
+   "partylistSeats": 16,
+   "partyListVotes": 4943330,
+   "partyListPct": 8.63,
+   "constituencyVotes": 3742161,
+   "constituencyPct": 6.63,
+   "seatChange": -2,
+   "coLeaders": [
+    {
+     "name": "Hirofumi Yoshimura",
+     "photo": "/static/images/japan_candidates/leader_jip_yoshimura.png"
+    },
+    {
+     "name": "Fumitake Fujita",
+     "photo": "/static/images/japan_candidates/leader_jip_fujita.png"
+    }
+   ]
+  },
+  {
+   "code": "DPFP",
+   "name": "Democratic Party For the People",
+   "color": "#FFBA00",
+   "leader": "Yuichiro Tamaki",
+   "photo": "/static/images/japan_candidates/leader_dpfp.png",
+   "seats": 28,
+   "constituencySeats": 8,
+   "partylistSeats": 20,
+   "partyListVotes": 5572951,
+   "partyListPct": 9.73,
+   "constituencyVotes": 4243282,
+   "constituencyPct": 7.52,
+   "seatChange": 0
+  },
+  {
+   "code": "Sanseito",
+   "name": "Sanseito",
+   "color": "#EE7300",
+   "leader": "Sohei Kamiya",
+   "photo": "/static/images/japan_candidates/leader_sanseito.png",
+   "seats": 15,
+   "constituencySeats": 0,
+   "partylistSeats": 15,
+   "partyListVotes": 4260620,
+   "partyListPct": 7.44,
+   "constituencyVotes": 3924223,
+   "constituencyPct": 6.95,
+   "seatChange": 12
+  },
+  {
+   "code": "Mirai",
+   "name": "Team Mirai",
+   "color": "#84E6D5",
+   "leader": "Takahiro Anno",
+   "photo": "/static/images/japan_candidates/leader_mirai.png",
+   "seats": 11,
+   "constituencySeats": 0,
+   "partylistSeats": 11,
+   "partyListVotes": 3813349,
+   "partyListPct": 6.66,
+   "constituencyVotes": 156853,
+   "constituencyPct": 0.28,
+   "seatChange": 11
+  },
+  {
+   "code": "JCP",
+   "name": "Japanese Communist Party",
+   "color": "#FF5466",
+   "leader": "Tomoko Tamura",
+   "photo": "/static/images/japan_candidates/leader_jcp.png",
+   "seats": 4,
+   "constituencySeats": 0,
+   "partylistSeats": 4,
+   "partyListVotes": 2519807,
+   "partyListPct": 4.4,
+   "constituencyVotes": 2283885,
+   "constituencyPct": 4.05,
+   "seatChange": -4
+  },
+  {
+   "code": "Reiwa",
+   "name": "Reiwa Shinsengumi",
+   "color": "#ED008C",
+   "leader": "Taro Yamamoto",
+   "photo": "/static/images/japan_candidates/leader_reiwa.png",
+   "seats": 1,
+   "constituencySeats": 0,
+   "partylistSeats": 1,
+   "partyListVotes": 1672499,
+   "partyListPct": 2.92,
+   "constituencyVotes": 255496,
+   "constituencyPct": 0.45,
+   "seatChange": -8
+  },
+  {
+   "code": "Genyu",
+   "name": "Tax Cuts Japan and Yukoku Alliance",
+   "color": "#18378A",
+   "leader": "Kazuhiro Haraguchi & Takashi Kawamura",
+   "photo": null,
+   "seats": 1,
+   "constituencySeats": 1,
+   "partylistSeats": 0,
+   "partyListVotes": 814874,
+   "partyListPct": 1.42,
+   "constituencyVotes": 354617,
+   "constituencyPct": 0.63,
+   "seatChange": 1,
+   "coLeaders": [
+    {
+     "name": "Kazuhiro Haraguchi",
+     "photo": "/static/images/japan_candidates/leader_genyu_haraguchi.png"
+    },
+    {
+     "name": "Takashi Kawamura",
+     "photo": "/static/images/japan_candidates/leader_genyu_kawamura.png"
+    }
+   ]
+  },
+  {
+   "code": "IND",
+   "name": "Independent",
+   "color": "#888888",
+   "leader": null,
+   "photo": null,
+   "seats": 4,
+   "constituencySeats": 4,
+   "partylistSeats": 0,
+   "partyListVotes": null,
+   "partyListPct": null,
+   "constituencyVotes": null,
+   "constituencyPct": null,
+   "seatChange": null
+  }
+ ]
+}

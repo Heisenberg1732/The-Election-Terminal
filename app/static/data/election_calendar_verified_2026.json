@@ -1,0 +1,968 @@
+{
+  "schemaVersion": 1,
+  "checkedOn": "2026-10-30",
+  "scope": "Upcoming 2026 elections represented in this application, including the existing Victoria map. This is not an exhaustive worldwide municipal-election directory.",
+  "us": {
+    "date": "2026-11-03",
+    "sources": [
+      "https://www.ncsl.org/elections-and-campaigns/polling-places",
+      "https://www.kslegislature.gov/b2025_26/laws/025_000_0000_chapter/025_001_0000_article/025_001_0006_section/025_001_0006_k/",
+      "https://www.sos.nd.gov/sites/www/files/documents/elections/election-laws-2026-cycle.pdf",
+      "https://www.gencourt.state.nh.us/rsa/html/LXIII/659/659-4.htm"
+    ],
+    "note": "Standard closing hours reviewed October 30. Kansas and North Dakota show legal local closing windows where precise local hours remain unverified. New Hampshire shows verified town/city examples, not a complete municipal schedule. Queue or court extensions may delay actual closing; mailed-ballot receipt deadlines are separate.",
+    "rows": [
+      {
+        "stateAbbr": "MI",
+        "expectedLocal": "20:00 America/New_York",
+        "region": "Michigan (Eastern MI)",
+        "close": "20:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "MI",
+        "expectedLocal": "20:00 America/Chicago",
+        "region": "Michigan (Western MI (Upper Peninsula))",
+        "close": "20:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "GA",
+        "expectedLocal": "19:00 America/New_York",
+        "region": "Georgia",
+        "close": "19:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "19:00 is the standard federal/general-election close. Do not apply the special large-city municipal-election extension to this statewide general election. A court-ordered extension or a queue may delay actual closing."
+      },
+      {
+        "stateAbbr": "NC",
+        "expectedLocal": "19:30 America/New_York",
+        "region": "North Carolina",
+        "close": "19:30",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "OH",
+        "expectedLocal": "19:30 America/New_York",
+        "region": "Ohio",
+        "close": "19:30",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "TX",
+        "expectedLocal": "19:00 America/Chicago",
+        "region": "Texas (Central TX (most of state))",
+        "close": "19:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "TX",
+        "expectedLocal": "19:00 America/Denver",
+        "region": "Texas (El Paso & Hudspeth Counties)",
+        "close": "19:00",
+        "timezone": "America/Denver",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "NE",
+        "expectedLocal": "20:00 America/Chicago",
+        "region": "Nebraska (Eastern/Central NE (most of state))",
+        "close": "20:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "NE",
+        "expectedLocal": "19:00 America/Denver",
+        "region": "Nebraska (Western NE (Panhandle))",
+        "close": "19:00",
+        "timezone": "America/Denver",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "MO",
+        "expectedLocal": "19:00 America/Chicago",
+        "region": "Missouri",
+        "close": "19:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "WA",
+        "expectedLocal": "20:00 America/Los_Angeles",
+        "region": "Washington",
+        "close": "20:00",
+        "timezone": "America/Los_Angeles",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Election-day in-person voting / ballot drop-off closes at the displayed local hour. Mail-ballot postmark and later receipt rules, where applicable, are separate from this deadline."
+      },
+      {
+        "stateAbbr": "DC",
+        "expectedLocal": "20:00 America/New_York",
+        "region": "District of Columbia",
+        "close": "20:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "AL",
+        "expectedLocal": "19:00 America/Chicago",
+        "region": "Alabama",
+        "close": "19:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "AR",
+        "expectedLocal": "19:30 America/Chicago",
+        "region": "Arkansas",
+        "close": "19:30",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "AZ",
+        "expectedLocal": "19:00 America/Phoenix",
+        "region": "Arizona",
+        "close": "19:00",
+        "timezone": "America/Phoenix",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "CA",
+        "expectedLocal": "20:00 America/Los_Angeles",
+        "region": "California",
+        "close": "20:00",
+        "timezone": "America/Los_Angeles",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.sos.ca.gov/elections/publications-and-resources/elections-officers-digest/election-day"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "CO",
+        "expectedLocal": "19:00 America/Denver",
+        "region": "Colorado",
+        "close": "19:00",
+        "timezone": "America/Denver",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Election-day in-person voting / ballot drop-off closes at the displayed local hour. Mail-ballot postmark and later receipt rules, where applicable, are separate from this deadline."
+      },
+      {
+        "stateAbbr": "CT",
+        "expectedLocal": "20:00 America/New_York",
+        "region": "Connecticut",
+        "close": "20:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "DE",
+        "expectedLocal": "20:00 America/New_York",
+        "region": "Delaware",
+        "close": "20:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "HI",
+        "expectedLocal": "19:00 Pacific/Honolulu",
+        "region": "Hawaii",
+        "close": "19:00",
+        "timezone": "Pacific/Honolulu",
+        "basis": "confirmed",
+        "sources": [
+          "https://elections.hawaii.gov/2026-proclamation/",
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Election-day in-person voting / ballot drop-off closes at the displayed local hour. Mail-ballot postmark and later receipt rules, where applicable, are separate from this deadline."
+      },
+      {
+        "stateAbbr": "IA",
+        "expectedLocal": "20:00 America/Chicago",
+        "region": "Iowa",
+        "close": "20:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "IL",
+        "expectedLocal": "19:00 America/Chicago",
+        "region": "Illinois",
+        "close": "19:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "LA",
+        "expectedLocal": "20:00 America/Chicago",
+        "region": "Louisiana",
+        "close": "20:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "MA",
+        "expectedLocal": "20:00 America/New_York",
+        "region": "Massachusetts",
+        "close": "20:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "MD",
+        "expectedLocal": "20:00 America/New_York",
+        "region": "Maryland",
+        "close": "20:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "ME",
+        "expectedLocal": "20:00 America/New_York",
+        "region": "Maine",
+        "close": "20:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "MN",
+        "expectedLocal": "20:00 America/Chicago",
+        "region": "Minnesota",
+        "close": "20:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "MS",
+        "expectedLocal": "19:00 America/Chicago",
+        "region": "Mississippi",
+        "close": "19:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "MT",
+        "expectedLocal": "20:00 America/Denver",
+        "region": "Montana",
+        "close": "20:00",
+        "timezone": "America/Denver",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "NJ",
+        "expectedLocal": "20:00 America/New_York",
+        "region": "New Jersey",
+        "close": "20:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "NM",
+        "expectedLocal": "19:00 America/Denver",
+        "region": "New Mexico",
+        "close": "19:00",
+        "timezone": "America/Denver",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "NV",
+        "expectedLocal": "19:00 America/Los_Angeles",
+        "region": "Nevada",
+        "close": "19:00",
+        "timezone": "America/Los_Angeles",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "NY",
+        "expectedLocal": "21:00 America/New_York",
+        "region": "New York",
+        "close": "21:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "OK",
+        "expectedLocal": "19:00 America/Chicago",
+        "region": "Oklahoma",
+        "close": "19:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "PA",
+        "expectedLocal": "20:00 America/New_York",
+        "region": "Pennsylvania",
+        "close": "20:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "RI",
+        "expectedLocal": "20:00 America/New_York",
+        "region": "Rhode Island",
+        "close": "20:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "SC",
+        "expectedLocal": "19:00 America/New_York",
+        "region": "South Carolina",
+        "close": "19:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "UT",
+        "expectedLocal": "20:00 America/Denver",
+        "region": "Utah",
+        "close": "20:00",
+        "timezone": "America/Denver",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "VA",
+        "expectedLocal": "19:00 America/New_York",
+        "region": "Virginia",
+        "close": "19:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "WI",
+        "expectedLocal": "20:00 America/Chicago",
+        "region": "Wisconsin",
+        "close": "20:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "WY",
+        "expectedLocal": "19:00 America/Denver",
+        "region": "Wyoming",
+        "close": "19:00",
+        "timezone": "America/Denver",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "VT",
+        "expectedLocal": "19:00 America/New_York",
+        "region": "Vermont",
+        "close": "19:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "WV",
+        "expectedLocal": "19:30 America/New_York",
+        "region": "West Virginia",
+        "close": "19:30",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "AK",
+        "expectedLocal": "20:00 America/Anchorage",
+        "region": "Alaska (Alaska Time (most of state))",
+        "close": "20:00",
+        "timezone": "America/Anchorage",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.akleg.gov/basis/statutes.asp#15.15.080",
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "AK",
+        "expectedLocal": "20:00 America/Adak",
+        "region": "Alaska (Aleutian Islands (west of Umnak))",
+        "close": "20:00",
+        "timezone": "America/Adak",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.akleg.gov/basis/statutes.asp#15.15.080",
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "FL",
+        "expectedLocal": "19:00 America/New_York",
+        "region": "Florida (Most of Florida (Eastern))",
+        "close": "19:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://dos.fl.gov/elections/contacts/frequently-asked-questions/faq-voting/"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "FL",
+        "expectedLocal": "19:00 America/Chicago",
+        "region": "Florida (Panhandle (Central))",
+        "close": "19:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://dos.fl.gov/elections/contacts/frequently-asked-questions/faq-voting/"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "ID",
+        "expectedLocal": "20:00 America/Denver",
+        "region": "Idaho (Most of Idaho (Mountain))",
+        "close": "20:00",
+        "timezone": "America/Denver",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "ID",
+        "expectedLocal": "20:00 America/Los_Angeles",
+        "region": "Idaho (Northern Idaho (Pacific))",
+        "close": "20:00",
+        "timezone": "America/Los_Angeles",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "IN",
+        "expectedLocal": "18:00 America/New_York",
+        "region": "Indiana (Eastern IN (most of state))",
+        "close": "18:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "IN",
+        "expectedLocal": "18:00 America/Chicago",
+        "region": "Indiana (Central IN (northwest/southwest counties))",
+        "close": "18:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "KS",
+        "expectedLocal": "19:00 America/Chicago",
+        "region": "Kansas (Most of Kansas (Central))",
+        "close": "19:00",
+        "timezone": "America/Chicago",
+        "basis": "statutory-range",
+        "sources": [
+          "https://www.kslegislature.gov/b2025_26/laws/025_000_0000_chapter/025_001_0000_article/025_001_0006_section/025_001_0006_k/",
+          "https://sos.ks.gov/elections/voter-information.html"
+        ],
+        "note": "Legal closing window, not a complete county-by-county confirmation. Hamilton, Greeley and Sherman publish 19:00 Mountain closing; Wallace closing hours not verified. Central counties may extend the default 19:00 close to 20:00. Consult the county election officer.",
+        "closeEnd": "20:00"
+      },
+      {
+        "stateAbbr": "KS",
+        "expectedLocal": "19:00 America/Denver",
+        "region": "Kansas (Western Kansas (Mountain))",
+        "close": "18:00",
+        "timezone": "America/Denver",
+        "basis": "statutory-range",
+        "sources": [
+          "https://www.kslegislature.gov/b2025_26/laws/025_000_0000_chapter/025_001_0000_article/025_001_0006_section/025_001_0006_k/",
+          "https://sos.ks.gov/elections/voter-information.html",
+          "https://hamiltoncountyks.org/185/Elections",
+          "https://greeleycountyks.gov/documents/elections/notice-general-election-2026.pdf",
+          "https://www.shermancountyks.gov/election-office"
+        ],
+        "note": "Legal closing window, not a complete county-by-county confirmation. Hamilton, Greeley and Sherman publish 19:00 Mountain closing; Wallace closing hours not verified. Central counties may extend the default 19:00 close to 20:00. Consult the county election officer.",
+        "closeEnd": "19:00"
+      },
+      {
+        "stateAbbr": "KY",
+        "expectedLocal": "18:00 America/New_York",
+        "region": "Kentucky (Eastern KY)",
+        "close": "18:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "KY",
+        "expectedLocal": "18:00 America/Chicago",
+        "region": "Kentucky (Western KY)",
+        "close": "18:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "ND",
+        "expectedLocal": "19:00 America/Chicago",
+        "region": "North Dakota (Central ND (most of state))",
+        "close": "19:00",
+        "timezone": "America/Chicago",
+        "basis": "statutory-range",
+        "sources": [
+          "https://www.sos.nd.gov/sites/www/files/documents/elections/election-laws-2026-cycle.pdf",
+          "https://vip.sos.nd.gov/Precincts.aspx?eid=348"
+        ],
+        "note": "The 2026 election law permits a precinct close from 19:00 through 21:00 local time. 19:00 is not a confirmed closing time for every precinct. Check the official county polling-location list for the applicable precinct.",
+        "closeEnd": "21:00"
+      },
+      {
+        "stateAbbr": "ND",
+        "expectedLocal": "19:00 America/Denver",
+        "region": "North Dakota (Mountain ND (southwestern counties))",
+        "close": "19:00",
+        "timezone": "America/Denver",
+        "basis": "statutory-range",
+        "sources": [
+          "https://www.sos.nd.gov/sites/www/files/documents/elections/election-laws-2026-cycle.pdf",
+          "https://vip.sos.nd.gov/Precincts.aspx?eid=348"
+        ],
+        "note": "The 2026 election law permits a precinct close from 19:00 through 21:00 local time. 19:00 is not a confirmed closing time for every precinct. Check the official county polling-location list for the applicable precinct.",
+        "closeEnd": "21:00"
+      },
+      {
+        "stateAbbr": "NH",
+        "expectedLocal": "19:00 America/New_York",
+        "region": "New Hampshire (e.g. Bow, Deerfield, Hanover and Berlin)",
+        "close": "19:00",
+        "timezone": "America/New_York",
+        "basis": "local-examples",
+        "sources": [
+          "https://www.gencourt.state.nh.us/rsa/html/LXIII/659/659-4.htm",
+          "https://bownh.gov/Calendar.aspx?EID=8245",
+          "https://www.deerfieldnh.gov/543/2026-General-Election-Information",
+          "https://hanovernh.org/359/Voting-Information",
+          "https://www.berlinnh.gov/235/Elections-Voting"
+        ],
+        "note": "Verified local examples, not an exhaustive assignment of towns/wards to hours. Municipalities set their own closing time; state law requires no earlier than 19:00 (small-town exceptions can apply). Use the Secretary of State polling-location lookup for a specific address."
+      },
+      {
+        "stateAbbr": "NH",
+        "expectedLocal": "20:00 America/New_York",
+        "region": "New Hampshire (e.g. Hampton and Windham; towns and cities)",
+        "close": "20:00",
+        "timezone": "America/New_York",
+        "basis": "local-examples",
+        "sources": [
+          "https://www.gencourt.state.nh.us/rsa/html/LXIII/659/659-4.htm",
+          "https://www.hamptonnh.gov/284/Elections",
+          "https://www.windhamnh.gov/226/Voter-Information"
+        ],
+        "note": "Verified local examples, not an exhaustive assignment of towns/wards to hours. Municipalities set their own closing time; state law requires no earlier than 19:00 (small-town exceptions can apply). Use the Secretary of State polling-location lookup for a specific address."
+      },
+      {
+        "stateAbbr": "OR",
+        "expectedLocal": "20:00 America/Denver",
+        "region": "Oregon (Mountain-time areas of Malheur County)",
+        "close": "20:00",
+        "timezone": "America/Denver",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.malheurco.org/county-clerk/election-information/",
+          "https://sos.oregon.gov/voting/Pages/voteinor.aspx"
+        ],
+        "note": "Ballot drop-box/in-person return deadline is 20:00 local time on November 3. Mailed-ballot postmark and receipt rules are separate. Mountain-time areas of Malheur County close an hour before Pacific-time areas in absolute time."
+      },
+      {
+        "stateAbbr": "OR",
+        "expectedLocal": "20:00 America/Los_Angeles",
+        "region": "Oregon (Most of Oregon (Pacific))",
+        "close": "20:00",
+        "timezone": "America/Los_Angeles",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.malheurco.org/county-clerk/election-information/",
+          "https://sos.oregon.gov/voting/Pages/voteinor.aspx"
+        ],
+        "note": "Ballot drop-box/in-person return deadline is 20:00 local time on November 3. Mailed-ballot postmark and receipt rules are separate. Mountain-time areas of Malheur County close an hour before Pacific-time areas in absolute time."
+      },
+      {
+        "stateAbbr": "SD",
+        "expectedLocal": "19:00 America/Chicago",
+        "region": "South Dakota (Most of South Dakota (Central))",
+        "close": "19:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "SD",
+        "expectedLocal": "19:00 America/Denver",
+        "region": "South Dakota (Western South Dakota (Mountain))",
+        "close": "19:00",
+        "timezone": "America/Denver",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "TN",
+        "expectedLocal": "20:00 America/New_York",
+        "region": "Tennessee (Eastern Tennessee)",
+        "close": "20:00",
+        "timezone": "America/New_York",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      },
+      {
+        "stateAbbr": "TN",
+        "expectedLocal": "19:00 America/Chicago",
+        "region": "Tennessee (Middle/Western Tennessee)",
+        "close": "19:00",
+        "timezone": "America/Chicago",
+        "basis": "confirmed",
+        "sources": [
+          "https://www.ncsl.org/elections-and-campaigns/polling-places"
+        ],
+        "note": "Standard scheduled closing hour cross-checked against the NCSL state-law table; checked 2026-10-30. People already in line may vote after this hour. This does not certify results-release policy or postal-ballot deadlines."
+      }
+    ]
+  },
+  "events": [
+    {
+      "country": "Bulgaria",
+      "date": "2026-11-01",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.cik.bg/bg/decisions/425/2026-10-29",
+        "https://www.cik.bg/upload/272336/2.%2BIZBOREN_KODEKS.pdf"
+      ],
+      "note": "Presidential runoff: domestic voting 07:00-20:00 Bulgaria time. Stations with waiting voters can remain open until 21:00; this is a conditional extension, not the standard close. Overseas stations follow their own local-time arrangements.",
+      "closes": [
+        {
+          "region": "Domestic polling stations",
+          "close": "20:00",
+          "timezone": "Europe/Sofia",
+          "sources": [
+            "https://www.cik.bg/bg/decisions/425/2026-10-29",
+            "https://www.cik.bg/upload/272336/2.%2BIZBOREN_KODEKS.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "New Zealand",
+      "date": "2026-11-07",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://elections.nz/media-and-news/2026/voting-starts-on-monday",
+        "https://elections.nz/media-and-news/2026/key-dates-for-2026-general-election",
+        "https://www.mfat.govt.nz/en/media-and-resources/2026-new-zealand-general-election"
+      ],
+      "note": "General election: published voting hours 09:00-19:00 New Zealand daylight time. The overseas ballot deadline is also 19:00 New Zealand time; remote/special voting follows the Electoral Commission instructions.",
+      "closes": [
+        {
+          "region": "Published national closing time (NZDT)",
+          "close": "19:00",
+          "timezone": "Pacific/Auckland",
+          "sources": [
+            "https://elections.nz/media-and-news/2026/voting-starts-on-monday",
+            "https://elections.nz/media-and-news/2026/key-dates-for-2026-general-election",
+            "https://www.mfat.govt.nz/en/media-and-resources/2026-new-zealand-general-election"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Spain",
+      "date": "2026-11-29",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.ine.es/dyngs/CEL/en/index.htm?cid=1699",
+        "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/guia-dudas-elecciones-generales-29n.aspx?mode=Dark",
+        "https://www.interior.gob.es/opencms/va/detalle/articulo/El-Gobierno-aprueba-el-manual-de-funcionamiento-de-las-mesas-electorales-en-la-jornada-del-29-N/"
+      ],
+      "note": "General election: domestic voting 09:00-20:00 local time. The Canary Islands close one hour after mainland Spain in absolute time. Overseas/CERA ballot deadlines and interrupted-poll extensions are separate.",
+      "closes": [
+        {
+          "region": "Mainland, Balearic Islands, Ceuta and Melilla",
+          "close": "20:00",
+          "timezone": "Europe/Madrid",
+          "sources": [
+            "https://www.ine.es/dyngs/CEL/en/index.htm?cid=1699",
+            "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/guia-dudas-elecciones-generales-29n.aspx?mode=Dark",
+            "https://www.interior.gob.es/opencms/va/detalle/articulo/El-Gobierno-aprueba-el-manual-de-funcionamiento-de-las-mesas-electorales-en-la-jornada-del-29-N/"
+          ]
+        },
+        {
+          "region": "Canary Islands",
+          "close": "20:00",
+          "timezone": "Atlantic/Canary",
+          "sources": [
+            "https://www.ine.es/dyngs/CEL/en/index.htm?cid=1699",
+            "https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/Paginas/guia-dudas-elecciones-generales-29n.aspx?mode=Dark",
+            "https://www.interior.gob.es/opencms/va/detalle/articulo/El-Gobierno-aprueba-el-manual-de-funcionamiento-de-las-mesas-electorales-en-la-jornada-del-29-N/"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "South Sudan",
+      "date": "2027-02-11",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.aa.com.tr/en/africa/south-sudan-s-long-awaited-elections-delayed-again-as-nec-sets-feb-11-2027-poll-date/4125040",
+        "https://nec.gov.ss/"
+      ],
+      "note": "The National Elections Commission moved the vote from December 22, 2026 to February 11, 2027 (revised timetable announced November 14, 2026). No polling hours or results protocol has been found; no closing hour has been assumed.",
+      "closes": [],
+      "verifiedOn": "2026-12-07"
+    },
+    {
+      "country": "Serbia",
+      "date": "2026-12-25",
+      "dateStatus": "unconfirmed",
+      "sources": [
+        "https://www.rik.parlament.gov.rs/tekst/sr/78/o-izborima-za-predsednika-republike.php",
+        "https://www.predsednik.rs/predsednik/na-celu-srbije"
+      ],
+      "note": "The map contains December 25 as a placeholder, but an official presidential-election call confirming that date was not found. An election deadline or general statutory voting hours do not confirm this particular date. Retain the election as undated calendar metadata until an official call is verified.",
+      "closes": []
+    },
+    {
+      "country": "United States",
+      "date": "2026-12-12",
+      "dateStatus": "confirmed",
+      "note": "Louisiana December 12 general/runoff and special-primary voting is 07:00-20:00 America/Chicago. SOS schedule rechecked November 9; postal deadlines are separate.",
+      "sources": [
+        "https://www.sos.la.gov/elections-voting/election-dates"
+      ],
+      "closes": [
+        {
+          "region": "Louisiana",
+          "close": "20:00",
+          "timezone": "America/Chicago",
+          "basis": "confirmed",
+          "sources": [
+            "https://www.sos.la.gov/elections-voting/election-dates"
+          ]
+        }
+      ],
+      "verifiedOn": "2026-11-09"
+    }
+  ],
+  "additionalEvents": [
+    {
+      "id": "verified-victoria-2026",
+      "country": "Victoria, Australia",
+      "iso3": "AUS",
+      "flag": "australia.svg",
+      "title": "Victorian State Election",
+      "date": "2026-11-28",
+      "note": "Election-day voting 08:00-18:00 Victoria local time, as published by the Victorian Electoral Commission. Early voting and postal-ballot deadlines are separate.",
+      "sources": [
+        "https://www.vec.vic.gov.au/voting/types-of-elections/state-elections",
+        "https://www.vec.vic.gov.au/voting/2026-state-election/voting-options"
+      ],
+      "closes": [
+        {
+          "region": "Victoria",
+          "close": "18:00",
+          "timezone": "Australia/Melbourne",
+          "sources": [
+            "https://www.vec.vic.gov.au/voting/types-of-elections/state-elections",
+            "https://www.vec.vic.gov.au/voting/2026-state-election/voting-options"
+          ]
+        }
+      ]
+    }
+  ]
+}

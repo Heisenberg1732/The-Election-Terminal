@@ -1,0 +1,7914 @@
+{
+  "0001": {
+    "name": "Østerbro",
+    "storkreds_id": "DK-1",
+    "electorate": 57695,
+    "turnoutPct": 87.43,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 7271,
+        "pct": 14.5
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 6722,
+        "pct": 13.4
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 6516,
+        "pct": 13.0
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 6156,
+        "pct": 12.3
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 5576,
+        "pct": 11.2
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 4897,
+        "pct": 9.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 4897,
+        "pct": 9.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 2974,
+        "pct": 5.9
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 2163,
+        "pct": 4.3
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2083,
+        "pct": 4.2
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 298,
+        "pct": 0.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 241,
+        "pct": 0.5
+      }
+    ],
+    "independentVotes": 193,
+    "validVotes": 49987,
+    "blankVotes": 362,
+    "otherInvalidVotes": 92,
+    "invalidVotes": 454,
+    "totalVotesCast": 50441
+  },
+  "0002": {
+    "name": "Sundbyvester",
+    "storkreds_id": "DK-1",
+    "electorate": 53881,
+    "turnoutPct": 82.55,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 6987,
+        "pct": 15.9
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 6956,
+        "pct": 15.8
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 6136,
+        "pct": 14.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 5082,
+        "pct": 11.6
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3813,
+        "pct": 8.7
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3658,
+        "pct": 8.3
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3439,
+        "pct": 7.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 2852,
+        "pct": 6.5
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2525,
+        "pct": 5.7
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1610,
+        "pct": 3.7
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 374,
+        "pct": 0.9
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 331,
+        "pct": 0.8
+      }
+    ],
+    "independentVotes": 189,
+    "validVotes": 43952,
+    "blankVotes": 409,
+    "otherInvalidVotes": 119,
+    "invalidVotes": 528,
+    "totalVotesCast": 44480
+  },
+  "0003": {
+    "name": "Indre By",
+    "storkreds_id": "DK-1",
+    "electorate": 42382,
+    "turnoutPct": 85.54,
+    "parties": [
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 5446,
+        "pct": 15.1
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 4838,
+        "pct": 13.4
+      },
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 4504,
+        "pct": 12.5
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3876,
+        "pct": 10.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3795,
+        "pct": 10.5
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3789,
+        "pct": 10.5
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3729,
+        "pct": 10.4
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 2648,
+        "pct": 7.4
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1647,
+        "pct": 4.6
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 1213,
+        "pct": 3.4
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 194,
+        "pct": 0.5
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 153,
+        "pct": 0.4
+      }
+    ],
+    "independentVotes": 147,
+    "validVotes": 35979,
+    "blankVotes": 196,
+    "otherInvalidVotes": 80,
+    "invalidVotes": 276,
+    "totalVotesCast": 36255
+  },
+  "0004": {
+    "name": "Sundbyøster",
+    "storkreds_id": "DK-1",
+    "electorate": 43001,
+    "turnoutPct": 84.25,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 6021,
+        "pct": 16.8
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 5344,
+        "pct": 14.9
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5206,
+        "pct": 14.6
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 4057,
+        "pct": 11.3
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3007,
+        "pct": 8.4
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2793,
+        "pct": 7.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2776,
+        "pct": 7.8
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2288,
+        "pct": 6.4
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 2244,
+        "pct": 6.3
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1211,
+        "pct": 3.4
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 358,
+        "pct": 1.0
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 283,
+        "pct": 0.8
+      }
+    ],
+    "independentVotes": 177,
+    "validVotes": 35765,
+    "blankVotes": 378,
+    "otherInvalidVotes": 86,
+    "invalidVotes": 464,
+    "totalVotesCast": 36229
+  },
+  "0005": {
+    "name": "Nørrebro",
+    "storkreds_id": "DK-1",
+    "electorate": 54713,
+    "turnoutPct": 85.48,
+    "parties": [
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 13389,
+        "pct": 28.9
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 6612,
+        "pct": 14.3
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 6610,
+        "pct": 14.3
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 4720,
+        "pct": 10.2
+      },
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 4680,
+        "pct": 10.1
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2617,
+        "pct": 5.7
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2586,
+        "pct": 5.6
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2282,
+        "pct": 4.9
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 1277,
+        "pct": 2.8
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 934,
+        "pct": 2.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 196,
+        "pct": 0.4
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 151,
+        "pct": 0.3
+      }
+    ],
+    "independentVotes": 257,
+    "validVotes": 46311,
+    "blankVotes": 377,
+    "otherInvalidVotes": 83,
+    "invalidVotes": 460,
+    "totalVotesCast": 46771
+  },
+  "0006": {
+    "name": "Bispebjerg",
+    "storkreds_id": "DK-1",
+    "electorate": 36283,
+    "turnoutPct": 79.68,
+    "parties": [
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 7606,
+        "pct": 26.6
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 4272,
+        "pct": 15.0
+      },
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 3759,
+        "pct": 13.2
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 3167,
+        "pct": 11.1
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 2601,
+        "pct": 9.1
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1539,
+        "pct": 5.4
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 1530,
+        "pct": 5.4
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1485,
+        "pct": 5.2
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 1420,
+        "pct": 5.0
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 570,
+        "pct": 2.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 248,
+        "pct": 0.9
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 209,
+        "pct": 0.7
+      }
+    ],
+    "independentVotes": 148,
+    "validVotes": 28554,
+    "blankVotes": 271,
+    "otherInvalidVotes": 84,
+    "invalidVotes": 355,
+    "totalVotesCast": 28909
+  },
+  "0007": {
+    "name": "Brønshøj",
+    "storkreds_id": "DK-1",
+    "electorate": 55076,
+    "turnoutPct": 82.28,
+    "parties": [
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 7776,
+        "pct": 17.4
+      },
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 7717,
+        "pct": 17.2
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 7196,
+        "pct": 16.1
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 4950,
+        "pct": 11.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3461,
+        "pct": 7.7
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3154,
+        "pct": 7.0
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 2796,
+        "pct": 6.2
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2777,
+        "pct": 6.2
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2698,
+        "pct": 6.0
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1373,
+        "pct": 3.1
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 355,
+        "pct": 0.8
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 342,
+        "pct": 0.8
+      }
+    ],
+    "independentVotes": 208,
+    "validVotes": 44803,
+    "blankVotes": 401,
+    "otherInvalidVotes": 114,
+    "invalidVotes": 515,
+    "totalVotesCast": 45318
+  },
+  "0008": {
+    "name": "Valby",
+    "storkreds_id": "DK-1",
+    "electorate": 41925,
+    "turnoutPct": 83.08,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 5517,
+        "pct": 16.0
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 5300,
+        "pct": 15.4
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5129,
+        "pct": 14.9
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 3927,
+        "pct": 11.4
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2933,
+        "pct": 8.5
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2858,
+        "pct": 8.3
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2574,
+        "pct": 7.5
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2216,
+        "pct": 6.4
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 2076,
+        "pct": 6.0
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1160,
+        "pct": 3.4
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 301,
+        "pct": 0.9
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 278,
+        "pct": 0.8
+      }
+    ],
+    "independentVotes": 129,
+    "validVotes": 34398,
+    "blankVotes": 361,
+    "otherInvalidVotes": 73,
+    "invalidVotes": 434,
+    "totalVotesCast": 34832
+  },
+  "0009": {
+    "name": "Vesterbro",
+    "storkreds_id": "DK-1",
+    "electorate": 53884,
+    "turnoutPct": 85.98,
+    "parties": [
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 8579,
+        "pct": 18.7
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 6434,
+        "pct": 14.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 6338,
+        "pct": 13.8
+      },
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 5519,
+        "pct": 12.0
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 4080,
+        "pct": 8.9
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3745,
+        "pct": 8.2
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3657,
+        "pct": 8.0
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 3525,
+        "pct": 7.7
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 1768,
+        "pct": 3.8
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1517,
+        "pct": 3.3
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 289,
+        "pct": 0.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 239,
+        "pct": 0.5
+      }
+    ],
+    "independentVotes": 244,
+    "validVotes": 45934,
+    "blankVotes": 308,
+    "otherInvalidVotes": 90,
+    "invalidVotes": 398,
+    "totalVotesCast": 46332
+  },
+  "0010": {
+    "name": "Falkoner",
+    "storkreds_id": "DK-1",
+    "electorate": 38659,
+    "turnoutPct": 89.43,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 5140,
+        "pct": 15.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 4870,
+        "pct": 14.2
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 4430,
+        "pct": 12.9
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 4395,
+        "pct": 12.8
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3841,
+        "pct": 11.2
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3416,
+        "pct": 10.0
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2988,
+        "pct": 8.7
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1859,
+        "pct": 5.4
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1677,
+        "pct": 4.9
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 1219,
+        "pct": 3.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 178,
+        "pct": 0.5
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 161,
+        "pct": 0.5
+      }
+    ],
+    "independentVotes": 115,
+    "validVotes": 34289,
+    "blankVotes": 234,
+    "otherInvalidVotes": 51,
+    "invalidVotes": 285,
+    "totalVotesCast": 34574
+  },
+  "0011": {
+    "name": "Slots",
+    "storkreds_id": "DK-1",
+    "electorate": 37209,
+    "turnoutPct": 85.57,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 5350,
+        "pct": 17.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 4156,
+        "pct": 13.2
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 3967,
+        "pct": 12.6
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3592,
+        "pct": 11.4
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 3586,
+        "pct": 11.4
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2805,
+        "pct": 8.9
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2683,
+        "pct": 8.5
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 1696,
+        "pct": 5.4
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1570,
+        "pct": 5.0
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1545,
+        "pct": 4.9
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 216,
+        "pct": 0.7
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 213,
+        "pct": 0.7
+      }
+    ],
+    "independentVotes": 135,
+    "validVotes": 31514,
+    "blankVotes": 242,
+    "otherInvalidVotes": 82,
+    "invalidVotes": 324,
+    "totalVotesCast": 31838
+  },
+  "0012": {
+    "name": "Tårnby",
+    "storkreds_id": "DK-1",
+    "electorate": 41022,
+    "turnoutPct": 84.59,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 8833,
+        "pct": 25.8
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 4801,
+        "pct": 14.0
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3661,
+        "pct": 10.7
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3520,
+        "pct": 10.3
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3361,
+        "pct": 9.8
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2901,
+        "pct": 8.5
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1953,
+        "pct": 5.7
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1621,
+        "pct": 4.7
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1543,
+        "pct": 4.5
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 787,
+        "pct": 2.3
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 690,
+        "pct": 2.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 530,
+        "pct": 1.5
+      }
+    ],
+    "independentVotes": 72,
+    "validVotes": 34273,
+    "blankVotes": 336,
+    "otherInvalidVotes": 92,
+    "invalidVotes": 428,
+    "totalVotesCast": 34701
+  },
+  "0013": {
+    "name": "Gentofte",
+    "storkreds_id": "DK-2",
+    "electorate": 51327,
+    "turnoutPct": 89.4,
+    "parties": [
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 9119,
+        "pct": 20.0
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 6168,
+        "pct": 13.5
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 5987,
+        "pct": 13.1
+      },
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 5073,
+        "pct": 11.1
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 5067,
+        "pct": 11.1
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 4482,
+        "pct": 9.8
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3053,
+        "pct": 6.7
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2507,
+        "pct": 5.5
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1940,
+        "pct": 4.3
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1473,
+        "pct": 3.2
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 359,
+        "pct": 0.8
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 327,
+        "pct": 0.7
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 45555,
+    "blankVotes": 248,
+    "otherInvalidVotes": 81,
+    "invalidVotes": 329,
+    "totalVotesCast": 45884
+  },
+  "0014": {
+    "name": "Lyngby",
+    "storkreds_id": "DK-2",
+    "electorate": 39538,
+    "turnoutPct": 87.84,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 5430,
+        "pct": 15.8
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 5357,
+        "pct": 15.6
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 4135,
+        "pct": 12.0
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 4105,
+        "pct": 11.9
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 4102,
+        "pct": 11.9
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3217,
+        "pct": 9.4
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 2309,
+        "pct": 6.7
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2225,
+        "pct": 6.5
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1823,
+        "pct": 5.3
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1132,
+        "pct": 3.3
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 285,
+        "pct": 0.8
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 261,
+        "pct": 0.8
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 34381,
+    "blankVotes": 266,
+    "otherInvalidVotes": 83,
+    "invalidVotes": 349,
+    "totalVotesCast": 34730
+  },
+  "0015": {
+    "name": "Gladsaxe",
+    "storkreds_id": "DK-2",
+    "electorate": 45500,
+    "turnoutPct": 83.26,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 8232,
+        "pct": 22.0
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5567,
+        "pct": 14.9
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 3784,
+        "pct": 10.1
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3459,
+        "pct": 9.2
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 3405,
+        "pct": 9.1
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3245,
+        "pct": 8.7
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2795,
+        "pct": 7.5
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2645,
+        "pct": 7.1
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 2049,
+        "pct": 5.5
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1190,
+        "pct": 3.2
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 548,
+        "pct": 1.5
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 482,
+        "pct": 1.3
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 37401,
+    "blankVotes": 362,
+    "otherInvalidVotes": 122,
+    "invalidVotes": 484,
+    "totalVotesCast": 37885
+  },
+  "0016": {
+    "name": "Rødovre",
+    "storkreds_id": "DK-2",
+    "electorate": 49840,
+    "turnoutPct": 81.03,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 10516,
+        "pct": 26.4
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5305,
+        "pct": 13.3
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 4818,
+        "pct": 12.1
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 3626,
+        "pct": 9.1
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3084,
+        "pct": 7.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3026,
+        "pct": 7.6
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2788,
+        "pct": 7.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 2599,
+        "pct": 6.5
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1651,
+        "pct": 4.1
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 941,
+        "pct": 2.4
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 750,
+        "pct": 1.9
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 685,
+        "pct": 1.7
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 39789,
+    "blankVotes": 463,
+    "otherInvalidVotes": 133,
+    "invalidVotes": 596,
+    "totalVotesCast": 40385
+  },
+  "0017": {
+    "name": "Hvidovre",
+    "storkreds_id": "DK-2",
+    "electorate": 36117,
+    "turnoutPct": 81.8,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 7441,
+        "pct": 25.5
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 4295,
+        "pct": 14.7
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3833,
+        "pct": 13.1
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2364,
+        "pct": 8.1
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2224,
+        "pct": 7.6
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2116,
+        "pct": 7.3
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2056,
+        "pct": 7.1
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1950,
+        "pct": 6.7
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1087,
+        "pct": 3.7
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 716,
+        "pct": 2.5
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 581,
+        "pct": 2.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 492,
+        "pct": 1.7
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 29155,
+    "blankVotes": 326,
+    "otherInvalidVotes": 63,
+    "invalidVotes": 389,
+    "totalVotesCast": 29544
+  },
+  "0018": {
+    "name": "Brøndby",
+    "storkreds_id": "DK-2",
+    "electorate": 48817,
+    "turnoutPct": 76.7,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 9114,
+        "pct": 24.7
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 5453,
+        "pct": 14.8
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 4007,
+        "pct": 10.9
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3824,
+        "pct": 10.4
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2882,
+        "pct": 7.8
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 2848,
+        "pct": 7.7
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2569,
+        "pct": 7.0
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2467,
+        "pct": 6.7
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1505,
+        "pct": 4.1
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 952,
+        "pct": 2.6
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 662,
+        "pct": 1.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 639,
+        "pct": 1.7
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 36922,
+    "blankVotes": 369,
+    "otherInvalidVotes": 150,
+    "invalidVotes": 519,
+    "totalVotesCast": 37441
+  },
+  "0019": {
+    "name": "Taastrup",
+    "storkreds_id": "DK-2",
+    "electorate": 53500,
+    "turnoutPct": 78.68,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 9781,
+        "pct": 23.6
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 5543,
+        "pct": 13.4
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5295,
+        "pct": 12.8
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 4224,
+        "pct": 10.2
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3317,
+        "pct": 8.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 3261,
+        "pct": 7.9
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2914,
+        "pct": 7.0
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2885,
+        "pct": 7.0
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1608,
+        "pct": 3.9
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1025,
+        "pct": 2.5
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 829,
+        "pct": 2.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 768,
+        "pct": 1.9
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 41450,
+    "blankVotes": 501,
+    "otherInvalidVotes": 145,
+    "invalidVotes": 646,
+    "totalVotesCast": 42096
+  },
+  "0020": {
+    "name": "Ballerup",
+    "storkreds_id": "DK-2",
+    "electorate": 52282,
+    "turnoutPct": 81.2,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 11441,
+        "pct": 27.4
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 5731,
+        "pct": 13.7
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5232,
+        "pct": 12.5
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3266,
+        "pct": 7.8
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3068,
+        "pct": 7.3
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2978,
+        "pct": 7.1
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2879,
+        "pct": 6.9
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 2678,
+        "pct": 6.4
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 2014,
+        "pct": 4.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 930,
+        "pct": 2.2
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 803,
+        "pct": 1.9
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 787,
+        "pct": 1.9
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 41807,
+    "blankVotes": 510,
+    "otherInvalidVotes": 138,
+    "invalidVotes": 648,
+    "totalVotesCast": 42455
+  },
+  "0021": {
+    "name": "Helsingør",
+    "storkreds_id": "DK-3",
+    "electorate": 47576,
+    "turnoutPct": 83.2,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 8500,
+        "pct": 21.7
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5106,
+        "pct": 13.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 4264,
+        "pct": 10.9
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3892,
+        "pct": 9.9
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3828,
+        "pct": 9.8
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3595,
+        "pct": 9.2
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 2657,
+        "pct": 6.8
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2339,
+        "pct": 6.0
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 2248,
+        "pct": 5.7
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1158,
+        "pct": 3.0
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 940,
+        "pct": 2.4
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 612,
+        "pct": 1.6
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 39139,
+    "blankVotes": 328,
+    "otherInvalidVotes": 117,
+    "invalidVotes": 445,
+    "totalVotesCast": 39584
+  },
+  "0022": {
+    "name": "Fredensborg",
+    "storkreds_id": "DK-3",
+    "electorate": 47461,
+    "turnoutPct": 86.78,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 6349,
+        "pct": 15.5
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 5872,
+        "pct": 14.4
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 5212,
+        "pct": 12.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 4900,
+        "pct": 12.0
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4265,
+        "pct": 10.4
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3846,
+        "pct": 9.4
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 3410,
+        "pct": 8.3
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3393,
+        "pct": 8.3
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1516,
+        "pct": 3.7
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 938,
+        "pct": 2.3
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 621,
+        "pct": 1.5
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 536,
+        "pct": 1.3
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 40858,
+    "blankVotes": 245,
+    "otherInvalidVotes": 84,
+    "invalidVotes": 329,
+    "totalVotesCast": 41187
+  },
+  "0023": {
+    "name": "Hillerød",
+    "storkreds_id": "DK-3",
+    "electorate": 71205,
+    "turnoutPct": 85.36,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 11636,
+        "pct": 19.4
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 7641,
+        "pct": 12.7
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 6833,
+        "pct": 11.4
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 6600,
+        "pct": 11.0
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 6266,
+        "pct": 10.4
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 5565,
+        "pct": 9.3
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4612,
+        "pct": 7.7
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 3495,
+        "pct": 5.8
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2719,
+        "pct": 4.5
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1943,
+        "pct": 3.2
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1500,
+        "pct": 2.5
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1243,
+        "pct": 2.1
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 60053,
+    "blankVotes": 594,
+    "otherInvalidVotes": 135,
+    "invalidVotes": 729,
+    "totalVotesCast": 60782
+  },
+  "0024": {
+    "name": "Frederikssund",
+    "storkreds_id": "DK-3",
+    "electorate": 59908,
+    "turnoutPct": 83.24,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 11478,
+        "pct": 23.3
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 7118,
+        "pct": 14.5
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 6536,
+        "pct": 13.3
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 4658,
+        "pct": 9.5
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3906,
+        "pct": 7.9
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3698,
+        "pct": 7.5
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3538,
+        "pct": 7.2
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2286,
+        "pct": 4.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1976,
+        "pct": 4.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1648,
+        "pct": 3.3
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1210,
+        "pct": 2.5
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1146,
+        "pct": 2.3
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 49198,
+    "blankVotes": 512,
+    "otherInvalidVotes": 156,
+    "invalidVotes": 668,
+    "totalVotesCast": 49866
+  },
+  "0025": {
+    "name": "Egedal",
+    "storkreds_id": "DK-3",
+    "electorate": 61561,
+    "turnoutPct": 88.39,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 11045,
+        "pct": 20.5
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 6988,
+        "pct": 13.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 6287,
+        "pct": 11.7
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 5380,
+        "pct": 10.0
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 5075,
+        "pct": 9.4
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 4602,
+        "pct": 8.6
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4513,
+        "pct": 8.4
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 4374,
+        "pct": 8.1
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2656,
+        "pct": 4.9
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1135,
+        "pct": 2.1
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 985,
+        "pct": 1.8
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 774,
+        "pct": 1.4
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 53814,
+    "blankVotes": 475,
+    "otherInvalidVotes": 123,
+    "invalidVotes": 598,
+    "totalVotesCast": 54412
+  },
+  "0026": {
+    "name": "Rudersdal",
+    "storkreds_id": "DK-3",
+    "electorate": 58939,
+    "turnoutPct": 89.62,
+    "parties": [
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 8670,
+        "pct": 16.6
+      },
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 6952,
+        "pct": 13.3
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 6355,
+        "pct": 12.1
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 6209,
+        "pct": 11.9
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 5962,
+        "pct": 11.4
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 5854,
+        "pct": 11.2
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5117,
+        "pct": 9.8
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3018,
+        "pct": 5.8
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2094,
+        "pct": 4.0
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1120,
+        "pct": 2.1
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 526,
+        "pct": 1.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 467,
+        "pct": 0.9
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 52344,
+    "blankVotes": 354,
+    "otherInvalidVotes": 124,
+    "invalidVotes": 478,
+    "totalVotesCast": 52822
+  },
+  "0027": {
+    "name": "Rønne",
+    "storkreds_id": "DK-4",
+    "electorate": 15167,
+    "turnoutPct": 79.82,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 3990,
+        "pct": 33.5
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1963,
+        "pct": 16.5
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 1395,
+        "pct": 11.7
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 1293,
+        "pct": 10.9
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 662,
+        "pct": 5.6
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 586,
+        "pct": 4.9
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 559,
+        "pct": 4.7
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 453,
+        "pct": 3.8
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 452,
+        "pct": 3.8
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 215,
+        "pct": 1.8
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 178,
+        "pct": 1.5
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 159,
+        "pct": 1.3
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 11905,
+    "blankVotes": 152,
+    "otherInvalidVotes": 50,
+    "invalidVotes": 202,
+    "totalVotesCast": 12107
+  },
+  "0028": {
+    "name": "Aakirkeby",
+    "storkreds_id": "DK-4",
+    "electorate": 14709,
+    "turnoutPct": 81.62,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 3256,
+        "pct": 27.5
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 2204,
+        "pct": 18.6
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 1369,
+        "pct": 11.6
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 1208,
+        "pct": 10.2
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 763,
+        "pct": 6.5
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 714,
+        "pct": 6.0
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 614,
+        "pct": 5.2
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 548,
+        "pct": 4.6
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 422,
+        "pct": 3.6
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 279,
+        "pct": 2.4
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 239,
+        "pct": 2.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 206,
+        "pct": 1.7
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 11822,
+    "blankVotes": 130,
+    "otherInvalidVotes": 53,
+    "invalidVotes": 183,
+    "totalVotesCast": 12005
+  },
+  "0029": {
+    "name": "Lolland",
+    "storkreds_id": "DK-5",
+    "electorate": 29652,
+    "turnoutPct": 76.94,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 6787,
+        "pct": 30.2
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3473,
+        "pct": 15.4
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3000,
+        "pct": 13.3
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2255,
+        "pct": 10.0
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 1612,
+        "pct": 7.2
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1231,
+        "pct": 5.5
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 1131,
+        "pct": 5.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 885,
+        "pct": 3.9
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 822,
+        "pct": 3.7
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 696,
+        "pct": 3.1
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 344,
+        "pct": 1.5
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 260,
+        "pct": 1.2
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 22496,
+    "blankVotes": 239,
+    "otherInvalidVotes": 79,
+    "invalidVotes": 318,
+    "totalVotesCast": 22814
+  },
+  "0030": {
+    "name": "Guldborgsund",
+    "storkreds_id": "DK-5",
+    "electorate": 45798,
+    "turnoutPct": 80.85,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 9933,
+        "pct": 27.2
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 5323,
+        "pct": 14.6
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 4319,
+        "pct": 11.8
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 2898,
+        "pct": 7.9
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2886,
+        "pct": 7.9
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2688,
+        "pct": 7.4
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2552,
+        "pct": 7.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2048,
+        "pct": 5.6
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1291,
+        "pct": 3.5
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1233,
+        "pct": 3.4
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 705,
+        "pct": 1.9
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 599,
+        "pct": 1.6
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 36475,
+    "blankVotes": 437,
+    "otherInvalidVotes": 115,
+    "invalidVotes": 552,
+    "totalVotesCast": 37027
+  },
+  "0031": {
+    "name": "Vordingborg",
+    "storkreds_id": "DK-5",
+    "electorate": 34943,
+    "turnoutPct": 82.41,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 6944,
+        "pct": 24.4
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3805,
+        "pct": 13.4
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3707,
+        "pct": 13.0
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2751,
+        "pct": 9.7
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2197,
+        "pct": 7.7
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 2190,
+        "pct": 7.7
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1700,
+        "pct": 6.0
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1416,
+        "pct": 5.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1192,
+        "pct": 4.2
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 983,
+        "pct": 3.5
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 777,
+        "pct": 2.7
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 765,
+        "pct": 2.7
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 28427,
+    "blankVotes": 305,
+    "otherInvalidVotes": 63,
+    "invalidVotes": 368,
+    "totalVotesCast": 28795
+  },
+  "0032": {
+    "name": "Næstved",
+    "storkreds_id": "DK-5",
+    "electorate": 64228,
+    "turnoutPct": 82.43,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 13086,
+        "pct": 25.0
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 7566,
+        "pct": 14.5
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 6124,
+        "pct": 11.7
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 5326,
+        "pct": 10.2
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 4433,
+        "pct": 8.5
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3991,
+        "pct": 7.6
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3195,
+        "pct": 6.1
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2697,
+        "pct": 5.2
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1943,
+        "pct": 3.7
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1587,
+        "pct": 3.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1472,
+        "pct": 2.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 837,
+        "pct": 1.6
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 52257,
+    "blankVotes": 551,
+    "otherInvalidVotes": 138,
+    "invalidVotes": 689,
+    "totalVotesCast": 52946
+  },
+  "0033": {
+    "name": "Faxe",
+    "storkreds_id": "DK-5",
+    "electorate": 46452,
+    "turnoutPct": 83.79,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 8343,
+        "pct": 21.7
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 6867,
+        "pct": 17.9
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 4414,
+        "pct": 11.5
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3742,
+        "pct": 9.7
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3292,
+        "pct": 8.6
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3223,
+        "pct": 8.4
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2241,
+        "pct": 5.8
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2082,
+        "pct": 5.4
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1309,
+        "pct": 3.4
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1237,
+        "pct": 3.2
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 953,
+        "pct": 2.5
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 712,
+        "pct": 1.9
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 38415,
+    "blankVotes": 411,
+    "otherInvalidVotes": 96,
+    "invalidVotes": 507,
+    "totalVotesCast": 38922
+  },
+  "0034": {
+    "name": "Køge",
+    "storkreds_id": "DK-5",
+    "electorate": 67707,
+    "turnoutPct": 85.32,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 11042,
+        "pct": 19.3
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 8662,
+        "pct": 15.2
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 7568,
+        "pct": 13.3
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 5741,
+        "pct": 10.1
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 5429,
+        "pct": 9.5
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 5283,
+        "pct": 9.3
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3925,
+        "pct": 6.9
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2461,
+        "pct": 4.3
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 2324,
+        "pct": 4.1
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2210,
+        "pct": 3.9
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1233,
+        "pct": 2.2
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1211,
+        "pct": 2.1
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 57089,
+    "blankVotes": 564,
+    "otherInvalidVotes": 113,
+    "invalidVotes": 677,
+    "totalVotesCast": 57766
+  },
+  "0035": {
+    "name": "Greve",
+    "storkreds_id": "DK-5",
+    "electorate": 54721,
+    "turnoutPct": 85.15,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 8974,
+        "pct": 19.5
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 6598,
+        "pct": 14.3
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 5632,
+        "pct": 12.2
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 5456,
+        "pct": 11.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 5208,
+        "pct": 11.3
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 4662,
+        "pct": 10.1
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3345,
+        "pct": 7.3
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1834,
+        "pct": 4.0
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1734,
+        "pct": 3.8
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1268,
+        "pct": 2.8
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 823,
+        "pct": 1.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 551,
+        "pct": 1.2
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 46085,
+    "blankVotes": 368,
+    "otherInvalidVotes": 144,
+    "invalidVotes": 512,
+    "totalVotesCast": 46597
+  },
+  "0036": {
+    "name": "Roskilde",
+    "storkreds_id": "DK-5",
+    "electorate": 68082,
+    "turnoutPct": 86.52,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 11419,
+        "pct": 19.6
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 9201,
+        "pct": 15.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 6227,
+        "pct": 10.7
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 5614,
+        "pct": 9.6
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 5444,
+        "pct": 9.3
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 5397,
+        "pct": 9.3
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4150,
+        "pct": 7.1
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 3677,
+        "pct": 6.3
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 3530,
+        "pct": 6.1
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1537,
+        "pct": 2.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1228,
+        "pct": 2.1
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 874,
+        "pct": 1.5
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 58298,
+    "blankVotes": 482,
+    "otherInvalidVotes": 126,
+    "invalidVotes": 608,
+    "totalVotesCast": 58906
+  },
+  "0037": {
+    "name": "Holbæk",
+    "storkreds_id": "DK-5",
+    "electorate": 55837,
+    "turnoutPct": 83.21,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 11097,
+        "pct": 24.2
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 6274,
+        "pct": 13.7
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 6026,
+        "pct": 13.2
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 4085,
+        "pct": 8.9
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3972,
+        "pct": 8.7
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3748,
+        "pct": 8.2
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2390,
+        "pct": 5.2
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2177,
+        "pct": 4.8
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2121,
+        "pct": 4.6
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1659,
+        "pct": 3.6
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1301,
+        "pct": 2.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 934,
+        "pct": 2.0
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 45784,
+    "blankVotes": 563,
+    "otherInvalidVotes": 115,
+    "invalidVotes": 678,
+    "totalVotesCast": 46462
+  },
+  "0038": {
+    "name": "Kalundborg",
+    "storkreds_id": "DK-5",
+    "electorate": 62188,
+    "turnoutPct": 81.15,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 11687,
+        "pct": 23.5
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 8426,
+        "pct": 16.9
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5982,
+        "pct": 12.0
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4260,
+        "pct": 8.6
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3862,
+        "pct": 7.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3779,
+        "pct": 7.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3718,
+        "pct": 7.5
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1920,
+        "pct": 3.9
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1907,
+        "pct": 3.8
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1857,
+        "pct": 3.7
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1327,
+        "pct": 2.7
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1015,
+        "pct": 2.0
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 49740,
+    "blankVotes": 607,
+    "otherInvalidVotes": 121,
+    "invalidVotes": 728,
+    "totalVotesCast": 50468
+  },
+  "0039": {
+    "name": "Ringsted",
+    "storkreds_id": "DK-5",
+    "electorate": 48652,
+    "turnoutPct": 83.46,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 8521,
+        "pct": 21.3
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 5666,
+        "pct": 14.2
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5081,
+        "pct": 12.7
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3522,
+        "pct": 8.8
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3482,
+        "pct": 8.7
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3405,
+        "pct": 8.5
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2835,
+        "pct": 7.1
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2078,
+        "pct": 5.2
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1984,
+        "pct": 5.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1415,
+        "pct": 3.5
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1138,
+        "pct": 2.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 879,
+        "pct": 2.2
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 40006,
+    "blankVotes": 506,
+    "otherInvalidVotes": 94,
+    "invalidVotes": 600,
+    "totalVotesCast": 40606
+  },
+  "0040": {
+    "name": "Slagelse",
+    "storkreds_id": "DK-5",
+    "electorate": 60670,
+    "turnoutPct": 79.46,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 11697,
+        "pct": 24.6
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 7956,
+        "pct": 16.7
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5210,
+        "pct": 11.0
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 4201,
+        "pct": 8.8
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4161,
+        "pct": 8.8
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 4105,
+        "pct": 8.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2767,
+        "pct": 5.8
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2247,
+        "pct": 4.7
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1864,
+        "pct": 3.9
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1452,
+        "pct": 3.1
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1173,
+        "pct": 2.5
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 689,
+        "pct": 1.4
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 47522,
+    "blankVotes": 557,
+    "otherInvalidVotes": 127,
+    "invalidVotes": 684,
+    "totalVotesCast": 48206
+  },
+  "0041": {
+    "name": "Odense Øst",
+    "storkreds_id": "DK-6",
+    "electorate": 52387,
+    "turnoutPct": 78.96,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 9618,
+        "pct": 23.7
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 6185,
+        "pct": 15.2
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 4940,
+        "pct": 12.2
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3351,
+        "pct": 8.3
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3209,
+        "pct": 7.9
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 2863,
+        "pct": 7.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 2669,
+        "pct": 6.6
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2633,
+        "pct": 6.5
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2587,
+        "pct": 6.4
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1113,
+        "pct": 2.7
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 871,
+        "pct": 2.1
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 576,
+        "pct": 1.4
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 40615,
+    "blankVotes": 631,
+    "otherInvalidVotes": 121,
+    "invalidVotes": 752,
+    "totalVotesCast": 41367
+  },
+  "0042": {
+    "name": "Odense Vest",
+    "storkreds_id": "DK-6",
+    "electorate": 49175,
+    "turnoutPct": 83.13,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 10409,
+        "pct": 25.9
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5569,
+        "pct": 13.9
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3644,
+        "pct": 9.1
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3577,
+        "pct": 8.9
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3350,
+        "pct": 8.3
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3005,
+        "pct": 7.5
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2954,
+        "pct": 7.4
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2710,
+        "pct": 6.7
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 2210,
+        "pct": 5.5
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1202,
+        "pct": 3.0
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 872,
+        "pct": 2.2
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 671,
+        "pct": 1.7
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 40173,
+    "blankVotes": 576,
+    "otherInvalidVotes": 128,
+    "invalidVotes": 704,
+    "totalVotesCast": 40877
+  },
+  "0043": {
+    "name": "Odense Syd",
+    "storkreds_id": "DK-6",
+    "electorate": 54537,
+    "turnoutPct": 85.62,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 10733,
+        "pct": 23.3
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5891,
+        "pct": 12.8
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4688,
+        "pct": 10.2
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 4449,
+        "pct": 9.7
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 4386,
+        "pct": 9.5
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 4340,
+        "pct": 9.4
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3218,
+        "pct": 7.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 2979,
+        "pct": 6.5
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2770,
+        "pct": 6.0
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1030,
+        "pct": 2.2
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 935,
+        "pct": 2.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 586,
+        "pct": 1.3
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 46005,
+    "blankVotes": 574,
+    "otherInvalidVotes": 117,
+    "invalidVotes": 691,
+    "totalVotesCast": 46696
+  },
+  "0044": {
+    "name": "Assens",
+    "storkreds_id": "DK-6",
+    "electorate": 30230,
+    "turnoutPct": 84.44,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 6759,
+        "pct": 26.9
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3180,
+        "pct": 12.7
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2753,
+        "pct": 11.0
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2494,
+        "pct": 9.9
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2163,
+        "pct": 8.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1866,
+        "pct": 7.4
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1678,
+        "pct": 6.7
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1327,
+        "pct": 5.3
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 891,
+        "pct": 3.5
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 838,
+        "pct": 3.3
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 705,
+        "pct": 2.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 461,
+        "pct": 1.8
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 25115,
+    "blankVotes": 348,
+    "otherInvalidVotes": 64,
+    "invalidVotes": 412,
+    "totalVotesCast": 25527
+  },
+  "0045": {
+    "name": "Middelfart",
+    "storkreds_id": "DK-6",
+    "electorate": 52517,
+    "turnoutPct": 85.08,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 11316,
+        "pct": 25.7
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 5840,
+        "pct": 13.3
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 4524,
+        "pct": 10.3
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 4073,
+        "pct": 9.2
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3875,
+        "pct": 8.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3495,
+        "pct": 7.9
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3495,
+        "pct": 7.9
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2743,
+        "pct": 6.2
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1420,
+        "pct": 3.2
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1307,
+        "pct": 3.0
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1221,
+        "pct": 2.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 764,
+        "pct": 1.7
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 44073,
+    "blankVotes": 495,
+    "otherInvalidVotes": 115,
+    "invalidVotes": 610,
+    "totalVotesCast": 44683
+  },
+  "0046": {
+    "name": "Nyborg",
+    "storkreds_id": "DK-6",
+    "electorate": 43105,
+    "turnoutPct": 84.39,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 9689,
+        "pct": 27.0
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 4396,
+        "pct": 12.3
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3573,
+        "pct": 10.0
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3427,
+        "pct": 9.6
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3129,
+        "pct": 8.7
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2950,
+        "pct": 8.2
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2604,
+        "pct": 7.3
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1957,
+        "pct": 5.5
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1467,
+        "pct": 4.1
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1044,
+        "pct": 2.9
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1021,
+        "pct": 2.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 594,
+        "pct": 1.7
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 35851,
+    "blankVotes": 419,
+    "otherInvalidVotes": 105,
+    "invalidVotes": 524,
+    "totalVotesCast": 36375
+  },
+  "0047": {
+    "name": "Svendborg",
+    "storkreds_id": "DK-6",
+    "electorate": 55182,
+    "turnoutPct": 84.11,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 13618,
+        "pct": 29.7
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5463,
+        "pct": 11.9
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4112,
+        "pct": 9.0
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 3618,
+        "pct": 7.9
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3600,
+        "pct": 7.9
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3314,
+        "pct": 7.2
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3277,
+        "pct": 7.1
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2600,
+        "pct": 5.7
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2302,
+        "pct": 5.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1654,
+        "pct": 3.6
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1333,
+        "pct": 2.9
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 953,
+        "pct": 2.1
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 45844,
+    "blankVotes": 468,
+    "otherInvalidVotes": 104,
+    "invalidVotes": 572,
+    "totalVotesCast": 46416
+  },
+  "0048": {
+    "name": "Faaborg",
+    "storkreds_id": "DK-6",
+    "electorate": 43772,
+    "turnoutPct": 84.28,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 10041,
+        "pct": 27.6
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4036,
+        "pct": 11.1
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3965,
+        "pct": 10.9
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3594,
+        "pct": 9.9
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2822,
+        "pct": 7.8
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2650,
+        "pct": 7.3
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2599,
+        "pct": 7.2
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2147,
+        "pct": 5.9
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1479,
+        "pct": 4.1
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1123,
+        "pct": 3.1
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1063,
+        "pct": 2.9
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 808,
+        "pct": 2.2
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 36327,
+    "blankVotes": 463,
+    "otherInvalidVotes": 99,
+    "invalidVotes": 562,
+    "totalVotesCast": 36889
+  },
+  "0049": {
+    "name": "Sønderborg",
+    "storkreds_id": "DK-7",
+    "electorate": 52074,
+    "turnoutPct": 82.28,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 11125,
+        "pct": 26.4
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 6609,
+        "pct": 15.7
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 5162,
+        "pct": 12.2
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 4173,
+        "pct": 9.9
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3279,
+        "pct": 7.8
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3038,
+        "pct": 7.2
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2955,
+        "pct": 7.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1793,
+        "pct": 4.2
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1317,
+        "pct": 3.1
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1215,
+        "pct": 2.9
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1131,
+        "pct": 2.7
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 405,
+        "pct": 1.0
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 42202,
+    "blankVotes": 508,
+    "otherInvalidVotes": 135,
+    "invalidVotes": 643,
+    "totalVotesCast": 42845
+  },
+  "0050": {
+    "name": "Aabenraa",
+    "storkreds_id": "DK-7",
+    "electorate": 40470,
+    "turnoutPct": 81.96,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 7293,
+        "pct": 22.3
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 6056,
+        "pct": 18.5
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 4405,
+        "pct": 13.5
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3195,
+        "pct": 9.8
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3053,
+        "pct": 9.3
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2182,
+        "pct": 6.7
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1953,
+        "pct": 6.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1720,
+        "pct": 5.3
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1216,
+        "pct": 3.7
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 684,
+        "pct": 2.1
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 674,
+        "pct": 2.1
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 269,
+        "pct": 0.8
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 32700,
+    "blankVotes": 370,
+    "otherInvalidVotes": 99,
+    "invalidVotes": 469,
+    "totalVotesCast": 33169
+  },
+  "0051": {
+    "name": "Tønder",
+    "storkreds_id": "DK-7",
+    "electorate": 25413,
+    "turnoutPct": 82.24,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 4297,
+        "pct": 20.9
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4024,
+        "pct": 19.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2672,
+        "pct": 13.0
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2637,
+        "pct": 12.8
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 1781,
+        "pct": 8.7
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1764,
+        "pct": 8.6
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 1234,
+        "pct": 6.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 752,
+        "pct": 3.7
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 635,
+        "pct": 3.1
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 348,
+        "pct": 1.7
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 269,
+        "pct": 1.3
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 137,
+        "pct": 0.7
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 20550,
+    "blankVotes": 274,
+    "otherInvalidVotes": 76,
+    "invalidVotes": 350,
+    "totalVotesCast": 20900
+  },
+  "0052": {
+    "name": "Esbjerg By",
+    "storkreds_id": "DK-7",
+    "electorate": 46904,
+    "turnoutPct": 78.9,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 9453,
+        "pct": 26.0
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 5276,
+        "pct": 14.5
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 4056,
+        "pct": 11.2
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3871,
+        "pct": 10.6
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3512,
+        "pct": 9.7
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2062,
+        "pct": 5.7
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2019,
+        "pct": 5.6
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1799,
+        "pct": 4.9
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1720,
+        "pct": 4.7
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1146,
+        "pct": 3.2
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 994,
+        "pct": 2.7
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 444,
+        "pct": 1.2
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 36352,
+    "blankVotes": 515,
+    "otherInvalidVotes": 140,
+    "invalidVotes": 655,
+    "totalVotesCast": 37007
+  },
+  "0053": {
+    "name": "Esbjerg Omegn",
+    "storkreds_id": "DK-7",
+    "electorate": 40136,
+    "turnoutPct": 85.31,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 7574,
+        "pct": 22.4
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 6825,
+        "pct": 20.2
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3550,
+        "pct": 10.5
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3518,
+        "pct": 10.4
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2853,
+        "pct": 8.4
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2586,
+        "pct": 7.7
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2180,
+        "pct": 6.5
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1706,
+        "pct": 5.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 984,
+        "pct": 2.9
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 873,
+        "pct": 2.6
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 840,
+        "pct": 2.5
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 304,
+        "pct": 0.9
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 33793,
+    "blankVotes": 380,
+    "otherInvalidVotes": 67,
+    "invalidVotes": 447,
+    "totalVotesCast": 34240
+  },
+  "0054": {
+    "name": "Varde",
+    "storkreds_id": "DK-7",
+    "electorate": 35518,
+    "turnoutPct": 84.82,
+    "parties": [
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 7106,
+        "pct": 23.9
+      },
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 5982,
+        "pct": 20.2
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3564,
+        "pct": 12.0
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3042,
+        "pct": 10.3
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2877,
+        "pct": 9.7
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 1898,
+        "pct": 6.4
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1762,
+        "pct": 5.9
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1272,
+        "pct": 4.3
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 933,
+        "pct": 3.1
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 516,
+        "pct": 1.7
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 509,
+        "pct": 1.7
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 217,
+        "pct": 0.7
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 29678,
+    "blankVotes": 387,
+    "otherInvalidVotes": 62,
+    "invalidVotes": 449,
+    "totalVotesCast": 30127
+  },
+  "0055": {
+    "name": "Vejen",
+    "storkreds_id": "DK-7",
+    "electorate": 48458,
+    "turnoutPct": 83.74,
+    "parties": [
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 8589,
+        "pct": 21.4
+      },
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 8201,
+        "pct": 20.5
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 4629,
+        "pct": 11.6
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 4440,
+        "pct": 11.1
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 4297,
+        "pct": 10.7
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2491,
+        "pct": 6.2
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2482,
+        "pct": 6.2
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1725,
+        "pct": 4.3
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1440,
+        "pct": 3.6
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 732,
+        "pct": 1.8
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 707,
+        "pct": 1.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 314,
+        "pct": 0.8
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 40047,
+    "blankVotes": 442,
+    "otherInvalidVotes": 92,
+    "invalidVotes": 534,
+    "totalVotesCast": 40581
+  },
+  "0056": {
+    "name": "Vejle Nord",
+    "storkreds_id": "DK-7",
+    "electorate": 41391,
+    "turnoutPct": 86.42,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 7247,
+        "pct": 20.5
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 5767,
+        "pct": 16.3
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3606,
+        "pct": 10.2
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3524,
+        "pct": 10.0
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3187,
+        "pct": 9.0
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3184,
+        "pct": 9.0
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2600,
+        "pct": 7.4
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2288,
+        "pct": 6.5
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1563,
+        "pct": 4.4
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1088,
+        "pct": 3.1
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 764,
+        "pct": 2.2
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 463,
+        "pct": 1.3
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 35281,
+    "blankVotes": 413,
+    "otherInvalidVotes": 75,
+    "invalidVotes": 488,
+    "totalVotesCast": 35769
+  },
+  "0057": {
+    "name": "Vejle Syd",
+    "storkreds_id": "DK-7",
+    "electorate": 44338,
+    "turnoutPct": 82.39,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 8070,
+        "pct": 22.4
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 5333,
+        "pct": 14.8
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3833,
+        "pct": 10.6
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3759,
+        "pct": 10.4
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3553,
+        "pct": 9.9
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3033,
+        "pct": 8.4
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2173,
+        "pct": 6.0
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1964,
+        "pct": 5.5
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1542,
+        "pct": 4.3
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1441,
+        "pct": 4.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 758,
+        "pct": 2.1
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 565,
+        "pct": 1.6
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 36024,
+    "blankVotes": 413,
+    "otherInvalidVotes": 94,
+    "invalidVotes": 507,
+    "totalVotesCast": 36531
+  },
+  "0058": {
+    "name": "Fredericia",
+    "storkreds_id": "DK-7",
+    "electorate": 38784,
+    "turnoutPct": 81.5,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 8126,
+        "pct": 26.1
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3703,
+        "pct": 11.9
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3428,
+        "pct": 11.0
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3271,
+        "pct": 10.5
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3226,
+        "pct": 10.4
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2333,
+        "pct": 7.5
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1755,
+        "pct": 5.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1666,
+        "pct": 5.4
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1460,
+        "pct": 4.7
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 889,
+        "pct": 2.9
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 847,
+        "pct": 2.7
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 405,
+        "pct": 1.3
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 31109,
+    "blankVotes": 428,
+    "otherInvalidVotes": 73,
+    "invalidVotes": 501,
+    "totalVotesCast": 31610
+  },
+  "0059": {
+    "name": "Kolding Nord",
+    "storkreds_id": "DK-7",
+    "electorate": 31626,
+    "turnoutPct": 82.78,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 5132,
+        "pct": 19.9
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3903,
+        "pct": 15.1
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3001,
+        "pct": 11.6
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2620,
+        "pct": 10.1
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2589,
+        "pct": 10.0
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2305,
+        "pct": 8.9
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1790,
+        "pct": 6.9
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1299,
+        "pct": 5.0
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1246,
+        "pct": 4.8
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1082,
+        "pct": 4.2
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 528,
+        "pct": 2.0
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 330,
+        "pct": 1.3
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 25825,
+    "blankVotes": 293,
+    "otherInvalidVotes": 63,
+    "invalidVotes": 356,
+    "totalVotesCast": 26181
+  },
+  "0060": {
+    "name": "Kolding Syd",
+    "storkreds_id": "DK-7",
+    "electorate": 36548,
+    "turnoutPct": 83.45,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 6264,
+        "pct": 20.8
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4286,
+        "pct": 14.3
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3661,
+        "pct": 12.2
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3488,
+        "pct": 11.6
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3118,
+        "pct": 10.4
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2245,
+        "pct": 7.5
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1912,
+        "pct": 6.4
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1709,
+        "pct": 5.7
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1077,
+        "pct": 3.6
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1007,
+        "pct": 3.4
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 902,
+        "pct": 3.0
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 375,
+        "pct": 1.2
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 30044,
+    "blankVotes": 370,
+    "otherInvalidVotes": 84,
+    "invalidVotes": 454,
+    "totalVotesCast": 30498
+  },
+  "0061": {
+    "name": "Haderslev",
+    "storkreds_id": "DK-7",
+    "electorate": 40184,
+    "turnoutPct": 82.04,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 7848,
+        "pct": 24.2
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4992,
+        "pct": 15.4
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 4792,
+        "pct": 14.8
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2951,
+        "pct": 9.1
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2494,
+        "pct": 7.7
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2370,
+        "pct": 7.3
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2081,
+        "pct": 6.4
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1750,
+        "pct": 5.4
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1195,
+        "pct": 3.7
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 972,
+        "pct": 3.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 729,
+        "pct": 2.2
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 284,
+        "pct": 0.9
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 32458,
+    "blankVotes": 436,
+    "otherInvalidVotes": 74,
+    "invalidVotes": 510,
+    "totalVotesCast": 32968
+  },
+  "0062": {
+    "name": "Aarhus Syd",
+    "storkreds_id": "DK-8",
+    "electorate": 59482,
+    "turnoutPct": 88.66,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 10489,
+        "pct": 20.1
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 8008,
+        "pct": 15.3
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 4933,
+        "pct": 9.5
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 4859,
+        "pct": 9.3
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 4809,
+        "pct": 9.2
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4481,
+        "pct": 8.6
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 4468,
+        "pct": 8.6
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 3940,
+        "pct": 7.6
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2376,
+        "pct": 4.6
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 2038,
+        "pct": 3.9
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1115,
+        "pct": 2.1
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 654,
+        "pct": 1.3
+      }
+    ],
+    "independentVotes": 10,
+    "validVotes": 52180,
+    "blankVotes": 440,
+    "otherInvalidVotes": 114,
+    "invalidVotes": 554,
+    "totalVotesCast": 52734
+  },
+  "0063": {
+    "name": "Aarhus Vest",
+    "storkreds_id": "DK-8",
+    "electorate": 62629,
+    "turnoutPct": 81.21,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 10442,
+        "pct": 20.8
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 7341,
+        "pct": 14.6
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 5205,
+        "pct": 10.4
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 5097,
+        "pct": 10.2
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 4324,
+        "pct": 8.6
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3709,
+        "pct": 7.4
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3614,
+        "pct": 7.2
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3537,
+        "pct": 7.0
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2880,
+        "pct": 5.7
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1704,
+        "pct": 3.4
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1484,
+        "pct": 3.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 822,
+        "pct": 1.6
+      }
+    ],
+    "independentVotes": 12,
+    "validVotes": 50171,
+    "blankVotes": 513,
+    "otherInvalidVotes": 176,
+    "invalidVotes": 689,
+    "totalVotesCast": 50860
+  },
+  "0064": {
+    "name": "Aarhus Nord",
+    "storkreds_id": "DK-8",
+    "electorate": 67141,
+    "turnoutPct": 86.04,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 10262,
+        "pct": 18.0
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 9771,
+        "pct": 17.1
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 6455,
+        "pct": 11.3
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 6442,
+        "pct": 11.3
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 5300,
+        "pct": 9.3
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 4074,
+        "pct": 7.1
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3977,
+        "pct": 7.0
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3774,
+        "pct": 6.6
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 2635,
+        "pct": 4.6
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2537,
+        "pct": 4.5
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1103,
+        "pct": 1.9
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 659,
+        "pct": 1.2
+      }
+    ],
+    "independentVotes": 13,
+    "validVotes": 57002,
+    "blankVotes": 615,
+    "otherInvalidVotes": 149,
+    "invalidVotes": 764,
+    "totalVotesCast": 57766
+  },
+  "0065": {
+    "name": "Aarhus Øst",
+    "storkreds_id": "DK-8",
+    "electorate": 86924,
+    "turnoutPct": 88.68,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 12027,
+        "pct": 15.8
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 11410,
+        "pct": 15.0
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 9324,
+        "pct": 12.2
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 8582,
+        "pct": 11.3
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 7040,
+        "pct": 9.2
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 6815,
+        "pct": 8.9
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 6662,
+        "pct": 8.7
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 6625,
+        "pct": 8.7
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 3172,
+        "pct": 4.2
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2714,
+        "pct": 3.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1110,
+        "pct": 1.5
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 662,
+        "pct": 0.9
+      }
+    ],
+    "independentVotes": 19,
+    "validVotes": 76162,
+    "blankVotes": 747,
+    "otherInvalidVotes": 171,
+    "invalidVotes": 918,
+    "totalVotesCast": 77080
+  },
+  "0066": {
+    "name": "Djurs",
+    "storkreds_id": "DK-8",
+    "electorate": 61182,
+    "turnoutPct": 83.93,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 13011,
+        "pct": 25.7
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 5469,
+        "pct": 10.8
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 5409,
+        "pct": 10.7
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4966,
+        "pct": 9.8
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 4433,
+        "pct": 8.7
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 4380,
+        "pct": 8.6
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 3125,
+        "pct": 6.2
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2908,
+        "pct": 5.7
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2053,
+        "pct": 4.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1696,
+        "pct": 3.3
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1648,
+        "pct": 3.3
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1580,
+        "pct": 3.1
+      }
+    ],
+    "independentVotes": 19,
+    "validVotes": 50697,
+    "blankVotes": 524,
+    "otherInvalidVotes": 130,
+    "invalidVotes": 654,
+    "totalVotesCast": 51351
+  },
+  "0067": {
+    "name": "Randers Nord",
+    "storkreds_id": "DK-8",
+    "electorate": 35599,
+    "turnoutPct": 81.36,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 7330,
+        "pct": 25.7
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3606,
+        "pct": 12.6
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3021,
+        "pct": 10.6
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2997,
+        "pct": 10.5
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 2662,
+        "pct": 9.3
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2553,
+        "pct": 8.9
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1682,
+        "pct": 5.9
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1514,
+        "pct": 5.3
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1006,
+        "pct": 3.5
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 946,
+        "pct": 3.3
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 819,
+        "pct": 2.9
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 402,
+        "pct": 1.4
+      }
+    ],
+    "independentVotes": 6,
+    "validVotes": 28544,
+    "blankVotes": 308,
+    "otherInvalidVotes": 113,
+    "invalidVotes": 421,
+    "totalVotesCast": 28965
+  },
+  "0068": {
+    "name": "Randers Syd",
+    "storkreds_id": "DK-8",
+    "electorate": 39171,
+    "turnoutPct": 82.27,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 7488,
+        "pct": 23.6
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 4128,
+        "pct": 13.0
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3819,
+        "pct": 12.0
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3268,
+        "pct": 10.3
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3112,
+        "pct": 9.8
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2391,
+        "pct": 7.5
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2053,
+        "pct": 6.5
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1902,
+        "pct": 6.0
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1138,
+        "pct": 3.6
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 992,
+        "pct": 3.1
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 900,
+        "pct": 2.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 540,
+        "pct": 1.7
+      }
+    ],
+    "independentVotes": 8,
+    "validVotes": 31739,
+    "blankVotes": 388,
+    "otherInvalidVotes": 100,
+    "invalidVotes": 488,
+    "totalVotesCast": 32227
+  },
+  "0069": {
+    "name": "Favrskov",
+    "storkreds_id": "DK-8",
+    "electorate": 35438,
+    "turnoutPct": 88.14,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 6972,
+        "pct": 22.6
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3493,
+        "pct": 11.3
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3324,
+        "pct": 10.8
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3093,
+        "pct": 10.0
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3038,
+        "pct": 9.9
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2361,
+        "pct": 7.7
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2239,
+        "pct": 7.3
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2162,
+        "pct": 7.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1627,
+        "pct": 5.3
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1041,
+        "pct": 3.4
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 870,
+        "pct": 2.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 585,
+        "pct": 1.9
+      }
+    ],
+    "independentVotes": 13,
+    "validVotes": 30818,
+    "blankVotes": 364,
+    "otherInvalidVotes": 54,
+    "invalidVotes": 418,
+    "totalVotesCast": 31236
+  },
+  "0070": {
+    "name": "Skanderborg",
+    "storkreds_id": "DK-8",
+    "electorate": 68129,
+    "turnoutPct": 88.51,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 13257,
+        "pct": 22.2
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 8184,
+        "pct": 13.7
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 6322,
+        "pct": 10.6
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 5901,
+        "pct": 9.9
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 5088,
+        "pct": 8.5
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 4935,
+        "pct": 8.3
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 3977,
+        "pct": 6.7
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3469,
+        "pct": 5.8
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2843,
+        "pct": 4.8
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2650,
+        "pct": 4.4
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1680,
+        "pct": 2.8
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1268,
+        "pct": 2.1
+      }
+    ],
+    "independentVotes": 12,
+    "validVotes": 59586,
+    "blankVotes": 597,
+    "otherInvalidVotes": 121,
+    "invalidVotes": 718,
+    "totalVotesCast": 60304
+  },
+  "0071": {
+    "name": "Horsens",
+    "storkreds_id": "DK-8",
+    "electorate": 67689,
+    "turnoutPct": 83.4,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 13346,
+        "pct": 24.0
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 6482,
+        "pct": 11.7
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 6033,
+        "pct": 10.8
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 5819,
+        "pct": 10.5
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 5033,
+        "pct": 9.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 4514,
+        "pct": 8.1
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 4137,
+        "pct": 7.4
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3121,
+        "pct": 5.6
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2369,
+        "pct": 4.3
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 2321,
+        "pct": 4.2
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1469,
+        "pct": 2.6
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 959,
+        "pct": 1.7
+      }
+    ],
+    "independentVotes": 34,
+    "validVotes": 55637,
+    "blankVotes": 661,
+    "otherInvalidVotes": 156,
+    "invalidVotes": 817,
+    "totalVotesCast": 56454
+  },
+  "0072": {
+    "name": "Hedensted",
+    "storkreds_id": "DK-8",
+    "electorate": 35298,
+    "turnoutPct": 85.87,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 5838,
+        "pct": 19.5
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 5421,
+        "pct": 18.2
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3424,
+        "pct": 11.5
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3198,
+        "pct": 10.7
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2824,
+        "pct": 9.5
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2343,
+        "pct": 7.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2183,
+        "pct": 7.3
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1937,
+        "pct": 6.5
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1002,
+        "pct": 3.4
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 794,
+        "pct": 2.7
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 586,
+        "pct": 2.0
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 305,
+        "pct": 1.0
+      }
+    ],
+    "independentVotes": 12,
+    "validVotes": 29867,
+    "blankVotes": 358,
+    "otherInvalidVotes": 85,
+    "invalidVotes": 443,
+    "totalVotesCast": 30310
+  },
+  "0073": {
+    "name": "Struer",
+    "storkreds_id": "DK-9",
+    "electorate": 29418,
+    "turnoutPct": 85.25,
+    "parties": [
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 6475,
+        "pct": 26.1
+      },
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 5220,
+        "pct": 21.0
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3290,
+        "pct": 13.3
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2349,
+        "pct": 9.5
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 1976,
+        "pct": 8.0
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 1732,
+        "pct": 7.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 935,
+        "pct": 3.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 902,
+        "pct": 3.6
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 692,
+        "pct": 2.8
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 615,
+        "pct": 2.5
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 407,
+        "pct": 1.6
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 207,
+        "pct": 0.8
+      }
+    ],
+    "independentVotes": 13,
+    "validVotes": 24813,
+    "blankVotes": 221,
+    "otherInvalidVotes": 46,
+    "invalidVotes": 267,
+    "totalVotesCast": 25080
+  },
+  "0074": {
+    "name": "Skive",
+    "storkreds_id": "DK-9",
+    "electorate": 33818,
+    "turnoutPct": 83.17,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 7006,
+        "pct": 25.3
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 4851,
+        "pct": 17.5
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3811,
+        "pct": 13.8
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3119,
+        "pct": 11.3
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2242,
+        "pct": 8.1
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 1961,
+        "pct": 7.1
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1391,
+        "pct": 5.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1194,
+        "pct": 4.3
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 768,
+        "pct": 2.8
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 607,
+        "pct": 2.2
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 512,
+        "pct": 1.8
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 222,
+        "pct": 0.8
+      }
+    ],
+    "independentVotes": 9,
+    "validVotes": 27693,
+    "blankVotes": 371,
+    "otherInvalidVotes": 62,
+    "invalidVotes": 433,
+    "totalVotesCast": 28126
+  },
+  "0075": {
+    "name": "Viborg Vest",
+    "storkreds_id": "DK-9",
+    "electorate": 38796,
+    "turnoutPct": 82.93,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 7118,
+        "pct": 22.4
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 4024,
+        "pct": 12.7
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3658,
+        "pct": 11.5
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3318,
+        "pct": 10.5
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3214,
+        "pct": 10.1
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3059,
+        "pct": 9.6
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2189,
+        "pct": 6.9
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1669,
+        "pct": 5.3
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1097,
+        "pct": 3.5
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 942,
+        "pct": 3.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 807,
+        "pct": 2.5
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 550,
+        "pct": 1.7
+      }
+    ],
+    "independentVotes": 70,
+    "validVotes": 31715,
+    "blankVotes": 386,
+    "otherInvalidVotes": 72,
+    "invalidVotes": 458,
+    "totalVotesCast": 32173
+  },
+  "0076": {
+    "name": "Viborg Øst",
+    "storkreds_id": "DK-9",
+    "electorate": 33325,
+    "turnoutPct": 85.92,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 5810,
+        "pct": 20.6
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3854,
+        "pct": 13.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3593,
+        "pct": 12.7
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3377,
+        "pct": 12.0
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2777,
+        "pct": 9.8
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2658,
+        "pct": 9.4
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2061,
+        "pct": 7.3
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1564,
+        "pct": 5.5
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 824,
+        "pct": 2.9
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 699,
+        "pct": 2.5
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 630,
+        "pct": 2.2
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 368,
+        "pct": 1.3
+      }
+    ],
+    "independentVotes": 38,
+    "validVotes": 28253,
+    "blankVotes": 317,
+    "otherInvalidVotes": 63,
+    "invalidVotes": 380,
+    "totalVotesCast": 28633
+  },
+  "0077": {
+    "name": "Silkeborg Nord",
+    "storkreds_id": "DK-9",
+    "electorate": 35574,
+    "turnoutPct": 87.4,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 6300,
+        "pct": 20.5
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3873,
+        "pct": 12.6
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3506,
+        "pct": 11.4
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3403,
+        "pct": 11.1
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3006,
+        "pct": 9.8
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2454,
+        "pct": 8.0
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2315,
+        "pct": 7.5
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2194,
+        "pct": 7.1
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1282,
+        "pct": 4.2
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 985,
+        "pct": 3.2
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 880,
+        "pct": 2.9
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 470,
+        "pct": 1.5
+      }
+    ],
+    "independentVotes": 18,
+    "validVotes": 30686,
+    "blankVotes": 353,
+    "otherInvalidVotes": 53,
+    "invalidVotes": 406,
+    "totalVotesCast": 31092
+  },
+  "0078": {
+    "name": "Silkeborg Syd",
+    "storkreds_id": "DK-9",
+    "electorate": 39183,
+    "turnoutPct": 86.12,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 7420,
+        "pct": 22.3
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 4392,
+        "pct": 13.2
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3650,
+        "pct": 11.0
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3581,
+        "pct": 10.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2936,
+        "pct": 8.8
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2861,
+        "pct": 8.6
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2175,
+        "pct": 6.5
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1866,
+        "pct": 5.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 1635,
+        "pct": 4.9
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1543,
+        "pct": 4.6
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 640,
+        "pct": 1.9
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 592,
+        "pct": 1.8
+      }
+    ],
+    "independentVotes": 9,
+    "validVotes": 33300,
+    "blankVotes": 368,
+    "otherInvalidVotes": 75,
+    "invalidVotes": 443,
+    "totalVotesCast": 33743
+  },
+  "0079": {
+    "name": "Ikast",
+    "storkreds_id": "DK-9",
+    "electorate": 29454,
+    "turnoutPct": 83.45,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 4741,
+        "pct": 19.6
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 3583,
+        "pct": 14.8
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3116,
+        "pct": 12.9
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2680,
+        "pct": 11.1
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2674,
+        "pct": 11.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2372,
+        "pct": 9.8
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 1657,
+        "pct": 6.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1307,
+        "pct": 5.4
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 834,
+        "pct": 3.4
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 552,
+        "pct": 2.3
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 492,
+        "pct": 2.0
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 215,
+        "pct": 0.9
+      }
+    ],
+    "independentVotes": 13,
+    "validVotes": 24236,
+    "blankVotes": 297,
+    "otherInvalidVotes": 47,
+    "invalidVotes": 344,
+    "totalVotesCast": 24580
+  },
+  "0080": {
+    "name": "Herning Syd",
+    "storkreds_id": "DK-9",
+    "electorate": 30761,
+    "turnoutPct": 82.56,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 4730,
+        "pct": 18.9
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4295,
+        "pct": 17.2
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3096,
+        "pct": 12.4
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2845,
+        "pct": 11.4
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2119,
+        "pct": 8.5
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 1990,
+        "pct": 8.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1782,
+        "pct": 7.1
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1586,
+        "pct": 6.3
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1004,
+        "pct": 4.0
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 724,
+        "pct": 2.9
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 586,
+        "pct": 2.3
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 228,
+        "pct": 0.9
+      }
+    ],
+    "independentVotes": 17,
+    "validVotes": 25002,
+    "blankVotes": 313,
+    "otherInvalidVotes": 81,
+    "invalidVotes": 394,
+    "totalVotesCast": 25396
+  },
+  "0081": {
+    "name": "Herning Nord",
+    "storkreds_id": "DK-9",
+    "electorate": 34036,
+    "turnoutPct": 86.53,
+    "parties": [
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 5775,
+        "pct": 19.9
+      },
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 5186,
+        "pct": 17.9
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 4086,
+        "pct": 14.1
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3173,
+        "pct": 10.9
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2409,
+        "pct": 8.3
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2205,
+        "pct": 7.6
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2125,
+        "pct": 7.3
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1637,
+        "pct": 5.6
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 878,
+        "pct": 3.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 781,
+        "pct": 2.7
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 543,
+        "pct": 1.9
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 207,
+        "pct": 0.7
+      }
+    ],
+    "independentVotes": 29,
+    "validVotes": 29034,
+    "blankVotes": 362,
+    "otherInvalidVotes": 54,
+    "invalidVotes": 416,
+    "totalVotesCast": 29450
+  },
+  "0082": {
+    "name": "Holstebro",
+    "storkreds_id": "DK-9",
+    "electorate": 43466,
+    "turnoutPct": 84.75,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 7766,
+        "pct": 21.4
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 7241,
+        "pct": 19.9
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 4016,
+        "pct": 11.0
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3980,
+        "pct": 10.9
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3812,
+        "pct": 10.5
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3057,
+        "pct": 8.4
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1834,
+        "pct": 5.0
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1606,
+        "pct": 4.4
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1037,
+        "pct": 2.9
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 850,
+        "pct": 2.3
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 821,
+        "pct": 2.3
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 316,
+        "pct": 0.9
+      }
+    ],
+    "independentVotes": 25,
+    "validVotes": 36361,
+    "blankVotes": 397,
+    "otherInvalidVotes": 81,
+    "invalidVotes": 478,
+    "totalVotesCast": 36839
+  },
+  "0083": {
+    "name": "Ringkøbing",
+    "storkreds_id": "DK-9",
+    "electorate": 39462,
+    "turnoutPct": 84.77,
+    "parties": [
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 7328,
+        "pct": 22.2
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 6659,
+        "pct": 20.2
+      },
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 5503,
+        "pct": 16.7
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2924,
+        "pct": 8.9
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2418,
+        "pct": 7.3
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2399,
+        "pct": 7.3
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2024,
+        "pct": 6.1
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1598,
+        "pct": 4.8
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 877,
+        "pct": 2.7
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 584,
+        "pct": 1.8
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 443,
+        "pct": 1.3
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 217,
+        "pct": 0.7
+      }
+    ],
+    "independentVotes": 23,
+    "validVotes": 32997,
+    "blankVotes": 393,
+    "otherInvalidVotes": 63,
+    "invalidVotes": 456,
+    "totalVotesCast": 33453
+  },
+  "0084": {
+    "name": "Frederikshavn",
+    "storkreds_id": "DK-10",
+    "electorate": 45375,
+    "turnoutPct": 81.29,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 10569,
+        "pct": 29.0
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 5301,
+        "pct": 14.6
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4332,
+        "pct": 11.9
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3631,
+        "pct": 10.0
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3360,
+        "pct": 9.2
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2970,
+        "pct": 8.2
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1916,
+        "pct": 5.3
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1673,
+        "pct": 4.6
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1052,
+        "pct": 2.9
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 714,
+        "pct": 2.0
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 556,
+        "pct": 1.5
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 324,
+        "pct": 0.9
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 36398,
+    "blankVotes": 345,
+    "otherInvalidVotes": 141,
+    "invalidVotes": 486,
+    "totalVotesCast": 36884
+  },
+  "0085": {
+    "name": "Hjørring",
+    "storkreds_id": "DK-10",
+    "electorate": 47800,
+    "turnoutPct": 82.74,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 11898,
+        "pct": 30.5
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 5532,
+        "pct": 14.2
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4949,
+        "pct": 12.7
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3096,
+        "pct": 7.9
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2823,
+        "pct": 7.2
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2691,
+        "pct": 6.9
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2420,
+        "pct": 6.2
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2009,
+        "pct": 5.1
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1210,
+        "pct": 3.1
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1108,
+        "pct": 2.8
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 919,
+        "pct": 2.4
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 404,
+        "pct": 1.0
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 39059,
+    "blankVotes": 375,
+    "otherInvalidVotes": 116,
+    "invalidVotes": 491,
+    "totalVotesCast": 39550
+  },
+  "0086": {
+    "name": "Brønderslev",
+    "storkreds_id": "DK-10",
+    "electorate": 55869,
+    "turnoutPct": 84.01,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 13604,
+        "pct": 29.4
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 7045,
+        "pct": 15.2
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 6469,
+        "pct": 14.0
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 4263,
+        "pct": 9.2
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3611,
+        "pct": 7.8
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3452,
+        "pct": 7.5
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2137,
+        "pct": 4.6
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1958,
+        "pct": 4.2
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1389,
+        "pct": 3.0
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 998,
+        "pct": 2.2
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 966,
+        "pct": 2.1
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 437,
+        "pct": 0.9
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 46329,
+    "blankVotes": 499,
+    "otherInvalidVotes": 109,
+    "invalidVotes": 608,
+    "totalVotesCast": 46937
+  },
+  "0087": {
+    "name": "Thisted",
+    "storkreds_id": "DK-10",
+    "electorate": 46433,
+    "turnoutPct": 83.54,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 10976,
+        "pct": 28.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 6268,
+        "pct": 16.4
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 5304,
+        "pct": 13.8
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 4130,
+        "pct": 10.8
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 2607,
+        "pct": 6.8
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2306,
+        "pct": 6.0
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1698,
+        "pct": 4.4
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1536,
+        "pct": 4.0
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 1083,
+        "pct": 2.8
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1011,
+        "pct": 2.6
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 921,
+        "pct": 2.4
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 496,
+        "pct": 1.3
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 38336,
+    "blankVotes": 363,
+    "otherInvalidVotes": 89,
+    "invalidVotes": 452,
+    "totalVotesCast": 38788
+  },
+  "0088": {
+    "name": "Himmerland",
+    "storkreds_id": "DK-10",
+    "electorate": 49139,
+    "turnoutPct": 84.52,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 9684,
+        "pct": 23.6
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 6875,
+        "pct": 16.7
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 6641,
+        "pct": 16.2
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 3920,
+        "pct": 9.5
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 3657,
+        "pct": 8.9
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2565,
+        "pct": 6.2
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2057,
+        "pct": 5.0
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1896,
+        "pct": 4.6
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 1265,
+        "pct": 3.1
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 1175,
+        "pct": 2.9
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 891,
+        "pct": 2.2
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 436,
+        "pct": 1.1
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 41062,
+    "blankVotes": 387,
+    "otherInvalidVotes": 84,
+    "invalidVotes": 471,
+    "totalVotesCast": 41533
+  },
+  "0089": {
+    "name": "Mariagerfjord",
+    "storkreds_id": "DK-10",
+    "electorate": 31365,
+    "turnoutPct": 82.99,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 6887,
+        "pct": 26.8
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 4920,
+        "pct": 19.1
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 2996,
+        "pct": 11.6
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 2133,
+        "pct": 8.3
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 1944,
+        "pct": 7.6
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 1705,
+        "pct": 6.6
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 1687,
+        "pct": 6.6
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 1168,
+        "pct": 4.5
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 705,
+        "pct": 2.7
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 658,
+        "pct": 2.6
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 609,
+        "pct": 2.4
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 326,
+        "pct": 1.3
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 25738,
+    "blankVotes": 232,
+    "otherInvalidVotes": 59,
+    "invalidVotes": 291,
+    "totalVotesCast": 26029
+  },
+  "0090": {
+    "name": "Aalborg Øst",
+    "storkreds_id": "DK-10",
+    "electorate": 65558,
+    "turnoutPct": 82.66,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 15044,
+        "pct": 28.2
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 6398,
+        "pct": 12.0
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 5525,
+        "pct": 10.3
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4970,
+        "pct": 9.3
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3418,
+        "pct": 6.4
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 3408,
+        "pct": 6.4
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 3404,
+        "pct": 6.4
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 3326,
+        "pct": 6.2
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 3174,
+        "pct": 5.9
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2799,
+        "pct": 5.2
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 1081,
+        "pct": 2.0
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 888,
+        "pct": 1.7
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 53435,
+    "blankVotes": 658,
+    "otherInvalidVotes": 100,
+    "invalidVotes": 758,
+    "totalVotesCast": 54193
+  },
+  "0091": {
+    "name": "Aalborg Vest",
+    "storkreds_id": "DK-10",
+    "electorate": 51746,
+    "turnoutPct": 85.37,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 11422,
+        "pct": 26.1
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 5577,
+        "pct": 12.8
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 4961,
+        "pct": 11.4
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 4545,
+        "pct": 10.4
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2949,
+        "pct": 6.8
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2863,
+        "pct": 6.6
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 2776,
+        "pct": 6.4
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 2544,
+        "pct": 5.8
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2417,
+        "pct": 5.5
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2137,
+        "pct": 4.9
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 801,
+        "pct": 1.8
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 688,
+        "pct": 1.6
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 43680,
+    "blankVotes": 431,
+    "otherInvalidVotes": 62,
+    "invalidVotes": 493,
+    "totalVotesCast": 44173
+  },
+  "0092": {
+    "name": "Aalborg Nord",
+    "storkreds_id": "DK-10",
+    "electorate": 53313,
+    "turnoutPct": 81.96,
+    "parties": [
+      {
+        "letter": "A",
+        "party": "Socialdemokratiet",
+        "votes": 12049,
+        "pct": 28.0
+      },
+      {
+        "letter": "V",
+        "party": "Venstre, Danmarks Liberale Parti",
+        "votes": 4897,
+        "pct": 11.4
+      },
+      {
+        "letter": "I",
+        "party": "Liberal Alliance",
+        "votes": 4745,
+        "pct": 11.0
+      },
+      {
+        "letter": "F",
+        "party": "SF - Socialistisk Folkeparti",
+        "votes": 4342,
+        "pct": 10.1
+      },
+      {
+        "letter": "Æ",
+        "party": "Danmarksdemokraterne - Inger Støjberg",
+        "votes": 3205,
+        "pct": 7.4
+      },
+      {
+        "letter": "O",
+        "party": "Dansk Folkeparti",
+        "votes": 2998,
+        "pct": 7.0
+      },
+      {
+        "letter": "C",
+        "party": "Det Konservative Folkeparti",
+        "votes": 2429,
+        "pct": 5.6
+      },
+      {
+        "letter": "Ø",
+        "party": "Enhedslisten - De Rød-Grønne",
+        "votes": 2343,
+        "pct": 5.4
+      },
+      {
+        "letter": "M",
+        "party": "Moderaterne",
+        "votes": 2246,
+        "pct": 5.2
+      },
+      {
+        "letter": "B",
+        "party": "Radikale Venstre",
+        "votes": 2231,
+        "pct": 5.2
+      },
+      {
+        "letter": "H",
+        "party": "Borgernes Parti - Lars Boje Mathiesen",
+        "votes": 819,
+        "pct": 1.9
+      },
+      {
+        "letter": "Å",
+        "party": "Alternativet",
+        "votes": 779,
+        "pct": 1.8
+      }
+    ],
+    "independentVotes": 0,
+    "validVotes": 43083,
+    "blankVotes": 511,
+    "otherInvalidVotes": 103,
+    "invalidVotes": 614,
+    "totalVotesCast": 43697
+  }
+}

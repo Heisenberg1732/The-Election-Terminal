@@ -1,0 +1,5619 @@
+{
+  "JP-0101": {
+    "name": "Hokkaido 1st district",
+    "prefecture": "Hokkaido",
+    "block": "Hokkaido",
+    "winner": {
+      "name": "Takahiro Katō",
+      "party": "LDP",
+      "votes": 112618,
+      "pct": 43.6
+    },
+    "runnerup": {
+      "name": "Daika Michishita",
+      "party": "CRA",
+      "pct": 31.6
+    },
+    "margin": 31058,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0102": {
+    "name": "Hokkaido 2nd district",
+    "prefecture": "Hokkaido",
+    "block": "Hokkaido",
+    "winner": {
+      "name": "Yūsuke Takahashi",
+      "party": "LDP",
+      "votes": 102343,
+      "pct": 42.9
+    },
+    "runnerup": {
+      "name": "Kenko Matsuki",
+      "party": "CRA",
+      "pct": 30.4
+    },
+    "margin": 29673,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0103": {
+    "name": "Hokkaido 3rd district",
+    "prefecture": "Hokkaido",
+    "block": "Hokkaido",
+    "winner": {
+      "name": "Hirohisa Takagi",
+      "party": "LDP",
+      "votes": 114285,
+      "pct": 46.5
+    },
+    "runnerup": {
+      "name": "Yutaka Arai",
+      "party": "CRA",
+      "pct": 33.1
+    },
+    "margin": 32967,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0104": {
+    "name": "Hokkaido 4th district",
+    "prefecture": "Hokkaido",
+    "block": "Hokkaido",
+    "winner": {
+      "name": "Hiroyuki Nakamura",
+      "party": "LDP",
+      "votes": 105656,
+      "pct": 47.3
+    },
+    "runnerup": {
+      "name": "Kureha Otsuki",
+      "party": "CRA",
+      "pct": 37.4
+    },
+    "margin": 22140,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0105": {
+    "name": "Hokkaido 5th district",
+    "prefecture": "Hokkaido",
+    "block": "Hokkaido",
+    "winner": {
+      "name": "Yoshiaki Wada",
+      "party": "LDP",
+      "votes": 143229,
+      "pct": 57.5,
+      "photo": "/static/images/japan_candidates/winner_Yoshiaki_Wada.png"
+    },
+    "runnerup": {
+      "name": "Maki Ikeda",
+      "party": "CRA",
+      "pct": 42.5
+    },
+    "margin": 37385,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0106": {
+    "name": "Hokkaido 6th district",
+    "prefecture": "Hokkaido",
+    "block": "Hokkaido",
+    "winner": {
+      "name": "Kuniyoshi Azuma",
+      "party": "LDP",
+      "votes": 121276,
+      "pct": 56.1,
+      "photo": "/static/images/japan_candidates/winner_Kuniyoshi_Azuma.png"
+    },
+    "runnerup": {
+      "name": "Masahito Nishikawa",
+      "party": "CRA",
+      "pct": 37.0
+    },
+    "margin": 41322,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0107": {
+    "name": "Hokkaido 7th district",
+    "prefecture": "Hokkaido",
+    "block": "Hokkaido",
+    "winner": {
+      "name": "Takako Suzuki",
+      "party": "LDP",
+      "votes": 89336,
+      "pct": 65.7,
+      "photo": "/static/images/japan_candidates/winner_Takako_Suzuki.png"
+    },
+    "runnerup": {
+      "name": "Naoko Shinoda",
+      "party": "CRA",
+      "pct": 34.3
+    },
+    "margin": 42748,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0108": {
+    "name": "Hokkaido 8th district",
+    "prefecture": "Hokkaido",
+    "block": "Hokkaido",
+    "winner": {
+      "name": "Jun Mukōyama",
+      "party": "LDP",
+      "votes": 108229,
+      "pct": 55.3
+    },
+    "runnerup": {
+      "name": "Seiji Osaka",
+      "party": "CRA",
+      "pct": 44.7
+    },
+    "margin": 20703,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0109": {
+    "name": "Hokkaido 9th district",
+    "prefecture": "Hokkaido",
+    "block": "Hokkaido",
+    "winner": {
+      "name": "Hideki Matsushita",
+      "party": "LDP",
+      "votes": 87984,
+      "pct": 43.1
+    },
+    "runnerup": {
+      "name": "Tatsumaru Yamaoka",
+      "party": "CRA",
+      "pct": 39.7
+    },
+    "margin": 6921,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0110": {
+    "name": "Hokkaido 10th district",
+    "prefecture": "Hokkaido",
+    "block": "Hokkaido",
+    "winner": {
+      "name": "Hiroshi Kamiya",
+      "party": "CRA",
+      "votes": 74908,
+      "pct": 50.0
+    },
+    "runnerup": {
+      "name": "Koichi Watanabe",
+      "party": "LDP",
+      "pct": 50.0
+    },
+    "margin": 21,
+    "previousParty": "CRA",
+    "status": "CRA hold"
+  },
+  "JP-0111": {
+    "name": "Hokkaido 11th district",
+    "prefecture": "Hokkaido",
+    "block": "Hokkaido",
+    "winner": {
+      "name": "Kōichi Nakagawa",
+      "party": "LDP",
+      "votes": 86019,
+      "pct": 50.1
+    },
+    "runnerup": {
+      "name": "Kaori Ishikawa",
+      "party": "CRA",
+      "pct": 42.5
+    },
+    "margin": 13068,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0112": {
+    "name": "Hokkaido 12th district",
+    "prefecture": "Hokkaido",
+    "block": "Hokkaido",
+    "winner": {
+      "name": "Arata Takebe",
+      "party": "LDP",
+      "votes": 92400,
+      "pct": 58.8,
+      "photo": "/static/images/japan_candidates/winner_Arata_Takebe.png"
+    },
+    "runnerup": {
+      "name": "Eisei Kawaharada",
+      "party": "CRA",
+      "pct": 41.2
+    },
+    "margin": 27681,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0201": {
+    "name": "Aomori 1st district",
+    "prefecture": "Aomori",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Jun Tsushima",
+      "party": "LDP",
+      "votes": 72060,
+      "pct": 50.9,
+      "photo": "/static/images/japan_candidates/winner_Jun_Tsushima.png"
+    },
+    "runnerup": {
+      "name": "Sekio Masuta",
+      "party": "CRA",
+      "pct": 32.6
+    },
+    "margin": 25824,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0202": {
+    "name": "Aomori 2nd district",
+    "prefecture": "Aomori",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Junichi Kanda",
+      "party": "LDP",
+      "votes": 104608,
+      "pct": 54.6
+    },
+    "runnerup": {
+      "name": "Kazuhiko Matsuo",
+      "party": "CRA",
+      "pct": 26.6
+    },
+    "margin": 53581,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0203": {
+    "name": "Aomori 3rd district",
+    "prefecture": "Aomori",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Jiro Kimura",
+      "party": "LDP",
+      "votes": 83547,
+      "pct": 52.3
+    },
+    "runnerup": {
+      "name": "Hanako Okada",
+      "party": "CRA",
+      "pct": 42.3
+    },
+    "margin": 15943,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0301": {
+    "name": "Iwate 1st district",
+    "prefecture": "Iwate",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Takeshi Shina",
+      "party": "CRA",
+      "votes": 73209,
+      "pct": 44.2,
+      "photo": "/static/images/japan_candidates/winner_Takeshi_Shina.png"
+    },
+    "runnerup": {
+      "name": "Hiromasa Yonai",
+      "party": "LDP",
+      "pct": 40.9
+    },
+    "margin": 5398,
+    "previousParty": "CRA",
+    "status": "CRA hold"
+  },
+  "JP-0302": {
+    "name": "Iwate 2nd district",
+    "prefecture": "Iwate",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Shun'ichi Suzuki",
+      "party": "LDP",
+      "votes": 123711,
+      "pct": 64.8
+    },
+    "runnerup": {
+      "name": "Makoto Sasaki",
+      "party": "DPFP",
+      "pct": 53.2
+    },
+    "margin": 56417,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0303": {
+    "name": "Iwate 3rd district",
+    "prefecture": "Iwate",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Takashi Fujiwara",
+      "party": "LDP",
+      "votes": 102578,
+      "pct": 48.6
+    },
+    "runnerup": {
+      "name": "Ichirō Ozawa",
+      "party": "CRA",
+      "pct": 37.3
+    },
+    "margin": 23847,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0401": {
+    "name": "Miyagi 1st district",
+    "prefecture": "Miyagi",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Tōru Doi",
+      "party": "LDP",
+      "votes": 110185,
+      "pct": 45.0
+    },
+    "runnerup": {
+      "name": "Akiko Okamoto",
+      "party": "CRA",
+      "pct": 31.9
+    },
+    "margin": 32079,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0402": {
+    "name": "Miyagi 2nd district",
+    "prefecture": "Miyagi",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Katsuyuki Watanabe",
+      "party": "LDP",
+      "votes": 101364,
+      "pct": 41.4
+    },
+    "runnerup": {
+      "name": "Sayuri Kamata",
+      "party": "CRA",
+      "pct": 30.1
+    },
+    "margin": 27669,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0403": {
+    "name": "Miyagi 3rd district",
+    "prefecture": "Miyagi",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Akihiro Nishimura",
+      "party": "LDP",
+      "votes": 83705,
+      "pct": 54.7
+    },
+    "runnerup": {
+      "name": "Tsuyoshi Yanagisawa",
+      "party": "CRA",
+      "pct": 30.9
+    },
+    "margin": 36402,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0404": {
+    "name": "Miyagi 4th district",
+    "prefecture": "Miyagi",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Chisato Morishita",
+      "party": "LDP",
+      "votes": 124250,
+      "pct": 57.1,
+      "photo": "/static/images/japan_candidates/winner_Chisato_Morishita.png"
+    },
+    "runnerup": {
+      "name": "Jun Azumi",
+      "party": "CRA",
+      "pct": 36.2
+    },
+    "margin": 45579,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0405": {
+    "name": "Miyagi 5th district",
+    "prefecture": "Miyagi",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Itsunori Onodera",
+      "party": "LDP",
+      "votes": 138094,
+      "pct": 77.4
+    },
+    "runnerup": {
+      "name": "Tsuneharu Sakai",
+      "party": "CRA",
+      "pct": 17.2
+    },
+    "margin": 107403,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0501": {
+    "name": "Akita 1st district",
+    "prefecture": "Akita",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Hiroyuki Togashi",
+      "party": "LDP",
+      "votes": 65940,
+      "pct": 46.5
+    },
+    "runnerup": {
+      "name": "Sachiko Kimura",
+      "party": "DPFP",
+      "pct": 18.0
+    },
+    "margin": 40430,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0502": {
+    "name": "Akita 2nd district",
+    "prefecture": "Akita",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Junji Fukuhara",
+      "party": "LDP",
+      "votes": 70352,
+      "pct": 55.0
+    },
+    "runnerup": {
+      "name": "Takashi Midorikawa",
+      "party": "CRA",
+      "pct": 45.0
+    },
+    "margin": 12686,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0503": {
+    "name": "Akita 3rd district",
+    "prefecture": "Akita",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Toshihide Muraoka",
+      "party": "DPFP",
+      "votes": 87573,
+      "pct": 50.7,
+      "photo": "/static/images/japan_candidates/winner_Toshihide_Muraoka.png"
+    },
+    "runnerup": {
+      "name": "Nobuhide Minorikawa",
+      "party": "LDP",
+      "pct": 49.3
+    },
+    "margin": 2510,
+    "previousParty": "DPFP",
+    "status": "DPFP hold"
+  },
+  "JP-0601": {
+    "name": "Yamagata 1st district",
+    "prefecture": "Yamagata",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Hiroaki Endo",
+      "party": "LDP",
+      "votes": 106063,
+      "pct": 61.2
+    },
+    "runnerup": {
+      "name": "Masahiro Harada",
+      "party": "CRA",
+      "pct": 28.0
+    },
+    "margin": 57620,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0602": {
+    "name": "Yamagata 2nd district",
+    "prefecture": "Yamagata",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Norikazu Suzuki",
+      "party": "LDP",
+      "votes": 124512,
+      "pct": 68.3
+    },
+    "runnerup": {
+      "name": "Daijiro Kikuchi",
+      "party": "DPFP",
+      "pct": 27.3
+    },
+    "margin": 74708,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0603": {
+    "name": "Yamagata 3rd district",
+    "prefecture": "Yamagata",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Ayuko Kato",
+      "party": "LDP",
+      "votes": 90730,
+      "pct": 58.2,
+      "photo": "/static/images/japan_candidates/winner_Ayuko_Kato.png"
+    },
+    "runnerup": {
+      "name": "Takuma Ochiai",
+      "party": "CRA",
+      "pct": 20.8
+    },
+    "margin": 58298,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0701": {
+    "name": "Fukushima 1st district",
+    "prefecture": "Fukushima",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Naotoshi Nishiyama",
+      "party": "LDP",
+      "votes": 99531,
+      "pct": 45.2
+    },
+    "runnerup": {
+      "name": "Emi Kaneko",
+      "party": "CRA",
+      "pct": 42.5
+    },
+    "margin": 6060,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0702": {
+    "name": "Fukushima 2nd district",
+    "prefecture": "Fukushima",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Taku Nemoto",
+      "party": "LDP",
+      "votes": 128948,
+      "pct": 52.0
+    },
+    "runnerup": {
+      "name": "Kōichirō Genba",
+      "party": "CRA",
+      "pct": 36.4
+    },
+    "margin": 38802,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0703": {
+    "name": "Fukushima 3rd district",
+    "prefecture": "Fukushima",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Kentaro Uesugi",
+      "party": "LDP",
+      "votes": 107649,
+      "pct": 57.0
+    },
+    "runnerup": {
+      "name": "Shinji Oguma",
+      "party": "CRA",
+      "pct": 40.8
+    },
+    "margin": 30638,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0704": {
+    "name": "Fukushima 4th district",
+    "prefecture": "Fukushima",
+    "block": "Tohoku",
+    "winner": {
+      "name": "Ryutaro Sakamoto",
+      "party": "LDP",
+      "votes": 100795,
+      "pct": 49.3
+    },
+    "runnerup": {
+      "name": "Yuki Saito",
+      "party": "CRA",
+      "pct": 26.8
+    },
+    "margin": 46123,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0801": {
+    "name": "Ibaraki 1st district",
+    "prefecture": "Ibaraki",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Yoshinori Tadokoro",
+      "party": "LDP",
+      "votes": 87570,
+      "pct": 41.6
+    },
+    "runnerup": {
+      "name": "Nobuyuki Fukushima",
+      "party": "IND",
+      "pct": 40.3
+    },
+    "margin": 2867,
+    "previousParty": "IND",
+    "status": "LDP gain from Ind."
+  },
+  "JP-0802": {
+    "name": "Ibaraki 2nd district",
+    "prefecture": "Ibaraki",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Fukushiro Nukaga",
+      "party": "LDP",
+      "votes": 74491,
+      "pct": 54.2,
+      "photo": "/static/images/japan_candidates/winner_Fukushiro_Nukaga.png"
+    },
+    "runnerup": {
+      "name": "Takumi Onuma",
+      "party": "CRA",
+      "pct": 22.2
+    },
+    "margin": 44009,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0803": {
+    "name": "Ibaraki 3rd district",
+    "prefecture": "Ibaraki",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Yasuhiro Hanashi",
+      "party": "LDP",
+      "votes": 103231,
+      "pct": 51.3,
+      "photo": "/static/images/japan_candidates/winner_Yasuhiro_Hanashi.png"
+    },
+    "runnerup": {
+      "name": "Hiroki Kajioka",
+      "party": "CRA",
+      "pct": 27.9
+    },
+    "margin": 47088,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0804": {
+    "name": "Ibaraki 4th district",
+    "prefecture": "Ibaraki",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Hiroshi Kajiyama",
+      "party": "LDP",
+      "votes": 106286,
+      "pct": 83.1
+    },
+    "runnerup": {
+      "name": "Tsubasa Yoshida",
+      "party": "JCP",
+      "pct": 16.9
+    },
+    "margin": 84676,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0805": {
+    "name": "Ibaraki 5th district",
+    "prefecture": "Ibaraki",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Satoshi Asano",
+      "party": "DPFP",
+      "votes": 70438,
+      "pct": 60.4,
+      "photo": "/static/images/japan_candidates/winner_Satoshi_Asano.png"
+    },
+    "runnerup": {
+      "name": "Takumi Suzuki",
+      "party": "LDP",
+      "pct": 39.6
+    },
+    "margin": 24297,
+    "previousParty": "DPFP",
+    "status": "DPFP hold"
+  },
+  "JP-0806": {
+    "name": "Ibaraki 6th district",
+    "prefecture": "Ibaraki",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Ayano Kunimitsu",
+      "party": "LDP",
+      "votes": 107388,
+      "pct": 43.2,
+      "photo": "/static/images/japan_candidates/winner_Ayano_Kunimitsu.png"
+    },
+    "runnerup": {
+      "name": "Yamato Aoyama",
+      "party": "IND",
+      "pct": 42.2
+    },
+    "margin": 2544,
+    "previousParty": "IND",
+    "status": "LDP gain from Ind."
+  },
+  "JP-0807": {
+    "name": "Ibaraki 7th district",
+    "prefecture": "Ibaraki",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Hayato Nakamura",
+      "party": "IND",
+      "votes": 84930,
+      "pct": 52.5
+    },
+    "runnerup": {
+      "name": "Keiko Nagaoka",
+      "party": "LDP",
+      "pct": 47.5
+    },
+    "margin": 8230,
+    "previousParty": "IND",
+    "status": "Ind. hold"
+  },
+  "JP-0901": {
+    "name": "Tochigi 1st district",
+    "prefecture": "Tochigi",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Hajime Funada",
+      "party": "LDP",
+      "votes": 85199,
+      "pct": 40.5
+    },
+    "runnerup": {
+      "name": "Atsushi Koike",
+      "party": "CRA",
+      "pct": 21.5
+    },
+    "margin": 39956,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-0902": {
+    "name": "Tochigi 2nd district",
+    "prefecture": "Tochigi",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Kiyoshi Igarashi",
+      "party": "LDP",
+      "votes": 66681,
+      "pct": 51.8,
+      "photo": "/static/images/japan_candidates/winner_Kiyoshi_Igarashi.png"
+    },
+    "runnerup": {
+      "name": "Akio Fukuda",
+      "party": "CRA",
+      "pct": 35.1
+    },
+    "margin": 21552,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0903": {
+    "name": "Tochigi 3rd district",
+    "prefecture": "Tochigi",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Shintaro Watanabe",
+      "party": "IND",
+      "votes": 58483,
+      "pct": 43.9,
+      "photo": "/static/images/japan_candidates/winner_Shintaro_Watanabe.png"
+    },
+    "runnerup": {
+      "name": "Kazuo Yana",
+      "party": "LDP",
+      "pct": 40.6
+    },
+    "margin": 4508,
+    "previousParty": "LDP",
+    "status": "Ind. gain from LDP"
+  },
+  "JP-0904": {
+    "name": "Tochigi 4th district",
+    "prefecture": "Tochigi",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Masaru Ishizaka",
+      "party": "LDP",
+      "votes": 87743,
+      "pct": 47.1
+    },
+    "runnerup": {
+      "name": "Takao Fujioka",
+      "party": "CRA",
+      "pct": 39.9
+    },
+    "margin": 13278,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-0905": {
+    "name": "Tochigi 5th district",
+    "prefecture": "Tochigi",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Toshimitsu Motegi",
+      "party": "LDP",
+      "votes": 110743,
+      "pct": 68.2,
+      "photo": "/static/images/japan_candidates/winner_Toshimitsu_Motegi.png"
+    },
+    "runnerup": {
+      "name": "Takafumi Terada",
+      "party": "DPFP",
+      "pct": 12.1
+    },
+    "margin": 91117,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1001": {
+    "name": "Gunma 1st district",
+    "prefecture": "Gunma",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Yasutaka Nakasone",
+      "party": "LDP",
+      "votes": 103316,
+      "pct": 61.6,
+      "photo": "/static/images/japan_candidates/winner_Yasutaka_Nakasone.png"
+    },
+    "runnerup": {
+      "name": "Masatake Kawamura",
+      "party": "CRA",
+      "pct": 28.8
+    },
+    "margin": 54992,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1002": {
+    "name": "Gunma 2nd district",
+    "prefecture": "Gunma",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Toshiro Ino",
+      "party": "LDP",
+      "votes": 84167,
+      "pct": 52.7
+    },
+    "runnerup": {
+      "name": "Kazutaka Hara",
+      "party": "DPFP",
+      "pct": 13.9
+    },
+    "margin": 61940,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1003": {
+    "name": "Gunma 3rd district",
+    "prefecture": "Gunma",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Hiroyoshi Sasagawa",
+      "party": "LDP",
+      "votes": 96283,
+      "pct": 61.5
+    },
+    "runnerup": {
+      "name": "Kaichi Hasegawa",
+      "party": "CRA",
+      "pct": 38.5
+    },
+    "margin": 36079,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1004": {
+    "name": "Gunma 4th district",
+    "prefecture": "Gunma",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Tatsuo Fukuda",
+      "party": "LDP",
+      "votes": 84938,
+      "pct": 53.4
+    },
+    "runnerup": {
+      "name": "Hitomi Aoki",
+      "party": "Sanseito",
+      "pct": 22.6
+    },
+    "margin": 49032,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1005": {
+    "name": "Gunma 5th district",
+    "prefecture": "Gunma",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Yūko Obuchi",
+      "party": "LDP",
+      "votes": 107356,
+      "pct": 68.6
+    },
+    "runnerup": {
+      "name": "Tomoki Kogure",
+      "party": "Sanseito",
+      "pct": 31.4
+    },
+    "margin": 58169,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1101": {
+    "name": "Saitama 1st district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Hideki Murai",
+      "party": "LDP",
+      "votes": 121002,
+      "pct": 55.7,
+      "photo": "/static/images/japan_candidates/winner_Hideki_Murai.png"
+    },
+    "runnerup": {
+      "name": "Koichi Takemasa",
+      "party": "CRA",
+      "pct": 31.3
+    },
+    "margin": 53022,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1102": {
+    "name": "Saitama 2nd district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Yoshitaka Shindō",
+      "party": "LDP",
+      "votes": 75209,
+      "pct": 41.8,
+      "photo": "/static/images/japan_candidates/winner_Yoshitaka_Shind.png"
+    },
+    "runnerup": {
+      "name": "Hayato Hosoya",
+      "party": "DPFP",
+      "pct": 25.3
+    },
+    "margin": 29688,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1103": {
+    "name": "Saitama 3rd district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Hitoshi Kikawada",
+      "party": "LDP",
+      "votes": 96335,
+      "pct": 52.2
+    },
+    "runnerup": {
+      "name": "Chiharu Takeuchi",
+      "party": "CRA",
+      "pct": 32.7
+    },
+    "margin": 35905,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1104": {
+    "name": "Saitama 4th district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Yasushi Hosaka",
+      "party": "LDP",
+      "votes": 110312,
+      "pct": 52.9,
+      "photo": "/static/images/japan_candidates/winner_Yasushi_Hosaka.png"
+    },
+    "runnerup": {
+      "name": "Mitsuhiro Kishida",
+      "party": "DPFP",
+      "pct": 27.1
+    },
+    "margin": 53730,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1105": {
+    "name": "Saitama 5th district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Yutaka Ihara",
+      "party": "LDP",
+      "votes": 104836,
+      "pct": 47.4
+    },
+    "runnerup": {
+      "name": "Yukio Edano",
+      "party": "CRA",
+      "pct": 41.0
+    },
+    "margin": 14041,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1106": {
+    "name": "Saitama 6th district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Akihito Obana",
+      "party": "LDP",
+      "votes": 91049,
+      "pct": 41.0
+    },
+    "runnerup": {
+      "name": "Atsushi Oshima",
+      "party": "CRA",
+      "pct": 36.7
+    },
+    "margin": 9540,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1107": {
+    "name": "Saitama 7th district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Hideyuki Nakano",
+      "party": "LDP",
+      "votes": 107470,
+      "pct": 57.2
+    },
+    "runnerup": {
+      "name": "Yasuko Komiyama",
+      "party": "CRA",
+      "pct": 42.8
+    },
+    "margin": 27037,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1108": {
+    "name": "Saitama 8th district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Masahiko Shibayama",
+      "party": "LDP",
+      "votes": 118529,
+      "pct": 52.4
+    },
+    "runnerup": {
+      "name": "Tomoko Ichiki",
+      "party": "CRA",
+      "pct": 30.0
+    },
+    "margin": 50704,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1109": {
+    "name": "Saitama 9th district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Taku Otsuka",
+      "party": "LDP",
+      "votes": 112062,
+      "pct": 55.0,
+      "photo": "/static/images/japan_candidates/winner_Taku_Otsuka.png"
+    },
+    "runnerup": {
+      "name": "Shinji Sugimura",
+      "party": "CRA",
+      "pct": 45.0
+    },
+    "margin": 20257,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1110": {
+    "name": "Saitama 10th district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Susumu Yamaguchi",
+      "party": "LDP",
+      "votes": 95847,
+      "pct": 55.3
+    },
+    "runnerup": {
+      "name": "Yūnosuke Sakamoto",
+      "party": "CRA",
+      "pct": 44.7
+    },
+    "margin": 18362,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1111": {
+    "name": "Saitama 11th district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Ryuji Koizumi",
+      "party": "LDP",
+      "votes": 88744,
+      "pct": 53.4,
+      "photo": "/static/images/japan_candidates/winner_Ryuji_Koizumi.png"
+    },
+    "runnerup": {
+      "name": "Makoto Shimada",
+      "party": "CRA",
+      "pct": 19.5
+    },
+    "margin": 56236,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1112": {
+    "name": "Saitama 12th district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Atsushi Nonaka",
+      "party": "LDP",
+      "votes": 102382,
+      "pct": 55.8,
+      "photo": "/static/images/japan_candidates/winner_Atsushi_Nonaka.png"
+    },
+    "runnerup": {
+      "name": "Toshikazu Morita",
+      "party": "CRA",
+      "pct": 44.2
+    },
+    "margin": 21279,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1113": {
+    "name": "Saitama 13th district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Hiromi Mitsubayashi",
+      "party": "LDP",
+      "votes": 75992,
+      "pct": 39.3,
+      "photo": "/static/images/japan_candidates/winner_Hiromi_Mitsubayashi.png"
+    },
+    "runnerup": {
+      "name": "Mikihiko Hashimoto",
+      "party": "DPFP",
+      "pct": 36.0
+    },
+    "margin": 6528,
+    "previousParty": "DPFP",
+    "status": "LDP gain from DPFP"
+  },
+  "JP-1114": {
+    "name": "Saitama 14th district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Makoto Fujita",
+      "party": "LDP",
+      "votes": 77481,
+      "pct": 40.7
+    },
+    "runnerup": {
+      "name": "Yoshihiro Suzuki",
+      "party": "DPFP",
+      "pct": 37.0
+    },
+    "margin": 7095,
+    "previousParty": "DPFP",
+    "status": "LDP gain from DPFP"
+  },
+  "JP-1115": {
+    "name": "Saitama 15th district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Ryosei Tanaka",
+      "party": "LDP",
+      "votes": 114320,
+      "pct": 52.3
+    },
+    "runnerup": {
+      "name": "Tsuneko Oyamada",
+      "party": "CRA",
+      "pct": 26.1
+    },
+    "margin": 57314,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1116": {
+    "name": "Saitama 16th district",
+    "prefecture": "Saitama",
+    "block": "Northern Kanto",
+    "winner": {
+      "name": "Shinako Tsuchiya",
+      "party": "LDP",
+      "votes": 98187,
+      "pct": 55.8,
+      "photo": "/static/images/japan_candidates/winner_Shinako_Tsuchiya.png"
+    },
+    "runnerup": {
+      "name": "Sota Misumi",
+      "party": "CRA",
+      "pct": 36.5
+    },
+    "margin": 34035,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1201": {
+    "name": "Chiba 1st district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Hiroaki Kadoyama",
+      "party": "LDP",
+      "votes": 109771,
+      "pct": 46.8
+    },
+    "runnerup": {
+      "name": "Kaname Tajima",
+      "party": "CRA",
+      "pct": 38.9
+    },
+    "margin": 18622,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1202": {
+    "name": "Chiba 2nd district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Takayuki Kobayashi",
+      "party": "LDP",
+      "votes": 107933,
+      "pct": 67.5,
+      "photo": "/static/images/japan_candidates/winner_Takayuki_Kobayashi.png"
+    },
+    "runnerup": {
+      "name": "Yumi Sato",
+      "party": "CRA",
+      "pct": 23.3
+    },
+    "margin": 70640,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1203": {
+    "name": "Chiba 3rd district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Hirokazu Matsuno",
+      "party": "LDP",
+      "votes": 86687,
+      "pct": 52.0
+    },
+    "runnerup": {
+      "name": "Kazumasa Okajima",
+      "party": "CRA",
+      "pct": 29.2
+    },
+    "margin": 37998,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1204": {
+    "name": "Chiba 4th district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Yusuke Kashima",
+      "party": "LDP",
+      "votes": 106236,
+      "pct": 48.2
+    },
+    "runnerup": {
+      "name": "Hideyuki Mizunuma",
+      "party": "CRA",
+      "pct": 32.5
+    },
+    "margin": 34538,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1205": {
+    "name": "Chiba 5th district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Arfiya Eri",
+      "party": "LDP",
+      "votes": 85073,
+      "pct": 36.5,
+      "photo": "/static/images/japan_candidates/winner_Arfiya_Eri.png"
+    },
+    "runnerup": {
+      "name": "Junko Okano",
+      "party": "DPFP",
+      "pct": 22.9
+    },
+    "margin": 31541,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1206": {
+    "name": "Chiba 6th district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Hiromichi Watanabe",
+      "party": "LDP",
+      "votes": 89662,
+      "pct": 40.5,
+      "photo": "/static/images/japan_candidates/winner_Hiromichi_Watanabe.png"
+    },
+    "runnerup": {
+      "name": "Junko Ando",
+      "party": "CRA",
+      "pct": 26.4
+    },
+    "margin": 31227,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1207": {
+    "name": "Chiba 7th district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Ken Saitō",
+      "party": "LDP",
+      "votes": 100339,
+      "pct": 64.0,
+      "photo": "/static/images/japan_candidates/winner_Ken_Sait.png"
+    },
+    "runnerup": {
+      "name": "Akihiro Hayashida",
+      "party": "DPFP",
+      "pct": 25.7
+    },
+    "margin": 60038,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1208": {
+    "name": "Chiba 8th district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Izumi Matsumoto",
+      "party": "LDP",
+      "votes": 95279,
+      "pct": 49.1
+    },
+    "runnerup": {
+      "name": "Satoshi Honjō",
+      "party": "CRA",
+      "pct": 32.3
+    },
+    "margin": 32495,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1209": {
+    "name": "Chiba 9th district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Hisato Tamiya",
+      "party": "LDP",
+      "votes": 89146,
+      "pct": 44.2
+    },
+    "runnerup": {
+      "name": "Soichiro Okuno",
+      "party": "CRA",
+      "pct": 34.4
+    },
+    "margin": 19702,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1210": {
+    "name": "Chiba 10th district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Masaaki Koike",
+      "party": "LDP",
+      "votes": 95358,
+      "pct": 61.1
+    },
+    "runnerup": {
+      "name": "Hajime Yatagawa",
+      "party": "CRA",
+      "pct": 32.6
+    },
+    "margin": 44402,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1211": {
+    "name": "Chiba 11th district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Eisuke Mori",
+      "party": "LDP",
+      "votes": 102843,
+      "pct": 61.5,
+      "photo": "/static/images/japan_candidates/winner_Eisuke_Mori.png"
+    },
+    "runnerup": {
+      "name": "Ryo Tagaya",
+      "party": "CRA",
+      "pct": 30.2
+    },
+    "margin": 52282,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1212": {
+    "name": "Chiba 12th district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Yasukazu Hamada",
+      "party": "LDP",
+      "votes": 129997,
+      "pct": 71.5
+    },
+    "runnerup": {
+      "name": "Yuya Oosuki",
+      "party": "IND",
+      "pct": 18.8
+    },
+    "margin": 95727,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1213": {
+    "name": "Chiba 13th district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Hisashi Matsumoto",
+      "party": "LDP",
+      "votes": 121796,
+      "pct": 53.9,
+      "photo": "/static/images/japan_candidates/winner_Hisashi_Matsumoto.png"
+    },
+    "runnerup": {
+      "name": "Shin Miyakawa",
+      "party": "CRA",
+      "pct": 31.9
+    },
+    "margin": 49562,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1214": {
+    "name": "Chiba 14th district",
+    "prefecture": "Chiba",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Yoshihiko Noda",
+      "party": "CRA",
+      "votes": 99324,
+      "pct": 45.0,
+      "photo": "/static/images/japan_candidates/winner_Yoshihiko_Noda.png"
+    },
+    "runnerup": {
+      "name": "Harunobu Nagano",
+      "party": "LDP",
+      "pct": 39.0
+    },
+    "margin": 13263,
+    "previousParty": "CRA",
+    "status": "CRA hold"
+  },
+  "JP-1301": {
+    "name": "Tokyo 1st district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Miki Yamada",
+      "party": "LDP",
+      "votes": 82622,
+      "pct": 43.0,
+      "photo": "/static/images/japan_candidates/winner_Miki_Yamada.png"
+    },
+    "runnerup": {
+      "name": "Banri Kaieda",
+      "party": "CRA",
+      "pct": 25.4
+    },
+    "margin": 33792,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1302": {
+    "name": "Tokyo 2nd district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Kiyoto Tsuji",
+      "party": "LDP",
+      "votes": 84690,
+      "pct": 43.3,
+      "photo": "/static/images/japan_candidates/winner_Kiyoto_Tsuji.png"
+    },
+    "runnerup": {
+      "name": "Kiichirō Hatoyama",
+      "party": "DPFP",
+      "pct": 18.4
+    },
+    "margin": 48669,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1303": {
+    "name": "Tokyo 3rd district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Hirotaka Ishihara",
+      "party": "LDP",
+      "votes": 93158,
+      "pct": 42.6
+    },
+    "runnerup": {
+      "name": "Yumiko Abe",
+      "party": "CRA",
+      "pct": 24.5
+    },
+    "margin": 39574,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1304": {
+    "name": "Tokyo 4th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Masaaki Taira",
+      "party": "LDP",
+      "votes": 114054,
+      "pct": 49.4
+    },
+    "runnerup": {
+      "name": "Masae Ido",
+      "party": "DPFP",
+      "pct": 24.1
+    },
+    "margin": 58444,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1305": {
+    "name": "Tokyo 5th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Yoshio Tezuka",
+      "party": "LDP",
+      "votes": 89078,
+      "pct": 39.1,
+      "photo": "/static/images/japan_candidates/winner_Yoshio_Tezuka.png"
+    },
+    "runnerup": {
+      "name": "Yoshio Tezuka",
+      "party": "CRA",
+      "pct": 25.5
+    },
+    "margin": 30914,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1306": {
+    "name": "Tokyo 6th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Shōgo Azemoto",
+      "party": "LDP",
+      "votes": 90077,
+      "pct": 37.7
+    },
+    "runnerup": {
+      "name": "Takayuki Ochiai",
+      "party": "CRA",
+      "pct": 33.2
+    },
+    "margin": 10815,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1307": {
+    "name": "Tokyo 7th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Tamayo Marukawa",
+      "party": "LDP",
+      "votes": 80421,
+      "pct": 34.5,
+      "photo": "/static/images/japan_candidates/winner_Tamayo_Marukawa.png"
+    },
+    "runnerup": {
+      "name": "Akihiro Matsuo",
+      "party": "CRA",
+      "pct": 22.5
+    },
+    "margin": 27845,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1308": {
+    "name": "Tokyo 8th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Hiroko Kado",
+      "party": "LDP",
+      "votes": 108020,
+      "pct": 44.3
+    },
+    "runnerup": {
+      "name": "Harumi Yoshida",
+      "party": "CRA",
+      "pct": 31.8
+    },
+    "margin": 30400,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1309": {
+    "name": "Tokyo 9th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Isshu Sugawara",
+      "party": "LDP",
+      "votes": 78927,
+      "pct": 43.0
+    },
+    "runnerup": {
+      "name": "Issei Yamagishi",
+      "party": "CRA",
+      "pct": 30.6
+    },
+    "margin": 22752,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1310": {
+    "name": "Tokyo 10th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Hayato Suzuki",
+      "party": "LDP",
+      "votes": 126044,
+      "pct": 49.1,
+      "photo": "/static/images/japan_candidates/winner_Hayato_Suzuki.png"
+    },
+    "runnerup": {
+      "name": "Yosuke Suzuki",
+      "party": "CRA",
+      "pct": 26.3
+    },
+    "margin": 58469,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1311": {
+    "name": "Tokyo 11th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Hakubun Shimomura",
+      "party": "LDP",
+      "votes": 69077,
+      "pct": 31.5,
+      "photo": "/static/images/japan_candidates/winner_Hakubun_Shimomura.png"
+    },
+    "runnerup": {
+      "name": "Yukihiko Akutsu",
+      "party": "CRA",
+      "pct": 24.2
+    },
+    "margin": 16076,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1312": {
+    "name": "Tokyo 12th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Kei Takagi",
+      "party": "LDP",
+      "votes": 78774,
+      "pct": 35.0,
+      "photo": "/static/images/japan_candidates/winner_Kei_Takagi.png"
+    },
+    "runnerup": {
+      "name": "Shota Nakahara",
+      "party": "CRA",
+      "pct": 19.6
+    },
+    "margin": 34640,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1313": {
+    "name": "Tokyo 13th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Shin Tsuchida",
+      "party": "LDP",
+      "votes": 94680,
+      "pct": 46.6,
+      "photo": "/static/images/japan_candidates/winner_Shin_Tsuchida.png"
+    },
+    "runnerup": {
+      "name": "Yosuke Mori",
+      "party": "DPFP",
+      "pct": 32.5
+    },
+    "margin": 28540,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1314": {
+    "name": "Tokyo 14th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Midori Matsushima",
+      "party": "LDP",
+      "votes": 109892,
+      "pct": 50.2,
+      "photo": "/static/images/japan_candidates/winner_Midori_Matsushima.png"
+    },
+    "runnerup": {
+      "name": "Takanori Chonan",
+      "party": "DPFP",
+      "pct": 22.5
+    },
+    "margin": 60580,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1315": {
+    "name": "Tokyo 15th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Kōki Ōzora",
+      "party": "LDP",
+      "votes": 109489,
+      "pct": 42.5,
+      "photo": "/static/images/japan_candidates/winner_K_ki_zora.png"
+    },
+    "runnerup": {
+      "name": "Natsumi Sakai",
+      "party": "CRA",
+      "pct": 27.5
+    },
+    "margin": 38578,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1316": {
+    "name": "Tokyo 16th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Yohei Onishi",
+      "party": "LDP",
+      "votes": 92858,
+      "pct": 44.6
+    },
+    "runnerup": {
+      "name": "Katsuyuki Shibata",
+      "party": "CRA",
+      "pct": 24.8
+    },
+    "margin": 41331,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1317": {
+    "name": "Tokyo 17th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Katsuei Hirasawa",
+      "party": "LDP",
+      "votes": 73234,
+      "pct": 36.2
+    },
+    "runnerup": {
+      "name": "Mari Sorita",
+      "party": "CRA",
+      "pct": 22.0
+    },
+    "margin": 28640,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1318": {
+    "name": "Tokyo 18th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Kaoru Fukuda",
+      "party": "LDP",
+      "votes": 117383,
+      "pct": 47.7
+    },
+    "runnerup": {
+      "name": "Reiko Matsushita",
+      "party": "CRA",
+      "pct": 28.3
+    },
+    "margin": 47661,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1319": {
+    "name": "Tokyo 19th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Yohei Matsumoto",
+      "party": "LDP",
+      "votes": 93697,
+      "pct": 45.9
+    },
+    "runnerup": {
+      "name": "Yoshinori Suematsu",
+      "party": "CRA",
+      "pct": 26.6
+    },
+    "margin": 39352,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1320": {
+    "name": "Tokyo 20th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Seiji Kihara",
+      "party": "LDP",
+      "votes": 108985,
+      "pct": 48.6,
+      "photo": "/static/images/japan_candidates/winner_Seiji_Kihara.png"
+    },
+    "runnerup": {
+      "name": "Kentaro Onishi",
+      "party": "DPFP",
+      "pct": 20.9
+    },
+    "margin": 62075,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1321": {
+    "name": "Tokyo 1st district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Kiyoshi Odawara",
+      "party": "LDP",
+      "votes": 97494,
+      "pct": 42.6,
+      "photo": "/static/images/japan_candidates/winner_Kiyoshi_Odawara.png"
+    },
+    "runnerup": {
+      "name": "Retsu Suzuki",
+      "party": "CRA",
+      "pct": 28.7
+    },
+    "margin": 31781,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1322": {
+    "name": "Tokyo 2nd district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Tatsuya Ito",
+      "party": "LDP",
+      "votes": 132689,
+      "pct": 51.5
+    },
+    "runnerup": {
+      "name": "Ikuo Yamahana",
+      "party": "CRA",
+      "pct": 33.9
+    },
+    "margin": 45195,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1323": {
+    "name": "Tokyo 3rd district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Shinichiro Kawamatsu",
+      "party": "LDP",
+      "votes": 92171,
+      "pct": 45.3
+    },
+    "runnerup": {
+      "name": "Shunsuke Ito",
+      "party": "CRA",
+      "pct": 34.4
+    },
+    "margin": 22263,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1324": {
+    "name": "Tokyo 24th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Kōichi Hagiuda",
+      "party": "LDP",
+      "votes": 85806,
+      "pct": 41.1,
+      "photo": "/static/images/japan_candidates/winner_K_ichi_Hagiuda.png"
+    },
+    "runnerup": {
+      "name": "Yu Hosogai",
+      "party": "CRA",
+      "pct": 33.9
+    },
+    "margin": 15025,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1325": {
+    "name": "Tokyo 25th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Shinji Inoue",
+      "party": "LDP",
+      "votes": 109606,
+      "pct": 50.5
+    },
+    "runnerup": {
+      "name": "Karen Yoda",
+      "party": "CRA",
+      "pct": 23.1
+    },
+    "margin": 59387,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1326": {
+    "name": "Tokyo 26th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Ueki Imaoka",
+      "party": "LDP",
+      "votes": 92329,
+      "pct": 34.7
+    },
+    "runnerup": {
+      "name": "Jin Matsubara",
+      "party": "IND",
+      "pct": 30.8
+    },
+    "margin": 10210,
+    "previousParty": "IND",
+    "status": "LDP gain from Ind."
+  },
+  "JP-1327": {
+    "name": "Tokyo 27th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Yuichi Kurosaki",
+      "party": "LDP",
+      "votes": 85249,
+      "pct": 38.1
+    },
+    "runnerup": {
+      "name": "Akira Nagatsuma",
+      "party": "CRA",
+      "pct": 36.2
+    },
+    "margin": 4252,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1328": {
+    "name": "Tokyo 28th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Takao Ando",
+      "party": "LDP",
+      "votes": 69037,
+      "pct": 36.6
+    },
+    "runnerup": {
+      "name": "Satoshi Takamatsu",
+      "party": "CRA",
+      "pct": 22.0
+    },
+    "margin": 27555,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1329": {
+    "name": "Tokyo 29th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Kosuke Nagasawa",
+      "party": "LDP",
+      "votes": 80538,
+      "pct": 41.4
+    },
+    "runnerup": {
+      "name": "Taketsuka Kimura",
+      "party": "CRA",
+      "pct": 23.3
+    },
+    "margin": 35180,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1330": {
+    "name": "Tokyo 30th district",
+    "prefecture": "Tokyo",
+    "block": "Tokyo",
+    "winner": {
+      "name": "Akihisa Nagashima",
+      "party": "LDP",
+      "votes": 110453,
+      "pct": 45.2,
+      "photo": "/static/images/japan_candidates/winner_Akihisa_Nagashima.png"
+    },
+    "runnerup": {
+      "name": "Eri Igarashi",
+      "party": "CRA",
+      "pct": 33.1
+    },
+    "margin": 29371,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1401": {
+    "name": "Kanagawa 1st district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Natsuko Maruo",
+      "party": "LDP",
+      "votes": 121899,
+      "pct": 53.1
+    },
+    "runnerup": {
+      "name": "Go Shinohara",
+      "party": "CRA",
+      "pct": 34.9
+    },
+    "margin": 41786,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1402": {
+    "name": "Kanagawa 2nd district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Shōbun Nitta",
+      "party": "LDP",
+      "votes": 112930,
+      "pct": 47.9
+    },
+    "runnerup": {
+      "name": "Chie Katayama",
+      "party": "DPFP",
+      "pct": 19.5
+    },
+    "margin": 66983,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1403": {
+    "name": "Kanagawa 3rd district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Kenji Nakanishi",
+      "party": "LDP",
+      "votes": 114485,
+      "pct": 47.7,
+      "photo": "/static/images/japan_candidates/winner_Kenji_Nakanishi.png"
+    },
+    "runnerup": {
+      "name": "Taketo Nakamura",
+      "party": "CRA",
+      "pct": 20.2
+    },
+    "margin": 66025,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1404": {
+    "name": "Kanagawa 4th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Marina Nagata",
+      "party": "LDP",
+      "votes": 93954,
+      "pct": 47.6
+    },
+    "runnerup": {
+      "name": "Yuki Waseda",
+      "party": "CRA",
+      "pct": 42.0
+    },
+    "margin": 11015,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1405": {
+    "name": "Kanagawa 5th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Manabu Sakai",
+      "party": "LDP",
+      "votes": 99726,
+      "pct": 49.7
+    },
+    "runnerup": {
+      "name": "Makoto Yamazaki",
+      "party": "CRA",
+      "pct": 26.7
+    },
+    "margin": 46133,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1406": {
+    "name": "Kanagawa 6th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Naoki Furukawa",
+      "party": "LDP",
+      "votes": 120667,
+      "pct": 60.7
+    },
+    "runnerup": {
+      "name": "Yoichiro Aoyagi",
+      "party": "CRA",
+      "pct": 39.3
+    },
+    "margin": 42411,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1407": {
+    "name": "Kanagawa 7th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Keisuke Suzuki",
+      "party": "LDP",
+      "votes": 107464,
+      "pct": 62.1
+    },
+    "runnerup": {
+      "name": "Kazuma Nakatani",
+      "party": "CRA",
+      "pct": 37.9
+    },
+    "margin": 41940,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1408": {
+    "name": "Kanagawa 8th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Hidehiro Mitani",
+      "party": "LDP",
+      "votes": 140717,
+      "pct": 59.0
+    },
+    "runnerup": {
+      "name": "Kenji Eda",
+      "party": "CRA",
+      "pct": 41.0
+    },
+    "margin": 43046,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1409": {
+    "name": "Kanagawa 9th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Masahiro Uehara",
+      "party": "LDP",
+      "votes": 87531,
+      "pct": 46.6
+    },
+    "runnerup": {
+      "name": "Hirofumi Ryu",
+      "party": "CRA",
+      "pct": 44.8
+    },
+    "margin": 3507,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1410": {
+    "name": "Kanagawa 10th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Kazunori Tanaka",
+      "party": "LDP",
+      "votes": 59967,
+      "pct": 36.1
+    },
+    "runnerup": {
+      "name": "Ryuna Kanemura",
+      "party": "JIP",
+      "pct": 24.2
+    },
+    "margin": 19669,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1411": {
+    "name": "Kanagawa 11th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Shinjirō Koizumi",
+      "party": "LDP",
+      "votes": 149029,
+      "pct": 79.5,
+      "photo": "/static/images/japan_candidates/winner_Shinjir_Koizumi.png"
+    },
+    "runnerup": {
+      "name": "Minoru Tamesou",
+      "party": "JCP",
+      "pct": 10.3
+    },
+    "margin": 129730,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1412": {
+    "name": "Kanagawa 12th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Tsuyoshi Hoshino",
+      "party": "LDP",
+      "votes": 108343,
+      "pct": 49.4,
+      "photo": "/static/images/japan_candidates/winner_Tsuyoshi_Hoshino.png"
+    },
+    "runnerup": {
+      "name": "Tomoko Abe",
+      "party": "CRA",
+      "pct": 35.9
+    },
+    "margin": 29550,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1413": {
+    "name": "Kanagawa 13th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Koichiro Maruta",
+      "party": "LDP",
+      "votes": 95453,
+      "pct": 48.6
+    },
+    "runnerup": {
+      "name": "Hideshi Futori",
+      "party": "CRA",
+      "pct": 39.7
+    },
+    "margin": 17461,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1414": {
+    "name": "Kanagawa 14th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Jiro Akama",
+      "party": "LDP",
+      "votes": 108352,
+      "pct": 52.5,
+      "photo": "/static/images/japan_candidates/winner_Jiro_Akama.png"
+    },
+    "runnerup": {
+      "name": "Yoshihiro Nagatomo",
+      "party": "CRA",
+      "pct": 29.9
+    },
+    "margin": 46632,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1415": {
+    "name": "Kanagawa 15th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Taro Kono",
+      "party": "LDP",
+      "votes": 141580,
+      "pct": 62.5,
+      "photo": "/static/images/japan_candidates/winner_Taro_Kono.png"
+    },
+    "runnerup": {
+      "name": "Yoshimitsu Koyama",
+      "party": "Sanseito",
+      "pct": 17.5
+    },
+    "margin": 102033,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1416": {
+    "name": "Kanagawa 16th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Masashi Sato",
+      "party": "LDP",
+      "votes": 105984,
+      "pct": 52.9
+    },
+    "runnerup": {
+      "name": "Yuichi Goto",
+      "party": "CRA",
+      "pct": 47.1
+    },
+    "margin": 11520,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1417": {
+    "name": "Kanagawa 17th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Karen Makishima",
+      "party": "LDP",
+      "votes": 106966,
+      "pct": 48.4,
+      "photo": "/static/images/japan_candidates/winner_Karen_Makishima.png"
+    },
+    "runnerup": {
+      "name": "Naomi Sasaki",
+      "party": "CRA",
+      "pct": 30.9
+    },
+    "margin": 38608,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1418": {
+    "name": "Kanagawa 18th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Daishiro Yamagiwa",
+      "party": "LDP",
+      "votes": 76615,
+      "pct": 32.4,
+      "photo": "/static/images/japan_candidates/winner_Daishiro_Yamagiwa.png"
+    },
+    "runnerup": {
+      "name": "Hajime Souno",
+      "party": "CRA",
+      "pct": 22.0
+    },
+    "margin": 24541,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1419": {
+    "name": "Kanagawa 19th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Tsuyoshi Kusama",
+      "party": "LDP",
+      "votes": 83450,
+      "pct": 40.7
+    },
+    "runnerup": {
+      "name": "Jesús Fukasaku",
+      "party": "DPFP",
+      "pct": 37.7
+    },
+    "margin": 6079,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1420": {
+    "name": "Kanagawa 20th district",
+    "prefecture": "Kanagawa",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Yui Kanazawa",
+      "party": "LDP",
+      "votes": 91240,
+      "pct": 49.5
+    },
+    "runnerup": {
+      "name": "Sayuri Otsuka",
+      "party": "CRA",
+      "pct": 36.3
+    },
+    "margin": 24276,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1501": {
+    "name": "Niigata 1st district",
+    "prefecture": "Niigata",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Kou Uchiyama",
+      "party": "LDP",
+      "votes": 92578,
+      "pct": 46.8
+    },
+    "runnerup": {
+      "name": "Chinami Nishimura",
+      "party": "CRA",
+      "pct": 37.0
+    },
+    "margin": 19411,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1502": {
+    "name": "Niigata 2nd district",
+    "prefecture": "Niigata",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Isato Kunisada",
+      "party": "LDP",
+      "votes": 111803,
+      "pct": 49.0
+    },
+    "runnerup": {
+      "name": "Makiko Kikuta",
+      "party": "CRA",
+      "pct": 37.5
+    },
+    "margin": 26201,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1503": {
+    "name": "Niigata 3rd district",
+    "prefecture": "Niigata",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Hiroaki Saito",
+      "party": "LDP",
+      "votes": 115991,
+      "pct": 54.6
+    },
+    "runnerup": {
+      "name": "Takahiro Kuroiwa",
+      "party": "CRA",
+      "pct": 36.0
+    },
+    "margin": 39539,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1504": {
+    "name": "Niigata 4th district",
+    "prefecture": "Niigata",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Eiichiro Washio",
+      "party": "LDP",
+      "votes": 107128,
+      "pct": 53.6,
+      "photo": "/static/images/japan_candidates/winner_Eiichiro_Washio.png"
+    },
+    "runnerup": {
+      "name": "Ryuichi Yoneyama",
+      "party": "CRA",
+      "pct": 31.2
+    },
+    "margin": 44682,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1505": {
+    "name": "Niigata 5th district",
+    "prefecture": "Niigata",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Shuichi Takatori",
+      "party": "LDP",
+      "votes": 104206,
+      "pct": 52.1
+    },
+    "runnerup": {
+      "name": "Mamoru Umetani",
+      "party": "CRA",
+      "pct": 39.6
+    },
+    "margin": 24912,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1601": {
+    "name": "Toyama 1st district",
+    "prefecture": "Toyama",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Hiroshi Nakada",
+      "party": "LDP",
+      "votes": 81875,
+      "pct": 63.4
+    },
+    "runnerup": {
+      "name": "Hiroshi Nakada",
+      "party": "CRA",
+      "pct": 21.5
+    },
+    "margin": 54145,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1602": {
+    "name": "Toyama 2nd district",
+    "prefecture": "Toyama",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Eishun Ueda",
+      "party": "LDP",
+      "votes": 88839,
+      "pct": 74.7
+    },
+    "runnerup": {
+      "name": "Yasuharu Koshikawa",
+      "party": "CRA",
+      "pct": 25.3
+    },
+    "margin": 58735,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1603": {
+    "name": "Toyama 3rd district",
+    "prefecture": "Toyama",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Keiichiro Tachibana",
+      "party": "LDP",
+      "votes": 126981,
+      "pct": 65.9
+    },
+    "runnerup": {
+      "name": "Keita Yamamoto",
+      "party": "DPFP",
+      "pct": 18.5
+    },
+    "margin": 91405,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1701": {
+    "name": "Ishikawa 1st district",
+    "prefecture": "Ishikawa",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Takuo Komori",
+      "party": "LDP",
+      "votes": 83732,
+      "pct": 45.0,
+      "photo": "/static/images/japan_candidates/winner_Takuo_Komori.png"
+    },
+    "runnerup": {
+      "name": "Kai Odake",
+      "party": "DPFP",
+      "pct": 25.9
+    },
+    "margin": 35582,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1702": {
+    "name": "Ishikawa 2nd district",
+    "prefecture": "Ishikawa",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Hajime Sasaki",
+      "party": "LDP",
+      "votes": 139808,
+      "pct": 83.6
+    },
+    "runnerup": {
+      "name": "Hiroshi Sakamoto",
+      "party": "JCP",
+      "pct": 16.4
+    },
+    "margin": 112332,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1703": {
+    "name": "Ishikawa 3rd district",
+    "prefecture": "Ishikawa",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Shoji Nishida",
+      "party": "LDP",
+      "votes": 73034,
+      "pct": 51.9,
+      "photo": "/static/images/japan_candidates/winner_Shoji_Nishida.png"
+    },
+    "runnerup": {
+      "name": "Kazuya Kondo",
+      "party": "CRA",
+      "pct": 46.1
+    },
+    "margin": 8141,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1801": {
+    "name": "Fukui 1st district",
+    "prefecture": "Fukui",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Tomomi Inada",
+      "party": "LDP",
+      "votes": 93292,
+      "pct": 48.1,
+      "photo": "/static/images/japan_candidates/winner_Tomomi_Inada.png"
+    },
+    "runnerup": {
+      "name": "Tsubasa Hatano",
+      "party": "CRA",
+      "pct": 20.1
+    },
+    "margin": 54363,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-1802": {
+    "name": "Fukui 2nd district",
+    "prefecture": "Fukui",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Takeshi Saiki",
+      "party": "LDP",
+      "votes": 78737,
+      "pct": 59.9
+    },
+    "runnerup": {
+      "name": "Hideyuki Tsuji",
+      "party": "CRA",
+      "pct": 40.1
+    },
+    "margin": 26130,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1901": {
+    "name": "Yamanashi 1st district",
+    "prefecture": "Yamanashi",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Shinichi Nakatani",
+      "party": "LDP",
+      "votes": 128168,
+      "pct": 52.3,
+      "photo": "/static/images/japan_candidates/winner_Shinichi_Nakatani.png"
+    },
+    "runnerup": {
+      "name": "Katsuhito Nakajima",
+      "party": "CRA",
+      "pct": 35.9
+    },
+    "margin": 40356,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-1902": {
+    "name": "Yamanashi 2nd district",
+    "prefecture": "Yamanashi",
+    "block": "Southern Kanto",
+    "winner": {
+      "name": "Noriko Horiuchi",
+      "party": "LDP",
+      "votes": 108477,
+      "pct": 81.5
+    },
+    "runnerup": {
+      "name": "Norifumi Souda",
+      "party": "JCP",
+      "pct": 18.5
+    },
+    "margin": 83887,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2001": {
+    "name": "Nagano 1st district",
+    "prefecture": "Nagano",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Kenta Wakabayashi",
+      "party": "LDP",
+      "votes": 119101,
+      "pct": 50.7
+    },
+    "runnerup": {
+      "name": "Takashi Shinohara",
+      "party": "CRA",
+      "pct": 36.8
+    },
+    "margin": 32643,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2002": {
+    "name": "Nagano 2nd district",
+    "prefecture": "Nagano",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Hikaru Fujita",
+      "party": "LDP",
+      "votes": 104107,
+      "pct": 46.7
+    },
+    "runnerup": {
+      "name": "Mitsu Shimojo",
+      "party": "CRA",
+      "pct": 34.0
+    },
+    "margin": 28298,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2003": {
+    "name": "Nagano 3rd district",
+    "prefecture": "Nagano",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Yosei Ide",
+      "party": "LDP",
+      "votes": 111844,
+      "pct": 48.3
+    },
+    "runnerup": {
+      "name": "Takeshi Kōzu",
+      "party": "CRA",
+      "pct": 35.4
+    },
+    "margin": 29922,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2004": {
+    "name": "Nagano 4th district",
+    "prefecture": "Nagano",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Shigeyuki Goto",
+      "party": "LDP",
+      "votes": 77135,
+      "pct": 57.6,
+      "photo": "/static/images/japan_candidates/winner_Shigeyuki_Goto.png"
+    },
+    "runnerup": {
+      "name": "Akihisa Hanaoka",
+      "party": "DPFP",
+      "pct": 25.5
+    },
+    "margin": 43013,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2005": {
+    "name": "Nagano 5th district",
+    "prefecture": "Nagano",
+    "block": "Hokuriku-Shinetsu",
+    "winner": {
+      "name": "Ichiro Miyashita",
+      "party": "LDP",
+      "votes": 98866,
+      "pct": 59.8
+    },
+    "runnerup": {
+      "name": "Junta Fukuda",
+      "party": "CRA",
+      "pct": 40.2
+    },
+    "margin": 32273,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2101": {
+    "name": "Gifu 1st district",
+    "prefecture": "Gifu",
+    "block": "Tokai",
+    "winner": {
+      "name": "Seiko Noda",
+      "party": "LDP",
+      "votes": 90249,
+      "pct": 55.8,
+      "photo": "/static/images/japan_candidates/winner_Seiko_Noda.png"
+    },
+    "runnerup": {
+      "name": "Manabu Hattori",
+      "party": "CRA",
+      "pct": 22.7
+    },
+    "margin": 53592,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2102": {
+    "name": "Gifu 2nd district",
+    "prefecture": "Gifu",
+    "block": "Tokai",
+    "winner": {
+      "name": "Yasufumi Tanahashi",
+      "party": "LDP",
+      "votes": 87826,
+      "pct": 54.6,
+      "photo": "/static/images/japan_candidates/winner_Yasufumi_Tanahashi.png"
+    },
+    "runnerup": {
+      "name": "Miho Nomura",
+      "party": "DPFP",
+      "pct": 27.8
+    },
+    "margin": 43147,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2103": {
+    "name": "Gifu 3rd district",
+    "prefecture": "Gifu",
+    "block": "Tokai",
+    "winner": {
+      "name": "Yoji Muto",
+      "party": "LDP",
+      "votes": 118346,
+      "pct": 53.4,
+      "photo": "/static/images/japan_candidates/winner_Yoji_Muto.png"
+    },
+    "runnerup": {
+      "name": "Akihiro Senda",
+      "party": "DPFP",
+      "pct": 23.0
+    },
+    "margin": 67325,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2104": {
+    "name": "Gifu 4th district",
+    "prefecture": "Gifu",
+    "block": "Tokai",
+    "winner": {
+      "name": "Tomohiro Kato",
+      "party": "LDP",
+      "votes": 103054,
+      "pct": 50.7
+    },
+    "runnerup": {
+      "name": "Masato Imai",
+      "party": "CRA",
+      "pct": 39.1
+    },
+    "margin": 23578,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2105": {
+    "name": "Gifu 5th district",
+    "prefecture": "Gifu",
+    "block": "Tokai",
+    "winner": {
+      "name": "Keiji Furuya",
+      "party": "LDP",
+      "votes": 83214,
+      "pct": 52.1,
+      "photo": "/static/images/japan_candidates/winner_Keiji_Furuya.png"
+    },
+    "runnerup": {
+      "name": "Satoshi Mano",
+      "party": "CRA",
+      "pct": 23.6
+    },
+    "margin": 45584,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2201": {
+    "name": "Shizuoka 1st district",
+    "prefecture": "Shizuoka",
+    "block": "Tokai",
+    "winner": {
+      "name": "Yōko Kamikawa",
+      "party": "LDP",
+      "votes": 127488,
+      "pct": 61.1,
+      "photo": "/static/images/japan_candidates/winner_Y_ko_Kamikawa.png"
+    },
+    "runnerup": {
+      "name": "Shohei Shibata",
+      "party": "DPFP",
+      "pct": 29.5
+    },
+    "margin": 65998,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2202": {
+    "name": "Shizuoka 2nd district",
+    "prefecture": "Shizuoka",
+    "block": "Tokai",
+    "winner": {
+      "name": "Tatsunori Ibayashi",
+      "party": "LDP",
+      "votes": 152012,
+      "pct": 71.1
+    },
+    "runnerup": {
+      "name": "Takeyuki Suzuki",
+      "party": "CRA",
+      "pct": 28.9
+    },
+    "margin": 90097,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2203": {
+    "name": "Shizuoka 3rd district",
+    "prefecture": "Shizuoka",
+    "block": "Tokai",
+    "winner": {
+      "name": "Yuzo Yamamoto",
+      "party": "LDP",
+      "votes": 117738,
+      "pct": 51.8
+    },
+    "runnerup": {
+      "name": "Nobuhiro Koyama",
+      "party": "CRA",
+      "pct": 33.6
+    },
+    "margin": 41229,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2204": {
+    "name": "Shizuoka 4th district",
+    "prefecture": "Shizuoka",
+    "block": "Tokai",
+    "winner": {
+      "name": "Yoichi Fukazawa",
+      "party": "LDP",
+      "votes": 87880,
+      "pct": 51.7
+    },
+    "runnerup": {
+      "name": "Ken Tanaka",
+      "party": "DPFP",
+      "pct": 36.4
+    },
+    "margin": 26089,
+    "previousParty": "DPFP",
+    "status": "LDP gain from DPFP"
+  },
+  "JP-2205": {
+    "name": "Shizuoka 5th district",
+    "prefecture": "Shizuoka",
+    "block": "Tokai",
+    "winner": {
+      "name": "Goshi Hosono",
+      "party": "LDP",
+      "votes": 168511,
+      "pct": 74.8
+    },
+    "runnerup": {
+      "name": "Masayoshi Nakamura",
+      "party": "CRA",
+      "pct": 19.3
+    },
+    "margin": 125094,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2206": {
+    "name": "Shizuoka 6th district",
+    "prefecture": "Shizuoka",
+    "block": "Tokai",
+    "winner": {
+      "name": "Takaaki Katsumata",
+      "party": "LDP",
+      "votes": 125829,
+      "pct": 54.6
+    },
+    "runnerup": {
+      "name": "Shu Watanabe",
+      "party": "CRA",
+      "pct": 36.8
+    },
+    "margin": 41103,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2207": {
+    "name": "Shizuoka 7th district",
+    "prefecture": "Shizuoka",
+    "block": "Tokai",
+    "winner": {
+      "name": "Minoru Kiuchi",
+      "party": "LDP",
+      "votes": 129336,
+      "pct": 67.7,
+      "photo": "/static/images/japan_candidates/winner_Minoru_Kiuchi.png"
+    },
+    "runnerup": {
+      "name": "Fukuko Kitanoya",
+      "party": "DPFP",
+      "pct": 23.8
+    },
+    "margin": 83847,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2208": {
+    "name": "Shizuoka 8th district",
+    "prefecture": "Shizuoka",
+    "block": "Tokai",
+    "winner": {
+      "name": "Daisuke Inaba",
+      "party": "LDP",
+      "votes": 114256,
+      "pct": 50.0
+    },
+    "runnerup": {
+      "name": "Kentaro Genma",
+      "party": "CRA",
+      "pct": 36.0
+    },
+    "margin": 31899,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2301": {
+    "name": "Aichi 1st district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Takashi Kawamura",
+      "party": "Genyu",
+      "votes": 94339,
+      "pct": 42.5
+    },
+    "runnerup": {
+      "name": "Hiromichi Kumada",
+      "party": "LDP",
+      "pct": 32.5
+    },
+    "margin": 22195,
+    "previousParty": "Genyu",
+    "status": "Genyu hold"
+  },
+  "JP-2302": {
+    "name": "Aichi 2nd district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Motohisa Furukawa",
+      "party": "DPFP",
+      "votes": 110540,
+      "pct": 49.1
+    },
+    "runnerup": {
+      "name": "Tsuji Hideki",
+      "party": "LDP",
+      "pct": 33.3
+    },
+    "margin": 35695,
+    "previousParty": "DPFP",
+    "status": "DPFP hold"
+  },
+  "JP-2303": {
+    "name": "Aichi 3rd district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Yoshihiko Mizuno",
+      "party": "LDP",
+      "votes": 98388,
+      "pct": 40.8
+    },
+    "runnerup": {
+      "name": "Shoichi Kondo",
+      "party": "CRA",
+      "pct": 40.8
+    },
+    "margin": 27924,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2304": {
+    "name": "Aichi 4th district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Shozo Kudo",
+      "party": "LDP",
+      "votes": 79204,
+      "pct": 41.7,
+      "photo": "/static/images/japan_candidates/winner_Shozo_Kudo.png"
+    },
+    "runnerup": {
+      "name": "Yoshio Maki",
+      "party": "CRA",
+      "pct": 26.6
+    },
+    "margin": 28632,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2305": {
+    "name": "Aichi 5th district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Yasuhiro Okamoto",
+      "party": "LDP",
+      "votes": 73643,
+      "pct": 41.7
+    },
+    "runnerup": {
+      "name": "Atsushi Nishikawa",
+      "party": "CRA",
+      "pct": 25.1
+    },
+    "margin": 29355,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2306": {
+    "name": "Aichi 6th district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Hideki Niwa",
+      "party": "LDP",
+      "votes": 109044,
+      "pct": 54.1
+    },
+    "runnerup": {
+      "name": "Nobue Kunizaki",
+      "party": "CRA",
+      "pct": 19.7
+    },
+    "margin": 69216,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2307": {
+    "name": "Aichi 7th district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Saria Hino",
+      "party": "DPFP",
+      "votes": 108322,
+      "pct": 49.8
+    },
+    "runnerup": {
+      "name": "Junji Suzuki",
+      "party": "LDP",
+      "pct": 43.6
+    },
+    "margin": 13349,
+    "previousParty": "DPFP",
+    "status": "DPFP hold"
+  },
+  "JP-2308": {
+    "name": "Aichi 8th district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Tadahiko Ito",
+      "party": "LDP",
+      "votes": 131050,
+      "pct": 52.8
+    },
+    "runnerup": {
+      "name": "Yutaka Banno",
+      "party": "CRA",
+      "pct": 34.1
+    },
+    "margin": 46479,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2309": {
+    "name": "Aichi 9th district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Yasumasa Nagasaka",
+      "party": "LDP",
+      "votes": 93351,
+      "pct": 45.1,
+      "photo": "/static/images/japan_candidates/winner_Yasumasa_Nagasaka.png"
+    },
+    "runnerup": {
+      "name": "Mitsunori Okamoto",
+      "party": "CRA",
+      "pct": 28.1
+    },
+    "margin": 35267,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2310": {
+    "name": "Aichi 10th district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Shinji Wakayama",
+      "party": "LDP",
+      "votes": 80646,
+      "pct": 42.1
+    },
+    "runnerup": {
+      "name": "Norimasa Fujiwara",
+      "party": "CRA",
+      "pct": 22.7
+    },
+    "margin": 37150,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2311": {
+    "name": "Aichi 11th district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Midori Tanno",
+      "party": "DPFP",
+      "votes": 145739,
+      "pct": 59.7
+    },
+    "runnerup": {
+      "name": "Tadamori Fujisawa",
+      "party": "LDP",
+      "pct": 40.3
+    },
+    "margin": 47328,
+    "previousParty": "DPFP",
+    "status": "DPFP hold"
+  },
+  "JP-2312": {
+    "name": "Aichi 12th district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Shuhei Aoyama",
+      "party": "LDP",
+      "votes": 128453,
+      "pct": 47.0
+    },
+    "runnerup": {
+      "name": "Kazuhiko Shigetoku",
+      "party": "CRA",
+      "pct": 39.2
+    },
+    "margin": 21323,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2313": {
+    "name": "Aichi 13th district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Taku Ishii",
+      "party": "LDP",
+      "votes": 151944,
+      "pct": 58.6,
+      "photo": "/static/images/japan_candidates/winner_Taku_Ishii.png"
+    },
+    "runnerup": {
+      "name": "Kensuke Onishi",
+      "party": "CRA",
+      "pct": 36.4
+    },
+    "margin": 57545,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2314": {
+    "name": "Aichi 14th district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Soichiro Imaeda",
+      "party": "LDP",
+      "votes": 119376,
+      "pct": 67.4,
+      "photo": "/static/images/japan_candidates/winner_Soichiro_Imaeda.png"
+    },
+    "runnerup": {
+      "name": "Rie Otake",
+      "party": "CRA",
+      "pct": 28.1
+    },
+    "margin": 69623,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2315": {
+    "name": "Aichi 15th district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Yukinori Nemoto",
+      "party": "LDP",
+      "votes": 88028,
+      "pct": 43.6
+    },
+    "runnerup": {
+      "name": "Chiho Koyama",
+      "party": "CRA",
+      "pct": 18.1
+    },
+    "margin": 51414,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2316": {
+    "name": "Aichi 16th district",
+    "prefecture": "Aichi",
+    "block": "Tokai",
+    "winner": {
+      "name": "Shizuo Yamashita",
+      "party": "LDP",
+      "votes": 91375,
+      "pct": 40.9
+    },
+    "runnerup": {
+      "name": "Toru Fukuta",
+      "party": "DPFP",
+      "pct": 26.9
+    },
+    "margin": 31291,
+    "previousParty": "DPFP",
+    "status": "LDP gain from DPFP"
+  },
+  "JP-2401": {
+    "name": "Mie 1st district",
+    "prefecture": "Mie",
+    "block": "Tokai",
+    "winner": {
+      "name": "Norihisa Tamura",
+      "party": "LDP",
+      "votes": 124762,
+      "pct": 66.3
+    },
+    "runnerup": {
+      "name": "Wakako Fukumori",
+      "party": "CRA",
+      "pct": 28.2
+    },
+    "margin": 71742,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2402": {
+    "name": "Mie 2nd district",
+    "prefecture": "Mie",
+    "block": "Tokai",
+    "winner": {
+      "name": "Hideto Kawasaki",
+      "party": "LDP",
+      "votes": 117495,
+      "pct": 52.5,
+      "photo": "/static/images/japan_candidates/winner_Hideto_Kawasaki.png"
+    },
+    "runnerup": {
+      "name": "Kosuke Shimono",
+      "party": "CRA",
+      "pct": 34.9
+    },
+    "margin": 39377,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2403": {
+    "name": "Mie 3rd district",
+    "prefecture": "Mie",
+    "block": "Tokai",
+    "winner": {
+      "name": "Masataka Ishihara",
+      "party": "LDP",
+      "votes": 99392,
+      "pct": 42.1
+    },
+    "runnerup": {
+      "name": "Katsuya Okada",
+      "party": "CRA",
+      "pct": 38.4
+    },
+    "margin": 8691,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2404": {
+    "name": "Mie 4th district",
+    "prefecture": "Mie",
+    "block": "Tokai",
+    "winner": {
+      "name": "Eikei Suzuki",
+      "party": "LDP",
+      "votes": 106718,
+      "pct": 66.5,
+      "photo": "/static/images/japan_candidates/winner_Eikei_Suzuki.png"
+    },
+    "runnerup": {
+      "name": "Daisuke Fujita",
+      "party": "DPFP",
+      "pct": 26.8
+    },
+    "margin": 63702,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2501": {
+    "name": "Shiga 1st district",
+    "prefecture": "Shiga",
+    "block": "Kinki",
+    "winner": {
+      "name": "Toshitaka Ōoka",
+      "party": "LDP",
+      "votes": 76367,
+      "pct": 42.0,
+      "photo": "/static/images/japan_candidates/winner_Toshitaka_oka.png"
+    },
+    "runnerup": {
+      "name": "Alex Saito",
+      "party": "JIP",
+      "pct": 26.0
+    },
+    "margin": 29150,
+    "previousParty": "JIP",
+    "status": "LDP gain from Ishin"
+  },
+  "JP-2502": {
+    "name": "Shiga 2nd district",
+    "prefecture": "Shiga",
+    "block": "Kinki",
+    "winner": {
+      "name": "Kenichiro Ueno",
+      "party": "LDP",
+      "votes": 141853,
+      "pct": 60.1
+    },
+    "runnerup": {
+      "name": "Michio Hirao",
+      "party": "CRA",
+      "pct": 20.0
+    },
+    "margin": 94721,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2503": {
+    "name": "Shiga 3rd district",
+    "prefecture": "Shiga",
+    "block": "Kinki",
+    "winner": {
+      "name": "Nobuhide Takemura",
+      "party": "LDP",
+      "votes": 108917,
+      "pct": 48.6
+    },
+    "runnerup": {
+      "name": "Shingo Deji",
+      "party": "JIP",
+      "pct": 16.5
+    },
+    "margin": 71933,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2601": {
+    "name": "Kyoto 1st district",
+    "prefecture": "Kyoto",
+    "block": "Kinki",
+    "winner": {
+      "name": "Yasushi Katsume",
+      "party": "LDP",
+      "votes": 78098,
+      "pct": 37.0,
+      "photo": "/static/images/japan_candidates/winner_Yasushi_Katsume.png"
+    },
+    "runnerup": {
+      "name": "Kozo Hirotake",
+      "party": "CRA",
+      "pct": 13.7
+    },
+    "margin": 49199,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2602": {
+    "name": "Kyoto 2nd district",
+    "prefecture": "Kyoto",
+    "block": "Kinki",
+    "winner": {
+      "name": "Seiji Maehara",
+      "party": "JIP",
+      "votes": 49415,
+      "pct": 35.7,
+      "photo": "/static/images/japan_candidates/winner_Seiji_Maehara.png"
+    },
+    "runnerup": {
+      "name": "Yoji Fujita",
+      "party": "LDP",
+      "pct": 26.6
+    },
+    "margin": 12524,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2603": {
+    "name": "Kyoto 3rd district",
+    "prefecture": "Kyoto",
+    "block": "Kinki",
+    "winner": {
+      "name": "Kenta Izumi",
+      "party": "CRA",
+      "votes": 68533,
+      "pct": 36.6,
+      "photo": "/static/images/japan_candidates/winner_Kenta_Izumi.png"
+    },
+    "runnerup": {
+      "name": "Mamoru Shigemoto",
+      "party": "LDP",
+      "pct": 33.4
+    },
+    "margin": 6127,
+    "previousParty": "CRA",
+    "status": "CRA hold"
+  },
+  "JP-2604": {
+    "name": "Kyoto 4th district",
+    "prefecture": "Kyoto",
+    "block": "Kinki",
+    "winner": {
+      "name": "Keiro Kitagami",
+      "party": "LDP",
+      "votes": 142149,
+      "pct": 73.7,
+      "photo": "/static/images/japan_candidates/winner_Keiro_Kitagami.png"
+    },
+    "runnerup": {
+      "name": "Koichi Yoshida",
+      "party": "JCP",
+      "pct": 26.3
+    },
+    "margin": 91459,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2605": {
+    "name": "Kyoto 5th district",
+    "prefecture": "Kyoto",
+    "block": "Kinki",
+    "winner": {
+      "name": "Taro Honda",
+      "party": "LDP",
+      "votes": 84865,
+      "pct": 77.0
+    },
+    "runnerup": {
+      "name": "Ken Yamauchi",
+      "party": "JCP",
+      "pct": 23.0
+    },
+    "margin": 59502,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2606": {
+    "name": "Kyoto 6th district",
+    "prefecture": "Kyoto",
+    "block": "Kinki",
+    "winner": {
+      "name": "Hiromichi Sonozaki",
+      "party": "LDP",
+      "votes": 124175,
+      "pct": 47.9
+    },
+    "runnerup": {
+      "name": "Kazunori Yamanoi",
+      "party": "CRA",
+      "pct": 35.4
+    },
+    "margin": 32253,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2701": {
+    "name": "Osaka 1st district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Inoue Hidetaka",
+      "party": "JIP",
+      "votes": 93383,
+      "pct": 40.2
+    },
+    "runnerup": {
+      "name": "Hiroyuki Onishi",
+      "party": "LDP",
+      "pct": 27.8
+    },
+    "margin": 28900,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2702": {
+    "name": "Osaka 2nd district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Ryo Takami",
+      "party": "JIP",
+      "votes": 115244,
+      "pct": 51.9
+    },
+    "runnerup": {
+      "name": "Tadashi Morishima",
+      "party": "IND",
+      "pct": 18.3
+    },
+    "margin": 74572,
+    "previousParty": "IND",
+    "status": "Ishin gain from Ind."
+  },
+  "JP-2703": {
+    "name": "Osaka 3rd district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Toru Azuma",
+      "party": "JIP",
+      "votes": 75462,
+      "pct": 40.4
+    },
+    "runnerup": {
+      "name": "Akira Yanagimoto",
+      "party": "LDP",
+      "pct": 24.4
+    },
+    "margin": 29747,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2704": {
+    "name": "Osaka 4th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Teruo Minobe",
+      "party": "JIP",
+      "votes": 87309,
+      "pct": 37.2
+    },
+    "runnerup": {
+      "name": "Yasuhide Nakayama",
+      "party": "LDP",
+      "pct": 30.3
+    },
+    "margin": 16269,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2705": {
+    "name": "Osaka 5th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Satoshi Umemura",
+      "party": "JIP",
+      "votes": 93472,
+      "pct": 42.5,
+      "photo": "/static/images/japan_candidates/winner_Satoshi_Umemura.png"
+    },
+    "runnerup": {
+      "name": "Mio Sugita",
+      "party": "LDP",
+      "pct": 21.9
+    },
+    "margin": 45421,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2706": {
+    "name": "Osaka 6th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Kaoru Nishida",
+      "party": "JIP",
+      "votes": 87431,
+      "pct": 42.6
+    },
+    "runnerup": {
+      "name": "Masashi Nagai",
+      "party": "LDP",
+      "pct": 20.7
+    },
+    "margin": 44812,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2707": {
+    "name": "Osaka 7th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Takemitsu Okushita",
+      "party": "JIP",
+      "votes": 88242,
+      "pct": 39.1
+    },
+    "runnerup": {
+      "name": "Naomi Tokashiki",
+      "party": "LDP",
+      "pct": 34.9
+    },
+    "margin": 9660,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2708": {
+    "name": "Osaka 8th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Joji Uruma",
+      "party": "JIP",
+      "votes": 93189,
+      "pct": 38.6
+    },
+    "runnerup": {
+      "name": "Keiichiro Korai",
+      "party": "LDP",
+      "pct": 32.2
+    },
+    "margin": 15501,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2709": {
+    "name": "Osaka 9th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Kei Hagiwara",
+      "party": "JIP",
+      "votes": 102204,
+      "pct": 48.2
+    },
+    "runnerup": {
+      "name": "Junpei Higashida",
+      "party": "LDP",
+      "pct": 37.4
+    },
+    "margin": 22945,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2710": {
+    "name": "Osaka 10th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Taku Ikeshita",
+      "party": "JIP",
+      "votes": 86557,
+      "pct": 45.1
+    },
+    "runnerup": {
+      "name": "Kanako Otsuji",
+      "party": "CRA",
+      "pct": 26.2
+    },
+    "margin": 36233,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2711": {
+    "name": "Osaka 11th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Hiroshi Nakatsuka",
+      "party": "JIP",
+      "votes": 113436,
+      "pct": 49.4,
+      "photo": "/static/images/japan_candidates/winner_Hiroshi_Nakatsuka.png"
+    },
+    "runnerup": {
+      "name": "Matsumoto Naotaka",
+      "party": "LDP",
+      "pct": 18.2
+    },
+    "margin": 71627,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2712": {
+    "name": "Osaka 12th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Fumitake Fujita",
+      "party": "JIP",
+      "votes": 88775,
+      "pct": 50.2,
+      "photo": "/static/images/japan_candidates/winner_Fumitake_Fujita.png"
+    },
+    "runnerup": {
+      "name": "Shinpei Kitagawa",
+      "party": "LDP",
+      "pct": 21.6
+    },
+    "margin": 50608,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2713": {
+    "name": "Osaka 13th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Ryohei Iwatani",
+      "party": "JIP",
+      "votes": 77433,
+      "pct": 37.9,
+      "photo": "/static/images/japan_candidates/winner_Ryohei_Iwatani.png"
+    },
+    "runnerup": {
+      "name": "Koichi Munekiyo",
+      "party": "LDP",
+      "pct": 31.9
+    },
+    "margin": 12240,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2714": {
+    "name": "Osaka 14th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Hitoshi Aoyagi",
+      "party": "JIP",
+      "votes": 121049,
+      "pct": 57.8,
+      "photo": "/static/images/japan_candidates/winner_Hitoshi_Aoyagi.png"
+    },
+    "runnerup": {
+      "name": "Motoyuki Odachi",
+      "party": "LDP",
+      "pct": 28.0
+    },
+    "margin": 62476,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2715": {
+    "name": "Osaka 15th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Yasuto Urano",
+      "party": "JIP",
+      "votes": 92248,
+      "pct": 47.9
+    },
+    "runnerup": {
+      "name": "Tomoaki Shimada",
+      "party": "LDP",
+      "pct": 38.1
+    },
+    "margin": 18870,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2716": {
+    "name": "Osaka 16th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Masaki Kuroda",
+      "party": "JIP",
+      "votes": 73063,
+      "pct": 41.2
+    },
+    "runnerup": {
+      "name": "Hiroyuki Moriyama",
+      "party": "CRA",
+      "pct": 27.0
+    },
+    "margin": 25219,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2717": {
+    "name": "Osaka 17th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Nobuyuki Baba",
+      "party": "JIP",
+      "votes": 78362,
+      "pct": 49.0,
+      "photo": "/static/images/japan_candidates/winner_Nobuyuki_Baba.png"
+    },
+    "runnerup": {
+      "name": "Asami Shigi",
+      "party": "LDP",
+      "pct": 26.7
+    },
+    "margin": 35647,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2718": {
+    "name": "Osaka 18th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Takashi Endo",
+      "party": "JIP",
+      "votes": 121948,
+      "pct": 58.4
+    },
+    "runnerup": {
+      "name": "Takatsugu Uchida",
+      "party": "LDP",
+      "pct": 28.2
+    },
+    "margin": 63059,
+    "previousParty": "JIP",
+    "status": "Ishin hold"
+  },
+  "JP-2719": {
+    "name": "Osaka 19th district",
+    "prefecture": "Osaka",
+    "block": "Kinki",
+    "winner": {
+      "name": "Tomu Tanigawa",
+      "party": "LDP",
+      "votes": 58410,
+      "pct": 36.9
+    },
+    "runnerup": {
+      "name": "Nobuhisa Ito",
+      "party": "JIP",
+      "pct": 36.5
+    },
+    "margin": 713,
+    "previousParty": "JIP",
+    "status": "LDP gain from Ishin"
+  },
+  "JP-2801": {
+    "name": "Hyogo 1st district",
+    "prefecture": "Hyogo",
+    "block": "Kinki",
+    "winner": {
+      "name": "Masahito Moriyama",
+      "party": "LDP",
+      "votes": 73219,
+      "pct": 33.5
+    },
+    "runnerup": {
+      "name": "Nobuhiko Isaka",
+      "party": "CRA",
+      "pct": 31.6
+    },
+    "margin": 4108,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2802": {
+    "name": "Hyogo 2nd district",
+    "prefecture": "Hyogo",
+    "block": "Kinki",
+    "winner": {
+      "name": "Keishi Abe",
+      "party": "JIP",
+      "votes": 82982,
+      "pct": 45.0
+    },
+    "runnerup": {
+      "name": "Jiro Funakawa",
+      "party": "CRA",
+      "pct": 25.1
+    },
+    "margin": 36674,
+    "previousParty": "CRA",
+    "status": "Ishin gain from CRA"
+  },
+  "JP-2803": {
+    "name": "Hyogo 3rd district",
+    "prefecture": "Hyogo",
+    "block": "Kinki",
+    "winner": {
+      "name": "Yoshihiro Seki",
+      "party": "LDP",
+      "votes": 74806,
+      "pct": 46.9
+    },
+    "runnerup": {
+      "name": "Yuichiro Wada",
+      "party": "JIP",
+      "pct": 21.5
+    },
+    "margin": 40534,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2804": {
+    "name": "Hyogo 4th district",
+    "prefecture": "Hyogo",
+    "block": "Kinki",
+    "winner": {
+      "name": "Hisayuki Fujii",
+      "party": "LDP",
+      "votes": 147544,
+      "pct": 69.3,
+      "photo": "/static/images/japan_candidates/winner_Hisayuki_Fujii.png"
+    },
+    "runnerup": {
+      "name": "Takashi Nakayama",
+      "party": "CRA",
+      "pct": 23.1
+    },
+    "margin": 98357,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2805": {
+    "name": "Hyogo 5th district",
+    "prefecture": "Hyogo",
+    "block": "Kinki",
+    "winner": {
+      "name": "Koichi Tani",
+      "party": "LDP",
+      "votes": 93501,
+      "pct": 44.6,
+      "photo": "/static/images/japan_candidates/winner_Koichi_Tani.png"
+    },
+    "runnerup": {
+      "name": "Ryota Endo",
+      "party": "JIP",
+      "pct": 26.1
+    },
+    "margin": 38717,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2806": {
+    "name": "Hyogo 6th district",
+    "prefecture": "Hyogo",
+    "block": "Kinki",
+    "winner": {
+      "name": "Masaki Ogushi",
+      "party": "LDP",
+      "votes": 91440,
+      "pct": 36.4
+    },
+    "runnerup": {
+      "name": "Koichiro Ichimura",
+      "party": "JIP",
+      "pct": 25.3
+    },
+    "margin": 27996,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2807": {
+    "name": "Hyogo 7th district",
+    "prefecture": "Hyogo",
+    "block": "Kinki",
+    "winner": {
+      "name": "Kenji Yamada",
+      "party": "LDP",
+      "votes": 112151,
+      "pct": 42.4
+    },
+    "runnerup": {
+      "name": "Kei Miki",
+      "party": "JIP",
+      "pct": 26.9
+    },
+    "margin": 40931,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2808": {
+    "name": "Hyogo 8th district",
+    "prefecture": "Hyogo",
+    "block": "Kinki",
+    "winner": {
+      "name": "Shigeharu Aoyama",
+      "party": "LDP",
+      "votes": 85970,
+      "pct": 43.3,
+      "photo": "/static/images/japan_candidates/winner_Shigeharu_Aoyama.png"
+    },
+    "runnerup": {
+      "name": "Junko Tokuyasu",
+      "party": "JIP",
+      "pct": 24.2
+    },
+    "margin": 37876,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2809": {
+    "name": "Hyogo 9th district",
+    "prefecture": "Hyogo",
+    "block": "Kinki",
+    "winner": {
+      "name": "Yasutoshi Nishimura",
+      "party": "LDP",
+      "votes": 116526,
+      "pct": 58.3,
+      "photo": "/static/images/japan_candidates/winner_Yasutoshi_Nishimura.png"
+    },
+    "runnerup": {
+      "name": "Keigo Hashimoto",
+      "party": "CRA",
+      "pct": 27.3
+    },
+    "margin": 61919,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2810": {
+    "name": "Hyogo 10th district",
+    "prefecture": "Hyogo",
+    "block": "Kinki",
+    "winner": {
+      "name": "Kisaburo Tokai",
+      "party": "LDP",
+      "votes": 75309,
+      "pct": 41.0
+    },
+    "runnerup": {
+      "name": "Kenji Hori",
+      "party": "JIP",
+      "pct": 20.7
+    },
+    "margin": 37402,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2811": {
+    "name": "Hyogo 11th district",
+    "prefecture": "Hyogo",
+    "block": "Kinki",
+    "winner": {
+      "name": "Takeaki Matsumoto",
+      "party": "LDP",
+      "votes": 86090,
+      "pct": 43.5,
+      "photo": "/static/images/japan_candidates/winner_Takeaki_Matsumoto.png"
+    },
+    "runnerup": {
+      "name": "Hiroki Sumiyoshi",
+      "party": "JIP",
+      "pct": 28.2
+    },
+    "margin": 30333,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2812": {
+    "name": "Hyogo 12th district",
+    "prefecture": "Hyogo",
+    "block": "Kinki",
+    "winner": {
+      "name": "Tsuyoshi Yamaguchi",
+      "party": "LDP",
+      "votes": 78957,
+      "pct": 53.1
+    },
+    "runnerup": {
+      "name": "Kotaro Ikehata",
+      "party": "JIP",
+      "pct": 36.2
+    },
+    "margin": 25075,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2901": {
+    "name": "Nara 1st district",
+    "prefecture": "Nara",
+    "block": "Kinki",
+    "winner": {
+      "name": "Shigeki Kobayashi",
+      "party": "LDP",
+      "votes": 131313,
+      "pct": 53.3
+    },
+    "runnerup": {
+      "name": "Sumio Mabuchi",
+      "party": "CRA",
+      "pct": 26.1
+    },
+    "margin": 66988,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-2902": {
+    "name": "Nara 2nd district",
+    "prefecture": "Nara",
+    "block": "Kinki",
+    "winner": {
+      "name": "Sanae Takaichi",
+      "party": "LDP",
+      "votes": 193708,
+      "pct": 87.0,
+      "photo": "/static/images/japan_candidates/winner_Sanae_Takaichi.png"
+    },
+    "runnerup": {
+      "name": "Eiko Ikeda",
+      "party": "JCP",
+      "pct": 13.0
+    },
+    "margin": 164787,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-2903": {
+    "name": "Nara 3rd district",
+    "prefecture": "Nara",
+    "block": "Kinki",
+    "winner": {
+      "name": "Taido Tanose",
+      "party": "LDP",
+      "votes": 120018,
+      "pct": 62.8
+    },
+    "runnerup": {
+      "name": "Daisuke Harayama",
+      "party": "JIP",
+      "pct": 19.4
+    },
+    "margin": 82951,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3001": {
+    "name": "Wakayama 1st district",
+    "prefecture": "Wakayama",
+    "block": "Kinki",
+    "winner": {
+      "name": "Daichi Yamamoto",
+      "party": "LDP",
+      "votes": 95836,
+      "pct": 46.2,
+      "photo": "/static/images/japan_candidates/winner_Daichi_Yamamoto.png"
+    },
+    "runnerup": {
+      "name": "Yumi Hayashi",
+      "party": "DPFP",
+      "pct": 15.1
+    },
+    "margin": 64484,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3002": {
+    "name": "Wakayama 2nd district",
+    "prefecture": "Wakayama",
+    "block": "Kinki",
+    "winner": {
+      "name": "Hiroshige Sekō",
+      "party": "IND",
+      "votes": 162257,
+      "pct": 82.2,
+      "photo": "/static/images/japan_candidates/winner_Hiroshige_Sek.png"
+    },
+    "runnerup": {
+      "name": "Yoshihiro Hatano",
+      "party": "JCP",
+      "pct": 17.8
+    },
+    "margin": 127048,
+    "previousParty": "IND",
+    "status": "Ind. hold"
+  },
+  "JP-3101": {
+    "name": "Tottori 1st district",
+    "prefecture": "Tottori",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Shigeru Ishiba",
+      "party": "LDP",
+      "votes": 66146,
+      "pct": 67.5,
+      "photo": "/static/images/japan_candidates/winner_Shigeru_Ishiba.png"
+    },
+    "runnerup": {
+      "name": "Hiromi Yagawa",
+      "party": "DPFP",
+      "pct": 13.6
+    },
+    "margin": 25782,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3102": {
+    "name": "Tottori 2nd district",
+    "prefecture": "Tottori",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Ryosei Akazawa",
+      "party": "LDP",
+      "votes": 67736,
+      "pct": 62.3,
+      "photo": "/static/images/japan_candidates/winner_Ryosei_Akazawa.png"
+    },
+    "runnerup": {
+      "name": "Shinji Yuhara",
+      "party": "CRA",
+      "pct": 33.2
+    },
+    "margin": 31604,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3201": {
+    "name": "Shimane 1st district",
+    "prefecture": "Shimane",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Emiko Takagai",
+      "party": "LDP",
+      "votes": 67438,
+      "pct": 51.0,
+      "photo": "/static/images/japan_candidates/winner_Emiko_Takagai.png"
+    },
+    "runnerup": {
+      "name": "Akiko Kamei",
+      "party": "CRA",
+      "pct": 37.7
+    },
+    "margin": 17571,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-3202": {
+    "name": "Shimane 2nd district",
+    "prefecture": "Shimane",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Yasuhiro Takami",
+      "party": "LDP",
+      "votes": 98015,
+      "pct": 61.5,
+      "photo": "/static/images/japan_candidates/winner_Yasuhiro_Takami.png"
+    },
+    "runnerup": {
+      "name": "Sakoto Otsuka",
+      "party": "CRA",
+      "pct": 22.0
+    },
+    "margin": 62953,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3301": {
+    "name": "Okayama 1st district",
+    "prefecture": "Okayama",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Ichiro Aisawa",
+      "party": "LDP",
+      "votes": 81844,
+      "pct": 48.1
+    },
+    "runnerup": {
+      "name": "Kensuke Harada",
+      "party": "CRA",
+      "pct": 25.8
+    },
+    "margin": 38009,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3302": {
+    "name": "Okayama 2nd district",
+    "prefecture": "Okayama",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Takashi Yamashita",
+      "party": "LDP",
+      "votes": 117527,
+      "pct": 55.0,
+      "photo": "/static/images/japan_candidates/winner_Takashi_Yamashita.png"
+    },
+    "runnerup": {
+      "name": "Keisuke Tsumura",
+      "party": "CRA",
+      "pct": 31.0
+    },
+    "margin": 51238,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3303": {
+    "name": "Okayama 3rd district",
+    "prefecture": "Okayama",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Katsunobu Katō",
+      "party": "LDP",
+      "votes": 165807,
+      "pct": 81.1,
+      "photo": "/static/images/japan_candidates/winner_Katsunobu_Kat.png"
+    },
+    "runnerup": {
+      "name": "Akiko Harada",
+      "party": "JCP",
+      "pct": 18.9
+    },
+    "margin": 127274,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3304": {
+    "name": "Okayama 4th district",
+    "prefecture": "Okayama",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Gaku Hashimoto",
+      "party": "LDP",
+      "votes": 104826,
+      "pct": 50.9,
+      "photo": "/static/images/japan_candidates/winner_Gaku_Hashimoto.png"
+    },
+    "runnerup": {
+      "name": "Michiyoshi Yunoki",
+      "party": "CRA",
+      "pct": 32.0
+    },
+    "margin": 38866,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-3401": {
+    "name": "Hiroshima 1st district",
+    "prefecture": "Hiroshima",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Fumio Kishida",
+      "party": "LDP",
+      "votes": 102700,
+      "pct": 53.3,
+      "photo": "/static/images/japan_candidates/winner_Fumio_Kishida.png"
+    },
+    "runnerup": {
+      "name": "Kaiei Kawada",
+      "party": "CRA",
+      "pct": 18.2
+    },
+    "margin": 67558,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3402": {
+    "name": "Hiroshima 2nd district",
+    "prefecture": "Hiroshima",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Hiroshi Hiraguchi",
+      "party": "LDP",
+      "votes": 94750,
+      "pct": 51.7,
+      "photo": "/static/images/japan_candidates/winner_Hiroshi_Hiraguchi.png"
+    },
+    "runnerup": {
+      "name": "Gen Fukuda",
+      "party": "DPFP",
+      "pct": 29.4
+    },
+    "margin": 40857,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3403": {
+    "name": "Hiroshima 3rd district",
+    "prefecture": "Hiroshima",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Rintaro Ishibashi",
+      "party": "LDP",
+      "votes": 100352,
+      "pct": 51.4
+    },
+    "runnerup": {
+      "name": "Katsuya Azuma",
+      "party": "CRA",
+      "pct": 29.7
+    },
+    "margin": 42377,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-3404": {
+    "name": "Hiroshima 4th district",
+    "prefecture": "Hiroshima",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Masayoshi Shintani",
+      "party": "LDP",
+      "votes": 89563,
+      "pct": 47.0
+    },
+    "runnerup": {
+      "name": "Seri Nabeshima",
+      "party": "DPFP",
+      "pct": 32.2
+    },
+    "margin": 28228,
+    "previousParty": "JIP",
+    "status": "LDP gain from Ishin"
+  },
+  "JP-3405": {
+    "name": "Hiroshima 5th district",
+    "prefecture": "Hiroshima",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Shin Yamamoto",
+      "party": "LDP",
+      "votes": 78649,
+      "pct": 50.7
+    },
+    "runnerup": {
+      "name": "Koji Sato",
+      "party": "CRA",
+      "pct": 43.7
+    },
+    "margin": 11034,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-3406": {
+    "name": "Hiroshima 6th district",
+    "prefecture": "Hiroshima",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Fumiaki Kobayashi",
+      "party": "LDP",
+      "votes": 119827,
+      "pct": 67.0
+    },
+    "runnerup": {
+      "name": "Tomoko Hata",
+      "party": "CRA",
+      "pct": 27.7
+    },
+    "margin": 70358,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3501": {
+    "name": "Yamaguchi 1st district",
+    "prefecture": "Yamaguchi",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Masahiro Kōmura",
+      "party": "LDP",
+      "votes": 124364,
+      "pct": 63.5,
+      "photo": "/static/images/japan_candidates/winner_Masahiro_K_mura.png"
+    },
+    "runnerup": {
+      "name": "Kiyoshi Noda",
+      "party": "DPFP",
+      "pct": 20.0
+    },
+    "margin": 85256,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3502": {
+    "name": "Yamaguchi 2nd district",
+    "prefecture": "Yamaguchi",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Nobuchiyo Kishi",
+      "party": "LDP",
+      "votes": 132409,
+      "pct": 62.1
+    },
+    "runnerup": {
+      "name": "Hideo Hiraoka",
+      "party": "CRA",
+      "pct": 37.9
+    },
+    "margin": 51668,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3503": {
+    "name": "Yamaguchi 3rd district",
+    "prefecture": "Yamaguchi",
+    "block": "Chugoku",
+    "winner": {
+      "name": "Yoshimasa Hayashi",
+      "party": "LDP",
+      "votes": 113502,
+      "pct": 62.5,
+      "photo": "/static/images/japan_candidates/winner_Yoshimasa_Hayashi.png"
+    },
+    "runnerup": {
+      "name": "Kaoru Shimamura",
+      "party": "Sanseito",
+      "pct": 12.8
+    },
+    "margin": 90236,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3601": {
+    "name": "Tokushima 1st district",
+    "prefecture": "Tokushima",
+    "block": "Shikoku",
+    "winner": {
+      "name": "Hirobumi Niki",
+      "party": "LDP",
+      "votes": 107440,
+      "pct": 58.2,
+      "photo": "/static/images/japan_candidates/winner_Hirobumi_Niki.png"
+    },
+    "runnerup": {
+      "name": "Ei Takahashi",
+      "party": "CRA",
+      "pct": 25.4
+    },
+    "margin": 60480,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3602": {
+    "name": "Tokushima 2nd district",
+    "prefecture": "Tokushima",
+    "block": "Shikoku",
+    "winner": {
+      "name": "Shunichi Yamaguchi",
+      "party": "LDP",
+      "votes": 64980,
+      "pct": 48.6
+    },
+    "runnerup": {
+      "name": "Kamon Iizumi",
+      "party": "DPFP",
+      "pct": 27.4
+    },
+    "margin": 28351,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3701": {
+    "name": "Kagawa 1st district",
+    "prefecture": "Kagawa",
+    "block": "Shikoku",
+    "winner": {
+      "name": "Junya Ogawa",
+      "party": "CRA",
+      "votes": 73237,
+      "pct": 43.0,
+      "photo": "/static/images/japan_candidates/winner_Junya_Ogawa.png"
+    },
+    "runnerup": {
+      "name": "Takuya Hirai",
+      "party": "LDP",
+      "pct": 42.6
+    },
+    "margin": 829,
+    "previousParty": "CRA",
+    "status": "CRA hold"
+  },
+  "JP-3702": {
+    "name": "Kagawa 2nd district",
+    "prefecture": "Kagawa",
+    "block": "Shikoku",
+    "winner": {
+      "name": "Yuichiro Tamaki",
+      "party": "DPFP",
+      "votes": 82752,
+      "pct": 59.9,
+      "photo": "/static/images/japan_candidates/winner_Yuichiro_Tamaki.png"
+    },
+    "runnerup": {
+      "name": "Takakazu Seto",
+      "party": "LDP",
+      "pct": 33.8
+    },
+    "margin": 36005,
+    "previousParty": "DPFP",
+    "status": "DPFP hold"
+  },
+  "JP-3703": {
+    "name": "Kagawa 3rd district",
+    "prefecture": "Kagawa",
+    "block": "Shikoku",
+    "winner": {
+      "name": "Keitaro Ohno",
+      "party": "LDP",
+      "votes": 71529,
+      "pct": 59.1,
+      "photo": "/static/images/japan_candidates/winner_Keitaro_Ohno.png"
+    },
+    "runnerup": {
+      "name": "Tomomitsu Kawasaki",
+      "party": "DPFP",
+      "pct": 29.8
+    },
+    "margin": 35486,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3801": {
+    "name": "Ehime 1st district",
+    "prefecture": "Ehime",
+    "block": "Shikoku",
+    "winner": {
+      "name": "Akihisa Shiozaki",
+      "party": "LDP",
+      "votes": 127770,
+      "pct": 60.4,
+      "photo": "/static/images/japan_candidates/winner_Akihisa_Shiozaki.png"
+    },
+    "runnerup": {
+      "name": "Tomoe Ishii",
+      "party": "DPFP",
+      "pct": 21.9
+    },
+    "margin": 81525,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3802": {
+    "name": "Ehime 2nd district",
+    "prefecture": "Ehime",
+    "block": "Shikoku",
+    "winner": {
+      "name": "Takumi Ihara",
+      "party": "LDP",
+      "votes": 100438,
+      "pct": 47.6
+    },
+    "runnerup": {
+      "name": "Yoichi Shiraishi",
+      "party": "CRA",
+      "pct": 40.2
+    },
+    "margin": 15585,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-3803": {
+    "name": "Ehime 3rd district",
+    "prefecture": "Ehime",
+    "block": "Shikoku",
+    "winner": {
+      "name": "Junji Hasegawa",
+      "party": "LDP",
+      "votes": 119930,
+      "pct": 71.2
+    },
+    "runnerup": {
+      "name": "Akihito Hagiwara",
+      "party": "CRA",
+      "pct": 23.2
+    },
+    "margin": 80836,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3901": {
+    "name": "Kochi 1st district",
+    "prefecture": "Kochi",
+    "block": "Shikoku",
+    "winner": {
+      "name": "Gen Nakatani",
+      "party": "LDP",
+      "votes": 92043,
+      "pct": 59.8,
+      "photo": "/static/images/japan_candidates/winner_Gen_Nakatani.png"
+    },
+    "runnerup": {
+      "name": "Yusuke Tadokoro",
+      "party": "CRA",
+      "pct": 25.2
+    },
+    "margin": 53183,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-3902": {
+    "name": "Kochi 2nd district",
+    "prefecture": "Kochi",
+    "block": "Shikoku",
+    "winner": {
+      "name": "Masanao Ozaki",
+      "party": "LDP",
+      "votes": 102523,
+      "pct": 69.5
+    },
+    "runnerup": {
+      "name": "Yuriko Hamakawa",
+      "party": "JCP",
+      "pct": 16.3
+    },
+    "margin": 78408,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4001": {
+    "name": "Fukuoka 1st district",
+    "prefecture": "Fukuoka",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Takahiro Inoue",
+      "party": "LDP",
+      "votes": 106865,
+      "pct": 48.3
+    },
+    "runnerup": {
+      "name": "Keisuke Maruo",
+      "party": "CRA",
+      "pct": 20.9
+    },
+    "margin": 60629,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4002": {
+    "name": "Fukuoka 2nd district",
+    "prefecture": "Fukuoka",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Makoto Oniki",
+      "party": "LDP",
+      "votes": 136442,
+      "pct": 53.6
+    },
+    "runnerup": {
+      "name": "Shuji Inatomi",
+      "party": "CRA",
+      "pct": 30.0
+    },
+    "margin": 60157,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-4003": {
+    "name": "Fukuoka 3rd district",
+    "prefecture": "Fukuoka",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Atsushi Koga",
+      "party": "LDP",
+      "votes": 132247,
+      "pct": 53.9
+    },
+    "runnerup": {
+      "name": "Genki Nieda",
+      "party": "CRA",
+      "pct": 24.4
+    },
+    "margin": 72472,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4004": {
+    "name": "Fukuoka 4th district",
+    "prefecture": "Fukuoka",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Hideki Miyauchi",
+      "party": "LDP",
+      "votes": 110544,
+      "pct": 53.6,
+      "photo": "/static/images/japan_candidates/winner_Hideki_Miyauchi.png"
+    },
+    "runnerup": {
+      "name": "Ryotaro Konomi",
+      "party": "DPFP",
+      "pct": 30.9
+    },
+    "margin": 47025,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4005": {
+    "name": "Fukuoka 5th district",
+    "prefecture": "Fukuoka",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Wataru Kurihara",
+      "party": "LDP",
+      "votes": 144014,
+      "pct": 57.5
+    },
+    "runnerup": {
+      "name": "Kenichi Kawamoto",
+      "party": "DPFP",
+      "pct": 21.0
+    },
+    "margin": 91459,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4006": {
+    "name": "Fukuoka 6th district",
+    "prefecture": "Fukuoka",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Jiro Hatoyama",
+      "party": "LDP",
+      "votes": 111832,
+      "pct": 61.8,
+      "photo": "/static/images/japan_candidates/winner_Jiro_Hatoyama.png"
+    },
+    "runnerup": {
+      "name": "Masahiko Kondo",
+      "party": "DPFP",
+      "pct": 30.7
+    },
+    "margin": 56294,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4007": {
+    "name": "Fukuoka 7th district",
+    "prefecture": "Fukuoka",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Satoshi Fujimaru",
+      "party": "LDP",
+      "votes": 95132,
+      "pct": 67.1,
+      "photo": "/static/images/japan_candidates/winner_Satoshi_Fujimaru.png"
+    },
+    "runnerup": {
+      "name": "Akihisa Kameda",
+      "party": "CRA",
+      "pct": 32.9
+    },
+    "margin": 48540,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4008": {
+    "name": "Fukuoka 8th district",
+    "prefecture": "Fukuoka",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Tarō Asō",
+      "party": "LDP",
+      "votes": 111727,
+      "pct": 67.5,
+      "photo": "/static/images/japan_candidates/winner_Tar_As.png"
+    },
+    "runnerup": {
+      "name": "Rie Okizono",
+      "party": "Reiwa",
+      "pct": 16.9
+    },
+    "margin": 83762,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4009": {
+    "name": "Fukuoka 9th district",
+    "prefecture": "Fukuoka",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Rintaro Ogata",
+      "party": "IND",
+      "votes": 100800,
+      "pct": 51.9
+    },
+    "runnerup": {
+      "name": "Asato Mihara",
+      "party": "LDP",
+      "pct": 34.6
+    },
+    "margin": 33727,
+    "previousParty": "IND",
+    "status": "Ind. hold"
+  },
+  "JP-4010": {
+    "name": "Fukuoka 10th district",
+    "prefecture": "Fukuoka",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Haruka Yoshimura",
+      "party": "LDP",
+      "votes": 86338,
+      "pct": 42.5
+    },
+    "runnerup": {
+      "name": "Takashi Kii",
+      "party": "CRA",
+      "pct": 32.2
+    },
+    "margin": 20880,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-4011": {
+    "name": "Fukuoka 11th district",
+    "prefecture": "Fukuoka",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Ryota Takeda",
+      "party": "LDP",
+      "votes": 62419,
+      "pct": 44.7,
+      "photo": "/static/images/japan_candidates/winner_Ryota_Takeda.png"
+    },
+    "runnerup": {
+      "name": "Yomonobu Murakami",
+      "party": "JIP",
+      "pct": 30.8
+    },
+    "margin": 19417,
+    "previousParty": "JIP",
+    "status": "LDP gain from Ishin"
+  },
+  "JP-4101": {
+    "name": "Saga 1st district",
+    "prefecture": "Saga",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Kazuchika Iwata",
+      "party": "LDP",
+      "votes": 84220,
+      "pct": 45.7,
+      "photo": "/static/images/japan_candidates/winner_Kazuchika_Iwata.png"
+    },
+    "runnerup": {
+      "name": "Kazuhiro Haraguchi",
+      "party": "Genyu",
+      "pct": 45.0
+    },
+    "margin": 1192,
+    "previousParty": "Genyu",
+    "status": "LDP gain from Genyu"
+  },
+  "JP-4102": {
+    "name": "Saga 2nd district",
+    "prefecture": "Saga",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Yasushi Furukawa",
+      "party": "LDP",
+      "votes": 106320,
+      "pct": 55.5
+    },
+    "runnerup": {
+      "name": "Hiroshi Ogushi",
+      "party": "CRA",
+      "pct": 44.5
+    },
+    "margin": 21135,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-4201": {
+    "name": "Nagasaki 1st district",
+    "prefecture": "Nagasaki",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Hideko Nishioka",
+      "party": "DPFP",
+      "votes": 93931,
+      "pct": 52.5,
+      "photo": "/static/images/japan_candidates/winner_Hideko_Nishioka.png"
+    },
+    "runnerup": {
+      "name": "Masumi Asada",
+      "party": "LDP",
+      "pct": 29.5
+    },
+    "margin": 41137,
+    "previousParty": "DPFP",
+    "status": "DPFP hold"
+  },
+  "JP-4202": {
+    "name": "Nagasaki 2nd district",
+    "prefecture": "Nagasaki",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Ryusho Kato",
+      "party": "LDP",
+      "votes": 126751,
+      "pct": 56.3
+    },
+    "runnerup": {
+      "name": "Katsuhiko Yamada",
+      "party": "CRA",
+      "pct": 32.4
+    },
+    "margin": 53800,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4203": {
+    "name": "Nagasaki 3rd district",
+    "prefecture": "Nagasaki",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Yozo Kaneko",
+      "party": "LDP",
+      "votes": 133418,
+      "pct": 72.1,
+      "photo": "/static/images/japan_candidates/winner_Yozo_Kaneko.png"
+    },
+    "runnerup": {
+      "name": "Kouta Tasaki",
+      "party": "CRA",
+      "pct": 27.9
+    },
+    "margin": 81893,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4301": {
+    "name": "Kumamoto 1st district",
+    "prefecture": "Kumamoto",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Minoru Kihara",
+      "party": "LDP",
+      "votes": 144036,
+      "pct": 63.2,
+      "photo": "/static/images/japan_candidates/winner_Minoru_Kihara.png"
+    },
+    "runnerup": {
+      "name": "Satoru Kamata",
+      "party": "CRA",
+      "pct": 24.5
+    },
+    "margin": 88234,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4302": {
+    "name": "Kumamoto 2nd district",
+    "prefecture": "Kumamoto",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Daisuke Nishino",
+      "party": "LDP",
+      "votes": 115583,
+      "pct": 71.5,
+      "photo": "/static/images/japan_candidates/winner_Daisuke_Nishino.png"
+    },
+    "runnerup": {
+      "name": "Tomonori Maeda",
+      "party": "Sanseito",
+      "pct": 19.2
+    },
+    "margin": 84564,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4303": {
+    "name": "Kumamoto 3rd district",
+    "prefecture": "Kumamoto",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Tetsushi Sakamoto",
+      "party": "LDP",
+      "votes": 116925,
+      "pct": 66.6,
+      "photo": "/static/images/japan_candidates/winner_Tetsushi_Sakamoto.png"
+    },
+    "runnerup": {
+      "name": "Kazuyoshi Tsuruta",
+      "party": "Sanseito",
+      "pct": 18.7
+    },
+    "margin": 84075,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4304": {
+    "name": "Kumamoto 4th district",
+    "prefecture": "Kumamoto",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Yasushi Kaneko",
+      "party": "LDP",
+      "votes": 141699,
+      "pct": 66.2,
+      "photo": "/static/images/japan_candidates/winner_Yasushi_Kaneko.png"
+    },
+    "runnerup": {
+      "name": "Masayoshi Yagami",
+      "party": "JIP",
+      "pct": 10.6
+    },
+    "margin": 118957,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4401": {
+    "name": "Oita 1st district",
+    "prefecture": "Oita",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Hiroaki Eto",
+      "party": "LDP",
+      "votes": 95484,
+      "pct": 45.1
+    },
+    "runnerup": {
+      "name": "Shuji Kira",
+      "party": "IND",
+      "pct": 33.6
+    },
+    "margin": 24333,
+    "previousParty": "IND",
+    "status": "LDP gain from Ind."
+  },
+  "JP-4402": {
+    "name": "Oita 2nd district",
+    "prefecture": "Oita",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Ken Hirose",
+      "party": "LDP",
+      "votes": 89082,
+      "pct": 61.5
+    },
+    "runnerup": {
+      "name": "Hajime Yoshikawa",
+      "party": "CRA",
+      "pct": 38.5
+    },
+    "margin": 33265,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4403": {
+    "name": "Oita 3rd district",
+    "prefecture": "Oita",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Takeshi Iwaya",
+      "party": "LDP",
+      "votes": 57996,
+      "pct": 34.6,
+      "photo": "/static/images/japan_candidates/winner_Takeshi_Iwaya.png"
+    },
+    "runnerup": {
+      "name": "Kayako Kobayashi",
+      "party": "CRA",
+      "pct": 30.2
+    },
+    "margin": 7315,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4501": {
+    "name": "Miyazaki 1st district",
+    "prefecture": "Miyazaki",
+    "block": "Kyushu",
+    "winner": {
+      "name": "So Watanabe",
+      "party": "CRA",
+      "votes": 72280,
+      "pct": 40.3
+    },
+    "runnerup": {
+      "name": "Shunsuke Takei",
+      "party": "LDP",
+      "pct": 32.4
+    },
+    "margin": 14113,
+    "previousParty": "CRA",
+    "status": "CRA hold"
+  },
+  "JP-4502": {
+    "name": "Miyazaki 2nd district",
+    "prefecture": "Miyazaki",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Shinji Nagatomo",
+      "party": "DPFP",
+      "votes": 73994,
+      "pct": 50.7
+    },
+    "runnerup": {
+      "name": "Taku Etō",
+      "party": "LDP",
+      "pct": 45.0
+    },
+    "margin": 8364,
+    "previousParty": "LDP",
+    "status": "DPFP gain from LDP"
+  },
+  "JP-4503": {
+    "name": "Miyazaki 3rd district",
+    "prefecture": "Miyazaki",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Yoshihisa Furukawa",
+      "party": "LDP",
+      "votes": 94868,
+      "pct": 77.1,
+      "photo": "/static/images/japan_candidates/winner_Yoshihisa_Furukawa.png"
+    },
+    "runnerup": {
+      "name": "Daisuke Takase",
+      "party": "Sanseito",
+      "pct": 22.9
+    },
+    "margin": 66720,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4601": {
+    "name": "Kagoshima 1st district",
+    "prefecture": "Kagoshima",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Takuma Miyaji",
+      "party": "LDP",
+      "votes": 92321,
+      "pct": 51.0,
+      "photo": "/static/images/japan_candidates/winner_Takuma_Miyaji.png"
+    },
+    "runnerup": {
+      "name": "Hiroshi Kawauchi",
+      "party": "CRA",
+      "pct": 31.7
+    },
+    "margin": 35059,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-4602": {
+    "name": "Kagoshima 2nd district",
+    "prefecture": "Kagoshima",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Satoshi Mitazono",
+      "party": "LDP",
+      "votes": 115396,
+      "pct": 68.5
+    },
+    "runnerup": {
+      "name": "Norimi Takahashi",
+      "party": "Sanseito",
+      "pct": 21.1
+    },
+    "margin": 79826,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4603": {
+    "name": "Kagoshima 3rd district",
+    "prefecture": "Kagoshima",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Takeshi Noma",
+      "party": "CRA",
+      "votes": 88518,
+      "pct": 50.8
+    },
+    "runnerup": {
+      "name": "Yasuhiro Ozato",
+      "party": "LDP",
+      "pct": 49.2
+    },
+    "margin": 2736,
+    "previousParty": "CRA",
+    "status": "CRA hold"
+  },
+  "JP-4604": {
+    "name": "Kagoshima 4th district",
+    "prefecture": "Kagoshima",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Hiroshi Moriyama",
+      "party": "LDP",
+      "votes": 102727,
+      "pct": 62.5,
+      "photo": "/static/images/japan_candidates/winner_Hiroshi_Moriyama.png"
+    },
+    "runnerup": {
+      "name": "Hisashi Nakamura",
+      "party": "DPFP",
+      "pct": 14.6
+    },
+    "margin": 78651,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4701": {
+    "name": "Okinawa 1st district",
+    "prefecture": "Okinawa",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Konosuke Kokuba",
+      "party": "LDP",
+      "votes": 58808,
+      "pct": 42.3
+    },
+    "runnerup": {
+      "name": "Seiken Akamine",
+      "party": "JCP",
+      "pct": 38.3
+    },
+    "margin": 5577,
+    "previousParty": "JCP",
+    "status": "LDP gain from JCP"
+  },
+  "JP-4702": {
+    "name": "Okinawa 2nd district",
+    "prefecture": "Okinawa",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Masahisa Miyazaki",
+      "party": "LDP",
+      "votes": 71071,
+      "pct": 43.2,
+      "photo": "/static/images/japan_candidates/winner_Masahisa_Miyazaki.png"
+    },
+    "runnerup": {
+      "name": "Kunio Arakaki",
+      "party": "CRA",
+      "pct": 35.0
+    },
+    "margin": 13571,
+    "previousParty": "CRA",
+    "status": "LDP gain from CRA"
+  },
+  "JP-4703": {
+    "name": "Okinawa 3rd district",
+    "prefecture": "Okinawa",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Aiko Shimajiri",
+      "party": "LDP",
+      "votes": 87075,
+      "pct": 51.8,
+      "photo": "/static/images/japan_candidates/winner_Aiko_Shimajiri.png"
+    },
+    "runnerup": {
+      "name": "Tomohiro Yara",
+      "party": "CRA",
+      "pct": 36.7
+    },
+    "margin": 25361,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  },
+  "JP-4704": {
+    "name": "Okinawa 4th district",
+    "prefecture": "Okinawa",
+    "block": "Kyushu",
+    "winner": {
+      "name": "Kosaburo Nishime",
+      "party": "LDP",
+      "votes": 76580,
+      "pct": 49.8,
+      "photo": "/static/images/japan_candidates/winner_Kosaburo_Nishime.png"
+    },
+    "runnerup": {
+      "name": "Yoshiyuki Toita",
+      "party": "CRA",
+      "pct": 24.6
+    },
+    "margin": 38846,
+    "previousParty": "LDP",
+    "status": "LDP hold"
+  }
+}

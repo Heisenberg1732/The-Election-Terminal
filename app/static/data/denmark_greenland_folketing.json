@@ -1,0 +1,61 @@
+{
+  "name": "Greenland",
+  "totalSeats": 2,
+  "parties": [
+    {
+      "party": "Inuit Ataqatigiit",
+      "color": "#D6001C",
+      "leader": "Múte Bourup Egede",
+      "photo": "/static/images/greenland_candidates/leader_inuit_ataqatigiit.png",
+      "seats": 1,
+      "votes": 6133,
+      "pct": 29.24,
+      "lastElectionSeats": 1,
+      "seatChange": 0
+    },
+    {
+      "party": "Naleraq",
+      "color": "#F7941D",
+      "leader": "Pele Broberg",
+      "photo": "/static/images/greenland_candidates/leader_naleraq.png",
+      "seats": 1,
+      "votes": 5268,
+      "pct": 25.12,
+      "lastElectionSeats": 0,
+      "seatChange": 1
+    },
+    {
+      "party": "Demokraterne",
+      "color": "#003087",
+      "leader": "Jens-Frederik Nielsen",
+      "photo": null,
+      "seats": 0,
+      "votes": 3767,
+      "pct": 17.96,
+      "lastElectionSeats": 0,
+      "seatChange": 0
+    },
+    {
+      "party": "Siumut",
+      "color": "#C8102E",
+      "leader": "Aleqa Hammond",
+      "photo": null,
+      "seats": 0,
+      "votes": 3515,
+      "pct": 16.76,
+      "lastElectionSeats": 1,
+      "seatChange": -1
+    },
+    {
+      "party": "Atassut",
+      "color": "#43B3AE",
+      "leader": "Aqqalu Jerimiassen",
+      "photo": null,
+      "seats": 0,
+      "votes": 2290,
+      "pct": 10.92,
+      "lastElectionSeats": 0,
+      "seatChange": 0
+    }
+  ]
+}

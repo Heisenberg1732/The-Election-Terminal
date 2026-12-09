@@ -1,0 +1,177 @@
+{
+  "GRL-AV": {
+    "name": "Avannaata Kommunia",
+    "parties": [
+      {
+        "letter": "N",
+        "party": "Naleraq",
+        "votes": 1511,
+        "pct": 38.31
+      },
+      {
+        "letter": "S",
+        "party": "Siumut",
+        "votes": 891,
+        "pct": 22.59
+      },
+      {
+        "letter": "IA",
+        "party": "Inuit Ataqatigiit",
+        "votes": 641,
+        "pct": 16.25
+      },
+      {
+        "letter": "A",
+        "party": "Atassut",
+        "votes": 486,
+        "pct": 12.32
+      },
+      {
+        "letter": "D",
+        "party": "Demokraterne",
+        "votes": 415,
+        "pct": 10.52
+      }
+    ]
+  },
+  "GRL-KU": {
+    "name": "Kommune Kujalleq",
+    "parties": [
+      {
+        "letter": "IA",
+        "party": "Inuit Ataqatigiit",
+        "votes": 822,
+        "pct": 33.0
+      },
+      {
+        "letter": "S",
+        "party": "Siumut",
+        "votes": 521,
+        "pct": 20.92
+      },
+      {
+        "letter": "D",
+        "party": "Demokraterne",
+        "votes": 455,
+        "pct": 18.27
+      },
+      {
+        "letter": "N",
+        "party": "Naleraq",
+        "votes": 430,
+        "pct": 17.26
+      },
+      {
+        "letter": "A",
+        "party": "Atassut",
+        "votes": 263,
+        "pct": 10.56
+      }
+    ]
+  },
+  "GRL-QE": {
+    "name": "Kommune Qeqertalik",
+    "parties": [
+      {
+        "letter": "N",
+        "party": "Naleraq",
+        "votes": 693,
+        "pct": 32.41
+      },
+      {
+        "letter": "IA",
+        "party": "Inuit Ataqatigiit",
+        "votes": 558,
+        "pct": 26.1
+      },
+      {
+        "letter": "S",
+        "party": "Siumut",
+        "votes": 402,
+        "pct": 18.8
+      },
+      {
+        "letter": "A",
+        "party": "Atassut",
+        "votes": 287,
+        "pct": 13.42
+      },
+      {
+        "letter": "D",
+        "party": "Demokraterne",
+        "votes": 198,
+        "pct": 9.26
+      }
+    ]
+  },
+  "GRL-SE": {
+    "name": "Kommuneqarfik Sermersooq",
+    "parties": [
+      {
+        "letter": "IA",
+        "party": "Inuit Ataqatigiit",
+        "votes": 3169,
+        "pct": 34.47
+      },
+      {
+        "letter": "D",
+        "party": "Demokraterne",
+        "votes": 2333,
+        "pct": 25.38
+      },
+      {
+        "letter": "N",
+        "party": "Naleraq",
+        "votes": 1679,
+        "pct": 18.26
+      },
+      {
+        "letter": "S",
+        "party": "Siumut",
+        "votes": 1172,
+        "pct": 12.75
+      },
+      {
+        "letter": "A",
+        "party": "Atassut",
+        "votes": 841,
+        "pct": 9.15
+      }
+    ]
+  },
+  "GRL-QQ": {
+    "name": "Qeqqata Kommunia",
+    "parties": [
+      {
+        "letter": "N",
+        "party": "Naleraq",
+        "votes": 955,
+        "pct": 29.79
+      },
+      {
+        "letter": "IA",
+        "party": "Inuit Ataqatigiit",
+        "votes": 943,
+        "pct": 29.41
+      },
+      {
+        "letter": "S",
+        "party": "Siumut",
+        "votes": 529,
+        "pct": 16.5
+      },
+      {
+        "letter": "A",
+        "party": "Atassut",
+        "votes": 413,
+        "pct": 12.88
+      },
+      {
+        "letter": "D",
+        "party": "Demokraterne",
+        "votes": 366,
+        "pct": 11.42
+      }
+    ]
+  }
+}

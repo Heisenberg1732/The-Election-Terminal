@@ -1,0 +1,268 @@
+{
+  "electionDate": "2026-11-29",
+  "sourceUrl": "https://www.boe.es/buscar/doc.php?id=BOE-A-2026-20742",
+  "verifiedOn": "2026-11-09",
+  "basis": "Annex of Real Decreto 806/2026; exact published allocations",
+  "provinces": {
+    "34080200000": {
+      "name": "Albacete",
+      "sourceName": "Albacete",
+      "seats": 4
+    },
+    "34100300000": {
+      "name": "Alacant/Alicante",
+      "sourceName": "Alicante/Alacant",
+      "seats": 12
+    },
+    "34010400000": {
+      "name": "Almería",
+      "sourceName": "Almería",
+      "seats": 6
+    },
+    "34160100000": {
+      "name": "Araba/Álava",
+      "sourceName": "Araba/Álava",
+      "seats": 4
+    },
+    "34033300000": {
+      "name": "Asturias",
+      "sourceName": "Asturias",
+      "seats": 7
+    },
+    "34070500000": {
+      "name": "Ávila",
+      "sourceName": "Ávila",
+      "seats": 3
+    },
+    "34110600000": {
+      "name": "Badajoz",
+      "sourceName": "Badajoz",
+      "seats": 5
+    },
+    "34040700000": {
+      "name": "Illes Balears",
+      "sourceName": "Balears (Illes)",
+      "seats": 8
+    },
+    "34090800000": {
+      "name": "Barcelona",
+      "sourceName": "Barcelona",
+      "seats": 32
+    },
+    "34164800000": {
+      "name": "Bizkaia",
+      "sourceName": "Bizkaia",
+      "seats": 8
+    },
+    "34070900000": {
+      "name": "Burgos",
+      "sourceName": "Burgos",
+      "seats": 4
+    },
+    "34111000000": {
+      "name": "Cáceres",
+      "sourceName": "Cáceres",
+      "seats": 4
+    },
+    "34011100000": {
+      "name": "Cádiz",
+      "sourceName": "Cádiz",
+      "seats": 8
+    },
+    "34063900000": {
+      "name": "Cantabria",
+      "sourceName": "Cantabria",
+      "seats": 5
+    },
+    "34101200000": {
+      "name": "Castelló/Castellón",
+      "sourceName": "Castellón/Castelló",
+      "seats": 5
+    },
+    "34081300000": {
+      "name": "Ciudad Real",
+      "sourceName": "Ciudad Real",
+      "seats": 5
+    },
+    "34011400000": {
+      "name": "Córdoba",
+      "sourceName": "Córdoba",
+      "seats": 6
+    },
+    "34121500000": {
+      "name": "A Coruña",
+      "sourceName": "Coruña (A)",
+      "seats": 8
+    },
+    "34081600000": {
+      "name": "Cuenca",
+      "sourceName": "Cuenca",
+      "seats": 3
+    },
+    "34162000000": {
+      "name": "Gipuzkoa",
+      "sourceName": "Gipuzkoa",
+      "seats": 6
+    },
+    "34091700000": {
+      "name": "Girona",
+      "sourceName": "Girona",
+      "seats": 6
+    },
+    "34011800000": {
+      "name": "Granada",
+      "sourceName": "Granada",
+      "seats": 7
+    },
+    "34081900000": {
+      "name": "Guadalajara",
+      "sourceName": "Guadalajara",
+      "seats": 3
+    },
+    "34012100000": {
+      "name": "Huelva",
+      "sourceName": "Huelva",
+      "seats": 5
+    },
+    "34022200000": {
+      "name": "Huesca",
+      "sourceName": "Huesca",
+      "seats": 3
+    },
+    "34012300000": {
+      "name": "Jaén",
+      "sourceName": "Jaén",
+      "seats": 5
+    },
+    "34072400000": {
+      "name": "León",
+      "sourceName": "León",
+      "seats": 4
+    },
+    "34092500000": {
+      "name": "Lleida",
+      "sourceName": "Lleida",
+      "seats": 4
+    },
+    "34122700000": {
+      "name": "Lugo",
+      "sourceName": "Lugo",
+      "seats": 4
+    },
+    "34132800000": {
+      "name": "Madrid",
+      "sourceName": "Madrid",
+      "seats": 38
+    },
+    "34012900000": {
+      "name": "Málaga",
+      "sourceName": "Málaga",
+      "seats": 11
+    },
+    "34143000000": {
+      "name": "Murcia",
+      "sourceName": "Murcia",
+      "seats": 10
+    },
+    "34153100000": {
+      "name": "Navarra",
+      "sourceName": "Navarra",
+      "seats": 5
+    },
+    "34123200000": {
+      "name": "Ourense",
+      "sourceName": "Ourense",
+      "seats": 4
+    },
+    "34073400000": {
+      "name": "Palencia",
+      "sourceName": "Palencia",
+      "seats": 3
+    },
+    "34053500000": {
+      "name": "Las Palmas",
+      "sourceName": "Palmas (Las)",
+      "seats": 8
+    },
+    "34123600000": {
+      "name": "Pontevedra",
+      "sourceName": "Pontevedra",
+      "seats": 7
+    },
+    "34172600000": {
+      "name": "La Rioja",
+      "sourceName": "Rioja (La)",
+      "seats": 4
+    },
+    "34073700000": {
+      "name": "Salamanca",
+      "sourceName": "Salamanca",
+      "seats": 4
+    },
+    "34053800000": {
+      "name": "Santa Cruz de Tenerife",
+      "sourceName": "Santa Cruz de Tenerife",
+      "seats": 7
+    },
+    "34074000000": {
+      "name": "Segovia",
+      "sourceName": "Segovia",
+      "seats": 3
+    },
+    "34014100000": {
+      "name": "Sevilla",
+      "sourceName": "Sevilla",
+      "seats": 12
+    },
+    "34074200000": {
+      "name": "Soria",
+      "sourceName": "Soria",
+      "seats": 2
+    },
+    "34094300000": {
+      "name": "Tarragona",
+      "sourceName": "Tarragona",
+      "seats": 6
+    },
+    "34024400000": {
+      "name": "Teruel",
+      "sourceName": "Teruel",
+      "seats": 3
+    },
+    "34084500000": {
+      "name": "Toledo",
+      "sourceName": "Toledo",
+      "seats": 6
+    },
+    "34104600000": {
+      "name": "València/Valencia",
+      "sourceName": "Valencia/València",
+      "seats": 16
+    },
+    "34074700000": {
+      "name": "Valladolid",
+      "sourceName": "Valladolid",
+      "seats": 5
+    },
+    "34074900000": {
+      "name": "Zamora",
+      "sourceName": "Zamora",
+      "seats": 3
+    },
+    "34025000000": {
+      "name": "Zaragoza",
+      "sourceName": "Zaragoza",
+      "seats": 7
+    },
+    "34185100000": {
+      "name": "Ceuta",
+      "sourceName": "Ceuta",
+      "seats": 1
+    },
+    "34195200000": {
+      "name": "Melilla",
+      "sourceName": "Melilla",
+      "seats": 1
+    }
+  }
+}
