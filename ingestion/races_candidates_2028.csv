@@ -87,7 +87,9 @@ SC,SENATE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_Unit
 SD,SENATE,,PRIMARY,DEM,2028-06-06,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_Senate_elections,false
 SD,SENATE,,PRIMARY,REP,2028-06-06,false,John Thune,REP,true,false,https://en.wikipedia.org/wiki/2028_United_States_Senate_elections,false
 SD,SENATE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_Senate_elections,false
-TN,SENATE,,GENERAL,,2028-11-07,false,Tim Burchett,REP,false,false,https://en.wikipedia.org/wiki/2028_United_States_Senate_special_election_in_Tennessee,true
+TN,SENATE,,PRIMARY,DEM,2028-08-03,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_Senate_special_election_in_Tennessee,true
+TN,SENATE,,PRIMARY,REP,2028-08-03,false,Tim Burchett,REP,false,false,https://en.wikipedia.org/wiki/2028_United_States_Senate_special_election_in_Tennessee,true
+TN,SENATE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_Senate_special_election_in_Tennessee,true
 UT,SENATE,,PRIMARY,DEM,2028-06-27,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_Senate_election_in_Utah,false
 UT,SENATE,,PRIMARY,REP,2028-06-27,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_Senate_election_in_Utah,false
 UT,SENATE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_Senate_election_in_Utah,false

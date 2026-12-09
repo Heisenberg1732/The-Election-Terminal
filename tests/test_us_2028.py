@@ -77,7 +77,11 @@ def test_2028_seats_have_primaries_like_2026():
         assert parties == ({"DEM", "REP"} if found[abbr]["system"] == "PARTISAN" else {""})
         assert all(r["candidate_party"] == r["party"] for r in early if r["party"] and r["candidate_name"])
         assert all(r["candidate_party"] not in parties for r in general if r["candidate_name"])          # no nominee before the primary
-    assert without == [("TN", "true")]          # a special election's primary is set when the vacancy occurs
+    assert without == []                       # every seat, specials included, is nominated at a primary this year's files know about
+    # A special election has primaries only where a statute says it is nominated at the regular primary (Tennessee: Tenn. Code 2-16-101(a)).
+    with open(ROOT / "ingestion" / "special_primaries_2028.csv", newline="", encoding="utf-8") as f:
+        regular_primary = {r["state_abbr"] for r in csv.DictReader(f) if r["source_url"].startswith("https://") and r["rule"].strip()}
+    assert {abbr for (abbr, _, _, special), seat in seats.items() if special == "true"} == regular_primary == {"TN"}
 
 
 def test_a_declared_list_is_never_an_uncontested_seat():

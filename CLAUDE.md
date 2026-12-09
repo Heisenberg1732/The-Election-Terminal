@@ -171,7 +171,8 @@ requirements.txt
   Senate class, background note, previous party) apply to 2026 only, and (c) a 2027 or 2028 race (primary or general) lists declared candidates, never an
   uncontested winner, until 60 days out (`ballot_unsettled`). Who is on them is kept current by the declared-candidates updater (see "Upcoming elections list everybody"). 2028 primaries: `ingestion/primary_dates_2028.csv` (one dated, sourced row per state; edit it
   when a state moves its date). 2028 data: `python -m ingestion.build_us_2028`, the loaders it names, then `--prune` (candidates no longer listed) and
-  `--photos` -- and all of it again on the server.
+  `--photos` -- and all of it again on the server. **Do not run `--prune` any more**: the declared-candidates updater owns who is listed (the old prune removes people it added). A special election has
+  primaries only where `ingestion/special_primaries_2028.csv` cites the statute that nominates at the regular primary (Tennessee's 2028 Senate special: 3 Aug 2028, Tenn. Code 2-16-101(a)); the others set theirs when the vacancy occurs.
   The 2028 U.S. map names the usual menu "Other Election Maps" and adds "Presidential Election Maps" (General Election, Democratic Primary, Republican Primary: `PRESIDENTIAL_MAPS`
   in `map_app.js`): maps with nothing to open, with the declared candidates in the right sidebar (`syncUsPresidentSidebar`). The **general election is an electoral-vote map** (`syncElectoralMap`; `data/electoral_votes_2028.json`, the 2020-census allocation, 538;
   `ingestion/build_presidential_electoral_votes.py`): grey states labelled abbreviation over electors, a column of boxes in the Atlantic for VT NH MA RI CT NJ DE MD DC (HI's box under its islands),
