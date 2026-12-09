@@ -85,10 +85,6 @@ SOURCES: tuple[Source, ...] = (
     _guardian("australia-news/australian-politics", "local", "Australia"),
     *(_source("AllAfrica", f"https://allafrica.com/tools/headlines/rdf/{slug}/headlines.rdf", "local", country) for slug, country in _ALLAFRICA.items()),
     # Reporting from inside the country
-    # Andorra, Burundi and Guatemala have little or no English reporting that serves the website, so one outlet each is in the country's own language.
-    _source("Bondia", "https://www.bondia.ad/rss.xml", "local", "Andorra", language="ca"),
-    _source("Iwacu", "https://www.iwacu-burundi.org/feed/", "local", "Burundi", language="fr"),
-    _source("La Hora", "https://lahora.gt/feed/", "local", "Guatemala", language="es"),
     _source("Antigua Observer", "https://antiguaobserver.com/feed/", "local", "Antigua and Barbuda"),
     _source("Buenos Aires Times", "https://www.batimes.com.ar/feed", "local", "Argentina"),
     _source("Barbados Today", "https://barbadostoday.bb/feed/", "local", "Barbados"),

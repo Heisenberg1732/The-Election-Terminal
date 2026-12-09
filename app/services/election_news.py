@@ -53,16 +53,6 @@ POLITICS = re.compile(
 POLITICS_CASED = re.compile(
     r'\b(?:PM|MPs?|EU|NATO|UN|ASEAN|IMF|Knesset|Riigikogu|Saeima|Seimas|Sejm|Althing|Eduskunta|Riksdag|Folketing|Bundestag|Duma|Majlis|'
     r'Kurultai|Storting|Hural|Khural|Cortes|Senedd|Holyrood|Stormont|Kenesh|Mejlis)\b')
-POLITICS_CATALAN = re.compile(
-    r"\b(?:govern\w*|eleccions?|electoral\w*|ministr\w+|consell general|parlament\w*|llei|pressupost\w*|partits?|c[òo]nsols?|oposició|"
-    r"polític\w*|reforma|referèndum|vot(?:s|ar|ació|acions)?|síndica?|tribunal|sindicat\w*|diplom\w+|UE)\b", re.I)
-POLITICS_FRENCH = re.compile(
-    r"\b(?:gouvernement|présiden\w+|élections?|électora\w+|scrutin|vote[sr]?|députés?|assemblée nationale|sénat\w*|ministres?|ministères?|"
-    r"loi|budget|partis?|opposition|politiques?|réformes?|justice|tribunal|cour suprême|corruption|diplomat\w+|ONU)\b", re.I)
-POLITICS_SPANISH = re.compile(
-    r"\b(?:gobiernos?|president[ea]s?|congreso|diputad[oa]s?|elecciones|elección|electoral\w*|voto\w*|ministr[oa]s?|ministerio|ley(?:es)?|"
-    r"presupuesto|partidos?|alcald[ea]s?|oposición|polític[oa]s?|reformas?|fiscal(?:ía)?|corrupción|candidat[oa]s?|magistrad[oa]s?|TSE)\b", re.I)
-LOCAL_LANGUAGE_POLITICS = {'ca': POLITICS_CATALAN, 'fr': POLITICS_FRENCH, 'es': POLITICS_SPANISH}
 # A political word used for something else.
 NOT_POLITICAL_USE = re.compile(
     r'\b(?:energy|power|phone|electricity|water|utility|gas|medical|franc)[- ]bills?\b|\bbudget (?:airlines?|flights?|hotels?)\b|'
@@ -107,6 +97,34 @@ def usable(text, published, now):
         return True
     moment = _moment(published)
     return not RESULTS.search(text) and moment <= now and now - moment <= timedelta(days=ARCHIVE_DAYS)
+
+
+# Words that only another language uses (Spanish, Portuguese, Catalan, French, Italian, German, Dutch); words English shares ("a", "in", "me", "die") are left out.
+FOREIGN_WORDS = frozenset(
+    "el los las del una unos unas para por con ante sobre entre hasta desde pero como también su sus al lo es son fue ha han hay "
+    "o os as da dos das não nao uma uns são sao pelo pela pelos pelas "
+    "els amb per als dels una uns les aquest aquesta "
+    "le les des du et est sont pour dans une qui que sur pas aux ce cette ses ont avec mais "
+    "il di che della delle degli gli nel nella sono con per "
+    "der das und ist nicht ein eine mit von zu auf für fuer bei nach über ueber auch wird werden sind "
+    "het een van voor niet zijn".split())
+ENGLISH_WORDS = frozenset(
+    "the a an and or of to in on at for from by with as is are was were be been has have had will would could should not no new says say said after before over "
+    "under into out up down about than that this these those it its his her their our your who whom what when where why how more most less amid against "
+    "between during across near off".split())
+NON_LATIN = re.compile(r'[\u0370-\u03ff\u0400-\u052f\u0530-\u058f\u0590-\u06ff\u0700-\u08ff\u0900-\u0dff\u0e00-\u0eff\u1000-\u109f\u10a0-\u10ff\u1100-\u11ff\u1780-\u17ff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]')
+
+
+def is_english(title):
+    """Whether a headline is in English. A headline written in another script, or whose own words are the other languages' function words rather than English ones,
+    is not. (Names, places and party names carry no such words, so a headline made only of them counts as English.)"""
+    letters = sum(c.isalpha() for c in title) or 1
+    if len(NON_LATIN.findall(title)) / letters > 0.2:
+        return False
+    words = re.findall(r"[^\W\d_]+(?:['\u2019-][^\W\d_]+)*", title.lower())
+    foreign = sum(w in FOREIGN_WORDS for w in words)
+    english = sum(w in ENGLISH_WORDS for w in words)
+    return not (foreign >= 2 and foreign > english) and not (foreign == 1 and english == 0 and len(words) <= 4)
 
 
 @lru_cache(maxsize=512)
@@ -167,10 +185,8 @@ def about(title, country):
                for place in places for start, _end, who in [place])
 
 
-def _political(title, summary, language):
+def _political(title, summary):
     title, summary = NOT_POLITICAL_USE.sub(' ', title), NOT_POLITICAL_USE.sub(' ', summary)
-    if language != 'en':
-        return bool(LOCAL_LANGUAGE_POLITICS[language].search(title + ' ' + summary))
     if POLITICS.search(title) or POLITICS_CASED.search(title):
         return True
     # A headline with no political word needs three different ones in its summary.
@@ -181,9 +197,11 @@ def countries_for(source, title, summary):
     """Which countries' tickers a story belongs on (see news_sources.py for the three kinds of feed)."""
     if len(title) > MAX_TITLE or OFF_TOPIC.search(title) or NOT_A_STORY.search(title):
         return []
+    if source.language != 'en' or not is_english(title):          # English headlines only (owner, 2026-12-09): none is translated or rewritten
+        return []
     if source.publisher == 'The Guardian' and ' | ' in title:           # a signed column
         return []
-    political = _political(title, summary, source.language)
+    political = _political(title, summary)
     us_politics = bool(US_POLITICS.search(title))          # "Trump", "Democrats" or "the House" is politics on a U.S. story, and only there
     if not political and not us_politics:
         return []
@@ -289,7 +307,7 @@ def read_rows(now, countries=None):
     retired = retired_urls()
     return [row for row in _stored_rows()
             if (countries is None or row.country in countries) and row.source_url not in retired and usable(row.headline, row.moment, now)
-            and about(row.headline, row.country)]          # also stories stored before this rule: a foreign story never reaches a ticker
+            and is_english(row.headline) and about(row.headline, row.country)]          # also stories stored before this rule: a foreign story never reaches a ticker
 
 
 _election_days = {'read': 0.0, 'dates': {}}
@@ -340,7 +358,7 @@ def refresh(now=None, fetcher=fetch_feed):
             if error:
                 failures[source.url] = error
             records.extend(rows)
-    records = [row for row in records if usable(row['title'], datetime.fromisoformat(row['publishedAt']), now)]
+    records = [row for row in records if usable(row['title'], datetime.fromisoformat(row['publishedAt']), now) and is_english(row['title'])]
     unique = {(row['country'], row['url']): row for row in records}
     kept, per_country = [], {}
     for row in sorted(unique.values(), key=lambda r: datetime.fromisoformat(r['publishedAt']), reverse=True):
