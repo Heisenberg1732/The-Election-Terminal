@@ -1,4 +1,4 @@
-"""Current results standards, official-only future ballots and map navigation."""
+"""Current results standards, declared candidates on future ballots and map navigation."""
 from pathlib import Path
 from playwright.sync_api import expect
 
@@ -42,51 +42,20 @@ def test_country_headings_portraits_and_seat_order(browser, readonly_server):
         page.close()
 
 
-def test_future_lists_admit_only_reviewed_official_ballots(browser, readonly_server):
+def test_future_lists_show_every_declared_candidate(browser, readonly_server):
     page = browser.new_page(viewport={'width':1440,'height':1000})
     try:
         page.goto(readonly_server+'/?year=2027', wait_until='domcontentloaded')
         page.wait_for_function('showingWorld && worldLayer.selectAll("path").size()>100')
         page.evaluate('enterFranceFromWorld()')
         expect(page.locator('#france-candidate-list > h3')).to_have_text('Nationwide Results')
-        expect(page.locator('#france-candidate-list')).not_to_contain_text('Official ballot not confirmed')
-        assert page.locator('#france-candidate-list .candidate-row').count() == 0
+        page.wait_for_function('document.querySelectorAll("#france-candidate-list .candidate-row").length>5')
         page.evaluate('enterElsalvadorFromWorld()')
         expect(page.locator('#elsalvador-candidate-list > h3')).to_have_text('Nationwide Results')
-        expect(page.locator('#elsalvador-candidate-list .candidate-row')).to_have_count(1)
-        expect(page.locator('#elsalvador-candidate-list .candidate-row')).to_contain_text('Nayib Bukele')
-        assert 'running mate' not in page.locator('#elsalvador-candidate-list').inner_text().lower()
-        # Wrong-election and merely announced decisions never admit a row.
-        assert page.evaluate('''() => {
-          const saved=window.BALLOT_ROSTER_POLICY;
-          window.BALLOT_ROSTER_POLICY={files:{'test.json':{electionKey:'test',entityType:'candidate',decisions:[
-            {name:'Announced',status:'announced',year:2027,electionKey:'test',entityType:'candidate',sourceUrl:'https://authority.example/1',authority:'Commission',decisionId:'1',verifiedOn:'2026-12-02'},
-            {name:'Wrong year',status:'accepted',year:2026,electionKey:'test',entityType:'candidate',sourceUrl:'https://authority.example/2',authority:'Commission',decisionId:'2',verifiedOn:'2026-12-02'}]}}};
-          const rows=verifiedBallotData('test.json',{candidates:[{name:'Announced'},{name:'Wrong year'}]}).candidates;
-          window.BALLOT_ROSTER_POLICY=saved;return rows.length===0;
-        }''')
-        assert page.evaluate('''() => {
-          const saved=window.BALLOT_ROSTER_POLICY;
-          window.BALLOT_ROSTER_POLICY={};
-          const closed=verifiedBallotData('france_candidates.json',{candidates:[{name:'Unverified'}]}).candidates.length===0;
-          const other=verifiedBallotData('bulgaria_candidates.json',{candidates:[{name:'Existing 2026 candidate'}]}).candidates.length===1;
-          window.BALLOT_ROSTER_POLICY=saved;return closed && other;
-        }''')
-        counts = page.evaluate('''async () => {
-          const counts={};
-          for (const file of Object.keys(window.BALLOT_ROSTER_POLICY.files)) {
-            const data=file==='us_2027_candidates.json' ? {candidates:[{name:'Unverified'}]} : await fetch(staticDataUrl(file)).then(r=>r.json());
-            const filtered=verifiedBallotData(file,data);
-            counts[file]=(filtered.candidates || filtered.parties || []).length;
-          }
-          return counts;
-        }''')
-        assert len(counts) >= 30
-        # Parliamentary party lists show every party expected to run (owner, 2026-12-07); candidate lists still wait for the authority.
-        expected = set(page.evaluate('Object.entries(window.BALLOT_ROSTER_POLICY.files).filter(([,p]) => p.showExpectedParties).map(([f]) => f)'))
-        assert counts['elsalvador_candidates.json'] == 1
-        assert counts['elsalvador_parties.json'] > 1 and counts['leg_greece_parties.json'] > 1
-        assert all(n == 0 for file,n in counts.items() if file not in expected and file != 'elsalvador_candidates.json')
+        page.wait_for_function('document.querySelectorAll("#elsalvador-candidate-list .candidate-row").length>1')
+        # An upcoming party list has no "Independent" row; any other file is shown as it is.
+        assert page.evaluate("listedBallotData('italy_parties.json',{parties:[{name:'Independent'},{name:'A'}]}).parties.length") == 1
+        assert page.evaluate("listedBallotData('held_results.json',{parties:[{name:'Independent'},{name:'A'}]}).parties.length") == 2
     finally:
         page.close()
 

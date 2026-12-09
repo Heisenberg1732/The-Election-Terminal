@@ -168,12 +168,12 @@ requirements.txt
   full-resolution TIGER/Line geometry to the browser.
 - **U.S. cycles beyond 2026** (2027, 2028): same tables, one election year per request (`X-Election-Year`, `app/db.py`). One `Office` row carries every cycle's
   races, so (a) a rule that walks `office.races` must stay in one year (`race_calling_service.same_cycle_races`), (b) 2026 facts on the row (key race,
-  Senate class, background note, previous party) apply to 2026 only, and (c) a 2028 race (primary or general) lists declared candidates, never an
-  uncontested winner, until 60 days out (`ballot_unsettled`). 2028 primaries: `ingestion/primary_dates_2028.csv` (one dated, sourced row per state; edit it
+  Senate class, background note, previous party) apply to 2026 only, and (c) a 2027 or 2028 race (primary or general) lists declared candidates, never an
+  uncontested winner, until 60 days out (`ballot_unsettled`). Who is on them is kept current by the declared-candidates updater (see "Upcoming elections list everybody"). 2028 primaries: `ingestion/primary_dates_2028.csv` (one dated, sourced row per state; edit it
   when a state moves its date). 2028 data: `python -m ingestion.build_us_2028`, the loaders it names, then `--prune` (candidates no longer listed) and
   `--photos` -- and all of it again on the server.
   The 2028 U.S. map names the usual menu "Other Election Maps" and adds "Presidential Election Maps" (General Election, Democratic Primary, Republican Primary: `PRESIDENTIAL_MAPS`
-  in `map_app.js`): plain maps with nothing to open. The **general election is an electoral-vote map** (`syncElectoralMap`; `data/electoral_votes_2028.json`, the 2020-census allocation, 538;
+  in `map_app.js`): maps with nothing to open, with the declared candidates in the right sidebar (`syncUsPresidentSidebar`). The **general election is an electoral-vote map** (`syncElectoralMap`; `data/electoral_votes_2028.json`, the 2020-census allocation, 538;
   `ingestion/build_presidential_electoral_votes.py`): grey states labelled abbreviation over electors, a column of boxes in the Atlantic for VT NH MA RI CT NJ DE MD DC (HI's box under its islands),
   Maine's and Nebraska's districts outlined (`pres_split_districts.geojson`) with their ME-AL/ME-01/ME-02 and NE-AL/NE-01/NE-02/NE-03 tables top right; no party counters. The two primaries
   show every state, a District box and a row of territory boxes.
@@ -334,11 +334,15 @@ standard as the US implementation:
   "interim leader" may be. Fall back to `Party Name (ABBR)` only when no leader is known.
   Never show the bare full party name or a separate "Leader: X" line instead. This
   applies to every parliamentary election added from now on.
-- **No confirmed ballot, no list and no notice** (owner, 2026-12-07): the nationwide results of an upcoming election whose ballot is not confirmed are left empty -- never an "Official ballot not confirmed" line.
-- **Upcoming parliamentary elections list the parties** (owner, 2026-12-07): every party expected to field candidates, as `Leader (ABBR)`, and **never the seats any party
-  holds now**. `showExpectedParties` in `ingestion/ballot_rosters_2027.json` turns it on (presidential and candidate lists still wait for the authority's ballot); parties come from the election article,
-  hand-checked corrections from `ingestion/expected_parties_2027.json` (`python -m ingestion.expected_parties_2027` after rebuilding a party file). Once a ballot is published, record the decisions
-  and remove the flag.
+- **Upcoming elections list everybody Wikipedia has as declared** (owner, 2026-12-08; replaces the confirmed-ballot rule): no official admission is needed. The headings are
+  "Primary Results", "Statewide Results" / "Districtwide Results" and "Nationwide Results" -- never "Declared Candidates" or a notice, and nothing under it while nobody has declared.
+  Only a "Declared" / "Announced" / "Nominee" heading counts (never potential, filed-paperwork, interested, declined or withdrawn). `declared_candidates_updater.py` re-reads
+  Wikipedia every 3 hours on the server: world presidential lists (`declared_candidates_world.WORLD`; a new presidential election needs a row there), 2027/2028 U.S. Senate,
+  governor and House races in the database and the 2028 presidential lists (`declared_candidates_us.py`; `python -m app.services.declared_candidates_us` previews, `--apply` writes).
+  Fetches use `declared_candidates.fetch_articles` (generic client name) and download no pictures.
+- **Upcoming parliamentary elections list the parties** (owner, 2026-12-07): every party Wikipedia shows as expected to field candidates, as `Leader (ABBR)`, and **never the seats any party
+  holds now**; parties come from the election article,
+  hand-checked corrections from `ingestion/expected_parties_2027.json` (`python -m ingestion.expected_parties_2027` after rebuilding a party file).
 - **An election still to come shows no waiting text and nothing from the last one** (owner, 2026-12-08): no "No votes cast / counted yet" or Election Day line on a map, panel or card before polls
   close (world-map hover boxes and the calendar keep the date); every constituency is the upcoming orange (`STATUS_COLORS.UPCOMING`), never coloured by the sitting member or the previous result.
 - **Polls for upcoming elections** (owner, 2026-12-07: fill the gaps): only voting-intention tables, never a day assumed for a month-only date. Legislative: `app/services/legislature_polling_client.py`

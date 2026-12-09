@@ -46,7 +46,7 @@ from app.services import alaska_client, blanket_primary_states, runoff_states, t
 
 # The cycles whose races list whoever has declared (loaded long before filing closes). Until this close to its election, such a race with one name on it is a
 # list still being filled, never an uncontested seat. (Elsewhere a primary with one filed name is unopposed from the moment filing closes, as before.)
-DECLARED_ONLY_YEARS = frozenset({2028})
+DECLARED_ONLY_YEARS = frozenset({2027, 2028})
 BALLOT_SETTLED_BEFORE_ELECTION = timedelta(days=60)
 
 

@@ -2662,6 +2662,41 @@ function isPresidentialMap(officeType = currentNationalOfficeType) {
   return Object.prototype.hasOwnProperty.call(PRESIDENTIAL_MAPS, officeType);
 }
 
+// The right sidebar of the three presidential maps: everybody Wikipedia has as declared (app/services/declared_candidates_us.py writes the file). The two
+// primaries are headed "Primary Results", the general "Nationwide Results"; nothing else is said while nobody has declared.
+let usPresidentSidebarShown = null;
+function syncUsPresidentSidebar() {
+  const wanted = mode === "national" && !showingWorld && !activeCountryMap && usElectionYear === 2028 && isPresidentialMap() ? currentNationalOfficeType : null;
+  if (wanted === usPresidentSidebarShown) return;
+  const columnChanged = !wanted !== !usPresidentSidebarShown;
+  usPresidentSidebarShown = wanted;
+  appLayout.classList.toggle("us-president-sidebar", !!wanted);
+  const el = document.getElementById("us-president-list");
+  if (el) {
+    const heading = wanted === "PRES_GENERAL" ? "Nationwide Results" : "Primary Results";
+    el.innerHTML = wanted ? `<h3>${heading}</h3>` : "";
+    if (wanted) {
+      fetch(staticDataUrl("us_president_2028_candidates.json"), { cache: "no-store" }).then((r) => r.json()).then((data) => {
+        if (usPresidentSidebarShown !== wanted) return;
+        const rows = data[{ PRES_GENERAL: "GENERAL", PRES_DEM_PRIMARY: "DEM", PRES_REP_PRIMARY: "REP" }[wanted]] || [];
+        el.innerHTML = `<h3>${heading}</h3>${rows.length ? `<div class="candidate-list-scroll">${rows.map((c) => usPresidentRowHtml(c, wanted === "PRES_GENERAL")).join("")}</div>` : ""}`;
+      }).catch(() => {});
+    }
+  }
+  if (columnChanged) setTimeout(() => { if (mode === "national" && !showingWorld && !activeCountryMap) renderNational(); }, 260);     // after the column has slid
+}
+function usPresidentRowHtml(c, withParty) {
+  const color = PARTY_COLORS[c.party] || NO_RESULT_COLOR;
+  return countryPartyRowHtml({
+    color,
+    photoHtml: candidatePhotoHtml({ photo_url: c.photo }, color),
+    label: withParty ? candidateLabelWithParty(c.name, c.partyName || c.party) : c.name,
+    rightText: "",
+    note: "",
+    share: null,
+  });
+}
+
 function officeTypeLabel(officeType = currentNationalOfficeType) {
   if (isPresidentialMap(officeType)) return `Presidential ${PRESIDENTIAL_MAPS[officeType].label}`;
   if (officeType === "SENATE") return "Senate";
@@ -7201,7 +7236,7 @@ function fetchFranceCandidates() {
   return fetch(staticDataUrl("france_candidates.json"))
     .then((r) => r.json())
     .then((d) => {
-      franceCandidatesData = verifiedBallotData("france_candidates.json", d).candidates || [];
+      franceCandidatesData = d.candidates || [];
       return franceCandidatesData;
     })
     .catch(() => []);
@@ -7384,34 +7419,14 @@ const ITALY_ELECTION_NOTE = "date not yet set — due no later than December 22,
 
 function fetchStaticJsonCached(file, cache) {
   if (cache.value) return Promise.resolve(cache.value);
-  return fetch(staticDataUrl(file)).then((r) => r.json()).then((d) => { cache.value = verifiedBallotData(file,d); return cache.value; });
+  return fetch(staticDataUrl(file)).then((r) => r.json()).then((d) => { cache.value = listedBallotData(file, d); return cache.value; });
 }
-function verifiedBallotData(file, data) {
-  let policy = window.BALLOT_ROSTER_POLICY?.files?.[file];
-  if (!policy) {
-    const futureFiles = ["france_candidates.json","italy_parties.json","poland_parties.json","estonia_parties.json","slovakia_parties.json","andorra_parties.json","slovenia_candidates.json","mongolia_candidates.json","switzerland_parties.json","elsalvador_candidates.json","elsalvador_parties.json","us_2027_candidates.json"];
-    for (const [manifest,prefix,suffix] of [[window.LEGISLATIVE_MANIFEST,"leg_","_parties.json"],[window.PRESIDENTIAL_MANIFEST,"pres_","_candidates.json"],[window.COMBINED_MANIFEST,"com_","_president_candidates.json"]]) {
-      for (const event of manifest?.events || []) if (event.worldYear === 2027) futureFiles.push(prefix+event.key+suffix);
-    }
-    if (!futureFiles.includes(file)) return data;
-    policy = {decisions:[]}; // A missing review file must never admit speculative names.
-  }
-  const field = Array.isArray(data.candidates) ? "candidates" : "parties";
-  // A parliamentary election (owner, 2026-12-07): every party expected to field candidates is listed, with its leader, before any official ballot. Never the seats it holds now.
-  if (policy.showExpectedParties && field === "parties") {
-    return {...data, parties: (data.parties || []).filter((row) => !/^independents?$/i.test(row.name || "")), ballotStatus: "expected"};
-  }
-  const fold = name => String(name || "").normalize("NFD").replace(/\p{M}/gu, "").toLocaleLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
-  const decisions = (Array.isArray(policy.decisions) ? policy.decisions : []).filter(d => d && d.status === "accepted" && d.year === 2027
-    && d.electionKey === policy.electionKey && d.entityType === policy.entityType
-    && d.authority && d.decisionId && /^https:\/\//.test(d.sourceUrl || "") && d.verifiedOn);
-  const rows = (data[field] || []).flatMap(row => {
-    const decision = decisions.find(d => fold(d.name) === fold(row.name) || (d.id && d.id === row.id));
-    return decision ? [{...row, ballotDecision: decision}] : [];
-  }).sort((a,b) => (a.ballotDecision.displayOrder ?? 1000)-(b.ballotDecision.displayOrder ?? 1000)
-    || Number(/independent|non.partisan/i.test(a.affiliation || a.party || a.name || ""))-Number(/independent|non.partisan/i.test(b.affiliation || b.party || b.name || ""))
-    || (b.outgoingSeats || 0)-(a.outgoingSeats || 0));
-  return {...data, [field]: rows, ballotStatus: rows.length ? "confirmed" : "awaiting_official_ballot"};
+// Every upcoming election lists what Wikipedia shows (owner, 2026-12-08): all declared candidates, or every party with its leader. An upcoming party list has
+// no "Independent" row (it is not a party and has no leader); every other file, results of elections already held included, is left exactly as it is.
+const EXPECTED_PARTY_FILES = /^((italy|poland|estonia|slovakia|andorra|switzerland|elsalvador)_parties|leg_(mexico|greece|montenegro|fiji|png|lesotho|finland|uk_ni|canada_\w+)_parties|angola_election_results)\.json$/;
+function listedBallotData(file, data) {
+  if (!EXPECTED_PARTY_FILES.test(file) || !Array.isArray(data?.parties)) return data;
+  return { ...data, parties: data.parties.filter((row) => !/^independents?$/i.test(row.name || "")) };
 }
 const italyConstituenciesCache = {};
 const italyPartiesCache = {};
@@ -8739,7 +8754,7 @@ function mongoliaCandidateRowHtml(c) {
     photoHtml: candidatePhotoHtml({ photo_url: c.photo }, c.color || NO_RESULT_COLOR),
     label: candidateLabelWithParty(c.name, c.party),
     rightText: "",
-    note: c.note || "",
+    note: "",
     share: null,
   });
 }
@@ -9089,15 +9104,14 @@ function renderPresidentialUnits(ev, geojson) {
   }).catch(() => { citiesLayer.selectAll("*").remove(); });
 }
 
-// One candidate, as france/peru rows lay one out: portrait (placeholder when none), name, then affiliation and the status the SOURCE supports.
+// One candidate, as france/peru rows lay one out: portrait (placeholder when none), name and affiliation. Everybody listed has declared; nothing repeats it.
 function presidentialCandidateRowHtml(c) {
-  const bits = [c.affiliation ? "" : "affiliation not stated in the source", c.status].filter(Boolean);
   return countryPartyRowHtml({
     color: c.color || NO_RESULT_COLOR,
     photoHtml: candidatePhotoHtml({ photo_url: c.photo }, c.color || NO_RESULT_COLOR),
     label: candidateLabelWithParty(c.name, c.affiliation),
     rightText: "",
-    note: bits.join(" · "),
+    note: "",
     share: null,
   });
 }
@@ -30029,6 +30043,7 @@ function renderNational() {
   syncDcInset();
   syncTerritoryInsets();
   syncElectoralMap(projection, path, width, height, natPad, natPadTop);
+  syncUsPresidentSidebar();
   requestAnimationFrame(positionUsNationalLegend);
 }
 
@@ -32770,7 +32785,7 @@ svg.node().addEventListener("click", (event) => {
 let leadMarginTimer = null;
 new MutationObserver(() => {
   clearTimeout(leadMarginTimer);
-  leadMarginTimer = setTimeout(() => { stripOutgoingContextFromLists(); addLeadMarginsToLists(); addGovernmentLabelsToLists(); }, 150);
+  leadMarginTimer = setTimeout(() => { syncUsPresidentSidebar(); stripOutgoingContextFromLists(); addLeadMarginsToLists(); addGovernmentLabelsToLists(); }, 150);
 }).observe(document.body, { childList: true, subtree: true });
 
 function formatVoteLine(c, uncontested = false) {
@@ -32801,9 +32816,6 @@ function candidateRelevanceCompare(a, b, secondaryDiff) {
 }
 
 function candidateRowsHtml(candidates, { showResult = true, blanketPrimary = false, countyLevel = false, uncontested: uncontestedOverride = null } = {}) {
-  if (Number(usElectionYear) === 2027 && !candidates.some(c => c.votes > 0)) {
-    candidates = verifiedBallotData("us_2027_candidates.json", {candidates}).candidates;
-  }
   // A single candidate isn't a vote-share result to report — just note the
   // race is uncontested, rather than showing an empty/placeholder value.
   // Not at the county level, though (see formatVoteLine) — the "uncontested"
@@ -34264,20 +34276,16 @@ function renderRaceSummary(data) {
 }
 
 function renderRaceSummaryBody(data) {
-  // 2028: nothing has been voted on yet, so a race lists whoever has declared. A general election with primaries ahead of it lists nobody until nominees exist.
-  const declaredOnly = usElectionYear === 2028 && (!data.available || data.no_votes_yet);
-  if (declaredOnly) {
+  // A House race (regular or special) is scoped to one congressional district, not the whole state — "Statewide Results" would misdescribe it.
+  const resultsHeading = currentRaceIsHouseType ? "Districtwide Results" : "Statewide Results";
+  const emptyHeading = selectedRaceElectionType === "PRIMARY" ? "Primary Results" : resultsHeading;
+  // 2027 and 2028 (owner, 2026-12-08): a race not yet voted on lists everybody Wikipedia has as declared, under the heading its results will have; no
+  // waiting text, and nothing at all while nobody has declared.
+  if ((usElectionYear === 2027 || usElectionYear === 2028) && (!data.available || data.no_votes_yet) && !data.polls_closed) {
     const people = data.candidates || [];
-    const loaded = (racesCache[currentStateFips] || []).concat(...Object.values(districtRacesCache));
-    const race = loaded.find((r) => r.id === selectedRaceId);
-    const isPrimary = !!race && race.election_type === "PRIMARY";
-    const primariesAhead = !!race && !isPrimary && loaded.some((r) => r.election_type === "PRIMARY" && r.office_type === race.office_type && r.district === race.district);
-    const day = race ? new Date(`${race.election_date}T12:00:00`).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" }) : "";
-    const nobody = primariesAhead ? "The nominees will be chosen in the primaries (see the Primary tab)." : "No candidates have declared for this race yet.";
     summaryOut().innerHTML = `
-      <h3>${primariesAhead ? "General Election" : "Declared Candidates"}</h3>
-      ${people.length ? candidateRowsHtml(people, { showResult: false, uncontested: false }) : `<p class="hint">${nobody}</p>`}
-      <div class="reporting">${isPrimary ? "Primary Election" : "Election Day"}${day ? `: ${day}` : ""}.</div>
+      <h3>${emptyHeading}</h3>
+      ${people.length ? candidateRowsHtml(people, { showResult: false, uncontested: false }) : ""}
     `;
     return;
   }
@@ -34285,11 +34293,6 @@ function renderRaceSummaryBody(data) {
     summaryOut().innerHTML = '<p class="hint">No results available for this race yet.</p>';
     return;
   }
-
-  // A House race (regular or special) is scoped to one congressional
-  // district, not the whole state — "Statewide Results" would misdescribe
-  // what's actually being shown for every other office type here.
-  const resultsHeading = currentRaceIsHouseType ? "Districtwide Results" : "Statewide Results";
 
   // A future election whose candidate list is already known (a primary
   // with filed candidates, or a general election with nominees set from
@@ -34299,7 +34302,6 @@ function renderRaceSummaryBody(data) {
   // not hardcoded to "General" — an upcoming primary's ballot is a primary
   // ballot.
   if (data.no_votes_yet) {
-    const ballotLabel = selectedRaceElectionType === "PRIMARY" ? "Primary Election Ballot" : "General Election Results";
     // data.polls_closed (see routes_map.py's race_results/_ballot_preview)
     // distinguishes a genuinely future race from one that's already
     // happened but has no live-feed results at all yet (e.g. Wyoming,
@@ -34312,7 +34314,7 @@ function renderRaceSummaryBody(data) {
       : "";
     summaryOut().innerHTML = `
       ${modeledScenarioBadgeHtml(data)}
-      ${measureHeaderHtml(data) || `<h3>${ballotLabel}</h3>`}
+      ${measureHeaderHtml(data) || `<h3>${emptyHeading}</h3>`}
       ${candidateRowsHtml(data.candidates, { showResult: false, uncontested: !!data.uncontested })}
       <div class="reporting">${statusLine}</div>
       ${expectedVotesLeftHtml(data)}

@@ -144,8 +144,6 @@ def _legislative_manifest() -> dict:
 
 
 templates.env.globals["legislative_manifest"] = _legislative_manifest
-from app.services.roster_policy import load_policy as _ballot_roster_policy
-templates.env.globals["ballot_roster_policy"] = _ballot_roster_policy
 
 def _portrait_display():
     from app.services.portrait_display import display

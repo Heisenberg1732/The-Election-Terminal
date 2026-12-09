@@ -2151,6 +2151,12 @@ main { height: 100%; overflow-y: auto; }
 .app-layout.state-mode .county-panel {
   display: block;
 }
+/* The 2028 presidential maps: the map and, on the right, the declared candidates (syncUsPresidentSidebar). */
+#us-president-list { display: none; }
+.app-layout.us-president-sidebar { grid-template-columns: 1fr var(--right-col-width); }
+.app-layout.us-president-sidebar .county-panel { display: block; }
+.app-layout.us-president-sidebar .county-panel > :not(#us-president-list):not(#election-background) { display: none !important; }
+.app-layout.us-president-sidebar #us-president-list { display: block; }
 
 /* Peru (and future non-US countries) get the same left/right sidebar
    columns as a US state for visual consistency -- see renderPeruCountry in

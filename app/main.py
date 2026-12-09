@@ -46,8 +46,7 @@ from app.services.morocco_updater import run_forever as run_morocco_forever
 from app.services.russia_duma_updater import run_forever as run_russia_duma_forever
 from app.services.us_house_balance_updater import run_forever as run_us_house_balance_forever
 from app.services.andorra_parties_updater import run_forever as run_andorra_parties_forever
-from app.services.slovenia_candidates_updater import run_forever as run_slovenia_candidates_forever
-from app.services.mongolia_candidates_updater import run_forever as run_mongolia_candidates_forever
+from app.services.declared_candidates_updater import run_forever as run_declared_candidates_forever
 from app.services.switzerland_parties_updater import run_forever as run_switzerland_parties_forever
 from app.services.bulgaria_president_results_updater import run_forever as run_bulgaria_president_results_forever
 from app.services.bc_live_updater import run_forever as run_bc_live_forever
@@ -238,10 +237,8 @@ async def lifespan(app: FastAPI):
     _spawn_in_turn(23, "us_house_balance", lambda: run_us_house_balance_forever())
     # Andorra's 2027 General Council election: the parties and leaders (andorra_parties_updater.py).
     _spawn_in_turn(26, "andorra_parties", lambda: run_andorra_parties_forever())
-    # Slovenia's next presidential election: the declared candidates (slovenia_candidates_updater.py).
-    _spawn_in_turn(27, "slovenia_candidates", lambda: run_slovenia_candidates_forever())
-    # Mongolia's next presidential election: the people listed as interested (mongolia_candidates_updater.py).
-    _spawn_in_turn(28, "mongolia_candidates", lambda: run_mongolia_candidates_forever())
+    # Every upcoming election's declared candidates, as Wikipedia lists them: world presidential lists, U.S. races and the 2028 presidential fields (declared_candidates_updater.py).
+    _spawn_in_turn(27, "declared_candidates", lambda: run_declared_candidates_forever())
     # Switzerland's 2027 federal election: the parties and leaders (switzerland_parties_updater.py).
     _spawn_in_turn(29, "switzerland_parties", lambda: run_switzerland_parties_forever())
     # Its official results (bulgaria_president_results_updater.py): the CIK count, then the runoff.

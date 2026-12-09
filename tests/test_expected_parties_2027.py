@@ -9,11 +9,10 @@ ROOT = Path(__file__).resolve().parents[1]
 MAP = (ROOT / "app/static/js/map_app.js").read_text(encoding="utf-8")
 
 
-def test_every_parliamentary_list_is_shown_and_no_candidate_list_is():
-    files = json.loads((ROOT / "ingestion/ballot_rosters_2027.json").read_text(encoding="utf-8"))["files"]
-    for name, entry in files.items():
-        assert bool(entry.get("showExpectedParties")) == (entry["entityType"] == "party-list"), name
-    assert "policy.showExpectedParties && field === \"parties\"" in MAP
+def test_nothing_waits_for_an_official_ballot():
+    # Owner, 2026-12-08: every declared candidate and every party Wikipedia shows is listed.
+    assert "BALLOT_ROSTER_POLICY" not in MAP and "awaiting_official_ballot" not in MAP
+    assert "function listedBallotData(file, data)" in MAP and "\"Declared Candidates\"" not in MAP
 
 
 def test_no_party_row_prints_the_seats_a_party_holds():

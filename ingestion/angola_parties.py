@@ -1,5 +1,5 @@
 """Angola's parties: the names, leaders, colours and portraits the map uses. Which of them are on the 2027 ballot is NOT decided here: lists are only shown before the count once the
-authority has admitted them (ingestion/ballot_rosters_2027.json), and during the count the official figures name the lists themselves.
+authority has admitted them (see angolaBallot in static/js/angola.js), and during the count the official figures name the lists themselves.
 
 Leaders as of 7 December 2026. The FNLA's leadership is disputed (two congresses in October and November 2026 each elected a president; the Constitutional Court has it), so none is
 shown. A party with no freely licensed, posed photograph has no portrait.
