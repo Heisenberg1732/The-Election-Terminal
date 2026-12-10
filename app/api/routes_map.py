@@ -4422,6 +4422,9 @@ def _round_summary(
     ranked_by_votes = sorted(latest, key=lambda s: s.votes if s.votes is not None else -1, reverse=True)
     runoff_on = runoff_states.general_runoff_date(race.office.state.abbr if race.office.state is not None else None, race.office.type, race.election_date)
     rcv_on = race.office.state is not None and runoff_states.general_uses_rcv(race.office.state.abbr, race.office.type, race.election_date)
+    # A source has named a winner, or the leader holds more than half the votes counted: nobody is shown as advancing to a runoff, even when a majority cannot yet be proved from
+    # the feed's progress figure (an estimate), which used to put "ADVANCES TO RUNOFF" on both of the top two in races already won outright.
+    won_outright = any(s.winner for s in latest) or (bool(votes_for_call) and max(votes_for_call) * 2 > sum(votes_for_call))
 
     projected_winner_name = None
     projected_winner_math_clinched = False
@@ -4526,7 +4529,7 @@ def _round_summary(
         if leader is not None:
             projected_winner_name = leader.name
             projected_winner_math_clinched = True
-        elif len(candidates_for_call) >= 3:
+        elif len(candidates_for_call) >= 3 and not won_outright:
             clinched = race_calling_service.clinched_advancers_from_snapshots(latest, 2, pct_reporting, lenient_progress=True)
             if clinched:
                 projected_runoff_names = {c.name for c in clinched}
@@ -4592,7 +4595,7 @@ def _round_summary(
         if leader is not None:
             projected_winner_name = leader.name
             projected_winner_math_clinched = True
-        elif requires_majority and len(candidates_for_call) >= 3:
+        elif requires_majority and len(candidates_for_call) >= 3 and not won_outright:
             clinched = race_calling_service.clinched_advancers_from_snapshots(latest, 2, pct_reporting)
             if clinched:
                 projected_runoff_names = {c.name for c in clinched}
@@ -4671,7 +4674,9 @@ def _round_summary(
     # A runoff certain under the majority rule: nobody can still reach 50%, so say so rather than leaving a plurality leader looking like the winner-in-waiting.
     runoff_expected = None
     if runoff_on is not None and not race.is_runoff and projected_winner_name is None and implied_final_winner_name is None and not any(s.winner for s in latest):
-        if race_calling_service.is_majority_unreachable(votes_for_call, race_calling_service._majority_pct_reporting(latest), is_final):
+        # Once the runoff itself has a winner, the first round is no longer "heading" anywhere.
+        runoff_decided = any(r.is_runoff and r.election_date == runoff_on and r.status == RaceStatus.CALLED for r in race.office.races)
+        if not runoff_decided and race_calling_service.is_majority_unreachable(votes_for_call, race_calling_service._majority_pct_reporting(latest), is_final):
             runoff_expected = {"date": runoff_on.isoformat()}
 
     # Certain to go to ranked-choice tabulation: nobody can still reach a first-choice majority. Only then is it said -- a race that may still be won outright is not labelled.
