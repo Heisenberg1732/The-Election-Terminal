@@ -392,7 +392,20 @@ def _state_summaries(
         }
     if office_type in (OfficeType.SENATE, OfficeType.SENATE_SPECIAL, OfficeType.GOVERNOR):
         _attach_election_results(db, summaries, races_by_state, poll_closes_by_state, now)
+    if office_type == OfficeType.GOVERNOR and db.info.get("election_year", 2026) > 2026:
+        _attach_measure_only_states(db, summaries)
     return summaries
+
+
+def _attach_measure_only_states(db: Session, summaries: dict[str, dict]) -> None:
+    """A later cycle's U.S. map opens on the governorships: a state with no governor race but a ballot measure that year (Oklahoma, 2027) gets `ballot_measure_date`, so it can still be opened."""
+    empty = [fips for fips, s in summaries.items() if s["status"] == "NO_DATA"]
+    if not empty:
+        return
+    races = (db.query(Race).join(Office).options(joinedload(Race.office))
+             .filter(Office.state_fips.in_(empty), Office.type == OfficeType.BALLOT_MEASURE).order_by(Race.election_date).all())
+    for race in races:
+        summaries[race.office.state_fips].setdefault("ballot_measure_date", race.election_date.isoformat())
 
 
 def _attach_election_results(db: Session, summaries: dict[str, dict], races_by_state: dict[str, list[Race]], poll_closes_by_state: dict[str, list[PollClose]], now: datetime) -> None:

@@ -79,6 +79,8 @@
     "2028 United States gubernatorial elections"
    ]
   },
+  "US-2027-STATE_LEGISLATURE_PRIMARY": {"title": "2027 state legislative primaries", "summary": "New Jersey is expected to nominate on 8 June 2027, Virginia on 15 June and Mississippi on 3 August. Louisiana has no party primaries for its legislature: every candidate shares one open ballot on 9 October.", "wiki": ["2027 United States elections"]},
+  "US-2028-STATE_LEGISLATURE_PRIMARY": {"title": "2028 state legislative primaries", "summary": "Each state sets its own date for choosing legislative candidates in 2028. Candidates are listed as they declare, and the fields are not settled.", "wiki": ["2028 United States elections"]},
   "US-2027-STATEWIDE_PRIMARY": {
    "title": "2027 statewide office primaries",
    "summary": "Kentucky nominates its statewide candidates on 18 May 2027 and Mississippi on 3 August 2027. Louisiana has no party primaries for these offices: every candidate shares one open ballot on 9 October, with a runoff on 20 November.",

@@ -114,8 +114,11 @@ function worldYearNormalizeInitialUrl() {
       return "redirect";
     }
     const keepCountry = country && WORLD_YEAR_COUNTRIES[year] && WORLD_YEAR_COUNTRIES[year][country];
+    // A later cycle's U.S. state legislature link names its state, chamber and district (state_legislative.js).
+    const keepLegislature = keepCountry && country === "USA" && url.searchParams.get("view") === "STATE_LEGISLATIVE";
     WORLD_YEAR_VIEW_PARAMS.forEach((p) => {
       if (p === "country" && keepCountry) return;
+      if (keepLegislature && p !== "office") return;
       if (url.searchParams.has(p)) { url.searchParams.delete(p); changed = true; }
     });
     if (url.pathname !== "/") { url.pathname = "/"; changed = true; }

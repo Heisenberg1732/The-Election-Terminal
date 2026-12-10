@@ -66,7 +66,7 @@ def test_world_menu_is_hidden_by_default_and_offers_both_years():
 def test_year_urls_are_served_and_no_2027_data_was_added():
     assert client.get("/?year=2027").status_code == 200
     assert client.get("/?year=2027&country=BRA").status_code == 200  # normalized client-side to the empty shell
-    data = list((ROOT / "app" / "static" / "data").glob("*2027*"))
+    data = [p for p in (ROOT / "app" / "static" / "data").glob("*2027*") if not p.name.startswith("state_legislature_")]      # the 2027 U.S. legislatures' own seat files
     assert data == []  # the shell needs only world geometry
 
 

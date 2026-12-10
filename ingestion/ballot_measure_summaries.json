@@ -1013,5 +1013,15 @@
   "about": "A constitutional amendment on how counties can borrow for housing infrastructure.",
   "yes": "The Legislature could let counties and other local governments issue special bonds for public works, improvements and community development that supports housing, without counting them toward their debt limit.",
   "no": "Counties would not get that new way to borrow."
+ },
+ "LA|Amendment (April 2027)": {
+  "about": "A constitutional amendment on which lawyers the Louisiana Supreme Court can discipline.",
+  "yes": "The court's authority would reach beyond members of the Louisiana bar to out-of-state lawyers who appear in a Louisiana case, offer legal services in the state, run a law firm there or supervise Louisiana lawyers.",
+  "no": "The constitution would keep giving the court this authority over members of the Louisiana bar only."
+ },
+ "OK|State Question 848": {
+  "about": "The question of whether Oklahoma should call a convention that could revise or replace its constitution. The governor ordered the vote; the order is being challenged in the Oklahoma Supreme Court, which heard arguments on December 7, 2026.",
+  "yes": "The Legislature would be asked to call a constitutional convention. Anything the convention proposed would still need voters' approval.",
+  "no": "No constitutional convention would be called."
  }
 }

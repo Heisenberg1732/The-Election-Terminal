@@ -35,6 +35,8 @@ Re-running after adding/editing rows is idempotent: matched by
 state+district, so a re-run updates title/description/results in place
 rather than duplicating.
 
+One file holds one election cycle (ballot_measures.csv: 2026; ballot_measures_2027.csv: 2027).
+
 Usage:
   python -m ingestion.load_ballot_measures [path/to/ballot_measures.csv]
 """
@@ -63,6 +65,13 @@ def main(csv_path: Path) -> None:
     try:
         with open(csv_path, encoding="utf-8") as f:
             rows = list(csv.DictReader(f))
+
+        # Every Race query is scoped to one election year (app/db.py): scope this run to the file's, or a later cycle's races are never found and are added again.
+        years = {date.fromisoformat(r["election_date"].strip()).year for r in rows}
+        if len(years) > 1:
+            raise ValueError(f"{csv_path.name} mixes election years {sorted(years)}")
+        if years:
+            db.info["election_year"] = years.pop()
 
         state_by_abbr = {s.abbr: s for s in db.query(State).all()}
         n_offices, n_results, errors = 0, 0, []

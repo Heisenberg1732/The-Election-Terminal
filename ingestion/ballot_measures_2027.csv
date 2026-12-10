@@ -1,0 +1,3 @@
+state_abbr,ballot_id,title,description,election_date,decided,yes_pct,no_pct,source_url,official_text,yes_votes,no_votes
+LA,Amendment (April 2027),Discipline of Out-of-State Attorneys Amendment,"Do you support an amendment granting the Louisiana Supreme Court the authority to discipline out-of-state attorneys in certain circumstances? (Amends Article V, Section 5(B))",2027-04-17,false,,,https://www.legis.la.gov/Legis/ViewDocument.aspx?d=1474005,true,,
+OK,State Question 848,Call a State Constitutional Convention,Question of whether the Legislature shall call a State Constitutional Convention.,2027-04-06,false,,,https://oklahoma.gov/sos/executive-legislative-records/legislative-branch/statewide-petitions-state-questions/proposed-questions.html,false,,

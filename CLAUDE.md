@@ -207,6 +207,13 @@ requirements.txt
   race of their own, as in 2026. Then `python -m ingestion.load_races_candidates` on each CSV (**changes the database: run them again on the server**), `python -m ingestion.build_us_statewide --photos`,
   `python -m ingestion.draft_primary_backgrounds --as-of DATE` and `build_election_backgrounds`. `declared_candidates_us` keeps the lieutenant governor, attorney general (2027), secretary of state,
   treasurer and auditor seats current from the same lists (`seat_id`: the other `OTHER_STATEWIDE` offices have no list and are left alone). Judicial and district-elected commissions are not built.
+- **2027 and 2028 state legislatures** (owner, 2026-12-09: like 2026's): the same State Legislative map and endpoints, one cycle per request. `python -m ingestion.build_state_legislative_cycles build`
+  writes `legislative/manifest_<year>.json` and `state_legislature_control_/balance_<year>.json`; `load` adds the offices and races (**run `load` on the server too**). 2027: LA, MS, NJ, VA; 2028: the other
+  44 less AL and MD. A staggered chamber's districts are the ones that did not vote in 2026; where that cannot be shown (the 2-4-4-term senates of AR, DE, FL, HI, IL, TX, and CO and UT) the chamber is
+  `unsourced` and never reads "not up". Later years are orange until seats are called. 2028 uses 2026 boundaries and lists no candidates; the declared-candidates updater does not cover legislatures.
+- **2027 ballot measures**: `ingestion/ballot_measures_2027.csv` (one file per year) via `load_ballot_measures`, poll hours in `election_calendar_2027_more.csv` (`load_calendar`; **both on the server too**).
+  Only two are certified: Louisiana 17 April and Oklahoma SQ 848 6 April (under challenge in the Oklahoma Supreme Court as of 9 December 2026: remove it if the court strikes it). A state with a measure and
+  no governor race can be opened from the 2027 map (`ballot_measure_date`).
 - **Ballot measures: a number can be used twice in a year** (Alabama and Louisiana in May and November, Kansas August and November, North Dakota June and November). Each vote has its own
   `Office` row and its summary is keyed `STATE|number|YYYY-MM-DD` in `ingestion/ballot_measure_summaries.json` (`python -m ingestion.fix_ballot_measure_offices --apply` made the split; run it
   on the server). Before adding or renaming a measure, match it to its vote totals, not to its number alone.
