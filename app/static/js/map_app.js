@@ -33241,10 +33241,12 @@ function updateShadeKey() {
           `<div class="margin-legend-row"><span class="margin-legend-swatch" style="background:${marginTintCss(g.rgb, b.edge)};"></span>${b.label}</div>`
       ).join("");
       return `
+        <div class="margin-legend-group">
         <div class="margin-legend-row margin-legend-header-row">
           <span class="margin-legend-swatch" style="background:${marginTintCss(g.rgb, MARGIN_CAP)};"></span><strong>${g.label}</strong>
         </div>
         ${bandRows}
+        </div>
       `;
     })
     .join("");
@@ -33252,6 +33254,9 @@ function updateShadeKey() {
     ? `<div class="margin-legend-row margin-legend-header-row"><span class="margin-legend-swatch" style="background:${NO_RESULT_COLOR};"></span>No results yet</div>`
     : "";
 
+  // Two sides (For / Against, Yes / No, two candidates) stand side by side so both fit the small key
+  // instead of the second one hiding below the scroll edge.
+  marginLegendBodyEl.classList.toggle("two-sided", groups.length === 2);
   marginLegendBodyEl.innerHTML = `${groupsHtml}${noResultRow}`;
 }
 
