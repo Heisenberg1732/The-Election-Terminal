@@ -1,0 +1,40 @@
+state_abbr,office_type,district,election_type,party,election_date,is_runoff,candidate_name,candidate_party,incumbent,withdrawn,source_url,is_special,office_title
+KY,ATTORNEY_GENERAL,,PRIMARY,DEM,2027-05-18,false,,,,,https://en.wikipedia.org/wiki/2027_United_States_attorney_general_elections,,
+KY,ATTORNEY_GENERAL,,PRIMARY,REP,2027-05-18,false,Russell Coleman,REP,true,false,https://en.wikipedia.org/wiki/2027_United_States_attorney_general_elections,,
+KY,OTHER_STATEWIDE,,PRIMARY,DEM,2027-05-18,false,,,,,https://en.wikipedia.org/wiki/2027_United_States_state_auditor_elections,,Kentucky Auditor of Public Accounts
+KY,OTHER_STATEWIDE,,PRIMARY,REP,2027-05-18,false,,,,,https://en.wikipedia.org/wiki/2027_United_States_state_auditor_elections,,Kentucky Auditor of Public Accounts
+KY,OTHER_STATEWIDE,,PRIMARY,DEM,2027-05-18,false,,,,,https://en.wikipedia.org/wiki/2027_Kentucky_elections,,Kentucky Commissioner of Agriculture
+KY,OTHER_STATEWIDE,,PRIMARY,REP,2027-05-18,false,Jonathan Shell,REP,true,false,https://en.wikipedia.org/wiki/2027_Kentucky_elections,,Kentucky Commissioner of Agriculture
+KY,OTHER_STATEWIDE,,PRIMARY,DEM,2027-05-18,false,,,,,https://en.wikipedia.org/wiki/2027_United_States_state_treasurer_elections,,Kentucky State Treasurer
+KY,OTHER_STATEWIDE,,PRIMARY,REP,2027-05-18,false,Mark Metcalf,REP,true,false,https://en.wikipedia.org/wiki/2027_United_States_state_treasurer_elections,,Kentucky State Treasurer
+KY,SECRETARY_OF_STATE,,PRIMARY,DEM,2027-05-18,false,Adam Moore,DEM,false,false,https://en.wikipedia.org/wiki/2027_United_States_secretary_of_state_elections,,
+KY,SECRETARY_OF_STATE,,PRIMARY,REP,2027-05-18,false,Brad Holsclaw,REP,false,false,https://en.wikipedia.org/wiki/2027_United_States_secretary_of_state_elections,,
+KY,SECRETARY_OF_STATE,,PRIMARY,REP,2027-05-18,false,Jack Whitfield,REP,false,false,https://en.wikipedia.org/wiki/2027_United_States_secretary_of_state_elections,,
+KY,SECRETARY_OF_STATE,,PRIMARY,REP,2027-05-18,false,Mike Harmon,REP,false,false,https://en.wikipedia.org/wiki/2027_United_States_secretary_of_state_elections,,
+KY,SECRETARY_OF_STATE,,PRIMARY,REP,2027-05-18,false,Nick Wilson,REP,false,false,https://en.wikipedia.org/wiki/2027_United_States_secretary_of_state_elections,,
+LA,ATTORNEY_GENERAL,,GENERAL,,2027-10-09,false,,,,,https://en.wikipedia.org/wiki/2027_United_States_attorney_general_elections,,
+LA,ATTORNEY_GENERAL,,GENERAL,,2027-11-20,true,,,,,https://en.wikipedia.org/wiki/2027_United_States_attorney_general_elections,,
+LA,LIEUTENANT_GOVERNOR,,GENERAL,,2027-10-09,false,,,,,https://en.wikipedia.org/wiki/2027_United_States_lieutenant_gubernatorial_elections,,
+LA,LIEUTENANT_GOVERNOR,,GENERAL,,2027-11-20,true,,,,,https://en.wikipedia.org/wiki/2027_United_States_lieutenant_gubernatorial_elections,,
+LA,OTHER_STATEWIDE,,GENERAL,,2027-10-09,false,,,,,https://en.wikipedia.org/wiki/2027_United_States_state_treasurer_elections,,Louisiana State Treasurer
+LA,OTHER_STATEWIDE,,GENERAL,,2027-11-20,true,,,,,https://en.wikipedia.org/wiki/2027_United_States_state_treasurer_elections,,Louisiana State Treasurer
+LA,SECRETARY_OF_STATE,,GENERAL,,2027-10-09,false,,,,,https://en.wikipedia.org/wiki/2027_United_States_secretary_of_state_elections,,
+LA,SECRETARY_OF_STATE,,GENERAL,,2027-11-20,true,,,,,https://en.wikipedia.org/wiki/2027_United_States_secretary_of_state_elections,,
+MS,ATTORNEY_GENERAL,,PRIMARY,DEM,2027-08-03,false,Amir Badat,DEM,false,false,https://en.wikipedia.org/wiki/2027_United_States_attorney_general_elections,,
+MS,ATTORNEY_GENERAL,,PRIMARY,REP,2027-08-03,false,Sean Tindell,REP,false,false,https://en.wikipedia.org/wiki/2027_United_States_attorney_general_elections,,
+MS,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2027-08-03,false,,,,,https://en.wikipedia.org/wiki/2027_United_States_lieutenant_gubernatorial_elections,,
+MS,LIEUTENANT_GOVERNOR,,PRIMARY,REP,2027-08-03,false,Michael Watson,REP,false,false,https://en.wikipedia.org/wiki/2027_United_States_lieutenant_gubernatorial_elections,,
+MS,OTHER_STATEWIDE,,PRIMARY,DEM,2027-08-03,false,,,,,https://en.wikipedia.org/wiki/2027_Mississippi_Commissioner_of_Agriculture_and_Commerce_election,,Mississippi Commissioner of Agriculture and Commerce
+MS,OTHER_STATEWIDE,,PRIMARY,REP,2027-08-03,false,Kyle Cockrell,REP,false,false,https://en.wikipedia.org/wiki/2027_Mississippi_Commissioner_of_Agriculture_and_Commerce_election,,Mississippi Commissioner of Agriculture and Commerce
+MS,OTHER_STATEWIDE,,PRIMARY,REP,2027-08-03,false,Vince Mangold,REP,false,false,https://en.wikipedia.org/wiki/2027_Mississippi_Commissioner_of_Agriculture_and_Commerce_election,,Mississippi Commissioner of Agriculture and Commerce
+MS,OTHER_STATEWIDE,,PRIMARY,DEM,2027-08-03,false,,,,,https://en.wikipedia.org/wiki/2027_Mississippi_Commissioner_of_Insurance_election,,Mississippi Commissioner of Insurance
+MS,OTHER_STATEWIDE,,PRIMARY,REP,2027-08-03,false,,,,,https://en.wikipedia.org/wiki/2027_Mississippi_Commissioner_of_Insurance_election,,Mississippi Commissioner of Insurance
+MS,OTHER_STATEWIDE,,PRIMARY,DEM,2027-08-03,false,,,,,https://en.wikipedia.org/wiki/2027_United_States_state_auditor_elections,,Mississippi State Auditor
+MS,OTHER_STATEWIDE,,PRIMARY,REP,2027-08-03,false,Daniel Sparks,REP,false,false,https://en.wikipedia.org/wiki/2027_United_States_state_auditor_elections,,Mississippi State Auditor
+MS,OTHER_STATEWIDE,,PRIMARY,REP,2027-08-03,false,Nick Bain,REP,false,false,https://en.wikipedia.org/wiki/2027_United_States_state_auditor_elections,,Mississippi State Auditor
+MS,OTHER_STATEWIDE,,PRIMARY,DEM,2027-08-03,false,Erin Petrey,DEM,false,false,https://en.wikipedia.org/wiki/2027_United_States_state_treasurer_elections,,Mississippi State Treasurer
+MS,OTHER_STATEWIDE,,PRIMARY,REP,2027-08-03,false,David McRae,REP,true,false,https://en.wikipedia.org/wiki/2027_United_States_state_treasurer_elections,,Mississippi State Treasurer
+MS,SECRETARY_OF_STATE,,PRIMARY,DEM,2027-08-03,false,,,,,https://en.wikipedia.org/wiki/2027_United_States_secretary_of_state_elections,,
+MS,SECRETARY_OF_STATE,,PRIMARY,REP,2027-08-03,false,Jeff Tate,REP,false,false,https://en.wikipedia.org/wiki/2027_United_States_secretary_of_state_elections,,
+MS,SECRETARY_OF_STATE,,PRIMARY,REP,2027-08-03,false,Shuwaski Young,REP,false,false,https://en.wikipedia.org/wiki/2027_United_States_secretary_of_state_elections,,
+MS,SECRETARY_OF_STATE,,PRIMARY,REP,2027-08-03,false,Whitney Lipscomb,REP,false,false,https://en.wikipedia.org/wiki/2027_United_States_secretary_of_state_elections,,

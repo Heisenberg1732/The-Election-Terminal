@@ -1,5 +1,6 @@
 """Writes ingestion/election_backgrounds/us_primaries_calendar.json: Background notes for the U.S. primaries that have no hand-written one -- 2026 statewide offices and state
-legislatures, and every 2028 primary with a race held here.
+legislatures, every 2028 primary with a race held here, and the 2027 and 2028 primaries for statewide offices other than governor (lieutenant governor, attorney general,
+secretary of state, treasurer, auditor and the rest).
 
 Each sentence is a fact already held: dates, runoffs, parties and candidate names from the election database, how a state's primary works from its state_primary_types row (nothing is
 said where there is none), and 2028 dates and systems from ingestion/primary_dates_2028.csv with that row's own source. No result is reported and no issue is inferred. The Senate,
@@ -169,12 +170,36 @@ def notes_2026(con: sqlite3.Connection) -> dict:
     return entries
 
 
+def statewide_post(office: str, held: list[dict], state: str) -> tuple[str, str]:
+    """(the label of a statewide office's note, the office as a sentence names it); several OTHER_STATEWIDE offices are named by their titles."""
+    if office != "OTHER_STATEWIDE":
+        return OFFICES[office], OFFICES[office]
+    posts = sorted({r["title"].removeprefix(state).strip() or r["title"] for r in held})
+    return "other statewide office", listed(posts)
+
+
+def notes_2027(con: sqlite3.Connection) -> dict:
+    """The 2027 primaries for statewide offices other than governor (Kentucky and Mississippi; Louisiana's open ballot is its general election and has none)."""
+    entries = {}
+    for (abbr, state, office), held in sorted(races(con, 2027).items()):
+        if office not in OFFICES:
+            continue
+        label, race = statewide_post(office, held, state)
+        first = sorted({r["day"] for r in held if not r["runoff"]})
+        when = date.fromisoformat(first[0])
+        summary = (f"{state} is set to pick its 2027 nominees for {race} on {when.day} {when.strftime('%B %Y')}. The field is still forming, with candidates listed as they declare.")
+        entries[f"US-2027-{office}_PRIMARY-{abbr}"] = {"title": f"{state}: 2027 {label} primary", "summary": summary, "basis": BASIS}
+    return entries
+
+
 def notes_2028(con: sqlite3.Connection) -> dict:
     with DATES_2028.open(encoding="utf-8", newline="") as handle:
         calendar = {row["state_abbr"]: row for row in csv.DictReader(handle)}
     offices = {"SENATE": ("U.S. Senate", "U.S. Senate"), "HOUSE": ("U.S. House", "U.S. House"), "GOVERNOR": ("governor", "governor")}
     entries = {}
-    for (abbr, state, office), _held in sorted(races(con, 2028).items()):
+    for (abbr, state, office), held in sorted(races(con, 2028).items()):
+        if office in OFFICES and abbr in calendar:
+            offices[office] = statewide_post(office, held, state)
         if office not in offices or abbr not in calendar:
             continue
         row = calendar[abbr]
@@ -194,7 +219,7 @@ def notes_2028(con: sqlite3.Connection) -> dict:
 def draft(db_path: Path = DB_PATH) -> dict:
     con = sqlite3.connect(f"file:{db_path.as_posix()}?mode=ro", uri=True)
     try:
-        return {**notes_2026(con), **notes_2028(con)}
+        return {**notes_2026(con), **notes_2027(con), **notes_2028(con)}
     finally:
         con.close()
 

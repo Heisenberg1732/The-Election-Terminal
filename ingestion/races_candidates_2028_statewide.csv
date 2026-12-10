@@ -1,0 +1,111 @@
+state_abbr,office_type,district,election_type,party,election_date,is_runoff,candidate_name,candidate_party,incumbent,withdrawn,source_url,is_special,office_title
+DE,LIEUTENANT_GOVERNOR,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+DE,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2028-09-12,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+DE,LIEUTENANT_GOVERNOR,,PRIMARY,REP,2028-09-12,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+IN,ATTORNEY_GENERAL,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+MO,ATTORNEY_GENERAL,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+MO,ATTORNEY_GENERAL,,PRIMARY,DEM,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+MO,ATTORNEY_GENERAL,,PRIMARY,REP,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+MO,LIEUTENANT_GOVERNOR,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+MO,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+MO,LIEUTENANT_GOVERNOR,,PRIMARY,REP,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+MO,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Missouri State Treasurer
+MO,OTHER_STATEWIDE,,PRIMARY,DEM,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Missouri State Treasurer
+MO,OTHER_STATEWIDE,,PRIMARY,REP,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Missouri State Treasurer
+MO,SECRETARY_OF_STATE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+MO,SECRETARY_OF_STATE,,PRIMARY,DEM,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+MO,SECRETARY_OF_STATE,,PRIMARY,REP,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+MT,ATTORNEY_GENERAL,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+MT,ATTORNEY_GENERAL,,PRIMARY,DEM,2028-06-06,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+MT,ATTORNEY_GENERAL,,PRIMARY,REP,2028-06-06,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+MT,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Montana State Auditor
+MT,OTHER_STATEWIDE,,PRIMARY,DEM,2028-06-06,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Montana State Auditor
+MT,OTHER_STATEWIDE,,PRIMARY,REP,2028-06-06,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Montana State Auditor
+MT,SECRETARY_OF_STATE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+MT,SECRETARY_OF_STATE,,PRIMARY,DEM,2028-06-06,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+MT,SECRETARY_OF_STATE,,PRIMARY,REP,2028-06-06,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+NC,ATTORNEY_GENERAL,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+NC,ATTORNEY_GENERAL,,PRIMARY,DEM,2028-03-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+NC,ATTORNEY_GENERAL,,PRIMARY,REP,2028-03-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+NC,LIEUTENANT_GOVERNOR,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+NC,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2028-03-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+NC,LIEUTENANT_GOVERNOR,,PRIMARY,REP,2028-03-07,false,Josh McConkey,REP,false,false,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+NC,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,North Carolina State Auditor
+NC,OTHER_STATEWIDE,,PRIMARY,DEM,2028-03-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,North Carolina State Auditor
+NC,OTHER_STATEWIDE,,PRIMARY,REP,2028-03-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,North Carolina State Auditor
+NC,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,North Carolina State Treasurer
+NC,OTHER_STATEWIDE,,PRIMARY,DEM,2028-03-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,North Carolina State Treasurer
+NC,OTHER_STATEWIDE,,PRIMARY,REP,2028-03-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,North Carolina State Treasurer
+NC,SECRETARY_OF_STATE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+NC,SECRETARY_OF_STATE,,PRIMARY,DEM,2028-03-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+NC,SECRETARY_OF_STATE,,PRIMARY,REP,2028-03-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+ND,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,North Dakota State Auditor
+ND,OTHER_STATEWIDE,,PRIMARY,DEM,2028-06-13,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,North Dakota State Auditor
+ND,OTHER_STATEWIDE,,PRIMARY,REP,2028-06-13,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,North Dakota State Auditor
+ND,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,North Dakota State Treasurer
+ND,OTHER_STATEWIDE,,PRIMARY,DEM,2028-06-13,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,North Dakota State Treasurer
+ND,OTHER_STATEWIDE,,PRIMARY,REP,2028-06-13,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,North Dakota State Treasurer
+OR,ATTORNEY_GENERAL,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+OR,ATTORNEY_GENERAL,,PRIMARY,DEM,2028-05-16,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+OR,ATTORNEY_GENERAL,,PRIMARY,REP,2028-05-16,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+OR,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Oregon State Treasurer
+OR,OTHER_STATEWIDE,,PRIMARY,DEM,2028-05-16,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Oregon State Treasurer
+OR,OTHER_STATEWIDE,,PRIMARY,REP,2028-05-16,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Oregon State Treasurer
+OR,SECRETARY_OF_STATE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+OR,SECRETARY_OF_STATE,,PRIMARY,DEM,2028-05-16,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+OR,SECRETARY_OF_STATE,,PRIMARY,REP,2028-05-16,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+PA,ATTORNEY_GENERAL,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+PA,ATTORNEY_GENERAL,,PRIMARY,DEM,2028-04-25,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+PA,ATTORNEY_GENERAL,,PRIMARY,REP,2028-04-25,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+PA,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Pennsylvania Auditor General
+PA,OTHER_STATEWIDE,,PRIMARY,DEM,2028-04-25,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Pennsylvania Auditor General
+PA,OTHER_STATEWIDE,,PRIMARY,REP,2028-04-25,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Pennsylvania Auditor General
+PA,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Pennsylvania State Treasurer
+PA,OTHER_STATEWIDE,,PRIMARY,DEM,2028-04-25,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Pennsylvania State Treasurer
+PA,OTHER_STATEWIDE,,PRIMARY,REP,2028-04-25,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Pennsylvania State Treasurer
+UT,ATTORNEY_GENERAL,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+UT,ATTORNEY_GENERAL,,PRIMARY,DEM,2028-06-27,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+UT,ATTORNEY_GENERAL,,PRIMARY,REP,2028-06-27,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+UT,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Utah State Auditor
+UT,OTHER_STATEWIDE,,PRIMARY,DEM,2028-06-27,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Utah State Auditor
+UT,OTHER_STATEWIDE,,PRIMARY,REP,2028-06-27,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Utah State Auditor
+UT,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Utah State Treasurer
+UT,OTHER_STATEWIDE,,PRIMARY,DEM,2028-06-27,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Utah State Treasurer
+UT,OTHER_STATEWIDE,,PRIMARY,REP,2028-06-27,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Utah State Treasurer
+VT,ATTORNEY_GENERAL,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+VT,ATTORNEY_GENERAL,,PRIMARY,DEM,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+VT,ATTORNEY_GENERAL,,PRIMARY,REP,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+VT,LIEUTENANT_GOVERNOR,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+VT,LIEUTENANT_GOVERNOR,,PRIMARY,DEM,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+VT,LIEUTENANT_GOVERNOR,,PRIMARY,REP,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+VT,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Vermont State Auditor
+VT,OTHER_STATEWIDE,,PRIMARY,DEM,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Vermont State Auditor
+VT,OTHER_STATEWIDE,,PRIMARY,REP,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Vermont State Auditor
+VT,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Vermont State Treasurer
+VT,OTHER_STATEWIDE,,PRIMARY,DEM,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Vermont State Treasurer
+VT,OTHER_STATEWIDE,,PRIMARY,REP,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Vermont State Treasurer
+VT,SECRETARY_OF_STATE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+VT,SECRETARY_OF_STATE,,PRIMARY,DEM,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+VT,SECRETARY_OF_STATE,,PRIMARY,REP,2028-08-08,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+WA,ATTORNEY_GENERAL,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+WA,ATTORNEY_GENERAL,,PRIMARY,,2028-08-01,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+WA,LIEUTENANT_GOVERNOR,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+WA,LIEUTENANT_GOVERNOR,,PRIMARY,,2028-08-01,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_lieutenant_gubernatorial_elections,false,
+WA,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Washington State Auditor
+WA,OTHER_STATEWIDE,,PRIMARY,,2028-08-01,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,Washington State Auditor
+WA,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Washington State Treasurer
+WA,OTHER_STATEWIDE,,PRIMARY,,2028-08-01,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,Washington State Treasurer
+WA,SECRETARY_OF_STATE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+WA,SECRETARY_OF_STATE,,PRIMARY,,2028-08-01,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+WV,ATTORNEY_GENERAL,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+WV,ATTORNEY_GENERAL,,PRIMARY,DEM,2028-05-09,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+WV,ATTORNEY_GENERAL,,PRIMARY,REP,2028-05-09,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_elections,false,
+WV,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,West Virginia State Auditor
+WV,OTHER_STATEWIDE,,PRIMARY,DEM,2028-05-09,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,West Virginia State Auditor
+WV,OTHER_STATEWIDE,,PRIMARY,REP,2028-05-09,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_auditor_elections,false,West Virginia State Auditor
+WV,OTHER_STATEWIDE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,West Virginia State Treasurer
+WV,OTHER_STATEWIDE,,PRIMARY,DEM,2028-05-09,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,West Virginia State Treasurer
+WV,OTHER_STATEWIDE,,PRIMARY,REP,2028-05-09,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_state_treasurer_elections,false,West Virginia State Treasurer
+WV,SECRETARY_OF_STATE,,GENERAL,,2028-11-07,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+WV,SECRETARY_OF_STATE,,PRIMARY,DEM,2028-05-09,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,
+WV,SECRETARY_OF_STATE,,PRIMARY,REP,2028-05-09,false,,,,,https://en.wikipedia.org/wiki/2028_United_States_secretary_of_state_elections,false,

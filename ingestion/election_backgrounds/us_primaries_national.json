@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05",
+ "asOf": "2026-12-09",
  "entries": {
   "US-2026-SENATE_PRIMARY": {
    "title": "2026 Senate primaries",
@@ -77,6 +77,22 @@
    "summary": "The states electing governors in 2028 each set their own primary date. Candidates are listed as they declare, and the fields are not settled.",
    "wiki": [
     "2028 United States gubernatorial elections"
+   ]
+  },
+  "US-2027-STATEWIDE_PRIMARY": {
+   "title": "2027 statewide office primaries",
+   "summary": "Kentucky nominates its statewide candidates on 18 May 2027 and Mississippi on 3 August 2027. Louisiana has no party primaries for these offices: every candidate shares one open ballot on 9 October, with a runoff on 20 November.",
+   "wiki": [
+    "2027 United States attorney general elections",
+    "2027 United States secretary of state elections"
+   ]
+  },
+  "US-2028-STATEWIDE_PRIMARY": {
+   "title": "2028 statewide office primaries",
+   "summary": "Most states nominate their statewide candidates on the same primary day as their governor and Congress, with Washington's top-two ballot sending two candidates to the general election. Indiana's attorney general nominees are chosen at party conventions instead of a primary.",
+   "wiki": [
+    "2028 United States secretary of state elections",
+    "2028 United States lieutenant gubernatorial elections"
    ]
   }
  }

@@ -196,6 +196,17 @@ requirements.txt
   seats get their own "N undecided" label under the sliver (`syncUndecidedCallout`).
   **Polls**: `/polls` is 2026; `/polls?year=2027` and `?year=2028` are those cycles' pages (Year menu in the top bar; polls appear there once loaded for those races). **Poll Grading is one
   cumulative page for every year -- never split it.** 2028 incumbents' portraits: `ingestion/us_2028_incumbent_portraits.py` (`apply` on the server).
+- **2027 and 2028 statewide offices other than governor** (owner, 2026-12-09: handled exactly like 2026's): lieutenant governor, attorney general, secretary of state (the state view's "Other"
+  menu, per state, per year) and treasurer, auditor and the other statewide offices (`OTHER_STATEWIDE`, one Office per `title`; a seat reuses the Office its 2026 race has, so one row carries every
+  cycle). `python -m ingestion.build_us_statewide` reads Wikipedia's national lists for each office ("<year> United States lieutenant gubernatorial / attorney general / secretary of state / state treasurer /
+  state auditor elections") into `ingestion/races_candidates_2027_statewide.csv` and `..._2028_statewide.csv` (new `office_title` column of `load_races_candidates`); 2027 dates are the governor
+  race's (Kentucky 18 May and Mississippi 3 August primaries, Louisiana's open 9 October ballot and 20 November runoff), 2028's are `primary_dates_2028.csv`, except a convention-nominated office
+  (`CONVENTION`: Indiana's attorney general), which has a general election only. Kentucky and Mississippi's other statewide offices (agriculture, insurance) come from their state articles' headings;
+  Louisiana has no such article, so its agriculture and insurance commissioners are **not built**. **There is no 2028 attorney general article**: the seats are the 2024 winners' states (the count must equal
+  "Ten states" in "2028 United States elections" or nothing is written) and no incumbent or candidate is named. Joint-ticket lieutenant governors (Indiana, Montana, Utah, North Dakota, Kentucky) have no
+  race of their own, as in 2026. Then `python -m ingestion.load_races_candidates` on each CSV (**changes the database: run them again on the server**), `python -m ingestion.build_us_statewide --photos`,
+  `python -m ingestion.draft_primary_backgrounds --as-of DATE` and `build_election_backgrounds`. `declared_candidates_us` keeps the lieutenant governor, attorney general (2027), secretary of state,
+  treasurer and auditor seats current from the same lists (`seat_id`: the other `OTHER_STATEWIDE` offices have no list and are left alone). Judicial and district-elected commissions are not built.
 - **Municipal results from county precinct reports**: `ingestion/county_precinct_reports.json` (one row per county) read by `python -m ingestion.county_precinct_reports [--county FIPS]
   [--apply]`. A report is stored only if its sums hold and its Governor vote agrees with the county result already held; a precinct name the matcher cannot place needs a `precincts` entry
   with its evidence. New York City: `python -m ingestion.municipal_expansion --dataset ny-city`. Loads change the database: **run them again on the server** (or copy the new rows across).
