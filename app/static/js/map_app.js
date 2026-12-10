@@ -34671,6 +34671,23 @@ document.addEventListener("click", (e) => {
   }
 });
 
+// Ballot order for measures voted on the same day: 1, 2, ... 10, never the text order 1, 10, 2. A leading qualifier is ignored, so "Michigan Proposal 2" follows "Proposal 1" and
+// "Constitutional Measure 1" comes before "Measure 2"; different series (amendments, propositions) stay grouped.
+function compareBallotNumbers(a, b) {
+  if (a.office_type !== "BALLOT_MEASURE") return 0;
+  const key = (r) => String(r.district || "").replace(/^(?:(?:Michigan|Constitutional|Public|State|Bond)\s+)+/i, "");
+  return key(a).localeCompare(key(b), "en", { numeric: true });
+}
+
+// A measure's subject without its number repeated: many titles start with it ("Alabama Amendment 3 - Pledge of Allegiance ..."), and some are nothing but the number's own words.
+function measureSubject(r) {
+  const title = String(r.title || ""), label = String(r.district || "");
+  const at = label ? title.toLowerCase().indexOf(label.toLowerCase()) : -1;
+  const after = title.slice(at + label.length);
+  if (at < 0 || at > 25 || /^[a-z0-9]/i.test(after)) return title;   // not a leading copy ("Amendment 1" is not the start of "Amendment 10")
+  return after.replace(/^[\s:\u2013\u2014-]+/, "");
+}
+
 function renderRaceList(races) {
   const listStateFips = currentStateFips;
   const generation = stateViewGeneration;
@@ -34718,7 +34735,7 @@ function renderRaceList(races) {
   const filtered = races
     .filter((r) => r.election_type === currentElectionType && r.office_type === currentOfficeType)
     .slice()
-    .sort((a, b) => a.election_date.localeCompare(b.election_date));
+    .sort((a, b) => a.election_date.localeCompare(b.election_date) || compareBallotNumbers(a, b));
 
   if (!filtered.length) {
     const empty = document.createElement("li");
@@ -34755,7 +34772,10 @@ function renderRaceList(races) {
     const keyRaceTag = r.is_key_race ? '<span class="key-race-tag">★ KEY RACE</span>' : "";
     // Just two colors: whether this race's polls have already closed or not.
     const displayStatus = r.status === "UPCOMING" ? "UPCOMING" : "PAST";
-    li.innerHTML = `${label}${r.party ? " (" + abbreviateParty(r.party) + ")" : ""}${runoffTag}${keyRaceTag} <span class="status ${displayStatus}">${displayStatus}</span><span class="race-date">${formatRaceDate(r.election_date)}</span>`;
+    // A state can use one ballot number twice in a year (Louisiana's two Amendment 1s, North Dakota's two Constitutional Measure 1s): the subject under the number tells them apart.
+    const subject = r.office_type === "BALLOT_MEASURE" ? measureSubject(r) : "";
+    const measureTitle = subject ? `<span class="measure-title">${escapeHtmlAttr(subject)}</span>` : "";
+    li.innerHTML = `${label}${r.party ? " (" + abbreviateParty(r.party) + ")" : ""}${runoffTag}${keyRaceTag} <span class="status ${displayStatus}">${displayStatus}</span>${measureTitle}<span class="race-date">${formatRaceDate(r.election_date)}</span>`;
     li.addEventListener("click", () => {
       if (!li.isConnected || generation !== stateViewGeneration || mode !== 'state'
           || currentStateFips !== listStateFips || currentNationalOfficeType !== listOffice) return;
