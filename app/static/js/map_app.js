@@ -38773,7 +38773,9 @@ fetchNationalGeojson()
         "SENATE", "HOUSE", "GOVERNOR", "ATTORNEY_GENERAL", "SECRETARY_OF_STATE", "LIEUTENANT_GOVERNOR",
       ]);
       const initialOfficeType = validStateOffices.has(currentNationalOfficeType) ? currentNationalOfficeType : "SENATE";
-      enterStateView(fips, stateName, initialOfficeType);
+      // The House has its own state view (its districts); enterStateView draws only statewide offices and would sit on "Loading elections".
+      if (isHouseType(initialOfficeType)) enterHouseView(fips, stateName, null);
+      else enterStateView(fips, stateName, initialOfficeType);
     } else if (skipWorldMap) {
       renderNational();
       if (currentNationalOfficeType === "SWING_MAP") {

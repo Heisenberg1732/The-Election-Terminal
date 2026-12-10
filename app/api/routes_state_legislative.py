@@ -88,6 +88,29 @@ def _chamber_entry(state: dict, chamber: str) -> dict:
     raise HTTPException(status_code=404, detail=f"{state['name']} has no '{chamber}' chamber")
 
 
+def _with_special_elections(db: Session, state: dict) -> dict:
+    """A 2026 state entry with its special elections added: a chamber with no regular election still goes on the map for the districts holding a special
+    general election this year (Louisiana's Senate District 14, 12 December 2026). Read from the races in the database; the manifest file keeps NCSL's
+    regular-election counts, so control of the legislature is unaffected."""
+    types = {"upper": OfficeType.STATE_LEG_UPPER, "lower": OfficeType.STATE_LEG_LOWER}
+    idle = {types[c["key"]]: c["key"] for c in state["chambers"] if c["seats_up"] == 0 and c["key"] in types}
+    if not idle:
+        return state
+    rows = (db.query(Office.type, Office.district, Race.election_date).join(Race, Race.office_id == Office.id)
+            .filter(Office.state_fips == state["fips"], Office.type.in_(list(idle)), Race.is_special.is_(True), Race.election_type == ElectionType.GENERAL,
+                    Race.election_date.between(date(SUPPORTED_YEAR, 1, 1), date(SUPPORTED_YEAR, 12, 31))).all())
+    if not rows:
+        return state
+    chambers = []
+    for c in state["chambers"]:
+        held = [(district, day) for office_type, district, day in rows if idle.get(office_type) == c["key"]]
+        if held:
+            districts = sorted({district for district, _ in held})
+            c = {**c, "seats_up": len(districts), "districts": districts, "special_dates": sorted({day.isoformat() for _, day in held})}
+        chambers.append(c)
+    return {**state, "chambers": chambers}
+
+
 def _norm(code: str) -> str:
     """Join key between a Census district code and a database Office.district value."""
     return norm_district_id(code)
@@ -153,13 +176,17 @@ def state_legislative_states(
     with_races = {fp for (fp,) in db.query(Office.state_fips).filter(Office.type.in_(legs)).distinct().all()}
     out = []
     for s in m["states"]:
+        if supported and m["year"] == SUPPORTED_YEAR and election_type == "GENERAL":
+            s = _with_special_elections(db, s)
         chambers = [c for c in s["chambers"] if c["seats_up"] > 0] if supported else []
         primary_dates = _primary_dates(db, s["fips"], m["year"]) if supported else []
         active = bool(chambers) and (election_type == "GENERAL" or bool(primary_dates))
+        special_dates = sorted({d for c in chambers for d in c.get("special_dates", [])})
+        general_dates = special_dates if chambers and all("special_dates" in c for c in chambers) else [_general_date(s, m["year"])]
         out.append({
             "fips": s["fips"], "abbr": s["abbr"], "name": s["name"],
             "status": "ACTIVE" if active else "NONE",
-            "election_dates": ([_general_date(s, m["year"])] if election_type == "GENERAL" else primary_dates) if active else [],
+            "election_dates": (general_dates if election_type == "GENERAL" else primary_dates) if active else [],
             "chambers": [{"key": c["key"], "name": c["name"], "seats_up": c["seats_up"], "seats_total": c["seats_total"]}
                          for c in chambers],
             "has_results": active and s["fips"] in with_races,
@@ -172,9 +199,11 @@ def state_legislative_states(
 
 
 @router.get("/api/state/{fips}/legislature/chambers")
-def legislature_chambers(fips: str, year: int = Query(default=SUPPORTED_YEAR)):
+def legislature_chambers(fips: str, year: int = Query(default=SUPPORTED_YEAR), db: Session = Depends(get_db)):
     cycle = year if year in LATER_YEARS else SUPPORTED_YEAR
     s = _state_entry(fips, cycle)
+    if year == SUPPORTED_YEAR and isinstance(db, Session):      # ingestion/prepare_navigation_geometry calls this without a database
+        s = _with_special_elections(db, s)
     chambers = []
     entries=list(s['chambers'])
     if fips=='33' and (DATA_DIR/'33_lower_floterial.geojson').exists() and any(c['key']=='lower' and c['seats_up'] for c in s['chambers']):
@@ -466,6 +495,8 @@ def legislature_statuses(
 ):
     """Per-district election properties (no geometry), keyed by district id: status, candidates, incumbents."""
     s = _state_entry(fips, _year_of(db))
+    if _year_of(db) == SUPPORTED_YEAR:
+        s = _with_special_elections(db, s)
     c = _chamber_entry(s, chamber)
     fc = _geojson(fips, c["key"])
     if fc is None:
@@ -618,6 +649,8 @@ def legislature_districts_geojson(
     """Geometry and properties together (the original combined shape); the map itself now loads
     geometry.geojson (cached) and statuses.json separately."""
     s = _state_entry(fips, _year_of(db))
+    if _year_of(db) == SUPPORTED_YEAR:
+        s = _with_special_elections(db, s)
     c = _chamber_entry(s, chamber)
     fc = _geojson(fips, c["key"])
     if fc is None:

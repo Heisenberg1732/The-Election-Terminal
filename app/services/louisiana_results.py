@@ -54,6 +54,7 @@ def choice_identity(label):
 def match_contest(rows, race):
     patterns = {
         OfficeType.HOUSE: r"u\.?\s*s\.?\s*representative\b.*?(\d+)(?:st|nd|rd|th)?\s+congressional\s+district",
+        OfficeType.STATE_LEG_UPPER: r"state\s+senator\b.*?(\d+)(?:st|nd|rd|th)?\s+senatorial\s+district",
     }
     pattern = patterns.get(race.office.type)
     if pattern is None:
@@ -137,8 +138,12 @@ class LouisianaResultsProvider(ResultsProvider):
             race.office.state_fips == "22"
             and race.election_date is not None
             and race.election_date >= date(2026, 12, 12)
-            and race.office.type == OfficeType.HOUSE
+            # U.S. House, and a State Senate special election (District 14 on 12 December 2026); regular legislative seats are not verified.
+            and (race.office.type == OfficeType.HOUSE or (race.office.type == OfficeType.STATE_LEG_UPPER and race.is_special))
         )
+
+    def state_legislative_states(self):
+        return self.STATE_FIPS_COVERAGE                  # without this the live updater never polls a Louisiana legislative race
 
     async def _get(self, blob, ttl=20):
         cached = self._cache.get(blob)

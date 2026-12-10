@@ -1,0 +1,3 @@
+state_abbr,office_type,district,election_type,party,election_date,is_runoff,candidate_name,candidate_party,incumbent,withdrawn,source_url,is_special
+LA,STATE_LEG_UPPER,014,GENERAL,,2026-12-12,true,Cleo Fields,DEM,false,false,https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261212/RacesCandidates_Multiparish.htm,true
+LA,STATE_LEG_UPPER,014,GENERAL,,2026-12-12,true,Joel Porter,IND,false,false,https://voterportal.sos.la.gov/ElectionResults/ElectionResults/Data?blob=20261212/RacesCandidates_Multiparish.htm,true

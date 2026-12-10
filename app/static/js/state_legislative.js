@@ -474,7 +474,8 @@ function enterStateLegislative(fips, name, opts = {}) {
   const chambersReady = typeof navigationGeometryManifest === 'function'
     ? navigationGeometryManifest().then(manifest => {
       const prepared = manifest.chambers && manifest.chambers[fips];
-      return prepared && prepared.year === year ? prepared : ordinaryChambers();
+      // The prepared list holds regular elections only: a chamber it shows as idle may have a special election, which the server knows.
+      return prepared && prepared.year === year && prepared.chambers.every((c) => c.up_this_cycle) ? prepared : ordinaryChambers();
     }).catch(ordinaryChambers) : ordinaryChambers();
   return chambersReady
     .then((payload) => {
