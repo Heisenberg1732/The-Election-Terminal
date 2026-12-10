@@ -166,6 +166,41 @@ def test_no_runoff_election_when_someone_won_a_majority():
     assert g.derive_open_primary_runoff(db, race.office, False) is None
 
 
+@pytest.mark.parametrize("votes,flagged", [
+    ([159890, 89348, 9776, 4279], True),        # LA-1 as the feed holds it: a majority, flagged as the winner
+    ([159890, 89348, 9776, 4279], False),       # a majority nobody has flagged yet
+])
+def test_nobody_advances_to_a_runoff_in_a_race_won_outright(votes, flagged):
+    from app.api import routes_map
+    db = make_db()
+    race, _ = _runoff_fixture(db, 14, votes)     # an estimated progress figure, which cannot prove the majority by itself
+    snaps = race_calling_service.statewide_latest_snapshots(db, 14)
+    next(s for s in snaps if s.candidate_id == 1400).winner = flagged or None
+    result = routes_map._round_summary(db, race, snaps)
+    assert not any(c["projected_runoff"] for c in result["candidates"])
+    assert "runoff_expected" not in result
+
+
+def test_a_race_without_a_majority_still_shows_who_advances():
+    from app.api import routes_map
+    db = make_db()
+    race, _ = _runoff_fixture(db, 15, [40789, 39131, 20000, 10000])
+    result = routes_map._round_summary(db, race, race_calling_service.statewide_latest_snapshots(db, 15))
+    assert [c["name"] for c in result["candidates"] if c["projected_runoff"]] == ["Cand 15-0", "Cand 15-1"]
+
+
+def test_the_first_round_stops_saying_heading_to_a_runoff_once_the_runoff_is_called():
+    from app.api import routes_map
+    db = make_db()
+    race, g = _runoff_fixture(db, 16, [40789, 39131, 33366, 20000])
+    runoff = db.get(Race, g.derive_open_primary_runoff(db, race.office, False))
+    snaps = race_calling_service.statewide_latest_snapshots(db, 16)
+    assert routes_map._round_summary(db, race, snaps)["runoff_expected"] == {"date": "2026-12-12"}
+    runoff.status = RaceStatus.CALLED
+    db.commit()
+    assert "runoff_expected" not in routes_map._round_summary(db, race, snaps)
+
+
 def test_no_runoff_election_without_a_calendar_date():
     from app.models.election import PollClose
     db = make_db()
