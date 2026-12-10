@@ -1,6 +1,6 @@
 """Writes ingestion/election_backgrounds/us_primaries_calendar.json: Background notes for the U.S. primaries that have no hand-written one -- 2026 statewide offices and state
 legislatures, every 2028 primary with a race held here, and the 2027 and 2028 primaries for statewide offices other than governor (lieutenant governor, attorney general,
-secretary of state, treasurer, auditor and the rest).
+secretary of state, treasurer, auditor and the rest), and the 2027 and 2028 state legislative primaries.
 
 Each sentence is a fact already held: dates, runoffs, parties and candidate names from the election database, how a state's primary works from its state_primary_types row (nothing is
 said where there is none), and 2028 dates and systems from ingestion/primary_dates_2028.csv with that row's own source. No result is reported and no issue is inferred. The Senate,
@@ -189,6 +189,22 @@ def notes_2027(con: sqlite3.Connection) -> dict:
         when = date.fromisoformat(first[0])
         summary = (f"{state} is set to pick its 2027 nominees for {race} on {when.day} {when.strftime('%B %Y')}. The field is still forming, with candidates listed as they declare.")
         entries[f"US-2027-{office}_PRIMARY-{abbr}"] = {"title": f"{state}: 2027 {label} primary", "summary": summary, "basis": BASIS}
+    return {**entries, **legislature_notes(con, 2027)}
+
+
+def legislature_notes(con: sqlite3.Connection, year: int) -> dict:
+    """One note per state with legislative primaries in a later cycle: the day they are set for."""
+    held_by_state = defaultdict(list)
+    for (abbr, state, office), held in sorted(races(con, year).items()):
+        if office in LEGISLATURE:
+            held_by_state[(abbr, state)] += held
+    entries = {}
+    for (abbr, state), held in sorted(held_by_state.items()):
+        when = date.fromisoformat(min(r["day"] for r in held if not r["runoff"]))
+        kind = "its nonpartisan legislative primary" if abbr == "NE" else "its legislative primaries"
+        summary = (f"{state} is set to hold {kind} for {year} on {when.day} {when.strftime('%B %Y')}. "
+                   "The field is still forming, with candidates listed as they declare. Open a district to see its own contest.")
+        entries[f"US-{year}-STATE_LEGISLATURE_PRIMARY-{abbr}"] = {"title": f"{state}: {year} legislative primaries", "summary": summary, "basis": BASIS}
     return entries
 
 
@@ -213,7 +229,7 @@ def notes_2028(con: sqlite3.Connection) -> dict:
                    + " The field is still forming, with candidates listed as they declare.")
         entries[f"US-2028-{office}_PRIMARY-{abbr}"] = {"title": f"{state}: 2028 {label} primary", "summary": summary,
                                                        "links": [["Primary date: state law or election calendar", row["source_url"]]], "asOf": row["checked"]}
-    return entries
+    return {**entries, **legislature_notes(con, 2028)}
 
 
 def draft(db_path: Path = DB_PATH) -> dict:

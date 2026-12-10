@@ -3225,7 +3225,10 @@ function nationalTooltipHtml(props) {
       ? `<div class="tooltip-primary-pending">Special House races still ongoing elsewhere in the state</div>`
       : "";
   if (props.status === "NO_DATA") {
-    return `<strong>${props.name}</strong>${keyRaceLine}<br>No ${officeLabel} race this cycle`;
+    const measure = props.ballot_measure_date
+      ? `<div class="tooltip-more">Ballot measure on ${formatRaceDate(props.ballot_measure_date)} — click to view</div>`
+      : "";
+    return `<strong>${props.name}</strong>${keyRaceLine}<br>No ${officeLabel} race this cycle${measure}`;
   }
   if (props.status === "UPCOMING") {
     let line = `<strong>${props.name}</strong>${keyRaceLine}${primaryPendingLine}${runoffPendingLine}${specialHouseLine}<br>${officeLabel} race — upcoming`;
@@ -9583,7 +9586,7 @@ function setUsElectionYear(year) {
 function enterUnitedStates2027({ push = true, office = US_2027_OFFICE } = {}) {
   worldYear = 2027;
   setUsElectionYear(2027);
-  if (office !== US_2027_OFFICE) {                  // opening on the 2027 map's other view (the special Senate election) rather than the governorships
+  if (office !== US_2027_OFFICE) {                  // opening on one of the 2027 map's other views (the special Senate election, the state legislatures)
     currentNationalOfficeType = office;
     document.querySelectorAll("#national-office-toggle [data-office]").forEach((b) => b.classList.toggle("active", b.dataset.office === office));
     syncNavDropdownActive();
@@ -9593,17 +9596,17 @@ function enterUnitedStates2027({ push = true, office = US_2027_OFFICE } = {}) {
   window.tickerScope = "us";                        // today's news, whatever year the map shows
   window.tickerCountry = "";
   if (window.refreshTicker) window.refreshTicker();
-  if (push) window.history.pushState({ usYear: 2027 }, "", `/?country=USA&year=2027${office === "SENATE_SPECIAL" ? "&view=SENATE_SPECIAL" : ""}`);
+  if (push) window.history.pushState({ usYear: 2027 }, "", usCyclePath(2027, office));
   if (window.broadcastRemoteSyncPath) window.broadcastRemoteSyncPath();
   syncWorldYearMenu();
 }
 
 // U.S. 2028 -- every House seat, the Senate's Class 3 seats (and any special election), and the governorships up. The same map as 2026 and 2027, run for the
-// 2028 cycle (ingestion/build_us_2028.py loads its races). Senate is the default office; House and Governor are its other two.
+// 2028 cycle (ingestion/build_us_2028.py loads its races). Senate is the default office; House, Governor and the state legislatures are its others.
 function enterUnitedStates2028({ push = true, office = US_2028_OFFICE } = {}) {
   worldYear = 2028;
   setUsElectionYear(2028);
-  if (["SENATE", "HOUSE", "GOVERNOR", ...Object.keys(PRESIDENTIAL_MAPS)].includes(office)) {
+  if (["SENATE", "HOUSE", "GOVERNOR", "STATE_LEGISLATIVE", ...Object.keys(PRESIDENTIAL_MAPS)].includes(office)) {
     currentNationalOfficeType = office;
     document.querySelectorAll("#national-office-toggle [data-office]").forEach((b) => b.classList.toggle("active", b.dataset.office === office));
     syncNavDropdownActive();
@@ -9619,7 +9622,7 @@ function enterUnitedStates2028({ push = true, office = US_2028_OFFICE } = {}) {
 }
 // The address of a later cycle's national U.S. map.
 function usCyclePath(year, office) {
-  const view = year === 2027 && office === "SENATE_SPECIAL" ? "&view=SENATE_SPECIAL" : year === 2028 && office !== US_2028_OFFICE ? `&view=${office}` : "";
+  const view = year === 2027 && office !== US_2027_OFFICE ? `&view=${office}` : year === 2028 && office !== US_2028_OFFICE ? `&view=${office}` : "";
   return `/?country=USA&year=${year}${view}`;
 }
 
@@ -29970,7 +29973,7 @@ function renderNational() {
       if (currentNationalOfficeType === "DEMOGRAPHIC_MAP") return !d.properties.has_demographic_data;
       if (currentNationalOfficeType === "STATE_LEGISLATIVE") return !slegIsActive(d.properties);
       if (currentNationalOfficeType === "HOUSE" || currentNationalOfficeType === "MARGIN_MAP" || currentNationalOfficeType === "SWING_MAP") return false;
-      return d.properties.status === "NO_DATA";
+      return d.properties.status === "NO_DATA" && !d.properties.ballot_measure_date;
     })
     .on("mousemove", (event, d) => {
       tooltip.style.display = "block";
@@ -30023,7 +30026,7 @@ function renderNational() {
         zoomIntoState(d.properties.fips, d.properties.name);
         return;
       }
-      if (d.properties.status === "NO_DATA") {
+      if (d.properties.status === "NO_DATA" && !d.properties.ballot_measure_date) {
         const officeLabel = officeTypeLabel();
         const message = currentNationalOfficeType === "HOUSE_SPECIAL"
           ? `No special House election in ${d.properties.name} this year.`
@@ -34289,7 +34292,7 @@ function renderRaceSummaryBody(data) {
   if ((usElectionYear === 2027 || usElectionYear === 2028) && (!data.available || data.no_votes_yet) && !data.polls_closed) {
     const people = data.candidates || [];
     summaryOut().innerHTML = `
-      <h3>${emptyHeading}</h3>
+      ${measureHeaderHtml(data) || `<h3>${emptyHeading}</h3>`}
       ${people.length ? candidateRowsHtml(people, { showResult: false, uncontested: false }) : ""}
     `;
     return;
@@ -35707,7 +35710,7 @@ function zoomOutToNational() {
   // State (via the sidebar's "Other" dropdown) — the national map has no
   // way to show either, so fall back to its default rather than trying.
   if (!NATIONAL_OFFICE_TYPES.includes(currentNationalOfficeType)) {
-    currentNationalOfficeType = "SENATE";
+    currentNationalOfficeType = US_CYCLE_OFFICE[usElectionYear] || US_2026_OFFICE;
   }
 
   setBackButtonLabel("US Map");
@@ -35739,7 +35742,7 @@ function zoomOutToNational() {
   // mirroring of this exact navigation (confirmed live: landed on the
   // world map instead of the National Map). ?office=... skips that, the
   // same real convention the topbar's own Election Maps links already use.
-  const url = `/?office=${currentNationalOfficeType}`;
+  const url = usElectionYear > 2026 ? usCyclePath(usElectionYear, currentNationalOfficeType) : `/?office=${currentNationalOfficeType}`;
   if (window.location.pathname + window.location.search !== url) window.history.pushState({}, "", url);
 
   // Also re-fetches if the state view switched to an office type the
@@ -38713,10 +38716,16 @@ if (skipWorldMap) {
       Object.entries(WORLD_2026_SHELLS).forEach(([iso3, shell]) => { enterByCode[iso3] = enterByCode[iso3] || shell.enter; });
       const requestedCountry = new URLSearchParams(window.location.search).get("country");
       if (requestedCountry === "USA" && worldYear === NATIONAL_SHELL_YEAR) {
-        // The 2027 U.S. map's second view, the special Senate election (a link or a mirrored display lands here with &view=SENATE_SPECIAL).
-        enterUnitedStates2027({ push: false, office: new URLSearchParams(window.location.search).get("view") === "SENATE_SPECIAL" ? "SENATE_SPECIAL" : US_2027_OFFICE });
+        // The 2027 U.S. map's other views (a link or a mirrored display lands here with &view=SENATE_SPECIAL or &view=STATE_LEGISLATIVE).
+        const view = new URLSearchParams(window.location.search).get("view");
+        enterUnitedStates2027({ push: false, office: ["SENATE_SPECIAL", "STATE_LEGISLATIVE"].includes(view) ? view : US_2027_OFFICE });
+        if (view === "STATE_LEGISLATIVE") fetchNationalGeojson(view).then(() => slegEnterFromUrl());
       }
-      else if (requestedCountry === "USA" && worldYear === 2028) enterUnitedStates2028({ push: false, office: new URLSearchParams(window.location.search).get("view") || US_2028_OFFICE });
+      else if (requestedCountry === "USA" && worldYear === 2028) {
+        const view = new URLSearchParams(window.location.search).get("view");
+        enterUnitedStates2028({ push: false, office: view || US_2028_OFFICE });
+        if (view === "STATE_LEGISLATIVE") fetchNationalGeojson(view).then(() => slegEnterFromUrl());
+      }
       else if (requestedCountry === "DEU" && worldYear === NATIONAL_SHELL_YEAR) enterGermany2027({ push: false });
       else if (requestedCountry === "AUS" && worldYear === NATIONAL_SHELL_YEAR) enterAustralia2027({ push: false });
       else if (requestedCountry && NATIONAL_SHELLS[requestedCountry] && worldYear === NATIONAL_SHELL_YEAR) enterNationalShell(requestedCountry, { push: false });

@@ -103,6 +103,8 @@
     "2028 United States gubernatorial elections"
    ]
   },
+  "US-2027-STATE_LEGISLATURE": {"title": "2027 state legislative elections", "summary": "Louisiana, Mississippi, New Jersey and Virginia elect every member of both chambers. Republicans go in holding the legislatures of Louisiana and Mississippi, Democrats those of New Jersey and Virginia. Louisiana votes on 9 October, the others on 2 November.", "wiki": ["2027 United States elections"]},
+  "US-2028-STATE_LEGISLATURE": {"title": "2028 state legislative elections", "summary": "Forty-four states elect legislators on 7 November 2028, the same day as the presidential election. Many state senates put only part of their seats on the ballot at a time.", "wiki": ["2028 United States elections"]},
   "US-2027-STATEWIDE": {
    "title": "2027 statewide offices",
    "summary": "Kentucky, Louisiana and Mississippi also elect executive officers beside their governors: attorneys general, secretaries of state and treasurers in all three, lieutenant governors in Louisiana and Mississippi, and auditors in Kentucky and Mississippi. Louisiana votes on 9 October; Kentucky and Mississippi vote on 2 November.",

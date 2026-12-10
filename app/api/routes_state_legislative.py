@@ -3,6 +3,8 @@
 Data (see ingestion/build_state_legislative.py):
   - app/static/data/legislative/manifest.json -- NCSL's 2026 regular-election coverage (which
     states/chambers have contests, seats up vs. total). A reference check, not a results feed.
+    manifest_2027.json / manifest_2028.json are the later cycles' (ingestion/build_state_legislative_cycles.py);
+    they also list which districts are up. The year is the request's X-Election-Year (app/db.py).
   - app/static/data/legislative/<state fips>_<upper|lower|legislature>.geojson -- Census TIGERweb
     2026 State Legislative District boundaries, keyed by the official district code.
 
@@ -39,11 +41,25 @@ router = APIRouter()
 DATA_DIR = Path(__file__).resolve().parent.parent / "static" / "data" / "legislative"
 GENERAL_2026 = "2026-11-03"
 SUPPORTED_YEAR = 2026
+LATER_YEARS = (2027, 2028)
 
 
-@lru_cache(maxsize=1)
-def _manifest() -> dict:
-    return json.loads((DATA_DIR / "manifest.json").read_text(encoding="utf-8"))
+@lru_cache(maxsize=4)
+def _manifest(year: int = SUPPORTED_YEAR) -> dict:
+    name = f"manifest_{year}.json" if year in LATER_YEARS else "manifest.json"
+    return json.loads((DATA_DIR / name).read_text(encoding="utf-8"))
+
+
+def _year_of(db) -> int:
+    """The election cycle this request is about."""
+    year = db.info.get("election_year", SUPPORTED_YEAR)
+    return year if year in LATER_YEARS else SUPPORTED_YEAR
+
+
+def _general_date(state: dict, year: int) -> str:
+    if year == SUPPORTED_YEAR:
+        return GENERAL_2026
+    return state.get("general_date") or _manifest(year)["general_date"]
 
 
 @lru_cache(maxsize=128)
@@ -54,8 +70,8 @@ def _geojson(fips: str, chamber_key: str) -> dict | None:
     return json.loads(path.read_text(encoding="utf-8"))
 
 
-def _state_entry(fips: str) -> dict:
-    for s in _manifest()["states"]:
+def _state_entry(fips: str, year: int = SUPPORTED_YEAR) -> dict:
+    for s in _manifest(year)["states"]:
         if s["fips"] == fips:
             return s
     raise HTTPException(status_code=404, detail="Unknown state FIPS code")
@@ -98,7 +114,12 @@ def _all_offices(db, fips, chamber):
     return offices
 
 
-def _primary_dates(db: Session, fips: str) -> list[str]:
+def _primary_dates(db: Session, fips: str, year: int = SUPPORTED_YEAR) -> list[str]:
+    if year != SUPPORTED_YEAR:                       # a later cycle: the days its legislative primaries are actually set for
+        legs = (OfficeType.STATE_HOUSE, OfficeType.STATE_LEG_UPPER, OfficeType.STATE_LEG_LOWER)
+        rows = (db.query(Race.election_date).join(Office, Office.id == Race.office_id)
+                .filter(Office.state_fips == fips, Office.type.in_(legs), Race.election_type == ElectionType.PRIMARY).distinct().all())
+        return sorted(d[0].isoformat() for d in rows)
     rows = db.query(PollClose.election_date).filter(PollClose.state_fips == fips).distinct().all()
     return sorted(d[0].isoformat() for d in rows if d[0].isoformat() < GENERAL_2026 and d[0].year == SUPPORTED_YEAR)
 
@@ -106,6 +127,8 @@ def _primary_dates(db: Session, fips: str) -> list[str]:
 def _districts_up(chamber: dict) -> str:
     """'all' when the whole chamber is on the ballot, 'none' when no regular seats are, else 'unknown'
     (a staggered chamber: which districts are up needs the state's own certified roster)."""
+    if chamber.get("unsourced"):
+        return "unknown"
     if chamber["seats_up"] == 0:
         return "none"
     if chamber["seats_up"] == chamber["seats_total"]:
@@ -122,19 +145,21 @@ def state_legislative_states(
     election_type = election_type.upper()
     if election_type not in ("GENERAL", "PRIMARY"):
         raise HTTPException(status_code=400, detail="election_type must be GENERAL or PRIMARY")
-    m = _manifest()
+    if year in LATER_YEARS:
+        db.info["election_year"] = year
+    m = _manifest(year if year in LATER_YEARS else SUPPORTED_YEAR)
     supported = year == m["year"]
     legs = (OfficeType.STATE_HOUSE, OfficeType.STATE_LEG_UPPER, OfficeType.STATE_LEG_LOWER)
     with_races = {fp for (fp,) in db.query(Office.state_fips).filter(Office.type.in_(legs)).distinct().all()}
     out = []
     for s in m["states"]:
         chambers = [c for c in s["chambers"] if c["seats_up"] > 0] if supported else []
-        primary_dates = _primary_dates(db, s["fips"]) if supported else []
+        primary_dates = _primary_dates(db, s["fips"], m["year"]) if supported else []
         active = bool(chambers) and (election_type == "GENERAL" or bool(primary_dates))
         out.append({
             "fips": s["fips"], "abbr": s["abbr"], "name": s["name"],
             "status": "ACTIVE" if active else "NONE",
-            "election_dates": ([GENERAL_2026] if election_type == "GENERAL" else primary_dates) if active else [],
+            "election_dates": ([_general_date(s, m["year"])] if election_type == "GENERAL" else primary_dates) if active else [],
             "chambers": [{"key": c["key"], "name": c["name"], "seats_up": c["seats_up"], "seats_total": c["seats_total"]}
                          for c in chambers],
             "has_results": active and s["fips"] in with_races,
@@ -148,19 +173,21 @@ def state_legislative_states(
 
 @router.get("/api/state/{fips}/legislature/chambers")
 def legislature_chambers(fips: str, year: int = Query(default=SUPPORTED_YEAR)):
-    s = _state_entry(fips)
+    cycle = year if year in LATER_YEARS else SUPPORTED_YEAR
+    s = _state_entry(fips, cycle)
     chambers = []
     entries=list(s['chambers'])
-    if fips=='33' and (DATA_DIR/'33_lower_floterial.geojson').exists():
+    if fips=='33' and (DATA_DIR/'33_lower_floterial.geojson').exists() and any(c['key']=='lower' and c['seats_up'] for c in s['chambers']):
         entries.append(_chamber_entry(s,'lower_floterial'))
     for c in entries:
         fc = _geojson(fips, c["key"])
         n = len(fc["features"]) if fc else None
+        known = year == _manifest(cycle)["year"]
         chambers.append({
-            **c,
-            "up_this_cycle": year == _manifest()["year"] and c["seats_up"] > 0,
+            **{k: v for k, v in c.items() if k != "districts"},
+            "up_this_cycle": known and c["seats_up"] > 0,
             "districts": n,
-            "districts_up": _districts_up(c) if year == _manifest()["year"] else "none",
+            "districts_up": _districts_up(c) if known else "none",
             # Fewer geographic districts than seats means multi-member districts (or, for a few
             # states, a different district numbering); the per-district seat count is not audited yet.
             "multi_member": bool(n and c["seats_total"] and n < c["seats_total"]),
@@ -371,7 +398,8 @@ def _status_properties(db: Session, fips: str, c: dict, fc: dict, election: str)
     live = _district_statuses(db, fips, c["key"], election)
     # A staggered chamber (some seats up) where every up-seat's district has loaded contests: the districts
     # with none are the ones NOT on the ballot -- read off the data, not guessed.
-    inferred_not_up = up == "unknown" and len(fc["features"]) == c["seats_total"] and len(live) == c["seats_up"]
+    inferred_not_up = up == "unknown" and not c.get("unsourced") and len(fc["features"]) == c["seats_total"] and len(live) == c["seats_up"]
+    listed = {_norm(d) for d in c.get("districts") or []}      # a later cycle says outright which districts are up
     props: dict[str, dict] = {}
     for f in fc["features"]:
         p = dict(f["properties"])
@@ -383,6 +411,8 @@ def _status_properties(db: Session, fips: str, c: dict, fc: dict, election: str)
                       "uncontested_party", "candidates", "incumbent_party", "incumbents", "election_result"):
                 if k in live_p:
                     p[k] = live_p[k]
+        elif listed and c["seats_up"] < c["seats_total"]:
+            status, has_results_source = ("SCHEDULED" if _norm(f["id"]) in listed else "NOT_UP"), False
         elif up == "none" or inferred_not_up:
             status, has_results_source = "NOT_UP", False
         elif up == "all":
@@ -394,7 +424,7 @@ def _status_properties(db: Session, fips: str, c: dict, fc: dict, election: str)
         props[f["id"]] = p
     meta = {"fips": fips, "chamber": c["key"], "chamber_name": c["name"], "election": election,
             "seats_up": c["seats_up"], "seats_total": c["seats_total"],
-            "districts_up": "inferred" if inferred_not_up else up,
+            "districts_up": "inferred" if inferred_not_up or (listed and up == "unknown") else up,
             "boundary_version": _manifest()["boundary_version"]}
     if fips=='33' and c['key']=='lower':
         counts=json.loads((DATA_DIR/'33_lower_seats.json').read_text())
@@ -435,7 +465,7 @@ def legislature_statuses(
     fips: str, chamber: str, election: str = Query(default="GENERAL"), db: Session = Depends(get_db),
 ):
     """Per-district election properties (no geometry), keyed by district id: status, candidates, incumbents."""
-    s = _state_entry(fips)
+    s = _state_entry(fips, _year_of(db))
     c = _chamber_entry(s, chamber)
     fc = _geojson(fips, c["key"])
     if fc is None:
@@ -445,13 +475,15 @@ def legislature_statuses(
 
 
 def _called_seats(db: Session, fips: str, c: dict) -> tuple[dict[str, int], int, list]:
-    """(seats awarded by an accepted call per party family, seats on the ballot, [(race id, seats awarded)]) for one chamber's November 2026 general election."""
+    """(seats awarded by an accepted call per party family, seats on the ballot, [(race id, seats awarded)]) for one chamber's general election of the cycle."""
+    year = _year_of(db)
+    day = date.fromisoformat(_general_date(_state_entry(fips, year), year))
     offices = _all_offices(db, fips, c["key"])
     races = []
     if offices:
         races = (db.query(Race).options(joinedload(Race.office))
                  .filter(Race.office_id.in_([o.id for o in offices]), Race.election_type == ElectionType.GENERAL,
-                         Race.election_date == date.fromisoformat(GENERAL_2026)).all())
+                         Race.election_date == day).all())
     seats = election_night_summary.displayed_general(races)
     total = sum({r.office_id: (r.office.seats or 1) for r in seats}.values())
     called = [r for r in seats if r.status == RaceStatus.CALLED]
@@ -476,7 +508,7 @@ def legislature_call_counts(fips: str, chamber: str, db: Session = Depends(get_d
     """Backs the chamber map's "seats up for grabs" bar -- the state counterpart of /api/us/chamber-call-counts: how many of this chamber's November 2026 seats have been called for each
     party, fresh from the DB on every request. A seat is awarded only by an accepted call (Race.status CALLED with winner-flagged snapshots); a multi-member race awards one seat per
     winner and any seat it has not yet awarded stays unresolved. Never a lead, never guessed."""
-    s = _state_entry(fips)
+    s = _state_entry(fips, _year_of(db))
     c = _chamber_entry(s, chamber)
     counts, total, keys = _called_seats(db, fips, c)
     awarded_total = sum(counts.values())
@@ -490,7 +522,7 @@ def legislature_call_counts(fips: str, chamber: str, db: Session = Depends(get_d
 # ---- control of each state's legislature (the national map's colours) ------------------------------------------------------------------------------------------
 
 _CONTROL_TTL_SECONDS = 20
-_control_cache: dict = {"at": 0.0, "body": None}
+_control_cache: dict = {}                              # year -> (time, payload)
 
 
 def _data_json(name: str) -> dict:
@@ -542,9 +574,11 @@ def state_control(chambers: list[dict]) -> dict:
 
 
 def legislature_control_payload(db: Session) -> dict:
-    manifest = _manifest()
-    base = _data_json("state_legislature_control.json")
-    balance = _data_json("state_legislature_balance.json")
+    year = _year_of(db)
+    manifest = _manifest(year)
+    suffix = "" if year == SUPPORTED_YEAR else f"_{year}"
+    base = _data_json(f"state_legislature_control{suffix}.json")
+    balance = _data_json(f"state_legislature_balance{suffix}.json")
     states = []
     for s in manifest["states"]:
         chambers = []
@@ -566,13 +600,15 @@ def legislature_control_payload(db: Session) -> dict:
 
 @router.get("/api/state-legislative/control")
 def state_legislative_control(db: Session = Depends(get_db)):
-    """Who controls each state's legislature -- before the 2026 election and, as seats are called, after it -- for the State Legislative national map's colours
+    """Who controls each state's legislature -- before the cycle's election and, as seats are called, after it -- for the State Legislative national map's colours
     (blue / red / purple, with the deeper shade and a FLIP label where control changed hands). Every figure comes from the sourced baseline plus accepted calls."""
     import time
     now = time.monotonic()
-    if _control_cache["body"] is None or now - _control_cache["at"] > _CONTROL_TTL_SECONDS:
-        _control_cache.update(at=now, body=legislature_control_payload(db))
-    return JSONResponse(_control_cache["body"], headers={"Cache-Control": "no-cache"})
+    year = _year_of(db)
+    held = _control_cache.get(year)
+    if held is None or now - held[0] > _CONTROL_TTL_SECONDS:
+        held = _control_cache[year] = (now, legislature_control_payload(db))
+    return JSONResponse(held[1], headers={"Cache-Control": "no-cache"})
 
 
 @router.get("/api/state/{fips}/legislature/{chamber}/districts.geojson")
@@ -581,7 +617,7 @@ def legislature_districts_geojson(
 ):
     """Geometry and properties together (the original combined shape); the map itself now loads
     geometry.geojson (cached) and statuses.json separately."""
-    s = _state_entry(fips)
+    s = _state_entry(fips, _year_of(db))
     c = _chamber_entry(s, chamber)
     fc = _geojson(fips, c["key"])
     if fc is None:
@@ -597,7 +633,7 @@ def legislature_district_races(
     fips: str, chamber: str, district_id: str, election: str | None = Query(default=None),
     db: Session = Depends(get_db),
 ):
-    s = _state_entry(fips)
+    s = _state_entry(fips, _year_of(db))
     c = _chamber_entry(s, chamber)
     fc = _geojson(fips, c["key"])
     feature = next((f for f in fc["features"] if f["id"] == district_id), None) if fc else None

@@ -5,11 +5,17 @@
 // map_app.js's globals (svg, countyLayer, mode, ...) only at call time, never at load time.
 //
 // Data: /api/state-legislative/* (app/api/routes_state_legislative.py). District geography is Census
-// TIGERweb; which states/chambers have contests is NCSL's 2026 overview; candidates and results come
-// only from the database (today: Alaska's State House). Anything else reads "unavailable", never a
-// placeholder number.
+// TIGERweb; which states/chambers have contests is NCSL's 2026 overview (2027 and 2028: ingestion/build_state_legislative_cycles.py); candidates and results come
+// only from the database. Anything else reads "unavailable", never a placeholder number.
 
-const SLEG_YEAR = 2026;
+// The cycle on screen: the same map serves 2026, 2027 and 2028 (usElectionYear, map_app.js).
+function slegYear() {
+  return typeof usElectionYear !== "undefined" ? usElectionYear : 2026;
+}
+// A later cycle's legislature is the upcoming orange until seats are called for it, never coloured or described by who holds it now.
+function slegShowsControl(ctl) {
+  return !!ctl && (slegYear() === 2026 || (ctl.chambers || []).some((c) => c.calledDem || c.calledRep || c.calledOther));
+}
 const SLEG_COLORS = {
   SCHEDULED: "#FF8C00",   // contests on the ballot, nothing reported yet
   UPCOMING: "#FF8C00",
@@ -48,7 +54,7 @@ const sleg = {
   electionType: "GENERAL",   // what the national/chamber maps describe (always the general election)
   contestType: "GENERAL",    // which election the district's race list opens on; chosen only inside a district
   raceId: null,              // the contest selected in the district's race list
-  statesCache: {},   // election type -> /api/state-legislative/states payload
+  statesCache: {},   // "year:election type" -> /api/state-legislative/states payload
   fips: null,
   stateName: "",
   chambers: null,
@@ -59,7 +65,7 @@ const sleg = {
 };
 {
   const q = new URLSearchParams(window.location.search);
-  if (q.get("office") === "STATE_LEGISLATIVE" && q.get("election") === "PRIMARY") sleg.contestType = "PRIMARY";
+  if ((q.get("office") || q.get("view")) === "STATE_LEGISLATIVE" && q.get("election") === "PRIMARY") sleg.contestType = "PRIMARY";
 }
 
 function slegFetchJson(url) {
@@ -79,7 +85,8 @@ function slegRememberDone(key, value, ttlMs) {
   for (const [k, entry] of slegDone) if (now - entry.at >= entry.ttl) slegDone.delete(k); // expired entries are dropped, not just ignored until asked for again
   while (slegDone.size > SLEG_DONE_MAX) slegDone.delete(slegDone.keys().next().value);
 }
-function slegCached(key, url, ttlMs = Infinity) {
+function slegCached(name, url, ttlMs = Infinity) {
+  const key = `${slegYear()}:${name}`;                                   // one year's answer never serves another's
   const hit = slegDone.get(key);
   if (hit && Date.now() - hit.at < ttlMs) return Promise.resolve(hit.value);
   if (slegPending.has(key)) return slegPending.get(key);
@@ -105,10 +112,12 @@ function slegRacesFetch(url) {
 
 function slegDecorateNational(data) {
   const type = sleg.electionType;
-  const load = sleg.statesCache[type]
-    ? Promise.resolve(sleg.statesCache[type])
-    : slegFetchJson(`/api/state-legislative/states?year=${SLEG_YEAR}&election_type=${type}`).then((p) => {
-        sleg.statesCache[type] = p;
+  const year = slegYear();
+  const key = `${year}:${type}`;
+  const load = sleg.statesCache[key]
+    ? Promise.resolve(sleg.statesCache[key])
+    : slegFetchJson(`/api/state-legislative/states?year=${year}&election_type=${type}`).then((p) => {
+        sleg.statesCache[key] = p;
         return p;
       });
   const control = type === "GENERAL" ? slegControl() : Promise.resolve(new Map());
@@ -130,7 +139,8 @@ function slegIsActive(props) {
 
 function slegStatusColor(feature) {
   if (!slegIsActive(feature.properties)) return STATUS_COLORS.NO_DATA;
-  const byControl = sleg.electionType === "GENERAL" ? slegControlColor(feature.properties.sleg_control) : null;
+  const ctl = feature.properties.sleg_control;
+  const byControl = sleg.electionType === "GENERAL" && slegShowsControl(ctl) ? slegControlColor(ctl) : null;
   return byControl || SLEG_COLORS.SCHEDULED;
 }
 
@@ -147,7 +157,7 @@ function slegTooltipHtml(props) {
   }
   const kind = sleg.electionType === "PRIMARY" ? "Primary" : "General election";
   const dates = s.election_dates.map(slegFormatDate).join(", ");
-  const ctl = sleg.electionType === "GENERAL" ? props.sleg_control : null;
+  const ctl = sleg.electionType === "GENERAL" && slegShowsControl(props.sleg_control) ? props.sleg_control : null;
   const byKey = new Map(((ctl && ctl.chambers) || []).map((c) => [c.key, c]));
   const rows = s.chambers
     .map((c) => `<div class="tooltip-candidate">${c.name}: ${c.seats_up} of ${c.seats_total} seats${slegChamberControlText(byKey.get(c.key))}</div>`)
@@ -192,7 +202,8 @@ function slegNationalClick(props) {
 function slegUpdateLegend() {
   nationalLegendPanelEl.classList.remove("hidden");
   const night = window.ElectionNightDisplay;
-  const byControl = sleg.electionType === "GENERAL";
+  const byControl = sleg.electionType === "GENERAL" && (slegYear() === 2026 ||
+    !!(nationalGeojson && nationalGeojson.features.some((f) => slegIsActive(f.properties) && slegShowsControl(f.properties.sleg_control))));
   nationalLegendBodyEl.innerHTML = (byControl ? [
     [SLEG_CONTROL_COLORS.DEM, "Democratic control"],
     [SLEG_CONTROL_COLORS.REP, "Republican control"],
@@ -220,7 +231,7 @@ const slegBar = {
   segmentsEl: document.getElementById("sleg-balance-segments"),
   totalDemEl: document.getElementById("sleg-balance-total-dem"),
   totalRepEl: document.getElementById("sleg-balance-total-rep"),
-  balances: null,       // the whole baseline file once loaded
+  balances: {},         // year -> that cycle's whole baseline file, once loaded
   seq: 0,
   lastKey: null,        // "<fips>_<chamber>" last drawn
   lastRevision: null,
@@ -228,11 +239,12 @@ const slegBar = {
 };
 
 function slegBalances() {
-  if (slegBar.balances) return Promise.resolve(slegBar.balances);
-  return fetch(staticDataUrl("state_legislature_balance.json"))
+  const year = slegYear();
+  if (slegBar.balances[year]) return Promise.resolve(slegBar.balances[year]);
+  return fetch(staticDataUrl(year === 2026 ? "state_legislature_balance.json" : `state_legislature_balance_${year}.json`))
     .then((r) => (r.ok ? r.json() : {}))
     .catch(() => ({}))
-    .then((data) => (slegBar.balances = data));
+    .then((data) => (slegBar.balances[year] = data));
 }
 
 function slegHideChamberBar() {
@@ -309,7 +321,7 @@ function slegRenderChamberBar({ baseline = false } = {}) {
     }
     slegBar.lastKey = key;
     slegBar.lastRevision = stamp;
-    slegBar.barEl.title = `${balance.seatsUp} of ${balance.totalSeats} seats up in ${SLEG_YEAR} · ${balance.majoritySeats} needed for a majority · the grey block is the seats up for election this cycle`;
+    slegBar.barEl.title = `${balance.seatsUp} of ${balance.totalSeats} seats up in ${slegYear()} · ${balance.majoritySeats} needed for a majority · the grey block is the seats up for election this cycle`;
   });
 }
 
@@ -344,7 +356,8 @@ function refreshSlegChamber(key) {
 // ---- URL / history ------------------------------------------------------------------------------
 
 function slegUrl() {
-  const q = new URLSearchParams({ office: "STATE_LEGISLATIVE" });
+  const year = slegYear();                                              // a later cycle's address keeps its year (see usCyclePath)
+  const q = new URLSearchParams(year > 2026 ? { country: "USA", year: String(year), view: "STATE_LEGISLATIVE" } : { office: "STATE_LEGISLATIVE" });
   if (sleg.fips) q.set("state", sleg.fips);
   if (sleg.chamber) q.set("chamber", sleg.chamber);
   if (sleg.districtId) q.set("district", sleg.districtId);
@@ -361,7 +374,7 @@ function slegPush(replace = false) {
 
 function slegParamsFromUrl() {
   const q = new URLSearchParams(window.location.search);
-  if (q.get("office") !== "STATE_LEGISLATIVE") return null;
+  if ((q.get("office") || q.get("view")) !== "STATE_LEGISLATIVE") return null;
   return { fips: q.get("state"), chamber: q.get("chamber"), district: q.get("district"), election: q.get("election"), race: q.get("race") };
 }
 
@@ -456,11 +469,12 @@ function enterStateLegislative(fips, name, opts = {}) {
   countyLayer.style("display", null).attr("opacity", 1);
   if (opts.replace) slegPush(true); else slegPush(false);
 
-  const ordinaryChambers = () => slegCached(`chambers:${fips}`, `/api/state/${fips}/legislature/chambers?year=${SLEG_YEAR}`);
+  const year = slegYear();
+  const ordinaryChambers = () => slegCached(`chambers:${fips}`, `/api/state/${fips}/legislature/chambers?year=${year}`);
   const chambersReady = typeof navigationGeometryManifest === 'function'
     ? navigationGeometryManifest().then(manifest => {
       const prepared = manifest.chambers && manifest.chambers[fips];
-      return prepared && prepared.year === SLEG_YEAR ? prepared : ordinaryChambers();
+      return prepared && prepared.year === year ? prepared : ordinaryChambers();
     }).catch(ordinaryChambers) : ordinaryChambers();
   return chambersReady
     .then((payload) => {
@@ -474,7 +488,7 @@ function enterStateLegislative(fips, name, opts = {}) {
       const fallback = payload.chambers.find((c) => c.up_this_cycle);
       const first = wanted || fallback;
       if (!first) {
-        houseSidebarHintEl.textContent = `No legislative elections in ${name} in ${SLEG_YEAR}.`;
+        houseSidebarHintEl.textContent = `No legislative elections in ${name} in ${year}.`;
         return;
       }
       return slegSelectChamber(first.key, { districtId: opts.districtId, push: false });
@@ -493,10 +507,11 @@ function slegRenderChamberSwitch(controlState = null) {
     .map((c) => {
       const held = byKey.get(c.key);
       const control = held && held.flipped ? ` · ${SLEG_CONTROL_NAMES[held.after]} control ${slegFlipBadge(held.after)}` : "";
-      const seats = (c.up_this_cycle ? `${c.seats_up} of ${c.seats_total} seats up` : "No regular election this cycle") + control;
+      const none = c.unsourced ? "Which seats are up is not sourced yet" : "No regular election this cycle";
+      const seats = (c.up_this_cycle ? `${c.seats_up} of ${c.seats_total} seats up` : none) + control;
       const desc = single ? c.descriptor : c.descriptor;
       return `<button type="button" data-sleg-chamber="${c.key}" ${c.up_this_cycle ? "" : "disabled"}
-        title="${c.up_this_cycle ? "" : `No regular ${c.name} election in ${SLEG_YEAR}`}">${c.name}
+        title="${c.up_this_cycle ? "" : c.unsourced ? "" : `No regular ${c.name} election in ${slegYear()}`}">${c.name}
         <span class="hint" style="display:block;font-size:11px;font-weight:normal">${desc} · ${seats}</span></button>`;
     })
     .join("");

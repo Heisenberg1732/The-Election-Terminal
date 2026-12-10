@@ -2833,13 +2833,13 @@ main { height: 100%; overflow-y: auto; }
 .app-layout.country-mode.national-shell-mode.national-shell-sidebars { grid-template-columns: var(--left-col-width) 1fr var(--right-col-width); }
 .app-layout.country-mode.national-shell-mode.national-shell-sidebars #uk27-office-toggle { display: flex; }
 /* The 2027 U.S. map (the three governorships) offers Governor only -- no other office, and no data/poll tools of the 2026 cycle. */
-body.us-2027-mode #national-office-toggle [data-office]:not([data-office="GOVERNOR"]):not([data-office="SENATE_SPECIAL"]),
+body.us-2027-mode #national-office-toggle [data-office]:not([data-office="GOVERNOR"]):not([data-office="SENATE_SPECIAL"]):not([data-office="STATE_LEGISLATIVE"]),
 /* The special U.S. Senate election is a 2027 contest (Minnesota): its menu entry exists only on the 2027 map. */
 body:not(.us-2027-mode) #national-office-toggle [data-office="SENATE_SPECIAL"],
 body.us-2027-mode #nav-dropdown-dataviz,
 body.us-2027-mode .polls-nav-link { display: none; }
 /* The 2028 U.S. map offers Senate, House and Governor (under "Other Election Maps") and the three presidential maps, and no data or poll tools of the 2026 cycle. */
-body.us-2028-mode #national-office-toggle [data-office]:not([data-office="SENATE"]):not([data-office="HOUSE"]):not([data-office="GOVERNOR"]):not([data-office^="PRES_"]),
+body.us-2028-mode #national-office-toggle [data-office]:not([data-office="SENATE"]):not([data-office="HOUSE"]):not([data-office="GOVERNOR"]):not([data-office="STATE_LEGISLATIVE"]):not([data-office^="PRES_"]),
 body.us-2028-mode #nav-dropdown-dataviz,
 body.us-2028-mode .polls-nav-link { display: none; }
 .nav-label-2028 { display: none; }
