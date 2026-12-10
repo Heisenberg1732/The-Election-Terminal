@@ -37,7 +37,7 @@
     costarica: () => "CRI:2026-02-01",
     denmark: () => "DNK:2026-03-24",
     elsalvador: () => "SLV:2027-02-28",
-    estonia: () => null,
+    estonia: () => "EST:2027-03-07",
     faroe: () => "FRO:2026-03-26",
     france: () => latest("FRA:2027-04-18", "FRA:2027-05-02"),
     gambia: () => "GMB:2026-12-05",
@@ -59,11 +59,11 @@
     portugal: () => (portugalRound === "ROUND1" ? "PRT:2026-01-18" : "PRT:2026-02-08"),
     russia: () => "RUS:2026-09-20",
     serbia: () => (serbiaOffice === "PRESIDENT" ? "SRB:2026-12-27" : "SRB:2026-10-25"),
-    slovakia: () => null,
+    slovakia: () => "SVK:2027-09-25",
     slovenia: () => null,
     spain: () => "ESP:2026-11-29",
     sweden: () => "SWE:2026-09-13",
-    switzerland: () => null,
+    switzerland: () => "CHE:2027-10-24",
     taiwan: () => "TWN:2026-11-28",
     thailand: () => "THA:2026-02-08",
     uk: () => (classed("uk-byelection-selected") ? DECLARED : classed("scotland-election-selected") || classed("senedd-election-selected") ? "GBR:2026-05-07" : "GBR:2024-07-04"),
@@ -196,7 +196,7 @@
     });
   }
 
-  window.certifiedResults = { apply, refresh, isCertified: viewCertified };
+  window.certifiedResults = { apply, refresh, isCertified: viewCertified, countryKey };
   new MutationObserver(apply).observe(document.documentElement, { childList: true, subtree: true });
   setInterval(refresh, REFRESH_MS);
   refresh();

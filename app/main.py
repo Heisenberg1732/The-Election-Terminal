@@ -24,7 +24,7 @@ from app.api import routes_nz_places, routes_calendar, routes_live, routes_map, 
 from app.api import routes_metternich, routes_swing_maps
 from app.api import routes_nz
 from app.api import routes_municipal
-from app.api import routes_certification
+from app.api import routes_certification, routes_governments
 from app.services.michigan_municipal_updater import run_forever as run_michigan_municipal_forever
 from app.services.nz_results_updater import run_forever as run_nz_results_forever
 from app.services.ak_rcv_updater import run_forever as run_ak_rcv_forever
@@ -51,6 +51,7 @@ from app.services.switzerland_parties_updater import run_forever as run_switzerl
 from app.services.bulgaria_president_results_updater import run_forever as run_bulgaria_president_results_forever
 from app.services.bc_live_updater import run_forever as run_bc_live_forever
 from app.services.certification_updater import run_forever as run_certification_forever
+from app.services.government_formation_updater import run_forever as run_government_formation_forever
 from app.services.early_vote_updater import run_forever as run_early_vote_forever
 from app.services.serbia_updater import run_forever as run_serbia_forever
 from app.services.us_source_watch import run_forever as run_us_source_watch_forever
@@ -271,6 +272,8 @@ async def lifespan(app: FastAPI):
     _spawn_in_turn(30, "datasheet", lambda: run_datasheet_forever())
     # Certified results: each election is looked up 30 days after it was held, then daily until its certification is found (certification.py).
     _spawn_in_turn(32, "certification", lambda: run_certification_forever(SessionLocal))
+    # New governments: after a parliamentary election, looked up daily until one has formed (government_formation.py).
+    _spawn_in_turn(33, "government_formation", lambda: run_government_formation_forever())
     # Recurring refresh of California's/Washington's own live "extended
     # ballot count" stats (see ballot_stats_updater's own docstring) -- same
     # self-rescheduling background-task pattern as every other loop above,
@@ -445,6 +448,7 @@ app.include_router(routes_poll_grading.router)    # BEFORE routes_map: '/polls/g
 app.include_router(routes_municipal.router)       # County | Municipality subdivision map (NJ, PA, IL, NY, MI, OH, AR)
 app.include_router(routes_map.router)
 app.include_router(routes_certification.router)
+app.include_router(routes_governments.router)
 app.include_router(routes_nz_places.router)
 app.include_router(routes_calendar.router)
 app.include_router(routes_live.router)

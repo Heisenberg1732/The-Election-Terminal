@@ -240,9 +240,86 @@
     }
   }
 
+  // Once a government has formed, an election's parties read GOVERNMENT or OPPOSITION instead of LARGEST PARTY / MAJORITY / MINORITY (owner, 2026-12-10).
+  // Which parties, per election, comes from /api/governments (app/services/government_formation.py).
+  let governments = {};
+  const GOVERNMENTS_REFRESH_MS = 10 * 60 * 1000;
+
+  // The key of the election on screen, as ingestion/government_formations.json writes it. Elections that share a date in one country carry a third part.
+  function governmentKey(country) {
+    if (country === "germany") {
+      if (germanyView !== "constituencies") return null;
+      const date = germanyDatesFor(germanyYear)[currentGermanyStateId];
+      return date ? `DEU:${date}:${currentGermanyStateId}` : null;
+    }
+    const key = window.certifiedResults?.countryKey() || null;
+    if (country !== "uk") return key;
+    if (appLayout.classList.contains("scotland-election-selected")) return `${key}:scotland`;
+    if (appLayout.classList.contains("senedd-election-selected")) return `${key}:senedd`;
+    return null;
+  }
+
+  // What the row calls its party: "Leader (ABBR)" gives ABBR (and the text around it); a row with no leader is the party's own name.
+  function rowPartyNames(row) {
+    const identity = row.firstElementChild?.cloneNode(true);
+    if (!identity) return [];
+    identity.querySelectorAll(".badge").forEach(el => el.remove());
+    const text = identity.textContent.replace(/\s+/g, " ").trim();
+    const abbr = text.match(/\(([^()]*)\)$/);
+    return (abbr ? [abbr[1], text, text.slice(0, abbr.index)] : [text]).map(name => name.trim().toLowerCase());
+  }
+
+  // True when the panel now shows the government. If any governing party cannot be found among the rows, nothing is changed: a half-matched list would call
+  // a governing party the opposition.
+  function showGovernment(panel, formed) {
+    const rows = primaryRows(panel).map(row => ({ row, names: rowPartyNames(row) }));
+    const find = party => rows.filter(entry => entry.names.includes(party.toLowerCase()));
+    if (!formed.government.length || !formed.government.every(party => find(party).length)) return false;
+    const governing = new Set(formed.government.flatMap(find));
+    const named = new Set((formed.opposition || []).flatMap(find));
+    for (const entry of rows) {
+      const independent = entry.names.some(name => /^(independents?|ind)$/.test(name));
+      // A party with no seats is not in parliament, so it is neither; independents are not a party.
+      const label = governing.has(entry) ? "GOVERNMENT" : !independent && (named.has(entry) || rowSettledSeats(entry.row) > 0) ? "OPPOSITION" : "";
+      for (const element of entry.row.querySelectorAll(".badge-winner, .govt-type-badge")) {
+        if (element.closest(".candidate-row") === entry.row && !element.classList.contains("government-status-badge")) element.remove();
+      }
+      let tag = entry.row.querySelector(".government-status-badge");
+      if (!label) { tag?.remove(); continue; }
+      if (!tag) {
+        tag = document.createElement("span");
+        tag.className = "badge badge-winner government-status-badge";
+        entry.row.firstElementChild.appendChild(tag);
+      }
+      if (tag.textContent !== label) tag.textContent = label;
+      const color = entry.row.querySelector(".candidate-photo")?.style.backgroundColor || entry.row.dataset.barColor || "#555";
+      tag.style.backgroundColor = color;
+      tag.style.color = contrastTextColor(hexToRgb(d3.color(color)?.formatHex() || "#555555"));
+    }
+    // The count is long over once a government sits: no "Too Early to Call" or "Awaiting results" above it.
+    panel.querySelectorAll(":scope > .call-state-badge, :scope > .parliament-projection-status").forEach(el => el.remove());
+    panel.dataset.parliamentProjection = "GOVERNMENT";
+    return true;
+  }
+
+  function loadGovernments() {
+    fetch("/api/governments")
+      .then(response => (response.ok ? response.json() : null))
+      .then(data => {
+        if (!data) return;
+        governments = data.elections || {};
+        updateParliamentaryPanels();
+      })
+      .catch(() => {});                      // the lists keep their election labels until it answers
+  }
+
   function updatePanel(panel) {
     const info = context(panel);
     if (!info) return;
+    const formed = info.byElections ? null : governments[governmentKey(info.country)];
+    if (formed && showGovernment(panel, formed)) return;
+    // The panel may have shown another election's government before being redrawn for this one.
+    panel.querySelectorAll(".government-status-badge").forEach(el => el.remove());
     if (info.victoriaProjection) {
       // Victoria renders its own mathematical seat/government assessment. Never
       // replace it with a generic pending status or infer finality from green.
@@ -338,4 +415,6 @@
   }).observe(document.body, { childList: true, subtree: true, attributes: true, attributeFilter: ["src"] });
   document.addEventListener("lrm:update", event => queue(event.target.closest(roots)));
   document.querySelectorAll(roots).forEach(queue);
+  loadGovernments();
+  setInterval(loadGovernments, GOVERNMENTS_REFRESH_MS);
 })();

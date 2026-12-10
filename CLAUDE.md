@@ -400,6 +400,11 @@ standard as the US implementation:
   than half the seats) or MINORITY label (the most seats, short of half) appears once seats are settled. Lists that already draw their seat counts get it from the shared pass
   `addGovernmentLabelsToLists` in `map_app.js`; Serbia draws its own from the seat projection (`governmentTypeBadgeHtml`). A new parliamentary list must show "N seats" in or right after each
   party's row for the pass to find it.
+- **Once a government forms, the tags become GOVERNMENT / OPPOSITION** (owner, 2026-12-10): in the party colour, replacing LARGEST PARTY / MAJORITY / MINORITY, majority governments included. Government = parties with
+  cabinet posts; outside supporters are opposition; parties without seats and independents get no tag. Hand-checked, sourced rows in `ingestion/government_formations.json`, keyed like
+  `certified_results.js` (`ISO3:date`, plus `:DE3` / `:scotland` / `:senedd` where a date is shared), parties written exactly as the map's rows show them. `app/services/government_formation.py` looks up every row without a government
+  once a day from the day after its election (Wikipedia cabinet pages; published only when every party matches and two daily looks agree; `data/government_status.json`, with unreadable cases under `review`), then stops.
+  **A new parliamentary election needs a row there** (with its party names). A government that changes later (a collapse, a new partner) is not re-checked: edit the row.
 - **Multi-member constituencies show their seats on the map**: a parliamentary election whose constituencies elect several members draws one dot per seat over each (party colour; hollow while
   unallocated), shrinking as the map zooms until every dot is inside its own borders, then growing with the map. No constituency's dots may cover another's at any zoom
   (crowded ones are set beside their place with a thin line back to it). Add the map to `SEAT_DOT_MAPS` in `app/static/js/seat_dots.js` (the shared
