@@ -166,7 +166,8 @@
           return `<li title="${esc(c.note || c.sourceLocal || '')}"><span>${esc(c.region)}</span><span>${esc(formatClose(c.utc, e.date))}${end}${qualifier ? ` <em>(${esc(qualifier)})</em>` : ""}</span></li>`;
         }).join("")}</ul>`;
       }
-      const statusNote = e.status && e.status !== "scheduled" ? `<span class="cal-status">${esc(e.status)}</span>` : "";
+      // A settled date needs no label; only one still open (expected, deadline, if required...) says so.
+      const statusNote = e.status && e.status !== "scheduled" && e.status !== "confirmed" ? `<span class="cal-status">${esc(e.status)}</span>` : "";
       parts.push(`<section class="cal-event"><div class="cal-event-title">${e.flag ? `<img src="/static/images/flags/${esc(e.flag)}" alt="">` : ""}<strong>${esc(e.country)}</strong> ${statusNote}</div><div>${esc(e.title)}</div>${e.note ? `<div class="hint">${esc(e.note)}</div>` : ""}${e.link ? `<a class="cal-view" href="${esc(e.link)}">${e.iso3 === "USA" ? "View the U.S. map" : "View this election"} &rarr;</a>` : ""}${closeHtml}</section>`);
     });
     // Undated planning entries do not belong to the selected calendar day.

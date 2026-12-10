@@ -710,7 +710,6 @@ main { height: 100%; overflow-y: auto; }
 .sweden-valkrets-path,
 .morocco-region-path,
 .morocco-constituency-path,
-.algeria-wilaya-path,
 .antigua-constituency-path,
 .kazakhstan-region-path,
 .latvia-constituency-path,
@@ -817,7 +816,6 @@ main { height: 100%; overflow-y: auto; }
 .russia-subject-path:hover,
 .morocco-constituency-path:hover,
 .morocco-region-path:hover,
-.algeria-wilaya-path:hover,
 .antigua-constituency-path:hover,
 .kazakhstan-region-path:hover, .latvia-constituency-path:hover, .bulgaria-constituency-path:hover { opacity: 0.85; }
 .israel-region-path:hover { opacity: 0.85; }
@@ -1206,60 +1204,7 @@ main { height: 100%; overflow-y: auto; }
   cursor: pointer;
 }
 .spain-inset-box svg { display: block; width: 110px; height: 70px; }
-/* Algeria's 8 diaspora electoral zones -- one small world-map inset per
-   zone (built in renderAlgeriaDiasporaInsets), same corner-widget
-   convention as Spain's corner insets above but laid out in two
-   columns, since eight stacked boxes would run off the page. */
-.algeria-overseas-panel {
-  position: absolute;
-  right: 0.75rem;
-  top: 3.25rem;
-  z-index: 1500;
-}
-/* Header bar with a Hide/Show button, same look as .map-tools-header. */
-.algeria-zones-header {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.6rem;
-  margin-bottom: 0.45rem;
-  padding: 0.35rem 0.6rem;
-  background: rgba(255, 255, 255, 0.92);
-  border-radius: 8px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
-  font-size: 0.68rem;
-  font-weight: 700;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  color: #666;
-}
-.algeria-overseas-insets {
-  display: grid;
-  grid-template-columns: repeat(2, auto);
-  gap: 0.45rem;
-}
-.algeria-inset-box {
-  background: rgba(255, 255, 255, 0.92);
-  padding: 0.35rem;
-  border-radius: 8px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
-  cursor: pointer;
-}
-.algeria-inset-box svg { display: block; width: 104px; height: 60px; }
-.algeria-inset-box.wide { grid-column: span 2; }
-.algeria-inset-box.wide svg { width: 226px; height: auto; }
-.algeria-inset-label {
-  font-size: 0.62rem;
-  line-height: 1.1;
-  text-align: center;
-  margin-top: 0.15rem;
-  color: #1a1a2e;
-}
-.algeria-inset-box.selected {
-  outline: 3.5px solid #1a1a2e;
-  outline-offset: 1.5px;
-  box-shadow: 0 0 0 1.5px #fff, 0 1px 4px rgba(0, 0, 0, 0.25);
-}
+
 /* Real 2026 Danish general election results for the Faroe Islands' and
    Greenland's own 2 real Folketing seats each -- both are part of the
    same 24 March 2026 election as Denmark proper's own 175 storkreds
@@ -1409,7 +1354,6 @@ main { height: 100%; overflow-y: auto; }
 .map-widget-layer > * { pointer-events: auto; }
 /* The inset maps share the dashed, captioned look of France's overseas departments. */
 .spain-inset-box,
-.algeria-inset-box,
 .denmark-faroe-inset,
 .denmark-greenland-inset,
 .denmark-bornholm-inset,
@@ -2318,7 +2262,6 @@ main { height: 100%; overflow-y: auto; }
 #sweden-seats-panel, #sweden-leveling-seats-panel,
 #russia-office-toggle, #russia-region-detail-panel, #russia-candidate-list, #russia-partylist-seats-panel,
 #morocco-office-toggle, #morocco-region-detail-panel, #morocco-candidate-list, #morocco-partylist-seats-panel,
-#algeria-office-toggle, #algeria-wilaya-detail-panel, #algeria-candidate-list, .algeria-overseas-panel,
 #antigua-office-toggle, #antigua-constituency-detail-panel, #antigua-candidate-list,
 #kazakhstan-office-toggle, #kazakhstan-region-detail-panel, #kazakhstan-candidate-list,
 #latvia-office-toggle, #latvia-constituency-detail-panel, #latvia-candidate-list,
@@ -2563,9 +2506,7 @@ main { height: 100%; overflow-y: auto; }
 .app-layout.denmark-mode:not(.denmark-election-selected) .denmark-district-path,
 .app-layout.denmark-mode:not(.denmark-election-selected) #denmark-overseas-insets path,
 .app-layout.japan-mode:not(.japan-election-selected) .japan-constituency-path,
-.app-layout.japan-mode:not(.japan-election-selected) .japan-okinawa-path,
-.app-layout.algeria-mode:not(.algeria-election-selected) .algeria-wilaya-path,
-.app-layout.algeria-mode:not(.algeria-election-selected) #algeria-overseas-insets path { fill: #d9d9d9 !important; }
+.app-layout.japan-mode:not(.japan-election-selected) .japan-okinawa-path { fill: #d9d9d9 !important; }
 .app-layout.peru-mode:not(.peru-race-selected) .peru-region-path,
 .app-layout.colombia-mode:not(.colombia-race-selected) .colombia-region-path,
 .app-layout.portugal-mode:not(.portugal-race-selected) .portugal-region-path,
@@ -2578,18 +2519,15 @@ main { height: 100%; overflow-y: auto; }
 .app-layout.denmark-mode:not(.denmark-election-selected) #denmark-overseas-insets path,
 .app-layout.japan-mode:not(.japan-election-selected) .japan-constituency-path,
 .app-layout.japan-mode:not(.japan-election-selected) .japan-okinawa-path,
-.app-layout.algeria-mode:not(.algeria-election-selected) .algeria-wilaya-path,
-.app-layout.algeria-mode:not(.algeria-election-selected) #algeria-overseas-insets path,
 .app-layout.peru-mode:not(.peru-race-selected) .baked-inset,
 .app-layout.colombia-mode:not(.colombia-race-selected) .baked-inset,
 .app-layout.portugal-mode:not(.portugal-race-selected) .baked-inset,
 .app-layout.costarica-mode:not(.costarica-race-selected) .baked-inset,
 .app-layout.denmark-mode:not(.denmark-election-selected) #denmark-overseas-insets > *,
-.app-layout.japan-mode:not(.japan-election-selected) .japan-okinawa-inset,
-.app-layout.algeria-mode:not(.algeria-election-selected) #algeria-overseas-insets > * { pointer-events: none !important; cursor: default; }
+.app-layout.japan-mode:not(.japan-election-selected) .japan-okinawa-inset { pointer-events: none !important; cursor: default; }
 .app-layout.country-mode.denmark-mode:not(.denmark-election-selected) .denmark-overseas-panel { display: flex; }
 .app-layout.country-mode.japan-mode:not(.japan-election-selected) .japan-okinawa-inset { display: block; }
-.app-layout.country-mode.algeria-mode:not(.algeria-election-selected) .algeria-overseas-panel { display: block; }
+
 /* Brazil's real October 4, 2026 first-round results are already in (see
    renderBrazilStates' own real per-state shading) -- there's no
    separate "silhouette vs revealed" map state the way Peru/Colombia have
@@ -2725,19 +2663,7 @@ main { height: 100%; overflow-y: auto; }
 .app-layout.country-mode.morocco-mode.morocco-election-selected #morocco-candidate-list { display: block; }
 .app-layout.country-mode.morocco-mode.morocco-election-selected:not(.morocco-region-selected) #morocco-partylist-seats-panel { display: block; }
 .app-layout.country-mode.morocco-mode.morocco-election-selected.morocco-local-list-selected #morocco-partylist-seats-panel { display: none; }
-/* Algeria's real 2026 People's National Assembly election -- already
-   complete/certified (held 2 July 2026), unlike Morocco's own still-
-   upcoming one, so shown as a plain final result, no "Scheduled for"
-   language. National + real 58-wilaya level only (a real, slightly
-   older administrative map than the real 2026 election's own 69
-   electoral constituencies -- see ingestion/build_algeria_election_
-   results.py's own module docstring for the real, confirmed reason). A
-   wilaya's own real fill is neutral/flat -- no real per-wilaya result
-   exists anywhere to choropleth by (same module's own docstring). */
-.app-layout.country-mode.algeria-mode #algeria-office-toggle { display: flex; }
-.app-layout.country-mode.algeria-mode.algeria-election-selected #algeria-wilaya-detail-panel { display: block; }
-.app-layout.country-mode.algeria-mode.algeria-election-selected #algeria-candidate-list { display: block; }
-.app-layout.country-mode.algeria-mode.algeria-election-selected:not(.algeria-wilaya-selected) .algeria-overseas-panel { display: block; }
+
 /* Antigua and Barbuda's real 2026 general election -- already complete/
    certified (held 30 April 2026). Unlike Morocco/Algeria, real
    individual results exist for every one of the real 17 constituencies
@@ -3920,7 +3846,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .swing-map-mode .population3d-note { top: 5.2rem; }                                          /* the Swing Map's own bar takes the top */
 #map:has(> .population3d-host) > svg.app-svg { visibility: hidden; }
 /* Overseas and island insets are part of the model; their flat frames step aside. */
-#map:has(> .population3d-host) #map-widget-layer :is(.japan-okinawa-inset, .spain-overseas-panel, .denmark-overseas-panel, .algeria-overseas-panel) { visibility: hidden; }
+#map:has(> .population3d-host) #map-widget-layer :is(.japan-okinawa-inset, .spain-overseas-panel, .denmark-overseas-panel) { visibility: hidden; }
 
 /* "Subdivision by: County | Municipality" -- offered only on NJ, PA, IL, NY, MI and AR (JS sets .has-subdivisions from /api/subdivisions) and only on a U.S. state map. */
 #subdivision-toggle { display: none; flex-wrap: wrap; }
@@ -3929,6 +3855,9 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .app-layout.state-mode.has-subdivisions #subdivision-toggle { display: flex; }
 
 /* Ballot measure summary: about / what a Yes vote does / what a No vote does (map_app.js measureHeaderHtml). */
+/* The share of the vote a measure needs to pass, where it is more than a simple majority. */
+.measure-pass-rule { margin: 0.1rem 0 0.35rem; }
+.badge.badge-pass-rule { margin-left: 0; padding: 0.12rem 0.45rem; font-size: 0.68rem; letter-spacing: 0.04em; text-transform: uppercase; background: #1a1a2e; color: #fff; }
 .measure-summary { margin: 0.4rem 0 0.8rem; display: flex; flex-direction: column; gap: 0.45rem; }
 .measure-summary-part { display: flex; flex-direction: column; gap: 0.1rem; padding: 0.45rem 0.6rem; border-left: 4px solid #9aa0a6; background: rgba(26, 26, 46, 0.04); border-radius: 0 6px 6px 0; font-size: 0.82rem; line-height: 1.35; }
 .measure-summary-part.yes { border-left-color: rgb(0, 87, 183); background: rgba(0, 87, 183, 0.07); }
@@ -4036,7 +3965,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
    automatically. */
 .county-panel h3, .county-panel h4,
 #county-detail h3, #county-detail h4,
-#peru-department-detail h3, #algeria-wilaya-detail h3, #andorra-constituency-detail h3, #antigua-constituency-detail h3, #australia-region-detail h3, #barbados-constituency-detail h3, #brazil-state-detail h3, #bulgaria-constituency-detail h3, #canada-riding-detail h3, #denmark-district-detail h3, #nz-electorate-detail h3, #elsalvador-department-detail h3, #estonia-constituency-detail h3, #faroe-region-detail h3, #france-region-detail h3, #hungary-constituency-detail h3, #iceland-constituency-detail h3, #israel-region-detail h3, #italy-constituency-detail h3, #japan-constituency-detail h3, #kazakhstan-region-detail h3, #latvia-constituency-detail h3, #malta-district-detail h3, #mongolia-constituency-detail h3, #morocco-region-detail h3, #nepal-constituency-detail h3, #poland-constituency-detail h3, #russia-region-detail h3, #scotland-constituency-detail h3, #senedd-constituency-detail h3, #serbia-region-detail h3, #gambia-region-detail h3, #slovakia-constituency-detail h3, #slovenia-constituency-detail h3, #spain-province-detail h3, #angola-province-detail h3, #sweden-valkrets-detail h3, #switzerland-constituency-detail h3, #thailand-constituency-detail h3, #peru-department-detail h4, #algeria-wilaya-detail h4, #andorra-constituency-detail h4, #antigua-constituency-detail h4, #australia-region-detail h4, #barbados-constituency-detail h4, #brazil-state-detail h4, #bulgaria-constituency-detail h4, #canada-riding-detail h4, #denmark-district-detail h4, #nz-electorate-detail h4, #elsalvador-department-detail h4, #estonia-constituency-detail h4, #faroe-region-detail h4, #france-region-detail h4, #hungary-constituency-detail h4, #iceland-constituency-detail h4, #israel-region-detail h4, #italy-constituency-detail h4, #japan-constituency-detail h4, #kazakhstan-region-detail h4, #latvia-constituency-detail h4, #malta-district-detail h4, #mongolia-constituency-detail h4, #morocco-region-detail h4, #nepal-constituency-detail h4, #poland-constituency-detail h4, #russia-region-detail h4, #scotland-constituency-detail h4, #senedd-constituency-detail h4, #serbia-region-detail h4, #gambia-region-detail h4, #slovakia-constituency-detail h4, #slovenia-constituency-detail h4, #spain-province-detail h4, #angola-province-detail h4, #sweden-valkrets-detail h4, #switzerland-constituency-detail h4, #thailand-constituency-detail h4, #colombia-department-detail h3, #colombia-department-detail h4,
+#peru-department-detail h3, #andorra-constituency-detail h3, #antigua-constituency-detail h3, #australia-region-detail h3, #barbados-constituency-detail h3, #brazil-state-detail h3, #bulgaria-constituency-detail h3, #canada-riding-detail h3, #denmark-district-detail h3, #nz-electorate-detail h3, #elsalvador-department-detail h3, #estonia-constituency-detail h3, #faroe-region-detail h3, #france-region-detail h3, #hungary-constituency-detail h3, #iceland-constituency-detail h3, #israel-region-detail h3, #italy-constituency-detail h3, #japan-constituency-detail h3, #kazakhstan-region-detail h3, #latvia-constituency-detail h3, #malta-district-detail h3, #mongolia-constituency-detail h3, #morocco-region-detail h3, #nepal-constituency-detail h3, #poland-constituency-detail h3, #russia-region-detail h3, #scotland-constituency-detail h3, #senedd-constituency-detail h3, #serbia-region-detail h3, #gambia-region-detail h3, #slovakia-constituency-detail h3, #slovenia-constituency-detail h3, #spain-province-detail h3, #angola-province-detail h3, #sweden-valkrets-detail h3, #switzerland-constituency-detail h3, #thailand-constituency-detail h3, #peru-department-detail h4, #andorra-constituency-detail h4, #antigua-constituency-detail h4, #australia-region-detail h4, #barbados-constituency-detail h4, #brazil-state-detail h4, #bulgaria-constituency-detail h4, #canada-riding-detail h4, #denmark-district-detail h4, #nz-electorate-detail h4, #elsalvador-department-detail h4, #estonia-constituency-detail h4, #faroe-region-detail h4, #france-region-detail h4, #hungary-constituency-detail h4, #iceland-constituency-detail h4, #israel-region-detail h4, #italy-constituency-detail h4, #japan-constituency-detail h4, #kazakhstan-region-detail h4, #latvia-constituency-detail h4, #malta-district-detail h4, #mongolia-constituency-detail h4, #morocco-region-detail h4, #nepal-constituency-detail h4, #poland-constituency-detail h4, #russia-region-detail h4, #scotland-constituency-detail h4, #senedd-constituency-detail h4, #serbia-region-detail h4, #gambia-region-detail h4, #slovakia-constituency-detail h4, #slovenia-constituency-detail h4, #spain-province-detail h4, #angola-province-detail h4, #sweden-valkrets-detail h4, #switzerland-constituency-detail h4, #thailand-constituency-detail h4, #colombia-department-detail h3, #colombia-department-detail h4,
 #portugal-department-detail h3, #portugal-department-detail h4,
 #costarica-department-detail h3, #costarica-department-detail h4,
 #uk-constituency-detail h3, #uk-constituency-detail h4,
@@ -4079,7 +4008,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .county-panel .candidate-row,
 #county-detail .candidate-row,
 .peru-candidate-list .candidate-row,
-#peru-department-detail .candidate-row, #algeria-wilaya-detail .candidate-row, #andorra-constituency-detail .candidate-row, #antigua-constituency-detail .candidate-row, #australia-region-detail .candidate-row, #barbados-constituency-detail .candidate-row, #brazil-state-detail .candidate-row, #bulgaria-constituency-detail .candidate-row, #canada-riding-detail .candidate-row, #denmark-district-detail .candidate-row, #nz-electorate-detail .candidate-row, #elsalvador-department-detail .candidate-row, #estonia-constituency-detail .candidate-row, #faroe-region-detail .candidate-row, #france-region-detail .candidate-row, #hungary-constituency-detail .candidate-row, #iceland-constituency-detail .candidate-row, #israel-region-detail .candidate-row, #italy-constituency-detail .candidate-row, #japan-constituency-detail .candidate-row, #kazakhstan-region-detail .candidate-row, #latvia-constituency-detail .candidate-row, #malta-district-detail .candidate-row, #mongolia-constituency-detail .candidate-row, #morocco-region-detail .candidate-row, #nepal-constituency-detail .candidate-row, #poland-constituency-detail .candidate-row, #russia-region-detail .candidate-row, #scotland-constituency-detail .candidate-row, #senedd-constituency-detail .candidate-row, #serbia-region-detail .candidate-row, #gambia-region-detail .candidate-row, #slovakia-constituency-detail .candidate-row, #slovenia-constituency-detail .candidate-row, #spain-province-detail .candidate-row, #angola-province-detail .candidate-row, #sweden-valkrets-detail .candidate-row, #switzerland-constituency-detail .candidate-row, #thailand-constituency-detail .candidate-row, #colombia-department-detail .candidate-row,
+#peru-department-detail .candidate-row, #andorra-constituency-detail .candidate-row, #antigua-constituency-detail .candidate-row, #australia-region-detail .candidate-row, #barbados-constituency-detail .candidate-row, #brazil-state-detail .candidate-row, #bulgaria-constituency-detail .candidate-row, #canada-riding-detail .candidate-row, #denmark-district-detail .candidate-row, #nz-electorate-detail .candidate-row, #elsalvador-department-detail .candidate-row, #estonia-constituency-detail .candidate-row, #faroe-region-detail .candidate-row, #france-region-detail .candidate-row, #hungary-constituency-detail .candidate-row, #iceland-constituency-detail .candidate-row, #israel-region-detail .candidate-row, #italy-constituency-detail .candidate-row, #japan-constituency-detail .candidate-row, #kazakhstan-region-detail .candidate-row, #latvia-constituency-detail .candidate-row, #malta-district-detail .candidate-row, #mongolia-constituency-detail .candidate-row, #morocco-region-detail .candidate-row, #nepal-constituency-detail .candidate-row, #poland-constituency-detail .candidate-row, #russia-region-detail .candidate-row, #scotland-constituency-detail .candidate-row, #senedd-constituency-detail .candidate-row, #serbia-region-detail .candidate-row, #gambia-region-detail .candidate-row, #slovakia-constituency-detail .candidate-row, #slovenia-constituency-detail .candidate-row, #spain-province-detail .candidate-row, #angola-province-detail .candidate-row, #sweden-valkrets-detail .candidate-row, #switzerland-constituency-detail .candidate-row, #thailand-constituency-detail .candidate-row, #colombia-department-detail .candidate-row,
 #portugal-department-detail .candidate-row,
 #costarica-department-detail .candidate-row,
 #germany-constituency-detail .candidate-row,
@@ -4106,7 +4035,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .county-panel .candidate-row > span:last-child,
 #county-detail .candidate-row > span:last-child,
 .peru-candidate-list .candidate-row > span:last-child,
-#peru-department-detail .candidate-row > span:last-child, #algeria-wilaya-detail .candidate-row > span:last-child, #andorra-constituency-detail .candidate-row > span:last-child, #antigua-constituency-detail .candidate-row > span:last-child, #australia-region-detail .candidate-row > span:last-child, #barbados-constituency-detail .candidate-row > span:last-child, #brazil-state-detail .candidate-row > span:last-child, #bulgaria-constituency-detail .candidate-row > span:last-child, #canada-riding-detail .candidate-row > span:last-child, #denmark-district-detail .candidate-row > span:last-child, #nz-electorate-detail .candidate-row > span:last-child, #elsalvador-department-detail .candidate-row > span:last-child, #estonia-constituency-detail .candidate-row > span:last-child, #faroe-region-detail .candidate-row > span:last-child, #france-region-detail .candidate-row > span:last-child, #hungary-constituency-detail .candidate-row > span:last-child, #iceland-constituency-detail .candidate-row > span:last-child, #israel-region-detail .candidate-row > span:last-child, #italy-constituency-detail .candidate-row > span:last-child, #japan-constituency-detail .candidate-row > span:last-child, #kazakhstan-region-detail .candidate-row > span:last-child, #latvia-constituency-detail .candidate-row > span:last-child, #malta-district-detail .candidate-row > span:last-child, #mongolia-constituency-detail .candidate-row > span:last-child, #morocco-region-detail .candidate-row > span:last-child, #nepal-constituency-detail .candidate-row > span:last-child, #poland-constituency-detail .candidate-row > span:last-child, #russia-region-detail .candidate-row > span:last-child, #scotland-constituency-detail .candidate-row > span:last-child, #senedd-constituency-detail .candidate-row > span:last-child, #serbia-region-detail .candidate-row > span:last-child, #gambia-region-detail .candidate-row > span:last-child, #slovakia-constituency-detail .candidate-row > span:last-child, #slovenia-constituency-detail .candidate-row > span:last-child, #spain-province-detail .candidate-row > span:last-child, #angola-province-detail .candidate-row > span:last-child, #sweden-valkrets-detail .candidate-row > span:last-child, #switzerland-constituency-detail .candidate-row > span:last-child, #thailand-constituency-detail .candidate-row > span:last-child, #colombia-department-detail .candidate-row > span:last-child,
+#peru-department-detail .candidate-row > span:last-child, #andorra-constituency-detail .candidate-row > span:last-child, #antigua-constituency-detail .candidate-row > span:last-child, #australia-region-detail .candidate-row > span:last-child, #barbados-constituency-detail .candidate-row > span:last-child, #brazil-state-detail .candidate-row > span:last-child, #bulgaria-constituency-detail .candidate-row > span:last-child, #canada-riding-detail .candidate-row > span:last-child, #denmark-district-detail .candidate-row > span:last-child, #nz-electorate-detail .candidate-row > span:last-child, #elsalvador-department-detail .candidate-row > span:last-child, #estonia-constituency-detail .candidate-row > span:last-child, #faroe-region-detail .candidate-row > span:last-child, #france-region-detail .candidate-row > span:last-child, #hungary-constituency-detail .candidate-row > span:last-child, #iceland-constituency-detail .candidate-row > span:last-child, #israel-region-detail .candidate-row > span:last-child, #italy-constituency-detail .candidate-row > span:last-child, #japan-constituency-detail .candidate-row > span:last-child, #kazakhstan-region-detail .candidate-row > span:last-child, #latvia-constituency-detail .candidate-row > span:last-child, #malta-district-detail .candidate-row > span:last-child, #mongolia-constituency-detail .candidate-row > span:last-child, #morocco-region-detail .candidate-row > span:last-child, #nepal-constituency-detail .candidate-row > span:last-child, #poland-constituency-detail .candidate-row > span:last-child, #russia-region-detail .candidate-row > span:last-child, #scotland-constituency-detail .candidate-row > span:last-child, #senedd-constituency-detail .candidate-row > span:last-child, #serbia-region-detail .candidate-row > span:last-child, #gambia-region-detail .candidate-row > span:last-child, #slovakia-constituency-detail .candidate-row > span:last-child, #slovenia-constituency-detail .candidate-row > span:last-child, #spain-province-detail .candidate-row > span:last-child, #angola-province-detail .candidate-row > span:last-child, #sweden-valkrets-detail .candidate-row > span:last-child, #switzerland-constituency-detail .candidate-row > span:last-child, #thailand-constituency-detail .candidate-row > span:last-child, #colombia-department-detail .candidate-row > span:last-child,
 #portugal-department-detail .candidate-row > span:last-child,
 #costarica-department-detail .candidate-row > span:last-child,
 #germany-constituency-detail .candidate-row > span:last-child,
@@ -4183,7 +4112,6 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
    row that somehow didn't get the inline style set. */
 .county-panel .candidate-row.winner,
 #county-detail .candidate-row.winner,
-#algeria-wilaya-detail .candidate-row.winner,
 #andorra-constituency-detail .candidate-row.winner,
 #antigua-constituency-detail .candidate-row.winner,
 #australia-region-detail .candidate-row.winner,
@@ -4369,7 +4297,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .nz-live-reporting .reporting-bar,
 .county-panel .reporting-bar,
 #county-detail .reporting-bar,
-#peru-department-detail .reporting-bar, #algeria-wilaya-detail .reporting-bar, #andorra-constituency-detail .reporting-bar, #antigua-constituency-detail .reporting-bar, #australia-region-detail .reporting-bar, #barbados-constituency-detail .reporting-bar, #brazil-state-detail .reporting-bar, #bulgaria-constituency-detail .reporting-bar, #canada-riding-detail .reporting-bar, #denmark-district-detail .reporting-bar, #nz-electorate-detail .reporting-bar, #elsalvador-department-detail .reporting-bar, #estonia-constituency-detail .reporting-bar, #faroe-region-detail .reporting-bar, #france-region-detail .reporting-bar, #hungary-constituency-detail .reporting-bar, #iceland-constituency-detail .reporting-bar, #israel-region-detail .reporting-bar, #italy-constituency-detail .reporting-bar, #japan-constituency-detail .reporting-bar, #kazakhstan-region-detail .reporting-bar, #latvia-constituency-detail .reporting-bar, #malta-district-detail .reporting-bar, #mongolia-constituency-detail .reporting-bar, #morocco-region-detail .reporting-bar, #nepal-constituency-detail .reporting-bar, #poland-constituency-detail .reporting-bar, #russia-region-detail .reporting-bar, #scotland-constituency-detail .reporting-bar, #senedd-constituency-detail .reporting-bar, #serbia-region-detail .reporting-bar, #gambia-region-detail .reporting-bar, #slovakia-constituency-detail .reporting-bar, #slovenia-constituency-detail .reporting-bar, #spain-province-detail .reporting-bar, #angola-province-detail .reporting-bar, #sweden-valkrets-detail .reporting-bar, #switzerland-constituency-detail .reporting-bar, #thailand-constituency-detail .reporting-bar, #colombia-department-detail .reporting-bar,
+#peru-department-detail .reporting-bar, #andorra-constituency-detail .reporting-bar, #antigua-constituency-detail .reporting-bar, #australia-region-detail .reporting-bar, #barbados-constituency-detail .reporting-bar, #brazil-state-detail .reporting-bar, #bulgaria-constituency-detail .reporting-bar, #canada-riding-detail .reporting-bar, #denmark-district-detail .reporting-bar, #nz-electorate-detail .reporting-bar, #elsalvador-department-detail .reporting-bar, #estonia-constituency-detail .reporting-bar, #faroe-region-detail .reporting-bar, #france-region-detail .reporting-bar, #hungary-constituency-detail .reporting-bar, #iceland-constituency-detail .reporting-bar, #israel-region-detail .reporting-bar, #italy-constituency-detail .reporting-bar, #japan-constituency-detail .reporting-bar, #kazakhstan-region-detail .reporting-bar, #latvia-constituency-detail .reporting-bar, #malta-district-detail .reporting-bar, #mongolia-constituency-detail .reporting-bar, #morocco-region-detail .reporting-bar, #nepal-constituency-detail .reporting-bar, #poland-constituency-detail .reporting-bar, #russia-region-detail .reporting-bar, #scotland-constituency-detail .reporting-bar, #senedd-constituency-detail .reporting-bar, #serbia-region-detail .reporting-bar, #gambia-region-detail .reporting-bar, #slovakia-constituency-detail .reporting-bar, #slovenia-constituency-detail .reporting-bar, #spain-province-detail .reporting-bar, #angola-province-detail .reporting-bar, #sweden-valkrets-detail .reporting-bar, #switzerland-constituency-detail .reporting-bar, #thailand-constituency-detail .reporting-bar, #colombia-department-detail .reporting-bar,
 #portugal-department-detail .reporting-bar,
 #costarica-department-detail .reporting-bar,
 #peru-candidate-list .reporting-bar,
@@ -4389,7 +4317,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .nz-live-reporting .reporting-bar-fill,
 .county-panel .reporting-bar-fill,
 #county-detail .reporting-bar-fill,
-#peru-department-detail .reporting-bar-fill, #algeria-wilaya-detail .reporting-bar-fill, #andorra-constituency-detail .reporting-bar-fill, #antigua-constituency-detail .reporting-bar-fill, #australia-region-detail .reporting-bar-fill, #barbados-constituency-detail .reporting-bar-fill, #brazil-state-detail .reporting-bar-fill, #bulgaria-constituency-detail .reporting-bar-fill, #canada-riding-detail .reporting-bar-fill, #denmark-district-detail .reporting-bar-fill, #nz-electorate-detail .reporting-bar-fill, #elsalvador-department-detail .reporting-bar-fill, #estonia-constituency-detail .reporting-bar-fill, #faroe-region-detail .reporting-bar-fill, #france-region-detail .reporting-bar-fill, #hungary-constituency-detail .reporting-bar-fill, #iceland-constituency-detail .reporting-bar-fill, #israel-region-detail .reporting-bar-fill, #italy-constituency-detail .reporting-bar-fill, #japan-constituency-detail .reporting-bar-fill, #kazakhstan-region-detail .reporting-bar-fill, #latvia-constituency-detail .reporting-bar-fill, #malta-district-detail .reporting-bar-fill, #mongolia-constituency-detail .reporting-bar-fill, #morocco-region-detail .reporting-bar-fill, #nepal-constituency-detail .reporting-bar-fill, #poland-constituency-detail .reporting-bar-fill, #russia-region-detail .reporting-bar-fill, #scotland-constituency-detail .reporting-bar-fill, #senedd-constituency-detail .reporting-bar-fill, #serbia-region-detail .reporting-bar-fill, #gambia-region-detail .reporting-bar-fill, #slovakia-constituency-detail .reporting-bar-fill, #slovenia-constituency-detail .reporting-bar-fill, #spain-province-detail .reporting-bar-fill, #angola-province-detail .reporting-bar-fill, #sweden-valkrets-detail .reporting-bar-fill, #switzerland-constituency-detail .reporting-bar-fill, #thailand-constituency-detail .reporting-bar-fill, #colombia-department-detail .reporting-bar-fill,
+#peru-department-detail .reporting-bar-fill, #andorra-constituency-detail .reporting-bar-fill, #antigua-constituency-detail .reporting-bar-fill, #australia-region-detail .reporting-bar-fill, #barbados-constituency-detail .reporting-bar-fill, #brazil-state-detail .reporting-bar-fill, #bulgaria-constituency-detail .reporting-bar-fill, #canada-riding-detail .reporting-bar-fill, #denmark-district-detail .reporting-bar-fill, #nz-electorate-detail .reporting-bar-fill, #elsalvador-department-detail .reporting-bar-fill, #estonia-constituency-detail .reporting-bar-fill, #faroe-region-detail .reporting-bar-fill, #france-region-detail .reporting-bar-fill, #hungary-constituency-detail .reporting-bar-fill, #iceland-constituency-detail .reporting-bar-fill, #israel-region-detail .reporting-bar-fill, #italy-constituency-detail .reporting-bar-fill, #japan-constituency-detail .reporting-bar-fill, #kazakhstan-region-detail .reporting-bar-fill, #latvia-constituency-detail .reporting-bar-fill, #malta-district-detail .reporting-bar-fill, #mongolia-constituency-detail .reporting-bar-fill, #morocco-region-detail .reporting-bar-fill, #nepal-constituency-detail .reporting-bar-fill, #poland-constituency-detail .reporting-bar-fill, #russia-region-detail .reporting-bar-fill, #scotland-constituency-detail .reporting-bar-fill, #senedd-constituency-detail .reporting-bar-fill, #serbia-region-detail .reporting-bar-fill, #gambia-region-detail .reporting-bar-fill, #slovakia-constituency-detail .reporting-bar-fill, #slovenia-constituency-detail .reporting-bar-fill, #spain-province-detail .reporting-bar-fill, #angola-province-detail .reporting-bar-fill, #sweden-valkrets-detail .reporting-bar-fill, #switzerland-constituency-detail .reporting-bar-fill, #thailand-constituency-detail .reporting-bar-fill, #colombia-department-detail .reporting-bar-fill,
 #portugal-department-detail .reporting-bar-fill,
 #costarica-department-detail .reporting-bar-fill,
 #peru-candidate-list .reporting-bar-fill,
@@ -4407,7 +4335,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .nz-live-reporting .reporting,
 .county-panel .reporting,
 #county-detail .reporting,
-#peru-department-detail .reporting, #algeria-wilaya-detail .reporting, #andorra-constituency-detail .reporting, #antigua-constituency-detail .reporting, #australia-region-detail .reporting, #barbados-constituency-detail .reporting, #brazil-state-detail .reporting, #bulgaria-constituency-detail .reporting, #canada-riding-detail .reporting, #denmark-district-detail .reporting, #nz-electorate-detail .reporting, #elsalvador-department-detail .reporting, #estonia-constituency-detail .reporting, #faroe-region-detail .reporting, #france-region-detail .reporting, #hungary-constituency-detail .reporting, #iceland-constituency-detail .reporting, #israel-region-detail .reporting, #italy-constituency-detail .reporting, #japan-constituency-detail .reporting, #kazakhstan-region-detail .reporting, #latvia-constituency-detail .reporting, #malta-district-detail .reporting, #mongolia-constituency-detail .reporting, #morocco-region-detail .reporting, #nepal-constituency-detail .reporting, #poland-constituency-detail .reporting, #russia-region-detail .reporting, #scotland-constituency-detail .reporting, #senedd-constituency-detail .reporting, #serbia-region-detail .reporting, #gambia-region-detail .reporting, #slovakia-constituency-detail .reporting, #slovenia-constituency-detail .reporting, #spain-province-detail .reporting, #angola-province-detail .reporting, #sweden-valkrets-detail .reporting, #switzerland-constituency-detail .reporting, #thailand-constituency-detail .reporting, #colombia-department-detail .reporting,
+#peru-department-detail .reporting, #andorra-constituency-detail .reporting, #antigua-constituency-detail .reporting, #australia-region-detail .reporting, #barbados-constituency-detail .reporting, #brazil-state-detail .reporting, #bulgaria-constituency-detail .reporting, #canada-riding-detail .reporting, #denmark-district-detail .reporting, #nz-electorate-detail .reporting, #elsalvador-department-detail .reporting, #estonia-constituency-detail .reporting, #faroe-region-detail .reporting, #france-region-detail .reporting, #hungary-constituency-detail .reporting, #iceland-constituency-detail .reporting, #israel-region-detail .reporting, #italy-constituency-detail .reporting, #japan-constituency-detail .reporting, #kazakhstan-region-detail .reporting, #latvia-constituency-detail .reporting, #malta-district-detail .reporting, #mongolia-constituency-detail .reporting, #morocco-region-detail .reporting, #nepal-constituency-detail .reporting, #poland-constituency-detail .reporting, #russia-region-detail .reporting, #scotland-constituency-detail .reporting, #senedd-constituency-detail .reporting, #serbia-region-detail .reporting, #gambia-region-detail .reporting, #slovakia-constituency-detail .reporting, #slovenia-constituency-detail .reporting, #spain-province-detail .reporting, #angola-province-detail .reporting, #sweden-valkrets-detail .reporting, #switzerland-constituency-detail .reporting, #thailand-constituency-detail .reporting, #colombia-department-detail .reporting,
 #portugal-department-detail .reporting,
 #costarica-department-detail .reporting,
 #peru-candidate-list .reporting,
@@ -4434,7 +4362,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
    selected county's results read as one clearly separate block from the
    race list above rather than just more items in the same list. */
 #county-detail,
-#peru-department-detail, #algeria-wilaya-detail, #andorra-constituency-detail, #antigua-constituency-detail, #australia-region-detail, #barbados-constituency-detail, #brazil-state-detail, #bulgaria-constituency-detail, #canada-riding-detail, #denmark-district-detail, #nz-electorate-detail, #elsalvador-department-detail, #estonia-constituency-detail, #faroe-region-detail, #france-region-detail, #hungary-constituency-detail, #iceland-constituency-detail, #israel-region-detail, #italy-constituency-detail, #japan-constituency-detail, #kazakhstan-region-detail, #latvia-constituency-detail, #malta-district-detail, #mongolia-constituency-detail, #morocco-region-detail, #nepal-constituency-detail, #poland-constituency-detail, #russia-region-detail, #scotland-constituency-detail, #senedd-constituency-detail, #serbia-region-detail, #gambia-region-detail, #slovakia-constituency-detail, #slovenia-constituency-detail, #spain-province-detail, #angola-province-detail, #sweden-valkrets-detail, #switzerland-constituency-detail, #thailand-constituency-detail, #colombia-department-detail,
+#peru-department-detail, #andorra-constituency-detail, #antigua-constituency-detail, #australia-region-detail, #barbados-constituency-detail, #brazil-state-detail, #bulgaria-constituency-detail, #canada-riding-detail, #denmark-district-detail, #nz-electorate-detail, #elsalvador-department-detail, #estonia-constituency-detail, #faroe-region-detail, #france-region-detail, #hungary-constituency-detail, #iceland-constituency-detail, #israel-region-detail, #italy-constituency-detail, #japan-constituency-detail, #kazakhstan-region-detail, #latvia-constituency-detail, #malta-district-detail, #mongolia-constituency-detail, #morocco-region-detail, #nepal-constituency-detail, #poland-constituency-detail, #russia-region-detail, #scotland-constituency-detail, #senedd-constituency-detail, #serbia-region-detail, #gambia-region-detail, #slovakia-constituency-detail, #slovenia-constituency-detail, #spain-province-detail, #angola-province-detail, #sweden-valkrets-detail, #switzerland-constituency-detail, #thailand-constituency-detail, #colombia-department-detail,
 #portugal-department-detail,
 #costarica-department-detail,
 #uk-constituency-detail,
@@ -4445,10 +4373,10 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
   border: 1px solid #ddd;
   border-radius: 6px;
 }
-#county-detail:empty, #peru-department-detail:empty, #algeria-wilaya-detail:empty, #andorra-constituency-detail:empty, #antigua-constituency-detail:empty, #australia-region-detail:empty, #barbados-constituency-detail:empty, #brazil-state-detail:empty, #bulgaria-constituency-detail:empty, #canada-riding-detail:empty, #denmark-district-detail:empty, #nz-electorate-detail:empty, #elsalvador-department-detail:empty, #estonia-constituency-detail:empty, #faroe-region-detail:empty, #france-region-detail:empty, #hungary-constituency-detail:empty, #iceland-constituency-detail:empty, #israel-region-detail:empty, #italy-constituency-detail:empty, #japan-constituency-detail:empty, #kazakhstan-region-detail:empty, #latvia-constituency-detail:empty, #malta-district-detail:empty, #mongolia-constituency-detail:empty, #morocco-region-detail:empty, #nepal-constituency-detail:empty, #poland-constituency-detail:empty, #russia-region-detail:empty, #scotland-constituency-detail:empty, #senedd-constituency-detail:empty, #serbia-region-detail:empty, #gambia-region-detail:empty, #slovakia-constituency-detail:empty, #slovenia-constituency-detail:empty, #spain-province-detail:empty, #angola-province-detail:empty, #sweden-valkrets-detail:empty, #switzerland-constituency-detail:empty, #thailand-constituency-detail:empty, #colombia-department-detail:empty, #portugal-department-detail:empty, #costarica-department-detail:empty, #uk-constituency-detail:empty, #germany-constituency-detail:empty, #taiwan-county-detail:empty { margin: 0; padding: 0; border: none; }
-#county-detail h4, #peru-department-detail h4, #algeria-wilaya-detail h4, #andorra-constituency-detail h4, #antigua-constituency-detail h4, #australia-region-detail h4, #barbados-constituency-detail h4, #brazil-state-detail h4, #bulgaria-constituency-detail h4, #canada-riding-detail h4, #denmark-district-detail h4, #nz-electorate-detail h4, #elsalvador-department-detail h4, #estonia-constituency-detail h4, #faroe-region-detail h4, #france-region-detail h4, #hungary-constituency-detail h4, #iceland-constituency-detail h4, #israel-region-detail h4, #italy-constituency-detail h4, #japan-constituency-detail h4, #kazakhstan-region-detail h4, #latvia-constituency-detail h4, #malta-district-detail h4, #mongolia-constituency-detail h4, #morocco-region-detail h4, #nepal-constituency-detail h4, #poland-constituency-detail h4, #russia-region-detail h4, #scotland-constituency-detail h4, #senedd-constituency-detail h4, #serbia-region-detail h4, #gambia-region-detail h4, #slovakia-constituency-detail h4, #slovenia-constituency-detail h4, #spain-province-detail h4, #angola-province-detail h4, #sweden-valkrets-detail h4, #switzerland-constituency-detail h4, #thailand-constituency-detail h4, #colombia-department-detail h4, #portugal-department-detail h4, #costarica-department-detail h4, #uk-constituency-detail h4, #germany-constituency-detail h4, #taiwan-county-detail h4 { margin-bottom: 0.4rem; }
+#county-detail:empty, #peru-department-detail:empty, #andorra-constituency-detail:empty, #antigua-constituency-detail:empty, #australia-region-detail:empty, #barbados-constituency-detail:empty, #brazil-state-detail:empty, #bulgaria-constituency-detail:empty, #canada-riding-detail:empty, #denmark-district-detail:empty, #nz-electorate-detail:empty, #elsalvador-department-detail:empty, #estonia-constituency-detail:empty, #faroe-region-detail:empty, #france-region-detail:empty, #hungary-constituency-detail:empty, #iceland-constituency-detail:empty, #israel-region-detail:empty, #italy-constituency-detail:empty, #japan-constituency-detail:empty, #kazakhstan-region-detail:empty, #latvia-constituency-detail:empty, #malta-district-detail:empty, #mongolia-constituency-detail:empty, #morocco-region-detail:empty, #nepal-constituency-detail:empty, #poland-constituency-detail:empty, #russia-region-detail:empty, #scotland-constituency-detail:empty, #senedd-constituency-detail:empty, #serbia-region-detail:empty, #gambia-region-detail:empty, #slovakia-constituency-detail:empty, #slovenia-constituency-detail:empty, #spain-province-detail:empty, #angola-province-detail:empty, #sweden-valkrets-detail:empty, #switzerland-constituency-detail:empty, #thailand-constituency-detail:empty, #colombia-department-detail:empty, #portugal-department-detail:empty, #costarica-department-detail:empty, #uk-constituency-detail:empty, #germany-constituency-detail:empty, #taiwan-county-detail:empty { margin: 0; padding: 0; border: none; }
+#county-detail h4, #peru-department-detail h4, #andorra-constituency-detail h4, #antigua-constituency-detail h4, #australia-region-detail h4, #barbados-constituency-detail h4, #brazil-state-detail h4, #bulgaria-constituency-detail h4, #canada-riding-detail h4, #denmark-district-detail h4, #nz-electorate-detail h4, #elsalvador-department-detail h4, #estonia-constituency-detail h4, #faroe-region-detail h4, #france-region-detail h4, #hungary-constituency-detail h4, #iceland-constituency-detail h4, #israel-region-detail h4, #italy-constituency-detail h4, #japan-constituency-detail h4, #kazakhstan-region-detail h4, #latvia-constituency-detail h4, #malta-district-detail h4, #mongolia-constituency-detail h4, #morocco-region-detail h4, #nepal-constituency-detail h4, #poland-constituency-detail h4, #russia-region-detail h4, #scotland-constituency-detail h4, #senedd-constituency-detail h4, #serbia-region-detail h4, #gambia-region-detail h4, #slovakia-constituency-detail h4, #slovenia-constituency-detail h4, #spain-province-detail h4, #angola-province-detail h4, #sweden-valkrets-detail h4, #switzerland-constituency-detail h4, #thailand-constituency-detail h4, #colombia-department-detail h4, #portugal-department-detail h4, #costarica-department-detail h4, #uk-constituency-detail h4, #germany-constituency-detail h4, #taiwan-county-detail h4 { margin-bottom: 0.4rem; }
 #county-detail .candidate-row:last-of-type,
-#peru-department-detail .candidate-row:last-of-type, #algeria-wilaya-detail .candidate-row:last-of-type, #andorra-constituency-detail .candidate-row:last-of-type, #antigua-constituency-detail .candidate-row:last-of-type, #australia-region-detail .candidate-row:last-of-type, #barbados-constituency-detail .candidate-row:last-of-type, #brazil-state-detail .candidate-row:last-of-type, #bulgaria-constituency-detail .candidate-row:last-of-type, #canada-riding-detail .candidate-row:last-of-type, #denmark-district-detail .candidate-row:last-of-type, #nz-electorate-detail .candidate-row:last-of-type, #elsalvador-department-detail .candidate-row:last-of-type, #estonia-constituency-detail .candidate-row:last-of-type, #faroe-region-detail .candidate-row:last-of-type, #france-region-detail .candidate-row:last-of-type, #hungary-constituency-detail .candidate-row:last-of-type, #iceland-constituency-detail .candidate-row:last-of-type, #israel-region-detail .candidate-row:last-of-type, #italy-constituency-detail .candidate-row:last-of-type, #japan-constituency-detail .candidate-row:last-of-type, #kazakhstan-region-detail .candidate-row:last-of-type, #latvia-constituency-detail .candidate-row:last-of-type, #malta-district-detail .candidate-row:last-of-type, #mongolia-constituency-detail .candidate-row:last-of-type, #morocco-region-detail .candidate-row:last-of-type, #nepal-constituency-detail .candidate-row:last-of-type, #poland-constituency-detail .candidate-row:last-of-type, #russia-region-detail .candidate-row:last-of-type, #scotland-constituency-detail .candidate-row:last-of-type, #senedd-constituency-detail .candidate-row:last-of-type, #serbia-region-detail .candidate-row:last-of-type, #gambia-region-detail .candidate-row:last-of-type, #slovakia-constituency-detail .candidate-row:last-of-type, #slovenia-constituency-detail .candidate-row:last-of-type, #spain-province-detail .candidate-row:last-of-type, #angola-province-detail .candidate-row:last-of-type, #sweden-valkrets-detail .candidate-row:last-of-type, #switzerland-constituency-detail .candidate-row:last-of-type, #thailand-constituency-detail .candidate-row:last-of-type, #colombia-department-detail .candidate-row:last-of-type,
+#peru-department-detail .candidate-row:last-of-type, #andorra-constituency-detail .candidate-row:last-of-type, #antigua-constituency-detail .candidate-row:last-of-type, #australia-region-detail .candidate-row:last-of-type, #barbados-constituency-detail .candidate-row:last-of-type, #brazil-state-detail .candidate-row:last-of-type, #bulgaria-constituency-detail .candidate-row:last-of-type, #canada-riding-detail .candidate-row:last-of-type, #denmark-district-detail .candidate-row:last-of-type, #nz-electorate-detail .candidate-row:last-of-type, #elsalvador-department-detail .candidate-row:last-of-type, #estonia-constituency-detail .candidate-row:last-of-type, #faroe-region-detail .candidate-row:last-of-type, #france-region-detail .candidate-row:last-of-type, #hungary-constituency-detail .candidate-row:last-of-type, #iceland-constituency-detail .candidate-row:last-of-type, #israel-region-detail .candidate-row:last-of-type, #italy-constituency-detail .candidate-row:last-of-type, #japan-constituency-detail .candidate-row:last-of-type, #kazakhstan-region-detail .candidate-row:last-of-type, #latvia-constituency-detail .candidate-row:last-of-type, #malta-district-detail .candidate-row:last-of-type, #mongolia-constituency-detail .candidate-row:last-of-type, #morocco-region-detail .candidate-row:last-of-type, #nepal-constituency-detail .candidate-row:last-of-type, #poland-constituency-detail .candidate-row:last-of-type, #russia-region-detail .candidate-row:last-of-type, #scotland-constituency-detail .candidate-row:last-of-type, #senedd-constituency-detail .candidate-row:last-of-type, #serbia-region-detail .candidate-row:last-of-type, #gambia-region-detail .candidate-row:last-of-type, #slovakia-constituency-detail .candidate-row:last-of-type, #slovenia-constituency-detail .candidate-row:last-of-type, #spain-province-detail .candidate-row:last-of-type, #angola-province-detail .candidate-row:last-of-type, #sweden-valkrets-detail .candidate-row:last-of-type, #switzerland-constituency-detail .candidate-row:last-of-type, #thailand-constituency-detail .candidate-row:last-of-type, #colombia-department-detail .candidate-row:last-of-type,
 #portugal-department-detail .candidate-row:last-of-type,
 #costarica-department-detail .candidate-row:last-of-type,
 #germany-constituency-detail .candidate-row:last-of-type, #taiwan-county-detail .candidate-row:last-of-type { border-bottom: none; }
@@ -4697,7 +4625,8 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
   overscroll-behavior: contain;
   scrollbar-width: thin;
 }
-#margin-legend-panel .margin-legend-body.two-sided {
+/* :not(.collapsed): this rule outranks the one that hides a collapsed key, so without it Hide did nothing on a two-sided key. */
+#margin-legend-panel:not(.collapsed) .margin-legend-body.two-sided {
   display: grid;
   grid-template-columns: 1fr 1fr;
   column-gap: 0.6rem;

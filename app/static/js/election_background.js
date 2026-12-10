@@ -15,7 +15,6 @@
 
   // activeCountryMap -> the note of the election on screen. null: no election to describe.
   const COUNTRY_BACKGROUNDS = {
-    algeria: () => "DZA-2026",
     andorra: () => "AND-next",
     angola: () => "AGO-2027",
     antigua: () => "ATG-2026",

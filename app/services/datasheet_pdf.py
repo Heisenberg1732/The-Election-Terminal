@@ -379,7 +379,7 @@ def make_table(headers: list[str], rows: list[list]) -> LongTable:
 # a file that carries its own source fields has those appended automatically.
 COUNTRY_OF = [
     ("alberta_", "Canada"), ("bc_", "Canada"), ("quebec_", "Canada"),
-    ("algeria_", "Algeria"), ("angola_", "Angola"), ("antigua_", "Antigua and Barbuda"), ("australia_", "Australia"), ("barbados_", "Barbados"),
+    ("angola_", "Angola"), ("antigua_", "Antigua and Barbuda"), ("australia_", "Australia"), ("barbados_", "Barbados"),
     ("brazil_", "Brazil"), ("denmark_", "Denmark"), ("faroe_", "Denmark — Faroe Islands"), ("greenland_", "Denmark — Greenland"), ("germany_", "Germany"),
     ("hungary_", "Hungary"), ("iceland_", "Iceland"), ("israel_", "Israel"), ("japan_", "Japan"), ("kazakhstan_", "Kazakhstan"),
     ("malta_", "Malta"), ("morocco_", "Morocco"), ("nepal_", "Nepal"), ("nz_", "New Zealand"), ("russia_", "Russia"),

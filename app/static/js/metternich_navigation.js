@@ -10,7 +10,7 @@
     PRT: enterPortugalFromWorld, BRB: enterBarbadosFromWorld, CRI: enterCostaRicaFromWorld,
     NPL: enterNepalFromWorld, DEU: enterGermanyFromWorld,
     SWE: enterSwedenFromWorld, RUS: enterRussiaFromWorld, MAR: enterMoroccoFromWorld,
-    DZA: enterAlgeriaFromWorld, ATG: enterAntiguaFromWorld, KAZ: enterKazakhstanFromWorld,
+    ATG: enterAntiguaFromWorld, KAZ: enterKazakhstanFromWorld,
     ISR: enterIsraelFromWorld, NZL: enterNzFromWorld, ESP: enterSpainFromWorld,
     CAN: enterCanadaFromWorld, SRB: enterSerbiaFromWorld, GMB: enterGambiaFromWorld, AGO: enterAngolaFromWorld, AUS: enterAustraliaFromWorld,
     FRA: enterFranceFromWorld, ITA: enterItalyFromWorld, POL: enterPolandFromWorld,

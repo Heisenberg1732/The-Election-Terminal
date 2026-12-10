@@ -59,7 +59,6 @@
     })),
     russia: () => [...fromList(partiesOf(russiaResults && russiaResults.federalDistrict), "party"), ...fromList(russiaResults ? russiaResults.nationalSummary || [] : [], "party")],
     morocco: () => fromList(partiesOf(moroccoResults), "name"),
-    algeria: () => fromList(partiesOf(algeriaResults), "name"),
     antigua: () => fromList(partiesOf(antiguaResults), "name"),
     kazakhstan: () => fromList(partiesOf(kazakhstanResults), "name"),
     latvia: () => fromList(partiesOf(latviaResults), "name"),
@@ -234,7 +233,7 @@
   // Widgets that are placed clear of the map and of this key (see placeWidgetClearOfCountry in map_app.js) are placed again once the
   // key has appeared or changed size, so they never sit under it.
   function replaceWidgets(country) {
-    const place = { russia: "placeRussiaSeatsPanel", denmark: "placeDenmarkOverseasPanel", algeria: "placeAlgeriaDiasporaPanel" }[country];
+    const place = { russia: "placeRussiaSeatsPanel", denmark: "placeDenmarkOverseasPanel" }[country];
     if (place && typeof window[place] === "function") window[place]();
   }
 
@@ -312,7 +311,7 @@
     });
     if (hasUpcoming) rows.push(rowHtml(STATUS_COLORS.UPCOMING, "Election not held yet / no results"));
     if (hasTied) rows.push(rowHtml(TIED_GREY, "Tied for most seats"));
-    if (hasNone) rows.push(rowHtml(NO_RESULT_COLOR, ["algeria", "nepal"].includes(activeCountryMap) ? "Party vote totals unavailable" : "No result available"));
+    if (hasNone) rows.push(rowHtml(NO_RESULT_COLOR, activeCountryMap === "nepal" ? "Party vote totals unavailable" : "No result available"));
     if (!rows.length) return panel.classList.add("hidden");
     // Russia: the annexed Ukrainian regions are drawn with a dashed border (disputed territory).
     if (country === "russia" && [...document.querySelectorAll(".russia-annexed-path")].some((p) => p.getClientRects().length)) {

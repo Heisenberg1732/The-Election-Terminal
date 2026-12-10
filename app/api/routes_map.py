@@ -5157,6 +5157,7 @@ def race_results(fips: str, race_id: int, db: Session = Depends(get_db)):
             "description": race.office.description,
             "official_text": race.office.official_text,
             "ballot_summary": _ballot_summary_for(race),
+            "pass_rule": _pass_rule_for(race),
             "is_modeled_scenario": False,
         }
 
@@ -5169,6 +5170,7 @@ def race_results(fips: str, race_id: int, db: Session = Depends(get_db)):
         result["description"] = race.office.description
         result["official_text"] = race.office.official_text
         result["ballot_summary"] = _ballot_summary_for(race)
+        result["pass_rule"] = _pass_rule_for(race)
         result.update(_margin_scenario_stats(db, race))
         return result
 
@@ -5190,6 +5192,7 @@ def race_results(fips: str, race_id: int, db: Session = Depends(get_db)):
             result["description"] = race.office.description
             result["official_text"] = race.office.official_text
             result["ballot_summary"] = _ballot_summary_for(race)
+            result["pass_rule"] = _pass_rule_for(race)
             result.update(_margin_scenario_stats(db, race))
         return result
 
@@ -5209,6 +5212,7 @@ def race_results(fips: str, race_id: int, db: Session = Depends(get_db)):
             result["description"] = race.office.description
             result["official_text"] = race.office.official_text
             result["ballot_summary"] = _ballot_summary_for(race)
+            result["pass_rule"] = _pass_rule_for(race)
             result.update(_margin_scenario_stats(db, race))
         return result
 
@@ -5221,6 +5225,12 @@ def _ballot_summary_for(race: Race) -> dict | None:
     if office.type != OfficeType.BALLOT_MEASURE or office.state is None:
         return None
     return ballot_summaries.summary_for(office.state.abbr, office.district, race.election_date)
+
+
+def _pass_rule_for(race: Race) -> str | None:
+    """"60% rule" for a ballot measure that needs more than a simple majority to pass, from its reviewed passage rule; None for every other race."""
+    from app.services import ballot_measure_calls
+    return ballot_measure_calls.pass_rule_label(ballot_measure_calls.policy(race))
 
 
 def _ballot_preview(db: Session, race: Race, polls_closed: bool = False) -> dict:

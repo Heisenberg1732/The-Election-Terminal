@@ -58,7 +58,6 @@
     sweden: [["Sweden", "Europe/Stockholm"]],
     russia: [["Kaliningrad", "Europe/Kaliningrad"], ["Moscow", "Europe/Moscow"], ["Samara", "Europe/Samara"], ["Yekaterinburg", "Asia/Yekaterinburg"], ["Omsk", "Asia/Omsk"], ["Krasnoyarsk", "Asia/Krasnoyarsk"], ["Irkutsk", "Asia/Irkutsk"], ["Yakutsk", "Asia/Yakutsk"], ["Vladivostok", "Asia/Vladivostok"], ["Magadan", "Asia/Magadan"], ["Kamchatka", "Asia/Kamchatka"]],
     morocco: [["Morocco", "Africa/Casablanca"]],
-    algeria: [["Algeria", "Africa/Algiers"]],
     antigua: [["Antigua and Barbuda", "America/Antigua"]],
     kazakhstan: [["Kazakhstan", "Asia/Almaty"]],
     israel: [["Israel", "Asia/Jerusalem"]],

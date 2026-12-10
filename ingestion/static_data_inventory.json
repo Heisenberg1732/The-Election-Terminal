@@ -20,6 +20,15 @@
    "is_license_or_source_note": false
   },
   {
+   "path": ".sweden_precinct_results.json.nfzmxefy.tmp",
+   "bytes": 1139320,
+   "sha256": "6b4b4b0f2f157c14ddaba68f91e624fbef01665580bbc70a7913dc9eeb5e5dc7",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "alberta_referendum.json",
    "bytes": 108375,
    "sha256": "949225b33a045d2a8635bbcd6592f9ed2918090c33ce8db38be44e09ac264ec4",
@@ -54,53 +63,6 @@
    "likely_builders": [
     "ingestion/build_alberta_boundaries.py",
     "ingestion/build_canada_2027.py"
-   ],
-   "is_license_or_source_note": false
-  },
-  {
-   "path": "algeria_country.geojson",
-   "bytes": 48762,
-   "sha256": "76a80c2fab45d07161cef62dc1a786ec31d0160853a7a62d620128b86d1af09f",
-   "template_version_listed": true,
-   "mentioned_by": [
-    "ingestion/build_algeria_election_results.py",
-    "app/templates/map.html",
-    "app/static/js/map_app.js"
-   ],
-   "likely_builders": [
-    "ingestion/build_algeria_election_results.py"
-   ],
-   "is_license_or_source_note": false
-  },
-  {
-   "path": "algeria_election_results.json",
-   "bytes": 78408,
-   "sha256": "0e311543291f0bdf60a8a7bb524766d302cc14b35e39a245026572a73ccf8eeb",
-   "template_version_listed": true,
-   "mentioned_by": [
-    "ingestion/build_algeria_election_results.py",
-    "app/services/election_calendar_service.py",
-    "app/templates/map.html",
-    "app/static/js/map_app.js"
-   ],
-   "likely_builders": [
-    "ingestion/build_algeria_election_results.py",
-    "app/services/election_calendar_service.py"
-   ],
-   "is_license_or_source_note": false
-  },
-  {
-   "path": "algeria_wilayas.geojson",
-   "bytes": 215486,
-   "sha256": "921e52c3241115ae2036d4b200eb27d13410ae3624740834ee5fa517d25964b4",
-   "template_version_listed": true,
-   "mentioned_by": [
-    "ingestion/build_algeria_election_results.py",
-    "app/templates/map.html",
-    "app/static/js/map_app.js"
-   ],
-   "likely_builders": [
-    "ingestion/build_algeria_election_results.py"
    ],
    "is_license_or_source_note": false
   },
@@ -245,6 +207,38 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "australia_nsw_districts.geojson",
+   "bytes": 323395,
+   "sha256": "c54a0e9f37f6431ed5f946e1200f99e94494f090fa774b805b9d67ebce7d3fc1",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_nsw_2027.py",
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_nsw_2027.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "australia_nsw_election_results.json",
+   "bytes": 5716,
+   "sha256": "3c0839c268becafeee57711a3440081589e097f766b5ec3394c08b7cce4517b9",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_nsw_2027.py",
+    "app/services/datasheet_pdf.py",
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_nsw_2027.py",
+    "app/services/datasheet_pdf.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "australia_polls.json",
    "bytes": 25450,
    "sha256": "e315462f460a494987414f48bed74e2a884b18820ab4c7831daaf8671e37c1b0",
@@ -333,8 +327,8 @@
   },
   {
    "path": "australia_vic_election_results.json",
-   "bytes": 453400,
-   "sha256": "b7478dd1c7c1d21e76e3dd4fe8fc3a762eacad5ccd6a5d2f32b46f80af5f9527",
+   "bytes": 429992,
+   "sha256": "e6e7c63e9af93c672f510e90c31c0e778c6694178446c956599802b8b59d5518",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_australia_state_districts.py",
@@ -608,7 +602,7 @@
   {
    "path": "bulgaria_president_results.json",
    "bytes": 711384,
-   "sha256": "887857e4a9b4d26c65adc24c84e377422b2fcef31e8d90889dba59d015a043d7",
+   "sha256": "86a7b5320a6b4a82b00dc9da68bc9b3a88b40a9dbd8e6072b9097313f1e828de",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_bulgaria_president_results.py",
@@ -695,15 +689,30 @@
    "is_license_or_source_note": false
   },
   {
-   "path": "com_argentina_president_candidates.json",
-   "bytes": 2030,
-   "sha256": "ab420218246bb6b77c3d6b16ef331a654332a1cb72bc23f11c2b665dc4d9df93",
+   "path": "com_argentina_polls.json",
+   "bytes": 10176,
+   "sha256": "540690535990df40125bda936a46b33ef42e96d78f7b365b4a9024f764a608f5",
    "template_version_listed": false,
    "mentioned_by": [
-    "ingestion/build_presidential_candidates.py"
+    "ingestion/pollster_label_inventory.py"
    ],
    "likely_builders": [
-    "ingestion/build_presidential_candidates.py"
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "com_argentina_president_candidates.json",
+   "bytes": 2921,
+   "sha256": "db63d93ee2b7ce9205bc00a5cd30b1f604cac8136a9e3c4ddd767bfcd1b5dc5f",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/build_presidential_candidates.py",
+    "app/services/declared_candidates_world.py"
+   ],
+   "likely_builders": [
+    "ingestion/build_presidential_candidates.py",
+    "app/services/declared_candidates_world.py"
    ],
    "is_license_or_source_note": false
   },
@@ -717,15 +726,30 @@
    "is_license_or_source_note": false
   },
   {
-   "path": "com_guatemala_president_candidates.json",
-   "bytes": 3481,
-   "sha256": "7f2df285f67e070ca9044bebff6ab6ca36236dfb1329f7ea4157447dffefb1f6",
+   "path": "com_guatemala_polls.json",
+   "bytes": 4062,
+   "sha256": "1a5e92dcdbf664cedcd23653b8aa6f7fea74a43283e49385276036ec9bae0018",
    "template_version_listed": false,
    "mentioned_by": [
-    "ingestion/build_presidential_candidates.py"
+    "ingestion/pollster_label_inventory.py"
    ],
    "likely_builders": [
-    "ingestion/build_presidential_candidates.py"
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "com_guatemala_president_candidates.json",
+   "bytes": 118,
+   "sha256": "7cac0bf7b431ee1fd6980c84f4894631e31a58b2e431f72ad7a42ee2f2f282f4",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/build_presidential_candidates.py",
+    "app/services/declared_candidates_world.py"
+   ],
+   "likely_builders": [
+    "ingestion/build_presidential_candidates.py",
+    "app/services/declared_candidates_world.py"
    ],
    "is_license_or_source_note": false
   },
@@ -739,6 +763,32 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "com_kenya_polls.json",
+   "bytes": 3066,
+   "sha256": "9850d1f6fccdd634113b9a6aa84ae6283d5267d1519c89343259cbaaad8a8414",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "likely_builders": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "com_kenya_president_candidates.json",
+   "bytes": 114,
+   "sha256": "f47136fe2b5d2dca27ac25066caf1cc284c1cfe960f8f0a832d04835c473df42",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "app/services/declared_candidates_world.py"
+   ],
+   "likely_builders": [
+    "app/services/declared_candidates_world.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "com_kenya_units.geojson",
    "bytes": 163545,
    "sha256": "6b050212e9511f49a0a87b868a4e2acc339994908d069cebad4521b64de2d775",
@@ -748,12 +798,51 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "com_libya_president_candidates.json",
+   "bytes": 119,
+   "sha256": "a97c2e7b90f33e07cc99924295cd83fdccfe01e9c4fe323414384211fce64980",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "app/services/declared_candidates_world.py"
+   ],
+   "likely_builders": [
+    "app/services/declared_candidates_world.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "com_libya_units.geojson",
    "bytes": 28318,
    "sha256": "3de37397bbc270277b614ccaa8fe854b55304aa0e83bc1aaab4744ff291cdf36",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "com_palestine_polls.json",
+   "bytes": 903,
+   "sha256": "f3d4112bc30d57bec8cded2218b94eb6670b25d32af19fedc2d717f134400d7f",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "likely_builders": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "com_palestine_president_candidates.json",
+   "bytes": 124,
+   "sha256": "b95fc1e283b56e13adad1e8d2d61c1352e7728a55373c3e35df3be454e074233",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "app/services/declared_candidates_world.py"
+   ],
+   "likely_builders": [
+    "app/services/declared_candidates_world.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -771,8 +860,8 @@
   },
   {
    "path": "combined_manifest.json",
-   "bytes": 7204,
-   "sha256": "09b08fb2d67f9f2c1433803891e783f7472238453f5f898f43ea04e15d73dab2",
+   "bytes": 7261,
+   "sha256": "48490a42d6759098a796fa15577f628e86145f967985fdc3a9a90f25e49982dd",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_combined_manifest.py",
@@ -914,8 +1003,8 @@
   },
   {
    "path": "early_vote.json",
-   "bytes": 594381,
-   "sha256": "846ada1737fdfb41f9dc3893d8e7326e9e2e7dc1a412e09be7642df7287fd4bc",
+   "bytes": 596496,
+   "sha256": "65e9183adaa82e541aeb374bcca8bb04ba22f0ee206c3b192e91a3bbcf1101ba",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_early_vote.py",
@@ -947,7 +1036,7 @@
   {
    "path": "early_vote_county_parties.json",
    "bytes": 38712,
-   "sha256": "2084e7049ceebcdd22c9d606900f9deced1d16afd67c6a5c341baf3b46e846e6",
+   "sha256": "c527b162d71c7f49cdbb0308451b94da13d16ff843dc38992dcf00e7a77f2bda",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_county_early_vote_parties.py",
@@ -998,7 +1087,7 @@
   {
    "path": "early_vote_official_nc.json",
    "bytes": 26588,
-   "sha256": "a2e137868da7a13cc64498a5235e053d4894981d2dc5d4957c4ec2d8784a78de",
+   "sha256": "721563a437ccb5dd05c23e9940af104772cd765ce3be08cf1710e8c18f3dd8d9",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/official_nc_early_vote.py",
@@ -1015,7 +1104,7 @@
   {
    "path": "early_vote_pdi.json",
    "bytes": 5549,
-   "sha256": "4eab86cf0e9052283c9f7f0cc0dc1a06d8bc2dc780c748860fa040195e2a8b87",
+   "sha256": "22c043302f824152be5a269075d4e0dbbf54f2a4839d5bf8989901c7d393a69f",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_pdi_early_vote.py",
@@ -1032,7 +1121,7 @@
   {
    "path": "early_vote_texas_history.json",
    "bytes": 3757,
-   "sha256": "8b42e211668e43189c9b934072c6747b00198e10e6046812da2b2a9d40726277",
+   "sha256": "0b9d8690c9c52c4fd9b23235b4f195b2906a9a8479bb4a1c7ce67e32d27aad93",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_texas_full_primary_history.py",
@@ -1048,8 +1137,8 @@
   },
   {
    "path": "election_backgrounds.json",
-   "bytes": 193249,
-   "sha256": "418f41dd587eb67b97f7176bbb263b5977fbb67bfd149dec48c275b964400cce",
+   "bytes": 190690,
+   "sha256": "7f0d1754def98712a3a4b9a44a291d22c4d9b34ba5c9ccae4d94c5168398305a",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_election_backgrounds.py",
@@ -1063,8 +1152,8 @@
   },
   {
    "path": "election_calendar_verified_2026.json",
-   "bytes": 47764,
-   "sha256": "ea27bc3ad333f967c99903196f35d39c4cdac1c99700f0a05a86804e388640bd",
+   "bytes": 52080,
+   "sha256": "fc9c8dd702c161726f05e026d7c04f9e5ffdb089e54d7e9e459f7442037e357f",
    "template_version_listed": false,
    "mentioned_by": [
     "app/services/election_calendar_service.py"
@@ -1091,19 +1180,19 @@
   },
   {
    "path": "elsalvador_candidates.json",
-   "bytes": 1052,
-   "sha256": "42f0dc1b9e1443d3235e835292a436898338b202a7756c978348593a12817f0f",
+   "bytes": 1250,
+   "sha256": "d8143cc7aa742c98410ba898fc6e28fdba36891dda41c00a627769d9fd361939",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_elsalvador_candidates.py",
     "app/api/routes_map.py",
-    "app/services/elsalvador_polls_updater.py",
+    "app/services/declared_candidates_world.py",
     "app/templates/map.html",
     "app/static/js/map_app.js"
    ],
    "likely_builders": [
     "ingestion/build_elsalvador_candidates.py",
-    "app/services/elsalvador_polls_updater.py"
+    "app/services/declared_candidates_world.py"
    ],
    "is_license_or_source_note": false
   },
@@ -1158,8 +1247,8 @@
   },
   {
    "path": "elsalvador_polls.json",
-   "bytes": 4004,
-   "sha256": "d7281e73d7d2bd21d90a0270036d5c3a4313f116d9ac561dd94b2924d3c90d59",
+   "bytes": 4246,
+   "sha256": "2e06c17afabc3098c9c155b7805ce3e1c24c55c399458ec4563659e3c5548b2c",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_elsalvador_polls.py",
@@ -1270,21 +1359,21 @@
   },
   {
    "path": "france_candidates.json",
-   "bytes": 4169,
-   "sha256": "95ac58d26696c6a91f6aa07a40627d2a79d11644a11def0683af7d71402b45c8",
+   "bytes": 4425,
+   "sha256": "5873d36faa63c47d277fd4a3e66af5af6117528767888ba14ad25e1697abee08",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_france_candidates.py",
     "ingestion/build_france_polls.py",
     "app/api/routes_map.py",
-    "app/services/france_polls_updater.py",
+    "app/services/declared_candidates_world.py",
     "app/services/kalshi_service.py",
     "app/templates/map.html"
    ],
    "likely_builders": [
     "ingestion/build_france_candidates.py",
     "ingestion/build_france_polls.py",
-    "app/services/france_polls_updater.py",
+    "app/services/declared_candidates_world.py",
     "app/services/kalshi_service.py"
    ],
    "is_license_or_source_note": false
@@ -1321,8 +1410,8 @@
   },
   {
    "path": "france_polls.json",
-   "bytes": 154074,
-   "sha256": "e9e93544d13104a843eb9dceb5d3e119b976cfad35514b60f7185f93261abd0d",
+   "bytes": 155696,
+   "sha256": "981dade88dd42bc92a6e4ba05749afd7047b51e22aeef0d676372058923af87a",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_france_polls.py",
@@ -1346,13 +1435,9 @@
    "sha256": "452700d9472d1087fb43e1148e20c6e62272c2ff1529ad016358e4b6677371a7",
    "template_version_listed": true,
    "mentioned_by": [
-    "ingestion/build_algeria_election_results.py",
-    "app/templates/map.html",
-    "app/static/js/map_app.js"
+    "app/templates/map.html"
    ],
-   "likely_builders": [
-    "ingestion/build_algeria_election_results.py"
-   ],
+   "likely_builders": [],
    "is_license_or_source_note": false
   },
   {
@@ -1454,6 +1539,18 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "germany_bremen_constituencies.geojson",
+   "bytes": 5540,
+   "sha256": "f798f53cdf19a0cd6dcefc59dd7ab9aec9856b7e76f32dbaa2a4b3eaae4560ff",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "germany_mecklenburg_vorpommern_constituencies.geojson",
    "bytes": 1011064,
    "sha256": "dfd0b6f6266e3dd0399a5ced5f4d142a80205208eae6e445f17ed6ab0f371b4b",
@@ -1469,6 +1566,30 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "germany_niedersachsen_constituencies.geojson",
+   "bytes": 617623,
+   "sha256": "ba072b3db6d2d254a7b35cfe74fd26b7bf49214af27bd1819fa48db166e809aa",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "germany_nordrhein_westfalen_constituencies.geojson",
+   "bytes": 663539,
+   "sha256": "6bc7c86f9f6b260a1460d5063c019c334917f3ce007ce22d45c63649e7c5cce8",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "germany_rheinland_pfalz_constituencies.geojson",
    "bytes": 874627,
    "sha256": "bcceb54f22eeb9d5ace014ece8f293d9947c1f7a524cf86bf08195cbb28411c4",
@@ -1480,6 +1601,40 @@
    ],
    "likely_builders": [
     "ingestion/scrape_germany_landtag_results.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "germany_saarland_constituencies.geojson",
+   "bytes": 13752,
+   "sha256": "e170db9213f3cf571da04832bf9bc4f1a181e01efe2643bf9cc321f86dcff006",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_saarland_results.py",
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_saarland_results.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "germany_saarland_results.json",
+   "bytes": 250,
+   "sha256": "886b87ec61ca0bb54b533932041a6aa1b199a9dd0953d9968cc4666056c88eb5",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "ingestion/build_saarland_results.py",
+    "app/services/datasheet_pdf.py",
+    "app/services/saarland_results_updater.py",
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [
+    "ingestion/build_saarland_results.py",
+    "app/services/datasheet_pdf.py",
+    "app/services/saarland_results_updater.py"
    ],
    "is_license_or_source_note": false
   },
@@ -1499,17 +1654,33 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "germany_schleswig_holstein_constituencies.geojson",
+   "bytes": 250098,
+   "sha256": "266a20679492c5524540f7015e7ba89bfdc0c31e9ce95f5aed13d8fdd0f5eb5a",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "germany_states.geojson",
    "bytes": 60427,
    "sha256": "810d2d65e57dedba837474bd20ee65ba724f4fa0263ad0ee66555fdf60e0d6e9",
    "template_version_listed": true,
    "mentioned_by": [
+    "ingestion/build_germany_2027.py",
     "ingestion/scrape_germany_landtag_results.py",
+    "app/services/german_state_elections.py",
     "app/templates/map.html",
     "app/static/js/map_app.js"
    ],
    "likely_builders": [
-    "ingestion/scrape_germany_landtag_results.py"
+    "ingestion/build_germany_2027.py",
+    "ingestion/scrape_germany_landtag_results.py",
+    "app/services/german_state_elections.py"
    ],
    "is_license_or_source_note": false
   },
@@ -1665,7 +1836,7 @@
   {
    "path": "israel_election_results.json",
    "bytes": 17433,
-   "sha256": "740cebdac2ca0cb1c65883269a00f0c39872226f6b52bbfef12f7a7e9102b61a",
+   "sha256": "6a132831899ae41961d31960cefb9a829cbed0ca980a8611f2d85268f83c089c",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_israel_election_results.py",
@@ -1995,12 +2166,47 @@
    "is_license_or_source_note": false
   },
   {
-   "path": "leg_canada_alberta_parties.json",
-   "bytes": 1245,
-   "sha256": "6cecb89954d30daf41f90442c16ab0a2da2ee80d41313dc63564e840f243ed71",
+   "path": "leg_australia_nsw_parties.json",
+   "bytes": 935,
+   "sha256": "8bb38a89ff1982352f957c878695f5f1453c85e763dc80663ac82075f24f864a",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/build_nsw_2027.py"
+   ],
+   "likely_builders": [
+    "ingestion/build_nsw_2027.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_australia_nsw_polls.json",
+   "bytes": 4962,
+   "sha256": "35a0657b5c623b01b68c79a0314f5a9b1de9ab558eb54d18fe8e22bf74922bda",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_canada_alberta_parties.json",
+   "bytes": 1905,
+   "sha256": "ffa77f711e24b2233e4aaf11561258dd8f92e2c66c46b6bdb6a705bb36ae7db2",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_canada_alberta_polls.json",
+   "bytes": 6729,
+   "sha256": "fd07bebb4db53fb9d67b8ccbccbf20c3160b497f0bff933d07e092068b194503",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "likely_builders": [
+    "ingestion/pollster_label_inventory.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -2014,11 +2220,24 @@
   },
   {
    "path": "leg_canada_manitoba_parties.json",
-   "bytes": 1113,
-   "sha256": "7a7b0d65d0e3b220e5f537952f5fa087ee9a2b4895f5975998e909bf97fbe059",
+   "bytes": 1593,
+   "sha256": "1c99c9e470437e76e2c0302f83f2d5f68560b64a49218116e730ed7cf4dca513",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_canada_manitoba_polls.json",
+   "bytes": 1838,
+   "sha256": "71eba80fedc2d9873655ff2d2aeee0395400326b27a4b57f27ac5856636c08fa",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "likely_builders": [
+    "ingestion/pollster_label_inventory.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -2050,11 +2269,24 @@
   },
   {
    "path": "leg_canada_pei_parties.json",
-   "bytes": 1039,
-   "sha256": "4b79ea0271434ca844daeee500176ecc5b7e75e38e3feb7e3e4331ad0aa0fb4b",
+   "bytes": 1347,
+   "sha256": "882f175bb8d644ea55b2514951c985aac961da6acd4ec57893f1cdbbcbee2cd0",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_canada_pei_polls.json",
+   "bytes": 1911,
+   "sha256": "ef36413fdf75fbd1a9b8955795999f6e6d0a1f9860c771d6a9693ff6611b97f8",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "likely_builders": [
+    "ingestion/pollster_label_inventory.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -2068,8 +2300,8 @@
   },
   {
    "path": "leg_fiji_parties.json",
-   "bytes": 1100,
-   "sha256": "b0a1384ac4d61076c78f6a185861e553b2a0916b082191c3221deadb5de656ce",
+   "bytes": 2187,
+   "sha256": "345482d438ea2db1a822c35c70a2f9e62a1e2c9c5b8930730cef32f0f8ca984e",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -2086,8 +2318,8 @@
   },
   {
    "path": "leg_finland_parties.json",
-   "bytes": 2253,
-   "sha256": "f790ef8b01504ea1705344d1675b0ae5c7833c082bdc9dd9016ae075cb628eac",
+   "bytes": 2218,
+   "sha256": "3a4bca76735059a6f0588fdaa171dfd39618b74601d63fad7c82bc86599eb7a1",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -2095,15 +2327,13 @@
   },
   {
    "path": "leg_finland_polls.json",
-   "bytes": 7039,
-   "sha256": "ecbc6dc733f69e57d31eef003a004392e419284326cd0938b673a5b5e2114695",
+   "bytes": 7004,
+   "sha256": "6fc26bf665aa28c0e05fe28ceba011f3dfc3fc75da27278f7bdb26bd87633fb1",
    "template_version_listed": false,
    "mentioned_by": [
-    "ingestion/polling_sources.py",
     "ingestion/pollster_label_inventory.py"
    ],
    "likely_builders": [
-    "ingestion/polling_sources.py",
     "ingestion/pollster_label_inventory.py"
    ],
    "is_license_or_source_note": false
@@ -2122,12 +2352,139 @@
    "is_license_or_source_note": false
   },
   {
-   "path": "leg_greece_parties.json",
-   "bytes": 3292,
-   "sha256": "c5f93d26c4e42d9276b1baa9cb0c5d865d1b92024c422406166a156a2a0cb10f",
+   "path": "leg_germany_bremen_parties.json",
+   "bytes": 1694,
+   "sha256": "2ca537ee0cd6f112010448582647e7d3025a7d87f27ee64126a20779f5712c5c",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_germany_bremen_polls.json",
+   "bytes": 1941,
+   "sha256": "9a4b50934c18161a5eb77c5d9a16b3d5e9514fd68dcd51550e608a40ca00fc06",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "likely_builders": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_germany_niedersachsen_parties.json",
+   "bytes": 1394,
+   "sha256": "11619f095842c2aab75c5c2b043dbd614b54d3b26eca1ac02e81e6ca62bfee93",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_germany_niedersachsen_polls.json",
+   "bytes": 2118,
+   "sha256": "d926e96f7871ac78c322efd70f238cd5e10e1895aeddd6adff10ef436fb54c1c",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "likely_builders": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_germany_nordrhein_westfalen_parties.json",
+   "bytes": 1681,
+   "sha256": "bb9ae327758dd3ba746b30cad704bdf3038f998c5152ad0cedca22488d32b9ad",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_germany_nordrhein_westfalen_polls.json",
+   "bytes": 2982,
+   "sha256": "71d8d28f1ef3b16d0083e6984a1cdef0a55c5327e0475e3f36feeee6be116455",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "likely_builders": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_germany_saarland_parties.json",
+   "bytes": 1464,
+   "sha256": "ab8ad3868506e9bdb5947b06e9ff46f2c2d2acf9848233556f0193d40562a7e3",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/build_saarland_results.py"
+   ],
+   "likely_builders": [
+    "ingestion/build_saarland_results.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_germany_saarland_polls.json",
+   "bytes": 1490,
+   "sha256": "25aa60bfbda7d687d3a39554fec8b47b79534cd72937cc1b0726a9b7bb88ac0e",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "likely_builders": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_germany_schleswig_holstein_parties.json",
+   "bytes": 1748,
+   "sha256": "d0c86a2283e7f7a375daf3de8ff0df42582dff2fd8d63f664a41f15aed9e5668",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_germany_schleswig_holstein_polls.json",
+   "bytes": 2118,
+   "sha256": "5d6aefb607bd2063f2618ef2182c8f2d06a6d95681a46e3d50f7ab3232b1c89f",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "likely_builders": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_greece_parties.json",
+   "bytes": 3947,
+   "sha256": "b8bd7ec2e35fab7b1e4a25279b128aa4b2446e2f4f26140a35942b59e6b4d6f9",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_greece_polls.json",
+   "bytes": 39376,
+   "sha256": "313a49442cb930638a430b8d4cba8862eafeb771d34be5b2d83a0ce3f20da04f",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "likely_builders": [
+    "ingestion/pollster_label_inventory.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -2142,7 +2499,7 @@
   {
    "path": "leg_lesotho_parties.json",
    "bytes": 2819,
-   "sha256": "c29f13728657387710235114f21a52367853025103c35dc36a7d29018ca01f1b",
+   "sha256": "77ae4d6f826ab39971c21ea7bbb7cee76f43212e7384048b7c87dab49071bd5c",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -2168,15 +2525,13 @@
   },
   {
    "path": "leg_mexico_polls.json",
-   "bytes": 6834,
-   "sha256": "1c6a681cefaef98ae8d97ac05f9d274c4899b11c7c9f716bbaf9cd852f0c4a42",
+   "bytes": 7243,
+   "sha256": "e5bd02255c12cc39deee37103a8eb65dc9b40d51985e4788c9c48abdd02a7d6c",
    "template_version_listed": false,
    "mentioned_by": [
-    "ingestion/polling_sources.py",
     "ingestion/pollster_label_inventory.py"
    ],
    "likely_builders": [
-    "ingestion/polling_sources.py",
     "ingestion/pollster_label_inventory.py"
    ],
    "is_license_or_source_note": false
@@ -2192,11 +2547,24 @@
   },
   {
    "path": "leg_montenegro_parties.json",
-   "bytes": 2954,
-   "sha256": "8ba45ecca91d9396cdf31885018dc51e51260e1e9d041f3b387362a0b6bae680",
+   "bytes": 3262,
+   "sha256": "fb2fb8d1c01bf1ae65d337124ca7e5b961f12037a0ea43f547ab1392937878b1",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_montenegro_polls.json",
+   "bytes": 2344,
+   "sha256": "667712efbf706933d4099c8134719a7c7d498bdfa418d4120d614455feca9c0f",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "likely_builders": [
+    "ingestion/pollster_label_inventory.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -2210,8 +2578,8 @@
   },
   {
    "path": "leg_png_parties.json",
-   "bytes": 5018,
-   "sha256": "62dd3d2c48eab5c0f2842ce2c5b0836922ccd9112657efbbec1e8a9fda25bd63",
+   "bytes": 4976,
+   "sha256": "3dd4eb93a96e8daa4581b489c13799642dd7cdca8d88318c93bf57853781f7e6",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -2221,6 +2589,33 @@
    "path": "leg_png_units.geojson",
    "bytes": 140062,
    "sha256": "b8afb2196e03eb1e9916c3aa5f44738af079562e65b1befa9aebe6e2cc4bfcb1",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_south_korea_parties.json",
+   "bytes": 1562,
+   "sha256": "7c91c1e12066c0cac623b6b3ddd477bcb55239cd9017b25512db513438704f44",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_south_korea_polls.json",
+   "bytes": 1122,
+   "sha256": "f665e6773fc37b372a96314785128a8a8155536b69e47f72b3313d540e6294c8",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_south_korea_units.geojson",
+   "bytes": 90541,
+   "sha256": "95b4bd7a164d1159128b97d31fcdc6f95c0227dc14f7c4987aa26301336cedd7",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -2237,14 +2632,27 @@
   },
   {
    "path": "leg_uk_ni_parties.json",
-   "bytes": 2163,
-   "sha256": "cbf3afb810ea01181661a6e7e02836b4cc16b0fd84d22da28ae0d4277b1633e0",
+   "bytes": 2457,
+   "sha256": "d41dbae3fb31f381ddd347db78abb5f63b0821f1a47ba2d1924ad92d56b00158",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_northern_ireland_2027.py"
    ],
    "likely_builders": [
     "ingestion/build_northern_ireland_2027.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "leg_uk_ni_polls.json",
+   "bytes": 4383,
+   "sha256": "de6c0dc059f2487d0dddcabd306e548fb2d9c2ce5d51f3eaac7f9b6451e6e5f2",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/pollster_label_inventory.py"
+   ],
+   "likely_builders": [
+    "ingestion/pollster_label_inventory.py"
    ],
    "is_license_or_source_note": false
   },
@@ -3215,7 +3623,7 @@
     "ingestion/build_legislature_units.py",
     "ingestion/build_presidential_manifest.py",
     "ingestion/build_state_legislative.py",
-    "ingestion/build_state_legislature_balance.py"
+    "ingestion/build_state_legislative_cycles.py"
    ],
    "likely_builders": [
     "ingestion/build_combined_manifest.py",
@@ -3226,9 +3634,37 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "legislative/manifest_2027.json",
+   "bytes": 20194,
+   "sha256": "10944d4224b7d0c22f5ef247602798a3a843e40218855a2fae89d28e9e9bc64d",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/build_state_legislative_cycles.py",
+    "app/api/routes_state_legislative.py"
+   ],
+   "likely_builders": [
+    "ingestion/build_state_legislative_cycles.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "legislative/manifest_2028.json",
+   "bytes": 54479,
+   "sha256": "441c917641a5e31bd772f9a2a2c6a7778fd1cda2a908941e60385a3d4da88f19",
+   "template_version_listed": false,
+   "mentioned_by": [
+    "ingestion/build_state_legislative_cycles.py",
+    "app/api/routes_state_legislative.py"
+   ],
+   "likely_builders": [
+    "ingestion/build_state_legislative_cycles.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "legislative_manifest.json",
-   "bytes": 22845,
-   "sha256": "2f1725df8cf1c9e288488be921096dff9134e4ca7563358bf450c6ff33708eba",
+   "bytes": 21808,
+   "sha256": "2d3d323fcd51682094b4115f4d6a1273a3874ce1e042f97641efe2a672d836f2",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_legislative_manifest.py",
@@ -3311,18 +3747,18 @@
   },
   {
    "path": "mongolia_candidates.json",
-   "bytes": 789,
-   "sha256": "3157939028b065b786b497939290d7d17313a64cb4093baa04598394ea525ee5",
+   "bytes": 1830,
+   "sha256": "8f6a95b27b41cd5ed94aa142905bc58d39720e7ff2ffc96c7fb9bcb4ef0222f3",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_mongolia_candidates.py",
-    "app/services/mongolia_candidates_updater.py",
+    "app/services/declared_candidates_world.py",
     "app/templates/map.html",
     "app/static/js/map_app.js"
    ],
    "likely_builders": [
     "ingestion/build_mongolia_candidates.py",
-    "app/services/mongolia_candidates_updater.py"
+    "app/services/declared_candidates_world.py"
    ],
    "is_license_or_source_note": false
   },
@@ -3394,7 +3830,6 @@
    "sha256": "f98c8542ef263656b8f296490cd7adc7e3d2a6f13f1da8f7bcd4c1eadff441b4",
    "template_version_listed": true,
    "mentioned_by": [
-    "ingestion/build_algeria_election_results.py",
     "ingestion/build_morocco_election_results.py",
     "app/main.py",
     "app/services/morocco_client.py",
@@ -3402,7 +3837,6 @@
     "app/static/js/map_app.js"
    ],
    "likely_builders": [
-    "ingestion/build_algeria_election_results.py",
     "ingestion/build_morocco_election_results.py",
     "app/services/morocco_client.py"
    ],
@@ -12347,7 +12781,7 @@
     "ingestion/build_legislature_units.py",
     "ingestion/build_presidential_manifest.py",
     "ingestion/build_state_legislative.py",
-    "ingestion/build_state_legislature_balance.py"
+    "ingestion/build_state_legislative_cycles.py"
    ],
    "likely_builders": [
     "ingestion/build_combined_manifest.py",
@@ -16147,7 +16581,7 @@
   {
    "path": "nz_live_results.json",
    "bytes": 132636,
-   "sha256": "4ecb738f413d9e5e3025711d451a834db8bfc98754b19f45c7762d72729808f8",
+   "sha256": "d0d53880bf16c73b36045763dccc3211f7fed180695e217ffc19adc97e8f1e70",
    "template_version_listed": false,
    "mentioned_by": [
     "app/api/routes_nz_places.py",
@@ -16224,8 +16658,8 @@
   },
   {
    "path": "poland_polls.json",
-   "bytes": 42127,
-   "sha256": "2c68606cf1a59490b8e2a6551f4e90362deb42cdff8e49654013f83027bf36d4",
+   "bytes": 43076,
+   "sha256": "3d221c0af83509d586b4f1bc5817c76c117579b031f70f29ee641a1fc1065f02",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_poland_polls.py",
@@ -16740,8 +17174,8 @@
   },
   {
    "path": "population/pop_-2_1.json",
-   "bytes": 212,
-   "sha256": "d750111623fafe136e5c26568e21ae9529cad63ef65b33d5849736c017cbffe2",
+   "bytes": 2658,
+   "sha256": "6613ca659e2271805b0134edeed2acb18f61a6ec44f1442fc3885a6941b12cae",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -17289,8 +17723,8 @@
   },
   {
    "path": "population/pop_0_4.json",
-   "bytes": 121987,
-   "sha256": "72b90b4c05984d04896799d652caedb415be0c27f8c2b314a7c229ce5746abcb",
+   "bytes": 122098,
+   "sha256": "0e07b14d06ad1021d13149e5aca65a39112635dcd1d61e2770326618b08f1228",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -17298,8 +17732,8 @@
   },
   {
    "path": "population/pop_0_5.json",
-   "bytes": 5596,
-   "sha256": "f16dc5dcf5ea800c304ff63223fcf73dbb2fbb4c06df854f39be64a22b44905f",
+   "bytes": 14041,
+   "sha256": "bdba55da7ed5ed8621406ee3e1ca67d6a2d5ca545b1177d4618027ea1ea3dac7",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -17631,8 +18065,8 @@
   },
   {
    "path": "population/pop_14_-4.json",
-   "bytes": 6026,
-   "sha256": "ebc1aaea02424f8c4b5b1f6ce09a3483b80024f6a62856d054ec8990271fc9ce",
+   "bytes": 6488,
+   "sha256": "b715ef96be13c5dcf5d6d51f889b8ed8a4c70ff1ec4c2cead294a14223c0002b",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -17703,8 +18137,8 @@
   },
   {
    "path": "population/pop_15_-3.json",
-   "bytes": 1161,
-   "sha256": "a5bd008e96018d539752f48092eef28dbbf2343cd239aa03327bd62a1a4938cf",
+   "bytes": 1329,
+   "sha256": "e44b68dc95168df9de26e847a3a825ff3646a141836b6fc6fdd6fe0feff54b4d",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -17712,8 +18146,8 @@
   },
   {
    "path": "population/pop_15_-4.json",
-   "bytes": 1850,
-   "sha256": "8f98fc47beb9ad14b6144b250c4f29b0dbe1c40a1a1821c4cf23e2450a7f2127",
+   "bytes": 5147,
+   "sha256": "a03bf761edbe29f7c0bf5374201dcbd8a6e0c20b3160f343603cbc8857900bfd",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -17910,8 +18344,8 @@
   },
   {
    "path": "population/pop_1_5.json",
-   "bytes": 217016,
-   "sha256": "63ec267ba1b5cb0810404f14c949aa2ecf236448e69b4fae70df5c49ea4ba80d",
+   "bytes": 218493,
+   "sha256": "496c111b065c69ca5d5b8c15737f8ace4dfb90dac85efffc5c5bd6e53f693920",
    "template_version_listed": false,
    "mentioned_by": [],
    "likely_builders": [],
@@ -18504,8 +18938,8 @@
   },
   {
    "path": "portrait_credits.json",
-   "bytes": 1155553,
-   "sha256": "9fd1ad5f83f0534dbd34f98a166598ed7eb43826c37af01f32014b69ca0f527b",
+   "bytes": 1166754,
+   "sha256": "cd68f4ce853ba0ae42cab01909bebd9ee904e227f0b72aa50dec2f40d38edac4",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/atomic_write.py",
@@ -18537,11 +18971,15 @@
   },
   {
    "path": "pres_burundi_candidates.json",
-   "bytes": 462,
-   "sha256": "2250bfe166afe0633db81a2583c8f5518ec8b0ffadd68b5ce5efdc517832a03a",
+   "bytes": 688,
+   "sha256": "3fbbaf9704e59609b8cc16dd43b2909be0de79553e660fc2390c8d7f9a1a1c9c",
    "template_version_listed": false,
-   "mentioned_by": [],
-   "likely_builders": [],
+   "mentioned_by": [
+    "app/services/declared_candidates_world.py"
+   ],
+   "likely_builders": [
+    "app/services/declared_candidates_world.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -18564,11 +19002,15 @@
   },
   {
    "path": "pres_kyrgyzstan_candidates.json",
-   "bytes": 381,
-   "sha256": "0f5cce173bf07c2438740674ecb3364dbfe05c33eda7d5b076a9605c68911e4c",
+   "bytes": 481,
+   "sha256": "06b9f1ad8a4a90fb32bb4a2577c4dfee9f3f39b2784f615d8971a052f549e414",
    "template_version_listed": false,
-   "mentioned_by": [],
-   "likely_builders": [],
+   "mentioned_by": [
+    "app/services/declared_candidates_world.py"
+   ],
+   "likely_builders": [
+    "app/services/declared_candidates_world.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -18591,11 +19033,15 @@
   },
   {
    "path": "pres_southsudan_candidates.json",
-   "bytes": 1097,
-   "sha256": "7987629fa707220e1ce723b7a4b79080113d2f7f5fe2d70643583274a156bc21",
+   "bytes": 1197,
+   "sha256": "6c3ccc5376927c9ea429abfbb3a6bf6bb36d189edfc5a3dbbbfb0d72a988aeac",
    "template_version_listed": false,
-   "mentioned_by": [],
-   "likely_builders": [],
+   "mentioned_by": [
+    "app/services/declared_candidates_world.py"
+   ],
+   "likely_builders": [
+    "app/services/declared_candidates_world.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -18633,11 +19079,15 @@
   },
   {
    "path": "pres_timor_candidates.json",
-   "bytes": 1707,
-   "sha256": "d8b32540ab38457312a303d6513093ead05703293f224aba97570d2ed41879bf",
+   "bytes": 2129,
+   "sha256": "cb0508536e711c3c821c13cd9fe72c86903cb3957fc811dbef058fb0a5385c5b",
    "template_version_listed": false,
-   "mentioned_by": [],
-   "likely_builders": [],
+   "mentioned_by": [
+    "app/services/declared_candidates_world.py"
+   ],
+   "likely_builders": [
+    "app/services/declared_candidates_world.py"
+   ],
    "is_license_or_source_note": false
   },
   {
@@ -18660,8 +19110,8 @@
   },
   {
    "path": "presidential_manifest.json",
-   "bytes": 8721,
-   "sha256": "a1564aa68644f51e35ca883805c06d390b770aef917d0e69b3f092af27903f50",
+   "bytes": 8762,
+   "sha256": "a73dba1e3e6f2686946774bf9d11cce6e00b203901ee89f2fcdc974d4da02ae8",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_presidential_manifest.py",
@@ -18768,8 +19218,8 @@
   },
   {
    "path": "russia_duma_results.json",
-   "bytes": 368568,
-   "sha256": "817bad4ae35c42cf5f5558e4c489392390fe1ebaece2c729bd91f06e666788d4",
+   "bytes": 367886,
+   "sha256": "85409177b9e0b3ad1521295b0a506e412ae2f6da2df8815dcb8030cfc96c0a9f",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_russia_duma_results.py",
@@ -20036,13 +20486,16 @@
    "sha256": "ed778c73ea51338d6576fb5992b189f2b94d9f3d5e199f46c1af520d6b0b3e6c",
    "template_version_listed": false,
    "mentioned_by": [
-    "ingestion/angola_parties.py",
-    "app/services/roster_policy.py",
-    "app/static/js/angola.js"
+    "ingestion/build_state_legislative_cycles.py",
+    "ingestion/expected_parties_2027.py",
+    "ingestion/niedersachsen_wahlkreise.py",
+    "app/api/routes_state_legislative.py",
+    "app/templates/map.html"
    ],
    "likely_builders": [
-    "ingestion/angola_parties.py",
-    "app/services/roster_policy.py"
+    "ingestion/build_state_legislative_cycles.py",
+    "ingestion/expected_parties_2027.py",
+    "ingestion/niedersachsen_wahlkreise.py"
    ],
    "is_license_or_source_note": false
   },
@@ -20053,14 +20506,15 @@
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_presidential_electoral_votes.py",
+    "ingestion/build_state_legislative_cycles.py",
     "ingestion/build_us_2028.py",
     "ingestion/build_us_balance_2028.py",
     "app/api/routes_map.py",
-    "app/templates/map.html",
-    "app/static/js/map_app.js"
+    "app/api/routes_state_legislative.py"
    ],
    "likely_builders": [
     "ingestion/build_presidential_electoral_votes.py",
+    "ingestion/build_state_legislative_cycles.py",
     "ingestion/build_us_2028.py",
     "ingestion/build_us_balance_2028.py"
    ],
@@ -20480,13 +20934,16 @@
    "sha256": "f7d90044a8999f78325183efb3ae4959eb3a20c6e58681f1576b14218768363d",
    "template_version_listed": false,
    "mentioned_by": [
-    "ingestion/angola_parties.py",
-    "app/services/roster_policy.py",
-    "app/static/js/angola.js"
+    "ingestion/build_state_legislative_cycles.py",
+    "ingestion/expected_parties_2027.py",
+    "ingestion/niedersachsen_wahlkreise.py",
+    "app/api/routes_state_legislative.py",
+    "app/templates/map.html"
    ],
    "likely_builders": [
-    "ingestion/angola_parties.py",
-    "app/services/roster_policy.py"
+    "ingestion/build_state_legislative_cycles.py",
+    "ingestion/expected_parties_2027.py",
+    "ingestion/niedersachsen_wahlkreise.py"
    ],
    "is_license_or_source_note": false
   },
@@ -20587,14 +21044,15 @@
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_presidential_electoral_votes.py",
+    "ingestion/build_state_legislative_cycles.py",
     "ingestion/build_us_2028.py",
     "ingestion/build_us_balance_2028.py",
     "app/api/routes_map.py",
-    "app/templates/map.html",
-    "app/static/js/map_app.js"
+    "app/api/routes_state_legislative.py"
    ],
    "likely_builders": [
     "ingestion/build_presidential_electoral_votes.py",
+    "ingestion/build_state_legislative_cycles.py",
     "ingestion/build_us_2028.py",
     "ingestion/build_us_balance_2028.py"
    ],
@@ -20962,8 +21420,8 @@
   },
   {
    "path": "serbia_presidential_results.json",
-   "bytes": 1811,
-   "sha256": "30f97e119dd121b2e6f9519101f6b9957d41212db6322271153440a9ac23cda0",
+   "bytes": 3174,
+   "sha256": "c7e0b5d768793524bdaff28960067bc6a29ffe92002fcf29f078bbf5dec9f046",
    "template_version_listed": false,
    "mentioned_by": [
     "ingestion/build_serbia_presidential_results.py",
@@ -21035,18 +21493,18 @@
   },
   {
    "path": "slovenia_candidates.json",
-   "bytes": 226,
-   "sha256": "e84000df62cf0df792d1543a41f363eb5e4393480dd9e992bcaa92021076b725",
+   "bytes": 247,
+   "sha256": "31e47c52a13386169ffca4f077d2246248492592244927182533b1c0396633b2",
    "template_version_listed": true,
    "mentioned_by": [
     "ingestion/build_slovenia_candidates.py",
-    "app/services/slovenia_candidates_updater.py",
+    "app/services/declared_candidates_world.py",
     "app/templates/map.html",
     "app/static/js/map_app.js"
    ],
    "likely_builders": [
     "ingestion/build_slovenia_candidates.py",
-    "app/services/slovenia_candidates_updater.py"
+    "app/services/declared_candidates_world.py"
    ],
    "is_license_or_source_note": false
   },
@@ -21733,14 +22191,37 @@
    "sha256": "88f34209f54b975ac1667c8b2909ec5c2ab49f6ea90f5502816b15b4d3c469ff",
    "template_version_listed": true,
    "mentioned_by": [
+    "ingestion/build_state_legislative_cycles.py",
     "ingestion/build_state_legislature_balance.py",
-    "app/api/routes_state_legislative.py",
     "app/templates/map.html",
     "app/static/js/state_legislative.js"
    ],
    "likely_builders": [
+    "ingestion/build_state_legislative_cycles.py",
     "ingestion/build_state_legislature_balance.py"
    ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "state_legislature_balance_2027.json",
+   "bytes": 1886,
+   "sha256": "28ffb3f8879d4d54e5d4d5e8657c8016864fcd0139d383fc0a1c149ea6240512",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "app/templates/map.html"
+   ],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "state_legislature_balance_2028.json",
+   "bytes": 8699,
+   "sha256": "24de25ae9211329c482f2e3f374723cd52310a9ad08cba9a93373fde8f6d93b1",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "app/templates/map.html"
+   ],
+   "likely_builders": [],
    "is_license_or_source_note": false
   },
   {
@@ -21749,12 +22230,32 @@
    "sha256": "0dfb3d365ac9a961feb5d1474fde1adbf319aa652bf55947eeeb08daa8b9a713",
    "template_version_listed": false,
    "mentioned_by": [
+    "ingestion/build_state_legislative_cycles.py",
     "ingestion/build_state_legislature_balance.py",
     "app/api/routes_state_legislative.py"
    ],
    "likely_builders": [
+    "ingestion/build_state_legislative_cycles.py",
     "ingestion/build_state_legislature_balance.py"
    ],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "state_legislature_control_2027.json",
+   "bytes": 9914,
+   "sha256": "0dfb3d365ac9a961feb5d1474fde1adbf319aa652bf55947eeeb08daa8b9a713",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
+   "is_license_or_source_note": false
+  },
+  {
+   "path": "state_legislature_control_2028.json",
+   "bytes": 5256,
+   "sha256": "9cb113016ce69ed706f285ef422187565df497e00a2001c770dbc42e4b8a0f4f",
+   "template_version_listed": false,
+   "mentioned_by": [],
+   "likely_builders": [],
    "is_license_or_source_note": false
   },
   {
@@ -22357,6 +22858,21 @@
    "is_license_or_source_note": false
   },
   {
+   "path": "us_president_2028_candidates.json",
+   "bytes": 784,
+   "sha256": "1c17af508313f9aaea295978ed80546fe2fa913325cf7814af098f973ed03180",
+   "template_version_listed": true,
+   "mentioned_by": [
+    "app/services/declared_candidates_us.py",
+    "app/templates/map.html",
+    "app/static/js/map_app.js"
+   ],
+   "likely_builders": [
+    "app/services/declared_candidates_us.py"
+   ],
+   "is_license_or_source_note": false
+  },
+  {
    "path": "us_senate_2028.json",
    "bytes": 4504,
    "sha256": "2e509063c9585e1411ebfad4803e10c4c18f6aa5935043a2d495f51e7d319eb1",
@@ -22427,13 +22943,10 @@
    "sha256": "9dc028a046a04d90eca5efd90f273ed5d3b03ca1805fc9a91bfdef807c843cf5",
    "template_version_listed": true,
    "mentioned_by": [
-    "ingestion/build_algeria_election_results.py",
     "app/templates/map.html",
     "app/static/js/map_app.js"
    ],
-   "likely_builders": [
-    "ingestion/build_algeria_election_results.py"
-   ],
+   "likely_builders": [],
    "is_license_or_source_note": false
   },
   {
@@ -22473,11 +22986,13 @@
  "no_code_mentions": [
   ".sweden_precinct_results.json.87jkpu1r.tmp",
   ".sweden_precinct_results.json.l7_sya8m.tmp",
+  ".sweden_precinct_results.json.nfzmxefy.tmp",
   "com_argentina_units.geojson",
   "com_guatemala_units.geojson",
   "com_kenya_units.geojson",
   "com_libya_units.geojson",
   "leg_angola_parties.json",
+  "leg_australia_nsw_polls.json",
   "leg_canada_alberta_parties.json",
   "leg_canada_alberta_units.geojson",
   "leg_canada_manitoba_parties.json",
@@ -22489,6 +23004,10 @@
   "leg_fiji_parties.json",
   "leg_fiji_units.geojson",
   "leg_finland_parties.json",
+  "leg_germany_bremen_parties.json",
+  "leg_germany_niedersachsen_parties.json",
+  "leg_germany_nordrhein_westfalen_parties.json",
+  "leg_germany_schleswig_holstein_parties.json",
   "leg_greece_parties.json",
   "leg_greece_units.geojson",
   "leg_lesotho_parties.json",
@@ -22499,6 +23018,9 @@
   "leg_montenegro_units.geojson",
   "leg_png_parties.json",
   "leg_png_units.geojson",
+  "leg_south_korea_parties.json",
+  "leg_south_korea_polls.json",
+  "leg_south_korea_units.geojson",
   "leg_uae_units.geojson",
   "legislative/01_lower.geojson",
   "legislative/01_upper.geojson",
@@ -24254,16 +24776,12 @@
   "population/pop_9_4.json",
   "population/pop_9_5.json",
   "population/pop_9_6.json",
-  "pres_burundi_candidates.json",
   "pres_burundi_cities.json",
   "pres_burundi_units.geojson",
-  "pres_kyrgyzstan_candidates.json",
   "pres_kyrgyzstan_cities.json",
   "pres_kyrgyzstan_units.geojson",
-  "pres_southsudan_candidates.json",
   "pres_southsudan_cities.json",
   "pres_southsudan_units.geojson",
-  "pres_timor_candidates.json",
   "pres_timor_cities.json",
   "pres_timor_units.geojson",
   "russia_subdivisions/10.json",
@@ -24522,6 +25040,8 @@
   "spain_municipalities/50.geojson",
   "spain_municipalities/51.geojson",
   "spain_municipalities/52.geojson",
+  "state_legislature_control_2027.json",
+  "state_legislature_control_2028.json",
   "switzerland_municipalities/CH-AG.geojson",
   "switzerland_municipalities/CH-AI.geojson",
   "switzerland_municipalities/CH-AR.geojson",
@@ -24552,6 +25072,7 @@
  "not_named_literally_by_a_builder": [
   ".sweden_precinct_results.json.87jkpu1r.tmp",
   ".sweden_precinct_results.json.l7_sya8m.tmp",
+  ".sweden_precinct_results.json.nfzmxefy.tmp",
   "barbados_constituencies.geojson",
   "com_argentina_units.geojson",
   "com_guatemala_units.geojson",
@@ -24568,6 +25089,11 @@
   "faroe_national_results.json",
   "faroe_regions.geojson",
   "faroe_results.json",
+  "france_regions.geojson",
+  "germany_bremen_constituencies.geojson",
+  "germany_niedersachsen_constituencies.geojson",
+  "germany_nordrhein_westfalen_constituencies.geojson",
+  "germany_schleswig_holstein_constituencies.geojson",
   "greenland_kommune_results.json",
   "greenland_kommuner.geojson",
   "hungary_constituencies.geojson",
@@ -24582,6 +25108,7 @@
   "japan_pr_blocks.geojson",
   "japan_pr_blocks_overview.geojson",
   "leg_angola_parties.json",
+  "leg_australia_nsw_polls.json",
   "leg_canada_alberta_parties.json",
   "leg_canada_alberta_units.geojson",
   "leg_canada_manitoba_parties.json",
@@ -24593,6 +25120,10 @@
   "leg_fiji_parties.json",
   "leg_fiji_units.geojson",
   "leg_finland_parties.json",
+  "leg_germany_bremen_parties.json",
+  "leg_germany_niedersachsen_parties.json",
+  "leg_germany_nordrhein_westfalen_parties.json",
+  "leg_germany_schleswig_holstein_parties.json",
   "leg_greece_parties.json",
   "leg_greece_units.geojson",
   "leg_lesotho_parties.json",
@@ -24603,6 +25134,9 @@
   "leg_montenegro_units.geojson",
   "leg_png_parties.json",
   "leg_png_units.geojson",
+  "leg_south_korea_parties.json",
+  "leg_south_korea_polls.json",
+  "leg_south_korea_units.geojson",
   "leg_uae_units.geojson",
   "legislative/01_lower.geojson",
   "legislative/01_upper.geojson",
@@ -26363,16 +26897,12 @@
   "population/pop_9_5.json",
   "population/pop_9_6.json",
   "portugal_regions.geojson",
-  "pres_burundi_candidates.json",
   "pres_burundi_cities.json",
   "pres_burundi_units.geojson",
-  "pres_kyrgyzstan_candidates.json",
   "pres_kyrgyzstan_cities.json",
   "pres_kyrgyzstan_units.geojson",
-  "pres_southsudan_candidates.json",
   "pres_southsudan_cities.json",
   "pres_southsudan_units.geojson",
-  "pres_timor_candidates.json",
   "pres_timor_cities.json",
   "pres_timor_units.geojson",
   "russia_subdivisions/10.json",
@@ -26632,6 +27162,10 @@
   "spain_municipalities/50.geojson",
   "spain_municipalities/51.geojson",
   "spain_municipalities/52.geojson",
+  "state_legislature_balance_2027.json",
+  "state_legislature_balance_2028.json",
+  "state_legislature_control_2027.json",
+  "state_legislature_control_2028.json",
   "switzerland_municipalities/CH-AG.geojson",
   "switzerland_municipalities/CH-AI.geojson",
   "switzerland_municipalities/CH-AR.geojson",
@@ -26666,10 +27200,11 @@
   "timezone_lines_russia.geojson",
   "timezone_lines_russia_districts.geojson",
   "uk_constituencies.geojson",
+  "world_countries.geojson",
   "world_lakes.geojson"
  ],
  "totals": {
-  "files": 2315,
-  "bytes": 517732393
+  "files": 2356,
+  "bytes": 520717686
  }
 }

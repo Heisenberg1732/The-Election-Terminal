@@ -57,7 +57,7 @@ def test_verified_world_hours_include_regional_closes_and_victoria():
     events = [{"country": country, "date": day, "closes": []}
               for country, day in [("Bulgaria", "2026-11-01"),
                                    ("New Zealand", "2026-11-07"), ("Spain", "2026-11-29")]]
-    by_country = {e["country"]: e for e in svc._apply_polling_verification(events, [])}
+    by_country = {e["country"]: e for e in svc._apply_polling_verification(events, []) if e["date"].startswith("2026-11")}  # a country can have several elections
     assert by_country["Bulgaria"]["closes"][0]["utc"] == "2026-11-01T18:00:00Z"
     assert by_country["New Zealand"]["closes"][0]["utc"] == "2026-11-07T06:00:00Z"
     assert [c["utc"] for c in by_country["Spain"]["closes"]] == ["2026-11-29T19:00:00Z", "2026-11-29T20:00:00Z"]
@@ -104,6 +104,14 @@ def test_review_covers_all_states_and_dc_and_does_not_hide_local_uncertainty():
     assert all(r["basis"] == "local-examples" and "13" not in r["region"] for r in nh)
     ks = svc._verified_closes("2026-11-03", [r for r in rows if r["stateAbbr"] == "KS"], review["checkedOn"])
     assert all(c["utc"] == "2026-11-04T01:00:00Z" and c["utcEnd"] == "2026-11-04T02:00:00Z" for c in ks)
+
+
+def test_added_elections_carry_a_source_and_invent_no_hours():
+    added = {(e["country"], e["date"]): e for e in svc._apply_polling_verification([], [])}
+    assert added[("Mongolia", "2027-02-25")]["status"] == "scheduled"
+    assert added[("Slovakia", "2027-09-25")]["status"] == "announced"
+    for key in [("Portugal", "2026-01-18"), ("Taiwan", "2026-11-28"), ("Estonia", "2027-03-07"), ("Switzerland", "2027-10-24")]:
+        assert added[key]["sourceUrls"] and added[key]["closes"] == [] and added[key]["flag"]
 
 
 def test_review_does_not_change_2027_events():

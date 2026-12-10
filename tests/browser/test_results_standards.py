@@ -60,7 +60,7 @@ def test_future_lists_show_every_declared_candidate(browser, readonly_server):
         page.close()
 
 
-def test_morocco_borders_vote_shading_seat_inset_and_algeria_unknown_votes(browser, readonly_server):
+def test_morocco_borders_vote_shading_and_seat_inset(browser, readonly_server):
     page = browser.new_page(viewport={'width':1440,'height':1000}, reduced_motion='reduce')
     errors = []
     page.on('pageerror', lambda error: errors.append(str(error)))
@@ -102,14 +102,6 @@ def test_morocco_borders_vote_shading_seat_inset_and_algeria_unknown_votes(brows
         page.evaluate('backToMoroccoRegionMap()')
         page.wait_for_function('moroccoLayer.selectAll("path.morocco-region-path").size()===12')
         assert page.locator('path.morocco-constituency-path').count() == 0
-        page.evaluate('enterAlgeriaFromWorld()')
-        page.locator('#algeria-office-toggle button').first.click()
-        page.wait_for_function('algeriaResults && algeriaLayer.selectAll("path.algeria-wilaya-path").size()>50')
-        expect(page.locator('#algeria-candidate-list > h3')).to_have_text('Nationwide Results')
-        assert page.evaluate('algeriaWilayaColor("DZ-01")===NO_RESULT_COLOR')
-        page.evaluate('enterAlgeriaWilayaDetail("DZ-01")')
-        expect(page.locator('#algeria-wilaya-detail')).to_contain_text('Adrar')
         assert not errors
-        page.screenshot(path=str(out/'algeria_results.png'))
     finally:
         page.close()

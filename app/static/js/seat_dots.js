@@ -124,22 +124,6 @@ const SeatDots = (() => {
         return entry ? { colours: seatColours(Object.entries(entry.seatsByParty || {}).map(([number, seats]) => [colour.get(number), seats]), entry.seats), name: entry.name } : null;
       });
     },
-    algeria() {
-      if (algeriaView !== "wilayas" || !selected("algeria-election-selected") || !algeriaResults) return null;
-      // A province's shape holds its own constituency and those of the newer provinces carved out of it.
-      const units = unitsOn(algeriaLayer.node(), shapes(algeriaLayer.node(), "path.algeria-wilaya-path"), (d) => {
-        const inside = [algeriaConstituencyForWilaya(d.id), ...algeriaNewWilayasWithin(d.id)].filter(Boolean);
-        const parties = inside.flatMap((c) => c.partySeats.map((p) => [p.color, p.seats]));
-        return { colours: seatColours(parties, inside.reduce((total, c) => total + c.seats, 0)), name: d.properties.name };
-      });
-      if (!units.length) return null;
-      document.querySelectorAll("#algeria-overseas-insets .algeria-inset-box").forEach((box) => {
-        const zone = (algeriaResults.diasporaZones || []).find((z) => String(z.id) === box.dataset.zoneId);
-        const root = box.querySelector("svg"), node = root?.querySelector("path");
-        if (zone && node) units.push({ node, root, kind: "box", name: "", colours: seatColours((zone.deputies || []).map((p) => [p.color, 1]), zone.seats) });
-      });
-      return units;
-    },
     morocco() {
       if (!selected("morocco-election-selected") || !moroccoResults) return null;
       if (moroccoView === "regions") {                                  // each region is the constituency of its regional list

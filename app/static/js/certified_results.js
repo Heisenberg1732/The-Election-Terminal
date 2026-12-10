@@ -25,7 +25,6 @@
 
   // activeCountryMap -> the election on screen, "ISO3:date". null: an election with no date yet (give it one here when it has results).
   const COUNTRY_ELECTIONS = {
-    algeria: () => "DZA:2026-07-02",
     andorra: () => null,
     angola: () => (typeof angolaResults !== "undefined" && angolaResults?.electionDate ? `AGO:${angolaResults.electionDate}` : null),
     antigua: () => "ATG:2026-04-30",
