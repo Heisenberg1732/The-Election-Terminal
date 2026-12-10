@@ -4696,6 +4696,13 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
   overscroll-behavior: contain;
   scrollbar-width: thin;
 }
+#margin-legend-panel .margin-legend-body.two-sided {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 0.6rem;
+  max-height: 7.5rem;
+}
+#margin-legend-panel .margin-legend-body.two-sided > .margin-legend-row { grid-column: 1 / -1; }
 #country-key-panel .national-legend-row,
 #margin-legend-panel .margin-legend-row {
   gap: 0.35rem;

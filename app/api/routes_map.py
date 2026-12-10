@@ -5202,7 +5202,7 @@ def _ballot_summary_for(race: Race) -> dict | None:
     office = race.office
     if office.type != OfficeType.BALLOT_MEASURE or office.state is None:
         return None
-    return ballot_summaries.summary_for(office.state.abbr, office.district)
+    return ballot_summaries.summary_for(office.state.abbr, office.district, race.election_date)
 
 
 def _ballot_preview(db: Session, race: Race, polls_closed: bool = False) -> dict:

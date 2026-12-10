@@ -207,6 +207,9 @@ requirements.txt
   race of their own, as in 2026. Then `python -m ingestion.load_races_candidates` on each CSV (**changes the database: run them again on the server**), `python -m ingestion.build_us_statewide --photos`,
   `python -m ingestion.draft_primary_backgrounds --as-of DATE` and `build_election_backgrounds`. `declared_candidates_us` keeps the lieutenant governor, attorney general (2027), secretary of state,
   treasurer and auditor seats current from the same lists (`seat_id`: the other `OTHER_STATEWIDE` offices have no list and are left alone). Judicial and district-elected commissions are not built.
+- **Ballot measures: a number can be used twice in a year** (Alabama and Louisiana in May and November, Kansas August and November, North Dakota June and November). Each vote has its own
+  `Office` row and its summary is keyed `STATE|number|YYYY-MM-DD` in `ingestion/ballot_measure_summaries.json` (`python -m ingestion.fix_ballot_measure_offices --apply` made the split; run it
+  on the server). Before adding or renaming a measure, match it to its vote totals, not to its number alone.
 - **Municipal results from county precinct reports**: `ingestion/county_precinct_reports.json` (one row per county) read by `python -m ingestion.county_precinct_reports [--county FIPS]
   [--apply]`. A report is stored only if its sums hold and its Governor vote agrees with the county result already held; a precinct name the matcher cannot place needs a `precincts` entry
   with its evidence. New York City: `python -m ingestion.municipal_expansion --dataset ny-city`. Loads change the database: **run them again on the server** (or copy the new rows across).

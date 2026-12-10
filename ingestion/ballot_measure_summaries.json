@@ -1,4 +1,9 @@
 {
+ "AK|Ballot Measure 1": {
+  "about": "A citizen initiative to bring back limits on political contributions for state and local elections.",
+  "yes": "One person could give a candidate at most $2,000 in an election cycle ($4,000 to a joint ticket for governor and lieutenant governor) and a party at most $5,000. Groups would have limits too, and the limits would rise with inflation.",
+  "no": "There would be no new contribution limits."
+ },
  "AK|Ballot Measure 2": {
   "about": "A citizen initiative to undo Alaska's 2020 election system. It would end the top-four open primary and ranked-choice general election, and repeal recent campaign finance disclosure laws.",
   "yes": "Alaska goes back to partisan primaries and general elections won by the candidate with the most votes (no ranked-choice counting), and the recent campaign finance disclosure laws are repealed.",
@@ -19,15 +24,25 @@
   "yes": "Two or more neighbouring county school boards could be merged into one consolidated system. The State Board of Education would first have to run and publish an impact study, there would be a procedure for protesting a proposed merger, and the Board would write the rules.",
   "no": "There is no constitutional process for consolidating county school systems."
  },
- "AL|Amendment 1": {
+ "AL|Amendment 1|2026-05-19": {
   "about": "An amendment to Section 16 of Alabama's constitution about when a judge may deny bail.",
   "yes": "Judges could deny bail for additional offenses listed in the amendment, under certain circumstances (the ballot wording names weapon-discharge offenses).",
   "no": "The current list of offenses for which bail can be denied stays the same."
  },
- "AL|Amendment 2": {
+ "AL|Amendment 1|2026-11-03": {
+  "about": "A proposed amendment to Alabama's constitution on a Lieutenant Governor vacancy, legislative pay and legislative travel spending.",
+  "yes": "If the Lieutenant Governor's office becomes vacant in the first two years of a term, an election would be held to fill it. The Legislature could set the pay of the Lieutenant Governor and legislative officers, and legislative travel spending would need a legislative officer's approval.",
+  "no": "The constitution stays as it is, with none of those changes."
+ },
+ "AL|Amendment 2|2026-05-19": {
   "about": "An amendment to Section 160 of Alabama's constitution on the pay of district attorneys.",
   "yes": "A district attorney's compensation could not be reduced during his or her term of office.",
   "no": "Nothing changes; district attorneys' pay has no such constitutional protection."
+ },
+ "AL|Amendment 2|2026-11-03": {
+  "about": "A proposed amendment to Alabama's constitution that sets up a process for merging county school systems.",
+  "yes": "Two or more neighbouring county school boards could be merged into one consolidated system. The State Board of Education would first have to run and publish an impact study, there would be a procedure for protesting a proposed merger, and the Board would write the rules.",
+  "no": "There is no constitutional process for consolidating county school systems."
  },
  "AL|Amendment 3": {
   "about": "An amendment on the school day in Alabama's public K-12 schools: the Pledge of Allegiance and student-led prayer.",
@@ -58,6 +73,26 @@
   "about": "A constitutional amendment on the right to keep and bear arms (Article 2, Section 5).",
   "yes": "The constitution would say Arkansans have the right to keep and bear arms for common defense, lawful hunting and recreation, and any other lawful purpose, including possessing and using ammunition, accessories and firearm components.",
   "no": "Article 2, Section 5 stays as it is."
+ },
+ "AR|Issue 1": {
+  "about": "A constitutional amendment on who may vote.",
+  "yes": "The constitution would say that only U.S. citizens may vote in state and local elections.",
+  "no": "The wording of the constitution on who may vote stays as it is."
+ },
+ "AR|Issue 2": {
+  "about": "A constitutional amendment on the right to keep and bear arms.",
+  "yes": "The right would expressly cover hunting, recreation and any other lawful purpose, include ammunition, accessories and parts, and be described as a fundamental individual right that shall not be infringed.",
+  "no": "The constitution's current wording on the right to bear arms stays."
+ },
+ "AR|Issue 3": {
+  "about": "A constitutional amendment on economic development.",
+  "yes": "The Legislature could create economic development programs, including special districts in cities and counties, and make loans and grants of public money for them.",
+  "no": "The Legislature would not get that new authority."
+ },
+ "AR|Issue 4": {
+  "about": "A bond measure for water projects.",
+  "yes": "The Arkansas Natural Resources Commission could issue up to $500 million in bonds for water, waste disposal, pollution control, drainage, irrigation, flood control and wetlands projects.",
+  "no": "Those bonds would not be authorized."
  },
  "AZ|Proposition (number not yet assigned)": {
   "about": "A measure on drug cartels under Arizona law.",
@@ -99,10 +134,15 @@
   "yes": "Local governments could not impose or raise a tax on grocery sales without voter approval, and any local grocery tax would be capped at 2%.",
   "no": "Local governments keep their current power over grocery taxes."
  },
+ "AZ|Proposition 317": {
+  "about": "A measure on drug cartels under Arizona law.",
+  "yes": "State law would declare drug cartels to be terrorist organizations and direct the Arizona Department of Homeland Security to address cartel-related threats.",
+  "no": "State law would not contain that declaration."
+ },
  "AZ|Proposition 318": {
-  "about": "A measure to designate school athletic teams by biological sex (the ballot text on file is only the title).",
-  "yes": "School athletic teams would be designated by biological sex, per the measure's title.",
-  "no": "School team designations stay as they are."
+  "about": "A measure on restrooms, locker rooms and other private spaces in schools.",
+  "yes": "Schools could not authorize use of restrooms, locker rooms or other private spaces that are not designated for a student's sex as recorded at birth.",
+  "no": "Schools would not be bound by this rule."
  },
  "AZ|Proposition 319": {
   "about": "A measure on speed and red-light cameras (SCR 1004).",
@@ -184,6 +224,41 @@
   "yes": "The recall election process for statewide officers would change.",
   "no": "The current recall process stays."
  },
+ "CO|Amendment 81": {
+  "about": "A constitutional amendment on law enforcement and immigration status.",
+  "yes": "Law enforcement would have to notify the U.S. Department of Homeland Security when a person is charged with a violent crime, or with any crime when they have a prior felony conviction, if officers cannot determine the person is lawfully in the United States.",
+  "no": "No such constitutional requirement would exist."
+ },
+ "CO|Amendment 82": {
+  "about": "A constitutional amendment on natural gas.",
+  "yes": "People would have a constitutional right to buy natural gas for cooking or heating their homes and businesses, and utilities a right to sell it to them.",
+  "no": "No such right would be added to the constitution."
+ },
+ "CO|Amendment 83": {
+  "about": "A constitutional amendment on hunting and fishing.",
+  "yes": "The constitution would create a right to hunt and fish, including by traditional methods, and make hunting and fishing the preferred way to manage wildlife. The state could still regulate them.",
+  "no": "No such right would be added to the constitution."
+ },
+ "CO|Amendment 84": {
+  "about": "A constitutional amendment on mail ballots.",
+  "yes": "Voters returning a ballot by mail would have to give both a signature and an identification number, such as the last four digits of their Social Security number or a driver's license number.",
+  "no": "Mail ballots would not require an identification number."
+ },
+ "CO|Amendment 85": {
+  "about": "A constitutional amendment on how ballot questions are written.",
+  "yes": "Ballot questions would have to be written in plain language at no higher than an eighth-grade reading level, even where a law now requires other wording.",
+  "no": "Current rules for writing ballot questions stay."
+ },
+ "CO|Amendment 86": {
+  "about": "A constitutional amendment on redrawing congressional districts between censuses.",
+  "yes": "A new map drawn mid-decade would need approval from both the independent redistricting commission and the Colorado Supreme Court, and maps drawn to favor one party could not be approved.",
+  "no": "Those approval requirements would not be added."
+ },
+ "CO|Amendment 87": {
+  "about": "A constitutional amendment replacing Colorado's flat income tax.",
+  "yes": "The single income tax rate would be replaced by graduated rates from 3.7% to 8.4%, with the new money going to K-12 schools, health care and early child care.",
+  "no": "Colorado keeps a single income tax rate."
+ },
  "CO|Initiative 108": {
   "about": "A statute change on human trafficking of a minor for sexual servitude.",
   "yes": "The crime would be expanded to include knowingly trading anything of monetary value to buy or sell sexual activity with a minor, and the penalty would increase to life in prison without parole or release.",
@@ -213,6 +288,41 @@
   "about": "A constitutional amendment on law enforcement and immigration status.",
   "yes": "Law enforcement would have to notify the U.S. Department of Homeland Security when a person is charged with a violent crime, or with any crime when they have a prior felony conviction, if officers cannot determine the person is lawfully in the United States.",
   "no": "No such constitutional requirement would exist."
+ },
+ "CO|Proposition 132": {
+  "about": "A statute change on penalties for fentanyl and certain synthetic opioids.",
+  "yes": "Felony levels would rise for distributing, manufacturing, dispensing, selling or possessing fentanyl and certain synthetic opioids, treatment would be mandated for certain drug felonies based on amount possessed, and sentencing exemptions would be narrowed or removed.",
+  "no": "Current penalties stay."
+ },
+ "CO|Proposition 133": {
+  "about": "A statute change on human trafficking of a minor for sexual servitude.",
+  "yes": "The crime would be expanded to include knowingly trading anything of monetary value to buy or sell sexual activity with a minor, and the penalty would increase to life in prison without parole or release.",
+  "no": "Current law stays as it is."
+ },
+ "CO|Proposition 134": {
+  "about": "A statute change on who can compete in K-12 and college sports.",
+  "yes": "Schools, colleges and athletic associations would have to designate each team as male, female or coeducational, and participation would be based on the participant's sex as determined by certain aspects of their biological reproductive system.",
+  "no": "Current rules stay."
+ },
+ "CO|Proposition 135": {
+  "about": "A statute change on surgeries for minors to alter sex characteristics.",
+  "yes": "Health-care professionals and others could not knowingly perform, prescribe or provide such surgery on a minor, and state or federal funds, Medicaid reimbursement and insurance coverage could not be used to pay for it.",
+  "no": "Current law stays as it is."
+ },
+ "CO|Proposition 136": {
+  "about": "A measure limiting state income tax rates.",
+  "yes": "Individual and corporate income tax rates would be capped at 4.4%, the current rate.",
+  "no": "No cap would be set."
+ },
+ "CO|Proposition 137": {
+  "about": "A measure on sales tax collected on sporting goods.",
+  "yes": "The state could keep and spend that money on water, land, forests, wildfire prevention and outdoor recreation instead of refunding it under the state's revenue limit.",
+  "no": "The money stays subject to the revenue limit and its refunds."
+ },
+ "CO|Proposition NN": {
+  "about": "A measure on state spending limits and K-12 education funding.",
+  "yes": "State investment in K-12 public schools would rise 2% a year for ten years, for teacher pay, retention, smaller classes and career and technical courses. It would be paid for by raising the annual state spending limit by the amount spent on K-12, not by new taxes, with an annual independent audit.",
+  "no": "The spending limit and current K-12 funding rules stay."
  },
  "CO|SB 135": {
   "about": "A measure on state spending limits and K-12 education funding.",
@@ -299,12 +409,17 @@
   "yes": "A city or town court judge could live in the county where the court is located or in the bordering county closest to the city or town.",
   "no": "The current residency rule stays."
  },
- "KS|Constitutional Amendment": {
+ "KS|Constitutional Amendment (HCR 5004)": {
+  "about": "A constitutional amendment clarifying who may vote.",
+  "yes": "The constitution would state that only a U.S. citizen is eligible to vote in Kansas.",
+  "no": "The constitution stays as it is."
+ },
+ "KS|Constitutional Amendment|2026-08-04": {
   "about": "A constitutional amendment on how Kansas Supreme Court justices are chosen.",
   "yes": "Justices of the Kansas Supreme Court would be elected by the state's qualified voters.",
   "no": "Justices would continue to be selected under the current system."
  },
- "KS|Constitutional Amendment (HCR 5004)": {
+ "KS|Constitutional Amendment|2026-11-03": {
   "about": "A constitutional amendment clarifying who may vote.",
   "yes": "The constitution would state that only a U.S. citizen is eligible to vote in Kansas.",
   "no": "The constitution stays as it is."
@@ -314,30 +429,80 @@
   "yes": "The governor could not issue pardons or commute sentences from 60 days before a gubernatorial general election until the new governor is sworn in.",
   "no": "The governor keeps the current power to pardon at any time."
  },
- "LA|Amendment 1": {
+ "LA|Amendment 10": {
+  "about": "A constitutional amendment on property tax exemptions for rehabilitated property.",
+  "yes": "Blighted or derelict properties that have been rehabilitated could get property tax exemptions, and the Legislature would have to pass laws to administer them.",
+  "no": "No such exemption would be authorized."
+ },
+ "LA|Amendment 1|2026-05-16": {
   "about": "A constitutional amendment on state civil service.",
   "yes": "The Legislature could remove or add officers, positions and employees to the unclassified state civil service.",
   "no": "The current civil service rules stay."
  },
- "LA|Amendment 2": {
+ "LA|Amendment 1|2026-11-03": {
+  "about": "A constitutional amendment on a property tax exemption for surviving spouses of disabled veterans.",
+  "yes": "The surviving spouse of a deceased veteran with a service-connected disability could make a one-time transfer of the additional property tax exemption to a later qualifying property.",
+  "no": "No such transfer would be allowed."
+ },
+ "LA|Amendment 2|2026-05-16": {
   "about": "A constitutional amendment on the St. George community school system in East Baton Rouge Parish.",
   "yes": "The St. George school system would get the same authority parishes have under Article VIII, Section 13, covering the minimum foundation program, funding for some school books and instructional materials, and raising certain local school revenue.",
   "no": "The St. George system would not get that authority."
  },
- "LA|Amendment 3": {
+ "LA|Amendment 2|2026-11-03": {
+  "about": "A constitutional amendment on local property tax rates.",
+  "yes": "A local taxing authority could keep levying a lower millage rate without losing its ability to adjust to the maximum authorized rate from a prior year's reassessment.",
+  "no": "Current millage rules stay."
+ },
+ "LA|Amendment 3|2026-05-16": {
   "about": "A constitutional amendment on teacher and staff pay and the Teachers' Retirement System.",
   "yes": "Savings from paying down the Teachers' Retirement System's debt, along with money from certain constitutional funds, would fund a $2,250 pay raise for teachers and a $1,125 raise for support staff.",
   "no": "Those funds would not be redirected."
  },
- "LA|Amendment 4": {
+ "LA|Amendment 3|2026-11-03": {
+  "about": "A constitutional amendment on bail after conviction.",
+  "yes": "A defendant convicted of an aggravated offense against a minor child could not be released on any post-conviction bail.",
+  "no": "Current post-conviction bail rules stay."
+ },
+ "LA|Amendment 4|2026-05-16": {
   "about": "A constitutional amendment on property tax for business inventory.",
   "yes": "A parish could reduce or exempt property tax on business inventory, and Public Service Property would be classified.",
   "no": "Parishes could not do so under this authority."
  },
- "LA|Amendment 5": {
+ "LA|Amendment 4|2026-11-03": {
+  "about": "A constitutional amendment on how long someone can be governor.",
+  "yes": "A person who has served more than one and one-half terms as governor could not be elected governor again.",
+  "no": "The current term limits stay."
+ },
+ "LA|Amendment 5|2026-05-16": {
   "about": "A constitutional amendment on judges' retirement age.",
   "yes": "The mandatory retirement age for judges would rise from 70 to 75, and a judge could still finish a term in progress.",
   "no": "The retirement age stays at 70."
+ },
+ "LA|Amendment 5|2026-11-03": {
+  "about": "A constitutional amendment on state retirement system finances.",
+  "yes": "A state retirement system could apply nonrecurring state money to any of its unfunded accrued liability, instead of only the oldest.",
+  "no": "Systems must keep applying such money to the oldest unfunded liability."
+ },
+ "LA|Amendment 6": {
+  "about": "A constitutional amendment on property tax relief for people 65 and older.",
+  "yes": "Parishes and municipalities could extend an additional property tax exemption to homestead property owned and occupied by someone at least 65 who qualifies for the special assessment level.",
+  "no": "Local governments could not add that exemption."
+ },
+ "LA|Amendment 7": {
+  "about": "A constitutional amendment on drinking water pipes.",
+  "yes": "A political subdivision could use public funds to identify, inventory, remove or replace drinking water service lines on customers' property that are made of or affected by materials covered by the EPA's 2024 Lead and Copper Rule Improvements.",
+  "no": "Public funds could not be used for that purpose under this authority."
+ },
+ "LA|Amendment 8": {
+  "about": "A constitutional amendment on property taken by foreign adversaries.",
+  "yes": "Expropriation of property by a foreign adversary or its agent would be prohibited.",
+  "no": "No such constitutional prohibition would be added."
+ },
+ "LA|Amendment 9": {
+  "about": "A constitutional amendment on property tax relief for homestead owners.",
+  "yes": "The income limit for the special assessment level on homestead-exempt residential property would rise to a higher maximum (the measure's title says $150,000).",
+  "no": "The current income limit stays."
  },
  "LA|Constitutional Amendment (HB192)": {
   "about": "A constitutional amendment on property taken by foreign adversaries.",
@@ -449,6 +614,11 @@
   "yes": "Certain requirements would apply only to districts for the Maryland Senate and House of Delegates. The General Assembly could give the Supreme Court of Maryland original jurisdiction to review the congressional districting plan, and the constitution would set no criteria for congressional district boundaries.",
   "no": "The constitution stays as it is."
  },
+ "MI|Michigan Proposal 2": {
+  "about": "A citizen initiative on political donations by utilities and government contractors.",
+  "yes": "Regulated electric and gas companies, and people closely connected to them, could not give campaign contributions to officeholders or candidates whose offices affect them.",
+  "no": "Current campaign contribution rules stay."
+ },
  "MI|Proposal 1": {
   "about": "The automatic question, required every 16 years, on holding a constitutional convention.",
   "yes": "A convention would be called to draft a general revision of Michigan's constitution.",
@@ -459,6 +629,16 @@
   "yes": "More money from the permanent school fund would go to all school districts, which supports schools without raising individual income or property taxes.",
   "no": "The fund's distribution stays as it is."
  },
+ "MO|Amendment 1": {
+  "about": "A renewal of a sales tax for conservation and parks.",
+  "yes": "The 0.1% sales and use tax for soil and water conservation, state parks and historic sites would continue for 10 more years.",
+  "no": "The tax would not be renewed."
+ },
+ "MO|Amendment 2": {
+  "about": "A constitutional amendment on county assessors.",
+  "yes": "Every charter county, including Jackson County, would have to elect its assessor, and those assessors would have to meet state training requirements.",
+  "no": "Jackson County could keep appointing its assessor."
+ },
  "MO|Amendment 3": {
   "about": "A constitutional amendment on abortion and gender transition procedures for minors.",
   "yes": "The 2024 voter-approved abortion rights amendment would be repealed. Abortion would be allowed for rape and incest (under 12 weeks), emergencies and fetal anomalies, the Legislature could regulate abortion, parental consent would be required for minors' abortions, and gender transition procedures for minors would be prohibited.",
@@ -468,6 +648,11 @@
   "about": "A constitutional amendment on how citizen initiatives change the constitution.",
   "yes": "Initiative petitions to amend the constitution would need a majority of voters in each congressional district, not only a statewide majority, and each voter would be given the full text of initiative petitions with their ballot.",
   "no": "A statewide majority would still be enough."
+ },
+ "MO|Amendment 5": {
+  "about": "A constitutional amendment to phase out the state income tax.",
+  "yes": "The individual income tax would be reduced as revenue grows until it is eliminated, the Legislature could extend sales taxes to more goods and services, and some local taxes would be cut when local sales tax revenue rises.",
+  "no": "The income tax and the current limits on sales taxes stay."
  },
  "MO|Amendment 6": {
   "about": "A citizen-initiated amendment on initiative and referendum rights.",
@@ -488,6 +673,21 @@
   "about": "A referendum on House Bill 1, the 2025 act that redraws Missouri's congressional map.",
   "yes": "The act takes effect: the existing congressional plan is repealed and replaced with new boundaries that keep more counties intact.",
   "no": "The act is rejected and Missouri keeps its existing congressional map."
+ },
+ "MT|Initiative 132": {
+  "about": "A constitutional amendment on judicial elections.",
+  "yes": "The constitution would require elections for judges to remain nonpartisan.",
+  "no": "The constitution would not include that requirement."
+ },
+ "MT|Initiative 133": {
+  "about": "A constitutional amendment on citizen initiatives and referendums.",
+  "yes": "The initiative and referendum power would be added to the Declaration of Rights, and any government limit on it would have to meet the strictest legal test.",
+  "no": "The initiative power keeps its current constitutional standing."
+ },
+ "MT|Initiative 194": {
+  "about": "A citizen initiative on political spending by organizations.",
+  "yes": "Corporations, nonprofits, partnerships, trade associations and other organizations could not contribute to candidates, parties or ballot measure campaigns in Montana.",
+  "no": "Current campaign finance rules stay."
  },
  "NC|Constitutional Amendment - Maximum Income Tax Rate Of 3.5%": {
   "about": "A constitutional amendment on North Carolina's income tax rate (ballot text on file is only the title).",
@@ -519,15 +719,20 @@
   "yes": "All voters, not just those voting in person, would have to present photo identification before voting.",
   "no": "The constitution would not add that requirement."
  },
- "ND|Constitutional Measure 1": {
+ "ND|Constitutional Measure 1|2026-06-09": {
   "about": "Constitutional Measure No. 1, on the single-subject rule for constitutional amendments.",
   "yes": "Each legislative resolution and each initiative petition that proposes a constitutional amendment would have to cover a single subject.",
   "no": "No single-subject requirement would be added."
  },
- "ND|Measure 2": {
+ "ND|Constitutional Measure 1|2026-11-03": {
   "about": "A measure on how many votes constitutional amendments need.",
   "yes": "Citizen-initiated and legislatively referred constitutional amendments would need a 60% supermajority to pass instead of a simple majority.",
   "no": "A simple majority stays enough."
+ },
+ "ND|Measure 2": {
+  "about": "A citizen initiative on school meals.",
+  "yes": "Every public school district, public school and public charter school would have to provide one free breakfast and one free lunch each school day to enrolled students.",
+  "no": "There would be no such requirement."
  },
  "ND|Measure 3": {
   "about": "A citizen initiative on school meals.",
@@ -539,6 +744,21 @@
   "yes": "The limit for legislators would change from two consecutive terms to three consecutive terms.",
   "no": "The limit stays at two consecutive terms."
  },
+ "NE|Measure 440": {
+  "about": "A constitutional amendment on sports betting.",
+  "yes": "The constitution would allow the Legislature to pass laws authorizing sports betting.",
+  "no": "The constitution would not be changed to allow it."
+ },
+ "NE|Measure 441": {
+  "about": "A citizen initiative on online sports betting.",
+  "yes": "Online sports betting would be legal and regulated by the state gaming commission.",
+  "no": "Online sports betting would not be authorized."
+ },
+ "NE|Measure 442": {
+  "about": "A constitutional amendment on school and college sports.",
+  "yes": "Schools would have to label each team male, female or coed by biological sex, and male students could not play on female teams.",
+  "no": "No such rule would be added to the constitution."
+ },
  "NH|Question 1": {
   "about": "A constitutional amendment on the office of register of probate. A similar 2022 amendment got 62.9% support but fell short of the two-thirds needed.",
   "yes": "The office of register of probate and all references to it in the state constitution would be eliminated.",
@@ -548,6 +768,26 @@
   "about": "A property tax cap measure (ballot text on file is only the title).",
   "yes": "A cap on property taxes would be adopted, per the title.",
   "no": "No cap would be adopted."
+ },
+ "NM|Amendment 1": {
+  "about": "A constitutional amendment on the governor's pocket veto.",
+  "yes": "A bill the governor neither signs nor vetoes within the required time would become law, ending the pocket veto, and vetoes would need a written explanation.",
+  "no": "The pocket veto stays."
+ },
+ "NM|Amendment 2": {
+  "about": "A constitutional amendment on when school board elections are held.",
+  "yes": "School board elections could be held on the same dates as partisan general elections.",
+  "no": "School board election timing stays as it is."
+ },
+ "NM|Amendment 3": {
+  "about": "A constitutional amendment on university Board of Regents appointments.",
+  "yes": "Nominating committees would give the governor candidate lists for regent appointments, and non-student regents could not switch political parties within 12 months of appointment.",
+  "no": "Regents would continue to be appointed as they are now."
+ },
+ "NM|Amendment 4": {
+  "about": "A constitutional amendment on pay for legislators. New Mexico is the only state whose legislators are unsalaried.",
+  "yes": "Legislators would receive a salary equal to the state's annual median household income.",
+  "no": "Legislators stay unsalaried."
  },
  "NM|Bond Question 1": {
   "about": "A bond issue for senior citizen facilities.",
@@ -599,15 +839,35 @@
   "yes": "Ohio's existing photo-ID requirement for in-person voting would be written into the state constitution, and absentee voters would have to give a photo ID or a signature plus one other identifier.",
   "no": "Voter ID rules stay in state law and are not written into the constitution."
  },
+ "OK|State Question 832": {
+  "about": "A citizen initiative to raise the state minimum wage.",
+  "yes": "The minimum wage would rise to $12 an hour in 2027, $13.50 in 2028 and $15 in 2029, then rise with inflation, and would cover several kinds of workers now left out.",
+  "no": "Oklahoma's minimum wage law stays as it is."
+ },
+ "OK|State Question 844": {
+  "about": "A constitutional amendment on a property tax break for manufacturers.",
+  "yes": "The Legislature could set how much local governments, schools and other districts are repaid for revenue they lose to the five-year manufacturing exemption.",
+  "no": "The current repayment requirement stays."
+ },
  "OK|State Question 845": {
   "about": "An amendment to the Oklahoma Constitution (Article 7-B, Section 3) on the Judicial Nominating Commission.",
   "yes": "The 15-member commission would be restructured: the Governor appoints six members including one per congressional district at the time of appointment, the Oklahoma Bar Association appoints six including one per district, and the rest are named as the measure sets out. Appointments would no longer follow 1967 district lines.",
   "no": "The commission keeps its current structure, with appointments based on congressional districts as drawn in 1967."
  },
+ "OK|State Question 846": {
+  "about": "A constitutional amendment on voter identification.",
+  "yes": "The constitution would require proof of identity for every way of voting, with the Legislature deciding what counts.",
+  "no": "No identification requirement would be added to the constitution."
+ },
  "OK|State Question 847": {
   "about": "An amendment on how fast property values used for taxes can rise.",
   "yes": "For tax year 2027 and after, the annual growth in fair cash value would be limited to 4% for most real property (down from 5%) and 1.75% for homesteads and agricultural land (down from 3%).",
   "no": "The current limits of 5% and 3% stay."
+ },
+ "OR|Referendum 120": {
+  "about": "A referendum on transportation tax and fee increases the Legislature passed in House Bill 3991.",
+  "yes": "The increases take effect: the gas tax rises from 40 to 46 cents a gallon, the payroll tax for public transit from 0.1% to 0.2%, and vehicle registration and title fees go up.",
+  "no": "Those increases are repealed."
  },
  "RI|Question 1": {
   "about": "A $275 million bond for higher education facilities.",
@@ -670,14 +930,19 @@
   "no": "These rights would not be added to the constitution."
  },
  "UT|Constitutional Amendment A": {
+  "about": "A constitutional amendment on publishing proposed amendments.",
+  "yes": "The rule requiring a newspaper notice in every county for two months would be replaced by 60 days of publication in a manner set by law.",
+  "no": "The current newspaper publication rule stays."
+ },
+ "UT|Constitutional Amendment B": {
   "about": "A constitutional amendment on citizen ballot initiatives that change taxes.",
   "yes": "Citizen initiatives that impose a new tax, expand a tax or reduce a property tax rate would need at least 60% approval to pass.",
   "no": "Such initiatives would pass with a simple majority."
  },
- "UT|Constitutional Amendment B": {
-  "about": "A constitutional amendment on publishing proposed amendments.",
-  "yes": "The rule requiring a newspaper notice in every county for two months would be replaced by 60 days of publication in a manner set by law.",
-  "no": "The current newspaper publication rule stays."
+ "VA|April 2026 Special Election Amendment": {
+  "about": "A constitutional amendment on redrawing Virginia's congressional districts before the next census.",
+  "yes": "The General Assembly could temporarily adopt new congressional districts when other states redraw theirs mid-decade; the usual process would return after the 2030 census.",
+  "no": "The existing congressional districts and redistricting process stay."
  },
  "VA|Question 1": {
   "about": "A constitutional amendment on reproductive freedom.",
@@ -704,6 +969,21 @@
   "yes": "The constitution would guarantee equal protection under the law and bar denial of equal treatment because of race, ethnicity, sex, religion, disability, sexual orientation, gender identity, gender expression or national origin, while allowing measures meant to provide equality of treatment and opportunity.",
   "no": "The constitution would not add this article."
  },
+ "WA|Initiative 1": {
+  "about": "A citizen initiative restoring a list of rights for parents of public school students.",
+  "yes": "The 2024 parental rights law (Initiative 2081) would be re-enacted, including advance notice of medical services offered to a child, access to school materials and the right to opt a child out of sexual health education.",
+  "no": "Current law stays, without restoring those provisions."
+ },
+ "WA|Initiative 638": {
+  "about": "A citizen initiative on girls' school sports.",
+  "yes": "Schools and the bodies that run school sports would have to bar students who are biologically male from competing in female sports, and would have to check eligibility.",
+  "no": "Current eligibility rules stay."
+ },
+ "WA|Initiative 645": {
+  "about": "A citizen initiative on income taxes.",
+  "yes": "The 9.9% tax on income above $1 million a year would be repealed, and state and local income taxes would be prohibited.",
+  "no": "The tax on income above $1 million stays."
+ },
  "WI|Question 1": {
   "about": "A constitutional amendment on the governor's partial veto (ballot text on file is only the title).",
   "yes": "The governor could not use the partial veto to create or increase taxes or fees.",
@@ -728,5 +1008,10 @@
   "about": "A measure on property taxes for homeowners (ballot text on file is only the title).",
   "yes": "A property tax exemption would apply to a homeowner's primary residence.",
   "no": "No such exemption would be created."
+ },
+ "HI|Question 2": {
+  "about": "A constitutional amendment on how counties can borrow for housing infrastructure.",
+  "yes": "The Legislature could let counties and other local governments issue special bonds for public works, improvements and community development that supports housing, without counting them toward their debt limit.",
+  "no": "Counties would not get that new way to borrow."
  }
 }

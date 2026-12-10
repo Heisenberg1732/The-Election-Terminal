@@ -74,12 +74,16 @@ def main(csv_path: Path) -> None:
                 errors.append(f"{abbr}: unknown state")
                 continue
 
-            office = (
+            election_date = date.fromisoformat(row["election_date"].strip())
+            offices = (
                 db.query(Office)
                 .filter(Office.state_fips == state.fips, Office.type == OfficeType.BALLOT_MEASURE,
                         Office.district == row["ballot_id"])
-                .first()
+                .order_by(Office.id)
+                .all()
             )
+            # A state that reuses a number (Louisiana's May and November Amendment 1) has one office per vote: take the one voted on that day.
+            office = next((o for o in offices if any(r.election_date == election_date for r in o.races)), offices[0] if offices else None)
             if office is None:
                 office = Office(state_fips=state.fips, type=OfficeType.BALLOT_MEASURE, district=row["ballot_id"])
                 db.add(office)
@@ -89,7 +93,6 @@ def main(csv_path: Path) -> None:
             office.official_text = parse_bool(row.get("official_text", ""))
             n_offices += 1
 
-            election_date = date.fromisoformat(row["election_date"].strip())
             race = (
                 db.query(Race)
                 .filter(Race.office_id == office.id, Race.election_type == ElectionType.GENERAL)
