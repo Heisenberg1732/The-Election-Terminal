@@ -10,7 +10,8 @@ CSV columns:
   (blank unless HOUSE), election_type (PRIMARY|GENERAL), party (blank unless
   a closed primary), election_date (YYYY-MM-DD), is_runoff (true/false,
   blank=false), candidate_name, candidate_party, incumbent (true/false),
-  withdrawn (true/false, blank=false), source_url, is_special (true/false,
+  withdrawn (true/false, blank=false), source_url, office_title (optional; the
+  name of an OTHER_STATEWIDE office such as "Vermont State Treasurer"), is_special (true/false,
   blank=false -- a genuine special-election nomination process filling a
   mid-cycle vacancy, e.g. South Carolina's Aug 2026 Senate primary/runoff
   after its regular nominee died; see Race.is_special's own docstring)
@@ -41,14 +42,13 @@ from app.db import SessionLocal, init_db
 from app.models.election import Candidate, ElectionType, Office, OfficeType, Race, State
 
 
-def _get_or_create_office(db, state: State, office_type: OfficeType, district: str | None) -> Office:
-    office = (
-        db.query(Office)
-        .filter(Office.state_fips == state.fips, Office.type == office_type, Office.district == district)
-        .first()
-    )
+def _get_or_create_office(db, state: State, office_type: OfficeType, district: str | None, title: str | None = None) -> Office:
+    query = db.query(Office).filter(Office.state_fips == state.fips, Office.type == office_type, Office.district == district)
+    if title:
+        query = query.filter(Office.title == title)      # a state has several OTHER_STATEWIDE offices (treasurer, auditor, ...): the title tells them apart
+    office = query.first()
     if office is None:
-        office = Office(state_fips=state.fips, type=office_type, district=district)
+        office = Office(state_fips=state.fips, type=office_type, district=district, title=title or None)
         db.add(office)
         db.flush()
     return office
@@ -115,7 +115,7 @@ def load_csv(db, csv_path: Path) -> tuple[int, int, int]:
                 )
 
             office = _get_or_create_office(
-                db, state, OfficeType(row["office_type"].strip().upper()), row.get("district") or None
+                db, state, OfficeType(row["office_type"].strip().upper()), row.get("district") or None, (row.get("office_title") or "").strip() or None
             )
             offices_seen.add(office.id)
 

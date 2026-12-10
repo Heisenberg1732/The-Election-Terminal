@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-05",
+ "asOf": "2026-12-09",
  "entries": {
   "US-2026-SENATE": {
    "title": "2026 U.S. Senate elections",
@@ -101,6 +101,24 @@
    "summary": "Scheduled for 7 November 2028 in Delaware, Indiana, Missouri, Montana, North Carolina, North Dakota, Utah, Washington, West Virginia, New Hampshire and Vermont. The last two elect governors every two years.",
    "wiki": [
     "2028 United States gubernatorial elections"
+   ]
+  },
+  "US-2027-STATEWIDE": {
+   "title": "2027 statewide offices",
+   "summary": "Kentucky, Louisiana and Mississippi also elect executive officers beside their governors: attorneys general, secretaries of state and treasurers in all three, lieutenant governors in Louisiana and Mississippi, and auditors in Kentucky and Mississippi. Louisiana votes on 9 October; Kentucky and Mississippi vote on 2 November.",
+   "wiki": [
+    "2027 United States attorney general elections",
+    "2027 United States secretary of state elections",
+    "2027 United States lieutenant gubernatorial elections"
+   ]
+  },
+  "US-2028-STATEWIDE": {
+   "title": "2028 statewide offices",
+   "summary": "Alongside governors, ten states elect attorneys general in 2028, seven elect secretaries of state, nine elect treasurers and eight elect auditors. Delaware, Missouri, North Carolina, Vermont and Washington also choose a lieutenant governor on their own; in other states that office runs on the governor's ticket.",
+   "wiki": [
+    "2028 United States secretary of state elections",
+    "2028 United States lieutenant gubernatorial elections",
+    "2028 United States state treasurer elections"
    ]
   }
  }

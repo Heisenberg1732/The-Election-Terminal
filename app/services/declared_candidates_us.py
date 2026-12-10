@@ -1,4 +1,5 @@
-"""Keeps the upcoming U.S. races (2027 and 2028: Senate, governor, House) and the 2028 presidential lists at what Wikipedia lists as declared.
+"""Keeps the upcoming U.S. races (2027 and 2028: Senate, governor, House, and the statewide offices lieutenant governor, attorney general, secretary of state, treasurer
+and auditor) and the 2028 presidential lists at what Wikipedia lists as declared.
 
 For each seat: the state's own article (its "Declared" lists) and, for 2028, the seat's row in the national summary article. A person goes on the primary of
 their party where the state has party primaries, on the one ballot where it has a top-two primary or none, and otherwise on the general election. Nobody is
@@ -27,13 +28,15 @@ from app.services import declared_candidates as dc
 from ingestion import portrait_manifest
 from ingestion.atomic_write import atomic_write_json
 from ingestion.build_us_2028 import clean as table_clean, rows_of, same_person, section_text, sections as table_sections, sortname, table_candidates
+from ingestion.build_us_statewide import KINDS as STATEWIDE_KINDS, article_title as statewide_article, read_list as read_statewide
 
 logger = logging.getLogger(__name__)
 
 ROOT = Path(__file__).resolve().parents[2]
 PRESIDENT_FILE = ROOT / "app" / "static" / "data" / "us_president_2028_candidates.json"
 YEARS = (2027, 2028)
-OFFICES = (OfficeType.SENATE, OfficeType.SENATE_SPECIAL, OfficeType.GOVERNOR, OfficeType.HOUSE)
+STATEWIDE = (OfficeType.LIEUTENANT_GOVERNOR, OfficeType.ATTORNEY_GENERAL, OfficeType.SECRETARY_OF_STATE, OfficeType.OTHER_STATEWIDE)
+OFFICES = (OfficeType.SENATE, OfficeType.SENATE_SPECIAL, OfficeType.GOVERNOR, OfficeType.HOUSE, *STATEWIDE)
 SENATE_TABLE = "2028 United States Senate elections"
 GOVERNOR_TABLE = "2028 United States gubernatorial elections"
 HOUSE_TABLE = "2028 United States House of Representatives elections"
@@ -92,7 +95,18 @@ def party_of(person: dc.Person) -> str:
 
 # ---------- reading the articles ----------
 
-def state_titles(year: int, office: OfficeType, name: str, district: str, special: bool) -> str:
+def seat_id(office: Office) -> str | None:
+    """The third part of a seat's key: the district of a House seat; for a statewide office other than governor, which kind of office it is (a state has several
+    OTHER_STATEWIDE offices: only the treasurer and the auditor have a national list to follow). None: the seat is not one this module keeps."""
+    if office.type != OfficeType.OTHER_STATEWIDE:
+        return office.district or ""
+    title = (office.title or "").casefold()
+    return "STATE_TREASURER" if "treasurer" in title else "STATE_AUDITOR" if "auditor" in title and "court" not in title else None
+
+
+def state_titles(year: int, office: OfficeType, name: str, district: str, special: bool) -> str | None:
+    if office in STATEWIDE:
+        return None                       # read from the national lists, not from a state article
     if office == OfficeType.GOVERNOR:
         return f"{year} {name} gubernatorial election"
     if office in (OfficeType.SENATE, OfficeType.SENATE_SPECIAL):
@@ -154,13 +168,30 @@ def collect(year: int, seats: list[tuple[str, str, OfficeType, str]], states: di
     """{(state abbr, office type, district): who is listed} for the seats given as (abbr, state name, office type, district)."""
     national = fetch([SENATE_TABLE, GOVERNOR_TABLE, HOUSE_TABLE]) if year == 2028 else {}
     listings, special = national_rows(year, national, states)
+    if any(office in STATEWIDE for _a, _n, office, _d in seats):
+        lists = {kind: statewide_article(year, kind) for kind in STATEWIDE_KINDS}
+        read = fetch(sorted(lists.values()))
+        for kind, title in lists.items():
+            page = read.get(title)
+            if not page:
+                continue                  # (there is no 2028 attorney general list: those seats are left as they are)
+            try:
+                found = read_statewide(year, kind, states, text=page[1])
+            except RuntimeError:
+                logger.warning("Declared candidates: %s has changed shape", title)
+                continue
+            for seat in found:
+                listing = Listing(complete=True, incumbent=seat["incumbent"], source=seat["source"])
+                for name, party in seat["candidates"]:
+                    listing.add(name, party)
+                listings[(seat["state"], OfficeType(STATEWIDE_KINDS[kind][0]), kind if STATEWIDE_KINDS[kind][2] else "")] = listing
     titles = {(abbr, office, district): state_titles(year, office, name, district, (abbr, office) in special) for abbr, name, office, district in seats}
     names = {abbr: name for abbr, name, _o, _d in seats}
-    pages = fetch(sorted(set(titles.values())))
+    pages = fetch(sorted({t for t in titles.values() if t}))
     parsed: dict[str, list[dc.Person]] = {}
     for key, title in titles.items():
         abbr, office, district = key
-        page = pages.get(title)
+        page = pages.get(title) if title else None
         if not page or names[abbr] not in page[0]:           # a redirect to a national article is not this state's article
             continue
         if title not in parsed:
@@ -217,7 +248,10 @@ def write_races(db, year: int, listings: dict[tuple[str, OfficeType, str], Listi
         seats.setdefault(race.office_id, []).append(race)
     for races in seats.values():
         office = races[0].office
-        key = (abbr_of.get(office.state_fips), office.type, office.district or "")
+        seat = seat_id(office)
+        if seat is None:
+            continue
+        key = (abbr_of.get(office.state_fips), office.type, seat)
         listing = listings.get(key)
         if listing is None:
             continue
@@ -271,8 +305,9 @@ def sync_races(*, apply: bool = True, fetch=dc.fetch_articles, today: date | Non
         try:
             states = {s.name: s.abbr for s in db.query(State).all()}
             name_of = {s.fips: (s.abbr, s.name) for s in db.query(State).all()}
-            seats = sorted({(*name_of[r.office.state_fips], r.office.type, r.office.district or "")
-                            for r in db.query(Race).join(Office).filter(Office.type.in_(OFFICES), Race.election_date >= today).all()},
+            seats = sorted({(*name_of[r.office.state_fips], r.office.type, seat_id(r.office))
+                            for r in db.query(Race).join(Office).filter(Office.type.in_(OFFICES), Race.election_date >= today).all()
+                            if seat_id(r.office) is not None},
                            key=lambda s: (s[0], s[2].value, s[3]))
             if not seats:
                 continue
