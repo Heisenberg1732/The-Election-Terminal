@@ -35,6 +35,17 @@ def policy(race):
     return None
 
 
+def pass_rule_label(rule):
+    """"60% rule" (or "2/3 rule") for a measure whose Yes vote needs more than a simple majority; None otherwise."""
+    if not rule or 'numerator' not in rule:
+        return None
+    numerator, denominator = rule['numerator'], rule['denominator']
+    if numerator * 2 <= denominator:
+        return None
+    pct, rest = divmod(numerator * 100, denominator)
+    return f'{numerator}/{denominator} rule' if rest else f'{pct}% rule'
+
+
 def display_rows(rows):
     return [r for r in rows if str(getattr(getattr(r, 'candidate', None), 'name', '')).strip().lower() not in NONVOTES]
 

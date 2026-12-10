@@ -1233,7 +1233,6 @@ const swedenPrecinctsLayer = zoomLayer.append("g").attr("class", "sweden-precinc
 // this app.
 const russiaLayer = zoomLayer.append("g").attr("class", "russia-layer").style("display", "none");
 const moroccoLayer = zoomLayer.append("g").attr("class", "morocco-layer").style("display", "none");
-const algeriaLayer = zoomLayer.append("g").attr("class", "algeria-layer").style("display", "none");
 const antiguaLayer = zoomLayer.append("g").attr("class", "antigua-layer").style("display", "none");
 const kazakhstanLayer = zoomLayer.append("g").attr("class", "kazakhstan-layer").style("display", "none");
 // Latvia: the five Saeima constituencies, with the selected constituency's municipalities drawn on top of it (like Hungary's).
@@ -8047,7 +8046,7 @@ registerWorldYearCountry(2027, "EST", {
 // with the polled parties (and their leaders) and the sourced polling in the sidebar. Data: ingestion/build_slovakia_regions.py,
 // build_slovakia_parties.py and build_slovakia_polls.py; nothing here is hardcoded.
 const SLOVAKIA_FLAG_HTML = `<img src="/static/images/flags/slovakia.svg" alt="" class="tooltip-flag-icon">`;
-const SLOVAKIA_ELECTION_NOTE = "date not yet set — due no later than September 28, 2027";
+const SLOVAKIA_ELECTION_NOTE = "announced for September 25, 2027";
 
 const slovakiaConstituenciesCache = {};
 const slovakiaPartiesCache = {};
@@ -8625,14 +8624,14 @@ registerWorldYearCountry(2027, "SVN", {
 });
 
 // ---------------------------------------------------------------------
-// Mongolia -- the next presidential election (expected in the first half of June 2027; the date is not yet set; a runoff between the top two if
+// Mongolia -- the next presidential election (a snap vote on 25 February 2027, after the president resigned; a runoff between the top two if
 // nobody wins a majority). Only reachable from the 2027 world map (registered below). The president is elected nationwide and the General
 // Election Commission reports the result by aimag (province; Ulaanbaatar by district), so the map shows the 21 aimags and Ulaanbaatar. No votes
 // exist yet, so every aimag reads "no votes cast yet", with the people Wikipedia lists as interested in running in the sidebar (no opinion
 // polling exists yet, so none is shown) -- laid out like France's pre-election view. Data: ingestion/build_mongolia_aimags.py,
 // build_mongolia_candidates.py and build_mongolia_cities.py; nothing here is hardcoded.
 const MONGOLIA_FLAG_HTML = `<img src="/static/images/flags/mongolia.svg" alt="" class="tooltip-flag-icon">`;
-const MONGOLIA_ELECTION_NOTE = "date not yet set — expected in June 2027";
+const MONGOLIA_ELECTION_NOTE = "February 25, 2027";
 
 const mongoliaConstituenciesCache = {};
 const mongoliaCandidatesCache = {};
@@ -24259,566 +24258,11 @@ function enterMoroccoFromWorld() {
   renderMoroccoSilhouette();
 }
 
-// Algeria -- 2026 People's National Assembly election, held 2 July 2026
-// -- already complete/certified (unlike Morocco's own still-upcoming
-// election above), sourced from English Wikipedia's own "2026 Algerian
-// parliamentary election" page (see app/services/algeria_client.py's
-// own module docstring). Real national party summary (all 23 real
-// parties/blocs that won at least one of the real 407 seats) + real
-// 58-wilaya boundary map -- see ingestion/build_algeria_election_
-// results.py's own module docstring for the real, confirmed reasons no
-// real per-wilaya result data is available (English Wikipedia's own
-// results page publishes only a real pre-election seat-apportionment
-// table, never a real post-election per-constituency breakdown; the one
-// real source that might have it, Algeria's own official government
-// gazette, is an Arabic PDF this app's own tooling can't parse) and why
-// the real wilaya map itself is a real, slightly OLDER 58-wilaya
-// administrative map rather than the real election's own 69 electoral
-// constituencies. A wilaya's own real fill is neutral/flat, never a
-// fabricated or guessed choropleth.
-function worldAlgeriaTooltipHtml() {
-  return (
-    `<strong>${ALGERIA_FLAG_HTML}Algeria</strong><br>People's National Assembly Election<br><br>` +
-    `<div class="tooltip-candidate">July 2, 2026</div><div class="tooltip-more">Click to explore</div>`
-  );
-}
-
-const ALGERIA_FLAG_HTML = `<img src="/static/images/flags/algeria.svg" alt="" class="tooltip-flag-icon">`;
-const ALGERIA_DEFAULT_COLOR = "#006233"; // real Algerian flag green, used as this map's own neutral wilaya fill
-
-let algeriaResults = null;
-function fetchAlgeriaResults() {
-  if (algeriaResults) return Promise.resolve(algeriaResults);
-  return fetch(staticDataUrl("algeria_election_results.json"))
-    .then((r) => r.json())
-    .then((data) => {
-      algeriaResults = data;
-      return data;
-    });
-}
-fetchAlgeriaResults();
-
-let algeriaGeojson = null;
-function fetchAlgeriaGeojson() {
-  if (algeriaGeojson) return Promise.resolve(algeriaGeojson);
-  return fetchCountryGeometry("algeria_wilayas.geojson")
-    .then((geojson) => {
-      algeriaGeojson = geojson;
-      return geojson;
-    });
-}
-
-// Algeria's own real whole-country outline -- the SAME real 58 wilaya
-// shapes algeria_wilayas.geojson's own features dissolve out of (see
-// ingestion/build_algeria_election_results.py's own build_country_
-// geojson), not the app's own generic world_countries_detailed.geojson
-// every OTHER country's silhouette reuses -- same real "size
-// consistency" fix as Morocco's/Sweden's/Russia's own dedicated country
-// geojson (see either module's own comment).
-let algeriaCountryGeojson = null;
-function fetchAlgeriaCountryGeojson() {
-  if (algeriaCountryGeojson) return Promise.resolve(algeriaCountryGeojson);
-  return fetchCountryGeometry("algeria_country.geojson")
-    .then((geojson) => {
-      algeriaCountryGeojson = geojson;
-      return geojson;
-    });
-}
-
-function renderAlgeriaSilhouette() {
-  // The default view: the election map and its diaspora-zone insets themselves, shaded neutral by style.css (see renderPeruSilhouette).
-  Promise.all([fetchAlgeriaGeojson(), fetchAlgeriaResults()]).then(([geojson]) => {
-    if (!countryViewCurrent("algeria") || appLayout.classList.contains("algeria-election-selected")) return;
-    renderAlgeriaWilayas(geojson);
-    renderAlgeriaDiasporaInsets();
-  });
-}
-
-// Each wilaya is a multi-member constituency (3 to 31 seats). Fill is the
-// party with the most seats, shaded by how far ahead it is of the runner-up
-// (share of the constituency's seats), the same margin shading the other
-// seat-based maps use; a tie for first is neutral grey.
-function algeriaConstituencyForWilaya(wilayaId) {
-  const list = (algeriaResults && algeriaResults.constituencies) || [];
-  return list.find((c) => c.wilayaId === wilayaId) || null;
-}
-
-function algeriaNewWilayasWithin(wilayaId) {
-  const list = (algeriaResults && algeriaResults.constituencies) || [];
-  return list.filter((c) => c.parentWilayaId === wilayaId);
-}
-
-function algeriaSeatMargin(c) {
-  if (!c || !c.partySeats.length || !c.seats) return null;
-  const first = c.partySeats[0].seats;
-  const second = c.partySeats[1] ? c.partySeats[1].seats : 0;
-  return (first - second) / c.seats;
-}
-
-function algeriaWilayaColor(wilayaId) {
-  const c = algeriaConstituencyForWilaya(wilayaId);
-  // Seats alone do not establish a vote leader. Keep units with no party-vote
-  // breakdown neutral; their real elected seats remain on the map and card.
-  return parliamentaryVoteColor(c?.partyVotes || c?.partySeats || []);
-}
-
-function algeriaPartySeatRowsHtml(c, limit) {
-  const shown = limit ? c.partySeats.slice(0, limit) : c.partySeats;
-  return shown
-    .map((p) => `<div class="tooltip-candidate"><span class="candidate-photo" style="background:${p.color}; display:inline-block;"></span>${p.abbrev}: ${p.seats} of ${c.seats} seats</div>`)
-    .join("");
-}
-
-function algeriaWilayaTooltipHtml(feature) {
-  const props = feature.properties;
-  const c = algeriaConstituencyForWilaya(feature.id);
-  if (!c) return `<strong>${props.name}</strong><div class="tooltip-candidate">Wilaya ${props.code}</div>`;
-  const lead = c.partySeats[0];
-  const tied = c.partySeats[1] && c.partySeats[1].seats === lead.seats;
-  const status = tied ? "No majority: tied for most seats" : `${lead.abbrev} holds ${lead.seats} of ${c.seats} seats`;
-  const moreParties = c.partySeats.length > 3 ? `<div class="tooltip-more">+${c.partySeats.length - 3} more parties</div>` : "";
-  const news = algeriaNewWilayasWithin(feature.id);
-  const newNote = news.length ? `<div class="hint">Outline also covers new wilaya${news.length > 1 ? "s" : ""}: ${news.map((n) => n.name).join(", ")}</div>` : "";
-  const votesLine = c.votesCast != null ? `<div class="hint">${c.votesCast.toLocaleString()} votes cast &middot; ${c.validVotes.toLocaleString()} valid</div>` : "";
-  return `<strong>${props.name}</strong><div class="tooltip-margin">${status}</div>${algeriaPartySeatRowsHtml(c, 3)}${moreParties}${votesLine}${newNote}<div class="tooltip-more">Click for constituency results</div>`;
-}
-
-function renderAlgeriaWilayas(geojson) {
-  const { width, height } = dims();
-  svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
-  updateZoomExtents(width, height);
-  if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-  algeriaLayer.style("display", null);
-  algeriaLayer.interrupt().attr("transform", null);
-
-  const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-  const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
-  const path = d3.geoPath(projection);
-
-  const paths = algeriaLayer.selectChildren("path").data(geojson.features, (d) => d.id);
-  paths
-    .enter()
-    .append("path")
-    .attr("class", "algeria-wilaya-path")
-    .merge(paths)
-    .interrupt()
-    .attr("d", path)
-    .attr("fill", (d) => algeriaWilayaColor(d.id))
-    .attr("opacity", 1)
-    .on("mousemove", (event, d) => {
-      tooltip.style.display = "block";
-      tooltip.style.left = `${event.pageX + 12}px`;
-      tooltip.style.top = `${event.pageY + 12}px`;
-      tooltip.innerHTML = algeriaWilayaTooltipHtml(d);
-    })
-    .on("mouseleave", () => {
-      tooltip.style.display = "none";
-    })
-    .on("click", (event, d) => {
-      zoomIntoAlgeriaWilaya(d.id);
-    });
-  paths.exit().remove();
-  algeriaPanelPlacement = { projection, features: geojson.features, width, height };
-  placeAlgeriaDiasporaPanel();
-}
-
-// The diaspora-zone panel is placed clear of the country; the map and the zone boxes load separately, so this runs after each.
-let algeriaPanelPlacement = null;
-function placeAlgeriaDiasporaPanel() {
-  const a = algeriaPanelPlacement;
-  if (a) placeWidgetClearOfCountry("algeria-overseas-panel", a.projection, a.features, a.width, a.height);
-}
-
-function zoomIntoAlgeriaWilaya(wilayaId) {
-  return enterAlgeriaWilayaDetail(wilayaId);
-}
-
-function renderAlgeriaWilayaDetail(wilayaId) {
-  const { width, height } = dims();
-  svg.attr("width", width).attr("height", height).attr("viewBox", `0 0 ${width} ${height}`);
-  updateZoomExtents(width, height);
-  if (zoomControlEl) zoomControlEl.classList.remove("hidden");
-  algeriaLayer.style("display", null);
-  algeriaLayer.interrupt().attr("transform", null);
-
-  fetchAlgeriaGeojson().then((geojson) => {
-    const feature = geojson.features.find((f) => f.id === wilayaId);
-    if (!feature) return;
-    const pad = Math.min(width, height) * MAP_PADDING_RATIO;
-    const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], feature);
-    const path = d3.geoPath(projection);
-    const paths = algeriaLayer.selectChildren("path").data([feature], (d) => d.id);
-    paths
-      .enter()
-      .append("path")
-      .attr("class", "algeria-wilaya-path")
-      .merge(paths)
-      .interrupt()
-      .attr("d", path)
-      .attr("fill", algeriaWilayaColor(feature.id))
-      .attr("opacity", 1)
-      .on("mousemove", (event) => {
-        tooltip.style.display = "block";
-        tooltip.style.left = `${event.pageX + 12}px`;
-        tooltip.style.top = `${event.pageY + 12}px`;
-        tooltip.innerHTML = algeriaWilayaTooltipHtml(feature);
-      })
-      .on("mouseleave", () => {
-        tooltip.style.display = "none";
-      })
-      .on("click", null);
-    paths.exit().remove();
-  });
-}
-
-function renderAlgeriaWilayaDetailPanel(feature) {
-  const el = document.getElementById("algeria-wilaya-detail");
-  if (!el) return;
-  el.innerHTML = `
-    <h4>${feature.properties.name}</h4>
-    <p class="hint">2026 People's National Assembly Election &middot; Held July 2, 2026</p>
-  `;
-}
-
-// One constituency's seats by party and its elected deputies, grouped by
-// party. Used for a wilaya's own constituency and for the new 2021 wilayas
-// that have a constituency but no outline.
-function algeriaConstituencyHtml(c) {
-  const rows = c.partySeats
-    .map((p) => `<div class="candidate-row"><span><span class="candidate-photo" style="background:${p.color}; display:inline-block;"></span>${p.name} (${p.abbrev})</span><span>${p.seats} seat${p.seats === 1 ? "" : "s"}</span></div>`)
-    .join("");
-  const names = c.partySeats
-    .map((p) => {
-      const members = c.deputies.filter((d) => d.abbrev === p.abbrev).map((d) => d.name).join(", ");
-      return `<div class="hint"><strong>${p.abbrev}:</strong> ${members}</div>`;
-    })
-    .join("");
-  const fmt = (n) => (n != null ? n.toLocaleString() : "n/a");
-  const invalid = c.votesCast != null && c.validVotes != null ? c.votesCast - c.validVotes : null;
-  const voteRows = `
-    <div class="candidate-row"><span>Registered voters</span><span>${fmt(c.electorate)}</span></div>
-    <div class="candidate-row"><span>Votes cast${c.turnoutPct != null ? ` (${c.turnoutPct.toFixed(2)}% turnout)` : ""}</span><span>${fmt(c.votesCast)}</span></div>
-    <div class="candidate-row"><span>Valid votes</span><span>${fmt(c.validVotes)}</span></div>
-    <div class="candidate-row"><span>Invalid or blank</span><span>${fmt(invalid)}</span></div>`;
-  return `
-    <div class="candidate-list-scroll">${rows}</div>
-    <p class="hint">Party vote totals unavailable</p>
-    <details><summary class="hint">Elected deputies</summary>${names}</details>
-  `;
-}
-
-function renderAlgeriaWilayaInfo(feature) {
-  const el = document.getElementById("algeria-candidate-list");
-  if (!el) return;
-  const props = feature.properties;
-  const c = algeriaConstituencyForWilaya(feature.id);
-  const news = algeriaNewWilayasWithin(feature.id);
-  const newSections = news
-    .map((n) => `<h4 style="margin-top:0.9rem;">${n.name} <span class="hint">(new wilaya, ${n.seats} seats)</span></h4>${algeriaConstituencyHtml(n)}`)
-    .join("");
-  const plural = news.length > 1;
-  const newNote = news.length
-    ? `<p class="hint">${news.map((n) => n.name).join(" and ")} ${plural ? "were" : "was"} created from part of ${props.name} in 2021. The boundary file has no outline for ${plural ? "them" : "it"}, so ${plural ? "their" : "its"} results are listed here instead.</p>`
-    : "";
-  const back = `<p class="hint"><a href="#" id="algeria-back-to-summary-link">Back to national summary</a></p>`;
-  el.innerHTML = c
-    ? `<h3>${props.name}</h3>${algeriaConstituencyHtml(c)}${newNote}${newSections}${back}`
-    : `<h3>${props.name}</h3><p class="hint">No constituency result available.</p>${back}`;
-  const backLink = document.getElementById("algeria-back-to-summary-link");
-  if (backLink) {
-    backLink.addEventListener("click", (event) => {
-      event.preventDefault();
-      renderAlgeriaNationalSummary();
-    });
-  }
-}
-
-function enterAlgeriaWilayaDetail(wilayaId) {
-  return selectParliamentaryLeaf("algeria", wilayaId, () => fetchAlgeriaGeojson(), geojson => {
-    const feature = geojson.features.find(f => f.id === wilayaId);
-    if (!feature) return false;
-    renderAlgeriaWilayaDetailPanel(feature);
-    renderAlgeriaWilayaInfo(feature);
-  });
-}
-
-// One real party/bloc's own row in the national summary -- real leader
-// name, real 2021 baseline seats, real 2026 votes/seats/seat-change
-// (see app/services/algeria_client.py's own docstring for how these are
-// scraped/matched). This election is already complete/certified, unlike
-// Morocco's own still-upcoming one, so every real row here always shows
-// a real final number, never a "TBD" placeholder.
-function algeriaPartyRowHtml(party, isLeader) {
-  const color = party.color || ALGERIA_DEFAULT_COLOR;
-  const rgb = hexToRgb(color);
-  let rowStyle = "";
-  let badge = "";
-  if (isLeader) {
-    rowStyle = ` style="--winner-bg: rgba(${rgb.join(",")}, 0.15); --winner-border: rgba(${rgb.join(",")}, 0.55);"`;
-    badge = `<span class="badge badge-winner" style="background:${color};color:${contrastTextColor(rgb)}">LEADING</span>`;
-  }
-  const swatchHtml = `<span class="candidate-photo" style="background:${color}; display:inline-block;"></span>`;
-  const leaderLine = party.leader ? `${party.leader}` : "";
-  const seatsLine = `${party.seats} seat${party.seats === 1 ? "" : "s"}`;
-  const change = party.seatChange;
-  const changeHtml = change == null
-    ? "New for 2026"
-    : change > 0 ? `<span class="seat-change up">&#9650; +${change} seat${change === 1 ? "" : "s"}</span>`
-    : change < 0 ? `<span class="seat-change down">&#9660; ${Math.abs(change)} seat${change === -1 ? "" : "s"}</span>`
-    : `<span class="seat-change flat">&#177;0 seats</span>`;
-  return parliamentPartyRowHtml({
-    color, photoHtml: swatchHtml, label: leaderLine ? `${leaderLine} (${party.abbrev})` : party.abbrev, badge, rowClass: isLeader ? " winner" : "", rowStyle,
-    votes: party.votes != null ? party.votes : null, pct: party.pct != null ? party.pct : null, seatsText: seatsLine,
-    changeHtml: Number.isInteger(party.lastElection2021Seats)
-      ? parliamentChangeSinceLast(party.seats, party.lastElection2021Seats)
-      : parliamentSeatChangeHtml({seatChange:change}, "line"), share: null,
-  });
-}
-
-function renderAlgeriaNationalSummary() {
-  const el = document.getElementById("algeria-candidate-list");
-  if (!el || !algeriaResults) return;
-  const parties = algeriaResults.parties.slice().sort((a,b) => b.seats-a.seats);
-  const leader = parties.reduce((best, p) => (p.seats > best.seats ? p : best), parties[0]);
-  const rows = parties.map((p) => algeriaPartyRowHtml(p, p === leader)).join("");
-  const turnout = algeriaResults.turnoutPct != null ? `${algeriaResults.turnoutPct.toFixed(2)}% turnout` : "";
-  const newWilayas = (algeriaResults.constituencies || []).filter((c) => c.parentWilayaId);
-  const newWilayaBlock = newWilayas.length
-    ? `<details><summary class="hint">${newWilayas.length} new 2021 wilayas without a map outline</summary>${newWilayas
-        .map((n) => `<h4 style="margin-top:0.7rem;">${n.name} <span class="hint">(${n.seats} seats)</span></h4>${algeriaConstituencyHtml(n)}`)
-        .join("")}</details>`
-    : "";
-  el.innerHTML = `
-    <h3>Nationwide Results</h3>
-    <div class="candidate-list-scroll">${rows}</div>
-  `;
-}
-
-function renderAlgeriaTopMap() {
-  Promise.all([fetchAlgeriaGeojson(), fetchAlgeriaResults()]).then(([geojson]) => renderAlgeriaWilayas(geojson));
-}
-
-function renderAlgeriaTopSidebar() {
-  fetchAlgeriaResults().then(() => {
-    renderAlgeriaNationalSummary();
-    renderAlgeriaDiasporaInsets();
-  });
-}
-
-// Algeria's 8 diaspora electoral zones (constituencies 71-78, 12 of the 407
-// seats) -- one small world-map inset per zone with that zone's countries
-// highlighted, same corner-widget convention as Peru/Colombia/Portugal's
-// overseas insets. The three France zones cover the same country (they
-// split it by consulate district, which this app has no boundaries for),
-// so each is labeled rather than drawn differently. Filled with the party
-// holding most of the zone's seats, or neutral grey when they are split.
-const ALGERIA_DIASPORA_TIED_COLOR = "#9aa0a6";
-let selectedAlgeriaDiasporaId = null;
-
-function algeriaDiasporaZoneColor(zone) {
-  return parliamentaryVoteColor(zone.partyVotes || []);
-}
-
-function algeriaDiasporaTooltipHtml(zone) {
-  const rows = zone.deputies
-    .map((d) => `<div class="tooltip-candidate"><span class="candidate-photo" style="background:${d.color}; display:inline-block;"></span>${d.name} (${d.abbrev}${d.listName ? ` — ${d.listName}` : ""})</div>`)
-    .join("");
-  const turnout = zone.turnoutPct != null ? `<div class="hint">Turnout: ${zone.turnoutPct.toFixed(2)}% of ${zone.electorate.toLocaleString()} registered</div>` : "";
-  return `<strong>${zone.label}</strong><div class="hint">${zone.seats} seat${zone.seats === 1 ? "" : "s"} &middot; ${zone.coverage}</div>${rows}${turnout}<div class="tooltip-more">Click for zone results</div>`;
-}
-
-function renderAlgeriaDiasporaDetail(zone) {
-  const el = document.getElementById("algeria-candidate-list");
-  if (!el) return;
-  const rows = zone.deputies
-    .map((d) => `<div class="candidate-row"><span><span class="candidate-photo" style="background:${d.color}; display:inline-block;"></span>${d.name}</span><span>${d.abbrev}${d.listName ? ` (${d.listName})` : ""}</span></div>`)
-    .join("");
-  const cast = zone.votesCast != null ? `${zone.votesCast.toLocaleString()} votes cast, ${zone.validVotes.toLocaleString()} valid` : "";
-  el.innerHTML = `
-    <h3>${zone.label}</h3>
-    <p class="hint">Diaspora constituency ${zone.number} &middot; ${zone.seats} seat${zone.seats === 1 ? "" : "s"} &middot; ${zone.coverage}</p>
-    <div class="candidate-list-scroll">${rows}</div>
-    <p class="hint">${zone.electorate.toLocaleString()} registered voters &middot; ${zone.turnoutPct.toFixed(2)}% turnout${cast ? ` &middot; ${cast}` : ""}</p>
-    <p class="hint">The source publishes the elected deputies for each diaspora zone, not each list's vote count.</p>
-    <p class="hint"><a href="#" id="algeria-back-to-summary-link">Back to national summary</a></p>
-  `;
-  const backLink = document.getElementById("algeria-back-to-summary-link");
-  if (backLink) {
-    backLink.addEventListener("click", (event) => {
-      event.preventDefault();
-      selectedAlgeriaDiasporaId = null;
-      updateAlgeriaDiasporaSelection();
-      renderAlgeriaNationalSummary();
-    });
-  }
-}
-
-function updateAlgeriaDiasporaSelection() {
-  document.querySelectorAll("#algeria-overseas-insets .algeria-inset-box").forEach((box) => {
-    box.classList.toggle("selected", box.dataset.zoneId === selectedAlgeriaDiasporaId);
-  });
-}
-
-let franceRegionsGeojson = null;
-function fetchFranceRegionsGeojson() {
-  if (franceRegionsGeojson) return Promise.resolve(franceRegionsGeojson);
-  return fetchCountryGeometry("france_regions.geojson")
-    .then((g) => {
-      franceRegionsGeojson = g;
-      return g;
-    });
-}
-
-function renderAlgeriaDiasporaInsets() {
-  const container = document.getElementById("algeria-overseas-insets");
-  if (!container) return;
-  Promise.all([fetchAlgeriaResults(), fetchWorldGeojson(), fetchFranceRegionsGeojson()]).then(([results, world, france]) => {
-    const zones = results.diasporaZones || [];
-    container.innerHTML = "";
-    // Each inset shows only the area its zone covers, fit to fill the box:
-    // the zone's countries, or for the France zones just the French regions
-    // its consulates sit in. The projection is rotated to the zone's own
-    // centre so zones spanning the antimeridian (Americas, Asia/Oceania,
-    // Russia) stay in one piece. A very wide area (Zone 7 with Russia)
-    // gets a box spanning both columns so it can fill it.
-    const frenchRegions = france.features;
-    zones.forEach((zone) => {
-      const members = new Set(zone.countries);
-      const regionIds = new Set(zone.frenchRegions || []);
-      // Keep only European polygons (lat > 30, lon between -12 and 200) of the
-      // European zones' countries.
-      const europeanPart = (f) => {
-        const polys = f.geometry.type === "MultiPolygon" ? f.geometry.coordinates : [f.geometry.coordinates];
-        const keep = polys.filter((c) => {
-          const [lon, lat] = d3.geoCentroid({ type: "Polygon", coordinates: c });
-          return lat > 30 && lon > -12 && lon < 200;
-        });
-        return { type: "Feature", id: f.id, properties: f.properties, geometry: { type: "MultiPolygon", coordinates: keep } };
-      };
-      const features = regionIds.size
-        ? frenchRegions.filter((f) => regionIds.has(f.id))
-        : world.features.filter((f) => members.has(f.id)).map((f) => (zone.europeOnly ? europeanPart(f) : f));
-      const collection = { type: "FeatureCollection", features };
-      const centre = d3.geoCentroid(collection);
-      const fitTo = (w, h) => d3.geoMercator().rotate([-centre[0], 0]).fitExtent([[3, 3], [w - 3, h - 3]], collection);
-      const probe = d3.geoPath(fitTo(1000, 1000)).bounds(collection);
-      const aspect = (probe[1][0] - probe[0][0]) / Math.max(1, probe[1][1] - probe[0][1]);
-      const wide = aspect > 2.4;
-      const height = 75;
-      // A wide box is sized to the area's own aspect ratio so it fills the box.
-      const width = wide ? Math.round(height * aspect) + 6 : 130;
-      const projection = fitTo(width, height);
-      const path = d3.geoPath(projection);
-      const fill = algeriaDiasporaZoneColor(zone);
-      const box = document.createElement("div");
-      box.className = `algeria-inset-box${wide ? " wide" : ""}`;
-      box.dataset.zoneId = zone.id;
-      box.innerHTML = `<svg></svg><div class="algeria-inset-label">${zone.shortName}</div>`;
-      container.appendChild(box);
-      d3.select(box.querySelector("svg"))
-        .attr("viewBox", `0 0 ${width} ${height}`)
-        .selectAll("path")
-        .data(features)
-        .enter()
-        .append("path")
-        .attr("d", path)
-        .attr("fill", fill)
-        .attr("stroke", "rgba(0,0,0,0.45)")
-        .attr("stroke-width", 0.4);
-      box.addEventListener("mousemove", (event) => {
-        tooltip.style.display = "block";
-        tooltip.style.left = `${event.pageX + 12}px`;
-        tooltip.style.top = `${event.pageY + 12}px`;
-        tooltip.innerHTML = algeriaDiasporaTooltipHtml(zone);
-      });
-      box.addEventListener("mouseleave", () => {
-        tooltip.style.display = "none";
-      });
-      box.addEventListener("click", () => {
-        selectedAlgeriaDiasporaId = zone.id;
-        updateAlgeriaDiasporaSelection();
-        renderAlgeriaDiasporaDetail(zone);
-      });
-    });
-    updateAlgeriaDiasporaSelection();
-    placeAlgeriaDiasporaPanel();
-  });
-}
-
-function backToAlgeriaWilayaMap() {
-  algeriaView = "wilayas";
-  currentAlgeriaWilayaId = null;
-  appLayout.classList.remove("algeria-wilaya-selected");
-  setBackButtonLabel("World Map");
-  hideCountryResultsPanel();
-  tooltip.style.display = "none";
-  const algeriaWilayaDetailEl = document.getElementById("algeria-wilaya-detail");
-  if (algeriaWilayaDetailEl) algeriaWilayaDetailEl.innerHTML = "";
-  resetCountySelectMode();
-  renderAlgeriaTopMap();
-  renderAlgeriaTopSidebar();
-}
-
-let algeriaView = "wilayas"; // "wilayas" | "wilaya-detail"
-let currentAlgeriaWilayaId = null;
-
-function enterAlgeriaFromWorld() {
-  prepareCountryMapEntry();
-  resetZoom();
-  hideCountryResultsPanel();
-  tooltip.style.display = "none";
-  showingWorld = false;
-  worldLayer.style("display", "none");
-  worldLakesLayer.style("display", "none");
-  worldBordersLayer.style("display", "none");
-  if (nationalLegendPanelEl) nationalLegendPanelEl.classList.add("hidden");
-  mode = "country";
-  activeCountryMap = "algeria";
-  appLayout.classList.add("country-mode");
-  appLayout.classList.add("algeria-mode");
-  appLayout.classList.remove("peru-mode");
-  appLayout.classList.remove("colombia-mode");
-  appLayout.classList.remove("uk-mode");
-  appLayout.classList.remove("brazil-mode");
-  appLayout.classList.remove("hungary-mode");
-  appLayout.classList.remove("thailand-mode");
-  appLayout.classList.remove("malta-mode");
-  appLayout.classList.remove("denmark-mode");
-  appLayout.classList.remove("faroe-mode");
-  appLayout.classList.remove("japan-mode");
-  appLayout.classList.remove("iceland-mode");
-  appLayout.classList.remove("portugal-mode");
-  appLayout.classList.remove("barbados-mode");
-  appLayout.classList.remove("costarica-mode");
-  appLayout.classList.remove("nepal-mode");
-  appLayout.classList.remove("germany-mode");
-  appLayout.classList.remove("sweden-mode");
-  appLayout.classList.remove("russia-mode");
-  appLayout.classList.remove("morocco-mode");
-  appLayout.classList.remove("algeria-election-selected");
-  appLayout.classList.remove("algeria-wilaya-selected");
-  algeriaView = "wilayas";
-  currentAlgeriaWilayaId = null;
-  selectedAlgeriaDiasporaId = null;
-  document.querySelectorAll("#algeria-office-toggle button").forEach((b) => b.classList.remove("active"));
-  setBackButtonLabel("World Map");
-  const algeriaWilayaDetailEl = document.getElementById("algeria-wilaya-detail");
-  if (algeriaWilayaDetailEl) algeriaWilayaDetailEl.innerHTML = "";
-  const algeriaCandidateListEl = document.getElementById("algeria-candidate-list");
-  if (algeriaCandidateListEl) algeriaCandidateListEl.innerHTML = "";
-  resetCountySelectMode();
-  setWorldNavVisible(false);
-  if (navDropdownElectionEl) navDropdownElectionEl.classList.add("hidden");
-  if (algeriaTopbarLabelEl) algeriaTopbarLabelEl.classList.remove("hidden");
-  document.title = "2026 Midterms — Algeria";
-  renderAlgeriaSilhouette();
-}
-
 // Antigua and Barbuda -- 2026 general election, held 30 April 2026 --
 // already complete/certified. Real national party summary AND a real,
 // genuine result for every one of the real 17 single-member
 // constituencies (see app/services/antigua_client.py's own module
-// docstring) -- a real step up from Morocco's/Algeria's own national-
+// docstring) -- a real step up from Morocco's own national-
 // only builds. The map itself now has its own real distinct shape for
 // every one of those same real 17 constituencies too (see ingestion/
 // build_antigua_election_results.py's own module docstring for the
@@ -25201,7 +24645,6 @@ function enterAntiguaFromWorld() {
   appLayout.classList.remove("sweden-mode");
   appLayout.classList.remove("russia-mode");
   appLayout.classList.remove("morocco-mode");
-  appLayout.classList.remove("algeria-mode");
   appLayout.classList.remove("antigua-election-selected");
   appLayout.classList.remove("antigua-constituency-selected");
   antiguaView = "constituencies";
@@ -25620,7 +25063,6 @@ function enterKazakhstanFromWorld() {
   appLayout.classList.remove("sweden-mode");
   appLayout.classList.remove("russia-mode");
   appLayout.classList.remove("morocco-mode");
-  appLayout.classList.remove("algeria-mode");
   appLayout.classList.remove("antigua-mode");
   appLayout.classList.remove("kazakhstan-election-selected");
   appLayout.classList.remove("kazakhstan-region-selected");
@@ -27688,7 +27130,6 @@ function enterIsraelFromWorld() {
   appLayout.classList.remove("sweden-mode");
   appLayout.classList.remove("russia-mode");
   appLayout.classList.remove("morocco-mode");
-  appLayout.classList.remove("algeria-mode");
   appLayout.classList.remove("antigua-mode");
   appLayout.classList.remove("kazakhstan-mode");
   appLayout.classList.remove("israel-election-selected");
@@ -28350,7 +27791,6 @@ function enterNzFromWorld() {
   appLayout.classList.remove("sweden-mode");
   appLayout.classList.remove("russia-mode");
   appLayout.classList.remove("morocco-mode");
-  appLayout.classList.remove("algeria-mode");
   appLayout.classList.remove("antigua-mode");
   appLayout.classList.remove("kazakhstan-mode");
   appLayout.classList.remove("israel-mode");
@@ -28552,14 +27992,9 @@ function renderWorld(geojson, lakesGeojson) {
       // Morocco's real 2026 general election was held 23 September 2026;
       // green once real seat results are in, orange before that.
       if (d.id === "MAR") return moroccoIsDecided() ? PERU_ACCENT_GREEN : STATUS_COLORS.UPCOMING;
-      // Algeria's real 2026 People's National Assembly election (2 July
-      // 2026) already happened and is certified -- same "results are
-      // in" green as Denmark/Hungary/every other already-decided
-      // country here.
-      if (d.id === "DZA") return PERU_ACCENT_GREEN;
       // Antigua and Barbuda's real 2026 general election (30 April 2026)
       // already happened and is certified -- same "results are in"
-      // green as Algeria/every other already-decided country here.
+      // green as every other already-decided country here.
       if (d.id === "ATG") return PERU_ACCENT_GREEN;
       // Kazakhstan's real 2026 Kurultai election (23 August 2026)
       // already happened and is certified -- same "results are in"
@@ -28591,14 +28026,14 @@ function renderWorld(geojson, lakesGeojson) {
       return STATUS_COLORS.NO_DATA;
     })
     .on("mousemove", (event, d) => {
-      if (!WORLD_2026_SHELLS[d.id] && d.id !== "USA" && d.id !== "PER" && d.id !== "COL" && d.id !== "GBR" && d.id !== "BRA" && d.id !== "HUN" && d.id !== "THA" && d.id !== "MLT" && d.id !== "DNK" && d.id !== "FRO" && d.id !== "JPN" && d.id !== "ISL" && d.id !== "PRT" && d.id !== "BRB" && d.id !== "CRI" && d.id !== "NPL" && d.id !== "DEU" && d.id !== "SWE" && d.id !== "RUS" && d.id !== "MAR" && d.id !== "DZA" && d.id !== "ATG" && d.id !== "KAZ" && d.id !== "ISR" && d.id !== "NZL" && d.id !== "ESP" && d.id !== "CAN" && d.id !== "SRB" && d.id !== "AUS" && d.id !== "LVA" && d.id !== "BGR") {
+      if (!WORLD_2026_SHELLS[d.id] && d.id !== "USA" && d.id !== "PER" && d.id !== "COL" && d.id !== "GBR" && d.id !== "BRA" && d.id !== "HUN" && d.id !== "THA" && d.id !== "MLT" && d.id !== "DNK" && d.id !== "FRO" && d.id !== "JPN" && d.id !== "ISL" && d.id !== "PRT" && d.id !== "BRB" && d.id !== "CRI" && d.id !== "NPL" && d.id !== "DEU" && d.id !== "SWE" && d.id !== "RUS" && d.id !== "MAR" && d.id !== "ATG" && d.id !== "KAZ" && d.id !== "ISR" && d.id !== "NZL" && d.id !== "ESP" && d.id !== "CAN" && d.id !== "SRB" && d.id !== "AUS" && d.id !== "LVA" && d.id !== "BGR") {
         tooltip.style.display = "none";
         return;
       }
       tooltip.style.display = "block";
       tooltip.style.left = `${event.pageX + 12}px`;
       tooltip.style.top = `${event.pageY + 12}px`;
-      tooltip.innerHTML = WORLD_2026_SHELLS[d.id] ? WORLD_2026_SHELLS[d.id].tooltipHtml() : d.id === "USA" ? worldUsTooltipHtml(usElectionSummary) : d.id === "PER" ? worldPeruTooltipHtml() : d.id === "COL" ? worldColombiaTooltipHtml() : d.id === "BRA" ? worldBrazilTooltipHtml() : d.id === "HUN" ? worldHungaryTooltipHtml() : d.id === "THA" ? worldThailandTooltipHtml() : d.id === "MLT" ? worldMaltaTooltipHtml() : d.id === "DNK" ? worldDenmarkTooltipHtml() : d.id === "FRO" ? worldFaroeTooltipHtml() : d.id === "JPN" ? worldJapanTooltipHtml() : d.id === "ISL" ? worldIcelandTooltipHtml() : d.id === "PRT" ? worldPortugalTooltipHtml() : d.id === "BRB" ? worldBarbadosTooltipHtml() : d.id === "CRI" ? worldCostaRicaTooltipHtml() : d.id === "NPL" ? worldNepalTooltipHtml() : d.id === "DEU" ? worldGermanyTooltipHtml() : d.id === "SWE" ? worldSwedenTooltipHtml() : d.id === "RUS" ? worldRussiaTooltipHtml() : d.id === "MAR" ? worldMoroccoTooltipHtml() : d.id === "DZA" ? worldAlgeriaTooltipHtml() : d.id === "ATG" ? worldAntiguaTooltipHtml() : d.id === "KAZ" ? worldKazakhstanTooltipHtml() : d.id === "ISR" ? worldIsraelTooltipHtml() : d.id === "NZL" ? worldNzTooltipHtml() : d.id === "ESP" ? worldSpainTooltipHtml() : d.id === "CAN" ? worldCanadaTooltipHtml() : d.id === "SRB" ? worldSerbiaTooltipHtml() : d.id === "AUS" ? worldAustraliaTooltipHtml() : d.id === "LVA" ? worldLatviaTooltipHtml() : d.id === "BGR" ? worldBulgariaTooltipHtml() : worldUkTooltipHtml();
+      tooltip.innerHTML = WORLD_2026_SHELLS[d.id] ? WORLD_2026_SHELLS[d.id].tooltipHtml() : d.id === "USA" ? worldUsTooltipHtml(usElectionSummary) : d.id === "PER" ? worldPeruTooltipHtml() : d.id === "COL" ? worldColombiaTooltipHtml() : d.id === "BRA" ? worldBrazilTooltipHtml() : d.id === "HUN" ? worldHungaryTooltipHtml() : d.id === "THA" ? worldThailandTooltipHtml() : d.id === "MLT" ? worldMaltaTooltipHtml() : d.id === "DNK" ? worldDenmarkTooltipHtml() : d.id === "FRO" ? worldFaroeTooltipHtml() : d.id === "JPN" ? worldJapanTooltipHtml() : d.id === "ISL" ? worldIcelandTooltipHtml() : d.id === "PRT" ? worldPortugalTooltipHtml() : d.id === "BRB" ? worldBarbadosTooltipHtml() : d.id === "CRI" ? worldCostaRicaTooltipHtml() : d.id === "NPL" ? worldNepalTooltipHtml() : d.id === "DEU" ? worldGermanyTooltipHtml() : d.id === "SWE" ? worldSwedenTooltipHtml() : d.id === "RUS" ? worldRussiaTooltipHtml() : d.id === "MAR" ? worldMoroccoTooltipHtml() : d.id === "ATG" ? worldAntiguaTooltipHtml() : d.id === "KAZ" ? worldKazakhstanTooltipHtml() : d.id === "ISR" ? worldIsraelTooltipHtml() : d.id === "NZL" ? worldNzTooltipHtml() : d.id === "ESP" ? worldSpainTooltipHtml() : d.id === "CAN" ? worldCanadaTooltipHtml() : d.id === "SRB" ? worldSerbiaTooltipHtml() : d.id === "AUS" ? worldAustraliaTooltipHtml() : d.id === "LVA" ? worldLatviaTooltipHtml() : d.id === "BGR" ? worldBulgariaTooltipHtml() : worldUkTooltipHtml();
     })
     .on("mouseleave", () => {
       tooltip.style.display = "none";
@@ -28624,7 +28059,6 @@ function renderWorld(geojson, lakesGeojson) {
       else if (d.id === "SWE") enterSwedenFromWorld();
       else if (d.id === "RUS") enterRussiaFromWorld();
       else if (d.id === "MAR") enterMoroccoFromWorld();
-      else if (d.id === "DZA") enterAlgeriaFromWorld();
       else if (d.id === "ATG") enterAntiguaFromWorld();
       else if (d.id === "KAZ") enterKazakhstanFromWorld();
       else if (d.id === "LVA") enterLatviaFromWorld();
@@ -28950,7 +28384,6 @@ function backToWorldMap() {
     swedenPrecinctsLayer.selectAll("path").remove();
     russiaLayer.style("display", "none");
     moroccoLayer.style("display", "none");
-    algeriaLayer.style("display", "none");
     antiguaLayer.style("display", "none");
     kazakhstanLayer.style("display", "none");
     latviaLayer.style("display", "none");
@@ -29015,7 +28448,6 @@ function backToWorldMap() {
     appLayout.classList.remove("sweden-mode");
     appLayout.classList.remove("russia-mode");
     appLayout.classList.remove("morocco-mode");
-    appLayout.classList.remove("algeria-mode");
     appLayout.classList.remove("antigua-mode");
     appLayout.classList.remove("kazakhstan-mode");
     appLayout.classList.remove("latvia-mode");
@@ -29109,8 +28541,6 @@ function backToWorldMap() {
     appLayout.classList.remove("russia-region-selected");
     appLayout.classList.remove("morocco-election-selected");
     appLayout.classList.remove("morocco-region-selected");
-    appLayout.classList.remove("algeria-election-selected");
-    appLayout.classList.remove("algeria-wilaya-selected");
     appLayout.classList.remove("antigua-election-selected");
     appLayout.classList.remove("antigua-constituency-selected");
     appLayout.classList.remove("kazakhstan-election-selected");
@@ -29158,8 +28588,6 @@ function backToWorldMap() {
     currentRussiaDistrictNumber = null;
     moroccoView = "regions";
     currentMoroccoRegionId = null;
-    algeriaView = "wilayas";
-    currentAlgeriaWilayaId = null;
     antiguaView = "constituencies";
     currentAntiguaConstituencyId = null;
     kazakhstanView = "regions";
@@ -29188,7 +28616,6 @@ function backToWorldMap() {
     if (swedenTopbarLabelEl) swedenTopbarLabelEl.classList.add("hidden");
     if (russiaTopbarLabelEl) russiaTopbarLabelEl.classList.add("hidden");
     if (moroccoTopbarLabelEl) moroccoTopbarLabelEl.classList.add("hidden");
-    if (algeriaTopbarLabelEl) algeriaTopbarLabelEl.classList.add("hidden");
     if (antiguaTopbarLabelEl) antiguaTopbarLabelEl.classList.add("hidden");
     if (kazakhstanTopbarLabelEl) kazakhstanTopbarLabelEl.classList.add("hidden");
     if (latviaTopbarLabelEl) latviaTopbarLabelEl.classList.add("hidden");
@@ -34121,9 +33548,13 @@ function measureHeaderHtml(data) {
   // The measure's full ballot wording is not shown: a short plain-language summary is (what it is about, what a Yes vote would do, what a No vote would do), written from that wording
   // and kept in ingestion/ballot_measure_summaries.json. A measure with no summary on file shows its title alone -- nothing is guessed.
   const summary = data.ballot_summary;
-  if (!summary) return `<h3>${data.title}</h3>`;
+  // A measure that needs more than a simple majority says so in a pill between its name and its summary ("60% rule").
+  const rule = data.pass_rule
+    ? `<div class="measure-pass-rule"><span class="badge badge-pass-rule" title="Share of the vote Yes needs to pass">${escapeHtmlAttr(data.pass_rule)}</span></div>`
+    : "";
+  if (!summary) return `<h3>${data.title}</h3>${rule}`;
   const part = (label, cls, text) => `<div class="measure-summary-part ${cls}"><span class="measure-summary-label">${label}</span><span>${escapeHtmlAttr(text)}</span></div>`;
-  return `<h3>${data.title}</h3><div class="measure-summary">${part("About", "about", summary.about)}${part("If Yes", "yes", summary.yes)}${part("If No", "no", summary.no)}</div>`;
+  return `<h3>${data.title}</h3>${rule}<div class="measure-summary">${part("About", "about", summary.about)}${part("If Yes", "yes", summary.yes)}${part("If No", "no", summary.no)}</div>`;
 }
 
 // A Margin Map hypothetical scenario is the first synthetic/derived numeric
@@ -35144,7 +34575,6 @@ const germanyTopbarLabelEl = document.getElementById("germany-topbar-label");
 const swedenTopbarLabelEl = document.getElementById("sweden-topbar-label");
 const russiaTopbarLabelEl = document.getElementById("russia-topbar-label");
 const moroccoTopbarLabelEl = document.getElementById("morocco-topbar-label");
-const algeriaTopbarLabelEl = document.getElementById("algeria-topbar-label");
 const antiguaTopbarLabelEl = document.getElementById("antigua-topbar-label");
 const kazakhstanTopbarLabelEl = document.getElementById("kazakhstan-topbar-label");
 const latviaTopbarLabelEl = document.getElementById("latvia-topbar-label");
@@ -36995,10 +36425,6 @@ backButton.addEventListener("click", () => {
     backToMoroccoRegionMap();
     return;
   }
-  if (mode === "country" && activeCountryMap === "algeria" && algeriaView === "wilaya-detail") {
-    backToAlgeriaWilayaMap();
-    return;
-  }
   if (mode === "country" && activeCountryMap === "antigua" && antiguaView === "constituency-detail") {
     backToAntiguaConstituencyMap();
     return;
@@ -37065,7 +36491,7 @@ function countryViewCurrent(key) {
 // Maps with inset maps whose default view and every election view share one layout: choosing an election only changes the shading, so nothing may move,
 // zoom or cross-fade (map_transitions.js fades the colours instead). A country added with insets draws its default view from its results renderer
 // (see renderPortugalSilhouette) and is listed here.
-const FIXED_LAYOUT_COUNTRY_MAPS = new Set(["peru", "colombia", "brazil", "portugal", "costarica", "elsalvador", "estonia", "bulgaria", "spain", "algeria", "denmark", "japan", "taiwan", "gambia", "angola"]);
+const FIXED_LAYOUT_COUNTRY_MAPS = new Set(["peru", "colombia", "brazil", "portugal", "costarica", "elsalvador", "estonia", "bulgaria", "spain", "denmark", "japan", "taiwan", "gambia", "angola"]);
 function electionChoiceKeepsMap() {
   return !showingWorld && mode === "country" && FIXED_LAYOUT_COUNTRY_MAPS.has(activeCountryMap);
 }
@@ -37536,15 +36962,6 @@ document.querySelectorAll('#russia-office-toggle button[data-office="HOUSE"]').f
 document.querySelectorAll('#morocco-office-toggle button[data-office="HOUSE"]').forEach((btn) => {
   btn.addEventListener("click", () => {
     setMoroccoTier(btn.dataset.granularity);
-  });
-});
-
-document.querySelectorAll('#algeria-office-toggle button[data-office="ASSEMBLY"]').forEach((btn) => {
-  btn.addEventListener("click", () => {
-    btn.classList.add("active");
-    appLayout.classList.add("algeria-election-selected");
-    renderAlgeriaTopMap();
-    renderAlgeriaTopSidebar();
   });
 });
 
@@ -38025,16 +37442,6 @@ function rerenderCurrentView(preserveZoom = false) {
         renderMoroccoTopMap();
       } else {
         renderMoroccoSilhouette();
-      }
-      return;
-    }
-    if (activeCountryMap === "algeria") {
-      if (algeriaView === "wilaya-detail" && currentAlgeriaWilayaId) {
-        renderAlgeriaWilayaDetail(currentAlgeriaWilayaId);
-      } else if (appLayout.classList.contains("algeria-election-selected")) {
-        renderAlgeriaTopMap();
-      } else {
-        renderAlgeriaSilhouette();
       }
       return;
     }
@@ -38728,7 +38135,7 @@ if (skipWorldMap) {
         // the rest of the 2026 country maps, so a calendar link (or any /?country=XXX link) opens each one directly
         USA: enterUnitedStatesFromWorld, GBR: enterUkFromWorld, DEU: enterGermanyFromWorld, PER: enterPeruFromWorld, COL: enterColombiaFromWorld, PRT: enterPortugalFromWorld, CRI: enterCostaRicaFromWorld,
         HUN: enterHungaryFromWorld, THA: enterThailandFromWorld, NPL: enterNepalFromWorld, MLT: enterMaltaFromWorld, DNK: enterDenmarkFromWorld, FRO: enterFaroeFromWorld, JPN: enterJapanFromWorld,
-        ISL: enterIcelandFromWorld, SWE: enterSwedenFromWorld, RUS: enterRussiaFromWorld, MAR: enterMoroccoFromWorld, DZA: enterAlgeriaFromWorld, ATG: enterAntiguaFromWorld, KAZ: enterKazakhstanFromWorld, BRB: enterBarbadosFromWorld };
+        ISL: enterIcelandFromWorld, SWE: enterSwedenFromWorld, RUS: enterRussiaFromWorld, MAR: enterMoroccoFromWorld, ATG: enterAntiguaFromWorld, KAZ: enterKazakhstanFromWorld, BRB: enterBarbadosFromWorld };
       if (typeof enterAngolaFromWorld === "function") enterByCode.AGO = enterAngolaFromWorld;           // static/js/angola.js
       LEGISLATIVE_EVENTS.filter((ev) => !ev.parent).forEach((ev) => { enterByCode[ev.iso3] = () => enterLegislativeShell(ev.key); });
       PRESIDENTIAL_EVENTS.forEach((ev) => { enterByCode[ev.iso3] = () => enterPresidentialShell(ev.key); });

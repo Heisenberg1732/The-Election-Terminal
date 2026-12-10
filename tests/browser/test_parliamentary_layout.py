@@ -15,7 +15,7 @@ OUT = ROOT / "output/audits/parliamentary_ui_2026-11-13"
 # name, entry, office selector, summary, year
 CASES = []
 for country in ("Hungary", "Thailand", "Nepal", "Malta", "Denmark", "Faroe", "Japan",
-                "Barbados", "Sweden", "Russia", "Morocco", "Algeria", "Antigua", "Kazakhstan", "Latvia", "Israel"):
+                "Barbados", "Sweden", "Russia", "Morocco", "Antigua", "Kazakhstan", "Latvia", "Israel"):
     prefix = country.lower()
     CASES.append((country, f"enter{country}FromWorld()", f"#{prefix}-office-toggle button", f"#{prefix}-candidate-list", 2026))
 CASES += [
@@ -350,7 +350,7 @@ def test_unreconciled_hungarian_children_fall_back_to_constituency_card(parliame
         page.close()
 
 
-@pytest.mark.parametrize("country", ["Uk", "Hungary", "Thailand", "Nepal", "Malta", "Denmark", "Faroe", "Japan", "Barbados", "Sweden", "Russia", "Morocco", "Algeria", "Antigua"])
+@pytest.mark.parametrize("country", ["Uk", "Hungary", "Thailand", "Nepal", "Malta", "Denmark", "Faroe", "Japan", "Barbados", "Sweden", "Russia", "Morocco", "Antigua"])
 def test_delayed_silhouette_cannot_replace_the_parliamentary_map(parliament_context, readonly_server, country):
     page = parliament_context.new_page()
     prefix = country.lower()

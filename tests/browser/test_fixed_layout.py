@@ -15,13 +15,12 @@ COUNTRIES = [  # entry function, layer key, unit path class, office button
     ("enterCostaRicaFromWorld", "costarica", "costarica-region-path", "PRESIDENT"),
     ("enterDenmarkFromWorld", "denmark", "denmark-district-path", "HOUSE"),
     ("enterJapanFromWorld", "japan", "japan-constituency-path", "HOUSE"),
-    ("enterAlgeriaFromWorld", "algeria", "algeria-wilaya-path", "ASSEMBLY"),
 ]
 # Where everything sits: the main map's shapes and every inset frame (baked into the map, or an inset map riding on it).
 PLACES = """cls => {
   const at = (e) => { const r = e.getBoundingClientRect(); return [Math.round(r.x), Math.round(r.y), Math.round(r.width), Math.round(r.height)]; };
   const units = [...document.querySelectorAll('#map svg.app-svg path.' + cls)];
-  const insets = [...document.querySelectorAll('#map g.baked-inset rect.baked-inset-frame, #denmark-overseas-insets > div, #japan-okinawa-inset, #algeria-overseas-insets > div')]
+  const insets = [...document.querySelectorAll('#map g.baked-inset rect.baked-inset-frame, #denmark-overseas-insets > div, #japan-okinawa-inset')]
     .filter((e) => e.getBoundingClientRect().width > 0).map(at);
   const shown = [...units, ...document.querySelectorAll('#map-widget-layer path, #map path.baked-overseas-path')].filter((p) => p.getBoundingClientRect().width > 0);
   return {shapes: units.map((p) => p.getAttribute('d')), boxes: units.map(at), insets, neutral: shown.every((p) => getComputedStyle(p).fill === 'rgb(217, 217, 217)'),
@@ -59,7 +58,4 @@ def test_choosing_the_election_moves_nothing(page, enter, key, cls, office):
     assert chosen["shapes"] == default["shapes"] and chosen["boxes"] == default["boxes"], "the map moved"
     assert chosen["insets"] == default["insets"] and (default["insets"] or key == "none"), "an inset map moved or is missing from the default view"
     assert not chosen["inert"], "results remain unselectable after choosing the election"
-    # Algeria has seat allocations but no verified local party vote totals:
-    # Party Strength must stay neutral instead of fabricating vote margins.
-    if key != "algeria":
-        assert not chosen["neutral"], "no results after choosing the election"
+    assert not chosen["neutral"], "no results after choosing the election"

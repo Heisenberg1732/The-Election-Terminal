@@ -53,7 +53,7 @@ def test_parliamentary_insets_and_seat_lists_ride_on_the_map():
     transform, instead of hiding once the map is zoomed."""
     css = (ROOT / "app" / "static" / "css" / "style.css").read_text(encoding="utf-8")
     layer = HTML.split('id="map-widget-layer"')[1].split("</aside>")[0].split('<aside class="county-panel"')[0]
-    for wid in ("spain-overseas-panel", "algeria-overseas-panel", "denmark-overseas-panel",
+    for wid in ("spain-overseas-panel", "denmark-overseas-panel",
                 "japan-okinawa-inset", "malta-gender-corrective-seats-panel", "thailand-partylist-seats-panel",
                 "nepal-partylist-seats-panel", "germany-partylist-seats-panel", "sweden-leveling-seats-panel",
                 "morocco-partylist-seats-panel", "russia-partylist-seats-panel", "nz-partylist-panel",

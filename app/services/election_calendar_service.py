@@ -31,7 +31,6 @@ MIN_YEAR, MAX_YEAR = 2000, 2100
 
 # Country result files that carry an election date (and, for Israel, the scheduled close): (file, country, flag, title).
 RESULT_FILES = [
-    ("algeria_election_results.json", "Algeria", "algeria.svg", "People's National Assembly Election"),
     ("angola_election_results.json", "Angola", "angola.svg", "General Election"),
     ("antigua_election_results.json", "Antigua and Barbuda", "antigua.svg", "House of Representatives Election"),
     ("brazil_election_results.json", "Brazil", "brazil.svg", "Presidential Election, First Round"),
@@ -81,7 +80,7 @@ JS_DATE_OBJECTS = [
 ]
 # The country (ISO3) whose map a calendar entry leads to, by the name used above (a province or state leads to its country's map).
 COUNTRY_ISO3 = {
-    "Angola": "AGO", "Israel": "ISR", "Brazil": "BRA", "Bulgaria": "BGR", "Serbia": "SRB", "Algeria": "DZA", "Antigua and Barbuda": "ATG", "Kazakhstan": "KAZ", "Morocco": "MAR", "New Zealand": "NZL",
+    "Angola": "AGO", "Israel": "ISR", "Brazil": "BRA", "Bulgaria": "BGR", "Serbia": "SRB", "Antigua and Barbuda": "ATG", "Kazakhstan": "KAZ", "Morocco": "MAR", "New Zealand": "NZL",
     "Scotland": "GBR", "Wales": "GBR", "El Salvador": "SLV", "Spain": "ESP", "Hungary": "HUN", "Thailand": "THA", "Nepal": "NPL", "Malta": "MLT", "Denmark": "DNK", "Faroe Islands": "FRO", "Japan": "JPN",
     "Iceland": "ISL", "Barbados": "BRB", "The Gambia": "GMB", "Sweden": "SWE", "France": "FRA", "United States": "USA",
 }
@@ -295,9 +294,9 @@ def _apply_polling_verification(events: list[dict], undated: list[dict]) -> list
                 event["title"] = event["title"].replace("(51 states)", "(50 states and D.C.)")
         result.append(event)
     for extra in review.get("additionalEvents", []):
-        result.append({**extra, "flag": _flag(extra.get("flag")), "status": "scheduled",
+        result.append({**extra, "flag": _flag(extra.get("flag")), "status": extra.get("status", "scheduled"),
                        "closes": _verified_closes(extra["date"], extra["closes"], checked),
-                       "source": extra["sources"][0], "sourceUrls": extra["sources"], "verifiedOn": checked})
+                       "source": extra["sources"][0], "sourceUrls": extra["sources"], "verifiedOn": extra.get("verifiedOn", checked)})
     return result
 
 

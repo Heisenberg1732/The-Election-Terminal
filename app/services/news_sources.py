@@ -46,7 +46,7 @@ def _the_local(code: str, country: str) -> Source:
 
 # The Guardian's page for each country (the three marked "local" below are its politics desks).
 _GUARDIAN_TAGS = {
-    "algeria": "Algeria", "andorra": "Andorra", "angola": "Angola", "antigua-and-barbuda": "Antigua and Barbuda", "argentina": "Argentina",
+    "andorra": "Andorra", "angola": "Angola", "antigua-and-barbuda": "Antigua and Barbuda", "argentina": "Argentina",
     "barbados": "Barbados", "brazil": "Brazil", "bulgaria": "Bulgaria", "burundi": "Burundi", "canada": "Canada", "colombia": "Colombia",
     "costa-rica": "Costa Rica", "denmark": "Denmark", "el-salvador": "El Salvador", "estonia": "Estonia", "faroe-islands": "Faroe Islands",
     "fiji": "Fiji", "finland": "Finland", "france": "France", "gambia": "The Gambia", "germany": "Germany", "greece": "Greece",
@@ -59,7 +59,7 @@ _GUARDIAN_TAGS = {
     "thailand": "Thailand", "timor-leste": "Timor-Leste", "united-arab-emirates": "United Arab Emirates",
 }
 
-_ALLAFRICA = {"algeria": "Algeria", "angola": "Angola", "burundi": "Burundi", "gambia": "The Gambia", "kenya": "Kenya", "lesotho": "Lesotho",
+_ALLAFRICA = {"angola": "Angola", "burundi": "Burundi", "gambia": "The Gambia", "kenya": "Kenya", "lesotho": "Lesotho",
               "libya": "Libya", "morocco": "Morocco", "southsudan": "South Sudan"}
 
 SOURCES: tuple[Source, ...] = (

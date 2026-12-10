@@ -4,7 +4,7 @@
   const roots = "#county-panel [id$='-candidate-list'], #canada-province-summary, #nz-party-vote-summary, #race-summary, #race-selector [id$='-detail'], #sweden-seats-panel";
   const parliamentaryCountries = new Set([
     "hungary", "thailand", "nepal", "malta", "denmark", "faroe", "japan", "barbados", "sweden",
-    "russia", "morocco", "algeria", "antigua", "kazakhstan", "latvia", "israel", "nz", "bulgaria", "serbia",
+    "russia", "morocco", "antigua", "kazakhstan", "latvia", "israel", "nz", "bulgaria", "serbia",
     "uk", "spain", "angola", "elsalvador", "italy", "poland", "estonia", "slovakia", "andorra", "switzerland", "germany", "canada", "australia",
   ]);
   const pending = new Set();
@@ -162,7 +162,7 @@
     const sources = {
       thailand: () => thailandNationalResults, nepal: () => nepalNationalResults,
       malta: () => maltaNationalResults, denmark: () => denmarkNationalResults, faroe: () => faroeNationalResults,
-      japan: () => japanNationalResults, russia: () => russiaResults, morocco: () => moroccoResults, algeria: () => algeriaResults,
+      japan: () => japanNationalResults, russia: () => russiaResults, morocco: () => moroccoResults,
       antigua: () => antiguaResults, kazakhstan: () => kazakhstanResults, nz: () => nzResults,
       israel: () => israelResults, serbia: () => serbiaResults, bulgaria: () => bulgariaResults,
       sweden: () => swedenResults, canada: () => currentCanadaProvinceId === "british_columbia" ? bcResults : quebecResults,
@@ -178,7 +178,7 @@
     const reporting = [...panel.querySelectorAll(":scope > .reporting, :scope > .nz-live-reporting, :scope > .nz-live-reporting .reporting")].map(el => el.textContent).join(" ");
     let final = data.status === "FINAL" || data.isFinal === true || data.final === true || data.national?.seats?.final === true || /\bFINAL\b|all counted/i.test(reporting);
     let totalSeats = data.totalSeats || data.national?.totalMandat || null;
-    if (["morocco", "algeria", "antigua", "kazakhstan"].includes(country)) {
+    if (["morocco", "antigua", "kazakhstan"].includes(country)) {
       final = totalSeats > 0 && data.parties?.length > 0
         && data.parties.reduce((sum, party) => sum + (party.totalSeats ?? party.seats ?? 0), 0) === totalSeats;
     }

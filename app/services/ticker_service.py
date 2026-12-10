@@ -389,7 +389,7 @@ def _world_headline_text(h: Headline) -> str:
 COUNTRY_SCOPE_NAMES = {
     "uk": "United Kingdom", "hungary": "Hungary", "thailand": "Thailand", "nepal": "Nepal", "malta": "Malta",
     "denmark": "Denmark", "faroe": "Faroe Islands", "japan": "Japan", "barbados": "Barbados", "sweden": "Sweden",
-    "russia": "Russia", "morocco": "Morocco", "algeria": "Algeria", "antigua": "Antigua and Barbuda",
+    "russia": "Russia", "morocco": "Morocco", "antigua": "Antigua and Barbuda",
     "kazakhstan": "Kazakhstan", "israel": "Israel", "nz": "New Zealand", "germany": "Germany", "spain": "Spain", "taiwan": "Taiwan", "gambia": "The Gambia",
     "portugal": "Portugal", "iceland": "Iceland", "peru": "Peru", "colombia": "Colombia", "costarica": "Costa Rica",
     "brazil": "Brazil", "canada": "Canada", "serbia": "Serbia", "australia": "Australia", "france": "France", "italy": "Italy", "elsalvador": "El Salvador",
