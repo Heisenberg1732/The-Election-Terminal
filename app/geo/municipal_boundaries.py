@@ -1,7 +1,7 @@
-"""Municipal boundaries for the "Subdivision by: Municipality" map (NJ, PA, IL, NY, MI, AR, OH).
+"""Municipal boundaries for the "Subdivision by: Municipality" map (NJ, PA, IL, NY, MI, AR, OH, WI).
 
 A municipality here is a Census county subdivision (cb_*_cousub_500k, the same source the New England town maps use): a township, city, town, borough or village that is its own governing unit
--- 564 in New Jersey, 2,572 in Pennsylvania, 1,694 in Illinois, 1,014 in New York, 1,540 in Michigan, 1,095 in Arkansas (where they are townships). Built once into compact GeoJSON files under
+-- 564 in New Jersey, 2,572 in Pennsylvania, 1,694 in Illinois, 1,014 in New York, 1,540 in Michigan, 1,095 in Arkansas (where they are townships), 1,912 in Wisconsin (towns, villages and cities, from the 2025 file). Built once into compact GeoJSON files under
 data/municipal_geo/ (one per state, plus one per congressional district, clipped to the district exactly as the county map's House view is):
 
 Ohio uses Census city/county parts and independent villages, with the remaining
@@ -15,11 +15,14 @@ Each feature's properties: fips (the 10-digit GEOID, the key results are stored 
 """
 from __future__ import annotations
 
+import io
 import json
 import sys
+import zipfile
 from pathlib import Path
 
 import geopandas as gpd
+import requests
 
 from app.geo import load_boundaries as lb
 from app.geo.display_geometry import simplify_coverage
@@ -33,7 +36,14 @@ MUNICIPAL_STATES: dict[str, tuple[str, str]] = {
     "36": ("New York", "town / city"),
     "39": ("Ohio", "municipality / township"),
     "42": ("Pennsylvania", "municipality"),
+    "55": ("Wisconsin", "town / village / city"),
 }
+# Wisconsin's results are by the municipalities it has now: the Village of Greenleaf is only in the 2025 file, and the whole Town of Campbell became the Village of French Island on
+# 21 May 2026 (Wisconsin DOA incorporation record), so that outline is renamed.
+NEWER_VINTAGE = {"55": "2025"}
+RENAMED = {"5506312300": ("French Island", "village")}
+# The leftover Town of Harrison in Calumet County is Lake Winnebago water with no residents and no wards: drawn, it is a grey patch that never has results.
+WATER_REMNANTS = {"5501532800"}
 OUT_DIR = Path(__file__).resolve().parents[2] / "data" / "municipal_geo"
 SIMPLIFY_DEG = 0.0008          # about 80 m: municipalities are far smaller than counties (which use 0.005), so the county tolerance would erase the small ones
 GRID = 1e-5                    # coordinate precision, about 1 m
@@ -57,10 +67,25 @@ def split_type(name: str, full: str) -> tuple[str, str | None]:
     return "municipality", full
 
 
+def _newer_subdivisions(state_fips: str, year: str) -> gpd.GeoDataFrame:
+    """The state's own cartographic file of a later vintage than the national one the other maps use."""
+    folder = lb.DATA_DIR / f"cb_{year}_{state_fips}_cousub_500k"
+    if not list(folder.glob("*.shp")):
+        response = requests.get(f"https://www2.census.gov/geo/tiger/GENZ{year}/shp/cb_{year}_{state_fips}_cousub_500k.zip", timeout=60)
+        response.raise_for_status()
+        folder.mkdir(parents=True, exist_ok=True)
+        with zipfile.ZipFile(io.BytesIO(response.content)) as archive:
+            archive.extractall(folder)
+    return gpd.read_file(next(folder.glob("*.shp"))).to_crs(epsg=4326)
+
+
 def _subdivisions(state_fips: str) -> gpd.GeoDataFrame:
     """The state's municipalities with display names, county names and simplified geometry."""
-    gdf = lb.load_county_subdivisions(state_fips)
-    gdf = gdf[(gdf["ALAND"] > 0) & (gdf["COUSUBFP"] != "00000")].copy()          # water-only and "county subdivisions not defined" rows are not places
+    year = NEWER_VINTAGE.get(state_fips)
+    gdf = _newer_subdivisions(state_fips, year) if year else lb.load_county_subdivisions(state_fips)
+    for geoid, (name, kind) in RENAMED.items():
+        gdf.loc[gdf["GEOID"] == geoid, ["NAME", "NAMELSAD"]] = [name, f"{name} {kind}"]
+    gdf = gdf[(gdf["ALAND"] > 0) & (gdf["COUSUBFP"] != "00000") & ~gdf["GEOID"].isin(WATER_REMNANTS)].copy()          # water-only and "county subdivisions not defined" rows are not places
     counties = lb.load_counties(state_fips=state_fips)
     if state_fips=='39':
         from app.geo.ohio_municipal_boundaries import reporting_units

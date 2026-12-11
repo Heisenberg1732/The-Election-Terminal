@@ -1,4 +1,4 @@
-"""Loads official municipal results (township / city / town / borough) for the "Subdivision by: Municipality" map of NJ, PA, IL, NY, MI and AR.
+"""Loads official municipal results (township / city / town / borough) for the "Subdivision by: Municipality" maps (app/geo/municipal_boundaries.MUNICIPAL_STATES).
 
 No state publishes these for all races in one place, so results arrive as official files (a county clerk's or a state's export) reduced to one CSV, one row per municipality and candidate:
 

@@ -2442,7 +2442,7 @@ document.addEventListener('click', event => {
   const office = event.target.closest && event.target.closest('#national-office-toggle [data-office]');
   if (office) warmNavigationOffice(office.dataset.office);
 }, true);
-// "Subdivision by": COUNTY (the default) or MUNICIPALITY, offered only for the states /api/subdivisions lists (NJ, PA, IL, NY, MI, OH, AR). The municipal map is the same map with a different
+// "Subdivision by": COUNTY (the default) or MUNICIPALITY, offered only for the states /api/subdivisions lists (NJ, PA, IL, NY, MI, OH, AR, WI). The municipal map is the same map with a different
 // unit: /api/state/{fips}/municipalities.geojson returns features with the county features' own properties, so shading, tooltips, the key and the detail panel need no second code path.
 let subdivisionMode = "COUNTY";
 let subdivisionStates = {}; // fips -> {name, label}
