@@ -3850,7 +3850,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 /* Overseas and island insets are part of the model; their flat frames step aside. */
 #map:has(> .population3d-host) #map-widget-layer :is(.japan-okinawa-inset, .spain-overseas-panel, .denmark-overseas-panel) { visibility: hidden; }
 
-/* "Subdivision by: County | Municipality" -- offered only on NJ, PA, IL, NY, MI and AR (JS sets .has-subdivisions from /api/subdivisions) and only on a U.S. state map. */
+/* "Subdivision by: County | Municipality" -- offered only on the states with a municipal map (JS sets .has-subdivisions from /api/subdivisions) and only on a U.S. state map. */
 #subdivision-toggle { display: none; flex-wrap: wrap; }
 #subdivision-toggle .county-select-mode-label { flex-basis: 100%; }
 #subdivision-toggle button { white-space: nowrap; }

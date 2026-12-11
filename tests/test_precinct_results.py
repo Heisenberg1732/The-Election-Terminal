@@ -15,8 +15,8 @@ from ingestion import load_precinct_results as loader
 SQUARE = {"type": "Polygon", "coordinates": [[[-105, 41], [-104.9, 41], [-104.9, 41.1], [-105, 41.1], [-105, 41]]]}
 
 
-def test_a_state_gets_precincts_or_a_municipal_map_never_both_except_arkansas():
-    assert set(precinct_boundaries.PRECINCT_STATES) & set(MUNICIPAL_STATES) == {"05"}      # Arkansas was asked for explicitly
+def test_only_these_states_have_both_precinct_boundaries_and_a_municipal_map():
+    assert set(precinct_boundaries.PRECINCT_STATES) & set(MUNICIPAL_STATES) == {"05", "39", "55"}      # Arkansas, Ohio and Wisconsin municipal maps were asked for
     assert not set(precinct_boundaries.PRECINCT_STATES) & {"09", "50"}                 # Connecticut and Vermont already map by town
     assert set(precinct_boundaries.NO_PRECINCT_LAYER) == {"06", "15", "41"}            # no Census voting-district file exists for these three
     assert not set(precinct_boundaries.NO_PRECINCT_LAYER) & set(precinct_boundaries.PRECINCT_STATES)
