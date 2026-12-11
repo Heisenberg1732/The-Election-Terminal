@@ -1071,7 +1071,7 @@
     } catch (error) {
       console.error("3D population map failed", error);
       const note = currentHost()?.querySelector(".population3d-note");
-      if (note) note.textContent = "The 3D map could not be drawn on this device. Choose Geographic Map instead.";
+      if (note) note.textContent = "The 3D map could not be drawn on this device. Switch back to the geographic map.";
     } finally {
       drawing = false;
       if (drawAgain) { drawAgain = false; draw(); }
