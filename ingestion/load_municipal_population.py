@@ -22,7 +22,7 @@ from ingestion.atomic_write import atomic_write_json
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "data/municipal_population.json"
 BASE = "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/cities/totals/"
-STATES = ("17", "26", "34", "36", "42")
+STATES = ("17", "26", "34", "36", "42", "55")
 TIGER_2020 = "https://tigerweb.geo.census.gov/arcgis/rest/services/Census2020/Places_CouSub_ConCity_SubMCD/MapServer/1/query"
 
 
