@@ -1927,6 +1927,7 @@
         return;
       }
       if (msg && msg.type === "request-sync") broadcastFullSync();
+      if (msg && msg.type === "panel-toggle" && !controllerPaused && PANEL_TOGGLES.has(msg.id)) document.getElementById(msg.id)?.click();
       if (msg && msg.type === 'request-hover') queueHover(true);
       if (msg && msg.type === "tool-cursor") applyToolCursor(msg);
       if (msg && msg.type === 'pointer-sync') applyPointer(msg);
@@ -2020,6 +2021,26 @@
       delete regionOriginals[id];
     }
   }
+  // The Hide/Show arrows on the map keys, the tools box and the seat lists: button id -> the box it folds. Nothing else a display sends is ever clicked.
+  const PANEL_TOGGLES = new Map([
+    ["cities-legend-toggle-btn", "cities-legend"], ["margin-legend-toggle-btn", "margin-legend-panel"],
+    ["national-legend-toggle-btn", "national-legend-panel"], ["country-key-toggle-btn", "country-key-panel"], ["map-tools-toggle-btn", "map-tools-panel"],
+    ...["thailand-partylist", "nepal-partylist", "germany-partylist", "sweden-leveling", "morocco-partylist"]
+      .map((list) => [`${list}-seats-toggle`, `${list}-seats-panel`]),
+  ]);
+  // A display's mirrored map is a copy, with none of the page's listeners. A press on one of those arrows folds the box here at once and is sent to the
+  // controller, which presses its own button, so both screens keep showing the controller's state.
+  document.addEventListener("click", (event) => {
+    if (!regionOriginals[MAP_REGION_ID]) return;                          // this page's own buttons are still in place and answer for themselves
+    const button = event.target instanceof Element ? event.target.closest("button[id]") : null;
+    const panel = button && PANEL_TOGGLES.has(button.id) ? document.getElementById(PANEL_TOGGLES.get(button.id)) : null;
+    if (!panel) return;
+    const collapsed = panel.classList.toggle("collapsed");
+    if (button.hasAttribute("aria-expanded")) button.setAttribute("aria-expanded", String(!collapsed));
+    else button.textContent = collapsed ? "Show \u25be" : "Hide \u25b4";
+    if (activeRemoteRole === "display" && !displayPaused && displaySocket?.readyState === WebSocket.OPEN)
+      displaySocket.send(JSON.stringify({type: "panel-toggle", id: button.id}));
+  }, true);
   function alignDisplayWithMirroredView() {
     if (!displayStateStale) return;
     displayStateStale = false;

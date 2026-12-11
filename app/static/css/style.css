@@ -3813,8 +3813,10 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 }
 .county-select-mode-toggle button.active { background: #1a1a2e; color: #fff; border-color: #1a1a2e; }
 
-/* "Map Type: Geographic Map | 3D Population Map" (population_3d.js): the switch shows exactly where it showed when the second choice was the Tree Map. */
-#map-type-toggle { flex-wrap: wrap; }
+/* "Map Type: Geographic | 3D Population" (population_3d.js): the switch shows exactly where it showed when the second choice was the Tree Map. One line on every screen. */
+#map-type-toggle { flex-wrap: nowrap; gap: 0.25rem; }                     /* has to fit beside the sidebar's 15px scrollbar too */
+#map-type-toggle > * { white-space: nowrap; }
+#map-type-toggle button { padding-left: 0.3rem; padding-right: 0.3rem; }
 .app-layout:not(.has-population3d) #map-type-toggle [data-map-type="POPULATION3D"] { display: none; }
 .app-layout.state-mode #map-type-toggle,
 .app-layout.country-mode.taiwan-mode.taiwan-constituency-selected #map-type-toggle,
@@ -4534,6 +4536,9 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
   .race-selector, .county-panel { padding: 0.6rem; font-size: 0.9rem; }
   .color-mode-toggle, .county-select-mode-toggle, .county-panel [class$="-mode-toggle"], .county-panel [class$="-map-toggle"], .county-panel [id$="-map-toggle"] { flex-wrap: wrap; }
   .county-panel button { padding-left: 0.4rem; padding-right: 0.4rem; font-size: 0.74rem; }
+  #map-type-toggle { gap: 0.2rem; }
+  #map-type-toggle button { padding-left: 0.25rem; padding-right: 0.25rem; }
+  #map-type-toggle .county-select-mode-label { font-size: 0.68rem; }
   .topbar { gap: 0.4rem; padding-left: 0.6rem; padding-right: 0.6rem; }
   .topbar .brand { font-size: 0.95rem; margin-right: 0; }
   .topbar .state-name, .topbar [class$="-topbar-label"], .topbar .nav-dropdown-trigger, .topbar .polls-nav-link { white-space: nowrap; }

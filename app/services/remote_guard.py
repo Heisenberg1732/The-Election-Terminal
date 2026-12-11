@@ -24,6 +24,9 @@ MAX_COLOR_LENGTH = 64
 INPUT_MESSAGE_TYPES = frozenset({'hover-sync', 'pointer-sync', 'scroll-sync', 'tool-cursor'})
 CONTROL_MESSAGE_TYPES = frozenset({"navigate", "dom-sync", "map-attrs", "pen-sync", "assistant-ack", *INPUT_MESSAGE_TYPES})
 MAX_HOVER_HTML = 64 * 1024
+# The Hide/Show arrows a display may ask the controller to press (remote_sync.js PANEL_TOGGLES).
+PANEL_TOGGLE_IDS = frozenset({"cities-legend-toggle-btn", "margin-legend-toggle-btn", "national-legend-toggle-btn", "country-key-toggle-btn", "map-tools-toggle-btn",
+                              *(f"{name}-seats-toggle" for name in ("thailand-partylist", "nepal-partylist", "germany-partylist", "sweden-leveling", "morocco-partylist"))})
 # How a display rebuilds a country/election view in its own document: an entry-function name or an election key, never code.
 RECIPE_RE = re.compile(r"^$|^(fn:enter[A-Za-z0-9]{1,40}FromWorld|(leg|pres|com):[a-z0-9_]{1,40})$")
 
@@ -74,7 +77,9 @@ def _number(value) -> bool:
 
 
 def validate_display_message(message: dict) -> bool:
-    """A display may request sync, share a cursor or request a bounded assistant action; it cannot supply DOM or steer the view directly."""
+    """A display may request sync, share a cursor, fold a map key or request a bounded assistant action; it cannot supply DOM or steer the view directly."""
+    if message.get('type') == 'panel-toggle':
+        return set(message) == {'type', 'id'} and isinstance(message.get('id'), str) and message['id'] in PANEL_TOGGLE_IDS
     if message.get('type') == 'tool-cursor':
         return valid_tool_cursor(message)
     if message.get('type') == 'pointer-sync':
