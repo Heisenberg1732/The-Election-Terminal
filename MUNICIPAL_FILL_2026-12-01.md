@@ -25,6 +25,6 @@ Before today: Arkansas 0/0, Illinois 573/120, New York 0/204.
 
 ## Why the rest is not there
 
-No state publishes municipal returns for the general election yet. Pennsylvania's and Illinois's statewide precinct files for November are not on their sites (checked December 1; both states publish after certification), New Jersey's official PDFs stop at counties, Ohio and Michigan publish by county board, and New York by county board. The remaining ~480 counties each publish on their own platform, and many (the "Enhanced Voting" counties listed in `output/audits/municipal_county_search_2026-11-17/`) switch precinct detail off. Cook (suburban), Kane and Peoria print only precinct codes with no township key.
+No state publishes municipal returns for the general election yet. Pennsylvania's and Illinois's statewide precinct files for November are not on their sites (checked December 1; both states publish after certification), New Jersey is now filled from the Division of Elections municipal PDFs (`ingestion/load_new_jersey_municipal.py`, 2026-12-11); Ohio and Michigan publish by county board, and New York by county board. The remaining ~480 counties each publish on their own platform, and many (the "Enhanced Voting" counties listed in `output/audits/municipal_county_search_2026-11-17/`) switch precinct detail off. Cook (suburban), Kane and Peoria print only precinct codes with no township key.
 
 When PA or IL publish their statewide files, `municipal_expansion.pa_primary` / `il_primary` are the models: the same file format, a different election.
