@@ -169,6 +169,15 @@ class SenateBalance:
         return self.democratic_caucus_before - self.democratic_caucus_up
 
 
+def party_columns(parties: dict[int, str]) -> tuple[int, int, int] | None:
+    """(Republican, Democratic, independent) column numbers from an election infobox's partyN fields; None unless both major parties are each named once.
+    The independent column is 0 (no such field) when the infobox has none."""
+    found = {name: [i for i, value in parties.items() if name in value.lower()] for name in ("republican", "democratic", "independent")}
+    if len(found["republican"]) != 1 or len(found["democratic"]) != 1:
+        return None
+    return found["republican"][0], found["democratic"][0], (found["independent"] or [0])[0]
+
+
 def parse_senate_balance(wikitext: str) -> SenateBalance | None:
     body = _extract_template_body(wikitext, "Infobox election")
     if not body:
@@ -178,12 +187,18 @@ def parse_senate_balance(wikitext: str) -> SenateBalance | None:
 
     seats_before = fields.get("seats_before", {})
     seats_up = fields.get("1data", {})
-    republican_before = _parse_int(seats_before.get(1, ""))
-    democratic_before = _parse_int(seats_before.get(2, ""))
-    independent_before = _parse_int(seats_before.get(4, "")) or 0
-    republican_up = _parse_int(seats_up.get(1, ""))
-    democratic_up = _parse_int(seats_up.get(2, ""))
-    independent_up = _parse_int(seats_up.get(4, "")) or 0
+    # Which column is which party is read from the infobox's own party1/party2/party4: after the election the page lists the winner first,
+    # so a fixed order swapped the two parties' seats (the bar then read 55-45 instead of 56-44).
+    column = party_columns(fields.get("party", {}))
+    if column is None:
+        return None
+    republican, democratic, independent = column
+    republican_before = _parse_int(seats_before.get(republican, ""))
+    democratic_before = _parse_int(seats_before.get(democratic, ""))
+    independent_before = _parse_int(seats_before.get(independent, "")) or 0
+    republican_up = _parse_int(seats_up.get(republican, ""))
+    democratic_up = _parse_int(seats_up.get(democratic, ""))
+    independent_up = _parse_int(seats_up.get(independent, "")) or 0
     total_up = _parse_int(re.sub(r"\{\{efn.*", "", plain.get("seats_for_election", ""), flags=re.S))
     majority = _parse_int(re.sub(r"\{\{efn.*", "", plain.get("majority_seats", ""), flags=re.S))
 

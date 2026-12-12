@@ -36,6 +36,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
+from app.services.us_senate_balance_client import party_columns
 from ingestion.load_wikipedia_polls import fetch_wikitext
 
 PAGE_TITLE = "2026 United States House of Representatives elections"
@@ -149,9 +150,14 @@ def parse_house_balance(wikitext: str) -> HouseBalance | None:
     plain = _parse_plain_fields(body)
 
     seats_before = fields.get("seats_before", {})
-    republican_before = _parse_int(seats_before.get(1, ""))
-    democratic_before = _parse_int(seats_before.get(2, ""))
-    independent_before = _parse_int(seats_before.get(4, "")) or 0
+    column = party_columns(fields.get("party", {}))          # the winner is listed first after the election, so the columns are found by name
+    if column is None:
+        return None
+    republican, democratic, independent = column
+    republican_before = _parse_int(seats_before.get(republican, ""))
+    democratic_before = _parse_int(seats_before.get(democratic, ""))
+    # An infobox with no independent column can still say in a footnote that a member outside both counts caucuses with a party; only a column is counted.
+    independent_before = _parse_int(seats_before.get(independent, "")) or _parse_int(seats_before.get(4, "")) or 0
     majority = _parse_int(re.sub(r"\{\{efn.*", "", plain.get("majority_seats", ""), flags=re.S))
 
     if None in (republican_before, democratic_before, majority):
