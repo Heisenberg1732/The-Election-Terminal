@@ -54,7 +54,7 @@ pyee==13.0.1
 Pygments==2.20.0
 pymupdf==1.28.0
 pyogrio==0.13.0
-pypdf==6.21.4
+pypdf==7.4.2
 pypdfium2==5.12.1
 pyproj==3.7.2
 pytest-asyncio==1.4.0
@@ -85,3 +85,4 @@ urllib3==2.8.0
 uvicorn==0.51.0
 watchfiles==1.2.0
 websockets==16.1.1
+xlrd==2.0.2

@@ -38,9 +38,19 @@ from ingestion.load_wikipedia_polls import (
 PAGE_TITLE = "Opinion polling for the 2026 Serbian parliamentary election"
 SECTION = "=== 2026 ==="
 
-# column positions once each cell is expanded to the 14 value columns the table
-# header defines (SSP and SRCE are separate columns, as are NDSS and Monarchists)
-_COLUMNS = ["SNS", "SPS", "SL", "SSP", "SRCE", "NPS", "ZLF", "DS", "NDSS", "MON", "MISN", "KP", "OTHERS", "LEAD"]
+# The value columns are read from the table's own header, never assumed: editors move them (the Student List's went from third to
+# near the end, and a fixed order then gave it, and SPS, another alliance's figures). Keys by the article each heading links to.
+_HEADINGS = {
+    "Serbia Must Not Stop": "SNS",
+    "Socialist Party of Serbia": "SPS",
+    "Student List": "SL",
+    "Party of Freedom and Justice": "SSP",
+    "Serbia Centre": "SRCE",
+    "New Democratic Party of Serbia": "NDSS",
+    "POKS": "MON",
+    "Monarchists": "MON",
+}
+_REQUIRED = {"SNS", "SPS", "SL", "SSP", "SRCE", "NDSS", "MON"}
 # ballot list number for each kept party; PES = SSP + SRCE, NADA = NDSS + MON
 LIST_NUMBER = {"SNS": 1, "SPS": 2, "SL": 3, "NADA": 8, "PES": 9}
 
@@ -77,8 +87,48 @@ def _end_date(raw: str, year: int = 2026) -> date | None:
         return None
 
 
-def expand_row(cells: list[str]) -> dict | None:
-    """Map a data row's value cells onto the 14 columns, spreading a
+def _heading(cell: str) -> str:
+    link = re.search(r"\[\[([^\]|#]+)", cell)
+    name = link.group(1) if link else cell.split("|")[-1]
+    return _HEADINGS.get(name.strip(), name.strip())
+
+
+def header_columns(table: str) -> list[str] | None:
+    """The table's value columns, left to right, as its header names them (a two-column heading takes its two names from the row of
+    names below). None when a column this parser needs is missing or a pair is no longer side by side."""
+    rows: list[list[str]] = [[]]
+    for line in table.split("\n")[1:]:
+        line = line.strip()
+        if line.startswith("|-"):
+            rows.append([])
+        elif line.startswith("!"):
+            rows[-1].append(line[1:])
+        elif line.startswith("|"):
+            break  # the first data row
+    rows = [r for r in rows if r]
+    if not rows:
+        return None
+    sub = next((r for r in rows[1:] if any("[[" in c for c in r)), [])
+    names = [_heading(c) for c in sub]
+    columns: list[str] = []
+    for cell in rows[0]:
+        if any(meta in cell for meta in ("Polling firm", "Date of", "Sample")):
+            continue
+        span = re.search(r'colspan="(\d+)"', cell)
+        width = int(span.group(1)) if span else 1
+        if width == 1:
+            columns.append(_heading(cell))
+        else:
+            columns.extend(names[:width])
+            del names[:width]
+    pairs = (("SSP", "SRCE"), ("NDSS", "MON"))
+    if not _REQUIRED <= set(columns) or any(columns.index(b) != columns.index(a) + 1 for a, b in pairs):
+        return None
+    return columns
+
+
+def expand_row(cells: list[str], columns: list[str]) -> dict | None:
+    """Map a data row's value cells onto the header's columns, spreading a
     colspan cell over the columns it covers. Returns None for a row that does
     not have the expected shape. "_PES_PAIR" / "_NADA_PAIR" are set only when
     one cell covers exactly that party's two columns -- a wider span (a figure
@@ -92,11 +142,12 @@ def expand_row(cells: list[str]) -> dict | None:
         first = len(values)
         values.extend([value] * width)
         spans.extend([(first, width)] * width)
-    if len(values) != len(_COLUMNS):
+    if len(values) != len(columns):
         return None
-    row = {name: values[i] for i, name in enumerate(_COLUMNS)}
-    row["_PES"] = "PAIR" if spans[3] == (3, 2) else "SPLIT" if spans[3][1] == 1 and spans[4][1] == 1 else "NONE"
-    row["_NADA"] = "PAIR" if spans[8] == (8, 2) else "SPLIT" if spans[8][1] == 1 and spans[9][1] == 1 else "NONE"
+    row = {name: values[i] for i, name in enumerate(columns)}
+    for key, first, second in (("_PES", "SSP", "SRCE"), ("_NADA", "NDSS", "MON")):
+        a, b = columns.index(first), columns.index(second)
+        row[key] = "PAIR" if spans[a] == (a, 2) else "SPLIT" if spans[a][1] == 1 and spans[b][1] == 1 else "NONE"
     return row
 
 
@@ -118,6 +169,9 @@ def parse_2026_polls(wikitext: str) -> list[SerbiaPoll]:
     end = wikitext.find("\n|}", start)
     if start == -1 or end == -1:
         return []
+    columns = header_columns(wikitext[start:end])
+    if columns is None:
+        return []
     ref_map = build_ref_map(wikitext)
     _header, rows = parse_table_rows(wikitext[start:end + 3])
     polls: list[SerbiaPoll] = []
@@ -125,7 +179,9 @@ def parse_2026_polls(wikitext: str) -> list[SerbiaPoll]:
         if len(row) < 8:
             continue  # header material
         firm, date_raw, sample_raw, *cells = row
-        values = expand_row(cells)
+        if "election" in clean_cell(firm).lower():
+            continue  # the result itself, which the table lists on top: not a poll
+        values = expand_row(cells, columns)
         if values is None:
             continue
         d = _end_date(date_raw)

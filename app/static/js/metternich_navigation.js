@@ -57,7 +57,7 @@
     if (url.origin !== location.origin) throw new Error("Only Election Terminal views can be opened.");
     const q = url.searchParams;
     const year = Number(q.get("year") || worldYear);
-    if (url.pathname !== "/" && !/^\/state\/\d{2}$/.test(url.pathname)) return false;
+    if (url.pathname !== "/" && !/^\/state\/(?:\d{2}|[A-Z]\d)$/.test(url.pathname)) return false;
     if (!WORLD_YEARS[year]) throw new Error("That election year is not available in this program.");
     if (window.SwingMaps?.active) window.SwingMaps.leaveForOfficeSwitch();
     if (q.has("country") && q.get("country") !== "USA") {
@@ -78,7 +78,7 @@
     if (url.pathname === "/" && !q.has("office") && !q.has("country")) {
       returnToWorld(year); return true;
     }
-    const fips = /^\/state\/(\d{2})$/.exec(url.pathname)?.[1] || q.get("state");
+    const fips = /^\/state\/(\d{2}|[A-Z]\d)$/.exec(url.pathname)?.[1] || q.get("state");
     const changingView = showingWorld || mode === "country" || year !== usElectionYear || !fips;
     if (changingView) returnToWorld(year);
     else if (sleg.active) slegLeave();

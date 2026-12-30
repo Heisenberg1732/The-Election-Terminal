@@ -31,11 +31,11 @@ from __future__ import annotations
 
 import csv
 import io
-import json
 from collections import defaultdict
 from pathlib import Path
 
 import requests
+from ingestion.atomic_write import atomic_write_json
 
 CSV_URL = (
     "https://catalogue.data.gov.bc.ca/dataset/44914a35-de9a-4830-ac48-870001ef8935/"
@@ -154,8 +154,7 @@ def build_and_write_all() -> None:
     }
 
     STATIC_DATA_DIR.mkdir(parents=True, exist_ok=True)
-    with open(OUT_PATH, "w", encoding="utf-8") as f:
-        json.dump(results_json, f, ensure_ascii=False, indent=None)
+    atomic_write_json(OUT_PATH, results_json)
     print(f"Wrote {OUT_PATH} ({len(ridings_out)} ridings, seats={dict(seat_counts)})")
 
 

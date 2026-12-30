@@ -12,6 +12,7 @@ import json
 from pathlib import Path
 
 from app.models.election import CallBasis, OfficeType, RaceStatus
+from app.services import vote_shares
 
 CONFIG = Path(__file__).resolve().parents[2] / 'ingestion/us_ballot_measures_2026.json'
 NONVOTES = frozenset({'blank', 'blanks', 'blank votes', 'overvote', 'overvotes', 'over votes', 'undervote', 'undervotes', 'under votes', 'estimated blanks'})
@@ -51,11 +52,9 @@ def display_rows(rows):
 
 
 def display_candidates(candidates):
-    candidates = [c for c in candidates if c['name'].strip().lower() not in NONVOTES]
+    candidates = [c for c in candidates if c['name'].strip().lower() not in NONVOTES and not c.get('other')]
     if candidates and all(c.get('votes') is not None for c in candidates):
-        total = sum(c['votes'] for c in candidates)
-        if total:
-            candidates = [{**c, 'vote_pct': c['votes']/total} for c in candidates]
+        return vote_shares.candidate_list([dict(c) for c in candidates], other=False)
     return candidates
 
 

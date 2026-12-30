@@ -42,7 +42,9 @@ def test_2027_csv_lists_only_the_three_states_with_sourced_dates():
     assert {r["state_abbr"] for r in governors} == {"KY", "LA", "MS"}
     assert {r["office_type"] for r in rows} == {"GOVERNOR", "SENATE_SPECIAL"}
     special = [r for r in rows if r["office_type"] == "SENATE_SPECIAL"]
-    assert [(r["state_abbr"], r["election_type"], r["election_date"], r["is_special"], r["candidate_name"]) for r in special] == [("MN", "GENERAL", "2027-11-02", "true", "")]   # Klobuchar's seat; nobody declared yet
+    # Klobuchar's seat; nobody declared yet. Minn. Stat. 204D.28: the special primary is the odd-year regular state primary (second Tuesday in August = 10 Aug 2027), partisan
+    assert [(r["state_abbr"], r["election_type"], r["party"], r["election_date"], r["is_special"], r["candidate_name"]) for r in special] == [
+        ("MN", "PRIMARY", "DEM", "2027-08-10", "true", ""), ("MN", "PRIMARY", "REP", "2027-08-10", "true", ""), ("MN", "GENERAL", "", "2027-11-02", "true", "")]
     dates = {(r["state_abbr"], r["election_type"], r["election_date"]) for r in rows}
     assert ("LA", "GENERAL", "2027-10-09") in dates and ("LA", "GENERAL", "2027-11-20") in dates and not any(d[0] == "LA" and d[1] == "PRIMARY" for d in dates)   # the jungle primary is the general
     assert ("MS", "PRIMARY", "2027-08-03") in dates and ("KY", "PRIMARY", "2027-05-18") in dates
@@ -75,3 +77,17 @@ def test_special_senate_map_only_minnesota_is_open():
     assert status["MN"] == "UPCOMING" and {a for a, v in status.items() if v != "NO_DATA"} == {"MN"}
     y26 = {f["properties"]["abbr"]: f["properties"]["status"] for f in client.get("/api/states.geojson?office_type=SENATE_SPECIAL").json()["features"]}
     assert set(y26.values()) == {"NO_DATA"}                                          # the 2027 race never reaches the 2026 map
+
+
+def test_special_senate_races_read_as_plain_senate_elections():
+    """Owner, 2026-12-22: Minnesota's 2027 vacancy and Tennessee's 2028 one are "Senate" on every card, menu and title, never "Senate Special"."""
+    from app.api import routes_map
+    assert routes_map._OFFICE_LABELS[routes_map.OfficeType.SENATE_SPECIAL] == "Senate"
+    client = TestClient(app)
+    info = client.get("/api/senate-info", headers={"X-Election-Year": "2028"}).json()
+    assert info["47"]["special"] is True and "Special" not in info["47"]["title"]            # the flag stays (it is a fact); the words are not shown
+    js = (ROOT / "app" / "static" / "js" / "map_app.js").read_text(encoding="utf-8")
+    assert 'if (officeType === "SENATE_SPECIAL") return "Senate";' in js and "usElectionYear <= 2026" in js
+    assert "Senate (Special)" not in (ROOT / "app" / "templates" / "map.html").read_text(encoding="utf-8")        # the state view's buttons and cards
+    base = (ROOT / "app" / "templates" / "base.html").read_text(encoding="utf-8")
+    assert 'data-office="SENATE_SPECIAL">Senate (Special)</a>' in base            # the 2027 map's Election Maps menu keeps the entry (owner, 2026-12-22): without it the Minnesota race could not be reached

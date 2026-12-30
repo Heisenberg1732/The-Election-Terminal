@@ -12,6 +12,7 @@ from bs4 import BeautifulSoup
 from openpyxl import load_workbook
 import requests
 
+from app.services import vote_shares
 from ingestion.atomic_write import atomic_write_json
 
 DATA = Path(__file__).resolve().parents[1] / "app/static/data"
@@ -57,6 +58,11 @@ def download(url):
     return response
 
 
+# Independents and the parties that won nothing, together: the figure is the official total of valid votes less the parties listed.
+WALES_OTHERS = {"code": "OTHERS", "name": "Others", "seats": 0}
+SCOTLAND_OTHERS = {"code": "OTHERS", "name": "Others", "constituencySeats": 0, "listSeats": 0, "totalSeats": 0}
+
+
 def build():
     scotland = json.loads((DATA / "scotland_parliament_region_results.json").read_bytes())
     denominators = scotland_valid_votes(download(SCOTLAND_URL).content)
@@ -65,6 +71,7 @@ def build():
         if sum(p.get("regionalVotes", 0) for p in region["parties"]) > total:
             raise ValueError(f"Scottish party votes exceed valid ballots in {region['name']}")
         region.update(totalRegionalVotes=total, voteSourceUrl=SCOTLAND_URL)
+        region["parties"] = vote_shares.add_others(region["parties"], total, row=SCOTLAND_OTHERS, votes_key="regionalVotes", pct_key="regionalPct")
 
     wales = json.loads((DATA / "senedd_constituency_results.json").read_bytes())
     soup = BeautifulSoup(download(WALES_URL).text, "html.parser")
@@ -79,6 +86,7 @@ def build():
         if sum(p.get("votes", 0) for p in constituency["parties"]) > total:
             raise ValueError(f"Welsh party votes exceed valid ballots in {constituency['name']}")
         constituency.update(totalValidVotes=total, voteSourceUrl=url)
+        constituency["parties"] = vote_shares.add_others(constituency["parties"], total, row=WALES_OTHERS)
     atomic_write_json(DATA / "scotland_parliament_region_results.json", scotland)
     atomic_write_json(DATA / "senedd_constituency_results.json", wales)
     print("Added official valid-vote totals for eight Scottish regions and 16 Welsh constituencies")

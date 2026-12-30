@@ -20,11 +20,14 @@ from pathlib import Path
 import geopandas as gpd
 import pandas as pd
 import requests
+from shapely import make_valid
 from shapely.geometry import MultiPolygon, Polygon
+from shapely.ops import unary_union
 
 from app.db import SessionLocal, init_db
 from app.geo.state_timezones import STATE_TIMEZONES
 from app.geo.display_geometry import simplify_coverage
+from app.geo.land_only import without_water
 from app.models.election import AlaskaHouseDistrict, County, District, District2024, State
 
 # Force the fiona I/O backend instead of geopandas' default (pyogrio):
@@ -680,7 +683,8 @@ def seed_counties_for_state(db, state_fips: str) -> int:
     for _, row in gdf.iterrows():
         fips = row["GEOID"]
         name = row["DISPLAY_NAME"]
-        geom_geojson = gpd.GeoSeries([row["geometry"]], crs=4326).to_json()
+        # Land only (owner, 2026-12-22): the lakes, bays and sounds the Census boundaries run across are cut out (app/geo/land_only.py).
+        geom_geojson = gpd.GeoSeries([without_water(state_fips, row["geometry"])], crs=4326).to_json()
         existing = db.get(County, fips)
         if existing:
             existing.name = name
@@ -799,7 +803,7 @@ def seed_town_subdivisions_for_state(db, state_fips: str) -> int:
     for _, row in gdf.iterrows():
         fips = row["GEOID"]
         name = row["NAME"] if name_counts[row["NAME"]] == 1 else row["NAMELSAD"].title()
-        geom_geojson = gpd.GeoSeries([row["geometry"]], crs=4326).to_json()
+        geom_geojson = gpd.GeoSeries([without_water(state_fips, row["geometry"])], crs=4326).to_json()   # land only, as for counties
         existing = db.get(County, fips)
         if existing:
             existing.name = name
@@ -1053,7 +1057,55 @@ def _compute_district_counties_clip(state_fips: str, district_fips: str, use_202
     clipped = clipped[~clipped.geometry.is_empty]
     clipped["geometry"] = clipped["geometry"].apply(_largest_polygon)
     result = _drop_clip_sliver_rows(clipped)
-    return result
+    if state_fips in TOWN_LEVEL_STATE_FIPS:
+        return result
+    return _restore_islands(result, counties_gdf, state_fips, district_fips, use_2024_boundaries)
+
+
+# Islands. The clip above keeps one piece per county, against a district shape already trimmed to a coarse world coastline that loses small islands: Florida's
+# 28th district was drawn without any of the Keys (owner, 2026-12-24). So membership is asked of the district AS ENACTED (the source file, before any trimming,
+# whose lines run through the water around islands), and a county that lies inside it is drawn with its own whole outline, exactly as on the statewide county map.
+_WHOLE_COUNTY_SHARE = 0.99
+# Checked by hand. Counties a district line splits whose detached islands lie on this district's side (FL-28: Miami-Dade's Elliott Key group, uninhabited, in
+# Biscayne National Park), and counties the clip brushes that are no part of the district (FL-28: a strip of Collier along the shared border).
+_SPLIT_COUNTY_ISLANDS = {("1228", "12086")}
+_NOT_IN_DISTRICT = {("1228", "12021")}
+_ENACTED_DISTRICTS_CACHE: dict[tuple[str, bool], gpd.GeoDataFrame] = {}
+
+
+def _enacted_district(state_fips: str, district_fips: str, use_2024_boundaries: bool):
+    """The district's shape straight from its source file (None when the file has no such district)."""
+    key = (state_fips, use_2024_boundaries)
+    gdf = _ENACTED_DISTRICTS_CACHE.get(key)
+    if gdf is None:
+        if not use_2024_boundaries and state_fips in MID_DECADE_REDISTRICTED_STATES:
+            gdf = _load_district_override(state_fips)
+        else:
+            raw = gpd.read_file(_download_and_cache(CONGRESS_KIND))
+            gdf = raw[raw["STATEFP"] == state_fips]
+        gdf = _ENACTED_DISTRICTS_CACHE[key] = gdf.to_crs(epsg=4326)
+    match = gdf[gdf["GEOID"] == district_fips]
+    return None if match.empty else make_valid(match.geometry.union_all())
+
+
+def _restore_islands(clipped: gpd.GeoDataFrame, counties: gpd.GeoDataFrame, state_fips: str, district_fips: str, use_2024_boundaries: bool) -> gpd.GeoDataFrame:
+    """Give the clipped county rows back the land the clip lost. `counties` is the frame `clipped` was cut from (same index)."""
+    enacted = _enacted_district(state_fips, district_fips, use_2024_boundaries)
+    if enacted is None:
+        return clipped
+    clipped = clipped.copy()
+    for index in list(clipped.index):
+        geoid, county = clipped.at[index, "GEOID"], counties.at[index, "geometry"]
+        if not use_2024_boundaries and (district_fips, geoid) in _NOT_IN_DISTRICT:
+            clipped = clipped.drop(index)
+        elif county.intersection(enacted).area >= _WHOLE_COUNTY_SHARE * county.area:
+            clipped.at[index, "geometry"] = county
+        elif not use_2024_boundaries and (district_fips, geoid) in _SPLIT_COUNTY_ISLANDS:
+            piece = clipped.at[index, "geometry"]
+            islands = [part for part in getattr(county, "geoms", []) if not part.intersects(piece) and part.intersection(enacted).area >= _WHOLE_COUNTY_SHARE * part.area]
+            if islands:
+                clipped.at[index, "geometry"] = unary_union([piece, *islands])
+    return clipped
 
 
 # County/town and district geometry are simplified independently (each

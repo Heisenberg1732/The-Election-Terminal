@@ -9,6 +9,9 @@
 // The flat map stays underneath, hidden. Hovering or clicking a pillar is passed to the flat map's own shape, so cards, selection and drill-down behave as they do
 // there; when the flat map then draws something else, the pillars follow. The hover card is the flat map's own, word for word: nothing is added to it here (owner, 2026-12-07).
 //
+// Motion (owner, 2026-12-23): opening the view tilts from the flat map's own place while the land rises; a change of colouring (strength, flat, votes left) fades as it does on the flat
+// map. Only land stands up: every lake the flat map draws is cut out of the pillars and lies flat at ground level.
+//
 // Broadcast: the controller describes its view in two attributes of one element inside #map (data-scene: which shapes, their colour and height; data-camera) and
 // marks each shape it uses with data-p3d. A display receives both through the ordinary page mirroring and draws the same shapes with its own canvas (the canvas is
 // never mirrored). three.js is self-hosted and only downloaded when the view is first opened.
@@ -18,11 +21,18 @@
   const PLANE = 1000;                                // the framed map's longer side, in model units
   const FULL_HEIGHT = 380;                           // the most populous area in view; every other pillar is in true proportion to it
   const FLAT_HEIGHT = 3;                             // the thickness every area has, with or without a figure
+  const WATER_LEVEL = FLAT_HEIGHT - 0.5;             // the lakes: one flat sheet at ground level, never raised
+  const SPECK = 0.2;                                 // square model units: a leftover of a shore smaller than this is not stood up
+  const FADE_MS = 380;                               // a change of colour takes as long as the flat map's own
+  const INTRO_MS = 900;                              // from the flat map's place to the 3D one
+  const stillPlease = () => Boolean(window.matchMedia?.("(prefers-reduced-motion: reduce)").matches);
+  const ease = (t) => (t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2);
   const FOV = 32;
   const HOME = { azimuth: 0, polar: 0.76, zoom: 1, x: 0, z: 40 };      // looking from the south, aimed a little low so the whole map sits in view
   const CELL = 10;                                   // degrees: the population figures come in one file per cell
   const THREE_URL = "/static/vendor/three/three.module.min.js";
   const CONTROLS_URL = "/static/vendor/three/OrbitControls.js";
+  const CLIP_URL = "/static/vendor/polygon-clipping/polygon-clipping.umd.min.js";      // polygon-clipping 0.15.7 (MIT), self-hosted: cuts the lakes out of the areas
   const NOT_AREAS = /(^|\s)(world-layer|world-lakes-layer|world-borders-layer|cities-layer|timezone-boundary-layer)(\s|$)/;
   const ABROAD = "path.baked-overseas-path";         // a world map inside an inset, standing for votes cast abroad: no population of its own
 
@@ -246,6 +256,33 @@
     return topmost(list);
   }
 
+  // Bodies of water the flat map paints over its areas (the three very big lakes of the state maps). In 3D they are cut out of the areas and lie
+  // flat at ground level, so only land stands up (owner, 2026-12-23).
+  // The flat map is the reference: a lake layer painted before the areas is covered by them there, so it is not water here either. The world map's lakes are
+  // left behind, hidden under the counties, after clicking in from it, and the 3D map once cut them out of Texas.
+  function readWater(over) {
+    const root = zoomRoot();
+    if (!root || onWorld()) return [];
+    const matrix = root.getCTM();
+    if (!matrix) return [];
+    const inverse = matrix.inverse();
+    const layers = [...new Set(over.map((area) => area.layer))].filter((layer) => layer.parentElement === root);
+    if (!layers.length) return [];
+    const onTop = (path) => layers.every((layer) => layer.compareDocumentPosition(path) & Node.DOCUMENT_POSITION_FOLLOWING);
+    const list = [];
+    for (const path of root.querySelectorAll(".world-lakes-layer path, .state-lakes-layer path")) {
+      if (!onTop(path) || !path.checkVisibility()) continue;
+      const style = getComputedStyle(path);
+      if (style.fill === "none") continue;
+      const color = colorOf(style, path);
+      if (!color) continue;
+      const rings = ringsOfPath(path, root, inverse);
+      if (!rings?.polygons.length) continue;
+      list.push({ element: path, color, polygons: rings.polygons, box: rings.box, hash: rings.hash });
+    }
+    return list;
+  }
+
   // The part of the map the flat view is showing: the pillars are framed as it is, so a map zoomed into one region stays zoomed into it.
   function frameOf(list) {
     const root = zoomRoot(), svg = root.ownerSVGElement;
@@ -279,10 +316,10 @@
     }
   }
 
-  // Whole towns carry their own Census population; clipped portions of towns do not.
+  // Whole towns carry their own Census population; clipped portions of towns do not. A city's own areas (its precincts, or its part of each county) carry the Census count of the blocks inside them.
   function townsOf(list) {
     const towns = list.map((a) => a.datum.properties || {});
-    if (!towns.every((p) => p.unit_type === "municipality" && p.population_describes_shape && Number.isFinite(p.population_estimate) && p.population_estimate >= 0)) return null;
+    if (!towns.every((p) => (p.unit_type === "municipality" || p.unit_type === "local_area") && p.population_describes_shape && Number.isFinite(p.population_estimate) && p.population_estimate >= 0)) return null;
     const years = [...new Set(towns.map((p) => p.population_year).filter(Boolean))].sort();
     return { values: towns.map((p) => p.population_estimate), kind: "towns", years: years.length ? (years.length > 1 ? `${years[0]}–${years[years.length - 1]}` : String(years[0])) : "" };
   }
@@ -361,7 +398,10 @@
     const framed = frameOf(list);
     const found = figures(framed.areas);
     if (!found) return { waiting: true };
-    return { ...found, areas: framed.areas, frame: framed.box };
+    const [west, north, east, south] = framed.box;
+    const water = readWater(framed.areas).filter((lake) => lake.box[2] > west && lake.box[0] < east && lake.box[3] > north && lake.box[1] < south);
+    water.forEach((lake, i) => { lake.id = `lake:${i}`; });
+    return { ...found, areas: framed.areas, frame: framed.box, water };
   }
 
   function describe(reading) {
@@ -371,11 +411,27 @@
     let shapes = 0;
     list.forEach((area, i) => {
       const height = values[i] == null ? FLAT_HEIGHT : FLAT_HEIGHT + (values[i] / most) * FULL_HEIGHT;
-      units[area.id] = [area.color, Math.round(height * 10) / 10, area.selected];
+      units[area.id] = [area.color, Math.round(height * 10) / 10, area.selected, area.hash];
       shapes = (shapes + Math.imul(area.hash, Number(area.id) * 2 + 1)) >>> 0;
     });
-    return JSON.stringify({ shapes: `${list.length}:${shapes}`, frame: frame.map((n) => Math.round(n * 10) / 10), flat: flatPlace(frame), units, cities: readCities() });
+    const water = reading.water || [];
+    let lakes = 0;
+    for (const lake of water) lakes = (lakes + Math.imul(lake.hash, 31)) >>> 0;
+    return JSON.stringify({ of: unitShown(), shapes: `${list.length}:${shapes}:${water.length}:${lakes}`, frame: frame.map((n) => Math.round(n * 10) / 10), flat: flatPlace(frame), units,
+      water: water.map((lake) => [lake.id, lake.color]), cities: readCities() });
   }
+
+  // Which place, cut into which units ("48::county", "48::municipal"): a change of units alone is animated, here and on a broadcast display.
+  function unitShown() {
+    const county = document.querySelector("#map g.county-layer");
+    const kind = county?.getAttribute("data-subdivision");
+    if (!kind || !layout()?.classList.contains("state-mode") || !county.checkVisibility()) return "";
+    try { return `${currentStateFips}:${currentDistrictFips || ""}:${kind}`; } catch (_) { return ""; }
+  }
+  const unitSwapped = (before, after) => {
+    const a = String(before || "").split(":"), b = String(after || "").split(":");
+    return a.length === 3 && b.length === 3 && a[0] === b[0] && a[1] === b[1] && a[2] !== b[2];
+  };
 
   // Where the flat map has that frame on screen, as shares of #map's width and height: the 3D map opens in the same place.
   function flatPlace([a, b, c, d]) {
@@ -404,6 +460,7 @@
     localHost.id = "population3d";
     localHost.className = "population3d-host";
     localHost.setAttribute("data-camera", cameraText());
+    localHost.setAttribute("data-intro", String(Date.now()));      // each opening rises once, here and on a broadcast display
     localHost.addEventListener("wheel", wheelZoom, { capture: true, passive: false });      // ahead of the controls' own, stepwise zoom
     const note = document.createElement("div");
     note.className = "population3d-note";
@@ -432,6 +489,7 @@
     current = reading;
     areas = new Map(reading.areas.map((a) => [a.id, a]));
     for (const area of reading.areas) if (area.element.getAttribute("data-p3d") !== area.id) area.element.setAttribute("data-p3d", area.id);
+    for (const lake of reading.water || []) if (lake.element.getAttribute("data-p3d") !== lake.id) lake.element.setAttribute("data-p3d", lake.id);
     say(noteText(reading));
     const scene = describe(reading);
     if (localHost.getAttribute("data-scene") !== scene) { localHost.setAttribute("data-scene", scene); cardHidden(); }
@@ -439,6 +497,12 @@
   }
 
   function hide() {
+    clearTimeout(outroTimer);
+    if (view && view.host === localHost) {
+      view.outro = view.intro = view.sink = view.goal = null;
+      view.controls.enabled = true;
+      view.renderer.domElement.style.pointerEvents = "auto";
+    }
     layout()?.classList.remove("population3d-on");
     localHost?.remove();
     localHost = null;
@@ -449,8 +513,10 @@
   function choose(on) {
     chosen = on;
     syncButtons();
-    if (on) { atHome = true; markDirty(); refresh(); }
-    else if (localHost) hide();
+    if (on) {
+      if (view?.outro && localHost) reopen();
+      atHome = true; markDirty(); refresh();
+    } else if (localHost && !view?.outro && !startOutro()) hide();
   }
 
   // ---------- the Map Type buttons ----------
@@ -494,13 +560,14 @@
 
   async function loadLibraries() {
     if (!libraries) {
-      libraries = Promise.all([import(THREE_URL), import(CONTROLS_URL)]).then(([three, controls]) => ({ THREE: three, OrbitControls: controls.OrbitControls }));
+      const clipping = import(CLIP_URL).then(() => window.polygonClipping || null, () => null);      // without it the map still draws, with the lakes under the pillars
+      libraries = Promise.all([import(THREE_URL), import(CONTROLS_URL), clipping]).then(([three, controls, clip]) => ({ THREE: three, OrbitControls: controls.OrbitControls, clip }));
       libraries.catch(() => { libraries = null; });
     }
     return libraries;
   }
 
-  function createView(THREE, OrbitControls) {
+  function createView(THREE, OrbitControls, clip) {
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: "high-performance" });
     renderer.domElement.className = "population3d-canvas";
     const scene = new THREE.Scene();
@@ -516,9 +583,10 @@
     controls.maxPolarAngle = 1.42;                    // never under the map
     controls.zoomToCursor = true;
     const made = { THREE, renderer, scene, eye, controls, shapes: null, model: null, pillars: new Map(), sceneText: null, extent: { halfX: PLANE / 2, halfZ: PLANE / 2 }, host: null,
-      applying: false, hovered: null, held: false, settling: false, goal: null, goalTime: 70, moved: false, redraw: false, lastFrame: 0 };
+      applying: false, hovered: null, held: false, settling: false, goal: null, goalTime: 70, moved: false, redraw: false, lastFrame: 0,
+      clip, grow: 1, intro: null, outro: null, sink: null, of: "", introSeen: null, blend: { value: 1 }, fadeStart: null };
 
-    controls.addEventListener("start", () => { made.goal = null; made.held = true; made.settling = true; wake(); });
+    controls.addEventListener("start", () => { endIntro(made); made.goal = null; made.held = true; made.settling = true; wake(); });
     controls.addEventListener("end", () => { made.held = false; });
     controls.addEventListener("change", () => {
       if (made.applying || made.host !== localHost || !localHost) return;
@@ -595,16 +663,17 @@
     if (view.hull?.of === view.model) return view.hull.points;
     const ground = [];
     for (const unit of view.pillars.values()) {
-      for (const [outline] of unit.polygons) for (const [x, z] of outline) ground.push([clampTo(x, view.extent.halfX), clampTo(z, view.extent.halfZ)]);
+      for (const outline of unit.ground) for (const [x, z] of outline) ground.push([clampTo(x, view.extent.halfX), clampTo(z, view.extent.halfZ)]);   // lakes included, as the flat map's frame is
     }
     view.hull = { of: view.model, points: d3.polygonHull(ground) || ground };
     return view.hull.points;
   }
 
-  function homeView() {
+  // With `fromAbove`: straight down, at the flat map's own size and place -- where the opening starts.
+  function homeView(fromAbove = false, live = null) {
     if (!view?.model || !view.host) return { ...HOME };
-    let flat = null;
-    try { flat = JSON.parse(view.sceneText || "{}").flat; } catch (_) { /* no description yet */ }
+    let flat = live;
+    if (!flat) { try { flat = JSON.parse(view.sceneText || "{}").flat; } catch (_) { /* no description yet */ } }
     if (!flat) return { ...HOME };
     const width = view.host.clientWidth || 1, height = view.host.clientHeight || 1;
     const [left, top, right, bottom] = [flat[0] * width, flat[1] * height, flat[2] * width, flat[3] * height];
@@ -623,7 +692,7 @@
     const point = new view.THREE.Vector3();
     const onScreen = (x, y, z) => { point.set(x, y, z).project(view.eye); return [((point.x + 1) / 2) * width, ((1 - point.y) / 2) * height]; };
     const before = { ...camera };
-    Object.assign(camera, HOME);
+    Object.assign(camera, HOME, fromAbove ? { polar: 0.001 } : null);
     // moves and sizes the viewpoint until the ground has the flat map's centre on screen, at this share of its size
     const fit = (share) => {
       for (let round = 0; round < 8; round += 1) {
@@ -642,7 +711,7 @@
     };
     for (let share = 1; share >= SMALLEST; share -= 0.03) {
       fit(share);
-      if (standing.every(([x, y, z, above]) => { const [sx, sy] = onScreen(x, y, z); return clear([sx, sy - above]); })) break;
+      if (fromAbove || standing.every(([x, y, z, above]) => { const [sx, sy] = onScreen(x, y, z); return clear([sx, sy - above]); })) break;
     }
     const found = { ...camera };
     Object.assign(camera, before);
@@ -652,6 +721,8 @@
 
   function standAtHome() {
     if (!atHome || !view?.model || view.host !== localHost || !localHost) return;
+    if (view.outro) { if (view.outro.from) view.outro.to = homeView(true); return; }      // mid-closing: move where it is going
+    if (view.intro?.from) { if (!view.intro.resume) view.intro.from = homeView(true); view.intro.to = homeView(); return; }      // mid-opening: move where it is going, never jump there
     Object.assign(camera, homeView());
     view.goal = null;
     if (localHost.getAttribute("data-camera") !== cameraText()) localHost.setAttribute("data-camera", cameraText());
@@ -676,8 +747,174 @@
   function paintNow() {
     if (!view?.host?.isConnected) return;
     view.redraw = false;
+    render();
+  }
+
+  function render() {
     layoutPins();
     view.renderer.render(view.scene, view.eye);
+    // Only now does the flat map underneath step aside (style.css): never a blank frame while the model is on its way.
+    if (view.model && !view.host.classList.contains("population3d-drawn")) view.host.classList.add("population3d-drawn");
+  }
+
+  // ---------- the opening and the colour fade ----------
+
+  function setGrow(made, grow) {
+    made.grow = grow;
+    if (!made.model) return;
+    for (const mesh of [made.model.top, made.model.side, made.model.line]) mesh.scale.y = Math.max(0.01, grow);      // the water stays where it is
+  }
+
+  // Opens from the flat map's own place: the land rises while the view tilts. A broadcast display only raises the land -- its viewpoint follows the controller's.
+  function startIntro() {
+    if (stillPlease()) return;
+    let from = null, to = null;
+    if (view.host === localHost) {
+      to = { ...camera };
+      from = homeView(true);
+      Object.assign(camera, from);
+      localHost.setAttribute("data-camera", cameraText());
+    }
+    view.intro = { from, to, start: null, fromGrow: 0 };
+    view.goal = null;
+    setGrow(view, 0);
+    wake();
+  }
+
+  function stepIntro(now) {
+    const intro = view.intro;
+    if (intro.start === null) intro.start = now;          // timed from the first frame, not from before the model was built
+    const t = Math.min(1, (now - intro.start) / (intro.ms || INTRO_MS)), share = ease(t);
+    if (intro.from && view.host === localHost) {
+      for (const key of ["azimuth", "polar", "zoom", "x", "z"]) camera[key] = intro.from[key] + (intro.to[key] - intro.from[key]) * share;
+      place();
+      localHost.setAttribute("data-camera", cameraText());
+    }
+    setGrow(view, intro.fromGrow + (1 - intro.fromGrow) * share);
+    if (t >= 1) view.intro = null;
+    view.redraw = true;
+  }
+
+  // Closing is the opening run backwards: the land settles while the view turns to look straight down on the flat map's own place, then the two cross-fade.
+  const OUTRO_FADE_AT = 0.8;                           // of the way there: the flat map shows again under the fading model (style.css)
+  let outroTimer = 0;
+
+  // false: there is nothing on screen to animate, so the caller takes the model away at once.
+  function startOutro() {
+    if (stillPlease() || !view?.model || view.host !== localHost || !localHost?.classList.contains("population3d-drawn") || document.visibilityState !== "visible") return false;
+    const to = homeView(true, current ? flatPlace(current.frame) : null);
+    view.intro = view.sink = null;
+    view.goal = null;
+    view.held = view.settling = view.moved = false;
+    highlight(view, null);
+    leave();
+    view.controls.enabled = false;
+    view.renderer.domElement.style.pointerEvents = "none";
+    localHost.classList.add("population3d-closing");     // a broadcast display hears of the closing from this class
+    view.outro = { from: { ...camera }, to, fromGrow: view.grow, start: null, shapes: [...areas.values()].slice(0, 12).map((a) => a.element), done: false };
+    clearTimeout(outroTimer);
+    outroTimer = setTimeout(() => { if (view?.outro && localHost) hide(); }, INTRO_MS + 800);      // a tab in the background draws no frames
+    wake();
+    return true;
+  }
+
+  // Asked for again while closing: back up from wherever it has got to.
+  function reopen() {
+    clearTimeout(outroTimer);
+    view.outro = null;
+    localHost.classList.remove("population3d-closing", "population3d-fading");
+    view.controls.enabled = true;
+    view.renderer.domElement.style.pointerEvents = "auto";
+    atHome = true;
+    view.intro = { from: { ...camera }, to: homeView(), start: null, fromGrow: view.grow, resume: true };
+    wake();
+  }
+
+  // false: the model has gone, nothing more to draw.
+  function stepOutro(now, elapsed) {
+    const outro = view.outro;
+    if (outro.start === null) outro.start = now;
+    const t = Math.min(1, (now - outro.start) / INTRO_MS), share = ease(t);
+    if (view.host === localHost) {
+      if (t >= 1 || !outro.shapes.some((element) => element.isConnected)) { hide(); return false; }      // arrived, or the flat map has moved on
+      for (const key of ["azimuth", "polar", "zoom", "x", "z"]) camera[key] = outro.from[key] + (outro.to[key] - outro.from[key]) * share;
+      place();
+      localHost.setAttribute("data-camera", cameraText());
+      if (t >= OUTRO_FADE_AT && !localHost.classList.contains("population3d-fading")) localHost.classList.add("population3d-fading");
+    } else {
+      if (view.goal) glide(elapsed);                    // a display's viewpoint still follows the controller's
+      outro.done = t >= 1;
+    }
+    setGrow(view, outro.fromGrow * (1 - share));
+    view.redraw = true;
+    return true;
+  }
+
+  // A broadcast display closes and reopens when its controller does.
+  function followClosing(host) {
+    const closing = host.classList.contains("population3d-closing");
+    if (closing && !view.outro && view.model && !stillPlease()) {
+      view.intro = null;
+      view.outro = { from: null, to: null, fromGrow: view.grow, start: null, shapes: [], done: false };
+      wake();
+    } else if (!closing && view.outro) {
+      view.outro = null;
+      view.intro = { from: null, to: null, start: null, fromGrow: view.grow };
+      wake();
+    }
+  }
+
+  // Counties to municipalities and back: the land settles, the other units take its place flat on the ground, and they rise.
+  const SINK_MS = 340, RISE_MS = 640;
+  function startSink() {
+    view.intro = null;
+    highlight(view, null);
+    leave();
+    view.sink = { start: null, fromGrow: view.grow, done: false };
+    wake();
+  }
+  function stepSink(now) {
+    const sink = view.sink;
+    if (sink.start === null) sink.start = now;
+    const t = Math.min(1, (now - sink.start) / SINK_MS);
+    setGrow(view, sink.fromGrow * (1 - ease(t)));
+    view.redraw = true;
+    if (t >= 1) { sink.done = true; draw(); }           // flat: now the other units are built
+  }
+  function rise() {
+    view.sink = null;
+    view.intro = { from: null, to: null, start: null, fromGrow: view.grow, ms: RISE_MS };
+    wake();
+  }
+
+  // The visitor takes over: the land is at full height at once, the camera stays where they have it.
+  function endIntro(made) {
+    if (!made.intro) return;
+    made.intro = null;
+    setGrow(made, 1);
+  }
+
+  function stepFade(now) {
+    if (view.fadeStart === false) view.fadeStart = now;
+    const t = Math.min(1, (now - view.fadeStart) / FADE_MS);
+    view.blend.value = ease(t);
+    if (t >= 1) view.fadeStart = null;
+    view.redraw = true;
+  }
+
+  // Before new colours are written: what is on screen now becomes where the fade starts from.
+  function holdColours() {
+    for (const mesh of [view.model.top, view.model.side]) {
+      const { color, colorFrom } = mesh.geometry.attributes, from = colorFrom.array, to = color.array, share = view.blend.value;
+      for (let i = 0; i < from.length; i += 1) from[i] += (to[i] - from[i]) * share;
+      colorFrom.needsUpdate = true;
+    }
+  }
+
+  function startFade() {
+    view.blend.value = 0;
+    view.fadeStart = false;                              // timed from its first frame
+    wake();
   }
 
   function glideTo(goal, time) {
@@ -709,7 +946,11 @@
     if (!view?.host?.isConnected) { looping = false; return; }
     const elapsed = view.lastFrame ? Math.min(64, Math.max(1, now - view.lastFrame)) : 16;
     view.lastFrame = now;
-    if (view.goal) glide(elapsed);
+    if (view.fadeStart !== null) stepFade(now);
+    if (view.outro) { if (!view.outro.done && !stepOutro(now, elapsed)) { looping = false; view.lastFrame = 0; return; } if (view.outro?.done && view.goal) glide(elapsed); }
+    else if (view.sink) { if (!view.sink.done) stepSink(now); if (view.goal) glide(elapsed); }
+    else if (view.intro) { stepIntro(now); if (!view.intro?.from && view.goal) glide(elapsed); }
+    else if (view.goal) glide(elapsed);
     else if (view.settling && view.host === localHost) {
       const stillMoving = view.controls.update();
       if (!stillMoving && !view.held) view.settling = false;
@@ -726,17 +967,37 @@
     view.moved = false;
     if (view.redraw) {
       view.redraw = false;
-      layoutPins();
-      view.renderer.render(view.scene, view.eye);
+      render();
     }
-    if (view.goal || view.settling) requestAnimationFrame(frame);
+    if (view.goal || view.settling || view.intro || (view.sink && !view.sink.done) || (view.outro && !view.outro.done) || view.fadeStart !== null) requestAnimationFrame(frame);
     else { looping = false; view.lastFrame = 0; }
   }
 
   // The whole map is three shared buffers (tops, walls, outlines), so a frame is three draw calls however many areas there are; each area knows its stretch of each.
+  const boxOf = (rings) => {
+    let a = Infinity, b = Infinity, c = -Infinity, d = -Infinity;
+    for (const [x, z] of rings) { if (x < a) a = x; if (x > c) c = x; if (z < b) b = z; if (z > d) d = z; }
+    return [a, b, c, d];
+  };
+
+  // An area's polygons (model coordinates) with every lake that reaches into it cut away.
+  function landOf(polygons, lakes) {
+    if (!view.clip || !lakes.length) return polygons;
+    const own = boxOf(polygons.flatMap((polygon) => polygon[0]));
+    const over = lakes.filter(({ box }) => box[0] < own[2] && box[2] > own[0] && box[1] < own[3] && box[3] > own[1]);
+    if (!over.length) return polygons;
+    try {
+      return view.clip.difference(polygons, ...over.map((lake) => lake.rings)).filter(([outer]) => Math.abs(signedArea(outer)) > SPECK);
+    } catch (error) {
+      console.warn("3D map: a lake could not be cut out of one area", error);
+      return polygons;
+    }
+  }
+
   function build(description, sources) {
     const { THREE, scene, pillars } = view;
-    for (const object of view.model ? [view.model.top, view.model.side, view.model.line] : []) {
+    const previous = new Map(view.model ? [...pillars.values()].map((unit) => [unit.hash, unit.color]) : []);      // a map redrawn shape for shape fades too
+    for (const object of view.model ? [view.model.top, view.model.side, view.model.line, view.model.water] : []) {
       scene.remove(object);
       object.geometry.dispose();
       object.material.dispose();
@@ -750,16 +1011,35 @@
     const cx = (a + c) / 2, cy = (b + d) / 2;
     view.toModel = (x, y) => [(x - cx) * scale, (y - cy) * scale];
     view.extent = { halfX: ((c - a) * scale) / 2, halfZ: ((d - b) * scale) / 2 };
-    const tops = [], walls = [], normals = [], lines = [];                // flat x, y, z lists, one unit high
+    const tops = [], walls = [], normals = [], lines = [], waters = [];   // flat x, y, z lists, one unit high
+    const toModel = (polygon) => polygon.map((ring) => ring.map(([x, y]) => [Math.round((x - cx) * scale * 100) / 100, Math.round((y - cy) * scale * 100) / 100]));
+    const open = (ring) => {                              // without the closing point some outlines repeat
+      const points = ring.map(([x, y]) => new THREE.Vector2(x, y));
+      if (points.length > 3 && points[0].distanceToSquared(points[points.length - 1]) < 1e-6) points.pop();
+      return points;
+    };
+    const lakes = [];
+    for (const polygons of sources.water || []) {
+      for (const polygon of polygons) {
+        const rings = toModel(polygon);
+        const [outer, ...holes] = rings.map(open);
+        if (!outer || outer.length < 3) continue;
+        lakes.push({ rings, box: boxOf(rings[0]) });
+        if (THREE.ShapeUtils.area(outer) < 0) outer.reverse();
+        for (const hole of holes) if (THREE.ShapeUtils.area(hole) > 0) hole.reverse();
+        const corners = [outer, ...holes].flat();
+        for (const face of THREE.ShapeUtils.triangulateShape(outer, holes)) for (const n of face) waters.push(corners[n].x, WATER_LEVEL, corners[n].y);
+      }
+    }
     const made = [];
     for (const [id, polygons] of sources) {
-      const unit = { color: "#d9d9d9", selected: 0, height: FLAT_HEIGHT, minX: Infinity, minZ: Infinity, maxX: -Infinity, maxZ: -Infinity,
-        top: [tops.length / 3, 0], wall: [walls.length / 3, 0], line: [lines.length / 3, 0], polygons: [] };
-      for (const polygon of polygons) {
-        const rings = polygon.map((ring) => ring.map(([x, y]) => new THREE.Vector2((x - cx) * scale, (y - cy) * scale)));
-        for (const ring of rings) if (ring.length > 3 && ring[0].distanceToSquared(ring[ring.length - 1]) < 1e-6) ring.pop();
+      const whole = polygons.map(toModel);
+      const unit = { color: "#d9d9d9", selected: 0, height: FLAT_HEIGHT, hash: description.units[id]?.[3], minX: Infinity, minZ: Infinity, maxX: -Infinity, maxZ: -Infinity,
+        top: [tops.length / 3, 0], wall: [walls.length / 3, 0], line: [lines.length / 3, 0], polygons: [], ground: whole.map(([outer]) => outer) };
+      for (const polygon of landOf(whole, lakes)) {
+        const rings = polygon.map(open);
         const [outer, ...holes] = rings;
-        if (outer.length < 3) continue;
+        if (!outer || outer.length < 3) continue;
         if (THREE.ShapeUtils.area(outer) < 0) outer.reverse();            // outer rings one way, holes the other: the walls face outward
         for (const hole of holes) if (THREE.ShapeUtils.area(hole) > 0) hole.reverse();
         const faces = THREE.ShapeUtils.triangulateShape(outer, holes);
@@ -797,22 +1077,44 @@
     };
     const wallGeometry = buffer(walls, 3);
     wallGeometry.setAttribute("normal", new THREE.Float32BufferAttribute(normals, 3));
+    const topGeometry = buffer(tops, 3);
+    for (const geometry of [topGeometry, wallGeometry]) geometry.setAttribute("colorFrom", new THREE.Float32BufferAttribute(new Float32Array(geometry.attributes.position.count * 3), 3));
+    // The colour fade happens on the graphics card: one number a frame, however many areas there are.
+    const fading = (material) => {
+      material.onBeforeCompile = (shader) => {
+        shader.uniforms.blend = view.blend;
+        shader.vertexShader = shader.vertexShader.replace("#include <common>", "#include <common>\nattribute vec3 colorFrom;\nuniform float blend;")
+          .replace("#include <color_vertex>", "#include <color_vertex>\nvColor.xyz = mix(colorFrom, vColor.xyz, blend);");
+      };
+      return material;
+    };
     const model = {
-      top: new THREE.Mesh(buffer(tops, 3), new THREE.MeshBasicMaterial({ vertexColors: true, toneMapped: false, side: THREE.DoubleSide })),
-      side: new THREE.Mesh(wallGeometry, new THREE.MeshLambertMaterial({ vertexColors: true, toneMapped: false, side: THREE.DoubleSide })),
+      top: new THREE.Mesh(topGeometry, fading(new THREE.MeshBasicMaterial({ vertexColors: true, toneMapped: false, side: THREE.DoubleSide }))),
+      side: new THREE.Mesh(wallGeometry, fading(new THREE.MeshLambertMaterial({ vertexColors: true, toneMapped: false, side: THREE.DoubleSide }))),
       line: new THREE.LineSegments(buffer(lines, 4), new THREE.LineBasicMaterial({ vertexColors: true, transparent: true, toneMapped: false })),
+      water: new THREE.Mesh(buffer(waters, 3), new THREE.MeshBasicMaterial({ vertexColors: true, toneMapped: false, side: THREE.DoubleSide })),
       wallUp: Uint8Array.from({ length: walls.length / 3 }, (_, v) => (walls[v * 3 + 1] > 0.5 ? 1 : 0)),       // which wall corners are at the top
     };
-    for (const object of [model.top, model.side, model.line]) {
+    for (const object of [model.top, model.side, model.line, model.water]) {
       object.frustumCulled = false;                   // heights change after the fact
       scene.add(object);
     }
     view.model = model;
+    view.blend.value = 1;
+    view.fadeStart = null;
+    let carried = false;
     for (const [id, unit] of made) {
       pillars.set(id, unit);
+      const [color] = description.units[id] || [];
+      const before = previous.get(unit.hash);
+      unit.color = before ?? String(color ?? unit.color);
+      carried = carried || (before !== undefined && before !== String(color));
       raise(unit, FLAT_HEIGHT);
       tint(unit, false);
     }
+    for (const mesh of [model.top, model.side]) mesh.geometry.attributes.colorFrom.array.set(mesh.geometry.attributes.color.array);
+    view.fadeFrom = carried;                             // applyScene writes the new colours next and fades to them
+    setGrow(view, view.grow);
     view.shapes = description.shapes;
     view.frameText = description.frame.join(",");
   }
@@ -845,8 +1147,11 @@
   // The outlines a scene names, from this browser's own page: its readings, or on a display the shapes it has mirrored.
   function sourcesFor(host, description) {
     const wanted = Object.keys(description.units);
+    const lakes = description.water || [];
     if (host === localHost) {
       const found = wanted.map((id) => [id, areas.get(id)?.polygons]);
+      const held = new Map((current?.water || []).map((lake) => [lake.id, lake.polygons]));
+      found.water = lakes.map(([id]) => held.get(id)).filter(Boolean);
       return found.every(([, polygons]) => polygons) ? found : null;
     }
     const root = zoomRoot();
@@ -857,15 +1162,21 @@
       const path = marked.get(id);
       return [id, path ? ringsOfPath(path, root, inverse)?.polygons : null];
     });
+    found.water = lakes.map(([id]) => (marked.get(id) ? ringsOfPath(marked.get(id), root, inverse)?.polygons : null)).filter(Boolean);
     return found.every(([, polygons]) => polygons) ? found : null;
   }
 
   function applyScene(host, description) {
+    let rebuilt = false;
     if (view.shapes !== description.shapes || view.frameText !== description.frame.join(",")) {
       const sources = sourcesFor(host, description);
       if (!sources) return false;
       build(description, sources);
+      rebuilt = true;
     }
+    const recoloured = rebuilt ? view.fadeFrom : Object.entries(description.units).some(([id, [color]]) => { const unit = view.pillars.get(id); return unit && unit.color !== String(color); });
+    const fade = recoloured && !stillPlease() && !view.intro;
+    if (fade && !rebuilt) holdColours();
     for (const [id, [color, height, selected]] of Object.entries(description.units)) {
       const unit = view.pillars.get(id);
       if (!unit) continue;
@@ -873,6 +1184,15 @@
       unit.selected = selected;
       raise(unit, Math.max(1, Number(height) || 1));
       tint(unit, view.hovered === id);
+    }
+    if (fade) startFade();
+    else if (recoloured) view.blend.value = 1;
+    const lakeColor = (description.water || [])[0]?.[1];             // the flat map's water colour (it follows the light / dark page)
+    if (lakeColor && view.model.waterColor !== lakeColor) {
+      const colors = view.model.water.geometry.attributes.color, color = new view.THREE.Color().setStyle(String(lakeColor));
+      for (let v = 0; v < colors.count; v += 1) colors.setXYZ(v, color.r, color.g, color.b);
+      colors.needsUpdate = true;
+      view.model.waterColor = lakeColor;
     }
     const cities = JSON.stringify(description.cities || []);
     if (view.citiesText !== cities) {
@@ -996,7 +1316,7 @@
       pins.parts[index + 3].setMatrixAt(i, matrix);
     };
     pins.list.forEach((pin, i) => {
-      const base = pin.unit ? pin.unit.height : FLAT_HEIGHT;
+      const base = (pin.unit ? pin.unit.height : FLAT_HEIGHT) * Math.max(0.01, view.grow);
       const one = Math.max(1, -point.set(pin.x, base, pin.z).applyMatrix4(eye.matrixWorldInverse).z) * perDistance;
       const top = base + PIN.stem * one;
       const reach = Math.max(1, -point.set(pin.x, top, pin.z).applyMatrix4(eye.matrixWorldInverse).z) * perDistance;
@@ -1040,14 +1360,14 @@
     try {
       const host = currentHost();
       if (!host?.getAttribute("data-scene")) return;
-      const { THREE, OrbitControls } = await loadLibraries();
+      const { THREE, OrbitControls, clip } = await loadLibraries();
       if (!host.isConnected) { drawAgain = true; return; }
       // Read after the wait, so that what is drawn and what is recorded as drawn are the same text.
       const text = host.getAttribute("data-scene");
       let description;
       try { description = JSON.parse(text); } catch (_) { return; }
       if (!description?.units) return;
-      if (!view) view = createView(THREE, OrbitControls);
+      if (!view) view = createView(THREE, OrbitControls, clip);
       const moved = view.host !== host || view.renderer.domElement.parentElement !== host;
       if (moved) {
         view.host = host;
@@ -1058,14 +1378,26 @@
         resize();
       }
       const changed = view.sceneText !== text;
+      const swapped = changed && unitSwapped(view.of, description.of);
+      if (swapped && !moved && !view.outro && view.model && !stillPlease() && !view.sink?.done) {
+        if (!view.sink) startSink();
+        return;                                        // the other units are built once the land is down
+      }
+      if (view.sink && !swapped) rise();               // switched back before it got there
       if (changed) {
         const reframed = view.frameText !== description.frame.join(",");
         if (!applyScene(host, description)) { if (host !== localHost) setTimeout(draw, 120); return; }      // a display still receiving the shapes
         view.sceneText = text;
-        if (reframed) atHome = true;                    // the flat map now shows something else: look at it afresh
+        view.of = description.of;
+        if (reframed && !swapped) atHome = true;        // the flat map now shows something else: look at it afresh
+        if (view.sink) rise();
       }
       if (host !== localHost) { Object.assign(camera, parseCamera(host.getAttribute("data-camera"))); view.goal = null; }
+      else if (swapped && !moved) { if (atHome) glideTo(homeView(), 160); }      // the same place: no jump, and a viewpoint the visitor chose is kept
       else if (changed || moved) standAtHome();
+      const opening = host.getAttribute("data-intro");
+      if (opening !== view.introSeen) { view.introSeen = opening; view.intro = view.outro = view.sink = null; setGrow(view, 1); startIntro(); }
+      if (host !== localHost) followClosing(host);
       place();
       paint();
     } catch (error) {
@@ -1082,13 +1414,15 @@
   let hostObserver = null;
   function watchHost(host) {
     hostObserver?.disconnect();
-    hostObserver = new MutationObserver(() => {
+    hostObserver = new MutationObserver((records) => {
       if (host === localHost) return;
       if (view.sceneText !== host.getAttribute("data-scene")) { draw(); return; }
+      followClosing(host);
+      if (records.every((record) => record.attributeName === "class")) return;
       const goal = parseCamera(host.getAttribute("data-camera"));
       if (goal) glideTo(goal, 35);
     });
-    hostObserver.observe(host, { attributes: true, attributeFilter: ["data-scene", "data-camera"] });
+    hostObserver.observe(host, { attributes: true, attributeFilter: ["data-scene", "data-camera", "class"] });
   }
 
   // ---------- pointer ----------
@@ -1103,7 +1437,7 @@
 
   // The nearest area under the pointer. Only areas whose surrounding box the line of sight crosses are examined, so this stays quick on every pointer move.
   function areaAt(made, event) {
-    if (!made.model) return null;
+    if (!made.model || made.intro || made.sink || made.outro) return null;          // the areas are rising, settling or changing
     const { THREE } = made;
     const ray = rayFrom(made, event);
     const box = new THREE.Box3(), a = new THREE.Vector3(), b = new THREE.Vector3(), c = new THREE.Vector3(), hit = new THREE.Vector3();
@@ -1211,6 +1545,7 @@
   // Wheel and trackpad: a smooth zoom toward the point under the pointer.
   function wheelZoom(event) {
     if (!view || view.host !== localHost) return;
+    endIntro(view);
     event.preventDefault();
     event.stopPropagation();
     const pixels = event.deltaY * (event.deltaMode === 1 ? 33 : 1) * (event.ctrlKey ? 5 : 1);      // a trackpad pinch arrives as small ctrl+wheel steps
@@ -1233,6 +1568,8 @@
 
   function zoomBy(factor) {
     if (!localHost || !view) return false;
+    if (view.outro) { hide(); return false; }            // closing: the flat map takes it
+    endIntro(view);
     const from = view.goal || camera;
     atHome = false;
     glideTo({ ...from, zoom: clampZoom(from.zoom / factor) }, 70);
@@ -1241,6 +1578,8 @@
 
   function reset() {
     if (!localHost || !view) return false;
+    if (view.outro) { hide(); return false; }
+    endIntro(view);
     atHome = true;
     glideTo(homeView(), 90);
     return true;
@@ -1303,9 +1642,13 @@
       if (button) choose(button.dataset.swingView === "POPULATION3D");
     });
     document.addEventListener("pointerup", () => { markDirty(); offerDirty = true; }, true);
+    // Anything else the visitor does while the model is closing ends it at once: nothing stale may lie over what they asked for.
+    const interrupt = (event) => { if (view?.outro && localHost && !event.target?.closest?.("#map-type-toggle, #swing-controls")) hide(); };
+    for (const type of ["pointerdown", "wheel", "keydown"]) document.addEventListener(type, interrupt, { capture: true, passive: true });
+    window.addEventListener("popstate", () => { if (view?.outro && localHost) hide(); });
     setInterval(keepUp, 120);
   }
 
-  window.Population3D = { zoomBy, reset, choose, get chosen() { return chosen; }, get active() { return Boolean(localHost); } };
+  window.Population3D = { zoomBy, reset, choose, get chosen() { return chosen; }, get active() { return Boolean(localHost) && chosen; } };
   start();
 })();

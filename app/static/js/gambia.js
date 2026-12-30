@@ -98,7 +98,7 @@ function gambiaUnitColor(unit) {
   const [first, second] = gambiaRanked(unit);
   if (!first) return gambiaIsLive() ? NO_RESULT_COLOR : STATUS_COLORS.UPCOMING;
   if (countyColorMode === "RAW") return first.candidate.color;
-  return marginTintCss(hexToRgb(first.candidate.color), Math.max(0, first.pct - (second ? second.pct : 0)) / 100);
+  return shareTintCss(hexToRgb(first.candidate.color), first.pct / 100);
 }
 // The colours on screen, for the map key: the candidates leading a place on the map, or everyone on the ballot before any count.
 function gambiaKeyCandidates() {

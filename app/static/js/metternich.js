@@ -275,7 +275,7 @@
       const handled = window.MetternichNavigation && await window.MetternichNavigation.navigate(a.path);
       if (!handled) {
         const destination = new URL(a.path, location.origin);
-        if (destination.pathname === "/" || /^\/state\/\d{2}$/.test(destination.pathname)) {
+        if (destination.pathname === "/" || /^\/state\/(?:\d{2}|[A-Z]\d)$/.test(destination.pathname)) {
           // Non-map pages have no bridge. Open a neutral map document, then
           // apply the exact destination with its year. The normal startup URL
           // normalizer otherwise discards some 2027 state/race deep links.

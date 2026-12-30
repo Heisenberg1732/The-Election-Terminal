@@ -22,3 +22,6 @@ civicapi_*.json
 # Local working folders (research, audits, rehearsals): large, and not part of the program
 output/
 tmp/
+/WORK/
+/WORK_sleg_portraits/
+/ssh-terminal-none

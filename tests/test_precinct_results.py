@@ -16,7 +16,7 @@ SQUARE = {"type": "Polygon", "coordinates": [[[-105, 41], [-104.9, 41], [-104.9,
 
 
 def test_only_these_states_have_both_precinct_boundaries_and_a_municipal_map():
-    assert set(precinct_boundaries.PRECINCT_STATES) & set(MUNICIPAL_STATES) == {"05", "39", "55"}      # Arkansas, Ohio and Wisconsin municipal maps were asked for
+    assert set(precinct_boundaries.PRECINCT_STATES) & set(MUNICIPAL_STATES) == {"05", "20", "27", "31", "39", "46", "55"}      # Arkansas, Kansas, Minnesota, Nebraska, Ohio, South Dakota and Wisconsin municipal maps were asked for
     assert not set(precinct_boundaries.PRECINCT_STATES) & {"09", "50"}                 # Connecticut and Vermont already map by town
     assert set(precinct_boundaries.NO_PRECINCT_LAYER) == {"06", "15", "41"}            # no Census voting-district file exists for these three
     assert not set(precinct_boundaries.NO_PRECINCT_LAYER) & set(precinct_boundaries.PRECINCT_STATES)

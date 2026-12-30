@@ -22,6 +22,7 @@ from pathlib import Path
 
 from sqlalchemy import select
 
+from app.services.local_places import LOCAL_PLACE_FIPS
 from app.db import SessionLocal
 from app.models.election import Candidate, ElectionType, Office, OfficeType, PollResponse, Race, ResultSnapshot, State
 from app.services import declared_candidates as dc
@@ -34,6 +35,8 @@ logger = logging.getLogger(__name__)
 
 ROOT = Path(__file__).resolve().parents[2]
 PRESIDENT_FILE = ROOT / "app" / "static" / "data" / "us_president_2028_candidates.json"
+CONFIRMED_FILE = ROOT / "ingestion" / "declared_candidates_confirmed.json"
+SENATE_ROSTER = "https://www.senate.gov/general/contact_information/senators_cfm.xml"
 YEARS = (2027, 2028)
 STATEWIDE = (OfficeType.LIEUTENANT_GOVERNOR, OfficeType.ATTORNEY_GENERAL, OfficeType.SECRETARY_OF_STATE, OfficeType.OTHER_STATEWIDE)
 OFFICES = (OfficeType.SENATE, OfficeType.SENATE_SPECIAL, OfficeType.GOVERNOR, OfficeType.HOUSE, *STATEWIDE)
@@ -57,6 +60,7 @@ class Listing:
     complete: bool = False
     incumbent: str | None = None
     source: str = ""
+    sitting: str | None = None          # a listed person the official roster shows holding the seat now (the incumbent flag is set from this, never taken away)
 
     def add(self, name: str, party: str) -> None:
         key = fold(name)
@@ -164,7 +168,8 @@ def national_rows(year: int, pages: dict, states: dict[str, str]) -> tuple[dict[
     return out, special
 
 
-def collect(year: int, seats: list[tuple[str, str, OfficeType, str]], states: dict[str, str], *, fetch=dc.fetch_articles) -> dict[tuple[str, OfficeType, str], Listing]:
+def collect(year: int, seats: list[tuple[str, str, OfficeType, str]], states: dict[str, str], *, fetch=dc.fetch_articles, confirmed: list[dict] | None = None,
+            roster=None) -> dict[tuple[str, OfficeType, str], Listing]:
     """{(state abbr, office type, district): who is listed} for the seats given as (abbr, state name, office type, district)."""
     national = fetch([SENATE_TABLE, GOVERNOR_TABLE, HOUSE_TABLE]) if year == 2028 else {}
     listings, special = national_rows(year, national, states)
@@ -205,7 +210,61 @@ def collect(year: int, seats: list[tuple[str, str, OfficeType, str]], states: di
         listing.source = "https://en.wikipedia.org/wiki/" + page[0].replace(" ", "_")
         for person in people:
             listing.add(person.name, party_of(person))
+    add_confirmed(year, listings, entries=confirmed, roster=roster or senate_roster)
     return listings
+
+
+# ---------- people the owner has confirmed ----------
+
+def confirmed_entries(year: int, path: Path = CONFIRMED_FILE) -> list[dict]:
+    """The sourced rows of declared_candidates_confirmed.json for one year (a row without a source or a quote is ignored)."""
+    try:
+        rows = json.loads(path.read_text(encoding="utf-8")).get("entries", [])
+    except (OSError, ValueError):
+        return []
+    return [r for r in rows if r.get("year") == year and r.get("name") and r.get("source") and r.get("quote") and r.get("office") in OfficeType.__members__]
+
+
+def senate_roster(get=None) -> set[tuple[str, str, str]]:
+    """{(state abbr, folded last name, folded first name)} of the sitting senators, from the Senate's own member list. Raises when it cannot be read."""
+    import httpx
+    import xml.etree.ElementTree as ET
+    if get is None:
+        response = httpx.get(SENATE_ROSTER, headers={"User-Agent": "Mozilla/5.0 ElectionTerminal/1.0"}, timeout=30, follow_redirects=False)
+        response.raise_for_status()
+        text = response.text
+    else:
+        text = get(SENATE_ROSTER)
+    root = ET.fromstring(text.encode("utf-8") if isinstance(text, str) else text)
+    members = {((m.findtext("state") or "").strip(), fold(m.findtext("last_name") or ""), fold(m.findtext("first_name") or "")) for m in root.iter("member")}
+    members.discard(("", "", ""))
+    if len(members) < 90:
+        raise ValueError("the Senate roster read as too short to trust")
+    return members
+
+
+def sits_now(entry: dict, roster: set[tuple[str, str, str]]) -> bool:
+    words = entry["name"].split()
+    last, first = fold(words[-1]), fold(words[0])
+    return any(state == entry["state"] and l == last and (f.startswith(first) or first.startswith(f)) for state, l, f in roster)
+
+
+def add_confirmed(year: int, listings: dict[tuple[str, OfficeType, str], Listing], *, entries: list[dict] | None = None, roster=senate_roster) -> None:
+    """Puts the owner-confirmed people on their seat's listing, and marks the one the Senate's own roster shows sitting."""
+    entries = confirmed_entries(year) if entries is None else entries
+    sitting: set[tuple[str, str, str]] | None = None
+    for entry in entries:
+        key = (entry["state"], OfficeType[entry["office"]], entry.get("district") or "")
+        listing = listings.setdefault(key, Listing())
+        listing.add(entry["name"], entry.get("party") or "OTHER")
+        if entry.get("incumbent_when") == "senate_roster":
+            try:
+                sitting = roster() if sitting is None else sitting
+            except Exception:
+                logger.warning("Declared candidates: the Senate roster could not be read; %s is not marked incumbent", entry["name"])
+                continue
+            if sits_now(entry, sitting):
+                listing.sitting = entry["name"]
 
 
 # ---------- the database ----------
@@ -263,7 +322,7 @@ def write_races(db, year: int, listings: dict[tuple[str, OfficeType, str], Listi
             for name, party in people:
                 row = next((c for c in unmatched if fold(c.name) == fold(name)), None) or next((c for c in unmatched if same_person(c.name, name)), None)
                 if row is None:
-                    db.add(Candidate(race_id=race.id, name=name, party=party, incumbent=same_person(name, listing.incumbent), withdrawn=False,
+                    db.add(Candidate(race_id=race.id, name=name, party=party, incumbent=same_person(name, listing.incumbent) or same_person(name, listing.sitting), withdrawn=False,
                                      photo_url=photos.get((fold(name), office.state_fips))))
                     changes.append(f"+ {label}: {name} ({party})")
                     continue
@@ -271,9 +330,12 @@ def write_races(db, year: int, listings: dict[tuple[str, OfficeType, str], Listi
                 if row.withdrawn:
                     row.withdrawn = False
                     changes.append(f"back {label}: {row.name}")
-                if party != "OTHER" and row.party != party:
+                if party not in ("OTHER", "NP") and row.party != party:      # an unstated party never replaces a stated one
                     row.party = party
                     changes.append(f"party {label}: {row.name} -> {party}")
+                if listing.sitting and same_person(row.name, listing.sitting) and not row.incumbent:
+                    row.incumbent = True
+                    changes.append(f"incumbent {label}: {row.name} now holds the seat")
                 if not row.photo_url and photos.get((fold(name), office.state_fips)):
                     row.photo_url = photos[(fold(name), office.state_fips)]
             gone = [c for c in unmatched if not c.withdrawn]
@@ -296,7 +358,7 @@ def write_races(db, year: int, listings: dict[tuple[str, OfficeType, str], Listi
     return changes
 
 
-def sync_races(*, apply: bool = True, fetch=dc.fetch_articles, today: date | None = None, session_factory=SessionLocal) -> list[str]:
+def sync_races(*, apply: bool = True, fetch=dc.fetch_articles, today: date | None = None, session_factory=SessionLocal, confirmed: list[dict] | None = None, roster=None) -> list[str]:
     today = today or date.today()
     changes: list[str] = []
     for year in YEARS:
@@ -307,12 +369,12 @@ def sync_races(*, apply: bool = True, fetch=dc.fetch_articles, today: date | Non
             name_of = {s.fips: (s.abbr, s.name) for s in db.query(State).all()}
             seats = sorted({(*name_of[r.office.state_fips], r.office.type, seat_id(r.office))
                             for r in db.query(Race).join(Office).filter(Office.type.in_(OFFICES), Race.election_date >= today).all()
-                            if seat_id(r.office) is not None},
+                            if seat_id(r.office) is not None and r.office.state_fips not in LOCAL_PLACE_FIPS},      # a city's mayor: declared_candidates_city
                            key=lambda s: (s[0], s[2].value, s[3]))
             if not seats:
                 continue
             db.rollback()                                    # no database transaction is held open while the articles are read
-            listings = collect(year, seats, states, fetch=fetch)
+            listings = collect(year, seats, states, fetch=fetch, confirmed=confirmed, roster=roster)
             changes += write_races(db, year, listings, today, earlier_photos(db))
             db.commit() if apply else db.rollback()
         finally:

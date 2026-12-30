@@ -72,7 +72,7 @@ def main(dry_run: bool, skip_npr: bool = False) -> None:
                 continue
             offices = db.query(Office).filter(Office.state_fips == state.fips).all()
             for row in data.get("results", []):
-                if row.get("level") != "state" or row.get("office") not in NPR_OFFICE or row.get("type") not in ("General", "Special General"):
+                if row.get("level") != "state" or row.get("office") not in NPR_OFFICE or row.get("type") not in ("General", "Special General", "Nonpartisan Election"):      # Louisiana's open contest is the latter
                     continue
                 party = PARTY.get(str(row.get("previousParty") or "").strip().lower())
                 if party is None:

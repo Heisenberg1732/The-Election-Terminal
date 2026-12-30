@@ -14,6 +14,7 @@ from sqlalchemy import func, select
 
 from app.models.election import Candidate, ElectionType, GenericBallotPoll, GenericBallotResponse, Office, OfficeType, Poll, PollResponse, Race, ResultSnapshot, State
 from app.models.polling_history import HistoricalOutcome, HistoricalQuestion, HistoricalSurvey, Pollster, PollsterAlias
+from app.services.local_places import LOCAL_PLACE_FIPS
 
 SOURCE = "terminal_2026_completed"
 BALLOTS = {OfficeType.SENATE: "Sen", OfficeType.HOUSE: "House", OfficeType.HOUSE_SPECIAL: "House",
@@ -68,7 +69,8 @@ def final_result(race, office, candidates, snapshots, now):
 def collect(db, now: datetime):
     """Batch-load eligible records; latest non-final corrections block old finals."""
     context = db.execute(select(Poll, Race, Office, State).join(Race, Race.id == Poll.race_id).join(Office, Office.id == Race.office_id)
-                         .join(State, State.fips == Office.state_fips).where(Race.election_date >= date(2026, 1, 1), Race.election_date < date(2027, 1, 1))
+                         .join(State, State.fips == Office.state_fips).where(Race.election_date >= date(2026, 1, 1), Race.election_date < date(2027, 1, 1),
+                                                               Office.state_fips.notin_(LOCAL_PLACE_FIPS))     # a city's mayor is not graded as a governor's race
                          .execution_options(all_election_years=True)).all()
     # All 435 regular districts are needed for a national generic-ballot benchmark,
     # including districts without any polling. A partial national sum is never used.

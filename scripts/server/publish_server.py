@@ -30,8 +30,11 @@ SKIP_DIRS = {"__pycache__", ".pytest_cache"}
 SKIP_PREFIXES = (
     "ingestion/ak_raw/", "ingestion/wikipedia_cache/", "scripts/logs/", "data/backups/", "data/us_office_portraits/", "data/us_studio_portraits/",
     "data/us_public_portraits/",
+    "data/boundaries/census_areawater/",   # raw Census downloads of build_state_lakes (800 MB); the server only needs the file built from them
+    "data/portrait_framing_backup/",
 )
-SKIP_FILES = {"data/metternich/anthropic_account.json", "scripts/daily_election_data_check.md", "scripts/.last_boot_check", "server.env"}
+SKIP_FILES = {"data/metternich/anthropic_account.json", "scripts/daily_election_data_check.md", "scripts/.last_boot_check", "server.env",
+              "data/certified_results_status.json", "data/early_vote_collector.lock"}   # each machine's own record of its own work
 SKIP_TOP_PREFIXES = ("civicapi_", "server_", "bash_", "mcp_", "ps_")
 CODE_SUFFIXES = {".py", ".js", ".css", ".html", ".ps1", ".toml", ".ini", ".sh", ".yml"}
 PIP_FILES = {"requirements.txt", "requirements-ingestion.txt", "constraints.txt"}

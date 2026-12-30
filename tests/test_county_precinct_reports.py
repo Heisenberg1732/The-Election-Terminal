@@ -64,8 +64,9 @@ def test_every_configured_county_names_its_evidence():
     assert len({r["county_fips"] for r in rows}) == len(rows)
     for row in rows:
         assert row["url"].startswith("https://") and row["page_url"].startswith("https://")
-        assert bool(row.get("precincts")) == bool(row.get("precincts_evidence"))
-        assert all(geoid.startswith(row["county_fips"]) for geoid in row.get("precincts", {}).values())
+        patterns = row.get("precinct_patterns", [])
+        assert bool(row.get("precincts") or patterns) == bool(row.get("precincts_evidence"))
+        assert all(geoid.startswith(row["county_fips"]) for geoid in [*row.get("precincts", {}).values(), *(g for _, g in patterns)])
 
 
 REPORT = """Precinct Results Report Results
@@ -174,3 +175,88 @@ def test_new_york_city_certified_total_is_read_from_the_page_that_prints_it():
     assert expansion.nyc_certified_total(text, "Bronx") == 254228
     with pytest.raises(ValueError, match="No single certified total"):
         expansion.nyc_certified_total(text, "Kings")
+
+
+DETAIL = """Precinct Detail Report
+TAZEWELL COUNTY, ILLINOIS
+November 3, 2026 General Election
+Boynton 1
+UNITED STATES SENATOR
+Vote For 1
+Total Votes 10
+Total ED Mail
+Juliana Stratton (DEM) 4 3 1
+Don Tracy (REP) 5 5 0
+Someone Else (WI) 1 1 0
+Undervotes 2 1 1
+"""
+
+
+def test_precinct_detail_rows_are_checked_against_the_printed_total():
+    contest, = reports.parse_precinct_detail([DETAIL], "Tazewell")
+    assert [(c["name"], c["write_in"]) for c in contest["choices"]] == [("Juliana Stratton", False), ("Don Tracy", False), ("Write-in", True)]
+    assert contest["totals"] == [4, 5, 1]
+    with pytest.raises(ValueError, match="the report prints"):
+        reports.parse_precinct_detail([DETAIL.replace("Total Votes 10", "Total Votes 11")], "Tazewell")
+
+
+def test_a_precinct_name_split_over_two_lines_is_put_back_together():
+    page = """Precinct Detail Report
+SUSQUEHANNA COUNTY, PA Date: 11/16/2026
+GENERAL ELECTION
+NOVEMBER 3, 2026
+Election Day Results GREAT Page 1/3
+BEND BORO
+OFFICIAL RESULTS
+GOVERNOR AND LT. GOV
+Vote For 1
+Total Votes 190
+Total ED A P
+JOSH SHAPIRO / AUSTIN DAVIS 68 45 23 0
+(DEM)
+STACY GARRITY / JASON 121 111 10 0
+RICHEY (REP)
+Write-in 1 1 0 0
+Undervote 1 1 0 0
+"""
+    contest, = reports.parse_detail_pages(["CERTIFICATION OF COMPUTATION", page], "Susquehanna")
+    assert [label for label, _ in contest["precincts"]] == ["GREAT BEND BORO"]
+    assert [c["name"] for c in contest["choices"]] == ["JOSH SHAPIRO", "STACY GARRITY", "Write-in"]
+    assert contest["totals"] == [68, 121, 1]
+
+
+def test_precinct_sheets_must_add_up_to_the_county_total():
+    methods = ("Election Day", "Total Votes")
+    rows = [("GOVERNOR AND LIEUTENANT GOVERNOR ( 1)",), (None, "JOSH SHAPIRO", None, "Write-in", None, "a named write-in", None),
+            ("Precinct", *methods, *methods, *methods), ("ERIE WARD 01 DISTRICT 01", 5, 5, 1, 1, 1, 1),
+            ("UNION TWP", 3, 3, 0, 0, 0, 0), ("Total:", 8, 8, 1, 1, 1, 1)]
+    contest, = reports.parse_precinct_sheets([rows])
+    assert contest["totals"] == [8, 1]                                       # the named write-in is part of "Write-in", not on top of it
+    assert reports.spelled_out("ERIE WARD 01 DISTRICT 01") == "ERIE"
+    with pytest.raises(ValueError, match="county total"):
+        reports.parse_precinct_sheets([rows[:-1] + [("Total:", 9, 9, 1, 1, 1, 1)]])
+
+
+def clarity(total="12"):
+    return f"""<ElectionResult><ElectionName>2026 General Election</ElectionName><ElectionDate>11/3/2026</ElectionDate><Region>Crawford</Region>
+<Contest text="GOVERNOR and LIEUTENANT GOVERNOR">
+<Choice text="JOSH SHAPIRO and AUSTIN DAVIS" party="DEM" totalVotes="{total}">
+<VoteType name="Election Day" votes="12"><Precinct name="ATHENS TWP" votes="12"/><Precinct name="BEAVER TWP" votes="0"/></VoteType></Choice>
+<Choice text="SOMEBODY" totalVotes="1"><VoteType name="Election Day" votes="1"><Precinct name="ATHENS TWP" votes="0"/><Precinct name="BEAVER TWP" votes="1"/></VoteType></Choice>
+</Contest></ElectionResult>""".encode()
+
+
+def test_clarity_detail_adds_up_and_reads_names_without_a_party_as_write_ins():
+    contest, = reports.parse_clarity_detail(clarity(), "Crawford")
+    assert [(c["name"], c["write_in"]) for c in contest["choices"]] == [("JOSH SHAPIRO and AUSTIN DAVIS", False), ("Write-in", True)]
+    assert contest["totals"] == [12, 1]
+    with pytest.raises(ValueError, match="do not add up to the total"):
+        reports.parse_clarity_detail(clarity("13"), "Crawford")
+    with pytest.raises(ValueError, match="Unexpected county"):
+        reports.parse_clarity_detail(clarity(), "Erie")
+
+
+@pytest.mark.parametrize("title, district", [("REP IN GEN ASSEM 68TH DISTRICT", "68"), ("REP GEN ASSEMBLY 75TH DISTRICT", "75"),
+                                             ("REPRESENTATIVE 81ST DISTRICT", "81"), ("REPRESENTATIVE IN THE GENERAL ASSEMBLY", None)])
+def test_shortened_pennsylvania_house_titles(title, district):
+    assert reports.pennsylvania_scope(title) == (reports.OfficeType.STATE_LEG_LOWER, district)

@@ -777,6 +777,12 @@ def _clipped_county_features(fips: str, chamber: str, district_id: str, geometry
     _CLIPPED_COUNTIES[key] = features
     return features
 
+def _parish_votes_left(latest, leader):
+    """The precinct-share estimate, except in Louisiana: its early votes are counted apart from precincts, so the share of precincts in says nothing about the share of the vote."""
+    if leader.source_provider == "LouisianaSOS" and not leader.is_final:
+        return None
+    return routes_map._precinct_ratio_votes_left(latest, leader.is_final, leader.pct_reporting)
+
 
 def _district_wide_props(db: Session, race: Race | None) -> dict | None:
     """The race's own district-level result, in the shape the House district map shades its counties with.
@@ -811,7 +817,7 @@ def _district_wide_props(db: Session, race: Race | None) -> dict | None:
         "candidates": routes_map._sorted_candidates(latest, routes_map._runoff_advanced_names(db, race), routes_map._is_blanket_primary(race)),
         "district_wide_only": True,
         "reporting_basis": leader.reporting_basis,
-        "votes_left": 0 if final else routes_map._precinct_ratio_votes_left(latest, leader.is_final, leader.pct_reporting),
+        "votes_left": 0 if final else _parish_votes_left(latest, leader),
     }
 
 
@@ -862,7 +868,8 @@ def legislature_district_counties(
                 pct_reporting=leader.pct_reporting,is_final=all(s.is_final for s in latest),
                 candidates=routes_map._sorted_candidates(latest,routes_map._runoff_advanced_names(db,race),routes_map._is_blanket_primary(race)),
                 district_wide_only=False,reporting_basis=leader.reporting_basis,
-                votes_left=routes_map._precinct_ratio_votes_left(latest,leader.is_final,leader.pct_reporting))
+                votes_left=_parish_votes_left(latest,leader))
+            routes_map.vote_shares.restate_leader(local[code])
     features = []
     for f in _clipped_county_features(fips, c["key"], district_id, feature["geometry"]):
         props = dict(f["properties"])

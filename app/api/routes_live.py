@@ -156,6 +156,15 @@ def thread_profile(seconds: float = 10.0):
     return jobs.sample(min(max(seconds, 1.0), 30.0))
 
 
+@router.get("/api/ops/certified-results", dependencies=[Depends(require_ops_access)])
+def certified_results_status():
+    """Which states' certified totals have been stored, which races still wait and why (certified_results)."""
+    from app.services import certified_results
+    from app.services.certification import _read
+
+    return _read(certified_results.STATUS_PATH)
+
+
 @router.get("/api/ops/us-general", dependencies=[Depends(require_ops_access)])
 def us_general_health():
     """Pre-count validation, bounded detail queue, quarantines and retry health."""

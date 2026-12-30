@@ -38,7 +38,7 @@ def test_the_advisory_fixes_are_in_the_lock():
     lock = {n: version_tuple(s) for n, s in parse_requirements(ROOT / "constraints.txt").items()}
     # soupsieve and pypdf (SECURITY_AUDIT.md, 2026-11-22): both parse files fetched from the web -- results pages (beautifulsoup4's selectors) and
     # pollsters' PDF toplines (ingestion/collect_us_polls.py) -- and the older versions could be stalled by a hostile file.
-    minimum = {"certifi": "2026.10.19", "urllib3": "2.8.0", "cryptography": "50.0.0", "pillow": "13.0.0", "soupsieve": "4.0.0", "pypdf": "6.21.4"}
+    minimum = {"certifi": "2026.10.19", "urllib3": "2.8.0", "cryptography": "50.0.0", "pillow": "13.0.0", "soupsieve": "4.0.0", "pypdf": "7.2.0"}
     for name, version in minimum.items():
         assert lock[name] >= version_tuple(version), (name, lock[name])
 
@@ -49,6 +49,9 @@ def test_runtime_requirements_cover_what_the_app_imports():
 
     declared = set(parse_requirements(ROOT / "requirements.txt"))
     provided_by_declared = {"starlette", "pandas", "numpy"}              # installed with fastapi / geopandas, imported directly by app code
+    # The Metternich voice (app/services/metternich_*.py) imports its speech engines inside functions and checks for them first (`importlib.util.find_spec`), so the site runs
+    # without them; they are installed on the machine that speaks, not declared for the image.
+    optional_voice_engines = {"edge_tts", "kokoro_onnx", "onnxruntime", "piper"}
     dists = packages_distributions()
     imported = set()
     for path in (ROOT / "app").rglob("*.py"):
@@ -58,7 +61,7 @@ def test_runtime_requirements_cover_what_the_app_imports():
             elif isinstance(node, ast.ImportFrom) and node.level == 0 and node.module:
                 imported.add(node.module.split(".")[0])
     missing = []
-    for module in sorted(imported - set(sys.stdlib_module_names) - {"app", "ingestion"}):
+    for module in sorted(imported - set(sys.stdlib_module_names) - {"app", "ingestion"} - optional_voice_engines):
         names = {re.sub(r"[-_.]+", "-", d).lower() for d in dists.get(module, [])}
         if not names & (declared | provided_by_declared):
             missing.append(module)

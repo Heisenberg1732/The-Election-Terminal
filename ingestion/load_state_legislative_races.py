@@ -154,8 +154,13 @@ def load_contest(db, office: Office, contest: Contest, when: date, nonpartisan: 
         total = sum(c.votes or 0 for _, c in rows)
         db.query(ResultSnapshot).filter(ResultSnapshot.race_id == race.id, ResultSnapshot.county_fips.is_(None)).delete(synchronize_session=False)
         now = datetime.now(timezone.utc).replace(tzinfo=None)
+        counted = total and all(c.votes is not None for _, c in rows)
         for cand, c in rows:
-            pct = c.pct if c.pct is not None else (c.votes / total if c.votes is not None and total else None)
+            # The share comes from the votes, never copied from the page (its own percentages are sometimes mistyped); a page that disagrees is reported, since
+            # the vote figure may be the mistyped one (400,388 for 40,088).
+            if counted and c.pct is not None and abs(c.votes / total - c.pct) > 0.02:
+                print(f"  CHECK {office.state_fips} {office.district} {cand.name}: {c.votes:,} votes is {c.votes / total:.1%} of this box, which says {c.pct:.1%}")
+            pct = c.votes / total if counted else c.pct
             db.add(ResultSnapshot(
                 race_id=race.id, county_fips=None, candidate_id=cand.id, votes=c.votes, vote_pct=pct, pct_reporting=1.0,
                 timestamp=now, is_final=True, winner=(True if c.winner else None) if not advancing else None,

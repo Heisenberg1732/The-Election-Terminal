@@ -20,6 +20,9 @@ Sources:
 
 Candidate portraits (each person's own Wikipedia image) are attached to the loaded rows with:  python -m ingestion.build_us_2027_governor --photos
 
+Who is listed on these races is now kept by app/services/declared_candidates_us.py (every 3 hours on the server). This file's own "Declared" reader is crude: on 2026-12-22 it
+read article text that is not a person ("WDKY-TV", "Mississippi Highway Patrol"), so re-running it replaces the CSVs with that; review the diff and keep the candidate rows as they are.
+
 Usage: python -m ingestion.build_us_2027_governor
 """
 from __future__ import annotations
@@ -53,10 +56,14 @@ STATES = {
 }
 PARTY_HEADS = {"democratic": "DEM", "republican": "REP", "independent": "IND"}
 
-# Minnesota's special U.S. Senate election (OfficeType.SENATE_SPECIAL): Amy Klobuchar, elected governor in November 2026, resigns the seat by her 4 January 2027 inauguration; Minnesota law fills
-# the vacancy at a special election on 2 November 2027 (English Wikipedia's "2027 United States Senate special election in Minnesota", citing Minn. Stat. 204D.28; MPR News, 3 Nov 2026). Nobody has
-# declared yet, so the race has no candidates -- "potential" and "declined" names are never loaded. The special primary's date depends on when she resigns, so no primary row is loaded.
-SENATE_SPECIAL_2027 = {"state": "MN", "date": "2027-11-02", "page": "2027 United States Senate special election in Minnesota", "close": ("20:00", "America/Chicago")}
+# Minnesota's special U.S. Senate election (OfficeType.SENATE_SPECIAL, shown to readers simply as "Senate"): Amy Klobuchar, elected governor in November 2026, resigns the seat by her 4 January 2027
+# inauguration. Minn. Stat. 204D.28 (https://www.revisor.mn.gov/statutes/cite/204D.28) fills the vacancy at the next "November election" (subd. 4: the first Tuesday after the first Monday of
+# November in an odd year = 2 November 2027) because the vacancy occurs more than 11 weeks before the primary (subd. 6), and subd. 7 holds the special primary at the "regular state primary"
+# before it, which subd. 5(b) defines in an odd year as the second Tuesday in August = 10 August 2027 (English Wikipedia's "2027 United States Senate special election in Minnesota" gives the same
+# dates). Minnesota's primary is partisan, so there is a Democratic (DFL) and a Republican primary. Nobody has declared yet ("potential", "announcement pending" and "declined" names are never
+# loaded); the declared-candidates updater (app/services/declared_candidates_us.py) adds people when the article lists them under "Declared".
+SENATE_SPECIAL_2027 = {"state": "MN", "date": "2027-11-02", "primary_date": "2027-08-10", "page": "2027 United States Senate special election in Minnesota",
+                       "close": ("20:00", "America/Chicago"), "statute": "https://www.revisor.mn.gov/statutes/cite/204D.28"}
 
 
 def declared(text: str) -> list[tuple[str, str, str]]:
@@ -99,10 +106,13 @@ def build() -> None:
                 calendar_rows.append([abbr, day, local, tz, label, note, GP, "true" if cfg["progressive"] else "false"])
         print(abbr, [(n, p) for n, p, _t in people], flush=True)
     sp = SENATE_SPECIAL_2027
+    for party in ("DEM", "REP"):
+        race_rows.append([sp["state"], "SENATE_SPECIAL", "", "PRIMARY", party, sp["primary_date"], "false", "", "", "", "", sp["statute"], "true"])
     race_rows.append([sp["state"], "SENATE_SPECIAL", "", "GENERAL", "", sp["date"], "false", "", "", "", "", WIKI + sp["page"].replace(" ", "_"), "true"])
-    calendar_rows.append([sp["state"], sp["date"], sp["close"][0], sp["close"][1], "",
-                          "Statutory general-election close time (The Green Papers' 2026 closing-times table), assumed unchanged for 2027. "
-                          f"Special election date per {WIKI + sp['page'].replace(' ', '_')}.", GP, "false"])
+    for day, what in ((sp["primary_date"], "Special primary date per Minn. Stat. 204D.28 subd. 5(b) and 7 (" + sp["statute"] + ")"), (sp["date"], "Special election date per " + WIKI + sp["page"].replace(" ", "_"))):
+        calendar_rows.append([sp["state"], day, sp["close"][0], sp["close"][1], "",
+                              "Statutory general-election close time (The Green Papers' 2026 closing-times table), assumed unchanged for 2027" + (" and for the primary" if day == sp["primary_date"] else "")
+                              + f". {what}.", GP, "false"])
     with open(ROOT / "ingestion" / "races_candidates_2027.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["state_abbr", "office_type", "district", "election_type", "party", "election_date", "is_runoff", "candidate_name", "candidate_party",

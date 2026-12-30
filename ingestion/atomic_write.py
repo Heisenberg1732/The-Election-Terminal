@@ -61,6 +61,21 @@ def _without_markup(data: Any) -> Any:
         return data
 
 
+def _check_shares(data: Any, path: Path) -> Any:
+    """Vote shares in a published results file add to 100 (app/services/share_guard.py): a rounding miss is put right in the copy written, anything bigger is
+    recorded in data/share_check.json. Never blocks a publish."""
+    try:
+        import copy
+
+        from app.services import share_guard
+
+        checked = copy.deepcopy(data)
+        share_guard.guard(checked, path.name)
+        return checked
+    except Exception:
+        return data
+
+
 def atomic_write_json(path: Path | str, data: Any, *, ensure_ascii: bool = False) -> None:
     """Writes `data` as JSON to `path` atomically -- see this module's
     own docstring. Raises (and leaves the real prior file at `path`
@@ -71,6 +86,8 @@ def atomic_write_json(path: Path | str, data: Any, *, ensure_ascii: bool = False
         data = _upgrade_portraits(data)
     if path.suffix in JSON_SUFFIXES and is_published_data(path):
         data = _without_markup(data)
+    if path.suffix in JSON_SUFFIXES and is_published_data(path):          # map files carry results too
+        data = _check_shares(data, path)
     fd, tmp_name = tempfile.mkstemp(prefix=f".{path.name}.", suffix=".tmp", dir=str(path.parent))
     try:
         with os.fdopen(fd, "w", encoding="utf-8") as f:
@@ -97,7 +114,7 @@ def _generation_value(name: str, value: Any) -> Any:
             return neutralize_json_text(value)
     except Exception:
         return value
-    return _without_markup(value)
+    return _check_shares(_without_markup(value), Path(name))
 
 
 def publish_generation(data_dir: Path | str, group: str, files: dict[str, Any], *, validate=None, meta=None) -> str:

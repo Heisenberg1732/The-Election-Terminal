@@ -125,7 +125,7 @@ def test_map_type_switch_keeps_the_detail_card_and_rapid_clicks_settle(browser_p
     wait_for_pillars(page, areas)
     assert page.locator('#israel-region-detail').get_attribute('data-israel-district-id') == selected
     map_type(page, 'GEOGRAPHIC')
-    assert pillars(page) == 0
+    page.wait_for_function('!document.getElementById("population3d")')      # the land settles first (population_3d.js, startOutro)
     page.evaluate('''() => {
       for(const view of ['POPULATION3D','GEOGRAPHIC','POPULATION3D','GEOGRAPHIC','POPULATION3D'])
         document.querySelector(`#map-type-toggle button[data-map-type="${view}"]`).click();

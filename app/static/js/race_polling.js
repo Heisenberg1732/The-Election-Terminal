@@ -11,7 +11,9 @@
 // DEM/REP nominees get), never a blanket fallback for every non-major
 // third-party/write-in candidate, which still falls through to the
 // PALETTE/neutral handling below.
-const PARTY_HEX = { DEM: "#2166ac", REP: "#b2182b", IND: "#1a9850", NPP: "#8a8a8a" };          // NPP (no party preference): gray
+// party_palette.js (the colours of the page's theme): IND here is a major independent, so it takes their purple; NPP (no party preference) is grey; the Green and Libertarian parties have their own.
+const PARTY_PALETTE = window.PartyPalette;
+const PARTY_HEX = { DEM: PARTY_PALETTE.colors.DEM, REP: PARTY_PALETTE.colors.REP, IND: PARTY_PALETTE.colors.MAJOR_IND, NPP: PARTY_PALETTE.colors.IND, LIB: PARTY_PALETTE.colors.LIB, GRN: PARTY_PALETTE.colors.GRN };
 // Same bundled person placeholder map_app.js uses
 // for a candidate with no real sourced photo (Candidate.photo_url stays
 // null either way -- this only changes how the frontend renders that null,
@@ -39,9 +41,9 @@ function candidatePhotoHtml(c, color) {
 // draws a distinct shade from their own party's family instead. Same
 // literal hex values as map_app.js's REP_SHADES/DEM_SHADES, so a candidate
 // reads as (close to) the same color here and on the map.
-const REP_SHADES = ["#b2182b", "#ffb300", "#ff4500", "#7f1d1d", "#ffd700", "#d2691e"];
-const DEM_SHADES = ["#00008b", "#17a398", "#8e44ad", "#4fd8c4", "#2e0854", "#5dade2"];
-const PALETTE = ["#2166ac", "#b2182b", "#7b52ab", "#c98a2b", "#2e8b57", "#a83279", "#4a7a96", "#9a5b1f"];
+const REP_SHADES = [PARTY_PALETTE.colors.REP, "#ffb300", "#ff4500", PARTY_PALETTE.dark ? "#f06a6a" : "#7f1d1d", "#ffd700", "#d2691e"];
+const DEM_SHADES = [PARTY_PALETTE.colors.DEM_FIRST_SHADE, "#17a398", PARTY_PALETTE.colors.DEM_PURPLE_SHADE, "#4fd8c4", PARTY_PALETTE.colors.DEM_DEEP_SHADE, "#5dade2"];
+const PALETTE = [PARTY_PALETTE.colors.DEM, PARTY_PALETTE.colors.REP, "#7b52ab", "#c98a2b", "#2e8b57", "#a83279", "#4a7a96", "#9a5b1f"];
 // Approve/Disapprove, Favorable/Unfavorable aren't party affiliations, but
 // they do have a real, non-partisan "good/bad" sentiment worth coloring
 // distinctly (green/red) rather than falling back to two arbitrary PALETTE
@@ -62,6 +64,8 @@ function partyColorFamily(party) {
   if (lp === "npp") return "NPP";
   if (lp.includes("dem")) return "DEM";
   if (lp.includes("rep")) return "REP";
+  if (lp === "lib" || lp.startsWith("libertarian")) return "LIB";
+  if (lp === "grn" || lp.includes("green")) return "GRN";
   if (lp === "ind" || lp.includes("independent") || lp === "no party preference" || lp === "unaffiliated") return "IND";
   return "OTHER";
 }
@@ -174,9 +178,13 @@ function loadRacePolling(refresh) {
     data.candidates.concat(data.final_round || [], data.unpolled_candidates || []).forEach((c, i) => {
       if (colorByName[c.name]) return;                    // same person in the first-choice and final-round lists: one colour
       const family = partyColorFamily(c.party);
+      const cityColor = config.countryApiUrl ? null : PARTY_PALETTE.cityHexFor(config.stateFips, c.name);
       if (c.color) {
         // a country's own list/party colour, when its API supplies one (Spain, Serbia)
         colorByName[c.name] = c.color;
+      } else if (cityColor) {
+        // a city election: the candidate's own colour, as on the map
+        colorByName[c.name] = cityColor;
       } else if (isPartisanGeneral && PARTY_HEX[family]) {
         colorByName[c.name] = PARTY_HEX[family];
       } else if (isPrimary && (family === "DEM" || family === "REP")) {
@@ -341,14 +349,17 @@ function isTie(margin) {
   return Math.round(Math.abs(margin) * 1000) === 0; // under 0.05 percentage points
 }
 
-function rowMetrics(responses, candidateNames) {
+// `partialRelease`: the pollster published only some candidates' figures, so what is missing is not "Other/Undecided" and no margin can be worked out.
+function rowMetrics(responses, candidateNames, partialRelease) {
   const namedSum = candidateNames.reduce((s, n) => s + (responses[n] || 0), 0);
   const otherUndecided = Math.max(0, 1 - namedSum);
   const ranked = candidateNames.map((n) => [n, responses[n] || 0]).sort((a, b) => b[1] - a[1]);
   const margin = ranked.length >= 2 ? ranked[0][1] - ranked[1][1] : null;
   // A margin that rounds to 0.0 points is a tie: nobody leads, so nobody is highlighted and the margin reads "Tie" instead of "Name +0.0".
   const tie = margin != null && isTie(margin);
-  return { leader: ranked.length && !tie ? ranked[0][0] : null, margin, tie, otherUndecided };
+  const leader = ranked.length && !tie ? ranked[0][0] : null;
+  if (partialRelease) return { leader, margin: null, tie: false, otherUndecided: null };
+  return { leader, margin, tie, otherUndecided };
 }
 
 function leaderFamilyClass(name, partyByName) {
@@ -419,7 +430,7 @@ function renderTableInto(wrapEl, data, colorByName, grouped = false) {
     && !candidateNames.some((n) => NEUTRAL_LABELS.has(n));
 
   const rows = data.polls.map((p) => {
-    const m = rowMetrics(p.responses, candidateNames);
+    const m = rowMetrics(p.responses, candidateNames, p.partial_release);
     const round = p._rcvFirst ? 0 : rcvRoundIndex(p.rcv_stage);
     return { poll: p, round, ...m };
   });
@@ -476,7 +487,7 @@ function renderTableInto(wrapEl, data, colorByName, grouped = false) {
 
     const bodyRows = sorted.map((row) => {
       const p = row.poll;
-      const stageTag = grouped ? "" : p.rcv_stage === "FINAL_ROUND" ? " (final round)" : p.rcv_stage === "FIRST_CHOICE" ? " (first choice)" : /^ROUND_\d$/.test(p.rcv_stage || "") ? ` (round ${p.rcv_stage.slice(-1)})` : "";
+      const stageTag = p.not_averaged ? "<br>(not averaged)" : grouped ? "" : p.rcv_stage === "FINAL_ROUND" ? " (final round)" : p.rcv_stage === "FIRST_CHOICE" ? " (first choice)" : /^ROUND_\d$/.test(p.rcv_stage || "") ? ` (round ${p.rcv_stage.slice(-1)})` : "";
       const pollsterLink = pollSafeUrl(p.source_url);
       const pollsterCell = pollsterLink
         ? `<a href="${pollsterLink}" target="_blank" rel="noopener noreferrer">${pollEsc(p.pollster)}</a>${stageTag}`
@@ -522,8 +533,9 @@ function renderTableInto(wrapEl, data, colorByName, grouped = false) {
       const cls = name === topLeader ? leaderFamilyClass(name, partyByName) : "";
       return `<td class="${cls}"><strong>${fmtPct(cand ? cand.avg_pct : null)}</strong></td>`;
     }).join("");
+    const residualRows = countedRows.filter((r) => r.otherUndecided != null && !r.poll.not_averaged);
     const avgOtherCell = showOtherUndecided
-      ? `<td>${fmtPct(countedRows.length ? countedRows.reduce((s, r) => s + r.otherUndecided, 0) / countedRows.length : null)}</td>`
+      ? `<td>${fmtPct(residualRows.length ? residualRows.reduce((s, r) => s + r.otherUndecided, 0) / residualRows.length : null)}</td>`
       : "";
     const avgMarginCell = avgMargin == null
       ? `<td>—</td>`
@@ -606,10 +618,12 @@ const OTHER_COLOR = "#7b52ab";
 
 function buildTrendSeries(data, colorByName) {
   const polls = (data.polls || [])
-    .filter((p) => p.field_end_date >= "2026-01-01" && rcvRoundIndex(p.rcv_stage) === 0)
+    .filter((p) => p.field_end_date >= "2026-01-01" && rcvRoundIndex(p.rcv_stage) === 0 && !p.not_averaged)     // a poll of a different race is no part of this one's trend
     .sort((a, b) => a.field_end_date.localeCompare(b.field_end_date));
 
-  if (!data.is_blanket_primary && data.election_type === "GENERAL" && !isYesNoMeasure(data)) {
+  // The Democrat / Republican / rest shape is for U.S. races that have one of the two: elsewhere it drew nothing but a flat "Other/Undecided" line.
+  const twoParty = !config.countryApiUrl && data.candidates.some((c) => ["DEM", "REP"].includes(partyColorFamily(c.party)));
+  if (twoParty && !data.is_blanket_primary && data.election_type === "GENERAL" && !isYesNoMeasure(data)) {
     const dem = data.candidates.find((c) => partyColorFamily(c.party) === "DEM");
     const rep = data.candidates.find((c) => partyColorFamily(c.party) === "REP");
     // Only a candidate who already has real, individually-tracked polling

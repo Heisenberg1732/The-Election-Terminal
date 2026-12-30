@@ -39,7 +39,7 @@ class Turn(BaseModel):
 class Command(BaseModel):
     text: str = Field(min_length=1, max_length=600)
     year: int = Field(default=2026, ge=2000, le=2099)
-    state_fips: str | None = Field(default=None, pattern=r"^\d{2}$")
+    state_fips: str | None = Field(default=None, pattern=r"^(?:\d{2}|[A-Z]\d)$")
     office_type: str | None = Field(default=None, max_length=50)
     race_id: int | None = Field(default=None, gt=0)
     country_iso3: str | None = Field(default=None, pattern=r"^[A-Z]{3}$")

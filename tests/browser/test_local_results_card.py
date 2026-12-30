@@ -75,7 +75,7 @@ def test_all_left_card_containers_reflow_realistic_long_names_and_keep_figures(c
             assert card["colors"] == ["rgb(178, 24, 43)", "rgb(66, 166, 106)"], card
             assert card["background"] == "rgba(0, 0, 0, 0)", card
             assert card["scroll"] == "visible" and card["maxHeight"] == "none", card
-            assert card["reporting"] == "99.0% Expected Vote In" and card["remaining"] == "65 Votes Estimated Remaining", card
+            assert card["reporting"] == "99.0% Expected Vote In" and card["remaining"] == "65 Votes Left", card
             assert card["incumbent"]
         OUT.mkdir(parents=True, exist_ok=True)
         (OUT / f"all_containers_{sidebar_width}.json").write_text(json.dumps(report, indent=2), encoding="utf-8")

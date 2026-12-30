@@ -21,7 +21,7 @@ import httpx
 from app.models.election import OfficeType
 from ingestion import municipal_expansion as expansion
 from ingestion.clarity_municipal import is_write_in, norm
-from ingestion.michigan_municipal import enhanced_contest, english, office_scope
+from ingestion.michigan_municipal import BOARD_QUALIFIERS, enhanced_contest, english, office_scope
 from ingestion.municipal_county_search import OUT as DISCOVERY
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -107,9 +107,11 @@ def candidate_columns(matcher, scope, stage, choices):
     names = {indices[0]: cleaned[indices[0]] for indices in groups.values()}
     parties = {expansion.party_key(c.get('party') or '') for c in choices if c.get('party') and not c.get('write_in')}
     party = next(iter(parties)) if len(parties) == 1 else None
-    race, mapping = matcher.match(office, None if district in {'comptroller', 'treasurer'} or office == OfficeType.BALLOT_MEASURE else district,
+    # A qualifier names the office in words; it is checked against the race title, not used as a district number.
+    qualifiers = {'comptroller', 'treasurer'} | BOARD_QUALIFIERS
+    race, mapping = matcher.match(office, None if district in qualifiers or office == OfficeType.BALLOT_MEASURE else district,
                                   stage, party, names, ticket=office == OfficeType.GOVERNOR)
-    if race and district in {'comptroller', 'treasurer'} and district not in norm(race.office.title):
+    if race and district in qualifiers and district not in norm(race.office.title):
         return None, {}
     if not race or any(c.withdrawn for c in mapping.values()):
         return None, {}

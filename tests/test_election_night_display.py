@@ -58,7 +58,8 @@ def test_missing_result_is_ignored():
 
 def test_tooltip_never_words_a_lead_as_a_win():
     assert "Leading" in node(f"m.tooltipLine({result('live', leading='REP')})") and "not yet called" in node(f"m.tooltipLine({result('live', leading='REP')})")
-    assert "Called" in node(f"m.tooltipLine({result('called', called='DEM')})")
+    assert "Results: Democratic" in node(f"m.tooltipLine({result('called', called='DEM')})")
+    assert "Called" not in node(f"m.tooltipLine({result('called', called='DEM')})")
     assert "Tied" in node(f"m.tooltipLine({result('live', tied=True)})")
     assert node("m.tooltipLine(null)") == ""
 

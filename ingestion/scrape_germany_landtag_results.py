@@ -74,6 +74,7 @@ import re
 import tempfile
 import time
 import zipfile
+from pathlib import Path
 from urllib.parse import urlsplit, urlunsplit
 
 import geopandas as gpd
@@ -82,6 +83,8 @@ from bs4 import BeautifulSoup
 from shapely.geometry.polygon import orient as shapely_orient
 import requests
 
+from ingestion import germany_statewide_votes
+from ingestion.atomic_write import atomic_write_json
 from ingestion.load_wikipedia_polls import _find_heading, _heading_outline, clean_cell, fetch_wikitext, get_with_retry
 
 # Real, standard party colors used consistently across German broadcasters/
@@ -672,6 +675,16 @@ def parse_constituency_number(wikitext: str) -> int | None:
     return int(m.group(1)) if m else None
 
 
+def _wiki_number(raw: str, *, share: bool):
+    """A vote count or percentage from an election box. The pages carry typos ("31,1" and "11/7" for 31.1 and 11.7, "10.496" for 10,496 votes), and a row that was skipped for one of them took a major
+    party's votes out of its constituency. A value with digits that still cannot be read stops the build."""
+    value = re.split(r"<|\{\{", raw)[0].strip().rstrip("%").strip()
+    value = re.sub(r"[,/]", ".", value) if share else re.sub(r"[.,\s]", "", value)
+    if not re.search(r"\d", value):
+        return None
+    return float(value) / 100 if share else int(value)
+
+
 def parse_constituency_result(wikitext: str, election_year: str) -> dict | None:
     """Real per-candidate first-vote (constituency/FPTP) results for this
     election year, from the page's own real `{{MMP election box candidate
@@ -716,12 +729,11 @@ def parse_constituency_result(wikitext: str, election_year: str) -> dict | None:
         candidate = _template_field(block, "candidate")
         votes_raw = _template_field(block, "votes")
         pct_raw = _template_field(block, "percentage")
-        if not (party_raw and candidate and votes_raw and pct_raw):
+        if not (party_raw and candidate and votes_raw):
             continue
-        try:
-            votes = int(votes_raw.replace(",", ""))
-            pct = float(pct_raw) / 100
-        except ValueError:
+        votes = _wiki_number(votes_raw, share=False)
+        pct = _wiki_number(pct_raw, share=True) if pct_raw else None          # a blank share is worked out from the votes
+        if votes is None:
             continue
         party = clean_cell(party_raw)
         # Wikipedia's own real per-block `|color=` override -- confirmed
@@ -749,7 +761,15 @@ def parse_constituency_result(wikitext: str, election_year: str) -> dict | None:
     candidates.sort(key=lambda c: -c["votes"])
     for i, c in enumerate(candidates):
         c["won"] = i == 0
-    return {"candidates": candidates}
+    return {"candidates": candidates, "total_votes": _box_total(section_text, "votes")}
+
+
+def _box_total(section_text: str, field: str) -> int | None:
+    """The page's own "total vote" line (`votes` for the constituency ballot, `party votes` for the list)."""
+    for block in _extract_template_blocks(section_text, "MMP election box"):
+        if "total vote" in block[:60] and (raw := _template_field(block, field)):
+            return _wiki_number(raw, share=False)
+    return None
 
 
 def parse_constituency_party_list_result(wikitext: str, election_year: str) -> dict | None:
@@ -782,12 +802,11 @@ def parse_constituency_party_list_result(wikitext: str, election_year: str) -> d
         party_raw = _infobox_field(block, "party")
         votes_raw = _template_field(block, "party votes")
         pct_raw = _template_field(block, "party percent")
-        if not (party_raw and votes_raw and pct_raw):
+        if not (party_raw and votes_raw):
             continue
-        try:
-            votes = int(votes_raw.replace(",", ""))
-            pct = float(pct_raw) / 100
-        except ValueError:
+        votes = _wiki_number(votes_raw, share=False)
+        pct = _wiki_number(pct_raw, share=True) if pct_raw else None
+        if votes is None:
             continue
         party = clean_cell(party_raw)
         color_raw = _template_field(block, "color")
@@ -802,7 +821,7 @@ def parse_constituency_party_list_result(wikitext: str, election_year: str) -> d
     parties.sort(key=lambda p: -p["votes"])
     for i, p in enumerate(parties):
         p["won"] = i == 0
-    return {"parties": parties}
+    return {"parties": parties, "total_votes": _box_total(section_text, "party votes")}
 
 
 def fetch_official_erg_wkr_json(results_url: str) -> dict:
@@ -848,59 +867,49 @@ def _reformat_last_first_name(name: str) -> str:
     return f"{first.strip()} {last.strip()}"
 
 
+_ERGTABLE_TURNOUT_ROWS = ("Wahlberechtig", "Wähler/innen", "Briefwähler", "Ungültig", "Gültig")
+
+
 def parse_official_constituency_results(ergtable_json: dict) -> dict[int, dict]:
     """Real per-constituency results straight from the official ergtable
     dataset -- keyed by the real constituency number (the table's own
     zero-padded `id` column, e.g. "001", cast to int to match the
     geometry file's own number field). Returns both real votes cast:
-      - "candidates": first-vote (Erststimme/direct-mandate) results, one
-        row per real named candidate -- only rows carrying a real,
-        non-empty `bewerber_name` qualify; every other row in this same
-        table is a turnout/administrative figure (Wahlberechtigte,
-        Wahlbeteiligung, Briefwähler/innen, Gültig/Ungültig) or a minor
-        party with no real named candidate on this ballot at all (both
-        excluded by construction, never by row position).
-      - "party_list": second-vote (Landesstimme/party-list) results for
-        that SAME set of parties, read from the SAME rows' own real
-        `.y`-suffixed columns (`anzahl.wj.y`/`prozent.wj.y`) sitting
-        right alongside the first-vote `.x` columns in this one flat
-        table -- confirmed live that a minor party with NO real named
-        candidate on this constituency's ballot has no real second-vote
-        figure published here either (always "NA"), so restricting to
-        candidate-bearing rows doesn't actually drop any real, currently
-        available second-vote data for this state.
+      - "candidates": first-vote (Erststimme/direct-mandate) results, from the
+        table's `.y` columns, one row per named candidate.
+      - "party_list": second-vote (Zweitstimme/party-list) results, from the
+        `.x` columns, one row per party -- including the parties that stand no
+        candidate in the constituency.
+
+    The `.x` columns are the SECOND vote: until 2026-12-30 they were read as
+    the first, which swapped the two ballots and named the wrong winner in two
+    constituencies. Parties with no local candidate have figures only there,
+    and the statewide sums of `.x` match the published list votes (`.y` the
+    published constituency votes: AfD 38 direct seats, Die Linke 3).
     """
     data = ergtable_json["x"]["tag"]["attribs"]["data"]
     by_constituency: dict[int, dict] = {}
-    for i, candidate_raw in enumerate(data["bewerber_name"]):
-        if not candidate_raw:
-            continue
-        votes_raw = data["anzahl.wj.x"][i]
-        pct_raw = data["prozent.wj.x"][i]
-        if votes_raw is None or isinstance(votes_raw, str) or isinstance(pct_raw, str):
-            # A real, disclosed gap -- e.g. a row not yet counted on
-            # election night -- never a fabricated 0.
+    for i, label in enumerate(data["merkmal"]):
+        party_abbrev_str = re.sub(r"&shy;", "", label).strip()
+        if party_abbrev_str.startswith(_ERGTABLE_TURNOUT_ROWS):
             continue
         number = int(data["id"][i])
-        party_abbrev_str = re.sub(r"&shy;", "", data["merkmal"][i]).strip()
-        candidate_no_party = re.sub(r"\s*\([^)]*\)\s*$", "", candidate_raw).strip()
-        candidate = _reformat_last_first_name(candidate_no_party)
+        list_votes, list_pct = data["anzahl.wj.x"][i], data["prozent.wj.x"][i]
+        first_votes, first_pct = data["anzahl.wj.y"][i], data["prozent.wj.y"][i]
         entry = by_constituency.setdefault(number, {"candidates": [], "party_list": []})
-        entry["candidates"].append({
-            "party_abbrev": party_abbrev_str,
-            "candidate": candidate,
-            "votes": int(votes_raw),
-            "pct": float(pct_raw) / 100,
-        })
-        party_list_votes_raw = data["anzahl.wj.y"][i]
-        party_list_pct_raw = data["prozent.wj.y"][i]
-        if party_list_votes_raw is None or isinstance(party_list_votes_raw, str) or isinstance(party_list_pct_raw, str):
-            continue
-        entry["party_list"].append({
-            "party_abbrev": party_abbrev_str,
-            "votes": int(party_list_votes_raw),
-            "pct": float(party_list_pct_raw) / 100,
-        })
+        # A value that is missing or "NA" is a real gap (not counted yet, or no candidate / no list here) -- never a fabricated 0.
+        if list_votes is not None and not isinstance(list_votes, str) and not isinstance(list_pct, str):
+            entry["party_list"].append({"party_abbrev": party_abbrev_str, "votes": int(list_votes), "pct": float(list_pct) / 100})
+        candidate_raw = data["bewerber_name"][i]
+        if candidate_raw and first_votes is not None and not isinstance(first_votes, str) and not isinstance(first_pct, str):
+            candidate_no_party = re.sub(r"\s*\([^)]*\)\s*$", "", candidate_raw).strip()
+            entry["candidates"].append({
+                "party_abbrev": party_abbrev_str,
+                "candidate": _reformat_last_first_name(candidate_no_party),
+                "votes": int(first_votes),
+                "pct": float(first_pct) / 100,
+            })
+    by_constituency = {number: entry for number, entry in by_constituency.items() if entry["candidates"] or entry["party_list"]}
     for entry in by_constituency.values():
         # Same real-vote-count-decides-the-winner rule as the Wikipedia
         # path (parse_constituency_result) -- never inferred from row
@@ -940,6 +949,8 @@ def _wikipedia_results_by_number(config: dict) -> tuple[dict[int, dict], list[st
             continue
         party_list_result = parse_constituency_party_list_result(wikitext, config["election_year"])
         results_by_number[number] = {
+            "candidate_total": result.get("total_votes"),
+            "party_list_total": (party_list_result or {}).get("total_votes"),
             "candidates": [
                 {
                     "party": c["party"],
@@ -1109,6 +1120,9 @@ def _berlin_cell_number(td) -> float | None:
     return float(raw)
 
 
+_BERLIN_TURNOUT_ROWS = ("Wahlberechtigte", "Wählende", "Ungültige Stimmen", "Gültige Stimmen")
+
+
 def _parse_berlin_wahlkreis_page(html: str, url: str) -> dict:
     """Real per-party Erststimme (direct candidate) and Zweitstimme
     (party-list) results for ONE Berlin Abgeordnetenhauswahlkreis, from
@@ -1127,6 +1141,15 @@ def _parse_berlin_wahlkreis_page(html: str, url: str) -> dict:
     if table is not None:
         for tr in table.select("tbody tr"):
             headers = tr.find_all("th", attrs={"scope": "row"})
+            cells = tr.find_all("td")
+            if len(headers) == 1 and len(cells) >= 6 and headers[0].get_text(strip=True) not in _BERLIN_TURNOUT_ROWS:
+                # A party-list vote with no candidate here: its figures are the last three cells.
+                list_votes, list_pct = _berlin_cell_number(cells[-3]), _berlin_cell_number(cells[-2])
+                if list_votes is not None:
+                    name, abbrev = _berlin_party_name_abbrev(headers[0])
+                    party_list.append({"party": name, "party_abbrev": abbrev, "color": party_color_official(abbrev), "votes": int(list_votes),
+                                       "pct": list_pct / 100 if list_pct is not None else None, "won": False})
+                continue
             if len(headers) != 2:
                 continue
             party_name, party_abbrev = _berlin_party_name_abbrev(headers[0])
@@ -1135,7 +1158,6 @@ def _parse_berlin_wahlkreis_page(html: str, url: str) -> dict:
             # visible text) -- read from there directly rather than the
             # rendered text, same reasoning as _berlin_cell_number below.
             candidate_name = headers[1].get("data-sort", "").strip() or headers[1].get_text(strip=True)
-            cells = tr.find_all("td")
             if len(cells) < 6:
                 continue
             erst_votes = _berlin_cell_number(cells[0])
@@ -1787,8 +1809,8 @@ def build_state_geojson(state_key: str) -> tuple[int, list[str]]:
         geom = json.loads(gpd.GeoSeries([row.geometry]).to_json())["features"][0]["geometry"]
         props = {"id": number, "name": name}
         if result is not None:
-            props["candidates"] = result["candidates"]
-            props["party_list"] = result.get("party_list", [])
+            props["candidates"] = germany_statewide_votes.settle(result["candidates"], result.get("candidate_total"), candidates=True)
+            props["party_list"] = germany_statewide_votes.settle(result.get("party_list", []), result.get("party_list_total"))
             props["source_url"] = result["source_url"]
             n_with_results += 1
         else:
@@ -1805,6 +1827,7 @@ def build_state_geojson(state_key: str) -> tuple[int, list[str]]:
     # config comment).
     infobox_text = fetch_state_infobox_text(config["main_article"])
     collection_properties["statewide_results"] = parse_statewide_results(infobox_text)
+    germany_statewide_votes.apply(collection_properties["statewide_results"], Path(config["output_path"]).stem.removeprefix("germany_").removesuffix("_constituencies"))
     collection_properties["statewide_results"]["source_url"] = (
         f"https://en.wikipedia.org/wiki/{config['main_article'].replace(' ', '_')}"
     )
@@ -1814,8 +1837,7 @@ def build_state_geojson(state_key: str) -> tuple[int, list[str]]:
         "properties": collection_properties,
         "features": features,
     }
-    with open(config["output_path"], "w", encoding="utf-8") as f:
-        json.dump(out, f, ensure_ascii=False)
+    atomic_write_json(config["output_path"], out)
     return n_with_results, unmatched
 
 

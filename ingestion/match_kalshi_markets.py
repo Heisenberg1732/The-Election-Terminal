@@ -32,6 +32,7 @@ from sqlalchemy import text
 from app.db import SessionLocal, init_db
 from app.models.election import KalshiMapping, OfficeType, Race, State
 from app.services import polling_service
+from app.services.local_places import LOCAL_PLACE_FIPS
 from app.services.kalshi_service import _get, _historical_markets, match_markets_to_candidates, market_volume
 
 YEAR_RE = re.compile(r"-2[67](?:$|[A-Z0-9])")        # a 2026 election is sometimes filed under the year its term starts ("GOVPARTYKS-27")
@@ -102,7 +103,8 @@ def races_to_match(db) -> list[Race]:
     except Exception:
         pass
     races = [db.get(Race, rid) for rid in sorted(ids)]
-    return [r for r in races if r is not None and r.office.type in (OfficeType.SENATE, OfficeType.GOVERNOR)]
+    # a city's mayor is filed under GOVERNOR too (app/services/local_places.py): it is no governor's race, so no governor market is looked for
+    return [r for r in races if r is not None and r.office.type in (OfficeType.SENATE, OfficeType.GOVERNOR) and r.office.state_fips not in LOCAL_PLACE_FIPS]
 
 
 def main() -> None:

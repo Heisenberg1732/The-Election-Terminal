@@ -44,6 +44,29 @@ const STATUS_COLORS = {
 // the normal past/upcoming status color on the national map so these
 // states visually pop out regardless of where they are in the cycle.
 const KEY_RACE_COLOR = "#ffd166";
+const PARTY_PALETTE = window.PartyPalette;          // party_palette.js: the U.S. party colours for the page's theme
+const USES_DARK_THEME = PARTY_PALETTE.dark;
+// A key race's gold outline (.key-race-outline) must run all the way round the state: each shape's border is half hidden under the next shape drawn after it, so the outlined shapes are moved to the
+// front of their layer whenever one is marked or re-marked (owner, 2026-12-18: the gold border broke off along neighbouring states, most visibly in dark mode).
+{
+  const raiseOutlined = () => {
+    const parents = new Set();
+    for (const node of document.querySelectorAll(".key-race-outline")) parents.add(node.parentNode);
+    for (const parent of parents) {
+      const shapes = Array.from(parent.children).filter((k) => k.matches(".state-path, .district-path"));
+      const outlined = shapes.filter((k) => k.classList.contains("key-race-outline"));
+      if (!outlined.length || shapes.slice(shapes.length - outlined.length).every((k) => k.classList.contains("key-race-outline"))) continue;      // already last: nothing moves (so no loop)
+      const anchor = shapes[shapes.length - 1].nextElementSibling;                                                                      // just after the last shape, never over a label
+      for (const node of outlined) parent.insertBefore(node, anchor);
+    }
+  };
+  let queued = false;
+  new MutationObserver(() => {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(() => { queued = false; raiseOutlined(); });
+  }).observe(document.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ["class"] });
+}
 // A state with a genuine first-round PRIMARY still to come (see routes_map.
 // _state_summaries's has_pending_primary) OR a real RUNOFF still to come
 // (has_pending_runoff -- e.g. South Carolina's real Aug 25, 2026 US Senate
@@ -53,7 +76,7 @@ const KEY_RACE_COLOR = "#ffd166";
 // clean, saturated blue, kept visually distinct from KEY_RACE_COLOR's
 // softer gold and from PARTY_COLORS.DEM's own navy so the two overlays
 // never get confused for one another (or read as a partisan signal).
-const PRIMARY_PENDING_COLOR = "#4a90e2";
+const PRIMARY_PENDING_COLOR = PARTY_PALETTE.colors.PRIMARY_PENDING;
 // The whole-country fill for the US on the plain WORLD map (before
 // entering the US's own detailed national map) -- same yellow as
 // STATUS_COLORS.UPCOMING, kept as its own separate constant (rather than
@@ -68,21 +91,27 @@ const US_WORLD_MAP_COLOR = "#1a9850";
 // so using the screenshot's number would draw a visibly lighter green on that display.)
 const HOUSE_RESULTS_GREEN = US_WORLD_MAP_COLOR;
 const PARTY_COLORS = {
-  DEM: "#2166ac",
-  REP: "#b2182b",
-  DEMOCRATIC: "#2166ac",
-  DEMOCRAT: "#2166ac",                 // Rhode Island's general-election candidates carry this spelling (every other state's are DEM/Democratic): without it they fell through to the neutral gray
-  REPUBLICAN: "#b2182b",
+  DEM: PARTY_PALETTE.colors.DEM,
+  REP: PARTY_PALETTE.colors.REP,
+  LIB: PARTY_PALETTE.colors.LIB,
+  LIBERTARIAN: PARTY_PALETTE.colors.LIB,
+  GRN: PARTY_PALETTE.colors.GRN,
+  GREEN: PARTY_PALETTE.colors.GRN,
+  DEMOCRATIC: PARTY_PALETTE.colors.DEM,
+  DEMOCRAT: PARTY_PALETTE.colors.DEM,                 // Rhode Island's general-election candidates carry this spelling (every other state's are DEM/Democratic): without it they fell through to the neutral gray
+  REPUBLICAN: PARTY_PALETTE.colors.REP,
   // A "major" independent -- one with real, individually-tracked polling/
   // results, not every minor third-party/write-in candidate (those stay in
   // the generic OTHER_PARTY_SHADES/neutral treatment). Every spelling
   // variant source data actually uses is listed below (see the DEM/REP
   // pairs above for the same reasoning), all pointing at the same green.
-  IND: "#1a9850",
+  // Owner, 2026-12-18: a regular independent is gray; only the few major independents named in party_palette.js (MAJOR_INDEPENDENTS) have a colour (purple), found by name through partyHexFor/partyRgbFor. INDEPENDENT stays the
+  // green the other countries' maps use for their own independents.
+  IND: PARTY_PALETTE.colors.IND,
   INDEPENDENT: "#1a9850",
-  UNAFFILIATED: "#1a9850",
-  "NO PARTY PREFERENCE": "#1a9850",
-  NPP: "#8a8a8a",                      // no party preference (Alaska's Dan J. Sullivan Jr.): gray
+  UNAFFILIATED: PARTY_PALETTE.colors.IND,
+  "NO PARTY PREFERENCE": PARTY_PALETTE.colors.IND,
+  NPP: PARTY_PALETTE.colors.IND,       // no party preference (Alaska's Dan J. Sullivan Jr.): gray
   // A ballot measure's two "candidates" are Yes/No, not a party — reuses
   // the same DEM/REP-style lookup tables (PARTY_COLORS/PARTY_RGB) so the
   // county choropleth/margin-gradient/poll-bar code needs zero changes for
@@ -99,23 +128,38 @@ const PARTY_COLORS = {
 // razor-thin margin, ramping up to the full saturated party color at MARGIN_CAP
 // (a 40-point margin or wider reads as a "landslide" and gets full color).
 const PARTY_RGB = {
-  DEM: [33, 102, 172],
-  DEMOCRATIC: [33, 102, 172],
-  DEMOCRAT: [33, 102, 172],
-  REP: [178, 24, 43],
-  REPUBLICAN: [178, 24, 43],
+  DEM: PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.DEM),
+  DEMOCRATIC: PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.DEM),
+  DEMOCRAT: PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.DEM),
+  REP: PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.REP),
+  REPUBLICAN: PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.REP),
+  LIB: PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.LIB),
+  LIBERTARIAN: PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.LIB),
+  GRN: PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.GRN),
+  GREEN: PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.GRN),
   // Same "major independent" scope as PARTY_COLORS.IND above -- a county
   // actually won by a real, tracked independent candidate reads green on
   // the map instead of falling back to DEFAULT_PARTY_RGB's neutral gray.
-  IND: [26, 152, 80],
-  INDEPENDENT: [26, 152, 80],
-  UNAFFILIATED: [26, 152, 80],
-  "NO PARTY PREFERENCE": [26, 152, 80],
-  NPP: [138, 138, 138],
+  IND: PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.IND),
+  INDEPENDENT: PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.IND),
+  UNAFFILIATED: PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.IND),
+  "NO PARTY PREFERENCE": PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.IND),
+  NPP: PARTY_PALETTE.hexToRgb(PARTY_PALETTE.colors.IND),
   YES: [0, 87, 183],
   NO: [224, 130, 20],
 };
 const DEFAULT_PARTY_RGB = [120, 120, 120];
+// The colour a candidate's party gets on a U.S. map (party_palette.js): Democratic and Republican blue and red, the Green and Libertarian parties' own, the named major independents' purple, every
+// other independent or minor party grey. A party-only caller (a county's leading party) passes no name and gets the party's colour. YES/NO (ballot measures) keep their own entries above.
+function partyRgbFor(party, name) {
+  const raw = PARTY_RGB[(party || "").toUpperCase()];
+  if (raw && ["YES", "NO"].includes((party || "").toUpperCase())) return raw;
+  const family = PARTY_PALETTE.key(party);
+  if (family === "OTHER" && !PARTY_PALETTE.isMajorIndependent(name)) return DEFAULT_PARTY_RGB;
+  return PARTY_PALETTE.rgbFor(party, name);
+}
+// The U.S. election-night palette: the party colours plus the purple a major independent's seat is drawn in (see election_night_display.js).
+const US_NIGHT_PALETTE = { DEM: PARTY_COLORS.DEM, REP: PARTY_COLORS.REP, INDEPENDENT: PARTY_PALETTE.colors.MAJOR_IND };
 const MARGIN_TINT_RGB = [245, 245, 245];
 const MARGIN_CAP = 0.4;
 // A close race still leans visibly to its winner: a razor-thin margin gets a faint tint of the winner's colour (MARGIN_FLOOR of the way from near-white), widening to the full colour at MARGIN_CAP --
@@ -124,6 +168,38 @@ const MARGIN_FLOOR = 0.15;
 function marginShadeT(margin) {
   const m = Number.isFinite(margin) ? Math.max(margin, 0) : 0;
   return MARGIN_FLOOR + (1 - MARGIN_FLOOR) * Math.min(m / MARGIN_CAP, 1);
+}
+// RESULTS MAPS ARE SHADED BY THE SHARE OF THE VOTE the winner (or current leader) took in that area, in ten-point bands (owner, 2026-12-13; before that by margin --
+// those files are kept in output/shading_margin_backup/). A key lists only the bands its map paints. The Early Voting Map and the hypothetical Margin Map keep margin shading.
+// No band is the party's own full colour: that is what an area with no known share is painted (and the Flat view), so it must not read as 70-80%.
+// The bands under 40% are very pale (owner, 2026-12-13): the scale is set against the national map, whose light "leading" tint (40% of the party colour) is what 40-50% gets here.
+const SHARE_BANDS = [
+  { min: 0, t: 0.07, label: "Under 10%" },
+  { min: 0.1, t: 0.12, label: "10–20%" },
+  { min: 0.2, t: 0.18, label: "20–30%" },
+  { min: 0.3, t: 0.26, label: "30–40%" },
+  { min: 0.4, t: 0.4, label: "40–50%" },
+  { min: 0.5, t: 0.56, label: "50–60%" },
+  { min: 0.6, t: 0.72, label: "60–70%" },
+  { min: 0.7, t: 0.88, label: "70–80%" },
+  { min: 0.8, darken: 0.3, label: "80%+" },
+];
+const shareShadesPainted = new Set();          // every colour shareTintCss has produced: tells a share shade from a map's flat party colour
+function shareBandIndex(share) {
+  let i = SHARE_BANDS.length - 1;
+  while (i > 0 && share < SHARE_BANDS[i].min - 1e-6) i--;
+  return i;
+}
+function shareBandCss(baseRgb, index) {
+  const band = SHARE_BANDS[index];
+  const rgb = band.darken ? baseRgb.map((c) => Math.round(c * (1 - band.darken))) : MARGIN_TINT_RGB.map((c, i) => Math.round(c + (baseRgb[i] - c) * band.t));
+  return `rgb(${rgb.join(",")})`;
+}
+function shareTintCss(baseRgb, share) {
+  if (!Number.isFinite(share) || share <= 0) return `rgb(${baseRgb.join(",")})`;
+  const css = shareBandCss(baseRgb, shareBandIndex(share));
+  shareShadesPainted.add(css);
+  return css;
 }
 const NO_RESULT_COLOR = "#d9d9d9";
 // "Votes Left" shading: white at ~0 real votes left to count (props.votes_left,
@@ -181,7 +257,7 @@ const NO_VOTER_DATA_COLOR = "#f2f2f2";
 // elsewhere) since this is a combined third-party+independent+unaffiliated
 // bucket, not any one party. Purple reads as neither red nor blue and
 // stays visually distinct from NO_RESULT_COLOR/NO_VOTER_DATA_COLOR's grays.
-const THIRD_PARTY_RGB = [118, 42, 131];
+const THIRD_PARTY_RGB = USES_DARK_THEME ? [165, 96, 182] : [118, 42, 131];
 // Demographic Maps: each Ethnic Maps subcategory gets its own distinct hue
 // (never reused across subcategories, so switching subcategories always
 // visibly changes the map even where two states happen to have similar
@@ -315,8 +391,8 @@ const DEMOGRAPHIC_EDUCATION_PHRASE = {
 // party share one ballot) each candidate's color still comes from their
 // own party's family, so the two families mix on the map according to
 // who's actually running.
-const REP_SHADES = ["#b2182b", "#ec7063", "#ffb300", "#ff4500", "#ffd700", "#d2691e"];
-const DEM_SHADES = ["#00008b", "#5dade2", "#17a398", "#8e44ad", "#4fd8c4", "#2e0854"];
+const REP_SHADES = [PARTY_COLORS.REP, "#ec7063", "#ffb300", "#ff4500", "#ffd700", "#d2691e"];
+const DEM_SHADES = [PARTY_PALETTE.colors.DEM_FIRST_SHADE, "#5dade2", "#17a398", PARTY_PALETTE.colors.DEM_PURPLE_SHADE, "#4fd8c4", PARTY_PALETTE.colors.DEM_DEEP_SHADE];
 // ---------- vote-share bars on international candidate rows ----------
 // A US candidate row carries a bar showing its share (candidateVoteBarHtml);
 // the other countries' rows are built by many separate renderers, so after any
@@ -473,6 +549,84 @@ const COUNTY_NOUN_OVERRIDES = {
   // FIPS) -- its real County-equivalent granularity is its 8 Wards (see
   // app/geo/load_boundaries.py's seed_dc_wards).
   "11": { singular: "ward", plural: "wards" }, // District of Columbia
+  "91": { singular: "district", plural: "districts" }, // City of Los Angeles: council districts
+  "92": { singular: "precinct", plural: "precincts" }, // City of St. Petersburg: county precincts, cut to the city
+  "93": { singular: "county", plural: "counties" }, // Oklahoma City: its part of each of four counties
+  "73": { singular: "district", plural: "districts" }, // Anaheim
+  "75": { singular: "precinct", plural: "precincts" }, // Arlington
+  "76": { singular: "precinct", plural: "precincts" }, // Cape Coral
+  "77": { singular: "area", plural: "areas" }, // Chandler
+  "79": { singular: "precinct", plural: "precincts" }, // Corpus Christi
+  "80": { singular: "district", plural: "districts" }, // Chula Vista
+  "81": { singular: "area", plural: "areas" }, // Frisco
+  "82": { singular: "ward", plural: "wards" }, // Henderson
+  "83": { singular: "district", plural: "districts" }, // Irvine
+  "84": { singular: "district", plural: "districts" }, // Irving
+  "85": { singular: "precinct", plural: "precincts" }, // Laredo
+  "86": { singular: "district", plural: "districts" }, // Lexington
+  "87": { singular: "district", plural: "districts" }, // Long Beach
+  "88": { singular: "district", plural: "districts" }, // Louisville
+  "89": { singular: "district", plural: "districts" }, // Lubbock
+  "90": { singular: "ward", plural: "wards" }, // Newark
+  "94": { singular: "ward", plural: "wards" }, // North Las Vegas
+  "95": { singular: "district", plural: "districts" }, // Oakland
+  "96": { singular: "precinct", plural: "precincts" }, // Port St. Lucie
+  "97": { singular: "county", plural: "counties" }, // Raleigh
+  "98": { singular: "ward", plural: "wards" }, // Reno
+  "99": { singular: "ward", plural: "wards" }, // Santa Ana
+  "A1": { singular: "ward", plural: "wards" }, // Chicago
+  "A2": { singular: "district", plural: "districts" }, // Madison
+  "A3": { singular: "district", plural: "districts" }, // Tampa
+  "A4": { singular: "district", plural: "districts" }, // Jacksonville
+  "A5": { singular: "area", plural: "areas" }, // Anchorage
+  "A6": { singular: "district", plural: "districts" }, // Colorado Springs
+  "A7": { singular: "district", plural: "districts" }, // Denver
+  "A8": { singular: "district", plural: "districts" }, // Kansas City
+  "A9": { singular: "district", plural: "districts" }, // Lincoln
+  "B1": { singular: "district", plural: "districts" }, // Fort Worth
+  "B2": { singular: "district", plural: "districts" }, // Garland
+  "B3": { singular: "district", plural: "districts" }, // Columbus
+  "B4": { singular: "district", plural: "districts" }, // Indianapolis
+  "B5": { singular: "area", plural: "areas" }, // Fort Wayne
+  "B6": { singular: "district", plural: "districts" }, // Nashville
+  "B7": { singular: "district", plural: "districts" }, // Wichita
+  "B8": { singular: "district", plural: "districts" }, // Tucson
+  "B9": { singular: "district", plural: "districts" }, // Charlotte
+  "C1": { singular: "ward", plural: "wards" }, // Durham
+  "C2": { singular: "district", plural: "districts" }, // Memphis
+  "C3": { singular: "ward", plural: "wards" }, // Aurora
+  "C4": { singular: "district", plural: "districts" }, // Boise
+  "C5": { singular: "district", plural: "districts" }, // Dallas
+  "C6": { singular: "district", plural: "districts" }, // Houston
+  "C7": { singular: "district", plural: "districts" }, // Orlando
+  "C8": { singular: "district", plural: "districts" }, // Philadelphia
+  "D1": { singular: "district", plural: "districts" }, // Phoenix
+  "D2": { singular: "district", plural: "districts" }, // San Diego
+  "D3": { singular: "district", plural: "districts" }, // Austin
+  "D4": { singular: "district", plural: "districts" }, // San Jose
+  "D5": { singular: "district", plural: "districts" }, // San Francisco
+  "D6": { singular: "district", plural: "districts" }, // El Paso
+  "D7": { singular: "ward", plural: "wards" }, // Las Vegas
+  "D8": { singular: "district", plural: "districts" }, // Portland
+  "D9": { singular: "district", plural: "districts" }, // Baltimore
+  "E1": { singular: "district", plural: "districts" }, // Milwaukee
+  "E2": { singular: "district", plural: "districts" }, // Fresno
+  "E3": { singular: "district", plural: "districts" }, // Sacramento
+  "E4": { singular: "district", plural: "districts" }, // Mesa
+  "E5": { singular: "district", plural: "districts" }, // Virginia Beach
+  "E6": { singular: "ward", plural: "wards" }, // Bakersfield
+  "E7": { singular: "district", plural: "districts" }, // Tulsa
+  "E8": { singular: "district", plural: "districts" }, // Honolulu
+  "E9": { singular: "district", plural: "districts" }, // Stockton
+  "F1": { singular: "ward", plural: "wards" }, // Riverside
+  "F2": { singular: "ward", plural: "wards" }, // St. Paul
+  "F3": { singular: "area", plural: "areas" }, // Gilbert
+  "F4": { singular: "district", plural: "districts" }, // Glendale
+  "F5": { singular: "ward", plural: "wards" }, // Winston-Salem
+  "F6": { singular: "area", plural: "areas" }, // Chesapeake
+  "F7": { singular: "area", plural: "areas" }, // Scottsdale
+  "F8": { singular: "district", plural: "districts" }, // Richmond
+  "F9": { singular: "area", plural: "areas" }, // Huntsville
   "22": { singular: "parish", plural: "parishes" }, // Louisiana
   // Alaska's live 2026 Senate/House/Governor races are shown by real State
   // House District (see AlaskaHouseDistrict), not by borough — the one
@@ -570,7 +724,7 @@ function candidateMapColorRgb(c) {
   if (usesPerCandidateShading() && candidateColorMap[c.name]) {
     return hexToRgb(candidateColorMap[c.name]);
   }
-  return PARTY_RGB[(c.party || "").toUpperCase()] || DEFAULT_PARTY_RGB;
+  return partyRgbFor(c.party, c.name);
 }
 
 // Quick perceptual-luminance heuristic (not a full WCAG contrast-ratio
@@ -1429,6 +1583,12 @@ const japanLayer = zoomLayer.append("g").attr("class", "japan-layer").style("dis
 const icelandLayer = zoomLayer.append("g").attr("class", "iceland-layer").style("display", "none");
 const nationalLayer = zoomLayer.append("g").attr("class", "national-layer").style("display", "none");
 const countyLayer = zoomLayer.append("g").attr("class", "county-layer").style("display", "none");
+// The big lakes the county boundaries run across (Lake Pontchartrain, Lake Okeechobee; state_lakes.js): water drawn over the state view, shown and faded exactly as the county layer is.
+const stateLakesLayer = zoomLayer.append("g").attr("class", "state-lakes-layer").style("display", "none").style("pointer-events", "none");
+if (window.StateLakes) window.StateLakes.follow(countyLayer.node(), stateLakesLayer.node());
+function drawStateLakes(projection, fips = currentStateFips) {
+  if (window.StateLakes && projection) window.StateLakes.draw(stateLakesLayer.node(), projection, fips);
+}
 // The real line(s) where a split-timezone state's regions meet (see
 // loadTimezoneBoundary below / app/geo/timezone_boundary.py) — drawn on
 // top of the county fills so it stays visible over any choropleth color,
@@ -1733,6 +1893,7 @@ const zoomBehavior = d3.zoom()
   .on("zoom", (event) => {
     zoomLayer.attr("transform", event.transform);
     updateCityMarkers(event.transform);
+    updateLocalPins(event.transform);
     if (showingWorld) {
       setWorldCountryDetail(event.transform.k >= WORLD_DETAIL_ZOOM_THRESHOLD ? "detailed" : "simple");
     }
@@ -2428,7 +2589,7 @@ function warmNavigationState(fips) {
     for (const chamber of ['upper', 'lower', 'legislature']) fetchNavigationGeometry(`legislature:${fips}:${chamber}`).catch(() => {});
   } else if (currentNationalOfficeType === 'HOUSE' && usElectionYear === 2026) {
     fetchNavigationGeometry(`house:${fips}`).catch(() => {});
-  } else if (!['MARGIN_MAP', 'EARLY_VOTE', 'VOTER_REGISTRATION', 'DEMOGRAPHIC_MAP', 'SWING_MAP'].includes(currentNationalOfficeType)) {
+  } else if (!['MARGIN_MAP', 'EARLY_VOTE', 'VOTER_REGISTRATION', 'DEMOGRAPHIC_MAP', 'SWING_MAP', 'LOCAL_ELECTIONS'].includes(currentNationalOfficeType)) {
     fetchNavigationGeometry(`counties:${fips}`).catch(() => {});
   }
 }
@@ -2442,7 +2603,7 @@ document.addEventListener('click', event => {
   const office = event.target.closest && event.target.closest('#national-office-toggle [data-office]');
   if (office) warmNavigationOffice(office.dataset.office);
 }, true);
-// "Subdivision by": COUNTY (the default) or MUNICIPALITY, offered only for the states /api/subdivisions lists (NJ, PA, IL, NY, MI, OH, AR, WI). The municipal map is the same map with a different
+// "Subdivision by": COUNTY (the default) or MUNICIPALITY, offered only for the states /api/subdivisions lists (NJ, PA, IL, NY, MI, OH, AR, WI, MN). The municipal map is the same map with a different
 // unit: /api/state/{fips}/municipalities.geojson returns features with the county features' own properties, so shading, tooltips, the key and the detail panel need no second code path.
 let subdivisionMode = "COUNTY";
 let subdivisionStates = {}; // fips -> {name, label}
@@ -2571,7 +2732,9 @@ function hasSamePartyMatchup(candidates) {
 // PARTY_RGB-per-party fill -- true for every primary, plus the narrower
 // same-party-matchup case above.
 function usesPerCandidateShading() {
-  return selectedRaceElectionType === "PRIMARY" || selectedRaceHasSamePartyMatchup;
+  // A city's mayoral race too, general and runoff included: most candidates have no party, and by party they would all be the same grey (owner, 2026-12-25).
+  const cityMayor = !!LOCAL_PLACES[currentStateFips] || (currentStateFips === DC_FIPS && currentOfficeType === "GOVERNOR" && !currentRaceIsHouseType);
+  return selectedRaceElectionType === "PRIMARY" || selectedRaceHasSamePartyMatchup || cityMayor;
 }
 let currentElectionType = "GENERAL";
 let currentOfficeType = "SENATE"; // "SENATE" | "GOVERNOR" | "LIEUTENANT_GOVERNOR" | "ATTORNEY_GENERAL" | "SECRETARY_OF_STATE" — which office's races the state sidebar shows
@@ -2617,6 +2780,19 @@ function ensureCandidateColorMapFor(r) {
 
 function assignCandidateColor(name, party) {
   if (name in candidateColorMap) return;
+  // The colours set in party_palette.js are for the 2026 ballots; a city's 2027 or 2028 ballot takes colours in turn, so no two can collide.
+  const fixed = usElectionYear === 2026 ? PARTY_PALETTE.cityHexFor(currentStateFips, name) : null;
+  if (fixed) { candidateColorMap[name] = fixed; return; }
+  // A city election still to come or just counted: its ballot changes as people declare, so each takes the next of the city hues (never a blue or a red).
+  if (LOCAL_PLACES[currentStateFips]) {
+    // The first Democrat and the first Republican wear their party's colour; everyone else, independents included, has a hue of their own, teal last (as a pale map tint it reads like Democratic blue).
+    const family = partyColorFamily(party);
+    if ((family === "DEM" || family === "REP") && candidateColorFamilyCounts[family]++ === 0) { candidateColorMap[name] = PARTY_COLORS[family]; return; }
+    const { teal, ...others } = PARTY_PALETTE.CITY_HUES;
+    const hues = [...Object.values(others), teal];
+    candidateColorMap[name] = hues[candidateColorFamilyCounts.OTHER++ % hues.length][PARTY_PALETTE.dark ? 1 : 0];
+    return;
+  }
   if ((party || "").toUpperCase() === "NPP") { candidateColorMap[name] = "#8a8a8a"; return; }      // no party preference: gray
   const family = partyColorFamily(party);
   const palette = paletteForFamily(family);
@@ -2711,9 +2887,10 @@ function officeTypeLabel(officeType = currentNationalOfficeType) {
   if (officeType === "EARLY_VOTE") return "Early Voting Map";
   if (officeType === "DEMOGRAPHIC_MAP") return "Demographic Maps";
   if (officeType === "HOUSE_SPECIAL") return "House (Special)";
-  if (officeType === "SENATE_SPECIAL") return "Senate (Special)";
+  if (officeType === "SENATE_SPECIAL") return "Senate";      // Minnesota 2027: just a Senate election (owner, 2026-12-22)
   if (officeType === "STATE_HOUSE") return "State House";
   if (officeType === "STATE_LEGISLATIVE") return "State Legislative Elections";
+  if (officeType === "LOCAL_ELECTIONS") return "Local Elections";
   return "House";
 }
 
@@ -2727,8 +2904,21 @@ function officeTypeLabel(officeType = currentNationalOfficeType) {
 // its own frontend wrapper since officeTypeLabel has no state context of
 // its own (it's also called for the national, all-states-at-once view,
 // where "Governor" stays correct even in an override).
+// Cities with a local election of their own. Each is held like a state (as D.C. is), its council districts as its counties, and stands on the Local Elections map as a pin with its name in a
+// bubble (app/services/local_places.py lists the same codes).
+const LOCAL_PLACES = { "91": { name: "Los Angeles", lon: -118.2437, lat: 34.0522, nonpartisan: true }, "92": { name: "St. Petersburg", lon: -82.6403, lat: 27.7676, nonpartisan: true }, "93": { name: "Oklahoma City", lon: -97.5164, lat: 35.4676, nonpartisan: true }, "73": { name: "Anaheim", lon: -117.9145, lat: 33.8366, nonpartisan: true }, "75": { name: "Arlington", lon: -97.1081, lat: 32.7357, nonpartisan: true }, "76": { name: "Cape Coral", lon: -81.9495, lat: 26.6229, nonpartisan: true }, "77": { name: "Chandler", lon: -111.8413, lat: 33.3062, nonpartisan: true }, "79": { name: "Corpus Christi", lon: -97.3964, lat: 27.8006, nonpartisan: true, years: [2026, 2028] }, "80": { name: "Chula Vista", lon: -117.0842, lat: 32.6401, nonpartisan: true }, "81": { name: "Frisco", lon: -96.8236, lat: 33.1507, nonpartisan: true }, "82": { name: "Henderson", lon: -114.9817, lat: 36.0395, nonpartisan: true }, "83": { name: "Irvine", lon: -117.8265, lat: 33.6846, nonpartisan: true, years: [2026, 2028] }, "84": { name: "Irving", lon: -96.9489, lat: 32.854, nonpartisan: true }, "85": { name: "Laredo", lon: -99.5075, lat: 27.5306, nonpartisan: true }, "86": { name: "Lexington", lon: -84.5037, lat: 38.0406, nonpartisan: true }, "87": { name: "Long Beach", lon: -118.1937, lat: 33.7901, nonpartisan: true }, "88": { name: "Louisville", lon: -85.7585, lat: 38.2527, nonpartisan: true }, "89": { name: "Lubbock", lon: -101.8552, lat: 33.5779, nonpartisan: true, years: [2026, 2028] }, "90": { name: "Newark", lon: -74.1724, lat: 40.7357, nonpartisan: true }, "94": { name: "North Las Vegas", lon: -115.1175, lat: 36.2389, nonpartisan: true }, "95": { name: "Oakland", lon: -122.2712, lat: 37.8044, nonpartisan: true }, "96": { name: "Port St. Lucie", lon: -80.3582, lat: 27.273, nonpartisan: true }, "97": { name: "Raleigh", lon: -78.6382, lat: 35.7796, nonpartisan: true }, "98": { name: "Reno", lon: -119.8138, lat: 39.5296, nonpartisan: true }, "99": { name: "Santa Ana", lon: -117.8677, lat: 33.7455, nonpartisan: true, years: [2026, 2028] }, "A1": { name: "Chicago", lon: -87.6298, lat: 41.8781, nonpartisan: true, years: [2027] }, "A2": { name: "Madison", lon: -89.4012, lat: 43.0731, nonpartisan: true, years: [2027] }, "A3": { name: "Tampa", lon: -82.4572, lat: 27.9506, nonpartisan: true, years: [2027] }, "A4": { name: "Jacksonville", lon: -81.6557, lat: 30.3322, nonpartisan: true, years: [2027] }, "A5": { name: "Anchorage", lon: -149.9003, lat: 61.2181, nonpartisan: true, years: [2027] }, "A6": { name: "Colorado Springs", lon: -104.8214, lat: 38.8339, nonpartisan: true, years: [2027] }, "A7": { name: "Denver", lon: -104.9903, lat: 39.7392, nonpartisan: true, years: [2027] }, "A8": { name: "Kansas City", lon: -94.5786, lat: 39.0997, nonpartisan: true, years: [2027] }, "A9": { name: "Lincoln", lon: -96.7026, lat: 40.8136, nonpartisan: true, years: [2027] }, "B1": { name: "Fort Worth", lon: -97.3308, lat: 32.7555, nonpartisan: true, years: [2027] }, "B2": { name: "Garland", lon: -96.6389, lat: 32.9126, nonpartisan: true, years: [2027] }, "B3": { name: "Columbus", lon: -82.9988, lat: 39.9612, nonpartisan: true, years: [2027] }, "B4": { name: "Indianapolis", lon: -86.1581, lat: 39.7684, nonpartisan: false, years: [2027] }, "B5": { name: "Fort Wayne", lon: -85.1394, lat: 41.0793, nonpartisan: false, years: [2027] }, "B6": { name: "Nashville", lon: -86.7816, lat: 36.1627, nonpartisan: true, years: [2027] }, "B7": { name: "Wichita", lon: -97.3301, lat: 37.6872, nonpartisan: true, years: [2027] }, "B8": { name: "Tucson", lon: -110.9747, lat: 32.2226, nonpartisan: false, years: [2027] }, "B9": { name: "Charlotte", lon: -80.8431, lat: 35.2271, nonpartisan: false, years: [2027] }, "C1": { name: "Durham", lon: -78.8986, lat: 35.994, nonpartisan: true, years: [2027] }, "C2": { name: "Memphis", lon: -90.049, lat: 35.1495, nonpartisan: true, years: [2027] }, "C3": { name: "Aurora", lon: -104.8319, lat: 39.7294, nonpartisan: true, years: [2027] }, "C4": { name: "Boise", lon: -116.2023, lat: 43.615, nonpartisan: true, years: [2027] }, "C5": { name: "Dallas", lon: -96.797, lat: 32.7767, nonpartisan: true, years: [2027] }, "C6": { name: "Houston", lon: -95.3698, lat: 29.7604, nonpartisan: true, years: [2027] }, "C7": { name: "Orlando", lon: -81.3792, lat: 28.5383, nonpartisan: true, years: [2027] }, "C8": { name: "Philadelphia", lon: -75.1652, lat: 39.9526, nonpartisan: false, years: [2027] }, "D1": { name: "Phoenix", lon: -112.074, lat: 33.4484, nonpartisan: true, years: [2028] }, "D2": { name: "San Diego", lon: -117.1611, lat: 32.7157, nonpartisan: true, years: [2028] }, "D3": { name: "Austin", lon: -97.7431, lat: 30.2672, nonpartisan: true, years: [2028] }, "D4": { name: "San Jose", lon: -121.8863, lat: 37.3382, nonpartisan: true, years: [2028] }, "D5": { name: "San Francisco", lon: -122.4194, lat: 37.7749, nonpartisan: true, years: [2028] }, "D6": { name: "El Paso", lon: -106.485, lat: 31.7619, nonpartisan: true, years: [2028] }, "D7": { name: "Las Vegas", lon: -115.1398, lat: 36.1699, nonpartisan: true, years: [2028] }, "D8": { name: "Portland", lon: -122.6765, lat: 45.5231, nonpartisan: true, years: [2028] }, "D9": { name: "Baltimore", lon: -76.6122, lat: 39.2904, nonpartisan: false, years: [2028] }, "E1": { name: "Milwaukee", lon: -87.9065, lat: 43.0389, nonpartisan: true, years: [2028] }, "E2": { name: "Fresno", lon: -119.7871, lat: 36.7378, nonpartisan: true, years: [2028] }, "E3": { name: "Sacramento", lon: -121.4944, lat: 38.5816, nonpartisan: true, years: [2028] }, "E4": { name: "Mesa", lon: -111.8315, lat: 33.4152, nonpartisan: true, years: [2028] }, "E5": { name: "Virginia Beach", lon: -75.978, lat: 36.8529, nonpartisan: true, years: [2028] }, "E6": { name: "Bakersfield", lon: -119.0187, lat: 35.3733, nonpartisan: true, years: [2028] }, "E7": { name: "Tulsa", lon: -95.9928, lat: 36.154, nonpartisan: true, years: [2028] }, "E8": { name: "Honolulu", lon: -157.8583, lat: 21.3069, nonpartisan: true, years: [2028] }, "E9": { name: "Stockton", lon: -121.2908, lat: 37.9577, nonpartisan: true, years: [2028] }, "F1": { name: "Riverside", lon: -117.3962, lat: 33.9806, nonpartisan: true, years: [2028] }, "F2": { name: "St. Paul", lon: -93.09, lat: 44.9537, nonpartisan: true, years: [2028] }, "F3": { name: "Gilbert", lon: -111.789, lat: 33.3528, nonpartisan: true, years: [2028] }, "F4": { name: "Glendale", lon: -112.186, lat: 33.5387, nonpartisan: true, years: [2028] }, "F5": { name: "Winston-Salem", lon: -80.2442, lat: 36.0999, nonpartisan: false, years: [2028] }, "F6": { name: "Chesapeake", lon: -76.2875, lat: 36.7682, nonpartisan: true, years: [2028] }, "F7": { name: "Scottsdale", lon: -111.9261, lat: 33.4942, nonpartisan: true, years: [2028] }, "F8": { name: "Richmond", lon: -77.436, lat: 37.5407, nonpartisan: true, years: [2028] }, "F9": { name: "Huntsville", lon: -86.5861, lat: 34.7304, nonpartisan: true, years: [2028] } };
+// An officially nonpartisan mayor's race has no party primary (owner, 2026-12-24): its rounds are listed together under General, as "First Round" and "Runoff", and there is no Primary button.
+// D.C.'s mayor is chosen through party primaries and keeps it.
+const nonpartisanCity = (fips) => !!LOCAL_PLACES[fips]?.nonpartisan;
+// The Local Elections map of a year shows the cities that vote that year (2026 where a city names none).
+const localPlaceHeldIn = (place, year) => (place.years || [2026]).includes(year);
+const localElectionsYear = (year) => Object.values(LOCAL_PLACES).some((place) => localPlaceHeldIn(place, year));
+function syncCityRoundButton(fips) {
+  const primary = document.querySelector('#election-sidebar .election-type-toggle button[data-type="PRIMARY"]');
+  if (primary) primary.style.display = nonpartisanCity(fips) ? "none" : "";
+}
 function stateOfficeTypeLabel(officeType, stateFips) {
-  if (stateFips === "11" && officeType === "GOVERNOR") return "Mayor";
+  if ((stateFips === "11" || LOCAL_PLACES[stateFips]) && officeType === "GOVERNOR") return "Mayor";
   return officeTypeLabel(officeType);
 }
 
@@ -2749,7 +2939,9 @@ const STATE_ABBR_BY_FIPS = {
   "25": "ma", "26": "mi", "27": "mn", "28": "ms", "29": "mo", "30": "mt", "31": "ne",
   "32": "nv", "33": "nh", "34": "nj", "35": "nm", "36": "ny", "37": "nc", "38": "nd",
   "39": "oh", "40": "ok", "41": "or", "42": "pa", "44": "ri", "45": "sc", "46": "sd",
-  "47": "tn", "48": "tx", "49": "ut", "50": "vt", "51": "va", "53": "wa", "54": "wv",
+  "47": "tn", "48": "tx", "49": "ut", "50": "vt", "51": "va", "53": "wa", "54": "wv", "91": "xl", "92": "xs", "93": "xo", "73": "xa", "75": "xr", "76": "xc", "77": "xh", "79": "xp", "80": "xv", "81": "xf", "82": "xn", "83": "xi", "84": "xg", "85": "xd", "86": "xj", "87": "xb", "88": "xu", "89": "xk", "90": "xw", "94": "xm", "95": "xq", "96": "xt", "97": "xe", "98": "xz", "99": "xy",
+  "A1": "a1", "A2": "a2", "A3": "a3", "A4": "a4", "A5": "a5", "A6": "a6", "A7": "a7", "A8": "a8", "A9": "a9", "B1": "b1", "B2": "b2", "B3": "b3", "B4": "b4", "B5": "b5", "B6": "b6", "B7": "b7", "B8": "b8", "B9": "b9", "C1": "c1", "C2": "c2", "C3": "c3", "C4": "c4", "C5": "c5", "C6": "c6", "C7": "c7", "C8": "c8",
+  "D1": "d1", "D2": "d2", "D3": "d3", "D4": "d4", "D5": "d5", "D6": "d6", "D7": "d7", "D8": "d8", "D9": "d9", "E1": "e1", "E2": "e2", "E3": "e3", "E4": "e4", "E5": "e5", "E6": "e6", "E7": "e7", "E8": "e8", "E9": "e9", "F1": "f1", "F2": "f2", "F3": "f3", "F4": "f4", "F5": "f5", "F6": "f6", "F7": "f7", "F8": "f8", "F9": "f9",
   "55": "wi", "56": "wy",
 };
 
@@ -2768,7 +2960,7 @@ let lastTopbarArgs = null;
 function senateClassLabel(fips) {
   const info = senateInfoByFips[fips];
   if (!info) return "Senate";
-  return `Class ${info.class} ${info.special ? "Special " : ""}Senate`;
+  return `Class ${info.class} ${info.special && usElectionYear <= 2026 ? "Special " : ""}Senate`;      // later cycles (Tennessee 2028) are simply Senate elections
 }
 function loadSenateInfo() {
   const year = usElectionYear;
@@ -2783,6 +2975,12 @@ function loadSenateInfo() {
     .catch(() => {});
 }
 loadSenateInfo();
+
+// A city with no freely licensed flag has no file: the icon is left out rather than shown broken.
+if (topbarStateFlag) {
+  topbarStateFlag.addEventListener("error", () => { topbarStateFlag.style.display = "none"; });
+  if (topbarStateFlag.getAttribute("src") && topbarStateFlag.complete && !topbarStateFlag.naturalWidth) topbarStateFlag.style.display = "none";
+}
 
 function setTopbarState(fips, name, office = null, extra = null) {
   lastTopbarArgs = [fips, name, office, extra];
@@ -2807,6 +3005,18 @@ function setTopbarState(fips, name, office = null, extra = null) {
   if (typeof syncSeatYearToggle === "function") queueMicrotask(syncSeatYearToggle);      // the top bar's Year menu follows the state, office and district on screen
 }
 
+// D.C.'s Mayor is a local election, not a governorship (owner, 2026-12-24). The data files it under GOVERNOR, so the 2026 Governor map leaves the District blank and the Local Elections map
+// shows the District alone, with the Mayor's result; clicking it there opens the ward map, and "back" from D.C.'s Mayor, Attorney General or ballot measures returns to that map.
+const DC_FIPS = "11";
+const DC_LOCAL_CONTESTS = ["GOVERNOR", "ATTORNEY_GENERAL", "BALLOT_MEASURE", "OTHER_STATEWIDE"];
+function arrangeLocalStatus(officeType, properties) {
+  const mayorElsewhere = officeType === "GOVERNOR" && properties.fips === DC_FIPS;
+  const notLocal = officeType === "LOCAL_ELECTIONS" && properties.fips !== DC_FIPS;
+  if (!(mayorElsewhere && usElectionYear === 2026) && !notLocal) return properties;
+  return { ...properties, status: "NO_DATA", election_result: null, is_key_race: false, next_poll_close_et: null, ballot_measure_date: null };
+}
+const hasLocalElection = (properties) => !!properties.status && properties.status !== "NO_DATA" && properties.status !== "LOADING";
+
 function statusColor(feature) {
   if (currentNationalOfficeType === "PRES_GENERAL") return ELECTORAL_FILL;      // the electoral-vote map: every state grey until there is a result
   if (isPresidentialMap()) return STATUS_COLORS.UPCOMING;           // 2028: every state and the District hold the election, none has a result yet
@@ -2815,6 +3025,7 @@ function statusColor(feature) {
   // derive a status/key-race verdict from) — every state gets the same
   // neutral fill and stays fully clickable regardless.
   if (currentNationalOfficeType === "MARGIN_MAP" || currentNationalOfficeType === "SWING_MAP") return NO_RESULT_COLOR;
+  if (currentNationalOfficeType === "LOCAL_ELECTIONS" && !hasLocalElection(feature.properties)) return NO_RESULT_COLOR;      // blank where no local election is on the map yet
   // Voter Registration Map: a state with zero sourced county voter-
   // registration data (has_voter_registration_data false) gets a visibly
   // paler fill and isn't drillable — see the click handler below — rather
@@ -2837,7 +3048,7 @@ function statusColor(feature) {
   // A seat certain to go to a runoff (Louisiana's 2026 U.S. House open primary) is striped, never tinted as a leader's: nobody has won it and the top two are not settled.
   const pendingRunoff = feature.properties.election_result;
   if (pendingRunoff && pendingRunoff.runoff_date && pendingRunoff.phase !== "called") return RUNOFF_PROGRESS_STRIPES;
-  const electionNightFill = window.ElectionNightDisplay && window.ElectionNightDisplay.fillForResult(feature.properties.election_result, PARTY_COLORS);
+  const electionNightFill = window.ElectionNightDisplay && window.ElectionNightDisplay.fillForResult(feature.properties.election_result, US_NIGHT_PALETTE);
   if (electionNightFill) return electionNightFill.color;
   // House races are never gold: a key House race is shaded by status like every other House race (the "results available" green once polls have closed).
   if (feature.properties.is_key_race && !isHouseOfficeType(currentNationalOfficeType)) return KEY_RACE_COLOR;
@@ -2868,7 +3079,7 @@ function statusColor(feature) {
 // a "state status" the way every other office type's fill is).
 function nationalStatusLabel(feature) {
   if (isPresidentialMap()) return currentNationalOfficeType === "PRES_GENERAL" ? "2028 presidential election" : PRESIDENTIAL_MAPS[currentNationalOfficeType].tooltip.replace(/^2028 /, "");
-  const electionNightLabel = window.ElectionNightDisplay && window.ElectionNightDisplay.fillLabel(feature.properties.election_result, PARTY_COLORS);
+  const electionNightLabel = window.ElectionNightDisplay && window.ElectionNightDisplay.fillLabel(feature.properties.election_result, US_NIGHT_PALETTE);
   if (electionNightLabel) return electionNightLabel;
   if (feature.properties.is_key_race && !isHouseOfficeType(currentNationalOfficeType)) return "Key state";
   if (feature.properties.special_house_all_completed) return "All special elections decided";
@@ -2895,7 +3106,7 @@ function isHouseOfficeType(officeType) {
 
 function electionNightKeyOutline(d) {
   if (isHouseOfficeType(currentNationalOfficeType)) return false; // no gold key-race cue on House maps
-  return !!(d.properties.is_key_race && window.ElectionNightDisplay && window.ElectionNightDisplay.fillForResult(d.properties.election_result, PARTY_COLORS));
+  return !!(d.properties.is_key_race && window.ElectionNightDisplay && window.ElectionNightDisplay.fillForResult(d.properties.election_result, US_NIGHT_PALETTE));
 }
 
 let currentDistrictsGeojson = null;
@@ -3060,7 +3271,8 @@ function updateNationalLegend() {
     currentNationalOfficeType === "MARGIN_MAP" ||
     currentNationalOfficeType === "VOTER_REGISTRATION" ||
     currentNationalOfficeType === "EARLY_VOTE" ||
-    currentNationalOfficeType === "DEMOGRAPHIC_MAP"
+    currentNationalOfficeType === "DEMOGRAPHIC_MAP" ||
+    currentNationalOfficeType === "LOCAL_ELECTIONS"
   ) {
     nationalLegendPanelEl.classList.add("hidden");
     return;
@@ -3178,6 +3390,7 @@ function nationalTooltipHtml(props) {
   }
   if (currentNationalOfficeType === "SWING_MAP") return `<strong>${props.name}</strong><br>Click to view 2024 → 2026 county swings`;
   if (currentNationalOfficeType === "STATE_LEGISLATIVE") return slegTooltipHtml(props);
+  if (currentNationalOfficeType === "LOCAL_ELECTIONS" && !hasLocalElection(props)) return `<strong>${props.name}</strong>`;
   if (currentNationalOfficeType === "MARGIN_MAP") {
     return `<strong>${props.name}</strong><br>Click to view Margin Map for ${props.name}`;
   }
@@ -3193,7 +3406,7 @@ function nationalTooltipHtml(props) {
     }
     const cast = props.early_vote_cast != null ? `<br>${props.early_vote_cast.toLocaleString()} early ballots cast` : "";
     const pct = props.early_vote_pct_of_registered != null ? `<br>${props.early_vote_pct_of_registered}% of registered voters have voted early` : "";
-    return `<strong>${props.name}</strong>${cast}${pct}<br>Click to view the Early Voting Map for ${props.name}`;
+    return `<strong>${props.name}</strong>${cast}${pct}<br>Click to view the 2026 Early Voting Map for ${props.name}`;
   }
   if (currentNationalOfficeType === "DEMOGRAPHIC_MAP") {
     if (!props.has_demographic_data) {
@@ -3201,7 +3414,7 @@ function nationalTooltipHtml(props) {
     }
     return `<strong>${props.name}</strong><br>Click to view Demographic Maps for ${props.name}`;
   }
-  const officeLabel = officeTypeLabel();
+  const officeLabel = currentNationalOfficeType === "LOCAL_ELECTIONS" ? "Mayor" : officeTypeLabel();
   const keyRaceLine = props.is_key_race ? `<div class="tooltip-key-race">★ KEY RACE</div>` : "";
   // Both can legitimately apply at once (e.g. one party's primary is
   // still pending while the other party's already went to a runoff that
@@ -3243,7 +3456,7 @@ function nationalTooltipHtml(props) {
     return line;
   }
   const resultLine = window.ElectionNightDisplay ? window.ElectionNightDisplay.tooltipLine(props.election_result) : "";
-  return `<strong>${props.name}</strong>${keyRaceLine}${primaryPendingLine}${runoffPendingLine}${specialHouseLine}${resultLine}<br>${officeLabel} race — results available`;
+  return `<strong>${props.name}</strong>${keyRaceLine}${primaryPendingLine}${runoffPendingLine}${specialHouseLine}${resultLine}<div class="tooltip-more">Click for more</div>`;
 }
 
 // Ticks the tooltip's countdown once a second while the cursor sits still
@@ -3308,7 +3521,7 @@ function fetchNationalGeojson(officeType = currentNationalOfficeType) {
   // every per-state race property for these modes anyway.
   const url = (officeType === "MARGIN_MAP" || officeType === "SWING_MAP" || officeType === "VOTER_REGISTRATION" || officeType === "EARLY_VOTE" || officeType === "DEMOGRAPHIC_MAP" || isPresidentialMap(officeType))
     ? "/api/states.geojson"
-    : (officeType === "STATE_LEGISLATIVE" ? "/api/states.geojson" : `/api/states.geojson?office_type=${officeType}`);
+    : (officeType === "STATE_LEGISLATIVE" ? "/api/states.geojson" : `/api/states.geojson?office_type=${officeType === "LOCAL_ELECTIONS" ? "GOVERNOR" : officeType}`);
   const readJson = target => fetch(target).then(response => {
     if (!response.ok) throw new Error(`National map unavailable (${response.status})`);
     return response.json();
@@ -3329,6 +3542,7 @@ function fetchNationalGeojson(officeType = currentNationalOfficeType) {
     // State Legislative Elections: plain state boundaries plus each state's legislative coverage
     // (state_legislative.js / routes_state_legislative.py).
     .then(keepStateOutlines)
+    .then((data) => ({ ...data, features: data.features.map((f) => ({ ...f, properties: arrangeLocalStatus(officeType, f.properties) })) }))
     .then((data) => (officeType === "STATE_LEGISLATIVE" ? slegDecorateNational(data) : data))
     .then((data) => {
       if (generation === nationalDataGeneration) nationalGeojsonCache[officeType] = data;
@@ -3598,6 +3812,8 @@ const PERU_ROUND1_RESULTS = {
   Alvarez: { votes: 1326717, pct: 7.93 },
   "Lopez Chau": { votes: 1221272, pct: 7.30 },
 };
+// Valid votes in the first round, every one of the 36 candidates (same results table); blank and spoilt ballots are not in it.
+const PERU_ROUND1_VALID_VOTES = 16738039;
 const PERU_ROUND2_RESULTS = {
   Fujimori: { votes: 9223396, pct: 50.13 },
   Sanchez: { votes: 9173755, pct: 49.87 },
@@ -3645,6 +3861,7 @@ const PERU_OVERSEAS_PROPS = {
       { name: "Sanchez", pct: 2.6, votes: 7994 },
     ],
     others_pct: 16.06,
+    others_votes: 49430,
   },
   round2: {
     winner: "Fujimori",
@@ -3833,7 +4050,11 @@ function renderPeruCandidateList() {
   const el = document.getElementById("peru-candidate-list");
   if (!el) return;
   const order = peruRound === "ROUND2" ? PERU_ROUND2_ORDER : PERU_ROUND1_ORDER;
-  const rows = order.map((key) => peruCandidateRowHtml(key)).join("");
+  let rows = order.map((key) => peruCandidateRowHtml(key)).join("");
+  if (peruRound === "ROUND1") {
+    const listed = order.reduce((sum, key) => sum + PERU_ROUND1_RESULTS[key].votes, 0);
+    rows += otherVotesRowHtml(PERU_ROUND1_VALID_VOTES - listed, PERU_ROUND1_VALID_VOTES, { label: "Other candidates", parliamentary: false });
+  }
   const rowsHtml = order.length > 3 ? `<div class="candidate-list-scroll">${rows}</div>` : rows;
   // Both real rounds are already certified, final results (see
   // PERU_ROUND1_RESULTS/PERU_ROUND2_RESULTS' own header comment) -- same
@@ -3907,9 +4128,8 @@ function peruDeptColor(props) {
   const c = PERU_CANDIDATES[peruDeptWinnerKey(props)];
   if (!c) return NO_RESULT_COLOR;
   const base = hexToRgb(c.color);
-  const margin = countyColorMode === "RAW" ? null : peruDeptMargin(props);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, peruRound === "ROUND2" ? Math.max(props.round2.fujimori_pct, props.round2.sanchez_pct) / 100 : props.round1.candidates[0].pct / 100);
 }
 
 // A department's own candidates for whichever round is selected, in the
@@ -3920,12 +4140,27 @@ function peruDeptColor(props) {
 // both together).
 function peruDeptCandidates(props) {
   if (peruRound === "ROUND2") {
-    return [
+    return withVoteShares([
       { key: "Fujimori", pct: props.round2.fujimori_pct, votes: props.round2.fujimori_votes ?? null },
       { key: "Sanchez", pct: props.round2.sanchez_pct, votes: props.round2.sanchez_votes ?? null },
-    ].sort((a, b) => b.pct - a.pct);
+    ].sort((a, b) => b.pct - a.pct), true);          // a two-way runoff: nobody else to leave out
   }
-  return (props.round1.candidates || []).slice().sort((a, b) => b.pct - a.pct).map((c) => ({ key: c.name, pct: c.pct, votes: c.votes }));
+  const rows = (props.round1.candidates || []).slice().sort((a, b) => b.pct - a.pct).map((c) => ({ key: c.name, pct: c.pct, votes: c.votes }));
+  if (props.round1.others_votes > 0) rows.push({ key: "Other candidates", pct: props.round1.others_pct, votes: props.round1.others_votes, other: true });
+  return withVoteShares(rows, props.round1.others_votes != null);
+}
+
+// A department's rows with each share worked out from the votes of all the rows, so the list adds to exactly 100 (Peru, Colombia). `complete`: the file says how
+// many votes belong to nobody listed (and were blank); without that the listed candidates are never scaled up to fill 100.
+function withVoteShares(rows, complete) {
+  if (!complete || !rows.every((row) => row.votes != null)) return rows;
+  const shares = voteShares(rows.map((row) => row.votes));
+  return rows.map((row, i) => ({ ...row, pct: shares[i] }));
+}
+
+// The row for votes that belong to no listed candidate ("Other candidates", "Blank votes").
+function deptOtherRowHtml(cand, line) {
+  return `<div class="candidate-row other-votes"><span><img class="candidate-photo" src="${NO_PHOTO_AVATAR_URL}" alt="" loading="lazy" style="background: #8a8f98;">${cand.key}</span><span>${line}</span></div>`;
 }
 
 function peruDeptVoteLine(cand) {
@@ -3938,6 +4173,7 @@ function peruDeptVoteLine(cand) {
 // countyLevel convention: that's a race-wide (here, national-wide) outcome,
 // which would misleadingly suggest this candidate won THIS department.
 function peruDeptCandidateRowHtml(cand) {
+  if (cand.other) return deptOtherRowHtml(cand, peruDeptVoteLine(cand));
   const c = PERU_CANDIDATES[cand.key];
   if (!c) return "";
   return `<div class="candidate-row"><span>${peruCandidatePhotoHtml(cand.key)}${c.fullName} (${c.abbrev})</span><span>${peruDeptVoteLine(cand)}</span></div>`;
@@ -3954,10 +4190,12 @@ function peruDeptTooltipHtml(props) {
   const rows = shown
     .map((cand) => {
       const c = PERU_CANDIDATES[cand.key];
+      if (!c) return `<div class="tooltip-candidate">${cand.key}: ${peruDeptVoteLine(cand)}</div>`;
       return `<div class="tooltip-candidate">${peruCandidatePhotoHtml(cand.key)}${c.fullName} (${c.abbrev}): ${peruDeptVoteLine(cand)}</div>`;
     })
     .join("");
-  const moreLine = all.length > 3 ? `<div class="tooltip-more">+${all.length - 3} more candidate(s)</div>` : "";
+  const unshown = all.slice(3).filter((cand) => !cand.other).length;
+  const moreLine = unshown ? `<div class="tooltip-more">+${unshown} more candidate(s)</div>` : "";
   const margin = peruDeptMargin(props);
   const marginLine = margin != null ? `<div class="tooltip-margin">Margin: ${(margin * 100).toFixed(2)} pts</div>` : "";
   const reportingLine = `${reportingBarHtml(1, { tooltip: true })}<div class="tooltip-reporting">100% reporting — FINAL</div>`;
@@ -4005,6 +4243,7 @@ function showPeruDepartmentDetail(props) {
 function peruDeptAsCountyFeature(feature) {
   const candidates = peruDeptCandidates(feature.properties).map((cand) => {
     const c = PERU_CANDIDATES[cand.key];
+    if (!c) return { name: cand.key, party: "", votes: cand.votes, photo_url: null, other: true };
     return { name: c.fullName, party: c.abbrev, votes: cand.votes, photo_url: c.photo };
   });
   return { properties: { fips: feature.id, name: feature.properties.name, has_results: true, candidates } };
@@ -4142,7 +4381,7 @@ function prepareCountryMapEntry({ keepUsYear = false } = {}) {
   }
   clearCountryTimezoneLines();
   currentCityMarkers = [];
-  citiesLayer.selectAll("*").remove();
+  citiesLayer.attr("opacity", 1).selectAll("*").remove();        // a U.S. state view left behind leaves it faded out: the next country's pins would be invisible
   for (const cls of [...appLayout.classList]) {
     if (/(?:-mode|-selected|-granularity|-shown|-view)$/.test(cls)
       || /^sleg-/.test(cls) || ["scenario-active", "national-shell-sidebars", "bulgaria-president", "map-zoomed"].includes(cls)) {
@@ -4275,26 +4514,20 @@ const COLOMBIA_CANDIDATES = {
 const COLOMBIA_ROUND1_ORDER = ["Espriella", "Cepeda", "Valencia", "Fajardo"];
 const COLOMBIA_ROUND2_ORDER = ["Espriella", "Cepeda"];
 
-// Real national vote counts/percentages for each round -- summed directly
-// from colombia_departments.geojson's own real per-department votes plus
-// the real Consulados (overseas) totals below, which is itself an exact
-// match (10,361,499 / 9,688,361 / 1,639,685 / 1,009,073) for the same
-// Wikipedia article's own national infobox totals for Round 1. Round 2's
-// summed total (12,959,542 / 12,708,712) is a close but not exact match
-// for the widely-reported "final" national count (12,960,166 / 12,708,312)
-// -- the department table is itself dated to the Registraduría's
-// preliminary count ("Preconteo"), same kind of tiny preconteo-vs-final
-// gap Peru's own overseas figures had. The department-sourced totals are
-// used here throughout for internal consistency with the map itself.
+// Real national vote counts for each round, from the Wikipedia results table of the 2026 Colombian presidential election (the Registraduría's figures).
+// They are the final count (the department map keeps the preliminary "Preconteo" figures, a few thousand votes short).
+// Shares are of the valid votes, which in Colombia include blank votes, in both rounds.
 const COLOMBIA_ROUND1_RESULTS = {
-  Espriella: { votes: 10361499, pct: 43.75 },
-  Cepeda: { votes: 9688361, pct: 40.90 },
-  Valencia: { votes: 1639685, pct: 6.92 },
-  Fajardo: { votes: 1009073, pct: 4.26 },
+  Espriella: { votes: 10366143, pct: 43.78 },
+  Cepeda: { votes: 9703921, pct: 40.99 },
+  Valencia: { votes: 1640989, pct: 6.93 },
+  Fajardo: { votes: 1009346, pct: 4.26 },
 };
+// Votes with no candidate row of their own: the seven other candidates together, and the blank votes.
+const COLOMBIA_OTHER_VOTES = { ROUND1: { others: 548353, blank: 407304 }, ROUND2: { others: 0, blank: 427026 } };
 const COLOMBIA_ROUND2_RESULTS = {
-  Espriella: { votes: 12959542, pct: 50.49 },
-  Cepeda: { votes: 12708712, pct: 49.51 },
+  Espriella: { votes: 12960166, pct: 49.66 },
+  Cepeda: { votes: 12708312, pct: 48.70 },
 };
 
 // Real overseas-vote totals ("Consulados" -- every consulate combined),
@@ -4317,6 +4550,8 @@ const COLOMBIA_OVERSEAS_PROPS = {
       { name: "Fajardo", pct: 5.38, votes: 31666 },
     ],
     others_pct: 1.77,
+    others_votes: 10315,
+    blank_votes: 4529,
   },
   round2: {
     winner: "Espriella",
@@ -4324,6 +4559,7 @@ const COLOMBIA_OVERSEAS_PROPS = {
     cepeda_pct: 34.76,
     espriella_votes: 390949,
     cepeda_votes: 213140,
+    blank_votes: 8960,
   },
 };
 
@@ -4369,7 +4605,11 @@ function renderColombiaCandidateList() {
   const el = document.getElementById("colombia-candidate-list");
   if (!el) return;
   const order = colombiaRound === "ROUND2" ? COLOMBIA_ROUND2_ORDER : COLOMBIA_ROUND1_ORDER;
-  const rows = order.map((key) => colombiaCandidateRowHtml(key)).join("");
+  let rows = order.map((key) => colombiaCandidateRowHtml(key)).join("");
+  const results = colombiaRound === "ROUND2" ? COLOMBIA_ROUND2_RESULTS : COLOMBIA_ROUND1_RESULTS;
+  const { others, blank } = COLOMBIA_OTHER_VOTES[colombiaRound] || COLOMBIA_OTHER_VOTES.ROUND1;
+  const total = order.reduce((sum, key) => sum + results[key].votes, others + blank);
+  rows += otherVotesRowHtml(others, total, { label: "Other candidates", parliamentary: false }) + otherVotesRowHtml(blank, total, { label: "Blank votes", parliamentary: false });
   const rowsHtml = order.length > 3 ? `<div class="candidate-list-scroll">${rows}</div>` : rows;
   // Same real, fully-certified-results reasoning as renderPeruCandidateList
   // -- Colombia's 2026 election has no live feed in this app either.
@@ -4411,9 +4651,8 @@ function colombiaDeptColor(props) {
   const c = COLOMBIA_CANDIDATES[colombiaDeptWinnerKey(props)];
   if (!c) return NO_RESULT_COLOR;
   const base = hexToRgb(c.color);
-  const margin = countyColorMode === "RAW" ? null : colombiaDeptMargin(props);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, colombiaRound === "ROUND2" ? Math.max(props.round2.espriella_pct, props.round2.cepeda_pct) / 100 : props.round1.candidates[0].pct / 100);
 }
 
 // A department's own candidates for whichever round is selected, in the
@@ -4421,13 +4660,19 @@ function colombiaDeptColor(props) {
 // real per-department vote counts (Round 1's own round1.candidates; Round
 // 2's own round2.espriella_votes/cepeda_votes).
 function colombiaDeptCandidates(props) {
+  const round = colombiaRound === "ROUND2" ? props.round2 : props.round1;
+  let rows;
   if (colombiaRound === "ROUND2") {
-    return [
-      { key: "Espriella", pct: props.round2.espriella_pct, votes: props.round2.espriella_votes ?? null },
-      { key: "Cepeda", pct: props.round2.cepeda_pct, votes: props.round2.cepeda_votes ?? null },
+    rows = [
+      { key: "Espriella", pct: round.espriella_pct, votes: round.espriella_votes ?? null },
+      { key: "Cepeda", pct: round.cepeda_pct, votes: round.cepeda_votes ?? null },
     ].sort((a, b) => b.pct - a.pct);
+  } else {
+    rows = (round.candidates || []).slice().sort((a, b) => b.pct - a.pct).map((c) => ({ key: c.name, pct: c.pct, votes: c.votes }));
+    if (round.others_votes > 0) rows.push({ key: "Other candidates", pct: round.others_pct, votes: round.others_votes, other: true });
   }
-  return (props.round1.candidates || []).slice().sort((a, b) => b.pct - a.pct).map((c) => ({ key: c.name, pct: c.pct, votes: c.votes }));
+  if (round.blank_votes > 0) rows.push({ key: "Blank votes", pct: null, votes: round.blank_votes, other: true });   // a valid vote in Colombia
+  return withVoteShares(rows, round.blank_votes != null && (colombiaRound === "ROUND2" || round.others_votes != null));
 }
 
 function colombiaDeptVoteLine(cand) {
@@ -4439,6 +4684,7 @@ function colombiaDeptVoteLine(cand) {
 // peruDeptCandidateRowHtml (a national-wide outcome would misleadingly
 // suggest this candidate won THIS department).
 function colombiaDeptCandidateRowHtml(cand) {
+  if (cand.other) return deptOtherRowHtml(cand, colombiaDeptVoteLine(cand));
   const c = COLOMBIA_CANDIDATES[cand.key];
   if (!c) return "";
   return `<div class="candidate-row"><span>${colombiaCandidatePhotoHtml(cand.key)}${c.fullName} (${c.abbrev})</span><span>${colombiaDeptVoteLine(cand)}</span></div>`;
@@ -4453,10 +4699,12 @@ function colombiaDeptTooltipHtml(props) {
   const rows = shown
     .map((cand) => {
       const c = COLOMBIA_CANDIDATES[cand.key];
+      if (!c) return `<div class="tooltip-candidate">${cand.key}: ${colombiaDeptVoteLine(cand)}</div>`;
       return `<div class="tooltip-candidate">${colombiaCandidatePhotoHtml(cand.key)}${c.fullName} (${c.abbrev}): ${colombiaDeptVoteLine(cand)}</div>`;
     })
     .join("");
-  const moreLine = all.length > 3 ? `<div class="tooltip-more">+${all.length - 3} more candidate(s)</div>` : "";
+  const unshown = all.slice(3).filter((cand) => !cand.other).length;
+  const moreLine = unshown ? `<div class="tooltip-more">+${unshown} more candidate(s)</div>` : "";
   const margin = colombiaDeptMargin(props);
   const marginLine = margin != null ? `<div class="tooltip-margin">Margin: ${(margin * 100).toFixed(2)} pts</div>` : "";
   const reportingLine = `${reportingBarHtml(1, { tooltip: true })}<div class="tooltip-reporting">100% reporting — FINAL</div>`;
@@ -4486,6 +4734,7 @@ function showColombiaDepartmentDetail(props) {
 function colombiaDeptAsCountyFeature(feature) {
   const candidates = colombiaDeptCandidates(feature.properties).map((cand) => {
     const c = COLOMBIA_CANDIDATES[cand.key];
+    if (!c) return { name: cand.key, party: "", votes: cand.votes, photo_url: null, other: true };
     return { name: c.fullName, party: c.abbrev, votes: cand.votes, photo_url: c.photo };
   });
   return { properties: { fips: feature.id, name: feature.properties.name, has_results: true, candidates } };
@@ -5191,9 +5440,8 @@ function ukConstituencyColor(byElection) {
   const winner = byElection.candidates.find((c) => c.winner);
   if (!winner) return NO_RESULT_COLOR;
   const base = hexToRgb(UK_PARTY_COLORS[winner.party] || UK_DEFAULT_PARTY_COLOR);
-  const margin = countyColorMode === "RAW" ? null : ukMargin(byElection);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, winner.pct / 100);
 }
 
 // Shared "Month D, YYYY" formatting for a by-election's own real date --
@@ -5783,9 +6031,9 @@ function scotlandNationalTotals(regionResults) {
   }
   for (const party of Object.values(byParty)) {
     const previous = SCOTLAND_PARTY_PREVIOUS_SEATS[party.code];
-    party.seatChange = previous == null ? "new" : party.totalSeats - previous;
+    party.seatChange = party.code === "OTHERS" ? null : previous == null ? "new" : party.totalSeats - previous;
   }
-  const parties = Object.values(byParty).sort((a, b) => b.totalSeats - a.totalSeats);
+  const parties = Object.values(byParty).sort((a, b) => (a.code === "OTHERS") - (b.code === "OTHERS") || b.totalSeats - a.totalSeats);
   const votes = parliamentaryVoteTotals(Object.values(regionResults), { votesKey: "regionalVotes", totalKey: "totalRegionalVotes" });
   for (const party of parties) Object.assign(party, votes.get(party.code));
   scotlandNationalTotalsCache = { totalSeats: 129, majoritySeats: 65, parties };
@@ -5834,9 +6082,8 @@ function scotlandConstituencyColor(entry) {
 function scotlandConstituencyDetailColor(entry) {
   if (!entry) return NO_RESULT_COLOR;
   const base = hexToRgb(scotlandPartyColor(entry.winner.party));
-  const margin = countyColorMode === "RAW" ? null : scotlandConstituencyMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, entry.winner.pct / 100);
 }
 
 function scotlandConstituencyTooltipHtml(entry, name) {
@@ -5908,18 +6155,18 @@ function scotlandRegionDetailColor(regionResult) {
   const top = scotlandRegionPlurality(regionResult);
   if (!top) return NO_RESULT_COLOR;
   const base = hexToRgb(scotlandPartyColor(top.code));
-  const margin = countyColorMode === "RAW" ? null : scotlandRegionMargin(regionResult);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, top.regionalPct / 100);
 }
 
 function scotlandRegionTooltipHtml(regionResult, name) {
   if (!regionResult) return `<strong>${name}</strong>`;
-  const shown = regionResult.parties.slice(0, 4);
+  const listed = regionResult.parties.filter((p) => p.code !== "OTHERS");
+  const shown = listed.slice(0, 4);
   const rows = shown
     .map((p) => `<div class="tooltip-candidate">${scotlandCandidatePhotoHtml(p.code)}${p.name}: ${p.totalSeats} seat${p.totalSeats === 1 ? "" : "s"}</div>`)
     .join("");
-  const remaining = regionResult.parties.length - shown.length;
+  const remaining = listed.length - shown.length;
   const moreLine = remaining > 0 ? `<div class="tooltip-more">+${remaining} more part${remaining === 1 ? "y" : "ies"}</div>` : "";
   const margin = scotlandRegionMargin(regionResult);
   const marginLine = margin != null ? `<div class="tooltip-margin">Margin: ${(margin * 100).toFixed(2)} pts</div>` : "";
@@ -5927,6 +6174,7 @@ function scotlandRegionTooltipHtml(regionResult, name) {
 }
 
 function scotlandRegionPartyRowHtml(party) {
+  if (party.code === "OTHERS") return otherVotesRowHtml(party.regionalVotes, party.regionalVotes / party.regionalPct * 100, { parliamentary: false });
   const color = scotlandPartyColor(party.code);
   const rgb = hexToRgb(color);
   const voteLine = party.regionalVotes != null
@@ -5959,6 +6207,7 @@ function renderScotlandRegionDetailPanel(name) {
 }
 
 function scotlandPartyRowHtml(party, isWinner) {
+  if (party.code === "OTHERS") return parliamentPartyRowHtml({ color: "#8a8f98", photoHtml: scotlandCandidatePhotoHtml(party.code), label: "Others", votes: party.votes, pct: party.votePct, rowClass: " other-votes" });
   const color = scotlandPartyColor(party.code);
   const rgb = hexToRgb(color);
   let rowStyle = "";
@@ -6306,9 +6555,9 @@ function seneddNationalTotals(results) {
   }
   for (const party of Object.values(byParty)) {
     const previous = SENEDD_PARTY_PREVIOUS_SEATS[party.code];
-    party.seatChange = previous == null ? "new" : party.seats - previous;
+    party.seatChange = party.code === "OTHERS" ? null : previous == null ? "new" : party.seats - previous;
   }
-  const parties = Object.values(byParty).sort((a, b) => b.seats - a.seats);
+  const parties = Object.values(byParty).sort((a, b) => (a.code === "OTHERS") - (b.code === "OTHERS") || b.seats - a.seats);
   const votes = parliamentaryVoteTotals(Object.values(results));
   for (const party of parties) Object.assign(party, votes.get(party.code));
   seneddNationalTotalsCache = { totalSeats: 96, majoritySeats: 49, parties };
@@ -6342,14 +6591,14 @@ function seneddColor(result) {
   const top = seneddPlurality(result);
   if (!top) return NO_RESULT_COLOR;
   const base = hexToRgb(seneddPartyColor(top.code));
-  const margin = countyColorMode === "RAW" ? null : seneddMargin(result);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, top.pct / 100);
 }
 
 function seneddTooltipHtml(result, name) {
   if (!result) return `<strong>${name}</strong>`;
   const rows = result.parties
+    .filter((p) => p.code !== "OTHERS")
     .map((p) => `<div class="tooltip-candidate">${seneddCandidatePhotoHtml(p.code)}${p.name}: ${p.seats} seat${p.seats === 1 ? "" : "s"}</div>`)
     .join("");
   const margin = seneddMargin(result);
@@ -6358,6 +6607,7 @@ function seneddTooltipHtml(result, name) {
 }
 
 function seneddPartyRowHtml(party) {
+  if (party.code === "OTHERS") return otherVotesRowHtml(party.votes, party.votes / party.pct * 100, { parliamentary: false });
   const color = seneddPartyColor(party.code);
   const rgb = hexToRgb(color);
   const voteLine = party.votes != null && party.pct != null
@@ -6390,6 +6640,7 @@ function seneddConstituencyDetailPanel(name) {
 }
 
 function seneddPartyRowHtmlNational(party, isWinner) {
+  if (party.code === "OTHERS") return parliamentPartyRowHtml({ color: "#8a8f98", photoHtml: seneddCandidatePhotoHtml(party.code), label: "Others", votes: party.votes, pct: party.votePct, rowClass: " other-votes" });
   const color = seneddPartyColor(party.code);
   const rgb = hexToRgb(color);
   let rowStyle = "";
@@ -6863,16 +7114,6 @@ function brazilStateResult(props) {
   return (rd.states && rd.states[props.sigla]) || null;
 }
 
-// Winner-minus-runner-up, as a 0-1 fraction (same units as the US map's
-// own props.margin) -- result.margin is already a real, precomputed
-// percentage-point margin (see build_brazil_results.py's own
-// build_state_results), so this just rescales it rather than
-// recomputing from the candidate list.
-function brazilStateMargin(props) {
-  const result = brazilStateResult(props);
-  return result && result.margin != null ? result.margin / 100 : null;
-}
-
 // Real leading-candidate color for one state -- resolves the real full
 // name to this app's own declared roster (BRAZIL_FULLNAME_TO_KEY) for
 // its real party's own color, falling back to the plain default swatch
@@ -6897,9 +7138,8 @@ function brazilStateColor(props) {
   const known = key ? BRAZIL_CANDIDATES[key] : null;
   const colorHex = known ? (BRAZIL_PARTY_COLORS[known.party] || BRAZIL_DEFAULT_PARTY_COLOR) : BRAZIL_DEFAULT_PARTY_COLOR;
   const base = hexToRgb(colorHex);
-  const margin = countyColorMode === "RAW" ? null : brazilStateMargin(props);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, result.leadingVotePct / 100);
 }
 
 // Same real .tooltip-candidate single-line row shape as
@@ -10519,7 +10759,7 @@ function spainResultColor(props, senate = spainOffice === "SENATE") {
   if (!rows.length || !rows[0].votes || (rows[1] && rows[0].votes === rows[1].votes)) return NO_RESULT_COLOR;
   const color = spainPartyPresentation(rows[0]).color || NO_RESULT_COLOR;
   if (countyColorMode === "RAW") return color;
-  return marginTintCss(hexToRgb(color), Math.max(0, rows[0].votePct-(rows[1]?.votePct || 0))/100);
+  return shareTintCss(hexToRgb(color), rows[0].votePct / 100);
 }
 function spainLiveTooltip(props, senate) {
   const block = spainResultBlock(props.id, senate);
@@ -11333,10 +11573,16 @@ const QUEBEC_DEFAULT_PARTY_COLOR = "#787878";
 function bcRidingResult(props) {
   return bcResults && bcResults.ridings && bcResults.ridings[props.id];
 }
-function bcRidingColor(props) {
-  const result = bcRidingResult(props);
+// A riding is shaded by its leading candidate's share of the vote; Flat is the party's own colour.
+function canadaRidingShade(result, colorMap, defaultColor) {
   if (!result || !result.leadingParty) return NO_RESULT_COLOR;
-  return BC_PARTY_COLORS[result.leadingParty] || BC_DEFAULT_PARTY_COLOR;
+  const color = colorMap[result.leadingParty] || defaultColor;
+  if (countyColorMode === "RAW") return color;
+  const lead = (result.candidates || []).find((c) => c.party === result.leadingParty);
+  return shareTintCss(hexToRgb(color), lead && lead.votePct / 100);
+}
+function bcRidingColor(props) {
+  return canadaRidingShade(bcRidingResult(props), BC_PARTY_COLORS, BC_DEFAULT_PARTY_COLOR);
 }
 // Same two-<span> .candidate-row shape as every other country's own
 // candidate row in this app -- real elected flag bolds the real winner,
@@ -11418,9 +11664,7 @@ function quebecRidingResult(props) {
   return quebecResults && quebecResults.ridings && quebecResults.ridings[props.id];
 }
 function quebecRidingColor(props) {
-  const result = quebecRidingResult(props);
-  if (!result || !result.leadingParty) return NO_RESULT_COLOR;
-  return QUEBEC_PARTY_COLORS[result.leadingParty] || QUEBEC_DEFAULT_PARTY_COLOR;
+  return canadaRidingShade(quebecRidingResult(props), QUEBEC_PARTY_COLORS, QUEBEC_DEFAULT_PARTY_COLOR);
 }
 function quebecRidingTooltipHtml(props) {
   const result = quebecRidingResult(props);
@@ -11775,8 +12019,9 @@ function renderCanadaProvinceSeatSummary() {
     const largest = parliamentLargestParty(parties);
     const rows = parties.filter((party) => party.seats > 0 || party.seatChange != null).map((party) =>
       canadaSeatRowHtml(party.party, party.party, party.seats, party.seatChange, party === largest,
-        QUEBEC_PARTY_COLORS[party.party] || QUEBEC_DEFAULT_PARTY_COLOR, party)).join("");
-    el.innerHTML = `<h3>Provincial Results</h3><div class="candidate-list-scroll">${rows}</div>`;
+        QUEBEC_PARTY_COLORS[party.party] || QUEBEC_DEFAULT_PARTY_COLOR, party)).join("")
+      + otherVotesRowHtml(parties.filter((party) => !(party.seats > 0 || party.seatChange != null)).reduce((sum, party) => sum + (party.votes || 0), 0),
+        parties.reduce((sum, party) => sum + (party.votes || 0), 0));
   }
 }
 
@@ -11819,8 +12064,7 @@ function albertaDivisionColor(props) {
   const base = hexToRgb(r.yes > r.no ? REFERENDUM_YES_COLOR : REFERENDUM_NO_COLOR);
   if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
   const total = r.yes + r.no;
-  const margin = total ? Math.abs(r.yes - r.no) / total : 0;
-  return marginTintCss(base, margin);
+  return shareTintCss(base, total ? Math.max(r.yes, r.no) / total : 0);
 }
 function albertaSideLabels() {
   const q = albertaReferendum && albertaReferendum.questions.find((x) => x.number === albertaSelectedQuestion);
@@ -12286,11 +12530,6 @@ function worldSerbiaTooltipHtml() {
   return `<strong>${SERBIA_FLAG_HTML}Serbia</strong><br>Parliamentary Election: October 25, 2026${president}<br><br>Click to explore`;
 }
 
-// What a municipality says before any vote is counted, for the selected election.
-function serbiaNotHeldText() {
-  return "Election not held yet";
-}
-
 // A municipality's live count (null until RIK reports a polling station there).
 function serbiaMunicipalityLive(id) {
   const rec = serbiaResults && serbiaResults.municipalities && serbiaResults.municipalities[id];
@@ -12321,8 +12560,7 @@ function serbiaMunicipalityColor(props) {
   if (!ranked.length) return NO_RESULT_COLOR;
   const base = hexToRgb(serbiaListColor(ranked[0].number));
   if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
-  const margin = ((ranked[0].pct || 0) - (ranked[1] ? ranked[1].pct || 0 : 0)) / 100;
-  return marginTintCss(base, margin);
+  return shareTintCss(base, (ranked[0].pct || 0) / 100);
 }
 
 // Share of a record's polling stations RIK has not processed yet (1 before any, 0 once all are in); null without a station total.
@@ -12364,14 +12602,14 @@ function serbiaMunicipalityTooltipHtml(props) {
   if (props.noUnit) return `${head}<div class="tooltip-candidate">${SERBIA_NO_UNIT_NOTE}</div>`;
   const rec = serbiaMunicipalityLive(props.id);
   if (!rec) {
-    const status = serbiaIsLive() ? "No polling station reported yet" : serbiaNotHeldText();
-    return `${head}<div class="tooltip-candidate">${status}</div>`;
+    return serbiaIsLive() ? `${head}<div class="tooltip-candidate">No polling station reported yet</div>` : head;
   }
   const ranked = serbiaRankedLists(rec);
   const rows = ranked.slice(0, 3).map((e) => {
     const l = serbiaListByNumber(e.number);
     const color = serbiaListColor(e.number);
-    return `<div class="tooltip-candidate"><span class="candidate-photo" style="background:${color}; display:inline-block;"></span>${l ? l.short : "List " + e.number}: ${e.votes.toLocaleString()} — ${e.pct != null ? e.pct.toFixed(2) : "—"}%</div>`;
+    const face = serbiaOffice === "PRESIDENT" && l ? partyColorPhotoHtml(l.photo, color) : `<span class="candidate-photo" style="background:${color}; display:inline-block;"></span>`;
+    return `<div class="tooltip-candidate">${face}${l ? l.short : "List " + e.number}: ${e.votes.toLocaleString()} — ${e.pct != null ? e.pct.toFixed(2) : "—"}%</div>`;
   }).join("");
   const more = ranked.length > 3 ? `<div class="tooltip-more">+${ranked.length - 3} more list(s)</div>` : "";
   const margin = ranked.length > 1 ? `<div class="tooltip-margin">Margin: ${((ranked[0].pct || 0) - (ranked[1].pct || 0)).toFixed(2)} pts</div>` : "";
@@ -12413,7 +12651,8 @@ function showSerbiaMunicipalityDetail(props) {
     const margin = leadMarginHtml(ranked.map((e) => e.votes));
     const rows = ranked.map((e, i) => {
       const l = serbiaListByNumber(e.number);
-      return l ? serbiaListRowHtml(l, e.votes, e.pct, { isLeader: i === 0, extra: i === 0 ? margin : "" }) : "";
+      if (!l) return "";
+      return serbiaOffice === "PRESIDENT" ? serbiaPresidentRow(l, e.votes, e.pct, { extra: i === 0 ? margin : "" }) : serbiaListRowHtml(l, e.votes, e.pct, { isLeader: i === 0, extra: i === 0 ? margin : "" });
     }).join("");
     el.innerHTML = `
       <h4>${props.name}</h4>
@@ -12422,7 +12661,7 @@ function showSerbiaMunicipalityDetail(props) {
     `;
     return;
   }
-  el.innerHTML = `<h4>${props.name}</h4><p class="hint">${serbiaIsLive() ? "No polling station has reported here yet." : serbiaNotHeldText() + "."}</p>`;
+  el.innerHTML = `<h4>${props.name}</h4>${serbiaIsLive() ? '<p class="hint">No polling station has reported here yet.</p>' : ""}`;
 }
 
 // Each municipality as one "county" for the shared multiselect card: its lists
@@ -12508,7 +12747,7 @@ function renderSerbiaMunicipalities(fullGeojson) {
   lastCountyFeatures = geojson.features.map(serbiaMunicipalityAsCountyFeature);
   renderMultiselectSummary();
   citiesLayer.style("display", null);
-  renderCities(SERBIA_CITIES, projection);
+  renderCities(SERBIA_CITIES.map((city) => ({ ...city, always: true })), projection);          // every pin stays on the map (owner, 2026-12-25)
 }
 
 // "MAJORITY" / "MINORITY": whether the winning party can govern alone (more than half the seats) or only as a minority government (the most seats, but not half). Shown beside the WINNER label of every
@@ -12574,14 +12813,57 @@ function serbiaSummaryCounted(nat, live) {
   return live ? serbiaReportingHtml(nat) : "";
 }
 
-// Before the count: who is on the ballot -- only the candidates the commission has proclaimed (owner, 2026-12-06); announced runs are not listed.
-function serbiaBallotHtml(r) {
-  const approved = r.lists.filter((l) => l.ballot === "APPROVED");
-  const row = (l) => serbiaListRowHtml(l, null, null, { note: l.party || "" });
-  const notes = [];
-  if (!r.ballotFinal && r.finalListDate) notes.push(`Candidates have until ${formatRaceDate(r.nominationDeadline)} to file 10,000 signatures. The Election Commission publishes the final list by ${formatRaceDate(r.finalListDate)}.`);
-  if (!approved.length) return `<p class="hint">No candidates proclaimed yet.</p>${notes.map((n) => `<p class="hint">${n}</p>`).join("")}`;
-  return `<div class="serbia-ballot"><h4>On the ballot</h4>${approved.map(row).join("")}</div>${notes.map((n) => `<p class="hint">${n}</p>`).join("")}`;
+// The candidates: only those the commission has proclaimed (owner, 2026-12-06), named with what they stand for and nothing else under the row (as Brazil's).
+function serbiaPresidentRow(l, votes, pct, options = {}) {
+  return serbiaListRowHtml(l, votes, pct, { note: "", ...options });
+}
+// Several municipalities together: their votes added up, candidate by candidate.
+function serbiaPresidentMultiselectHtml(selected) {
+  const totals = new Map(); // ballot number -> votes
+  let units = 0;
+  for (const f of selected) {
+    const rec = serbiaMunicipalityLive(f.properties.fips);
+    if (!rec) continue;
+    units += 1;
+    for (const e of serbiaRankedLists(rec)) {
+      totals.set(e.number, (totals.get(e.number) || 0) + e.votes);
+    }
+  }
+  const missing = selected.length - units;
+  const missingLine = missing && serbiaIsLive()
+    ? `<p class="hint">${missing} selected ${missing === 1 ? "municipality has" : "municipalities have"} no results yet.</p>`
+    : "";
+  if (!totals.size) return missingLine; // nothing is said before the count
+  const ranked = [...totals.entries()].sort((a, b) => b[1] - a[1]);
+  const margin = leadMarginHtml(ranked.map(([, votes]) => votes));
+  const stated = voteShares(ranked.map(([, votes]) => votes));
+  const rows = ranked.map(([number, votes], i) => {
+    const l = serbiaListByNumber(number);
+    return l ? serbiaPresidentRow(l, votes, stated[i], { extra: i === 0 ? margin : "" }) : "";
+  }).join("");
+  return `<div class="multiselect-results-card"><h4>Combined Results — ${units} ${units === 1 ? "municipality" : "municipalities"}</h4>${rows}</div>${missingLine}`;
+}
+// Built as Brazil's: ranked by votes, the margin under the first, a badge only for a winner (more than half of those who voted, or the model's call) or, when the full count
+// leaves nobody over half, for the two who go to a runoff. Nothing says "leading".
+function serbiaPresidentResultRows(lists, nat) {
+  const votesOf = (l) => (nat.lists[String(l.number)] ? nat.lists[String(l.number)].votes : 0);
+  const sorted = lists.slice().sort((a, b) => votesOf(b) - votesOf(a));
+  const complete = nat.stationsTotal > 0 && nat.stationsProcessed >= nat.stationsTotal;
+  const majority = complete && sorted.length && votesOf(sorted[0]) * 2 > nat.voted ? sorted[0] : null;
+  const called = !complete && nat.projection && nat.projection.state === "PROJECTED" ? String(nat.projection.candidate) : null;
+  const margin = leadMarginHtml(sorted.map(votesOf));
+  return sorted.map((l, i) => {
+    const res = nat.lists[String(l.number)];
+    const winner = majority ? l === majority : called !== null && String(l.number) === called;
+    const runoff = complete && !majority && i < 2;
+    return serbiaPresidentRow(l, res ? res.votes : null, res ? res.pct : null, { isLeader: winner || runoff, badgeText: winner ? "WINNER" : "ADVANCES TO RUNOFF", extra: i === 0 ? margin : "" });
+  }).join("");
+}
+
+// The nationwide count: the share of polling stations RIK has processed, and the votes still to come (estimated, and only once a station has reported). It stands at 0% until then.
+function serbiaPresidentProgressHtml(nat) {
+  const frac = nat && nat.stationsTotal ? nat.stationsProcessed / nat.stationsTotal : 0;
+  return expectedVoteInHtml(frac, nat ? serbiaVotesLeft(nat) : null);
 }
 
 function renderSerbiaPresidentSummary() {
@@ -12590,12 +12872,12 @@ function renderSerbiaPresidentSummary() {
   const r = serbiaResults;
   const nat = r.national;
   const live = serbiaIsLive();
+  const rows = live ? serbiaPresidentResultRows(r.lists, nat) : r.lists.filter((l) => l.ballot === "APPROVED").map((l) => serbiaPresidentRow(l, null, null)).join("");
   el.innerHTML = `
-    <h3>President of the Republic</h3>
-    <h4>Election day: ${formatRaceDate(r.electionDate)}</h4>
+    <h3>Nationwide Results</h3>
     ${live ? callStateBadgeHtml(nat.callCharacterization && nat.callCharacterization.state) : ""}
-    ${live ? `<div class="candidate-list-scroll">${serbiaSummaryRows(r.lists, nat, live)}</div>` : serbiaBallotHtml(r)}
-    ${serbiaSummaryCounted(nat, live)}
+    <div class="candidate-list-scroll">${rows}</div>
+    ${serbiaPresidentProgressHtml(nat)}
     <div id="serbia-president-polling-block" class="country-polling-block"></div>
   `;
   loadCountryPollingBlock("serbia-president-polling-block", "/api/serbia/polling/president", "/polls/serbia/president", "Polling Average", (c) => c.color || NO_RESULT_COLOR);
@@ -12621,7 +12903,8 @@ function renderSerbiaNationalSummary() {
   loadCountryPollingBlock("serbia-polling-block", "/api/serbia/polling", "/polls/serbia", "Polling Average", (c) => c.color || NO_RESULT_COLOR);
 }
 
-function enterSerbiaFromWorld() {
+// `office` "PRESIDENT" opens the presidential map (the President link of the polls pages' Election Maps menu: ?country=SRB&view=PRESIDENT).
+function enterSerbiaFromWorld(office) {
   prepareCountryMapEntry();
   resetZoom();
   hideCountryResultsPanel();
@@ -12635,7 +12918,7 @@ function enterSerbiaFromWorld() {
   activeCountryMap = "serbia";
   appLayout.classList.add("country-mode");
   appLayout.classList.add("serbia-mode");
-  serbiaOffice = "ASSEMBLY";
+  serbiaOffice = office === "PRESIDENT" ? "PRESIDENT" : "ASSEMBLY";
   if (countyColorMode === "VOTES_LEFT") {
     countyColorMode = "MARGIN";
     document.querySelectorAll("#color-mode-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.mode === "MARGIN"));
@@ -12654,10 +12937,11 @@ function enterSerbiaFromWorld() {
   if (navDropdownElectionEl) navDropdownElectionEl.classList.add("hidden");
   if (serbiaTopbarLabelEl) serbiaTopbarLabelEl.classList.remove("hidden");
   document.title = "2026 Midterms — Serbia";
-  // National Assembly is the only office; selected on entry like Israel's Knesset.
-  document.querySelectorAll("#serbia-office-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.office === "ASSEMBLY"));
+  // Entered on the National Assembly (like Israel's Knesset) unless the link asked for the President; the toggle switches between the two.
+  document.querySelectorAll("#serbia-office-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.office === serbiaOffice));
   appLayout.classList.add("serbia-election-selected");
-  Promise.all([fetchSerbiaGeojson(), fetchSerbiaResults()]).then(([geojson]) => {
+  Promise.all([fetchSerbiaGeojson(), fetchSerbiaResults(), serbiaOffice === "PRESIDENT" ? fetchSerbiaPresident() : Promise.resolve()]).then(([geojson]) => {
+    serbiaApplyOffice();
     renderSerbiaMunicipalities(geojson);
     renderSerbiaNationalSummary();
   });
@@ -12883,17 +13167,17 @@ function ausCandidateCalled(d, c) {
   const winner = d.calledWinner || d.winner;
   return Boolean(winner && winner.name === c.name && winner.partyId === c.partyId);
 }
-function ausShade(hex, margin) {
+function ausShade(hex, share) {
   const base = hexToRgb(hex);
   if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
-  return marginTintCss(base, Math.max(margin, 0));
+  return shareTintCss(base, share);
 }
-// Margin of the leader over the runner-up in the final count (share of votes in that count).
-function ausMargin(d) {
+// The leader's share of the vote, in the final count when there is one (else of first preferences).
+function ausTopShare(d) {
   const f = d.finalCount && d.finalCount.candidates;
-  if (f && f.length > 1) return ((f[0].pct || 0) - (f[1].pct || 0)) / 100;
+  if (f && f.length > 1) return (f[0].pct || 0) / 100;
   const c = d.candidates;
-  return c.length > 1 ? ((c[0].pct || 0) - (c[1].pct || 0)) / 100 : 1;
+  return c.length > 1 ? (c[0].pct || 0) / 100 : 1;
 }
 function ausDistrictColor(props) {
   const cur = australiaCurrent();
@@ -12906,8 +13190,7 @@ function ausDistrictColor(props) {
   if (!d) return ausIsLive(cur.results) ? NO_RESULT_COLOR : STATUS_COLORS.UPCOMING;
   if (australiaCode === "VIC" && !d.winner && !d.projection && !d.finalCount?.candidates?.length) return NO_RESULT_COLOR;
   const lead = d.winner || d.projection || d.leader;
-  if (australiaCode === "VIC" && (d.calledWinner || d.winner)) return ausShade(ausParty(cur.results, lead.partyId).color, 1);
-  return ausShade(ausParty(cur.results, lead.partyId).color, ausMargin(d));
+  return ausShade(ausParty(cur.results, lead.partyId).color, ausTopShare(d));
 }
 
 // Voting hours are local; shown in US Eastern only here, at render time.
@@ -13496,6 +13779,7 @@ const HUNGARY_PARTIES = {
   },
 };
 const HUNGARY_PARTY_ORDER = ["TISZA", "FIDESZ-KDNP", "Mi Hazánk"];
+const HUNGARY_LIST_VALID_VOTES = 6366733;      // every national list (the official results table); the three above hold all but 164,134
 
 function worldHungaryTooltipHtml() {
   return (
@@ -13530,16 +13814,7 @@ function hungaryConstituencyColor(entry) {
   const winner = entry.candidates.find((c) => c.winner);
   if (!winner) return NO_RESULT_COLOR;
   const base = hexToRgb(HUNGARY_PARTY_COLORS[winner.party] || HUNGARY_DEFAULT_PARTY_COLOR);
-  return countyColorMode === "RAW" ? `rgb(${base.join(",")})` : marginTintCss(base, hungaryMargin(entry));
-}
-
-// Winner-minus-runner-up for a municipality entry, same units as
-// hungaryMargin -- entry.candidates is already sorted by real vote count
-// descending (see build_hungary_municipality_results.py).
-function hungaryMunicipalityMargin(entry) {
-  const [first, second] = entry.candidates;
-  if (!first || !second) return null;
-  return (first.pct - second.pct) / 100;
+  return countyColorMode === "RAW" ? `rgb(${base.join(",")})` : shareTintCss(base, winner.pct / 100);
 }
 
 // Unlike the flat hungaryConstituencyColor, the municipality layer DOES
@@ -13554,9 +13829,8 @@ function hungaryMunicipalityColor(entry) {
   if (!entry || !entry.candidates.length) return NO_RESULT_COLOR;
   const winner = entry.candidates[0];
   const base = hexToRgb(HUNGARY_PARTY_COLORS[winner.party] || HUNGARY_DEFAULT_PARTY_COLOR);
-  const margin = countyColorMode === "RAW" ? null : hungaryMunicipalityMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, winner.pct / 100);
 }
 
 // Same shape as hungaryConstituencyTooltipHtml, one level down.
@@ -13645,7 +13919,8 @@ function hungaryPartyRowHtml(key) {
 function renderHungaryNationalSummary() {
   const el = document.getElementById("hungary-candidate-list");
   if (!el) return;
-  const rows = HUNGARY_PARTY_ORDER.map(hungaryPartyRowHtml).join("");
+  const others = HUNGARY_LIST_VALID_VOTES - HUNGARY_PARTY_ORDER.reduce((sum, key) => sum + HUNGARY_PARTIES[key].votes, 0);
+  const rows = HUNGARY_PARTY_ORDER.map(hungaryPartyRowHtml).join("") + otherVotesRowHtml(others, HUNGARY_LIST_VALID_VOTES);
   const reportingLine = `${reportingBarHtml(1)}<div class="reporting">100% reporting — FINAL</div>`;
   el.innerHTML = `<h3>Nationwide Results</h3>${rows}${reportingLine}`;
 }
@@ -14242,9 +14517,8 @@ function thailandConstituencyDetailColor(entry) {
   const winner = entry.candidates.find((c) => c.winner);
   if (!winner) return NO_RESULT_COLOR;
   const base = hexToRgb(thailandPartyColor(winner.party));
-  const margin = countyColorMode === "RAW" ? null : thailandMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, winner.pct / 100);
 }
 
 function thailandConstituencyTooltipHtml(entry, name) {
@@ -14346,7 +14620,7 @@ function thailandPartyRowHtml(party) {
 function renderThailandNationalSummary() {
   const el = document.getElementById("thailand-candidate-list");
   if (!el || !thailandNationalResults) return;
-  const rows = thailandNationalResults.parties.map(thailandPartyRowHtml).join("");
+  const rows = thailandNationalResults.parties.map(thailandPartyRowHtml).join("") + otherPartyListRowHtml(thailandNationalResults);
   const reportingLine = parliamentStatusLineHtml(thailandNationalResults);
   el.innerHTML = `<h3>Nationwide Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
 }
@@ -14813,13 +15087,9 @@ function nepalPartyRowHtml(party) {
   const abbrev = nepalPartyAbbrev(party.name) || party.name;
   const partyLabel = abbrev === party.name ? party.name : `${party.name} (${abbrev})`;
   const label = party.leader ? `${party.leader} (${abbrev})` : partyLabel;
-  const voteLine = party.partyListVotes != null
-    ? `${party.partyListPct.toFixed(2)}% PR — ${party.partyListVotes.toLocaleString()} votes`
-    : `${party.constituencyPct.toFixed(2)}% FPTP — ${party.constituencyVotes.toLocaleString()} votes`;
   return parliamentPartyRowHtml({
     color: party.color || NEPAL_DEFAULT_PARTY_COLOR, photoHtml, label, badge, rowClass: isWinner ? " winner" : "", rowStyle,
-    votes: party.partyListVotes != null ? party.partyListVotes : party.constituencyVotes,
-    pct: party.partyListVotes != null ? party.partyListPct : party.constituencyPct,
+    votes: party.partyListVotes != null ? party.partyListVotes : null, pct: party.partyListVotes != null ? party.partyListPct : null,
     seatsText: parliamentSeatsPhrase(party.seats),
     changeHtml: parliamentSeatChangeHtml(party, "line"), share: null,
   });
@@ -14828,7 +15098,7 @@ function nepalPartyRowHtml(party) {
 function renderNepalNationalSummary() {
   const el = document.getElementById("nepal-candidate-list");
   if (!el || !nepalNationalResults) return;
-  const rows = nepalNationalResults.parties.map(nepalPartyRowHtml).join("");
+  const rows = nepalNationalResults.parties.map(nepalPartyRowHtml).join("") + otherPartyListRowHtml(nepalNationalResults);
   const reportingLine = parliamentStatusLineHtml(nepalNationalResults);
   el.innerHTML = `<h3>Nationwide Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
 }
@@ -15528,10 +15798,7 @@ function germanyConstituencyColor(props) {
   const candidates = props.candidates;
   if (!candidates || !candidates.length) return NO_RESULT_COLOR;
   const winner = candidates[0];
-  const runnerUp = candidates[1];
-  const margin = runnerUp ? winner.pct - runnerUp.pct : winner.pct;
-  const targetRgb = hexToRgb(winner.color);
-  return mixWhiteToward(targetRgb, Math.min(margin / 0.3, 1));
+  return shareTintCss(hexToRgb(winner.color), winner.pct);
 }
 
 // Flat winner color -- the "Raw" shade-by mode, same convention as every
@@ -15602,7 +15869,7 @@ function germanyPartyOnlyTooltipHtml(props) {
   let progress = `${reportingBarHtml(1, { tooltip: true })}<div class="tooltip-reporting">100% reporting — FINAL</div>`;
   if (props.counting) {
     progress = props.pctCounted == null ? "" : `${reportingBarHtml(props.pctCounted, { tooltip: true })}<div class="tooltip-reporting">${(Math.floor(props.pctCounted * 1000) / 10).toFixed(1)}% Expected Vote In</div>`
-      + (props.votesLeft == null ? "" : `<div class="tooltip-reporting">${props.votesLeft.toLocaleString("en-US")} Votes Estimated Remaining</div>`);
+      + (props.votesLeft == null ? "" : `<div class="tooltip-reporting">${props.votesLeft.toLocaleString("en-US")} Votes Left</div>`);
   }
   return `<strong>${props.name}</strong>${rows}${more}<div class="tooltip-margin">${margin}${total.toLocaleString()} votes</div>${progress}`;
 }
@@ -15629,8 +15896,9 @@ function germanyConstituencyTooltipHtml(props) {
       return `<div class="tooltip-candidate">${germanyCandidatePhotoHtml(color)}${c.candidate} (${c.party_abbrev}): ${(c.pct * 100).toFixed(2)}% — ${c.votes.toLocaleString()}</div>`;
     })
     .join("");
-  const moreLine = candidates.length > 3
-    ? `<div class="tooltip-more">+${candidates.length - 3} more candidate(s)</div>`
+  const unshownPeople = candidates.slice(3).filter((c) => !c.other).length;       // the "Others" row is votes, not a candidate
+  const moreLine = unshownPeople
+    ? `<div class="tooltip-more">+${unshownPeople} more candidate(s)</div>`
     : "";
   const winner = candidates[0];
   const runnerUp = candidates[1];
@@ -15729,9 +15997,10 @@ function renderGermanyStateSummary(stateId) {
   const counting = germanyStatewideCounting(summary);
   let largest = decided ? parliamentLargestParty(summary.parties) : null;
   if (counting) largest = summary.parties.find((p) => p.party_abbrev === summary.largestParty) || null;
+  const others = decided && summary.valid_votes ? summary.valid_votes - summary.parties.reduce((sum, party) => sum + (party.votes || 0), 0) : 0;
   const rows = summary.parties
     .map((party) => germanyPartyRowHtml(party, party === largest, counting))
-    .join("");
+    .join("") + otherVotesRowHtml(others, summary.valid_votes);
   const heading = decided || counting ? "Statewide Results" : "Party Leaders";
   const callHtml = counting ? callStateBadgeHtml(summary.callCharacterization?.state) : "";
   // Same real vote-count progress bar every US race's own sidebar shows
@@ -16323,9 +16592,8 @@ function maltaDistrictDetailColor(entry) {
   if (!entry || !entry.parties.length) return NO_RESULT_COLOR;
   const leader = entry.parties.reduce((best, p) => (p.seats > best.seats ? p : best), entry.parties[0]);
   const base = hexToRgb(leader.color || MALTA_DEFAULT_PARTY_COLOR);
-  const margin = countyColorMode === "RAW" ? null : maltaMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, leader.votes / maltaTotalVotes(entry));
 }
 
 function maltaDistrictTooltipHtml(entry, name) {
@@ -16807,7 +17075,7 @@ function fetchDenmarkNationalResults() {
     fetch(staticDataUrl("denmark_national_results.json")).then(r => r.json()),
     fetchDenmarkResults(),
   ]).then(([data, districts]) => {
-    const votes = parliamentaryVoteTotals(Object.values(districts), { partyKey: "letter", totalKey: "validVotes" });
+    const votes = parliamentaryVoteTotals(Object.values(districts), { partyKey: "letter", listsOnly: true });
     for (const party of data.parties) {
       const result = votes.get(party.letter);
       if (party.votes == null && result?.votes != null) {
@@ -16857,9 +17125,8 @@ function denmarkDistrictDetailColor(entry) {
   if (!entry || !entry.parties.length) return NO_RESULT_COLOR;
   const leader = entry.parties[0];
   const base = hexToRgb(denmarkPartyColor(leader.party));
-  const margin = countyColorMode === "RAW" ? null : denmarkMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, leader.votes / denmarkTotalVotes(entry));
 }
 
 function denmarkDistrictTooltipHtml(entry, name) {
@@ -16896,9 +17163,8 @@ function denmarkOpstillingskredsColor(entry) {
   if (!entry || !entry.parties.length) return NO_RESULT_COLOR;
   const leader = entry.parties[0];
   const base = hexToRgb(denmarkPartyColor(leader.party));
-  const margin = countyColorMode === "RAW" ? null : denmarkOpstillingskredsMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, leader.votes / entry.parties.reduce((sum, p) => sum + p.votes, 0));
 }
 
 // Same shape as denmarkDistrictTooltipHtml, one level down -- top 3
@@ -17528,9 +17794,8 @@ function denmarkOverseasDetailColor(data) {
   if (!data || !data.parties.length) return NO_RESULT_COLOR;
   const leader = data.parties[0];
   const base = hexToRgb(leader.color || DENMARK_DEFAULT_PARTY_COLOR);
-  const margin = countyColorMode === "RAW" ? null : denmarkOverseasMargin(data);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, leader.pct / 100);
 }
 
 function denmarkOverseasTooltipHtml(data) {
@@ -17620,9 +17885,8 @@ function greenlandKommuneColor(entry) {
   if (!entry || !entry.parties.length) return NO_RESULT_COLOR;
   const leader = entry.parties[0];
   const base = hexToRgb(greenlandKommunePartyColor(leader.party));
-  const margin = countyColorMode === "RAW" ? null : greenlandKommuneMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, leader.votes / entry.parties.reduce((sum, p) => sum + p.votes, 0));
 }
 
 function greenlandKommuneTooltipHtml(entry, name) {
@@ -18271,9 +18535,8 @@ function faroeRegionDetailColor(entry) {
   if (!entry || !entry.parties.length) return NO_RESULT_COLOR;
   const leader = entry.parties[0];
   const base = hexToRgb(leader.color || FAROE_DEFAULT_PARTY_COLOR);
-  const margin = countyColorMode === "RAW" ? null : faroeMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, leader.votes / faroeTotalVotes(entry));
 }
 
 function faroeRegionTooltipHtml(entry, name) {
@@ -18833,9 +19096,8 @@ function japanConstituencyColor(entry) {
 function japanConstituencyDetailColor(entry) {
   if (!entry) return NO_RESULT_COLOR;
   const base = hexToRgb(japanPartyColor(entry.winner.party));
-  const margin = countyColorMode === "RAW" ? null : japanConstituencyMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, entry.winner.pct / 100);
 }
 
 function japanConstituencyTooltipHtml(entry, name) {
@@ -18942,9 +19204,8 @@ function japanBlockDetailColor(blockResult) {
   const top = japanBlockPlurality(blockResult);
   if (!top) return NO_RESULT_COLOR;
   const base = hexToRgb(japanPartyColor(top.code));
-  const margin = countyColorMode === "RAW" ? null : japanBlockMargin(blockResult);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, top.partyListPct / 100);
 }
 
 function japanBlockTooltipHtml(blockResult, name, totalSeats) {
@@ -19023,7 +19284,7 @@ function japanPartyRowHtml(party) {
 function renderJapanNationalSummary() {
   const el = document.getElementById("japan-candidate-list");
   if (!el || !japanNationalResults) return;
-  const rows = japanNationalResults.parties.map(japanPartyRowHtml).join("");
+  const rows = japanNationalResults.parties.map(japanPartyRowHtml).join("") + otherPartyListRowHtml(japanNationalResults);
   const reportingLine = parliamentStatusLineHtml(japanNationalResults);
   el.innerHTML = `<h3>Nationwide Results</h3><div class="candidate-list-scroll">${rows}</div>${reportingLine}`;
 }
@@ -19585,9 +19846,8 @@ function icelandMargin(entry) {
 // constituency; the national 5-shape map above stays flat/raw-only.
 function icelandDetailColor(entry) {
   const base = hexToRgb(icelandResultColor(entry));
-  const margin = countyColorMode === "RAW" ? null : icelandMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, (entry.result === "YES" ? entry.yesPct : entry.noPct) / 100);
 }
 
 function icelandTooltipHtml(entry, name) {
@@ -20134,9 +20394,8 @@ function portugalDeptColor(props) {
   const c = PORTUGAL_CANDIDATES[portugalDeptWinnerKey(props)];
   if (!c) return NO_RESULT_COLOR;
   const base = hexToRgb(c.color);
-  const margin = countyColorMode === "RAW" ? null : portugalDeptMargin(props);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, portugalRound === "ROUND2" ? Math.max(props.round2.seguro_pct, props.round2.ventura_pct) / 100 : props.round1.candidates[0].pct / 100);
 }
 
 // A district's own candidates for whichever round is selected, in the same
@@ -20647,9 +20906,8 @@ function costaRicaDeptColor(props) {
   const c = COSTARICA_CANDIDATES[costaRicaDeptWinnerKey(props)];
   if (!c) return NO_RESULT_COLOR;
   const base = hexToRgb(c.color);
-  const margin = countyColorMode === "RAW" ? null : costaRicaDeptMargin(props);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, props.round1.candidates[0].pct / 100);
 }
 
 // A province's own real all-20-candidate breakdown, in the same
@@ -20993,6 +21251,7 @@ const BARBADOS_PARTIES = {
   DLP: { fullName: "Democratic Labour Party", leader: "Ralph Thorne", leaderPhoto: "/static/images/barbados_candidates/thorne_cut.png", votes: 31511, pct: 27.98, seats: 0, seatChange: 0, winner: false },
 };
 const BARBADOS_PARTY_ORDER = ["BLP", "DLP"];
+const BARBADOS_VALID_VOTES = 112626;           // every candidate in the 30 constituencies (barbados_results.json)
 
 function worldBarbadosTooltipHtml() {
   return (
@@ -21044,9 +21303,8 @@ function barbadosConstituencyDetailColor(entry) {
   const winner = entry.candidates.find((c) => c.winner);
   if (!winner) return NO_RESULT_COLOR;
   const base = hexToRgb(BARBADOS_PARTY_COLORS[winner.party] || BARBADOS_DEFAULT_PARTY_COLOR);
-  const margin = countyColorMode === "RAW" ? null : barbadosMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, winner.pct / 100);
 }
 
 // Same shape as hungaryConstituencyTooltipHtml/icelandTooltipHtml -- every
@@ -21116,7 +21374,8 @@ function barbadosPartyRowHtml(key) {
 function renderBarbadosNationalSummary() {
   const el = document.getElementById("barbados-candidate-list");
   if (!el) return;
-  const rows = BARBADOS_PARTY_ORDER.map(barbadosPartyRowHtml).join("");
+  const others = BARBADOS_VALID_VOTES - BARBADOS_PARTY_ORDER.reduce((sum, key) => sum + BARBADOS_PARTIES[key].votes, 0);
+  const rows = BARBADOS_PARTY_ORDER.map(barbadosPartyRowHtml).join("") + otherVotesRowHtml(others, BARBADOS_VALID_VOTES);
   const reportingLine = `${reportingBarHtml(1)}<div class="reporting">100% reporting — FINAL</div>`;
   el.innerHTML = `<h3>Nationwide Results</h3>${rows}${reportingLine}`;
 }
@@ -21576,9 +21835,8 @@ function swedenValkretsDetailColor(entry) {
     return NO_RESULT_COLOR;
   }
   const base = hexToRgb(swedenPartyColor(leader));
-  const margin = countyColorMode === "RAW" ? null : swedenSeatMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, ((entry.parties || []).find((p) => p.shortName === leader.shortName)?.votes || 0) / entry.totalVotes);
 }
 
 function swedenValkretsTooltipHtml(entry, name) {
@@ -22080,9 +22338,8 @@ function swedenPrecinctColor(entry) {
   if (!entry || !entry.parties.length) return NO_RESULT_COLOR;
   const leader = entry.parties[0];
   const base = hexToRgb(swedenPartyColor(leader));
-  const margin = countyColorMode === "RAW" ? null : swedenPrecinctMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, leader.votes / entry.parties.reduce((sum, p) => sum + p.votes, 0));
 }
 
 // Same shape as denmarkOpstillingskredsTooltipHtml, one level down --
@@ -22979,7 +23236,13 @@ function russiaAnnexedConstituencies(results, regionName) {
 function russiaAnnexedColor(constituencies) {
   const counts = russiaRegionSeatCounts({ constituencies });
   if (!counts.length || (counts.length > 1 && counts[0].seats === counts[1].seats)) return NO_RESULT_COLOR;
-  return counts[0].color || NO_RESULT_COLOR;
+  const color = counts[0].color;
+  if (!color) return NO_RESULT_COLOR;
+  if (countyColorMode === "RAW") return color;
+  // Shaded like the districts beside it: the leading party's share of the votes cast in this territory's districts.
+  const candidates = constituencies.flatMap((c) => c.candidates || []);
+  const votes = (list) => list.reduce((sum, c) => sum + (c.votes || 0), 0);
+  return shareTintCss(hexToRgb(color), votes(candidates.filter((c) => c.party === counts[0].party)) / votes(candidates));
 }
 
 function russiaAnnexedTooltipHtml(props, constituencies) {
@@ -23643,7 +23906,7 @@ function parliamentaryVoteColor(parties, votesKey = "votes") {
   const total = ranked.reduce((sum,p) => sum+p[votesKey],0);
   if (!total || ranked[0][votesKey] === (ranked[1]?.[votesKey] ?? -1)) return NO_RESULT_COLOR;
   const color = ranked[0].color || NO_RESULT_COLOR;
-  return countyColorMode === "RAW" ? color : marginTintCss(hexToRgb(color), (ranked[0][votesKey]-(ranked[1]?.[votesKey] || 0))/total);
+  return countyColorMode === "RAW" ? color : shareTintCss(hexToRgb(color), ranked[0][votesKey] / total);
 }
 // Same two-<span> .candidate-row shape as every other country's own
 // candidate row in this app.
@@ -25169,16 +25432,15 @@ function latviaConstituencyColor(entry) {
   const leader = first ? latviaParty(first.listNumber) : null;
   if (!leader) return NO_RESULT_COLOR;
   const base = hexToRgb(leader.color || LATVIA_DEFAULT_PARTY_COLOR);
-  return countyColorMode === "RAW" ? `rgb(${base.join(",")})` : marginTintCss(base, latviaSeatMargin(entry));
+  return countyColorMode === "RAW" ? `rgb(${base.join(",")})` : shareTintCss(base, first.pct / 100);
 }
 
 function latviaMunicipalityColor(entry) {
   const leader = latviaLeader(entry);
   if (!leader) return NO_RESULT_COLOR;
   const base = hexToRgb(leader.color || LATVIA_DEFAULT_PARTY_COLOR);
-  const margin = countyColorMode === "RAW" ? null : latviaMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, entry.parties[0].pct / 100);
 }
 
 function latviaSeatsText(n) {
@@ -25646,12 +25908,10 @@ function bulgariaMargin(entry) {
   return first && second ? (first.pct - second.pct) / 100 : null;
 }
 
-// The national map is flat (who led the constituency); the municipality map respects the Raw / % Margin toggle. Before the presidential
-// vote every shape reads "election upcoming".
+// Both assembly maps (constituencies and municipalities) are shaded by the leading party's share of the vote. Before the presidential vote every
+// shape reads "election upcoming".
 function bulgariaConstituencyColor(entry) {
-  if (!bulgariaIsAssembly()) return STATUS_COLORS.UPCOMING;
-  const leader = bulgariaLeader(entry);
-  return leader ? `rgb(${hexToRgb(leader.color || BULGARIA_DEFAULT_COLOR).join(",")})` : NO_RESULT_COLOR;
+  return bulgariaUnitColor(entry);
 }
 
 function bulgariaUnitColor(entry) {
@@ -25659,9 +25919,8 @@ function bulgariaUnitColor(entry) {
   const leader = bulgariaLeader(entry);
   if (!leader) return NO_RESULT_COLOR;
   const base = hexToRgb(leader.color || BULGARIA_DEFAULT_COLOR);
-  const margin = countyColorMode === "RAW" ? null : bulgariaMargin(entry);
-  if (margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, entry.parties[0].pct / 100);
 }
 
 function bulgariaEntryTooltipHtml(entry, name, { seats = null } = {}) {
@@ -25942,8 +26201,8 @@ function bulgariaPresidentColor(entry, isUnit = false) {
   }
   if (entry.leadingNumber == null) return NO_RESULT_COLOR;
   const base = hexToRgb(bulgariaCandidateColor(entry.leadingNumber));
-  if (countyColorMode === "RAW" || entry.margin == null) return `rgb(${base.join(",")})`;
-  return marginTintCss(base, entry.margin / 100);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  return shareTintCss(base, (entry.candidates || []).find((c) => c.number === entry.leadingNumber)?.pct / 100);
 }
 function bulgariaMapFill(id) {
   return bulgariaIsAssembly() ? bulgariaConstituencyColor(bulgariaResults.constituencies[id]) : bulgariaPresidentColor(bulgariaPresidentEntry(id));
@@ -26612,7 +26871,7 @@ function israelDistrictColor(shapeId) {
   if (countyColorMode === "RAW") return hex;
   const votes = Object.values(standings.votes).sort((a, b) => b - a);
   if (!standings.total || votes.length < 2) return hex;
-  return marginTintCss(hexToRgb(hex), (votes[0] - votes[1]) / standings.total);
+  return shareTintCss(hexToRgb(hex), votes[0] / standings.total);
 }
 
 // Judea and Samaria (the West Bank) is a district of Israel's statistics bureau whose Israeli residents vote in the Knesset election, but it is internationally disputed territory: said wherever it is named.
@@ -27265,11 +27524,11 @@ function nzElectorateColor(name) {
   if (!p?.color) return NO_RESULT_COLOR;
   if (countyColorMode === "RAW") return `rgb(${hexToRgb(p.color).join(",")})`;      // Flat: the leader's own colour, whatever the margin
   const votes=e.candidates.map(c=>c.votes || 0).sort((a,b)=>b-a);
-  if (e.called && e.winner) {                                            // a called electorate is its winner's own colour, solid; a lead is only a tint
+  if (e.called && e.winner) {                                            // a called electorate takes its winner's colour
     const winnerParty=nzResults.partyVote.parties.find(q=>q.name===e.winner.party);
-    return winnerParty?.color ? marginTintCss(hexToRgb(winnerParty.color),1) : NO_RESULT_COLOR;
+    return winnerParty?.color ? shareTintCss(hexToRgb(winnerParty.color), e.totalVotes ? votes[0] / e.totalVotes : 0) : NO_RESULT_COLOR;
   }
-  return marginTintCss(hexToRgb(p.color),e.totalVotes?(votes[0]-(votes[1] || 0))/e.totalVotes:0);
+  return shareTintCss(hexToRgb(p.color), e.totalVotes ? votes[0] / e.totalVotes : 0);
 }
 
 function nzWinnerBadgeHtml(c) {
@@ -28803,14 +29062,14 @@ function renderChamberBalanceBar(config) {
     const baseline = config.lastRevision == null;
     const stamp = `${callCounts.revision}|${callCounts.calledDem}|${callCounts.calledRep}|${callCounts.calledOther}`;
     if (!baseline && stamp === config.lastRevision) return;                  // an unchanged update draws nothing and moves nothing
-    const view = motion.segmentsFor(balance, callCounts, PARTY_COLORS);
+    const view = motion.segmentsFor(balance, callCounts, US_NIGHT_PALETTE);
     if (!view.valid) {
       console.warn("chamber seat totals do not reconcile; keeping the last good bar", config.officeType, view);
       return;
     }
     config.barEl.classList.remove("hidden");
     try {
-      motion.drawChamberBar({ segmentsEl: config.segmentsEl, totalDemEl: config.totalDemEl, totalRepEl: config.totalRepEl }, view, balance, PARTY_COLORS, baseline);
+      motion.drawChamberBar({ segmentsEl: config.segmentsEl, totalDemEl: config.totalDemEl, totalRepEl: config.totalRepEl }, view, balance, US_NIGHT_PALETTE, baseline);
     } catch (err) {                                                          // a presentation failure must still show the result
       console.warn("chamber bar motion failed; drawing plainly", err);
       motion.settle(config.barEl);
@@ -28976,7 +29235,7 @@ const DC_INSET_SIZE = 46;
 // Not drawn on the House, Senate and House (Special) national maps; every other national map has it.
 const DC_INSET_HIDDEN_ON = new Set(["HOUSE", "SENATE", "HOUSE_SPECIAL", "PRES_GENERAL"]);       // (the electoral-vote map gives the District a box in its column)
 function syncDcInset() {
-  if (DC_INSET_HIDDEN_ON.has(currentNationalOfficeType)) {
+  if (DC_INSET_HIDDEN_ON.has(currentNationalOfficeType) || (currentNationalOfficeType === "GOVERNOR" && usElectionYear === 2026)) {
     nationalLayer.select("g.dc-inset").style("display", "none");
     return;
   }
@@ -29012,6 +29271,7 @@ function syncDcInset() {
   g.select("line").attr("x1", cx).attr("y1", cy).attr("x2", ix - half).attr("y2", iy);
   g.select("rect").attr("x", ix - half).attr("y", iy - half).attr("width", DC_INSET_SIZE).attr("height", DC_INSET_SIZE);
   const clone = g.select("path.dc-inset-path").node();
+  clone.classList.toggle("no-data", orig.classList.contains("no-data"));          // the box points and hovers as the District does
   const k = (DC_INSET_SIZE - 12) / Math.max(box.width, box.height);
   const transform = `translate(${ix},${iy}) scale(${k}) translate(${-cx},${-cy})`;
   if (clone.getAttribute("transform") !== transform) clone.setAttribute("transform", transform);
@@ -29395,6 +29655,7 @@ function renderNational() {
     // so NO_DATA there is a real, meaningful answer — those states stay
     // non-drillable, same as Senate/Governor's own NO_DATA gating.
     .classed("no-data", (d) => {
+      if (currentNationalOfficeType === "LOCAL_ELECTIONS") return !hasLocalElection(d.properties);       // nothing to open: no pointer, no hover lift
       if (currentNationalOfficeType === "VOTER_REGISTRATION") return !d.properties.has_voter_registration_data;
       if (currentNationalOfficeType === "EARLY_VOTE") return !d.properties.has_early_vote_data;
       if (currentNationalOfficeType === "DEMOGRAPHIC_MAP") return !d.properties.has_demographic_data;
@@ -29415,6 +29676,10 @@ function renderNational() {
     })
     .on("click", (event, d) => {
       if (isPresidentialMap()) return;                                  // the presidential maps are only maps
+      if (currentNationalOfficeType === "LOCAL_ELECTIONS") {
+        if (hasLocalElection(d.properties)) zoomIntoState(d.properties.fips, d.properties.name);
+        return;
+      }
       if (currentNationalOfficeType === "STATE_LEGISLATIVE") {
         slegNationalClick(d.properties);
         return;
@@ -29473,8 +29738,286 @@ function renderNational() {
   syncDcInset();
   syncTerritoryInsets();
   syncElectoralMap(projection, path, width, height, natPad, natPadTop);
+  syncLocalPins(projection);
   syncUsPresidentSidebar();
   requestAnimationFrame(positionUsNationalLegend);
+}
+
+// ---------- pins for the cities with a local election (the 2026 Local Elections map) ----------
+// A city is too small to shade on a map of the country: a dot marks it, and its name sits in a bubble, coloured like a state by the result, that opens its election. Cities stand close together
+// (Southern California, Dallas, Florida), so the bubbles are laid out on screen: each takes the nearest free place around its dot, off every other bubble, dot and panel over the map, and a line
+// leads back to the city. Only the bubble takes clicks. A city the server does not hold yet gets no pin.
+let localPlaceStatuses = null;
+let localPlaceStatusRequest = null;
+let localPlaceStatusYear = 2026;
+let localPlaceStatusRetry = 2000;
+let localPinProjection = null;
+let localPinLayoutFrame = 0;
+let localPinLayoutKey = "";
+let localPinSettle = 0;
+
+function syncLocalPins(projection) {
+  localPinProjection = projection;
+  const year = usElectionYear;
+  const wanted = currentNationalOfficeType === "LOCAL_ELECTIONS" && localElectionsYear(year);
+  let layer = nationalLayer.select("g.local-pins");
+  if (!wanted) { layer.remove(); nationalLayer.select("g.local-pin-leaders").remove(); return; }
+  if (localPlaceStatusYear !== year) { localPlaceStatuses = null; localPlaceStatusRequest = null; localPlaceStatusYear = year; }
+  if (!localPlaceStatuses) {
+    if (!localPlaceStatusRequest) {
+      localPlaceStatusRequest = fetch("/api/states/statuses.json?office_type=GOVERNOR")
+        .then((r) => (r.ok ? r.json() : Promise.reject(new Error("statuses unavailable"))))
+        .then((data) => {
+          if (localPlaceStatusYear !== year) return;          // another year's map has been asked for meanwhile
+          localPlaceStatuses = data.statuses || {};
+          if (mode === "national" && !showingWorld && !activeCountryMap) syncLocalPins(localPinProjection);
+        })
+        .catch(() => {                                  // asked again while the map is still open, further apart each time
+          setTimeout(() => {
+            localPlaceStatusRequest = null;
+            if (mode === "national" && !showingWorld && !activeCountryMap) syncLocalPins(localPinProjection);
+          }, localPlaceStatusRetry);
+          localPlaceStatusRetry = Math.min(localPlaceStatusRetry * 2, 60000);
+        });
+    }
+    return;
+  }
+  let leaders = nationalLayer.select("g.local-pin-leaders");
+  if (leaders.empty()) leaders = nationalLayer.append("g").attr("class", "local-pin-leaders");
+  if (layer.empty()) layer = nationalLayer.append("g").attr("class", "local-pins");
+  leaders.style("display", null).raise();                  // every line and dot lies under every bubble
+  layer.style("display", null).raise();
+  const places = Object.entries(LOCAL_PLACES)
+    .filter(([fips, place]) => localPlaceHeldIn(place, year) && localPlaceStatuses[fips] && hasLocalElection(localPlaceStatuses[fips]))
+    // This map has no key, so a blue pin would read as a Democratic win: a city with a primary still to come (partisan or not) is the upcoming orange.
+    .map(([fips, place]) => ({ ...place, fips, properties: { ...localPlaceStatuses[fips], has_pending_primary: false }, point: projection([place.lon, place.lat]) }))
+    .filter((place) => place.point);
+  const marks = leaders.selectAll("g.local-pin-mark").data(places, (d) => d.fips);
+  marks.exit().remove();
+  const newMarks = marks.enter().append("g").attr("class", "local-pin-mark");
+  newMarks.append("line").attr("class", "local-pin-stem");
+  newMarks.append("circle").attr("class", "local-pin-dot").attr("r", 4.5);
+  const pins = layer.selectAll("g.local-pin").data(places, (d) => d.fips);
+  pins.exit().remove();
+  const entered = pins.enter().append("g").attr("class", "local-pin").attr("role", "button").attr("tabindex", 0).attr("aria-label", (d) => `${d.name}: open the Mayor's election`);
+  entered.style("visibility", "hidden");                    // until it has a place of its own
+  newMarks.style("visibility", "hidden");
+  entered.append("rect").attr("class", "local-pin-bubble");
+  entered.append("text").attr("class", "local-pin-name").attr("text-anchor", "middle").attr("dy", "0.35em").text((d) => d.name);
+  const all = entered.merge(pins);
+  const height = window.matchMedia("(pointer: coarse)").matches ? 28 : 22;        // a finger needs more than a mouse
+  all.each(function (d) {
+    const pin = d3.select(this);
+    d.height = height;
+    // A winner with no settled party is grey, like any independent: purple is for the named major independents alone.
+    d.colour = d.properties.election_result?.called_party === "OTHER" ? PARTY_PALETTE.colors.IND : statusColor(d);
+    pin.select("rect").attr("height", height).attr("rx", height / 2).attr("ry", height / 2).style("fill", d.colour);
+  });
+  const colourOf = new Map(all.data().map((d) => [d.fips, d.colour]));
+  leaders.selectAll("g.local-pin-mark").select("circle").style("fill", (d) => colourOf.get(d.fips));
+  const open = (d) => {
+    tooltip.style.display = "none";
+    stopCountdownTimer();
+    zoomIntoState(d.fips, d.name);
+  };
+  all.on("click", (event, d) => open(d))
+    .on("keydown", (event, d) => { if (event.key === "Enter" || event.key === " ") { event.preventDefault(); open(d); } })
+    .on("pointerenter", (event, d) => warmNavigationState(d.fips))
+    .on("mousemove", (event, d) => {
+      tooltip.style.display = "block";
+      tooltip.style.left = `${event.pageX + 12}px`;
+      tooltip.style.top = `${event.pageY + 12}px`;
+      tooltip.innerHTML = nationalTooltipHtml(d.properties);
+    })
+    .on("mouseleave", () => { tooltip.style.display = "none"; });
+  localPinLayoutKey = "";
+  updateLocalPins(d3.zoomTransform(svg.node()));
+}
+
+// The pins keep their size on screen however far the map is zoomed. A change of zoom lays them out again while it is still moving (bubbles placed for one zoom would sit on each other at the next),
+// keeping each where it was for as long as that place is clear, and once more from scratch when the map comes to rest.
+function updateLocalPins(transform) {
+  const at = (d) => `translate(${d.point[0]},${d.point[1]}) scale(${1 / transform.k})`;
+  const pins = nationalLayer.selectAll("g.local-pin");
+  if (pins.empty()) return;
+  pins.attr("transform", at);
+  nationalLayer.selectAll("g.local-pin-mark").attr("transform", at);
+  const key = transform.k.toFixed(3);
+  if (key === localPinLayoutKey) return;
+  clearTimeout(localPinSettle);
+  const fresh = () => { localPinLayoutKey = d3.zoomTransform(svg.node()).k.toFixed(3); layoutLocalPins(); };
+  if (localPinLayoutKey) {
+    layoutLocalPins({ keep: true });
+    localPinSettle = setTimeout(fresh, 150);
+    return;
+  }
+  // First time: two frames on, when the map's key and panels stand where they will.
+  cancelAnimationFrame(localPinLayoutFrame);
+  localPinLayoutFrame = requestAnimationFrame(() => { localPinLayoutFrame = requestAnimationFrame(fresh); });
+}
+
+document.fonts?.ready.then(() => { if (localPinProjection) layoutLocalPins(); });          // the names are measured again in their own font
+
+const LOCAL_PIN_ANGLES = [-135, 180, -90, 135, 0, 90, -45, 45, -160, 160, -112, 112, -68, 68, -22, 22].map((a) => (a * Math.PI) / 180);
+const LOCAL_PIN_REACH = [9, 20, 34, 50, 70, 94, 122, 154, 190, 230, 275, 325, 380];
+const LOCAL_PIN_DOT_GAP = 12;                              // dot centres stay at least this far apart on screen
+
+// Cities a few miles apart (round Los Angeles, round Dallas) would stack their dots: each is nudged just far enough to be seen on its own.
+function spreadDots(points, gap) {
+  const dots = points.map((p) => ({ x: p.x, y: p.y }));
+  for (let round = 0; round < 200; round++) {
+    let moved = false;
+    for (let i = 0; i < dots.length; i++) {
+      for (let j = i + 1; j < dots.length; j++) {
+        const dx = dots[j].x - dots[i].x;
+        const dy = dots[j].y - dots[i].y;
+        const d = Math.hypot(dx, dy);
+        if (d >= gap - 0.2) continue;
+        const push = (gap - d) / 2;
+        const ux = d ? dx / d : Math.cos(j * 2.4);
+        const uy = d ? dy / d : Math.sin(j * 2.4);
+        dots[i].x -= ux * push; dots[i].y -= uy * push;
+        dots[j].x += ux * push; dots[j].y += uy * push;
+        moved = true;
+      }
+    }
+    if (!moved) break;
+  }
+  return dots;
+}
+
+function segmentMeetsBox(line, box) {
+  const dx = line.x1 - line.x0;
+  const dy = line.y1 - line.y0;
+  let from = 0;
+  let to = 1;
+  for (const [p, q] of [[-dx, line.x0 - box.x0], [dx, box.x1 - line.x0], [-dy, line.y0 - box.y0], [dy, box.y1 - line.y0]]) {
+    if (p === 0) { if (q < 0) return false; continue; }
+    if (p < 0) from = Math.max(from, q / p); else to = Math.min(to, q / p);
+    if (from > to) return false;
+  }
+  return true;
+}
+
+// Every bubble gets a place of its own: off all other bubbles, every dot (its own too), the District's box and the panels over the map, with a leader line that
+// runs under no other bubble where any place allows that.
+function layoutLocalPins({ keep = false } = {}) {
+  const items = [];
+  nationalLayer.selectAll("g.local-pin").each(function (d) {
+    const m = this.getScreenCTM();
+    if (!m) return;
+    d.width = Math.ceil(this.querySelector("text").getComputedTextLength()) + 18;
+    this.querySelector("rect").setAttribute("width", d.width);
+    items.push({ d, node: this, x: m.e, y: m.f, s: m.a || 1 });
+  });
+  if (!items.length) return;
+  const area = svg.node().getBoundingClientRect();
+  if (!area.width) return;
+  const seen = new Map();
+  const onMap = (x, y) => {
+    if (x < area.left + 1 || x > area.right - 1 || y < area.top + 1 || y > area.bottom - 1) return false;
+    const key = `${Math.round(x / 3)},${Math.round(y / 3)}`;
+    if (!seen.has(key)) {
+      const under = document.elementFromPoint(x, y);                      // nothing that stands over the map: the key, the buttons, a panel
+      seen.set(key, !under || svg.node().contains(under));
+    }
+    return seen.get(key);
+  };
+  const hits = (a, b, gap) => a.x0 < b.x1 + gap && b.x0 < a.x1 + gap && a.y0 < b.y1 + gap && b.y0 < a.y1 + gap;
+  const turn = (ax, ay, bx, by, cx, cy) => Math.sign((bx - ax) * (cy - ay) - (by - ay) * (cx - ax));
+  const crosses = (p, q) => turn(p.x0, p.y0, p.x1, p.y1, q.x0, q.y0) !== turn(p.x0, p.y0, p.x1, p.y1, q.x1, q.y1)
+    && turn(q.x0, q.y0, q.x1, q.y1, p.x0, p.y0) !== turn(q.x0, q.y0, q.x1, q.y1, p.x1, p.y1);
+  const scale = items[0].s;
+  const dots = spreadDots(items, LOCAL_PIN_DOT_GAP * scale);
+  const dotBoxes = dots.map((p) => ({ x0: p.x - 5.5 * scale, x1: p.x + 5.5 * scale, y0: p.y - 5.5 * scale, y1: p.y + 5.5 * scale }));
+  const fixed = [];                                                        // drawn in the map itself, so elementFromPoint does not count it
+  nationalLayer.selectAll("g.dc-inset").each(function () {
+    const r = this.querySelector("rect")?.getBoundingClientRect();
+    if (r && r.width) fixed.push({ x0: r.left, x1: r.right, y0: r.top, y1: r.bottom });
+  });
+  const placed = items.map(() => null);
+  const judge = (i, cx, cy, reach) => {
+    const { d, s } = items[i];
+    const p = dots[i];
+    const box = { x0: p.x + (cx - d.width / 2) * s, x1: p.x + (cx + d.width / 2) * s, y0: p.y + (cy - d.height / 2) * s, y1: p.y + (cy + d.height / 2) * s };
+    if (fixed.some((other) => hits(box, other, 2 * s)) || dotBoxes.some((dot) => hits(box, dot, 0))) return null;
+    if (placed.some((other, j) => other && j !== i && hits(box, other.box, 3 * s))) return null;
+    const midX = (box.x0 + box.x1) / 2;
+    const midY = (box.y0 + box.y1) / 2;
+    if (![box.x0, midX, box.x1].every((px) => onMap(px, box.y0) && onMap(px, midY) && onMap(px, box.y1))) return null;
+    const ex = Math.max(cx - d.width / 2, Math.min(0, cx + d.width / 2));          // the bubble's nearest point to the dot
+    const ey = Math.max(cy - d.height / 2, Math.min(0, cy + d.height / 2));
+    const line = { x0: p.x, y0: p.y, x1: p.x + ex * s, y1: p.y + ey * s };
+    let flaw = 0;
+    placed.forEach((other, j) => {
+      if (!other || j === i) return;
+      if (segmentMeetsBox(line, other.box)) flaw += 400;
+      if (segmentMeetsBox(other.line, box)) flaw += 400;
+      if (crosses(line, other.line)) flaw += 60;
+    });
+    dotBoxes.forEach((dot, j) => { if (j !== i && segmentMeetsBox(line, dot)) flaw += 30; });
+    return { cost: reach + flaw, flaw, reach, cx, cy, ex, ey, box, line };
+  };
+  const search = (i) => {
+    const { d, s } = items[i];
+    let best = null;
+    const take = (spot) => { if (spot && (!best || spot.cost < best.cost)) best = spot; };
+    for (const reach of LOCAL_PIN_REACH) {
+      if (best && reach >= best.cost) break;                               // nothing further out can cost less
+      for (const angle of LOCAL_PIN_ANGLES) {
+        const cos = Math.cos(angle);
+        const sin = Math.sin(angle);
+        // The bubble's near corner (or side) stands `reach` from the dot, so it never lies on it.
+        take(judge(i, reach * cos + (Math.abs(cos) < 0.25 ? 0 : Math.sign(cos) * (d.width / 2)), reach * sin + (Math.abs(sin) < 0.25 ? 0 : Math.sign(sin) * (d.height / 2)), reach));
+      }
+    }
+    if (best) return best;
+    for (let y = area.top + (d.height / 2) * s; y < area.bottom; y += 8 * s) {          // a crowded small screen: any clear place, the nearest first
+      for (let x = area.left + (d.width / 2) * s; x < area.right; x += 12 * s) {
+        const cx = (x - dots[i].x) / s;
+        const cy = (y - dots[i].y) / s;
+        if (best && Math.hypot(cx, cy) >= best.cost) continue;
+        take(judge(i, cx, cy, Math.hypot(cx, cy)));
+      }
+    }
+    return best;
+  };
+  // The most crowded first: the ones with room to spare can take what is left.
+  const crowd = (i) => items.reduce((n, o) => n + (o !== i && Math.hypot(o.x - i.x, o.y - i.y) < 120 * i.s ? 1 : 0), 0);
+  const order = items.map((item, i) => ({ i, crowd: crowd(item), y: item.y })).sort((a, b) => b.crowd - a.crowd || a.y - b.y).map((entry) => entry.i);
+  if (keep) {                                                              // still zooming: whoever has a clear place stays in it
+    order.forEach((i) => {
+      const at = items[i].d.at;
+      const spot = at && judge(i, at.cx, at.cy, at.reach);
+      if (spot && !spot.flaw) placed[i] = spot;
+    });
+  }
+  order.forEach((i) => { if (!placed[i]) placed[i] = search(i); });
+  for (let round = 0; round < 2; round++) {                                // a line under a bubble placed later is looked at again
+    order.forEach((i) => {
+      const now = placed[i] && judge(i, placed[i].cx, placed[i].cy, placed[i].reach);
+      if (!now || !now.flaw) return;
+      placed[i] = null;
+      const better = search(i);
+      placed[i] = better && better.cost < now.cost ? better : now;
+    });
+  }
+  items.forEach((item, i) => {
+    const spot = placed[i];
+    const pin = d3.select(item.node);
+    const mark = nationalLayer.selectAll("g.local-pin-mark").filter((m) => m.fips === item.d.fips);
+    // No free place at all means a dot far outside the view (zoomed past it). Hidden, not removed: it is measured again at the next zoom.
+    pin.style("visibility", spot ? null : "hidden");
+    mark.style("visibility", spot ? null : "hidden");
+    if (!spot) return;
+    const ox = (dots[i].x - item.x) / item.s;
+    const oy = (dots[i].y - item.y) / item.s;
+    item.d.at = { cx: spot.cx, cy: spot.cy, reach: spot.reach };
+    pin.select("rect").attr("x", ox + spot.cx - item.d.width / 2).attr("y", oy + spot.cy - item.d.height / 2);
+    pin.select("text").attr("x", ox + spot.cx).attr("y", oy + spot.cy);
+    mark.select("circle").attr("cx", ox).attr("cy", oy);
+    mark.select("line").attr("x1", ox).attr("y1", oy).attr("x2", ox + spot.ex).attr("y2", oy + spot.ey);
+  });
 }
 
 // ---------- state (county) view ----------
@@ -29547,17 +30090,22 @@ function countyColor(feature) {
   if (usesPerCandidateShading() && candidateColorMap[props.leading_candidate]) {
     base = hexToRgb(candidateColorMap[props.leading_candidate]);
   } else {
-    base = PARTY_RGB[(props.leading_party || "").toUpperCase()] || DEFAULT_PARTY_RGB;
+    base = partyRgbFor(props.leading_party, props.leading_candidate);
   }
 
   // "Raw" mode: solid color for whoever led the county, no margin gradient —
   // same flat-fill path already used when there's no sourced margin at all
   // (e.g. only one candidate has a certified vote_pct), just applied by choice
   // rather than by data gap.
-  if (countyColorMode === "RAW" || props.margin == null) {
-    return `rgb(${base.join(",")})`;
-  }
-  return marginTintCss(base, props.margin);
+  if (countyColorMode === "RAW") return `rgb(${base.join(",")})`;
+  if (activeMarginScenario) return props.margin == null ? `rgb(${base.join(",")})` : marginTintCss(base, props.margin);
+  return shareTintCss(base, countyLeadShare(props));
+}
+
+// The leader's share of the vote in a county (town, precinct, district) feature, or null where no single share describes it (several seats filled at once).
+function countyLeadShare(props) {
+  if (props.margin == null && (props.candidates?.length || 0) > 1) return null;
+  return props.leading_vote_pct ?? props.candidates?.[0]?.vote_pct ?? null;
 }
 
 // showResult: winner/advanced are race-wide outcomes, so they're only shown
@@ -29609,7 +30157,7 @@ function candidateBadges(c, { showResult = true, blanketPrimary = false } = {}) 
     } else if (c.rcv_eliminated) {
       badges.push('<span class="badge badge-eliminated">ELIMINATED</span>');
     } else if (c.advanced) {
-      const label = c.rcv_advance ? "ADVANCES TO RCV" : blanketPrimary ? "ADVANCES TO GENERAL" : "ADVANCES";
+      const label = c.rcv_advance ? "ADVANCES TO RCV" : mode === "state" && nonpartisanCity(currentStateFips) ? "ADVANCES TO RUNOFF" : blanketPrimary ? "ADVANCES TO GENERAL" : "ADVANCES";
       badges.push(`<span class="badge badge-advanced">${label}</span>`);
     } else if (c.projected_runoff) {
       // This app's own real-arithmetic projection that this candidate is
@@ -29630,7 +30178,7 @@ function candidateBadges(c, { showResult = true, blanketPrimary = false } = {}) 
       //
       // A majority-runoff state's guaranteed top two "ADVANCES TO RUNOFF"; in a blanket primary a candidate whose own spot is safe "ADVANCES TO GENERAL". No "Projected" wording is shown anywhere
       // (owner's request).
-      const label = blanketPrimary ? "ADVANCES TO GENERAL" : "ADVANCES TO RUNOFF";
+      const label = blanketPrimary && !(mode === "state" && nonpartisanCity(currentStateFips)) ? "ADVANCES TO GENERAL" : "ADVANCES TO RUNOFF";
       badges.push(`<span class="badge badge-advanced">${label}</span>`);
     }
   }
@@ -29677,16 +30225,16 @@ function voteInHtml(frac) {
   if (frac == null) return "";
   const pct = Math.min(100, Math.max(0, frac * 100));
   const text = pct >= 100 ? "100" : (Math.floor(pct * 10) / 10).toFixed(1);       // 3 significant figures, to the tenth; never rounded up to 100 before it is
-  return `<div class="reporting">${text}% Expected Vote In</div>${pct >= 100 ? '<div class="expected-votes-left">0 Votes Estimated Remaining</div>' : ""}`;
+  return `<div class="reporting">${text}% Expected Vote In</div>${pct >= 100 ? '<div class="expected-votes-left">0 Votes Left</div>' : ""}`;
 }
 
-// The one count-progress block every election uses, the U.S. included: the green bar, "X% Expected Vote In", and under it "N Votes Estimated Remaining" (only when the figure is known).
+// The one count-progress block every election uses, the U.S. included: the green bar, "X% Expected Vote In", and under it "N Votes Left" (only when the figure is known).
 function expectedVoteInHtml(frac, remaining) {
   if (frac == null) return "";
   const pct = Math.min(100, Math.max(0, frac * 100));
   const text = pct >= 100 ? "100" : (Math.floor(pct * 10) / 10).toFixed(1);       // 3 significant figures, to the tenth; never rounded up to 100 before it is
   const left = remaining == null && pct >= 100 ? 0 : remaining;
-  const leftLine = left == null ? "" : `<div class="expected-votes-left">${Math.max(0, Math.round(left)).toLocaleString("en-US")} Votes Estimated Remaining</div>`;
+  const leftLine = left == null ? "" : `<div class="expected-votes-left">${Math.max(0, Math.round(left)).toLocaleString("en-US")} Votes Left</div>`;
   return `${reportingBarHtml(frac)}<div class="reporting">${text}% Expected Vote In</div>${leftLine}`;
 }
 
@@ -29711,7 +30259,7 @@ function countyTooltipHtml(props) {
   // photo-first tiering, which is for contexts with no vote data at all.
   const shown = all
     .slice()
-    .sort((a, b) => (b.vote_pct ?? -1) - (a.vote_pct ?? -1))
+    .sort((a, b) => otherVotesLast(a, b) || (b.vote_pct ?? -1) - (a.vote_pct ?? -1))
     .slice(0, 3);
   const showParty = shouldShowPartyLabel(selectedRaceIsBlanketPrimary);
   const rows = shown
@@ -29722,8 +30270,9 @@ function countyTooltipHtml(props) {
       return `<div class="tooltip-candidate">${photo}${c.name}${partyLabel}${badges}: ${formatVoteLine(c)}</div>`;
     })
     .join("");
-  const moreLine = all.length > 3
-    ? `<div class="tooltip-more">+${all.length - 3} more candidate(s)</div>`
+  const peopleCount = all.filter((c) => !c.other).length;
+  const moreLine = peopleCount > 3
+    ? `<div class="tooltip-more">+${peopleCount - 3} more candidate(s)</div>`
     : "";
   const marginLine = props.margin != null
     ? `<div class="tooltip-margin">Margin: ${(props.margin * 100).toFixed(2)} pts</div>`
@@ -30189,6 +30738,13 @@ const CITY_LABEL_OFFSETS = [
   { dx: 0, dy: -19, anchor: "middle" },
   { dx: 0, dy: 32, anchor: "middle" },
 ];
+// Tried after those for a pin that must stay on the map: the four corners.
+const CITY_LABEL_CORNERS = [
+  { dx: 6, dy: -6, anchor: "start" },
+  { dx: 6, dy: 15, anchor: "start" },
+  { dx: -6, dy: -6, anchor: "end" },
+  { dx: -6, dy: 15, anchor: "end" },
+];
 
 // This marker's fixed on-screen dot footprint -- independent of which
 // label offset ends up chosen, since the dot itself never moves. Kept
@@ -30277,17 +30833,20 @@ function updateCityMarkers(transform) {
   // rectangles (see cityDotBox/cityTextBox above for why the two are never
   // compared against each other in the same way -- dot-vs-dot proximity is
   // never itself a collision, only something covering readable text is).
-  const placedDotBoxes = [];
+  // A pin that must always show (`always`: Serbia's) has its dot in place before any name is, so no name lands on it.
+  const kept = new Map(candidates.filter((d) => d.always).map((d) => [d, cityDotBox(d, transform)]));
+  const placedDotBoxes = [...kept.values()];
   const placedTextBoxes = [];
   const shownFips = new Set();
   const chosenOffset = {};
+  const unnamed = new Set();
   candidates.forEach((d) => {
     const dotBox = cityDotBox(d, transform);
-    for (const offset of CITY_LABEL_OFFSETS) {
+    for (const offset of d.always ? CITY_LABEL_OFFSETS.concat(CITY_LABEL_CORNERS) : CITY_LABEL_OFFSETS) {
       const textBox = cityTextBox(d, transform, offset);
       const textCollides =
-        placedTextBoxes.some((b) => boxesOverlap(b, textBox)) || placedDotBoxes.some((b) => boxesOverlap(b, textBox));
-      const dotCollidesWithText = placedTextBoxes.some((b) => boxesOverlap(b, dotBox));
+        placedTextBoxes.some((b) => boxesOverlap(b, textBox)) || placedDotBoxes.some((b) => b !== kept.get(d) && boxesOverlap(b, textBox));
+      const dotCollidesWithText = !d.always && placedTextBoxes.some((b) => boxesOverlap(b, dotBox));
       if (!textCollides && !dotCollidesWithText) {
         placedDotBoxes.push(dotBox);
         placedTextBoxes.push(textBox);
@@ -30295,6 +30854,10 @@ function updateCityMarkers(transform) {
         chosenOffset[d.fips] = offset;
         break;
       }
+    }
+    if (d.always && !shownFips.has(d.fips)) {          // no room for its name at this size: the pin stays
+      shownFips.add(d.fips);
+      unnamed.add(d.fips);
     }
   });
 
@@ -30305,7 +30868,7 @@ function updateCityMarkers(transform) {
       .style("display", shownFips.has(d.fips) ? null : "none")
       .select(".city-marker-scale")
       .attr("transform", `scale(${invScale})`);
-    sel.select(".city-label").attr("x", offset.dx).attr("y", offset.dy).attr("text-anchor", offset.anchor);
+    sel.select(".city-label").attr("x", offset.dx).attr("y", offset.dy).attr("text-anchor", offset.anchor).style("display", unnamed.has(d.fips) ? "none" : null);
   });
 }
 
@@ -30370,6 +30933,7 @@ function renderCounties(geojson, fips = currentStateFips) {
   const { projection, path } = mapProjectionLayout(`counties:${fips}:${subdivisionKind(fips) ? subdivisionKind(fips).toLowerCase() : 'county'}`, geojson.features, `${width}:${height}:${pad}`,
     () => subdivisionProjection(`state:${fips}`, geojson, width, height, pad));
   showCountyGeography();
+  drawStateLakes(projection, fips);
 
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
 
@@ -30466,6 +31030,7 @@ function loadCounties(fips, raceId, render = true, readyToPaint = null) {
     if (!render || generation !== stateViewGeneration || isHouseType(currentNationalOfficeType) || sleg.active
         || seq !== countyPaintRequestSeq || mode !== "state" || currentStateFips !== fips || selectedRaceId !== (raceId || null) || subdivision !== subdivisionKind(fips)) return geojson;
     if (usesPerCandidateShading()) extendCandidateColorMapFromCounties(geojson);
+    dissolveSubdivisions(fips, municipal);
     renderCounties(geojson, fips);
     countyLayer.attr('data-result-race', raceId || '').attr('data-subdivision', municipal ? 'municipal' : 'county');
     if (!municipal) warmMunicipalElection(fips, raceId || null);
@@ -30674,6 +31239,7 @@ function renderVoterRegistrationCounties(geojson, mode = voterRegistrationMode, 
   const projection = fitStateProjection(geojson, [[pad, pad], [width - pad, height - pad]]);
   const path = d3.geoPath(projection);
   const colorFor = voterRegistrationScale(geojson, mode);
+  drawStateLakes(projection, fips);
 
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
 
@@ -31094,6 +31660,7 @@ function renderEarlyVoteCounties(geojson, mode = earlyVoteMode, fips = currentSt
   earlyVoteGreenShare = buildEarlyVoteGreenShare(geojson.features || []);
   const colorFor = earlyVoteColor;
   showCountyGeography();
+  drawStateLakes(projection, fips);
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
 
   const showTooltip = (event, d) => {
@@ -31573,6 +32140,7 @@ function renderDemographicCounties(geojson, category = demographicCategory, subc
   const projection = fitStateProjection(geojson, [[pad, pad], [width - pad, height - pad]]);
   const path = d3.geoPath(projection);
   const colorFor = demographicScale(geojson, category, subcategory);
+  drawStateLakes(projection, fips);
 
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
 
@@ -31984,7 +32552,24 @@ function parliamentVoteLineHtml(votes, pct) {
 
 // Sum one ballot type across its reporting units. A complete valid-vote
 // denominator includes votes for parties outside the displayed seat winners.
-function parliamentaryVoteTotals(units, { rowsKey = "parties", partyKey = "code", votesKey = "votes", totalKey = "totalValidVotes" } = {}) {
+// The row a list carries for the votes it gives nobody else's name to (small parties, other candidates, blank votes where they are part of the official total), so that its shares add
+// to 100 and nothing is missing from it (app/services/vote_shares.py). `votes` is the official count; nothing is drawn when it is unknown or zero. It is never a leader: see "other-votes".
+function otherVotesRowHtml(votes, total, { label = "Others", parliamentary = true } = {}) {
+  if (!(votes > 0) || !(total >= votes)) return "";
+  const photoHtml = `<img class="candidate-photo" src="${NO_PHOTO_AVATAR_URL}" alt="" loading="lazy" style="background: #8a8f98;">`;
+  const pct = 100 * votes / total;
+  if (!parliamentary) return `<div class="candidate-row other-votes"><span>${photoHtml}${label}</span><span>${pct.toFixed(2)}% — ${votes.toLocaleString()}</span></div>`;
+  return parliamentPartyRowHtml({ color: "#8a8f98", photoHtml, label, votes, pct, rowClass: " other-votes" });
+}
+
+// The same, for a national results file that says how many valid party-list votes there were.
+function otherPartyListRowHtml(results) {
+  const listed = results.parties.reduce((sum, party) => sum + (party.partyListVotes || 0), 0);
+  return otherVotesRowHtml(results.partyListValidVotes - listed, results.partyListValidVotes);
+}
+
+// `listsOnly`: the shares are of the votes for the parties shown (their source's own total also holds blank or independents' votes that have no row).
+function parliamentaryVoteTotals(units, { rowsKey = "parties", partyKey = "code", votesKey = "votes", totalKey = "totalValidVotes", listsOnly = false } = {}) {
   const byParty = new Map();
   let totalVotes = 0;
   let completeTotal = units.length > 0;
@@ -32001,9 +32586,14 @@ function parliamentaryVoteTotals(units, { rowsKey = "parties", partyKey = "code"
     }
   }
   const knownVotes = [...byParty.values()].reduce((sum, party) => sum + (party.votes || 0), 0);
-  for (const party of byParty.values()) {
-    party.votePct = completeTotal && totalVotes > 0 && knownVotes <= totalVotes && party.votes != null ? 100 * party.votes / totalVotes : null;
-  }
+  const parties = [...byParty.values()];
+  const base = listsOnly ? knownVotes : totalVotes;
+  const usable = (listsOnly || completeTotal) && base > 0 && knownVotes <= base;
+  // Every share of one list is rounded together (the last entry stands for the votes with no row), so they add to exactly 100.
+  const together = usable && parties.every((party) => party.votes != null) ? voteShares([...parties.map((party) => party.votes), base - knownVotes]) : null;
+  parties.forEach((party, i) => {
+    party.votePct = !usable || party.votes == null ? null : together ? together[i] : 100 * party.votes / base;
+  });
   return byParty;
 }
 // "N seat(s)", and the change since the last election as an arrow: a party that held no seats then gains all of them (so a new party's seats are all gains).
@@ -32024,6 +32614,19 @@ function countryPartyRowHtml({ color, photoHtml, label, badge = "", rightText = 
       ${extra}
     </div>
   `;
+}
+
+// Percentages for a list the browser adds up itself: each entry's part of the votes of ALL of them, rounded so the figures add to exactly 100 (owner, 2026-12-30: never 99.99 or 100.01).
+// The same rule as app/services/vote_shares.py. Pass every row's votes, in the list's order; a list with no votes gives nulls.
+function voteShares(votes, places = 2) {
+  const counts = votes.map((v) => Math.max(0, Math.round(v || 0)));
+  const total = counts.reduce((sum, v) => sum + v, 0);
+  if (!total) return counts.map(() => null);
+  const target = 100 * 10 ** places;
+  const whole = counts.map((v) => Math.floor((v * target) / total));
+  const order = counts.map((v, i) => i).sort((a, b) => ((counts[b] * target) % total) - ((counts[a] * target) % total) || counts[b] - counts[a]);
+  order.slice(0, target - whole.reduce((sum, v) => sum + v, 0)).forEach((i) => { whole[i] += 1; });
+  return whole.map((v) => v / 10 ** places);
 }
 
 // "Leads by N votes", shown at the bottom of the leading candidate's row: the leader's counted votes minus the runner-up's. Nothing for a tie, a single candidate, or missing counts
@@ -32051,7 +32654,7 @@ function rowVoteCount(row) {
 function addLeadMarginsToLists() {
   document.querySelectorAll(".candidate-list-scroll, [id$='candidate-list']").forEach((list) => {
     if (list.querySelector(".lead-margin") || list.closest('[id$="-detail"], .left-results-card')) return;      // a district / constituency card shows no "Leads by" line
-    const rows = Array.from(list.querySelectorAll(".candidate-row")).filter((row) => row.parentElement === list || row.parentElement.classList.contains("candidate-list-scroll"));
+    const rows = Array.from(list.querySelectorAll(".candidate-row:not(.other-votes)")).filter((row) => row.parentElement === list || row.parentElement.classList.contains("candidate-list-scroll"));
     const counted = rows.map((row) => ({ row, votes: rowVoteCount(row) })).filter((r) => r.votes != null);
     if (counted.length < 2 || counted.length !== rows.length) return;
     counted.sort((a, b) => b.votes - a.votes);
@@ -32240,6 +32843,11 @@ function formatVoteLine(c, uncontested = false) {
 // returning it). `secondaryDiff` breaks ties within each photo/no-photo
 // group using whichever real relevance signal this particular view already
 // sorts by (vote share, summed votes, etc.) -- never a new/invented one.
+// The "Other votes" row the server adds for votes with no candidate of their own (app/services/vote_shares.py) stays at the foot of a list.
+function otherVotesLast(a, b) {
+  return (a.other ? 1 : 0) - (b.other ? 1 : 0);
+}
+
 function candidateRelevanceCompare(a, b, secondaryDiff) {
   const photoDiff = (b.photo_url ? 1 : 0) - (a.photo_url ? 1 : 0);
   return photoDiff !== 0 ? photoDiff : secondaryDiff;
@@ -32259,21 +32867,22 @@ function candidateRowsHtml(candidates, { showResult = true, blanketPrimary = fal
   // server knows which (see routes_map._has_pending_sibling_primary; real,
   // confirmed bug this closes, 2026-09-10, Rhode Island's Governor general
   // showing "uncontested" while the Republican primary was still LIVE).
-  const uncontested = uncontestedOverride !== null ? uncontestedOverride : !countyLevel && candidates.length === 1;
+  const people = candidates.filter((c) => !c.other);          // the "Other votes" row is nobody: it cannot lead, follow or make a race contested
+  const uncontested = uncontestedOverride !== null ? uncontestedOverride : !countyLevel && people.length === 1;
   const showParty = shouldShowPartyLabel(blanketPrimary);
   // Live results (showResult) rank purely by real vote share, most votes
   // first — a candidate with a photo but fewer votes must never outrank
   // one with more. The pre-results ballot-preview listing (showResult:
   // false) has no vote data to rank by at all, so it keeps
   // candidateRelevanceCompare's photo-first tiering there.
-  const leadMargin = showResult && !uncontested ? leadMarginHtml(candidates.map((c) => c.votes)) : "";
-  const leaderVotes = leadMargin ? Math.max(...candidates.map((c) => (c.votes != null ? c.votes : -1))) : null;
+  const leadMargin = showResult && !uncontested ? leadMarginHtml(people.map((c) => c.votes)) : "";
+  const leaderVotes = leadMargin ? Math.max(...people.map((c) => (c.votes != null ? c.votes : -1))) : null;
   let leadShown = false;
   const rows = candidates
     .slice()
-    .sort((a, b) => showResult
+    .sort((a, b) => otherVotesLast(a, b) || (showResult
       ? (b.vote_pct ?? -1) - (a.vote_pct ?? -1)
-      : candidateRelevanceCompare(a, b, (b.vote_pct ?? -1) - (a.vote_pct ?? -1)))
+      : candidateRelevanceCompare(a, b, (b.vote_pct ?? -1) - (a.vote_pct ?? -1))))
     .map((c) => {
       const photo = candidatePhotoHtml(c);
       // c.projected_winner (this app's own math-clinch call — see
@@ -32287,9 +32896,9 @@ function candidateRowsHtml(candidates, { showResult = true, blanketPrimary = fal
       const rowStyle = isWinner ? ` style="${candidateRowStyleAttr(c)}"` : "";
       const partyLabel = partyLabelAfterName(c, showParty);
       // The margin line goes inside the leading row (the one with the most counted votes), under its vote bar.
-      const margin = leadMargin && !leadShown && c.votes === leaderVotes ? leadMargin : "";
+      const margin = leadMargin && !leadShown && !c.other && c.votes === leaderVotes ? leadMargin : "";
       if (margin) leadShown = true;
-      return `<div class="candidate-row${rowClass}"${rowStyle} data-lrm-key="${escapeHtmlAttr(`${c.name}|${c.party || ""}`)}"><span>${photo}${c.name}${partyLabel}${candidateBadges(c, { showResult, blanketPrimary })}</span><div class="candidate-row-votes">${formatVoteLine(c, uncontested)}</div>${candidateVoteBarHtml(c)}${margin}</div>`;
+      return `<div class="candidate-row${rowClass}${c.other ? " other-votes" : ""}"${rowStyle} data-lrm-key="${escapeHtmlAttr(`${c.name}|${c.party || ""}`)}"><span>${photo}${c.name}${partyLabel}${candidateBadges(c, { showResult, blanketPrimary })}</span><div class="candidate-row-votes">${formatVoteLine(c, uncontested)}</div>${candidateVoteBarHtml(c)}${margin}</div>`;
     })
     .join("");
   // Beyond the top 3, the rest of a race's roster (a 16-candidate blanket
@@ -32638,7 +33247,7 @@ function updateShadeKey() {
 
   const features = lastCountyFeatures || [];
   const perCandidate = usesPerCandidateShading();
-  const seen = new Set();
+  const seen = new Map();          // leader -> the share bands their counties are painted in
   const groups = [];
   let hasNoResultCounty = false;
 
@@ -32649,13 +33258,18 @@ function updateShadeKey() {
       continue;
     }
     const key = perCandidate ? props.leading_candidate : (props.leading_party || "").toUpperCase();
-    if (!key || seen.has(key)) continue;
-    seen.add(key);
+    if (!key) continue;
+    const share = activeMarginScenario ? null : countyLeadShare(props);
+    const known = seen.get(key);
+    const bands = known || new Set();
+    if (share > 0) bands.add(shareBandIndex(share));
+    if (known) continue;
+    seen.set(key, bands);
     const rgb =
       perCandidate && candidateColorMap[props.leading_candidate]
         ? hexToRgb(candidateColorMap[props.leading_candidate])
-        : PARTY_RGB[(props.leading_party || "").toUpperCase()] || DEFAULT_PARTY_RGB;
-    groups.push({ label: props.leading_candidate || props.leading_party, rgb });
+        : partyRgbFor(props.leading_party, props.leading_candidate);
+    groups.push({ label: props.leading_candidate || props.leading_party, rgb, bands });
   }
 
   if (!groups.length && !hasNoResultCounty) {
@@ -32666,10 +33280,10 @@ function updateShadeKey() {
 
   const groupsHtml = groups
     .map((g) => {
-      const bandRows = MARGIN_LEGEND_BANDS.map(
-        (b) =>
-          `<div class="margin-legend-row"><span class="margin-legend-swatch" style="background:${marginTintCss(g.rgb, b.edge)};"></span>${b.label}</div>`
-      ).join("");
+      const row = (color, label) => `<div class="margin-legend-row"><span class="margin-legend-swatch" style="background:${color};"></span>${label}</div>`;
+      const bandRows = activeMarginScenario
+        ? MARGIN_LEGEND_BANDS.map((b) => row(marginTintCss(g.rgb, b.edge), b.label)).join("")
+        : [...g.bands].sort((a, b) => a - b).map((i) => row(shareBandCss(g.rgb, i), SHARE_BANDS[i].label)).join("");
       return `
         <div class="margin-legend-group">
         <div class="margin-legend-row margin-legend-header-row">
@@ -33070,6 +33684,11 @@ function renderMultiselectSummary() {
     return;
   }
 
+  if (mode === "country" && activeCountryMap === "serbia" && serbiaOffice === "PRESIDENT") {
+    multiselectTotalsEl.innerHTML = serbiaPresidentMultiselectHtml(selected);  // (the candidates' own photos and colours)
+    return;
+  }
+
   // mode !== "country" guards against a stale currentNationalOfficeType
   // left over from a Voter Registration Map visit before Peru was entered
   // (nothing resets that variable specifically on country entry) -- Peru's
@@ -33163,16 +33782,14 @@ function renderMultiselectSummary() {
   // through renderCounties/renderDistrictCounties and share this same
   // has_results/candidates shape.
   const withResults = selected.filter((f) => f.properties.has_results);
-  const totalsByCandidate = new Map(); // name -> { votes, party, photoUrl }
-  let grandTotal = 0;
+  const totalsByCandidate = new Map(); // name -> { votes, party, photoUrl, other }
   for (const f of withResults) {
     for (const c of f.properties.candidates || []) {
       if (c.votes == null) continue;
-      const entry = totalsByCandidate.get(c.name) || { votes: 0, party: c.party, photoUrl: c.photo_url || null };
+      const entry = totalsByCandidate.get(c.name) || { votes: 0, party: c.party, photoUrl: c.photo_url || null, other: !!c.other };
       entry.votes += c.votes;
       if (!entry.photoUrl && c.photo_url) entry.photoUrl = c.photo_url;
       totalsByCandidate.set(c.name, entry);
-      grandTotal += c.votes;
     }
   }
   const missing = selected.length - withResults.length;
@@ -33189,16 +33806,18 @@ function renderMultiselectSummary() {
   // this forces it on rather than trusting a US race-type flag that's
   // meaningless (and possibly just stale from an earlier US visit) here.
   const showParty = mode === "country" || shouldShowPartyLabel(selectedRaceIsBlanketPrimary);
+  const combinedShares = voteShares([...totalsByCandidate.values()].map((entry) => entry.votes));
+  [...totalsByCandidate.values()].forEach((entry, i) => { entry.share = combinedShares[i]; });
   const rows = [...totalsByCandidate.entries()]
     // Same photo-first convention as candidateRelevanceCompare -- inlined
     // here since these entries are [name, {votes, party, photoUrl}] pairs,
     // not candidate objects with a .photo_url property.
     .sort((a, b) => {
       const photoDiff = (b[1].photoUrl ? 1 : 0) - (a[1].photoUrl ? 1 : 0);
-      return photoDiff !== 0 ? photoDiff : b[1].votes - a[1].votes;
+      return otherVotesLast(a[1], b[1]) || (photoDiff !== 0 ? photoDiff : b[1].votes - a[1].votes);
     })
-    .map(([name, { votes, party, photoUrl }]) => {
-      const candidate = { name, party, photo_url: photoUrl, votes, vote_pct: grandTotal ? votes / grandTotal : null };
+    .map(([name, { votes, party, photoUrl, share }]) => {
+      const candidate = { name, party, photo_url: photoUrl, votes, vote_pct: share == null ? null : share / 100 };
       const photo = candidatePhotoHtml(candidate);
       const partyLabel = showParty ? ` (${abbreviateParty(party)})` : "";
       // Same "pct% — votes" convention as every other candidate row in this
@@ -33355,7 +33974,9 @@ function pollUnpolledRowHtml(c) {
 
 function pollBarRowHtml(c) {
   const pct = c.avg_pct * 100;
-  const family = partyColorFamily(c.party).toLowerCase();
+  // dem / rep / lib / grn have their own colours, a polled independent is a major one (purple), no party preference and the rest are grey (style.css .poll-bar-fill.*).
+  const paletteKey = PARTY_PALETTE.key(c.party);
+  const family = (paletteKey === "IND" && (c.party || "").toUpperCase() === "NPP" ? "OTHER" : paletteKey).toLowerCase();
   const partyLabel = abbreviateParty(c.party);
   // In a primary, prefer the same per-candidate shade already used
   // elsewhere on this page (county choropleth, candidate-photo/winner
@@ -33363,7 +33984,8 @@ function pollBarRowHtml(c) {
   // too, not all one flat color. General elections keep the fixed
   // CSS-class color -- just one candidate per party there, nothing to
   // distinguish.
-  const shade = usesPerCandidateShading() ? candidateColorMap[c.name] : null;
+  // A city election keeps each candidate's own colour (PartyPalette.cityHexFor): two Democrats can face each other.
+  const shade = (usElectionYear === 2026 ? PARTY_PALETTE.cityHexFor(currentStateFips, c.name) : null) || (usesPerCandidateShading() ? candidateColorMap[c.name] : null);
   const fillClass = shade ? "poll-bar-fill" : `poll-bar-fill ${family}`;
   const fillStyle = shade ? ` style="width: ${pct.toFixed(2)}%; background: ${shade}"` : ` style="width: ${pct.toFixed(2)}%"`;
   return `
@@ -33660,7 +34282,7 @@ function senateBackgroundHtml() {
   if (currentOfficeType !== "SENATE") return "";
   const info = senateInfoByFips[currentStateFips];
   if (!info) return "";
-  const kind = info.special ? "Special election" : "Regular election";
+  const kind = info.special && usElectionYear <= 2026 ? "Special election" : "Regular election";
   const note = info.background ? ` ${info.background}` : "";
   return `<p class="hint senate-background"><strong>Class ${info.class} &middot; ${kind}.</strong>${note}</p>`;
 }
@@ -33683,6 +34305,12 @@ function liveSnapshotContext(data) {
   return motion.snapshot(ctx, reportingBasisLabel(data), data);
 }
 
+// An officially nonpartisan city says so between its results heading and the list (owner, 2026-12-25). The party beside a name is that person's own, where a source states one.
+function addNonpartisanPill(root) {
+  const heading = nonpartisanCity(currentStateFips) ? root.querySelector("h3") : null;
+  heading?.insertAdjacentHTML("afterend", '<div class="nonpartisan-pill">Officially nonpartisan</div>');
+}
+
 function renderRaceSummary(data) {
   const motion = window.LiveResultMotion;
   const snap = liveSnapshotContext(data);
@@ -33696,6 +34324,7 @@ function renderRaceSummary(data) {
       raceSummaryTarget = scratch;
       try {
         renderRaceSummaryBody(data);
+        addNonpartisanPill(scratch);
       } finally {
         raceSummaryTarget = null;
       }
@@ -33710,14 +34339,15 @@ function renderRaceSummary(data) {
     }
   }
   renderRaceSummaryBody(data);
+  addNonpartisanPill(raceSummaryEl);
   const bg = senateBackgroundHtml();
   if (bg) raceSummaryEl.insertAdjacentHTML("afterbegin", bg);
 }
 
 function renderRaceSummaryBody(data) {
   // A House race (regular or special) is scoped to one congressional district, not the whole state — "Statewide Results" would misdescribe it.
-  const resultsHeading = currentRaceIsHouseType ? "Districtwide Results" : "Statewide Results";
-  const emptyHeading = selectedRaceElectionType === "PRIMARY" ? "Primary Results" : resultsHeading;
+  const resultsHeading = currentRaceIsHouseType ? "Districtwide Results" : LOCAL_PLACES[currentStateFips] ? "Citywide Results" : "Statewide Results";
+  const emptyHeading = selectedRaceElectionType === "PRIMARY" && !nonpartisanCity(currentStateFips) ? "Primary Results" : resultsHeading;
   // 2027 and 2028 (owner, 2026-12-08): a race not yet voted on lists everybody Wikipedia has as declared, under the heading its results will have; no
   // waiting text, and nothing at all while nobody has declared.
   if ((usElectionYear === 2027 || usElectionYear === 2028) && (!data.available || data.no_votes_yet) && !data.polls_closed) {
@@ -33756,7 +34386,7 @@ function renderRaceSummaryBody(data) {
       ${measureHeaderHtml(data) || `<h3>${emptyHeading}</h3>`}
       ${candidateRowsHtml(data.candidates, { showResult: false, uncontested: !!data.uncontested })}
       <div class="reporting">${statusLine}</div>
-      ${expectedVotesLeftHtml(data)}
+      ${data.runoff_vote_estimate ? expectedVoteInHtml(data.pct_reporting, data.expected_votes_left) : expectedVotesLeftHtml(data)}
     `;
     return;
   }
@@ -33999,6 +34629,7 @@ function applyStateOfficeToggleVisibility(races) {
   const available = new Set(races.map((r) => r.office_type));
   document.querySelectorAll("#state-office-toggle button[data-office]").forEach((btn) => {
     btn.classList.toggle("hidden", !available.has(btn.dataset.office));
+    if (btn.dataset.office === "GOVERNOR") btn.textContent = stateOfficeTypeLabel("GOVERNOR", currentStateFips);      // D.C.'s is the Mayor
   });
   // The "Other" trigger itself has no data-office of its own — hide it only
   // when none of the offices behind it has a race in this state.
@@ -34028,7 +34659,7 @@ const STATEWIDE_OFFICE_FALLBACK_ORDER = ["SENATE", "SENATE_SPECIAL", "GOVERNOR",
 // off if it's later shown something it *can* display) — zoomOutToNational
 // falls back to Senate rather than trying to render an office the national
 // toggle doesn't offer.
-const NATIONAL_OFFICE_TYPES = ["SENATE", "SENATE_SPECIAL", "HOUSE", "HOUSE_SPECIAL", "GOVERNOR", "MARGIN_MAP", "SWING_MAP", "VOTER_REGISTRATION", "EARLY_VOTE", "DEMOGRAPHIC_MAP", "STATE_LEGISLATIVE", ...Object.keys(PRESIDENTIAL_MAPS)];
+const NATIONAL_OFFICE_TYPES = ["SENATE", "SENATE_SPECIAL", "HOUSE", "HOUSE_SPECIAL", "GOVERNOR", "MARGIN_MAP", "SWING_MAP", "VOTER_REGISTRATION", "EARLY_VOTE", "DEMOGRAPHIC_MAP", "STATE_LEGISLATIVE", "LOCAL_ELECTIONS", ...Object.keys(PRESIDENTIAL_MAPS)];
 
 function updateOfficeToggleAvailability(races) {
   const available = new Set(races.map((r) => r.office_type));
@@ -34161,10 +34792,18 @@ function renderRaceList(races) {
       document.querySelectorAll("#election-sidebar .election-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.type === other));
     }
   }
+  // A nonpartisan city lists every round of its Mayor's race under General. Set here because a link to a first round (?race=) selects PRIMARY just before drawing the list.
+  const cityRounds = nonpartisanCity(listStateFips);
+  syncCityRoundButton(listStateFips);
+  if (cityRounds) {
+    currentElectionType = "GENERAL";
+    document.querySelectorAll("#election-sidebar .election-type-toggle button").forEach((b) => b.classList.toggle("active", b.dataset.type === "GENERAL"));
+  }
+  const twoRounds = cityRounds && races.some((r) => r.election_type === "PRIMARY" && r.office_type === currentOfficeType);
   raceListEl.innerHTML = "";
 
   const filtered = races
-    .filter((r) => r.election_type === currentElectionType && r.office_type === currentOfficeType)
+    .filter((r) => (cityRounds || r.election_type === currentElectionType) && r.office_type === currentOfficeType)
     .slice()
     .sort((a, b) => a.election_date.localeCompare(b.election_date) || compareBallotNumbers(a, b));
 
@@ -34196,7 +34835,7 @@ function renderRaceList(races) {
       ? escapeHtmlAttr(r.title)
       : r.office_type === "BALLOT_MEASURE"
       ? r.district
-      : r.is_special
+      : r.is_special && usElectionYear <= 2026       // 2027 and 2028 vacancies (Minnesota, Tennessee) are plain "Senate" cards (owner, 2026-12-22)
         ? `${stateOfficeTypeLabel(r.office_type, currentStateFips)} Special`
         : (r.district ? `${stateOfficeTypeLabel(r.office_type, currentStateFips)} ${r.district}` : stateOfficeTypeLabel(r.office_type, currentStateFips));
     const runoffTag = r.is_runoff ? '<span class="runoff-tag">RUNOFF</span>' : "";
@@ -34206,7 +34845,8 @@ function renderRaceList(races) {
     // A state can use one ballot number twice in a year (Louisiana's two Amendment 1s, North Dakota's two Constitutional Measure 1s): the subject under the number tells them apart.
     const subject = r.office_type === "BALLOT_MEASURE" ? measureSubject(r) : "";
     const measureTitle = subject ? `<span class="measure-title">${escapeHtmlAttr(subject)}</span>` : "";
-    li.innerHTML = `${label}${r.party ? " (" + abbreviateParty(r.party) + ")" : ""}${runoffTag}${keyRaceTag} <span class="status ${displayStatus}">${displayStatus}</span>${measureTitle}<span class="race-date">${formatRaceDate(r.election_date)}</span>`;
+    const roundName = twoRounds ? (r.election_type === "PRIMARY" ? " First Round" : " Runoff") : "";
+    li.innerHTML = `${label}${roundName}${r.party ? " (" + abbreviateParty(r.party) + ")" : ""}${runoffTag}${keyRaceTag} <span class="status ${displayStatus}">${displayStatus}</span>${measureTitle}<span class="race-date">${formatRaceDate(r.election_date)}</span>`;
     li.addEventListener("click", () => {
       if (!li.isConnected || generation !== stateViewGeneration || mode !== 'state'
           || currentStateFips !== listStateFips || currentNationalOfficeType !== listOffice) return;
@@ -34228,6 +34868,11 @@ function renderRaceList(races) {
         }
       }
       countyDetailEl.innerHTML = "";
+      // A city's rounds sit in one list, so no General / Primary switch clears the other round's figures on the way: they go now, not when the new map has loaded.
+      if (cityRounds) {
+        if (pollingSummaryEl) pollingSummaryEl.innerHTML = "";
+        if (fundraisingSummaryEl) fundraisingSummaryEl.innerHTML = "";
+      }
       // Only clears existing candidate colors when this race isn't a runoff
       // continuation of whatever was selected before, so a runoff keeps the
       // same colors its candidates had in the first round.
@@ -34490,12 +35135,52 @@ function syncSubdivisionControl(fips) {
       : `Viewing ${feature.properties.name} by county piece.`;
   }
 }
+// County <-> Municipality: the new units are painted at once, and a copy of what was there fades away over them.
+let subdivisionSwap = null;                            // set by the switch, spent by the first paint of the units asked for
+function subdivisionGhost(layer) {                     // shapes and colours only: no data, so nothing reads it or answers for it
+  const ghost = layer.cloneNode(true);
+  ghost.setAttribute("class", "subdivision-ghost");
+  ghost.removeAttribute("data-swap");
+  for (const path of ghost.querySelectorAll("path")) {
+    path.removeAttribute("data-p3d");
+    path.removeAttribute("data-population-view");
+  }
+  // on a broadcast display the paths carry the mirror's node numbers: a copy must not answer to them, or live colours would be painted on it
+  for (const node of [ghost, ...ghost.querySelectorAll("[data-remote-node]")]) node.removeAttribute("data-remote-node");
+  return ghost;
+}
+function removeSubdivisionGhost() {
+  zoomLayer.selectAll("g.subdivision-ghost").remove();
+}
+function dissolveSubdivisions(fips, municipal) {
+  const swap = subdivisionSwap;
+  if (!swap || swap.fips !== fips || swap.municipal !== municipal) return;
+  subdivisionSwap = null;
+  removeSubdivisionGhost();
+  if (performance.now() - swap.at > 20000 || window.Population3D?.active || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;      // the 3D map has its own
+  const layer = countyLayer.node();
+  if (!layer.childElementCount || layer.style.display === "none") return;
+  const ghost = subdivisionGhost(layer);
+  layer.setAttribute("data-swap", String(Date.now()));   // a broadcast display makes its own copy when this changes (remote_sync.js): the copy is never sent
+  layer.after(ghost);                                  // over the new units, under the lakes and city pins
+  const generation = stateViewGeneration, started = performance.now();
+  const watch = () => {
+    if (!ghost.isConnected) return;
+    if (generation !== stateViewGeneration || mode !== "state" || layer.style.display === "none" || performance.now() - started > 700) ghost.remove();
+    else requestAnimationFrame(watch);
+  };
+  requestAnimationFrame(watch);
+  setTimeout(() => ghost.remove(), 900);                // a tab in the background draws no frames
+}
+
 document.querySelectorAll("#subdivision-toggle button").forEach((btn) => {
   btn.addEventListener('pointerenter', () => warmMunicipalElection(currentStateFips, selectedRaceId, currentDistrictFips));
   btn.addEventListener("click", () => {
     const offeredKinds = (subdivisionStates[currentStateFips] || {}).kinds || ["MUNICIPALITY"];
     if (!subdivisionStates[currentStateFips] || subdivisionMode === btn.dataset.subdivision || (btn.dataset.subdivision !== "COUNTY" && !offeredKinds.includes(btn.dataset.subdivision))) return;
     subdivisionMode = btn.dataset.subdivision;
+    removeSubdivisionGhost();
+    subdivisionSwap = { fips: currentStateFips, municipal: subdivisionIsMunicipal(currentStateFips), at: performance.now() };
     selectedCountyFips.clear();
     countyDetailEl.innerHTML = '';
     syncSubdivisionControl(currentStateFips);
@@ -34725,6 +35410,7 @@ function zoomIntoState(fips, name) {
   cancelMapOverlayRequests();
   const generation = ++stateViewGeneration;
   const requestedOffice = currentNationalOfficeType;
+  nationalLayer.selectAll("g.local-pins, g.local-pin-leaders").style("display", "none");        // a pin does not ride the zoom into a state
   stopCountdownTimer(); // leaving the national state-hover view — don't keep ticking in the background
   resetZoom(); // clear any user pan/zoom before the built-in drill-in animation
   const node = nationalLayer.selectAll("path").filter((d) => d.properties.fips === fips).node();
@@ -34777,7 +35463,7 @@ function zoomIntoState(fips, name) {
     ? () => enterEarlyVoteView(fips, name)
     : currentNationalOfficeType === "DEMOGRAPHIC_MAP"
     ? () => enterDemographicMapView(fips, name)
-    : () => enterStateView(fips, name, currentNationalOfficeType);
+    : () => enterStateView(fips, name, currentNationalOfficeType === "LOCAL_ELECTIONS" ? "GOVERNOR" : currentNationalOfficeType);
   const finish = () => {
     if (generation !== stateViewGeneration || mode !== "national" || showingWorld || activeCountryMap || currentNationalOfficeType !== requestedOffice) return;
     return enter();
@@ -34856,6 +35542,7 @@ function enterStateView(fips, name, initialOfficeType = "SENATE") {
   document.querySelectorAll("#election-sidebar .election-type-toggle button").forEach((b) =>
     b.classList.toggle("active", b.dataset.type === "GENERAL")
   );
+  syncCityRoundButton(fips);
   document.querySelectorAll("#state-office-toggle button[data-office]").forEach((b) => {
     b.classList.toggle("active", b.dataset.office === initialOfficeType);
   });
@@ -34864,6 +35551,7 @@ function enterStateView(fips, name, initialOfficeType = "SENATE") {
 
   setBackButtonLabel("US Map");
   appLayout.classList.add("state-mode");
+  appLayout.classList.toggle("local-place-mode", !!LOCAL_PLACES[fips]);        // a city's map has no city pins, so no key for them
   appLayout.classList.remove("margin-map-mode"); // defensive — in case the previous view was a Margin Map
   appLayout.classList.remove("voter-registration-mode"); // defensive — in case the previous view was Voter Registration Map
   appLayout.classList.remove("early-vote-mode");
@@ -35142,9 +35830,11 @@ function zoomOutToNational() {
   if (window.SwingMaps?.active) window.SwingMaps.leave();
   resetZoom();
   clearCountySelection();
+  if (((usElectionYear === 2026 && currentStateFips === DC_FIPS) || LOCAL_PLACES[currentStateFips]) && DC_LOCAL_CONTESTS.includes(currentNationalOfficeType)) currentNationalOfficeType = "LOCAL_ELECTIONS";     // D.C.'s and a city's own races live on that map (the D.C. delegate stays on the House map, a data map on itself)
   mode = "national";
   updateBackToWorldBtnVisibility();
   currentStateFips = null;
+  appLayout.classList.remove("local-place-mode");
   selectedRaceId = null;
   selectedRaceElectionType = null;
   selectedRaceIsBlanketPrimary = false; selectedRaceHasSamePartyMatchup = false;
@@ -35251,7 +35941,7 @@ function districtTooltipHtml(props) {
     return line;
   }
   const resultLine = window.ElectionNightDisplay ? window.ElectionNightDisplay.tooltipLine(props.election_result) : "";
-  return `<strong>${props.name}</strong>${keyRaceLine}${resultLine}<br>Click to see counties`;
+  return `<strong>${props.name}</strong>${keyRaceLine}${resultLine}<div class="tooltip-more">Click for more</div>`;
 }
 
 // `fips` defaults to currentStateFips -- see renderCounties's identical
@@ -35266,6 +35956,7 @@ function renderDistricts(geojson, fips = currentStateFips) {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   const projection = fitStateProjection(geojson, [[pad, pad], [width - pad, height - pad]]);
   const path = d3.geoPath(projection);
+  drawStateLakes(projection, fips);
 
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
 
@@ -35368,6 +36059,7 @@ function renderDistrictCounties(geojson, fips = currentStateFips, districtFips =
   const projection = subdivisionProjection(context, geojson, width, height, pad);
   const path = d3.geoPath(projection);
   showCountyGeography();
+  drawStateLakes(projection, fips);
 
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.fips);
 
@@ -35495,6 +36187,7 @@ function loadDistrictCounties(fips, districtFips, raceId, force = false, readyTo
     if (usesPerCandidateShading()) {
       extendCandidateColorMapFromCounties(geojson);
     }
+    dissolveSubdivisions(fips, municipal);
     renderDistrictCounties(geojson, fips, districtFips);
     countyLayer.attr('data-result-race', raceId || '').attr('data-subdivision', municipal ? 'municipal' : 'county');
     syncSubdivisionControl(fips);
@@ -35778,18 +36471,7 @@ function showDistrictCounties(fips, districtFips, districtName, viaAtLarge, cook
       ? `${districtName} — at-large, covers the whole state.`
       : `Viewing ${districtName}.`;
   }
-  // Cook PVI: how many points more R/D this district voted than the nation
-  // as a whole (2020+2024 presidential blend), sourced per district by
-  // ingestion/load_cook_pvi.py — null for the handful of newly-redrawn
-  // districts no reliable recalculated PVI exists for yet, shown honestly
-  // as "not available" rather than a guessed number. Top-right of the
-  // topbar, only while a specific district is on screen (hidden again by
-  // every other view — see enterStateView/zoomOutToNational/
-  // backToDistrictList/enterHouseView).
-  if (topbarDistrictPvi) {
-    topbarDistrictPvi.textContent = `Cook PVI: ${cookPvi || "not available"}`;
-    topbarDistrictPvi.style.display = "inline-block";
-  }
+  // No Cook PVI rating is shown on any House race (owner, 2026-12-12).
   // An at-large district has no district list to go "back" to — that back
   // button still just leads to the national map.
   setBackButtonLabel(viaAtLarge ? "US Map" : "Statewide Map");
@@ -36011,6 +36693,7 @@ function renderStateHouseDistricts(geojson) {
   const projection = fitStateProjection(geojson, [[pad, pad], [width - pad, height - pad]]);
   const path = d3.geoPath(projection);
 
+  drawStateLakes(projection);
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.properties.district_number);
 
   paths
@@ -36503,7 +37186,7 @@ const COUNTRY_LAYER_OWNERS = {
   "legislative-layer": (k) => !!legislativeEventFor(k), "presidential-layer": (k) => !!presidentialEventFor(k), "combined-layer": (k) => !!combinedEventFor(k),
   "national-shell-layer": (k) => !!nationalShellActive(),
 };
-const COUNTRY_LAYER_EXEMPT = new Set(["world-layer", "world-lakes-layer", "world-borders-layer", "national-layer", "county-layer", "cities-layer", "timezone-boundary-layer"]);
+const COUNTRY_LAYER_EXEMPT = new Set(["world-layer", "world-lakes-layer", "world-borders-layer", "national-layer", "county-layer", "state-lakes-layer", "cities-layer", "timezone-boundary-layer"]);
 function countryLayerOwnerCheck(layerClass) {
   if (COUNTRY_LAYER_EXEMPT.has(layerClass)) return null;
   if (COUNTRY_LAYER_OWNERS[layerClass]) return COUNTRY_LAYER_OWNERS[layerClass];
@@ -37070,7 +37753,7 @@ window.addEventListener("popstate", () => {
 
   if (fips && mode === "national") {
     fetchNationalGeojson().then(() => {
-      if (isHouseType(currentNationalOfficeType)) {
+      if (isHouseType(currentNationalOfficeType) && !LOCAL_PLACES[fips]) {
         enterHouseViaHistory(fips, districtFips);
       } else {
         enterStateViaHistory(fips);
@@ -37116,6 +37799,11 @@ window.INITIAL_STATE_FIPS_FROM_PATH = () => {
 function enterStateViaHistory(fips) {
   // Browser back/forward landed on a state URL without a click — render directly, no zoom animation.
   const feature = (nationalGeojson.features || []).find((f) => f.properties.fips === fips);
+  if (LOCAL_PLACES[fips]) {                                             // a city has no shape on the national map, and only its Mayor to show
+    nationalLayer.style("display", "none");
+    enterStateView(fips, LOCAL_PLACES[fips].name, "GOVERNOR");
+    return;
+  }
   if (currentNationalOfficeType === "SWING_MAP") {
     enterSwingMapView(fips, feature ? feature.properties.name : "");
     return;
@@ -37137,7 +37825,7 @@ function enterStateViaHistory(fips) {
     enterDemographicMapView(fips, feature ? feature.properties.name : "");
     return;
   }
-  enterStateView(fips, feature ? feature.properties.name : "", currentNationalOfficeType);
+  enterStateView(fips, feature ? feature.properties.name : "", currentNationalOfficeType === "LOCAL_ELECTIONS" ? "GOVERNOR" : currentNationalOfficeType);
 }
 
 function enterHouseViaHistory(fips, districtFips) {
@@ -37812,7 +38500,7 @@ function electionNightViewKey() {
 function electionNightApplies(view) {
   if (showingWorld) return false;
   if (sleg.active) return view.slegChamber;
-  if (view.mode === "national") return view.officeType === "SENATE" || view.officeType === "GOVERNOR" || view.officeType === "HOUSE";
+  if (view.mode === "national") return ["SENATE", "GOVERNOR", "HOUSE", "LOCAL_ELECTIONS"].includes(view.officeType);
   return view.districtOverview || view.stateHouseOverview;
 }
 
@@ -37820,7 +38508,8 @@ function scheduleElectionNightRefresh(msg) {
   const motion = window.ElectionNightDisplay;
   if (!motion) return;
   const view = electionNightView();
-  if (!electionNightApplies(view) || (msg && !motion.isRelevantUpdate(msg, view))) return;
+  const asked = view.officeType === "LOCAL_ELECTIONS" ? { ...view, officeType: "GOVERNOR" } : view;      // D.C.'s Mayor arrives as a GOVERNOR race
+  if (!electionNightApplies(view) || (msg && !motion.isRelevantUpdate(msg, asked))) return;
   clearTimeout(_electionNight.timer);
   _electionNight.timer = setTimeout(runElectionNightRefresh, motion.config.refreshDebounceMs);
   if (!_electionNight.maxTimer) _electionNight.maxTimer = setTimeout(runElectionNightRefresh, motion.config.refreshMaxWaitMs);
@@ -37839,7 +38528,7 @@ function runElectionNightRefresh() {
   const key = electionNightViewKey();
   const tasks = [];
   if (view.mode === "national") {
-    if (view.officeType === "SENATE" || view.officeType === "GOVERNOR") tasks.push(refreshNationalStatuses(view.officeType, key));
+    if (["SENATE", "GOVERNOR", "LOCAL_ELECTIONS"].includes(view.officeType)) tasks.push(refreshNationalStatuses(view.officeType, key));
     const config = chamberBalanceConfig(view.officeType);
     if (config) tasks.push(renderChamberBalanceBar(config));
   } else if (view.districtOverview) {
@@ -37879,7 +38568,7 @@ function pickKeys(obj, keys) {
 }
 
 function refreshNationalStatuses(officeType, key) {
-  return fetch(`/api/states/statuses.json?office_type=${officeType}`, { cache: "no-store" })
+  return fetch(`/api/states/statuses.json?office_type=${officeType === "LOCAL_ELECTIONS" ? "GOVERNOR" : officeType}`, { cache: "no-store" })
     .then((r) => {
       if (!r.ok) throw new Error(`state statuses ${r.status}`);
       return r.json();
@@ -37889,7 +38578,8 @@ function refreshNationalStatuses(officeType, key) {
       if (officeType === "GOVERNOR") updateTerritoryStatuses(body.statuses);       // the territories on the Governor map follow the same live statuses
       const loaded = nationalGeojsonCache[officeType];
       if (!loaded) return;
-      if (!mergeStatusProps(loaded.features, body.statuses)) return;              // unchanged: no motion
+      const statuses = Object.fromEntries(Object.entries(body.statuses).map(([fips, s]) => [fips, arrangeLocalStatus(officeType, s)]));
+      if (!mergeStatusProps(loaded.features, statuses)) return;              // unchanged: no motion
       nationalLayer.selectAll("path.state-path").classed("key-race-outline", electionNightKeyOutline).attr("fill", statusColor);
       updateNationalLegend();
     })
@@ -38088,7 +38778,7 @@ function enterStateWithRaceSelected(fips, stateName, raceId) {
 // here rather than only overriding it when a param happens to be present.
 {
   const requestedOffice = new URLSearchParams(window.location.search).get("office");
-  const validOffices = new Set(["SENATE", "SENATE_SPECIAL", "HOUSE", "HOUSE_SPECIAL", "GOVERNOR", "MARGIN_MAP", "SWING_MAP", "VOTER_REGISTRATION", "EARLY_VOTE", "DEMOGRAPHIC_MAP", "STATE_LEGISLATIVE"]);
+  const validOffices = new Set(["SENATE", "SENATE_SPECIAL", "HOUSE", "HOUSE_SPECIAL", "GOVERNOR", "MARGIN_MAP", "SWING_MAP", "VOTER_REGISTRATION", "EARLY_VOTE", "DEMOGRAPHIC_MAP", "STATE_LEGISLATIVE", "LOCAL_ELECTIONS"]);
   if (requestedOffice && validOffices.has(requestedOffice)) {
     currentNationalOfficeType = requestedOffice;
   }
@@ -38154,6 +38844,7 @@ if (skipWorldMap) {
         if (view === "STATE_LEGISLATIVE") fetchNationalGeojson(view).then(() => slegEnterFromUrl());
       }
       else if (requestedCountry === "DEU" && worldYear === NATIONAL_SHELL_YEAR) enterGermany2027({ push: false });
+      else if (requestedCountry === "SRB" && worldCountryEntryAllowed("SRB")) enterSerbiaFromWorld(new URLSearchParams(window.location.search).get("view"));
       else if (requestedCountry === "AUS" && worldYear === NATIONAL_SHELL_YEAR) enterAustralia2027({ push: false });
       else if (requestedCountry && NATIONAL_SHELLS[requestedCountry] && worldYear === NATIONAL_SHELL_YEAR) enterNationalShell(requestedCountry, { push: false });
       else if (requestedCountry && enterByCode[requestedCountry] && worldCountryEntryAllowed(requestedCountry)) enterByCode[requestedCountry]();
@@ -38199,7 +38890,7 @@ fetchNationalGeojson()
       const validStateOffices = new Set([
         "SENATE", "HOUSE", "GOVERNOR", "ATTORNEY_GENERAL", "SECRETARY_OF_STATE", "LIEUTENANT_GOVERNOR",
       ]);
-      const initialOfficeType = validStateOffices.has(currentNationalOfficeType) ? currentNationalOfficeType : "SENATE";
+      const initialOfficeType = LOCAL_PLACES[fips] ? "GOVERNOR" : validStateOffices.has(currentNationalOfficeType) ? currentNationalOfficeType : "SENATE";
       // The House has its own state view (its districts); enterStateView draws only statewide offices and would sit on "Loading elections".
       if (isHouseType(initialOfficeType)) enterHouseView(fips, stateName, null);
       else enterStateView(fips, stateName, initialOfficeType);

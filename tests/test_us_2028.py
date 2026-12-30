@@ -114,7 +114,7 @@ def test_2026_office_facts_do_not_reach_2028():
     assert _senate_cycle(db, offices[0]) == ("III", False) and _senate_cycle(db, offices[1]) == ("I", True)
     info = senate_info(db)
     assert info["01"]["title"] == "2028 Alabama Class III Senate Election" and info["01"]["background"] is None
-    assert info["47"]["title"] == "2028 Tennessee Class I Special Senate Election"
+    assert info["47"]["title"] == "2028 Tennessee Class I Senate Election"          # plain "Senate" (owner, 2026-12-22)
 
 
 def test_front_end_wiring():

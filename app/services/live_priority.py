@@ -20,6 +20,7 @@ from types import SimpleNamespace
 
 import httpx
 from app.services.feed_decoder import decode_response
+from app.services import runoff_network_call
 
 from app.models.election import ElectionType, OfficeType, STATE_LEGISLATIVE_OFFICE_TYPES
 from app.services.results_provider import CompositeResultsProvider, ResultsProvider
@@ -273,7 +274,7 @@ class LivePriorityResultsProvider(CompositeResultsProvider):
         # November 3 only. December runoffs/specials use their own date-scoped
         # providers immediately, without waiting for a background enrichment.
         if race.election_date is None or race.election_date.isoformat() != '2026-11-03':
-            return await self.primary.fetch_results(race)
+            return await self._with_runoff_call(race, await self.primary.fetch_results(race))
         if race.election_type != ElectionType.GENERAL or race.office.type in STATE_LEGISLATIVE_OFFICE_TYPES or race.office.type == OfficeType.STATE_HOUSE:  # Alaska's State House districts have their own state feed (AlaskaResultsProvider)
             return await self.primary.fetch_results(race)
         self.start_background_tasks(); self._enqueue(race)
@@ -300,6 +301,15 @@ class LivePriorityResultsProvider(CompositeResultsProvider):
         # replace a source's complete local tally with rows from another source.
         units = {r.county_fips for r in result if r.county_fips is not None}
         return result + [r for r in core if r.county_fips is not None and r.county_fips not in units]
+
+    async def _with_runoff_call(self, race, records):
+        """A December House runoff takes NBC's projection the way November 3 did (runoff_network_call)."""
+        if not records or not runoff_network_call.applies(race):
+            return records
+        if self._http_client is None:
+            self._http_client = httpx.AsyncClient(timeout=httpx.Timeout(8, connect=4), follow_redirects=False)
+            self._owns_http_client = True
+        return await runoff_network_call.with_call(race, records, self._http_client)
 
     def snapshot(self):
         return dict(national_requests=self.requests,national_cache_ttl_seconds=self.BULK_TTL,bulk_cache_age_seconds={k:round(time.monotonic()-v[0],1) for k,v in self._bulk.items()},

@@ -50,7 +50,7 @@ def municipal_collection(db, fips, collection, race, *, district_scope=False, in
 
     population = municipal_service.population(fips)
 
-    snapshots = municipal_service.best_by_municipality(db, race.id) if race is not None else {}
+    snapshots = municipal_service.with_whole_county_units(db, fips, race.id, municipal_service.best_by_municipality(db, race.id)) if race is not None else {}
     advanced_names = routes_map._runoff_advanced_names(db, race) if race is not None else None
     is_blanket = routes_map._is_blanket_primary(race)
     race_is_final = race is not None and routes_map.race_calling_service.is_statewide_final(db, race.id)
@@ -58,19 +58,20 @@ def municipal_collection(db, fips, collection, race, *, district_scope=False, in
     features = []
     photo_urls = {}
     with_results = 0
-    # A whole municipality's population describes its shape. A district's clipped portion does not, nor do Ohio's BOE reporting areas, which divide
-    # Census county subdivisions differently from the population table.
+    # A whole municipality's population describes its shape. A district's clipped portion does not -- unless the state's Census blocks are held and the
+    # piece is counted from them -- nor do Ohio's BOE reporting areas, which divide Census county subdivisions differently from the population table.
+    pieces = municipal_service.piece_populations(fips, collection["features"]) if district_scope else None
     whole_towns = not (district_scope or fips=='39')
     shown_names = municipal_service.display_names(collection["features"])
     for feature in collection["features"]:
         geoid = feature['properties']['fips']
-        pop_row = population.get('units', {}).get(geoid, {})
+        pop_row = (pieces.get(geoid) if pieces else None) or population.get('units', {}).get(geoid, {})
         pop = pop_row.get('population')
         props = {**feature["properties"], "name": shown_names[geoid], "has_results": False,
                  'unit_type': 'municipality', 'population_estimate': pop,
                  'population_year': pop_row.get('year',population.get('year')),
                  'population_kind': pop_row.get('kind','estimate'),
-                 'population_describes_shape': whole_towns}
+                 'population_describes_shape': whole_towns or bool(pieces and geoid in pieces)}
         rows = snapshots.get(props["fips"])
         if rows:
             latest = sorted(rows, key=lambda s: s.votes or 0, reverse=True)
@@ -89,6 +90,7 @@ def municipal_collection(db, fips, collection, race, *, district_scope=False, in
                 "candidates": routes_map._sorted_candidates(latest, advanced_names, is_blanket, photo_urls=photo_urls),
                 "votes_left": 0 if race_is_final else routes_map._precinct_ratio_votes_left(latest, leader.is_final, leader.pct_reporting),
             })
+            routes_map.vote_shares.restate_leader(props)
             with_results += bool(has_started)
         features.append({"type": "Feature", "geometry": feature["geometry"] if include_geometry else None, "properties": props})
 
@@ -97,5 +99,6 @@ def municipal_collection(db, fips, collection, race, *, district_scope=False, in
         "features": features,
         # GeoJSON "foreign members": how much of the map is real data, said out loud rather than implied by the shading.
         "municipal_coverage": {"units": len(features), "with_results": with_results,
-                               "sources": sorted({row.source_name for batch in snapshots.values() for row in batch if row.source_name})},
+                               # County rows standing in for a whole-county municipality carry no municipal source name.
+                               "sources": sorted({row.source_name for batch in snapshots.values() for row in batch if getattr(row, "source_name", None)})},
     })

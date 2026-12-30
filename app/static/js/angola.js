@@ -83,7 +83,7 @@ function angolaBlockColor(block) {
   if (!first?.votes || (second && second.votes === first.votes)) return NO_RESULT_COLOR;
   const color = angolaParty(first.id).color;
   if (countyColorMode === "RAW") return color;
-  return marginTintCss(hexToRgb(color), Math.max(0, first.votePct - (second?.votePct || 0)) / 100);
+  return shareTintCss(hexToRgb(color), first.votePct / 100);
 }
 // The colours on screen, for the map key: the lists leading a province, or every party before any count.
 function angolaKeyParties() {

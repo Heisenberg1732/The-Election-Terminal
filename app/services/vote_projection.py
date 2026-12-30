@@ -50,6 +50,7 @@ class ProjectionUnit:
     counted: Mapping[str, int]
     done: int
     total: int
+    expected: Mapping[str, float] | None = None   # shares of the vote still to come, where the caller can predict them better than the unit's own count (a first round, early vs election day)
 
 
 @dataclass(frozen=True)
@@ -140,7 +141,7 @@ def project(
         w = n / (n + CREDIBILITY_VOTES) if n > 0 else 0.0
         own = _shares(u.counted)
         prior = stratum_shares.get(u.stratum) or overall_shares
-        shares = {k: w * own.get(k, 0.0) + (1 - w) * prior.get(k, 0.0) for k in candidates}
+        shares = {k: (u.expected.get(k, 0.0) if u.expected else w * own.get(k, 0.0) + (1 - w) * prior.get(k, 0.0)) for k in candidates}
         prepared.append((u, r, w, shares))
     remaining_total = sum(p[1] for p in prepared)
 

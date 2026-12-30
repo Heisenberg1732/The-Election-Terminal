@@ -33,6 +33,7 @@ is read from the row's own count_number.
 from __future__ import annotations
 
 import html as html_lib
+import json
 import re
 import time
 from dataclasses import dataclass, field
@@ -120,6 +121,27 @@ def parse_results(payload: dict) -> Results:
             for row in payload.get("table_data") or []
         ],
     )
+
+
+def decode_results(text: str) -> dict:
+    """The results document in a /get_results/ answer. For the presidential election RIK sends TWO JSON documents back to back -- an empty placeholder and then the real one (seen
+    2026-12-25) -- which an ordinary JSON read rejects, so every document in the text is read and the last one that carries figures is used. ValueError when there is none."""
+    decoder = json.JSONDecoder()
+    found: list[dict] = []
+    pos = text.find("{")
+    while pos != -1:
+        try:
+            document, end = decoder.raw_decode(text, pos)
+        except ValueError:
+            pos = text.find("{", pos + 1)
+            continue
+        if isinstance(document, dict) and "stat_sum_numbers" in document:
+            found.append(document)
+        pos = text.find("{", end)
+    if not found:
+        raise ValueError("RIK's reply holds no results document")
+    real = [d for d in found if _num((d.get("stat_sum_numbers") or {}).get("number_of_stations")) or d.get("table_data")]
+    return (real or found)[-1]
 
 
 @dataclass
@@ -225,7 +247,7 @@ class RikClient:
         return out
 
     def results(self, round_id: int, region: int = 0, municipality: int = 0, election_type: int = PARLIAMENTARY) -> Results:
-        payload = self._post(
+        reply = self._post(
             "/get_results/",
             should_update_pies=1,
             type=election_type,
@@ -233,5 +255,5 @@ class RikClient:
             region=region,
             municipality=municipality,
             election_station=0,
-        ).json()
-        return parse_results(payload)
+        )
+        return parse_results(decode_results(reply.content.decode("utf-8-sig", errors="replace")))

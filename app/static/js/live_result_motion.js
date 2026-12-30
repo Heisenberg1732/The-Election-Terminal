@@ -18,11 +18,11 @@
     return 100 * (newShare - oldShare);
   }
 
-  // "+0.10 pp" / "-0.10 pp" / "0.00 pp" at two decimals, deterministic rounding, never "-0.00".
+  // "+0.10 pp" / "-0.10 pp" at two decimals, deterministic rounding. A share that did not move gets NO label (owner, 2026-12-12): only real changes are shown.
   function formatDeltaPp(delta) {
     if (delta == null || !isFinite(delta)) return null;
     const rounded = Math.round(Math.abs(delta) * 100) / 100;
-    if (rounded === 0) return "0.00 pp";
+    if (rounded === 0) return null;
     return `${delta < 0 ? "-" : "+"}${rounded.toFixed(2)} pp`;
   }
 
@@ -284,6 +284,7 @@
   // `panel` is the live container, `fresh` a detached container holding the newly built (and annotated) markup. `deltas` ({key: {pp}}) comes from the data (U.S. panel) or, when null, from the shares
   // the rows themselves displayed before and after.
   function patchPanel(panel, fresh, deltas) {
+    if (root.ShareTotals) root.ShareTotals.tidyContainer(fresh);            // shares rounded together before anything counts towards them
     const shown = new Map();
     panel.querySelectorAll(FIGURES).forEach((el) => shown.set(el, el.firstChild ? el.firstChild.__lrmShown ?? figure(el).value : null));
     const oldShares = rowShares(panel);

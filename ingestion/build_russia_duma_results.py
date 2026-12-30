@@ -113,6 +113,7 @@ from shapely.affinity import translate
 from shapely.geometry import GeometryCollection, MultiPolygon, Polygon, box, mapping, shape
 from shapely.ops import unary_union
 
+from app.services import vote_shares
 from app.services import russia_duma_client as client
 from ingestion.atomic_write import atomic_write_json
 
@@ -1218,7 +1219,7 @@ def _candidate_json(c: client.Candidate) -> dict:
 
 
 def _constituency_json(c: client.Constituency) -> dict:
-    return {
+    built = {
         "number": c.number,
         "name": transliterate_ru(c.name),
         "region": DISPUTED_REGION_NAME_EN.get(c.region, c.region) if c.is_disputed_territory else region_name_en(_normalize_region(c.region)),
@@ -1226,6 +1227,10 @@ def _constituency_json(c: client.Constituency) -> dict:
         "invalidBallots": c.invalid_ballots,
         "turnoutPct": c.turnout_pct,
     }
+    # Shares of the votes for the candidates (the CEC's also count spoilt ballots, given beside them as invalidBallots).
+    if all(row["votes"] is not None for row in built["candidates"]):
+        vote_shares.restate_rows(built["candidates"])
+    return built
 
 
 def build_results_json(
@@ -1319,6 +1324,7 @@ def build_results_json(
                 "registeredVoters": final_totals.registered_voters,
                 "turnoutPct": final_totals.turnout_pct,
             }
+    vote_shares.restate_rows(federal_district_json)        # every list on the ballot is a row here: shares of the votes for the lists
     return {
         "electionDates": {"start": "2026-09-18", "end": "2026-09-20"},
         "nationalSummary": national_summary,

@@ -28,6 +28,7 @@ from datetime import datetime, timezone
 import httpx
 from sqlalchemy.orm import joinedload, load_only
 
+from app.services.local_places import LOCAL_PLACE_FIPS
 from app.services import (
     alaska_client, california_client, clarity_client, connecticut_client, delaware_client, enhanced_voting_client,
     florida_client, kansas_client, massachusetts_client, nbc_client, new_hampshire_client, oklahoma_client,
@@ -3132,7 +3133,13 @@ class CompositeResultsProvider(ResultsProvider):
         return any(p.covers_state(state_fips) for p in self._providers)
 
     def covers_race(self, race: Race) -> bool:
-        return any(p.covers_race(race) for p in self._providers)
+        return any(p.covers_race(race) for p in self._providers_for(race))
+
+    def _providers_for(self, race: Race) -> list[ResultsProvider]:
+        """A city's mayoral race is read by the city provider only: every feed here that names no states would otherwise be asked about it."""
+        if getattr(race.office, 'state_fips', None) not in LOCAL_PLACE_FIPS:
+            return self._providers
+        return [p for p in self._providers if p.STATE_FIPS_COVERAGE == LOCAL_PLACE_FIPS]
 
     def state_legislative_states(self) -> frozenset[str]:
         out: set[str] = set()
@@ -3161,7 +3168,7 @@ class CompositeResultsProvider(ResultsProvider):
 
         feed_types = (CivicGeneralResultsProvider, StatewideSecondaryResultsProvider)
         feeds: list[list[RaceResultRecord]] = []
-        for provider in self._providers:
+        for provider in self._providers_for(race):
             if not provider.covers_state(state_fips):
                 continue  # declared itself out for this state -- no call at all
             if getattr(race.office,'type',None) in {OfficeType.STATE_LEG_UPPER,OfficeType.STATE_LEG_LOWER} and not provider.covers_race(race):
@@ -3222,10 +3229,12 @@ def get_results_provider() -> ResultsProvider:
     from app.services.louisiana_results import LouisianaResultsProvider
     from app.services.new_mexico_client import NewMexicoResultsProvider
     from app.services.dc_ballot_results import DCBallotResultsProvider
+    from app.services.city_elections import CityResultsProvider
 
     secondary = StatewideSecondaryResultsProvider()
 
     provider = CompositeResultsProvider([
+        CityResultsProvider(SessionLocal),                        # city mayoral races, and nothing else
         DCBallotResultsProvider(),
         LouisianaResultsProvider(),
         NewMexicoResultsProvider(session_factory=SessionLocal),   # New Mexico's official county-level feed for the statewide offices / measures no other feed carries

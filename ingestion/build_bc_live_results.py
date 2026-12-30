@@ -34,6 +34,7 @@ from collections import defaultdict
 from pathlib import Path
 
 from app.services import bc_enr_client as client
+from app.services import vote_shares
 from ingestion.atomic_write import atomic_write_json
 
 STATIC_DATA_DIR = Path(__file__).resolve().parent.parent / "app" / "static" / "data"
@@ -72,8 +73,10 @@ def build_results(page: client.BcPage, source_url: str, baseline: dict) -> dict:
         ranked = sorted(riding.candidates, key=lambda c: -c.votes)
         have_votes = total > 0
         cands = []
+        # Shares are of the valid votes. Elections BC's own column also divides by the rejected ballots, so a riding's candidates never add to 100 there.
+        stated = vote_shares.shares(dict(enumerate(c.votes for c in ranked)))
         for i, c in enumerate(ranked):
-            pct = c.vote_pct if c.vote_pct is not None else (round(c.votes / total * 100, 2) if total else None)
+            pct = stated[i]
             cands.append({
                 "name": c.name,
                 "party": c.party,
@@ -162,7 +165,8 @@ def apply_recounts(data: dict) -> dict:
         previous_total = riding["totalValidVotes"]
         total = sum(votes.values())
         for cand in riding["candidates"]:
-            cand["votes"], cand["votePct"] = votes[cand["name"]], round(votes[cand["name"]] / total * 100, 2)
+            cand["votes"] = votes[cand["name"]]
+        vote_shares.restate_rows(riding["candidates"], pct_key="votePct")
         riding["candidates"].sort(key=lambda c: -c["votes"])
         riding.update(totalValidVotes=total, margin=round(riding["candidates"][0]["votePct"] - riding["candidates"][1]["votePct"], 2), recountSource=RECOUNT_SOURCE)
         data["totalValidVotes"] += total - previous_total

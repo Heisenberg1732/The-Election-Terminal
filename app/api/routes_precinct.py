@@ -68,6 +68,7 @@ def precinct_collection(db: Session, collection: dict, race: Race | None, *, inc
                 "candidates": routes_map._sorted_candidates(latest, advanced_names, is_blanket, photo_urls=photo_urls),
                 "votes_left": 0 if race_is_final else routes_map._precinct_ratio_votes_left(latest, leader.is_final, leader.pct_reporting),
             })
+            routes_map.vote_shares.restate_leader(props)
             with_results += bool(has_started)
         features.append({"type": "Feature", "geometry": feature["geometry"] if include_geometry else None, "properties": props})
 

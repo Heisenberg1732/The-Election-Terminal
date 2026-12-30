@@ -60,7 +60,7 @@
   };
 
   // Maps that are tools rather than an election.
-  const US_TOOL_MAPS = new Set(["SWING_MAP", "MARGIN_MAP", "VOTER_REGISTRATION", "EARLY_VOTE", "DEMOGRAPHIC_MAP"]);
+  const US_TOOL_MAPS = new Set(["SWING_MAP", "MARGIN_MAP", "VOTER_REGISTRATION", "EARLY_VOTE", "DEMOGRAPHIC_MAP", "LOCAL_ELECTIONS"]);
   const US_OFFICES = { STATE_HOUSE: "STATE_LEGISLATURE", STATE_LEGISLATIVE: "STATE_LEGISLATURE", LIEUTENANT_GOVERNOR: "STATEWIDE", ATTORNEY_GENERAL: "STATEWIDE", SECRETARY_OF_STATE: "STATEWIDE", OTHER_STATEWIDE: "STATEWIDE" };
 
   const inLegislature = () => typeof sleg !== "undefined" && sleg.active;
@@ -70,6 +70,8 @@
     if (mode !== "state") return false;
     if (inLegislature()) return !!sleg.districtId && currentHouseElectionType === "PRIMARY";
     if (houseView || stateHouseView) return (houseView === "district-counties" || stateHouseView === "district-detail") && currentHouseElectionType === "PRIMARY";
+    // A nonpartisan city's first round is listed under General: the contest picked says which note applies.
+    if (typeof nonpartisanCity === "function" && nonpartisanCity(currentStateFips)) return selectedRaceElectionType === "PRIMARY";
     return currentElectionType === "PRIMARY";
   }
 

@@ -97,10 +97,39 @@ def test_stale_scope_signature_is_rejected(sample):
     assert weekly.coverage(root, config, review)["races"][1]["missing_scope"]
 
 
-def test_wednesday_three_am_and_dst_slots():
-    assert weekly.weekly_slot(datetime(2026, 11, 18, 7, 59, tzinfo=timezone.utc)) == "2026-11-11T03:00:00-05:00"
-    assert weekly.weekly_slot(datetime(2026, 11, 18, 8, 0, tzinfo=timezone.utc)) == "2026-11-18T03:00:00-05:00"
-    assert weekly.weekly_slot(datetime(2026, 7, 8, 7, 0, tzinfo=timezone.utc)) == "2026-07-08T03:00:00-04:00"
+def test_every_two_days_three_am_and_dst_slots():
+    slot = weekly.check_slot
+    assert slot(datetime(2026, 12, 16, 8, 0, tzinfo=timezone.utc)) == "2026-12-16T03:00:00-05:00"
+    assert slot(datetime(2026, 12, 17, 12, 0, tzinfo=timezone.utc)) == "2026-12-16T03:00:00-05:00"
+    assert slot(datetime(2026, 12, 18, 7, 59, tzinfo=timezone.utc)) == "2026-12-16T03:00:00-05:00"
+    assert slot(datetime(2026, 12, 18, 8, 0, tzinfo=timezone.utc)) == "2026-12-18T03:00:00-05:00"
+    assert slot(datetime(2026, 12, 14, 8, 0, tzinfo=timezone.utc)) == "2026-12-14T03:00:00-05:00"
+    assert slot(datetime(2026, 7, 9, 7, 0, tzinfo=timezone.utc)) == "2026-07-09T03:00:00-04:00"  # DST: 03:00 is 07:00 UTC
+    assert slot(datetime(2026, 7, 9, 6, 59, tzinfo=timezone.utc)) == "2026-07-07T03:00:00-04:00"
+
+
+def test_priority_sources_are_asked_before_the_long_tail():
+    config = {"year": 2026, "max_requests": 1, "sources": [{"url": "https://state.gov/results"}]}
+    seeds = [{"url": "https://county.gov/old"}, {"url": "https://state.gov/results"}]
+    previous = {"sources": {"https://county.gov/old": {"checked_at": "2000-01-01"}}}
+    with httpx.Client(transport=httpx.MockTransport(lambda r: httpx.Response(200, text="results"))) as client:
+        run = weekly.research(config, seeds, previous, client=client)
+    assert run["attempts"][0]["url"] == "https://state.gov/results"
+
+
+def test_new_document_and_changed_page_are_reported():
+    page = {"html": '<a href="/Results-2026.pdf">2026 election results</a>'}
+    def respond(request):
+        return httpx.Response(200, text=page["html"], headers={"content-type": "text/html"})
+    seeds = [{"url": "https://county.gov/election"}]
+    with httpx.Client(transport=httpx.MockTransport(respond)) as client:
+        first = weekly.research({"year": 2026, "max_requests": 1}, seeds, {}, client=client)
+        page["html"] += "<p>updated</p>"
+        second = weekly.research({"year": 2026, "max_requests": 2}, seeds, first, client=client)
+    assert [d["url"] for d in first["new_documents"]] == ["https://county.gov/Results-2026.pdf"]
+    assert not first["attempts"][0]["changed"]
+    page_attempt = next(a for a in second["attempts"] if a["url"] == "https://county.gov/election")
+    assert page_attempt["changed"] and second["new_documents"] == []
 
 
 def test_conditional_get_reuses_links():
@@ -158,16 +187,17 @@ def test_lock_prevents_overlapping_runs(tmp_path):
             assert first and not second
 
 
-def test_task_has_correct_weekly_trigger_and_runs_python_directly(tmp_path):
-    task = ET.fromstring(build_task_xml(tmp_path, "S-1-5-21-1234", datetime(2026, 11, 18, 12, tzinfo=timezone.utc)))
+def test_task_has_every_two_days_trigger_and_runs_python_directly(tmp_path):
+    task = ET.fromstring(build_task_xml(tmp_path, "S-1-5-21-1234", datetime(2026, 12, 17, 12, tzinfo=timezone.utc)))
     ns = {"t": NS}
-    assert task.findtext("t:Triggers/t:CalendarTrigger/t:StartBoundary", namespaces=ns) == "2026-11-25T03:00:00"
-    assert task.find("t:Triggers/t:CalendarTrigger/t:ScheduleByWeek/t:DaysOfWeek/t:Wednesday", ns) is not None
+    assert task.findtext("t:Triggers/t:CalendarTrigger/t:StartBoundary", namespaces=ns) == "2026-12-18T03:00:00"
+    assert task.findtext("t:Triggers/t:CalendarTrigger/t:ScheduleByDay/t:DaysInterval", namespaces=ns) == "2"
     assert task.findtext("t:Principals/t:Principal/t:RunLevel", namespaces=ns) == "LeastPrivilege"
     assert task.findtext("t:Settings/t:MultipleInstancesPolicy", namespaces=ns) == "IgnoreNew"
     assert task.findtext("t:Settings/t:WakeToRun", namespaces=ns) == "true"
     assert "pythonw.exe" in task.findtext("t:Actions/t:Exec/t:Command", namespaces=ns)
-    assert "--disable-task-on-complete" in task.findtext("t:Actions/t:Exec/t:Arguments", namespaces=ns)
+    assert "--scheduled" in task.findtext("t:Actions/t:Exec/t:Arguments", namespaces=ns)
+    assert "--disable-task-on-complete" not in task.findtext("t:Actions/t:Exec/t:Arguments", namespaces=ns)
 
 
 def test_government_lead_does_not_replace_verified_county_source(tmp_path):

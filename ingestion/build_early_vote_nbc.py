@@ -69,10 +69,11 @@ def build(states: list[tuple[str, str]], *, previous: dict | None = None, fetch:
 def main(path: Path = OUT, only: Iterable[str] | None = None) -> dict:
     from app.db import SessionLocal
     from app.models.election import State
+    from app.services.local_places import LOCAL_PLACE_FIPS
 
     db = SessionLocal()
     try:
-        states = sorted((s.abbr, s.name) for s in db.query(State).all())
+        states = sorted((s.abbr, s.name) for s in db.query(State).all() if s.fips not in LOCAL_PLACE_FIPS)      # NBC has no page for a city
     finally:
         db.close()
     data = build(states, previous=_previous(path), only=only)

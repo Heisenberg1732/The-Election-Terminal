@@ -18,6 +18,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from app.services import latvia_client as client
+from app.services import vote_shares
 from ingestion.atomic_write import atomic_write_json
 from ingestion.build_italy_parties import article_texts, leader_photos  # noqa: F401 -- leader_photos reused for the photos
 from ingestion.load_wikipedia_polls import fetch_wikitext
@@ -90,6 +91,10 @@ def main() -> None:
             members = [m for m in municipalities.values() if m["constituency"] == cid]
             votes = sum(q["votes"] for m in members + ([abroad] if cid == "riga" else []) for q in m["parties"] if q["listNumber"] == p["listNumber"])
             assert votes == p["votes"], f"{cid} list {p['listNumber']}: municipality votes {votes} != constituency {p['votes']}"
+
+    # Shares of the votes for the lists (the CVK's own percentages also count spoilt ballots, so they stop short of 100).
+    for unit_rows in [parties, abroad["parties"], *(c["parties"] for c in constituencies.values()), *(m["parties"] for m in municipalities.values())]:
+        vote_shares.restate_rows(unit_rows)
 
     atomic_write_json(OUT, {
         "election": {"date": ELECTION_DATE, "seats": TOTAL_SEATS, "thresholdPct": THRESHOLD_PCT, "status": "final",

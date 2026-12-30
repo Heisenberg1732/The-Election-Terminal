@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}Settings — The Election Terminal{% endblock %}
+{% block extra_head %}
+  <!-- The navigation buttons (Year, Election Maps, Data Maps & Tools, Polls) are not offered on this page. -->
+  <style>
+    .topbar .nav-dropdown, .topbar .national-office-toggle, .topbar .polls-nav-link, .topbar #nav-dropdown-polls { display: none !important; }
+    .settings-section { margin-top: 1.5rem; }
+    .settings-section h2 { font-size: 1.05rem; margin: 0 0 0.75rem; }
+    .settings-section .county-select-mode-toggle .county-select-mode-label { min-width: 5rem; font-size: 0.9rem; }
+  </style>
+{% endblock %}
+{% block content %}
+  <div class="faq-page">
+    <div class="faq-page-nav">
+      <button type="button" class="faq-back-btn" id="settings-back-btn" aria-label="Back to the previous page" title="Back to the previous page">&larr;</button>
+    </div>
+    <h1>Settings</h1>
+    <section class="settings-section" aria-labelledby="settings-appearance">
+      <h2 id="settings-appearance">Appearance</h2>
+      <div class="county-select-mode-toggle" id="theme-toggle" role="group" aria-label="Theme">
+        <span class="county-select-mode-label">Theme</span>
+        <button type="button" data-theme-choice="light">Light</button>
+        <button type="button" data-theme-choice="dark">Dark</button>
+      </div>
+    </section>
+  </div>
+{% endblock %}
+{% block scripts %}
+  <script nonce="{{ csp_nonce(request) }}">
+    document.getElementById("settings-back-btn").addEventListener("click", function () {
+      // Straight back in the browser's history; with no earlier page (opened directly), go to the map.
+      if (window.history.length > 1) window.history.back();
+      else window.location.href = "/";
+    });
+    (function () {
+      var buttons = document.querySelectorAll("#theme-toggle button");
+      function show() {
+        var current = document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+        buttons.forEach(function (b) {
+          var on = b.dataset.themeChoice === current;
+          b.classList.toggle("active", on);
+          b.setAttribute("aria-pressed", on ? "true" : "false");
+        });
+      }
+      buttons.forEach(function (b) {
+        b.addEventListener("click", function () {
+          var theme = b.dataset.themeChoice;
+          try { window.localStorage.setItem("theme", theme); } catch (e) { /* storage switched off: the choice lasts for this page only */ }
+          if (theme === "dark") document.documentElement.setAttribute("data-theme", "dark");
+          else document.documentElement.removeAttribute("data-theme");
+          show();
+        });
+      });
+      window.addEventListener("pageshow", show);
+      window.addEventListener("storage", show);
+      show();
+    })();
+  </script>
+{% endblock %}

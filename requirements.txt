@@ -21,9 +21,10 @@ httpx>=0.27
 sniffio>=1.3            # httpcore imports it on EVERY async request; when it is missing the failed import scans sys.path each time (measured: ~half the event-loop CPU of the live-results fetchers)
 timezonefinder>=6.5
 pdfplumber>=0.11
-pypdf>=6.21.4              # daily collection of original public polling toplines (reads PDFs fetched from the web: 6.21.4 closes the long-runtime / memory advisories)
+pypdf>=7.2.0              # daily collection of original public polling toplines (reads PDFs fetched from the web: 7.2.0 closes GHSA-vxwm-8m4v-3m2w, crafted CMap memory use; 6.21.4 closed the long-runtime / memory advisories)
 beautifulsoup4>=4.12
 openpyxl>=3.1
+xlrd>=2.0.1                   # old .xls files: Alabama's certified precinct results (ingestion/certified_readers.py), Taiwan local results
 reportlab>=4.0
 
 # Security floors for packages reached only through the ones above (CODEBASE_AUDIT.md A14, OSV advisories checked 2026-10-22).

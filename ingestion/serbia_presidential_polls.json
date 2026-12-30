@@ -7,8 +7,9 @@
    "fieldDateRaw": "ended 30 November 2026",
    "sampleSize": null,
    "candidatePct": {"Radomir Saičić": 65.0},
+   "inAverage": false,
    "sourceUrl": "https://www.intellinews.com/serbia-s-student-list-enjoys-strong-support-ahead-of-presidential-election-poll-shows-489892/",
-   "note": "NSPM's 30 November survey: only Radomir Saičić's figure (about 65%) has been published; no sample size or other candidates' figures were released."
+   "note": "Latenta's figures are its projection from a survey, as shares of all ballots; it expects turnout of about 40%. NSPM's 30 November figure is listed but not averaged: it assumed an SNS candidate, and only Radomir Saičić's share (about 65%) was published."
   }
  ]
 }

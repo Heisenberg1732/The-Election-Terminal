@@ -1,4 +1,4 @@
-"""Loads Wisconsin's municipal results for 3 November 2026 from the Elections Commission's certified "Ward by Ward Report" spreadsheets.
+"""Loads Wisconsin's municipal results for 3 November 2026, and the 11 August partisan primary, from the Elections Commission's certified "Ward by Ward Report" spreadsheets.
 
 The Commission's site refuses automated downloads, so both files (the offices and the statewide referendum questions) are saved by hand in a browser from
 https://elections.wi.gov/election-result/november-3-2026-general-election-results and passed in. Each sheet is one contest, one row per group of wards, naming the county and the
@@ -9,6 +9,9 @@ the vote is missing from the app is left out and reported; an app candidate the 
 
     python -m ingestion.load_wisconsin_ward_results FILE FILE            # check the files, write nothing
     python -m ingestion.load_wisconsin_ward_results FILE FILE --apply    # store the municipal rows (safe to re-run; run it on the server too)
+    python -m ingestion.load_wisconsin_ward_results FILE --primary       # the 11 August "Partisan Primary ... All State Contests" workbook
+
+A primary sheet is one party's contest ("GOVERNOR - Republican"). Sheets for a party or office the app holds no primary for are counted and left out.
 """
 from __future__ import annotations
 
@@ -27,6 +30,11 @@ from ingestion.load_municipal_results import load_rows
 
 STATE = "55"
 ELECTION_DATE = date(2026, 11, 3)
+PRIMARY_DATE = date(2026, 8, 11)
+PRIMARY_SOURCE_NAME = "Wisconsin Elections Commission ward-by-ward report (August 11 primary)"
+PRIMARY_SOURCE_URL = "https://elections.wi.gov/elections/election-results"
+PRIMARY_TITLE = re.compile(r"^(?P<office>.+?) - (?P<party>Republican|Democratic|Libertarian|Constitution|Wisconsin Green)$")
+PARTIES = {"Republican": "REP", "Democratic": "DEM"}
 SOURCE_NAME = "Wisconsin Elections Commission ward-by-ward report"
 SOURCE_URL = "https://elections.wi.gov/election-result/november-3-2026-general-election-results"
 WARDS = re.compile(r"(?i)^(town|village|city) of (.+?)\s+wards?\s+[0-9A-Z ,&\-]+$")
@@ -35,7 +43,8 @@ SPELLINGS = {"fontana": "fontanaongenevalake"}
 # A candidate as the app spells them -> as the certified report does (each is the same district, and the same votes).
 CANDIDATE_SPELLINGS = {"Samuel Guerreo": "Sam Guerrero", "Dan J. Bukiewicz": "Daniel J. Bukiewicz", "Chris Able": "Christopher Able", "Robin Kreibich": "Rob Kreibich",
                        "John Donahue": "John Donohue"}
-OFFICES = {"ATTORNEY GENERAL": OfficeType.ATTORNEY_GENERAL, "SECRETARY OF STATE": OfficeType.SECRETARY_OF_STATE}
+OFFICES = {"ATTORNEY GENERAL": OfficeType.ATTORNEY_GENERAL, "SECRETARY OF STATE": OfficeType.SECRETARY_OF_STATE,
+           "GOVERNOR": OfficeType.GOVERNOR, "LIEUTENANT GOVERNOR": OfficeType.LIEUTENANT_GOVERNOR}        # the last two have sheets of their own only in a primary
 DISTRICTS = (
     (re.compile(r"^REPRESENTATIVE IN CONGRESS DISTRICT (\d+)$"), OfficeType.HOUSE, 2),
     (re.compile(r"^STATE SENATOR DISTRICT (\d+)$"), OfficeType.STATE_LEG_UPPER, 3),
@@ -80,7 +89,7 @@ def contests(path: str) -> list[dict]:
         names = [str(table[head + 1][j]).strip() for j in columns]
         rows, county, county_totals, office_total = [], None, {}, None
         for row in table[head + 2:]:
-            first = str(row[0]).strip() if row[0] else ""
+            first = str(row[0]).strip() if row and row[0] else ""
             label = str(row[1]).strip() if len(row) > 1 and row[1] else ""
             if not first and not label:
                 continue
@@ -162,12 +171,29 @@ def races_for(db, contest: dict, races: list[Race]) -> list[tuple[Race, list[str
     return [(matches[0], headings) for matches, headings in found]
 
 
-def municipal_rows(db, parsed: list[dict]) -> tuple[list[dict], list[str]]:
+def primary_races(db, contest: dict, races: list[Race]) -> list[tuple[Race, list[str]]]:
+    """The one race a party's primary sheet belongs to, or nothing when the app holds no primary for that party and office."""
+    title = PRIMARY_TITLE.match(contest["title"])
+    if not title:
+        raise ValueError(f"unknown primary contest {contest['title']!r}")
+    party = PARTIES.get(title.group("party"))
+    of_party = [r for r in races if r.party == party] if party else []
+    if not of_party:
+        return []
+    try:
+        return races_for(db, {**contest, "title": title.group("office")}, of_party)
+    except ValueError as error:
+        if str(error).endswith(": 0 races in the app"):
+            return []
+        raise
+
+
+def municipal_rows(db, parsed: list[dict], primary: bool = False) -> tuple[list[dict], list[str]]:
     """Rows for load_rows, and notes: races left out, app candidates the report does not have, and certified totals more than 2% from the figure the app already shows."""
     lookup = municipalities()
     races = (db.query(Race).options(joinedload(Race.office), joinedload(Race.candidates)).join(Office)
-             .filter(Office.state_fips == STATE, Race.election_date == ELECTION_DATE).all())
-    out, notes, used = [], [], set()
+             .filter(Office.state_fips == STATE, Race.election_date == (PRIMARY_DATE if primary else ELECTION_DATE)).all())
+    out, notes, used, unheld = [], [], set(), 0
     for contest in parsed:
         places: dict[str, list[int]] = {}
         for county, label, values in contest["rows"]:
@@ -176,12 +202,22 @@ def municipal_rows(db, parsed: list[dict]) -> tuple[list[dict], list[str]]:
             if geoid is None:
                 raise ValueError(f"{contest['title']}: no municipality on the map for {label!r} in {county} County")
             places[geoid] = [a + b for a, b in zip(places.get(geoid, [0] * len(values)), values)]
-        for race, headings in races_for(db, contest, races):
+        matched_races = primary_races(db, contest, races) if primary else races_for(db, contest, races)
+        unheld += not matched_races
+        for race, headings in matched_races:
             if race.id in used:
                 raise ValueError(f"race {race.id} matches two sheets")
             used.add(race.id)
             held = _statewide(db, race.id)
             matched = {c: column_for(c.name, headings) for c in race.candidates if not c.withdrawn}
+            for index in set(matched.values()) - {None}:           # the same person entered twice: the entry holding the votes is the one the map shows
+                twins = [c for c, i in matched.items() if i == index]
+                voted = [c for c in twins if held.get(c.id)]
+                if len(twins) > 1 and len(voted) == 1:
+                    for c in twins:
+                        if c is not voted[0]:
+                            del matched[c]
+                            notes.append(f"race {race.id} ({contest['title']}): {c.name!r} is a second, empty entry for {voted[0].name!r}")
             columns = {c.id: i + 1 for c, i in matched.items() if i is not None}
             if len(set(columns.values())) != len(columns):
                 raise ValueError(f"race {race.id}: two of the app's candidates are the same person in the report")
@@ -200,7 +236,14 @@ def municipal_rows(db, parsed: list[dict]) -> tuple[list[dict], list[str]]:
             for geoid, values in places.items():
                 for candidate_id, column in columns.items():
                     out.append({"race_id": str(race.id), "geoid": geoid, "candidate_id": str(candidate_id), "votes": str(values[column]), "total_votes": str(values[0]),
-                                "pct_reporting": "1", "is_final": "true", "source_name": SOURCE_NAME, "source_url": SOURCE_URL})
+                                "pct_reporting": "1", "is_final": "true", "source_name": PRIMARY_SOURCE_NAME if primary else SOURCE_NAME,
+                                "source_url": PRIMARY_SOURCE_URL if primary else SOURCE_URL})
+    if unheld:
+        notes.append(f"{unheld} sheets are for a party or office the app holds no race for")
+    if primary:
+        missing = [r.id for r in races if r.id not in used]
+        if missing:
+            notes.append(f"app races with no sheet: {missing}")
     return out, notes
 
 
@@ -208,13 +251,14 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("files", nargs="+", help="the downloaded Ward by Ward Report spreadsheets")
     parser.add_argument("--apply", action="store_true", help="store the rows (otherwise only check)")
+    parser.add_argument("--primary", action="store_true", help="the files are the 11 August partisan primary report")
     args = parser.parse_args(argv)
     parsed = [contest for path in args.files for contest in contests(path)]
     from app.db import SessionLocal
 
     db = SessionLocal()
     try:
-        rows, notes = municipal_rows(db, parsed)
+        rows, notes = municipal_rows(db, parsed, args.primary)
         result = load_rows(db, rows, dry_run=not args.apply)
     finally:
         db.close()

@@ -1,10 +1,17 @@
 {
   "year": 2026,
-  "states": {"05": "AR", "17": "IL", "26": "MI", "34": "NJ", "36": "NY", "39": "OH", "42": "PA"},
+  "states": {"05": "AR", "17": "IL", "26": "MI", "27": "MN", "34": "NJ", "36": "NY", "39": "OH", "42": "PA", "55": "WI"},
   "database": "data/election.db",
   "output": "output/municipal_weekly_check",
   "max_requests": 300,
+  "manual_check": [
+    {"state": "WI", "url": "https://elections.wi.gov/elections-voting/results"},
+    {"state": "WI", "url": "https://elections.wi.gov/"}
+  ],
   "sources": [
+    {"url": "https://www.sos.mn.gov/election-administration-campaigns/data-maps/election-results/"},
+    {"url": "https://electionresults.sos.mn.gov/Select/DownloadFiles"},
+    {"url": "https://www.sos.mn.gov/election-administration-campaigns/data-maps/precinct-maps-data/"},
     {"url": "https://www.sos.arkansas.gov/elections/research/election-results"},
     {"url": "https://elections.ny.gov/election-results"},
     {"county_fips": "36055", "url": "https://www.monroecounty.gov/elections-results"},

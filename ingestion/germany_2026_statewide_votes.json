@@ -1,0 +1,64 @@
+{
+ "note": "Party-list (second) votes of the 2026 German state elections, from the results table of each state's Wikipedia article (the state returning officers' figures), read 2026-12-30. valid_votes is every party in that table together.",
+ "states": {
+  "baden_wurttemberg": {
+   "article": "2026 Baden-Württemberg state election",
+   "valid_votes": 5374834,
+   "parties": {
+    "Grüne": 1623156,
+    "CDU": 1595844,
+    "AfD": 1010449,
+    "SPD": 298278,
+    "Linke": 237062,
+    "FDP": 235599
+   }
+  },
+  "berlin": {
+   "article": "2026 Berlin state election",
+   "valid_votes": 1825672,
+   "parties": {
+    "Linke": 468391,
+    "CDU": 342746,
+    "AfD": 296718,
+    "Grüne": 260896,
+    "SPD": 221116
+   }
+  },
+  "mecklenburg_vorpommern": {
+   "article": "2026 Mecklenburg-Vorpommern state election",
+   "valid_votes": 1015323,
+   "parties": {
+    "AfD": 388026,
+    "SPD": 360393,
+    "Linke": 66388,
+    "Grüne": 57587,
+    "CDU": 49629
+   }
+  },
+  "rheinland_pfalz": {
+   "article": "2026 Rhineland-Palatinate state election",
+   "valid_votes": 2028230,
+   "parties": {
+    "CDU": 627954,
+    "SPD": 525807,
+    "AfD": 394756,
+    "Grüne": 160073,
+    "Linke": 88983,
+    "Freie Wähler": 84972,
+    "FDP": 42063
+   }
+  },
+  "sachsen_anhalt": {
+   "article": "2026 Saxony-Anhalt state election",
+   "valid_votes": 1315315,
+   "parties": {
+    "AfD": 576037,
+    "CDU": 226622,
+    "SPD": 122303,
+    "Grüne": 117498,
+    "Linke": 112541,
+    "BSW": 69291
+   }
+  }
+ }
+}

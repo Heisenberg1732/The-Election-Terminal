@@ -21,17 +21,18 @@ from __future__ import annotations
 _PHOTO_DIR = "/static/images/serbia_candidates/"
 
 # number, short name, full ballot name, ballot carrier, photo, colour, minority
+# The Student List's ballot name carries nobody: its row shows the person it put forward for prime minister (Dejan Šoškić, 23 December 2026).
 _LISTS_2026 = [
     (1, "SNS", "Aleksandar Vučić – United Serbia", "Aleksandar Vučić", "aleksandar_vucic", "#242970", False),
     (2, "SPS", "Ivica Dačić – Factor of Stability!", "Ivica Dačić", "ivica_dacic", "#EB1B23", False),
-    (3, "Student List", "Student List – Students Are Winning", None, None, "#A81A32", False),
+    (3, "Student List", "Student List – Students Are Winning", "Dejan Šoškić", None, "#A81A32", False),
     (4, "SDP–CDP", "Rasim Ljajić – Humane (SDP–CDP)", "Rasim Ljajić", "rasim_ljajic", "#FE6631", True),
     (5, "SVM", "Alliance of Vojvodina Hungarians – Dr. Bálint Pásztor", "Bálint Pásztor", "balint_pasztor", "#00732B", True),
     (6, "SPP", "Usame Zukorlić (SPP) Movement for Unification", "Usame Zukorlić", "usame_zukorlic", "#16321B", True),
     (7, "Russian Party", "Russian Party – Serbia into BRICS – Slobodan Nikolić", "Slobodan Nikolić", "slobodan_nikolic", "#0D3B66", True),
     (8, "NADA", "Authentic Right – Dr. Miloš Jovanović", "Miloš Jovanović", "milos_jovanovic", "#616264", False),
     (9, "European Serbia", "European Serbia – Marinika Tepić – Zdravko Ponoš", "Marinika Tepić & Zdravko Ponoš", "marinika_tepic", "#14458C", False),
-    (10, "SDA Sandžaka", "SDA Sandžaka – Protectors of Sandžak", None, None, "#069443", True),
+    (10, "SDA Sandžaka", "SDA Sandžaka – Protectors of Sandžak", "Sulejman Ugljanin", None, "#069443", True),
     (11, "PSS–BK", "Bogoljub Karić – Strength of Serbia Movement – BK", "Bogoljub Karić", "bogoljub_karic", "#002F66", False),
     (12, "Ćale", "Pa, This is for You – Petar Đurić – Prime Minister of Serbia", "Petar Đurić", None, "#000000", False),
     (13, "LZS", "Liberal-Green Party – For a Free and Cleaner Serbia", None, None, "#008000", False),

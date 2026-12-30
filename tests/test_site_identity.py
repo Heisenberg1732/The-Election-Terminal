@@ -23,10 +23,10 @@ def test_pictures_are_square_and_large_enough():
 
 def test_pages_describe_themselves_for_search_and_link_previews():
     client = TestClient(app)
-    page = client.get("/faq").text
+    page = client.get("/").text
     head = page.split("</head>")[0]
     for tag in ('<meta name="description" content="Interactive election maps', '<meta property="og:description"', '<meta property="og:title"',
-                '<meta property="og:image" content="https://theelectionterminal.com/static/images/app/share.png', '<link rel="canonical" href="https://theelectionterminal.com/faq">',
+                '<meta property="og:image" content="https://theelectionterminal.com/static/images/app/share.png', '<link rel="canonical" href="https://theelectionterminal.com/">',
                 '<link rel="icon" href="/favicon.ico"'):
         assert tag in head, tag
     icon = client.get("/favicon.ico")
@@ -61,7 +61,8 @@ def test_search_engines_are_told_which_pages_there_are():
     client = TestClient(app)
     assert "Sitemap: https://theelectionterminal.com/sitemap.xml" in client.get("/robots.txt").text
     sitemap = client.get("/sitemap.xml").text
-    for path in ("/", "/polls", "/faq"):
+    assert "/faq" not in sitemap
+    for path in ("/", "/polls"):
         assert f"<loc>https://theelectionterminal.com{path}</loc>" in sitemap
         assert client.get(path).status_code == 200
 
@@ -72,3 +73,13 @@ def test_views_inside_the_home_page_are_not_listed_by_search_engines():
     assert '<link rel="canonical" href="https://theelectionterminal.com/">' in home and "noindex" not in home
     view = client.get("/?country=GMB").text.split("</head>")[0]
     assert '<meta name="robots" content="noindex, follow">' in view and 'rel="canonical"' not in view
+
+
+def test_the_faq_is_not_a_search_result_and_a_listed_one_opens_the_main_screen():
+    client = TestClient(app)
+    head = client.get("/faq").text.split("</head>")[0]
+    assert '<meta name="robots" content="noindex, follow">' in head and 'rel="canonical"' not in head
+    answer = client.get("/faq", headers={"referer": "https://www.google.com/"}, follow_redirects=False)
+    assert (answer.status_code, answer.headers["location"]) == (302, "/")
+    # The site's own FAQ link still opens the FAQ.
+    assert client.get("/faq", headers={"referer": "https://theelectionterminal.com/"}, follow_redirects=False).status_code == 200

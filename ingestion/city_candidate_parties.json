@@ -1,0 +1,138 @@
+{
+  "_about": "Personal party affiliations of city mayoral candidates that a source states outright (registration, party membership or office, a run under that party, or an outlet or the candidate calling them that). Endorsements and donations do not count. A candidate not listed here or in the city's own file stays NP. The loader merges these into the city files. IND = says they are an independent or has no party preference. Reviewed 2026-12-29.",
+  "cities": {
+    "75": {
+      "Jim Ross": {
+        "party": "IND",
+        "says": "Office told Ballotpedia in August 2025 that Ross was an independent",
+        "source": "https://ballotpedia.org/Jim_Ross_(Mayor_of_Arlington,_Texas)"
+      },
+      "Hunter Crow": {
+        "party": "DEM",
+        "says": "Tarrant County Democratic Party Precinct 2425 chair",
+        "source": "https://fortworthreport.org/2026/04/14/jim-ross-steve-cavender-in-the-spotlight-for-arlington-mayoral-race-here-are-some-of-the-big-issues"
+      }
+    },
+    "76": {
+      "Rick Erickson": {
+        "party": "REP",
+        "says": "Campaign site: 'Proud conservative, Republican'; News-Press: describes himself as a conservative Republican",
+        "source": "https://ericksonformayor.com"
+      }
+    },
+    "80": {
+      "Yair Gersten": {
+        "party": "DEM",
+        "says": "KPBS: 'also a registered Democrat'",
+        "source": "https://www.kpbs.org/news/politics/2026/06/02/live-election-results-chula-vista-mayor"
+      }
+    },
+    "81": {
+      "Rod Vilhauer": {
+        "party": "REP",
+        "says": "Dallas Observer: 'Republican lawmakers and candidates like Vilhauer'",
+        "source": "https://www.dallasobserver.com/news/frisco-voters-reject-anti-muslim-immigrant-rhetoric-as-vilhauer-falls-in-mayoral-race-40687542/"
+      }
+    },
+    "82": {
+      "Adam Price": {
+        "party": "DEM",
+        "says": "Chairman of Henderson Democrats",
+        "source": "https://nevadacurrent.com/2026/05/14/four-challengers-seeking-to-oust-henderson-mayor"
+      }
+    },
+    "83": {
+      "Maksim Egorov": {
+        "party": "IND",
+        "says": "Listed with 'No Political Party'",
+        "source": "https://en.wikipedia.org/wiki/2026_Irvine_mayoral_election"
+      }
+    },
+    "88": {
+      "Bob DeVore": {
+        "party": "REP",
+        "says": "Past Republican nominee for Louisville mayor",
+        "source": "https://en.wikipedia.org/wiki/2026_Louisville_mayoral_election"
+      }
+    },
+    "91": {
+      "Adam Miller": {
+        "party": "DEM",
+        "says": "ABC7: 'A lifelong Democrat'",
+        "source": "https://abc7.com/post/la-mayors-race-tech-entrepreneur-adam-miller-believes-he-can-fix-citys-problems/19083349"
+      }
+    },
+    "95": {
+      "Mindy Pechenuk": {
+        "party": "REP",
+        "says": "Local News Matters: 'is a Republican'",
+        "source": "https://localnewsmatters.org/2026/10/16/oakland-mayoral-election-2026-candidates/"
+      }
+    },
+    "96": {
+      "Steven Giordano": {
+        "party": "DEM",
+        "says": "Ran as a Democrat for St. Lucie County sheriff in 2024",
+        "source": "https://wptv.com/news/political/elections-local/richard-del-toro-wins-race-for-st-lucie-county-sheriff"
+      }
+    },
+    "98": {
+      "Devon T. Reese": {
+        "party": "DEM",
+        "says": "Listed with 'Party affiliation: Democratic'",
+        "source": "https://en.wikipedia.org/wiki/2026_Reno_mayoral_election"
+      }
+    },
+    "A1": {
+      "Alexi Giannoulias": {
+        "party": "DEM",
+        "says": "Wikipedia biography gives Democratic as their party",
+        "source": "https://en.wikipedia.org/wiki/Alexi_Giannoulias"
+      },
+      "George Cardenas": {
+        "party": "DEM",
+        "says": "Wikipedia biography gives Democratic as their party",
+        "source": "https://en.wikipedia.org/wiki/George_Cardenas"
+      },
+      "Joe Holberg": {
+        "party": "DEM",
+        "says": "Wikipedia biography gives Democratic as their party",
+        "source": "https://en.wikipedia.org/wiki/Joe_Holberg"
+      },
+      "Maria Pappas": {
+        "party": "DEM",
+        "says": "Wikipedia biography gives Democratic as their party",
+        "source": "https://en.wikipedia.org/wiki/Maria_Pappas"
+      },
+      "Mike Quigley": {
+        "party": "DEM",
+        "says": "Wikipedia biography gives Democratic as their party",
+        "source": "https://en.wikipedia.org/wiki/Mike_Quigley"
+      },
+      "Susana Mendoza": {
+        "party": "DEM",
+        "says": "Wikipedia biography gives Democratic as their party",
+        "source": "https://en.wikipedia.org/wiki/Susana_Mendoza"
+      },
+      "Zoe Ma": {
+        "party": "GRN",
+        "says": "Chair of the Cook County Green Party",
+        "source": "https://en.wikipedia.org/wiki/2027_Chicago_mayoral_election"
+      }
+    },
+    "A2": {
+      "Brett Hulsey": {
+        "party": "DEM",
+        "says": "Wikipedia biography gives Democratic as their party",
+        "source": "https://en.wikipedia.org/wiki/Brett_Hulsey"
+      }
+    },
+    "A8": {
+      "Wes Rogers": {
+        "party": "DEM",
+        "says": "Wikipedia biography gives Democratic as their party",
+        "source": "https://en.wikipedia.org/wiki/Wes_Rogers"
+      }
+    }
+  }
+}

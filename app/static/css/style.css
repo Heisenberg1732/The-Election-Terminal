@@ -670,6 +670,10 @@ main { height: 100%; overflow-y: auto; }
    1px white border swallows the Aleutians and the other small islands, so theirs is thinner. */
 .state-path.state-path-inset { stroke-width: 0.3px; }
 .state-path:hover, .county-path:hover { opacity: 0.8; }
+/* County <-> Municipality: the units that were on screen fade away over the new ones (map_app.js, dissolveSubdivisions). */
+.subdivision-ghost { pointer-events: none; animation: subdivision-dissolve 520ms ease-in-out forwards; }
+.subdivision-ghost path { pointer-events: none; transition: none; }
+@keyframes subdivision-dissolve { from { opacity: 1; } to { opacity: 0; } }
 /* World map landing screen -- every country is a plain, non-interactive
    gray shape except the United States (see map_app.js's renderWorld),
    which alone gets the pointer cursor/hover feedback and a real tooltip.
@@ -998,6 +1002,17 @@ main { height: 100%; overflow-y: auto; }
 /* No race for the currently-selected office this cycle — not drillable. */
 .state-path.no-data { cursor: default; }
 .state-path.no-data:hover { opacity: 1; }
+.state-mode.local-place-mode #cities-legend { display: none; }
+/* A city's primary has three or more candidates to tell apart: the key shows them all without scrolling. */
+.state-mode.local-place-mode #margin-legend-panel:not(.collapsed) .margin-legend-body { max-height: 13rem; }
+
+/* A city with a local election: a pin on the Local Elections map, its name in a bubble that opens it (map_app.js). */
+.local-pin { cursor: pointer; outline: none; }
+.local-pin-stem { stroke: #4a5568; stroke-width: 1.5px; }
+.local-pin-bubble, .local-pin-dot { stroke: #ffffff; stroke-width: 1.5px; filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.35)); }
+.local-pin-name { fill: #ffffff; font-size: 12px; font-weight: 700; pointer-events: none; user-select: none; }
+.local-pin-leaders { pointer-events: none; }
+.local-pin:hover .local-pin-bubble, .local-pin:focus-visible .local-pin-bubble { stroke: #f5b301; stroke-width: 2.5px; }
 /* The real line where a split-timezone state's regions meet (see
    app/geo/timezone_boundary.py) — dashed and dark so it reads as a
    geographic marker distinct from both the plain county borders and any
@@ -2759,13 +2774,13 @@ main { height: 100%; overflow-y: auto; }
 .app-layout.country-mode.national-shell-mode.national-shell-sidebars { grid-template-columns: var(--left-col-width) 1fr var(--right-col-width); }
 .app-layout.country-mode.national-shell-mode.national-shell-sidebars #uk27-office-toggle { display: flex; }
 /* The 2027 U.S. map (the three governorships) offers Governor only -- no other office, and no data/poll tools of the 2026 cycle. */
-body.us-2027-mode #national-office-toggle [data-office]:not([data-office="GOVERNOR"]):not([data-office="SENATE_SPECIAL"]):not([data-office="STATE_LEGISLATIVE"]),
+body.us-2027-mode #national-office-toggle [data-office]:not([data-office="GOVERNOR"]):not([data-office="SENATE_SPECIAL"]):not([data-office="STATE_LEGISLATIVE"]):not([data-office="LOCAL_ELECTIONS"]),
 /* The special U.S. Senate election is a 2027 contest (Minnesota): its menu entry exists only on the 2027 map. */
 body:not(.us-2027-mode) #national-office-toggle [data-office="SENATE_SPECIAL"],
 body.us-2027-mode #nav-dropdown-dataviz,
 body.us-2027-mode .polls-nav-link { display: none; }
-/* The 2028 U.S. map offers Senate, House and Governor (under "Other Election Maps") and the three presidential maps, and no data or poll tools of the 2026 cycle. */
-body.us-2028-mode #national-office-toggle [data-office]:not([data-office="SENATE"]):not([data-office="HOUSE"]):not([data-office="GOVERNOR"]):not([data-office="STATE_LEGISLATIVE"]):not([data-office^="PRES_"]),
+/* The 2028 U.S. map offers Senate, House, Governor and the city elections (under "Other Election Maps") and the three presidential maps, and no data or poll tools of the 2026 cycle. */
+body.us-2028-mode #national-office-toggle [data-office]:not([data-office="SENATE"]):not([data-office="HOUSE"]):not([data-office="GOVERNOR"]):not([data-office="STATE_LEGISLATIVE"]):not([data-office="LOCAL_ELECTIONS"]):not([data-office^="PRES_"]),
 body.us-2028-mode #nav-dropdown-dataviz,
 body.us-2028-mode .polls-nav-link { display: none; }
 .nav-label-2028 { display: none; }
@@ -3261,6 +3276,8 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 /* A race nobody can still win outright: not "too close", just certain to go to a runoff -- the same amber family as Too Close, a deeper tone so the two never read as one. */
 .nz-electorate-status.called { margin: 0.5rem 0 0.2rem; font-size: 0.8rem; font-weight: 700; color: #1a1a2e; }
 .call-state-runoff { background: #fde8c8; color: #8a4b00; border: 1px solid #e0a35a; }
+/* An officially nonpartisan city's bubble, on its own line between "Citywide Results" and the candidates (addNonpartisanPill, map_app.js). */
+.nonpartisan-pill { display: table; margin: 0.1rem 0 0.65rem; padding: 0.22rem 0.75rem; border-radius: 999px; border: 1px solid #c7cbd8; background: #eef0f5; color: #3b4058; font-size: 0.8rem; font-weight: 600; }
 /* "Leads by N votes", at the bottom of the leading candidate's row (leadMarginHtml); full width so it sits under a flex-wrapped row's vote bar. */
 .lead-margin {
   flex-basis: 100%;
@@ -3846,9 +3863,15 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .population3d-note { position: absolute; top: 0.5rem; left: 50%; transform: translateX(-50%); width: max-content; max-width: min(30rem, 52%); padding: 0.25rem 0.55rem;
   border-radius: 4px; background: rgba(255, 255, 255, 0.86); text-align: center; font-size: 0.68rem; line-height: 1.4; color: #4a5160; pointer-events: none; }
 .swing-map-mode .population3d-note { top: 5.2rem; }                                          /* the Swing Map's own bar takes the top */
-#map:has(> .population3d-host) > svg.app-svg { visibility: hidden; }
+/* The flat map steps aside only once the model has drawn (population-3d-drawn), so switching never shows a blank frame; its colours are read without their own fade (the model fades instead). */
+.population3d-host:not(.population3d-drawn) { background: transparent; }
+/* closing: nothing on it answers, and for its last moments the model fades away over the flat map already standing underneath */
+.population3d-host.population3d-closing { pointer-events: none; }
+.population3d-host.population3d-fading { background: transparent; opacity: 0; transition: opacity 180ms linear; }
+#map:has(> .population3d-host) > svg.app-svg path { transition: none !important; }
+#map:has(> .population3d-host.population3d-drawn:not(.population3d-fading)) > svg.app-svg { visibility: hidden; }
 /* Overseas and island insets are part of the model; their flat frames step aside. */
-#map:has(> .population3d-host) #map-widget-layer :is(.japan-okinawa-inset, .spain-overseas-panel, .denmark-overseas-panel) { visibility: hidden; }
+#map:has(> .population3d-host.population3d-drawn:not(.population3d-fading)) #map-widget-layer :is(.japan-okinawa-inset, .spain-overseas-panel, .denmark-overseas-panel) { visibility: hidden; }
 
 /* "Subdivision by: County | Municipality" -- offered only on the states with a municipal map (JS sets .has-subdivisions from /api/subdivisions) and only on a U.S. state map. */
 #subdivision-toggle { display: none; flex-wrap: wrap; }
@@ -4432,7 +4455,9 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 }
 .poll-bar-fill.dem { background: #2166ac; }
 .poll-bar-fill.rep { background: #b2182b; }
-.poll-bar-fill.ind { background: #1a9850; }
+.poll-bar-fill.ind { background: #7b3fa0; }
+.poll-bar-fill.lib { background: #f0b400; }
+.poll-bar-fill.grn { background: #4fae2e; }
 .poll-bar-fill.other { background: #888; }
 .poll-bar-pct { flex: 0 0 auto; font-size: 0.75rem; color: #555; white-space: nowrap; }
 /* Bounded, independently-scrollable region for the sidebar's own polling

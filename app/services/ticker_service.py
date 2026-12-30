@@ -51,6 +51,8 @@ from app.models.election import (
     RaceStatus,
     ResultSnapshot,
 )
+from app.services import early_first_estimate
+from app.services.local_places import MAYOR_FIPS
 from app.services import calendar_service, polling_service, race_calling_service, story_grouping
 from app.services.snapshot_selection import authoritative_snapshots
 
@@ -82,7 +84,7 @@ def _office_label(office: Office) -> str:
     if office.type == OfficeType.SENATE:
         return "Senate"
     if office.type == OfficeType.GOVERNOR:
-        return "Governor"
+        return "Mayor" if office.state_fips in MAYOR_FIPS else "Governor"
     if office.type == OfficeType.LIEUTENANT_GOVERNOR:
         return "Lieutenant Governor"
     if office.type == OfficeType.ATTORNEY_GENERAL:
@@ -176,8 +178,12 @@ def _result_items(db: Session, now_et: datetime) -> list[dict]:
             kind = "result_called"
         else:
             pct = f"{leader.vote_pct * 100:.2f}%" if leader.vote_pct is not None else "—"
-            reporting = f"{leader.pct_reporting * 100:.2f}%" if leader.pct_reporting is not None else "—"
-            text = f"{state.name} {office_label}: {leader_cand.name} ({_party_short(leader_cand.party)}) leads {pct} — {reporting} reporting"
+            reporting = f"{leader.pct_reporting * 100:.2f}% reporting" if leader.pct_reporting is not None else "— reporting"
+            # Where early votes post before precincts, the share of precincts says nothing about the share of the vote: show what the results panel shows.
+            estimate = early_first_estimate.vote_estimate(early_first_estimate.remaining_by_parish(db, race), sum(s.votes or 0 for s in latest), leader.pct_reporting, False)
+            if estimate:
+                reporting = f"{estimate[1] * 100:.0f}% expected vote in"
+            text = f"{state.name} {office_label}: {leader_cand.name} ({_party_short(leader_cand.party)}) leads {pct} — {reporting}"
             kind = "result_live"
 
         items.append({

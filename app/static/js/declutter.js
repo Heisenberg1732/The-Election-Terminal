@@ -9,7 +9,7 @@
 
   const HIDDEN = "declutter-hidden";
   const FINISHED_TEXT = "100% Expected Vote In";
-  const FINISHED_LEFT = "0 Votes Estimated Remaining";
+  const FINISHED_LEFT = "0 Votes Left";
   const STATE_RE = /\b(loading|unavailable|not available|could not|couldn.t|failed|not enough|not yet|no [a-z'’ ]{0,40}(found|available|yet|published|reported|counted|registered|announced|proclaimed|named))\b/i;
   const PLAIN_STATUS_RE = /^no (votes|results?)( cast| counted)? yet\.?$/i;
   const VOTER_DATA_RE = /\bturnout\b|registered voters|ballots cast|formal votes/i;
@@ -30,7 +30,7 @@ const REPORTING_STATUS_RE = /\d+(\.\d+)?\s*%|\bseats? declared\b/i;
   }
 
   function process(root) {
-    // Every count-progress block reads the same in every election, past, present and future: the green bar, "X% Expected Vote In", and under it "N Votes Estimated Remaining" (the old separate
+    // Every count-progress block reads the same in every election, past, present and future: the green bar, "X% Expected Vote In", and under it "N Votes Left" (the old separate
     // votes-left line is merged into this one). Only a line that carries both a share and a votes-left figure is rewritten -- a missing figure is never invented.
     const tenths = (v) => { const n = parseFloat(v); return n >= 100 ? "100" : (Math.floor(n * 10) / 10).toFixed(1); };          // one decimal, never rounded up to 100
     const barFor = (pct) => { const bar = document.createElement("div"); bar.className = "reporting-bar"; bar.dataset.dc = "1"; bar.innerHTML = `<div class="reporting-bar-fill" style="width:${Math.min(100, Math.max(0, parseFloat(pct)))}%"></div>`; return bar; };
@@ -52,7 +52,7 @@ const REPORTING_STATUS_RE = /\d+(\.\d+)?\s*%|\bseats? declared\b/i;
       const beside = !own && previous ? /^(\d+(?:\.\d+)?)\s*%/.exec(previous.textContent.trim()) : null;
       const pct = own ? own[1] : beside ? beside[1] : null;
       if (pct == null) return;
-      el.textContent = `${left[1]} Votes Estimated Remaining`;
+      el.textContent = `${left[1]} Votes Left`;
       el.setAttribute("data-dc", "1");
       let line = beside ? previous : newLine("reporting", "");
       line.textContent = `${tenths(pct)}% Expected Vote In`;

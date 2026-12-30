@@ -68,7 +68,10 @@ def build_from_polls(polls: list[client.SerbiaPoll]) -> dict:
 
 def main() -> None:
     STATIC_DATA_DIR.mkdir(parents=True, exist_ok=True)
-    data = build_from_polls(client.fetch_and_parse())
+    polls = client.fetch_and_parse()
+    if not polls:
+        raise RuntimeError("no Serbian polls could be read (page unreachable, or its table has changed): keeping the file already there")
+    data = build_from_polls(polls)
     atomic_write_json(STATIC_DATA_DIR / "serbia_polls.json", data)           # a reader never sees a half-written file; the previous file stays if this fails
     print(f"Wrote serbia_polls.json ({len(data['polls'])} polls, {len(data['averaged'])} lists)")
 

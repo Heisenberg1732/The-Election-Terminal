@@ -99,7 +99,8 @@ def check_import() -> str:
 
 
 def check_tests(pending: list[str]) -> str:
-    tests = ["tests/test_security.py"] + [f for f in pending if re.fullmatch(r"tests/(?:[^/]+/)*test_[^/]+\.py", f) and not f.startswith("tests/browser/") and f != "tests/test_security.py"]
+    always = ["tests/test_security.py", "tests/test_vote_shares.py"]        # every publish: the site's safety rules, and every list of shares adding to 100
+    tests = always + [f for f in pending if re.fullmatch(r"tests/(?:[^/]+/)*test_[^/]+\.py", f) and not f.startswith("tests/browser/") and f not in always]
     for attempt in (1, 2):                       # a test that stalls once (a timing flaw, a busy laptop) gets one more run
         try:
             result = run([sys.executable, "-m", "pytest", "-q", "-p", "no:cacheprovider", "-o", "faulthandler_timeout=150", *tests], timeout=180)
@@ -110,7 +111,7 @@ def check_tests(pending: list[str]) -> str:
             say("  the tests stalled; running them once more")
     if result.returncode != 0:
         raise Stop("tests failed:\n" + "\n".join(result.stdout.strip().splitlines()[-25:]))
-    return f"tests pass ({len(tests)} file(s): security and anything changed; not the full suite)"
+    return f"tests pass ({len(tests)} file(s): security, vote shares and anything changed; not the full suite)"
 
 
 def check_secrets(pending: list[str]) -> str:

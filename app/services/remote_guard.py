@@ -153,7 +153,7 @@ def valid_assistant_action(action):
         path=action.get('path')
         if set(action)!={'kind','path'} or not valid_navigation_path(path):return False
         page=urlsplit(path).path
-        return bool(page in ('/','/faq') or re.fullmatch(r'/state/\d{2}',page)
+        return bool(page in ('/','/faq') or re.fullmatch(r'/state/(?:\d{2}|[A-Z]\d)',page)
                     or re.fullmatch(r'/polls(?:/[A-Za-z0-9_-]+){0,3}',page))
     if action.get('kind')!='control' or not set(action)<={'kind','control','value'}:return False
     control,value=action.get('control'),action.get('value')

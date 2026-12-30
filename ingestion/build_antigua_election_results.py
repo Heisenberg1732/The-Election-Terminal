@@ -97,6 +97,7 @@ from shapely.ops import unary_union
 from svgpathtools import parse_path
 
 from app.services import antigua_client as client
+from ingestion.atomic_write import atomic_write_json
 
 STATIC_DATA_DIR = Path(__file__).resolve().parent.parent / "app" / "static" / "data"
 
@@ -465,8 +466,7 @@ async def build_and_write_all() -> list[client.PartyResult]:
 
     STATIC_DATA_DIR.mkdir(parents=True, exist_ok=True)
     results_json = build_results_json(national, constituencies, electorate, invalid_votes)
-    with open(STATIC_DATA_DIR / "antigua_election_results.json", "w", encoding="utf-8") as f:
-        json.dump(results_json, f, ensure_ascii=False)
+    atomic_write_json(STATIC_DATA_DIR / "antigua_election_results.json", results_json)
     print(f"Wrote antigua_election_results.json ({len(constituencies)} constituencies, {sum(p.seats for p in national)} total seats)")
 
     constituencies_path = STATIC_DATA_DIR / "antigua_constituencies.geojson"

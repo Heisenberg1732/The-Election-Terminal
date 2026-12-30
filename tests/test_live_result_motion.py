@@ -33,13 +33,13 @@ def test_worked_example_both_candidates_gain_votes_yet_b_share_falls():
     before = snap(0.5, cand("A", "D", 60000, 0.6), cand("B", "R", 40000, 0.4))
     after = snap(0.55, cand("A", "D", 63105, 0.601), cand("B", "R", 41895, 0.399))
     deltas = node(f"m.compare({before}, {after}).deltas")
-    assert node("m.formatDeltaPp(%s)" % deltas["A|D"]["pp"]) == "+0.1 pp"
-    assert node("m.formatDeltaPp(%s)" % deltas["B|R"]["pp"]) == "-0.1 pp"
+    assert node("m.formatDeltaPp(%s)" % deltas["A|D"]["pp"]) == "+0.10 pp"
+    assert node("m.formatDeltaPp(%s)" % deltas["B|R"]["pp"]) == "-0.10 pp"
     assert deltas["A|D"]["votes"] == 3105 and deltas["B|R"]["votes"] == 1895
 
 
-@pytest.mark.parametrize("delta,text", [(0.04, "0.0 pp"), (-0.04, "0.0 pp"), (0.06, "+0.1 pp"), (-0.06, "-0.1 pp"), (12.34, "+12.3 pp")])
-def test_format_normalises_negative_zero_and_rounds_to_one_decimal(delta, text):
+@pytest.mark.parametrize("delta,text", [(0, None), (0.004, None), (-0.004, None), (0.006, "+0.01 pp"), (-0.06, "-0.06 pp"), (12.34, "+12.34 pp")])
+def test_format_rounds_to_two_decimals_and_labels_only_a_real_change(delta, text):
     assert node(f"m.formatDeltaPp({delta})") == text
 
 

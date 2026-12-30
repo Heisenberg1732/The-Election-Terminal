@@ -278,19 +278,16 @@ OFFICIAL_ERGTABLE_FIXTURE = {
         "tag": {
             "attribs": {
                 "data": {
-                    "id": ["001", "001", "001", "002", "002"],
-                    "merkmal": ["Wahlberechtigte", "AfD", "CDU", "AfD", "SPD"],
-                    "bewerber_name": ["", "Lansmann, Simon (AfD)", "Borchert, Carsten  (CDU)", "Musterfrau, Mira (AfD)", "Beispiel, Bo (SPD)"],
-                    "anzahl.wj.x": [33541, 10907, 4460, 5000, 8000],
-                    "prozent.wj.x": ["NA", 42.0, 17.2, 30.0, 45.0],
-                    # Real regression case: CDU's own real second-vote total
-                    # (10555) beats AfD's (9800) in constituency 001, the
-                    # OPPOSITE of the first-vote race -- confirms the two
-                    # are read/ranked independently. Constituency 002's own
-                    # AfD row has no real second-vote figure published yet
-                    # ("NA") -- a real, disclosed gap.
-                    "anzahl.wj.y": [33541, 9800, 10555, "NA", 7500],
-                    "prozent.wj.y": ["NA", 38.0, 41.0, "NA", 42.0],
+                    "id": ["001", "001", "001", "002", "002", "001"],
+                    "merkmal": ["Wahl&shy;be&shy;rech&shy;tig&shy;te<sup>1</sup>", "AfD", "CDU", "AfD", "SPD", "BSW"],
+                    "bewerber_name": ["", "Lansmann, Simon (AfD)", "Borchert, Carsten  (CDU)", "Musterfrau, Mira (AfD)", "Beispiel, Bo (SPD)", None],
+                    # The `.y` columns are the first (candidate) vote, `.x` the second (party-list) vote, as in the official table.
+                    "anzahl.wj.y": [33541, 10907, 4460, 5000, 8000, "NA"],
+                    "prozent.wj.y": ["NA", 42.0, 17.2, 30.0, 45.0, "NA"],
+                    # CDU's second-vote total (10555) beats AfD's (9800) in constituency 001, the OPPOSITE of the first-vote race. Constituency 002's AfD row has no
+                    # second-vote figure yet ("NA"), and BSW has a list but no candidate.
+                    "anzahl.wj.x": [33541, 9800, 10555, "NA", 7500, 1988],
+                    "prozent.wj.x": ["NA", 38.0, 41.0, "NA", 42.0, 6.6],
                 }
             }
         }
@@ -959,3 +956,16 @@ def test_resolve_photo_url_caches_by_filename(monkeypatch):
     second = _resolve_photo_url("Cached Person.jpg")
     assert first == second
     assert len(calls) == 1
+
+
+def test_a_party_with_a_list_but_no_candidate_keeps_its_votes():
+    results = parse_official_constituency_results(OFFICIAL_ERGTABLE_FIXTURE)
+    assert [p["party_abbrev"] for p in results[1]["party_list"]] == ["CDU", "AfD", "BSW"]
+    assert [c["party_abbrev"] for c in results[1]["candidates"]] == ["AfD", "CDU"]
+
+
+def test_typos_in_an_election_box_do_not_drop_the_row():
+    from ingestion.scrape_germany_landtag_results import _wiki_number
+    assert _wiki_number("10.496", share=False) == 10496 and _wiki_number("23,939", share=False) == 23939
+    assert _wiki_number("31,1", share=True) == 0.311 and _wiki_number("31.1<ref>x</ref>", share=True) == 0.311
+    assert _wiki_number("—", share=False) is None

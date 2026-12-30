@@ -5,18 +5,23 @@ Two places are read, and nothing else:
     that are not in a table anywhere yet, each with the page that reports it. On
     2026-12-04 that is one: NSPM's, fieldwork ending 30 November, for which only
     Radomir Saičić's figure ("about 65%") was published.
-  * English Wikipedia's "2026 Serbian presidential election", once it carries a
-    polling table (it had none on 2026-12-04). The table is read only in the plain
-    form it can be read safely: pollster, date, sample size, then one column per
-    candidate (headed with the candidate's surname) and optionally others /
-    undecided / lead. A table or row in any other shape is skipped, never guessed
-    at, so a figure can never land on the wrong candidate.
+  * The polling table in English Wikipedia's "2026 Serbian presidential election"
+    (added about 23 December 2026). It is read only in the plain form it can be
+    read safely: pollster, date, sample size, then one column per candidate
+    (headed with the candidate's surname) and optionally others / undecided /
+    invalid / lead. Nothing is guessed at, so a figure can never land on the wrong
+    candidate. A table that cannot be read, or a page that cannot be fetched, is
+    an error, not "no polls": the last good file stays and the failure shows in
+    the polling status (a table rejected quietly hid Latenta's poll in December).
+    When the table's date is the day of publication, the fieldwork dates are taken
+    from the row's own "Fieldwork ..." note.
 """
 from __future__ import annotations
 
 import json
+import logging
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from datetime import date
 from pathlib import Path
 
@@ -32,9 +37,15 @@ from ingestion.load_wikipedia_polls import (
 )
 from ingestion.serbia_presidential_candidates import CANDIDATES
 
+logger = logging.getLogger(__name__)
+
 PAGE_TITLE = "2026 Serbian presidential election"
+# A row dated on or after polling day is the result, an exit poll or a projection from the count, never a poll (editors add them to the same table).
+ELECTION_DAY = date(2026, 12, 27)
 SEED_PATH = Path(__file__).resolve().parents[2] / "ingestion" / "serbia_presidential_polls.json"
-_IGNORED_COLUMNS = ("other", "undecided", "lead", "none", "abstain", "don't know")
+_IGNORED_COLUMNS = ("other", "undecided", "lead", "none", "abstain", "don't know", "invalid", "blank", "spoil")
+# "Fieldwork conducted 8–16 December" in a row's footnote: the dates themselves and nothing after them.
+_FIELDWORK = re.compile(r"[Ff]ieldwork[^0-9{}|]{0,30}((?:\d{1,2}(?:\s+[A-Za-z]{3,9})?\s*(?:–|—|-|to)\s*)?\d{1,2}\s+[A-Za-z]{3,9}(?:\s+\d{4})?)")
 
 
 @dataclass(frozen=True)
@@ -46,6 +57,7 @@ class PresidentialPoll:
     candidate_pct: dict[str, float]  # candidate's name -> 0-100
     source_url: str | None
     note: str | None = None
+    in_average: bool = True  # False: listed, but asked about a different race than the one on the ballot
 
 
 def seed_polls(path: Path = SEED_PATH) -> list[PresidentialPoll]:
@@ -56,7 +68,8 @@ def seed_polls(path: Path = SEED_PATH) -> list[PresidentialPoll]:
         if unknown:
             raise ValueError(f"a poll names someone who is not a candidate: {sorted(unknown)}")
         out.append(PresidentialPoll(row["pollster"], date.fromisoformat(row["fieldDate"]), row["fieldDateRaw"], row.get("sampleSize"),
-                                    dict(row["candidatePct"]), row["sourceUrl"], row.get("note")))
+                                    dict(row["candidatePct"]), row["sourceUrl"], row.get("note"),
+                                    row.get("inAverage", True)))
     return out
 
 
@@ -93,43 +106,78 @@ def _percent(cell: str) -> float | None:
     return float(found[1]) if found else None
 
 
-def parse_polls(wikitext: str) -> list[PresidentialPoll]:
-    heading = re.search(r"^==+[^=\n]*[Pp]oll[^=\n]*==+\s*$", wikitext or "", re.M)
+def _polls_section(wikitext: str) -> str:
+    """The text under the first heading that mentions polls, up to the next heading of the same or a higher level."""
+    heading = re.search(r"^(==+)[^=\n]*[Pp]oll[^=\n]*==+[ \t]*$", wikitext, re.M)
     if not heading:
+        return ""
+    rest = wikitext[heading.end():]
+    following = re.search(r"^={2,%d}[^=\n][^\n]*?={2,%d}[ \t]*$" % (len(heading[1]), len(heading[1])), rest, re.M)
+    return rest[:following.start()] if following else rest
+
+
+def parse_polls(wikitext: str) -> list[PresidentialPoll]:
+    """The rows of the article's polling table. [] when there is no table; ValueError when there is one that cannot be read."""
+    section = _polls_section(wikitext or "")
+    start = section.find("{|")
+    if start == -1:
         return []
-    start = wikitext.find("{|", heading.end())
-    end = wikitext.find("\n|}", start)
-    if start == -1 or end == -1:
-        return []
-    header, rows = parse_table_rows(wikitext[start:end + 3])
+    end = section.find("\n|}", start)
+    if end == -1:
+        raise ValueError("the polling table is not closed")
+    header, rows = parse_table_rows(section[start:end + 3])
     columns = [_column(cell) for cell in header[3:]]
     if len(header) < 4 or None in columns or not any(columns):
-        return []  # not the plain one-column-per-candidate table
+        unknown = [clean_cell(cell) for cell, column in zip(header[3:], columns) if column is None]
+        raise ValueError(f"the polling table has columns that cannot be placed: {unknown or header}")
+    published = "publi" in clean_cell(header[1]).casefold()
     ref_map = build_ref_map(wikitext)
     polls = []
     for row in rows:
         if len(row) != len(header) or any("colspan" in cell or "rowspan" in cell for cell in row):
+            if any(re.search(r"\d\.\d", cell.split("|")[-1]) for cell in row):
+                logger.warning("Serbia presidential polls: a row with figures was not read: %s", clean_cell(row[0])[:80])
             continue
         firm, date_raw, sample_raw, *cells = row
-        field_date = _end_date(date_raw)
+        field_date, shown = _end_date(date_raw), clean_cell(date_raw)
+        note = _FIELDWORK.search(sample_raw)
+        if note and _end_date(note[1]):
+            field_date, shown = _end_date(note[1]), note[1] + (f" (published {shown})" if published else "")
+        elif published:
+            shown = f"published {shown}"
         shares = {name: _percent(cell) for name, cell in zip(columns, cells) if name}
         shares = {name: value for name, value in shares.items() if value is not None}
-        if field_date is None or not shares:
+        if field_date is None or not shares or field_date >= ELECTION_DAY:
+            continue
+        if any(word in clean_cell(firm).casefold() for word in ("election", "result")):
             continue
         sample, _ = parse_sample(sample_raw)
-        polls.append(PresidentialPoll(re.sub(r"\s+", " ", clean_cell(firm)).strip(), field_date, clean_cell(date_raw), sample, shares,
+        polls.append(PresidentialPoll(re.sub(r"\s+", " ", clean_cell(firm)).strip(), field_date, shown, sample, shares,
                                       extract_row_source_url(firm, ref_map)))
+    if not polls:
+        raise ValueError("the polling table was found but none of its rows could be read")
     return polls
 
 
 def merge(seed: list[PresidentialPoll], listed: list[PresidentialPoll]) -> list[PresidentialPoll]:
-    """The table's rows, plus every hand-recorded survey the table does not hold (same pollster, fieldwork ending within three days)."""
-    def held(poll: PresidentialPoll) -> bool:
-        first = poll.pollster.split()[0].casefold()
-        return any(first in other.pollster.casefold() and abs((other.field_date - poll.field_date).days) <= 3 for other in listed)
+    """The table's rows, plus every hand-recorded survey the table does not hold (same pollster, fieldwork ending within three days).
+    A hand-recorded judgement that a survey asked about a different race stays with it when the table takes the row over."""
+    def same(a: PresidentialPoll, b: PresidentialPoll) -> bool:
+        return a.pollster.split()[0].casefold() in b.pollster.casefold() and abs((b.field_date - a.field_date).days) <= 3
 
-    return sorted([*listed, *(p for p in seed if not held(p))], key=lambda p: p.field_date, reverse=True)
+    out, extra = list(listed), []
+    for poll in seed:
+        matches = [i for i, other in enumerate(out) if same(poll, other)]
+        if not matches:
+            extra.append(poll)
+        elif not poll.in_average:
+            for i in matches:
+                out[i] = replace(out[i], in_average=False, note=poll.note)
+    return sorted([*out, *extra], key=lambda p: p.field_date, reverse=True)
 
 
 def fetch_and_parse() -> list[PresidentialPoll]:
-    return merge(seed_polls(), parse_polls(fetch_wikitext(PAGE_TITLE) or ""))
+    wikitext = fetch_wikitext(PAGE_TITLE)
+    if not wikitext:
+        raise ValueError(f"Wikipedia did not return {PAGE_TITLE!r}")  # never rewrite the file from the hand-recorded rows alone
+    return merge(seed_polls(), parse_polls(wikitext))

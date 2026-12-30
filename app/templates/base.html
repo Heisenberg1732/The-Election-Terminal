@@ -73,9 +73,9 @@
   {% set site_url = "https://theelectionterminal.com" %}
   {% set site_description = "Interactive election maps and results from the United States and around the world. Follow Senate, House and governor races county by county, explore elections in dozens of countries, and dig into polls, pollster grades, early voting and swing maps." %}
   <meta name="description" content="{{ site_description }}">
-  {% if request.url.path == "/" and request.url.query %}
+  {% if request.url.path.startswith(("/faq", "/settings")) or (request.url.path == "/" and request.url.query) %}
   <!-- The home page with something after "?" is a view inside the app, not a page of its own: search engines are asked to leave it out (one such address
-       had appeared in Google titled with the drawing tools' button names). -->
+       had appeared in Google titled with the drawing tools' button names). The FAQ is left out too: a search for the site's name should open the home page. -->
   <meta name="robots" content="noindex, follow">
   {% else %}
   <link rel="canonical" href="{{ site_url }}{{ request.url.path }}">
@@ -91,6 +91,21 @@
   <meta property="og:image:alt" content="The Election Terminal logo: a rising trend line">
   <meta name="twitter:card" content="summary">
   <script type="application/ld+json" nonce="{{ csp_nonce(request) }}">{"@context": "https://schema.org", "@type": "WebSite", "name": "The Election Terminal", "url": "{{ site_url }}/"}</script>
+  <!-- Light or dark (Settings > Appearance, kept in this browser). Set before anything is drawn, so a dark page never flashes white; again when the page
+       comes back from the back button or the choice changes in another tab. -->
+  <script nonce="{{ csp_nonce(request) }}">
+    (function () {
+      function apply() {
+        var theme = null;
+        try { theme = window.localStorage.getItem("theme"); } catch (e) { /* storage switched off: light */ }
+        if (theme === "dark") document.documentElement.setAttribute("data-theme", "dark");
+        else document.documentElement.removeAttribute("data-theme");
+      }
+      apply();
+      window.addEventListener("pageshow", apply);
+      window.addEventListener("storage", apply);
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap" rel="stylesheet">
@@ -98,6 +113,8 @@
   {% if metternich_enabled() %}<link rel="stylesheet" href="/static/css/metternich.css?v={{ static_version('css/metternich.css') }}" />{% endif %}
   <link rel="stylesheet" href="/static/css/swing_maps.css?v={{ static_version('css/swing_maps.css') }}" />
   {% block extra_head %}{% endblock %}
+  <!-- Dark mode: derived from the stylesheets above (app/services/dark_theme.py), so it must stay after all of them. -->
+  <link rel="stylesheet" href="/theme-dark.css?v={{ dark_theme_version() }}" />
 </head>
 <body{% if metternich_enabled() and poll_country is defined and poll_country %} data-metternich-country="{{ poll_country }}"{% endif %}>
   <header class="topbar" id="topbar">
@@ -347,7 +364,8 @@
           {% elif poll_country == 'ESP' %}
           <a href="/?country=ESP">General Election</a>
           {% elif poll_country == 'SRB' %}
-          <a href="/?country=SRB">Parliamentary Election</a>
+          <a href="/?country=SRB">National Assembly</a>
+          <a href="/?country=SRB&view=PRESIDENT">President</a>
           {% elif poll_country == 'GMB' %}
           <a href="/?country=GMB">Presidential Election</a>
           {% elif poll_country == 'AUS' %}
@@ -369,7 +387,7 @@
           <a href="/?office=SENATE_SPECIAL" data-office="SENATE_SPECIAL">Senate (Special)</a>
           <a href="/?office=GOVERNOR" data-office="GOVERNOR">Governor</a>
           <a href="/?office=STATE_LEGISLATIVE" data-office="STATE_LEGISLATIVE">State Legislative Elections</a>
-          <a href="/?office=EARLY_VOTE" data-office="EARLY_VOTE">Early Voting Map</a>
+          <a href="/?office=LOCAL_ELECTIONS" data-office="LOCAL_ELECTIONS">Local Elections</a>
           {% endif %}
         </div>
       </div>
@@ -389,6 +407,7 @@
           <a href="/?office=SWING_MAP" data-office="SWING_MAP">Swing Maps</a>
           <a href="/?office=VOTER_REGISTRATION" data-office="VOTER_REGISTRATION">Voter Registration Map</a>
           <a href="/?office=DEMOGRAPHIC_MAP" data-office="DEMOGRAPHIC_MAP">Demographic Maps</a>
+          <a href="/?office=EARLY_VOTE" data-office="EARLY_VOTE">2026 Early Voting Map</a>
         </div>
       </div>
       {% endif %}
@@ -474,7 +493,7 @@
         <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="16" rx="5"></rect><path d="M12 2v3M2 11v4M22 11v4M8 15c2 2 6 2 8 0"></path><circle cx="8.5" cy="11" r="1" fill="currentColor" stroke="none"></circle><circle cx="15.5" cy="11" r="1" fill="currentColor" stroke="none"></circle></svg>
       </button>
       {% endif %}
-      <!-- Settings: a gear button that opens a small drop-down (FAQ for now). -->
+      <!-- Settings: a gear button that opens a small drop-down: broadcasting on/off, the Settings page and the FAQ. -->
       <div class="settings-dropdown" id="settings-dropdown">
         <button type="button" id="settings-btn" class="settings-btn" aria-label="Settings" title="Settings" aria-haspopup="true" aria-expanded="false">
           <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -486,6 +505,7 @@
           <!-- The broadcasting on/off control lives here (it used to sit in the topbar): a button, not a link, so it goes to no page -- it flips broadcasting and the topbar's LIVE indicator
                (#remote-status) appears on this device, and on the tablet it is paired with. remote_sync.js keeps its text and .active state current. -->
           <button type="button" id="remote-toggle-btn" class="settings-menu-item"{% if not remote_available(request) %} hidden{% endif %}>Turn Broadcasting On</button>
+          <a href="/settings">Settings</a>
           <a href="/faq">FAQ</a>
         </div>
       </div>
@@ -555,6 +575,7 @@
   <script nonce="{{ csp_nonce(request) }}">window.REMOTE_RELAY_PORT = {{ remote_relay_port(request) | tojson }}; window.REMOTE_STRONG_ROOM_CODES = {{ remote_strong_codes(request) | tojson }};</script>
   <script src="/static/js/remote_sync.js?v={{ static_version('js/remote_sync.js') }}"></script>
   <script src="/static/js/declutter.js?v={{ static_version('js/declutter.js') }}"></script>
+  <script src="/static/js/share_totals.js?v={{ static_version('js/share_totals.js') }}"></script>
   <script src="/static/js/polling_refresh.js?v={{ static_version('js/polling_refresh.js') }}" defer></script>
   <script src="/static/js/portrait.js?v={{ static_version('js/portrait.js') }}"></script>
   {% if metternich_enabled() %}<script src="/static/js/metternich.js?v={{ static_version('js/metternich.js') }}" defer></script>{% endif %}

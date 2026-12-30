@@ -34,6 +34,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from app.services import australia_client as aec
+from app.services import vote_shares
 from ingestion import australia_parties as parties
 from ingestion.atomic_write import atomic_write_json
 
@@ -156,8 +157,8 @@ def assemble(tables: dict, event_id: str, phase: str, meta: dict) -> dict:
         for d in divs:
             for c in d["candidates"]:
                 votes[c["partyAb"]] += c["votes"]
-        total = sum(votes.values())
-        return [{"partyAb": ab, "votes": v, "pct": _pct(v, total)} for ab, v in votes.most_common()], total
+        stated = vote_shares.shares(votes)
+        return [{"partyAb": ab, "votes": v, "pct": stated[ab]} for ab, v in votes.most_common()], sum(votes.values())
 
     nat_fp, nat_formal = first_prefs_for(all_divs)
     for row in nat_fp:
@@ -183,7 +184,7 @@ def assemble(tables: dict, event_id: str, phase: str, meta: dict) -> dict:
             "name": aec.STATE_NAMES[st],
             "houseSeats": len(sdivs),
             "seats": seats,
-            "firstPrefs": fp[:12],
+            "firstPrefs": fp,
             "formal": formal,
             "tpp": tpp_state.get(st),
             "senate": {
@@ -218,7 +219,7 @@ def assemble(tables: dict, event_id: str, phase: str, meta: dict) -> dict:
             "senateSource": f"{aec.BASE}/{event_id}/Website/SenateDownloadsMenu-{event_id}-Csv.htm",
         },
         "parties": party_info,
-        "national": {"seats": national_seats, "firstPrefs": nat_fp[:15], "formal": nat_formal, "tpp": national_tpp,
+        "national": {"seats": national_seats, "firstPrefs": nat_fp, "formal": nat_formal, "tpp": national_tpp,
                      "informal": sum(d["informal"] or 0 for d in all_divs),
                      "enrolment": sum(d["enrolment"] or 0 for d in all_divs),
                      "turnout": sum(d["turnout"] or 0 for d in all_divs)},

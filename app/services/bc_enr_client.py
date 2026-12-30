@@ -167,7 +167,8 @@ def parse_candidate_page(html: str) -> BcPage:
                 label = cells[1].get_text(" ", strip=True)
                 if label.lower() == "total valid votes":
                     riding.total_valid_votes = _int(cells[3].get_text())
-                elif label and label.lower() not in ("rejected ballots*", "rejected ballots", "total considered votes") and cells[2].get_text(strip=True):
+                # An unaffiliated candidate's party cell is empty (Clint Lambert, Nechako Lakes, 2026): the name and vote count make the row a candidate, never the party.
+                elif label and label.lower() not in ("rejected ballots*", "rejected ballots", "total considered votes"):
                     votes = _int(cells[3].get_text())
                     if votes is None:
                         continue

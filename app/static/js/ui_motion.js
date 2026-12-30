@@ -3,7 +3,11 @@
   const preference = window.matchMedia("(prefers-reduced-motion: reduce)");
   const active = new Map();
   const pointers = new Map();
-  const buttonFor = target => target instanceof Element && target.closest('button, [role="button"], input[type="button"], input[type="submit"], #margin-scenario-toggle li, #race-list li, #district-list li');
+  // Never a shape on a map: CSS `scale` on an SVG group is measured from the drawing's corner, so a pressed pin slid out from under the pointer and the click was lost (owner, 2026-12-25).
+  const buttonFor = target => {
+    const found = target instanceof Element && target.closest('button, [role="button"], input[type="button"], input[type="submit"], #margin-scenario-toggle li, #race-list li, #district-list li');
+    return found && !(found instanceof SVGElement) ? found : null;
+  };
   function stop(button) {
     const effect = active.get(button);
     if (effect) effect.cancel();

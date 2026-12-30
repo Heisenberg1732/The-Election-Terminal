@@ -269,7 +269,9 @@
     const used = new Map(); // entry index -> true
     // A shading scale (Votes Left) is listed whatever shades happen to be on screen: most of the map may already be near white.
     entries.forEach((e, i) => { if (e.always) used.set(i, true); });
-    const shadedEntries = new Set(); // entry indexes painted in a margin shade somewhere on screen
+    const shadedEntries = new Set(); // entry indexes painted in a lighter shade somewhere on screen
+    const bandsByEntry = new Map();  // entry index -> the vote-share bands (see SHARE_BANDS in map_app.js) its shapes are painted in
+    const byShare = typeof countyColorMode !== "undefined" && countyColorMode === "MARGIN";
     let hasTied = false;
     let hasNone = false;
     let hasUpcoming = false;
@@ -281,15 +283,27 @@
       if (dist(rgb, noResult) < 2) { hasNone = true; return; }
       if (upcomingColors.some((u) => u && dist(rgb, u) < 2)) { hasUpcoming = true; return; }
       if (dist(rgb, parseColor(TIED_GREY)) < 2) { hasTied = true; return; }
+      if (byShare && shareShadesPainted.has(`rgb(${rgb.join(",")})`)) {
+        // The closest shade of any party, not the first near one: in the pale bands two similar party colours lie within a step of each other.
+        let found = null;
+        entries.forEach((e, i) => SHARE_BANDS.forEach((_, band) => {
+          const d = dist(rgb, parseColor(shareBandCss(e.rgb, band)));
+          if (d < 2 && (!found || d < found.d)) found = { i, band, d };
+        }));
+        if (found) {
+          used.set(found.i, true);
+          bandsByEntry.set(found.i, (bandsByEntry.get(found.i) || new Set()).add(found.band));
+          return;
+        }
+      }
       const m = matchColor(rgb, entries);
       if (!m) return;
       used.set(m.index, true);
       if (m.t < 0.97) shadedEntries.add(m.index);
     });
 
-    // As on the US map's key: a party whose shapes are painted in margin shades is listed with the shade of each margin band (the bands the map itself paints: t = margin / MARGIN_CAP),
-    // and the Votes Left scale lists the shade of each share-left band. A party painted in one flat colour is a single swatch.
-    const marginShaded = typeof countyColorMode !== "undefined" && countyColorMode === "MARGIN";
+    // As on the US map's key: a party is listed with the vote-share bands its shapes are painted in (only those), and the Votes Left scale with the shade of each
+    // share-left band. A party painted in one flat colour is a single swatch.
     const bandRow = (color, label) => `<div class="national-legend-row" style="padding-left:1.35rem;"><span class="national-legend-swatch" style="background:${color};"></span>${label}</div>`;
     let bandsShown = false;
     const rows = [...used.keys()].sort((a, b) => a - b).map((i) => {
@@ -302,10 +316,10 @@
         bandsShown = true;
         return `<div class="national-legend-row"><strong>${e.labels[0]}</strong></div>${votesLeftKeyRowsHtml("national-legend-row", "national-legend-swatch").replace(/class="national-legend-row"/g, 'class="national-legend-row" style="padding-left:1.35rem;"')}`;
       }
-      if (marginShaded && shadedEntries.has(i)) {
+      if (bandsByEntry.has(i)) {
         bandsShown = true;
         const header = `<div class="national-legend-row"><span class="national-legend-swatch" style="background:${e.color};"></span><strong>${e.labels.join(" / ")}</strong></div>`;
-        return header + MARGIN_LEGEND_BANDS.map((b) => bandRow(marginTintCss(e.rgb, b.edge), b.label)).join("");
+        return header + [...bandsByEntry.get(i)].sort((a, b) => a - b).map((b) => bandRow(shareBandCss(e.rgb, b), SHARE_BANDS[b].label)).join("");
       }
       return rowHtml(e.color, e.labels.join(" / "));
     });
@@ -317,7 +331,7 @@
     if (country === "russia" && [...document.querySelectorAll(".russia-annexed-path")].some((p) => p.getClientRects().length)) {
       rows.push(`<div class="national-legend-row"><span class="national-legend-swatch" style="background:transparent;border:2px dashed #1a1a2e;box-sizing:border-box;"></span>Disputed territory (claimed by Russia, not internationally recognised)</div>`);
     }
-    const note = shadedEntries.size && !bandsShown ? `<div class="national-legend-note">Each shape takes the colour of the party that won it; a lighter shade means a narrower margin.</div>` : "";
+    const note = shadedEntries.size && !bandsShown ? `<div class="national-legend-note">Each shape takes the colour of the party that won it; a lighter shade means a smaller share of the vote.</div>` : "";
     body.innerHTML = rows.join("") + note;
     panel.classList.remove("hidden");
     replaceWidgets(country);

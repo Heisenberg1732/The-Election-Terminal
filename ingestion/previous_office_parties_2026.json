@@ -3,6 +3,17 @@
   "reviewed_date": "2026-11-11",
   "offices": [
     {
+      "state": "DC",
+      "office_type": "GOVERNOR",
+      "title": null,
+      "district": null,
+      "election_date": "2026-11-03",
+      "previous_party": "DEM",
+      "source_url": "https://en.wikipedia.org/wiki/2026_Washington,_D.C.,_mayoral_election",
+      "reviewed_date": "2026-12-24",
+      "officeholder_in_source": "Muriel Bowser"
+    },
+    {
       "state": "AL",
       "office_type": "ATTORNEY_GENERAL",
       "title": null,
@@ -936,6 +947,26 @@
       "source_url": "https://en.wikipedia.org/wiki/List_of_U.S._statewide_elected_officials#New_Mexico",
       "reviewed_date": "2026-11-11",
       "officeholder_in_source": "Laura Montoya"
+    },
+    {
+      "state": "LA",
+      "office_type": "HOUSE",
+      "title": null,
+      "district": "05",
+      "election_date": "2026-12-12",
+      "previous_party": "REP",
+      "source_url": "https://apps.npr.org/2026-election-results/data/states/LA.json",
+      "reviewed_date": "2026-12-12"
+    },
+    {
+      "state": "LA",
+      "office_type": "HOUSE",
+      "title": null,
+      "district": "06",
+      "election_date": "2026-12-12",
+      "previous_party": "DEM",
+      "source_url": "https://apps.npr.org/2026-election-results/data/states/LA.json",
+      "reviewed_date": "2026-12-12"
     }
   ]
 }

@@ -44,9 +44,25 @@ def integer(value):
     return int(number)
 
 
+# Michigan's statewide education boards and Supreme Court, worded differently by every county.
+# The key is what the app's office title says (after norm()), so a match is checked against it.
+BOARD_TITLES = (
+    ("state board education", r"state board education"),
+    ("michigan state university", r"trustee.*michigan state university|michigan state university.*trustee|^msu trustee"),
+    ("university michigan", r"regent.*university michigan|university michigan.*regent|^u m regent"),
+    ("wayne state university", r"governor.*wayne state|wayne state.*governor"),
+    ("supreme court", r"justice.*supreme court|supreme court justice"),
+)
+BOARD_QUALIFIERS = {key for key, _ in BOARD_TITLES}
+
+
 def office_scope(title):
     """Recognise explicit office/district labels, never treat local questions as state ones."""
     text = norm(title)
+    # Before the university / "vote for 2" exclusions, which are for local boards.
+    for qualifier, pattern in BOARD_TITLES:
+        if re.search(pattern, text):
+            return OfficeType.OTHER_STATEWIDE, qualifier
     if "university" in text or re.search(r"vote for\s+[2-9]", text):
         return None
     for pattern, office in [
@@ -252,6 +268,8 @@ def person_key(name):
 
 def candidate_match(race, printed):
     name, party = printed["name"], printed["party"].upper()
+    if party:  # Macomb prints "WC Mary Anne Hering"
+        name = re.sub(r"^" + re.escape(party) + r"\s+", "", name, flags=re.I)
     if race.office.type == OfficeType.GOVERNOR:
         name = re.split(r"\s+(?:and|&|-)\s+", name, flags=re.I)[0]
     if loader.fold(name) in {"yes", "no"}:
@@ -259,7 +277,7 @@ def candidate_match(race, printed):
     want = person_key(name)
     if not want:
         return None
-    aliases = {"D": "DEM", "DEMOCRATIC": "DEM", "DEMOCRAT": "DEM", "R": "REP", "REPUBLICAN": "REP", "U.S. TAXPAYERS": "UST", "NATURAL LAW": "NLP", "GREEN": "GRN", "LIBERTARIAN": "LIB", "NON": "NP"}
+    aliases = {"D": "DEM", "DEMOCRATIC": "DEM", "DEMOCRAT": "DEM", "R": "REP", "REPUBLICAN": "REP", "U.S. TAXPAYERS": "UST", "NATURAL LAW": "NLP", "NL": "NLP", "WORKING CLASS": "WCP", "WC": "WCP", "GREEN": "GRN", "LIBERTARIAN": "LIB", "NON": "NP"}
     party = aliases.get(party, party)
     eligible = [c for c in race.candidates if not c.withdrawn and (not party or aliases.get(c.party.upper(), c.party.upper()) == party)]
     exact = [c for c in eligible if person_key(c.name) == want]
@@ -283,7 +301,13 @@ def race_for(races, source, contest):
             continue
         if source["kind"] == "PRIMARY" and (not party or race.party != party):
             continue
-        if district:
+        if district in BOARD_QUALIFIERS:
+            # Two Supreme Court terms share a title: the whole named roster decides.
+            if district not in norm(race.office.title) or not all(
+                    candidate_match(race, c) for c in contest["choices"]
+                    if "write" not in c["name"].lower() and not c["name"].startswith("(W)")):
+                continue
+        elif district:
             digits = re.findall(r"\d+", race.office.district or "")
             if not digits or int(digits[-1]) != int(district):
                 continue

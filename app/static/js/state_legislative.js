@@ -27,7 +27,7 @@ const SLEG_COLORS = {
 // The national map colours each state by who controls its legislature (GENERAL view): every chamber Democratic = blue, every chamber Republican = red, anything else = purple (split);
 // a state that changed hands is the deeper shade (the same shades the district maps use for a flipped seat). A state whose control is not yet decided keeps the colour it had going
 // in, in a lighter tint -- the tooltip says so. Nothing here is computed in the browser: /api/state-legislative/control (routes_state_legislative.py) decides.
-const SLEG_CONTROL_COLORS = { DEM: "#2166ac", REP: "#b2182b", SPLIT: "#7e57a8", NONPARTISAN: "#c9c3b4" };
+const SLEG_CONTROL_COLORS = { DEM: window.PartyPalette.colors.DEM, REP: window.PartyPalette.colors.REP, SPLIT: window.PartyPalette.dark ? "#9a78cc" : "#7e57a8", NONPARTISAN: "#c9c3b4" };
 const SLEG_CONTROL_NAMES = { DEM: "Democratic", REP: "Republican", NONE: "no party", NONPARTISAN: "Nonpartisan" };
 const SLEG_CONTROL_TTL_MS = 20000;
 function slegControl() {
@@ -651,6 +651,7 @@ function slegRenderDistrictMap(geojson, { preview = false } = {}) {
   const projection = fitStateProjection(geojson, [[pad, padTop], [width - pad, height - pad]]);
   const path = d3.geoPath(projection);
   sleg.path = path;
+  drawStateLakes(projection);
   const paths = countyLayer.selectAll("path").data(geojson.features, (d) => d.id);
   paths.exit().remove();
   paths

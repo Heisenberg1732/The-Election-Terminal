@@ -1,4 +1,4 @@
-from datetime import datetime, time, timezone
+from datetime import date, datetime, time, timezone
 from types import SimpleNamespace
 
 from sqlalchemy import create_engine
@@ -935,3 +935,12 @@ def test_reconcile_calls_an_uncontested_race_even_when_real_vote_data_exists():
     result = reconcile_status_from_sourced_results(db, race)
 
     assert result == (RaceStatus.CALLED, race_calling_service.CallBasis.MATH_CLINCHED)
+
+
+def test_final_figures_of_a_first_round_that_goes_to_a_runoff_are_not_a_call():
+    race = SimpleNamespace(is_runoff=False, election_date=date(2026, 11, 3), office=SimpleNamespace(state=SimpleNamespace(abbr="LA"), type=OfficeType.HOUSE))
+    split = [SimpleNamespace(votes=v, winner=False) for v in (40_786, 39_126, 33_371)]
+    assert race_calling_service._goes_to_runoff(race, split)
+    assert not race_calling_service._goes_to_runoff(race, [SimpleNamespace(votes=v, winner=False) for v in (90, 10)])      # a majority wins outright
+    race.is_runoff = True
+    assert not race_calling_service._goes_to_runoff(race, split)

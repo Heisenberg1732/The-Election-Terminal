@@ -1,0 +1,16 @@
+{
+  "note": "People the owner has confirmed are running, for races where Wikipedia's article has not yet moved them into a 'Declared' list. Each row needs a source and the words that support it. The daily declared-candidates updater (app/services/declared_candidates_us.py) keeps them on their race in addition to whatever Wikipedia lists, and never removes them for being absent from an article; delete a row here when the person drops out or the article lists them. incumbent_when 'senate_roster': the person is marked the incumbent once the U.S. Senate's own member list (senate.gov senators_cfm.xml) shows them as a sitting senator for the state.",
+  "entries": [
+    {
+      "year": 2027,
+      "state": "MN",
+      "office": "SENATE_SPECIAL",
+      "party": "DEM",
+      "name": "Kelly Morrison",
+      "confirmed": "2026-12-22 (owner)",
+      "source": "https://www.mprnews.org/story/2026/12/17/govelect-amy-klobuchar-identifies-kelly-morrison-as-her-us-senate-successor",
+      "quote": "Morrison said she plans to run in that special election.",
+      "incumbent_when": "senate_roster"
+    }
+  ]
+}

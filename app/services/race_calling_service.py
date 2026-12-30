@@ -43,6 +43,7 @@ from app.models.election import (
     CallBasis, Candidate, ElectionType, Office, OfficeType, Race, RaceStatus, ResultSnapshot,
 )
 from app.services import alaska_client, blanket_primary_states, runoff_states, turnout_service
+from app.services.local_places import LOCAL_PLACE_FIPS
 
 # The cycles whose races list whoever has declared (loaded long before filing closes). Until this close to its election, such a race with one name on it is a
 # list still being filled, never an uncontested seat. (Elsewhere a primary with one filed name is unopposed from the moment filing closes, as before.)
@@ -56,6 +57,9 @@ def _election_year(race: Race) -> int | None:
 
 
 def ballot_unsettled(race: Race, today: date | None = None) -> bool:
+    office = getattr(race, "office", None)
+    if office is not None and office.state_fips in LOCAL_PLACE_FIPS and getattr(race, "status", None) != RaceStatus.CALLED:
+        return True                              # a city's list is who has declared until the count decides it, however near the day: one name is never an uncontested winner
     return _election_year(race) in DECLARED_ONLY_YEARS and race.election_date - (today or date.today()) > BALLOT_SETTLED_BEFORE_ELECTION
 
 
@@ -899,6 +903,17 @@ def call_clear_legislative_races(db: Session, now: datetime | None = None, force
     return called
 
 
+def _goes_to_runoff(race: Race, latest: list[ResultSnapshot]) -> bool:
+    """A November first round nobody won outright: its figures can be final while the office is still to be decided (Louisiana's 2026 U.S. House open
+    primary, Georgia's and Mississippi's majority rules)."""
+    if race.is_runoff or race.office.state is None or any(s.winner for s in latest):
+        return False
+    if runoff_states.general_runoff_date(race.office.state.abbr, race.office.type, race.election_date) is None:
+        return False
+    votes = [s.votes or 0 for s in latest]
+    return max(votes, default=0) * 2 <= sum(votes)
+
+
 def reconcile_status_from_sourced_results(db: Session, race: Race) -> tuple[RaceStatus, CallBasis | None] | None:
     """Brings Race.status/call_basis in line with statewide ResultSnapshot
     data that's ALREADY sitting in the DB, for a race whose status never
@@ -930,6 +945,8 @@ def reconcile_status_from_sourced_results(db: Session, race: Race) -> tuple[Race
     """
     if race.status == RaceStatus.CALLED:
         return None
+    if race.office.state_fips in LOCAL_PLACE_FIPS:
+        return None                              # city races are called by city_elections.decide alone
     if race.office.type == OfficeType.HYPOTHETICAL_MARGIN:
         # Margin Maps' own already-modeled scenario, not a real election --
         # its snapshots always carry is_final=True/pct_reporting=1.0 as a
@@ -1014,7 +1031,7 @@ def reconcile_status_from_sourced_results(db: Session, race: Race) -> tuple[Race
         race.call_basis = decision.basis
         race.called_at = max(s.timestamp for s in latest)
         return race.status, race.call_basis
-    if all(s.is_final for s in latest):
+    if all(s.is_final for s in latest) and not _goes_to_runoff(race, latest):
         new_status, call_basis = RaceStatus.CALLED, CallBasis.PROVIDER_FINAL
     else:
         # A genuine nonpartisan blanket/jungle primary (Race.party is None

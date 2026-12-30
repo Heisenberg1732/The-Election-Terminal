@@ -107,6 +107,8 @@ class CallBasis(str, enum.Enum):
     # A race the news networks' decision desks (NBC News's results feed: its own projected-winner flag) have called. Adopted by owner decision 2026-11-03 so this app's
     # calls follow the same projections the major networks make; still requires the projected winner to be the current statewide vote leader (see live_updater).
     NETWORK_PROJECTION = "NETWORK_PROJECTION"
+    # This site's own model (app/services/us_call_model.py via model_call_service), from the count it holds; no network's call is read.
+    MODEL_PROJECTION = "MODEL_PROJECTION"
 
 
 class PrimaryType(str, enum.Enum):

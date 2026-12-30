@@ -911,7 +911,9 @@
         // D3 routinely reapplies unchanged paths/classes during live refreshes.
         // Such mutations need neither an attribute message nor an SVG clone.
         if (rec.type === 'attributes' && rec.oldValue === target?.getAttribute(rec.attributeName)) continue;
-        if (target?.closest("#pen-cursor-dot,#pen-canvas,.population3d-canvas")) continue;
+        if (target?.closest("#pen-cursor-dot,#pen-canvas,.population3d-canvas,.subdivision-ghost")) continue;
+        // The fading copy of the old units stays on this screen: sending it would double the map, and each screen makes its own.
+        if (rec.type === "childList" && [...rec.addedNodes, ...rec.removedNodes].every(n => n.classList?.contains("subdivision-ghost"))) continue;
         if (rec.type === "characterData" && rec.target.parentElement?.hasAttribute("data-edn-count")) continue;
         const map = document.getElementById(MAP_REGION_ID);
         const inMap = map && (target === map || map.contains(target));
@@ -999,6 +1001,7 @@
     function copyNode(el, definition = false) {
       if (el.nodeType !== Node.ELEMENT_NODE) return el.cloneNode(true);
       if (el.id === 'pen-canvas' || el.id === 'pen-cursor-dot' || el.classList.contains('population3d-canvas')) return null;   // each screen draws its own canvases
+      if (el.classList.contains('subdivision-ghost')) return null;
       const clone = el.cloneNode(false);
       if (el instanceof SVGElement || MAP_UI_NODE_IDS.has(el.id)) {
         if (index <= 50000) {
@@ -1119,7 +1122,28 @@
     }
     return true;
   }
+  // County <-> Municipality on the controller (the county layer's data-swap changed): the units this screen was showing fade away over the new ones.
+  // A copy still fading is taken out while the snapshot is applied (patching needs the sent nodes only) and put back where it had got to.
+  function holdSubdivisionGhost(mapEl, fragment) {
+    let ghost = mapEl.querySelector('g.subdivision-ghost');
+    ghost?.remove();
+    const layer = mapEl.querySelector('g.county-layer'), swap = fragment.querySelector('g.county-layer')?.getAttribute('data-swap');
+    if (receivedMapRevision && layer?.childElementCount && swap && swap !== layer.getAttribute('data-swap') && typeof subdivisionGhost === 'function'
+        && !fragment.querySelector('#population3d') && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      ghost = subdivisionGhost(layer);
+      const made = ghost;
+      made.dataset.born = String(performance.now());
+      setTimeout(() => made.parentNode?.removeChild(made), 900);
+    }
+    return () => {
+      const age = ghost && performance.now() - Number(ghost.dataset.born);
+      if (!ghost || age >= 600) return;
+      ghost.style.animationDelay = `-${Math.round(age)}ms`;
+      mapEl.querySelector('g.county-layer')?.after(ghost);
+    };
+  }
   function applyMapSnapshot(mapEl, fragment) {
+    const putGhostBack = holdSubdivisionGhost(mapEl, fragment);
     const canvas = document.getElementById("pen-canvas");
     const cursor = document.getElementById("pen-cursor-dot");
     const current=mapEl.querySelector('svg.app-svg'),incoming=fragment.querySelector('svg.app-svg');
@@ -1139,6 +1163,7 @@
     }
     if (canvas) mapEl.appendChild(canvas);
     if (cursor) mapEl.appendChild(cursor);
+    putGhostBack();
   }
 
   // Applied on the DISPLAY side only (see connectAsDisplay's own message

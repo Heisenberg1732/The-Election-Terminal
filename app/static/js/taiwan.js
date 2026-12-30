@@ -75,7 +75,7 @@ function taiwanUnitColor(unit) {
   const [first, second] = unit.candidates;
   if (!first || !first.votes) return NO_RESULT_COLOR;
   if (countyColorMode === "RAW") return first.color;
-  return marginTintCss(hexToRgb(first.color), Math.max(0, first.votePct - (second?.votePct || 0)) / 100);
+  return shareTintCss(hexToRgb(first.color), first.votePct / 100);
 }
 function taiwanCountyColor(code) {
   return taiwanUnitColor(taiwanCounty(code));

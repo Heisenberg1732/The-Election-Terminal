@@ -1,6 +1,7 @@
 """Which elections are certified, for static/js/certified_results.js. Read from the two files certification.py keeps; nothing outside is asked here."""
 from __future__ import annotations
 
+import re
 import time
 
 from fastapi import APIRouter, Depends, HTTPException
@@ -8,6 +9,7 @@ from sqlalchemy.orm import Session
 
 from app.db import get_db
 from app.services import certification
+from app.services.local_places import PLACE_CODE
 
 router = APIRouter()
 
@@ -35,6 +37,6 @@ def certification_overview(db: Session = Depends(get_db)) -> dict:
 
 @router.get("/api/certification/states/{fips}")
 def certification_state(fips: str, db: Session = Depends(get_db)) -> dict:
-    if len(fips) != 2 or not (fips.isascii() and fips.isdigit()):
+    if not re.fullmatch(PLACE_CODE, fips):
         raise HTTPException(status_code=404, detail="Unknown state")
     return _cached(fips, lambda: certification.state_view(db, fips, certification.load_registry(), certification.load_status()))

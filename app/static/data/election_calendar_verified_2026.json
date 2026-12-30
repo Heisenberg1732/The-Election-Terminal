@@ -937,6 +937,52 @@
         }
       ],
       "verifiedOn": "2026-11-09"
+    },
+    {
+      "country": "Serbia",
+      "date": "2026-10-25",
+      "dateStatus": "confirmed",
+      "note": "Serbian polling stations open 07:00 and close 20:00 local time (Republic Electoral Commission). Checked December 13.",
+      "sources": [
+        "https://www.rik.parlament.gov.rs/tekst/sr/77/o-izborima-za-narodne-poslanike.php"
+      ],
+      "closes": [
+        {
+          "region": "Serbia",
+          "close": "20:00",
+          "timezone": "Europe/Belgrade",
+          "basis": "confirmed",
+          "sources": [
+            "https://www.rik.parlament.gov.rs/tekst/sr/77/o-izborima-za-narodne-poslanike.php"
+          ]
+        }
+      ],
+      "verifiedOn": "2026-12-13"
+    },
+    {
+      "country": "Serbia",
+      "date": "2026-12-27",
+      "dateStatus": "confirmed",
+      "note": "Presidential election called on November 26 for December 27; polling stations open 07:00 and close 20:00 local time (Republic Electoral Commission; Tanjug/B92, December 11: \"polling stations opening at 7 a.m. and voting continuing until 8 p.m.\"). Checked December 21.",
+      "sources": [
+        "https://www.rik.parlament.gov.rs/tekst/sr/78/o-izborima-za-predsednika-republike.php",
+        "https://www.srbija.gov.rs/vest/1012374/predsednicki-izbori-raspisani-za-27-decembar.php",
+        "https://www.b92.net/english/politics/292862/rik-determines-order-of-candidates-on-the-presidential-election-ballot/vest"
+      ],
+      "closes": [
+        {
+          "region": "Serbia",
+          "close": "20:00",
+          "timezone": "Europe/Belgrade",
+          "basis": "confirmed",
+          "sources": [
+            "https://www.rik.parlament.gov.rs/tekst/sr/78/o-izborima-za-predsednika-republike.php",
+            "https://www.srbija.gov.rs/vest/1012374/predsednicki-izbori-raspisani-za-27-decembar.php",
+            "https://www.b92.net/english/politics/292862/rik-determines-order-of-candidates-on-the-presidential-election-ballot/vest"
+          ]
+        }
+      ],
+      "verifiedOn": "2026-12-21"
     }
   ],
   "additionalEvents": [

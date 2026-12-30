@@ -22,7 +22,7 @@ def test_vote_estimate_numbers_bar_and_new_batch_are_consistent(browser,server,m
         page.goto(server+'/?country=NZL',wait_until='domcontentloaded')
         page.wait_for_function('nzResults?.voteEstimate?.available && activeCountryMap==="nz"')
         panel=page.locator('#nz-party-vote-summary')
-        page.wait_for_function('document.querySelector("#nz-party-vote-summary").innerText.includes("2,335,163 Votes Estimated Remaining")')
+        page.wait_for_function('document.querySelector("#nz-party-vote-summary").innerText.includes("2,335,163 Votes Left")')
         assert '20.4% Expected Vote In' in panel.inner_text()
         page.wait_for_function('''()=>{const fill=document.querySelector('#nz-party-vote-summary .reporting-bar-fill');
           return Math.abs(fill.getBoundingClientRect().width/fill.parentElement.getBoundingClientRect().width-.204)<.005;}''')
@@ -37,7 +37,7 @@ def test_vote_estimate_numbers_bar_and_new_batch_are_consistent(browser,server,m
         current[0]=merge(base,data,now=NOW)
         page.evaluate('refreshNzLive()')
         page.wait_for_function('document.querySelector("#nz-party-vote-summary .expected-votes-left").textContent.includes("2,235,163 Votes")')
-        assert '2,235,163 Votes Estimated Remaining' in panel.inner_text()
+        assert '2,235,163 Votes Left' in panel.inner_text()
         pct=math.floor(700000/2935163*10000)/100
         assert f'{math.floor(pct*10)/10:.1f}% Expected Vote In' in panel.inner_text()
         # Current published all-ballot estimate replaces historical valid-vote
@@ -47,7 +47,7 @@ def test_vote_estimate_numbers_bar_and_new_batch_are_consistent(browser,server,m
         data['revision']='official-current-ballot-estimate'
         current[0]=merge(base,data,now=NOW)
         page.evaluate('refreshNzLive()')
-        page.wait_for_function('document.querySelector("#nz-party-vote-summary").innerText.includes("399,365 Votes Estimated Remaining")')
+        page.wait_for_function('document.querySelector("#nz-party-vote-summary").innerText.includes("399,365 Votes Left")')
         assert '85.9% Expected Vote In' in panel.inner_text()
         page.wait_for_function('''()=>{const fill=document.querySelector('#nz-party-vote-summary .reporting-bar-fill');
           return Math.abs(fill.getBoundingClientRect().width/fill.parentElement.getBoundingClientRect().width-.859)<.005;}''')

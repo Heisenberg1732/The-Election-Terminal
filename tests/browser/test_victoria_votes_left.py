@@ -25,7 +25,7 @@ def test_victoria_progress_shading_hover_3d_and_live_batch(browser,readonly_serv
         assert progress.locator('.reporting-bar').count()==1
         assert progress.locator('.reporting-bar-fill').evaluate('el=>parseFloat(el.style.width)')>0
         assert 'Expected Vote In' in progress.inner_text()
-        assert 'Votes Estimated Remaining' in progress.inner_text()
+        assert 'Votes Left' in progress.inner_text()
         assert 'Votes Counted' not in progress.inner_text()
         assert progress.locator('.expected-votes-counted').count()==0
         page.wait_for_function('!document.querySelector(".map-view-ghost,.map-navigation-mask")')
@@ -49,7 +49,7 @@ def test_victoria_progress_shading_hover_3d_and_live_batch(browser,readonly_serv
         page.evaluate('showAustraliaDistrictDetail("albert-park")')
         detail=page.locator('#australia-region-detail')
         assert detail.locator('.aus-vote-progress .reporting-bar').count()==1
-        assert 'Votes Estimated Remaining' in detail.inner_text()
+        assert 'Votes Left' in detail.inner_text()
         assert page.evaluate('''() => [...document.querySelectorAll('#county-panel,#australia-region-detail,#color-mode-toggle')]
           .every(n=>n.scrollWidth<=n.clientWidth+1)''')
         out=Path('output/audits/victoria_votes_left_2026-11-28');out.mkdir(parents=True,exist_ok=True)

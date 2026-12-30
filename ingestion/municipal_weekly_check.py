@@ -1,4 +1,9 @@
-"""Weekly official-source research, isolated from the server and result writers.
+"""Every-two-days official-source research, isolated from the server and result writers.
+
+No AI is involved: it is plain HTTP (conditional requests, at most ``max_requests``
+per run) and a read-only database, so a run costs nothing but a few minutes of
+bandwidth. Each run also writes ``new_since_last_run.json``/``.md``: only the
+documents and pages that appeared or changed since the previous run.
 
 The election database is opened read-only. Findings are a review queue, never
 automatically treated as votes. District applicability must be verified before
@@ -26,8 +31,11 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parents[1]
 DEFAULT_CONFIG = ROOT / "scripts/municipal_weekly_sources.json"
-TASK_NAME = "Election Terminal - Weekly Municipality Coverage"
 EASTERN = ZoneInfo("America/New_York")
+TASK_NAME = "Election Terminal - Municipality Data Check (every 2 days)"
+OLD_TASK_NAMES = ("Election Terminal - Weekly Municipality Coverage",)
+SLOT_DAYS = 2
+SLOT_ANCHOR = datetime(2026, 12, 16, 3, 0, tzinfo=EASTERN)  # a 03:00 Eastern date; slots follow every SLOT_DAYS
 DISTRICT_OFFICES = {"HOUSE", "HOUSE_SPECIAL", "STATE_LEG_UPPER", "STATE_LEG_LOWER", "STATE_HOUSE"}
 OFFICES = DISTRICT_OFFICES | {"SENATE", "SENATE_SPECIAL", "GOVERNOR", "LIEUTENANT_GOVERNOR",
     "ATTORNEY_GENERAL", "SECRETARY_OF_STATE", "OTHER_STATEWIDE", "BALLOT_MEASURE"}
@@ -82,13 +90,19 @@ def exclusive_lock(path):
                 fcntl.flock(handle, fcntl.LOCK_UN)
 
 
-def weekly_slot(now):
+def check_slot(now):
+    """The 03:00 Eastern boundary (every SLOT_DAYS days from SLOT_ANCHOR) that most recently passed."""
     local = now.astimezone(EASTERN)
-    slot = local.replace(hour=3, minute=0, second=0, microsecond=0)
-    slot -= timedelta(days=(local.weekday() - 2) % 7)
-    if slot > local:
-        slot -= timedelta(days=7)
-    return slot.isoformat()
+    # Count calendar days, not 24-hour spans, so daylight saving never shifts a slot.
+    today = local.date()
+    if local.hour < 3:
+        today -= timedelta(days=1)
+    days = (today - SLOT_ANCHOR.date()).days
+    slot_date = SLOT_ANCHOR.date() + timedelta(days=(days // SLOT_DAYS) * SLOT_DAYS)
+    return datetime.combine(slot_date, SLOT_ANCHOR.timetz()).replace(tzinfo=EASTERN).isoformat()
+
+
+weekly_slot = check_slot  # earlier name
 
 
 def public_url(url):
@@ -254,7 +268,7 @@ def source_seeds(root, config, pending_counties):
             if not url or not urlsplit(url).hostname.endswith(".gov"):
                 continue
             label = link.get("title", "")
-            years = set(re.findall(r"\b20\d{2}\b", label + " " + url.replace("_", " ")))
+            years = set(re.findall(r"\b(?:19|20)\d{2}\b", label + " " + url.replace("_", " ")))
             if (years and str(config["year"]) not in years) or not RESULT_WORDS.search(label + " " + url):
                 continue
             seeds.append({"url": url, "county_candidates": counties,
@@ -276,6 +290,12 @@ def source_seeds(root, config, pending_counties):
     return list(unique.values())
 
 
+def other_year_only(label, url, year):
+    """True when the text names a year and it is not the one being watched."""
+    years = set(re.findall(r"\b(?:19|20)\d{2}\b", label + " " + url.replace("_", " ")))
+    return bool(years) and str(year) not in years
+
+
 def discover_links(body, base, year):
     links = []
     for anchor in BeautifulSoup(body, "html.parser").select("a[href]"):
@@ -283,7 +303,7 @@ def discover_links(body, base, year):
         label = anchor.get_text(" ", strip=True)
         if not url or not RESULT_WORDS.search(label + " " + url):
             continue
-        years = set(re.findall(r"\b20\d{2}\b", label + " " + url.replace("_", " ")))
+        years = set(re.findall(r"\b(?:19|20)\d{2}\b", label + " " + url.replace("_", " ")))
         if years and str(year) not in years:
             continue
         links.append({"url": url, "label": label[:250], "document": bool(DOCUMENT.search(url))})
@@ -363,9 +383,18 @@ def research(config, seeds, previous, *, client=None, now=None):
     cache = dict(previous.get("sources", {}))
     findings = dict(previous.get("findings", {}))
     combined = {s["url"]: s for s in [*previous.get("deferred_sources", []), *seeds] if public_url(s["url"])}
-    queue = sorted(combined.values(), key=lambda s: cache.get(s["url"], {}).get("checked_at", ""))
+    # The hand-picked sources (and the Clarity version marker of each) are asked on
+    # every run; the long tail of discovered pages rotates, oldest check first.
+    priority = set()
+    for source in config.get("sources", []):
+        priority.add(source["url"])
+        event = re.match(r"(https://results\.enr\.clarityelections\.com/[^/]+/[^/]+/\d+)/?", source["url"])
+        if event:
+            priority.add(event[1] + "/current_ver.txt")
+    queue = sorted(combined.values(), key=lambda s: (s["url"] not in priority, cache.get(s["url"], {}).get("checked_at", "")))
     visited = set()
     attempts = []
+    fresh_documents = []
     limit = int(config.get("max_requests", 300))
     try:
         while queue and len(visited) < limit:
@@ -374,13 +403,15 @@ def research(config, seeds, previous, *, client=None, now=None):
             if url in visited:
                 continue
             visited.add(url)
+            known = cache.get(url, {}).get("sha256")
             try:
                 result = check_source(client, seed, cache.get(url, {}), config["year"])
             except (httpx.HTTPError, ValueError, TypeError, KeyError) as exc:
                 result = {**cache.get(url, {}), **seed, "status": "failed", "error": str(exc)[:350]}
             result["checked_at"] = now.isoformat()
             cache[url] = result
-            attempts.append({"url": url, "county_fips": seed.get("county_fips"), "status": result["status"], "error": result.get("error")})
+            attempts.append({"url": url, "county_fips": seed.get("county_fips"), "status": result["status"], "error": result.get("error"),
+                             "changed": bool(known and result.get("sha256") and result["sha256"] != known)})
             if result["status"] == "failed":
                 continue
             if result["status"] == "new_or_changed":
@@ -394,8 +425,13 @@ def research(config, seeds, previous, *, client=None, now=None):
                 queue.append({**seed, "url": event[1] + "/current_ver.txt", "kind": "version"})
             for link in result.get("links", []):
                 target = link["url"]
+                if other_year_only(link.get("label", ""), target, config["year"]):
+                    continue  # links remembered from an earlier run may name another year
                 if link["document"]:
                     key = hashlib.sha256(target.encode()).hexdigest()
+                    if key not in findings:
+                        fresh_documents.append({"url": target, "label": link.get("label", ""), "found_on": url,
+                                                "county_fips": seed.get("county_fips")})
                     findings[key] = {**findings.get(key, {}), **link, "county_fips": seed.get("county_fips"),
                         "authority_page": url, "first_seen": findings.get(key, {}).get("first_seen", now.isoformat()),
                         "last_seen": now.isoformat(), "status": "needs_validation_not_imported"}
@@ -409,8 +445,33 @@ def research(config, seeds, previous, *, client=None, now=None):
         if own_client:
             client.close()
     deferred = {s["url"]: s for s in queue if s["url"] not in visited}
-    return {"sources": cache, "findings": findings, "attempts": attempts,
+    return {"sources": cache, "findings": findings, "attempts": attempts, "new_documents": fresh_documents,
             "deferred_requests": len(deferred), "deferred_sources": list(deferred.values())}
+
+
+def write_change_report(output, now, result, config, checked):
+    """What is new since the previous run, in a short readable file (the review queue holds everything)."""
+    changed = [a for a in result["attempts"] if a.get("changed")]
+    failed = [a for a in result["attempts"] if a["status"] == "failed"]
+    report = {"checked_at": now.isoformat(), "requests": len(result["attempts"]),
+              "new_documents": result.get("new_documents", []), "changed_pages": changed,
+              "failed": failed, "manual_check": config.get("manual_check", []),
+              "note": "Leads only, never imported automatically. Validate date, geography and sums before loading any totals."}
+    write_json(output / "new_since_last_run.json", report)
+    lines = [f"# Municipality data check, {now.astimezone(EASTERN):%Y-%m-%d %H:%M} Eastern", "",
+             f"{len(result['attempts'])} requests; {len(report['new_documents'])} new documents; "
+             f"{len(changed)} changed pages; {len(failed)} failed.", ""]
+    if report["new_documents"]:
+        lines += ["## New documents", *[f"- {d['label'] or d['url']}  \n  {d['url']}  (county {d['county_fips'] or '?'})"
+                                          for d in report["new_documents"][:200]], ""]
+    if changed:
+        lines += ["## Changed pages", *[f"- {a['url']}" for a in changed[:200]], ""]
+    lines += ["## Municipalities with any stored result (primary / general)",
+              *[f"- {v['state']}: {v['with_any_results']['PRIMARY']} / {v['with_any_results']['GENERAL']} of {v['municipalities']}"
+                for v in checked["states"].values()], ""]
+    if report["manual_check"]:
+        lines += ["## Sources that refuse automated requests: look by hand", *[f"- {m['state']}: {m['url']}" for m in report["manual_check"]], ""]
+    (output / "new_since_last_run.md").write_text("\n".join(lines), encoding="utf-8")
 
 
 def main(argv=None):
@@ -430,7 +491,7 @@ def main(argv=None):
             return 0
         state_path = output / "state.json"
         state = read_json(state_path, {})
-        slot = weekly_slot(now)
+        slot = check_slot(now)
         if args.scheduled and state.get("last_attempt_slot") == slot and not state.get("complete"):
             return 0
         if args.max_requests is not None:
@@ -450,7 +511,7 @@ def main(argv=None):
                     raise RuntimeError("Task Scheduler is only supported on Windows")
                 subprocess.run(["schtasks.exe", "/Change", "/TN", TASK_NAME, "/Disable"],
                                check=True, timeout=30, capture_output=True, creationflags=subprocess.CREATE_NO_WINDOW)
-            print("All municipality/race coverage verified; weekly task may stop")
+            print("All municipality/race coverage verified")
             return 0
         result = research(config, source_seeds(ROOT, config, set(checked["pending_counties"])), state, now=now)
         failures = sum(x["status"] == "failed" for x in result["attempts"])
@@ -461,6 +522,7 @@ def main(argv=None):
         write_json(state_path, state)
         write_json(output / "review_queue.json", {"checked_at": now.isoformat(), "findings": list(result["findings"].values()),
             "note": "Discovered links, not verified election totals. Validate date, geography, suppression and sums before import."})
+        write_change_report(output, now, result, config, checked)
         write_json(output / "runs" / (now.strftime("%Y%m%dT%H%M%SZ") + ".json"),
                    {k: v for k, v in state.items() if k not in {"sources", "findings"}})
         print(json.dumps({"complete": False, "sources_checked": len(result["attempts"]), "failures": failures,

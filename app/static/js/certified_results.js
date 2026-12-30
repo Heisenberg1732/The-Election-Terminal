@@ -1,5 +1,5 @@
 // An election with CERTIFIED results has no count left to show: its maps lose the "Votes Left" shading and the count-progress blocks (the green bar, "X% Expected Vote In",
-// "N Votes Estimated Remaining", and the same lines in hover boxes). Which elections are certified comes from the server (/api/certification, app/services/certification.py).
+// "N Votes Left", and the same lines in hover boxes). Which elections are certified comes from the server (/api/certification, app/services/certification.py).
 // U.S. certified races lose every such block, even where the figures held here stop short of the full count (owner, 2026-12-05). In other countries a block saying its own
 // area is NOT fully counted is left on screen, so figures held only in part do not look complete.
 // It works on whatever the page renders, so no map needs code of its own beyond naming its election in COUNTRY_ELECTIONS (a test fails when a country map has no entry).

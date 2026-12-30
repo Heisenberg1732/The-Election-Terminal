@@ -23,6 +23,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.models.election import PollClose, Race, State, Office
+from app.services.local_places import LOCAL_PLACE_FIPS
 
 ROOT = Path(__file__).resolve().parents[2]
 DATA = ROOT / "app" / "static" / "data"
@@ -130,7 +131,8 @@ def _us_events(db: Session) -> list[dict]:
     states = {s.fips: s for s in db.scalars(select(State))}
     by_date: dict[date, list[PollClose]] = defaultdict(list)
     for row in db.scalars(select(PollClose).order_by(PollClose.election_date)):
-        by_date[row.election_date].append(row)
+        if row.state_fips not in LOCAL_PLACE_FIPS:                     # a city's own election is not one of the state dates listed here
+            by_date[row.election_date].append(row)
     kinds: dict[tuple[date, str], set[str]] = defaultdict(set)
     stmt = select(Race.election_date, Office.state_fips, Race.election_type).join(Office, Race.office_id == Office.id).execution_options(all_election_years=True)
     for race_date, fips, etype in db.execute(stmt):
@@ -323,6 +325,14 @@ def _with_links(events: list[dict]) -> list[dict]:
     return events
 
 
+def source_stamp() -> tuple:
+    """When each file the catalogue reads last changed: a catalogue built earlier is stale once one has."""
+    files = [DATA / name for name, *_ in RESULT_FILES]
+    files += [DATA / name for name in ("legislative_manifest.json", "presidential_manifest.json", "combined_manifest.json", "election_calendar_verified_2026.json")]
+    files.append(ROOT / "app" / "static" / "js" / "map_app.js")
+    return tuple(path.stat().st_mtime_ns if path.exists() else 0 for path in files)
+
+
 def catalogue(db: Session) -> dict:
     """Every dated event plus the undated ones; the caller slices by month."""
     manifest_dated, undated = _manifest_events()
@@ -332,7 +342,7 @@ def catalogue(db: Session) -> dict:
     return {"events": _with_links(events), "undated": _with_links([{**u, "date": None} for u in undated])}
 
 
-def month_view(db: Session, year: int, month: int) -> dict:
+def month_view(db: Session, year: int, month: int, built: dict | None = None) -> dict:
     """The events whose civil date falls in the month, plus the visible adjacent-day padding, and the undated events of that year. Bounds are validated here."""
     if not (MIN_YEAR <= year <= MAX_YEAR and 1 <= month <= 12):
         raise ValueError("year or month out of range")
@@ -340,7 +350,7 @@ def month_view(db: Session, year: int, month: int) -> dict:
     start = date.fromordinal(first.toordinal() - 7)
     nxt = date(year + (month == 12), (month % 12) + 1, 1)
     end = date.fromordinal(nxt.toordinal() + 7)
-    cat = catalogue(db)
+    cat = built or catalogue(db)
     events = [e for e in cat["events"] if start.isoformat() <= e["date"] < end.isoformat()]
     return {"year": year, "month": month, "events": events, "undated": cat["undated"],
             "coverage": "Elections the program already holds dates for; a day with no entry does not mean no election anywhere. Poll-closing times appear only where a source gives one."}

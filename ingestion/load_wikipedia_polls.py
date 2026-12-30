@@ -103,6 +103,7 @@ from pathlib import Path
 import requests
 from sqlalchemy import and_, or_
 
+from app.services.local_places import LOCAL_PLACE_FIPS
 from app.db import SessionLocal, init_db
 from app.models.election import Candidate, ElectionType, Office, OfficeType, Poll, PollResponse, Race, State
 from app.services import polling_review_queue
@@ -110,6 +111,19 @@ from app.services.race_calling_service import same_cycle_races
 from app.services.survey_identity import SAME, UNCERTAIN, SurveyRecord, aliases_from_rules, review_item
 from app.services.survey_identity import decide as decide_survey
 from ingestion.load_civicapi import STATE_NAMES
+
+# A city's Mayor race has no state article: it has its own, with a "Primary" and a "Runoff" section that each hold a "Polling" one. `names` maps a poll column to the
+# name the official results use.
+CITY_ARTICLES = {
+    ("91", 2026): {"title": "2026 Los Angeles mayoral election", "sections": {ElectionType.PRIMARY: ["Primary"], ElectionType.GENERAL: ["Runoff"]},
+                   "names": {"Rae Huang": "Rae Chen Huang"}},
+    ("92", 2026): {"title": "2026 St. Petersburg, Florida, mayoral election", "sections": {ElectionType.PRIMARY: ["First round"], ElectionType.GENERAL: ["Runoff"]},
+                   "names": {"Ken Welch": "Kenneth T. Welch", "Maria Scruggs": "Maria Lynne Scruggs"}},
+    ("86", 2026): {"title": "2026 Lexington, Kentucky mayoral election", "sections": {ElectionType.GENERAL: ["General election"]},
+                   "names": {"Raquel Carter": "Raquel E. Carter"}},
+    # One first-round field under the page's own "Opinion polling" heading ([] = the whole page).
+    ("A1", 2027): {"title": "2027 Chicago mayoral election", "sections": {ElectionType.PRIMARY: []}, "heading": "Opinion polling", "names": {}},
+}
 
 API = "https://en.wikipedia.org/w/api.php"
 # Wikipedia's API etiquette explicitly asks for a descriptive UA with contact
@@ -303,7 +317,7 @@ def _find_heading(outline: list[dict], title_re: str, container: dict | None = N
     return None
 
 
-def extract_polling_wikitext(wikitext: str, section_path: list[str]) -> str | None:
+def extract_polling_wikitext(wikitext: str, section_path: list[str], heading: str = "Polling") -> str | None:
     """Walks `section_path` (e.g. ["District 6", "General election"] for a
     House race, or just ["Democratic primary"] for a flat-page primary)
     down the page's real heading tree, then returns the text of a
@@ -317,7 +331,7 @@ def extract_polling_wikitext(wikitext: str, section_path: list[str]) -> str | No
         if container is None:
             return None
 
-    polling = _find_heading(outline, r"Polling", container)
+    polling = _find_heading(outline, re.escape(heading), container)
     if polling is None:
         return None
     text = wikitext[polling["start"]:polling["end"]]
@@ -348,6 +362,13 @@ def split_wikitables(section_text: str) -> list[str]:
             continue
         i += 1
     return tables
+
+
+def tidy_city_wikitext(wikitext: str) -> str:
+    """A city's article writes tables the reader below does not take as they are: a caption line ("|+") reads as a first header cell and shifts every column, and a citation
+    named without quotes (<ref name=Jul27>) gives no address. Only city articles are passed through here, so the state races are read as before."""
+    wikitext = re.sub(r"^[ \t]*\|\+.*$", "", wikitext, flags=re.M)
+    return re.sub(r"""(<ref\s+name\s*=\s*)([^\s"'/>]+)""", r'\1"\2"', wikitext)
 
 
 def build_ref_map(full_wikitext: str) -> dict[str, str]:
@@ -621,16 +642,21 @@ def section_path_for_race(race: Race, is_flat: bool) -> list[str] | None:
 
 def process_race(db, race: Race, state_abbr: str, dry_run: bool) -> dict:
     stats = {"inserted": 0, "skipped_dup": 0, "skipped_no_match": 0, "status": None}
-    state_name = STATE_NAMES[state_abbr]
-    resolved, resolve_fetched = _resolve_once(race.office.type, state_name, race.office.district, race.election_date.year if race.office.type != OfficeType.HOUSE_SPECIAL else 2026)
-    stats["fetched"] = resolve_fetched
-    if resolved is None:
-        stats["status"] = "no wikipedia page found"
-        return stats
-    title, is_flat = resolved
+    city = CITY_ARTICLES.get((race.office.state_fips, race.election_date.year))
+    if city:
+        title, section_path = city["title"], city["sections"].get(race.election_type)
+        stats["fetched"] = False
+    else:
+        state_name = STATE_NAMES[state_abbr]
+        resolved, resolve_fetched = _resolve_once(race.office.type, state_name, race.office.district, race.election_date.year if race.office.type != OfficeType.HOUSE_SPECIAL else 2026)
+        stats["fetched"] = resolve_fetched
+        if resolved is None:
+            stats["status"] = "no wikipedia page found"
+            return stats
+        title, is_flat = resolved
+        section_path = section_path_for_race(race, is_flat)
     stats["title"] = title
 
-    section_path = section_path_for_race(race, is_flat)
     if section_path is None:
         stats["status"] = "no single primary section to target (blanket/third-party primary)"
         return stats
@@ -641,14 +667,21 @@ def process_race(db, race: Race, state_abbr: str, dry_run: bool) -> dict:
         stats["status"] = "wikitext fetch failed"
         return stats
     stats["revid"] = PAGE_REVISIONS.get(title)
+    if city:
+        wikitext = tidy_city_wikitext(wikitext)
 
-    section = extract_polling_wikitext(wikitext, section_path)
+    section = extract_polling_wikitext(wikitext, section_path, (city or {}).get("heading", "Polling"))
     if section is None:
         stats["status"] = f"no {' > '.join(section_path)} > Polling section"
         return stats
+    if city:
+        section = re.split(r"^={3,6}\s*False polling", section, flags=re.M | re.I)[0]        # the article's own account of an invented poll is never read as one
 
     ref_map = build_ref_map(wikitext)
     candidates = {normalize_name(c.name): c for c in race.candidates if not c.withdrawn}
+    for column, name in (city["names"] if city else {}).items():
+        if normalize_name(name) in candidates:
+            candidates[normalize_name(column)] = candidates[normalize_name(name)]
     # Every survey already stored for the race, with what identifies it (see app/services/survey_identity.py): a new row is a duplicate only of the SAME pollster's survey; another firm's
     # poll that happens to end the same day is a different survey, and a label that merely might be the same firm goes to the review queue instead of being inserted or dropped.
     stored = []
@@ -755,11 +788,14 @@ def main(state_filter: list[str] | None, office_filter: list[str] | None, dry_ru
             .execution_options(all_election_years=True)          # the year filter below replaces the request scope
             .filter(
                 Office.type.in_(offices),
+                # A city's Mayor is filed as GOVERNOR and has no state article: only a city with its own article (CITY_ARTICLES) is read.
+                or_(Office.state_fips.notin_(LOCAL_PLACE_FIPS), Office.state_fips.in_([fips for fips, _ in CITY_ARTICLES])),
                 # 2026: every office asked for. Later cycles: Senate and governor races only (their own year's article), where early polls are published.
                 or_(Race.election_date < date(2027, 1, 1), Office.type.in_((OfficeType.SENATE, OfficeType.GOVERNOR))),
                 or_(
                     Race.election_type == ElectionType.GENERAL,
                     and_(Office.type == OfficeType.GOVERNOR, Race.election_type == ElectionType.PRIMARY, Race.party.isnot(None)),
+                    Office.state_fips.in_([fips for fips, _ in CITY_ARTICLES]),          # a city's primary names no party
                     # Unlike Governor, a party-less HOUSE_SPECIAL primary isn't
                     # skipped -- it's California's real nonpartisan blanket
                     # special, which section_path_for_race DOES have a clean

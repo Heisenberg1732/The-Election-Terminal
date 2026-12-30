@@ -4,6 +4,125 @@
  "usPrimariesBefore": "2026-11-03",
  "us": [
   {
+   "state": "XA",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-12-11",
+   "source": "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election"
+  },
+  {
+   "state": "XI",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-12-11",
+   "source": "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election"
+  },
+  {
+   "state": "XY",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-12-11",
+   "source": "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election"
+  },
+  {
+   "state": "XV",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-12-11",
+   "source": "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election"
+  },
+  {
+   "state": "XQ",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-12-11",
+   "source": "https://www.sos.ca.gov/administration/news-releases-and-advisories/2026-news-releases-and-advisories/california-secretary-state-shirley-n-weber-phd-has-certified-results-november-3-2026-general-election"
+  },
+  {
+   "state": "XZ",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-13",
+   "source": "https://www.kolotv.com/2026/11/13/washoe-county-board-commissioners-votes-approve-canvassing-2026-general-election/"
+  },
+  {
+   "state": "XN",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-13",
+   "source": "https://news3lv.com/news/local/clark-county-commissioners-certify-2026-general-election-results"
+  },
+  {
+   "state": "XM",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-13",
+   "source": "https://news3lv.com/news/local/clark-county-commissioners-certify-2026-general-election-results"
+  },
+  {
+   "state": "XC",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-13",
+   "source": "https://www.wgcu.org/elections/2026-11-17/supervisor-of-elections-in-southwest-florida-counties-certify-general-election-results-and-complete-post-election-audits"
+  },
+  {
+   "state": "XE",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-24",
+   "source": "https://abc11.com/post/vote-2026-nc-midterm-election-results-certified-unanimously-state-board-elections/20075312/"
+  },
+  {
+   "state": "XU",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-18",
+   "source": "https://elect.ky.gov/results/2020-2029/2026ElectionReports/GeneralRecaps/Jefferson.pdf"
+  },
+  {
+   "state": "XJ",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-13",
+   "source": "https://fayettekyclerk.gov/elections/election-results/"
+  },
+  {
+   "state": "XT",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-16",
+   "source": "https://www.stlucievotes.gov/Documents/Public%20Records/Election%20Results/2020%20to%202029/2026/General/November%2003,%202026_StatementOfVotesCast.pdf"
+  },
+  {
+   "state": "XP",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-17",
+   "source": "https://legistar.granicus.com/CorpusChristi/attachments/7557f731-f9c5-4de9-96ef-e1864e4d3538.pdf"
+  },
+  {
+   "state": "XP",
+   "date": "2026-12-12",
+   "offices": null,
+   "certifiedOn": "2026-12-21",
+   "source": "https://legistar.granicus.com/CorpusChristi/attachments/668497e5-213d-4671-917c-e88d6f36fb17.pdf"
+  },
+  {
+   "state": "XS",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-11-17",
+   "source": "https://enr.votepinellas.gov/FL/Pinellas/127357/web.345435/"
+  },
+  {
+   "state": "XL",
+   "date": "2026-11-03",
+   "offices": null,
+   "certifiedOn": "2026-12-02",
+   "source": "https://cityclerk.lacity.org/election/EXE-066-26(with_attachments).pdf"
+  },
+  {
    "state": "AL",
    "date": "2026-11-03",
    "offices": null,

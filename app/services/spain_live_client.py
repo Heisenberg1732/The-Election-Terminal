@@ -18,7 +18,7 @@ import re
 import requests
 
 from app.services import call_characterization as characterization
-from app.services import spain_client, spain_projection
+from app.services import spain_client, spain_projection, vote_shares
 from ingestion.atomic_write import atomic_write_json
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -108,6 +108,8 @@ def unit(row, *, candidate=False):
     if sum(p['seats'] for p in entries) > seats:
         raise ValueError('Reported Spain seats exceed the constituency magnitude')
     votes = sum(p['votes'] for p in entries)
+    if votes and not candidate:        # shares of the votes for the lists: the source's own also count blank ballots, so they stop short of 100
+        vote_shares.restate_rows(entries, pct_key='votePct')
     if progress == 0 and (votes or any(p['seats'] for p in entries)):
         raise ValueError('Votes or seats with zero counting progress')
     # Votes still to be counted: the source's own pending figure where it publishes one (the Congress province map), nothing left once the count is complete, otherwise unknown.

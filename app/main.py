@@ -51,6 +51,7 @@ from app.services.switzerland_parties_updater import run_forever as run_switzerl
 from app.services.bulgaria_president_results_updater import run_forever as run_bulgaria_president_results_forever
 from app.services.bc_live_updater import run_forever as run_bc_live_forever
 from app.services.certification_updater import run_forever as run_certification_forever
+from app.services.model_call_service import run_forever as run_model_calls_forever
 from app.services.government_formation_updater import run_forever as run_government_formation_forever
 from app.services.early_vote_updater import run_forever as run_early_vote_forever
 from app.services.serbia_updater import run_forever as run_serbia_forever
@@ -163,6 +164,7 @@ async def lifespan(app: FastAPI):
     provider =get_results_provider()
     provider.start_background_tasks()
     jobs.spawn_loop("live_results", lambda: run_forever(SessionLocal, provider, routes_live.manager.broadcast))
+    jobs.spawn_loop("model_calls", lambda: run_model_calls_forever(SessionLocal, routes_live.manager.broadcast))     # our own U.S. race calls
     # Recurring voter-registration refresh (see voter_registration_updater's
     # own docstring) -- same self-rescheduling background-task pattern as
     # the live-results poller just above, running independently of it on
@@ -426,7 +428,7 @@ async def favicon() -> FileResponse:
     return FileResponse(BASE_DIR / "static" / "images" / "app" / "favicon.ico", media_type="image/x-icon", headers={"Cache-Control": "public, max-age=86400"})
 
 # The pages a search engine should list; everything else is a view inside one of them.
-SEARCH_PAGES = ("/", "/polls", "/faq")
+SEARCH_PAGES = ("/", "/polls")
 
 
 @app.api_route("/robots.txt", methods=["GET", "HEAD"], include_in_schema=False)

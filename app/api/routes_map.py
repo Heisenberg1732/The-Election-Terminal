@@ -12,15 +12,16 @@ from urllib.parse import urlencode, urlsplit
 
 import httpx
 from fastapi import APIRouter, Depends, HTTPException, Query
-from fastapi.responses import RedirectResponse
+from fastapi.responses import RedirectResponse, Response
 from app.geo.display_geometry import GeometryJSONResponse as JSONResponse
 from fastapi.templating import Jinja2Templates
 from sqlalchemy import case, func
-from sqlalchemy.orm import Session, joinedload, defer
+from sqlalchemy.orm import Session, joinedload, defer, object_session
 from starlette.requests import Request
 
 from app.db import get_db
 from shapely.geometry import Point
+from shapely.ops import unary_union
 
 from app.geo.load_boundaries import (
     MID_DECADE_REDISTRICTED_STATES,
@@ -66,12 +67,15 @@ from app.models.election import (
     State,
 )
 
+from app.services import early_first_estimate
+from app.services.local_places import LOCAL_PLACE_FIPS, MAYOR_FIPS, area_populations
 from app.services import ballot_summaries
+from app.services import dark_theme
 from app.services import security
 from app.services import (
     alaska_client, ap_style_call_service, blanket_primary_states, calendar_service, california_client, early_vote_service,
     call_characterization, city_cluster_service, election_night_summary, fec_service, margin_scenario_service, nbc_call_service, polling_service,
-    kalshi_service, race_calling_service, runoff_states, state_results_coverage, turnout_service,
+    kalshi_service, race_calling_service, runoff_states, state_results_coverage, turnout_service, vote_shares,
     washington_client,
 )
 from app.services.nsw_state_election import polling_events as nsw_polling_events
@@ -428,6 +432,14 @@ _SEARCH_ENGINE_HOST = re.compile(r"^(?:[a-z0-9-]+\.)*(?:google|bing|duckduckgo|y
 _TRACKING_PARAM = re.compile(r"^(?:utm_\w+|gclid|gbraid|wbraid|dclid|msclkid|fbclid|srsltid)$")
 
 
+def _from_search_engine(request: Request) -> bool:
+    try:
+        host = urlsplit(request.headers.get("referer", "")).hostname or ""
+    except ValueError:
+        return False
+    return bool(_SEARCH_ENGINE_HOST.match(host))
+
+
 def _search_visitor_home(request: Request) -> str | None:
     """Where to send someone who clicked a search result that points inside the app ("/?year=2027"), or None.
 
@@ -435,11 +447,7 @@ def _search_visitor_home(request: Request) -> str | None:
     and its visitors would start on another year's map. Only they are moved: shared links, bookmarks and the app's own menus carry no search referrer."""
     if not any(not _TRACKING_PARAM.match(name) for name in request.query_params):
         return None
-    try:
-        host = urlsplit(request.headers.get("referer", "")).hostname or ""
-    except ValueError:
-        return None
-    if not _SEARCH_ENGINE_HOST.match(host):
+    if not _from_search_engine(request):
         return None
     kept = [(name, value) for name, value in request.query_params.multi_items() if _TRACKING_PARAM.match(name)]
     return "/" + ("?" + urlencode(kept) if kept else "")
@@ -600,7 +608,7 @@ _OFFICE_LABELS = {
     OfficeType.SENATE: "Senate",
     OfficeType.HOUSE: "House",
     OfficeType.HOUSE_SPECIAL: "House (Special)",
-    OfficeType.SENATE_SPECIAL: "Senate (Special)",
+    OfficeType.SENATE_SPECIAL: "Senate",      # a later cycle's Senate vacancy (Minnesota 2027) reads as the Senate election it is (owner, 2026-12-22)
     OfficeType.GOVERNOR: "Governor",
     OfficeType.ATTORNEY_GENERAL: "Attorney General",
     OfficeType.SECRETARY_OF_STATE: "Secretary of State",
@@ -619,7 +627,7 @@ def _office_label(office: Office) -> str:
     # than needing its own new office type/UI wired in from scratch. Only
     # the display label changes; nothing else about GOVERNOR handling is
     # DC-specific.
-    if office.state_fips == "11" and office.type == OfficeType.GOVERNOR:
+    if office.state_fips in MAYOR_FIPS and office.type == OfficeType.GOVERNOR:      # D.C., and the cities held like a state (app/services/local_places.py)
         return "Mayor"
     label = _OFFICE_LABELS.get(office.type, office.type.value.replace("_", " ").title())
     if office.district:
@@ -684,7 +692,7 @@ def senate_info(db: Session = Depends(get_db)):
         seats = _later_senate(year)
         return {
             s.fips: {"class": seats[s.abbr]["class"], "special": seats[s.abbr]["special"],
-                     "title": f"{year} {s.name} Class {seats[s.abbr]['class']} {'Special ' if seats[s.abbr]['special'] else ''}Senate Election",
+                     "title": f"{year} {s.name} Class {seats[s.abbr]['class']} Senate Election",      # never "Special": 2028's Tennessee seat is just a Senate election (owner, 2026-12-22)
                      "background": None, "source_url": seats[s.abbr].get("source_url")}
             for s in db.query(State).all() if s.abbr in seats
         }
@@ -736,7 +744,7 @@ def seat_years(fips: str, db: Session = Depends(get_db)):
 
 _ELECTION_TYPE_ORDER = ["Primary", "General"]
 _OFFICE_GROUP_ORDER = [
-    "Senate", "House", "House (Special)", "Governor",
+    "Senate", "House", "House (Special)", "Governor", "Mayor",
     "Attorney General", "Secretary of State", "Lieutenant Governor", "State House", "State House / Assembly", "State Senate / Legislature", "Ballot Measures",
 ]
 
@@ -749,7 +757,24 @@ def _poll_office_label(office: Office) -> str:
     return _office_label(office)
 
 
+def _is_city_mayor(office: Office) -> bool:
+    """A city's mayor is filed under the GOVERNOR office type (app/services/local_places.py) but is listed and filtered on its own."""
+    return office.type == OfficeType.GOVERNOR and office.state_fips in LOCAL_PLACE_FIPS
+
+
+def _city_round(db: Session, race: Race) -> str | None:
+    """"First Round" or "Runoff" for a city mayor's race held in two rounds (an officially nonpartisan office: its first round is not a party primary); None otherwise."""
+    if not _is_city_mayor(race.office):
+        return None
+    if race.election_type == ElectionType.PRIMARY:
+        return "First Round"
+    first = db.query(Race.id).filter(Race.office_id == race.office_id, Race.election_type == ElectionType.PRIMARY).first()
+    return "Runoff" if first else None
+
+
 def _poll_office_group(office: Office) -> str:
+    if _is_city_mayor(office):
+        return "Mayor"
     return "Ballot Measures" if office.type == OfficeType.BALLOT_MEASURE else _OFFICE_LABELS.get(office.type, office.type.value.replace("_", " ").title())
 
 
@@ -1083,9 +1108,28 @@ def _brazil_israel_polls_sections(country: str) -> list[dict]:
     return []
 
 
+@router.get("/settings")
+def settings_page(request: Request):
+    """The Settings page, opened from the gear menu: Appearance (light or dark, kept in the browser)."""
+    return templates.TemplateResponse(request, "settings.html", {})
+
+
+templates.env.globals["dark_theme_version"] = dark_theme.version
+
+
+@router.get("/theme-dark.css")
+def dark_theme_stylesheet():
+    """The dark mode rules, derived from the light stylesheets (app/services/dark_theme.py). The page's link carries their version."""
+    return Response(dark_theme.stylesheet(dark_theme.version()), media_type="text/css", headers={"Cache-Control": "public, max-age=86400"})
+
+
 @router.get("/faq")
 def faq_page(request: Request):
-    """The FAQ page (titled "FAQ", with a back arrow and the link to the Datasheet PDF)."""
+    """The FAQ page (titled "FAQ", with a back arrow and the link to the Datasheet PDF).
+
+    It is not a search result (base.html; owner, 2026-12-13: searching the site's name opened it). Someone who clicks a listing a search engine still holds goes to the main screen."""
+    if _from_search_engine(request):
+        return RedirectResponse("/", status_code=302, headers={"Cache-Control": "no-store", "Vary": "Referer"})
     return templates.TemplateResponse(request, "faq.html", {})
 
 
@@ -1115,7 +1159,8 @@ def datasheet_pdf_file(download: int = 0):
     disposition = "attachment" if download else "inline"
     return FileResponse(
         datasheet_pdf.OUTPUT, media_type="application/pdf",
-        headers={"Content-Disposition": f'{disposition}; filename="The_Election_Terminal_Datasheet.pdf"'},
+        # noindex: a long document under the site's name would otherwise take the home page's place in search results, as the FAQ did.
+        headers={"Content-Disposition": f'{disposition}; filename="The_Election_Terminal_Datasheet.pdf"', "X-Robots-Tag": "noindex"},
     )
 
 
@@ -1211,14 +1256,15 @@ def polls_page(request: Request, db: Session = Depends(get_db)):
         # their own polling number.
         top_names = {tc["name"] for tc in top_candidates}
         other_candidates = [c.name for c in active if c.name not in top_names]
+        city_round = _city_round(db, r)
         entries.append({
             "race_id": r.id,
             "state_fips": r.office.state_fips,
             "state_name": state.name if state else r.office.state_fips,
-            "office_label": _poll_office_label(r.office),
+            "office_label": f"{_poll_office_label(r.office)} {city_round}" if city_round else _poll_office_label(r.office),
             "office_group": _poll_office_group(r.office),
-            "office_type": r.office.type.value,
-            "election_type": r.election_type.value.title(),
+            "office_type": "MAYOR" if _is_city_mayor(r.office) else r.office.type.value,
+            "election_type": "General" if _is_city_mayor(r.office) else r.election_type.value.title(),       # a city's rounds are not party primaries
             # A runoff primary is still grouped under the same "Primary"
             # section (it IS one -- just a later, narrower-field round of
             # the same real primary, see Race.is_runoff's own model
@@ -1639,7 +1685,7 @@ def race_polling_page(request: Request, race_id: int, db: Session = Depends(get_
         page_title = senate_election_title(race.office)
     if race.party:
         page_title += f" ({race.party})"
-    page_title += f" — {race.election_type.value.title()}"
+    page_title += f" — {_city_round(db, race) or race.election_type.value.title()}"
     if race.is_runoff:
         page_title += " Runoff"
 
@@ -1713,6 +1759,13 @@ def state_races(
 
     poll_closes = db.query(PollClose).filter(PollClose.state_fips == fips).all()
     now = datetime.now(timezone.utc)
+
+    if fips in LOCAL_PLACE_FIPS:
+        # A city's runoff that will never be held (the first round was won outright) is not listed.
+        settled = {(r.office_id, r.election_date.year) for r in races
+                   if calendar_service.is_city_first_round(r) and calendar_service.effective_status(r, poll_closes, now) == RaceStatus.CALLED}
+        held = {r.id for r in calendar_service.without_empty_runoffs(races)}
+        races = [r for r in races if r.id in held or (r.office_id, r.election_date.year) not in settled]
 
     covered = state_results_coverage.covered_state_fips(db)
     covered_general = state_results_coverage.covered_state_fips(db, general=True)
@@ -1893,6 +1946,8 @@ def state_counties_geojson(
         geom = json.loads(unit_geometry_geojson)["features"][0]["geometry"] if include_geometry else None
 
         props = {"fips": unit_key, "name": unit_name, "has_results": False}
+        if fips in LOCAL_PLACE_FIPS and unit_key in area_populations():
+            props.update(unit_type="local_area", population_estimate=area_populations()[unit_key], population_year=2020, population_describes_shape=True)
         if race is not None:
             snapshots = snapshots_by_county.get(unit_key, [])
             if race.office.type == OfficeType.BALLOT_MEASURE:
@@ -1960,6 +2015,7 @@ def state_counties_geojson(
                     "candidates": _sorted_candidates(latest, advanced_names, is_blanket, photo_urls=photo_urls),
                     "votes_left": county_votes_left,
                 })
+                vote_shares.restate_leader(props)
                 if race.office.type == OfficeType.BALLOT_MEASURE:
                     from app.services.ballot_measure_calls import display_candidates
                     props['candidates'] = display_candidates(props['candidates'])
@@ -1998,6 +2054,8 @@ def state_counties_geojson(
 
     if race is not None and not race_is_final and fips != ALASKA_FIPS:
         _estimate_whole_state_votes_left(db, race, fips, features, {id(p) for p, _ in pending_apportionment}, statewide=statewide_latest_for_race, race_level_votes_left=race_level_votes_left)
+    if race is not None:
+        _apply_runoff_estimate_to_counties(db, race, features)
 
     return JSONResponse({"type": "FeatureCollection", "features": features})
 
@@ -3443,6 +3501,7 @@ def district_counties_geojson(
                         0 if race_is_final else _precinct_ratio_votes_left(latest, leader.is_final, leader.pct_reporting)
                     ),
                 }
+                vote_shares.restate_leader(district_wide_props)
 
     features = []
     for _, row in clipped.iterrows():
@@ -3493,6 +3552,7 @@ def district_counties_geojson(
                     "candidates": _sorted_candidates(latest, advanced_names, is_blanket),
                     "votes_left": county_votes_left,
                 })
+                vote_shares.restate_leader(props)
                 # Alaska never reaches this function at all (see the
                 # ALASKA_FIPS delegation to state_counties_geojson above),
                 # so no fips guard is needed here the way that function has
@@ -3507,7 +3567,27 @@ def district_counties_geojson(
             race_level_votes_left, county_votes_so_far, statewide_votes_so_far
         )
 
+    if race is not None:
+        _apply_runoff_estimate_to_counties(db, race, features)
+
     return JSONResponse({"type": "FeatureCollection", "features": features})
+
+
+def _apply_runoff_estimate_to_counties(db: Session, race: Race, features: list[dict]) -> None:
+    """Where early votes post before precincts (app/services/early_first_estimate.py), the parish map and hover boxes show the same estimate as the parish cards. The
+    precinct-share figure they would otherwise carry is wrong while early votes are in and hardly any precinct is (millions of "votes left" in one parish)."""
+    by_county = early_first_estimate.remaining_by_parish(db, race)
+    for feature in features if by_county else []:
+        props = feature["properties"]
+        counted = sum(c.get("votes") or 0 for c in props.get("candidates") or [])
+        found = early_first_estimate.vote_estimate(by_county, counted, props.get("pct_reporting"), bool(props.get("is_final")), props["fips"])
+        if found is None:
+            continue
+        props["votes_left"], props["expected_votes"] = found[0], counted + found[0]
+        if counted:
+            props["pct_reporting"] = found[1]
+        else:
+            props["votes_left_estimated"] = True
 
 
 def _place_dict(p: Place) -> dict:
@@ -3543,7 +3623,7 @@ def state_places(
         raise HTTPException(status_code=404, detail="Unknown state FIPS code")
 
     places = db.query(Place).filter(Place.state_fips == fips).all()
-    if not places:
+    if not places and db.query(Place.fips).first() is None:  # one load fills every state; a city with a local election has none of its own
         load_places(db)
         places = db.query(Place).filter(Place.state_fips == fips).all()
 
@@ -3600,7 +3680,7 @@ def district_places(
 
     use_2024_boundaries = office_type == OfficeType.HOUSE_SPECIAL and fips in MID_DECADE_REDISTRICTED_STATES
     places = db.query(Place).filter(Place.state_fips == fips).all()
-    if not places:
+    if not places and db.query(Place.fips).first() is None:  # one load fills every state; a city with a local election has none of its own
         load_places(db)
         places = db.query(Place).filter(Place.state_fips == fips).all()
 
@@ -3614,6 +3694,9 @@ def district_places(
         if district_rows.empty:
             raise HTTPException(status_code=404, detail="Unknown district")
         district_geom = district_rows.iloc[0]["geometry"]
+        # The trimmed shape loses small islands, which the county map draws (see load_boundaries._restore_islands): a city on them (Key West) is a member too.
+        drawn = counties_clipped_to_district(fips, district_fips, use_2024_boundaries=use_2024_boundaries)
+        district_geom = unary_union([district_geom, *drawn.geometry])
         selected = selected_places(places, district_geom, fips, limit)
         min_lon, min_lat, max_lon, max_lat = district_geom.bounds
         radius = city_cluster_service.district_cluster_radius_km(min_lon, min_lat, max_lon, max_lat)
@@ -3723,11 +3806,11 @@ def _sorted_candidates(
     projected_runoff_names: set[str] | None = None,
     projected_winner_math_clinched: bool = False,
     implied_final_winner_name: str | None = None,
-    *, photo_urls: dict | None = None,
+    *, photo_urls: dict | None = None, other: bool = True,
 ) -> list[dict]:
     # A candidate who's since dropped out shouldn't appear in a "who's
-    # running" roster — see Candidate.withdrawn.
-    active = [s for s in snapshots if not s.candidate.withdrawn]
+    # running" roster — see Candidate.withdrawn. One who got votes all the same is part of the count and is listed.
+    active = [s for s in snapshots if not s.candidate.withdrawn or (s.votes or 0) > 0]
     # Live results rank purely by real vote share, most votes first —
     # unlike _relevance_sort_key's photo-first tiering (used for the
     # pre-results ballot preview, where there's no vote data to rank by at
@@ -3735,13 +3818,14 @@ def _sorted_candidates(
     # outrank one with more, since the whole point of a live results list
     # is showing who's actually leading. A candidate with no vote_pct yet
     # sorts last, same convention as everywhere else in this file.
-    return [
+    # candidate_list: the shares shown add to 100 and nobody is counted twice (app/services/vote_shares.py).
+    return vote_shares.candidate_list([
         _candidate_dict(
             s, advanced_names, suppress_winner, projected_winner_name, projected_runoff_names,
             projected_winner_math_clinched, implied_final_winner_name, photo_urls=photo_urls,
         )
         for s in sorted(active, key=lambda s: -(s.vote_pct if s.vote_pct is not None else -1.0))
-    ]
+    ], other=other, state_fips=getattr(getattr(getattr(active[0].candidate, "race", None), "office", None), "state_fips", None) if active else None)
 
 
 def _is_blanket_primary(race: "Race | None") -> bool:
@@ -3767,6 +3851,8 @@ def _is_blanket_primary(race: "Race | None") -> bool:
     """
     if race is None or race.election_type != ElectionType.PRIMARY or race.party is not None:
         return False
+    if calendar_service.is_city_first_round(race) and any(s.winner for s in race_calling_service.statewide_latest_snapshots(object_session(race), race.id)):
+        return False                                              # a city's first round won outright has a winner, like any election
     return len(race.candidates) > 1
 
 
@@ -4201,6 +4287,10 @@ def _ap_style_projected_winner(db: Session, race: Race, overall_pct_reporting: f
     unchanged.
     """
     if (getattr(race.office,'seats',None) or 1) > 1 or getattr(race,'is_rcv',False):
+        return None
+    # After November 2026 our calls come from one model (model_call_service), which records them; this older on-screen-only projection could show a winner the race
+    # did not have, and left out counties with nothing reported.
+    if race.election_date > date(2026, 11, 3):
         return None
     counties = _ap_style_county_states(db, race)
     if counties is None:
@@ -4765,7 +4855,7 @@ def _rcv_summary(db: Session, race: Race, snapshots: list[ResultSnapshot]) -> di
                 eliminated = sorted(gone)
         rounds.append({
             "round": rn,
-            "candidates": [_candidate_dict(s) for s in round_snaps],
+            "candidates": vote_shares.candidate_list([_candidate_dict(s) for s in round_snaps], other=False),
             "eliminated": eliminated,
         })
 
@@ -4812,7 +4902,7 @@ def _rcv_summary(db: Session, race: Race, snapshots: list[ResultSnapshot]) -> di
         "expected_votes_left": expected_votes_left,
         "timestamp": most_recent.timestamp.isoformat(),
         **_source_fields(most_recent),
-        "candidates": _sorted_candidates(final_snaps),
+        "candidates": _sorted_candidates(final_snaps, other=False),
         "rounds": rounds,
         "rounds_skipped": rounds_skipped,
         "call_basis": race.call_basis.value if race.call_basis else None,
@@ -5003,18 +5093,37 @@ def _with_flip_info(handler):
             return payload
         db = kwargs.get("db")
         race = db.get(Race, kwargs.get("race_id")) if db is not None else None
-        previous = getattr(race.office, "previous_party", None) if race is not None and race.election_date.year <= OFFICE_FACTS_YEAR else None
-        previous = election_night_summary.party_family(previous) if previous else None
+        previous = None
+        if race is not None and (race.election_date.year <= OFFICE_FACTS_YEAR or race.status == RaceStatus.CALLED):
+            previous = election_night_summary.holder_party(db, race)
         winners = [c for c in payload["candidates"] if c.get("winner")]
         winner_family = election_night_summary.party_family(winners[0].get("party")) if len(winners) == 1 else None
+        if winners and race is not None and race.office.state_fips in LOCAL_PLACE_FIPS and (winners[0].get("party") or "NP") == "NP":
+            previous = None                                           # a city winner of no stated party: neither a hold nor a flip
+        deciding = race is not None and (race.election_type == ElectionType.GENERAL or calendar_service.is_city_first_round(race))
         payload["previous_party"] = previous
-        payload["flipped"] = bool(race is not None and race.election_type == ElectionType.GENERAL and race.status == RaceStatus.CALLED and previous and winner_family and winner_family != previous)
+        payload["flipped"] = bool(deciding and race.status == RaceStatus.CALLED and previous and winner_family and winner_family != previous)
         return payload
 
     return wrapper
 
 
+def _with_runoff_estimate(endpoint):
+    @functools.wraps(endpoint)
+    def wrapped(fips: str, race_id: int, db: Session = Depends(get_db)):
+        payload = endpoint(fips=fips, race_id=race_id, db=db)
+        race = db.get(Race, race_id) if isinstance(payload, dict) and payload.get("available") else None
+        if race is not None:
+            counted = sum(c.get("votes") or 0 for c in payload.get("candidates", []))
+            found = early_first_estimate.vote_estimate(early_first_estimate.remaining_by_parish(db, race), counted, payload.get("pct_reporting"), bool(payload.get("is_final")))
+            if found:
+                payload = {**payload, "expected_votes_left": found[0], "pct_reporting": found[1], "runoff_vote_estimate": True}
+        return payload
+    return wrapped
+
+
 @router.get("/api/state/{fips}/race/{race_id}/results")
+@_with_runoff_estimate
 @_with_flip_info
 def race_results(fips: str, race_id: int, db: Session = Depends(get_db)):
     """Statewide/racewide result summary (county_fips IS NULL rows).
@@ -5327,6 +5436,10 @@ def county_detail(fips: str, race_id: int, county_fips: str, db: Session = Depen
     # county-level picture.
     result = _round_summary(db, race, snapshots, _runoff_advanced_names(db, race), _is_blanket_primary(race))
     result["is_rcv_statewide"] = race.is_rcv
+    counted = sum(c.get("votes") or 0 for c in result.get("candidates", []))
+    found = early_first_estimate.vote_estimate(early_first_estimate.remaining_by_parish(db, race), counted, result.get("pct_reporting"), bool(result.get("is_final")), county_fips)
+    if found:
+        result["expected_votes_left"], result["pct_reporting"], result["runoff_vote_estimate"] = found[0], found[1], True
     return result
 
 
@@ -6263,7 +6376,8 @@ def serbia_president_polling():
         "polls": [
             {"pollster": p["pollster"], "field_end_date": p["fieldDate"], "sample_size": p["sampleSize"],
              "population": None, "source_url": p["sourceUrl"], "house_effect_party": None, "house_effect_pts": None,
-             "responses": {k: pct / 100 for k, pct in p["partyPct"].items()}}
+             "responses": {k: pct / 100 for k, pct in p["partyPct"].items()},
+             "partial_release": p.get("partialRelease", False), "not_averaged": p.get("notAveraged", False)}
             for p in polls
         ],
     }

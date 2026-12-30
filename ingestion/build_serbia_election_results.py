@@ -20,9 +20,10 @@ Banja, Kostolac and Sevojno inside Vranje, Požarevac and Užice. Kosovo and
 Metohija (22 units), the penal institutions and abroad have no boundary and
 are kept as separate "other voting units".
 
-RIK's percentages are shares of the voters who voted (its own convention, so
-the 2023 SNS list is 46.75%), not of valid ballots; a summed unit's share is
-its votes over its summed voters who voted.
+RIK's percentages are shares of the voters who voted, spoilt ballots included,
+so its lists never add to 100. The shares written here are of the votes for the
+lists, from the votes (app/services/vote_shares.py). The 3% threshold and the
+majority a president needs stay on RIK's base, in the code that uses them.
 
 Nothing is written for 2026 until RIK reports counted polling stations; the
 2023 baseline is fetched once and kept in the file. Usage:
@@ -33,6 +34,7 @@ from __future__ import annotations
 import json
 import re
 from collections import defaultdict
+from dataclasses import replace
 from pathlib import Path
 
 import requests
@@ -42,7 +44,7 @@ from shapely.ops import unary_union
 
 from app.services import call_characterization as characterization
 from app.services import serbia_rik_client as rik
-from app.services import seat_projection, vote_projection
+from app.services import seat_projection, vote_projection, vote_shares
 from ingestion import batch_log
 from ingestion.atomic_write import atomic_write_json
 from ingestion.kosovo_municipalities import NAMES as KOSOVO_NAMES
@@ -215,8 +217,7 @@ class Agg:
             "stationsTotal": self.stations_total,
             "stationsProcessed": self.stations_processed,
             "lists": lists,
-            # RIK's convention: share of the voters who voted
-            "pct": {n: round(v / self.voted * 100, 2) if self.voted else None for n, v in lists.items()},
+            "pct": vote_shares.shares(lists),
         }
 
 
@@ -236,6 +237,7 @@ def collect(client: rik.RikClient, round_id: int, units: list[rik.Unit]) -> tupl
 
 
 def national_json(r: rik.Results) -> dict:
+    stated = vote_shares.shares({str(l.number): l.votes for l in r.lists})          # RIK's own l.pct counts spoilt ballots in the total
     return {
         "electors": r.electors,
         "voted": r.voted,
@@ -245,7 +247,7 @@ def national_json(r: rik.Results) -> dict:
         "validBallots": r.valid,
         "invalidBallots": r.invalid,
         "asOf": r.as_of,
-        "lists": {str(l.number): {"votes": l.votes, "pct": l.pct} for l in r.lists},
+        "lists": {str(l.number): {"votes": l.votes, "pct": stated[str(l.number)]} for l in r.lists},
     }
 
 
@@ -288,11 +290,15 @@ def with_call_characterization(national: dict, contest: str, *, municipalities: 
     projection = None
     if municipalities:
         early = characterization.characterize(called=False, **common)
+        counted = {n: entry["votes"] for n, entry in national["lists"].items()}
+        units = projection_units(municipalities)
+        spoilt, cast = national.get("invalidBallots") or 0, sum(counted.values())
+        if target == "majority" and spoilt and cast:
+            # Serbian law: a president needs more than half of those who VOTED, so spoilt ballots count against the leader (in each unit, at the national rate)
+            counted["invalid"] = spoilt
+            units = [replace(u, counted={**u.counted, "invalid": round(sum(u.counted.values()) * spoilt / cast)}) for u in units]
         projection = vote_projection.decide(
-            vote_projection.project(
-                projection_units(municipalities), {n: entry["votes"] for n, entry in national["lists"].items()},
-                target=target, unmodelled_max=unmodelled_votes(other or {}),
-            ),
+            vote_projection.project(units, counted, target=target, unmodelled_max=unmodelled_votes(other or {})),
             previous=(previous or {}).get("projection"),
             too_early=bool(early and early.state == characterization.TOO_EARLY),
         )
@@ -362,7 +368,7 @@ def main() -> bool:
         "totalSeats": TOTAL_SEATS,
         "majoritySeats": TOTAL_SEATS // 2 + 1,
         "thresholdPct": THRESHOLD_PCT,
-        "pctBasis": "RIK reports each list's share of the voters who voted",
+        "pctBasis": "Each list's share of the votes for all lists",
         "roundId": round_2026,
         "lists": LISTS_2026,
         "previous": previous,
@@ -384,6 +390,7 @@ def main() -> bool:
                 national_json(nat), "serbia_assembly_2026", municipalities=data["municipalities"], other=data["other"], previous=existing.get("national"),
             )
             with_seat_projection(data["national"], data["municipalities"], data["other"], previous, LISTS_2026)
+    vote_shares.restate(data)          # figures carried over from an earlier run are stated on the same base
     atomic_write_json(RESULTS_PATH, data)
     state = "counting" if data["national"] else "no 2026 results yet"
     print(f"Wrote serbia_election_results.json ({state})")

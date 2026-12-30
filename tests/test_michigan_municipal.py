@@ -63,8 +63,17 @@ def test_duplicate_totals_and_failed_mode_or_footer_reconciliation_are_rejected(
 @pytest.mark.parametrize(
     ("title", "expected"),
     [
-        ("Governor of Wayne State University", None),
-        ("State Board of Education (Vote for 2)", None),
+        # The five statewide boards and courts: their own office, never the Governor.
+        ("Governor of Wayne State University", (OfficeType.OTHER_STATEWIDE, "wayne state university")),
+        ("State Board of Education (Vote for 2)", (OfficeType.OTHER_STATEWIDE, "state board education")),
+        ("Trustee of Michigan State University (Vote for  2)", (OfficeType.OTHER_STATEWIDE, "michigan state university")),
+        ("University of Michigan Regent", (OfficeType.OTHER_STATEWIDE, "university michigan")),
+        ("Justice of Supreme Court - 8 Year Term", (OfficeType.OTHER_STATEWIDE, "supreme court")),
+        # Local boards stay out.
+        ("Community College Board of Trustees Member (Vote for 2)", None),
+        ("Grand Rapids Board of Education (Vote for 3)", None),
+        ("Township Trustee for Midland Township (Vote for 4)", None),
+        ("Board of Trustees Member Lake Michigan College", None),
         ("City Proposal 1", None),
         ("United States Senator", (OfficeType.SENATE, None)),
         ("Governor and Lieutenant Governor", (OfficeType.GOVERNOR, None)),

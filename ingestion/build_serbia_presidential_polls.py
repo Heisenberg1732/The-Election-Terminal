@@ -3,7 +3,8 @@ election of 27 December 2026 (see app/services/serbia_presidential_polling_clien
 for the sources). Same shape as serbia_polls.json: every poll, plus an unweighted
 mean per candidate over the polls in the last AVERAGE_WINDOW_DAYS before the
 newest one. A candidate a survey gave no figure for is left out of that survey,
-never counted as zero.
+never counted as zero. A survey marked `in_average: False` (it asked about a
+race that is not the one on the ballot) is listed but left out of the mean.
 
 Usage:
   python -m ingestion.build_serbia_presidential_polls
@@ -16,19 +17,21 @@ from pathlib import Path
 from app.services import serbia_presidential_polling_client as client
 from ingestion import portrait_manifest
 from ingestion.atomic_write import atomic_write_json
-from ingestion.serbia_presidential_candidates import CANDIDATES
+from ingestion.serbia_presidential_candidates import BALLOT_ORDER, CANDIDATES
 
 STATIC_DATA_DIR = Path(__file__).resolve().parent.parent / "app" / "static" / "data"
 AVERAGE_WINDOW_DAYS = 60
 _BY_NAME = {c["name"]: c for c in CANDIDATES}
+_ON_BALLOT = [c["name"] for c in CANDIDATES if c["id"] in BALLOT_ORDER]
 
 
 def build_from_polls(polls: list[client.PresidentialPoll]) -> dict:
     polls = sorted(polls, key=lambda p: p.field_date, reverse=True)
     newest = polls[0].field_date if polls else None
     window = [p for p in polls if p.field_date >= newest - timedelta(days=AVERAGE_WINDOW_DAYS)] if polls else []
+    counted = [p for p in window if p.in_average]
     shares: dict[str, list[float]] = {}
-    for poll in window:
+    for poll in counted:
         for name, pct in poll.candidate_pct.items():
             shares.setdefault(name, []).append(pct)
     averaged = [
@@ -39,11 +42,12 @@ def build_from_polls(polls: list[client.PresidentialPoll]) -> dict:
     averaged.sort(key=lambda a: -a["avgPct"])
     return {
         "averaged": averaged,
-        "averageWindow": {"days": AVERAGE_WINDOW_DAYS, "nPolls": len(window)},
-        "note": next((p.note for p in window if p.note), None),
+        "averageWindow": {"days": AVERAGE_WINDOW_DAYS, "nPolls": len(counted)},
+        "note": " ".join(p.note for p in window if p.note) or None,
         "polls": [
             {"pollster": p.pollster, "fieldDate": p.field_date.isoformat(), "fieldDateRaw": p.field_date_raw, "sampleSize": p.sample_size,
-             "partyPct": p.candidate_pct, "sourceUrl": p.source_url}
+             "partyPct": p.candidate_pct, "sourceUrl": p.source_url,
+             "partialRelease": any(name not in p.candidate_pct for name in _ON_BALLOT), "notAveraged": not p.in_average}
             for p in polls
         ],
     }

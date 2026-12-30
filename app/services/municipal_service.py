@@ -18,6 +18,32 @@ from app.models.election import MunicipalSnapshot
 POPULATION_PATH = Path(__file__).resolve().parents[2] / 'data/municipal_population.json'
 
 
+# Municipalities that cover their whole county (each checked against the county outline): the county's result is theirs, for every
+# election the county map has, so it is read from the county rows and never copied. municipality GEOID -> county FIPS.
+WHOLE_COUNTY_UNITS = {
+    "0501991208": "05019", "0508995011": "05089",                       # Caddo (Clark County), Marion County Township
+    "3600508510": "36005", "3604710022": "36047", "3606144919": "36061", "3608160323": "36081", "3608570915": "36085",   # New York City's boroughs
+    "4210160000": "42101",                                              # Philadelphia
+    "5507850975": "55078",                                              # Menominee
+}
+
+
+def with_whole_county_units(db: Session, state_fips: str, race_id: int, snapshots: dict) -> dict:
+    """`best_by_municipality` plus the county rows for the state's whole-county municipalities, wherever the county count is at least
+    as large as any municipal one held (so the two maps never disagree because one of them stopped earlier)."""
+    units = {geoid: county for geoid, county in WHOLE_COUNTY_UNITS.items() if county.startswith(state_fips)}
+    if not units:
+        return snapshots
+    from app.services import race_calling_service
+    by_county = race_calling_service.best_snapshots_by_county(db, race_id)
+    out = dict(snapshots)
+    for geoid, county in units.items():
+        rows = by_county.get(county)
+        if rows and sum(r.votes or 0 for r in rows) >= max(1, sum(r.votes or 0 for r in snapshots.get(geoid, []))):
+            out[geoid] = list(rows)
+    return out
+
+
 def is_municipal_state(state_fips: str) -> bool:
     return state_fips in MUNICIPAL_STATES
 
@@ -109,6 +135,38 @@ def population(state_fips: str) -> dict:
         return {'year': None, 'units': {}}
     state = data.get('states', {}).get(state_fips, {})
     return {'year': data.get('year'), 'source': data.get('source'), **state}
+
+
+@lru_cache(maxsize=8)
+def _unit_areas(path: str, mtime_ns: int) -> dict[str, float]:
+    from shapely.geometry import shape
+    return {f["properties"]["fips"]: shape(f["geometry"]).area for f in _read(path, mtime_ns)["features"]}
+
+
+def piece_populations(state_fips: str, features: list[dict]) -> dict[str, dict] | None:
+    """geoid -> the residents of each district's piece of a municipality, where the state's own Census blocks are held (data/municipal_blocks/, Kansas and Nebraska);
+    None elsewhere. A whole municipality keeps its whole count; a cut one counts the blocks standing inside the piece."""
+    import shapely
+    from shapely.geometry import shape
+
+    path = POPULATION_PATH.parent / "municipal_blocks" / f"{state_fips}.json"
+    try:
+        blocks = _read(str(path), path.stat().st_mtime_ns)
+        whole = _unit_areas(str(state_path(state_fips)), state_path(state_fips).stat().st_mtime_ns)
+    except (OSError, ValueError):
+        return None
+    out = {}
+    for feature in features:
+        geoid = feature["properties"]["fips"]
+        points = blocks["units"].get(geoid)
+        if points is None or not feature.get("geometry"):
+            continue
+        piece = shape(feature["geometry"])
+        if points and piece.area < 0.995 * whole.get(geoid, float("inf")):
+            inside = shapely.contains_xy(piece, [p[0] for p in points], [p[1] for p in points])
+            points = [p for p, held in zip(points, inside) if held]
+        out[geoid] = {"population": sum(p[2] for p in points), "year": blocks.get("year"), "kind": "census_count"}
+    return out
 
 
 @lru_cache(maxsize=4)

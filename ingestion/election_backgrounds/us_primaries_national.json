@@ -58,6 +58,22 @@
     "2027 Mississippi gubernatorial election"
    ]
   },
+  "US-2027-SENATE_PRIMARY": {
+   "title": "Minnesota: 2027 U.S. Senate primary",
+   "summary": "Minnesota's Democratic-Farmer-Labor and Republican parties choose nominees on 10 August 2027 for the 2 November election to finish Amy Klobuchar's Senate term, which she leaves to become governor.",
+   "wiki": [
+    "2027 United States Senate special election in Minnesota"
+   ],
+   "asOf": "2026-12-22"
+  },
+  "US-2027-SENATE_PRIMARY-MN": {
+   "title": "Minnesota: 2027 U.S. Senate primary",
+   "summary": "State law sets the party primaries for 10 August 2027, ahead of the 2 November election to finish Amy Klobuchar's term. Klobuchar, elected governor, has named Representative Kelly Morrison as her intended successor, and Morrison says she plans to run. No one is yet listed as declared.",
+   "wiki": [
+    "2027 United States Senate special election in Minnesota"
+   ],
+   "asOf": "2026-12-22"
+  },
   "US-2028-SENATE_PRIMARY": {
    "title": "2028 Senate primaries",
    "summary": "Each state sets its own date for choosing 2028 Senate candidates, from March to September. Candidates are listed as they declare, and the fields are not settled.",

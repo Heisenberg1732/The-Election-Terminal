@@ -19,7 +19,10 @@
     return `#${[16, 8, 0].map((s) => channel(s).toString(16).padStart(2, "0")).join("")}`;
   }
 
-  const FLIP_SHADE = { DEM: "#053061", REP: "#67001f", OTHER: "#0b5d2a" };       // deeper shades of the called colours: a seat that changed party
+  // Deeper shades of the called colours: a seat that changed party. party_palette.js holds them for the page's theme (a deep navy and maroon on the light page, vivid royal blue and crimson on the dark
+  // one, where near-black would vanish; independents are the purple of a major independent). Without it (the Node tests) these are the light page's.
+  const PALETTE = (typeof window !== "undefined" && window.PartyPalette) || (typeof require === "function" ? (() => { try { return require("./party_palette.js"); } catch (e) { return null; } })() : null);
+  const FLIP_SHADE = PALETTE ? PALETTE.flip : { DEM: "#053061", REP: "#67001f", OTHER: "#4a1d6b" };
   const FAMILY_NAME = { DEM: "Democratic", REP: "Republican", OTHER: "Independent/other" };
   function familyColor(family, palette) {
     return family === "DEM" ? palette.DEM : family === "REP" ? palette.REP : family === "OTHER" ? palette.INDEPENDENT : null;
@@ -55,7 +58,7 @@
     if (!result || result.election_type !== "GENERAL") return "";
     if (result.phase === "called" && result.called_party) {
       const kind = result.flipped === true && result.previous_party && result.previous_party !== result.called_party ? "flip" : result.previous_party === result.called_party ? "hold" : null;
-      return `<div class="tooltip-result-call">Called: ${FAMILY_NAME[result.called_party]}${kind ? ` <strong>${kind}</strong>` : ""}</div>`;
+      return `<div class="tooltip-result-call">Results: ${FAMILY_NAME[result.called_party]}${kind ? ` <strong>${kind}</strong>` : ""}</div>`;
     }
     const runoff = result.runoff_date && result.phase !== "called" ? '<div class="tooltip-result-lead">Heading to a runoff</div>' : "";
     if (runoff && result.phase === "live" && result.leading_party && !result.tied) return `${runoff}<div class="tooltip-result-lead">Leading: ${FAMILY_NAME[result.leading_party]}</div>`;

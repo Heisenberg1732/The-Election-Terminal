@@ -16,7 +16,8 @@ def test_vote_aggregation_includes_nonwinning_votes_and_preserves_unknown_counts
     js = (ROOT / "app/static/js/map_app.js").read_text(encoding="utf-8")
     start = js.index("function parliamentaryVoteTotals(")
     end = js.index("\n}\n", start) + 3
-    script = js[start:end] + '''
+    shares = js.index("function voteShares(")
+    script = js[shares:js.index("\n}\n", shares) + 3] + js[start:end] + '''
     const units=[{totalValidVotes:100,parties:[{code:'A',votes:40},{code:'B',votes:50},{code:'C',votes:0}]},
                  {totalValidVotes:200,parties:[{code:'A',votes:50},{code:'B',votes:100},{code:'C',votes:0}]}];
     const known=Object.fromEntries(parliamentaryVoteTotals(units));

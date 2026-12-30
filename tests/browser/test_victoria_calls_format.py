@@ -31,7 +31,7 @@ def test_candidate_calls_and_shared_count_progress_format(browser,readonly_serve
         for row in detail.locator('.candidate-row.winner').all(): assert winner['name'] in row.inner_text()
         assert page.evaluate('''({rid,party}) => {
           const res=australiaCurrent().results, path=australiaLayer.selectAll('path.australia-district-path').nodes().find(n=>n.__data__.id===rid);
-          return path.getAttribute('fill')===ausShade(res.parties[party].color,1);
+          return path.getAttribute('fill')===ausShade(res.parties[party].color,ausTopShare(ausLive(res,rid)));
         }''',{'rid':rid,'party':winner['partyId']})
         assert not page.locator('.expected-votes-counted').count()
         assert 'Votes Counted' not in page.locator('#australia-candidate-list').inner_text()

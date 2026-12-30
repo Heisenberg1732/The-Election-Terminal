@@ -32,6 +32,7 @@ from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
 from app.models.election import ElectionType, PollClose, Race, RaceStatus
+from app.services.local_places import LOCAL_PLACE_FIPS
 
 EASTERN = ZoneInfo("America/New_York")
 
@@ -208,6 +209,21 @@ def effective_status(race: Race, poll_closes: list[PollClose], now: datetime) ->
     return RaceStatus.LIVE
 
 
+def is_city_first_round(race: Race) -> bool:
+    """A nonpartisan city's first round: stored as a primary with no party, but it is the city's election itself."""
+    return (race.election_type == ElectionType.PRIMARY and not getattr(race, "party", None) and not race.is_runoff
+            and getattr(getattr(race, "office", None), "state_fips", None) in LOCAL_PLACE_FIPS)
+
+
+def without_empty_runoffs(races: list[Race]) -> list[Race]:
+    """Drops a city's listed runoff while it has nobody in it: it is filled only when a first round sends two on, so after an outright win it is never held."""
+    firsts = {(r.office_id, r.election_date.year) for r in races if is_city_first_round(r)}
+    if not firsts:
+        return races
+    return [r for r in races
+            if not (r.election_type == ElectionType.GENERAL and (r.office_id, r.election_date.year) in firsts and not any(not c.withdrawn for c in r.candidates))]
+
+
 def _excluding_superseded_primaries(
     races: list[Race], poll_closes: list[PollClose], now: datetime
 ) -> list[Race]:
@@ -374,6 +390,9 @@ def overall_status_toward_seat(
 
     seat_deciding: list[Race] = []
     for office_races in races_by_office.values():
+        if any(is_city_first_round(r) for r in office_races):          # a city's first round counts live and can decide the seat by itself
+            seat_deciding.extend(without_empty_runoffs(office_races))
+            continue
         runoffs = [r for r in office_races if r.election_type == ElectionType.PRIMARY and r.is_runoff]
         if runoffs:
             seat_deciding.extend(office_races)

@@ -18,16 +18,17 @@ from datetime import datetime
 from typing import Iterable
 
 from sqlalchemy import or_, select
-from sqlalchemy.orm import Session, aliased
+from sqlalchemy.orm import Session, aliased, joinedload
 
 from app.models.election import Candidate, ElectionType, Office, OfficeType, Race, RaceStatus, ResultSnapshot
 from app.services import calendar_service, runoff_states
+from app.services.local_places import LOCAL_PLACE_FIPS
 from app.services.polling_service import party_family
 
 NON_VOTING_HOUSE_STATES = {"11"}          # the D.C. delegate: its contest keeps its own map/result page but is not one of the 435 voting seats
 
 
-def latest_statewide_by_race(db: Session, race_ids: Iterable[int]) -> dict[int, list[ResultSnapshot]]:
+def latest_statewide_by_race(db: Session, race_ids: Iterable[int], *, every_year: bool = False) -> dict[int, list[ResultSnapshot]]:
     """The single most authoritative statewide snapshot per candidate for each race, in one query (the same ranking as race_calling_service.statewide_latest_snapshots, for many races)."""
     ids = sorted(set(race_ids))
     out: dict[int, list[ResultSnapshot]] = {rid: [] for rid in ids}
@@ -52,7 +53,10 @@ def latest_statewide_by_race(db: Session, race_ids: Iterable[int]) -> dict[int, 
                 or_(Race.election_type != ElectionType.GENERAL, provider.is_(None), ResultSnapshot.source_provider == provider))
             .order_by(*authority_order(ResultSnapshot), ResultSnapshot.id.desc())
             .limit(1).correlate(keys).scalar_subquery())
-        for row in db.query(ResultSnapshot).filter(ResultSnapshot.id.in_(select(tip).select_from(keys))).all():
+        rows_for = db.query(ResultSnapshot).filter(ResultSnapshot.id.in_(select(tip).select_from(keys)))
+        if every_year:                                                  # the join to Race above is otherwise limited to the request's year
+            rows_for = rows_for.execution_options(all_election_years=True)
+        for row in rows_for.all():
             out[row.race_id].append(row)
     from app.services.georgia_results import official_candidate_ids
     for race_id,rows in out.items():
@@ -125,8 +129,87 @@ def party_families(db: Session, race_ids: Iterable[int]) -> dict[int, dict[int, 
     return out
 
 
-def summarize_race(race: Race, snapshots: list[ResultSnapshot], effective: RaceStatus, parties: dict[int, str], source_winner: int | None = None) -> RaceSummary:
-    """`source_winner`: the candidate a source flagged winner in an earlier batch, for a CALLED race whose newest feed flags none (see source_called_winners)."""
+SEAT_FACTS_YEAR = 2026            # Office.previous_party records the holder going into the 2026 election; later years work it out below
+_SENATE_CLASS = {4: "II", 0: "III", 2: "I"}            # year % 6 of a class's regular election: 2026, 2028, 2030
+
+
+def _same_seat(earlier: Race, race: Race) -> bool:
+    """One Senate Office row carries both of a state's seats, so an earlier race counts only when it was for this one. Every other office row is one seat."""
+    if race.office.type != OfficeType.SENATE:
+        return True
+    if race.is_special:
+        return False                                                        # which seat a later special fills is not recorded: never guessed
+    first = earlier.election_date.year == SEAT_FACTS_YEAR          # 2026 marks its specials (Ohio, Florida) on the office, and records which class was up there
+    if not (earlier.is_special or (first and earlier.office.is_special_election)):
+        return (race.election_date.year - earlier.election_date.year) % 6 == 0
+    return first and earlier.office.senate_class == _SENATE_CLASS.get(race.election_date.year % 6)
+
+
+def parties_going_in(db: Session, races: list[Race]) -> dict[int, str]:
+    """{race id: DEM|REP|OTHER} -- the party holding each seat going into a race after 2026, the baseline for calling a result a flip (general elections and their runoffs
+    alike). The winner of the seat's latest decided general election before this year (its runoff, when it had one); else the party of the sitting member as marked on this
+    year's candidates for it. A race with neither is left out: no flip is claimed. All years are read, whatever year the request is scoped to."""
+    if not races:
+        return {}
+    offices = sorted({r.office_id for r in races})
+    every: list[Race] = []
+    for start in range(0, len(offices), 500):
+        every += db.query(Race).options(joinedload(Race.office)).execution_options(all_election_years=True).filter(Race.office_id.in_(offices[start:start + 500])).all()
+    by_office: dict[int, list[Race]] = {}
+    for r in every:
+        by_office.setdefault(r.office_id, []).append(r)
+
+    before: dict[int, list[Race]] = {}                                      # race id -> the general(s) that last filled its seat
+    for race in races:
+        earlier = [r for r in by_office.get(race.office_id, []) if r.election_type == ElectionType.GENERAL
+                   and r.election_date.year < race.election_date.year and _same_seat(r, race)]
+        if earlier:
+            last = max(r.election_date.year for r in earlier)
+            group = [r for r in earlier if r.election_date.year == last]
+            group = [r for r in group if r.is_runoff] or group
+            group = [r for r in group if not r.is_special] or group
+            before[race.id] = [r for r in group if r.status == RaceStatus.CALLED]
+
+    decided = [r.id for group in before.values() for r in group]
+    snaps = latest_statewide_by_race(db, decided, every_year=True) if decided else {}
+    flagged = source_called_winners(db, decided) if decided else {}
+    families = party_families(db, decided) if decided else {}
+    out: dict[int, str] = {}
+    for rid, group in before.items():
+        won = {families.get(r.id, {}).get(called_winner(snaps.get(r.id, []), flagged.get(r.id))) for r in group} - {None}
+        if len(won) == 1:
+            out[rid] = won.pop()
+
+    unknown = [r for r in races if r.id not in out]
+    if unknown:                                                             # an open seat: neither an earlier contest here nor the sitting member on the ballot
+        cycle = {r.id: (r.office_id, r.election_date.year, r.is_special) for r in every}
+        wanted = {(u.office_id, u.election_date.year, u.is_special) for u in unknown}
+        ids = [r.id for r in every if cycle[r.id] in wanted]
+        sitting: dict[tuple, set[str]] = {}
+        for start in range(0, len(ids), 500):
+            for rid, party in db.query(Candidate.race_id, Candidate.party).filter(Candidate.race_id.in_(ids[start:start + 500]), Candidate.incumbent.is_(True)):
+                sitting.setdefault(cycle[rid], set()).add(party_family(party))
+        for u in unknown:
+            held = sitting.get((u.office_id, u.election_date.year, u.is_special), set()) - {None}
+            if len(held) == 1:
+                out[u.id] = held.pop()
+            elif not held and u.office.state_fips in LOCAL_PLACE_FIPS and u.office.previous_party:
+                out[u.id] = party_family(u.office.previous_party)          # a city's file states who holds the mayoralty (ingestion/load_local_election.py)
+    return out
+
+
+def holder_party(db: Session, race: Race) -> str | None:
+    """The party holding `race`'s seat going in: the 2026 record, or (later years) parties_going_in."""
+    if race.election_date.year <= SEAT_FACTS_YEAR:
+        prior = race.office.previous_party
+        return party_family(prior) if prior else None
+    return parties_going_in(db, [race]).get(race.id)
+
+
+def summarize_race(race: Race, snapshots: list[ResultSnapshot], effective: RaceStatus, parties: dict[int, str], source_winner: int | None = None,
+                   holder: str | None = None) -> RaceSummary:
+    """`source_winner`: the candidate a source flagged winner in an earlier batch, for a CALLED race whose newest feed flags none (see source_called_winners).
+    `holder`: for a race after 2026, the party holding the seat going in (parties_going_in)."""
     voted = [s for s in snapshots if s.votes is not None and s.votes > 0]
     has_votes = bool(voted)
     leading, tied = None, False
@@ -145,12 +228,21 @@ def summarize_race(race: Race, snapshots: list[ResultSnapshot], effective: RaceS
     else:
         phase = "live" if has_votes else "awaiting"
     as_of = max((s.timestamp for s in snapshots if s.timestamp), default=None)
-    prior_party = getattr(race.office, "previous_party", None)
+    prior_party = getattr(race.office, "previous_party", None) if race.election_date.year <= SEAT_FACTS_YEAR else holder
     previous = party_family(prior_party) if prior_party else None
+    if called_id is not None and _winner_party_unstated(race, called_id):
+        previous = None
     flipped = bool(phase == "called" and called_party and previous and called_party != previous)
     digest = hashlib.sha1(repr((race.id, phase, called_id, tied, previous, flipped, sorted((s.candidate_id, s.votes, bool(s.winner)) for s in snapshots))).encode()).hexdigest()[:12]
     return RaceSummary(race.id, phase, has_votes, tied, leading, called_id, called_party, race.call_basis.value if race.call_basis else None,
                        as_of.isoformat() if as_of else None, digest, previous, flipped, _runoff_date(race, snapshots, phase), _rcv_pending(race, snapshots, phase))
+
+
+def _winner_party_unstated(race: Race, candidate_id: int) -> bool:
+    """A city winner whose own party no source states is neither a hold nor a flip."""
+    if getattr(race.office, "state_fips", None) not in LOCAL_PLACE_FIPS:
+        return False
+    return next((c.party for c in race.candidates if c.id == candidate_id), None) in (None, "NP")
 
 
 def _rcv_pending(race: Race, snapshots: list[ResultSnapshot], phase: str) -> bool:
@@ -171,6 +263,8 @@ def _runoff_date(race: Race, snapshots: list[ResultSnapshot], phase: str) -> str
     if race.office.state is None or phase == "called":
         return None
     if race.is_runoff:                                                      # the runoff election itself, built from the first round: still to be decided
+        if phase != "upcoming":                                             # once its polls close it is counted like any election (green, then the leader's tint): no runoff stripe
+            return None
         is_built = any(k[0] == race.office.state.abbr and k[1] == race.office.type.value and v == race.election_date for k, v in runoff_states.GENERAL_RUNOFF_DATES.items())
         return race.election_date.isoformat() if is_built else None
     if phase not in ("live", "awaiting"):
@@ -208,12 +302,17 @@ def summaries_for(db: Session, races: list[Race], poll_closes_for: "callable", n
     # Only a called race whose newest feed names no winner needs the earlier flag: a handful of races, not all of them.
     unflagged = [rid for rid in active if effective[rid] == RaceStatus.CALLED and accepted_winner(snaps.get(rid, [])) is None]
     earlier = source_called_winners(db, unflagged) if unflagged else {}
-    return {r.id: summarize_race(r, snaps.get(r.id, []), effective[r.id], families.get(r.id, {}), earlier.get(r.id)) for r in races}
+    holders = parties_going_in(db, [r for r in races if r.election_date.year > SEAT_FACTS_YEAR and effective[r.id] == RaceStatus.CALLED])    # only a called race can flip
+    return {r.id: summarize_race(r, snaps.get(r.id, []), effective[r.id], families.get(r.id, {}), earlier.get(r.id), holders.get(r.id)) for r in races}
 
 
 def displayed_general(races: list[Race]) -> list[Race]:
-    """The general-election contests that decide a seat: GENERAL, with a decided/pending runoff superseding its first round for the same office."""
-    general = [r for r in races if r.election_type == ElectionType.GENERAL]
+    """The general-election contests that decide a seat: GENERAL, with a decided/pending runoff superseding its first round for the same office. A nonpartisan city's first round stands
+    for its seat until a runoff has candidates."""
+    kept = calendar_service.without_empty_runoffs(races)
+    general = [r for r in kept if r.election_type == ElectionType.GENERAL]
+    runoffs_held = {(r.office_id, r.election_date.year) for r in general}
+    general += [r for r in kept if calendar_service.is_city_first_round(r) and (r.office_id, r.election_date.year) not in runoffs_held]
     by_office: dict[int, list[Race]] = {}
     for r in general:
         by_office.setdefault(r.office_id, []).append(r)

@@ -129,8 +129,16 @@ class RaceMatcher:
             self.aliases = json.loads(alias_file.read_bytes()).get(state, {})
 
     def candidate(self, race, name, *, ticket=False):
-        key = person(self.aliases.get(' '.join(person(name)), name))
-        exact = [c for c in race.candidates if not c.withdrawn and person(c.name) == key]
+        """The candidate a source's spelling names. A recorded alias counts only when the spelling itself names nobody in this race:
+        one person can be listed under the source's spelling in one race and the alias's in another."""
+        found = self._named(race, person(name), ticket)
+        alias = self.aliases.get(' '.join(person(name)))
+        if found is None and alias:
+            return self._named(race, person(alias), ticket)
+        return found
+
+    def _named(self, race, key, ticket):
+        exact =[c for c in race.candidates if not c.withdrawn and person(c.name) == key]
         if len(exact) == 1:
             return exact[0]
         hits = []
@@ -423,7 +431,9 @@ def illinois_scope(title):
         return OfficeType.HOUSE, district[1]
     if 'governor' in text:
         return OfficeType.GOVERNOR, None
-    for label, office in [('attorney general', OfficeType.ATTORNEY_GENERAL), ('secretary of state', OfficeType.SECRETARY_OF_STATE)]:
+    # norm() drops the filler word "of": the SBE's "SECRETARY OF STATE" reads "secretary state" here.
+    for label, office in [('attorney general', OfficeType.ATTORNEY_GENERAL), ('secretary of state', OfficeType.SECRETARY_OF_STATE),
+                          ('secretary state', OfficeType.SECRETARY_OF_STATE)]:
         if label in text:
             return office, None
     if 'senat' in text and district:
@@ -433,6 +443,21 @@ def illinois_scope(title):
     if 'comptroller' in text or 'treasurer' in text:
         return OfficeType.OTHER_STATEWIDE, 'comptroller' if 'comptroller' in text else 'treasurer'
     return None
+
+
+IL_NOBODY = re.compile(r'\bno (?:valid )?candi|^blank|^n/?a$|^none$', re.I)        # "NO CANDIDATE FILED", "Blank Ballots": not a person
+IL_MINOR = 0.01
+
+
+def il_statewide_shares(paths):
+    """(contest, party) -> {printed name: its share of that contest's votes across every authority's file}."""
+    totals = defaultdict(Counter)
+    for path in paths:
+        with path.open(encoding='utf-8-sig', newline='') as f:
+            for row in csv.DictReader(f):
+                if not re.search(r'over.?votes|under.?votes|total', row['CandidateName'], re.I):
+                    totals[(norm(row['ContestName']), party_key(row['PartyName']))][' '.join(person(row['CandidateName']))] += int(row['VoteCount'])
+    return {key: {name: votes / (sum(names.values()) or 1) for name, votes in names.items()} for key, names in totals.items()}
 
 
 def il_primary(db):
@@ -461,6 +486,7 @@ def il_primary(db):
         files = list(pool.map(download, source_list.items()))
     index = MunicipalityIndex('17')
     matcher = RaceMatcher(db, '17', date(2026, 3, 17))
+    shares = il_statewide_shares([path for _, _, path, error in files if not error])
     counties = [(norm(c.name.removesuffix(' County')), c.fips) for c in db.query(County).filter(County.state_fips == '17')]
     report = {'dataset': 'il-primary', 'sources': [], 'contests': [], 'unmatched_races': [], 'unmatched_municipalities': []}
     output = []
@@ -500,7 +526,17 @@ def il_primary(db):
                 continue
             office, district = scope
             choices = {r['EISCandidateID']: r['CandidateName'] for r in records
-                       if not re.search(r'write.?in|scatter', r['CandidateName'], re.I)}
+                       if not re.search(r'write.?in|scatter', r['CandidateName'], re.I) and not IL_NOBODY.search(r['CandidateName'].strip())}
+            # A write-in or a misspelling with under 1% statewide that no race lists stays part of each town's total, without a row of its own.
+            statewide = shares.get((norm(title), party), {})
+            unlisted = {sid: name for sid, name in choices.items() if statewide.get(' '.join(person(name)), 0) < IL_MINOR
+                        and not any(matcher.candidate(r, name, ticket=office == OfficeType.GOVERNOR) for r in matcher.races
+                                    if r.office.type == office and party_key(r.party) == party)}
+            county_votes = sum(int(r['VoteCount']) for r in records) or 1
+            if any(sum(int(r['VoteCount']) for r in records if r['EISCandidateID'] == sid) >= IL_MINOR * county_votes for sid in unlisted):
+                report['unmatched_races'].append({'authority': authority, 'contest': title, 'party': party, 'reason': 'an unlisted name has 1% or more here'})
+                continue
+            choices = {sid: name for sid, name in choices.items() if sid not in unlisted}
             race, candidates = matcher.match(office, None if district in ('treasurer', 'comptroller') else district,
                                              'PRIMARY', party, choices, ticket=office == OfficeType.GOVERNOR)
             if race and district in ('treasurer', 'comptroller') and district not in norm(race.office.title):

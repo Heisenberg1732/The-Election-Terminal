@@ -1,2 +1,4 @@
 # Advisories accepted for the pinned set, one per line: `<advisory id> <reason it does not apply / how it is mitigated>`.
 # Empty on 2026-10-22: the locked set had no advisories at that time.
+# 2026-12-22: Pillow 13.0.0 is the newest release and has no fixed version yet (advisory published the same day).
+GHSA-rr9w-vmjp-9cg9 Pillow ImageMath integer divide/modulo by -1 on a crafted mode-I TIFF crashes the process. This project never calls ImageMath (grep of app/, ingestion/ and scripts/ finds none), so the code path is unreachable. Remove this line and bump Pillow as soon as a release newer than 13.0.0 exists.

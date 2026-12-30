@@ -37,9 +37,11 @@ from app.models.election import (
     ResultSnapshot,
 )
 from app.services import (
+    city_elections,
     blanket_primary_states,
     calendar_service,
     certification_windows,
+    certified_results,
     general_candidate_derivation,
     live_ops_metrics,
     race_calling_service,
@@ -463,6 +465,8 @@ def _write_matched_snapshots(
         logger.warning("quarantined incompletely mapped results batch for race %s", race.id)
         return [], False
     existing = race_calling_service.latest_snapshot_map(db, race.id)
+    if certified_results.is_certified(existing.values()):
+        return [], False                             # certified totals are held: a feed's election-night figures never replace them
     retained_winner_id = None
     winner_ids = set()
     if race.election_type == ElectionType.GENERAL and race.status == RaceStatus.CALLED:
@@ -639,6 +643,11 @@ def _decide_call_from_records(
         from app.services.ballot_measure_calls import decide
         decision = decide(race, matched_records)
         return (RaceStatus.CALLED, decision.basis) if decision else (RaceStatus.LIVE, None)
+    if city_elections.is_city_race(race):
+        # A city's mayoral race is called only on its feed's marks, as far as the city's own rule supports them (city_elections.decide): never by arithmetic.
+        data = city_elections.city_file(race)
+        race.city_verdict = city_elections.decide(race, data, matched_records) if data else {}
+        return (RaceStatus.CALLED, CallBasis.NETWORK_PROJECTION) if race.city_verdict else (RaceStatus.LIVE, None)
     if _georgia_general_requires_runoff(race,matched_records):
         # Certification of first-round totals is not an outright seat award
         # when the legal majority threshold was not reached.
@@ -693,6 +702,12 @@ async def _derive_general_candidates_if_primary(db: Session, race: Race, broadca
     is terminal -- its winner just wins the seat, feeding nothing further)
     never reach this at all.
     """
+    if city_elections.is_city_race(race):
+        # The city's own rule says who goes on; the statewide derivation knows nothing of it.
+        changed = await asyncio.to_thread(city_elections.apply_outcome, db, race, getattr(race, "city_verdict", {}))
+        for race_id in changed:
+            await broadcast({"type": "race_update", "race_id": race_id})
+        return
     if race.election_type == ElectionType.GENERAL and not race.is_runoff and race.office.state is not None and runoff_states.general_runoff_date(race.office.state.abbr, race.office.type, race.election_date):
         # Louisiana's 2026 U.S. House open primary: once nobody can win outright and the top two are locked, the December runoff election is built (general_candidate_derivation.derive_open_primary_runoff).
         runoff_race_id = await asyncio.to_thread(general_candidate_derivation.derive_open_primary_runoff, db, race.office, False)

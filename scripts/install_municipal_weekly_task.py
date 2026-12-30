@@ -1,4 +1,4 @@
-"""Install the user's weekly research task with native Windows Task Scheduler.
+"""Install the every-two-days municipality data check with native Windows Task Scheduler.
 
 No PowerShell execution policy changes, passwords or administrator run level.
 """
@@ -10,20 +10,26 @@ import io
 import os
 from pathlib import Path
 import subprocess
+import sys
 import xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
-TASK_NAME = "Election Terminal - Weekly Municipality Coverage"
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+from ingestion.municipal_weekly_check import OLD_TASK_NAMES, SLOT_ANCHOR, SLOT_DAYS, TASK_NAME  # noqa: E402
 NS = "http://schemas.microsoft.com/windows/2004/02/mit/task"
 
 
 def build_task_xml(root, identity, now):
     local = now.astimezone(ZoneInfo("America/New_York"))
-    first = local.replace(hour=3, minute=0, second=0, microsecond=0)
-    first += timedelta(days=(2 - local.weekday()) % 7)
-    if first <= local:
-        first += timedelta(days=7)
+    # The next 03:00 Eastern on the check's own two-day rhythm, so the trigger and the
+    # checker's slot rule (check_slot) always agree.
+    first = datetime.combine(SLOT_ANCHOR.date(), SLOT_ANCHOR.timetz()).replace(tzinfo=ZoneInfo("America/New_York"))
+    steps = max(0, (local.date() - first.date()).days // SLOT_DAYS)
+    first = (first + timedelta(days=steps * SLOT_DAYS)).replace(hour=3)
+    while first <= local:
+        first += timedelta(days=SLOT_DAYS)
     ET.register_namespace("", NS)
     task = ET.Element(f"{{{NS}}}Task", {"version": "1.4"})
 
@@ -33,16 +39,14 @@ def build_task_xml(root, identity, now):
         return element
 
     registration = node(task, "RegistrationInfo")
-    node(registration, "Description", "Check official 2026 IL/MI/NJ/PA municipality sources Wednesdays at 03:00 Eastern. "
-         "Read-only election DB; source review queue, no AI credits. Stop after verified full municipality/race coverage.")
+    node(registration, "Description", "Every 2 days at 03:00 Eastern, look for new municipality results (primaries, generals, runoffs, ballot measures) "
+         "in the nine states with county and municipality maps. Read-only election DB; writes a review queue, no AI credits.")
     triggers = node(task, "Triggers")
-    weekly = node(triggers, "CalendarTrigger")
+    every_two_days = node(triggers, "CalendarTrigger")
     # Floating local boundary follows Windows Eastern daylight saving time.
-    node(weekly, "StartBoundary", first.replace(tzinfo=None).isoformat())
-    node(weekly, "Enabled", "true")
-    schedule = node(weekly, "ScheduleByWeek")
-    node(schedule, "WeeksInterval", "1")
-    node(node(schedule, "DaysOfWeek"), "Wednesday")
+    node(every_two_days, "StartBoundary", first.replace(tzinfo=None).isoformat())
+    node(every_two_days, "Enabled", "true")
+    node(node(every_two_days, "ScheduleByDay"), "DaysInterval", str(SLOT_DAYS))
     login = node(triggers, "LogonTrigger")
     node(login, "Enabled", "true")
     node(login, "UserId", identity)
@@ -57,7 +61,7 @@ def build_task_xml(root, identity, now):
         node(settings, key, value)
     action = node(node(task, "Actions", Context="Owner"), "Exec")
     node(action, "Command", str(root / ".venv/Scripts/pythonw.exe"))
-    node(action, "Arguments", "-B -m ingestion.municipal_weekly_check --scheduled --disable-task-on-complete")
+    node(action, "Arguments", "-B -m ingestion.municipal_weekly_check --scheduled")
     node(action, "WorkingDirectory", str(root))
     return ET.tostring(task, encoding="utf-16", xml_declaration=True)
 
@@ -81,10 +85,12 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     xml = output / "scheduled_task.xml"
     xml.write_bytes(build_task_xml(ROOT, sid, datetime.now(ZoneInfo("America/New_York"))))
+    for old_name in OLD_TASK_NAMES:  # the weekly task this one replaces
+        subprocess.run(["schtasks.exe", "/Delete", "/TN", old_name, "/F"], capture_output=True, text=True)
     registered = subprocess.run(["schtasks.exe", "/Create", "/TN", TASK_NAME, "/XML", str(xml), "/F"],
                                check=True, capture_output=True, text=True)
     print(registered.stdout.strip())
-    print(f"Task owner: {username}; Wednesday 03:00 Eastern; next-daylight-saving-time aware")
+    print(f"Task owner: {username}; every 2 days at 03:00 Eastern; daylight-saving-time aware")
     subprocess.run(["schtasks.exe", "/Query", "/TN", TASK_NAME, "/FO", "LIST"], check=True)
 
 
