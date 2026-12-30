@@ -18,8 +18,9 @@ request is waiting.
 
 - **Auto-publish is ON again** (30 December, at the owner's "go ahead"). Saved program changes go live by themselves, and each full publish commits and pushes `main`.
 - It had been paused since 12 December only so that a restart could not hit the site during Louisiana's count. The certified-results work held back with it is now
-  live: the server stores certified totals by itself each hour (`data/certified_results_status.json` there). Its first pass also restored James McGovern's official
-  Massachusetts figure (234,345), which a Wikipedia box with a typo had overwritten on 15 December. IL refuses the server.
+  live: the server stores certified totals by itself, three states an hour (`data/certified_results_status.json` there). IL refuses the server.
+  Massachusetts was applied by hand the same day (restoring James McGovern's official 234,345, which a Wikipedia box had overwritten on 15 December, and
+  Markey's winner flag): the hourly job waits for Massachusetts to be recorded as certified.
 - The GitHub repository (`Heisenberg1732/The-Election-Terminal`) is **public** (the owner's choice, 9 December): whatever a publish commits can be read by anyone.
 - Data files that both the laptop and the server rewrite are listed by every publish as "Changed on BOTH": the server's copy stays, which is correct.
 
