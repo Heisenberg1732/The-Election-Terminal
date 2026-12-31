@@ -807,11 +807,43 @@ class Clarity(Reader):
         return done(out, self.source, root, statewide)
 
 
+class Minnesota(Reader):
+    """The Secretary of State's county and statewide result files. They carry no "official" mark, so they wait for the state to be recorded as certified."""
+
+    needs_certification = True
+
+    def read(self, day, fetch):
+        from ingestion.load_minnesota_precinct_results import parse
+
+        base = f"https://electionresultsfiles.sos.mn.gov/{day:%Y%m%d}/"
+
+        def rows(name):
+            return parse(fetch.get(base + name).decode("utf-8-sig", "replace"))
+
+        def title(office, district):
+            return office if not district or office.endswith(district) else f"{office} {district}"
+
+        out, statewide = {}, {}
+        for county, _precinct, office, district, candidate, votes, _total in rows("allracesbycounty.txt"):
+            if office.startswith(("State Senator", "State Representative", "Judge - ", "County ", "Soil and Water")) and not office.startswith("Judge - Court of Appeals"):
+                continue
+            label = "Write-in" if re.match("write", candidate, re.I) else candidate
+            add(out, title(office, district), label, f"27{2 * int(county) - 1:03d}", votes)      # the state numbers its counties in FIPS order
+        for name in ("ussenate.txt", "governor.txt", "ushouse.txt"):
+            for _county, _precinct, office, district, candidate, votes, _total in rows(name):
+                label = "Write-in" if re.match("write", candidate, re.I) else candidate
+                if sum(out.get(title(office, district), {}).get(label, {}).values()) != votes:
+                    raise ValueError(f"Minnesota {office} {district}: the counties do not add up to the statewide figure for {label}")
+                statewide.setdefault(title(office, district), {})[label] = votes
+        return done(out, "Minnesota Secretary of State (certified results)", base, statewide)
+
+
 READERS: dict[str, Reader] = {
     "AL": Alabama(), "CA": California(), "IL": Illinois(), "KS": Kansas(), "KY": Kentucky(), "LA": Louisiana(), "MA": Massachusetts(), "MD": Maryland(),
     "MO": Missouri(), "NC": NorthCarolina(), "NY": NewYork(), "OR": Oregon(), "WI": Wisconsin(),
     "CO": Clarity("CO", "Colorado Secretary of State (certified results)"),
     "IA": Clarity("IA", "Iowa Secretary of State (certified results)"),
+    "MN": Minnesota(),
     "GA": EnhancedVoting("https://results.sos.ga.gov/results/public/api", "Georgia", "Georgia Secretary of State (official results)"),
     "RI": EnhancedVoting("https://electionresults.ri.gov/results/public/api", "RhodeIsland", "Rhode Island Board of Elections (official results)"),
     "UT": EnhancedVoting("https://electionresults.utah.gov/results/public/api", "Utah", "Utah Lieutenant Governor's Office (official results)"),
