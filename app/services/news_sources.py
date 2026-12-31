@@ -53,14 +53,14 @@ _GUARDIAN_TAGS = {
     "guatemala": "Guatemala", "hungary": "Hungary", "iceland": "Iceland", "israel": "Israel", "italy": "Italy", "japan": "Japan",
     "kazakhstan": "Kazakhstan", "kenya": "Kenya", "kyrgyzstan": "Kyrgyzstan", "latvia": "Latvia", "lesotho": "Lesotho", "libya": "Libya",
     "malta": "Malta", "mexico": "Mexico", "mongolia": "Mongolia", "montenegro": "Montenegro", "morocco": "Morocco", "nepal": "Nepal",
-    "newzealand": "New Zealand", "palestinian-territories": "Palestine", "papua-new-guinea": "Papua New Guinea", "peru": "Peru",
+    "newzealand": "New Zealand", "nigeria": "Nigeria", "palestinian-territories": "Palestine", "papua-new-guinea": "Papua New Guinea", "peru": "Peru",
     "poland": "Poland", "portugal": "Portugal", "russia": "Russia", "serbia": "Serbia", "slovakia": "Slovakia", "slovenia": "Slovenia",
     "south-korea": "South Korea", "south-sudan": "South Sudan", "spain": "Spain", "sweden": "Sweden", "switzerland": "Switzerland", "taiwan": "Taiwan",
     "thailand": "Thailand", "timor-leste": "Timor-Leste", "united-arab-emirates": "United Arab Emirates",
 }
 
 _ALLAFRICA = {"angola": "Angola", "burundi": "Burundi", "gambia": "The Gambia", "kenya": "Kenya", "lesotho": "Lesotho",
-              "libya": "Libya", "morocco": "Morocco", "southsudan": "South Sudan"}
+              "libya": "Libya", "morocco": "Morocco", "nigeria": "Nigeria", "southsudan": "South Sudan"}
 
 SOURCES: tuple[Source, ...] = (
     # Wide coverage
@@ -129,6 +129,7 @@ SOURCES: tuple[Source, ...] = (
     _source("Yonhap News Agency", "https://en.yna.co.kr/RSS/news.xml", "local", "South Korea", hosts=("en.yna.co.kr",)),
     _source("The Korea Herald", "https://www.koreaherald.com/rss/newsAll", "local", "South Korea", hosts=("www.koreaherald.com", "koreaherald.com")),
     _source("Radio Tamazuj", "https://www.radiotamazuj.org/en/feed", "local", "South Sudan"),
+    _source("Punch", "https://punchng.com/feed/", "local", "Nigeria", hosts=("punchng.com",)),
     _the_local("es", "Spain"),
     _the_local("se", "Sweden"),
     _the_local("ch", "Switzerland"),
@@ -146,6 +147,7 @@ ALIASES: dict[str, tuple[str, ...]] = {
     "Algeria": ("Algeria", "Algerian", "Algiers"),
     "Andorra": ("Andorra", "Andorran", "Andorrà", "Andorrana"),
     "Angola": ("Angola", "Angolan", "Luanda"),
+    "Nigeria": ("Nigeria", "Nigerian", "Abuja", "Lagos", "Tinubu", "Atiku", "INEC"),
     "Antigua and Barbuda": ("Antigua", "Barbuda", "Antiguan"),
     "Argentina": ("Argentina", "Argentine", "Argentinian", "Buenos Aires", "Milei"),
     "Australia": ("Australia", "Australian", "Canberra", "Albanese", "Sydney", "Melbourne"),

@@ -71,6 +71,7 @@
     taiwan: [["Taipei", "Asia/Taipei"]],
     gambia: [["Banjul", "Africa/Banjul"]],
     angola: [["Luanda", "Africa/Luanda"]],
+    nigeria: [["Abuja", "Africa/Lagos"]],
     portugal: [["Lisbon", "Europe/Lisbon"], ["Azores", "Atlantic/Azores"]],
     iceland: [["Iceland", "Atlantic/Reykjavik"]],
     peru: [["Peru", "America/Lima"]],

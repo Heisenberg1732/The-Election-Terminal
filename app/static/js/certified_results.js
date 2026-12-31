@@ -53,6 +53,7 @@
     mongolia: () => null,
     morocco: () => "MAR:2026-09-23",
     nepal: () => "NPL:2026-03-05",
+    nigeria: () => "NGA:2027-01-16",
     nz: () => "NZL:2026-11-07",
     peru: () => (peruRound === "ROUND1" ? "PER:2026-04-12" : "PER:2026-06-07"),
     poland: () => null,

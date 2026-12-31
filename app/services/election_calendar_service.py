@@ -40,6 +40,7 @@ RESULT_FILES = [
     ("israel_election_results.json", "Israel", "israel.svg", "Knesset Election"),
     ("kazakhstan_election_results.json", "Kazakhstan", "kazakhstan.svg", "Kurultai Election"),
     ("morocco_election_results.json", "Morocco", "morocco.svg", "House of Representatives Election"),
+    ("nigeria_election_results.json", "Nigeria", "nigeria.svg", "General Election"),
     ("nz_election_results.json", "New Zealand", "new_zealand.svg", "General Election"),
     ("serbia_election_results.json", "Serbia", "serbia.svg", "Parliamentary Election"),
     ("serbia_presidential_results.json", "Serbia", "serbia.svg", "Presidential Election"),
@@ -81,7 +82,7 @@ JS_DATE_OBJECTS = [
 ]
 # The country (ISO3) whose map a calendar entry leads to, by the name used above (a province or state leads to its country's map).
 COUNTRY_ISO3 = {
-    "Angola": "AGO", "Israel": "ISR", "Brazil": "BRA", "Bulgaria": "BGR", "Serbia": "SRB", "Antigua and Barbuda": "ATG", "Kazakhstan": "KAZ", "Morocco": "MAR", "New Zealand": "NZL",
+    "Angola": "AGO", "Nigeria": "NGA", "Israel": "ISR", "Brazil": "BRA", "Bulgaria": "BGR", "Serbia": "SRB", "Antigua and Barbuda": "ATG", "Kazakhstan": "KAZ", "Morocco": "MAR", "New Zealand": "NZL",
     "Scotland": "GBR", "Wales": "GBR", "El Salvador": "SLV", "Spain": "ESP", "Hungary": "HUN", "Thailand": "THA", "Nepal": "NPL", "Malta": "MLT", "Denmark": "DNK", "Faroe Islands": "FRO", "Japan": "JPN",
     "Iceland": "ISL", "Barbados": "BRB", "The Gambia": "GMB", "Sweden": "SWE", "France": "FRA", "United States": "USA",
 }

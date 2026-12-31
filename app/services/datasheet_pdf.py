@@ -380,7 +380,7 @@ def make_table(headers: list[str], rows: list[list]) -> LongTable:
 COUNTRY_OF = [
     ("alberta_", "Canada"), ("bc_", "Canada"), ("quebec_", "Canada"),
     ("angola_", "Angola"), ("antigua_", "Antigua and Barbuda"), ("australia_", "Australia"), ("barbados_", "Barbados"),
-    ("brazil_", "Brazil"), ("denmark_", "Denmark"), ("faroe_", "Denmark — Faroe Islands"), ("greenland_", "Denmark — Greenland"), ("germany_", "Germany"),
+    ("brazil_", "Brazil"), ("nigeria_", "Nigeria"), ("denmark_", "Denmark"), ("faroe_", "Denmark — Faroe Islands"), ("greenland_", "Denmark — Greenland"), ("germany_", "Germany"),
     ("hungary_", "Hungary"), ("iceland_", "Iceland"), ("israel_", "Israel"), ("japan_", "Japan"), ("kazakhstan_", "Kazakhstan"),
     ("malta_", "Malta"), ("morocco_", "Morocco"), ("nepal_", "Nepal"), ("nz_", "New Zealand"), ("russia_", "Russia"),
     ("scotland_", "United Kingdom"), ("senedd_", "United Kingdom"), ("uk_", "United Kingdom"), ("serbia_", "Serbia"), ("gambia_", "The Gambia"),
@@ -391,6 +391,7 @@ SOURCE_NOTES = {
     "australia_election_results.json": "Australian Electoral Commission (AEC) Tally Room downloads for the 2025 federal election (event 31496), https://results.aec.gov.au/31496/Website/HouseDownloadsMenu-31496-Csv.htm and the Senate downloads menu; final results.",
     "australia_nsw_election_results.json": "Parties and leaders of the 13 March 2027 New South Wales election from the election's English Wikipedia article (hand-checked); boundaries © State of New South Wales (Spatial Services), CC BY. Nothing is counted yet.",
     "australia_sa_election_results.json": "Electoral Commission of South Australia results service, https://result.ecsa.sa.gov.au/ (public JSON API); March 21, 2026 House of Assembly election, final.",
+    "nigeria_election_results.json": "Independent National Electoral Commission (INEC) candidate lists for 16 January 2027, https://inecnigeria.org/; results are INEC's official declarations, entered by hand (no machine-readable results service). Boundaries: geoBoundaries / GRID3, CC BY 4.0.",
     "australia_vic_election_results.json": "Victorian Electoral Commission, https://www.vec.vic.gov.au/ (2026 timeline; each district's 2022 result as a baseline). No 2026 results exist yet.",
     "australia_polls.json": "English Wikipedia, \"Opinion polling for the 2026 Victorian state election\" (primary-vote tables; each poll's own source is linked on that page).",
     "germany_saarland_results.json": "Saarland's state returning officer (Landeswahlleiterin), https://wahlergebnis.saarland.de/ (official results file); Landtag election of April 18, 2027. Empty until polls close.",

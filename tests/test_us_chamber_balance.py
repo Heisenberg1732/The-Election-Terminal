@@ -25,3 +25,9 @@ def test_a_box_that_does_not_name_both_parties_is_not_guessed():
 def test_house_order():
     box = parse_house_balance("{{Infobox election\n| majority_seats = 218\n| party1 = Democratic Party\n| seats_before1 = 214\n| party2 = Republican Party\n| seats_before2 = 218\n}}")
     assert (box.republican_caucus_before, box.democratic_before) == (218, 214)
+
+
+def test_independents_counted_twice_are_not_added_to_a_hundred_seats():
+    box = senate(REP, DEM.replace("45{{{{efn|x}}}}", "47{{{{efn|x}}}}"))
+    assert (box.total_seats, box.democratic_caucus_before, box.democratic_caucus_up, box.democratic_caucus_not_up) == (100, 47, 13, 34)
+    assert senate(REP, DEM.replace("45{{{{efn|x}}}}", "60{{{{efn|x}}}}")) is None

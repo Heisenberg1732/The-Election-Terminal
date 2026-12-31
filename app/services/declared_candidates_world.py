@@ -34,6 +34,8 @@ class WorldList:
     under: str | None = None        # only lists below a heading matching this
 
 
+# Nigeria 2027 has no row on purpose: nominations are closed and nigeria_candidates.json is the electoral commission's own final list
+# (ingestion/build_nigeria_candidates.py), which a Wikipedia "declared" list must not overwrite.
 WORLD = (
     WorldList("france_candidates.json", "2027 French presidential election", "france", r"^declared candidates$"),
     WorldList("mongolia_candidates.json", "2027 Mongolian presidential election", "mongolia"),

@@ -676,6 +676,7 @@ function countyNoun(stateFips, { plural = false, capitalize = false } = {}) {
     // header comment.
     : mode === "country" && activeCountryMap === "sweden" ? { singular: "precinct", plural: "precincts" }
     : mode === "country" && activeCountryMap === "angola" ? { singular: "province", plural: "provinces" }
+    : mode === "country" && activeCountryMap === "nigeria" ? { singular: "state", plural: "states" }
     : mode === "country" && activeCountryMap === "taiwan" ? taiwanSubdivisionNoun()
     : mode === "country" && activeCountryMap === "gambia" ? (gambiaView === "area" ? { singular: "constituency", plural: "constituencies" } : { singular: "area", plural: "areas" })
     // Real Israeli term for these real 6 geographic units (Machozot) --
@@ -987,6 +988,7 @@ function colorModeStrengthLabel() {
     if (typeof combinedEventFor === "function" && combinedEventFor(key)) return "Candidate Strength";     // the combined elections show their presidential office
     if (CANDIDATE_ONLY_COUNTRY_MAPS.has(key)) return "Candidate Strength";
     if (key === "serbia") return serbiaOffice === "PRESIDENT" ? "Candidate Strength" : "Party Strength";
+    if (key === "nigeria") return nigeriaOffice === "PRESIDENT" ? "Candidate Strength" : "Party Strength";
     if (key === "elsalvador") return elsalvadorOffice === "PRESIDENT" ? "Candidate Strength" : "Party Strength";
     if (key === "bulgaria") return appLayout.classList.contains("bulgaria-president") ? "Candidate Strength" : "Party Strength";
     if (key === "canada" && appLayout.classList.contains("alberta-referendum-selected")) return "Candidate Strength";
@@ -1450,6 +1452,8 @@ const taiwanLayer = zoomLayer.append("g").attr("class", "taiwan-layer").style("d
 const taiwanTownshipLayer = zoomLayer.append("g").attr("class", "taiwan-township-layer").style("display", "none");          // one county's townships and districts
 // Angola's 21 provincial constituencies (static/js/angola.js).
 const angolaLayer = zoomLayer.append("g").attr("class", "angola-layer").style("display", "none");
+// Nigeria's states, senatorial districts or federal constituencies, one at a time (static/js/nigeria.js).
+const nigeriaLayer = zoomLayer.append("g").attr("class", "nigeria-layer").style("display", "none");
 // The Gambia's administrative areas, and one area's constituencies (static/js/gambia.js).
 const gambiaLayer = zoomLayer.append("g").attr("class", "gambia-layer").style("display", "none");
 const gambiaConstituencyLayer = zoomLayer.append("g").attr("class", "gambia-constituency-layer").style("display", "none");
@@ -28683,6 +28687,9 @@ function backToWorldMap() {
     angolaLayer.style("display", "none");
     appLayout.classList.remove("angola-mode", "angola-election-selected");
     document.getElementById("angola-topbar-label")?.classList.add("hidden");
+    nigeriaLayer.style("display", "none").selectAll("*").remove();
+    appLayout.classList.remove("nigeria-mode", "nigeria-election-selected", "nigeria-president", "nigeria-chamber");
+    document.getElementById("nigeria-topbar-label")?.classList.add("hidden");
     gambiaLayer.style("display", "none");
     gambiaConstituencyLayer.style("display", "none").selectAll("*").remove();
     clearConstituencySummary("gambia");
@@ -33452,6 +33459,10 @@ function applySelectedCountyHighlight() {
   }
   // The upcoming elections' units (static/js/upcoming_elections.js)
   if (typeof upcomingHighlightSelection === "function") upcomingHighlightSelection();
+  // Nigeria's states, on the presidential map (static/js/nigeria.js)
+  if (appLayout.classList.contains("nigeria-president")) {
+    nigeriaLayer.selectAll("path.nigeria-unit-path").classed("selected", (d) => selectedCountyFips.has(d.id));
+  }
   // The Gambia's areas, and one area's constituencies (static/js/gambia.js)
   gambiaLayer.selectAll("path.gambia-area-path").classed("selected", (d) => selectedCountyFips.has(d?.id));
   if (appLayout.classList.contains("gambia-constituency-selected")) {
@@ -33676,6 +33687,11 @@ function renderMultiselectSummary() {
 
   if (typeof upcomingActive === "function" && upcomingActive()) {
     multiselectTotalsEl.innerHTML = upcomingMultiselectHtml(selected);
+    return;
+  }
+
+  if (mode === "country" && activeCountryMap === "nigeria") {
+    multiselectTotalsEl.innerHTML = nigeriaMultiselectHtml(selected);
     return;
   }
 
@@ -38172,6 +38188,10 @@ function rerenderCurrentView(preserveZoom = false) {
       renderAngolaMap();
       return;
     }
+    if (activeCountryMap === "nigeria") {
+      renderNigeriaMap();
+      return;
+    }
     if (activeCountryMap === "gambia") {
       renderGambiaMap();
       return;
@@ -38834,6 +38854,7 @@ if (skipWorldMap) {
         HUN: enterHungaryFromWorld, THA: enterThailandFromWorld, NPL: enterNepalFromWorld, MLT: enterMaltaFromWorld, DNK: enterDenmarkFromWorld, FRO: enterFaroeFromWorld, JPN: enterJapanFromWorld,
         ISL: enterIcelandFromWorld, SWE: enterSwedenFromWorld, RUS: enterRussiaFromWorld, MAR: enterMoroccoFromWorld, ATG: enterAntiguaFromWorld, KAZ: enterKazakhstanFromWorld, BRB: enterBarbadosFromWorld };
       if (typeof enterAngolaFromWorld === "function") enterByCode.AGO = enterAngolaFromWorld;           // static/js/angola.js
+      if (typeof enterNigeriaFromWorld === "function") enterByCode.NGA = enterNigeriaFromWorld;         // static/js/nigeria.js
       LEGISLATIVE_EVENTS.filter((ev) => !ev.parent).forEach((ev) => { enterByCode[ev.iso3] = () => enterLegislativeShell(ev.key); });
       PRESIDENTIAL_EVENTS.forEach((ev) => { enterByCode[ev.iso3] = () => enterPresidentialShell(ev.key); });
       COMBINED_EVENTS.forEach((ev) => { enterByCode[ev.iso3] = () => enterCombinedShell(ev.key); });

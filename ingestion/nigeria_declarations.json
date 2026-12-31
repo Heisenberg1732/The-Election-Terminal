@@ -1,0 +1,6 @@
+{
+  "note": "Nigeria, 16 January 2027: official declarations only, each with the page it was read from. The format is in ingestion/build_nigeria_results.py. Nothing is entered before polls close (2:30pm WAT).",
+  "president": {"states": {}, "winner": null},
+  "senate": {},
+  "house": {}
+}

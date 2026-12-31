@@ -205,6 +205,14 @@ def parse_senate_balance(wikitext: str) -> SenateBalance | None:
     if None in (republican_before, democratic_before, republican_up, democratic_up, total_up, majority):
         return None
 
+    # The page can count the two independents inside the Democrats' figure and list them again in their own column (December 2026: 47 + 53 + 2). The Senate has
+    # 100 seats: take them out of the Democrats' own figure then, and publish nothing if the columns still add up to more.
+    if republican_before + democratic_before + independent_before > 100:
+        democratic_before -= independent_before
+        democratic_up -= independent_up
+    if republican_before + democratic_before + independent_before > 100:
+        return None
+
     return SenateBalance(
         total_seats=republican_before + democratic_before + independent_before,
         seats_up=total_up,

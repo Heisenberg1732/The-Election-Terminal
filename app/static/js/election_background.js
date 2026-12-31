@@ -42,6 +42,7 @@
     mongolia: () => "MNG-next",
     morocco: () => "MAR-2026",
     nepal: () => "NPL-2026",
+    nigeria: () => (nigeriaOffice === "PRESIDENT" ? "NGA-2027-president" : nigeriaOffice === "SENATE" ? "NGA-2027-senate" : "NGA-2027-house"),
     nz: () => "NZL-2026",
     peru: () => "PER-2026",
     poland: () => "POL-next",

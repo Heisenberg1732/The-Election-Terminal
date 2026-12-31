@@ -354,6 +354,14 @@
       <div class="county-detail-panel" id="israel-region-detail-panel">
         <div id="israel-region-detail"></div>
       </div>
+      <div class="office-type-toggle" id="nigeria-office-toggle">
+        <button type="button" data-office="PRESIDENT" class="active">President</button>
+        <button type="button" data-office="SENATE">Senate</button>
+        <button type="button" data-office="HOUSE">House of Representatives</button>
+      </div>
+      <div class="county-detail-panel" id="nigeria-unit-detail-panel">
+        <div id="nigeria-unit-detail"></div>
+      </div>
       <div class="office-type-toggle" id="angola-office-toggle">
         <button type="button" data-office="ASSEMBLY" class="active">General Election</button>
       </div>
@@ -820,6 +828,8 @@
       <div id="spain-candidate-list" class="peru-candidate-list"></div>
       <div id="taiwan-candidate-list" class="peru-candidate-list"></div>
       <div id="angola-candidate-list" class="peru-candidate-list"></div>
+      <div id="nigeria-candidate-list" class="peru-candidate-list"></div>
+      <div id="nigeria-chamber-candidate-list" class="peru-candidate-list"></div>
       <div id="gambia-candidate-list" class="peru-candidate-list"></div>
       <div id="us-president-list" class="peru-candidate-list"></div>
       <div id="county-panel-content">
@@ -1041,6 +1051,9 @@
       "spain_country.geojson": "{{ static_version('data/spain_country.geojson') }}",
       "spain_election_results.json": "{{ static_version('data/spain_election_results.json') }}",
       "angola_provinces.geojson": "{{ static_version('data/angola_provinces.geojson') }}",
+      "nigeria_states.geojson": "{{ static_version('data/nigeria_states.geojson') }}",
+      "nigeria_senate.geojson": "{{ static_version('data/nigeria_senate.geojson') }}",
+      "nigeria_house.geojson": "{{ static_version('data/nigeria_house.geojson') }}",
       "gambia_areas.geojson": "{{ static_version('data/gambia_areas.geojson') }}",
       "gambia_constituencies.geojson": "{{ static_version('data/gambia_constituencies.geojson') }}",
       "taiwan_local_results.json": "{{ static_version('data/taiwan_local_results.json') }}",
@@ -1108,6 +1121,7 @@
   <script src="/static/js/election_night_display.js?v={{ static_version('js/election_night_display.js') }}"></script>
   <!-- before map_app.js: Angola exists only in 2027, so it must be registered before the opening link is read -->
   <script src="/static/js/angola.js?v={{ static_version('js/angola.js') }}"></script>
+  <script src="/static/js/nigeria.js?v={{ static_version('js/nigeria.js') }}"></script>
   <script src="/static/js/map_app.js?v={{ static_version('js/map_app.js') }}"></script>
   <script src="/static/js/local_results_card.js?v={{ static_version('js/local_results_card.js') }}"></script>
   <script src="/static/js/result_presentation.js?v={{ static_version('js/result_presentation.js') }}"></script>

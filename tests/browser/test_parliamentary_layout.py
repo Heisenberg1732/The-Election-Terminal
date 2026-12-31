@@ -30,6 +30,8 @@ CASES += [
     ("El Salvador assembly", "enterElsalvadorFromWorld()", '#elsalvador-office-toggle button[data-office="LEGISLATIVE"]', "#elsalvador-candidate-list", 2027),
 ]
 CASES.append(("Angola", "enterAngolaFromWorld()", None, "#angola-candidate-list", 2027))
+CASES += [(f"Nigeria {label}", "enterNigeriaFromWorld()", f'#nigeria-office-toggle button[data-office="{office}"]', "#nigeria-chamber-candidate-list", 2027)
+          for label, office in (("Senate", "SENATE"), ("House", "HOUSE"))]
 for country in ("Italy", "Poland", "Estonia", "Slovakia", "Andorra", "Switzerland"):
     prefix = country.lower()
     CASES.append((country, f"enter{country}FromWorld()", None, f"#{prefix}-candidate-list", 2027))

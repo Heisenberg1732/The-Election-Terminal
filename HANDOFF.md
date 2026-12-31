@@ -108,6 +108,10 @@ Detail for each is in `CLAUDE.md` and the memory notes.
 
 ## 7. Open items
 
+- **Nigeria votes 16 January 2027 and its results must be typed in by hand** (no feed exists): enter each official declaration with its source in
+  `ingestion/nigeria_declarations.json`, check with `python -m ingestion.build_nigeria_results` (it names rejected entries), and let it publish (no restart; the server picks it up
+  within 20 seconds). Polls close 2:30pm WAT (8:30am ET). If no presidential candidate qualifies, a runoff view still has to be built. 3D view: add once
+  `ingestion.build_map_population` can fetch its grid (see `CLAUDE.md`).
 - NBC stays as the backstop for race calls (owner, 30 December). The removed Algeria map's leftover files were deleted the same day.
 - Owner's rule (30 December): an election authority's official final results are what is posted, and that race then has no "votes left" (see `CLAUDE.md`). Wikipedia figures are no
   longer stored. **31 December: 484 of 897 November races (legislatures aside) show official figures** (AL, CO, GA, IL, LA, MA, MN, NC, NE, NM, NY, OR, RI, UT, VA, WA fully; AK, CA,

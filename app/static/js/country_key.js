@@ -115,6 +115,9 @@
     angola: () => countyColorMode === "VOTES_LEFT"
       ? [{ label: "Votes still to count in each province (estimated)", cap: angolaVotesLeftCap(), color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count" }]
       : angolaKeyParties().map((p) => ({ label: p.leader ? `${p.leader} (${p.abbr})` : `${p.name} (${p.abbr})`, color: p.color })),
+    nigeria: () => countyColorMode === "VOTES_LEFT" && nigeriaPollsClosed()
+      ? [{ label: "Registered voters in states not yet declared", cap: nigeriaVotesLeftCap(), color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count" }]
+      : nigeriaKeyEntries(),
     gambia: () => countyColorMode === "VOTES_LEFT"
       ? [{ label: `Votes still to count in each ${gambiaView === "area" ? "constituency" : "area"} (estimated)`, cap: gambiaVotesLeftCap(), color: "rgb(" + VOTES_LEFT_DEEP_RGB.join(",") + ")", always: true, scale: "votes_left_count" }]
       : gambiaKeyCandidates().map((c) => ({ label: `${c.name} (${c.partyShort})`, color: c.color })),

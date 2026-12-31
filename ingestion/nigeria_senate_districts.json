@@ -1,0 +1,1324 @@
+{
+ "source": "INEC's table of senatorial districts and the local government areas in each, as republished by the Nigeria Civil Society Situation Room: https://situationroomng.org/electoral-constituencies-old/ (read 31 December 2026). Spelling slips and abbreviations in that table were resolved by hand; its second \"KAURA\" in SD/054/KD is Kauru, and \"GERFI\" in SD/006/AD is Girei and Gombi. Six areas the republished table puts in the wrong district were moved, each as Wikipedia's list of federal constituencies records it (and as the district then agrees with the constituency it belongs to): Biase (Cross River South), Jega (Kebbi Central), Karaye (Kano South), Offa (Kwara South), Damaturu (Yobe East), Talata Mafara (Zamfara West).",
+ "districts": {
+  "AB-abia-central": {
+   "inecCode": "SD/002/AB",
+   "areas": [
+    "Ikwuano",
+    "Isiala-Ngwa North",
+    "Isiala-Ngwa South",
+    "Umuahia North",
+    "Umuahia South"
+   ]
+  },
+  "AB-abia-north": {
+   "inecCode": "SD/001/AB",
+   "areas": [
+    "Arochukwu",
+    "Bende",
+    "Isuikwuato",
+    "Ohafia",
+    "Umu-Nneochi"
+   ]
+  },
+  "AB-abia-south": {
+   "inecCode": "SD/003/AB",
+   "areas": [
+    "Aba North",
+    "Aba South",
+    "Obi Nwga",
+    "Osisioma Ngwa",
+    "Ugwunagbo",
+    "Ukwa East",
+    "Ukwa West"
+   ]
+  },
+  "AD-adamawa-central": {
+   "inecCode": "SD/006/AD",
+   "areas": [
+    "Fufore",
+    "Girei",
+    "Gombi",
+    "Hong",
+    "Song",
+    "Yola North",
+    "Yola South"
+   ]
+  },
+  "AD-adamawa-north": {
+   "inecCode": "SD/004/AD",
+   "areas": [
+    "Madagali",
+    "Maiha",
+    "Michika",
+    "Mubi North",
+    "Mubi South"
+   ]
+  },
+  "AD-adamawa-south": {
+   "inecCode": "SD/005/AD",
+   "areas": [
+    "Demsa",
+    "Ganye",
+    "Guyuk",
+    "Jada",
+    "Lamurde",
+    "Mayo-Belwa",
+    "Numan",
+    "Shelleng",
+    "Toungo"
+   ]
+  },
+  "AK-akwa-ibom-north-east": {
+   "inecCode": "SD/007/AK",
+   "areas": [
+    "Etinan",
+    "Ibesikpo Asutan",
+    "Ibiono Ibom",
+    "Itu",
+    "Nsit Atai",
+    "Nsit Ibom",
+    "Nsit Ubium",
+    "Uruan",
+    "Uyo"
+   ]
+  },
+  "AK-akwa-ibom-north-west": {
+   "inecCode": "SD/008/AK",
+   "areas": [
+    "Abak",
+    "Essien Udim",
+    "Etim Ekpo",
+    "Ika",
+    "Ikono",
+    "Ikot Ekpene",
+    "Ini",
+    "Obot Akara",
+    "Oruk Anam",
+    "Ukanafun"
+   ]
+  },
+  "AK-akwa-ibom-south": {
+   "inecCode": "SD/009/AK",
+   "areas": [
+    "Eastern Obolo",
+    "Eket",
+    "Esit Eket",
+    "Ibeno",
+    "Ikot Abasi",
+    "Mbo",
+    "Mkpat Enin",
+    "Okobo",
+    "Onna",
+    "Oron",
+    "Udung Uko",
+    "Urue Offong/Oruko"
+   ]
+  },
+  "AN-anambra-central": {
+   "inecCode": "SD/011/AN",
+   "areas": [
+    "Anaocha",
+    "Awka North",
+    "Awka South",
+    "Dunukofia",
+    "Idemili North",
+    "Idemili South",
+    "Njikoka"
+   ]
+  },
+  "AN-anambra-north": {
+   "inecCode": "SD/010/AN",
+   "areas": [
+    "Anambra East",
+    "Anambra West",
+    "Ayamelum",
+    "Ogbaru",
+    "Onitsha North",
+    "Onitsha South",
+    "Oyi"
+   ]
+  },
+  "AN-anambra-south": {
+   "inecCode": "SD/012/AN",
+   "areas": [
+    "Aguata",
+    "Ekwusigo",
+    "Ihiala",
+    "Nnewi North",
+    "Nnewi South",
+    "Orumba North",
+    "Orumba South"
+   ]
+  },
+  "BA-bauchi-central": {
+   "inecCode": "SD/014/BA",
+   "areas": [
+    "Dambam",
+    "Darazo",
+    "Ganjuwa",
+    "Misau",
+    "Ningi",
+    "Warji"
+   ]
+  },
+  "BA-bauchi-north": {
+   "inecCode": "SD/015/BA",
+   "areas": [
+    "Gamawa",
+    "Giade",
+    "Itas/Gadau",
+    "Jama'Are",
+    "Katagum",
+    "Shira",
+    "Zaki"
+   ]
+  },
+  "BA-bauchi-south": {
+   "inecCode": "SD/013/BA",
+   "areas": [
+    "Alkaleri",
+    "Bauchi",
+    "Bogoro",
+    "Dass",
+    "Kirfi",
+    "Tafawa-Balewa",
+    "Toro"
+   ]
+  },
+  "BE-benue-north-east": {
+   "inecCode": "SD/019/BN",
+   "areas": [
+    "Katsina-Ala",
+    "Konshisha",
+    "Kwande",
+    "Logo",
+    "Ukum",
+    "Ushongo",
+    "Vandeikya"
+   ]
+  },
+  "BE-benue-north-west": {
+   "inecCode": "SD/020/BN",
+   "areas": [
+    "Buruku",
+    "Gboko",
+    "Guma",
+    "Gwer East",
+    "Gwer West",
+    "Makurdi",
+    "Tarka"
+   ]
+  },
+  "BE-benue-south": {
+   "inecCode": "SD/021/BN",
+   "areas": [
+    "Ado",
+    "Agatu",
+    "Apa",
+    "Obi",
+    "Ogbadibo",
+    "Ohimini",
+    "Oju",
+    "Okpokwu",
+    "Oturkpo"
+   ]
+  },
+  "BO-borno-central": {
+   "inecCode": "SD/023/BO",
+   "areas": [
+    "Bama",
+    "Dikwa",
+    "Jere",
+    "Kaga",
+    "Kala Balge",
+    "Konduga",
+    "Mafa",
+    "Maiduguri",
+    "Ngala"
+   ]
+  },
+  "BO-borno-north": {
+   "inecCode": "SD/022/BO",
+   "areas": [
+    "Abadam",
+    "Gubio",
+    "Guzamala",
+    "Kukawa",
+    "Magumeri",
+    "Marte",
+    "Mobbar",
+    "Monguno",
+    "Nganzai"
+   ]
+  },
+  "BO-borno-south": {
+   "inecCode": "SD/024/BO",
+   "areas": [
+    "Askira Uba",
+    "Bayo",
+    "Biu",
+    "Chibok",
+    "Damboa",
+    "Gwoza",
+    "Hawul",
+    "Kwaya Kusar",
+    "Shani"
+   ]
+  },
+  "BY-bayelsa-central": {
+   "inecCode": "SD/017/BY",
+   "areas": [
+    "Kolokuma/Opokuma",
+    "Southern Ijaw",
+    "Yenegoa"
+   ]
+  },
+  "BY-bayelsa-east": {
+   "inecCode": "SD/016/BY",
+   "areas": [
+    "Brass",
+    "Nembe",
+    "Ogbia"
+   ]
+  },
+  "BY-bayelsa-west": {
+   "inecCode": "SD/018/BY",
+   "areas": [
+    "Ekeremor",
+    "Sagbama"
+   ]
+  },
+  "CR-cross-river-central": {
+   "inecCode": "SD/026/CR",
+   "areas": [
+    "Abi",
+    "Boki",
+    "Etung",
+    "Ikom",
+    "Obubra",
+    "Yakurr"
+   ]
+  },
+  "CR-cross-river-north": {
+   "inecCode": "SD/025/CR",
+   "areas": [
+    "Bekwarra",
+    "Obanliku",
+    "Obudu",
+    "Ogoja",
+    "Yala"
+   ]
+  },
+  "CR-cross-river-south": {
+   "inecCode": "SD/027/CR",
+   "areas": [
+    "Akamkpa",
+    "Akpabuyo",
+    "Bakassi",
+    "Biase",
+    "Calabar Municipal",
+    "Calabar South",
+    "Odukpani"
+   ]
+  },
+  "DE-delta-central": {
+   "inecCode": "SD/028/DT",
+   "areas": [
+    "Ethiope East",
+    "Ethiope West",
+    "Okpe",
+    "Sapele",
+    "Udu",
+    "Ughelli North",
+    "Ughelli South",
+    "Uvwie"
+   ]
+  },
+  "DE-delta-north": {
+   "inecCode": "SD/029/DT",
+   "areas": [
+    "Aniocha North",
+    "Aniocha South",
+    "Ika North East",
+    "Ika South",
+    "Ndokwa East",
+    "Ndokwa West",
+    "Oshimili North",
+    "Oshimili South",
+    "Ukwuani"
+   ]
+  },
+  "DE-delta-south": {
+   "inecCode": "SD/030/DT",
+   "areas": [
+    "Bomadi",
+    "Burutu",
+    "Isoko North",
+    "Isoko South",
+    "Patani",
+    "Warri North",
+    "Warri South",
+    "Warri South-West"
+   ]
+  },
+  "EB-ebonyi-central": {
+   "inecCode": "SD/032/EB",
+   "areas": [
+    "Ezza North",
+    "Ezza South",
+    "Ikwo",
+    "Ishielu"
+   ]
+  },
+  "EB-ebonyi-north": {
+   "inecCode": "SD/031/EB",
+   "areas": [
+    "Abakaliki",
+    "Ebonyi",
+    "Izzi",
+    "Ohaukwu"
+   ]
+  },
+  "EB-ebonyi-south": {
+   "inecCode": "SD/033/EB",
+   "areas": [
+    "Afikpo North",
+    "Afikpo South",
+    "Ivo",
+    "Ohaozara",
+    "Onicha"
+   ]
+  },
+  "ED-edo-central": {
+   "inecCode": "SD/034/ED",
+   "areas": [
+    "Esan Central",
+    "Esan North-East",
+    "Esan South-East",
+    "Esan West",
+    "Iguegben"
+   ]
+  },
+  "ED-edo-north": {
+   "inecCode": "SD/035/ED",
+   "areas": [
+    "Akoko-Edo",
+    "Etsako Central",
+    "Etsako East",
+    "Etsako West",
+    "Owan East",
+    "Owan West"
+   ]
+  },
+  "ED-edo-south": {
+   "inecCode": "SD/036/ED",
+   "areas": [
+    "Egor",
+    "Ikpoba-Okha",
+    "Oredo",
+    "Orhionmwon",
+    "Ovia North-East",
+    "Ovia South-West",
+    "Uhunmwonde"
+   ]
+  },
+  "EK-ekiti-central": {
+   "inecCode": "SD/038/EK",
+   "areas": [
+    "Ado-Ekiti",
+    "Efon",
+    "Ekiti West",
+    "Ijero",
+    "Irepodun/Ifelodun"
+   ]
+  },
+  "EK-ekiti-north": {
+   "inecCode": "SD/037/EK",
+   "areas": [
+    "Ido-Osi",
+    "Ikole",
+    "Ilejemeje",
+    "Moba",
+    "Oye"
+   ]
+  },
+  "EK-ekiti-south": {
+   "inecCode": "SD/039/EK",
+   "areas": [
+    "Ekiti East",
+    "Ekiti South-West",
+    "Emure",
+    "Gbonyin",
+    "Ikere",
+    "Ise/Orun"
+   ]
+  },
+  "EN-enugu-east": {
+   "inecCode": "SD/040/EN",
+   "areas": [
+    "Enugu East",
+    "Enugu North",
+    "Enugu South",
+    "Isi-Uzo",
+    "Nkanu East",
+    "Nkanu West"
+   ]
+  },
+  "EN-enugu-north": {
+   "inecCode": "SD/042/EN",
+   "areas": [
+    "Igbo-Etiti",
+    "Igbo-Eze North",
+    "Igbo-Eze-South",
+    "Nsukka",
+    "Udenu",
+    "Uzo-Uwani"
+   ]
+  },
+  "EN-enugu-west": {
+   "inecCode": "SD/041/EN",
+   "areas": [
+    "Aninri",
+    "Awgu",
+    "Ezeagu",
+    "Oji-River",
+    "Udi"
+   ]
+  },
+  "FC-federal-capital-territory": {
+   "inecCode": "SD/109/FCT",
+   "areas": [
+    "Abaji",
+    "Bwari",
+    "Gwagwalada",
+    "Kuje",
+    "Kwali",
+    "Municipal Area Council"
+   ]
+  },
+  "GO-gombe-central": {
+   "inecCode": "SD/043/GM",
+   "areas": [
+    "Akko",
+    "Yamaltu/Deba"
+   ]
+  },
+  "GO-gombe-north": {
+   "inecCode": "SD/045/GM",
+   "areas": [
+    "Dukku",
+    "Funakaye",
+    "Gombe",
+    "Kwami",
+    "Nafada"
+   ]
+  },
+  "GO-gombe-south": {
+   "inecCode": "SD/044/GM",
+   "areas": [
+    "Balanga",
+    "Billiri",
+    "Kaltungo",
+    "Shomgom"
+   ]
+  },
+  "IM-imo-east": {
+   "inecCode": "SD/046/IM",
+   "areas": [
+    "Aboh-Mbaise",
+    "Ahiazu-Mbaise",
+    "Ezinihitte",
+    "Ikeduru",
+    "Mbatoli",
+    "Ngor-Okpala",
+    "Owerri Municipal",
+    "Owerri North",
+    "Owerri West"
+   ]
+  },
+  "IM-imo-north": {
+   "inecCode": "SD/048/IM",
+   "areas": [
+    "Ehime-Mbano",
+    "Ihitte/Uboma",
+    "Isiala Mbano",
+    "Obowo",
+    "Okigwe",
+    "Onuimo"
+   ]
+  },
+  "IM-imo-west": {
+   "inecCode": "SD/047/IM",
+   "areas": [
+    "Ideato North",
+    "Ideato South",
+    "Isu",
+    "Njaba",
+    "Nkwerre",
+    "Nwangele",
+    "Oguta",
+    "Ohaji/Egbema",
+    "Orlu",
+    "Orsu",
+    "Oru East",
+    "Oru West"
+   ]
+  },
+  "JI-jigawa-north-east": {
+   "inecCode": "SD/050/JG",
+   "areas": [
+    "Auyo",
+    "Biriniwa",
+    "Guri",
+    "Hadejia",
+    "Kafin Hausa",
+    "Kaugama",
+    "Kiri Kasama",
+    "Malam Madori"
+   ]
+  },
+  "JI-jigawa-north-west": {
+   "inecCode": "SD/051/JG",
+   "areas": [
+    "Babura",
+    "Gagarawa",
+    "Garki",
+    "Gumel",
+    "Gwiwa",
+    "Kazaure",
+    "Maigatari",
+    "Ringim",
+    "Roni",
+    "Sule Tankarkar",
+    "Taura",
+    "Yankwashi"
+   ]
+  },
+  "JI-jigawa-south-west": {
+   "inecCode": "SD/049/JG",
+   "areas": [
+    "Birnin Kudu",
+    "Buji",
+    "Dutse",
+    "Gwaram",
+    "Jahun",
+    "Kiyawa",
+    "Miga"
+   ]
+  },
+  "KD-kaduna-central": {
+   "inecCode": "SD/053/KD",
+   "areas": [
+    "Birnin Gwari",
+    "Chikun",
+    "Giwa",
+    "Igabi",
+    "Kaduna North",
+    "Kaduna South",
+    "Kajuru"
+   ]
+  },
+  "KD-kaduna-north": {
+   "inecCode": "SD/052/KD",
+   "areas": [
+    "Ikara",
+    "Kubau",
+    "Kudan",
+    "Lere",
+    "Makarfi",
+    "Sabon Gari",
+    "Soba",
+    "Zaria"
+   ]
+  },
+  "KD-kaduna-south": {
+   "inecCode": "SD/054/KD",
+   "areas": [
+    "Jaba",
+    "Jema'A",
+    "Kachia",
+    "Kagarko",
+    "Kaura",
+    "Kauru",
+    "Sanga",
+    "Zangon Kataf"
+   ]
+  },
+  "KE-kebbi-central": {
+   "inecCode": "SD/062/KB",
+   "areas": [
+    "Aleiro",
+    "Birnin Kebbi",
+    "Bunza",
+    "Gwandu",
+    "Jega",
+    "Kalgo",
+    "Koko-Besse",
+    "Maiyama"
+   ]
+  },
+  "KE-kebbi-north": {
+   "inecCode": "SD/061/KB",
+   "areas": [
+    "Arewa Dandi",
+    "Argungu",
+    "Augie",
+    "Bagudu",
+    "Dandi",
+    "Suru"
+   ]
+  },
+  "KE-kebbi-south": {
+   "inecCode": "SD/063/KB",
+   "areas": [
+    "Fakai",
+    "Ngaski",
+    "Sakaba",
+    "Shanga",
+    "Wasagu-Danko",
+    "Yauri",
+    "Zuru"
+   ]
+  },
+  "KN-kano-central": {
+   "inecCode": "SD/055/KN",
+   "areas": [
+    "Dala",
+    "Dawakin Kudu",
+    "Fagge",
+    "Garun Malam",
+    "Gezawa",
+    "Gwale",
+    "Kano Municipal",
+    "Kumbotso",
+    "Kura",
+    "Madobi",
+    "Minjibir",
+    "Nassarawa",
+    "Tarauni",
+    "Ungogo",
+    "Warawa"
+   ]
+  },
+  "KN-kano-north": {
+   "inecCode": "SD/056/KN",
+   "areas": [
+    "Bagwai",
+    "Bichi",
+    "Dambatta",
+    "Dawakin Tofa",
+    "Gabasawa",
+    "Gwarzo",
+    "Kabo",
+    "Kunchi",
+    "Makoda",
+    "Rimin Gado",
+    "Shanono",
+    "Tofa",
+    "Tsanyawa"
+   ]
+  },
+  "KN-kano-south": {
+   "inecCode": "SD/057/KN",
+   "areas": [
+    "Ajingi",
+    "Albasu",
+    "Bebeji",
+    "Bunkure",
+    "Doguwa",
+    "Garko",
+    "Gaya",
+    "Karaye",
+    "Kibiya",
+    "Kiru",
+    "Rano",
+    "Rogo",
+    "Sumaila",
+    "Takai",
+    "Tudun Wada",
+    "Wudil"
+   ]
+  },
+  "KO-kogi-central": {
+   "inecCode": "SD/064/KG",
+   "areas": [
+    "Adavi",
+    "Ajaokuta",
+    "Ogori/Magongo",
+    "Okehi",
+    "Okene"
+   ]
+  },
+  "KO-kogi-east": {
+   "inecCode": "SD/065/KG",
+   "areas": [
+    "Ankpa",
+    "Bassa",
+    "Dekina",
+    "Ibaji",
+    "Idah",
+    "Igalamela-Odolu",
+    "Ofu",
+    "Olamaboro",
+    "Omala"
+   ]
+  },
+  "KO-kogi-west": {
+   "inecCode": "SD/066/KG",
+   "areas": [
+    "Ijumu",
+    "Kabba/Bunu",
+    "Kogi",
+    "Lokoja",
+    "Mopa-Muro",
+    "Yagba East",
+    "Yagba West"
+   ]
+  },
+  "KT-katsina-central": {
+   "inecCode": "SD/060/KT",
+   "areas": [
+    "Batagarawa",
+    "Batsari",
+    "Charanchi",
+    "Dan Musa",
+    "Dutsin Ma",
+    "Jibia",
+    "Kaita",
+    "Katsina",
+    "Kurfi",
+    "Rimi",
+    "Safana"
+   ]
+  },
+  "KT-katsina-north": {
+   "inecCode": "SD/058/KT",
+   "areas": [
+    "Baure",
+    "Bindawa",
+    "Daura",
+    "Dutsi",
+    "Ingawa",
+    "Kankia",
+    "Kusada",
+    "Mai'Adua",
+    "Mani",
+    "Mashi",
+    "Sandamu",
+    "Zango"
+   ]
+  },
+  "KT-katsina-south": {
+   "inecCode": "SD/059/KT",
+   "areas": [
+    "Bakori",
+    "Dandume",
+    "Danja",
+    "Faskari",
+    "Funtua",
+    "Kafur",
+    "Kankara",
+    "Malumfashi",
+    "Matazu",
+    "Musawa",
+    "Sabuwa"
+   ]
+  },
+  "KW-kwara-central": {
+   "inecCode": "SD/068/KW",
+   "areas": [
+    "Asa",
+    "Ilorin East",
+    "Ilorin South",
+    "Ilorin West"
+   ]
+  },
+  "KW-kwara-north": {
+   "inecCode": "SD/067/KW",
+   "areas": [
+    "Baruten",
+    "Edu",
+    "Kaiama",
+    "Moro",
+    "Pategi"
+   ]
+  },
+  "KW-kwara-south": {
+   "inecCode": "SD/069/KW",
+   "areas": [
+    "Ekiti",
+    "Ifelodun",
+    "Irepodun",
+    "Isin",
+    "Offa",
+    "Oke Ero",
+    "Oyun"
+   ]
+  },
+  "LA-lagos-central": {
+   "inecCode": "SD/070/LA",
+   "areas": [
+    "Apapa",
+    "Eti Osa",
+    "Lagos Island",
+    "Lagos Mainland",
+    "Surulere"
+   ]
+  },
+  "LA-lagos-east": {
+   "inecCode": "SD/071/LA",
+   "areas": [
+    "Epe",
+    "Ibeju Lekki",
+    "Ikorodu",
+    "Kosofe",
+    "Shomolu"
+   ]
+  },
+  "LA-lagos-west": {
+   "inecCode": "SD/072/LA",
+   "areas": [
+    "Agege",
+    "Ajeromi/Ifelodun",
+    "Alimosho",
+    "Amuwo Odofin",
+    "Badagry",
+    "Ifako/Ijaye",
+    "Ikeja",
+    "Mushin",
+    "Ojo",
+    "Oshodi/Isolo"
+   ]
+  },
+  "NA-nassarawa-north": {
+   "inecCode": "SD/073/NW",
+   "areas": [
+    "Akwanga",
+    "Nasarawa Egon",
+    "Wamba"
+   ]
+  },
+  "NA-nassarawa-south": {
+   "inecCode": "SD/075/NW",
+   "areas": [
+    "Awe",
+    "Doma",
+    "Keana",
+    "Lafia",
+    "Obi"
+   ]
+  },
+  "NA-nassarawa-west": {
+   "inecCode": "SD/074/NW",
+   "areas": [
+    "Karu",
+    "Keffi",
+    "Kokona",
+    "Nasarawa",
+    "Toto"
+   ]
+  },
+  "NI-niger-east": {
+   "inecCode": "SD/076/NG",
+   "areas": [
+    "Bosso",
+    "Chanchaga",
+    "Gurara",
+    "Munya",
+    "Paikoro",
+    "Rafi",
+    "Shiroro",
+    "Suleja",
+    "Tafa"
+   ]
+  },
+  "NI-niger-north": {
+   "inecCode": "SD/077/NG",
+   "areas": [
+    "Agwara",
+    "Borgu",
+    "Kontagora",
+    "Magama",
+    "Mariga",
+    "Mashegu",
+    "Rijau",
+    "Wushishi"
+   ]
+  },
+  "NI-niger-south": {
+   "inecCode": "SD/078/NG",
+   "areas": [
+    "Agaie",
+    "Bida",
+    "Edati",
+    "Gbako",
+    "Katcha",
+    "Lapai",
+    "Lavun",
+    "Mokwa"
+   ]
+  },
+  "OG-ogun-central": {
+   "inecCode": "SD/079/OG",
+   "areas": [
+    "Abeokuta North",
+    "Abeokuta South",
+    "Ewekoro",
+    "Ifo",
+    "Obafemi Owode",
+    "Odeda"
+   ]
+  },
+  "OG-ogun-east": {
+   "inecCode": "SD/080/OG",
+   "areas": [
+    "Ijebu East",
+    "Ijebu North",
+    "Ijebu North East",
+    "Ijebu Ode",
+    "Ikenne",
+    "Odogbolu",
+    "Ogun Waterside",
+    "Remo North",
+    "Shagamu"
+   ]
+  },
+  "OG-ogun-west": {
+   "inecCode": "SD/081/OG",
+   "areas": [
+    "Ado Odo/Ota",
+    "Imeko Afon",
+    "Ipokia",
+    "Yewa North",
+    "Yewa South"
+   ]
+  },
+  "ON-ondo-central": {
+   "inecCode": "SD/083/OD",
+   "areas": [
+    "Akure North",
+    "Akure South",
+    "Idanre",
+    "Ifedore",
+    "Ondo East",
+    "Ondo West"
+   ]
+  },
+  "ON-ondo-north": {
+   "inecCode": "SD/082/OD",
+   "areas": [
+    "Akoko North East",
+    "Akoko North West",
+    "Akoko South East",
+    "Akoko South West",
+    "Ose",
+    "Owo"
+   ]
+  },
+  "ON-ondo-south": {
+   "inecCode": "SD/084/OD",
+   "areas": [
+    "Ese Odo",
+    "Ilaje",
+    "Ile Oluji/Okeigbo",
+    "Irele",
+    "Odigbo",
+    "Okitipupa"
+   ]
+  },
+  "OS-osun-central": {
+   "inecCode": "SD/085/OS",
+   "areas": [
+    "Boluwaduro",
+    "Boripe",
+    "Ifedayo",
+    "Ifelodun",
+    "Ila",
+    "Irepodun",
+    "Odo Otin",
+    "Olorunda",
+    "Orolu",
+    "Osogbo"
+   ]
+  },
+  "OS-osun-east": {
+   "inecCode": "SD/086/OS",
+   "areas": [
+    "Atakunmosa East",
+    "Atakunmosa West",
+    "Ife Central",
+    "Ife East",
+    "Ife North",
+    "Ife South",
+    "Ilesha East",
+    "Ilesha West",
+    "Obokun",
+    "Oriade"
+   ]
+  },
+  "OS-osun-west": {
+   "inecCode": "SD/087/OS",
+   "areas": [
+    "Ayedade",
+    "Ayedire",
+    "Ede North",
+    "Ede South",
+    "Egbedore",
+    "Ejigbo",
+    "Irewole",
+    "Isokan",
+    "Iwo",
+    "Ola Oluwa"
+   ]
+  },
+  "OY-oyo-central": {
+   "inecCode": "SD/088/OY",
+   "areas": [
+    "Afijio",
+    "Akinyele",
+    "Atiba",
+    "Egbeda",
+    "Lagelu",
+    "Ogo Oluwa",
+    "Oluyole",
+    "Ona Ara",
+    "Oyo East",
+    "Oyo West",
+    "Surulere"
+   ]
+  },
+  "OY-oyo-north": {
+   "inecCode": "SD/089/OY",
+   "areas": [
+    "Atisbo",
+    "Irepo",
+    "Iseyin",
+    "Itesiwaju",
+    "Iwajowa",
+    "Kajola",
+    "Ogbomosho North",
+    "Ogbomosho South",
+    "Olorunsogo",
+    "Orelope",
+    "Ori Ire",
+    "Saki East",
+    "Saki West"
+   ]
+  },
+  "OY-oyo-south": {
+   "inecCode": "SD/090/OY",
+   "areas": [
+    "Ibadan North",
+    "Ibadan North East",
+    "Ibadan North West",
+    "Ibadan South East",
+    "Ibadan South West",
+    "Ibarapa Central",
+    "Ibarapa East",
+    "Ibarapa North",
+    "Ido"
+   ]
+  },
+  "PL-plateau-central": {
+   "inecCode": "SD/092/PL",
+   "areas": [
+    "Bokkos",
+    "Kanam",
+    "Kanke",
+    "Mangu",
+    "Pankshin"
+   ]
+  },
+  "PL-plateau-north": {
+   "inecCode": "SD/093/PL",
+   "areas": [
+    "Barkin Ladi",
+    "Bassa",
+    "Jos East",
+    "Jos North",
+    "Jos South",
+    "Riyom"
+   ]
+  },
+  "PL-plateau-south": {
+   "inecCode": "SD/091/PL",
+   "areas": [
+    "Langtang North",
+    "Langtang South",
+    "Mikang",
+    "Qua'An Pan",
+    "Shendam",
+    "Wase"
+   ]
+  },
+  "RI-rivers-east": {
+   "inecCode": "SD/094/RV",
+   "areas": [
+    "Emuoha",
+    "Etche",
+    "Ikwerre",
+    "Obio/Akpor",
+    "Ogu Bolo",
+    "Okrika",
+    "Omumma",
+    "Port-Harcourt"
+   ]
+  },
+  "RI-rivers-south-east": {
+   "inecCode": "SD/095/RV",
+   "areas": [
+    "Andoni",
+    "Eleme",
+    "Gokana",
+    "Khana",
+    "Opobo/Nkoro",
+    "Oyigbo",
+    "Tai"
+   ]
+  },
+  "RI-rivers-west": {
+   "inecCode": "SD/096/RV",
+   "areas": [
+    "Abua/Odual",
+    "Ahoada East",
+    "Ahoada West",
+    "Akuku Toru",
+    "Asari-Toru",
+    "Bonny",
+    "Degema",
+    "Ogba/Egbema/Ndoni"
+   ]
+  },
+  "SO-sokoto-east": {
+   "inecCode": "SD/097/SO",
+   "areas": [
+    "Gada",
+    "Goronyo",
+    "Gwadabawa",
+    "Illela",
+    "Isa",
+    "Rabah",
+    "Sabon Birni",
+    "Wurno"
+   ]
+  },
+  "SO-sokoto-north": {
+   "inecCode": "SD/098/SO",
+   "areas": [
+    "Binji",
+    "Gudu",
+    "Kware",
+    "Silame",
+    "Sokoto North",
+    "Sokoto South",
+    "Tangaza",
+    "Wamakko"
+   ]
+  },
+  "SO-sokoto-south": {
+   "inecCode": "SD/099/SO",
+   "areas": [
+    "Bodinga",
+    "Dange Shuni",
+    "Kebbe",
+    "Shagari",
+    "Tambuwal",
+    "Tureta",
+    "Yabo"
+   ]
+  },
+  "TA-taraba-central": {
+   "inecCode": "SD/101/TR",
+   "areas": [
+    "Bali",
+    "Gashaka",
+    "Gassol",
+    "Kurmi",
+    "Sardauna"
+   ]
+  },
+  "TA-taraba-north": {
+   "inecCode": "SD/102/TR",
+   "areas": [
+    "Ardo-Kola",
+    "Jalingo",
+    "Karim Lamido",
+    "Lau",
+    "Yorro",
+    "Zing"
+   ]
+  },
+  "TA-taraba-south": {
+   "inecCode": "SD/100/TR",
+   "areas": [
+    "Donga",
+    "Ibi",
+    "Takum",
+    "Ussa",
+    "Wukari"
+   ]
+  },
+  "YO-yobe-east": {
+   "inecCode": "SD/103/YB",
+   "areas": [
+    "Bursari",
+    "Damaturu",
+    "Geidam",
+    "Gujba",
+    "Gulani",
+    "Tarmuwa",
+    "Yunusari"
+   ]
+  },
+  "YO-yobe-north": {
+   "inecCode": "SD/104/YB",
+   "areas": [
+    "Bade",
+    "Jakusko",
+    "Karasuwa",
+    "Machina",
+    "Nguru",
+    "Yusufari"
+   ]
+  },
+  "YO-yobe-south": {
+   "inecCode": "SD/105/YB",
+   "areas": [
+    "Fika",
+    "Fune",
+    "Nangere",
+    "Potiskum"
+   ]
+  },
+  "ZA-zamfara-central": {
+   "inecCode": "SD/107/ZF",
+   "areas": [
+    "Bungudu",
+    "Gusau",
+    "Maru",
+    "Tsafe"
+   ]
+  },
+  "ZA-zamfara-north": {
+   "inecCode": "SD/106/ZF",
+   "areas": [
+    "Birnin Magaji-Kiyaw",
+    "Kaura Namoda",
+    "Shinkafi",
+    "Zurmi"
+   ]
+  },
+  "ZA-zamfara-west": {
+   "inecCode": "SD/108/ZF",
+   "areas": [
+    "Anka",
+    "Bakura",
+    "Bukkuyum",
+    "Gummi",
+    "Maradun",
+    "Talata Mafara"
+   ]
+  }
+ }
+}

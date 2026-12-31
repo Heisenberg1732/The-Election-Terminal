@@ -48,7 +48,7 @@ COUNTRY_ALIASES = {
     "FRA": ["french"], "JPN": ["japanese"], "DNK": ["danish"],
     "ISR": ["israeli"], "BRA": ["brazilian"], "PER": ["peruvian"],
     "COL": ["colombian"], "MEX": ["mexican"], "BGR": ["bulgarian"],
-    "ESP": ["spanish", "espana"], "GMB": ["gambian", "gambia"], "AGO": ["angolan"],
+    "ESP": ["spanish", "espana"], "GMB": ["gambian", "gambia"], "AGO": ["angolan"], "NGA": ["nigerian"],
 }
 NUMBERS = {
     w: str(i)
@@ -144,7 +144,7 @@ def countries():
                 result[code]["year"] = int(y)
     except OSError:
         pass
-    for script in ("map_app.js", "angola.js"):          # the scripts that register a country in a later world year
+    for script in ("map_app.js", "angola.js", "nigeria.js"):          # the scripts that register a country in a later world year
         source = DATA.parent / "js" / script
         try:
             for code, year in _registered_country_years(str(source), source.stat().st_mtime_ns):

@@ -5,7 +5,7 @@
   const parliamentaryCountries = new Set([
     "hungary", "thailand", "nepal", "malta", "denmark", "faroe", "japan", "barbados", "sweden",
     "russia", "morocco", "antigua", "kazakhstan", "latvia", "israel", "nz", "bulgaria", "serbia",
-    "uk", "spain", "angola", "elsalvador", "italy", "poland", "estonia", "slovakia", "andorra", "switzerland", "germany", "canada", "australia",
+    "uk", "spain", "angola", "nigeria", "elsalvador", "italy", "poland", "estonia", "slovakia", "andorra", "switzerland", "germany", "canada", "australia",
   ]);
   const pending = new Set();
   let scheduled = false;
@@ -151,6 +151,7 @@
     if (event) id = "legislative-candidate-list";
     if (country === "nz") id = "nz-party-vote-summary";
     if (country === "canada") id = "canada-province-summary";
+    if (country === "nigeria") id = "nigeria-chamber-candidate-list";      // the president's list is not a legislature
     if (country === "uk") {
       id = appLayout.classList.contains("scotland-election-selected") ? "scotland-candidate-list"
         : appLayout.classList.contains("senedd-election-selected") ? "senedd-candidate-list" : "uk-candidate-list";
@@ -168,6 +169,10 @@
       sweden: () => swedenResults, canada: () => currentCanadaProvinceId === "british_columbia" ? bcResults : quebecResults,
       australia: () => australiaCurrent()?.results?.election,
       angola: () => ({ status: angolaResults?.meta.status, totalSeats: angolaResults?.seats.total }),
+      nigeria: () => {
+        const national = nigeriaResults?.[nigeriaChamber()]?.national;
+        return { status: national && national.declared === national.totalSeats ? "FINAL" : "", totalSeats: national?.totalSeats };
+      },
       // A German state's own page: decided once its seats are final (never while a count is going on).
       germany: () => {
         const summary = germanyConstituencyGeojsonCache[currentGermanyStateId]?.properties?.statewide_results;
@@ -342,7 +347,7 @@
       const votes = rows.some(row => row.querySelector("[data-lrm-votes]") || /\d.*%/.test(row.textContent));
       // No "Projected" / "Projection pending" label (owner's request): the state is still recorded on the panel, and only "Awaiting results" is written.
       if (called && !info.upcoming) setStatus(panel, "", "PROJECTED");
-      else if (info.upcoming || !votes) setStatus(panel, "Awaiting results", "UPCOMING");
+      else if (info.upcoming || !votes) setStatus(panel, info.country === "nigeria" ? "" : "Awaiting results", "UPCOMING");      // no waiting text on Nigeria (owner, 2026-12-08)
       else setStatus(panel, "", "PENDING");
       return;
     }

@@ -1,0 +1,23 @@
+{
+ "asOf": "2026-12-31",
+ "entries": {
+  "NGA-2027-president": {
+   "title": "Nigeria: 2027 presidential election",
+   "summary": "President Bola Tinubu of the APC, who beat Atiku Abubakar and Peter Obi in 2023, seeks a second term against 17 others, among them Atiku, now the ADC's candidate while a court fight over that party goes on, Obi of the NDC and Oyo Governor Seyi Makinde. To win outright takes the most votes and a quarter of them in two-thirds of the states and Abuja.",
+   "wiki": ["2027 Nigerian presidential election", "2023 Nigerian presidential election"],
+   "basis": "INEC's list of candidates for 16 January 2027 and the INEC Regulations and Guidelines for the Conduct of Elections, 2026."
+  },
+  "NGA-2027-senate": {
+   "title": "Nigeria: 2027 Senate elections",
+   "summary": "All 109 seats are up on 16 January, three for each state and one for the capital territory. The APC has led the Senate since 2015 and won 59 seats in 2023 to the PDP's 37. This time the two men who finished behind President Bola Tinubu, Atiku Abubakar and Peter Obi, are running for other parties, the ADC and the NDC.",
+   "wiki": ["2023 Nigerian Senate election", "2027 Nigerian presidential election"],
+   "basis": "INEC's list of senatorial candidates for 16 January 2027."
+  },
+  "NGA-2027-house": {
+   "title": "Nigeria: 2027 House of Representatives elections",
+   "summary": "All 360 single-member seats are up on 16 January, the same day as the presidential vote, and 181 are needed to control the chamber. The APC has held a majority since the 2015 elections and strengthened it in 2019, and it enters this contest with President Bola Tinubu seeking a second term at the top of its ticket.",
+   "wiki": ["2023 Nigerian House of Representatives election", "2027 Nigerian presidential election"],
+   "basis": "INEC's list of House of Representatives candidates for 16 January 2027."
+  }
+ }
+}
