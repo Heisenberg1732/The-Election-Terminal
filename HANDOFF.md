@@ -110,10 +110,11 @@ Detail for each is in `CLAUDE.md` and the memory notes.
 
 - NBC stays as the backstop for race calls (owner, 30 December). The removed Algeria map's leftover files were deleted the same day.
 - Owner's rule (30 December): an election authority's official final results are what is posted, and that race then has no "votes left" (see `CLAUDE.md`). Wikipedia figures are no
-  longer stored. **31 December: 444 of 897 November races (legislatures aside) show official figures** (AL, CO, GA, IL, LA, MA, NC, NY, OR, RI, UT, VA, WA fully; AK, CA, KS, KY, MD, MN,
-  MO, WI mostly). Still none: AR AZ CT DC DE FL GU HI IA ID IN ME MI MP MS MT ND NE NH NJ NM NV OH OK PA SC SD TN TX VI VT WV WY -- **the next job is a reader in
-  `ingestion/certified_readers.py` for each** (FL's download page answered 500; IA's is written but waits for certification and its site sends the server a bot check;
-  AZ ME MI NH NV OH TN TX refuse scripts). The list on the server: `python -m app.services.certification`.
+  longer stored. **31 December: 484 of 897 November races (legislatures aside) show official figures** (AL, CO, GA, IL, LA, MA, MN, NC, NE, NM, NY, OR, RI, UT, VA, WA fully; AK, CA,
+  IA, KS, KY, MD, MO, WI partly). Still none: AR AZ CT DC DE FL GU HI ID IN ME MI MP MS MT ND NH NJ NV OH OK PA SC SD TN TX VI VT WV WY -- **the next job is a reader in
+  `ingestion/certified_readers.py` for each** (SD's site still says "Unofficial"; MT's has no "official" heading; FL's download address answered 500; AZ ME MI NH NV OH TN TX
+  refuse scripts). CA, KS, KY, MD wait on retention votes and amendments their readers do not read. A reader for an even-year November does not cover 2027's generals (Kentucky).
+  The list on the server: `python -m app.services.certification`.
 - Official results are checked automatically (owner, 31 December): each election, U.S. state or country, has an expected date and is looked up daily from it until found
   (`/api/ops/certification`). Countries' figures are not loaded by the check: compare them when one is newly certified.
 - The data maps refresh themselves (`app/services/registration_updater.py`; 16 states updated to November/December reports on 31 December). No reader: AZ CO GA IA ME MT NY OH SC TN

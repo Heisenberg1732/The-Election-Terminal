@@ -440,7 +440,7 @@ standard as the US implementation:
   in `ingestion/certified_readers.py`, run hourly by `certification_updater` (general elections and runoffs; U.S. Senate, House, statewide offices and
   measures). A contest is matched by surnames and figures and left alone when in doubt; certified rows (`reporting_basis = "certified"`) are never
   overwritten by a feed. A state is read daily until every race there holds the official figures (never given up). Status and what still waits:
-  `data/certified_results_status.json`, `/api/ops/certified-results`. On the server AL, CA, GA, KS, KY, LA, MA, MD, MN, NC, OR, RI, UT, VA and WA read by
+  `data/certified_results_status.json`, `/api/ops/certified-results`. On the server AL, CA, GA, KS, KY, LA, MA, MD, MN, NC, NE, NM, OR, RI, UT, VA and WA read by
   themselves (GA, RI, UT, VA, WA are Enhanced Voting, whose election says `isOfficialResults`); IL, MO, NY, CO and IA refuse the server (the last two answer
   it with a bot check): where the site answers this computer, `--save FILE` here and `--from FILE --apply` on the server; WI needs its downloaded ward report
   (`python -m ingestion.certified_results --state WI --file ... --apply`, **run it on the server**); AZ, ME, MI, NH, NV, OH, TN, TX refuse scripts and
