@@ -417,11 +417,19 @@ def report(db: Session, registry: dict | None = None, status: dict | None = None
                     row["status"] = "certified, figures missing"
                 reader = readers.get(item["state"])
                 if official < held:
-                    if reader is None or not reader.covers(item["date"]):
-                        row["needs"] = "no automatic reader: load this state's official figures by hand"
-                    elif loads.get(f"{item['date'].isoformat()}:{item['state']}", {}).get("refused"):
+                    load = loads.get(f"{item['date'].isoformat()}:{item['state']}", {})
+                    if load.get("refused"):
                         row["needs"] = "its site refuses this server: load the official figures by hand"
-        elif not done and not check.get("listed") and now.date() > due:
+                    elif reader is None or not reader.covers(item["date"]):
+                        row["needs"] = "no automatic reader: load this state's official figures by hand"
+                    elif load.get("waiting"):
+                        row["needs"] = f"{len(load['waiting'])} waiting, e.g. {load['waiting'][0]}"[:220]
+                    elif load.get("error") or load.get("note"):
+                        row["needs"] = str(load.get("error") or load.get("note"))[:220]
+        elif done and item["key"] not in {r["key"] for r in registry.get("countries", [])}:
+            source = (status.get("certified", {}).get(item["key"]) or {}).get("source")
+            row["needs"] = f"figures are not loaded by the check: compare what is posted with {source or 'the official results'}"
+        if "needs" not in row and not done and not check.get("listed") and now.date() > due:
             row["needs"] = "the index does not list it: confirm by hand in ingestion/certified_elections.json"
         rows.append(row)
     return rows

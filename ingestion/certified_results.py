@@ -16,7 +16,7 @@ from datetime import date
 from pathlib import Path
 
 from app.db import SessionLocal
-from app.services import certified_results
+from app.services import certification, certified_results
 from ingestion import certified_readers
 
 
@@ -39,8 +39,15 @@ def main() -> None:
         contests = reader.read(options.date, fetcher)
         if options.save:
             fetcher.save(options.save)
+    offices = None
+    if reader.needs_certification:                  # the same gate the hourly pass keeps: only what is recorded as certified is written
+        certified = certification.us_certifications(certification.load_registry(), certification.load_status())
+        key = (options.state, options.date.isoformat())
+        if key not in certified and options.apply:
+            parser.error(f"{options.state} is not recorded as certified for {options.date} (ingestion/certified_elections.json)")
+        offices = certified.get(key)
     with SessionLocal() as db:
-        result = certified_results.apply_state(db, options.state, options.date, contests, write=options.apply)
+        result = certified_results.apply_state(db, options.state, options.date, contests, write=options.apply, offices=offices)
     print(f"{'applied' if options.apply else 'dry run'} | {len(result['done'])} races matched | {result['rowsAdded']} rows added")
     for line in result["changes"]:
         print("  change:", line)

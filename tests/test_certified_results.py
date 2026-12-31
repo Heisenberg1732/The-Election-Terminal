@@ -200,3 +200,11 @@ def test_a_saved_copy_replays_what_was_read_and_a_bot_check_counts_as_a_refusal(
     with pytest.raises(requests.HTTPError) as refused:
         certified_readers.Fetcher()._check(challenge, "https://example.org/a")
     assert refused.value.response.status_code == 403
+
+
+def test_only_the_offices_recorded_as_certified_are_written(db, tmp_path):
+    reader, path = Fake([contest()], needs_certification=True), tmp_path / "status.json"
+    assert cr.run_pass(db, NOW, readers={"NC": reader}, fetcher=object(), certified={("NC", "2026-11-03"): frozenset({"HOUSE"})}, status_path=path) == []
+    assert shown(db)[11][0] == 1000                                             # the Senate race is not among the confirmed offices
+    assert "not yet recorded as certified" in cr_status(path)["2026-11-03:NC"]["waiting"][0]
+    assert not cr_status(path)["2026-11-03:NC"]["complete"]

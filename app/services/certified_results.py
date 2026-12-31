@@ -122,7 +122,8 @@ def _fits(held: Held, label: str) -> bool:
 def _score(race: RaceFacts, choices: dict[str, dict[str, int]]) -> tuple[float, dict[str, Held]] | None:
     """How far the contest's totals are from the figures held, and which line is whose -- or None when it cannot be this race."""
     total = sum(c.votes for c in race.candidates)
-    main = sorted((c for c in race.candidates if c.votes >= max(100, 0.02 * total) and not WRITE_IN.search(c.name)), key=lambda c: -c.votes)
+    main = sorted((c for c in race.candidates if c.votes >= max(100, 0.02 * total) and not WRITE_IN.search(c.name) and not NOT_VOTES.match(c.name.strip())),
+                  key=lambda c: -c.votes)
     if not main:
         return None
     taken: dict[str, Held] = {}
@@ -161,7 +162,7 @@ def match(race: RaceFacts, contests: list[Contest], counties: dict[str, str]) ->
                       if label not in taken and (_fits(held, label) or (WRITE_IN.search(held.name) and WRITE_IN.search(label))))
         if near:
             taken[near[0][1]] = held
-    missing = [c.name for c in race.candidates if c.votes and c not in taken.values()]
+    missing = [c.name for c in race.candidates if c.votes and c not in taken.values() and not NOT_VOTES.match(c.name.strip())]
     if missing:
         raise NotMatched(f"the official file has no line for {missing}")
     contest_total = sum(sum(v.values()) for v in choices.values())
@@ -299,8 +300,10 @@ def state_races(db: Session, state: str, day: date) -> list[Race]:
     ).execution_options(all_election_years=True)).scalars().all())
 
 
-def apply_state(db: Session, state: str, day: date, contests: list[Contest], now: datetime | None = None, *, write: bool = True) -> dict:
-    """Matches every statewide and U.S. House race of one state and date. Returns what was done and what still waits."""
+def apply_state(db: Session, state: str, day: date, contests: list[Contest], now: datetime | None = None, *, write: bool = True,
+                offices: frozenset[str] | None = None) -> dict:
+    """Matches every statewide and U.S. House race of one state and date. Returns what was done and what still waits.
+    `offices` limits a reader that waits for certification to the office types confirmed so far (None: every office)."""
     now = now or datetime.now(timezone.utc)
     done, waiting, changes, rows = [], [], [], 0
     counties: dict[str, str] | None = None
@@ -311,6 +314,9 @@ def apply_state(db: Session, state: str, day: date, contests: list[Contest], now
             continue
         counties = county_index(db, race.office.state_fips) if counties is None else counties
         label = f"{race.id} {race.office.type.value} {race.office.district or race.office.title or ''}".strip()
+        if offices is not None and race.office.type.value not in offices:
+            waiting.append(f"{label}: this office is not yet recorded as certified")
+            continue
         try:
             plan = match(facts, contests, counties)
             owner = (plan.contest, facts.kind)                       # a joint ticket is one contest for two offices
@@ -371,7 +377,8 @@ def run_pass(db: Session, now: datetime | None = None, *, readers: dict | None =
             if reader.needs_certification and (state, day.isoformat()) not in certified:
                 entry["note"] = "waiting for the state to be recorded as certified"
             else:
-                result = apply_state(db, state, day, reader.read(day, fetcher), now)
+                result = apply_state(db, state, day, reader.read(day, fetcher), now,
+                                     offices=certified[(state, day.isoformat())] if reader.needs_certification else None)
                 entry["quietReads"] = 0 if result["rowsAdded"] else entry["quietReads"] + 1
                 # done only when nothing waits; a date with no race to match at all (every seat uncontested) is let go after two weeks
                 entry.update(stored=len(result["done"]), waiting=result["waiting"],
