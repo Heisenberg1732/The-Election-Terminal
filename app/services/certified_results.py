@@ -8,8 +8,8 @@ From then on live_updater writes nothing over them.
 A contest is matched on the figures already held: every main candidate's surname must be printed in it, their certified total must be close to the
 held one (late ballots can add up to a quarter; it may not fall by more than a tenth), and only one contest may fit. A race that cannot be matched keeps what it has and is listed as waiting; nothing is guessed.
 
-`run_pass` is called by certification_updater every hour and looks at each (election date, state) once a day until a re-read finds nothing new (a site
-that answers 403 is not asked again). Its state is in
+`run_pass` is called by certification_updater every hour and looks at each (election date, state) once a day until every race there holds the
+certified figures; it is never given up (a site that answers 403 is not asked again, and is listed by certification.report for loading by hand). Its state is in
 data/certified_results_status.json and at /api/ops/certified-results. By hand: `python -m ingestion.certified_results`.
 """
 from __future__ import annotations
@@ -33,7 +33,6 @@ CERTIFIED_BASIS = "certified"
 STATUS_PATH = DATA_DIR / "certified_results_status.json"
 WATCH_FROM = date(2026, 11, 1)
 FIRST_LOOK_AFTER = timedelta(days=8)          # no state certifies sooner
-GIVE_UP_AFTER = timedelta(days=150)
 RECHECK = timedelta(hours=24)
 MAX_STATES_PER_PASS = 3
 NOT_VOTES = re.compile(r"^(blanks?|blank votes?|void|over ?votes?|under ?votes?|total( votes.*)?)$", re.I)
@@ -329,10 +328,10 @@ def due_states(db: Session, now: datetime, status: dict, readers: dict) -> list[
     due = []
     for day, state in db.execute(query).all():
         reader = readers.get(state)
-        if reader is None or not reader.covers(day) or now.date() > day + GIVE_UP_AFTER:
+        if reader is None or not reader.covers(day):
             continue
         check = status.get(f"{day.isoformat()}:{state}", {})
-        if check.get("complete") or check.get("refused"):
+        if check.get("refused") or (check.get("complete") and not check.get("waiting")):
             continue
         last = check.get("lastChecked")
         if last and now - datetime.fromisoformat(last) < RECHECK:
@@ -369,9 +368,9 @@ def run_pass(db: Session, now: datetime | None = None, *, readers: dict | None =
             else:
                 result = apply_state(db, state, day, reader.read(day, fetcher), now)
                 entry["quietReads"] = 0 if result["rowsAdded"] else entry["quietReads"] + 1
-                everything = bool(result["done"]) and not result["waiting"]
-                settled = entry["quietReads"] >= (2 if result["done"] else 14)      # read again and nothing new; or two weeks with nothing to match
-                entry.update(stored=len(result["done"]), waiting=result["waiting"], complete=everything or settled)
+                # done only when nothing waits; a date with no race to match at all (every seat uncontested) is let go after two weeks
+                entry.update(stored=len(result["done"]), waiting=result["waiting"],
+                             complete=not result["waiting"] and (bool(result["done"]) or entry["quietReads"] >= 14))
                 if result["rowsAdded"]:
                     changed.append(key)
                     logger.info("Certified results stored for %s: %d races, %d rows", key, len(result["done"]), result["rowsAdded"])

@@ -1,5 +1,5 @@
-"""Looks for certified results (certification.py): wakes every hour, and each election is looked up 30 days after it was held and then once a day until
-its certification is found. Restart-safe: when each was last looked up is kept in data/certification_status.json. Each pass also stores the certified
+"""Looks for certified results (certification.py): wakes every hour, and each election is looked up once a day from the date its official results are
+expected until its certification is found. Restart-safe: when each was last looked up is kept in data/certification_status.json. Each pass also stores the certified
 figures of any state that has published them (certified_results).
 """
 from __future__ import annotations

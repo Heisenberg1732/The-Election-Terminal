@@ -61,13 +61,45 @@ def test_primaries_before_the_general_are_certified_and_the_general_waits():
     assert cert.national_offices(db, REGISTRY, {"certified": {}}) == []
 
 
-def test_first_look_is_thirty_days_after_then_daily():
+def test_the_date_is_read_right_after_the_election_then_checked_daily_from_it():
     item = {"key": "US-CT:2026-11-03", "date": date(2026, 11, 3)}
-    assert not cert.is_due(item, {"checks": {}}, datetime(2026, 12, 2, 23, tzinfo=timezone.utc))
-    assert cert.is_due(item, {"checks": {}}, datetime(2026, 12, 3, 0, tzinfo=timezone.utc))
-    looked = {"checks": {item["key"]: {"lastChecked": NOW.isoformat()}}}
-    assert not cert.is_due(item, looked, NOW + timedelta(hours=23))
-    assert cert.is_due(item, looked, NOW + timedelta(hours=24))
+    day = lambda month, number, hour=12: datetime(2026, month, number, hour, tzinfo=timezone.utc)
+    assert not cert.is_due(item, {"checks": {}}, day(11, 3))
+    assert cert.is_due(item, {"checks": {}}, day(11, 4))                                       # one look, for the expected date
+    check = {"lastChecked": day(11, 4).isoformat(), "expected": {"from": "2026-11-24", "by": "2026-12-08"}}
+    looked = {"checks": {item["key"]: check}}
+    assert not cert.is_due(item, looked, day(11, 23))
+    assert cert.is_due(item, looked, day(11, 24))
+    check["lastChecked"] = day(11, 24).isoformat()
+    assert not cert.is_due(item, looked, day(11, 24, 23))
+    assert cert.is_due(item, looked, day(11, 25))
+    assert cert.is_due(item, looked, datetime(2028, 1, 1, tzinfo=timezone.utc))                # never given up
+
+
+def test_an_election_with_no_published_date_is_checked_from_thirty_days_after():
+    item = {"key": "NZL:2026-11-07", "date": date(2026, 11, 7)}
+    unlisted = {"checks": {item["key"]: {"lastChecked": NOW.isoformat(), "expected": None}}}
+    assert not cert.is_due(item, unlisted, datetime(2026, 12, 6, tzinfo=timezone.utc))
+    assert cert.is_due(item, unlisted, datetime(2026, 12, 7, 1, tzinfo=timezone.utc))
+    by_hand = {"expected": {item["key"]: {"date": "2026-11-27", "source": "https://example.org"}}}
+    assert cert.expected_window(item, by_hand, unlisted)[0] == date(2026, 11, 27)
+
+
+def test_the_expected_date_comes_from_the_index_and_the_report_says_what_is_overdue(tmp_path):
+    db = session()
+    post(db, 1, "Wikipedia result box (election night)", NOW)
+    window = {"from": "2026-11-24", "by": "2026-12-08T04:59:59Z", "basis": "statute"}
+    nothing = record("us-midterms-2026-ct", ("house", None), ("governor", None))
+    for race in nothing["data"]["races"]:
+        race["final_expected"] = window
+    run(db, tmp_path, index({"us-midterms-2026-ct": nothing}))
+    status = cert.load_status(tmp_path / "status.json")
+    assert status["checks"]["US-CT:2026-11-03"]["expected"] == {"from": "2026-11-24", "by": "2026-12-08", "basis": "Global Election Index: statute"}
+    (row,) = [r for r in cert.report(db, REGISTRY, status, NOW, readers={}, loads={}) if r["election"] == "US-CT:2026-11-03"]
+    assert row["status"] == "checking daily" and row["officialFigures"] == "0 of 1 races" and "by hand" in row["needs"]
+    (row,) = [r for r in cert.report(db, REGISTRY, status, datetime(2026, 12, 9, tzinfo=timezone.utc), readers={}, loads={})
+              if r["election"] == "US-CT:2026-11-03"]
+    assert row["status"] == "overdue"
 
 
 def test_a_state_is_confirmed_office_by_office_and_checked_daily_until_all_are(tmp_path):

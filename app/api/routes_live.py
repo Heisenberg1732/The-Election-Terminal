@@ -165,6 +165,16 @@ def certified_results_status():
     return _read(certified_results.STATUS_PATH)
 
 
+@router.get("/api/ops/certification", dependencies=[Depends(require_ops_access)])
+def certification_report():
+    """Every election held: when its official results are expected, whether they are out, and what needs a person (certification.report)."""
+    from app.db import SessionLocal
+    from app.services import certification
+
+    with SessionLocal() as db:
+        return certification.report(db)
+
+
 @router.get("/api/ops/us-general", dependencies=[Depends(require_ops_access)])
 def us_general_health():
     """Pre-count validation, bounded detail queue, quarantines and retry health."""

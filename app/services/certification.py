@@ -11,9 +11,12 @@ Two places hold the answer:
     `usPrimariesBefore` are certified by that one line (a general ballot cannot be printed before its primaries are certified).
   * data/certification_status.json -- what the running check has found since (it belongs to the server, like everything in data/).
 
-The check (certification_updater.py runs `check_pass` every hour): an election is first looked up FIRST_CHECK_AFTER its date, then every
-RECHECK until its certification is found, then never again. The watch list is not typed anywhere: it is every U.S. race date in the database
-(all election years) and every dated election in the calendar catalogue, so an election added later is watched without touching this file.
+The check (certification_updater.py runs `check_pass` every hour): each election has a fixed date on which its official results are expected --
+a hand row under "expected" in the registry, else the date the Global Election Index gives for it (read the day after the election), else
+FALLBACK_AFTER the election. From that date it is looked up every RECHECK until its certification is found, then never again: it is never given up.
+`report` (/api/ops/certification, or `python -m app.services.certification`) lists every election held, its expected date and where it stands.
+The watch list is not typed anywhere: it is every U.S. race date in the database (all election years) and every dated election in the calendar
+catalogue, so an election added later is watched without touching this file.
 The lookup is the Global Election Index (electionindex.org, CC BY 4.0), which records a final result only once it has seen the authority's own
 publication; a U.S. state may be confirmed office by office. A country the index does not cover stays unconfirmed until a row is added by hand
 or a results builder that reads an official declaration calls `record_certification`. Nothing is assumed from the passage of time.
@@ -41,7 +44,7 @@ ROOT = Path(__file__).resolve().parents[2]
 REGISTRY_PATH = ROOT / "ingestion" / "certified_elections.json"
 STATUS_PATH = DATA_DIR / "certification_status.json"
 
-FIRST_CHECK_AFTER = timedelta(days=30)
+FALLBACK_AFTER = timedelta(days=30)      # the expected date of an election nobody has published one for
 RECHECK = timedelta(hours=24)
 INDEX = "https://electionindex.org/v1/elections"
 USER_AGENT = "election-terminal-sync/1.0"
@@ -220,12 +223,48 @@ def is_done(item: dict, registry: dict, status: dict) -> bool:
     return all(us_covers(registry, certified, item["state"], item["date"], office) for office in item["offices"])
 
 
-def is_due(item: dict, status: dict, now: datetime) -> bool:
-    """First FIRST_CHECK_AFTER the election, then every RECHECK."""
-    if now.date() < item["date"] + FIRST_CHECK_AFTER:
+def expected_window(item: dict, registry: dict, status: dict) -> tuple[date, date, str]:
+    """(the day official results are expected from, the day they are due by, who says so)."""
+    hand = registry.get("expected", {}).get(item["key"])
+    if hand:
+        day = date.fromisoformat(hand["date"])
+        return day, day, hand.get("source") or "entered by hand"
+    published = status.get("checks", {}).get(item["key"], {}).get("expected")
+    if published:
+        return date.fromisoformat(published["from"]), date.fromisoformat(published["by"]), published.get("basis") or "Global Election Index"
+    fallback = item["date"] + FALLBACK_AFTER
+    return fallback, fallback, f"no date published: {FALLBACK_AFTER.days} days after the election"
+
+
+def is_due(item: dict, status: dict, now: datetime, registry: dict | None = None) -> bool:
+    """One look the day after the election, to read its expected date; then every RECHECK from that date on."""
+    if now.date() <= item["date"]:
         return False
-    last = status.get("checks", {}).get(item["key"], {}).get("lastChecked")
-    return last is None or now - datetime.fromisoformat(last) >= RECHECK
+    check = status.get("checks", {}).get(item["key"], {})
+    if "expected" not in check and not (registry or {}).get("expected", {}).get(item["key"]):
+        return True
+    last = check.get("lastChecked")
+    if last and now - datetime.fromisoformat(last) < RECHECK:
+        return False
+    return now.date() >= expected_window(item, registry or {}, status)[0]
+
+
+def expected_from(records: list[dict]) -> dict | None:
+    """The window the index expects the final results in: the earliest start and the latest end over every race of the records."""
+    starts, ends, basis = [], [], None
+    for record in records:
+        for race in record.get("races") or []:
+            window = race.get("final_expected") or {}
+            start, end = window.get("from") or window.get("by"), window.get("by") or window.get("from")
+            try:
+                starts.append(date.fromisoformat(str(start)[:10]))
+                ends.append(date.fromisoformat(str(end)[:10]))
+            except ValueError:
+                continue
+            basis = basis or window.get("basis")
+    if not starts or not ends:
+        return None
+    return {"from": min(starts).isoformat(), "by": max(ends).isoformat(), "basis": f"Global Election Index: {basis}"[:200] if basis else "Global Election Index"}
 
 
 def fetch_index(url: str, params: dict | None = None) -> dict:
@@ -290,7 +329,7 @@ def check_pass(db: Session, now: datetime | None = None, *, fetch=fetch_index, p
     registry = load_registry() if registry is None else registry
     status_path = status_path or STATUS_PATH
     status = load_status(status_path)
-    due = [item for item in watch_list(db, registry) if not is_done(item, registry, status) and is_due(item, status, now)]
+    due = [item for item in watch_list(db, registry) if not is_done(item, registry, status) and is_due(item, status, now, registry)]
     due.sort(key=lambda item: status["checks"].get(item["key"], {}).get("lastChecked") or "")      # the longest unchecked first, so a long list is worked through
     requests_made, lists, found_keys = 0, {}, []
 
@@ -317,7 +356,8 @@ def check_pass(db: Session, now: datetime | None = None, *, fetch=fetch_index, p
             logger.warning("Certification of %s could not be looked up; trying again next pass", item["key"], exc_info=True)
             continue
         check = status["checks"].setdefault(item["key"], {"attempts": 0})
-        check.update(lastChecked=now.isoformat(timespec="seconds"), attempts=check["attempts"] + 1, listed=len(records))
+        check.update(lastChecked=now.isoformat(timespec="seconds"), attempts=check["attempts"] + 1, listed=len(records),
+                     expected=expected_from(records) or check.get("expected"))
         found = judge(item, records)
         if found is None:
             continue
@@ -337,6 +377,52 @@ def check_pass(db: Session, now: datetime | None = None, *, fetch=fetch_index, p
     return found_keys
 
 
+def us_figures(db: Session, state: str, day: date) -> tuple[int, int]:
+    """(races of a state's general election whose figures on screen are official final ones, races that have figures)."""
+    from app.services.certified_results import race_facts, state_races
+    held = [race.id for race in state_races(db, state, day) if race_facts(db, race) is not None]
+    return len(official_races(db, held)) if held else 0, len(held)
+
+
+def report(db: Session, registry: dict | None = None, status: dict | None = None, now: datetime | None = None, *,
+           readers: dict | None = None, loads: dict | None = None) -> list[dict]:
+    """Every election held so far: when its official results are expected, whether they are out, and what still needs a person."""
+    from app.services import certified_results
+    if readers is None:
+        from ingestion.certified_readers import READERS as readers
+    registry = load_registry() if registry is None else registry
+    status = load_status() if status is None else status
+    loads = _read(certified_results.STATUS_PATH) if loads is None else loads
+    now = now or datetime.now(timezone.utc)
+    before = registry.get("usPrimariesBefore")
+    rows = []
+    for item in watch_list(db, registry):
+        if item["date"] >= now.date():
+            continue
+        if "state" in item and before and item["date"] < date.fromisoformat(before):
+            continue
+        start, due, basis = expected_window(item, registry, status)
+        done = is_done(item, registry, status)
+        check = status.get("checks", {}).get(item["key"], {})
+        row = {"election": item["key"], "held": item["date"].isoformat(), "expectedFrom": start.isoformat(), "expectedBy": due.isoformat(),
+               "basis": basis, "lastChecked": check.get("lastChecked"), "listedInIndex": bool(check.get("listed")),
+               "status": "certified" if done else "overdue" if now.date() > due else "checking daily" if now.date() >= start else "not due yet"}
+        if "state" in item:
+            official, held = us_figures(db, item["state"], item["date"])
+            if held:
+                row["officialFigures"] = f"{official} of {held} races"
+                reader = readers.get(item["state"])
+                if official < held:
+                    if reader is None or not reader.covers(item["date"]):
+                        row["needs"] = "no automatic reader: load this state's official figures by hand"
+                    elif loads.get(f"{item['date'].isoformat()}:{item['state']}", {}).get("refused"):
+                        row["needs"] = "its site refuses this server: load the official figures by hand"
+        elif not done and not check.get("listed") and now.date() > due:
+            row["needs"] = "the index does not list it: confirm by hand in ingestion/certified_elections.json"
+        rows.append(row)
+    return rows
+
+
 def record_certification(key: str, certified_on: str, source: str, *, status_path: Path | None = None) -> None:
     """For a results builder that reads the authority's own declaration: note it ("ISO3:YYYY-MM-DD") so the check stops."""
     status_path = status_path or STATUS_PATH
@@ -345,3 +431,15 @@ def record_certification(key: str, certified_on: str, source: str, *, status_pat
         status["certified"][key] = {"certifiedOn": certified_on, "source": source, "foundAt": datetime.now(timezone.utc).isoformat(timespec="seconds")}
         status_path.parent.mkdir(parents=True, exist_ok=True)
         atomic_write_json(status_path, status)
+
+
+def main() -> None:
+    from app.db import SessionLocal
+    with SessionLocal() as db:
+        for row in report(db):
+            print(f"{row['status']:<15}{row['election']:<22}expected {row['expectedFrom']} to {row['expectedBy']}  "
+                  f"{row.get('officialFigures', '')}  {row.get('needs', '')}".rstrip())
+
+
+if __name__ == "__main__":
+    main()
