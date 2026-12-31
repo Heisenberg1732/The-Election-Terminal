@@ -197,3 +197,11 @@ def test_the_updater_wakes_when_polls_close():
     assert next_wait(True, build.POLLS_CLOSE) == timedelta(minutes=1)
     assert next_wait(False, build.POLLS_CLOSE - timedelta(minutes=10)) == timedelta(minutes=10, seconds=5)
     assert next_wait(False, build.POLLS_CLOSE - timedelta(days=2)) == timedelta(hours=1)
+
+def test_the_commissions_own_figures_are_what_is_posted():
+    import json
+    from ingestion import build_gambia_presidential_results as results
+    official = json.loads(results.OFFICIAL_PATH.read_text(encoding="utf-8"))
+    assert len(official["constituencies"]) == 53
+    assert sum(sum(votes.values()) for votes in official["constituencies"].values()) == official["nationalTotal"] == 789134
+    assert official["constituencies"]["foni-brefet"]["ebrima-tabora-manneh"] == 14          # a newspaper's copy read 41

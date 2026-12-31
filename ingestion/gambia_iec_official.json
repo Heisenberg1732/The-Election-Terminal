@@ -1,0 +1,485 @@
+{
+ "authority": "Independent Electoral Commission of The Gambia",
+ "title": "The Gambia Presidential Election Results 2026",
+ "source": "https://iec.gm/download/the-gambia-presidential-election-results-2026/",
+ "nationalTotal": 789134,
+ "constituencies": {
+  "bakau": {
+   "adama-barrow": 2722,
+   "talib-ahmed-bensouda": 2124,
+   "lamin-j-darbo": 91,
+   "ousainu-darboe": 6173,
+   "almameh-gibba": 928,
+   "ebrima-tabora-manneh": 12,
+   "isatou-touray": 14
+  },
+  "banjul-central": {
+   "adama-barrow": 2642,
+   "talib-ahmed-bensouda": 1805,
+   "lamin-j-darbo": 116,
+   "ousainu-darboe": 1526,
+   "almameh-gibba": 659,
+   "ebrima-tabora-manneh": 49,
+   "isatou-touray": 6
+  },
+  "banjul-north": {
+   "adama-barrow": 2049,
+   "talib-ahmed-bensouda": 1213,
+   "lamin-j-darbo": 95,
+   "ousainu-darboe": 1885,
+   "almameh-gibba": 389,
+   "ebrima-tabora-manneh": 19,
+   "isatou-touray": 7
+  },
+  "banjul-south": {
+   "adama-barrow": 1953,
+   "talib-ahmed-bensouda": 1384,
+   "lamin-j-darbo": 111,
+   "ousainu-darboe": 928,
+   "almameh-gibba": 348,
+   "ebrima-tabora-manneh": 29,
+   "isatou-touray": 9
+  },
+  "basse": {
+   "adama-barrow": 12256,
+   "talib-ahmed-bensouda": 758,
+   "lamin-j-darbo": 118,
+   "ousainu-darboe": 2258,
+   "almameh-gibba": 325,
+   "ebrima-tabora-manneh": 49,
+   "isatou-touray": 43
+  },
+  "brikama-north": {
+   "adama-barrow": 8300,
+   "talib-ahmed-bensouda": 3435,
+   "lamin-j-darbo": 191,
+   "ousainu-darboe": 17273,
+   "almameh-gibba": 4514,
+   "ebrima-tabora-manneh": 71,
+   "isatou-touray": 35
+  },
+  "brikama-south": {
+   "adama-barrow": 8412,
+   "talib-ahmed-bensouda": 3363,
+   "lamin-j-darbo": 192,
+   "ousainu-darboe": 13651,
+   "almameh-gibba": 6893,
+   "ebrima-tabora-manneh": 95,
+   "isatou-touray": 38
+  },
+  "bundungka-kunda": {
+   "adama-barrow": 5696,
+   "talib-ahmed-bensouda": 3170,
+   "lamin-j-darbo": 204,
+   "ousainu-darboe": 7935,
+   "almameh-gibba": 3374,
+   "ebrima-tabora-manneh": 23,
+   "isatou-touray": 20
+  },
+  "busumbala": {
+   "adama-barrow": 11277,
+   "talib-ahmed-bensouda": 4895,
+   "lamin-j-darbo": 260,
+   "ousainu-darboe": 23012,
+   "almameh-gibba": 7630,
+   "ebrima-tabora-manneh": 96,
+   "isatou-touray": 46
+  },
+  "central-baddibu": {
+   "adama-barrow": 3414,
+   "talib-ahmed-bensouda": 552,
+   "lamin-j-darbo": 54,
+   "ousainu-darboe": 4435,
+   "almameh-gibba": 92,
+   "ebrima-tabora-manneh": 47,
+   "isatou-touray": 19
+  },
+  "foni-bintang": {
+   "adama-barrow": 1463,
+   "talib-ahmed-bensouda": 426,
+   "lamin-j-darbo": 35,
+   "ousainu-darboe": 1634,
+   "almameh-gibba": 5785,
+   "ebrima-tabora-manneh": 15,
+   "isatou-touray": 8
+  },
+  "foni-bondali": {
+   "adama-barrow": 1766,
+   "talib-ahmed-bensouda": 600,
+   "lamin-j-darbo": 21,
+   "ousainu-darboe": 375,
+   "almameh-gibba": 1532,
+   "ebrima-tabora-manneh": 13,
+   "isatou-touray": 10
+  },
+  "foni-brefet": {
+   "adama-barrow": 2113,
+   "talib-ahmed-bensouda": 526,
+   "lamin-j-darbo": 49,
+   "ousainu-darboe": 1637,
+   "almameh-gibba": 3966,
+   "ebrima-tabora-manneh": 14,
+   "isatou-touray": 13
+  },
+  "foni-jarrol": {
+   "adama-barrow": 1741,
+   "talib-ahmed-bensouda": 420,
+   "lamin-j-darbo": 29,
+   "ousainu-darboe": 856,
+   "almameh-gibba": 1358,
+   "ebrima-tabora-manneh": 12,
+   "isatou-touray": 7
+  },
+  "foni-kansala": {
+   "adama-barrow": 994,
+   "talib-ahmed-bensouda": 426,
+   "lamin-j-darbo": 22,
+   "ousainu-darboe": 393,
+   "almameh-gibba": 5903,
+   "ebrima-tabora-manneh": 5,
+   "isatou-touray": 2
+  },
+  "illiassa": {
+   "adama-barrow": 5881,
+   "talib-ahmed-bensouda": 2454,
+   "lamin-j-darbo": 159,
+   "ousainu-darboe": 7184,
+   "almameh-gibba": 332,
+   "ebrima-tabora-manneh": 92,
+   "isatou-touray": 34
+  },
+  "janjanbureh": {
+   "adama-barrow": 379,
+   "talib-ahmed-bensouda": 110,
+   "lamin-j-darbo": 11,
+   "ousainu-darboe": 550,
+   "almameh-gibba": 135,
+   "ebrima-tabora-manneh": 2,
+   "isatou-touray": 0
+  },
+  "jarra-central": {
+   "adama-barrow": 2846,
+   "talib-ahmed-bensouda": 295,
+   "lamin-j-darbo": 21,
+   "ousainu-darboe": 1388,
+   "almameh-gibba": 96,
+   "ebrima-tabora-manneh": 24,
+   "isatou-touray": 13
+  },
+  "jarra-east": {
+   "adama-barrow": 3432,
+   "talib-ahmed-bensouda": 541,
+   "lamin-j-darbo": 44,
+   "ousainu-darboe": 4006,
+   "almameh-gibba": 100,
+   "ebrima-tabora-manneh": 25,
+   "isatou-touray": 19
+  },
+  "jarra-west": {
+   "adama-barrow": 5454,
+   "talib-ahmed-bensouda": 673,
+   "lamin-j-darbo": 50,
+   "ousainu-darboe": 6547,
+   "almameh-gibba": 222,
+   "ebrima-tabora-manneh": 27,
+   "isatou-touray": 29
+  },
+  "jeshwang": {
+   "adama-barrow": 6355,
+   "talib-ahmed-bensouda": 4041,
+   "lamin-j-darbo": 208,
+   "ousainu-darboe": 7681,
+   "almameh-gibba": 3134,
+   "ebrima-tabora-manneh": 49,
+   "isatou-touray": 37
+  },
+  "jimara": {
+   "adama-barrow": 13060,
+   "talib-ahmed-bensouda": 507,
+   "lamin-j-darbo": 110,
+   "ousainu-darboe": 1078,
+   "almameh-gibba": 403,
+   "ebrima-tabora-manneh": 61,
+   "isatou-touray": 67
+  },
+  "jokadou": {
+   "adama-barrow": 4702,
+   "talib-ahmed-bensouda": 2559,
+   "lamin-j-darbo": 145,
+   "ousainu-darboe": 1659,
+   "almameh-gibba": 171,
+   "ebrima-tabora-manneh": 103,
+   "isatou-touray": 42
+  },
+  "kantora": {
+   "adama-barrow": 8952,
+   "talib-ahmed-bensouda": 601,
+   "lamin-j-darbo": 106,
+   "ousainu-darboe": 1548,
+   "almameh-gibba": 213,
+   "ebrima-tabora-manneh": 54,
+   "isatou-touray": 59
+  },
+  "kiang-central": {
+   "adama-barrow": 2980,
+   "talib-ahmed-bensouda": 223,
+   "lamin-j-darbo": 15,
+   "ousainu-darboe": 2799,
+   "almameh-gibba": 87,
+   "ebrima-tabora-manneh": 13,
+   "isatou-touray": 19
+  },
+  "kiang-east": {
+   "adama-barrow": 2022,
+   "talib-ahmed-bensouda": 310,
+   "lamin-j-darbo": 17,
+   "ousainu-darboe": 2684,
+   "almameh-gibba": 49,
+   "ebrima-tabora-manneh": 14,
+   "isatou-touray": 22
+  },
+  "kiang-west": {
+   "adama-barrow": 2229,
+   "talib-ahmed-bensouda": 218,
+   "lamin-j-darbo": 38,
+   "ousainu-darboe": 7029,
+   "almameh-gibba": 170,
+   "ebrima-tabora-manneh": 10,
+   "isatou-touray": 7
+  },
+  "kombo-east": {
+   "adama-barrow": 7841,
+   "talib-ahmed-bensouda": 1517,
+   "lamin-j-darbo": 124,
+   "ousainu-darboe": 9721,
+   "almameh-gibba": 4828,
+   "ebrima-tabora-manneh": 73,
+   "isatou-touray": 29
+  },
+  "kombo-south": {
+   "adama-barrow": 17165,
+   "talib-ahmed-bensouda": 4486,
+   "lamin-j-darbo": 1159,
+   "ousainu-darboe": 25523,
+   "almameh-gibba": 7324,
+   "ebrima-tabora-manneh": 153,
+   "isatou-touray": 82
+  },
+  "latrikunda-sabiji": {
+   "adama-barrow": 7634,
+   "talib-ahmed-bensouda": 3967,
+   "lamin-j-darbo": 223,
+   "ousainu-darboe": 11922,
+   "almameh-gibba": 5467,
+   "ebrima-tabora-manneh": 45,
+   "isatou-touray": 32
+  },
+  "lower-baddibu": {
+   "adama-barrow": 3509,
+   "talib-ahmed-bensouda": 408,
+   "lamin-j-darbo": 56,
+   "ousainu-darboe": 4197,
+   "almameh-gibba": 82,
+   "ebrima-tabora-manneh": 26,
+   "isatou-touray": 16
+  },
+  "lower-fulladu-west": {
+   "adama-barrow": 9257,
+   "talib-ahmed-bensouda": 1334,
+   "lamin-j-darbo": 145,
+   "ousainu-darboe": 3984,
+   "almameh-gibba": 330,
+   "ebrima-tabora-manneh": 88,
+   "isatou-touray": 46
+  },
+  "lower-nuimi": {
+   "adama-barrow": 9689,
+   "talib-ahmed-bensouda": 5638,
+   "lamin-j-darbo": 251,
+   "ousainu-darboe": 4537,
+   "almameh-gibba": 656,
+   "ebrima-tabora-manneh": 466,
+   "isatou-touray": 46
+  },
+  "lower-saloum": {
+   "adama-barrow": 3886,
+   "talib-ahmed-bensouda": 2229,
+   "lamin-j-darbo": 58,
+   "ousainu-darboe": 813,
+   "almameh-gibba": 89,
+   "ebrima-tabora-manneh": 56,
+   "isatou-touray": 21
+  },
+  "niamina-dankunku": {
+   "adama-barrow": 1834,
+   "talib-ahmed-bensouda": 458,
+   "lamin-j-darbo": 24,
+   "ousainu-darboe": 547,
+   "almameh-gibba": 41,
+   "ebrima-tabora-manneh": 22,
+   "isatou-touray": 15
+  },
+  "niamina-east": {
+   "adama-barrow": 4783,
+   "talib-ahmed-bensouda": 2617,
+   "lamin-j-darbo": 105,
+   "ousainu-darboe": 2300,
+   "almameh-gibba": 172,
+   "ebrima-tabora-manneh": 80,
+   "isatou-touray": 33
+  },
+  "niamina-west": {
+   "adama-barrow": 2534,
+   "talib-ahmed-bensouda": 712,
+   "lamin-j-darbo": 33,
+   "ousainu-darboe": 755,
+   "almameh-gibba": 40,
+   "ebrima-tabora-manneh": 27,
+   "isatou-touray": 20
+  },
+  "niani": {
+   "adama-barrow": 6233,
+   "talib-ahmed-bensouda": 2259,
+   "lamin-j-darbo": 148,
+   "ousainu-darboe": 2750,
+   "almameh-gibba": 188,
+   "ebrima-tabora-manneh": 88,
+   "isatou-touray": 34
+  },
+  "nianija": {
+   "adama-barrow": 2857,
+   "talib-ahmed-bensouda": 552,
+   "lamin-j-darbo": 28,
+   "ousainu-darboe": 1047,
+   "almameh-gibba": 42,
+   "ebrima-tabora-manneh": 18,
+   "isatou-touray": 10
+  },
+  "old-yundum": {
+   "adama-barrow": 15374,
+   "talib-ahmed-bensouda": 9481,
+   "lamin-j-darbo": 382,
+   "ousainu-darboe": 11065,
+   "almameh-gibba": 5499,
+   "ebrima-tabora-manneh": 143,
+   "isatou-touray": 48
+  },
+  "sabach-sanjal": {
+   "adama-barrow": 5819,
+   "talib-ahmed-bensouda": 3235,
+   "lamin-j-darbo": 116,
+   "ousainu-darboe": 1710,
+   "almameh-gibba": 139,
+   "ebrima-tabora-manneh": 149,
+   "isatou-touray": 33
+  },
+  "sami": {
+   "adama-barrow": 5273,
+   "talib-ahmed-bensouda": 798,
+   "lamin-j-darbo": 82,
+   "ousainu-darboe": 5541,
+   "almameh-gibba": 215,
+   "ebrima-tabora-manneh": 43,
+   "isatou-touray": 27
+  },
+  "sandu": {
+   "adama-barrow": 7437,
+   "talib-ahmed-bensouda": 270,
+   "lamin-j-darbo": 98,
+   "ousainu-darboe": 1900,
+   "almameh-gibba": 117,
+   "ebrima-tabora-manneh": 31,
+   "isatou-touray": 50
+  },
+  "sanneh-mentereng": {
+   "adama-barrow": 11738,
+   "talib-ahmed-bensouda": 5440,
+   "lamin-j-darbo": 432,
+   "ousainu-darboe": 21635,
+   "almameh-gibba": 4524,
+   "ebrima-tabora-manneh": 71,
+   "isatou-touray": 43
+  },
+  "serekunda": {
+   "adama-barrow": 3618,
+   "talib-ahmed-bensouda": 2419,
+   "lamin-j-darbo": 242,
+   "ousainu-darboe": 2145,
+   "almameh-gibba": 1139,
+   "ebrima-tabora-manneh": 11,
+   "isatou-touray": 6
+  },
+  "serekunda-west": {
+   "adama-barrow": 10474,
+   "talib-ahmed-bensouda": 8034,
+   "lamin-j-darbo": 492,
+   "ousainu-darboe": 10545,
+   "almameh-gibba": 5357,
+   "ebrima-tabora-manneh": 44,
+   "isatou-touray": 35
+  },
+  "tallinding-kunjang": {
+   "adama-barrow": 4809,
+   "talib-ahmed-bensouda": 2496,
+   "lamin-j-darbo": 93,
+   "ousainu-darboe": 7393,
+   "almameh-gibba": 3369,
+   "ebrima-tabora-manneh": 24,
+   "isatou-touray": 21
+  },
+  "tumana": {
+   "adama-barrow": 8838,
+   "talib-ahmed-bensouda": 319,
+   "lamin-j-darbo": 85,
+   "ousainu-darboe": 2616,
+   "almameh-gibba": 130,
+   "ebrima-tabora-manneh": 43,
+   "isatou-touray": 63
+  },
+  "upper-fulladu-west": {
+   "adama-barrow": 9562,
+   "talib-ahmed-bensouda": 2376,
+   "lamin-j-darbo": 300,
+   "ousainu-darboe": 3990,
+   "almameh-gibba": 303,
+   "ebrima-tabora-manneh": 113,
+   "isatou-touray": 54
+  },
+  "upper-nuimi": {
+   "adama-barrow": 6804,
+   "talib-ahmed-bensouda": 3076,
+   "lamin-j-darbo": 132,
+   "ousainu-darboe": 3994,
+   "almameh-gibba": 290,
+   "ebrima-tabora-manneh": 106,
+   "isatou-touray": 30
+  },
+  "upper-saloum": {
+   "adama-barrow": 5098,
+   "talib-ahmed-bensouda": 2080,
+   "lamin-j-darbo": 81,
+   "ousainu-darboe": 492,
+   "almameh-gibba": 101,
+   "ebrima-tabora-manneh": 80,
+   "isatou-touray": 28
+  },
+  "wulli-east": {
+   "adama-barrow": 6511,
+   "talib-ahmed-bensouda": 400,
+   "lamin-j-darbo": 579,
+   "ousainu-darboe": 1386,
+   "almameh-gibba": 213,
+   "ebrima-tabora-manneh": 87,
+   "isatou-touray": 62
+  },
+  "wulli-west": {
+   "adama-barrow": 6107,
+   "talib-ahmed-bensouda": 269,
+   "lamin-j-darbo": 332,
+   "ousainu-darboe": 1590,
+   "almameh-gibba": 131,
+   "ebrima-tabora-manneh": 56,
+   "isatou-touray": 58
+  }
+ }
+}

@@ -320,6 +320,16 @@
  ],
  "countries": [
   {
+   "key": "AUS:2026-11-28",
+   "authority": "Victorian Electoral Commission",
+   "source": "https://www.vec.vic.gov.au/results/2026-results/district-election-page"
+  },
+  {
+   "key": "GMB:2026-12-05",
+   "authority": "Independent Electoral Commission of The Gambia",
+   "source": "https://iec.gm/download/the-gambia-presidential-election-results-2026/"
+  },
+  {
    "key": "GBR:2024-07-04",
    "authority": "Returning officers (declared results)"
   },

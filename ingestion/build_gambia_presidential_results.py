@@ -43,6 +43,7 @@ logger = logging.getLogger(__name__)
 
 STATIC = Path(__file__).resolve().parent.parent / "app" / "static" / "data"
 OUT_PATH = STATIC / "gambia_presidential_results.json"
+OFFICIAL_PATH = Path(__file__).resolve().parent / "gambia_iec_official.json"     # the Commission's own final results (IEC file, 53 constituencies)
 SHAPES_PATH = STATIC / "gambia_constituencies.geojson"
 
 POLLS_CLOSE = datetime.fromisoformat(roster.POLLS_CLOSE)
@@ -193,7 +194,7 @@ def call(national: dict, constituencies: dict, previous_projection: dict | None,
 
 
 def build(feed: standard.Feed | None, previous: dict, baseline: dict, registered: dict[str, dict], now: datetime, *, names: dict[str, str] | None = None,
-          state_dir: Path | None = None) -> dict:
+          state_dir: Path | None = None, official: dict | None = None) -> dict:
     """`registered` is each constituency's {registered, pollingCentres} as last read, used when there is no feed to say."""
     names = constituency_names() if names is None else names
     closed = now >= POLLS_CLOSE
@@ -225,6 +226,9 @@ def build(feed: standard.Feed | None, previous: dict, baseline: dict, registered
             row.update(status=kept["status"], updatedAt=kept.get("updatedAt"), votes=kept["votes"], total=kept["total"], publisher=kept.get("publisher"),
                        partial=kept.get("partial", False), note=kept.get("note"))
         row["id"] = key
+        final = ((official or {}).get("constituencies") or {}).get(key)
+        if final:                                   # the authority's figures are what is posted, whatever a newspaper's copy of them says
+            row.update(status="declared", votes=dict(final), total=sum(final.values()), publisher=official["authority"], partial=False, note=None)
         constituencies[key] = row
 
     measure(list(constituencies.values()), baseline)
@@ -239,11 +243,14 @@ def build(feed: standard.Feed | None, previous: dict, baseline: dict, registered
     status = "SCHEDULED" if not national["reporting"] else "FINAL" if national["declared"] == national["constituencies"] else "COUNTING"
     used = [(name, page) for name, page in (standard.PUBLISHER, alkamba.PUBLISHER) if any(r.get("publisher") == name for r in constituencies.values())]
     credit = used or publishers or [standard.PUBLISHER, alkamba.PUBLISHER]
+    source = "Constituency results as declared to the Independent Electoral Commission, read from " + " and ".join(name for name, _page in credit)
+    if official:
+        source, credit = f"{official['authority']}: {official['title']} (official final results)", [(official["authority"], official["source"])]
     return {
         "status": status,
         "electionDate": roster.ELECTION_DATE,
         "pollsClose": roster.POLLS_CLOSE,
-        "source": "Constituency results as declared to the Independent Electoral Commission, read from " + " and ".join(name for name, _page in credit),
+        "source": source,
         "sourceUrl": credit[0][1],
         "sources": SOURCES,
         "updatedAt": ((usable.last_result_at if usable else None) or previous.get("updatedAt")) if national["reporting"] else None,
@@ -318,7 +325,7 @@ def main() -> bool:
     feed = read_feed(previous)
     if feed is None and not previous:
         raise RuntimeError("no results file could be read and none is held yet")
-    data = build(feed, previous, load_json(BASELINE_PATH), {}, now)
+    data = build(feed, previous, load_json(BASELINE_PATH), {}, now, official=load_json(OFFICIAL_PATH) or None)
     if data != previous:
         atomic_write_json(OUT_PATH, data)
     nat = data["national"]
