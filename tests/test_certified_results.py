@@ -182,3 +182,21 @@ def test_the_enhanced_voting_reader_waits_for_the_states_own_official_flag():
     official["isOfficialResults"] = True
     (only,) = reader.read(DAY, SimpleNamespace(get=get))
     assert only.choices == {"Ann Able": {"Alpha County": 7}} and only.statewide == {"Ann Able": 7}
+
+
+def test_a_saved_copy_replays_what_was_read_and_a_bot_check_counts_as_a_refusal(tmp_path):
+    inner = SimpleNamespace(get=lambda url, params=None: f"{url} {params}".encode())
+    recording = certified_readers.Recording(inner)
+    first = recording.get("https://example.org/a", {"x": "1"})
+    recording.save(tmp_path / "copy.zip")
+    replay = certified_readers.Replay(tmp_path / "copy.zip")
+    assert replay.get("https://example.org/a", {"x": "1"}) == first
+    with pytest.raises(certified_readers.NotPublished):
+        replay.get("https://example.org/b")
+
+    import requests
+    challenge = requests.Response()
+    challenge.status_code, challenge._content = 202, b""
+    with pytest.raises(requests.HTTPError) as refused:
+        certified_readers.Fetcher()._check(challenge, "https://example.org/a")
+    assert refused.value.response.status_code == 403

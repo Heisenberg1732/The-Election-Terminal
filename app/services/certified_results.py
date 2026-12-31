@@ -188,7 +188,7 @@ def match(race: RaceFacts, contests: list[Contest], counties: dict[str, str]) ->
                 raise NotMatched(f"{label}: counties add to {totals[held.candidate_id]:,}, the certified total is {stated:,}")
             totals[held.candidate_id] = stated
     winners = {c.candidate_id for c in race.candidates if c.winner}
-    if winners and max(totals, key=totals.get) not in winners:
+    if winners and race.kind != "BALLOT_MEASURE" and max(totals, key=totals.get) not in winners:      # a measure can lead and still fail (55% rules)
         raise NotMatched("the certified leader is not the called winner")
     return Plan(race.race_id, contest.title, contest.source[:160], totals, table)
 

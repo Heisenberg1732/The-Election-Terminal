@@ -43,6 +43,8 @@ class Fetcher:
     def _check(self, response, url: str) -> bytes:
         if response.status_code == 404:
             raise NotPublished(url)
+        if response.status_code == 202 and not response.content:          # a bot check in place of the file: a refusal, never worked around
+            response.status_code, response.reason = 403, "answered with a bot check"
         response.raise_for_status()
         return response.content
 
@@ -56,6 +58,50 @@ class Fetcher:
 
     def text(self, url: str, params: dict | None = None) -> str:
         return self.get(url, params).decode("utf-8", errors="replace")
+
+
+class Recording(Fetcher):
+    """Keeps every answer, so a state whose site answers this computer but refuses the live server can be loaded there from the saved copy."""
+
+    def __init__(self, inner: Fetcher | None = None) -> None:
+        super().__init__()
+        self.inner, self.answers = inner or Fetcher(), {}
+
+    def get(self, url: str, params: dict | None = None) -> bytes:
+        self.answers[self._key(url, params)] = data = self.inner.get(url, params)
+        return data
+
+    def post(self, url: str, data: dict) -> bytes:
+        self.answers[self._key(url, data)] = answer = self.inner.post(url, data)
+        return answer
+
+    @staticmethod
+    def _key(url: str, params: dict | None) -> str:
+        return url if not params else url + "?" + urllib.parse.urlencode(sorted(params.items()))
+
+    def save(self, path) -> None:
+        with zipfile.ZipFile(path, "w", zipfile.ZIP_DEFLATED) as archive:
+            for i, (url, data) in enumerate(self.answers.items()):
+                archive.writestr(f"{i:05d}", data)
+                archive.writestr(f"{i:05d}.url", url)
+
+
+class Replay(Fetcher):
+    """Answers from a saved copy only; an address it does not hold is not fetched."""
+
+    def __init__(self, path) -> None:
+        super().__init__()
+        with zipfile.ZipFile(path) as archive:
+            self.answers = {archive.read(n).decode(): archive.read(n[:-4]) for n in archive.namelist() if n.endswith(".url")}
+
+    def get(self, url: str, params: dict | None = None) -> bytes:
+        key = Recording._key(url, params)
+        if key not in self.answers:
+            raise NotPublished(f"the saved copy does not hold {key}")
+        return self.answers[key]
+
+    def post(self, url: str, data: dict) -> bytes:
+        return self.get(url, data)
 
 
 def november_general(day: date) -> bool:
@@ -719,9 +765,53 @@ class EnhancedVoting(Reader):
         return "Write-in" if re.match(r"write", name, re.I) else name
 
 
+class Clarity(Reader):
+    """A state whose own results site is Clarity. The site carries no "official" mark, so nothing is read until the state is recorded as certified."""
+
+    needs_certification = True
+    BASE = "https://results.enr.clarityelections.com"
+
+    def __init__(self, state: str, source: str):
+        self.state, self.source = state, source
+
+    def covers(self, day):
+        return True
+
+    def read(self, day, fetch):
+        import json
+
+        def read_json(url):
+            return json.loads(fetch.get(url).decode("utf-8-sig"))
+
+        wanted = f"{day.month}/{day.day}/{day.year}"
+        listed = [e for e in read_json(f"{self.BASE}/{self.state}/elections.json")
+                  if str(e.get("Date", "")).split(" ")[0] == wanted and not e.get("County") and not re.search("primary", e.get("ElectionName", ""), re.I)]
+        if len(listed) != 1:
+            raise NotPublished(f"{self.source}: {len(listed)} elections listed for {day}")
+        root = f"{self.BASE}/{self.state}/{listed[0]['EID']}"
+        version = fetch.get(f"{root}/current_ver.txt").decode().strip()
+        summary = read_json(f"{root}/{version}/json/en/summary.json")
+        details = {c["K"]: c for c in read_json(f"{root}/{version}/json/details.json").get("Contests") or []}
+        out, statewide = {}, {}
+        for contest in summary:
+            title, places = contest["C"].strip(), details.get(contest.get("K"))
+            if re.search(r"state senat|state representative|state house", title, re.I) or places is None:
+                continue
+            title = title if title not in out else f"{title} #{contest['K']}"
+            names = ["Write-in" if re.match("write", n, re.I) else n.strip() for n in contest["CH"]]
+            for county, votes in zip(places["P"], places["V"]):
+                for name, count in zip(names, votes):
+                    add(out, title, name, county, int(count))
+            for name, count in zip(names, contest["V"]):
+                statewide.setdefault(title, {})[name] = int(count)
+        return done(out, self.source, root, statewide)
+
+
 READERS: dict[str, Reader] = {
     "AL": Alabama(), "CA": California(), "IL": Illinois(), "KS": Kansas(), "KY": Kentucky(), "LA": Louisiana(), "MA": Massachusetts(), "MD": Maryland(),
     "MO": Missouri(), "NC": NorthCarolina(), "NY": NewYork(), "OR": Oregon(), "WI": Wisconsin(),
+    "CO": Clarity("CO", "Colorado Secretary of State (certified results)"),
+    "IA": Clarity("IA", "Iowa Secretary of State (certified results)"),
     "GA": EnhancedVoting("https://results.sos.ga.gov/results/public/api", "Georgia", "Georgia Secretary of State (official results)"),
     "RI": EnhancedVoting("https://electionresults.ri.gov/results/public/api", "RhodeIsland", "Rhode Island Board of Elections (official results)"),
     "UT": EnhancedVoting("https://electionresults.utah.gov/results/public/api", "Utah", "Utah Lieutenant Governor's Office (official results)"),
