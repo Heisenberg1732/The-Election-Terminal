@@ -31,15 +31,18 @@ from typing import Awaitable, Callable
 from sqlalchemy.orm import Session
 
 from app.models.election import VoterRegistrationSource
+from app.services import registration_updater
 from ingestion import load_nh_voter_registration
 
 logger = logging.getLogger(__name__)
 
 # How often this loop itself wakes up to check whether ANY state is due --
-# every real cadence registered in FETCHERS today (NH: 7 days) is far
-# coarser than this; this interval only controls how promptly a just-passed
-# due date gets noticed, not how often any real network fetch happens.
-LOOP_WAKE_INTERVAL = timedelta(hours=6)
+# every real cadence (NH: 7 days; the other states daily, see
+# registration_updater) is far coarser than this; this interval only controls
+# how promptly a just-passed due date gets noticed, not how often any real
+# network fetch happens.
+# Ten minutes, so the new year's first check (registration_updater.due) runs within minutes of midnight Eastern.
+LOOP_WAKE_INTERVAL = timedelta(minutes=10)
 
 # state_fips -> async (db) -> (n_loaded, n_unmatched, as_of_date_iso | None)
 FETCHERS: dict[str, Callable[[Session], Awaitable[tuple[int, int, str | None]]]] = {
@@ -105,6 +108,12 @@ async def run_forever(session_factory) -> None:
         db = session_factory()
         try:
             await check_all_due(db)
+        except Exception:
+            logger.exception("voter registration refresh pass failed")
         finally:
             db.close()
+        try:
+            await asyncio.to_thread(registration_updater.run_pass, session_factory)     # every other state with a reader
+        except Exception:
+            logger.exception("state registration readers failed")
         await asyncio.sleep(LOOP_WAKE_INTERVAL.total_seconds())

@@ -613,6 +613,12 @@ The rules new work must keep; `tests/test_security.py` enforces most of them.
   and Google's measurement hosts through only then. EEA/UK/Swiss visitors default to consent denied (no banner exists yet). `ANALYTICS_CONTAINER_ID` replaces or (empty) disables it.
 - **Before a deploy**: `python scripts/osv_scan.py constraints.txt` reports 0 advisories; secrets go in the host's secret store, never in `fly.toml`.
 
+## The data maps refresh themselves
+(owner, 2026-12-31). `app/services/registration_updater.py` (run from the voter-registration loop) checks each state with a reader in `registration_readers.py` daily, and again from 00:00 Eastern on 1 January: DC, DE, FL, ID, KS, KY,
+LA, MD, NC, NE, NJ, OK, OR, PA, UT, VA (NH keeps its own). A report replaces what is held only if it is newer, lists exactly the counties held, keeps the party split and moves believably; each figure keeps the report's own date. Status:
+`data/registration_status.json` on the server. **A "rejected" or "failed" state there means a changed layout: fix its reader.** Sites that refuse scripts are loaded by hand, never worked around. The same job loads a newer Census 5-year survey when one
+is published. An open home page moves to the new year at midnight (`worldYearRollOver` in `world_year.js`).
+
 ## A refresh keeps the page you were on
 (owner, 2026-12-31; it used to go back to the world map). Many views have no address of their own, so `static/js/view_memory.js` (map page only, first script) keeps, per tab, the address the page was opened at and the
 clicks and selections made since, and after a refresh -- only a refresh, never a new visit or link -- makes them again. A broadcast display screen is left alone. It finds things by id, by `data-*` attributes and words, or by a map

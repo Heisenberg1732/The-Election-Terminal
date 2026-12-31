@@ -224,8 +224,8 @@
   // The last choice has finished loading and drawing: nothing being fetched for a moment (never waited on for long).
   async function settled() {
     var started = Date.now();
-    await sleep(350);
-    while (Date.now() - started < 6000 && (pending > 0 || Date.now() - quietSince < 250)) await sleep(60);
+    await sleep(150);
+    while (Date.now() - started < 6000 && (pending > 0 || Date.now() - quietSince < 120)) await sleep(40);
   }
 
   async function waitFor(spec) {

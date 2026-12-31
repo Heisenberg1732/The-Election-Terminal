@@ -75,6 +75,8 @@ def load_csv(db, csv_path: Path) -> tuple[int, list[str]]:
         rep_registered_voters = int(rep_raw) if rep_raw else None
 
         existing = db.get(CountyVoterRegistration, county.fips)
+        if existing and existing.as_of_date and existing.as_of_date > as_of_date:
+            continue          # a newer report is already held (app/services/registration_updater.py reads them as they appear)
         if existing:
             existing.registered_voters = registered_voters
             existing.dem_registered_voters = dem_registered_voters

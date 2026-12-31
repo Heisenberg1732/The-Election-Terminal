@@ -201,6 +201,17 @@ function worldYearHandlePopstate() {
   return true;
 }
 
+// A home page left open over New Year's midnight moves on to the new year by itself. Only the bare "/" world map:
+// a year chosen from the menu is in the address (?year=), and every other view stays as it is.
+function worldYearRollOver() {
+  if (!worldViewActive() || window.location.pathname !== "/" || window.location.search) return;
+  if (worldDefaultYear() > worldYear) setWorldYear(worldDefaultYear(), { push: false });
+}
+window.addEventListener("load", () => {
+  window.setInterval(worldYearRollOver, 10000);
+  document.addEventListener("visibilitychange", worldYearRollOver);   // a sleeping tab or laptop, woken in the new year
+});
+
 // A late 2026 response (a country's result refresh) may only repaint the world while 2026 is showing.
 function worldRecolor(iso3, color) {
   if (!worldElectionContextAvailable()) return;

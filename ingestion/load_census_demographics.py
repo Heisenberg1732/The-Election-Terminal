@@ -406,11 +406,23 @@ def load_all(db: Session, only_state_fips: str | None = None) -> tuple[int, int,
     return n_ethnicity, n_age, n_socioeconomic
 
 
+def use_vintage(year: int) -> None:
+    """Points the loader at another year's 5-year estimates (app/services/registration_updater.py, when a newer set is published)."""
+    global VINTAGE_YEAR, VINTAGE_LABEL, _BASE_URL, _GEOS_URL, SOURCE_URL
+    VINTAGE_YEAR, VINTAGE_LABEL = year, f"{year - 4}-{year}"
+    _BASE_URL = f"https://www2.census.gov/programs-surveys/acs/summary_file/{year}/table-based-SF"
+    _GEOS_URL = f"{_BASE_URL}/documentation/Geos{year}5YR.txt"
+    SOURCE_URL = f"{_BASE_URL}/data/5YRData/"
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--education-only", action="store_true", help="load just table B15003 (Education Maps)")
     parser.add_argument("--dc-wards", action="store_true", help="reload only the District of Columbia (its 8 wards)")
+    parser.add_argument("--vintage", type=int, help=f"the last survey year of the 5-year estimates (default {VINTAGE_YEAR})")
     args = parser.parse_args()
+    if args.vintage:
+        use_vintage(args.vintage)
     init_db()
     db = SessionLocal()
     try:
