@@ -613,6 +613,11 @@ The rules new work must keep; `tests/test_security.py` enforces most of them.
   and Google's measurement hosts through only then. EEA/UK/Swiss visitors default to consent denied (no banner exists yet). `ANALYTICS_CONTAINER_ID` replaces or (empty) disables it.
 - **Before a deploy**: `python scripts/osv_scan.py constraints.txt` reports 0 advisories; secrets go in the host's secret store, never in `fly.toml`.
 
+## A refresh keeps the page you were on
+(owner, 2026-12-31; it used to go back to the world map). Many views have no address of their own, so `static/js/view_memory.js` (map page only, first script) keeps, per tab, the address the page was opened at and the
+clicks and selections made since, and after a refresh -- only a refresh, never a new visit or link -- makes them again. A broadcast display screen is left alone. It finds things by id, by `data-*` attributes and words, or by a map
+shape's d3 datum (`properties.name` / `fips`): give a new control or shape one of these. A control that is not a change of view (drawing, zoom) goes in `IGNORED`. Do not add code that sends a reload home.
+
 ## Phones and tablets
 Usable **both upright and sideways** (owner's decision, 2026-12-01; the earlier "rotate your device" screen is gone). The viewport script in `base.html`
 lays the page out larger than the screen and the browser shrinks it.

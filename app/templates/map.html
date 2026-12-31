@@ -21,17 +21,8 @@
       });
     })();
   </script>
-  <script nonce="{{ csp_nonce(request) }}">
-    // A browser refresh always starts over on the world map, even when the
-    // address bar still holds a country, state or office from earlier
-    // navigation. Links and bookmarks (not reloads) still open where they point.
-    (function () {
-      try {
-        var nav = performance.getEntriesByType("navigation")[0];
-        if (nav && nav.type === "reload" && (location.pathname !== "/" || location.search)) location.replace("/");
-      } catch (e) {}
-    })();
-  </script>
+  <!-- A refresh keeps you on the page you were on. Before the other scripts, so it sees their first requests. -->
+  <script src="/static/js/view_memory.js?v={{ static_version('js/view_memory.js') }}"></script>
   <script src="/static/vendor/d3/d3.v7.9.0.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i"></script>
 {% endblock %}
 {% block topbar_extra %}
