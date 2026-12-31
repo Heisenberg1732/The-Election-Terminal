@@ -110,8 +110,9 @@ Detail for each is in `CLAUDE.md` and the memory notes.
 
 - NBC stays as the backstop for race calls (owner, 30 December). The removed Algeria map's leftover files were deleted the same day.
 - Owner's rule (30 December): an election authority's official final results are what is posted, and that race then has no "votes left" (see `CLAUDE.md`). Wikipedia figures are no
-  longer stored. Most U.S. November races outside the certified-reader states have no official final figures loaded yet (NBC or civicAPI figures are on screen), so they still show the count.
-  New readers go in `ingestion/certified_readers.py`; Alaska is the obvious next one (its feed already says `certified: true`; only the State House rows come from it). Other countries follow certification; their figures were not re-checked against official finals.
+  longer stored. Of 913 U.S. November races (legislatures aside), on 30 December: 283 show official figures; 374 are recorded as certified (no "votes left") but still show election-night
+  figures (NBC, civicAPI); 256 still show the count. Closing both gaps means new readers in `ingestion/certified_readers.py` (Alaska is an easy one: its feed says `certified: true`).
+  Other countries follow certification; their figures were not re-checked against official finals.
 - Serbia's presidential election (27 December): no runoff expected on the figures held (Saičić 87.13%, 8,296 of 8,307 polling stations, status still "counting" on
   30 December). Final official results and certification are still to come.
 - Runoff dates not set for several 2027 / 2028 mayoral races (list in `CLAUDE.md`).

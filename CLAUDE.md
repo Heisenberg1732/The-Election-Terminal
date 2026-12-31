@@ -478,7 +478,7 @@ standard as the US implementation:
   applies to every parliamentary election added from now on.
 - **Upcoming elections list everybody Wikipedia has as declared** (owner, 2026-12-08; replaces the confirmed-ballot rule): no official admission is needed. The headings are
   "Primary Results", "Statewide Results" / "Districtwide Results" and "Nationwide Results" -- never "Declared Candidates" or a notice, and nothing under it while nobody has declared.
-  Only a "Declared" / "Announced" / "Nominee" heading counts (never potential, filed-paperwork, interested, declined or withdrawn). `declared_candidates_updater.py` re-reads
+  Only a "Declared" / "Announced" / "Nominee" heading counts (never potential, filed-paperwork, interested, declined or withdrawn) -- or a plain "Candidates" list whose first line says it is the final ballot. `declared_candidates_updater.py` re-reads
   Wikipedia every 3 hours on the server: world presidential lists (`declared_candidates_world.WORLD`; a new presidential election needs a row there), 2027/2028 U.S. Senate,
   governor and House races in the database and the 2028 presidential lists (`declared_candidates_us.py`; `python -m app.services.declared_candidates_us` previews, `--apply` writes).
   Fetches use `declared_candidates.fetch_articles` (generic client name) and download no pictures.
