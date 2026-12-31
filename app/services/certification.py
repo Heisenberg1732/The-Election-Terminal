@@ -411,6 +411,10 @@ def report(db: Session, registry: dict | None = None, status: dict | None = None
             official, held = us_figures(db, item["state"], item["date"])
             if held:
                 row["officialFigures"] = f"{official} of {held} races"
+                if official == held:
+                    row["status"] = "official figures posted"
+                elif done:
+                    row["status"] = "certified, figures missing"
                 reader = readers.get(item["state"])
                 if official < held:
                     if reader is None or not reader.covers(item["date"]):

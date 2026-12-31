@@ -100,6 +100,9 @@ def test_the_expected_date_comes_from_the_index_and_the_report_says_what_is_over
     (row,) = [r for r in cert.report(db, REGISTRY, status, datetime(2026, 12, 9, tzinfo=timezone.utc), readers={}, loads={})
               if r["election"] == "US-CT:2026-11-03"]
     assert row["status"] == "overdue"
+    post(db, 1, "Connecticut Secretary of the State (official results)", NOW + timedelta(days=1))
+    (row,) = [r for r in cert.report(db, REGISTRY, status, NOW, readers={}, loads={}) if r["election"] == "US-CT:2026-11-03"]
+    assert row["status"] == "official figures posted" and "needs" not in row
 
 
 def test_a_state_is_confirmed_office_by_office_and_checked_daily_until_all_are(tmp_path):

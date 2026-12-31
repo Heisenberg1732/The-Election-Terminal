@@ -431,8 +431,10 @@ standard as the US implementation:
 - **Certified elections show no count progress** (owner, 2026-12-04): once an election's results are certified, its maps have no "Votes Left" shading and no progress bar / "X% Expected Vote In" /
   votes-remaining lines, hover boxes included (`static/js/certified_results.js`). Certified U.S. races lose them even where the figures held stop short of the full count (owner,
   2026-12-05); in other countries a block saying its own area is under 99.5% counted is still shown.
-  Certification is a fact, never assumed from time passed: hand-checked rows in `ingestion/certified_elections.json`, plus what `app/services/certification.py` finds -- every election is looked up
-  30 days after it and then daily until found (Global Election Index; `data/certification_status.json`; a builder that reads an official declaration calls `record_certification`).
+  Certification is a fact, never assumed from time passed: hand-checked rows in `ingestion/certified_elections.json`, plus what `app/services/certification.py` finds. **Every election has a fixed date
+  its official results are expected** (owner, 2026-12-31: every U.S. state and every country): an `expected` row in the registry, else the Global Election Index's own window (read the day after the
+  election), else 30 days after it; from that date it is checked daily until found, never given up (`data/certification_status.json`; a builder that reads an official declaration calls
+  `record_certification`). Where it stands, and what still needs a person: `/api/ops/certification` or `python -m app.services.certification` (on the server).
   A new country map names its election in `COUNTRY_ELECTIONS` (a test fails otherwise); when certified figures differ from election night's, load them.
 - **Certified totals replace election-night figures by themselves** (owner, 2026-12-12): `app/services/certified_results.py` with one reader per state
   in `ingestion/certified_readers.py`, run hourly by `certification_updater` (general elections and runoffs; U.S. Senate, House, statewide offices and

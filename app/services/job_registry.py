@@ -288,7 +288,7 @@ class JobRegistry:
             if ident == threading.get_ident():
                 continue
             depth = STALL_LOOP_STACK_DEPTH if ident == self._loop_thread else STALL_STACK_DEPTH
-            frames = [f"{f.filename.replace(chr(92), '/').rsplit('/', 2)[-2]}/{f.filename.replace(chr(92), '/').rsplit('/', 1)[-1]}:{f.lineno} {f.name}"
+            frames = [f"{'/'.join(f.filename.replace(chr(92), '/').rsplit('/', 2)[-2:])}:{f.lineno} {f.name}"      # "<string>" has no folder
                       for f in reversed(traceback.extract_stack(frame, limit=depth))]
             if ident == self._loop_thread:
                 out["event loop"] = frames

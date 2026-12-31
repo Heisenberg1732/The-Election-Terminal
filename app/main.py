@@ -272,7 +272,7 @@ async def lifespan(app: FastAPI):
     _spawn_in_turn(25, "upcoming_election_sources", run_upcoming_election_watch)
     # The Datasheet PDF linked from the FAQ page.
     _spawn_in_turn(30, "datasheet", lambda: run_datasheet_forever())
-    # Certified results: each election is looked up 30 days after it was held, then daily until its certification is found (certification.py).
+    # Certified results: each election is looked up daily from the date its official results are expected until they are found (certification.py).
     _spawn_in_turn(32, "certification", lambda: run_certification_forever(SessionLocal))
     # New governments: after a parliamentary election, looked up daily until one has formed (government_formation.py).
     _spawn_in_turn(33, "government_formation", lambda: run_government_formation_forever())
