@@ -439,10 +439,12 @@ standard as the US implementation:
 - **Certified totals replace election-night figures by themselves** (owner, 2026-12-12): `app/services/certified_results.py` with one reader per state
   in `ingestion/certified_readers.py`, run hourly by `certification_updater` (general elections and runoffs; U.S. Senate, House, statewide offices and
   measures). A contest is matched by surnames and figures and left alone when in doubt; certified rows (`reporting_basis = "certified"`) are never
-  overwritten by a feed. Status and what still waits: `data/certified_results_status.json`, `/api/ops/certified-results`. On the server AL, CA, KS, KY,
-  LA, MA, MD, NC and OR read by themselves; IL, MO and NY refuse the server; WI needs its downloaded ward report (`python -m ingestion.certified_results
-  --state WI --file ... --apply`, **run it on the server**); AZ, ME, MI, NH, NV, OH, TN, TX refuse scripts and the others have no reader yet -- never
-  work around a refusal.
+  overwritten by a feed. A state is read daily until every race there holds the official figures (never given up). Status and what still waits:
+  `data/certified_results_status.json`, `/api/ops/certified-results`. On the server AL, CA, GA, KS, KY, LA, MA, MD, MN, NC, OR, RI, UT, VA and WA read by
+  themselves (GA, RI, UT, VA, WA are Enhanced Voting, whose election says `isOfficialResults`); IL, MO, NY, CO and IA refuse the server (the last two answer
+  it with a bot check): where the site answers this computer, `--save FILE` here and `--from FILE --apply` on the server; WI needs its downloaded ward report
+  (`python -m ingestion.certified_results --state WI --file ... --apply`, **run it on the server**); AZ, ME, MI, NH, NV, OH, TN, TX refuse scripts and
+  the others have no reader yet -- never work around a refusal.
 - **Local result cards use the U.S. county layout for every election**: portrait
   and full name/party, votes and share on the next line, the existing map-color
   vote bar, then source reporting/remaining-vote information. The shared

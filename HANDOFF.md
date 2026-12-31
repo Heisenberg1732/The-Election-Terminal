@@ -110,11 +110,15 @@ Detail for each is in `CLAUDE.md` and the memory notes.
 
 - NBC stays as the backstop for race calls (owner, 30 December). The removed Algeria map's leftover files were deleted the same day.
 - Owner's rule (30 December): an election authority's official final results are what is posted, and that race then has no "votes left" (see `CLAUDE.md`). Wikipedia figures are no
-  longer stored. Of 913 U.S. November races (legislatures aside), on 30 December: 283 show official figures; 374 are recorded as certified (no "votes left"), of which 303 still show
-  media or Wikipedia figures, 41 a state or county source's and 30 none; 256 still show the count. Closing both gaps means new readers in `ingestion/certified_readers.py`
-  (Alaska's feed already says `certified: true`, but its U.S. House race is ranked-choice: a reader must not displace the round-by-round figures).
-  Other countries follow certification. Victoria and The Gambia are now recorded (The Gambia's figures are the commission's own, `ingestion/gambia_iec_official.json`);
-  Spain (29 November) had no official finals found. Earlier countries' figures were not re-checked against official finals.
+  longer stored. **31 December: 444 of 897 November races (legislatures aside) show official figures** (AL, CO, GA, IL, LA, MA, NC, NY, OR, RI, UT, VA, WA fully; AK, CA, KS, KY, MD, MN,
+  MO, WI mostly). Still none: AR AZ CT DC DE FL GU HI IA ID IN ME MI MP MS MT ND NE NH NJ NM NV OH OK PA SC SD TN TX VI VT WV WY -- **the next job is a reader in
+  `ingestion/certified_readers.py` for each** (FL's download page answered 500; IA's is written but waits for certification and its site sends the server a bot check;
+  AZ ME MI NH NV OH TN TX refuse scripts). The list on the server: `python -m app.services.certification`.
+- Official results are checked automatically (owner, 31 December): each election, U.S. state or country, has an expected date and is looked up daily from it until found
+  (`/api/ops/certification`). Countries' figures are not loaded by the check: compare them when one is newly certified.
+- The data maps refresh themselves (`app/services/registration_updater.py`; 16 states updated to November/December reports on 31 December). No reader: AZ CO GA IA ME MT NY OH SC TN
+  WI WY refuse scripts, the others are not written; the 2025 Census survey was not yet out. The 2027 U.S. map has no data-map menu (they open under the 2026 Year).
+- A browser refresh keeps the page (`static/js/view_memory.js`); zoom and pan are not restored.
 - Serbia's presidential election (27 December): no runoff expected on the figures held (Saičić 87.13%, 8,296 of 8,307 polling stations, status still "counting" on
   30 December). Final official results and certification are still to come.
 - Runoff dates not set for several 2027 / 2028 mayoral races (list in `CLAUDE.md`).
