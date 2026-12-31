@@ -129,7 +129,7 @@ SOURCES: tuple[Source, ...] = (
     _source("Yonhap News Agency", "https://en.yna.co.kr/RSS/news.xml", "local", "South Korea", hosts=("en.yna.co.kr",)),
     _source("The Korea Herald", "https://www.koreaherald.com/rss/newsAll", "local", "South Korea", hosts=("www.koreaherald.com", "koreaherald.com")),
     _source("Radio Tamazuj", "https://www.radiotamazuj.org/en/feed", "local", "South Sudan"),
-    _source("Punch", "https://punchng.com/feed/", "local", "Nigeria", hosts=("punchng.com",)),
+    _source("Punch", "https://rss.punchng.com/v1/category/latest_news", "local", "Nigeria", hosts=("punchng.com",)),
     _the_local("es", "Spain"),
     _the_local("se", "Sweden"),
     _the_local("ch", "Switzerland"),
