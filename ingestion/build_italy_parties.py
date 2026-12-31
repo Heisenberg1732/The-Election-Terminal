@@ -38,12 +38,20 @@ def slug(text: str) -> str:
 
 
 def _api(params: dict) -> dict:
+    """The API's answer. Raises when there is none: an empty answer let a builder write grey colours, bare names and placeholders over a good file
+    (Switzerland, December 2026), and a builder that raises leaves its file as it was."""
+    problem = ""
     for attempt in range(5):
         r = requests.get(API, params={**params, "format": "json"}, headers=HEADERS, timeout=60)
         if r.status_code == 200:
-            return r.json()
+            data = r.json()
+            if "error" not in data:                    # MediaWiki reports some refusals (rate limit, lag) inside a 200
+                return data
+            problem = str(data["error"].get("code") or "error")
+        else:
+            problem = f"HTTP {r.status_code}"
         time.sleep(10 * (attempt + 1))  # Wikimedia rate limits (429): back off generously
-    return {}
+    raise RuntimeError(f"Wikipedia did not answer ({problem})")
 
 
 def party_colors(titles: list[str]) -> dict[str, str]:
@@ -55,6 +63,8 @@ def party_colors(titles: list[str]) -> dict[str, str]:
         idx, _, value = line.partition("|")
         if idx.isdigit() and int(idx) < len(titles) and re.fullmatch(r"#[0-9A-Fa-f]{6}", value.strip()):
             result[titles[int(idx)]] = value.strip()
+    if len(titles) > 1 and not result:                 # not one of several parties has a colour: the lookup failed, not the parties
+        raise RuntimeError("no party colour was returned")
     return result
 
 

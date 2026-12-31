@@ -345,9 +345,9 @@
       rows.forEach(row => clearOutcome(row, false, false, true));
       const called = rows.some(row => [...row.querySelectorAll(".badge-winner")].some(el => /LARGEST|PROJECTED/i.test(el.textContent)));
       const votes = rows.some(row => row.querySelector("[data-lrm-votes]") || /\d.*%/.test(row.textContent));
-      // No "Projected" / "Projection pending" label (owner's request): the state is still recorded on the panel, and only "Awaiting results" is written.
+      // No "Projected", "Projection pending" or "Awaiting results" label (owner's requests): the state is recorded on the panel and nothing is written.
       if (called && !info.upcoming) setStatus(panel, "", "PROJECTED");
-      else if (info.upcoming || !votes) setStatus(panel, info.country === "nigeria" ? "" : "Awaiting results", "UPCOMING");      // no waiting text on Nigeria (owner, 2026-12-08)
+      else if (info.upcoming || !votes) setStatus(panel, "", "UPCOMING");
       else setStatus(panel, "", "PENDING");
       return;
     }

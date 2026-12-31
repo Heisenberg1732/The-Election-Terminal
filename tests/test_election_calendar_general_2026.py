@@ -78,7 +78,7 @@ def _poll_closes_for(state_abbr: str) -> list[PollClose]:
         ("KY", "18:00", "19:00", True),    # east closes 6pm ET, west 6pm CT = 7pm ET; reports progressively
         ("FL", "19:00", "20:00", True),    # owner decision 2026-11-03: networks report at the majority-zone (7pm ET) close, though the Division of Elections holds statewide returns to 8pm ET
         ("ND", "20:00", "21:00", True),    # 7pm CT / 7pm MT, statutory default (NDCC 16.1-01-03); owner decision 2026-11-03: taken from the first close
-        ("AK", "00:00", "01:00", False),   # next-day ET: Alaska 8pm AKST, Aleutians 8pm HAST
+        ("AK", "00:00", "01:00", True),    # next-day ET: Alaska 8pm AKST, Aleutians 8pm HAST; first votes on 3 Nov 2026 arrived at 00:42 ET, before the Aleutians closed
         ("TN", "20:00", "20:00", False),   # two clocks, one real instant
     ],
 )
