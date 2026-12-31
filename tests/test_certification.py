@@ -5,12 +5,14 @@ import re
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
+import pytest
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 
 from app.db import Base
-from app.models.election import ElectionType, Office, OfficeType, Race, State
+from app.models.election import Candidate, ElectionType, Office, OfficeType, Race, ResultSnapshot, State
 from app.services import certification as cert
+from ingestion import apply_wikipedia_figures
 
 ROOT = Path(__file__).resolve().parents[1]
 JS = ROOT / "app" / "static" / "js"
@@ -134,3 +136,46 @@ def test_certified_united_states_views_show_no_count_progress():
     assert "if (unitedStates || !incomplete(elements))" in script            # every block goes in the U.S.; elsewhere a partial one stays
     assert 'sleg.chamber === "upper" ? "STATE_LEG_UPPER" : "STATE_LEG_LOWER"' in script
 
+def post(db, race_id, source, when, votes=100):
+    """One candidate's certified statewide figure, as stored from `source`."""
+    if db.get(Candidate, race_id) is None:
+        db.add(Candidate(id=race_id, race_id=race_id, name=f"Candidate {race_id}", party="DEM", incumbent=False))
+    db.add(ResultSnapshot(race_id=race_id, county_fips=None, candidate_id=race_id, votes=votes, vote_pct=1.0, pct_reporting=1.0, timestamp=when, is_final=True,
+                          reporting_basis="certified", source_provider=source))
+    db.commit()
+
+
+def test_official_figures_on_screen_make_a_race_final_before_any_certification_is_recorded():
+    db = session()
+    post(db, 1, "Connecticut Secretary of the State (official results)", NOW)
+    view = cert.state_view(db, "09", REGISTRY, {"certified": {}})
+    assert view["raceIds"] == [1, 3] and view["offices"] == ["HOUSE"]           # the Governor's race has no official figures: still counting
+    assert cert.national_offices(db, REGISTRY, {"certified": {}}) == ["HOUSE"]
+
+
+def test_a_wikipedia_figure_is_never_official_and_a_newer_one_on_screen_reopens_the_race():
+    db = session()
+    post(db, 2, "Wikipedia result box (no source cited)", NOW)
+    assert cert.official_races(db, [1, 2]) == set() and not cert.has_official_figures(db, 2)
+    post(db, 1, "Connecticut Secretary of the State (official results)", NOW)
+    post(db, 1, "Wikipedia result box (cites example.org)", NOW + timedelta(days=1), votes=110)
+    assert cert.official_races(db, [1, 2]) == set() and cert.has_official_figures(db, 1)
+    post(db, 1, "Connecticut Secretary of the State (official results)", NOW + timedelta(days=2))
+    assert cert.official_races(db, [1, 2]) == {1}
+
+
+def test_an_office_is_final_only_when_every_one_of_its_races_is():
+    db = session()
+    db.add(Office(id=4, type=OfficeType.HOUSE, state_fips="09", district="02"))
+    db.add(Race(id=4, office_id=4, election_type=ElectionType.GENERAL, election_date=date(2026, 11, 3)))
+    db.commit()
+    post(db, 1, "Connecticut Secretary of the State (official results)", NOW)
+    view = cert.state_view(db, "09", REGISTRY, {"certified": {}})
+    assert 1 in view["raceIds"] and view["offices"] == []
+    post(db, 4, "Connecticut Secretary of the State (official results)", NOW)
+    assert cert.state_view(db, "09", REGISTRY, {"certified": {}})["offices"] == ["HOUSE"]
+
+
+def test_wikipedia_figures_are_no_longer_stored():
+    with pytest.raises(SystemExit):
+        apply_wikipedia_figures.main(["--apply"])

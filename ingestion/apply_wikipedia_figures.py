@@ -1,4 +1,6 @@
-"""Store the statewide figures of races whose stored votes are election-night counts that Wikipedia's result box (now final) shows higher.
+"""RETIRED for storing (owner, 2026-12-30: only an election authority's figures are posted as final): a dry run still lists the differences.
+
+Store the statewide figures of races whose stored votes are election-night counts that Wikipedia's result box (now final) shows higher.
 
 python -m ingestion.apply_wikipedia_figures [--apply] [--state CO ...] [--office SENATE GOVERNOR HOUSE]
 
@@ -43,8 +45,11 @@ def main(argv=None):
     parser.add_argument("--state", nargs="+")
     parser.add_argument("--office", nargs="+")
     args = parser.parse_args(argv)
+    if args.apply:
+        parser.error("nothing is stored from Wikipedia any more: the final results posted are an election authority's own (owner, 2026-12-30). "
+                     "Run without --apply to list the differences, then load the official figures (ingestion.certified_results).")
     from app.db import SessionLocal
-    from app.services import race_calling_service
+    from app.services import certification, race_calling_service
     data = json.loads((OUT / f"differences{args.tag}.json").read_text(encoding="utf-8"))
     only_missing = lambda r: args.add_candidates and r["missing"] and r["box_ok"] == "a candidate in the box is not in the app"
     todo = [r for r in data["differences"] if (r["safe"] or only_missing(r)) and r["kind"] == "figures differ" and r["our_total"] < r["wiki_total"]
@@ -54,6 +59,9 @@ def main(argv=None):
     with SessionLocal() as db:
         for r in todo:
             race = db.get(Race, r["race_id"])
+            if certification.has_official_figures(db, race.id):
+                print("skipped (official figures held):", r["state"], r["office"], r["district"], r["type"], r["party"])
+                continue
             held = race_calling_service.statewide_latest_snapshots(db, race.id)
             if sum(s.votes or 0 for s in held) != r["our_total"]:
                 print("skipped (changed since the audit):", r["state"], r["office"], r["district"], r["type"], r["party"])

@@ -237,13 +237,14 @@ def apply_plan(db: Session, race: Race, plan: Plan, now: datetime) -> int:
     """Stores the certified totals (only the figures not already stored), calls the race where they settle it, and commits. Returns rows added."""
     from app.services.race_calling_service import statewide_latest_snapshots
     previous = {r.candidate_id: r for r in statewide_latest_snapshots(db, race.id)}
-    held = {(r.county_fips, r.candidate_id): r.votes for r in db.query(ResultSnapshot).filter(
+    from app.services.certification import is_official_source
+    held = {(r.county_fips, r.candidate_id): (r.votes, is_official_source(r.source_provider)) for r in db.query(ResultSnapshot).filter(
         ResultSnapshot.race_id == race.id, ResultSnapshot.reporting_basis == CERTIFIED_BASIS).order_by(ResultSnapshot.id)}
     new = []
     for fips, votes in [(None, plan.totals), *plan.counties.items()]:
         total = sum(votes.values())
         for cid, count in votes.items():
-            if held.get((fips, cid)) == count:
+            if held.get((fips, cid)) == (count, True):          # an equal figure from anywhere unofficial is still replaced by the authority's row
                 continue
             old = previous.get(cid) if fips is None else None
             new.append(ResultSnapshot(race_id=race.id, county_fips=fips, candidate_id=cid, votes=count, vote_pct=(count / total if total else 0.0),

@@ -1,4 +1,4 @@
-// An election with CERTIFIED results has no count left to show: its maps lose the "Votes Left" shading and the count-progress blocks (the green bar, "X% Expected Vote In",
+// An election with CERTIFIED results, or whose posted U.S. figures are the authority's official final ones, has no count left to show: its maps lose the "Votes Left" shading and the count-progress blocks (the green bar, "X% Expected Vote In",
 // "N Votes Left", and the same lines in hover boxes). Which elections are certified comes from the server (/api/certification, app/services/certification.py).
 // U.S. certified races lose every such block, even where the figures held here stop short of the full count (owner, 2026-12-05). In other countries a block saying its own
 // area is NOT fully counted is left on screen, so figures held only in part do not look complete.
@@ -70,9 +70,9 @@
   };
 
   let countries = new Set();
-  let usNational = new Set();
+  const usNational = new Map();                // election year -> offices final nationwide (null while being read)
   let switchedAt = 0;
-  const usStates = new Map();                  // fips -> {raceIds, offices, primaries} (null while being read)
+  const usStates = new Map();                  // "year:fips" -> {raceIds, offices, primaries} (null while being read)
 
   function countryKey() {
     if (!activeCountryMap || classed("national-shell-mode")) return null;
@@ -87,21 +87,26 @@
     return own ? own() : null;
   }
 
+  const usYear = () => (typeof usElectionYear === "undefined" ? 2026 : usElectionYear);      // every /api/ request then carries that year
+
   function usState(fips) {
-    if (!usStates.has(fips)) {
-      usStates.set(fips, null);
+    const key = `${usYear()}:${fips}`;
+    if (!usStates.has(key)) {
+      usStates.set(key, null);
       read(`/api/certification/states/${encodeURIComponent(fips)}`).then((data) => {
-        if (!data) { usStates.delete(fips); return; }
-        usStates.set(fips, { raceIds: new Set(data.raceIds), offices: new Set(data.offices), primaries: data.primaries });
+        if (!data) { usStates.delete(key); return; }
+        usStates.set(key, { raceIds: new Set(data.raceIds), offices: new Set(data.offices), primaries: data.primaries });
         apply();
       });
     }
-    return usStates.get(fips);
+    return usStates.get(key);
   }
 
   function usViewCertified() {
-    if (typeof usElectionYear !== "undefined" && usElectionYear !== 2026) return false;
-    if (mode === "national") return usNational.has(currentNationalOfficeType);
+    if (mode === "national") {
+      if (!usNational.has(usYear())) refresh();
+      return !!usNational.get(usYear())?.has(currentNationalOfficeType);
+    }
     if (!currentStateFips) return false;
     const state = usState(String(currentStateFips));
     if (!state) return false;
@@ -187,10 +192,13 @@
   }
 
   function refresh() {
+    const year = usYear();
+    if (!usNational.has(year)) usNational.set(year, null);
     return read("/api/certification").then((data) => {
       if (!data) return;
       countries = new Set(data.countries);
-      usNational = new Set(data.usNational);
+      usNational.clear();
+      usNational.set(year, new Set(data.usNational));
       usStates.clear();
       apply();
     });

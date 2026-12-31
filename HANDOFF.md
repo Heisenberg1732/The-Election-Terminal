@@ -108,9 +108,10 @@ Detail for each is in `CLAUDE.md` and the memory notes.
 
 ## 7. Open items
 
-- The server still holds `app/static/data/algeria_election_results.json` from the removed Algeria map (nothing shows it; the share check names it as the one file not
-  totalling 100). Delete it only if the owner agrees.
-- A Wikipedia-box pass can overwrite an official certified total (as with McGovern). Before another such pass, make it leave rows from an official source alone.
+- NBC stays as the backstop for race calls (owner, 30 December). The removed Algeria map's leftover files were deleted the same day.
+- Owner's rule (30 December): an election authority's official final results are what is posted, and that race then has no "votes left" (see `CLAUDE.md`). Wikipedia figures are no
+  longer stored. About 620 U.S. November races (legislatures aside) have no official final figures loaded yet, so they still show the count: their states have no reader, refuse scripts
+  or have not published. New readers go in `ingestion/certified_readers.py`. Other countries follow certification; their figures were not re-checked against official finals.
 - Serbia's presidential election (27 December): no runoff expected on the figures held (Saičić 87.13%, 8,296 of 8,307 polling stations, status still "counting" on
   30 December). Final official results and certification are still to come.
 - Runoff dates not set for several 2027 / 2028 mayoral races (list in `CLAUDE.md`).

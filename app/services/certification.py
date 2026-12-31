@@ -1,5 +1,8 @@
 """Which elections have CERTIFIED results, and the check that finds out.
 
+The final results posted are an election authority's own (owner, 2026-12-30). A U.S. race whose figures on screen are those official final ones is final
+here at once (`official_races`), whether or not a certification has been recorded yet.
+
 A certified election has no count left to show, so the maps drop the "Votes Left" shading and the count-progress blocks for it
 (static/js/certified_results.js, which still keeps any block saying an area is not fully counted).
 
@@ -27,8 +30,8 @@ import requests
 from sqlalchemy import select, update
 from sqlalchemy.orm import Session
 
-from app.db import DATA_DIR
-from app.models.election import Office, Race, State
+from app.db import DATA_DIR, DEFAULT_ELECTION_YEAR
+from app.models.election import Office, Race, ResultSnapshot, State
 from app.services import election_calendar_service
 from ingestion.atomic_write import atomic_write_json
 
@@ -124,24 +127,67 @@ def _us_races(db: Session, *conditions):
     return db.execute(query.where(*conditions)).all()
 
 
+def is_official_source(source: str | None) -> bool:
+    """Certified figures come from election authorities, except those once copied from a Wikipedia result box (ingestion/apply_wikipedia_figures.py)."""
+    return bool(source) and not source.startswith("Wikipedia")
+
+
+def _certified_rows(db: Session, race_ids, *columns):
+    return db.execute(select(ResultSnapshot.race_id, *columns).where(
+        ResultSnapshot.race_id.in_(list(race_ids)), ResultSnapshot.county_fips.is_(None), ResultSnapshot.reporting_basis == "certified")
+        .order_by(ResultSnapshot.timestamp, ResultSnapshot.id))
+
+
+def official_races(db: Session, race_ids) -> set[int]:
+    """The races whose posted statewide or districtwide figures are an election authority's final ones: every candidate's newest certified row is official."""
+    newest = {(race_id, candidate): is_official_source(source)
+              for race_id, candidate, source in _certified_rows(db, race_ids, ResultSnapshot.candidate_id, ResultSnapshot.source_provider)}
+    return {race_id for race_id, _ in newest} - {race_id for (race_id, _), official in newest.items() if not official}
+
+
+def has_official_figures(db: Session, race_id: int) -> bool:
+    """True once any official final figure is stored for the race: nothing unofficial may be written over it."""
+    return any(is_official_source(source) for _, source in _certified_rows(db, [race_id], ResultSnapshot.source_provider))
+
+
+def _retired_measures() -> set[int]:
+    """Ballot measures once listed twice and since retired: they never get figures, so they do not hold their office open."""
+    from app.services.ballot_measure_calls import registry
+    reviewed = registry()
+    return {int(race_id) for race_id in {*reviewed.get("aliases", {}), *reviewed.get("excluded", {})}}
+
+
+def _final_races(db: Session, rows, registry: dict, certified: dict) -> set[int]:
+    official = official_races(db, [race_id for race_id, *_ in rows])
+    return {race_id for race_id, state, day, office, _ in rows if race_id in official or us_covers(registry, certified, state, day, office.value)}
+
+
+def _offices_all_final(rows, final: set[int], year: int) -> list[str]:
+    """The offices of that November's general in which every race is final."""
+    by_office: dict[str, bool] = {}
+    retired = _retired_measures()
+    for race_id, _, day, office, kind in rows:
+        if kind.value == "GENERAL" and (day.year, day.month) == (year, 11) and race_id not in retired:
+            by_office[office.value] = by_office.get(office.value, True) and race_id in final
+    return sorted(office for office, done in by_office.items() if done)
+
+
 def state_view(db: Session, fips: str, registry: dict, status: dict) -> dict:
-    """What the U.S. map needs for one state: its certified races, the offices certified for the general, and whether its primaries are."""
+    """What the U.S. map needs for one state: its final races, the offices final for the general, and whether its primaries are."""
     certified = us_certifications(registry, status)
     rows = _us_races(db, State.fips == fips)
-    ids = sorted(race_id for race_id, state, day, office, _ in rows if us_covers(registry, certified, state, day, office.value))
-    general = {office.value for _, state, day, office, kind in rows if kind.value == "GENERAL" and day.isoformat() == "2026-11-03" and us_covers(registry, certified, state, day, office.value)}
-    primaries = [(state, day, office.value) for _, state, day, office, kind in rows if kind.value == "PRIMARY" and day.year == 2026]
-    return {"raceIds": ids, "offices": sorted(general), "primaries": bool(primaries) and all(us_covers(registry, certified, s, d, o) for s, d, o in primaries)}
+    final = _final_races(db, rows, registry, certified)
+    year = db.info.get("election_year", DEFAULT_ELECTION_YEAR)
+    primaries = [(state, day, office.value) for _, state, day, office, kind in rows if kind.value == "PRIMARY" and day.year == year]
+    return {"raceIds": sorted(final), "offices": _offices_all_final(rows, final, year),
+            "primaries": bool(primaries) and all(us_covers(registry, certified, s, d, o) for s, d, o in primaries)}
 
 
 def national_offices(db: Session, registry: dict, status: dict) -> list[str]:
-    """The offices whose 3 November 2026 general is certified in every state that holds it."""
-    certified = us_certifications(registry, status)
-    by_office: dict[str, bool] = {}
-    for _, state, day, office, kind in _us_races(db, Race.election_date == date(2026, 11, 3)):
-        if kind.value == "GENERAL":
-            by_office[office.value] = by_office.get(office.value, True) and us_covers(registry, certified, state, day, office.value)
-    return sorted(office for office, done in by_office.items() if done)
+    """The offices whose November general is final in every state that holds it."""
+    year = db.info.get("election_year", DEFAULT_ELECTION_YEAR)
+    rows = _us_races(db, Race.election_date >= date(year, 11, 1), Race.election_date <= date(year, 11, 30), Race.election_type == "GENERAL")
+    return _offices_all_final(rows, _final_races(db, rows, registry, us_certifications(registry, status)), year)
 
 
 def watch_list(db: Session, registry: dict) -> list[dict]:

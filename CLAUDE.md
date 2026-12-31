@@ -424,6 +424,10 @@ standard as the US implementation:
   `python -m ingestion.build_early_vote_reference`), moves toward what the precincts show once 20% are in, and the district, parish maps, hover boxes, cards and ticker all use that one
   figure. Display only: calls keep their own arithmetic. **Never size a runoff's early vote from statewide early voting** (it put both races at 48% in when about 29-37% was). A new state
   that posts early votes first gets a row in the reference file; before a later election, its statewide early-vote count can be entered under `earlyVotesBeforeElection` to show the bar before polls close.
+- **An election authority's official final results are the final results** (owner, 2026-12-30): they are what is posted, and once a U.S. race shows them it has no "Votes Left" or count progress,
+  whether or not a certification has been recorded (`certification.official_races`: every candidate's newest certified statewide row is from an authority). An office's map is final only when
+  every one of its races in the state (nationally: everywhere) is. A figure copied from Wikipedia is never official and **is no longer stored** (`ingestion/apply_wikipedia_figures.py` is dry-run
+  only). Other countries still follow the certification rule below.
 - **Certified elections show no count progress** (owner, 2026-12-04): once an election's results are certified, its maps have no "Votes Left" shading and no progress bar / "X% Expected Vote In" /
   votes-remaining lines, hover boxes included (`static/js/certified_results.js`). Certified U.S. races lose them even where the figures held stop short of the full count (owner,
   2026-12-05); in other countries a block saying its own area is under 99.5% counted is still shown.
@@ -510,8 +514,8 @@ standard as the US implementation:
 - **Every U.S. election date needs a call source** (owner, 2026-12-12: NBC had called Louisiana's runoffs and we had not; the owner wants calls of our own, earlier if we can). Three routes, whichever
   comes first: **our model** (`app/services/us_call_model.py` + `model_call_service.py`, every 20 s, basis `MODEL_PROJECTION`: U.S. Senate, House and Governor general elections and runoffs, on election
   day and the two days after; county by county through `vote_projection`; 99.5% win probability, at least 35% counted, the same pick held 5 minutes, a sudden jump or drop in the count restarts it;
-  only where the feed gives counting progress or the early-vote estimate), **NBC** (the Nov 3 feed; U.S. House runoffs read their own page, `runoff_network_call.py`; kept as a backstop until the owner says
-  otherwise) and **arithmetic** (`race_calling_service`). Replayed on 504 races of 3 Nov 2026 (`python -m ingestion.backtest_us_calls`): 495 called, 0 wrong, median 34 minutes after NBC, earlier in
+  only where the feed gives counting progress or the early-vote estimate), **NBC** (the Nov 3 feed; U.S. House runoffs read their own page, `runoff_network_call.py`; stays as a backstop: the owner's decision,
+  30 December 2026) and **arithmetic** (`race_calling_service`). Replayed on 504 races of 3 Nov 2026 (`python -m ingestion.backtest_us_calls`): 495 called, 0 wrong, median 34 minutes after NBC, earlier in
   109 -- the parameters were chosen on that same data, so it is not an independent test. On 12 December it would have called LA-05 at 10:05 and LA-06 at 10:12 p.m. ET against NBC's 9:59.
   Before a new election night check every race has a route besides arithmetic (none yet for legislative races, feeds with precinct counts only, or contests a state's provider does not cover --
   `LouisianaResultsProvider` reads House races and Senate specials only, not the 2027 governor or statewide ballots). Where early votes post before precincts, the old display-only county model is off.
