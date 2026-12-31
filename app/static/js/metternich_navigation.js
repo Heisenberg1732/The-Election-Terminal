@@ -119,7 +119,7 @@
     else if (fips && kind === "HOUSE") await enterHouseView(fips, feature.properties.name);
     else if (fips) await enterStateView(fips, feature.properties.name, kind);
     else renderNational();
-    window.history.pushState({}, "", url.pathname + url.search);
+    window.history.pushState({}, "", year > 2026 && !fips && US_DATA_MAPS.includes(kind) ? usCyclePath(year, kind) : url.pathname + url.search);
     return true;
   }
   function click(selector) {

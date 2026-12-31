@@ -304,7 +304,7 @@ def resolve(text: str, db: Session, *, year=2026, state_fips=None, office_type=N
     elif contains(q, "margin map"):
         kind, label = "MARGIN_MAP", "margin maps"
     elif re.search(r"\bswing maps?\b", q):
-        kind, label = "SWING_MAP", "swing maps"
+        kind, label = "SWING_MAP", "2026 swing map"
     elif re.search(r"\b(demographic|ethnicity|education|age map)", q):
         kind, label = "DEMOGRAPHIC_MAP", "demographic maps"
     else:
@@ -316,7 +316,11 @@ def resolve(text: str, db: Session, *, year=2026, state_fips=None, office_type=N
         state = db.get(State, state_fips)
     if kind == "SWING_MAP":
         if found_year and year != 2026:
-            return reply("Swing Maps compare 2024 President with 2026 general-election results. Please choose 2026.")
+            return reply("The 2026 Swing Map compares 2024 President with 2026 general-election results. Please choose 2026.")
+        year = 2026
+    if kind == "EARLY_VOTE":
+        if found_year and year != 2026:
+            return reply("The Early Voting Map is for the 2026 general election. Please choose 2026.")
         year = 2026
     if kind in ("EARLY_VOTE", "VOTER_REGISTRATION", "MARGIN_MAP", "DEMOGRAPHIC_MAP", "SWING_MAP"):
         params = dict(office=kind, year=year)

@@ -1,4 +1,4 @@
-"""The U.S. map's menus (owner, 2026-12-24): Local Elections under State Legislative Elections, and the early voting map in Data Maps & Tools as "2026 Early Voting Map" (2026 only). Local Elections is also on the 2027 map,
+"""The U.S. map's menus (owner, 2026-12-24): Local Elections under State Legislative Elections, and the early voting map in Data Maps & Tools as "2026 Early Voting Map" (2026 only, as the 2026 Swing Map; the other data maps are on 2027 and 2028 too). Local Elections is also on the 2027 map,
 for the cities that vote that year, and on the 2028 map likewise."""
 import re
 from pathlib import Path
@@ -22,13 +22,22 @@ def test_early_voting_map_is_in_data_maps_and_names_its_year():
     assert 'data-office="EARLY_VOTE">2026 Early Voting Map</a>' in _menu("nav-dropdown-dataviz")
 
 
+def test_data_maps_that_keep_going_come_first_then_the_two_2026_maps():
+    menu = _menu("nav-dropdown-dataviz")
+    assert re.findall(r'data-office="([A-Z_]+)">([^<]+)</a>', menu) == [
+        ("MARGIN_MAP", "Margin Maps"), ("VOTER_REGISTRATION", "Voter Registration Map"), ("DEMOGRAPHIC_MAP", "Demographic Maps"),
+        ("EARLY_VOTE", "2026 Early Voting Map"), ("SWING_MAP", "2026 Swing Map")]
+
+
 def test_later_years_maps():
     css = (APP / "static" / "css" / "style.css").read_text(encoding="utf-8")
-    hidden = {year: next(line for line in css.splitlines() if line.startswith(f"body.us-{year}-mode #national-office-toggle [data-office]")) for year in (2027, 2028)}
+    kept = {year: next(line for line in css.splitlines() if line.startswith(f"body.us-{year}-mode #national-office-toggle [data-office]")) for year in (2027, 2028)}
     for year in (2027, 2028):
-        assert f"body.us-{year}-mode #nav-dropdown-dataviz" in css                                            # the early voting map goes with its menu
-    assert "LOCAL_ELECTIONS" in hidden[2027]                                                                 # among that year's kept links
-    assert "LOCAL_ELECTIONS" in hidden[2028]
+        assert "LOCAL_ELECTIONS" in kept[year]                                                                # among that year's kept links
+        for office in ("MARGIN_MAP", "VOTER_REGISTRATION", "DEMOGRAPHIC_MAP"):                               # the maps that are not tied to a year
+            assert f':not([data-office="{office}"])' in kept[year]
+        assert "EARLY_VOTE" not in kept[year] and "SWING_MAP" not in kept[year]                               # the 2026 maps stay on 2026
+        assert f"body.us-{year}-mode #nav-dropdown-dataviz" not in css
 
 
 def test_dc_mayor_is_on_the_local_elections_map_not_the_governor_map():

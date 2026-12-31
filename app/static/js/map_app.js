@@ -26,7 +26,9 @@ let usElectionYear = 2026;
     }
     if (usElectionYear > 2026) {
       const url = typeof input === "string" ? input : (input && input.url) || "";
-      if (url.startsWith("/api/") || url.startsWith(`${window.location.origin}/api/`)) {
+      // The Margin Map is on every year's map, but its two scenarios are stored as 2026 races: its own requests for them stay on 2026.
+      const marginRequest = currentNationalOfficeType === "MARGIN_MAP" && /\/api\/state\/\w+\/(margin-scenarios|race\/|counties\.geojson\?(.*&)?race_id=)/.test(url);
+      if (!marginRequest && (url.startsWith("/api/") || url.startsWith(`${window.location.origin}/api/`))) {
         const headers = new Headers((init && init.headers) || (typeof input !== "string" && input && input.headers) || {});
         headers.set("X-Election-Year", String(usElectionYear));
         init = { ...(init || {}), headers };
@@ -2882,7 +2884,7 @@ function officeTypeLabel(officeType = currentNationalOfficeType) {
   if (officeType === "OTHER_STATEWIDE") return "Other Statewide Offices";
   if (officeType === "BALLOT_MEASURE") return "Ballot Measure";
   if (officeType === "MARGIN_MAP") return "Margin Map";
-  if (officeType === "SWING_MAP") return "Swing Maps";
+  if (officeType === "SWING_MAP") return "2026 Swing Map";
   if (officeType === "VOTER_REGISTRATION") return "Voter Registration Map";
   if (officeType === "EARLY_VOTE") return "Early Voting Map";
   if (officeType === "DEMOGRAPHIC_MAP") return "Demographic Maps";
@@ -9798,6 +9800,7 @@ const US_2027_OFFICE = "GOVERNOR";
 const US_2026_OFFICE = "SENATE";
 const US_2028_OFFICE = "SENATE";
 const US_CYCLE_OFFICE = { 2026: US_2026_OFFICE, 2027: US_2027_OFFICE, 2028: US_2028_OFFICE };    // the office each cycle's map opens on
+const US_DATA_MAPS = ["MARGIN_MAP", "VOTER_REGISTRATION", "DEMOGRAPHIC_MAP"];    // not tied to an election year: on every year's map, always the latest data
 function resetUsYearCaches() {
   ++nationalDataGeneration;
   nationalGeojsonRequests.clear();
@@ -9845,7 +9848,7 @@ function enterUnitedStates2027({ push = true, office = US_2027_OFFICE } = {}) {
 function enterUnitedStates2028({ push = true, office = US_2028_OFFICE } = {}) {
   worldYear = 2028;
   setUsElectionYear(2028);
-  if (["SENATE", "HOUSE", "GOVERNOR", "STATE_LEGISLATIVE", ...Object.keys(PRESIDENTIAL_MAPS)].includes(office)) {
+  if (["SENATE", "HOUSE", "GOVERNOR", "STATE_LEGISLATIVE", "LOCAL_ELECTIONS", ...US_DATA_MAPS, ...Object.keys(PRESIDENTIAL_MAPS)].includes(office)) {
     currentNationalOfficeType = office;
     document.querySelectorAll("#national-office-toggle [data-office]").forEach((b) => b.classList.toggle("active", b.dataset.office === office));
     syncNavDropdownActive();
@@ -32423,7 +32426,7 @@ function enterDemographicMapView(fips, name) {
 
   setBackButtonLabel("US Map");
   setTopbarState(fips, name);
-  document.title = `${name || ""} — Demographic Maps — 2026 Midterms`.trim();
+  document.title = `${name || ""} — Demographic Maps`.trim();
 
   const url = `/state/${fips}`;
   if (window.location.pathname !== url) window.history.pushState({ fips, demographicMap: true }, "", url);
@@ -35637,7 +35640,7 @@ function enterMarginMapView(fips, name) {
 
   setBackButtonLabel("US Map");
   setTopbarState(fips, name);
-  document.title = `${name || ""} — Margin Map — 2026 Midterms`.trim();
+  document.title = `${name || ""} — Margin Map`.trim();
 
   const url = `/state/${fips}`;
   if (window.location.pathname !== url) window.history.pushState({ fips, marginMap: true }, "", url);
@@ -35713,7 +35716,7 @@ function enterVoterRegistrationView(fips, name) {
 
   setBackButtonLabel("US Map");
   setTopbarState(fips, name);
-  document.title = `${name || ""} — Voter Registration Map — 2026 Midterms`.trim();
+  document.title = `${name || ""} — Voter Registration Map`.trim();
 
   const url = `/state/${fips}`;
   if (window.location.pathname !== url) window.history.pushState({ fips, voterRegistration: true }, "", url);
@@ -38835,7 +38838,7 @@ if (skipWorldMap) {
       if (requestedCountry === "USA" && worldYear === NATIONAL_SHELL_YEAR) {
         // The 2027 U.S. map's other views (a link or a mirrored display lands here with &view=SENATE_SPECIAL or &view=STATE_LEGISLATIVE).
         const view = new URLSearchParams(window.location.search).get("view");
-        enterUnitedStates2027({ push: false, office: ["SENATE_SPECIAL", "STATE_LEGISLATIVE"].includes(view) ? view : US_2027_OFFICE });
+        enterUnitedStates2027({ push: false, office: ["SENATE_SPECIAL", "STATE_LEGISLATIVE", "LOCAL_ELECTIONS", ...US_DATA_MAPS].includes(view) ? view : US_2027_OFFICE });
         if (view === "STATE_LEGISLATIVE") fetchNationalGeojson(view).then(() => slegEnterFromUrl());
       }
       else if (requestedCountry === "USA" && worldYear === 2028) {

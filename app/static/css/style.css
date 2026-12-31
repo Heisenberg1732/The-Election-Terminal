@@ -2773,15 +2773,13 @@ main { height: 100%; overflow-y: auto; }
 /* The UK 2027 map keeps the 2026 UK map's two sidebars (election buttons on the left, the right one empty until an election is opened). */
 .app-layout.country-mode.national-shell-mode.national-shell-sidebars { grid-template-columns: var(--left-col-width) 1fr var(--right-col-width); }
 .app-layout.country-mode.national-shell-mode.national-shell-sidebars #uk27-office-toggle { display: flex; }
-/* The 2027 U.S. map (the three governorships) offers Governor only -- no other office, and no data/poll tools of the 2026 cycle. */
-body.us-2027-mode #national-office-toggle [data-office]:not([data-office="GOVERNOR"]):not([data-office="SENATE_SPECIAL"]):not([data-office="STATE_LEGISLATIVE"]):not([data-office="LOCAL_ELECTIONS"]),
+/* The 2027 U.S. map offers its own elections and, in Data Maps & Tools, the maps that are not tied to a year (margin, voter registration, demographic). The 2026 early voting map, the 2026 swing map and the 2026 polls link are left out. */
+body.us-2027-mode #national-office-toggle [data-office]:not([data-office="GOVERNOR"]):not([data-office="SENATE_SPECIAL"]):not([data-office="STATE_LEGISLATIVE"]):not([data-office="LOCAL_ELECTIONS"]):not([data-office="MARGIN_MAP"]):not([data-office="VOTER_REGISTRATION"]):not([data-office="DEMOGRAPHIC_MAP"]),
 /* The special U.S. Senate election is a 2027 contest (Minnesota): its menu entry exists only on the 2027 map. */
 body:not(.us-2027-mode) #national-office-toggle [data-office="SENATE_SPECIAL"],
-body.us-2027-mode #nav-dropdown-dataviz,
 body.us-2027-mode .polls-nav-link { display: none; }
-/* The 2028 U.S. map offers Senate, House, Governor and the city elections (under "Other Election Maps") and the three presidential maps, and no data or poll tools of the 2026 cycle. */
-body.us-2028-mode #national-office-toggle [data-office]:not([data-office="SENATE"]):not([data-office="HOUSE"]):not([data-office="GOVERNOR"]):not([data-office="STATE_LEGISLATIVE"]):not([data-office="LOCAL_ELECTIONS"]):not([data-office^="PRES_"]),
-body.us-2028-mode #nav-dropdown-dataviz,
+/* The 2028 U.S. map offers Senate, House, Governor and the city elections (under "Other Election Maps") and the three presidential maps, the year-free data maps (as 2027), and not the 2026 early voting map, swing map or polls link. */
+body.us-2028-mode #national-office-toggle [data-office]:not([data-office="SENATE"]):not([data-office="HOUSE"]):not([data-office="GOVERNOR"]):not([data-office="STATE_LEGISLATIVE"]):not([data-office="LOCAL_ELECTIONS"]):not([data-office^="PRES_"]):not([data-office="MARGIN_MAP"]):not([data-office="VOTER_REGISTRATION"]):not([data-office="DEMOGRAPHIC_MAP"]),
 body.us-2028-mode .polls-nav-link { display: none; }
 .nav-label-2028 { display: none; }
 body.us-2028-mode .nav-label-usual { display: none; }

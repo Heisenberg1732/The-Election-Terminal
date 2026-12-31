@@ -130,10 +130,10 @@
     appLayout.classList.remove("margin-map-mode","voter-registration-mode","early-vote-mode","demographic-map-mode");
     nationalLayer.style("display","none"); countyLayer.style("display","none"); citiesLayer.style("display","none");
     worldLayer.style("display","none"); worldLakesLayer.style("display","none"); worldBordersLayer.style("display","none");
-    setTopbarState(fips,`${name} — Swing Maps (2024 → 2026)`); setBackButtonLabel("US Map"); updateBackToWorldBtnVisibility();
+    setTopbarState(fips,`${name} — 2026 Swing Map (2024 → 2026)`); setBackButtonLabel("US Map"); updateBackToWorldBtnVisibility();
     if (topbarKeyRaceBadge) topbarKeyRaceBadge.style.display="none";
     if (topbarDistrictPvi) topbarDistrictPvi.style.display="none";
-    document.title=`${name} — Swing Maps`;
+    document.title=`${name} — 2026 Swing Map`;
     if (nationalOfficeToggleEl) nationalOfficeToggleEl.classList.remove("hidden");
     if (zoomControlEl) zoomControlEl.classList.remove("hidden");
     panel.hidden=false; status.textContent="Loading the 2024 → 2026 general trend…";
@@ -155,6 +155,10 @@
     if (!active) return;
     leave(); resetZoom(); mode="national"; currentStateFips=null; selectedRaceId=null;
     appLayout.classList.remove("state-mode"); setTopbarState(null,"");
+    // The menu stays up in a swing state, so another map can be picked from here: bring the national map back for it.
+    nationalLayer.style("display",null).attr("transform",null); updateBackToWorldBtnVisibility();
+    if (zoomControlEl) zoomControlEl.classList.add("hidden");
+    document.title="The Election Terminal";
   }
   function handleHistory() {
     const params=new URLSearchParams(location.search);

@@ -118,7 +118,7 @@ Detail for each is in `CLAUDE.md` and the memory notes.
 - Official results are checked automatically (owner, 31 December): each election, U.S. state or country, has an expected date and is looked up daily from it until found
   (`/api/ops/certification`). Countries' figures are not loaded by the check: compare them when one is newly certified.
 - The data maps refresh themselves (`app/services/registration_updater.py`; 16 states updated to November/December reports on 31 December). No reader: AZ CO GA IA ME MT NY OH SC TN
-  WI WY refuse scripts, the others are not written; the 2025 Census survey was not yet out. The 2027 U.S. map has no data-map menu (they open under the 2026 Year).
+  WI WY refuse scripts, the others are not written; the 2025 Census survey was not yet out. The 2027 and 2028 U.S. maps have the data-map menu too (margin, voter registration, demographics); the early voting and swing maps are 2026 only.
 - A browser refresh keeps the page (`static/js/view_memory.js`); zoom and pan are not restored.
 - Serbia's presidential election (27 December): no runoff expected on the figures held (Saičić 87.13%, 8,296 of 8,307 polling stations, status still "counting" on
   30 December). Final official results and certification are still to come.
