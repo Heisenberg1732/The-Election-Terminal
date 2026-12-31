@@ -838,12 +838,67 @@ class Minnesota(Reader):
         return done(out, "Minnesota Secretary of State (certified results)", base, statewide)
 
 
+class ResultsSW(Reader):
+    """The Secretary of State sites with a "County Level" download for each contest (resultsSW.aspx). The page heads itself "Official Results" or
+    "Unofficial Results"; only the first is read, and only once the state is recorded as certified (the download's own first line says "Unofficial" on
+    every one of these sites, official or not). A contest's counties must add up to its totals row."""
+
+    needs_certification = True
+    PAGES = ("type=SW&map=CTY", "type=CG&map=DIST", "type=PA&map=CTY")          # statewide offices, Congress, ballot measures
+
+    def __init__(self, site: str, source: str, pages: tuple[str, ...] | None = None):
+        self.site, self.source, self.PAGES = site, source, pages or self.PAGES
+
+    def read(self, day, fetch):
+        out = {}
+        url = f"{self.site}/resultsSW.aspx"
+        for query in self.PAGES:
+            page = fetch.text(f"{url}?{query}")
+            seen = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", re.sub(r"<script.*?</script>|<style.*?</style>", "", page, flags=re.S)))
+            if "Unofficial Results" in seen or not re.search(rf"\bOfficial Results\b.{{0,60}}?\b{day.year}\b", seen):
+                raise NotPublished(f"{self.source}: the site does not mark these results official")
+            titles = [" ".join(t.split()) for t in re.findall(r'class="display-results-box-a">\s*<h1>([^<]+)</h1>', page)]
+            buttons = re.findall(r"""__doPostBack\('([^']+)',''\)" [^>]*?value="County Level" raceid="(\d+)\"""", page)
+            if len(buttons) != len(titles):
+                raise ValueError(f"{self.source} {query}: {len(titles)} contests but {len(buttons)} county downloads")
+            fields = {n: html.unescape(v) for n, v in re.findall(r'<input type="hidden" name="([^"]+)" id="[^"]*" value="([^"]*)"', page)}
+            for title, (target, race) in zip(titles, buttons):
+                title = html.unescape(title)
+                title = title if title not in out else f"{title} #{race}"
+                book = workbook(fetch.post(f"{url}?{query}", {**fields, "__EVENTTARGET": target, "__EVENTARGUMENT": ""}))
+                self._sheet(out, title, list(book.worksheets[0].iter_rows(values_only=True)))        # the first sheet is the total of all ways of voting
+        return done(out, self.source, url)
+
+    def _sheet(self, out, title, rows):
+        head = next(i for i, r in enumerate(rows) if len(r) > 1 and r[1] == "County")
+        names = [" ".join(str(h).split()) for h in rows[head][2:] if h not in (None, "")]
+        counties, total = {}, None
+        for row in rows[head + 1:]:
+            county = str(row[1] or "").strip()
+            if not county:
+                continue
+            values = [number(v if v is not None else 0) for v in row[2:2 + len(names)]]
+            if county.upper() == "TOTALS":
+                total = values
+            else:
+                counties[county] = values
+        if total is None:
+            raise ValueError(f"{self.source} {title}: no totals row")
+        check_sums(counties, total, f"{self.source} {title}")
+        for i, name in enumerate(names):
+            for county, values in counties.items():
+                add(out, title, "Write-in" if re.match("write", name, re.I) else name, county, values[i])
+
+
 READERS: dict[str, Reader] = {
     "AL": Alabama(), "CA": California(), "IL": Illinois(), "KS": Kansas(), "KY": Kentucky(), "LA": Louisiana(), "MA": Massachusetts(), "MD": Maryland(),
     "MO": Missouri(), "NC": NorthCarolina(), "NY": NewYork(), "OR": Oregon(), "WI": Wisconsin(),
     "CO": Clarity("CO", "Colorado Secretary of State (certified results)"),
     "IA": Clarity("IA", "Iowa Secretary of State (certified results)"),
     "MN": Minnesota(),
+    "NE": ResultsSW("https://electionresults.nebraska.gov", "Nebraska Secretary of State (official results)"),
+    "NM": ResultsSW("https://electionresults.sos.nm.gov", "New Mexico Secretary of State (official results)",
+                    ("type=FED&map=CTY", "type=SW&map=CTY", "type=SWX&map=CTY", "type=JMC&map=CTY", "type=CLX&map=CTY")),
     "GA": EnhancedVoting("https://results.sos.ga.gov/results/public/api", "Georgia", "Georgia Secretary of State (official results)"),
     "RI": EnhancedVoting("https://electionresults.ri.gov/results/public/api", "RhodeIsland", "Rhode Island Board of Elections (official results)"),
     "UT": EnhancedVoting("https://electionresults.utah.gov/results/public/api", "Utah", "Utah Lieutenant Governor's Office (official results)"),
