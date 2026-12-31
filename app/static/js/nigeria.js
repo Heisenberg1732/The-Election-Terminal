@@ -176,7 +176,7 @@ function nigeriaResultRowsHtml(unit, { winner = null, national = false } = {}) {
   return ranked.map((e, i) => {
     let margin = i === 0 ? leadMarginHtml(ranked.map((r) => r.votes)) : "";
     // the second test of a first-round win, beside the two who could meet it
-    if (national && i < 2 && e.votes) margin += `<div class="candidate-row-votes hint">25% or more in ${quarters[e.candidate.id] || 0} of 37 states and FCT</div>`;
+    if (national && i < 2 && e.votes) margin += `<div class="candidate-row-votes hint">25% or more in ${quarters[e.candidate.id] || 0} of 37 (36 states + FCT)</div>`;
     return nigeriaTicketRowHtml(e.candidate, e.votes, e.pct, { won: winner === e.candidate.id, margin });
   }).join("");
 }
