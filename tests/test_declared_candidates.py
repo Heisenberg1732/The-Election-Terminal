@@ -248,3 +248,16 @@ def test_a_world_list_keeps_what_was_known_and_is_not_emptied_by_one_read(tmp_pa
     world.apply(entry, "== Candidates ==\n=== Declared ===\n* [[A Person]]\n* [[B Person]]\n", tmp_path)
     assert world.apply(entry, "A page being rewritten.", tmp_path) is None
     assert len(json.loads(path.read_text(encoding="utf-8"))["candidates"]) == 2
+
+def test_a_plain_candidates_list_counts_only_once_it_says_it_is_the_final_ballot(tmp_path):
+    from app.services import declared_candidates as dc, declared_candidates_world as world
+    listed = "==Candidates==\n{lead}\n* '''[[Sadyr Japarov]]''' \u2014 incumbent president.\n* '''Azamat Esenbekov''' \u2014 economist.\n==Polls==\n"
+    final = listed.format(lead="Nine candidates made the final ballot:")
+    assert [p.name for p in dc.declared_people(final)] == ["Sadyr Japarov", "Azamat Esenbekov"]
+    other = listed.format(lead="These people have been mentioned:")
+    assert dc.declared_people(other) == []
+    # A single held name is not lost while the article still lists it.
+    entry = world.WorldList("x.json", "2027 Kyrgyz presidential election")
+    path = tmp_path / "x.json"
+    path.write_text('{"basis": "declared", "candidates": [{"name": "Sadyr Japarov"}]}', encoding="utf-8")
+    assert world.apply(entry, other, tmp_path) is None and "Japarov" in path.read_text(encoding="utf-8")

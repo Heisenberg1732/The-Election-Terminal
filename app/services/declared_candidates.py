@@ -21,6 +21,10 @@ BATCH = 20                      # whole articles are large; a smaller batch than
 
 HEADING = re.compile(r"^(={2,6})\s*(.+?)\s*\1\s*$", re.M)
 DECLARED = re.compile(r"^(declared|announced|confirmed)( candidates?| presidential candidates?)?$|^candidates? declared$|^(presumptive )?(party )?nominees?$", re.I)
+# Once the ballot is set, an article may drop the "Declared" heading for a plain "Candidates" list that says so in its first line
+# ("Nine candidates made the final ballot:", 2027 Kyrgyz presidential election). Without that sentence a plain list is not read.
+BALLOT_LIST = re.compile(r"^(registered )?candidates$", re.I)
+FINAL_BALLOT = re.compile(r"\b(made|are on|will be on|qualified for|appear(ed|ing)? on) the (final )?ballot\b|\bfinal ballot\b", re.I)
 NOT_RUNNING = re.compile(r"speculat|potential|possible|prospective|declin|withdr|dropped out|eliminat|ineligib|pending|filed|filing|explor|interest|disqualif|"
                          r"endorse|poll|results?\b|deceased|suspended|rejected|barred|previous|vice.?president|running mate|see also", re.I)
 PARTY_BULLET = re.compile(r"\b(party|movement|alliance|front|coalition|union|congress|league|rally)\b", re.I)
@@ -249,7 +253,8 @@ def declared_people(text: str, *, under: str | None = None) -> list[Person]:
         return count
 
     for index, (level, title, headings, body) in enumerate(found):
-        if not DECLARED.match(title) or any(NOT_RUNNING.search(h) for h in headings):
+        final_ballot = BALLOT_LIST.match(title) and FINAL_BALLOT.search(re.split(r"^\s*(?:\*|\{\|)", body, maxsplit=1, flags=re.M)[0])
+        if not (DECLARED.match(title) or final_ballot) or any(NOT_RUNNING.search(h) for h in headings):
             continue
         if under and not any(re.search(under, h, re.I) for h in headings):
             continue

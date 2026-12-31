@@ -134,6 +134,12 @@ def merge_rows(entry: WorldList, fresh: list[dict], held: list[dict]) -> list[di
     return out
 
 
+def still_named(text: str, held: list[dict]) -> bool:
+    """A held person is still in the article's candidate list: reading nobody then means the list changed its shape, not that they left."""
+    listed = " ".join(body for _level, title, _headings, body in dc.sections(dc.clean(text)) if dc.BALLOT_LIST.match(title))
+    return any(row.get("name") and row["name"] in listed for row in held)
+
+
 def apply(entry: WorldList, text: str | None, data_dir: Path = DATA) -> str | None:
     """Rewrites one file from its article. Returns what changed, or None."""
     path = data_dir / entry.file
@@ -146,7 +152,7 @@ def apply(entry: WorldList, text: str | None, data_dir: Path = DATA) -> str | No
     rows = merge_rows(entry, fresh_rows(entry, text), held) if text else []
     if text is None and declared_file:
         return None                                       # the article is gone or renamed: the last list stands until it is pointed at the right one
-    if not rows and declared_file and len(held) > 1:
+    if not rows and declared_file and held and (len(held) > 1 or still_named(text, held)):
         logger.warning("Declared candidates: %s now reads as nobody; keeping the %d held", entry.title, len(held))
         return None
     new = {"basis": "declared", "sourceUrl": "https://en.wikipedia.org/wiki/" + entry.title.replace(" ", "_"), "candidates": rows}
