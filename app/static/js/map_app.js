@@ -31987,6 +31987,7 @@ function enterEarlyVoteView(fips, name) {
   citiesLayer.style("display", null).attr("opacity", 0);
 
   loadEarlyVoteCounties(fips, earlyVoteMode).then(() => {
+    if (mode !== "state" || currentStateFips !== fips) return;      // Back was pressed while the state was loading: leave the national map up
     nationalLayer.style("display", "none");
     countyLayer.transition().duration(FADE_DURATION).attr("opacity", 1);
     citiesLayer.transition().duration(FADE_DURATION).attr("opacity", 1);
@@ -32435,6 +32436,7 @@ function enterDemographicMapView(fips, name) {
   citiesLayer.style("display", null).attr("opacity", 0);
 
   loadDemographicCounties(fips, "ethnic", "white").then(() => {
+    if (mode !== "state" || currentStateFips !== fips) return;      // Back was pressed while the state was loading: leave the national map up
     nationalLayer.style("display", "none");
     countyLayer.transition().duration(FADE_DURATION).attr("opacity", 1);
     citiesLayer.transition().duration(FADE_DURATION).attr("opacity", 1);
@@ -35649,6 +35651,7 @@ function enterMarginMapView(fips, name) {
   citiesLayer.style("display", null).attr("opacity", 0); // see enterStateView's identical comment
 
   loadCounties(fips, null).then(() => {
+    if (mode !== "state" || currentStateFips !== fips) return;      // Back was pressed while the state was loading: leave the national map up
     nationalLayer.style("display", "none");
     countyLayer.transition().duration(FADE_DURATION).attr("opacity", 1);
     citiesLayer.transition().duration(FADE_DURATION).attr("opacity", 1);
@@ -35725,6 +35728,7 @@ function enterVoterRegistrationView(fips, name) {
   citiesLayer.style("display", null).attr("opacity", 0); // see enterStateView's identical comment
 
   loadVoterRegistrationCounties(fips, "general").then(() => {
+    if (mode !== "state" || currentStateFips !== fips) return;      // Back was pressed while the state was loading: leave the national map up
     nationalLayer.style("display", "none");
     countyLayer.transition().duration(FADE_DURATION).attr("opacity", 1);
     citiesLayer.transition().duration(FADE_DURATION).attr("opacity", 1);

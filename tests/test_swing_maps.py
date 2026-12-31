@@ -307,3 +307,9 @@ def test_uncontested_house_district_is_not_a_two_party_indicator(db):
     db.add(District(fips="4809", state_fips="48", district_number="09", name="9", geometry_geojson=box()))
     db.commit()
     assert swing.trend(db, "48")["comparable_count"] == 0
+
+
+def test_assistant_keeps_the_early_voting_map_on_2026_and_data_maps_on_the_year_shown(db):
+    assert metternich.resolve("show early voting map", db, year=2027)["action"]["path"] == "/?office=EARLY_VOTE&year=2026"
+    assert metternich.resolve("show 2027 early voting map", db)["action"] is None
+    assert metternich.resolve("show voter registration map", db, year=2027)["action"]["path"] == "/?office=VOTER_REGISTRATION&year=2027"
