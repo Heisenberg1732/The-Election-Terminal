@@ -157,3 +157,28 @@ def test_a_state_is_done_after_a_quiet_re_read_and_a_refusing_site_is_left_alone
 
 def cr_status(path):
     return json.loads(path.read_text(encoding="utf-8"))
+
+
+def test_a_party_tag_on_a_stored_name_is_not_the_surname():
+    assert cr.words("John F. Reed (DEM)") == ["john", "f", "reed"] and cr.words("Babak Darvish (write-in)")[-1] == "darvish"
+
+
+def test_the_enhanced_voting_reader_waits_for_the_states_own_official_flag():
+    contest_row = {"id": "c1", "name": [{"languageId": "en", "text": "US Senate"}],
+                   "summaryResults": {"ballotOptions": [{"name": [{"languageId": "en", "text": "Ann Able (Dem) (I)"}], "voteCount": 7}]}}
+    breakdown = {"ballotItemWithBreakdown": {"breakdownResults": [{"locality": {"name": [{"languageId": "en", "text": "Alpha County"}]},
+                                                                   "ballotOptions": contest_row["summaryResults"]["ballotOptions"]}]}}
+    listed = {"elections": [{"electionDate": "2026-11-03", "publicElectionId": "G", "name": [{"languageId": "en", "text": "General"}]}]}
+    official = {"isOfficialResults": False, "isProduction": True}
+    local = {**contest_row, "id": "c2", "name": [{"languageId": "en", "text": "Alpha County Commissioner"}]}
+
+    def get(url, params=None):
+        body = listed if url.endswith("/jurisdictions/J") else breakdown if url.endswith("/ballot-item/c1") else {"election": official, "ballotItems": [contest_row, local]}
+        return json.dumps(body).encode()
+
+    reader = certified_readers.EnhancedVoting("https://example.org/results/public/api", "J", "Somewhere (official results)")
+    with pytest.raises(certified_readers.NotPublished):
+        reader.read(DAY, SimpleNamespace(get=get))
+    official["isOfficialResults"] = True
+    (only,) = reader.read(DAY, SimpleNamespace(get=get))
+    assert only.choices == {"Ann Able": {"Alpha County": 7}} and only.statewide == {"Ann Able": 7}

@@ -38,7 +38,8 @@ MAX_STATES_PER_PASS = 3
 NOT_VOTES = re.compile(r"^(blanks?|blank votes?|void|over ?votes?|under ?votes?|total( votes.*)?)$", re.I)
 WRITE_IN = re.compile(r"write|scatter|all others", re.I)
 MAY_SHRINK, MAY_GROW = 0.9, 1.25          # certified total against the figure held
-YES_NO = {"yes": ("yes", "for"), "for": ("yes", "for"), "no": ("no", "against"), "against": ("no", "against")}
+_YES, _NO = ("yes", "for", "approve"), ("no", "against", "reject")
+YES_NO = {**{word: _YES for word in _YES}, **{word: _NO for word in _NO}}
 SUFFIXES = {"jr", "sr", "ii", "iii", "iv"}
 
 
@@ -49,6 +50,7 @@ class Contest:
     source: str
     url: str
     statewide: dict[str, int] = field(default_factory=dict)      # the certified statewide figure where the county file is a vote or two off it
+    elsewhere: dict[str, int] = field(default_factory=dict)      # votes of the statewide figure that belong to no county (Rhode Island's federal precincts)
 
 
 @dataclass
@@ -87,6 +89,7 @@ def fold(name: str) -> str:
 
 def words(name: str) -> list[str]:
     text = unicodedata.normalize("NFKD", name or "").encode("ascii", "ignore").decode().lower()
+    text = re.sub(r"\([^)]*\)", " ", text)                  # "(DEM)", "(write-in)" are not part of a name
     return [w for w in re.sub(r"[^a-z ]", " ", text.replace("-", " ").replace("'", "")).split() if w not in SUFFIXES]
 
 
@@ -176,6 +179,8 @@ def match(race: RaceFacts, contests: list[Contest], counties: dict[str, str]) ->
     if len(table) < race.units_held:
         raise NotMatched(f"the file covers {len(table)} counties and the site holds {race.units_held}")
     totals = {cid: sum(row[cid] for row in table.values()) for cid in ids}
+    for label, held in taken.items():
+        totals[held.candidate_id] += contest.elsewhere.get(label, 0)
     for label, held in taken.items():
         stated = contest.statewide.get(label)
         if stated is not None:

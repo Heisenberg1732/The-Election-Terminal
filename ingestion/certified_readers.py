@@ -4,6 +4,9 @@ Each reader fetches the state's OWN certified file, checks it against the totals
 their county (in Massachusetts, town) figures. File addresses follow from the election date. A layout the reader does not recognise raises, and the
 state is reported as waiting; nothing is estimated.
 
+Georgia, Rhode Island, Utah, Virginia and Washington publish through Enhanced Voting, whose election carries the authority's own
+"official results" flag (EnhancedVoting).
+
 Not here because their sites refuse automated downloads (checked 2026-12-12): Arizona, Maine, Michigan, New Hampshire, Ohio, Tennessee, Texas.
 Nevada's refuses too (CLAUDE.md). Illinois, Missouri and New York answered the owner's computer but refuse the live server (2026-12-12): the hourly
 pass records the 403. A saved copy of Missouri's or New York's file is loaded with --file; Illinois is many pages, so it is not. Wisconsin's certified
@@ -68,10 +71,10 @@ def add(contests: dict, title: str, label: str, county: str, votes: int) -> None
     row[county] = row.get(county, 0) + votes
 
 
-def done(contests: dict, source: str, url: str, statewide: dict | None = None) -> list[Contest]:
+def done(contests: dict, source: str, url: str, statewide: dict | None = None, elsewhere: dict | None = None) -> list[Contest]:
     if not contests:
         raise NotPublished(f"no contests in {url}")
-    return [Contest(title, choices, source, url, (statewide or {}).get(title, {})) for title, choices in contests.items()]
+    return [Contest(title, choices, source, url, (statewide or {}).get(title, {}), (elsewhere or {}).get(title, {})) for title, choices in contests.items()]
 
 
 def check_sums(rows: dict[str, list[int]], total: list[int], what: str) -> None:
@@ -652,7 +655,76 @@ class Wisconsin(Reader):
         return done(out, "Wisconsin Elections Commission (certified ward results)", "https://elections.wi.gov/elections/election-results")
 
 
+def english(texts) -> str:
+    return next((t.get("text") or "" for t in texts or [] if t.get("languageId") == "en"), "")
+
+
+class EnhancedVoting(Reader):
+    """The states whose own results site runs on Enhanced Voting. The election says for itself whether its results are official (isOfficialResults);
+    until it does, nothing is read. Each contest's counties (towns in Rhode Island) come from its own breakdown and must add up to its statewide figure."""
+
+    WANTED = re.compile(r"senat|congress|house of representatives|u\.?s\.? (house|representative)|governor|attorney general|secretary of state|treasurer|auditor|"
+                        r"commissioner|superintendent|comptroller|public service|^psc|amendment|referendum|initiative|question|measure|proposition|supreme court|court of appeals|"
+                        r"^\d+\. ", re.I)
+    LOCAL = re.compile(r"state senat|state house|state representative|general assembly|legislative district|house of delegates|county|city|town\b|council|school board|"
+                       r"sheriff|mayor|superior court|district court|circuit court|water|fire|:", re.I)
+
+    def __init__(self, base: str, jurisdiction: str, source: str, fips_prefix: str | None = None):
+        self.base, self.jurisdiction, self.source, self.fips_prefix = base, jurisdiction, source, fips_prefix
+
+    def covers(self, day):
+        return True
+
+    def _json(self, fetch, path: str):
+        import json
+        return json.loads(fetch.get(self.base + path).decode("utf-8-sig"))
+
+    def read(self, day, fetch):
+        listed = self._json(fetch, f"/jurisdictions/{self.jurisdiction}").get("elections") or []
+        elections = [e for e in listed if str(e.get("electionDate", ""))[:10] == day.isoformat() and not re.search("primary", english(e.get("name")), re.I)]
+        if not elections:
+            raise NotPublished(f"{self.source}: no election listed for {day}")
+        out, statewide, elsewhere = {}, {}, {}
+        for entry in elections:
+            root = f"/elections/{self.jurisdiction}/{entry['publicElectionId']}/data"
+            data = self._json(fetch, root)
+            flags = data.get("election") or {}
+            if flags.get("isOfficialResults") is not True or flags.get("isProduction") is not True:
+                raise NotPublished(f"{self.source}: these results are not marked official yet")
+            for item in data.get("ballotItems") or []:
+                title = english(item.get("name"))
+                if not self.WANTED.search(title) or self.LOCAL.search(title):
+                    continue
+                title = title if title not in out else f"{title} #{item['id']}"
+                detail = self._json(fetch, f"{root}/ballot-item/{item['id']}")
+                for place in (detail.get("ballotItemWithBreakdown") or detail).get("breakdownResults") or []:
+                    locality = place.get("locality") or {}
+                    county = self.fips_prefix + str(locality.get("mapFeatureId")) if self.fips_prefix else english(locality.get("name"))
+                    for option in place.get("ballotOptions") or []:
+                        label, votes = self._label(option), int(option.get("voteCount") or 0)
+                        if english(locality.get("name")).startswith("Federal"):       # overseas and military ballots Rhode Island counts in no town
+                            row = elsewhere.setdefault(title, {})
+                            row[label] = row.get(label, 0) + votes
+                        else:
+                            add(out, title, label, county, votes)
+                for option in (item.get("summaryResults") or {}).get("ballotOptions") or []:
+                    statewide.setdefault(title, {})[self._label(option)] = int(option.get("voteCount") or 0)
+        return done(out, self.source, self.base.split("/api")[0], statewide, elsewhere)
+
+    @staticmethod
+    def _label(option) -> str:
+        name = english(option.get("name")).strip()
+        while re.search(r"\s*\([^)]*\)$", name):
+            name = re.sub(r"\s*\([^)]*\)$", "", name)
+        return "Write-in" if re.match(r"write", name, re.I) else name
+
+
 READERS: dict[str, Reader] = {
     "AL": Alabama(), "CA": California(), "IL": Illinois(), "KS": Kansas(), "KY": Kentucky(), "LA": Louisiana(), "MA": Massachusetts(), "MD": Maryland(),
     "MO": Missouri(), "NC": NorthCarolina(), "NY": NewYork(), "OR": Oregon(), "WI": Wisconsin(),
+    "GA": EnhancedVoting("https://results.sos.ga.gov/results/public/api", "Georgia", "Georgia Secretary of State (official results)"),
+    "RI": EnhancedVoting("https://electionresults.ri.gov/results/public/api", "RhodeIsland", "Rhode Island Board of Elections (official results)"),
+    "UT": EnhancedVoting("https://electionresults.utah.gov/results/public/api", "Utah", "Utah Lieutenant Governor's Office (official results)"),
+    "VA": EnhancedVoting("https://enr.elections.virginia.gov/results/public/api", "virginia", "Virginia Department of Elections (official results)", "51"),
+    "WA": EnhancedVoting("https://results.votewa.gov/results/public/api", "washington", "Washington Secretary of State (official results)"),
 }
