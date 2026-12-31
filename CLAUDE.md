@@ -425,7 +425,7 @@ standard as the US implementation:
   figure. Display only: calls keep their own arithmetic. **Never size a runoff's early vote from statewide early voting** (it put both races at 48% in when about 29-37% was). A new state
   that posts early votes first gets a row in the reference file; before a later election, its statewide early-vote count can be entered under `earlyVotesBeforeElection` to show the bar before polls close.
 - **An election authority's official final results are the final results** (owner, 2026-12-30): they are what is posted, and once a U.S. race shows them it has no "Votes Left" or count progress,
-  whether or not a certification has been recorded (`certification.official_races`: every candidate's newest certified statewide row is from an authority). An office's map is final only when
+  whether or not a certification has been recorded (`certification.official_races`: every candidate's newest certified statewide row is from an authority; a state feed in `OFFICIAL_WHEN_FINAL` -- Alaska, whose final mark is the state's own `certified` flag -- counts too). An office's map is final only when
   every one of its races in the state (nationally: everywhere) is. A figure copied from Wikipedia is never official and **is no longer stored** (`ingestion/apply_wikipedia_figures.py` is dry-run
   only). Other countries still follow the certification rule below.
 - **Certified elections show no count progress** (owner, 2026-12-04): once an election's results are certified, its maps have no "Votes Left" shading and no progress bar / "X% Expected Vote In" /

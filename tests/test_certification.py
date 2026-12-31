@@ -179,3 +179,17 @@ def test_an_office_is_final_only_when_every_one_of_its_races_is():
 def test_wikipedia_figures_are_no_longer_stored():
     with pytest.raises(SystemExit):
         apply_wikipedia_figures.main(["--apply"])
+
+def test_a_state_feed_counts_only_once_it_carries_the_authoritys_certification_flag():
+    db = session()
+    post(db, 1, "AlaskaResultsProvider", NOW)
+    row = db.query(ResultSnapshot).one()
+    row.reporting_basis, row.is_final = "unknown", False
+    db.commit()
+    assert cert.official_races(db, [1]) == set()
+    row.is_final = True                                                 # alaska_client sets this from the state's `certified` field
+    db.commit()
+    assert cert.official_races(db, [1]) == {1}
+    row.source_provider = "SomeOtherFeed"                               # "final" from any other feed is election night's word, not official
+    db.commit()
+    assert cert.official_races(db, [1]) == set()

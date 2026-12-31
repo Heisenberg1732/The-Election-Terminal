@@ -27,7 +27,7 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
-from sqlalchemy import select, update
+from sqlalchemy import and_, or_, select, update
 from sqlalchemy.orm import Session
 
 from app.db import DATA_DIR, DEFAULT_ELECTION_YEAR
@@ -132,9 +132,15 @@ def is_official_source(source: str | None) -> bool:
     return bool(source) and not source.startswith("Wikipedia")
 
 
+# State feeds whose "final" mark is the authority's own certification flag, so their final rows are official without the certified basis.
+# Alaska: is_final is the `certified` field of the Division of Elections' statewide.js (alaska_client), and nothing else marks a general-election row final.
+OFFICIAL_WHEN_FINAL = ("AlaskaResultsProvider",)
+
+
 def _certified_rows(db: Session, race_ids, *columns):
     return db.execute(select(ResultSnapshot.race_id, *columns).where(
-        ResultSnapshot.race_id.in_(list(race_ids)), ResultSnapshot.county_fips.is_(None), ResultSnapshot.reporting_basis == "certified")
+        ResultSnapshot.race_id.in_(list(race_ids)), ResultSnapshot.county_fips.is_(None),
+        or_(ResultSnapshot.reporting_basis == "certified", and_(ResultSnapshot.source_provider.in_(OFFICIAL_WHEN_FINAL), ResultSnapshot.is_final.is_(True))))
         .order_by(ResultSnapshot.timestamp, ResultSnapshot.id))
 
 
