@@ -6,6 +6,7 @@ import json
 import sqlite3
 import threading
 from datetime import datetime, timezone
+from pathlib import Path
 from types import SimpleNamespace
 
 import httpx
@@ -96,15 +97,10 @@ def test_official_coverage_scans_once_and_reloads(monkeypatch):
     assert data['races'].scans == 1
 
 
-def test_html_preloads_only_boundary_families_and_missing_manifest_is_safe(tmp_path, monkeypatch):
-    from app.api import routes_map
-    monkeypatch.setattr(routes_map, '_STATIC_DIR', tmp_path)
-    assert routes_map._navigation_preloads() == []
-    path = tmp_path / 'data/navigation/manifest.json'
-    path.parent.mkdir(parents=True)
-    bundles = {family: {'url': '/static/data/navigation/' + family + '.hash.json'} for family in ('counties', 'house', 'legislature')}
-    path.write_text(json.dumps({'bundles': bundles, 'votes': 'never preload'}))
-    assert routes_map._navigation_preloads() == [entry['url'] for entry in bundles.values()]
+def test_the_first_screen_does_not_wait_for_the_boundary_bundles():
+    """~13 MB: fetched by map_app.js after the page has loaded, never preloaded from the page's head."""
+    page = (Path(__file__).resolve().parent.parent / 'app/templates/map.html').read_text(encoding='utf-8')
+    assert 'navigation_preloads' not in page and 'rel = "preload"' not in page
 
 
 def test_official_http_initialization_runs_off_event_loop(monkeypatch):

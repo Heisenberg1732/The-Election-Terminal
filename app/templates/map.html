@@ -4,21 +4,13 @@
   <link rel="stylesheet" href="/static/css/local_results_card.css?v={{ static_version('css/local_results_card.css') }}">
   <link rel="stylesheet" href="/static/css/result_presentation.css?v={{ static_version('css/result_presentation.css') }}">
   <script nonce="{{ csp_nonce(request) }}">
-    // The prepared boundary bundles are ~10 MB: worth fetching ahead on a desktop browser (every state opens instantly), not on a tablet, a phone, a slow or data-saving connection, or a page
-    // opened from the broadcasting QR code, where they would hold up the first screen for many seconds. There each state's own (much smaller) boundary file is fetched when it is opened.
+    // The prepared boundary bundles are ~13 MB: worth fetching ahead on a desktop browser once the page is up (map_app.js), not on a tablet, a phone, a slow or data-saving connection, or a
+    // page opened from the broadcasting QR code. There each state's own (much smaller) boundary file is fetched when it is opened.
     (function () {
       var c = navigator.connection;
-      var affordable = !(c && (c.saveData || /(^|-)[23]g/.test(c.effectiveType || "")))
+      window.NAVIGATION_BUNDLES_AFFORDABLE = !(c && (c.saveData || /(^|-)[23]g/.test(c.effectiveType || "")))
         && !(window.matchMedia && matchMedia("(pointer: coarse)").matches)
         && !/[?&]remote=/.test(location.search);
-      window.NAVIGATION_BUNDLES_AFFORDABLE = affordable;
-      if (!affordable) return;
-      {{ navigation_preloads() | tojson }}.forEach(function (href) {
-        var link = document.createElement("link");
-        link.rel = "preload"; link.href = href; link.as = "fetch"; link.type = "application/json"; link.crossOrigin = "anonymous";
-        link.setAttribute("fetchpriority", "low");      // behind the page's own scripts and the map on screen: at high priority these ~13 MB held up the first drawing
-        document.head.appendChild(link);
-      });
     })();
   </script>
   <!-- A refresh keeps you on the page you were on. Before the other scripts, so it sees their first requests. -->
@@ -847,9 +839,6 @@
 {% endblock %}
 {% block scripts %}
   <script nonce="{{ csp_nonce(request) }}">window.INITIAL_STATE_FIPS = {{ initial_state_fips | tojson }};</script>
-  <script nonce="{{ csp_nonce(request) }}">window.LEGISLATIVE_MANIFEST = {{ legislative_manifest() | tojson }};</script>
-    <script nonce="{{ csp_nonce(request) }}">window.PRESIDENTIAL_MANIFEST = {{ presidential_manifest() | tojson }};</script>
-  <script nonce="{{ csp_nonce(request) }}">window.COMBINED_MANIFEST = {{ combined_manifest() | tojson }};</script>
   <script nonce="{{ csp_nonce(request) }}">
     // Cache-busting query values for the static GeoJSON data files map_app.js
     // fetches at runtime (world_countries.geojson etc.) -- same mtime-based

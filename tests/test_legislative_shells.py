@@ -123,4 +123,5 @@ def test_legislative_shell_is_wired_without_presidential_or_results_wording():
     assert "National Results" not in seg and "PRESIDENT" not in seg and "WINNER" not in seg
     assert "<h3>Nationwide Results</h3>" in seg and "worldCountryEntryAllowed(ev.iso3)" in seg
     html = (ROOT / "app" / "templates" / "map.html").read_text(encoding="utf-8")
-    assert "legislative-candidate-list" in html and "LEGISLATIVE_MANIFEST" in html
+    assert "legislative-candidate-list" in html and '{% extends "base.html" %}' in html
+    assert "LEGISLATIVE_MANIFEST" in (ROOT / "app" / "templates" / "base.html").read_text(encoding="utf-8")      # once, for every page

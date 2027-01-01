@@ -152,7 +152,7 @@ class County(Base):
     __tablename__ = "counties"
 
     fips: Mapped[str] = mapped_column(String(12), primary_key=True)  # 5-digit county FIPS, or 10-digit COUSUB GEOID (Maine)
-    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False)
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False, index=True)
     name: Mapped[str] = mapped_column(String, nullable=False)
     geometry_geojson: Mapped[str | None] = mapped_column(String, nullable=True)  # cached simplified geometry
     # Real IANA timezone id for this county specifically (e.g.
@@ -594,7 +594,7 @@ class HistoricalCountyResult(Base):
     __tablename__ = "historical_county_results"
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False)
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False, index=True)
     county_fips: Mapped[str | None] = mapped_column(ForeignKey("counties.fips"), nullable=True)
     source_county_fips: Mapped[str] = mapped_column(String, nullable=False)
     office_type: Mapped[HistoricalOfficeType] = mapped_column(Enum(HistoricalOfficeType), nullable=False)
@@ -714,7 +714,7 @@ class District(Base):
     __tablename__ = "districts"
 
     fips: Mapped[str] = mapped_column(String(4), primary_key=True)  # Census GEOID: state FIPS + 2-digit district number
-    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False)
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False, index=True)
     district_number: Mapped[str] = mapped_column(String, nullable=False)  # Census CD119FP, e.g. "01"; "00" for at-large
     name: Mapped[str] = mapped_column(String, nullable=False)
     # A state with only one House seat (the whole state is one district) —
@@ -765,7 +765,7 @@ class Office(Base):
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
     type: Mapped[OfficeType] = mapped_column(Enum(OfficeType), nullable=False)
-    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False)
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False, index=True)
     district: Mapped[str | None] = mapped_column(String, nullable=True)  # e.g. House district number, or a ballot measure's number/letter ("1", "A")
     # Editorial curation, not a sourced fact — flags this seat as one of the
     # cycle's marquee contests (competitive/high-national-attention), set via
@@ -809,7 +809,7 @@ class Race(Base):
     __tablename__ = "races"
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    office_id: Mapped[int] = mapped_column(ForeignKey("offices.id"), nullable=False)
+    office_id: Mapped[int] = mapped_column(ForeignKey("offices.id"), nullable=False, index=True)
     election_type: Mapped[ElectionType] = mapped_column(Enum(ElectionType), nullable=False)
     party: Mapped[str | None] = mapped_column(String, nullable=True)  # set for closed primaries
     election_date: Mapped[date] = mapped_column(Date, nullable=False)
@@ -884,7 +884,7 @@ class Candidate(Base):
     __tablename__ = "candidates"
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    race_id: Mapped[int] = mapped_column(ForeignKey("races.id"), nullable=False)
+    race_id: Mapped[int] = mapped_column(ForeignKey("races.id"), nullable=False, index=True)
     name: Mapped[str] = mapped_column(String, nullable=False)
     party: Mapped[str] = mapped_column(String, nullable=False)
     incumbent: Mapped[bool] = mapped_column(Boolean, default=False)
@@ -1088,7 +1088,7 @@ class Poll(Base):
     __tablename__ = "polls"
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    race_id: Mapped[int] = mapped_column(ForeignKey("races.id"), nullable=False)
+    race_id: Mapped[int] = mapped_column(ForeignKey("races.id"), nullable=False, index=True)
     pollster: Mapped[str] = mapped_column(String, nullable=False)
     # The last day the poll was in the field -- what "latest data as of this
     # race's election date" means: only polls with field_end_date on or
@@ -1118,7 +1118,7 @@ class PollResponse(Base):
     __tablename__ = "poll_responses"
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    poll_id: Mapped[int] = mapped_column(ForeignKey("polls.id"), nullable=False)
+    poll_id: Mapped[int] = mapped_column(ForeignKey("polls.id"), nullable=False, index=True)
     candidate_id: Mapped[int] = mapped_column(ForeignKey("candidates.id"), nullable=False)
     pct: Mapped[float] = mapped_column(Float, nullable=False)  # 0-1 fraction, same convention as ResultSnapshot.vote_pct
 
@@ -1177,7 +1177,7 @@ class GenericBallotResponse(Base):
     __tablename__ = "generic_ballot_responses"
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    poll_id: Mapped[int] = mapped_column(ForeignKey("generic_ballot_polls.id"), nullable=False)
+    poll_id: Mapped[int] = mapped_column(ForeignKey("generic_ballot_polls.id"), nullable=False, index=True)
     party: Mapped[str] = mapped_column(String, nullable=False)  # "DEM", "REP", or "OTHER" (a pollster's own "someone else"/"not sure" bucket, only when explicitly reported)
     pct: Mapped[float] = mapped_column(Float, nullable=False)  # 0-1 fraction, same convention as PollResponse.pct
 
@@ -1200,7 +1200,7 @@ class TopicPoll(Base):
     __tablename__ = "topic_polls"
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    topic: Mapped[str] = mapped_column(String, nullable=False)
+    topic: Mapped[str] = mapped_column(String, nullable=False, index=True)
     pollster: Mapped[str] = mapped_column(String, nullable=False)
     field_end_date: Mapped[date] = mapped_column(Date, nullable=False)
     sample_size: Mapped[int | None] = mapped_column(Integer, nullable=True)
@@ -1216,7 +1216,7 @@ class TopicPollResponse(Base):
     __tablename__ = "topic_poll_responses"
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    poll_id: Mapped[int] = mapped_column(ForeignKey("topic_polls.id"), nullable=False)
+    poll_id: Mapped[int] = mapped_column(ForeignKey("topic_polls.id"), nullable=False, index=True)
     label: Mapped[str] = mapped_column(String, nullable=False)  # e.g. "Approve", "Favorable"
     pct: Mapped[float] = mapped_column(Float, nullable=False)  # 0-1 fraction, same convention as PollResponse.pct
 
@@ -1234,7 +1234,7 @@ class PollClose(Base):
     __tablename__ = "poll_closes"
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False)
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False, index=True)
     election_date: Mapped[date] = mapped_column(Date, nullable=False)
     local_close_time: Mapped[time] = mapped_column(Time, nullable=False)
     timezone: Mapped[str] = mapped_column(String, nullable=False)  # IANA tz id, e.g. "America/New_York"
@@ -1408,7 +1408,7 @@ class HistoricalTurnout(Base):
     __tablename__ = "historical_turnout"
 
     id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
-    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False)
+    state_fips: Mapped[str] = mapped_column(ForeignKey("states.fips"), nullable=False, index=True)
     election_type: Mapped[ElectionType] = mapped_column(Enum(ElectionType), nullable=False)
     year: Mapped[int] = mapped_column(Integer, nullable=False)
     party: Mapped[str | None] = mapped_column(String, nullable=True)

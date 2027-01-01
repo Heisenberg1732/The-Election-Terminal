@@ -83,4 +83,5 @@ def test_combined_shell_is_wired_with_office_isolation():
     assert "registerWorldYearCountry(ev.worldYear" in seg and "worldCountryEntryAllowed(ev.iso3)" in seg and "runoff.disabled = true" in seg
     assert "National Results" not in seg and "WINNER" not in seg
     html = (ROOT / "app" / "templates" / "map.html").read_text(encoding="utf-8")
-    assert "combined-office-toggle" in html and "COMBINED_MANIFEST" in html
+    assert "combined-office-toggle" in html and '{% extends "base.html" %}' in html
+    assert "COMBINED_MANIFEST" in (ROOT / "app" / "templates" / "base.html").read_text(encoding="utf-8")      # once, for every page

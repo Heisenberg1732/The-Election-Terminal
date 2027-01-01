@@ -20,7 +20,7 @@ from typing import Iterable
 from sqlalchemy import or_, select
 from sqlalchemy.orm import Session, aliased, joinedload
 
-from app.models.election import Candidate, ElectionType, Office, OfficeType, Race, RaceStatus, ResultSnapshot
+from app.models.election import Candidate, ElectionType, Office, OfficeType, Race, RaceStatus, ResultSnapshot, State
 from app.services import calendar_service, runoff_states
 from app.services.local_places import LOCAL_PLACE_FIPS
 from app.services.polling_service import party_family
@@ -58,15 +58,34 @@ def latest_statewide_by_race(db: Session, race_ids: Iterable[int], *, every_year
             rows_for = rows_for.execution_options(all_election_years=True)
         for row in rows_for.all():
             out[row.race_id].append(row)
-    from app.services.georgia_results import official_candidate_ids
-    for race_id,rows in out.items():
-        roster=official_candidate_ids(race_id,db)
+    from app.services.georgia_results import official_candidate_ids, reviewed_race_ids
+    reviewed = reviewed_race_ids(out)
+    # Held so that each roster lookup below finds its race and office in the session instead of asking for them one at a time.
+    held = db.query(Race).options(joinedload(Race.office)).filter(Race.id.in_(reviewed)).all() if reviewed else []
+    rosters = {race_id: official_candidate_ids(race_id, db) for race_id in reviewed}
+    mixed = [race_id for race_id, roster in rosters.items() if roster is not None and any(row.source_provider != 'GeorgiaResultsProvider' for row in out[race_id])]
+    replaced = _georgia_statewide(db, mixed)
+    for race_id, roster in rosters.items():
         if roster is not None:
-            if any(row.source_provider!='GeorgiaResultsProvider' for row in rows):
-                from app.services.race_calling_service import statewide_latest_snapshots
-                out[race_id]=statewide_latest_snapshots(db,race_id)
-            else:
-                out[race_id]=[row for row in rows if row.candidate_id in roster]
+            source = replaced[race_id] if race_id in replaced else out[race_id]
+            out[race_id] = [row for row in source if row.candidate_id in roster]
+    del held
+    return out
+
+
+def _georgia_statewide(db: Session, race_ids: list[int]) -> dict[int, list[ResultSnapshot]]:
+    """race_calling_service.statewide_latest_snapshots for many reviewed Georgia races at once: the state's own rows only (the caller applies each roster)."""
+    out: dict[int, list[ResultSnapshot]] = {rid: [] for rid in race_ids}
+    if not race_ids:
+        return out
+    from app.services.reviewed_candidate_aliases import deduplicate_snapshots
+    from app.services.snapshot_selection import authority_order
+    mine = (ResultSnapshot.county_fips.is_(None), ResultSnapshot.source_provider == 'GeorgiaResultsProvider')
+    keys = (select(ResultSnapshot.race_id, ResultSnapshot.candidate_id).where(ResultSnapshot.race_id.in_(race_ids), *mine).distinct().subquery())
+    tip = (select(ResultSnapshot.id).where(ResultSnapshot.race_id == keys.c.race_id, ResultSnapshot.candidate_id == keys.c.candidate_id, *mine)
+           .order_by(*authority_order(ResultSnapshot)).limit(1).correlate(keys).scalar_subquery())
+    for row in deduplicate_snapshots(db.query(ResultSnapshot).filter(ResultSnapshot.id.in_(select(tip).select_from(keys))).all()):
+        out[row.race_id].append(row)
     return out
 
 
@@ -357,18 +376,24 @@ def combine(summaries: list[RaceSummary]) -> dict | None:
 def pending_general_runoffs(db: Session, now: datetime) -> int:
     """How many seats (offices) are certain to go to a runoff and have not been decided: a first round nobody can still win outright, or a built runoff election not yet called. Louisiana's
     2026 U.S. House races today (runoff_states.GENERAL_RUNOFF_DATES); 0 everywhere else."""
-    count = 0
-    for abbr, office_type, day in runoff_states.GENERAL_RUNOFF_DATES:
-        offices = db.query(Office).join(Office.state).filter(Office.type == OfficeType(office_type), Office.state.has(abbr=abbr)).all()
-        for office in offices:
-            races = displayed_general(db.query(Race).filter(Race.office_id == office.id).all())
-            if not races:
-                continue
-            closes = db.query(calendar_service.PollClose).filter(calendar_service.PollClose.state_fips == office.state_fips).all()
-            summaries = summaries_for(db, races, lambda r, c=closes: c, now)
-            if any(summaries[r.id].runoff_date and summaries[r.id].phase != "called" for r in races):
-                count += 1
-    return count
+    wanted = {(abbr, OfficeType(office_type)) for abbr, office_type, _ in runoff_states.GENERAL_RUNOFF_DATES}
+    rows = (db.query(Office, State.abbr).join(State, State.fips == Office.state_fips)
+            .filter(State.abbr.in_(sorted({a for a, _ in wanted})), Office.type.in_(sorted({t for _, t in wanted}, key=str))).all())
+    offices = [office for office, abbr in rows if (abbr, office.type) in wanted]
+    if not offices:
+        return 0
+    by_office: dict[int, list[Race]] = {o.id: [] for o in offices}
+    for race in (db.query(Race).options(joinedload(Race.office).joinedload(Office.state))
+                 .filter(Race.office_id.in_(list(by_office))).all()):
+        by_office[race.office_id].append(race)
+    races = [r for group in by_office.values() for r in displayed_general(group)]
+    if not races:
+        return 0
+    closes: dict[str, list] = {}
+    for row in db.query(calendar_service.PollClose).filter(calendar_service.PollClose.state_fips.in_(sorted({o.state_fips for o in offices}))).all():
+        closes.setdefault(row.state_fips, []).append(row)
+    summaries = summaries_for(db, races, lambda r: closes.get(r.office.state_fips, []), now)
+    return len({r.office_id for r in races if summaries[r.id].runoff_date and summaries[r.id].phase != "called"})
 
 
 # ---- the seat bars ---------------------------------------------------------------------------------------------------------------------------------------------------

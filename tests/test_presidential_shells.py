@@ -74,7 +74,8 @@ def test_presidential_shell_is_wired_without_parliamentary_or_result_wording():
     for banned in ("National Results", "seat", "WINNER", "parliament"):
         assert banned not in seg.replace("Seat", "seat").replace("seats", "").replace("seat-", "") or banned == "seat"
     html = (ROOT / "app" / "templates" / "map.html").read_text(encoding="utf-8")
-    assert "presidential-round-toggle" in html and "PRESIDENTIAL_MANIFEST" in html
+    assert "presidential-round-toggle" in html and '{% extends "base.html" %}' in html
+    assert "PRESIDENTIAL_MANIFEST" in (ROOT / "app" / "templates" / "base.html").read_text(encoding="utf-8")      # once, for every page
 
 
 def test_south_sudan_is_a_2027_election_with_the_commission_date_and_no_invented_candidates():

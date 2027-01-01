@@ -32,6 +32,12 @@ def review():
     return data
 
 
+def reviewed_race_ids(race_ids):
+    """Those of `race_ids` that have a reviewed official roster."""
+    rosters = review().get("official_rosters", {})
+    return [race_id for race_id in race_ids if str(race_id) in rosters]
+
+
 def official_candidate_ids(race_id, db=None):
     if db is None or str(race_id) not in review().get("official_rosters", {}):
         return None

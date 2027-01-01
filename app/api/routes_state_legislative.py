@@ -18,7 +18,7 @@ from __future__ import annotations
 
 import hashlib
 import json
-from dataclasses import replace
+from dataclasses import dataclass, replace
 from datetime import date
 from functools import lru_cache
 from pathlib import Path
@@ -26,7 +26,7 @@ from pathlib import Path
 from fastapi import APIRouter, Depends, HTTPException, Query, Request
 from fastapi.responses import Response
 from app.geo.display_geometry import GeometryJSONResponse as JSONResponse
-from sqlalchemy.orm import Session, joinedload
+from sqlalchemy.orm import Session, joinedload, selectinload
 
 from app.api import routes_map
 from app.db import get_db
@@ -88,7 +88,18 @@ def _chamber_entry(state: dict, chamber: str) -> dict:
     raise HTTPException(status_code=404, detail=f"{state['name']} has no '{chamber}' chamber")
 
 
-def _with_special_elections(db: Session, state: dict) -> dict:
+def _special_rows(db: Session, state_fips: list[str]) -> dict[str, list]:
+    """{state fips: [(office type, district, election day)]} of this year's special general elections for state legislative seats."""
+    rows = (db.query(Office.state_fips, Office.type, Office.district, Race.election_date).join(Race, Race.office_id == Office.id)
+            .filter(Office.state_fips.in_(state_fips), Office.type.in_([OfficeType.STATE_LEG_UPPER, OfficeType.STATE_LEG_LOWER]), Race.is_special.is_(True),
+                    Race.election_type == ElectionType.GENERAL, Race.election_date.between(date(SUPPORTED_YEAR, 1, 1), date(SUPPORTED_YEAR, 12, 31))).all())
+    out: dict[str, list] = {}
+    for fips, office_type, district, day in rows:
+        out.setdefault(fips, []).append((office_type, district, day))
+    return out
+
+
+def _with_special_elections(db: Session, state: dict, special_rows: dict[str, list] | None = None) -> dict:
     """A 2026 state entry with its special elections added: a chamber with no regular election still goes on the map for the districts holding a special
     general election this year (Louisiana's Senate District 14, 12 December 2026). Read from the races in the database; the manifest file keeps NCSL's
     regular-election counts, so control of the legislature is unaffected."""
@@ -96,9 +107,9 @@ def _with_special_elections(db: Session, state: dict) -> dict:
     idle = {types[c["key"]]: c["key"] for c in state["chambers"] if c["seats_up"] == 0 and c["key"] in types}
     if not idle:
         return state
-    rows = (db.query(Office.type, Office.district, Race.election_date).join(Race, Race.office_id == Office.id)
-            .filter(Office.state_fips == state["fips"], Office.type.in_(list(idle)), Race.is_special.is_(True), Race.election_type == ElectionType.GENERAL,
-                    Race.election_date.between(date(SUPPORTED_YEAR, 1, 1), date(SUPPORTED_YEAR, 12, 31))).all())
+    if special_rows is None:
+        special_rows = _special_rows(db, [state["fips"]])
+    rows = [r for r in special_rows.get(state["fips"], []) if r[0] in idle]
     if not rows:
         return state
     chambers = []
@@ -130,6 +141,11 @@ def _db_offices(db: Session, fips: str, chamber: str) -> dict[str, Office]:
 
 def _all_offices(db, fips, chamber):
     offices=db.query(Office).filter(Office.state_fips == fips, Office.type == _office_type(fips, chamber)).order_by(Office.id).all()
+    return _chamber_offices(offices, fips, chamber)
+
+
+def _chamber_offices(offices: list[Office], fips: str, chamber: str) -> list[Office]:
+    """The offices of one chamber out of a state's offices of that type (New Hampshire files its floterial districts beside the ordinary ones)."""
     if fips=='33' and chamber.startswith('lower'):
         import re
         want=chamber=='lower_floterial'
@@ -137,14 +153,19 @@ def _all_offices(db, fips, chamber):
     return offices
 
 
-def _primary_dates(db: Session, fips: str, year: int = SUPPORTED_YEAR) -> list[str]:
+def _primary_dates(db: Session, year: int = SUPPORTED_YEAR) -> dict[str, list[str]]:
+    """{state fips: its legislative primary days of the year}, for every state at once."""
     if year != SUPPORTED_YEAR:                       # a later cycle: the days its legislative primaries are actually set for
         legs = (OfficeType.STATE_HOUSE, OfficeType.STATE_LEG_UPPER, OfficeType.STATE_LEG_LOWER)
-        rows = (db.query(Race.election_date).join(Office, Office.id == Race.office_id)
-                .filter(Office.state_fips == fips, Office.type.in_(legs), Race.election_type == ElectionType.PRIMARY).distinct().all())
-        return sorted(d[0].isoformat() for d in rows)
-    rows = db.query(PollClose.election_date).filter(PollClose.state_fips == fips).distinct().all()
-    return sorted(d[0].isoformat() for d in rows if d[0].isoformat() < GENERAL_2026 and d[0].year == SUPPORTED_YEAR)
+        rows = (db.query(Office.state_fips, Race.election_date).join(Race, Race.office_id == Office.id)
+                .filter(Office.type.in_(legs), Race.election_type == ElectionType.PRIMARY).distinct().all())
+    else:
+        rows = [(fips, day) for fips, day in db.query(PollClose.state_fips, PollClose.election_date).distinct().all()
+                if day.isoformat() < GENERAL_2026 and day.year == SUPPORTED_YEAR]
+    out: dict[str, set] = {}
+    for fips, day in rows:
+        out.setdefault(fips, set()).add(day.isoformat())
+    return {fips: sorted(days) for fips, days in out.items()}
 
 
 def _districts_up(chamber: dict) -> str:
@@ -175,11 +196,13 @@ def state_legislative_states(
     legs = (OfficeType.STATE_HOUSE, OfficeType.STATE_LEG_UPPER, OfficeType.STATE_LEG_LOWER)
     with_races = {fp for (fp,) in db.query(Office.state_fips).filter(Office.type.in_(legs)).distinct().all()}
     out = []
+    specials = _special_rows(db, [s["fips"] for s in m["states"]]) if supported and m["year"] == SUPPORTED_YEAR and election_type == "GENERAL" else None
+    primaries = _primary_dates(db, m["year"]) if supported else {}
     for s in m["states"]:
-        if supported and m["year"] == SUPPORTED_YEAR and election_type == "GENERAL":
-            s = _with_special_elections(db, s)
+        if specials is not None:
+            s = _with_special_elections(db, s, specials)
         chambers = [c for c in s["chambers"] if c["seats_up"] > 0] if supported else []
-        primary_dates = _primary_dates(db, s["fips"], m["year"]) if supported else []
+        primary_dates = primaries.get(s["fips"], [])
         active = bool(chambers) and (election_type == "GENERAL" or bool(primary_dates))
         special_dates = sorted({d for c in chambers for d in c.get("special_dates", [])})
         general_dates = special_dates if chambers and all("special_dates" in c for c in chambers) else [_general_date(s, m["year"])]
@@ -260,7 +283,7 @@ def _district_statuses(db: Session, fips: str, chamber: str, election: str) -> d
     any_race: set[str] = set()
     shade_races: dict[str, list[Race]] = {}
     all_races: dict[str, list[Race]] = {}
-    for r in db.query(Race).options(joinedload(Race.candidates)).filter(Race.office_id.in_(list(by_office))).all():
+    for r in db.query(Race).options(joinedload(Race.candidates)).filter(Race.office_id.in_(list(by_office))).order_by(Race.id).all():
         any_race.add(by_office[r.office_id])
         all_races.setdefault(by_office[r.office_id], []).append(r)
         if r.election_type.value != election:
@@ -346,6 +369,11 @@ def _split_multi_member_calls(db: Session, races: list[Race], summaries) -> set[
     return {r.id for r in multi if len(set(_winner_families(snaps.get(r.id, []), families.get(r.id, {}), r.office.seats or 1))) > 1}
 
 
+def _ballot_order(candidate) -> tuple:
+    """The order a district's names are listed in: alphabetical, whatever order the database happens to return them in."""
+    return (candidate.name, candidate.party or "")
+
+
 def _shading(db: Session, races_by_key: dict[str, list[Race]], all_races: dict[str, list[Race]],
              offices: dict[str, Office]) -> dict[str, dict]:
     """What colors a district on the chamber map, from sourced data only: the party of the candidate leading
@@ -369,7 +397,7 @@ def _shading(db: Session, races_by_key: dict[str, list[Race]], all_races: dict[s
         if races and all(r.election_type == ElectionType.GENERAL for r in races):
             races = election_night_summary.displayed_general(races)
         seats = offices[key].seats or 1
-        cands = [c for r in races for c in georgia_results.active_candidates(r)]
+        cands = [c for r in races for c in sorted(georgia_results.active_candidates(r), key=_ballot_order)]
         info: dict = {"candidates": [
             {"name": c.name, "party": c.party, "incumbent": c.incumbent} for c in cands][:8]}
         led = False
@@ -406,7 +434,7 @@ def _shading(db: Session, races_by_key: dict[str, list[Race]], all_races: dict[s
                 info['margin']=None
                 info.pop('leading_candidate',None)  # separate elections never become one combined candidate race
         # incumbents of this district across all its loaded contests (de-duplicated by name)
-        incumbents = {c.name: c.party for r in all_races.get(key, []) for c in r.candidates
+        incumbents = {c.name: c.party for r in all_races.get(key, []) for c in sorted(r.candidates, key=_ballot_order)
                       if c.incumbent and not c.withdrawn}
         if incumbents:
             counts = {}
@@ -505,21 +533,28 @@ def legislature_statuses(
     return JSONResponse({"districts": props, "meta": meta}, headers={"Cache-Control": "no-cache"})
 
 
-def _called_seats(db: Session, fips: str, c: dict) -> tuple[dict[str, int], int, list]:
-    """(seats awarded by an accepted call per party family, seats on the ballot, [(race id, seats awarded)]) for one chamber's general election of the cycle."""
-    year = _year_of(db)
-    day = date.fromisoformat(_general_date(_state_entry(fips, year), year))
-    offices = _all_offices(db, fips, c["key"])
-    races = []
-    if offices:
-        races = (db.query(Race).options(joinedload(Race.office))
-                 .filter(Race.office_id.in_([o.id for o in offices]), Race.election_type == ElectionType.GENERAL,
-                         Race.election_date == day).all())
-    seats = election_night_summary.displayed_general(races)
+def _general_day(fips: str, year: int) -> date:
+    return date.fromisoformat(_general_date(_state_entry(fips, year), year))
+
+
+def _general_races(db: Session, office_ids: list[int], days: list[date]) -> list[Race]:
+    races: list[Race] = []
+    for start in range(0, len(office_ids), 10000):
+        races += (db.query(Race).options(joinedload(Race.office))
+                  .filter(Race.office_id.in_(office_ids[start:start + 10000]), Race.election_type == ElectionType.GENERAL,
+                          Race.election_date.in_(days)).all())
+    return races
+
+
+def _called_seats(db: Session, fips: str, c: dict, loaded: "_Chambers | None" = None) -> tuple[dict[str, int], int, list]:
+    """(seats awarded by an accepted call per party family, seats on the ballot, [(race id, seats awarded)]) for one chamber's general election of the cycle.
+    `loaded`: everything already read for many chambers at once (_load_chambers); without it this chamber is read on its own."""
+    if loaded is None:
+        loaded = _load_chambers(db, [(fips, c["key"])])
+    seats = election_night_summary.displayed_general(loaded.races.get((fips, c["key"]), []))
     total = sum({r.office_id: (r.office.seats or 1) for r in seats}.values())
     called = [r for r in seats if r.status == RaceStatus.CALLED]
-    snaps = election_night_summary.latest_statewide_by_race(db, [r.id for r in called])
-    families = election_night_summary.party_families(db, [r.id for r in called])
+    snaps, families = loaded.snaps, loaded.families
     counts = {"DEM": 0, "REP": 0, "OTHER": 0}
     keys = []
     for race in called:
@@ -551,10 +586,6 @@ def legislature_call_counts(fips: str, chamber: str, db: Session = Depends(get_d
 
 
 # ---- control of each state's legislature (the national map's colours) ------------------------------------------------------------------------------------------
-
-_CONTROL_TTL_SECONDS = 20
-_control_cache: dict = {}                              # year -> (time, payload)
-
 
 def _data_json(name: str) -> dict:
     try:
@@ -604,12 +635,51 @@ def state_control(chambers: list[dict]) -> dict:
     return {"control": control, "pending": any(not c["decided"] for c in partisan), "flip": flip, "flipped_chambers": flipped}
 
 
+@dataclass
+class _Chambers:
+    races: dict          # (state fips, chamber key) -> the chamber's general-election races of the cycle
+    snaps: dict          # race id -> newest statewide rows, called races only
+    families: dict       # race id -> {candidate id: party family}, called races only
+
+
+def _load_chambers(db: Session, chambers: list[tuple[str, str]]) -> _Chambers:
+    """The offices, races, results and candidates of many chambers, in a handful of queries instead of several per chamber."""
+    if not chambers:
+        return _Chambers({}, {}, {})
+    year = _year_of(db)
+    rows = (db.query(Office).filter(Office.state_fips.in_(sorted({f for f, _ in chambers})), Office.type.in_(sorted({_office_type(f, k) for f, k in chambers}, key=str)))
+            .order_by(Office.id).all())
+    by_state: dict[tuple, list[Office]] = {}
+    for o in rows:
+        by_state.setdefault((o.state_fips, o.type), []).append(o)
+    offices = {(f, k): _chamber_offices(by_state.get((f, _office_type(f, k)), []), f, k) for f, k in chambers}
+    days = {f: _general_day(f, year) for f, _ in chambers}
+    every = _general_races(db, sorted({o.id for group in offices.values() for o in group}), sorted(set(days.values())))
+    by_office: dict[int, list[Race]] = {}
+    for r in every:
+        by_office.setdefault(r.office_id, []).append(r)
+    races = {(f, k): sorted((r for o in group for r in by_office.get(o.id, []) if r.election_date == days[f]), key=lambda r: r.id)
+             for (f, k), group in offices.items()}
+    called = [r for group in races.values() for r in election_night_summary.displayed_general(group) if r.status == RaceStatus.CALLED]
+    ids = sorted({r.id for r in called})
+    snaps = election_night_summary.latest_statewide_by_race(db, ids)
+    families = election_night_summary.party_families(db, ids)
+    # An uncontested seat with no result row names its winner from its ballot: read those ballots together (the session keeps them on the races).
+    unawarded = [r.id for r in called if not _winner_families(snaps.get(r.id, []), families.get(r.id, {}), r.office.seats or 1)]
+    for start in range(0, len(unawarded), 500):
+        db.query(Race).options(selectinload(Race.candidates)).filter(Race.id.in_(unawarded[start:start + 500])).all()
+    return _Chambers(races, snaps, families)
+
+
 def legislature_control_payload(db: Session) -> dict:
     year = _year_of(db)
     manifest = _manifest(year)
     suffix = "" if year == SUPPORTED_YEAR else f"_{year}"
     base = _data_json(f"state_legislature_control{suffix}.json")
     balance = _data_json(f"state_legislature_balance{suffix}.json")
+    loaded = _load_chambers(db, [(s["fips"], c["key"]) for s in manifest["states"] for c in s["chambers"]
+                                 if c["key"] in ("upper", "lower") and f"{s['fips']}_{c['key']}" in base
+                                 and (balance.get(f"{s['fips']}_{c['key']}") or {}).get("seatsUp")])
     states = []
     for s in manifest["states"]:
         chambers = []
@@ -620,7 +690,7 @@ def legislature_control_payload(db: Session) -> dict:
             bal = balance.get(key)
             counts = None
             if bal and bal.get("seatsUp"):
-                counts, _total, _keys = _called_seats(db, s["fips"], c)
+                counts, _total, _keys = _called_seats(db, s["fips"], c, loaded)
             info = chamber_control(base[key], bal, counts)
             chambers.append({"key": c["key"], "name": c["name"], "totalSeats": base[key]["totalSeats"], "majoritySeats": base[key]["majoritySeats"],
                              **({"beforeSeats": {"DEM": base[key]["democratic"], "REP": base[key]["republican"], "OTHER": base[key]["other"]}} if not base[key].get("nonpartisan") else {}),
@@ -633,13 +703,7 @@ def legislature_control_payload(db: Session) -> dict:
 def state_legislative_control(db: Session = Depends(get_db)):
     """Who controls each state's legislature -- before the cycle's election and, as seats are called, after it -- for the State Legislative national map's colours
     (blue / red / purple, with the deeper shade and a FLIP label where control changed hands). Every figure comes from the sourced baseline plus accepted calls."""
-    import time
-    now = time.monotonic()
-    year = _year_of(db)
-    held = _control_cache.get(year)
-    if held is None or now - held[0] > _CONTROL_TTL_SECONDS:
-        held = _control_cache[year] = (now, legislature_control_payload(db))
-    return JSONResponse(held[1], headers={"Cache-Control": "no-cache"})
+    return JSONResponse(legislature_control_payload(db), headers={"Cache-Control": "no-cache"})
 
 
 @router.get("/api/state/{fips}/legislature/{chamber}/districts.geojson")

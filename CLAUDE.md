@@ -683,6 +683,17 @@ the CSS-side twins are `PARTY_DARK` in `dark_theme.py` (a test keeps the two equ
   The pins on the Local Elections map still show the winner's party. A city still to vote is the upcoming orange, partisan or not (2026-12-30: that map has no key, so the blue of "primary still to come" read as a Democratic win).
 **A key race's gold outline** is raised to the front of its layer (an observer in `map_app.js`), or the next state's border covers half of it.
 
+## Keep it fast (owner, 2027-01-01)
+- **No query per row.** An endpoint that walks states, races or chambers loads them together (`routes_state_legislative._load_chambers`, `election_night_summary.pending_general_runoffs`); check with a
+  statement count. A new column that is searched or joined on gets `index=True` in `app/models/` (`db._ensure_indexes` creates it on an existing database). **Say the order you want** (`.order_by`):
+  SQLite's order without one changes when an index is added.
+- **`app/services/response_cache.py`** holds the answers of the read-only map endpoints named in `CACHEABLE_PATH_RE` for at most 15 s and drops them as soon as the database changes. Add only
+  endpoints whose answer depends on the path, query, year header and database alone.
+- A static file asked for with its current `?v=` is cached for good (`static_freshness`); the portrait table is `/portrait-display.js`, never inlined in a page. Images in menus and lists are `loading="lazy"`.
+- The ~13 MB boundary bundles are fetched after the page has loaded, never preloaded from its head.
+- **A click repaints before the answer.** Switching office shows neutral states (`status: "LOADING"`, `placeholderNationalGeojson`), never the old office's colours or key; picking another race strips the
+  previous one's figures off the county shapes (`clearOtherRaceResults`: colour, hover box, key, multiselect; `map_transitions.js` fades from the last painted colour); a late answer must not paint over a newer choice. The other offices are asked for in the background and checked again when shown.
+
 ## Publishing to the live website (theelectionterminal.com)
 The site runs a separate copy on the owner's Windows server. **Changes here go live by themselves** (owner's decision, 2026-11-28): a scheduled
 task runs `scripts/auto_publish.py`, which publishes once program files have stayed unchanged for 10 seconds and no assistant is working (Claude

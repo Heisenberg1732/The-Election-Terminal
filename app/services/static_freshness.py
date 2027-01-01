@@ -11,8 +11,15 @@ import re
 VOLATILE_DATA = re.compile(r"^/static/data/[^/]*(_results|_polls|_candidates|_parties|_balance|referendum|ballot_stats|datasheet|live)[^/]*\.json$")
 
 
-def cache_control_for(path: str) -> str | None:
-    """The Cache-Control value for a /static path, or None when it is not static at all."""
+ONE_HOUR = "public, max-age=3600"
+FOREVER = "public, max-age=31536000, immutable"
+
+
+def cache_control_for(path: str, asked_version: str | None = None, current_version: str | None = None) -> str | None:
+    """The Cache-Control value for a /static path, or None when it is not static at all. An address that names the file's present version (`?v=` equal to it) can be
+    kept for good: a changed file is asked for under a new address."""
     if not path.startswith("/static/"):
         return None
-    return "no-cache" if VOLATILE_DATA.match(path) else "public, max-age=3600"
+    if VOLATILE_DATA.match(path):
+        return "no-cache"
+    return FOREVER if asked_version and asked_version == current_version else ONE_HOUR

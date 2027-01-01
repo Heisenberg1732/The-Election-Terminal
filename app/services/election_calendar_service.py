@@ -20,7 +20,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo, ZoneInfoNotFoundError
 
 from sqlalchemy import select
-from sqlalchemy.orm import Session
+from sqlalchemy.orm import Session, joinedload, selectinload
 
 from app.models.election import PollClose, Race, State, Office
 from app.services.calendar_service import without_empty_runoffs
@@ -163,7 +163,8 @@ def _us_events(db: Session) -> list[dict]:
 def _local_closes(db: Session) -> list[dict]:
     """The city elections' poll closings. The calendar's U.S. events leave cities out, but the world map counts them: they are polls in the country. A city runoff with nobody in it is not held."""
     races: dict[str, list[Race]] = defaultdict(list)
-    stmt = select(Race, Office.state_fips).join(Office, Race.office_id == Office.id).where(Office.state_fips.in_(LOCAL_PLACE_FIPS)).execution_options(all_election_years=True)
+    stmt = (select(Race, Office.state_fips).join(Office, Race.office_id == Office.id).where(Office.state_fips.in_(LOCAL_PLACE_FIPS))
+            .options(selectinload(Race.candidates), joinedload(Race.office)).execution_options(all_election_years=True))
     for race, fips in db.execute(stmt):
         races[fips].append(race)
     held = {(fips, race.election_date) for fips, rows in races.items() for race in without_empty_runoffs(rows)}

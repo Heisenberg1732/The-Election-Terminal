@@ -2542,7 +2542,7 @@ if (typeof PerformanceObserver !== 'undefined') {
   });
   observer.observe({ type: 'resource', buffered: true });
 }
-function warmNavigationOffice(office = currentNationalOfficeType) {
+function warmNavigationOffice(office = currentNationalOfficeType, priority = 'high') {
   if (window.NAVIGATION_BUNDLES_AFFORDABLE === false) return Promise.resolve();       // tablet/phone/slow link (see map.html): each state's own boundary file is fetched when opened instead
   const family = office === 'STATE_LEGISLATIVE' ? 'legislature' : isHouseType(office) ? 'house' : 'counties';
   if (navigationBundleCache[family]) return Promise.resolve();
@@ -2550,7 +2550,7 @@ function warmNavigationOffice(office = currentNationalOfficeType) {
   const request = navigationGeometryManifest().then(manifest => {
     const asset = manifest.bundles && manifest.bundles[family];
     if (!asset) return;
-    return fetch(asset.url, { priority: 'high' }).then(r => { if (!r.ok) throw new Error('Boundary preload unavailable'); return r.json(); })
+    return fetch(asset.url, { priority }).then(r => { if (!r.ok) throw new Error('Boundary preload unavailable'); return r.json(); })
       .then(maps => { navigationBundleCache[family] = maps; });
   }).catch(() => {}).finally(() => navigationBundleRequests.delete(family));
   navigationBundleRequests.set(family, request);
@@ -2603,7 +2603,13 @@ function warmNavigationState(fips) {
   }
 }
 navigationGeometryManifest().catch(() => {});
-warmNavigationOffice(new URLSearchParams(location.search).get('office') || currentNationalOfficeType);
+// Megabytes the first screen does not need: asked for once the page is up and the browser has a quiet moment. The House and legislature sets wait until their office is pointed at
+// (below); a state opened before its set has arrived fetches its own small file.
+const warmFirstBoundaries = () => {
+  const idle = window.requestIdleCallback || ((run) => setTimeout(run, 500));
+  idle(() => warmNavigationOffice(new URLSearchParams(location.search).get('office') || currentNationalOfficeType, 'low'), { timeout: 3000 });
+};
+if (document.readyState === 'complete') warmFirstBoundaries(); else window.addEventListener('load', warmFirstBoundaries, { once: true });
 document.addEventListener('pointerover', event => {
   const office = event.target.closest && event.target.closest('#national-office-toggle [data-office]');
   if (office) warmNavigationOffice(office.dataset.office);
@@ -3029,6 +3035,7 @@ const hasLocalElection = (properties) => !!properties.status && properties.statu
 function statusColor(feature) {
   if (currentNationalOfficeType === "PRES_GENERAL") return ELECTORAL_FILL;      // the electoral-vote map: every state grey until there is a result
   if (isPresidentialMap()) return STATUS_COLORS.UPCOMING;           // 2028: every state and the District hold the election, none has a result yet
+  if (feature.properties.status === "LOADING") return NO_RESULT_COLOR;      // the office has just been chosen and its answer is on the way
   if (currentNationalOfficeType === "STATE_LEGISLATIVE") return slegStatusColor(feature);
   // Margin Maps has no single office backing the national view (no race to
   // derive a status/key-race verdict from) — every state gets the same
@@ -3260,6 +3267,10 @@ function updateNationalLegend() {
       .join("");
     return;
   }
+  if (mode === "national" && !showingWorld && nationalGeojson && nationalGeojson.features.some((f) => f.properties.status === "LOADING")) {
+    nationalLegendPanelEl.classList.add("hidden");
+    return;
+  }
   if (mode === "national" && !showingWorld && nationalGeojson && currentNationalOfficeType === "STATE_LEGISLATIVE") {
     slegUpdateLegend();
     return;
@@ -3389,6 +3400,7 @@ function nationalTooltipHtml(props) {
     return `<strong>${props.name}</strong><br>${PRESIDENTIAL_MAPS[currentNationalOfficeType].tooltip}${when}`;
   }
   if (currentNationalOfficeType === "SWING_MAP") return `<strong>${props.name}</strong><br>Click to view 2024 → 2026 county swings`;
+  if (props.status === "LOADING") return `<strong>${props.name}</strong>`;
   if (currentNationalOfficeType === "STATE_LEGISLATIVE") return slegTooltipHtml(props);
   if (currentNationalOfficeType === "LOCAL_ELECTIONS" && !hasLocalElection(props)) return `<strong>${props.name}</strong>`;
   if (currentNationalOfficeType === "MARGIN_MAP") {
@@ -3551,6 +3563,40 @@ function fetchNationalGeojson(officeType = currentNationalOfficeType) {
   nationalGeojsonRequests.set(requestKey, request);
   return request.then(adopt);
 }
+
+// ---------- a switch of office that repaints before the server answers ----------
+const SPLIT_STATUS_OFFICES = ["SENATE", "SENATE_SPECIAL", "HOUSE", "HOUSE_SPECIAL", "GOVERNOR"];    // offices whose summaries arrive on their own (statuses.json)
+
+// What the national map shows the instant another office is chosen: what is already held for it, otherwise the same states, neutral and without figures.
+// Never the previous office's colours, key or hover boxes under the new heading.
+function placeholderNationalGeojson(officeType) {
+  if (nationalGeojsonCache[officeType]) return nationalGeojsonCache[officeType];
+  if (!nationalGeojson) return null;
+  return { ...nationalGeojson, features: nationalGeojson.features.map((f) => {
+    const p = f.properties;
+    return { ...f, properties: { fips: p.fips, name: p.name, has_voter_registration_data: p.has_voter_registration_data, has_party_voter_data: p.has_party_voter_data,
+      has_early_vote_data: p.has_early_vote_data, has_demographic_data: p.has_demographic_data, status: "LOADING" } };
+  }) };
+}
+
+// Senate, House and Governor are the usual switches: asked for once the open map is drawn, so the click has its answer already.
+let nationalPrefetchGeneration = -1;
+function prefetchNationalOffices() {
+  if (nationalPrefetchGeneration === nationalDataGeneration) return;
+  if (!nationalGeojson || nationalGeojson.features.length <= 40) return;      // nothing to share the state shapes with yet
+  nationalPrefetchGeneration = nationalDataGeneration;
+  const idle = window.requestIdleCallback || ((run) => setTimeout(run, 1200));
+  idle(() => {
+    ["SENATE", "HOUSE", "GOVERNOR"].forEach((office) => { fetchNationalGeojson(office).catch(() => {}); });
+    Object.values(chamberBalanceSet()).forEach((config) => { fetchChamberBalance(config).catch(() => {}); });      // the other chamber's seat bar is drawn with the click too
+  }, { timeout: 4000 });
+}
+document.addEventListener("pointerover", (event) => {
+  const link = event.target.closest && event.target.closest("#national-office-toggle [data-office]");
+  if (link && mode === "national" && !showingWorld && !activeCountryMap && SPLIT_STATUS_OFFICES.includes(link.dataset.office)) {
+    fetchNationalGeojson(link.dataset.office).catch(() => {});
+  }
+});
 
 // ---------- world map (landing screen) ----------
 //
@@ -29733,6 +29779,8 @@ function renderNational() {
     })
     .on("click", (event, d) => {
       if (isPresidentialMap()) return;                                  // the presidential maps are only maps
+      // Which states have figures or chambers is still on the way: say nothing rather than "no data".
+      if (d.properties.status === "LOADING" && ["VOTER_REGISTRATION", "EARLY_VOTE", "DEMOGRAPHIC_MAP", "STATE_LEGISLATIVE"].includes(currentNationalOfficeType)) return;
       if (currentNationalOfficeType === "LOCAL_ELECTIONS") {
         if (hasLocalElection(d.properties)) zoomIntoState(d.properties.fips, d.properties.name);
         return;
@@ -29798,6 +29846,7 @@ function renderNational() {
   syncLocalPins(projection);
   syncUsPresidentSidebar();
   requestAnimationFrame(positionUsNationalLegend);
+  prefetchNationalOffices();
 }
 
 // ---------- pins for the cities with a local election (the 2026 Local Elections map) ----------
@@ -30304,6 +30353,7 @@ function reportingBarHtml(pctReporting, { tooltip = false } = {}) {
 }
 
 function countyTooltipHtml(props) {
+  if (props.awaiting) return `<strong>${props.name}</strong>`;
   if (!props.has_results) {
     const estimate = props.votes_left_estimated && props.votes_left != null
       ? `<div class="tooltip-votes-left">~${props.votes_left.toLocaleString("en-US")} votes left (estimated, none counted yet)</div>` : "";
@@ -31042,6 +31092,21 @@ function renderCounties(geojson, fips = currentStateFips) {
 
 const countyGeometryRequests = new Map();
 let countyPaintRequestSeq = 0;
+// Another race has been chosen and its counties are on the way: the shapes stay, and the previous race's figures come off them at once -- colour, hover box, key and
+// multiselect together (map_transitions.js fades the colour). Each shape gets a new datum, so what is held for the previous race is not touched.
+function clearOtherRaceResults(raceId) {
+  const onScreen = countyLayer.attr('data-result-race');
+  if (!onScreen || onScreen === String(raceId)) return;
+  const paths = countyLayer.selectAll('path.county-path')
+    .datum((f) => ({ ...f, properties: { fips: f.properties.fips, name: f.properties.name, awaiting: true } }))
+    .attr('fill', NO_RESULT_COLOR);
+  countyLayer.attr('data-result-race', '');
+  lastCountyFeatures = paths.data();
+  lastCountyGeojsonSummary = null;
+  tooltip.style.display = 'none';
+  updateShadeKey();
+  renderMultiselectSummary();
+}
 function mergeSubdivisionGeometry(geometry, values) {
   if (!Array.isArray(geometry?.features) || !Array.isArray(values?.features)) throw new Error('Invalid subdivisions');
   const shapes = new Map(geometry.features.map(f => [String(f.properties.fips), f]));
@@ -31107,6 +31172,7 @@ function loadCounties(fips, raceId, render = true, readyToPaint = null) {
   // 2026-09-19 once the backend stopped needing it -- see git history for
   // that version if reviving state-specific caching is ever needed again.)
   const key = countyCacheKey(fips, raceId);
+  if (seq !== -1 && raceId && !countyGeojsonCache[key]) clearOtherRaceResults(raceId);
   if (render && mode === "state" && currentStateFips === fips) syncSubdivisionControl(fips);     // a prefetch of another state never touches the control on screen
   // The no-race-selected view (raceId null) never carries live results —
   // has_results is always false without a race_id, see state_counties_
@@ -33089,6 +33155,7 @@ function continuousShadeKeyBandsHtml(targetRgb, min, max, formatValue) {
 // "Shade Key" is ever on screen, its content simply swapped by context.
 function updateShadeKey() {
   if (currentNationalOfficeType === "SWING_MAP") { marginLegendPanelEl?.classList.add("hidden"); return; }
+  if (mode === "state" && lastCountyFeatures.some((f) => f.properties.awaiting)) { marginLegendPanelEl?.classList.add("hidden"); return; }      // the chosen race's key comes with its counties
   if (mode === "state" && isHouseOfficeType(currentNationalOfficeType) && houseView === "districts") {
     // The district overview's own key: one row per colour its districts actually show (holds, pickups, leads, statuses) -- no cities, no capitals, no candidate shades.
     const features = currentDistrictsGeojson ? currentDistrictsGeojson.features : [];
@@ -33727,6 +33794,11 @@ function renderMultiselectSummary() {
   const nounSingular = countyNoun(currentStateFips);
   const nounPlural = countyNoun(currentStateFips, { plural: true });
 
+  if (selected.some((f) => f.properties.awaiting)) {      // the chosen race's figures are on the way
+    multiselectTotalsEl.innerHTML = "";
+    return;
+  }
+
   if (!selected.length) {
     multiselectTotalsEl.innerHTML = `<p class="hint">Click ${nounPlural} on the map to add them.</p>`;
     return;
@@ -33916,6 +33988,7 @@ function showCountyDetail(countyFips, countyName, props = {}) {
   const generation = ++countyDetailRequestGeneration;
   const stateFips = currentStateFips;
   const raceId = selectedRaceId;
+  if (props.awaiting) { countyDetailEl.innerHTML = `<h4>${countyName}</h4>`; return; }      // its figures are on the way
   if (countyColorMode === "VOTES_LEFT") {
     // Results are deliberately suppressed while this shading is active --
     // this mode is about the outstanding-vote estimate itself (see
@@ -35402,8 +35475,19 @@ document.querySelectorAll("#national-office-toggle [data-office]").forEach((btn)
     if (window.location.pathname + window.location.search !== officeUrl) {
       window.history.replaceState(window.history.state, "", officeUrl);
     }
-    fetchNationalGeojson(currentNationalOfficeType).then(() => {
-      if (mode === "national") renderNational();
+    const office = currentNationalOfficeType;
+    const held = !!nationalGeojsonCache[office];
+    if (mode === "national" && !showingWorld && !activeCountryMap && nationalGeojson) {
+      nationalGeojson = placeholderNationalGeojson(office);
+      renderNational();
+    }
+    fetchNationalGeojson(office).then(() => {
+      if (mode !== "national" || currentNationalOfficeType !== office) return;      // another office has been chosen since
+      renderNational();
+      // Painted from what was held: ask once more, and repaint only what has changed since.
+      if (held && SPLIT_STATUS_OFFICES.includes(office)) refreshNationalStatuses(office, electionNightViewKey());
+    }).catch(() => {
+      if (mode === "national" && currentNationalOfficeType === office) showBanner("National map unavailable. Select it again to retry.");
     });
   });
 });
@@ -35974,9 +36058,7 @@ function zoomOutToNational() {
   if (nationalLayer.attr('data-office') !== returningOffice && nationalGeojson) {
     // A different office may have been selected inside the state. Never
     // briefly present the previous office's colours/calls as this one's.
-    nationalGeojson = nationalGeojsonCache[returningOffice] || { ...nationalGeojson,
-      features: nationalGeojson.features.map(f => ({ ...f,
-        properties: { fips: f.properties.fips, name: f.properties.name, status: 'LOADING' } })) };
+    nationalGeojson = placeholderNationalGeojson(returningOffice);
   }
   renderNational(); // restore the chamber bar and reserved layout before waiting for results
   fetchNationalGeojson(returningOffice).then(() => {
@@ -36281,6 +36363,7 @@ function loadDistrictCounties(fips, districtFips, raceId, force = false, readyTo
   };
   const whenReady = geojson => readyToPaint ? readyToPaint.then(() => paint(geojson)) : paint(geojson);
   const key = sleg.active ? slegCountiesKey(fips, districtFips, raceId) : `${fips}:${districtFips}:${raceId || ''}:${officeType}${subdivisionCacheSuffix(fips)}`;
+  if (raceId && String(raceId) === String(selectedRaceId) && !districtCountiesCache[key]) clearOtherRaceResults(raceId);
   if (force && districtCountiesCache[key]) whenReady(districtCountiesCache[key]);
   return fetchDistrictCounties(fips, districtFips, raceId, officeType, force).then(whenReady);
 }

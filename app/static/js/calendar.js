@@ -163,7 +163,7 @@
       const cy = dt.getUTCFullYear(), cm = dt.getUTCMonth() + 1, cd = dt.getUTCDate();
       const k = key(cy, cm, cd), evs = byDay.get(k) || [];
       const inMonth = cm === m;
-      const chips = evs.slice(0, MAX_CHIPS).map((e) => `<span class="cal-chip" title="${esc(e.country)} — ${esc(titleOf(e))}">${e.flag ? `<img src="/static/images/flags/${esc(e.flag)}" alt="">` : ""}<span>${esc(e.country)}: ${esc(titleOf(e))}</span></span>`).join("");
+      const chips = evs.slice(0, MAX_CHIPS).map((e) => `<span class="cal-chip" title="${esc(e.country)} — ${esc(titleOf(e))}">${e.flag ? `<img loading="lazy" decoding="async" src="/static/images/flags/${esc(e.flag)}" alt="">` : ""}<span>${esc(e.country)}: ${esc(titleOf(e))}</span></span>`).join("");
       const more = evs.length > MAX_CHIPS ? `<span class="cal-more">+${evs.length - MAX_CHIPS} more</span>` : "";
       const label = `${longDate(k)}${k === todayKey ? ", today" : ""}${evs.length ? `, ${evs.length} election${evs.length === 1 ? "" : "s"}` : ", no elections recorded"}`;
       cells.push(`<button type="button" role="gridcell" class="cal-cell${inMonth ? "" : " cal-out"}${k === todayKey ? " cal-today" : ""}${k === selected ? " cal-selected" : ""}" data-date="${k}" tabindex="${k === selected ? 0 : -1}" aria-label="${esc(label)}" aria-selected="${k === selected}"><span class="cal-num">${cd}${k === todayKey ? '<i class="cal-today-mark">Today</i>' : ""}</span>${chips}${more}</button>`);
@@ -204,7 +204,7 @@
       }
       // A settled date needs no label; only one still open (expected, deadline, if required...) says so.
       const statusNote = e.status && e.status !== "scheduled" && e.status !== "confirmed" ? `<span class="cal-status">${esc(e.status)}</span>` : "";
-      parts.push(`<section class="cal-event"><div class="cal-event-title">${e.flag ? `<img src="/static/images/flags/${esc(e.flag)}" alt="">` : ""}<strong>${esc(e.country)}</strong> ${statusNote}</div><div>${esc(titleOf(e))}</div>${e.link ? `<a class="cal-view" href="${esc(e.link)}">${e.iso3 === "USA" ? "View the U.S. map" : "View this election"} &rarr;</a>` : ""}${closeHtml}</section>`);
+      parts.push(`<section class="cal-event"><div class="cal-event-title">${e.flag ? `<img loading="lazy" decoding="async" src="/static/images/flags/${esc(e.flag)}" alt="">` : ""}<strong>${esc(e.country)}</strong> ${statusNote}</div><div>${esc(titleOf(e))}</div>${e.link ? `<a class="cal-view" href="${esc(e.link)}">${e.iso3 === "USA" ? "View the U.S. map" : "View this election"} &rarr;</a>` : ""}${closeHtml}</section>`);
     });
     // Undated planning entries do not belong to the selected calendar day.
     // Keep them in the catalogue/API, without repeating a global list here.

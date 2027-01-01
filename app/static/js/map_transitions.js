@@ -114,7 +114,7 @@
       shadeFrame = null;
       if (ticket !== sequence || !motionAllowed()) return;
       for (const el of shapes(svg)) {
-        const from = byNode.get(el) || byUnit.get(unitKey(el))
+        const from = targets.get(el) || byNode.get(el) || byUnit.get(unitKey(el))      // already repainted once: carry on from that colour, never back to the first
           || (electionChange ? NO_RESULT_COLOR : null);
         const to = el.getAttribute("fill");
         if (!from || !to || from === "none" || to === "none" || targets.get(el) === to) continue;

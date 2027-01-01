@@ -121,6 +121,24 @@ def _ensure_columns() -> None:
                 conn.execute(text(f'ALTER TABLE "{table.name}" ADD COLUMN "{column.name}" {col_type}'))
 
 
+def _ensure_indexes() -> None:
+    """Creates any index a model declares that the database does not hold yet: create_all never adds one to an existing table.
+    Columns must exist first; never rewrite or delete historical data. Never follow this with ANALYZE or PRAGMA optimize: the
+    statistics they write once made the national map take eight times as long."""
+    from sqlalchemy import text
+
+    existing = None
+    if engine.dialect.name == "sqlite":
+        with engine.connect() as conn:
+            existing = set(conn.execute(text("SELECT name FROM sqlite_master WHERE type='index'")).scalars())
+    for table in Base.metadata.sorted_tables:
+        for index in table.indexes:
+            if existing is None:
+                index.create(bind=engine, checkfirst=True)
+            elif index.name not in existing:
+                index.create(bind=engine, checkfirst=False)
+
+
 def init_db(max_attempts: int = 8, retry_delay_seconds: float = 3.0) -> None:
     """Creates any missing tables — retries on connection failure instead of
     raising on the first attempt.
@@ -143,22 +161,7 @@ def init_db(max_attempts: int = 8, retry_delay_seconds: float = 3.0) -> None:
         try:
             Base.metadata.create_all(bind=engine)
             _ensure_columns()
-            # create_all does not add an index to an already existing table.
-            # Columns must exist first; never rewrite or delete historical data.
-            table = election.ResultSnapshot.__table__
-            existing_indexes = None
-            if engine.dialect.name == "sqlite":
-                from sqlalchemy import text
-                with engine.connect() as conn:
-                    existing_indexes = set(conn.execute(text(
-                        "SELECT name FROM sqlite_master WHERE type='index' AND tbl_name='result_snapshots'"
-                    )).scalars())
-            for index in table.indexes:
-                if index.name in {"ix_result_snapshots_authority", "ix_result_snapshots_statewide_provider"}:
-                    if existing_indexes is None:
-                        index.create(bind=engine, checkfirst=True)
-                    elif index.name not in existing_indexes:
-                        index.create(bind=engine, checkfirst=False)
+            _ensure_indexes()
             return
         except Exception as exc:
             last_error = exc

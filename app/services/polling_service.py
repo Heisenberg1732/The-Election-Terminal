@@ -462,6 +462,16 @@ def average_generic_ballot(db: Session) -> dict | None:
     }
 
 
+def average_topic_polls(db: Session, topics: list[str]) -> dict[str, dict | None]:
+    """average_topic_poll for several series, reading their polls and responses together."""
+    polls: dict[str, list[TopicPoll]] = {topic: [] for topic in topics}
+    for poll in db.query(TopicPoll).filter(TopicPoll.topic.in_(topics)).order_by(TopicPoll.field_end_date.desc()).all():
+        polls[poll.topic].append(poll)
+    ids = [p.id for group in polls.values() for p in group]
+    responses = db.query(TopicPollResponse).filter(TopicPollResponse.poll_id.in_(ids)).all() if ids else []
+    return {topic: _topic_average(group, responses) for topic, group in polls.items()}
+
+
 def average_topic_poll(db: Session, topic: str) -> dict | None:
     """Same real-polls-only averaging as average_polling/average_generic_ballot,
     for a TopicPoll series (presidential approval, an organization's
@@ -476,15 +486,18 @@ def average_topic_poll(db: Session, topic: str) -> dict | None:
     approval tracker is just as real-time-sensitive as a horserace poll,
     even with no partisan-lean correction to stack it with here).
     """
-    polls = db.query(TopicPoll).filter(TopicPoll.topic == topic).order_by(TopicPoll.field_end_date.desc()).all()
+    return average_topic_polls(db, [topic])[topic]
+
+
+def _topic_average(polls: list[TopicPoll], responses: list[TopicPollResponse]) -> dict | None:
     if not polls:
         return None
 
-    poll_ids = [p.id for p in polls]
-    responses = db.query(TopicPollResponse).filter(TopicPollResponse.poll_id.in_(poll_ids)).all()
+    own = {p.id for p in polls}
     responses_by_poll: dict[int, dict[str, float]] = {}
     for r in responses:
-        responses_by_poll.setdefault(r.poll_id, {})[r.label] = r.pct
+        if r.poll_id in own:
+            responses_by_poll.setdefault(r.poll_id, {})[r.label] = r.pct
 
     sums: dict[str, float] = {}
     weight_sums: dict[str, float] = {}

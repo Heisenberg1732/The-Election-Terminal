@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import functools
+import hashlib
 import json
 import logging
 import re
@@ -16,7 +17,7 @@ from fastapi.responses import RedirectResponse, Response
 from app.geo.display_geometry import GeometryJSONResponse as JSONResponse
 from fastapi.templating import Jinja2Templates
 from sqlalchemy import case, func
-from sqlalchemy.orm import Session, joinedload, defer, object_session
+from sqlalchemy.orm import Session, joinedload, selectinload, defer, object_session
 from starlette.requests import Request
 
 from app.db import get_db
@@ -125,19 +126,6 @@ def _remote_available(request) -> bool:
 templates.env.globals['remote_available'] = _remote_available
 
 
-def _navigation_preloads():
-    """Early fetch hints for geometry only; never preload live result values."""
-    path = _STATIC_DIR / 'data/navigation/manifest.json'
-    try:
-        manifest = json.loads(path.read_bytes())
-        return [manifest['bundles'][family]['url'] for family in ('counties', 'house', 'legislature')]
-    except (OSError, ValueError, KeyError, TypeError):
-        return []  # fresh installs retain the ordinary API fallback
-
-
-templates.env.globals['navigation_preloads'] = _navigation_preloads
-
-
 def _legislative_manifest() -> dict:
     """The source-backed election manifest of the upcoming legislative elections (ingestion/build_legislative_manifest.py), read per request so a rebuilt
     manifest shows on the next page load; an unreadable/missing file means no such elections are offered."""
@@ -153,7 +141,30 @@ def _portrait_display():
     from app.services.portrait_display import display
     return display()
 
-templates.env.globals['portrait_display'] = _portrait_display
+_portrait_script_held: tuple = (None, b"", "")          # (the table it was written from, the script, its version)
+
+
+def _portrait_script() -> tuple[bytes, str]:
+    """The portrait table as a script of its own, and a version that changes with its contents. Printed into every page it was two thirds of the page, fetched again each
+    time; as a file the browser keeps it."""
+    global _portrait_script_held
+    table = _portrait_display()
+    held, body, version = _portrait_script_held
+    if held is not table:
+        body = ("window.PORTRAIT_DISPLAY = " + json.dumps(table, sort_keys=True, separators=(",", ":")) + ";\n").encode("ascii")
+        version = hashlib.sha1(body).hexdigest()[:16]
+        _portrait_script_held = (table, body, version)
+    return body, version
+
+
+templates.env.globals['portrait_script_url'] = lambda: "/portrait-display.js?v=" + _portrait_script()[1]
+
+
+@router.get("/portrait-display.js", include_in_schema=False)
+def portrait_display_script(v: str = ""):
+    body, version = _portrait_script()
+    keep = "public, max-age=31536000, immutable" if v == version else "no-cache"      # only the address that names these contents may be kept for good
+    return Response(content=body, media_type="text/javascript; charset=utf-8", headers={"Cache-Control": keep})
 
 
 
@@ -252,6 +263,10 @@ def _state_summaries(
     races_by_state: dict[str, list[Race]] = {}
     for r in q.all():
         races_by_state.setdefault(r.office.state_fips, []).append(r)
+    # A city's rounds are judged by who is in them (an empty runoff is not held): read every city ballot at once; the session keeps them on the races.
+    city_races = [r.id for fips, group in races_by_state.items() if fips in LOCAL_PLACE_FIPS for r in group]
+    if city_races:
+        db.query(Race).options(selectinload(Race.candidates)).filter(Race.id.in_(city_races)).all()
 
     poll_closes_by_state: dict[str, list[PollClose]] = {}
     for pc in db.query(PollClose).filter(PollClose.state_fips.in_(state_fips_list)).all():
@@ -1312,8 +1327,9 @@ def polls_page(request: Request, db: Session = Depends(get_db)):
             "entries": None,
             "single_card": {"href": "/polls/generic-ballot", "title": "Generic Congressional Ballot", "candidates": generic_ballot_candidates},
         })
-    for topic, label in (TOPIC_LABELS.items() if year == US_POLL_YEARS[0] else ()):
-        result = polling_service.average_topic_poll(db, topic)
+    topics = polling_service.average_topic_polls(db, list(TOPIC_LABELS)) if year == US_POLL_YEARS[0] else {}
+    for topic, label in (TOPIC_LABELS.items() if topics else ()):
+        result = topics[topic]
         if result is None:
             continue
         misc_groups.append({
@@ -1740,6 +1756,7 @@ def state_races(
         .options(joinedload(Race.office))
         .filter(Office.state_fips == fips, Office.type != OfficeType.HYPOTHETICAL_MARGIN,
                 Office.type.notin_(STATE_LEGISLATIVE_OFFICE_TYPES))
+        .order_by(Race.id)         # the order the rows were entered in, whichever index finds them
     )
     if election_type is not None:
         q = q.filter(Race.election_type == election_type)
@@ -1901,6 +1918,8 @@ def state_counties_geojson(
     # re-run once per county).
     advanced_names = _runoff_advanced_names(db, race) if race is not None else None
     is_blanket = _is_blanket_primary(race)
+    if race is not None:
+        race.candidates        # the whole ballot in one query: each snapshot's .candidate below then comes from the session
     # A real, confirmed gap this closes (2026-08-21): ingestion/
     # finalize_stale_primaries.py only ever flips is_final on a race's
     # STATEWIDE snapshot (the source's own winner/advanced call, for an

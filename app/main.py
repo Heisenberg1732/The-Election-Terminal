@@ -14,7 +14,7 @@ from fastapi import FastAPI, Request
 from fastapi.responses import FileResponse, PlainTextResponse, Response
 from fastapi.staticfiles import StaticFiles
 
-from app.services import data_generations, security, static_freshness
+from app.services import data_generations, response_cache, security, static_freshness
 from app.services.broadcast_relay import relay as broadcast_relay
 from app.geo.display_geometry import prepared_file
 from starlette.middleware.gzip import GZipMiddleware
@@ -29,7 +29,7 @@ from app.services.michigan_municipal_updater import run_forever as run_michigan_
 from app.services.nz_results_updater import run_forever as run_nz_results_forever
 from app.services.ak_rcv_updater import run_forever as run_ak_rcv_forever
 
-from app.db import SessionLocal, init_db
+from app.db import SessionLocal, engine, init_db
 from app.services.ballot_stats_updater import run_forever as run_ballot_stats_forever
 from app.services.boot_check import maybe_trigger_boot_check
 from app.services.general_candidate_derivation import run_full_sweep
@@ -138,6 +138,7 @@ async def lifespan(app: FastAPI):
     if broadcast_relay.enabled:
         jobs.spawn_loop('broadcast_relay', broadcast_relay.run_forever)
     init_db()
+    response_cache.cache.enable(engine.url.database if engine.dialect.name == "sqlite" else None)
     if maybe_trigger_boot_check():
         print("Boot check triggered in the background — see scripts/logs/boot_check_*.log")
     # routes_map.state_geometries() (shapefile read + simplify) measured at
@@ -299,6 +300,7 @@ async def lifespan(app: FastAPI):
         # job, waits for the tasks, and then waits a bounded time for the tracked worker threads, reporting any that outlive the deadline (CODEBASE_AUDIT.md A16)
         # -- so a quick restart cannot silently overlap an old writer with a new one.
         await jobs.shutdown()
+        response_cache.cache.disable()
         await broadcast_relay.stop()
         await _close_provider(provider)
 
@@ -325,6 +327,8 @@ app.add_middleware(security.JsonMarkupMiddleware)
 # (non-localhost) page load.
 # compresslevel 4: the default (9) spent ~8 s compressing a 15 MB House district list for ~5% smaller output.
 app.add_middleware(GZipMiddleware, minimum_size=500, compresslevel=4)
+# Just outside compression: the maps' own data answers are kept, already compressed, until the database changes (app/services/response_cache.py).
+app.add_middleware(response_cache.ResponseCacheMiddleware)
 
 
 DATA_PREFIX = "/static/data/"
@@ -420,7 +424,9 @@ async def _cache_static_assets(request: Request, call_next):
     if generation_response is not None:
         return generation_response
     response = await call_next(request)
-    cache_control = static_freshness.cache_control_for(request.url.path)
+    path, version = request.url.path, request.query_params.get("v")
+    current = routes_map._static_version(path[len("/static/"):]) if version and path.startswith("/static/") and response.status_code in (200, 304) else None
+    cache_control = static_freshness.cache_control_for(path, version, current)
     if cache_control:
         response.headers["Cache-Control"] = cache_control      # results built in the background: revalidated; everything else: one hour (A10)
     return response

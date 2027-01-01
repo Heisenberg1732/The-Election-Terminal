@@ -50,22 +50,27 @@ def fetch_general_turnout_from_county_results(
     service's per-county baseline is; the state TOTAL is what's needed
     here, so unmatched-county rows still count toward it.
     """
+    return _county_result_totals(db, state_fips, office_type, [year]).get(year)
+
+
+def _county_result_totals(db: Session, state_fips: str, office_type: OfficeType, years: list[int]) -> dict[int, int]:
+    """{year: whole-state total} for those of `years` that have county results, in one query."""
     historical_office = _OFFICE_TO_HISTORICAL.get(office_type)
     if historical_office is None:
-        return None
+        return {}
     rows = (
         db.query(HistoricalCountyResult)
         .filter(
             HistoricalCountyResult.state_fips == state_fips,
             HistoricalCountyResult.office_type == historical_office,
-            HistoricalCountyResult.year == year,
+            HistoricalCountyResult.year.in_(years),
         )
         .all()
     )
-    if not rows:
-        return None
-    total = sum((r.rep_votes or 0) + (r.dem_votes or 0) + (r.other_votes or 0) for r in rows)
-    return total if total > 0 else None
+    totals: dict[int, int] = {}
+    for r in rows:
+        totals[r.year] = totals.get(r.year, 0) + (r.rep_votes or 0) + (r.dem_votes or 0) + (r.other_votes or 0)
+    return {year: total for year, total in totals.items() if total > 0}
 
 
 def fetch_historical_turnout(
@@ -164,24 +169,33 @@ def _candidate_years(year: int) -> list[int]:
     return [year] + [y for y in _MIDTERM_YEARS if y != year and y <= year]
 
 
-def _historical_votes_for_year(db: Session, race: Race, state_fips: str, year: int) -> int | None:
-    """The real historical baseline for this one specific year -- None if
-    this exact year has no sourced data for this state/office/party (a
+def _historical_votes(db: Session, race: Race, state_fips: str, years: list[int]) -> int | None:
+    """The real historical baseline of the first of `years` that has sourced data for this state/office/party -- None if none has (a
     real, common gap: e.g. Delaware's Senate/Governor seats simply weren't
     up in 2022 at all -- see project_expected_turnout_for_race's own
-    caller, which retries this across _candidate_years rather than giving
-    up on a single missed year)."""
-    if race.election_type == ElectionType.GENERAL:
-        historical_votes = fetch_general_turnout_from_county_results(db, state_fips, race.office.type, year)
-        if historical_votes is None:
-            row = fetch_historical_turnout(db, state_fips, ElectionType.GENERAL, year, party=None)
-            historical_votes = row.turnout_votes if row else None
-        return historical_votes
+    caller, which passes every _candidate_years year rather than giving
+    up on a single missed year). All the years are read at once."""
+    general = race.election_type == ElectionType.GENERAL
+    county = _county_result_totals(db, state_fips, race.office.type, years) if general else {}
+    if years[0] in county:
+        return county[years[0]]
     # PRIMARY: always keyed by the race's own party (None only for a
     # genuine blanket primary) — see module docstring; open vs. closed
     # never changes which historical row is the right match.
-    row = fetch_historical_turnout(db, state_fips, ElectionType.PRIMARY, year, party=race.party)
-    return row.turnout_votes if row else None
+    turnout: dict[int, int | None] = {}
+    for row in (db.query(HistoricalTurnout)
+                .filter(HistoricalTurnout.state_fips == state_fips,
+                        HistoricalTurnout.election_type == (ElectionType.GENERAL if general else ElectionType.PRIMARY),
+                        HistoricalTurnout.year.in_(years), HistoricalTurnout.party == (None if general else race.party))
+                .order_by(HistoricalTurnout.id).all()):
+        turnout.setdefault(row.year, row.turnout_votes)
+    for year in years:
+        votes = county.get(year)
+        if votes is None:
+            votes = turnout.get(year)
+        if votes is not None:
+            return votes
+    return None
 
 
 def project_expected_turnout_for_race(db: Session, race: Race, year: int = 2022) -> int | None:
@@ -224,11 +238,7 @@ def project_expected_turnout_for_race(db: Session, race: Race, year: int = 2022)
     # actually district-apportioned here.
     is_district_race = race.office.type in (OfficeType.HOUSE, OfficeType.HOUSE_SPECIAL, OfficeType.STATE_HOUSE)
 
-    historical_votes = None
-    for y in _candidate_years(year):
-        historical_votes = _historical_votes_for_year(db, race, state_fips, y)
-        if historical_votes is not None:
-            break
+    historical_votes = _historical_votes(db, race, state_fips, _candidate_years(year))
     if historical_votes is None:
         return None
 
