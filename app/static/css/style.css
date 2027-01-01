@@ -4384,6 +4384,10 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 #brazil-candidate-list .reporting, #nigeria-candidate-list .reporting, #taiwan-county-detail .reporting { font-size: 0.75rem; color: #888; margin-top: 0.3rem; }
 .county-panel .expected-votes-left { font-size: 0.75rem; color: #888; font-style: italic; margin-top: 0.15rem; }
 #taiwan-county-detail .expected-votes-left, #spain-province-detail .expected-votes-left, #angola-province-detail .expected-votes-left, #nigeria-unit-detail .expected-votes-left { font-size: 0.75rem; color: #888; font-style: italic; margin-top: 0.15rem; }
+/* The count block of an election still to come looks the same on every panel and card, whatever the map (the lists of ids above cover only some). */
+:is(#county-panel, #race-selector) .upcoming-count .reporting-bar { height: 5px; background: #e5e5e5; border-radius: 3px; overflow: hidden; margin-top: 0.6rem; }
+:is(#county-panel, #race-selector) .upcoming-count .reporting { font-size: 0.75rem; color: #888; margin-top: 0.3rem; }
+:is(#county-panel, #race-selector) .upcoming-count .expected-votes-left { font-size: 0.75rem; color: #888; font-style: italic; margin-top: 0.15rem; }
 /* The primary (not supplementary) content of the county-detail panel while
    "Votes Left" shading is active -- see showCountyDetail's VOTES_LEFT
    branch, which suppresses the normal results display entirely in favor of
