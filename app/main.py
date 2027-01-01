@@ -126,6 +126,11 @@ def _warm_us_summary() -> None:
         routes_map._cached_pending_runoffs(db)
 
 
+def _warm_calendar() -> None:
+    with SessionLocal() as db:
+        routes_calendar._catalogue(db)
+
+
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     jobs.reset()
@@ -162,6 +167,8 @@ async def lifespan(app: FastAPI):
     jobs.spawn_once("startup_catchup_sweep", _startup_catchup_sweep)
     # Warms the runoff count behind the world map's United States colour so the first visitor isn't held on gray.
     jobs.spawn_once("us_summary_warmup", lambda: jobs.to_thread("us_summary_warmup", _warm_us_summary))
+    # The world map is coloured by the calendar's closing times, so it is built before the first visitor asks.
+    jobs.spawn_once("calendar_warmup", lambda: jobs.to_thread("calendar_warmup", _warm_calendar))
     provider =get_results_provider()
     provider.start_background_tasks()
     jobs.spawn_loop("live_results", lambda: run_forever(SessionLocal, provider, routes_live.manager.broadcast))
