@@ -2612,11 +2612,11 @@ const warmFirstBoundaries = () => {
 if (document.readyState === 'complete') warmFirstBoundaries(); else window.addEventListener('load', warmFirstBoundaries, { once: true });
 document.addEventListener('pointerover', event => {
   const office = event.target.closest && event.target.closest('#national-office-toggle [data-office]');
-  if (office) warmNavigationOffice(office.dataset.office);
+  if (office) warmNavigationOffice(office.dataset.office, 'low');      // low: a state opened meanwhile must not queue behind megabytes it does not need
 });
 document.addEventListener('click', event => {
   const office = event.target.closest && event.target.closest('#national-office-toggle [data-office]');
-  if (office) warmNavigationOffice(office.dataset.office);
+  if (office) warmNavigationOffice(office.dataset.office, 'low');      // low: a state opened meanwhile must not queue behind megabytes it does not need
 }, true);
 // "Subdivision by": COUNTY (the default) or MUNICIPALITY, offered only for the states /api/subdivisions lists (NJ, PA, IL, NY, MI, OH, AR, WI, MN). The municipal map is the same map with a different
 // unit: /api/state/{fips}/municipalities.geojson returns features with the county features' own properties, so shading, tooltips, the key and the detail panel need no second code path.
@@ -31094,11 +31094,12 @@ const countyGeometryRequests = new Map();
 let countyPaintRequestSeq = 0;
 // Another race has been chosen and its counties are on the way: the shapes stay, and the previous race's figures come off them at once -- colour, hover box, key and
 // multiselect together (map_transitions.js fades the colour). Each shape gets a new datum, so what is held for the previous race is not touched.
+const RACE_FREE_PROPERTIES = ["fips", "name", "registered_voters", "unit_type", "population_estimate", "population_describes_shape", "population_year"];   // the place itself: the 3D view's heights
 function clearOtherRaceResults(raceId) {
   const onScreen = countyLayer.attr('data-result-race');
   if (!onScreen || onScreen === String(raceId)) return;
   const paths = countyLayer.selectAll('path.county-path')
-    .datum((f) => ({ ...f, properties: { fips: f.properties.fips, name: f.properties.name, awaiting: true } }))
+    .datum((f) => ({ ...f, properties: { ...Object.fromEntries(RACE_FREE_PROPERTIES.filter((k) => k in f.properties).map((k) => [k, f.properties[k]])), awaiting: true } }))
     .attr('fill', NO_RESULT_COLOR);
   countyLayer.attr('data-result-race', '');
   lastCountyFeatures = paths.data();
@@ -31155,6 +31156,7 @@ function loadCounties(fips, raceId, render = true, readyToPaint = null) {
     dissolveSubdivisions(fips, municipal);
     renderCounties(geojson, fips);
     countyLayer.attr('data-result-race', raceId || '').attr('data-subdivision', municipal ? 'municipal' : 'county');
+    refillCountyCard(geojson);
     if (!municipal) warmMunicipalElection(fips, raceId || null);
     if (fips === "02" && raceId) attachAlaskaDistrictTurnout(geojson, fips, raceId);
     return geojson;
@@ -33984,11 +33986,26 @@ function renderMultiselectSummary() {
 // synchronously and has no use for a full results fetch. Optional/defaulted
 // so every other caller of this function is unaffected.
 let countyDetailRequestGeneration = 0;
+let awaitedCountyCard = null;      // a county clicked while its race's figures were on the way
+function refillCountyCard(geojson) {
+  const waiting = awaitedCountyCard;
+  if (!waiting || waiting.generation !== countyDetailRequestGeneration || waiting.raceId !== selectedRaceId) return;
+  const feature = (geojson.features || []).find((f) => f.properties.fips === waiting.fips);
+  if (!feature) return;
+  awaitedCountyCard = null;
+  showCountyDetail(feature.properties.fips, feature.properties.name, feature.properties);
+}
+
 function showCountyDetail(countyFips, countyName, props = {}) {
   const generation = ++countyDetailRequestGeneration;
   const stateFips = currentStateFips;
   const raceId = selectedRaceId;
-  if (props.awaiting) { countyDetailEl.innerHTML = `<h4>${countyName}</h4>`; return; }      // its figures are on the way
+  // These two cards are read from the map's own figures, which are still on the way: filled when they land (refillCountyCard). Any other card asks the server itself, as ever.
+  if (props.awaiting && (countyColorMode === "VOTES_LEFT" || subdivisionIsMunicipal())) {
+    countyDetailEl.innerHTML = `<h4>${countyName}</h4>`;
+    awaitedCountyCard = { fips: countyFips, raceId, generation };
+    return;
+  }
   if (countyColorMode === "VOTES_LEFT") {
     // Results are deliberately suppressed while this shading is active --
     // this mode is about the outstanding-vote estimate itself (see
@@ -36348,6 +36365,7 @@ function loadDistrictCounties(fips, districtFips, raceId, force = false, readyTo
     dissolveSubdivisions(fips, municipal);
     renderDistrictCounties(geojson, fips, districtFips);
     countyLayer.attr('data-result-race', raceId || '').attr('data-subdivision', municipal ? 'municipal' : 'county');
+    refillCountyCard(geojson);
     syncSubdivisionControl(fips);
     // Alaska's House seat is at-large, so this view's own geometry is
     // already state_counties_geojson's real State House Districts (see

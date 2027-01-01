@@ -690,9 +690,9 @@ the CSS-side twins are `PARTY_DARK` in `dark_theme.py` (a test keeps the two equ
 - **`app/services/response_cache.py`** holds the answers of the read-only map endpoints named in `CACHEABLE_PATH_RE` for at most 15 s and drops them as soon as the database changes. Add only
   endpoints whose answer depends on the path, query, year header and database alone.
 - A static file asked for with its current `?v=` is cached for good (`static_freshness`); the portrait table is `/portrait-display.js`, never inlined in a page. Images in menus and lists are `loading="lazy"`.
-- The ~13 MB boundary bundles are fetched after the page has loaded, never preloaded from its head.
+- The ~13 MB boundary bundles are fetched after the page has loaded, never preloaded from its head, and at low priority (at normal priority they doubled the wait for a state clicked meanwhile).
 - **A click repaints before the answer.** Switching office shows neutral states (`status: "LOADING"`, `placeholderNationalGeojson`), never the old office's colours or key; picking another race strips the
-  previous one's figures off the county shapes (`clearOtherRaceResults`: colour, hover box, key, multiselect; `map_transitions.js` fades from the last painted colour); a late answer must not paint over a newer choice. The other offices are asked for in the background and checked again when shown.
+  previous one's figures off the county shapes (`clearOtherRaceResults`: colour, hover box, key, multiselect; `map_transitions.js` fades from the last painted colour); a late answer must not paint over a newer choice. The stripped shapes keep the place's own fields (`RACE_FREE_PROPERTIES`: the 3D view's heights), and a county clicked meanwhile fills itself when the figures land (`refillCountyCard`). The other offices are asked for in the background and checked again when shown.
 
 ## Publishing to the live website (theelectionterminal.com)
 The site runs a separate copy on the owner's Windows server. **Changes here go live by themselves** (owner's decision, 2026-11-28): a scheduled
