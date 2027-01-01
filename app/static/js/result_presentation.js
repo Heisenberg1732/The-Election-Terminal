@@ -143,12 +143,16 @@
     if (mode !== "country" || !panel.closest("#county-panel") || !panel.getClientRects().length) return null;
     const country = activeCountryMap;
     const event = legislativeEventFor(country);
-    if (!event && !parliamentaryCountries.has(country)) return null;
+    // A chamber of a country shown with its president (Argentina): an upcoming list. Only part of each chamber is elected, so no majority is ever worked out from it here.
+    const combined = typeof combinedEventFor === "function" ? combinedEventFor(country) : null;
+    const chamber = !!combined && combinedIsChamber(combined);
+    if (!event && !chamber && !parliamentaryCountries.has(country)) return null;
     if (country === "serbia" && serbiaOffice !== "ASSEMBLY") return null;
     if (country === "bulgaria" && !bulgariaIsAssembly()) return null;
     if (country === "elsalvador" && elsalvadorOffice !== "LEGISLATIVE") return null;
     let id = `${country}-candidate-list`;
     if (event) id = "legislative-candidate-list";
+    if (chamber) id = "combined-candidate-list";
     if (country === "nz") id = "nz-party-vote-summary";
     if (country === "canada") id = "canada-province-summary";
     if (country === "nigeria") id = "nigeria-chamber-candidate-list";      // the president's list is not a legislature
@@ -196,7 +200,7 @@
     if (country === "denmark" && totalSeats) {
       totalSeats += (denmarkFaroeFolketingResults?.totalSeats || 0) + (denmarkGreenlandFolketingResults?.totalSeats || 0);
     }
-    return { country, final, totalSeats, upcoming: !!event, byElections: id === "uk-candidate-list", coalition: country === "israel" && israelCoalitionViewOn(),
+    return { country, final, totalSeats, upcoming: !!event || chamber, byElections: id === "uk-candidate-list", coalition: country === "israel" && israelCoalitionViewOn(),
       victoriaProjection: country === "australia" && australiaCode === "VIC" ? (australiaCurrent()?.results?.nationalProjection || {state:"TOO_EARLY"}) : null };
   }
 

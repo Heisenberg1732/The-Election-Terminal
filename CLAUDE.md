@@ -525,7 +525,7 @@ standard as the US implementation:
   combined shell (`setCombinedOffice` in `map_app.js`): President as before; Chamber of Deputies (130 of 257 seats, the class elected in 2023) and Senate (24 of 72: Catamarca, Chubut, Córdoba, Corrientes,
   La Pampa, Mendoza, Santa Fe, Tucumán; the other 16 provinces are grey and say no seats are up), with one hollow dot per seat, the expected parties and no polls (no party voting-intention table was used).
   Seats are in `build_combined_manifest.py`; party lists come from `build_legislature_parties argentina:deputies` (it writes the Senate list too, without parties of provinces with no Senate race; rebuilt every
-  6 hours). **Before results are wired**: these are partial renewals, so the MAJORITY / MINORITY pass must not run on the seats contested (`result_presentation.js` does not list Argentina); base any label on the
+  6 hours). **Before results are wired**: these are partial renewals, so the MAJORITY / MINORITY pass must not run on the seats contested (`result_presentation.js` treats its chambers as upcoming lists only, with no labels); base any label on the
   whole chamber. PASO, governors and PARLASUR are not built.
 - **Nigeria 2027** (16 January; President, 109 Senate seats, 360 House seats; `static/js/nigeria.js`: President built like Brazil, the chambers like other single-member parliaments).
   **There is no results feed** (INEC publishes only pictures of polling-unit sheets): official declarations are **typed in** to `ingestion/nigeria_declarations.json`, each with the page it
