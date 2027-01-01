@@ -32,7 +32,8 @@
   }
 
   function hasCount(panel) {
-    if ([...panel.querySelectorAll(COUNT)].some((el) => !el.closest(`.${MARK}`))) return true;
+    // The polls under a list have a line of the same class ("Average of 5 polls ..."): it is not a count.
+    if ([...panel.querySelectorAll(COUNT)].some((el) => !el.closest(`.${MARK}, .country-polling-block`))) return true;
     return [...panel.querySelectorAll(".candidate-row")].some((row) => FIGURE_RE.test(row.textContent));
   }
 

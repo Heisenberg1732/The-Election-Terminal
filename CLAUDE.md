@@ -421,7 +421,10 @@ standard as the US implementation:
   results left and redraws the constituency summary on the right, and `result_presentation.js` draws no projection/government labels on it. Leaf seats without a child map still use the left card.
 - **One count-progress block for every election, the U.S. included**: the green bar, then `X% Expected Vote In`, then under it `N Votes Left` (`0` once final; omitted, never
   invented, when the source gives no figure). U.S. panels draw it with `expectedVoteInHtml` in `map_app.js`; every other map is normalized by `declutter.js`, which also adds the bar where a map
-  had none. 2027 elections are excluded from the bar.
+  had none.
+  **Every election has the block, ones still to come included** (owner, 2026-12-31): `0.0% Expected Vote In`, `0 Votes Left` under the candidate or party list and on a selected area's card,
+  2027 and 2028 too. U.S. race panels draw it in `renderRaceSummaryBody` (`upcomingCountHtml`, only before polls close); every other panel gets it from `static/js/upcoming_count.js`, which adds it
+  only while the election date has not passed and the panel shows no figure. A multi-round election with a hand-written entry in `certified_results.js` names its last round in `LAST_ROUND` there. Hover boxes for upcoming races do not carry it.
 - **Early votes that post before precincts** (owner, 2026-12-12, Louisiana's runoffs): there the precinct share says nothing about the share of the vote (it gave 14 million "votes left" in one
   parish). `app/services/early_first_estimate.py` estimates each parish from its own early vote (its share of the vote on 3 November, `ingestion/early_vote_reference.json`, built by
   `python -m ingestion.build_early_vote_reference`), moves toward what the precincts show once 20% are in, and the district, parish maps, hover boxes, cards and ticker all use that one
@@ -516,7 +519,7 @@ standard as the US implementation:
 - **Nigeria 2027** (16 January; President, 109 Senate seats, 360 House seats; `static/js/nigeria.js`: President built like Brazil, the chambers like other single-member parliaments).
   **There is no results feed** (INEC publishes only pictures of polling-unit sheets): official declarations are **typed in** to `ingestion/nigeria_declarations.json`, each with the page it
   was read from (format in `ingestion/build_nigeria_results.py`; run it to see what it rejects). Publishing that file is enough: the server rebuilds within 20 seconds on election week,
-  no restart. The President's winner is only ever INEC's declaration (a plurality is not enough); **no runoff view is built**. Candidates are INEC's final list
+  no restart. Before a figure a hover box lists three names (national party order) and no numbers, and no card shows registered voters (owner, 2026-12-31). The President's winner is only ever INEC's declaration (a plurality is not enough); **no runoff view is built**. Candidates are INEC's final list
   (`build_nigeria_candidates`), so Nigeria has no row in `declared_candidates_world.WORLD`. No polls were found. Five split local government areas are one shape carrying two House
   seats. No 3D view yet (the European Commission's population grid was unavailable on 31 December 2026).
 - **Live counts say "Too Early to Call" or "Too Close to Call"**: whenever live results are coming in and the contest is not yet called, the results panel shows one of those two
