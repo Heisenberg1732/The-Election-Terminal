@@ -798,7 +798,7 @@ def _france_polls_sections() -> list[dict]:
         return []
     people = _france_candidates()
     election_dates = (data.get("meta") or {}).get("electionDates") or {}
-    r1 = date.fromisoformat(election_dates.get("round1", "2027-04-18"))
+    r1 = date.fromisoformat(election_dates.get("round1", "2027-04-11"))
 
     def person(name):
         return {"name": name, "photo_url": (people.get(name) or {}).get("photo")}

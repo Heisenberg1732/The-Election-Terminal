@@ -457,4 +457,4 @@ def fetch_france_odds() -> dict | None:
 
 def fetch_france_odds_history(start_date: str = "2026-01-01") -> dict | None:
     declared = _france_declared()
-    return _fixed_odds_history(FRANCE_EVENT, declared, "2027-04-18", start_date, FRANCE_MAX_CANDIDATES) if declared else None
+    return _fixed_odds_history(FRANCE_EVENT, declared, "2027-04-11", start_date, FRANCE_MAX_CANDIDATES) if declared else None

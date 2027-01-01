@@ -23,6 +23,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.models.election import PollClose, Race, State, Office
+from app.services.calendar_service import without_empty_runoffs
 from app.services.local_places import LOCAL_PLACE_FIPS
 
 ROOT = Path(__file__).resolve().parents[2]
@@ -157,6 +158,17 @@ def _us_events(db: Session) -> list[dict]:
         events.append({"id": f"us-{day.isoformat()}", "country": "United States", "flag": _flag("us.svg"), "title": title, "date": day.isoformat(), "status": "scheduled",
                        "closes": closes, "source": "poll_closes (state officials / The Green Papers, per row)"})
     return events
+
+
+def _local_closes(db: Session) -> list[dict]:
+    """The city elections' poll closings. The calendar's U.S. events leave cities out, but the world map counts them: they are polls in the country. A city runoff with nobody in it is not held."""
+    races: dict[str, list[Race]] = defaultdict(list)
+    stmt = select(Race, Office.state_fips).join(Office, Race.office_id == Office.id).where(Office.state_fips.in_(LOCAL_PLACE_FIPS)).execution_options(all_election_years=True)
+    for race, fips in db.execute(stmt):
+        races[fips].append(race)
+    held = {(fips, race.election_date) for fips, rows in races.items() for race in without_empty_runoffs(rows)}
+    return [{"date": row.election_date.isoformat(), "utc": _instant(row.election_date, row.local_close_time, row.timezone)}
+            for row in db.scalars(select(PollClose).where(PollClose.state_fips.in_(LOCAL_PLACE_FIPS))) if (row.state_fips, row.election_date) in held]
 
 
 def _manifest_events() -> tuple[list[dict], list[dict]]:
@@ -326,6 +338,44 @@ def _with_links(events: list[dict]) -> list[dict]:
     return events
 
 
+# ---- the world map's colours: when each country's polls close -------------------------------------------------
+# The world map is coloured by poll closing alone, never by results (world_year.js). Where nobody has published a closing hour, the polls count as open until election day has ended
+# in the country's westernmost zone below (anywhere on earth for a country not listed): a country can turn green late, never early. These are NOT closing times: they are never written
+# into an event's `closes`, so the calendar shows no hour that no source gives.
+WORLD_DAY_END_ZONES = {
+    "AGO": "Africa/Luanda", "ARG": "America/Argentina/Buenos_Aires", "AUS": "Australia/Perth", "BDI": "Africa/Bujumbura", "CAN": "America/Vancouver", "CHE": "Europe/Zurich",
+    "DEU": "Europe/Berlin", "EST": "Europe/Tallinn", "FIN": "Europe/Helsinki", "FRA": "Europe/Paris", "KEN": "Africa/Nairobi", "KGZ": "Asia/Bishkek", "MEX": "America/Tijuana",
+    "MNG": "Asia/Hovd", "NGA": "Africa/Lagos", "PSE": "Asia/Hebron", "SLV": "America/El_Salvador", "SSD": "Africa/Juba", "SVK": "Europe/Bratislava", "USA": "Pacific/Honolulu",
+}
+
+
+def world_poll_closes(cat: dict) -> dict:
+    """{year: {iso3: {"first", "last", "open"}}} from a catalogue: the first and the last poll closing of the country's elections dated in that year. `open` marks an election of that year that is
+    still without a date, so the year is not over; a runoff nobody has dated does not count, since it may never be held."""
+    years: dict[str, dict] = {}
+    local = [{"iso3": "USA", "date": c["date"], "closes": [c]} for c in cat.get("localCloses", [])]
+    for event in cat["events"] + local:
+        iso3, day = event.get("iso3"), event.get("date")
+        if not iso3 or not day:
+            continue
+        instants = [(c["utc"], c.get("utcEnd") or c["utc"]) for c in event.get("closes", []) if c.get("utc")]
+        if not instants:
+            zone = WORLD_DAY_END_ZONES.get(iso3, "Etc/GMT+12")
+            end = _instant(date.fromordinal(date.fromisoformat(day).toordinal() + 1), time(0, 0), zone)
+            instants = [(end, end)]
+        row = years.setdefault(day[:4], {}).setdefault(iso3, {"first": None, "last": None, "open": False})
+        first, last = min(a for a, _ in instants), max(b for _, b in instants)
+        row["first"] = first if row["first"] is None else min(row["first"], first)
+        row["last"] = last if row["last"] is None else max(row["last"], last)
+    for event in cat["undated"]:
+        due = re.search(r"year=(\d{4})", event.get("link") or "")
+        if due and not re.search(r"run-?off|second round", event.get("title") or "", re.I):
+            row = years.get(due.group(1), {}).get(event.get("iso3"))
+            if row:
+                row["open"] = True
+    return years
+
+
 def source_stamp() -> tuple:
     """When each file the catalogue reads last changed: a catalogue built earlier is stale once one has."""
     files = [DATA / name for name, *_ in RESULT_FILES]
@@ -340,7 +390,7 @@ def catalogue(db: Session) -> dict:
     events = _dedupe(_us_events(db) + _result_file_events() + _js_constant_events() + manifest_dated)
     events = _dedupe(_apply_polling_verification(events, undated))
     events.sort(key=lambda e: (e["date"], e["country"], e["title"]))
-    return {"events": _with_links(events), "undated": _with_links([{**u, "date": None} for u in undated])}
+    return {"events": _with_links(events), "undated": _with_links([{**u, "date": None} for u in undated]), "localCloses": _local_closes(db)}
 
 
 def month_view(db: Session, year: int, month: int, built: dict | None = None) -> dict:

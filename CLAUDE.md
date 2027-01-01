@@ -396,6 +396,11 @@ not a rough model to loosely gesture at, but the actual bar for feature parity.
 When building or reviewing a map for any other country, hold it to the same
 standard as the US implementation:
 
+- **The world map's colours say whether polls have closed, never what the results are** (owner, 2027-01-01): orange until the first polls of that year close, green/orange stripes while more are still to close (a later date
+  or a later time zone), solid green once the last have closed. Every paint goes through `worldPollFill` (`static/js/world_year.js`; `tests/test_world_poll_colours.py`), from `/api/world/poll-closes`
+  (`election_calendar_service.world_poll_closes`: the calendar's closing times by country and year), and an open page repaints itself. Where no closing hour is published, the polls count as open until election day ends
+  there (`WORLD_DAY_END_ZONES`; add a new country), so it turns green late, never early; add sourced hours to `election_calendar_verified_2026.json` (it serves every year). An election with no date leaves the country
+  orange; a runoff nobody has dated does not count. **A dated runoff that will not be held must be taken off the calendar**, or the country stays striped until its date. A new 2026 country built into `map_app.js` goes in `WORLD_2026_COUNTRIES`.
 - **Real per-locality data, not statewide/national-only.** Same rule as the
   `ResultsProvider` guidance above: actively look for the source's own
   real sub-national breakdown (region/department/province/county-equivalent)

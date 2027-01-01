@@ -1,5 +1,5 @@
 """Client for real, sourced pre-election polling for France's 2027 presidential election (first round
-18 April 2027, second round 2 May 2027; only first-round polling is collected).
+11 April 2027, second round 25 April 2027; only first-round polling is collected).
 
 Real source: English Wikipedia's "Opinion polling for the 2027 French presidential election" page, which
 lists individual polls (Ifop, Elabe, OpinionWay, Harris Interactive/Toluna, YouGov, ...) with their own
@@ -27,7 +27,7 @@ MONTH_NUM = {name[:3].lower(): n for name, n in _FULL_MONTHS.items()}
 
 PAGE_TITLE = "Opinion polling for the 2027 French presidential election"
 SOURCE_URL = "https://en.wikipedia.org/wiki/Opinion_polling_for_the_2027_French_presidential_election"
-ELECTION_DATES = {"round1": "2027-04-18", "round2": "2027-05-02"}
+ELECTION_DATES = {"round1": "2027-04-11", "round2": "2027-04-25"}
 
 
 @dataclass

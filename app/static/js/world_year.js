@@ -212,15 +212,87 @@ window.addEventListener("load", () => {
   document.addEventListener("visibilitychange", worldYearRollOver);   // a sleeping tab or laptop, woken in the new year
 });
 
-// A late 2026 response (a country's result refresh) may only repaint the world while 2026 is showing.
+// ---- colour by poll closing ----------------------------------------------------------------------------------
+// The world map is coloured by the polls alone, never by results (owner, 2027-01-01): orange until the first polls
+// of the year close, green/orange stripes while more are still to close, solid green once the last have closed.
+// Every paint of a country goes through worldPollFill.
+let worldPollCloses = null;        // {year: {ISO3: {first, last, open}}} from /api/world/poll-closes
+let worldPollClosesRequest = null;
+let worldPollClosesAt = 0;
+
+function fetchWorldPollCloses() {
+  if (!worldPollClosesRequest) {
+    worldPollClosesAt = Date.now();
+    worldPollClosesRequest = fetch("/api/world/poll-closes")
+      .then((r) => (r.ok ? r.json() : Promise.reject(r.status)))
+      .then((data) => { worldPollCloses = data; })
+      .catch(() => { worldPollClosesRequest = null; worldPollClosesAt = 0; });   // the colours already there stay; the next repaint asks again
+  }
+  return worldPollClosesRequest;
+}
+
+// "upcoming" | "mixed" | "closed", or null where no dated election of that country is on file for the year.
+function worldPollState(iso3, year = worldYear) {
+  const row = worldPollCloses && worldPollCloses[year] && worldPollCloses[year][iso3];
+  if (!row) return null;
+  const now = worldYearNow().getTime();
+  if (now < Date.parse(row.first)) return "upcoming";
+  // A U.S. seat still certain to go to a runoff is a poll still to close, whether or not its date is on file.
+  const runoffAhead = iso3 === "USA" && year === BASE_WORLD_YEAR && usElectionSummary && usElectionSummary.pending_runoffs > 0;
+  return row.open || runoffAhead || now < Date.parse(row.last) ? "mixed" : "closed";
+}
+
+function worldPollFill(iso3, otherwise, year = worldYear) {
+  const state = worldPollState(iso3, year);
+  if (state === "upcoming") return STATUS_COLORS.UPCOMING;
+  if (state === "mixed") return MIXED_STATUS_WORLD_MAP_STRIPES;
+  if (state === "closed") return PERU_ACCENT_GREEN;
+  return otherwise;
+}
+
+// The countries with a map in a world year: world geometry id -> ISO code (they differ for France, "X21").
+function worldMappedIds(year = worldYear) {
+  const ids = {};
+  if (worldElectionContextAvailable(year)) {
+    [...WORLD_2026_COUNTRIES, ...Object.keys(WORLD_2026_SHELLS)].forEach((iso3) => { ids[iso3] = iso3; });
+  } else {
+    Object.entries(WORLD_YEAR_COUNTRIES[year] || {}).forEach(([iso3, entry]) => {
+      [iso3, ...(entry.featureIds || [])].forEach((id) => { ids[id] = iso3; });
+    });
+  }
+  return ids;
+}
+
+// An open world map changes by itself when polls close.
+function worldRepaintPolls() {
+  if (!worldViewActive()) return;
+  if (Date.now() - worldPollClosesAt > 600000) { worldPollClosesRequest = null; fetchWorldPollCloses(); }   // a date added or moved
+  const mapped = worldMappedIds();
+  let changed = false;
+  worldLayer.selectAll("path.country-path").each(function (d) {
+    const fill = mapped[d.id] && worldPollFill(mapped[d.id], null);
+    if (fill && this.getAttribute("fill") !== fill) { this.setAttribute("fill", fill); changed = true; }
+  });
+  if (changed) updateNationalLegend();
+}
+window.addEventListener("load", () => {
+  window.setInterval(worldRepaintPolls, 10000);
+  document.addEventListener("visibilitychange", worldRepaintPolls);
+});
+
+// A late result refresh repaints its country: a 2026 one only while 2026 is showing, a later year's only in its year.
 function worldRecolor(iso3, color) {
-  if (!worldElectionContextAvailable()) return;
-  worldLayer.selectAll("path.country-path").filter((d) => d.id === iso3).attr("fill", color);
+  const entry = (WORLD_YEAR_COUNTRIES[worldYear] || {})[iso3];
+  const base = worldElectionContextAvailable();
+  if (!base && !entry) return;
+  const ids = [iso3, ...((entry && entry.featureIds) || [])];
+  const fill = worldPollFill(iso3, base ? color : entry.color || STATUS_COLORS.UPCOMING);
+  worldLayer.selectAll("path.country-path").filter((d) => ids.includes(d.id)).attr("fill", fill);
 }
 
 // The empty shell: neutral geography with no election fill, no highlight, no tooltip and no click -- except for
 // a country registered for this year (none for 2026's shell logic; France for 2027), which gets its own
-// upcoming-election fill, tooltip and entry. Everything else stays silent.
+// fill (by its poll closing), tooltip and entry. Everything else stays silent.
 function worldYearNeutralize(selection) {
   selection
     .classed("country-path-highlight", false)
@@ -229,20 +301,18 @@ function worldYearNeutralize(selection) {
     .on("mouseleave", () => { tooltip.style.display = "none"; })
     .on("click", null);
   // keyed by the world geometry's own feature id (some countries' ids are not their ISO code: France is "X21")
-  const registered = {};
-  Object.entries(WORLD_YEAR_COUNTRIES[worldYear] || {}).forEach(([iso3, entry]) => {
-    [iso3, ...(entry.featureIds || [])].forEach((id) => { registered[id] = entry; });
-  });
-  selection.filter((d) => registered[d.id])
+  const mapped = worldMappedIds();
+  const entries = WORLD_YEAR_COUNTRIES[worldYear] || {};
+  selection.filter((d) => mapped[d.id])
     .classed("country-path-highlight", true)
-    .attr("fill", (d) => registered[d.id].color || STATUS_COLORS.UPCOMING)
+    .attr("fill", (d) => worldPollFill(mapped[d.id], entries[mapped[d.id]].color || STATUS_COLORS.UPCOMING))
     .on("mousemove", (event, d) => {
       tooltip.style.display = "block";
       tooltip.style.left = `${event.pageX + 12}px`;
       tooltip.style.top = `${event.pageY + 12}px`;
-      tooltip.innerHTML = registered[d.id].tooltipHtml();
+      tooltip.innerHTML = entries[mapped[d.id]].tooltipHtml();
     })
-    .on("click", (event, d) => registered[d.id].enter());
+    .on("click", (event, d) => entries[mapped[d.id]].enter());
 }
 
 // ---- wiring --------------------------------------------------------------------------------------------------

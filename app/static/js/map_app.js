@@ -1417,6 +1417,9 @@ const presidentialLayer = zoomLayer.append("g").attr("class", "presidential-laye
 // Elections of the BASE world year (2026) that are not wired into renderWorld's fixed id lists: a manifest-driven shell registers itself here
 // (see registerWorld2026Shell) and the 2026 world map colours, hovers and opens it like any other 2026 country.
 const WORLD_2026_SHELLS = {};
+// The 2026 countries whose maps are built into this file (the others register a shell above). renderWorld paints, highlights and opens these.
+const WORLD_2026_COUNTRIES = new Set(["USA", "PER", "COL", "GBR", "BRA", "HUN", "THA", "MLT", "DNK", "FRO", "JPN", "ISL", "PRT", "BRB", "CRI", "NPL", "DEU", "SWE", "RUS", "MAR", "ATG", "KAZ", "ISR", "NZL",
+  "ESP", "CAN", "SRB", "AUS", "LVA", "BGR"]);
 function registerWorld2026Shell(iso3, entry) {
   WORLD_2026_SHELLS[iso3] = entry;
 }
@@ -3194,30 +3197,21 @@ function updateNationalLegend() {
     }
     return;
   }
-  if (showingWorld && !worldElectionContextAvailable()) {
-    // Empty shell: no election key, just the (existing-style) note that no data has been added for this year.
+  if (showingWorld) {
+    // The colours say whether polls have closed (world_year.js); a row is shown for each colour on the map.
+    const election = worldElectionContextAvailable();
+    const entries = WORLD_YEAR_COUNTRIES[worldYear] || {};
+    const shown = new Set(Object.values(worldMappedIds()).map((iso3) => worldPollState(iso3)
+      || (!election && (entries[iso3].color || STATUS_COLORS.UPCOMING) === STATUS_COLORS.UPCOMING ? "upcoming" : null)));
     nationalLegendPanelEl.classList.remove("hidden");
-    const registered = Object.keys(WORLD_YEAR_COUNTRIES[worldYear] || {}).length > 0;
     nationalLegendBodyEl.innerHTML = [
-      registered ? [STATUS_COLORS.UPCOMING, "Election upcoming"] : null,
-      [STATUS_COLORS.NO_DATA, `${worldYear} — no election data added yet`],
+      election ? [STATUS_COLORS.NO_DATA, "No Election Data Present / No Election This Cycle"] : null,
+      shown.has("upcoming") ? [STATUS_COLORS.UPCOMING, "Election upcoming"] : null,
+      shown.has("mixed") ? [MIXED_STATUS_WORLD_MAP_COLOR, "Some polls closed, more still to close"] : null,
+      shown.has("closed") ? [PERU_ACCENT_GREEN, "All polls closed"] : null,
+      election ? null : [STATUS_COLORS.NO_DATA, `${worldYear} — no election data added yet`],
     ].filter(Boolean).map(([color, label]) =>
       `<div class="national-legend-row"><span class="national-legend-swatch" style="${nationalSwatchStyle(color)}"></span>${label}</div>`).join("");
-    return;
-  }
-  if (showingWorld) {
-    nationalLegendPanelEl.classList.remove("hidden");
-    nationalLegendBodyEl.innerHTML = [
-      [STATUS_COLORS.NO_DATA, "No Election Data Present / No Election This Cycle"],
-      [STATUS_COLORS.UPCOMING, "Election upcoming"],
-      [PERU_ACCENT_GREEN, "Results decided"],
-      [MIXED_STATUS_WORLD_MAP_COLOR, "Some election results available"],
-    ]
-      .map(
-        ([color, label]) =>
-          `<div class="national-legend-row"><span class="national-legend-swatch" style="${nationalSwatchStyle(color)}"></span>${label}</div>`
-      )
-      .join("");
     return;
   }
   // Germany's own 16-state map -- same real "Map Key" concept as the US
@@ -7448,13 +7442,13 @@ function enterBrazilFromWorld() {
 }
 
 // ---------------------------------------------------------------------
-// France -- 2027 presidential election (first round 18 April 2027, runoff 2 May 2027). Only reachable from the
+// France -- 2027 presidential election (first round 11 April 2027, runoff 25 April 2027). Only reachable from the
 // 2027 world map (world_year.js registers it for that year). No votes exist yet, so the department map carries
 // no results: every department reads "no votes cast yet", with the declared candidates and the sourced polling
 // in the sidebar -- same shape as Brazil's pre-election view (ingestion/build_france_candidates.py and
 // build_france_polls.py are the data sources; nothing here is hardcoded).
 const FRANCE_FLAG_HTML = `<img src="/static/images/flags/france.svg" alt="" class="tooltip-flag-icon">`;
-const FRANCE_ELECTION_DATES = { round1: "April 18, 2027", round2: "May 2, 2027" };
+const FRANCE_ELECTION_DATES = { round1: "April 11, 2027", round2: "April 25, 2027" };
 
 let franceDepartmentsGeojson = null;
 function fetchFranceDepartmentsGeojson() {
@@ -28099,7 +28093,7 @@ function worldMapData() {
   const refresh = iso => {
     if (!showingWorld || worldYear !== BASE_WORLD_YEAR) return;
     worldLayer.selectAll('path.country-path').filter(d=>d.id===iso).attr('fill',
-      iso==='CAN' ? canadaWorldMapColor() : usElectionSummary?.pending_runoffs > 0 ? MIXED_STATUS_WORLD_MAP_STRIPES : US_WORLD_MAP_COLOR);
+      worldPollFill(iso, iso==='CAN' ? canadaWorldMapColor() : usElectionSummary?.pending_runoffs > 0 ? MIXED_STATUS_WORLD_MAP_STRIPES : US_WORLD_MAP_COLOR));
   };
   if (!worldMetadataRequest && (!bcResults || !usElectionSummary)) {
     worldMetadataRequest = Promise.allSettled([
@@ -28107,7 +28101,7 @@ function worldMapData() {
       fetchUsElectionSummary().then(()=>refresh('USA')),
     ]).finally(()=>{worldMetadataRequest=null;});
   }
-  return Promise.all([fetchWorldGeojson(), fetchWorldLakesGeojson()]);
+  return Promise.all([fetchWorldGeojson(), fetchWorldLakesGeojson(), fetchWorldPollCloses()]);
 }
 
 // Keep only the current world and national projection. Status/party updates
@@ -28143,6 +28137,88 @@ function mapProjectionLayout(key, features, signature, makeProjection) {
   mapProjectionLayouts.set(cacheKey, layout);
   while (mapProjectionLayouts.size > 16) mapProjectionLayouts.delete(mapProjectionLayouts.keys().next().value);
   return layout;
+}
+
+// What a 2026 country was coloured by before the colour came from its poll closing; used only if that list cannot be fetched.
+function worldResultFill(d) {
+  if (d.id === "USA") return !usElectionSummary ? STATUS_COLORS.NO_DATA : usElectionSummary.pending_runoffs > 0 ? MIXED_STATUS_WORLD_MAP_STRIPES : US_WORLD_MAP_COLOR;      // orange/green stripes while a U.S. seat is certain to go to a runoff
+  if (d.id === "DEU") return germanyWorldMapColor();
+  // Sweden's real 2026 Riksdagsval: mixed/still-counting
+  // (MIXED_STATUS_WORLD_MAP_COLOR) until its own real per-precinct
+  // count (swedenResults.meta) shows every precinct counted, then the
+  // same plain "results are in" green every other decided country
+  // uses -- see swedenIsFullyReported's own comment on why 100%
+  // reporting, not official slutlig certification, is the bar (same
+  // as a real US race's own CALLED status elsewhere in this app).
+  // Dynamic, not a fixed election-night snapshot -- self-corrects as
+  // swedenResults refreshes (see fetchSwedenResults's own eager
+  // re-color call) rather than needing another manual flip later.
+  if (d.id === "SWE") return swedenWorldMapColor();
+  if (d.id === "PER") return PERU_ACCENT_GREEN;
+  if (d.id === "COL") return COLOMBIA_ACCENT_GREEN;
+  // The UK's real 2026 general election is fully decided, but a real
+  // new by-election (Holborn and St Pancras, 2026-10-08 -- see
+  // UK_BYELECTIONS) is now upcoming on top of that -- same genuinely
+  // mixed "some decided, some still to come" real situation
+  // MIXED_STATUS_WORLD_MAP_COLOR/STRIPES already covers for Germany/
+  // Sweden (see that constant's own comment: general-purpose, not
+  // country-specific), not a plain solid green anymore.
+  if (d.id === "GBR") return PERU_ACCENT_GREEN;
+  if (d.id === "BRA") return brazilWorldMapColor();
+  // Hungary/Thailand/Malta's real 2026 elections have already happened
+  // and been decided -- same "results are in" green as Peru/Colombia,
+  // never Brazil's own upcoming-election orange.
+  if (d.id === "HUN") return PERU_ACCENT_GREEN;
+  if (d.id === "THA") return PERU_ACCENT_GREEN;
+  if (d.id === "MLT") return PERU_ACCENT_GREEN;
+  if (d.id === "DNK") return PERU_ACCENT_GREEN;
+  if (d.id === "FRO") return PERU_ACCENT_GREEN;
+  if (d.id === "JPN") return PERU_ACCENT_GREEN;
+  if (d.id === "ISL") return PERU_ACCENT_GREEN;
+  if (d.id === "PRT") return PORTUGAL_ACCENT_GREEN;
+  if (d.id === "BRB") return PERU_ACCENT_GREEN;
+  if (d.id === "CRI") return COSTARICA_ACCENT_GREEN;
+  if (d.id === "NPL") return PERU_ACCENT_GREEN;
+  // Russia's real 2026 State Duma election (2026-09-18 through 09-20):
+  // dynamic, not a fixed election-night snapshot -- see
+  // russiaWorldMapColor's own comment (same upcoming/mixed/decided
+  // convention as Germany/Sweden above).
+  if (d.id === "RUS") return russiaWorldMapColor();
+  // Morocco's real 2026 general election was held 23 September 2026;
+  // green once real seat results are in, orange before that.
+  if (d.id === "MAR") return moroccoIsDecided() ? PERU_ACCENT_GREEN : STATUS_COLORS.UPCOMING;
+  // Antigua and Barbuda's real 2026 general election (30 April 2026)
+  // already happened and is certified -- same "results are in"
+  // green as every other already-decided country here.
+  if (d.id === "ATG") return PERU_ACCENT_GREEN;
+  // Kazakhstan's real 2026 Kurultai election (23 August 2026)
+  // already happened and is certified -- same "results are in"
+  // green as Antigua/every other already-decided country here.
+  if (d.id === "KAZ") return PERU_ACCENT_GREEN;
+  // Latvia's 15th Saeima election (3 October 2026) is decided: the CVK's final results are in.
+  if (d.id === "LVA") return PERU_ACCENT_GREEN;
+  // Bulgaria's Assembly and presidential runoff results are both final.
+  if (d.id === "BGR") return PERU_ACCENT_GREEN;
+  // Israel's real 2026 Knesset election (27 October 2026): dynamic,
+  // not a fixed election-night snapshot -- see israelWorldMapColor's
+  // own comment (same upcoming/mixed/decided convention as Germany/
+  // Sweden/Russia above).
+  if (d.id === "ISR") return israelWorldMapColor();
+  // Serbia's real 2026 parliamentary election (25 October 2026): same
+  // upcoming/mixed/decided convention as Israel above.
+  if (d.id === "SRB") return serbiaWorldMapColor();
+  if (d.id === "AUS") return australiaWorldMapColor();
+  // New Zealand's real 2026 general election (7 November 2026) hasn't
+  // happened yet -- flat STATUS_COLORS.UPCOMING, same convention as
+  // every other not-yet-happened country/state in this app.
+  if (d.id === "NZL") return PERU_ACCENT_GREEN;                                   // results are coming in: the same green as every country with results
+  // Spain's 29 November 2026 general election: results are coming in -- the same green as every country with results.
+  if (d.id === "ESP") return PERU_ACCENT_GREEN;
+  // Canada -- real mixed status (BC/Quebec decided, Alberta's
+  // referendum still upcoming), see canadaWorldMapColor's own comment.
+  if (d.id === "CAN") return bcResults ? canadaWorldMapColor() : STATUS_COLORS.NO_DATA;
+  if (WORLD_2026_SHELLS[d.id]) return WORLD_2026_SHELLS[d.id].color;
+  return STATUS_COLORS.NO_DATA;
 }
 
 function renderWorld(geojson, lakesGeojson) {
@@ -28210,89 +28286,10 @@ function renderWorld(geojson, lakesGeojson) {
     .attr("class", "country-path")
     .merge(paths)
     .attr("d", path)
-    .classed("country-path-highlight", (d) => !!WORLD_2026_SHELLS[d.id] || d.id === "USA" || d.id === "PER" || d.id === "COL" || d.id === "GBR" || d.id === "BRA" || d.id === "HUN" || d.id === "THA" || d.id === "MLT" || d.id === "DNK" || d.id === "FRO" || d.id === "JPN" || d.id === "ISL" || d.id === "PRT" || d.id === "BRB" || d.id === "CRI" || d.id === "NPL" || d.id === "DEU" || d.id === "SWE" || d.id === "RUS" || d.id === "MAR" || d.id === "ISR" || d.id === "NZL" || d.id === "ESP" || d.id === "CAN" || d.id === "LVA" || d.id === "BGR")
-    .attr("fill", (d) => {
-      if (d.id === "USA") return !usElectionSummary ? STATUS_COLORS.NO_DATA : usElectionSummary.pending_runoffs > 0 ? MIXED_STATUS_WORLD_MAP_STRIPES : US_WORLD_MAP_COLOR;      // orange/green stripes while a U.S. seat is certain to go to a runoff
-      if (d.id === "DEU") return germanyWorldMapColor();
-      // Sweden's real 2026 Riksdagsval: mixed/still-counting
-      // (MIXED_STATUS_WORLD_MAP_COLOR) until its own real per-precinct
-      // count (swedenResults.meta) shows every precinct counted, then the
-      // same plain "results are in" green every other decided country
-      // uses -- see swedenIsFullyReported's own comment on why 100%
-      // reporting, not official slutlig certification, is the bar (same
-      // as a real US race's own CALLED status elsewhere in this app).
-      // Dynamic, not a fixed election-night snapshot -- self-corrects as
-      // swedenResults refreshes (see fetchSwedenResults's own eager
-      // re-color call) rather than needing another manual flip later.
-      if (d.id === "SWE") return swedenWorldMapColor();
-      if (d.id === "PER") return PERU_ACCENT_GREEN;
-      if (d.id === "COL") return COLOMBIA_ACCENT_GREEN;
-      // The UK's real 2026 general election is fully decided, but a real
-      // new by-election (Holborn and St Pancras, 2026-10-08 -- see
-      // UK_BYELECTIONS) is now upcoming on top of that -- same genuinely
-      // mixed "some decided, some still to come" real situation
-      // MIXED_STATUS_WORLD_MAP_COLOR/STRIPES already covers for Germany/
-      // Sweden (see that constant's own comment: general-purpose, not
-      // country-specific), not a plain solid green anymore.
-      if (d.id === "GBR") return PERU_ACCENT_GREEN;
-      if (d.id === "BRA") return brazilWorldMapColor();
-      // Hungary/Thailand/Malta's real 2026 elections have already happened
-      // and been decided -- same "results are in" green as Peru/Colombia,
-      // never Brazil's own upcoming-election orange.
-      if (d.id === "HUN") return PERU_ACCENT_GREEN;
-      if (d.id === "THA") return PERU_ACCENT_GREEN;
-      if (d.id === "MLT") return PERU_ACCENT_GREEN;
-      if (d.id === "DNK") return PERU_ACCENT_GREEN;
-      if (d.id === "FRO") return PERU_ACCENT_GREEN;
-      if (d.id === "JPN") return PERU_ACCENT_GREEN;
-      if (d.id === "ISL") return PERU_ACCENT_GREEN;
-      if (d.id === "PRT") return PORTUGAL_ACCENT_GREEN;
-      if (d.id === "BRB") return PERU_ACCENT_GREEN;
-      if (d.id === "CRI") return COSTARICA_ACCENT_GREEN;
-      if (d.id === "NPL") return PERU_ACCENT_GREEN;
-      // Russia's real 2026 State Duma election (2026-09-18 through 09-20):
-      // dynamic, not a fixed election-night snapshot -- see
-      // russiaWorldMapColor's own comment (same upcoming/mixed/decided
-      // convention as Germany/Sweden above).
-      if (d.id === "RUS") return russiaWorldMapColor();
-      // Morocco's real 2026 general election was held 23 September 2026;
-      // green once real seat results are in, orange before that.
-      if (d.id === "MAR") return moroccoIsDecided() ? PERU_ACCENT_GREEN : STATUS_COLORS.UPCOMING;
-      // Antigua and Barbuda's real 2026 general election (30 April 2026)
-      // already happened and is certified -- same "results are in"
-      // green as every other already-decided country here.
-      if (d.id === "ATG") return PERU_ACCENT_GREEN;
-      // Kazakhstan's real 2026 Kurultai election (23 August 2026)
-      // already happened and is certified -- same "results are in"
-      // green as Antigua/every other already-decided country here.
-      if (d.id === "KAZ") return PERU_ACCENT_GREEN;
-      // Latvia's 15th Saeima election (3 October 2026) is decided: the CVK's final results are in.
-      if (d.id === "LVA") return PERU_ACCENT_GREEN;
-      // Bulgaria's Assembly and presidential runoff results are both final.
-      if (d.id === "BGR") return PERU_ACCENT_GREEN;
-      // Israel's real 2026 Knesset election (27 October 2026): dynamic,
-      // not a fixed election-night snapshot -- see israelWorldMapColor's
-      // own comment (same upcoming/mixed/decided convention as Germany/
-      // Sweden/Russia above).
-      if (d.id === "ISR") return israelWorldMapColor();
-      // Serbia's real 2026 parliamentary election (25 October 2026): same
-      // upcoming/mixed/decided convention as Israel above.
-      if (d.id === "SRB") return serbiaWorldMapColor();
-      if (d.id === "AUS") return australiaWorldMapColor();
-      // New Zealand's real 2026 general election (7 November 2026) hasn't
-      // happened yet -- flat STATUS_COLORS.UPCOMING, same convention as
-      // every other not-yet-happened country/state in this app.
-      if (d.id === "NZL") return PERU_ACCENT_GREEN;                                   // results are coming in: the same green as every country with results
-      // Spain's 29 November 2026 general election: results are coming in -- the same green as every country with results.
-      if (d.id === "ESP") return PERU_ACCENT_GREEN;
-      // Canada -- real mixed status (BC/Quebec decided, Alberta's
-      // referendum still upcoming), see canadaWorldMapColor's own comment.
-      if (d.id === "CAN") return bcResults ? canadaWorldMapColor() : STATUS_COLORS.NO_DATA;
-      if (WORLD_2026_SHELLS[d.id]) return WORLD_2026_SHELLS[d.id].color;
-      return STATUS_COLORS.NO_DATA;
-    })
+    .classed("country-path-highlight", (d) => !!WORLD_2026_SHELLS[d.id] || WORLD_2026_COUNTRIES.has(d.id))
+    .attr("fill", (d) => worldPollFill(WORLD_2026_SHELLS[d.id] || WORLD_2026_COUNTRIES.has(d.id) ? d.id : "", worldResultFill(d), BASE_WORLD_YEAR))
     .on("mousemove", (event, d) => {
-      if (!WORLD_2026_SHELLS[d.id] && d.id !== "USA" && d.id !== "PER" && d.id !== "COL" && d.id !== "GBR" && d.id !== "BRA" && d.id !== "HUN" && d.id !== "THA" && d.id !== "MLT" && d.id !== "DNK" && d.id !== "FRO" && d.id !== "JPN" && d.id !== "ISL" && d.id !== "PRT" && d.id !== "BRB" && d.id !== "CRI" && d.id !== "NPL" && d.id !== "DEU" && d.id !== "SWE" && d.id !== "RUS" && d.id !== "MAR" && d.id !== "ATG" && d.id !== "KAZ" && d.id !== "ISR" && d.id !== "NZL" && d.id !== "ESP" && d.id !== "CAN" && d.id !== "SRB" && d.id !== "AUS" && d.id !== "LVA" && d.id !== "BGR") {
+      if (!WORLD_2026_SHELLS[d.id] && !WORLD_2026_COUNTRIES.has(d.id)) {
         tooltip.style.display = "none";
         return;
       }

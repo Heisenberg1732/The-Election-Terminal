@@ -9,7 +9,7 @@
   const COUNT = ".reporting, .reporting-bar, .expected-votes-left, .nz-live-reporting, .aus-vote-progress";
   const FIGURE_RE = /\d\s*%|\d[\d,]*\s+(?:votes?|seats?)\b/i;
   // certified_results.js names the round already reached; a map still to vote in two rounds is upcoming until the last of them.
-  const LAST_ROUND = { france: "2027-05-02" };
+  const LAST_ROUND = { france: "2027-04-25" };
   const US_2028 = { PRES_GENERAL: "2028-11-07", PRES_DEM_PRIMARY: "2028-01-01", PRES_REP_PRIMARY: "2028-01-01" };      // primaries: gone by the start of the primary season
 
   const today = () => {

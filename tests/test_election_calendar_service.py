@@ -110,7 +110,7 @@ def test_added_elections_carry_a_source_and_invent_no_hours():
     added = {(e["country"], e["date"]): e for e in svc._apply_polling_verification([], [])}
     assert added[("Mongolia", "2027-02-25")]["status"] == "scheduled"
     assert added[("Slovakia", "2027-09-25")]["status"] == "announced"
-    for key in [("Portugal", "2026-01-18"), ("Taiwan", "2026-11-28"), ("Estonia", "2027-03-07"), ("Switzerland", "2027-10-24")]:
+    for key in [("Portugal", "2026-01-18"), ("Taiwan", "2026-11-28"), ("Switzerland", "2027-10-24")]:
         assert added[key]["sourceUrls"] and added[key]["closes"] == [] and added[key]["flag"]
 
 

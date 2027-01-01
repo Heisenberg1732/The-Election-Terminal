@@ -368,6 +368,6 @@ registerWorldYearCountry(2027, "AGO", {
 // The world map's colour and tooltip: repaint it if the file arrives after the map was drawn.
 fetchAngolaResults().then(() => {
   if (typeof worldYear === "number" && worldYear === 2027 && showingWorld) {
-    worldLayer.selectAll("path.country-path").filter((d) => d.id === "AGO").attr("fill", angolaWorldColor());
+    worldRecolor("AGO", angolaWorldColor());
   }
 }).catch(() => {});

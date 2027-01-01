@@ -52,3 +52,9 @@ def election_calendar(year: int = Query(..., ge=service.MIN_YEAR, le=service.MAX
         return service.month_view(db, year, month, _catalogue(db))
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc))
+
+
+@router.get("/api/world/poll-closes")
+def world_poll_closes(db: Session = Depends(get_db)):
+    """When each country's polls first and last close, by world-map year: what the world map is coloured by."""
+    return service.world_poll_closes(_catalogue(db))

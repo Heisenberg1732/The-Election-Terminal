@@ -39,7 +39,7 @@
     elsalvador: () => "SLV:2027-02-28",
     estonia: () => "EST:2027-03-07",
     faroe: () => "FRO:2026-03-26",
-    france: () => latest("FRA:2027-04-18", "FRA:2027-05-02"),
+    france: () => latest("FRA:2027-04-11", "FRA:2027-04-25"),
     gambia: () => "GMB:2026-12-05",
     germany: () => (germanyView === "constituencies" && germanyDatesFor(germanyYear)[currentGermanyStateId] ? `DEU:${germanyDatesFor(germanyYear)[currentGermanyStateId]}` : germanyYear === 2027 ? "DEU:2027-09-26" : "DEU:2026-09-20"),
     hungary: () => "HUN:2026-04-12",

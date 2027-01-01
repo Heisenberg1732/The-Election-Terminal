@@ -185,7 +185,7 @@ def test_department_geometry_has_all_101_with_overseas_flagged():
 
 def test_polling_api_matches_the_race_polling_contract():
     r = client.get("/api/france/polling/round1").json()
-    assert r["available"] and r["election_date"] == "2027-04-18" and r["is_blanket_primary"] is True
+    assert r["available"] and r["election_date"] == "2027-04-11" and r["is_blanket_primary"] is True
     top = r["candidates"][0]
     assert 0 < top["avg_pct"] < 1 and top["n_polls"] >= 1 and {"name", "party", "photo_url"} <= set(top)
     poll = r["polls"][0]
