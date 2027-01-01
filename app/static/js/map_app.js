@@ -34365,6 +34365,11 @@ function renderRaceSummary(data) {
   if (bg) raceSummaryEl.insertAdjacentHTML("afterbegin", bg);
 }
 
+// A race still to be voted on: the count block at zero (owner, 2026-12-31). upcoming_count.js reads the class to give the race's area cards the same.
+function upcomingCountHtml() {
+  return `<div class="upcoming-count">${expectedVoteInHtml(0, 0)}</div>`;
+}
+
 function renderRaceSummaryBody(data) {
   // A House race (regular or special) is scoped to one congressional district, not the whole state — "Statewide Results" would misdescribe it.
   const resultsHeading = currentRaceIsHouseType ? "Districtwide Results" : LOCAL_PLACES[currentStateFips] ? "Citywide Results" : "Statewide Results";
@@ -34376,6 +34381,7 @@ function renderRaceSummaryBody(data) {
     summaryOut().innerHTML = `
       ${measureHeaderHtml(data) || `<h3>${emptyHeading}</h3>`}
       ${people.length ? candidateRowsHtml(people, { showResult: false, uncontested: false }) : ""}
+      ${upcomingCountHtml()}
     `;
     return;
   }
@@ -34407,7 +34413,7 @@ function renderRaceSummaryBody(data) {
       ${measureHeaderHtml(data) || `<h3>${emptyHeading}</h3>`}
       ${candidateRowsHtml(data.candidates, { showResult: false, uncontested: !!data.uncontested })}
       <div class="reporting">${statusLine}</div>
-      ${data.runoff_vote_estimate ? expectedVoteInHtml(data.pct_reporting, data.expected_votes_left) : expectedVotesLeftHtml(data)}
+      ${data.runoff_vote_estimate ? expectedVoteInHtml(data.pct_reporting, data.expected_votes_left) : data.polls_closed || data.uncontested ? expectedVotesLeftHtml(data) : upcomingCountHtml()}
     `;
     return;
   }

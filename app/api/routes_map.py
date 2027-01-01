@@ -5325,7 +5325,7 @@ def race_results(fips: str, race_id: int, db: Session = Depends(get_db)):
             result.update(_margin_scenario_stats(db, race))
         return result
 
-    return {"available": False, "reason": "data unavailable"}
+    return {"available": False, "reason": "data unavailable", "polls_closed": True}
 
 
 def _ballot_summary_for(race: Race) -> dict | None:
@@ -5355,7 +5355,7 @@ def _ballot_preview(db: Session, race: Race, polls_closed: bool = False) -> dict
     from app.services.georgia_results import active_candidates as current_candidates
     active = current_candidates(race)
     if not active:
-        return {"available": False, "reason": "data unavailable"}
+        return {"available": False, "reason": "data unavailable", "polls_closed": polls_closed}
 
     # Real average polling standing (see polling_service.average_polling,
     # a DB-only read -- no live external call, cheap enough to run on every

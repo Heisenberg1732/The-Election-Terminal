@@ -188,7 +188,7 @@ function nigeriaBallotRowsHtml() {
 function nigeriaSeatRowsHtml(seatId) {
   const seat = nigeriaSeat(seatId), declared = nigeriaDeclared(seatId);
   const votes = declared?.votes || null;
-  const rows = [...seat.candidates];
+  const rows = nigeriaSeatCandidates(seat);
   if (votes) rows.sort((a, b) => (votes[b.party] || 0) - (votes[a.party] || 0));
   else if (declared) rows.sort((a, b) => Number(b.party === declared.winner) - Number(a.party === declared.winner));
   const shares = votes ? voteShares(rows.map((r) => votes[r.party] || 0)) : null;
@@ -216,11 +216,23 @@ function nigeriaPartyRowsHtml() {
 }
 
 // ---------------- hover boxes ----------------
+// A hover box's candidate list before a figure: three names and how many more.
+function nigeriaTooltipNamesHtml(people) {
+  const rows = people.slice(0, 3).map((p) => `<div class="tooltip-candidate">${partyColorPhotoHtml(p.photo, p.color)}${escapeHtmlAttr(p.label)}</div>`).join("");
+  return `${rows}${people.length > 3 ? `<div class="tooltip-more">+${people.length - 3} more candidate(s)</div>` : ""}`;
+}
+// One seat's candidates in the order of the national party list (the file holds them alphabetically by party).
+function nigeriaSeatCandidates(seat) {
+  const order = nigeriaCandidates.parties.map((p) => p.id);
+  const at = (row) => (order.indexOf(row.party) + 1) || order.length + 1;
+  return [...seat.candidates].sort((a, b) => at(a) - at(b));
+}
 function nigeriaStateTooltipHtml(id) {
-  const state = nigeriaStateResult(id), name = nigeriaStateName(id), registered = nigeriaRegistered(id);
+  const state = nigeriaStateResult(id), name = nigeriaStateName(id);
   const head = `<strong>${escapeHtmlAttr(name)}</strong>`;
   const ranked = nigeriaRanked(state);
-  if (!ranked.length) return `${head}${registered ? `<div class="tooltip-more">${registered.toLocaleString("en-US")} registered voters</div>` : ""}`;
+  // Before a figure: the first three of the national list, no numbers (owner, 2026-12-31).
+  if (!ranked.length) return `${head}${nigeriaTooltipNamesHtml(nigeriaCandidates.president.map((c) => nigeriaTicket(c.id)).map((t) => ({ photo: t.photo, color: t.color, label: `${t.name} (${t.party})` })))}`;
   const rows = ranked.slice(0, 3).map((e) =>
     `<div class="tooltip-candidate">${partyColorPhotoHtml(e.candidate.photo, e.candidate.color)}${escapeHtmlAttr(`${e.candidate.name} (${e.candidate.party})`)}: ${e.votes.toLocaleString("en-US")} - ${e.pct.toFixed(2)}%</div>`).join("");
   const rest = ranked.length - 3;
@@ -235,7 +247,7 @@ function nigeriaSeatTooltipHtml(shapeId) {
   const blocks = feature.properties.seats.map((seatId) => {
     const seat = nigeriaSeat(seatId), declared = nigeriaDeclared(seatId);
     const title = feature.properties.seats.length > 1 ? `<div class="tooltip-more">${escapeHtmlAttr(seat.name)}</div>` : "";
-    if (!declared) return `${title}<div class="tooltip-more">${seat.candidates.length} candidates</div>`;
+    if (!declared) return `${title}${nigeriaTooltipNamesHtml(nigeriaSeatCandidates(seat).map((row) => ({ photo: null, color: nigeriaParty(row.party).color, label: `${row.name} (${nigeriaParty(row.party).abbr})` })))}`;
     const p = nigeriaParty(declared.winner), winner = seat.candidates.find((c) => c.party === declared.winner);
     const figures = declared.votes ? `: ${declared.votes[declared.winner].toLocaleString("en-US")} - ${((100 * declared.votes[declared.winner]) / declared.total).toFixed(2)}%` : "";
     return `${title}<div class="tooltip-candidate">${partyColorPhotoHtml(null, p.color)}${escapeHtmlAttr(`${winner.name} (${p.abbr})`)}${nigeriaBadge(p.color, "WINNER")}${figures}</div>`;
@@ -254,11 +266,11 @@ function showNigeriaStateDetail(id) {
   const el = document.getElementById("nigeria-unit-detail");
   if (!el || !nigeriaResults) return;
   nigeriaSelected = id;
-  const state = nigeriaStateResult(id), registered = nigeriaRegistered(id);
+  const state = nigeriaStateResult(id);
   const body = state
     ? `<div class="candidate-list-scroll">${nigeriaResultRowsHtml(state)}</div>${expectedVoteInHtml(1, 0)}`
     : `<div class="candidate-list-scroll">${nigeriaBallotRowsHtml()}</div>`;
-  el.innerHTML = `<h4>${escapeHtmlAttr(nigeriaStateName(id))}</h4>${registered ? `<div class="nigeria-office">${registered.toLocaleString("en-US")} registered voters</div>` : ""}${body}`;
+  el.innerHTML = `<h4>${escapeHtmlAttr(nigeriaStateName(id))}</h4>${body}`;
 }
 function renderNigeriaSeatDetail(shapeId) {
   const el = document.getElementById("nigeria-unit-detail");

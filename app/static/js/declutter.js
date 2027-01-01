@@ -17,8 +17,6 @@
 // A source / as-of / "count in progress" line with no figure is still hidden.
 const REPORTING_STATUS_RE = /\d+(\.\d+)?\s*%|\bseats? declared\b/i;
 
-  const is2027 = () => { try { return (mode === "country" ? worldYear : usElectionYear) >= 2027; } catch (e) { return false; } };      // 2027 and later: no votes to count yet
-
   function keepParagraph(text) {
     if (!text) return true;                                        // empty: nothing to hide
     if (/^["“”‘’']/.test(text)) return true;                       // a ballot question quoted verbatim
@@ -34,8 +32,7 @@ const REPORTING_STATUS_RE = /\d+(\.\d+)?\s*%|\bseats? declared\b/i;
     // votes-left line is merged into this one). Only a line that carries both a share and a votes-left figure is rewritten -- a missing figure is never invented.
     const tenths = (v) => { const n = parseFloat(v); return n >= 100 ? "100" : (Math.floor(n * 10) / 10).toFixed(1); };          // one decimal, never rounded up to 100
     const barFor = (pct) => { const bar = document.createElement("div"); bar.className = "reporting-bar"; bar.dataset.dc = "1"; bar.innerHTML = `<div class="reporting-bar-fill" style="width:${Math.min(100, Math.max(0, parseFloat(pct)))}%"></div>`; return bar; };
-    const withBar = (line, pct) => {                      // the green bar sits directly above the line (never in 2027 elections)
-      if (is2027()) return;
+    const withBar = (line, pct) => {                      // the green bar sits directly above the line
       const before = line.previousElementSibling;
       if (before && before.matches(".reporting-bar, .tooltip-reporting-bar")) return;
       if (line.closest(".tooltip-reporting, .map-tooltip")) return;
