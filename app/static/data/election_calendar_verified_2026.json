@@ -1293,6 +1293,50 @@
           ]
         }
       ]
+    },
+    {
+      "country": "Kyrgyzstan",
+      "date": "2027-01-27",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.ecoi.net/en/file/local/1420449/1226_1515153043_kyrgyzstan-law-presidential-jk-elections-2011-am2017-en.pdf",
+        "https://shailoo.gov.kg/media/dastan/2025/11/29/291125.pdf"
+      ],
+      "note": "Scheduled January 27, 2027. Voting runs 08:00 to 20:00 local time (constitutional law on elections, art. 31; the election commission stated the same hours in November 2025).",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Kyrgyzstan",
+          "close": "20:00",
+          "timezone": "Asia/Bishkek",
+          "sources": [
+            "https://www.ecoi.net/en/file/local/1420449/1226_1515153043_kyrgyzstan-law-presidential-jk-elections-2011-am2017-en.pdf",
+            "https://shailoo.gov.kg/media/dastan/2025/11/29/291125.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "El Salvador",
+      "date": "2027-02-28",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.icnl.org/wp-content/uploads/El-Salvador_codigoelectoral.pdf",
+        "https://www.tse.gob.sv/laip_tse/documentos_tse/resoluciones/OIR-TSE-69-X-2023.pdf"
+      ],
+      "note": "Scheduled February 28, 2027. The Electoral Code closes voting at 17:00; people already waiting may still vote.",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "El Salvador",
+          "close": "17:00",
+          "timezone": "America/El_Salvador",
+          "sources": [
+            "https://www.icnl.org/wp-content/uploads/El-Salvador_codigoelectoral.pdf",
+            "https://www.tse.gob.sv/laip_tse/documentos_tse/resoluciones/OIR-TSE-69-X-2023.pdf"
+          ]
+        }
+      ]
     }
   ],
   "additionalEvents": [

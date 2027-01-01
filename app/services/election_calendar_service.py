@@ -187,8 +187,12 @@ def _manifest_events() -> tuple[list[dict], list[dict]]:
             add(event.get("country"), event.get("flag"), f"{event.get('title') or 'Presidential Election'}, {rnd.get('label')}", rnd.get("date"), rnd.get("dateStatus"), rnd.get("dateNote"),
                 f"pres-{event.get('eventId')}-{rnd.get('id')}", event.get("iso3"))
     for event in (_read_json(DATA / "combined_manifest.json") or {}).get("events", []):
-        for office in event.get("offices", []):
-            add(event.get("country"), event.get("flag"), office.get("title") or "Election", office.get("date"), office.get("dateStatus"), office.get("dateNote"), f"comb-{event.get('key')}-{office.get('title')}", event.get("iso3"))
+        days: dict = {}
+        for office in event.get("offices", []):  # offices voting on one day are one calendar entry that names them all
+            days.setdefault(office.get("date"), []).append(office)
+        for civil, offices in days.items():
+            first = offices[0]
+            add(event.get("country"), event.get("flag"), _joint_title([o.get("title") or "Election" for o in offices]), civil, first.get("dateStatus"), first.get("dateNote"), f"comb-{event.get('key')}-{first.get('title')}", event.get("iso3"))
     # A result file for an election with no date yet is listed with the other undated elections, with its own note.
     for file, country, flag, title in RESULT_FILES:
         data = _read_json(DATA / file)
@@ -243,6 +247,14 @@ def _js_constant_events() -> list[dict]:
                 country, flag, title = entries[k]
                 events.append({"id": f"js-{const}-{k}", "country": country, "flag": _flag(flag), "title": title, "date": civil, "status": "scheduled", "closes": [], "source": "map_app.js election-date constant"})
     return events
+
+
+def _joint_title(titles: list[str]) -> str:
+    """"Presidential Election" and "Senate Election" -> "Presidential and Senate Elections"."""
+    if len(titles) == 1:
+        return titles[0]
+    names = [t.removesuffix(" Election") for t in titles]
+    return f"{', '.join(names[:-1])} and {names[-1]} Elections"
 
 
 def _dedupe(events: list[dict]) -> list[dict]:
