@@ -2,6 +2,8 @@
 
 Source: GHS-POP R2023A, epoch 2025, 30 arc-second grid, European Commission Joint Research Centre (GHSL), free to reuse with attribution:
 https://jeodpp.jrc.ec.europa.eu/ftp/jrc-opendata/GHSL/GHS_POP_GLOBE_R2023A/GHS_POP_E2025_GLOBE_R2023A_4326_30ss/V1-0/
+While that download is down, the Commission's own copy on the AWS Open Data registry holds the same figures (Deflate-compressed):
+https://jrc-ghsl.s3.eu-central-1.amazonaws.com/ghs-pop/r2023a/4326/30asec/2025/GHS_POP_E2025_GLOBE_R2023A_4326_30ss_V1_0.tif
 These are modelled estimates of residents, not electorate rolls; the page says so. U.S. county maps use the states' registered-voter figures instead.
 
 Steps (numpy only; the 3.7 GB working array is never committed or published):
@@ -18,6 +20,7 @@ import math
 import struct
 import sys
 import time
+import zlib
 from multiprocessing import Pool
 from pathlib import Path
 
@@ -27,7 +30,7 @@ OUT = Path(__file__).resolve().parents[1] / "app" / "static" / "data" / "populat
 CELL = 10
 
 
-# ---------- the GeoTIFF: 64-bit floats in 256-pixel LZW tiles, read without any native image library ----------
+# ---------- the GeoTIFF: 64-bit floats in square LZW or Deflate tiles, read without any native image library ----------
 
 def _layout(path):
     with open(path, "rb") as f:
@@ -55,9 +58,9 @@ def _layout(path):
                 raw = f.read(size)
             if kind in formats:
                 tags[tag] = struct.unpack("<" + formats[kind] * n, raw[:size])
-    if not (tags[259] == (5,) and tags[258] == (64,) and tags[339] == (3,) and tags.get(317, (1,)) == (1,)):
-        raise SystemExit("unexpected TIFF layout: this reader expects LZW 64-bit floats without a predictor")
-    return {"width": tags[256][0], "height": tags[257][0], "tile": tags[322][0], "offsets": tags[324], "lengths": tags[325],
+    if not (tags[259] in ((5,), (8,)) and tags[258] == (64,) and tags[339] == (3,) and tags.get(317, (1,)) == (1,)):
+        raise SystemExit("unexpected TIFF layout: this reader expects LZW or Deflate 64-bit floats without a predictor")
+    return {"width": tags[256][0], "height": tags[257][0], "tile": tags[322][0], "compression": tags[259][0], "offsets": tags[324], "lengths": tags[325],
             "pixel": list(tags[33550][:2]), "origin": list(tags[33922][3:5])}
 
 
@@ -97,10 +100,11 @@ def _lzw(data):
 
 def _tile(job):
     import numpy as np
-    path, index, offset, length, side = job
+    path, index, offset, length, side, compression = job
     with open(path, "rb") as f:
         f.seek(offset)
-        raw = _lzw(f.read(length))
+        data = f.read(length)
+    raw = zlib.decompress(data) if compression == 8 else _lzw(data)
     values = np.frombuffer(raw, "<f8")
     if values.size != side * side:
         raise ValueError(f"tile {index}: {values.size} values")
@@ -115,7 +119,7 @@ def unpack(tif, grid_path):
     width, height, side = info["width"], info["height"], info["tile"]
     across = (width + side - 1) // side
     grid = np.memmap(grid_path, "<f4", "w+", shape=(height, width))
-    jobs = [(str(tif), i, o, n, side) for i, (o, n) in enumerate(zip(info["offsets"], info["lengths"])) if n]
+    jobs = [(str(tif), i, o, n, side, info["compression"]) for i, (o, n) in enumerate(zip(info["offsets"], info["lengths"])) if n]
     total, start = 0.0, time.time()
     with Pool(8) as pool:
         for done, (index, values, subtotal) in enumerate(pool.imap_unordered(_tile, jobs, chunksize=4), 1):

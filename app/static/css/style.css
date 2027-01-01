@@ -3857,6 +3857,7 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 .app-layout.country-mode.serbia-mode.serbia-election-selected #map-type-toggle,
 .app-layout.country-mode.brazil-mode.brazil-race-selected #map-type-toggle,
 .app-layout.country-mode.gambia-mode.gambia-election-selected #map-type-toggle,
+.app-layout.country-mode.nigeria-mode.nigeria-president #map-type-toggle,
 .app-layout.country-mode.bulgaria-mode.bulgaria-president:not(.bulgaria-constituency-selected) #map-type-toggle,
 .app-layout.country-mode.latvia-mode.latvia-election-selected #map-type-toggle,
 .app-layout.country-mode.latvia-mode.latvia-constituency-selected #map-type-toggle,

@@ -526,7 +526,8 @@ standard as the US implementation:
   was read from (format in `ingestion/build_nigeria_results.py`; run it to see what it rejects). Publishing that file is enough: the server rebuilds within 20 seconds on election week,
   no restart. Before a figure a hover box lists three names (national party order) and no numbers, and no card shows registered voters (owner, 2026-12-31). The President's winner is only ever INEC's declaration (a plurality is not enough); **no runoff view is built**. Candidates are INEC's final list
   (`build_nigeria_candidates`), so Nigeria has no row in `declared_candidates_world.WORLD`. No polls were found. Five split local government areas are one shape carrying two House
-  seats. No 3D view yet (the European Commission's population grid was unavailable on 31 December 2026).
+  seats. The President's map has the 3D Population view (owner, 2027-01-01; the Senate and House maps do not).
+  While the Commission's usual download is down, `build_map_population` reads its copy on the AWS Open Data registry (address in the script).
 - **Live counts say "Too Early to Call" or "Too Close to Call"**: whenever live results are coming in and the contest is not yet called, the results panel shows one of those two
   pills (`callStateBadgeHtml` in `map_app.js`), decided by the single shared rule in `app/services/call_characterization.py` -- *too early* = too little of the expected vote
   counted, or too few separate vote batches to see how it is breaking; *too close* = plenty counted from several batches, yet the system's own calling rules cannot call it.
