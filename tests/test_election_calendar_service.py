@@ -110,7 +110,7 @@ def test_added_elections_carry_a_source_and_invent_no_hours():
     added = {(e["country"], e["date"]): e for e in svc._apply_polling_verification([], [])}
     assert added[("Mongolia", "2027-02-25")]["status"] == "scheduled"
     assert added[("Slovakia", "2027-09-25")]["status"] == "announced"
-    for key in [("Portugal", "2026-01-18"), ("Taiwan", "2026-11-28"), ("Switzerland", "2027-10-24")]:
+    for key in [("Taiwan", "2026-11-28"), ("Switzerland", "2027-10-24")]:
         assert added[key]["sourceUrls"] and added[key]["closes"] == [] and added[key]["flag"]
 
 
@@ -118,3 +118,21 @@ def test_review_does_not_change_2027_events():
     event = {"country": "United States", "date": "2027-11-02", "closes": [], "title": "Elections"}
     out = svc._apply_polling_verification([event.copy()], [])
     assert out[0] == event
+
+
+def test_a_country_with_several_time_zones_lists_each_one_and_a_row_may_vote_on_another_day():
+    review = svc._read_json(svc.DATA / "election_calendar_verified_2026.json")
+    entries = {(e["country"], e["date"]): e for e in review["events"]}
+    france = svc._verified_closes("2027-04-11", entries[("France", "2027-04-11")]["closes"], "2027-01-01")
+    utc = {c["sourceLocal"].split()[-1]: c["utc"] for c in france if c["sourceLocal"].startswith("19:00")}
+    assert utc["Europe/Paris"] == "2027-04-11T17:00:00Z"
+    assert utc["America/Guadeloupe"] == "2027-04-10T23:00:00Z"        # Saturday there
+    assert utc["Pacific/Tahiti"] == "2027-04-11T05:00:00Z"            # Saturday 19:00 in Tahiti
+    assert utc["Pacific/Noumea"] == "2027-04-11T08:00:00Z"            # Sunday there
+    assert min(c["utc"] for c in france) == "2027-04-10T21:00:00Z"    # Saint Pierre and Miquelon
+    assert max(c["utc"] for c in france) == "2027-04-11T18:00:00Z"    # the latest mainland commune
+    # a row's own date is only ever the day before: a typing slip would move a close by weeks
+    for entry in review["events"] + review["additionalEvents"]:
+        for row in entry.get("closes", []):
+            if "date" in row:
+                assert abs((date.fromisoformat(row["date"]) - date.fromisoformat(entry["date"])).days) <= 1, (entry["country"], row["region"])

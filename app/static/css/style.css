@@ -4926,7 +4926,7 @@ body.canada-2027-mode #nav-dropdown-canada-election a[data-canada-map-type="REFE
 .cal-event-title { display: flex; align-items: center; gap: 0.4rem; }
 .cal-status { font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.04em; padding: 0 0.3rem; border: 1px solid #b8860b; color: #8a6508; border-radius: 3px; }
 .cal-closes-head { margin-top: 0.4rem; font-size: 0.78rem; color: #556; }
-.cal-closes { list-style: none; margin: 0.2rem 0 0; padding: 0; max-height: 18rem; overflow-y: auto; font-size: 0.78rem; }
+.cal-closes { list-style: none; margin: 0.2rem 0 0; padding: 0; max-height: 32rem; overflow-y: auto; font-size: 0.78rem; }
 .cal-closes li { display: flex; justify-content: space-between; gap: 0.6rem; padding: 0.12rem 0; border-bottom: 1px dotted #dde; }
 .cal-undated { margin-top: 0.8rem; font-size: 0.8rem; }
 .cal-live { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }

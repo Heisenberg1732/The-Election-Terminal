@@ -1010,25 +1010,120 @@
       "dateStatus": "confirmed",
       "sources": [
         "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1",
-        "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828",
+        "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
       ],
-      "note": "The Élysée set the first round on 23 December 2026. Presidential voting runs 08:00 to 19:00; a prefect may keep some communes open until 20:00 at the latest.",
+      "note": "The Élysée set the first round on 23 December 2026. Polls are open 08:00 to 19:00 local time. Guadeloupe, Martinique, French Guiana, Saint Martin, Saint Barthélemy, Saint Pierre and Miquelon and French Polynesia vote on the Saturday. A prefect may keep some communes open until 20:00 local time at the latest, overseas included.",
       "verifiedOn": "2027-01-01",
       "closes": [
         {
-          "region": "Most polling stations",
+          "region": "Mainland France and Corsica (UTC+2)",
           "close": "19:00",
           "timezone": "Europe/Paris",
           "sources": [
-            "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
+            "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828",
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
           ]
         },
         {
-          "region": "Communes the prefect keeps open later",
+          "region": "Mainland communes the prefect keeps open later",
           "close": "20:00",
           "timezone": "Europe/Paris",
           "sources": [
-            "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
+            "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828",
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
+          ]
+        },
+        {
+          "region": "Guadeloupe, Martinique, Saint Martin and Saint Barthélemy (UTC−4), votes Saturday",
+          "close": "19:00",
+          "timezone": "America/Guadeloupe",
+          "date": "2027-04-10",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf",
+            "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+          ]
+        },
+        {
+          "region": "French Guiana (UTC−3), votes Saturday",
+          "close": "19:00",
+          "timezone": "America/Cayenne",
+          "date": "2027-04-10",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf",
+            "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+          ]
+        },
+        {
+          "region": "Saint Pierre and Miquelon (UTC−2), votes Saturday",
+          "close": "19:00",
+          "timezone": "America/Miquelon",
+          "date": "2027-04-10",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf",
+            "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+          ]
+        },
+        {
+          "region": "French Polynesia: Tahiti (UTC−10), votes Saturday",
+          "close": "19:00",
+          "timezone": "Pacific/Tahiti",
+          "date": "2027-04-10",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf",
+            "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+          ]
+        },
+        {
+          "region": "French Polynesia: Marquesas (UTC−9:30), votes Saturday",
+          "close": "19:00",
+          "timezone": "Pacific/Marquesas",
+          "date": "2027-04-10",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf",
+            "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+          ]
+        },
+        {
+          "region": "French Polynesia: Gambier (UTC−9), votes Saturday",
+          "close": "19:00",
+          "timezone": "Pacific/Gambier",
+          "date": "2027-04-10",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf",
+            "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+          ]
+        },
+        {
+          "region": "Mayotte (UTC+3)",
+          "close": "19:00",
+          "timezone": "Indian/Mayotte",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
+          ]
+        },
+        {
+          "region": "Réunion (UTC+4)",
+          "close": "19:00",
+          "timezone": "Indian/Reunion",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
+          ]
+        },
+        {
+          "region": "New Caledonia (UTC+11)",
+          "close": "19:00",
+          "timezone": "Pacific/Noumea",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
+          ]
+        },
+        {
+          "region": "Wallis and Futuna (UTC+12)",
+          "close": "19:00",
+          "timezone": "Pacific/Wallis",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
           ]
         }
       ]
@@ -1039,25 +1134,120 @@
       "dateStatus": "confirmed",
       "sources": [
         "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1",
-        "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828",
+        "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
       ],
-      "note": "The Élysée set the second round on 23 December 2026. Presidential voting runs 08:00 to 19:00; a prefect may keep some communes open until 20:00 at the latest.",
+      "note": "The Élysée set the second round on 23 December 2026. Polls are open 08:00 to 19:00 local time. Guadeloupe, Martinique, French Guiana, Saint Martin, Saint Barthélemy, Saint Pierre and Miquelon and French Polynesia vote on the Saturday. A prefect may keep some communes open until 20:00 local time at the latest, overseas included.",
       "verifiedOn": "2027-01-01",
       "closes": [
         {
-          "region": "Most polling stations",
+          "region": "Mainland France and Corsica (UTC+2)",
           "close": "19:00",
           "timezone": "Europe/Paris",
           "sources": [
-            "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
+            "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828",
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
           ]
         },
         {
-          "region": "Communes the prefect keeps open later",
+          "region": "Mainland communes the prefect keeps open later",
           "close": "20:00",
           "timezone": "Europe/Paris",
           "sources": [
-            "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
+            "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828",
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
+          ]
+        },
+        {
+          "region": "Guadeloupe, Martinique, Saint Martin and Saint Barthélemy (UTC−4), votes Saturday",
+          "close": "19:00",
+          "timezone": "America/Guadeloupe",
+          "date": "2027-04-24",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf",
+            "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+          ]
+        },
+        {
+          "region": "French Guiana (UTC−3), votes Saturday",
+          "close": "19:00",
+          "timezone": "America/Cayenne",
+          "date": "2027-04-24",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf",
+            "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+          ]
+        },
+        {
+          "region": "Saint Pierre and Miquelon (UTC−2), votes Saturday",
+          "close": "19:00",
+          "timezone": "America/Miquelon",
+          "date": "2027-04-24",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf",
+            "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+          ]
+        },
+        {
+          "region": "French Polynesia: Tahiti (UTC−10), votes Saturday",
+          "close": "19:00",
+          "timezone": "Pacific/Tahiti",
+          "date": "2027-04-24",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf",
+            "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+          ]
+        },
+        {
+          "region": "French Polynesia: Marquesas (UTC−9:30), votes Saturday",
+          "close": "19:00",
+          "timezone": "Pacific/Marquesas",
+          "date": "2027-04-24",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf",
+            "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+          ]
+        },
+        {
+          "region": "French Polynesia: Gambier (UTC−9), votes Saturday",
+          "close": "19:00",
+          "timezone": "Pacific/Gambier",
+          "date": "2027-04-24",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf",
+            "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+          ]
+        },
+        {
+          "region": "Mayotte (UTC+3)",
+          "close": "19:00",
+          "timezone": "Indian/Mayotte",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
+          ]
+        },
+        {
+          "region": "Réunion (UTC+4)",
+          "close": "19:00",
+          "timezone": "Indian/Reunion",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
+          ]
+        },
+        {
+          "region": "New Caledonia (UTC+11)",
+          "close": "19:00",
+          "timezone": "Pacific/Noumea",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
+          ]
+        },
+        {
+          "region": "Wallis and Futuna (UTC+12)",
+          "close": "19:00",
+          "timezone": "Pacific/Wallis",
+          "sources": [
+            "https://www.isere.gouv.fr/contenu/telechargement/61579/408086/file/Loi%20n%C2%B0%2062-1292%20du%206%20novembre%201962.pdf"
           ]
         }
       ]
@@ -1140,6 +1330,14 @@
           "region": "New South Wales",
           "close": "18:00",
           "timezone": "Australia/Sydney",
+          "sources": [
+            "https://www.parliament.nsw.gov.au/bill/files/3453/Passed%20by%20both%20Houses.pdf"
+          ]
+        },
+        {
+          "region": "Lord Howe Island",
+          "close": "18:00",
+          "timezone": "Australia/Lord_Howe",
           "sources": [
             "https://www.parliament.nsw.gov.au/bill/files/3453/Passed%20by%20both%20Houses.pdf"
           ]
@@ -1337,11 +1535,210 @@
           ]
         }
       ]
+    },
+    {
+      "country": "Denmark",
+      "date": "2026-03-24",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.ft.dk/da/ofte-stillede-spoergsmaal/valg_afvikling_hvornaar-aabner-valgstederne",
+        "https://en.rigsombudsmanden.fo/fields-of-responsibility/parliamentary-elections-and-referenda/folketing-elections/",
+        "https://rigsombudsmanden.gl/sagsomraader/folketingsvalg-og-folkeafstemninger/folketingsvalg/"
+      ],
+      "note": "Polls closed at 20:00 local time in Denmark, the Faroe Islands and Greenland.",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Denmark (UTC+1)",
+          "close": "20:00",
+          "timezone": "Europe/Copenhagen",
+          "sources": [
+            "https://www.ft.dk/da/ofte-stillede-spoergsmaal/valg_afvikling_hvornaar-aabner-valgstederne"
+          ]
+        },
+        {
+          "region": "Faroe Islands (UTC+0)",
+          "close": "20:00",
+          "timezone": "Atlantic/Faroe",
+          "sources": [
+            "https://en.rigsombudsmanden.fo/fields-of-responsibility/parliamentary-elections-and-referenda/folketing-elections/"
+          ]
+        },
+        {
+          "region": "Greenland: Nuuk and most of the country, Ittoqqortoormiit included (UTC−2)",
+          "close": "20:00",
+          "timezone": "America/Nuuk",
+          "sources": [
+            "https://rigsombudsmanden.gl/sagsomraader/folketingsvalg-og-folkeafstemninger/folketingsvalg/"
+          ]
+        },
+        {
+          "region": "Greenland: Qaanaaq area (UTC−3)",
+          "close": "20:00",
+          "timezone": "America/Thule",
+          "sources": [
+            "https://rigsombudsmanden.gl/sagsomraader/folketingsvalg-og-folkeafstemninger/folketingsvalg/"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Brazil",
+      "date": "2026-10-04",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.cnnbrasil.com.br/eleicoes/que-horas-comeca-e-termina-a-votacao-em-cada-estado/"
+      ],
+      "note": "The whole country closed at one moment, 17:00 Brasília time, so local closing hours differ by zone.",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Brasília time, including the Federal District (UTC−3, 17:00 local)",
+          "close": "17:00",
+          "timezone": "America/Sao_Paulo",
+          "sources": [
+            "https://www.cnnbrasil.com.br/eleicoes/que-horas-comeca-e-termina-a-votacao-em-cada-estado/"
+          ]
+        },
+        {
+          "region": "Mato Grosso, Mato Grosso do Sul, Rondônia, Roraima and most of Amazonas (UTC−4, 16:00 local)",
+          "close": "16:00",
+          "timezone": "America/Manaus",
+          "sources": [
+            "https://www.cnnbrasil.com.br/eleicoes/que-horas-comeca-e-termina-a-votacao-em-cada-estado/"
+          ]
+        },
+        {
+          "region": "Acre and western Amazonas (UTC−5, 15:00 local)",
+          "close": "15:00",
+          "timezone": "America/Rio_Branco",
+          "sources": [
+            "https://www.cnnbrasil.com.br/eleicoes/que-horas-comeca-e-termina-a-votacao-em-cada-estado/"
+          ]
+        },
+        {
+          "region": "Fernando de Noronha (UTC−2, 18:00 local)",
+          "close": "18:00",
+          "timezone": "America/Noronha",
+          "sources": [
+            "https://www.cnnbrasil.com.br/eleicoes/que-horas-comeca-e-termina-a-votacao-em-cada-estado/"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Brazil",
+      "date": "2026-10-25",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.cnnbrasil.com.br/eleicoes/que-horas-comeca-e-termina-a-votacao-em-cada-estado/"
+      ],
+      "note": "The whole country closed at one moment, 17:00 Brasília time, so local closing hours differ by zone.",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Brasília time, including the Federal District (UTC−3, 17:00 local)",
+          "close": "17:00",
+          "timezone": "America/Sao_Paulo",
+          "sources": [
+            "https://www.cnnbrasil.com.br/eleicoes/que-horas-comeca-e-termina-a-votacao-em-cada-estado/"
+          ]
+        },
+        {
+          "region": "Mato Grosso, Mato Grosso do Sul, Rondônia, Roraima and most of Amazonas (UTC−4, 16:00 local)",
+          "close": "16:00",
+          "timezone": "America/Manaus",
+          "sources": [
+            "https://www.cnnbrasil.com.br/eleicoes/que-horas-comeca-e-termina-a-votacao-em-cada-estado/"
+          ]
+        },
+        {
+          "region": "Acre and western Amazonas (UTC−5, 15:00 local)",
+          "close": "15:00",
+          "timezone": "America/Rio_Branco",
+          "sources": [
+            "https://www.cnnbrasil.com.br/eleicoes/que-horas-comeca-e-termina-a-votacao-em-cada-estado/"
+          ]
+        },
+        {
+          "region": "Fernando de Noronha (UTC−2, 18:00 local)",
+          "close": "18:00",
+          "timezone": "America/Noronha",
+          "sources": [
+            "https://www.cnnbrasil.com.br/eleicoes/que-horas-comeca-e-termina-a-votacao-em-cada-estado/"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Quebec, Canada",
+      "date": "2026-10-05",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://electionsquebec.qc.ca/en/vote/when-and-where-to-vote/",
+        "https://www.quebec.ca/en/news/actualites/detail/media-advisory-2026-provincial-election-practical-information-on-voter-turnout-counting-of-the-votes-and-publication-of-results-72579"
+      ],
+      "note": "Voting ran 09:30 to 20:00; the Îles-de-la-Madeleine used Atlantic time and so closed an hour earlier.",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Most of Québec (Eastern time)",
+          "close": "20:00",
+          "timezone": "America/Toronto",
+          "sources": [
+            "https://electionsquebec.qc.ca/en/vote/when-and-where-to-vote/"
+          ]
+        },
+        {
+          "region": "Îles-de-la-Madeleine (Atlantic time)",
+          "close": "20:00",
+          "timezone": "America/Halifax",
+          "sources": [
+            "https://www.quebec.ca/en/news/actualites/detail/media-advisory-2026-provincial-election-practical-information-on-voter-turnout-counting-of-the-votes-and-publication-of-results-72579"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "British Columbia, Canada",
+      "date": "2026-10-24",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.elections.bc.ca/2026election/final-voting-places-2026.pdf"
+      ],
+      "note": "Final voting day ran 08:00 to 20:00 Pacific time everywhere in the province, which is 21:00 in the Mountain-time areas.",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Most of British Columbia (Pacific time, UTC−7)",
+          "close": "20:00",
+          "timezone": "America/Vancouver",
+          "sources": [
+            "https://www.elections.bc.ca/2026election/final-voting-places-2026.pdf"
+          ]
+        },
+        {
+          "region": "Peace River region (UTC−7 all year)",
+          "close": "20:00",
+          "timezone": "America/Dawson_Creek",
+          "sources": [
+            "https://www.elections.bc.ca/2026election/final-voting-places-2026.pdf"
+          ]
+        },
+        {
+          "region": "East Kootenay and other Mountain-time areas (UTC−6, 21:00 local)",
+          "close": "21:00",
+          "timezone": "America/Edmonton",
+          "sources": [
+            "https://www.elections.bc.ca/2026election/final-voting-places-2026.pdf"
+          ]
+        }
+      ]
     }
   ],
   "additionalEvents": [
-    {"id": "verified-portugal-2026-r1", "country": "Portugal", "iso3": "PRT", "flag": "portugal.svg", "title": "Presidential Election, First Round", "date": "2026-01-18", "sources": ["https://en.wikipedia.org/wiki/2026_Portuguese_presidential_election"], "closes": [], "verifiedOn": "2026-12-10"},
-    {"id": "verified-portugal-2026-r2", "country": "Portugal", "iso3": "PRT", "flag": "portugal.svg", "title": "Presidential Election, Runoff", "date": "2026-02-08", "sources": ["https://en.wikipedia.org/wiki/2026_Portuguese_presidential_election"], "closes": [], "verifiedOn": "2026-12-10"},
+    {"id": "verified-portugal-2026-r1", "country": "Portugal", "iso3": "PRT", "flag": "portugal.svg", "title": "Presidential Election, First Round", "date": "2026-01-18", "sources": ["https://www.cne.pt/sites/default/files/dl/eleicoes/2026_pr/docs_geral/2026_pr_mapa-calendario.pdf", "https://en.wikipedia.org/wiki/2026_Portuguese_presidential_election"], "closes": [{"region": "Mainland and Madeira", "close": "19:00", "timezone": "Europe/Lisbon", "sources": ["https://www.cne.pt/sites/default/files/dl/eleicoes/2026_pr/docs_geral/2026_pr_mapa-calendario.pdf"]}, {"region": "Azores (one hour behind Lisbon)", "close": "19:00", "timezone": "Atlantic/Azores", "sources": ["https://www.cne.pt/sites/default/files/dl/eleicoes/2026_pr/docs_geral/2026_pr_mapa-calendario.pdf"]}], "verifiedOn": "2027-01-01"},
+    {"id": "verified-portugal-2026-r2", "country": "Portugal", "iso3": "PRT", "flag": "portugal.svg", "title": "Presidential Election, Runoff", "date": "2026-02-08", "sources": ["https://www.cne.pt/sites/default/files/dl/eleicoes/2026_pr/docs_geral/2026-pr-2sufragio-folheto-acessivel-modo-de-votar-qr-code-acessivel.pdf", "https://en.wikipedia.org/wiki/2026_Portuguese_presidential_election"], "closes": [{"region": "Mainland and Madeira", "close": "19:00", "timezone": "Europe/Lisbon", "sources": ["https://www.cne.pt/sites/default/files/dl/eleicoes/2026_pr/docs_geral/2026-pr-2sufragio-folheto-acessivel-modo-de-votar-qr-code-acessivel.pdf"]}, {"region": "Azores (one hour behind Lisbon)", "close": "19:00", "timezone": "Atlantic/Azores", "sources": ["https://www.cne.pt/sites/default/files/dl/eleicoes/2026_pr/docs_geral/2026-pr-2sufragio-folheto-acessivel-modo-de-votar-qr-code-acessivel.pdf"]}], "verifiedOn": "2027-01-01"},
     {"id": "verified-costarica-2026", "country": "Costa Rica", "iso3": "CRI", "flag": "costarica.svg", "title": "General Election", "date": "2026-02-01", "sources": ["https://en.wikipedia.org/wiki/2026_Costa_Rican_general_election"], "closes": [], "verifiedOn": "2026-12-10"},
     {"id": "verified-south-australia-2026", "country": "South Australia, Australia", "iso3": "AUS", "flag": "australia_states/south_australia.svg", "title": "State Election", "date": "2026-03-21", "sources": ["https://result.ecsa.sa.gov.au/"], "closes": [], "verifiedOn": "2026-12-10"},
     {"id": "verified-peru-2026-r1", "country": "Peru", "iso3": "PER", "flag": "peru.svg", "title": "General Election", "date": "2026-04-12", "sources": ["https://en.wikipedia.org/wiki/2026_Peruvian_general_election"], "closes": [], "verifiedOn": "2026-12-10"},
@@ -1349,7 +1746,7 @@
     {"id": "verified-bulgaria-assembly-2026", "country": "Bulgaria", "iso3": "BGR", "flag": "bulgaria.svg", "title": "National Assembly Election", "date": "2026-04-19", "sources": ["https://results.cik.bg/pe202604/rezultati/index.html"], "closes": [], "verifiedOn": "2026-12-10"},
     {"id": "verified-colombia-2026-r1", "country": "Colombia", "iso3": "COL", "flag": "colombia.svg", "title": "Presidential Election, First Round", "date": "2026-05-31", "sources": ["https://en.wikipedia.org/wiki/2026_Colombian_presidential_election"], "closes": [], "verifiedOn": "2026-12-10"},
     {"id": "verified-colombia-2026-r2", "country": "Colombia", "iso3": "COL", "flag": "colombia.svg", "title": "Presidential Election, Runoff", "date": "2026-06-21", "sources": ["https://en.wikipedia.org/wiki/2026_Colombian_presidential_election"], "closes": [], "verifiedOn": "2026-12-10"},
-    {"id": "verified-russia-2026", "country": "Russia", "iso3": "RUS", "flag": "russia.svg", "title": "State Duma Election", "date": "2026-09-20", "sources": ["https://rg.ru/2026/09/26/postanovlenie-dok.html"], "closes": [], "verifiedOn": "2026-12-10"},
+    {"id": "verified-russia-2026", "country": "Russia", "iso3": "RUS", "flag": "russia.svg", "title": "State Duma Election", "date": "2026-09-20", "sources": ["https://rg.ru/2026/09/26/postanovlenie-dok.html", "https://kommersant.ru/doc/8955346"], "closes": [{"region": "Kamchatka and Chukotka (UTC+12)", "close": "20:00", "timezone": "Asia/Kamchatka", "sources": ["https://kommersant.ru/doc/8955346"]}, {"region": "Magadan and Sakhalin (UTC+11)", "close": "20:00", "timezone": "Asia/Magadan", "sources": ["https://kommersant.ru/doc/8955346"]}, {"region": "Primorye and Khabarovsk (UTC+10)", "close": "20:00", "timezone": "Asia/Vladivostok", "sources": ["https://kommersant.ru/doc/8955346"]}, {"region": "Yakutsk and Amur (UTC+9)", "close": "20:00", "timezone": "Asia/Yakutsk", "sources": ["https://kommersant.ru/doc/8955346"]}, {"region": "Irkutsk and Buryatia (UTC+8)", "close": "20:00", "timezone": "Asia/Irkutsk", "sources": ["https://kommersant.ru/doc/8955346"]}, {"region": "Krasnoyarsk and Novosibirsk (UTC+7)", "close": "20:00", "timezone": "Asia/Krasnoyarsk", "sources": ["https://kommersant.ru/doc/8955346"]}, {"region": "Omsk (UTC+6)", "close": "20:00", "timezone": "Asia/Omsk", "sources": ["https://kommersant.ru/doc/8955346"]}, {"region": "Yekaterinburg and the Urals (UTC+5)", "close": "20:00", "timezone": "Asia/Yekaterinburg", "sources": ["https://kommersant.ru/doc/8955346"]}, {"region": "Samara and Udmurtia (UTC+4)", "close": "20:00", "timezone": "Europe/Samara", "sources": ["https://kommersant.ru/doc/8955346"]}, {"region": "Moscow and most of European Russia (UTC+3)", "close": "20:00", "timezone": "Europe/Moscow", "sources": ["https://kommersant.ru/doc/8955346"]}, {"region": "Kaliningrad (UTC+2)", "close": "20:00", "timezone": "Europe/Kaliningrad", "sources": ["https://kommersant.ru/doc/8955346"]}], "verifiedOn": "2027-01-01"},
     {"id": "verified-latvia-2026", "country": "Latvia", "iso3": "LVA", "flag": "latvia.svg", "title": "Saeima Election", "date": "2026-10-03", "sources": ["https://www.cvk.lv/jaunums/cvk-apstiprina-15-saeimas-velesanu-rezultatus"], "closes": [], "verifiedOn": "2026-12-10"},
     {"id": "verified-taiwan-2026", "country": "Taiwan", "iso3": "TWN", "flag": "taiwan.svg", "title": "Local Elections", "date": "2026-11-28", "sources": ["https://www.cna.com.tw/news/aipl/202612040238.aspx"], "closes": [], "verifiedOn": "2026-12-10"},
     {"id": "verified-mongolia-2027", "country": "Mongolia", "iso3": "MNG", "flag": "mongolia.svg", "title": "Presidential Election", "date": "2027-02-25", "note": "Brought forward after the president resigned in November 2026.", "sources": ["https://montsame.mn/en/article/ESWlbzg_KGS70s3nbTHr4", "https://mongolia.substack.com/p/mongolia-sets-2027-presidential-election"], "closes": [], "verifiedOn": "2026-12-10"},

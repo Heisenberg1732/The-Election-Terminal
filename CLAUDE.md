@@ -401,6 +401,9 @@ standard as the US implementation:
   (`election_calendar_service.world_poll_closes`: the calendar's closing times by country and year), and an open page repaints itself. Where no closing hour is published, the polls count as open until election day ends
   there (`WORLD_DAY_END_ZONES`; add a new country), so it turns green late, never early; add sourced hours to `election_calendar_verified_2026.json` (it serves every year). An election with no date leaves the country
   orange; a runoff nobody has dated does not count. **A dated runoff that will not be held must be taken off the calendar**, or the country stays striped until its date. A new 2026 country built into `map_app.js` goes in `WORLD_2026_COUNTRIES`.
+- **The calendar lists every time zone of a country that spans more than one** (owner, 2027-01-01): one close row per zone in `election_calendar_verified_2026.json`, overseas territories
+  included (France has twelve rows a round), even where the whole country closes at one instant (Brazil: say the local hour in the row's name). A place that votes on another day gives its row its
+  own `date` (France's Americas and French Polynesia vote on the Saturday). Only sourced hours, never one zone's hour copied to another.
 - **Real per-locality data, not statewide/national-only.** Same rule as the
   `ResultsProvider` guidance above: actively look for the source's own
   real sub-national breakdown (region/department/province/county-equivalent)

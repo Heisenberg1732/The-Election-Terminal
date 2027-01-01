@@ -269,17 +269,19 @@ def _dedupe(events: list[dict]) -> list[dict]:
 
 
 def _verified_closes(day: str, rows: list[dict], checked: str) -> list[dict]:
-    """Convert reviewed local hours using the election date, including local windows.
+    """Convert reviewed local hours using the election date, including local windows. A row's own "date" wins where that place votes on another day (France's Americas
+    and Polynesia vote on the Saturday).
 
     No hour or timezone is inferred when an authority has not published one.
     """
     closes = []
     for row in rows:
         local = time.fromisoformat(row["close"])
-        instant = _instant(date.fromisoformat(day), local, row["timezone"])
+        voted = date.fromisoformat(row.get("date", day))
+        instant = _instant(voted, local, row["timezone"])
         end = row.get("closeEnd")
         closes.append({"region": row["region"], "utc": instant,
-                       "utcEnd": _instant(date.fromisoformat(day), time.fromisoformat(end), row["timezone"]) if end else None,
+                       "utcEnd": _instant(voted, time.fromisoformat(end), row["timezone"]) if end else None,
                        "sourceLocal": f"{row['close']} {row['timezone']}",
                        "basis": row.get("basis", "confirmed"), "note": row.get("note"),
                        "sourceUrls": row["sources"], "verifiedOn": checked})
