@@ -1009,22 +1009,290 @@
       "date": "2027-04-11",
       "dateStatus": "confirmed",
       "sources": [
-        "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+        "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
       ],
-      "note": "The Élysée set the first round on 23 December 2026.",
+      "note": "The Élysée set the first round on 23 December 2026. Presidential voting runs 08:00 to 19:00; a prefect may keep some communes open until 20:00 at the latest.",
       "verifiedOn": "2027-01-01",
-      "closes": []
+      "closes": [
+        {
+          "region": "Most polling stations",
+          "close": "19:00",
+          "timezone": "Europe/Paris",
+          "sources": [
+            "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
+          ]
+        },
+        {
+          "region": "Communes the prefect keeps open later",
+          "close": "20:00",
+          "timezone": "Europe/Paris",
+          "sources": [
+            "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
+          ]
+        }
+      ]
     },
     {
       "country": "France",
       "date": "2027-04-25",
       "dateStatus": "confirmed",
       "sources": [
-        "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+        "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1",
+        "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
       ],
-      "note": "The Élysée set the second round on 23 December 2026.",
+      "note": "The Élysée set the second round on 23 December 2026. Presidential voting runs 08:00 to 19:00; a prefect may keep some communes open until 20:00 at the latest.",
       "verifiedOn": "2027-01-01",
-      "closes": []
+      "closes": [
+        {
+          "region": "Most polling stations",
+          "close": "19:00",
+          "timezone": "Europe/Paris",
+          "sources": [
+            "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
+          ]
+        },
+        {
+          "region": "Communes the prefect keeps open later",
+          "close": "20:00",
+          "timezone": "Europe/Paris",
+          "sources": [
+            "https://www.service-public.gouv.fr/particuliers/vosdroits/F16828"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Argentina",
+      "date": "2027-10-24",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://bcn.gob.ar/uploads/Codigo-Electoral-Nacional-Actualizado-nov-2024.pdf"
+      ],
+      "note": "Scheduled October 24, 2027. The National Electoral Code closes voting at 18:00. Anyone already waiting at closing time may still vote.",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Argentina",
+          "close": "18:00",
+          "timezone": "America/Argentina/Buenos_Aires",
+          "sources": [
+            "https://bcn.gob.ar/uploads/Codigo-Electoral-Nacional-Actualizado-nov-2024.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Mexico",
+      "date": "2027-06-06",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf"
+      ],
+      "note": "Scheduled June 6, 2027. The General Law on Electoral Institutions and Procedures (art. 285) closes voting at 18:00 local time. Anyone already waiting at closing time may still vote.",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Quintana Roo",
+          "close": "18:00",
+          "timezone": "America/Cancun",
+          "sources": [
+            "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf"
+          ]
+        },
+        {
+          "region": "Central Mexico",
+          "close": "18:00",
+          "timezone": "America/Mexico_City",
+          "sources": [
+            "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf"
+          ]
+        },
+        {
+          "region": "Sonora and the other Pacific states",
+          "close": "18:00",
+          "timezone": "America/Hermosillo",
+          "sources": [
+            "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf"
+          ]
+        },
+        {
+          "region": "Baja California",
+          "close": "18:00",
+          "timezone": "America/Tijuana",
+          "sources": [
+            "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "New South Wales, Australia",
+      "date": "2027-03-13",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.parliament.nsw.gov.au/bill/files/3453/Passed%20by%20both%20Houses.pdf"
+      ],
+      "note": "Voting centres are open 08:00 to 18:00 local time (Electoral Act 2017, s 109). Anyone already waiting at closing time may still vote.",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "New South Wales",
+          "close": "18:00",
+          "timezone": "Australia/Sydney",
+          "sources": [
+            "https://www.parliament.nsw.gov.au/bill/files/3453/Passed%20by%20both%20Houses.pdf"
+          ]
+        },
+        {
+          "region": "Broken Hill area (Central time)",
+          "close": "18:00",
+          "timezone": "Australia/Broken_Hill",
+          "sources": [
+            "https://www.parliament.nsw.gov.au/bill/files/3453/Passed%20by%20both%20Houses.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Manitoba",
+      "date": "2027-10-05",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://web2.gov.mb.ca/laws/statutes/ccsm/e030.php"
+      ],
+      "note": "Scheduled October 5, 2027. Voting stations are open 08:00 to 20:00 (Elections Act, s 110).",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Manitoba",
+          "close": "20:00",
+          "timezone": "America/Winnipeg",
+          "sources": [
+            "https://web2.gov.mb.ca/laws/statutes/ccsm/e030.php"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Prince Edward Island",
+      "date": "2027-10-04",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.princeedwardisland.ca/sites/default/files/legislation/e-01-1-election_act.pdf"
+      ],
+      "note": "Scheduled on or before October 4, 2027. Polls are open 09:00 to 19:00 (Election Act, s 48).",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Prince Edward Island",
+          "close": "19:00",
+          "timezone": "America/Halifax",
+          "sources": [
+            "https://www.princeedwardisland.ca/sites/default/files/legislation/e-01-1-election_act.pdf"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Alberta",
+      "date": "2027-10-18",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.elections.ab.ca/voters/how-to-vote/"
+      ],
+      "note": "Scheduled October 18, 2027. Elections Alberta: Election Day voting places are open 09:00 to 20:00.",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Alberta",
+          "close": "20:00",
+          "timezone": "America/Edmonton",
+          "sources": [
+            "https://www.elections.ab.ca/voters/how-to-vote/"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Saarland, Germany",
+      "date": "2027-04-18",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://gesetze.co/SL/LWO/31a"
+      ],
+      "note": "Voting runs 08:00 to 18:00 (state election ordinance, § 31a).",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Saarland",
+          "close": "18:00",
+          "timezone": "Europe/Berlin",
+          "sources": [
+            "https://gesetze.co/SL/LWO/31a"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Schleswig-Holstein, Germany",
+      "date": "2027-04-18",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.lexaris.de/book/version/documentflat/head/1279805"
+      ],
+      "note": "Voting runs 08:00 to 18:00 (state election ordinance, § 38).",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Schleswig-Holstein",
+          "close": "18:00",
+          "timezone": "Europe/Berlin",
+          "sources": [
+            "https://www.lexaris.de/book/version/documentflat/head/1279805"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "North Rhine-Westphalia, Germany",
+      "date": "2027-04-25",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://recht.nrw.de/lrgv/gesetz/19022026-gesetz-ueber-die-wahl-zum-landtag-des-landes-nordrhein-westfalen/"
+      ],
+      "note": "Voting runs 08:00 to 18:00 (state election law, § 7).",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "North Rhine-Westphalia",
+          "close": "18:00",
+          "timezone": "Europe/Berlin",
+          "sources": [
+            "https://recht.nrw.de/lrgv/gesetz/19022026-gesetz-ueber-die-wahl-zum-landtag-des-landes-nordrhein-westfalen/"
+          ]
+        }
+      ]
+    },
+    {
+      "country": "Bremen, Germany",
+      "date": "2027-05-30",
+      "dateStatus": "confirmed",
+      "sources": [
+        "https://www.bremische-buergerschaft.de/dokumente/wp21/land/drucksache/D21L1851.pdf"
+      ],
+      "note": "Voting runs 08:00 to 18:00 (Bremen election rules, § 35).",
+      "verifiedOn": "2027-01-01",
+      "closes": [
+        {
+          "region": "Bremen",
+          "close": "18:00",
+          "timezone": "Europe/Berlin",
+          "sources": [
+            "https://www.bremische-buergerschaft.de/dokumente/wp21/land/drucksache/D21L1851.pdf"
+          ]
+        }
+      ]
     }
   ],
   "additionalEvents": [
@@ -1042,7 +1310,7 @@
     {"id": "verified-taiwan-2026", "country": "Taiwan", "iso3": "TWN", "flag": "taiwan.svg", "title": "Local Elections", "date": "2026-11-28", "sources": ["https://www.cna.com.tw/news/aipl/202612040238.aspx"], "closes": [], "verifiedOn": "2026-12-10"},
     {"id": "verified-mongolia-2027", "country": "Mongolia", "iso3": "MNG", "flag": "mongolia.svg", "title": "Presidential Election", "date": "2027-02-25", "note": "Brought forward after the president resigned in November 2026.", "sources": ["https://montsame.mn/en/article/ESWlbzg_KGS70s3nbTHr4", "https://mongolia.substack.com/p/mongolia-sets-2027-presidential-election"], "closes": [], "verifiedOn": "2026-12-10"},
     {"id": "verified-estonia-2027", "country": "Estonia", "iso3": "EST", "flag": "estonia.svg", "title": "Parliamentary Election", "date": "2027-03-07", "sources": ["https://www.valimised.ee/en/riigikogu-elections-2027", "https://www.valimised.ee/en/riigikogu-elections-2027/election-activities-and-deadlines-election-riigikogu-2027"], "closes": [{"region": "Estonia", "close": "20:00", "timezone": "Europe/Tallinn", "sources": ["https://www.valimised.ee/en/riigikogu-elections-2027/election-activities-and-deadlines-election-riigikogu-2027"]}], "verifiedOn": "2027-01-01"},
-    {"id": "verified-slovakia-2027", "country": "Slovakia", "iso3": "SVK", "flag": "slovakia.svg", "title": "Parliamentary Election", "date": "2027-09-25", "status": "announced", "note": "Announced by the Speaker of Parliament; the formal call is due by June 2027.", "sources": ["https://www.mreast.eu/2026/10/rasi-names-sept-25-2027-as-slovak-election-date/"], "closes": [], "verifiedOn": "2026-12-10"},
+    {"id": "verified-slovakia-2027", "country": "Slovakia", "iso3": "SVK", "flag": "slovakia.svg", "title": "Parliamentary Election", "date": "2027-09-25", "status": "announced", "note": "Announced by the Speaker of Parliament; the formal call is due by June 2027. Voting runs 07:00 to 22:00 (Act 180/2014, § 20).", "sources": ["https://www.mreast.eu/2026/10/rasi-names-sept-25-2027-as-slovak-election-date/", "https://static.slov-lex.sk/static/SK/ZZ/2014/180/20270101.print.html"], "closes": [{"region": "Slovakia", "close": "22:00", "timezone": "Europe/Bratislava", "sources": ["https://static.slov-lex.sk/static/SK/ZZ/2014/180/20270101.print.html"]}], "verifiedOn": "2027-01-01"},
     {"id": "verified-switzerland-2027", "country": "Switzerland", "iso3": "CHE", "flag": "switzerland.svg", "title": "Federal Elections", "date": "2027-10-24", "sources": ["https://www.ch.ch/en/elections2027/election-calendar/"], "closes": [], "verifiedOn": "2026-12-10"},
     {
       "id": "verified-victoria-2026",

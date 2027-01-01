@@ -75,7 +75,7 @@ def test_neutral_helpers_only_open_registered_countries():
     shell = src[src.index("function worldYearNeutralize"):src.index("// ---- wiring")]
     assert ".on(\"click\", null)" in shell and "Results" not in shell
     # the only way a country opens is through an entry registered for the year showing; none for 2026
-    assert shell.count(".enter()") == 1 and "registered[d.id].enter()" in shell
+    assert shell.count(".enter()") == 1 and "entries[mapped[d.id]].enter()" in shell and "selection.filter((d) => mapped[d.id])" in shell
     assert "WORLD_YEAR_COUNTRIES = {}" in src or "const WORLD_YEAR_COUNTRIES = {}" in src
 
 
