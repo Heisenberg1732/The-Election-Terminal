@@ -124,6 +124,10 @@ const SeatDots = (() => {
         return entry ? { colours: seatColours(Object.entries(entry.seatsByParty || {}).map(([number, seats]) => [colour.get(number), seats]), entry.seats), name: entry.name } : null;
       });
     },
+    argentina() {                                                    // the two chambers of the combined shell; the President's map has no dots
+      if (!selected("combined-chamber")) return null;
+      return unitsOn(combinedLayer.node(), shapes(combinedLayer.node(), "path.combined-unit-path"), (d) => ({ colours: empty(d.properties.seats), name: d.properties.name }));
+    },
     morocco() {
       if (!selected("morocco-election-selected") || !moroccoResults) return null;
       if (moroccoView === "regions") {                                  // each region is the constituency of its regional list

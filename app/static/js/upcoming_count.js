@@ -51,7 +51,7 @@
       if (!panel.getClientRects().length) return;
       const own = panel.querySelector(`:scope > .${MARK}`);
       // A panel with a heading or rows is showing this election; a blank or still-loading one is left alone.
-      const wanted = coming && panel.querySelector("h3, h4, .candidate-row") && !hasCount(panel);
+      const wanted = coming && panel.querySelector("h3, h4, .candidate-row") && !panel.querySelector(".no-contest") && !hasCount(panel);
       if (!wanted) own?.remove();
       else if (!own) {
         const polls = panel.querySelector(":scope > .country-polling-block");

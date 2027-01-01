@@ -98,7 +98,10 @@
       // The upcoming-election maps (2027 on) are named by their own manifest entry.
       if (classed("legislative-mode") || classed("presidential-mode") || classed("combined-mode")) {
         const event = classed("legislative-mode") ? legislativeEventFor(activeCountryMap) : presidentialEventFor(activeCountryMap) || combinedEventFor(activeCountryMap);
-        return event ? [`EV-${event.key}`] : [];
+        if (!event) return [];
+        // A chamber of a combined country has a note of its own; the President's is the country's.
+        const chamber = classed("combined-chamber") ? `-${combinedOfficeOf(event).id}` : "";
+        return [`EV-${event.key}${chamber}`];
       }
       const own = COUNTRY_BACKGROUNDS[activeCountryMap];
       return own ? [own()].filter(Boolean) : [];

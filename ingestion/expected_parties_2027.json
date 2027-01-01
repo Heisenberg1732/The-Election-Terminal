@@ -2,6 +2,15 @@
  "checkedOn": "2026-12-07",
  "note": "Corrections to the 2027 party files (app/static/data) where the election article's headline list was short or out of date. `was` is the stale value being replaced: once the source says something else, its own value stands. The legislature party rebuild applies these itself; python -m ingestion.expected_parties_2027 applies them to the files by hand.",
  "files": {
+  "com_argentina_deputies_parties.json": {
+   "source": "https://en.wikipedia.org/wiki/2027_Argentine_general_election",
+   "update": {
+    "Innovación Federal": {"was": {"color": "#F8F9FA"}, "now": {"color": "#294593"}},
+    "Defendamos Córdoba": {"was": {"color": "#F8F9FA"}, "now": {"color": "#98142B"}},
+    "For San Juan": {"was": {"color": "#F8F9FA"}, "now": {"color": "#D6D015"}},
+    "La Neuquinidad": {"was": {"color": "#F8F9FA"}, "now": {"color": "#28AB5F"}}
+   }
+  },
   "leg_greece_parties.json": {
    "source": "https://en.wikipedia.org/wiki/2027_Greek_parliamentary_election",
    "update": {

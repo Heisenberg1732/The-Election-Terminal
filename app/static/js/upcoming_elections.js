@@ -30,7 +30,10 @@ function upcomingManifestEvent(key) {
   if (!key) return null;
   if (typeof legislativeEventFor === "function" && legislativeEventFor(key)) return { kind: "legislative", ev: legislativeEventFor(key), path: "path.legislative-unit-path" };
   if (typeof presidentialEventFor === "function" && presidentialEventFor(key)) return { kind: "presidential", ev: presidentialEventFor(key), path: "path.presidential-unit-path" };
-  if (typeof combinedEventFor === "function" && combinedEventFor(key)) return { kind: "presidential", ev: combinedEventFor(key), path: "path.combined-unit-path" };
+  if (typeof combinedEventFor === "function" && combinedEventFor(key)) {
+    const ev = combinedEventFor(key);
+    return { kind: combinedOfficeOf(ev).kind, ev, path: "path.combined-unit-path" };
+  }
   return null;
 }
 function upcomingSelector(key = upcomingKey()) {

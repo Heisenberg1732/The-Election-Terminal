@@ -36,6 +36,23 @@
     "2027 Argentine general election"
    ]
   },
+  "EV-argentina-DEPUTIES": {
+   "title": "Argentina: Chamber of Deputies, 2027",
+   "summary": "130 of the 257 deputies are elected on 24 October 2027, by proportional representation in the 23 provinces and Buenos Aires city, alongside the presidential vote. President Javier Milei's La Libertad Avanza has no majority of its own in the Chamber, so the result shapes how much of the next government's programme can pass.",
+   "asOf": "2027-01-01",
+   "wiki": [
+    "2027 Argentine general election"
+   ]
+  },
+  "EV-argentina-SENATE": {
+   "title": "Argentina: Senate, 2027",
+   "summary": "Eight provinces elect all three of their senators on 24 October 2027: two seats go to the first-placed list and one to the second. The seats, 24 of the 72, were last filled in 2021. La Libertad Avanza has no Senate majority, and neither Buenos Aires province nor the city votes for the Senate this time.",
+   "asOf": "2027-01-01",
+   "wiki": [
+    "2027 Argentine general election"
+   ],
+   "basis": "The Senate's open-data list of members and their terms (senado.gob.ar)"
+  },
   "EV-guatemala": {
    "title": "Guatemala: 2027 general election",
    "summary": "Voters are due to elect a president, all 160 members of Congress and local governments in June 2027, with a presidential runoff in August if needed. President Bernardo Arévalo cannot run again, and reforms to the electoral law have been proposed.",

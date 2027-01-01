@@ -10,6 +10,7 @@ Usage: python -m ingestion.build_legislature_parties [key ...]
 """
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
@@ -21,7 +22,7 @@ from ingestion.build_italy_parties import NEUTRAL, article_texts, leader_photos,
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "app" / "static" / "data"
 
-CUTOUTS_ONLY = {"south_korea"}          # leader photos only from approved cutouts (portrait_tool); no opaque thumbnail is stored
+CUTOUTS_ONLY = {"south_korea", "argentina:deputies"}          # leader photos only from approved cutouts (portrait_tool); no opaque thumbnail is stored
 ARTICLES = {
     "mexico": "2027 Mexican legislative election",
     "greece": "Next Greek legislative election",
@@ -154,6 +155,9 @@ COMBINED = {
     "guatemala:congress": ("2027 Guatemalan general election", "Legislative election"),
     "palestine:council": ("2027 Palestinian legislative election", None),
 }
+BUILT_COMBINED = ("argentina:deputies",)        # the combined countries whose chambers are on the site (the others are parked)
+# Argentina's Senate has no party list of its own in the article: it is the Deputies' list without the parties of a province that elects no senator in 2027.
+ARGENTINA_NO_SENATE_RACE = ("Innovación Federal", "For San Juan", "La Neuquinidad")       # Salta and allies, San Juan, Neuquén
 
 
 def build(key: str) -> None:
@@ -213,16 +217,25 @@ def build(key: str) -> None:
             "photo": photos.get(p["leaderTitle"]) if p["leaderTitle"] else None,
             "outgoingSeats": p["outgoingSeats"],
         })
+    if key.startswith("argentina:"):          # a party leader who is also a presidential candidate keeps that approved portrait
+        held = json.loads((DATA / "com_argentina_president_candidates.json").read_text(encoding="utf-8"))["candidates"]
+        approved = {c["name"]: c.get("photo") for c in held}
+        for row in rows:
+            row["photo"] = row["photo"] or approved.get(row["leader"])
     rows = expected_parties_2027.corrected(out_name, rows)          # hand-checked fixes the article does not carry yet
     atomic_write_json(DATA / out_name, {
         "sourceUrl": "https://en.wikipedia.org/wiki/" + title.replace(" ", "_"), "sourceTitle": title,
         "seatsForElection": plain(seats_for) if seats_for else None, "parties": rows})
+    if key == "argentina:deputies":
+        atomic_write_json(DATA / "com_argentina_senate_parties.json", {
+            "sourceUrl": "https://en.wikipedia.org/wiki/" + title.replace(" ", "_"), "sourceTitle": title, "seatsForElection": "24 of the 72 seats in the Senate",
+            "parties": [r for r in rows if r["name"] not in ARGENTINA_NO_SENATE_RACE]})
     print(f"{key}: {len(rows)} parties, {sum(1 for r in rows if r['photo'])} portraits, {sum(1 for r in rows if r['abbr'])} abbreviations", flush=True)
 
 
 def main_all() -> None:
     """Rebuild every country's file; one failing country must not stop the rest."""
-    for k in ARTICLES:        # the COMBINED countries' chambers are parked (legislative offices removed for now)
+    for k in (*ARTICLES, *BUILT_COMBINED):
         try:
             build(k)
         except Exception as exc:
@@ -230,7 +243,7 @@ def main_all() -> None:
 
 
 if __name__ == "__main__":
-    for k in (sys.argv[1:] or list(ARTICLES)):
+    for k in (sys.argv[1:] or [*ARTICLES, *BUILT_COMBINED]):
         try:
             build(k)
         except Exception as exc:

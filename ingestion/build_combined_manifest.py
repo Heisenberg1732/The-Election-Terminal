@@ -33,6 +33,18 @@ def office_legislative(chambers: list[dict], **kw) -> dict:
     return dict(chambers=chambers, **kw)
 
 
+# Argentina's seats up on 24 October 2027, by province (ISO 3166-2). Deputies: half the Chamber, the class elected in 2023; checked 1 January 2027 against the
+# seat table in the election article and against the 2025 results (2025's seats + these = each province's total). Senate: the eight provinces whose three
+# senators' terms end on 9 December 2027, per the Senate's own member list (senado.gob.ar, open data).
+ARGENTINA_DEPUTIES = {"AR-A": 4, "AR-B": 35, "AR-C": 12, "AR-D": 2, "AR-E": 4, "AR-F": 3, "AR-G": 4, "AR-H": 3, "AR-J": 3, "AR-K": 2, "AR-L": 2, "AR-M": 5, "AR-N": 4, "AR-P": 3, "AR-Q": 2, "AR-R": 3, "AR-S": 10, "AR-T": 5, "AR-U": 3, "AR-V": 3, "AR-W": 4, "AR-X": 9, "AR-Y": 3, "AR-Z": 2}
+ARGENTINA_SENATE = {"AR-K": 3, "AR-U": 3, "AR-X": 3, "AR-W": 3, "AR-L": 3, "AR-M": 3, "AR-S": 3, "AR-T": 3}
+
+
+def office_chamber(chamber: str, label: str, seats: dict, total: int, **kw) -> dict:
+    return dict(id=chamber, kind="legislative", label=label, title=f"{label} Election", unitSeats=seats, seatsContested=sum(seats.values()), totalMembership=total,
+                parties=f"com_argentina_{chamber.lower()}_parties.json", **kw)
+
+
 def rounds(first: dict, runoff: dict) -> list[dict]:
     return [dict(id="ROUND1", label="First Round", **first), dict(id="RUNOFF", label="Runoff", **runoff)]
 
@@ -78,8 +90,13 @@ def build() -> dict:
                                   dict(date=None, dateStatus="if required", dateNote="only unless a ticket wins over 45%, or 40% with a 10-point lead (affirmative valid votes)")),
                     candidates=True, rules="more than 45% of affirmative valid votes, or at least 40% with a lead of more than ten points; a ticket is one contest",
                     overseas="Residents abroad vote for President in their consulate; ballots are not a separate constituency"),
+                office_chamber("DEPUTIES", "Chamber of Deputies", ARGENTINA_DEPUTIES, 257, dateStatus="confirmed", date="2027-10-24", dateNote="scheduled October 24, 2027",
+                               mechanism="D'Hondt proportional by province, 3% threshold of the province's registered voters"),
+                office_chamber("SENATE", "Senate", ARGENTINA_SENATE, 72, dateStatus="confirmed", date="2027-10-24", dateNote="scheduled October 24, 2027",
+                               mechanism="in each province voting: two seats to the first list, one to the second"),
             ],
-            sources=["https://www.argentina.gob.ar/dine", "https://en.wikipedia.org/wiki/2027_Argentine_general_election"],
+            sources=["https://www.argentina.gob.ar/dine", "https://en.wikipedia.org/wiki/2027_Argentine_general_election",
+                     "https://en.wikipedia.org/wiki/2025_Argentine_legislative_election", "https://www.senado.gob.ar/micrositios/DatosAbiertos/ExportarListadoSenadores/json"],
             note="Provincial executive and legislative contests and PARLASUR are not included."),
         dict(
             key="guatemala", polls=True, iso3="GTM", country="Guatemala", flag="guatemala.svg", timezone="America/Guatemala", clock="Guatemala City", worldYear=2027,

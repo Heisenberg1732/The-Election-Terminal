@@ -134,8 +134,15 @@
     italy: () => fromList(partiesOf(italyPartiesCache.value), "name"),
     poland: () => fromList(partiesOf(polandPartiesCache.value), "name"),
     slovakia: () => fromList(partiesOf(slovakiaPartiesCache.value), "name"),
-    // The combined presidential + parliamentary countries of the 2027 plan: no votes yet, so nothing is painted (the "election upcoming" key applies).
-    ...Object.fromEntries((window.COMBINED_MANIFEST ? window.COMBINED_MANIFEST.events : []).map((ev) => [ev.key, () => []])),
+    // The combined presidential + parliamentary countries of the 2027 plan: no votes yet, so nothing is painted (the "election upcoming" key applies). A chamber
+    // lists the colours its results will use, and the grey of the provinces that elect nobody to it this time.
+    ...Object.fromEntries((window.COMBINED_MANIFEST ? window.COMBINED_MANIFEST.events : []).map((ev) => [ev.key, () => {
+      const office = typeof combinedOfficeOf === "function" ? combinedOfficeOf(ev) : null;
+      if (!office || office.kind !== "legislative") return [];
+      const parties = (combCache(`parties:${ev.key}:${office.id}`).value || {}).parties || [];
+      const notUp = Object.keys(office.unitSeats).length < 24;
+      return [...fromList(parties, "name"), ...(notUp ? [{ label: `No ${office.label} seats up`, color: NO_RESULT_COLOR, always: true, owns: true }] : [])];
+    }])),
     // The upcoming presidential elections of the 2027 plan: no votes yet, so no candidate colours are painted (the "election upcoming" key applies).
     ...Object.fromEntries((window.PRESIDENTIAL_MANIFEST ? window.PRESIDENTIAL_MANIFEST.events : []).map((ev) => [ev.key, () => []])),
     // The upcoming legislative elections of the 2027 plan: the parties of their outgoing parliament (a country with no parties lists none).
@@ -265,7 +272,7 @@
       if (same) {
         if (!same.labels.includes(c.label) && same.labels.length < (country === "uk" ? 1 : 2)) same.labels.push(c.label);
       } else {
-        entries.push({ rgb, color: c.color, labels: [c.label], always: Boolean(c.always), scale: c.scale || null, cap: c.cap || 0 });
+        entries.push({ rgb, color: c.color, labels: [c.label], always: Boolean(c.always), owns: Boolean(c.owns), scale: c.scale || null, cap: c.cap || 0 });
       }
     });
 
@@ -283,7 +290,7 @@
     paintedFills().forEach((f) => {
       const rgb = parseColor(f);
       if (!rgb) return;
-      if (dist(rgb, noResult) < 2) { hasNone = true; return; }
+      if (dist(rgb, noResult) < 2) { hasNone = !entries.some((e) => e.owns); return; }          // a map that names its own grey lists it once
       if (upcomingColors.some((u) => u && dist(rgb, u) < 2)) { hasUpcoming = true; return; }
       if (dist(rgb, parseColor(TIED_GREY)) < 2) { hasTied = true; return; }
       if (byShare && shareShadesPainted.has(`rgb(${rgb.join(",")})`)) {

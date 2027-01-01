@@ -985,7 +985,7 @@ function colorModeStrengthLabel() {
   if (mode === "country") {
     const key = activeCountryMap;
     if (typeof presidentialEventFor === "function" && presidentialEventFor(key)) return "Candidate Strength";
-    if (typeof combinedEventFor === "function" && combinedEventFor(key)) return "Candidate Strength";     // the combined elections show their presidential office
+    if (typeof combinedEventFor === "function" && combinedEventFor(key)) return combinedIsChamber(combinedEventFor(key)) ? "Party Strength" : "Candidate Strength";
     if (CANDIDATE_ONLY_COUNTRY_MAPS.has(key)) return "Candidate Strength";
     if (key === "serbia") return serbiaOffice === "PRESIDENT" ? "Candidate Strength" : "Party Strength";
     if (key === "nigeria") return nigeriaOffice === "PRESIDENT" ? "Candidate Strength" : "Party Strength";
@@ -9448,8 +9448,8 @@ PRESIDENTIAL_EVENTS.forEach((ev) => {
 });
 
 // ---------------------------------------------------------------------
-// COMBINED-election countries of the 2027 plan (Libya, Kenya, Argentina, Guatemala, Palestine) -- PRESIDENTIAL office only for now: the legislative offices were
-// removed on request and will be revisited. Driven by the source-backed manifest (app/static/data/combined_manifest.json, ingestion/build_combined_manifest.py,
+// COMBINED-election countries of the 2027 plan (Libya, Kenya, Argentina, Guatemala, Palestine). The legislative offices were removed on request; Argentina's two
+// chambers are back (owner, 2027-01-01), each an office of its own beside the President, and the other four show the presidency only. Driven by the source-backed manifest (app/static/data/combined_manifest.json, ingestion/build_combined_manifest.py,
 // injected as window.COMBINED_MANIFEST): each office carries its OWN date and date STATUS. Laid out like Peru/Colombia/Portugal: candidate rows (only people a source
 // names, with their sourced status), First Round / Runoff buttons (Runoff disabled until the first round produces finalists), one line on how overseas voters
 // are treated. Nothing here is a result.
@@ -9458,7 +9458,7 @@ const COMBINED_EVENTS = (window.COMBINED_MANIFEST && window.COMBINED_MANIFEST.ev
 const combinedCaches = {};
 const combCache = (name) => (combinedCaches[name] = combinedCaches[name] || {});
 let combinedGeojson = null;
-let combinedOffice = "PRESIDENT";       // presidential offices only for now
+let combinedOffice = "PRESIDENT";       // the office on screen: "PRESIDENT", or a chamber of a country that has them (its offices' ids)
 let combinedRound = "ROUND1";
 let combinedGeneration = 0;             // bumped on every office/chamber/country change: a delayed response for the previous view is dropped
 
@@ -9474,14 +9474,30 @@ function combinedDateNote(ev) {
 function combinedFlagHtml(ev) {
   return `<img src="/static/images/flags/${ev.flag}" alt="" class="tooltip-flag-icon">`;
 }
+function combinedIsChamber(ev) {
+  return combinedOfficeOf(ev).kind === "legislative";
+}
+// A unit's seats up in the chamber on screen: 0 where it elects nobody this time (Argentina's Senate renews 8 of the 24 provinces), null off a chamber.
+function combinedUnitSeats(ev, id) {
+  return combinedIsChamber(ev) ? combinedOfficeOf(ev).unitSeats[id] || 0 : null;
+}
+function combinedUnitSeatsText(ev, seats) {
+  const office = combinedOfficeOf(ev);
+  if (!seats) return `No ${office.label} seats up`;
+  return `${seats} ${seats === 1 ? "seat" : "seats"}`;
+}
 function combinedUnitTooltipHtml(ev, props) {
-  return `<strong>${combinedFlagHtml(ev)}${props.name}</strong><div class="tooltip-more">${props.kind || ev.geography.kind}</div>`;
+  const bits = [props.kind || ev.geography.kind, combinedIsChamber(ev) ? combinedUnitSeatsText(ev, props.seats) : ""].filter(Boolean);
+  return `<strong>${combinedFlagHtml(ev)}${props.name}</strong><div class="tooltip-more">${bits.join(" · ")}</div>`;
 }
 function showCombinedUnitDetail(ev, props) {
   const el = document.getElementById("combined-detail");
   if (!el) return;
+  // "no-contest": a unit with nothing to vote on gets no count block (upcoming_count.js).
+  const seats = combinedIsChamber(ev) ? `<p${props.seats ? "" : ' class="no-contest"'}>${combinedUnitSeatsText(ev, props.seats)}</p>` : "";
   el.innerHTML = `
     <h3>${props.name}</h3>
+    ${seats}
   `;
 }
 
@@ -9496,7 +9512,8 @@ function renderCombinedUnits(ev, geojson) {
   const pad = Math.min(width, height) * MAP_PADDING_RATIO;
   const projection = fitClearOfControls(d3.geoMercator(), [[pad, pad], [width - pad, height - pad]], geojson);
   const path = d3.geoPath(projection);
-  const paths = combinedLayer.selectChildren("path").data(geojson.features, (d) => d.id);
+  const features = geojson.features.map((f) => ({ ...f, properties: { ...f.properties, seats: combinedUnitSeats(ev, f.id) } }));
+  const paths = combinedLayer.selectChildren("path").data(features, (d) => d.id);
   paths
     .enter()
     .append("path")
@@ -9505,8 +9522,8 @@ function renderCombinedUnits(ev, geojson) {
     .interrupt()
     .attr("opacity", 1)
     .attr("d", path)
-    // No votes anywhere yet: every unit is plainly "election upcoming".
-    .attr("fill", STATUS_COLORS.UPCOMING)
+    // No votes anywhere yet: every unit with something to elect is "election upcoming"; one with no seat up is grey.
+    .attr("fill", (d) => (d.properties.seats === 0 ? STATUS_COLORS.NO_DATA : STATUS_COLORS.UPCOMING))
     .on("mousemove", (event, d) => {
       tooltip.style.display = "block";
       tooltip.style.left = `${event.pageX + 12}px`;
@@ -9527,6 +9544,15 @@ function renderCombinedSidebar(ev) {
   const office = combinedOfficeOf(ev);
   const stale = () => generation !== combinedGeneration || mode !== "country" || activeCountryMap !== ev.key;
   el.innerHTML = `<h3>Nationwide Results</h3><p class="hint">Loading…</p>`;
+  if (combinedIsChamber(ev)) {            // the parties expected to stand, as on every upcoming parliamentary map
+    fetchStaticJsonCached(office.parties, combCache(`parties:${ev.key}:${office.id}`)).catch(() => ({ parties: [] })).then((data) => {
+      if (stale()) return;
+      const parties = data.parties || [];
+      el.innerHTML = `<h3>Nationwide Results</h3>${parties.length ? `<div class="candidate-list-scroll">${parties.map(legislativePartyRowHtml).join("")}</div>` : ""}`;
+      updateShadeKey();
+    });
+    return;
+  }
   const file = office.candidates ? `com_${ev.key}_president_candidates.json` : null;
   (file ? fetchStaticJsonCached(file, combCache(`candidates:${ev.key}`)).catch(() => ({ candidates: [] })) : Promise.resolve({ candidates: [] })).then((data) => {
     if (stale()) return;
@@ -9544,21 +9570,26 @@ function renderCombinedSidebar(ev) {
   });
 }
 
-// Presidential office only for now (the legislative offices were removed and will be revisited): the office toggle shows just the presidential button
-// (selected on entry, like Brazil's President), the round buttons show, and Runoff is disabled until the first round produces finalists.
+// One button per office (President, and each chamber a country has); the round buttons belong to the President, and Runoff is disabled until the first round
+// produces finalists.
 function syncCombinedControls(ev) {
   const roundToggle = document.getElementById("combined-round-toggle");
   const officeToggle = document.getElementById("combined-office-toggle");
   const chamberToggle = document.getElementById("combined-chamber-toggle");
   if (officeToggle) {
     officeToggle.style.display = "flex";
-    officeToggle.querySelectorAll("button").forEach((b) => { b.style.display = b.dataset.office === "PRESIDENT" ? "" : "none"; b.classList.toggle("active", b.dataset.office === "PRESIDENT"); });
-    const presidentBtn = officeToggle.querySelector('button[data-office="PRESIDENT"]');
-    if (presidentBtn) presidentBtn.textContent = combinedOfficeOf(ev, "PRESIDENT").title;
+    officeToggle.replaceChildren(...ev.offices.map((office) => {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.dataset.office = office.id;
+      button.textContent = office.kind === "presidential" ? office.title : office.label;
+      button.classList.toggle("active", office.id === combinedOffice);
+      return button;
+    }));
   }
   if (chamberToggle) chamberToggle.style.display = "none";
   if (roundToggle) {
-    roundToggle.style.display = "flex";
+    roundToggle.style.display = combinedIsChamber(ev) ? "none" : "flex";
     const first = roundToggle.querySelector('button[data-round="ROUND1"]');
     const runoff = roundToggle.querySelector('button[data-round="RUNOFF"]');
     const pres = combinedOfficeOf(ev, "PRESIDENT");
@@ -9576,9 +9607,26 @@ function refreshCombinedView(ev) {
   combinedGeneration += 1;                                   // drop any delayed response for the previous office/chamber
   const detailEl = document.getElementById("combined-detail");
   if (detailEl) detailEl.innerHTML = "";                       // an office/chamber change never leaves another office's unit detail behind
+  appLayout.classList.toggle("combined-chamber", combinedIsChamber(ev));          // seat_dots.js and upcoming_elections.js watch the classes
   syncCombinedControls(ev);
+  syncColorModeLabels();
   renderCombinedSidebar(ev);
 }
+
+// President / Chamber of Deputies / Senate: the same map, redrawn for the office chosen.
+function setCombinedOffice(ev, id) {
+  combinedOffice = id;
+  resetCountySelectMode();
+  tooltip.style.display = "none";
+  refreshCombinedView(ev);
+  if (combinedGeojson) renderCombinedUnits(ev, combinedGeojson);
+  updateShadeKey();
+}
+document.getElementById("combined-office-toggle")?.addEventListener("click", (event) => {
+  const button = event.target.closest("button[data-office]");
+  const ev = combinedEventFor(activeCountryMap);
+  if (button && ev && button.dataset.office !== combinedOffice) setCombinedOffice(ev, button.dataset.office);
+});
 
 function enterCombinedShell(key) {
   const ev = combinedEventFor(key);
@@ -9614,11 +9662,12 @@ function enterCombinedShell(key) {
     const img = combinedTopbarLabelEl.querySelector("img");
     const text = combinedTopbarLabelEl.querySelector("span");
     if (img) img.src = `/static/images/flags/${ev.flag}`;
-    if (text) text.textContent = `${ev.country} — ${combinedOfficeOf(ev, "PRESIDENT").title}`;      // named like every other presidential map
+    if (text) text.textContent = `${ev.country} — ${ev.offices.length > 1 ? "General Election" : combinedOfficeOf(ev, "PRESIDENT").title}`;      // named like Nigeria, or like every other presidential map
     combinedTopbarLabelEl.classList.remove("hidden");
   }
-  document.title = `${ev.country} ${combinedOfficeOf(ev, "PRESIDENT").title}`;
+  document.title = `${ev.country} ${ev.offices.length > 1 ? "General Election" : combinedOfficeOf(ev, "PRESIDENT").title}`;
   combinedOffice = "PRESIDENT";
+  combinedGeojson = null;                                    // never the last country's shapes under this country's offices
   combinedRound = "ROUND1";
   appLayout.classList.add("combined-election-selected");
   refreshCombinedView(ev);
@@ -9634,7 +9683,7 @@ COMBINED_EVENTS.forEach((ev) => {
   registerWorldYearCountry(ev.worldYear, ev.iso3, {
     color: STATUS_COLORS.UPCOMING,
     enter: () => enterCombinedShell(ev.key),
-    tooltipHtml: () => `<strong>${combinedFlagHtml(ev)}${ev.country}</strong><div class="tooltip-more">Presidential election — ${pres.dateNote}</div>`,
+    tooltipHtml: () => `<strong>${combinedFlagHtml(ev)}${ev.country}</strong><div class="tooltip-more">${ev.offices.length > 1 ? "General election" : "Presidential election"} — ${pres.dateNote}</div>`,
   });
 });
 
@@ -28758,6 +28807,7 @@ function backToWorldMap() {
     appLayout.classList.remove("legislative-election-selected");
     appLayout.classList.remove("presidential-election-selected");
     appLayout.classList.remove("combined-election-selected");
+    appLayout.classList.remove("combined-chamber");
     appLayout.classList.remove("australia-mode");
     appLayout.classList.remove("australia-election-selected");
     appLayout.classList.remove("nz-mode");

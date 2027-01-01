@@ -47,8 +47,9 @@ for state in ("DE1", "DEE", "DEB", "DE8", "DE3"):
 for event in json.loads((DATA / "legislative_manifest.json").read_bytes())["events"]:
     CASES.append((event["key"], f"enterLegislativeShell('{event['key']}')", None, "#legislative-candidate-list", event["worldYear"]))
 for event in json.loads((DATA / "combined_manifest.json").read_bytes())["events"]:
-    if any(office["id"] == "LEGISLATIVE" for office in event["offices"]):
-        CASES.append((event["key"], f"enterCombinedShell('{event['key']}')", '#combined-office-toggle button[data-office="LEGISLATIVE"]', "#combined-candidate-list", 2027))
+    for office in event["offices"]:
+        if office["kind"] == "legislative":
+            CASES.append((f"{event['key']} {office['id'].lower()}", f"enterCombinedShell('{event['key']}')", f'#combined-office-toggle button[data-office="{office["id"]}"]', "#combined-candidate-list", 2027))
 
 CLICKABLE_PATHS = '''() => [...document.querySelectorAll('#map svg.app-svg path')].filter(el=>
   el.__data__ && el.__on?.some(handler=>handler.type==='click') && el.getClientRects().length
