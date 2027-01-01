@@ -21,6 +21,7 @@ httpx>=0.27
 sniffio>=1.3            # httpcore imports it on EVERY async request; when it is missing the failed import scans sys.path each time (measured: ~half the event-loop CPU of the live-results fetchers)
 timezonefinder>=6.5
 pdfplumber>=0.11
+pymupdf>=1.28.0            # app/services/registration_readers.py reads Louisiana's and other PDF registration reports
 pypdf>=7.2.0              # daily collection of original public polling toplines (reads PDFs fetched from the web: 7.2.0 closes GHSA-vxwm-8m4v-3m2w, crafted CMap memory use; 6.21.4 closed the long-runtime / memory advisories)
 beautifulsoup4>=4.12
 openpyxl>=3.1

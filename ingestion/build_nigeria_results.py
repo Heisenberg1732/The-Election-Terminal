@@ -24,7 +24,6 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from app.services.call_characterization import as_json, characterize
-from ingestion import nigeria_common as ng
 from ingestion.atomic_write import atomic_write_json
 from ingestion.batch_log import record_batch
 
