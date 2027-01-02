@@ -698,6 +698,8 @@ the CSS-side twins are `PARTY_DARK` in `dark_theme.py` (a test keeps the two equ
 `static/js/map_transitions.js` flies the camera from the clicked shape to where the new map draws it, and back again; the old and new maps are photographed and move together. It finds view changes
 **by global function name** (`enter*`, `backTo*`, `zoomInto*`, ...), so call such a function by name and never hand it straight to `addEventListener` (the Back button did, and was never animated).
 **Everything on a new map must be there when the camera lands**: a renderer that draws after a fetch returns its promise (`renderBakedInsets`), so inset maps and seat dots do not pop in afterwards.
+**Never give the flight or the landing a start time**: the browser starts each with its first painted frame (pinned to the click, the page's own drawing swallowed the beginning and the end).
+A country's map files are fetched while the pointer rests on it (`static/js/country_preload.js`); its table is recorded by `python scripts/record_country_preload.py --base <running site>`: **run it after adding a country or renaming its files**.
 Animations are Web Animations only, their copies live outside `#map` (a broadcast display is not sent frames), reduced motion skips them, and a second click or Back ends one cleanly.
 
 ## Publishing to the live website (theelectionterminal.com)

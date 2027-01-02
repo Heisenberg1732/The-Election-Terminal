@@ -17,15 +17,16 @@
   const COLOR_MS = 600; // Matches refreshIsraelView's party/coalition colour interpolation.
   const ELECTION_COLOR_MS = 240;
   // The camera between two views (see "one continuous movement" below).
-  const CAMERA_MIN_MS = 480;
-  const CAMERA_MAX_MS = 720;
+  const CAMERA_MIN_MS = 440;
+  const CAMERA_MAX_MS = 600;
   const SPRING = 6;                  // starts from rest, answers at once, lands softly
   const STEPS = 36;                  // keyframes along the path: the compositor plays them, so a busy page does not stutter it
   const AIM = 0.72;                  // of the frame, where the camera heads on a first visit: most finished maps are a little larger, so the last leg carries on inward
   const CREEP = 1.07;                // while the new map's figures are on their way the camera drifts this much further, so it never stands still
   const CREEP_MS = 500;
   const CREEP_FOR_MS = 1500;
-  const ARRIVAL_MIN_MS = 300;        // the least time the new map gets to move into place when it is ready late
+  const ARRIVAL_MIN_MS = 420;        // the least time the new map gets to move into place when it is ready late
+  const DISSOLVE_MS = 300;           // the old picture gives way to the new map over at least this long, so a late arrival never looks like a cut
   const FINISH_MS = 110;             // the photograph of the new map gives way to the map itself
   const REFRAME_MS = 360;            // sidebars easing in
   const SETTLE_QUIET_MS = 50;        // late pieces (seat dots, inset maps, labels): wait until the drawing has been still this long,
@@ -460,8 +461,8 @@
           const along = intent.path.at(intent.progress(t));
           return { offset: Math.min(1, t / total), transform: placed(intent.path.from, along, bounds), opacity: washed(along.s) };
         });
+        // No start time is set: the browser starts the clock with the first frame it actually paints. Set at the click, the page's own drawing swallowed the first third of the flight.
         intent.camera = play(copy, frames, total, "forwards", { easing: "linear" });
-        if (intent.camera) intent.camera.startTime = intent.startedAt;
       } else {
         intent.duration = CAMERA_MIN_MS;
         const grow = crossfadeOnly || subdivisionChange ? 1 : outward ? 0.96 : 1.05;
@@ -490,6 +491,8 @@
     const land = (arrival, destination) => {
       const after = paintedLayers();
 
+      if (intent.camera && typeof intent.camera.startTime === "number") intent.startedAt = intent.camera.startTime;
+      else if (intent.camera) intent.startedAt = timelineNow();     // not painted yet: the flight has not begun
       const reached = Math.max(0, timelineNow() - intent.startedAt);
       const end = Math.max(intent.duration, reached + ARRIVAL_MIN_MS);
       const span = end - reached;
@@ -518,17 +521,16 @@
       const strength = intent.path ? washed(intent.path.at(intent.progress(reached)).s) : 1;     // carry on from where the wash has got to
       if (leaving.length) {
         if (intent.camera) intent.camera.cancel();
-        const steer = play(copy, leaving, span, "both", { easing: "linear" });
-        if (steer) steer.startTime = intent.startedAt + reached;
+        play(copy, leaving, span, "both", { easing: "linear" });
       }
-      const appear = play(arrival, [{ opacity: 0 }, { opacity: 1 }], span * 0.5, "both", { easing: "ease-out" });
-      const leave = play(copy, [{ opacity: strength }, { opacity: 0 }], span * 0.5, "forwards", { easing: "ease-in-out" });
-      for (const animation of [move, appear, leave]) if (animation) animation.startTime = intent.startedAt + reached;
+      const dissolve = Math.max(span * 0.5, Math.min(span * 0.75, DISSOLVE_MS));
+      const appear = play(arrival, [{ opacity: 0 }, { opacity: 1 }], dissolve, "both", { easing: "ease-in-out" });
+      const leave = play(copy, [{ opacity: strength }, { opacity: 0 }], dissolve, "forwards", { easing: "ease-in-out" });
       if (widgetLayer) {
-        const show = play(widgetLayer, [{ opacity: 0 }, { opacity: 1 }], span * 0.8, "both", { easing: "ease-in" });      // with the map, faint while it is still large
-        if (show) show.startTime = intent.startedAt + reached;
+        play(widgetLayer, [{ opacity: 0 }, { opacity: 1 }], span * 0.8, "both", { easing: "ease-in" });      // with the map, faint while it is still large
       }
-      viewTimer = setTimeout(() => {
+      // No start times are set above: the landing, like the flight, begins with its first painted frame, so painting a heavy map cannot swallow it.
+      const landed = () => {
         if (ticket !== sequence) return;
         // The map itself, identical beneath its photograph; the photograph then fades, covering any small difference.
         if (conceal) conceal.cancel();
@@ -543,7 +545,9 @@
           // Keep the existing bounded fill interpolation for that later redraw.
           if (motionAllowed()) shadeChange(svg, true);
         }, fade ? FINISH_MS : 0);
-      }, span + 20);
+      };
+      const wait = () => { if (ticket === sequence) viewTimer = setTimeout(landed, span + 20); };
+      if (move) move.ready.then(wait, () => {}); else wait();      // cancelled before it began: nothing left to finish
     };
 
     const finish = () => {
@@ -551,6 +555,8 @@
       if (ticket !== sequence || !motionAllowed() || !ghost || intent.ready) return;
       if (!intent.cameraStarted) startCamera();
       else reframe();
+      // Let the camera paint its first frame before the work of photographing the new map: once under way it is carried by the compositor, which that work does not stop.
+      if (!intent.force && intent.camera && intent.camera.startTime === null) { schedule(); return; }
       // A native zoom's delayed enter callback belongs to this same gesture.
       // Its intermediate transform is not a destination ready to reveal.
       if (intent.nativeZoom && !intent.entered) return;

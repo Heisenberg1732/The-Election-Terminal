@@ -524,7 +524,7 @@ def test_detail_outline_is_not_revealed_before_its_delayed_subdivisions(browser_
     assert page.locator('.map-navigation-ghost').count() == 1
     assert page.evaluate('Number(getComputedStyle(svg.node()).opacity)===0')
     page.wait_for_function("denmarkOpstillingskredsLayer.selectAll('path').size()>0", timeout=15000)
-    page.wait_for_timeout(500)
+    page.wait_for_function("!document.querySelector('.map-view-ghost,.map-navigation-mask')", timeout=2000)
     assert page.locator('.map-view-ghost,.map-navigation-mask').count() == 0
     assert page.evaluate("getComputedStyle(svg.node()).opacity==='1'")
     assert not page.errors
