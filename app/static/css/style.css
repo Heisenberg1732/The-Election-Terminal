@@ -4721,11 +4721,14 @@ body.us-2028-mode #nav-dropdown-presidential { display: block; }
 /* Fade-in for whichever map was just switched on (see map_transitions.js). Opacity only. */
 @keyframes map-fade-in { from { opacity: 0; } to { opacity: 1; } }
 .map-fade-in { animation: map-fade-in 0.24s ease-out; }
+/* Sidebars and keys arrive, never pop: they run once each time one is shown. */
+.race-selector, .county-panel, #national-legend-panel:not(.hidden), #country-key-panel:not(.hidden) { animation: map-fade-in 0.32s ease-out; }
 .map-view-ghost { position: fixed; z-index: 4; transform-origin: center; overflow: hidden; }
 .map-view-ghost, .map-view-ghost * { pointer-events: none !important; }
 @media (prefers-reduced-motion: reduce) {
   .map-fade-in { animation: none; }
   .map-view-ghost { display: none; }
+  .race-selector, .county-panel, #national-legend-panel, #country-key-panel { animation: none !important; }
 }
 
 /* The empty 2027 world shell hides the 2026 election menus (see world_year.js). */

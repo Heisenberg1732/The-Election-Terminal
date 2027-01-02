@@ -1045,7 +1045,7 @@ const peruLegendEl = document.getElementById("peru-legend");
 // backToWorldMap).
 const backToWorldBtn = document.getElementById("back-to-world-btn");
 if (backToWorldBtn) {
-  backToWorldBtn.addEventListener("click", backToWorldMap);
+  backToWorldBtn.addEventListener("click", () => backToWorldMap());      // called by name, so the camera (map_transitions.js, loaded later) is included
 }
 const usSenateBalanceBarEl = document.getElementById("us-senate-balance-bar");
 const usSenateBalanceSegmentsEl = document.getElementById("senate-balance-segments");
@@ -3978,7 +3978,7 @@ function renderBakedInsets(layer, boxes, specs) {
   const country = activeCountryMap;
   const shape = layer.select('path').node(), geometry = shape?.getAttribute('d');
   bakedInsetDraws.set(node,ticket);
-  Promise.all(specs.map((s) => s.loadFeatures())).then((featureSets) => {
+  return Promise.all(specs.map((s) => s.loadFeatures())).then((featureSets) => {
     // The shared world outline can arrive after a detail view has removed
     // the national inset, or after a newer election/resize placed new boxes.
     // Only the request for this exact surviving map may paint.

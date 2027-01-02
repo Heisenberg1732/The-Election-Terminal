@@ -343,13 +343,15 @@ def test_brazil_unmatched_candidates_keep_the_maps_neutral_colour(browser_page):
 def test_world_country_constituency_and_back_keep_fullscreen_and_live_nodes(browser_page):
     page = browser_page
     page.wait_for_function("worldLayer.selectAll('path').size()>150 && showingWorld", timeout=30000)
+    page.evaluate('setWorldYear(2026)')  # the site opens on the current year; Denmark is a 2026 map
+    page.wait_for_timeout(600)
     page.locator('#fullscreen-btn').click()
     page.wait_for_function('!!document.fullscreenElement')
     page.evaluate('window.navigationSvg=svg.node();window.navigationPen=document.getElementById("pen-canvas");window.motionCalls=[]')
     page.evaluate('''() => worldLayer.selectAll('path').filter(d=>d.id==='DNK').node()
       .dispatchEvent(new MouseEvent('click',{bubbles:true}))''')
     page.wait_for_function("activeCountryMap==='denmark' && denmarkLayer.selectAll('path').size()>0")
-    page.wait_for_timeout(600)
+    page.wait_for_function("!document.querySelector('.map-view-ghost')", timeout=5000)  # the movement is over
     assert page.evaluate("motionCalls.some(c=>c.el.classList.contains('map-navigation-ghost') && c.frames.some(f=>String(f.transform).includes('translate(')))")
     assert page.locator('.map-navigation-ghost').count() == 0
     page.locator('#denmark-office-toggle button[data-office="HOUSE"]').click()
@@ -366,15 +368,16 @@ def test_world_country_constituency_and_back_keep_fullscreen_and_live_nodes(brow
     assert page.locator('.map-navigation-ghost').get_attribute('data-navigation') == 'zoomIntoDenmarkDistrict'
     assert page.evaluate('Number(getComputedStyle(svg.node()).opacity)===0')
     page.wait_for_function("denmarkView==='district-detail'", timeout=20000)
-    page.wait_for_timeout(650)
-    assert page.evaluate("motionCalls.filter(c=>c.el.classList.contains('map-navigation-ghost') && c.frames[0].transform).length===1")
+    page.wait_for_function("!document.querySelector('.map-view-ghost')", timeout=5000)  # the movement is over
+    # One outgoing picture for the whole gesture (it is steered onto the new map once that is drawn, never started over).
+    assert page.evaluate("new Set(motionCalls.filter(c=>c.el.classList.contains('map-navigation-ghost') && c.frames[0].transform).map(c=>c.el)).size===1")
     assert page.evaluate("motionCalls.filter(c=>c.el===svg.node()).every(c=>c.frames.every(f=>!f.transform))")
     page.evaluate('backToDenmarkDistrictMap()')
     page.wait_for_function("denmarkView==='districts' && denmarkLayer.selectAll('path').size()>1")
     page.wait_for_timeout(450)
     page.evaluate('backToWorldMap()')
     page.wait_for_function("showingWorld && worldLayer.style('display')!=='none'")
-    page.wait_for_timeout(500)
+    page.wait_for_function("!document.querySelector('.map-view-ghost')", timeout=5000)  # the movement is over
     assert page.locator('.map-view-ghost').count() == 0
     assert page.evaluate('svg.node()===navigationSvg && document.getElementById("pen-canvas")===navigationPen && !!document.fullscreenElement')
     assert page.evaluate("motionCalls.filter(c=>c.options.fill==='forwards').every(c=>c.animation.playState==='idle')")
@@ -422,6 +425,8 @@ def test_slow_country_geometry_keeps_source_until_destination_is_drawn(browser_p
 def test_navigation_reduced_motion_and_interruption_remove_all_ghosts(browser_page):
     page = browser_page
     page.wait_for_function("worldLayer.selectAll('path').size()>150 && showingWorld", timeout=30000)
+    page.evaluate('setWorldYear(2026)')  # the site opens on the current year; Denmark is a 2026 map
+    page.wait_for_timeout(600)
     page.evaluate('enterItalyFromWorld()')  # 2027-only entry is a no-op in 2026
     assert page.locator('.map-view-ghost').count() == 0
     assert page.evaluate('showingWorld')
@@ -436,7 +441,7 @@ def test_navigation_reduced_motion_and_interruption_remove_all_ghosts(browser_pa
     page.evaluate('enterDenmarkFromWorld()')
     page.wait_for_function("activeCountryMap==='denmark' && denmarkLayer.style('display')!=='none'")
     page.evaluate('backToWorldMap()')
-    page.wait_for_timeout(650)
+    page.wait_for_function("!document.querySelector('.map-view-ghost')", timeout=5000)  # the movement is over
     assert page.locator('.map-view-ghost').count() == 0
     assert page.evaluate("showingWorld && worldLayer.style('display')!=='none'")
     assert page.evaluate("document.querySelectorAll('[id^=map-transition-]').length===0")

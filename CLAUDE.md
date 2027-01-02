@@ -694,6 +694,12 @@ the CSS-side twins are `PARTY_DARK` in `dark_theme.py` (a test keeps the two equ
 - **A click repaints before the answer.** Switching office shows neutral states (`status: "LOADING"`, `placeholderNationalGeojson`), never the old office's colours or key; picking another race strips the
   previous one's figures off the county shapes (`clearOtherRaceResults`: colour, hover box, key, multiselect; `map_transitions.js` fades from the last painted colour); a late answer must not paint over a newer choice. The stripped shapes keep the place's own fields (`RACE_FREE_PROPERTIES`: the 3D view's heights), and a county clicked meanwhile fills itself when the figures land (`refillCountyCard`). The other offices are asked for in the background and checked again when shown.
 
+## Movement between maps (owner, 2027-01-01: one continuous motion, no breaks)
+`static/js/map_transitions.js` flies the camera from the clicked shape to where the new map draws it, and back again; the old and new maps are photographed and move together. It finds view changes
+**by global function name** (`enter*`, `backTo*`, `zoomInto*`, ...), so call such a function by name and never hand it straight to `addEventListener` (the Back button did, and was never animated).
+**Everything on a new map must be there when the camera lands**: a renderer that draws after a fetch returns its promise (`renderBakedInsets`), so inset maps and seat dots do not pop in afterwards.
+Animations are Web Animations only, their copies live outside `#map` (a broadcast display is not sent frames), reduced motion skips them, and a second click or Back ends one cleanly.
+
 ## Publishing to the live website (theelectionterminal.com)
 The site runs a separate copy on the owner's Windows server. **Changes here go live by themselves** (owner's decision, 2026-11-28): a scheduled
 task runs `scripts/auto_publish.py`, which publishes once program files have stayed unchanged for 10 seconds and no assistant is working (Claude
